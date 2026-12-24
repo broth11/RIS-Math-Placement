@@ -1090,36 +1090,36 @@ window.UNITS.e6={
  ],
  "set": [
   {
-   "id": "e6-s-m1",
+   "id": "e6-a-s-m1",
    "type": "mcq",
-   "kind": "Definition",
-   "stem": "Which set of pairs is **not** a function?",
+   "kind": "Is it a function",
+   "stem": "Which mapping is **not** a function?\n\n[[map 1 2 3 | 4 5 6 | 1>4 1>5 2>5 3>6 | Input ; Output]]",
    "opts": [
     {
-     "t": "$(1, 4), (2, 4), (3, 4)$",
-     "fb": "Outputs may repeat.",
+     "t": "It is a function",
+     "fb": "Look at the input $1$.",
      "ok": false
     },
     {
-     "t": "$(0, 0), (1, 1), (2, 4)$",
-     "fb": "Each input has one output.",
+     "t": "This one, because $5$ is used twice",
+     "fb": "Two inputs may share an output.",
      "ok": false
     },
     {
-     "t": "$(5, 2), (6, 2), (7, 9)$",
-     "fb": "Each input has one output.",
+     "t": "This one, because $6$ is bigger than $3$",
+     "fb": "Size does not matter.",
      "ok": false
     },
     {
-     "t": "$(2, 5), (2, 6), (3, 7)$",
-     "fb": "The input $2$ has two outputs.",
+     "t": "This one, because the input $1$ has two outputs",
+     "fb": "A function gives each input exactly one output.",
      "ok": true
     }
    ],
    "sol": [
     {
-     "w": "Each input needs exactly one output",
-     "r": "Look for a repeated input."
+     "w": "$1$ goes to $4$ and to $5$",
+     "r": "Check the arrows from each input."
     }
    ],
    "marks": 1,
@@ -1129,94 +1129,75 @@ window.UNITS.e6={
    "calc": true
   },
   {
-   "id": "e6-s-f1",
-   "type": "frq",
-   "level": "On-level",
-   "title": "A linear model",
-   "stem": "A candle is $24$ cm tall. It burns down $1.5$ cm every hour.",
-   "parts": [
+   "id": "e6-a-s-m2",
+   "type": "mcq",
+   "kind": "Read the rule",
+   "stem": "A function has the rule $y = 3x - 4$. Which input gives the output $11$?",
+   "opts": [
     {
-     "label": "a",
-     "marks": 2,
-     "text": "Write its height $h$ as a function of the time $t$ in hours.",
-     "sol": [
-      {
-       "w": "Start $24$, rate $-1.5$",
-       "r": "Find the start value and the rate.",
-       "m": "M1"
-      },
-      {
-       "w": "$h = 24 - 1.5t$",
-       "r": "Write the linear rule.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$h = 24 - 1.5t$"
+     "t": "$\\dfrac73$",
+     "fb": "Add $4$ to both sides first.",
+     "ok": false
     },
     {
-     "label": "b",
-     "marks": 2,
-     "text": "When is the candle $9$ cm tall?",
-     "sol": [
-      {
-       "w": "$9 = 24 - 1.5t$",
-       "r": "Put the height into the rule.",
-       "m": "M1"
-      },
-      {
-       "w": "$t = 10$ hours",
-       "r": "Solve for the time.",
-       "m": "A1"
-      },
-      {
-       "f": "[[plot 0 18 0 28 | fn 24-1.5*x ; 0 16 | ha 9 | pt 10,9 ne (10, 9) | xl time (hours) | yl height (cm)]]",
-       "c": ""
-      }
-     ],
-     "ans": "$10$ hours"
+     "t": "$5$",
+     "fb": "$3(5) - 4 = 11$.",
+     "ok": true
+    },
+    {
+     "t": "$29$",
+     "fb": "That puts $11$ into the input place.",
+     "ok": false
+    },
+    {
+     "t": "$15$",
+     "fb": "Divide by $3$ after adding $4$.",
+     "ok": false
     }
    ],
-   "marks": 4,
+   "sol": [
+    {
+     "w": "$11 = 3x - 4$, so $x = 5$",
+     "r": "Set the output equal to $11$ and solve."
+    }
+   ],
+   "marks": 1,
    "pages": [
     2
    ],
    "calc": true
   },
   {
-   "id": "e6-s-m2",
+   "id": "e6-a-s-m3",
    "type": "mcq",
-   "kind": "Key idea",
-   "stem": "Which rule is **not** linear?",
+   "kind": "Which is linear",
+   "stem": "Which equation is a linear function?",
    "opts": [
     {
-     "t": "$y = x^2 + 1$",
-     "fb": "The variable is squared.",
+     "t": "$y = 7 - \\dfrac{x}{3}$",
+     "fb": "It can be written as $y = -\\dfrac13 x + 7$.",
      "ok": true
     },
     {
-     "t": "$y = \\dfrac{x}{5}$",
-     "fb": "The slope is $\\tfrac15$.",
+     "t": "$y = x^2 + 1$",
+     "fb": "The power of $x$ is $2$.",
      "ok": false
     },
     {
-     "t": "$y = 8$",
-     "fb": "A horizontal line is linear.",
+     "t": "$xy = 4$",
+     "fb": "This gives $y = \\dfrac4x$.",
      "ok": false
     },
     {
-     "t": "$y = 4 - x$",
-     "fb": "Its graph is a line.",
+     "t": "$y = \\dfrac{6}{x}$",
+     "fb": "$x$ is in the bottom of a fraction.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "f": "[[plot -3 3 -1 8 | fn x^2+1]]",
-     "c": "The graph of y = x² + 1 is a curve, not a line."
-    },
-    {
-     "w": "Linear means $y = mx + b$",
-     "r": "Compare each rule with the form."
+     "w": "$y = 7 - \\dfrac x3 = -\\dfrac13 x + 7$",
+     "r": "A linear function can be written as $y = mx + b$."
     }
    ],
    "marks": 1,
@@ -1226,36 +1207,36 @@ window.UNITS.e6={
    "calc": true
   },
   {
-   "id": "e6-s-m3",
+   "id": "e6-a-s-m4",
    "type": "mcq",
-   "kind": "Conclusion",
-   "stem": "A graph of distance from home against time is flat for a while. During that time the person is\n\n[[plot 0 10 0 10 | seg 0,1 3,6 | seg 3,6 6,6 | seg 6,6 9,3 | noxt | noyt | xl time | yl distance from home]]",
+   "kind": "Read a graph",
+   "stem": "The graph shows the height of water in a bath. When is the water level going down?\n\n[[plot 0 10 0 40 | seg 0,0 3,30 | seg 3,30 6,30 | seg 6,30 9,0 | xl time (min) | yl height (cm)]]",
    "opts": [
     {
-     "t": "walking away",
-     "fb": "The distance would rise.",
-     "ok": false
-    },
-    {
-     "t": "not moving",
-     "fb": "The distance does not change.",
+     "t": "from $6$ to $9$ minutes",
+     "fb": "The line goes down.",
      "ok": true
     },
     {
-     "t": "speeding up",
-     "fb": "The graph would curve.",
+     "t": "from $0$ to $3$ minutes",
+     "fb": "The line goes up.",
      "ok": false
     },
     {
-     "t": "walking home",
-     "fb": "The distance would fall.",
+     "t": "from $3$ to $6$ minutes",
+     "fb": "The line is flat.",
+     "ok": false
+    },
+    {
+     "t": "never",
+     "fb": "The line goes down at the end.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "w": "A flat graph means no change",
-     "r": "Read what the height shows."
+     "w": "From $t = 6$ to $t = 9$ the graph falls",
+     "r": "A falling line means a decreasing value."
     }
    ],
    "marks": 1,
@@ -1265,98 +1246,835 @@ window.UNITS.e6={
    "calc": true
   },
   {
-   "id": "e6-s-f2",
+   "id": "e6-a-s-f1",
    "type": "frq",
    "level": "On-level",
-   "title": "Test a table",
-   "stem": "| $x$ ¦ 1 ¦ 2 ¦ 3 ¦ 4\n| $y$ ¦ 5 ¦ 9 ¦ 15 ¦ 23",
+   "title": "Ordered pairs",
+   "stem": "A relation is $(2, 5)$, $(3, 7)$, $(4, 9)$, $(5, 11)$.",
    "parts": [
     {
      "label": "a",
-     "marks": 3,
-     "text": "Is the function linear? Explain.",
+     "marks": 2,
+     "text": "Is it a function? Explain.",
      "sol": [
       {
-       "w": "Differences $4, 6, 8$",
-       "r": "Subtract each output from the next.",
+       "w": "Each input has one output",
+       "r": "Check that no input is repeated with a different output.",
        "m": "M1"
       },
       {
-       "w": "The differences are not equal",
-       "r": "Compare the three differences.",
-       "m": "A1"
-      },
-      {
-       "w": "So it is not linear",
-       "r": "State the conclusion with its reason.",
+       "w": "Yes",
+       "r": "$2$, $3$, $4$ and $5$ each appear once.",
        "m": "R1"
-      },
-      {
-       "f": "[[plot 0 5 0 26 | dots 1,5 2,9 3,15 4,23 | fd x^2+x+3]]",
-       "c": "The points curve upward. They are not on one line."
       }
      ],
-     "ans": "Nonlinear"
+     "ans": "Yes"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Add one ordered pair so that it is no longer a function.",
+     "sol": [
+      {
+       "w": "Use an input already there with a new output",
+       "r": "A repeated input with two outputs breaks the rule.",
+       "m": "M1"
+      },
+      {
+       "w": "For example, $(2, 8)$",
+       "r": "$2$ would then have outputs $5$ and $8$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "For example, $(2, 8)$"
     }
    ],
-   "marks": 3,
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "e6-a-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Water tank",
+   "stem": "A tank starts with $40$ liters and gains $15$ liters each minute.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the volume $V$ as a function of the time $t$ in minutes.",
+     "sol": [
+      {
+       "w": "$V = 40 + 15t$",
+       "r": "Start at $40$ and add $15$ for each minute.",
+       "m": "M1"
+      },
+      {
+       "w": "$V = 15t + 40$",
+       "r": "Write in slope-intercept form.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$V = 15t + 40$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "When is the volume $160$ liters?",
+     "sol": [
+      {
+       "w": "$160 = 15t + 40$",
+       "r": "Set $V = 160$.",
+       "m": "M1"
+      },
+      {
+       "w": "$t = 8$ minutes",
+       "r": "Divide to solve the equation.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$8$ minutes"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "e6-a-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Two functions",
+   "stem": "Function $A$ is $y = 4x - 1$. Function $B$ is given by the table.\n\n| $x$ ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$ |\n| $y$ ¦ $1$ ¦ $2$ ¦ $5$ ¦ $10$ |",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Is function $B$ linear? Explain.",
+     "sol": [
+      {
+       "w": "The changes in $y$ are $1$, $3$, $5$",
+       "r": "Subtract neighboring values.",
+       "m": "M1"
+      },
+      {
+       "w": "No",
+       "r": "The change is not the same each time.",
+       "m": "R1"
+      }
+     ],
+     "ans": "No"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Which function is greater when $x = 3$, and by how much?",
+     "sol": [
+      {
+       "w": "$A$: $4(3) - 1 = 11$. $B$: $10$.",
+       "r": "Find both values at $x = 3$.",
+       "m": "M1"
+      },
+      {
+       "w": "$A$, by $1$",
+       "r": "Subtract.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$A$, by $1$"
+    }
+   ],
+   "marks": 4,
    "pages": [
     3
    ],
    "calc": true
   },
   {
-   "id": "e6-s-f3",
+   "id": "e6-a-s-f4",
    "type": "frq",
-   "level": "Advanced",
-   "title": "A trip",
-   "stem": "A car starts $30$ km from a city and drives toward it at $60$ km per hour.",
+   "level": "On-level",
+   "title": "A bike ride",
+   "stem": "The graph shows Nok's distance from home.\n\n[[plot 0 14 0 8 | seg 0,0 4,6 | seg 4,6 7,6 | seg 7,6 13,0 | @ 4,6 7,6 13,0 | xl time (min) | yl distance (km)]]",
    "parts": [
     {
      "label": "a",
      "marks": 2,
-     "text": "Write the distance $d$ from the city after $t$ hours.",
+     "text": "Find Nok's speed on the way out, in km per minute.",
      "sol": [
       {
-       "w": "Start $30$, rate $-60$",
-       "r": "Find the start value and the rate.",
+       "w": "$\\dfrac{6 - 0}{4 - 0}$",
+       "r": "Find the slope of the first part.",
        "m": "M1"
       },
       {
-       "w": "$d = 30 - 60t$",
-       "r": "Write the rule.",
+       "w": "$1.5$ km per minute",
+       "r": "Work out the value.",
        "m": "A1"
       }
      ],
-     "ans": "$d = 30 - 60t$"
+     "ans": "$1.5$"
     },
     {
      "label": "b",
      "marks": 2,
-     "text": "Give the domain that makes sense.",
+     "text": "Describe what happens from $4$ to $7$ and from $7$ to $13$ minutes.",
      "sol": [
       {
-       "w": "The car arrives when $30 - 60t = 0$",
-       "r": "Find when the distance is zero.",
-       "m": "M1"
-      },
-      {
-       "w": "$0 \\le t \\le 0.5$",
-       "r": "Time runs until arrival.",
+       "w": "Nok stops for $3$ minutes",
+       "r": "The graph is flat.",
        "m": "A1"
       },
       {
-       "f": "[[plot 0 0.8 0 40 | fn 30-60*x ; 0 0.5 | pt 0,30 ne (0, 30) | pt 0.5,0 ne (0.5, 0) | xl time (hours) | yl distance (km)]]",
-       "c": ""
+       "w": "Nok rides home more slowly, at $1$ km per minute",
+       "r": "The graph falls $6$ km in $6$ minutes.",
+       "m": "A1"
       }
      ],
-     "ans": "$0 \\le t \\le 0.5$"
+     "ans": "stops, then rides home"
     }
    ],
    "marks": 4,
    "pages": [
-    1,
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "e6-a-s-f5",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Choose a plan",
+   "stem": "Gym A charges $500$ baht to join and $100$ baht a visit. Gym B charges $150$ baht a visit with no joining fee.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the cost $C$ of each as a function of the number of visits $v$.",
+     "sol": [
+      {
+       "w": "$C_A = 100v + 500$",
+       "r": "Joining fee plus the visits.",
+       "m": "A1"
+      },
+      {
+       "w": "$C_B = 150v$",
+       "r": "Visits only.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$C_A = 100v + 500$, $C_B = 150v$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "For how many visits do they cost the same?",
+     "sol": [
+      {
+       "w": "$100v + 500 = 150v$",
+       "r": "Set the costs equal.",
+       "m": "M1"
+      },
+      {
+       "w": "$v = 10$",
+       "r": "Solve $50v = 500$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$10$ visits"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Both functions are linear. Which one is also proportional? Explain.",
+     "sol": [
+      {
+       "w": "$C_B = 150v$ passes through $(0, 0)$",
+       "r": "A proportional function has no fixed part.",
+       "m": "M1"
+      },
+      {
+       "w": "Only gym B",
+       "r": "$C_A$ is $500$ when $v = 0$.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Gym B"
+    }
+   ],
+   "marks": 6,
+   "pages": [
     2,
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e6-a-s-f6",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A falling temperature",
+   "stem": "The temperature of a cup of tea is recorded.\n\n| Time (min) ¦ $0$ ¦ $5$ ¦ $10$ ¦ $15$ |\n| Temperature (°C) ¦ $90$ ¦ $65$ ¦ $50$ ¦ $40$ |",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Is the temperature a function of the time? Explain.",
+     "sol": [
+      {
+       "w": "Each time has one temperature",
+       "r": "A thermometer reads one value at a time.",
+       "m": "M1"
+      },
+      {
+       "w": "Yes",
+       "r": "No input has two outputs.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Yes"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Describe how the temperature changes over time.",
+     "sol": [
+      {
+       "w": "It decreases",
+       "r": "The values go down.",
+       "m": "A1"
+      },
+      {
+       "w": "It falls more slowly as time passes",
+       "r": "The falls are $25$, $15$ and $10$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "decreasing, more slowly"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Is the function linear? Explain.",
+     "sol": [
+      {
+       "w": "Changes over equal times are $-25$, $-15$, $-10$",
+       "r": "Compare the changes.",
+       "m": "M1"
+      },
+      {
+       "w": "No",
+       "r": "The changes are not equal.",
+       "m": "R1"
+      }
+     ],
+     "ans": "No"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    1,
+    4
+   ],
+   "calc": true
+  }
+ ],
+ "setb": [
+  {
+   "id": "e6-b-s-m1",
+   "type": "mcq",
+   "kind": "Graph or not",
+   "stem": "Which of these is **not** the graph of a function?\n[[plot -4 5 -4 5 | grid | vl 2 | tag 2,3.5 e x = 2]]",
+   "opts": [
+    {
+     "t": "A V-shaped graph, such as $y = |x|$",
+     "fb": "Every $x$ has one $y$.",
+     "ok": false
+    },
+    {
+     "t": "A horizontal line, such as $y = 2$",
+     "fb": "Every $x$ has one $y$.",
+     "ok": false
+    },
+    {
+     "t": "A line that slopes down",
+     "fb": "Every $x$ has one $y$.",
+     "ok": false
+    },
+    {
+     "t": "A vertical line, such as $x = 2$",
+     "fb": "It has one input with many outputs.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "For $x = 2$ there are many values of $y$",
+     "r": "A function gives each input exactly one output."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "e6-b-s-m2",
+   "type": "mcq",
+   "kind": "From words",
+   "stem": "A function takes a number, doubles it, then adds $7$. Which input gives the output $19$?",
+   "opts": [
+    {
+     "t": "$13$",
+     "fb": "Subtract $7$, then divide by $2$.",
+     "ok": false
+    },
+    {
+     "t": "$26$",
+     "fb": "Undo the addition before the doubling.",
+     "ok": false
+    },
+    {
+     "t": "$45$",
+     "fb": "That puts $19$ in as the input.",
+     "ok": false
+    },
+    {
+     "t": "$6$",
+     "fb": "$2(6) + 7 = 19$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$2x + 7 = 19$, so $x = 6$",
+     "r": "Write the rule as an equation and solve."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "e6-b-s-m3",
+   "type": "mcq",
+   "kind": "From a table",
+   "stem": "Which table shows a function that is **not** linear?\n\n| Table ¦ $x = 1$ ¦ $x = 2$ ¦ $x = 3$ ¦ $x = 4$ |\n| P ¦ $3$ ¦ $6$ ¦ $12$ ¦ $24$ |\n| Q ¦ $9$ ¦ $7$ ¦ $5$ ¦ $3$ |\n| R ¦ $4$ ¦ $4$ ¦ $4$ ¦ $4$ |\n| S ¦ $2$ ¦ $7$ ¦ $12$ ¦ $17$ |",
+   "opts": [
+    {
+     "t": "P",
+     "fb": "The changes are $3$, $6$, $12$, which are not equal.",
+     "ok": true
+    },
+    {
+     "t": "S",
+     "fb": "$y$ goes up by $5$ each time.",
+     "ok": false
+    },
+    {
+     "t": "R",
+     "fb": "A constant function is linear.",
+     "ok": false
+    },
+    {
+     "t": "Q",
+     "fb": "$y$ goes down by $2$ each time.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$6 - 3 = 3$, $12 - 6 = 6$",
+     "r": "A linear function changes by the same amount for each equal step in $x$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e6-b-s-m4",
+   "type": "mcq",
+   "kind": "Which story",
+   "stem": "Which story fits the graph?\n\n[[plot 0 10 0 10 | seg 0,8 3,2 | seg 3,2 7,2 | seg 7,2 10,9 | noyt | xl time | yl distance from school]]",
+   "opts": [
+    {
+     "t": "Walk away from school, wait, then return",
+     "fb": "The distance would rise first.",
+     "ok": false
+    },
+    {
+     "t": "Walk toward school, wait, then walk back away",
+     "fb": "The distance falls, stays the same, then rises.",
+     "ok": true
+    },
+    {
+     "t": "Walk toward school without stopping",
+     "fb": "The flat part is a stop.",
+     "ok": false
+    },
+    {
+     "t": "Walk up a hill, stop, walk down",
+     "fb": "The graph shows distance from school, not height.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "Falls, then flat, then rises",
+     "r": "A falling distance means getting closer to school."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "e6-b-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A table of pairs",
+   "stem": "The table shows ages of students and the number of pets they have.\n\n| Age ¦ $12$ ¦ $13$ ¦ $13$ ¦ $14$ |\n| Pets ¦ $1$ ¦ $0$ ¦ $2$ ¦ $1$ |",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Is the number of pets a function of age? Explain.",
+     "sol": [
+      {
+       "w": "The input $13$ has outputs $0$ and $2$",
+       "r": "Look for a repeated input.",
+       "m": "M1"
+      },
+      {
+       "w": "No",
+       "r": "One input has two outputs.",
+       "m": "R1"
+      }
+     ],
+     "ans": "No"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Is age a function of the number of pets? Explain.",
+     "sol": [
+      {
+       "w": "Turn the table around: the input $1$ gives ages $12$ and $14$",
+       "r": "Now the number of pets is the input.",
+       "m": "M1"
+      },
+      {
+       "w": "No",
+       "r": "The input $1$ has two outputs.",
+       "m": "R1"
+      }
+     ],
+     "ans": "No"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "e6-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A candle",
+   "stem": "A candle is $30$ cm tall and burns $4$ cm each hour.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the height $h$ as a function of time $t$ in hours.",
+     "sol": [
+      {
+       "w": "$h = 30 - 4t$",
+       "r": "Start at $30$ and take away $4$ each hour.",
+       "m": "M1"
+      },
+      {
+       "w": "$h = -4t + 30$",
+       "r": "Write in slope-intercept form.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$h = -4t + 30$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "What inputs make sense in this story?",
+     "sol": [
+      {
+       "w": "$h = 0$ gives $t = 7.5$",
+       "r": "The candle cannot be shorter than $0$.",
+       "m": "M1"
+      },
+      {
+       "w": "$0 \\le t \\le 7.5$",
+       "r": "Time starts at $0$ and ends when the candle is gone.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$0 \\le t \\le 7.5$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "e6-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A square and its sides",
+   "stem": "The side of a square is $s$ cm.\n\n[[geo auto 160 150 | poly 0,0 5,0 5,5 0,5 | side 5,0 0,0 s]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the perimeter $P$ and the area $A$ as functions of $s$.",
+     "sol": [
+      {
+       "w": "$P = 4s$",
+       "r": "Add four equal sides.",
+       "m": "A1"
+      },
+      {
+       "w": "$A = s^2$",
+       "r": "Multiply side by side.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$P = 4s$, $A = s^2$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Which is linear? Show how you know using $s = 1, 2, 3$.",
+     "sol": [
+      {
+       "w": "$P = 4, 8, 12$ and $A = 1, 4, 9$",
+       "r": "Work out both for each side length.",
+       "m": "M1"
+      },
+      {
+       "w": "Only $P$ is linear",
+       "r": "$P$ goes up by $4$ each time, but $A$ does not go up by the same amount.",
+       "m": "R1"
+      }
+     ],
+     "ans": "the perimeter"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e6-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Sketch a story",
+   "stem": "A kite rises quickly for $2$ minutes, stays at the same height for $3$ minutes, then falls slowly for $5$ minutes.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Sketch a graph of the height against time.",
+     "sol": [
+      {
+       "w": "A steep rising part for $0 \\le t \\le 2$",
+       "r": "Rising quickly means a steep slope.",
+       "m": "A1"
+      },
+      {
+       "w": "A flat part for $2 \\le t \\le 5$",
+       "r": "Height does not change.",
+       "m": "A1"
+      },
+      {
+       "w": "[[plot 0 11 0 10 | seg 0,0 2,8 | seg 2,8 5,8 | seg 5,8 10,0 | noyt | xl time (min) | yl height]]",
+       "r": "A gentle falling part for $5 \\le t \\le 10$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "graph shown"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "On which part is the rate of change negative?",
+     "sol": [
+      {
+       "w": "From $5$ to $10$ minutes",
+       "r": "The graph falls there.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$5$ to $10$ minutes"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "e6-b-s-f5",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Two printers",
+   "stem": "Printer A prints $12$ pages each minute. Printer B is described by the table.\n\n| Time (min) ¦ $1$ ¦ $2$ ¦ $3$ |\n| Pages ¦ $20$ ¦ $30$ ¦ $40$ |",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write a function for each, with $p$ pages after $t$ minutes.",
+     "sol": [
+      {
+       "w": "$p_A = 12t$",
+       "r": "A constant $12$ pages each minute from $0$.",
+       "m": "A1"
+      },
+      {
+       "w": "$p_B = 10t + 10$",
+       "r": "The table goes up by $10$, and is $10$ at $t = 0$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$p_A = 12t$, $p_B = 10t + 10$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "After how many minutes have they printed the same number of pages?",
+     "sol": [
+      {
+       "w": "$12t = 10t + 10$",
+       "r": "Set the two equal.",
+       "m": "M1"
+      },
+      {
+       "w": "$t = 5$",
+       "r": "Solve $2t = 10$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$5$ minutes"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Are both functions linear and proportional? Explain.",
+     "sol": [
+      {
+       "w": "Both are linear",
+       "r": "Each goes up by the same amount each minute.",
+       "m": "A1"
+      },
+      {
+       "w": "Only $p_A$ is proportional",
+       "r": "$p_B$ is $10$ when $t = 0$.",
+       "m": "R1"
+      }
+     ],
+     "ans": "both linear; only A proportional"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    2,
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e6-b-s-f6",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A parking fee",
+   "stem": "A car park charges $20$ baht for any part of the first hour, then $20$ baht for each extra hour or part of an hour.\n\n[[plot 0 5 0 100 | seg 0,20 1,20 oc | seg 1,40 2,40 oc | seg 2,60 3,60 oc | seg 3,80 4,80 oc | xl time (hours) | yl fee (baht)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Is the fee a function of the time? Explain.",
+     "sol": [
+      {
+       "w": "Each time has one fee",
+       "r": "The graph never has two heights at one time.",
+       "m": "M1"
+      },
+      {
+       "w": "Yes",
+       "r": "Open and filled circles show which value is used at each hour.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Yes"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the fee for $2.5$ hours and for exactly $3$ hours.",
+     "sol": [
+      {
+       "w": "$2.5$ hours: $60$ baht",
+       "r": "$2.5$ is in the third hour.",
+       "m": "A1"
+      },
+      {
+       "w": "$3$ hours: $60$ baht",
+       "r": "The end at $3$ is included on the third step.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$60$ and $60$ baht"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Is the fee a linear function of time? Explain.",
+     "sol": [
+      {
+       "w": "The graph is made of flat steps",
+       "r": "A linear function is one straight line.",
+       "m": "M1"
+      },
+      {
+       "w": "No",
+       "r": "The fee does not change at a constant rate.",
+       "m": "R1"
+      }
+     ],
+     "ans": "No"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    1,
     4
    ],
    "calc": true

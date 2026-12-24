@@ -1,44 +1,105 @@
-@@shared 1 | set-fn-rule
-@@shared 2 | set-fn-model
-@@mcq 3 | Key idea
-Which rule is **not** linear?
-* $y = x^2 + 1$ :: The variable is squared.
-- $y = 4 - x$ :: Its graph is a line.
-- $y = \dfrac{x}{5}$ :: The slope is $\tfrac15$.
-- $y = 8$ :: A horizontal line is linear.
->> [[plot -3 3 -1 8 | fn x^2+1]] || The graph of y = x² + 1 is a curve, not a line.
->> Linear means $y = mx + b$ || Compare each rule with the form.
-@@mcq 4 | Conclusion
-A graph of distance from home against time is flat for a while. During that time the person is
+@@mcq 1 | Is it a function
+Which mapping is **not** a function?
 
-[[plot 0 10 0 10 | seg 0,1 3,6 | seg 3,6 6,6 | seg 6,6 9,3 | noxt | noyt | xl time | yl distance from home]]
+[[map 1 2 3 | 4 5 6 | 1>4 1>5 2>5 3>6 | Input ; Output]]
 
-* not moving :: The distance does not change.
-- walking home :: The distance would fall.
-- walking away :: The distance would rise.
-- speeding up :: The graph would curve.
->> A flat graph means no change || Read what the height shows.
-@@frq 3 | On-level | Test a table
-| $x$ ¦ 1 ¦ 2 ¦ 3 ¦ 4
-| $y$ ¦ 5 ¦ 9 ¦ 15 ¦ 23
+* This one, because the input $1$ has two outputs :: A function gives each input exactly one output.
+- This one, because $5$ is used twice :: Two inputs may share an output.
+- This one, because $6$ is bigger than $3$ :: Size does not matter.
+- It is a function :: Look at the input $1$.
+>> $1$ goes to $4$ and to $5$ || Check the arrows from each input.
+?? 4!=5
+@@mcq 2 | Read the rule
+A function has the rule $y = 3x - 4$. Which input gives the output $11$?
+* $5$ :: $3(5) - 4 = 11$.
+- $29$ :: That puts $11$ into the input place.
+- $\dfrac73$ :: Add $4$ to both sides first.
+- $15$ :: Divide by $3$ after adding $4$.
+>> $11 = 3x - 4$, so $x = 5$ || Set the output equal to $11$ and solve.
+?? 3*5-4==11
+@@shared 3 | a-linfn-m
+@@mcq 4 | Read a graph
+The graph shows the height of water in a bath. When is the water level going down?
 
-(a) [3] Is the function linear? Explain.
->> Differences $4, 6, 8$ || Subtract each output from the next. || M1
->> The differences are not equal || Compare the three differences. || A1
->> So it is not linear || State the conclusion with its reason. || R1
->> [[plot 0 5 0 26 | dots 1,5 2,9 3,15 4,23 | fd x^2+x+3]] || The points curve upward. They are not on one line.
-= Nonlinear
-?? [9-5,15-9,23-15]==[4,6,8]
-@@frq 1,2,4 | Advanced | A trip
-A car starts $30$ km from a city and drives toward it at $60$ km per hour.
-(a) [2] Write the distance $d$ from the city after $t$ hours.
->> Start $30$, rate $-60$ || Find the start value and the rate. || M1
->> $d = 30 - 60t$ || Write the rule. || A1
-= $d = 30 - 60t$
-?? near(30-60*0.25,15)
-(b) [2] Give the domain that makes sense.
->> The car arrives when $30 - 60t = 0$ || Find when the distance is zero. || M1
->> $0 \le t \le 0.5$ || Time runs until arrival. || A1
->> [[plot 0 0.8 0 40 | fn 30-60*x ; 0 0.5 | pt 0,30 ne (0, 30) | pt 0.5,0 ne (0.5, 0) | xl time (hours) | yl distance (km)]]
-= $0 \le t \le 0.5$
-?? near(30-60*0.5,0)
+[[plot 0 10 0 40 | seg 0,0 3,30 | seg 3,30 6,30 | seg 6,30 9,0 | xl time (min) | yl height (cm)]]
+
+* from $6$ to $9$ minutes :: The line goes down.
+- from $0$ to $3$ minutes :: The line goes up.
+- from $3$ to $6$ minutes :: The line is flat.
+- never :: The line goes down at the end.
+>> From $t = 6$ to $t = 9$ the graph falls || A falling line means a decreasing value.
+?? 30>0
+@@frq 1 | On-level | Ordered pairs
+A relation is $(2, 5)$, $(3, 7)$, $(4, 9)$, $(5, 11)$.
+(a) [2] Is it a function? Explain.
+>> Each input has one output || Check that no input is repeated with a different output. || M1
+>> Yes || $2$, $3$, $4$ and $5$ each appear once. || R1
+= Yes
+(b) [2] Add one ordered pair so that it is no longer a function.
+>> Use an input already there with a new output || A repeated input with two outputs breaks the rule. || M1
+>> For example, $(2, 8)$ || $2$ would then have outputs $5$ and $8$. || A1
+= For example, $(2, 8)$
+?? 8!=5
+@@frq 2 | On-level | Water tank
+A tank starts with $40$ liters and gains $15$ liters each minute.
+(a) [2] Write the volume $V$ as a function of the time $t$ in minutes.
+>> $V = 40 + 15t$ || Start at $40$ and add $15$ for each minute. || M1
+>> $V = 15t + 40$ || Write in slope-intercept form. || A1
+= $V = 15t + 40$
+(b) [2] When is the volume $160$ liters?
+>> $160 = 15t + 40$ || Set $V = 160$. || M1
+>> $t = 8$ minutes || Divide to solve the equation. || A1
+= $8$ minutes
+?? 15*8+40==160
+@@shared 3 | a-linfn-f
+@@frq 4 | On-level | A bike ride
+The graph shows Nok's distance from home.
+
+[[plot 0 14 0 8 | seg 0,0 4,6 | seg 4,6 7,6 | seg 7,6 13,0 | @ 4,6 7,6 13,0 | xl time (min) | yl distance (km)]]
+
+(a) [2] Find Nok's speed on the way out, in km per minute.
+>> $\dfrac{6 - 0}{4 - 0}$ || Find the slope of the first part. || M1
+>> $1.5$ km per minute || Work out the value. || A1
+= $1.5$
+?? R(6,4)==R(3,2)
+(b) [2] Describe what happens from $4$ to $7$ and from $7$ to $13$ minutes.
+>> Nok stops for $3$ minutes || The graph is flat. || A1
+>> Nok rides home more slowly, at $1$ km per minute || The graph falls $6$ km in $6$ minutes. || A1
+= stops, then rides home
+?? R(6,13-7)==1
+@@frq 2,3 | Multistage | Choose a plan
+Gym A charges $500$ baht to join and $100$ baht a visit. Gym B charges $150$ baht a visit with no joining fee.
+(a) [2] Write the cost $C$ of each as a function of the number of visits $v$.
+>> $C_A = 100v + 500$ || Joining fee plus the visits. || A1
+>> $C_B = 150v$ || Visits only. || A1
+= $C_A = 100v + 500$, $C_B = 150v$
+(b) [2] For how many visits do they cost the same?
+>> $100v + 500 = 150v$ || Set the costs equal. || M1
+>> $v = 10$ || Solve $50v = 500$. || A1
+= $10$ visits
+?? 100*10+500==150*10
+(c) [2] Both functions are linear. Which one is also proportional? Explain.
+>> $C_B = 150v$ passes through $(0, 0)$ || A proportional function has no fixed part. || M1
+>> Only gym B || $C_A$ is $500$ when $v = 0$. || R1
+= Gym B
+?? 150*0==0 and 100*0+500!=0
+@@frq 1,4 | Multistage | A falling temperature
+The temperature of a cup of tea is recorded.
+
+| Time (min) ¦ $0$ ¦ $5$ ¦ $10$ ¦ $15$ |
+| Temperature (°C) ¦ $90$ ¦ $65$ ¦ $50$ ¦ $40$ |
+
+(a) [2] Is the temperature a function of the time? Explain.
+>> Each time has one temperature || A thermometer reads one value at a time. || M1
+>> Yes || No input has two outputs. || R1
+= Yes
+(b) [2] Describe how the temperature changes over time.
+>> It decreases || The values go down. || A1
+>> It falls more slowly as time passes || The falls are $25$, $15$ and $10$. || A1
+= decreasing, more slowly
+?? (90-65, 65-50, 50-40)==(25,15,10)
+(c) [2] Is the function linear? Explain.
+>> Changes over equal times are $-25$, $-15$, $-10$ || Compare the changes. || M1
+>> No || The changes are not equal. || R1
+= No
+?? -25!=-15

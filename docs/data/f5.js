@@ -1603,36 +1603,36 @@ window.UNITS.f5={
  ],
  "set": [
   {
-   "id": "f5-s-m1",
+   "id": "f5-a-s-m1",
    "type": "mcq",
-   "kind": "Definition",
-   "stem": "Which set of pairs is **not** a function?",
+   "kind": "Range",
+   "stem": "The graph of a function is shown. What is its range?\n\n[[plot -4 6 -3 6 | grid | seg -2,-1 4,5 cc | @ -2,-1 4,5]]",
    "opts": [
     {
-     "t": "$(1, 4), (2, 4), (3, 4)$",
-     "fb": "Outputs may repeat.",
+     "t": "$-2 \\le x \\le 4$",
+     "fb": "That is the domain.",
      "ok": false
     },
     {
-     "t": "$(5, 2), (6, 2), (7, 9)$",
-     "fb": "Each input has one output.",
-     "ok": false
-    },
-    {
-     "t": "$(2, 5), (2, 6), (3, 7)$",
-     "fb": "The input $2$ has two outputs.",
+     "t": "$-1 \\le y \\le 5$",
+     "fb": "The $y$ values go from $-1$ to $5$.",
      "ok": true
     },
     {
-     "t": "$(0, 0), (1, 1), (2, 4)$",
-     "fb": "Each input has one output.",
+     "t": "$-1 \\le x \\le 5$",
+     "fb": "The range uses $y$ values.",
+     "ok": false
+    },
+    {
+     "t": "$y \\ge -1$",
+     "fb": "The graph stops at $y = 5$.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "w": "Each input needs exactly one output",
-     "r": "Look for a repeated input."
+     "w": "Lowest point has $y = -1$, highest has $y = 5$",
+     "r": "Read the $y$ values at the ends of the segment."
     }
    ],
    "marks": 1,
@@ -1642,90 +1642,36 @@ window.UNITS.f5={
    "calc": true
   },
   {
-   "id": "f5-s-f1",
-   "type": "frq",
-   "level": "On-level",
-   "title": "A linear model",
-   "stem": "A candle is $24$ cm tall. It burns down $1.5$ cm every hour.",
-   "parts": [
-    {
-     "label": "a",
-     "marks": 2,
-     "text": "Write its height $h$ as a function of the time $t$ in hours.",
-     "sol": [
-      {
-       "w": "Start $24$, rate $-1.5$",
-       "r": "Find the start value and the rate.",
-       "m": "M1"
-      },
-      {
-       "w": "$h = 24 - 1.5t$",
-       "r": "Write the linear rule.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$h = 24 - 1.5t$"
-    },
-    {
-     "label": "b",
-     "marks": 2,
-     "text": "When is the candle $9$ cm tall?",
-     "sol": [
-      {
-       "w": "$9 = 24 - 1.5t$",
-       "r": "Put the height into the rule.",
-       "m": "M1"
-      },
-      {
-       "w": "$t = 10$ hours",
-       "r": "Solve for the time.",
-       "m": "A1"
-      },
-      {
-       "f": "[[plot 0 18 0 28 | fn 24-1.5*x ; 0 16 | ha 9 | pt 10,9 ne (10, 9) | xl time (hours) | yl height (cm)]]",
-       "c": ""
-      }
-     ],
-     "ans": "$10$ hours"
-    }
-   ],
-   "marks": 4,
-   "pages": [
-    4
-   ],
-   "calc": true
-  },
-  {
-   "id": "f5-s-m2",
+   "id": "f5-a-s-m2",
    "type": "mcq",
-   "kind": "Key idea",
-   "stem": "Which situation has a discrete domain?",
+   "kind": "Discrete or continuous",
+   "stem": "Which function has a discrete domain?",
    "opts": [
     {
-     "t": "the number of tickets sold",
-     "fb": "Only whole numbers make sense.",
+     "t": "cost of $n$ movie tickets",
+     "fb": "You can only buy a whole number of tickets.",
      "ok": true
     },
     {
-     "t": "the time of a race",
-     "fb": "Any value in an interval works.",
+     "t": "height of a plant after $d$ days, measured at any time",
+     "fb": "Time can be any value.",
      "ok": false
     },
     {
-     "t": "the mass of water in a tank",
-     "fb": "Any amount is possible.",
+     "t": "volume of water after $t$ seconds",
+     "fb": "Time can be any value.",
      "ok": false
     },
     {
-     "t": "the height of a growing plant",
-     "fb": "Height changes smoothly.",
+     "t": "distance run after $t$ minutes",
+     "fb": "Time can be any value.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "w": "Counting gives separate values",
-     "r": "Ask if values between are possible."
+     "w": "Ticket numbers are $0, 1, 2, \\ldots$",
+     "r": "A discrete domain has separate values only."
     }
    ],
    "marks": 1,
@@ -1735,40 +1681,114 @@ window.UNITS.f5={
    "calc": true
   },
   {
-   "id": "f5-s-m3",
+   "id": "f5-a-s-m3",
    "type": "mcq",
-   "kind": "Common mistake",
-   "stem": "A table has $x = 1, 2, 4$ and $y = 3, 5, 9$. A student says it is not linear because the $y$ differences are $2$ and $4$. What is right?",
+   "kind": "Evaluate",
+   "stem": "If $f(x) = 3x - 7$, what is $f(-2)$?",
    "opts": [
     {
-     "t": "It is linear: the rate is $2$ each time",
-     "fb": "Divide each difference by the change in $x$.",
+     "t": "$-15$",
+     "fb": "Multiply before subtracting.",
+     "ok": false
+    },
+    {
+     "t": "$-1$",
+     "fb": "That is $-6 + 5$.",
+     "ok": false
+    },
+    {
+     "t": "$-13$",
+     "fb": "$3(-2) - 7 = -13$.",
      "ok": true
     },
     {
-     "t": "The data cannot be compared",
-     "fb": "Rates of change can be.",
-     "ok": false
-    },
-    {
-     "t": "The rate is $4$",
-     "fb": "Divide $4$ by $2$.",
-     "ok": false
-    },
-    {
-     "t": "It is not linear",
-     "fb": "The $x$ steps are unequal, so differences are not enough.",
+     "t": "$1$",
+     "fb": "Watch the sign of $3(-2)$.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "f": "[[plot 0 6 0 12 | dots 1,3 2,5 4,9 | dash 2,1]]",
-     "c": "The three points are on one line."
+     "w": "$f(-2) = 3(-2) - 7 = -13$",
+     "r": "Put $-2$ in place of $x$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-a-s-m4",
+   "type": "mcq",
+   "kind": "Pattern to rule",
+   "stem": "The pattern $5, 9, 13, 17$ for $x = 1, 2, 3, 4$ is given by",
+   "opts": [
+    {
+     "t": "$y = 4x + 5$",
+     "fb": "This gives $9$ when $x = 1$.",
+     "ok": false
     },
     {
-     "w": "$\\dfrac{5-3}{2-1} = 2$ and $\\dfrac{9-5}{4-2} = 2$",
-     "r": "Compare the rates of change."
+     "t": "$y = 5x$",
+     "fb": "This gives $10$ when $x = 2$.",
+     "ok": false
+    },
+    {
+     "t": "$y = x + 4$",
+     "fb": "This goes up by $1$ each time.",
+     "ok": false
+    },
+    {
+     "t": "$y = 4x + 1$",
+     "fb": "It goes up by $4$, and $y = 5$ when $x = 1$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "Change $4$, and $4(1) + 1 = 5$",
+     "r": "The rate of change is the slope. Then find the start value."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-a-s-m5",
+   "type": "mcq",
+   "kind": "Which is linear",
+   "stem": "Which equation is a linear function?",
+   "opts": [
+    {
+     "t": "$y = \\dfrac{6}{x}$",
+     "fb": "$x$ is in the bottom of a fraction.",
+     "ok": false
+    },
+    {
+     "t": "$y = x^2 + 1$",
+     "fb": "The power of $x$ is $2$.",
+     "ok": false
+    },
+    {
+     "t": "$xy = 4$",
+     "fb": "This gives $y = \\dfrac4x$.",
+     "ok": false
+    },
+    {
+     "t": "$y = 7 - \\dfrac{x}{3}$",
+     "fb": "It can be written as $y = -\\dfrac13 x + 7$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$y = 7 - \\dfrac x3 = -\\dfrac13 x + 7$",
+     "r": "A linear function can be written as $y = mx + b$."
     }
    ],
    "marks": 1,
@@ -1778,66 +1798,300 @@ window.UNITS.f5={
    "calc": true
   },
   {
-   "id": "f5-s-f2",
+   "id": "f5-a-s-m6",
+   "type": "mcq",
+   "kind": "Common difference",
+   "stem": "Which sequence is arithmetic?",
+   "opts": [
+    {
+     "t": "$1, 1, 2, 3$",
+     "fb": "The differences are $0, 1, 1$.",
+     "ok": false
+    },
+    {
+     "t": "$10, 7, 4, 1$",
+     "fb": "It goes down by $3$ each time.",
+     "ok": true
+    },
+    {
+     "t": "$1, 4, 9, 16$",
+     "fb": "The differences are not equal.",
+     "ok": false
+    },
+    {
+     "t": "$2, 4, 8, 16$",
+     "fb": "It doubles each time.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$7 - 10 = 4 - 7 = 1 - 4 = -3$",
+     "r": "An arithmetic sequence has a common difference."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-a-s-f1",
    "type": "frq",
    "level": "On-level",
-   "title": "Function notation",
-   "stem": "Let $g(x) = 5 - 2x$ with domain $-1 \\le x \\le 4$.",
+   "title": "Domain and range",
+   "stem": "The function $y = 2x + 1$ has domain $-3, 0, 2$.",
    "parts": [
     {
      "label": "a",
      "marks": 2,
-     "text": "Find $g(-1)$ and $g(4)$.",
+     "text": "Find the range.",
      "sol": [
       {
-       "w": "$g(-1) = 7$",
-       "r": "Put $-1$ into the rule.",
-       "m": "A1"
+       "w": "$2(-3) + 1 = -5$, $2(0) + 1 = 1$, $2(2) + 1 = 5$",
+       "r": "Put each input into the rule.",
+       "m": "M1"
       },
       {
-       "w": "$g(4) = -3$",
-       "r": "Put $4$ into the rule.",
+       "w": "range $-5, 1, 5$",
+       "r": "List the outputs.",
        "m": "A1"
-      },
-      {
-       "f": "[[plot -3 6 -5 9 | grid | seg -1,7 4,-3 cc | tag -1,7 w (−1, 7) | tag 4,-3 w (4, −3)]]",
-       "c": ""
       }
      ],
-     "ans": "$7$ and $-3$"
+     "ans": "$-5, 1, 5$"
     },
     {
      "label": "b",
      "marks": 2,
-     "text": "State the range.",
+     "text": "Find the input that gives the output $11$.",
      "sol": [
       {
-       "w": "The graph falls from $7$ to $-3$",
-       "r": "Use the end values.",
+       "w": "$2x + 1 = 11$",
+       "r": "Set the output equal to $11$.",
        "m": "M1"
       },
       {
-       "w": "$-3 \\le g(x) \\le 7$",
-       "r": "Write the range.",
+       "w": "$x = 5$",
+       "r": "Solve the equation.",
        "m": "A1"
       }
      ],
-     "ans": "$-3 \\le g(x) \\le 7$"
+     "ans": "$x = 5$"
     }
    ],
    "marks": 4,
    "pages": [
-    1,
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-a-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Water or cups",
+   "stem": "A tap fills a bucket at $3$ liters each minute, up to $12$ liters.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the function and its domain.",
+     "sol": [
+      {
+       "w": "$V = 3t$",
+       "r": "$3$ liters for each minute.",
+       "m": "M1"
+      },
+      {
+       "w": "$0 \\le t \\le 4$",
+       "r": "The bucket is full after $4$ minutes.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$V = 3t$, $0 \\le t \\le 4$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Is the domain discrete or continuous? Explain.",
+     "sol": [
+      {
+       "w": "Continuous",
+       "r": "Time can take any value from $0$ to $4$.",
+       "m": "A1"
+      },
+      {
+       "w": "The graph is a segment, not separate points",
+       "r": "Fractions of a minute make sense.",
+       "m": "R1"
+      }
+     ],
+     "ans": "continuous"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-a-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Use function notation",
+   "stem": "$f(x) = -2x + 9$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find $f(4)$ and $f(-1)$.",
+     "sol": [
+      {
+       "w": "$f(4) = -2(4) + 9 = 1$",
+       "r": "Substitute $x = 4$.",
+       "m": "A1"
+      },
+      {
+       "w": "$f(-1) = -2(-1) + 9 = 11$",
+       "r": "Substitute $x = -1$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$1$ and $11$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Solve $f(x) = -5$.",
+     "sol": [
+      {
+       "w": "$-2x + 9 = -5$",
+       "r": "Set the rule equal to $-5$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 7$",
+       "r": "Subtract $9$, then divide by $-2$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 7$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
     3
    ],
    "calc": true
   },
   {
-   "id": "f5-s-f3",
+   "id": "f5-a-s-f4",
    "type": "frq",
-   "level": "Advanced",
+   "level": "On-level",
+   "title": "Tile pattern",
+   "stem": "A pattern uses $7$ tiles in step $1$, $10$ in step $2$ and $13$ in step $3$.\n\n[[plot 0 6 0 24 | dots 1,7 2,10 3,13 | xl step n | yl tiles T]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write a function for the tiles $T$ in step $n$.",
+     "sol": [
+      {
+       "w": "The number goes up by $3$ each step, so $T = 3n + b$",
+       "r": "Find the rate of change.",
+       "m": "M1"
+      },
+      {
+       "w": "$T = 3n + 4$",
+       "r": "Use $7 = 3(1) + b$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$T = 3n + 4$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Which step uses $40$ tiles?",
+     "sol": [
+      {
+       "w": "$3n + 4 = 40$",
+       "r": "Set $T = 40$.",
+       "m": "M1"
+      },
+      {
+       "w": "$n = 12$",
+       "r": "Solve the equation.",
+       "m": "A1"
+      }
+     ],
+     "ans": "step $12$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-a-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Two functions",
+   "stem": "Function $A$ is $y = 4x - 1$. Function $B$ is given by the table.\n\n| $x$ ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$ |\n| $y$ ¦ $1$ ¦ $2$ ¦ $5$ ¦ $10$ |",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Is function $B$ linear? Explain.",
+     "sol": [
+      {
+       "w": "The changes in $y$ are $1$, $3$, $5$",
+       "r": "Subtract neighboring values.",
+       "m": "M1"
+      },
+      {
+       "w": "No",
+       "r": "The change is not the same each time.",
+       "m": "R1"
+      }
+     ],
+     "ans": "No"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Which function is greater when $x = 3$, and by how much?",
+     "sol": [
+      {
+       "w": "$A$: $4(3) - 1 = 11$. $B$: $10$.",
+       "r": "Find both values at $x = 3$.",
+       "m": "M1"
+      },
+      {
+       "w": "$A$, by $1$",
+       "r": "Subtract.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$A$, by $1$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-a-s-f6",
+   "type": "frq",
+   "level": "On-level",
    "title": "A sequence",
-   "stem": "An arithmetic sequence starts $7, 12, 17, \\ldots$",
+   "stem": "An arithmetic sequence starts $6, 11, 16, 21, \\ldots$",
    "parts": [
     {
      "label": "a",
@@ -1845,40 +2099,852 @@ window.UNITS.f5={
      "text": "Write a rule for the $n$th term.",
      "sol": [
       {
-       "w": "$a_n = 7 + 5(n - 1)$",
-       "r": "Use the first term and the difference.",
+       "w": "$a_n = a_1 + (n - 1)d$ with $a_1 = 6$, $d = 5$",
+       "r": "Use the arithmetic sequence formula.",
        "m": "M1"
       },
       {
-       "w": "$a_n = 5n + 2$",
-       "r": "Simplify the rule.",
+       "w": "$a_n = 5n + 1$",
+       "r": "Multiply out and collect $6 + 5(n - 1)$.",
        "m": "A1"
       }
      ],
-     "ans": "$a_n = 5n + 2$"
+     "ans": "$a_n = 5n + 1$"
     },
     {
      "label": "b",
      "marks": 2,
-     "text": "Which term equals $97$?",
+     "text": "Find the $30$th term.",
      "sol": [
       {
-       "w": "$5n + 2 = 97$",
-       "r": "Set the rule equal to the value.",
+       "w": "$a_{30} = 5(30) + 1$",
+       "r": "Put $n = 30$.",
        "m": "M1"
       },
       {
-       "w": "$n = 19$",
-       "r": "Solve for the term number.",
+       "w": "$151$",
+       "r": "Work out the value.",
        "m": "A1"
       }
      ],
-     "ans": "$19$"
+     "ans": "$151$"
     }
    ],
    "marks": 4,
    "pages": [
     6
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-a-s-f7",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A function on a graph",
+   "stem": "The function $f$ is shown.\n\n[[plot -3 6 -4 6 | grid | seg -2,5 4,-1 cc | @ -2,5 4,-1]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the domain and range.",
+     "sol": [
+      {
+       "w": "Domain $-2 \\le x \\le 4$",
+       "r": "Read the $x$ values at the ends.",
+       "m": "A1"
+      },
+      {
+       "w": "Range $-1 \\le y \\le 5$",
+       "r": "Read the $y$ values at the ends.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$-2 \\le x \\le 4$, $-1 \\le y \\le 5$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Write $f(x)$ in the form $mx + b$.",
+     "sol": [
+      {
+       "w": "$m = \\dfrac{-1 - 5}{4 - (-2)} = -1$",
+       "r": "Use the two ends.",
+       "m": "M1"
+      },
+      {
+       "w": "$f(x) = -x + 3$",
+       "r": "Put $(-2, 5)$ into $y = -x + b$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$f(x) = -x + 3$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "For which $x$ is $f(x) = 0$, and is $x = 5$ allowed?",
+     "sol": [
+      {
+       "w": "$x = 3$",
+       "r": "Solve $-x + 3 = 0$.",
+       "m": "A1"
+      },
+      {
+       "w": "$x = 5$ is not in the domain",
+       "r": "The segment stops at $x = 4$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 3$; no"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    1,
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-a-s-f8",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Rows of seats",
+   "stem": "A hall has $14$ seats in the first row and $3$ more seats in each row after that.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write a function for the seats $s$ in row $n$.",
+     "sol": [
+      {
+       "w": "$s = 14 + 3(n - 1)$",
+       "r": "Start with $14$ and add $3$ for each row after the first.",
+       "m": "M1"
+      },
+      {
+       "w": "$s = 3n + 11$",
+       "r": "Multiply out and collect the terms.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$s = 3n + 11$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Which row has $50$ seats?",
+     "sol": [
+      {
+       "w": "$3n + 11 = 50$",
+       "r": "Set $s = 50$.",
+       "m": "M1"
+      },
+      {
+       "w": "$n = 13$",
+       "r": "Solve the equation.",
+       "m": "A1"
+      }
+     ],
+     "ans": "row $13$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Is the number of seats a linear function of the row number? Is the domain discrete?",
+     "sol": [
+      {
+       "w": "Linear, because it goes up by $3$ each row",
+       "r": "A constant change means linear.",
+       "m": "A1"
+      },
+      {
+       "w": "Discrete, because $n$ is a whole number",
+       "r": "There is no row $1.5$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "linear and discrete"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    6,
+    4
+   ],
+   "calc": true
+  }
+ ],
+ "setb": [
+  {
+   "id": "f5-b-s-m1",
+   "type": "mcq",
+   "kind": "Domain",
+   "stem": "The function $y = x^2$ takes only the inputs $-2, -1, 0, 1, 2$. Its range is",
+   "opts": [
+    {
+     "t": "$-4, -1, 0, 1, 4$",
+     "fb": "Squares are never negative.",
+     "ok": false
+    },
+    {
+     "t": "$0, 1, 4$",
+     "fb": "Each output is listed once.",
+     "ok": true
+    },
+    {
+     "t": "$0 \\le y \\le 4$",
+     "fb": "Only five inputs are used.",
+     "ok": false
+    },
+    {
+     "t": "$-2, -1, 0, 1, 2$",
+     "fb": "That is the domain.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$(-2)^2 = 4$, $(-1)^2 = 1$, $0^2 = 0$",
+     "r": "Square each input, and write each value once."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-b-s-m2",
+   "type": "mcq",
+   "kind": "Graph type",
+   "stem": "Which graph should be drawn as separate points?",
+   "opts": [
+    {
+     "t": "the temperature over a day",
+     "fb": "Time is continuous.",
+     "ok": false
+    },
+    {
+     "t": "the number of eggs in $n$ boxes",
+     "fb": "Only whole boxes exist.",
+     "ok": true
+    },
+    {
+     "t": "the distance walked in $t$ seconds",
+     "fb": "Time is continuous.",
+     "ok": false
+    },
+    {
+     "t": "the height of a balloon over time",
+     "fb": "Time is continuous.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$n = 0, 1, 2, \\ldots$ only",
+     "r": "Separate points show a discrete domain."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-b-s-m3",
+   "type": "mcq",
+   "kind": "Find the input",
+   "stem": "If $g(x) = \\dfrac{x}{2} + 5$ and $g(x) = 9$, then $x$ is",
+   "opts": [
+    {
+     "t": "$28$",
+     "fb": "Subtract $5$ before doubling.",
+     "ok": false
+    },
+    {
+     "t": "$8$",
+     "fb": "$\\dfrac{8}{2} + 5 = 9$.",
+     "ok": true
+    },
+    {
+     "t": "$9.5$",
+     "fb": "That is $g(9)$.",
+     "ok": false
+    },
+    {
+     "t": "$2$",
+     "fb": "$\\dfrac x2 = 4$, so $x = 8$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$\\dfrac x2 = 4$, so $x = 8$",
+     "r": "Set the rule equal to $9$ and solve."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-b-s-m4",
+   "type": "mcq",
+   "kind": "Table to rule",
+   "stem": "Which rule fits the table?\n\n| $x$ ¦ $0$ ¦ $2$ ¦ $4$ |\n| $y$ ¦ $12$ ¦ $8$ ¦ $4$ |",
+   "opts": [
+    {
+     "t": "$y = -4x + 12$",
+     "fb": "The change is $4$ for every $2$ in $x$, so the slope is $-2$.",
+     "ok": false
+    },
+    {
+     "t": "$y = 2x + 12$",
+     "fb": "$y$ is going down.",
+     "ok": false
+    },
+    {
+     "t": "$y = -2x + 12$",
+     "fb": "$y$ falls $4$ when $x$ rises $2$.",
+     "ok": true
+    },
+    {
+     "t": "$y = 12x - 2$",
+     "fb": "This gives $-2$ when $x = 0$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$m = \\dfrac{8 - 12}{2} = -2$ and $b = 12$",
+     "r": "Divide the change in $y$ by the change in $x$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-b-s-m5",
+   "type": "mcq",
+   "kind": "From a table",
+   "stem": "Which table shows a function that is **not** linear?\n\n| Table ¦ $x = 1$ ¦ $x = 2$ ¦ $x = 3$ ¦ $x = 4$ |\n| P ¦ $3$ ¦ $6$ ¦ $12$ ¦ $24$ |\n| Q ¦ $9$ ¦ $7$ ¦ $5$ ¦ $3$ |\n| R ¦ $4$ ¦ $4$ ¦ $4$ ¦ $4$ |\n| S ¦ $2$ ¦ $7$ ¦ $12$ ¦ $17$ |",
+   "opts": [
+    {
+     "t": "R",
+     "fb": "A constant function is linear.",
+     "ok": false
+    },
+    {
+     "t": "S",
+     "fb": "$y$ goes up by $5$ each time.",
+     "ok": false
+    },
+    {
+     "t": "P",
+     "fb": "The changes are $3$, $6$, $12$, which are not equal.",
+     "ok": true
+    },
+    {
+     "t": "Q",
+     "fb": "$y$ goes down by $2$ each time.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$6 - 3 = 3$, $12 - 6 = 6$",
+     "r": "A linear function changes by the same amount for each equal step in $x$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-b-s-m6",
+   "type": "mcq",
+   "kind": "Term",
+   "stem": "An arithmetic sequence has first term $20$ and common difference $-4$. The $6$th term is",
+   "opts": [
+    {
+     "t": "$-4$",
+     "fb": "Only five differences are added to the first term.",
+     "ok": false
+    },
+    {
+     "t": "$4$",
+     "fb": "That is the $5$th term.",
+     "ok": false
+    },
+    {
+     "t": "$44$",
+     "fb": "The difference is negative.",
+     "ok": false
+    },
+    {
+     "t": "$0$",
+     "fb": "$20 + 5(-4) = 0$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$a_6 = 20 + (6 - 1)(-4) = 0$",
+     "r": "Add $d$ five times to $a_1$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-b-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "From the range",
+   "stem": "The function $y = 3x - 2$ has range $-8, 1, 13$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the domain.",
+     "sol": [
+      {
+       "w": "Solve $3x - 2 = -8$, $1$ and $13$",
+       "r": "Set the rule equal to each output.",
+       "m": "M1"
+      },
+      {
+       "w": "$-2, 1, 5$",
+       "r": "Solve each equation.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$-2, 1, 5$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Is $3x - 2 = 7$ possible for this domain?",
+     "sol": [
+      {
+       "w": "$3x - 2 = 7$ gives $x = 3$",
+       "r": "Solve the equation.",
+       "m": "M1"
+      },
+      {
+       "w": "No",
+       "r": "$3$ is not in the domain.",
+       "m": "R1"
+      }
+     ],
+     "ans": "No"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Buying pens",
+   "stem": "Each pen costs $15$ baht and you have $80$ baht.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the cost function and its domain.",
+     "sol": [
+      {
+       "w": "$C = 15n$",
+       "r": "$15$ baht for each pen.",
+       "m": "M1"
+      },
+      {
+       "w": "$n = 0, 1, 2, 3, 4, 5$",
+       "r": "Six pens would cost $90$ baht.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$C = 15n$; $n = 0$ to $5$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Is the domain discrete or continuous? Explain.",
+     "sol": [
+      {
+       "w": "Discrete",
+       "r": "Only whole pens can be bought.",
+       "m": "A1"
+      },
+      {
+       "w": "The graph is six separate points",
+       "r": "There is no $2.5$ pens.",
+       "m": "R1"
+      }
+     ],
+     "ans": "discrete"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Two functions",
+   "stem": "$p(x) = 4x - 3$ and $q(x) = -x + 12$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find $p(2) + q(2)$.",
+     "sol": [
+      {
+       "w": "$p(2) = 5$ and $q(2) = 10$",
+       "r": "Substitute $x = 2$ into both.",
+       "m": "M1"
+      },
+      {
+       "w": "$15$",
+       "r": "Add the values.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$15$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Solve $p(x) = q(x)$.",
+     "sol": [
+      {
+       "w": "$4x - 3 = -x + 12$",
+       "r": "Set the rules equal.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 3$",
+       "r": "Add $x$, add $3$, divide by $5$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 3$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Saving table",
+   "stem": "A table shows savings of $250$, $400$ and $550$ baht after $1$, $2$ and $3$ weeks.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write a function for the savings $S$ after $w$ weeks.",
+     "sol": [
+      {
+       "w": "The savings rise $150$ each week, so $S = 150w + b$",
+       "r": "Find the rate of change.",
+       "m": "M1"
+      },
+      {
+       "w": "$S = 150w + 100$",
+       "r": "Use $250 = 150(1) + b$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$S = 150w + 100$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "How much was there at the start, and after $10$ weeks?",
+     "sol": [
+      {
+       "w": "Start: $100$ baht",
+       "r": "Put $w = 0$.",
+       "m": "A1"
+      },
+      {
+       "w": "$150(10) + 100 = 1600$ baht",
+       "r": "Put $w = 10$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$100$ baht; $1600$ baht"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-b-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A square and its sides",
+   "stem": "The side of a square is $s$ cm.\n\n[[geo auto 160 150 | poly 0,0 5,0 5,5 0,5 | side 5,0 0,0 s]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the perimeter $P$ and the area $A$ as functions of $s$.",
+     "sol": [
+      {
+       "w": "$P = 4s$",
+       "r": "Add four equal sides.",
+       "m": "A1"
+      },
+      {
+       "w": "$A = s^2$",
+       "r": "Multiply side by side.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$P = 4s$, $A = s^2$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Which is linear? Show how you know using $s = 1, 2, 3$.",
+     "sol": [
+      {
+       "w": "$P = 4, 8, 12$ and $A = 1, 4, 9$",
+       "r": "Work out both for each side length.",
+       "m": "M1"
+      },
+      {
+       "w": "Only $P$ is linear",
+       "r": "$P$ goes up by $4$ each time, but $A$ does not go up by the same amount.",
+       "m": "R1"
+      }
+     ],
+     "ans": "the perimeter"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-b-s-f6",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A missing term",
+   "stem": "An arithmetic sequence has $a_3 = 17$ and $a_7 = 41$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the common difference.",
+     "sol": [
+      {
+       "w": "$41 - 17 = 4d$",
+       "r": "There are four steps from the $3$rd term to the $7$th.",
+       "m": "M1"
+      },
+      {
+       "w": "$d = 6$",
+       "r": "Divide by $4$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$d = 6$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the first term and a rule for $a_n$.",
+     "sol": [
+      {
+       "w": "$a_1 = 17 - 2(6) = 5$",
+       "r": "Go back two steps from $a_3$.",
+       "m": "M1"
+      },
+      {
+       "w": "$a_n = 6n - 1$",
+       "r": "Multiply out and collect $5 + 6(n - 1)$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$a_1 = 5$, $a_n = 6n - 1$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-b-s-f7",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Machine",
+   "stem": "A machine has the rule $f(x) = 10 - 2x$ with domain $0 \\le x \\le 5$.\n\n[[plot -1 7 -2 12 | grid | seg 0,10 5,0 cc | @ 0,10 5,0]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the range.",
+     "sol": [
+      {
+       "w": "$f(0) = 10$ and $f(5) = 0$",
+       "r": "Find the values at the ends.",
+       "m": "M1"
+      },
+      {
+       "w": "$0 \\le y \\le 10$",
+       "r": "The line falls, so these are the limits.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$0 \\le y \\le 10$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Solve $f(x) = 4$.",
+     "sol": [
+      {
+       "w": "$10 - 2x = 4$",
+       "r": "Set the rule equal to $4$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 3$",
+       "r": "Solve the equation.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 3$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "For which $x$ is $f(x) > 6$?",
+     "sol": [
+      {
+       "w": "$10 - 2x > 6$ gives $x < 2$",
+       "r": "Subtract $10$, then divide by $-2$ and turn the sign.",
+       "m": "M1"
+      },
+      {
+       "w": "$0 \\le x < 2$",
+       "r": "Keep the domain.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$0 \\le x < 2$"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    1,
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-b-s-f8",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Matchstick squares",
+   "stem": "A row of squares is made from matches: $4$ for one square, $7$ for two, $10$ for three.\n\n[[geo auto 260 90 | poly 0,0 3,0 3,3 0,3 | poly 3,0 6,0 6,3 3,3 | poly 6,0 9,0 9,3 6,3]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write a function for the matches $m$ for $s$ squares.",
+     "sol": [
+      {
+       "w": "Each new square needs $3$ more",
+       "r": "Find the common difference.",
+       "m": "M1"
+      },
+      {
+       "w": "$m = 3s + 1$",
+       "r": "Use $4 = 3(1) + 1$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$m = 3s + 1$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "How many squares can be made with $100$ matches?",
+     "sol": [
+      {
+       "w": "$3s + 1 = 100$",
+       "r": "Set $m = 100$.",
+       "m": "M1"
+      },
+      {
+       "w": "$s = 33$",
+       "r": "Solve the equation.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$33$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "How many matches are left over if $150$ are used to make as many squares as possible?",
+     "sol": [
+      {
+       "w": "$3s + 1 \\le 150$ gives $s \\le 49.\\overline6$",
+       "r": "Solve the inequality.",
+       "m": "M1"
+      },
+      {
+       "w": "$49$ squares use $148$, leaving $2$",
+       "r": "Use a whole number of squares.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$2$"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    6,
+    4
    ],
    "calc": true
   }

@@ -1,43 +1,143 @@
-@@shared 1 | set-fn-rule
-@@shared 4 | set-fn-model
-@@mcq 2 | Key idea
-Which situation has a discrete domain?
-* the number of tickets sold :: Only whole numbers make sense.
-- the height of a growing plant :: Height changes smoothly.
-- the time of a race :: Any value in an interval works.
-- the mass of water in a tank :: Any amount is possible.
->> Counting gives separate values || Ask if values between are possible.
-@@mcq 5 | Common mistake
-A table has $x = 1, 2, 4$ and $y = 3, 5, 9$. A student says it is not linear because the $y$ differences are $2$ and $4$. What is right?
-* It is linear: the rate is $2$ each time :: Divide each difference by the change in $x$.
-- It is not linear :: The $x$ steps are unequal, so differences are not enough.
-- The rate is $4$ :: Divide $4$ by $2$.
-- The data cannot be compared :: Rates of change can be.
->> [[plot 0 6 0 12 | dots 1,3 2,5 4,9 | dash 2,1]] || The three points are on one line.
->> $\dfrac{5-3}{2-1} = 2$ and $\dfrac{9-5}{4-2} = 2$ || Compare the rates of change.
-?? R(2,1)==R(4,2)
-@@frq 1,3 | On-level | Function notation
-Let $g(x) = 5 - 2x$ with domain $-1 \le x \le 4$.
-(a) [2] Find $g(-1)$ and $g(4)$.
->> $g(-1) = 7$ || Put $-1$ into the rule. || A1
->> $g(4) = -3$ || Put $4$ into the rule. || A1
->> [[plot -3 6 -5 9 | grid | seg -1,7 4,-3 cc | tag -1,7 w (−1, 7) | tag 4,-3 w (4, −3)]]
-= $7$ and $-3$
-?? 5-2*(-1)==7 and 5-2*4==-3
-(b) [2] State the range.
->> The graph falls from $7$ to $-3$ || Use the end values. || M1
->> $-3 \le g(x) \le 7$ || Write the range. || A1
-= $-3 \le g(x) \le 7$
-?? 5-2*4<=5-2*(-1)
-@@frq 6 | Advanced | A sequence
-An arithmetic sequence starts $7, 12, 17, \ldots$
+@@mcq 1 | Range
+The graph of a function is shown. What is its range?
+
+[[plot -4 6 -3 6 | grid | seg -2,-1 4,5 cc | @ -2,-1 4,5]]
+
+* $-1 \le y \le 5$ :: The $y$ values go from $-1$ to $5$.
+- $-2 \le x \le 4$ :: That is the domain.
+- $-1 \le x \le 5$ :: The range uses $y$ values.
+- $y \ge -1$ :: The graph stops at $y = 5$.
+>> Lowest point has $y = -1$, highest has $y = 5$ || Read the $y$ values at the ends of the segment.
+?? -1<5
+@@mcq 2 | Discrete or continuous
+Which function has a discrete domain?
+* cost of $n$ movie tickets :: You can only buy a whole number of tickets.
+- distance run after $t$ minutes :: Time can be any value.
+- volume of water after $t$ seconds :: Time can be any value.
+- height of a plant after $d$ days, measured at any time :: Time can be any value.
+>> Ticket numbers are $0, 1, 2, \ldots$ || A discrete domain has separate values only.
+?? 1==1
+@@mcq 3 | Evaluate
+If $f(x) = 3x - 7$, what is $f(-2)$?
+* $-13$ :: $3(-2) - 7 = -13$.
+- $1$ :: Watch the sign of $3(-2)$.
+- $-1$ :: That is $-6 + 5$.
+- $-15$ :: Multiply before subtracting.
+>> $f(-2) = 3(-2) - 7 = -13$ || Put $-2$ in place of $x$.
+?? 3*(-2)-7==-13
+@@mcq 4 | Pattern to rule
+The pattern $5, 9, 13, 17$ for $x = 1, 2, 3, 4$ is given by
+* $y = 4x + 1$ :: It goes up by $4$, and $y = 5$ when $x = 1$.
+- $y = x + 4$ :: This goes up by $1$ each time.
+- $y = 5x$ :: This gives $10$ when $x = 2$.
+- $y = 4x + 5$ :: This gives $9$ when $x = 1$.
+>> Change $4$, and $4(1) + 1 = 5$ || The rate of change is the slope. Then find the start value.
+?? 4*3+1==13
+@@shared 5 | a-linfn-m
+@@mcq 6 | Common difference
+Which sequence is arithmetic?
+* $10, 7, 4, 1$ :: It goes down by $3$ each time.
+- $1, 4, 9, 16$ :: The differences are not equal.
+- $2, 4, 8, 16$ :: It doubles each time.
+- $1, 1, 2, 3$ :: The differences are $0, 1, 1$.
+>> $7 - 10 = 4 - 7 = 1 - 4 = -3$ || An arithmetic sequence has a common difference.
+?? 7-10==-3
+@@frq 1 | On-level | Domain and range
+The function $y = 2x + 1$ has domain $-3, 0, 2$.
+(a) [2] Find the range.
+>> $2(-3) + 1 = -5$, $2(0) + 1 = 1$, $2(2) + 1 = 5$ || Put each input into the rule. || M1
+>> range $-5, 1, 5$ || List the outputs. || A1
+= $-5, 1, 5$
+?? 2*-3+1==-5
+(b) [2] Find the input that gives the output $11$.
+>> $2x + 1 = 11$ || Set the output equal to $11$. || M1
+>> $x = 5$ || Solve the equation. || A1
+= $x = 5$
+?? 2*5+1==11
+@@frq 2 | On-level | Water or cups
+A tap fills a bucket at $3$ liters each minute, up to $12$ liters.
+(a) [2] Write the function and its domain.
+>> $V = 3t$ || $3$ liters for each minute. || M1
+>> $0 \le t \le 4$ || The bucket is full after $4$ minutes. || A1
+= $V = 3t$, $0 \le t \le 4$
+?? 3*4==12
+(b) [2] Is the domain discrete or continuous? Explain.
+>> Continuous || Time can take any value from $0$ to $4$. || A1
+>> The graph is a segment, not separate points || Fractions of a minute make sense. || R1
+= continuous
+@@frq 3 | On-level | Use function notation
+$f(x) = -2x + 9$.
+(a) [2] Find $f(4)$ and $f(-1)$.
+>> $f(4) = -2(4) + 9 = 1$ || Substitute $x = 4$. || A1
+>> $f(-1) = -2(-1) + 9 = 11$ || Substitute $x = -1$. || A1
+= $1$ and $11$
+?? -2*4+9==1 and -2*-1+9==11
+(b) [2] Solve $f(x) = -5$.
+>> $-2x + 9 = -5$ || Set the rule equal to $-5$. || M1
+>> $x = 7$ || Subtract $9$, then divide by $-2$. || A1
+= $x = 7$
+?? -2*7+9==-5
+@@frq 4 | On-level | Tile pattern
+A pattern uses $7$ tiles in step $1$, $10$ in step $2$ and $13$ in step $3$.
+
+[[plot 0 6 0 24 | dots 1,7 2,10 3,13 | xl step n | yl tiles T]]
+
+(a) [2] Write a function for the tiles $T$ in step $n$.
+>> The number goes up by $3$ each step, so $T = 3n + b$ || Find the rate of change. || M1
+>> $T = 3n + 4$ || Use $7 = 3(1) + b$. || A1
+= $T = 3n + 4$
+?? 3*3+4==13
+(b) [2] Which step uses $40$ tiles?
+>> $3n + 4 = 40$ || Set $T = 40$. || M1
+>> $n = 12$ || Solve the equation. || A1
+= step $12$
+?? 3*12+4==40
+@@shared 5 | a-linfn-f
+@@frq 6 | On-level | A sequence
+An arithmetic sequence starts $6, 11, 16, 21, \ldots$
 (a) [2] Write a rule for the $n$th term.
->> $a_n = 7 + 5(n - 1)$ || Use the first term and the difference. || M1
->> $a_n = 5n + 2$ || Simplify the rule. || A1
-= $a_n = 5n + 2$
-?? 5*3+2==17
-(b) [2] Which term equals $97$?
->> $5n + 2 = 97$ || Set the rule equal to the value. || M1
->> $n = 19$ || Solve for the term number. || A1
-= $19$
-?? 5*19+2==97
+>> $a_n = a_1 + (n - 1)d$ with $a_1 = 6$, $d = 5$ || Use the arithmetic sequence formula. || M1
+>> $a_n = 5n + 1$ || Multiply out and collect $6 + 5(n - 1)$. || A1
+= $a_n = 5n + 1$
+?? 5*4+1==21
+(b) [2] Find the $30$th term.
+>> $a_{30} = 5(30) + 1$ || Put $n = 30$. || M1
+>> $151$ || Work out the value. || A1
+= $151$
+?? 5*30+1==151
+@@frq 1,3 | Multistage | A function on a graph
+The function $f$ is shown.
+
+[[plot -3 6 -4 6 | grid | seg -2,5 4,-1 cc | @ -2,5 4,-1]]
+
+(a) [2] Write the domain and range.
+>> Domain $-2 \le x \le 4$ || Read the $x$ values at the ends. || A1
+>> Range $-1 \le y \le 5$ || Read the $y$ values at the ends. || A1
+= $-2 \le x \le 4$, $-1 \le y \le 5$
+(b) [2] Write $f(x)$ in the form $mx + b$.
+>> $m = \dfrac{-1 - 5}{4 - (-2)} = -1$ || Use the two ends. || M1
+>> $f(x) = -x + 3$ || Put $(-2, 5)$ into $y = -x + b$. || A1
+= $f(x) = -x + 3$
+?? -(-2)+3==5 and -4+3==-1
+(c) [2] For which $x$ is $f(x) = 0$, and is $x = 5$ allowed?
+>> $x = 3$ || Solve $-x + 3 = 0$. || A1
+>> $x = 5$ is not in the domain || The segment stops at $x = 4$. || A1
+= $x = 3$; no
+?? -3+3==0
+@@frq 6,4 | Multistage | Rows of seats
+A hall has $14$ seats in the first row and $3$ more seats in each row after that.
+(a) [2] Write a function for the seats $s$ in row $n$.
+>> $s = 14 + 3(n - 1)$ || Start with $14$ and add $3$ for each row after the first. || M1
+>> $s = 3n + 11$ || Multiply out and collect the terms. || A1
+= $s = 3n + 11$
+?? 3*1+11==14
+(b) [2] Which row has $50$ seats?
+>> $3n + 11 = 50$ || Set $s = 50$. || M1
+>> $n = 13$ || Solve the equation. || A1
+= row $13$
+?? 3*13+11==50
+(c) [2] Is the number of seats a linear function of the row number? Is the domain discrete?
+>> Linear, because it goes up by $3$ each row || A constant change means linear. || A1
+>> Discrete, because $n$ is a whole number || There is no row $1.5$. || A1
+= linear and discrete
+?? 3*2+11-(3*1+11)==3

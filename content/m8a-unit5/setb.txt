@@ -1,0 +1,145 @@
+@@mcq 1 | Domain
+The function $y = x^2$ takes only the inputs $-2, -1, 0, 1, 2$. Its range is
+* $0, 1, 4$ :: Each output is listed once.
+- $-4, -1, 0, 1, 4$ :: Squares are never negative.
+- $0 \le y \le 4$ :: Only five inputs are used.
+- $-2, -1, 0, 1, 2$ :: That is the domain.
+>> $(-2)^2 = 4$, $(-1)^2 = 1$, $0^2 = 0$ || Square each input, and write each value once.
+?? (-2)**2==4
+@@mcq 2 | Graph type
+Which graph should be drawn as separate points?
+* the number of eggs in $n$ boxes :: Only whole boxes exist.
+- the distance walked in $t$ seconds :: Time is continuous.
+- the temperature over a day :: Time is continuous.
+- the height of a balloon over time :: Time is continuous.
+>> $n = 0, 1, 2, \ldots$ only || Separate points show a discrete domain.
+?? 1==1
+@@mcq 3 | Find the input
+If $g(x) = \dfrac{x}{2} + 5$ and $g(x) = 9$, then $x$ is
+* $8$ :: $\dfrac{8}{2} + 5 = 9$.
+- $9.5$ :: That is $g(9)$.
+- $28$ :: Subtract $5$ before doubling.
+- $2$ :: $\dfrac x2 = 4$, so $x = 8$.
+>> $\dfrac x2 = 4$, so $x = 8$ || Set the rule equal to $9$ and solve.
+?? R(8,2)+5==9
+@@mcq 4 | Table to rule
+Which rule fits the table?
+
+| $x$ ¦ $0$ ¦ $2$ ¦ $4$ |
+| $y$ ¦ $12$ ¦ $8$ ¦ $4$ |
+
+* $y = -2x + 12$ :: $y$ falls $4$ when $x$ rises $2$.
+- $y = -4x + 12$ :: The change is $4$ for every $2$ in $x$, so the slope is $-2$.
+- $y = 12x - 2$ :: This gives $-2$ when $x = 0$.
+- $y = 2x + 12$ :: $y$ is going down.
+>> $m = \dfrac{8 - 12}{2} = -2$ and $b = 12$ || Divide the change in $y$ by the change in $x$.
+?? -2*4+12==4
+@@shared 5 | b-linfn-m
+@@mcq 6 | Term
+An arithmetic sequence has first term $20$ and common difference $-4$. The $6$th term is
+* $0$ :: $20 + 5(-4) = 0$.
+- $-4$ :: Only five differences are added to the first term.
+- $44$ :: The difference is negative.
+- $4$ :: That is the $5$th term.
+>> $a_6 = 20 + (6 - 1)(-4) = 0$ || Add $d$ five times to $a_1$.
+?? 20+5*(-4)==0
+@@frq 1 | On-level | From the range
+The function $y = 3x - 2$ has range $-8, 1, 13$.
+(a) [2] Find the domain.
+>> Solve $3x - 2 = -8$, $1$ and $13$ || Set the rule equal to each output. || M1
+>> $-2, 1, 5$ || Solve each equation. || A1
+= $-2, 1, 5$
+?? 3*-2-2==-8 and 3*5-2==13
+(b) [2] Is $3x - 2 = 7$ possible for this domain?
+>> $3x - 2 = 7$ gives $x = 3$ || Solve the equation. || M1
+>> No || $3$ is not in the domain. || R1
+= No
+?? 3*3-2==7
+@@frq 2 | On-level | Buying pens
+Each pen costs $15$ baht and you have $80$ baht.
+(a) [2] Write the cost function and its domain.
+>> $C = 15n$ || $15$ baht for each pen. || M1
+>> $n = 0, 1, 2, 3, 4, 5$ || Six pens would cost $90$ baht. || A1
+= $C = 15n$; $n = 0$ to $5$
+?? 15*5<=80<15*6
+(b) [2] Is the domain discrete or continuous? Explain.
+>> Discrete || Only whole pens can be bought. || A1
+>> The graph is six separate points || There is no $2.5$ pens. || R1
+= discrete
+@@frq 3 | On-level | Two functions
+$p(x) = 4x - 3$ and $q(x) = -x + 12$.
+(a) [2] Find $p(2) + q(2)$.
+>> $p(2) = 5$ and $q(2) = 10$ || Substitute $x = 2$ into both. || M1
+>> $15$ || Add the values. || A1
+= $15$
+?? (4*2-3)+(-2+12)==15
+(b) [2] Solve $p(x) = q(x)$.
+>> $4x - 3 = -x + 12$ || Set the rules equal. || M1
+>> $x = 3$ || Add $x$, add $3$, divide by $5$. || A1
+= $x = 3$
+?? 4*3-3==-3+12
+@@frq 4 | On-level | Saving table
+A table shows savings of $250$, $400$ and $550$ baht after $1$, $2$ and $3$ weeks.
+(a) [2] Write a function for the savings $S$ after $w$ weeks.
+>> The savings rise $150$ each week, so $S = 150w + b$ || Find the rate of change. || M1
+>> $S = 150w + 100$ || Use $250 = 150(1) + b$. || A1
+= $S = 150w + 100$
+?? 150*3+100==550
+(b) [2] How much was there at the start, and after $10$ weeks?
+>> Start: $100$ baht || Put $w = 0$. || A1
+>> $150(10) + 100 = 1600$ baht || Put $w = 10$. || A1
+= $100$ baht; $1600$ baht
+?? 150*10+100==1600
+@@shared 5 | b-linfn-f
+@@frq 6 | On-level | A missing term
+An arithmetic sequence has $a_3 = 17$ and $a_7 = 41$.
+(a) [2] Find the common difference.
+>> $41 - 17 = 4d$ || There are four steps from the $3$rd term to the $7$th. || M1
+>> $d = 6$ || Divide by $4$. || A1
+= $d = 6$
+?? 41-17==4*6
+(b) [2] Find the first term and a rule for $a_n$.
+>> $a_1 = 17 - 2(6) = 5$ || Go back two steps from $a_3$. || M1
+>> $a_n = 6n - 1$ || Multiply out and collect $5 + 6(n - 1)$. || A1
+= $a_1 = 5$, $a_n = 6n - 1$
+?? 6*7-1==41 and 6*1-1==5
+@@frq 1,3 | Multistage | Machine
+A machine has the rule $f(x) = 10 - 2x$ with domain $0 \le x \le 5$.
+
+[[plot -1 7 -2 12 | grid | seg 0,10 5,0 cc | @ 0,10 5,0]]
+
+(a) [2] Write the range.
+>> $f(0) = 10$ and $f(5) = 0$ || Find the values at the ends. || M1
+>> $0 \le y \le 10$ || The line falls, so these are the limits. || A1
+= $0 \le y \le 10$
+?? 10-2*5==0
+(b) [2] Solve $f(x) = 4$.
+>> $10 - 2x = 4$ || Set the rule equal to $4$. || M1
+>> $x = 3$ || Solve the equation. || A1
+= $x = 3$
+?? 10-2*3==4
+(c) [2] For which $x$ is $f(x) > 6$?
+>> $10 - 2x > 6$ gives $x < 2$ || Subtract $10$, then divide by $-2$ and turn the sign. || M1
+>> $0 \le x < 2$ || Keep the domain. || A1
+= $0 \le x < 2$
+?? 10-2*2==6
+@@frq 6,4 | Multistage | Matchstick squares
+A row of squares is made from matches: $4$ for one square, $7$ for two, $10$ for three.
+
+[[geo auto 260 90 | poly 0,0 3,0 3,3 0,3 | poly 3,0 6,0 6,3 3,3 | poly 6,0 9,0 9,3 6,3]]
+
+(a) [2] Write a function for the matches $m$ for $s$ squares.
+>> Each new square needs $3$ more || Find the common difference. || M1
+>> $m = 3s + 1$ || Use $4 = 3(1) + 1$. || A1
+= $m = 3s + 1$
+?? 3*3+1==10
+(b) [2] How many squares can be made with $100$ matches?
+>> $3s + 1 = 100$ || Set $m = 100$. || M1
+>> $s = 33$ || Solve the equation. || A1
+= $33$
+?? 3*33+1==100
+(c) [2] How many matches are left over if $150$ are used to make as many squares as possible?
+>> $3s + 1 \le 150$ gives $s \le 49.\overline6$ || Solve the inequality. || M1
+>> $49$ squares use $148$, leaving $2$ || Use a whole number of squares. || A1
+= $2$
+?? 150-(3*49+1)==2

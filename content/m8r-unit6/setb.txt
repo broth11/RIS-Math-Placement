@@ -1,0 +1,107 @@
+@@mcq 1 | Graph or not
+Which of these is **not** the graph of a function?
+[[plot -4 5 -4 5 | grid | vl 2 | tag 2,3.5 e x = 2]]
+* A vertical line, such as $x = 2$ :: It has one input with many outputs.
+- A horizontal line, such as $y = 2$ :: Every $x$ has one $y$.
+- A line that slopes down :: Every $x$ has one $y$.
+- A V-shaped graph, such as $y = |x|$ :: Every $x$ has one $y$.
+
+>> For $x = 2$ there are many values of $y$ || A function gives each input exactly one output.
+?? 2==2
+@@mcq 2 | From words
+A function takes a number, doubles it, then adds $7$. Which input gives the output $19$?
+* $6$ :: $2(6) + 7 = 19$.
+- $45$ :: That puts $19$ in as the input.
+- $13$ :: Subtract $7$, then divide by $2$.
+- $26$ :: Undo the addition before the doubling.
+>> $2x + 7 = 19$, so $x = 6$ || Write the rule as an equation and solve.
+?? 2*6+7==19
+@@shared 3 | b-linfn-m
+@@mcq 4 | Which story
+Which story fits the graph?
+
+[[plot 0 10 0 10 | seg 0,8 3,2 | seg 3,2 7,2 | seg 7,2 10,9 | noyt | xl time | yl distance from school]]
+
+* Walk toward school, wait, then walk back away :: The distance falls, stays the same, then rises.
+- Walk away from school, wait, then return :: The distance would rise first.
+- Walk up a hill, stop, walk down :: The graph shows distance from school, not height.
+- Walk toward school without stopping :: The flat part is a stop.
+>> Falls, then flat, then rises || A falling distance means getting closer to school.
+?? 8>2
+@@frq 1 | On-level | A table of pairs
+The table shows ages of students and the number of pets they have.
+
+| Age ¦ $12$ ¦ $13$ ¦ $13$ ¦ $14$ |
+| Pets ¦ $1$ ¦ $0$ ¦ $2$ ¦ $1$ |
+
+(a) [2] Is the number of pets a function of age? Explain.
+>> The input $13$ has outputs $0$ and $2$ || Look for a repeated input. || M1
+>> No || One input has two outputs. || R1
+= No
+(b) [2] Is age a function of the number of pets? Explain.
+>> Turn the table around: the input $1$ gives ages $12$ and $14$ || Now the number of pets is the input. || M1
+>> No || The input $1$ has two outputs. || R1
+= No
+?? 12!=14
+@@frq 2 | On-level | A candle
+A candle is $30$ cm tall and burns $4$ cm each hour.
+(a) [2] Write the height $h$ as a function of time $t$ in hours.
+>> $h = 30 - 4t$ || Start at $30$ and take away $4$ each hour. || M1
+>> $h = -4t + 30$ || Write in slope-intercept form. || A1
+= $h = -4t + 30$
+(b) [2] What inputs make sense in this story?
+>> $h = 0$ gives $t = 7.5$ || The candle cannot be shorter than $0$. || M1
+>> $0 \le t \le 7.5$ || Time starts at $0$ and ends when the candle is gone. || A1
+= $0 \le t \le 7.5$
+?? -4*7.5+30==0
+@@shared 3 | b-linfn-f
+@@frq 4 | On-level | Sketch a story
+A kite rises quickly for $2$ minutes, stays at the same height for $3$ minutes, then falls slowly for $5$ minutes.
+(a) [3] Sketch a graph of the height against time.
+>> A steep rising part for $0 \le t \le 2$ || Rising quickly means a steep slope. || A1
+>> A flat part for $2 \le t \le 5$ || Height does not change. || A1
+>> [[plot 0 11 0 10 | seg 0,0 2,8 | seg 2,8 5,8 | seg 5,8 10,0 | noyt | xl time (min) | yl height]] || A gentle falling part for $5 \le t \le 10$. || A1
+= graph shown
+?? 2+3+5==10
+(b) [1] On which part is the rate of change negative?
+>> From $5$ to $10$ minutes || The graph falls there. || A1
+= $5$ to $10$ minutes
+@@frq 2,3 | Multistage | Two printers
+Printer A prints $12$ pages each minute. Printer B is described by the table.
+
+| Time (min) ¦ $1$ ¦ $2$ ¦ $3$ |
+| Pages ¦ $20$ ¦ $30$ ¦ $40$ |
+
+(a) [2] Write a function for each, with $p$ pages after $t$ minutes.
+>> $p_A = 12t$ || A constant $12$ pages each minute from $0$. || A1
+>> $p_B = 10t + 10$ || The table goes up by $10$, and is $10$ at $t = 0$. || A1
+= $p_A = 12t$, $p_B = 10t + 10$
+?? 10*3+10==40
+(b) [2] After how many minutes have they printed the same number of pages?
+>> $12t = 10t + 10$ || Set the two equal. || M1
+>> $t = 5$ || Solve $2t = 10$. || A1
+= $5$ minutes
+?? 12*5==10*5+10
+(c) [2] Are both functions linear and proportional? Explain.
+>> Both are linear || Each goes up by the same amount each minute. || A1
+>> Only $p_A$ is proportional || $p_B$ is $10$ when $t = 0$. || R1
+= both linear; only A proportional
+?? 12*0==0 and 10*0+10!=0
+@@frq 1,4 | Multistage | A parking fee
+A car park charges $20$ baht for any part of the first hour, then $20$ baht for each extra hour or part of an hour.
+
+[[plot 0 5 0 100 | seg 0,20 1,20 oc | seg 1,40 2,40 oc | seg 2,60 3,60 oc | seg 3,80 4,80 oc | xl time (hours) | yl fee (baht)]]
+
+(a) [2] Is the fee a function of the time? Explain.
+>> Each time has one fee || The graph never has two heights at one time. || M1
+>> Yes || Open and filled circles show which value is used at each hour. || R1
+= Yes
+(b) [2] Find the fee for $2.5$ hours and for exactly $3$ hours.
+>> $2.5$ hours: $60$ baht || $2.5$ is in the third hour. || A1
+>> $3$ hours: $60$ baht || The end at $3$ is included on the third step. || A1
+= $60$ and $60$ baht
+?? 3*20==60
+(c) [2] Is the fee a linear function of time? Explain.
+>> The graph is made of flat steps || A linear function is one straight line. || M1
+>> No || The fee does not change at a constant rate. || R1
+= No

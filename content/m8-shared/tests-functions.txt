@@ -1,0 +1,57 @@
+@@bank a-linfn-m
+@@mcq Which is linear
+Which equation is a linear function?
+* $y = 7 - \dfrac{x}{3}$ :: It can be written as $y = -\dfrac13 x + 7$.
+- $y = x^2 + 1$ :: The power of $x$ is $2$.
+- $y = \dfrac{6}{x}$ :: $x$ is in the bottom of a fraction.
+- $xy = 4$ :: This gives $y = \dfrac4x$.
+>> $y = 7 - \dfrac x3 = -\dfrac13 x + 7$ || A linear function can be written as $y = mx + b$.
+?? 7-R(6,3)==-R(1,3)*6+7
+@@bank b-linfn-m
+@@mcq From a table
+Which table shows a function that is **not** linear?
+
+| Table ¦ $x = 1$ ¦ $x = 2$ ¦ $x = 3$ ¦ $x = 4$ |
+| P ¦ $3$ ¦ $6$ ¦ $12$ ¦ $24$ |
+| Q ¦ $9$ ¦ $7$ ¦ $5$ ¦ $3$ |
+| R ¦ $4$ ¦ $4$ ¦ $4$ ¦ $4$ |
+| S ¦ $2$ ¦ $7$ ¦ $12$ ¦ $17$ |
+
+* P :: The changes are $3$, $6$, $12$, which are not equal.
+- Q :: $y$ goes down by $2$ each time.
+- R :: A constant function is linear.
+- S :: $y$ goes up by $5$ each time.
+>> $6 - 3 = 3$, $12 - 6 = 6$ || A linear function changes by the same amount for each equal step in $x$.
+?? 6-3!=12-6
+@@bank a-linfn-f
+@@frq On-level | Two functions
+Function $A$ is $y = 4x - 1$. Function $B$ is given by the table.
+
+| $x$ ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$ |
+| $y$ ¦ $1$ ¦ $2$ ¦ $5$ ¦ $10$ |
+
+(a) [2] Is function $B$ linear? Explain.
+>> The changes in $y$ are $1$, $3$, $5$ || Subtract neighboring values. || M1
+>> No || The change is not the same each time. || R1
+= No
+?? 2-1!=5-2
+(b) [2] Which function is greater when $x = 3$, and by how much?
+>> $A$: $4(3) - 1 = 11$. $B$: $10$. || Find both values at $x = 3$. || M1
+>> $A$, by $1$ || Subtract. || A1
+= $A$, by $1$
+?? 4*3-1-10==1
+@@bank b-linfn-f
+@@frq On-level | A square and its sides
+The side of a square is $s$ cm.
+
+[[geo auto 160 150 | poly 0,0 5,0 5,5 0,5 | side 5,0 0,0 s]]
+
+(a) [2] Write the perimeter $P$ and the area $A$ as functions of $s$.
+>> $P = 4s$ || Add four equal sides. || A1
+>> $A = s^2$ || Multiply side by side. || A1
+= $P = 4s$, $A = s^2$
+(b) [2] Which is linear? Show how you know using $s = 1, 2, 3$.
+>> $P = 4, 8, 12$ and $A = 1, 4, 9$ || Work out both for each side length. || M1
+>> Only $P$ is linear || $P$ goes up by $4$ each time, but $A$ does not go up by the same amount. || R1
+= the perimeter
+?? 4*2-4==4*3-4*2 and 4-1!=9-4
