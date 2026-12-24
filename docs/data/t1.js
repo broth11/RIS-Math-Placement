@@ -4270,7 +4270,8 @@ window.UNITS.t1={
            "$(a + b)(a - b) = a^2 - b^2$",
            "$a = x$, $b = 4$"
           ]
-         ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
         },
         {
          "k": "The three constants multiply to $(-5)(-4)(4) = 80$."

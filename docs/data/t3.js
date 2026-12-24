@@ -1395,7 +1395,8 @@ window.UNITS.t3={
            "$\\dfrac{p + q}{r} = \\dfrac pr + \\dfrac qr$",
            ""
           ]
-         ]
+         ],
+         "y": "Dividing a sum by a number divides each part of the sum by it."
         },
         {
          "w": "$f(x) = 3 + \\dfrac{1}{x + 2}$",

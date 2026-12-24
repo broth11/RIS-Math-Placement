@@ -80,7 +80,7 @@ def step(line, where, marked):
     return out
 
 # The teaching parts of a solution (content/SOLUTIONS.md). '~rule' and '~why' belong to the '>>' line above them.
-RULES, OWN = None, set()      # OWN: the steps that have their own '~why', which a rule's usual reason must not add to
+RULES, OWN = None, {}      # OWN: the steps that have their own '~why', kept here so that their ids are never reused
 def rules():
     """content/rules.txt: 'Name | formula | why' on each line, so that a rule looks the same wherever it is used."""
     global RULES
@@ -111,7 +111,7 @@ def teach(line, sol, where):
             formula, why = rules()[name]
             last.setdefault("rules", []).append([name, formula, here])
             if id(last) not in OWN and why not in last.get("y", ""): last["y"] = f"{last.get('y', '')}\n{why}".strip()
-    elif word == "why": last["y"] = rest; OWN.add(id(last))
+    elif word == "why": last["y"] = rest; OWN[id(last)] = last
     else: err(where, f"unknown line ~{word}")
     if not rest: err(where, f"~{word} is empty")
 

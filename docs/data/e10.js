@@ -288,7 +288,8 @@ window.UNITS.e10={
            "$(a^m)^n = a^{mn}$",
            "$(a^2)^2 = a^4$"
           ]
-         ]
+         ],
+         "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$.\n$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
         },
         {
          "w": "$2a^3 \\cdot 9a^4$",

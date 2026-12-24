@@ -2365,7 +2365,8 @@ window.UNITS.e4={
            "$y = mx + b$",
            "$m = 2$ and $b = -3$"
           ]
-         ]
+         ],
+         "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
         },
         {
          "f": "[[plot -2 10 -4 12 | line 2,-3 | slope 2,1 6,9 | pt 2,1 nw (2, 1) | pt 6,9 nw (6, 9) | pt 0,-3 e b = −3 | name 8,5 m = 2]]",
