@@ -1279,228 +1279,40 @@ window.UNITS.e1={
  ],
  "set": [
   {
-   "id": "e1-s-m1",
+   "id": "e1-a-s-m1",
    "type": "mcq",
-   "kind": "Key idea",
-   "stem": "Which equation has no solution?",
+   "kind": "Solve",
+   "stem": "The solution of $\\dfrac{x}{4} + 7 = 3$ is",
    "opts": [
     {
-     "t": "$7x = 2x$",
-     "fb": "This has the solution $x = 0$.",
-     "ok": false
-    },
-    {
-     "t": "$7x + 2 = 7x + 2$",
-     "fb": "Every value of $x$ works.",
-     "ok": false
-    },
-    {
-     "t": "$7x + 2 = 7x - 9$",
-     "fb": "The $x$ terms match but the numbers differ.",
+     "t": "$x = -16$",
+     "fb": "$\\dfrac{-16}{4} + 7 = 3$.",
      "ok": true
     },
     {
-     "t": "$7x + 2 = 2x + 7$",
-     "fb": "This has the solution $x = 1$.",
+     "t": "$x = 40$",
+     "fb": "$7$ has to be subtracted from both sides, not added.",
+     "ok": false
+    },
+    {
+     "t": "$x = -1$",
+     "fb": "After subtracting $7$, multiply by $4$, do not divide.",
+     "ok": false
+    },
+    {
+     "t": "$x = \\dfrac52$",
+     "fb": "Both operations have been undone the wrong way.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "w": "$2 = -9$ is false",
-     "r": "Subtract $7x$ from both sides."
-    }
-   ],
-   "marks": 1,
-   "pages": [
-    3
-   ],
-   "calc": false
-  },
-  {
-   "id": "e1-s-f1",
-   "type": "frq",
-   "level": "On-level",
-   "title": "Brackets on both sides",
-   "stem": "",
-   "parts": [
-    {
-     "label": "a",
-     "marks": 4,
-     "text": "Solve $5(x - 3) - 2 = 2x + 13$.",
-     "sol": [
-      {
-       "w": "$5x - 15 - 2 = 2x + 13$",
-       "r": "Multiply out the bracket.",
-       "m": "M1"
-      },
-      {
-       "w": "$5x - 17 = 2x + 13$",
-       "r": "Collect the numbers on the left.",
-       "m": "M1"
-      },
-      {
-       "w": "$3x = 30$",
-       "r": "Subtract $2x$ and add $17$.",
-       "m": "M1"
-      },
-      {
-       "w": "$x = 10$",
-       "r": "Divide both sides by $3$.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$x = 10$"
-    }
-   ],
-   "marks": 4,
-   "pages": [
-    2,
-    3
-   ],
-   "calc": false
-  },
-  {
-   "id": "e1-s-f2",
-   "type": "frq",
-   "level": "On-level",
-   "title": "Two plans",
-   "stem": "A bike shop rents a bike for $60$ baht plus $25$ baht an hour. A second shop charges $40$ baht an hour and no fixed fee.",
-   "parts": [
-    {
-     "label": "a",
-     "marks": 2,
-     "text": "For $h$ hours, write an equation that makes the two costs equal.",
-     "sol": [
-      {
-       "w": "$60 + 25h = 40h$",
-       "r": "Write each cost and set them equal.",
-       "m": "M1"
-      },
-      {
-       "w": "$h$ is the number of hours",
-       "r": "State what the letter means.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$60 + 25h = 40h$"
+     "w": "$\\dfrac{x}{4} = 3 - 7 = -4$",
+     "r": "Subtract $7$ from both sides."
     },
     {
-     "label": "b",
-     "marks": 2,
-     "text": "After how many hours are the costs equal, and which shop is cheaper for $6$ hours?",
-     "sol": [
-      {
-       "w": "$60 = 15h$, so $h = 4$",
-       "r": "Subtract $25h$ from both sides.",
-       "m": "M1"
-      },
-      {
-       "w": "$210 < 240$, so the first shop",
-       "r": "Put $h = 6$ into both costs.",
-       "m": "A1"
-      },
-      {
-       "f": "[[plot 0 8 0 320 | fn 60+25*x | fd 40*x | pt 4,160 se (4, 160) | xl hours | yl cost (baht)]]",
-       "c": "The first shop is the solid line. After 4 hours it is lower."
-      }
-     ],
-     "ans": "$4$ hours; the first shop"
-    }
-   ],
-   "marks": 4,
-   "pages": [
-    1,
-    3
-   ],
-   "calc": false
-  },
-  {
-   "id": "e1-s-f3",
-   "type": "frq",
-   "level": "Advanced",
-   "title": "Rearrange a formula",
-   "stem": "The area of a shape is given by $A = \\dfrac{1}{2}(p + q)h$.\n\n[[geo auto 240 150 | poly 0,0 8,0 6.2,5 1.2,5 | dash 1.2,5 1.2,0 | rt 1.2,0 8,0 1.2,5 | side 1.2,5 6.2,5 p | side 8,0 0,0 q | side 1.2,5 1.2,0 h]]",
-   "parts": [
-    {
-     "label": "a",
-     "marks": 3,
-     "text": "Solve the formula for $q$.",
-     "sol": [
-      {
-       "w": "$2A = (p + q)h$",
-       "r": "Multiply both sides by $2$.",
-       "m": "M1"
-      },
-      {
-       "w": "$\\dfrac{2A}{h} = p + q$",
-       "r": "Divide both sides by $h$.",
-       "m": "M1"
-      },
-      {
-       "w": "$q = \\dfrac{2A}{h} - p$",
-       "r": "Subtract $p$ from both sides.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$q = \\dfrac{2A}{h} - p$"
-    },
-    {
-     "label": "b",
-     "marks": 2,
-     "text": "Find $q$ when $A = 45$, $h = 6$ and $p = 7$.",
-     "sol": [
-      {
-       "w": "$q = \\dfrac{90}{6} - 7$",
-       "r": "Put the values into the formula.",
-       "m": "M1"
-      },
-      {
-       "w": "$q = 8$",
-       "r": "Work out the value.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$8$"
-    }
-   ],
-   "marks": 5,
-   "pages": [
-    4
-   ],
-   "calc": false
-  },
-  {
-   "id": "e1-s-m2",
-   "type": "mcq",
-   "kind": "First step",
-   "stem": "To solve $\\dfrac{x}{6} + 4 = 9$, first",
-   "opts": [
-    {
-     "t": "multiply $4$ by $6$ and ignore $9$",
-     "fb": "The right side would be lost.",
-     "ok": false
-    },
-    {
-     "t": "divide by $4$",
-     "fb": "The $4$ is added, not multiplied.",
-     "ok": false
-    },
-    {
-     "t": "subtract $4$ from both sides",
-     "fb": "Undo the addition before the division.",
-     "ok": true
-    },
-    {
-     "t": "subtract $9$ from the $x$ side only",
-     "fb": "Both sides must change.",
-     "ok": false
-    }
-   ],
-   "sol": [
-    {
-     "w": "$\\dfrac{x}{6} = 5$, so $x = 30$",
-     "r": "Subtract, then multiply."
+     "w": "$x = -4 \\times 4 = -16$",
+     "r": "Multiply both sides by $4$."
     }
    ],
    "marks": 1,
@@ -1510,41 +1322,1010 @@ window.UNITS.e1={
    "calc": false
   },
   {
-   "id": "e1-s-m3",
+   "id": "e1-a-s-m2",
    "type": "mcq",
-   "kind": "Common mistake",
-   "stem": "A student writes $-3(x - 5) = -3x - 15$. What is right?",
+   "kind": "Solve",
+   "stem": "What is the solution of $4(2x - 3) - 3x = 18$?",
    "opts": [
     {
-     "t": "$-3x + 15$",
-     "fb": "$-3 \\times (-5) = +15$.",
+     "t": "$x = \\dfrac{30}{11}$",
+     "fb": "The $3x$ is subtracted from $8x$, not added.",
+     "ok": false
+    },
+    {
+     "t": "$x = \\dfrac{6}{5}$",
+     "fb": "Add $12$ to both sides, do not subtract it.",
+     "ok": false
+    },
+    {
+     "t": "$x = 6$",
+     "fb": "$4(9) - 18 = 18$.",
      "ok": true
     },
     {
-     "t": "$-3x - 5$",
-     "fb": "The $-3$ multiplies both terms.",
-     "ok": false
-    },
-    {
-     "t": "$3x - 15$",
-     "fb": "The sign of $3x$ is negative.",
-     "ok": false
-    },
-    {
-     "t": "$-3x - 15$",
-     "fb": "A negative times a negative is positive.",
+     "t": "$x = \\dfrac{21}{5}$",
+     "fb": "The $4$ must multiply the $3$ as well as the $2x$.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "w": "$-3 \\cdot x + (-3)(-5)$",
-     "r": "Multiply each term."
+     "w": "$8x - 12 - 3x = 18$",
+     "r": "Multiply each term in the bracket by $4$."
+    },
+    {
+     "w": "$5x = 30$, so $x = 6$",
+     "r": "Collect the $x$ terms, add $12$, then divide by $5$."
     }
    ],
    "marks": 1,
    "pages": [
     2
+   ],
+   "calc": false
+  },
+  {
+   "id": "e1-a-s-m3",
+   "type": "mcq",
+   "kind": "No solution",
+   "stem": "Which equation has no solution?",
+   "opts": [
+    {
+     "t": "$3(x + 2) = 3x + 6$",
+     "fb": "Every value of $x$ makes it true.",
+     "ok": false
+    },
+    {
+     "t": "$3(x + 2) = 3x + 2$",
+     "fb": "It gives $6 = 2$, which is never true.",
+     "ok": true
+    },
+    {
+     "t": "$3x + 2 = x + 2$",
+     "fb": "Its solution is $x = 0$.",
+     "ok": false
+    },
+    {
+     "t": "$3x + 6 = 2x$",
+     "fb": "Its solution is $x = -6$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$3x + 6 = 3x + 2$",
+     "r": "Multiply out the bracket."
+    },
+    {
+     "w": "$6 = 2$",
+     "r": "Subtract $3x$ from both sides. The statement is false, so there is no solution."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "e1-a-s-m4",
+   "type": "mcq",
+   "kind": "Rearrange",
+   "stem": "Which is $2x + 5y = 20$ solved for $y$?",
+   "opts": [
+    {
+     "t": "$y = 4 - \\dfrac25 x$",
+     "fb": "Subtract $2x$, then divide every term by $5$.",
+     "ok": true
+    },
+    {
+     "t": "$y = 20 - \\dfrac25 x$",
+     "fb": "The $20$ must be divided by $5$ too.",
+     "ok": false
+    },
+    {
+     "t": "$y = \\dfrac25 x - 4$",
+     "fb": "Both signs have been changed.",
+     "ok": false
+    },
+    {
+     "t": "$y = 4 - 2x$",
+     "fb": "The $2x$ must be divided by $5$ too.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$5y = 20 - 2x$",
+     "r": "Subtract $2x$ from both sides."
+    },
+    {
+     "w": "$y = 4 - \\dfrac25 x$",
+     "r": "Divide every term by $5$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "e1-a-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Phone bill",
+   "stem": "A phone plan costs $250$ baht a month plus $3$ baht for each minute of calls. One month the bill is $520$ baht.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write an equation for the number of minutes, $m$.",
+     "sol": [
+      {
+       "w": "Cost of calls $= 3m$",
+       "r": "Multiply the price of one minute by the number of minutes.",
+       "m": "M1"
+      },
+      {
+       "w": "$250 + 3m = 520$",
+       "r": "Add the monthly fee and set the total equal to the bill.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$250 + 3m = 520$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Solve the equation.",
+     "sol": [
+      {
+       "w": "$3m = 270$",
+       "r": "Subtract $250$ from both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$m = 90$",
+       "r": "Divide both sides by $3$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$90$ minutes"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "e1-a-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A triangle",
+   "stem": "The sides of a triangle are $x$ cm, $(2x - 1)$ cm and $(x + 5)$ cm. The perimeter is $40$ cm.\n\n[[geo auto | poly 0,0 17,0 6,7 | side 17,0 0,0 (2x − 1) cm | side 6,7 17,0 (x + 5) cm | side 0,0 6,7 x cm]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find $x$.",
+     "sol": [
+      {
+       "w": "$x + (2x - 1) + (x + 5) = 40$",
+       "r": "Add the three sides and set the sum equal to the perimeter.",
+       "m": "M1"
+      },
+      {
+       "w": "$4x + 4 = 40$",
+       "r": "Collect the like terms.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 9$",
+       "r": "Subtract $4$, then divide by $4$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 9$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Find the length of the longest side.",
+     "sol": [
+      {
+       "w": "$9$, $17$ and $14$, so the longest side is $17$ cm",
+       "r": "Put $x = 9$ into each side.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$17$ cm"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "e1-a-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Two data plans",
+   "stem": "Plan A costs $199$ baht plus $2$ baht for each GB of data. Plan B costs $99$ baht plus $12$ baht for each GB.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "For how many GB do the two plans cost the same?",
+     "sol": [
+      {
+       "w": "$199 + 2g = 99 + 12g$",
+       "r": "Write both costs with $g$ for the number of GB and set them equal.",
+       "m": "M1"
+      },
+      {
+       "w": "$100 = 10g$",
+       "r": "Subtract $2g$ and $99$ from both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$g = 10$",
+       "r": "Divide both sides by $10$.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot 0 16 0 300 | fn 199+2*x | fd 99+12*x | pt 10,219 se (10, 219) | xl data (GB) | yl cost (baht)]]",
+       "c": "Plan A is the solid line and Plan B is the dashed line."
+      }
+     ],
+     "ans": "$10$ GB"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Which plan is cheaper for $14$ GB?",
+     "sol": [
+      {
+       "w": "Plan A: $199 + 2(14) = 227$. Plan B: $99 + 12(14) = 267$. Plan A is cheaper.",
+       "r": "Substitute $g = 14$ into both costs.",
+       "m": "A1"
+      }
+     ],
+     "ans": "Plan A"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "e1-a-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Perimeter formula",
+   "stem": "The perimeter of a rectangle is $P = 2(l + w)$.\n\n[[geo auto 240 150 | poly 0,0 9,0 9,6 0,6 | side 9,0 0,0 l | side 9,6 9,0 w]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Solve the formula for $w$.",
+     "sol": [
+      {
+       "h": "Method 1: Divide first"
+      },
+      {
+       "w": "$\\dfrac{P}{2} = l + w$",
+       "r": "Divide both sides by $2$.",
+       "m": "M1"
+      },
+      {
+       "w": "$w = \\dfrac{P}{2} - l$",
+       "r": "Subtract $l$ from both sides.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Multiply out first"
+      },
+      {
+       "w": "$P - 2l = 2w$",
+       "r": "Multiply out the bracket, then subtract $2l$.",
+       "m": "M1"
+      },
+      {
+       "w": "$w = \\dfrac{P - 2l}{2}$",
+       "r": "Divide both sides by $2$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$w = \\dfrac{P}{2} - l$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "A rectangle has perimeter $54$ cm and length $16$ cm. Find its width.",
+     "sol": [
+      {
+       "w": "$w = \\dfrac{54}{2} - 16$",
+       "r": "Substitute $P = 54$ and $l = 16$.",
+       "m": "M1"
+      },
+      {
+       "w": "$w = 11$ cm",
+       "r": "Work out the value.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$11$ cm"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "e1-a-s-f5",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Angles and sides",
+   "stem": "A quadrilateral has angles $x^\\circ$, $2x^\\circ$, $(x + 20)^\\circ$ and $100^\\circ$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find $x$. The angles of a quadrilateral add to $360^\\circ$.",
+     "sol": [
+      {
+       "w": "$x + 2x + (x + 20) + 100 = 360$",
+       "r": "Set the sum of the angles equal to $360$.",
+       "m": "M1"
+      },
+      {
+       "w": "$4x = 240$, so $x = 60$",
+       "r": "Collect like terms, subtract $120$, then divide by $4$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 60$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Find the largest angle.",
+     "sol": [
+      {
+       "w": "$2x = 120^\\circ$",
+       "r": "The angles are $60^\\circ$, $120^\\circ$, $80^\\circ$ and $100^\\circ$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$120^\\circ$"
+    },
+    {
+     "label": "c",
+     "marks": 3,
+     "text": "The angles of a polygon with $n$ sides add to $S = 180(n - 2)$ degrees. Solve for $n$, then find $n$ when $S = 1260$.",
+     "sol": [
+      {
+       "w": "$\\dfrac{S}{180} = n - 2$",
+       "r": "Divide both sides by $180$.",
+       "m": "M1"
+      },
+      {
+       "w": "$n = \\dfrac{S}{180} + 2$",
+       "r": "Add $2$ to both sides.",
+       "m": "A1"
+      },
+      {
+       "w": "$n = \\dfrac{1260}{180} + 2 = 9$",
+       "r": "Substitute $S = 1260$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$n = \\dfrac{S}{180} + 2$; $9$ sides"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    2,
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "e1-a-s-f6",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Two bike shops",
+   "stem": "Shop A rents a bike for $150$ baht plus $40$ baht an hour. Shop B has no fixed fee and charges $60$ baht an hour.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "After how many hours do the two shops cost the same?",
+     "sol": [
+      {
+       "w": "$150 + 40h = 60h$",
+       "r": "Write both costs with $h$ for the number of hours and set them equal.",
+       "m": "M1"
+      },
+      {
+       "w": "$150 = 20h$",
+       "r": "Subtract $40h$ from both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$h = 7.5$",
+       "r": "Divide both sides by $20$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$7.5$ hours"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Which shop is cheaper for a $5$ hour rental?",
+     "sol": [
+      {
+       "w": "Shop A: $150 + 40(5) = 350$. Shop B: $60(5) = 300$. Shop B is cheaper.",
+       "r": "Substitute $h = 5$ into both costs.",
+       "m": "A1"
+      }
+     ],
+     "ans": "Shop B"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "You have $510$ baht. Which shop lets you rent for longer, and for how long?",
+     "sol": [
+      {
+       "w": "A: $150 + 40h = 510$ gives $h = 9$. B: $60h = 510$ gives $h = 8.5$.",
+       "r": "Set each cost equal to $510$ and solve.",
+       "m": "M1"
+      },
+      {
+       "w": "Shop A, for $9$ hours",
+       "r": "$9$ hours is longer than $8.5$ hours.",
+       "m": "A1"
+      }
+     ],
+     "ans": "Shop A, $9$ hours"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    3,
+    1
+   ],
+   "calc": false
+  }
+ ],
+ "setb": [
+  {
+   "id": "e1-b-s-m1",
+   "type": "mcq",
+   "kind": "Work backward",
+   "stem": "Which equation has the solution $x = -6$?",
+   "opts": [
+    {
+     "t": "$5 - x = -1$",
+     "fb": "Its solution is $x = 6$.",
+     "ok": false
+    },
+    {
+     "t": "$-2x + 1 = -11$",
+     "fb": "Its solution is $x = 6$.",
+     "ok": false
+    },
+    {
+     "t": "$\\dfrac{x}{2} - 3 = 0$",
+     "fb": "Its solution is $x = 6$.",
+     "ok": false
+    },
+    {
+     "t": "$3x + 4 = -14$",
+     "fb": "$3(-6) + 4 = -14$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$3(-6) + 4 = -18 + 4 = -14$",
+     "r": "Substitute $x = -6$. A solution makes the two sides equal."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "e1-b-s-m2",
+   "type": "mcq",
+   "kind": "Same solution",
+   "stem": "Which equation has the same solution as $5 - 2(x - 4) = 1$?",
+   "opts": [
+    {
+     "t": "$13 + 2x = 1$",
+     "fb": "The $-2$ multiplies the $x$ too.",
+     "ok": false
+    },
+    {
+     "t": "$-3 - 2x = 1$",
+     "fb": "$-2 \\times (-4)$ is $+8$, not $-8$.",
+     "ok": false
+    },
+    {
+     "t": "$13 - 2x = 1$",
+     "fb": "$-2 \\times (-4) = +8$, and $5 + 8 = 13$.",
+     "ok": true
+    },
+    {
+     "t": "$3x - 12 = 1$",
+     "fb": "The $5 - 2$ cannot be done before the bracket is multiplied.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$5 - 2x + 8 = 1$",
+     "r": "Multiply each term in the bracket by $-2$."
+    },
+    {
+     "w": "$13 - 2x = 1$",
+     "r": "Collect the numbers. Both equations have the solution $x = 6$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "e1-b-s-m3",
+   "type": "mcq",
+   "kind": "Missing number",
+   "stem": "For which value of $n$ is $2(2x + 3) = 4x + n$ true for every value of $x$?",
+   "opts": [
+    {
+     "t": "$n = 2$",
+     "fb": "The two sides must have the same constant, which is $2 \\times 3$.",
+     "ok": false
+    },
+    {
+     "t": "$n = 6$",
+     "fb": "Both sides are then $4x + 6$.",
+     "ok": true
+    },
+    {
+     "t": "$n = 3$",
+     "fb": "The $2$ multiplies the $3$ as well.",
+     "ok": false
+    },
+    {
+     "t": "$n = 0$",
+     "fb": "Then $6 = 0$, so there is no solution.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$4x + 6 = 4x + n$",
+     "r": "Multiply out the bracket."
+    },
+    {
+     "w": "$n = 6$",
+     "r": "The two sides are the same expression only when the constants match."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "e1-b-s-m4",
+   "type": "mcq",
+   "kind": "Work backward",
+   "stem": "A formula was solved for $b$, and the result is $b = \\dfrac{2A}{h}$. The original formula could be",
+   "opts": [
+    {
+     "t": "$A = \\dfrac{bh}{2}$",
+     "fb": "Multiply by $2$, then divide by $h$.",
+     "ok": true
+    },
+    {
+     "t": "$A = \\dfrac{b + h}{2}$",
+     "fb": "This gives $b = 2A - h$.",
+     "ok": false
+    },
+    {
+     "t": "$A = 2bh$",
+     "fb": "This gives $b = \\dfrac{A}{2h}$.",
+     "ok": false
+    },
+    {
+     "t": "$A = \\dfrac{2h}{b}$",
+     "fb": "This gives $b = \\dfrac{2h}{A}$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$2A = bh$",
+     "r": "Multiply both sides of $A = \\dfrac{bh}{2}$ by $2$."
+    },
+    {
+     "w": "$b = \\dfrac{2A}{h}$",
+     "r": "Divide both sides by $h$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "e1-b-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Find the mistake",
+   "stem": "A student solves $5 - \\dfrac{x}{3} = 11$ like this.\n\n| Line ¦ Working |\n| 1 ¦ $-\\dfrac{x}{3} = 6$ |\n| 2 ¦ $x = 18$ |",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Which line is wrong? Explain the mistake.",
+     "sol": [
+      {
+       "w": "Line 2 is wrong",
+       "r": "Line 1 comes from subtracting $5$ from both sides, which is correct.",
+       "m": "A1"
+      },
+      {
+       "w": "Both sides must be multiplied by $-3$, not by $3$",
+       "r": "The fraction has a minus sign in front of it.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Line 2"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the correct solution and check it.",
+     "sol": [
+      {
+       "w": "$x = 6 \\times (-3) = -18$",
+       "r": "Multiply both sides of line 1 by $-3$.",
+       "m": "A1"
+      },
+      {
+       "w": "$5 - \\dfrac{-18}{3} = 5 + 6 = 11$",
+       "r": "Substitute $x = -18$ into the equation to check it.",
+       "m": "R1"
+      }
+     ],
+     "ans": "$x = -18$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "e1-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A mean",
+   "stem": "The mean of the three numbers $x + 2$, $3x$ and $2(x + 2)$ is $12$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find $x$.",
+     "sol": [
+      {
+       "w": "$\\dfrac{(x + 2) + 3x + 2(x + 2)}{3} = 12$",
+       "r": "Add the three numbers and divide by $3$.",
+       "m": "M1"
+      },
+      {
+       "w": "$6x + 6 = 36$",
+       "r": "Multiply both sides by $3$, then collect like terms.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 5$",
+       "r": "Subtract $6$, then divide by $6$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 5$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Write the largest of the three numbers.",
+     "sol": [
+      {
+       "w": "$7$, $15$ and $14$, so the largest is $15$",
+       "r": "Put $x = 5$ into each expression.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$15$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "e1-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Savings",
+   "stem": "Mia has $600$ baht and saves $50$ baht each week. Nate has $1200$ baht and spends $25$ baht each week.\n\n| Week ¦ $0$ ¦ $1$ ¦ $2$ |\n| Mia ¦ $600$ ¦ $650$ ¦ $700$ |\n| Nate ¦ $1200$ ¦ $1175$ ¦ $1150$ |",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "After how many weeks do they have the same amount?",
+     "sol": [
+      {
+       "h": "Method 1: Solve an equation"
+      },
+      {
+       "w": "$600 + 50w = 1200 - 25w$",
+       "r": "Write each amount after $w$ weeks and set them equal.",
+       "m": "M1"
+      },
+      {
+       "w": "$75w = 600$",
+       "r": "Add $25w$ to both sides and subtract $600$.",
+       "m": "M1"
+      },
+      {
+       "w": "$w = 8$",
+       "r": "Divide both sides by $75$.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Close the gap"
+      },
+      {
+       "w": "Gap now: $1200 - 600 = 600$ baht",
+       "r": "Subtract Mia's amount from Nate's amount.",
+       "m": "M1"
+      },
+      {
+       "w": "The gap shrinks by $50 + 25 = 75$ baht each week",
+       "r": "Add what Mia saves to what Nate spends.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\dfrac{600}{75} = 8$ weeks",
+       "r": "Divide the gap by the change each week.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$8$ weeks"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "How much does each have then?",
+     "sol": [
+      {
+       "w": "$600 + 50(8) = 1000$ baht",
+       "r": "Substitute $w = 8$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$1000$ baht"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "e1-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Simple interest",
+   "stem": "Simple interest is $I = Prt$, where $P$ is the amount, $r$ is the yearly rate and $t$ is the time in years.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Solve the formula for $t$.",
+     "sol": [
+      {
+       "w": "$\\dfrac{I}{Pr} = t$",
+       "r": "Divide both sides by $Pr$.",
+       "m": "M1"
+      },
+      {
+       "w": "$t = \\dfrac{I}{Pr}$",
+       "r": "Write $t$ on the left.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$t = \\dfrac{I}{Pr}$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "An amount of $3000$ baht earns $360$ baht of interest at $4\\%$ a year. For how many years?",
+     "sol": [
+      {
+       "w": "$t = \\dfrac{360}{3000 \\times 0.04}$",
+       "r": "Substitute $I = 360$, $P = 3000$ and $r = 0.04$.",
+       "m": "M1"
+      },
+      {
+       "w": "$t = 3$ years",
+       "r": "Work out the value.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$3$ years"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "e1-b-s-f5",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Equal perimeters",
+   "stem": "A square has sides of $(x + 3)$ cm. A rectangle is $2x$ cm long and $x$ cm wide. They have the same perimeter.\n\n[[geo auto | poly 0,0 9,0 9,9 0,9 | side 9,0 0,0 x + 3 | poly 13,0 25,0 25,6 13,6 | side 25,0 13,0 2x | side 25,6 25,0 x]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find $x$.",
+     "sol": [
+      {
+       "w": "$4(x + 3) = 2(2x + x)$",
+       "r": "Write both perimeters and set them equal.",
+       "m": "M1"
+      },
+      {
+       "w": "$4x + 12 = 6x$",
+       "r": "Multiply out the brackets.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 6$",
+       "r": "Subtract $4x$ from both sides, then divide by $2$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 6$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Which shape has the greater area, and by how much?",
+     "sol": [
+      {
+       "w": "Square: $(6 + 3)^2 = 81$ cm²",
+       "r": "Multiply the side by itself.",
+       "m": "M1"
+      },
+      {
+       "w": "Rectangle: $12 \\times 6 = 72$ cm²",
+       "r": "Multiply the length by the width.",
+       "m": "M1"
+      },
+      {
+       "w": "The square, by $9$ cm²",
+       "r": "Subtract the smaller area from the larger.",
+       "m": "A1"
+      }
+     ],
+     "ans": "The square, by $9$ cm²"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    3,
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "e1-b-s-f6",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Two temperature scales",
+   "stem": "The formula $F = \\dfrac95 C + 32$ changes a temperature in degrees Celsius, $C$, into degrees Fahrenheit, $F$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Solve the formula for $C$.",
+     "sol": [
+      {
+       "w": "$F - 32 = \\dfrac95 C$",
+       "r": "Subtract $32$ from both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$C = \\dfrac59 (F - 32)$",
+       "r": "Multiply both sides by $\\dfrac59$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$C = \\dfrac59 (F - 32)$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Find $C$ when $F = 77$.",
+     "sol": [
+      {
+       "w": "$C = \\dfrac59 (77 - 32) = 25$",
+       "r": "Substitute $F = 77$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$25$"
+    },
+    {
+     "label": "c",
+     "marks": 3,
+     "text": "At one temperature the number in Fahrenheit is twice the number in Celsius. Find that temperature in Celsius.",
+     "sol": [
+      {
+       "w": "$2C = \\dfrac95 C + 32$",
+       "r": "Replace $F$ with $2C$ in the formula.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\dfrac15 C = 32$",
+       "r": "Subtract $\\dfrac95 C$ from both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$C = 160$",
+       "r": "Multiply both sides by $5$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$160^\\circ$C"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    4,
+    3
    ],
    "calc": false
   }

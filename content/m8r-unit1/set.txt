@@ -1,20 +1,95 @@
-@@shared 3 | set-eq-nosol
-@@shared 2,3 | set-eq-multi
-@@shared 1,3 | set-eq-plans
-@@shared 4 | set-eq-formula
-@@mcq 1 | First step
-To solve $\dfrac{x}{6} + 4 = 9$, first
-* subtract $4$ from both sides :: Undo the addition before the division.
-- subtract $9$ from the $x$ side only :: Both sides must change.
-- divide by $4$ :: The $4$ is added, not multiplied.
-- multiply $4$ by $6$ and ignore $9$ :: The right side would be lost.
->> $\dfrac{x}{6} = 5$, so $x = 30$ || Subtract, then multiply.
-?? R(30,6)+4==9
-@@mcq 2 | Common mistake
-A student writes $-3(x - 5) = -3x - 15$. What is right?
-* $-3x + 15$ :: $-3 \times (-5) = +15$.
-- $-3x - 5$ :: The $-3$ multiplies both terms.
-- $3x - 15$ :: The sign of $3x$ is negative.
-- $-3x - 15$ :: A negative times a negative is positive.
->> $-3 \cdot x + (-3)(-5)$ || Multiply each term.
-?? expand(-3*(x-5))==-3*x+15
+@@shared 1 | a-eq1-m
+@@shared 2 | a-eq2-m
+@@shared 3 | a-eq3-m
+@@shared 4 | a-eq4-m
+@@frq 1 | On-level | Phone bill
+A phone plan costs $250$ baht a month plus $3$ baht for each minute of calls. One month the bill is $520$ baht.
+(a) [2] Write an equation for the number of minutes, $m$.
+>> Cost of calls $= 3m$ || Multiply the price of one minute by the number of minutes. || M1
+>> $250 + 3m = 520$ || Add the monthly fee and set the total equal to the bill. || A1
+= $250 + 3m = 520$
+(b) [2] Solve the equation.
+>> $3m = 270$ || Subtract $250$ from both sides. || M1
+>> $m = 90$ || Divide both sides by $3$. || A1
+= $90$ minutes
+?? 250+3*90==520
+@@frq 2 | On-level | A triangle
+The sides of a triangle are $x$ cm, $(2x - 1)$ cm and $(x + 5)$ cm. The perimeter is $40$ cm.
+
+[[geo auto | poly 0,0 17,0 6,7 | side 17,0 0,0 (2x − 1) cm | side 6,7 17,0 (x + 5) cm | side 0,0 6,7 x cm]]
+
+(a) [3] Find $x$.
+>> $x + (2x - 1) + (x + 5) = 40$ || Add the three sides and set the sum equal to the perimeter. || M1
+>> $4x + 4 = 40$ || Collect the like terms. || M1
+>> $x = 9$ || Subtract $4$, then divide by $4$. || A1
+= $x = 9$
+?? 9+(2*9-1)+(9+5)==40
+(b) [1] Find the length of the longest side.
+>> $9$, $17$ and $14$, so the longest side is $17$ cm || Put $x = 9$ into each side. || A1
+= $17$ cm
+?? max(9,2*9-1,9+5)==17
+@@frq 3 | On-level | Two data plans
+Plan A costs $199$ baht plus $2$ baht for each GB of data. Plan B costs $99$ baht plus $12$ baht for each GB.
+(a) [3] For how many GB do the two plans cost the same?
+>> $199 + 2g = 99 + 12g$ || Write both costs with $g$ for the number of GB and set them equal. || M1
+>> $100 = 10g$ || Subtract $2g$ and $99$ from both sides. || M1
+>> $g = 10$ || Divide both sides by $10$. || A1
+>> [[plot 0 16 0 300 | fn 199+2*x | fd 99+12*x | pt 10,219 se (10, 219) | xl data (GB) | yl cost (baht)]] || Plan A is the solid line and Plan B is the dashed line.
+= $10$ GB
+?? 199+2*10==99+12*10
+(b) [1] Which plan is cheaper for $14$ GB?
+>> Plan A: $199 + 2(14) = 227$. Plan B: $99 + 12(14) = 267$. Plan A is cheaper. || Substitute $g = 14$ into both costs. || A1
+= Plan A
+?? 199+28<99+168
+@@frq 4 | On-level | Perimeter formula
+The perimeter of a rectangle is $P = 2(l + w)$.
+
+[[geo auto 240 150 | poly 0,0 9,0 9,6 0,6 | side 9,0 0,0 l | side 9,6 9,0 w]]
+
+(a) [2] Solve the formula for $w$.
+# Method 1: Divide first
+>> $\dfrac{P}{2} = l + w$ || Divide both sides by $2$. || M1
+>> $w = \dfrac{P}{2} - l$ || Subtract $l$ from both sides. || A1
+# Method 2: Multiply out first
+>> $P - 2l = 2w$ || Multiply out the bracket, then subtract $2l$. || M1
+>> $w = \dfrac{P - 2l}{2}$ || Divide both sides by $2$. || A1
+= $w = \dfrac{P}{2} - l$
+?? 2*(k+(p/2-k))==p
+(b) [2] A rectangle has perimeter $54$ cm and length $16$ cm. Find its width.
+>> $w = \dfrac{54}{2} - 16$ || Substitute $P = 54$ and $l = 16$. || M1
+>> $w = 11$ cm || Work out the value. || A1
+= $11$ cm
+?? 2*(16+11)==54
+@@frq 2,4 | Multistage | Angles and sides
+A quadrilateral has angles $x^\circ$, $2x^\circ$, $(x + 20)^\circ$ and $100^\circ$.
+(a) [2] Find $x$. The angles of a quadrilateral add to $360^\circ$.
+>> $x + 2x + (x + 20) + 100 = 360$ || Set the sum of the angles equal to $360$. || M1
+>> $4x = 240$, so $x = 60$ || Collect like terms, subtract $120$, then divide by $4$. || A1
+= $x = 60$
+?? 60+120+80+100==360
+(b) [1] Find the largest angle.
+>> $2x = 120^\circ$ || The angles are $60^\circ$, $120^\circ$, $80^\circ$ and $100^\circ$. || A1
+= $120^\circ$
+(c) [3] The angles of a polygon with $n$ sides add to $S = 180(n - 2)$ degrees. Solve for $n$, then find $n$ when $S = 1260$.
+>> $\dfrac{S}{180} = n - 2$ || Divide both sides by $180$. || M1
+>> $n = \dfrac{S}{180} + 2$ || Add $2$ to both sides. || A1
+>> $n = \dfrac{1260}{180} + 2 = 9$ || Substitute $S = 1260$. || A1
+= $n = \dfrac{S}{180} + 2$; $9$ sides
+?? 180*(9-2)==1260
+@@frq 3,1 | Multistage | Two bike shops
+Shop A rents a bike for $150$ baht plus $40$ baht an hour. Shop B has no fixed fee and charges $60$ baht an hour.
+(a) [3] After how many hours do the two shops cost the same?
+>> $150 + 40h = 60h$ || Write both costs with $h$ for the number of hours and set them equal. || M1
+>> $150 = 20h$ || Subtract $40h$ from both sides. || M1
+>> $h = 7.5$ || Divide both sides by $20$. || A1
+= $7.5$ hours
+?? 150+40*7.5==60*7.5
+(b) [1] Which shop is cheaper for a $5$ hour rental?
+>> Shop A: $150 + 40(5) = 350$. Shop B: $60(5) = 300$. Shop B is cheaper. || Substitute $h = 5$ into both costs. || A1
+= Shop B
+?? 300<350
+(c) [2] You have $510$ baht. Which shop lets you rent for longer, and for how long?
+>> A: $150 + 40h = 510$ gives $h = 9$. B: $60h = 510$ gives $h = 8.5$. || Set each cost equal to $510$ and solve. || M1
+>> Shop A, for $9$ hours || $9$ hours is longer than $8.5$ hours. || A1
+= Shop A, $9$ hours
+?? R(510-150,40)==9 and R(510,60)==R(17,2)

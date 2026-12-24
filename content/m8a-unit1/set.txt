@@ -1,34 +1,112 @@
-@@shared 3 | set-eq-nosol
-@@shared 2,3 | set-eq-multi
-@@shared 1,3 | set-eq-plans
-@@shared 4 | set-eq-formula
-@@mcq 5 | Key idea
-How many solutions does $|2x - 6| = 0$ have?
-* one :: Only $x = 3$ makes the inside zero.
-- two :: Two cases give the same value here.
-- none :: Zero is a possible absolute value.
-- infinitely many :: Only one value of $x$ works.
->> [[plot -1 7 -1 7 | grid | fn abs(2x-6) | pt 3,0 ne (3, 0)]] || The graph touches the x-axis once.
->> $2x - 6 = 0$, so $x = 3$ || An absolute value is $0$ only when the inside is $0$.
-?? abs(2*3-6)==0
-@@frq 5 | Advanced | Absolute value equation
-(a) [4] Solve $3|2x + 1| - 4 = 17$.
->> $|2x + 1| = 7$ || Add $4$, then divide by $3$. || M1
->> $2x + 1 = 7$ or $2x + 1 = -7$ || Write both cases. || M1
->> $x = 3$ || Solve the first case. || A1
->> $x = -4$ || Solve the second case. || A1
->> [[nl -6 6 1 | {-4} U {3}]]
-= $x = 3, -4$
-?? 3*abs(2*3+1)-4==17 and 3*abs(2*(-4)+1)-4==17
-(b) [2] For which $k$ does $|x - 2| = k$ have no solution?
->> An absolute value is never negative || State the property used. || M1
->> $k < 0$ || Write the condition. || A1
-= $k < 0$
-?? abs(-5-2)>=0
-@@frq 1,2 | On-level | Fractions
-(a) [3] Solve $\dfrac{3x - 4}{5} = 4$.
->> $3x - 4 = 20$ || Multiply both sides by $5$. || M1
->> $3x = 24$ || Add $4$ to both sides. || M1
->> $x = 8$ || Divide both sides by $3$. || A1
+@@shared 1 | a-eq1-m
+@@shared 2 | a-eq2-m
+@@shared 3 | a-eq3-m
+@@shared 4 | a-eq4-m
+@@mcq 5 | Read the solutions
+The solutions of an equation are shown on the number line. The equation is
+
+[[nl -4 10 1 | [-1,-1] U [7,7] ]]
+
+* $|x - 3| = 4$ :: Both points are $4$ units from $3$.
+- $|x + 3| = 4$ :: Its solutions are $1$ and $-7$.
+- $|x - 4| = 3$ :: Its solutions are $1$ and $7$.
+- $|x| = 7$ :: Its solutions are $-7$ and $7$.
+>> Midpoint of $-1$ and $7$: $\dfrac{-1 + 7}{2} = 3$ || The solutions are the same distance from a center.
+>> Distance from the center: $7 - 3 = 4$, so $|x - 3| = 4$ || Write the distance from $3$ as an absolute value.
+?? abs(-1-3)==4 and abs(7-3)==4
+@@frq 1 | On-level | A fraction coefficient
+(a) [2] Solve $\dfrac34 x - \dfrac52 = 2$.
+# Method 1: Clear the fractions
+>> $3x - 10 = 8$ || Multiply every term by $4$. || M1
+>> $x = 6$ || Add $10$, then divide by $3$. || A1
+# Method 2: Work with fractions
+>> $\dfrac34 x = \dfrac92$ || Add $\dfrac52$ to both sides. || M1
+>> $x = \dfrac92 \times \dfrac43 = 6$ || Multiply both sides by $\dfrac43$. || A1
+= $x = 6$
+?? R(3,4)*6-R(5,2)==2
+(b) [2] A tank holds $90$ liters and is leaking $2.5$ liters each hour. After how many hours are $62.5$ liters left?
+>> $90 - 2.5h = 62.5$ || Subtract the water lost in $h$ hours from $90$. || M1
+>> $h = \dfrac{27.5}{2.5} = 11$ || Rearrange to $2.5h = 27.5$ and divide by $2.5$. || A1
+= $11$ hours
+?? 90-2.5*11==62.5
+@@frq 2 | On-level | Two fractions
+(a) [3] Solve $\dfrac{2(x + 1)}{3} - \dfrac{x}{4} = 4$.
+>> $8(x + 1) - 3x = 48$ || Multiply every term by $12$, the lowest common denominator. || M1
+>> $8x + 8 - 3x = 48$, so $5x = 40$ || Multiply out the bracket and collect like terms. || M1
+>> $x = 8$ || Divide both sides by $5$. || A1
 = $x = 8$
-?? R(3*8-4,5)==4
+?? R(2*9,3)-R(8,4)==4
+(b) [1] Show that your answer is correct.
+>> $\dfrac{2(9)}{3} - \dfrac84 = 6 - 2 = 4$ || Substitute $x = 8$ into the left side. || R1
+= Both sides equal $4$
+@@frq 3 | On-level | Fractions on both sides
+(a) [3] Solve $\dfrac12 (6x - 4) = \dfrac23 x + 5$.
+>> $3x - 2 = \dfrac23 x + 5$ || Multiply out the bracket. || M1
+>> $9x - 6 = 2x + 15$ || Multiply every term by $3$. || M1
+>> $x = 3$ || Subtract $2x$, add $6$, then divide by $7$. || A1
+= $x = 3$
+?? R(1,2)*(18-4)==R(2,3)*3+5
+(b) [1] For which value of $a$ is $ax + 1 = \dfrac13 (9x + 3)$ true for every $x$?
+>> $\dfrac13 (9x + 3) = 3x + 1$, so $a = 3$ || The two sides must be the same expression. || A1
+= $a = 3$
+?? expand(R(1,3)*(9*x+3))==3*x+1
+@@frq 4 | Advanced | A letter on both sides
+(a) [3] Solve $ax + 7 = bx - 2$ for $x$, where $a \ne b$.
+>> $ax - bx = -2 - 7$ || Collect the terms with $x$ on one side. || M1
+>> $x(a - b) = -9$ || Take $x$ out as a common factor. || M1
+>> $x = \dfrac{-9}{a - b}$ || Divide both sides by $a - b$. || A1
+!> $x = \dfrac{9}{b - a}$ is the same answer.
+= $x = \dfrac{9}{b - a}$
+?? expand(k*(9/(n-k))+7 - (n*(9/(n-k))-2)).simplify()==0
+(b) [1] Find $x$ when $a = 2$ and $b = 5$.
+>> $x = \dfrac{9}{5 - 2} = 3$ || Substitute into the formula for $x$. || A1
+= $x = 3$
+?? 2*3+7==5*3-2
+@@frq 5 | On-level | Limits
+(a) [2] Solve $2|x - 1| + 3 = 15$.
+>> $|x - 1| = 6$ || Subtract $3$, then divide by $2$. || M1
+>> $x = 7$ or $x = -5$ || Solve $x - 1 = 6$ and $x - 1 = -6$. || A1
+= $x = 7$ or $x = -5$
+?? 2*abs(7-1)+3==15 and 2*abs(-5-1)+3==15
+(b) [2] A metal rod should be $40$ mm long. It can differ by up to $0.3$ mm. Write an absolute value equation for the two limits and solve it.
+>> $|x - 40| = 0.3$ || The distance from $40$ is $0.3$ at the limits. || M1
+>> $39.7$ mm and $40.3$ mm || Solve $x - 40 = \pm 0.3$. || A1
+= $39.7$ mm and $40.3$ mm
+?? abs(abs(39.7-40)-0.3)<1e-9
+@@frq 2,4 | Multistage | Trapezoid formula
+The area of a trapezoid is $A = \dfrac{h(a + b)}{2}$.
+(a) [3] Solve the formula for $a$.
+>> $2A = h(a + b)$ || Multiply both sides by $2$. || M1
+>> $\dfrac{2A}{h} = a + b$ || Divide both sides by $h$. || M1
+>> $a = \dfrac{2A}{h} - b$ || Subtract $b$ from both sides. || A1
+= $a = \dfrac{2A}{h} - b$
+(b) [3] A trapezoid has parallel sides $x$ cm and $(2x + 1)$ cm, height $6$ cm and area $39$ cm². Find $x$.
+
+[[geo auto 240 150 | poly 0,0 9,0 6,6 2,6 | dash 2,6 2,0 | rt 2,0 9,0 2,6 | side 2,6 6,6 x | side 9,0 0,0 2x + 1 | side 2,6 2,0 6 cm]]
+>> $39 = \dfrac{6(x + 2x + 1)}{2}$ || Substitute into the area formula. || M1
+>> $39 = 9x + 3$ || Collect like terms and simplify the fraction. || M1
+>> $x = 4$ || Subtract $3$, then divide by $9$. || A1
+= $x = 4$
+?? R(6*(4+9),2)==39
+@@frq 3,5 | Multistage | Distances on a number line
+Points $P$ and $Q$ are at $2$ and $10$ on a number line. Point $X$ is at $x$.
+
+[[nl 0 16 2 | [2,2] U [10,10] ]]
+
+(a) [3] Solve $|x - 2| = |x - 10|$.
+# Method 1: Two cases
+>> $x - 2 = x - 10$ or $x - 2 = -(x - 10)$ || The two insides are equal or opposite. || M1
+>> The first gives $-2 = -10$, which is impossible || Subtract $x$ from both sides. || M1
+>> $x = 6$ || The second gives $2x = 12$. || A1
+# Method 2: Use distance
+>> $X$ is the same distance from $2$ and from $10$ || $|x - 2|$ is the distance from $X$ to $P$. || M1
+>> So $X$ is halfway between them || Only the midpoint is equally far from both. || M1
+>> $x = \dfrac{2 + 10}{2} = 6$ || Find the midpoint. || A1
+= $x = 6$
+?? abs(6-2)==abs(6-10)
+(b) [3] Solve $|x - 2| = 3|x - 10|$.
+>> $x - 2 = 3(x - 10)$ or $x - 2 = -3(x - 10)$ || Write the two cases. || M1
+>> $x = 14$ || The first gives $28 = 2x$. || A1
+>> $x = 8$ || The second gives $4x = 32$. || A1
+= $x = 14$ or $x = 8$
+?? abs(14-2)==3*abs(14-10) and abs(8-2)==3*abs(8-10)

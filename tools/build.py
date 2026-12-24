@@ -262,6 +262,7 @@ def unit_set(unit, name="set"):
         q = (mcq if kind == "mcq" else frq)(rest.strip(), body, f"{pre}s-{kind[0]}{i}")
         q["pages"] = uses
         qs.append(q)
+    if (folder / "setb.txt").exists(): qs.sort(key=lambda q: q["type"] != "mcq")   # multiple choice first, then written
     return qs
 
 def build(unit):

@@ -1658,36 +1658,126 @@ window.UNITS.f1={
  ],
  "set": [
   {
-   "id": "f1-s-m1",
+   "id": "f1-a-s-m1",
    "type": "mcq",
-   "kind": "Key idea",
-   "stem": "Which equation has no solution?",
+   "kind": "Solve",
+   "stem": "The solution of $\\dfrac{x}{4} + 7 = 3$ is",
    "opts": [
     {
-     "t": "$7x + 2 = 7x - 9$",
-     "fb": "The $x$ terms match but the numbers differ.",
+     "t": "$x = \\dfrac52$",
+     "fb": "Both operations have been undone the wrong way.",
+     "ok": false
+    },
+    {
+     "t": "$x = -1$",
+     "fb": "After subtracting $7$, multiply by $4$, do not divide.",
+     "ok": false
+    },
+    {
+     "t": "$x = -16$",
+     "fb": "$\\dfrac{-16}{4} + 7 = 3$.",
      "ok": true
     },
     {
-     "t": "$7x + 2 = 7x + 2$",
-     "fb": "Every value of $x$ works.",
-     "ok": false
-    },
-    {
-     "t": "$7x = 2x$",
-     "fb": "This has the solution $x = 0$.",
-     "ok": false
-    },
-    {
-     "t": "$7x + 2 = 2x + 7$",
-     "fb": "This has the solution $x = 1$.",
+     "t": "$x = 40$",
+     "fb": "$7$ has to be subtracted from both sides, not added.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "w": "$2 = -9$ is false",
-     "r": "Subtract $7x$ from both sides."
+     "w": "$\\dfrac{x}{4} = 3 - 7 = -4$",
+     "r": "Subtract $7$ from both sides."
+    },
+    {
+     "w": "$x = -4 \\times 4 = -16$",
+     "r": "Multiply both sides by $4$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "f1-a-s-m2",
+   "type": "mcq",
+   "kind": "Solve",
+   "stem": "What is the solution of $4(2x - 3) - 3x = 18$?",
+   "opts": [
+    {
+     "t": "$x = \\dfrac{6}{5}$",
+     "fb": "Add $12$ to both sides, do not subtract it.",
+     "ok": false
+    },
+    {
+     "t": "$x = 6$",
+     "fb": "$4(9) - 18 = 18$.",
+     "ok": true
+    },
+    {
+     "t": "$x = \\dfrac{21}{5}$",
+     "fb": "The $4$ must multiply the $3$ as well as the $2x$.",
+     "ok": false
+    },
+    {
+     "t": "$x = \\dfrac{30}{11}$",
+     "fb": "The $3x$ is subtracted from $8x$, not added.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$8x - 12 - 3x = 18$",
+     "r": "Multiply each term in the bracket by $4$."
+    },
+    {
+     "w": "$5x = 30$, so $x = 6$",
+     "r": "Collect the $x$ terms, add $12$, then divide by $5$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "f1-a-s-m3",
+   "type": "mcq",
+   "kind": "No solution",
+   "stem": "Which equation has no solution?",
+   "opts": [
+    {
+     "t": "$3x + 6 = 2x$",
+     "fb": "Its solution is $x = -6$.",
+     "ok": false
+    },
+    {
+     "t": "$3x + 2 = x + 2$",
+     "fb": "Its solution is $x = 0$.",
+     "ok": false
+    },
+    {
+     "t": "$3(x + 2) = 3x + 2$",
+     "fb": "It gives $6 = 2$, which is never true.",
+     "ok": true
+    },
+    {
+     "t": "$3(x + 2) = 3x + 6$",
+     "fb": "Every value of $x$ makes it true.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$3x + 6 = 3x + 2$",
+     "r": "Multiply out the bracket."
+    },
+    {
+     "w": "$6 = 2$",
+     "r": "Subtract $3x$ from both sides. The statement is false, so there is no solution."
     }
    ],
    "marks": 1,
@@ -1697,193 +1787,83 @@ window.UNITS.f1={
    "calc": false
   },
   {
-   "id": "f1-s-f1",
-   "type": "frq",
-   "level": "On-level",
-   "title": "Brackets on both sides",
-   "stem": "",
-   "parts": [
+   "id": "f1-a-s-m4",
+   "type": "mcq",
+   "kind": "Rearrange",
+   "stem": "Which is $2x + 5y = 20$ solved for $y$?",
+   "opts": [
     {
-     "label": "a",
-     "marks": 4,
-     "text": "Solve $5(x - 3) - 2 = 2x + 13$.",
-     "sol": [
-      {
-       "w": "$5x - 15 - 2 = 2x + 13$",
-       "r": "Multiply out the bracket.",
-       "m": "M1"
-      },
-      {
-       "w": "$5x - 17 = 2x + 13$",
-       "r": "Collect the numbers on the left.",
-       "m": "M1"
-      },
-      {
-       "w": "$3x = 30$",
-       "r": "Subtract $2x$ and add $17$.",
-       "m": "M1"
-      },
-      {
-       "w": "$x = 10$",
-       "r": "Divide both sides by $3$.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$x = 10$"
-    }
-   ],
-   "marks": 4,
-   "pages": [
-    2,
-    3
-   ],
-   "calc": false
-  },
-  {
-   "id": "f1-s-f2",
-   "type": "frq",
-   "level": "On-level",
-   "title": "Two plans",
-   "stem": "A bike shop rents a bike for $60$ baht plus $25$ baht an hour. A second shop charges $40$ baht an hour and no fixed fee.",
-   "parts": [
-    {
-     "label": "a",
-     "marks": 2,
-     "text": "For $h$ hours, write an equation that makes the two costs equal.",
-     "sol": [
-      {
-       "w": "$60 + 25h = 40h$",
-       "r": "Write each cost and set them equal.",
-       "m": "M1"
-      },
-      {
-       "w": "$h$ is the number of hours",
-       "r": "State what the letter means.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$60 + 25h = 40h$"
+     "t": "$y = 4 - 2x$",
+     "fb": "The $2x$ must be divided by $5$ too.",
+     "ok": false
     },
     {
-     "label": "b",
-     "marks": 2,
-     "text": "After how many hours are the costs equal, and which shop is cheaper for $6$ hours?",
-     "sol": [
-      {
-       "w": "$60 = 15h$, so $h = 4$",
-       "r": "Subtract $25h$ from both sides.",
-       "m": "M1"
-      },
-      {
-       "w": "$210 < 240$, so the first shop",
-       "r": "Put $h = 6$ into both costs.",
-       "m": "A1"
-      },
-      {
-       "f": "[[plot 0 8 0 320 | fn 60+25*x | fd 40*x | pt 4,160 se (4, 160) | xl hours | yl cost (baht)]]",
-       "c": "The first shop is the solid line. After 4 hours it is lower."
-      }
-     ],
-     "ans": "$4$ hours; the first shop"
-    }
-   ],
-   "marks": 4,
-   "pages": [
-    1,
-    3
-   ],
-   "calc": false
-  },
-  {
-   "id": "f1-s-f3",
-   "type": "frq",
-   "level": "Advanced",
-   "title": "Rearrange a formula",
-   "stem": "The area of a shape is given by $A = \\dfrac{1}{2}(p + q)h$.\n\n[[geo auto 240 150 | poly 0,0 8,0 6.2,5 1.2,5 | dash 1.2,5 1.2,0 | rt 1.2,0 8,0 1.2,5 | side 1.2,5 6.2,5 p | side 8,0 0,0 q | side 1.2,5 1.2,0 h]]",
-   "parts": [
-    {
-     "label": "a",
-     "marks": 3,
-     "text": "Solve the formula for $q$.",
-     "sol": [
-      {
-       "w": "$2A = (p + q)h$",
-       "r": "Multiply both sides by $2$.",
-       "m": "M1"
-      },
-      {
-       "w": "$\\dfrac{2A}{h} = p + q$",
-       "r": "Divide both sides by $h$.",
-       "m": "M1"
-      },
-      {
-       "w": "$q = \\dfrac{2A}{h} - p$",
-       "r": "Subtract $p$ from both sides.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$q = \\dfrac{2A}{h} - p$"
+     "t": "$y = 20 - \\dfrac25 x$",
+     "fb": "The $20$ must be divided by $5$ too.",
+     "ok": false
     },
     {
-     "label": "b",
-     "marks": 2,
-     "text": "Find $q$ when $A = 45$, $h = 6$ and $p = 7$.",
-     "sol": [
-      {
-       "w": "$q = \\dfrac{90}{6} - 7$",
-       "r": "Put the values into the formula.",
-       "m": "M1"
-      },
-      {
-       "w": "$q = 8$",
-       "r": "Work out the value.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$8$"
+     "t": "$y = \\dfrac25 x - 4$",
+     "fb": "Both signs have been changed.",
+     "ok": false
+    },
+    {
+     "t": "$y = 4 - \\dfrac25 x$",
+     "fb": "Subtract $2x$, then divide every term by $5$.",
+     "ok": true
     }
    ],
-   "marks": 5,
+   "sol": [
+    {
+     "w": "$5y = 20 - 2x$",
+     "r": "Subtract $2x$ from both sides."
+    },
+    {
+     "w": "$y = 4 - \\dfrac25 x$",
+     "r": "Divide every term by $5$."
+    }
+   ],
+   "marks": 1,
    "pages": [
     4
    ],
    "calc": false
   },
   {
-   "id": "f1-s-m2",
+   "id": "f1-a-s-m5",
    "type": "mcq",
-   "kind": "Key idea",
-   "stem": "How many solutions does $|2x - 6| = 0$ have?",
+   "kind": "Read the solutions",
+   "stem": "The solutions of an equation are shown on the number line. The equation is\n\n[[nl -4 10 1 | [-1,-1] U [7,7] ]]",
    "opts": [
     {
-     "t": "infinitely many",
-     "fb": "Only one value of $x$ works.",
+     "t": "$|x - 4| = 3$",
+     "fb": "Its solutions are $1$ and $7$.",
      "ok": false
     },
     {
-     "t": "two",
-     "fb": "Two cases give the same value here.",
-     "ok": false
-    },
-    {
-     "t": "one",
-     "fb": "Only $x = 3$ makes the inside zero.",
+     "t": "$|x - 3| = 4$",
+     "fb": "Both points are $4$ units from $3$.",
      "ok": true
     },
     {
-     "t": "none",
-     "fb": "Zero is a possible absolute value.",
+     "t": "$|x| = 7$",
+     "fb": "Its solutions are $-7$ and $7$.",
+     "ok": false
+    },
+    {
+     "t": "$|x + 3| = 4$",
+     "fb": "Its solutions are $1$ and $-7$.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "f": "[[plot -1 7 -1 7 | grid | fn abs(2x-6) | pt 3,0 ne (3, 0)]]",
-     "c": "The graph touches the x-axis once."
+     "w": "Midpoint of $-1$ and $7$: $\\dfrac{-1 + 7}{2} = 3$",
+     "r": "The solutions are the same distance from a center."
     },
     {
-     "w": "$2x - 6 = 0$, so $x = 3$",
-     "r": "An absolute value is $0$ only when the inside is $0$."
+     "w": "Distance from the center: $7 - 3 = 4$, so $|x - 3| = 4$",
+     "r": "Write the distance from $3$ as an absolute value."
     }
    ],
    "marks": 1,
@@ -1893,104 +1873,1015 @@ window.UNITS.f1={
    "calc": false
   },
   {
-   "id": "f1-s-f4",
+   "id": "f1-a-s-f1",
    "type": "frq",
-   "level": "Advanced",
-   "title": "Absolute value equation",
+   "level": "On-level",
+   "title": "A fraction coefficient",
    "stem": "",
    "parts": [
     {
      "label": "a",
-     "marks": 4,
-     "text": "Solve $3|2x + 1| - 4 = 17$.",
+     "marks": 2,
+     "text": "Solve $\\dfrac34 x - \\dfrac52 = 2$.",
      "sol": [
       {
-       "w": "$|2x + 1| = 7$",
-       "r": "Add $4$, then divide by $3$.",
+       "h": "Method 1: Clear the fractions"
+      },
+      {
+       "w": "$3x - 10 = 8$",
+       "r": "Multiply every term by $4$.",
        "m": "M1"
       },
       {
-       "w": "$2x + 1 = 7$ or $2x + 1 = -7$",
-       "r": "Write both cases.",
+       "w": "$x = 6$",
+       "r": "Add $10$, then divide by $3$.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Work with fractions"
+      },
+      {
+       "w": "$\\dfrac34 x = \\dfrac92$",
+       "r": "Add $\\dfrac52$ to both sides.",
        "m": "M1"
       },
       {
-       "w": "$x = 3$",
-       "r": "Solve the first case.",
+       "w": "$x = \\dfrac92 \\times \\dfrac43 = 6$",
+       "r": "Multiply both sides by $\\dfrac43$.",
        "m": "A1"
-      },
-      {
-       "w": "$x = -4$",
-       "r": "Solve the second case.",
-       "m": "A1"
-      },
-      {
-       "f": "[[nl -6 6 1 | {-4} U {3}]]",
-       "c": ""
       }
      ],
-     "ans": "$x = 3, -4$"
+     "ans": "$x = 6$"
     },
     {
      "label": "b",
      "marks": 2,
-     "text": "For which $k$ does $|x - 2| = k$ have no solution?",
+     "text": "A tank holds $90$ liters and is leaking $2.5$ liters each hour. After how many hours are $62.5$ liters left?",
      "sol": [
       {
-       "w": "An absolute value is never negative",
-       "r": "State the property used.",
+       "w": "$90 - 2.5h = 62.5$",
+       "r": "Subtract the water lost in $h$ hours from $90$.",
        "m": "M1"
       },
       {
-       "w": "$k < 0$",
-       "r": "Write the condition.",
+       "w": "$h = \\dfrac{27.5}{2.5} = 11$",
+       "r": "Rearrange to $2.5h = 27.5$ and divide by $2.5$.",
        "m": "A1"
       }
      ],
-     "ans": "$k < 0$"
+     "ans": "$11$ hours"
     }
    ],
-   "marks": 6,
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "f1-a-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Two fractions",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $\\dfrac{2(x + 1)}{3} - \\dfrac{x}{4} = 4$.",
+     "sol": [
+      {
+       "w": "$8(x + 1) - 3x = 48$",
+       "r": "Multiply every term by $12$, the lowest common denominator.",
+       "m": "M1"
+      },
+      {
+       "w": "$8x + 8 - 3x = 48$, so $5x = 40$",
+       "r": "Multiply out the bracket and collect like terms.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 8$",
+       "r": "Divide both sides by $5$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 8$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Show that your answer is correct.",
+     "sol": [
+      {
+       "w": "$\\dfrac{2(9)}{3} - \\dfrac84 = 6 - 2 = 4$",
+       "r": "Substitute $x = 8$ into the left side.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Both sides equal $4$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "f1-a-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Fractions on both sides",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $\\dfrac12 (6x - 4) = \\dfrac23 x + 5$.",
+     "sol": [
+      {
+       "w": "$3x - 2 = \\dfrac23 x + 5$",
+       "r": "Multiply out the bracket.",
+       "m": "M1"
+      },
+      {
+       "w": "$9x - 6 = 2x + 15$",
+       "r": "Multiply every term by $3$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 3$",
+       "r": "Subtract $2x$, add $6$, then divide by $7$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 3$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "For which value of $a$ is $ax + 1 = \\dfrac13 (9x + 3)$ true for every $x$?",
+     "sol": [
+      {
+       "w": "$\\dfrac13 (9x + 3) = 3x + 1$, so $a = 3$",
+       "r": "The two sides must be the same expression.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$a = 3$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "f1-a-s-f4",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "A letter on both sides",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $ax + 7 = bx - 2$ for $x$, where $a \\ne b$.",
+     "sol": [
+      {
+       "w": "$ax - bx = -2 - 7$",
+       "r": "Collect the terms with $x$ on one side.",
+       "m": "M1"
+      },
+      {
+       "w": "$x(a - b) = -9$",
+       "r": "Take $x$ out as a common factor.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = \\dfrac{-9}{a - b}$",
+       "r": "Divide both sides by $a - b$.",
+       "m": "A1"
+      },
+      {
+       "n": "$x = \\dfrac{9}{b - a}$ is the same answer."
+      }
+     ],
+     "ans": "$x = \\dfrac{9}{b - a}$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Find $x$ when $a = 2$ and $b = 5$.",
+     "sol": [
+      {
+       "w": "$x = \\dfrac{9}{5 - 2} = 3$",
+       "r": "Substitute into the formula for $x$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 3$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "f1-a-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Limits",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Solve $2|x - 1| + 3 = 15$.",
+     "sol": [
+      {
+       "w": "$|x - 1| = 6$",
+       "r": "Subtract $3$, then divide by $2$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 7$ or $x = -5$",
+       "r": "Solve $x - 1 = 6$ and $x - 1 = -6$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 7$ or $x = -5$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "A metal rod should be $40$ mm long. It can differ by up to $0.3$ mm. Write an absolute value equation for the two limits and solve it.",
+     "sol": [
+      {
+       "w": "$|x - 40| = 0.3$",
+       "r": "The distance from $40$ is $0.3$ at the limits.",
+       "m": "M1"
+      },
+      {
+       "w": "$39.7$ mm and $40.3$ mm",
+       "r": "Solve $x - 40 = \\pm 0.3$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$39.7$ mm and $40.3$ mm"
+    }
+   ],
+   "marks": 4,
    "pages": [
     5
    ],
    "calc": false
   },
   {
-   "id": "f1-s-f5",
+   "id": "f1-a-s-f6",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Trapezoid formula",
+   "stem": "The area of a trapezoid is $A = \\dfrac{h(a + b)}{2}$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve the formula for $a$.",
+     "sol": [
+      {
+       "w": "$2A = h(a + b)$",
+       "r": "Multiply both sides by $2$.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\dfrac{2A}{h} = a + b$",
+       "r": "Divide both sides by $h$.",
+       "m": "M1"
+      },
+      {
+       "w": "$a = \\dfrac{2A}{h} - b$",
+       "r": "Subtract $b$ from both sides.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$a = \\dfrac{2A}{h} - b$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "A trapezoid has parallel sides $x$ cm and $(2x + 1)$ cm, height $6$ cm and area $39$ cm². Find $x$.\n\n[[geo auto 240 150 | poly 0,0 9,0 6,6 2,6 | dash 2,6 2,0 | rt 2,0 9,0 2,6 | side 2,6 6,6 x | side 9,0 0,0 2x + 1 | side 2,6 2,0 6 cm]]",
+     "sol": [
+      {
+       "w": "$39 = \\dfrac{6(x + 2x + 1)}{2}$",
+       "r": "Substitute into the area formula.",
+       "m": "M1"
+      },
+      {
+       "w": "$39 = 9x + 3$",
+       "r": "Collect like terms and simplify the fraction.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 4$",
+       "r": "Subtract $3$, then divide by $9$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 4$"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    2,
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "f1-a-s-f7",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Distances on a number line",
+   "stem": "Points $P$ and $Q$ are at $2$ and $10$ on a number line. Point $X$ is at $x$.\n\n[[nl 0 16 2 | [2,2] U [10,10] ]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $|x - 2| = |x - 10|$.",
+     "sol": [
+      {
+       "h": "Method 1: Two cases"
+      },
+      {
+       "w": "$x - 2 = x - 10$ or $x - 2 = -(x - 10)$",
+       "r": "The two insides are equal or opposite.",
+       "m": "M1"
+      },
+      {
+       "w": "The first gives $-2 = -10$, which is impossible",
+       "r": "Subtract $x$ from both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 6$",
+       "r": "The second gives $2x = 12$.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Use distance"
+      },
+      {
+       "w": "$X$ is the same distance from $2$ and from $10$",
+       "r": "$|x - 2|$ is the distance from $X$ to $P$.",
+       "m": "M1"
+      },
+      {
+       "w": "So $X$ is halfway between them",
+       "r": "Only the midpoint is equally far from both.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = \\dfrac{2 + 10}{2} = 6$",
+       "r": "Find the midpoint.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 6$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Solve $|x - 2| = 3|x - 10|$.",
+     "sol": [
+      {
+       "w": "$x - 2 = 3(x - 10)$ or $x - 2 = -3(x - 10)$",
+       "r": "Write the two cases.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 14$",
+       "r": "The first gives $28 = 2x$.",
+       "m": "A1"
+      },
+      {
+       "w": "$x = 8$",
+       "r": "The second gives $4x = 32$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 14$ or $x = 8$"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    3,
+    5
+   ],
+   "calc": false
+  }
+ ],
+ "setb": [
+  {
+   "id": "f1-b-s-m1",
+   "type": "mcq",
+   "kind": "Work backward",
+   "stem": "Which equation has the solution $x = -6$?",
+   "opts": [
+    {
+     "t": "$5 - x = -1$",
+     "fb": "Its solution is $x = 6$.",
+     "ok": false
+    },
+    {
+     "t": "$-2x + 1 = -11$",
+     "fb": "Its solution is $x = 6$.",
+     "ok": false
+    },
+    {
+     "t": "$\\dfrac{x}{2} - 3 = 0$",
+     "fb": "Its solution is $x = 6$.",
+     "ok": false
+    },
+    {
+     "t": "$3x + 4 = -14$",
+     "fb": "$3(-6) + 4 = -14$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$3(-6) + 4 = -18 + 4 = -14$",
+     "r": "Substitute $x = -6$. A solution makes the two sides equal."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "f1-b-s-m2",
+   "type": "mcq",
+   "kind": "Same solution",
+   "stem": "Which equation has the same solution as $5 - 2(x - 4) = 1$?",
+   "opts": [
+    {
+     "t": "$13 + 2x = 1$",
+     "fb": "The $-2$ multiplies the $x$ too.",
+     "ok": false
+    },
+    {
+     "t": "$-3 - 2x = 1$",
+     "fb": "$-2 \\times (-4)$ is $+8$, not $-8$.",
+     "ok": false
+    },
+    {
+     "t": "$3x - 12 = 1$",
+     "fb": "The $5 - 2$ cannot be done before the bracket is multiplied.",
+     "ok": false
+    },
+    {
+     "t": "$13 - 2x = 1$",
+     "fb": "$-2 \\times (-4) = +8$, and $5 + 8 = 13$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$5 - 2x + 8 = 1$",
+     "r": "Multiply each term in the bracket by $-2$."
+    },
+    {
+     "w": "$13 - 2x = 1$",
+     "r": "Collect the numbers. Both equations have the solution $x = 6$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "f1-b-s-m3",
+   "type": "mcq",
+   "kind": "Missing number",
+   "stem": "For which value of $n$ is $2(2x + 3) = 4x + n$ true for every value of $x$?",
+   "opts": [
+    {
+     "t": "$n = 0$",
+     "fb": "Then $6 = 0$, so there is no solution.",
+     "ok": false
+    },
+    {
+     "t": "$n = 6$",
+     "fb": "Both sides are then $4x + 6$.",
+     "ok": true
+    },
+    {
+     "t": "$n = 2$",
+     "fb": "The two sides must have the same constant, which is $2 \\times 3$.",
+     "ok": false
+    },
+    {
+     "t": "$n = 3$",
+     "fb": "The $2$ multiplies the $3$ as well.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$4x + 6 = 4x + n$",
+     "r": "Multiply out the bracket."
+    },
+    {
+     "w": "$n = 6$",
+     "r": "The two sides are the same expression only when the constants match."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "f1-b-s-m4",
+   "type": "mcq",
+   "kind": "Work backward",
+   "stem": "A formula was solved for $b$, and the result is $b = \\dfrac{2A}{h}$. The original formula could be",
+   "opts": [
+    {
+     "t": "$A = \\dfrac{2h}{b}$",
+     "fb": "This gives $b = \\dfrac{2h}{A}$.",
+     "ok": false
+    },
+    {
+     "t": "$A = \\dfrac{bh}{2}$",
+     "fb": "Multiply by $2$, then divide by $h$.",
+     "ok": true
+    },
+    {
+     "t": "$A = \\dfrac{b + h}{2}$",
+     "fb": "This gives $b = 2A - h$.",
+     "ok": false
+    },
+    {
+     "t": "$A = 2bh$",
+     "fb": "This gives $b = \\dfrac{A}{2h}$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$2A = bh$",
+     "r": "Multiply both sides of $A = \\dfrac{bh}{2}$ by $2$."
+    },
+    {
+     "w": "$b = \\dfrac{2A}{h}$",
+     "r": "Divide both sides by $h$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "f1-b-s-m5",
+   "type": "mcq",
+   "kind": "How many",
+   "stem": "How many solutions does $|3x + 2| + 5 = 1$ have?",
+   "opts": [
+    {
+     "t": "infinitely many",
+     "fb": "No value of $x$ works.",
+     "ok": false
+    },
+    {
+     "t": "two",
+     "fb": "There are two only when the absolute value equals a positive number.",
+     "ok": false
+    },
+    {
+     "t": "none",
+     "fb": "It gives $|3x + 2| = -4$, and an absolute value is never negative.",
+     "ok": true
+    },
+    {
+     "t": "one",
+     "fb": "A negative value is not possible at all.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$|3x + 2| = 1 - 5 = -4$",
+     "r": "Subtract $5$ from both sides."
+    },
+    {
+     "w": "No solution",
+     "r": "An absolute value is a distance, so it cannot be negative."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "f1-b-s-f1",
    "type": "frq",
    "level": "On-level",
-   "title": "Fractions",
+   "title": "A negative fraction",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Solve $2.5 - \\dfrac23 t = -\\dfrac32$.",
+     "sol": [
+      {
+       "w": "$-\\dfrac23 t = -4$",
+       "r": "Subtract $2.5$ from both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$t = 6$",
+       "r": "Multiply both sides by $-\\dfrac32$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$t = 6$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Two thirds of a number, less $5$, is $9$. Find the number.",
+     "sol": [
+      {
+       "w": "$\\dfrac23 n - 5 = 9$",
+       "r": "Write the sentence as an equation.",
+       "m": "M1"
+      },
+      {
+       "w": "$n = 14 \\times \\dfrac32 = 21$",
+       "r": "Add $5$, then multiply by $\\dfrac32$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$21$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "f1-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Sides with fractions",
+   "stem": "The sides of a triangle are $x$ cm, $\\dfrac{x + 3}{2}$ cm and $\\dfrac{2x}{3}$ cm. The perimeter is $21$ cm.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find $x$.",
+     "sol": [
+      {
+       "w": "$x + \\dfrac{x + 3}{2} + \\dfrac{2x}{3} = 21$",
+       "r": "Add the sides and set the sum equal to the perimeter.",
+       "m": "M1"
+      },
+      {
+       "w": "$6x + 3(x + 3) + 4x = 126$",
+       "r": "Multiply every term by $6$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 9$",
+       "r": "Collect to $13x + 9 = 126$, then solve.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 9$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "What kind of triangle is it?",
+     "sol": [
+      {
+       "w": "Sides $9$, $6$ and $6$, so it is isosceles",
+       "r": "Two sides are equal.",
+       "m": "A1"
+      }
+     ],
+     "ans": "Isosceles"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "f1-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Decimals on both sides",
    "stem": "",
    "parts": [
     {
      "label": "a",
      "marks": 3,
-     "text": "Solve $\\dfrac{3x - 4}{5} = 4$.",
+     "text": "Solve $0.6(x - 5) = 0.25x + 0.5$.",
      "sol": [
       {
-       "w": "$3x - 4 = 20$",
-       "r": "Multiply both sides by $5$.",
+       "w": "$0.6x - 3 = 0.25x + 0.5$",
+       "r": "Multiply out the bracket.",
        "m": "M1"
       },
       {
-       "w": "$3x = 24$",
-       "r": "Add $4$ to both sides.",
+       "w": "$0.35x = 3.5$",
+       "r": "Subtract $0.25x$ and add $3$.",
        "m": "M1"
       },
       {
-       "w": "$x = 8$",
-       "r": "Divide both sides by $3$.",
+       "w": "$x = 10$",
+       "r": "Divide both sides by $0.35$.",
        "m": "A1"
       }
      ],
-     "ans": "$x = 8$"
+     "ans": "$x = 10$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "For which value of $c$ is $4(x + c) = 4x + 10$ true for every $x$?",
+     "sol": [
+      {
+       "w": "$4x + 4c = 4x + 10$, so $c = 2.5$",
+       "r": "The constants must match.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$c = 2.5$"
     }
    ],
-   "marks": 3,
+   "marks": 4,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "f1-b-s-f4",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "Surface area of a cylinder",
+   "stem": "The surface area of a cylinder is $S = 2\\pi r^2 + 2\\pi r h$.\n\n[[solid cyl 4 8 | r r | h h]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Solve the formula for $h$.",
+     "sol": [
+      {
+       "w": "$S - 2\\pi r^2 = 2\\pi r h$",
+       "r": "Subtract $2\\pi r^2$ from both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$h = \\dfrac{S - 2\\pi r^2}{2\\pi r}$",
+       "r": "Divide both sides by $2\\pi r$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$h = \\dfrac{S - 2\\pi r^2}{2\\pi r}$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "A cylinder has $S = 96\\pi$ and $r = 4$. Find $h$.",
+     "sol": [
+      {
+       "w": "$h = \\dfrac{96\\pi - 32\\pi}{8\\pi}$",
+       "r": "Substitute $S = 96\\pi$ and $r = 4$.",
+       "m": "M1"
+      },
+      {
+       "w": "$h = 8$",
+       "r": "Simplify the fraction $\\dfrac{64\\pi}{8\\pi}$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$h = 8$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "f1-b-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Fridge temperature",
+   "stem": "The temperature in a fridge goes from a low of $1^\\circ$C to a high of $6^\\circ$C.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write an absolute value equation whose solutions are $1$ and $6$.",
+     "sol": [
+      {
+       "w": "Center $\\dfrac{1 + 6}{2} = 3.5$ and distance $2.5$",
+       "r": "Find the midpoint and the distance to each end.",
+       "m": "M1"
+      },
+      {
+       "w": "$|t - 3.5| = 2.5$",
+       "r": "Write the distance from the center as an absolute value.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$|t - 3.5| = 2.5$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Solve $|2x - 5| = x + 1$.",
+     "sol": [
+      {
+       "w": "$2x - 5 = x + 1$ or $2x - 5 = -(x + 1)$",
+       "r": "The inside equals $x + 1$ or its opposite.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 6$ or $x = \\dfrac43$",
+       "r": "Solve both equations. Both make $x + 1$ positive.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 6$ or $x = \\dfrac43$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "f1-b-s-f6",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Number puzzle",
+   "stem": "Half of a number, plus $4$, is equal to one third of the same number, plus $7$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the number.",
+     "sol": [
+      {
+       "w": "$\\dfrac12 n + 4 = \\dfrac13 n + 7$",
+       "r": "Write the sentence as an equation.",
+       "m": "M1"
+      },
+      {
+       "w": "$3n + 24 = 2n + 42$",
+       "r": "Multiply every term by $6$.",
+       "m": "M1"
+      },
+      {
+       "w": "$n = 18$",
+       "r": "Subtract $2n$ and $24$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$18$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Another number $m$ satisfies $\\dfrac12 m + 4 = \\dfrac12 (m + 8)$. What can $m$ be? Explain.",
+     "sol": [
+      {
+       "w": "$\\dfrac12 m + 4 = \\dfrac12 m + 4$",
+       "r": "Multiply out the bracket on the right side.",
+       "m": "M1"
+      },
+      {
+       "w": "Any number",
+       "r": "Both sides are the same expression.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Any number"
+    },
+    {
+     "label": "c",
+     "marks": 1,
+     "text": "Is there a number with $\\dfrac12 n + 4 = \\dfrac12 n + 7$?",
+     "sol": [
+      {
+       "w": "No, because it gives $4 = 7$",
+       "r": "Subtract $\\dfrac12 n$ from both sides.",
+       "m": "R1"
+      }
+     ],
+     "ans": "No"
+    }
+   ],
+   "marks": 6,
    "pages": [
     1,
-    2
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "f1-b-s-f7",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A temperature limit",
+   "stem": "A medicine must be kept at a temperature $C$ with $|C - 20| = 1.5$ at its two limits, where $C$ is in degrees Celsius. The temperature in Fahrenheit is $F = \\dfrac95 C + 32$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the two limits in Celsius.",
+     "sol": [
+      {
+       "w": "$C - 20 = 1.5$ or $C - 20 = -1.5$",
+       "r": "Write the two cases.",
+       "m": "M1"
+      },
+      {
+       "w": "$C = 21.5$ or $C = 18.5$",
+       "r": "Add $20$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$18.5^\\circ$C and $21.5^\\circ$C"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Change both limits to Fahrenheit.",
+     "sol": [
+      {
+       "w": "$F = \\dfrac95 (18.5) + 32$ and $F = \\dfrac95 (21.5) + 32$",
+       "r": "Substitute each limit into the formula.",
+       "m": "M1"
+      },
+      {
+       "w": "$65.3^\\circ$F and $70.7^\\circ$F",
+       "r": "Work out both values.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$65.3^\\circ$F and $70.7^\\circ$F"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Write an absolute value equation in $F$ for the two limits.",
+     "sol": [
+      {
+       "w": "Center $68$ and distance $2.7$",
+       "r": "Find the midpoint of $65.3$ and $70.7$, and the distance to each end.",
+       "m": "M1"
+      },
+      {
+       "w": "$|F - 68| = 2.7$",
+       "r": "Write the distance from the center.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$|F - 68| = 2.7$"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    4,
+    5
    ],
    "calc": false
   }

@@ -1,0 +1,79 @@
+@@bank a-eq1-m
+@@mcq Solve
+The solution of $\dfrac{x}{4} + 7 = 3$ is
+* $x = -16$ :: $\dfrac{-16}{4} + 7 = 3$.
+- $x = 40$ :: $7$ has to be subtracted from both sides, not added.
+- $x = -1$ :: After subtracting $7$, multiply by $4$, do not divide.
+- $x = \dfrac52$ :: Both operations have been undone the wrong way.
+>> $\dfrac{x}{4} = 3 - 7 = -4$ || Subtract $7$ from both sides.
+>> $x = -4 \times 4 = -16$ || Multiply both sides by $4$.
+?? R(-16,4)+7==3
+@@bank b-eq1-m
+@@mcq Work backward
+Which equation has the solution $x = -6$?
+* $3x + 4 = -14$ :: $3(-6) + 4 = -14$.
+- $\dfrac{x}{2} - 3 = 0$ :: Its solution is $x = 6$.
+- $5 - x = -1$ :: Its solution is $x = 6$.
+- $-2x + 1 = -11$ :: Its solution is $x = 6$.
+>> $3(-6) + 4 = -18 + 4 = -14$ || Substitute $x = -6$. A solution makes the two sides equal.
+?? 3*(-6)+4==-14
+@@bank a-eq2-m
+@@mcq Solve
+What is the solution of $4(2x - 3) - 3x = 18$?
+* $x = 6$ :: $4(9) - 18 = 18$.
+- $x = \dfrac{21}{5}$ :: The $4$ must multiply the $3$ as well as the $2x$.
+- $x = \dfrac{6}{5}$ :: Add $12$ to both sides, do not subtract it.
+- $x = \dfrac{30}{11}$ :: The $3x$ is subtracted from $8x$, not added.
+>> $8x - 12 - 3x = 18$ || Multiply each term in the bracket by $4$.
+>> $5x = 30$, so $x = 6$ || Collect the $x$ terms, add $12$, then divide by $5$.
+?? 4*(2*6-3)-3*6==18
+@@bank b-eq2-m
+@@mcq Same solution
+Which equation has the same solution as $5 - 2(x - 4) = 1$?
+* $13 - 2x = 1$ :: $-2 \times (-4) = +8$, and $5 + 8 = 13$.
+- $13 + 2x = 1$ :: The $-2$ multiplies the $x$ too.
+- $3x - 12 = 1$ :: The $5 - 2$ cannot be done before the bracket is multiplied.
+- $-3 - 2x = 1$ :: $-2 \times (-4)$ is $+8$, not $-8$.
+>> $5 - 2x + 8 = 1$ || Multiply each term in the bracket by $-2$.
+>> $13 - 2x = 1$ || Collect the numbers. Both equations have the solution $x = 6$.
+?? 5-2*(6-4)==1 and 13-2*6==1
+@@bank a-eq3-m
+@@mcq No solution
+Which equation has no solution?
+* $3(x + 2) = 3x + 2$ :: It gives $6 = 2$, which is never true.
+- $3(x + 2) = 3x + 6$ :: Every value of $x$ makes it true.
+- $3x + 2 = x + 2$ :: Its solution is $x = 0$.
+- $3x + 6 = 2x$ :: Its solution is $x = -6$.
+>> $3x + 6 = 3x + 2$ || Multiply out the bracket.
+>> $6 = 2$ || Subtract $3x$ from both sides. The statement is false, so there is no solution.
+?? expand(3*(x+2))-3*x==6
+@@bank b-eq3-m
+@@mcq Missing number
+For which value of $n$ is $2(2x + 3) = 4x + n$ true for every value of $x$?
+* $n = 6$ :: Both sides are then $4x + 6$.
+- $n = 3$ :: The $2$ multiplies the $3$ as well.
+- $n = 2$ :: The two sides must have the same constant, which is $2 \times 3$.
+- $n = 0$ :: Then $6 = 0$, so there is no solution.
+>> $4x + 6 = 4x + n$ || Multiply out the bracket.
+>> $n = 6$ || The two sides are the same expression only when the constants match.
+?? expand(2*(2*x+3))==4*x+6
+@@bank a-eq4-m
+@@mcq Rearrange
+Which is $2x + 5y = 20$ solved for $y$?
+* $y = 4 - \dfrac25 x$ :: Subtract $2x$, then divide every term by $5$.
+- $y = 20 - \dfrac25 x$ :: The $20$ must be divided by $5$ too.
+- $y = 4 - 2x$ :: The $2x$ must be divided by $5$ too.
+- $y = \dfrac25 x - 4$ :: Both signs have been changed.
+>> $5y = 20 - 2x$ || Subtract $2x$ from both sides.
+>> $y = 4 - \dfrac25 x$ || Divide every term by $5$.
+?? expand(2*x+5*(4-R(2,5)*x))==20
+@@bank b-eq4-m
+@@mcq Work backward
+A formula was solved for $b$, and the result is $b = \dfrac{2A}{h}$. The original formula could be
+* $A = \dfrac{bh}{2}$ :: Multiply by $2$, then divide by $h$.
+- $A = 2bh$ :: This gives $b = \dfrac{A}{2h}$.
+- $A = \dfrac{2h}{b}$ :: This gives $b = \dfrac{2h}{A}$.
+- $A = \dfrac{b + h}{2}$ :: This gives $b = 2A - h$.
+>> $2A = bh$ || Multiply both sides of $A = \dfrac{bh}{2}$ by $2$.
+>> $b = \dfrac{2A}{h}$ || Divide both sides by $h$.
+?? solve(n*c/2 - p, n)==[2*p/c]
