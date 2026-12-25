@@ -83,7 +83,7 @@ Directions are `n ne e se s sw w nw`.
 | Item | Draws |
 |---|---|
 | `1,-2,-3` | A polynomial from its coefficients. A second one is dashed. |
-| `fn EXPR ; lo hi`, `fd EXPR ; lo hi` | Any curve in `x`, solid or dashed. The ends are optional. For growth write `2^x`. |
+| `fn EXPR ; lo hi`, `fd EXPR ; lo hi` | Any curve in `x`, solid or dashed. The ends are optional. For growth write `2^x`. Functions: `sqrt abs cbrt sin cos tan asin acos atan ln log`. |
 | `line m,b` `dash m,b` `vl c` `vd c` | Lines, solid or dashed |
 | `abs a,h,k` `root a,h,k,n` `rat a,h,k` | Absolute value, root and rational graphs. `rat` includes its asymptotes. |
 | `seg a b oc`, `open p`, `dots p p p` | A segment with open or closed ends, an open circle, data points |

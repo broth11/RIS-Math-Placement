@@ -75,7 +75,7 @@ const beside = (x, y, s, dir = 'ne', gap = 9) => {
 
 // A formula in x, such as "3*2^x - 1" or "sqrt(x + 4)", turned into a function. Multiplication signs may be left out: "2x".
 function formula(src) {
-  const T = src.match(/\d+\.?\d*|\.\d+|[a-z]+|[-+*/^()]/g) || [], F = {sqrt: Math.sqrt, abs: Math.abs, sin: Math.sin, cos: Math.cos, tan: Math.tan, ln: Math.log, log: Math.log10, cbrt: Math.cbrt};
+  const T = src.match(/\d+\.?\d*|\.\d+|[a-z]+|[-+*/^()]/g) || [], F = {sqrt: Math.sqrt, abs: Math.abs, sin: Math.sin, cos: Math.cos, tan: Math.tan, asin: Math.asin, acos: Math.acos, atan: Math.atan, ln: Math.log, log: Math.log10, cbrt: Math.cbrt};
   let i = 0;
   const sum = () => { let a = prod(); while (T[i] === '+' || T[i] === '-') { const o = T[i++], l = a, r = prod(); a = o === '+' ? x => l(x) + r(x) : x => l(x) - r(x); } return a; };
   const prod = () => { let a = sign(); while (i < T.length && !'+-)'.includes(T[i])) { const o = '*/'.includes(T[i]) ? T[i++] : '*', l = a, r = sign(); a = o === '*' ? x => l(x) * r(x) : x => l(x) / r(x); } return a; };

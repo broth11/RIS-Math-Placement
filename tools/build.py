@@ -51,6 +51,7 @@ UNITS = {
     "a3": ("m10a-unit3", 3, "Counting Techniques and Probability Distributions"),
     "a4": ("m10a-unit4", 4, "Exponential and Logarithmic Functions"),
     "a5": ("m10a-unit5", 5, "Rational Functions"),
+    "a6": ("m10a-unit6", 6, "Trigonometry"),
     # AP Precalculus (p): practice for students entering AP Calculus.
     "p1": ("apc-unit1", 1, "Polynomial and Rational Functions"),
     "p2": ("apc-unit2", 2, "Exponential and Logarithmic Functions"),

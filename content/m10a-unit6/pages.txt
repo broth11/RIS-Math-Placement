@@ -1,0 +1,1367 @@
+@@page 1 | Right triangle trigonometry | 6.01 |  | Trigonometry | C | mai
+Use sine, cosine and tangent to find sides and angles, and solve problems with angles of elevation.
+@@mcq Key idea
+A right triangle has the side opposite angle $\theta$ equal to $7$, the adjacent side $24$ and the hypotenuse $25$. What is $\tan\theta$?
+* $\dfrac{7}{24}$ :: Tangent is opposite over adjacent.
+- $\dfrac{7}{25}$ :: That is $\sin\theta$. ::: Used the hypotenuse.
+- $\dfrac{24}{25}$ :: That is $\cos\theta$. ::: Found the cosine.
+- $\dfrac{24}{7}$ :: The opposite side goes on top. ::: Turned the ratio over.
+~plan Name the three sides relative to the angle, then choose the ratio.
+>> $\tan\theta = \dfrac{7}{24}$ || Opposite is $7$, adjacent is $24$.
+~rule Tangent ratio | opposite $7$, adjacent $24$
+>> [[geo auto | poly 0,0 24,0 24,7 | rt 24,0 0,0 24,7 | side 24,0 0,0 24 | side 24,7 24,0 7 | side 0,0 24,7 25 | arc 0,0 24,0 24,7 | tag 2.6,0 ne θ]]
+~check The three sides satisfy $7^2 + 24^2 = 625 = 25^2$.
+?? 7**2+24**2==25**2
+@@mcq First step
+The hypotenuse of a right triangle is $10$ and one angle is $40^\circ$. Which equation gives the side $x$ next to that angle?
+* $x = 10\cos 40^\circ$ :: Adjacent and hypotenuse go with cosine.
+- $x = 10\sin 40^\circ$ :: Sine gives the side opposite the angle. ::: Chose the opposite side.
+- $x = \dfrac{10}{\cos 40^\circ}$ :: The adjacent side is shorter than the hypotenuse. ::: Divided instead of multiplying.
+- $x = 10\tan 40^\circ$ :: Tangent does not use the hypotenuse. ::: Used a ratio with the other two sides.
+~plan Identify which two sides are involved.
+>> $\cos 40^\circ = \dfrac{x}{10}$ || Adjacent over hypotenuse.
+~rule Cosine ratio | adjacent $x$, hypotenuse $10$
+>> [[geo auto | poly 0,0 7.66,0 7.66,6.43 | rt 7.66,0 0,0 7.66,6.43 | side 7.66,0 0,0 x | side 0,0 7.66,6.43 10 | ang 0,0 7.66,0 7.66,6.43 40°]]
+~check The answer, about $7.66$, is less than the hypotenuse.
+?? near(10*cos(40*pi/180),7.66)
+@@mcq Common mistake
+A student types $\sin 30$ and the calculator shows $-0.988$. What went wrong?
+* The calculator is in radian mode :: In degrees, $\sin 30^\circ = 0.5$.
+- Sine of an angle is always negative :: Sine is positive for acute angles. ::: Thought sine can be negative for small angles.
+- The angle must be written as $-30$ :: A sign change does not fix the units. ::: Changed the sign.
+- The calculator needs $\cos 30$ :: The problem asked for a sine. ::: Switched functions.
+~plan Compare with the value you expect for a small acute angle.
+>> $\sin 30^\circ = 0.5$ || The expected value in degrees.
+~rule Radian and degree mode | set degrees for $30^\circ$
+>> $\sin(30 \text{ radians}) = -0.988$ || The display matches radians.
+~check Switching the mode to degrees gives $0.5$.
+?? near(sin(30),-0.988) and near(sin(30*pi/180),0.5)
+@@mcq Conclusion
+The angle of elevation from a point to the top of a tree is $32^\circ$ and the point is $15$ m from the base. Which gives the height $h$?
+* $h = 15\tan 32^\circ$ :: The height is opposite and the distance is adjacent.
+- $h = 15\sin 32^\circ$ :: The distance is not the hypotenuse. ::: Treated the ground as the slope.
+- $h = \dfrac{15}{\tan 32^\circ}$ :: Check which side is opposite. ::: Divided by the tangent.
+- $h = 15\cos 32^\circ$ :: Cosine gives a side adjacent to the angle. ::: Chose cosine for the height.
+~plan The height and the ground are the two legs.
+>> $\tan 32^\circ = \dfrac{h}{15}$ || Opposite over adjacent.
+~rule Tangent ratio | opposite $h$, adjacent $15$
+>> [[geo auto | poly 0,0 15,0 15,9.37 | rt 15,0 0,0 15,9.37 | side 15,0 0,0 15 m | side 15,9.37 15,0 h | ang 0,0 15,0 15,9.37 32°]]
+~check The height, about $9.4$ m, is less than the distance, as for an angle below $45^\circ$.
+?? near(15*tan(32*pi/180),9.37)
+@@frq Basic | Two sides of a triangle
+A right triangle has a hypotenuse of $12$ cm and an angle of $35^\circ$.
+
+[[geo auto | poly 0,0 9.83,0 9.83,6.88 | rt 9.83,0 0,0 9.83,6.88 | side 0,0 9.83,6.88 12 cm | ang 0,0 9.83,0 9.83,6.88 35°]]
+(a) [2] Find the side opposite the $35^\circ$ angle.
+~plan Use the ratio that joins the opposite side and the hypotenuse.
+>> $\text{opposite} = 12\sin 35^\circ$ || Rearrange the sine ratio. || M1
+~rule Sine ratio | hypotenuse $12$
+>> $= 6.88$ cm || Calculate in degree mode. || A1
+~check The side is shorter than $12$ cm.
+= $6.88$ cm
+?? near(12*sin(35*pi/180),6.88)
+(b) [2] Find the side adjacent to the angle.
+~plan Use the other ratio with the hypotenuse.
+>> $\text{adjacent} = 12\cos 35^\circ$ || Rearrange the cosine ratio. || M1
+~rule Cosine ratio | hypotenuse $12$
+>> $= 9.83$ cm || Work out the value on the GDC. || A1
+~check Squaring both sides, $6.88^2 + 9.83^2$ is close to $144$.
+= $9.83$ cm
+?? near(12*cos(35*pi/180),9.83)
+@@frq On-level | A ladder
+A ladder $6$ m long leans against a vertical wall and makes an angle of $68^\circ$ with the ground.
+
+[[geo auto | seg 0,0 0,6 | seg 0,0 4,0 | bold 2.25,0 0,5.56 | rt 0,0 2.25,0 0,5.56 | side 0,5.56 2.25,0 6 m | ang 2.25,0 0,5.56 0,0 68°]]
+(a) [2] How high up the wall does the ladder reach?
+~plan The height is opposite the angle at the ground.
+>> Height $= 6\sin 68^\circ$ || Use the sine ratio. || M1
+~rule Sine ratio | hypotenuse $6$
+>> Height $= 5.56$ m || Evaluate in degree mode. || A1
+~check The height is just under the ladder's length.
+= $5.56$ m
+?? near(6*sin(68*pi/180),5.56)
+(b) [2] How far is the foot of the ladder from the wall?
+~plan The ground distance is adjacent to the angle.
+>> Ground distance $= 6\cos 68^\circ$ || Use the cosine ratio. || M1
+~rule Cosine ratio | hypotenuse $6$
+>> Ground distance $= 2.25$ m || Keep three figures at the end. || A1
+~check The square of $5.56$ and of $2.25$ total about $36$.
+= $2.25$ m
+?? near(6*cos(68*pi/180),2.25)
+(c) [2] The foot is moved so that it is $3$ m from the wall. Find the new angle with the ground.
+~plan Now two sides are known, so use an inverse ratio.
+>> $\cos\theta = \dfrac36$ || Adjacent over hypotenuse. || M1
+~rule Inverse trigonometric ratio | $\theta = \cos^{-1}\dfrac12$
+>> $\theta = 60^\circ$ || The ground angle. || A1
+~check Sine of this angle gives a height of $6\sin 60^\circ \approx 5.2$ m.
+= $60^\circ$
+?? near(acos(R(1,2))*180/pi,60)
+@@frq Advanced | Two sightings
+From point $A$ the angle of elevation of the top of a tower is $28^\circ$. From point $B$, which is $40$ m closer to the tower on level ground, it is $47^\circ$.
+
+[[geo auto 300 200 | seg 0,0 79.4,0 | bold 79.4,0 79.4,42.2 | rt 79.4,0 0,0 79.4,42.2 | seg 0,0 79.4,42.2 | seg 40,0 79.4,42.2 | ang 0,0 79.4,0 79.4,42.2 28° | ang 40,0 79.4,0 79.4,42.2 47° | tag 0,0 s A | tag 40,0 s B | side 40,0 0,0 40 m]]
+(a) [4] Find the height of the tower.
+~plan Write the distance to the tower from each point in terms of the height.
+>> Let $h$ be the height of the tower in metres. From $A$ the distance is $\dfrac{h}{\tan 28^\circ}$, from $B$ it is $\dfrac{h}{\tan 47^\circ}$ || Rearrange the tangent ratio. || M1
+~rule Tangent ratio | height $h$
+>> $\dfrac{h}{\tan 28^\circ} - \dfrac{h}{\tan 47^\circ} = 40$ || The difference of the distances is $40$. || M1
+>> $h = \dfrac{40}{\dfrac{1}{\tan 28^\circ} - \dfrac{1}{\tan 47^\circ}}$ || Factor out $h$. || A1
+~rule Greatest common factor | the factor $h$
+>> $h = 42.2$ m || Evaluate on the calculator. || A1
+>> [[geo auto 260 180 | seg 0,0 79.4,0 | bold 79.4,0 79.4,42.2 | rt 79.4,0 0,0 79.4,42.2 | seg 40,0 79.4,42.2 | tag 40,0 s B | side 79.4,42.2 79.4,0 h]]
+~check The distances are $79.4$ m and $39.4$ m, which differ by $40$.
+= $42.2$ m
+?? near(40/(1/tan(28*pi/180)-1/tan(47*pi/180)),42.2)
+(b) [2] Find the straight-line distance from $B$ to the top of the tower.
+~plan The line from $B$ is the hypotenuse of the right triangle at $B$.
+>> Distance $= \dfrac{h}{\sin 47^\circ}$ || Rearrange the sine ratio. || M1
+~rule Sine ratio | height $h$ opposite
+>> Distance $= 57.7$ m || Use the unrounded height. || A1
+~check The distance is longer than the height, $42.2$ m.
+= $57.7$ m
+?? near(40/(1/tan(28*pi/180)-1/tan(47*pi/180))/sin(47*pi/180),57.7)
+@@page 2 | Bearings | 6.02 | 1 | Trigonometry | C | mai
+Use three-figure bearings and right triangles to find distances and directions.
+@@mcq Key idea
+What is the three-figure bearing of due west?
+* $270^\circ$ :: Bearings turn clockwise from north.
+- $090^\circ$ :: That is due east. ::: Turned the wrong way.
+- $180^\circ$ :: That is due south. ::: Stopped at half a turn.
+- $360^\circ$ :: That is north again. ::: Turned a full circle.
+~plan Start at north and turn clockwise.
+>> North $000$, east $090$, south $180$, west $270$ || Each quarter turn adds $90^\circ$.
+>> [[geo auto | dot 0,0 | north 0,0 2 | arr 0,0 -2,0 | dash 0,0 0,-1.8 | bear 0,0 270 270°]]
+~skip rule: bearings are a naming convention
+~check West is three quarter turns from north.
+?? 3*90==270
+@@mcq First step
+A boat sails on a bearing of $070^\circ$. On what bearing must it sail to return the same way?
+* $250^\circ$ :: A back bearing differs by $180^\circ$.
+- $110^\circ$ :: Subtracting from $180^\circ$ is not the back bearing. ::: Used a supplement.
+- $290^\circ$ :: Subtracting from $360^\circ$ reflects it. ::: Reflected across north.
+- $070^\circ$ :: Going back means the opposite direction. ::: Kept the same bearing.
+~plan The return direction is opposite, half a turn away.
+>> $070 + 180 = 250$ || Add half a turn.
+~rule Back bearing | $b = 070^\circ$
+~check Adding another $180^\circ$ returns to $070^\circ$ after subtracting a full turn.
+?? (70+180)%360==250
+@@mcq Definition
+A ship sails $10$ km on a bearing of $060^\circ$. How far north of its start is it?
+* $10\cos 60^\circ = 5$ km :: The north part is next to the angle measured from north.
+- $10\sin 60^\circ$ km :: That is the east part. ::: Swapped north and east.
+- $10$ km :: It did not sail directly north. ::: Used the whole distance.
+- $10\tan 60^\circ$ km :: A leg cannot be longer than the path. ::: Used tangent with the hypotenuse.
+~plan Draw the north line and the path; the angle is at the start.
+>> $\cos 60^\circ = \dfrac{\text{north}}{10}$ || North is adjacent to the angle.
+~rule Cosine ratio | hypotenuse $10$
+>> [[geo auto | north 0,0 6 | arr 0,0 8.66,5 | dash 0,5 8.66,5 | rt 0,5 0,0 8.66,5 | bear 0,0 060 060° | side 0,0 8.66,5 10 km | side 0,5 0,0 5]]
+~check Five kilometres north and about $8.7$ km east give a path of $10$.
+?? 10*cos(pi/3)==5
+@@mcq Conclusion
+A point $Q$ is on a bearing of $135^\circ$ from $P$. In which direction is $Q$ from $P$?
+* Southeast :: $135^\circ$ is halfway between east and south.
+- Northeast :: That is $045^\circ$. ::: Turned a quarter turn short.
+- Southwest :: That is $225^\circ$. ::: Turned a quarter turn too far.
+- Northwest :: That is $315^\circ$. ::: Measured anticlockwise.
+~plan Turn clockwise from north.
+>> $90 < 135 < 180$ || Between east and south.
+>> [[geo auto | north 0,0 3 | arr 0,0 2.12,-2.12 | bear 0,0 135 135° | tag 2.12,-2.12 se Q | tag 0,0 w P]]
+~skip rule: the direction is read from the angle
+~check The angle is exactly halfway between $090^\circ$ and $180^\circ$.
+?? (90+180)/2==135
+@@frq Basic | A walk
+A hiker walks $8$ km on a bearing of $040^\circ$.
+
+[[geo auto | north 0,0 7 | arr 0,0 5.14,6.13 | bear 0,0 040 040° | side 0,0 5.14,6.13 8 km]]
+(a) [2] How far north has the hiker gone?
+~plan The north distance is adjacent to the bearing angle.
+>> $\text{north} = 8\cos 40^\circ$ || Cosine gives the adjacent side. || M1
+~rule Cosine ratio | hypotenuse $8$
+>> $= 6.13$ km || Round to three figures. || A1
+~check The north part is less than the distance walked.
+= $6.13$ km
+?? near(8*cos(40*pi/180),6.13)
+(b) [2] How far east has the hiker gone?
+~plan The east distance is opposite the bearing angle.
+>> $\text{east} = 8\sin 40^\circ$ || Sine gives the opposite side. || M1
+~rule Sine ratio | hypotenuse $8$
+>> $= 5.14$ km || Use unrounded values until here. || A1
+~check The two squares add to about $64$.
+= $5.14$ km
+?? near(8*sin(40*pi/180),5.14)
+@@frq On-level | North then east
+A boat sails $12$ km due north and then $9$ km due east.
+
+[[geo auto | north -3,0 4 | arr 0,0 0,12 | arr 0,12 9,12 | dash 0,0 9,12 | rt 0,12 0,0 9,12 | side 0,12 0,0 12 km | side 9,12 0,12 9 km]]
+(a) [2] How far is the boat from its start?
+~plan The path makes a right angle.
+>> Distance$^2$ $= 12^2 + 9^2 = 225$ || Use the two legs. || M1
+~rule Pythagorean theorem | legs $12$, $9$
+>> Distance $= 15$ km || Take the root. || A1
+~check The distance is less than $12 + 9 = 21$.
+= $15$ km
+?? sqrt(12**2+9**2)==15
+(b) [2] Find the bearing of the boat from the start.
+~plan The bearing is the angle from north at the start.
+>> $\tan\theta = \dfrac{9}{12}$, so $\theta = 36.9^\circ$ || Opposite is the east leg. || M1
+~rule Inverse trigonometric ratio | $\theta = \tan^{-1} 0.75$
+>> Bearing $037^\circ$ || Write three figures. || A1
+~check The angle is less than $45^\circ$, since north is the longer leg.
+= $037^\circ$
+?? near(atan(R(9,12))*180/pi,36.9)
+(c) [2] On what bearing must the boat sail to return directly to the start?
+~plan The return is the back bearing.
+>> $36.9 + 180 = 216.9^\circ$ || Add half a turn. || M1
+~rule Back bearing | $b = 36.9^\circ$
+>> $217^\circ$ || To the nearest degree. || A1
+~check The answer points south west, back toward the start.
+= $217^\circ$
+?? near(atan(R(9,12))*180/pi+180,217)
+@@frq Advanced | Two legs
+A ship sails from port $P$ for $20$ km on a bearing of $050^\circ$ to $Q$, then $15$ km on a bearing of $140^\circ$ to $R$.
+
+[[geo auto | north 0,0 8 | arr 0,0 15.32,12.86 | north 15.32,12.86 7 | arr 15.32,12.86 24.96,1.37 | dash 0,0 24.96,1.37 | tag 0,0 w P | tag 15.32,12.86 nw Q | tag 24.96,1.37 e R | side 0,0 15.32,12.86 20 | side 15.32,12.86 24.96,1.37 15]]
+(a) [3] Show that angle $PQR$ is $90^\circ$, and find $PR$.
+~plan Compare the direction back to $P$ with the direction to $R$.
+>> Back bearing from $Q$ to $P$ is $230^\circ$, and $230 - 140 = 90^\circ$ || Difference of the two bearings at $Q$. || R1
+~rule Back bearing | $050 + 180$
+>> $PR^2 = 20^2 + 15^2 = 625$ || The legs meet at a right angle. || M1
+~rule Pythagorean theorem | legs $20$, $15$
+>> $PR = 25$ km || Take the root. || A1
+~check The sides $15$, $20$, $25$ form a familiar triple.
+= $25$ km
+?? sqrt(20**2+15**2)==25
+(b) [3] Find the bearing of $R$ from $P$.
+~plan Find the angle at $P$ and add it to the first bearing.
+>> $\tan P = \dfrac{15}{20}$, so $P = 36.9^\circ$ || Angle between $PQ$ and $PR$. || M1A1
+~rule Tangent ratio | opposite $QR$, adjacent $PQ$
+>> $50 + 36.9 = 86.9^\circ$, so $086.9^\circ$ || Turn clockwise from $PQ$. || A1
+~check The bearing is just short of due east, since $R$ is barely north of $P$.
+= $086.9^\circ$
+?? near(50+atan(R(15,20))*180/pi,86.9)
+(c) [1] Find the bearing of $P$ from $R$.
+~plan Use the back bearing.
+>> $86.9 + 180 = 266.9^\circ$ || Opposite direction. || A1
+~rule Back bearing | from $P$ to $R$
+~check The bearing points almost due west.
+= $266.9^\circ$
+?? near(50+atan(R(15,20))*180/pi+180,266.9)
+@@page 3 | The unit circle and reference angles | 6.03 |  | Trigonometry | NC | mai
+Find exact values of the trigonometric ratios for any angle using the unit circle and reference angles.
+@@mcq Key idea
+Which point on the unit circle matches an angle of $90^\circ$?
+* $(0, 1)$ :: A quarter turn from the positive $x$-axis lands at the top.
+- $(1, 0)$ :: This is $0^\circ$. ::: Took the starting point.
+- $(0, -1)$ :: This is $270^\circ$. ::: Turned the wrong way.
+- $(-1, 0)$ :: This is $180^\circ$. ::: Turned twice as far.
+~plan Turn counterclockwise from $(1, 0)$.
+>> $(\cos 90^\circ, \sin 90^\circ) = (0, 1)$ || The top of the circle.
+~rule Unit circle | angle $90^\circ$
+>> [[geo auto 280 280 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | pt 0,1 ne (0, 1)]]
+~check The sine of a right angle is $1$.
+?? (cos(pi/2),sin(pi/2))==(0,1)
+@@mcq Definition
+What is the reference angle of $150^\circ$?
+* $30^\circ$ :: It is the acute angle to the $x$-axis: $180 - 150$.
+- $60^\circ$ :: This measures to the $y$-axis. ::: Measured to the wrong axis.
+- $150^\circ$ :: A reference angle is acute. ::: Left the angle unchanged.
+- $210^\circ$ :: Do not add. ::: Added instead of subtracting.
+~plan Find the nearest part of the $x$-axis.
+>> $180^\circ - 150^\circ = 30^\circ$ || The distance to the negative $x$-axis.
+~rule Reference angle | angle in quadrant II
+~check A reference angle of $30^\circ$ is acute.
+?? 180-150==30
+@@mcq Common mistake
+In which quadrant is $\cos\theta$ negative and $\sin\theta$ positive?
+* II :: There $x < 0$ and $y > 0$.
+- I :: Both are positive there. ::: Picked the first quadrant.
+- III :: Both are negative there. ::: Both signs negative.
+- IV :: Cosine is positive there. ::: Swapped the signs.
+~plan Cosine is the $x$-coordinate and sine the $y$-coordinate.
+>> $x < 0$, $y > 0$ is upper left || Read the signs.
+~rule Signs by quadrant | $\cos < 0$, $\sin > 0$
+~check An angle of $120^\circ$ has these signs.
+?? cos(2*pi/3)<0 and sin(2*pi/3)>0
+@@mcq First step
+What is $\sin 210^\circ$?
+* $-\dfrac12$ :: The reference angle is $30^\circ$ and sine is negative in quadrant III.
+- $\dfrac12$ :: The angle is below the $x$-axis. ::: Forgot the sign.
+- $-\dfrac{\sqrt3}{2}$ :: That is the cosine. ::: Gave the other coordinate.
+- $\dfrac{\sqrt3}{2}$ :: Check the sign and the ratio. ::: Used a reference angle of $60^\circ$.
+~plan Use the reference angle, then decide the sign.
+>> $210 - 180 = 30^\circ$ || Reference angle.
+~rule Reference angle | quadrant III
+>> $\sin 210^\circ = -\sin 30^\circ = -\dfrac12$ || Sine is negative there.
+~rule Signs by quadrant | quadrant III
+~check The point at $210^\circ$ lies below the axis, so the value is negative.
+?? sin(7*pi/6)==-R(1,2)
+@@frq Basic | Exact values
+Give exact values.
+(a) [2] $\sin 135^\circ$ and $\cos 135^\circ$
+~plan Use the reference angle and the quadrant.
+>> Reference angle $45^\circ$, in quadrant II || Find the acute angle to the axis. || M1
+~rule Reference angle | $180 - 135$
+>> $\sin 135^\circ = \dfrac{\sqrt2}{2}$, $\cos 135^\circ = -\dfrac{\sqrt2}{2}$ || Attach the signs. || A1
+~rule Signs by quadrant | quadrant II
+~check The squares of the two values add to $1$.
+= $\dfrac{\sqrt2}{2}$ and $-\dfrac{\sqrt2}{2}$
+?? sin(3*pi/4)==sqrt(2)/2 and cos(3*pi/4)==-sqrt(2)/2
+(b) [1] $\tan 135^\circ$
+~plan Divide the two values from part (a).
+>> $\tan 135^\circ = -1$ || Sine over cosine. || A1
+~rule Quotient identity | the two values from (a)
+~check The line at $135^\circ$ has a slope of minus one.
+= $-1$
+?? tan(3*pi/4)==-1
+@@frq On-level | A point on the arm
+The terminal side of angle $\theta$ passes through $P(-5, 12)$.
+
+[[plot -8 4 -2 14 | arr 0,0 -5,12 | pt -5,12 nw P | step 2 2]]
+(a) [2] Find the distance $r$ from the origin to $P$.
+~plan Use the two coordinates as legs.
+>> $r^2 = (-5)^2 + 12^2 = 169$ || Square both coordinates. || M1
+~rule Pythagorean theorem | legs $5$, $12$
+>> $r = 13$ || The distance is positive. || A1
+~check The triple $5, 12, 13$ confirms it.
+= $13$
+?? sqrt(25+144)==13
+(b) [3] Write down $\sin\theta$, $\cos\theta$ and $\tan\theta$.
+~plan Use the coordinates and $r$.
+>> $\sin\theta = \dfrac{12}{13}$ || $y$ over $r$. || A1
+~rule Point on the terminal side | $y = 12$
+>> $\cos\theta = -\dfrac{5}{13}$ || $x$ over $r$. || A1
+>> $\tan\theta = -\dfrac{12}{5}$ || $y$ over $x$. || A1
+~check Sine is positive and cosine negative, as in quadrant II.
+= $\dfrac{12}{13}$, $-\dfrac{5}{13}$, $-\dfrac{12}{5}$
+?? (R(12,13))**2+(R(-5,13))**2==1
+@@frq Advanced | One ratio and a sign
+It is given that $\sin\theta = -\dfrac35$ and $\cos\theta > 0$.
+(a) [3] State the quadrant and find $\cos\theta$ and $\tan\theta$.
+~plan The signs choose the quadrant. A right triangle gives the sizes.
+>> Quadrant IV || Sine negative, cosine positive. || R1
+~rule Signs by quadrant | $\sin < 0$, $\cos > 0$
+>> $\cos^2\theta = 1 - \dfrac{9}{25} = \dfrac{16}{25}$, so $\cos\theta = \dfrac45$ || Use the circle equation. || M1
+~rule Pythagorean identity | $\sin\theta = -\tfrac35$
+>> $\tan\theta = -\dfrac34$ || Divide sine by cosine. || A1
+~rule Quotient identity | $\sin\theta \div \cos\theta$
+~check The triangle has sides $3$, $4$ and $5$.
+= IV, $\dfrac45$, $-\dfrac34$
+?? (R(4,5))**2+(R(-3,5))**2==1
+(b) [2] Find $\sin(180^\circ - \theta)$ and $\cos(180^\circ + \theta)$.
+~plan Picture where each related angle lands on the circle.
+>> $\sin(180^\circ - \theta) = \sin\theta = -\dfrac35$ || The height is unchanged by reflecting in the $y$-axis. || A1
+~rule Unit circle | reflection in the $y$-axis
+>> $\cos(180^\circ + \theta) = -\cos\theta = -\dfrac45$ || A half turn reverses both coordinates. || A1
+>> [[geo auto 280 280 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | pt 0.8,-0.6 se θ | pt -0.8,-0.6 sw 180°−θ | pt -0.8,0.6 nw 180°+θ]]
+~check Testing with $\theta \approx -36.9^\circ$ gives the same two values.
+= $-\dfrac35$ and $-\dfrac45$
+?? near(N(sin(pi-asin(-R(3,5)))),-0.6) and near(N(cos(pi+asin(-R(3,5)))),-0.8)
+@@page 4 | Degrees and radians | 6.04 |  | Trigonometry | NC | mai
+Convert between degrees and radians and find exact values of ratios of angles in radians.
+@@mcq Key idea
+How many radians are in $180^\circ$?
+* $\pi$ :: Half of a full turn of $2\pi$.
+- $2\pi$ :: That is a full turn. ::: Doubled the angle.
+- $\dfrac{\pi}{2}$ :: That is a right angle. ::: Halved the angle.
+- $180$ :: Degrees and radians are different units. ::: Kept the same number.
+~plan A full turn is $2\pi$ radians.
+>> $360^\circ = 2\pi$, so $180^\circ = \pi$ || Halve both.
+~rule Degrees and radians | half turn
+~check Two of these make one complete circle.
+?? 2*pi/2==pi
+@@mcq First step
+What is $72^\circ$ in radians?
+* $\dfrac{2\pi}{5}$ :: Multiply by $\dfrac{\pi}{180}$.
+- $\dfrac{5\pi}{2}$ :: The fraction is upside down. ::: Multiplied by the inverse.
+- $\dfrac{\pi}{5}$ :: That is $36^\circ$. ::: Halved the answer.
+- $72\pi$ :: Divide by $180$ as well. ::: Multiplied by $\pi$ only.
+~plan Multiply the degrees by the conversion factor.
+>> $72 \times \dfrac{\pi}{180} = \dfrac{2\pi}{5}$ || Simplify the fraction.
+~rule Degrees and radians | $72^\circ$
+~check Five of these angles make $2\pi$, which is $360^\circ$.
+?? 72*pi/180==2*pi/5
+@@mcq Definition
+What is $\dfrac{5\pi}{6}$ in degrees?
+* $150^\circ$ :: Multiply by $\dfrac{180}{\pi}$.
+- $216^\circ$ :: Check the fraction. ::: Turned the fraction over.
+- $30^\circ$ :: That is $\dfrac{\pi}{6}$. ::: Dropped the $5$.
+- $300^\circ$ :: That is $\dfrac{5\pi}{3}$. ::: Used $\dfrac{\pi}{3}$ as the unit.
+~plan Use $\pi = 180^\circ$.
+>> $\dfrac{5 \times 180}{6} = 150$ || Replace $\pi$ by $180$.
+~rule Degrees and radians | $\pi = 180^\circ$
+~check The angle is just under a half turn.
+?? 5*180/6==150
+@@mcq Common mistake
+Which is larger, $2$ radians or $100^\circ$?
+* $2$ radians :: It is about $115^\circ$.
+- $100^\circ$ :: One radian is about $57^\circ$. ::: Read $2$ as smaller than $100$.
+- They are equal :: $\pi$ radians is $180^\circ$. ::: Used $50^\circ$ per radian.
+- Cannot compare :: Both measure angles. ::: Thought the units are unrelated.
+~plan Convert to the same unit.
+>> $2 \times \dfrac{180}{\pi} \approx 114.6^\circ$ || Change radians to degrees.
+~rule Degrees and radians | $2$ radians
+~check One radian is a little under $60^\circ$, so two are under $120^\circ$.
+?? 2*180/pi>100
+@@frq Basic | Convert both ways
+(a) [2] Write $135^\circ$ in radians, in terms of $\pi$.
+~plan Multiply by $\pi$ over $180$.
+>> $135 \times \dfrac{\pi}{180}$ || Use the conversion factor. || M1
+~rule Degrees and radians | $135^\circ$
+>> $= \dfrac{3\pi}{4}$ || Cancel $45$. || A1
+~check Four times this angle is $3\pi$, which is $540^\circ$, and that is four times $135^\circ$.
+= $\dfrac{3\pi}{4}$
+?? 135*pi/180==3*pi/4
+(b) [2] Write $\dfrac{7\pi}{4}$ in degrees.
+~plan Replace $\pi$ with $180^\circ$.
+>> $\dfrac{7 \times 180}{4}$ || Put in the angle to convert. || M1
+~rule Degrees and radians | $\pi = 180$
+>> $= 315^\circ$ || Cancel the common factor. || A1
+~check This is $45^\circ$ short of a full turn.
+= $315^\circ$
+?? 7*180/4==315
+@@frq On-level | Exact values in radians
+Give exact values.
+(a) [2] $\sin\dfrac{2\pi}{3}$
+~plan Find the reference angle and the sign.
+>> Reference angle $\dfrac{\pi}{3}$, quadrant II || Subtract from $\pi$. || M1
+~rule Reference angle | $\pi - \tfrac{2\pi}{3}$
+>> $\dfrac{\sqrt3}{2}$ || Sine is positive. || A1
+~check The angle is $120^\circ$, whose sine is that of $60^\circ$.
+= $\dfrac{\sqrt3}{2}$
+?? sin(2*pi/3)==sqrt(3)/2
+(b) [2] $\cos\dfrac{7\pi}{6}$
+~plan The angle is just past a half turn.
+>> Reference angle $\dfrac{\pi}{6}$, quadrant III || Subtract $\pi$. || M1
+~rule Reference angle | $\tfrac{7\pi}{6} - \pi$
+>> $-\dfrac{\sqrt3}{2}$ || Cosine is negative. || A1
+~rule Signs by quadrant | quadrant III
+~check The point lies to the left, so the value is negative.
+= $-\dfrac{\sqrt3}{2}$
+?? cos(7*pi/6)==-sqrt(3)/2
+(c) [2] $\tan\dfrac{5\pi}{4}$
+~plan Both sine and cosine are negative there.
+>> Reference angle $\dfrac{\pi}{4}$ || Subtract $\pi$. || M1
+~rule Signs by quadrant | tangent positive in III
+>> $1$ || The quotient of two negatives. || A1
+~check The tangent repeats every $\pi$, so it equals $\tan\tfrac{\pi}{4}$.
+= $1$
+?? tan(5*pi/4)==1
+@@frq Advanced | Coterminal angles
+(a) [3] Find the angle $\theta$ in $0 \leq \theta < 2\pi$ that is coterminal with $-\dfrac{11\pi}{3}$, and hence find $\sin\theta$.
+~plan Add full turns until the angle is in the range.
+>> $-\dfrac{11\pi}{3} + 4\pi = \dfrac{\pi}{3}$ || Add two full turns. || M1A1
+~rule Unit circle | period $2\pi$
+>> $\sin\dfrac{\pi}{3} = \dfrac{\sqrt3}{2}$ || Exact value. || A1
+~check A turn of $-660^\circ$ ends at $60^\circ$.
+= $\dfrac{\pi}{3}$, $\dfrac{\sqrt3}{2}$
+?? sin(-11*pi/3)==sqrt(3)/2
+(b) [3] Do the same for $\dfrac{23\pi}{6}$ and find $\cos$ of the angle.
+~plan Subtract whole turns this time.
+>> $\dfrac{23\pi}{6} - 2\pi = \dfrac{11\pi}{6}$ || Remove one turn. || M1A1
+>> $\cos\dfrac{11\pi}{6} = \dfrac{\sqrt3}{2}$ || Quadrant IV, cosine positive. || A1
+~rule Signs by quadrant | quadrant IV
+~check $\dfrac{11\pi}{6}$ is $30^\circ$ short of a full turn.
+= $\dfrac{11\pi}{6}$, $\dfrac{\sqrt3}{2}$
+?? cos(23*pi/6)==sqrt(3)/2
+@@page 5 | Arc length and sector area | 6.05 | 4 | Trigonometry | C | mai
+Use radians to find arc lengths, sector areas and perimeters.
+@@mcq Key idea
+An arc of a circle of radius $6$ subtends an angle of $2$ radians. How long is the arc?
+* $12$ :: The arc is radius times angle in radians.
+- $3$ :: Multiply instead of dividing. ::: Divided the radius by the angle.
+- $36$ :: That is the sector area. ::: Used the area expression.
+- $12\pi$ :: The angle is already in radians. ::: Multiplied by an extra $\pi$.
+~plan With radians, the arc is the radius times the angle.
+>> Arc $=$ radius $\times$ angle $= 6 \times 2 = 12$ || Put in the radius and angle.
+~rule Arc length | $r = 6$, $\theta = 2$
+>> [[geo auto | circ 0,0 6 | seg 0,0 6,0 | seg 0,0 -2.5,5.46 | arc 0,0 6,0 -2.5,5.46 | side 6,0 0,0 6 | tag 1,1 ne 2 rad]]
+~check Two radians is about $115^\circ$, roughly a third of the circle, and a third of $12\pi$ is about $12$.
+?? 6*2==12
+@@mcq Definition
+What is the area of a sector with radius $4$ and angle $1.5$ radians?
+* $12$ :: Half of $r^2$ times the angle.
+- $24$ :: The factor one half is needed. ::: Left out the half.
+- $6$ :: That is the arc length. ::: Used $r\theta$.
+- $9$ :: Square the radius, not the angle. ::: Squared the angle.
+~plan Use the area expression with radians.
+>> $A = \dfrac12 (4^2)(1.5) = 12$ || Put in the radius and angle.
+~rule Sector area | $r = 4$, $\theta = 1.5$
+~check A full circle would be about $50$, and $1.5$ rad is about a quarter of it.
+?? R(1,2)*16*R(3,2)==12
+@@mcq Common mistake
+A student finds the arc of radius $10$ and angle $60^\circ$ as $10 \times 60 = 600$. What is wrong?
+* The angle must be in radians :: $60^\circ = \dfrac{\pi}{3}$.
+- The radius must be doubled :: The arc uses the radius. ::: Thought the diameter is needed.
+- The arc is $r^2\theta$ :: Arc length does not square the radius. ::: Mixed up with area.
+- The answer is too small :: $600$ is far longer than the whole circle. ::: Ignored the size of the circle.
+~plan Compare the answer with the size of the circle.
+>> Circumference $20\pi \approx 63$ || The arc cannot be longer.
+>> Arc $= 10 \times \dfrac{\pi}{3} \approx 10.5$ || Use radians.
+~rule Arc length | angle in radians
+~check The arc is one sixth of the circumference.
+?? near(10*pi/3,10.5)
+@@mcq First step
+To find the arc length for radius $8$ and angle $45^\circ$, what should you do first?
+* Change $45^\circ$ to $\dfrac{\pi}{4}$ :: The arc expression needs radians.
+- Square the radius :: That is for the area. ::: Began with area.
+- Divide $45$ by $8$ :: The angle and radius multiply. ::: Divided.
+- Double the radius :: The expression uses the radius as it is. ::: Used the diameter.
+~plan The expression for arc length only works with one unit.
+>> $45^\circ = \dfrac{\pi}{4}$ || Convert.
+~rule Degrees and radians | $45^\circ$
+>> Arc $= 8 \times \dfrac{\pi}{4} = 2\pi$ || Then multiply.
+~rule Arc length | $r = 8$
+~check An eighth of the circle of radius $8$ is $2\pi$.
+?? 8*pi/4==2*pi
+@@frq Basic | An arc and a sector
+A sector has radius $9$ cm and angle $1.4$ radians.
+
+[[geo auto | seg 0,0 9,0 | seg 0,0 1.53,8.87 | circ 0,0 9 | part 0,0 9,0 8.4,3.2 6.9,5.8 4.6,7.7 1.53,8.87 | ang 0,0 9,0 1.53,8.87 1.4 | side 9,0 0,0 9 cm]]
+(a) [2] Find the arc length.
+~plan Radius times angle.
+>> Arc $= 9 \times 1.4$ || Put in the radius and angle. || M1
+~rule Arc length | $r = 9$, $\theta = 1.4$
+>> $= 12.6$ cm || Round to three figures. || A1
+~check The circumference is about $56.5$ cm and this is under a quarter.
+= $12.6$ cm
+?? 9*R(14,10)==R(63,5)
+(b) [2] Find the area of the sector.
+~plan Half of radius squared times angle.
+>> Area $= \dfrac12 (9^2)(1.4)$ || Put in the radius and angle. || M1
+~rule Sector area | $r = 9$
+>> $= 56.7$ cm$^2$ || Square the radius first. || A1
+~check The whole circle is about $254$ cm$^2$, so this is under a quarter.
+= $56.7$ cm$^2$
+?? R(1,2)*81*R(14,10)==R(567,10)
+@@frq On-level | Degrees given
+A sector has radius $12$ cm and angle $50^\circ$.
+(a) [2] Find the arc length.
+~plan Convert the angle, then multiply.
+>> $50^\circ = \dfrac{5\pi}{18}$ || Change to radians. || M1
+~rule Degrees and radians | $50^\circ$
+>> Arc $= 12 \times \dfrac{5\pi}{18} = 10.5$ cm || Multiply by the radius. || A1
+~check The arc is about $\tfrac{5}{36}$ of the circumference $24\pi$.
+= $10.5$ cm
+?? near(12*5*pi/18,10.5)
+(b) [2] Find the area of the sector.
+~plan Use the radians from part (a).
+>> Area $= \dfrac12 (12^2)\left(\dfrac{5\pi}{18}\right)$ || Use the angle in radians. || M1
+~rule Sector area | $r = 12$
+>> $= 62.8$ cm$^2$ || Round to three figures. || A1
+~check It equals $20\pi$, and $20 \times 3.14$ is $62.8$.
+= $62.8$ cm$^2$
+?? near(R(1,2)*144*5*pi/18,62.8)
+(c) [2] Find the perimeter of the sector.
+~plan The boundary is two radii and the arc.
+>> Perimeter $= 12 + 12 + 10.47\ldots$ || Add the three parts. || M1
+>> $= 34.5$ cm || Round at the end. || A1
+~rule Keep unrounded values | the arc from part (a)
+~check It is more than the two radii alone, $24$ cm.
+= $34.5$ cm
+?? near(24+12*5*pi/18,34.5)
+@@frq Advanced | Perimeter and area
+A sector has perimeter $30$ cm and area $50$ cm$^2$. Let $r$ be its radius and $\theta$ its angle in radians.
+
+[[geo auto | seg 0,0 10,0 | seg 0,0 5.4,8.41 | arc 0,0 10,0 5.4,8.41 | tag 4,0 s r | tag 2,4 nw r | tag 1.2,0.6 ne θ]]
+(a) [2] Write two equations linking $r$ and $\theta$.
+~plan Use the perimeter and the area.
+>> $2r + r\theta = 30$ || Two radii plus the arc. || A1
+~rule Arc length | arc $r\theta$
+>> $\dfrac12 r^2 \theta = 50$ || The sector area. || A1
+~rule Sector area | area $50$
+~check With $r = 5$ and $\theta = 4$, both equations hold.
+= $2r + r\theta = 30$ and $\dfrac12 r^2\theta = 50$
+?? 2*5+5*4==30 and R(1,2)*25*4==50
+(b) [4] Find the possible values of $r$ and $\theta$.
+~plan Replace $r\theta$ from the first equation in the second.
+>> $r\theta = 30 - 2r$ || Rearrange the perimeter. || M1
+>> $\dfrac12 r(30 - 2r) = 50$, so $r^2 - 15r + 50 = 0$ || Substitute into the area. || M1
+>> $(r - 5)(r - 10) = 0$, so $r = 5$ or $r = 10$ || Factor the quadratic in $r$. || A1
+~rule Factoring a trinomial | $-5$ and $-10$
+>> $(r, \theta) = (5, 4)$ or $(10, 1)$ || Find each angle from $\theta = \dfrac{30 - 2r}{r}$. || A1
+~check For $r = 10$, $\theta = 1$: perimeter $20 + 10$ and area $50$.
+= $(r, \theta) = (5, 4)$ or $(10, 1)$
+?? sorted(solve(x**2-15*x+50,x))==[5,10]
+@@page 6 | Graphs of the six trigonometric functions | 6.06 | 3 | Trigonometry | NC | mai
+Sketch sine, cosine, tangent and their reciprocal functions, with periods, ranges and asymptotes.
+@@mcq Key idea
+What is the period of $y = \tan x$?
+* $\pi$ :: Its values repeat after a half turn.
+- $2\pi$ :: That is the period of sine and cosine. ::: Gave the period of sine.
+- $\dfrac{\pi}{2}$ :: The pattern is not complete after a quarter turn. ::: Halved the period.
+- $4\pi$ :: The graph repeats much sooner. ::: Doubled the period.
+~plan Tangent is a quotient of two coordinates, which both change sign after a half turn.
+>> $\tan(x + \pi) = \tan x$ || The two sign changes cancel.
+~rule Period of tangent | period $\pi$
+>> [[plot -1.5 6.5 -4 4 | fn tan(x) ; -1.3 1.3 | fn tan(x) ; 1.84 4.46 | fn tan(x) ; 4.98 6.5 | va 1.5708 | va 4.7124 | pix 2 | step 1 2]]
+~check The branches look the same every $\pi$ units.
+?? tan(1+pi)==tan(1)
+@@mcq Definition
+Where does $y = \sec x$ have vertical asymptotes?
+* Where $\cos x = 0$ :: $\sec x = 1 \div \cos x$.
+- Where $\sin x = 0$ :: That is where cosecant has asymptotes. ::: Mixed up secant and cosecant.
+- Where $\cos x = 1$ :: There $\sec x = 1$. ::: Used where the value is one.
+- Nowhere :: A zero denominator makes an asymptote. ::: Forgot the denominator.
+~plan Write secant as a fraction.
+>> $\sec x = \dfrac{1}{\cos x}$ || The bottom is zero at odd multiples of $\tfrac{\pi}{2}$.
+~rule Reciprocal trigonometric functions | $\sec x$
+~check At $x = \tfrac{\pi}{2}$ cosine is zero.
+?? cos(pi/2)==0
+@@mcq Common mistake
+What is the range of $y = \csc x$?
+* $y \leq -1$ or $y \geq 1$ :: The reciprocal of a number between $-1$ and $1$ is outside that band.
+- $-1 \leq y \leq 1$ :: That is the range of sine. ::: Copied the range of sine.
+- All real numbers :: No value lies between $-1$ and $1$. ::: Assumed it takes every value.
+- $y \geq 0$ :: It takes negative values too. ::: Kept only positive values.
+~plan Take the reciprocal of the values of sine.
+>> $-1 \leq \sin x \leq 1$, $\sin x \neq 0$ || The range of sine.
+~rule Reciprocal trigonometric functions | $\csc x = 1/\sin x$
+>> $|\csc x| \geq 1$ || Reciprocals of small numbers are large.
+~check When $\sin x = 0.5$ the value is $2$, outside the band.
+?? 1/sin(pi/6)==2
+@@mcq Conclusion
+Which point is on the graph of $y = \sin x$?
+* $\left(\dfrac{\pi}{2}, 1\right)$ :: A quarter turn gives the highest value.
+- $(\pi, 1)$ :: At $\pi$ sine is zero. ::: Confused $\pi$ with $\tfrac{\pi}{2}$.
+- $(0, 1)$ :: At $0$ sine is zero. ::: Used the cosine value.
+- $\left(\dfrac{3\pi}{2}, 1\right)$ :: There sine is $-1$. ::: Missed the sign.
+~plan Recall the key points of the sine graph.
+>> $\sin\dfrac{\pi}{2} = 1$ || The top of the wave.
+~rule Unit circle | the point $(0, 1)$
+>> [[plot -0.5 6.8 -1.5 1.5 | fn sin(x) ; 0 6.2832 | pt 1.5708,1 n | pix 2 | step 1 1]]
+~check The graph is at its peak a quarter of the way along.
+?? sin(pi/2)==1
+@@frq Basic | The cosine graph
+(a) [2] Write down the values of $\cos x$ at $0$, $\dfrac{\pi}{2}$, $\pi$, $\dfrac{3\pi}{2}$ and $2\pi$.
+~plan Read the $x$-coordinate on the unit circle.
+>> At $0$, $\dfrac{\pi}{2}$, $\pi$ the point is $(1, 0)$, $(0, 1)$, $(-1, 0)$, giving $1, 0, -1$ || Turning a quarter each time. || M1
+>> At $\dfrac{3\pi}{2}$ and $2\pi$ the values are $0$ and $1$ || Finish the full turn. || A1
+~rule Unit circle | $\cos$ is the $x$-coordinate
+~check The first and last agree because the period is $2\pi$.
+= $1, 0, -1, 0, 1$
+?? [cos(i*pi/2) for i in range(5)]==[1,0,-1,0,1]
+(b) [2] Sketch $y = \cos x$ for $0 \leq x \leq 2\pi$.
+~plan Plot the five points and join them smoothly.
+>> Plot $(0, 1)$, $\left(\dfrac{\pi}{2}, 0\right)$, $(\pi, -1)$, $\left(\dfrac{3\pi}{2}, 0\right)$, $(2\pi, 1)$ || Use the table. || M1
+>> [[plot -0.5 6.8 -1.5 1.5 | fn cos(x) ; 0 6.2832 | dots 0,1 1.5708,0 3.1416,-1 4.7124,0 6.2832,1 | pix 2 | step 1 1]] || Join with a smooth wave. || A1
+~rule Period of sine and cosine | one full wave
+~check The curve is symmetric about $x = \pi$.
+= One full wave from $(0, 1)$ to $(2\pi, 1)$
+?? cos(pi)==-1
+@@frq On-level | The secant graph
+Consider $y = \sec x$ for $0 \leq x \leq 2\pi$.
+(a) [2] Write down the equations of the asymptotes.
+~plan Find where the cosine is zero.
+>> $x = \dfrac{\pi}{2}$ || The first zero of the bottom of the fraction. || A1
+>> $x = \dfrac{3\pi}{2}$ || The second zero in the interval. || A1
+~rule Reciprocal trigonometric functions | $\sec x = 1/\cos x$
+~check Cosine is zero at the quarter and three-quarter turns.
+= $x = \dfrac{\pi}{2}$, $x = \dfrac{3\pi}{2}$
+?? cos(pi/2)==0 and cos(3*pi/2)==0
+(b) [3] Sketch the graph.
+~plan Reciprocate the cosine wave: peaks become turning points.
+>> Turning points $(0, 1)$, $(\pi, -1)$, $(2\pi, 1)$ || Where cosine is $\pm 1$. || M1
+~rule Unit circle | cosine is $\pm1$ there
+>> [[plot -0.5 6.8 -5 5 | fn 1/cos(x) ; 0 1.37 | fn 1/cos(x) ; 1.77 4.51 | fn 1/cos(x) ; 4.91 6.2832 | va 1.5708 | va 4.7124 | dots 0,1 3.1416,-1 6.2832,1 | pix 2 | step 1 1]] || Draw each branch approaching the asymptotes. || A1A1
+~check No part of the curve lies between $-1$ and $1$.
+= Three branches with asymptotes at $\tfrac{\pi}{2}$ and $\tfrac{3\pi}{2}$
+?? 1/cos(pi)==-1
+(c) [1] State the range.
+~plan Read the heights the graph reaches.
+>> $y \leq -1$ or $y \geq 1$ || No value in between. || A1
+~rule Reciprocal trigonometric functions | $|\sec x| \geq 1$
+~check The turning heights are exactly $\pm 1$.
+= $y \leq -1$ or $y \geq 1$
+?? abs(1/cos(pi/3))==2
+@@frq Advanced | Tangent meets cotangent
+(a) [2] Write down the asymptotes of $y = \cot x$ for $0 \leq x \leq 2\pi$.
+~plan Cotangent has sine on the bottom.
+>> $x = \pi$ || Sine is zero in the middle. || A1
+>> $x = 0$ and $x = 2\pi$ || Sine is zero at both ends too. || A1
+~rule Reciprocal trigonometric functions | $\cot x = \cos x / \sin x$
+~check At these inputs the sine vanishes.
+= $x = 0, \pi, 2\pi$
+?? sin(0)==0 and sin(pi)==0
+(b) [4] Solve $\tan x = \cot x$ for $0 < x < 2\pi$.
+~plan Write cotangent as one over tangent.
+>> $\tan x = \dfrac{1}{\tan x}$, so $\tan^2 x = 1$ || Multiply by $\tan x$. || M1
+~rule Reciprocal trigonometric functions | $\cot x = 1/\tan x$
+>> $\tan x = \pm 1$ || Take square roots. || A1
+~rule Square roots of a number | $\tan^2 x = 1$
+>> $x = \dfrac{\pi}{4}, \dfrac{3\pi}{4}, \dfrac{5\pi}{4}, \dfrac{7\pi}{4}$ || List the angles with reference $\tfrac{\pi}{4}$. || M1A1
+~rule All solutions on an interval | $0 < x < 2\pi$
+>> [[plot -0.2 6.5 -4 4 | fn tan(x) ; 0 1.33 | fn tan(x) ; 1.81 4.47 | fn tan(x) ; 4.95 6.28 | fd 1/tan(x) ; 0.25 2.9 | fd 1/tan(x) ; 3.39 6.0 | pix 2 | step 1 2]]
+~check Tangent and cotangent are both $-1$ at $\tfrac{3\pi}{4}$.
+= $\dfrac{\pi}{4}, \dfrac{3\pi}{4}, \dfrac{5\pi}{4}, \dfrac{7\pi}{4}$
+?? all(simplify(tan(v)-cot(v))==0 for v in [pi/4,3*pi/4,5*pi/4,7*pi/4])
+@@page 7 | Equations from trigonometric graphs | 6.07 | 6 | Trigonometry | NC | mai
+Read the amplitude, midline, period and shift of a wave, and write an equation for it.
+@@mcq Key idea
+A wave has a maximum of $7$ and a minimum of $1$. What is its amplitude?
+* $3$ :: Half the distance between the highest and lowest values.
+- $6$ :: That is the whole distance. ::: Forgot to halve.
+- $4$ :: That is the midline. ::: Found the average.
+- $8$ :: Add is not needed. ::: Added the values.
+~plan Amplitude measures from the middle to the top.
+>> $\dfrac{7 - 1}{2} = 3$ || Half the range.
+~rule Amplitude and midline | max $7$, min $1$
+~check The midline $4$ plus $3$ gives $7$.
+?? (7-1)/2==3
+@@mcq Definition
+A wave has a maximum of $7$ and a minimum of $1$. What is its midline?
+* $y = 4$ :: The average of the maximum and minimum.
+- $y = 3$ :: That is the amplitude. ::: Took half the difference.
+- $y = 6$ :: That is the range. ::: Took the difference.
+- $y = 8$ :: Halve the total. ::: Added without halving.
+~plan Average the highest and lowest values.
+>> $\dfrac{7 + 1}{2} = 4$ || The middle height.
+~rule Amplitude and midline | max $7$, min $1$
+~check The top is $3$ above and the bottom $3$ below.
+?? (7+1)/2==4
+@@mcq Common mistake
+A wave has period $\dfrac{\pi}{2}$. What is $b$ in $y = \sin bx$?
+* $4$ :: The period is $2\pi \div b$.
+- $\dfrac14$ :: That would give a period of $8\pi$. ::: Turned the fraction over.
+- $2$ :: That gives a period of $\pi$. ::: Used half the needed value.
+- $\dfrac{\pi}{2}$ :: $b$ is not the period. ::: Copied the period.
+~plan Set the period expression equal to the given value.
+>> $\dfrac{2\pi}{b} = \dfrac{\pi}{2}$, so $b = 4$ || Solve for $b$.
+~rule Period of sine and cosine | period $\pi/2$
+~check $\sin 4x$ completes one cycle in $\dfrac{\pi}{2}$.
+?? 2*pi/4==pi/2
+@@mcq Conclusion
+A graph starts at its maximum at $x = 0$. Which form fits best?
+* $y = a\cos bx + d$ with $a > 0$ :: Cosine begins at its highest point.
+- $y = a\sin bx + d$ :: Sine begins at the midline. ::: Used sine.
+- $y = -a\cos bx + d$ :: A negative cosine starts at the lowest point. ::: Got the sign wrong.
+- $y = a\tan bx$ :: Tangent has no maximum. ::: Chose a graph without a peak.
+~plan Compare the starting height of the basic graphs.
+>> $\cos 0 = 1$ is the top || Cosine starts at a peak.
+~rule Highest and lowest values | cosine at $0$
+~check At $x = 0$ the value is $a + d$, the maximum.
+?? cos(0)==1
+@@frq Basic | Read a wave
+The graph shows $y = a\cos x + d$.
+
+[[plot -0.5 6.8 -3 5 | fn 3cos(x)+1 ; 0 6.2832 | dots 0,4 3.1416,-2 6.2832,4 | pix 2 | step 1 1]]
+(a) [2] Find the amplitude and the midline.
+~plan Use the highest and lowest points.
+>> Amplitude $\dfrac{4 - (-2)}{2} = 3$ || Half the range. || A1
+~rule Amplitude and midline | max $4$, min $-2$
+>> Midline $y = 1$ || The average. || A1
+~check From the line $y = 1$ the graph rises $3$ and falls $3$.
+= Amplitude $3$, midline $y = 1$
+?? (4-(-2))/2==3 and (4+(-2))/2==1
+(b) [1] Write the equation.
+~plan The graph starts at a maximum.
+>> $y = 3\cos x + 1$ || Put the amplitude and midline in. || A1
+~rule Amplitude and midline | $a = 3$, $d = 1$
+~check At $x = \pi$ this gives $-2$.
+= $y = 3\cos x + 1$
+?? 3*cos(pi)+1==-2
+@@frq On-level | A faster wave
+The graph shows $y = a\sin bx + d$.
+
+[[plot -0.5 6.8 -4 2.5 | fn 2sin(2x)-1 ; 0 6.2832 | dots 0.7854,1 2.3562,-3 3.9270,1 5.4978,-3 | pix 2 | step 1 1]]
+(a) [2] Find $a$ and $d$.
+~plan Use the extreme values.
+>> $a = \dfrac{1 - (-3)}{2} = 2$ || Half the range. || A1
+~rule Amplitude and midline | max $1$, min $-3$
+>> $d = -1$ || The middle height. || A1
+~check The midline is halfway between $1$ and $-3$.
+= $a = 2$, $d = -1$
+?? (1-(-3))/2==2 and (1+(-3))/2==-1
+(b) [2] Find $b$.
+~plan Read the distance between two peaks.
+>> Period $\pi$, from $\dfrac{\pi}{4}$ to $\dfrac{5\pi}{4}$ || Two maxima are one period apart. || M1
+>> $b = 2$ || Since $2\pi/b = \pi$. || A1
+~rule Period of sine and cosine | period $\pi$
+~check Two full waves fit into $2\pi$.
+= $b = 2$
+?? 2*pi/2==pi
+(c) [1] Write the equation.
+~plan Put the three constants into the form.
+>> $y = 2\sin 2x - 1$ || Put the four constants into the model. || A1
+~rule Period of sine and cosine | $b = 2$
+~check At $x = \tfrac{\pi}{4}$ it gives $1$, the maximum.
+= $y = 2\sin 2x - 1$
+?? 2*sin(2*pi/4)-1==1
+@@frq Advanced | Shifted wave
+A graph of the form $y = a\sin(b(x - c)) + d$ with $a, b > 0$ has a maximum at $\left(\dfrac{\pi}{2}, 5\right)$ and the next minimum at $\left(\dfrac{7\pi}{6}, -1\right)$.
+
+[[plot -0.5 4.5 -2.5 6.5 | fn 3sin(1.5(x-0.5236))+2 | pt 1.5708,5 n (π/2, 5) | pt 3.6652,-1 s (7π/6, −1) | pix 6 | step 1 1]]
+(a) [3] Find $a$, $d$ and $b$.
+~plan Heights give $a$ and $d$; half a period separates the maximum and minimum.
+>> $a = 3$, $d = 2$ || Half the difference and the average of $5$ and $-1$. || A1
+~rule Amplitude and midline | max $5$, min $-1$
+>> Half period $\dfrac{7\pi}{6} - \dfrac{\pi}{2} = \dfrac{2\pi}{3}$ || The distance from top to bottom. || M1
+~rule Period of sine and cosine | full period $4\pi/3$
+>> $b = \dfrac{2\pi}{4\pi/3} = \dfrac32$ || Use the period. || A1
+~check Two full periods span $\tfrac{8\pi}{3}$.
+= $a = 3$, $d = 2$, $b = \dfrac32$
+?? 2*pi/(4*pi/3)==R(3,2)
+(b) [2] Find the smallest positive value of $c$.
+~plan A sine wave peaks a quarter period after its starting shift.
+>> Quarter period $\dfrac{\pi}{3}$ || A quarter of $\dfrac{4\pi}{3}$. || M1
+>> $c = \dfrac{\pi}{2} - \dfrac{\pi}{3} = \dfrac{\pi}{6}$ || Go back a quarter period from the peak. || A1
+~rule Phase shift | peak at $\pi/2$
+~check $\tfrac32\left(\tfrac{\pi}{2} - \tfrac{\pi}{6}\right) = \tfrac{\pi}{2}$, where sine is $1$.
+= $c = \dfrac{\pi}{6}$
+?? R(3,2)*(pi/2-pi/6)==pi/2
+(c) [2] Write an equivalent equation using cosine.
+~plan A cosine peaks at its shift.
+>> Shift $\dfrac{\pi}{2}$, with the same $a$, $b$ and $d$ || The maximum is at this input. || A1
+>> $y = 3\cos\left(\dfrac32\left(x - \dfrac{\pi}{2}\right)\right) + 2$ || Write the equation. || A1
+~rule Phase shift | cosine form
+~check At $x = \tfrac{\pi}{2}$ the cosine is $1$, giving $5$.
+= $y = 3\cos\left(\dfrac32\left(x - \dfrac{\pi}{2}\right)\right) + 2$
+?? all(simplify(3*cos(R(3,2)*(v-pi/2))+2-3*sin(R(3,2)*(v-pi/6))-2)==0 for v in (0,pi,pi/3))
+@@page 8 | Periodic functions | 6.08 | 7 | Functions | NC |
+Recognise periodic functions, find periods and use periodicity to find values.
+@@mcq Key idea
+What does it mean for $f$ to have period $p$?
+* $f(x + p) = f(x)$ for every $x$ in the domain :: The graph repeats every $p$ units.
+- $f(p) = 0$ :: Zero values do not give repetition. ::: Confused a zero with a period.
+- $f(x) + p = f(x)$ :: This forces $p = 0$. ::: Added to the output.
+- $f(px) = f(x)$ :: The input moves by adding, not multiplying. ::: Multiplied the input.
+~plan A period is a shift of the input that changes nothing.
+>> $f(x + p) = f(x)$ || Moving $p$ units gives the same height.
+~rule Periodic function | period $p$
+>> [[plot 0 9 -1 2.5 | fn abs(x-1) ; 0 2 | fn abs(x-3) ; 2 4 | fn abs(x-5) ; 4 6 | fn abs(x-7) ; 6 8 | step 1 1]] || A graph with period 2.
+~check The pattern over any block of $2$ units repeats.
+?? abs(1.5-1)==abs(3.5-3)
+@@mcq First step
+$f$ has period $5$ and $f(2) = 7$. What is $f(17)$?
+* $7$ :: $17 = 2 + 3 \times 5$.
+- $22$ :: The value repeats, it does not add. ::: Added $15$ to the output.
+- $2$ :: Do not swap input and output. ::: Gave the input.
+- $35$ :: Periodicity does not multiply values. ::: Multiplied $7$ by $5$.
+~plan Take away whole periods until the input is one you know.
+>> $17 - 3 \times 5 = 2$ || Remove three periods.
+~rule Periodic function | period $5$
+>> $f(17) = f(2) = 7$ || Same output.
+~check Moving back one period at a time gives $12$, then $7$, then $2$.
+?? 17-15==2
+@@mcq Common mistake
+Which function is **not** periodic?
+* $y = x + \sin x$ :: The added $x$ keeps the graph climbing.
+- $y = \sin 2x$ :: This repeats every $\pi$. ::: Thought a changed frequency stops repetition.
+- $y = |\cos x|$ :: This repeats every $\pi$. ::: Thought absolute value destroys repetition.
+- $y = 3 - \tan x$ :: This repeats every $\pi$. ::: Thought a moved graph is not periodic.
+~plan Ask whether the graph can ever return to the same shape at the same height.
+>> $(x + p) + \sin(x + p) \neq x + \sin x$ || The height keeps rising.
+~rule Periodic function | requires $f(x + p) = f(x)$
+~check The value at $x + 2\pi$ is larger by $2\pi$.
+?? simplify((x+2*pi+sin(x+2*pi))-(x+sin(x)))==2*pi
+@@mcq Conclusion
+What is the period of $y = \sin\dfrac{x}{3}$?
+* $6\pi$ :: Divide $2\pi$ by $\tfrac13$.
+- $\dfrac{2\pi}{3}$ :: That belongs to $\sin 3x$. ::: Multiplied by the coefficient.
+- $3\pi$ :: That is only half. ::: Used half the period.
+- $2\pi$ :: The inner coefficient changes the period. ::: Ignored the coefficient.
+~plan Use the coefficient of $x$ inside the sine.
+>> $\dfrac{2\pi}{1/3} = 6\pi$ || Divide by the coefficient of $x$.
+~rule Period of sine and cosine | $b = \tfrac13$
+~check The inside runs from $0$ to $2\pi$ as $x$ runs from $0$ to $6\pi$.
+?? 2*pi/R(1,3)==6*pi
+@@frq Basic | Periods
+Find the period of each function.
+(a) [2] $y = \cos 4x$
+~plan Divide the basic period by the coefficient.
+>> $\dfrac{2\pi}{4}$ || Cosine has period $2\pi$. || M1
+~rule Period of sine and cosine | $b = 4$
+>> $= \dfrac{\pi}{2}$ || Cancel the fraction. || A1
+~check Four waves fit in $2\pi$.
+= $\dfrac{\pi}{2}$
+?? 2*pi/4==pi/2
+(b) [2] $y = \tan\dfrac x2$
+~plan Tangent has basic period $\pi$.
+>> $\dfrac{\pi}{1/2}$ || Divide by the coefficient. || M1
+~rule Period of tangent | $b = \tfrac12$
+>> $= 2\pi$ || Tidy the fraction. || A1
+~check The half input reaches $\pi$ when $x$ is $2\pi$.
+= $2\pi$
+?? pi/R(1,2)==2*pi
+(c) [2] $y = \sin \pi x$
+~plan The coefficient contains $\pi$.
+>> $\dfrac{2\pi}{\pi}$ || Divide the basic period by $b$. || M1
+>> $= 2$ || The $\pi$ cancels. || A1
+~rule Period of sine and cosine | $b = \pi$
+~check The input $\pi x$ reaches $2\pi$ at $x = 2$.
+= $2$
+?? 2*pi/pi==2
+@@frq On-level | A repeating graph
+The function $f$ has period $6$ and $f(x) = |x - 3|$ for $0 \leq x < 6$.
+
+[[plot -1 13 -1 4.5 | fn abs(x-3) ; 0 6 | fn abs(x-9) ; 6 12 | step 1 1]]
+(a) [2] Find $f(20)$.
+~plan Remove whole periods.
+>> $20 - 3 \times 6 = 2$ || Three periods. || M1
+~rule Periodic function | period $6$
+>> $f(20) = f(2) = 1$ || Read the value on the basic interval. || A1
+~check Stepping back gives $14$, then $8$, then $2$.
+= $1$
+?? abs((20%6)-3)==1
+(b) [2] Find $f(-1)$.
+~plan Add a period to reach the basic interval.
+>> $-1 + 6 = 5$ || One period forward. || M1
+~rule Periodic function | adds $6$
+>> $f(-1) = f(5) = 2$ || Shift one period to a known input. || A1
+~check The graph repeats backwards in the same way.
+= $2$
+?? abs(5-3)==2
+(c) [3] Solve $f(x) = 0$ for $0 \leq x \leq 20$.
+~plan Find the zero in one period and keep adding $6$.
+>> $f(x) = 0$ in $[0, 6)$ at $x = 3$ || The bottom of the V. || M1
+~rule Periodic function | zeros repeat every $6$
+>> $x = 3, 9, 15$ || Add $6$ until past $20$. || A1A1
+~check The next one, $21$, is outside the range.
+= $3, 9, 15$
+?? [(v%6)-3 for v in (3,9,15)]==[0,0,0]
+@@frq Advanced | Two waves
+Let $f(x) = \sin 2x + \cos 3x$.
+(a) [2] Find the period of $\sin 2x$ and of $\cos 3x$.
+~plan Use the coefficient of each.
+>> $\sin 2x$ has period $\pi$ || Divide $2\pi$ by $2$. || A1
+>> $\cos 3x$ has period $\dfrac{2\pi}{3}$ || Divide $2\pi$ by $3$. || A1
+~rule Period of sine and cosine | $b = 2$ and $b = 3$
+~check Two waves of the first and three of the second fit into $2\pi$.
+= $\pi$, $\dfrac{2\pi}{3}$
+?? 2*pi/2==pi and 2*pi/3==R(2,3)*pi
+(b) [3] Show that $f$ has period $2\pi$.
+~plan Find a length that is a whole number of both periods.
+>> $2\pi = 2 \times \pi = 3 \times \dfrac{2\pi}{3}$ || The smallest common multiple. || M1
+>> $f(x + 2\pi) = \sin(2x + 4\pi) + \cos(3x + 6\pi)$ || Replace every $x$ by $x + 2\pi$. || M1
+>> $= \sin 2x + \cos 3x = f(x)$ || Whole turns change nothing. || A1
+~rule Periodic function | $f(x + 2\pi) = f(x)$
+>> [[plot -0.5 13 -2.5 2.5 | fn sin(2x)+cos(3x) | pix 1 | step 1 1]]
+~check At $x = 0$ and at $x = 2\pi$ the value is $1$.
+= Period $2\pi$
+?? simplify(sin(2*(x+2*pi))+cos(3*(x+2*pi))-sin(2*x)-cos(3*x))==0
+@@page 9 | Trigonometric modelling | 6.09 | 7 | Trigonometry | C | mai
+Use sine and cosine functions to model waves, tides and wheels, and use the calculator to find when values are reached.
+@@mcq Key idea
+In $h(t) = a\cos bt + d$, what does $d$ represent?
+* The average height :: The wave moves equally above and below it.
+- The largest height :: That is $d + |a|$. ::: Took the midline for the maximum.
+- The time for one cycle :: That is $2\pi/b$. ::: Read a constant as the period.
+- The amplitude :: That is $|a|$. ::: Swapped the constants.
+~plan The cosine averages zero, so the constant sets the middle.
+>> $h$ moves between $d - |a|$ and $d + |a|$ || Find the extreme heights.
+~rule Amplitude and midline | midline $y = d$
+>> [[plot -0.5 13 -1 9 | fn 3cos(0.5236x)+4 | ha 4 | name 11,4.5 y = d]] || The wave swings about the line y = d.
+~check The average of the highest $7$ and lowest $1$ is $4$.
+?? (7+1)/2==4
+@@mcq Definition
+A tide has a period of $12.4$ hours. Which value of $b$ fits $\cos bt$ with $t$ in hours?
+* $\dfrac{2\pi}{12.4}$ :: One full turn every $12.4$ hours.
+- $\dfrac{12.4}{2\pi}$ :: The fraction is upside down. ::: Inverted the ratio.
+- $12.4$ :: That would repeat every half hour. ::: Used the period as $b$.
+- $\dfrac{\pi}{12.4}$ :: That doubles the period. ::: Used half a turn.
+~plan Divide the full turn by the period.
+>> $b = \dfrac{2\pi}{12.4}$ || Solve $12.4b = 2\pi$.
+~rule Period of sine and cosine | period $12.4$
+~check At $t = 12.4$ the input is exactly $2\pi$.
+?? simplify(2*pi/R(124,10)*R(124,10)-2*pi)==0
+@@mcq Common mistake
+A Ferris wheel rider starts at the lowest point at $t = 0$. Which form fits, with $a > 0$?
+* $h = -a\cos bt + d$ :: A negative cosine begins at the bottom.
+- $h = a\cos bt + d$ :: This starts at the top. ::: Used a positive cosine.
+- $h = a\sin bt + d$ :: This starts at the midline. ::: Used sine.
+- $h = -a\sin bt + d$ :: This starts at the midline and goes down. ::: Chose a sine with a reversed sign.
+~plan Compare each function at time zero.
+>> $-a\cos 0 + d = d - a$ || The lowest point.
+~rule Highest and lowest values | cosine at $0$
+~check At $t = 0$ the height equals the midline minus the radius.
+?? -cos(0)==-1
+@@mcq Conclusion
+A wave reaches a high of $9$ and a low of $3$. What is its amplitude?
+* $3$ :: Half of $9 - 3$.
+- $6$ :: That is the whole height difference. ::: Did not halve.
+- $12$ :: That adds the values. ::: Added them.
+- $6.5$ :: That is not the difference. ::: Averaged wrongly.
+~plan Amplitude is half of the total swing.
+>> $\dfrac{9 - 3}{2} = 3$ || Compute.
+~rule Amplitude and midline | max $9$, min $3$
+~check The midline $6$ is $3$ from each extreme.
+?? (9-3)/2==3
+@@frq Basic | A daily temperature
+The temperature in a room is $T(t) = 18 + 6\sin\dfrac{\pi t}{12}$ degrees, where $t$ is in hours.
+(a) [2] Write down the highest and lowest temperatures.
+~plan The sine moves between $-1$ and $1$.
+>> Highest $18 + 6 = 24$ || Sine equals $1$. || A1
+>> Lowest $18 - 6 = 12$ || Sine equals $-1$. || A1
+~rule Highest and lowest values | amplitude $6$
+~check The midline $18$ is halfway between $24$ and $12$.
+= $24$ and $12$ degrees
+?? 18+6==24 and 18-6==12
+(b) [2] Find the period.
+~plan Divide the full turn by the coefficient of $t$.
+>> $\dfrac{2\pi}{\pi/12}$ || Use the period rule. || M1
+~rule Period of sine and cosine | $b = \pi/12$
+>> $= 24$ hours || Work out the period in hours. || A1
+~check One cycle takes a whole day.
+= $24$ hours
+?? 2*pi/(pi/12)==24
+@@frq On-level | Water in a harbour
+The depth of water in a harbour is $d(t) = 8 + 3\cos\dfrac{\pi t}{6}$ metres, $t$ hours after midnight.
+
+[[plot 0 24 0 12 | fn 8+3cos(0.5236x) | ha 9.5 | xl t | yl d | step 4 2]]
+(a) [2] Find the depth at $t = 0$ and at $t = 6$.
+~plan Substitute the two times.
+>> $d(0) = 11$ || Cosine of $0$ is $1$. || A1
+>> $d(6) = 5$ || Cosine of $\pi$ is $-1$. || A1
+~rule Unit circle | cosine at $0$ and $\pi$
+~check The values differ by twice the amplitude.
+= $11$ m and $5$ m
+?? 8+3*cos(0)==11 and 8+3*cos(pi)==5
+(b) [3] A ship needs a depth of at least $9.5$ m. During the first $12$ hours, find for how many hours it can be in the harbour.
+~plan Find where the depth equals $9.5$, then measure the allowed time.
+>> $\cos\dfrac{\pi t}{6} \geq \dfrac12$ || Rearrange the inequality. || M1
+>> $\dfrac{\pi t}{6} \leq \dfrac{\pi}{3}$ or $\geq \dfrac{5\pi}{3}$ || Solve on one cycle. || M1
+~rule All solutions on an interval | $0 \leq \tfrac{\pi t}{6} \leq 2\pi$
+>> $t \leq 2$ or $t \geq 10$, giving $4$ hours || Add the two pieces. || A1
+~check The two pieces are symmetric about $t = 6$.
+= $4$ hours
+?? (8+3*cos(pi*2/6))==R(19,2) and (8+3*cos(pi*10/6))==R(19,2)
+@@frq Advanced | A Ferris wheel
+A wheel of radius $15$ m has its centre $17$ m above the ground. It turns once every $40$ seconds. A rider starts at the lowest point.
+
+[[geo auto 260 200 | circ 0,17 15 | dot 0,17 | seg -18,0 18,0 | seg 0,17 0,2 | dot 0,2 | side 0,17 0,2 15 m | dim -17,0 -17,17 17 m]]
+(a) [3] Write a model $h(t)$ for the height after $t$ seconds.
+~plan Choose a negative cosine since the start is the lowest point.
+>> Amplitude $15$, midline $17$ || From the wheel. || A1
+>> Coefficient of $t$ is $\dfrac{2\pi}{40} = \dfrac{\pi}{20}$ || One turn in $40$ s. || A1
+~rule Period of sine and cosine | period $40$
+>> $h(t) = 17 - 15\cos\dfrac{\pi t}{20}$ || Put in the sign. || A1
+~check At $t = 0$ the height is $2$ m, the lowest point.
+= $h(t) = 17 - 15\cos\dfrac{\pi t}{20}$
+?? 17-15*cos(0)==2
+(b) [3] Find for how long during one turn the rider is higher than $25$ m.
+~plan Solve for the two times with height $25$ and subtract.
+>> $\cos\dfrac{\pi t}{20} = -\dfrac{8}{15}$ || Set $h = 25$. || M1
+>> $t = 13.6$ and $26.4$ || Use G-Solv or the inverse cosine. || A1
+~rule Inverse trigonometric ratio | $\cos^{-1}\left(-\tfrac{8}{15}\right)$
+>> $26.42 - 13.58 = 12.8$ s || Subtract. || A1
+>> [[plot 0 40 0 36 | fn 17-15cos(0.15708x) | ha 25 | xl t | yl h | step 10 8]]
+~check The two times are symmetric about $t = 20$.
+= $12.8$ seconds
+?? near(40-2*acos(-R(8,15))*20/pi,12.8)
+@@page 10 | Identities: sum, difference and double angle | 6.10 | 3 | Trigonometry | NC |
+Use the sum, difference and double angle identities to find exact values and prove results.
+@@mcq Key idea
+Which is equal to $\sin 2x$?
+* $2\sin x\cos x$ :: This is the double angle result for sine.
+- $2\sin x$ :: A double angle does not double the value. ::: Moved the $2$ outside.
+- $\sin x \cos x$ :: A factor of $2$ is missing. ::: Dropped the $2$.
+- $\sin^2 x - \cos^2 x$ :: That is close to $-\cos 2x$. ::: Used the cosine pattern.
+~plan Recall the sum of two equal angles.
+>> $\sin(x + x) = 2\sin x\cos x$ || Put both angles equal in the sum.
+~rule Sine of a sum or difference | $a = b = x$
+~check With $x = \tfrac{\pi}{4}$ the sum is a right angle, whose sine matches $2\sin x\cos x = 1$.
+?? sin(2*pi/4)==2*sin(pi/4)*cos(pi/4)
+@@mcq Definition
+Which of these is **not** equal to $\cos 2x$?
+* $2\sin x\cos x$ :: This is $\sin 2x$.
+- $\cos^2 x - \sin^2 x$ :: This is the basic form. ::: Did not recognise the basic form.
+- $1 - 2\sin^2 x$ :: This follows from $\cos^2 x = 1 - \sin^2 x$. ::: Thought the form was wrong.
+- $2\cos^2 x - 1$ :: This follows from $\sin^2 x = 1 - \cos^2 x$. ::: Thought the form was wrong.
+~plan Compare with the three known forms of the double angle of cosine.
+>> Three forms of $\cos 2x$ appear in the other choices || Rule out the valid ones.
+~rule Double angle for cosine | three forms
+~check At $x = \tfrac{\pi}{4}$, $\cos 2x = 0$ but $2\sin x\cos x = 1$.
+?? cos(pi/2)==0 and 2*sin(pi/4)*cos(pi/4)==1
+@@mcq Common mistake
+What is $\sin(x + \pi)$?
+* $-\sin x$ :: A half turn reverses the height.
+- $\sin x + \sin \pi$ :: Sine does not split over a sum. ::: Distributed sine over the bracket.
+- $\sin x$ :: The period of sine is $2\pi$, not $\pi$. ::: Took $\pi$ as a period.
+- $\cos x$ :: A quarter turn changes to cosine, not a half turn. ::: Used a quarter turn.
+~plan Use the sum identity and the values at $\pi$.
+>> $\sin x\cos\pi + \cos x\sin\pi = -\sin x$ || Expand and simplify.
+~rule Sine of a sum or difference | $b = \pi$
+~check Putting in $\tfrac{\pi}{2}$ turns each expression into $-1$.
+?? simplify(sin(x+pi)+sin(x))==0
+@@mcq Conclusion
+If $\sin x = \dfrac13$, what is $\cos 2x$?
+* $\dfrac79$ :: $1 - 2\left(\dfrac13\right)^2$.
+- $\dfrac89$ :: That is $\cos^2 x$. ::: Used $1 - \sin^2 x$.
+- $-\dfrac79$ :: The sign is reversed. ::: Used $2\sin^2 x - 1$.
+- $\dfrac23$ :: A double angle is not twice the value. ::: Doubled sine.
+~plan Choose the form that needs only sine.
+>> $\cos 2x = 1 - \dfrac29 = \dfrac79$ || Put in the known sine.
+~rule Double angle for cosine | $1 - 2\sin^2 x$
+~check The result lies between $-1$ and $1$, as a cosine must.
+?? 1-2*R(1,9)==R(7,9)
+@@frq Basic | An exact value
+(a) [3] Find $\cos 75^\circ$ exactly.
+~plan Write $75^\circ$ as a sum of two known angles.
+>> $\cos(45^\circ + 30^\circ)$ || Split the angle. || M1
+~rule Cosine of a sum or difference | $45^\circ$ and $30^\circ$
+>> $= \dfrac{\sqrt2}{2}\cdot\dfrac{\sqrt3}{2} - \dfrac{\sqrt2}{2}\cdot\dfrac12$ || Put in the exact values. || A1
+~rule 30-60-90 triangle | and 45-45-90
+>> $= \dfrac{\sqrt6 - \sqrt2}{4}$ || Write over one denominator. || A1
+~check The value is about $0.259$, small as for an angle near $90^\circ$.
+= $\dfrac{\sqrt6 - \sqrt2}{4}$
+?? near(N((sqrt(6)-sqrt(2))/4),float(N(cos(5*pi/12))))
+@@frq On-level | Two angles
+$A$ and $B$ are acute angles with $\sin A = \dfrac35$ and $\cos B = \dfrac{5}{13}$.
+(a) [4] Find $\sin(A + B)$.
+~plan Find the missing ratios from the right triangles.
+>> $\cos A = \dfrac45$, $\sin B = \dfrac{12}{13}$ || Acute angles give positive values. || A1A1
+~rule Pythagorean identity | $\sin^2 + \cos^2 = 1$
+>> $\sin(A + B) = \dfrac35\cdot\dfrac{5}{13} + \dfrac45\cdot\dfrac{12}{13}$ || Put in the four ratios. || M1
+~rule Sine of a sum or difference | $\sin(A+B)$
+>> $= \dfrac{63}{65}$ || Add. || A1
+~check The value is just under $1$, so it is a valid sine.
+= $\dfrac{63}{65}$
+?? R(3,5)*R(5,13)+R(4,5)*R(12,13)==R(63,65)
+(b) [2] Find $\cos 2A$.
+~plan Choose a form that uses sine only.
+>> $1 - 2\left(\dfrac35\right)^2$ || Put in the known sine. || M1
+~rule Double angle for cosine | $1 - 2\sin^2 A$
+>> $= \dfrac{7}{25}$ || Subtract from one. || A1
+~check Since $A$ is under $45^\circ$, $2A$ is acute and cosine is positive.
+= $\dfrac{7}{25}$
+?? 1-2*R(9,25)==R(7,25)
+@@frq Advanced | Prove it
+(a) [3] Show that $\dfrac{\cos 2x}{\cos x - \sin x} = \cos x + \sin x$, where $\cos x \neq \sin x$.
+~plan Factor the top as a difference of squares.
+>> $\cos 2x = \cos^2 x - \sin^2 x$ || Use the basic form. || M1
+~rule Double angle for cosine | $\cos^2 x - \sin^2 x$
+>> $= (\cos x - \sin x)(\cos x + \sin x)$ || Factor the difference of squares. || A1
+~rule Difference of squares | $\cos x$ and $\sin x$
+>> The quotient is $\cos x + \sin x$ || Cancel the common factor. || A1
+~check At $x = 0$ both sides equal $1$.
+= Proven
+?? simplify(cos(2*x)/(cos(x)-sin(x))-cos(x)-sin(x))==0
+(b) [4] Show that $\sin(x + y)\sin(x - y) = \sin^2 x - \sin^2 y$.
+~plan Expand both brackets and use the difference of squares.
+>> $(\sin x\cos y + \cos x\sin y)(\sin x\cos y - \cos x\sin y)$ || Expand each factor. || M1
+~rule Sine of a sum or difference | plus and minus
+>> $= \sin^2 x\cos^2 y - \cos^2 x\sin^2 y$ || Multiply. || A1
+~rule Difference of squares | the two terms
+>> $= \sin^2 x(1 - \sin^2 y) - (1 - \sin^2 x)\sin^2 y$ || Change both cosines. || M1
+~rule Pythagorean identity | twice
+>> $= \sin^2 x - \sin^2 y$ || The mixed terms cancel. || A1
+~check With $x = y$ both sides are zero.
+= Proven
+?? simplify(sin(x+y)*sin(x-y)-(sin(x)**2-sin(y)**2))==0
+@@page 11 | Inverse trigonometric functions | 6.11 | 3 | Functions | NC |
+Find exact values of arcsine, arccosine and arctangent, and use their domains and ranges.
+@@mcq Key idea
+What is $\arcsin\dfrac12$?
+* $\dfrac{\pi}{6}$ :: The angle in $\left[-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right]$ with sine one half.
+- $\dfrac{5\pi}{6}$ :: It is outside the range. ::: Ignored the range.
+- $\dfrac{\pi}{3}$ :: Its sine is $\dfrac{\sqrt3}{2}$. ::: Used the wrong angle.
+- $30$ :: The answer is an angle in radians here. ::: Gave degrees without saying.
+~plan The inverse sine gives one angle in a fixed range.
+>> $\sin\dfrac{\pi}{6} = \dfrac12$ || Choose the angle in the range.
+~rule Ranges of inverse trigonometry | arcsine
+~check The sine of $\dfrac{\pi}{6}$ is one half.
+?? asin(R(1,2))==pi/6
+@@mcq Definition
+What is the range of $y = \arccos x$?
+* $[0, \pi]$ :: Cosine is one to one on this interval.
+- $\left[-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right]$ :: That is the range of arcsine. ::: Mixed up with arcsine.
+- $[-1, 1]$ :: That is the domain. ::: Gave the domain.
+- $[0, 2\pi]$ :: Cosine repeats values on this interval. ::: Took a full turn.
+~plan An inverse needs a part of cosine that never repeats.
+>> $y \in [0, \pi]$ || Cosine decreases from $1$ to $-1$.
+~rule Ranges of inverse trigonometry | arccosine
+~check $\arccos(-1) = \pi$ and $\arccos 1 = 0$.
+?? acos(-1)==pi and acos(1)==0
+@@mcq Common mistake
+What is $\arccos\left(\cos\dfrac{5\pi}{3}\right)$?
+* $\dfrac{\pi}{3}$ :: The result must lie in $[0, \pi]$, and cosine there is the same.
+- $\dfrac{5\pi}{3}$ :: This is outside the range. ::: Cancelled the two functions.
+- $-\dfrac{\pi}{3}$ :: The range does not include negatives. ::: Used a negative angle.
+- $\dfrac{2\pi}{3}$ :: Its cosine is $-\dfrac12$. ::: Used the wrong reference.
+~plan First find the cosine, then ask which angle in the range gives it.
+>> $\cos\dfrac{5\pi}{3} = \dfrac12$ || Evaluate inside.
+~rule Unit circle | quadrant IV
+>> $\arccos\dfrac12 = \dfrac{\pi}{3}$ || Choose the angle in the range.
+~rule Ranges of inverse trigonometry | $[0, \pi]$
+~check The two cosines, of $\dfrac{\pi}{3}$ and $\dfrac{5\pi}{3}$, agree.
+?? acos(cos(5*pi/3))==pi/3
+@@mcq Conclusion
+For which $x$ is $\arcsin x$ defined?
+* $-1 \leq x \leq 1$ :: Sine only takes these values.
+- All real $x$ :: That is arctangent. ::: Mixed up with arctangent.
+- $0 \leq x \leq \pi$ :: That is a range of angles. ::: Gave angles.
+- $x \geq 0$ :: Negative values are allowed. ::: Excluded negatives.
+~plan The inputs of an inverse are the outputs of the original.
+>> $-1 \leq \sin\theta \leq 1$ || Range of sine.
+~rule Ranges of inverse trigonometry | domain
+~check $\arcsin(-1) = -\dfrac{\pi}{2}$ exists.
+?? asin(-1)==-pi/2
+@@frq Basic | Exact values
+Find the exact value of each.
+(a) [1] $\arcsin\left(-\dfrac{\sqrt2}{2}\right)$
+~plan Find the angle in the range of arcsine.
+>> $-\dfrac{\pi}{4}$ || Negative input gives a negative angle. || A1
+~rule Ranges of inverse trigonometry | arcsine
+~check The sine of $-\tfrac{\pi}{4}$ is $-\tfrac{\sqrt2}{2}$.
+= $-\dfrac{\pi}{4}$
+?? asin(-sqrt(2)/2)==-pi/4
+(b) [1] $\arccos\left(-\dfrac12\right)$
+~plan Arccosine gives an obtuse angle for a negative input.
+>> $\dfrac{2\pi}{3}$ || Cosine negative in quadrant II. || A1
+~rule Signs by quadrant | quadrant II
+~check $\cos 120^\circ$ is $-\tfrac12$.
+= $\dfrac{2\pi}{3}$
+?? acos(-R(1,2))==2*pi/3
+(c) [1] $\arctan\sqrt3$
+~plan Which acute angle has tangent root three?
+>> $\dfrac{\pi}{3}$ || Use the special triangle. || A1
+~rule 30-60-90 triangle | sides $1, \sqrt3, 2$
+~check The sine over cosine at $60^\circ$ is $\sqrt3$.
+= $\dfrac{\pi}{3}$
+?? atan(sqrt(3))==pi/3
+@@frq On-level | Ratios of inverses
+(a) [2] Find $\sin\left(\arccos\dfrac35\right)$.
+~plan Draw the triangle with the given ratio.
+>> [[geo auto 220 | poly 0,0 3,0 3,4 | rt 3,0 0,0 3,4 | side 3,0 0,0 3 | side 3,4 3,0 4 | side 0,0 3,4 5 | tag 0.6,0.2 ne θ]] || The angle with cosine 3 over 5. || M1
+>> $\sin\theta = \dfrac45$ || Opposite over hypotenuse. || A1
+~rule Sine ratio | opposite $4$, hypotenuse $5$
+~check The angle is acute, so the sine is positive.
+= $\dfrac45$
+?? sin(acos(R(3,5)))==R(4,5)
+(b) [2] Find $\tan\left(\arcsin\left(-\dfrac{5}{13}\right)\right)$.
+~plan Use the sign of the angle and a right triangle.
+>> The angle is in quadrant IV, with adjacent $12$ || The third side by Pythagoras. || M1
+~rule Pythagorean theorem | sides $5$, $13$
+>> $-\dfrac{5}{12}$ || Tangent is negative there. || A1
+~rule Signs by quadrant | quadrant IV
+~check The sine is negative and the cosine positive.
+= $-\dfrac{5}{12}$
+?? tan(asin(-R(5,13)))==-R(5,12)
+(c) [2] Find $\arcsin\left(\sin\dfrac{3\pi}{4}\right)$.
+~plan Evaluate the sine first.
+>> $\sin\dfrac{3\pi}{4} = \dfrac{\sqrt2}{2}$ || Inner value. || M1
+~rule Reference angle | $\pi/4$
+>> $\dfrac{\pi}{4}$ || The angle in the range with that sine. || A1
+~rule Ranges of inverse trigonometry | range of arcsine
+~check $\tfrac{3\pi}{4}$ is outside the range, so the answer differs.
+= $\dfrac{\pi}{4}$
+?? asin(sin(3*pi/4))==pi/4
+@@frq Advanced | An arccosine graph
+Let $f(x) = \arccos(x - 1)$.
+(a) [2] Find the domain and range of $f$.
+~plan The input of arccosine lies between $-1$ and $1$.
+>> $-1 \leq x - 1 \leq 1$, so $0 \leq x \leq 2$ || Solve the inequality. || A1
+~rule Ranges of inverse trigonometry | domain
+>> Range $[0, \pi]$ || The shift does not change outputs. || A1
+~check The ends give $f(0) = \pi$ and $f(2) = 0$.
+= $0 \leq x \leq 2$; $[0, \pi]$
+?? acos(0-1)==pi and acos(2-1)==0
+(b) [2] Solve $f(x) = \dfrac{\pi}{3}$.
+~plan Take the cosine of both sides.
+>> $x - 1 = \cos\dfrac{\pi}{3} = \dfrac12$ || Undo the arccosine. || M1
+~rule Unit circle | cosine of $60^\circ$
+>> $x = \dfrac32$ || Add $1$. || A1
+~check $\arccos\tfrac12$ is $\tfrac{\pi}{3}$.
+= $x = \dfrac32$
+?? acos(R(3,2)-1)==pi/3
+(c) [2] Sketch $y = f(x)$.
+~plan Start at the two ends and the middle point.
+>> Plot $(0, \pi)$, $\left(1, \dfrac{\pi}{2}\right)$, $(2, 0)$ || Key points. || M1
+>> [[plot -0.5 2.8 -0.5 3.8 | fn acos(x-1) ; 0 2 | dots 0,3.1416 1,1.5708 2,0 | step 1 1]] || Draw a decreasing curve. || A1
+~rule Ranges of inverse trigonometry | arccosine
+~check The curve falls all the way from left to right.
+= A decreasing curve from $(0, \pi)$ to $(2, 0)$
+?? acos(0)==pi/2
+@@page 12 | Solving trigonometric equations | 6.12 | 3,11 | Trigonometry | NC | mai
+Find all solutions of a trigonometric equation on an interval.
+@@mcq Key idea
+Solve $\sin x = \dfrac12$ for $0 \leq x < 2\pi$.
+* $x = \dfrac{\pi}{6}, \dfrac{5\pi}{6}$ :: Sine is positive in quadrants I and II.
+- $x = \dfrac{\pi}{6}$ only :: There is a second angle in quadrant II. ::: Found one solution.
+- $x = \dfrac{\pi}{6}, \dfrac{7\pi}{6}$ :: Sine is negative in quadrant III. ::: Added $\pi$.
+- $x = \dfrac{\pi}{3}, \dfrac{2\pi}{3}$ :: Those give $\dfrac{\sqrt3}{2}$. ::: Used the wrong reference.
+~plan Find the reference angle, then the quadrants with a positive sine.
+>> Reference angle $\dfrac{\pi}{6}$ || The acute angle with sine one half.
+~rule All solutions on an interval | $0 \leq x < 2\pi$
+>> $\dfrac{\pi}{6}$ and $\pi - \dfrac{\pi}{6}$ || Quadrants I and II.
+~rule Signs by quadrant | sine positive
+>> [[plot -0.5 6.8 -1.5 1.5 | fn sin(x) ; 0 6.2832 | ha 0.5 | dots 0.5236,0.5 2.618,0.5 | pix 2 | step 1 1]]
+~check The line $y = 0.5$ meets the wave twice in one turn.
+?? sin(pi/6)==R(1,2) and sin(5*pi/6)==R(1,2)
+@@mcq First step
+What is the best first step to solve $2\sin^2 x - \sin x = 0$?
+* Factor out $\sin x$ :: Then use the zero product property.
+- Divide both sides by $\sin x$ :: That loses the solutions where $\sin x = 0$. ::: Divided by a factor that can be zero.
+- Take the square root :: The equation has two different powers. ::: Treated it like a single square.
+- Use $\sin 2x$ :: The equation has $\sin^2 x$, not $\sin 2x$. ::: Confused a square with a double angle.
+~plan A common factor splits the equation into two simpler ones.
+>> $\sin x(2\sin x - 1) = 0$ || Take out the common factor.
+~rule Zero product property | two factors
+~check Expanding gives $2\sin^2 x - \sin x$ again.
+?? expand(x*(2*x-1))==2*x**2-x
+@@mcq Common mistake
+How many solutions does $\sin 2x = \dfrac12$ have for $0 \leq x < 2\pi$?
+* $4$ :: $2x$ runs through two full turns.
+- $2$ :: That is for $\sin x = \dfrac12$. ::: Ignored the double angle.
+- $1$ :: There are two per turn. ::: Took one reference angle.
+- $8$ :: Each turn gives two, and there are two turns. ::: Doubled twice.
+~plan Count the turns made by the angle inside.
+>> $0 \leq 2x < 4\pi$, two solutions per turn || Double the interval.
+~rule All solutions on an interval | inside angle $2x$
+~check Sine takes the value one half four times over two turns.
+?? len([v for v in (pi/12,5*pi/12,13*pi/12,17*pi/12) if sin(2*v)==R(1,2)])==4
+@@mcq Conclusion
+Solve $\cos x = 0$ for $0 \leq x < 2\pi$.
+* $x = \dfrac{\pi}{2}, \dfrac{3\pi}{2}$ :: The points at the top and bottom of the circle.
+- $x = 0, \pi$ :: Sine is zero there. ::: Swapped sine and cosine.
+- $x = \dfrac{\pi}{2}$ only :: There is a second point. ::: Stopped early.
+- $x = \dfrac{\pi}{2}, \pi$ :: At $\pi$ cosine is $-1$. ::: Guessed a second point.
+~plan Cosine is the horizontal coordinate, so it is zero at the top and bottom.
+>> $x = \dfrac{\pi}{2}, \dfrac{3\pi}{2}$ || Read the circle.
+~rule Unit circle | points $(0, \pm1)$
+~check Both points are directly above or below the centre.
+?? cos(pi/2)==0 and cos(3*pi/2)==0
+@@frq Basic | One ratio
+Solve for $0 \leq x < 2\pi$.
+(a) [3] $2\cos x + \sqrt3 = 0$
+~plan Isolate the cosine, then use the reference angle.
+>> $\cos x = -\dfrac{\sqrt3}{2}$ || Make the cosine the subject. || M1
+>> Reference angle $\dfrac{\pi}{6}$, quadrants II and III || Cosine negative. || A1
+~rule Signs by quadrant | cosine negative
+>> $x = \dfrac{5\pi}{6}, \dfrac{7\pi}{6}$ || Apply the reference angle. || A1
+~check The two answers share the cosine $-\tfrac{\sqrt3}{2}$.
+= $\dfrac{5\pi}{6}, \dfrac{7\pi}{6}$
+?? all(cos(v)==-sqrt(3)/2 for v in (5*pi/6,7*pi/6))
+(b) [3] $\tan x = -1$
+~plan Tangent is negative in two quadrants.
+>> Reference angle $\dfrac{\pi}{4}$ || Ignore the sign. || M1
+~rule Signs by quadrant | tangent negative in II, IV
+>> $x = \dfrac{3\pi}{4}$ and $\dfrac{7\pi}{4}$ || The two quadrants. || A1A1
+~check The two solutions differ by one period of tangent.
+= $\dfrac{3\pi}{4}, \dfrac{7\pi}{4}$
+?? all(tan(v)==-1 for v in (3*pi/4,7*pi/4))
+@@frq On-level | A quadratic in sine
+(a) [5] Solve $2\sin^2 x + \sin x - 1 = 0$ for $0 \leq x < 2\pi$.
+~plan This is a quadratic in the sine, so factor it.
+>> $2(\sin x)^2 + (\sin x) - 1 = 0$ || Treat $\sin x$ as the unknown. || M1
+>> $(2\sin x - 1)(\sin x + 1) = 0$ || Factor the quadratic. || M1
+~rule Zero product property | two factors
+>> $\sin x = \dfrac12$ or $\sin x = -1$ || Set each factor to zero. || A1
+>> $x = \dfrac{\pi}{6}, \dfrac{5\pi}{6}, \dfrac{3\pi}{2}$ || Solve each on the interval. || A1A1
+~rule All solutions on an interval | $0 \leq x < 2\pi$
+>> [[plot -0.5 6.8 -1.6 1.5 | fn sin(x) ; 0 6.2832 | ha 0.5 | ha -1 | dots 0.5236,0.5 2.618,0.5 4.7124,-1 | pix 2 | step 1 1]]
+~check The last root works, since $2 - 1 - 1 = 0$.
+= $\dfrac{\pi}{6}, \dfrac{5\pi}{6}, \dfrac{3\pi}{2}$
+?? all(2*sin(v)**2+sin(v)-1==0 for v in (pi/6,5*pi/6,3*pi/2))
+@@frq Advanced | Use a double angle
+(a) [6] Solve $\sin 2x = \sqrt3\cos x$ for $0 \leq x < 2\pi$.
+~plan Rewrite the double angle, then factor without dividing.
+>> $2\sin x\cos x = \sqrt3\cos x$ || Expand the left side. || M1
+~rule Double angle for sine | $\sin 2x$
+>> $\cos x(2\sin x - \sqrt3) = 0$ || Move everything to one side and factor. || M1A1
+~rule Zero product property | two factors
+>> $\cos x = 0$ gives $x = \dfrac{\pi}{2}, \dfrac{3\pi}{2}$ || First factor. || A1
+>> $\sin x = \dfrac{\sqrt3}{2}$ gives $x = \dfrac{\pi}{3}, \dfrac{2\pi}{3}$ || Second factor. || A1A1
+~rule All solutions on an interval | $0 \leq x < 2\pi$
+~check The root $\tfrac{\pi}{3}$ gives $\tfrac{\sqrt3}{2}$ on each side.
+= $\dfrac{\pi}{3}, \dfrac{\pi}{2}, \dfrac{2\pi}{3}, \dfrac{3\pi}{2}$
+?? all(simplify(sin(2*v)-sqrt(3)*cos(v))==0 for v in (pi/3,pi/2,2*pi/3,3*pi/2))

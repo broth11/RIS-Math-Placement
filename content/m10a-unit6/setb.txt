@@ -1,0 +1,493 @@
+@@mcq 1 | Conclusion
+A right triangle has $\tan\theta = 2.4$. Which gives $\theta$ to the nearest degree?
+* $67^\circ$ :: Use the inverse tangent in degree mode.
+- $23^\circ$ :: That is $90 - 67$. ::: Gave the other acute angle.
+- $2.4^\circ$ :: The ratio is not the angle. ::: Copied the ratio.
+- $45^\circ$ :: $\tan 45^\circ$ is $1$. ::: Picked a familiar angle.
+~plan Undo the tangent.
+>> $\theta = \tan^{-1}2.4 = 67.4^\circ$ || Inverse tangent.
+~rule Inverse trigonometric ratio | $\tan\theta = 2.4$
+~check $\tan 67.4^\circ$ is close to $2.4$.
+?? near(atan(R(12,5))*180/pi,67.4)
+@@mcq 2 | Definition
+What is the three-figure bearing of northwest?
+* $315^\circ$ :: Three quarters of a turn plus half a quarter.
+- $045^\circ$ :: That is northeast. ::: Turned anticlockwise.
+- $135^\circ$ :: That is southeast. ::: Picked the opposite side.
+- $225^\circ$ :: That is southwest. ::: Turned a quarter too little.
+~plan Northwest is halfway between west and north.
+>> $\dfrac{270 + 360}{2} = 315$ || Average the two bearings.
+>> [[geo auto | north 0,0 3 | arr 0,0 -2,2 | dash 0,0 0,-2 | bear 0,0 315 315°]]
+~skip rule: bearings are a naming convention
+~check The angle is between $270^\circ$ and $360^\circ$.
+?? (270+360)/2==315
+@@mcq 3 | Conclusion
+$\sin\theta < 0$ and $\cos\theta < 0$. In which quadrant is $\theta$?
+* III :: Both coordinates are negative.
+- II :: Sine is positive there. ::: Chose the upper left.
+- IV :: Cosine is positive there. ::: Chose the lower right.
+- I :: Both are positive there. ::: Chose the first quadrant.
+~plan Cosine is $x$ and sine is $y$.
+>> $x < 0$ and $y < 0$ || The lower left.
+~rule Signs by quadrant | both negative
+~check An angle of $225^\circ$ has these signs.
+?? cos(5*pi/4)<0 and sin(5*pi/4)<0
+@@mcq 4 | First step
+What is $210^\circ$ in radians?
+* $\dfrac{7\pi}{6}$ :: Multiply by $\dfrac{\pi}{180}$.
+- $\dfrac{6\pi}{7}$ :: The fraction is inverted. ::: Turned the ratio over.
+- $\dfrac{7\pi}{12}$ :: That is half. ::: Used $360$ as a half turn.
+- $\dfrac{21\pi}{6}$ :: Cancel fully with $180$. ::: Simplified the fraction wrongly.
+~plan Use the conversion factor.
+>> $210 \times \dfrac{\pi}{180} = \dfrac{7\pi}{6}$ || Cancel $30$.
+~rule Degrees and radians | $210^\circ$
+~check The angle is a little past $\pi$.
+?? 210*pi/180==7*pi/6
+@@mcq 5 | Key idea
+A sector has radius $10$ and angle $\dfrac{\pi}{5}$. What is its area?
+* $10\pi$ :: Half of radius squared times the angle.
+- $20\pi$ :: The one half was left out. ::: Forgot the half.
+- $2\pi$ :: That is the arc length. ::: Used the arc expression.
+- $50\pi$ :: Use the angle $\dfrac{\pi}{5}$, not $\pi$. ::: Dropped the $5$.
+~plan Use the sector area with radians.
+>> $\dfrac12\cdot 100\cdot\dfrac{\pi}{5} = 10\pi$ || Put in the radius and angle.
+~rule Sector area | $r = 10$
+~check It is one tenth of the circle area $100\pi$.
+?? R(1,2)*100*pi/5==10*pi
+@@mcq 6 | Definition
+What is the range of $y = \sec x$?
+* $y \leq -1$ or $y \geq 1$ :: Reciprocal of cosine is never between $-1$ and $1$.
+- $-1 \leq y \leq 1$ :: That is cosine. ::: Took the range of cosine.
+- All real $y$ :: Values between $-1$ and $1$ are missed. ::: Assumed all values.
+- $y \geq 1$ :: Negative values occur too. ::: Kept only the upper part.
+~plan Take reciprocals of the values of cosine.
+>> $|\cos x| \leq 1$, so $|\sec x| \geq 1$ || Reciprocate.
+~rule Reciprocal trigonometric functions | $\sec x$
+~check At $x = 0$ it equals $1$, the lowest upper value.
+?? 1/cos(0)==1 and 1/cos(pi)==-1
+@@mcq 7 | Common mistake
+What is the value of $y = -3\cos x$ at $x = 0$?
+* $-3$ :: $\cos 0 = 1$ and the sign stays.
+- $3$ :: The negative sign flips the graph. ::: Dropped the negative.
+- $0$ :: $\sin 0 = 0$, not cosine. ::: Used sine.
+- $1$ :: The amplitude multiplies. ::: Ignored the coefficient.
+~plan Substitute into the expression.
+>> $-3\cos 0 = -3(1) = -3$ || The cosine of zero is one.
+~rule Unit circle | $\cos 0 = 1$
+~check A negative cosine starts at its lowest point.
+?? -3*cos(0)==-3
+@@mcq 8 | Key idea
+Which function is periodic?
+* $y = |\sin x|$ :: Its values repeat every $\pi$.
+- $y = x\sin x$ :: The amplitude grows with $x$. ::: Ignored the factor $x$.
+- $y = x^2$ :: It never repeats. ::: Thought symmetry is periodicity.
+- $y = e^x$ :: It only increases. ::: Chose an increasing function.
+~plan Ask if some shift leaves the graph unchanged.
+>> $|\sin(x + \pi)| = |-\sin x| = |\sin x|$ || Shift by $\pi$.
+~rule Periodic function | $|\sin x|$
+~check The graph is a row of equal arches.
+?? abs(sin(1+pi))==abs(sin(1))
+@@mcq 9 | First step
+A wheel carries a seat between $2$ m and $32$ m above the ground. What are the midline and amplitude?
+* Midline $17$, amplitude $15$ :: Average and half the difference.
+- Midline $15$, amplitude $17$ :: The values are swapped. ::: Mixed up the two.
+- Midline $16$, amplitude $30$ :: The amplitude is half the range. ::: Used the whole difference.
+- Midline $30$, amplitude $2$ :: These are not averages. ::: Used the given numbers.
+~plan Average the extremes and halve their difference.
+>> $\dfrac{32 + 2}{2} = 17$, $\dfrac{32 - 2}{2} = 15$ || Compute.
+~rule Amplitude and midline | min $2$, max $32$
+~check The midline plus amplitude gives $32$.
+?? (32+2)/2==17 and (32-2)/2==15
+@@mcq 10 | Common mistake
+What is $\sin\left(x - \dfrac{\pi}{2}\right)$?
+* $-\cos x$ :: Use the difference identity.
+- $\sin x - 1$ :: Sine does not split over subtraction. ::: Distributed the sine.
+- $\cos x$ :: The sign is negative. ::: Missed the minus.
+- $\sin x$ :: A quarter turn changes the function. ::: Ignored the shift.
+~plan Expand with the difference of angles.
+>> $\sin x\cos\dfrac{\pi}{2} - \cos x\sin\dfrac{\pi}{2} = -\cos x$ || The cosine term is zero.
+~rule Sine of a sum or difference | $b = \pi/2$
+~check Each form gives $-1$ when $x$ is zero.
+?? simplify(sin(x-pi/2)+cos(x))==0
+@@mcq 11 | Definition
+What is the domain of $y = \arccos 2x$?
+* $-\dfrac12 \leq x \leq \dfrac12$ :: Require $-1 \leq 2x \leq 1$.
+- $-1 \leq x \leq 1$ :: The input is $2x$. ::: Ignored the $2$.
+- $-2 \leq x \leq 2$ :: Divide by $2$, do not multiply. ::: Multiplied by $2$.
+- $0 \leq x \leq \pi$ :: These are outputs. ::: Gave the range.
+~plan The input of arccosine lies between $-1$ and $1$.
+>> $-1 \leq 2x \leq 1$ || Divide by $2$.
+~rule Ranges of inverse trigonometry | domain of arccosine
+~check At $x = 0.5$ the input is $1$.
+?? acos(2*R(1,2))==0
+@@mcq 12 | Key idea
+Solve $\sin x = -1$ for $0 \leq x < 2\pi$.
+* $\dfrac{3\pi}{2}$ :: The bottom of the circle.
+- $\dfrac{\pi}{2}$ :: There sine is $1$. ::: Chose the top.
+- $\pi$ :: There sine is $0$. ::: Used half a turn.
+- $0$ :: There sine is $0$. ::: Took the start.
+~plan Find where the height on the circle is lowest.
+>> $x = \dfrac{3\pi}{2}$ || Three quarters of a turn.
+~rule Unit circle | point $(0, -1)$
+~check Only one angle in one turn reaches the lowest height.
+?? sin(3*pi/2)==-1
+@@frq 1 | On-level | A boat from a cliff
+From the top of a $45$ m cliff, the angle of depression of a boat is $18^\circ$. Later it is $32^\circ$.
+
+[[geo auto 300 160 | seg 0,0 150,0 | bold 0,0 0,45 | dash 0,45 150,45 | seg 0,45 138.5,0 | seg 0,45 72,0 | dot 138.5,0 | dot 72,0 | side 0,0 0,45 45 m | ang 0,45 150,45 138.5,0 18°]]
+(a) [3] How far from the foot of the cliff was the boat each time?
+~plan The angle of depression equals the angle of elevation from the boat.
+>> First distance $= \dfrac{45}{\tan 18^\circ} = 138$ m || Opposite over adjacent. || M1A1
+~rule Tangent ratio | height $45$
+>> Second distance $= \dfrac{45}{\tan 32^\circ} = 72.0$ m || The same ratio. || A1
+~rule Alternate angles | depression equals elevation
+~check The boat is closer when the angle is bigger.
+= $138$ m and $72.0$ m
+?? near(45/tan(18*pi/180),138) and near(45/tan(32*pi/180),72.0)
+(b) [2] The boat took $30$ s to move between the two points. Find its average speed.
+~plan Distance moved divided by time.
+>> $\dfrac{138.496 - 72.015}{30}$ || Subtract the unrounded distances. || M1
+~rule Keep unrounded values | before dividing
+>> $2.22$ m/s || Divide by the time taken. || A1
+~check About $66$ m in half a minute is a little over $2$ m/s.
+= $2.22$ m/s
+?? near((45/tan(18*pi/180)-45/tan(32*pi/180))/30,2.22)
+@@frq 2 | On-level | South then west
+A walker goes $5$ km due south and then $12$ km due west.
+
+[[geo auto | north 0,0 3 | arr 0,0 0,-5 | arr 0,-5 -12,-5 | dash 0,0 -12,-5 | rt 0,-5 0,0 -12,-5 | side 0,-5 0,0 5 | side -12,-5 0,-5 12]]
+(a) [2] How far is the walker from the start?
+~plan The two legs are at right angles.
+>> Distance$^2$ $= 5^2 + 12^2 = 169$ || Legs. || M1
+~rule Pythagorean theorem | $5$ and $12$
+>> Distance $= 13$ km || Take the root. || A1
+~check The walk was $17$ km, longer than the straight line.
+= $13$ km
+?? sqrt(25+144)==13
+(b) [3] Find the bearing of the walker from the start.
+~plan Find the angle from south, then add it to $180$.
+>> $\tan\theta = \dfrac{12}{5}$, so $\theta = 67.4^\circ$ || Angle west of south. || M1A1
+~rule Inverse trigonometric ratio | $\tan^{-1}2.4$
+>> $180 + 67.4 = 247^\circ$ || Turn past south toward west. || A1
+~check The direction is south west, between $180$ and $270$.
+= $247^\circ$
+?? near(180+atan(R(12,5))*180/pi,247.4)
+(c) [1] Find the bearing needed to walk straight back.
+~plan Reverse the direction.
+>> $247 - 180 = 067^\circ$ || Back bearing. || A1
+~rule Back bearing | over $180^\circ$
+~check The return points north east.
+= $067^\circ$
+?? near(180+atan(R(12,5))*180/pi-180,67.4)
+@@frq 3 | On-level | A point below the axis
+The terminal side of $\theta$ passes through $(8, -6)$.
+
+[[plot -2 10 -8 4 | arr 0,0 8,-6 | pt 8,-6 e P | step 2 2]]
+(a) [3] Find $\sin\theta$, $\cos\theta$ and $\tan\theta$.
+~plan Find the radius first.
+>> Radius $= \sqrt{8^2 + 6^2} = 10$ || Distance from the origin. || M1
+~rule Pythagorean theorem | $8$ and $6$
+>> $\sin\theta = -\dfrac35$, $\cos\theta = \dfrac45$ || Divide the coordinates by the radius. || A1
+~rule Point on the terminal side | $(8, -6)$
+>> $\tan\theta = -\dfrac34$ || Divide $y$ by $x$. || A1
+~check Cosine is positive and sine negative in quadrant IV.
+= $-\dfrac35$, $\dfrac45$, $-\dfrac34$
+?? (R(-3,5))**2+(R(4,5))**2==1
+(b) [2] Find $\theta$ in degrees, with $0^\circ \leq \theta < 360^\circ$.
+~plan Use the reference angle and the quadrant.
+>> Reference angle $\tan^{-1}0.75 = 36.9^\circ$ || Ignore the signs. || M1
+~rule Reference angle | quadrant IV
+>> $360 - 36.9 = 323^\circ$ || Subtract from a full turn. || A1
+~check The angle lies in the fourth quadrant.
+= $323^\circ$
+?? near(360-atan(R(3,4))*180/pi,323)
+@@frq 4 | On-level | Exact values again
+Give exact values.
+(a) [3] $\cos\left(-\dfrac{\pi}{3}\right) + \sin\dfrac{3\pi}{2}$
+~plan Use the unit circle for each.
+>> $\cos\left(-\dfrac{\pi}{3}\right) = \dfrac12$ || Cosine is even. || A1
+~rule Unit circle | angle $-60^\circ$
+>> $\sin\dfrac{3\pi}{2} = -1$ || Bottom of the circle. || A1
+>> Sum $-\dfrac12$ || Add them. || A1
+~check The first term is positive and the second is bigger in size.
+= $-\dfrac12$
+?? cos(-pi/3)+sin(3*pi/2)==-R(1,2)
+(b) [2] $\sin\dfrac{10\pi}{3}$
+~plan Remove a full turn first.
+>> $\dfrac{10\pi}{3} - 2\pi = \dfrac{4\pi}{3}$ || Coterminal angle. || M1
+~rule All solutions on an interval | period $2\pi$
+>> $-\dfrac{\sqrt3}{2}$ || Sine is negative in III. || A1
+~rule Signs by quadrant | quadrant III
+~check The angle $600^\circ$ ends at $240^\circ$.
+= $-\dfrac{\sqrt3}{2}$
+?? sin(10*pi/3)==-sqrt(3)/2
+@@frq 5 | On-level | Find the radius
+A sector has arc length $8$ cm and area $40$ cm$^2$.
+(a) [4] Find its radius and its angle in radians.
+~plan Combine the arc and area expressions.
+>> $r\theta = 8$ and $\dfrac12 r^2\theta = 40$ || Write both facts. || M1
+~rule Arc length | arc $8$
+>> $\dfrac12 r (r\theta) = 40$, so $4r = 40$ || Substitute $r\theta$. || M1
+~rule Sector area | area $40$
+>> $r = 10$ || Divide both sides by $4$. || A1
+>> $\theta = 0.8$ || From $r\theta = 8$. || A1
+~check Half of $100 \times 0.8$ recovers the area $40$.
+= $r = 10$, $\theta = 0.8$
+?? 10*R(4,5)==8 and R(1,2)*100*R(4,5)==40
+(b) [1] Find the perimeter.
+~plan Two radii and the arc.
+>> $10 + 10 + 8 = 28$ cm || Add. || A1
+~skip rule: adding three lengths
+~check The boundary is longer than the two radii alone.
+= $28$ cm
+?? 20+8==28
+@@frq 6 | On-level | A stretched tangent
+Let $y = \tan\dfrac x2$ for $-\pi < x < \pi$.
+(a) [2] Find the period and the asymptotes.
+~plan Divide the basic period by the coefficient.
+>> Period $2\pi$ || $\pi \div \tfrac12$. || A1
+~rule Period of tangent | $b = \tfrac12$
+>> $x = -\pi$, $x = \pi$ || Where the inside is $\pm\tfrac{\pi}{2}$. || A1
+~check The inside reaches $\tfrac{\pi}{2}$ at $x = \pi$.
+= $2\pi$; $x = \pm\pi$
+?? pi/R(1,2)==2*pi
+(b) [3] Sketch the graph.
+~plan Plot the zero and two quarter points.
+>> Points $\left(-\dfrac{\pi}{2}, -1\right)$, $(0, 0)$, $\left(\dfrac{\pi}{2}, 1\right)$ || Halfway to each asymptote. || M1
+~rule Quotient identity | tangent of $\pm\tfrac{\pi}{4}$
+>> [[plot -3.6 3.6 -4 4 | fn tan(x/2) ; -2.65 2.65 | va -3.1416 | va 3.1416 | dots -1.5708,-1 0,0 1.5708,1 | pix 2 | step 1 1]] || Rise between the two asymptotes. || A1A1
+~check The curve is increasing on the whole interval.
+= Increasing branch through the origin with asymptotes $x = \pm\pi$
+?? tan(pi/4)==1
+@@frq 7 | On-level | A wave from a graph
+The graph shows $y = a\cos bx + d$.
+
+[[plot -0.5 13.1 -2 6 | fn 3cos(0.5x)+2 ; 0 12.566 | dots 0,5 6.2832,-1 12.566,5 | pix 1 | step 1 1]]
+(a) [3] Find $a$, $b$ and $d$.
+~plan Use the extremes and the length of one cycle.
+>> $a = 3$, $d = 2$ || Half the range and the average. || A1
+~rule Amplitude and midline | max $5$, min $-1$
+>> Period $4\pi$ || From one peak to the next. || M1
+>> $b = \dfrac12$ || Since $2\pi/b = 4\pi$. || A1
+~rule Period of sine and cosine | period $4\pi$
+~check One full turn in, $3\cos\pi + 2$ is the minimum $-1$.
+= $a = 3$, $b = \dfrac12$, $d = 2$
+?? 3*cos(R(1,2)*2*pi)+2==-1
+(b) [2] Find the first positive $x$ with $y = 2$.
+~plan This is where the cosine is zero.
+>> $\cos\dfrac x2 = 0$ || Set equal to the midline. || M1
+>> $x = \pi$ || First root. || A1
+~rule All solutions on an interval | first root
+~check The curve is at $2$ a quarter period after the peak.
+= $\pi$
+?? 3*cos(pi/2)+2==2
+@@frq 8 | On-level | A sum of repeats
+$f$ has period $3$ with $f(1) = 4$ and $f(2) = -1$.
+(a) [2] Find $f(10)$ and $f(-1)$.
+~plan Shift by whole periods.
+>> $f(10) = f(1) = 4$ || $10 - 9 = 1$. || A1
+>> $f(-1) = f(2) = -1$ || $-1 + 3 = 2$. || A1
+~rule Periodic function | period $3$
+~check Both shifts are multiples of $3$.
+= $4$ and $-1$
+?? 10%3==1 and (-1)%3==2
+(b) [3] Find $f(100) + f(101)$.
+~plan Reduce both inputs by the period.
+>> $100 = 99 + 1$, so $f(100) = f(1) = 4$ || Remainder $1$. || M1
+~rule Periodic function | remainders
+>> $101 = 99 + 2$, so $f(101) = -1$ || Remainder $2$. || A1
+>> Sum $3$ || Add. || A1
+~check $99$ is a multiple of $3$.
+= $3$
+?? 100%3==1 and 101%3==2 and 4+(-1)==3
+@@frq 9 | On-level | Daylight hours
+The hours of daylight on day $t$ are $D(t) = 12.2 + 1.6\sin\dfrac{2\pi(t - 80)}{365}$.
+(a) [3] Find the greatest and least number of hours, and the first day with the greatest.
+~plan Use the extremes of the sine.
+>> Greatest $13.8$, least $10.6$ || $12.2 \pm 1.6$. || A1A1
+~rule Highest and lowest values | amplitude $1.6$
+>> Day $80 + \dfrac{365}{4} = 171$ || The sine is $1$. || A1
+~rule Phase shift | $80$ days
+~check The longest day is about a quarter year after day $80$.
+= $13.8$, $10.6$; day $171$
+?? near(80+R(365,4),171)
+(b) [3] For how many days is $D(t) \geq 13$?
+~plan Find where the sine equals a half.
+>> $\sin\dfrac{2\pi(t - 80)}{365} \geq \dfrac12$ || Make the sine the subject. || M1
+>> Between angles $\dfrac{\pi}{6}$ and $\dfrac{5\pi}{6}$ || One stretch. || M1
+~rule All solutions on an interval | one cycle
+>> $\dfrac13 \times 365 \approx 122$ days || A third of a turn. || A1
+~check $13$ hours is $0.8$ above the midline, half the amplitude.
+= About $122$ days
+?? near(365/R(3),122)
+@@frq 10 | On-level | From a tangent
+$x$ is acute and $\tan x = \dfrac13$.
+(a) [4] Find $\sin 2x$ and $\cos 2x$.
+~plan Build a right triangle from the tangent.
+>> $\sin x = \dfrac{1}{\sqrt{10}}$, $\cos x = \dfrac{3}{\sqrt{10}}$ || Legs $1$ and $3$. || M1A1
+~rule Pythagorean theorem | legs $1$, $3$
+>> $\sin 2x = 2\cdot\dfrac{3}{10} = \dfrac35$ || Double angle. || A1
+~rule Double angle for sine | $x$ acute
+>> $\cos 2x = \dfrac{9}{10} - \dfrac{1}{10} = \dfrac45$ || Double angle. || A1
+~rule Double angle for cosine | $\cos^2 x - \sin^2 x$
+~check The squares of the two answers add to $1$.
+= $\dfrac35$, $\dfrac45$
+?? (R(3,5))**2+(R(4,5))**2==1 and near(N(sin(2*atan(R(1,3)))),0.6)
+@@frq 11 | On-level | Inverse pairs
+(a) [2] Simplify $\sin(\arccos x)$ for $-1 \leq x \leq 1$.
+~plan Call the inner angle a new letter.
+>> Let $u$ be $\arccos x$, so $\cos u = x$ with $u \in [0, \pi]$ || Name it. || M1
+~rule Ranges of inverse trigonometry | arccosine
+>> $\sin u = \sqrt{1 - x^2}$ || Sine is not negative there. || A1
+~rule Pythagorean identity | $\sin^2 u = 1 - x^2$
+>> [[geo auto 180 | poly 0,0 3,0 3,4 | rt 3,0 0,0 3,4 | side 0,0 3,4 1 | side 3,0 0,0 x | side 3,4 3,0 √(1−x²) | tag 0.6,0.2 ne u]]
+~check Zero has arccosine $\tfrac{\pi}{2}$, whose sine is $1$.
+= $\sqrt{1 - x^2}$
+?? simplify(sin(acos(x))-sqrt(1-x**2))==0
+(b) [3] Solve $\arcsin x = \arccos x$.
+~plan Set both equal to one angle.
+>> $\sin\theta = \cos\theta = x$ || Same angle for both. || M1
+~rule Ranges of inverse trigonometry | both ranges
+>> $\theta = \dfrac{\pi}{4}$ || Within both ranges. || A1
+>> $x = \dfrac{\sqrt2}{2}$ || Take the sine. || A1
+~check Both inverse functions give $\tfrac{\pi}{4}$ there.
+= $x = \dfrac{\sqrt2}{2}$
+?? asin(sqrt(2)/2)==acos(sqrt(2)/2)
+@@frq 12 | On-level | A squared tangent
+(a) [5] Solve $3\tan^2 x - 1 = 0$ for $0 \leq x < 2\pi$.
+~plan Isolate the square and take both roots.
+>> $\tan^2 x = \dfrac13$ || Make the square the subject. || M1
+>> $\tan x = \pm\dfrac{1}{\sqrt3}$ || Take both roots. || A1
+~rule Square roots of a number | $\tan^2 x$
+>> Reference angle $\dfrac{\pi}{6}$ || The angle for $1/\sqrt3$. || M1
+~rule Reference angle | $\pi/6$
+>> $x = \dfrac{\pi}{6}, \dfrac{5\pi}{6}, \dfrac{7\pi}{6}, \dfrac{11\pi}{6}$ || One in each quadrant. || A1A1
+~rule All solutions on an interval | four angles
+~check Each angle gives a tangent squared of $\tfrac13$.
+= $\dfrac{\pi}{6}, \dfrac{5\pi}{6}, \dfrac{7\pi}{6}, \dfrac{11\pi}{6}$
+?? all(simplify(3*tan(v)**2-1)==0 for v in (pi/6,5*pi/6,7*pi/6,11*pi/6))
+@@frq 1,2,5 | Multistage | A radar screen
+A radar station at $O$ sees aircraft $A$ on a bearing of $062^\circ$ at $40$ km and aircraft $B$ on a bearing of $152^\circ$ at $30$ km.
+
+[[geo auto 260 240 | north 0,0 14 | seg 0,0 35.3,18.8 | seg 0,0 14.1,-26.5 | dash 35.3,18.8 14.1,-26.5 | tag 0,0 w O | tag 35.3,18.8 e A | tag 14.1,-26.5 s B | side 0,0 35.3,18.8 40 | side 14.1,-26.5 0,0 30]]
+(a) [3] Show that angle $AOB = 90^\circ$ and find $AB$.
+~plan Subtract the bearings.
+>> $152 - 62 = 90^\circ$ || Angle between them. || R1
+>> $AB^2 = 40^2 + 30^2$ || The angle is right. || M1
+~rule Pythagorean theorem | $40$ and $30$
+>> $AB = 50$ km || Take the root. || A1
+~check This is the $3, 4, 5$ triple times ten.
+= $50$ km
+?? sqrt(1600+900)==50
+(b) [3] Find the bearing of $B$ from $A$.
+~plan Find the angle at $A$ and turn from the line back to $O$.
+>> Angle $OAB = \tan^{-1}\dfrac{30}{40} = 36.9^\circ$ || Angle at $A$. || M1
+~rule Inverse trigonometric ratio | $\tan^{-1}\tfrac34$
+>> Bearing of $O$ from $A$ is $242^\circ$ || Back bearing. || A1
+~rule Back bearing | $62 + 180$
+>> $242 - 36.9 = 205^\circ$ || Turn toward $B$. || A1
+~check $B$ is south west of $A$, so $205$ fits.
+= $205^\circ$
+?? near(242-atan(R(3,4))*180/pi,205)
+(c) [3] The radar beam sweeps from $OA$ to $OB$ at radius $50$ km. Find the area swept and the length of the outer arc.
+~plan The angle is a quarter turn.
+>> $\theta = \dfrac{\pi}{2}$ || Convert $90^\circ$. || M1
+~rule Degrees and radians | $90^\circ$
+>> Area $\dfrac12\cdot 50^2\cdot\dfrac{\pi}{2} \approx 1963$ km$^2$ || Sector area. || A1
+~rule Sector area | $r = 50$
+>> Arc $50\cdot\dfrac{\pi}{2} = 78.5$ km || Arc length. || A1
+~rule Arc length | $r = 50$
+~check A quarter of the circle area $7854$ is about $1963$.
+= $1960$ km$^2$, $78.5$ km
+?? near(R(1,2)*2500*pi/2,1963) and near(50*pi/2,78.5)
+@@frq 3,4,6,12 | Multistage | A cosine wave
+Let $g(x) = 1 - 2\cos x$ for $0 \leq x \leq 2\pi$.
+(a) [2] Write down the range and period of $g$.
+~plan Scale and shift the cosine range.
+>> Range $-1 \leq g(x) \leq 3$ || $1 \mp 2$. || A1
+~rule Amplitude and midline | $a = 2$, $d = 1$
+>> Period $2\pi$ || Coefficient $1$. || A1
+~check The top is reached at $x = \pi$.
+= $[-1, 3]$, $2\pi$
+?? 1-2*cos(pi)==3 and 1-2*cos(0)==-1
+(b) [3] Solve $g(x) = 0$.
+~plan Isolate the cosine.
+>> $\cos x = \dfrac12$ || Make the cosine the subject. || M1
+~rule All solutions on an interval | cosine positive
+>> $x = \dfrac{\pi}{3}, \dfrac{5\pi}{3}$ || Quadrants I and IV. || A1A1
+~rule Signs by quadrant | I and IV
+~check Putting either root back leaves $1 - 1$.
+= $\dfrac{\pi}{3}, \dfrac{5\pi}{3}$
+?? all(1-2*cos(v)==0 for v in (pi/3,5*pi/3))
+(c) [3] Sketch $y = g(x)$.
+~plan Plot the five key points and the zeros.
+>> Key points $(0, -1)$, $\left(\dfrac{\pi}{2}, 1\right)$, $(\pi, 3)$, $\left(\dfrac{3\pi}{2}, 1\right)$, $(2\pi, -1)$ || A quarter at a time. || M1
+~rule Period of sine and cosine | one cycle
+>> [[plot -0.5 6.8 -2 4 | fn 1-2cos(x) ; 0 6.2832 | dots 1.0472,0 5.236,0 3.1416,3 | pix 2 | step 1 1]] || Join smoothly. || A1A1
+~check The graph is symmetric about $x = \pi$.
+= A wave from $(0, -1)$ to $(2\pi, -1)$ with zeros at $\tfrac{\pi}{3}$ and $\tfrac{5\pi}{3}$
+?? 1-2*cos(pi/2)==1
+(d) [3] Solve $g(x) \leq 0$.
+~plan Find where the curve is on or below the axis.
+>> $\cos x \geq \dfrac12$ || Make the cosine the subject. || M1
+>> $0 \leq x \leq \dfrac{\pi}{3}$ or $\dfrac{5\pi}{3} \leq x \leq 2\pi$ || The two ends. || A1A1
+~rule All solutions on an interval | the two pieces
+~check At $x = 0$ the value is $-1$, so the start is included.
+= $0 \leq x \leq \dfrac{\pi}{3}$ or $\dfrac{5\pi}{3} \leq x \leq 2\pi$
+?? 1-2*cos(pi/6)<0 and 1-2*cos(pi)>0
+@@frq 7,9 | Multistage | A bouncing spring
+The height of a weight on a spring is $d(t) = 10 + 4\cos\pi t$ cm, $t$ in seconds.
+(a) [2] Write down the amplitude and the period.
+~plan Read them from the expression.
+>> Amplitude $4$ cm || The coefficient. || A1
+~rule Amplitude and midline | $a = 4$
+>> Period $2$ s || $2\pi \div \pi$. || A1
+~rule Period of sine and cosine | $b = \pi$
+~check One full oscillation takes two seconds.
+= $4$ cm, $2$ s
+?? 2*pi/pi==2
+(b) [3] Find the first time when the height is $8$ cm.
+~plan Set the model to $8$ and solve.
+>> $\cos\pi t = -\dfrac12$ || Make the cosine the subject. || M1
+~rule Signs by quadrant | cosine negative
+>> $\pi t = \dfrac{2\pi}{3}$ || First angle with that cosine. || A1
+>> $t = \dfrac23$ s || Divide by $\pi$. || A1
+~check Substituting back, $10 + 4(-0.5)$ returns $8$.
+= $\dfrac23$ s
+?? 10+4*cos(pi*R(2,3))==8
+(c) [3] For how long in each period is the height below $8$ cm?
+~plan Find both times when it is $8$.
+>> $\cos\pi t < -\dfrac12$ || Make the cosine the subject. || M1
+>> $\dfrac23 < t < \dfrac43$ || One period. || A1
+~rule All solutions on an interval | $0 \leq t \leq 2$
+>> $\dfrac23$ s || Subtract. || A1
+~check The interval is centred on $t = 1$, the lowest point.
+= $\dfrac23$ s
+?? 10+4*cos(pi)==6 and R(4,3)-R(2,3)==R(2,3)
+@@frq 10,11,12 | Multistage | A product of waves
+Let $h(x) = \sin 2x - \cos x$.
+(a) [2] Show that $h(x) = \cos x(2\sin x - 1)$.
+~plan Expand the double angle.
+>> $\sin 2x = 2\sin x\cos x$ || Double angle. || M1
+~rule Double angle for sine | $\sin 2x$
+>> $h(x) = \cos x(2\sin x - 1)$ || Take out $\cos x$. || A1
+~check At $x = 0$ both forms give $-1$.
+= Shown
+?? simplify(sin(2*x)-cos(x)-cos(x)*(2*sin(x)-1))==0
+(b) [4] Solve $h(x) = 0$ for $0 \leq x < 2\pi$.
+~plan Use the zero product property.
+>> $\cos x = 0$ gives $\dfrac{\pi}{2}, \dfrac{3\pi}{2}$ || First factor. || M1A1
+~rule Zero product property | two factors
+>> $\sin x = \dfrac12$ gives $\dfrac{\pi}{6}, \dfrac{5\pi}{6}$ || Second factor. || A1A1
+~rule All solutions on an interval | $0 \leq x < 2\pi$
+~check There are four solutions in one turn.
+= $\dfrac{\pi}{6}, \dfrac{\pi}{2}, \dfrac{5\pi}{6}, \dfrac{3\pi}{2}$
+?? all(simplify(sin(2*v)-cos(v))==0 for v in (pi/6,pi/2,5*pi/6,3*pi/2))
+(c) [2] Find the exact value of $h\left(\dfrac{\pi}{4}\right)$.
+~plan Put the angle into either form.
+>> $\sin\dfrac{\pi}{2} - \cos\dfrac{\pi}{4}$ || Put the angle into the first form. || M1
+~rule Unit circle | exact values
+>> $1 - \dfrac{\sqrt2}{2}$ || Use the two exact values. || A1
+~check The value is about $0.293$.
+= $1 - \dfrac{\sqrt2}{2}$
+?? simplify(sin(pi/2)-cos(pi/4)-(1-sqrt(2)/2))==0
