@@ -1,0 +1,212 @@
+@@mcq 1 | Simplest ratio
+A shelter has $9$ dogs and $6$ cats. What is the ratio of dogs to cats in simplest form?
+* $3 : 2$ :: Divide both by three.
+- $2 : 3$ :: Dogs are named first. ::: Reversed.
+- $9 : 15$ :: That compares dogs with all. ::: Used the total.
+- $6 : 9$ :: The order and size must match. ::: Swapped without simplifying.
+~plan Divide both by the common factor.
+>> $9 : 6 = 3 : 2$ || Divide by three.
+~rule Equivalent ratios | divide by $3$
+~check Three groups of three dogs and three groups of two cats.
+?? 9/6==3/2
+@@mcq 2 | Wage
+A worker earns $84$ dollars in $7$ hours. What is the pay per hour?
+* $12$ dollars :: $84 \div 7$.
+- $588$ dollars :: Divide, do not multiply. ::: Multiplied.
+- $77$ dollars :: A rate is a quotient. ::: Subtracted.
+- $14$ dollars :: Divide by seven hours. ::: Divided by six.
+~plan Divide pay by hours.
+>> $84 \div 7 = 12$ || Pay for one hour.
+~rule Unit rate | dollars per hour
+~check Seven hours at twelve gives eighty four.
+?? 84/7==12
+@@mcq 3 | Better buy
+Which is the better buy: $2$ L of juice for $3$ dollars, or $5$ L for $7$ dollars?
+* The $5$ L carton :: $1.40$ dollars per liter is less than $1.50$.
+- The $2$ L carton :: A lower total is not a lower price per liter. ::: Compared totals.
+- They cost the same :: The unit prices differ. ::: Guessed.
+- It cannot be told :: Divide each price by its liters. ::: Did not compare.
+~plan Find the price per liter for each.
+>> $3 \div 2 = 1.50$ and $7 \div 5 = 1.40$ || Lower is better.
+~rule Unit rate | dollars per liter
+~check Ten liters cost fifteen or fourteen dollars.
+?? 7/5<3/2
+@@mcq 4 | Percent
+What is $\dfrac{9}{25}$ as a percent?
+* $36\%$ :: Multiply top and bottom by four.
+- $9\%$ :: Make the bottom one hundred. ::: Used the top only.
+- $34\%$ :: Scale by four. ::: Added.
+- $45\%$ :: Multiply by four, not five. ::: Wrong factor.
+~plan Scale to hundredths.
+>> $\dfrac{36}{100} = 36\%$ || Factor four.
+~rule Equivalent fractions | factor $4$
+~check A fifth is twenty percent, and nine twenty fifths is a bit under two fifths.
+?? 9/25==0.36
+@@mcq 5 | Part
+What is $40\%$ of $65$?
+* $26$ :: $0.4 \times 65$.
+- $25$ :: Forty percent is not subtracted. ::: Subtracted.
+- $2600$ :: Use the decimal. ::: Did not divide by one hundred.
+- $162.5$ :: Of means multiply. ::: Divided.
+~plan Multiply by the decimal.
+>> $0.4 \times 65 = 26$ || Percent of a number.
+~rule Percent equation | $40\%$ of $65$
+~check Ten percent is six and a half, four of them make twenty six.
+?? 0.4*65==26
+@@mcq 6 | Minutes
+How many minutes are in $2.5$ hours?
+* $150$ :: $2.5 \times 60$.
+- $250$ :: An hour is sixty minutes. ::: Used one hundred.
+- $125$ :: Half an hour is thirty. ::: Added five to one twenty.
+- $62.5$ :: Multiply, do not add. ::: Added sixty.
+~plan Multiply by minutes per hour.
+>> $2.5 \times 60 = 150$ || Smaller unit.
+~rule Conversion factor | $\dfrac{60 \text{ min}}{1 \text{ h}}$
+~check Two hours and a half make one hundred and twenty plus thirty.
+?? 2.5*60==150
+@@frq 1 | On-level | Fruit salad
+Apples and grapes are in the ratio $3 : 8$.
+
+[[geo auto | poly 0,-0 1.5,-0 1.5,1.4 0,1.4 | poly 1.5,-0 3,-0 3,1.4 1.5,1.4 | poly 3,-0 4.5,-0 4.5,1.4 3,1.4 | name -2.2,0.7 apples | poly 0,-2.2 1.5,-2.2 1.5,-0.8 0,-0.8 | poly 1.5,-2.2 3,-2.2 3,-0.8 1.5,-0.8 | poly 3,-2.2 4.5,-2.2 4.5,-0.8 3,-0.8 | poly 4.5,-2.2 6,-2.2 6,-0.8 4.5,-0.8 | poly 6,-2.2 7.5,-2.2 7.5,-0.8 6,-0.8 | poly 7.5,-2.2 9,-2.2 9,-0.8 7.5,-0.8 | poly 9,-2.2 10.5,-2.2 10.5,-0.8 9,-0.8 | poly 10.5,-2.2 12,-2.2 12,-0.8 10.5,-0.8 | name -2.2,-1.5 grapes]]
+
+(a) [2] With $24$ grapes, how many apples are there?
+~plan Find the value of one box.
+>> $24 \div 8 = 3$ per box || Grapes fill eight boxes. || M1
+>> $9$ apples || Three boxes of three. || A1
+~rule Equivalent ratios | each box is $3$
+~check Nine to twenty four reduces to three to eight.
+= $9$
+?? 24//8*3==9
+(b) [1] How many pieces of fruit are there?
+~plan Add the two amounts.
+>> $33$ || $9 + 24 = 33$. || A1
+~rule Ratio | the total of the parts
+~check Eleven boxes of three.
+= $33$
+?? 9+24==33
+@@frq 2 | On-level | A bottling line
+A machine fills $360$ bottles in $8$ minutes.
+(a) [2] What is its rate per minute?
+~plan Divide bottles by minutes.
+>> $360 \div 8$ || Bottles each minute. || M1
+>> $45$ bottles per minute || Work it out. || A1
+~rule Unit rate | bottles per minute
+~check Forty five for eight minutes rebuild three hundred and sixty.
+= $45$ per min
+?? 360/8==45
+(b) [2] How long for $900$ bottles?
+~plan Divide by the rate.
+>> $900 \div 45$ || Bottles over rate. || M1
+>> $20$ minutes || Work it out. || A1
+~rule Unit rate | the same rate
+~check Twenty minutes at forty five make nine hundred.
+= $20$ min
+?? 900/45==20
+@@frq 3 | On-level | Paint pairs
+Red and yellow paint are mixed in the ratio $3 : 4$.
+(a) [2] Write three pairs of (red, yellow) amounts.
+~plan Multiply both parts by one, two and three.
+>> $(3, 4)$ || The ratio itself. || M1
+>> $(6, 8)$ and $(9, 12)$ || Scale both parts by two and three. || A1
+~rule Equivalent ratios | factors $1, 2, 3$
+~check Each pair reduces to three to four.
+= $(3,4), (6,8), (9,12)$
+?? 6/8==9/12==3/4
+(b) [2] Describe their graph.
+~plan Plot the pairs and look at the pattern.
+>> [[plot -0.5 11 -1 14 | grid | seg 0,0 10.5,14 cc | dots 3,4 6,8 9,12 | xl Red | yl Yellow]] || Plot red across and yellow up.
+>> The points lie on a straight line || Equal steps across give equal steps up. || M1
+>> It passes through $(0, 0)$ || No red means no yellow. || A1
+~rule Equivalent ratios | same factor each step
+~check Each step goes three across and four up.
+= A straight line through the origin
+?? (4-0)/(3-0)==(8-4)/(6-3)
+@@frq 4 | On-level | A test score
+Jo scored $34$ out of $40$.
+(a) [2] What percent did Jo score?
+~plan Divide the score by the total.
+>> $34 \div 40 = 0.85$ || Part over whole. || M1
+>> $85\%$ || As a percent. || A1
+~rule Percent equation | $a = 34$, $w = 40$
+~check Each mark of forty is two and a half percent.
+= $85\%$
+?? 34/40==0.85
+(b) [1] Write that percent as a decimal.
+~plan Divide by one hundred.
+>> $0.85$ || $85 \div 100 = 0.85$. || A1
+~rule Percent as a decimal | $85\%$
+~check Eighty five hundredths.
+= $0.85$
+?? 85/100==0.85
+@@frq 5 | On-level | A meal
+A meal costs $45$ dollars and the tip is $16\%$.
+(a) [2] What is the tip?
+~plan Take sixteen percent of the price.
+>> $0.16 \times 45$ || Percent as a decimal. || M1
+>> $7.20$ dollars || Multiply. || A1
+~rule Percent equation | $16\%$ of $45$
+~check Ten percent is $4.50$ and six percent is $2.70$.
+= $7.20$ dollars
+?? abs(0.16*45-7.2)<1e-9
+(b) [1] What is the total bill?
+~plan Add the tip to the price.
+>> $52.20$ dollars || $45 + 7.20 = 52.20$. || A1
+~rule Adding decimals | $45.00 + 7.20$
+~check The bill is one hundred and sixteen percent of the meal.
+= $52.20$ dollars
+?? abs(45+7.2-52.2)<1e-9
+@@frq 6 | On-level | Rope
+A rope is $3.2$ m long. Use $1$ m $= 100$ cm.
+(a) [2] What is its length in centimeters?
+~plan Multiply by one hundred.
+>> $3.2 \times 100$ || Smaller unit. || M1
+>> $320$ cm || Work it out. || A1
+~rule Conversion factor | $\dfrac{100 \text{ cm}}{1 \text{ m}}$
+~check Three meters are three hundred and the fifth adds twenty.
+= $320$ cm
+?? 3.2*100==320
+(b) [1] How many pieces of $40$ cm can be cut?
+~plan Divide the length.
+>> $8$ pieces || $320 \div 40 = 8$. || A1
+~rule Unit rate | $40$ cm per piece
+~check Eight forties make three hundred and twenty.
+= $8$
+?? 320//40==8
+@@frq 1,2 | Multistage | Pancakes
+A recipe uses $150$ g of flour for $6$ pancakes.
+(a) [2] How much flour is used for one pancake?
+~plan Divide the flour by the pancakes.
+>> $150 \div 6$ || Flour per pancake. || M1
+>> $25$ g || Work it out. || A1
+~rule Unit rate | grams per pancake
+~check Six pancakes at twenty five grams use it all.
+= $25$ g
+?? 150/6==25
+(b) [3] How much flour is needed for $20$ pancakes, and how many pancakes from $1$ kg?
+~plan Scale the unit rate, then divide the kilogram by it.
+>> $20 \times 25 = 500$ g || Flour for twenty. || M1
+>> $1000 \div 25 = 40$ || Divide the kilogram by the rate. || M1
+>> $500$ g and $40$ pancakes || State both. || A1
+~rule Equivalent ratios | $6 : 150 = 20 : 500$
+~check Forty is twice twenty, so twice the flour.
+= $500$ g; $40$
+?? 20*25==500 and 1000//25==40
+@@frq 4,5 | Multistage | A class
+A class has $30$ students and $60\%$ of them are girls.
+(a) [2] How many are girls?
+~plan Take sixty percent of thirty.
+>> $0.6 \times 30$ || Decimal times total. || M1
+>> $18$ || Work it out. || A1
+~rule Percent equation | $60\%$ of $30$
+~check Ten percent is three, six of them make eighteen.
+= $18$
+?? 0.6*30==18
+(b) [3] One third of the girls play tennis. What percent of the class is that?
+~plan Count them, then compare with the whole class.
+>> $18 \div 3 = 6$ || Girls playing tennis. || M1
+>> $6 \div 30 = 0.2$ || Part of the whole class. || M1
+>> $20\%$ || Write as a percent. || A1
+~rule Percent equation | $a = 6$, $w = 30$
+~check One third of sixty percent is twenty percent.
+= $20\%$
+?? 6/30==0.2

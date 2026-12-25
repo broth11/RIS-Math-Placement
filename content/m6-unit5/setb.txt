@@ -1,0 +1,211 @@
+@@mcq 1 | Same ratio
+Which ratio is equivalent to $15 : 25$?
+* $3 : 5$ :: Divide both by five.
+- $5 : 3$ :: The order matters. ::: Reversed.
+- $1 : 10$ :: Subtracting changes a ratio. ::: Subtracted.
+- $5 : 15$ :: Divide both by one number. ::: Divided unevenly.
+~plan Divide both parts by five.
+>> $15 : 25 = 3 : 5$ || Common factor five.
+~rule Equivalent ratios | divide by $5$
+~check Three fifths times twenty five is fifteen.
+?? 15/25==3/5
+@@mcq 2 | Price each
+Five pens cost $6.25$ dollars. What does one pen cost?
+* $1.25$ dollars :: $6.25 \div 5$.
+- $31.25$ dollars :: Divide. ::: Multiplied.
+- $1.20$ dollars :: Divide carefully. ::: Rounded.
+- $0.80$ dollars :: Cost divided by pens. ::: Divided pens by cost.
+~plan Divide the cost by the number.
+>> $6.25 \div 5 = 1.25$ || Price of one.
+~rule Unit rate | dollars per pen
+~check Five pens at a dollar and a quarter cost the total.
+?? 6.25/5==1.25
+@@mcq 3 | Graph points
+Which point lies with $(1, 5)$ and $(2, 10)$ on one ratio graph?
+* $(4, 20)$ :: The second number is five times the first.
+- $(4, 15)$ :: Multiply by five. ::: Added fives.
+- $(5, 1)$ :: The order matters. ::: Swapped.
+- $(3, 20)$ :: Check each factor. ::: Matched the second value only.
+~plan Multiply the first number by five.
+>> $4 \times 5 = 20$ || The pairs share one factor.
+~rule Equivalent ratios | $y = 5x$
+~check Twenty divided by four is five.
+?? 4*5==20
+@@mcq 4 | Percent to decimal
+Which decimal equals $7\%$?
+* $0.07$ :: Seven hundredths.
+- $0.7$ :: That is seventy percent. ::: Moved one place.
+- $7.0$ :: Divide by one hundred. ::: Kept the number.
+- $0.007$ :: Move two places only. ::: Moved three.
+~plan Divide by one hundred.
+>> $7 \div 100 = 0.07$ || Two places left.
+~rule Percent as a decimal | $7\%$
+~check Seven of one hundred squares.
+?? 7/100==0.07
+@@mcq 5 | Find the whole
+$18$ is $60\%$ of what number?
+* $30$ :: $18 \div 0.6$.
+- $10.8$ :: The whole is bigger than the part. ::: Took sixty percent.
+- $78$ :: Percent is not added. ::: Added.
+- $300$ :: Use the decimal. ::: Divided by $0.06$.
+~plan Divide the part by the decimal.
+>> $18 \div 0.6 = 30$ || Undo the percent.
+~rule Percent equation | $a = 18$, $p = 60$
+~check Sixty percent of thirty is eighteen.
+?? 18/0.6==30
+@@mcq 6 | Grams
+How many grams are in $5.2$ kg?
+* $5200$ :: $5.2 \times 1000$.
+- $520$ :: A kilogram has a thousand grams. ::: Used one hundred.
+- $0.0052$ :: A smaller unit gives more. ::: Divided.
+- $52\,000$ :: Multiply once by a thousand. ::: Used ten thousand.
+~plan Multiply by grams per kilogram.
+>> $5.2 \times 1000 = 5200$ || Smaller unit.
+~rule Conversion factor | $\dfrac{1000 \text{ g}}{1 \text{ kg}}$
+~check Five kilograms make five thousand, and two tenths add two hundred.
+?? 5.2*1000==5200
+@@frq 1 | On-level | Shelter pets
+Cats and dogs at a shelter are in the ratio $4 : 3$.
+
+[[geo auto | poly 0,-0 1.5,-0 1.5,1.4 0,1.4 | poly 1.5,-0 3,-0 3,1.4 1.5,1.4 | poly 3,-0 4.5,-0 4.5,1.4 3,1.4 | poly 4.5,-0 6,-0 6,1.4 4.5,1.4 | name -2.2,0.7 cats | poly 0,-2.2 1.5,-2.2 1.5,-0.8 0,-0.8 | poly 1.5,-2.2 3,-2.2 3,-0.8 1.5,-0.8 | poly 3,-2.2 4.5,-2.2 4.5,-0.8 3,-0.8 | name -2.2,-1.5 dogs]]
+
+(a) [2] With $21$ dogs, how many cats are there?
+~plan Find the size of one box from the dogs.
+>> $21 \div 3 = 7$ per box || Three boxes of dogs. || M1
+>> $28$ cats || Four boxes. || A1
+~rule Equivalent ratios | each box is $7$
+~check Twenty eight to twenty one reduces to four to three.
+= $28$
+?? 21//3*4==28
+(b) [1] How many animals are there?
+~plan Add the two groups.
+>> $49$ || $28 + 21 = 49$. || A1
+~rule Ratio | total of the parts
+~check Seven boxes of seven.
+= $49$
+?? 28+21==49
+@@frq 2 | On-level | A train
+A train travels $315$ km in $3.5$ hours.
+(a) [2] What is its speed?
+~plan Divide distance by time.
+>> $315 \div 3.5$ || Distance per hour. || M1
+>> $90$ km per hour || Work it out. || A1
+~rule Unit rate | km per hour
+~check Three and a half hours at ninety cover the distance.
+= $90$ km/h
+?? 315/3.5==90
+(b) [2] How far in $5$ hours at that speed?
+~plan Multiply speed by time.
+>> $90 \times 5$ || Rate times hours. || M1
+>> $450$ km || Work it out. || A1
+~rule Equivalent ratios | five hours
+~check Five nineties make four hundred and fifty.
+= $450$ km
+?? 90*5==450
+@@frq 3 | On-level | Trail mix
+Mix A has $4$ cups of nuts to $6$ cups of raisins. Mix B has $5$ to $8$.
+(a) [3] Which mix has more nuts for its raisins?
+~plan Divide nuts by raisins for each.
+>> $4 \div 6 \approx 0.667$ || Mix A. || M1
+>> $5 \div 8 = 0.625$ || Mix B. || M1
+>> Mix A || The larger quotient. || A1
+~rule Unit rate | nuts per cup of raisins
+~check With $24$ raisins A needs $16$ nuts and B needs $15$.
+= Mix A
+?? 4/6>5/8
+(b) [1] How many cups of nuts does A need with $24$ cups of raisins?
+~plan Scale the ratio.
+>> $16$ cups || $6 \times 4 = 24$ and $4 \times 4 = 16$. || A1
+~rule Equivalent ratios | factor $4$
+~check Sixteen to twenty four reduces to two to three.
+= $16$
+?? 16/24==4/6
+@@frq 4 | On-level | Seven eighths
+Work with $\dfrac78$.
+(a) [2] Write it as a decimal.
+~plan Divide seven by eight.
+>> $7 \div 8$ || Fraction as division. || M1
+>> $0.875$ || Work it out. || A1
+~rule Fraction as a division | $7 \div 8$
+~check Eight lots of $0.875$ make seven.
+= $0.875$
+?? 7/8==0.875
+(b) [1] Write it as a percent.
+~plan Multiply the decimal by one hundred.
+>> $87.5\%$ || $0.875 = 87.5\%$. || A1
+~rule Percent as a decimal | $87.5\%$
+~check One eighth below one hundred percent.
+= $87.5\%$
+?? 7/8*100==87.5
+@@frq 5 | On-level | A book sale
+A book costs $24$ dollars and is $35\%$ off.
+(a) [2] How much is saved?
+~plan Take thirty five percent of the price.
+>> $0.35 \times 24$ || Percent as a decimal. || M1
+>> $8.40$ dollars || Multiply. || A1
+~rule Percent equation | $35\%$ of $24$
+~check Ten percent is $2.40$ and three and a half of those is $8.40$.
+= $8.40$ dollars
+?? abs(0.35*24-8.4)<1e-9
+(b) [1] What is the sale price?
+~plan Subtract the saving.
+>> $15.60$ dollars || $24 - 8.40 = 15.60$. || A1
+~rule Adding decimals | $24.00 - 8.40$
+~check It is sixty five percent of the price.
+= $15.60$ dollars
+?? abs(24-8.4-15.6)<1e-9
+@@frq 6 | On-level | A can
+A can holds $2$ gallons. Use $1$ gal $= 4$ qt and $1$ qt $= 4$ cups.
+(a) [2] How many quarts is that?
+~plan Multiply by quarts per gallon.
+>> $2 \times 4$ || Each gallon has four. || M1
+>> $8$ qt || Work it out. || A1
+~rule Conversion factor | $\dfrac{4 \text{ qt}}{1 \text{ gal}}$
+~check Two fours make eight.
+= $8$ qt
+?? 2*4==8
+(b) [1] How many cups is that?
+~plan Multiply the quarts by four.
+>> $32$ cups || $8 \times 4 = 32$. || A1
+~rule Conversion factor | $\dfrac{4 \text{ cups}}{1 \text{ qt}}$
+~check Sixteen cups in each gallon.
+= $32$
+?? 8*4==32
+@@frq 1,2 | Multistage | A road trip
+A car drives $420$ km on $35$ L of fuel.
+(a) [2] How many kilometers per liter is that?
+~plan Divide the distance by the fuel.
+>> $420 \div 35$ || Distance per liter. || M1
+>> $12$ km per liter || Work it out. || A1
+~rule Unit rate | km per liter
+~check Twelve times thirty five is four hundred and twenty.
+= $12$
+?? 420/35==12
+(b) [3] Fuel costs $1.40$ dollars per liter. What does a $600$ km drive cost?
+~plan Find the liters, then the price.
+>> $600 \div 12 = 50$ L || Fuel for the trip. || M1
+>> $50 \times 1.40$ || Cost of the fuel. || M1
+>> $70$ dollars || Work it out. || A1
+~rule Unit rate | dollars per liter
+~check Fifty liters at a dollar forty make seventy.
+= $70$ dollars
+?? 600/12*1.4==70
+@@frq 4,5 | Multistage | A garden
+A garden covers $40$ m². Flowers take $25\%$ of it.
+(a) [2] What area is left for other plants?
+~plan Find the flower area and subtract.
+>> $0.25 \times 40 = 10$ m² || Flowers. || M1
+>> $30$ m² || Take it from the whole. || A1
+~rule Percent equation | $25\%$ of $40$
+~check Three quarters of forty is thirty.
+= $30$ m²
+?? 40-0.25*40==30
+(b) [3] The rest is split between vegetables and grass in the ratio $2 : 3$. How much is each?
+~plan Share thirty in five equal parts.
+>> $30 \div 5 = 6$ m² per part || Five parts in all. || M1
+>> Vegetables $2 \times 6 = 12$ || Two parts. || M1
+>> Grass $18$ m² and vegetables $12$ m² || State both. || A1
+~rule Equivalent ratios | each part is $6$
+~check Twelve and eighteen return the thirty square meters.
+= $12$ and $18$ m²
+?? 30//5*2==12 and 30//5*3==18

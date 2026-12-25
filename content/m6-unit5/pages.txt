@@ -1,0 +1,549 @@
+@@page 1 | Ratios and ratio tables | Ratios and ratio tables | | Ratios and rates | C
+A ratio compares two amounts, and a table lists many equal ratios.
+@@mcq Order matters
+A bag holds $5$ red and $8$ blue marbles. What is the ratio of blue to red?
+* $8 : 5$ :: Blue is named first.
+- $5 : 8$ :: Follow the order in the question. ::: Reversed the order.
+- $8 : 13$ :: That compares blue with all marbles. ::: Used the total.
+- $5 : 13$ :: That is red to all. ::: Used the total.
+~plan Write the amounts in the order they are named.
+>> $8$ blue to $5$ red || Blue first, then red.
+~rule Ratio | blue $:$ red
+~check There are more blue than red, so the first number is larger.
+?? 8>5
+@@mcq Equal ratios
+Which ratio is equivalent to $4 : 6$?
+* $10 : 15$ :: Both are $2 : 3$.
+- $6 : 8$ :: Adding the same number changes the ratio. ::: Added two.
+- $8 : 10$ :: Both parts must be scaled together. ::: Scaled one part.
+- $6 : 4$ :: The order matters. ::: Swapped the parts.
+~plan Simplify both ratios and compare.
+>> $4 : 6 = 2 : 3$ and $10 : 15 = 2 : 3$ || Divide each pair by its common factor.
+~rule Equivalent ratios | divide by $2$ and by $5$
+~check Multiplying $2 : 3$ by five gives ten to fifteen.
+?? 4*15==6*10
+@@mcq Missing value
+The table shows cups of blue and white paint. What number belongs in the box?
+
+| Blue ¦ $2$ ¦ $4$ ¦ $\square$ |
+| White ¦ $3$ ¦ $6$ ¦ $12$ |
+
+* $8$ :: White is multiplied by $4$, so blue is too.
+- $9$ :: Ratios multiply, they do not add. ::: Added a fixed amount.
+- $10$ :: Find how white grew. ::: Added four.
+- $18$ :: Scale blue, not white again. ::: Used the white factor wrongly.
+~plan See how white changes from the first column.
+>> $12 = 3 \times 4$, so blue is $2 \times 4 = 8$ || Use the same factor.
+~rule Equivalent ratios | factor $4$
+~check Eight to twelve reduces to two to three.
+?? 2*4==8
+@@frq Basic | Girls and boys
+A class has $12$ girls and $16$ boys.
+(a) [2] Write the ratio of girls to boys in simplest form.
+~plan Divide both by their greatest common factor.
+>> $12 : 16$ || Write girls first. || M1
+>> $3 : 4$ || Divide both by four. || A1
+~rule Equivalent ratios | divide by $4$
+~check Three lots of four and four lots of four rebuild the counts.
+= $3 : 4$
+?? 12/16==3/4
+(b) [1] Write the ratio of girls to all students.
+~plan Add to find the class size.
+>> $3 : 7$ || $12 : 28$ divided by four. || A1
+~rule Ratio | part to whole
+~check Twelve of twenty eight is less than half.
+= $3 : 7$
+?? 12/28==3/7
+@@frq On-level | Juice
+Orange and pineapple juice are mixed in the ratio $5 : 2$, as the tape diagram shows.
+
+[[geo auto | poly 0,-0 1.5,-0 1.5,1.4 0,1.4 | poly 1.5,-0 3,-0 3,1.4 1.5,1.4 | poly 3,-0 4.5,-0 4.5,1.4 3,1.4 | poly 4.5,-0 6,-0 6,1.4 4.5,1.4 | poly 6,-0 7.5,-0 7.5,1.4 6,1.4 | name -2.2,0.7 orange | poly 0,-2.2 1.5,-2.2 1.5,-0.8 0,-0.8 | poly 1.5,-2.2 3,-2.2 3,-0.8 1.5,-0.8 | name -2.2,-1.5 pineapple]]
+
+(a) [3] How many cups of each are in $35$ cups of mixture?
+~plan Find how much one box stands for.
+>> $5 + 2 = 7$ boxes || Count the boxes in the whole. || M1
+>> $35 \div 7 = 5$ cups per box || Share the total equally. || M1
+>> $25$ cups orange and $10$ cups pineapple || Multiply each count of boxes. || A1
+~rule Equivalent ratios | each box is $5$ cups
+~check Twenty five and ten add to thirty five and keep the same ratio.
+= $25$ and $10$
+?? 35//7*5==25 and 35//7*2==10
+(b) [1] How much more orange than pineapple is used?
+~plan Subtract the two amounts.
+>> $15$ cups || $25 - 10 = 15$. || A1
+~rule Ratio | difference of the parts
+~check Three boxes more, and three lots of five cups.
+= $15$ cups
+?? 25-10==15
+@@frq Advanced | Lemonade
+Water and concentrate are mixed in the ratio $7 : 2$.
+
+| Water ¦ $14$ ¦ $21$ ¦ $\square$ |
+| Concentrate ¦ $4$ ¦ $\square$ ¦ $10$ |
+
+(a) [3] Complete the table.
+~plan Use the factor that takes $7 : 2$ to each column.
+>> $21 = 7 \times 3$, so concentrate is $2 \times 3 = 6$ || Second column. || M1
+>> $10 = 2 \times 5$, so water is $7 \times 5 = 35$ || Third column. || M1
+>> $6$ and $35$ || State both numbers. || A1
+~rule Equivalent ratios | factors $3$ and $5$
+~check Each pair of water and concentrate reduces to seven to two.
+= $6$ and $35$
+?? 21*2==6*7 and 35*2==10*7
+(b) [2] How much water is in $45$ cups of lemonade?
+~plan Count the parts in the whole.
+>> $7 + 2 = 9$ parts and $45 \div 9 = 5$ || One part in cups. || M1
+>> $35$ cups of water || Seven parts. || A1
+~rule Equivalent ratios | one part is $5$ cups
+~check Ten cups of concentrate complete the forty five.
+= $35$ cups
+?? 45//9*7==35
+@@page 2 | Unit rates | Rates and unit rates | 1 | Ratios and rates | C
+A unit rate tells how much for one.
+@@mcq Speed
+A bus travels $150$ km in $2.5$ hours. What is its unit rate?
+* $60$ km per hour :: $150 \div 2.5 = 60$.
+- $375$ km per hour :: Divide, do not multiply. ::: Multiplied.
+- $75$ km per hour :: Divide by $2.5$, not $2$. ::: Rounded the time.
+- $147.5$ km per hour :: A rate is a quotient. ::: Subtracted.
+~plan Divide the distance by the time.
+>> $150 \div 2.5 = 60$ || Distance for one hour.
+~rule Unit rate | km per hour
+~check Sixty km each hour for two and a half hours is one hundred and fifty.
+?? 150/2.5==60
+@@mcq Price of one
+Six apples cost $4.50$ dollars. What is the price of one?
+* $0.75$ dollars :: $4.50 \div 6$.
+- $1.33$ dollars :: Divide the cost by the count. ::: Divided the other way.
+- $1.50$ dollars :: That is the price of two. ::: Divided by three.
+- $27$ dollars :: The price of one is less than the total. ::: Multiplied.
+~plan Share the cost among the apples.
+>> $4.50 \div 6 = 0.75$ || Cost divided by number.
+~rule Unit rate | dollars per apple
+~check Six lots of seventy five cents make four dollars fifty.
+?? 4.5/6==0.75
+@@mcq Spot the unit rate
+Which of these is a unit rate?
+* $3$ dollars for $1$ pound :: The second amount is one.
+- $6$ dollars for $2$ pounds :: A unit rate is for one. ::: Did not check the second amount.
+- $1$ dollar for $5$ pounds :: The second amount, pounds, is not one. ::: Looked at the wrong amount.
+- $4$ pounds in $10$ boxes :: There are ten boxes, not one. ::: Ignored the word one.
+~plan Look for a rate per one unit.
+>> Three dollars for one pound || The amount after for is one.
+~rule Unit rate | per one
+~check It can be read as three dollars per pound.
+?? 1==1
+@@frq Basic | Two rates
+Find each unit rate.
+(a) [2] $240$ words in $4$ minutes
+~plan Divide the words by the minutes.
+>> $240 \div 4$ || Words for one minute. || M1
+>> $60$ words per minute || Work it out. || A1
+~rule Unit rate | words per minute
+~check Sixty words in each of four minutes rebuild the total.
+= $60$ per minute
+?? 240/4==60
+(b) [2] $96$ dollars for $8$ hours
+~plan Divide the money by the hours.
+>> $96 \div 8$ || Money for one hour. || M1
+>> $12$ dollars per hour || Work it out. || A1
+~rule Unit rate | dollars per hour
+~check Eight hours at twelve dollars earn ninety six.
+= $12$ per hour
+?? 96/8==12
+@@frq On-level | Two printers
+Printer A prints $45$ pages in $3$ minutes. Printer B prints $64$ pages in $4$ minutes.
+(a) [3] Which printer is faster?
+~plan Compare pages per minute.
+>> $45 \div 3 = 15$ pages per minute || Rate of A. || M1
+>> $64 \div 4 = 16$ pages per minute || Rate of B. || M1
+>> Printer B || It prints more each minute. || A1
+~rule Unit rate | pages per minute
+~check In twelve minutes A prints $180$ pages and B prints $192$.
+= Printer B
+?? 64/4>45/3
+(b) [2] How long does B take to print $400$ pages?
+~plan Divide the pages by the rate.
+>> $400 \div 16$ || Pages divided by rate. || M1
+>> $25$ minutes || Work it out. || A1
+~rule Unit rate | $16$ pages each minute
+~check Sixteen twenty fives are four hundred.
+= $25$ min
+?? 400/16==25
+@@frq Advanced | Filling a tank
+A tap pours $18$ liters in $1.5$ minutes.
+(a) [2] What is the rate in liters per minute?
+~plan Divide volume by time.
+>> $18 \div 1.5$ || Set up the quotient. || M1
+>> $12$ liters per minute || Work it out. || A1
+~rule Unit rate | liters per minute
+~check One and a half minutes at twelve liters gives eighteen.
+= $12$ L/min
+?? 18/1.5==12
+(b) [2] How long does a $300$ liter tank take to fill?
+~plan Divide the tank size by the rate.
+>> $300 \div 12$ || Volume over rate. || M1
+>> $25$ minutes || Work it out. || A1
+~rule Unit rate | the same rate
+~check Twelve liters for twenty five minutes comes to three hundred.
+= $25$ min
+?? 300/12==25
+@@page 3 | Comparing and graphing ratios | Comparing and graphing ratios | 2 | Ratios and rates | C
+Compare ratios as quantities for one, or plot them as points.
+@@mcq Stronger mix
+Mix A uses $2$ cups of lemon juice to $5$ cups of water. Mix B uses $3$ to $8$. Which is more lemony?
+* Mix A :: $0.4$ cups of juice per cup of water, more than $0.375$.
+- Mix B :: More juice does not mean stronger when water rises too. ::: Compared juice only.
+- They are the same :: The quotients differ. ::: Guessed equal.
+- It cannot be told :: Divide to compare. ::: Did not compare.
+~plan Find juice per cup of water in each.
+>> $2 \div 5 = 0.4$ and $3 \div 8 = 0.375$ || Compare the unit rates.
+~rule Unit rate | juice per cup of water
+~check Fifteen water cups take six juice in A but under six in B.
+?? 2/5>3/8
+@@mcq Points on a table
+A table has pairs $(1, 4)$, $(2, 8)$ and $(3, 12)$. Which other point belongs?
+* $(5, 20)$ :: The second number is four times the first.
+- $(5, 16)$ :: Multiply the first by four. ::: Added fours wrongly.
+- $(4, 12)$ :: That repeats a $y$ value. ::: Kept the last value.
+- $(8, 2)$ :: The order matters. ::: Swapped.
+~plan Find the factor linking the two numbers.
+>> $5 \times 4 = 20$ || Each pair follows the same factor.
+~rule Equivalent ratios | $y = 4x$
+~check Twenty to five reduces to four to one.
+?? 5*4==20
+@@mcq Reading a graph
+The graph shows three points of one ratio.
+
+[[plot -0.5 8 -1 11 | grid | dots 2,3 4,6 6,9]]
+
+What is the ratio of $y$ to $x$?
+* $3 : 2$ :: $3 : 2 = 6 : 4 = 9 : 6$.
+- $2 : 3$ :: The question puts $y$ first. ::: Reversed the order.
+- $1 : 1$ :: Each point has unequal coordinates. ::: Read the line as diagonal.
+- $1 : 3$ :: Read both coordinates. ::: Misread a point.
+~plan Read one point and simplify.
+>> At $(2, 3)$, $y : x = 3 : 2$ || Divide the second coordinate by the first.
+~rule Equivalent ratios | $3 : 2$
+~check The other two points simplify to the same ratio.
+?? 3/2==6/4==9/6
+@@frq Basic | Next pairs
+The pairs follow the ratio $1 : 3$, starting at $(1, 3)$.
+(a) [2] Write the next two pairs.
+~plan Scale both numbers by two and three.
+>> $(2, 6)$ || Double both. || A1
+>> $(3, 9)$ || Triple both. || A1
+~rule Equivalent ratios | factors $2$ and $3$
+~check Both pairs reduce to one to three.
+= $(2,6)$ and $(3,9)$
+?? 2*3==6 and 3*3==9
+(b) [1] Is $(5, 14)$ part of the same ratio?
+~plan Check whether the second is three times the first.
+>> No || $5 \times 3 = 15$, not $14$. || R1
+~rule Equivalent ratios | the factor must be $3$
+~check The correct pair for five is $(5, 15)$.
+= No
+?? 5*3!=14
+@@frq On-level | Two runners
+Ana runs $400$ m in $80$ seconds. Ben runs $300$ m in $50$ seconds.
+(a) [3] Who is faster?
+~plan Find each speed in meters per second.
+>> Ana: $400 \div 80 = 5$ m per second || Distance divided by time. || M1
+>> Ben: $300 \div 50 = 6$ m per second || Same method. || M1
+>> Ben is faster || Compare the two speeds. || A1
+~rule Unit rate | meters per second
+~check In ten seconds Ana covers fifty meters and Ben covers sixty.
+= Ben
+?? 300/50>400/80
+(b) [2] How far does each run in $60$ seconds at those speeds?
+~plan Multiply speed by time.
+>> $5 \times 60 = 300$ m and $6 \times 60 = 360$ m || Both distances. || M1
+>> $300$ m and $360$ m || State them. || A1
+>> [[plot -5 70 -30 400 | grid | step 10 50 | seg 0,0 60,300 cc | seg 0,0 60,360 cc | tag 60,300 se Ana | tag 60,360 nw Ben | xl Time (s) | yl Distance (m)]] || Distance against time for both runners' rates.
+~rule Equivalent ratios | time $60$ s
+~check Ben is sixty meters further, one meter each second.
+= $300$ and $360$ m
+?? 5*60==300 and 6*60==360
+@@frq Advanced | Two shops
+Shop P sells $3$ notebooks for $5$ dollars. Shop Q sells $5$ notebooks for $8$ dollars.
+(a) [3] Which shop is cheaper for one notebook?
+~plan Find the cost of one notebook in each shop.
+>> P: $5 \div 3 \approx 1.67$ dollars || Price per notebook. || M1
+>> Q: $8 \div 5 = 1.60$ dollars || Price per notebook. || M1
+>> Shop Q || It is the lower price. || A1
+~rule Unit rate | dollars per notebook
+~check Fifteen notebooks cost $25$ dollars in P and $24$ in Q.
+= Shop Q
+?? 8/5<5/3
+(b) [2] How much is saved on $15$ notebooks?
+~plan Scale each price to fifteen.
+>> $25 - 24$ || Five groups of three and three groups of five. || M1
+>> $1$ dollar || Subtract. || A1
+~rule Equivalent ratios | scale by $5$ and by $3$
+~check Five dollars five times and eight dollars three times.
+= $1$ dollar
+?? 5*5-8*3==1
+@@page 4 | Percents | Percents, fractions and decimals | 3 | Ratios and rates | C
+A percent is a part out of one hundred.
+@@mcq Decimal to percent
+What is $0.35$ as a percent?
+* $35\%$ :: $0.35 = \dfrac{35}{100}$.
+- $0.35\%$ :: Multiply by $100$. ::: Kept the digits.
+- $3.5\%$ :: Move two places. ::: Moved one place.
+- $350\%$ :: Move two places only. ::: Moved three.
+~plan Write it over one hundred.
+>> $0.35 = 35\%$ || Thirty five hundredths.
+~rule Percent as a decimal | $35\%$
+~check Thirty five out of a hundred is a bit over a third.
+?? 0.35*100==35
+@@mcq Fraction to percent
+What is $\dfrac{3}{20}$ as a percent?
+* $15\%$ :: $\dfrac{3}{20} = \dfrac{15}{100}$.
+- $3\%$ :: Make the bottom one hundred. ::: Used the top only.
+- $23\%$ :: Scale, do not join digits. ::: Added.
+- $60\%$ :: Multiply both by five, not twenty. ::: Used the wrong factor.
+~plan Make the denominator one hundred.
+>> $\dfrac{3 \times 5}{20 \times 5} = \dfrac{15}{100}$ || Multiply top and bottom by five.
+~rule Equivalent fractions | factor $5$
+~check Ten percent is two of twenty, so three of twenty is a half more.
+?? 3/20==0.15
+@@mcq Shaded squares
+What percent of the grid is shaded?
+
+[[geo auto | poly 0,9 1,9 1,10 0,10 | poly 0,8 1,8 1,9 0,9 | poly 0,7 1,7 1,8 0,8 | poly 0,6 1,6 1,7 0,7 | poly 0,5 1,5 1,6 0,6 | poly 0,4 1,4 1,5 0,5 | poly 0,3 1,3 1,4 0,4 | poly 0,2 1,2 1,3 0,3 | poly 0,1 1,1 1,2 0,2 | poly 0,0 1,0 1,1 0,1 | poly 1,9 2,9 2,10 1,10 | poly 1,8 2,8 2,9 1,9 | poly 1,7 2,7 2,8 1,8 | poly 1,6 2,6 2,7 1,7 | poly 1,5 2,5 2,6 1,6 | poly 1,4 2,4 2,5 1,5 | poly 1,3 2,3 2,4 1,4 | poly 1,2 2,2 2,3 1,3 | poly 1,1 2,1 2,2 1,2 | poly 1,0 2,0 2,1 1,1 | poly 2,9 3,9 3,10 2,10 | poly 2,8 3,8 3,9 2,9 | poly 2,7 3,7 3,8 2,8 | poly 2,6 3,6 3,7 2,7 | poly 2,5 3,5 3,6 2,6 | poly 2,4 3,4 3,5 2,5 | poly 2,3 3,3 3,4 2,4 | poly 2,2 3,2 3,3 2,3 | poly 2,1 3,1 3,2 2,2 | poly 2,0 3,0 3,1 2,1 | poly 3,9 4,9 4,10 3,10 | poly 3,8 4,8 4,9 3,9 | poly 3,7 4,7 4,8 3,8 | poly 3,6 4,6 4,7 3,7 | poly 3,5 4,5 4,6 3,6 | poly 3,4 4,4 4,5 3,5 | poly 3,3 4,3 4,4 3,4 | plain 3,2 4,2 4,3 3,3 | plain 3,1 4,1 4,2 3,2 | plain 3,0 4,0 4,1 3,1 | plain 4,9 5,9 5,10 4,10 | plain 4,8 5,8 5,9 4,9 | plain 4,7 5,7 5,8 4,8 | plain 4,6 5,6 5,7 4,7 | plain 4,5 5,5 5,6 4,6 | plain 4,4 5,4 5,5 4,5 | plain 4,3 5,3 5,4 4,4 | plain 4,2 5,2 5,3 4,3 | plain 4,1 5,1 5,2 4,2 | plain 4,0 5,0 5,1 4,1 | plain 5,9 6,9 6,10 5,10 | plain 5,8 6,8 6,9 5,9 | plain 5,7 6,7 6,8 5,8 | plain 5,6 6,6 6,7 5,7 | plain 5,5 6,5 6,6 5,6 | plain 5,4 6,4 6,5 5,5 | plain 5,3 6,3 6,4 5,4 | plain 5,2 6,2 6,3 5,3 | plain 5,1 6,1 6,2 5,2 | plain 5,0 6,0 6,1 5,1 | plain 6,9 7,9 7,10 6,10 | plain 6,8 7,8 7,9 6,9 | plain 6,7 7,7 7,8 6,8 | plain 6,6 7,6 7,7 6,7 | plain 6,5 7,5 7,6 6,6 | plain 6,4 7,4 7,5 6,5 | plain 6,3 7,3 7,4 6,4 | plain 6,2 7,2 7,3 6,3 | plain 6,1 7,1 7,2 6,2 | plain 6,0 7,0 7,1 6,1 | plain 7,9 8,9 8,10 7,10 | plain 7,8 8,8 8,9 7,9 | plain 7,7 8,7 8,8 7,8 | plain 7,6 8,6 8,7 7,7 | plain 7,5 8,5 8,6 7,6 | plain 7,4 8,4 8,5 7,5 | plain 7,3 8,3 8,4 7,4 | plain 7,2 8,2 8,3 7,3 | plain 7,1 8,1 8,2 7,2 | plain 7,0 8,0 8,1 7,1 | plain 8,9 9,9 9,10 8,10 | plain 8,8 9,8 9,9 8,9 | plain 8,7 9,7 9,8 8,8 | plain 8,6 9,6 9,7 8,7 | plain 8,5 9,5 9,6 8,6 | plain 8,4 9,4 9,5 8,5 | plain 8,3 9,3 9,4 8,4 | plain 8,2 9,2 9,3 8,3 | plain 8,1 9,1 9,2 8,2 | plain 8,0 9,0 9,1 8,1 | plain 9,9 10,9 10,10 9,10 | plain 9,8 10,8 10,9 9,9 | plain 9,7 10,7 10,8 9,8 | plain 9,6 10,6 10,7 9,7 | plain 9,5 10,5 10,6 9,6 | plain 9,4 10,4 10,5 9,5 | plain 9,3 10,3 10,4 9,4 | plain 9,2 10,2 10,3 9,3 | plain 9,1 10,1 10,2 9,2 | plain 9,0 10,0 10,1 9,1]]
+
+* $37\%$ :: Thirty seven of one hundred squares.
+- $63\%$ :: That is the unshaded part. ::: Counted the white squares.
+- $3.7\%$ :: There are one hundred squares. ::: Divided by one thousand.
+- $73\%$ :: Count the shaded ones. ::: Swapped digits.
+~plan Count shaded squares out of one hundred.
+>> $37$ of $100$ squares || Three full columns and seven more.
+~rule Percent as a decimal | $\dfrac{37}{100}$
+~check The unshaded squares make up the other sixty three.
+?? 100-63==37
+@@frq Basic | Converting
+Change each form.
+(a) [2] Write $62\%$ as a decimal and a fraction in simplest form.
+~plan Put it over one hundred.
+>> $0.62$ || Sixty two hundredths. || A1
+>> $\dfrac{31}{50}$ || Divide top and bottom by two. || A1
+~rule Percent as a decimal | $62\%$
+~check Thirty one fiftieths is sixty two hundredths.
+= $0.62$ and $\dfrac{31}{50}$
+?? 31/50==0.62
+(b) [2] Write $\dfrac45$ as a percent.
+~plan Scale to hundredths.
+>> $\dfrac{80}{100}$ || Multiply by twenty. || M1
+>> $80\%$ || Read the hundredths. || A1
+~rule Equivalent fractions | factor $20$
+~check One fifth is twenty percent, and four fifths are four of them.
+= $80\%$
+?? 4/5==0.8
+@@frq On-level | Ordering
+Order these from least to greatest: $0.7$, $\dfrac34$, $72\%$.
+(a) [3] Write them in order.
+~plan Turn all three into decimals.
+>> $\dfrac34 = 0.75$ || Convert the fraction. || M1
+>> $72\% = 0.72$ || Convert the percent. || M1
+>> $0.7, 72\%, \dfrac34$ || Compare the decimals. || A1
+~rule Percent as a decimal | $72\% = 0.72$
+~check Seventy, seventy two and seventy five hundredths rise in turn.
+= $0.7, 72\%, \dfrac34$
+?? 0.7<0.72<0.75
+@@frq Advanced | Getting to school
+In a school $45\%$ walk, $\dfrac{3}{10}$ take the bus and the rest come by car.
+(a) [2] What percent come by car?
+~plan Change the bus fraction to a percent and subtract.
+>> $\dfrac3{10} = 30\%$ || Convert first. || M1
+>> $25\%$ || $100 - 45 - 30 = 25$. || A1
+~rule Equivalent fractions | $\dfrac3{10} = \dfrac{30}{100}$
+~check The three percents total one hundred.
+= $25\%$
+?? 100-45-30==25
+(b) [1] Write that as a fraction in simplest form.
+~plan Put it over one hundred.
+>> $\dfrac14$ || $\dfrac{25}{100} = \dfrac14$. || A1
+~rule Percent as a decimal | $25\%$
+~check One quarter of the school uses a car.
+= $\dfrac14$
+?? 25/100==1/4
+@@page 5 | Percent problems | Finding parts, wholes and percents | 4 | Ratios and rates | C
+Every percent problem links a part, a whole and a percent.
+@@mcq Part of a number
+What is $30\%$ of $90$?
+* $27$ :: $0.3 \times 90$.
+- $60$ :: A percent is not subtracted. ::: Subtracted thirty.
+- $3$ :: Multiply by the decimal. ::: Divided.
+- $2700$ :: Change the percent to a decimal. ::: Did not divide by one hundred.
+~plan Change the percent to a decimal and multiply.
+>> $0.3 \times 90 = 27$ || Of means multiply.
+~rule Percent equation | $p = 30$, $w = 90$
+~check Ten percent is nine, so thirty percent is three nines.
+?? 0.3*90==27
+@@mcq Find the percent
+$12$ is what percent of $48$?
+* $25\%$ :: $\dfrac{12}{48} = \dfrac14$.
+- $4\%$ :: Divide part by whole. ::: Divided the other way.
+- $36\%$ :: Percent is a quotient. ::: Subtracted.
+- $12\%$ :: Compare with the whole, not one hundred. ::: Used the part as the percent.
+~plan Divide the part by the whole.
+>> $12 \div 48 = 0.25 = 25\%$ || Then write as a percent.
+~rule Percent equation | $a = 12$, $w = 48$
+~check A quarter of forty eight is twelve.
+?? 12/48==0.25
+@@mcq Find the whole
+$15$ is $20\%$ of what number?
+* $75$ :: $15 \div 0.2$.
+- $3$ :: The whole is larger than the part. ::: Took twenty percent of fifteen.
+- $35$ :: A percent is not added. ::: Added.
+- $300$ :: Divide by the decimal. ::: Divided by one twentieth.
+~plan Divide the part by the decimal percent.
+>> $15 \div 0.2 = 75$ || Undo the multiplication.
+~rule Percent equation | $a = 15$, $p = 20$
+~check Twenty percent of seventy five is fifteen.
+?? 15/0.2==75
+@@frq Basic | Two percent questions
+Answer each.
+(a) [2] Find $65\%$ of $140$.
+~plan Multiply by the decimal.
+>> $0.65 \times 140$ || Percent as a decimal. || M1
+>> $91$ || Work it out. || A1
+~rule Percent equation | $a = 0.65 w$
+~check Half of $140$ is $70$ and fifteen percent is $21$.
+= $91$
+?? 0.65*140==91
+(b) [2] $18$ is what percent of $24$?
+~plan Divide part by whole.
+>> $18 \div 24 = 0.75$ || Set up the quotient. || M1
+>> $75\%$ || Write it as a percent. || A1
+~rule Percent equation | $p = 100 \times \dfrac{18}{24}$
+~check Three quarters of twenty four is eighteen.
+= $75\%$
+?? 18/24==0.75
+@@frq On-level | A jacket
+A jacket costs $80$ dollars and is on sale for $25\%$ off.
+(a) [2] What is the sale price?
+~plan Work out the discount and take it away.
+>> $0.25 \times 80 = 20$ dollars || Discount. || M1
+>> $60$ dollars || Price less discount. || A1
+>> [[geo auto | seg 0,2 12,2 | seg 0,0 12,0 | name -2,2 dollars | name -2,0 percent | seg 0,1.75 0,2.25 | seg 0,-0.25 0,0.25 | name 0,2.9 0 | name 0,-0.9 0% | seg 3,1.75 3,2.25 | seg 3,-0.25 3,0.25 | name 3,2.9 20 | name 3,-0.9 25% | seg 6,1.75 6,2.25 | seg 6,-0.25 6,0.25 | name 6,2.9 40 | name 6,-0.9 50% | seg 9,1.75 9,2.25 | seg 9,-0.25 9,0.25 | name 9,2.9 60 | name 9,-0.9 75% | seg 12,1.75 12,2.25 | seg 12,-0.25 12,0.25 | name 12,2.9 80 | name 12,-0.9 100%]] || Each tick is a quarter of the price.
+~rule Percent equation | $25\%$ of $80$
+~check Three quarters of eighty is sixty.
+= $60$ dollars
+?? 80*0.75==60
+(b) [2] Tax of $8\%$ is added to the sale price. What is paid?
+~plan Find the tax on the sale price and add it.
+>> $0.08 \times 60 = 4.80$ dollars || Tax. || M1
+>> $64.80$ dollars || Price plus tax. || A1
+~rule Percent equation | $8\%$ of $60$
+~check One hundred and eight percent of sixty is the same.
+= $64.80$ dollars
+?? abs(60*1.08-64.8)<1e-9
+@@frq Advanced | Shooting
+A player scores $21$ of $28$ shots.
+(a) [2] What percent is that?
+~plan Divide the scored shots by all shots.
+>> $21 \div 28 = 0.75$ || Part over whole. || M1
+>> $75\%$ || As a percent. || A1
+~rule Percent equation | $a = 21$, $w = 28$
+~check Twenty one and twenty eight share a factor of seven.
+= $75\%$
+?? 21/28==0.75
+(b) [2] At that rate, how many would they score from $60$ shots?
+~plan Take seventy five percent of sixty.
+>> $0.75 \times 60$ || Percent of the new total. || M1
+>> $45$ shots || Work it out. || A1
+~rule Percent equation | $75\%$ of $60$
+~check Three quarters of sixty is forty five.
+= $45$
+?? 0.75*60==45
+@@page 6 | Converting measures | Converting units of measure | 5 | Ratios and rates | C
+Multiply by a factor that equals one to change the unit.
+@@mcq Kilometers
+What is $3.5$ km in meters? Use $1$ km $= 1000$ m.
+* $3500$ m :: $3.5 \times 1000$.
+- $0.0035$ m :: A smaller unit gives a bigger number. ::: Divided.
+- $350$ m :: Check the zeros. ::: Used one hundred.
+- $35\,000$ m :: Multiply by one thousand once. ::: Used ten thousand.
+~plan Multiply by meters per kilometer.
+>> $3.5 \times 1000 = 3500$ || Smaller unit, bigger number.
+~rule Conversion factor | $\dfrac{1000 \text{ m}}{1 \text{ km}}$
+~check Three km are three thousand meters and half a km adds five hundred.
+?? 3.5*1000==3500
+@@mcq Minutes to hours
+What is $90$ minutes in hours?
+* $1.5$ h :: $90 \div 60$.
+- $1.3$ h :: An hour has sixty minutes. ::: Read one hour and thirty as $1.3$.
+- $5400$ h :: Divide to get a larger unit. ::: Multiplied.
+- $0.9$ h :: Divide by sixty. ::: Divided by one hundred.
+~plan Divide by minutes per hour.
+>> $90 \div 60 = 1.5$ || Bigger unit, smaller number.
+~rule Conversion factor | $\dfrac{1 \text{ h}}{60 \text{ min}}$
+~check One hour and a half hour make ninety minutes.
+?? 90/60==1.5
+@@mcq Which factor
+Which fraction changes inches to feet?
+* $\dfrac{1 \text{ ft}}{12 \text{ in}}$ :: Inches cancel and feet stay.
+- $\dfrac{12 \text{ in}}{1 \text{ ft}}$ :: Inches must be on the bottom. ::: Turned it upside down.
+- $\dfrac{1 \text{ in}}{12 \text{ ft}}$ :: Twelve inches make one foot. ::: Swapped the numbers.
+- $\dfrac{12 \text{ ft}}{1 \text{ in}}$ :: One foot is twelve inches. ::: Reversed both.
+~plan Put the unit to remove on the bottom.
+>> Inches go on the bottom so that they cancel || Units divide out.
+~rule Conversion factor | the factor equals $1$
+~check Twenty four inches times it gives two feet.
+?? 24/12==2
+@@frq Basic | Two conversions
+Convert each measure.
+(a) [2] $7$ ft to inches ($1$ ft $= 12$ in)
+~plan Multiply by inches per foot.
+>> $7 \times 12$ || Each foot has twelve. || M1
+>> $84$ in || Work it out. || A1
+~rule Conversion factor | $\dfrac{12 \text{ in}}{1 \text{ ft}}$
+~check Seven dozens are eighty four.
+= $84$ in
+?? 7*12==84
+(b) [2] $4500$ g to kg ($1$ kg $= 1000$ g)
+~plan Divide by grams per kilogram.
+>> $4500 \div 1000$ || Bigger unit. || M1
+>> $4.5$ kg || Work it out. || A1
+~rule Conversion factor | $\dfrac{1 \text{ kg}}{1000 \text{ g}}$
+~check Four and a half thousand grams is four and a half kilograms.
+= $4.5$ kg
+?? 4500/1000==4.5
+@@frq On-level | A screen
+Use $1$ in $= 2.54$ cm.
+(a) [2] A screen is $15$ in wide. How wide is it in centimeters?
+~plan Multiply inches by centimeters per inch.
+>> $15 \times 2.54$ || Set up. || M1
+>> $38.1$ cm || Multiply. || A1
+~rule Conversion factor | $\dfrac{2.54 \text{ cm}}{1 \text{ in}}$
+~check Fifteen two and a halves are near thirty eight.
+= $38.1$ cm
+?? abs(15*2.54-38.1)<1e-9
+(b) [2] A table is $254$ cm long. How long is it in inches?
+~plan Divide by the same factor.
+>> $254 \div 2.54$ || Undo the multiplication. || M1
+>> $100$ in || Work it out. || A1
+~rule Conversion factor | $\dfrac{1 \text{ in}}{2.54 \text{ cm}}$
+~check One hundred inches times $2.54$ gives the length.
+= $100$ in
+?? abs(254/2.54-100)<1e-9
+@@frq Advanced | A cyclist
+A cyclist rides at $18$ km per hour.
+(a) [3] What is that in meters per minute?
+~plan Change kilometers to meters and hours to minutes.
+>> $18 \times 1000 = 18\,000$ m per hour || Change the distance unit. || M1
+>> $18\,000 \div 60$ || Share over sixty minutes. || M1
+>> $300$ m per minute || Work it out. || A1
+~rule Conversion factor | $\dfrac{1000 \text{ m}}{1 \text{ km}} \times \dfrac{1 \text{ h}}{60 \text{ min}}$
+~check Three hundred meters for sixty minutes is eighteen kilometers.
+= $300$ m/min
+?? 18*1000/60==300
+(b) [2] How long would $4.5$ km take?
+~plan Divide the distance by the speed.
+>> $4500 \div 300$ || Distance in meters. || M1
+>> $15$ minutes || Work it out. || A1
+~rule Unit rate | $300$ meters each minute
+~check A quarter hour at eighteen per hour covers four and a half.
+= $15$ min
+?? 4500/300==15

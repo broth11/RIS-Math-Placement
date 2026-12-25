@@ -543,3 +543,5 @@ Associative property | $(a + b) + c = a + (b + c)$ and $(ab)c = a(bc)$ | Regroup
 Identity property | $a + 0 = a$ and $a \times 1 = a$ | Adding nothing or taking one group changes nothing.
 Area of a parallelogram | $A = bh$, with $h$ at right angles to the base | Cutting a triangle from one end and sliding it to the other makes a $b$ by $h$ rectangle.
 Side length on a grid | for a flat or upright side, subtract the coordinates that differ | Only one coordinate changes along the side, so their gap is its length.
+Ratio | $a : b$ compares two amounts in the order they are named | For every $a$ of the first there are $b$ of the second.
+Equivalent ratios | multiply or divide both parts by the same nonzero number | Scaling both amounts together keeps the comparison the same.
