@@ -10,8 +10,12 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', 
 const REGULAR_ONLY = {g3: [6], g6: [6, 7]};
 const G7 = [['g1', 'Integers'], ['g2', 'Rational Numbers'], ['g3', 'Expressions and Equations'], ['g4', 'Inequalities'], ['g5', 'Ratios and Proportions'],
   ['g6', 'Percents'], ['g7', 'Angles and Scale Drawings'], ['g8', 'Circles and Area'], ['g9', 'Surface Area and Volume'], ['g10', 'Probability and Statistics']];
+// Grade 6 units (d) are for students entering Math 7; both Math 7 classes start from the same course.
+const G6 = [['d1', 'Numerical Expressions and Factors'], ['d2', 'Fractions and Decimals'], ['d3', 'Algebraic Expressions and Properties'], ['d4', 'Areas of Polygons'], ['d5', 'Ratios and Rates'],
+  ['d6', 'Integers and the Coordinate Plane'], ['d7', 'Equations and Inequalities'], ['d8', 'Surface Area and Volume'], ['d9', 'Statistical Measures'], ['d10', 'Data Displays']];
 const built = L => L.filter(([id]) => window.UNITS[id]).map(([id]) => id), coming = L => L.filter(([id]) => !window.UNITS[id]).map(([, title]) => title);
 const COURSES = {
+  'math-7': {name: 'Math 7', based: 'Math 6', units: built(G6), first: built(G6).length + 1, later: coming(G6)},
   'math-8-regular': {name: 'Math 8 Regular', based: 'Math 7 Regular', units: built(G7), first: built(G7).length + 1, later: coming(G7)},
   // Units 11 to 16 cover the same skills as these Math 8 units, so they are used here under their own numbers.
   'math-8-accelerated': {name: 'Math 8 Accelerated', based: 'Math 7 Accelerated', units: [...built(G7), 'e2', 'e3', 'e4', 'e7', 'e8', 'e10'],
@@ -42,7 +46,7 @@ const AP = without(2, 3, 12).concat(19);
 const UNIT0 = {'math-10-accelerated': without(), 'ib-mai-sl': without(8), 'ib-mai-hl': without(), 'ib-maa-sl': without(), 'ib-maa-hl': without(),
   'ap-precalculus': AP, 'ap-calculus': AP, 'ap-statistics': [1, 4, 5, 6, 7, 13, 14, 20]};
 Object.keys(UNIT0).forEach(c => COURSES[c].units.unshift('z0'));
-const CLASSES = ['math-8-regular', 'math-8-accelerated', 'math-9-regular', 'math-9-accelerated', 'math-10-regular', 'math-10-accelerated', 'ap-precalculus',
+const CLASSES = ['math-7', 'math-8-regular', 'math-8-accelerated', 'math-9-regular', 'math-9-accelerated', 'math-10-regular', 'math-10-accelerated', 'ap-precalculus',
   'ap-calculus', 'ap-statistics', 'ib-mai-sl', 'ib-mai-hl', 'ib-maa-sl', 'ib-maa-hl'];
 
 const pagesIn = u => Object.fromEntries(u.pages.map(p => [p.n, p]));

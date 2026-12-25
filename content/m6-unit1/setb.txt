@@ -1,0 +1,183 @@
+@@mcq 1 | Quotient
+A sum of $1512$ is shared equally by $24$. What is each share?
+* $63$ :: $24 \times 63 = 1512$.
+- $53$ :: Multiply back to test. ::: Picked too small a digit.
+- $72$ :: Check $24 \times 72$. ::: Used another product.
+- $603$ :: Do not insert a zero. ::: Misplaced digits.
+~plan Divide in steps.
+>> $1512 \div 24 = 63$ || Share the total among the groups.
+~rule Long division | $24$ into $1512$
+~check Two partial products, $24 \times 60 = 1440$ and $24 \times 3 = 72$, add back to the sum shared.
+?? 1512/24==63
+@@mcq 2 | Square
+The area of a square is $121$ cm². What is its side?
+* $11$ cm :: $11 \times 11 = 121$.
+- $60.5$ cm :: A square's area is the side times itself. ::: Halved the area.
+- $30$ cm :: That is the perimeter idea. ::: Divided by $4$.
+- $12$ cm :: $12 \times 12 = 144$. ::: Picked a near square.
+~plan Find the number that squares to $121$.
+>> $11^2 = 121$ || Test squares.
+~rule Perfect square | $121$
+~check A side of $11$ gives an area of $121$.
+?? 11**2==121
+@@mcq 3 | Which order
+Which operation is done first in $20 - 3 \times (4 + 1)$?
+* The addition in the brackets :: Brackets come first.
+- The subtraction :: It is done last. ::: Read left to right.
+- The multiplication :: The bracket comes before it. ::: Skipped the brackets.
+- Any one of them :: The order is fixed. ::: Thought order does not matter.
+~plan Look for brackets first.
+>> Do $4 + 1$ first || Follow the order.
+~rule Order of operations | brackets first
+~check The result is $20 - 15 = 5$.
+?? 20-3*(4+1)==5
+@@mcq 4 | Factor pair count
+Which number has exactly two factor pairs?
+* $10$ :: $1 \times 10$ and $2 \times 5$.
+- $12$ :: It has three pairs. ::: Missed a pair.
+- $7$ :: A prime has one pair. ::: Thought a prime has two.
+- $16$ :: $1 \times 16$, $2 \times 8$, $4 \times 4$. ::: Forgot the middle pair.
+~plan List pairs for each choice.
+>> $10$ has $(1, 10)$ and $(2, 5)$ || Count the pairs.
+~rule Factor pair | $10$
+~check Three and four do not divide $10$.
+?? len([d for d in range(1,11) if 10%d==0 and d*d<=10])==2
+@@mcq 5 | Reverse
+Two numbers have greatest common factor $6$. Which pair could it be?
+* $18$ and $24$ :: Their greatest common factor is $6$.
+- $12$ and $24$ :: Their greatest common factor is $12$. ::: Picked a larger factor.
+- $10$ and $15$ :: Their greatest common factor is $5$. ::: Did not check $6$.
+- $9$ and $21$ :: Their greatest common factor is $3$. ::: Chose a smaller factor.
+~plan Find the factor of each pair.
+>> $18 = 6 \times 3$ and $24 = 6 \times 4$, with $3$ and $4$ sharing nothing || Test each pair.
+~rule Common factors | two numbers
+~check No larger number divides both $18$ and $24$.
+?? __import__("math").gcd(18,24)==6
+@@frq 1 | On-level | Water bottles
+A crate holds $24$ bottles. A school needs $500$ bottles.
+(a) [2] How many crates must it order?
+~plan Divide and round up.
+>> $24 \times 20 = 480$, leaving $500 - 480 = 20$ || Find the quotient. || M1
+>> $21$ crates || Round up to cover the need. || A1
+~rule Long division | $24$ into $500$
+~check Twenty crates give only $480$.
+= $21$
+?? 20*24<500<=21*24
+(b) [2] How many bottles are spare?
+~plan Take the need from the total.
+>> $21 \times 24 = 504$ || Total ordered. || M1
+>> $4$ || Subtract $500$. || A1
+~skip rule: this is a difference
+~check Needed plus spare, $500 + 4 = 504$, matches the order.
+= $4$
+?? 21*24-500==4
+@@frq 2 | On-level | Powers compared
+Compare two powers.
+(a) [2] Which is larger, $2^5$ or $5^2$?
+~plan Work out both.
+>> $2^5 = 32$ and $5^2 = 25$ || Evaluate each. || M1
+>> $2^5$ is larger || Compare. || A1
+~rule Meaning of an exponent | two powers
+~check The gap between them is $32 - 25 = 7$.
+= $2^5$
+?? 2**5>5**2
+(b) [2] Find $3^3 + 1^9$.
+~plan Evaluate each power.
+>> $27 + 1$ || Both powers. || M1
+>> $28$ || Add. || A1
+~rule Meaning of an exponent | $1$ to any power
+~check A power of $1$ stays $1$.
+= $28$
+?? 3**3+1**9==28
+@@frq 3 | On-level | Make it true
+Consider $6 + 6 \div 3 - 1$.
+(a) [2] What is its value with no brackets?
+~plan Divide first.
+>> $6 + 2 - 1$ || Divide the dividend by the divisor. || M1
+>> $7$ || Work from the left. || A1
+~rule Order of operations | $\div$ first
+~check Six and two, less one.
+= $7$
+?? 6+6//3-1==7
+(b) [2] Put one pair of brackets in to make $3$.
+~plan Try making one larger number first, divide it, then take away the last number.
+>> $(6 + 6) \div 3 = 4$ || Group the two sixes, then divide. || M1
+>> $(6 + 6) \div 3 - 1 = 3$ || Take away the last number. || A1
+~rule Order of operations | brackets first
+~check Twelve divided by three is four, less one is three.
+= $(6 + 6) \div 3 - 1$
+?? (6+6)/3-1==3
+@@frq 4 | On-level | Seventy five
+Work with the number $75$.
+(a) [2] List its factor pairs.
+~plan Test small factors.
+>> $1 \times 75$, $3 \times 25$ || First pairs. || M1
+>> $5 \times 15$ || The last pair. || A1
+~rule Factor pair | $75$
+~check Two, four and six do not divide $75$.
+= $(1,75), (3,25), (5,15)$
+?? 3*25==5*15==75
+(b) [2] Write its prime factorization.
+~plan Break down one pair.
+>> $3 \times 25$ || Start from a pair. || M1
+>> $3 \times 5^2$ || Split $25$. || A1
+>> [[geo auto | seg -0.47,-0.35 -2.13,-1.65 | seg 0.47,-0.35 2.13,-1.65 | seg 2.34,-2.35 1.43,-3.65 | seg 2.86,-2.35 3.77,-3.65 | name 0,0 75 | name -2.6,-2 3 | name 2.6,-2 25 | name 1.17,-4 5 | name 4.03,-4 5]] || The factor tree.
+~rule Prime factorization | $75$
+~check The pair $3 \times 25 = 75$ agrees with the primes.
+= $3 \times 5^2$
+?? 3*5**2==75
+@@frq 5 | On-level | Lights
+One light flashes every $9$ seconds and another every $15$ seconds. They flash together now.
+(a) [2] After how long do they flash together again?
+~plan Find the least common multiple.
+>> $9 = 3^2$ and $15 = 3 \times 5$ || Factor both. || M1
+>> $45$ seconds || Use each prime at its most. || A1
+~rule Least common multiple | $9$ and $15$
+~check Flashes of each light land there: $45 = 9 \times 5$ and $15 \times 3$.
+= $45$ seconds
+?? 45%9==0 and 45%15==0
+(b) [1] How many times do they flash together in the next $3$ minutes?
+~plan Count multiples up to $180$ seconds.
+>> $4$ times || $180 \div 45 = 4$. || A1
+~skip rule: this is counting multiples
+~check $45, 90, 135, 180$ are the four.
+= $4$
+?? 180//45==4
+@@frq 1,2 | Multistage | Bulk order
+A shop buys $12^2$ notebooks and sells them in packs of $8$.
+(a) [2] How many notebooks does it buy?
+~plan Work out the power.
+>> $12 \times 12$ || Square. || M1
+>> $144$ || Work it out. || A1
+~rule Meaning of an exponent | $12^2$
+~check $144$ is a perfect square.
+= $144$
+?? 12**2==144
+(b) [3] How many packs is that, and what do $18$ packs sold at $7$ dollars each bring in?
+~plan Divide, then multiply.
+>> $144 \div 8 = 18$ packs || Count the packs. || M1
+>> $18 \times 7$ || Multiply by the price. || M1
+>> $126$ dollars || Work it out. || A1
+~rule Long division | $8$ into $144$
+~check Break up the product: $18 \times 7 = 70 + 56$.
+= $18$ packs, $126$ dollars
+?? 144//8*7==126
+@@frq 4,5 | Multistage | Two fences
+Two fences are $84$ m and $126$ m long. Posts are spaced equally on both, as far apart as possible, using whole meters.
+(a) [3] What is the largest spacing?
+~plan Find the greatest common factor.
+>> $84 = 2^2 \times 3 \times 7$ || Factor the first. || M1
+>> $126 = 2 \times 3^2 \times 7$ || Factor the second. || M1
+>> $42$ m || Multiply the shared primes. || A1
+~rule Common factors | $84$ and $126$
+~check Laid end to end, $84 = 2 \times 42$ and $126 = 3 \times 42$ fit exactly.
+= $42$ m
+?? __import__("math").gcd(84,126)==42
+(b) [2] How many sections are there on each fence?
+~plan Divide each length by the spacing.
+>> $2$ sections on the first || $84 \div 42$. || M1
+>> $3$ sections on the second || $126 \div 42$. || A1
+~skip rule: this is division
+~check Sections put back together, $2 \times 42 = 84$ and $3 \times 42 = 126$, match the fences.
+= $2$ and $3$
+?? 84//42==2 and 126//42==3

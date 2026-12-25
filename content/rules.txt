@@ -522,3 +522,11 @@ Dependent events | $P(A \text{ then } B) = P(A) \times P(B \text{ after } A)$ | 
 Random sample | every member of the population has the same chance of being chosen | A fair sample tends to look like the group it came from.
 Mean absolute deviation | the average distance of the values from the mean | Distances are taken without sign, so values above and below do not cancel.
 Two independent events | $P(A \text{ and } B) = P(A) \times P(B)$ | When the first result has no effect on the second, the same share of those cases also gives the second.
+Multiplying by place value | split one factor into tens and ones, multiply each part and add | Twenty-four groups is twenty groups and four more groups.
+Long division | divide, multiply, subtract and bring down the next digit | Each round shares out the biggest place value that is left.
+Meaning of an exponent | $a^n$ is $n$ copies of $a$ multiplied together | The small number counts how many times the base is a factor.
+Perfect square | a whole number multiplied by itself | It is the number of unit squares that fill a square with a whole-number side.
+Factor pair | two whole numbers whose product is the number | Every factor has a partner that completes the multiplication.
+Prime factorization | the number written as a product of primes | Every whole number above $1$ breaks into primes in exactly one way, apart from order.
+Common factors | the greatest common factor is the largest number that divides both | Taking every prime the two numbers share builds the largest shared divisor.
+Least common multiple | the smallest number that both numbers divide into | It needs every prime of each number, taking a shared prime only as often as the larger list has it.

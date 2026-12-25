@@ -1,0 +1,182 @@
+@@mcq 1 | Product
+What is $38 \times 45$?
+* $1710$ :: $38 \times 40 = 1520$ and $38 \times 5 = 190$.
+- $342$ :: The $4$ stands for forty. ::: Used digits only.
+- $1700$ :: Check the two parts. ::: Added carelessly.
+- $83$ :: Multiply, do not add. ::: Added.
+~plan Split by place value.
+>> $38 \times 40 + 38 \times 5 = 1710$ || Multiply each part and add.
+~rule Multiplying by place value | $45 = 40 + 5$
+~check $40 \times 45$ is $1800$, and two $45$s less is $1710$.
+?? 38*45==1710
+@@mcq 2 | Power
+What is $4^3$?
+* $64$ :: $4 \times 4 \times 4$.
+- $12$ :: The exponent counts factors. ::: Multiplied.
+- $81$ :: The base is $4$. ::: Computed $3^4$.
+- $7$ :: A power is not a sum. ::: Added.
+~plan Three factors of $4$.
+>> $16 \times 4 = 64$ || Multiply in order.
+~rule Meaning of an exponent | $4^3$
+~check It is also $8 \times 8$.
+?? 4**3==64
+@@mcq 3 | Order
+What is $18 - 12 \div 3 \times 2$?
+* $10$ :: $12 \div 3 = 4$, then $4 \times 2 = 8$, then $18 - 8$.
+- $4$ :: Divide before subtracting. ::: Subtracted first.
+- $16$ :: Divide and multiply from the left. ::: Multiplied $3 \times 2$ first.
+- $12$ :: Work the middle part first. ::: Skipped the multiplication.
+~plan Division and multiplication from the left, then subtract.
+>> $18 - 4 \times 2 = 10$ || Work from the left.
+~rule Order of operations | level then left to right
+~check Eight taken from eighteen leaves ten.
+?? 18-12//3*2==10
+@@mcq 4 | Prime factorization
+Which is the prime factorization of $90$?
+* $2 \times 3^2 \times 5$ :: $2 \times 9 \times 5 = 90$.
+- $2 \times 45$ :: $45$ is not prime. ::: Stopped early.
+- $3^2 \times 10$ :: $10$ is not prime. ::: Left a composite.
+- $2 \times 3 \times 5$ :: That makes $30$. ::: Missed a $3$.
+~plan Split to primes.
+>> $90 = 9 \times 10 = 2 \times 3^2 \times 5$ || Split both parts.
+~rule Prime factorization | $90$
+~check $2 \times 9 \times 5$ returns $90$.
+?? 2*9*5==90
+@@mcq 5 | Common multiple
+What is the least common multiple of $6$ and $10$?
+* $30$ :: The first shared multiple.
+- $60$ :: A smaller one exists. ::: Multiplied the numbers.
+- $2$ :: That is a common factor. ::: Mixed up ideas.
+- $16$ :: Neither number divides it. ::: Added.
+~plan List multiples of $10$.
+>> $10, 20, 30$ || Test each with $6$.
+~rule Least common multiple | $6$ and $10$
+~check $30$ is $6 \times 5$.
+?? 30%6==0 and 30%10==0
+@@frq 1 | On-level | A concert
+A hall has $28$ rows with $35$ seats in each row.
+(a) [2] How many seats are there?
+~plan Multiply rows by seats.
+>> $35 \times 28$ || Set up the product. || M1
+>> $980$ seats || Work it out. || A1
+~rule Multiplying by place value | $28 = 30 - 2$
+~check $35 \times 30 = 1050$, less $70$.
+= $980$
+?? 35*28==980
+(b) [2] The hall is split into $4$ equal sections. How many seats are in each?
+~plan Divide the total.
+>> $980 \div 4$ || Share the seats. || M1
+>> $245$ || Work it out. || A1
+~rule Long division | $4$ into $980$
+~check Four sections of $245$ seats rebuild the hall: $245 \times 4 = 980$.
+= $245$
+?? 980/4==245
+@@frq 2 | On-level | Tiles
+A square floor is tiled with $196$ square tiles.
+(a) [2] How many tiles are along one side?
+~plan Find the number that squares to $196$.
+>> $14 \times 14 = 196$ || Test whole numbers. || M1
+>> $14$ tiles || Name it. || A1
+~rule Perfect square | $196$
+~check $13 \times 13$ is $169$ and $15 \times 15$ is $225$.
+= $14$
+?? 14**2==196
+(b) [2] A square with $5$ fewer tiles on each side uses how many tiles?
+~plan Take $5$ from the side and square.
+>> $14 - 5 = 9$ || The new side. || M1
+>> $81$ tiles || Square it. || A1
+~rule Meaning of an exponent | $9^2$
+~check A $9$ by $9$ grid holds exactly this many tiles.
+= $81$
+?? (14-5)**2==81
+@@frq 3 | On-level | Evaluate
+Evaluate each expression.
+(a) [2] $5 \times (8 - 3)^2 - 20$
+~plan Bracket, power, multiply, then subtract.
+>> $5 \times 25 - 20$ || Bracket and power. || M1
+>> $105$ || Multiply, then subtract. || A1
+~rule Order of operations | brackets then powers
+~check $125$ less $20$ is $105$.
+= $105$
+?? 5*(8-3)**2-20==105
+(b) [2] $\dfrac{6^2 + 4}{8}$
+~plan The top is done before dividing.
+>> $36 + 4 = 40$ || Work out the top. || M1
+>> $5$ || Divide by $8$. || A1
+~rule Order of operations | the fraction bar groups
+~check Going backwards, $5 \times 8 = 40$ recovers the top of the fraction.
+= $5$
+?? (6**2+4)/8==5
+@@frq 4 | On-level | Splitting 126
+Work with the number $126$.
+(a) [2] Write its prime factorization.
+~plan Divide by small primes.
+>> $126 = 2 \times 63 = 2 \times 9 \times 7$ || Split the number. || M1
+>> $2 \times 3^2 \times 7$ || Write with exponents. || A1
+>> [[geo auto | seg -0.47,-0.35 -2.13,-1.65 | seg 0.47,-0.35 2.13,-1.65 | seg 2.34,-2.35 1.43,-3.65 | seg 2.86,-2.35 3.77,-3.65 | seg 3.89,-4.35 3.39,-5.65 | seg 4.17,-4.35 4.67,-5.65 | name 0,0 126 | name -2.6,-2 2 | name 2.6,-2 63 | name 1.17,-4 7 | name 4.03,-4 9 | name 3.24,-6 3 | name 4.82,-6 3]] || The factor tree.
+~rule Prime factorization | $126$
+~check $2 \times 9 \times 7$ is $126$.
+= $2 \times 3^2 \times 7$
+?? 2*9*7==126
+(b) [1] Name a factor of $126$ between $10$ and $20$.
+~plan Multiply some of the primes.
+>> $14$ || Since $2 \times 7$ is inside. || A1
+~skip rule: this is building a factor
+~check It pairs with $9$, because $126 = 14 \times 9$.
+= $14$
+?? 126%14==0
+@@frq 5 | On-level | Ribbon
+Two ribbons are $48$ cm and $60$ cm long. They are cut into equal pieces as long as possible with nothing left over.
+(a) [2] How long is each piece?
+~plan Find the greatest common factor.
+>> $48 = 2^4 \times 3$ and $60 = 2^2 \times 3 \times 5$ || Factor both. || M1
+>> $12$ cm || Multiply the shared primes. || A1
+~rule Common factors | $48$ and $60$
+~check The pieces rebuild both ribbons, $48 = 4 \times 12$ and $60 = 5 \times 12$.
+= $12$ cm
+?? __import__("math").gcd(48,60)==12
+(b) [1] How many pieces are there altogether?
+~plan Count the pieces from each ribbon.
+>> $9$ pieces || Add $4$ and $5$. || A1
+~skip rule: this is a count
+~check The total length $108$ divided by $12$ is $9$.
+= $9$
+?? 48//12+60//12==9
+@@frq 1,2 | Multistage | A charity run
+A club has $16$ teams with $15$ runners each. Each runner raises $2^3$ dollars.
+(a) [2] How many runners are there?
+~plan Multiply teams by runners.
+>> $16 \times 15$ || Set up. || M1
+>> $240$ || Work it out. || A1
+~rule Multiplying by place value | $16 \times 15$
+~check Splitting $15$ into $10$ and $5$ gives $160 + 80 = 240$.
+= $240$
+?? 16*15==240
+(b) [3] How much money is raised in total?
+~plan Find the power, then multiply.
+>> $2^3 = 8$ dollars each || Work out the power. || M1
+>> $240 \times 8$ || Multiply runners by money each. || M1
+>> $1920$ dollars || Work it out. || A1
+~rule Meaning of an exponent | $2^3$
+~check The hundreds and tens give $240 \times 8 = 1600 + 320$.
+= $1920$
+?? 240*2**3==1920
+@@frq 4,5 | Multistage | Party packs
+A shop sells cups in packs of $8$ and plates in packs of $12$. Zed wants equal numbers of each.
+(a) [3] What is the smallest number of cups and plates that works?
+~plan Use the least common multiple.
+>> $8 = 2^3$ and $12 = 2^2 \times 3$ || Factor both. || M1
+>> $2^3 \times 3 = 24$ || Take the highest powers. || M1
+>> $24$ of each || State the answer. || A1
+~rule Least common multiple | $8$ and $12$
+~check $24$ is $8 \times 3$ and $12 \times 2$.
+= $24$
+?? 24%8==0 and 24%12==0
+(b) [2] How many packs of each is that?
+~plan Divide by each pack size.
+>> $24 \div 8 = 3$ packs of cups || Cup packs. || M1
+>> $24 \div 12 = 2$ packs of plates || Plate packs. || A1
+~skip rule: this is division
+~check Three eights and two twelves both make $24$.
+= $3$ and $2$
+?? 24//8==3 and 24//12==2

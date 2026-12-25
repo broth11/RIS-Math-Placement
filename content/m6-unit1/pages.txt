@@ -1,0 +1,439 @@
+@@page 1 | Multiplying and dividing whole numbers | Whole number operations | | Numbers and factors | NC
+Work with larger numbers by place value.
+@@mcq Product
+What is $47 \times 26$?
+* $1222$ :: $47 \times 20 = 940$ and $47 \times 6 = 282$, total $1222$.
+- $376$ :: The $2$ stands for twenty. ::: Multiplied by $2$ and $6$ only.
+- $1202$ :: Check the addition of the two parts. ::: Lost a carry.
+- $73$ :: The sign asks for a product. ::: Added the numbers.
+~plan Split $26$ into $20$ and $6$.
+>> $47 \times 20 + 47 \times 6 = 940 + 282 = 1222$ || Multiply each part and add.
+~rule Multiplying by place value | $26 = 20 + 6$
+~check An estimate $50 \times 25$ gives $1250$.
+?? 47*26==1222
+@@mcq Quotient
+What is $1134 \div 18$?
+* $63$ :: $18 \times 63 = 1134$.
+- $73$ :: Multiply back to test the answer. ::: Picked a digit that is too large.
+- $62$ :: $18 \times 62$ falls short. ::: Stopped one group early.
+- $603$ :: Do not put a zero in the middle. ::: Misplaced the digits.
+~plan Divide in place value steps.
+>> $18 \times 6 = 108$ leaves $5$, then $54 \div 18 = 3$ || Share the hundreds and tens, then the ones.
+~rule Long division | $18$ into $1134$
+~check The parts $18 \times 60 = 1080$ and $18 \times 3 = 54$ rebuild the dividend.
+?? 1134/18==63
+@@mcq Estimate
+Which is the best estimate of $298 \times 41$?
+* $12\,000$ :: $300 \times 40 = 12\,000$.
+- $8000$ :: Round $298$ to $300$. ::: Rounded to $200$.
+- $1200$ :: Count the zeros. ::: Lost a zero.
+- $15\,000$ :: Round $41$ down to $40$. ::: Rounded to $50$.
+~plan Round each factor to one nonzero digit.
+>> $300 \times 40 = 12\,000$ || Multiply the rounded numbers.
+~rule Multiplying by place value | rounded factors
+~check The exact product is $12\,218$, close to it.
+?? abs(298*41-12218)==0
+@@frq Basic | A school order
+A school orders $36$ boxes with $48$ pencils in each box.
+(a) [2] How many pencils are ordered?
+~plan Multiply boxes by pencils per box.
+>> $48 \times 36 = 48 \times 30 + 48 \times 6$ || Split $36$ by place value. || M1
+>> $1728$ pencils || Add $1440$ and $288$. || A1
+~rule Multiplying by place value | $36 = 30 + 6$
+~check About $50 \times 35$ is $1750$.
+= $1728$
+?? 48*36==1728
+(b) [2] The pencils are shared equally among $24$ classes. How many does each class get?
+~plan Divide the total by the number of classes.
+>> $1728 \div 24$ || Divide the total by the classes. || M1
+>> $72$ pencils || Work it out. || A1
+~rule Long division | $24$ into $1728$
+~check Undo the sharing: $72 \times 24 = 1728$ gives back every pencil.
+= $72$
+?? 1728/24==72
+@@frq On-level | Buses for a trip
+A trip has $415$ students. One bus seats $52$ students.
+(a) [2] How many buses are needed?
+~plan Divide, then think about the leftover students.
+>> $52 \times 7 = 364$, leaving $415 - 364 = 51$ || Find the quotient and remainder. || M1
+>> $8$ buses || Round up to seat everyone. || A1
+~rule Long division | $52$ into $415$
+~check Seven buses hold only $364$.
+= $8$
+?? 7*52<415<=8*52
+(b) [2] How many empty seats are there in total?
+~plan Compare all seats with all students.
+>> $8 \times 52 = 416$ || Count all the seats. || M1
+>> $416 - 415 = 1$ seat || Subtract the students. || A1
+~skip rule: this is a difference
+~check Filled plus empty seats, $415 + 1 = 416$, is the number of seats on the buses.
+= $1$
+?? 8*52-415==1
+@@frq Advanced | Tickets
+A theater sells $125$ tickets at $14$ dollars each and $90$ tickets at $9$ dollars each.
+(a) [3] How much money does it take in?
+~plan Work out each kind of ticket, then add.
+>> $125 \times 14 = 1750$ || Money from the dearer tickets. || M1
+>> $90 \times 9 = 810$ || Money from the cheaper tickets. || M1
+>> $2560$ dollars || Add them. || A1
+~rule Multiplying by place value | two products
+~check About $1750 + 800 = 2550$.
+= $2560$
+?? 125*14+90*9==2560
+(b) [2] Costs are $1000$ dollars. The rest is shared equally by $12$ clubs. What does each club get?
+~plan Take the costs away, then divide.
+>> $2560 - 1000 = 1560$ || Money left after costs. || M1
+>> $1560 \div 12 = 130$ dollars || Share among the clubs. || A1
+~rule Long division | $12$ into $1560$
+~check Twelve clubs at $130 \times 12 = 1560$ dollars use up the money left.
+= $130$
+?? (2560-1000)/12==130
+@@page 2 | Powers and perfect squares | Powers, exponents and square numbers | 1 | Numbers and factors | NC
+A power is a short way to write repeated multiplication.
+@@mcq Value of a power
+What is the value of $3^4$?
+* $81$ :: $3 \times 3 \times 3 \times 3 = 81$.
+- $12$ :: The exponent is not a second factor. ::: Multiplied $3 \times 4$.
+- $64$ :: The base is $3$. ::: Computed $4^3$.
+- $7$ :: The exponent counts factors. ::: Added $3$ and $4$.
+~plan Write the base $4$ times.
+>> $3 \times 3 \times 3 \times 3 = 81$ || Multiply in order.
+~rule Meaning of an exponent | $3^4$
+~check Pair the factors to see $9 \times 9 = 81$.
+?? 3**4==81
+@@mcq Writing a power
+Which is $5 \times 5 \times 5$ written as a power?
+* $5^3$ :: Three factors of $5$.
+- $3^5$ :: The base is the repeated number. ::: Swapped base and exponent.
+- $5 \times 3$ :: That adds the fives. ::: Multiplied instead of repeating.
+- $15^3$ :: The base stays $5$. ::: Added the factors first.
+~plan Count how many times $5$ appears.
+>> $5^3$ || Use three as the exponent.
+~rule Meaning of an exponent | three factors
+~check $5^3 = 125$, which is $5 \times 25$.
+?? 5**3==125
+@@mcq Perfect square
+Which number is a perfect square?
+
+* $49$ :: $7 \times 7 = 49$.
+- $50$ :: No whole number times itself gives $50$. ::: Chose a number near a square.
+- $27$ :: It is $3 \times 9$, not a number times itself. ::: Mixed up cubes and squares.
+- $72$ :: It lies between $64$ and $81$. ::: Guessed from the factor $9$.
+~plan Look for a number times itself.
+>> $7 \times 7 = 49$ || Compare with the squares.
+>> [[geo auto | poly 0,0 7,0 7,7 0,7 | seg 1,0 1,7 | seg 2,0 2,7 | seg 3,0 3,7 | seg 4,0 4,7 | seg 5,0 5,7 | seg 6,0 6,7 | seg 0,1 7,1 | seg 0,2 7,2 | seg 0,3 7,3 | seg 0,4 7,4 | seg 0,5 7,5 | seg 0,6 7,6 | side 7,0 0,0 7]] || Seven rows of seven unit squares fill the grid.
+~rule Perfect square | $7 \times 7$
+~check A $7$ by $7$ grid has $49$ small squares.
+?? 7*7==49
+@@frq Basic | Powers of ten and two
+Work out each power.
+(a) [1] Find $2^5$.
+~plan Multiply five twos.
+>> $32$ || Double five times. || A1
+~rule Meaning of an exponent | $2^5$
+~check Grouping the twos as $4 \times 4 \times 2 = 32$ agrees.
+= $32$
+?? 2**5==32
+(b) [2] Find $10^4 - 6^2$.
+~plan Work out each power before subtracting.
+>> $10^4 = 10\,000$ and $6^2 = 36$ || Find both powers. || M1
+>> $9964$ || Subtract. || A1
+~rule Meaning of an exponent | two powers
+~check Add the small square back on: $9964 + 36 = 10\,000$.
+= $9964$
+?? 10**4-6**2==9964
+@@frq On-level | A square patio
+A square patio has area $144$ square meters.
+
+[[geo auto | poly 0,0 6,0 6,6 0,6 | name 3,3 144 m²]]
+
+(a) [2] What is the length of one side?
+~plan Find the number that times itself gives $144$.
+>> $12 \times 12 = 144$ || Test whole numbers. || M1
+>> $12$ m || Name the side. || A1
+~rule Perfect square | $144$
+~check A side of $11$ gives $121$ and $13$ gives $169$.
+= $12$ m
+?? 12**2==144
+(b) [2] Each side is made $3$ m longer. What is the new area?
+~plan Lengthen the side first.
+>> $12 + 3 = 15$ || The new side. || M1
+>> $15^2 = 225$ m² || Square it. || A1
+~rule Meaning of an exponent | $15^2$
+~check Split the multiplication: $15 \times 15 = 150 + 75$.
+= $225$ m²
+?? 15**2==225
+@@frq Advanced | A chain message
+On Monday one student tells $3$ friends a secret. Each new person tells $3$ new people the next day.
+(a) [2] Write the number of new people on Thursday as a power and find it.
+~plan The number triples each day.
+>> Monday $3^1$, Tuesday $3^2$, Wednesday $3^3$, Thursday $3^4$ || Follow the pattern. || M1
+>> $3^4 = 81$ || Work it out. || A1
+~rule Meaning of an exponent | $3^4$
+~check Each day is three times the day before.
+= $81$
+?? 3**4==81
+(b) [2] How many people were told altogether from Monday to Thursday?
+~plan Add the new people of the four days.
+>> $3 + 9 + 27 + 81$ || Add the four days. || M1
+>> $120$ || Work it out. || A1
+~skip rule: this is a sum
+~check Adding in another order, $3 + 27 = 30$ joins $9 + 81 = 90$ to give the total.
+= $120$
+?? 3+9+27+81==120
+@@page 3 | Order of operations | Order of operations | 2 | Numbers and factors | NC
+Do the work in a fixed order so that everyone gets the same answer.
+@@mcq Mixed operations
+What is $7 + 6 \times 4$?
+* $31$ :: Multiply first: $6 \times 4 = 24$, then add $7$.
+- $52$ :: Multiplication comes before addition. ::: Added first.
+- $17$ :: There is a multiplication sign. ::: Added all three.
+- $168$ :: Only two of the numbers are multiplied. ::: Multiplied everything.
+~plan Multiply before adding.
+>> $7 + 24 = 31$ || Multiply, then add.
+~rule Order of operations | $\times$ before $+$
+~check Six fours plus seven is thirty-one.
+?? 7+6*4==31
+@@mcq Brackets and powers
+What is $(9 - 4)^2 + 3$?
+* $28$ :: $5^2 + 3 = 28$.
+- $68$ :: Do the brackets before squaring. ::: Squared $9$ and $4$ separately first.
+- $64$ :: The exponent applies to the bracket only. ::: Added $3$ before squaring.
+- $13$ :: Square means times itself. ::: Doubled instead.
+~plan Brackets, then the power, then adding.
+>> $5^2 + 3 = 25 + 3 = 28$ || Work from the inside.
+~rule Order of operations | brackets first
+~check $25$ and $3$ more.
+?? (9-4)**2+3==28
+@@mcq Left to right
+What is $40 \div 5 \times 2$?
+* $16$ :: Left to right: $8 \times 2$.
+- $4$ :: Divide and multiply from left to right. ::: Multiplied first.
+- $100$ :: That is not the operation shown. ::: Multiplied and added.
+- $10$ :: Start from the left. ::: Used $40 \div 4$.
+~plan Division and multiplication share a level.
+>> $40 \div 5 = 8$ and $8 \times 2 = 16$ || Work from the left.
+~rule Order of operations | equal level, left to right
+~check Doubling $40 \div 5$ gives $16$.
+?? 40/5*2==16
+@@frq Basic | Three steps
+Evaluate each expression.
+(a) [2] $30 - 4 \times 6 + 5$
+~plan Multiply first, then work from the left.
+>> $30 - 24 + 5$ || Multiply. || M1
+>> $11$ || Subtract, then add. || A1
+~rule Order of operations | $\times$ first
+~check Another order, $30 + 5 = 35$ then $35 - 24 = 11$, agrees.
+= $11$
+?? 30-4*6+5==11
+(b) [2] $(7 + 5) \div 4 + 2^3$
+~plan Brackets, then the power.
+>> $12 \div 4 + 8$ || Bracket and power. || M1
+>> $11$ || Divide, then add. || A1
+~rule Order of operations | brackets and powers
+~check Three plus eight is eleven.
+= $11$
+?? (7+5)/4+2**3==11
+@@frq On-level | A shopping bill
+Ana buys $3$ notebooks at $4$ dollars each and a bag for $15$ dollars, using a $5$ dollar coupon.
+(a) [2] Write one expression for what Ana pays.
+~plan Add the notebooks and bag, then take off the coupon.
+>> $3 \times 4 + 15 - 5$ || Translate each item. || M1
+>> The expression is $3 \times 4 + 15 - 5$ || State it. || A1
+~skip rule: this is writing an expression
+~check Each item appears once.
+= $3 \times 4 + 15 - 5$
+?? 3*4+15-5==22
+(b) [1] How much does Ana pay?
+~plan Follow the order of operations.
+>> $22$ dollars || Multiply, then add and subtract. || A1
+~rule Order of operations | product first
+~check Take the coupon off first: the notebooks become $12$ and the bag less the coupon is $10$, giving $22$.
+= $22$
+?? 3*4+15-5==22
+@@frq Advanced | Put in the brackets
+Consider the calculation $8 + 4 \times 6 - 2$.
+(a) [2] Where can brackets go to give $70$?
+~plan Aim for a product that makes $70$ and see which grouping does it.
+>> $(8 + 4) \times 6 - 2$ || Group the sum first. || M1
+>> $12 \times 6 - 2 = 70$ || Check the value. || A1
+~rule Order of operations | brackets first
+~check Seventy-two less two is seventy.
+= $(8 + 4) \times 6 - 2$
+?? (8+4)*6-2==70
+(b) [2] What is the largest value you can make with one pair of brackets?
+~plan Try the brackets that make the biggest factors.
+>> $(8 + 4) \times (6 - 2) = 48$, and $(8 + 4) \times 6 - 2 = 70$, and $8 + 4 \times (6 - 2) = 24$ || Compare the choices. || M1
+>> $70$ || The largest of these. || A1
+~skip rule: this is a comparison
+~check No single pair gives more than $70$ here.
+= $70$
+?? max((8+4)*6-2,(8+4)*(6-2),8+4*(6-2))==70
+@@page 4 | Factors and primes | Factor pairs and prime factorization | 2 | Numbers and factors | NC
+Break numbers into the pieces that multiply to make them.
+@@mcq Factor pairs
+How many factor pairs does $18$ have?
+* $3$ :: $1 \times 18$, $2 \times 9$ and $3 \times 6$.
+- $6$ :: A pair counts two factors together. ::: Counted single factors.
+- $2$ :: $1 \times 18$ is a pair too. ::: Left out $1$.
+- $9$ :: That is a factor, not a count. ::: Picked a factor.
+~plan Try each whole number from $1$ up.
+>> $(1, 18)$, $(2, 9)$, $(3, 6)$ || List the pairs.
+~rule Factor pair | $18$
+~check Trying $4$ and $5$ leaves remainders.
+?? len([d for d in range(1,19) if 18%d==0 and d*d<=18])==3
+@@mcq Prime
+Which is a prime number?
+* $29$ :: Its only factors are $1$ and $29$.
+- $21$ :: $3 \times 7 = 21$. ::: Thought odd means prime.
+- $39$ :: $3 \times 13 = 39$. ::: Did not test $3$.
+- $1$ :: A prime has exactly two factors. ::: Counted $1$ as prime.
+~plan Test small primes.
+>> $29$ is not divisible by $2, 3$ or $5$ || Test each one.
+~rule Prime factorization | primes have two factors
+~check $5 \times 5 = 25$ and $7 \times 7 = 49$, so testing to $5$ is enough.
+?? all(29%d for d in range(2,29))
+@@mcq Product of primes
+What is the prime factorization of $60$?
+
+* $2^2 \times 3 \times 5$ :: $4 \times 3 \times 5 = 60$.
+- $4 \times 15$ :: $4$ and $15$ are not prime. ::: Stopped too early.
+- $2 \times 3 \times 5$ :: That makes $30$. ::: Missed a factor of $2$.
+- $2^2 \times 15$ :: $15$ can still be split. ::: Left a composite.
+~plan Split until only primes remain.
+>> $60 = 4 \times 15 = 2^2 \times 3 \times 5$ || Keep splitting.
+>> [[geo auto | seg -0.47,-0.35 -2.13,-1.65 | seg -2.86,-2.35 -3.77,-3.65 | seg -2.34,-2.35 -1.43,-3.65 | seg 0.47,-0.35 2.13,-1.65 | seg 2.34,-2.35 1.43,-3.65 | seg 2.86,-2.35 3.77,-3.65 | name 0,0 60 | name -2.6,-2 4 | name -4.03,-4 2 | name -1.17,-4 2 | name 2.6,-2 15 | name 1.17,-4 3 | name 4.03,-4 5]] || Every end of the tree is prime.
+~rule Prime factorization | $60$
+~check Multiplying $4$, $3$ and $5$ returns $60$.
+?? 2**2*3*5==60
+@@frq Basic | Listing factors
+Work with the number $28$.
+(a) [2] List all the factor pairs of $28$.
+~plan Test $1$, $2$, $3$ and so on until the pairs repeat.
+>> $1 \times 28$, $2 \times 14$ || Start with small factors. || M1
+>> $4 \times 7$ completes the list || Finish the list. || A1
+~rule Factor pair | $28$
+~check Three, five and six do not divide $28$.
+= $(1,28), (2,14), (4,7)$
+?? 1*28==2*14==4*7==28
+@@frq On-level | Factor tree
+A factor tree for $84$ has been started.
+
+[[geo auto | seg -0.47,-0.35 -2.13,-1.65 | seg 0.47,-0.35 2.13,-1.65 | name 0,0 84 | name -2.6,-2 2 | name 2.6,-2 42]]
+
+(a) [2] Write the prime factorization of $84$.
+~plan Keep splitting until every end of the tree is prime.
+>> $84 = 2 \times 42 = 2 \times 2 \times 21$ || Split into smaller factors. || M1
+>> $2^2 \times 3 \times 7$ || Write the primes with exponents. || A1
+>> [[geo auto | seg -0.47,-0.35 -2.13,-1.65 | seg 0.47,-0.35 2.13,-1.65 | seg 2.34,-2.35 1.43,-3.65 | seg 2.86,-2.35 3.77,-3.65 | seg 3.89,-4.35 3.39,-5.65 | seg 4.17,-4.35 4.67,-5.65 | name 0,0 84 | name -2.6,-2 2 | name 2.6,-2 42 | name 1.17,-4 2 | name 4.03,-4 21 | name 3.24,-6 3 | name 4.82,-6 7]] || The finished tree.
+~rule Prime factorization | $84$
+~check The primes regroup as $4 \times 21 = 84$.
+= $2^2 \times 3 \times 7$
+?? 2**2*3*7==84
+(b) [1] Is $84$ divisible by $12$? Use the factorization.
+~plan See if the primes of $12$ are inside.
+>> Yes, $12 = 2^2 \times 3$ is inside $2^2 \times 3 \times 7$ || Compare the primes. || R1
+~skip rule: this is reading the factorization
+~check The division is exact, with quotient $7$, since $84 = 12 \times 7$.
+= Yes
+?? 84%12==0
+@@frq Advanced | A number puzzle
+A whole number has exactly the prime factors $2$, $3$ and $5$, and is less than $100$.
+(a) [2] What is the smallest such number?
+~plan Use each prime once.
+>> $2 \times 3 \times 5$ || Multiply the three primes. || M1
+>> $30$ || Work it out. || A1
+~rule Prime factorization | three primes
+~check Removing any prime breaks the condition.
+= $30$
+?? 2*3*5==30
+(b) [2] List all the numbers below $100$ that work.
+~plan Multiply the smallest one by extra copies of $2$ or $3$.
+>> $30 \times 2 = 60$ and $30 \times 3 = 90$ || Add one more prime factor. || M1
+>> $30$, $60$ and $90$ || The next one would pass $100$. || A1
+~rule Prime factorization | repeated primes
+~check $30 \times 4 = 120$ is too large.
+= $30, 60, 90$
+?? [n for n in range(1,100) if n%30==0]==[30,60,90]
+@@page 5 | Common factors and multiples | Greatest common factor and least common multiple | 4 | Numbers and factors | NC
+Compare the factors and the multiples of two numbers.
+@@mcq Greatest common factor
+What is the greatest common factor of $24$ and $36$?
+
+* $12$ :: $2 \times 2 \times 3 = 12$ is shared.
+- $6$ :: A larger number divides both. ::: Took a smaller common factor.
+- $72$ :: That is a multiple, not a factor. ::: Found the least common multiple.
+- $4$ :: A larger factor also works. ::: Used only the twos.
+~plan Multiply the primes they share.
+>> $2^2 \times 3 = 12$ || Take the shared primes.
+>> [[geo auto | circ -1.4,0 2.6 | circ 1.4,0 2.6 | name -2.7,0 2 | name 0,0 2, 2, 3 | name 2.7,0 3 | name -2.6,3.1 24 | name 2.6,3.1 36]] || The overlap holds the primes both numbers have.
+~rule Common factors | $24$ and $36$
+~check Both splits, $24 = 12 \times 2$ and $36 = 12 \times 3$, leave factors with nothing in common.
+?? __import__("math").gcd(24,36)==12
+@@mcq Least common multiple
+What is the least common multiple of $8$ and $12$?
+* $24$ :: The first number in both lists.
+- $96$ :: That is a common multiple, not the least. ::: Multiplied the two numbers.
+- $4$ :: That is the greatest common factor. ::: Mixed up the two ideas.
+- $20$ :: Neither number divides $20$. ::: Added the numbers.
+~plan List multiples of the larger number.
+>> $12, 24$ and $24$ is also a multiple of $8$ || Test the list.
+~rule Least common multiple | $8$ and $12$
+~check You reach it from both numbers: $24 = 8 \times 3$ and $12 \times 2$.
+?? 24%8==0 and 24%12==0
+@@mcq Sharing
+A baker has $40$ rolls and $24$ cakes and wants identical boxes with nothing left over. What is the greatest number of boxes?
+* $8$ :: $8$ divides both numbers.
+- $4$ :: A larger number also works. ::: Stopped early.
+- $120$ :: There are only $24$ cakes. ::: Used the multiple.
+- $16$ :: $16$ does not divide $40$. ::: Tried a near number.
+~plan Each box needs the same share of both.
+>> $\gcd$ of $40$ and $24$ is $8$ || Find the largest divisor of both.
+~rule Common factors | $40$ and $24$
+~check Each box holds $5$ rolls and $3$ cakes.
+?? 40%8==0 and 24%8==0
+@@frq Basic | Finding both
+Use the numbers $15$ and $20$.
+(a) [1] Find the greatest common factor.
+~plan List the factors of each.
+>> $5$ || The largest shared factor. || A1
+~rule Common factors | $15$ and $20$
+~check Dividing out leaves $3$ and $4$, since $5 \times 3 = 15$ and $5 \times 4 = 20$.
+= $5$
+?? __import__("math").gcd(15,20)==5
+(b) [2] Find the least common multiple.
+~plan List multiples of $20$.
+>> $20, 40, 60$ || Multiples of the larger. || M1
+>> $60$ || The first that $15$ divides. || A1
+~rule Least common multiple | $15$ and $20$
+~check Multiplying $15$ by $4$ lands on the same $60$.
+= $60$
+?? 60%15==0 and 60%20==0
+@@frq On-level | Two bells
+One bell rings every $12$ minutes and another every $18$ minutes. Both ring at noon.
+(a) [2] After how many minutes do they next ring together?
+~plan The answer is a common multiple of both.
+>> $18, 36$ || Multiples of $18$. || M1
+>> $36$ minutes || The first one that $12$ divides. || A1
+~rule Least common multiple | $12$ and $18$
+~check Count the rings in that time: $12 \times 3 = 36$ for the first bell and $18 \times 2 = 36$ for the second.
+= $36$ minutes
+?? 36%12==0 and 36%18==0
+(b) [1] What time is that?
+~plan Add the minutes to noon.
+>> $12{:}36$ || Add $36$ minutes. || A1
+~skip rule: this is adding time
+~check It is just over half an hour after noon.
+= $12{:}36$
+?? 36<60
+@@frq Advanced | Gift bags
+There are $72$ stickers and $90$ sweets to go into identical bags with nothing left over.
+(a) [3] What is the greatest number of bags, and what goes in each?
+~plan Find the largest number that divides both.
+>> $72 = 2^3 \times 3^2$ and $90 = 2 \times 3^2 \times 5$ || Factor both numbers. || M1
+>> Shared part $2 \times 3^2 = 18$ || Multiply the shared primes. || M1
+>> $18$ bags with $4$ stickers and $5$ sweets || Divide to find each share. || A1
+~rule Common factors | $72$ and $90$
+~check Refill the bags: $18 \times 4 = 72$ stickers and $18 \times 5 = 90$ sweets are all used.
+= $18$ bags; $4$ stickers, $5$ sweets
+?? __import__("math").gcd(72,90)==18

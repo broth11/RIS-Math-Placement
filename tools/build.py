@@ -53,6 +53,8 @@ UNITS = {
     "g8": ("m7-unit8", 8, "Circles and Area"),
     "g9": ("m7-unit9", 9, "Surface Area and Volume"),
     "g10": ("m7-unit10", 10, "Probability and Statistics"),
+    # Grade 6 (d): practice for students entering Math 7.
+    "d1": ("m6-unit1", 1, "Numerical Expressions and Factors"),
     "t1": ("m10r-unit1", 1, "Polynomial Functions"),
     "t2": ("m10r-unit2", 2, "Rational Exponents and Radical Functions"),
     "t3": ("m10r-unit3", 3, "Rational Functions"),
