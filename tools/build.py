@@ -57,6 +57,7 @@ UNITS = {
     "d1": ("m6-unit1", 1, "Numerical Expressions and Factors"),
     "d2": ("m6-unit2", 2, "Fractions and Decimals"),
     "d3": ("m6-unit3", 3, "Algebraic Expressions and Properties"),
+    "d4": ("m6-unit4", 4, "Areas of Polygons"),
     "t1": ("m10r-unit1", 1, "Polynomial Functions"),
     "t2": ("m10r-unit2", 2, "Rational Exponents and Radical Functions"),
     "t3": ("m10r-unit3", 3, "Rational Functions"),

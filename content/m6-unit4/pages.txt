@@ -1,0 +1,491 @@
+@@page 1 | Parallelograms | Area of parallelograms | | Areas of polygons | C
+A parallelogram has the same area as a rectangle with its base and height.
+@@mcq Base and height
+What is the area of this parallelogram?
+
+[[geo auto | poly 0,0 9,0 12,4 3,4 | dash 3,0 3,4 | rt 3,0 9,0 3,4 | side 0,0 9,0 9 cm | name 4.1,2 4 cm | side 9,0 12,4 5 cm]]
+
+* $36$ cm² :: Base times height: $9 \times 4$.
+- $45$ cm² :: The slanted side is not the height. ::: Used the slanted side.
+- $18$ cm² :: Halving belongs to triangles. ::: Took half.
+- $28$ cm² :: That is the distance round the edge. ::: Found the perimeter.
+~plan Multiply the base by the height that meets it at right angles.
+>> $9 \times 4 = 36$ cm² || Base times height.
+~rule Area of a parallelogram | $b = 9$, $h = 4$
+~check Sliding the end triangle across leaves a $9$ by $4$ rectangle.
+?? 9*4==36
+@@mcq Missing height
+A parallelogram has area $56$ m² and base $8$ m. What is its height?
+* $7$ m :: $56 \div 8 = 7$.
+- $448$ m :: Divide the area by the base. ::: Multiplied.
+- $14$ m :: No doubling is needed here. ::: Used the triangle idea.
+- $48$ m :: Area is a product, not a sum. ::: Subtracted.
+~plan Undo the multiplication.
+>> $56 \div 8 = 7$ m || Divide the area by the base.
+~rule Area of a parallelogram | $56 = 8h$
+~check A base of $8$ and height of $7$ multiply back to the area.
+?? 56/8==7
+@@mcq Same area
+A parallelogram has base $6$ and height $5$. Which shape must have the same area?
+* A $6$ by $5$ rectangle :: Both have area $30$.
+- A $6$ by $5$ triangle :: A triangle has half as much. ::: Forgot the half.
+- A square of side $5$ :: Its area is $25$. ::: Used only the height.
+- A rectangle with perimeter $22$ :: Perimeter does not fix area. ::: Matched perimeter.
+~plan Compare the two area calculations.
+>> Both areas are $6 \times 5 = 30$ || Base times height in each.
+~rule Area of a parallelogram | $6 \times 5$
+~check Cut a triangle off one end and move it to see the rectangle.
+?? 6*5==30
+@@frq Basic | Two areas
+Find each area.
+(a) [2] A parallelogram with base $11$ ft and height $7$ ft.
+~plan Multiply base by height.
+>> $11 \times 7$ || Put in both lengths. || M1
+>> $77$ ft² || Work out the product. || A1
+~rule Area of a parallelogram | $b = 11$, $h = 7$
+~check Ten sevens and one more seven give seventy seven.
+= $77$ ft²
+?? 11*7==77
+(b) [2] A parallelogram with base $2.5$ m and height $6$ m.
+~plan Same method with a decimal.
+>> $2.5 \times 6$ || Base times height. || M1
+>> $15$ m² || Work it out. || A1
+~rule Area of a parallelogram | $b = 2.5$, $h = 6$
+~check Two sixes and half a six make fifteen.
+= $15$ m²
+?? 2.5*6==15
+@@frq On-level | Parking spaces
+Each parking space is a parallelogram with base $2.6$ m and height $5$ m.
+
+[[geo auto | poly 0,0 5.2,0 7.7,5 2.5,5 | dash 2.5,0 2.5,5 | rt 2.5,0 5.2,0 2.5,5 | name 4.05,-0.6 2.6 m | name 3.6,2.5 5 m]]
+
+(a) [2] What is the area of one space?
+~plan Base times the upright height.
+>> $2.6 \times 5$ || Put in the lengths. || M1
+>> $13$ m² || Multiply. || A1
+~rule Area of a parallelogram | $2.6 \times 5$
+~check A rectangle that size would hold thirteen square meters.
+= $13$ m²
+?? abs(2.6*5-13)<1e-9
+(b) [1] What is the total area of $24$ spaces?
+~plan Multiply one area by twenty four.
+>> $312$ m² || $24 \times 13 = 312$. || A1
+~rule Area of a parallelogram | $24$ equal spaces
+~check Twenty spaces give two hundred and sixty, and four more add fifty two.
+= $312$ m²
+?? 24*13==312
+@@frq Advanced | A flower bed
+A flower bed is a parallelogram with base $9$ m, height $4$ m and slanted sides $5$ m.
+
+[[geo auto | poly 0,0 9,0 12,4 3,4 | dash 3,0 3,4 | rt 3,0 9,0 3,4 | side 0,0 9,0 9 m | name 4.1,2 4 m | side 9,0 12,4 5 m]]
+
+(a) [2] What area of soil does it cover?
+~plan Use the height, not the slanted side.
+>> $9 \times 4$ || The height is at right angles to the base. || M1
+>> $36$ m² || Multiply. || A1
+~rule Area of a parallelogram | $9 \times 4$
+~check The five meter side never enters the area.
+= $36$ m²
+?? 9*4==36
+(b) [2] How much edging is needed to go all round it?
+~plan Add all four sides.
+>> $2 \times 9 + 2 \times 5$ || Two bases and two slanted sides. || M1
+>> $28$ m || Work it out. || A1
+~rule Perimeter of a rectangle | $2(9 + 5)$
+~check Going round once passes nine, five, nine and five.
+= $28$ m
+?? 2*9+2*5==28
+@@page 2 | Triangles | Area of triangles | 1 | Areas of polygons | C
+A triangle is half of a parallelogram with the same base and height.
+@@mcq Area
+What is the area of this triangle?
+
+[[geo auto | poly 0,0 10,0 4,7 | side 0,0 10,0 10 cm | dash 4,0 4,7 | rt 4,0 10,0 4,7 | name 5.1,2.66 7 cm]]
+
+* $35$ cm² :: $\dfrac12 \times 10 \times 7$.
+- $70$ cm² :: A triangle is half as large. ::: Forgot the half.
+- $17$ cm² :: Area multiplies. ::: Added.
+- $34$ cm² :: That is not a product of base and height. ::: Added twice.
+~plan Take half of base times height.
+>> $\dfrac12 \times 10 \times 7 = 35$ || Half of the rectangle.
+~rule Area of a triangle | $b = 10$, $h = 7$
+~check A rectangle $10$ by $7$ holds $70$, and the triangle is half.
+?? 10*7/2==35
+@@mcq Right triangle
+A right triangle has legs $8$ in and $5$ in. What is its area?
+* $20$ in² :: $\dfrac12 \times 8 \times 5$.
+- $40$ in² :: Halve the product. ::: Forgot the half.
+- $13$ in² :: Area multiplies the legs. ::: Added.
+- $26$ in² :: That uses perimeter ideas. ::: Doubled the sum.
+~plan One leg is the base and the other is the height.
+>> $\dfrac12 \times 8 \times 5 = 20$ in² || Use the legs.
+~rule Area of a triangle | $b = 8$, $h = 5$
+~check Two copies fit into an $8$ by $5$ rectangle.
+?? 8*5/2==20
+@@mcq Missing base
+A triangle has area $30$ cm² and height $6$ cm. What is its base?
+* $10$ cm :: $\dfrac12 \times b \times 6 = 30$ gives $b = 10$.
+- $5$ cm :: The half was ignored. ::: Divided the area by the height.
+- $15$ cm :: Only half was undone. ::: Halved the area.
+- $180$ cm :: Divide, do not multiply. ::: Multiplied.
+~plan Double the area, then divide by the height.
+>> $2 \times 30 = 60$ and $60 \div 6 = 10$ cm || Undo the half, then the product.
+~rule Area of a triangle | $30 = 3b$
+~check Half of ten times six is thirty.
+?? 2*30/6==10
+@@frq Basic | Find the area
+Find each area.
+(a) [2] A triangle with base $14$ in and height $9$ in.
+~plan Both lengths are given at right angles, so take half their product.
+>> $\dfrac12 \times 14 \times 9$ || Put in both lengths. || M1
+>> $63$ in² || Halve $14$ first, then multiply. || A1
+~rule Area of a triangle | $b = 14$, $h = 9$
+~check Seven nines are sixty three.
+= $63$ in²
+?? 14*9/2==63
+(b) [2] A right triangle with legs $7$ m and $12$ m.
+~plan The legs are base and height.
+>> $\dfrac12 \times 7 \times 12$ || Use the two legs. || M1
+>> $42$ m² || Half of eighty four. || A1
+~rule Area of a triangle | $b = 7$, $h = 12$
+~check Six sevens give the same total.
+= $42$ m²
+?? 7*12/2==42
+@@frq On-level | A sail
+A triangular sail has base $4.2$ m and height $6$ m.
+
+[[geo auto | poly 0,0 4.2,0 1.2,6 | side 0,0 4.2,0 4.2 m | dash 1.2,0 1.2,6 | rt 1.2,0 4.2,0 1.2,6 | name 2.3,2.28 6 m]]
+
+(a) [2] What is its area?
+~plan The sail is half of a box with the same width and rise.
+>> $\dfrac12 \times 4.2 \times 6$ || Put in the lengths. || M1
+>> $12.6$ m² || Half of $25.2$. || A1
+~rule Area of a triangle | $b = 4.2$, $h = 6$
+~check Three times $4.2$ gives the same number.
+= $12.6$ m²
+?? abs(4.2*6/2-12.6)<1e-9
+(b) [2] Cloth costs $8$ dollars per m². What does the sail cost?
+~plan Multiply the area by the price.
+>> $12.6 \times 8$ || Area times price. || M1
+>> $100.80$ dollars || Multiply. || A1
+~rule Multiplying decimals | $12.6 \times 8$
+~check A little over twelve square meters at eight dollars is about one hundred.
+= $100.80$ dollars
+?? abs(12.6*8-100.8)<1e-9
+@@frq Advanced | Same base
+A triangle and a parallelogram each have a base of $12$ cm and an area of $84$ cm².
+(a) [2] What is the height of the triangle?
+~plan Double the area, then divide by the base.
+>> $168 \div 12$ || Undo the half first. || M1
+>> $14$ cm || Divide by the base. || A1
+~rule Area of a triangle | $84 = \dfrac12 \times 12h$
+~check Half of $12 \times 14$ is $84$.
+= $14$ cm
+?? 2*84/12==14
+(b) [2] What is the height of the parallelogram, and how do the two heights compare?
+~plan Turn the area statement round to find the missing length.
+>> $84 \div 12 = 7$ cm || Height of the parallelogram. || M1
+>> The triangle is twice as tall || Compare the heights. || A1
+~rule Area of a parallelogram | $84 = 12h$
+~check A triangle needs double the height to cover the same space.
+= $7$ cm; the triangle is twice as tall
+?? 84/12==7 and 14==2*7
+@@page 3 | Trapezoids | Area of trapezoids | 2 | Areas of polygons | C
+Average the two parallel sides, then multiply by the height.
+@@mcq Area
+What is the area of this trapezoid?
+
+[[geo auto | poly 0,0 10,0 8,4 2,4 | dash 2,0 2,4 | rt 2,0 10,0 2,4 | side 0,0 10,0 10 m | side 8,4 2,4 6 m | name 3.1,2 4 m]]
+
+* $32$ m² :: $\dfrac12 \times 4 \times (6 + 10)$.
+- $64$ m² :: Half the product. ::: Forgot the half.
+- $240$ m² :: Add the parallel sides. ::: Multiplied all three.
+- $20$ m² :: The height multiplies the sum. ::: Added all three.
+~plan Add the parallel sides, halve, and multiply by the height.
+>> $\dfrac12 \times 4 \times 16 = 32$ m² || Sum the bases first.
+~rule Area of a trapezoid | $a = 6$, $b = 10$, $h = 4$
+~check The average base is $8$, and $8 \times 4$ is $32$.
+?? (6+10)*4/2==32
+@@mcq Which expression
+Which gives the area of a trapezoid with parallel sides $5$ and $9$ and height $3$?
+* $\dfrac12 \times 3 \times (5 + 9)$ :: Add the parallel sides first.
+- $3 \times 5 \times 9$ :: Multiplying the bases is not area. ::: Multiplied all three.
+- $\dfrac12 \times 3 \times 5 \times 9$ :: The bases are added. ::: Used a product.
+- $3 \times (5 + 9)$ :: A half is needed. ::: Forgot the half.
+~plan Match the area expression.
+>> The bases are summed, then halved and multiplied by $3$ || Read the pieces.
+~rule Area of a trapezoid | $h = 3$
+~check It gives $21$, between $15$ and $27$.
+?? (5+9)*3/2==21
+@@mcq Height
+A trapezoid has area $45$ cm² and parallel sides $4$ cm and $11$ cm. What is its height?
+* $6$ cm :: $\dfrac12 \times h \times 15 = 45$ gives $h = 6$.
+- $3$ cm :: Undo the half. ::: Divided by $15$ only.
+- $30$ cm :: Add the sides first. ::: Halved and subtracted.
+- $12$ cm :: Check by putting it back. ::: Doubled twice.
+~plan Double the area, then divide by the sum of the bases.
+>> $90 \div 15 = 6$ cm || Undo the half and the sum.
+~rule Area of a trapezoid | $45 = \dfrac12 h \times 15$
+~check With height $6$ the area returns to $45$.
+?? 90/15==6
+@@frq Basic | Two trapezoids
+Find each area.
+(a) [2] Parallel sides $7$ cm and $13$ cm, height $5$ cm.
+~plan Half the sum of the bases times height.
+>> $\dfrac12 \times 5 \times 20$ || Add the bases first. || M1
+>> $50$ cm² || Work it out. || A1
+~rule Area of a trapezoid | $a = 7$, $b = 13$
+~check The average side is ten, times five.
+= $50$ cm²
+?? (7+13)*5/2==50
+(b) [2] Parallel sides $2.5$ m and $6.5$ m, height $4$ m.
+~plan Same method with decimals.
+>> $\dfrac12 \times 4 \times 9$ || The sides add to nine. || M1
+>> $18$ m² || Work it out. || A1
+~rule Area of a trapezoid | $a = 2.5$, $b = 6.5$
+~check The average side is $4.5$, and four of those make eighteen.
+= $18$ m²
+?? (2.5+6.5)*4/2==18
+@@frq On-level | A table top
+A table top is a trapezoid with parallel edges $90$ cm and $130$ cm, $60$ cm apart.
+
+[[geo auto | poly 0,0 13,0 11,6 2,6 | dash 2,0 2,6 | rt 2,0 13,0 2,6 | side 0,0 13,0 130 cm | side 11,6 2,6 90 cm | name 3.1,3 60 cm]]
+
+(a) [2] What is its area?
+~plan Use the trapezoid method.
+>> $\dfrac12 \times 60 \times 220$ || Add the parallel edges. || M1
+>> $6600$ cm² || Multiply. || A1
+~rule Area of a trapezoid | $h = 60$
+~check Average edge $110$ cm times $60$ gives $6600$.
+= $6600$ cm²
+?? (90+130)*60/2==6600
+(b) [2] A tin of varnish covers $2000$ cm². How many tins are needed?
+~plan Divide, then round up.
+>> $6600 \div 2000 = 3.3$ || Find how many tins' worth. || M1
+>> $4$ tins || Buy whole tins. || A1
+~rule Rounding to suit the context | cover the whole top
+~check Three tins cover only six thousand.
+= $4$
+?? 3*2000<6600<=4*2000
+@@frq Advanced | A ditch
+A ditch has a trapezoid cross-section: $3$ m across the top, $1.8$ m across the bottom and $1.5$ m deep.
+
+[[geo auto | poly 0,0 5.4,0 7.2,4.5 -1.8,4.5 | dash 0,0 0,4.5 | rt 0,0 5.4,0 0,4.5 | side 0,0 5.4,0 1.8 m | side 7.2,4.5 -1.8,4.5 3 m | name 1.1,2.25 1.5 m]]
+
+(a) [3] What is the area of the cross-section?
+~plan Average the widths and multiply by the depth.
+>> $3 + 1.8 = 4.8$ || Add the parallel sides. || M1
+>> $\dfrac12 \times 4.8 \times 1.5$ || Halve and multiply by the depth. || M1
+>> $3.6$ m² || Work it out. || A1
+~rule Area of a trapezoid | $h = 1.5$
+~check The average width $2.4$ m times $1.5$ agrees.
+= $3.6$ m²
+?? abs((3+1.8)*1.5/2-3.6)<1e-9
+(b) [2] Both widths stay the same and the ditch is dug twice as deep. What is the new area?
+~plan See how the area depends on the depth.
+>> $\dfrac12 \times 4.8 \times 3$ || Double the depth. || M1
+>> $7.2$ m² || The area doubles. || A1
+~rule Area of a trapezoid | $h = 3$
+~check Twice $3.6$ is $7.2$.
+= $7.2$ m²
+?? abs((3+1.8)*3/2-7.2)<1e-9
+@@page 4 | Polygons on the grid | Polygons in the coordinate plane | 3 | Areas of polygons | C
+Coordinates give side lengths without measuring.
+@@mcq Side length
+How long is the segment from $(2, 3)$ to $(2, 9)$?
+* $6$ :: Only $y$ changes, from $3$ to $9$.
+- $12$ :: Subtract the coordinates. ::: Added.
+- $0$ :: The $y$ values differ. ::: Looked at $x$.
+- $7$ :: Count the gaps, not the points. ::: Counted points.
+~plan Find the coordinate that changes.
+>> $9 - 3 = 6$ || Subtract the changing values.
+~rule Side length on a grid | upright side
+~check Counting up from $3$ reaches $9$ after six steps.
+?? 9-3==6
+@@mcq Rectangle area
+What is the area of the rectangle with corners $(1, 2)$, $(7, 2)$, $(7, 5)$ and $(1, 5)$?
+* $18$ :: Sides $6$ and $3$.
+- $35$ :: Subtract the coordinates first. ::: Multiplied coordinates.
+- $9$ :: That is half. ::: Halved.
+- $24$ :: Check each side. ::: Miscounted a side.
+~plan Find the two side lengths.
+>> $7 - 1 = 6$ and $5 - 2 = 3$, so $6 \times 3 = 18$ || Lengths, then product.
+>> [[plot -1 9 -1 7 | grid | poly 1,2 7,2 7,5 1,5]] || The rectangle on the grid.
+~rule Side length on a grid | $6$ across and $3$ up
+~check The grid shows three rows of six unit squares.
+?? (7-1)*(5-2)==18
+@@mcq Perimeter
+What is the perimeter of the square with corners $(3, 1)$, $(8, 1)$, $(8, 6)$ and $(3, 6)$?
+* $20$ :: Four sides of length $5$.
+- $25$ :: That is the area. ::: Found the area.
+- $10$ :: Count all four sides. ::: Used two sides.
+- $36$ :: Subtract before adding. ::: Added coordinates.
+~plan Find one side, then take four of them.
+>> $8 - 3 = 5$, so $4 \times 5 = 20$ || All sides are equal.
+~rule Side length on a grid | $5$ units
+~check Five across and five up repeat twice.
+?? 4*(8-3)==20
+@@frq Basic | A rectangle
+A rectangle has corners $A(2, 1)$, $B(9, 1)$, $C(9, 4)$ and $D(2, 4)$.
+(a) [2] Find the lengths of $AB$ and $BC$.
+~plan Subtract the coordinate that changes.
+>> $AB = 9 - 2 = 7$ || Only $x$ changes. || A1
+>> $BC = 4 - 1 = 3$ || Only $y$ changes. || A1
+~rule Side length on a grid | $A$ to $B$, then $B$ to $C$
+~check Both gaps can be counted on a grid.
+= $7$ and $3$
+?? 9-2==7 and 4-1==3
+(b) [1] Find the area.
+~plan Multiply the sides.
+>> $21$ || $7 \times 3 = 21$. || A1
+>> [[plot -1 11 -1 6 | grid | poly 2,1 9,1 9,4 2,4 | pt 2,1 s A(2, 1) | pt 9,1 s B(9, 1) | pt 9,4 n C(9, 4) | pt 2,4 n D(2, 4)]] || The rectangle drawn.
+~rule Area of a rectangle | $7 \times 3$
+~check Three rows of seven squares give twenty one.
+= $21$
+?? 7*3==21
+@@frq On-level | A triangle
+A triangle has corners $(1, 1)$, $(7, 1)$ and $(4, 6)$.
+(a) [1] How long is the flat side?
+~plan Subtract the two $x$ values.
+>> $7 - 1 = 6$ || The side lies along one row. || A1
+~rule Side length on a grid | the two points with $y = 1$
+~check Six steps across join them.
+= $6$
+?? 7-1==6
+(b) [3] Find the area of the triangle.
+~plan The flat side is the base and the rise to the top is the height.
+>> $6 - 1 = 5$ || The top is five units above the base. || M1
+>> $\dfrac12 \times 6 \times 5$ || Half base times height. || M1
+>> $15$ || Work it out. || A1
+>> [[plot -1 9 -1 8 | grid | poly 1,1 7,1 4,6 | pt 1,1 s (1, 1) | pt 7,1 s (7, 1) | pt 4,6 n (4, 6)]] || The height meets the base at right angles.
+~rule Area of a triangle | $b = 6$, $h = 5$
+~check A $6$ by $5$ box holds thirty, and the triangle is half.
+= $15$
+?? 6*5/2==15
+@@frq Advanced | A garden plan
+A garden has corners $(0,0)$, $(8,0)$, $(8,3)$, $(5,3)$, $(5,7)$ and $(0,7)$. One unit is one meter.
+(a) [2] What is its perimeter?
+~plan Find each side length and add them.
+>> $8 + 3 + 3 + 4 + 5 + 7$ || Subtract coordinates for each side. || M1
+>> $30$ m || Add them. || A1
+~rule Side length on a grid | six sides
+~check It matches the outside of an $8$ by $7$ rectangle, $2 \times 15$.
+= $30$ m
+?? 8+3+3+4+5+7==30
+(b) [3] What is its area?
+~plan Cut it into two rectangles.
+>> Bottom part $8 \times 3 = 24$ || The wide lower rectangle. || M1
+>> Top part $5 \times 4 = 20$ || The narrow upper rectangle. || M1
+>> $44$ m² || Add the parts. || A1
+>> [[plot -1 10 -1 9 | grid | poly 0,0 8,0 8,3 5,3 5,7 0,7]] || A cut along $y = 3$ gives the two rectangles.
+~rule Composite area | $24 + 20$
+~check A full $8 \times 7$ box, $56$, less the missing $3 \times 4$ gives $44$.
+= $44$ m²
+?? 8*3+5*4==44==8*7-3*4
+@@page 5 | Composite figures | Area of composite figures | 4 | Areas of polygons | C
+Cut a shape into pieces you know, or take a piece away.
+@@mcq L shape
+What is the area of this shape?
+
+[[geo auto | poly 0,0 10,0 10,3 6,3 6,6 0,6 | side 0,0 10,0 10 m | side 0,6 0,0 6 m | side 10,3 6,3 4 m | side 6,3 6,6 3 m]]
+
+* $48$ m² :: $10 \times 3 + 6 \times 3$.
+- $60$ m² :: The corner is missing. ::: Used the full rectangle.
+- $72$ m² :: Take away, do not add. ::: Added the corner.
+- $23$ m² :: Area is not a sum of sides. ::: Added the sides.
+~plan Take the missing corner from the full rectangle.
+>> $10 \times 6 - 4 \times 3 = 48$ m² || Whole less the gap.
+~rule Composite area | $60 - 12$
+~check Splitting into $10 \times 3$ and $6 \times 3$ also gives $48$.
+?? 10*6-4*3==48
+@@mcq House shape
+A shape is a square with side $6$ ft under a triangle with base $6$ ft and height $4$ ft. What is its area?
+
+[[geo auto | poly 0,0 6,0 6,6 3,10 0,6 | dash 0,6 6,6 | dash 3,6 3,10 | rt 3,6 6,6 3,10 | side 0,0 6,0 6 ft | side 0,6 0,0 6 ft | name 4.2,7.4 4 ft]]
+
+* $48$ ft² :: $36 + 12$.
+- $60$ ft² :: The triangle is half. ::: Forgot the half.
+- $40$ ft² :: The square has area $36$. ::: Used a wrong square.
+- $12$ ft² :: Add the square too. ::: Used the triangle only.
+~plan Add the square and the triangle.
+>> $6 \times 6 + \dfrac12 \times 6 \times 4 = 48$ || Two parts.
+~rule Composite area | $36 + 12$
+~check The roof is a third of the square's size.
+?? 36+12==48
+@@mcq A hole
+A rectangle $12$ cm by $8$ cm has a square of side $5$ cm removed. What area is left?
+
+[[geo auto | poly 0,0 12,0 12,8 0,8 | plain 3.5,1.5 8.5,1.5 8.5,6.5 3.5,6.5 | side 0,0 12,0 12 cm | side 12,0 12,8 8 cm | side 3.5,6.5 8.5,6.5 5 cm]]
+
+* $71$ cm² :: $96 - 25$.
+- $96$ cm² :: The hole is not part of the shape. ::: Forgot the hole.
+- $121$ cm² :: Take away the hole. ::: Added.
+- $76$ cm² :: A square of side $5$ has area $25$. ::: Took its perimeter.
+~plan Subtract the hole from the rectangle.
+>> $96 - 25 = 71$ cm² || Outside less inside.
+~rule Composite area | $12 \times 8 - 5 \times 5$
+~check Adding the hole back returns $96$.
+?? 12*8-25==71
+@@frq Basic | Rectangle and triangle
+The shape is made from a rectangle and a triangle.
+
+[[geo auto | poly 0,0 9,0 9,4 4,10 0,4 | dash 0,4 9,4 | dash 4,4 4,10 | rt 4,4 9,4 4,10 | side 0,0 9,0 9 m | side 0,4 0,0 4 m | name 5.3,6.2 6 m]]
+
+(a) [2] Find the area of each part.
+~plan Work out each shape on its own.
+>> Rectangle $9 \times 4 = 36$ m² || Length times width. || A1
+>> Triangle $\dfrac12 \times 9 \times 6 = 27$ m² || Half base times height. || A1
+~rule Area of a triangle | $b = 9$, $h = 6$
+~check The triangle is three quarters of the rectangle here.
+= $36$ and $27$ m²
+?? 9*4==36 and 9*6/2==27
+(b) [1] Find the total area.
+~plan Add the two parts.
+>> $63$ m² || $36 + 27 = 63$. || A1
+~rule Composite area | two parts
+~check The sum is under the box $9$ by $10$.
+= $63$ m²
+?? 36+27==63
+@@frq On-level | A photo frame
+A frame is $20$ cm by $15$ cm on the outside and $16$ cm by $11$ cm inside.
+
+[[geo auto | poly 0,0 20,0 20,15 0,15 | plain 2,2 18,2 18,13 2,13 | side 0,0 20,0 20 cm | side 20,0 20,15 15 cm | name 10,11.6 16 cm | name 4.9,7.5 11 cm]]
+
+(a) [2] What area does the outside rectangle cover, and the opening?
+~plan Find both rectangle areas.
+>> Outside $20 \times 15 = 300$ || The full rectangle. || A1
+>> Opening $16 \times 11 = 176$ || The part cut out. || A1
+~rule Area of a rectangle | two rectangles
+~check The opening is a little over half of the whole.
+= $300$ and $176$ cm²
+?? 20*15==300 and 16*11==176
+(b) [2] What is the area of the frame itself?
+~plan Subtract the opening.
+>> $300 - 176$ || Outside less inside. || M1
+>> $124$ cm² || Work it out. || A1
+~rule Composite area | $300 - 176$
+~check Four strips: $20 \times 2$ twice and $11 \times 2$ twice make the same.
+= $124$ cm²
+?? 20*15-16*11==124
+@@frq Advanced | Grass seed
+A lawn is a rectangle with a triangle on one end, as shown.
+
+[[geo auto | poly 0,0 10,0 10,6 5,10 0,6 | dash 0,6 10,6 | dash 5,6 5,10 | rt 5,6 10,6 5,10 | side 0,0 10,0 10 m | side 0,6 0,0 6 m | name 6.5,7.3 4 m]]
+
+(a) [3] What is its area?
+~plan Add the rectangle and the triangle.
+>> $10 \times 6 = 60$ || Rectangle part. || M1
+>> $\dfrac12 \times 10 \times 4 = 20$ || Triangle part. || M1
+>> $80$ m² || Add them. || A1
+~rule Composite area | $60 + 20$
+~check A $10$ by $10$ box holds $100$, and two corners of $10$ each are missing.
+= $80$ m²
+?? 60+20==80
+(b) [2] One box of seed covers $25$ m². How many boxes are needed?
+~plan Divide the area by the coverage and round up.
+>> $80 \div 25 = 3.2$ || Find the number of boxes' worth. || M1
+>> $4$ boxes || Buy whole boxes. || A1
+~rule Rounding to suit the context | cover all the lawn
+~check Three boxes reach only seventy five.
+= $4$
+?? 3*25<80<=4*25

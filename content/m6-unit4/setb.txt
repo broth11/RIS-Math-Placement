@@ -1,0 +1,195 @@
+@@mcq 1 | Base
+A parallelogram has area $84$ m² and height $7$ m. What is its base?
+* $12$ m :: $84 \div 7$.
+- $24$ m :: That doubles for a triangle. ::: Doubled first.
+- $77$ m :: Subtracting is not the inverse of multiplying. ::: Subtracted.
+- $588$ m :: Divide, do not multiply. ::: Multiplied.
+~plan Divide the area by the height.
+>> $84 \div 7 = 12$ || Undo the product.
+~rule Area of a parallelogram | $84 = 7b$
+~check Seven twelves make eighty four.
+?? 84/7==12
+@@mcq 2 | Which triangle
+Which triangle has an area of $24$ square units?
+* Base $8$, height $6$ :: Half of $48$.
+- Base $6$, height $4$ :: That area is $12$. ::: Forgot to double.
+- Base $12$, height $2$ :: That area is $12$. ::: Used a product.
+- Base $24$, height $4$ :: That area is $48$. ::: Halved the wrong way.
+~plan Work out each area.
+>> $\dfrac12 \times 8 \times 6 = 24$ || Test the pair.
+~rule Area of a triangle | $b = 8$, $h = 6$
+~check A rectangle $8$ by $6$ holds $48$, double the triangle.
+?? 8*6/2==24
+@@mcq 3 | Trapezoid height
+A trapezoid has area $60$ cm² and parallel sides $5$ cm and $15$ cm. What is its height?
+* $6$ cm :: $120 \div 20$.
+- $3$ cm :: Double the area first. ::: Forgot the half.
+- $40$ cm :: Divide by the sum. ::: Subtracted.
+- $12$ cm :: Add both sides. ::: Used one side.
+~plan Double, then divide by the sum.
+>> $120 \div 20 = 6$ || Undo the two steps.
+~rule Area of a trapezoid | $60 = \dfrac12 h \times 20$
+~check Average side $10$ times $6$ is sixty.
+?? 2*60/(5+15)==6
+@@mcq 4 | Upright side
+How far is it from $(6, 1)$ to $(6, 9)$?
+* $8$ :: Only $y$ changes.
+- $10$ :: Subtract. ::: Added.
+- $0$ :: The $y$ values differ. ::: Looked at $x$.
+- $5$ :: Use the changing numbers. ::: Subtracted across coordinates.
+~plan Subtract the $y$ values.
+>> $9 - 1 = 8$ || Same $x$, different $y$.
+~rule Side length on a grid | upright side
+~check Eight steps take you from one to nine.
+?? 9-1==8
+@@mcq 5 | Cut corner
+An $11$ by $7$ rectangle has a $3$ by $3$ square cut from one corner. What area is left?
+
+[[geo auto | poly 0,0 11,0 11,4 8,4 8,7 0,7 | side 0,0 11,0 11 in | side 0,7 0,0 7 in | side 11,4 8,4 3 in | side 8,4 8,7 3 in]]
+
+* $68$ in² :: $77 - 9$.
+- $77$ in² :: Subtract the cut. ::: Forgot the cut.
+- $86$ in² :: Take the square away. ::: Added.
+- $65$ in² :: The square has area $9$. ::: Took the perimeter.
+~plan Subtract the square from the rectangle.
+>> $77 - 9 = 68$ || Whole less cut.
+~rule Composite area | $11 \times 7 - 3 \times 3$
+~check Adding back $9$ returns $77$.
+?? 11*7-9==68
+@@frq 1 | On-level | A glass pane
+A glass pane is a parallelogram with area $1.8$ m² and base $1.5$ m.
+(a) [2] What is its height?
+~plan The area is base times height, so work backwards.
+>> $1.8 \div 1.5$ || Undo the product. || M1
+>> $1.2$ m || Carry out the division. || A1
+~rule Area of a parallelogram | $1.8 = 1.5h$
+~check One and a half times $1.2$ is $1.8$.
+= $1.2$ m
+?? abs(1.8/1.5-1.2)<1e-9
+(b) [2] The slanted sides are $1.3$ m. How much frame goes round the pane?
+~plan Add the four sides.
+>> $2 \times 1.5 + 2 \times 1.3$ || Two of each side. || M1
+>> $5.6$ m || Work it out. || A1
+~rule Perimeter of a rectangle | $2(1.5 + 1.3)$
+~check Half the frame is $2.8$ m.
+= $5.6$ m
+?? abs(2*(1.5+1.3)-5.6)<1e-9
+@@frq 2 | On-level | A plot
+A triangular plot has base $25$ m and height $18$ m.
+
+[[geo auto | poly 0,0 25,0 8,18 | side 0,0 25,0 25 m | dash 8,0 8,18 | rt 8,0 25,0 8,18 | name 9.1,6.84 18 m]]
+
+(a) [2] What is its area?
+~plan The plot is a triangle, so its area is half the base-height product.
+>> $\dfrac12 \times 25 \times 18$ || Put in the values. || M1
+>> $225$ m² || Halve $18$ first. || A1
+~rule Area of a triangle | $25$ and $18$
+~check Twenty five nines make two hundred and twenty five.
+= $225$ m²
+?? 25*18/2==225
+(b) [1] Grass costs $3$ dollars per m². What is the total?
+~plan Multiply by the price.
+>> $675$ dollars || $225 \times 3 = 675$. || A1
+~rule Multiplying by place value | $225 \times 3$
+~check Three lots of two hundred and twenty five.
+= $675$ dollars
+?? 225*3==675
+@@frq 3 | On-level | A window
+A window is a trapezoid with parallel sides $40$ cm and $70$ cm, $50$ cm apart.
+(a) [2] What is its area?
+~plan Sum the sides, halve, multiply.
+>> $\dfrac12 \times 50 \times 110$ || Add the parallel sides. || M1
+>> $2750$ cm² || Multiply. || A1
+~rule Area of a trapezoid | $h = 50$
+~check The average width of $55$ cm times $50$ gives the same.
+= $2750$ cm²
+?? (40+70)*50/2==2750
+(b) [2] How much less is that than a $70$ cm by $50$ cm rectangle?
+~plan Subtract the two areas.
+>> $3500 - 2750$ || Rectangle less trapezoid. || M1
+>> $750$ cm² || Work it out. || A1
+~rule Composite area | $70 \times 50 - 2750$
+~check The missing part is half of $30$ by $50$.
+= $750$ cm²
+?? 70*50-2750==750==30*50/2
+@@frq 4 | On-level | A square
+A square has two opposite corners at $(2,3)$ and $(7,8)$.
+(a) [2] Give the other two corners.
+~plan Take one coordinate from each known corner.
+>> $(7, 3)$ || Across from the first corner. || A1
+>> $(2, 8)$ || Above the first corner. || A1
+>> [[plot -1 9 -1 10 | grid | poly 2,3 7,3 7,8 2,8]] || The square drawn on a grid.
+~rule Side length on a grid | both sides are $5$
+~check All four sides measure five units.
+= $(7,3)$ and $(2,8)$
+?? (7-2)==(8-3)==5
+(b) [1] Find its area.
+~plan Square the side.
+>> $25$ || $5 \times 5 = 25$. || A1
+~rule Area of a rectangle | $5 \times 5$
+~check Five rows of five squares fill it.
+= $25$
+?? 5*5==25
+@@frq 5 | On-level | A T shape
+The letter T is made of two rectangles.
+
+[[geo auto | poly 4,0 8,0 8,7 12,7 12,10 0,10 0,7 4,7 | side 4,0 8,0 4 cm | side 8,0 8,7 7 cm | side 12,10 0,10 12 cm | side 12,7 12,10 3 cm]]
+
+(a) [2] Find its area.
+~plan Add the top bar and the stem.
+>> $12 \times 3 + 4 \times 7$ || Two rectangles. || M1
+>> $64$ cm² || Work it out. || A1
+~rule Composite area | $36 + 28$
+~check The box $12$ by $10$ holds $120$, and two corners of $28$ are missing.
+= $64$ cm²
+?? 12*3+4*7==64==120-56
+(b) [2] Find its perimeter.
+~plan Add every outside edge.
+>> $4 + 7 + 4 + 3 + 12 + 3 + 4 + 7$ || Walk round the edge. || M1
+>> $44$ cm || Add them. || A1
+~rule Perimeter of a composite shape | outside edges only
+~check It equals the perimeter of the $12$ by $10$ box.
+= $44$ cm
+?? 4+7+4+3+12+3+4+7==44
+@@frq 1,2 | Multistage | A kite
+A kite is two triangles that share a $10$ cm base, with heights $9$ cm and $4$ cm.
+
+[[geo auto | poly 0,0 4,-4 10,0 4,9 | dash 0,0 10,0 | dash 4,-4 4,9 | rt 4,0 10,0 4,9 | name 7,-0.8 10 cm | name 5.2,4 9 cm | name 2.9,-1.6 4 cm]]
+
+(a) [3] What is its area?
+~plan Find each triangle and add.
+>> $\dfrac12 \times 10 \times 9 = 45$ || The taller half. || M1
+>> $\dfrac12 \times 10 \times 4 = 20$ || The shorter half. || M1
+>> $65$ cm² || Add them. || A1
+~rule Area of a triangle | two triangles
+~check One triangle with height $13$ would have the same area.
+= $65$ cm²
+?? 10*9/2+10*4/2==65==10*13/2
+(b) [2] A parallelogram with base $10$ cm has the same area. What is its height?
+~plan The second shape's height comes from the shared area and base.
+>> $65 \div 10$ || Undo the product. || M1
+>> $6.5$ cm || Carry out the division. || A1
+~rule Area of a parallelogram | $65 = 10h$
+~check Ten lots of $6.5$ make sixty five.
+= $6.5$ cm
+?? 65/10==6.5
+@@frq 4,5 | Multistage | A room
+A room has corners $(0,0)$, $(6,0)$, $(6,4)$, $(3,4)$, $(3,6)$ and $(0,6)$. One unit is one meter.
+(a) [3] What is the floor area?
+~plan Split the room into two rectangles.
+>> $6 \times 4 = 24$ || The lower part. || M1
+>> $3 \times 2 = 6$ || The upper part. || M1
+>> $30$ m² || Add the parts. || A1
+>> [[plot -1 8 -1 8 | grid | poly 0,0 6,0 6,4 3,4 3,6 0,6]] || The cut along $y = 4$ makes two rectangles.
+~rule Composite area | $24 + 6$
+~check A $6$ by $6$ square less a $3$ by $2$ corner is $30$.
+= $30$ m²
+?? 6*4+3*2==30==36-6
+(b) [2] Carpet costs $12$ dollars per m². What does carpeting the floor cost?
+~plan Multiply area by price.
+>> $30 \times 12$ || Area times price. || M1
+>> $360$ dollars || Work it out. || A1
+~rule Multiplying by place value | $30 \times 12$
+~check Three hundred and sixty is ten times thirty six.
+= $360$ dollars
+?? 30*12==360
