@@ -13,6 +13,17 @@ How many solutions does $|3x + 2| + 5 = 1$ have?
 >> No solution || An absolute value is a distance, so it cannot be negative.
 ~skip rule: the right side is negative, so no cases exist
 ~check The left side of the first equation is always at least $5$, never $1$.
+@@mcq 6 | Least accurate
+A rod is exactly $50$ cm long. Which measurement is the least accurate?
+* $49.2$ cm :: It is $0.8$ cm away, the largest gap.
+- $50.5$ cm :: It is $0.5$ cm away. ::: Chose a reading above the true value without comparing the gaps.
+- $49.6$ cm :: It is $0.4$ cm away. ::: Chose a reading below the true value without comparing the gaps.
+- $50.1$ cm :: It is the closest of the four. ::: Picked the most accurate reading instead of the least.
+~plan The least accurate reading is the one farthest from the true value.
+>> $|49.2 - 50| = 0.8$ || Find each gap and pick the largest.
+~rule Measurement error | measured $49.2$, true $50$
+~check The other gaps are $0.5$, $0.4$ and $0.1$.
+?? 50-R(492,10)==R(8,10)
 @@frq 1 | On-level | A negative fraction
 (a) [2] Solve $2.5 - \dfrac23 t = -\dfrac32$.
 ~plan Move the decimal across first, then deal with the negative fraction.
@@ -103,6 +114,27 @@ The temperature in a fridge goes from a low of $1^\circ$C to a high of $6^\circ$
 ~check At $x = 6$ both sides are $7$.
 = $x = 6$ or $x = \dfrac43$
 ?? abs(2*6-5)==7 and abs(2*R(4,3)-5)==R(4,3)+1
+@@frq 6 | On-level | Two runners
+Mina runs $400$ m in $80$ s. Theo runs at $17$ km/h.
+
+(a) [3] Who is faster?
+~plan Put both speeds in kilometers per hour.
+>> $\dfrac{400}{80} = 5$ m/s || Find Mina's speed. || M1
+>> $5 \times \dfrac{3600}{1000} = 18$ km/h || Change to kilometers per hour. || M1
+~rule Conversion factor | $1$ h $= 3600$ s, $1$ km $= 1000$ m
+>> Mina, since $18 > 17$ || Compare the speeds. || A1
+~check Theo covers $400$ m in about $85$ s, which is slower than $80$ s.
+= Mina
+?? R(400,80)*R(3600,1000)==18
+(b) [2] A field measures $62$ m by $45$ m, each to two significant figures. Give its area to a sensible accuracy.
+~plan Multiply, then round to match the measurements.
+>> $62 \times 45 = 2790$ || Multiply the two lengths. || M1
+~rule Area of a rectangle | $62$ by $45$
+>> $2800$ m² || Round to two significant figures. || A1
+~rule Sensible accuracy | each length has $2$ significant figures
+~check The area must lie between $60 \times 40 = 2400$ and $70 \times 50 = 3500$.
+= $2800$ m²
+?? 62*45==2790
 @@frq 1,3 | Multistage | Number puzzle
 Half of a number, plus $4$, is equal to one third of the same number, plus $7$.
 (a) [3] Find the number.

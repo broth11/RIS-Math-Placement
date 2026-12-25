@@ -68,6 +68,24 @@ Two similar solids have surface areas of $18$ m² and $50$ m². The smaller soli
 ~rule Similar solids | heights grow by $\dfrac53$
 ~check From $6$ to $10$ is a factor of $\dfrac53$, and its square takes $18$ to $50$.
 ?? R(5,3)**2==R(50,18) and 6*R(5,3)==10
+@@mcq 5 | A drilled cube
+A cube with side $6$ cm has a round hole of radius $2$ cm drilled straight through it, from one face to the opposite face. The volume left, in cm³, is
+
+[[solid box 6 6 6 | w 6 cm | cyl 2 6 | r 2 cm | h 6 cm]]
+
+* $216 - 24\pi$ :: The cube holds $216$ and the hole takes $24\pi$.
+- $216 + 24\pi$ :: Drilling removes material. ::: Added the hole to the cube.
+- $216 - 12\pi$ :: Square the radius in the hole's volume. ::: Used the radius once where it must be squared.
+- $216 - 96\pi$ :: The radius is $2$, not $4$. ::: Used the diameter as the radius.
+~plan Find the cube, find the cylinder that was removed, and subtract.
+>> $6^3 = 216$ || Find the volume of the cube.
+~rule Box volume | $6$, $6$ and $6$
+>> $\pi (2)^2 (6) = 24\pi$ || Find the volume of the hole.
+~rule Cylinder volume | $r = 2$, $h = 6$
+>> $216 - 24\pi$ || Take the hole away.
+~rule Composite solid | a cube with a hole
+~check $24\pi$ is about $75$, so about $141$ cm³ is left, which is less than the cube.
+?? 6**3-4*6==216-24
 @@frq 1 | On-level | Water in a vase
 A vase is a cylinder with radius $6$ cm and height $20$ cm. It contains $1500$ cm³ of water.
 
@@ -166,6 +184,30 @@ A model of a statue is $12$ cm tall and has a mass of $400$ g. The statue is sim
 ~check The paint grows $25$ times, much less than the mass.
 = $200$ mL
 ?? 8*25==200
+@@frq 5 | On-level | A round tent
+A round tent is a cylinder with radius $3$ m and height $2$ m, with a cone of radius $3$ m and height $1.5$ m as its roof.
+
+[[solid cyl 3 2 | r 3 m | h 2 m | cone 3 1.5 | r 3 m | h 1.5 m]]
+
+(a) [3] Find the volume of air inside, to the nearest tenth of a cubic meter.
+~plan The walls and the roof are two solids, so add their volumes.
+>> $\pi (3)^2 (2) = 18\pi$ || Find the volume of the cylinder. || M1
+~rule Cylinder volume | $r = 3$, $h = 2$
+>> $\dfrac13 \pi (3)^2 (1.5) = 4.5\pi$ || Find the volume of the cone. || M1
+~rule Cone volume | $r = 3$, $h = 1.5$
+>> $22.5\pi \approx 70.7$ m³ || Add and round. || A1
+~rule Composite solid | a cylinder and a cone
+~check $22.5 \times 3.14$ is about $70.7$.
+= $70.7$ m³
+?? near(R(45,2)*pi,70.69)
+(b) [2] Each person needs $8$ m³ of air. What is the greatest number of people the tent can take?
+~plan Divide the air by the share for one person, then keep only whole people.
+>> $70.7 \div 8 = 8.8\ldots$ || Divide the volume by $8$. || M1
+~skip rule: this is a division
+>> $8$ people || Round down, since a ninth person would not have enough. || A1
+~check $8 \times 8 = 64$ fits and $9 \times 8 = 72$ does not.
+= $8$
+?? 8*8<22.5*pi<9*8
 @@frq 1,2 | Multistage | Selling juice
 A jug is a cylinder with radius $6$ cm. It contains juice to a height of $15$ cm. A seller pours the juice into cone-shaped cups, each with radius $4$ cm and height $9$ cm.
 

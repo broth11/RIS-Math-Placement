@@ -242,3 +242,103 @@ Solve each equation.
 ~check Both $|2 - 6|$ and $|10 - 6|$ are $4$.
 = $|x - 6| = 4$
 ?? abs(2-6)==abs(10-6)==4
+
+@@page 6 | Units and accuracy | Converting units and judging accuracy | 1 | Solving equations | C
+Change units with conversion factors, and give answers only as accurate as the measurements allow.
+@@mcq Key idea
+Which factor changes a length in inches into feet?
+* $\dfrac{1 \text{ ft}}{12 \text{ in}}$ :: Inches cancel and feet remain.
+- $\dfrac{12 \text{ in}}{1 \text{ ft}}$ :: Inches would not cancel. ::: Put the old unit on top, so it could not cancel.
+- $\dfrac{1 \text{ in}}{12 \text{ ft}}$ :: This is not equal to $1$. ::: Attached the $12$ to the wrong unit.
+- $\dfrac{12 \text{ ft}}{1 \text{ in}}$ :: $12$ feet is far longer than $1$ inch. ::: Swapped which unit is the larger.
+~plan The unit you want to remove must sit on the bottom.
+>> $x \text{ in} \times \dfrac{1 \text{ ft}}{12 \text{ in}} = \dfrac{x}{12} \text{ ft}$ || Multiply and cancel the inches.
+~rule Conversion factor | $12$ in $= 1$ ft
+~check $24$ inches becomes $2$ feet.
+?? R(24,12)==2
+@@mcq Most accurate
+A parcel weighs exactly $2$ kg. Which reading is the most accurate?
+* $1.996$ kg :: It is only $0.004$ kg away.
+- $2.01$ kg :: It is $0.01$ kg away. ::: Preferred a reading above the true value without comparing the gaps.
+- $1.9$ kg :: It is $0.1$ kg away. ::: Judged by how short the number is.
+- $2.1$ kg :: It is $0.1$ kg away. ::: Looked only at the whole number part.
+~plan Accuracy is about how close a reading is to the true value.
+>> $|1.996 - 2| = 0.004$ || Find the gap for each reading and pick the smallest.
+~rule Measurement error | measured $1.996$, true $2$
+~check The other gaps, $0.01$, $0.1$ and $0.1$, are all larger.
+?? 2-R(1996,1000)<R(1,100)
+@@mcq Area units
+How many square feet are in $3$ square yards? One yard is $3$ feet.
+* $27$ :: Each square yard is $3 \times 3 = 9$ square feet.
+- $9$ :: That is one square yard. ::: Converted a single square yard and forgot there are three.
+- $1$ :: Feet are smaller, so there are more of them. ::: Divided by $3$.
+- $36$ :: A square yard is $3$ ft by $3$ ft. ::: Used $12$ for each square yard.
+~plan A square unit converts twice, once for each direction.
+
+>> [[geo auto 130 130 | poly 0,0 3,0 3,3 0,3 | seg 1,0 1,3 | seg 2,0 2,3 | seg 0,1 3,1 | seg 0,2 3,2 | side 3,0 0,0 3 ft | side 3,3 3,0 3 ft]] || One square yard is 3 ft by 3 ft, so it holds 9 square feet.
+>> $1 \text{ yd}^2 = 3^2 = 9 \text{ ft}^2$ || Square the length factor.
+~rule Conversion factor | $1$ yd $= 3$ ft, used twice
+>> $3 \times 9 = 27$ || Multiply by the number of square yards.
+~check The picture of one square yard holds $9$ small squares.
+?? 3*3**2==27
+@@frq Basic | Change the unit
+(a) [2] Convert $56$ pints to gallons. There are $8$ pints in a gallon.
+~plan Use a factor that puts pints on the bottom so they cancel.
+>> $56 \text{ pt} \times \dfrac{1 \text{ gal}}{8 \text{ pt}}$ || Multiply by the conversion factor. || M1
+~rule Conversion factor | $8$ pt $= 1$ gal
+>> $7$ gallons || Divide $56$ by $8$. || A1
+~check $7 \times 8 = 56$ pints.
+= $7$ gallons
+?? R(56,8)==7
+(b) [2] Convert $90$ km/h to meters per second.
+~plan Two units change: kilometers to meters, and hours to seconds.
+>> $90 \times \dfrac{1000}{3600}$ || Multiply by $1000$ m per km and divide by $3600$ s per hour. || M1
+~rule Conversion factor | $1$ km $= 1000$ m, $1$ h $= 3600$ s
+>> $25$ m/s || Work it out. || A1
+~check $25$ m every second is $90\,000$ m in $3600$ s.
+= $25$ m/s
+?? R(90*1000,3600)==25
+@@frq On-level | Which is faster
+A cheetah runs at $30$ m/s. A car drives at $100$ km/h.
+
+(a) [3] Which is faster?
+~plan Two speeds can only be compared in the same unit.
+>> $30 \times 3600 = 108\,000$ m in an hour || Find the distance the cheetah covers in one hour. || M1
+~rule Conversion factor | $1$ h $= 3600$ s
+>> $108$ km/h || Change meters to kilometers. || M1
+~rule Conversion factor | $1$ km $= 1000$ m
+>> The cheetah, since $108 > 100$ || Compare the two speeds. || A1
+~check The car in m/s is about $27.8$, which is less than $30$.
+= The cheetah
+?? R(30*3600,1000)==108
+(b) [2] At $30$ m/s, how many kilometers are covered in $5$ minutes?
+~plan The speed is per second, so change the time to seconds first.
+>> $30 \times 300 = 9000$ m || Multiply the speed by $5 \times 60 = 300$ seconds. || M1
+~rule Conversion factor | $1$ min $= 60$ s
+>> $9$ km || Change meters to kilometers. || A1
+~check At $108$ km/h, one twelfth of an hour gives $9$ km.
+= $9$ km
+?? R(30*300,1000)==9
+@@frq Advanced | A sensible volume
+A box measures $7.3$ cm by $2.8$ cm by $4.1$ cm. Each length is given to two significant figures.
+
+[[solid box 7.3 4.1 2.8 | w 7.3 cm | d 4.1 cm | h 2.8 cm]]
+
+(a) [3] Find its volume to a sensible accuracy, and say why.
+~plan Multiply first, then round to match the measurements.
+>> $7.3 \times 2.8 \times 4.1 = 83.804$ || Multiply the three lengths. || M1
+~rule Box volume | $7.3$, $2.8$ and $4.1$
+>> $84$ cm³ || Round to two significant figures. || A1
+~rule Sensible accuracy | each length has $2$ significant figures
+>> The lengths are only known to two figures, so more figures would not be real || Give the reason. || R1
+~check $7 \times 3 \times 4 = 84$, a close estimate.
+= $84$ cm³
+?? abs(R(73,10)*R(28,10)*R(41,10)-84)<R(1,2)
+(b) [2] Write $84$ cm³ in cubic millimeters. There are $10$ mm in $1$ cm.
+~plan A cubic unit converts three times, once for each direction.
+>> $84 \times 10^3$ || Multiply by $10$ for each of the three directions. || M1
+~rule Conversion factor | $1$ cm $= 10$ mm, used three times
+>> $84\,000$ mm³ || Work it out. || A1
+~check Millimeter cubes are tiny, so there should be far more than $84$ of them.
+= $84\,000$ mm³
+?? 84*10**3==84000

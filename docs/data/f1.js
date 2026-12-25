@@ -2242,6 +2242,434 @@ window.UNITS.f1={
    ],
    "calc": false,
    "mai": false
+  },
+  {
+   "n": 6,
+   "title": "Units and accuracy",
+   "skills": "Converting units and judging accuracy",
+   "topic": "Solving equations",
+   "uses": [
+    1
+   ],
+   "goal": "Change units with conversion factors, and give answers only as accurate as the measurements allow.",
+   "blocks": [],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "f1-p6-m1",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Which factor changes a length in inches into feet?",
+     "opts": [
+      {
+       "t": "$\\dfrac{12 \\text{ in}}{1 \\text{ ft}}$",
+       "fb": "Inches would not cancel.",
+       "ok": false,
+       "y": "Put the old unit on top, so it could not cancel."
+      },
+      {
+       "t": "$\\dfrac{12 \\text{ ft}}{1 \\text{ in}}$",
+       "fb": "$12$ feet is far longer than $1$ inch.",
+       "ok": false,
+       "y": "Swapped which unit is the larger."
+      },
+      {
+       "t": "$\\dfrac{1 \\text{ in}}{12 \\text{ ft}}$",
+       "fb": "This is not equal to $1$.",
+       "ok": false,
+       "y": "Attached the $12$ to the wrong unit."
+      },
+      {
+       "t": "$\\dfrac{1 \\text{ ft}}{12 \\text{ in}}$",
+       "fb": "Inches cancel and feet remain.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "The unit you want to remove must sit on the bottom."
+      },
+      {
+       "w": "$x \\text{ in} \\times \\dfrac{1 \\text{ ft}}{12 \\text{ in}} = \\dfrac{x}{12} \\text{ ft}$",
+       "r": "Multiply and cancel the inches.",
+       "rules": [
+        [
+         "Conversion factor",
+         "$\\dfrac{\\text{an amount}}{\\text{the same amount in another unit}} = 1$",
+         "$12$ in $= 1$ ft"
+        ]
+       ],
+       "y": "Multiplying by $1$ changes the unit and not the size. Since $60$ min is $1$ h, $\\dfrac{60 \\text{ min}}{1 \\text{ h}} = 1$."
+      },
+      {
+       "k": "$24$ inches becomes $2$ feet."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f1-p6-m2",
+     "type": "mcq",
+     "kind": "Most accurate",
+     "stem": "A parcel weighs exactly $2$ kg. Which reading is the most accurate?",
+     "opts": [
+      {
+       "t": "$1.996$ kg",
+       "fb": "It is only $0.004$ kg away.",
+       "ok": true
+      },
+      {
+       "t": "$2.01$ kg",
+       "fb": "It is $0.01$ kg away.",
+       "ok": false,
+       "y": "Preferred a reading above the true value without comparing the gaps."
+      },
+      {
+       "t": "$1.9$ kg",
+       "fb": "It is $0.1$ kg away.",
+       "ok": false,
+       "y": "Judged by how short the number is."
+      },
+      {
+       "t": "$2.1$ kg",
+       "fb": "It is $0.1$ kg away.",
+       "ok": false,
+       "y": "Looked only at the whole number part."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Accuracy is about how close a reading is to the true value."
+      },
+      {
+       "w": "$|1.996 - 2| = 0.004$",
+       "r": "Find the gap for each reading and pick the smallest.",
+       "rules": [
+        [
+         "Measurement error",
+         "error $= |\\text{measured} - \\text{true}|$",
+         "measured $1.996$, true $2$"
+        ]
+       ],
+       "y": "The smaller the gap from the true value, the more accurate the measurement is."
+      },
+      {
+       "k": "The other gaps, $0.01$, $0.1$ and $0.1$, are all larger."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f1-p6-m3",
+     "type": "mcq",
+     "kind": "Area units",
+     "stem": "How many square feet are in $3$ square yards? One yard is $3$ feet.",
+     "opts": [
+      {
+       "t": "$27$",
+       "fb": "Each square yard is $3 \\times 3 = 9$ square feet.",
+       "ok": true
+      },
+      {
+       "t": "$1$",
+       "fb": "Feet are smaller, so there are more of them.",
+       "ok": false,
+       "y": "Divided by $3$."
+      },
+      {
+       "t": "$9$",
+       "fb": "That is one square yard.",
+       "ok": false,
+       "y": "Converted a single square yard and forgot there are three."
+      },
+      {
+       "t": "$36$",
+       "fb": "A square yard is $3$ ft by $3$ ft.",
+       "ok": false,
+       "y": "Used $12$ for each square yard."
+      }
+     ],
+     "sol": [
+      {
+       "p": "A square unit converts twice, once for each direction."
+      },
+      {
+       "f": "[[geo auto 130 130 | poly 0,0 3,0 3,3 0,3 | seg 1,0 1,3 | seg 2,0 2,3 | seg 0,1 3,1 | seg 0,2 3,2 | side 3,0 0,0 3 ft | side 3,3 3,0 3 ft]]",
+       "c": "One square yard is 3 ft by 3 ft, so it holds 9 square feet."
+      },
+      {
+       "w": "$1 \\text{ yd}^2 = 3^2 = 9 \\text{ ft}^2$",
+       "r": "Square the length factor.",
+       "rules": [
+        [
+         "Conversion factor",
+         "$\\dfrac{\\text{an amount}}{\\text{the same amount in another unit}} = 1$",
+         "$1$ yd $= 3$ ft, used twice"
+        ]
+       ],
+       "y": "Multiplying by $1$ changes the unit and not the size. Since $60$ min is $1$ h, $\\dfrac{60 \\text{ min}}{1 \\text{ h}} = 1$."
+      },
+      {
+       "w": "$3 \\times 9 = 27$",
+       "r": "Multiply by the number of square yards."
+      },
+      {
+       "k": "The picture of one square yard holds $9$ small squares."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f1-p6-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Change the unit",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Convert $56$ pints to gallons. There are $8$ pints in a gallon.",
+       "sol": [
+        {
+         "p": "Use a factor that puts pints on the bottom so they cancel."
+        },
+        {
+         "w": "$56 \\text{ pt} \\times \\dfrac{1 \\text{ gal}}{8 \\text{ pt}}$",
+         "r": "Multiply by the conversion factor.",
+         "m": "M1",
+         "rules": [
+          [
+           "Conversion factor",
+           "$\\dfrac{\\text{an amount}}{\\text{the same amount in another unit}} = 1$",
+           "$8$ pt $= 1$ gal"
+          ]
+         ],
+         "y": "Multiplying by $1$ changes the unit and not the size. Since $60$ min is $1$ h, $\\dfrac{60 \\text{ min}}{1 \\text{ h}} = 1$."
+        },
+        {
+         "w": "$7$ gallons",
+         "r": "Divide $56$ by $8$.",
+         "m": "A1"
+        },
+        {
+         "k": "$7 \\times 8 = 56$ pints."
+        }
+       ],
+       "ans": "$7$ gallons"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Convert $90$ km/h to meters per second.",
+       "sol": [
+        {
+         "p": "Two units change: kilometers to meters, and hours to seconds."
+        },
+        {
+         "w": "$90 \\times \\dfrac{1000}{3600}$",
+         "r": "Multiply by $1000$ m per km and divide by $3600$ s per hour.",
+         "m": "M1",
+         "rules": [
+          [
+           "Conversion factor",
+           "$\\dfrac{\\text{an amount}}{\\text{the same amount in another unit}} = 1$",
+           "$1$ km $= 1000$ m, $1$ h $= 3600$ s"
+          ]
+         ],
+         "y": "Multiplying by $1$ changes the unit and not the size. Since $60$ min is $1$ h, $\\dfrac{60 \\text{ min}}{1 \\text{ h}} = 1$."
+        },
+        {
+         "w": "$25$ m/s",
+         "r": "Work it out.",
+         "m": "A1"
+        },
+        {
+         "k": "$25$ m every second is $90\\,000$ m in $3600$ s."
+        }
+       ],
+       "ans": "$25$ m/s"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "f1-p6-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Which is faster",
+     "stem": "A cheetah runs at $30$ m/s. A car drives at $100$ km/h.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Which is faster?",
+       "sol": [
+        {
+         "p": "Two speeds can only be compared in the same unit."
+        },
+        {
+         "w": "$30 \\times 3600 = 108\\,000$ m in an hour",
+         "r": "Find the distance the cheetah covers in one hour.",
+         "m": "M1",
+         "rules": [
+          [
+           "Conversion factor",
+           "$\\dfrac{\\text{an amount}}{\\text{the same amount in another unit}} = 1$",
+           "$1$ h $= 3600$ s"
+          ]
+         ],
+         "y": "Multiplying by $1$ changes the unit and not the size. Since $60$ min is $1$ h, $\\dfrac{60 \\text{ min}}{1 \\text{ h}} = 1$."
+        },
+        {
+         "w": "$108$ km/h",
+         "r": "Change meters to kilometers.",
+         "m": "M1",
+         "rules": [
+          [
+           "Conversion factor",
+           "$\\dfrac{\\text{an amount}}{\\text{the same amount in another unit}} = 1$",
+           "$1$ km $= 1000$ m"
+          ]
+         ],
+         "y": "Multiplying by $1$ changes the unit and not the size. Since $60$ min is $1$ h, $\\dfrac{60 \\text{ min}}{1 \\text{ h}} = 1$."
+        },
+        {
+         "w": "The cheetah, since $108 > 100$",
+         "r": "Compare the two speeds.",
+         "m": "A1"
+        },
+        {
+         "k": "The car in m/s is about $27.8$, which is less than $30$."
+        }
+       ],
+       "ans": "The cheetah"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "At $30$ m/s, how many kilometers are covered in $5$ minutes?",
+       "sol": [
+        {
+         "p": "The speed is per second, so change the time to seconds first."
+        },
+        {
+         "w": "$30 \\times 300 = 9000$ m",
+         "r": "Multiply the speed by $5 \\times 60 = 300$ seconds.",
+         "m": "M1",
+         "rules": [
+          [
+           "Conversion factor",
+           "$\\dfrac{\\text{an amount}}{\\text{the same amount in another unit}} = 1$",
+           "$1$ min $= 60$ s"
+          ]
+         ],
+         "y": "Multiplying by $1$ changes the unit and not the size. Since $60$ min is $1$ h, $\\dfrac{60 \\text{ min}}{1 \\text{ h}} = 1$."
+        },
+        {
+         "w": "$9$ km",
+         "r": "Change meters to kilometers.",
+         "m": "A1"
+        },
+        {
+         "k": "At $108$ km/h, one twelfth of an hour gives $9$ km."
+        }
+       ],
+       "ans": "$9$ km"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "id": "f1-p6-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "A sensible volume",
+     "stem": "A box measures $7.3$ cm by $2.8$ cm by $4.1$ cm. Each length is given to two significant figures.\n\n[[solid box 7.3 4.1 2.8 | w 7.3 cm | d 4.1 cm | h 2.8 cm]]",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Find its volume to a sensible accuracy, and say why.",
+       "sol": [
+        {
+         "p": "Multiply first, then round to match the measurements."
+        },
+        {
+         "w": "$7.3 \\times 2.8 \\times 4.1 = 83.804$",
+         "r": "Multiply the three lengths.",
+         "m": "M1",
+         "rules": [
+          [
+           "Box volume",
+           "$V = \\text{length} \\times \\text{width} \\times \\text{height}$",
+           "$7.3$, $2.8$ and $4.1$"
+          ]
+         ],
+         "y": "One layer of unit cubes covers the base, and the height counts the layers."
+        },
+        {
+         "w": "$84$ cm³",
+         "r": "Round to two significant figures.",
+         "m": "A1",
+         "rules": [
+          [
+           "Sensible accuracy",
+           "give a product to the fewest significant figures among its measurements",
+           "each length has $2$ significant figures"
+          ]
+         ],
+         "y": "A measurement is only known to its last figure, so extra figures in the answer are not real."
+        },
+        {
+         "w": "The lengths are only known to two figures, so more figures would not be real",
+         "r": "Give the reason.",
+         "m": "R1"
+        },
+        {
+         "k": "$7 \\times 3 \\times 4 = 84$, a close estimate."
+        }
+       ],
+       "ans": "$84$ cm³"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Write $84$ cm³ in cubic millimeters. There are $10$ mm in $1$ cm.",
+       "sol": [
+        {
+         "p": "A cubic unit converts three times, once for each direction."
+        },
+        {
+         "w": "$84 \\times 10^3$",
+         "r": "Multiply by $10$ for each of the three directions.",
+         "m": "M1",
+         "rules": [
+          [
+           "Conversion factor",
+           "$\\dfrac{\\text{an amount}}{\\text{the same amount in another unit}} = 1$",
+           "$1$ cm $= 10$ mm, used three times"
+          ]
+         ],
+         "y": "Multiplying by $1$ changes the unit and not the size. Since $60$ min is $1$ h, $\\dfrac{60 \\text{ min}}{1 \\text{ h}} = 1$."
+        },
+        {
+         "w": "$84\\,000$ mm³",
+         "r": "Work it out.",
+         "m": "A1"
+        },
+        {
+         "k": "Millimeter cubes are tiny, so there should be far more than $84$ of them."
+        }
+       ],
+       "ans": "$84\\,000$ mm³"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "calc": true,
+   "mai": false
   }
  ],
  "set": [
@@ -2536,6 +2964,62 @@ window.UNITS.f1={
     5
    ],
    "calc": false
+  },
+  {
+   "id": "f1-a-s-m6",
+   "type": "mcq",
+   "kind": "Longest length",
+   "stem": "Which length is the longest?",
+   "opts": [
+    {
+     "t": "$1.5$ km",
+     "fb": "That is $1500$ m.",
+     "ok": true
+    },
+    {
+     "t": "$90\\,000$ cm",
+     "fb": "That is $900$ m.",
+     "ok": false,
+     "y": "Took the biggest number to be the biggest length."
+    },
+    {
+     "t": "$1400$ m",
+     "fb": "Compare with $1.5$ km in meters.",
+     "ok": false,
+     "y": "Compared the numbers without changing units."
+    },
+    {
+     "t": "$1\\,200\\,000$ mm",
+     "fb": "That is $1200$ m.",
+     "ok": false,
+     "y": "Took the biggest number to be the biggest length."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Write all four lengths in meters before comparing."
+    },
+    {
+     "w": "$1.5 \\text{ km} = 1500$ m",
+     "r": "Convert each length to meters.",
+     "rules": [
+      [
+       "Conversion factor",
+       "$\\dfrac{\\text{an amount}}{\\text{the same amount in another unit}} = 1$",
+       "$1$ km $= 1000$ m"
+      ]
+     ],
+     "y": "Multiplying by $1$ changes the unit and not the size. Since $60$ min is $1$ h, $\\dfrac{60 \\text{ min}}{1 \\text{ h}} = 1$."
+    },
+    {
+     "k": "The others are $1400$ m, $900$ m and $1200$ m, all shorter."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    6
+   ],
+   "calc": true
   },
   {
    "id": "f1-a-s-f1",
@@ -2933,6 +3417,105 @@ window.UNITS.f1={
   {
    "id": "f1-a-s-f6",
    "type": "frq",
+   "level": "On-level",
+   "title": "Filling a tank",
+   "stem": "A tap fills a tank at $12$ liters per minute. One cubic meter is $1000$ liters.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Write this rate in cubic meters per hour.",
+     "sol": [
+      {
+       "p": "Change the time unit and the volume unit one at a time."
+      },
+      {
+       "w": "$12 \\times 60 = 720$ L per hour",
+       "r": "Find the liters in one hour.",
+       "m": "M1",
+       "rules": [
+        [
+         "Conversion factor",
+         "$\\dfrac{\\text{an amount}}{\\text{the same amount in another unit}} = 1$",
+         "$1$ h $= 60$ min"
+        ]
+       ],
+       "y": "Multiplying by $1$ changes the unit and not the size. Since $60$ min is $1$ h, $\\dfrac{60 \\text{ min}}{1 \\text{ h}} = 1$."
+      },
+      {
+       "w": "$720 \\div 1000$",
+       "r": "Change liters to cubic meters.",
+       "m": "M1",
+       "rules": [
+        [
+         "Conversion factor",
+         "$\\dfrac{\\text{an amount}}{\\text{the same amount in another unit}} = 1$",
+         "$1$ m³ $= 1000$ L"
+        ]
+       ],
+       "y": "Multiplying by $1$ changes the unit and not the size. Since $60$ min is $1$ h, $\\dfrac{60 \\text{ min}}{1 \\text{ h}} = 1$."
+      },
+      {
+       "w": "$0.72$ m³ per hour",
+       "r": "Divide $720$ by $1000$.",
+       "m": "A1"
+      },
+      {
+       "k": "$0.72$ m³ is $720$ L, which is $12$ L in each of $60$ minutes."
+      }
+     ],
+     "ans": "$0.72$ m³ per hour"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "The tank measures $1.2$ m by $0.80$ m by $0.65$ m, each to two significant figures. Give its volume to a sensible accuracy.",
+     "sol": [
+      {
+       "p": "Multiply, then round to match the measurements."
+      },
+      {
+       "w": "$1.2 \\times 0.80 \\times 0.65 = 0.624$",
+       "r": "Multiply the three lengths.",
+       "m": "M1",
+       "rules": [
+        [
+         "Box volume",
+         "$V = \\text{length} \\times \\text{width} \\times \\text{height}$",
+         "$1.2$, $0.80$ and $0.65$"
+        ]
+       ],
+       "y": "One layer of unit cubes covers the base, and the height counts the layers."
+      },
+      {
+       "w": "$0.62$ m³",
+       "r": "Round to two significant figures.",
+       "m": "A1",
+       "rules": [
+        [
+         "Sensible accuracy",
+         "give a product to the fewest significant figures among its measurements",
+         "each length has $2$ significant figures"
+        ]
+       ],
+       "y": "A measurement is only known to its last figure, so extra figures in the answer are not real."
+      },
+      {
+       "k": "The base is close to $1$ m², and the height is a bit over $0.6$ m."
+      }
+     ],
+     "ans": "$0.62$ m³"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "f1-a-s-f7",
+   "type": "frq",
    "level": "Multistage",
    "title": "Trapezoid formula",
    "stem": "The area of a trapezoid is $A = \\dfrac{h(a + b)}{2}$.",
@@ -3020,7 +3603,7 @@ window.UNITS.f1={
    "calc": false
   },
   {
-   "id": "f1-a-s-f7",
+   "id": "f1-a-s-f8",
    "type": "frq",
    "level": "Multistage",
    "title": "Distances on a number line",
@@ -3413,6 +3996,62 @@ window.UNITS.f1={
    "calc": false
   },
   {
+   "id": "f1-b-s-m6",
+   "type": "mcq",
+   "kind": "Least accurate",
+   "stem": "A rod is exactly $50$ cm long. Which measurement is the least accurate?",
+   "opts": [
+    {
+     "t": "$49.2$ cm",
+     "fb": "It is $0.8$ cm away, the largest gap.",
+     "ok": true
+    },
+    {
+     "t": "$50.5$ cm",
+     "fb": "It is $0.5$ cm away.",
+     "ok": false,
+     "y": "Chose a reading above the true value without comparing the gaps."
+    },
+    {
+     "t": "$49.6$ cm",
+     "fb": "It is $0.4$ cm away.",
+     "ok": false,
+     "y": "Chose a reading below the true value without comparing the gaps."
+    },
+    {
+     "t": "$50.1$ cm",
+     "fb": "It is the closest of the four.",
+     "ok": false,
+     "y": "Picked the most accurate reading instead of the least."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The least accurate reading is the one farthest from the true value."
+    },
+    {
+     "w": "$|49.2 - 50| = 0.8$",
+     "r": "Find each gap and pick the largest.",
+     "rules": [
+      [
+       "Measurement error",
+       "error $= |\\text{measured} - \\text{true}|$",
+       "measured $49.2$, true $50$"
+      ]
+     ],
+     "y": "The smaller the gap from the true value, the more accurate the measurement is."
+    },
+    {
+     "k": "The other gaps are $0.5$, $0.4$ and $0.1$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    6
+   ],
+   "calc": true
+  },
+  {
    "id": "f1-b-s-f1",
    "type": "frq",
    "level": "On-level",
@@ -3781,6 +4420,97 @@ window.UNITS.f1={
   {
    "id": "f1-b-s-f6",
    "type": "frq",
+   "level": "On-level",
+   "title": "Two runners",
+   "stem": "Mina runs $400$ m in $80$ s. Theo runs at $17$ km/h.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Who is faster?",
+     "sol": [
+      {
+       "p": "Put both speeds in kilometers per hour."
+      },
+      {
+       "w": "$\\dfrac{400}{80} = 5$ m/s",
+       "r": "Find Mina's speed.",
+       "m": "M1"
+      },
+      {
+       "w": "$5 \\times \\dfrac{3600}{1000} = 18$ km/h",
+       "r": "Change to kilometers per hour.",
+       "m": "M1",
+       "rules": [
+        [
+         "Conversion factor",
+         "$\\dfrac{\\text{an amount}}{\\text{the same amount in another unit}} = 1$",
+         "$1$ h $= 3600$ s, $1$ km $= 1000$ m"
+        ]
+       ],
+       "y": "Multiplying by $1$ changes the unit and not the size. Since $60$ min is $1$ h, $\\dfrac{60 \\text{ min}}{1 \\text{ h}} = 1$."
+      },
+      {
+       "w": "Mina, since $18 > 17$",
+       "r": "Compare the speeds.",
+       "m": "A1"
+      },
+      {
+       "k": "Theo covers $400$ m in about $85$ s, which is slower than $80$ s."
+      }
+     ],
+     "ans": "Mina"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "A field measures $62$ m by $45$ m, each to two significant figures. Give its area to a sensible accuracy.",
+     "sol": [
+      {
+       "p": "Multiply, then round to match the measurements."
+      },
+      {
+       "w": "$62 \\times 45 = 2790$",
+       "r": "Multiply the two lengths.",
+       "m": "M1",
+       "rules": [
+        [
+         "Area of a rectangle",
+         "$A = lw$",
+         "$62$ by $45$"
+        ]
+       ],
+       "y": "The unit squares fit in $w$ rows of $l$ squares each."
+      },
+      {
+       "w": "$2800$ m²",
+       "r": "Round to two significant figures.",
+       "m": "A1",
+       "rules": [
+        [
+         "Sensible accuracy",
+         "give a product to the fewest significant figures among its measurements",
+         "each length has $2$ significant figures"
+        ]
+       ],
+       "y": "A measurement is only known to its last figure, so extra figures in the answer are not real."
+      },
+      {
+       "k": "The area must lie between $60 \\times 40 = 2400$ and $70 \\times 50 = 3500$."
+      }
+     ],
+     "ans": "$2800$ m²"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "f1-b-s-f7",
+   "type": "frq",
    "level": "Multistage",
    "title": "Number puzzle",
    "stem": "Half of a number, plus $4$, is equal to one third of the same number, plus $7$.",
@@ -3882,7 +4612,7 @@ window.UNITS.f1={
    "calc": false
   },
   {
-   "id": "f1-b-s-f7",
+   "id": "f1-b-s-f8",
    "type": "frq",
    "level": "Multistage",
    "title": "A temperature limit",

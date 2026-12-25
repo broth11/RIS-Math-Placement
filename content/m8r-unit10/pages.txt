@@ -160,3 +160,100 @@ A cell is $2.4 \times 10^{-5}$ m wide. A grain of sand is $6 \times 10^{-4}$ m w
 ~check Adding a small cell to a grain barely changes the grain's width.
 = $6.24 \times 10^{-4}$
 ?? near(6e-4+2.4e-5, 6.24e-4, 1e-9)
+
+@@page 4 | Operations in scientific notation | Adding, subtracting, multiplying and dividing in scientific notation | 1,2,3 | Exponents | NC
+Add, subtract, multiply and divide numbers written in scientific notation.
+@@mcq Key idea
+Before adding $4 \times 10^5$ and $3 \times 10^4$ in scientific notation, you should
+* write both with the same power of ten :: Then the front numbers count the same thing.
+- add the exponents :: That is the rule for multiplying. ::: Used a multiplication rule for a sum.
+- multiply the front numbers :: This is a sum, not a product. ::: Changed the operation.
+- add $4$ and $3$ and keep $10^5$ :: The two numbers have different sizes. ::: Added front numbers that stand for different place values.
+~plan Ask what the two front numbers are counting.
+>> $3 \times 10^4 = 0.3 \times 10^5$ || Rewrite the smaller number with the larger power.
+~rule Scientific notation | move the point one place
+~check In ordinary numbers the sum is $430\,000$, which is $4.3 \times 10^5$.
+?? 4*10**5+3*10**4==43*10**4
+@@mcq Divide
+What is $(6 \times 10^7) \div (2 \times 10^3)$?
+* $3 \times 10^4$ :: $6 \div 2 = 3$ and $7 - 3 = 4$.
+- $3 \times 10^{10}$ :: Subtract the exponents when dividing. ::: Added the exponents.
+- $4 \times 10^4$ :: Divide the front numbers. ::: Subtracted the front numbers.
+- $3 \times 10^{21}$ :: Exponents are not multiplied here. ::: Multiplied the exponents.
+~plan Deal with the front numbers and the powers of ten separately.
+>> $\dfrac62 \times \dfrac{10^7}{10^3}$ || Group the front numbers and the powers.
+>> $3 \times 10^4$ || Divide each group.
+~rule Quotient rule | $a = 10$, $m = 7$, $n = 3$
+~check $3 \times 10^4$ times $2 \times 10^3$ gives back $6 \times 10^7$.
+?? R(6*10**7,2*10**3)==3*10**4
+@@mcq Common mistake
+What is $(5 \times 10^4)(6 \times 10^3)$ in scientific notation?
+* $3 \times 10^8$ :: $30 \times 10^7 = 3 \times 10^8$.
+- $3 \times 10^7$ :: Moving the point changes the power. ::: Turned $30$ into $3$ and left the exponent alone.
+- $1.1 \times 10^8$ :: Multiply the front numbers. ::: Added the front numbers.
+- $3 \times 10^{12}$ :: Add the exponents when multiplying. ::: Multiplied the exponents.
+~plan Multiply in two groups, then check that the front number is below $10$.
+>> $(5 \times 6) \times (10^4 \times 10^3) = 30 \times 10^7$ || Group and multiply.
+~rule Product rule | $a = 10$, $m = 4$, $n = 3$
+>> $3 \times 10^8$ || Rewrite $30$ as $3 \times 10^1$.
+~rule Scientific notation | $1 \le a < 10$
+~check Six lots of fifty thousand thousands is three hundred million.
+?? 50000*6000==3*10**8
+@@frq Basic | Add and subtract
+(a) [2] Work out $(7.2 \times 10^5) + (3 \times 10^4)$ in scientific notation.
+~plan The powers differ, so make them match before adding.
+>> $7.2 \times 10^5 + 0.3 \times 10^5$ || Rewrite the second number with $10^5$. || M1
+~rule Scientific notation | $3 \times 10^4 = 0.3 \times 10^5$
+>> $7.5 \times 10^5$ || Add the front numbers. || A1
+~check $720\,000 + 30\,000 = 750\,000$.
+= $7.5 \times 10^5$
+?? 720000+30000==75*10**4
+(b) [2] Work out $(8 \times 10^{-3}) - (5 \times 10^{-4})$ in scientific notation.
+~plan Use the same power of ten for both, choosing the larger one, $10^{-3}$.
+>> $8 \times 10^{-3} - 0.5 \times 10^{-3}$ || Rewrite the second number with $10^{-3}$. || M1
+~rule Scientific notation | $5 \times 10^{-4} = 0.5 \times 10^{-3}$
+>> $7.5 \times 10^{-3}$ || Subtract the front numbers. || A1
+~check Eight thousandths less half a thousandth leaves seven and a half thousandths.
+= $7.5 \times 10^{-3}$
+?? R(8,1000)-R(5,10000)==R(75,10000)
+@@frq On-level | Multiply and divide
+(a) [3] Work out $(4.5 \times 10^6)(8 \times 10^{-2})$ in scientific notation.
+~plan Multiply the front numbers and the powers separately, then tidy the front number.
+>> $4.5 \times 8 = 36$ || Multiply the front numbers. || M1
+>> $10^6 \times 10^{-2} = 10^4$ || Add the exponents. || M1
+~rule Product rule | $m = 6$, $n = -2$
+>> $36 \times 10^4 = 3.6 \times 10^5$ || Write the front number below $10$. || A1
+~rule Scientific notation | $36 = 3.6 \times 10^1$
+~check Eight hundredths of $4.5$ million is $360$ thousand.
+= $3.6 \times 10^5$
+?? 4500000*R(8,100)==36*10**4
+(b) [2] Work out $(2.4 \times 10^{-5}) \div (8 \times 10^{-9})$ in scientific notation.
+~plan Divide the front numbers, subtract the exponents, and watch the double negative.
+>> $\dfrac{2.4}{8} \times 10^{-5 - (-9)} = 0.3 \times 10^4$ || Divide each group. || M1
+~rule Quotient rule | $m = -5$, $n = -9$
+>> $3 \times 10^3$ || Write the front number from $1$ to below $10$. || A1
+~rule Scientific notation | $0.3 = 3 \times 10^{-1}$
+~check $3 \times 10^3 \times 8 \times 10^{-9} = 24 \times 10^{-6}$, which is $2.4 \times 10^{-5}$.
+= $3 \times 10^3$
+?? R(24,10**6)/R(8,10**9)==3000
+@@frq Advanced | A lake and a pool
+A lake holds $4.8 \times 10^9$ liters of water. A swimming pool holds $2.5 \times 10^6$ liters.
+
+(a) [3] How many times as much water as the pool does the lake hold?
+~plan "How many times as much" asks for a division.
+>> $\dfrac{4.8 \times 10^9}{2.5 \times 10^6}$ || Divide the lake by the pool. || M1
+>> $1.92 \times 10^3$ || Divide the front numbers and subtract the exponents. || M1
+~rule Quotient rule | $m = 9$, $n = 6$
+>> $1920$ times || Write the number out. || A1
+~rule Scientific notation | three places to the right
+~check $1920 \times 2.5$ million is $4800$ million.
+= $1920$
+?? R(48*10**8,25*10**5)==1920
+(b) [2] $6 \times 10^7$ liters are drained from the lake. How much is left, in scientific notation?
+~plan Subtracting needs matching powers of ten.
+>> $4.8 \times 10^9 - 0.06 \times 10^9$ || Rewrite the drained amount with $10^9$. || M1
+~rule Scientific notation | $6 \times 10^7 = 0.06 \times 10^9$
+>> $4.74 \times 10^9$ L || Subtract the front numbers. || A1
+~check $4800$ million less $60$ million is $4740$ million.
+= $4.74 \times 10^9$ L
+?? 4800000000-60000000==474*10**7

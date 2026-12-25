@@ -1322,6 +1322,486 @@ window.UNITS.e8={
    ],
    "calc": true,
    "mai": false
+  },
+  {
+   "n": 5,
+   "title": "Volumes of composite solids",
+   "skills": "Volumes of composite solids",
+   "topic": "Volume",
+   "uses": [
+    1,
+    2,
+    3
+   ],
+   "goal": "Split a solid into simple solids, then add their volumes, or take away the volume of a hole.",
+   "blocks": [],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "e8-p5-m1",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "A solid is a cone sitting on top of a cylinder with the same radius. Its volume is\n\n[[solid cyl 3 4 | r r | h h | cone 3 3 | r r | h k]]",
+     "opts": [
+      {
+       "t": "the volume of a cylinder with the total height",
+       "fb": "A cone holds less than a cylinder.",
+       "ok": false,
+       "y": "Treated the pointed top as a full cylinder."
+      },
+      {
+       "t": "the cylinder volume times the cone volume",
+       "fb": "Volumes of parts are added.",
+       "ok": false,
+       "y": "Multiplied two volumes."
+      },
+      {
+       "t": "the cylinder volume minus the cone volume",
+       "fb": "The cone is added, not removed.",
+       "ok": false,
+       "y": "Subtracted a piece that adds space."
+      },
+      {
+       "t": "the cylinder volume plus the cone volume",
+       "fb": "The two parts fill separate space.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "Picture the two parts and ask whether each adds space or removes it."
+      },
+      {
+       "w": "Total $=$ cylinder $+$ cone",
+       "r": "Add the parts, because they do not overlap.",
+       "rules": [
+        [
+         "Composite solid",
+         "volume of the whole $=$ sum of its parts, with any hole taken away",
+         "a cylinder and a cone"
+        ]
+       ],
+       "y": "Parts that do not overlap fill the space once each."
+      },
+      {
+       "k": "The total must be larger than the cylinder alone."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "e8-p5-m2",
+     "type": "mcq",
+     "kind": "Silo",
+     "stem": "A silo is a cylinder with radius $3$ m and height $10$ m with a half sphere of radius $3$ m on top. Its volume is\n\n[[solid cyl 3 10 | r 3 m | h 10 m | hemi 3 | r 3 m]]",
+     "opts": [
+      {
+       "t": "$99\\pi$ m³",
+       "fb": "A half sphere is $\\dfrac23 \\pi r^3$.",
+       "ok": false,
+       "y": "Used one third in place of two thirds for the dome."
+      },
+      {
+       "t": "$126\\pi$ m³",
+       "fb": "Only half a sphere sits on top.",
+       "ok": false,
+       "y": "Added a whole sphere instead of half."
+      },
+      {
+       "t": "$72\\pi$ m³",
+       "fb": "The dome adds space.",
+       "ok": false,
+       "y": "Subtracted the dome from the cylinder."
+      },
+      {
+       "t": "$108\\pi$ m³",
+       "fb": "$90\\pi + 18\\pi = 108\\pi$.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "Find the volume of each part, then add."
+      },
+      {
+       "w": "$\\pi (3)^2 (10) = 90\\pi$",
+       "r": "Find the volume of the cylinder.",
+       "rules": [
+        [
+         "Cylinder volume",
+         "$V = \\pi r^2 h$",
+         "$r = 3$, $h = 10$"
+        ]
+       ],
+       "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
+      },
+      {
+       "w": "$\\dfrac23 \\pi (3)^3 = 18\\pi$",
+       "r": "Find the volume of the half sphere.",
+       "rules": [
+        [
+         "Hemisphere volume",
+         "$V = \\dfrac23 \\pi r^3$",
+         "$r = 3$"
+        ]
+       ],
+       "y": "A half sphere is half of $\\dfrac43 \\pi r^3$."
+      },
+      {
+       "w": "$90\\pi + 18\\pi = 108\\pi$ m³",
+       "r": "Add the two parts.",
+       "rules": [
+        [
+         "Composite solid",
+         "volume of the whole $=$ sum of its parts, with any hole taken away",
+         "a cylinder and a half sphere"
+        ]
+       ],
+       "y": "Parts that do not overlap fill the space once each."
+      },
+      {
+       "k": "The dome is much smaller than the cylinder, and $18\\pi$ is much smaller than $90\\pi$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "e8-p5-m3",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "A pipe is $20$ cm long, with outer radius $5$ cm and inner radius $4$ cm. The volume of the material is\n\n[[solid pipe 5 4 20 | R 5 cm | r 4 cm | h 20 cm]]",
+     "opts": [
+      {
+       "t": "$180\\pi$ cm³",
+       "fb": "$500\\pi - 320\\pi = 180\\pi$.",
+       "ok": true
+      },
+      {
+       "t": "$320\\pi$ cm³",
+       "fb": "That is the hole.",
+       "ok": false,
+       "y": "Found the space inside, not the material."
+      },
+      {
+       "t": "$20\\pi$ cm³",
+       "fb": "Square each radius before subtracting.",
+       "ok": false,
+       "y": "Subtracted the radii first and then squared."
+      },
+      {
+       "t": "$500\\pi$ cm³",
+       "fb": "That includes the empty middle.",
+       "ok": false,
+       "y": "Found the whole cylinder and left the hole in."
+      }
+     ],
+     "sol": [
+      {
+       "p": "The material is the large cylinder with the small cylinder taken out."
+      },
+      {
+       "w": "$\\pi (5)^2 (20) = 500\\pi$",
+       "r": "Find the volume of the outer cylinder.",
+       "rules": [
+        [
+         "Cylinder volume",
+         "$V = \\pi r^2 h$",
+         "$r = 5$, $h = 20$"
+        ]
+       ],
+       "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
+      },
+      {
+       "w": "$\\pi (4)^2 (20) = 320\\pi$",
+       "r": "Find the volume of the hole.",
+       "rules": [
+        [
+         "Cylinder volume",
+         "$V = \\pi r^2 h$",
+         "$r = 4$, $h = 20$"
+        ]
+       ],
+       "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
+      },
+      {
+       "w": "$500\\pi - 320\\pi = 180\\pi$ cm³",
+       "r": "Take the hole away.",
+       "rules": [
+        [
+         "Composite solid",
+         "volume of the whole $=$ sum of its parts, with any hole taken away",
+         "a cylinder with a hole"
+        ]
+       ],
+       "y": "Parts that do not overlap fill the space once each."
+      },
+      {
+       "k": "The ring at the end has area $25\\pi - 16\\pi = 9\\pi$, and $9\\pi \\times 20 = 180\\pi$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "e8-p5-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "A trophy base",
+     "stem": "A trophy base is a box $8$ cm by $8$ cm by $3$ cm with a square pyramid on top. The pyramid has base side $8$ cm and height $6$ cm.\n\n[[solid box 8 8 3 | w 8 cm | d 8 cm | h 3 cm | pyr 8 6 | h 6 cm]]",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Find the total volume.",
+       "sol": [
+        {
+         "p": "The solid is two shapes stacked, so find each volume and add."
+        },
+        {
+         "w": "$8 \\times 8 \\times 3 = 192$",
+         "r": "Find the volume of the box.",
+         "m": "M1",
+         "rules": [
+          [
+           "Box volume",
+           "$V = \\text{length} \\times \\text{width} \\times \\text{height}$",
+           "$8$, $8$ and $3$"
+          ]
+         ],
+         "y": "One layer of unit cubes covers the base, and the height counts the layers."
+        },
+        {
+         "w": "$\\dfrac13 (64)(6) = 128$",
+         "r": "Find the volume of the pyramid.",
+         "m": "M1",
+         "rules": [
+          [
+           "Pyramid volume",
+           "$V = \\dfrac13 \\times \\text{base area} \\times h$",
+           "base area $64$, height $6$"
+          ]
+         ],
+         "y": "Like a cone, a pyramid narrows to a point and holds a third of the prism with the same base and height."
+        },
+        {
+         "w": "$192 + 128 = 320$ cm³",
+         "r": "Add the two parts.",
+         "m": "A1",
+         "rules": [
+          [
+           "Composite solid",
+           "volume of the whole $=$ sum of its parts, with any hole taken away",
+           "a box and a pyramid"
+          ]
+         ],
+         "y": "Parts that do not overlap fill the space once each."
+        },
+        {
+         "k": "A box $9$ cm tall would hold $576$ cm³, and the pointed solid holds less."
+        }
+       ],
+       "ans": "$320$ cm³"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "What fraction of the total volume is the pyramid?",
+       "sol": [
+        {
+         "p": "A fraction of the total is the part divided by the whole."
+        },
+        {
+         "w": "$\\dfrac{128}{320}$",
+         "r": "Divide the pyramid volume by the total.",
+         "m": "M1"
+        },
+        {
+         "w": "$\\dfrac25$",
+         "r": "Divide top and bottom by $64$.",
+         "m": "A1"
+        },
+        {
+         "k": "$\\dfrac25$ of $320$ is $128$."
+        }
+       ],
+       "ans": "$\\dfrac25$"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "id": "e8-p5-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "A hollowed cylinder",
+     "stem": "A cylinder has radius $6$ cm and height $9$ cm. A cone with the same radius and height is cut out of it.\n\n[[solid cyl 6 9 | r 6 cm | h 9 cm | cone 6 9 | r 6 cm | h 9 cm]]",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Find the volume that is left. Give your answer in terms of $\\pi$.",
+       "sol": [
+        {
+         "p": "Cutting out removes space, so subtract the cone from the cylinder."
+        },
+        {
+         "w": "$\\pi (6)^2 (9) = 324\\pi$",
+         "r": "Find the volume of the cylinder.",
+         "m": "M1",
+         "rules": [
+          [
+           "Cylinder volume",
+           "$V = \\pi r^2 h$",
+           "$r = 6$, $h = 9$"
+          ]
+         ],
+         "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
+        },
+        {
+         "w": "$\\dfrac13 \\pi (6)^2 (9) = 108\\pi$",
+         "r": "Find the volume of the cone.",
+         "m": "M1",
+         "rules": [
+          [
+           "Cone volume",
+           "$V = \\dfrac13 \\pi r^2 h$",
+           "$r = 6$, $h = 9$"
+          ]
+         ],
+         "y": "Three full cones of water exactly fill the cylinder with the same base and height."
+        },
+        {
+         "w": "$324\\pi - 108\\pi = 216\\pi$ cm³",
+         "r": "Subtract the cone.",
+         "m": "A1",
+         "rules": [
+          [
+           "Composite solid",
+           "volume of the whole $=$ sum of its parts, with any hole taken away",
+           "a cylinder with a cone removed"
+          ]
+         ],
+         "y": "Parts that do not overlap fill the space once each."
+        },
+        {
+         "k": "A cone is one third of its cylinder, so two thirds of $324\\pi$ stays."
+        }
+       ],
+       "ans": "$216\\pi$ cm³"
+      },
+      {
+       "label": "b",
+       "marks": 1,
+       "text": "Write the volume to the nearest cubic centimeter.",
+       "sol": [
+        {
+         "p": "Use the calculator value of $\\pi$ and round once, at the end."
+        },
+        {
+         "w": "$216\\pi = 678.58\\ldots \\approx 679$ cm³",
+         "r": "Multiply and round.",
+         "m": "A1"
+        },
+        {
+         "k": "$216 \\times 3.14$ is about $678$."
+        }
+       ],
+       "ans": "$679$ cm³"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "e8-p5-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "A medicine capsule",
+     "stem": "A capsule is a cylinder with a half sphere on each end. Its total length is $18$ mm and its radius is $3$ mm.\n\n[[solid caps 3 18 | r 3 mm | l 18 mm]]",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Find its volume to the nearest tenth of a cubic millimeter.",
+       "sol": [
+        {
+         "p": "The two ends make one whole sphere. The cylinder is shorter than the total length."
+        },
+        {
+         "w": "$18 - 3 - 3 = 12$ mm",
+         "r": "Take a radius off each end to find the height of the cylinder.",
+         "m": "M1"
+        },
+        {
+         "w": "$\\pi (3)^2 (12) + \\dfrac43 \\pi (3)^3 = 108\\pi + 36\\pi$",
+         "r": "Add the cylinder to one whole sphere.",
+         "m": "M1",
+         "rules": [
+          [
+           "Cylinder volume",
+           "$V = \\pi r^2 h$",
+           "$r = 3$, $h = 12$"
+          ],
+          [
+           "Sphere volume",
+           "$V = \\dfrac43\\pi r^3$",
+           "$r = 3$"
+          ]
+         ],
+         "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$.\nA sphere fills two thirds of the cylinder that just holds it, and $\\tfrac23 \\cdot \\pi r^2 \\cdot 2r = \\tfrac43 \\pi r^3$."
+        },
+        {
+         "w": "$144\\pi \\approx 452.4$ mm³",
+         "r": "Add and round.",
+         "m": "A1"
+        },
+        {
+         "k": "A full cylinder $18$ mm long would hold $162\\pi$, a little more than $144\\pi$."
+        }
+       ],
+       "ans": "$452.4$ mm³"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "The radius is doubled and the total length stays $18$ mm. Find the new volume to the nearest tenth.",
+       "sol": [
+        {
+         "p": "Doubling the radius also changes the length of the straight part."
+        },
+        {
+         "w": "$\\pi (6)^2 (6) + \\dfrac43 \\pi (6)^3 = 216\\pi + 288\\pi$",
+         "r": "Use radius $6$ and cylinder height $18 - 12 = 6$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Cylinder volume",
+           "$V = \\pi r^2 h$",
+           "$r = 6$, $h = 6$"
+          ],
+          [
+           "Sphere volume",
+           "$V = \\dfrac43\\pi r^3$",
+           "$r = 6$"
+          ]
+         ],
+         "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$.\nA sphere fills two thirds of the cylinder that just holds it, and $\\tfrac23 \\cdot \\pi r^2 \\cdot 2r = \\tfrac43 \\pi r^3$."
+        },
+        {
+         "w": "$504\\pi \\approx 1583.4$ mm³",
+         "r": "Add and round.",
+         "m": "A1"
+        },
+        {
+         "k": "It is $3.5$ times the old volume, not $2$ times, because the radius is squared and cubed."
+        }
+       ],
+       "ans": "$1583.4$ mm³"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "calc": true,
+   "mai": false
   }
  ],
  "set": [
@@ -1633,6 +2113,86 @@ window.UNITS.e8={
    "marks": 1,
    "pages": [
     4
+   ],
+   "calc": true
+  },
+  {
+   "id": "e8-a-s-m5",
+   "type": "mcq",
+   "kind": "Cylinder and cone",
+   "stem": "A solid is a cylinder with radius $4$ cm and height $5$ cm with a cone of radius $4$ cm and height $3$ cm on top. Its volume is\n\n[[solid cyl 4 5 | r 4 cm | h 5 cm | cone 4 3 | r 4 cm | h 3 cm]]",
+   "opts": [
+    {
+     "t": "$104\\pi$ cm³",
+     "fb": "A cone is one third, not one half.",
+     "ok": false,
+     "y": "Used one half for the cone."
+    },
+    {
+     "t": "$128\\pi$ cm³",
+     "fb": "The cone holds one third of a cylinder.",
+     "ok": false,
+     "y": "Treated the cone as a second cylinder."
+    },
+    {
+     "t": "$64\\pi$ cm³",
+     "fb": "The cone adds space.",
+     "ok": false,
+     "y": "Subtracted the cone from the cylinder."
+    },
+    {
+     "t": "$96\\pi$ cm³",
+     "fb": "$80\\pi + 16\\pi = 96\\pi$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "Work out each part on its own, then add."
+    },
+    {
+     "w": "$\\pi (4)^2 (5) = 80\\pi$",
+     "r": "Find the volume of the cylinder.",
+     "rules": [
+      [
+       "Cylinder volume",
+       "$V = \\pi r^2 h$",
+       "$r = 4$, $h = 5$"
+      ]
+     ],
+     "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
+    },
+    {
+     "w": "$\\dfrac13 \\pi (4)^2 (3) = 16\\pi$",
+     "r": "Find the volume of the cone.",
+     "rules": [
+      [
+       "Cone volume",
+       "$V = \\dfrac13 \\pi r^2 h$",
+       "$r = 4$, $h = 3$"
+      ]
+     ],
+     "y": "Three full cones of water exactly fill the cylinder with the same base and height."
+    },
+    {
+     "w": "$80\\pi + 16\\pi = 96\\pi$ cm³",
+     "r": "Add the parts.",
+     "rules": [
+      [
+       "Composite solid",
+       "volume of the whole $=$ sum of its parts, with any hole taken away",
+       "a cylinder and a cone"
+      ]
+     ],
+     "y": "Parts that do not overlap fill the space once each."
+    },
+    {
+     "k": "The cone as a cylinder would be $48\\pi$, and a third of that is $16\\pi$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
    ],
    "calc": true
   },
@@ -2016,6 +2576,105 @@ window.UNITS.e8={
   {
    "id": "e8-a-s-f5",
    "type": "frq",
+   "level": "On-level",
+   "title": "A water tank",
+   "stem": "A water tank is a cylinder with radius $2$ m and height $5$ m, with a half sphere of radius $2$ m underneath.\n\n[[solid cyl 2 5 | r 2 m | h 5 m | hemi 2 | r 2 m]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the volume of the tank to the nearest tenth of a cubic meter.",
+     "sol": [
+      {
+       "p": "The tank is two solids joined, so add their volumes."
+      },
+      {
+       "w": "$\\pi (2)^2 (5) = 20\\pi$",
+       "r": "Find the volume of the cylinder.",
+       "m": "M1",
+       "rules": [
+        [
+         "Cylinder volume",
+         "$V = \\pi r^2 h$",
+         "$r = 2$, $h = 5$"
+        ]
+       ],
+       "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
+      },
+      {
+       "w": "$\\dfrac23 \\pi (2)^3 = \\dfrac{16\\pi}{3}$",
+       "r": "Find the volume of the half sphere.",
+       "m": "M1",
+       "rules": [
+        [
+         "Hemisphere volume",
+         "$V = \\dfrac23 \\pi r^3$",
+         "$r = 2$"
+        ]
+       ],
+       "y": "A half sphere is half of $\\dfrac43 \\pi r^3$."
+      },
+      {
+       "w": "$20\\pi + \\dfrac{16\\pi}{3} = \\dfrac{76\\pi}{3} \\approx 79.6$ m³",
+       "r": "Add and round.",
+       "m": "A1",
+       "rules": [
+        [
+         "Composite solid",
+         "volume of the whole $=$ sum of its parts, with any hole taken away",
+         "a cylinder and a half sphere"
+        ]
+       ],
+       "y": "Parts that do not overlap fill the space once each."
+      },
+      {
+       "k": "A cylinder $6.33$ m tall with radius $2$ m holds the same amount."
+      }
+     ],
+     "ans": "$79.6$ m³"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "One cubic meter is $1000$ liters. How many liters does the tank hold, to the nearest thousand?",
+     "sol": [
+      {
+       "p": "Each cubic meter is worth $1000$ liters, so multiply."
+      },
+      {
+       "w": "$\\dfrac{76\\pi}{3} \\times 1000 \\approx 79\\,587$",
+       "r": "Multiply the unrounded volume by $1000$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Conversion factor",
+         "$\\dfrac{\\text{an amount}}{\\text{the same amount in another unit}} = 1$",
+         "$\\dfrac{1000 \\text{ L}}{1 \\text{ m}^3}$"
+        ]
+       ],
+       "y": "Multiplying by $1$ changes the unit and not the size. Since $60$ min is $1$ h, $\\dfrac{60 \\text{ min}}{1 \\text{ h}} = 1$."
+      },
+      {
+       "w": "$80\\,000$ L",
+       "r": "Round to the nearest thousand.",
+       "m": "A1"
+      },
+      {
+       "k": "$80$ m³ would be $80\\,000$ L, and the tank is just under $80$ m³."
+      }
+     ],
+     "ans": "$80\\,000$ L"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "e8-a-s-f6",
+   "type": "frq",
    "level": "Multistage",
    "title": "Popcorn",
    "stem": "A cinema sells popcorn in two containers, both filled level with the top. A cylinder tub with radius $8$ cm and height $15$ cm costs $120$ baht. A cone with radius $10$ cm and height $24$ cm costs $90$ baht.\n\n[[solid cyl 8 15 | r 8 cm | h 15 cm | cap 120 baht | cone 10 24 | tip down | r 10 cm | h 24 cm | cap 90 baht]]",
@@ -2143,7 +2802,7 @@ window.UNITS.e8={
    "calc": true
   },
   {
-   "id": "e8-a-s-f6",
+   "id": "e8-a-s-f7",
    "type": "frq",
    "level": "Multistage",
    "title": "Will it overflow?",
@@ -2246,7 +2905,7 @@ window.UNITS.e8={
    "calc": true
   },
   {
-   "id": "e8-a-s-f7",
+   "id": "e8-a-s-f8",
    "type": "frq",
    "level": "Multistage",
    "title": "Two cans of paint",
@@ -2699,6 +3358,86 @@ window.UNITS.e8={
    "calc": true
   },
   {
+   "id": "e8-b-s-m5",
+   "type": "mcq",
+   "kind": "A drilled cube",
+   "stem": "A cube with side $6$ cm has a round hole of radius $2$ cm drilled straight through it, from one face to the opposite face. The volume left, in cm³, is\n\n[[solid box 6 6 6 | w 6 cm | cyl 2 6 | r 2 cm | h 6 cm]]",
+   "opts": [
+    {
+     "t": "$216 - 12\\pi$",
+     "fb": "Square the radius in the hole's volume.",
+     "ok": false,
+     "y": "Used the radius once where it must be squared."
+    },
+    {
+     "t": "$216 - 24\\pi$",
+     "fb": "The cube holds $216$ and the hole takes $24\\pi$.",
+     "ok": true
+    },
+    {
+     "t": "$216 - 96\\pi$",
+     "fb": "The radius is $2$, not $4$.",
+     "ok": false,
+     "y": "Used the diameter as the radius."
+    },
+    {
+     "t": "$216 + 24\\pi$",
+     "fb": "Drilling removes material.",
+     "ok": false,
+     "y": "Added the hole to the cube."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Find the cube, find the cylinder that was removed, and subtract."
+    },
+    {
+     "w": "$6^3 = 216$",
+     "r": "Find the volume of the cube.",
+     "rules": [
+      [
+       "Box volume",
+       "$V = \\text{length} \\times \\text{width} \\times \\text{height}$",
+       "$6$, $6$ and $6$"
+      ]
+     ],
+     "y": "One layer of unit cubes covers the base, and the height counts the layers."
+    },
+    {
+     "w": "$\\pi (2)^2 (6) = 24\\pi$",
+     "r": "Find the volume of the hole.",
+     "rules": [
+      [
+       "Cylinder volume",
+       "$V = \\pi r^2 h$",
+       "$r = 2$, $h = 6$"
+      ]
+     ],
+     "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
+    },
+    {
+     "w": "$216 - 24\\pi$",
+     "r": "Take the hole away.",
+     "rules": [
+      [
+       "Composite solid",
+       "volume of the whole $=$ sum of its parts, with any hole taken away",
+       "a cube with a hole"
+      ]
+     ],
+     "y": "Parts that do not overlap fill the space once each."
+    },
+    {
+     "k": "$24\\pi$ is about $75$, so about $141$ cm³ is left, which is less than the cube."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
    "id": "e8-b-s-f1",
    "type": "frq",
    "level": "On-level",
@@ -3059,6 +3798,97 @@ window.UNITS.e8={
   {
    "id": "e8-b-s-f5",
    "type": "frq",
+   "level": "On-level",
+   "title": "A round tent",
+   "stem": "A round tent is a cylinder with radius $3$ m and height $2$ m, with a cone of radius $3$ m and height $1.5$ m as its roof.\n\n[[solid cyl 3 2 | r 3 m | h 2 m | cone 3 1.5 | r 3 m | h 1.5 m]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the volume of air inside, to the nearest tenth of a cubic meter.",
+     "sol": [
+      {
+       "p": "The walls and the roof are two solids, so add their volumes."
+      },
+      {
+       "w": "$\\pi (3)^2 (2) = 18\\pi$",
+       "r": "Find the volume of the cylinder.",
+       "m": "M1",
+       "rules": [
+        [
+         "Cylinder volume",
+         "$V = \\pi r^2 h$",
+         "$r = 3$, $h = 2$"
+        ]
+       ],
+       "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
+      },
+      {
+       "w": "$\\dfrac13 \\pi (3)^2 (1.5) = 4.5\\pi$",
+       "r": "Find the volume of the cone.",
+       "m": "M1",
+       "rules": [
+        [
+         "Cone volume",
+         "$V = \\dfrac13 \\pi r^2 h$",
+         "$r = 3$, $h = 1.5$"
+        ]
+       ],
+       "y": "Three full cones of water exactly fill the cylinder with the same base and height."
+      },
+      {
+       "w": "$22.5\\pi \\approx 70.7$ m³",
+       "r": "Add and round.",
+       "m": "A1",
+       "rules": [
+        [
+         "Composite solid",
+         "volume of the whole $=$ sum of its parts, with any hole taken away",
+         "a cylinder and a cone"
+        ]
+       ],
+       "y": "Parts that do not overlap fill the space once each."
+      },
+      {
+       "k": "$22.5 \\times 3.14$ is about $70.7$."
+      }
+     ],
+     "ans": "$70.7$ m³"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Each person needs $8$ m³ of air. What is the greatest number of people the tent can take?",
+     "sol": [
+      {
+       "p": "Divide the air by the share for one person, then keep only whole people."
+      },
+      {
+       "w": "$70.7 \\div 8 = 8.8\\ldots$",
+       "r": "Divide the volume by $8$.",
+       "m": "M1"
+      },
+      {
+       "w": "$8$ people",
+       "r": "Round down, since a ninth person would not have enough.",
+       "m": "A1"
+      },
+      {
+       "k": "$8 \\times 8 = 64$ fits and $9 \\times 8 = 72$ does not."
+      }
+     ],
+     "ans": "$8$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "e8-b-s-f6",
+   "type": "frq",
    "level": "Multistage",
    "title": "Selling juice",
    "stem": "A jug is a cylinder with radius $6$ cm. It contains juice to a height of $15$ cm. A seller pours the juice into cone-shaped cups, each with radius $4$ cm and height $9$ cm.\n\n[[solid cyl 6 15 | r 6 cm | h 15 cm | cap jug | cone 4 9 | tip down | r 4 cm | h 9 cm | cap cup]]",
@@ -3165,7 +3995,7 @@ window.UNITS.e8={
    "calc": true
   },
   {
-   "id": "e8-b-s-f6",
+   "id": "e8-b-s-f7",
    "type": "frq",
    "level": "Multistage",
    "title": "Recasting metal",
@@ -3268,7 +4098,7 @@ window.UNITS.e8={
    "calc": true
   },
   {
-   "id": "e8-b-s-f7",
+   "id": "e8-b-s-f8",
    "type": "frq",
    "level": "Multistage",
    "title": "Two water tanks",

@@ -366,3 +366,8 @@ Root mean square error | $\text{RMSE} = \sqrt{\dfrac{\text{sum of the squared re
 Balancing an equation | if $a = b$, then $a + c = b + c$, and the same for subtracting | A balance stays level when the same weight is added to or taken from both sides.
 Rationalizing with a conjugate | multiply top and bottom by the conjugate: $(p + q)(p - q) = p^2 - q^2$ | The new factor equals $1$, so the value stays. The two middle terms cancel, which leaves only the squares, and squaring removes a square root.
 Compound interest | $A = P\left(1 + \dfrac{r}{n}\right)^{nt}$ | Each of the $n$ periods in a year adds the fraction $\dfrac{r}{n}$, so the amount is multiplied by $1 + \dfrac{r}{n}$ once in every period.
+Sets of numbers | natural numbers $1, 2, 3, \ldots$ are integers, and integers are rational | Integers add $0$ and the negatives, and rationals add the fractions, so a number in a smaller set is also in every larger one.
+Hemisphere volume | $V = \dfrac23 \pi r^3$ | A half sphere is half of $\dfrac43 \pi r^3$.
+Composite solid | volume of the whole $=$ sum of its parts, with any hole taken away | Parts that do not overlap fill the space once each.
+Measurement error | error $= |\text{measured} - \text{true}|$ | The smaller the gap from the true value, the more accurate the measurement is.
+Sensible accuracy | give a product to the fewest significant figures among its measurements | A measurement is only known to its last figure, so extra figures in the answer are not real.

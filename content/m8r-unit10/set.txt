@@ -11,6 +11,18 @@ Which is $5.2 \times 10^{-4}$ in standard form?
 ~rule Negative exponent | $10^{-4} = \dfrac{1}{10^4}$
 ~check Multiplying $0.00052$ by $10\,000$ brings back $5.2$.
 ?? abs(5.2e-4-0.00052)<1e-12
+@@mcq 4 | Divide by a small number
+What is $(9 \times 10^8) \div (3 \times 10^{-2})$?
+* $3 \times 10^{10}$ :: $9 \div 3 = 3$ and $8 - (-2) = 10$.
+- $3 \times 10^6$ :: Subtracting $-2$ adds $2$. ::: Added the negative exponent instead of subtracting it.
+- $3 \times 10^{-16}$ :: Exponents are subtracted. ::: Multiplied the exponents.
+- $6 \times 10^{10}$ :: Divide the front numbers. ::: Subtracted the front numbers.
+~plan Split into front numbers and powers of ten, and be careful with the negative exponent.
+>> $\dfrac93 \times 10^{8 - (-2)}$ || Divide the front numbers and subtract the exponents.
+~rule Quotient rule | $m = 8$, $n = -2$
+>> $3 \times 10^{10}$ || Simplify the exponent.
+~check Dividing by a small number gives a larger result, and $10^{10}$ is larger than $10^8$.
+?? R(9*10**8,1)/R(3,100)==3*10**10
 @@shared 1 | a-expp-f
 @@shared 2 | a-quot-f
 @@frq 3 | On-level | Write it in scientific notation
@@ -31,6 +43,25 @@ Which is $5.2 \times 10^{-4}$ in standard form?
 ~check The larger power wins even though $8.4$ is greater than $6.1$.
 = $6.1 \times 10^5$, by $5.26 \times 10^5$
 ?? 610000-84000==526000
+@@frq 4 | On-level | Two steps
+(a) [3] Work out $(3 \times 10^4)(5 \times 10^6) + 2 \times 10^{10}$ in scientific notation.
+~plan Do the multiplication first, then match the powers of ten to add.
+>> $15 \times 10^{10} = 1.5 \times 10^{11}$ || Multiply the first two numbers. || M1
+~rule Product rule | $m = 4$, $n = 6$
+>> $1.5 \times 10^{11} + 0.2 \times 10^{11}$ || Rewrite the last number with $10^{11}$. || M1
+~rule Scientific notation | $2 \times 10^{10} = 0.2 \times 10^{11}$
+>> $1.7 \times 10^{11}$ || Add the front numbers. || A1
+~check In billions this is $150 + 20 = 170$.
+= $1.7 \times 10^{11}$
+?? 30000*5000000+2*10**10==17*10**10
+(b) [2] Work out $(6.4 \times 10^{-2}) - (9 \times 10^{-3})$ in scientific notation.
+~plan Match the powers of ten before subtracting.
+>> $6.4 \times 10^{-2} - 0.9 \times 10^{-2}$ || Rewrite the second number with $10^{-2}$. || M1
+~rule Scientific notation | $9 \times 10^{-3} = 0.9 \times 10^{-2}$
+>> $5.5 \times 10^{-2}$ || Subtract the front numbers. || A1
+~check In thousandths this is $64 - 9 = 55$.
+= $5.5 \times 10^{-2}$
+?? R(64,1000)-R(9,1000)==R(55,1000)
 @@frq 1,2 | Multistage | Cubes of powers
 A cube has edges of $2^4$ mm.
 

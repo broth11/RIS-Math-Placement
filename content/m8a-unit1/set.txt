@@ -18,6 +18,17 @@ The solutions of an equation are shown on the number line. The equation is
 ~rule Distance on a number line | $c = 3$
 ~check The left point also works: $|-1 - 3| = 4$.
 ?? abs(-1-3)==4 and abs(7-3)==4
+@@mcq 6 | Longest length
+Which length is the longest?
+* $1.5$ km :: That is $1500$ m.
+- $1400$ m :: Compare with $1.5$ km in meters. ::: Compared the numbers without changing units.
+- $90\,000$ cm :: That is $900$ m. ::: Took the biggest number to be the biggest length.
+- $1\,200\,000$ mm :: That is $1200$ m. ::: Took the biggest number to be the biggest length.
+~plan Write all four lengths in meters before comparing.
+>> $1.5 \text{ km} = 1500$ m || Convert each length to meters.
+~rule Conversion factor | $1$ km $= 1000$ m
+~check The others are $1400$ m, $900$ m and $1200$ m, all shorter.
+?? max(1500,1400,R(90000,100),R(1200000,1000))==1500
 @@frq 1 | On-level | A fraction coefficient
 (a) [2] Solve $\dfrac34 x - \dfrac52 = 2$.
 ~plan Clear the fractions, or move the constant first and then multiply by a reciprocal.
@@ -108,6 +119,28 @@ The solutions of an equation are shown on the number line. The equation is
 ~check The middle of the two limits is $40$ mm.
 = $39.7$ mm and $40.3$ mm
 ?? abs(abs(39.7-40)-0.3)<1e-9
+@@frq 6 | On-level | Filling a tank
+A tap fills a tank at $12$ liters per minute. One cubic meter is $1000$ liters.
+
+(a) [3] Write this rate in cubic meters per hour.
+~plan Change the time unit and the volume unit one at a time.
+>> $12 \times 60 = 720$ L per hour || Find the liters in one hour. || M1
+~rule Conversion factor | $1$ h $= 60$ min
+>> $720 \div 1000$ || Change liters to cubic meters. || M1
+~rule Conversion factor | $1$ m³ $= 1000$ L
+>> $0.72$ m³ per hour || Divide $720$ by $1000$. || A1
+~check $0.72$ m³ is $720$ L, which is $12$ L in each of $60$ minutes.
+= $0.72$ m³ per hour
+?? R(12*60,1000)==R(72,100)
+(b) [2] The tank measures $1.2$ m by $0.80$ m by $0.65$ m, each to two significant figures. Give its volume to a sensible accuracy.
+~plan Multiply, then round to match the measurements.
+>> $1.2 \times 0.80 \times 0.65 = 0.624$ || Multiply the three lengths. || M1
+~rule Box volume | $1.2$, $0.80$ and $0.65$
+>> $0.62$ m³ || Round to two significant figures. || A1
+~rule Sensible accuracy | each length has $2$ significant figures
+~check The base is close to $1$ m², and the height is a bit over $0.6$ m.
+= $0.62$ m³
+?? R(12,10)*R(8,10)*R(65,100)==R(624,1000)
 @@frq 2,4 | Multistage | Trapezoid formula
 The area of a trapezoid is $A = \dfrac{h(a + b)}{2}$.
 (a) [3] Solve the formula for $a$.

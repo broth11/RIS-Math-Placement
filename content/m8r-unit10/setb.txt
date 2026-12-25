@@ -11,6 +11,19 @@ Which number is written in scientific notation?
 ~rule Scientific notation | $a = 7.04$ and $n = 6$
 ~check It stands for $7\,040\,000$.
 ?? 1<=7.04<10
+@@mcq 4 | Missing factor
+Which number, multiplied by $4 \times 10^3$, gives $2 \times 10^9$?
+* $5 \times 10^5$ :: $(4 \times 10^3)(5 \times 10^5) = 20 \times 10^8 = 2 \times 10^9$.
+- $5 \times 10^6$ :: Moving the point changes the power. ::: Wrote $0.5$ as $5$ and left the exponent alone.
+- $8 \times 10^{12}$ :: That multiplies the two given numbers. ::: Multiplied where the question needs a division.
+- $2 \times 10^{-6}$ :: Divide the result by the known factor. ::: Divided the two numbers in the wrong order.
+~plan A missing factor is found by dividing the result by the factor you know.
+>> $\dfrac{2 \times 10^9}{4 \times 10^3} = 0.5 \times 10^6$ || Divide the front numbers and subtract the exponents.
+~rule Quotient rule | $m = 9$, $n = 3$
+>> $5 \times 10^5$ || Write the front number from $1$ to below $10$.
+~rule Scientific notation | $0.5 = 5 \times 10^{-1}$
+~check $4 \times 5 = 20$ and $10^3 \times 10^5 = 10^8$, so the product is $2 \times 10^9$.
+?? 4*10**3*5*10**5==2*10**9
 @@shared 1 | b-expp-f
 @@shared 2 | b-quot-f
 @@frq 3 | On-level | Small lengths
@@ -30,6 +43,27 @@ Which number is written in scientific notation?
 ~check Adding $0.000015$ to $0.000075$ gives $0.00009$.
 = the hair, by $1.5 \times 10^{-5}$ m
 ?? abs(9e-5-7.5e-5-1.5e-5)<1e-12
+@@frq 4 | On-level | Servers and a cloud
+A company has $2.5 \times 10^3$ servers, and each stores $8 \times 10^{12}$ bytes. It also stores $4 \times 10^{15}$ bytes in a cloud.
+
+(a) [3] How many bytes does the company store in total?
+~plan Multiply to find what the servers hold, then add the cloud.
+>> $(8 \times 10^{12})(2.5 \times 10^3) = 2 \times 10^{16}$ || Find the total on the servers. || M1
+~rule Product rule | $m = 12$, $n = 3$
+>> $2 \times 10^{16} + 0.4 \times 10^{16}$ || Rewrite the cloud amount with $10^{16}$. || M1
+~rule Scientific notation | $4 \times 10^{15} = 0.4 \times 10^{16}$
+>> $2.4 \times 10^{16}$ bytes || Add. || A1
+~check In units of $10^{15}$ this is $20 + 4 = 24$.
+= $2.4 \times 10^{16}$ bytes
+?? 8*10**12*2500+4*10**15==24*10**15
+(b) [2] How many more bytes are on the servers than in the cloud?
+~plan "How many more" asks for a difference.
+>> $2 \times 10^{16} - 0.4 \times 10^{16}$ || Subtract with matching powers. || M1
+~rule Scientific notation | both written with $10^{16}$
+>> $1.6 \times 10^{16}$ bytes || Subtract the front numbers. || A1
+~check Adding the cloud's $0.4 \times 10^{16}$ back gives $2 \times 10^{16}$.
+= $1.6 \times 10^{16}$ bytes
+?? 2*10**16-4*10**15==16*10**15
 @@frq 1,2 | Multistage | Paper folding
 A sheet of paper is folded in half again and again. After $n$ folds there are $2^n$ layers.
 (a) [2] How many times as many layers are there after $9$ folds as after $5$ folds?

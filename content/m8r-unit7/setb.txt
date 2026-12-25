@@ -12,6 +12,17 @@ Which number is irrational?
 ?? sqrt(8).is_irrational==True
 @@shared 3 | b-pyth-m
 @@shared 4 | b-use-m
+@@mcq 5 | Always true
+Which statement is true?
+* Every integer is a rational number :: Any integer $n$ equals $\dfrac n1$.
+- Every rational number is an integer :: $\dfrac12$ is rational and not an integer. ::: Read the link between the sets backwards.
+- Every square root is irrational :: $\sqrt9 = 3$. ::: Forgot the perfect squares.
+- Zero is a natural number :: Natural numbers start at $1$. ::: Counted zero as a counting number.
+~plan Test each statement by looking for one number that breaks it.
+>> $n = \dfrac n1$ || Write an integer as a ratio of integers.
+~rule Rational number | $p = n$, $q = 1$
+~check For example $-5 = \dfrac{-5}{1}$, and the same works for any integer.
+?? R(-5,1)==-5
 @@shared 1 | b-root-f
 @@frq 2 | On-level | Between two integers
 A square tile has an area of $150$ cm².
@@ -35,6 +46,25 @@ A square tile has an area of $150$ cm².
 ?? abs(sqrt(150)-12.2)<0.05
 @@shared 3 | b-pyth-f
 @@shared 4 | b-use-f
+@@frq 5 | On-level | Sides and ribbons
+(a) [2] A square has area $81$ cm². List every set (natural, integer, rational, irrational) that contains its side length in centimeters.
+~plan Find the side first, then name the sets that contain it.
+>> $\sqrt{81} = 9$ || Take the square root of the area. || M1
+~rule Meaning of an nth root | $9^2 = 81$
+>> Natural, integer and rational || A counting number is also in the larger sets. || A1
+~rule Sets of numbers | $9$ is natural
+~check A $9$ by $9$ square covers $81$ cm².
+= Natural, integer, rational
+?? sqrt(81)==9
+(b) [3] A ribbon is $3.\overline{2}$ m long. Write its length as a mixed number of meters.
+~plan One digit repeats, so compare $10x$ with $x$.
+>> $x = 3.222\ldots$ and $10x = 32.222\ldots$ || Move the decimal point one place. || M1
+~rule Repeating decimal | the block $2$ has $n = 1$
+>> $9x = 29$ || Subtract the first equation from the second. || M1
+>> $x = \dfrac{29}{9} = 3\dfrac29$ m || Divide by $9$ and write a mixed number. || A1
+~check $2 \div 9 = 0.222\ldots$, so $3\dfrac29 = 3.222\ldots$
+= $3\dfrac29$ m
+?? 3+R(2,9)==R(29,9)
 @@frq 3,1 | Multistage | An isosceles roof
 A roof is an isosceles triangle with base $16$ m and two equal sides of $10$ m.
 

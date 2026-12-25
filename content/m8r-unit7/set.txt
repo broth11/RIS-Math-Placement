@@ -17,6 +17,19 @@ Which is closest to $\sqrt{70}$?
 ?? abs(sqrt(70)-8.4)<0.1
 @@shared 3 | a-pyth-m
 @@shared 4 | a-use-m
+@@mcq 5 | Which set
+Which number is a natural number?
+* $\sqrt{49}$ :: $\sqrt{49} = 7$, a counting number.
+- $0$ :: Natural numbers start at $1$. ::: Counted zero as a counting number.
+- $-3$ :: Natural numbers are positive. ::: Mixed up natural numbers with integers.
+- $\dfrac{7}{2}$ :: This is $3.5$. ::: Accepted a number that is not whole.
+~plan Simplify each number and look for a counting number.
+>> $\sqrt{49} = 7$ || Take the square root.
+~rule Meaning of an nth root | $7^2 = 49$
+>> $7$ is natural || Match it to the counting numbers.
+~rule Sets of numbers | $7$ is one of $1, 2, 3, \ldots$
+~check You can count seven objects, but not $-3$ or $3.5$ of them.
+?? sqrt(49)==7
 @@shared 1 | a-root-f
 @@frq 2 | On-level | Order the numbers
 (a) [2] Estimate $\sqrt{45}$ to the nearest integer and then to the nearest tenth.
@@ -38,6 +51,25 @@ Which is closest to $\sqrt{70}$?
 ?? 6.5<sqrt(45)<6.75
 @@shared 3 | a-pyth-f
 @@shared 4 | a-use-f
+@@frq 5 | On-level | Sort and convert
+(a) [2] List every set (natural, integer, rational, irrational) that contains $-\dfrac{12}{4}$.
+~plan Simplify the fraction before naming its sets.
+>> $-\dfrac{12}{4} = -3$ || Divide $12$ by $4$ and keep the minus sign. || M1
+~skip rule: this is a division
+>> Integer and rational || A negative whole number is not natural. || A1
+~rule Sets of numbers | $-3$ is below $1$
+~check $-3 = \dfrac{-3}{1}$, a ratio of integers.
+= Integer, rational
+?? -R(12,4)==-3
+(b) [3] Write $1.\overline{3}$ as a mixed number.
+~plan One digit repeats, so compare $10x$ with $x$.
+>> $x = 1.333\ldots$ and $10x = 13.333\ldots$ || Move the decimal point one place. || M1
+~rule Repeating decimal | the block $3$ has $n = 1$
+>> $9x = 12$ || Subtract the first equation from the second. || M1
+>> $x = \dfrac{12}{9} = 1\dfrac13$ || Divide by $9$ and simplify. || A1
+~check Three lots of $0.333\ldots$ make one whole, so this is one whole and one third.
+= $1\dfrac13$
+?? R(12,9)==1+R(1,3)
 @@frq 3,1 | Multistage | A square and its diagonal
 A square has an area of $72$ cm².
 

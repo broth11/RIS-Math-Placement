@@ -198,3 +198,100 @@ A box is $3$ cm by $4$ cm by $12$ cm.
 ~check All three edges at once give $9 + 16 + 144 = 169$.
 = $13$ cm
 ?? 25+144==169
+
+@@page 5 | Real numbers and repeating decimals | Classifying real numbers; writing repeating decimals as fractions | 1 | Roots and real numbers | NC
+Sort numbers into natural, integer, rational and irrational, and turn repeating decimals into fractions.
+@@mcq Smallest set
+Which is the smallest set that contains $-\sqrt{16}$?
+* Integers :: $-\sqrt{16} = -4$.
+- Natural numbers :: Natural numbers start at $1$. ::: Ignored the minus sign in front of the root.
+- Rational numbers :: True, but a smaller set also contains it. ::: Stopped at a set that is correct but not the smallest.
+- Irrational numbers :: $16$ is a perfect square. ::: Took any number with a root sign to be irrational.
+~plan Write the number as simply as you can before deciding where it belongs.
+>> $-\sqrt{16} = -4$ || Take the square root of $16$ and keep the minus sign.
+~rule Meaning of an nth root | $4^2 = 16$
+>> Integer, not natural || Place $-4$ in the smallest set that holds it.
+~rule Sets of numbers | $-4$ is below $1$
+~check $-4 = \dfrac{-4}{1}$, so it is also rational, as every integer is.
+?? -sqrt(16)==-4
+@@mcq Rational or not
+Which number is rational?
+* $9.\overline{63}$ :: A block that repeats makes a fraction.
+- $\dfrac{3\pi}{2}$ :: The digits of $\pi$ never end or repeat. ::: Took anything written with a fraction bar to be rational.
+- $\sqrt{12}$ :: $12$ is not a perfect square. ::: Treated every square root as rational.
+- $0.1010010001\ldots$ :: The groups keep growing, so no block repeats. ::: Took a visible pattern to be the same as a repeating block.
+~plan A rational number has a decimal that either stops or repeats one fixed block.
+>> $9.\overline{63} = 9.636363\ldots$ || Write out the decimal to see the block.
+~rule Rational number | the block $63$ repeats
+~check $106 \div 11 = 9.6363\ldots$, so the number is the fraction $\dfrac{106}{11}$.
+?? 9+R(63,99)==R(106,11)
+@@mcq Fraction from a decimal
+Which fraction equals $0.\overline{12}$?
+* $\dfrac{4}{33}$ :: $\dfrac{12}{99} = \dfrac{4}{33}$.
+- $\dfrac{3}{25}$ :: That is $0.12$, which stops. ::: Read the decimal as ending after two places.
+- $\dfrac{4}{3}$ :: That is larger than $1$. ::: Divided the block by $9$ instead of $99$.
+- $\dfrac{1}{12}$ :: That is $0.0833\ldots$ ::: Used the repeating block as a denominator.
+~plan The block has two digits, so move the point two places before subtracting.
+>> $100x - x = 12$ || Let $x = 0.1212\ldots$ and subtract it from $100x$.
+~rule Repeating decimal | the block $12$ has $n = 2$
+>> $x = \dfrac{12}{99} = \dfrac{4}{33}$ || Divide by $99$ and simplify.
+~check Long division of $4$ by $33$ gives the digits $12$ over and over.
+?? R(12,99)==R(4,33)
+@@frq Basic | Name the sets
+(a) [2] List every set (natural, integer, rational, irrational) that contains $\dfrac{18}{3}$.
+~plan Simplify first, because the way a number is written can hide what it is.
+>> $\dfrac{18}{3} = 6$ || Divide $18$ by $3$. || M1
+~skip rule: this is a division
+>> Natural, integer and rational || Name the smallest set, then every set that contains it. || A1
+~rule Sets of numbers | $6$ is natural
+~check $6 = \dfrac{6}{1}$ is a ratio of integers, so it cannot be irrational.
+= Natural, integer, rational
+?? R(18,3)==6
+(b) [2] Is $\sqrt{20}$ rational or irrational? Give a reason.
+~plan The square root of a whole number is rational only when the number is a perfect square.
+>> $4^2 = 16$ and $5^2 = 25$ || Look for a whole number whose square is $20$. || M1
+~rule Meaning of an nth root | $16 < 20 < 25$
+>> Irrational, because $20$ is not a perfect square || State the conclusion with its reason. || R1
+~rule Irrational number | $\sqrt{20} = 4.4721\ldots$
+~check $4.4721^2$ is very close to $20$ but not exactly $20$.
+= Irrational
+?? sqrt(20).is_irrational==True
+@@frq On-level | Repeating decimals
+(a) [3] Write $2.\overline{4}$ as a mixed number.
+~plan One digit repeats, so multiplying by $10$ lines up the endless tails.
+>> $x = 2.444\ldots$ and $10x = 24.444\ldots$ || Move the decimal point one place. || M1
+~rule Repeating decimal | the block $4$ has $n = 1$
+>> $9x = 22$ || Subtract the first equation from the second. || M1
+>> $x = \dfrac{22}{9} = 2\dfrac49$ || Divide by $9$ and write a mixed number. || A1
+~check The answer is between $2$ and $2.5$, just as $2.444\ldots$ is.
+= $2\dfrac49$
+?? 2+R(4,9)==R(22,9)
+(b) [2] Write $-0.\overline{45}$ as a fraction in simplest form.
+~plan Work with the positive decimal, then put the minus sign back.
+>> $x = 0.4545\ldots$, so $99x = 45$ || Subtract $x$ from $100x$. || M1
+~rule Repeating decimal | the block $45$ has $n = 2$
+>> $-\dfrac{45}{99} = -\dfrac{5}{11}$ || Simplify and attach the minus sign. || A1
+~skip rule: this simplifies the fraction
+~check A calculator shows $\dfrac{5}{11}$ as $0.454545\ldots$, with $45$ repeating.
+= $-\dfrac{5}{11}$
+?? R(45,99)==R(5,11)
+@@frq Advanced | A late repeat
+(a) [3] Write $0.1\overline{6}$ as a fraction in simplest form.
+~plan Only the $6$ repeats. Make two numbers whose digits after the point are all sixes.
+>> $10x = 1.666\ldots$ and $100x = 16.666\ldots$ || Let $x = 0.1666\ldots$, move the point past the $1$, then one place more. || M1
+~rule Repeating decimal | the block $6$ has $n = 1$
+~why Both numbers have the same endless tail of sixes, so subtracting removes it.
+>> $90x = 15$ || Subtract $10x$ from $100x$. || M1
+>> $x = \dfrac{15}{90} = \dfrac16$ || Divide by $90$ and simplify. || A1
+~check Halve $\dfrac13 = 0.333\ldots$ and you get $0.1666\ldots$, which matches.
+= $\dfrac16$
+?? R(15,90)==R(1,6)
+(b) [2] A student says the sum of two irrational numbers is always irrational. Give an example that shows this is false.
+~plan Look for two irrational numbers whose irrational parts cancel.
+>> $\sqrt2 + \left(-\sqrt2\right) = 0$ || Add an irrational number to its opposite. || M1
+~rule Irrational number | $\sqrt2$ and $-\sqrt2$
+>> $0$ is rational, so the claim is false || Say why the example breaks the claim. || R1
+~rule Rational number | $0 = \dfrac01$
+~check Other pairs work too: $(3 + \sqrt5) + (3 - \sqrt5) = 6$.
+= $\sqrt2 + \left(-\sqrt2\right) = 0$
+?? sqrt(2)+(-sqrt(2))==0

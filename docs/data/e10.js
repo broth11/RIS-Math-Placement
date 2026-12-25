@@ -1406,6 +1406,452 @@ window.UNITS.e10={
    ],
    "calc": true,
    "mai": false
+  },
+  {
+   "n": 4,
+   "title": "Operations in scientific notation",
+   "skills": "Adding, subtracting, multiplying and dividing in scientific notation",
+   "topic": "Exponents",
+   "uses": [
+    1,
+    2,
+    3
+   ],
+   "goal": "Add, subtract, multiply and divide numbers written in scientific notation.",
+   "blocks": [],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "e10-p4-m1",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Before adding $4 \\times 10^5$ and $3 \\times 10^4$ in scientific notation, you should",
+     "opts": [
+      {
+       "t": "multiply the front numbers",
+       "fb": "This is a sum, not a product.",
+       "ok": false,
+       "y": "Changed the operation."
+      },
+      {
+       "t": "add $4$ and $3$ and keep $10^5$",
+       "fb": "The two numbers have different sizes.",
+       "ok": false,
+       "y": "Added front numbers that stand for different place values."
+      },
+      {
+       "t": "add the exponents",
+       "fb": "That is the rule for multiplying.",
+       "ok": false,
+       "y": "Used a multiplication rule for a sum."
+      },
+      {
+       "t": "write both with the same power of ten",
+       "fb": "Then the front numbers count the same thing.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "Ask what the two front numbers are counting."
+      },
+      {
+       "w": "$3 \\times 10^4 = 0.3 \\times 10^5$",
+       "r": "Rewrite the smaller number with the larger power.",
+       "rules": [
+        [
+         "Scientific notation",
+         "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+         "move the point one place"
+        ]
+       ],
+       "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
+      },
+      {
+       "k": "In ordinary numbers the sum is $430\\,000$, which is $4.3 \\times 10^5$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "e10-p4-m2",
+     "type": "mcq",
+     "kind": "Divide",
+     "stem": "What is $(6 \\times 10^7) \\div (2 \\times 10^3)$?",
+     "opts": [
+      {
+       "t": "$4 \\times 10^4$",
+       "fb": "Divide the front numbers.",
+       "ok": false,
+       "y": "Subtracted the front numbers."
+      },
+      {
+       "t": "$3 \\times 10^{10}$",
+       "fb": "Subtract the exponents when dividing.",
+       "ok": false,
+       "y": "Added the exponents."
+      },
+      {
+       "t": "$3 \\times 10^{21}$",
+       "fb": "Exponents are not multiplied here.",
+       "ok": false,
+       "y": "Multiplied the exponents."
+      },
+      {
+       "t": "$3 \\times 10^4$",
+       "fb": "$6 \\div 2 = 3$ and $7 - 3 = 4$.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "Deal with the front numbers and the powers of ten separately."
+      },
+      {
+       "w": "$\\dfrac62 \\times \\dfrac{10^7}{10^3}$",
+       "r": "Group the front numbers and the powers."
+      },
+      {
+       "w": "$3 \\times 10^4$",
+       "r": "Divide each group.",
+       "rules": [
+        [
+         "Quotient rule",
+         "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+         "$a = 10$, $m = 7$, $n = 3$"
+        ]
+       ],
+       "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
+      },
+      {
+       "k": "$3 \\times 10^4$ times $2 \\times 10^3$ gives back $6 \\times 10^7$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "e10-p4-m3",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "What is $(5 \\times 10^4)(6 \\times 10^3)$ in scientific notation?",
+     "opts": [
+      {
+       "t": "$3 \\times 10^{12}$",
+       "fb": "Add the exponents when multiplying.",
+       "ok": false,
+       "y": "Multiplied the exponents."
+      },
+      {
+       "t": "$3 \\times 10^8$",
+       "fb": "$30 \\times 10^7 = 3 \\times 10^8$.",
+       "ok": true
+      },
+      {
+       "t": "$1.1 \\times 10^8$",
+       "fb": "Multiply the front numbers.",
+       "ok": false,
+       "y": "Added the front numbers."
+      },
+      {
+       "t": "$3 \\times 10^7$",
+       "fb": "Moving the point changes the power.",
+       "ok": false,
+       "y": "Turned $30$ into $3$ and left the exponent alone."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Multiply in two groups, then check that the front number is below $10$."
+      },
+      {
+       "w": "$(5 \\times 6) \\times (10^4 \\times 10^3) = 30 \\times 10^7$",
+       "r": "Group and multiply.",
+       "rules": [
+        [
+         "Product rule",
+         "$a^m \\cdot a^n = a^{m+n}$",
+         "$a = 10$, $m = 4$, $n = 3$"
+        ]
+       ],
+       "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
+      },
+      {
+       "w": "$3 \\times 10^8$",
+       "r": "Rewrite $30$ as $3 \\times 10^1$.",
+       "rules": [
+        [
+         "Scientific notation",
+         "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+         "$1 \\le a < 10$"
+        ]
+       ],
+       "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
+      },
+      {
+       "k": "Six lots of fifty thousand thousands is three hundred million."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "e10-p4-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Add and subtract",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Work out $(7.2 \\times 10^5) + (3 \\times 10^4)$ in scientific notation.",
+       "sol": [
+        {
+         "p": "The powers differ, so make them match before adding."
+        },
+        {
+         "w": "$7.2 \\times 10^5 + 0.3 \\times 10^5$",
+         "r": "Rewrite the second number with $10^5$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Scientific notation",
+           "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+           "$3 \\times 10^4 = 0.3 \\times 10^5$"
+          ]
+         ],
+         "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
+        },
+        {
+         "w": "$7.5 \\times 10^5$",
+         "r": "Add the front numbers.",
+         "m": "A1"
+        },
+        {
+         "k": "$720\\,000 + 30\\,000 = 750\\,000$."
+        }
+       ],
+       "ans": "$7.5 \\times 10^5$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Work out $(8 \\times 10^{-3}) - (5 \\times 10^{-4})$ in scientific notation.",
+       "sol": [
+        {
+         "p": "Use the same power of ten for both, choosing the larger one, $10^{-3}$."
+        },
+        {
+         "w": "$8 \\times 10^{-3} - 0.5 \\times 10^{-3}$",
+         "r": "Rewrite the second number with $10^{-3}$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Scientific notation",
+           "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+           "$5 \\times 10^{-4} = 0.5 \\times 10^{-3}$"
+          ]
+         ],
+         "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
+        },
+        {
+         "w": "$7.5 \\times 10^{-3}$",
+         "r": "Subtract the front numbers.",
+         "m": "A1"
+        },
+        {
+         "k": "Eight thousandths less half a thousandth leaves seven and a half thousandths."
+        }
+       ],
+       "ans": "$7.5 \\times 10^{-3}$"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "e10-p4-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Multiply and divide",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Work out $(4.5 \\times 10^6)(8 \\times 10^{-2})$ in scientific notation.",
+       "sol": [
+        {
+         "p": "Multiply the front numbers and the powers separately, then tidy the front number."
+        },
+        {
+         "w": "$4.5 \\times 8 = 36$",
+         "r": "Multiply the front numbers.",
+         "m": "M1"
+        },
+        {
+         "w": "$10^6 \\times 10^{-2} = 10^4$",
+         "r": "Add the exponents.",
+         "m": "M1",
+         "rules": [
+          [
+           "Product rule",
+           "$a^m \\cdot a^n = a^{m+n}$",
+           "$m = 6$, $n = -2$"
+          ]
+         ],
+         "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
+        },
+        {
+         "w": "$36 \\times 10^4 = 3.6 \\times 10^5$",
+         "r": "Write the front number below $10$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Scientific notation",
+           "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+           "$36 = 3.6 \\times 10^1$"
+          ]
+         ],
+         "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
+        },
+        {
+         "k": "Eight hundredths of $4.5$ million is $360$ thousand."
+        }
+       ],
+       "ans": "$3.6 \\times 10^5$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Work out $(2.4 \\times 10^{-5}) \\div (8 \\times 10^{-9})$ in scientific notation.",
+       "sol": [
+        {
+         "p": "Divide the front numbers, subtract the exponents, and watch the double negative."
+        },
+        {
+         "w": "$\\dfrac{2.4}{8} \\times 10^{-5 - (-9)} = 0.3 \\times 10^4$",
+         "r": "Divide each group.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quotient rule",
+           "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+           "$m = -5$, $n = -9$"
+          ]
+         ],
+         "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
+        },
+        {
+         "w": "$3 \\times 10^3$",
+         "r": "Write the front number from $1$ to below $10$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Scientific notation",
+           "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+           "$0.3 = 3 \\times 10^{-1}$"
+          ]
+         ],
+         "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
+        },
+        {
+         "k": "$3 \\times 10^3 \\times 8 \\times 10^{-9} = 24 \\times 10^{-6}$, which is $2.4 \\times 10^{-5}$."
+        }
+       ],
+       "ans": "$3 \\times 10^3$"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "id": "e10-p4-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "A lake and a pool",
+     "stem": "A lake holds $4.8 \\times 10^9$ liters of water. A swimming pool holds $2.5 \\times 10^6$ liters.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "How many times as much water as the pool does the lake hold?",
+       "sol": [
+        {
+         "p": "\"How many times as much\" asks for a division."
+        },
+        {
+         "w": "$\\dfrac{4.8 \\times 10^9}{2.5 \\times 10^6}$",
+         "r": "Divide the lake by the pool.",
+         "m": "M1"
+        },
+        {
+         "w": "$1.92 \\times 10^3$",
+         "r": "Divide the front numbers and subtract the exponents.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quotient rule",
+           "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+           "$m = 9$, $n = 6$"
+          ]
+         ],
+         "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
+        },
+        {
+         "w": "$1920$ times",
+         "r": "Write the number out.",
+         "m": "A1",
+         "rules": [
+          [
+           "Scientific notation",
+           "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+           "three places to the right"
+          ]
+         ],
+         "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
+        },
+        {
+         "k": "$1920 \\times 2.5$ million is $4800$ million."
+        }
+       ],
+       "ans": "$1920$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "$6 \\times 10^7$ liters are drained from the lake. How much is left, in scientific notation?",
+       "sol": [
+        {
+         "p": "Subtracting needs matching powers of ten."
+        },
+        {
+         "w": "$4.8 \\times 10^9 - 0.06 \\times 10^9$",
+         "r": "Rewrite the drained amount with $10^9$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Scientific notation",
+           "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+           "$6 \\times 10^7 = 0.06 \\times 10^9$"
+          ]
+         ],
+         "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
+        },
+        {
+         "w": "$4.74 \\times 10^9$ L",
+         "r": "Subtract the front numbers.",
+         "m": "A1"
+        },
+        {
+         "k": "$4800$ million less $60$ million is $4740$ million."
+        }
+       ],
+       "ans": "$4.74 \\times 10^9$ L"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "calc": false,
+   "mai": false
   }
  ],
  "set": [
@@ -1576,6 +2022,66 @@ window.UNITS.e10={
     3
    ],
    "calc": true
+  },
+  {
+   "id": "e10-a-s-m4",
+   "type": "mcq",
+   "kind": "Divide by a small number",
+   "stem": "What is $(9 \\times 10^8) \\div (3 \\times 10^{-2})$?",
+   "opts": [
+    {
+     "t": "$3 \\times 10^{-16}$",
+     "fb": "Exponents are subtracted.",
+     "ok": false,
+     "y": "Multiplied the exponents."
+    },
+    {
+     "t": "$3 \\times 10^6$",
+     "fb": "Subtracting $-2$ adds $2$.",
+     "ok": false,
+     "y": "Added the negative exponent instead of subtracting it."
+    },
+    {
+     "t": "$6 \\times 10^{10}$",
+     "fb": "Divide the front numbers.",
+     "ok": false,
+     "y": "Subtracted the front numbers."
+    },
+    {
+     "t": "$3 \\times 10^{10}$",
+     "fb": "$9 \\div 3 = 3$ and $8 - (-2) = 10$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "Split into front numbers and powers of ten, and be careful with the negative exponent."
+    },
+    {
+     "w": "$\\dfrac93 \\times 10^{8 - (-2)}$",
+     "r": "Divide the front numbers and subtract the exponents.",
+     "rules": [
+      [
+       "Quotient rule",
+       "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+       "$m = 8$, $n = -2$"
+      ]
+     ],
+     "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
+    },
+    {
+     "w": "$3 \\times 10^{10}$",
+     "r": "Simplify the exponent."
+    },
+    {
+     "k": "Dividing by a small number gives a larger result, and $10^{10}$ is larger than $10^8$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": false
   },
   {
    "id": "e10-a-s-f1",
@@ -1835,6 +2341,97 @@ window.UNITS.e10={
   {
    "id": "e10-a-s-f4",
    "type": "frq",
+   "level": "On-level",
+   "title": "Two steps",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Work out $(3 \\times 10^4)(5 \\times 10^6) + 2 \\times 10^{10}$ in scientific notation.",
+     "sol": [
+      {
+       "p": "Do the multiplication first, then match the powers of ten to add."
+      },
+      {
+       "w": "$15 \\times 10^{10} = 1.5 \\times 10^{11}$",
+       "r": "Multiply the first two numbers.",
+       "m": "M1",
+       "rules": [
+        [
+         "Product rule",
+         "$a^m \\cdot a^n = a^{m+n}$",
+         "$m = 4$, $n = 6$"
+        ]
+       ],
+       "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
+      },
+      {
+       "w": "$1.5 \\times 10^{11} + 0.2 \\times 10^{11}$",
+       "r": "Rewrite the last number with $10^{11}$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Scientific notation",
+         "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+         "$2 \\times 10^{10} = 0.2 \\times 10^{11}$"
+        ]
+       ],
+       "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
+      },
+      {
+       "w": "$1.7 \\times 10^{11}$",
+       "r": "Add the front numbers.",
+       "m": "A1"
+      },
+      {
+       "k": "In billions this is $150 + 20 = 170$."
+      }
+     ],
+     "ans": "$1.7 \\times 10^{11}$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Work out $(6.4 \\times 10^{-2}) - (9 \\times 10^{-3})$ in scientific notation.",
+     "sol": [
+      {
+       "p": "Match the powers of ten before subtracting."
+      },
+      {
+       "w": "$6.4 \\times 10^{-2} - 0.9 \\times 10^{-2}$",
+       "r": "Rewrite the second number with $10^{-2}$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Scientific notation",
+         "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+         "$9 \\times 10^{-3} = 0.9 \\times 10^{-2}$"
+        ]
+       ],
+       "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
+      },
+      {
+       "w": "$5.5 \\times 10^{-2}$",
+       "r": "Subtract the front numbers.",
+       "m": "A1"
+      },
+      {
+       "k": "In thousandths this is $64 - 9 = 55$."
+      }
+     ],
+     "ans": "$5.5 \\times 10^{-2}$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "e10-a-s-f5",
+   "type": "frq",
    "level": "Multistage",
    "title": "Cubes of powers",
    "stem": "A cube has edges of $2^4$ mm.\n\n[[solid box 3 3 3 | w 2⁴ mm]]",
@@ -1960,7 +2557,7 @@ window.UNITS.e10={
    "calc": false
   },
   {
-   "id": "e10-a-s-f5",
+   "id": "e10-a-s-f6",
    "type": "frq",
    "level": "Multistage",
    "title": "Distance of light",
@@ -2214,6 +2811,74 @@ window.UNITS.e10={
    "calc": true
   },
   {
+   "id": "e10-b-s-m4",
+   "type": "mcq",
+   "kind": "Missing factor",
+   "stem": "Which number, multiplied by $4 \\times 10^3$, gives $2 \\times 10^9$?",
+   "opts": [
+    {
+     "t": "$5 \\times 10^6$",
+     "fb": "Moving the point changes the power.",
+     "ok": false,
+     "y": "Wrote $0.5$ as $5$ and left the exponent alone."
+    },
+    {
+     "t": "$5 \\times 10^5$",
+     "fb": "$(4 \\times 10^3)(5 \\times 10^5) = 20 \\times 10^8 = 2 \\times 10^9$.",
+     "ok": true
+    },
+    {
+     "t": "$8 \\times 10^{12}$",
+     "fb": "That multiplies the two given numbers.",
+     "ok": false,
+     "y": "Multiplied where the question needs a division."
+    },
+    {
+     "t": "$2 \\times 10^{-6}$",
+     "fb": "Divide the result by the known factor.",
+     "ok": false,
+     "y": "Divided the two numbers in the wrong order."
+    }
+   ],
+   "sol": [
+    {
+     "p": "A missing factor is found by dividing the result by the factor you know."
+    },
+    {
+     "w": "$\\dfrac{2 \\times 10^9}{4 \\times 10^3} = 0.5 \\times 10^6$",
+     "r": "Divide the front numbers and subtract the exponents.",
+     "rules": [
+      [
+       "Quotient rule",
+       "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+       "$m = 9$, $n = 3$"
+      ]
+     ],
+     "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
+    },
+    {
+     "w": "$5 \\times 10^5$",
+     "r": "Write the front number from $1$ to below $10$.",
+     "rules": [
+      [
+       "Scientific notation",
+       "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+       "$0.5 = 5 \\times 10^{-1}$"
+      ]
+     ],
+     "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
+    },
+    {
+     "k": "$4 \\times 5 = 20$ and $10^3 \\times 10^5 = 10^8$, so the product is $2 \\times 10^9$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
    "id": "e10-b-s-f1",
    "type": "frq",
    "level": "On-level",
@@ -2450,6 +3115,97 @@ window.UNITS.e10={
   {
    "id": "e10-b-s-f4",
    "type": "frq",
+   "level": "On-level",
+   "title": "Servers and a cloud",
+   "stem": "A company has $2.5 \\times 10^3$ servers, and each stores $8 \\times 10^{12}$ bytes. It also stores $4 \\times 10^{15}$ bytes in a cloud.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "How many bytes does the company store in total?",
+     "sol": [
+      {
+       "p": "Multiply to find what the servers hold, then add the cloud."
+      },
+      {
+       "w": "$(8 \\times 10^{12})(2.5 \\times 10^3) = 2 \\times 10^{16}$",
+       "r": "Find the total on the servers.",
+       "m": "M1",
+       "rules": [
+        [
+         "Product rule",
+         "$a^m \\cdot a^n = a^{m+n}$",
+         "$m = 12$, $n = 3$"
+        ]
+       ],
+       "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
+      },
+      {
+       "w": "$2 \\times 10^{16} + 0.4 \\times 10^{16}$",
+       "r": "Rewrite the cloud amount with $10^{16}$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Scientific notation",
+         "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+         "$4 \\times 10^{15} = 0.4 \\times 10^{16}$"
+        ]
+       ],
+       "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
+      },
+      {
+       "w": "$2.4 \\times 10^{16}$ bytes",
+       "r": "Add.",
+       "m": "A1"
+      },
+      {
+       "k": "In units of $10^{15}$ this is $20 + 4 = 24$."
+      }
+     ],
+     "ans": "$2.4 \\times 10^{16}$ bytes"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "How many more bytes are on the servers than in the cloud?",
+     "sol": [
+      {
+       "p": "\"How many more\" asks for a difference."
+      },
+      {
+       "w": "$2 \\times 10^{16} - 0.4 \\times 10^{16}$",
+       "r": "Subtract with matching powers.",
+       "m": "M1",
+       "rules": [
+        [
+         "Scientific notation",
+         "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+         "both written with $10^{16}$"
+        ]
+       ],
+       "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
+      },
+      {
+       "w": "$1.6 \\times 10^{16}$ bytes",
+       "r": "Subtract the front numbers.",
+       "m": "A1"
+      },
+      {
+       "k": "Adding the cloud's $0.4 \\times 10^{16}$ back gives $2 \\times 10^{16}$."
+      }
+     ],
+     "ans": "$1.6 \\times 10^{16}$ bytes"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "e10-b-s-f5",
+   "type": "frq",
    "level": "Multistage",
    "title": "Paper folding",
    "stem": "A sheet of paper is folded in half again and again. After $n$ folds there are $2^n$ layers.",
@@ -2559,7 +3315,7 @@ window.UNITS.e10={
    "calc": false
   },
   {
-   "id": "e10-b-s-f5",
+   "id": "e10-b-s-f6",
    "type": "frq",
    "level": "Multistage",
    "title": "Data storage",

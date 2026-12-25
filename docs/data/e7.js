@@ -1730,6 +1730,442 @@ window.UNITS.e7={
    ],
    "calc": true,
    "mai": false
+  },
+  {
+   "n": 5,
+   "title": "Real numbers and repeating decimals",
+   "skills": "Classifying real numbers; writing repeating decimals as fractions",
+   "topic": "Roots and real numbers",
+   "uses": [
+    1
+   ],
+   "goal": "Sort numbers into natural, integer, rational and irrational, and turn repeating decimals into fractions.",
+   "blocks": [],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "e7-p5-m1",
+     "type": "mcq",
+     "kind": "Smallest set",
+     "stem": "Which is the smallest set that contains $-\\sqrt{16}$?",
+     "opts": [
+      {
+       "t": "Natural numbers",
+       "fb": "Natural numbers start at $1$.",
+       "ok": false,
+       "y": "Ignored the minus sign in front of the root."
+      },
+      {
+       "t": "Irrational numbers",
+       "fb": "$16$ is a perfect square.",
+       "ok": false,
+       "y": "Took any number with a root sign to be irrational."
+      },
+      {
+       "t": "Integers",
+       "fb": "$-\\sqrt{16} = -4$.",
+       "ok": true
+      },
+      {
+       "t": "Rational numbers",
+       "fb": "True, but a smaller set also contains it.",
+       "ok": false,
+       "y": "Stopped at a set that is correct but not the smallest."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Write the number as simply as you can before deciding where it belongs."
+      },
+      {
+       "w": "$-\\sqrt{16} = -4$",
+       "r": "Take the square root of $16$ and keep the minus sign.",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "$4^2 = 16$"
+        ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+      },
+      {
+       "w": "Integer, not natural",
+       "r": "Place $-4$ in the smallest set that holds it.",
+       "rules": [
+        [
+         "Sets of numbers",
+         "natural numbers $1, 2, 3, \\ldots$ are integers, and integers are rational",
+         "$-4$ is below $1$"
+        ]
+       ],
+       "y": "Integers add $0$ and the negatives, and rationals add the fractions, so a number in a smaller set is also in every larger one."
+      },
+      {
+       "k": "$-4 = \\dfrac{-4}{1}$, so it is also rational, as every integer is."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "e7-p5-m2",
+     "type": "mcq",
+     "kind": "Rational or not",
+     "stem": "Which number is rational?",
+     "opts": [
+      {
+       "t": "$9.\\overline{63}$",
+       "fb": "A block that repeats makes a fraction.",
+       "ok": true
+      },
+      {
+       "t": "$\\sqrt{12}$",
+       "fb": "$12$ is not a perfect square.",
+       "ok": false,
+       "y": "Treated every square root as rational."
+      },
+      {
+       "t": "$0.1010010001\\ldots$",
+       "fb": "The groups keep growing, so no block repeats.",
+       "ok": false,
+       "y": "Took a visible pattern to be the same as a repeating block."
+      },
+      {
+       "t": "$\\dfrac{3\\pi}{2}$",
+       "fb": "The digits of $\\pi$ never end or repeat.",
+       "ok": false,
+       "y": "Took anything written with a fraction bar to be rational."
+      }
+     ],
+     "sol": [
+      {
+       "p": "A rational number has a decimal that either stops or repeats one fixed block."
+      },
+      {
+       "w": "$9.\\overline{63} = 9.636363\\ldots$",
+       "r": "Write out the decimal to see the block.",
+       "rules": [
+        [
+         "Rational number",
+         "can be written as $\\dfrac{p}{q}$ with integers $p$ and $q$, $q \\ne 0$",
+         "the block $63$ repeats"
+        ]
+       ],
+       "y": "A rational number is a ratio of whole amounts. Its decimal ends or repeats."
+      },
+      {
+       "k": "$106 \\div 11 = 9.6363\\ldots$, so the number is the fraction $\\dfrac{106}{11}$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "e7-p5-m3",
+     "type": "mcq",
+     "kind": "Fraction from a decimal",
+     "stem": "Which fraction equals $0.\\overline{12}$?",
+     "opts": [
+      {
+       "t": "$\\dfrac{3}{25}$",
+       "fb": "That is $0.12$, which stops.",
+       "ok": false,
+       "y": "Read the decimal as ending after two places."
+      },
+      {
+       "t": "$\\dfrac{1}{12}$",
+       "fb": "That is $0.0833\\ldots$",
+       "ok": false,
+       "y": "Used the repeating block as a denominator."
+      },
+      {
+       "t": "$\\dfrac{4}{3}$",
+       "fb": "That is larger than $1$.",
+       "ok": false,
+       "y": "Divided the block by $9$ instead of $99$."
+      },
+      {
+       "t": "$\\dfrac{4}{33}$",
+       "fb": "$\\dfrac{12}{99} = \\dfrac{4}{33}$.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "The block has two digits, so move the point two places before subtracting."
+      },
+      {
+       "w": "$100x - x = 12$",
+       "r": "Let $x = 0.1212\\ldots$ and subtract it from $100x$.",
+       "rules": [
+        [
+         "Repeating decimal",
+         "if a block of $n$ digits repeats, $10^n x - x$ is a whole number",
+         "the block $12$ has $n = 2$"
+        ]
+       ],
+       "y": "Moving one full block lines up the endless tails, so subtracting removes them."
+      },
+      {
+       "w": "$x = \\dfrac{12}{99} = \\dfrac{4}{33}$",
+       "r": "Divide by $99$ and simplify."
+      },
+      {
+       "k": "Long division of $4$ by $33$ gives the digits $12$ over and over."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "e7-p5-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Name the sets",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "List every set (natural, integer, rational, irrational) that contains $\\dfrac{18}{3}$.",
+       "sol": [
+        {
+         "p": "Simplify first, because the way a number is written can hide what it is."
+        },
+        {
+         "w": "$\\dfrac{18}{3} = 6$",
+         "r": "Divide $18$ by $3$.",
+         "m": "M1"
+        },
+        {
+         "w": "Natural, integer and rational",
+         "r": "Name the smallest set, then every set that contains it.",
+         "m": "A1",
+         "rules": [
+          [
+           "Sets of numbers",
+           "natural numbers $1, 2, 3, \\ldots$ are integers, and integers are rational",
+           "$6$ is natural"
+          ]
+         ],
+         "y": "Integers add $0$ and the negatives, and rationals add the fractions, so a number in a smaller set is also in every larger one."
+        },
+        {
+         "k": "$6 = \\dfrac{6}{1}$ is a ratio of integers, so it cannot be irrational."
+        }
+       ],
+       "ans": "Natural, integer, rational"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Is $\\sqrt{20}$ rational or irrational? Give a reason.",
+       "sol": [
+        {
+         "p": "The square root of a whole number is rational only when the number is a perfect square."
+        },
+        {
+         "w": "$4^2 = 16$ and $5^2 = 25$",
+         "r": "Look for a whole number whose square is $20$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Meaning of an nth root",
+           "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+           "$16 < 20 < 25$"
+          ]
+         ],
+         "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+        },
+        {
+         "w": "Irrational, because $20$ is not a perfect square",
+         "r": "State the conclusion with its reason.",
+         "m": "R1",
+         "rules": [
+          [
+           "Irrational number",
+           "cannot be written as a fraction of whole numbers: its decimal never ends and never repeats",
+           "$\\sqrt{20} = 4.4721\\ldots$"
+          ]
+         ],
+         "y": "A fraction's long division has only so many remainders, so its decimal must stop or repeat."
+        },
+        {
+         "k": "$4.4721^2$ is very close to $20$ but not exactly $20$."
+        }
+       ],
+       "ans": "Irrational"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "e7-p5-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Repeating decimals",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Write $2.\\overline{4}$ as a mixed number.",
+       "sol": [
+        {
+         "p": "One digit repeats, so multiplying by $10$ lines up the endless tails."
+        },
+        {
+         "w": "$x = 2.444\\ldots$ and $10x = 24.444\\ldots$",
+         "r": "Move the decimal point one place.",
+         "m": "M1",
+         "rules": [
+          [
+           "Repeating decimal",
+           "if a block of $n$ digits repeats, $10^n x - x$ is a whole number",
+           "the block $4$ has $n = 1$"
+          ]
+         ],
+         "y": "Moving one full block lines up the endless tails, so subtracting removes them."
+        },
+        {
+         "w": "$9x = 22$",
+         "r": "Subtract the first equation from the second.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = \\dfrac{22}{9} = 2\\dfrac49$",
+         "r": "Divide by $9$ and write a mixed number.",
+         "m": "A1"
+        },
+        {
+         "k": "The answer is between $2$ and $2.5$, just as $2.444\\ldots$ is."
+        }
+       ],
+       "ans": "$2\\dfrac49$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Write $-0.\\overline{45}$ as a fraction in simplest form.",
+       "sol": [
+        {
+         "p": "Work with the positive decimal, then put the minus sign back."
+        },
+        {
+         "w": "$x = 0.4545\\ldots$, so $99x = 45$",
+         "r": "Subtract $x$ from $100x$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Repeating decimal",
+           "if a block of $n$ digits repeats, $10^n x - x$ is a whole number",
+           "the block $45$ has $n = 2$"
+          ]
+         ],
+         "y": "Moving one full block lines up the endless tails, so subtracting removes them."
+        },
+        {
+         "w": "$-\\dfrac{45}{99} = -\\dfrac{5}{11}$",
+         "r": "Simplify and attach the minus sign.",
+         "m": "A1"
+        },
+        {
+         "k": "A calculator shows $\\dfrac{5}{11}$ as $0.454545\\ldots$, with $45$ repeating."
+        }
+       ],
+       "ans": "$-\\dfrac{5}{11}$"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "id": "e7-p5-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "A late repeat",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Write $0.1\\overline{6}$ as a fraction in simplest form.",
+       "sol": [
+        {
+         "p": "Only the $6$ repeats. Make two numbers whose digits after the point are all sixes."
+        },
+        {
+         "w": "$10x = 1.666\\ldots$ and $100x = 16.666\\ldots$",
+         "r": "Let $x = 0.1666\\ldots$, move the point past the $1$, then one place more.",
+         "m": "M1",
+         "rules": [
+          [
+           "Repeating decimal",
+           "if a block of $n$ digits repeats, $10^n x - x$ is a whole number",
+           "the block $6$ has $n = 1$"
+          ]
+         ],
+         "y": "Both numbers have the same endless tail of sixes, so subtracting removes it."
+        },
+        {
+         "w": "$90x = 15$",
+         "r": "Subtract $10x$ from $100x$.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = \\dfrac{15}{90} = \\dfrac16$",
+         "r": "Divide by $90$ and simplify.",
+         "m": "A1"
+        },
+        {
+         "k": "Halve $\\dfrac13 = 0.333\\ldots$ and you get $0.1666\\ldots$, which matches."
+        }
+       ],
+       "ans": "$\\dfrac16$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "A student says the sum of two irrational numbers is always irrational. Give an example that shows this is false.",
+       "sol": [
+        {
+         "p": "Look for two irrational numbers whose irrational parts cancel."
+        },
+        {
+         "w": "$\\sqrt2 + \\left(-\\sqrt2\\right) = 0$",
+         "r": "Add an irrational number to its opposite.",
+         "m": "M1",
+         "rules": [
+          [
+           "Irrational number",
+           "cannot be written as a fraction of whole numbers: its decimal never ends and never repeats",
+           "$\\sqrt2$ and $-\\sqrt2$"
+          ]
+         ],
+         "y": "A fraction's long division has only so many remainders, so its decimal must stop or repeat."
+        },
+        {
+         "w": "$0$ is rational, so the claim is false",
+         "r": "Say why the example breaks the claim.",
+         "m": "R1",
+         "rules": [
+          [
+           "Rational number",
+           "can be written as $\\dfrac{p}{q}$ with integers $p$ and $q$, $q \\ne 0$",
+           "$0 = \\dfrac01$"
+          ]
+         ],
+         "y": "A rational number is a ratio of whole amounts. Its decimal ends or repeats."
+        },
+        {
+         "k": "Other pairs work too: $(3 + \\sqrt5) + (3 - \\sqrt5) = 6$."
+        }
+       ],
+       "ans": "$\\sqrt2 + \\left(-\\sqrt2\\right) = 0$"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "calc": false,
+   "mai": false
   }
  ],
  "set": [
@@ -1972,6 +2408,74 @@ window.UNITS.e7={
     4
    ],
    "calc": true
+  },
+  {
+   "id": "e7-a-s-m5",
+   "type": "mcq",
+   "kind": "Which set",
+   "stem": "Which number is a natural number?",
+   "opts": [
+    {
+     "t": "$\\dfrac{7}{2}$",
+     "fb": "This is $3.5$.",
+     "ok": false,
+     "y": "Accepted a number that is not whole."
+    },
+    {
+     "t": "$\\sqrt{49}$",
+     "fb": "$\\sqrt{49} = 7$, a counting number.",
+     "ok": true
+    },
+    {
+     "t": "$0$",
+     "fb": "Natural numbers start at $1$.",
+     "ok": false,
+     "y": "Counted zero as a counting number."
+    },
+    {
+     "t": "$-3$",
+     "fb": "Natural numbers are positive.",
+     "ok": false,
+     "y": "Mixed up natural numbers with integers."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Simplify each number and look for a counting number."
+    },
+    {
+     "w": "$\\sqrt{49} = 7$",
+     "r": "Take the square root.",
+     "rules": [
+      [
+       "Meaning of an nth root",
+       "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+       "$7^2 = 49$"
+      ]
+     ],
+     "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+    },
+    {
+     "w": "$7$ is natural",
+     "r": "Match it to the counting numbers.",
+     "rules": [
+      [
+       "Sets of numbers",
+       "natural numbers $1, 2, 3, \\ldots$ are integers, and integers are rational",
+       "$7$ is one of $1, 2, 3, \\ldots$"
+      ]
+     ],
+     "y": "Integers add $0$ and the negatives, and rationals add the fractions, so a number in a smaller set is also in every larger one."
+    },
+    {
+     "k": "You can count seven objects, but not $-3$ or $3.5$ of them."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": false
   },
   {
    "id": "e7-a-s-f1",
@@ -2284,6 +2788,89 @@ window.UNITS.e7={
   {
    "id": "e7-a-s-f5",
    "type": "frq",
+   "level": "On-level",
+   "title": "Sort and convert",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "List every set (natural, integer, rational, irrational) that contains $-\\dfrac{12}{4}$.",
+     "sol": [
+      {
+       "p": "Simplify the fraction before naming its sets."
+      },
+      {
+       "w": "$-\\dfrac{12}{4} = -3$",
+       "r": "Divide $12$ by $4$ and keep the minus sign.",
+       "m": "M1"
+      },
+      {
+       "w": "Integer and rational",
+       "r": "A negative whole number is not natural.",
+       "m": "A1",
+       "rules": [
+        [
+         "Sets of numbers",
+         "natural numbers $1, 2, 3, \\ldots$ are integers, and integers are rational",
+         "$-3$ is below $1$"
+        ]
+       ],
+       "y": "Integers add $0$ and the negatives, and rationals add the fractions, so a number in a smaller set is also in every larger one."
+      },
+      {
+       "k": "$-3 = \\dfrac{-3}{1}$, a ratio of integers."
+      }
+     ],
+     "ans": "Integer, rational"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Write $1.\\overline{3}$ as a mixed number.",
+     "sol": [
+      {
+       "p": "One digit repeats, so compare $10x$ with $x$."
+      },
+      {
+       "w": "$x = 1.333\\ldots$ and $10x = 13.333\\ldots$",
+       "r": "Move the decimal point one place.",
+       "m": "M1",
+       "rules": [
+        [
+         "Repeating decimal",
+         "if a block of $n$ digits repeats, $10^n x - x$ is a whole number",
+         "the block $3$ has $n = 1$"
+        ]
+       ],
+       "y": "Moving one full block lines up the endless tails, so subtracting removes them."
+      },
+      {
+       "w": "$9x = 12$",
+       "r": "Subtract the first equation from the second.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = \\dfrac{12}{9} = 1\\dfrac13$",
+       "r": "Divide by $9$ and simplify.",
+       "m": "A1"
+      },
+      {
+       "k": "Three lots of $0.333\\ldots$ make one whole, so this is one whole and one third."
+      }
+     ],
+     "ans": "$1\\dfrac13$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "e7-a-s-f6",
+   "type": "frq",
    "level": "Multistage",
    "title": "A square and its diagonal",
    "stem": "A square has an area of $72$ cm².\n\n[[geo auto 170 160 | poly 0,0 5,0 5,5 0,5 | dash 0,0 5,5 | name 2.5,1.2 72 cm²]]",
@@ -2374,7 +2961,7 @@ window.UNITS.e7={
    "calc": true
   },
   {
-   "id": "e7-a-s-f6",
+   "id": "e7-a-s-f7",
    "type": "frq",
    "level": "Multistage",
    "title": "A cable",
@@ -2700,6 +3287,62 @@ window.UNITS.e7={
    "calc": true
   },
   {
+   "id": "e7-b-s-m5",
+   "type": "mcq",
+   "kind": "Always true",
+   "stem": "Which statement is true?",
+   "opts": [
+    {
+     "t": "Every integer is a rational number",
+     "fb": "Any integer $n$ equals $\\dfrac n1$.",
+     "ok": true
+    },
+    {
+     "t": "Zero is a natural number",
+     "fb": "Natural numbers start at $1$.",
+     "ok": false,
+     "y": "Counted zero as a counting number."
+    },
+    {
+     "t": "Every square root is irrational",
+     "fb": "$\\sqrt9 = 3$.",
+     "ok": false,
+     "y": "Forgot the perfect squares."
+    },
+    {
+     "t": "Every rational number is an integer",
+     "fb": "$\\dfrac12$ is rational and not an integer.",
+     "ok": false,
+     "y": "Read the link between the sets backwards."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Test each statement by looking for one number that breaks it."
+    },
+    {
+     "w": "$n = \\dfrac n1$",
+     "r": "Write an integer as a ratio of integers.",
+     "rules": [
+      [
+       "Rational number",
+       "can be written as $\\dfrac{p}{q}$ with integers $p$ and $q$, $q \\ne 0$",
+       "$p = n$, $q = 1$"
+      ]
+     ],
+     "y": "A rational number is a ratio of whole amounts. Its decimal ends or repeats."
+    },
+    {
+     "k": "For example $-5 = \\dfrac{-5}{1}$, and the same works for any integer."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
    "id": "e7-b-s-f1",
    "type": "frq",
    "level": "On-level",
@@ -3002,6 +3645,97 @@ window.UNITS.e7={
   {
    "id": "e7-b-s-f5",
    "type": "frq",
+   "level": "On-level",
+   "title": "Sides and ribbons",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "A square has area $81$ cm². List every set (natural, integer, rational, irrational) that contains its side length in centimeters.",
+     "sol": [
+      {
+       "p": "Find the side first, then name the sets that contain it."
+      },
+      {
+       "w": "$\\sqrt{81} = 9$",
+       "r": "Take the square root of the area.",
+       "m": "M1",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "$9^2 = 81$"
+        ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+      },
+      {
+       "w": "Natural, integer and rational",
+       "r": "A counting number is also in the larger sets.",
+       "m": "A1",
+       "rules": [
+        [
+         "Sets of numbers",
+         "natural numbers $1, 2, 3, \\ldots$ are integers, and integers are rational",
+         "$9$ is natural"
+        ]
+       ],
+       "y": "Integers add $0$ and the negatives, and rationals add the fractions, so a number in a smaller set is also in every larger one."
+      },
+      {
+       "k": "A $9$ by $9$ square covers $81$ cm²."
+      }
+     ],
+     "ans": "Natural, integer, rational"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "A ribbon is $3.\\overline{2}$ m long. Write its length as a mixed number of meters.",
+     "sol": [
+      {
+       "p": "One digit repeats, so compare $10x$ with $x$."
+      },
+      {
+       "w": "$x = 3.222\\ldots$ and $10x = 32.222\\ldots$",
+       "r": "Move the decimal point one place.",
+       "m": "M1",
+       "rules": [
+        [
+         "Repeating decimal",
+         "if a block of $n$ digits repeats, $10^n x - x$ is a whole number",
+         "the block $2$ has $n = 1$"
+        ]
+       ],
+       "y": "Moving one full block lines up the endless tails, so subtracting removes them."
+      },
+      {
+       "w": "$9x = 29$",
+       "r": "Subtract the first equation from the second.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = \\dfrac{29}{9} = 3\\dfrac29$ m",
+       "r": "Divide by $9$ and write a mixed number.",
+       "m": "A1"
+      },
+      {
+       "k": "$2 \\div 9 = 0.222\\ldots$, so $3\\dfrac29 = 3.222\\ldots$"
+      }
+     ],
+     "ans": "$3\\dfrac29$ m"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "e7-b-s-f6",
+   "type": "frq",
    "level": "Multistage",
    "title": "An isosceles roof",
    "stem": "A roof is an isosceles triangle with base $16$ m and two equal sides of $10$ m.\n\n[[geo auto 260 150 | poly 0,0 16,0 8,6 | dash 8,6 8,0 | rt 8,0 16,0 8,6 | side 16,0 0,0 16 m | side 8,6 16,0 10 m | side 0,0 8,6 10 m]]",
@@ -3088,7 +3822,7 @@ window.UNITS.e7={
    "calc": true
   },
   {
-   "id": "e7-b-s-f6",
+   "id": "e7-b-s-f7",
    "type": "frq",
    "level": "Multistage",
    "title": "Inside a box",

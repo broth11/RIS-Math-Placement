@@ -74,6 +74,24 @@ Two similar solids have heights $4$ m and $12$ m. The smaller solid has a surfac
 ~skip rule: this is the product
 ~check Each small face becomes a face nine times as large.
 ?? 35*(R(12,4))**2==315
+@@mcq 5 | Cylinder and cone
+A solid is a cylinder with radius $4$ cm and height $5$ cm with a cone of radius $4$ cm and height $3$ cm on top. Its volume is
+
+[[solid cyl 4 5 | r 4 cm | h 5 cm | cone 4 3 | r 4 cm | h 3 cm]]
+
+* $96\pi$ cm³ :: $80\pi + 16\pi = 96\pi$.
+- $128\pi$ cm³ :: The cone holds one third of a cylinder. ::: Treated the cone as a second cylinder.
+- $104\pi$ cm³ :: A cone is one third, not one half. ::: Used one half for the cone.
+- $64\pi$ cm³ :: The cone adds space. ::: Subtracted the cone from the cylinder.
+~plan Work out each part on its own, then add.
+>> $\pi (4)^2 (5) = 80\pi$ || Find the volume of the cylinder.
+~rule Cylinder volume | $r = 4$, $h = 5$
+>> $\dfrac13 \pi (4)^2 (3) = 16\pi$ || Find the volume of the cone.
+~rule Cone volume | $r = 4$, $h = 3$
+>> $80\pi + 16\pi = 96\pi$ cm³ || Add the parts.
+~rule Composite solid | a cylinder and a cone
+~check The cone as a cylinder would be $48\pi$, and a third of that is $16\pi$.
+?? 16*5+R(1,3)*16*3==96
 @@frq 1 | On-level | Glasses of juice
 A glass is a cylinder with radius $3.5$ cm and height $12$ cm.
 
@@ -174,6 +192,30 @@ Two similar cones have volumes $54\pi$ cm³ and $250\pi$ cm³. The smaller cone 
 ~check The smaller cone's area is the smaller number, as it should be.
 = $9 : 25$
 ?? R(3,5)**2==R(9,25)
+@@frq 5 | On-level | A water tank
+A water tank is a cylinder with radius $2$ m and height $5$ m, with a half sphere of radius $2$ m underneath.
+
+[[solid cyl 2 5 | r 2 m | h 5 m | hemi 2 | r 2 m]]
+
+(a) [3] Find the volume of the tank to the nearest tenth of a cubic meter.
+~plan The tank is two solids joined, so add their volumes.
+>> $\pi (2)^2 (5) = 20\pi$ || Find the volume of the cylinder. || M1
+~rule Cylinder volume | $r = 2$, $h = 5$
+>> $\dfrac23 \pi (2)^3 = \dfrac{16\pi}{3}$ || Find the volume of the half sphere. || M1
+~rule Hemisphere volume | $r = 2$
+>> $20\pi + \dfrac{16\pi}{3} = \dfrac{76\pi}{3} \approx 79.6$ m³ || Add and round. || A1
+~rule Composite solid | a cylinder and a half sphere
+~check A cylinder $6.33$ m tall with radius $2$ m holds the same amount.
+= $79.6$ m³
+?? near(R(76,3)*pi,79.59)
+(b) [2] One cubic meter is $1000$ liters. How many liters does the tank hold, to the nearest thousand?
+~plan Each cubic meter is worth $1000$ liters, so multiply.
+>> $\dfrac{76\pi}{3} \times 1000 \approx 79\,587$ || Multiply the unrounded volume by $1000$. || M1
+~rule Conversion factor | $\dfrac{1000 \text{ L}}{1 \text{ m}^3}$
+>> $80\,000$ L || Round to the nearest thousand. || A1
+~check $80$ m³ would be $80\,000$ L, and the tank is just under $80$ m³.
+= $80\,000$ L
+?? round(float(R(76,3)*pi*1000),-3)==80000
 @@frq 1,2 | Multistage | Popcorn
 A cinema sells popcorn in two containers, both filled level with the top. A cylinder tub with radius $8$ cm and height $15$ cm costs $120$ baht. A cone with radius $10$ cm and height $24$ cm costs $90$ baht.
 
