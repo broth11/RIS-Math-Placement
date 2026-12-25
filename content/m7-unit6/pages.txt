@@ -1,0 +1,723 @@
+@@page 1 | Percents, decimals and fractions | Converting between percents, decimals and fractions; comparing | | Percents | NC
+Change between the three forms and put numbers in order.
+@@mcq Percent to decimal
+What is $4.5\%$ as a decimal?
+* $0.045$ :: Divide by $100$.
+- $0.45$ :: The point moves two places. ::: Moved it only one place.
+- $4.5$ :: The percent sign means "out of $100$". ::: Dropped the sign.
+- $450$ :: Divide, do not multiply. ::: Multiplied by $100$.
+~plan Percent means out of $100$.
+>> $4.5 \div 100 = 0.045$ || Move the point two places left.
+~rule Percent as a decimal | $p = 4.5$
+~check $45$ parts in $1000$ is the same share.
+?? abs(4.5/100-0.045)<1e-12
+@@mcq Fraction to percent
+What is $\dfrac{7}{25}$ as a percent?
+* $28\%$ :: $\dfrac{7}{25} = \dfrac{28}{100}$.
+- $7\%$ :: The bottom must be $100$ first. ::: Used the top as the percent.
+- $25\%$ :: That is the bottom number. ::: Read the wrong part.
+- $2.8\%$ :: Multiply the top and bottom by $4$, then read hundredths. ::: Slipped a place.
+~plan Change the denominator to $100$.
+>> $\dfrac{7}{25} = \dfrac{28}{100} = 28\%$ || Multiply the top and bottom by $4$.
+~rule Equivalent fractions | $k = 4$
+~check Twenty-five lots of $28\%$ make $700\%$, which is $7$.
+?? R(7,25)==R(28,100)
+@@mcq Order
+Which list is in order from least to greatest?
+* $0.3,\; \dfrac13,\; 35\%$ :: In decimals they are $0.3$, $0.33\ldots$ and $0.35$.
+- $\dfrac13,\; 0.3,\; 35\%$ :: A third is a little more than three tenths. ::: Took $\dfrac13$ as smaller.
+- $35\%,\; \dfrac13,\; 0.3$ :: That runs from greatest to least. ::: Reversed the order.
+- $0.3,\; 35\%,\; \dfrac13$ :: A third is less than $35$ hundredths. ::: Misplaced the fraction.
+~plan Write all three as decimals.
+>> $0.3,\; 0.333\ldots,\; 0.35$ || Convert each number.
+~rule Percent as a decimal | $35\%$
+~check In percent they are $30$, $33.3$ and $35$.
+?? 0.3<R(1,3)<0.35
+@@frq Basic | Three forms
+(a) [2] Write $0.064$ as a percent and as a fraction in simplest form.
+~plan Multiply by $100$ for the percent, and read the place value for the fraction.
+>> $0.064 = 6.4\%$ || Move the point two places right. || A1
+>> $\dfrac{64}{1000} = \dfrac{8}{125}$ || Write the thousandths and reduce by $8$. || A1
+~rule Equivalent fractions | $k = 8$, used backwards
+~check Working back, $8$ parts out of $125$ is the decimal $0.064$ again.
+= $6.4\%$ and $\dfrac{8}{125}$
+?? R(8,125)==R(64,1000)
+(b) [2] Write $135\%$ as a decimal and as a mixed number.
+~plan More than $100\%$ is more than one whole.
+>> $1.35$ || Divide by $100$. || A1
+>> $1\dfrac{7}{20}$ || Write the decimal part over $100$ and reduce. || A1
+~rule Percent as a decimal | $p = 135$
+~check $1\dfrac{7}{20} = \dfrac{27}{20}$, and $27 \div 20 = 1.35$.
+= $1.35$ and $1\dfrac{7}{20}$
+?? 1+R(7,20)==R(135,100)
+@@frq On-level | Which tank is fullest?
+Tank A is $\dfrac{19}{25}$ full, tank B is $74\%$ full and tank C is $0.765$ full.
+
+(a) [3] Order the tanks from fullest to emptiest.
+~plan Put every amount in the same form.
+>> $\dfrac{19}{25} = 76\%$ || Change the amount for tank A. || M1
+~rule Equivalent fractions | $k = 4$
+>> $0.765 = 76.5\%$ || Change the amount for tank C. || M1
+>> C, A, B || Order the percents. || A1
+~check The percents are $76.5$, $76$ and $74$.
+= C, A, B
+?? 0.765>R(19,25)>0.74
+(b) [1] How many percentage points are between the fullest and the emptiest?
+~plan Subtract the two percents.
+>> $76.5 - 74 = 2.5$ || Take the lowest from the highest. || A1
+~skip rule: this is one difference
+~check Adding $2.5$ to $74$ gives $76.5$.
+= $2.5$ points
+?? 76.5-74==2.5
+@@frq Advanced | A fraction of a fraction
+In a school, $\dfrac38$ of the students walk. Of the rest, $40\%$ take the bus and the others come by car.
+
+(a) [3] What percent of all students come by car?
+~plan Work out the part that does not walk, then take $60\%$ of it.
+>> $1 - \dfrac38 = \dfrac58$ || Find the rest after the walkers. || M1
+>> $\dfrac58 \times 0.6 = 0.375$ || Take $60\%$ of the rest, since $40\%$ use the bus. || M1
+~rule Percent equation | $p = 60$, $w = \dfrac58$
+>> $37.5\%$ || Change the decimal to a percent. || A1
+~check Walkers $37.5\%$, bus $25\%$ and car $37.5\%$ total $100\%$.
+= $37.5\%$
+?? R(5,8)*R(6,10)==R(375,1000)
+(b) [2] If $240$ students walk, how many students are in the school?
+~plan The $240$ walkers are $\dfrac38$ of the school.
+>> $\dfrac38 n = 240$ || Write an equation with $n$ students in all. || M1
+>> $n = 640$ || Multiply by $\dfrac83$. || A1
+~rule Multiplying both sides | $c = \dfrac83$
+~check Three eighths of $640$ is $3 \times 80$.
+= $640$ students
+?? R(3,8)*640==240
+@@page 2 | The percent proportion | Solving percent problems with a proportion | 1 | Percents | NC
+Set the part over the whole equal to the percent over 100.
+@@mcq Set up
+Which proportion answers "$18$ is what percent of $45$?"
+* $\dfrac{18}{45} = \dfrac{p}{100}$ :: The part is $18$ and the whole is $45$.
+- $\dfrac{45}{18} = \dfrac{p}{100}$ :: The whole goes on the bottom. ::: Turned the fraction over.
+- $\dfrac{p}{45} = \dfrac{18}{100}$ :: The percent sits over $100$. ::: Treated $18$ as the percent.
+- $\dfrac{18}{100} = \dfrac{p}{45}$ :: $100$ goes with the percent. ::: Paired $18$ with $100$.
+~plan Decide which number is the part and which is the whole.
+>> $\dfrac{18}{45} = \dfrac{p}{100}$ || Part over whole equals percent over $100$.
+~rule Percent proportion | $a = 18$, $w = 45$
+~check It gives $p = 40$, and $40\%$ of $45$ is $18$.
+?? R(18,45)==R(40,100)
+@@mcq Find the part
+What is $15\%$ of $60$?
+* $9$ :: $\dfrac{15}{100} \times 60$.
+- $4$ :: That divides $60$ by $15$. ::: Divided the two numbers.
+- $900$ :: Divide by $100$ at the end. ::: Forgot the hundred.
+- $25$ :: That is $15$ as a percent of $60$. ::: Swapped the question.
+~plan The unknown is the part.
+>> $\dfrac{a}{60} = \dfrac{15}{100}$, so $a = 9$ || Solve for the part $a$.
+~rule Percent proportion | $p = 15$, $w = 60$
+~check $10\%$ is $6$ and $5\%$ is $3$.
+?? R(15,100)*60==9
+@@mcq Find the whole
+$24$ is $30\%$ of what number?
+* $80$ :: $24 \times \dfrac{100}{30}$.
+- $7.2$ :: That takes $30\%$ of $24$. ::: Found a part, not the whole.
+- $54$ :: A percent cannot be added to a number. ::: Added $30$ to $24$.
+- $72$ :: $24$ is $30\%$, so the whole is more than three times as big. ::: Multiplied by $3$.
+~plan The whole $w$ is the unknown.
+>> $\dfrac{24}{w} = \dfrac{30}{100}$, so $w = 80$ || Solve for the whole $w$.
+~rule Percent proportion | $a = 24$, $p = 30$
+~check Three tenths of $80$ makes $24$, the number we started with.
+?? R(24,80)==R(30,100)
+@@frq Basic | Two percent questions
+(a) [2] $45$ is what percent of $180$?
+~plan The part is $45$ and the whole is $180$.
+>> $\dfrac{45}{180} = \dfrac{p}{100}$ || Write the proportion. || M1
+~rule Percent proportion | $a = 45$, $w = 180$
+>> $p = 25$, so $25\%$ || Multiply both sides by $100$. || A1
+~check Four lots of $45$ rebuild the whole of $180$.
+= $25\%$
+?? R(45,180)==R(25,100)
+(b) [2] What is $120\%$ of $35$?
+~plan More than $100\%$ gives more than the whole.
+>> $\dfrac{a}{35} = \dfrac{120}{100}$ || Write the proportion for the part $a$. || M1
+~rule Percent proportion | $p = 120$, $w = 35$
+>> $a = 42$ || Multiply by $35$. || A1
+~check $35$ plus a fifth of $35$ is $35 + 7$.
+= $42$
+?? R(12,10)*35==42
+@@frq On-level | A survey
+In a survey of $240$ people, $84$ chose swimming.
+
+(a) [2] What percent chose swimming?
+~plan Use the number who chose it as the part.
+>> $\dfrac{84}{240} = \dfrac{p}{100}$ || Write the proportion. || M1
+~rule Percent proportion | $a = 84$, $w = 240$
+>> $p = 35$, so $35\%$ || Solve for $p$. || A1
+~check Taking $35\%$ of the whole group returns the $84$ swimmers.
+= $35\%$
+?? R(84,240)==R(35,100)
+(b) [2] $45\%$ of the same group chose cycling. How many more chose cycling than swimming?
+~plan Find the number for cycling first.
+>> $0.45 \times 240 = 108$ || Find $45\%$ of the group. || M1
+>> $108 - 84 = 24$ || Subtract the swimmers. || A1
+~rule Percent equation | $p = 45$, $w = 240$
+~check The difference of $10\%$ points of $240$ is $24$.
+= $24$ people
+?? 0.45*240-84==24
+@@frq Advanced | Working backward
+After spending $35\%$ of her savings, Lin has $\$52$ left.
+
+(a) [3] Find her savings before she spent any money.
+~plan What is left is $65\%$ of the start.
+>> $100\% - 35\% = 65\%$ || Find the share that remains. || M1
+>> $\dfrac{52}{w} = \dfrac{65}{100}$ || Write the proportion for the whole $w$. || M1
+~rule Percent proportion | $a = 52$, $p = 65$
+>> $w = 80$ || Cross multiply and divide. || A1
+~check Spending $35\%$ of the answer removes $\$28$ and leaves $\$52$.
+= $\$80$
+?? 80-0.35*80==52
+(b) [2] How much did she spend?
+~plan Spent money is the start less what remains.
+>> $80 - 52$ || Subtract what is left. || M1
+>> $\$28$ || Work out the difference. || A1
+~skip rule: this is one difference
+~check The amount spent, $\$28$, is $0.35$ of the starting $\$80$, as given.
+= $\$28$
+?? 80-52==28
+@@page 3 | The percent equation | Solving percent problems with an equation | 2 | Percents | NC
+Write "part = percent × whole" and solve.
+@@mcq Equation
+Which equation answers "what percent of $50$ is $12$?"
+* $12 = 50p$ :: The percent $p$ is a decimal times the whole.
+- $50 = 12p$ :: The part comes before the whole. ::: Swapped the two.
+- $p = 12 \times 50$ :: The percent is part over whole. ::: Multiplied the two numbers.
+- $12p = 50$ :: The whole is multiplied by the percent. ::: Attached $p$ to the part.
+~plan Use $p$ for the percent written as a decimal.
+>> $12 = p \times 50$ || Write part equals percent times whole.
+~rule Percent equation | $a = 12$, $w = 50$
+~check It gives $p = 0.24$, and $24\%$ of $50$ is $12$.
+?? 12==0.24*50
+@@mcq Part
+What is $7.5\%$ of $200$?
+* $15$ :: $0.075 \times 200$.
+- $150$ :: The percent is $0.075$, not $0.75$. ::: Slipped one place.
+- $1.5$ :: That takes $0.75\%$. ::: Slipped the other way.
+- $26.7$ :: A percent of a number is found by multiplying. ::: Divided $200$ by $7.5$.
+~plan Change the percent to a decimal and multiply.
+>> $0.075 \times 200 = 15$ || Multiply.
+~rule Percent equation | $p = 7.5$, $w = 200$
+~check One percent of $200$ is $2$, and seven and a half of those make $15$.
+?? abs(0.075*200-15)<1e-9
+@@mcq Whole
+$18 = 0.6w$. What is $w$?
+* $30$ :: $18 \div 0.6$.
+- $10.8$ :: That is $60\%$ of $18$. ::: Multiplied instead of dividing.
+- $17.4$ :: Divide to undo the multiplication. ::: Subtracted $0.6$.
+- $3$ :: Divide by $0.6$, not by $6$. ::: Dropped the decimal point.
+~plan Divide both sides by the number next to $w$.
+>> $w = 18 \div 0.6 = 30$ || Divide by $0.6$.
+~rule Multiplying both sides | divide by $0.6$
+~check Putting $30$ back into the left side returns $18$.
+?? abs(18/0.6-30)<1e-9
+@@frq Basic | Use the equation
+(a) [2] What percent of $64$ is $16$?
+~plan Put $p$ in front of the whole.
+>> $16 = 64p$ || Write the equation. || M1
+~rule Percent equation | $a = 16$, $w = 64$
+>> $p = 0.25$, so $25\%$ || Divide by $64$. || A1
+~check Sixteen fits into sixty-four four times, so it is one quarter.
+= $25\%$
+?? 16==0.25*64
+(b) [2] $36$ is $45\%$ of what number?
+~plan The unknown is the whole.
+>> $36 = 0.45w$ || Write the equation. || M1
+~rule Percent equation | $a = 36$, $p = 45$
+>> $w = 80$ || Divide by $0.45$. || A1
+~check Reversing the step, $0.45$ times $80$ gives back $36$.
+= $80$
+?? abs(36/0.45-80)<1e-9
+@@frq On-level | Marks on a test
+A test has $60$ marks, and Ravi needs $70\%$ to pass.
+
+(a) [2] How many marks does he need?
+~plan The pass mark is the part.
+>> $0.7 \times 60$ || Take $70\%$ of the total. || M1
+~rule Percent equation | $p = 70$, $w = 60$
+>> $42$ marks || Multiply. || A1
+~check $7$ tenths of $60$ is $7 \times 6$.
+= $42$ marks
+?? abs(0.7*60-42)<1e-9
+(b) [2] He scores $39$ marks. What percent is that, and does he pass?
+~plan Find his share of the total and compare with $70\%$.
+>> $39 \div 60 = 0.65$ || Divide his marks by the total. || M1
+>> $65\%$, so he does not pass || Compare with $70\%$. || R1
+~rule Percent equation | $a = 39$, $w = 60$
+~check He is $3$ marks short of $42$.
+= $65\%$, no
+?? 39/60<0.7
+@@frq Advanced | Percent of a percent
+In a club of $150$ members, $60\%$ are students. Of the students, $20\%$ play chess.
+
+(a) [2] How many students play chess?
+~plan Take one percent after the other.
+>> $0.6 \times 150 = 90$ students || Find the number of students. || M1
+>> $0.2 \times 90 = 18$ || Take $20\%$ of the students. || A1
+~rule Percent equation | $p = 20$, $w = 90$
+~check $18$ is one fifth of $90$.
+= $18$
+?? 0.2*0.6*150==18
+(b) [2] What percent of all members are students who play chess?
+~plan Compare the answer with the whole club.
+>> $\dfrac{18}{150} = 0.12$ || Divide by all members. || M1
+>> $12\%$ || Change to a percent. || A1
+~rule Percent equation | $a = 18$, $w = 150$
+~check Multiplying the two shares, $0.2$ by $0.6$, gives $0.12$ too.
+= $12\%$
+?? abs(18/150-0.12)<1e-12
+@@page 4 | Percent of change | Percent increase and decrease | 3 | Percents | NC
+Compare a change with the starting amount.
+@@mcq Increase
+A price rises from $\$40$ to $\$46$. What is the percent increase?
+* $15\%$ :: $6 \div 40 = 0.15$.
+- $13\%$ :: Divide by the starting price. ::: Divided by the new price.
+- $6\%$ :: The change is dollars, not percent. ::: Used the change as the percent.
+- $115\%$ :: That is the new price as a percent of the old. ::: Forgot to take the change.
+~plan Find the change and divide by the old price.
+>> $\dfrac{46 - 40}{40} = 0.15$ || Put in the change over the original.
+~rule Percent of change | change $6$, original $40$
+~check The increase of $6$ dollars matches fifteen hundredths of $40$.
+?? abs((46-40)/40-0.15)<1e-12
+@@mcq Decrease
+A tree lost leaves and the count fell from $500$ to $420$. What is the percent decrease?
+* $16\%$ :: $80 \div 500$.
+- $19\%$ :: Divide by the first count. ::: Divided by $420$.
+- $80\%$ :: $80$ is the number of leaves lost. ::: Used the change as the percent.
+- $84\%$ :: That is what remains. ::: Gave the percent left.
+~plan The change is compared with where it started.
+>> $\dfrac{500 - 420}{500} = 0.16$ || Subtract, then divide by the original.
+~rule Percent of change | change $80$, original $500$
+~check $500$ less $16\%$ of it is $420$.
+?? (500-420)/500==0.16
+@@mcq New value
+A $\$70$ jacket goes up by $20\%$. What is the new price?
+* $\$84$ :: $70 \times 1.2$.
+- $\$90$ :: Add a share of the price, not $20$ dollars. ::: Added $20$.
+- $\$56$ :: An increase makes the price larger. ::: Took $20\%$ off.
+- $\$14$ :: That is only the increase. ::: Stopped before adding.
+~plan The new price is the old price plus $20\%$ of it.
+>> $70 + 0.2 \times 70 = 84$ || Add the increase.
+~rule Percent equation | $p = 20$, $w = 70$
+~check $14$ more on $70$ is a fifth more.
+?? 70*1.2==84
+@@frq Basic | Two changes
+(a) [2] A class grows from $24$ to $30$ students. Find the percent increase.
+~plan Use the change over the starting number.
+>> $\dfrac{30 - 24}{24}$ || Set up the fraction. || M1
+~rule Percent of change | change $6$, original $24$
+>> $25\%$ || Change $0.25$ to a percent. || A1
+~check The class gained $6$, and six is one quarter of the first count.
+= $25\%$
+?? (30-24)/24==0.25
+(b) [2] A tank level drops from $80$ cm to $68$ cm. Find the percent decrease.
+~plan A drop is a decrease, measured against $80$.
+>> $\dfrac{80 - 68}{80}$ || Set up the fraction. || M1
+~rule Percent of change | change $12$, original $80$
+>> $15\%$ || Change $0.15$ to a percent. || A1
+~check The drop of $12$ cm equals $0.15$ times the first height.
+= $15\%$
+?? (80-68)/80==0.15
+@@frq On-level | Attendance
+Attendance at a club was $160$ last year. This year it is $12.5\%$ higher.
+
+(a) [2] Find this year's attendance.
+~plan Add the increase to the old number.
+>> $0.125 \times 160 = 20$ || Find the increase. || M1
+~rule Percent equation | $p = 12.5$, $w = 160$
+>> $180$ || Add it to $160$. || A1
+~check $12.5\%$ is one eighth, and an eighth of $160$ is $20$.
+= $180$
+?? 160*1.125==180
+(b) [2] Next year it falls back to $160$. Find the percent decrease.
+~plan The starting amount for this change is now $180$.
+>> $\dfrac{20}{180}$ || Divide the drop by $180$. || M1
+~rule Percent of change | change $20$, original $180$
+>> about $11.1\%$ || Change to a percent. || A1
+~check Taking the found percent of the new figure gives back about $20$.
+= about $11.1\%$
+?? abs(20/180*100-11.11)<0.01
+@@frq Advanced | Up then down
+A price of $\$200$ rises by $10\%$ and then falls by $10\%$.
+
+(a) [2] Find the final price.
+~plan The second percent is taken from the new price.
+>> $200 \times 1.10 = 220$ || Apply the rise. || M1
+>> $220 \times 0.90 = 198$ || Apply the fall. || A1
+~rule Percent equation | $p = 10$, taken from each new price
+~check The rise added $20$ and the fall removed $22$.
+= $\$198$
+?? abs(200*1.1*0.9-198)<1e-9
+(b) [2] Explain why the price does not return to $\$200$, and state the overall percent change.
+~plan Compare the two bases of the percents.
+>> The fall is taken from a larger price than the rise was || Give the reason. || R1
+>> A $1\%$ decrease || Compare $198$ with $200$. || A1
+~rule Percent of change | change $2$, original $200$
+~check $2$ is one hundredth of $200$.
+= A $1\%$ decrease
+?? (200-198)/200==0.01
+@@page 5 | Discounts and markups | Discounts, sale prices and markups | 4 | Percents | NC
+Take a percent off a price, or add a percent to a cost.
+@@mcq Sale price
+A $\$45$ bag has a $20\%$ discount. What is the sale price?
+* $\$36$ :: $45 - 9$.
+- $\$25$ :: Take $20\%$ of the price, not $20$ dollars. ::: Subtracted $20$.
+- $\$9$ :: That is the discount. ::: Stopped before subtracting.
+- $\$54$ :: A discount lowers the price. ::: Added the discount.
+~plan Find the discount and subtract it.
+>> $45 - 0.2 \times 45 = 36$ || Subtract $20\%$ of the price.
+~rule Discount | rate $20\%$, original $45$
+~check $36$ is $80\%$ of $45$.
+?? 45*0.8==36
+@@mcq Markup
+A shop buys a lamp for $\$24$ and marks it up by $50\%$. What is the selling price?
+* $\$36$ :: $24 + 12$.
+- $\$74$ :: Add half of $24$, not $50$ dollars. ::: Added $50$.
+- $\$12$ :: That is the markup alone. ::: Stopped early.
+- $\$48$ :: That is a markup of $100\%$. ::: Doubled the cost.
+~plan Markup is added to what the shop paid.
+>> $24 + 0.5 \times 24 = 36$ || Add $50\%$ of the cost.
+~rule Markup | rate $50\%$, cost $24$
+~check $36$ is one and a half lots of $24$.
+?? 24*1.5==36
+@@mcq Find the original
+A sale price is $\$51$ after a $15\%$ discount. What was the original price?
+* $\$60$ :: $51 \div 0.85$.
+- $\$58.65$ :: Adding $15\%$ of the sale price uses the wrong base. ::: Added $15\%$ to $51$.
+- $\$66$ :: Subtracting dollars is not a percent. ::: Added $15$ dollars.
+- $\$43.35$ :: The original price is larger than the sale price. ::: Took another $15\%$ off.
+~plan Let $P$ be the original price. The sale price is $85\%$ of it.
+>> $51 = 0.85P$, so $P = 60$ || Solve for the original price $P$.
+~rule Discount | rate $15\%$, sale price $51$
+~check Discounting the answer by $\$9$ brings it down to the sale price.
+?? abs(51/0.85-60)<1e-9
+@@frq Basic | One discount, one markup
+(a) [2] Find the sale price of a $\$64$ coat with a $25\%$ discount.
+~plan The discount is a share of the price.
+>> $0.25 \times 64 = 16$ || Find the discount. || M1
+~rule Discount | rate $25\%$, original $64$
+>> $\$48$ || Subtract from $64$. || A1
+~check $48$ is three quarters of $64$.
+= $\$48$
+?? 64*0.75==48
+(b) [2] A bike shop pays $\$150$ for a frame and adds $30\%$. Find the selling price.
+~plan The markup is a share of the cost.
+>> $0.3 \times 150 = 45$ || Find the markup. || M1
+~rule Markup | rate $30\%$, cost $150$
+>> $\$195$ || Add to $150$. || A1
+~check A one-step version agrees: selling price is $1.3$ times the cost.
+= $\$195$
+?? 150*1.3==195
+@@frq On-level | Two offers
+A $\$55$ game can be bought with $20\%$ off or with $\$9$ off.
+
+(a) [2] Which offer gives the lower price, and by how much?
+~plan Find the price under each offer and compare.
+>> $55 \times 0.8 = 44$ || Find the price with the percent offer. || M1
+~rule Discount | rate $20\%$, original $55$
+>> $20\%$ off, by $\$2$ || Compare with $55 - 9 = 46$. || A1
+~check The percent offer takes $11$ off and the other takes $9$ off.
+= $20\%$ off, by $\$2$
+?? (55-9)-55*0.8==2
+(b) [2] For what starting price would the two offers give the same amount off?
+~plan Set the percent discount equal to the fixed one, with $P$ for the price.
+>> $0.2P = 9$ || Write the equation. || M1
+>> $P = 45$ dollars || Divide by $0.2$. || A1
+~rule Multiplying both sides | divide by $0.2$
+~check A fifth of $45$ is exactly $9$.
+= $\$45$
+?? abs(0.2*45-9)<1e-9
+@@frq Advanced | Markup then discount
+A shop buys a jacket for $\$40$, marks it up by $60\%$ and later discounts that price by $25\%$.
+
+(a) [2] Find the final price.
+~plan Do the changes in order, each on the latest price.
+>> $40 \times 1.6 = 64$ || Apply the markup. || M1
+>> $64 \times 0.75 = 48$ || Apply the discount. || A1
+~rule Discount | rate $25\%$, original $64$
+~check The discount of $16$ is a quarter of $64$.
+= $\$48$
+?? 40*1.6*0.75==48
+(b) [2] What percent of the cost is the profit?
+~plan Profit is the final price less the cost.
+>> $48 - 40 = 8$ || Find the profit. || M1
+>> $\dfrac{8}{40} = 20\%$ || Compare with the cost. || A1
+~rule Percent of change | change $8$, original $40$
+~check Twenty percent of $40$ is $8$.
+= $20\%$
+?? (48-40)/40==0.2
+@@page 6 | Sales tax, tips and total cost | Sales tax, tips and total cost | 5 | Percents | NC
+Add a percent for tax or a tip to find what is paid.
+@@mcq Tax
+A $\$30$ book has $8\%$ tax. What is the total?
+* $\$32.40$ :: $30 + 2.40$.
+- $\$38$ :: Take $8\%$ of the price, not $8$ dollars. ::: Added $8$.
+- $\$2.40$ :: That is the tax alone. ::: Stopped early.
+- $\$27.60$ :: Tax adds to the price. ::: Subtracted it.
+~plan Work out the tax and add it to the price.
+>> $30 + 0.08 \times 30 = 32.40$ || Add $8\%$ of $30$.
+~rule Percent equation | $p = 8$, $w = 30$
+~check Each percent of $30$ is thirty cents, and eight of them come to $\$2.40$.
+?? abs(30*1.08-32.4)<1e-9
+@@mcq Tip
+A meal costs $\$22$ and the tip is $15\%$. How much is the tip?
+* $\$3.30$ :: $0.15 \times 22$.
+- $\$15$ :: The tip is a percent, not dollars. ::: Took $15$ dollars.
+- $\$25.30$ :: That is the total. ::: Added the tip to the meal.
+- $\$1.47$ :: Multiply by the percent. ::: Divided $22$ by $15$.
+~plan The tip is a share of the meal's price.
+>> $0.15 \times 22 = 3.30$ || Multiply.
+~rule Percent equation | $p = 15$, $w = 22$
+~check $10\%$ is $2.20$ and $5\%$ is $1.10$.
+?? abs(0.15*22-3.3)<1e-9
+@@mcq Reverse
+The total with $5\%$ tax is $\$84$. What was the price before tax?
+* $\$80$ :: $84 \div 1.05$.
+- $\$79.80$ :: Taking $5\%$ off the total uses the wrong base. ::: Subtracted $5\%$ of $84$.
+- $\$88.20$ :: The price before tax is smaller. ::: Added another $5\%$.
+- $\$79$ :: A percent is not the same as dollars. ::: Subtracted $5$.
+~plan Let $P$ be the price before tax. The total is $105\%$ of it.
+>> $84 = 1.05P$, so $P = 80$ || Solve for the price $P$.
+~rule Percent equation | $p = 105$, $a = 84$
+~check Adding the tax of $\$4$ to the answer rebuilds the total.
+?? abs(84/1.05-80)<1e-9
+@@frq Basic | Total cost
+(a) [2] A $\$120$ chair has $6\%$ tax. Find the total.
+~plan Add the tax to the price.
+>> $0.06 \times 120 = 7.20$ || Find the tax. || M1
+~rule Percent equation | $p = 6$, $w = 120$
+>> $\$127.20$ || Add the tax. || A1
+~check One multiplier does both jobs at once, $1.06$ times the price.
+= $\$127.20$
+?? abs(120*1.06-127.2)<1e-9
+(b) [2] A $\$36$ dinner gets an $18\%$ tip. Find the total.
+~plan Add the tip to the dinner.
+>> $0.18 \times 36 = 6.48$ || Find the tip. || M1
+~rule Percent equation | $p = 18$, $w = 36$
+>> $\$42.48$ || Add the tip. || A1
+~check Multiplying by $1.18$ adds the tip in a single step and agrees.
+= $\$42.48$
+?? abs(36*1.18-42.48)<1e-9
+@@frq On-level | Lunch with friends
+Lunch costs $\$48$. A $12\%$ tip is added and then the bill is shared equally among $4$ people.
+
+(a) [3] How much does each person pay?
+~plan Total first, then share.
+>> $48 \times 0.12 = 5.76$ || Find the tip. || M1
+~rule Percent equation | $p = 12$, $w = 48$
+>> $48 + 5.76 = 53.76$ || Add the tip. || M1
+>> $\$13.44$ || Divide by $4$. || A1
+~check Four shares of $13.44$ rebuild the whole bill of $53.76$.
+= $\$13.44$
+?? abs(48*1.12/4-13.44)<1e-9
+(b) [1] Is $\$15$ each enough?
+~plan Compare with what is owed.
+>> Yes, $15 > 13.44$ || Compare the amounts. || A1
+~skip rule: this step is plain arithmetic
+~check Four people paying $\$15$ give $\$60$, above the $\$53.76$ total.
+= Yes
+?? 15>13.44
+@@frq Advanced | Discount and tax
+A $\$90$ camera has a $20\%$ discount, then $10\%$ tax is added to the sale price.
+
+(a) [2] Find the total paid.
+~plan Discount first, then tax the new price.
+>> $90 \times 0.8 = 72$ || Apply the discount. || M1
+>> $72 \times 1.1 = 79.20$ || Add the tax. || A1
+~rule Discount | rate $20\%$, original $90$
+~check The tax of $7.20$ is a tenth of $72$.
+= $\$79.20$
+?? abs(90*0.8*1.1-79.2)<1e-9
+(b) [2] Would the total differ if the tax were added first and the discount second? Explain.
+~plan Swap the order of the two multipliers.
+>> $90 \times 1.1 \times 0.8 = 79.20$ || Work out the other order. || M1
+>> No, multiplying can be done in either order || Give the reason. || R1
+~skip rule: this is one product
+~check $0.8 \times 1.1 = 0.88$ either way.
+= No
+?? abs(90*1.1*0.8-79.2)<1e-9
+@@page 7 | Percent error | Percent error | 4 | Percents | NC
+Say how far an estimate is from the true value.
+@@mcq Error
+You estimate $50$ pages and the real number is $40$. What is the percent error?
+* $25\%$ :: $10 \div 40$.
+- $20\%$ :: Divide by the actual value. ::: Divided by the estimate.
+- $10\%$ :: $10$ is the number of pages off. ::: Used the difference as the percent.
+- $80\%$ :: That compares actual with estimate. ::: Gave a ratio, not an error.
+~plan Find the size of the miss and compare with the true value.
+>> $\dfrac{|50 - 40|}{40} = 0.25$ || Put in the estimate and actual.
+~rule Percent error | estimate $50$, actual $40$
+~check Since $25\%$ is one quarter, the miss of $10$ fits the true value of $40$.
+?? abs(50-40)/40==0.25
+@@mcq Under
+A length is measured as $19$ cm, and the true length is $20$ cm. What is the percent error?
+* $5\%$ :: $1 \div 20$.
+- $5.3\%$ :: Divide by the true length. ::: Divided by $19$.
+- $1\%$ :: The error is $1$ cm, not $1\%$. ::: Took centimeters as percent.
+- $95\%$ :: That is how much of the length was measured. ::: Gave the share, not the error.
+~plan The error is a size, so it is never negative.
+>> $\dfrac{|19 - 20|}{20} = 0.05$ || Use the absolute value of the difference.
+~rule Percent error | estimate $19$, actual $20$
+~check One twentieth is five hundredths.
+?? abs(19-20)/20==0.05
+@@mcq Which is better
+Ann guesses $90$ for a true value of $100$. Bo guesses $45$ for a true value of $50$. Whose percent error is smaller?
+* Neither, they are equal :: Both are $10\%$.
+- Ann, because $90$ is a larger number :: Percent error compares the miss with the true value. ::: Looked at the size of the guess.
+- Bo, because Bo's miss is only $5$ :: The miss of $5$ is out of $50$. ::: Compared the differences only.
+- Ann, because Ann's true value is larger :: The share is what counts. ::: Looked at the size of the true value.
+~plan Work out each error as a percent.
+>> $\dfrac{10}{100} = \dfrac{5}{50} = 10\%$ || Find both percent errors.
+~rule Percent error | each miss over its true value
+~check Both guesses are $\dfrac{9}{10}$ of the true value.
+?? 10/100==5/50
+@@frq Basic | Two errors
+(a) [2] A crowd is estimated at $510$ and counted at $600$. Find the percent error.
+~plan The counted number is the true one.
+>> $\dfrac{|510 - 600|}{600}$ || Set up the fraction. || M1
+~rule Percent error | estimate $510$, actual $600$
+>> $15\%$ || Change $0.15$ to a percent. || A1
+~check A shortfall of $90$ people from $600$ matches the answer.
+= $15\%$
+?? abs(510-600)/600==0.15
+(b) [2] A bag is labelled $2$ kg but weighs $1.9$ kg. Find the percent error of the label.
+~plan The weight is the true value.
+>> $\dfrac{|2 - 1.9|}{1.9}$ || Set up the fraction. || M1
+~rule Percent error | estimate $2$, actual $1.9$
+>> about $5.3\%$ || Divide and change to a percent. || A1
+~check $0.1$ is a little more than $5\%$ of $1.9$.
+= about $5.3\%$
+?? abs(0.1/1.9*100-5.26)<0.01
+@@frq On-level | Within the limit
+A part should be $80$ mm long. It passes if its percent error is at most $2\%$.
+
+(a) [2] A part measures $81.2$ mm. Does it pass?
+~plan Work out its percent error and compare with $2\%$.
+>> $\dfrac{1.2}{80} = 1.5\%$ || Find the percent error. || M1
+~rule Percent error | estimate $81.2$, actual $80$
+>> Yes, since $1.5\% \le 2\%$ || Compare. || R1
+~check $2\%$ of $80$ is $1.6$ mm, and the miss is only $1.2$ mm.
+= Yes
+?? (81.2-80)/80<0.02
+(b) [2] What is the shortest length that passes?
+~plan Take $2\%$ of the target off.
+>> $0.02 \times 80 = 1.6$ || Find the largest allowed miss. || M1
+>> $78.4$ mm || Subtract from $80$. || A1
+~rule Percent equation | $p = 2$, $w = 80$
+~check A part of $78.4$ mm misses by exactly the allowed share of $80$.
+= $78.4$ mm
+?? abs(80-1.6-78.4)<1e-9
+@@frq Advanced | Find the estimate
+The actual number of seats is $250$. An estimate had a percent error of $8\%$ and was too low.
+
+(a) [2] What was the estimate?
+~plan A $8\%$ error on $250$ is a fixed number of seats.
+>> $0.08 \times 250 = 20$ || Find the size of the miss. || M1
+>> $230$ seats || Subtract, because the estimate was low. || A1
+~rule Percent equation | $p = 8$, $w = 250$
+~check Testing $230$ against the true $250$ gives the stated $8\%$.
+= $230$
+?? abs(230-250)/250==0.08
+(b) [2] Another estimate was $8\%$ too high. How far apart are the two estimates?
+~plan A high estimate is the same miss above.
+>> $250 + 20 = 270$ || Find the high estimate. || M1
+>> $40$ seats || Subtract the low one. || A1
+~skip rule: this is one sum and one difference
+~check The two misses of $20$ add to $40$.
+= $40$
+?? 270-230==40
+@@page 8 | Simple interest | Simple interest and balances | 3 | Percents | NC
+Use I = Prt for money saved or borrowed.
+@@mcq Interest
+What is the simple interest on $\$500$ at $4\%$ a year for $3$ years?
+* $\$60$ :: $500 \times 0.04 \times 3$.
+- $\$20$ :: That is one year only. ::: Left out the time.
+- $\$6000$ :: The rate must be a decimal. ::: Used $4$ instead of $0.04$.
+- $\$560$ :: That is the balance. ::: Added the principal.
+~plan Multiply principal, rate and time.
+>> $I = 500 \times 0.04 \times 3 = 60$ || Substitute into the formula.
+~rule Simple interest | $P = 500$, $r = 0.04$, $t = 3$
+~check Each year earns $20$, and three years earn $60$.
+?? abs(500*0.04*3-60)<1e-9
+@@mcq Months
+How many years is $9$ months?
+* $0.75$ :: $9 \div 12$.
+- $9$ :: The rate is per year, so change months to years. ::: Used months as years.
+- $0.9$ :: A year has $12$ months, not $10$. ::: Divided by $10$.
+- $1.33$ :: That is $12 \div 9$. ::: Divided the wrong way round.
+~plan Time in the formula is measured in years.
+>> $9 \div 12 = 0.75$ || Divide by the months in a year.
+~rule Unit rate | $12$ months in $1$ year
+~check Three quarters of $12$ is $9$.
+?? 9/12==0.75
+@@mcq Rate
+$\$300$ earns $\$27$ simple interest in $2$ years. What is the yearly rate?
+* $4.5\%$ :: $27 \div (300 \times 2)$.
+- $9\%$ :: The interest was earned over two years. ::: Left out the time.
+- $2.25\%$ :: Divide by $300$ and by $2$, not by $600$ twice. ::: Halved again.
+- $13.5\%$ :: That is interest per year in dollars. ::: Gave dollars as percent.
+~plan Solve $I = Prt$ for the rate.
+>> $27 = 600r$, so $r = 0.045$ || Divide by $P \times t$.
+~rule Simple interest | $I = 27$, $P = 300$, $t = 2$
+~check $4.5\%$ of $300$ is $13.50$ a year.
+?? abs(27/600-0.045)<1e-12
+@@frq Basic | Interest and balance
+(a) [2] Find the interest on $\$800$ at $3\%$ for $5$ years.
+~plan Multiply the three values.
+>> $800 \times 0.03 \times 5$ || Put the values into the formula. || M1
+~rule Simple interest | $P = 800$, $r = 0.03$, $t = 5$
+>> $\$120$ || Multiply. || A1
+~check Each year earns $24$, and $5 \times 24 = 120$.
+= $\$120$
+?? abs(800*0.03*5-120)<1e-9
+(b) [1] Find the balance after the $5$ years.
+~plan The balance is the deposit plus the interest.
+>> $800 + 120 = 920$ || Add. || A1
+~skip rule: this step is plain arithmetic
+~check The balance is above the deposit, as it should be.
+= $\$920$
+?? 800+120==920
+@@frq On-level | A short loan
+Sam borrows $\$1200$ at $6\%$ simple interest for $18$ months.
+
+(a) [3] How much interest does Sam pay?
+~plan Change the months to years first.
+>> $18 \div 12 = 1.5$ years || Convert the time. || M1
+>> $1200 \times 0.06 \times 1.5$ || Substitute into the formula. || M1
+~rule Simple interest | $P = 1200$, $r = 0.06$, $t = 1.5$
+>> $\$108$ || Multiply. || A1
+~check One year costs $72$ and half a year costs $36$.
+= $\$108$
+?? abs(1200*0.06*1.5-108)<1e-9
+(b) [2] Sam repays the loan and interest in $18$ equal monthly payments. Find each payment.
+~plan Total owed shared over the months.
+>> $1200 + 108 = 1308$ || Add the interest to the loan. || M1
+>> $\$72.67$ (to the nearest cent) || Divide by $18$. || A1
+~skip rule: this is a sum and one division
+~check $18 \times 72.67$ is about $1308.06$.
+= $\$72.67$
+?? abs(1308/18-72.6667)<0.001
+@@frq Advanced | How long?
+Kim deposits $\$350$ at $2.4\%$ simple interest.
+
+(a) [3] How long until the balance is $\$392$?
+~plan First find how much interest is needed.
+>> $392 - 350 = 42$ || Find the interest needed. || M1
+>> $42 = 350 \times 0.024 \times t$ || Put the values into the formula. || M1
+~rule Simple interest | $I = 42$, $P = 350$, $r = 0.024$
+>> $t = 5$ years || Divide by $8.4$. || A1
+~check Each year earns $8.40$, so $5$ years earn $42$.
+= $5$ years
+?? abs(350*0.024*5-42)<1e-9
+(b) [2] What rate would give the same balance in $4$ years?
+~plan The interest is still $42$, now over $4$ years.
+>> $42 = 350 \times r \times 4$ || Put the values in, with $r$ unknown. || M1
+>> $r = 0.03$, so $3\%$ || Divide by $1400$. || A1
+~rule Simple interest | $I = 42$, $P = 350$, $t = 4$
+~check $3\%$ of $350$ is $10.50$, and four lots are $42$.
+= $3\%$
+?? abs(350*0.03*4-42)<1e-9

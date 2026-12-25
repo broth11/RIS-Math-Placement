@@ -1,0 +1,295 @@
+@@mcq 1 | Decimal to percent
+Which percent is equal to $0.625$?
+* $62.5\%$ :: Multiply by $100$.
+- $6.25\%$ :: The point moves two places. ::: Moved it one place.
+- $625\%$ :: That would be more than six wholes. ::: Moved it three places.
+- $0.625\%$ :: A percent sign divides by $100$. ::: Only added the sign.
+~plan A percent is the number of hundredths.
+>> $0.625 \times 100 = 62.5\%$ || Move the point two places right.
+~rule Percent as a decimal | $p = 62.5$
+~check $62.5\%$ is five eighths, which is $0.625$.
+?? abs(0.625*100-62.5)<1e-9
+@@mcq 2 | What percent
+$12$ is what percent of $48$?
+* $25\%$ :: $\dfrac{12}{48} = \dfrac14$.
+- $4\%$ :: That is $48 \div 12$. ::: Divided the wrong way round.
+- $12\%$ :: The number itself is not the percent. ::: Read the part as the percent.
+- $36\%$ :: Divide, do not subtract. ::: Subtracted $12$ from $48$.
+~plan Put the part over the whole.
+>> $\dfrac{12}{48} = \dfrac{25}{100}$ || Write the share out of $100$.
+~rule Percent proportion | $a = 12$, $w = 48$
+~check Four lots of $12$ make $48$.
+?? R(12,48)==R(25,100)
+@@mcq 3 | Percent of
+What is $35\%$ of $140$?
+* $49$ :: $0.35 \times 140$.
+- $4$ :: A percent of a number is a product. ::: Divided $140$ by $35$.
+- $105$ :: That takes $35$ away. ::: Subtracted.
+- $490$ :: Check the place of the point. ::: Multiplied by $3.5$.
+~plan Change the percent to a decimal and multiply.
+>> $0.35 \times 140 = 49$ || Multiply.
+~rule Percent equation | $p = 35$, $w = 140$
+~check Built from tenths: three lots of $14$ and half of one more.
+?? abs(0.35*140-49)<1e-9
+@@mcq 4 | Decrease
+A price falls from $\$25$ to $\$21$. What is the percent decrease?
+* $16\%$ :: $4 \div 25$.
+- $19\%$ :: The starting price is the base. ::: Divided by $21$.
+- $4\%$ :: $4$ dollars is not $4$ percent. ::: Used the change.
+- $84\%$ :: That is what is left. ::: Gave the remaining share.
+~plan Change over original.
+>> $\dfrac{25 - 21}{25} = 0.16$ || Subtract and divide by $25$.
+~rule Percent of change | change $4$, original $25$
+~check Four dollars out of twenty-five is sixteen out of a hundred.
+?? (25-21)/25==0.16
+@@mcq 5 | Sale price
+An item is $\$84$ with $25\%$ off. What is the sale price?
+* $\$63$ :: $84 \times 0.75$.
+- $\$59$ :: $25$ percent is not $25$ dollars. ::: Subtracted $25$.
+- $\$21$ :: That is the discount. ::: Stopped early.
+- $\$105$ :: A discount reduces the price. ::: Added the discount.
+~plan The buyer pays $75\%$.
+>> $84 \times 0.75 = 63$ || Multiply.
+~rule Discount | rate $25\%$, original $84$
+~check A quarter of $84$ is $21$, and $84 - 21 = 63$.
+?? 84*0.75==63
+@@mcq 6 | With tax
+A $\$50$ game has $7\%$ tax. What is the total?
+* $\$53.50$ :: $50 + 3.50$.
+- $\$57$ :: Add $7\%$ of the price, not $7$ dollars. ::: Added $7$.
+- $\$3.50$ :: That is only the tax. ::: Stopped early.
+- $\$46.50$ :: Tax increases the total. ::: Subtracted.
+~plan Add the tax to the price.
+>> $50 + 0.07 \times 50 = 53.50$ || Find the tax and add it.
+~rule Percent equation | $p = 7$, $w = 50$
+~check Using a single multiplier, $1.07$, lands on the same total.
+?? abs(50*1.07-53.5)<1e-9
+@@mcq 7 | Error
+The estimate is $27$ and the actual value is $30$. What is the percent error?
+* $10\%$ :: $3 \div 30$.
+- $11.1\%$ :: Divide by the actual value. ::: Divided by $27$.
+- $3\%$ :: The miss is $3$, not $3\%$. ::: Used the difference.
+- $90\%$ :: That is the estimate as a share. ::: Gave a ratio.
+~plan Compare the miss with the actual value.
+>> $\dfrac{|27 - 30|}{30} = 0.1$ || Put into the formula.
+~rule Percent error | estimate $27$, actual $30$
+~check A tenth of $30$ is $3$.
+?? abs(27-30)/30==0.1
+@@mcq 8 | Interest
+What is the simple interest on $\$600$ at $5\%$ a year for $2$ years?
+* $\$60$ :: $600 \times 0.05 \times 2$.
+- $\$30$ :: That is one year. ::: Left out the time.
+- $\$6000$ :: Write $5\%$ as $0.05$. ::: Used $5$.
+- $\$660$ :: That is the balance. ::: Added the principal.
+~plan Multiply the three values.
+>> $600 \times 0.05 \times 2 = 60$ || Substitute into the formula.
+~rule Simple interest | $P = 600$, $r = 0.05$, $t = 2$
+~check Each year earns $30$.
+?? abs(600*0.05*2-60)<1e-9
+@@frq 1 | On-level | Three amounts
+Consider $\dfrac58$, $61\%$ and $0.6$.
+
+(a) [2] Order them from least to greatest.
+~plan Change all three to percents.
+>> $\dfrac58 = 62.5\%$ and $0.6 = 60\%$ || Convert the fraction and the decimal. || M1
+>> $0.6,\; 61\%,\; \dfrac58$ || Order the percents. || A1
+~rule Percent as a decimal | $p = 62.5$ and $p = 60$
+~check In decimals the order is $0.600$, $0.610$, $0.625$.
+= $0.6,\; 61\%,\; \dfrac58$
+?? 0.6<0.61<R(5,8)
+(b) [2] A jar is $\dfrac58$ full. What percent is empty?
+~plan The empty part is the rest of $100\%$.
+>> $\dfrac58 = 62.5\%$ || Write the full part as a percent. || M1
+>> $37.5\%$ || Subtract from $100\%$. || A1
+~rule Equivalent fractions | $k = 12.5$
+~check The empty share is three eighths, and that is $0.375$ as a decimal.
+= $37.5\%$
+?? 100-62.5==37.5
+@@frq 2 | On-level | Concert seats
+A hall has $300$ seats and $171$ of them are sold.
+
+(a) [2] What percent of the seats are sold?
+~plan Sold seats are the part.
+>> $\dfrac{171}{300} = \dfrac{p}{100}$ || Write the proportion. || M1
+~rule Percent proportion | $a = 171$, $w = 300$
+>> $57\%$ || Solve for $p$. || A1
+~check $300$ is three hundreds, and $171 \div 3 = 57$.
+= $57\%$
+?? 171/300==0.57
+(b) [2] How many more must be sold to reach $80\%$?
+~plan Find the number for $80\%$ and subtract.
+>> $0.8 \times 300 = 240$ || Find $80\%$ of the seats. || M1
+>> $69$ seats || Subtract those already sold. || A1
+~rule Percent equation | $p = 80$, $w = 300$
+~check $57\% + 23\% = 80\%$, and $23\%$ of $300$ is $69$.
+= $69$
+?? 0.8*300-171==69
+@@frq 3 | On-level | Muffins
+A baker made $225$ muffins and sold $64\%$ of them.
+
+(a) [2] How many did the baker sell?
+~plan The number sold is a part of the total.
+>> $0.64 \times 225$ || Take $64\%$ of the batch. || M1
+~rule Percent equation | $p = 64$, $w = 225$
+>> $144$ muffins || Multiply. || A1
+~check $64 \times 225 = 14400$, then divide by $100$.
+= $144$
+?? abs(0.64*225-144)<1e-9
+(b) [2] The next day $117$ sold, which was $52\%$ of that day's batch. How many were made?
+~plan The whole is unknown.
+>> $117 = 0.52w$ || Write the equation with $w$ made. || M1
+>> $w = 225$ || Divide by $0.52$. || A1
+~rule Percent equation | $a = 117$, $p = 52$
+~check Going forward, $0.52$ times $225$ returns the $117$ muffins sold.
+= $225$
+?? abs(117/0.52-225)<1e-9
+@@frq 4 | On-level | A plant
+A plant grows from $45$ cm to $54$ cm.
+
+(a) [2] Find the percent increase.
+~plan Divide the growth by the starting height.
+>> $\dfrac{54 - 45}{45}$ || Set up the change over the original. || M1
+~rule Percent of change | change $9$, original $45$
+>> $20\%$ || Change $0.2$ to a percent. || A1
+~check A fifth of $45$ is $9$.
+= $20\%$
+?? (54-45)/45==0.2
+(b) [2] It then grows by another $25\%$. How tall is it now?
+~plan The new percent uses $54$ cm.
+>> $0.25 \times 54 = 13.5$ || Find the new growth. || M1
+>> $67.5$ cm || Add to $54$. || A1
+~rule Percent equation | $p = 25$, $w = 54$
+~check A single multiplier of $1.25$ applied to $54$ agrees.
+= $67.5$ cm
+?? 54*1.25==67.5
+@@frq 5 | On-level | Shoe shop
+A shop buys a pair of shoes for $\$35$ and marks it up by $80\%$.
+
+(a) [2] Find the selling price.
+~plan Add the markup to the cost.
+>> $35 \times 0.8 = 28$ || Find the markup. || M1
+~rule Markup | rate $80\%$, cost $35$
+>> $\$63$ || Add it to $35$. || A1
+~check The whole price is $1.8$ lots of the cost, which gives $63$ too.
+= $\$63$
+?? abs(35*1.8-63)<1e-9
+(b) [2] Later the price is cut by one third. Find the new price and the profit.
+~plan Take a third off the selling price.
+>> $63 \times \dfrac23 = 42$ || Apply the cut. || M1
+>> Profit $\$7$ || Subtract the cost. || A1
+~rule Discount | a third off, original $63$
+~check $63 - 21 = 42$, and $42 - 35 = 7$.
+= $\$42$, profit $\$7$
+?? R(2,3)*63-35==7
+@@frq 6 | On-level | Family dinner
+A dinner costs $\$72$. Tax is $5\%$ and the tip is $15\%$, both worked out on the $\$72$.
+
+(a) [3] Find the total paid.
+~plan Find each extra amount and add.
+>> $0.05 \times 72 = 3.60$ || Find the tax. || M1
+>> $0.15 \times 72 = 10.80$ || Find the tip. || M1
+~rule Percent equation | $w = 72$ each time
+>> $\$86.40$ || Add the three amounts. || A1
+~check Both extras are $20\%$ together, and $1.2 \times 72 = 86.4$.
+= $\$86.40$
+?? abs(72*1.2-86.4)<1e-9
+(b) [1] Three people share it equally. How much is each share?
+~plan Divide the total by $3$.
+>> $\$28.80$ || Share the total by three. || A1
+~skip rule: this is one division
+~check Three lots of $28.80$ make $86.40$.
+= $\$28.80$
+?? abs(86.4/3-28.8)<1e-9
+@@frq 7 | On-level | Sweets in a jar
+A jar holds $375$ sweets. Jo guesses $450$.
+
+(a) [2] Find Jo's percent error.
+~plan The true number is $375$.
+>> $\dfrac{|450 - 375|}{375}$ || Set up the error fraction. || M1
+~rule Percent error | estimate $450$, actual $375$
+>> $20\%$ || Change $0.2$ to a percent. || A1
+~check A fifth of $375$ is $75$.
+= $20\%$
+?? abs(450-375)/375==0.2
+(b) [2] Kai's guess is too low with a percent error of $4\%$. What did Kai guess?
+~plan Take $4\%$ of the true value off.
+>> $0.04 \times 375 = 15$ || Find the miss. || M1
+>> $360$ || Subtract from $375$. || A1
+~rule Percent equation | $p = 4$, $w = 375$
+~check A miss of $15$ sweets out of $375$ is the stated $4\%$.
+= $360$
+?? abs(360-375)/375==0.04
+@@frq 8 | On-level | Savings account
+Mia deposits $\$1500$ at $4\%$ simple interest for $30$ months.
+
+(a) [2] Find the interest.
+~plan Change months to years, then use the formula.
+>> $1500 \times 0.04 \times 2.5$ || Use $2.5$ years. || M1
+~rule Simple interest | $P = 1500$, $r = 0.04$, $t = 2.5$
+>> $\$150$ || Multiply. || A1
+~check One year earns $60$, so $2.5$ years earn $150$.
+= $\$150$
+?? abs(1500*0.04*2.5-150)<1e-9
+(b) [1] Find the balance at the end.
+~plan Balance is deposit plus interest.
+>> $\$1650$ || Add $150$ to $1500$. || A1
+~skip rule: this step is plain arithmetic
+~check The gain is a tenth of the deposit.
+= $\$1650$
+?? 1500+150==1650
+@@frq 2,3,4 | Multistage | A club over two years
+Last year a club had $80$ members and $65\%$ of them were girls.
+
+(a) [2] How many girls were in the club?
+~plan Take $65\%$ of $80$.
+>> $0.65 \times 80$ || Multiply by the decimal. || M1
+~rule Percent equation | $p = 65$, $w = 80$
+>> $52$ girls || Work it out. || A1
+~check Forty plus twelve from the two smaller percents also makes $52$.
+= $52$
+?? abs(0.65*80-52)<1e-9
+(b) [2] This year membership is $15\%$ higher. How many members are there?
+~plan Add $15\%$ of $80$.
+>> $0.15 \times 80 = 12$ || Find the increase. || M1
+>> $92$ members || Add it to $80$. || A1
+~rule Percent equation | $p = 15$, $w = 80$
+~check Growth by $15\%$ means a multiplier of $1.15$, and that gives $92$.
+= $92$
+?? abs(80*1.15-92)<1e-9
+(c) [3] Now $46$ members are girls. What percent is that, and did the number of girls rise or fall?
+~plan Compare $46$ with $92$, and then with last year.
+>> $\dfrac{46}{92}$ || Part over the new total. || M1
+~rule Percent proportion | $a = 46$, $w = 92$
+>> $50\%$ || Simplify to a percent. || A1
+>> The number of girls fell from $52$ to $46$ || Compare the counts. || R1
+~check The share fell from $65\%$ to $50\%$ as well.
+= $50\%$, fallen
+?? 46/92==0.5 and 46<52
+@@frq 4,5,8 | Multistage | Buying a bike
+A bike costs $\$240$. The shop raises the price by $5\%$ and later offers $10\%$ off the new price.
+
+(a) [2] Find the price after the rise.
+~plan Add $5\%$ to $240$.
+>> $240 \times 1.05$ || Apply the increase. || M1
+~rule Percent equation | $p = 5$, $w = 240$
+>> $\$252$ || Multiply. || A1
+~check The rise of $12$ is $5\%$ of $240$.
+= $\$252$
+?? abs(240*1.05-252)<1e-9
+(b) [2] Find the price after the discount.
+~plan The discount is taken from $252$.
+>> $252 \times 0.9$ || Apply the discount. || M1
+~rule Discount | rate $10\%$, original $252$
+>> $\$226.80$ || Multiply. || A1
+~check Taking a tenth, $25.20$, away from $252$ leaves the same price.
+= $\$226.80$
+?? abs(252*0.9-226.8)<1e-9
+(c) [3] Ana borrows $\$226.80$ for one year at $5\%$ simple interest. What does she repay?
+~plan Interest for one year, added to the loan.
+>> $226.80 \times 0.05 \times 1$ || Find the interest. || M1
+~rule Simple interest | $P = 226.8$, $r = 0.05$, $t = 1$
+>> $11.34$ || Work it out. || A1
+>> $\$238.14$ || Add to the amount borrowed. || A1
+~check Borrowed money grows by the multiplier $1.05$ in one year.
+= $\$238.14$
+?? abs(226.8*1.05-238.14)<1e-9

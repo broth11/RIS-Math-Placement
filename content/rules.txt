@@ -499,3 +499,9 @@ Change | $\text{change} = \text{new} - \text{old}$ | The change is what must be 
 Fraction as a division | $\dfrac{a}{b} = a \div b$ | Sharing $a$ wholes among $b$ people gives each one $\dfrac{a}{b}$ of a whole.
 Multiplying both sides | if $a = b$, then $ac = bc$, and the same for dividing by a number that is not $0$ | Equal amounts stay equal when both are scaled in the same way.
 Unit rate | $\text{unit rate} = \dfrac{\text{amount}}{\text{number of units}}$ | Sharing the amount equally over all the units leaves the amount for one unit.
+Percent proportion | $\dfrac{a}{w} = \dfrac{p}{100}$, where $a$ is the part, $w$ the whole and $p$ the percent | Both sides give the part as a share of the whole, one out of the whole and one out of $100$.
+Percent equation | $a = \dfrac{p}{100} \times w$, where $a$ is the part and $w$ the whole | Taking $p\%$ of a number means taking that fraction of it.
+Percent of change | $\dfrac{\text{amount of change}}{\text{original amount}} \times 100$ | The change is measured against where it started, so the same change counts for more on a small amount.
+Discount | $\text{sale price} = \text{original price} - \text{discount}$, with discount $=$ rate $\times$ original price | The percent taken off is a share of the starting price.
+Markup | $\text{selling price} = \text{cost} + \text{markup}$, with markup $=$ rate $\times$ cost | A shop adds a share of what it paid to cover its costs.
+Percent error | $\dfrac{|\text{estimate} - \text{actual}|}{\text{actual}} \times 100$ | It compares the size of the miss with the true amount.

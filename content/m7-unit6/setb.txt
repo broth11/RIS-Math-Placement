@@ -1,0 +1,293 @@
+@@mcq 1 | Greatest
+Which number is the greatest?
+* $\dfrac23$ :: It is $0.666\ldots$, above the others.
+- $65\%$ :: That is $0.65$, below two thirds. ::: Took the percent as largest.
+- $0.66$ :: Two thirds is a little more. ::: Took $0.66$ as equal to two thirds.
+- $\dfrac{33}{50}$ :: That is $0.66$. ::: Trusted the large numbers in the fraction.
+~plan Write every number as a decimal.
+>> $0.666\ldots$ beats $0.65,\; 0.66,\; 0.66$ || Convert and compare.
+~rule Fraction as a division | $2 \div 3$
+~check Two thirds of $300$ is $200$, above $195$ and $198$.
+?? R(2,3)>0.66 and R(33,50)==R(66,100)
+@@mcq 2 | Small percent
+What is $4\%$ of $350$?
+* $14$ :: $0.04 \times 350$.
+- $140$ :: $4\%$ is $0.04$. ::: Multiplied by $0.4$.
+- $87.5$ :: That is $350 \div 4$. ::: Divided by $4$.
+- $1400$ :: Divide by $100$ too. ::: Multiplied by $4$ only.
+~plan One percent is easy to find first.
+>> $0.04 \times 350 = 14$ || Multiply.
+~rule Percent proportion | $p = 4$, $w = 350$
+~check Find one percent first, $3.5$, then take four of them.
+?? abs(0.04*350-14)<1e-9
+@@mcq 3 | Whole
+$27$ is $90\%$ of what number?
+* $30$ :: $27 \div 0.9$.
+- $24.3$ :: That is $90\%$ of $27$. ::: Multiplied.
+- $117$ :: Percents are not added. ::: Added $90$.
+- $3$ :: That is the other $10\%$. ::: Gave the remainder.
+~plan The unknown is the whole $w$.
+>> $27 = 0.9w$, so $w = 30$ || Divide by $0.9$.
+~rule Percent equation | $a = 27$, $p = 90$
+~check Taking nine tenths of the answer returns $27$.
+?? abs(27/0.9-30)<1e-9
+@@mcq 4 | Which change
+Which change is a $40\%$ increase?
+* From $30$ to $42$ :: $12 \div 30 = 0.4$.
+- From $42$ to $30$ :: That is a fall. ::: Ignored the direction.
+- From $60$ to $100$ :: That is $40$ more, not $40\%$. ::: Read the difference as the percent.
+- From $100$ to $60$ :: That is a decrease. ::: Took a $40\%$ decrease.
+~plan Divide each change by where it starts.
+>> $\dfrac{42 - 30}{30} = 0.4$ || Check the first option.
+~rule Percent of change | change $12$, original $30$
+~check Adding $12$ to the start of $30$ is two fifths more.
+?? (42-30)/30==0.4
+@@mcq 5 | Discount rate
+A $\$50$ toy now costs $\$41$. What percent discount is that?
+* $18\%$ :: $9 \div 50$.
+- $22\%$ :: The original price is the base. ::: Divided by $41$.
+- $9\%$ :: $9$ is dollars. ::: Used the change.
+- $82\%$ :: That is the share still paid. ::: Gave what remains.
+~plan Discount divided by the original price.
+>> $\dfrac{50 - 41}{50} = 0.18$ || Divide the saving by $50$.
+~rule Percent of change | change $9$, original $50$
+~check The saving of $9$ dollars is $18$ out of every $100$.
+?? (50-41)/50==0.18
+@@mcq 6 | Which tip
+A $\$50$ bill is paid with $\$57.50$, tip included. What percent was the tip?
+* $15\%$ :: $7.50 \div 50$.
+- $7.5\%$ :: $7.50$ is dollars. ::: Used the dollar amount.
+- $13\%$ :: The bill is the base. ::: Divided by $57.50$.
+- $115\%$ :: That is the whole payment. ::: Gave the total share.
+~plan Find the tip in dollars first.
+>> $\dfrac{57.50 - 50}{50} = 0.15$ || Divide the tip by the bill.
+~rule Percent equation | $a = 7.5$, $w = 50$
+~check The tip of $7.50$ is what $0.15$ times the bill gives.
+?? abs((57.5-50)/50-0.15)<1e-9
+@@mcq 7 | Which estimate
+The actual value is $20$. Which estimate has a percent error of $10\%$?
+* $18$ :: The miss of $2$ is a tenth of $20$.
+- $10$ :: $10$ is the percent, not the estimate. ::: Used the percent as the answer.
+- $19$ :: That is $5\%$ off. ::: Took a miss of $1$.
+- $30$ :: That is $50\%$ off. ::: Added $10$.
+~plan A $10\%$ error on $20$ is a miss of $2$.
+>> $20 - 2 = 18$ || Subtract the miss.
+~rule Percent error | estimate $18$, actual $20$
+~check $22$ would also give $10\%$, but it is not listed.
+?? abs(18-20)/20==0.1
+@@mcq 8 | Time
+How long does $\$400$ take to earn $\$60$ at $5\%$ simple interest?
+* $3$ years :: $60 \div 20$.
+- $12$ years :: The yearly interest is $20$, not $5$. ::: Divided $60$ by $5$.
+- $30$ years :: Use $0.05$. ::: Slipped a place.
+- $1.5$ years :: Each year earns $20$, not $40$. ::: Doubled the yearly interest.
+~plan Find the interest for one year first.
+>> $60 = 400 \times 0.05 \times t$, so $t = 3$ || Solve for the time.
+~rule Simple interest | $I = 60$, $P = 400$, $r = 0.05$
+~check Three years of $20$ make $60$.
+?? abs(400*0.05*3-60)<1e-9
+@@frq 1 | On-level | A small percent
+(a) [2] Write $3.2\%$ as a decimal and as a fraction in simplest form.
+~plan Divide by $100$, then reduce.
+>> $0.032$ || Move the point two places left. || A1
+>> $\dfrac{4}{125}$ || Write $\dfrac{32}{1000}$ and reduce by $8$. || A1
+~rule Percent as a decimal | $p = 3.2$
+~check Dividing the top by the bottom returns the decimal $0.032$.
+= $0.032$ and $\dfrac{4}{125}$
+?? R(4,125)==R(32,1000)
+(b) [2] Which is larger, $3.2\%$ or $\dfrac{1}{30}$?
+~plan Compare both as decimals.
+>> $\dfrac{1}{30} = 0.0333\ldots$ || Divide $1$ by $30$. || M1
+>> $\dfrac{1}{30}$ is larger || Compare with $0.032$. || A1
+~rule Fraction as a division | $1 \div 30$
+~check As percents they are $3.33\%$ and $3.2\%$.
+= $\dfrac{1}{30}$
+?? R(1,30)>R(32,1000)
+@@frq 2 | On-level | Glasses
+In a class of $32$ students, $12$ wear glasses.
+
+(a) [2] What percent wear glasses?
+~plan Use the number with glasses as the part.
+>> $\dfrac{12}{32} = \dfrac{p}{100}$ || Write the proportion. || M1
+~rule Percent proportion | $a = 12$, $w = 32$
+>> $37.5\%$ || Solve for $p$. || A1
+~check $12 \div 32$ is three eighths.
+= $37.5\%$
+?? 12/32==0.375
+(b) [2] How many more students with glasses would make it half the class, if nobody leaves?
+~plan Each student who starts wearing glasses adds one, and the class stays at $32$.
+>> $0.5 \times 32 = 16$ || Find half the class. || M1
+>> $4$ students || Subtract the $12$. || A1
+~skip rule: this is half and a difference
+~check $16 \div 32$ is exactly one half.
+= $4$
+?? 16-12==4
+@@frq 3 | On-level | Practice time
+A practice lasts $90$ minutes and $40\%$ of it is drills. Passing takes $25\%$ of the drill time.
+
+(a) [2] How long are the drills?
+~plan Take $40\%$ of $90$.
+>> $0.4 \times 90$ || Multiply by the decimal. || M1
+~rule Percent equation | $p = 40$, $w = 90$
+>> $36$ minutes || Work it out. || A1
+~check $10\%$ of $90$ is $9$, and four lots make $36$.
+= $36$ minutes
+?? abs(0.4*90-36)<1e-9
+(b) [2] What percent of the whole practice is passing?
+~plan Find the passing time and compare with $90$.
+>> $0.25 \times 36 = 9$ minutes || Take a quarter of the drills. || M1
+>> $10\%$ || Divide $9$ by $90$. || A1
+~rule Percent equation | $a = 9$, $w = 90$
+~check Since drills are $0.4$ of the time, passing is $0.25 \times 0.4 = 0.1$.
+= $10\%$
+?? 0.25*36/90==0.1
+@@frq 4 | On-level | A town
+A town of $1250$ people shrinks by $6\%$.
+
+(a) [2] Find the new population.
+~plan Subtract $6\%$ of $1250$.
+>> $0.06 \times 1250 = 75$ || Find the decrease. || M1
+>> $1175$ || Subtract it. || A1
+~rule Percent equation | $p = 6$, $w = 1250$
+~check The town keeps $94\%$, and that multiplier gives $1175$.
+= $1175$
+?? abs(1250*0.94-1175)<1e-9
+(b) [2] What percent increase would bring it back to $1250$?
+~plan The base is now the smaller population.
+>> $\dfrac{75}{1175}$ || Divide the change by $1175$. || M1
+~rule Percent of change | change $75$, original $1175$
+>> about $6.4\%$ || Change to a percent. || A1
+~check $1175 \times 1.064$ is close to $1250$.
+= about $6.4\%$
+?? abs(75/1175*100-6.38)<0.01
+@@frq 5 | On-level | Two coupons
+A $\$60$ jacket is $30\%$ off, and a coupon takes another $20\%$ off the sale price.
+
+(a) [2] Find the final price.
+~plan Apply the two discounts one after the other.
+>> $60 \times 0.7 = 42$ || Apply the first. || M1
+>> $42 \times 0.8 = 33.60$ || Apply the second. || A1
+~rule Discount | rate $20\%$, original $42$
+~check Keeping $70\%$ and then $80\%$ means keeping $56\%$ overall.
+= $\$33.60$
+?? abs(60*0.7*0.8-33.6)<1e-9
+(b) [2] What single discount gives the same price?
+~plan Compare the saving with $60$.
+>> $\dfrac{60 - 33.60}{60}$ || Divide the saving by the original. || M1
+~rule Percent of change | change $26.4$, original $60$
+>> $44\%$ || Change to a percent. || A1
+~check It is less than $30\% + 20\% = 50\%$.
+= $44\%$
+?? abs((60-33.6)/60-0.44)<1e-9
+@@frq 6 | On-level | A receipt
+A bill of $\$64.80$ includes $8\%$ tax.
+
+(a) [2] Find the price before tax.
+~plan Let $P$ be the price before tax. The bill is $108\%$ of it.
+>> $64.80 = 1.08P$ || Write the equation. || M1
+~rule Percent equation | $p = 108$, $a = 64.8$
+>> $\$60$ || Divide by $1.08$. || A1
+~check The tax of $4.80$ added to $60$ gives the printed bill.
+= $\$60$
+?? abs(64.8/1.08-60)<1e-9
+(b) [2] A $20\%$ tip is given on the price before tax. What is paid in all?
+~plan Add the tip to the bill.
+>> $0.2 \times 60 = 12$ || Find the tip. || M1
+>> $\$76.80$ || Add it to $64.80$. || A1
+~rule Percent equation | $p = 20$, $w = 60$
+~check Adding price, tax and tip separately gives $76.80$ as well.
+= $\$76.80$
+?? abs(64.8+12-76.8)<1e-9
+@@frq 7 | On-level | GPS distance
+A course is exactly $5$ km long, and a watch records $5.2$ km.
+
+(a) [2] Find the percent error of the watch.
+~plan The course length is the true value.
+>> $\dfrac{|5.2 - 5|}{5}$ || Set up the error fraction. || M1
+~rule Percent error | estimate $5.2$, actual $5$
+>> $4\%$ || Change $0.04$ to a percent. || A1
+~check $4\%$ of $5$ km is $0.2$ km.
+= $4\%$
+?? abs(abs(5.2-5)/5-0.04)<1e-9
+(b) [2] A second watch is $2\%$ short. What does it show?
+~plan Take $2\%$ of $5$ km off.
+>> $0.02 \times 5 = 0.1$ || Find the miss. || M1
+>> $4.9$ km || Subtract from $5$. || A1
+~rule Percent equation | $p = 2$, $w = 5$
+~check The shortfall of $0.1$ km is one fiftieth of the course.
+= $4.9$ km
+?? abs(5-0.1-4.9)<1e-9
+@@frq 8 | On-level | Earning interest
+Leo deposits $\$950$ at $2\%$ simple interest.
+
+(a) [2] Find the interest after $4$ years.
+~plan Multiply principal, rate and time.
+>> $950 \times 0.02 \times 4$ || Substitute into the formula. || M1
+~rule Simple interest | $P = 950$, $r = 0.02$, $t = 4$
+>> $\$76$ || Multiply. || A1
+~check One year earns $19$.
+= $\$76$
+?? abs(950*0.02*4-76)<1e-9
+(b) [2] After how many years has the deposit earned $\$133$?
+~plan Divide the interest wanted by one year's interest.
+>> $133 = 19t$ || Write the equation with $t$ years. || M1
+>> $t = 7$ years || Divide by $19$. || A1
+~rule Multiplying both sides | divide by $19$
+~check Seven years at $\$19$ each total $\$133$.
+= $7$ years
+?? 19*7==133
+@@frq 2,3,4 | Multistage | Library books
+A library has $1200$ books and $35\%$ are fiction.
+
+(a) [2] How many books are fiction?
+~plan Take $35\%$ of the total.
+>> $0.35 \times 1200$ || Multiply by the decimal. || M1
+~rule Percent equation | $p = 35$, $w = 1200$
+>> $420$ books || Work it out. || A1
+~check $10\%$ is $120$, and three and a half lots make $420$.
+= $420$
+?? abs(0.35*1200-420)<1e-9
+(b) [3] The library buys $80$ more fiction books. What percent is fiction now?
+~plan Both the fiction count and the total grow by $80$.
+>> $500$ fiction of $1280$ books || Add to both numbers. || M1
+>> $\dfrac{500}{1280} = 0.3906\ldots$ || Divide the part by the new whole. || M1
+~rule Percent proportion | $a = 500$, $w = 1280$
+>> about $39.1\%$ || Change to a percent. || A1
+~check Multiplying back, $0.391 \times 1280$ lands near $500$ books.
+= about $39.1\%$
+?? abs(500/1280*100-39.06)<0.01
+(c) [2] Find the percent increase in fiction books.
+~plan Compare the $80$ added books with the old fiction count.
+>> $\dfrac{80}{420}$ || Divide the change by $420$. || M1
+~rule Percent of change | change $80$, original $420$
+>> about $19\%$ || Change to a percent. || A1
+~check About a fifth of the old $420$ is near the $80$ added.
+= about $19\%$
+?? abs(80/420*100-19.05)<0.01
+@@frq 4,5,8 | Multistage | A television
+A shop buys a television for $\$300$ and marks it up by $40\%$.
+
+(a) [2] Find the selling price.
+~plan Add the markup to the cost.
+>> $300 \times 1.4$ || Apply the markup. || M1
+~rule Markup | rate $40\%$, cost $300$
+>> $\$420$ || Multiply. || A1
+~check The markup is $120$.
+= $\$420$
+?? abs(300*1.4-420)<1e-9
+(b) [2] In a sale the price is cut by $15\%$. Find the sale price.
+~plan The cut is taken from $420$.
+>> $420 \times 0.85$ || Apply the cut. || M1
+~rule Discount | rate $15\%$, original $420$
+>> $\$357$ || Multiply. || A1
+~check Removing the saving of $63$ from the ticket price leaves $357$.
+= $\$357$
+?? abs(420*0.85-357)<1e-9
+(c) [2] A buyer borrows $\$357$ at $8\%$ a year for $6$ months. How much interest is owed?
+~plan Six months is half a year.
+>> $357 \times 0.08 \times 0.5$ || Substitute into the formula. || M1
+~rule Simple interest | $P = 357$, $r = 0.08$, $t = 0.5$
+>> $\$14.28$ || Multiply. || A1
+~check $8\%$ of $357$ is $28.56$ a year, and half is $14.28$.
+= $\$14.28$
+?? abs(357*0.08*0.5-14.28)<1e-9
