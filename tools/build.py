@@ -63,6 +63,7 @@ UNITS = {
     "d7": ("m6-unit7", 7, "Equations and Inequalities"),
     "d8": ("m6-unit8", 8, "Surface Area and Volume"),
     "d9": ("m6-unit9", 9, "Statistical Measures"),
+    "d10": ("m6-unit10", 10, "Data Displays"),
     "t1": ("m10r-unit1", 1, "Polynomial Functions"),
     "t2": ("m10r-unit2", 2, "Rational Exponents and Radical Functions"),
     "t3": ("m10r-unit3", 3, "Rational Functions"),

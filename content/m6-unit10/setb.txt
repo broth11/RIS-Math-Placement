@@ -1,0 +1,143 @@
+@@mcq 1 | Stem plot
+What is the range?
+
+| Stem ¦ Leaf
+| $1$ ¦ $4\;\; 8$
+| $2$ ¦ $1\;\; 3\;\; 3$
+| $3$ ¦ $0\;\; 1$
+
+Key: $1 \mid 4$ means $14$.
+* $17$ :: $31 - 14$.
+- $31$ :: Take away the smallest. ::: Gave the maximum.
+- $45$ :: A range is a difference. ::: Added.
+- $2$ :: That counts stems apart. ::: Subtracted stems.
+~plan Find the first and last values in the plot.
+>> $31 - 14 = 17$ || Ends of the leaves.
+~rule Range | plot ends
+~check Adding $17$ to $14$ gives $31$.
+?? 31-14==17
+@@mcq 2 | Intervals
+Which interval holds the most values?
+
+[[bars hist 4 3 8 6 | 50 60 70 80 90 | xl Score | yl Students]]
+* $70$ to $80$ :: Its bar is tallest.
+- $80$ to $90$ :: It has six. ::: Chose the second tallest.
+- $50$ to $60$ :: It has four. ::: Chose the first.
+- $60$ to $70$ :: It has the fewest. ::: Chose the shortest.
+~plan Compare the bar heights.
+>> The bar of $8$ is highest || It starts at $70$.
+~rule Histogram | tallest bar
+~check No other bar passes $6$.
+?? max([4,3,8,6])==8
+@@mcq 3 | Tail
+A distribution has a long tail toward small values. How is it described?
+* Skewed left :: The tail names the skew.
+- Skewed right :: The tail is on the other side. ::: Named the tall side.
+- Uniform :: A tail is not flat. ::: Ignored the tail.
+- Symmetric :: One tail is longer. ::: Ignored the difference.
+~plan Name the direction of the tail.
+>> Small values are on the left || So the skew is left.
+~rule Shape of a distribution | tail direction
+~check Symmetric shapes have two matching tails.
+?? True
+@@mcq 4 | Quarters
+About what percent of the data lies between $16$ and $30$?
+
+[[boxplot 0 40 5 | 8 16 21 30 37 | xl Value]]
+* $50\%$ :: It runs from quartile to quartile.
+- $25\%$ :: That is one quarter. ::: Used one section.
+- $75\%$ :: It stops at the upper quartile. ::: Counted to the end.
+- $14\%$ :: That is the width, not a share. ::: Gave the width.
+~plan See which parts of the plot lie between the two numbers.
+>> The box holds the middle $50\%$ || $16$ and $30$ are the quartiles.
+~rule Five-number summary | box holds half
+~check One quarter lies below $16$ and one above $30$.
+?? 25+25==50
+@@frq 1 | On-level | Making a plot
+The scores are $34, 27, 45, 27, 39, 41, 22$.
+(a) [3] Make a stem-and-leaf plot and give the median.
+~plan Order the scores first.
+>> $22, 27, 27, 34, 39, 41, 45$ || Order the list. || M1
+>> [[geo auto | seg 1,-2.5 1,1.5 | seg -1,0.5 4.5,0.5 | name 0,1 Stem | name 2.5,1 Leaf | name 0,0 2 | name 1.8,0 2 | name 2.7,0 7 | name 3.6,0 7 | name 0,-1 3 | name 1.8,-1 4 | name 2.7,-1 9 | name 0,-2 4 | name 1.8,-2 1 | name 2.7,-2 5]] || Stems $2$ to $4$. || A1
+>> Median $34$ || The fourth leaf. || A1
+~rule Stem-and-leaf plot | and median
+~check Seven leaves match seven scores.
+= median $34$
+?? sorted([34,27,45,27,39,41,22])[3]==34
+@@frq 2 | On-level | Heights of boys
+The data is shown.
+
+[[bars hist 3 9 6 2 | 140 150 160 170 180 | xl Height (cm) | yl Students]]
+(a) [2] What percent are at least $160$ cm?
+~plan Add the right bars over the total.
+>> $6 + 2 = 8$ out of $20$ || Bars from $160$. || M1
+>> $40\%$ || Change $\dfrac{8}{20}$ into a percent. || A1
+~rule Histogram | percent upward
+~check The bars below $160$ hold $60\%$.
+= $40\%$
+?? 8/20==0.4
+@@frq 3 | On-level | Compare shapes
+Set P has bar heights $6, 6, 6$ and set Q has $2, 9, 2$.
+(a) [2] Describe each shape.
+~plan Compare the heights within each set.
+>> P is uniform || All equal. || A1
+>> Q is symmetric with a central peak || Middle bar is highest. || A1
+~rule Shape of a distribution | two sets
+~check Both sets read the same from either end.
+= uniform; symmetric
+?? len(set([6,6,6]))==1 and [2,9,2]==[2,9,2][::-1]
+@@frq 4 | On-level | From the summary
+A data set has smallest $2$, lower quartile $6$, median $9$, upper quartile $14$ and largest $19$.
+(a) [3] Draw a box plot and give the IQR.
+~plan Mark the five numbers, then subtract the quartiles.
+>> [[boxplot 0 20 2 | 2 6 9 14 19 | xl Value]] || Box from $6$ to $14$ with a line at $9$. || M1
+>> $14 - 6$ || Upper less lower quartile. || M1
+>> $8$ || The interquartile range. || A1
+~rule Interquartile range | from a summary
+~check The box is $8$ units wide on the scale.
+= $8$
+?? 14-6==8
+@@frq 1,2 | Multistage | Reading marks
+Marks are shown in a stem plot.
+
+| Stem ¦ Leaf
+| $5$ ¦ $2\;\; 5$
+| $6$ ¦ $1\;\; 4\;\; 8$
+| $7$ ¦ $3\;\; 9$
+| $8$ ¦ $6$
+
+Key: $5 \mid 2$ means $52$.
+(a) [2] Count the marks in $50$ to $60$, $60$ to $70$, $70$ to $80$ and $80$ to $90$.
+~plan Each stem is one interval.
+>> $2, 3, 2, 1$ || Leaves in each row. || M1
+>> These add to $8$ || All marks used. || A1
+~rule Stem-and-leaf plot | rows as intervals
+~check There are eight leaves.
+= $2, 3, 2, 1$
+?? 2+3+2+1==8
+(b) [2] Draw the histogram and name the tallest interval.
+~plan Use the row counts as heights.
+>> [[bars hist 2 3 2 1 | 50 60 70 80 90 | xl Mark | yl Students]] || Turning the plot on its side gives the same shape. || M1
+>> $60$ to $70$ || The row with three leaves. || A1
+~rule Histogram | from a stem plot
+~check The tallest bar matches the longest row.
+= $60$ to $70$
+?? max([2,3,2,1])==3
+@@frq 3,4 | Multistage | A race
+Race times in seconds are $12, 13, 14, 14, 15, 17, 24$.
+(a) [3] Find the five-number summary.
+~plan Order, median, then quartiles.
+>> Median $14$ || Fourth of seven. || M1
+>> $Q_1 = 13$, $Q_3 = 17$ || Let $Q_1$ and $Q_3$ be the middles of each half. || M1
+>> $12, 13, 14, 17, 24$ || The five values. || A1
+~rule Five-number summary | seven values
+~check Three values are below $14$ and three above.
+= $12,13,14,17,24$
+?? sorted([12,13,14,14,15,17,24])[3]==14
+(b) [1] Which way is the data skewed?
+~plan Compare the two tails.
+>> Right, since $24$ stretches far above || Longer upper tail. || A1
+~rule Shape of a distribution | from values
+~check The upper whisker is $7$ long and the lower only $1$.
+= Right
+?? 24-17>13-12

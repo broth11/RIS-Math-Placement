@@ -1,0 +1,412 @@
+@@page 1 | Stem-and-leaf plots | Making and reading stem-and-leaf plots | | Data displays | C
+The stem holds the leading digits and each leaf is the last digit of one value.
+@@mcq Reading
+Stem $3$ with leaf $8$ stands for which value?
+
+| Stem ¦ Leaf
+| $2$ ¦ $3\;\; 5$
+| $3$ ¦ $1\;\; 4\;\; 4\;\; 8$
+| $4$ ¦ $2\;\; 7$
+| $5$ ¦ $0$
+
+Key: $2 \mid 3$ means $23$.
+* $38$ :: Three tens and eight ones.
+- $11$ :: The digits are placed, not added. ::: Added the digits.
+- $83$ :: The stem is the tens digit. ::: Swapped stem and leaf.
+- $3.8$ :: The key shows tens and ones. ::: Misread the key.
+~plan Use the key to join the stem and the leaf.
+>> $3$ tens and $8$ ones make $38$ || The key sets the pattern.
+~rule Stem-and-leaf plot | stem $3$, leaf $8$
+~check The key $2 \mid 3 = 23$ reads the same way.
+?? 3*10+8==38
+@@mcq Count
+How many values does the plot show?
+
+| Stem ¦ Leaf
+| $2$ ¦ $3\;\; 5$
+| $3$ ¦ $1\;\; 4\;\; 4\;\; 8$
+| $4$ ¦ $2\;\; 7$
+| $5$ ¦ $0$
+
+Key: $2 \mid 3$ means $23$.
+* $9$ :: There is one leaf for each value.
+- $4$ :: That counts the rows. ::: Counted stems.
+- $13$ :: Stems are not values of their own. ::: Counted stems and leaves.
+- $6$ :: Repeated leaves count each time. ::: Skipped repeats.
+~plan Count the leaves.
+>> $2 + 4 + 2 + 1 = 9$ || Leaves row by row.
+~rule Stem-and-leaf plot | one leaf each
+~check Two, four, two and one leaves give nine.
+?? 2+4+2+1==9
+@@mcq Greatest
+What is the greatest value?
+
+| Stem ¦ Leaf
+| $2$ ¦ $3\;\; 5$
+| $3$ ¦ $1\;\; 4\;\; 4\;\; 8$
+| $4$ ¦ $2\;\; 7$
+| $5$ ¦ $0$
+
+Key: $2 \mid 3$ means $23$.
+* $50$ :: The last stem with its last leaf.
+- $47$ :: The next stem holds a bigger number. ::: Stopped a row early.
+- $38$ :: That is the row with the most leaves. ::: Chose the longest row.
+- $5$ :: That is only the stem. ::: Read the stem alone.
+~plan Look at the bottom stem and its largest leaf.
+>> $5 \mid 0$ is $50$ || Largest stem, largest leaf.
+~rule Stem-and-leaf plot | last row
+~check Every other stem is smaller than $5$.
+?? max([23,25,31,34,34,38,42,47,50])==50
+@@frq Basic | Using a plot
+The plot shows the ages of some visitors.
+
+| Stem ¦ Leaf
+| $2$ ¦ $3\;\; 5$
+| $3$ ¦ $1\;\; 4\;\; 4\;\; 8$
+| $4$ ¦ $2\;\; 7$
+| $5$ ¦ $0$
+
+Key: $2 \mid 3$ means $23$.
+(a) [1] List the values in the stem $3$ row.
+~plan Join $3$ to each leaf.
+>> $31, 34, 34, 38$ || Each leaf gives one value. || A1
+~rule Stem-and-leaf plot | row $3$
+~check Four leaves give four ages.
+= $31, 34, 34, 38$
+?? len([31,34,34,38])==4
+(b) [1] Find the mode.
+~plan A repeated leaf in one row is a repeated value.
+>> $34$ || The leaf $4$ appears twice in row $3$. || A1
+~rule Mode | repeated leaf
+~check No other value is listed twice.
+= $34$
+?? [23,25,31,34,34,38,42,47,50].count(34)==2
+@@frq On-level | Making a plot
+The pulse rates of eight students are $61, 74, 58, 66, 72, 69, 58$ and $80$.
+(a) [2] Make a stem-and-leaf plot.
+~plan Order the values, then split each into tens and ones.
+>> $58, 58, 61, 66, 69, 72, 74, 80$ || Order first. || M1
+>> [[geo auto | seg 1,-3.5 1,1.5 | seg -1,0.5 4.5,0.5 | name 0,1 Stem | name 2.5,1 Leaf | name 0,0 5 | name 1.8,0 8 | name 2.7,0 8 | name 0,-1 6 | name 1.8,-1 1 | name 2.7,-1 6 | name 3.6,-1 9 | name 0,-2 7 | name 1.8,-2 2 | name 2.7,-2 4 | name 0,-3 8 | name 1.8,-3 0]] || Stems are tens and leaves are ones. || A1
+~rule Stem-and-leaf plot | ordered leaves
+~check Eight leaves match eight students.
+= Plot with stems $5$ to $8$
+?? sorted([61,74,58,66,72,69,58,80])==[58,58,61,66,69,72,74,80]
+(b) [1] Find the range.
+~plan Largest minus smallest.
+>> $80 - 58 = 22$ || First and last leaves. || A1
+~rule Range | $80$ and $58$
+~check Adding $22$ to $58$ gives $80$.
+= $22$
+?? 80-58==22
+@@frq Advanced | Journey times
+The plot shows journey times in minutes.
+
+| Stem ¦ Leaf
+| $1$ ¦ $2\;\; 5\;\; 8$
+| $2$ ¦ $1\;\; 4\;\; 4\;\; 9$
+| $3$ ¦ $3\;\; 6\;\; 7$
+
+Key: $1 \mid 2$ means $12$.
+(a) [2] Find the median and the range.
+~plan Count in from both ends of the leaves.
+>> $\dfrac{24 + 24}{2} = 24$ || Fifth and sixth of ten values. || A1
+>> $37 - 12 = 25$ || Last leaf less first. || A1
+~rule Median | ten values
+~check Four values lie below $24$ and four above the middle pair.
+= median $24$, range $25$
+?? (24+24)/2==24 and 37-12==25
+(b) [1] How many journeys took more than $25$ minutes?
+~plan Count the leaves above $25$.
+>> $29, 33, 36, 37$, so $4$ journeys || Values past $25$. || A1
+~rule Stem-and-leaf plot | count above
+~check The other six are $24$ or less.
+= $4$
+?? len([v for v in [12,15,18,21,24,24,29,33,36,37] if v>25])==4
+@@page 2 | Histograms | Making and reading histograms | | Data displays | C
+A histogram groups values into equal intervals. Each interval here includes its left end but not its right end, and the bars touch.
+@@mcq Height
+How many students took from $10$ up to $20$ minutes?
+
+[[bars hist 3 7 5 2 | 0 10 20 30 40 | xl Minutes | yl Students]]
+* $7$ :: The bar from $10$ to $20$ has height $7$.
+- $3$ :: That is the first interval. ::: Read the wrong bar.
+- $10$ :: That is the width of an interval. ::: Read the axis instead.
+- $5$ :: That is the next interval. ::: Read one bar late.
+~plan Find the interval, then read its height.
+>> $7$ students || The top of the second bar.
+~rule Histogram | second bar
+~check The bar is the tallest on the graph.
+?? 7==7
+@@mcq Total
+How many students are shown altogether?
+
+[[bars hist 3 7 5 2 | 0 10 20 30 40 | xl Minutes | yl Students]]
+* $17$ :: Add the four heights.
+- $4$ :: That counts the bars. ::: Counted bars.
+- $7$ :: That is only one bar. ::: Read the tallest.
+- $40$ :: That is the last value on the axis. ::: Read the axis.
+~plan Every student is in exactly one bar.
+>> $3 + 7 + 5 + 2 = 17$ || Sum of the bar heights.
+~rule Histogram | add the bars
+~check Pairs give $10 + 7 = 17$.
+?? 3+7+5+2==17
+@@mcq Fewest
+Which interval has the fewest students?
+
+[[bars hist 3 7 5 2 | 0 10 20 30 40 | xl Minutes | yl Students]]
+* $30$ to $40$ :: Its bar is the shortest.
+- $0$ to $10$ :: It has three students. ::: Took the first bar.
+- $20$ to $30$ :: It has five students. ::: Took a middle bar.
+- $10$ to $20$ :: It has the most. ::: Chose the tallest.
+~plan Look for the shortest bar.
+>> Height $2$ is the lowest || The last bar.
+~rule Histogram | shortest bar
+~check All other bars are three or more.
+?? min([3,7,5,2])==2
+@@frq Basic | Books read
+The histogram shows the number of books read by a group.
+
+[[bars hist 4 6 9 5 | 0 5 10 15 20 | xl Books | yl People]]
+(a) [1] Which interval has the most people?
+~plan Find the tallest bar.
+>> $10$ to $15$ books || Height $9$. || A1
+~rule Histogram | tallest bar
+~check No other bar reaches $9$.
+= $10$ to $15$
+?? max([4,6,9,5])==9
+(b) [1] How many people read fewer than $10$ books?
+~plan Add the bars below $10$.
+>> $4 + 6 = 10$ || The first two bars. || A1
+~rule Histogram | add below $10$
+~check Out of $24$ people, $14$ are in the other bars.
+= $10$
+?? 4+6==10
+@@frq On-level | Grouping data
+The ages of twelve members are $3, 8, 12, 14, 15, 19, 21, 22, 27, 28, 33, 36$.
+(a) [2] Count the members in the intervals $0$ to $10$, $10$ to $20$, $20$ to $30$ and $30$ to $40$.
+~plan Sort each age into one interval.
+>> $2, 4, 4, 2$ || Tally each age once. || M1
+>> $2$ are under $10$, $4$ from $10$ to $20$, $4$ from $20$ to $30$ and $2$ from $30$ to $40$ || The frequency counts. || A1
+~rule Histogram | equal intervals
+~check The counts add to all $12$ members.
+= $2, 4, 4, 2$
+?? 2+4+4+2==12
+(b) [1] Draw the histogram.
+~plan Use the counts as bar heights with no gaps.
+>> [[bars hist 2 4 4 2 | 0 10 20 30 40 | xl Age | yl Members]] || Bars touch because the intervals join. || A1
+~rule Histogram | bars touch
+~check The heights match the table.
+= Histogram with heights $2, 4, 4, 2$
+?? sum([2,4,4,2])==12
+@@frq Advanced | Heights
+The histogram shows the heights of some seedlings in mm.
+
+[[bars hist 6 9 4 1 | 40 50 60 70 80 | xl Height (mm) | yl Seedlings]]
+(a) [2] What percent of the seedlings are shorter than $60$ mm?
+~plan Find the total, then the share below $60$.
+>> $6 + 9 = 15$ out of $20$ || First two bars over all bars. || M1
+>> $\dfrac{15}{20} = 75\%$ || Change to hundredths. || A1
+~rule Histogram | share below $60$
+~check The other $5$ seedlings are $25\%$.
+= $75\%$
+?? 15/20==0.75
+(b) [1] Can you tell the height of the tallest seedling? Explain.
+~plan A histogram shows groups, not single values.
+>> No, only that it is from $70$ up to $80$ mm || Individual values are not kept. || R1
+~rule Histogram | grouped values
+~check Any value in that interval would give the same graph.
+= No
+?? True
+@@page 3 | Shapes of distributions | Symmetric, skewed and uniform shapes | | Data displays | C
+The tail points the way a distribution is skewed.
+@@mcq Right tail
+What is the shape of this distribution?
+
+[[bars hist 8 6 3 1 | 0 10 20 30 40 | xl Value | yl Frequency]]
+* Skewed right :: The bars tail off toward larger values.
+- Skewed left :: The tail here points to the right. ::: Named the tall side.
+- Symmetric :: The two halves do not match. ::: Saw balance.
+- Uniform :: The bar heights differ. ::: Saw equal bars.
+~plan Find the long tail of short bars.
+>> The tail stretches to the right || Tall bars sit on the left.
+~rule Shape of a distribution | tail right
+~check Folding it in the middle does not match the sides.
+?? [8,6,3,1][-1]<[8,6,3,1][0]
+@@mcq Balanced
+Which word describes this shape?
+
+[[bars hist 2 5 7 5 2 | 0 10 20 30 40 50 | xl Value | yl Frequency]]
+* Symmetric :: The left and right halves mirror each other.
+- Skewed left :: Neither tail is longer. ::: Saw a tail.
+- Skewed right :: Neither tail is longer on this side. ::: Saw a tail on the right.
+- Uniform :: The heights are not all equal. ::: Read peaked as flat.
+~plan Compare the two halves.
+>> Heights $2, 5, 7, 5, 2$ read the same both ways || A mirror image.
+~rule Shape of a distribution | mirror halves
+~check Reversing the list of heights changes nothing.
+?? [2,5,7,5,2]==[2,5,7,5,2][::-1]
+@@mcq Best centre
+Which measure of centre is usually best for a skewed data set?
+* Median :: A long tail barely moves it.
+- Mean :: A long tail drags it. ::: Chose the mean.
+- Range :: The range measures spread. ::: Chose a spread.
+- Mode only :: The mode can sit at the edge. ::: Chose the mode.
+~plan Think about which centre the tail does not drag.
+>> The median depends on order, not size || Extreme values hardly move it.
+~rule Median | skewed data
+~check The mean moves toward the tail and the median stays nearer the bulk.
+?? True
+@@frq Basic | Describing
+The histogram shows quiz results.
+
+[[bars hist 1 3 6 8 | 0 10 20 30 40 | xl Value | yl Frequency]]
+(a) [1] Describe the shape.
+~plan Look at where the short bars are.
+>> Skewed left || The tail is toward small values. || A1
+~rule Shape of a distribution | tail left
+~check The tall bars are at the high end.
+= Skewed left
+?? [1,3,6,8][0]<[1,3,6,8][-1]
+(b) [1] Do most results lie in the lower or higher values?
+~plan Find the tall bars.
+>> Higher || The two tallest bars are on the right. || A1
+~rule Histogram | where bars are tall
+~check The bars at $20$ and above hold $14$ of $18$.
+= Higher
+?? 6+8==14
+@@frq On-level | A flat shape
+The histogram shows the hours of arrival at a clinic.
+
+[[bars hist 5 5 5 5 | 8 10 12 14 16 | xl Hour | yl Patients]]
+(a) [1] Name the shape.
+~plan Compare the bar heights.
+>> Uniform || All four bars are level. || A1
+~rule Shape of a distribution | equal bars
+~check No interval stands out.
+= Uniform
+?? len(set([5,5,5,5]))==1
+(b) [2] What does this say about arrivals, and how many patients are there?
+~plan Read what equal bars mean.
+>> Arrivals are spread evenly over the day || Each two hour block has the same number. || R1
+>> $4 \times 5 = 20$ patients || Four bars of five. || A1
+~rule Histogram | count patients
+~check Adding $5$ four times gives $20$.
+= Even arrivals, $20$
+?? 4*5==20
+@@frq Advanced | Salaries
+The histogram shows salaries in thousands of dollars at a firm.
+
+[[bars hist 9 6 3 1 1 | 20 40 60 80 100 120 | xl Salary (thousands) | yl Staff]]
+(a) [1] Describe the shape.
+~plan Find the long tail.
+>> Skewed right || A few high salaries stretch the tail. || A1
+~rule Shape of a distribution | salaries
+~check Most staff are in the first two bars.
+= Skewed right
+?? 9+6>3+1+1
+(b) [2] Which is likely larger, the mean or the median? Which describes a typical salary better?
+~plan Think about what the tail does.
+>> The mean is larger || The high salaries pull it up. || R1
+>> The median describes a typical salary better || It is not dragged by the tail. || R1
+~rule Median | against the mean
+~check Half the staff earn less than the median, whatever the top salary is.
+= mean larger; median
+?? True
+@@page 4 | Box-and-whisker plots | Five-number summaries and box plots | | Data displays | C
+A box plot shows the smallest value, the lower quartile, the median, the upper quartile and the largest value.
+@@mcq Median
+What is the median of the data in this box plot?
+
+[[boxplot 0 30 5 | 4 9 14 20 27 | xl Time (min)]]
+* $14$ :: The line inside the box.
+- $9$ :: That is where the box starts. ::: Read the lower quartile.
+- $20$ :: That is where the box ends. ::: Read the upper quartile.
+- $15.5$ :: The middle of the whiskers is not the median. ::: Averaged the ends.
+~plan Find the line inside the box.
+>> The line in the box is at $14$ || It marks the median.
+~rule Five-number summary | median line
+~check Half the values lie on each side of that line.
+?? 9<14<20
+@@mcq IQR
+What is the interquartile range?
+
+[[boxplot 0 30 5 | 4 9 14 20 27 | xl Time (min)]]
+* $11$ :: $20 - 9$.
+- $23$ :: That is end to end. ::: Found the range.
+- $14$ :: That is the median. ::: Read the middle line.
+- $29$ :: Subtract the quartiles. ::: Added them.
+~plan The box runs from the lower to the upper quartile.
+>> $20 - 9 = 11$ || The width of the box.
+~rule Interquartile range | box width
+~check The box stretches $11$ units on the scale.
+?? 20-9==11
+@@mcq Quarter
+About what fraction of the data is greater than $20$?
+
+[[boxplot 0 30 5 | 4 9 14 20 27 | xl Time (min)]]
+* $\dfrac14$ :: $20$ is the upper quartile.
+- $\dfrac12$ :: That is the share above the median. ::: Used the median.
+- $\dfrac34$ :: That is the share below $20$. ::: Flipped the share.
+- $\dfrac13$ :: A box plot cuts into quarters. ::: Split into thirds.
+~plan Each part of a box plot holds about a quarter of the data.
+>> The right whisker holds about $\dfrac14$ || Values above the upper quartile.
+~rule Five-number summary | quarters
+~check The other three parts hold the remaining three quarters.
+?? 1-3/4==1/4
+@@frq Basic | Reading a box plot
+The box plot shows test times.
+
+[[boxplot 0 40 5 | 8 15 22 28 35 | xl Seconds]]
+(a) [1] Find the range.
+~plan Largest minus smallest.
+>> $35 - 8 = 27$ || The ends of the whiskers. || A1
+~rule Range | whisker ends
+~check Eight plus $27$ is $35$.
+= $27$
+?? 35-8==27
+(b) [2] State the lower and upper quartiles and the interquartile range.
+~plan Read the ends of the box.
+>> $Q_1 = 15$, $Q_3 = 28$ || Let $Q_1$ and $Q_3$ be the box ends. || A1
+>> $28 - 15 = 13$ || Subtract them. || A1
+~rule Interquartile range | box ends
+~check The box is about half as wide as the whole plot.
+= $15$, $28$, $13$
+?? 28-15==13
+@@frq On-level | Drawing a box plot
+Nine plants have heights $5, 7, 8, 10, 13, 15, 16, 19$ and $22$ cm.
+(a) [2] Find the five-number summary.
+~plan Median first, then the middle of each half.
+>> Median $13$, lower half $5, 7, 8, 10$ and upper half $15, 16, 19, 22$ || Split around the fifth value. || M1
+>> $5, 7.5, 13, 17.5, 22$ || Ends, quartiles and median. || A1
+~rule Five-number summary | nine values
+~check The quartiles are halfway between $7$ and $8$, and between $16$ and $19$.
+= $5, 7.5, 13, 17.5, 22$
+?? (7+8)/2==7.5 and (16+19)/2==17.5
+(b) [1] Draw the box plot.
+~plan Mark the five numbers on a scale.
+>> [[boxplot 0 25 5 | 5 7.5 13 17.5 22 | xl Height (cm)]] || Box from quartile to quartile. || A1
+~rule Five-number summary | plot
+~check The box holds the middle half of the plants.
+= Box plot as shown
+?? 5<7.5<13<17.5<22
+@@frq Advanced | Comparing classes
+The box plots show scores for two classes.
+
+[[boxplot 0 35 5 | 10 14 18 22 30 | xl Class A score]]
+
+[[boxplot 0 35 5 | 12 17 19 21 24 | xl Class B score]]
+(a) [2] Compare the medians and the interquartile ranges.
+~plan Read each plot, then compare.
+>> Medians $18$ and $19$, so B is higher || The lines in the boxes. || A1
+>> IQRs $22 - 14 = 8$ and $21 - 17 = 4$, so A is wider || The widths of the boxes. || A1
+~rule Interquartile range | two classes
+~check B's box is half the width of A's.
+= B higher median; A larger IQR
+?? 22-14==8 and 21-17==4
+(b) [1] Which class is more consistent? Explain.
+~plan Spread decides consistency.
+>> Class B, since its scores are closer together || Smaller IQR and range. || R1
+~rule Range | B is narrower
+~check B's range is $12$ against A's $20$.
+= B
+?? 24-12<30-10

@@ -1,0 +1,150 @@
+@@mcq 1 | Stem plot
+What is the mode of the data?
+
+| Stem ¦ Leaf
+| $4$ ¦ $1\;\; 3\;\; 3$
+| $5$ ¦ $2\;\; 5\;\; 8$
+| $6$ ¦ $0\;\; 7$
+
+Key: $4 \mid 1$ means $41$.
+* $43$ :: Two leaves of $3$ in row $4$.
+- $4$ :: That is a stem. ::: Gave a stem.
+- $3$ :: The leaf needs its stem. ::: Gave a leaf.
+- $55$ :: It appears once. ::: Chose a middle value.
+~plan Find a leaf that repeats within a row.
+>> Row $4$ has $3$ twice || So $43$ appears twice.
+~rule Mode | repeated leaf
+~check Every other value is listed once.
+?? [41,43,43,52,55,58,60,67].count(43)==2
+@@mcq 2 | Histogram
+How many people waited less than $20$ minutes?
+
+[[bars hist 5 8 4 3 | 0 10 20 30 40 | xl Minutes | yl People]]
+* $13$ :: The first two bars, $5 + 8$.
+- $8$ :: Both bars below $20$ count. ::: Read one bar.
+- $17$ :: That reaches past $20$. ::: Added three bars.
+- $7$ :: That is the last two bars. ::: Counted above $20$.
+~plan Add every bar to the left of $20$.
+>> $5 + 8 = 13$ || Two bars lie below $20$.
+~rule Histogram | add bars
+~check The bars above $20$ hold $7$ of the $20$ people.
+?? 5+8==13
+@@mcq 3 | Shape
+What is the shape?
+
+[[bars hist 1 2 5 7 9 | 0 2 4 6 8 10 | xl Value | yl Frequency]]
+* Skewed left :: The tail is on the small side.
+- Skewed right :: The tail is on the other side. ::: Chose the tall side.
+- Symmetric :: The halves differ. ::: Saw balance.
+- Uniform :: The heights climb. ::: Saw flatness.
+~plan Look for the side with the short bars.
+>> Short bars on the left form the tail || Heights climb to the right.
+~rule Shape of a distribution | rising bars
+~check A mirrored copy would not match.
+?? [1,2,5,7,9]!=[9,7,5,2,1]
+@@mcq 4 | Box
+What is the range?
+
+[[boxplot 0 50 5 | 12 20 27 35 46 | xl Value]]
+* $34$ :: $46 - 12$.
+- $15$ :: That is the box width. ::: Gave the IQR.
+- $46$ :: Take away the smallest. ::: Gave the maximum.
+- $27$ :: That is the median. ::: Read the middle line.
+~plan Subtract the left end from the right end.
+>> $46 - 12 = 34$ || Whisker tip to whisker tip.
+~rule Range | box plot ends
+~check Twelve plus $34$ is $46$.
+?? 46-12==34
+@@frq 1 | On-level | Times
+Times in seconds are shown.
+
+| Stem ¦ Leaf
+| $1$ ¦ $6\;\; 9$
+| $2$ ¦ $2\;\; 2\;\; 7$
+| $3$ ¦ $1\;\; 5$
+
+Key: $1 \mid 6$ means $16$.
+(a) [3] Find the median, mode and range.
+~plan Read the ordered leaves.
+>> Median $22$ || The fourth of seven. || A1
+>> Mode $22$ || Two leaves of $2$ in row $2$. || A1
+>> $35 - 16 = 19$ || Ends of the plot. || A1
+~rule Median | mode and range
+~check Three values are on each side of the fourth.
+= $22$, $22$, $19$
+?? 35-16==19 and sorted([16,19,22,22,27,31,35])[3]==22
+@@frq 2 | On-level | Distances
+The histogram shows distances walked in km.
+
+[[bars hist 2 6 7 5 | 0 2 4 6 8 | xl Distance (km) | yl Walkers]]
+(a) [2] How many walkers are shown, and what fraction walked $4$ km or more?
+~plan Add all bars, then the right two.
+>> $2 + 6 + 7 + 5 = 20$ || Total of the bars. || M1
+>> $\dfrac{12}{20} = \dfrac35$ || Bars from $4$ upward. || A1
+~rule Histogram | fraction upward
+~check The bars below $4$ hold the other $\dfrac25$.
+= $20$, $\dfrac35$
+?? (7+5)/20==3/5
+@@frq 3 | On-level | Shapes
+The histogram shows ages at a film.
+
+[[bars hist 2 4 7 4 2 | 10 20 30 40 50 60 | xl Age | yl Viewers]]
+(a) [2] Describe the shape and name the tallest interval.
+~plan Compare both sides of the middle.
+>> Symmetric || The sides mirror. || A1
+>> $30$ to $40$ is tallest || Height $7$. || A1
+~rule Shape of a distribution | film ages
+~check The counts read $2, 4, 7, 4, 2$ either way.
+= Symmetric, $30$ to $40$
+?? [2,4,7,4,2]==[2,4,7,4,2][::-1]
+@@frq 4 | On-level | A summary
+The data is $3, 5, 6, 9, 11, 14, 18, 20$.
+(a) [3] Find the five-number summary.
+~plan Median, then each half.
+>> Median $\dfrac{9 + 11}{2} = 10$ || Middle pair. || M1
+>> $Q_1 = 5.5$, $Q_3 = 16$ || Let $Q_1$ and $Q_3$ be the middles of the halves. || M1
+>> $3, 5.5, 10, 16, 20$ || Smallest to largest. || A1
+~rule Five-number summary | eight values
+~check The quartiles are middles of $3,5,6,9$ and $11,14,18,20$.
+= $3, 5.5, 10, 16, 20$
+?? (5+6)/2==5.5 and (14+18)/2==16
+@@frq 1,2 | Multistage | Commute
+Ten commute times in minutes are $7, 12, 15, 18, 21, 24, 24, 29, 33, 38$.
+(a) [2] Count the times in $0$ to $10$, $10$ to $20$, $20$ to $30$ and $30$ to $40$.
+~plan Place each time in one interval.
+>> $1, 3, 4, 2$ || One interval per value. || M1
+>> These add to $10$ || Every time is used once. || A1
+~rule Histogram | equal intervals
+~check The intervals cover $7$ to $38$.
+= $1, 3, 4, 2$
+?? 1+3+4+2==10
+(b) [2] Draw the histogram.
+~plan Heights are the counts.
+>> [[bars hist 1 3 4 2 | 0 10 20 30 40 | xl Minutes | yl Times]] || Four touching bars. || M1
+>> The tallest interval is $20$ to $30$ || Read the graph back. || A1
+~rule Histogram | bars touch
+~check The tallest bar is at $20$ to $30$.
+= Histogram of $1, 3, 4, 2$
+?? max([1,3,4,2])==4
+@@frq 3,4 | Multistage | Two sports
+The box plots show scores.
+
+[[boxplot 0 30 5 | 5 8 12 20 28 | xl Darts score]]
+
+[[boxplot 0 30 5 | 8 11 13 15 18 | xl Bowls score]]
+(a) [2] Which has the larger median and which the larger IQR?
+~plan Compare the lines and box widths.
+>> Bowls median $13$ is above darts $12$ || Middle lines. || A1
+>> Darts IQR $12$ is above bowls $4$ || Box widths. || A1
+~rule Interquartile range | two sports
+~check Darts has the wider box.
+= bowls median; darts IQR
+?? 13>12 and 20-8==12 and 15-11==4
+(b) [2] Describe the darts shape.
+~plan Compare the two sides of the box.
+>> The right side is longer than the left || From the median, $28 - 12 = 16$ and $12 - 5 = 7$. || M1
+>> Skewed right || The tail points to high scores. || A1
+~rule Shape of a distribution | from a box plot
+~check The top quarter is stretched more than the bottom.
+= Skewed right
+?? 28-12>12-5

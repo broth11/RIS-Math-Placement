@@ -558,3 +558,7 @@ Median | the middle value of the ordered data, or halfway between the two middle
 Mode | the value that appears most often | It names the most common result, and there can be none or several.
 Range | largest value $-$ smallest value | It is the whole width covered by the data.
 Dot plot | one dot for each value, stacked above a number line | Column heights show how often each value occurs, so peaks, clusters and gaps are visible.
+Stem-and-leaf plot | each value is split into a stem, its leading digits, and a leaf, its last digit | Every value stays visible while the rows show where the data bunches.
+Histogram | equal intervals on the axis, bar heights give the number of values in each, and the bars touch | Grouping shows the shape of large data sets at the cost of the single values.
+Shape of a distribution | symmetric, skewed left, skewed right or uniform; the skew is named for the long tail | The tail shows which side has the few unusual values.
+Five-number summary | smallest, lower quartile, median, upper quartile, largest | The three cuts split the ordered data into four parts with about a quarter in each.
