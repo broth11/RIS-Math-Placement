@@ -1,0 +1,185 @@
+@@mcq 1 | Constant
+Which is the constant in $9 + 5r - s$?
+* $9$ :: It has no variable.
+- $5$ :: It multiplies $r$. ::: Chose a coefficient.
+- $r$ :: A letter can change. ::: Chose a variable.
+- $1$ :: The coefficient of $s$ is not a constant. ::: Chose the hidden one.
+~plan Find the term with no letter.
+>> The term $9$ stands alone || Look for no variable.
+~rule Parts of an expression | $9$, $5r$ and $s$
+~check Changing $r$ or $s$ never changes it.
+?? 9==9
+@@mcq 2 | Phrase for symbols
+Which phrase matches $4x - 1$?
+* One less than the product of $4$ and $x$ :: Multiply, then take away one.
+- Four times one less than $x$ :: That would be $4(x - 1)$. ::: Put the minus inside.
+- One minus the product of $4$ and $x$ :: That reverses the order. ::: Reversed it.
+- The sum of $4x$ and $1$ :: That adds. ::: Added.
+~plan Work out what is done to $x$ first.
+>> Multiply by $4$, then subtract $1$ || Follow the order.
+~rule Writing an expression | less than a product
+~check When $x = 3$ the expression and phrase give eleven.
+?? 4*3-1==11
+@@mcq 3 | Grouping
+Which equation shows the associative property?
+* $(5 + a) + b = 5 + (a + b)$ :: Only the grouping changed.
+- $5 + a = a + 5$ :: The order changed. ::: Chose commutative.
+- $5(a + b) = 5a + 5b$ :: A sum was multiplied. ::: Chose distributive.
+- $5 + 0 = 5$ :: Zero was added. ::: Chose identity.
+~plan Find the one where only brackets move.
+>> Brackets move and the terms keep their order || Compare.
+~rule Associative property | $(a + b) + c = a + (b + c)$
+~check With $a = 2$ and $b = 3$ both sides are ten.
+?? (5+2)+3==5+(2+3)
+@@mcq 4 | Collect
+Simplify $10d - 4d + d$.
+* $7d$ :: $10 - 4 + 1 = 7$.
+- $6d$ :: The lone $d$ is one $d$. ::: Treated it as zero.
+- $5d$ :: The last term is added. ::: Subtracted it.
+- $7d^3$ :: Adding terms keeps the power. ::: Multiplied the letters.
+~plan Add the coefficients, remembering that $d$ is $1d$.
+>> $(10 - 4 + 1)d = 7d$ || Add the coefficients of $d$.
+~rule Like terms | $10d - 4d + d$
+~check At $d = 2$ the terms are twenty, minus eight, plus two.
+?? 20-8+2==14
+@@mcq 5 | Expand
+Which is equal to $6(3g + 2)$?
+* $18g + 12$ :: Six times each term.
+- $18g + 2$ :: Multiply the two as well. ::: Missed a product.
+- $9g + 8$ :: The six multiplies. ::: Added.
+- $30g$ :: Unlike terms stay apart. ::: Combined them.
+~plan Multiply each term by six.
+>> $18g + 12$ || Spread the six.
+~rule Distributive property | $6(3g + 2)$
+~check At $g = 1$ both equal thirty.
+?? 6*(3+2)==18+12
+@@frq 1 | On-level | Two values
+Let $x = 6$ and $y = 3$.
+(a) [2] Find $x^2 + 4y$.
+~plan Square first, then multiply and add.
+>> $36 + 12$ || Put the value in place of the letter. || M1
+>> $48$ || Add. || A1
+~rule Meaning of an exponent | $6^2$
+~check Thirty six and twelve make forty eight.
+= $48$
+?? 6**2+4*3==48
+(b) [1] Find $\dfrac{x - y}{3}$.
+~plan Work the top first.
+>> $1$ || $(6 - 3) \div 3 = 1$. || A1
+~rule Order of operations | the fraction bar groups
+~check Three divided by three is one.
+= $1$
+?? (6-3)/3==1
+@@frq 2 | On-level | Read and use
+An expression is $2(n - 5)$.
+(a) [2] Write it in words.
+~plan Describe the bracket first.
+>> The difference of $n$ and $5$ || The bracket is worked first. || M1
+>> Twice that difference || The two outside doubles it. || A1
+~rule Writing an expression | a product of a difference
+~check Doubling what is left after removing five matches the symbols.
+= Twice the difference of $n$ and $5$
+?? 2*(11-5)==12
+(b) [2] Find its value when $n = 11$.
+~plan Substitute eleven.
+>> $2 \times (11 - 5)$ || Put in the value. || M1
+>> $12$ || Work the bracket first. || A1
+~rule Evaluating an expression | $n = 11$
+~check Six doubled is twelve.
+= $12$
+?? 2*(11-5)==12
+@@frq 3 | On-level | Two special rules
+Complete and name the property.
+(a) [2] $8 \times 1 = \square$ and $0 + h = \square$
+~plan Multiplying by one and adding zero change nothing.
+>> $8$ || Multiplying by one. || A1
+>> $h$ || Adding zero. || A1
+~rule Identity property | $a \times 1 = a$
+~check Both answers are the number we started with.
+= $8$ and $h$
+?? 8*1==8 and 0+5==5
+(b) [1] What is this property called?
+~plan Name the idea of leaving a value unchanged.
+>> Identity property || The value stays the same. || R1
+~rule Identity property | for both operations
+~check One is for adding and one for multiplying.
+= Identity property
+?? 1*7==7
+@@frq 4 | On-level | A long rectangle
+A rectangle is $3$ m wide and $(x + 4)$ m long.
+
+[[area x 4 | 3 |  ]]
+
+(a) [2] Write its area without brackets.
+~plan Multiply the width by the length.
+>> $3(x + 4)$ || Width times length. || M1
+>> $3x + 12$ m² || Multiply into the brackets. || A1
+~rule Distributive property | $3(x + 4)$
+~check The two parts are three by $x$ and three by four.
+= $3x + 12$
+?? 3*(5+4)==3*5+12
+(b) [1] Find the area when $x = 5$.
+~plan Substitute five.
+>> $27$ m² || $3 \times 5 + 12 = 27$. || A1
+~rule Evaluating an expression | $x = 5$
+~check A three by nine rectangle has that area.
+= $27$
+?? 3*5+12==27
+@@frq 5 | On-level | Pens and pencils
+A teacher has $42$ pens and $56$ pencils.
+(a) [2] Write $42 + 56$ as the greatest common factor times a sum.
+~plan Find the largest number dividing both.
+>> $14 \cdot 3 + 14 \cdot 4$ || Fourteen divides both. || M1
+>> $14(3 + 4)$ || Take the fourteen outside. || A1
+~rule Common factors | $42$ and $56$
+~check Fourteen sevens equal the ninety eight items.
+= $14(3 + 4)$
+?? 14*7==42+56
+(b) [2] What does this mean for making identical sets?
+~plan Read each number in the factored form.
+>> $14$ sets || The factor counts the sets. || A1
+>> Each has $3$ pens and $4$ pencils || The terms describe one set. || A1
+~skip rule: this is reading the factored form
+~check Fourteen sets use forty two pens and fifty six pencils.
+= $14$ sets of $3$ pens and $4$ pencils
+?? 14*3==42 and 14*4==56
+@@frq 1,2 | Multistage | Cinema
+Adult tickets cost $11$ dollars and child tickets cost $7$ dollars.
+(a) [2] Write an expression for $a$ adults and $c$ children.
+~plan Price each group and add.
+>> $11a$ for adults and $7c$ for children || One term for each kind of ticket. || M1
+>> $11a + 7c$ || Add the two groups. || A1
+~rule Writing an expression | two products added
+~check No children leaves only the adult cost.
+= $11a + 7c$
+?? 11*1+7*0==11
+(b) [2] Find the cost for $2$ adults and $3$ children.
+~plan Substitute both values.
+>> $11 \times 2 + 7 \times 3$ || Put the numbers in. || M1
+>> $43$ dollars || Multiply, then add. || A1
+~rule Evaluating an expression | $a = 2$, $c = 3$
+~check Twenty two and twenty one add to forty three.
+= $43$ dollars
+?? 11*2+7*3==43
+@@frq 4,5 | Multistage | A triangle
+A triangle has sides $4k$, $6k + 3$ and $9$.
+
+[[geo auto | poly 0,0 10,0 4,6 | side 0,0 10,0 6k + 3 | side 4,6 0,0 4k | side 10,0 4,6 9]]
+
+(a) [3] Write its perimeter in simplest form, then factor it.
+~plan Add the sides, collect terms and factor.
+>> $4k + 6k + 3 + 9$ || Add all the sides. || M1
+>> $10k + 12$ || Collect like terms. || A1
+>> $2(5k + 6)$ || Two divides both terms. || A1
+~rule Common factors | $10$ and $12$
+~check At $k = 1$ the sides give twenty two.
+= $10k + 12 = 2(5k + 6)$
+?? 4+9+9==22==2*(5+6)
+(b) [2] Find the perimeter when $k = 2$.
+~plan Substitute two.
+>> $10 \times 2 + 12$ || Put in the value. || M1
+>> $32$ || Add. || A1
+~rule Evaluating an expression | $k = 2$
+~check The sides are eight, fifteen and nine.
+= $32$
+?? 8+15+9==32

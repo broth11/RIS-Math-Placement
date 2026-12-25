@@ -1560,11 +1560,11 @@ window.UNITS.d1={
        "rules": [
         [
          "Common factors",
-         "the greatest common factor is the largest number that divides both",
+         "the greatest common factor is the largest number that divides every one of the numbers",
          "$24$ and $36$"
         ]
        ],
-       "y": "Taking every prime the two numbers share builds the largest shared divisor."
+       "y": "Taking every prime the numbers share builds the largest shared divisor."
       },
       {
        "f": "[[geo auto | circ -1.4,0 2.6 | circ 1.4,0 2.6 | name -2.7,0 2 | name 0,0 2, 2, 3 | name 2.7,0 3 | name -2.6,3.1 24 | name 2.6,3.1 36]]",
@@ -1668,11 +1668,11 @@ window.UNITS.d1={
        "rules": [
         [
          "Common factors",
-         "the greatest common factor is the largest number that divides both",
+         "the greatest common factor is the largest number that divides every one of the numbers",
          "$40$ and $24$"
         ]
        ],
-       "y": "Taking every prime the two numbers share builds the largest shared divisor."
+       "y": "Taking every prime the numbers share builds the largest shared divisor."
       },
       {
        "k": "Each box holds $5$ rolls and $3$ cakes."
@@ -1702,11 +1702,11 @@ window.UNITS.d1={
          "rules": [
           [
            "Common factors",
-           "the greatest common factor is the largest number that divides both",
+           "the greatest common factor is the largest number that divides every one of the numbers",
            "$15$ and $20$"
           ]
          ],
-         "y": "Taking every prime the two numbers share builds the largest shared divisor."
+         "y": "Taking every prime the numbers share builds the largest shared divisor."
         },
         {
          "k": "Dividing out leaves $3$ and $4$, since $5 \\times 3 = 15$ and $5 \\times 4 = 20$."
@@ -1842,11 +1842,11 @@ window.UNITS.d1={
          "rules": [
           [
            "Common factors",
-           "the greatest common factor is the largest number that divides both",
+           "the greatest common factor is the largest number that divides every one of the numbers",
            "$72$ and $90$"
           ]
          ],
-         "y": "Taking every prime the two numbers share builds the largest shared divisor."
+         "y": "Taking every prime the numbers share builds the largest shared divisor."
         },
         {
          "k": "Refill the bags: $18 \\times 4 = 72$ stickers and $18 \\times 5 = 90$ sweets are all used."
@@ -2473,11 +2473,11 @@ window.UNITS.d1={
        "rules": [
         [
          "Common factors",
-         "the greatest common factor is the largest number that divides both",
+         "the greatest common factor is the largest number that divides every one of the numbers",
          "$48$ and $60$"
         ]
        ],
-       "y": "Taking every prime the two numbers share builds the largest shared divisor."
+       "y": "Taking every prime the numbers share builds the largest shared divisor."
       },
       {
        "k": "The pieces rebuild both ribbons, $48 = 4 \\times 12$ and $60 = 5 \\times 12$."
@@ -2937,11 +2937,11 @@ window.UNITS.d1={
      "rules": [
       [
        "Common factors",
-       "the greatest common factor is the largest number that divides both",
+       "the greatest common factor is the largest number that divides every one of the numbers",
        "two numbers"
       ]
      ],
-     "y": "Taking every prime the two numbers share builds the largest shared divisor."
+     "y": "Taking every prime the numbers share builds the largest shared divisor."
     },
     {
      "k": "No larger number divides both $18$ and $24$."
@@ -3442,11 +3442,11 @@ window.UNITS.d1={
        "rules": [
         [
          "Common factors",
-         "the greatest common factor is the largest number that divides both",
+         "the greatest common factor is the largest number that divides every one of the numbers",
          "$84$ and $126$"
         ]
        ],
-       "y": "Taking every prime the two numbers share builds the largest shared divisor."
+       "y": "Taking every prime the numbers share builds the largest shared divisor."
       },
       {
        "k": "Laid end to end, $84 = 2 \\times 42$ and $126 = 3 \\times 42$ fit exactly."

@@ -1,0 +1,457 @@
+@@page 1 | Terms and values | Terms, coefficients, constants and evaluating | | Algebraic expressions | NC
+Read the parts of an expression and put numbers into it.
+@@mcq Coefficient
+In the expression $4x + 7y - 3$, what is the coefficient of $y$?
+* $7$ :: It is the number multiplying $y$.
+- $4$ :: That number multiplies $x$. ::: Picked the other coefficient.
+- $3$ :: A number on its own is the constant. ::: Chose the constant.
+- $y$ :: A coefficient is a number. ::: Named the variable.
+~plan Find the number written next to $y$.
+>> $7y$ means seven times $y$ || Read the term containing $y$.
+~rule Parts of an expression | $4x$, $7y$ and $3$ are the terms
+~check Setting $y = 1$ makes that term worth seven.
+?? 7==7
+@@mcq Counting terms
+How many terms does $2a + 9 - b + c$ have?
+* $4$ :: $2a$, $9$, $b$ and $c$.
+- $3$ :: The number $9$ is a term too. ::: Left out the constant.
+- $2$ :: Every part between signs counts. ::: Counted only the plus signs.
+- $5$ :: $2a$ is one term. ::: Split a product.
+~plan Separate the expression at each plus or minus.
+>> $2a$, $9$, $b$, $c$ || List the parts.
+~rule Parts of an expression | cut at $+$ and $-$
+~check Three signs separate four pieces.
+?? 4==4
+@@mcq Evaluate
+What is $3n + 8$ when $n = 6$?
+* $26$ :: $3 \times 6 + 8$.
+- $17$ :: $3n$ means three times $n$. ::: Added the $3$ instead.
+- $44$ :: $36 + 8$ treats $3n$ as thirty six. ::: Joined the digits.
+- $42$ :: Multiply only the term with $n$. ::: Added before multiplying.
+~plan Replace $n$ with $6$, then multiply before adding.
+>> $3 \times 6 + 8 = 26$ || Substitute and work it out.
+~rule Evaluating an expression | $n = 6$
+~check Three sixes are eighteen and eight more is twenty six.
+?? 3*6+8==26
+@@frq Basic | Substituting
+Let $a = 5$ and $b = 2$.
+(a) [2] Find $4a - 3b$.
+~plan Replace each letter with its value.
+>> $4 \times 5 - 3 \times 2$ || Substitute both values. || M1
+>> $14$ || Multiply first, then subtract. || A1
+~rule Evaluating an expression | $a = 5$, $b = 2$
+~check Twenty take away six is fourteen.
+= $14$
+?? 4*5-3*2==14
+(b) [2] Find $a^2 + b$.
+~plan Square before adding.
+>> $5^2 + 2 = 25 + 2$ || Substitute and square. || M1
+>> $27$ || Add. || A1
+~rule Meaning of an exponent | $5^2$
+~check Five fives make twenty five, then two more.
+= $27$
+?? 5**2+2==27
+@@frq On-level | A phone plan
+A phone plan costs $12 + 0.25t$ dollars each month, where $t$ is the number of texts.
+(a) [2] What is the cost for $40$ texts?
+~plan Substitute the number of texts.
+>> $12 + 0.25 \times 40$ || Put forty in place of $t$. || M1
+>> $22$ dollars || Multiply, then add. || A1
+~rule Evaluating an expression | $t = 40$
+~check A quarter of forty is ten, on top of twelve.
+= $22$ dollars
+?? 12+0.25*40==22
+(b) [2] Name the coefficient and the constant, and say what each means.
+~plan Find the number with $t$ and the number alone.
+>> Coefficient $0.25$: the cost of each text || It multiplies the number of texts. || R1
+>> Constant $12$: the fixed monthly charge || It is paid even with no texts. || R1
+~rule Parts of an expression | $0.25t$ and $12$
+~check With no texts the cost is exactly the constant.
+= $0.25$ per text; $12$ fixed
+?? 12+0.25*0==12
+@@frq Advanced | A table of values
+Complete the table, then answer the question.
+
+| $x$ ¦ $2$ ¦ $3$ ¦ $4$ |
+| $2x^2 - 3$ ¦ ? ¦ ? ¦ ? |
+
+(a) [3] Fill in the three missing values.
+~plan Square $x$ first, double, then subtract three.
+>> $x = 2$ gives $5$ || Two times four, less three. || A1
+>> $x = 3$ gives $15$ || Two times nine, less three. || A1
+>> $x = 4$ gives $29$ || Two times sixteen, less three. || A1
+~rule Order of operations | power, then product, then subtraction
+~check The gaps of ten and fourteen grow by four, as a squared pattern should.
+= $5, 15, 29$
+?? [2*x**2-3 for x in (2,3,4)]==[5,15,29]
+(b) [2] When $x = 5$, which is larger, $2x^2 - 3$ or $9x + 1$?
+~plan Work out both at five.
+>> $2 \times 25 - 3 = 47$ and $9 \times 5 + 1 = 46$ || Evaluate each. || M1
+>> $2x^2 - 3$, by $1$ || Compare the values. || A1
+~rule Evaluating an expression | $x = 5$
+~check The two results differ by one.
+= $2x^2 - 3$
+?? 2*5**2-3==9*5+1+1
+@@page 2 | Writing expressions | Writing expressions from words | 1 | Algebraic expressions | NC
+Turn each phrase into one expression.
+@@mcq Less than
+Which expression means $7$ less than a number $m$?
+* $m - 7$ :: Start with $m$ and take away $7$.
+- $7 - m$ :: Less than reverses the order. ::: Wrote the words left to right.
+- $7m$ :: That is a product. ::: Multiplied.
+- $\dfrac{m}{7}$ :: That is a quotient. ::: Divided.
+~plan Begin with the number and remove seven.
+>> $m - 7$ || Start from $m$.
+~rule Writing an expression | less than
+~check If $m$ is $10$, seven less is $3$.
+?? 10-7==3
+@@mcq Quotient
+Which expression is the quotient of $30$ and $k$?
+* $\dfrac{30}{k}$ :: Thirty is divided by $k$.
+- $\dfrac{k}{30}$ :: The first number named is divided. ::: Reversed the order.
+- $30k$ :: That is a product. ::: Multiplied.
+- $30 - k$ :: That is a difference. ::: Subtracted.
+~plan Quotient means divide, in the order given.
+>> $30 \div k$ || First number on top.
+~rule Writing an expression | quotient
+~check With $k = 5$ the value is six.
+?? 30/5==6
+@@mcq Twice a sum
+Which expression means twice the sum of $p$ and $5$?
+* $2(p + 5)$ :: The whole sum is doubled.
+- $2p + 5$ :: Only $p$ is doubled. ::: Missed the brackets.
+- $p + 10$ :: Both terms must be doubled. ::: Doubled only the number.
+- $2 + p + 5$ :: Twice means multiply. ::: Added the two.
+~plan Find the sum first, then double all of it.
+>> $2(p + 5)$ || Brackets keep the sum together.
+~rule Writing an expression | product of $2$ and a sum
+~check At $p = 1$, twice six is twelve.
+?? 2*(1+5)==12
+@@frq Basic | From words to symbols
+Write an expression for each phrase.
+(a) [1] $5$ more than triple $y$
+~plan Triple first, then add five.
+>> $3y + 5$ || Three lots of $y$, then five more. || A1
+~rule Writing an expression | more than
+~check At $y = 2$ it gives eleven.
+= $3y + 5$
+?? 3*2+5==11
+(b) [1] Half of $w$, decreased by $4$
+~plan Halve $w$, then subtract.
+>> $\dfrac{w}{2} - 4$ || Take half, then take four away. || A1
+~rule Writing an expression | decreased by
+~check A value of $w = 10$ gives one.
+= $\dfrac{w}{2} - 4$
+?? 10/2-4==1
+@@frq On-level | Tickets online
+Tickets cost $9$ dollars each, plus one booking fee of $4$ dollars.
+(a) [2] Write an expression for the cost of $n$ tickets.
+~plan Multiply the price by the number, then add the fee once.
+>> $9n + 4$ || Nine for each ticket and the fee once. || A1
+>> The $4$ is added only once || The fee does not depend on $n$. || R1
+~rule Writing an expression | a price per item plus a fee
+~check Zero tickets would leave just the four dollar fee.
+= $9n + 4$
+?? 9*0+4==4
+(b) [2] What do $6$ tickets cost?
+~plan Put six in place of $n$.
+>> $9 \times 6 + 4$ || Put the value in place of the letter. || M1
+>> $58$ dollars || Work it out. || A1
+~rule Evaluating an expression | $n = 6$
+~check Six tickets are fifty four dollars before the fee.
+= $58$ dollars
+?? 9*6+4==58
+@@frq Advanced | Stickers
+Lena has $s$ stickers. Omar has $8$ fewer than three times as many as Lena.
+(a) [2] Write an expression for the number Omar has.
+~plan Triple Lena's number, then take away eight.
+>> $3s$ || Three times Lena's number. || M1
+>> $3s - 8$ || Then take away eight. || A1
+~rule Writing an expression | fewer than
+~check If Lena has ten, Omar has twenty two.
+= $3s - 8$
+?? 3*10-8==22
+(b) [3] Write and use an expression for the total when Lena has $15$.
+~plan Add the two amounts, combine like terms, then substitute.
+>> $s + 3s - 8$ || Add Lena and Omar. || M1
+>> $4s - 8$ || Combine the $s$ terms. || A1
+>> $52$ stickers || Put fifteen in place of $s$. || A1
+~rule Like terms | $s + 3s = 4s$
+~check Lena has fifteen and Omar thirty seven, which makes fifty two.
+= $52$
+?? 4*15-8==52
+@@page 3 | Properties of operations | Commutative, associative and identity properties | 2 | Algebraic expressions | NC
+Some changes in order or grouping never change a result.
+@@mcq Order
+Which property does $9 + 14 = 14 + 9$ show?
+* Commutative property of addition :: The order of the terms changed.
+- Associative property of addition :: The grouping does not change here. ::: Mixed up order and grouping.
+- Identity property of addition :: No zero is involved. ::: Chose identity.
+- Distributive property :: There are no brackets. ::: Chose distributive.
+~plan See whether the order or the grouping changed.
+>> The order of $9$ and $14$ swapped || Compare the two sides.
+~rule Commutative property | $a + b = b + a$
+~check Both sides come to twenty three.
+?? 9+14==14+9
+@@mcq Grouping
+Which property does $(2 \cdot 7) \cdot 5 = 2 \cdot (7 \cdot 5)$ show?
+* Associative property of multiplication :: Only the brackets moved.
+- Commutative property of multiplication :: The order stayed the same. ::: Mixed up the two.
+- Identity property of multiplication :: No one is involved. ::: Chose identity.
+- Distributive property :: No sum is multiplied. ::: Chose distributive.
+~plan Look at which numbers are grouped.
+>> The brackets moved while the order stayed || Compare the grouping.
+~rule Associative property | $(ab)c = a(bc)$
+~check Both sides give seventy.
+?? (2*7)*5==2*(7*5)
+@@mcq Identity
+Which equation shows an identity property?
+* $m + 0 = m$ :: Adding zero leaves $m$ unchanged.
+- $m \times 0 = 0$ :: That changes $m$ to zero. ::: Confused zero rules.
+- $m + 1 = 1 + m$ :: That changes the order. ::: Picked commutative.
+- $(m + 1) + 2 = m + (1 + 2)$ :: That changes the grouping. ::: Picked associative.
+~plan Find the one that returns the same value.
+>> $m + 0 = m$ || Zero changes nothing.
+~rule Identity property | $a + 0 = a$
+~check Putting $m = 6$ gives six on both sides.
+?? 6+0==6
+@@frq Basic | Name the property
+Name the property shown.
+(a) [1] $6 \times 1 = 6$
+~plan Notice the multiplication by one.
+>> Identity property of multiplication || One group of six is six. || R1
+~rule Identity property | $a \times 1 = a$
+~check Any number times one stays itself.
+= Identity property of multiplication
+?? 6*1==6
+(b) [1] $(4 + x) + 9 = 4 + (x + 9)$
+~plan Look at the brackets.
+>> Associative property of addition || Only the grouping moved. || R1
+~rule Associative property | $(a + b) + c = a + (b + c)$
+~check With $x = 2$ both sides are fifteen.
+= Associative property of addition
+?? (4+2)+9==4+(2+9)
+@@frq On-level | Mental math
+Use properties to make each calculation easier.
+(a) [2] $25 \times 17 \times 4$
+~plan Pair the numbers that make a hundred.
+>> $(25 \times 4) \times 17$ || Change the order and grouping. || M1
+>> $1700$ || Multiply by a hundred. || A1
+~rule Commutative property | swap $17$ and $4$
+~check A hundred lots of seventeen is seventeen hundred.
+= $1700$
+?? 25*17*4==1700
+(b) [2] $38 + 57 + 62$
+~plan Join the pair that makes a hundred.
+>> $(38 + 62) + 57$ || Reorder the terms. || M1
+>> $157$ || Add to a hundred. || A1
+~rule Associative property | group $38$ with $62$
+~check Adding left to right gives ninety five and then the same total.
+= $157$
+?? 38+57+62==157
+@@frq Advanced | Simplify with reasons
+Work with the expression $4 \cdot (x \cdot 25)$.
+(a) [3] Simplify it, using the commutative and associative properties.
+~plan Move the numbers next to each other.
+>> $4 \cdot (25 \cdot x)$ || Swap inside the brackets (commutative). || M1
+>> $(4 \cdot 25) \cdot x$ || Move the brackets (associative). || M1
+>> $100x$ || Multiply the numbers. || A1
+~rule Associative property | $4 \cdot (25x) = (4 \cdot 25)x$
+~check At $x = 2$ both forms give two hundred.
+= $100x$
+?? 4*(2*25)==100*2
+(b) [2] Is division commutative? Give an example.
+~plan Try swapping the two numbers in a division.
+>> $12 \div 4 = 3$ but $4 \div 12 = \dfrac13$ || Compare both orders. || M1
+>> No || The results differ. || R1
+~rule Commutative property | it holds for adding and multiplying only
+~check A third is not three.
+= No
+?? 12/4!=4/12
+@@page 4 | Distributing and combining | Distributive property and like terms | 3 | Algebraic expressions | NC
+Multiply into brackets and collect matching terms.
+@@mcq Expand
+Which is equal to $6(x + 5)$?
+* $6x + 30$ :: Both terms are multiplied by six.
+- $6x + 5$ :: Every term inside is multiplied. ::: Missed the second term.
+- $x + 30$ :: The $x$ is multiplied too. ::: Missed the first term.
+- $11x$ :: There is no $x$ on the five. ::: Added the numbers.
+~plan Multiply six by each term.
+>> $6 \cdot x + 6 \cdot 5 = 6x + 30$ || Spread the six across.
+>> [[area x 5 | 6 | 6x 30]] || The two areas make the whole rectangle.
+~rule Distributive property | $6(x + 5)$
+~check At $x = 1$ both forms give thirty six.
+?? 6*(1+5)==6*1+30
+@@mcq Like terms
+Simplify $8y + 3 - 2y + 4$.
+* $6y + 7$ :: Combine the $y$ terms and the numbers.
+- $13y$ :: A number cannot join a $y$ term. ::: Added everything.
+- $10y + 7$ :: The second $y$ term is taken away. ::: Ignored the minus.
+- $6y - 1$ :: The plus four stays positive. ::: Used the wrong sign.
+~plan Collect the matching terms.
+>> $8y - 2y = 6y$ and $3 + 4 = 7$ || Combine each group.
+~rule Like terms | $8y - 2y$
+~check With $y = 1$, both versions equal thirteen.
+?? 8-2+3+4==6+7
+@@mcq Expand then combine
+Simplify $4(2a - 3) + a$.
+* $9a - 12$ :: $8a - 12 + a$.
+- $9a - 3$ :: The four multiplies the three too. ::: Missed the second product.
+- $8a - 12$ :: The extra $a$ must be added. ::: Dropped a term.
+- $12a$ :: A number and an $a$ term stay apart. ::: Combined unlike terms.
+~plan Distribute first, then collect the $a$ terms.
+>> $8a - 12 + a = 9a - 12$ || Multiply, then combine.
+~rule Distributive property | $4(2a - 3)$
+~check At $a = 2$ each form gives six.
+?? 4*(4-3)+2==9*2-12
+@@frq Basic | Expand and combine
+Simplify each expression.
+(a) [2] $9(m - 2)$
+~plan Multiply each term by nine.
+>> $9 \cdot m - 9 \cdot 2$ || Spread the nine. || M1
+>> $9m - 18$ || Work out the product. || A1
+~rule Distributive property | $9(m - 2)$
+~check At $m = 3$ both equal nine.
+= $9m - 18$
+?? 9*(3-2)==9*3-18
+(b) [2] $5k + 7k - 4k$
+~plan Add and subtract the coefficients.
+>> $(5 + 7 - 4)k$ || Combine the numbers in front. || M1
+>> $8k$ || Work out the coefficient. || A1
+~rule Like terms | $5k + 7k - 4k$
+~check Five plus seven is twelve, less four is eight.
+= $8k$
+?? 5+7-4==8
+@@frq On-level | An area model
+The rectangle is split into two parts.
+
+[[area n 7 | 4 |  ]]
+
+(a) [2] Write the total area without brackets.
+~plan Let $n$ be the first part of the top side, so the area is four times $n + 7$.
+>> $4(n + 7)$ || Height times width. || M1
+>> $4n + 28$ || Multiply into the brackets. || A1
+~rule Distributive property | $4(n + 7)$
+~check The two parts are four by $n$ and four by seven.
+= $4n + 28$
+?? 4*(2+7)==4*2+28
+(b) [1] Find the area when $n = 3$.
+~plan Substitute into the expression.
+>> $40$ || $4 \times 3 + 28 = 40$. || A1
+~rule Evaluating an expression | $n = 3$
+~check Four times ten is forty as well.
+= $40$
+?? 4*3+28==40
+@@frq Advanced | A rectangle
+A rectangle is $5$ cm wide and $(2x + 3)$ cm long.
+
+[[geo auto | poly 0,0 9,0 9,4 0,4 | side 0,0 9,0 (2x + 3) cm | side 9,0 9,4 5 cm]]
+
+(a) [2] Write its perimeter in simplest form.
+~plan Add two lengths and two widths, then combine.
+>> $2(2x + 3) + 2 \cdot 5$ || Twice each side. || M1
+>> $4x + 16$ cm || Expand and collect. || A1
+~rule Like terms | $6 + 10 = 16$
+~check At $x = 1$ the sides are five and five, so the perimeter is twenty.
+= $4x + 16$
+?? 4*1+16==20
+(b) [2] Write its area without brackets.
+~plan Multiply width by length.
+>> $5(2x + 3)$ || Area of a rectangle. || M1
+>> $10x + 15$ cm² || Multiply into the brackets. || A1
+~rule Distributive property | $5(2x + 3)$
+~check At $x = 1$ a five by five square has area twenty five.
+= $10x + 15$
+?? 10*1+15==25
+@@page 5 | Factoring | Factoring with the greatest common factor | 4 | Algebraic expressions | NC
+Pull out the largest number that divides every term.
+@@mcq Greatest factor
+Which is $12x + 18$ factored using the greatest common factor?
+* $6(2x + 3)$ :: Six is the largest number dividing both.
+- $2(6x + 9)$ :: A larger number also divides both. ::: Stopped too early.
+- $3(4x + 6)$ :: Six divides both as well. ::: Took only a three.
+- $6(2x + 18)$ :: Divide the second term too. ::: Forgot to divide.
+~plan Find the greatest common factor of $12$ and $18$.
+>> $12x + 18 = 6 \cdot 2x + 6 \cdot 3 = 6(2x + 3)$ || Write each term with six.
+~rule Common factors | $12$ and $18$ share $6$
+~check Expanding six times the bracket restores the original.
+?? 6*(2*5+3)==12*5+18
+@@mcq Numbers
+Which is equal to $35 - 14$?
+* $7(5 - 2)$ :: $7 \times 3 = 21$.
+- $7(5 - 14)$ :: Divide both numbers by seven. ::: Divided one number.
+- $5(7 - 14)$ :: Five does not divide $14$. ::: Chose a factor of one number.
+- $2(35 - 7)$ :: Two does not divide $35$. ::: Chose a factor of one number.
+~plan Both numbers are multiples of seven.
+>> $35 = 7 \cdot 5$ and $14 = 7 \cdot 2$ || Factor each.
+~rule Common factors | $35$ and $14$
+~check Twenty one is seven threes.
+?? 35-14==7*(5-2)
+@@mcq Two variables
+Which is equal to $8a + 20b$?
+* $4(2a + 5b)$ :: Four divides $8$ and $20$.
+- $4(2a + 20b)$ :: Divide both terms. ::: Divided only one term.
+- $8(a + 12b)$ :: Eight does not divide $20$. ::: Used a factor of one term.
+- $28ab$ :: Unlike terms cannot join. ::: Added unlike terms.
+~plan Factor the number parts.
+>> $4 \cdot 2a + 4 \cdot 5b$ || Write each with four.
+~rule Common factors | $8$ and $20$
+~check With $a = 1$ and $b = 1$ both give twenty eight.
+?? 8+20==4*(2+5)
+@@frq Basic | Factor out
+Factor using the greatest common factor.
+(a) [2] $15y + 25$
+~plan Five divides both numbers.
+>> $5 \cdot 3y + 5 \cdot 5$ || Write each term as a multiple of five. || M1
+>> $5(3y + 5)$ || Take the five outside. || A1
+~rule Common factors | $15$ and $25$
+~check At $y = 2$ both forms give fifty five.
+= $5(3y + 5)$
+?? 5*(3*2+5)==15*2+25
+(b) [2] $16 + 40$
+~plan Eight divides both.
+>> $8 \cdot 2 + 8 \cdot 5$ || Write each with eight. || M1
+>> $8(2 + 5)$ || Take the eight outside. || A1
+~rule Common factors | $16$ and $40$
+~check Eight sevens equal fifty six, the original sum.
+= $8(2 + 5)$
+?? 8*(2+5)==56
+@@frq On-level | A missing side
+A rectangle has area $21x + 35$ and width $7$.
+
+[[geo auto | poly 0,0 9,0 9,5 0,5 | side 0,0 9,0 ? | side 9,0 9,5 7]]
+
+(a) [2] Write an expression for its length.
+~plan Factor out the width.
+>> $21x + 35 = 7(3x + 5)$ || Seven divides both terms. || M1
+>> $3x + 5$ || The other factor is the length. || A1
+~rule Common factors | $21$ and $35$
+~check Seven times that length rebuilds the area.
+= $3x + 5$
+?? 7*(3*2+5)==21*2+35
+(b) [2] Find the length and area when $x = 4$.
+~plan Substitute four into both.
+>> Length $3 \times 4 + 5 = 17$ || Find the length. || M1
+>> Area $7 \times 17 = 119$ || Multiply by the width. || A1
+~rule Evaluating an expression | $x = 4$
+~check Putting four into the area expression gives the same.
+= length $17$, area $119$
+?? 7*17==21*4+35==119
+@@frq Advanced | Three terms
+Work with $36p + 24q + 12$.
+(a) [2] Factor it completely.
+~plan Find the greatest number dividing all three.
+>> $12 \cdot 3p + 12 \cdot 2q + 12 \cdot 1$ || Twelve divides every term. || M1
+>> $12(3p + 2q + 1)$ || Take the twelve outside. || A1
+~rule Common factors | $36$, $24$ and $12$
+~check Expanding returns all three original terms.
+= $12(3p + 2q + 1)$
+?? 12*(3+4+1)==36+48+12
+(b) [2] Check your answer using $p = 1$ and $q = 2$.
+~plan Evaluate both forms.
+>> $36 + 48 + 12 = 96$ || The original form. || M1
+>> $12 \times 8 = 96$ || The factored form matches. || A1
+~rule Evaluating an expression | $p = 1$, $q = 2$
+~check Eight twelves equal ninety six.
+= Both equal $96$
+?? 36+48+12==12*8==96

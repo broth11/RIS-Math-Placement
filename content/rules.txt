@@ -528,10 +528,16 @@ Meaning of an exponent | $a^n$ is $n$ copies of $a$ multiplied together | The sm
 Perfect square | a whole number multiplied by itself | It is the number of unit squares that fill a square with a whole-number side.
 Factor pair | two whole numbers whose product is the number | Every factor has a partner that completes the multiplication.
 Prime factorization | the number written as a product of primes | Every whole number above $1$ breaks into primes in exactly one way, apart from order.
-Common factors | the greatest common factor is the largest number that divides both | Taking every prime the two numbers share builds the largest shared divisor.
+Common factors | the greatest common factor is the largest number that divides every one of the numbers | Taking every prime the numbers share builds the largest shared divisor.
 Least common multiple | the smallest number that both numbers divide into | It needs every prime of each number, taking a shared prime only as often as the larger list has it.
 Common denominator | $\dfrac{a}{b} \pm \dfrac{c}{d}$: first write both with the least common multiple of $b$ and $d$ | Only pieces of the same size can be counted together.
 Mixed number | $a\dfrac{b}{c} = \dfrac{ac + b}{c}$ | Each whole is $c$ parts of size $\dfrac1c$, so $a$ wholes are $ac$ parts.
 Adding decimals | line up the decimal points, then add or subtract column by column | Digits with the same place value must be combined together.
 Multiplying decimals | multiply as whole numbers, then give the answer as many decimal places as both factors have together | Each decimal place is one division by $10$.
 Dividing decimals | multiply both numbers by the same power of $10$ until the divisor is whole | Scaling both numbers together leaves the quotient unchanged.
+Evaluating an expression | replace each variable with its value, then follow the order of operations | The expression is a set of instructions, and the values say what to apply them to.
+Parts of an expression | terms are joined by $+$ and $-$; a coefficient multiplies a variable; a constant has no variable | Naming the parts shows which values can change and which stay fixed.
+Writing an expression | sum $+$, difference $-$, product $\times$, quotient $\div$; \"less than\" reverses the order | Each word names one operation on the quantities it joins.
+Commutative property | $a + b = b + a$ and $ab = ba$ | Changing the order of adding or multiplying leaves the total the same.
+Associative property | $(a + b) + c = a + (b + c)$ and $(ab)c = a(bc)$ | Regrouping changes which pair is worked first but not the result.
+Identity property | $a + 0 = a$ and $a \times 1 = a$ | Adding nothing or taking one group changes nothing.
