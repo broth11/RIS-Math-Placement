@@ -35,14 +35,14 @@ What is $\dfrac{5}{11}$ as a decimal?
 ~check $11 \times 0.4545 = 4.9995$, very close to $5$.
 ?? abs(5/11-0.454545)<0.00001
 @@frq Basic | Both directions
-(a) [2] Write $-\dfrac{13}{20}$ as a decimal.
+(a) [2] Write $-\dfrac{11}{20}$ as a decimal.
 ~plan Turn the denominator into $100$, and keep the negative sign.
->> $\dfrac{13}{20} = \dfrac{65}{100}$ || Multiply the top and bottom by $5$. || M1
+>> $\dfrac{11}{20} = \dfrac{55}{100}$ || Multiply the top and bottom by $5$. || M1
 ~rule Equivalent fractions | $k = 5$
->> $-0.65$ || Write the hundredths as a decimal and attach the sign. || A1
-~check A little over one half, and $0.65$ is a little over $0.5$.
-= $-0.65$
-?? -R(13,20)==-R(65,100)
+>> $-0.55$ || Write the hundredths as a decimal and attach the sign. || A1
+~check A little over one half, and $0.55$ is a little over $0.5$.
+= $-0.55$
+?? -R(11,20)==-R(55,100)
 (b) [2] Write $1.24$ as a mixed number in simplest form.
 ~plan Read the place value of the last digit, then reduce.
 >> $1.24 = 1\dfrac{24}{100}$ || Write the decimal part as hundredths. || M1
@@ -60,13 +60,13 @@ What is $\dfrac{5}{11}$ as a decimal?
 ~rule Repeating decimal
 ~check $\dfrac56$ is one sixth short of $1$, about $0.17$ short.
 = $0.8\overline{3}$
-(b) [2] A ramp is $\dfrac56$ m high and another is $0.82$ m high. Which is higher?
+(b) [2] One plant is $\dfrac56$ m tall and another is $0.82$ m tall. Which is taller?
 ~plan Compare two decimals digit by digit.
 >> $0.833\ldots$ and $0.820$ || Write both to the same number of places. || M1
->> The $\dfrac56$ m ramp is higher || Compare the hundredths digits. || A1
+>> The $\dfrac56$ m plant is taller || Compare the hundredths digits. || A1
 ~skip rule: this compares place values
 ~check The difference is about $1.3$ cm.
-= The $\dfrac56$ m ramp
+= The $\dfrac56$ m plant
 ?? R(5,6)>R(82,100)
 @@frq Advanced | From repeating to fraction
 (a) [3] Write $0.\overline{27}$ as a fraction in simplest form.
@@ -193,17 +193,17 @@ What is $\dfrac25 - \dfrac{7}{10}$?
 ~check In tenths this is three short plus seven forward, leaving four tenths.
 ?? R(2,5)-R(7,10)==-R(3,10)
 @@mcq Distance
-What is the distance between $-3.5$ and $2$ on a number line?
-* $5.5$ :: $3.5$ units to zero and $2$ more.
-- $-5.5$ :: A distance is never negative. ::: Left out the absolute value.
-- $1.5$ :: The points are on opposite sides of zero. ::: Subtracted the sizes.
-- $-1.5$ :: This is a sum, not a distance. ::: Added the two numbers.
+What is the distance between $-2.5$ and $4$ on a number line?
+* $6.5$ :: $2.5$ units to zero and $4$ more.
+- $-6.5$ :: A distance is never negative. ::: Left out the absolute value.
+- $1.5$ :: The points are on opposite sides of zero. ::: Subtracted the sizes, $4 - 2.5$.
+- $-1.5$ :: A distance comes from subtracting positions. ::: Subtracted the sizes in the wrong order.
 ~plan Distance is the size of the difference of the two positions.
->> [[geo -5 3 -1.2 1.6 | seg -4.5,0 3,0 | dot -3.5,0 | dot 2,0 | dot 0,0 | tag -3.5,0 s -3.5 | tag 2,0 s 2 | tag 0,0 s 0 | dim -3.5,0.6 2,0.6 ?]] || Mark both points.
->> $|2 - (-3.5)| = 5.5$ || Subtract the positions and take the size.
-~rule Distance on a number line | $x = 2$, $c = -3.5$
-~check Counting from $-3.5$ to $-1.5$, $0.5$ and then $2$ covers $2 + 2 + 1.5$ units.
-?? abs(2-(-3.5))==5.5
+>> [[geo -4 5 -1.2 1.6 | seg -3.5,0 4.6,0 | dot -2.5,0 | dot 4,0 | dot 0,0 | tag -2.5,0 s -2.5 | tag 4,0 s 4 | tag 0,0 s 0 | dim -2.5,0.6 4,0.6 ?]] || Mark both points.
+>> $|4 - (-2.5)| = 6.5$ || Subtract the positions and take the size.
+~rule Distance on a number line | $x = 4$, $c = -2.5$
+~check Counting from $-2.5$ to $-0.5$, $1.5$ and then $4$ covers $2 + 2 + 2.5$ units.
+?? abs(4-(-2.5))==6.5
 @@mcq Negative decimals
 What is $-1.2 - (-3.05)$?
 * $1.85$ :: $-1.2 + 3.05$.
@@ -233,10 +233,10 @@ What is $-1.2 - (-3.05)$?
 ~check Taking the added amount off again leaves the $6.4$ we began with.
 = $9.15$
 ?? abs(6.4+2.75-9.15)<1e-9
-@@frq On-level | Milk in a jug
-A jug holds $2\dfrac14$ liters of milk. $\dfrac{5}{8}$ liter is used at breakfast and $\dfrac12$ liter at lunch.
+@@frq On-level | Paint in a tin
+A tin holds $2\dfrac14$ liters of paint. $\dfrac{5}{8}$ liter is used on a door and $\dfrac12$ liter on a window frame.
 
-(a) [3] How much milk is left?
+(a) [3] How much paint is left?
 ~plan Write the mixed number in eighths so that every amount uses the same unit.
 >> $\dfrac{18}{8} - \dfrac{5}{8} - \dfrac{4}{8}$ || Change all three amounts into eighths. || M1
 ~rule Equivalent fractions | $2\dfrac14 = \dfrac94 = \dfrac{18}{8}$
@@ -246,11 +246,11 @@ A jug holds $2\dfrac14$ liters of milk. $\dfrac{5}{8}$ liter is used at breakfas
 ~check About $1.1$ liters were used, and $1.1 + 1.1$ is close to $2.25$.
 = $1\dfrac18$ liters
 ?? R(9,4)-R(5,8)-R(1,2)==R(9,8)
-(b) [1] Is there enough for a recipe that needs $1.2$ liters?
+(b) [1] Is there enough for a fence that needs $1.2$ liters?
 ~plan Compare the two amounts as decimals.
 >> No, because $1.125 < 1.2$ || Change $1\dfrac18$ to a decimal. || A1
 ~rule Fraction as a division | $1 \div 8 = 0.125$
-~check The recipe is short by $0.075$ liter.
+~check The fence is short by $0.075$ liter.
 = No
 ?? 1.125<1.2
 @@frq Advanced | Points on a line
@@ -327,20 +327,20 @@ Which is equal to $\dfrac25 \div \left(-\dfrac{3}{7}\right)$?
 ~check Multiplying the quotient by the divisor gives back the first fraction, $\dfrac{9}{14}$.
 = $\dfrac32$
 ?? R(9,14)/R(3,7)==R(3,2)
-@@frq On-level | Bags of nuts
-A shop has $7\dfrac12$ kg of nuts and packs them in bags of $\dfrac38$ kg.
+@@frq On-level | Loaves of bread
+A baker has $7\dfrac12$ kg of dough and makes loaves of $\dfrac38$ kg.
 
-(a) [2] How many bags can be filled?
+(a) [2] How many loaves can be made?
 ~plan Ask how many three eighths fit into the total.
->> $\dfrac{15}{2} \div \dfrac38$ || Divide the total by the size of one bag. || M1
->> $\dfrac{15}{2} \times \dfrac83 = 20$ bags || Multiply by the reciprocal. || A1
+>> $\dfrac{15}{2} \div \dfrac38$ || Divide the total by the size of one loaf. || M1
+>> $\dfrac{15}{2} \times \dfrac83 = 20$ loaves || Multiply by the reciprocal. || A1
 ~rule Dividing fractions | $\dfrac{15}{2}$ by $\dfrac38$
-~check Twenty bags of $\dfrac38$ kg weigh $\dfrac{60}{8} = 7.5$ kg.
-= $20$ bags
+~check Twenty loaves of $\dfrac38$ kg weigh $\dfrac{60}{8} = 7.5$ kg.
+= $20$ loaves
 ?? R(15,2)/R(3,8)==20
-(b) [2] Each bag sells for $\$4.25$. Find the total money if all bags sell.
-~plan Multiply the number of bags by the price.
->> $20 \times 4.25$ || Multiply bags by price. || M1
+(b) [2] Each loaf sells for $\$4.25$. Find the total money if all the loaves sell.
+~plan Multiply the number of loaves by the price.
+>> $20 \times 4.25$ || Multiply loaves by price. || M1
 >> $\$85$ || Work out the product. || A1
 ~skip rule: this is one product
 ~check Twenty times $4$ is $80$, plus twenty quarters.

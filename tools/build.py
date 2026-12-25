@@ -46,6 +46,7 @@ UNITS = {
     "g1": ("m7-unit1", 1, "Integers"),
     "g2": ("m7-unit2", 2, "Rational Numbers"),
     "g3": ("m7-unit3", 3, "Expressions and Equations"),
+    "g4": ("m7-unit4", 4, "Inequalities"),
     "t1": ("m10r-unit1", 1, "Polynomial Functions"),
     "t2": ("m10r-unit2", 2, "Rational Exponents and Radical Functions"),
     "t3": ("m10r-unit3", 3, "Rational Functions"),

@@ -1,0 +1,171 @@
+@@mcq 1 | Words
+Which inequality says "a number $q$ plus $8$ is greater than $-1$"?
+* $q + 8 > -1$ :: "Greater than" uses $>$ and excludes $-1$.
+- $q + 8 \ge -1$ :: Equality is not mentioned. ::: Included the boundary.
+- $q + 8 < -1$ :: Greater than points the other way. ::: Reversed the sign.
+- $8q > -1$ :: "Plus" means add. ::: Multiplied instead.
+~plan Translate the operation first, then the comparison.
+>> $q + 8 > -1$ || Write the sum and then the symbol.
+~rule Words for inequalities | greater than
+~check At $q = 0$ the statement $8 > -1$ holds.
+?? 0+8>-1
+@@mcq 2 | Solve
+What is the solution of $n - 3.2 < 1.5$?
+* $n < 4.7$ :: $1.5 + 3.2 = 4.7$.
+- $n < -1.7$ :: Add $3.2$ to both sides. ::: Subtracted $3.2$.
+- $n > 4.7$ :: Adding keeps the direction. ::: Turned the sign.
+- $n < 1.7$ :: Line up the places when adding. ::: Took $1.5 + 0.2$.
+~plan Add $3.2$ to undo the subtraction.
+>> $n < 1.5 + 3.2 = 4.7$ || Add $3.2$ to both sides.
+~rule Adding to both sides | add $3.2$
+~check Zero is below $4.7$ and $-3.2 < 1.5$.
+?? 0-3.2<1.5
+@@mcq 3 | Negative
+What is the solution of $\dfrac{m}{-6} > 2$?
+* $m < -12$ :: Multiplying by $-6$ reverses the sign.
+- $m > -12$ :: The sign must turn. ::: Kept the direction.
+- $m < 12$ :: The negative sign stays with the product. ::: Lost the sign.
+- $m > 12$ :: Both changes are wrong. ::: Ignored the negative multiplier completely.
+~plan Undo a division by $-6$ with multiplication, watching the sign.
+>> $m < 2 \times (-6) = -12$ || Multiply both sides by $-6$ and turn the sign.
+~rule Multiplying by a negative number | $c = -6$
+~check Dividing $-18$ by $-6$ gives $3$, which beats $2$.
+?? -18/(-6)>2
+@@mcq 4 | Two step
+Which number is a solution of $7 - 2x \ge 15$?
+* $x = -5$ :: $7 + 10 = 17$.
+- $x = -3$ :: That gives $13$. ::: Turned the sign the wrong way.
+- $x = 4$ :: That gives $-1$. ::: Lost the negative sign of the coefficient.
+- $x = 0$ :: That gives $7$. ::: Guessed without testing.
+~plan Solve the inequality, then look for a value inside the solution.
+>> $x \le -4$ || Subtract $7$, divide by $-2$ and turn the sign.
+~rule Multiplying by a negative number | $c = -2$
+~check Testing $-5$: $7 - 2(-5) = 17 \ge 15$.
+?? 7-2*-5>=15
+@@frq 1 | On-level | Graph to inequality
+The graph shows the solutions of an inequality.
+
+[[nl -4 10 1 | (-oo,6]]]
+
+(a) [2] Write the inequality using $x$.
+~plan Read the endpoint, the circle and the direction.
+>> Endpoint $6$, filled circle || Read the graph. || M1
+>> $x \le 6$ || Choose the symbol that includes the endpoint. || A1
+~rule Words for inequalities | a filled circle includes the value
+~check The number $6$ is shaded and $7$ is not.
+= $x \le 6$
+(b) [2] Write a word sentence that matches it, and say whether $6$ is a solution.
+~plan "At most" matches a ray to the left with a filled circle.
+>> A number is at most $6$ || Put the symbol into words. || M1
+>> Yes, $6$ is a solution || Test the endpoint. || A1
+~skip rule: this reads the symbol
+~check Six is at most six.
+= At most $6$; yes
+?? 6<=6
+@@frq 2 | On-level | Filling a barrel
+A rain barrel holds at most $55.5$ liters. It already has $21.75$ liters in it.
+
+(a) [3] Write and solve an inequality for the liters $g$ that can be added.
+~plan The water already there plus the added water must not pass the limit.
+>> $21.75 + g \le 55.5$ || Write the total against the capacity. || M1
+>> $g \le 55.5 - 21.75$ || Subtract $21.75$ from both sides. || M1
+~rule Adding to both sides | subtract $21.75$
+>> $g \le 33.75$ || Work out the difference. || A1
+~check Adding $33.75$ liters fills the barrel exactly.
+= $g \le 33.75$
+?? 21.75+33.75<=55.5
+(b) [1] Can $35$ liters be added?
+~plan Compare with the limit.
+>> No, $35 > 33.75$ || Test the amount. || A1
+~skip rule: this step is plain arithmetic
+~check The total would reach $56.75$ liters.
+= No
+?? 21.75+35>55.5
+@@frq 3 | On-level | Photos for a display
+A display has room for at most $32$ photos, and $46$ photos have been entered.
+
+(a) [2] Write and solve an inequality for the number $c$ of photos that must be left out.
+~plan The number still shown after leaving some out must not be over the limit.
+>> $46 - c \le 32$ || Write the photos still shown. || M1
+>> $c \ge 14$ || Subtract $46$ and divide by $-1$, turning the sign. || A1
+~rule Multiplying by a negative number | $c = -1$
+~check With $14$ left out, $32$ remain.
+= $c \ge 14$
+?? 46-14<=32
+(b) [2] The photos left out go into an album that already has $5$ photos. How many are in the album when as few as possible are left out?
+~plan Use the smallest solution from part (a).
+>> $14 + 5$ || Add the new photos to those already there. || M1
+>> $19$ photos || Work out the sum. || A1
+~skip rule: this adds two counts
+~check If only $13$ were left out, $33$ would not fit the display.
+= $19$
+?? 14+5==19
+@@frq 4 | On-level | A phone bill
+A plan costs $\$9$ a month plus $\$0.15$ for each text. Sam wants to spend no more than $\$18$.
+
+(a) [3] Write and solve an inequality for the number of texts $t$.
+~plan The fixed fee plus the cost of texts must stay within the budget.
+>> $9 + 0.15t \le 18$ || Write the total against the budget. || M1
+>> $0.15t \le 9$ || Subtract $9$ from both sides. || M1
+~rule Adding to both sides | subtract $9$
+>> $t \le 60$ || Divide by $0.15$. || A1
+~rule Multiplying by a positive number | divide by $0.15$
+~check Sixty texts cost $9$ dollars, giving $18$ in all.
+= $t \le 60$
+?? 9+0.15*60<=18.0000001
+(b) [1] Give the largest number of texts.
+~plan The boundary is allowed.
+>> $60$ || Read the boundary from the solution. || A1
+~skip rule: this step is plain arithmetic
+~check One more text would push the bill past the budget.
+= $60$
+?? 9+0.15*61>18
+@@frq 1,2 | Multistage | A school trip
+A bus holds no more than $48$ people. $7$ are teachers, and the rest are students.
+
+(a) [2] Write and solve an inequality for the number of students $s$.
+~plan Teachers plus students must fit in the bus.
+>> $s + 7 \le 48$ || Write the total against the limit. || M1
+>> $s \le 41$ || Subtract $7$ from both sides. || A1
+~rule Adding to both sides | subtract $7$
+~check A full bus has $41$ students and $7$ teachers.
+= $s \le 41$
+?? 41+7<=48
+(b) [2] Graph the whole number solutions that are greater than $36$.
+~plan Only whole students count, so mark single points inside both limits.
+>> $37, 38, 39, 40, 41$ || List the values between the two limits. || M1
+>> [[nl 34 44 1 | [37,37] U [38,38] U [39,39] U [40,40] U [41,41]]] || Show each one as a dot. || A1
+~skip rule: this lists the values
+~check Five values fit between $36$ and $41$.
+= $37$ to $41$
+?? len(range(37,42))==5
+(c) [3] Each student pays $\$12$ and each teacher pays nothing. The bus costs $\$455$. What is the smallest number of students that covers the cost?
+~plan The money raised must reach the cost, so write a "greater than or equal" inequality.
+>> $12s \ge 455$ || Write the income against the cost. || M1
+>> $s \ge 37.9\ldots$ || Divide both sides by $12$. || M1
+~rule Multiplying by a positive number | divide by $12$
+>> $38$ students || Round up to a whole person. || A1
+~check Thirty-seven students raise $444$, which is short.
+= $38$
+?? 12*38>=455 and 12*37<455
+@@frq 3,4 | Multistage | Melting ice
+A block of ice has $900$ g and loses $40$ g each hour.
+
+(a) [3] After how many hours is less than $300$ g left?
+~plan Let $h$ be the number of hours. The mass left is the start less the amount melted.
+>> $900 - 40h < 300$ || Write the mass against the limit. || M1
+>> $-40h < -600$ || Subtract $900$ from both sides. || M1
+~rule Adding to both sides | subtract $900$
+>> $h > 15$ || Divide by $-40$ and turn the sign. || A1
+~rule Multiplying by a negative number | $c = -40$
+~check At exactly $15$ hours, $300$ g remain, which is not less.
+= After $15$ hours
+?? 900-40*16<300
+(b) [2] Graph the solutions for $h$ up to $24$.
+~plan The boundary is open, and the block has a last moment when it is gone.
+>> Open circle at $15$ || Exclude the boundary. || M1
+>> [[nl 10 24 2 | (15,22.5]]] || Stop where the ice is gone. || A1
+~skip rule: this draws the graph
+~check The ice vanishes when $40h = 900$, that is $22.5$ hours.
+= $15 < h \le 22.5$
+?? 900/40==22.5

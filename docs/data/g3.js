@@ -1275,50 +1275,50 @@ window.UNITS.g3={
      "id": "g3-p4-m2",
      "type": "mcq",
      "kind": "Multiply or divide",
-     "stem": "What is the solution of $\\dfrac{y}{-5} = 7$?",
+     "stem": "What is the solution of $\\dfrac{y}{-4} = 9$?",
      "opts": [
       {
-       "t": "$y = -35$",
-       "fb": "Multiply both sides by $-5$.",
+       "t": "$y = -36$",
+       "fb": "Multiply both sides by $-4$.",
        "ok": true
       },
       {
-       "t": "$y = -\\dfrac{7}{5}$",
+       "t": "$y = -\\dfrac{9}{4}$",
        "fb": "Undo the division by multiplying.",
        "ok": false,
        "y": "Divided again."
       },
       {
-       "t": "$y = 35$",
-       "fb": "The sign of $-5$ comes too.",
+       "t": "$y = 36$",
+       "fb": "The sign of $-4$ comes too.",
        "ok": false,
-       "y": "Multiplied by $5$ instead of $-5$."
+       "y": "Multiplied by $4$ instead of $-4$."
       },
       {
-       "t": "$y = 12$",
+       "t": "$y = 13$",
        "fb": "Division is undone by multiplication.",
        "ok": false,
-       "y": "Added $5$ to $7$."
+       "y": "Added $4$ to $9$."
       }
      ],
      "sol": [
       {
-       "p": "$y$ is divided by $-5$, so multiply both sides by $-5$."
+       "p": "$y$ is divided by $-4$, so multiply both sides by $-4$."
       },
       {
-       "w": "$y = 7 \\times (-5) = -35$",
-       "r": "Multiply both sides by $-5$.",
+       "w": "$y = 9 \\times (-4) = -36$",
+       "r": "Multiply both sides by $-4$.",
        "rules": [
         [
          "Multiplying both sides",
          "if $a = b$, then $ac = bc$, and the same for dividing by a number that is not $0$",
-         "$c = -5$"
+         "$c = -4$"
         ]
        ],
        "y": "Equal amounts stay equal when both are scaled in the same way."
       },
       {
-       "k": "A fifth of $-35$ with the sign flipped is $7$."
+       "k": "A quarter of $-36$ with the sign flipped is $9$."
       }
      ],
      "marks": 1
@@ -2738,8 +2738,8 @@ window.UNITS.g3={
    "id": "g3-a-s-f1",
    "type": "frq",
    "level": "On-level",
-   "title": "Area of a frame",
-   "stem": "An expression for a frame's area is $12x + 7 - 4x - 2x + 3$.",
+   "title": "Area of a flower bed",
+   "stem": "An expression for the area of a flower bed, in square meters, is $12x + 7 - 4x - 2x + 3$.",
    "parts": [
     {
      "label": "a",

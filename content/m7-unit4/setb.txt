@@ -1,0 +1,170 @@
+@@mcq 1 | Which sentence
+Which sentence matches $x \ge -4$?
+* A number is at least $-4$. :: $-4$ and everything above it.
+- A number is less than $-4$. :: That is $x < -4$. ::: Reversed the meaning.
+- A number is at most $-4$. :: That is $x \le -4$. ::: Confused "at least" with "at most".
+- A number is more than $-4$. :: That leaves out $-4$. ::: Forgot the bar under the sign.
+~plan The bar under the sign says the endpoint counts.
+>> "At least $-4$" || Read $\ge$ as "greater than or equal to".
+~rule Words for inequalities | at least
+~check Both $-4$ and $0$ satisfy the sentence.
+?? -4>=-4
+@@mcq 2 | Missing number
+The inequality $y - c > 2$ has the solution $y > -1$. What is $c$?
+* $-3$ :: $y + 3 > 2$ gives $y > -1$.
+- $3$ :: That gives $y > 5$. ::: Added $3$ instead.
+- $1$ :: That gives $y > 3$. ::: Matched the boundary alone.
+- $-1$ :: That gives $y > 1$. ::: Used the boundary as $c$.
+~plan Solve with $c$ in place and compare the boundaries.
+>> $y > 2 + c$, so $2 + c = -1$ || Add $c$ to both sides and match.
+~rule Adding to both sides | add $c$
+~check With $c = -3$ the inequality is $y + 3 > 2$.
+?? 2+(-3)==-1
+@@mcq 3 | Flip
+When solving an inequality, when does the sign turn round?
+* When both sides are multiplied or divided by a negative number :: That flips the number line.
+- When a negative number is added :: Adding shifts both sides together. ::: Treated addition like multiplication.
+- When the answer is negative :: The answer does not decide. ::: Looked at the answer instead of the multiplier.
+- When there is a subtraction :: Subtracting keeps the order. ::: Treated subtraction as division.
+~plan Think about which operation reverses the order of numbers.
+>> Multiplying or dividing by a negative || Recall the rule.
+~rule Multiplying by a negative number | $c < 0$
+~check $2 < 3$, yet $-2 > -3$.
+?? -2>-3
+@@mcq 4 | Brackets
+What is the solution of $4(x - 3) < 8$?
+* $x < 5$ :: $x - 3 < 2$.
+- $x < 1$ :: Add $3$ back. ::: Subtracted $3$ instead of adding.
+- $x > 5$ :: No negative multiplier. ::: Turned the sign.
+- $x < \dfrac{11}{4}$ :: Every term inside the bracket is multiplied by $4$. ::: Wrote $4x - 3$ for the left side.
+~plan Divide by $4$, then add $3$.
+>> $x - 3 < 2$ || Divide both sides by $4$.
+~rule Multiplying by a positive number | divide by $4$
+>> $x < 5$ || Add $3$ to both sides.
+~check Zero is in the solution set and turns the left side into $-12$.
+?? 4*(0-3)<8
+@@frq 1 | On-level | Speed limit
+A road sign says the speed must be more than $40$ km/h and at most $90$ km/h.
+
+(a) [2] Write the two inequalities for speed $v$.
+~plan The lower limit is excluded and the upper limit is included.
+>> $v > 40$ || Write the lower limit. || M1
+>> $v \le 90$ || Write the upper limit. || A1
+~rule Words for inequalities | more than, at most
+~check A speed of $90$ is allowed and $40$ is not.
+= $v > 40$, $v \le 90$
+(b) [2] Graph the allowed speeds.
+~plan One segment between the two limits.
+>> [[nl 30 100 10 | (40,90]]] || Draw from $40$ to $90$. || M1
+>> Open at $40$, filled at $90$ || Choose each circle. || A1
+~skip rule: this draws the graph
+~check A speed of $65$ lies inside the shaded part.
+= $40 < v \le 90$
+?? 40<65<=90
+@@frq 2 | On-level | Temperature
+A tank is $18.5^\circ$C. It must stay below $25^\circ$C.
+
+(a) [3] Write and solve an inequality for the rise $r$.
+~plan The current temperature plus the rise stays below the limit.
+>> $18.5 + r < 25$ || Write the sum against the limit. || M1
+>> $r < 25 - 18.5$ || Subtract $18.5$ from both sides. || M1
+~rule Adding to both sides | subtract $18.5$
+>> $r < 6.5$ || Work out the difference. || A1
+~check A rise of $6$ gives $24.5$, still safe.
+= $r < 6.5$
+?? 18.5+6.4<25
+(b) [1] Is a rise of $6.5$ degrees allowed?
+~plan Compare with the strict limit.
+>> No, the temperature would equal $25$ || Test the boundary. || A1
+~skip rule: this step is plain arithmetic
+~check The word "below" leaves out the limit itself.
+= No
+?? not 18.5+6.5<25
+@@frq 3 | On-level | Boxes of pencils
+Pencils come in boxes of $8$. A class needs at least $130$ pencils.
+
+(a) [3] Write and solve an inequality for the number of boxes $b$.
+~plan Boxes times eight must reach the number needed.
+>> $8b \ge 130$ || Write the supply against the need. || M1
+>> $b \ge 16.25$ || Divide both sides by $8$. || M1
+~rule Multiplying by a positive number | divide by $8$
+>> $17$ boxes || Round up to a whole box. || A1
+~check Sixteen boxes give $128$, two short.
+= $17$
+?? 8*17>=130 and 8*16<130
+(b) [1] How many pencils are left over?
+~plan Compare the supply with the need.
+>> $6$ || Take $130$ from $136$. || A1
+~skip rule: this step is plain arithmetic
+~check Seventeen boxes give $136$.
+= $6$
+?? 8*17-130==6
+@@frq 4 | On-level | Test scores
+Jo scores $78$, $85$ and $90$ on three tests and wants a mean of at least $86$ after four.
+
+(a) [3] Write and solve an inequality for the fourth score $s$.
+~plan A mean of at least $86$ over four tests means a total of at least four times $86$.
+>> $\dfrac{253 + s}{4} \ge 86$ || Write the mean of four scores. || M1
+~rule Mean | three scores totaling $253$ and $s$
+>> $253 + s \ge 344$ || Multiply both sides by $4$. || M1
+>> $s \ge 91$ || Subtract $253$. || A1
+~rule Adding to both sides | subtract $253$
+~check A fourth score of $91$ gives a total of $344$.
+= $s \ge 91$
+?? (253+91)/4>=86
+(b) [1] Is it possible if the test is out of $90$?
+~plan Compare the needed score with the highest possible.
+>> No, since $91 > 90$ || Compare the two numbers. || A1
+~skip rule: this step is plain arithmetic
+~check A perfect score of $90$ gives a mean of $85.75$.
+= No
+?? (253+90)/4<86
+@@frq 1,2 | Multistage | A delivery van
+A small van can carry up to $500$ kg. It already holds a $45$ kg trolley, and boxes are to be added.
+
+(a) [3] Write and solve an inequality for the mass of boxes $m$.
+~plan The trolley and the boxes together must not exceed the limit.
+>> $45 + m \le 500$ || Write the total against the limit. || M1
+>> $m \le 500 - 45$ || Subtract $45$ from both sides. || M1
+~rule Adding to both sides | subtract $45$
+>> $m \le 455$ kg || Work out the difference. || A1
+~check A load of $455$ kg of boxes makes $500$ kg in all.
+= $m \le 455$
+?? 45+455<=500
+(b) [2] Each box is $26$ kg. How many boxes can go?
+~plan Divide the allowed mass by the mass of one box and round down.
+>> $455 \div 26 = 17.5$ || Divide the allowed mass by one box. || M1
+>> $17$ boxes || Round down to whole boxes. || A1
+~skip rule: this step is plain arithmetic
+~check Eighteen boxes weigh $468$ kg, over the allowed mass.
+= $17$
+?? 26*17<=455 and 26*18>455
+(c) [2] The van already holds $10$ boxes. How many more can be added?
+~plan Take the boxes already aboard from the maximum.
+>> $17 - 10$ || Subtract the loaded boxes from the maximum. || M1
+>> $7$ boxes || Work out the difference. || A1
+~skip rule: this is a difference of counts
+~check Ten plus seven gives the seventeen boxes found in (b).
+= $7$
+?? 17-10==7
+@@frq 3,4 | Multistage | Rent or buy
+A skate rental costs $\$6$ each visit. Buying skates costs $\$84$ and then $\$2$ each visit.
+
+(a) [3] For how many visits is buying cheaper than renting?
+~plan Write each cost for $v$ visits and ask when buying is less.
+>> $84 + 2v < 6v$ || Set the buying cost below the renting cost. || M1
+>> $84 < 4v$ || Subtract $2v$ from both sides. || M1
+~rule Adding to both sides | subtract $2v$
+>> $v > 21$ || Divide by $4$. || A1
+~rule Multiplying by a positive number | divide by $4$
+~check At $21$ visits both cost $\$126$.
+= More than $21$ visits
+?? 84+2*22<6*22 and 84+2*21==6*21
+(b) [2] Lin will visit $15$ times. Which is cheaper, and by how much?
+~plan Work out both costs.
+>> Rent $\$90$, buy $\$114$ || Substitute $v = 15$. || M1
+>> Renting, by $\$24$ || Compare the two totals. || A1
+~skip rule: this step is plain arithmetic
+~check Fifteen is below the break-even point of $21$, so renting should win.
+= Renting by $\$24$
+?? 84+2*15-6*15==24

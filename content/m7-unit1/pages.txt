@@ -57,29 +57,29 @@ Which statement is true?
 ~skip rule: this is the meaning of opposite
 ~check Adding the two gives $-6 + 6 = 0$.
 = $6$
-@@frq On-level | Fish below the surface
-A red fish is $12$ feet below sea level. A blue fish is $7$ feet below sea level. A bird is $9$ feet above sea level.
+@@frq On-level | Above and below ground
+A root reaches $12$ cm below ground level. A worm is $7$ cm below ground level. A bee is $9$ cm above the ground.
 
 (a) [2] Write each position as an integer.
-~plan Sea level is zero, so below it is negative and above it is positive.
->> Red $-12$, blue $-7$ || Use a negative sign for each position below sea level. || M1
->> Bird $+9$ || Use a positive number above sea level. || A1
+~plan Ground level is zero, so below it is negative and above it is positive.
+>> Root $-12$, worm $-7$ || Use a negative sign for each position below the ground. || M1
+>> Bee $+9$ || Use a positive number above the ground. || A1
 ~skip rule: this turns words into signs
-~check Both fish have the same sign, and the bird has the other.
-= Red $-12$, blue $-7$, bird $9$
-(b) [1] Which fish is higher?
+~check The two underground things share a sign, and the bee has the other.
+= Root $-12$, worm $-7$, bee $9$
+(b) [1] Which is higher, the root's tip or the worm?
 ~plan Higher means greater, not further from the surface.
->> Blue, because $-7 > -12$ || Compare the two integers. || A1
+>> The worm, because $-7 > -12$ || Compare the two integers. || A1
 ~skip rule: this compares two numbers
-~check The blue fish has $5$ fewer feet of water above it.
-= The blue fish
-(c) [2] Which of the three animals is furthest from sea level? Explain.
-~plan Distance from sea level ignores direction, so compare absolute values.
+~check The worm has $5$ fewer centimeters of soil above it.
+= The worm
+(c) [2] Which of the three is furthest from ground level? Explain.
+~plan Distance from the ground ignores direction, so compare absolute values.
 >> $|-12| = 12,\; |-7| = 7,\; |9| = 9$ || Find each distance from $0$. || M1
 ~rule Absolute value | the three positions
->> The red fish, since $12$ is the greatest distance || State the animal and the reason. || R1
-~check The bird is high up, yet $9$ feet is still less than $12$ feet.
-= The red fish
+>> The root's tip, since $12$ is the greatest distance || State which and why. || R1
+~check The bee is in the air, yet $9$ cm is still less than $12$ cm.
+= The root's tip
 @@frq Advanced | Two hidden numbers
 An integer $p$ has $|p| = 8$. An integer $q$ is $3$ units from $p$ on a number line.
 
@@ -138,12 +138,12 @@ Which number makes this true: $-6 + \square = 0$?
 @@frq Basic | Three sums
 Find each sum.
 
-(a) [1] $-9 + (-4)$
+(a) [1] $-8 + (-6)$
 ~plan The two signs match.
->> $-13$ || Add the sizes and keep the negative sign. || A1
-~rule Adding with the same sign | sizes $9$ and $4$
-~check Thirteen steps to the left of $0$.
-= $-13$
+>> $-14$ || Add the sizes and keep the negative sign. || A1
+~rule Adding with the same sign | sizes $8$ and $6$
+~check Fourteen steps to the left of $0$.
+= $-14$
 (b) [1] $15 + (-6)$
 ~plan The signs differ and the positive number is larger.
 >> $9$ || Take $6$ from $15$ and keep the positive sign. || A1
@@ -263,29 +263,29 @@ Find each difference.
 ~check A number minus itself is $0$, leaving $0 - 9$.
 = $-9$
 ?? -4-(-4)-9==-9
-@@frq On-level | Desert temperatures
-The table shows the temperature in a desert at four times.
+@@frq On-level | Along the coast
+The table shows the height of four places compared with sea level.
 
-| Time | 3 a.m. | 9 a.m. | 2 p.m. | 11 p.m. |
+| Place | Lighthouse | Beach | Sea cave | Reef |
 |---|---|---|---|---|
-| Temperature ($^\circ$C) | $-6$ | $4$ | $13$ | $-2$ |
+| Height (m) | $31$ | $3$ | $-8$ | $-17$ |
 
-(a) [2] Find the range of the temperatures.
-~plan The range is the gap between the highest and the lowest value.
->> $13 - (-6)$ || Subtract the lowest temperature from the highest. || M1
->> $19^\circ$C || Add the opposite of $-6$. || A1
-~rule Subtracting a number | $a = 13$, $b = -6$
-~check From $-6$ to $0$ is $6$ degrees and from $0$ to $13$ is $13$ degrees.
-= $19^\circ$C
-?? 13-(-6)==19
-(b) [2] Find the change in temperature from 2 p.m. to 11 p.m.
-~plan A change is the later reading minus the earlier one, so its sign shows the direction.
->> $-2 - 13$ || Take the 2 p.m. reading from the 11 p.m. reading. || M1
-~rule Change | new $-2$, old $13$
->> $-15^\circ$C || Add the two negative amounts. || A1
-~check A negative answer fits, because the desert cools after the afternoon.
-= $-15^\circ$C
-?? -2-13==-15
+(a) [2] How far apart in height are the highest and lowest places?
+~plan The gap in height is the highest value minus the lowest.
+>> $31 - (-17)$ || Subtract the lowest height from the highest. || M1
+>> $48$ m || Add the opposite of $-17$. || A1
+~rule Subtracting a number | $a = 31$, $b = -17$
+~check From the reef up to sea level is $17$ m and on up to the lighthouse is $31$ m.
+= $48$ m
+?? 31-(-17)==48
+(b) [2] Find the change in height going from the lighthouse to the sea cave.
+~plan A change is the finishing value minus the starting value, so its sign shows the direction.
+>> $-8 - 31$ || Take the starting height from the finishing height. || M1
+~rule Change | new $-8$, old $31$
+>> $-39$ m || Add the two negative amounts. || A1
+~check A negative answer fits, because the sea cave is lower than the lighthouse.
+= $-39$ m
+?? -8-31==-39
 @@frq Advanced | A diver and a bird
 A bird is $18$ m above sea level. A diver is $25$ m below the bird.
 

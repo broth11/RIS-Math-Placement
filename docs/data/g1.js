@@ -259,8 +259,8 @@ window.UNITS.g1={
      "id": "g1-p1-f2",
      "type": "frq",
      "level": "On-level",
-     "title": "Fish below the surface",
-     "stem": "A red fish is $12$ feet below sea level. A blue fish is $7$ feet below sea level. A bird is $9$ feet above sea level.",
+     "title": "Above and below ground",
+     "stem": "A root reaches $12$ cm below ground level. A worm is $7$ cm below ground level. A bee is $9$ cm above the ground.",
      "parts": [
       {
        "label": "a",
@@ -268,50 +268,50 @@ window.UNITS.g1={
        "text": "Write each position as an integer.",
        "sol": [
         {
-         "p": "Sea level is zero, so below it is negative and above it is positive."
+         "p": "Ground level is zero, so below it is negative and above it is positive."
         },
         {
-         "w": "Red $-12$, blue $-7$",
-         "r": "Use a negative sign for each position below sea level.",
+         "w": "Root $-12$, worm $-7$",
+         "r": "Use a negative sign for each position below the ground.",
          "m": "M1"
         },
         {
-         "w": "Bird $+9$",
-         "r": "Use a positive number above sea level.",
+         "w": "Bee $+9$",
+         "r": "Use a positive number above the ground.",
          "m": "A1"
         },
         {
-         "k": "Both fish have the same sign, and the bird has the other."
+         "k": "The two underground things share a sign, and the bee has the other."
         }
        ],
-       "ans": "Red $-12$, blue $-7$, bird $9$"
+       "ans": "Root $-12$, worm $-7$, bee $9$"
       },
       {
        "label": "b",
        "marks": 1,
-       "text": "Which fish is higher?",
+       "text": "Which is higher, the root's tip or the worm?",
        "sol": [
         {
          "p": "Higher means greater, not further from the surface."
         },
         {
-         "w": "Blue, because $-7 > -12$",
+         "w": "The worm, because $-7 > -12$",
          "r": "Compare the two integers.",
          "m": "A1"
         },
         {
-         "k": "The blue fish has $5$ fewer feet of water above it."
+         "k": "The worm has $5$ fewer centimeters of soil above it."
         }
        ],
-       "ans": "The blue fish"
+       "ans": "The worm"
       },
       {
        "label": "c",
        "marks": 2,
-       "text": "Which of the three animals is furthest from sea level? Explain.",
+       "text": "Which of the three is furthest from ground level? Explain.",
        "sol": [
         {
-         "p": "Distance from sea level ignores direction, so compare absolute values."
+         "p": "Distance from the ground ignores direction, so compare absolute values."
         },
         {
          "w": "$|-12| = 12,\\; |-7| = 7,\\; |9| = 9$",
@@ -327,15 +327,15 @@ window.UNITS.g1={
          "y": "A distance is never negative, so $-6$ and $6$ both give $6$."
         },
         {
-         "w": "The red fish, since $12$ is the greatest distance",
-         "r": "State the animal and the reason.",
+         "w": "The root's tip, since $12$ is the greatest distance",
+         "r": "State which and why.",
          "m": "R1"
         },
         {
-         "k": "The bird is high up, yet $9$ feet is still less than $12$ feet."
+         "k": "The bee is in the air, yet $9$ cm is still less than $12$ cm."
         }
        ],
-       "ans": "The red fish"
+       "ans": "The root's tip"
       }
      ],
      "marks": 5
@@ -593,29 +593,29 @@ window.UNITS.g1={
       {
        "label": "a",
        "marks": 1,
-       "text": "$-9 + (-4)$",
+       "text": "$-8 + (-6)$",
        "sol": [
         {
          "p": "The two signs match."
         },
         {
-         "w": "$-13$",
+         "w": "$-14$",
          "r": "Add the sizes and keep the negative sign.",
          "m": "A1",
          "rules": [
           [
            "Adding with the same sign",
            "add the two sizes and keep the sign",
-           "sizes $9$ and $4$"
+           "sizes $8$ and $6$"
           ]
          ],
          "y": "Two moves in the same direction on a number line add up."
         },
         {
-         "k": "Thirteen steps to the left of $0$."
+         "k": "Fourteen steps to the left of $0$."
         }
        ],
-       "ans": "$-13$"
+       "ans": "$-14$"
       },
       {
        "label": "b",
@@ -1132,72 +1132,72 @@ window.UNITS.g1={
      "id": "g1-p3-f2",
      "type": "frq",
      "level": "On-level",
-     "title": "Desert temperatures",
-     "stem": "The table shows the temperature in a desert at four times.\n\n| Time | 3 a.m. | 9 a.m. | 2 p.m. | 11 p.m. |\n|---|---|---|---|---|\n| Temperature ($^\\circ$C) | $-6$ | $4$ | $13$ | $-2$ |",
+     "title": "Along the coast",
+     "stem": "The table shows the height of four places compared with sea level.\n\n| Place | Lighthouse | Beach | Sea cave | Reef |\n|---|---|---|---|---|\n| Height (m) | $31$ | $3$ | $-8$ | $-17$ |",
      "parts": [
       {
        "label": "a",
        "marks": 2,
-       "text": "Find the range of the temperatures.",
+       "text": "How far apart in height are the highest and lowest places?",
        "sol": [
         {
-         "p": "The range is the gap between the highest and the lowest value."
+         "p": "The gap in height is the highest value minus the lowest."
         },
         {
-         "w": "$13 - (-6)$",
-         "r": "Subtract the lowest temperature from the highest.",
+         "w": "$31 - (-17)$",
+         "r": "Subtract the lowest height from the highest.",
          "m": "M1"
         },
         {
-         "w": "$19^\\circ$C",
-         "r": "Add the opposite of $-6$.",
+         "w": "$48$ m",
+         "r": "Add the opposite of $-17$.",
          "m": "A1",
          "rules": [
           [
            "Subtracting a number",
            "$a - b = a + (-b)$",
-           "$a = 13$, $b = -6$"
+           "$a = 31$, $b = -17$"
           ]
          ],
          "y": "Taking away $b$ lands in the same place as adding its opposite: $5 - 8$ and $5 + (-8)$ are both $-3$."
         },
         {
-         "k": "From $-6$ to $0$ is $6$ degrees and from $0$ to $13$ is $13$ degrees."
+         "k": "From the reef up to sea level is $17$ m and on up to the lighthouse is $31$ m."
         }
        ],
-       "ans": "$19^\\circ$C"
+       "ans": "$48$ m"
       },
       {
        "label": "b",
        "marks": 2,
-       "text": "Find the change in temperature from 2 p.m. to 11 p.m.",
+       "text": "Find the change in height going from the lighthouse to the sea cave.",
        "sol": [
         {
-         "p": "A change is the later reading minus the earlier one, so its sign shows the direction."
+         "p": "A change is the finishing value minus the starting value, so its sign shows the direction."
         },
         {
-         "w": "$-2 - 13$",
-         "r": "Take the 2 p.m. reading from the 11 p.m. reading.",
+         "w": "$-8 - 31$",
+         "r": "Take the starting height from the finishing height.",
          "m": "M1",
          "rules": [
           [
            "Change",
            "$\\text{change} = \\text{new} - \\text{old}$",
-           "new $-2$, old $13$"
+           "new $-8$, old $31$"
           ]
          ],
          "y": "The change is what must be added to the old value to reach the new one."
         },
         {
-         "w": "$-15^\\circ$C",
+         "w": "$-39$ m",
          "r": "Add the two negative amounts.",
          "m": "A1"
         },
         {
-         "k": "A negative answer fits, because the desert cools after the afternoon."
+         "k": "A negative answer fits, because the sea cave is lower than the lighthouse."
         }
        ],
-       "ans": "$-15^\\circ$C"
+       "ans": "$-39$ m"
       }
      ],
      "marks": 4
@@ -2108,8 +2108,8 @@ window.UNITS.g1={
    "id": "g1-a-s-f3",
    "type": "frq",
    "level": "On-level",
-   "title": "Submarine",
-   "stem": "A submarine is at $-189$ m. It rises to $-62$ m.",
+   "title": "Mine lift",
+   "stem": "A lift in a mine is at $-174$ m, measured from ground level. It rises to $-48$ m.",
    "parts": [
     {
      "label": "a",
@@ -2120,60 +2120,60 @@ window.UNITS.g1={
        "p": "The change is the new position minus the old one."
       },
       {
-       "w": "$-62 - (-189)$",
-       "r": "Subtract the starting elevation from the new one.",
+       "w": "$-48 - (-174)$",
+       "r": "Subtract the starting position from the new one.",
        "m": "M1",
        "rules": [
         [
          "Change",
          "$\\text{change} = \\text{new} - \\text{old}$",
-         "new $-62$, old $-189$"
+         "new $-48$, old $-174$"
         ]
        ],
        "y": "The change is what must be added to the old value to reach the new one."
       },
       {
-       "w": "$127$ m",
-       "r": "Add $189$ to $-62$.",
+       "w": "$126$ m",
+       "r": "Add $174$ to $-48$.",
        "m": "A1"
       },
       {
-       "k": "Rising $127$ m from $-189$ m passes $-100$ m and stops at $-62$ m."
+       "k": "Climbing $126$ m from $-174$ m first reaches $-100$ m after $74$ m, then has $52$ m more."
       }
      ],
-     "ans": "$127$ m"
+     "ans": "$126$ m"
     },
     {
      "label": "b",
      "marks": 2,
-     "text": "It then dives $148$ m. Find its new elevation.",
+     "text": "It then goes down $96$ m. Find its new position.",
      "sol": [
       {
-       "p": "A dive is taken away from the current elevation."
+       "p": "Going down is taken away from the current position."
       },
       {
-       "w": "$-62 - 148$",
-       "r": "Take the dive from the elevation.",
+       "w": "$-48 - 96$",
+       "r": "Take the descent from the position.",
        "m": "M1"
       },
       {
-       "w": "$-210$ m",
+       "w": "$-144$ m",
        "r": "Add the two negative amounts.",
        "m": "A1",
        "rules": [
         [
          "Subtracting a number",
          "$a - b = a + (-b)$",
-         "$a = -62$, $b = 148$"
+         "$a = -48$, $b = 96$"
         ]
        ],
        "y": "Taking away $b$ lands in the same place as adding its opposite: $5 - 8$ and $5 + (-8)$ are both $-3$."
       },
       {
-       "k": "The new position is deeper than the first one by $21$ m."
+       "k": "The lift finishes $30$ m above where it began."
       }
      ],
-     "ans": "$-210$ m"
+     "ans": "$-144$ m"
     }
    ],
    "marks": 4,

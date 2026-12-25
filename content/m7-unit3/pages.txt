@@ -295,16 +295,16 @@ What is the solution of $x - 3.4 = -1.2$?
 ~check Substituting, $2.2 - 3.4$ is $-1.2$.
 ?? abs(2.2-3.4+1.2)<1e-9
 @@mcq Multiply or divide
-What is the solution of $\dfrac{y}{-5} = 7$?
-* $y = -35$ :: Multiply both sides by $-5$.
-- $y = 35$ :: The sign of $-5$ comes too. ::: Multiplied by $5$ instead of $-5$.
-- $y = 12$ :: Division is undone by multiplication. ::: Added $5$ to $7$.
-- $y = -\dfrac{7}{5}$ :: Undo the division by multiplying. ::: Divided again.
-~plan $y$ is divided by $-5$, so multiply both sides by $-5$.
->> $y = 7 \times (-5) = -35$ || Multiply both sides by $-5$.
-~rule Multiplying both sides | $c = -5$
-~check A fifth of $-35$ with the sign flipped is $7$.
-?? -35/-5==7
+What is the solution of $\dfrac{y}{-4} = 9$?
+* $y = -36$ :: Multiply both sides by $-4$.
+- $y = 36$ :: The sign of $-4$ comes too. ::: Multiplied by $4$ instead of $-4$.
+- $y = 13$ :: Division is undone by multiplication. ::: Added $4$ to $9$.
+- $y = -\dfrac{9}{4}$ :: Undo the division by multiplying. ::: Divided again.
+~plan $y$ is divided by $-4$, so multiply both sides by $-4$.
+>> $y = 9 \times (-4) = -36$ || Multiply both sides by $-4$.
+~rule Multiplying both sides | $c = -4$
+~check A quarter of $-36$ with the sign flipped is $9$.
+?? -36/-4==9
 @@mcq Reciprocal
 To solve $\dfrac34 z = 12$, what is the best single step?
 * Multiply both sides by $\dfrac43$ :: That turns the coefficient into $1$.

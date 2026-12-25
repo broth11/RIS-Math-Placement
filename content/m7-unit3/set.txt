@@ -67,8 +67,8 @@ Five times a number, increased by $12$, is $-3$. What is the number?
 ~rule Balancing an equation | subtract $12$
 ~check Five times minus three is minus fifteen, and adding twelve gives minus three.
 ?? 5*-3+12==-3
-@@frq 1 | On-level | Area of a frame
-An expression for a frame's area is $12x + 7 - 4x - 2x + 3$.
+@@frq 1 | On-level | Area of a flower bed
+An expression for the area of a flower bed, in square meters, is $12x + 7 - 4x - 2x + 3$.
 
 (a) [2] Simplify it.
 ~plan Group the $x$ terms and the numbers.

@@ -79,25 +79,25 @@ An account holds $\$45$. Then these happen in order: a withdrawal of $\$60$, a d
 ~rule Opposites | $a = -8$
 ~check The deposit exactly fills the $\$8$ shortfall.
 = $\$8$
-@@frq 3 | On-level | Submarine
-A submarine is at $-189$ m. It rises to $-62$ m.
+@@frq 3 | On-level | Mine lift
+A lift in a mine is at $-174$ m, measured from ground level. It rises to $-48$ m.
 
 (a) [2] How far did it rise?
 ~plan The change is the new position minus the old one.
->> $-62 - (-189)$ || Subtract the starting elevation from the new one. || M1
-~rule Change | new $-62$, old $-189$
->> $127$ m || Add $189$ to $-62$. || A1
-~check Rising $127$ m from $-189$ m passes $-100$ m and stops at $-62$ m.
-= $127$ m
-?? -62-(-189)==127
-(b) [2] It then dives $148$ m. Find its new elevation.
-~plan A dive is taken away from the current elevation.
->> $-62 - 148$ || Take the dive from the elevation. || M1
->> $-210$ m || Add the two negative amounts. || A1
-~rule Subtracting a number | $a = -62$, $b = 148$
-~check The new position is deeper than the first one by $21$ m.
-= $-210$ m
-?? -62-148==-210
+>> $-48 - (-174)$ || Subtract the starting position from the new one. || M1
+~rule Change | new $-48$, old $-174$
+>> $126$ m || Add $174$ to $-48$. || A1
+~check Climbing $126$ m from $-174$ m first reaches $-100$ m after $74$ m, then has $52$ m more.
+= $126$ m
+?? -48-(-174)==126
+(b) [2] It then goes down $96$ m. Find its new position.
+~plan Going down is taken away from the current position.
+>> $-48 - 96$ || Take the descent from the position. || M1
+>> $-144$ m || Add the two negative amounts. || A1
+~rule Subtracting a number | $a = -48$, $b = 96$
+~check The lift finishes $30$ m above where it began.
+= $-144$ m
+?? -48-96==-144
 @@frq 4 | On-level | Cooling
 A freezer starts at $14^\circ$C. Its temperature changes by $-4^\circ$C each hour.
 

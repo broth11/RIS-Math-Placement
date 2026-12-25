@@ -1,0 +1,369 @@
+@@page 1 | Writing and graphing inequalities | Writing and graphing inequalities | | Inequalities | NC
+Turn words into an inequality and show its solutions on a number line.
+@@mcq Words
+Which inequality says "a number $n$ is no more than $7$"?
+* $n \le 7$ :: Seven is allowed, and so is anything below it.
+- $n < 7$ :: $7$ itself is not more than $7$. ::: Left out the boundary value.
+- $n \ge 7$ :: "No more than" sets a ceiling. ::: Read "more than" and ignored "no".
+- $n > 7$ :: That is the values that are more than $7$. ::: Reversed the meaning.
+~plan Decide whether $7$ is allowed, then which side of $7$ is allowed.
+>> $n \le 7$ || Choose the symbol for "at most".
+~rule Words for inequalities | "no more than" means at most
+~check The value $7$ passes and $8$ fails.
+?? 7<=7
+@@mcq Graph
+Which inequality does the graph show?
+
+[[nl -6 6 1 | (-2,oo)]]
+
+* $x > -2$ :: An open circle, shaded to the right.
+- $x \ge -2$ :: An open circle leaves the endpoint out. ::: Read the circle as filled.
+- $x < -2$ :: The shading goes right. ::: Read the shading in the wrong direction.
+- $x \le -2$ :: Right of $-2$ is greater. ::: Read both the circle and the direction wrongly.
+~plan Look at two features: whether the circle is open, and which way the shading goes.
+>> $x > -2$ || Combine an open circle with shading to the right.
+~rule Words for inequalities | an open circle leaves the endpoint out
+~check Zero is in the shaded part, and $0 > -2$ is true.
+?? 0>-2
+@@mcq Test a value
+Which value is a solution of $2x + 3 < 11$?
+* $x = 3$ :: $2(3) + 3 = 9$, which is less than $11$.
+- $x = 4$ :: That gives exactly $11$. ::: Counted the boundary as a solution.
+- $x = 5$ :: That gives $13$. ::: Chose a value beyond the boundary.
+- $x = 7$ :: That gives $17$. ::: Solved $x + 3 < 11$.
+~plan Substitute each value and see which makes the statement true.
+>> $2(3) + 3 = 9 < 11$ || Test $x = 3$.
+~rule Solution of an inequality
+~check The boundary is $x = 4$, and $3$ is below it.
+?? 2*3+3<11
+@@frq Basic | Translate and graph
+(a) [2] Write an inequality for "a number $t$ is at least $-3$".
+~plan "At least" means that the value or anything above it is allowed.
+>> $t \ge -3$ || Pick the symbol that includes the boundary. || M1
+>> $-3$ is included || State whether the endpoint counts. || A1
+~rule Words for inequalities | at least
+~check The values $-3$, $0$ and $50$ all satisfy it, while $-4$ does not.
+= $t \ge -3$
+(b) [2] Graph the solutions.
+~plan Mark the endpoint with a filled circle and shade the allowed side.
+>> Filled circle at $-3$ || Include the boundary. || M1
+>> [[nl -8 4 1 | [-3,oo)]] || Shade to the right for greater values. || A1
+~skip rule: this draws the graph
+~check A test point on the shaded side, such as $0$, satisfies the inequality.
+= Filled circle at $-3$, shaded right
+@@frq On-level | Parcel rules
+A post office accepts a parcel only if it is at most $100$ cm long and weighs less than $20$ kg.
+
+(a) [2] Write an inequality for each rule, using $L$ for length and $w$ for weight.
+~plan Each rule has its own letter and its own symbol.
+>> $L \le 100$ || Write the length condition with "at most". || A1
+>> $w < 20$ || Write the weight condition with "less than". || A1
+~rule Words for inequalities | at most, and less than
+~check A parcel exactly $100$ cm long passes but one of exactly $20$ kg does not.
+= $L \le 100$ and $w < 20$
+(b) [2] A parcel is $85$ cm long and weighs $20$ kg. Is it accepted? Explain.
+~plan Test both measurements against both rules.
+>> $85 \le 100$ is true || Test the length first. || M1
+>> No, since $20 < 20$ is false || Test the weight and conclude. || R1
+~skip rule: this step is plain arithmetic
+~check Only one of the two conditions holds, and both are needed.
+= No
+?? 85<=100 and not 20<20
+@@frq Advanced | Two conditions
+(a) [3] In a greenhouse a fan switches on when the temperature rises above $27^\circ$C, and a heater switches on when it has fallen to $12^\circ$C or below. Write both inequalities, and say whether $15^\circ$C starts either one.
+~plan Let $T$ be the temperature. "Above" excludes the value and "or below" includes it, so write each and test $15$.
+>> $T > 27$ for the fan || Write the fan condition. || M1
+>> $T \le 12$ for the heater || Write the heater condition. || A1
+>> $15$ meets neither, so nothing starts || Test $15$ in both. || R1
+~rule Words for inequalities | above excludes, or below includes
+~check $15$ lies between the two boundaries.
+= $T > 27$, $T \le 12$; neither
+?? not 15>27 and not 15<=12
+(b) [2] Graph the temperatures that start the fan or the heater.
+~plan Two separate rays: one to the left and one to the right.
+>> [[nl 6 33 3 | (-oo,12] U (27,oo)]] || Draw both solution sets on one line. || M1
+>> Filled at $12$, open at $27$ || Choose the correct circles. || A1
+~skip rule: this draws two rays
+~check The gap between the circles holds the temperatures where neither machine runs.
+= Rays from $12$ to the left and from $27$ to the right
+@@page 2 | Inequalities with addition or subtraction | Solving inequalities using addition or subtraction | 1 | Inequalities | NC
+Keep the direction of the sign while adding or subtracting.
+@@mcq Solve
+What is the solution of $x + 9 > 4$?
+* $x > -5$ :: $4 - 9 = -5$.
+- $x > 13$ :: Subtract $9$, do not add. ::: Added $9$ to both sides.
+- $x < -5$ :: Subtracting does not turn the sign. ::: Flipped the sign although nothing was negative.
+- $x > 5$ :: $4 - 9$ is negative. ::: Subtracted in the wrong order.
+~plan $9$ has been added to $x$, so take $9$ from both sides.
+>> $x > 4 - 9 = -5$ || Subtract $9$ from both sides.
+~rule Adding to both sides | subtract $9$
+~check A value such as $0$ gives $9 > 4$.
+?? 0+9>4
+@@mcq Negative
+What is the solution of $m - 7 \le -12$?
+* $m \le -5$ :: $-12 + 7 = -5$.
+- $m \le -19$ :: Add $7$ to undo the subtraction. ::: Subtracted $7$ again.
+- $m \ge -5$ :: Adding keeps the direction. ::: Turned the sign when a negative number appeared.
+- $m \le 5$ :: $-12 + 7$ is negative. ::: Lost the sign of the sum.
+~plan Undo the subtraction by adding $7$ to both sides.
+>> $m \le -12 + 7 = -5$ || Add $7$ to both sides.
+~rule Adding to both sides | add $7$
+~check The boundary $m = -5$ makes $-12 \le -12$.
+?? -5-7<=-12
+@@mcq Reversed
+Which is the same as $-3 < y - 2$?
+* $y > -1$ :: $-3 + 2 < y$ reads as $y > -1$.
+- $y < -1$ :: The open side of the sign faces $y$. ::: Read the sign as though $y$ were on the left.
+- $y > -5$ :: Add $2$ to both sides. ::: Subtracted $2$ instead.
+- $y < -5$ :: Both the operation and the direction are wrong. ::: Subtracted and turned the sign.
+~plan Add $2$ first, then read the statement from the side of $y$.
+>> $-1 < y$ || Add $2$ to both sides.
+~rule Adding to both sides | add $2$
+>> $y > -1$ || Rewrite with $y$ first.
+~check At $y = 0$, $-3 < -2$ is true.
+?? -3<0-2
+@@frq Basic | Solve and graph
+(a) [2] Solve $p + 5.5 \ge 2$.
+~plan Take $5.5$ from both sides.
+>> $p \ge 2 - 5.5$ || Subtract $5.5$ from both sides. || M1
+~rule Adding to both sides | subtract $5.5$
+>> $p \ge -3.5$ || Work out the difference. || A1
+~check At the boundary, $-3.5 + 5.5$ equals $2$ exactly.
+= $p \ge -3.5$
+?? -3.5+5.5>=2
+(b) [2] Graph the solutions.
+~plan A filled circle, because the boundary works.
+>> Filled circle at $-3.5$ || Include the endpoint. || M1
+>> [[nl -6 2 1 | [-3.5,oo)]] || Shade to the right. || A1
+~skip rule: this draws the graph
+~check A point to the right such as $0$ gives $5.5 \ge 2$.
+= Shaded right from $-3.5$
+@@frq On-level | Shelf load
+A shelf can hold at most $60$ kg. Books with a mass of $23.5$ kg are already on it.
+
+(a) [2] Write and solve an inequality for the extra mass $m$.
+~plan The mass already there plus the extra must not pass the limit.
+>> $23.5 + m \le 60$ || Write the total against the limit. || M1
+>> $m \le 36.5$ kg || Subtract $23.5$ from both sides. || A1
+~rule Adding to both sides | subtract $23.5$
+~check Exactly $36.5$ kg more brings the shelf to its limit.
+= $m \le 36.5$
+?? 23.5+36.5<=60
+(b) [2] Two boxes of $18$ kg and $19.5$ kg arrive. Can both go on the shelf?
+~plan Compare the two boxes together with the space left.
+>> $18 + 19.5 = 37.5$ || Add the box masses. || M1
+>> No, since $37.5 > 36.5$ || Compare with the limit. || R1
+~skip rule: this step is plain arithmetic
+~check The shelf would carry $61$ kg, which is $1$ kg too much.
+= No
+?? 23.5+37.5>60
+@@frq Advanced | A missing number
+The solution of $x + b < 4$ is $x < 11$.
+
+(a) [2] Find $b$.
+~plan Solve the inequality in terms of $b$ and match the boundary.
+>> $x < 4 - b$ || Subtract $b$ from both sides. || M1
+~rule Adding to both sides | subtract $b$
+>> $b = -7$ || Set $4 - b = 11$. || A1
+~check With $b = -7$, the inequality $x - 7 < 4$ gives $x < 11$.
+= $b = -7$
+?? 4-(-7)==11
+(b) [2] List the three largest integer solutions of $x + b < 4$.
+~plan Use the solution and remember that $11$ itself is not allowed.
+>> $x < 11$, so start at $10$ || Find the largest allowed integer. || M1
+>> $10, 9, 8$ || Count down. || A1
+~skip rule: this reads the solution
+~check Testing $10$: $10 - 7 = 3 < 4$, while $11$ gives $4$, not less than $4$.
+= $10, 9, 8$
+?? 10-7<4 and not 11-7<4
+@@page 3 | Inequalities with multiplication or division | Solving inequalities using multiplication or division | 2 | Inequalities | NC
+Turn the sign round when you multiply or divide by a negative number.
+@@mcq Negative divisor
+What is the solution of $-4x < 20$?
+* $x > -5$ :: Dividing by a negative turns the sign.
+- $x < -5$ :: The sign must turn round. ::: Divided by $-4$ without reversing.
+- $x < 5$ :: Keep the negative from $-4$. ::: Divided by $4$ and did not turn the sign.
+- $x > 24$ :: $-4$ multiplies $x$. ::: Added $4$ to $20$.
+~plan The coefficient is negative, so divide and reverse.
+>> $x > \dfrac{20}{-4} = -5$ || Divide both sides by $-4$ and turn the sign round.
+~rule Multiplying by a negative number | $c = -4$
+~check A test value: $x = 0$ gives $0 < 20$.
+?? -4*0<20
+@@mcq Positive divisor
+What is the solution of $\dfrac{k}{3} \ge -6$?
+* $k \ge -18$ :: Multiplying by $3$ keeps the direction.
+- $k \le -18$ :: $3$ is positive. ::: Reversed the sign because a negative number is in the inequality.
+- $k \ge -2$ :: Undo division by multiplying. ::: Divided $-6$ by $3$.
+- $k \ge 18$ :: $3 \times (-6)$ is negative. ::: Lost the sign.
+~plan $k$ is divided by $3$, so multiply both sides by $3$.
+>> $k \ge -6 \times 3 = -18$ || Multiply both sides by $3$.
+~rule Multiplying by a positive number | $c = 3$
+~check Zero is a solution, since $0 \ge -6$.
+?? 0/3>=-6
+@@mcq Test
+Which value is a solution of $-\dfrac{n}{3} > 5$?
+* $n = -18$ :: $-(-18) \div 3 = 6$, which exceeds $5$.
+- $n = 18$ :: That gives $-6$. ::: Ignored the negative sign in front.
+- $n = -15$ :: That gives exactly $5$. ::: Treated the boundary as a solution.
+- $n = -12$ :: That gives $4$. ::: Forgot to reverse the direction.
+~plan Solve first, then pick the value that fits.
+>> $n < -15$ || Multiply both sides by $-3$ and turn the sign round.
+~rule Multiplying by a negative number | $c = -3$
+~check $-18$ is to the left of $-15$.
+?? -(-18)/3>5
+@@frq Basic | Solve two inequalities
+(a) [2] $6y > -42$
+~plan Divide by a positive number, keeping the direction.
+>> $y > \dfrac{-42}{6}$ || Divide both sides by $6$. || M1
+~rule Multiplying by a positive number | divide by $6$
+>> $y > -7$ || Work out the quotient. || A1
+~check A larger value such as $0$ gives $0 > -42$.
+= $y > -7$
+?? 6*0>-42
+(b) [2] $\dfrac{a}{-5} \le 3$
+~plan Multiplying by $-5$ reverses the sign.
+>> $a \ge 3 \times (-5)$ || Multiply both sides by $-5$ and turn the sign. || M1
+~rule Multiplying by a negative number | $c = -5$
+>> $a \ge -15$ || Work out the product. || A1
+~check The test value $a = 0$ makes $0 \le 3$ true.
+= $a \ge -15$
+?? 0/(-5)<=3
+@@frq On-level | Saving for tickets
+A student earns $\$7.50$ for each hour of tutoring and wants at least $\$90$.
+
+(a) [3] Write and solve an inequality for the hours $h$, and graph it.
+~plan The money is the rate times the hours, and it must reach the goal.
+>> $7.5h \ge 90$ || Write the earnings against the goal. || M1
+>> $h \ge 12$ || Divide both sides by $7.5$. || A1
+~rule Multiplying by a positive number | divide by $7.5$
+>> [[nl 0 20 2 | [12,oo)]] || Draw a filled circle at $12$ and shade right. || A1
+~check Twelve hours give exactly $\$90$.
+= $h \ge 12$
+?? 7.5*12>=90
+(b) [1] Is $11.5$ hours enough?
+~plan Test the value in the inequality.
+>> No, since $11.5 < 12$ || Compare with the boundary. || A1
+~skip rule: this step is plain arithmetic
+~check It earns $\$86.25$, short of $\$90$.
+= No
+?? 7.5*11.5<90
+@@frq Advanced | A sign mistake
+Lee solves $-3x \ge 12$ and writes $x \ge -4$.
+
+(a) [2] Find Lee's mistake and give the correct solution.
+~plan Test a number from Lee's answer in the original inequality.
+>> $x = 0$ gives $0 \ge 12$, which is false || Test a value that Lee allows. || M1
+>> $x \le -4$ || Divide by $-3$ and reverse the sign. || A1
+~rule Multiplying by a negative number | $c = -3$
+~check A value such as $-10$ gives $30 \ge 12$.
+= $x \le -4$
+?? -3*-10>=12
+(b) [3] Lee's friend says "when the answer is negative, turn the sign". Is that correct? Explain using $5x < -20$.
+~plan The sign depends on the number you divide by, not on the answer.
+>> $x < -4$ || Divide $5x < -20$ by $5$. || M1
+>> The divisor $5$ is positive, so the sign stays || Explain why. || R1
+>> The friend is wrong || State the conclusion. || A1
+~rule Multiplying by a positive number | $c = 5$
+~check At $x = -5$, $5x = -25 < -20$, while $x = 0$ fails.
+= The friend is wrong
+?? 5*-5<-20
+@@page 4 | Two-step and multi-step inequalities | Solving two-step and multi-step inequalities | 3 | Inequalities | NC
+Solve like an equation, turning the sign only for a negative multiplier.
+@@mcq Two steps
+What is the solution of $3x - 4 > 11$?
+* $x > 5$ :: $3x > 15$.
+- $x > \dfrac73$ :: Add $4$ before dividing. ::: Subtracted $4$ instead of adding it.
+- $x < 5$ :: No negative multiplier is used. ::: Turned the sign without reason.
+- $x > 45$ :: Divide by $3$, do not multiply. ::: Multiplied by $3$.
+~plan Add the $4$ first, then divide.
+>> $3x > 15$ || Add $4$ to both sides.
+~rule Adding to both sides | add $4$
+>> $x > 5$ || Divide both sides by $3$.
+~rule Multiplying by a positive number | divide by $3$
+~check Trying six in the original gives fourteen, which is indeed more than eleven.
+?? 3*6-4>11
+@@mcq Brackets
+What is the solution of $-2(x + 1) \le 6$?
+* $x \ge -4$ :: $x + 1 \ge -3$.
+- $x \le -4$ :: Dividing by $-2$ turns the sign. ::: Kept the direction.
+- $x \ge -2$ :: Divide first, then take away $1$. ::: Added $1$ instead of subtracting.
+- $x \le 2$ :: The negative multiplier reverses the sign. ::: Lost the negative sign and kept the direction.
+~plan Divide by the factor in front, reversing the sign, then subtract.
+>> $x + 1 \ge -3$ || Divide both sides by $-2$ and turn the sign.
+~rule Multiplying by a negative number | $c = -2$
+>> $x \ge -4$ || Subtract $1$ from both sides.
+~rule Adding to both sides | subtract $1$
+~check Zero lies above $-4$, and it makes the left side $-2$, within the limit of $6$.
+?? -2*(0+1)<=6
+@@mcq Both sides
+What is the solution of $5x + 2 < 3x + 10$?
+* $x < 4$ :: $2x < 8$.
+- $x < 6$ :: Subtract $2$ from $10$. ::: Added $2$ to $10$.
+- $x < 1$ :: Subtract $3x$ from both sides. ::: Added the two $x$ terms.
+- $x > 4$ :: Dividing by $2$ keeps the direction. ::: Turned the sign.
+~plan Collect the $x$ terms on one side and numbers on the other.
+>> $2x < 8$ || Subtract $3x$ and $2$ from both sides.
+~rule Adding to both sides | subtract $3x$ and $2$
+>> $x < 4$ || Divide both sides by $2$.
+~rule Multiplying by a positive number | divide by $2$
+~check With nothing for $x$ the sides are $2$ and $10$, so the statement is true there.
+?? 5*0+2<3*0+10
+@@frq Basic | Solve and graph
+(a) [3] Solve $\dfrac{w}{4} + 7 < 9$ and graph the solutions.
+~plan Take away the $7$, then multiply by $4$.
+>> $\dfrac{w}{4} < 2$ || Subtract $7$ from both sides. || M1
+~rule Adding to both sides | subtract $7$
+>> $w < 8$ || Multiply both sides by $4$. || A1
+~rule Multiplying by a positive number | $c = 4$
+>> [[nl -2 12 2 | (-oo,8)]] || Draw an open circle at $8$ and shade left. || A1
+~check A small value such as $0$ gives $7 < 9$.
+= $w < 8$
+?? 0/4+7<9
+(b) [1] What is the largest integer solution?
+~plan The boundary itself is excluded.
+>> $7$ || Take the integer just below $8$. || A1
+~skip rule: this step is plain arithmetic
+~check Seven works, $8.75 < 9$, while eight gives exactly $9$.
+= $7$
+?? 7/4+7<9
+@@frq On-level | Reading challenge
+To finish a challenge you must read at least $900$ pages. You have read $248$ pages and you read $45$ pages each day.
+
+(a) [3] Write and solve an inequality for the number of days $n$ still needed.
+~plan The pages read so far plus the pages from later days must reach the target.
+>> $248 + 45n \ge 900$ || Write the total against the target. || M1
+>> $45n \ge 652$ || Subtract $248$ from both sides. || M1
+~rule Adding to both sides | subtract $248$
+>> $n \ge 14.49$ (to $2$ d.p.) || Divide by $45$. || A1
+~rule Multiplying by a positive number | divide by $45$
+~check Fourteen days add $630$ pages, $22$ short, so a fifteenth day is needed.
+= $n \ge 14.49$
+?? 248+45*15>=900 and 248+45*14<900
+(b) [1] What is the smallest whole number of days? Explain.
+~plan Think about what $n$ counts.
+>> $15$ days, because $14$ days are not enough || Round up to a whole day. || A1
+~skip rule: this step is plain arithmetic
+~check After $15$ days the total is $923$ pages.
+= $15$
+?? 248+45*15==923
+@@frq Advanced | Perimeter limit
+A rectangle has length $x + 6$ cm and width $x$ cm. Its perimeter is less than $40$ cm and more than $20$ cm.
+
+(a) [3] Write and solve two inequalities for $x$.
+~plan The perimeter is twice the sum of the sides, and it has both a lower and an upper limit.
+>> $P = 4x + 12$ || Add two lengths and two widths. || M1
+~rule Perimeter of a rectangle | $l = x + 6$, $w = x$
+>> $4x + 12 < 40$ gives $x < 7$ || Solve the upper limit. || A1
+>> $4x + 12 > 20$ gives $x > 2$ || Solve the lower limit. || A1
+~rule Multiplying by a positive number | divide by $4$
+~check At $x = 5$ the perimeter is $32$, inside the range.
+= $2 < x < 7$
+?? 4*5+12<40 and 4*5+12>20
+(b) [2] Find the possible whole numbers for $x$ and the largest possible area.
+~plan The area grows with $x$, so take the largest whole value.
+>> $x = 3, 4, 5, 6$ || List the whole numbers between $2$ and $7$. || M1
+>> Area $6 \times 12 = 72$ cm² || Use $x = 6$ for the largest area. || A1
+~rule Area of a rectangle | $w = 6$, $l = 12$
+~check The smaller choice $x = 5$ gives only $55$.
+= $72$ cm²
+?? 6*12==72 and 5*11==55

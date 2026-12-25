@@ -184,13 +184,13 @@ window.UNITS.g2={
       {
        "label": "a",
        "marks": 2,
-       "text": "Write $-\\dfrac{13}{20}$ as a decimal.",
+       "text": "Write $-\\dfrac{11}{20}$ as a decimal.",
        "sol": [
         {
          "p": "Turn the denominator into $100$, and keep the negative sign."
         },
         {
-         "w": "$\\dfrac{13}{20} = \\dfrac{65}{100}$",
+         "w": "$\\dfrac{11}{20} = \\dfrac{55}{100}$",
          "r": "Multiply the top and bottom by $5$.",
          "m": "M1",
          "rules": [
@@ -203,15 +203,15 @@ window.UNITS.g2={
          "y": "Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole."
         },
         {
-         "w": "$-0.65$",
+         "w": "$-0.55$",
          "r": "Write the hundredths as a decimal and attach the sign.",
          "m": "A1"
         },
         {
-         "k": "A little over one half, and $0.65$ is a little over $0.5$."
+         "k": "A little over one half, and $0.55$ is a little over $0.5$."
         }
        ],
-       "ans": "$-0.65$"
+       "ans": "$-0.55$"
       },
       {
        "label": "b",
@@ -298,7 +298,7 @@ window.UNITS.g2={
       {
        "label": "b",
        "marks": 2,
-       "text": "A ramp is $\\dfrac56$ m high and another is $0.82$ m high. Which is higher?",
+       "text": "One plant is $\\dfrac56$ m tall and another is $0.82$ m tall. Which is taller?",
        "sol": [
         {
          "p": "Compare two decimals digit by digit."
@@ -309,7 +309,7 @@ window.UNITS.g2={
          "m": "M1"
         },
         {
-         "w": "The $\\dfrac56$ m ramp is higher",
+         "w": "The $\\dfrac56$ m plant is taller",
          "r": "Compare the hundredths digits.",
          "m": "A1"
         },
@@ -317,7 +317,7 @@ window.UNITS.g2={
          "k": "The difference is about $1.3$ cm."
         }
        ],
-       "ans": "The $\\dfrac56$ m ramp"
+       "ans": "The $\\dfrac56$ m plant"
       }
      ],
      "marks": 4
@@ -889,21 +889,21 @@ window.UNITS.g2={
      "id": "g2-p3-m2",
      "type": "mcq",
      "kind": "Distance",
-     "stem": "What is the distance between $-3.5$ and $2$ on a number line?",
+     "stem": "What is the distance between $-2.5$ and $4$ on a number line?",
      "opts": [
       {
        "t": "$-1.5$",
-       "fb": "This is a sum, not a distance.",
+       "fb": "A distance comes from subtracting positions.",
        "ok": false,
-       "y": "Added the two numbers."
+       "y": "Subtracted the sizes in the wrong order."
       },
       {
-       "t": "$5.5$",
-       "fb": "$3.5$ units to zero and $2$ more.",
+       "t": "$6.5$",
+       "fb": "$2.5$ units to zero and $4$ more.",
        "ok": true
       },
       {
-       "t": "$-5.5$",
+       "t": "$-6.5$",
        "fb": "A distance is never negative.",
        "ok": false,
        "y": "Left out the absolute value."
@@ -912,7 +912,7 @@ window.UNITS.g2={
        "t": "$1.5$",
        "fb": "The points are on opposite sides of zero.",
        "ok": false,
-       "y": "Subtracted the sizes."
+       "y": "Subtracted the sizes, $4 - 2.5$."
       }
      ],
      "sol": [
@@ -920,23 +920,23 @@ window.UNITS.g2={
        "p": "Distance is the size of the difference of the two positions."
       },
       {
-       "f": "[[geo -5 3 -1.2 1.6 | seg -4.5,0 3,0 | dot -3.5,0 | dot 2,0 | dot 0,0 | tag -3.5,0 s -3.5 | tag 2,0 s 2 | tag 0,0 s 0 | dim -3.5,0.6 2,0.6 ?]]",
+       "f": "[[geo -4 5 -1.2 1.6 | seg -3.5,0 4.6,0 | dot -2.5,0 | dot 4,0 | dot 0,0 | tag -2.5,0 s -2.5 | tag 4,0 s 4 | tag 0,0 s 0 | dim -2.5,0.6 4,0.6 ?]]",
        "c": "Mark both points."
       },
       {
-       "w": "$|2 - (-3.5)| = 5.5$",
+       "w": "$|4 - (-2.5)| = 6.5$",
        "r": "Subtract the positions and take the size.",
        "rules": [
         [
          "Distance on a number line",
          "$|x - c|$ is the distance from $x$ to $c$",
-         "$x = 2$, $c = -3.5$"
+         "$x = 4$, $c = -2.5$"
         ]
        ],
        "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
       },
       {
-       "k": "Counting from $-3.5$ to $-1.5$, $0.5$ and then $2$ covers $2 + 2 + 1.5$ units."
+       "k": "Counting from $-2.5$ to $-0.5$, $1.5$ and then $4$ covers $2 + 2 + 2.5$ units."
       }
      ],
      "marks": 1
@@ -1079,13 +1079,13 @@ window.UNITS.g2={
      "id": "g2-p3-f2",
      "type": "frq",
      "level": "On-level",
-     "title": "Milk in a jug",
-     "stem": "A jug holds $2\\dfrac14$ liters of milk. $\\dfrac{5}{8}$ liter is used at breakfast and $\\dfrac12$ liter at lunch.",
+     "title": "Paint in a tin",
+     "stem": "A tin holds $2\\dfrac14$ liters of paint. $\\dfrac{5}{8}$ liter is used on a door and $\\dfrac12$ liter on a window frame.",
      "parts": [
       {
        "label": "a",
        "marks": 3,
-       "text": "How much milk is left?",
+       "text": "How much paint is left?",
        "sol": [
         {
          "p": "Write the mixed number in eighths so that every amount uses the same unit."
@@ -1130,7 +1130,7 @@ window.UNITS.g2={
       {
        "label": "b",
        "marks": 1,
-       "text": "Is there enough for a recipe that needs $1.2$ liters?",
+       "text": "Is there enough for a fence that needs $1.2$ liters?",
        "sol": [
         {
          "p": "Compare the two amounts as decimals."
@@ -1149,7 +1149,7 @@ window.UNITS.g2={
          "y": "Sharing $a$ wholes among $b$ people gives each one $\\dfrac{a}{b}$ of a whole."
         },
         {
-         "k": "The recipe is short by $0.075$ liter."
+         "k": "The fence is short by $0.075$ liter."
         }
        ],
        "ans": "No"
@@ -1498,24 +1498,24 @@ window.UNITS.g2={
      "id": "g2-p4-f2",
      "type": "frq",
      "level": "On-level",
-     "title": "Bags of nuts",
-     "stem": "A shop has $7\\dfrac12$ kg of nuts and packs them in bags of $\\dfrac38$ kg.",
+     "title": "Loaves of bread",
+     "stem": "A baker has $7\\dfrac12$ kg of dough and makes loaves of $\\dfrac38$ kg.",
      "parts": [
       {
        "label": "a",
        "marks": 2,
-       "text": "How many bags can be filled?",
+       "text": "How many loaves can be made?",
        "sol": [
         {
          "p": "Ask how many three eighths fit into the total."
         },
         {
          "w": "$\\dfrac{15}{2} \\div \\dfrac38$",
-         "r": "Divide the total by the size of one bag.",
+         "r": "Divide the total by the size of one loaf.",
          "m": "M1"
         },
         {
-         "w": "$\\dfrac{15}{2} \\times \\dfrac83 = 20$ bags",
+         "w": "$\\dfrac{15}{2} \\times \\dfrac83 = 20$ loaves",
          "r": "Multiply by the reciprocal.",
          "m": "A1",
          "rules": [
@@ -1528,22 +1528,22 @@ window.UNITS.g2={
          "y": "Dividing by $\\dfrac cd$ asks how many of them fit, which is the same as multiplying by $\\dfrac dc$."
         },
         {
-         "k": "Twenty bags of $\\dfrac38$ kg weigh $\\dfrac{60}{8} = 7.5$ kg."
+         "k": "Twenty loaves of $\\dfrac38$ kg weigh $\\dfrac{60}{8} = 7.5$ kg."
         }
        ],
-       "ans": "$20$ bags"
+       "ans": "$20$ loaves"
       },
       {
        "label": "b",
        "marks": 2,
-       "text": "Each bag sells for $\\$4.25$. Find the total money if all bags sell.",
+       "text": "Each loaf sells for $\\$4.25$. Find the total money if all the loaves sell.",
        "sol": [
         {
-         "p": "Multiply the number of bags by the price."
+         "p": "Multiply the number of loaves by the price."
         },
         {
          "w": "$20 \\times 4.25$",
-         "r": "Multiply bags by price.",
+         "r": "Multiply loaves by price.",
          "m": "M1"
         },
         {
