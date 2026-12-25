@@ -530,3 +530,8 @@ Factor pair | two whole numbers whose product is the number | Every factor has a
 Prime factorization | the number written as a product of primes | Every whole number above $1$ breaks into primes in exactly one way, apart from order.
 Common factors | the greatest common factor is the largest number that divides both | Taking every prime the two numbers share builds the largest shared divisor.
 Least common multiple | the smallest number that both numbers divide into | It needs every prime of each number, taking a shared prime only as often as the larger list has it.
+Common denominator | $\dfrac{a}{b} \pm \dfrac{c}{d}$: first write both with the least common multiple of $b$ and $d$ | Only pieces of the same size can be counted together.
+Mixed number | $a\dfrac{b}{c} = \dfrac{ac + b}{c}$ | Each whole is $c$ parts of size $\dfrac1c$, so $a$ wholes are $ac$ parts.
+Adding decimals | line up the decimal points, then add or subtract column by column | Digits with the same place value must be combined together.
+Multiplying decimals | multiply as whole numbers, then give the answer as many decimal places as both factors have together | Each decimal place is one division by $10$.
+Dividing decimals | multiply both numbers by the same power of $10$ until the divisor is whole | Scaling both numbers together leaves the quotient unchanged.

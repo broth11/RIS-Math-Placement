@@ -1,0 +1,181 @@
+@@mcq 1 | Difference
+What is $\dfrac56 - \dfrac38$?
+* $\dfrac{11}{24}$ :: $\dfrac{20}{24} - \dfrac{9}{24}$.
+- $1$ :: Denominators are not subtracted. ::: Subtracted tops and bottoms.
+- $\dfrac{2}{24}$ :: Change the numerators too. ::: Kept the old numerators.
+- $\dfrac{29}{24}$ :: The sign is minus. ::: Added.
+~plan Use twenty-fourths.
+>> $\dfrac{20}{24} - \dfrac{9}{24} = \dfrac{11}{24}$ || Rewrite, then subtract.
+~rule Common denominator | twenty-fourths
+~check Adding three eighths back gives twenty of the twenty four parts.
+?? abs(5/6-3/8-11/24)<1e-9
+@@mcq 2 | Product
+What is $\dfrac49 \times \dfrac38$?
+* $\dfrac16$ :: $\dfrac{12}{72}$.
+- $\dfrac{7}{17}$ :: Multiply across. ::: Added.
+- $\dfrac{32}{27}$ :: That is division. ::: Flipped one fraction.
+- $\dfrac{12}{17}$ :: Multiply the bottoms. ::: Added the denominators.
+~plan Multiply and simplify.
+>> $\dfrac{4 \times 3}{9 \times 8} = \dfrac16$ || Cancel the common factors.
+~rule Multiplying fractions | $\dfrac49 \cdot \dfrac38$
+~check Cancelling four with eight and three with nine leaves one over six.
+?? abs(4/9*3/8-1/6)<1e-9
+@@mcq 3 | Quotient
+What is $2\dfrac13 \div 1\dfrac16$?
+* $2$ :: $\dfrac73 \times \dfrac67$.
+- $\dfrac{49}{18}$ :: Flip the second number. ::: Multiplied.
+- $\dfrac12$ :: Keep the order. ::: Divided the other way.
+- $1\dfrac16$ :: Change to improper fractions. ::: Divided parts separately.
+~plan Improper fractions, then the reciprocal.
+>> $\dfrac73 \times \dfrac67 = 2$ || Multiply by the reciprocal.
+~rule Dividing fractions | $\dfrac73 \div \dfrac76$
+~check Two lots of one and a sixth give two and a third.
+?? abs((7/3)/(7/6)-2)<1e-9
+@@mcq 4 | Difference of decimals
+What is $7.04 - 3.6$?
+* $3.44$ :: $7.04 - 3.60$.
+- $6.68$ :: Line up the points. ::: Lined up the last digits.
+- $4.44$ :: Borrow from the ones. ::: Forgot to borrow.
+- $3.98$ :: Subtract in each column. ::: Mixed up columns.
+~plan Write $3.6$ as $3.60$.
+>> $7.04 - 3.60 = 3.44$ || Subtract by place.
+~rule Adding decimals | $3.6 = 3.60$
+~check Adding $3.44$ to $3.6$ returns $7.04$.
+?? abs(7.04-3.6-3.44)<1e-9
+@@mcq 5 | Divide decimals
+What is $6.3 \div 0.09$?
+* $70$ :: $630 \div 9$.
+- $7$ :: Scale by $100$. ::: Scaled by $10$ only.
+- $0.7$ :: A small divisor gives a large answer. ::: Placed the point wrong.
+- $700$ :: Count the places. ::: Scaled too far.
+~plan Multiply both by $100$.
+>> $630 \div 9 = 70$ || Divide the whole numbers.
+~rule Dividing decimals | $6.3 \div 0.09$
+~check Seventy lots of $0.09$ are $6.3$.
+?? abs(6.3/0.09-70)<1e-9
+@@frq 1 | On-level | Lemonade
+A jug holds $3\dfrac14$ liters. A group drinks $1\dfrac25$ liters.
+(a) [2] How much is left?
+~plan Subtract using twentieths.
+>> $\dfrac{65}{20} - \dfrac{28}{20}$ || Write both in twentieths. || M1
+>> $1\dfrac{17}{20}$ liters || Subtract. || A1
+~rule Common denominator | twentieths
+~check The drink plus the remainder fills the jug again.
+= $1\dfrac{17}{20}$ L
+?? abs(3.25-1.4-1.85)<1e-9
+(b) [1] Someone pours in $\dfrac3{10}$ liter. How much is there now?
+~plan Add the new amount.
+>> $2\dfrac3{20}$ liters || $\dfrac{17}{20} + \dfrac{6}{20} = \dfrac{23}{20}$. || A1
+~rule Equivalent fractions | $\dfrac3{10} = \dfrac6{20}$
+~check In decimals this is $1.85 + 0.3$.
+= $2\dfrac3{20}$ L
+?? abs(1.85+0.3-2.15)<1e-9
+@@frq 2 | On-level | Posters
+A poster is $\dfrac23$ m by $\dfrac35$ m.
+
+[[geo auto | poly 0,0 8,0 8,7 0,7 | side 0,0 8,0 2/3 m | side 8,0 8,7 3/5 m]]
+
+(a) [2] What is its area?
+~plan The area of a rectangle is one side times the other.
+>> $\dfrac23 \times \dfrac35$ || Set up the product. || M1
+>> $\dfrac25$ m² || Simplify $\dfrac6{15}$. || A1
+~rule Multiplying fractions | $\dfrac23 \cdot \dfrac35$
+~check Six fifteenths reduces by three.
+= $\dfrac25$ m²
+?? abs(2/3*3/5-2/5)<1e-9
+(b) [1] What area do $5$ posters cover?
+~plan Multiply by five.
+>> $2$ m² || $5 \times \dfrac25 = 2$. || A1
+~rule Multiplying fractions | $5 = \dfrac51$
+~check Five lots of two fifths are ten fifths.
+= $2$ m²
+?? abs(5*2/5-2)<1e-9
+@@frq 3 | On-level | Sharing pizza
+$\dfrac34$ of a pizza is shared equally among $6$ friends.
+(a) [2] What fraction of a whole pizza does each get?
+~plan Divide by six.
+>> $\dfrac34 \times \dfrac16$ || Dividing by $6$ is taking a sixth. || M1
+>> $\dfrac18$ || Simplify $\dfrac3{24}$. || A1
+~rule Dividing fractions | $\dfrac34 \div 6$
+~check Six eighths are three quarters.
+= $\dfrac18$
+?? abs(3/4/6-1/8)<1e-9
+(b) [1] How many pieces of size $\dfrac1{16}$ are in $\dfrac34$ of a pizza?
+~plan Ask how many sixteenths fit.
+>> $12$ pieces || $\dfrac34 \times 16 = 12$. || A1
+~rule Dividing fractions | $\dfrac34 \div \dfrac1{16}$
+~check Each quarter holds four sixteenths.
+= $12$
+?? abs(3/4*16-12)<1e-9
+@@frq 4 | On-level | Stationery
+Notebooks cost $1.85$ dollars each and a pen costs $2.70$ dollars.
+(a) [2] What do $3$ notebooks and a pen cost?
+~plan Multiply, then add.
+>> $3 \times 1.85 = 5.55$ || Cost of the notebooks. || M1
+>> $8.25$ dollars || Add the pen. || A1
+~rule Multiplying decimals | $3 \times 1.85$
+~check Three at about two dollars plus the pen is near eight and a half.
+= $8.25$ dollars
+?? abs(3*1.85+2.7-8.25)<1e-9
+(b) [1] What is the change from $20$ dollars?
+~plan Subtract from twenty.
+>> $11.75$ dollars || $20.00 - 8.25$. || A1
+~rule Adding decimals | $20 = 20.00$
+~check The change and the spending total twenty.
+= $11.75$ dollars
+?? abs(20-8.25-11.75)<1e-9
+@@frq 5 | On-level | Wire
+A wire is $12.6$ m long.
+(a) [2] How many pieces of $0.45$ m can be cut from it?
+~plan Divide length by piece length.
+>> $1260 \div 45$ || Scale both by $100$. || M1
+>> $28$ pieces || Carry out the whole-number division. || A1
+~rule Dividing decimals | $12.6 \div 0.45$
+~check Twenty eight lengths of $0.45$ make $12.6$.
+= $28$
+?? abs(12.6/0.45-28)<1e-9
+(b) [2] The same wire is instead cut into $8$ equal pieces. How long is each?
+~plan Divide by eight.
+>> $12.6 \div 8$ || Set up. || M1
+>> $1.575$ m || Add zeros and divide. || A1
+~rule Long division | $8$ into $12.6$
+~check Eight pieces of $1.575$ return the full wire.
+= $1.575$ m
+?? abs(12.6/8-1.575)<1e-9
+@@frq 1,2 | Multistage | A field
+A farmer plants $\dfrac58$ of a field. Corn fills $\dfrac25$ of the planted part.
+(a) [2] What fraction of the whole field is corn?
+~plan Take two fifths of five eighths.
+>> $\dfrac25 \times \dfrac58$ || Set up the product. || M1
+>> $\dfrac14$ || Simplify $\dfrac{10}{40}$. || A1
+~rule Multiplying fractions | $\dfrac25 \cdot \dfrac58$
+~check Two of the five planted eighths are corn, and two eighths is a quarter.
+= $\dfrac14$
+?? abs(2/5*5/8-1/4)<1e-9
+(b) [3] What fraction of the field is planted with other crops, and what fraction is not planted?
+~plan Subtract the corn from the planted part, and the planted part from one.
+>> $\dfrac58 - \dfrac14 = \dfrac58 - \dfrac28$ || Use eighths. || M1
+>> Other crops $\dfrac38$ || Subtract the corn. || A1
+>> Not planted $\dfrac38$ || Subtract the planted part from one. || A1
+~rule Common denominator | eighths
+~check A quarter and two lots of three eighths make one whole field.
+= $\dfrac38$ and $\dfrac38$
+?? abs(5/8-1/4-3/8)<1e-9 and abs(1-5/8-3/8)<1e-9
+@@frq 4,5 | Multistage | Rice
+A $2.5$ kg bag of rice costs $6.80$ dollars.
+(a) [2] What is the price per kilogram?
+~plan Divide cost by mass.
+>> $68 \div 25$ || Scale both by $10$. || M1
+>> $2.72$ dollars || Carry out the whole-number division. || A1
+~rule Dividing decimals | $6.8 \div 2.5$
+~check Two and a half kilos at $2.72$ give $6.80$.
+= $2.72$ dollars
+?? abs(6.8/2.5-2.72)<1e-9
+(b) [2] What would $4.5$ kg cost at the same price?
+~plan Multiply price by mass.
+>> $2.72 \times 4.5$ || Set up the product. || M1
+>> $12.24$ dollars || Multiply. || A1
+~rule Multiplying decimals | $2.72 \times 4.5$
+~check Four kilos would be $10.88$ and half a kilo adds $1.36$.
+= $12.24$ dollars
+?? abs(2.72*4.5-12.24)<1e-9

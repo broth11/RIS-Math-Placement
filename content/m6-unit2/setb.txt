@@ -1,0 +1,184 @@
+@@mcq 1 | Mixed sum
+What is $1\dfrac34 + 2\dfrac56$?
+* $4\dfrac{7}{12}$ :: $\dfrac{21}{12} + \dfrac{34}{12}$.
+- $3\dfrac{8}{10}$ :: Denominators are not added. ::: Added tops and bottoms.
+- $3\dfrac{7}{12}$ :: A whole was carried. ::: Forgot to add the carried whole.
+- $4\dfrac{2}{12}$ :: Change both numerators. ::: Kept one numerator.
+~plan Add the wholes, then the fractions in twelfths.
+>> $1 + 2 = 3$ and $\dfrac{9}{12} + \dfrac{10}{12} = \dfrac{19}{12}$ || Add each part.
+>> $3 + 1\dfrac7{12} = 4\dfrac7{12}$ || Carry the extra whole.
+~rule Common denominator | twelfths
+~check Both numbers are near $2$ and $3$, so about $4.5$ is sensible.
+?? abs(1.75+17/6-(4+7/12))<1e-9
+@@mcq 2 | Part of an amount
+What is $\dfrac35$ of $45$?
+* $27$ :: $45 \div 5 = 9$, then $9 \times 3$.
+- $75$ :: Divide by the bottom number. ::: Divided by the top number.
+- $9$ :: That is one fifth. ::: Stopped early.
+- $135$ :: A fraction of an amount is smaller. ::: Forgot to divide.
+~plan Find one fifth, then three.
+>> $\dfrac35 \times 45 = 27$ || Multiply.
+~rule Multiplying fractions | $\dfrac35 \cdot 45$
+~check Twenty seven is a bit more than half of forty five.
+?? 3*45//5==27
+@@mcq 3 | How many fit
+How many lengths of $\dfrac38$ m can be cut from $3$ m?
+* $8$ :: $3 \div \dfrac38 = 3 \times \dfrac83$.
+- $\dfrac98$ :: Divide, do not multiply. ::: Multiplied.
+- $9$ :: Use the reciprocal carefully. ::: Multiplied by the top only.
+- $\dfrac18$ :: Check the order. ::: Divided the other way.
+~plan Divide the total by one length.
+>> $3 \times \dfrac83 = 8$ || Multiply by the reciprocal.
+~rule Dividing fractions | $3 \div \dfrac38$
+~check Eight lengths of three eighths make three meters.
+?? abs(3/(3/8)-8)<1e-9
+@@mcq 4 | Product of decimals
+What is $0.7 \times 0.09$?
+* $0.063$ :: $7 \times 9 = 63$ with three places.
+- $0.63$ :: Count every place. ::: Lost a place.
+- $6.3$ :: The answer is small. ::: Lost two places.
+- $0.79$ :: This is a product. ::: Joined the digits.
+~plan Multiply, then count places.
+>> $63$ with three decimal places gives $0.063$ || Place the point.
+~rule Multiplying decimals | $0.7 \times 0.09$
+~check Seven tenths of nine hundredths is just under nine hundredths.
+?? abs(0.7*0.09-0.063)<1e-12
+@@mcq 5 | Divide to check
+A quotient is $4.56 \div 1.2$. What is it?
+* $3.8$ :: $45.6 \div 12$.
+- $38$ :: Scale both numbers. ::: Scaled one number.
+- $0.38$ :: Four divided by one is more than one. ::: Placed the point wrong.
+- $5.47$ :: This is a quotient. ::: Multiplied.
+~plan Make the divisor whole.
+>> $45.6 \div 12 = 3.8$ || Do the whole-number division.
+~rule Dividing decimals | $4.56 \div 1.2$
+~check $3.8 \times 1.2$ returns $4.56$.
+?? abs(4.56/1.2-3.8)<1e-9
+@@frq 1 | On-level | Two hikes
+One hike is $3\dfrac23$ km and another is $2\dfrac14$ km.
+(a) [2] What is the total distance?
+~plan Add in twelfths.
+>> $3\dfrac{8}{12} + 2\dfrac{3}{12}$ || Write both in twelfths. || M1
+>> $5\dfrac{11}{12}$ km || Add. || A1
+~rule Common denominator | twelfths
+~check The total is just below six kilometers.
+= $5\dfrac{11}{12}$ km
+?? abs(3+2/3+2.25-(5+11/12))<1e-9
+(b) [2] How much longer is the first?
+~plan Subtract the shorter from the longer.
+>> $3\dfrac{8}{12} - 2\dfrac{3}{12}$ || Use twelfths again. || M1
+>> $1\dfrac{5}{12}$ km || Subtract. || A1
+~rule Common denominator | both fractions in twelfths
+~check Adding the difference to the shorter hike gives the longer one.
+= $1\dfrac5{12}$ km
+?? abs(3+2/3-2.25-(1+5/12))<1e-9
+@@frq 2 | On-level | A film
+A film lasts $2\dfrac25$ hours. Sam has watched $\dfrac34$ of it.
+(a) [2] How long has Sam watched?
+~plan Take three quarters of the length.
+>> $\dfrac34 \times \dfrac{12}{5}$ || Set up the product. || M1
+>> $1\dfrac45$ hours || Simplify $\dfrac{9}{5}$. || A1
+~rule Multiplying fractions | $\dfrac34 \cdot \dfrac{12}5$
+~check One quarter is three fifths of an hour, and three of them give nine fifths.
+= $1\dfrac45$ h
+?? abs(3/4*12/5-9/5)<1e-9
+(b) [2] How many minutes remain?
+~plan Find the part left, then change hours to minutes.
+>> $\dfrac35$ hour || The rest is one quarter of the film. || M1
+>> $36$ minutes || Multiply by $60$. || A1
+~rule Conversion factor | $\dfrac35 \times 60$
+~check A quarter of $144$ minutes is $36$.
+= $36$ min
+?? abs(3/5*60-36)<1e-9
+@@frq 3 | On-level | Potting
+A $5\dfrac14$ kg bag of soil fills pots that each hold $\dfrac34$ kg.
+(a) [2] How many pots does it fill?
+~plan Divide the bag by one pot.
+>> $\dfrac{21}{4} \times \dfrac43$ || Flip the pot size. || M1
+>> $7$ pots || Cancel and multiply. || A1
+~rule Dividing fractions | $\dfrac{21}4 \div \dfrac34$
+~check Seven pots of three quarters hold five and a quarter.
+= $7$
+?? abs(5.25/0.75-7)<1e-9
+(b) [1] The bag is instead shared equally among $14$ pots. How much soil goes in each?
+~plan Divide by fourteen.
+>> $\dfrac38$ kg || $\dfrac{21}{4} \div 14 = \dfrac{3}{8}$. || A1
+~rule Dividing fractions | $\dfrac{21}4 \div 14$
+~check Twice as many pots means half as much in each.
+= $\dfrac38$ kg
+?? abs(5.25/14-3/8)<1e-9
+@@frq 4 | On-level | Race times
+Two runners finish in $58.42$ seconds and $61.7$ seconds.
+(a) [2] How much faster was the first?
+~plan Subtract the times.
+>> $61.70 - 58.42$ || Line up the points. || M1
+>> $3.28$ s || Subtract. || A1
+~rule Adding decimals | $61.7 = 61.70$
+~check The quicker time plus the gap is $61.70$.
+= $3.28$ s
+?? abs(61.7-58.42-3.28)<1e-9
+(b) [1] What is the total of the two times?
+~plan Add the times.
+>> $120.12$ s || $58.42 + 61.70$. || A1
+~rule Adding decimals | hundredths with hundredths
+~check About sixty each gives one hundred and twenty.
+= $120.12$ s
+?? abs(58.42+61.7-120.12)<1e-9
+@@frq 5 | On-level | Tickets
+$5$ tickets cost $43.75$ dollars.
+(a) [2] What does one ticket cost?
+~plan Divide by five.
+>> $43.75 \div 5$ || Share the cost. || M1
+>> $8.75$ dollars || Carry out the whole-number division. || A1
+~rule Long division | $5$ into $43.75$
+~check Five times $8.75$ is $43.75$.
+= $8.75$ dollars
+?? abs(43.75/5-8.75)<1e-9
+(b) [1] How many tickets can be bought with $70$ dollars?
+~plan Divide the money by the price.
+>> $8$ tickets || $70 \div 8.75 = 8$. || A1
+~rule Dividing decimals | $70 \div 8.75$
+~check Eight tickets cost exactly seventy.
+= $8$
+?? abs(70/8.75-8)<1e-9
+@@frq 1,3 | Multistage | Soup
+A cook has $4\dfrac12$ cups of stock and adds $1\dfrac34$ cups.
+(a) [2] How much stock is there now?
+~plan Add in quarters.
+>> $4\dfrac{2}{4} + 1\dfrac34$ || Use quarters. || M1
+>> $6\dfrac14$ cups || Add and carry. || A1
+~rule Common denominator | quarters
+~check In decimals the sum is $4.5 + 1.75$.
+= $6\dfrac14$ cups
+?? abs(4.5+1.75-6.25)<1e-9
+(b) [3] Each bowl uses $\dfrac58$ cup. How many bowls can be filled?
+~plan Divide the stock by the bowl size.
+>> $\dfrac{25}{4} \div \dfrac58$ || Set up the division. || M1
+>> $\dfrac{25}{4} \times \dfrac85$ || Multiply by the reciprocal. || M1
+>> $10$ bowls || Cancel and multiply. || A1
+~rule Dividing fractions | $\dfrac{25}4 \cdot \dfrac85$
+~check Ten bowls of five eighths use fifty eighths, which is six and a quarter.
+= $10$
+?? abs(6.25/(5/8)-10)<1e-9
+@@frq 4,5 | Multistage | Fertilizer
+A plot is $8.4$ m by $2.5$ m.
+
+[[geo auto | poly 0,0 10,0 10,3 0,3 | side 0,0 10,0 8.4 m | side 10,0 10,3 2.5 m]]
+
+(a) [2] What is its area?
+~plan Length times width gives the plot's area.
+>> $8.4 \times 2.5$ || Set up the product. || M1
+>> $21$ m² || Multiply. || A1
+~rule Multiplying decimals | $8.4 \times 2.5$
+~check Eight times two and a half is twenty, and $0.4$ more adds one.
+= $21$ m²
+?? abs(8.4*2.5-21)<1e-9
+(b) [3] Fertilizer is used at $0.15$ kg per m² and sold in bags of $0.45$ kg. How many bags are needed?
+~plan Find the mass needed, then divide by the bag size.
+>> $21 \times 0.15 = 3.15$ kg || Mass needed. || M1
+>> $3.15 \div 0.45$ || Divide by the bag size. || M1
+>> $7$ bags || Carry out the whole-number division. || A1
+~rule Dividing decimals | $3.15 \div 0.45$
+~check Seven bags hold $3.15$ kg, matching the need.
+= $7$
+?? abs(21*0.15/0.45-7)<1e-9

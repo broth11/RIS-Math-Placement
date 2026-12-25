@@ -1,0 +1,460 @@
+@@page 1 | Adding and subtracting fractions | Fractions and mixed numbers | | Fractions and decimals | NC
+Only pieces of the same size can be added or taken away.
+@@mcq Unlike denominators
+What is $\dfrac34 + \dfrac16$?
+* $\dfrac{11}{12}$ :: $\dfrac{9}{12} + \dfrac{2}{12} = \dfrac{11}{12}$.
+- $\dfrac{4}{10}$ :: Denominators are not added. ::: Added tops and bottoms.
+- $\dfrac{4}{12}$ :: Change the numerators when the denominator changes. ::: Kept the old numerators.
+- $\dfrac{4}{6}$ :: Quarters and sixths are different sizes. ::: Added the tops over one bottom.
+~plan Write both fractions in twelfths.
+>> $\dfrac{9}{12} + \dfrac{2}{12} = \dfrac{11}{12}$ || Both pieces are now twelfths.
+>> [[geo auto | poly 0,-0 3,-0 3,1.4 0,1.4 | poly 3,-0 6,-0 6,1.4 3,1.4 | poly 6,-0 9,-0 9,1.4 6,1.4 | plain 9,-0 12,-0 12,1.4 9,1.4 | name 13.6,0.7 3/4 | poly 0,-2.2 2,-2.2 2,-0.8 0,-0.8 | plain 2,-2.2 4,-2.2 4,-0.8 2,-0.8 | plain 4,-2.2 6,-2.2 6,-0.8 4,-0.8 | plain 6,-2.2 8,-2.2 8,-0.8 6,-0.8 | plain 8,-2.2 10,-2.2 10,-0.8 8,-0.8 | plain 10,-2.2 12,-2.2 12,-0.8 10,-0.8 | name 13.6,-1.5 1/6 | poly 0,-4.4 1,-4.4 1,-3 0,-3 | poly 1,-4.4 2,-4.4 2,-3 1,-3 | poly 2,-4.4 3,-4.4 3,-3 2,-3 | poly 3,-4.4 4,-4.4 4,-3 3,-3 | poly 4,-4.4 5,-4.4 5,-3 4,-3 | poly 5,-4.4 6,-4.4 6,-3 5,-3 | poly 6,-4.4 7,-4.4 7,-3 6,-3 | poly 7,-4.4 8,-4.4 8,-3 7,-3 | poly 8,-4.4 9,-4.4 9,-3 8,-3 | poly 9,-4.4 10,-4.4 10,-3 9,-3 | poly 10,-4.4 11,-4.4 11,-3 10,-3 | plain 11,-4.4 12,-4.4 12,-3 11,-3 | name 13.6,-3.7 11/12]] || The three bars show three quarters, one sixth and the total.
+~rule Common denominator | the least common multiple of $4$ and $6$ is $12$
+~check The total is just under $1$, as three quarters and a little more should be.
+?? __import__("fractions").Fraction(3,4)+__import__("fractions").Fraction(1,6)==__import__("fractions").Fraction(11,12)
+@@mcq Subtracting mixed numbers
+What is $5\dfrac13 - 2\dfrac34$?
+* $2\dfrac{7}{12}$ :: $\dfrac{64}{12} - \dfrac{33}{12} = \dfrac{31}{12}$.
+- $3\dfrac{5}{12}$ :: The bigger fraction part is being taken away. ::: Subtracted the smaller part from the larger.
+- $3\dfrac{7}{12}$ :: A whole was borrowed. ::: Forgot to reduce the whole number.
+- $7\dfrac{13}{12}$ :: The sign is a minus. ::: Added instead.
+~plan Change both to improper fractions, then use twelfths.
+>> $\dfrac{16}{3} - \dfrac{11}{4} = \dfrac{64}{12} - \dfrac{33}{12}$ || Rewrite each with denominator $12$.
+>> $\dfrac{31}{12} = 2\dfrac{7}{12}$ || Take the tops and turn back into a mixed number.
+~rule Mixed number | $5\dfrac13 = \dfrac{16}{3}$ and $2\dfrac34 = \dfrac{11}{4}$
+~check Putting $2\dfrac34$ back onto the result gives $5\dfrac13$.
+?? __import__("fractions").Fraction(16,3)-__import__("fractions").Fraction(11,4)==__import__("fractions").Fraction(31,12)
+@@mcq Estimate
+Which is the best estimate of $4\dfrac78 + 2\dfrac{1}{10}$?
+* $7$ :: About $5 + 2$.
+- $6$ :: $4\dfrac78$ is nearly $5$. ::: Ignored the fraction parts.
+- $8$ :: $2\dfrac1{10}$ is nearly $2$. ::: Rounded both up.
+- $6\dfrac{8}{18}$ :: That is not an estimate. ::: Added tops and bottoms.
+~plan Round each number to the nearest whole.
+>> $5 + 2 = 7$ || Seven eighths is nearly one and one tenth is nearly zero.
+~rule Mixed number | $4\dfrac78$ is close to $5$
+~check The exact sum is $6\dfrac{39}{40}$, a hair below this estimate.
+?? abs(4+7/8+2+1/10-7)<0.05
+@@frq Basic | Sum and difference
+Work out each answer.
+(a) [2] $\dfrac58 + \dfrac14$
+~plan Change quarters into eighths.
+>> $\dfrac58 + \dfrac28$ || Write both in eighths. || M1
+>> $\dfrac78$ || Add the tops. || A1
+~rule Equivalent fractions | $\dfrac14 = \dfrac28$
+~check Seven eighths leaves one eighth short of a whole.
+= $\dfrac78$
+?? 5/8+1/4==7/8
+(b) [2] $\dfrac{9}{10} - \dfrac25$
+~plan Use tenths.
+>> $\dfrac{9}{10} - \dfrac{4}{10}$ || Write both in tenths. || M1
+>> $\dfrac12$ || Subtract and simplify five tenths. || A1
+~rule Common denominator | tenths
+~check Half added to two fifths returns nine tenths.
+= $\dfrac12$
+?? abs(9/10-2/5-1/2)<1e-9
+@@frq On-level | Baking
+A cook has $2\dfrac12$ cups of flour and uses $1\dfrac23$ cups for bread.
+(a) [2] How much flour is left?
+~plan Subtract the amount used.
+>> $\dfrac52 - \dfrac53 = \dfrac{15}{6} - \dfrac{10}{6}$ || Use sixths. || M1
+>> $\dfrac56$ cup || Subtract the numerators. || A1
+~rule Mixed number | $2\dfrac12 = \dfrac52$ and $1\dfrac23 = \dfrac53$
+~check Adding the bread flour back restores two and a half cups.
+= $\dfrac56$ cup
+?? abs(5/2-5/3-5/6)<1e-9
+(b) [2] Cookies need $1\dfrac14$ cups. How much more flour is needed?
+~plan Compare what is needed with what is left.
+>> $\dfrac{15}{12} - \dfrac{10}{12}$ || Use twelfths. || M1
+>> $\dfrac{5}{12}$ cup || Subtract. || A1
+~rule Common denominator | twelfths
+~check Five sixths plus five twelfths makes fifteen twelfths.
+= $\dfrac5{12}$ cup
+?? abs(5/4-5/6-5/12)<1e-9
+@@frq Advanced | Two stretches
+A walker covers $1\dfrac25$ km before lunch and $2\dfrac{3}{10}$ km after lunch. The goal is $5$ km.
+(a) [3] How far is still left to walk?
+~plan Add the two stretches, then take the total from the goal.
+>> $1\dfrac{4}{10} + 2\dfrac{3}{10}$ || Write both in tenths. || M1
+>> $3\dfrac{7}{10}$ km walked || Add the wholes and the tenths. || M1
+>> $1\dfrac{3}{10}$ km || Take it from $5$. || A1
+~rule Equivalent fractions | $\dfrac25 = \dfrac4{10}$
+~check The three lengths rebuild the five kilometer goal.
+= $1\dfrac3{10}$ km
+?? abs(5-1.4-2.3-1.3)<1e-9
+(b) [2] Which stretch was longer, and by how much?
+~plan Subtract the smaller from the larger.
+>> $2\dfrac{3}{10} - 1\dfrac{4}{10}$ || Set up in tenths. || M1
+>> After lunch, by $\dfrac{9}{10}$ km || Borrow one whole as ten tenths. || A1
+~rule Mixed number | $2\dfrac{3}{10} = \dfrac{23}{10}$
+~check Nine tenths short of two and three tenths is one and four tenths.
+= After lunch, $\dfrac9{10}$ km
+?? abs(2.3-1.4-0.9)<1e-9
+@@page 2 | Multiplying fractions | Fractions and mixed numbers | 1 | Fractions and decimals | NC
+Multiplying by a fraction takes part of an amount.
+@@mcq Two fractions
+What is $\dfrac23 \times \dfrac35$?
+* $\dfrac25$ :: $\dfrac{6}{15} = \dfrac25$.
+- $\dfrac58$ :: Tops and bottoms are multiplied, not added. ::: Added.
+- $\dfrac{10}{9}$ :: That is division. ::: Cross multiplied.
+- $\dfrac{6}{8}$ :: Multiply the bottoms too. ::: Added the denominators.
+~plan Multiply the tops and the bottoms.
+>> $\dfrac{2 \times 3}{3 \times 5} = \dfrac{6}{15} = \dfrac25$ || Then divide top and bottom by $3$.
+~rule Multiplying fractions | $\dfrac23 \cdot \dfrac35$
+~check Two thirds of three fifths is two of the three fifth-pieces.
+?? abs(2/3*3/5-2/5)<1e-9
+@@mcq Area model
+The picture shows a unit square. Which product does the doubly shaded part show?
+
+[[geo auto | poly 0,0 1.6,0 1.6,1.6 0,1.6 | part 0,0 1.6,0 1.6,1.6 0,1.6 | poly 0,1.6 1.6,1.6 1.6,3.2 0,3.2 | part 0,1.6 1.6,1.6 1.6,3.2 0,3.2 | poly 0,3.2 1.6,3.2 1.6,4.8 0,4.8 | part 0,3.2 1.6,3.2 1.6,4.8 0,4.8 | poly 0,4.8 1.6,4.8 1.6,6.4 0,6.4 | poly 1.6,0 3.2,0 3.2,1.6 1.6,1.6 | part 1.6,0 3.2,0 3.2,1.6 1.6,1.6 | poly 1.6,1.6 3.2,1.6 3.2,3.2 1.6,3.2 | part 1.6,1.6 3.2,1.6 3.2,3.2 1.6,3.2 | poly 1.6,3.2 3.2,3.2 3.2,4.8 1.6,4.8 | part 1.6,3.2 3.2,3.2 3.2,4.8 1.6,4.8 | poly 1.6,4.8 3.2,4.8 3.2,6.4 1.6,6.4 | plain 3.2,0 4.8,0 4.8,1.6 3.2,1.6 | plain 3.2,1.6 4.8,1.6 4.8,3.2 3.2,3.2 | plain 3.2,3.2 4.8,3.2 4.8,4.8 3.2,4.8 | plain 3.2,4.8 4.8,4.8 4.8,6.4 3.2,6.4]]
+
+* $\dfrac23 \times \dfrac34$ :: Two of the three columns and three of the four rows.
+- $\dfrac23 + \dfrac34$ :: Overlapping shading shows a product. ::: Read it as a sum.
+- $\dfrac13 \times \dfrac14$ :: Count the shaded parts, not the unshaded. ::: Used the unshaded parts.
+- $\dfrac24 \times \dfrac33$ :: The columns give the first fraction. ::: Swapped the counts.
+~plan Count the columns and rows that are shaded.
+>> $2$ of $3$ columns and $3$ of $4$ rows || The overlap is the product.
+~rule Multiplying fractions | $\dfrac23 \cdot \dfrac34$
+~check Six of the twelve small cells are in the overlap, which is one half.
+?? abs(2/3*3/4-6/12)<1e-9
+@@mcq Mixed numbers
+What is $2\dfrac12 \times 1\dfrac15$?
+* $3$ :: $\dfrac52 \times \dfrac65 = 3$.
+- $2\dfrac1{10}$ :: Multiply the whole numbers and fractions together as one number. ::: Multiplied parts separately.
+- $3\dfrac{7}{10}$ :: This is a product. ::: Added.
+- $2\dfrac15$ :: Every part must be multiplied. ::: Missed part of the product.
+~plan Change both to improper fractions first.
+>> $\dfrac52 \times \dfrac65 = \dfrac{30}{10} = 3$ || Multiply and simplify.
+~rule Mixed number | $2\dfrac12 = \dfrac52$ and $1\dfrac15 = \dfrac65$
+~check Two and a half lots of $1.2$ is also $3$ in decimals.
+?? abs(2.5*1.2-3)<1e-9
+@@frq Basic | Products
+Work out each product.
+(a) [2] $\dfrac37 \times 14$
+~plan Divide $14$ by $7$ first.
+>> $\dfrac{3 \times 14}{7}$ || Put the whole number on top. || M1
+>> $6$ || Reduce to lowest terms. || A1
+~rule Multiplying fractions | $14 = \dfrac{14}{1}$
+~check One seventh of fourteen is two, and three of them make six.
+= $6$
+?? 3*14//7==6
+(b) [2] $\dfrac56 \times \dfrac{3}{10}$
+~plan Cancel common factors before multiplying.
+>> $\dfrac{5 \times 3}{6 \times 10}$ || Multiply across. || M1
+>> $\dfrac14$ || Divide top and bottom by $15$. || A1
+~rule Multiplying fractions | $\dfrac56 \cdot \dfrac3{10}$
+~check Fifteen out of sixty is a quarter.
+= $\dfrac14$
+?? abs(5/6*3/10-1/4)<1e-9
+@@frq On-level | A garden
+A rectangular garden is $4\dfrac12$ m long and $2\dfrac23$ m wide.
+
+[[geo auto | poly 0,0 9,0 9,5 0,5 | side 0,0 9,0 4 1/2 m | side 9,0 9,5 2 2/3 m]]
+
+(a) [2] What is its area?
+~plan Multiply length by width.
+>> $\dfrac92 \times \dfrac83$ || Change both to improper fractions. || M1
+>> $12$ m² || Multiply and simplify. || A1
+~rule Mixed number | $4\dfrac12 = \dfrac92$ and $2\dfrac23 = \dfrac83$
+~check Four and a half times two is $9$, and four and a half times two thirds is $3$.
+= $12$ m²
+?? abs(4.5*8/3-12)<1e-9
+(b) [2] Herbs fill $\dfrac34$ of the garden. What area is that?
+~plan Take three quarters of the area.
+>> $\dfrac34 \times 12$ || Multiply by the fraction. || M1
+>> $9$ m² || Reduce to lowest terms. || A1
+~rule Multiplying fractions | $\dfrac34$ of $12$
+~check A quarter of the garden is $3$ m², and three quarters is three of those.
+= $9$ m²
+?? 3*12//4==9
+@@frq Advanced | Readers
+In a class of $32$ students, $\dfrac34$ like reading. Of those, $\dfrac23$ like fiction best.
+(a) [2] What fraction of the class likes fiction best?
+~plan Take two thirds of three quarters.
+>> $\dfrac23 \times \dfrac34$ || Set up the product. || M1
+>> $\dfrac12$ || Simplify $\dfrac6{12}$. || A1
+~rule Multiplying fractions | $\dfrac23 \cdot \dfrac34$
+~check Sixteen of the twenty four readers would be fiction fans, out of thirty two.
+= $\dfrac12$
+?? abs(2/3*3/4-1/2)<1e-9
+(b) [2] How many students like reading but do not like fiction best?
+~plan Find the readers, then remove the fiction fans.
+>> $24$ readers and $16$ fiction fans || Take $\dfrac34$ and $\dfrac12$ of $32$. || M1
+>> $8$ students || Subtract. || A1
+~rule Multiplying fractions | $\dfrac34 \times 32$
+~check The leftover third of the readers is one third of twenty four.
+= $8$
+?? 3*32//4-16==8
+@@page 3 | Dividing fractions | Fractions and mixed numbers | 2 | Fractions and decimals | NC
+Division asks how many of one amount fit into another.
+@@mcq Unit fraction
+What is $\dfrac34 \div \dfrac18$?
+* $6$ :: Six eighths make three quarters.
+- $\dfrac{3}{32}$ :: Flip the second fraction before multiplying. ::: Multiplied.
+- $\dfrac16$ :: The first fraction stays as it is. ::: Flipped the first.
+- $\dfrac{4}{32}$ :: Use the reciprocal. ::: Added and multiplied.
+~plan Multiply by the reciprocal of the divisor.
+>> $\dfrac34 \times 8 = 6$ || Turn the divisor over.
+>> [[geo auto | poly 0,-0 3,-0 3,1.4 0,1.4 | poly 3,-0 6,-0 6,1.4 3,1.4 | poly 6,-0 9,-0 9,1.4 6,1.4 | plain 9,-0 12,-0 12,1.4 9,1.4 | name 13.6,0.7 3/4 | poly 0,-2.2 1.5,-2.2 1.5,-0.8 0,-0.8 | poly 1.5,-2.2 3,-2.2 3,-0.8 1.5,-0.8 | poly 3,-2.2 4.5,-2.2 4.5,-0.8 3,-0.8 | poly 4.5,-2.2 6,-2.2 6,-0.8 4.5,-0.8 | poly 6,-2.2 7.5,-2.2 7.5,-0.8 6,-0.8 | poly 7.5,-2.2 9,-2.2 9,-0.8 7.5,-0.8 | plain 9,-2.2 10.5,-2.2 10.5,-0.8 9,-0.8 | plain 10.5,-2.2 12,-2.2 12,-0.8 10.5,-0.8 | name 13.6,-1.5 6/8]] || Each small step is one eighth.
+~rule Dividing fractions | $\dfrac34 \div \dfrac18 = \dfrac34 \cdot \dfrac81$
+~check Six pieces of an eighth give back three quarters.
+?? abs(3/4*8-6)<1e-9
+@@mcq Servings
+A carton holds $4$ cups. A serving is $\dfrac23$ cup. How many servings are there?
+* $6$ :: $4 \div \dfrac23 = 4 \times \dfrac32$.
+- $\dfrac83$ :: Divide by the serving size. ::: Multiplied.
+- $\dfrac16$ :: Check the order. ::: Divided the serving by the cups.
+- $5$ :: Count the thirds. ::: Guessed a near value.
+~plan Ask how many two thirds fit into four.
+>> $4 \times \dfrac32 = 6$ || Multiply by the reciprocal.
+~rule Dividing fractions | $4 \div \dfrac23$
+~check Six servings of two thirds use twelve thirds, which is four cups.
+?? abs(4/(2/3)-6)<1e-9
+@@mcq Reciprocal
+What is the reciprocal of $2\dfrac14$?
+* $\dfrac49$ :: $2\dfrac14 = \dfrac94$, then turn it over.
+- $2\dfrac41$ :: Turn the whole mixed number over. ::: Flipped only the fraction part.
+- $\dfrac94$ :: This is the number itself. ::: Forgot to flip.
+- $\dfrac14$ :: The wholes count too. ::: Dropped the whole.
+~plan Write it as one fraction first.
+>> $2\dfrac14 = \dfrac94$, so the reciprocal is $\dfrac49$ || Swap top and bottom.
+~rule Reciprocal | $\dfrac94$ and $\dfrac49$
+~check The two multiply to $1$.
+?? abs(9/4*4/9-1)<1e-9
+@@frq Basic | Quotients
+Work out each quotient.
+(a) [2] $\dfrac59 \div \dfrac{10}{3}$
+~plan Multiply by the reciprocal and cancel.
+>> $\dfrac59 \times \dfrac{3}{10}$ || Flip the divisor. || M1
+>> $\dfrac16$ || Cancel and multiply. || A1
+~rule Dividing fractions | $\dfrac59 \div \dfrac{10}3$
+~check One sixth of ten thirds is five ninths.
+= $\dfrac16$
+?? abs((5/9)/(10/3)-1/6)<1e-9
+(b) [2] $6 \div \dfrac34$
+~plan Ask how many three quarters fit into six.
+>> $6 \times \dfrac43$ || Flip the divisor. || M1
+>> $8$ || Reduce to lowest terms. || A1
+~rule Dividing fractions | $6 \cdot \dfrac43$
+~check Eight pieces of three quarters total six wholes.
+= $8$
+?? abs(6/(3/4)-8)<1e-9
+@@frq On-level | Cutting rope
+A rope is $7\dfrac12$ m long.
+(a) [2] How many pieces of length $\dfrac56$ m can be cut from it?
+~plan Divide the length by the piece size.
+>> $\dfrac{15}{2} \times \dfrac65$ || Flip the piece size. || M1
+>> $9$ pieces || Multiply. || A1
+~rule Dividing fractions | $\dfrac{15}2 \div \dfrac56$
+~check Nine pieces of five sixths come to forty five sixths, the rope length.
+= $9$
+?? abs(7.5/(5/6)-9)<1e-9
+(b) [2] A second rope of the same length is cut into $4$ equal pieces. How long is each?
+~plan Divide the length by four.
+>> $\dfrac{15}{2} \times \dfrac14$ || Dividing by $4$ is taking a quarter. || M1
+>> $1\dfrac78$ m || Simplify $\dfrac{15}{8}$. || A1
+~rule Dividing fractions | $\dfrac{15}{2} \div 4$
+~check Four pieces of $1\dfrac78$ add to $7\dfrac12$.
+= $1\dfrac78$ m
+?? abs(7.5/4-15/8)<1e-9
+@@frq Advanced | Painting
+$\dfrac25$ of a tin of paint covers $\dfrac34$ of a wall.
+(a) [2] How many tins does one whole wall need?
+~plan Divide the paint by the amount of wall it covers.
+>> $\dfrac25 \div \dfrac34$ || Paint for each whole wall. || M1
+>> $\dfrac{8}{15}$ tin || Multiply by $\dfrac43$. || A1
+~rule Dividing fractions | $\dfrac25 \cdot \dfrac43$
+~check Three quarters of eight fifteenths is two fifths.
+= $\dfrac8{15}$ tin
+?? abs((2/5)/(3/4)-8/15)<1e-9
+(b) [2] How many whole walls can $4$ tins paint?
+~plan Divide the paint available by the paint per wall.
+>> $4 \div \dfrac{8}{15} = \dfrac{15}{2}$ || Flip and multiply. || M1
+>> $7$ whole walls || Only complete walls count. || A1
+~rule Rounding to suit the context | $7\dfrac12$ walls rounds down
+~check Seven walls use $\dfrac{56}{15}$ tins, under four, while eight would need more.
+= $7$
+?? int(4/(8/15))==7
+@@page 4 | Adding and multiplying decimals | Decimal operations | 1 | Fractions and decimals | NC
+Keep track of the place value.
+@@mcq Subtraction
+What is $12.6 - 4.75$?
+* $7.85$ :: Write $12.6$ as $12.60$ first.
+- $8.15$ :: Borrow in the hundredths. ::: Subtracted the smaller digit from the larger.
+- $8.85$ :: Check the ones column. ::: Missed a borrow.
+- $3.49$ :: Line up the decimal points. ::: Lined up the last digits.
+~plan Line up the decimal points.
+>> $12.60 - 4.75 = 7.85$ || Subtract column by column.
+~rule Adding decimals | $12.60$ and $4.75$
+~check Adding $4.75$ to $7.85$ returns $12.6$.
+?? abs(12.6-4.75-7.85)<1e-9
+@@mcq Product
+What is $0.4 \times 0.06$?
+* $0.024$ :: $4 \times 6 = 24$ with three decimal places.
+- $0.24$ :: Count all the decimal places. ::: Lost a place.
+- $2.4$ :: The answer is much smaller than either factor. ::: Placed the point wrong.
+- $0.46$ :: Multiply, do not join the digits. ::: Added.
+~plan Multiply the digits, then place the point.
+>> $4 \times 6 = 24$, with $1 + 2$ decimal places || Count the places in both factors.
+>> $0.024$ || Place the point.
+~rule Multiplying decimals | one place and two places
+~check Four tenths of six hundredths is smaller than six hundredths.
+?? abs(0.4*0.06-0.024)<1e-12
+@@mcq Price
+A ribbon costs $3.20$ dollars per meter. What does $1.5$ meters cost?
+* $4.80$ dollars :: $32 \times 15 = 480$ with two decimal places.
+- $4.70$ dollars :: This is a product. ::: Added.
+- $48$ dollars :: Check the size of the answer. ::: Lost a decimal place.
+- $0.48$ dollars :: One and a half meters costs more than one. ::: Placed the point wrong.
+~plan Multiply the price by the length.
+>> $3.2 \times 1.5 = 4.8$ || Price times meters.
+~rule Multiplying decimals | $3.2 \times 1.5$
+~check One meter is $3.20$ and half a meter is $1.60$.
+?? abs(3.2*1.5-4.8)<1e-9
+@@frq Basic | Sum and difference
+Work out each answer.
+(a) [2] $6.08 + 17.9$
+~plan Line up the points.
+>> $6.08 + 17.90$ || Fill the empty place with a zero. || M1
+>> $23.98$ || Add the columns. || A1
+~rule Adding decimals | hundredths under hundredths
+~check An estimate $6 + 18$ gives $24$.
+= $23.98$
+?? abs(6.08+17.9-23.98)<1e-9
+(b) [2] $25 - 8.36$
+~plan Write $25$ with two decimal places.
+>> $25.00 - 8.36$ || Add zeros after the point. || M1
+>> $16.64$ || Subtract. || A1
+~rule Adding decimals | $25 = 25.00$
+~check The difference plus $8.36$ makes exactly twenty five.
+= $16.64$
+?? abs(25-8.36-16.64)<1e-9
+@@frq On-level | At the market
+Apples cost $3.50$ dollars per kilogram. A shopper buys $2.4$ kg and a loaf for $4.25$ dollars.
+(a) [2] What is the total cost?
+~plan Cost the apples, then add the loaf.
+>> $3.50 \times 2.4 = 8.40$ || Price times mass. || M1
+>> $12.65$ dollars || Add the loaf. || A1
+~rule Multiplying decimals | $3.5 \times 2.4$
+~check Two kilos cost seven dollars and the rest adds a little under half that again.
+= $12.65$ dollars
+?? abs(3.5*2.4+4.25-12.65)<1e-9
+(b) [2] How much change comes from $15$ dollars?
+~plan Take the total from $15$.
+>> $15.00 - 12.65$ || Line up the points. || M1
+>> $2.35$ dollars || Subtract. || A1
+~rule Adding decimals | $15 = 15.00$
+~check Counting up from $12.65$ to $15$ takes $35$ cents and then $2$ dollars.
+= $2.35$ dollars
+?? abs(15-12.65-2.35)<1e-9
+@@frq Advanced | Tiling a floor
+A rectangular floor is $6.5$ m by $4.2$ m.
+
+[[geo auto | poly 0,0 9,0 9,6 0,6 | side 0,0 9,0 6.5 m | side 9,0 9,6 4.2 m]]
+
+(a) [2] What is its area?
+~plan Multiply the sides.
+>> $65 \times 42 = 2730$ || Multiply as whole numbers. || M1
+>> $27.3$ m² || Two decimal places in all. || A1
+~rule Multiplying decimals | $6.5 \times 4.2$
+~check Six times four is twenty four and the parts push it past twenty seven.
+= $27.3$ m²
+?? abs(6.5*4.2-27.3)<1e-9
+(b) [2] Tiles cost $12.40$ dollars per m². What does tiling the floor cost?
+~plan Multiply area by price.
+>> $27.3 \times 12.4$ || Set up the product. || M1
+>> $338.52$ dollars || Multiply and place two decimal places. || A1
+~rule Multiplying decimals | $273 \times 124$
+~check About $27 \times 12 = 324$, a little low as expected.
+= $338.52$ dollars
+?? abs(27.3*12.4-338.52)<1e-9
+@@page 5 | Dividing decimals | Decimal operations | 4 | Fractions and decimals | NC
+Make the divisor a whole number first.
+@@mcq By a decimal
+What is $8.4 \div 0.6$?
+* $14$ :: $84 \div 6 = 14$.
+- $1.4$ :: Scale both numbers together. ::: Moved the point in one number only.
+- $140$ :: Check the size. ::: Moved the point twice.
+- $5.04$ :: This is a quotient. ::: Multiplied.
+~plan Multiply both numbers by $10$.
+>> $84 \div 6 = 14$ || The quotient does not change.
+~rule Dividing decimals | $8.4 \div 0.6 = 84 \div 6$
+~check Fourteen lots of $0.6$ rebuild $8.4$.
+?? abs(8.4/0.6-14)<1e-9
+@@mcq By a whole number
+What is $7.2 \div 4$?
+* $1.8$ :: $72 \div 4 = 18$ tenths.
+- $18$ :: Keep the decimal point. ::: Lost the point.
+- $0.18$ :: Seven divided by four is more than one. ::: Moved the point too far.
+- $3.2$ :: Divide the whole number. ::: Subtracted.
+~plan Keep the point in line.
+>> $7.2 \div 4 = 1.8$ || Divide ones then tenths.
+~rule Long division | $4$ into $7.2$
+~check Half of $7.2$ is $3.6$, and half again gives the answer.
+?? abs(7.2/4-1.8)<1e-9
+@@mcq Same quotient
+Which has the same value as $5.6 \div 0.08$?
+* $560 \div 8$ :: Both numbers were multiplied by $100$.
+- $56 \div 8$ :: Both must be multiplied by the same number. ::: Multiplied by different powers.
+- $5600 \div 8$ :: Only two places are needed. ::: Over-scaled the top.
+- $56 \div 80$ :: The divisor got bigger. ::: Scaled the wrong way.
+~plan Make $0.08$ whole.
+>> Multiply both by $100$ to get $560 \div 8$ || Scale together.
+~rule Dividing decimals | $5.6 \div 0.08$
+~check Both give $70$.
+?? abs(5.6/0.08-560/8)<1e-9
+@@frq Basic | Divide
+Work out each quotient.
+(a) [2] $9.45 \div 7$
+~plan Divide digit by digit.
+>> $945 \div 7 = 135$ || Divide as whole numbers. || M1
+>> $1.35$ || Put the point back. || A1
+~rule Long division | $7$ into $9.45$
+~check Seven lots of $1.35$ make $9.45$.
+= $1.35$
+?? abs(9.45/7-1.35)<1e-9
+(b) [2] $2.88 \div 0.12$
+~plan Make the divisor whole.
+>> $288 \div 12$ || Multiply both by $100$. || M1
+>> $24$ || Carry out the whole-number division. || A1
+~rule Dividing decimals | $0.12$ becomes $12$
+~check Twenty four twelves are two hundred and eighty eight.
+= $24$
+?? abs(2.88/0.12-24)<1e-9
+@@frq On-level | Juice
+A jug holds $3.5$ liters of juice. It cost $8.75$ dollars.
+(a) [2] How many glasses of $0.25$ liters can it fill?
+~plan Divide the volume by the glass size.
+>> $350 \div 25$ || Multiply both by $100$. || M1
+>> $14$ glasses || Carry out the whole-number division. || A1
+~rule Dividing decimals | $3.5 \div 0.25$
+~check Four glasses make a liter, so three and a half liters make fourteen.
+= $14$
+?? abs(3.5/0.25-14)<1e-9
+(b) [2] What was the price per liter?
+~plan Divide the cost by the liters.
+>> $87.5 \div 35$ || Scale both by $10$. || M1
+>> $2.50$ dollars || Carry out the whole-number division. || A1
+~rule Dividing decimals | $8.75 \div 3.5$
+~check At $2.50$ a liter, three liters and a half cost $8.75$.
+= $2.50$ dollars
+?? abs(8.75/3.5-2.5)<1e-9
+@@frq Advanced | A road trip
+A car travels $217.5$ km on $14.5$ liters of fuel.
+(a) [2] How far does it go on one liter?
+~plan Divide distance by fuel.
+>> $2175 \div 145$ || Scale both by $10$. || M1
+>> $15$ km || Carry out the whole-number division. || A1
+~rule Dividing decimals | $217.5 \div 14.5$
+~check Fifteen times fourteen and a half is $217.5$.
+= $15$ km
+?? abs(217.5/14.5-15)<1e-9
+(b) [3] Fuel costs $1.35$ dollars per liter. What does the fuel for a $330$ km trip cost?
+~plan Find the liters needed, then multiply by the price.
+>> $330 \div 15 = 22$ liters || Liters for the trip. || M1
+>> $22 \times 1.35$ || Cost of the liters. || M1
+>> $29.70$ dollars || Multiply. || A1
+~rule Multiplying decimals | $22 \times 1.35$
+~check Twenty liters would cost $27$ and two more add $2.70$.
+= $29.70$ dollars
+?? abs(330/15*1.35-29.7)<1e-9
