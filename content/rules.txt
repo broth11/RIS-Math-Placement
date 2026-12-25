@@ -517,3 +517,8 @@ Composite area | area of the whole $=$ sum of the parts, with any cut-out taken 
 Prism volume | $V = Bh$, where $B$ is the area of the base | A prism is the same slice repeated up through its height.
 Surface area of a prism | $S =$ the sum of the areas of all the faces | A net lays every face out flat, each one once.
 Surface area of a pyramid | base area $+$ each triangle $\left(\dfrac12 \times \text{side} \times \text{slant height}\right)$ | The faces of a pyramid are its base and one triangle on every side.
+Experimental probability | $\dfrac{\text{times it happened}}{\text{number of trials}}$ | Results from trials estimate the chance, and more trials give a steadier estimate.
+Dependent events | $P(A \text{ then } B) = P(A) \times P(B \text{ after } A)$ | The first result changes what is left, so the second chance is worked out from the new total.
+Random sample | every member of the population has the same chance of being chosen | A fair sample tends to look like the group it came from.
+Mean absolute deviation | the average distance of the values from the mean | Distances are taken without sign, so values above and below do not cancel.
+Two independent events | $P(A \text{ and } B) = P(A) \times P(B)$ | When the first result has no effect on the second, the same share of those cases also gives the second.

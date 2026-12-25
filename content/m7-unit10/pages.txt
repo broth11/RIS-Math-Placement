@@ -1,0 +1,531 @@
+@@page 1 | Outcomes and counting | Sample space and the counting principle | | Probability and statistics | C
+Count the possible results without listing every one.
+@@mcq Lunch choices
+A menu has $3$ soups and $4$ sandwiches. How many different lunches of one soup and one sandwich are there?
+* $12$ :: Each soup can go with each of the $4$ sandwiches.
+- $7$ :: Choices for two items multiply. ::: Added the two numbers.
+- $9$ :: There are $4$ sandwiches, not $3$. ::: Squared the soups.
+- $16$ :: There are $3$ soups, not $4$. ::: Squared the sandwiches.
+~plan One choice of each, so multiply.
+>> $3 \times 4 = 12$ || Multiply the two numbers of choices.
+~rule Multiplication principle | $3$ then $4$
+~check A table with $3$ rows and $4$ columns has $12$ cells.
+?? 3*4==12
+@@mcq Coins and a cube
+Two coins are flipped and a number cube is rolled. How many outcomes are there?
+* $24$ :: $2 \times 2 \times 6 = 24$.
+- $10$ :: The choices multiply. ::: Added $2 + 2 + 6$.
+- $12$ :: There are two coins. ::: Counted one coin.
+- $36$ :: A coin has only two sides. ::: Treated each coin like a cube.
+~plan Count each object's results and multiply.
+>> $2 \times 2 \times 6 = 24$ || Multiply the three counts.
+~rule Multiplication principle | $2$, $2$, $6$
+~check Four coin results, each with six rolls.
+?? 2*2*6==24
+@@mcq Favorable results
+A number cube is rolled. How many outcomes give a number greater than $4$?
+* $2$ :: The numbers $5$ and $6$.
+- $4$ :: That counts the numbers up to $4$. ::: Counted the other side.
+- $3$ :: $4$ itself is not greater than $4$. ::: Included $4$.
+- $1$ :: Both $5$ and $6$ count. ::: Counted one number.
+~plan List only the numbers that fit.
+>> $5$ and $6$, so $2$ outcomes || List and count.
+~rule Probability | favorable outcomes
+~check The other four numbers, $1$ to $4$, do not count.
+?? len([n for n in range(1,7) if n>4])==2
+@@frq Basic | A code
+A code is one letter from A to E followed by one digit from $0$ to $9$.
+(a) [2] How many codes are possible?
+~plan Multiply the number of letters by the number of digits.
+>> $5 \times 10$ || Five letters and ten digits. || M1
+>> $50$ codes || Work it out. || A1
+~rule Multiplication principle | $5$ then $10$
+~check Ten codes start with each letter.
+= $50$
+?? 5*10==50
+(b) [1] How many of the codes end in $7$?
+~plan The digit is fixed and the letter is free.
+>> $5$ codes || One for each letter. || A1
+~skip rule: this is a direct count
+~check A7, B7, C7, D7 and E7.
+= $5$
+?? 5==5
+@@frq On-level | Ice cream
+A shop has $5$ flavors and $3$ toppings, served in a cone or a cup.
+(a) [2] How many orders are possible with one flavor, one topping and one container?
+~plan Each choice is independent of the others, so multiply.
+>> $5 \times 3 \times 2$ || Multiply the counts. || M1
+>> $30$ orders || Work it out. || A1
+~rule Multiplication principle | $5$, $3$, $2$
+~check Each flavor gives $3 \times 2 = 6$ orders.
+= $30$
+?? 5*3*2==30
+(b) [2] One flavor runs out. How many fewer orders are possible?
+~plan Count again with $4$ flavors and subtract.
+>> $4 \times 3 \times 2 = 24$ || Count the new total. || M1
+>> $6$ fewer || Subtract from $30$. || A1
+~skip rule: this is a comparison
+~check Losing one flavor removes its $6$ orders.
+= $6$
+?? 30-4*3*2==6
+@@frq Advanced | Two-digit passwords
+A password is two digits, each from $0$ to $9$.
+(a) [2] How many passwords are there if digits may repeat?
+~plan Each place has ten choices.
+>> $10 \times 10$ || Ten for each place. || M1
+>> $100$ || Work it out. || A1
+~rule Multiplication principle | $10$ then $10$
+~check The passwords run from $00$ to $99$.
+= $100$
+?? 10*10==100
+(b) [3] How many have two different digits? What fraction of all passwords repeat a digit?
+~plan The second place then has one choice fewer.
+>> $10 \times 9 = 90$ || Nine choices remain for the second digit. || M1
+>> $100 - 90 = 10$ || Passwords with a repeat. || M1
+>> $\dfrac{10}{100} = \dfrac1{10}$ || Write as a fraction. || A1
+~rule Counting the opposite | all less no repeat
+~check The repeats are $00$, $11$ and so on up to $99$.
+= $90$; $\dfrac1{10}$
+?? 100-90==10 and 10/100==0.1
+@@page 2 | Probability of an event | Theoretical probability and the complement | 1 | Probability and statistics | C
+Compare the outcomes you want with all the outcomes.
+@@mcq Bag of counters
+The bag holds red (R), blue (B) and green (G) counters. One is picked at random. What is the probability of blue?
+
+[[geo auto | plain -1,-1 7.4,-1 7.4,2.6 -1,2.6 | circ 0,0 0.6 | name 0,0 R | circ 1.6,0 0.6 | name 1.6,0 R | circ 3.2,0 0.6 | name 3.2,0 R | circ 4.8,0 0.6 | name 4.8,0 B | circ 6.4,0 0.6 | name 6.4,0 B | circ 0,1.6 0.6 | name 0,1.6 B | circ 1.6,1.6 0.6 | name 1.6,1.6 B | circ 3.2,1.6 0.6 | name 3.2,1.6 B | circ 4.8,1.6 0.6 | name 4.8,1.6 G | circ 6.4,1.6 0.6 | name 6.4,1.6 G]]
+
+* $\dfrac12$ :: $5$ of the $10$ are blue.
+- $\dfrac{5}{5}$ :: Compare blue with all, not with the rest. ::: Used blue over not blue.
+- $\dfrac{3}{10}$ :: That is the chance of red. ::: Counted the wrong color.
+- $\dfrac15$ :: That is green. ::: Picked the wrong color.
+~plan Count blue out of all counters.
+>> $\dfrac{5}{10} = \dfrac12$ || Simplify the fraction.
+~rule Probability | $5$ of $10$
+~check Half of the ten counters are blue.
+?? 5/10==0.5
+@@mcq Spinner
+The spinner has $8$ equal parts. What is the probability of landing on a multiple of $3$?
+
+[[geo auto | circ 0,0 3 | dot 0,0 | seg 0,0 0,3 | seg 0,0 2.12,2.12 | seg 0,0 3,0 | seg 0,0 2.12,-2.12 | seg 0,0 0,-3 | seg 0,0 -2.12,-2.12 | seg 0,0 -3,0 | seg 0,0 -2.12,2.12 | name 0.78,1.88 1 | name 1.88,0.78 2 | name 1.88,-0.78 3 | name 0.78,-1.88 4 | name -0.78,-1.88 5 | name -1.88,-0.78 6 | name -1.88,0.78 7 | name -0.78,1.88 8]]
+
+* $\dfrac14$ :: Only $3$ and $6$ are multiples of $3$, so $\dfrac28$.
+- $\dfrac38$ :: There are only two multiples. ::: Counted an extra number.
+- $\dfrac13$ :: Divide by all eight parts. ::: Used one third.
+- $\dfrac18$ :: There are two multiples. ::: Counted one number.
+~plan Find the multiples, then divide by $8$.
+>> $\dfrac{2}{8} = \dfrac14$ || Count $3$ and $6$.
+~rule Probability | $3$ and $6$ out of $8$
+~check A quarter of the spinner is those two parts.
+?? 2/8==0.25
+@@mcq No rain
+The probability of rain tomorrow is $0.35$. What is the probability of no rain?
+* $0.65$ :: The two chances add to $1$.
+- $0.35$ :: That is the chance of rain. ::: Copied the value.
+- $0.75$ :: Subtract $0.35$ from $1$ with care. ::: Slipped in the subtraction.
+- $1.35$ :: A probability cannot exceed $1$. ::: Added $0.35$ to $1$.
+~plan Subtract from $1$.
+>> $1 - 0.35 = 0.65$ || Use the complement.
+~rule Complement rule | $0.35$
+~check $0.35 + 0.65 = 1$.
+?? abs(1-0.35-0.65)<1e-9
+@@frq Basic | Letters
+One letter is picked at random from the word PROBABILITY.
+(a) [2] What is the probability of picking a B?
+~plan Count the letters and count the Bs.
+>> $11$ letters with $2$ Bs || Count the word. || M1
+>> $\dfrac{2}{11}$ || Write the fraction. || A1
+~rule Probability | $2$ of $11$
+~check The Bs are the fourth and seventh letters.
+= $\dfrac{2}{11}$
+?? "PROBABILITY".count("B")==2 and len("PROBABILITY")==11
+(b) [2] What is the probability of picking a vowel (A, E, I, O or U)?
+~plan Count every vowel in the word.
+>> Vowels O, A, I, I give $4$ || Count them. || M1
+>> $\dfrac{4}{11}$ || Write the fraction. || A1
+~rule Probability | $4$ of $11$
+~check The other seven letters are consonants.
+= $\dfrac{4}{11}$
+?? sum(c in "AEIOU" for c in "PROBABILITY")==4
+@@frq On-level | Number cards
+Twenty cards are numbered $1$ to $20$. One is drawn at random.
+(a) [2] What is the probability of a prime number?
+~plan List the primes up to $20$.
+>> $2, 3, 5, 7, 11, 13, 17, 19$ || There are $8$ primes. || M1
+>> $\dfrac{8}{20} = \dfrac25$ || Divide both parts by $4$. || A1
+~rule Probability | $8$ of $20$
+~check Eight cards out of twenty is two in every five.
+= $\dfrac25$
+?? sum(all(n%d for d in range(2,n)) for n in range(2,21))==8
+(b) [1] What is the probability of a number that is not prime?
+~plan Use the complement.
+>> $1 - \dfrac25 = \dfrac35$ || Subtract from one. || A1
+~rule Complement rule | $\dfrac25$
+~check Twelve of the twenty cards are not prime.
+= $\dfrac35$
+?? abs(1-2/5-3/5)<1e-9
+@@frq Advanced | Adding counters
+A bag has $4$ white counters and some black ones. The probability of white is $\dfrac14$.
+(a) [2] How many black counters are there?
+~plan The white counters are one quarter of all.
+>> $4 \times 4 = 16$ counters in all || Four is a quarter of the total. || M1
+>> $12$ black || Take away the white ones. || A1
+~rule Probability | white is $\dfrac14$
+~check A quarter of sixteen counters is the four white ones.
+= $12$
+?? 4*4-4==12
+(b) [2] Four more white counters are added. What is the new probability of white?
+~plan Both the white count and the total change.
+>> $8$ white out of $20$ || Update the counts. || M1
+>> $\dfrac25$ || Simplify eight twentieths. || A1
+~rule Probability | $8$ of $20$
+~check The chance rose from a quarter.
+= $\dfrac25$
+?? 8/20==0.4
+@@page 3 | Experimental probability | Experimental probability and predictions | 2 | Probability and statistics | C
+Use what happened in trials to estimate and predict.
+@@mcq Tacks
+A thumbtack lands point up $18$ times in $40$ tosses. What is the experimental probability of point up?
+* $\dfrac{9}{20}$ :: $\dfrac{18}{40}$ simplified.
+- $\dfrac{18}{22}$ :: Divide by all the tosses. ::: Compared with the other result.
+- $\dfrac12$ :: Use the results, not a guess. ::: Assumed both equally likely.
+- $\dfrac{11}{20}$ :: That is the chance of not point up. ::: Used the complement.
+~plan Divide the number of successes by the number of trials.
+>> $\dfrac{18}{40} = \dfrac{9}{20}$ || Halve the top and bottom.
+~rule Experimental probability | $18$ of $40$
+~check A little under half.
+?? 18/40==9/20
+@@mcq Prediction
+The probability of winning a game is $0.2$. About how many wins are expected in $150$ plays?
+* $30$ :: $0.2 \times 150 = 30$.
+- $3$ :: Move the decimal once. ::: Divided by a hundred too many.
+- $75$ :: The chance is one in five. ::: Used one half.
+- $120$ :: That is the expected losses. ::: Used the complement.
+~plan Multiply the chance by the number of plays.
+>> $0.2 \times 150 = 30$ || Multiply.
+~rule Expected number | $150 \times 0.2$
+~check One fifth of $150$ is $30$.
+?? abs(0.2*150-30)<1e-9
+@@mcq More trials
+A fair coin is flipped many times. What happens to the fraction of heads as the number of flips grows?
+* It usually gets closer to $\dfrac12$ :: Long runs settle near the theoretical value.
+- It stays exactly $\dfrac12$ :: A small run can differ. ::: Expected perfect balance.
+- It moves toward $1$ :: Heads has no advantage. ::: Thought heads piles up.
+- It can never change :: New flips change the fraction. ::: Thought the first flips fix it.
+~plan Think about long runs.
+>> The fraction settles near $\dfrac12$ || Compare a short run with a very long one.
+~rule Experimental probability | many trials
+~check A run of $10$ heads matters less in $1000$ flips.
+?? 0.5==0.5
+@@frq Basic | A spinner record
+A spinner was spun $50$ times with these results.
+
+| Color ¦ Red ¦ Blue ¦ Green |
+| Spins ¦ $14$ ¦ $22$ ¦ $14$ |
+
+(a) [2] What is the experimental probability of red?
+~plan Divide the red results by the number of spins.
+>> $\dfrac{14}{50}$ || Red over all spins. || M1
+>> $\dfrac{7}{25}$ || Simplify fourteen fiftieths. || A1
+~rule Experimental probability | $14$ of $50$
+~check $14 + 22 + 14$ is $50$.
+= $\dfrac{7}{25}$
+?? 14/50==7/25
+(b) [1] About how many reds are expected in $200$ spins?
+~plan Multiply the chance by the spins.
+>> $56$ reds || Multiply $\dfrac{7}{25}$ by $200$. || A1
+~rule Expected number | $200 \times \dfrac{7}{25}$
+~check $200$ is four times $50$, and $4 \times 14 = 56$.
+= $56$
+?? 200*7/25==56
+@@frq On-level | Is the cube fair
+A number cube is rolled $60$ times and a six comes up $16$ times.
+(a) [2] Find the experimental and theoretical probabilities of a six.
+~plan One comes from the results, the other from the faces.
+>> $\dfrac{16}{60} = \dfrac{4}{15}$ || Results over trials. || M1
+>> $\dfrac16$ || One face out of six. || A1
+~rule Probability | theoretical $\dfrac16$
+~check A fair cube would give about $10$ sixes.
+= $\dfrac{4}{15}$, $\dfrac16$
+?? 16/60==4/15
+(b) [2] Does this prove the cube is unfair? Explain.
+~plan Compare with the expected number and think about chance.
+>> Sixes appeared $16$ times, more than the expected $10$ || Compare. || M1
+>> No. Chance alone can do this, so more rolls are needed || Give the reason. || R1
+~skip rule: this is an explanation
+~check A much longer run would settle the question.
+= No, but it suggests testing more
+?? 16>10
+@@frq Advanced | Faulty bulbs
+A sample of $80$ bulbs has $3$ faulty ones.
+(a) [2] How many faulty bulbs are expected in $2000$?
+~plan Scale the sample fraction up.
+>> $\dfrac{3}{80} \times 2000$ || Fraction times the total. || M1
+>> $75$ || Work it out. || A1
+~rule Expected number | $2000 \times \dfrac{3}{80}$
+~check $2000$ is $25$ samples of $80$, and $25 \times 3 = 75$.
+= $75$
+?? 2000*3/80==75
+(b) [2] The factory wants at most $50$ faulty bulbs per $2000$. What is the largest allowed fraction of faulty bulbs?
+~plan Divide the limit by the total.
+>> $\dfrac{50}{2000}$ || Limit over total. || M1
+>> $\dfrac{1}{40}$ || Simplify fifty two-thousandths. || A1
+~skip rule: this is a ratio
+~check Forty equal groups of $50$ rebuild the $2000$ bulbs.
+= $\dfrac{1}{40}$
+?? 50/2000==1/40
+@@page 4 | Compound events | Independent and dependent events | 2 | Probability and statistics | C
+Multiply the chances of the steps, and watch whether the first changes the second.
+@@mcq Coin and spinner
+A coin is flipped and the spinner is spun. What is the probability of heads and a $3$?
+
+[[geo auto | circ 0,0 3 | dot 0,0 | seg 0,0 0,3 | seg 0,0 3,0 | seg 0,0 0,-3 | seg 0,0 -3,0 | name 1.44,1.44 1 | name 1.44,-1.44 2 | name -1.44,-1.44 3 | name -1.44,1.44 4]]
+
+* $\dfrac18$ :: $\dfrac12 \times \dfrac14$.
+- $\dfrac34$ :: Both must happen, so multiply. ::: Added the two chances.
+- $\dfrac16$ :: Multiply the fractions separately. ::: Added the denominators.
+- $\dfrac14$ :: The coin also has to land heads. ::: Used the spinner alone.
+~plan The two objects do not affect each other.
+>> $\dfrac12 \times \dfrac14 = \dfrac18$ || Multiply.
+~rule Two independent events | coin and spinner
+~check One cell of $2 \times 4 = 8$ outcomes.
+?? 1/2*1/4==1/8
+@@mcq With replacement
+A counter is picked from the bag, put back, and a second is picked. What is the probability both are red?
+
+[[geo auto | plain -1,-1 7.4,-1 7.4,1.0 -1,1.0 | circ 0,0 0.6 | name 0,0 R | circ 1.6,0 0.6 | name 1.6,0 R | circ 3.2,0 0.6 | name 3.2,0 R | circ 4.8,0 0.6 | name 4.8,0 B | circ 6.4,0 0.6 | name 6.4,0 B]]
+
+* $\dfrac{9}{25}$ :: $\dfrac35 \times \dfrac35$.
+- $\dfrac{3}{10}$ :: The first counter goes back. ::: Treated it as not replaced.
+- $\dfrac{6}{5}$ :: Probabilities do not add here. ::: Added $\dfrac35$ and $\dfrac35$.
+- $\dfrac35$ :: Both picks must be red. ::: Used one pick.
+~plan The bag is the same for both picks.
+>> $\dfrac35 \times \dfrac35 = \dfrac{9}{25}$ || Multiply.
+~rule Two independent events | $\dfrac35$ twice
+~check The square of $\dfrac35$ is smaller than $\dfrac35$.
+?? (3/5)**2==9/25
+@@mcq Without replacement
+Two counters are picked from the same bag without putting the first back. What is the probability both are red?
+* $\dfrac{3}{10}$ :: $\dfrac35 \times \dfrac24$.
+- $\dfrac{9}{25}$ :: The second pick has a smaller bag. ::: Kept the bag unchanged.
+- $\dfrac{9}{20}$ :: One red is already gone. ::: Forgot to remove a red.
+- $\dfrac12$ :: Multiply the two chances. ::: Used only the second pick.
+~plan The first pick changes what is left.
+>> $\dfrac35 \times \dfrac24 = \dfrac{3}{10}$ || Multiply using the new counts.
+~rule Dependent events | second pick from $4$
+~check One red fewer makes a second red less likely.
+?? 3/5*2/4==0.3
+@@frq Basic | Two spins
+The spinner has $5$ equal parts, and it is spun twice.
+
+[[geo auto | circ 0,0 3 | dot 0,0 | seg 0,0 0,3 | seg 0,0 2.85,0.93 | seg 0,0 1.76,-2.43 | seg 0,0 -1.76,-2.43 | seg 0,0 -2.85,0.93 | name 1.2,1.65 R | name 1.94,-0.63 B | name 0,-2.04 G | name -1.94,-0.63 Y | name -1.2,1.65 W]]
+
+(a) [2] What is the probability of R both times?
+~plan Spins do not affect each other.
+>> $\dfrac15 \times \dfrac15$ || Multiply the chances. || M1
+>> $\dfrac{1}{25}$ || Work it out. || A1
+~rule Two independent events | two spins
+~check There are $25$ pairs and only one is R, R.
+= $\dfrac{1}{25}$
+?? (1/5)**2==1/25
+@@frq On-level | Matching colors
+The bag has $5$ green (G) and $3$ yellow (Y) counters. Two are picked without replacement.
+
+[[geo auto | plain -1,-1 7.4,-1 7.4,2.6 -1,2.6 | circ 0,0 0.6 | name 0,0 G | circ 1.6,0 0.6 | name 1.6,0 G | circ 3.2,0 0.6 | name 3.2,0 G | circ 4.8,0 0.6 | name 4.8,0 G | circ 6.4,0 0.6 | name 6.4,0 G | circ 0,1.6 0.6 | name 0,1.6 Y | circ 1.6,1.6 0.6 | name 1.6,1.6 Y | circ 3.2,1.6 0.6 | name 3.2,1.6 Y]]
+
+(a) [2] What is the probability both are green?
+~plan The second pick comes from $7$ counters.
+>> $\dfrac58 \times \dfrac47$ || Use the changed bag. || M1
+>> $\dfrac{5}{14}$ || Simplify twenty fifty-sixths. || A1
+~rule Dependent events | green then green
+~check The second fraction has one green fewer.
+= $\dfrac{5}{14}$
+?? abs(5/8*4/7-5/14)<1e-9
+(b) [2] What is the probability the two counters are the same color?
+~plan Add the two ways of matching.
+>> $\dfrac38 \times \dfrac27 = \dfrac{3}{28}$ || Both yellow. || M1
+>> $\dfrac{5}{14} + \dfrac{3}{28} = \dfrac{13}{28}$ || Add the two cases. || A1
+~rule Tree diagram paths | two matching paths
+~check A mixed pair takes the other $\dfrac{15}{28}$.
+= $\dfrac{13}{28}$
+?? abs(5/14+3/28-13/28)<1e-9
+@@frq Advanced | Two games
+A player wins each game with probability $0.6$, and the games are independent. Two games are played.
+(a) [2] What is the probability of winning both, and of losing both?
+~plan Losing has probability $0.4$.
+>> $0.6 \times 0.6 = 0.36$ || Both wins. || M1
+>> $0.4 \times 0.4 = 0.16$ || Both losses. || A1
+~rule Two independent events | two games
+~check Both values are less than the single chances.
+= $0.36$, $0.16$
+?? abs(0.6**2-0.36)<1e-9 and abs(0.4**2-0.16)<1e-9
+(b) [2] What is the probability of winning exactly one game?
+~plan Take both of the other cases away from $1$.
+>> $1 - 0.36 - 0.16$ || Remove the two cases. || M1
+>> $0.48$ || Work it out. || A1
+~rule Tree diagram paths | win-lose and lose-win
+~check It is also $2 \times 0.6 \times 0.4$.
+= $0.48$
+?? abs(1-0.36-0.16-0.48)<1e-9
+@@page 5 | Samples and populations | Random samples and predictions | 3 | Probability and statistics | C
+A fair sample lets you say something about the whole group.
+@@mcq A fair sample
+A school wants to know the favorite sport of its students. Which sample is most likely to be random?
+* Every tenth name from the list of all students :: Every student has the same kind of chance.
+- The members of the football team :: They already like football. ::: Chose a special group.
+- Friends of the person asking :: Friends often share tastes. ::: Chose convenient people.
+- Students in the library at lunch :: Only some students go there. ::: Picked one place.
+~plan Ask whether everyone had a fair chance.
+>> The list method reaches the whole school || Compare the methods.
+~rule Random sample | every member can be picked
+~check The other three lean toward one group.
+?? 1==1
+@@mcq Walking to school
+In a random sample of $40$ students, $14$ walk to school. The school has $600$ students. About how many walk?
+* $210$ :: $\dfrac{14}{40}$ of $600$.
+- $14$ :: That is only the sample. ::: Copied the sample count.
+- $40$ :: Scale the sample up. ::: Used the sample size.
+- $390$ :: That is the number who do not walk. ::: Took the complement.
+~plan Find the fraction in the sample and apply it to the school.
+>> $\dfrac{14}{40} \times 600 = 210$ || Scale the fraction.
+~rule Random sample | fraction $\dfrac{14}{40}$
+~check $600$ is $15$ times $40$, and $15 \times 14 = 210$.
+?? 14*600/40==210
+@@mcq Sample or population
+A scientist checks $50$ fish caught from a lake to learn about all the fish. What are the $50$ fish?
+* The sample :: They are the part that is studied.
+- The population :: The population is all the fish in the lake. ::: Mixed up the two words.
+- The variable :: The variable is what is measured. ::: Chose the measurement.
+- The result :: A result comes after checking. ::: Chose an outcome.
+~plan Population is everyone and sample is the part looked at.
+>> The $50$ fish are the sample || Match the word.
+~rule Random sample | part of a population
+~check The whole lake holds many more fish.
+?? 50>0
+@@frq Basic | Library survey
+In a random sample of $60$ readers, $25$ prefer fiction. There are $900$ readers.
+(a) [2] About how many of all readers prefer fiction?
+~plan Scale the sample fraction.
+>> $\dfrac{25}{60} \times 900$ || Fraction times the population. || M1
+>> $375$ readers || Work it out. || A1
+~rule Random sample | $\dfrac{25}{60}$
+~check $900$ is $15$ lots of $60$, and $15 \times 25 = 375$.
+= $375$
+?? 25*900/60==375
+@@frq On-level | A biased question
+A coach asks only the basketball team what their favorite sport is.
+(a) [1] Why is this sample biased?
+~plan Think about who was left out.
+>> The team likely prefers basketball, so other students are left out || Name the problem. || R1
+~skip rule: this is an explanation
+~check A random group would include many other sports.
+= The sample favors one sport.
+?? 1==1
+(b) [2] Describe a better way to choose the sample.
+~plan Give every student an equal chance.
+>> Number every student and draw numbers at random || Say the method. || M1
+>> This lets any student be chosen || Give the reason. || R1
+~skip rule: this is an explanation
+~check Nobody is favored by the draw.
+= A random draw from the whole school.
+?? 1==1
+@@frq Advanced | Three samples
+Three random samples of $20$ people found $7$, $9$ and $8$ who like rice.
+(a) [2] Estimate the fraction of people who like rice.
+~plan Average the three samples.
+>> $\dfrac{7 + 9 + 8}{3} = 8$ || Average count. || M1
+>> $\dfrac{8}{20} = 40\%$ || Turn it into a fraction. || A1
+~rule Mean | three samples
+~check Together, $24$ of $60$ is $40\%$.
+= $40\%$
+?? (7+9+8)/60==0.4
+(b) [2] About how many of $450$ people like rice?
+~plan Apply the fraction to the group.
+>> $0.40 \times 450$ || Fraction times the population. || M1
+>> $180$ people || Work it out. || A1
+~rule Random sample | $40\%$
+~check A tenth of $450$ is $45$, and four tenths is $180$.
+= $180$
+?? abs(0.4*450-180)<1e-9
+@@page 6 | Comparing two groups | Mean, spread and comparing populations | 5 | Probability and statistics | C
+Compare the center and the spread of two sets of data.
+@@mcq Mean absolute deviation
+What is the mean absolute deviation of $4$, $6$, $8$, $10$?
+* $2$ :: The mean is $7$ and the distances are $3, 1, 1, 3$.
+- $7$ :: That is the mean. ::: Stopped too early.
+- $8$ :: Divide the total distance by $4$. ::: Added the distances.
+- $6$ :: That is the range. ::: Used the largest minus smallest.
+~plan Find the mean, then average the distances from it.
+>> Mean $7$, then $\dfrac{3 + 1 + 1 + 3}{4} = 2$ || Average the distances.
+~rule Mean absolute deviation | four values
+~check No value is more than $3$ from the mean.
+?? (3+1+1+3)/4==2
+@@mcq Difference in means
+Class A has mean score $70$ and class B has mean $85$. Both have mean absolute deviation $5$. The difference in means is how many times the deviation?
+* $3$ :: $15 \div 5 = 3$.
+- $15$ :: That is the difference itself. ::: Stopped before dividing.
+- $17$ :: Divide the difference, not one mean. ::: Divided $85$ by $5$.
+- $\dfrac13$ :: Divide the difference by the deviation. ::: Flipped the fraction.
+~plan Find the gap, then divide by the deviation.
+>> $\dfrac{85 - 70}{5} = 3$ || Divide the gap by the spread.
+~rule Mean absolute deviation | used as a unit
+~check Three spreads of $5$ make $15$.
+?? (85-70)/5==3
+@@mcq Outliers
+Which measure of center is changed least by one very large value?
+* The median :: It depends on the middle position only.
+- The mean :: A large value pulls the mean up. ::: Forgot the mean uses all values.
+- The range :: The range is a spread and changes a lot. ::: Chose a spread.
+- The total :: The total grows with every value. ::: Chose a sum.
+~plan Think about what one extreme value changes.
+>> The median barely moves || Compare the measures.
+~rule Mean | pulled by extremes
+~check Adding $100$ to $1, 2, 3$ moves the median by little.
+?? 1==1
+@@frq Basic | Plant heights
+Plant heights in cm were $12$, $14$, $15$, $17$, $17$.
+(a) [2] Find the mean height.
+~plan Add the heights and divide by the number of plants.
+>> $12 + 14 + 15 + 17 + 17 = 75$ || Total height. || M1
+>> $75 \div 5 = 15$ cm || Divide by the count. || A1
+~rule Mean | five plants
+~check The distances above and below $15$ balance.
+= $15$ cm
+?? sum([12,14,15,17,17])/5==15
+@@frq On-level | Race times
+Team A times in seconds were $22$, $24$, $25$, $27$, $27$. Team B times were $28$, $30$, $31$, $33$, $33$.
+(a) [3] Find the mean and mean absolute deviation of each team.
+~plan Do the same steps for both teams.
+>> Means $25$ and $31$ || Average each list. || M1
+>> Distances of team A are $3, 1, 0, 2, 2$ with mean $1.6$ || Average the distances. || M1
+>> Team B also has deviation $1.6$ || Its distances match. || A1
+~rule Mean absolute deviation | two teams
+~check Team B is every time of team A plus $6$.
+= Means $25$, $31$; deviations $1.6$
+?? sum(abs(x-25) for x in [22,24,25,27,27])/5==1.6
+(b) [2] Is the difference between the teams large compared with the spread?
+~plan Divide the gap by the deviation.
+>> $(31 - 25) \div 1.6 = 3.75$ || Gap over spread. || M1
+>> Yes, the gap is almost $4$ deviations || Interpret. || A1
+~rule Mean absolute deviation | used as a unit
+~check A gap this many spreads shows little overlap.
+= Yes, $3.75$ deviations
+?? (31-25)/1.6==3.75
+@@frq Advanced | Two quiz groups
+Group X scored $6$, $7$, $7$, $8$, $12$ and group Y scored $7$, $8$, $8$, $8$, $9$.
+(a) [2] Find the mean and median of each group.
+~plan Add for the mean and find the middle for the median.
+>> Both means are $40 \div 5 = 8$ || Total each group. || M1
+>> Medians $7$ and $8$ || Take the middle values. || A1
+~rule Mean | two groups
+~check Each list sums to $40$.
+= Means $8$, $8$; medians $7$, $8$
+?? sum([6,7,7,8,12])==40 and sum([7,8,8,8,9])==40
+(b) [3] Which group is more spread out? Use the mean absolute deviation.
+~plan Average the distances from $8$.
+>> X: $\dfrac{2 + 1 + 1 + 0 + 4}{5} = 1.6$ || Group X deviation. || M1
+>> Y: $\dfrac{1 + 0 + 0 + 0 + 1}{5} = 0.4$ || Group Y deviation. || M1
+>> Group X is much more spread out || Compare the two. || A1
+~rule Mean absolute deviation | two groups
+~check X reaches $12$ while Y stays close to $8$.
+= Group X
+?? sum(abs(x-8) for x in [6,7,7,8,12])/5==1.6

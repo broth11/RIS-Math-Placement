@@ -1,0 +1,209 @@
+@@mcq 1 | Missing count
+There are $6$ choices for the first step and some choices for the second, giving $30$ outcomes. How many choices are there for the second step?
+* $5$ :: $30 \div 6 = 5$.
+- $24$ :: The counts multiply. ::: Subtracted.
+- $36$ :: Divide the total. ::: Added.
+- $180$ :: Divide, do not multiply. ::: Multiplied.
+~plan Undo the multiplication.
+>> $30 \div 6 = 5$ || Divide the total by the first count.
+~rule Multiplication principle | $6 \times$ ? $= 30$
+~check $6 \times 5 = 30$.
+?? 30/6==5
+@@mcq 2 | Beads
+The probability of picking a red bead is $\dfrac38$. There are $24$ beads. How many are red?
+* $9$ :: $\dfrac38 \times 24$.
+- $3$ :: The top number is not the count. ::: Read the numerator.
+- $8$ :: Use both parts of the fraction. ::: Divided $24$ by $3$.
+- $15$ :: That is the number that are not red. ::: Took the complement.
+~plan Take three eighths of the total.
+>> $\dfrac38 \times 24 = 9$ || Multiply.
+~rule Probability | $\dfrac38$ of $24$
+~check $\dfrac{9}{24}$ reduces to $\dfrac38$.
+?? 24*3/8==9
+@@mcq 3 | Expected goals
+A player scores with probability $0.35$. About how many goals are expected in $60$ tries?
+* $21$ :: $0.35 \times 60$.
+- $35$ :: Scale to $60$ tries. ::: Gave the percent.
+- $39$ :: That is the misses. ::: Used the complement.
+- $2.1$ :: Move the decimal carefully. ::: Misplaced it.
+~plan Chance times tries.
+>> $0.35 \times 60 = 21$ || Multiply.
+~rule Expected number | $60 \times 0.35$
+~check A third of $60$ is $20$.
+?? abs(0.35*60-21)<1e-9
+@@mcq 4 | Which depends
+Which pair of events is dependent?
+* Picking two cards without putting the first back :: The first pick changes the deck.
+- Flipping a coin twice :: A coin has no memory. ::: Thought the first flip matters.
+- Rolling two number cubes :: They do not touch each other. ::: Thought cubes link.
+- Spinning two spinners :: Each spin is separate. ::: Thought spins link.
+~plan Ask if the first result changes the chances of the second.
+>> The card pick changes what is left || Compare.
+~rule Dependent events | no replacement
+~check The other three give the same chances each time.
+?? 1==1
+@@mcq 5 | Biased sample
+Which is a biased way to find the favorite game of a school?
+* Asking only members of the chess club :: They are likely to choose chess.
+- Asking every tenth student on the list :: That is fairly spread. ::: Misjudged a fair method.
+- Drawing names from a hat of all students :: Every name has a chance. ::: Misjudged a random draw.
+- Asking a random student from each class :: Every class is included. ::: Misjudged a spread method.
+~plan Look for a group that favors one answer.
+>> The chess club favors chess || Judge the groups.
+~rule Random sample | biased group
+~check A random method would include other games.
+?? 1==1
+@@mcq 6 | No spread
+Which set has mean absolute deviation $0$?
+* $5, 5, 5, 5$ :: Every value equals the mean.
+- $4, 5, 6, 5$ :: Some values differ from the mean. ::: Looked only at the mean.
+- $0, 0, 0, 4$ :: The $4$ differs. ::: Thought zeros mean no spread.
+- $1, 2, 3, 4$ :: The values are spread apart. ::: Misread the list.
+~plan No deviation means no distance from the mean.
+>> All equal values have distance $0$ || Check each set.
+~rule Mean absolute deviation | equal values
+~check The mean of the first set is $5$.
+?? sum(abs(x-5) for x in [5,5,5,5])==0
+@@frq 1 | On-level | Getting to school
+A student can take one of $4$ bus routes and then one of $3$ train lines.
+(a) [2] How many ways are there to make the trip?
+~plan One bus, then one train.
+>> $4 \times 3$ || Multiply. || M1
+>> $12$ || Work it out. || A1
+~rule Multiplication principle | $4$ then $3$
+~check Each bus route connects to three trains.
+= $12$
+?? 4*3==12
+(b) [2] Two bus routes are closed. How many ways remain?
+~plan Count with fewer bus routes.
+>> $2 \times 3$ || Use two buses. || M1
+>> $6$ || Work it out. || A1
+~rule Multiplication principle | $2$ then $3$
+~check Half the buses gives half the ways.
+= $6$
+?? 2*3==6
+@@frq 2 | On-level | A number wheel
+A wheel has the numbers $1$ to $15$ in equal parts.
+(a) [2] What is the probability of a number greater than $9$?
+~plan Count the numbers above $9$.
+>> $10, 11, 12, 13, 14, 15$ are $6$ numbers || List them. || M1
+>> $\dfrac25$ || Six out of fifteen. || A1
+~rule Probability | $6$ of $15$
+~check The other nine numbers are at most $9$.
+= $\dfrac25$
+?? sum(n>9 for n in range(1,16))==6
+(b) [2] What is the probability of a multiple of $3$?
+~plan Count every third number.
+>> $3, 6, 9, 12, 15$ are $5$ numbers || List the multiples. || M1
+>> $\dfrac13$ || Five out of fifteen. || A1
+~rule Probability | $5$ of $15$
+~check One in every three numbers is a multiple of $3$.
+= $\dfrac13$
+?? sum(n%3==0 for n in range(1,16))==5
+@@frq 3 | On-level | Tack tosses
+A thumbtack is tossed $150$ times. It lands point up with experimental probability $0.4$.
+(a) [2] How many times did it land point up?
+~plan Take $0.4$ of the tosses.
+>> $0.4 \times 150$ || Multiply. || M1
+>> $60$ || Work it out. || A1
+~rule Experimental probability | $0.4$ of $150$
+~check $60 \div 150$ returns $0.4$.
+= $60$
+?? abs(0.4*150-60)<1e-9
+(b) [1] Predict how often it lands point up in $1000$ tosses.
+~plan Use the same fraction.
+>> $400$ || Multiply $0.4$ by $1000$. || A1
+~rule Expected number | $1000 \times 0.4$
+~check Four tenths of a thousand is $400$.
+= $400$
+?? abs(0.4*1000-400)<1e-9
+@@frq 4 | On-level | Two lamps
+Two lamps each work with probability $0.9$, independently.
+(a) [2] What is the probability both work?
+~plan Multiply the two chances.
+>> $0.9 \times 0.9$ || Set up. || M1
+>> $0.81$ || Work it out. || A1
+~rule Two independent events | two lamps
+~check It is below the chance for one lamp.
+= $0.81$
+?? abs(0.9**2-0.81)<1e-9
+(b) [2] What is the probability neither works?
+~plan Each fails with probability $0.1$.
+>> $0.1 \times 0.1$ || Multiply the failures. || M1
+>> $0.01$ || Work it out. || A1
+~rule Two independent events | two failures
+~check One time in a hundred is rare.
+= $0.01$
+?? abs(0.1**2-0.01)<1e-9
+@@frq 5 | On-level | Recycling
+Three random samples of $25$ households found $14$, $16$ and $18$ that recycle.
+(a) [2] Estimate the fraction that recycle.
+~plan Average the three samples.
+>> $\dfrac{14 + 16 + 18}{3} = 16$ || Average count. || M1
+>> $\dfrac{16}{25} = 0.64$ || Turn into a decimal. || A1
+~rule Mean | three samples
+~check All together, $48$ of $75$ is $0.64$.
+= $0.64$
+?? (14+16+18)/75==0.64
+(b) [2] About how many of $750$ households recycle?
+~plan Apply the fraction.
+>> $0.64 \times 750$ || Scale up. || M1
+>> $480$ || Work it out. || A1
+~rule Random sample | $0.64$
+~check $750$ is $30$ groups of $25$, and $30 \times 16 = 480$.
+= $480$
+?? abs(0.64*750-480)<1e-9
+@@frq 6 | On-level | Battery life
+Brand A lasted $40$, $42$, $44$, $46$, $48$ hours. Brand B lasted $47$, $49$, $51$, $53$, $55$ hours.
+(a) [3] Find the mean and deviation of each brand.
+~plan Do each list in turn.
+>> Means $44$ and $51$ || Average each list. || M1
+>> Distances $4, 2, 0, 2, 4$ for both || The lists have the same shape. || M1
+>> Each deviation is $2.4$ || Average the distances. || A1
+~rule Mean absolute deviation | two brands
+~check Brand B is Brand A plus $7$.
+= Means $44$, $51$; deviations $2.4$
+?? sum(abs(x-44) for x in [40,42,44,46,48])/5==2.4
+(b) [1] The difference in means is about how many deviations?
+~plan See how many deviations fit in the gap.
+>> $7 \div 2.4 \approx 2.9$ || Gap over spread. || A1
+~rule Mean absolute deviation | used as a unit
+~check Three deviations are $7.2$, just over $7$.
+= About $2.9$
+?? abs(7/2.4-2.9)<0.05
+@@frq 1,2 | Multistage | A locker code
+A code is a letter A to D followed by a digit $1$ to $5$.
+(a) [2] How many codes are there?
+~plan Multiply letters by digits.
+>> $4 \times 5$ || Four letters and five digits. || M1
+>> $20$ || Work it out. || A1
+~rule Multiplication principle | $4$ then $5$
+~check Five codes start with each letter.
+= $20$
+?? 4*5==20
+(b) [2] A code is picked at random. What is the probability it starts with A?
+~plan Count the codes that start with A.
+>> $5$ of $20$ start with A || Count them. || M1
+>> $\dfrac14$ || Simplify five twentieths. || A1
+~rule Probability | $5$ of $20$
+~check A is one of four equally common letters.
+= $\dfrac14$
+?? 5/20==0.25
+@@frq 3,4 | Multistage | Free throws
+A player makes a free throw with experimental probability $0.7$.
+(a) [2] About how many are made in $40$ throws?
+~plan Multiply the chance by the throws.
+>> $0.7 \times 40$ || Set up. || M1
+>> $28$ || Work it out. || A1
+~rule Expected number | $40 \times 0.7$
+~check Seven makes in every ten throws matches the player's record.
+= $28$
+?? abs(0.7*40-28)<1e-9
+(b) [2] What is the chance of making two in a row?
+~plan Treat the two throws as independent.
+>> $0.7 \times 0.7$ || Multiply. || M1
+>> $0.49$ || Work it out. || A1
+~rule Two independent events | two throws
+~check It is under one half.
+= $0.49$
+?? abs(0.7**2-0.49)<1e-9
