@@ -1,0 +1,124 @@
+@@mcq 1 | Name the solid
+A solid has $6$ faces, all rectangles. What is it?
+* A rectangular prism :: Three pairs of matching rectangles.
+- A square pyramid :: It has triangular faces. ::: Ignored the shape of faces.
+- A triangular prism :: It has $5$ faces. ::: Miscounted.
+- A hexagonal prism :: It has $8$ faces. ::: Read six as the base.
+~plan Match both the number and the shape of the faces.
+>> Six rectangles make a rectangular prism || Two bases and four sides.
+~rule Counting a prism | $n = 4$
+~check Its base has $4$ sides, giving $4 + 2 = 6$ faces.
+?? 4+2==6
+@@mcq 2 | Missing edge
+A cube has a surface area of $54$ cm². How long is an edge?
+* $3$ cm :: Each face is $9$ cm².
+- $9$ cm :: That is the area of one face. ::: Gave a face.
+- $6$ cm :: A $6$ cm cube has area $216$. ::: Used the face count.
+- $13.5$ cm :: There are six faces. ::: Divided by $4$.
+~plan Find one face, then its side.
+>> $54 \div 6 = 9$ and $3 \times 3 = 9$ || The side of a square of area $9$ is $3$.
+~rule Surface area of a prism | six squares
+~check Six squares of side $3$ cover $54$.
+?? 6*3*3==54
+@@mcq 3 | Faces only
+A square pyramid has base edge $10$ cm and slant height $6$ cm. What is the area of its four triangles?
+* $120$ cm² :: Four faces of $30$.
+- $220$ cm² :: The base was not asked for. ::: Added the base.
+- $240$ cm² :: A triangle is half of base times height. ::: Forgot the half.
+- $30$ cm² :: There are four faces. ::: Gave one face.
+~plan Find one triangle and multiply by four.
+>> $4 \times 30 = 120$ cm² || Each is half of $10$ times $6$.
+~rule Surface area of a pyramid | triangles only
+~check The base distance $40$ times half of $6$ is $120$.
+?? 40*3==120
+@@mcq 4 | Missing height
+A box has volume $90$ cm³ and a base $6$ cm by $5$ cm. What is its height?
+* $3$ cm :: The base is $30$ cm² and $30 \times 3 = 90$.
+- $15$ cm :: Divide by the whole base area. ::: Divided by one edge.
+- $79$ cm :: Volume is a product. ::: Subtracted.
+- $18$ cm :: That divides by the width only. ::: Divided by $5$.
+~plan Divide the volume by the base area.
+>> $90 \div 30 = 3$ cm || The base holds $30$ cubes per layer.
+~rule Prism volume | $B = 30$
+~check Three layers of $30$ make $90$.
+?? 6*5*3==90
+@@frq 1 | On-level | A heptagonal prism
+A prism has a seven-sided base.
+(a) [2] State its numbers of faces and vertices.
+~plan Two bases with seven corners each.
+>> $7 + 2 = 9$ faces || Seven rectangles and two bases. || A1
+>> $2 \times 7 = 14$ vertices || Seven on each base. || A1
+~rule Counting a prism | $n = 7$
+~check There are $21$ edges, and $9 + 14$ is two more than that.
+= $9$ faces, $14$ vertices
+?? 9+14-21==2
+@@frq 2 | On-level | Painting a block
+A block is $12$ cm long, $5$ cm wide and $2$ cm high.
+(a) [3] All faces except the bottom are painted. Find the painted area.
+~plan Take the bottom from the full surface.
+>> $2(60 + 24 + 10) = 188$ || The whole surface first. || M1
+>> $188 - 60$ || Remove the bottom face. || M1
+>> $128$ cm² || What gets paint. || A1
+~rule Surface area of a prism | minus one face
+~check Top $60$, two sides $48$ and two ends $20$ give $128$.
+= $128$ cm²
+?? 188-60==128
+@@frq 3 | On-level | A pyramid from its net
+The net of a square pyramid has a square of side $7$ cm with a triangle of height $6$ cm on each side.
+(a) [3] Find the surface area.
+~plan Add the square and the four triangles of the net.
+>> $7 \times 7 = 49$ || The middle square. || M1
+>> $4 \times \dfrac12 \times 7 \times 6 = 84$ || The four flaps. || M1
+>> $133$ cm² || Total area of the net. || A1
+>> [[geo auto | poly 0,0 7,0 7,7 0,7 | plain 0,0 7,0 3.5,-6 | plain 7,0 7,7 13,3.5 | plain 0,7 7,7 3.5,13 | plain 0,0 0,7 -6,3.5 | dash 3.5,0 3.5,-6 | name 3.5,3.5 7×7 | name 4.7,-2.7 6]] || The triangle height is the slant height.
+~rule Surface area of a pyramid | $b = 7$, $s = 6$
+~check Each flap is $21$, and $49 + 4 \times 21$ is $133$.
+= $133$ cm²
+?? 49+84==133
+@@frq 4 | On-level | Cereal
+A cereal box is $\dfrac14$ m long, $\dfrac15$ m wide and $\dfrac{3}{10}$ m tall.
+(a) [2] Find its volume in m³.
+~plan Multiply the three fractions.
+>> $\dfrac14 \times \dfrac15 \times \dfrac{3}{10}$ || Edges multiplied together. || M1
+>> $\dfrac{3}{200}$ m³ || Tops give $3$, bottoms $200$. || A1
+~rule Multiplying fractions | three edges
+~check In decimals, $0.25 \times 0.2 \times 0.3 = 0.015$.
+= $\dfrac{3}{200}$ m³
+?? abs(0.25*0.2*0.3-3/200)<1e-12
+@@frq 1,2 | Multistage | A prism with square ends
+A prism has square ends of side $3$ cm and is $8$ cm long.
+(a) [2] State its numbers of faces and edges.
+~plan A square end has four sides.
+>> $6$ faces || Two squares and four rectangles. || A1
+>> $12$ edges || Four per end and four joining. || A1
+~rule Counting a prism | $n = 4$
+~check A shoe box has the same counts.
+= $6$, $12$
+?? 4+2==6
+(b) [2] Find its surface area.
+~plan Two squares and four equal rectangles.
+>> $2 \times 9 + 4 \times 24$ || Ends and sides. || M1
+>> $114$ cm² || Add $18$ and $96$. || A1
+~rule Surface area of a prism | ends and sides
+~check Unfolded, the sides form a $12$ by $8$ strip of $96$, plus $18$.
+= $114$ cm²
+?? 18+96==114
+@@frq 3,4 | Multistage | Two containers
+Box P is a $4$ cm cube. Box Q is $8$ cm by $4$ cm by $2$ cm.
+(a) [2] Show that the two boxes have the same volume.
+~plan Work out both products.
+>> $4 \times 4 \times 4 = 64$ || Box P. || M1
+>> $8 \times 4 \times 2 = 64$ so they match || Box Q. || R1
+~rule Prism volume | two boxes
+~check Halving one edge and doubling another keeps the product.
+= $64$ cm³ each
+?? 4**3==8*4*2
+(b) [3] Which box uses less card, and by how much?
+~plan Compare the two surface areas.
+>> P: $6 \times 16 = 96$ || Six equal squares. || M1
+>> Q: $2(32 + 16 + 8) = 112$ || Three pairs. || M1
+>> P by $16$ cm² || Subtract $96$ from $112$. || A1
+~rule Surface area of a prism | compare
+~check The cube is the more compact shape, so it needs less.
+= P, by $16$ cm²
+?? 112-96==16

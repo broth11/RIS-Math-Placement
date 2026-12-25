@@ -61,6 +61,7 @@ UNITS = {
     "d5": ("m6-unit5", 5, "Ratios and Rates"),
     "d6": ("m6-unit6", 6, "Integers and the Coordinate Plane"),
     "d7": ("m6-unit7", 7, "Equations and Inequalities"),
+    "d8": ("m6-unit8", 8, "Surface Area and Volume"),
     "t1": ("m10r-unit1", 1, "Polynomial Functions"),
     "t2": ("m10r-unit2", 2, "Rational Exponents and Radical Functions"),
     "t3": ("m10r-unit3", 3, "Rational Functions"),

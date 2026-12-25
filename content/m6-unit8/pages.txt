@@ -1,0 +1,357 @@
+@@page 1 | Three-dimensional figures | Faces, edges and vertices of prisms and pyramids | | Surface area and volume | C
+A face is a flat surface, an edge is where two faces meet and a vertex is a corner.
+@@mcq Faces
+How many faces does this triangular prism have?
+
+[[geo auto | seg 1.035,-1.623 2.828,1.188 | seg 1.035,-1.623 1.035,3.377 | seg 1.035,3.377 2.828,6.188 | dash 2.828,1.188 -3.864,0.435 | seg 2.828,1.188 2.828,6.188 | seg 2.828,6.188 -3.864,5.435 | seg -3.864,0.435 1.035,-1.623 | seg -3.864,0.435 -3.864,5.435 | seg -3.864,5.435 1.035,3.377]]
+* $5$ :: Two triangles and three rectangles.
+- $3$ :: The two ends are faces too. ::: Counted only the rectangles.
+- $6$ :: That counts the corners. ::: Counted vertices.
+- $9$ :: That counts the line segments. ::: Counted edges.
+~plan Count the two bases, then the sides around them.
+>> $2 + 3 = 5$ faces || Two triangle ends and one rectangle on each side.
+~rule Counting a prism | $n = 3$
+~check A net of this solid has five pieces.
+?? 2+3==5
+@@mcq Edges
+How many edges does a rectangular prism have?
+* $12$ :: Four on the top, four on the bottom and four upright.
+- $6$ :: That is the number of faces. ::: Counted faces.
+- $8$ :: That is the number of corners. ::: Counted vertices.
+- $4$ :: Only the upright edges were counted. ::: Stopped early.
+~plan Count in groups so none is missed.
+>> $4 + 4 + 4 = 12$ || Top, bottom and upright edges.
+~rule Counting a prism | $n = 4$
+~check Three times the four sides of the base is $12$.
+?? 3*4==12
+@@mcq Vertices
+Which solid has exactly $5$ vertices?
+* A square pyramid :: Four corners on the base and one apex.
+- A triangular prism :: It has $6$ vertices. ::: Counted the faces instead.
+- A cube :: It has $8$ vertices. ::: Picked a familiar solid.
+- A triangular pyramid :: It has $4$ vertices. ::: Forgot which base it has.
+~plan Add the corners of the base to any apex or second base.
+>> $4 + 1 = 5$ || A square base and one point on top.
+~rule Counting a pyramid | $n = 4$
+~check The other choices have $6$, $8$ and $4$ corners.
+?? 4+1==5
+@@frq Basic | A pentagonal prism
+The solid is a prism with a five-sided base.
+
+[[geo auto | seg 2.351,-1.359 3.804,0.519 | seg 2.351,-1.359 2.351,3.641 | seg 2.351,3.641 3.804,5.519 | dash 3.804,0.519 0,1.68 | seg 3.804,0.519 3.804,5.519 | seg 3.804,5.519 0,6.68 | dash 0,1.68 -3.804,0.519 | dash 0,1.68 0,6.68 | seg 0,6.68 -3.804,5.519 | seg -3.804,0.519 -2.351,-1.359 | seg -3.804,0.519 -3.804,5.519 | seg -3.804,5.519 -2.351,3.641 | seg -2.351,-1.359 2.351,-1.359 | seg -2.351,-1.359 -2.351,3.641 | seg -2.351,3.641 2.351,3.641]]
+(a) [1] How many faces does it have?
+~plan Two bases plus one face for each side of the base.
+>> $5 + 2 = 7$ || Five rectangles and two pentagons. || A1
+~rule Counting a prism | $n = 5$
+~check Its net would have seven pieces.
+= $7$
+?? 5+2==7
+(b) [1] How many vertices does it have?
+~plan Each base has its own corners.
+>> $2 \times 5 = 10$ || Five on top and five underneath. || A1
+~rule Counting a prism | $n = 5$
+~check Every corner of one pentagon joins one corner of the other.
+= $10$
+?? 2*5==10
+@@frq On-level | A hexagonal pyramid
+The solid is a pyramid with a six-sided base.
+
+[[geo auto | seg 2,-1.455 4,0 | seg 2,-1.455 0,6 | dash 4,0 2,1.455 | seg 4,0 0,6 | dash 2,1.455 -2,1.455 | dash 2,1.455 0,6 | dash -2,1.455 -4,0 | dash -2,1.455 0,6 | seg -4,0 -2,-1.455 | seg -4,0 0,6 | seg -2,-1.455 2,-1.455 | seg -2,-1.455 0,6]]
+(a) [2] State the number of faces and the number of vertices.
+~plan A pyramid has one base and one apex.
+>> $6 + 1 = 7$ faces || Six triangles and the hexagon. || A1
+>> $6 + 1 = 7$ vertices || Six base corners and the apex. || A1
+~rule Counting a pyramid | $n = 6$
+~check Faces and vertices always match on a pyramid.
+= $7$ faces, $7$ vertices
+?? 6+1==7
+(b) [1] State the number of edges.
+~plan Count the base edges and the slanting edges.
+>> $6 + 6 = 12$ || Six around the base and six up to the apex. || A1
+~rule Counting a pyramid | $n = 6$
+~check Twice the six sides of the base is $12$.
+= $12$
+?? 2*6==12
+@@frq Advanced | Work backwards
+A prism has $18$ edges.
+(a) [2] How many sides does its base have?
+~plan A prism has three edges for each side of the base.
+>> $3n = 18$ || Let $n$ be the number of sides of the base. || M1
+>> $n = 6$ || Divide both sides by $3$. || A1
+~rule Counting a prism | edges $= 3n$
+~check A six-sided prism has $6$ top, $6$ bottom and $6$ upright edges.
+= $6$
+?? 3*6==18
+(b) [2] How many faces and vertices does it have?
+~plan Use the number of sides just found.
+>> $6 + 2 = 8$ faces || Six rectangles and two hexagons. || A1
+>> $2 \times 6 = 12$ vertices || Six corners on each base. || A1
+~rule Counting a prism | $n = 6$
+~check Faces plus vertices is $20$, two more than the $18$ edges.
+= $8$ faces, $12$ vertices
+?? 8+12-18==2
+@@page 2 | Surface area of prisms | Surface area of rectangular and triangular prisms | | Surface area and volume | C
+Surface area is the total area of every face. A net shows them all flat.
+@@mcq Cube
+A cube has edges of $4$ cm. What is its surface area?
+* $96$ cm² :: Six squares of $16$ cm² each.
+- $64$ cm² :: That is the space inside. ::: Found the volume.
+- $16$ cm² :: That is one face only. ::: Stopped at one face.
+- $24$ cm² :: A square's area is side times side. ::: Multiplied $6$ by $4$.
+~plan All six faces of a cube match.
+>> $6 \times 4 \times 4 = 96$ cm² || Six equal square faces.
+~rule Surface area of a prism | six squares
+~check Three pairs of $16$ cm² faces give $96$.
+?? 6*4*4==96
+@@mcq Box
+What is the surface area of this box?
+
+[[solid box 5 3 2 | w 5 cm | d 3 cm | h 2 cm]]
+* $62$ cm² :: Each of the three pairs of faces is counted twice.
+- $31$ cm² :: Every face has a matching one opposite. ::: Counted three faces only.
+- $30$ cm² :: That is the space inside. ::: Found the volume.
+- $40$ cm² :: The top and bottom are still missing. ::: Left out a pair.
+~plan Find the three different faces, then double.
+>> $2(15 + 10 + 6) = 62$ cm² || Top, front and side, each twice.
+~rule Surface area of a prism | three pairs
+~check The four walls give $32$ and the two lids $30$, making $62$.
+?? 2*(15+10+6)==62
+@@mcq Largest face
+A box measures $10$ cm by $4$ cm by $3$ cm. What is the area of its largest face?
+* $40$ cm² :: The two longest edges make the biggest rectangle.
+- $12$ cm² :: That is the smallest face. ::: Used the two shortest edges.
+- $30$ cm² :: A longer pair of edges exists. ::: Skipped a pair.
+- $120$ cm² :: That is the space inside. ::: Found the volume.
+~plan Pair up the two longest edges.
+>> $10 \times 4 = 40$ cm² || These edges are longer than $3$ cm.
+~rule Area of a rectangle | $10$ by $4$
+~check The other faces are $30$ and $12$, both smaller.
+?? max(40,30,12)==40
+@@frq Basic | A box
+Find the surface area of the box.
+
+[[solid box 8 5 3 | w 8 cm | d 5 cm | h 3 cm]]
+(a) [3] Give your answer in cm².
+~plan Work out three different rectangles and double the sum.
+>> $40 + 24 + 15 = 79$ || Areas of the top, front and side. || M1
+>> $2 \times 79 = 158$ || Each face has a partner. || M1
+>> $158$ cm² || State the units. || A1
+>> [[geo auto | plain 0,0 8,0 8,3 0,3 | name 4,1.5 24 | plain 0,3 8,3 8,8 0,8 | name 4,5.5 40 | plain 0,8 8,8 8,11 0,11 | name 4,9.5 24 | plain 0,11 8,11 8,16 0,16 | name 4,13.5 40 | plain -3,3 0,3 0,8 -3,8 | name -1.5,5.5 15 | plain 8,3 11,3 11,8 8,8 | name 9.5,5.5 15]] || The net shows all six rectangles and their areas.
+~rule Surface area of a prism | pairs of faces
+~check Adding the six numbers on the net also gives $158$.
+= $158$ cm²
+?? 2*(40+24+15)==158
+@@frq On-level | A triangular prism
+A prism is $10$ cm long. Its ends are right triangles with sides $3$ cm, $4$ cm and $5$ cm, with the right angle between the $3$ cm and $4$ cm sides.
+(a) [1] Find the area of one triangular end.
+~plan The two short sides are the base and height.
+>> $\dfrac12 \times 3 \times 4 = 6$ cm² || Half of a $3$ by $4$ rectangle. || A1
+>> [[geo auto | poly 0,0 4,0 0,3 | rt 4,0 0,0 0,3 | side 0,0 4,0 4 | side 0,3 0,0 3 | side 4,0 0,3 5]] || One end of the prism.
+~rule Area of a triangle | $b = 4$, $h = 3$
+~check Two of these triangles make a $12$ cm² rectangle.
+= $6$ cm²
+?? 3*4/2==6
+(b) [2] Find the total surface area.
+~plan There are two triangles and three rectangles.
+>> $(3 + 4 + 5) \times 10 = 120$ || Each rectangle is $10$ cm long and as wide as one side. || M1
+>> $120 + 2 \times 6 = 132$ cm² || Add both ends. || A1
+~rule Surface area of a prism | ends plus sides
+~check The rectangles $30$, $40$, $50$ and two $6$s total $132$.
+= $132$ cm²
+?? 30+40+50+6+6==132
+@@frq Advanced | An open box
+An open box with no lid is $30$ cm long, $20$ cm wide and $10$ cm high.
+(a) [2] Find the area of cardboard needed.
+~plan Count the base once and each wall, but not the top.
+>> $30 \times 20 + 2(30 \times 10) + 2(20 \times 10)$ || One base and two pairs of walls. || M1
+>> $600 + 600 + 400 = 1600$ cm² || Total the parts. || A1
+~rule Surface area of a prism | without the top
+~check A closed box would be $2200$, which is $600$ more for the lid.
+= $1600$ cm²
+?? 600+600+400==1600
+(b) [2] Cardboard costs $0.002$ dollars per cm². Find the cost of $50$ boxes.
+~plan Cost one box, then multiply by the number of boxes.
+>> $1600 \times 0.002 = 3.20$ dollars || Price times area for a single box. || M1
+>> $50 \times 3.20 = 160$ dollars || Fifty boxes. || A1
+~rule Multiplying decimals | $1600 \times 0.002$
+~check $80\,000$ cm² at $0.002$ is also $160$.
+= $160$ dollars
+?? abs(50*1600*0.002-160)<1e-9
+@@page 3 | Surface area of pyramids | Surface area of square pyramids | | Surface area and volume | C
+A square pyramid is a square base and four matching triangles. The slant height is measured up the middle of a triangle.
+@@mcq Total
+A square pyramid has base edge $6$ cm and slant height $5$ cm. What is its surface area?
+
+[[solid pyr 6 4 | w 6 cm | s 5 cm]]
+* $96$ cm² :: The base is $36$ and the four triangles are $15$ each.
+- $60$ cm² :: The bottom square is a face too. ::: Left out the base.
+- $156$ cm² :: A triangle is half of base times height. ::: Forgot the half.
+- $51$ cm² :: There are four triangles. ::: Counted one triangle.
+~plan Add the square to four triangles.
+>> $36 + 4 \times \dfrac12 \times 6 \times 5 = 96$ cm² || Base plus four faces.
+~rule Surface area of a pyramid | $b = 6$, $s = 5$
+~check The net is a $36$ square with four $15$ triangles.
+?? 36+4*15==96
+@@mcq One face
+One triangular face of a pyramid has base $8$ cm and slant height $10$ cm. What is its area?
+* $40$ cm² :: Half of $8$ times $10$.
+- $80$ cm² :: That is the whole rectangle. ::: Forgot the half.
+- $18$ cm² :: Area uses a product. ::: Added.
+- $32$ cm² :: That is the distance round the base square. ::: Used four edges.
+~plan A face is a triangle with the slant height as its height.
+>> $\dfrac12 \times 8 \times 10 = 40$ cm² || Halve base times height.
+~rule Area of a triangle | $b = 8$, $h = 10$
+~check Two faces like this make an $80$ cm² rectangle.
+?? 8*10/2==40
+@@mcq Faces
+Which faces make up a square pyramid?
+* One square and four triangles :: One base, and a triangle on each of its sides.
+- Two squares and four rectangles :: That is a rectangular prism. ::: Mixed up prism and pyramid.
+- One square and three triangles :: A square has four sides. ::: Missed a side.
+- Five triangles :: The base is a square. ::: Treated the base as a triangle.
+~plan Start at the base and look at each of its edges.
+>> One square and four triangles || Each edge of the square carries one triangle.
+~rule Counting a pyramid | $n = 4$
+~check That makes five faces, matching four sides plus the base.
+?? 4+1==5
+@@frq Basic | A square pyramid
+A square pyramid has base edge $10$ m and slant height $13$ m.
+
+[[solid pyr 10 12 | w 10 m | s 13 m]]
+(a) [1] Find the area of one triangular face.
+~plan Base edge and slant height give a triangle's area.
+>> $\dfrac12 \times 10 \times 13 = 65$ m² || Half of base times height. || A1
+~rule Area of a triangle | $b = 10$, $h = 13$
+~check $130$ halved is $65$.
+= $65$ m²
+?? 10*13/2==65
+(b) [2] Find the total surface area.
+~plan Four triangles plus the square.
+>> $4 \times 65 + 10 \times 10$ || The faces and the base. || M1
+>> $260 + 100 = 360$ m² || Add them. || A1
+>> [[geo auto | poly 0,0 10,0 10,10 0,10 | plain 0,0 10,0 5.0,-13 | plain 10,0 10,10 23,5.0 | plain 0,10 10,10 5.0,23 | plain 0,0 0,10 -13,5.0 | dash 5.0,0 5.0,-13 | name 5.0,5.0 10×10 | name 6.2,-5.85 13]] || The net: one square and four equal triangles.
+~rule Surface area of a pyramid | $b = 10$
+~check Ten times thirteen doubled is $260$, plus the $100$ base.
+= $360$ m²
+?? 4*65+100==360
+@@frq On-level | Side faces
+A square pyramid has base edge $5$ cm and slant height $9$ cm.
+
+[[solid pyr 5 8.646 | w 5 cm | s 9 cm]]
+(a) [2] Find the lateral area, the area of the four triangles only.
+~plan Leave the base out.
+>> $4 \times \dfrac12 \times 5 \times 9$ || Four matching faces. || M1
+>> $90$ cm² || Work out the product. || A1
+~rule Surface area of a pyramid | triangles only
+~check The distance round the base, $20$, times half the slant $4.5$ is $90$.
+= $90$ cm²
+?? 4*5*9/2==90
+(b) [1] Find the total surface area.
+~plan Add the base to the lateral area.
+>> $90 + 25 = 115$ cm² || The square adds $25$. || A1
+~rule Surface area of a pyramid | add the base
+~check Taking the base away from $115$ returns $90$.
+= $115$ cm²
+?? 90+25==115
+@@frq Advanced | A tent
+A tent is a square pyramid with no floor. The base edge is $2.4$ m and the slant height is $2$ m.
+(a) [2] Find the area of fabric needed.
+~plan Only the four triangles use fabric.
+>> $4 \times \dfrac12 \times 2.4 \times 2$ || No floor, so no square. || M1
+>> $9.6$ m² || Each face is $2.4$ m². || A1
+~rule Surface area of a pyramid | triangles only
+~check Four lots of $2.4$ is $9.6$.
+= $9.6$ m²
+?? abs(4*2.4-9.6)<1e-9
+(b) [2] Fabric costs $6$ dollars per square metre. Find the cost.
+~plan Multiply the area by the price.
+>> $9.6 \times 6$ || Price for every square metre. || M1
+>> $57.60$ dollars || Write it as money. || A1
+~rule Unit rate | dollars per m²
+~check Ten square metres would be $60$, a little more.
+= $57.60$ dollars
+?? abs(9.6*6-57.6)<1e-9
+@@page 4 | Volume of rectangular prisms | Volume, including fraction edge lengths | | Surface area and volume | C
+Volume is the space inside, measured in cubic units.
+@@mcq Volume
+What is the volume of this box?
+
+[[solid box 5 4 3 | w 5 cm | d 4 cm | h 3 cm]]
+* $60$ cm³ :: Multiply the three edges.
+- $12$ cm³ :: Volume multiplies the edges. ::: Added.
+- $94$ cm³ :: That is the area of the faces. ::: Found surface area.
+- $23$ cm³ :: All three edges must be multiplied. ::: Multiplied two and added.
+~plan Multiply length, width and height.
+>> $5 \times 4 \times 3 = 60$ cm³ || Layers of $20$ cubes, three high.
+~rule Prism volume | $B = 20$, $h = 3$
+~check Sixty unit cubes would fill it exactly.
+?? 5*4*3==60
+@@mcq Fraction edge
+A box measures $2\dfrac12$ cm by $4$ cm by $3$ cm. What is its volume?
+* $30$ cm³ :: $\dfrac52 \times 4 \times 3$ is $30$.
+- $24$ cm³ :: The half centimetre still counts. ::: Dropped the fraction.
+- $9\dfrac12$ cm³ :: Multiply the edges. ::: Added.
+- $36$ cm³ :: The first edge is less than $3$ cm. ::: Rounded up.
+~plan Change the mixed number to a fraction, then multiply.
+>> $\dfrac52 \times 4 \times 3 = 30$ cm³ || Five halves of the $12$ cm² end.
+~rule Prism volume | edge $\dfrac52$
+~check It lies between $24$ and $36$, the volumes for $2$ cm and $3$ cm.
+?? 5/2*4*3==30
+@@mcq Small cubes
+How many cubes with edge $\dfrac12$ cm fill a box $2$ cm by $1$ cm by $1$ cm?
+* $16$ :: Four fit along the long edge and two along each other edge.
+- $4$ :: Cubes are needed in all three directions. ::: Counted one direction.
+- $8$ :: Check the long edge again. ::: Treated it as a $1$ cm cube.
+- $2$ :: That is the volume in cm³. ::: Gave the volume.
+~plan Count how many small cubes fit along each edge.
+>> $4 \times 2 \times 2 = 16$ || Two small cubes to each centimetre.
+~rule Dividing fractions | $2 \div \dfrac12$
+~check Each small cube is $\dfrac18$ cm³ and sixteen make $2$ cm³.
+?? abs(16*(0.5**3)-2)<1e-9
+@@frq Basic | Volume
+A container is $7$ cm long, $2.5$ cm wide and $4$ cm high.
+
+[[solid box 7 2.5 4 | w 7 cm | d 2.5 cm | h 4 cm]]
+(a) [2] Find its volume.
+~plan The volume is the product of the edges.
+>> $7 \times 2.5 \times 4$ || Length, width and height. || M1
+>> $70$ cm³ || Do $2.5 \times 4 = 10$ first. || A1
+~rule Prism volume | $7$, $2.5$, $4$
+~check Ten layers of $7$ is $70$.
+= $70$ cm³
+?? 7*2.5*4==70
+@@frq On-level | An aquarium
+An aquarium is $60$ cm long, $30$ cm wide and $40$ cm high.
+(a) [2] Find its volume in cm³.
+~plan Multiply the three edges.
+>> $60 \times 30 \times 40$ || Edges in the same units. || M1
+>> $72\,000$ cm³ || Six by three by four, with three zeros. || A1
+~rule Prism volume | $B = 1800$, $h = 40$
+~check The floor is $1800$ cm² and forty layers give $72\,000$.
+= $72\,000$ cm³
+?? 60*30*40==72000
+(b) [1] One litre is $1000$ cm³. How many litres does it hold?
+~plan Change the unit by dividing.
+>> $72000 \div 1000 = 72$ L || Count the thousands. || A1
+~rule Conversion factor | $1000$ cm³ per litre
+~check $72$ litres of $1000$ cm³ rebuild $72\,000$.
+= $72$ L
+?? 72000/1000==72
+@@frq Advanced | Filling a case
+A case is $1\dfrac12$ m long, $\dfrac34$ m wide and $2$ m high.
+(a) [2] Find its volume.
+~plan Multiply, writing the mixed number as a fraction.
+>> $\dfrac32 \times \dfrac34 \times 2$ || Length, width, height. || M1
+>> $\dfrac94$ m³ || Multiply the tops and bottoms. || A1
+~rule Multiplying fractions | $\dfrac32$, $\dfrac34$
+~check $1.5 \times 0.75 \times 2$ is $2.25$.
+= $\dfrac94$ m³
+?? abs(1.5*0.75*2-9/4)<1e-9
+(b) [2] How many cubes with edge $\dfrac14$ m fit inside it?
+~plan Count the cubes along each edge.
+>> $6 \times 3 \times 8$ || Quarter metres along length, width and height. || M1
+>> $144$ cubes || Multiply the counts. || A1
+~rule Dividing fractions | edge $\div \dfrac14$
+~check Each cube is $\dfrac{1}{64}$ m³ and $144$ of them make $\dfrac94$.
+= $144$
+?? abs(144/64-9/4)<1e-9

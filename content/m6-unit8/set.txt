@@ -1,0 +1,127 @@
+@@mcq 1 | Counting
+How many edges does a triangular prism have?
+* $9$ :: Three on each end and three joining them.
+- $6$ :: That is the number of corners. ::: Counted vertices.
+- $5$ :: That is the number of faces. ::: Counted faces.
+- $12$ :: That fits a rectangular prism. ::: Used a four-sided base.
+~plan Count each end and then the joining edges.
+>> $3 + 3 + 3 = 9$ || Two triangles and three joins.
+~rule Counting a prism | $n = 3$
+~check Three times the three sides is $9$.
+?? 3*3==9
+@@mcq 2 | Box
+A box is $6$ cm by $2$ cm by $2$ cm. What is its surface area?
+* $56$ cm² :: Two ends of $4$ and four sides of $12$.
+- $24$ cm² :: That is the space inside. ::: Found volume.
+- $28$ cm² :: Every face has a partner. ::: Halved the total.
+- $52$ cm² :: Both square ends are needed. ::: Missed an end.
+~plan Sort the faces into ends and sides.
+>> $2 \times 4 + 4 \times 12 = 56$ cm² || Two squares and four rectangles.
+~rule Surface area of a prism | ends and sides
+~check Half the total is $28 = 12 + 12 + 4$.
+?? 2*4+4*12==56
+@@mcq 3 | Pyramid
+A square pyramid has base edge $4$ cm and slant height $7$ cm. What is its surface area?
+* $72$ cm² :: A $16$ base and four faces of $14$.
+- $56$ cm² :: The base is missing. ::: Left out the base.
+- $128$ cm² :: A triangle is half of base times height. ::: Forgot the half.
+- $30$ cm² :: Four faces are needed. ::: Counted one face.
+~plan Square first, then four triangles.
+>> $16 + 4 \times 14 = 72$ cm² || Each face is half of $4$ times $7$.
+~rule Surface area of a pyramid | $b = 4$, $s = 7$
+~check The faces total $56$ and the base adds $16$.
+?? 16+56==72
+@@mcq 4 | Volume
+A box is $8$ cm by $3$ cm by $\dfrac12$ cm. What is its volume?
+* $12$ cm³ :: Half of $24$.
+- $24$ cm³ :: The height is half a centimetre. ::: Ignored the height.
+- $48$ cm³ :: Multiplying by $\dfrac12$ halves. ::: Divided by the fraction.
+- $11\dfrac12$ cm³ :: Multiply the edges. ::: Added.
+~plan Multiply the base area by the height.
+>> $24 \times \dfrac12 = 12$ cm³ || Base $24$, height one half.
+~rule Prism volume | $B = 24$
+~check Two of these stacked make a $1$ cm high box of $24$.
+?? 24*0.5==12
+@@frq 1 | On-level | An octagonal pyramid
+A pyramid has an eight-sided base.
+(a) [2] State its numbers of faces and edges.
+~plan Use the number of sides of the base.
+>> $8 + 1 = 9$ faces || Eight triangles and the base. || A1
+>> $2 \times 8 = 16$ edges || Eight round the base and eight slanting. || A1
+~rule Counting a pyramid | $n = 8$
+~check Faces plus $9$ corners is $18$, two above the $16$ edges.
+= $9$ faces, $16$ edges
+?? 9+9-16==2
+@@frq 2 | On-level | A gift box
+Find the area of paper needed to cover the box exactly.
+
+[[solid box 9 6 4 | w 9 cm | d 6 cm | h 4 cm]]
+(a) [3] Give your answer in cm².
+~plan Three different faces, each twice.
+>> $54 + 36 + 24 = 114$ || Top, front and side. || M1
+>> $2 \times 114 = 228$ || Opposite faces match. || M1
+>> $228$ cm² || Include the unit. || A1
+~rule Surface area of a prism | three pairs
+~check The four walls are $120$ and the two $9$ by $6$ faces are $108$.
+= $228$ cm²
+?? 2*(54+36+24)==228
+@@frq 3 | On-level | A paperweight
+A square pyramid has base edge $8$ cm and slant height $5$ cm.
+
+[[solid pyr 8 3 | w 8 cm | s 5 cm]]
+(a) [3] Find its surface area.
+~plan Base and four triangles.
+>> $8 \times 8 = 64$ || The square base. || M1
+>> $4 \times \dfrac12 \times 8 \times 5 = 80$ || The four faces. || M1
+>> $144$ cm² || Add the two parts. || A1
+~rule Surface area of a pyramid | $b = 8$, $s = 5$
+~check Each face is $20$, so $64 + 20 + 20 + 20 + 20$ is $144$.
+= $144$ cm²
+?? 64+80==144
+@@frq 4 | On-level | A planter
+A planter is $1.2$ m long, $0.5$ m wide and $0.4$ m deep.
+(a) [2] Find the volume of soil that fills it.
+~plan Multiply the three edges.
+>> $1.2 \times 0.5 \times 0.4$ || Length, width, depth. || M1
+>> $0.24$ m³ || Half of $1.2$ is $0.6$, then times $0.4$. || A1
+~rule Prism volume | $B = 0.6$
+~check In centimetres it is $240\,000$ cm³, which is $0.24$ m³.
+= $0.24$ m³
+?? abs(1.2*0.5*0.4-0.24)<1e-9
+@@frq 1,2 | Multistage | A cube
+A solid has $6$ square faces with edges of $5$ cm.
+(a) [2] Name the solid and state its number of edges.
+~plan Six equal squares fit only one solid.
+>> A cube || All faces are matching squares. || A1
+>> $12$ edges || Four on top, four below, four upright. || A1
+~rule Counting a prism | $n = 4$
+~check Each of the $6$ faces has $4$ sides and each edge is shared by two.
+= cube, $12$
+?? 6*4/2==12
+(b) [2] Find its surface area.
+~plan Six equal faces.
+>> $6 \times 25$ || Area of one face is $25$. || M1
+>> $150$ cm² || Total for all faces. || A1
+~rule Surface area of a prism | six squares
+~check Three pairs of $50$ cm² make $150$.
+= $150$ cm²
+?? 6*25==150
+@@frq 3,4 | Multistage | A block and a point
+A block is a cube with edge $6$ cm. A square pyramid with base edge $6$ cm and slant height $4$ cm sits on top of it.
+(a) [2] Find the volume of the cube.
+~plan A cube multiplies one edge three times.
+>> $6 \times 6 \times 6$ || Three equal edges. || M1
+>> $216$ cm³ || Thirty six layers of six. || A1
+~rule Prism volume | $B = 36$, $h = 6$
+~check The base holds $36$ cubes and there are six layers.
+= $216$ cm³
+?? 6**3==216
+(b) [3] Find the area of the outside of the whole solid, including the bottom.
+~plan The top of the cube and the pyramid base are hidden.
+>> $5 \times 36 = 180$ || Five cube faces still show. || M1
+>> $4 \times \dfrac12 \times 6 \times 4 = 48$ || Four triangles on top. || M1
+>> $228$ cm² || Add the visible parts. || A1
+~rule Surface area of a pyramid | triangles only
+~check A cube is $216$; swapping its $36$ top for $48$ gives $228$.
+= $228$ cm²
+?? 180+48==228

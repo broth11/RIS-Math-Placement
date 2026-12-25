@@ -551,3 +551,5 @@ Opposite numbers | the opposite of $a$ is $-a$, the same distance from $0$ on th
 Independent and dependent variables | the independent variable is the one you choose; the dependent variable is set by it | Once the first is picked, the equation leaves only one value for the second.
 Inequality words | more than $>$, less than $<$, at least $\ge$, at most or no more than $\le$ | The words say which side of the limit is allowed and whether the limit counts.
 Graphing an inequality | an open dot for $<$ or $>$, a filled dot for $\le$ or $\ge$, then shade the values that work | The dot shows whether the boundary is a solution and the shading shows the others.
+Counting a prism | a prism with an $n$-sided base has $n + 2$ faces, $3n$ edges and $2n$ vertices | There are two bases with $n$ sides each, joined by $n$ upright edges and $n$ side faces.
+Counting a pyramid | a pyramid with an $n$-sided base has $n + 1$ faces, $2n$ edges and $n + 1$ vertices | One base, plus one side face, one base edge and one slanting edge for each side, meeting at the apex.
