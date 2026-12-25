@@ -1,0 +1,288 @@
+@@mcq 1 | Common mistake
+What does the graph of $y = \dfrac{x^2 - x}{x}$ have at $x = 0$?
+* A hole at $(0, -1)$ :: The factor $x$ cancels, leaving $x - 1$.
+- A vertical asymptote :: The factor cancels. ::: Assumed any zero of the bottom makes an asymptote.
+- A point at $(0, -1)$ :: The value is not defined there. ::: Forgot the excluded value.
+- An $x$-intercept :: The function has no value at $0$. ::: Set the top to zero.
+~plan Cancel the common factor before judging the point.
+>> $\dfrac{x(x - 1)}{x} = x - 1$, $x \neq 0$ || Factor out $x$.
+~rule Hole in a graph | the factor $x$
+>> Height $0 - 1 = -1$ || Use the simplified form.
+~rule Height of a hole | $x = 0$
+~check Near zero the values are close to $-1$.
+?? limit((x**2-x)/x,x,0)==-1
+@@mcq 2 | Conclusion
+What is the oblique asymptote of $y = \dfrac{x^2 - 7}{x + 3}$?
+* $y = x - 3$ :: The division gives $x - 3$ with remainder $2$.
+- $y = x + 3$ :: Watch the sign of the second term. ::: Copied the sign from the divisor.
+- $y = x$ :: The quotient has a constant term. ::: Stopped after the first step.
+- $y = x - 7$ :: Do not take the constant from the top. ::: Read the constant from the numerator.
+~plan Divide the top by the bottom.
+>> $x^2 - 7 = (x + 3)(x - 3) + 2$ || Use the difference of squares.
+~rule Division statement | divisor $x + 3$
+~check Putting zero into each side, both give $-7$.
+?? expand((x+3)*(x-3)+2)==x**2-7
+@@mcq 3 | Definition
+What is the least common denominator of $\dfrac{1}{2x}$ and $\dfrac{1}{x^2}$?
+* $2x^2$ :: It contains $2$ and $x$ twice.
+- $2x^3$ :: A shared $x$ is counted only once per highest power. ::: Multiplied the two bottoms.
+- $x^2$ :: It must also be divisible by $2$. ::: Forgot the number.
+- $2x$ :: It is not divisible by $x^2$. ::: Took the smaller power.
+~plan Take the highest power of each factor.
+>> $2$ and $x^2$ || Factor each bottom.
+~rule Least common denominator | product $2x^2$
+~check Both $2x$ and $x^2$ divide $2x^2$ exactly.
+?? cancel(2*x**2/(2*x))==x and cancel(2*x**2/x**2)==2
+@@mcq 4 | First step
+What are the solutions of $\dfrac{8}{x} = \dfrac{x}{2}$?
+* $x = 4$ or $x = -4$ :: Cross multiply to $x^2 = 16$.
+- $x = 4$ only :: A square has two roots. ::: Lost the negative root.
+- $x = 16$ :: The equation is $x^2 = 16$. ::: Stopped before taking roots.
+- $x = 8$ :: Cross multiply first. ::: Matched the tops.
+~plan Cross multiply, then solve.
+>> $16 = x^2$ || Cross multiply.
+~rule Cross multiplication | $8 \cdot 2 = x \cdot x$
+>> $x = \pm 4$ || Both square roots.
+~rule Square roots of a number | $x^2 = 16$
+~check Putting in $-4$ gives $-2$ on each side.
+?? sorted(solve(8/x-x/2,x))==[-4,4]
+@@mcq 5 | Key idea
+The average cost of $n$ items is $C(n) = \dfrac{600 + 5n}{n}$ dollars. For which $n$ is the average cost $8$ dollars?
+* $200$ :: Solve $600 + 5n = 8n$.
+- $120$ :: The $5n$ must be included. ::: Divided the fixed cost by $5$.
+- $75$ :: Subtract $5n$ from $8n$. ::: Divided $600$ by $8$.
+- $46$ :: Clear the fraction first. ::: Guessed from the numbers.
+~plan Set the average equal to the target and clear the fraction.
+>> $600 + 5n = 8n$, so $n = 200$ || Multiply by $n$, then solve.
+~rule Balancing an equation | times $n$
+~check Two hundred items cost $1600$ in all, which is $8$ each.
+?? (600+5*200)/200==8
+@@mcq 6 | Conclusion
+Which line is a vertical asymptote of $y = \dfrac{x}{\ln x}$?
+* $x = 1$ :: $\ln 1 = 0$ and the top is $1$ there.
+- $x = 0$ :: The values head to $0$ there. ::: Used the edge of the domain.
+- $y = 1$ :: The graph has no level asymptote at $1$. ::: Wrote a horizontal line.
+- $x = e$ :: There $\ln x = 1$, which is not zero. ::: Used the zero of $\ln x - 1$.
+~plan Find where the bottom is zero but the top is not.
+>> $\ln x = 0$ at $x = 1$ || Solve the bottom.
+~rule Vertical asymptote | $\ln x = 0$
+>> [[plot 0 6 -8 10 | fn x/ln(x) | va 1]]
+~check Just right of $1$ the values are huge.
+?? limit(x/log(x),x,1,'+')==oo
+@@frq 1 | On-level | A hidden hole
+Let $f(x) = \dfrac{2x^2 - 8}{x^2 - x - 6}$.
+(a) [3] Simplify $f(x)$ and find the coordinates of the hole.
+~plan Factor top and bottom.
+>> $f(x) = \dfrac{2(x - 2)(x + 2)}{(x - 3)(x + 2)}$ || Factor each. || M1
+~rule Difference of squares | $x^2 - 4$
+>> $= \dfrac{2(x - 2)}{x - 3}$ for $x \neq -2$ || Cancel $x + 2$. || A1
+~rule Cancelling a common factor | $x + 2$
+>> Hole at $\left(-2, \dfrac85\right)$ || Substitute $x = -2$. || A1
+~rule Height of a hole | use the short form
+~check The value at $-2.01$ is close to $1.6$.
+= $\left(-2, \dfrac85\right)$
+?? limit((2*x**2-8)/(x**2-x-6),x,-2)==R(8,5)
+(b) [4] Find the asymptotes and intercepts.
+~plan Work from the simplified function.
+>> $x = 3$ || The bottom is zero. || A1
+~rule Vertical asymptote | $x - 3$
+>> $y = 2$ || Leading coefficients. || A1
+~rule End behavior of a rational function | ratio $2$ to $1$
+>> $(2, 0)$ || The top is zero. || A1
+>> $\left(0, \dfrac43\right)$ || Put $x = 0$. || A1
+>> [[plot -8 12 -8 12 | fn 2(x-2)/(x-3) | va 3 | ha 2 | open -2,1.6]]
+~check The original at zero is $-8 \div -6$, matching.
+= $x = 3$, $y = 2$, $(2, 0)$, $\left(0, \dfrac43\right)$
+?? ((2*x**2-8)/(x**2-x-6)).subs(x,0)==R(4,3)
+@@frq 2 | On-level | Build the function
+The graph of $g$ has the vertical asymptote $x = 3$ and the oblique asymptote $y = 2x + 1$. Also $g(4) = 13$, and $g(x) = 2x + 1 + \dfrac{r}{x - 3}$.
+(a) [2] Find $r$.
+~plan Use the point to find the missing number.
+>> $13 = 9 + \dfrac{r}{4 - 3}$ || Substitute $x = 4$. || M1
+>> $r = 4$ || Take $9$ from both sides. || A1
+~skip rule: substituting a known point needs no rule
+~check The line has height $9$ at $4$, and $4$ more gives $13$.
+= $r = 4$
+?? 2*4+1+4==13
+(b) [2] Write $g(x)$ as a single fraction.
+~plan Use $x - 3$ as the common bottom.
+>> $g(x) = \dfrac{(2x + 1)(x - 3) + 4}{x - 3}$ || Combine the parts. || M1
+~rule Equivalent fractions | factor $x - 3$
+>> $g(x) = \dfrac{2x^2 - 5x + 1}{x - 3}$ || Expand and collect. || A1
+~check At $x = 4$ the top is $13$ and the bottom is $1$.
+= $\dfrac{2x^2 - 5x + 1}{x - 3}$
+?? cancel(2*x+1+4/(x-3)-(2*x**2-5*x+1)/(x-3))==0
+(c) [3] Find the $y$-intercept and solve $g(x) = 0$.
+~plan Substitute zero, then solve the top.
+>> $g(0) = -\dfrac13$ || Put $x = 0$. || A1
+>> $2x^2 - 5x + 1 = 0$ || Set the top to zero. || M1
+~rule Zero of a fraction | numerator only
+>> $x = \dfrac{5 \pm \sqrt{17}}{4}$ || Use the quadratic formula. || A1
+~rule Quadratic formula | $a = 2$, $b = -5$, $c = 1$
+>> [[plot -4 8 -8 24 | fn (2x^2-5x+1)/(x-3) | fd 2x+1 | va 3]]
+~check The two zeros are about $0.22$ and $2.28$, both below $3$.
+= $-\dfrac13$; $x = \dfrac{5 \pm \sqrt{17}}{4}$
+?? all(simplify((2*v**2-5*v+1))==0 for v in [(5+sqrt(17))/4,(5-sqrt(17))/4])
+@@frq 3 | On-level | Sum and quotient
+Simplify fully.
+(a) [3] $\dfrac{x}{x + 2} + \dfrac{2}{x - 2}$
+~plan The bottoms have no common factor.
+>> $\dfrac{x(x - 2) + 2(x + 2)}{(x + 2)(x - 2)}$ || Common denominator. || M1
+~rule Equivalent fractions | factors $x - 2$ and $x + 2$
+>> $= \dfrac{x^2 - 2x + 2x + 4}{x^2 - 4}$ || Multiply out both brackets. || M1
+~rule Adding fractions | same bottom
+>> $= \dfrac{x^2 + 4}{x^2 - 4}$ || Collect the terms. || A1
+~check Adding the starting fractions at $3$ gives thirteen fifths.
+= $\dfrac{x^2 + 4}{x^2 - 4}$
+?? cancel(x/(x+2)+2/(x-2)-(x**2+4)/(x**2-4))==0
+(b) [3] $\dfrac{x^2 - 16}{x + 5} \div \dfrac{x - 4}{x^2 + 5x}$
+~plan Flip the divisor and factor.
+>> $\dfrac{(x - 4)(x + 4)}{x + 5} \cdot \dfrac{x(x + 5)}{x - 4}$ || Invert and factor. || M1
+~rule Dividing fractions | multiply by the reciprocal
+>> $= x(x + 4)$ || Cancel $x - 4$ and $x + 5$. || M1A1
+~rule Cancelling a common factor | two brackets
+~check At $x = 5$ the division gives $0.9 \div 0.02 = 45$.
+= $x(x + 4)$
+?? cancel((x**2-16)/(x+5)/((x-4)/(x**2+5*x))-x*(x+4))==0
+@@frq 4 | On-level | An inequality
+Solve $\dfrac{x + 2}{x - 4} \leq 3$.
+
+(a) [3] Show that the inequality can be written as $\dfrac{14 - 2x}{x - 4} \leq 0$.
+~plan Move the $3$ across and combine.
+>> $\dfrac{x + 2 - 3(x - 4)}{x - 4} \leq 0$ || Subtract $3$. || M1
+~rule Equivalent fractions | $3 = \tfrac{3(x - 4)}{x - 4}$
+>> $\dfrac{x + 2 - 3x + 12}{x - 4} \leq 0$ || Expand the bracket. || M1
+>> $\dfrac{14 - 2x}{x - 4} \leq 0$ || Collect the terms. || A1
+~check At $x = 6$ both forms give a value of $1$.
+= Shown
+?? cancel((x+2)/(x-4)-3-(14-2*x)/(x-4))==0
+(b) [3] Solve the inequality.
+~plan Use the critical values $4$ and $7$.
+>> Critical values $4$ and $7$ || Zeros of bottom and top. || M1
+~rule Sign of a rational function | signs change at $4$, $7$
+>> $x < 4$ or $x \geq 7$ || Negative outside, zero at $7$. || A1A1
+>> [[plot -4 14 -8 12 | fn (x+2)/(x-4) | ha 3 | va 4 | pt 7,3 n (7, 3)]]
+~check At $x = 5$ the original fraction is $7$, which is not at most $3$.
+= $x < 4$ or $x \geq 7$
+?? solve_univariate_inequality((x+2)/(x-4)<=3,x,relational=False)==Union(Interval.open(-oo,4),Interval(7,oo))
+@@frq 5 | On-level | Mixing acid
+A $40$ L solution is $10\%$ acid. Then $x$ L of pure acid is added.
+(a) [1] Write the fraction of acid, $c(x)$, after adding.
+~plan The starting acid is $10$ percent of the volume.
+>> $c(x) = \dfrac{4 + x}{40 + x}$ || Acid over total. || A1
+~skip rule: the fraction comes straight from the amounts
+~check With no acid added the fraction is $4 \div 40$.
+= $c(x) = \dfrac{4 + x}{40 + x}$
+?? (4+0)/(40+R(0,1))==R(1,10)
+(b) [3] Find the volume of acid needed to make the solution $25\%$ acid.
+~plan Set the fraction equal to a quarter and solve.
+>> $4 + x = \dfrac14(40 + x)$ || Multiply by the bottom. || M1
+~rule Cross multiplication | $\dfrac{4 + x}{40 + x} = \dfrac14$
+>> $16 + 4x = 40 + x$ || Clear the quarter. || M1
+>> $x = 8$ L || Gather the $x$ terms and divide by $3$. || A1
+~check Twelve litres of acid in $48$ litres is a quarter.
+= $8$ L
+?? solve((4+x)/(40+x)-R(1,4),x)==[8]
+(c) [2] Explain what happens to $c(x)$ as $x$ becomes very large.
+~plan Compare the leading terms.
+>> $c(x) = \dfrac{4 + x}{40 + x}$ has equal degrees || Compare the leading terms. || M1
+>> $c(x) \to 1$ || The added acid dominates. || A1
+~rule End behavior of a rational function | degrees equal, ratio $1$
+>> [[plot 0 200 0 1.2 | fn (4+x)/(40+x) | ha 1 | xl x | yl c | step 40 0.2]]
+~check At $x = 960$ the fraction is $0.964$.
+= It approaches $1$, that is, pure acid
+?? limit((4+x)/(40+x),x,oo)==1
+@@frq 6 | On-level | A root on top
+Let $g(x) = \dfrac{\sqrt x}{x + 1}$ for $x \geq 0$.
+(a) [3] Use your calculator to find the maximum point, and the horizontal asymptote.
+~plan Graph it, then use the maximum tool and look far to the right.
+>> $(1, 0.5)$ || G-Solv, MAX. || M1A1
+>> $y = 0$ || The values die away. || A1
+~rule End behavior of a rational function | $\sqrt x$ grows slower than $x$
+~check A large input, $100$, already gives a value under $0.1$.
+= $(1, 0.5)$; $y = 0$
+?? sqrt(1)/(1+1)==R(1,2)
+(b) [4] Solve $g(x) = 0.4$ algebraically.
+~plan Write $x$ as the square of its root, which gives a quadratic in $\sqrt x$.
+>> $\sqrt x = 0.4(x + 1)$ || Multiply both sides by $x + 1$. || M1
+~rule Balancing an equation | times $x + 1$
+>> $2(\sqrt x)^2 - 5\sqrt x + 2 = 0$ || Multiply by $5$ and put all terms on one side. || M1
+>> $\sqrt x = 2$ or $\sqrt x = \dfrac12$ || Solve the quadratic in the root. || A1
+~rule Quadratic formula | $a = 2$, $b = -5$, $c = 2$
+>> $x = 4$ or $x = \dfrac14$ || Square each root. || A1
+>> [[plot 0 8 0 0.7 | fn sqrt(x)/(x+1) | ha 0.4 | pt 0.25,0.4 nw 0.25 | pt 4,0.4 ne 4 | step 1 0.1]]
+~check Both inputs give $0.4$ when put into the function.
+= $x = 4$ or $x = \dfrac14$
+?? sqrt(4)/(4+1)==R(2,5) and sqrt(R(1,4))/(R(1,4)+1)==R(2,5)
+@@frq 1,2,3 | Multistage | A sum with a fraction
+Let $h(x) = x + \dfrac{4}{x - 1}$.
+(a) [3] Write $h(x)$ as a single fraction, and write down both asymptotes.
+~plan Give $x$ the same bottom.
+>> $h(x) = \dfrac{x^2 - x + 4}{x - 1}$ || Combine with $x(x - 1)$. || M1
+~rule Equivalent fractions | factor $x - 1$
+>> $x = 1$ and $y = x$ || Zero bottom and the line part. || A1A1
+~rule Slant asymptote | line $y = x$
+~check A trial value of $2$ produces $6$ before and after combining.
+= $\dfrac{x^2 - x + 4}{x - 1}$; $x = 1$, $y = x$
+?? cancel(x+4/(x-1)-(x**2-x+4)/(x-1))==0
+(b) [3] Solve $h(x) = 5$.
+~plan Multiply by the bottom to get a quadratic.
+>> $x^2 - x + 4 = 5x - 5$ || Clear the fraction. || M1
+~rule Balancing an equation | times $x - 1$
+>> $x^2 - 6x + 9 = 0$, so $(x - 3)^2 = 0$ || Collect and factor. || M1
+~rule Square of a binomial | $(x - 3)^2$
+>> $x = 3$ || A repeated root. || A1
+~check Back in the sum, the root gives $3$ plus $2$.
+= $x = 3$
+?? solve(x+4/(x-1)-5,x)==[3]
+(c) [4] Find the values of $k$ for which $h(x) = k$ has a solution.
+~plan Turn the equation into a quadratic in $x$ and ask when it has real roots.
+>> $x^2 - (1 + k)x + k + 4 = 0$ || Clear the fraction and collect. || M1
+~rule Balancing an equation | times $x - 1$ again
+>> $(1 + k)^2 - 4(k + 4) \geq 0$ || Real roots need this. || M1
+~rule Discriminant test | $a = 1$
+>> $(k - 5)(k + 3) \geq 0$ || Expand and factor the left side. || A1
+>> $k \leq -3$ or $k \geq 5$ || The product is not negative outside the roots. || A1
+>> [[plot -8 10 -14 18 | fn x+4/(x-1) | fd x | va 1 | ha 5 | ha -3]]
+~check The line $y = 5$ touches the right branch at $x = 3$.
+= $k \leq -3$ or $k \geq 5$
+?? solve_univariate_inequality((1+x)**2-4*(x+4)>=0,x,relational=False)==Union(Interval(-oo,-3),Interval(5,oo))
+@@frq 4,5,6 | Multistage | Sharing a bus
+A bus costs $600$ dollars, shared equally by $n$ students. With $5$ more students each share would be $4$ dollars less.
+(a) [2] Write an equation for $n$.
+~plan Compare the two shares.
+>> $\dfrac{600}{n}$ now and $\dfrac{600}{n + 5}$ with five more || Write both shares. || M1
+>> $\dfrac{600}{n} - \dfrac{600}{n + 5} = 4$ || The old share is $4$ dollars bigger. || A1
+~rule Inverse variation | share $= 600 \div$ students
+~check At $n = 25$ the shares are $24$ and $20$.
+= $\dfrac{600}{n} - \dfrac{600}{n + 5} = 4$
+?? R(600,25)-R(600,30)==4
+(b) [3] Find $n$.
+~plan Clear the fractions.
+>> $600(n + 5) - 600n = 4n(n + 5)$ || Multiply by $n(n + 5)$. || M1
+~rule Least common denominator | $n(n + 5)$
+>> $n^2 + 5n - 750 = 0$, so $(n - 25)(n + 30) = 0$ || Simplify and factor. || M1
+~rule Factoring a trinomial | $30$ and $-25$
+>> $n = 25$ || The number of students is positive. || A1
+~check The share falls from $24$ to $20$ when five join.
+= $25$ students
+?? sorted(solve(600/x-600/(x+5)-4,x))==[-30,25]
+(c) [3] Each student also pays a $12$ dollar ticket. Find the least number of students for which the total per student is less than $30$ dollars.
+~plan Add the ticket to the share and solve an inequality.
+>> $\dfrac{600}{n} + 12 < 30$, so $\dfrac{600}{n} < 18$ || Set up and subtract $12$. || M1
+>> $n > 33.3\ldots$ || Multiply by $n > 0$ and divide. || A1
+~rule Multiplying by a positive number | $n > 0$
+>> $34$ students || Round up to a whole number. || A1
+~rule Rounding to suit the context | $n > 33.3$
+~check With $33$ students the total is just above $30$.
+= $34$ students
+?? 600/R(34)+12<30 and 600/R(33)+12>30
+(d) [2] What happens to the total cost per student as $n$ grows? Explain.
+~plan Look at which part dies away.
+>> The share $\dfrac{600}{n} \to 0$ || The bus cost is spread ever thinner. || M1
+>> The total tends to $12$ dollars || Only the ticket remains. || A1
+~rule End behavior of a rational function | horizontal asymptote $y = 12$
+>> [[plot 0 100 0 60 | fn 600/x+12 | ha 12 | xl n | yl cost | step 20 10]]
+~check At $n = 600$ each pays $13$ dollars.
+= It approaches $12$ dollars
+?? limit(600/x+12,x,oo)==12

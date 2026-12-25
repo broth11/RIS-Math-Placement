@@ -1,0 +1,749 @@
+@@page 1 | Graphs of rational functions | 5.01 |  | Rational functions | C |
+Find the asymptotes, holes and intercepts of a rational function and sketch its graph.
+@@mcq Key idea
+What is the vertical asymptote of $f(x) = \dfrac{x + 5}{x - 4}$?
+* $x = 4$ :: The denominator is $0$ there and the numerator is not.
+- $x = -5$ :: That is where the numerator is $0$. ::: Took the zero of the function for the asymptote.
+- $y = 1$ :: This is the horizontal asymptote. ::: Gave the other asymptote.
+- $x = -4$ :: Solve $x - 4 = 0$ with care. ::: Copied the sign from the denominator.
+~plan A vertical asymptote comes from a denominator that is zero and does not cancel.
+>> $x - 4 = 0$, so $x = 4$ || Find where the bottom vanishes.
+~rule Vertical asymptote | the factor $x - 4$
+>> [[plot -4 12 -8 10 | fn (x+5)/(x-4) | va 4 | ha 1]] || The curve runs up and down beside the dashed line.
+~check Just to the right of $4$ the value is near $9000$, so the graph shoots up.
+?? limit((x+5)/(x-4),x,4,'+')==oo
+@@mcq Definition
+What is the horizontal asymptote of $y = \dfrac{6x - 1}{2x + 5}$?
+* $y = 3$ :: The degrees are equal, so divide the leading coefficients.
+- $y = 6$ :: Divide by the coefficient below as well. ::: Used the top coefficient only.
+- $y = -\dfrac15$ :: That is the value at $x = 0$. ::: Gave the $y$-intercept.
+- $x = -\dfrac52$ :: A horizontal asymptote is a value of $y$. ::: Gave the vertical asymptote.
+~plan Compare the degrees of the top and bottom.
+>> $y = \dfrac{6}{2} = 3$ || Both have degree $1$, so use the leading coefficients.
+~rule End behavior of a rational function | equal degrees
+~check At $x = 1000$ the fraction is $5999 \div 2005$, close to $3$.
+?? limit((6*x-1)/(2*x+5),x,oo)==3
+@@mcq Common mistake
+What does the graph of $y = \dfrac{x^2 - 9}{x - 3}$ have at $x = 3$?
+* A hole at $(3, 6)$ :: The factor $x - 3$ cancels, leaving $x + 3$.
+- A vertical asymptote :: The factor cancels, so the values do not grow large. ::: Assumed any zero of the bottom gives an asymptote.
+- A hole at $(3, 0)$ :: Use the simplified form to find the height. ::: Took the height from the numerator.
+- An $x$-intercept :: The function has no value there. ::: Set the top to zero without checking the bottom.
+~plan Factor the top before deciding what happens at the zero of the bottom.
+>> $\dfrac{(x - 3)(x + 3)}{x - 3} = x + 3$ for $x \neq 3$ || Factor and cancel.
+~rule Hole in a graph | the factor $x - 3$
+>> $3 + 3 = 6$ || The height of the hole.
+~rule Height of a hole | use $x + 3$
+>> [[plot -2 7 -1 11 | fn x+3 | open 3,6]]
+~check At $x = 3.01$ the original value is $6.01$.
+?? limit((x**2-9)/(x-3),x,3)==6
+@@mcq Conclusion
+Which function has an oblique asymptote?
+* $y = \dfrac{x^2 + 1}{x - 2}$ :: The top has degree one more than the bottom.
+- $y = \dfrac{x + 1}{x - 2}$ :: Equal degrees give a horizontal asymptote. ::: Chose equal degrees.
+- $y = \dfrac{x}{x^2 + 1}$ :: A bigger bottom gives the asymptote $y = 0$. ::: Chose a bottom-heavy fraction.
+- $y = \dfrac{x^3}{x - 1}$ :: A difference of two degrees gives a curve, not a line. ::: Accepted any larger top degree.
+~plan An oblique asymptote is a slanted line, so look at the difference in degrees.
+>> Degrees $2$ and $1$ in the first option || Count the highest powers.
+~rule Slant asymptote | the difference in degrees is $1$
+>> [[plot -6 10 -15 20 | fn (x^2+1)/(x-2) | fd x+2 | va 2]]
+~check Far away the curve nearly follows the dashed line $y = x + 2$.
+?? limit((x**2+1)/(x-2)-(x+2),x,oo)==0
+@@frq Basic | Asymptotes and intercepts
+Let $f(x) = \dfrac{2x - 8}{x + 3}$.
+(a) [2] Write down the equations of the two asymptotes.
+~plan One comes from the bottom and one from the leading terms.
+>> $x = -3$ || The denominator is zero there. || A1
+~rule Vertical asymptote | the factor $x + 3$
+>> $y = 2$ || Divide the leading coefficients. || A1
+~rule End behavior of a rational function | equal degrees
+~check At $x = 997$ the value is $1.986$, already near the level line.
+= $x = -3$ and $y = 2$
+?? limit((2*x-8)/(x+3),x,oo)==2
+(b) [2] Find both intercepts.
+~plan Set each variable to zero in turn.
+>> $2x - 8 = 0$, so $(4, 0)$ || Find where the numerator vanishes. || A1
+~rule Zero of a fraction | the bottom is $7$, not zero
+>> $f(0) = -\dfrac83$, so $\left(0, -\dfrac83\right)$ || Substitute $x = 0$. || A1
+~check $f(4) = 0$ since the top is $8 - 8$.
+= $(4, 0)$ and $\left(0, -\dfrac83\right)$
+?? [(2*x-8).subs(x,4),R(-8,3)-((2*x-8)/(x+3)).subs(x,0)]==[0,0]
+(c) [2] Sketch the graph.
+~plan Draw the asymptotes first, then the two branches through the intercepts.
+>> Dashed lines $x = -3$ and $y = 2$ || Draw the asymptotes first. || A1
+>> [[plot -14 10 -10 14 | fn (2x-8)/(x+3) | va -3 | ha 2 | pt 4,0 se (4, 0)]] || Draw both branches approaching the dashed lines. || A1
+~skip rule: the sketch only draws the facts found above
+~check A point on the left branch, $x = -5$, has height $9$, above the level line.
+= Two branches, asymptotes $x = -3$ and $y = 2$
+?? ((2*x-8)/(x+3)).subs(x,-5)==9
+@@frq On-level | A hole and an asymptote
+Let $g(x) = \dfrac{x^2 - x - 6}{x^2 - 4}$.
+(a) [3] Factor the top and bottom, and find the coordinates of the hole.
+~plan Factor both, then see what cancels.
+>> $g(x) = \dfrac{(x - 3)(x + 2)}{(x - 2)(x + 2)}$ || Factor the trinomial and the difference of squares. || M1
+~rule Difference of squares | $x^2 - 4$
+>> $g(x) = \dfrac{x - 3}{x - 2}$ for $x \neq -2$ || Cancel the common factor. || A1
+~rule Cancelling a common factor | the factor $x + 2$
+>> Hole at $\left(-2, \dfrac54\right)$ || Put $x = -2$ into the simplified form. || A1
+~rule Height of a hole | $x = -2$
+~check Just to the right of $-2$, at $-1.99$, the value is close to $1.25$.
+= $\left(-2, \dfrac54\right)$
+?? limit((x**2-x-6)/(x**2-4),x,-2)==R(5,4)
+(b) [2] Write down the equations of the asymptotes.
+~plan Use the simplified form.
+>> Vertical: $x = 2$ || The remaining bottom is zero here. || A1
+~rule Vertical asymptote | $x - 2$ does not cancel
+>> Horizontal: $y = 1$ || Compare leading terms. || A1
+~rule End behavior of a rational function | both degree $1$
+~check A large input such as $x = 100$ gives $97 \div 98$, near one.
+= $x = 2$, $y = 1$
+?? limit((x-3)/(x-2),x,oo)==1
+(c) [2] Find both intercepts.
+~plan The simplified form also gives the intercepts.
+>> $x - 3 = 0$, so $(3, 0)$ || Set the top to zero. || A1
+>> $g(0) = \dfrac32$, so $\left(0, \dfrac32\right)$ || Substitute $x = 0$. || A1
+>> [[plot -6 8 -5 7 | fn (x-3)/(x-2) | va 2 | ha 1 | open -2,1.25]]
+~skip rule: intercepts come from setting each variable to zero
+~check The original fraction at zero is $-6 \div -4$, the same value.
+= $(3, 0)$ and $\left(0, \dfrac32\right)$
+?? ((x**2-x-6)/(x**2-4)).subs(x,0)==R(3,2)
+@@frq Advanced | Find the constants
+The graph of $f(x) = \dfrac{ax + b}{x - c}$ has asymptotes $x = 2$ and $y = -3$, and passes through $(3, 1)$.
+(a) [2] Find $c$ and $a$.
+~plan Each asymptote gives one constant.
+>> $c = 2$ || The bottom vanishes at the vertical asymptote. || A1
+~rule Vertical asymptote | $x = c$
+>> $a = -3$ || The leading coefficients give the horizontal asymptote. || A1
+~rule End behavior of a rational function | $\dfrac{a}{1} = -3$
+~check With these values the bottom is $x - 2$ and the leading ratio is $-3$.
+= $a = -3$, $c = 2$
+?? limit((-3*x+10)/(x-2),x,oo)==-3
+(b) [2] Find $b$.
+~plan Use the point that the graph passes through.
+>> $1 = \dfrac{-3(3) + b}{3 - 2}$ || Substitute $(3, 1)$. || M1
+>> $b = 10$ || Add $9$ to both sides. || A1
+~skip rule: substituting a known point needs no rule
+~check $f(3) = \dfrac{1}{1}$, as the point requires.
+= $b = 10$
+?? (-3*3+10)/(3-2)==1
+(c) [2] Find the $x$-intercept and sketch the graph.
+~plan A fraction is zero when its top is zero.
+>> $-3x + 10 = 0$, so $x = \dfrac{10}{3}$ || Solve for the top. || A1
+~rule Zero of a fraction | the bottom is not zero there
+>> [[plot -5 10 -14 8 | fn (-3x+10)/(x-2) | va 2 | ha -3 | pt 3,1 ne (3, 1)]] || Two branches around the dashed lines. || A1
+~check The crossing lies a little right of the given point, where the curve is falling.
+= $x = \dfrac{10}{3}$
+?? solve((-3*x+10)/(x-2),x)==[R(10,3)]
+@@page 2 | Long division for oblique asymptotes | 5.02 | 1 | Rational functions | NC |
+Divide the numerator by the denominator to write a rational function and read its oblique asymptote.
+@@mcq Key idea
+What is the oblique asymptote of $y = \dfrac{x^2 + 3x + 5}{x + 1}$?
+* $y = x + 2$ :: The quotient is $x + 2$ and the remainder is $3$.
+- $y = x + 3$ :: Divide all of the top, not only the first two terms. ::: Kept the coefficient of $x$.
+- $y = x + 5$ :: The constant in the top is not the constant in the quotient. ::: Read the constant from the top.
+- $y = x$ :: The quotient has a constant as well. ::: Stopped after the first step of the division.
+~plan Divide, then drop the remainder part.
+>> $x^2 + 3x + 5 = (x + 1)(x + 2) + 3$ || Divide the top by the bottom.
+~rule Division statement | divisor $x + 1$
+>> $y = x + 2 + \dfrac{3}{x + 1}$ || The fraction dies away for large $x$.
+~rule Slant asymptote | quotient $x + 2$
+~check Expanding $(x + 1)(x + 2)$ and adding $3$ rebuilds the top.
+?? expand((x+1)*(x+2)+3)==x**2+3*x+5
+@@mcq Definition
+Which function has **no** oblique asymptote?
+* $y = \dfrac{x^3}{x + 1}$ :: The degrees differ by two, so the end behaves like a parabola.
+- $y = \dfrac{x^2}{x + 1}$ :: The degrees differ by one. ::: Missed the line $y = x - 1$.
+- $y = \dfrac{3x^2 - 1}{x}$ :: This is $3x - \dfrac1x$. ::: Did not split the fraction.
+- $y = \dfrac{x^2 + 4}{2x}$ :: This is $\dfrac x2 + \dfrac 2x$. ::: Thought a coefficient below removes the slant.
+~plan Compare the degree of the top with that of the bottom.
+>> Degrees $3$ and $1$ || The difference is $2$.
+~rule Slant asymptote | only a difference of $1$
+~check Long division of $x^3$ by $x + 1$ starts with $x^2$, a curved term.
+?? degree(x**3,x)-degree(x+1,x)==2
+@@mcq First step
+What is the best first step to find the oblique asymptote of $y = \dfrac{2x^2 - x + 4}{x - 3}$?
+* Divide the top by $x - 3$ :: The quotient is the asymptote.
+- Set $x - 3 = 0$ :: That gives the vertical asymptote. ::: Found the other asymptote.
+- Divide the leading coefficients :: That works for equal degrees only. ::: Used the horizontal asymptote method.
+- Put $x = 0$ :: That gives the $y$-intercept. ::: Found an intercept.
+~plan The slanted line is what remains after the division.
+>> $\dfrac{2x^2 - x + 4}{x - 3} = 2x + 5 + \dfrac{19}{x - 3}$ || Dividing gives the line and a remainder.
+~rule Polynomial long division | divide by $x - 3$
+~check Both forms agree at $x = 4$, each giving $32$.
+?? cancel((2*x+5+19/(x-3))-(2*x**2-x+4)/(x-3))==0
+@@mcq Conclusion
+For $f(x) = 2x - 1 + \dfrac{5}{x + 4}$, what happens to the graph as $x \to \infty$?
+* It approaches $y = 2x - 1$ from above :: The extra term is positive and small.
+- It approaches $y = 2x - 1$ from below :: For large $x$ the fraction is positive. ::: Took the sign of the fraction as negative.
+- It approaches $y = 2x$ :: The constant $-1$ stays. ::: Dropped the constant.
+- It approaches $y = 0$ :: The line part keeps growing. ::: Used the fraction only.
+~plan Look at the sign and size of the fraction for large inputs.
+>> $\dfrac{5}{x + 4} > 0$ and tends to $0$ || Study the extra term.
+~rule Slant asymptote | line $y = 2x - 1$
+>> [[plot -2 12 -4 24 | fn 2x-1+5/(x+4) | fd 2x-1]]
+~check At $x = 96$ the curve is $0.05$ above the line.
+?? limit(5/(x+4),x,oo)==0
+@@frq Basic | Divide and read
+Let $f(x) = \dfrac{x^2 + 5x + 2}{x + 2}$.
+(a) [3] Use long division to write $f(x)$ as $x + p + \dfrac{q}{x + 2}$.
+~plan Divide the leading terms first, then repeat on what is left.
+>> $x^2 + 5x + 2 = x(x + 2) + 3x + 2$ || Take out $x$ times the divisor. || M1
+~rule Polynomial long division | first term $x$
+>> $3x + 2 = 3(x + 2) - 4$ || Divide again by the same bracket. || M1
+>> $f(x) = x + 3 - \dfrac{4}{x + 2}$ || Put the parts over the divisor. || A1
+~rule Division statement | remainder $-4$
+~check Multiplying back, $(x + 3)(x + 2) - 4$ expands to the top.
+= $x + 3 - \dfrac{4}{x + 2}$
+?? expand((x+3)*(x+2)-4)==x**2+5*x+2
+(b) [2] Write down the equations of both asymptotes.
+~plan Read them from the divided form.
+>> $x = -2$ || The bottom is zero there. || A1
+~rule Vertical asymptote | $x + 2$
+>> $y = x + 3$ || The quotient is the slanted line. || A1
+~rule Slant asymptote | quotient $x + 3$
+>> [[plot -10 6 -10 12 | fn x+3-4/(x+2) | fd x+3 | va -2]]
+~check At $x = 98$ the fraction is only $0.04$.
+= $x = -2$, $y = x + 3$
+?? limit((x**2+5*x+2)/(x+2)-(x+3),x,oo)==0
+@@frq On-level | Does it cross?
+Let $h(x) = \dfrac{2x^2 + 3x - 7}{x - 2}$.
+(a) [3] Write $h(x)$ in the form $mx + n + \dfrac{r}{x - 2}$.
+~plan Long division by $x - 2$.
+>> $2x^2 + 3x - 7 = 2x(x - 2) + 7x - 7$ || Take out the first term. || M1
+~rule Polynomial long division | first term $2x$
+>> $7x - 7 = 7(x - 2) + 7$ || Take out the second term. || M1
+>> $h(x) = 2x + 7 + \dfrac{7}{x - 2}$ || Collect quotient and remainder. || A1
+~rule Division statement | remainder $7$
+~check Testing $x = 3$ in the fraction and the divided form gives $20$.
+= $2x + 7 + \dfrac{7}{x - 2}$
+?? expand((2*x+7)*(x-2)+7)==2*x**2+3*x-7
+(b) [2] State the oblique asymptote and the vertical asymptote.
+~plan Use the line part and the bottom.
+>> $y = 2x + 7$ || The fraction tends to zero. || A1
+~rule Slant asymptote | quotient $2x + 7$
+>> $x = 2$ || The bottom is zero. || A1
+~rule Vertical asymptote | $x - 2$
+~check Near $x = 2$ the remainder part becomes very large.
+= $y = 2x + 7$, $x = 2$
+?? limit(7/(x-2),x,oo)==0
+(c) [2] Show that the graph never crosses its oblique asymptote.
+~plan A crossing needs the two heights to be equal.
+>> $h(x) - (2x + 7) = \dfrac{7}{x - 2}$ || Subtract the line from the function. || M1
+>> This is never $0$, since the top is $7$ || So no point is on both. || R1
+~rule Zero of a fraction | the top is a nonzero constant
+~check For $x > 2$ the difference is positive and for $x < 2$ negative, but never zero.
+= The difference $\dfrac{7}{x - 2}$ is never zero
+?? solve(7/(x-2),x)==[]
+@@frq Advanced | Find the constant
+The graph of $f(x) = \dfrac{x^2 + kx + 1}{x - 1}$ has the oblique asymptote $y = x + 4$.
+(a) [3] Find $k$.
+~plan Divide with $k$ left unknown, then match the line.
+>> $x^2 + kx + 1 = x(x - 1) + (k + 1)x + 1$ || Take out the first term. || M1
+~rule Polynomial long division | first term $x$
+>> $= (x - 1)(x + k + 1) + k + 2$ || Take out the next term. || M1
+>> $k + 1 = 4$, so $k = 3$ || Match the quotient with the asymptote. || A1
+~rule Slant asymptote | quotient $x + k + 1$
+~check Expanding $(x - 1)(x + 4) + 5$ gives $x^2 + 3x + 1$.
+= $k = 3$
+?? expand((x-1)*(x+4)+5)==x**2+3*x+1
+(b) [1] Write $f(x)$ as a line plus a fraction.
+~plan The remainder depends on $k$.
+>> $f(x) = x + 4 + \dfrac{5}{x - 1}$ || Put $k = 3$ into the remainder. || A1
+~rule Division statement | remainder $k + 2$
+~check At $x = 2$ both sides are $11$.
+= $x + 4 + \dfrac{5}{x - 1}$
+?? cancel(x+4+5/(x-1)-(x**2+3*x+1)/(x-1))==0
+(c) [3] For $x > 1$, find the values of $x$ for which the graph is less than $0.1$ above its asymptote.
+~plan The gap between curve and line is the fraction part.
+>> $\dfrac{5}{x - 1} < 0.1$ || Set up the gap inequality. || M1
+>> $5 < 0.1(x - 1)$ || The bottom is positive, so the direction stays. || M1
+~rule Multiplying by a positive number | $x - 1 > 0$
+>> $x > 51$ || Multiply out and add $1$. || A1
+>> [[plot 1 80 0 90 | fn x+4+5/(x-1) | fd x+4 | xl x | yl y | step 10 20]]
+~check At $x = 51$ the gap is exactly $5 \div 50$.
+= $x > 51$
+?? solve_univariate_inequality(5/(x-1)<R(1,10),x,relational=False).intersect(Interval.open(1,oo))==Interval.open(51,oo)
+@@page 3 | Operations on rational expressions | 5.03 |  | Rational expressions | NC |
+Simplify, multiply, divide, add and subtract rational expressions, and state the values that are not allowed.
+@@mcq Key idea
+Which is equal to $\dfrac{x^2 - 4}{x^2 + 4x + 4}$ for $x \neq -2$?
+* $\dfrac{x - 2}{x + 2}$ :: Factor, then cancel one $x + 2$.
+- $-1$ :: Terms cannot be crossed out. ::: Cancelled $x^2$ and $4$ as if they were factors.
+- $\dfrac{x - 2}{x + 4}$ :: The bottom is a perfect square. ::: Factored the bottom wrongly.
+- $\dfrac{x + 2}{x - 2}$ :: The factor that cancels is on the top once. ::: Turned the result upside down.
+~plan Only factors can cancel, so factor first.
+>> $\dfrac{(x - 2)(x + 2)}{(x + 2)^2}$ || Factor both.
+~rule Difference of squares | $x^2 - 4$
+>> $\dfrac{x - 2}{x + 2}$ || Cancel one factor.
+~rule Cancelling a common factor | $x + 2$
+~check At $x = 1$ both forms equal $-\tfrac13$.
+?? cancel((x**2-4)/(x**2+4*x+4)-(x-2)/(x+2))==0
+@@mcq Definition
+What is the least common denominator of $\dfrac{1}{x^2 - 9}$ and $\dfrac{1}{x + 3}$?
+* $(x - 3)(x + 3)$ :: The first bottom already contains $x + 3$.
+- $(x^2 - 9)(x + 3)$ :: A shared factor is needed only once. ::: Multiplied the two bottoms.
+- $x + 3$ :: It must be divisible by both bottoms. ::: Took the common factor only.
+- $x^2 + x - 6$ :: Denominators are not added. ::: Added the bottoms.
+~plan Factor each bottom and use every factor the fewest times needed.
+>> $x^2 - 9 = (x - 3)(x + 3)$ || Factor the first bottom.
+~rule Difference of squares | $x^2 - 9$
+>> $(x - 3)(x + 3)$ covers both || The second bottom is one of these factors.
+~check Dividing it by $x + 3$ leaves a whole expression, $x - 3$.
+?? cancel((x-3)*(x+3)/(x+3))==x-3
+@@mcq Common mistake
+Which is equal to $\dfrac{x + 6}{x}$ for $x \neq 0$?
+* $1 + \dfrac6x$ :: Divide each term of the top by $x$.
+- $6$ :: The $x$ in a sum cannot cancel. ::: Cancelled $x$ from one term only.
+- $7$ :: The $x$ is not a common factor. ::: Cancelled and added what was left.
+- $\dfrac{7x}{x}$ :: $x + 6$ is not $7x$. ::: Added unlike terms.
+~plan The top is a sum, so split the fraction.
+>> $\dfrac{x}{x} + \dfrac6x = 1 + \dfrac6x$ || Divide each term.
+~rule Splitting a fraction | numerator $x + 6$
+~check At $x = 2$ both give $4$.
+?? cancel((x+6)/x-(1+6/x))==0
+@@mcq First step
+What is $\dfrac{x}{x + 1} \div \dfrac{x^2}{x^2 - 1}$ in simplest form?
+* $\dfrac{x - 1}{x}$ :: Flip the second fraction, then cancel.
+- $\dfrac{x^3}{(x + 1)(x^2 - 1)}$ :: That multiplies without flipping. ::: Multiplied straight across.
+- $\dfrac{x}{x - 1}$ :: Check which fraction was turned over. ::: Flipped the first fraction.
+- $\dfrac{1}{x}$ :: The factor $x - 1$ does not cancel. ::: Cancelled a factor that is not common.
+~plan Turn division into multiplication, then factor and cancel.
+>> $\dfrac{x}{x + 1} \cdot \dfrac{(x - 1)(x + 1)}{x^2}$ || Flip and factor.
+~rule Dividing fractions | second fraction inverted
+>> $\dfrac{x - 1}{x}$ || Cancel $x$ and $x + 1$.
+~rule Cancelling a common factor | $x(x + 1)$
+~check Trying $2$ in the original division, the quotient of the two fractions is one half.
+?? cancel((x/(x+1))/(x**2/(x**2-1))-(x-1)/x)==0
+@@frq Basic | Simplify
+Let $E = \dfrac{3x^2 - 12}{x^2 + x - 6}$.
+(a) [3] Simplify $E$.
+~plan Take out common factors, then factor what remains.
+>> $E = \dfrac{3(x - 2)(x + 2)}{(x + 3)(x - 2)}$ || Factor the top and bottom. || M1A1
+~rule Difference of squares | $x^2 - 4$
+>> $E = \dfrac{3(x + 2)}{x + 3}$ || Cancel the shared bracket. || A1
+~rule Cancelling a common factor | $x - 2$
+~check At $x = 1$ the start gives $-9 \div -4$ and so does the answer.
+= $\dfrac{3(x + 2)}{x + 3}$
+?? cancel((3*x**2-12)/(x**2+x-6)-3*(x+2)/(x+3))==0
+(b) [2] State the values of $x$ for which $E$ is not defined.
+~plan Use the bottom before anything is cancelled.
+>> $(x + 3)(x - 2) = 0$ || Set the original denominator to zero. || M1
+~rule Excluded values | the original denominator
+>> $x = -3$ and $x = 2$ || Both are excluded. || A1
+~rule Zero product property | the two factors
+~check At each of these the starting fraction has a zero below.
+= $x \neq -3, 2$
+?? sorted(solve(x**2+x-6,x))==[-3,2]
+@@frq On-level | Multiply and add
+Simplify fully.
+(a) [3] $\dfrac{x^2 - 1}{x^2 + 5x + 6} \cdot \dfrac{x + 3}{x - 1}$
+~plan Factor before multiplying so that cancelling is easy.
+>> $\dfrac{(x - 1)(x + 1)}{(x + 2)(x + 3)} \cdot \dfrac{x + 3}{x - 1}$ || Factor each polynomial. || M1
+~rule Factoring a trinomial | $x^2 + 5x + 6$
+>> $\dfrac{x + 1}{x + 2}$ || Cancel two brackets. || M1A1
+~rule Multiplying fractions | numerators together, denominators together
+~check Before simplifying, an input of $2$ gives three quarters, the same as after.
+= $\dfrac{x + 1}{x + 2}$
+?? cancel((x**2-1)/(x**2+5*x+6)*(x+3)/(x-1)-(x+1)/(x+2))==0
+(b) [3] $\dfrac{2}{x - 1} + \dfrac{3}{x + 4}$
+~plan The bottoms share nothing, so use their product.
+>> $\dfrac{2(x + 4) + 3(x - 1)}{(x - 1)(x + 4)}$ || Rewrite over the common denominator. || M1
+~rule Equivalent fractions | factors $x + 4$ and $x - 1$
+>> $= \dfrac{2x + 8 + 3x - 3}{(x - 1)(x + 4)}$ || Expand the top. || M1
+~rule Adding fractions | same denominator
+>> $= \dfrac{5x + 5}{(x - 1)(x + 4)}$ || Collect like terms. || A1
+~check At $x = 2$: $2 + \tfrac12$ matches $15 \div 6$.
+= $\dfrac{5x + 5}{(x - 1)(x + 4)}$
+?? cancel(2/(x-1)+3/(x+4)-(5*x+5)/((x-1)*(x+4)))==0
+@@frq Advanced | Layers
+Simplify fully.
+(a) [3] $\dfrac{x}{x^2 - 4} - \dfrac{1}{x + 2}$
+~plan Factor the first bottom to find the common denominator.
+>> $\dfrac{x}{(x - 2)(x + 2)} - \dfrac{x - 2}{(x - 2)(x + 2)}$ || Give the second fraction the same bottom. || M1
+~rule Equivalent fractions | factor $x - 2$
+>> $= \dfrac{x - (x - 2)}{(x - 2)(x + 2)}$ || Subtract the whole second top. || M1
+~rule Adding fractions | subtraction with a bracket
+>> $= \dfrac{2}{x^2 - 4}$ || Simplify the top. || A1
+~check With $3$ substituted, the two terms differ by two fifths.
+= $\dfrac{2}{x^2 - 4}$
+?? cancel(x/(x**2-4)-1/(x+2)-2/(x**2-4))==0
+(b) [4] $\dfrac{\dfrac1x - \dfrac13}{x - 3}$
+~plan Simplify the top to one fraction, then divide.
+>> $\dfrac1x - \dfrac13 = \dfrac{3 - x}{3x}$ || Combine the two small fractions. || M1A1
+~rule Equivalent fractions | common denominator $3x$
+>> $\dfrac{3 - x}{3x} \cdot \dfrac{1}{x - 3}$ || Turn the division into multiplication. || M1
+~rule Dividing fractions | by $x - 3$
+>> $= -\dfrac{1}{3x}$ || Note that $3 - x = -(x - 3)$. || A1
+~check An input of $6$ gives minus one eighteenth from either form.
+= $-\dfrac{1}{3x}$
+?? cancel((1/x-R(1,3))/(x-3)+1/(3*x))==0
+@@page 4 | Rational equations and inequalities | 5.04 | 3 | Rational equations | NC |
+Solve equations and inequalities with fractions, and reject answers that make a denominator zero.
+@@mcq Key idea
+Solve $\dfrac{5}{x - 2} = 1$.
+* $x = 7$ :: Multiply both sides by $x - 2$.
+- $x = 3$ :: $5 = x - 2$ gives $x = 7$. ::: Subtracted instead of added.
+- $x = 2$ :: That makes the bottom zero. ::: Used the excluded value.
+- $x = -3$ :: Move the $2$ with the right sign. ::: Added with the wrong sign.
+~plan Clear the fraction, keeping in mind that the bottom cannot be zero.
+>> $5 = x - 2$, so $x = 7$ || Multiply by $x - 2$.
+~rule Balancing an equation | times $x - 2$
+~check Putting $7$ back gives five over five.
+?? solve(5/(x-2)-1,x)==[7]
+@@mcq Common mistake
+What are the solutions of $\dfrac{x}{x - 3} = \dfrac{3}{x - 3}$?
+* No solution :: The only candidate makes the bottom zero.
+- $x = 3$ :: Check the bottom at this value. ::: Kept an answer that divides by zero.
+- $x = 0$ :: Substituting gives different sides. ::: Set the top to zero.
+- All $x \neq 3$ :: The two tops are equal only at one value. ::: Cancelled the bottoms and then the tops.
+~plan Solve, then test the value in the original equation.
+>> $x = 3$ from equal tops || Multiply both sides by $x - 3$.
+~rule Extraneous solution | substitute $x = 3$
+>> No solution || The bottom is $0$ at $x = 3$.
+~rule Excluded values | $x - 3 = 0$
+~check At $x = 4$ the two sides are $4$ and $3$, never equal.
+?? solve(x/(x-3)-3/(x-3),x)==[]
+@@mcq First step
+What should you do first to solve $\dfrac{x + 1}{x - 2} > 0$?
+* Find where the top or bottom is zero :: The sign can change only there.
+- Multiply both sides by $x - 2$ :: The sign of $x - 2$ is not known. ::: Multiplied by an expression that may be negative.
+- Cancel the $x$ terms :: A sum cannot be cancelled. ::: Cancelled terms.
+- Set $x = 0$ :: One value does not give the whole solution. ::: Tested a single point.
+~plan An inequality with a variable bottom needs a sign study.
+>> Critical values $-1$ and $2$ || Where the top or bottom vanishes.
+~rule Sign of a rational function | zeros $-1$, $2$
+>> [[plot -6 8 -6 8 | fn (x+1)/(x-2) | va 2 | pt -1,0 nw -1]]
+~check At $x = 0$ the fraction is negative, so the interval between them is not included.
+?? solve_univariate_inequality((x+1)/(x-2)>0,x,relational=False)==Union(Interval.open(-oo,-1),Interval.open(2,oo))
+@@mcq Conclusion
+Which is the solution of $\dfrac{x - 5}{x + 1} \leq 0$?
+* $-1 < x \leq 5$ :: The fraction is negative between the critical values, and zero at $5$.
+- $-1 \leq x \leq 5$ :: At $x = -1$ there is no value. ::: Included the zero of the bottom.
+- $x < -1$ or $x \geq 5$ :: That is where the fraction is positive or zero. ::: Reversed the sign.
+- $x \leq 5$ :: Values below $-1$ make it positive. ::: Looked at the top only.
+~plan Find the critical values and test a point between them.
+>> Critical values $-1$ and $5$ || From the bottom and top.
+~rule Sign of a rational function | test $x = 0$
+>> At $x = 0$ the value is $-5$, so $-1 < x \leq 5$ || Include $5$, exclude $-1$.
+~rule Excluded values | $x = -1$
+~check At $x = 6$ the value is positive, so it is outside.
+?? solve_univariate_inequality((x-5)/(x+1)<=0,x,relational=False)==Interval.Lopen(-1,5)
+@@frq Basic | Two equations
+Solve each equation.
+(a) [3] $\dfrac3x + \dfrac12 = 2$
+~plan Isolate the fraction before clearing it.
+>> $\dfrac3x = \dfrac32$ || Subtract $\tfrac12$ from each side. || M1
+>> $3 \cdot 2 = 3x$ || Cross multiply. || M1
+~rule Cross multiplication | $\dfrac3x = \dfrac32$
+>> $x = 2$ || Divide by $3$. || A1
+~check The two left-hand terms now total exactly $2$.
+= $x = 2$
+?? solve(3/x+R(1,2)-2,x)==[2]
+(b) [3] $\dfrac{4}{x + 1} = x - 2$
+~plan Multiply by the bottom to get a quadratic.
+>> $4 = (x - 2)(x + 1)$ || Clear the fraction. || M1
+~rule Balancing an equation | times $x + 1$
+>> $x^2 - x - 6 = 0$, so $(x - 3)(x + 2) = 0$ || Expand and factor. || M1
+~rule Factoring a trinomial | $-3$ and $2$
+>> $x = 3$ or $x = -2$ || Neither makes the bottom zero. || A1
+~rule Zero product property | the two brackets
+~check At $x = -2$ the left side is $-4$ and so is the right.
+= $x = 3$ or $x = -2$
+?? sorted(solve(4/(x+1)-x+2,x))==[-2,3]
+@@frq On-level | Watch the bottom
+(a) [4] Solve $\dfrac{2}{x - 1} + \dfrac{1}{x + 1} = \dfrac{4}{x^2 - 1}$.
+~plan Multiply every term by the common denominator, then test the answer.
+>> $2(x + 1) + (x - 1) = 4$ || Multiply by $(x - 1)(x + 1)$. || M1A1
+~rule Least common denominator | $x^2 - 1$
+>> $3x + 1 = 4$, so $x = 1$ || Solve the line. || A1
+>> No solution || $x = 1$ makes a denominator zero. || R1
+~rule Extraneous solution | test $x = 1$
+~check At $x = 1$ the term $\tfrac{2}{x - 1}$ has no value.
+= No solution
+?? solve(2/(x-1)+1/(x+1)-4/(x**2-1),x)==[]
+(b) [4] Solve $\dfrac{2x - 1}{x + 3} \geq 1$.
+~plan Bring everything to one side, then study the sign.
+>> $\dfrac{2x - 1 - (x + 3)}{x + 3} \geq 0$ || Subtract $1$ with a common bottom. || M1
+~rule Adding fractions | $1 = \tfrac{x + 3}{x + 3}$
+>> $\dfrac{x - 4}{x + 3} \geq 0$ || Simplify the top. || A1
+>> Critical values $-3$ and $4$ || Where the sign can change. || M1
+~rule Sign of a rational function | $-3$ excluded
+>> $x < -3$ or $x \geq 4$ || Choose the intervals where it is not negative. || A1
+>> [[plot -12 12 -6 10 | fn (2x-1)/(x+3) | ha 1 | va -3]] || The curve is on or above the line y = 1 outside the two critical values.
+~check At $x = 0$ the value is $-\tfrac13$, which is below $1$.
+= $x < -3$ or $x \geq 4$
+?? solve_univariate_inequality((2*x-1)/(x+3)>=1,x,relational=False)==Union(Interval.open(-oo,-3),Interval(4,oo))
+@@frq Advanced | Inequality and parameter
+(a) [5] Solve $\dfrac{3}{x - 2} < x$.
+~plan Move all terms to one side and combine into one fraction.
+>> $\dfrac{3 - x(x - 2)}{x - 2} < 0$ || Subtract $x$ and use one denominator. || M1
+~rule Equivalent fractions | factor $x - 2$
+>> $\dfrac{-(x - 3)(x + 1)}{x - 2} < 0$ || Factor the top. || M1A1
+~rule Factoring a trinomial | $-3$ and $1$
+>> $\dfrac{(x - 3)(x + 1)}{x - 2} > 0$ || Multiply by $-1$ and reverse the sign. || M1
+~rule Multiplying by a negative number | times $-1$
+>> $-1 < x < 2$ or $x > 3$ || Use the three critical values. || A1
+>> [[plot -5 8 -8 10 | fn 3/(x-2) | fn x | va 2 | pt -1,-1 nw (−1, −1) | pt 3,3 se (3, 3)]]
+~check At $x = 0$ the left side is $-1.5$, smaller than $0$.
+= $-1 < x < 2$ or $x > 3$
+?? solve_univariate_inequality(3/(x-2)<x,x,relational=False)==Union(Interval.open(-1,2),Interval.open(3,oo))
+(b) [3] Find the values of $k$ for which $x + \dfrac4x = k$ has exactly one solution.
+~plan Turn it into a quadratic and use how many roots it has.
+>> $x^2 - kx + 4 = 0$ || Multiply by $x$, which is not zero. || M1
+~rule Balancing an equation | times $x$
+>> $k^2 - 16 = 0$ || Exactly one root needs a zero discriminant. || M1
+~rule Discriminant test | $a = 1$, $b = -k$, $c = 4$
+>> $k = 4$ or $k = -4$ || Solve for $k$. || A1
+~check With $k = 4$ the equation is $(x - 2)^2 = 0$.
+= $k = 4$ or $k = -4$
+?? solve(k**2-16,k)==[-4,4]
+@@page 5 | Real-life problems with rational functions | 5.05 | 4 | Rational functions | C |
+Model costs, speeds, work and mixtures with rational functions, and read what the values mean.
+@@mcq Key idea
+The average cost per item is $C(n) = \dfrac{1200 + 8n}{n}$ dollars. What does $C(n)$ approach as $n$ grows?
+* $8$ :: The fixed cost is shared among more items.
+- $1200$ :: That is the fixed cost. ::: Read the fixed cost as the limit.
+- $0$ :: Each item still costs $8$. ::: Thought the whole cost is shared.
+- $1208$ :: That is $C(1)$. ::: Used one item.
+~plan Compare the leading terms of the top and bottom.
+>> $C(n) = \dfrac{1200}{n} + 8 \to 8$ || Split the fraction.
+~rule Splitting a fraction | numerator $1200 + 8n$
+~check For $10\,000$ items the average is $8.12$.
+?? limit((1200+8*x)/x,x,oo)==8
+@@mcq Definition
+A car travels $240$ km at $v$ km/h. Which expression gives the time in hours?
+* $\dfrac{240}{v}$ :: Time is distance divided by speed.
+- $240v$ :: That would grow as the car goes faster. ::: Multiplied distance by speed.
+- $\dfrac{v}{240}$ :: A faster car takes less time. ::: Turned the fraction upside down.
+- $240 - v$ :: Speed and distance are not subtracted. ::: Subtracted unlike quantities.
+~plan Use the link between distance, speed and time.
+>> Let $t$ be the time in hours, so $t = \dfrac{240}{v}$ || Divide the distance by the speed.
+~rule Inverse variation | $k = 240$
+~check At $60$ km/h the trip takes $4$ hours.
+?? 240/60==4
+@@mcq Common mistake
+One pipe fills a tank in $4$ hours and another in $6$ hours. How long do they take together?
+* $2.4$ hours :: Add the parts of the tank filled in one hour.
+- $5$ hours :: Together they are faster than either. ::: Averaged the times.
+- $10$ hours :: Adding times makes the job slower. ::: Added the times.
+- $2$ hours :: The slower pipe does less than half. ::: Took half of the faster time.
+~plan Add the rates, not the times.
+>> $\dfrac14 + \dfrac16 = \dfrac{5}{12}$ || Parts filled in one hour.
+~rule Rate of work | each pipe's share of one hour
+>> Let $t$ be the time together: $t = \dfrac{12}{5} = 2.4$ || The time is the reciprocal.
+~check In $2.4$ hours the pipes fill $0.6$ and $0.4$ of the tank.
+?? 1/(R(1,4)+R(1,6))==R(12,5)
+@@mcq Conclusion
+A solution has $5$ g of salt in $50$ g. What does $\dfrac{5 + x}{50 + x}$ give?
+* The fraction of salt after adding $x$ g of salt :: Salt and total both rise by $x$.
+- The fraction of salt after adding $x$ g of water :: Water does not add to the top. ::: Thought water adds salt.
+- The mass of salt after adding $x$ g of salt :: The mass of salt is $5 + x$. ::: Read a ratio as a mass.
+- The fraction of salt after removing $x$ g of salt :: Removing would subtract. ::: Missed the signs.
+~plan Look at what changes in the top and in the bottom.
+>> Salt $5 + x$, total $50 + x$ || Both increase by the same amount.
+~rule Concentration | salt $5 + x$ in $50 + x$ g
+~check With $x = 0$ it is the starting fraction, $0.1$.
+?? R(5,50)==R(1,10)
+@@frq Basic | Printing costs
+A printer charges $450$ dollars to set up and $0.60$ dollars for each copy.
+(a) [1] Write the average cost per copy, $C(n)$, for $n$ copies.
+~plan Total cost divided by the number of copies.
+>> $C(n) = \dfrac{450 + 0.6n}{n}$ || Fixed cost plus running cost, shared. || A1
+~skip rule: an average is a total shared by the count
+~check For one copy this gives $450.60$.
+= $C(n) = \dfrac{450 + 0.6n}{n}$
+?? (450+R(6,10)*1)/1==R(4506,10)
+(b) [1] Find the average cost per copy for $300$ copies.
+~plan Substitute the number of copies.
+>> $C(300) = \dfrac{630}{300} = 2.10$ dollars || Evaluate the expression. || A1
+~skip rule: this is direct substitution
+~check Multiplying $2.10$ by $300$ returns the total of $630$.
+= $2.10$ dollars
+?? (450+R(6,10)*300)/300==R(21,10)
+(c) [3] Find the least number of copies for which the average cost is below $1$ dollar.
+~plan Set the average below the target and solve.
+>> $\dfrac{450 + 0.6n}{n} < 1$, so $450 + 0.6n < n$ || Multiply by the positive $n$. || M1
+~rule Multiplying by a positive number | $n > 0$
+>> $n > 1125$ || Solve the line. || A1
+>> $1126$ copies || The number must be a whole number above $1125$. || A1
+~rule Rounding to suit the context | $n > 1125$
+>> [[plot 0 2000 0 5 | fn 450/x+0.6 | ha 1 | xl n | yl C | step 500 1]]
+~check At $1125$ copies the average is exactly one dollar.
+= $1126$ copies
+?? (450+R(6,10)*1126)/1126<1 and (450+R(6,10)*1125)/1125==1
+@@frq On-level | A faster drive
+A trip is $360$ km long. At $30$ km/h faster, the trip takes $1$ hour less. Let $v$ be the original speed in km/h.
+(a) [2] Write an equation for $v$.
+~plan Compare the two travel times.
+>> $\dfrac{360}{v}$ and $\dfrac{360}{v + 30}$ hours || Write the slower and the faster time. || M1
+>> $\dfrac{360}{v} - \dfrac{360}{v + 30} = 1$ || Their difference is one hour. || A1
+~rule Inverse variation | time $= 360 \div$ speed
+~check Both fractions are times in hours, so their difference is one hour.
+= $\dfrac{360}{v} - \dfrac{360}{v + 30} = 1$
+?? (R(360,90)-R(360,120))==1
+(b) [4] Find $v$.
+~plan Clear the denominators to get a quadratic.
+>> $360(v + 30) - 360v = v(v + 30)$ || Multiply by $v(v + 30)$. || M1
+~rule Least common denominator | $v(v + 30)$
+>> $v^2 + 30v - 10\,800 = 0$ || Gather every term on one side. || A1
+>> $(v - 90)(v + 120) = 0$ || Look for two numbers with product $-10\,800$ and sum $30$. || M1
+~rule Factoring a trinomial | $-90$ and $120$
+>> $v = 90$ || A speed is positive, so reject $-120$. || A1
+~check At $90$ km/h the trip takes $4$ hours, and at $120$ km/h it takes $3$.
+= $90$ km/h
+?? sorted(solve(360/x-360/(x+30)-1,x))==[-120,90]
+@@frq Advanced | Filling with brine
+A tank holds $100$ L of pure water. Salt water with $30$ g of salt per litre flows in at $5$ L per minute.
+
+[[plot 0 120 0 35 | fn 150x/(100+5x) | ha 30 | xl t | yl c | step 20 5]]
+(a) [3] Write the concentration $c(t)$ in grams per litre after $t$ minutes, and find $c(10)$.
+~plan Divide the mass of salt by the volume.
+>> Salt $150t$ g in $100 + 5t$ L || Each minute adds $150$ g of salt and $5$ L. || M1
+>> $c(t) = \dfrac{150t}{100 + 5t}$ || Divide the salt by the volume. || A1
+>> $c(10) = \dfrac{1500}{150} = 10$ || Put $t = 10$ into the fraction. || A1
+~skip rule: concentration is salt divided by volume
+~check After ten minutes there are $1500$ g in $150$ L.
+= $c(t) = \dfrac{150t}{100 + 5t}$, $c(10) = 10$ g per litre
+?? 150*10/(100+5*10)==10
+(b) [3] Find when the concentration reaches $20$ g per litre.
+~plan Set the function equal to the target and clear the fraction.
+>> $150t = 20(100 + 5t)$ || Multiply by the denominator. || M1
+~rule Cross multiplication | $\dfrac{150t}{100 + 5t} = 20$
+>> $50t = 2000$ || Collect the $t$ terms. || M1
+>> $t = 40$ minutes || Divide both sides by $50$. || A1
+~check At $40$ minutes the tank has $6000$ g in $300$ L.
+= $40$ minutes
+?? solve(150*t/(100+5*t)-20,t)==[40]
+(c) [2] Explain why the concentration never reaches $30$ g per litre.
+~plan Look at the gap between the value and $30$.
+>> $30 - c(t) = \dfrac{3000}{100 + 5t} > 0$ || Subtract from $30$. || M1
+>> The gap is always positive, so $c$ stays below $30$ || As $t$ grows it shrinks towards zero. || R1
+~rule End behavior of a rational function | $c \to 30$
+~check At $1000$ minutes the value is about $29.4$.
+= $c(t) < 30$ for every $t$
+?? simplify(30-150*t/(100+5*t)-3000/(100+5*t))==0
+@@page 6 | Other quotient functions on the calculator | 5.06 | 1 | Functions | C |
+Graph quotients with exponential, logarithmic and root parts on the calculator and find their key features.
+@@mcq Key idea
+Where does $y = \dfrac{x^2 - 4}{e^x}$ cross the $x$-axis?
+* $x = -2$ and $x = 2$ :: A fraction is zero when its top is zero.
+- $x = 0$ :: Zero is not a root of the top. ::: Used the intercept of the parent function.
+- $x = 2$ only :: A square has two roots. ::: Lost the negative root.
+- Nowhere :: The bottom is never zero, but the top can be. ::: Looked at the bottom only.
+~plan A quotient is zero where the top is zero and the bottom is not.
+>> $x^2 - 4 = 0$, so $x = \pm 2$ || Solve the top.
+~rule Zero of a fraction | $e^x$ is never zero
+>> [[plot -3 5 -6 6 | fn (x^2-4)/e^x | pt -2,0 nw -2 | pt 2,0 ne 2]]
+~check At $x = 2$ and $x = -2$ the top vanishes.
+?? sorted(solve(x**2-4,x))==[-2,2]
+@@mcq Definition
+What are the vertical asymptotes of $y = \dfrac{\ln x}{x - 2}$?
+* $x = 0$ and $x = 2$ :: The logarithm blows up at $0$, and the bottom vanishes at $2$.
+- $x = 2$ only :: The logarithm also becomes unbounded. ::: Forgot the logarithm.
+- $x = 0$ only :: The bottom is zero at $2$. ::: Ignored the denominator.
+- $x = 1$ :: There $\ln x = 0$. ::: Used the zero of the top.
+~plan Check each place where the graph can become unbounded.
+>> As $x \to 0^+$, $\ln x \to -\infty$, and at $x = 2$ the bottom is $0$ || Study both places.
+~rule Logarithm graph | asymptote at $x = 0$
+~rule Vertical asymptote | $x - 2$
+>> [[plot -0.5 6 -6 6 | fn ln(x)/(x-2) | va 0 | va 2]]
+~check Both dashed lines show the graph running off to infinity.
+?? limit(log(x)/(x-2),x,2,'+')==oo
+@@mcq Common mistake
+What is the domain of $y = \dfrac{\sqrt x}{x - 4}$?
+* $x \geq 0$, $x \neq 4$ :: The root needs $x \geq 0$ and the bottom cannot be zero.
+- $x \neq 4$ :: A square root also needs a non-negative input. ::: Looked at the bottom only.
+- $x > 4$ :: Values between $0$ and $4$ are allowed. ::: Required a positive bottom.
+- $x \geq 0$ :: At $4$ the bottom is zero. ::: Looked at the root only.
+~plan Apply the condition from each part of the quotient.
+>> $x \geq 0$ and $x - 4 \neq 0$ || Combine the two conditions.
+~rule Even root domain | under the root: $x$
+~rule Excluded values | $x = 4$
+~check $x = 1$ works, $x = -1$ and $x = 4$ do not.
+?? solve(x-4,x)==[4]
+@@mcq First step
+How should you find the highest point of $y = \dfrac{x}{e^x}$ on a calculator?
+* Graph it and use the maximum tool :: The calculator locates the turning point.
+- Put $x = 0$ :: That gives the intercept. ::: Confused an intercept with a maximum.
+- Set the bottom to zero :: $e^x$ is never zero. ::: Looked for an asymptote.
+- Use the value as $x$ grows large :: That gives the end behavior, not a peak. ::: Used a limit.
+~plan A turning point needs the calculator's graph tools.
+>> Graph, then use G-Solv, MAX || Read the coordinates.
+~rule Viewing window | $-1 \leq x \leq 6$
+>> [[plot -1 6 -1 0.6 | fn x/e^x | pt 1,0.3679 n (1, 0.368) | step 1 0.2]]
+~check Values either side of $1$ are lower.
+?? near(N(1/E),0.368)
+@@frq Basic | A decaying quotient
+Let $f(x) = \dfrac{x}{e^x}$.
+(a) [2] Find the coordinates of the maximum point.
+~plan Use the graph and the calculator's maximum tool.
+>> Graph $y = x e^{-x}$ and use G-Solv, MAX || Let the calculator find the peak. || M1
+>> $(1, 0.368)$ || Read the two coordinates shown. || A1
+~skip rule: the calculator locates the turning point
+~check $f(1)$ is $e^{-1}$, a little over one third.
+= $(1, 0.368)$
+?? near(N(1/E),0.368)
+(b) [2] Write down the horizontal asymptote and the intercept.
+~plan Look at large inputs and at zero.
+>> $y = 0$ || The exponential grows much faster than $x$. || A1
+~rule Exponential limits | $e^x$ on the bottom
+>> $(0, 0)$ || The top is zero at $0$. || A1
+~rule Zero of a fraction | numerator $x$
+>> [[plot -1 8 -1.5 0.8 | fn x/e^x | ha 0 | pt 1,0.368 n (1, 0.368) | step 1 0.5]]
+~check At $x = 20$ the value is almost zero.
+= $y = 0$, $(0, 0)$
+?? limit(x/exp(x),x,oo)==0
+@@frq On-level | A logarithm on top
+Let $g(x) = \dfrac{\ln x}{x}$ for $x > 0$.
+(a) [2] Find the $x$-intercept and the maximum point.
+~plan Set the top to zero, and use the graph for the peak.
+>> $(1, 0)$ || The logarithm is zero at $1$. || A1
+~rule Meaning of a logarithm | $\ln 1 = 0$
+>> $(2.72, 0.368)$ || G-Solv, MAX. || A1
+~check The peak is at $x = e$, with height $1 \div e$.
+= $(1, 0)$ and $(2.72, 0.368)$
+?? near(N(E),2.72) and near(N(1/E),0.368)
+(b) [2] Write down the equations of both asymptotes.
+~plan Look near zero and far to the right.
+>> $x = 0$ || The values fall without bound as $x$ nears $0$. || A1
+~rule Logarithm graph | unbounded near $0$
+>> $y = 0$ || The bottom grows faster than the logarithm. || A1
+>> [[plot -0.5 14 -2 0.8 | fn ln(x)/x | va 0 | ha 0 | step 2 0.5]]
+~check Far out, at $x = 1000$, the curve is within $0.007$ of the axis.
+= $x = 0$ and $y = 0$
+?? limit(log(x)/x,x,oo)==0
+(c) [2] Solve $g(x) = 0.2$.
+~plan Read the two crossing points of the graph with the line.
+>> Graph $y = g(x)$ and $y = 0.2$ || Use G-Solv, ISCT. || M1
+~rule Intersections | $g(x) = 0.2$
+>> $x = 1.30$ or $x = 12.7$ || Both crossings. || A1
+~check Each value of $x$ returns about $0.200$ when put into $g$.
+= $x = 1.30$ or $x = 12.7$
+?? near(N(log(R(1296,1000))/R(1296,1000)),0.2) and near(N(log(R(12713,1000))/R(12713,1000)),0.2)
+@@frq Advanced | An exponential quotient
+Let $h(x) = \dfrac{e^x}{x - 2}$.
+(a) [3] Write down the vertical asymptote, and find the coordinates of the local minimum.
+~plan Use the bottom for the asymptote and the graph for the turning point.
+>> $x = 2$ || The bottom is zero there. || A1
+~rule Vertical asymptote | $x - 2$
+>> $(3, 20.1)$ || G-Solv, MIN, to the right of $2$. || M1A1
+~check The minimum value is $e^3$, about $20.09$.
+= $x = 2$, $(3, 20.1)$
+?? near(N(exp(3)),20.1)
+(b) [2] Solve $h(x) = -1$.
+~plan The calculator finds where the graph meets the level line.
+>> Graph $y = -1$ and find the intersection || Use G-Solv, ISCT. || M1
+~rule Intersections | $h(x) = -1$
+>> $x = 0.443$ || The crossing left of $2$. || A1
+~check At $0.443$ the top is $1.557$ and the bottom is $-1.557$.
+= $x = 0.443$
+?? near(N(exp(R(443,1000))),N(2-R(443,1000)))
+(c) [2] Find the values of $k$ for which $h(x) = k$ has no solution.
+~plan Find the outputs that the graph never takes.
+>> Left branch gives $y < 0$, right branch gives $y \geq e^3$ || Read the range from the graph. || M1
+>> [[plot -4 6 -15 40 | fn e^x/(x-2) | va 2 | pt 3,20.09 se (3, 20.1) | step 1 10]]
+>> $0 \leq k < e^3$ || These heights are never reached. || A1
+~skip rule: the range is read from the graph
+~check The line $y = 0$ is never met, since $e^x$ is positive.
+= $0 \leq k < e^3$
+?? solve(exp(x)/(x-2),x)==[]

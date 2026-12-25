@@ -485,3 +485,4 @@ Fractions with a repeated factor | $\dfrac{px + q}{(x - a)^2} = \dfrac{A}{x - a}
 Dividing complex numbers | $\dfrac{a + bi}{c + di} = \dfrac{(a + bi)(c - di)}{c^2 + d^2}$ | Multiplying by the conjugate makes the denominator real.
 Dividing in polar form | divide the lengths and subtract the angles | Multiplying complex numbers multiplies their lengths and adds their angles, so dividing undoes both.
 Difference quotient | $\dfrac{f(x + h) - f(x)}{h}$ with $h \ne 0$ | It is the slope of the line through two points of the graph that are $h$ apart.
+Concentration | the fraction of salt $= \dfrac{\text{mass of salt}}{\text{total mass}}$ | A fraction of a mixture compares one part with everything in it.

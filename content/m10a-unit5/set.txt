@@ -1,0 +1,287 @@
+@@mcq 1 | Key idea
+What is the horizontal asymptote of $y = \dfrac{3 - 4x}{x + 2}$?
+* $y = -4$ :: Compare the coefficients of $x$ on the top and bottom.
+- $y = 3$ :: The constants do not decide the end behavior. ::: Used the constant of the top.
+- $y = \dfrac32$ :: That is the value at $x = 0$. ::: Gave the $y$-intercept.
+- $x = -2$ :: That line is vertical. ::: Gave the other asymptote.
+~plan For large inputs only the leading terms matter.
+>> $y = \dfrac{-4}{1} = -4$ || Take the coefficients of $x$.
+~rule End behavior of a rational function | degrees are equal
+~check At $x = 998$ the value is $-3989 \div 1000$, near $-4$.
+?? limit((3-4*x)/(x+2),x,oo)==-4
+@@mcq 2 | First step
+The graph of $y = \dfrac{3x^2 - 2x + 1}{x}$ has which oblique asymptote?
+* $y = 3x - 2$ :: Divide each term of the top by $x$.
+- $y = 3x + 1$ :: The constant $1$ becomes $\tfrac1x$. ::: Carried the last term into the line.
+- $y = 3x$ :: The middle term also survives. ::: Kept only the leading term.
+- $y = x - 2$ :: The leading coefficient is $3$. ::: Lost the coefficient.
+~plan With a single term below, split the fraction.
+>> $y = 3x - 2 + \dfrac1x$ || Divide every term by $x$.
+~rule Splitting a fraction | bottom $x$
+~check The leftover $\tfrac1x$ goes to zero for large $x$.
+?? cancel((3*x**2-2*x+1)/x-(3*x-2+1/x))==0
+@@mcq 3 | Common mistake
+Simplify $\dfrac{x^2 - 25}{x^2 - 5x}$ for $x \neq 0, 5$.
+* $\dfrac{x + 5}{x}$ :: Factor, then cancel $x - 5$.
+- $\dfrac{5}{x}$ :: Terms cannot be cancelled one by one. ::: Cancelled $x^2$ and divided $25$ by $5x$.
+- $\dfrac{x - 5}{x}$ :: The difference of squares has both signs. ::: Cancelled the wrong bracket.
+- $1 + 5x$ :: The $x$ belongs on the bottom. ::: Turned the fraction upside down.
+~plan Factor both and then look for a common bracket.
+>> $\dfrac{(x - 5)(x + 5)}{x(x - 5)} = \dfrac{x + 5}{x}$ || Factor and cancel.
+~rule Difference of squares | $x^2 - 25$
+~check At $x = 1$ both give $6$.
+?? cancel((x**2-25)/(x**2-5*x)-(x+5)/x)==0
+@@mcq 4 | Conclusion
+Which is the solution of $\dfrac{x - 2}{x + 3} < 0$?
+* $-3 < x < 2$ :: The fraction is negative between the two critical values.
+- $x < -3$ or $x > 2$ :: There the fraction is positive. ::: Reversed the sign.
+- $x < 2$ :: Below $-3$ both parts are negative. ::: Looked at the top only.
+- $-3 \leq x \leq 2$ :: Neither end is a solution. ::: Included the end points.
+~plan Find where the sign can change and test one value.
+>> Critical values $-3$ and $2$ || From the bottom and the top.
+~rule Sign of a rational function | test $x = 0$
+>> $-\dfrac23 < 0$ at $x = 0$ || So the middle interval works.
+~check A value such as $x = 5$ gives a positive fraction.
+?? solve_univariate_inequality((x-2)/(x+3)<0,x,relational=False)==Interval.open(-3,2)
+@@mcq 5 | Definition
+A machine takes $6$ hours to finish a job. What part of the job does it do in $2$ hours?
+* $\dfrac13$ :: It does $\tfrac16$ each hour.
+- $\dfrac16$ :: That is the part for one hour. ::: Used only one hour.
+- $3$ :: A part of one job is less than $1$. ::: Divided the hours the wrong way.
+- $12$ :: Hours do not multiply into a part of a job. ::: Multiplied the numbers.
+~plan Find the rate for one hour, then multiply by the time.
+>> $\dfrac16 \times 2 = \dfrac13$ || Rate times time.
+~rule Rate of work | rate $\tfrac16$ per hour
+~check Three such periods of two hours finish exactly one job.
+?? R(1,6)*2==R(1,3)
+@@mcq 6 | Key idea
+For $y = \dfrac{e^x - 1}{x}$, what happens at $x = 0$?
+* The function has no value, but the graph approaches $1$ :: The bottom is zero, and nearby values are close to $1$.
+- The graph has a vertical asymptote :: The values do not grow large. ::: Assumed every zero of the bottom is an asymptote.
+- The graph passes through $(0, 0)$ :: The function is not defined at $0$. ::: Set the top to zero only.
+- The graph has $y = 0$ :: The nearby values are near $1$. ::: Used the top alone.
+~plan Both top and bottom are zero there, so test nearby values on the calculator.
+>> $x = 0.001$ gives $1.0005$ || Values on each side.
+>> $x = -0.001$ gives $0.9995$ || So the graph heads towards $1$.
+~rule Hole in a graph | the point $(0, 1)$ is missing
+>> [[plot -3 3 -1 6 | fn (e^x-1)/x | open 0,1]]
+~check Both sides settle on the same height.
+?? limit((exp(x)-1)/x,x,0)==1
+@@frq 1 | On-level | Sketch with asymptotes
+Let $f(x) = \dfrac{3x + 6}{x - 5}$.
+(a) [2] Find the equations of the asymptotes.
+~plan Use the bottom for one and the leading terms for the other.
+>> $x = 5$ || The bottom is zero. || A1
+~rule Vertical asymptote | $x - 5$
+>> $y = 3$ || Divide the leading coefficients. || A1
+~rule End behavior of a rational function | degree $1$ over degree $1$
+~check At $x = 505$ the value is $3.04$.
+= $x = 5$, $y = 3$
+?? limit((3*x+6)/(x-5),x,oo)==3
+(b) [2] Find the coordinates of the intercepts.
+~plan Put each variable equal to zero.
+>> $(-2, 0)$ || The top is zero when $x = -2$. || A1
+~rule Zero of a fraction | $3x + 6 = 0$
+>> $\left(0, -\dfrac65\right)$ || Substitute $x = 0$. || A1
+~check The top at $-2$ is $-6 + 6$, so the value is zero.
+= $(-2, 0)$, $\left(0, -\dfrac65\right)$
+?? ((3*x+6)/(x-5)).subs(x,0)==R(-6,5)
+(c) [2] Sketch the graph.
+~plan Dashed asymptotes first, then the two branches.
+>> Dashed lines $x = 5$ and $y = 3$ || Mark the asymptotes first. || A1
+>> [[plot -10 18 -14 20 | fn (3x+6)/(x-5) | va 5 | ha 3 | pt -2,0 nw (−2, 0)]] || Each branch bends toward both dashed lines. || A1
+~skip rule: the sketch uses the results of the earlier parts
+~check At $x = 6$ the value is $24$, high on the right branch.
+= Two branches, asymptotes $x = 5$, $y = 3$
+?? ((3*x+6)/(x-5)).subs(x,6)==24
+@@frq 2 | On-level | Divide then solve
+Let $f(x) = \dfrac{x^2 - 4x + 7}{x - 1}$.
+(a) [3] Write $f(x)$ in the form $x + p + \dfrac{q}{x - 1}$.
+~plan Long division by the linear bottom.
+>> $x^2 - 4x + 7 = x(x - 1) - 3x + 7$ || First step of the division. || M1
+~rule Polynomial long division | first term $x$
+>> $-3x + 7 = -3(x - 1) + 4$ || Second step. || M1
+>> $f(x) = x - 3 + \dfrac{4}{x - 1}$ || Divide through by $x - 1$. || A1
+~rule Division statement | remainder $4$
+~check The input $2$ returns $3$ whichever version is used.
+= $x - 3 + \dfrac{4}{x - 1}$
+?? expand((x-3)*(x-1)+4)==x**2-4*x+7
+(b) [2] Write down the asymptotes.
+~plan Read them from part (a).
+>> $x = 1$ || The bottom is zero there. || A1
+>> $y = x - 3$ || The quotient part is the slanted line. || A1
+~rule Slant asymptote | quotient $x - 3$
+~check Far out the fraction is very small, so the graph hugs the line.
+= $x = 1$, $y = x - 3$
+?? limit(4/(x-1),x,oo)==0
+(c) [2] Find where the graph is exactly $2$ units above the oblique asymptote.
+~plan The gap is the fraction part.
+>> $\dfrac{4}{x - 1} = 2$ || Set the gap to $2$. || M1
+>> $x = 3$ || Divide $4$ by $2$, then add $1$. || A1
+>> [[plot -5 9 -10 12 | fn (x^2-4x+7)/(x-1) | fd x-3 | va 1 | pt 3,2 n (3, 2)]]
+~skip rule: this only solves a one-step equation
+~check The line at $3$ is at height $0$ and the curve at $2$.
+= $x = 3$
+?? solve(4/(x-1)-2,x)==[3]
+@@frq 3 | On-level | Multiply and subtract
+Simplify fully.
+(a) [3] $\dfrac{x^2 - 9}{2x + 8} \cdot \dfrac{x + 4}{x - 3}$
+~plan Factor first, then cancel.
+>> $\dfrac{(x - 3)(x + 3)}{2(x + 4)} \cdot \dfrac{x + 4}{x - 3}$ || Factor the squares and the common $2$. || M1
+~rule Difference of squares | $x^2 - 9$
+>> $\dfrac{x + 3}{2}$ || Cancel both brackets. || M1A1
+~rule Multiplying fractions | numerators and denominators
+~check Both the starting product and the short form equal $2$ when $x = 1$.
+= $\dfrac{x + 3}{2}$
+?? cancel((x**2-9)/(2*x+8)*(x+4)/(x-3)-(x+3)/2)==0
+(b) [3] $\dfrac{4}{x - 3} - \dfrac{2}{x + 1}$
+~plan Use the product of the two bottoms.
+>> $\dfrac{4(x + 1) - 2(x - 3)}{(x - 3)(x + 1)}$ || Common denominator. || M1
+~rule Equivalent fractions | factors $x + 1$ and $x - 3$
+>> $= \dfrac{4x + 4 - 2x + 6}{(x - 3)(x + 1)}$ || Watch the sign on the second bracket. || M1
+~rule Adding fractions | subtract the tops
+>> $= \dfrac{2x + 10}{(x - 3)(x + 1)}$ || Collect. || A1
+~check At $x = 5$: $2 - \tfrac13$ is $20 \div 12$.
+= $\dfrac{2x + 10}{(x - 3)(x + 1)}$
+?? cancel(4/(x-3)-2/(x+1)-(2*x+10)/((x-3)*(x+1)))==0
+@@frq 4 | On-level | A false root
+Solve $\dfrac{x}{x - 2} + \dfrac{2}{x + 1} = \dfrac{6}{(x - 2)(x + 1)}$.
+
+(a) [2] State the values of $x$ that are not allowed.
+~plan Look at every bottom in the equation.
+>> $x = 2$ || The first bottom is zero. || A1
+>> $x = -1$ || The second bottom is zero. || A1
+~rule Excluded values | $(x - 2)(x + 1) = 0$
+~check The right side has no value at these two inputs.
+= $x \neq 2, -1$
+?? sorted(solve((x-2)*(x+1),x))==[-1,2]
+(b) [4] Solve the equation.
+~plan Multiply by the common bottom, solve, then test each root.
+>> $x(x + 1) + 2(x - 2) = 6$ || Multiply each term. || M1
+~rule Least common denominator | $(x - 2)(x + 1)$
+>> $x^2 + 3x - 10 = 0$, so $(x + 5)(x - 2) = 0$ || Simplify and factor. || M1A1
+~rule Factoring a trinomial | $5$ and $-2$
+>> $x = -5$ only || Reject $2$, which is not allowed. || R1
+~rule Extraneous solution | $x = 2$
+~check At $x = -5$ both sides equal $\tfrac{3}{14}$.
+= $x = -5$
+?? solve(x/(x-2)+2/(x+1)-6/((x-2)*(x+1)),x)==[-5]
+@@frq 5 | On-level | Two painters
+Painter A takes $3$ hours longer than painter B to paint a room. Together they take $2$ hours. Let $x$ be the time in hours that B takes alone.
+(a) [2] Write an equation for $x$.
+~plan Add the fractions of the room done in one hour.
+>> $\dfrac1x$ and $\dfrac{1}{x + 3}$ are the parts done by B and A in an hour || Each rate is one over the time. || M1
+>> $\dfrac1x + \dfrac{1}{x + 3} = \dfrac12$ || Together the rate is one half of a room an hour. || A1
+~rule Rate of work | combined rate $\tfrac12$
+~check Both sides are parts of the room painted in one hour.
+= $\dfrac1x + \dfrac{1}{x + 3} = \dfrac12$
+?? R(1,3)+R(1,6)==R(1,2)
+(b) [4] Find the time each painter takes alone.
+~plan Clear the fractions and solve the quadratic.
+>> $2(x + 3) + 2x = x(x + 3)$ || Multiply by $2x(x + 3)$. || M1
+~rule Least common denominator | $2x(x + 3)$
+>> $x^2 - x - 6 = 0$, so $(x - 3)(x + 2) = 0$ || Collect terms and factor. || M1
+~rule Factoring a trinomial | $-3$ and $2$
+>> $x = 3$ || A time is positive. || A1
+>> A takes $6$ hours || Add $3$. || A1
+~check In two hours B paints $\tfrac23$ and A paints $\tfrac13$.
+= B: $3$ hours, A: $6$ hours
+?? sorted(solve(1/x+1/(x+3)-R(1,2),x))==[-2,3]
+@@frq 6 | On-level | A drug in the blood
+The concentration of a drug $t$ hours after it is taken is $C(t) = \dfrac{8t}{e^{0.5t}}$ mg per litre.
+
+[[plot 0 12 0 7 | fn 8x/e^(0.5x) | xl t | yl C | step 2 1]]
+(a) [3] Use your calculator to find the highest concentration and when it occurs.
+~plan The graph's maximum tool gives both values.
+>> Graph $y = 8x e^{-0.5x}$ || Choose a window with $0 \leq x \leq 12$. || M1
+~rule Viewing window | $0 \leq x \leq 12$
+>> $(2, 5.89)$ || G-Solv, MAX. || A1
+>> Highest $5.89$ mg per litre after $2$ hours || State both values. || A1
+~check The formula at $t = 2$ is $16 \div e$, about $5.886$.
+= $5.89$ mg per litre at $t = 2$ hours
+?? near(16/E,5.89)
+(b) [3] The drug works when the concentration is at least $3$ mg per litre. For how long is this?
+~plan Find the two times when the curve meets the level $3$.
+>> Intersect with $y = 3$: $t = 0.476$ and $t = 5.30$ || Use G-Solv, ISCT twice. || M1A1
+~rule Intersections | $C(t) = 3$
+>> $5.30 - 0.476 = 4.82$ hours || Subtract the times. || A1
+~rule Keep unrounded values | subtract before rounding
+~check The gap between the two crossings is a little under five hours.
+= $4.82$ hours
+?? near(N(8*R(4757,10000)*exp(-R(4757,20000))),3) and near(N(8*R(52953,10000)*exp(-R(52953,20000))),3)
+@@frq 1,2,3 | Multistage | One function, four ways
+Let $f(x) = \dfrac{x^2 + x - 6}{x + 2}$.
+(a) [3] Write $f(x)$ as $x + p + \dfrac{q}{x + 2}$, and write down the asymptotes.
+~plan Divide by $x + 2$.
+>> $x^2 + x - 6 = (x + 2)(x - 1) - 4$ || Divide the top. || M1
+~rule Division statement | divisor $x + 2$
+>> $f(x) = x - 1 - \dfrac{4}{x + 2}$ || Divide through. || A1
+>> $x = -2$, $y = x - 1$ || Zero bottom and quotient. || A1
+~rule Slant asymptote | quotient $x - 1$
+~check At $x = 0$ the two forms both give $-3$.
+= $x - 1 - \dfrac{4}{x + 2}$; $x = -2$, $y = x - 1$
+?? expand((x+2)*(x-1)-4)==x**2+x-6
+(b) [3] Find all the intercepts.
+~plan Factor the top.
+>> $(x + 3)(x - 2) = 0$, so $(-3, 0)$ and $(2, 0)$ || The top vanishes. || M1A1
+~rule Factoring a trinomial | $3$ and $-2$
+>> $(0, -3)$ || Substitute zero. || A1
+~check Neither intercept input makes the bottom zero.
+= $(-3, 0)$, $(2, 0)$, $(0, -3)$
+?? sorted(solve(x**2+x-6,x))==[-3,2]
+(c) [3] Solve $f(x) \geq 0$.
+~plan Use the zeros and the asymptote as critical values.
+>> Critical values $-3$, $-2$, $2$ || Zeros and excluded value. || M1
+~rule Sign of a rational function | test each interval
+>> $f(-4) < 0$, $f(-2.5) > 0$, $f(0) < 0$, $f(3) > 0$ || Test one point in each interval. || M1
+>> $-3 \leq x < -2$ or $x \geq 2$ || Keep the zeros, drop $-2$. || A1
+~check At $x = 1$ the value is $-\tfrac43$, correctly left out.
+= $-3 \leq x < -2$ or $x \geq 2$
+?? solve_univariate_inequality((x**2+x-6)/(x+2)>=0,x,relational=False)==Union(Interval.Ropen(-3,-2),Interval(2,oo))
+(d) [2] Sketch the graph, showing your answers above.
+~plan Draw the slanted and vertical dashed lines first.
+>> Dashed lines $x = -2$ and $y = x - 1$ || Draw the asymptotes first. || A1
+>> [[plot -10 8 -14 8 | fn (x^2+x-6)/(x+2) | fd x-1 | va -2 | pt -3,0 nw (−3, 0) | pt 2,0 se (2, 0)]] || Two branches, one on each side of x = −2. || A1
+~skip rule: the sketch collects the earlier results
+~check Above the axis the graph lies over exactly the intervals from part (c).
+= Sketch with $x = -2$ and $y = x - 1$
+?? ((x**2+x-6)/(x+2)).subs(x,0)==-3
+@@frq 4,5,6 | Multistage | A boat on a river
+A boat goes $36$ km downstream and then $36$ km back. The current flows at $3$ km/h and the boat's speed in still water is $v$ km/h, with $v > 3$.
+(a) [2] Write an expression for the total time $T(v)$ in hours.
+~plan The current adds to the speed one way and takes away the other way.
+>> $\dfrac{36}{v + 3}$ hours downstream || The current adds to the speed. || A1
+>> $T(v) = \dfrac{36}{v + 3} + \dfrac{36}{v - 3}$ || Add the time back against the current. || A1
+~rule Inverse variation | time $= 36 \div$ speed
+~check At $v = 9$ the two legs take $3$ and $6$ hours.
+= $T(v) = \dfrac{36}{v + 3} + \dfrac{36}{v - 3}$
+?? 36/(9+3)+36/(9-3)==9
+(b) [2] Write $T(v)$ as a single fraction.
+~plan Use the common denominator.
+>> $\dfrac{36(v - 3) + 36(v + 3)}{(v + 3)(v - 3)}$ || Combine the fractions. || M1
+~rule Equivalent fractions | factors $v - 3$, $v + 3$
+>> $= \dfrac{72v}{v^2 - 9}$ || Simplify the top. || A1
+~rule Difference of squares | $(v + 3)(v - 3)$
+~check With $v = 9$ this is $648 \div 72$.
+= $\dfrac{72v}{v^2 - 9}$
+?? cancel(36/(x+3)+36/(x-3)-72*x/(x**2-9))==0
+(c) [3] The total time is $5$ hours. Find $v$.
+~plan Cross multiply and solve the quadratic.
+>> $72v = 5(v^2 - 9)$ || Set $T = 5$. || M1
+~rule Cross multiplication | $\dfrac{72v}{v^2 - 9} = 5$
+>> $5v^2 - 72v - 45 = 0$, so $v = 15$ or $v = -0.6$ || Use the quadratic formula. || M1A1
+~rule Quadratic formula | $a = 5$, $b = -72$, $c = -45$
+~check At $15$ km/h the legs take $2$ and $3$ hours.
+= $15$ km/h
+?? sorted(solve(5*x**2-72*x-45,x))==[-R(3,5),15]
+(d) [3] For which speeds is the total time less than $8$ hours?
+~plan Solve the inequality with $v > 3$, so the bottom is positive.
+>> $72v < 8(v^2 - 9)$, so $v^2 - 9v - 9 > 0$ || Multiply by the positive bottom. || M1
+~rule Multiplying by a positive number | $v^2 - 9 > 0$
+>> $v = \dfrac{9 \pm \sqrt{117}}{2}$ at the zeros || Find where the quadratic is zero. || A1
+~rule Quadratic formula | $a = 1$, $b = -9$, $c = -9$
+>> $v > 9.91$ || The speed must exceed the positive zero. || A1
+>> [[plot 4 20 0 20 | fn 72x/(x^2-9) | ha 8 | xl v | yl T | step 2 4]]
+~check At $v = 10$ the time is $720 \div 91$, under eight hours.
+= $v > 9.91$ km/h
+?? near((9+sqrt(117))/2,9.91)

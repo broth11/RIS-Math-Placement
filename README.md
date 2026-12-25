@@ -9,7 +9,7 @@ Practice for students preparing for an RIS math placement test. Students pick th
 | Math 10 Regular | Math 9 Regular, Semester 1 (Units 1 to 6) | Practice only |
 | Math 10 Accelerated | Math 9 Accelerated, Units 1 and 2 | A lesson, then practice |
 | AP Precalculus, IB MAI SL, IB MAA SL | Math 10 Regular, Semester 1 (Units 1 to 4) | Practice only |
-| IB MAA HL | Math 10 Accelerated (Units 1 to 4) | Practice only |
+| IB MAA HL | Math 10 Accelerated (Units 1 to 5) | Practice only |
 | IB MAI HL | The skills in Math 10 Accelerated Units 1 to 4 that its placement test or the course itself uses, including all the probability distributions, and Inverse of a rational function from Math 10 Regular | Practice only |
 | AP Calculus AB or BC | AP Precalculus Units 1 to 3 (polynomial and rational functions, 17 skills; exponential and logarithmic functions, 15 skills; trigonometric and polar functions, 15 skills) and 5 more placement-test skills (laws of sines and cosines, vectors, partial fractions, complex division, difference quotient) | Practice only: 5 multiple choice and 4 written questions a skill |
 
