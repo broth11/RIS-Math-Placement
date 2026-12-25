@@ -385,3 +385,24 @@ Slant asymptote | when the top has degree one more than the bottom, the quotient
 Vertical asymptote | a factor of the denominator that does not cancel gives a vertical asymptote where it is $0$ | Near that input the bottom is tiny and the top is not, so the quotient is huge.
 Height of a hole | the $y$-coordinate of a hole is the value of the simplified function there | The simplified function matches the original everywhere except at that one input, so it shows where the graph is heading.
 Binomial theorem | $(a + b)^n$ has the terms $\dbinom{n}{r}a^{n - r}b^r$ for $r = 0$ to $n$ | Each term comes from choosing $b$ from $r$ of the $n$ brackets, and there are $\dbinom{n}{r}$ ways to choose them.
+
+# AP Precalculus Unit 2: exponential and logarithmic functions
+Term from a known term | arithmetic: $a_n = a_k + d(n - k)$. Geometric: $g_n = g_k\, r^{n-k}$ | From term $k$ to term $n$ there are $n - k$ equal steps, each adding $d$ or multiplying by $r$.
+Linear and exponential change | over equal input steps a linear function adds a fixed amount and an exponential function multiplies by a fixed factor | A constant slope adds the same rise each time, while $ab^x$ picks up one more factor of $b$ each time.
+Exponential limits | for $a > 0$: if $b > 1$, $ab^x$ tends to $\infty$ as $x \to \infty$ and to $0$ as $x \to -\infty$; if $0 < b < 1$ the two ends swap | Repeated multiplication by more than $1$ grows without bound, and by less than $1$ shrinks toward $0$.
+Exponential concavity | $ab^x$ with $b > 0$, $b \ne 1$ is concave up if $a > 0$ and concave down if $a < 0$ | Its rate of change is a multiple of $b^x$ that keeps rising when $a > 0$, and a negative $a$ turns the graph over.
+Continuous growth base | $y = ae^{kt}$, with $k > 0$ for growth and $k < 0$ for decay | $e^{kt} = (e^k)^t$, so $e^k$ is the multiplier for one unit of time.
+Shift that shows proportional change | if the values $y - c$ have a constant ratio, then $y = ab^x + c$ | Removing the fixed part leaves the part that is multiplied each step.
+Residual plot | a model is suitable when its residuals show no pattern | A curve left in the residuals is structure that the model missed.
+Over and under estimates | a positive residual means the model is too low, and a negative residual means it is too high | The residual is actual minus predicted.
+Meaning of a logarithm | $\log_b c = a$ exactly when $b^a = c$, with $b > 0$, $b \ne 1$, $c > 0$ | A logarithm is the exponent that the base needs to make $c$.
+Logarithm undoes exponential | $\log_b(b^x) = x$ and $b^{\log_b x} = x$ for $x > 0$ | The two functions are inverses, so each cancels the other.
+Logarithm graph | $y = a\log_b x$ has domain $x > 0$ and the vertical asymptote $x = 0$; with $b > 1$ and $a > 0$ it increases and is concave down | It is the reflection of an exponential graph in the line $y = x$.
+Ratios in and steps out | a logarithmic function adds a fixed amount each time the input is multiplied by a fixed factor | This is the exponential pattern read backwards.
+Product law of logarithms | $\log_b(xy) = \log_b x + \log_b y$ | Multiplying two powers of $b$ adds their exponents, and a logarithm is an exponent.
+Quotient law of logarithms | $\log_b\dfrac{x}{y} = \log_b x - \log_b y$ | Dividing powers of $b$ subtracts their exponents.
+Change of base | $\log_b x = \dfrac{\log_a x}{\log_a b}$ | If $b^u = x$, taking logarithms to base $a$ gives $u\log_a b = \log_a x$.
+Positive argument | $\log_b X$ is defined only when $X > 0$ | No power of a positive base is zero or negative.
+Equal logarithms | if $\log_b M = \log_b N$ with $M, N > 0$, then $M = N$ | A logarithm never repeats a value, so equal outputs come from equal inputs.
+Logarithmic model | $y = a + b\ln x$, with $b > 0$ for slowing growth | It rises by the same amount each time $x$ is multiplied by the same factor.
+Semi-log plot | if $y = ab^x$ with $a > 0$, then $\log y = \log a + x\log b$ is a line in $x$ | The product and power laws turn repeated multiplication into repeated addition.

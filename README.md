@@ -11,7 +11,7 @@ Practice for students preparing for an RIS math placement test. Students pick th
 | AP Precalculus, IB MAI SL, IB MAA SL | Math 10 Regular, Semester 1 (Units 1 to 4) | Practice only |
 | IB MAA HL | Math 10 Accelerated, Semester 1 (Units 1 to 3) | Practice only |
 | IB MAI HL | The skills in those three units that its placement test or the course itself uses, including all the probability distributions, and Inverse of a rational function from Math 10 Regular | Practice only |
-| AP Calculus AB or BC | AP Precalculus Unit 1 (polynomial and rational functions, 17 skills); Units 2 and 3 and the other placement-test topics are being built | Practice only: 5 multiple choice and 4 written questions a skill |
+| AP Calculus AB or BC | AP Precalculus Units 1 and 2 (polynomial and rational functions, 17 skills; exponential and logarithmic functions, 15 skills); Unit 3 and the other placement-test topics are being built | Practice only: 5 multiple choice and 4 written questions a skill |
 
 Which units each class sees is set in `COURSES` at the top of `docs/js/app.js`.
 

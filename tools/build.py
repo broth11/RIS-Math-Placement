@@ -49,6 +49,7 @@ UNITS = {
     "a3": ("m10a-unit3", 3, "Counting Techniques and Probability Distributions"),
     # AP Precalculus (p): practice for students entering AP Calculus.
     "p1": ("apc-unit1", 1, "Polynomial and Rational Functions"),
+    "p2": ("apc-unit2", 2, "Exponential and Logarithmic Functions"),
 }
 
 def err(where, msg):

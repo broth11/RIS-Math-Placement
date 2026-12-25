@@ -1,0 +1,523 @@
+@@mcq 1 | Common mistake
+An arithmetic sequence has $a_1 = 50$ and $a_2 = 43$. What is $a_6$?
+* $15$ :: $50 + 5(-7)$.
+- $8$ :: That is the seventh term. ::: Used six steps.
+- $85$ :: The difference is negative. ::: Added where the sequence falls.
+- $22$ :: That is $50 - 4(7)$. ::: Used four steps.
+~plan Count five steps from the first term.
+>> $a_6 = 50 + 5(-7) = 15$ || Apply the common difference five times.
+~rule Arithmetic sequence
+~check The terms run $50, 43, 36, 29, 22, 15$.
+?? 50+5*(-7)==15
+@@mcq 2 | Key idea
+Over each equal interval, $p$ loses $12$ units and $q$ loses $12\%$. Which is correct?
+* $p$ is linear and $q$ is exponential. :: One subtracts, one multiplies.
+- $p$ is exponential and $q$ is linear. :: The names are reversed. ::: Swapped the two kinds of change.
+- Both are linear. :: A percent loss shrinks in size. ::: Treated a percent as a fixed amount.
+- Both are exponential. :: A fixed amount is not a factor. ::: Treated a fixed loss as a factor.
+~plan Ask whether the change is an amount or a factor.
+>> Fixed amount for $p$, fixed factor $0.88$ for $q$ || Name each pattern.
+~rule Linear and exponential change
+~check From $100$, the values are $88, 76$ for $p$ and $88, 77.44$ for $q$.
+?? 100*0.88*0.88==77.44 or abs(100*0.88*0.88-77.44)<1e-9
+@@mcq 3 | Exam style
+Which statement about $y = 7\left(\dfrac{5}{3}\right)^x$ is true?
+* It increases and approaches $0$ as $x \to -\infty$. :: The base exceeds $1$.
+- It decreases, since $\tfrac53$ is a fraction. :: The base is bigger than $1$. ::: Treated any fraction as decay.
+- It approaches $7$ as $x \to -\infty$. :: $7$ is the value at $0$. ::: Used the intercept as the limit.
+- It is concave down. :: The coefficient is positive. ::: Took the base to set the bend.
+~plan Compare the base with $1$ and check the sign.
+>> $\dfrac53 > 1$ and $7 > 0$ || Read the two numbers.
+~rule Exponential limits | $b = \tfrac53$
+~check Far to the left, at $-10$, the value is already tiny.
+?? 7*Rational(5,3)**(-10)<0.1
+@@mcq 4 | First step
+To solve $4^{x+1} = 8$, rewrite both sides with base:
+* $2$ :: $4 = 2^2$ and $8 = 2^3$.
+- $4$ :: $8$ is not a whole power of $4$. ::: Picked one of the numbers without checking.
+- $8$ :: $4$ is not a whole power of $8$. ::: Picked the other number.
+- $10$ :: That gives only decimals. ::: Reached for the common logarithm.
+~plan Find the common base.
+>> $2^{2x+2} = 2^3$, so $x = \dfrac12$ || Compare the exponents.
+~rule Matching exponents
+~check A half step above $1$ in the exponent turns $4$ into $8$.
+?? 4**Rational(3,2)==8
+@@mcq 5 | Conclusion
+A substance has a half-life of $30$ years and starts at $64$ grams. How much is left after $90$ years?
+* $8$ grams :: Three halvings.
+- $32$ grams :: That is one halving. ::: Stopped after one half-life.
+- $21.3$ grams :: The amount is not divided by $3$. ::: Divided by the number of periods.
+- $0$ grams :: Exponential decay never reaches $0$. ::: Took a linear loss.
+~plan Count the half-lives.
+>> $64 \cdot \left(\dfrac12\right)^3 = 8$ || Halve three times.
+~rule Exponential decay
+~check Halving in turn: $32$, then $16$, then $8$.
+?? 64*Rational(1,2)**3==8
+@@mcq 6 | Common mistake
+A model predicts $200$ but the actual value is $188$. The residual and the model are:
+* $-12$, an overestimate :: The model is above the data.
+- $12$, an underestimate :: The model is higher than the data. ::: Subtracted predicted from actual in reverse.
+- $-12$, an underestimate :: A high model is an overestimate. ::: Matched a negative residual with a low model.
+- $12$, an overestimate :: The sign is wrong. ::: Kept the sign of predicted minus actual.
+~plan Actual minus predicted.
+>> $188 - 200 = -12$ || Subtract the prediction from the data.
+~rule Over and under estimates
+~check The model lies above the point.
+?? 188-200==-12
+@@mcq 7 | First step
+$h(x) = (x^2 + 1)^{5}$. Which inner function $g$ gives $h = f \circ g$ with $f(x) = x^5$?
+* $g(x) = x^2 + 1$ :: It is raised to the power.
+- $g(x) = x^5$ :: That is $f$ again. ::: Repeated the outer function.
+- $g(x) = x^2$ :: The $1$ is lost. ::: Left out part of the inside.
+- $g(x) = x^{10} + 1$ :: That expands the power wrongly. ::: Multiplied the exponents onto each term.
+~plan Find what is being raised.
+>> $g(x) = x^2 + 1$ || Read the bracket.
+~rule Composite function
+~check At $x = 1$: $2^5 = 32$.
+?? (1+1)**5==32
+@@mcq 8 | Conclusion
+$f$ is one-to-one with $f(3) = -5$ and $f(-5) = 8$. What is $f^{-1}(-5)$?
+* $3$ :: $f(3) = -5$.
+- $8$ :: That is $f(-5)$. ::: Applied $f$ instead of the inverse.
+- $-\dfrac15$ :: The inverse is not a reciprocal. ::: Took the reciprocal.
+- $5$ :: Only the sign changed. ::: Negated the number.
+~plan Find the input that produced $-5$.
+>> $f^{-1}(-5) = 3$ || Read the pair backwards.
+~rule Inverse points
+~check $f(3) = -5$ confirms it.
+?? 3==3
+@@mcq 9 | Key idea
+Which is $\log_3 \dfrac{1}{27}$?
+* $-3$ :: $3^{-3} = \tfrac1{27}$.
+- $3$ :: That gives $27$. ::: Ignored the reciprocal.
+- $\dfrac13$ :: That gives a cube root. ::: Used a fraction exponent.
+- $-9$ :: That is $-27 \div 3$. ::: Divided by the base.
+~plan Write the argument as a power of $3$.
+>> $\dfrac1{27} = 3^{-3}$ || Rewrite.
+~rule Meaning of a logarithm
+~check Cubing $3$ recovers the denominator.
+?? Rational(1,3)**3==Rational(1,27)
+@@mcq 10 | Common mistake
+The inverse of $y = \log_7(x + 2)$ is:
+* $y = 7^x - 2$ :: Raise $7$, then subtract $2$.
+- $y = 7^{x - 2}$ :: The shift comes after the power. ::: Moved the shift into the exponent.
+- $y = 7^x + 2$ :: The sign must reverse. ::: Kept the sign of the shift.
+- $y = \dfrac{1}{\log_7(x+2)}$ :: That is a reciprocal. ::: Took the inverse for a reciprocal.
+~plan Swap and solve.
+>> $x = \log_7(y + 2)$, so $y = 7^x - 2$ || Write as a power and subtract.
+~rule Finding an inverse
+~check $(5, 1)$ on the log, since $\log_7 7 = 1$, gives $(1, 5)$ on the inverse.
+?? 7**1-2==5
+@@mcq 11 | Exam style
+$f(x) = \log_5 x$ and $g(x) = \log_5 x + 2$. How is $g$ related to $f$?
+* It is $f$ moved up $2$. :: The $2$ is added outside.
+- It is $f$ moved right $2$. :: That would be $\log_5(x - 2)$. ::: Put the change inside.
+- It is $f$ stretched by $2$. :: Nothing multiplies. ::: Read a sum as a product.
+- It has a different vertical asymptote. :: The asymptote stays at $x = 0$. ::: Moved the asymptote with a vertical shift.
+~plan Changes outside the function act on the outputs.
+>> Every output rises by $2$ || Read the added constant.
+~rule Shifting a graph
+~check $g(1) = 2$ while $f(1) = 0$.
+?? log(1,5)+2==2
+@@mcq 12 | First step
+Which law would you use first to expand $\log(100x^4)$?
+* The product law :: It splits $100$ from $x^4$.
+- The quotient law :: There is no division. ::: Chose the wrong operation.
+- The change of base :: The base is already $10$. ::: Changed base without need.
+- No law applies :: The argument is a product. ::: Did not see the product.
+~plan Split the product before moving exponents.
+>> $\log 100 + \log x^4 = 2 + 4\log x$ || Split, then use the power.
+~rule Product law of logarithms
+~check At $x = 10$ both equal $6$.
+?? log(100*10**4,10)==6
+@@mcq 13 | Conclusion
+Which is the solution of $\ln x = -1$?
+* $x = e^{-1}$ :: Raise $e$ to both sides.
+- $x = -e$ :: The argument must be positive. ::: Negated the base.
+- No solution :: A logarithm can be negative. ::: Thought logarithms are positive.
+- $x = 1 - e$ :: That is not an inverse operation. ::: Subtracted instead of raising.
+~plan Undo the logarithm.
+>> $x = e^{-1} \approx 0.37$ || Rewrite as a power.
+~rule Meaning of a logarithm
+~check Since $e^{-1}$ is about $0.37$, its logarithm is $-1$.
+?? abs(N(log(exp(-1)))+1)<1e-12
+@@mcq 14 | Key idea
+In the model $N(t) = 90 + 40\ln t$, what happens to $N$ when $t$ is multiplied by $3$?
+* It rises by $40\ln 3$. :: The increase does not depend on $t$.
+- It triples. :: The logarithm does not scale. ::: Treated the model as proportional.
+- It rises by $120$. :: That multiplies $40$ by $3$. ::: Applied the factor to the coefficient.
+- It rises by $\ln 3$. :: The coefficient $40$ matters. ::: Dropped the coefficient.
+~plan Subtract $N(t)$ from $N(3t)$.
+>> $40\ln 3$ || Use the difference of logarithms.
+~rule Quotient law of logarithms
+~check From $t = 2$ to $6$ the change is about $43.9$.
+?? abs(N(40*log(3))-43.94)<0.01
+@@mcq 15 | Common mistake
+A plot of $y$ on a logarithmic scale against $x$ is a line with negative slope. Which is $y$?
+* Exponential decay :: The factor is less than $1$.
+- A decreasing linear function :: The scale is logarithmic. ::: Read the line as if on an ordinary scale.
+- Logarithmic decay :: The variable $x$ is not logged. ::: Logged the wrong axis.
+- Exponential growth :: A negative slope means shrinking. ::: Ignored the sign of the slope.
+~plan A line in $\log y$ means a constant factor, and a negative slope means the factor is below $1$.
+>> $y = a b^x$ with $0 < b < 1$ || Translate the line.
+~rule Semi-log plot
+~check A slope of $\log 0.5$ halves $y$ every step.
+?? N(log(Rational(1,2),10))<0
+@@frq 1 | On-level | Seats in rows
+The seats in a hall form an arithmetic sequence by row: row $4$ has $26$ seats and row $15$ has $59$.
+(a) [2] Find the common difference and the number of seats in row $1$.
+~plan Eleven steps separate the rows.
+>> $d = \dfrac{59 - 26}{11} = 3$ || Divide the change by the steps. || A1
+~rule Term from a known term | arithmetic with $k = 4$ and $n = 15$
+>> Row $1$: $26 - 3 \cdot 3 = 17$ || Step back three rows. || A1
+~check Fourteen more steps of $3$ take row $1$ to the $59$ seats of row $15$.
+= $d = 3$; $17$ seats
+?? Rational(59-26,11)==3 and 26-3*3==17
+(b) [2] Which row has $92$ seats?
+~plan Solve for the position.
+>> $17 + 3(n - 1) = 92$ || Set up the equation. || M1
+~rule Arithmetic sequence
+>> $n = 26$ || Solve the linear equation for the unknown. || A1
+~check Row $26$ adds $75$ seats to the first row.
+= Row $26$
+?? 17+3*25==92
+@@frq 2 | On-level | Two tables
+The table gives two quantities.
+
+$\begin{array}{c|cccc} t & 0 & 3 & 6 & 9 \\ \hline r(t) & 500 & 400 & 320 & 256 \\ s(t) & 500 & 440 & 380 & 320 \end{array}$
+
+(a) [2] Which is exponential and which is linear? Give a reason.
+~plan Test ratios for one and differences for the other.
+>> $r$: ratios of $0.8$, so exponential || Divide neighbors. || A1
+>> $s$: differences of $-60$, so linear || Subtract neighbors. || A1
+~rule Linear and exponential change
+~check The last ratio is $256 \div 320 = 0.8$.
+= $r$ exponential, $s$ linear
+?? Rational(256,320)==Rational(4,5) and 320-380==-60
+(b) [2] Write a formula for each.
+~plan Use the start and the step, which covers $3$ units.
+>> $r(t) = 500(0.8)^{t/3}$ || One factor for every $3$. || A1
+~rule Exponential decay
+>> $s(t) = 500 - 20t$ || A drop of $60$ every $3$. || A1
+~check After the first interval the formulas reproduce $400$ and $440$.
+= $500(0.8)^{t/3}$ and $500 - 20t$
+?? 500*Rational(4,5)==400 and 500-20*3==440
+@@frq 3 | On-level | Feature list
+$g(x) = -4(3)^x + 12$.
+(a) [2] Find the asymptote and the intercepts, to two decimal places where needed.
+~plan The constant moves the asymptote; solve for each intercept.
+>> $y = 12$, and $g(0) = 8$ || The power tends to $0$ on the left. || A1
+~rule Exponential asymptote
+>> $3^x = 3$, so $x = 1$ || Set $g(x) = 0$. || A1
+~check At $x = 1$ the two terms cancel, confirming the zero.
+= $y = 12$; $y$-intercept $8$, $x$-intercept $1$
+?? -4*3+12==0 and -4+12==8
+(b) [2] State whether $g$ is increasing or decreasing and its concavity, with a reason.
+~plan Use the sign of the coefficient and the base.
+>> Decreasing and concave down || The coefficient is negative and the base exceeds $1$. || A1
+~rule Exponential concavity
+>> The range is $(-\infty, 12)$. || Read the range from the asymptote. || A1
+~check One step further the value is $-24$, still falling.
+= Decreasing, concave down
+?? -4*9+12==-24
+@@frq 4 | On-level | Rewrite a model
+The value of a painting is $V(t) = 20\,000 (4)^{t/10}$ baht, with $t$ in years.
+(a) [2] Write $V(t)$ in the form $20\,000 \cdot b^{t}$ and state the yearly percent increase.
+~plan Move the $\tfrac1{10}$ inside the base.
+>> $b = 4^{1/10} \approx 1.1487$ || Take the tenth root. || A1
+~rule Power of a power
+>> About $14.9\%$ per year || Subtract $1$. || A1
+~check Ten yearly factors multiply back to about $4$.
+= $20\,000(1.1487)^t$; about $14.9\%$
+?? abs(N(4**(Rational(1,10)))-1.1487)<0.0001
+(b) [2] How many years does the value take to double?
+~plan Set the factor equal to $2$.
+>> $4^{t/10} = 2$, so $\dfrac{2t}{10} = 1$ || Write $4$ as $2^2$. || M1
+~rule Matching exponents
+>> $t = 5$ || Solve the linear equation for the unknown. || A1
+~check Half a period of the exponent gives a factor of $2$.
+= $5$ years
+?? 4**(Rational(5,10))==2
+@@frq 5 | On-level | A phone's charge
+A phone loses charge so that its percent charge after $t$ hours is $C(t) = 100(0.84)^t$.
+(a) [2] Find the charge after $4$ hours and the hourly percent loss.
+~plan Substitute and read the base.
+>> $C(4) \approx 49.8\%$ || Put $t = 4$. || A1
+>> It loses $16\%$ each hour. || $1 - 0.84$. || A1
+~rule Exponential decay
+~check Four factors of $0.84$ is a little under one half.
+= About $49.8\%$; $16\%$ per hour
+?? abs(100*0.84**4-49.79)<0.01
+(b) [3] When does the charge fall to $10\%$?
+~plan Isolate the power and take logarithms.
+>> $0.84^t = 0.1$ || Divide by $100$. || M1
+>> $t = \dfrac{\ln 0.1}{\ln 0.84}$ || Use logarithms. || M1
+~rule Power law of logarithms
+>> $t \approx 13.2$ hours || Work out the value. || A1
+~check The solution time brings the power down to a tenth.
+= About $13.2$ hours
+?? abs(N(log(Rational(1,10))/log(Rational(84,100)))-13.2)<0.05
+@@frq 6 | On-level | Judge the model
+The residuals of a model at six points are $-3.1, -0.2, 2.4, 2.9, 0.4, -2.6$.
+(a) [2] Describe the pattern and state what it suggests.
+~plan Read the signs and sizes from left to right.
+>> Negative, then positive, then negative: a curved pattern || Describe the shape. || A1
+>> The model type is not suitable. || Draw the conclusion. || R1
+~rule Residual plot
+~check An arch shape is not random.
+= A curved pattern; choose a different model
+?? [v_>0 for v_ in [-3.1,-0.2,2.4,2.9,0.4,-2.6]]==[False,False,True,True,True,False]
+(b) [1] At the third point the actual value is $45$. What did the model predict?
+~plan Predicted equals actual minus residual.
+>> $45 - 2.4 = 42.6$ || Subtract the residual. || A1
+~rule Residual
+~check The difference between actual and predicted is the listed residual.
+= $42.6$
+?? abs(45-2.4-42.6)<1e-9
+@@frq 7 | On-level | Unit conversions
+Let $f(x) = 1.8x + 32$ change Celsius to Fahrenheit, and $g(t) = 20 + 3t$ give the Celsius temperature after $t$ minutes.
+(a) [2] Find $f(g(5))$ and explain what it means.
+~plan Evaluate $g$ first.
+>> $g(5) = 35$ and $f(35) = 95$ || Inside first. || A1
+>> The temperature after $5$ minutes is $95$ degrees Fahrenheit. || Interpret. || R1
+~rule Composite function
+~check Converting $35$ degrees by hand gives $95$.
+= $95$ degrees Fahrenheit
+?? 1.8*35+32==95
+(b) [2] Write $f(g(t))$ and find when it equals $122$.
+~plan Substitute and solve.
+>> $f(g(t)) = 68 + 5.4t$ || Multiply out the brackets. || A1
+>> $t = 10$ minutes || Solve $68 + 5.4t = 122$. || A1
+~rule Composite function
+~check At $t = 10$ the Celsius value is $50$.
+= $68 + 5.4t$; $t = 10$
+?? abs(68+5.4*10-122)<1e-9
+@@frq 8 | On-level | Undo a square root
+$f(x) = \sqrt{x - 1} + 2$.
+(a) [3] Find $f^{-1}(x)$ and its domain.
+~plan Swap, isolate the root and square.
+>> $x - 2 = \sqrt{y - 1}$ || Swap and subtract $2$. || M1
+~rule Finding an inverse
+>> $f^{-1}(x) = (x - 2)^2 + 1$ || Square and add $1$. || A1
+>> Domain $x \ge 2$ || The range of $f$. || A1
+~rule Inverse domain and range
+~check The point $(5, 4)$ on $f$ is mirrored as $(4, 5)$ on the inverse.
+= $(x - 2)^2 + 1$, $x \ge 2$
+?? sqrt(5-1)+2==4 and (4-2)**2+1==5
+(b) [1] Describe the relationship between the two graphs.
+~plan Use the mirror property.
+>> They are reflections of each other in the line $y = x$. || State the reflection. || A1
+~rule Inverse graph
+~check The point $(5, 4)$ reflects to $(4, 5)$.
+= Reflections in $y = x$
+?? (4,5)==(5,4)[::-1]
+@@frq 9 | On-level | Between powers
+(a) [2] Without a calculator, give the two consecutive integers around $\log_5 80$.
+~plan Compare $80$ with powers of $5$.
+>> $25 < 80 < 125$ || Trap the number. || M1
+>> So $2 < \log_5 80 < 3$ || State the bounds. || A1
+~rule Meaning of a logarithm
+~check $5^2$ and $5^3$ straddle $80$.
+= Between $2$ and $3$
+?? 25<80<125
+(b) [2] Simplify $\log_2 \sqrt{32}$.
+~plan Write the root as a power.
+>> $\sqrt{32} = 2^{5/2}$ || Use a fraction exponent. || M1
+~rule Rational exponent
+>> $\dfrac52$ || The logarithm returns the exponent. || A1
+~rule Logarithm undoes exponential
+~check Both sides are about $5.657$.
+= $\dfrac52$
+?? sqrt(32)**2==2**5
+@@frq 10 | On-level | Exponent and log
+$h(x) = \log_4(x) - 1$.
+(a) [2] Find $h^{-1}(x)$ and evaluate $h^{-1}(1)$.
+~plan Swap, add $1$, then raise $4$.
+>> $h^{-1}(x) = 4^{x + 1}$ || Solve $x = \log_4 y - 1$. || A1
+~rule Meaning of a logarithm
+>> $h^{-1}(1) = 16$ || Substitute the given number. || A1
+~check Sixteen returns to $1$ through the original function.
+= $4^{x+1}$; $16$
+?? log(16,4)-1==1
+(b) [2] State the asymptote of $h$ and of $h^{-1}$.
+~plan Reflect the asymptote with the graph.
+>> $h$: $x = 0$ || The argument approaches $0$. || A1
+>> $h^{-1}$: $y = 0$ || A reflection swaps them. || A1
+~rule Inverse graph
+~check $4^{-20}$ is tiny.
+= $x = 0$ and $y = 0$
+?? 4**(-20)<1e-9
+@@frq 11 | On-level | Features of a transformation
+$k(x) = -2\ln(x - 1)$.
+(a) [2] State the domain, the asymptote and the end behavior as $x \to 1^{+}$.
+~plan Look at the argument, then at the sign in front.
+>> Domain $x > 1$, asymptote $x = 1$ || The argument must be positive. || A1
+~rule Positive argument
+>> $k(x) \to \infty$ || The negative multiplier flips the fall into a rise. || A1
+~rule Reflection in the x-axis
+~check Very near the asymptote the graph is already above $13$.
+= $x > 1$; $x = 1$; $\infty$
+?? abs(N(-2*log(Rational(1,1000)))-13.82)<0.01
+(b) [2] Solve $k(x) = -4$.
+~plan Isolate the logarithm and use $e$.
+>> $\ln(x - 1) = 2$ || Divide by $-2$. || M1
+>> $x = 1 + e^2$ || Undo the logarithm. || A1
+~rule Meaning of a logarithm
+~check The logarithm of $e^2$ is $2$, and twice that with a minus is $-4$.
+= $1 + e^2$
+?? simplify(-2*log(1+exp(2)-1)+4)==0
+@@frq 12 | On-level | One logarithm
+(a) [2] Write $\dfrac12\log x + 2\log y - \log z$ as a single logarithm.
+~plan Move factors inside, then combine.
+>> $\log\sqrt{x} + \log y^2 - \log z$ || Use the power law. || M1
+~rule Power law of logarithms
+>> $\log\dfrac{\sqrt{x}\,y^2}{z}$ || Turn the sum and difference into one logarithm. || A1
+~rule Product law of logarithms
+~check With $x = 100$, $y = 10$, $z = 10$ both equal $2$.
+= $\log\dfrac{y^2\sqrt{x}}{z}$
+?? log(10,10)==1 and abs(N(log(sqrt(100)*100/10,10))-2)<1e-12
+(b) [2] If $\log x = 4$, $\log y = 1$ and $\log z = 3$, find the value.
+~plan Put the given values into the original expression.
+>> $\dfrac12(4) + 2(1) - 3$ || Substitute the given number. || M1
+>> $= 1$ || Work out the value. || A1
+~skip rule: substituting given values
+~check Using the numbers, $100 \cdot 100 \div 1000$ is $10$.
+= $1$
+?? Rational(1,2)*4+2*1-3==1
+@@frq 13 | On-level | Exponential equation
+(a) [2] Solve $5 \cdot e^{2x} = 40$ exactly.
+~plan Isolate the exponential.
+>> $e^{2x} = 8$ || Divide by $5$. || M1
+>> $x = \dfrac{\ln 8}{2}$ || Take $\ln$. || A1
+~rule Logarithm undoes exponential
+~check Exponentiating $\ln 8$ gives $8$, and five of those are $40$.
+= $\dfrac12\ln 8$
+?? simplify(5*exp(2*log(8)/2)-40)==0
+(b) [3] Solve $\log_2(x) + \log_2(x - 6) = 4$.
+~plan Combine, form a quadratic and check the domain.
+>> $x(x - 6) = 16$ || Use the product law. || M1
+~rule Product law of logarithms
+>> $x = 8$ or $x = -2$ || Factor $x^2 - 6x - 16 = 0$. || M1
+>> $x = 8$ only, since arguments must be positive || Reject $-2$. || A1
+~rule Positive argument
+~check The two logarithms are $3$ and $1$, adding to the right side.
+= $8$
+?? log(8,2)+log(2,2)==4
+@@frq 14 | On-level | A sales model
+Monthly sales (in thousands) are modeled by $S(t) = 6 + 5\ln t$, for $t \ge 1$ months.
+(a) [2] Find the sales at $t = 1$ and at $t = 12$, to one decimal place.
+~plan Substitute both times.
+>> $S(1) = 6$ || $\ln 1 = 0$. || A1
+>> $S(12) \approx 18.4$ || Work out the value. || A1
+~rule Logarithmic model
+~check Twelve months add about $12.4$.
+= $6$ and $18.4$ thousand
+?? abs(N(6+5*log(12))-18.42)<0.01
+(b) [2] When do sales reach $20$ thousand?
+~plan Isolate $\ln t$.
+>> $\ln t = 2.8$ || Solve for the logarithm. || M1
+>> $t = e^{2.8} \approx 16.4$ months || Undo it. || A1
+~rule Meaning of a logarithm
+~check By month $17$ the model has just passed $20$.
+= About $16.4$ months
+?? abs(N(exp(Rational(14,5)))-16.44)<0.01
+@@frq 15 | On-level | Reading the plot
+A semi-log plot of $\log_{10} y$ against $x$ passes through $(1, 2)$ and $(4, 1.1)$ in a straight line.
+(a) [2] Find the slope and intercept of the line.
+~plan Use the two points.
+>> Slope $\dfrac{1.1 - 2}{4 - 1} = -0.3$ || Divide the change. || A1
+~rule Slope
+>> Intercept $2.3$ || Step back one unit from $(1, 2)$. || A1
+~check The line passes through the second point, ending at $1.1$.
+= slope $-0.3$, intercept $2.3$
+?? abs((1.1-2)/3+0.3)<1e-9 and abs(-0.3*4+2.3-1.1)<1e-9
+(b) [2] Write the model $y = ab^x$, to three decimal places.
+~plan Raise $10$ to both parts.
+>> $a = 10^{2.3} \approx 199.526$ || Undo the intercept. || A1
+>> $b = 10^{-0.3} \approx 0.501$ || Undo the slope. || A1
+~rule Semi-log plot
+~check The model falls by about half each step.
+= $199.526(0.501)^x$
+?? abs(N(10**Rational(23,10))-199.526)<0.001 and abs(N(10**(-Rational(3,10)))-0.501)<0.001
+@@frq 2,5,13 | Multistage | Two populations
+Town A has $P(t) = 5000(1.04)^t$ people and town B has $Q(t) = 8000(1.01)^t$, $t$ years from now.
+(a) [2] Find both populations in $10$ years, to the nearest person.
+~plan Evaluate both models.
+>> $P(10) \approx 7401$ || Substitute the given number. || A1
+>> $Q(10) \approx 8837$ || Substitute the given number. || A1
+~rule Exponential growth
+~check Town B is still larger.
+= $7401$ and $8837$
+?? abs(5000*1.04**10-7401)<1 and abs(8000*1.01**10-8837)<1
+(b) [3] When does town A overtake town B?
+~plan Set the models equal and use logarithms.
+>> $\left(\dfrac{1.04}{1.01}\right)^t = 1.6$ || Divide the two models. || M1
+~rule Quotient rule
+>> $t = \dfrac{\ln 1.6}{\ln(1.04/1.01)}$ || Take $\ln$. || M1
+~rule Power law of logarithms
+>> $t \approx 16.1$ years || Work out the value. || A1
+~check At $t = 16.1$ both are about $9400$.
+= After about $16.1$ years
+?? abs(N(log(Rational(8,5))/log(Rational(104,101)))-16.06)<0.05
+(c) [1] Which kind of change do both towns show, and why does A win in the end?
+~plan Compare the two factors.
+>> Both are exponential; A has the larger factor. || State the reason. || R1
+~rule Linear and exponential change
+~check Town A multiplies by more each year.
+= Exponential; A's factor is larger
+?? 1.04>1.01
+@@frq 7,8,10 | Multistage | Compose and undo
+$f(x) = 3^{x} + 1$ and $g(x) = x - 2$.
+(a) [2] Find $f(g(4))$ and $g(f(0))$.
+~plan Inside function first.
+>> $f(2) = 10$ || Since $g(4) = 2$. || A1
+>> $g(2) = 0$ || Since $f(0) = 2$. || A1
+~rule Composite function
+~check Raising $3$ to the output of $g(4)$ gives $9$ before adding $1$.
+= $10$ and $0$
+?? 3**2+1==10 and 3**0+1-2==0
+(b) [2] Write $f(g(x))$ and state its range.
+~plan Substitute and watch the constant.
+>> $f(g(x)) = 3^{x - 2} + 1$ || Replace $x$ by $x - 2$. || A1
+>> Range $(1, \infty)$ || The power is positive. || A1
+~rule Exponential asymptote
+~check The smallest interesting input, $2$, gives $2$.
+= $3^{x-2} + 1$; $(1, \infty)$
+?? 3**0+1==2
+(c) [2] Find $f^{-1}(x)$ and use it to solve $f(x) = 28$.
+~plan Swap and take a logarithm.
+>> $f^{-1}(x) = \log_3(x - 1)$ || Subtract $1$ first. || A1
+~rule Finding an inverse
+>> $x = \log_3 27 = 3$ || Apply the inverse to $28$. || A1
+~rule Meaning of a logarithm
+~check Cubing $3$ and adding $1$ gives the target.
+= $\log_3(x-1)$; $x = 3$
+?? 3**3+1==28
+@@frq 11,12,13 | Multistage | Laws in action
+Let $p(x) = \log_2(x + 6) + \log_2(x - 1)$.
+(a) [2] State the domain of $p$.
+~plan Both arguments must be positive.
+>> $x > 1$ and $x > -6$ || Check each argument. || M1
+~rule Positive argument
+>> Domain $x > 1$ || Take the stricter condition. || A1
+~check The sample input $2$ gives $p = 3$, as the domain allows.
+= $x > 1$
+?? log(8,2)+log(1,2)==3
+(b) [3] Solve $p(x) = 3$.
+~plan Combine into one logarithm and solve.
+>> $(x + 6)(x - 1) = 8$ || Combine using the product law. || M1
+~rule Product law of logarithms
+>> $x^2 + 5x - 14 = 0$, so $x = 2$ or $x = -7$ || Factor the top and the bottom. || M1
+~rule Zero product property
+>> $x = 2$ || Reject the value outside the domain. || A1
+~check The two logarithms at the answer are $3$ and $0$.
+= $2$
+?? (2+6)*(2-1)==8
+(c) [2] Solve $p(x) > 3$.
+~plan Use that $\log_2$ increases.
+>> $(x + 6)(x - 1) > 8$ on the domain || Compare the arguments. || M1
+>> $x > 2$ || Intersect with $x > 1$. || A1
+~skip rule: using the increasing logarithm with the solved equation
+~check A point beyond the boundary, $3$, gives $\log_2 18$, which exceeds $3$.
+= $x > 2$
+?? N(log(18,2))>3
