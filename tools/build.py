@@ -52,6 +52,7 @@ UNITS = {
     # AP Precalculus (p): practice for students entering AP Calculus.
     "p1": ("apc-unit1", 1, "Polynomial and Rational Functions"),
     "p2": ("apc-unit2", 2, "Exponential and Logarithmic Functions"),
+    "p3": ("apc-unit3", 3, "Trigonometric and Polar Functions"),
 }
 
 def err(where, msg):

@@ -1,0 +1,2296 @@
+@@page 1 | Periodic phenomena | 3.1 | | Periodic functions | NC
+Recognise a periodic relationship, find its period and use it to extend values and graphs.
+@@mcq Key idea
+A function $f$ has period $5$ and $f(2) = 7$. What is $f(17)$?
+* $7$ :: $17 = 2 + 3 \cdot 5$.
+- $22$ :: The values do not grow with each period. ::: Added $15$ to the output.
+- $17$ :: That is the input. ::: Gave the input as the output.
+- $2$ :: That is the other input. ::: Swapped input and output.
+~plan Move by whole periods back to a known input.
+>> $17 - 3(5) = 2$, so $f(17) = f(2) = 7$ || Remove three full periods.
+~rule Periodic function
+~check $f(7)$ and $f(12)$ also equal $7$.
+?? 17-3*5==2
+@@mcq Common mistake
+A Ferris wheel takes $40$ seconds for each turn. A rider's height $h(t)$ is periodic. What is the period in seconds?
+* $40$ :: One full turn repeats the motion.
+- $20$ :: After half a turn the height is different. ::: Took half a turn for a full cycle.
+- $80$ :: The pattern repeats sooner. ::: Counted two turns as the smallest repeat.
+- The radius of the wheel :: Period is a time. ::: Mixed up a length with a time.
+~plan The period is the shortest time after which the motion repeats.
+>> One turn takes $40$ seconds || Match one full cycle.
+~rule Periodic function
+~check At $t = 0$ and $t = 40$ the rider is at the same place.
+?? 40-0==40
+@@mcq First step
+The graph of a periodic function is shown. What is its period?
+
+[[plot -1 13 -3 3 | seg 0,0 1,2 -- | seg 1,2 3,-2 -- | seg 3,-2 4,0 -- | seg 4,0 5,2 -- | seg 5,2 7,-2 -- | seg 7,-2 8,0 -- | seg 8,0 9,2 -- | seg 9,2 11,-2 -- | seg 11,-2 12,0 -- | step 2 1]]
+
+* $4$ :: The shape repeats every $4$ units.
+- $2$ :: After $2$ units the graph has not returned. ::: Took the distance from a top to the next crossing.
+- $8$ :: That is two cycles. ::: Took a longer repeat than needed.
+- $1$ :: That only reaches the first top. ::: Read the first rise as a cycle.
+~plan Find the horizontal distance between matching points of the pattern.
+>> Tops at $x = 1, 5, 9$ are $4$ apart || Compare two matching points.
+~rule Periodic function
+~check The crossings going up at $0, 4, 8$ agree.
+?? 5-1==4
+@@mcq Conclusion
+A periodic function has period $6$ and on $0 \le x < 6$ it has a single maximum at $x = 2$. Where is the next maximum?
+* $x = 8$ :: One period after $x = 2$.
+- $x = 4$ :: That is half a period. ::: Used half the period.
+- $x = 12$ :: That is two periods from zero. ::: Added the period to the wrong start.
+- $x = 6$ :: That is where a period ends. ::: Took the end of the first cycle.
+~plan Maxima repeat once per period.
+>> $2 + 6 = 8$ || Add one period.
+~rule Periodic function
+~check The maxima are at $2, 8, 14$.
+?? 2+6==8
+@@mcq Exam style
+Which situation is best modeled by a periodic function?
+* The depth of water at a pier over several days :: Tides rise and fall on a cycle.
+- The value of a savings account :: It keeps growing. ::: Chose growth for a cycle.
+- The height of a ball thrown once :: It happens only once. ::: Chose one rise and fall.
+- The mass of a radioactive sample :: It decays steadily. ::: Chose decay.
+~plan A periodic pattern repeats in equal time intervals.
+>> Tides repeat about twice a day || Look for repetition.
+~rule Periodic function
+~check A single throw never repeats.
+?? 1==1
+@@frq Basic | Extend a table
+The function $f$ is periodic with period $4$. Its values for $0 \le x \le 3$ are $f(0) = 1$, $f(1) = 3$, $f(2) = 0$, $f(3) = -2$.
+(a) [2] Find $f(9)$ and $f(14)$.
+~plan Remove whole periods until the input is between $0$ and $3$.
+>> $f(9) = f(1) = 3$ || Subtract two periods. || A1
+>> $f(14) = f(2) = 0$ || Subtract three periods. || A1
+~rule Periodic function
+~check Split the inputs as nine into two fours plus one, and fourteen into three fours plus two.
+= $3$ and $0$
+?? 9%4==1 and 14%4==2
+(b) [2] Find $f(-3)$ and $f(-6)$.
+~plan Add whole periods to reach the known inputs.
+>> $f(-3) = f(1) = 3$ || Add one period. || A1
+>> $f(-6) = f(2) = 0$ || Add two periods. || A1
+~rule Periodic function
+~check Three steps below zero lands on input one, and six below lands on input two.
+= $3$ and $0$
+?? (-3)%4==1 and (-6)%4==2
+@@frq On-level | A turning wheel
+A wheel of radius $3$ m turns once every $12$ seconds, and $t$ is the time in seconds. A point on the rim starts at the lowest position, $0.5$ m above the ground.
+(a) [2] State the maximum height of the point and the period of the height.
+~plan The wheel's diameter lifts the point from its lowest position.
+>> Maximum $0.5 + 6 = 6.5$ m || Add the diameter. || A1
+>> Period $12$ s || One turn repeats the height. || A1
+~rule Periodic function
+~check The middle height is $3.5$ m, the centre of the wheel.
+= $6.5$ m; $12$ s
+?? 0.5+2*3==6.5
+(b) [2] At which times in the first $24$ seconds is the point at the top?
+~plan The top is reached halfway through each turn.
+>> $t = 6$ || Half a period after the start. || A1
+>> $t = 18$ || Add one period. || A1
+~rule Half period
+~check $18 - 6 = 12$, one full turn.
+= $6$ s and $18$ s
+?? 18-6==12
+(c) [2] Give the height at $t = 36$ s and at $t = 33$ s.
+~plan Reduce each time by whole periods.
+>> $36 = 3(12)$, so height $0.5$ m || Same as the start. || A1
+>> $33 = 2(12) + 9$, and at $9$ s the point is level with the centre, $3.5$ m || Three quarters of a turn. || A1
+~rule Periodic function
+~check The point is level with the centre after a quarter and three quarters of a turn.
+= $0.5$ m and $3.5$ m
+?? 33-24==9
+@@frq On-level | Sketch two cycles
+A periodic function $g$ with period $6$ rises in a straight line from $(0, -1)$ to $(2, 3)$ and then falls in a straight line to $(6, -1)$.
+(a) [3] Sketch $g$ for $0 \le x \le 12$.
+~plan Draw one cycle, then copy it one period to the right.
+>> The points $(0,-1), (2,3), (6,-1), (8,3), (12,-1)$ || List the corners of two cycles. || M1
+>> [[plot -1 13 -2 4 | seg 0,-1 2,3 -- | seg 2,3 6,-1 -- | seg 6,-1 8,3 -- | seg 8,3 12,-1 -- | step 2 1]] || Join the corners. || A1
+~rule Periodic function
+>> The second cycle is a translation of the first by $6$. || Describe the copy. || A1
+~check The heights at $0$, $6$ and $12$ agree.
+= Two identical cycles with peaks at $(2, 3)$ and $(8, 3)$
+?? 3-(-1)==4
+(b) [2] Find the rate of change of $g$ on $[0, 2]$ and on $[14, 18]$.
+~plan Shift the second interval back by whole periods.
+>> $\dfrac{3 - (-1)}{2} = 2$ || Rise over run on the first piece. || A1
+~rule Average rate of change | $p = 0$, $q = 2$
+>> $[14, 18]$ matches $[2, 6]$, so the rate is $\dfrac{-1 - 3}{4} = -1$ || Subtract $12$ to use the first cycle. || A1
+~check The falling side is twice as long as the rising side and half as steep.
+= $2$ and $-1$
+?? (3+1)/2==2 and (-1-3)/4==-1
+@@frq Advanced | A repeated pattern
+The function $h$ has period $8$. On $0 \le x < 8$, $h(x) = 2x - x^2/4$.
+(a) [2] Find $h(2)$ and $h(20)$.
+~plan Reduce the larger input by whole periods.
+>> $h(2) = 4 - 1 = 3$ || Evaluate at the given input. || A1
+>> $20 = 2(8) + 4$, so $h(20) = h(4) = 4$ || Reduce by two periods first. || A1
+~rule Periodic function
+~check Four sits midway between the zeros at $0$ and $8$, where a parabola peaks.
+= $3$ and $4$
+?? 2*2-2**2/4==3 and 2*4-4**2/4==4
+(b) [3] Find all $x$ with $0 \le x \le 24$ where $h$ takes its maximum value.
+~plan Find where one cycle peaks, then add periods.
+>> On one cycle the maximum of $2x - x^2/4$ is at $x = 4$ || Use the vertex. || M1
+~rule Vertex of a parabola
+>> The value is $4$ || Evaluate at the vertex. || A1
+>> $x = 4, 12, 20$ || Add $8$ twice. || A1
+~check Each listed input differs from the next by $8$.
+= $x = 4, 12, 20$
+?? [4,4+8,4+16]==[4,12,20]
+(c) [1] Is $h$ continuous at $x = 8$? Justify.
+~plan Compare the values at both ends of a cycle.
+>> $h(x) \to 16 - 16 = 0$ as $x \to 8^{-}$, and $h(8) = h(0) = 0$, so yes || Match the two ends. || R1
+~skip rule: comparing the end values of a cycle
+~check The parabola starts and ends a cycle at height $0$.
+= Yes, both values are $0$
+?? 2*8-8**2/4==0 and 2*0-0==0
+@@page 2 | Sine, cosine and tangent | 3.2 | | The unit circle | NC
+Use radians, and read sine, cosine and tangent from a point on a circle.
+@@mcq Key idea
+The point where the terminal side of $\theta$ meets the unit circle is $\left(-\dfrac35, \dfrac45\right)$. What is $\tan\theta$?
+* $-\dfrac43$ :: $\dfrac{4/5}{-3/5}$.
+- $-\dfrac34$ :: That is $\cot\theta$. ::: Divided $x$ by $y$.
+- $\dfrac45$ :: That is $\sin\theta$. ::: Read the $y$-coordinate.
+- $-\dfrac35$ :: That is $\cos\theta$. ::: Read the $x$-coordinate.
+~plan On the unit circle the coordinates are cosine and sine.
+>> $\tan\theta = \dfrac{y}{x} = -\dfrac43$ || Divide sine by cosine.
+~rule Unit circle
+~check The angle is in quadrant II, where tangent is negative.
+?? Rational(4,5)/Rational(-3,5)==Rational(-4,3)
+@@mcq Common mistake
+What is $150^\circ$ in radians?
+* $\dfrac{5\pi}{6}$ :: $150 \cdot \dfrac{\pi}{180}$.
+- $\dfrac{6\pi}{5}$ :: The fraction is upside down. ::: Multiplied by $\tfrac{180}{150}$.
+- $150\pi$ :: Degrees must be divided by $180$. ::: Only multiplied by $\pi$.
+- $\dfrac{5\pi}{12}$ :: Use $180$, not $360$. ::: Divided by a full turn.
+~plan $180^\circ$ is $\pi$ radians.
+>> $150 \cdot \dfrac{\pi}{180} = \dfrac{5\pi}{6}$ || Multiply by the conversion factor.
+~rule Radian measure
+~check $\dfrac{5\pi}{6}$ is a little less than a half turn.
+?? simplify(150*pi/180-5*pi/6)==0
+@@mcq First step
+In which quadrant is the terminal side of $\theta = \dfrac{7\pi}{4}$?
+* Quadrant IV :: It is just short of a full turn.
+- Quadrant III :: That is between $\pi$ and $\tfrac{3\pi}{2}$. ::: Took $\tfrac{7}{4}$ for less than $\tfrac32$.
+- Quadrant II :: That is below $\pi$. ::: Ignored most of the turn.
+- Quadrant I :: That is below $\tfrac\pi2$. ::: Read the fraction without $\pi$.
+~plan Compare the angle with the quarter turns.
+>> $\dfrac{3\pi}{2} < \dfrac{7\pi}{4} < 2\pi$ || Place the angle between quarter turns.
+~rule Radian measure
+~check $\dfrac74 = 1.75$, between $1.5$ and $2$.
+?? Rational(3,2)<Rational(7,4)<2
+@@mcq Conclusion
+An arc of length $12$ cm lies on a circle of radius $5$ cm. What is its central angle in radians?
+* $2.4$ :: Arc length divided by radius.
+- $60$ :: That multiplies the two. ::: Multiplied length by radius.
+- $\dfrac{5}{12}$ :: The fraction is inverted. ::: Divided radius by length.
+- $7$ :: That is a difference. ::: Subtracted the radius.
+~plan Radians measure arc length in radii.
+>> $\theta = \dfrac{12}{5} = 2.4$ || Divide the arc by the radius.
+~rule Radian measure
+~check $2.4$ radians is less than $\pi$.
+?? Rational(12,5)==2.4 or Rational(12,5)==Rational(24,10)
+@@mcq Exam style
+Which angle is coterminal with $-\dfrac{\pi}{3}$?
+* $\dfrac{5\pi}{3}$ :: Add one full turn.
+- $\dfrac{\pi}{3}$ :: That is the reflection. ::: Dropped the negative sign.
+- $\dfrac{2\pi}{3}$ :: That is a different direction. ::: Added $\pi$ rather than $2\pi$.
+- $\dfrac{4\pi}{3}$ :: That is the opposite ray. ::: Added $\tfrac{5\pi}{3}$ incorrectly.
+~plan Coterminal angles differ by whole turns.
+>> $-\dfrac{\pi}{3} + 2\pi = \dfrac{5\pi}{3}$ || Add one turn.
+~rule Radian measure
+~check Both point into quadrant IV.
+?? simplify(-pi/3+2*pi-5*pi/3)==0
+@@frq Basic | Coordinates and ratios
+The point $P = (-4, -3)$ is on the terminal side of an angle $\theta$.
+(a) [2] Find the distance from the origin to $P$, and state $\cos\theta$ and $\sin\theta$.
+~plan Use the distance, then divide each coordinate by it.
+>> $r = \sqrt{16 + 9} = 5$ || Apply the distance formula. || M1
+~rule Distance formula
+>> $\cos\theta = -\dfrac45$ and $\sin\theta = -\dfrac35$ || Divide by $r$. || A1
+~rule Point on a circle of radius r
+~check Squaring sine and cosine of this point and adding gives one.
+= $5$; $-\frac45$, $-\frac35$
+?? sqrt(16+9)==5
+(b) [1] Find $\tan\theta$.
+~plan Tangent is the slope of the terminal side.
+>> $\tan\theta = \dfrac{-3}{-4} = \dfrac34$ || Divide $y$ by $x$. || A1
+~rule Unit circle
+~check The slope from the origin to $P$ is positive.
+= $\dfrac34$
+?? Rational(-3,-4)==Rational(3,4)
+@@frq On-level | Around a circle
+A point moves on a circle of radius $6$ centred at the origin, starting at $(6, 0)$ and travelling counterclockwise.
+(a) [2] Find its position after travelling an arc of length $3\pi$.
+~plan Turn the arc length into an angle.
+>> $\theta = \dfrac{3\pi}{6} = \dfrac\pi2$ || Divide the arc by the radius. || M1
+~rule Radian measure
+>> $(0, 6)$ || Read the coordinates at a quarter turn. || A1
+~check A quarter of the circumference $12\pi$ is $3\pi$.
+= $(0, 6)$
+?? Rational(3,6)==Rational(1,2)
+(b) [2] Find the arc length travelled when the point is first at $(-6, 0)$.
+~plan That position is a half turn.
+>> $\theta = \pi$ || Half a turn. || A1
+>> Arc length $6\pi$ || Multiply angle by radius. || A1
+~rule Radian measure
+~check Half of $12\pi$ is $6\pi$.
+= $6\pi$
+?? 6*pi==12*pi/2
+(c) [2] Write the coordinates after an angle $\theta$ and find $\theta$ in $[0, 2\pi)$ when the point is at $(0, -6)$.
+~plan Use the circle of radius $6$.
+>> $(6\cos\theta, 6\sin\theta)$ || Scale the unit circle. || A1
+~rule Point on a circle of radius r
+>> $\theta = \dfrac{3\pi}{2}$ || Three quarter turns. || A1
+~check The point straight below the centre is one radius down, at $-6$.
+= $(6\cos\theta, 6\sin\theta)$; $\dfrac{3\pi}{2}$
+?? 6*sin(3*pi/2)==-6 and 6*cos(3*pi/2)==0
+@@frq On-level | Tangent as slope
+The terminal side of $\theta$ lies on the line $y = -2x$ in quadrant II.
+(a) [2] Find a point on the side at distance $\sqrt5$ from the origin.
+~plan In quadrant II, $x$ is negative and $y$ is positive.
+>> $x^2 + 4x^2 = 5$ || Use the distance. || M1
+~rule Pythagorean theorem
+>> The point $(-1, 2)$ || Choose the negative $x$. || A1
+~check Squared distance is one plus four, matching $5$.
+= $(-1, 2)$
+?? (-1)**2+2**2==5
+(b) [3] Find $\sin\theta$, $\cos\theta$ and $\tan\theta$.
+~plan Divide the coordinates by the distance.
+>> $\sin\theta = \dfrac{2}{\sqrt5}$ || The $y$-coordinate over $r$. || A1
+>> $\cos\theta = -\dfrac{1}{\sqrt5}$ || The $x$-coordinate over $r$. || A1
+>> $\tan\theta = -2$ || The slope of the line. || A1
+~rule Point on a circle of radius r
+~check Sine squared plus cosine squared gives $\tfrac45 + \tfrac15 = 1$.
+= $\dfrac{2}{\sqrt5}$, $-\dfrac{1}{\sqrt5}$, $-2$
+?? simplify((2/sqrt(5))**2+(1/sqrt(5))**2-1)==0
+@@frq Advanced | Reflections on the circle
+An angle $\theta$ in quadrant I has $\cos\theta = a$ and $\sin\theta = b$.
+(a) [2] In terms of $a$ and $b$, give the coordinates on the unit circle for $\pi - \theta$ and $\pi + \theta$.
+~plan Reflect the point and watch the signs.
+>> $\pi - \theta$: $(-a, b)$ || Reflect in the $y$-axis. || A1
+>> $\pi + \theta$: $(-a, -b)$ || Half turn about the origin. || A1
+~rule Reference angle
+~check For $\theta = \tfrac\pi3$ the point of $\tfrac{4\pi}{3}$ is $\left(-\tfrac12, -\tfrac{\sqrt3}{2}\right)$.
+= $(-a, b)$ and $(-a, -b)$
+?? cos(pi-pi/3)==-cos(pi/3) and sin(pi+pi/3)==-sin(pi/3)
+(b) [2] Simplify $\tan(\pi + \theta)$ and $\sin(-\theta)$ in terms of $a$ and $b$.
+~plan Use the coordinates for each angle.
+>> $\tan(\pi + \theta) = \dfrac{-b}{-a} = \dfrac ba$ || Divide the coordinates. || A1
+>> $\sin(-\theta) = -b$ || Reflect in the $x$-axis. || A1
+~rule Unit circle
+~check The tangent repeats after a half turn.
+= $\dfrac ba$ and $-b$
+?? simplify(tan(pi+pi/5)-tan(pi/5))==0 and simplify(sin(-pi/5)+sin(pi/5))==0
+(c) [2] If $a = \dfrac{5}{13}$, find $b$ and the value of $\sin(\pi - \theta) + \cos(\pi + \theta)$.
+~plan Find $b$ first from the unit circle.
+>> $b = \sqrt{1 - \tfrac{25}{169}} = \dfrac{12}{13}$ || The point lies on the unit circle. || M1
+~rule Pythagorean identity
+>> $\dfrac{12}{13} - \dfrac{5}{13} = \dfrac{7}{13}$ || Add the two values. || A1
+~check For an acute sample angle both parts have the signs the reflections predict.
+= $b = \dfrac{12}{13}$; $\dfrac{7}{13}$
+?? sqrt(1-Rational(25,169))==Rational(12,13)
+@@page 3 | Sine and cosine values | 3.3 | | The unit circle | NC
+Find exact values of sine and cosine for multiples of $\dfrac\pi6$ and $\dfrac\pi4$.
+@@mcq Key idea
+What is $\cos\dfrac{2\pi}{3}$?
+* $-\dfrac12$ :: Reference angle $\dfrac\pi3$ in quadrant II.
+- $\dfrac12$ :: Cosine is negative in quadrant II. ::: Used the reference value without the sign.
+- $-\dfrac{\sqrt3}{2}$ :: That is the cosine of $\dfrac{5\pi}{6}$. ::: Swapped the two special values.
+- $\dfrac{\sqrt3}{2}$ :: That is the sine. ::: Gave the other coordinate.
+~plan Find the reference angle and the quadrant.
+>> $\cos\dfrac{2\pi}{3} = -\cos\dfrac\pi3 = -\dfrac12$ || Apply the sign for quadrant II.
+~rule Reference angle
+~check The point is left of the $y$-axis.
+?? cos(2*pi/3)==-Rational(1,2)
+@@mcq Common mistake
+What is $\sin\dfrac{5\pi}{4}$?
+* $-\dfrac{\sqrt2}{2}$ :: Quadrant III with reference $\dfrac\pi4$.
+- $\dfrac{\sqrt2}{2}$ :: Sine is negative below the axis. ::: Forgot the sign of quadrant III.
+- $-\dfrac12$ :: That is for a reference of $\dfrac\pi6$. ::: Chose the wrong special value.
+- $1$ :: That is $\sin\dfrac\pi2$. ::: Took the angle for a quarter turn.
+~plan Quadrant III has negative sine.
+>> $\sin\dfrac{5\pi}{4} = -\sin\dfrac\pi4$ || Use the reference angle.
+~rule Reference angle
+~check Five quarters of $\pi$ is a half turn plus one quarter of $\pi$.
+?? sin(5*pi/4)==-sqrt(2)/2
+@@mcq First step
+To find $\sin\dfrac{11\pi}{6}$, which reference angle and sign should you use?
+* $\dfrac\pi6$ with a negative sign :: The angle is in quadrant IV.
+- $\dfrac\pi3$ with a negative sign :: $2\pi - \dfrac{11\pi}{6} = \dfrac\pi6$. ::: Took the wrong difference.
+- $\dfrac\pi6$ with a positive sign :: Sine is negative in quadrant IV. ::: Missed the sign.
+- $\dfrac{5\pi}{6}$ with a positive sign :: A reference angle is at most $\dfrac\pi2$. ::: Used the difference from $\pi$.
+~plan The reference angle is the gap to the nearest part of the $x$-axis.
+>> $2\pi - \dfrac{11\pi}{6} = \dfrac\pi6$, and quadrant IV || Measure to the axis.
+~rule Reference angle
+~check A sine just below a full turn should be a small negative number, here one half down.
+?? sin(11*pi/6)==-Rational(1,2)
+@@mcq Conclusion
+Which value of $\theta$ in $[0, 2\pi)$ has $\cos\theta = \dfrac{\sqrt3}{2}$ and $\sin\theta < 0$?
+* $\dfrac{11\pi}{6}$ :: Quadrant IV.
+- $\dfrac\pi6$ :: There sine is positive. ::: Chose the first quadrant.
+- $\dfrac{7\pi}{6}$ :: There cosine is negative. ::: Changed both signs.
+- $\dfrac{5\pi}{3}$ :: There cosine is $\dfrac12$. ::: Used the wrong special angle.
+~plan Positive cosine with negative sine means quadrant IV.
+>> Reference $\dfrac\pi6$ in quadrant IV gives $\dfrac{11\pi}{6}$ || Combine the two facts.
+~rule Reference angle
+~check The point is right of and below the origin, matching quadrant IV.
+?? cos(11*pi/6)==sqrt(3)/2
+@@mcq Exam style
+What is $\tan\dfrac{4\pi}{3}$?
+* $\sqrt3$ :: Both coordinates are negative.
+- $-\sqrt3$ :: A half turn keeps the tangent. ::: Took the sign from one coordinate.
+- $\dfrac{\sqrt3}{3}$ :: That is $\tan\dfrac\pi6$. ::: Used the wrong reference angle.
+- $-\dfrac{\sqrt3}{3}$ :: Both the value and the sign are off. ::: Guessed from the wrong angle.
+~plan Tangent has period $\pi$.
+>> $\tan\dfrac{4\pi}{3} = \tan\dfrac\pi3 = \sqrt3$ || Subtract $\pi$.
+~rule Tangent function
+~check Quadrant III has positive tangent.
+?? tan(4*pi/3)==sqrt(3)
+@@frq Basic | Exact values
+(a) [2] Find $\sin\dfrac{5\pi}{6}$ and $\cos\dfrac{7\pi}{4}$.
+~plan Use the reference angle and the quadrant for each.
+>> $\sin\dfrac{5\pi}{6} = \dfrac12$ || Quadrant II, sine positive. || A1
+>> $\cos\dfrac{7\pi}{4} = \dfrac{\sqrt2}{2}$ || Quadrant IV, cosine positive. || A1
+~rule Reference angle
+~check The first point is above the axis, the second right of it.
+= $\frac12$ and $\frac{\sqrt2}{2}$
+?? sin(5*pi/6)==Rational(1,2) and cos(7*pi/4)==sqrt(2)/2
+(b) [2] Find the coordinates of the point on the unit circle at $\theta = \dfrac{4\pi}{3}$.
+~plan The point is $(\cos\theta, \sin\theta)$.
+>> [[plot -2 2 -1.5 1.5 | polar 1 | seg 0,0 -0.5,-0.866 -- | dots -0.5,-0.866 | step 1 1]] || The angle $\tfrac{4\pi}{3}$ on the unit circle.
+>> $x = -\dfrac12$ || Cosine is negative in quadrant III. || A1
+>> $y = -\dfrac{\sqrt3}{2}$ || Sine is negative too. || A1
+~rule Unit circle
+~check The squares add to $1$.
+= $\left(-\frac12, -\frac{\sqrt3}{2}\right)$
+?? cos(4*pi/3)==-Rational(1,2) and sin(4*pi/3)==-sqrt(3)/2
+@@frq On-level | Solve on the circle
+(a) [2] Find all $\theta$ in $[0, 2\pi)$ with $\sin\theta = -\dfrac{\sqrt2}{2}$.
+~plan Sine is negative in quadrants III and IV.
+>> [[plot -2 2 -1.5 1.5 | polar 1 | line 0,-0.7071 | dots -0.7071,-0.7071 0.7071,-0.7071 | step 1 1]] || The line $y = -\tfrac{\sqrt2}{2}$ cuts the unit circle twice.
+>> Reference angle $\dfrac\pi4$ || Read the value. || M1
+~rule Reference angle
+>> $\theta = \dfrac{5\pi}{4}, \dfrac{7\pi}{4}$ || Place it in the two quadrants. || A1
+~check Both give a point below the axis.
+= $\dfrac{5\pi}{4}$, $\dfrac{7\pi}{4}$
+?? sin(5*pi/4)==-sqrt(2)/2 and sin(7*pi/4)==-sqrt(2)/2
+(b) [2] Find all $\theta$ in $[0, 2\pi)$ with $\cos\theta = 0$.
+~plan Cosine is the $x$-coordinate.
+>> The points $(0, 1)$ and $(0, -1)$ || Find where the circle meets the vertical axis. || M1
+>> $\theta = \dfrac\pi2, \dfrac{3\pi}{2}$ || Read the angles. || A1
+~rule Unit circle
+~check These are a half turn apart.
+= $\dfrac\pi2$, $\dfrac{3\pi}{2}$
+?? cos(pi/2)==0 and cos(3*pi/2)==0
+(c) [2] Evaluate $\sin^2\dfrac\pi6 + \cos\dfrac\pi3 - \tan\dfrac\pi4$.
+~plan Replace each by its exact value.
+>> $\left(\dfrac12\right)^2 + \dfrac12 - 1$ || Use the special values. || M1
+>> $-\dfrac14$ || Combine the three terms. || A1
+~rule 30-60-90 triangle
+~check $\tfrac14 + \tfrac12 = \tfrac34$, one quarter short of $1$.
+= $-\dfrac14$
+?? sin(pi/6)**2+cos(pi/3)-tan(pi/4)==-Rational(1,4)
+@@frq On-level | Large angles
+(a) [2] Find $\cos\dfrac{19\pi}{3}$.
+~plan Remove whole turns first.
+>> $\dfrac{19\pi}{3} - 6\pi = \dfrac\pi3$ || Subtract three turns. || M1
+~rule Periodic function
+>> $\dfrac12$ || Work out the value. || A1
+~check $6\pi$ is three full turns.
+= $\dfrac12$
+?? cos(19*pi/3)==Rational(1,2)
+(b) [2] Find $\sin\left(-\dfrac{5\pi}{4}\right)$.
+~plan Add one turn to get a positive angle.
+>> $-\dfrac{5\pi}{4} + 2\pi = \dfrac{3\pi}{4}$ || Add a full turn. || M1
+~rule Radian measure
+>> $\dfrac{\sqrt2}{2}$ || Quadrant II, sine positive. || A1
+~check A clockwise turn of $\tfrac{5\pi}{4}$ ends in quadrant II.
+= $\dfrac{\sqrt2}{2}$
+?? sin(-5*pi/4)==sqrt(2)/2
+(c) [2] Give the smallest positive angle coterminal with $\dfrac{29\pi}{6}$ and its sine.
+~plan Subtract full turns until the angle is in $[0, 2\pi)$.
+>> $\dfrac{29\pi}{6} - 4\pi = \dfrac{5\pi}{6}$ || Subtract two turns. || A1
+>> $\sin\dfrac{5\pi}{6} = \dfrac12$ || Work out the value. || A1
+~rule Reference angle
+~check $4\pi$ is $\tfrac{24\pi}{6}$.
+= $\dfrac{5\pi}{6}$; $\dfrac12$
+?? 29*pi/6-4*pi==5*pi/6
+@@frq Advanced | From one value
+It is given that $\sin\theta = -\dfrac35$ and $\dfrac{3\pi}{2} < \theta < 2\pi$.
+(a) [2] Find $\cos\theta$ and $\tan\theta$.
+~plan Use the unit circle, with the sign for quadrant IV.
+>> $\cos\theta = \sqrt{1 - \tfrac{9}{25}} = \dfrac45$ || Choose the positive root in quadrant IV. || M1
+~rule Pythagorean identity
+>> $\tan\theta = -\dfrac34$ || Divide sine by cosine. || A1
+~check The point $\left(\tfrac45, -\tfrac35\right)$ is in quadrant IV.
+= $\dfrac45$, $-\dfrac34$
+?? Rational(3,5)**2+Rational(4,5)**2==1
+(b) [2] Find $\sin(\theta + \pi)$ and $\cos(2\pi - \theta)$.
+~plan Use symmetry of the circle.
+>> $\sin(\theta + \pi) = \dfrac35$ || A half turn reverses both coordinates. || A1
+>> $\cos(2\pi - \theta) = \dfrac45$ || Reflection in the $x$-axis keeps $x$. || A1
+~rule Reference angle
+~check The reflected point is $\left(\tfrac45, \tfrac35\right)$.
+= $\dfrac35$, $\dfrac45$
+?? sin(asin(-Rational(3,5))+pi)==Rational(3,5)
+(c) [2] Find the angle in $[0, 2\pi)$ to three decimal places.
+~plan Use inverse sine and move into quadrant IV.
+>> $\arcsin(-0.6) \approx -0.644$ || The calculator gives a negative angle. || M1
+~rule Inverse trig ranges
+>> $\theta = 2\pi - 0.644 \approx 5.640$ || Add a full turn. || A1
+~check Entering the angle back into the calculator returns about negative six tenths.
+= $5.640$
+?? abs(N(2*pi+asin(-Rational(3,5)))-5.640)<0.001
+@@page 4 | Sine and cosine graphs | 3.4 | | Sine and cosine graphs | NC
+Sketch and read $y = \sin x$ and $y = \cos x$, including where they rise, fall and curve.
+@@mcq Key idea
+What are the range and period of $y = \sin x$?
+* $[-1, 1]$ and $2\pi$ :: The height of a point on the unit circle.
+- $[0, 1]$ and $2\pi$ :: Sine is also negative. ::: Left out the lower half.
+- $[-1, 1]$ and $\pi$ :: After $\pi$ the values change sign. ::: Took half a turn for a period.
+- All real numbers and $2\pi$ :: That describes the inputs. ::: Swapped domain and range.
+~plan Sine is the $y$-coordinate on the unit circle.
+>> $-1 \le \sin x \le 1$ and one turn is $2\pi$ || Read both from the circle.
+~rule Unit circle
+~check The height of a point one unit from the origin cannot exceed one.
+?? sin(pi/2)==1 and sin(3*pi/2)==-1
+@@mcq Common mistake
+On which interval is $y = \cos x$ increasing?
+* $(\pi, 2\pi)$ :: The graph climbs from $-1$ back to $1$.
+- $(0, \pi)$ :: There cosine falls from $1$ to $-1$. ::: Used the rising interval of a different curve.
+- $\left(-\dfrac\pi2, \dfrac\pi2\right)$ :: That is where sine increases. ::: Mixed up sine and cosine.
+- $\left(\dfrac\pi2, \dfrac{3\pi}{2}\right)$ :: Cosine falls then rises there. ::: Centred the interval on the minimum.
+~plan Picture the $x$-coordinate as the angle turns.
+>> $\cos x$ goes from $-1$ to $1$ on $(\pi, 2\pi)$ || Follow the lower half of the circle.
+~rule Increasing and decreasing
+~check Its values at $\pi$, $\tfrac{3\pi}{2}$ and $2\pi$ are $-1, 0, 1$.
+?? cos(pi)==-1 and cos(3*pi/2)==0 and cos(2*pi)==1
+@@mcq First step
+Which graph feature tells you whether this is $y = \sin x$ or $y = \cos x$?
+
+[[plot -0.5 6.8 -1.5 1.5 | fn cos(x) ; 0 6.2832 | pix 2 | step 1 1]]
+
+* The value at $x = 0$ :: It is $1$ here, so the graph is cosine.
+- The period :: Both have period $2\pi$. ::: Chose a feature they share.
+- The amplitude :: Both have amplitude $1$. ::: Chose a feature they share.
+- The midline :: Both are centred on $y = 0$. ::: Chose a feature they share.
+~plan Sine and cosine differ in where a cycle starts.
+>> At $x = 0$ the height is $1$, so it is $y = \cos x$ || Read the starting point.
+~rule Unit circle
+~check A sine curve would pass through the origin.
+?? cos(0)==1 and sin(0)==0
+@@mcq Conclusion
+The graph of $y = \sin x$ is concave down on which of these intervals?
+* $(0, \pi)$ :: The arch above the axis bends down.
+- $(\pi, 2\pi)$ :: That part bends upward. ::: Chose the trough.
+- $\left(\dfrac\pi2, \dfrac{3\pi}{2}\right)$ :: The bend changes at $\pi$. ::: Centred on the falling section.
+- $(0, 2\pi)$ :: Concavity changes inside a period. ::: Treated one period as one shape.
+~plan Look at which way the curve bends.
+>> The hump from $0$ to $\pi$ curves downward || Identify the upper arch.
+~rule Increasing and decreasing
+~check The inflection points are where the curve crosses its midline.
+?? sin(pi/2)>sin(pi/6) and sin(pi/2)>sin(5*pi/6)
+@@mcq Exam style
+How many solutions does $\sin x = -\dfrac13$ have on $[0, 4\pi]$?
+* $4$ :: Two in each of two periods.
+- $2$ :: That counts one period. ::: Stopped after $2\pi$.
+- $1$ :: A horizontal line crosses a wave twice each period. ::: Found only one angle.
+- $8$ :: There are two per period. ::: Counted four per period.
+~plan Count the crossings of a horizontal line.
+>> Two solutions in $(\pi, 2\pi)$ and two in $(3\pi, 4\pi)$ || Sine is negative there.
+~rule Periodic function
+~check Each lower half-wave is crossed once going down and once coming up.
+?? len([k for k in [pi+asin(Rational(1,3)), 2*pi-asin(Rational(1,3)), 3*pi+asin(Rational(1,3)), 4*pi-asin(Rational(1,3))] if abs(N(sin(k)+Rational(1,3)))<1e-9])==4
+@@frq Basic | Five key points
+(a) [3] Complete the values of $\cos x$ at $x = 0, \dfrac\pi2, \pi, \dfrac{3\pi}{2}, 2\pi$ and sketch one period.
+~plan Read the $x$-coordinate at each quarter turn.
+>> $1, 0, -1, 0, 1$ || Use the unit circle. || M1
+~rule Unit circle
+>> [[plot -0.5 6.8 -1.5 1.5 | fn cos(x) ; 0 6.2832 | dots 0,1 1.5708,0 3.1416,-1 4.7124,0 6.2832,1 | pix 2 | step 1 1]] || Plot the five points and join them smoothly. || A1
+>> The curve falls, then rises, with period $2\pi$ || Describe the shape. || A1
+~check The first and last heights match, completing a cycle.
+= Heights $1, 0, -1, 0, 1$
+?? [cos(k*pi/2) for k in range(5)]==[1,0,-1,0,1]
+(b) [2] State where the graph is decreasing and where it has a minimum on $[0, 2\pi]$.
+~plan Read the direction between the key points.
+>> Decreasing on $(0, \pi)$ || Heights fall from $1$ to $-1$. || A1
+>> Minimum $-1$ at $x = \pi$ || The turning point. || A1
+~rule Increasing and decreasing
+~check After the minimum the curve climbs back.
+= $(0, \pi)$; minimum $-1$ at $\pi$
+?? cos(pi)==-1
+@@frq On-level | Reading a graph
+The graph of $y = \sin x$ is drawn for $0 \le x \le 2\pi$.
+
+[[plot -0.5 6.8 -1.5 1.5 | fn sin(x) ; 0 6.2832 | pix 2 | step 1 1]]
+
+(a) [2] Give the intervals on which the graph is above the axis and increasing.
+~plan Both conditions must hold together.
+>> Above the axis on $(0, \pi)$ || Positive sine. || M1
+~rule Increasing and decreasing
+>> Above and rising on $\left(0, \dfrac\pi2\right)$ || It peaks at $\tfrac\pi2$. || A1
+~check Past $\tfrac\pi2$ the height begins to drop.
+= $\left(0, \dfrac\pi2\right)$
+?? sin(pi/4)>0 and sin(pi/3)>sin(pi/4)
+(b) [2] Find the average rate of change of $\sin x$ on $\left[0, \dfrac\pi2\right]$ and on $\left[\dfrac\pi2, \pi\right]$.
+~plan Use the key values at the ends.
+>> $\dfrac{1 - 0}{\pi/2} = \dfrac2\pi$ || Change in height over change in input. || A1
+~rule Average rate of change | $p = 0$, $q = \tfrac\pi2$
+>> $\dfrac{0 - 1}{\pi/2} = -\dfrac2\pi$ || The second quarter falls by the same amount. || A1
+~check The two rates are opposites because the arch is symmetric.
+= $\dfrac2\pi$ and $-\dfrac2\pi$
+?? simplify((1-0)/(pi/2)-2/pi)==0 and simplify((0-1)/(pi/2)+2/pi)==0
+(c) [2] Is the graph concave up or concave down on $(\pi, 2\pi)$? Explain using rates.
+~plan Watch how the slope changes across the interval.
+>> The slope goes from negative to positive, so it increases || Compare slopes on the two quarters. || M1
+>> Concave up || Increasing rates mean concave up. || R1
+~rule Concavity
+~check The lower half of the wave is shaped like a bowl.
+= Concave up
+?? sin(3*pi/2)<(sin(pi)+sin(2*pi))/2
+@@frq On-level | Symmetry
+(a) [2] Explain why $\sin(-x) = -\sin x$ using the unit circle.
+~plan Compare the points for $x$ and $-x$.
+>> The point for $-x$ is the reflection in the $x$-axis || Turning the other way mirrors the point. || M1
+>> The $y$-coordinate changes sign || So sine is odd. || R1
+~rule Odd function
+~check A sample angle of $\tfrac\pi6$ gives $\tfrac12$ and $-\tfrac12$.
+= The $y$-coordinate changes sign
+?? sin(-pi/6)==-sin(pi/6)
+(b) [2] Given $\cos 1.2 \approx 0.362$, find $\cos(-1.2)$ and $\cos(2\pi - 1.2)$.
+~plan Use evenness and periodicity.
+>> $\cos(-1.2) \approx 0.362$ || Cosine is even. || A1
+>> $\cos(2\pi - 1.2) \approx 0.362$ || A full turn changes nothing. || A1
+~rule Even function
+~check All three angles reflect to the same horizontal position.
+= $0.362$ for both
+?? abs(N(cos(-1.2))-0.362)<0.001 and abs(N(cos(2*pi-1.2))-0.362)<0.001
+(c) [2] Find all $x$ in $[-2\pi, 2\pi]$ with $\cos x = 0$.
+~plan Cosine is zero at odd multiples of $\dfrac\pi2$.
+>> $\pm\dfrac\pi2$ || The nearest zeros. || A1
+>> $\pm\dfrac{3\pi}{2}$ || The next pair. || A1
+~rule Periodic function
+~check Consecutive zeros are $\pi$ apart.
+= $\pm\dfrac\pi2$, $\pm\dfrac{3\pi}{2}$
+?? all(cos(s*k*pi/2)==0 for s in [1,-1] for k in [1,3])
+@@frq Advanced | A line and a wave
+Let $f(x) = \sin x$ and $g(x) = \dfrac{2x}{\pi} - 1$.
+(a) [2] Do $f$ and $g$ meet at $x = \dfrac\pi2$? Justify.
+~plan Evaluate both at the same input.
+>> $f\left(\tfrac\pi2\right) = 1$ || Top of the arch. || M1
+>> $g\left(\tfrac\pi2\right) = 1 - 1 = 0$, so they do not meet there || The heights differ. || R1
+~skip rule: evaluating two functions at one input
+~check A statement that they meet would need equal heights.
+= They do not meet at $\tfrac\pi2$
+?? (2*(pi/2)/pi-1)==0 and sin(pi/2)==1
+(b) [2] Find where they meet on $[0, \pi]$, using your calculator.
+~plan Solve the equation numerically.
+>> Solve $\sin x = \dfrac{2x}{\pi} - 1$ by graphing || Set up the intersection. || M1
+>> $x \approx 2.505$ || Read the crossing point. || A1
+~skip rule: locating an intersection on the calculator
+~check At $2.505$ both sides are about $0.595$.
+= $x \approx 2.505$
+?? abs(N(sin(2.505)-(2*2.505/pi-1)))<0.002
+(c) [3] For which $x$ in $[0, \pi]$ is $f(x) > g(x)$? Justify using the graphs.
+~plan Compare the curves on each side of the crossing.
+>> At $x = 0$, $f = 0 > -1 = g$ || Test the left end. || M1
+>> The curves cross only once on this interval || The line rises steadily while the arch falls after its peak. || R1
+>> $0 \le x < 2.505$ || Read the region above the line. || A1
+~skip rule: comparing two graphs on each side of a crossing
+~check At $x = 3$ the line is above the curve.
+= $0 \le x < 2.505$
+?? sin(3)<2*3/pi-1 and sin(1)>2*1/pi-1
+@@page 5 | Sinusoidal functions | 3.5 | | Amplitude, period and midline | NC
+Find amplitude, period, frequency and midline from a formula, a table or a graph.
+@@mcq Key idea
+What is the amplitude of $y = -4\sin(2x) + 3$?
+* $4$ :: Amplitude is the size of the coefficient.
+- $-4$ :: Amplitude is never negative. ::: Kept the sign.
+- $3$ :: That is the midline. ::: Took the vertical shift.
+- $2$ :: That controls the period. ::: Took the inner coefficient.
+~plan Amplitude is the distance from the midline to a peak.
+>> $|-4| = 4$ || Take the absolute value of the coefficient.
+~rule Sinusoidal form
+~check The values run from $-1$ to $7$, a spread of $8$.
+?? (7-(-1))/2==4
+@@mcq Common mistake
+What is the period of $y = \cos\left(\dfrac{x}{3}\right)$?
+* $6\pi$ :: $2\pi$ divided by $\tfrac13$.
+- $\dfrac{2\pi}{3}$ :: The argument is $\tfrac{x}{3}$, which stretches. ::: Divided by $3$ instead of $\tfrac13$.
+- $3\pi$ :: A full cycle needs $\tfrac{x}{3}$ to reach $2\pi$. ::: Used half a turn.
+- $2\pi$ :: That is the period of $\cos x$. ::: Ignored the coefficient.
+~plan The inside must run through $2\pi$.
+>> $\dfrac{2\pi}{1/3} = 6\pi$ || Divide $2\pi$ by the coefficient.
+~rule Sinusoidal form
+~check At $x = 6\pi$ the argument is exactly $2\pi$.
+?? cos(6*pi/3)==1
+@@mcq First step
+A sinusoidal function has maximum $11$ and minimum $3$. What is its midline?
+* $y = 7$ :: The average of the extremes.
+- $y = 4$ :: That is the amplitude. ::: Halved the difference.
+- $y = 8$ :: That is the full height. ::: Subtracted without halving.
+- $y = 14$ :: That is the sum. ::: Forgot to divide by two.
+~plan The midline is halfway between the extremes.
+>> $\dfrac{11 + 3}{2} = 7$ || Average the two values.
+~rule Amplitude and midline
+~check Seven is four above the low and four below the high.
+?? (11+3)/2==7
+@@mcq Conclusion
+The frequency of a sinusoidal function is $5$ cycles per $\pi$ units. What is its period?
+* $\dfrac\pi5$ :: One cycle takes a fifth of $\pi$.
+- $5\pi$ :: That stretches instead of shrinking. ::: Multiplied by the frequency.
+- $\dfrac{2\pi}{5}$ :: The count is per $\pi$, not per turn. ::: Assumed cycles per $2\pi$.
+- $\dfrac{5}{\pi}$ :: That is the reciprocal of the answer. ::: Inverted the ratio.
+~plan Period is the length per cycle.
+>> $\dfrac{\pi}{5}$ units per cycle || Divide the length by the count.
+~rule Periodic function
+~check Five such pieces fill a length of $\pi$.
+?? simplify(5*(pi/5)-pi)==0
+@@mcq Exam style
+A sinusoidal function has a maximum at $x = 1$ and the next minimum at $x = 4$. What is its period?
+* $6$ :: A half cycle is $3$.
+- $3$ :: That is only half a cycle. ::: Took maximum to minimum as a full period.
+- $12$ :: That doubles twice. ::: Multiplied by four.
+- $5$ :: That adds the two inputs. ::: Summed instead of subtracting.
+~plan Peak to trough is half a period.
+>> $2(4 - 1) = 6$ || Double the gap.
+~rule Half period
+~check The next maximum is then at $x = 7$.
+?? 2*(4-1)==6
+@@frq Basic | Read the formula
+Let $f(x) = 3\cos(4x) - 2$.
+(a) [3] State the amplitude, period and midline.
+~plan Compare with the general sinusoidal form.
+>> Amplitude $3$ || The size of the coefficient. || A1
+>> Period $\dfrac{2\pi}{4} = \dfrac\pi2$ || Divide by the inner coefficient. || A1
+>> Midline $y = -2$ || The vertical shift. || A1
+~rule Sinusoidal form
+~check The graph swings from $-5$ up to $1$.
+= $3$, $\dfrac\pi2$, $y = -2$
+?? 3+(-2)==1 and -3+(-2)==-5 and simplify(2*pi/4-pi/2)==0
+(b) [2] State the maximum and minimum values of $f$.
+~plan Add and subtract the amplitude from the midline.
+>> Maximum $-2 + 3 = 1$ || Above the middle. || A1
+>> Minimum $-2 - 3 = -5$ || Below the middle. || A1
+~rule Amplitude and midline
+~check Their average returns $-2$.
+= $1$ and $-5$
+?? (1+(-5))/2==-2
+@@frq On-level | From a graph
+The graph of a sinusoidal function is shown. It has maximum points at $\left(0, 5\right)$ and $\left(\pi, 5\right)$.
+
+[[plot -0.5 6.8 -1.5 6 | fn 2+3*cos(2x) ; 0 6.2832 | pt 0,5 ne (0, 5) | pix 2 | step 1 1]]
+
+(a) [3] State the period, midline and amplitude.
+~plan Measure from the marked maximum points and the lowest points.
+>> Period $\pi$ || Distance between neighbouring peaks. || A1
+>> Midline $y = 2$ || Average of $5$ and $-1$. || A1
+>> Amplitude $3$ || Half the total height. || A1
+~rule Amplitude and midline
+~check The curve reaches down to $-1$ at $x = \tfrac\pi2$.
+= $\pi$, $y = 2$, $3$
+?? (5+(-1))/2==2 and (5-(-1))/2==3
+(b) [2] Write the function in the form $f(x) = a\cos(bx) + d$.
+~plan A cosine starts at a maximum, so no shift is needed.
+>> $b = \dfrac{2\pi}{\pi} = 2$ || Use the period to find the inner coefficient. || M1
+~rule Sinusoidal form
+>> $f(x) = 3\cos(2x) + 2$ || Assemble the constants. || A1
+~check Putting in zero returns five, the marked height.
+= $f(x) = 3\cos(2x) + 2$
+?? 3*cos(0)+2==5 and 3*cos(pi)+2==-1
+(c) [2] Give the first two values of $x > 0$ where the graph crosses its midline.
+~plan Crossings happen a quarter period after a peak.
+>> $x = \dfrac\pi4$ || One quarter of $\pi$ from the start. || A1
+>> $x = \dfrac{3\pi}{4}$ || A half period later. || A1
+~rule Half period
+~check There $\cos 2x = 0$, leaving the height $2$.
+= $\dfrac\pi4$, $\dfrac{3\pi}{4}$
+?? 3*cos(2*pi/4)+2==2 and 3*cos(2*3*pi/4)+2==2
+@@frq On-level | From a table
+A sinusoidal function $g$ has the values below. Its period is $8$.
+
+| $x$ ¦ $0$ ¦ $2$ ¦ $4$ ¦ $6$
+| $g(x)$ ¦ $10$ ¦ $16$ ¦ $10$ ¦ $4$
+
+(a) [3] Find the midline, amplitude and frequency.
+~plan Use the largest and smallest values with the period.
+>> Midline $y = 10$ || Average of $16$ and $4$. || A1
+>> Amplitude $6$ || Half of $16 - 4$. || A1
+>> Frequency $\dfrac18$ || One cycle per $8$ units. || A1
+~rule Amplitude and midline
+~check The values at $0$ and $4$ sit on the middle line.
+= $y = 10$, $6$, $\dfrac18$
+?? (16+4)/2==10 and (16-4)/2==6
+(b) [2] Find $g(12)$ and $g(18)$.
+~plan Reduce each input by whole periods.
+>> $g(12) = g(4) = 10$ || Subtract one period. || A1
+>> $g(18) = g(2) = 16$ || Subtract two periods. || A1
+~rule Periodic function
+~check Twelve minus eight is four, and eighteen minus sixteen is two.
+= $10$ and $16$
+?? 12%8==4 and 18%8==2
+(c) [2] Write $g(x)$ using sine.
+~plan Sine starts on the midline and rises, just like this table.
+>> $b = \dfrac{2\pi}{8} = \dfrac\pi4$ || From the period. || M1
+~rule Sinusoidal form
+>> $g(x) = 6\sin\left(\dfrac{\pi x}{4}\right) + 10$ || No shift is needed. || A1
+~check At $x = 6$ the sine equals $-1$ and the value is $4$.
+= $g(x) = 6\sin\left(\dfrac{\pi x}{4}\right) + 10$
+?? 6*sin(pi*6/4)+10==4 and 6*sin(pi*2/4)+10==16
+@@frq Advanced | Two waves
+Two sinusoidal functions are $p(x) = 2\sin x$ and $q(x) = 2\cos x$.
+(a) [2] Show that $q$ is a horizontal shift of $p$.
+~plan Find the shift that turns a sine into a cosine.
+>> $\sin\left(x + \dfrac\pi2\right) = \cos x$ || Moving a sine a quarter period gives cosine. || M1
+~rule Sinusoidal form
+>> $q(x) = p\left(x + \dfrac\pi2\right)$, a shift of $\dfrac\pi2$ to the left || State the shift. || A1
+~check At $x = 0$ both sides of the new statement equal $2$.
+= $\dfrac\pi2$ to the left
+?? simplify(2*sin(x+pi/2)-2*cos(x))==0
+(b) [2] Find all $x$ in $[0, 2\pi]$ where $p(x) = q(x)$.
+~plan Divide to turn the equation into one for tangent.
+>> $\tan x = 1$ || Divide both sides by $2\cos x$, which is not zero at any solution. || M1
+~rule Tangent function
+>> $x = \dfrac\pi4, \dfrac{5\pi}{4}$ || The two angles in one full turn. || A1
+~check At $\tfrac\pi4$ both heights equal $\sqrt2$.
+= $\dfrac\pi4$, $\dfrac{5\pi}{4}$
+?? simplify(2*sin(pi/4)-2*cos(pi/4))==0 and simplify(2*sin(5*pi/4)-2*cos(5*pi/4))==0
+(c) [3] Let $s(x) = p(x) + q(x)$. Using a calculator, find the maximum of $s$ and compare it with $2 + 2$.
+~plan Graph the sum and read its highest point.
+>> Maximum $s \approx 2.83$ || Read the calculator graph. || M1
+>> It occurs at $x = \dfrac\pi4$ || Midway between the two peaks. || A1
+>> It is less than $4$ because the two waves peak at different times || Explain the gap. || R1
+~skip rule: adding two waves and reading the graph
+~check At $\tfrac\pi4$ the sum is $2\sqrt2$.
+= About $2.83$, less than $4$
+?? abs(N(2*sin(pi/4)+2*cos(pi/4))-2.83)<0.005 and N(2*sqrt(2))<4
+@@page 6 | Sinusoidal transformations | 3.6 | | Transforming sine and cosine | NC
+Describe and build sine and cosine graphs with shifts, stretches and reflections.
+@@mcq Key idea
+What is the phase shift of $y = \sin\left(x - \dfrac\pi3\right)$?
+* $\dfrac\pi3$ to the right :: The sine cycle starts later.
+- $\dfrac\pi3$ to the left :: A minus inside moves the graph right. ::: Read the sign directly.
+- $\dfrac\pi3$ up :: Changes inside move sideways. ::: Took it for a vertical shift.
+- $3\pi$ to the right :: The shift is the number subtracted. ::: Inverted the fraction.
+~plan Find where the inside equals $0$.
+>> $x - \dfrac\pi3 = 0$ gives $x = \dfrac\pi3$ || The cycle starts there.
+~rule Sinusoidal form
+~check The curve now crosses going up at a later input.
+?? sin(pi/3-pi/3)==0
+@@mcq Common mistake
+What is the phase shift of $y = \cos(2x - \pi)$?
+* $\dfrac\pi2$ to the right :: Factor out the $2$ first.
+- $\pi$ to the right :: The $2$ must be factored out. ::: Read the shift without factoring.
+- $\dfrac\pi2$ to the left :: The factored form is $2\left(x - \tfrac\pi2\right)$. ::: Flipped the direction.
+- $2\pi$ to the right :: Divide rather than multiply. ::: Multiplied by $2$.
+~plan Write the inside as $b(x - c)$.
+>> $2x - \pi = 2\left(x - \dfrac\pi2\right)$ || Factor out the coefficient.
+~rule Sinusoidal form
+~check At $x = \tfrac\pi2$ the inside is zero, so a cosine peak sits there.
+?? simplify(2*(x-pi/2)-(2*x-pi))==0
+@@mcq First step
+Which transformation takes $y = \sin x$ to $y = -\sin x + 5$?
+* A reflection in the $x$-axis, then $5$ up :: The sign flips the wave before it moves.
+- A shift $5$ right :: Adding outside moves vertically. ::: Took a vertical change for horizontal.
+- A reflection in the $y$-axis, then $5$ down :: The sign is outside the function. ::: Chose the wrong axis and direction.
+- A stretch by $5$ :: Adding is not stretching. ::: Read addition as multiplication.
+~plan Read what happens to the output.
+>> The minus flips in the $x$-axis, then $+5$ raises it || Apply in order.
+~rule Sinusoidal form
+~check The midline moves from zero to five.
+?? -sin(pi/2)+5==4
+@@mcq Conclusion
+Which equation is a sine curve with amplitude $2$, period $4\pi$ and midline $y = 1$?
+* $y = 2\sin\left(\dfrac{x}{2}\right) + 1$ :: $\dfrac{2\pi}{1/2} = 4\pi$.
+- $y = 2\sin(2x) + 1$ :: That has period $\pi$. ::: Used $b = 2$ for period $4\pi$.
+- $y = \sin\left(\dfrac{x}{2}\right) + 2$ :: Amplitude and midline are swapped. ::: Switched $a$ and $d$.
+- $y = 2\sin(4\pi x) + 1$ :: The period is not the coefficient. ::: Wrote the period inside.
+~plan Choose $b$ from the period.
+>> $b = \dfrac{2\pi}{4\pi} = \dfrac12$ || Divide a full turn by the period.
+~rule Sinusoidal form
+~check The graph has highest value three and lowest minus one.
+?? simplify(2*pi/Rational(1,2)-4*pi)==0
+@@mcq Exam style
+The graph of $y = 3\sin x$ is shifted so that a maximum moves from $x = \dfrac\pi2$ to $x = \dfrac{3\pi}{4}$. Which equation results?
+* $y = 3\sin\left(x - \dfrac\pi4\right)$ :: A shift of $\tfrac\pi4$ right.
+- $y = 3\sin\left(x + \dfrac\pi4\right)$ :: That moves left. ::: Reversed the sign.
+- $y = 3\sin\left(x - \dfrac{3\pi}{4}\right)$ :: The shift is the difference. ::: Used the new position as the shift.
+- $y = 3\sin x + \dfrac\pi4$ :: That moves up. ::: Added outside the function.
+~plan Find how far the maximum travelled.
+>> $\dfrac{3\pi}{4} - \dfrac\pi2 = \dfrac\pi4$ || Subtract old from new.
+~rule Sinusoidal form
+~check At the new input the sine is one again.
+?? sin(3*pi/4-pi/4)==1
+@@frq Basic | Describe the changes
+Let $f(x) = 2\sin(x + \pi) - 4$.
+(a) [3] Describe the changes from $y = \sin x$.
+~plan Separate the outside changes from the inside ones.
+>> Vertical stretch by $2$ || The coefficient in front. || A1
+>> Shift $\pi$ to the left || The plus inside. || A1
+>> Shift $4$ down || The constant outside. || A1
+~rule Sinusoidal form
+~check The highest value is $-2$ and the lowest is $-6$.
+= Stretch $2$, left $\pi$, down $4$
+?? 2*1-4==-2 and 2*(-1)-4==-6
+(b) [2] State the period and the value $f(0)$.
+~plan The inside coefficient is $1$.
+>> Period $2\pi$ || No horizontal stretch. || A1
+>> $f(0) = 2\sin\pi - 4 = -4$ || Put in zero. || A1
+~rule Sinusoidal form
+~check At the start the curve sits on its midline.
+= $2\pi$; $-4$
+?? 2*sin(pi)-4==-4
+@@frq On-level | Build from a graph
+The graph shows a cosine curve with a maximum at $\left(\dfrac\pi2, 3\right)$ and the next minimum at $\left(\dfrac{3\pi}{2}, -1\right)$.
+
+[[plot -0.5 6.8 -2 4 | fn 1+2*cos(x-1.5708) ; 0 6.2832 | dots 1.5708,3 4.7124,-1 | pix 2 | step 1 1]]
+
+(a) [3] Find the amplitude, midline and period.
+~plan Read the extremes and the gap between them.
+>> Amplitude $2$ || Half of $3 - (-1)$. || A1
+>> Midline $y = 1$ || Average of the extremes. || A1
+>> Period $2\pi$ || Twice the half period $\pi$. || A1
+~rule Amplitude and midline
+~check One unit above zero is halfway between the two dots.
+= $2$, $y = 1$, $2\pi$
+?? (3-(-1))/2==2 and (3+(-1))/2==1
+(b) [2] Write an equation using cosine.
+~plan The maximum gives the shift of a cosine.
+>> The maximum at $\dfrac\pi2$ means a right shift of $\dfrac\pi2$ || Cosine peaks at its start. || M1
+~rule Sinusoidal form
+>> $y = 2\cos\left(x - \dfrac\pi2\right) + 1$ || Put the constants together. || A1
+~check At the trough the inside is $\pi$, giving $-1$.
+= $y = 2\cos\left(x - \dfrac\pi2\right) + 1$
+?? 2*cos(3*pi/2-pi/2)+1==-1
+(c) [2] Write an equation using sine and explain why it matches.
+~plan A sine peaks a quarter period after it starts.
+>> $y = 2\sin x + 1$ || No shift is needed for sine. || A1
+>> $\cos\left(x - \dfrac\pi2\right) = \sin x$ || The two forms are the same curve. || R1
+~rule Sinusoidal form
+~check Both pass through $(0, 1)$.
+= $y = 2\sin x + 1$
+?? simplify(2*cos(x-pi/2)+1-(2*sin(x)+1))==0
+@@frq On-level | Combined changes
+Let $g(x) = -3\cos\left(2x + \dfrac\pi2\right) + 1$.
+(a) [2] Rewrite the inside as $b(x - c)$ and state the phase shift.
+~plan Factor the coefficient of $x$ out of the argument.
+>> $2x + \dfrac\pi2 = 2\left(x + \dfrac\pi4\right)$ || Factor out two. || M1
+~rule Sinusoidal form
+>> Shift $\dfrac\pi4$ to the left || Read $c = -\tfrac\pi4$. || A1
+~check At $x = -\tfrac\pi4$ the argument vanishes.
+= $\dfrac\pi4$ left
+?? simplify(2*(x+pi/4)-(2*x+pi/2))==0
+(b) [3] Find the period, range and $g(0)$.
+~plan Use the constants outside and inside.
+>> Period $\pi$ || $2\pi$ divided by $2$. || A1
+>> Range $[-2, 4]$ || Three below and above $1$. || A1
+>> $g(0) = -3\cos\dfrac\pi2 + 1 = 1$ || The cosine of a quarter turn is zero. || A1
+~rule Sinusoidal form
+~check The start value lies on the midline.
+= $\pi$, $[-2, 4]$, $1$
+?? -3*cos(pi/2)+1==1 and -3*(-1)+1==4 and -3*1+1==-2
+(c) [2] Find the first $x > 0$ at which $g$ reaches its maximum.
+~plan The maximum needs the cosine to equal $-1$.
+>> $2x + \dfrac\pi2 = \pi$ || Set the inside to a half turn. || M1
+~rule Sinusoidal form
+>> $x = \dfrac\pi4$ || Solve for $x$. || A1
+~check Substituting $\tfrac\pi4$ returns $4$.
+= $x = \dfrac\pi4$
+?? -3*cos(2*pi/4+pi/2)+1==4
+@@frq Advanced | Unknown constants
+The function $h(x) = a\sin(bx) + d$ with $a > 0$ and $b > 0$ has period $12$, maximum $20$ and minimum $6$.
+(a) [3] Find $a$, $b$ and $d$.
+~plan Each constant comes from one feature.
+>> $a = \dfrac{20 - 6}{2} = 7$ || Half the difference. || A1
+>> $d = \dfrac{20 + 6}{2} = 13$ || The average. || A1
+>> $b = \dfrac{2\pi}{12} = \dfrac\pi6$ || From the period. || A1
+~rule Amplitude and midline
+~check Adding $a$ to $d$ returns the stated maximum.
+= $a = 7$, $b = \dfrac\pi6$, $d = 13$
+?? (20-6)/2==7 and (20+6)/2==13
+(b) [2] Solve $h(x) = 13$ for $0 \le x \le 24$.
+~plan The midline is reached when the sine is zero.
+>> $\sin\left(\dfrac{\pi x}{6}\right) = 0$ gives $x = 6k$ for a whole number $k$ || Zeros of sine are multiples of $\pi$. || M1
+~rule General solutions
+>> $x = 0, 6, 12, 18, 24$ || List those inside the interval. || A1
+~check The spacing is half of the period.
+= $0, 6, 12, 18, 24$
+?? all(7*sin(pi*t/6)+13==13 for t in [0,6,12,18,24])
+(c) [3] Find the time in $[0, 12]$ during which $h(x) > 16.5$.
+~plan Find where the curve crosses $16.5$.
+>> $\sin\left(\dfrac{\pi x}{6}\right) > \dfrac12$ || Isolate the sine. || M1
+>> $\dfrac{\pi}{6} < \dfrac{\pi x}{6} < \dfrac{5\pi}{6}$ || Read the unit circle. || A1
+>> $1 < x < 5$, a length of $4$ || Scale back to $x$. || A1
+~rule General solutions
+~check At $x = 3$ the value is twenty, well above the line.
+= $4$ units, from $1$ to $5$
+?? 7*sin(pi*3/6)+13==20 and 7*sin(pi*1/6)+13==Rational(33,2)
+@@page 7 | Sinusoidal models | 3.7 | | Modeling with sinusoids | C
+Build and use sinusoidal models for data and for things that rotate or repeat.
+@@mcq Key idea
+The temperature in a town is highest, $31^\circ$C, and lowest, $17^\circ$C, once each year. What is the amplitude of a sinusoidal model?
+* $7$ :: Half the difference.
+- $14$ :: That is the whole range. ::: Did not halve.
+- $24$ :: That is the midline. ::: Averaged the values.
+- $48$ :: That is the sum. ::: Added the extremes.
+~plan Amplitude is half of the spread.
+>> $\dfrac{31 - 17}{2} = 7$ || Halve the difference of the extremes.
+~rule Amplitude and midline
+~check The midline plus seven gives the hottest value.
+?? (31-17)/2==7
+@@mcq Common mistake
+A tide has period $12.4$ hours. Which model has that period, with $t$ in hours?
+* $y = 2\sin\left(\dfrac{2\pi t}{12.4}\right)$ :: A full cycle when $t = 12.4$.
+- $y = 2\sin(12.4t)$ :: That period is $\dfrac{2\pi}{12.4}$. ::: Put the period inside.
+- $y = 2\sin\left(\dfrac{12.4t}{2\pi}\right)$ :: The fraction is inverted. ::: Divided the wrong way round.
+- $y = 12.4\sin(2\pi t)$ :: That has period one hour. ::: Used the period as amplitude.
+~plan The inside must change by $2\pi$ over one period.
+>> $\dfrac{2\pi}{2\pi/12.4} = 12.4$ || Check the coefficient gives the period.
+~rule Sinusoidal form
+~check At $t = 12.4$ the angle is a full turn.
+?? simplify(2*pi/(2*pi/Rational(62,5))-Rational(62,5))==0
+@@mcq First step
+A seat on a Ferris wheel is lowest at $t = 0$. Which function form is easiest to fit?
+* $h(t) = -a\cos(bt) + d$ :: It starts at its minimum.
+- $h(t) = a\sin(bt) + d$ :: It starts at the midline. ::: Ignored where the motion begins.
+- $h(t) = a\cos(bt) + d$ :: It starts at its maximum. ::: Missed the reflection.
+- $h(t) = a\tan(bt) + d$ :: Tangent does not stay bounded. ::: Chose an unbounded function.
+~plan Match the starting point of the motion.
+>> $-\cos 0 = -1$, a minimum || Test the start value.
+~rule Sinusoidal form
+~check With $a > 0$ the start value is $d - a$.
+?? -cos(0)==-1
+@@mcq Conclusion
+A model for a spring is $y = 5\cos(\pi t) + 12$ with $t$ in seconds. How long is one full bounce?
+* $2$ s :: The period is $\dfrac{2\pi}{\pi}$.
+- $1$ s :: After one second it is at the other end. ::: Took half a cycle.
+- $\pi$ s :: That is the coefficient. ::: Read the number inside.
+- $5$ s :: That is the amplitude. ::: Took the height as time.
+~plan The period comes from the coefficient of $t$.
+>> $\dfrac{2\pi}{\pi} = 2$ || Divide a full turn by it.
+~rule Sinusoidal form
+~check At $t = 2$ the value returns to seventeen.
+?? 5*cos(2*pi)+12==17
+@@mcq Exam style
+Daylight hours are modeled by $D(t) = 2.5\sin\left(\dfrac{2\pi}{365}(t - 80)\right) + 12$. On which day is daylight first at its maximum?
+* Day $171$ :: A quarter period after day $80$.
+- Day $80$ :: That is where the midline is crossed. ::: Took the shift as the maximum.
+- Day $263$ :: That is half a period later. ::: Used half a period.
+- Day $91$ :: That is a quarter of a year only. ::: Forgot to add the shift.
+~plan A sine peaks a quarter period after it starts.
+>> $80 + \dfrac{365}{4} \approx 171$ || Add a quarter of the period.
+~rule Half period
+~check There the sine is very close to one.
+?? abs(80+Rational(365,4)-171)<Rational(1,2)
+@@frq Basic | A wheel
+A Ferris wheel of radius $20$ m has its centre $22$ m above the ground. It turns once every $8$ minutes, and a rider starts at the bottom at $t = 0$.
+(a) [2] State the amplitude, midline and period of the rider's height $h(t)$.
+~plan Read each value from the wheel.
+>> Amplitude $20$, midline $h = 22$ || Radius and centre height. || A1
+>> Period $8$ minutes || One turn. || A1
+~rule Sinusoidal form
+~check The lowest point is two metres above the ground.
+= $20$, $22$, $8$
+?? 22-20==2
+(b) [2] Write a model for $h(t)$.
+~plan The rider begins at the lowest point.
+>> $b = \dfrac{2\pi}{8} = \dfrac\pi4$ || From the period. || M1
+~rule Sinusoidal form
+>> $h(t) = -20\cos\left(\dfrac{\pi t}{4}\right) + 22$ || Reflect so that it starts low. || A1
+~check At four minutes the model reaches forty-two.
+= $h(t) = -20\cos\left(\dfrac{\pi t}{4}\right) + 22$
+?? -20*cos(pi*4/4)+22==42 and -20*cos(0)+22==2
+(c) [1] Find the height at $t = 2$ minutes.
+~plan A quarter turn leaves the rider level with the centre.
+>> $h(2) = -20\cos\dfrac\pi2 + 22 = 22$ m || Substitute the time. || A1
+~skip rule: evaluating the model at one time
+~check Two is a quarter of the eight minute turn.
+= $22$ m
+?? -20*cos(pi*2/4)+22==22
+@@frq On-level | Monthly temperatures
+The average temperature $T$, in $^\circ$C, in month $m$ is shown, where $m = 1$ is January.
+
+| $m$ ¦ $1$ ¦ $4$ ¦ $7$ ¦ $10$
+| $T$ ¦ $5$ ¦ $14$ ¦ $23$ ¦ $14$
+
+(a) [3] Using $T(m) = a\cos\left(b(m - c)\right) + d$ with a period of $12$ months, find $a$, $b$, $c$ and $d$, with $a > 0$.
+~plan The warmest month sets the shift of a cosine.
+>> $a = \dfrac{23 - 5}{2} = 9$ and $d = \dfrac{23 + 5}{2} = 14$ || Half the spread and the average. || A1
+>> $b = \dfrac{2\pi}{12} = \dfrac\pi6$ || From the period. || A1
+>> $c = 7$, the month of the maximum || A cosine peaks at the start of its cycle. || A1
+~rule Amplitude and midline
+~check January lies half a period before July, giving five.
+= $a = 9$, $b = \dfrac\pi6$, $c = 7$, $d = 14$
+?? 9*cos(pi*(1-7)/6)+14==5
+(b) [2] Use the model to estimate the temperature in May.
+~plan Evaluate at month five.
+>> $T(5) = 9\cos\left(-\dfrac\pi3\right) + 14$ || Put in $m = 5$. || M1
+~skip rule: evaluating the model at one month
+>> $18.5^\circ$C || Cosine of $-\tfrac\pi3$ is one half. || A1
+~check May sits between the April and July values.
+= $18.5^\circ$C
+?? 9*cos(pi*(5-7)/6)+14==Rational(37,2)
+(c) [2] In which months is the model temperature at least $18.5^\circ$C?
+~plan Solve for when the cosine is at least one half.
+>> $\cos\left(\dfrac{\pi}{6}(m - 7)\right) \ge \dfrac12$ gives $-2 \le m - 7 \le 2$ || The cosine stays above one half within $\tfrac\pi3$ of its peak. || M1
+~rule General solutions
+>> Months $5$ to $9$, May to September || List the months. || A1
+~check Month four gives only fourteen degrees.
+= May to September
+?? 9*cos(pi*(9-7)/6)+14==Rational(37,2) and 9*cos(pi*(4-7)/6)+14==14
+@@frq On-level | A sine regression
+The depth of water in a harbour, $d$ metres, was measured every $2$ hours from midnight.
+
+| $t$ ¦ $0$ ¦ $2$ ¦ $4$ ¦ $6$ ¦ $8$ ¦ $10$ ¦ $12$
+| $d$ ¦ $7.0$ ¦ $9.6$ ¦ $9.6$ ¦ $7.0$ ¦ $4.4$ ¦ $4.4$ ¦ $7.0$
+
+(a) [2] Estimate the midline and the period from the table.
+~plan Look for the value that repeats at the middle.
+>> Midline $d = 7$ || Halfway between high and low. || A1
+>> Period $12$ hours || The pattern restarts at $t = 12$. || A1
+~rule Periodic function
+~check The values at zero, six and twelve all equal seven.
+= $7$; $12$ hours
+?? (9.6+4.4)/2==7
+(b) [2] Use sinusoidal regression to write a model.
+~plan Run the regression on the calculator.
+>> $d(t) \approx 3.00\sin(0.524t) + 7.00$ || Sinusoidal regression. || M1
+~skip rule: fitting a sinusoid by regression
+>> The amplitude is about $3$ and the coefficient of $t$ is close to $\dfrac{\pi}{6}$ || Read the constants. || A1
+~check The model gives about $9.6$ at two hours.
+= $d(t) \approx 3\sin\left(\dfrac{\pi t}{6}\right) + 7$
+?? abs(N(3*sin(pi*2/6)+7)-9.6)<0.01
+(c) [2] A boat needs at least $8.5$ m. For how many hours in the first $12$ can it enter?
+~plan Find where the model is at or above $8.5$.
+>> $\sin\left(\dfrac{\pi t}{6}\right) \ge \dfrac12$ || Rearrange $3\sin\left(\tfrac{\pi t}{6}\right) + 7 \ge 8.5$. || M1
+~rule General solutions
+>> $1 \le t \le 5$, so $4$ hours || Read the unit circle and scale. || A1
+~check At three hours the depth is ten metres.
+= $4$ hours
+?? 3*sin(pi*3/6)+7==10 and 3*sin(pi/6)+7==Rational(17,2)
+@@frq Advanced | A pendulum
+The horizontal position of a pendulum bob, in cm from rest, is $x(t) = 8\cos\left(\dfrac{2\pi}{3}t\right)$, where $t$ is in seconds.
+(a) [2] Find the period and the first time the bob is at rest position $x = 0$.
+~plan Use the coefficient and the first zero of cosine.
+>> Period $3$ s || $2\pi$ over $\tfrac{2\pi}{3}$. || A1
+>> $\dfrac{2\pi}{3}t = \dfrac\pi2$ gives $t = 0.75$ || First zero of cosine. || A1
+~rule Sinusoidal form
+~check A quarter of three seconds is $0.75$.
+= $3$ s; $0.75$ s
+?? 8*cos(2*pi/3*Rational(3,4))==0
+(b) [3] Find the average rate of change of $x$ on $[0, 0.75]$ and on $[0.75, 1.5]$, and compare them.
+~plan Evaluate the position at the three times.
+>> $x(0) = 8$, $x(0.75) = 0$, $x(1.5) = -8$ || Quarter and half period values. || M1
+>> Rates $\dfrac{-8}{0.75} = -\dfrac{32}{3}$ on both intervals || Equal changes over equal times. || A1
+>> The average rates are equal even though the speed changes inside each || Symmetry of the wave. || R1
+~rule Average rate of change | $p = 0$, $q = 0.75$
+~check Both intervals cover one eighth of a metre in the same time.
+= Both $-\dfrac{32}{3}$ cm/s
+?? (0-8)/Rational(3,4)==-Rational(32,3) and (-8-0)/Rational(3,4)==-Rational(32,3)
+(c) [3] Find all times in $[0, 3]$ when the bob is $4$ cm from rest.
+~plan Both $x = 4$ and $x = -4$ are $4$ cm from rest.
+>> $\cos\left(\dfrac{2\pi t}{3}\right) = \pm\dfrac12$ || Write both cases. || M1
+>> $\dfrac{2\pi t}{3} = \dfrac\pi3, \dfrac{2\pi}{3}, \dfrac{4\pi}{3}, \dfrac{5\pi}{3}$ || Read the unit circle. || A1
+>> $t = 0.5, 1, 2, 2.5$ || Multiply by $\tfrac{3}{2\pi}$. || A1
+~rule General solutions
+~check Each pair of times is symmetric about $1.5$.
+= $t = 0.5, 1, 2, 2.5$
+?? all(abs(8*cos(2*pi*t/3))==4 for t in [Rational(1,2),1,2,Rational(5,2)])
+@@page 8 | The tangent function | 3.8 | | Graphing tangent | NC
+Graph $y = \tan x$ and its transformations, with their asymptotes and periods.
+@@mcq Key idea
+Where are the vertical asymptotes of $y = \tan x$?
+* $x = \dfrac\pi2 + k\pi$ for whole numbers $k$ :: Where $\cos x = 0$.
+- $x = k\pi$ :: There $\tan x = 0$. ::: Took the zeros for asymptotes.
+- $x = 2k\pi$ :: Tangent is zero there too. ::: Used the period of sine.
+- $x = \dfrac\pi4 + k\pi$ :: There $\tan x = 1$. ::: Took an ordinary point.
+~plan Tangent is a ratio, so look for a zero denominator.
+>> $\cos x = 0$ at $x = \dfrac\pi2 + k\pi$ || Find where the denominator vanishes.
+~rule Tangent function
+~check Near $\tfrac\pi2$ the values grow without bound.
+?? abs(N(tan(pi/2-Rational(1,1000))))>500
+@@mcq Common mistake
+What is the period of $y = \tan\left(\dfrac{x}{2}\right)$?
+* $2\pi$ :: $\pi$ divided by $\tfrac12$.
+- $4\pi$ :: Tangent starts from a period of $\pi$. ::: Used $2\pi$ as the base period.
+- $\dfrac\pi2$ :: The fraction stretches the graph. ::: Divided by $2$.
+- $\pi$ :: That is for $\tan x$. ::: Ignored the coefficient.
+~plan Tangent repeats every $\pi$.
+>> $\dfrac{\pi}{1/2} = 2\pi$ || Divide $\pi$ by the coefficient.
+~rule Tangent function
+~check Adding $2\pi$ to the input changes the angle by exactly one half turn.
+?? simplify(tan((pi/3+2*pi)/2)-tan(pi/6))==0
+@@mcq First step
+Which describes $y = \tan x$ on $\left(-\dfrac\pi2, \dfrac\pi2\right)$?
+* Increasing, concave down then concave up :: It passes through an inflection at $0$.
+- Increasing, concave up throughout :: On the left it bends the other way. ::: Judged only the right half.
+- Decreasing :: The values rise with $x$. ::: Read the graph backwards.
+- Increasing, concave up then concave down :: The order is reversed. ::: Swapped the halves.
+~plan Look at the rate of change on each side of zero.
+>> The slope shrinks up to $0$, then grows || Compare rates on both halves.
+~rule Concavity
+~check The values at $-1, 0, 1$ are about $-1.56, 0, 1.56$.
+?? abs(N(tan(1))-1.557)<0.001 and N(tan(-1))<0
+@@mcq Conclusion
+Which is the zero of $y = \tan\left(x - \dfrac\pi4\right)$ in $(0, \pi)$?
+* $x = \dfrac\pi4$ :: The inside is zero there.
+- $x = \dfrac{3\pi}{4}$ :: That is an asymptote. ::: Added a half turn.
+- $x = 0$ :: The graph is shifted right. ::: Ignored the shift.
+- $x = \dfrac\pi2$ :: There the value is $1$. ::: Used the asymptote of $\tan x$.
+~plan Tangent is zero when its inside is a multiple of $\pi$.
+>> $x - \dfrac\pi4 = 0$ || Set the inside to zero.
+~rule Tangent function
+~check The value at $\tfrac\pi4$ is tan of nothing.
+?? tan(pi/4-pi/4)==0
+@@mcq Exam style
+What are the asymptotes of $y = \tan(2x)$?
+* $x = \dfrac\pi4 + \dfrac{k\pi}{2}$ :: Solve $2x = \tfrac\pi2 + k\pi$.
+- $x = \dfrac\pi2 + k\pi$ :: That is for $\tan x$. ::: Ignored the coefficient.
+- $x = \dfrac\pi4 + k\pi$ :: The period is $\tfrac\pi2$. ::: Kept the old period.
+- $x = \pi + 2k\pi$ :: Multiply the angle condition by one half. ::: Multiplied by $2$.
+~plan Set the inside equal to the asymptote angles.
+>> $2x = \dfrac\pi2 + k\pi$ gives $x = \dfrac\pi4 + \dfrac{k\pi}{2}$ || Divide both sides by two.
+~rule Tangent function
+~check Consecutive asymptotes are $\tfrac\pi2$ apart.
+?? simplify(cos(2*(pi/4+pi/2)))==0
+@@frq Basic | Features of tangent
+Let $f(x) = 2\tan x$.
+(a) [3] State the period, the asymptotes in $(-\pi, \pi)$ and the zeros in $(-\pi, \pi)$.
+~plan Stretching vertically moves no zeros or asymptotes.
+>> Period $\pi$ || The inside is unchanged. || A1
+>> Asymptotes $x = \pm\dfrac\pi2$ || Where cosine vanishes. || A1
+>> Zero $x = 0$ || Only one interior zero in the open interval. || A1
+~rule Tangent function
+~check The endpoints $\pm\pi$ are zeros but excluded.
+= $\pi$; $x = \pm\dfrac\pi2$; $x = 0$
+?? tan(0)==0 and cos(pi/2)==0
+(b) [2] Evaluate $f\left(\dfrac\pi4\right)$ and $f\left(\dfrac{3\pi}{4}\right)$.
+~plan Use the special values.
+>> $f\left(\dfrac\pi4\right) = 2$ || $\tan\tfrac\pi4 = 1$. || A1
+>> $f\left(\dfrac{3\pi}{4}\right) = -2$ || Tangent is negative in quadrant II. || A1
+~rule Reference angle
+~check The two points are reflections through $\left(\tfrac\pi2, 0\right)$.
+= $2$ and $-2$
+?? 2*tan(pi/4)==2 and 2*tan(3*pi/4)==-2
+@@frq On-level | A shifted tangent
+Let $g(x) = \tan\left(x - \dfrac\pi3\right) + 1$.
+(a) [2] Find the asymptotes in $(0, 2\pi)$.
+~plan Set the inside to an odd multiple of $\dfrac\pi2$.
+>> $x - \dfrac\pi3 = \dfrac\pi2 + k\pi$, so $x = \dfrac{5\pi}{6} + k\pi$ for a whole number $k$ || Solve for $x$. || M1
+~rule Tangent function
+>> $x = \dfrac{5\pi}{6}, \dfrac{11\pi}{6}$ || Keep the two inside the interval. || A1
+~check The two lines are one period apart.
+= $\dfrac{5\pi}{6}$, $\dfrac{11\pi}{6}$
+?? simplify(cos(5*pi/6-pi/3))==0
+(b) [2] Find the $x$-intercepts in $(0, 2\pi)$.
+~plan Make the tangent equal to $-1$.
+>> $\tan\left(x - \dfrac\pi3\right) = -1$ || Move the constant across. || M1
+>> $x = \dfrac\pi{12}, \dfrac{13\pi}{12}$ || Use $x - \tfrac\pi3 = -\tfrac\pi4 + k\pi$. || A1
+~rule General solutions
+~check Both give a tangent of negative one, then plus one is zero.
+= $\dfrac\pi{12}$, $\dfrac{13\pi}{12}$
+?? simplify(tan(pi/12-pi/3)+1)==0 and simplify(tan(13*pi/12-pi/3)+1)==0
+(c) [2] Is $g$ increasing on $\left(\dfrac{5\pi}{6}, \dfrac{11\pi}{6}\right)$? Explain.
+~plan Tangent climbs between each pair of asymptotes.
+>> Yes, one full branch of tangent lies there || Between neighbouring asymptotes. || M1
+>> Tangent increases on each branch, and shifting does not change that || Give the reason. || R1
+~rule Increasing and decreasing
+~check At $\tfrac{4\pi}{3}$ the value is one, the middle of the branch.
+= Yes, it increases
+?? simplify(tan(4*pi/3-pi/3)+1-1)==0 and N(tan(3*pi/2-pi/3))>N(tan(7*pi/6-pi/3))
+@@frq On-level | Sketch a transformed tangent
+(a) [3] Sketch $y = -\tan x$ on $\left(-\dfrac\pi2, \dfrac\pi2\right)$, marking the points at $x = 0$ and $\pm\dfrac\pi4$.
+~plan Reflect the tangent graph in the $x$-axis.
+>> The points $\left(-\dfrac\pi4, 1\right)$, $(0, 0)$, $\left(\dfrac\pi4, -1\right)$ || Negate the tangent values. || M1
+>> [[plot -1.8 1.8 -4 4 | fn -tan(x) ; -1.3 1.3 | va -1.5708 | va 1.5708 | dots -0.7854,1 0,0 0.7854,-1 | pix 4 | step 1 1]] || Draw the falling branch between the asymptotes. || A1
+~rule Tangent function
+>> Decreasing, with asymptotes $x = \pm\dfrac\pi2$ || Describe the branch. || A1
+~check Each plotted height is the negative of tangent.
+= A falling branch through $(0,0)$
+?? -tan(pi/4)==-1 and -tan(-pi/4)==1
+(b) [2] Describe the concavity of the reflected graph on each half.
+~plan Reflection turns each concavity over.
+>> Concave up on $\left(-\dfrac\pi2, 0\right)$ || Reverse of tangent on the left. || A1
+>> Concave down on $\left(0, \dfrac\pi2\right)$ || Reverse of tangent on the right. || A1
+~rule Concavity
+~check At $x = 0$ the bend changes, so it is an inflection point.
+= Up on the left, down on the right
+?? N(-tan(-1))>0 and N(-tan(1))<0
+@@frq Advanced | An unknown tangent
+The function $h(x) = a\tan(bx) + c$ with $b > 0$ has period $\dfrac{\pi}{3}$, passes through $(0, 2)$ and through $\left(\dfrac\pi{12}, 7\right)$.
+(a) [3] Find $a$, $b$ and $c$.
+~plan Each piece of information gives one constant.
+>> $b = \dfrac{\pi}{\pi/3} = 3$ || From the period. || A1
+>> $c = h(0) = 2$ || Tangent of zero vanishes. || A1
+>> $a\tan\dfrac\pi4 + 2 = 7$, so $a = 5$ || Use the second point. || A1
+~rule Tangent function
+~check Tangent of a quarter of $\pi$ is one.
+= $a = 5$, $b = 3$, $c = 2$
+?? 5*tan(3*pi/12)+2==7
+(b) [2] State the first positive asymptote and $h\left(-\dfrac\pi{12}\right)$.
+~plan The inside reaches $\dfrac\pi2$ at the asymptote.
+>> $3x = \dfrac\pi2$, so $x = \dfrac\pi6$ || First positive asymptote. || A1
+>> $h\left(-\dfrac\pi{12}\right) = -5 + 2 = -3$ || Tangent is odd. || A1
+~rule Odd function
+~check This point is opposite the given one about $(0, 2)$.
+= $x = \dfrac\pi6$; $-3$
+?? simplify(cos(3*pi/6))==0 and 5*tan(3*(-pi/12))+2==-3
+(c) [3] Solve $h(x) = 2 + 5\sqrt3$ for $0 \le x \le \dfrac{2\pi}{3}$.
+~plan Isolate the tangent, then use the period.
+>> $\tan(3x) = \sqrt3$ || Subtract $2$ and divide by $5$. || M1
+>> $3x = \dfrac\pi3 + k\pi$ for a whole number $k$ || All solutions of the tangent equation. || A1
+>> $x = \dfrac\pi9, \dfrac{4\pi}{9}$ || Those in the interval. || A1
+~rule General solutions
+~check The two answers are one period apart.
+= $\dfrac\pi9$, $\dfrac{4\pi}{9}$
+?? simplify(5*tan(3*pi/9)+2-(2+5*sqrt(3)))==0 and simplify(5*tan(12*pi/9)+2-(2+5*sqrt(3)))==0
+@@page 9 | Inverse trigonometric functions | 3.9 | | Inverse sine, cosine and tangent | NC
+Evaluate inverse trigonometric functions, know their restricted domains, and use them in equations.
+@@mcq Key idea
+What is $\arcsin\left(-\dfrac12\right)$?
+* $-\dfrac\pi6$ :: Arcsine returns a value from $-\tfrac\pi2$ to $\tfrac\pi2$.
+- $\dfrac{7\pi}{6}$ :: Its sine is right but it is outside the range. ::: Chose an angle past $\pi$.
+- $\dfrac{5\pi}{6}$ :: Its sine is positive. ::: Ignored the sign.
+- $-\dfrac\pi3$ :: Its sine is $-\tfrac{\sqrt3}{2}$. ::: Used the wrong special angle.
+~plan Find the angle in the range with this sine.
+>> $\sin\left(-\dfrac\pi6\right) = -\dfrac12$ || Read the unit circle.
+~rule Inverse trig ranges
+~check The answer lies below the axis, as a negative sine should.
+?? asin(-Rational(1,2))==-pi/6
+@@mcq Common mistake
+What is $\arccos\left(\cos\dfrac{5\pi}{4}\right)$?
+* $\dfrac{3\pi}{4}$ :: The range of arccosine is $[0, \pi]$.
+- $\dfrac{5\pi}{4}$ :: It is outside the range. ::: Cancelled the functions.
+- $\dfrac\pi4$ :: Its cosine is positive. ::: Dropped the sign of the cosine.
+- $-\dfrac{\pi}{4}$ :: Arccosine is never negative. ::: Used the range of arcsine.
+~plan Find the angle in $[0, \pi]$ with the same cosine.
+>> $\cos\dfrac{5\pi}{4} = -\dfrac{\sqrt2}{2} = \cos\dfrac{3\pi}{4}$ || Match the cosine value.
+~rule Inverse trig ranges
+~check Both angles are the same horizontal distance left of the origin.
+?? acos(cos(5*pi/4))==3*pi/4
+@@mcq First step
+Which restriction makes sine one-to-one so that an inverse exists?
+* $\left[-\dfrac\pi2, \dfrac\pi2\right]$ :: Sine rises once from $-1$ to $1$.
+- $[0, \pi]$ :: Sine repeats values there. ::: Used the range of arccosine.
+- $[0, 2\pi]$ :: Each value appears twice. ::: Took a full period.
+- $\left[\dfrac\pi4, \dfrac{3\pi}{4}\right]$ :: That misses some outputs. ::: Chose an interval with a turning point.
+~plan The restricted piece must give each output once.
+>> On $\left[-\dfrac\pi2, \dfrac\pi2\right]$ sine increases through every value in $[-1, 1]$ || Test for one output each.
+~rule Inverse trig ranges
+~check A horizontal line crosses that piece only once.
+?? sin(-pi/2)==-1 and sin(pi/2)==1
+@@mcq Conclusion
+What is the domain of $y = \arccos(2x)$?
+* $\left[-\dfrac12, \dfrac12\right]$ :: The inside must lie in $[-1, 1]$.
+- $[-1, 1]$ :: That is for $\arccos x$. ::: Ignored the factor of two.
+- $[-2, 2]$ :: The fraction goes the other way. ::: Multiplied by two.
+- $[0, \pi]$ :: That is the range. ::: Swapped domain and range.
+~plan Cosine outputs lie between $-1$ and $1$.
+>> $-1 \le 2x \le 1$ || Restrict the inside.
+~rule Domain of inverse sine and cosine
+~check At $x = \tfrac12$ the input is one, the largest allowed.
+?? acos(2*Rational(1,2))==0 and acos(2*Rational(-1,2))==pi
+@@mcq Exam style
+What is $\sin\left(\arctan\dfrac34\right)$?
+* $\dfrac35$ :: Opposite over hypotenuse in a $3, 4, 5$ triangle.
+- $\dfrac34$ :: That is the tangent. ::: Returned the inside value.
+- $\dfrac45$ :: That is the cosine. ::: Chose the adjacent side.
+- $\dfrac53$ :: That is the reciprocal. ::: Inverted the ratio.
+~plan Draw a triangle for the angle.
+>> The hypotenuse is $5$, so $\sin = \dfrac35$ || Build the right triangle.
+~rule Pythagorean theorem
+~check The angle is below $\tfrac\pi4$, so sine is below cosine.
+?? sin(atan(Rational(3,4)))==Rational(3,5)
+@@frq Basic | Exact values
+(a) [3] Find $\arcsin\dfrac{\sqrt3}{2}$, $\arccos\left(-\dfrac12\right)$ and $\arctan(1)$.
+~plan Each answer is the angle inside the allowed range.
+>> $\dfrac\pi3$ || Sine equals $\tfrac{\sqrt3}{2}$ there. || A1
+>> $\dfrac{2\pi}{3}$ || Cosine is $-\tfrac12$ in quadrant II. || A1
+>> $\dfrac\pi4$ || Tangent is one. || A1
+~rule Inverse trig ranges
+~check Feeding each angle back gives the original number.
+= $\dfrac\pi3$, $\dfrac{2\pi}{3}$, $\dfrac\pi4$
+?? asin(sqrt(3)/2)==pi/3 and acos(-Rational(1,2))==2*pi/3 and atan(1)==pi/4
+(b) [2] State the domain and range of $y = \arctan x$.
+~plan Invert the restricted tangent.
+>> Domain all real numbers || Tangent takes every value. || A1
+>> Range $\left(-\dfrac\pi2, \dfrac\pi2\right)$ || The restricted inputs of tangent. || A1
+~rule Inverse trig ranges
+~check Very large inputs give angles near $\tfrac\pi2$ but never equal.
+= All reals; $\left(-\dfrac\pi2, \dfrac\pi2\right)$
+?? N(atan(10**6))<N(pi/2)
+@@frq On-level | Compose them
+(a) [2] Find $\cos\left(\arcsin\left(-\dfrac{5}{13}\right)\right)$.
+~plan The angle is in quadrant IV, where cosine is positive.
+>> $\cos^2 = 1 - \dfrac{25}{169} = \dfrac{144}{169}$ || Use the unit circle. || M1
+~rule Pythagorean identity
+>> $\dfrac{12}{13}$ || Take the positive root. || A1
+~check The arcsine of a negative number is a small negative angle.
+= $\dfrac{12}{13}$
+?? cos(asin(-Rational(5,13)))==Rational(12,13)
+(b) [2] Find $\arcsin\left(\sin\dfrac{4\pi}{5}\right)$.
+~plan Find the angle in the range with the same sine.
+>> $\sin\dfrac{4\pi}{5} = \sin\dfrac\pi5$ || Reflect in the $y$-axis. || M1
+>> $\dfrac\pi5$ || It lies in the range. || A1
+~rule Inverse trig ranges
+~check Four fifths of $\pi$ is past the allowed limit of one half.
+= $\dfrac\pi5$
+?? abs(N(asin(sin(4*pi/5))-pi/5))<1e-12
+(c) [2] Write $\tan(\arccos x)$ in terms of $x$, for $0 < x \le 1$.
+~plan Draw a right triangle with adjacent side $x$ and hypotenuse $1$.
+>> The opposite side is $\sqrt{1 - x^2}$ || Use the right triangle. || M1
+~rule Pythagorean theorem
+>> $\tan(\arccos x) = \dfrac{\sqrt{1 - x^2}}{x}$ || Opposite over adjacent. || A1
+~check At $x = \tfrac12$ this gives $\sqrt3$, the tangent of $\tfrac\pi3$.
+= $\dfrac{\sqrt{1 - x^2}}{x}$
+?? simplify(tan(acos(Rational(1,2)))-sqrt(1-Rational(1,4))/Rational(1,2))==0
+@@frq On-level | Use a calculator
+(a) [2] Find all $\theta$ in $[0, 2\pi)$ with $\cos\theta = 0.3$.
+~plan Arccosine gives one angle and symmetry gives the other.
+>> $\theta_1 = \arccos 0.3 \approx 1.266$ || The calculator value. || A1
+>> $\theta_2 = 2\pi - \theta_1 \approx 5.017$ || Reflect in the $x$-axis. || A1
+~rule General solutions
+~check Both have the same horizontal coordinate.
+= $1.266$, $5.017$
+?? abs(N(acos(Rational(3,10)))-1.266)<0.001 and abs(N(2*pi-acos(Rational(3,10)))-5.017)<0.001
+(b) [2] A ramp rises $1.5$ m over a horizontal distance of $9$ m. Find its angle of elevation in degrees.
+~plan The angle comes from the tangent ratio.
+>> $\tan\theta = \dfrac{1.5}{9}$, where $\theta$ is the angle of elevation || Opposite over adjacent. || M1
+~rule Tangent ratio
+>> $\theta = \arctan\dfrac16 \approx 9.46^\circ$ || Set the calculator to degrees. || A1
+~check A small slope gives a small angle.
+= $9.46^\circ$
+?? abs(N(atan(Rational(1,6))*180/pi)-9.46)<0.01
+(c) [2] Explain why $\arccos(1.4)$ is undefined.
+~plan Look at the outputs of cosine.
+>> Cosine only takes values in $[-1, 1]$ || State the range. || M1
+>> $1.4$ is outside it, so no angle has that cosine || Conclude. || R1
+~rule Domain of inverse sine and cosine
+~check The calculator reports an error for this input.
+= $1.4$ is not in the domain
+?? 1.4>1
+@@frq Advanced | Inverses in context
+A camera on the ground is $40$ m from the launch pad of a model rocket. When the rocket is $h$ metres high, the camera tilts at an angle $\theta = \arctan\left(\dfrac{h}{40}\right)$.
+(a) [2] Find $\theta$ in degrees when $h = 40$ and $h = 120$.
+~plan Put each height into the inverse tangent.
+>> $\arctan 1 = 45^\circ$ || Equal height and distance. || A1
+>> $\arctan 3 \approx 71.6^\circ$ || Calculator value. || A1
+~rule Tangent ratio
+~check The larger height needs a steeper tilt.
+= $45^\circ$, $71.6^\circ$
+?? abs(N(atan(3)*180/pi)-71.57)<0.01 and atan(1)==pi/4
+(b) [2] Find the height at which the tilt is $60^\circ$.
+~plan Undo the inverse with a tangent.
+>> $\dfrac{h}{40} = \tan 60^\circ = \sqrt3$ || Apply tangent to both sides. || M1
+~skip rule: undoing an inverse tangent
+>> $h = 40\sqrt3 \approx 69.3$ m || Multiply by forty. || A1
+~check The answer is between forty and one hundred and twenty.
+= $69.3$ m
+?? abs(N(40*sqrt(3))-69.3)<0.05
+(c) [3] As $h$ increases without bound, what does $\theta$ approach? Explain why it never reaches it.
+~plan Think about the range of arctangent.
+>> $\theta \to 90^\circ$ || The right end of the range. || M1
+>> The tangent of $90^\circ$ is undefined, so no finite height gives it || State the reason. || R1
+>> For example $\arctan 1000 \approx 89.94^\circ$ || Give a sample value. || A1
+~rule Inverse trig ranges
+~check The line of sight can point almost straight up but never exactly.
+= $90^\circ$, never reached
+?? abs(N(atan(1000)*180/pi)-89.94)<0.01
+@@page 10 | Trigonometric equations and inequalities | 3.10 | | Solving trigonometric equations | NC
+Solve equations and inequalities on an interval and in general form.
+@@mcq Key idea
+What are all solutions of $\sin x = \dfrac12$?
+* $x = \dfrac\pi6 + 2\pi k$ or $\dfrac{5\pi}{6} + 2\pi k$, for whole numbers $k$ :: Two angles in each turn.
+- $x = \dfrac\pi6 + 2\pi k$ only :: There is a second angle in quadrant II. ::: Found one family.
+- $x = \dfrac\pi6 + \pi k$ :: That includes angles where sine is $-\tfrac12$. ::: Used the period of tangent.
+- $x = \dfrac\pi3 + 2\pi k$ :: Its sine is $\tfrac{\sqrt3}{2}$. ::: Used the wrong special angle.
+~plan Sine is positive in two quadrants, then repeats.
+>> $\dfrac\pi6$ and $\pi - \dfrac\pi6$, each plus $2\pi k$ || Take both angles and add whole turns.
+~rule General solutions
+~check Both $\tfrac\pi6$ and $\tfrac{5\pi}{6}$ give one half.
+?? sin(pi/6)==Rational(1,2) and sin(5*pi/6)==Rational(1,2)
+@@mcq Common mistake
+How many solutions does $\sin x(\sin x - 1) = 0$ have on $[0, 2\pi)$?
+* $3$ :: $x = 0, \pi$ and $\tfrac\pi2$.
+- $1$ :: Dividing by $\sin x$ loses solutions. ::: Cancelled a factor.
+- $2$ :: The factor $\sin x$ gives two more. ::: Missed one factor.
+- $4$ :: $\sin x = 1$ has only one solution. ::: Counted two for $\sin x = 1$.
+~plan Set each factor to zero.
+>> $\sin x = 0$ gives $0, \pi$ and $\sin x = 1$ gives $\dfrac\pi2$ || Solve each factor.
+~rule Zero product property
+~check Three separate points on the circle satisfy it.
+?? all(sin(t)*(sin(t)-1)==0 for t in [0, pi, pi/2])
+@@mcq First step
+What is the best first step for $2\cos^2 x - \cos x - 1 = 0$?
+* Factor as a quadratic in $\cos x$ :: $(2\cos x + 1)(\cos x - 1) = 0$.
+- Divide by $\cos x$ :: That loses solutions and leaves a fraction. ::: Divided by a variable factor.
+- Take arccosine of both sides :: The equation is not isolated. ::: Applied an inverse too early.
+- Add $1$ and divide by $2$ :: The linear term would remain. ::: Treated it as linear.
+~plan Treat $\cos x$ as one unknown.
+>> $(2\cos x + 1)(\cos x - 1) = 0$ || Factor the quadratic.
+~rule Zero product property
+~check Expanding the brackets returns the original left side.
+?? expand((2*k+1)*(k-1))==2*k**2-k-1
+@@mcq Conclusion
+On $[0, 2\pi]$, where is $\cos x < 0$?
+* $\left(\dfrac\pi2, \dfrac{3\pi}{2}\right)$ :: The left half of the circle.
+- $(\pi, 2\pi)$ :: That is where sine is negative. ::: Mixed up the coordinates.
+- $\left[0, \dfrac\pi2\right)$ :: Cosine is positive there. ::: Chose the positive part.
+- $(0, \pi)$ :: That is where sine is positive. ::: Used the wrong coordinate.
+~plan Cosine is the horizontal coordinate.
+>> $x < 0$ between $\dfrac\pi2$ and $\dfrac{3\pi}{2}$ || Picture the left side of the circle.
+~rule Unit circle
+~check At $\pi$ the value is negative one.
+?? cos(pi)<0 and cos(pi/4)>0
+@@mcq Exam style
+What is the sum of the solutions of $2\sin x + \sqrt3 = 0$ on $[0, 2\pi)$?
+* $3\pi$ :: $\dfrac{4\pi}{3} + \dfrac{5\pi}{3}$.
+- $\pi$ :: That is for positive sine values. ::: Used the upper half.
+- $2\pi$ :: The two angles are symmetric about $\tfrac{3\pi}{2}$. ::: Assumed symmetry about $\pi$.
+- $\dfrac{4\pi}{3}$ :: That is only one solution. ::: Found one angle.
+~plan Isolate the sine first.
+>> $\sin x = -\dfrac{\sqrt3}{2}$ gives $\dfrac{4\pi}{3}$ and $\dfrac{5\pi}{3}$ || Solve, then add.
+~rule General solutions
+~check Their average is $\tfrac{3\pi}{2}$, the bottom of the circle.
+?? simplify(2*sin(4*pi/3)+sqrt(3))==0 and simplify(2*sin(5*pi/3)+sqrt(3))==0
+@@frq Basic | Isolate and solve
+Solve on $[0, 2\pi)$.
+(a) [2] $2\cos x = -\sqrt2$
+~plan Isolate the cosine.
+>> $\cos x = -\dfrac{\sqrt2}{2}$ || Divide by two. || M1
+>> $x = \dfrac{3\pi}{4}, \dfrac{5\pi}{4}$ || Cosine is negative in quadrants II and III. || A1
+~rule General solutions
+~check Both give the horizontal coordinate $-\tfrac{\sqrt2}{2}$.
+= $\dfrac{3\pi}{4}$, $\dfrac{5\pi}{4}$
+?? simplify(2*cos(3*pi/4)+sqrt(2))==0 and simplify(2*cos(5*pi/4)+sqrt(2))==0
+(b) [2] $\tan x + 1 = 0$
+~plan Tangent repeats every $\pi$.
+>> $\tan x = -1$ || Subtract one. || M1
+>> $x = \dfrac{3\pi}{4}, \dfrac{7\pi}{4}$ || Quadrants II and IV. || A1
+~rule Tangent function
+~check The second answer is a half turn after the first.
+= $\dfrac{3\pi}{4}$, $\dfrac{7\pi}{4}$
+?? tan(3*pi/4)==-1 and tan(7*pi/4)==-1
+@@frq On-level | Quadratic type
+(a) [3] Solve $2\sin^2 x + \sin x - 1 = 0$ on $[0, 2\pi)$.
+~plan Factor it as a quadratic in $\sin x$.
+>> $(2\sin x - 1)(\sin x + 1) = 0$ || Factorise the quadratic. || M1
+~rule Zero product property
+>> $\sin x = \dfrac12$ or $\sin x = -1$ || Set each factor to zero. || A1
+>> $x = \dfrac\pi6, \dfrac{5\pi}{6}, \dfrac{3\pi}{2}$ || Solve each case. || A1
+~check Three angles give a zero left side when put back.
+= $\dfrac\pi6$, $\dfrac{5\pi}{6}$, $\dfrac{3\pi}{2}$
+?? all(2*sin(t)**2+sin(t)-1==0 for t in [pi/6, 5*pi/6, 3*pi/2])
+(b) [3] Write the general solution of $\cos 2x = \dfrac12$.
+~plan Solve for the whole angle $2x$ first, then halve.
+>> $2x = \pm\dfrac\pi3 + 2\pi k$ for whole numbers $k$ || All angles with that cosine. || M1
+~rule General solutions
+>> $x = \pm\dfrac\pi6 + \pi k$ || Divide every term by two. || A1
+>> The period of $\cos 2x$ is $\pi$, matching the $\pi k$ || Check the spacing. || R1
+~check A sample value $x = \tfrac{7\pi}{6}$ gives $\cos\tfrac{7\pi}{3} = \tfrac12$.
+= $x = \pm\dfrac\pi6 + \pi k$
+?? cos(2*pi/6)==Rational(1,2) and cos(2*(-pi/6+pi))==Rational(1,2)
+@@frq On-level | Inequalities
+(a) [3] Solve $\sin x > \dfrac{\sqrt2}{2}$ on $[0, 2\pi]$.
+~plan Find the boundary angles, then choose the side.
+>> [[plot -0.5 6.8 -1.5 1.5 | fn sin(x) ; 0 6.2832 | dash 0,0.7071 | dots 0.7854,0.7071 2.3562,0.7071 | pix 2 | step 1 1]] || The graph of $\sin x$ and the level $\tfrac{\sqrt2}{2}$.
+>> $\sin x = \dfrac{\sqrt2}{2}$ at $\dfrac\pi4$ and $\dfrac{3\pi}{4}$ || Find the boundaries. || M1
+>> Sine is larger between them || Test $x = \dfrac\pi2$. || R1
+>> $\left(\dfrac\pi4, \dfrac{3\pi}{4}\right)$ || Write the interval. || A1
+~rule General solutions
+~check The top of the circle is above that height.
+= $\left(\dfrac\pi4, \dfrac{3\pi}{4}\right)$
+?? sin(pi/2)>sqrt(2)/2 and sin(pi)<sqrt(2)/2
+(b) [3] Solve $2\cos x + 1 \le 0$ on $[0, 2\pi]$.
+~plan Isolate the cosine, then read the circle.
+>> [[plot -0.5 6.8 -1.5 1.5 | fn cos(x) ; 0 6.2832 | dash 0,-0.5 | dots 2.0944,-0.5 4.1888,-0.5 | pix 2 | step 1 1]] || The graph of $\cos x$ and the level $-\tfrac12$.
+>> $\cos x \le -\dfrac12$ || Move the terms to isolate the unknown. || M1
+>> Equality at $\dfrac{2\pi}{3}$ and $\dfrac{4\pi}{3}$ || Find the boundaries. || A1
+>> $\left[\dfrac{2\pi}{3}, \dfrac{4\pi}{3}\right]$ || The part on the left of the circle. || A1
+~rule General solutions
+~check At $\pi$ the left side equals $-1$.
+= $\left[\dfrac{2\pi}{3}, \dfrac{4\pi}{3}\right]$
+?? 2*cos(pi)+1<=0 and 2*cos(2*pi/3)+1==0
+@@frq Advanced | Use an identity
+(a) [3] Solve $2\sin^2 x = 3\cos x$ on $[0, 2\pi)$.
+~plan Rewrite everything in one trig function.
+>> $2(1 - \cos^2 x) = 3\cos x$ || Replace $\sin^2 x$. || M1
+~rule Pythagorean identity
+>> $2\cos^2 x + 3\cos x - 2 = 0$, so $(2\cos x - 1)(\cos x + 2) = 0$ || Rearrange and factorise. || A1
+>> $x = \dfrac\pi3, \dfrac{5\pi}{3}$ || Cosine cannot equal $-2$. || A1
+~check Substituting $\tfrac\pi3$ gives $\tfrac32$ on both sides.
+= $\dfrac\pi3$, $\dfrac{5\pi}{3}$
+?? simplify(2*sin(pi/3)**2-3*cos(pi/3))==0 and simplify(2*sin(5*pi/3)**2-3*cos(5*pi/3))==0
+(b) [2] A student divided $\sin x\cos x = \cos x$ by $\cos x$ and found $x = \dfrac\pi2$. Find every solution on $[0, 2\pi)$.
+~plan Move everything to one side and factor.
+>> $\cos x(\sin x - 1) = 0$ || Factor without dividing. || M1
+~rule Zero product property
+>> $x = \dfrac\pi2, \dfrac{3\pi}{2}$ || Both factors contribute. || A1
+~check The angle $\tfrac{3\pi}{2}$ makes both sides zero.
+= $\dfrac\pi2$, $\dfrac{3\pi}{2}$
+?? all(sin(t)*cos(t)-cos(t)==0 for t in [pi/2, 3*pi/2])
+(c) [3] Solve $\tan^2 x = 3$ on $[0, 2\pi)$ and describe the pattern.
+~plan Take both square roots.
+>> $\tan x = \pm\sqrt3$ || Both signs are possible. || M1
+>> $x = \dfrac\pi3, \dfrac{2\pi}{3}, \dfrac{4\pi}{3}, \dfrac{5\pi}{3}$ || One angle in each quadrant. || A1
+>> The solutions come in pairs $\pi$ apart || State the pattern. || R1
+~rule Tangent function
+~check Squaring the tangent of each angle returns three.
+= $\dfrac\pi3, \dfrac{2\pi}{3}, \dfrac{4\pi}{3}, \dfrac{5\pi}{3}$
+?? all(simplify(tan(t)**2-3)==0 for t in [pi/3, 2*pi/3, 4*pi/3, 5*pi/3])
+@@page 11 | Secant, cosecant and cotangent | 3.11 | | The reciprocal functions | NC
+Evaluate, graph and solve with the reciprocal trig functions.
+@@mcq Key idea
+What is $\sec\dfrac{\pi}{3}$?
+* $2$ :: The reciprocal of $\cos\tfrac\pi3 = \tfrac12$.
+- $\dfrac12$ :: That is the cosine. ::: Did not take the reciprocal.
+- $\dfrac{2}{\sqrt3}$ :: That is $\csc\tfrac\pi3$. ::: Used the sine.
+- $\sqrt3$ :: That is the tangent. ::: Used the wrong function.
+~plan Secant is one over cosine.
+>> $\dfrac{1}{1/2} = 2$ || Take the reciprocal.
+~rule Reciprocal trig functions
+~check Cosine times secant equals one.
+?? 1/cos(pi/3)==2
+@@mcq Common mistake
+Where is $y = \csc x$ undefined?
+* $x = k\pi$ for whole numbers $k$ :: Where $\sin x = 0$.
+- $x = \dfrac\pi2 + k\pi$ :: Those are asymptotes of secant. ::: Used cosine instead of sine.
+- $x = 2k\pi$ only :: Sine is zero at odd multiples too. ::: Missed half the zeros.
+- $x = \dfrac{k\pi}{2}$ :: At $\tfrac\pi2$ the value is $1$. ::: Included peaks of sine.
+~plan A reciprocal fails where the original is zero.
+>> $\sin x = 0$ at $x = k\pi$ || Find the zeros of sine.
+~rule Reciprocal trig functions
+~check Near $\pi$ the values are very large.
+?? abs(N(1/sin(pi-Rational(1,1000))))>500
+@@mcq First step
+What is the range of $y = \sec x$?
+* $(-\infty, -1] \cup [1, \infty)$ :: A reciprocal of values in $[-1, 1]$.
+- $[-1, 1]$ :: That is the range of cosine. ::: Gave the range of the base function.
+- All real numbers :: Secant never lies strictly between $-1$ and $1$. ::: Confused it with tangent.
+- $[1, \infty)$ :: Negative values occur too. ::: Missed negative cosine.
+~plan Flip the values of cosine.
+>> If $0 < |\cos x| \le 1$ then $|\sec x| \ge 1$ || Reciprocal of a small size is large.
+~rule Reciprocal trig functions
+~check At $x = \pi$ secant equals negative one.
+?? 1/cos(pi)==-1
+@@mcq Conclusion
+Which equals $\cot x$?
+* $\dfrac{\cos x}{\sin x}$ :: The reciprocal of tangent.
+- $\dfrac{\sin x}{\cos x}$ :: That is tangent. ::: Did not invert.
+- $\dfrac{1}{\cos x}$ :: That is secant. ::: Confused the reciprocals.
+- $\dfrac{1}{\sin x}$ :: That is cosecant. ::: Confused the reciprocals.
+~plan Cotangent is the reciprocal of tangent.
+>> $\cot x = \dfrac{1}{\tan x} = \dfrac{\cos x}{\sin x}$ || Invert the ratio.
+~rule Reciprocal trig functions
+~check At $\tfrac\pi4$ both forms give one.
+?? cos(pi/4)/sin(pi/4)==1
+@@mcq Exam style
+How many vertical asymptotes does $y = \sec x$ have on $[0, 2\pi]$?
+* $2$ :: At $\tfrac\pi2$ and $\tfrac{3\pi}{2}$.
+- $1$ :: Cosine is zero twice each turn. ::: Counted one zero.
+- $3$ :: The endpoints are not asymptotes. ::: Counted $0$ and $2\pi$.
+- $4$ :: That counts four quarter points. ::: Included peaks.
+~plan Count the zeros of cosine.
+>> $\cos x = 0$ at $\dfrac\pi2, \dfrac{3\pi}{2}$ || List the zeros.
+~rule Reciprocal trig functions
+~check The graph splits into three pieces on this interval.
+?? cos(pi/2)==0 and cos(3*pi/2)==0
+@@frq Basic | Exact values
+(a) [3] Find $\csc\dfrac\pi6$, $\sec\dfrac{3\pi}{4}$ and $\cot\dfrac{\pi}{3}$.
+~plan Take the reciprocal of the matching function.
+>> $\csc\dfrac\pi6 = 2$ || Reciprocal of one half. || A1
+>> $\sec\dfrac{3\pi}{4} = -\sqrt2$ || Reciprocal of $-\tfrac{\sqrt2}{2}$. || A1
+>> $\cot\dfrac\pi3 = \dfrac{\sqrt3}{3}$ || Reciprocal of $\sqrt3$. || A1
+~rule Reciprocal trig functions
+~check Each product with the original function is one.
+= $2$, $-\sqrt2$, $\dfrac{\sqrt3}{3}$
+?? 1/sin(pi/6)==2 and simplify(1/cos(3*pi/4)+sqrt(2))==0 and simplify(1/tan(pi/3)-sqrt(3)/3)==0
+(b) [2] State the period of $\sec x$ and of $\cot x$.
+~plan A reciprocal keeps the period of its partner.
+>> $\sec x$ has period $2\pi$ || The same as cosine. || A1
+>> $\cot x$ has period $\pi$ || The same as tangent. || A1
+~rule Periodic function
+~check Adding $\pi$ to a cotangent input leaves it unchanged.
+= $2\pi$ and $\pi$
+?? simplify(1/tan(pi/5+pi)-1/tan(pi/5))==0
+@@frq On-level | Solve with reciprocals
+(a) [2] Solve $\sec x = -2$ on $[0, 2\pi)$.
+~plan Turn it into a cosine equation.
+>> $\cos x = -\dfrac12$ || Take reciprocals. || M1
+~rule Reciprocal trig functions
+>> $x = \dfrac{2\pi}{3}, \dfrac{4\pi}{3}$ || Cosine is negative in quadrants II and III. || A1
+~check Putting these back gives secant negative two.
+= $\dfrac{2\pi}{3}$, $\dfrac{4\pi}{3}$
+?? 1/cos(2*pi/3)==-2 and 1/cos(4*pi/3)==-2
+(b) [2] Solve $\csc x = \sqrt2$ on $[0, 2\pi)$.
+~plan Turn it into a sine equation.
+>> $\sin x = \dfrac{\sqrt2}{2}$ || Invert both sides. || M1
+>> $x = \dfrac\pi4, \dfrac{3\pi}{4}$ || The upper half of the circle. || A1
+~rule Reciprocal trig functions
+~check Both angles have the same height.
+= $\dfrac\pi4$, $\dfrac{3\pi}{4}$
+?? simplify(1/sin(pi/4)-sqrt(2))==0 and simplify(1/sin(3*pi/4)-sqrt(2))==0
+(c) [2] Explain why $\sec x = \dfrac12$ has no solution.
+~plan Ask what cosine would have to equal.
+>> It would need $\cos x = 2$ || Invert the equation. || M1
+>> Cosine never exceeds $1$ || Conclude. || R1
+~rule Unit circle
+~check The range of secant skips the interval between $-1$ and $1$.
+= No solution
+?? 1/Rational(1,2)==2
+@@frq On-level | Graph features
+Let $f(x) = 2\sec x$.
+(a) [2] State the range and the asymptotes on $[0, 2\pi]$.
+~plan Doubling stretches the values and moves no asymptote.
+>> Range $(-\infty, -2] \cup [2, \infty)$ || Double the range of secant. || A1
+>> Asymptotes $x = \dfrac\pi2, \dfrac{3\pi}{2}$ || Zeros of cosine. || A1
+~rule Reciprocal trig functions
+~check At $x = 0$ the value is the low point two.
+= $(-\infty, -2] \cup [2, \infty)$; $\tfrac\pi2, \tfrac{3\pi}{2}$
+?? 2/cos(0)==2 and 2/cos(pi)==-2
+(b) [3] Sketch $y = \csc x$ for $0 < x < \pi$ and give its minimum.
+~plan Flip the sine values on this interval.
+>> Points $\left(\dfrac\pi6, 2\right)$, $\left(\dfrac\pi2, 1\right)$, $\left(\dfrac{5\pi}{6}, 2\right)$ || Take reciprocals of sine. || M1
+>> [[plot -0.3 3.5 -0.5 6 | fn 1/sin(x) ; 0.17 2.97 | va 0 | va 3.1416 | dots 0.5236,2 1.5708,1 2.618,2 | pix 2 | step 1 1]] || Sketch with asymptotes at both ends. || A1
+~rule Reciprocal trig functions
+>> Minimum $1$ at $x = \dfrac\pi2$ || Where sine is largest. || A1
+~check The U shape is above the line $y = 1$.
+= Minimum $1$
+?? 1/sin(pi/2)==1
+@@frq Advanced | Cotangent and secant
+(a) [2] Solve $\cot x = \sqrt3$ on $[0, 2\pi)$.
+~plan Use tangent, the reciprocal.
+>> $\tan x = \dfrac{1}{\sqrt3}$ || Invert. || M1
+>> $x = \dfrac\pi6, \dfrac{7\pi}{6}$ || The period of tangent is $\pi$. || A1
+~rule Reciprocal trig functions
+~check Both give a cotangent of $\sqrt3$.
+= $\dfrac\pi6$, $\dfrac{7\pi}{6}$
+?? simplify(1/tan(pi/6)-sqrt(3))==0 and simplify(1/tan(7*pi/6)-sqrt(3))==0
+(b) [3] Solve $\sec^2 x - \sec x - 2 = 0$ on $[0, 2\pi)$.
+~plan Factor it as a quadratic in $\sec x$.
+>> $(\sec x - 2)(\sec x + 1) = 0$ || Factorise the quadratic. || M1
+~rule Zero product property
+>> $\cos x = \dfrac12$ or $\cos x = -1$ || Invert each value. || A1
+>> $x = \dfrac\pi3, \pi, \dfrac{5\pi}{3}$ || Solve each case. || A1
+~check All three angles give zero when substituted.
+= $\dfrac\pi3$, $\pi$, $\dfrac{5\pi}{3}$
+?? all((1/cos(t))**2-1/cos(t)-2==0 for t in [pi/3, pi, 5*pi/3])
+(c) [2] Show that $\cot x \cdot \sec x = \csc x$.
+~plan Write both functions with sine and cosine.
+>> $\dfrac{\cos x}{\sin x}\cdot\dfrac{1}{\cos x}$ || Rewrite each function. || M1
+>> $= \dfrac{1}{\sin x} = \csc x$ || Cancel the cosine, which is not zero here. || R1
+~rule Reciprocal trig functions
+~check At $x = \tfrac\pi4$ both sides equal $\sqrt2$.
+= Shown
+?? simplify(cos(x)/sin(x)/cos(x)-1/sin(x))==0
+@@page 12 | Equivalent trigonometric forms | 3.12 | | Identities | NC
+Use the Pythagorean, sum, difference and double angle identities.
+@@mcq Key idea
+Which expression equals $1 - \sin^2 x$?
+* $\cos^2 x$ :: From $\sin^2 x + \cos^2 x = 1$.
+- $\sin^2 x$ :: That would need $\sin^2 x = \tfrac12$. ::: Misread the identity.
+- $\cos x$ :: The square is missing. ::: Took a square root without care.
+- $\tan^2 x$ :: That is a different identity. ::: Mixed up identities.
+~plan Rearrange the Pythagorean identity.
+>> $1 - \sin^2 x = \cos^2 x$ || Subtract $\sin^2 x$ from $1$.
+~rule Pythagorean identity
+~check At $x = \tfrac\pi6$ both equal three quarters.
+?? 1-sin(pi/6)**2==cos(pi/6)**2
+@@mcq Common mistake
+Which equals $\cos(a + b)$?
+* $\cos a\cos b - \sin a\sin b$ :: The sign flips for cosine.
+- $\cos a + \cos b$ :: Cosine does not split over a sum. ::: Distributed cosine.
+- $\cos a\cos b + \sin a\sin b$ :: That is $\cos(a - b)$. ::: Used the wrong sign.
+- $\sin a\cos b + \cos a\sin b$ :: That is $\sin(a + b)$. ::: Swapped the identity.
+~plan Use the sum identity for cosine.
+>> $\cos a\cos b - \sin a\sin b$ || Write the identity.
+~rule Sum and difference identities
+~check With $a = b = \tfrac\pi4$ it gives zero, the cosine of a quarter turn.
+?? simplify(cos(pi/4+pi/4)-(cos(pi/4)**2-sin(pi/4)**2))==0
+@@mcq First step
+Which pair gives an exact value for $\sin 75^\circ$?
+* $45^\circ + 30^\circ$ :: Both have exact values.
+- $50^\circ + 25^\circ$ :: Neither is a special angle. ::: Split into unfamiliar angles.
+- $150^\circ \div 2$ :: That uses a half angle. ::: Chose a method not used here.
+- $90^\circ - 15^\circ$ :: $15^\circ$ is not a special angle. ::: Used a non-special part.
+~plan Split the angle into angles you know exactly.
+>> $75^\circ = 45^\circ + 30^\circ$ || Choose special angles.
+~rule Sum and difference identities
+~check Both parts are on the unit circle table.
+?? 45+30==75
+@@mcq Conclusion
+If $\sin\theta = \dfrac35$ with $\theta$ in quadrant I, what is $\sin 2\theta$?
+* $\dfrac{24}{25}$ :: $2 \cdot \tfrac35 \cdot \tfrac45$.
+- $\dfrac65$ :: Sine cannot exceed $1$. ::: Doubled the value.
+- $\dfrac{7}{25}$ :: That is $\cos 2\theta$. ::: Used the wrong double angle.
+- $\dfrac{12}{25}$ :: The factor of two is missing. ::: Forgot the two.
+~plan Find cosine first.
+>> $2\sin\theta\cos\theta = \dfrac{24}{25}$ || Use $\cos\theta = \tfrac45$.
+~rule Double angle identities
+~check The value is below one as required.
+?? 2*Rational(3,5)*Rational(4,5)==Rational(24,25)
+@@mcq Exam style
+Which is equivalent to $\dfrac{\sin 2x}{2\cos x}$ where $\cos x \ne 0$?
+* $\sin x$ :: The $\cos x$ cancels.
+- $\cos x$ :: That would need $\sin 2x = 2\cos^2 x$. ::: Misapplied the double angle.
+- $\tan x$ :: Cosine cancels rather than dividing. ::: Divided the wrong part.
+- $\sin 2x$ :: The denominator cannot be ignored. ::: Dropped the denominator.
+~plan Expand the double angle.
+>> $\dfrac{2\sin x\cos x}{2\cos x} = \sin x$ || Cancel the common factor.
+~rule Double angle identities
+~check At $x = \tfrac\pi6$ both equal one half.
+?? sin(pi/3)/(2*cos(pi/6))==sin(pi/6)
+@@frq Basic | Exact values from sums
+(a) [3] Find the exact value of $\cos 15^\circ$.
+~plan Write $15^\circ$ as a difference of special angles.
+>> $15^\circ = 45^\circ - 30^\circ$ || Choose the angles. || M1
+>> $\cos 45^\circ\cos 30^\circ + \sin 45^\circ\sin 30^\circ$ || Apply the difference identity. || M1
+~rule Sum and difference identities
+>> $\dfrac{\sqrt6 + \sqrt2}{4}$ || Put in the values. || A1
+~check The decimal is about $0.966$, near one.
+= $\dfrac{\sqrt6 + \sqrt2}{4}$
+?? abs(N(cos(pi/12)-(sqrt(6)+sqrt(2))/4))<1e-12
+(b) [2] Find $\cos 2\theta$ if $\cos\theta = \dfrac13$.
+~plan Choose the form that uses only cosine.
+>> $\cos 2\theta = 2\cos^2\theta - 1$ || Pick the cosine form. || M1
+~rule Double angle identities
+>> $2\cdot\dfrac19 - 1 = -\dfrac79$ || Put the values in and evaluate. || A1
+~check The answer is within $-1$ and $1$.
+= $-\dfrac79$
+?? 2*Rational(1,9)-1==-Rational(7,9)
+@@frq On-level | Prove an identity
+(a) [3] Show that $(\sin x + \cos x)^2 = 1 + \sin 2x$.
+~plan Expand, then collect the squared terms.
+>> $\sin^2 x + 2\sin x\cos x + \cos^2 x$ || Expand the square. || M1
+>> $= 1 + 2\sin x\cos x$ || The squares add to one. || A1
+~rule Pythagorean identity
+>> $= 1 + \sin 2x$ || Rewrite the product as a double angle. || R1
+~rule Double angle identities
+~check At $x = \tfrac\pi4$ both sides equal two.
+= Shown
+?? simplify((sin(x)+cos(x))**2-1-sin(2*x))==0
+(b) [3] Show that $\dfrac{\sin x}{1 - \cos x} = \dfrac{1 + \cos x}{\sin x}$ for $\sin x \ne 0$.
+~plan Multiply by the conjugate of the denominator.
+>> $\dfrac{\sin x(1 + \cos x)}{1 - \cos^2 x}$ || Multiply top and bottom by $1 + \cos x$. || M1
+~rule Difference of squares
+>> $= \dfrac{\sin x(1 + \cos x)}{\sin^2 x}$ || Use $1 - \cos^2 x = \sin^2 x$. || A1
+~rule Pythagorean identity
+>> $= \dfrac{1 + \cos x}{\sin x}$ || Cancel one sine. || A1
+~check At $x = \tfrac\pi3$ both equal $\sqrt3$.
+= Shown
+?? simplify(sin(pi/3)/(1-cos(pi/3))-(1+cos(pi/3))/sin(pi/3))==0
+@@frq On-level | Two angles
+Angles $a$ and $b$ are in quadrant I with $\sin a = \dfrac{4}{5}$ and $\cos b = \dfrac{5}{13}$.
+(a) [2] Find $\cos a$ and $\sin b$.
+~plan Use the unit circle for the missing values.
+>> $\cos a = \dfrac35$ || The squares add to one. || A1
+>> $\sin b = \dfrac{12}{13}$ || Same method. || A1
+~rule Pythagorean identity
+~check Both are positive in the first quadrant.
+= $\dfrac35$, $\dfrac{12}{13}$
+?? Rational(3,5)**2+Rational(4,5)**2==1 and Rational(5,13)**2+Rational(12,13)**2==1
+(b) [3] Find $\sin(a + b)$ and $\cos(a - b)$.
+~plan Use the sum and difference identities.
+>> $\sin(a + b) = \dfrac45\cdot\dfrac5{13} + \dfrac35\cdot\dfrac{12}{13}$ || Set up the sum. || M1
+>> $= \dfrac{56}{65}$ || Add the two products. || A1
+>> $\cos(a - b) = \dfrac35\cdot\dfrac5{13} + \dfrac45\cdot\dfrac{12}{13} = \dfrac{63}{65}$ || Apply the difference identity. || A1
+~rule Sum and difference identities
+~check Both results are less than one in size.
+= $\dfrac{56}{65}$, $\dfrac{63}{65}$
+?? Rational(4,5)*Rational(5,13)+Rational(3,5)*Rational(12,13)==Rational(56,65) and Rational(3,5)*Rational(5,13)+Rational(4,5)*Rational(12,13)==Rational(63,65)
+(c) [2] In which quadrant is $a + b$? Justify.
+~plan Check the sign of the cosine of the sum.
+>> $\cos(a + b) = \dfrac35\cdot\dfrac5{13} - \dfrac45\cdot\dfrac{12}{13} = -\dfrac{33}{65}$ || Find the other coordinate. || M1
+>> Quadrant II, since sine is positive and cosine negative || Read the signs. || R1
+~rule Sum and difference identities
+~check The two angles are about $53^\circ$ and $67^\circ$, a total of $120^\circ$.
+= Quadrant II
+?? Rational(3,5)*Rational(5,13)-Rational(4,5)*Rational(12,13)==-Rational(33,65)
+@@frq Advanced | Solve using identities
+(a) [3] Solve $\cos 2x = \sin x$ on $[0, 2\pi)$.
+~plan Rewrite the double angle in terms of sine.
+>> $1 - 2\sin^2 x = \sin x$ || Use the sine form of $\cos 2x$. || M1
+~rule Double angle identities
+>> $(2\sin x - 1)(\sin x + 1) = 0$ || Rearrange and factorise. || A1
+>> $x = \dfrac\pi6, \dfrac{5\pi}{6}, \dfrac{3\pi}{2}$ || Solve both cases. || A1
+~check Each angle makes the two sides match.
+= $\dfrac\pi6$, $\dfrac{5\pi}{6}$, $\dfrac{3\pi}{2}$
+?? all(simplify(cos(2*t)-sin(t))==0 for t in [pi/6, 5*pi/6, 3*pi/2])
+(b) [2] Write $\sin x + \cos x$ in the form $\sqrt2\sin(x + c)$ and find $c$.
+~plan Expand the sum identity and match the coefficients.
+>> $\sqrt2\sin(x + c) = \sqrt2\cos c\,\sin x + \sqrt2\sin c\,\cos x$, so $\cos c = \sin c = \dfrac{1}{\sqrt2}$ || Match the two coefficients. || M1
+~rule Sum and difference identities
+>> $c = \dfrac\pi4$ || The angle in quadrant I. || A1
+~check At $x = 0$ both forms give one.
+= $c = \dfrac\pi4$
+?? simplify(sqrt(2)*sin(x+pi/4)-sin(x)-cos(x))==0
+(c) [2] Hence find the maximum value of $\sin x + \cos x$ and where it first occurs for $x \ge 0$.
+~plan A single sine wave is largest when its input is a quarter turn.
+>> Maximum $\sqrt2$ || The amplitude of the single wave. || A1
+~rule Sinusoidal form
+>> At $x + \dfrac\pi4 = \dfrac\pi2$, so $x = \dfrac\pi4$ || Solve for the angle. || A1
+~check At that angle each term is about $0.707$.
+= $\sqrt2$ at $x = \dfrac\pi4$
+?? simplify(sin(pi/4)+cos(pi/4)-sqrt(2))==0
+@@page 13 | Trigonometry and polar coordinates | 3.13 | | Polar coordinates | NC
+Move between rectangular and polar forms, including several names for one point and complex numbers.
+@@mcq Key idea
+What are the rectangular coordinates of the polar point $\left(4, \dfrac{2\pi}{3}\right)$?
+* $(-2, 2\sqrt3)$ :: $x = r\cos\theta$ and $y = r\sin\theta$.
+- $(2\sqrt3, -2)$ :: The coordinates are swapped. ::: Used sine for $x$.
+- $(2, 2\sqrt3)$ :: In quadrant II, $x$ is negative. ::: Dropped the sign of cosine.
+- $(-2\sqrt3, 2)$ :: This mixes the two values. ::: Swapped sine and cosine.
+~plan Multiply the unit circle values by $r$.
+>> $\left(4\cos\dfrac{2\pi}{3}, 4\sin\dfrac{2\pi}{3}\right)$ || Scale by the radius.
+~rule Polar conversion
+~check The distance to the origin is $\sqrt{4 + 12} = 4$.
+?? 4*cos(2*pi/3)==-2 and 4*sin(2*pi/3)==2*sqrt(3)
+@@mcq Common mistake
+Which polar coordinates name the same point as $\left(3, \dfrac\pi4\right)$?
+* $\left(-3, \dfrac{5\pi}{4}\right)$ :: A negative $r$ and a half turn.
+- $\left(-3, \dfrac\pi4\right)$ :: That is the opposite point. ::: Changed only the sign of $r$.
+- $\left(3, \dfrac{5\pi}{4}\right)$ :: That is across the origin. ::: Added a half turn only.
+- $\left(3, -\dfrac\pi4\right)$ :: That is the reflection. ::: Changed only the sign of the angle.
+~plan A negative radius points the opposite way.
+>> $\left(-3, \dfrac\pi4 + \pi\right)$ || Reverse the radius and turn half way.
+~rule Other names for a polar point
+~check Both give the same rectangular pair.
+?? simplify(-3*cos(5*pi/4)-3*cos(pi/4))==0 and simplify(-3*sin(5*pi/4)-3*sin(pi/4))==0
+@@mcq First step
+To convert $(-1, \sqrt3)$ to polar form with $r > 0$, which angle should you use?
+* $\dfrac{2\pi}{3}$ :: The point is in quadrant II.
+- $-\dfrac\pi3$ :: That angle is in quadrant IV. ::: Used $\arctan(y/x)$ directly.
+- $\dfrac\pi3$ :: That is in quadrant I. ::: Ignored the sign of $x$.
+- $\dfrac{5\pi}{3}$ :: That points down to the right. ::: Chose the opposite quadrant.
+~plan Calculate the reference angle, then place the quadrant.
+>> $\tan\theta = -\sqrt3$ with $x < 0$, $y > 0$, so $\theta = \dfrac{2\pi}{3}$ || Choose the angle in quadrant II.
+~rule Polar conversion
+~check Its cosine is negative and sine positive.
+?? cos(2*pi/3)<0 and sin(2*pi/3)>0
+@@mcq Conclusion
+What is $r$ for the point $(5, -12)$?
+* $13$ :: $\sqrt{25 + 144}$.
+- $7$ :: That adds the coordinates. ::: Subtracted instead of squaring.
+- $\sqrt{119}$ :: Both squares are added. ::: Subtracted the squares.
+- $-13$ :: With $r > 0$ the radius is positive. ::: Took a sign from the point.
+~plan Use the distance from the origin.
+>> $\sqrt{5^2 + (-12)^2} = 13$ || Apply the distance formula.
+~rule Distance formula
+~check Five, twelve and thirteen form a right triangle.
+?? sqrt(25+144)==13
+@@mcq Exam style
+The complex number $1 + i$ in polar form is which of these?
+* $\sqrt2\left(\cos\dfrac\pi4 + i\sin\dfrac\pi4\right)$ :: Modulus $\sqrt2$ and argument $\tfrac\pi4$.
+- $2\left(\cos\dfrac\pi4 + i\sin\dfrac\pi4\right)$ :: The modulus is a square root. ::: Forgot the square root.
+- $\sqrt2\left(\cos\dfrac\pi2 + i\sin\dfrac\pi2\right)$ :: That is $\sqrt2 i$. ::: Took the angle of the imaginary axis.
+- $\left(\cos\dfrac\pi4 + i\sin\dfrac\pi4\right)$ :: That has modulus one. ::: Left out the modulus.
+~plan Find the modulus and the argument.
+>> $r = \sqrt2$ and $\theta = \dfrac\pi4$ || Read the point $(1, 1)$.
+~rule Complex number in polar form
+~check Expanding gives one plus $i$.
+?? simplify(sqrt(2)*(cos(pi/4)+I*sin(pi/4))-(1+I))==0
+@@frq Basic | Convert both ways
+(a) [2] Convert the polar point $\left(6, -\dfrac\pi6\right)$ to rectangular form.
+~plan Multiply the radius by the cosine and sine.
+>> $x = 6\cos\left(-\dfrac\pi6\right) = 3\sqrt3$ || Find the horizontal part. || A1
+>> $y = 6\sin\left(-\dfrac\pi6\right) = -3$ || Find the vertical part. || A1
+~rule Polar conversion
+~check The point sits below the axis, to the right.
+= $(3\sqrt3, -3)$
+?? simplify(6*cos(-pi/6)-3*sqrt(3))==0 and simplify(6*sin(-pi/6)+3)==0
+(b) [3] Convert $(-4, -4)$ to polar form with $r > 0$ and $0 \le \theta < 2\pi$.
+~plan Find the distance, then the angle in the correct quadrant.
+>> $r = \sqrt{32} = 4\sqrt2$ || Use the distance. || M1
+~rule Distance formula
+>> Reference angle $\dfrac\pi4$ in quadrant III || Read the signs. || A1
+>> $\left(4\sqrt2, \dfrac{5\pi}{4}\right)$ || Combine them. || A1
+~check Both coordinates of $4\sqrt2\left(\cos\tfrac{5\pi}{4}, \sin\tfrac{5\pi}{4}\right)$ come back as $-4$.
+= $\left(4\sqrt2, \dfrac{5\pi}{4}\right)$
+?? simplify(4*sqrt(2)*cos(5*pi/4)+4)==0 and simplify(4*sqrt(2)*sin(5*pi/4)+4)==0
+@@frq On-level | Plot and rename
+(a) [3] Plot the point $\left(-2, \dfrac\pi3\right)$ and give its rectangular coordinates.
+~plan A negative radius goes the opposite way from the angle.
+>> $\left(-2\cos\dfrac\pi3, -2\sin\dfrac\pi3\right) = (-1, -\sqrt3)$ || Use the conversion. || M1
+~rule Polar conversion
+>> [[plot -4 4 -3 3 | dots -1,-1.732 | pt -1,-1.732 sw (-1, -√3) | step 1 1]] || Mark the point in quadrant III. || A1
+>> It lies on the ray at $\dfrac{4\pi}{3}$ || Name the direction. || A1
+~rule Other names for a polar point
+~check The point is two units from the origin.
+= $(-1, -\sqrt3)$
+?? -2*cos(pi/3)==-1 and -2*sin(pi/3)==-sqrt(3)
+(b) [2] Give two other polar names for it, one with $r > 0$.
+~plan Change the radius sign or add a full turn.
+>> $\left(2, \dfrac{4\pi}{3}\right)$ || Reverse the radius and add $\pi$. || A1
+>> $\left(-2, \dfrac{7\pi}{3}\right)$ || Add a full turn. || A1
+~rule Other names for a polar point
+~check Both lead to the same rectangular point.
+= $\left(2, \tfrac{4\pi}{3}\right)$, $\left(-2, \tfrac{7\pi}{3}\right)$
+?? 2*cos(4*pi/3)==-1 and -2*cos(7*pi/3)==-1
+@@frq On-level | Equations in both forms
+(a) [2] Write $r = 4$ and $\theta = \dfrac\pi3$ as rectangular equations.
+~plan Use the conversion relations.
+>> $x^2 + y^2 = 16$ || Square the radius. || A1
+>> $y = \sqrt3\,x$ || The line through the origin with slope $\tan\tfrac\pi3$. || A1
+~rule Polar conversion
+~check The circle has radius four.
+= $x^2 + y^2 = 16$; $y = \sqrt3x$
+?? tan(pi/3)==sqrt(3)
+(b) [3] Show that $r = 6\cos\theta$ is a circle and find its centre and radius.
+~plan Multiply by $r$ to make the conversions possible.
+>> $r^2 = 6r\cos\theta$ || Multiply both sides by $r$. || M1
+>> $x^2 + y^2 = 6x$ || Replace with $x$ and $y$. || A1
+~rule Polar conversion
+>> $(x - 3)^2 + y^2 = 9$, centre $(3, 0)$, radius $3$ || Complete the square. || A1
+~rule Completing the square
+~check The point at $\theta = 0$ is $(6, 0)$, on the circle.
+= Centre $(3, 0)$, radius $3$
+?? expand((x-3)**2+y**2-9)==x**2+y**2-6*x
+(c) [2] Write the line $x = 2$ in polar form.
+~plan Replace $x$ with $r\cos\theta$.
+>> $r\cos\theta = 2$ || Put the values in and evaluate. || M1
+~rule Polar conversion
+>> $r = 2\sec\theta$ || Divide by cosine. || A1
+~check At $\theta = 0$ the radius is two.
+= $r = 2\sec\theta$
+?? simplify(2/cos(x)*cos(x)-2)==0
+@@frq Advanced | Complex numbers
+Let $z = -2 + 2\sqrt3\,i$.
+(a) [3] Write $z$ in the form $r(\cos\theta + i\sin\theta)$ with $0 \le \theta < 2\pi$.
+~plan Treat $z$ as the point $(-2, 2\sqrt3)$.
+>> $r = \sqrt{4 + 12} = 4$ || Find the modulus. || M1
+>> $\theta = \dfrac{2\pi}{3}$ || Quadrant II with reference $\tfrac\pi3$. || A1
+>> $z = 4\left(\cos\dfrac{2\pi}{3} + i\sin\dfrac{2\pi}{3}\right)$ || Assemble the form. || A1
+~rule Complex number in polar form
+~check Expanding returns the original number.
+= $4\left(\cos\tfrac{2\pi}{3} + i\sin\tfrac{2\pi}{3}\right)$
+?? simplify(4*(cos(2*pi/3)+I*sin(2*pi/3))-(-2+2*sqrt(3)*I))==0
+(b) [2] Show that $-z$ has the same modulus and state its argument.
+~plan Negating moves the point through the origin.
+>> $-z = 2 - 2\sqrt3\,i$, with modulus $4$ || The distance is unchanged. || A1
+>> Argument $\dfrac{2\pi}{3} + \pi = \dfrac{5\pi}{3}$ || A half turn. || A1
+~rule Other names for a polar point
+~check It lies in quadrant IV.
+= $4$; $\dfrac{5\pi}{3}$
+?? simplify(4*(cos(5*pi/3)+I*sin(5*pi/3))-(2-2*sqrt(3)*I))==0
+(c) [3] Find the distance between the polar points $\left(4, \dfrac{2\pi}{3}\right)$ and $\left(4, \dfrac{\pi}{6}\right)$.
+~plan Convert, or use the angle between the two rays.
+>> The angle between the rays is $\dfrac\pi2$ || Subtract the angles. || M1
+>> The distance is $\sqrt{4^2 + 4^2} = 4\sqrt2$ || A right isosceles triangle. || A1
+~rule Pythagorean theorem
+>> Converting gives $(-2, 2\sqrt3)$ and $(2\sqrt3, 2)$, the same distance || Confirm another way. || R1
+~check The answer is less than the diameter eight.
+= $4\sqrt2$
+?? simplify(sqrt((-2-2*sqrt(3))**2+(2*sqrt(3)-2)**2)-4*sqrt(2))==0
+@@page 14 | Polar function graphs | 3.14 | | Graphing in polar coordinates | NC
+Recognise and sketch circles, roses, limaçons, cardioids and spirals from polar equations.
+@@mcq Key idea
+How many petals does $r = 2\cos 3\theta$ have?
+* $3$ :: With odd $n$ there are $n$ petals.
+- $6$ :: That is for even $n$. ::: Doubled an odd number.
+- $2$ :: That is the petal length. ::: Read the coefficient in front.
+- $1$ :: The graph has several loops. ::: Took it for a circle.
+~plan Check whether the multiplier of $\theta$ is odd or even.
+>> $n = 3$ is odd, so $3$ petals || Apply the petal count.
+~rule Polar graph shapes
+~check The petals each have length two.
+?? 3%2==1
+@@mcq Common mistake
+Which equation gives a cardioid?
+* $r = 3 + 3\cos\theta$ :: The constant equals the coefficient.
+- $r = 3 + \cos\theta$ :: That limaçon has no dimple at the pole. ::: Chose unequal values.
+- $r = 1 + 3\cos\theta$ :: That has an inner loop. ::: Chose a smaller constant.
+- $r = 3\cos 2\theta$ :: That is a rose. ::: Confused the shapes.
+~plan A cardioid needs $a = b$.
+>> $3 = 3$ || Compare the constant and the coefficient.
+~rule Polar graph shapes
+~check At $\theta = \pi$ the radius falls to zero.
+?? 3+3*cos(pi)==0
+@@mcq First step
+What should you do first to sketch $r = 1 + 2\sin\theta$?
+* Tabulate $r$ at the quarter turns :: These fix the main points.
+- Convert to $y = 1 + 2x$ :: This is not a rectangular equation. ::: Read $\theta$ as $x$.
+- Draw a circle of radius $3$ :: The radius changes with the angle. ::: Treated it as constant.
+- Find the zeros of $1 + 2x$ :: The angle is the input. ::: Solved the wrong equation.
+~plan Sample the radius at easy angles.
+>> $r(0) = 1$, $r\left(\dfrac\pi2\right) = 3$, $r(\pi) = 1$, $r\left(\dfrac{3\pi}{2}\right) = -1$ || Evaluate at four angles.
+~rule Polar graph shapes
+~check The negative value shows an inner loop.
+?? 1+2*sin(3*pi/2)==-1 and 1+2*sin(pi/2)==3
+@@mcq Conclusion
+Which graph shape has the equation $r = 4$?
+* A circle of radius $4$ centred at the pole :: Every angle has the same distance.
+- A horizontal line :: A fixed distance is not a fixed height. ::: Read $r$ as $y$.
+- A ray at angle $4$ :: The angle is free. ::: Mixed up $r$ and $\theta$.
+- A circle through the pole :: The centre is the pole. ::: Placed the centre elsewhere.
+~plan $r$ is the distance from the pole.
+>> Every point is $4$ units away || A constant radius gives a circle.
+~rule Polar graph shapes
+~check In rectangular form it reads as a sum of two squares.
+?? 4**2==16
+@@mcq Exam style
+Where does $r = 2 - 2\sin\theta$ pass through the pole?
+* $\theta = \dfrac\pi2$ :: There $\sin\theta = 1$.
+- $\theta = 0$ :: There $r = 2$. ::: Took the start angle.
+- $\theta = \dfrac{3\pi}{2}$ :: There $r = 4$. ::: Used the wrong extreme.
+- $\theta = \pi$ :: There $r = 2$. ::: Took a zero of sine.
+~plan Set the radius to zero.
+>> $2 - 2\sin\theta = 0$ gives $\theta = \dfrac\pi2$ || Solve for the angle.
+~rule Polar graph shapes
+~check The radius at $\tfrac\pi2$ vanishes.
+?? 2-2*sin(pi/2)==0
+@@frq Basic | Table and graph
+Let $r = 2 + 2\cos\theta$.
+(a) [3] Complete $r$ at $\theta = 0, \dfrac\pi2, \pi, \dfrac{3\pi}{2}$ and name the curve.
+~plan Evaluate the cosine at each angle.
+>> $4, 2$ at $0$ and $\dfrac\pi2$ || Evaluate the first two angles. || A1
+>> $0, 2$ at $\pi$ and $\dfrac{3\pi}{2}$ || Evaluate the last two angles. || A1
+>> A cardioid || The constant equals the coefficient. || A1
+~rule Polar graph shapes
+~check The radius vanishes at $\pi$.
+= $4, 2, 0, 2$; cardioid
+?? [2+2*cos(k*pi/2) for k in range(4)]==[4,2,0,2]
+(b) [2] Sketch the curve.
+~plan Plot the four points and use the symmetry.
+>> [[plot -2 6 -3 3 | polar 2+2*cos(x) | dots 4,0 0,2 0,0 0,-2 | step 1 1]] || Plot the heart shaped curve. || A1
+>> It is symmetric in the $x$-axis || Cosine is even. || A1
+~rule Even function
+~check The widest point is $(4, 0)$.
+= A cardioid through $(4, 0)$
+?? 2+2*cos(-pi/3)==2+2*cos(pi/3)
+@@frq On-level | A rose
+Let $r = 3\sin 2\theta$.
+(a) [2] State the number of petals and their length.
+~plan Read $n$ and the coefficient.
+>> [[plot -4.4 4.4 -3.3 3.3 | polar 3*sin(2x) | step 1 1]] || The graph of $r = 3\sin 2\theta$.
+>> $4$ petals || With even $n$ there are $2n$. || A1
+>> Length $3$ || The largest distance. || A1
+~rule Polar graph shapes
+~check The radius is at most three.
+= $4$; $3$
+?? 2*2==4
+(b) [3] Find the angles in $[0, 2\pi)$ where $r = 3$ or $r = -3$.
+~plan The petal tips are where the sine is $\pm1$.
+>> $2\theta = \dfrac\pi2 + k\pi$ for a whole number $k$ || The sine reaches $\pm1$. || M1
+~rule General solutions
+>> $\theta = \dfrac\pi4, \dfrac{3\pi}{4}$ || Halve the first two values. || A1
+>> $\theta = \dfrac{5\pi}{4}, \dfrac{7\pi}{4}$ || Halve the next two values. || A1
+~check There are four tips, one per petal.
+= $\tfrac\pi4, \tfrac{3\pi}{4}, \tfrac{5\pi}{4}, \tfrac{7\pi}{4}$
+?? all(abs(3*sin(2*t))==3 for t in [pi/4, 3*pi/4, 5*pi/4, 7*pi/4])
+(c) [2] Why is the petal for $\theta \in \left(\dfrac\pi2, \pi\right)$ drawn in quadrant IV?
+~plan Look at the sign of $r$ on that interval.
+>> $\sin 2\theta < 0$ there, so $r < 0$ || Sine is negative for angles between $\pi$ and $2\pi$. || M1
+>> A negative radius points opposite, into quadrant IV || Reverse the ray. || R1
+~rule Other names for a polar point
+~check At $\theta = \tfrac{3\pi}{4}$ the point is $(2.12, -2.12)$.
+= Because $r < 0$ there
+?? 3*sin(2*3*pi/4)*cos(3*pi/4)>0 and 3*sin(2*3*pi/4)*sin(3*pi/4)<0
+@@frq On-level | A limaçon with a loop
+Let $r = 1 - 2\cos\theta$.
+(a) [2] Find the angles in $[0, 2\pi)$ where $r = 0$.
+~plan Set the radius to zero and solve.
+>> [[plot -4 4 -3 3 | polar 1-2*cos(x) | dots 0,0 | step 1 1]] || The graph of $r = 1 - 2\cos\theta$.
+>> $\cos\theta = \dfrac12$ || Move the terms to isolate the unknown. || M1
+>> $\theta = \dfrac\pi3, \dfrac{5\pi}{3}$ || Quadrants I and IV. || A1
+~rule General solutions
+~check Both make the radius vanish.
+= $\dfrac\pi3$, $\dfrac{5\pi}{3}$
+?? 1-2*cos(pi/3)==0 and 1-2*cos(5*pi/3)==0
+(b) [2] For which angles is $r$ negative, and what does that part of the graph form?
+~plan The radius is negative when cosine is above one half.
+>> $-\dfrac\pi3 < \theta < \dfrac\pi3$ || Solve $\cos\theta > \tfrac12$. || A1
+>> The inner loop || Negative radii draw the small loop. || A1
+~rule Polar graph shapes
+~check At $\theta = 0$ the radius is $-1$.
+= $\left(-\dfrac\pi3, \dfrac\pi3\right)$; the inner loop
+?? 1-2*cos(0)==-1
+(c) [2] Give the maximum distance from the pole and where it occurs.
+~plan The distance is the size of $r$.
+>> $r = 3$ at $\theta = \pi$ || Cosine equals $-1$. || A1
+>> Point $(-3, 0)$ || Convert. || A1
+~rule Distance from the pole
+~check No other angle gives a larger size.
+= $3$ at $\theta = \pi$
+?? 1-2*cos(pi)==3
+@@frq Advanced | Intersections
+Consider $r = 2\cos\theta$ and $r = 1$.
+(a) [2] Name both graphs.
+~plan Compare with the standard shapes.
+>> $r = 2\cos\theta$ is a circle through the pole, centre $(1, 0)$ || Multiply by $r$ and complete the square. || A1
+>> $r = 1$ is a circle of radius $1$ about the pole || Constant radius. || A1
+~rule Polar graph shapes
+~check The first circle passes through $(2, 0)$.
+= Two circles of radius $1$
+?? expand((x-1)**2+y**2-1)==x**2+y**2-2*x
+(b) [3] Find the intersection points.
+~plan Set the radii equal and check the pole separately.
+>> $2\cos\theta = 1$, so $\theta = \pm\dfrac\pi3$ || Solve for the angle. || M1
+~rule General solutions
+>> $\left(1, \dfrac\pi3\right)$ and $\left(1, -\dfrac\pi3\right)$ || Give polar coordinates. || A1
+>> In rectangular form $\left(\dfrac12, \pm\dfrac{\sqrt3}{2}\right)$ || Convert. || A1
+~rule Polar conversion
+~check Each point is one unit from both centres.
+= $\left(\tfrac12, \pm\tfrac{\sqrt3}{2}\right)$
+?? simplify((Rational(1,2)-1)**2+(sqrt(3)/2)**2-1)==0 and simplify(Rational(1,4)+Rational(3,4)-1)==0
+(c) [2] Sketch both curves and shade the region inside both.
+~plan Draw the two circles and keep the overlap.
+>> [[plot -3 3 -2.25 2.25 | polar 1 | polar 2*cos(x) | dots 0.5,0.866 0.5,-0.866 | step 1 1]] || Draw both circles and mark the crossings. || M1
+>> The overlap is the lens between the two points || Describe the region. || A1
+~rule Polar graph shapes
+~check The lens is symmetric in the $x$-axis.
+= The lens between $\left(\tfrac12, \pm\tfrac{\sqrt3}{2}\right)$
+?? Rational(1,2)<1
+@@page 15 | Rates of change in polar functions | 3.15 | | Distance and rate in polar graphs | C
+Say when a polar curve is moving toward or away from the pole, find extrema and use average rates.
+@@mcq Key idea
+For $r = f(\theta)$ with $r > 0$ and $r$ increasing on an interval, the point is
+* moving away from the pole :: The distance is $|r| = r$.
+- moving toward the pole :: A rising positive radius goes out. ::: Reversed the direction.
+- staying the same distance :: The radius changes. ::: Ignored the increase.
+- rotating clockwise :: The angle still increases. ::: Confused $r$ with $\theta$.
+~plan Compare the sign of $r$ with its trend.
+>> Positive and increasing means $|r|$ grows || Read the distance as $|r|$.
+~rule Distance from the pole
+~check For example $r$ rising from one to two doubles the distance.
+?? abs(2)>abs(1)
+@@mcq Common mistake
+If $r < 0$ and $r$ is increasing on an interval, the distance from the pole is
+* decreasing :: $|r|$ shrinks as $r$ climbs toward $0$.
+- increasing :: A negative radius rising moves closer. ::: Read the increase of $r$ as distance.
+- constant :: The radius is changing. ::: Ignored the trend.
+- zero :: It is not at the pole. ::: Treated negative as zero.
+~plan Distance is the size of $r$.
+>> From $-5$ to $-2$, $|r|$ falls from $5$ to $2$ || Test with numbers.
+~rule Distance from the pole
+~check The absolute values go from five down to two.
+?? abs(-2)<abs(-5)
+@@mcq First step
+For $r = 2 + 4\cos\theta$, the distance from the pole is decreasing at $\theta = \dfrac\pi3$ because
+* $r > 0$ and $r$ is decreasing :: Cosine falls there.
+- $r < 0$ and $r$ is increasing :: At $\tfrac\pi3$ the value is $4$. ::: Took the wrong sign of $r$.
+- $r > 0$ and $r$ is increasing :: Cosine decreases on $(0, \pi)$. ::: Missed the trend.
+- $r = 0$ there :: The value is $4$. ::: Confused with a zero.
+~plan Find the sign of $r$ and the trend of $r$.
+>> $r\left(\dfrac\pi3\right) = 4$, and $\cos\theta$ is decreasing || Check both.
+~rule Distance from the pole
+~check At $\tfrac\pi4$ the value is larger than at $\tfrac\pi3$.
+?? 2+4*cos(pi/3)==4 and 2+4*cos(pi/4)>4
+@@mcq Conclusion
+The function $r = f(\theta)$ changes from increasing to decreasing at $\theta = c$ with $f(c) > 0$. Then at $c$ the point is
+* at a relative maximum distance from the pole :: $r$ peaks while positive.
+- at a relative minimum distance :: The radius stops growing and shrinks. ::: Reversed the extremum.
+- at the pole :: $r$ is positive. ::: Took the peak for a zero.
+- on the $x$-axis :: The angle does not say so. ::: Used the angle wrongly.
+~plan A peak of positive $r$ is a farthest point nearby.
+>> $|r| = r$ has a relative maximum || Link $r$ to distance.
+~rule Distance from the pole
+~check On both sides the radius is smaller.
+?? 3>2
+@@mcq Exam style
+The average rate of change of $r = 1 + 2\sin\theta$ on $\left[0, \dfrac\pi2\right]$ is
+* $\dfrac4\pi$ :: $\dfrac{3 - 1}{\pi/2}$.
+- $2$ :: That is the change in $r$. ::: Did not divide by the change in angle.
+- $\dfrac{2}{\pi}$ :: The change in $r$ is $2$. ::: Divided the wrong change.
+- $\dfrac\pi4$ :: The fraction is inverted. ::: Took the reciprocal.
+~plan Change in $r$ over change in $\theta$.
+>> $\dfrac{3 - 1}{\pi/2} = \dfrac4\pi$ || Divide the changes.
+~rule Average rate of change | $p = 0$, $q = \tfrac\pi2$
+~check The radius goes from one to three.
+?? simplify((3-1)/(pi/2)-4/pi)==0
+@@frq Basic | Average rate
+Let $r = 3 + 2\sin\theta$.
+(a) [2] Find the average rate of change of $r$ on $\left[0, \dfrac\pi2\right]$.
+~plan Evaluate at both ends.
+>> $r(0) = 3$ and $r\left(\dfrac\pi2\right) = 5$ || Compute the radii. || M1
+>> $\dfrac{2}{\pi/2} = \dfrac4\pi$ || Change in $r$ per radian. || A1
+~rule Average rate of change | $p = 0$, $q = \tfrac\pi2$
+~check The radius grows by two over a quarter turn.
+= $\dfrac4\pi$
+?? simplify((5-3)/(pi/2)-4/pi)==0
+(b) [2] Use it to estimate $r\left(\dfrac\pi4\right)$ and compare with the exact value.
+~plan Add the rate times the change in angle to the start.
+>> Estimate $3 + \dfrac4\pi\cdot\dfrac\pi4 = 4$ || Linear estimate. || M1
+~skip rule: estimating along the average rate
+>> Exact $3 + \sqrt2 \approx 4.41$, higher than the estimate || Evaluate directly. || A1
+~check The graph of sine bends above its chord here.
+= $4$; exact $4.41$
+?? 3+4/pi*pi/4==4 and abs(N(3+2*sin(pi/4))-4.414)<0.001
+@@frq On-level | Moving toward or away
+Let $r = 1 + 2\cos\theta$ for $0 \le \theta \le \pi$.
+(a) [3] Find where $r > 0$, $r = 0$ and $r < 0$.
+~plan Solve for the zero first.
+>> $r = 0$ at $\theta = \dfrac{2\pi}{3}$ || Cosine equals $-\tfrac12$. || M1
+~rule General solutions
+>> $r > 0$ on $\left[0, \dfrac{2\pi}{3}\right)$ || Test a value. || A1
+>> $r < 0$ on $\left(\dfrac{2\pi}{3}, \pi\right]$ || Test $\theta = \pi$. || A1
+~check At the start the radius is three and at the end $-1$.
+= zero at $\tfrac{2\pi}{3}$
+?? 1+2*cos(2*pi/3)==0 and 1+2*cos(pi)==-1
+(b) [2] On which intervals is the point moving away from the pole?
+~plan Combine the sign of $r$ with its trend.
+>> $r$ decreases on the whole interval || Cosine falls on $(0, \pi)$. || M1
+>> Away only where $r < 0$: $\left(\dfrac{2\pi}{3}, \pi\right)$ || A falling negative radius grows in size. || A1
+~rule Distance from the pole
+~check The distance goes from zero up to one there.
+= $\left(\dfrac{2\pi}{3}, \pi\right)$
+?? abs(1+2*cos(pi))>abs(1+2*cos(3*pi/4))
+(c) [2] Find the average rate of change of $r$ on $\left[\dfrac{2\pi}{3}, \pi\right]$ and interpret it.
+~plan Use the two end radii.
+>> $\dfrac{-1 - 0}{\pi/3} = -\dfrac3\pi$ || Change over change. || A1
+~rule Average rate of change | $p = \tfrac{2\pi}{3}$, $q = \pi$
+>> The radius falls about $0.95$ units per radian while the distance grows || State the meaning. || R1
+~check A third of $\pi$ is just over one radian.
+= $-\dfrac3\pi$
+?? simplify((-1-0)/(pi/3)+3/pi)==0
+@@frq On-level | Extreme points
+Let $r = 4 - 3\sin\theta$ for $0 \le \theta \le 2\pi$.
+(a) [3] Find the largest and smallest distance from the pole.
+~plan $r$ is always positive, so distance equals $r$.
+>> Smallest $r = 1$ at $\theta = \dfrac\pi2$ || Sine is one. || A1
+>> Largest $r = 7$ at $\theta = \dfrac{3\pi}{2}$ || Sine is $-1$. || A1
+>> Since $-1 \le \sin\theta \le 1$, $r$ is never zero or negative || Justify using the range of sine. || R1
+~rule Distance from the pole
+~check The two values are three above and below four.
+= $1$ and $7$
+?? 4-3*sin(pi/2)==1 and 4-3*sin(3*pi/2)==7
+(b) [2] Where is the distance increasing?
+~plan The distance rises where sine falls.
+>> $r$ increases where $\sin\theta$ decreases || The minus sign reverses the trend. || M1
+>> $\left(\dfrac\pi2, \dfrac{3\pi}{2}\right)$ || The falling part of sine. || A1
+~rule Increasing and decreasing
+~check From $\tfrac\pi2$ to $\tfrac{3\pi}{2}$ the radius climbs from one to seven.
+= $\left(\dfrac\pi2, \dfrac{3\pi}{2}\right)$
+?? 4-3*sin(pi)>4-3*sin(3*pi/4)
+@@frq Advanced | A spiral and a rose
+Let $p(\theta) = \dfrac{\theta}{2}$ and $q(\theta) = 2\cos 2\theta$.
+(a) [2] Describe the distance from the pole on the graph of $p$ for $\theta > 0$.
+~plan The radius grows steadily with the angle.
+>> The distance $\dfrac{\theta}{2}$ always increases || Positive and increasing. || A1
+>> Each full turn moves $\pi$ farther out || Add $2\pi$ to the angle. || A1
+~rule Distance from the pole
+~check After one turn the radius is $\pi$.
+= Increasing by $\pi$ each turn
+?? (2*pi)/2==pi
+(b) [3] On $\left[0, \dfrac\pi2\right]$ find where $q = 0$ and where the distance for $q$ is increasing.
+~plan Track the sign and trend of $2\cos 2\theta$.
+>> $q = 0$ at $\theta = \dfrac\pi4$ || Cosine of $\tfrac\pi2$. || M1
+>> $q$ decreases from $2$ to $-2$ on the interval || Cosine falls on $(0, \pi)$. || A1
+>> Distance increases on $\left(\dfrac\pi4, \dfrac\pi2\right)$ || Negative and falling. || A1
+~rule Distance from the pole
+~check The distance at $\tfrac\pi2$ is two again.
+= $\left(\dfrac\pi4, \dfrac\pi2\right)$
+?? 2*cos(2*pi/4)==0 and abs(2*cos(pi))==2
+(c) [3] Using a calculator, find the first $\theta > 0$ where $p(\theta) = q(\theta)$ and give the point in rectangular form.
+~plan Solve the equation numerically.
+>> Graph $y = \dfrac x2$ and $y = 2\cos 2x$ || Set up the intersection. || M1
+~skip rule: locating an intersection on the calculator
+>> $\theta \approx 0.698$, $r \approx 0.349$ || Read the crossing. || A1
+>> $(x, y) = (r\cos\theta, r\sin\theta) \approx (0.267, 0.224)$ || Convert. || A1
+~rule Polar conversion
+~check Both formulas give about $0.349$ at that angle.
+= $\theta \approx 0.698$; $(0.267, 0.224)$
+?? abs(N(0.698/2-2*cos(2*0.698)))<0.005 and abs(N(0.349*cos(0.698))-0.267)<0.002

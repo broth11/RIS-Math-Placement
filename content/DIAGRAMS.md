@@ -88,6 +88,8 @@ Directions are `n ne e se s sw w nw`.
 | `abs a,h,k` `root a,h,k,n` `rat a,h,k` | Absolute value, root and rational graphs. `rat` includes its asymptotes. |
 | `seg a b oc`, `open p`, `dots p p p` | A segment with open or closed ends, an open circle, data points |
 | `va c` `ha c` | Asymptotes |
+| `pix N` | Mark the x-axis every π/N, with the labels written as multiples of π. |
+| `polar EXPR ; lo hi`, `polard ...` | A polar curve: `x` is the angle in radians and EXPR is `r`. Make the window 4 wide for every 3 high so that circles stay round. |
 | `under EXPR ; a b`, `half m,b >=`, `halfx c <` | Shading under a curve or on one side of a line |
 | `@ p p`, `pt p dir text`, `tag p dir text`, `name p text` | Points labeled with their coordinates, a point with your label, a label only |
 | `guide a b`, `slope a b`, `arr a b` | Dashed guide lines, a rise and run triangle, an arrow |

@@ -111,7 +111,10 @@ function plot(src) {
   const get = k => rows.find(r => r.startsWith(k + ' '))?.slice(k.length + 1);
   const W = 400, H = 300, X = x => f1((x - x0) / (x1 - x0) * W), Y = y => f1(H - (y - y0) / (y1 - y0) * H);
   const nice = span => [.1, .2, .5, 1, 2, 5, 10, 20, 50, 100, 200, 500, 1e3, 2e3, 5e3, 1e4, 2e4, 5e4, 1e5].find(s => span / s <= 9);
-  const [sx, sy] = get('step') ? get('step').split(' ').map(Number) : [nice(x1 - x0), nice(y1 - y0)];
+  const pi = +get('pix') || 0;      // "pix 2": mark the x-axis every π/2
+  let [sx, sy] = get('step') ? get('step').split(' ').map(Number) : [nice(x1 - x0), nice(y1 - y0)];
+  if (pi) sx = Math.PI / pi;
+  const piLabel = k => { let a = Math.abs(k), b = pi; for (let i = b; i > 1; i--) if (a % i === 0 && b % i === 0) { a /= i; b /= i; } return `${k < 0 ? '-' : ''}${a === 1 ? '' : a}π${b === 1 ? '' : '/' + b}`; };
   const bare = rows.includes('bare'), id = 'fc' + ++uid;      // bare: a geometry diagram, with no axes or grid
   const ox = X(Math.min(Math.max(0, x0), x1)), oy = Y(Math.min(Math.max(0, y0), y1)), num = v => String(+v.toFixed(4));
   let back = '', g = '', ticks = '', top = '', say = [], n = 0;
@@ -120,7 +123,7 @@ function plot(src) {
     for (let k = Math.ceil(x0 / gx - 1e-9); k * gx <= x1 + 1e-9; k++) back += `<path class="fg-g" d="M${X(k * gx)} 0V${H}"/>`;
     for (let k = Math.ceil(y0 / gy - 1e-9); k * gy <= y1 + 1e-9; k++) back += `<path class="fg-g" d="M0 ${Y(k * gy)}H${W}"/>`;
     const nox = rows.includes('noxt'), noy = rows.includes('noyt');
-    for (let k = Math.ceil(x0 / sx - 1e-9); k * sx <= x1 + 1e-9; k++) if (k && !nox) ticks += ln(X(k * sx), oy - 3, X(k * sx), oy + 3) + txt(X(k * sx), oy + 17, num(k * sx), 'fg-t');
+    for (let k = Math.ceil(x0 / sx - 1e-9); k * sx <= x1 + 1e-9; k++) if (k && !nox) ticks += ln(X(k * sx), oy - 3, X(k * sx), oy + 3) + txt(X(k * sx), oy + 17, pi ? piLabel(k) : num(k * sx), 'fg-t');
     for (let k = Math.ceil(y0 / sy - 1e-9); k * sy <= y1 + 1e-9; k++) if (k && !noy) ticks += ln(ox - 3, Y(k * sy), ox + 3, Y(k * sy)) + txt(ox - 7, Y(k * sy) + 4.5, num(k * sy), 'fg-t', 'end');
     if (!nox && !noy && x0 <= 0 && y0 <= 0 && !rows.some(r => /^(@|pt|dots|open).*(^|\s)0,0(\s|$)/.test(r))) ticks += txt(ox - 6, oy + 16, 0, 'fg-t', 'end');
     const xl = get('xl'), yl = get('yl');
@@ -146,10 +149,14 @@ function plot(src) {
       g += `<path class="fg-c${c}" d="${d}"/>`;
     };
     const poly = c => t => c.split(',').reduce((s, k) => s * t + +k, 0);
-    if (['grid', 'bare', 'step', 'xl', 'yl', 'noxt', 'noyt'].includes(word)) continue;
+    if (['grid', 'bare', 'step', 'pix', 'xl', 'yl', 'noxt', 'noyt'].includes(word)) continue;
     else if (word === 'fn' || word === 'fd') {      // "fn 3*2^x" or "fn sqrt(x) ; 0 9", and "fd" for a dashed curve
       const [e, lim] = rest.split(';').map(v => v.trim()), [a, b] = lim ? lim.split(/\s+/).map(Number) : [x0, x1];
       trace(formula(e), a, b, word === 'fd' ? ' dash' : ''); say.push(`the ${word === 'fd' ? 'dashed ' : ''}graph of y = ${e}`);
+    }
+    else if (word === 'polar' || word === 'polard') {      // "polar 2+2*cos(x) ; 0 6.2832": r as a formula in x, the angle in radians
+      const [e, lim] = rest.split(';').map(v => v.trim()), [a, b] = lim ? lim.split(/\s+/).map(Number) : [0, 2 * Math.PI], f = formula(e);
+      curve(t => f(t) * Math.cos(t), t => f(t) * Math.sin(t), a, b, word === 'polard' ? ' dash' : ''); say.push(`the ${word === 'polard' ? 'dashed ' : ''}polar graph of r = ${e}, x being the angle`);
     }
     else if (word === 'under') {      // "under -x^2+4 ; 0 2": the area between a curve and the x-axis
       const [e, lim] = rest.split(';').map(v => v.trim()), f = formula(e), [a, b] = lim.split(/\s+/).map(Number);

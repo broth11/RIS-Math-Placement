@@ -423,3 +423,26 @@ Bounds of a rounded value | if $x$ rounds to $r$ in steps of $u$, then $r - \dfr
 Sign from a graph | $f(x) > 0$ where the graph is above the $x$-axis, and $f(x) < 0$ where it is below | The height of a point is the value of $f$ there.
 Area of a circle | $A = \pi r^2$, where $r$ is the radius | Cutting a circle into thin slices and fitting them together makes almost a rectangle $r$ high and $\pi r$ long.
 Area from two sides and an angle | $\text{Area} = \dfrac12 ab\sin C$, where $C$ is the angle between sides $a$ and $b$ | The height of the triangle is $b\sin C$, so this is half of base times height.
+
+# AP Precalculus Unit 3: trigonometric and polar functions
+Periodic function | $f(x + p) = f(x)$ for every $x$; the period is the smallest such $p > 0$ | The outputs repeat in the same order after every $p$ units.
+Radian measure | angle $= \dfrac{\text{arc length}}{\text{radius}}$, and $\pi$ radians $= 180^\circ$ | A full turn has arc length $2\pi r$, which is $2\pi$ radii.
+Unit circle | the point at angle $\theta$ is $(\cos\theta, \sin\theta)$, and $\tan\theta = \dfrac{\sin\theta}{\cos\theta}$ | On a circle of radius $1$ the ratios of the triangle are its sides.
+Point on a circle of radius r | $(x, y) = (r\cos\theta, r\sin\theta)$ | Scaling the unit circle by $r$ scales both coordinates.
+Reference angle | the values at $\theta$ equal those of its reference angle, with the sign of the quadrant | The triangle drawn to the $x$-axis has the same side lengths, only the signs change.
+Sinusoidal form | $y = a\sin(b(x - c)) + d$ has amplitude $|a|$, period $\dfrac{2\pi}{|b|}$, phase shift $c$ and midline $y = d$ | Each constant stretches or slides the basic wave in one way.
+Amplitude and midline | amplitude $= \dfrac{\max - \min}{2}$ and midline $y = \dfrac{\max + \min}{2}$ | The wave swings equally far above and below its middle.
+Half period | the time from a maximum to the next minimum is half the period | A full cycle goes down and back up.
+Tangent function | $\tan x$ has period $\pi$ and vertical asymptotes $x = \dfrac{\pi}{2} + k\pi$ | $\tan = \dfrac{\sin}{\cos}$ and $\cos x = 0$ at those inputs.
+Inverse trig ranges | $\arcsin x \in \left[-\tfrac{\pi}{2}, \tfrac{\pi}{2}\right]$, $\arccos x \in [0, \pi]$, $\arctan x \in \left(-\tfrac{\pi}{2}, \tfrac{\pi}{2}\right)$ | Each function is restricted to a piece where it takes every value only once.
+General solutions | $\sin\theta = k$: $\theta = \alpha + 2\pi n$ or $\pi - \alpha + 2\pi n$; $\cos\theta = k$: $\pm\alpha + 2\pi n$; $\tan\theta = k$: $\alpha + \pi n$ | Each value recurs after a full turn, and sine and cosine reach it twice per turn.
+Reciprocal trig functions | $\sec\theta = \dfrac{1}{\cos\theta}$, $\csc\theta = \dfrac{1}{\sin\theta}$, $\cot\theta = \dfrac{\cos\theta}{\sin\theta}$ | They are undefined exactly where the function below is $0$.
+Pythagorean identity | $\sin^2\theta + \cos^2\theta = 1$, $1 + \tan^2\theta = \sec^2\theta$, $1 + \cot^2\theta = \csc^2\theta$ | The point $(\cos\theta, \sin\theta)$ is one unit from the origin.
+Sum and difference identities | $\sin(a \pm b) = \sin a\cos b \pm \cos a\sin b$, $\cos(a \pm b) = \cos a\cos b \mp \sin a\sin b$ | They give the coordinates after turning by one angle and then another.
+Double angle identities | $\sin 2\theta = 2\sin\theta\cos\theta$, $\cos 2\theta = \cos^2\theta - \sin^2\theta = 2\cos^2\theta - 1 = 1 - 2\sin^2\theta$ | Put $a = b = \theta$ in the sum identities.
+Polar conversion | $x = r\cos\theta$, $y = r\sin\theta$, $r^2 = x^2 + y^2$, $\tan\theta = \dfrac{y}{x}$ | The point is $r$ away from the origin in the direction $\theta$.
+Other names for a polar point | $(r, \theta) = (r, \theta + 2\pi n) = (-r, \theta + \pi)$ | A full turn returns to the same ray, and a negative $r$ points the opposite way.
+Complex number in polar form | $a + bi = r(\cos\theta + i\sin\theta)$ with $r = \sqrt{a^2 + b^2}$ | The point $(a, b)$ in the plane is $r$ away at angle $\theta$.
+Polar graph shapes | $r = a$ is a circle; $r = a\cos n\theta$ is a rose with $n$ petals if $n$ is odd and $2n$ if even; $r = a \pm b\cos\theta$ is a limaçon, a cardioid when $a = b$ | The distance from the pole repeats as the angle turns.
+Distance from the pole | the distance is $|r|$; it grows when $r$ and its change have the same sign | A positive $r$ that rises, or a negative one that falls, moves away from the origin.
+Domain of inverse sine and cosine | $\arcsin u$ and $\arccos u$ need $-1 \le u \le 1$ | Sine and cosine never give a value outside that interval.
