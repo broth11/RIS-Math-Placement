@@ -548,3 +548,6 @@ Equivalent ratios | multiply or divide both parts by the same nonzero number | S
 Order on a number line | the number further to the right is the greater one | Moving right always adds, so every step right gives a bigger value.
 Quadrants | I $(+,+)$, II $(-,+)$, III $(-,-)$, IV $(+,-)$ | The signs of the two coordinates say which side of each axis the point is on.
 Opposite numbers | the opposite of $a$ is $-a$, the same distance from $0$ on the other side | Flipping across zero keeps the distance and changes the direction.
+Independent and dependent variables | the independent variable is the one you choose; the dependent variable is set by it | Once the first is picked, the equation leaves only one value for the second.
+Inequality words | more than $>$, less than $<$, at least $\ge$, at most or no more than $\le$ | The words say which side of the limit is allowed and whether the limit counts.
+Graphing an inequality | an open dot for $<$ or $>$, a filled dot for $\le$ or $\ge$, then shade the values that work | The dot shows whether the boundary is a solution and the shading shows the others.

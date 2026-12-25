@@ -1,0 +1,169 @@
+@@mcq 1 | Solving
+Solve $x + 29 = 74$.
+* $45$ :: Subtract $29$.
+- $103$ :: Undo adding by subtracting. ::: Added.
+- $55$ :: Check the borrowing. ::: Borrowing slip.
+- $29$ :: That is the number added. ::: Picked a number.
+~plan Twenty nine is added, so take it away.
+>> $x = 74 - 29 = 45$ || Take $29$ from both sides.
+~rule Balancing an equation | subtract $29$
+~check $45 + 29$ rebuilds $74$.
+?? 45+29==74
+@@mcq 2 | Solving
+Solve $9g = 108$.
+* $12$ :: Divide by $9$.
+- $99$ :: $9g$ is a product. ::: Subtracted.
+- $117$ :: Adding does not undo multiplying. ::: Added.
+- $972$ :: Divide rather than multiply. ::: Multiplied.
+~plan Divide to isolate the unknown.
+>> $g = 108 \div 9 = 12$ || Split both sides into nine parts.
+~rule Multiplying both sides | divide by $9$
+~check Nine twelves give $108$.
+?? 9*12==108
+@@mcq 3 | Pairs
+Which pair $(x, y)$ is a solution of $y = x + 6$?
+* $(5, 11)$ :: $5 + 6$ is $11$.
+- $(11, 5)$ :: $x$ comes first. ::: Swapped.
+- $(5, 30)$ :: The equation adds. ::: Multiplied.
+- $(6, 6)$ :: $6 + 6$ is $12$. ::: Ignored the addition.
+~plan Test each pair in the equation.
+>> $5 + 6 = 11$ || Both sides agree for this pair.
+~rule Solution of an equation | $x = 5$, $y = 11$
+~check Taking $6$ from $11$ returns $5$.
+?? 5+6==11
+@@mcq 4 | Words
+A team needs more than $30$ points to advance. Which inequality shows the points, $s$, needed?
+* $s > 30$ :: More than leaves out $30$.
+- $s \ge 30$ :: Exactly $30$ is not enough. ::: Included the limit.
+- $s < 30$ :: Points must be above $30$. ::: Reversed.
+- $s \le 30$ :: That is at most $30$. ::: Reversed and included.
+~plan Decide which side of the limit and whether it counts.
+>> $s > 30$ || The score has to pass $30$.
+~rule Inequality words | more than means $>$
+~check A score of $31$ advances and $30$ does not.
+?? 31>30 and not 30>30
+@@mcq 5 | Solving
+Solve $\dfrac{u}{4} \ge 6$.
+* $u \ge 24$ :: Multiply by $4$.
+- $u \ge 1.5$ :: Undo dividing by multiplying. ::: Divided.
+- $u \le 24$ :: A positive factor keeps the sign. ::: Flipped the sign.
+- $u \ge 10$ :: The bar means divide. ::: Added.
+~plan Undo the division by multiplying.
+>> $u \ge 6 \times 4 = 24$ || Scale both sides by $4$.
+~rule Multiplying by a positive number | multiply by $4$
+~check At $24$ the quotient is exactly $6$.
+?? 24/4>=6 and not 23/4>=6
+@@frq 1 | On-level | A bus
+A bus has some riders. After $17$ get off, $26$ are still on board.
+(a) [1] Write an equation with $r$ for the riders at the start.
+~plan Getting off takes riders away.
+>> $r - 17 = 26$ || Let $r$ be the number at the start. || A1
+~rule Writing an expression | off means $-$
+~check The only unknown is the starting number.
+= $r - 17 = 26$
+?? 43-17==26
+(b) [2] Solve it.
+~plan Add the riders who left.
+>> $r = 26 + 17$ || Add $17$ to both sides. || M1
+>> $r = 43$ || Total the two groups. || A1
+~rule Balancing an equation | add $17$
+~check $43$ riders less $17$ leaves $26$.
+= $43$
+?? 26+17==43
+@@frq 2 | On-level | Boxes
+Some boxes each hold $16$ books. Together they hold $144$ books.
+(a) [2] Write an equation and find the number of boxes, $n$.
+~plan Equal boxes make a product.
+>> $16n = 144$ || Let $n$ be the number of boxes. || M1
+>> $n = 9$ || Divide both sides by $16$. || A1
+~rule Multiplying both sides | divide by $16$
+~check Nine boxes of sixteen hold $144$.
+= $9$
+?? 16*9==144
+@@frq 3 | On-level | A pool
+Water flows into a pool at $25$ litres per minute.
+(a) [1] Write an equation for the litres, $v$, after $m$ minutes.
+~plan The same amount arrives each minute.
+>> $v = 25m$ || Let $m$ be minutes; multiply by the rate. || A1
+~rule Writing an expression | per minute means $\times$
+~check One minute gives $25$ litres.
+= $v = 25m$
+?? 25*1==25
+(b) [2] How many minutes until there are $400$ litres?
+~plan Solve for the time.
+>> $400 = 25m$ || Put $400$ in place of $v$. || M1
+>> $m = 16$ minutes || Divide both sides by $25$. || A1
+~rule Multiplying both sides | divide by $25$
+~check Sixteen minutes at $25$ litres is $400$.
+= $16$ minutes
+?? 25*16==400
+@@frq 4 | On-level | A parcel
+A parcel service accepts parcels of no more than $30$ kg.
+(a) [1] Write an inequality for the mass $k$.
+~plan No more than includes the limit.
+>> $k \le 30$ || Let $k$ be the parcel mass in kg. || A1
+~rule Inequality words | no more than means $\le$
+~check A parcel of $29$ kg is accepted.
+= $k \le 30$
+?? 29<=30
+(b) [2] Graph the inequality.
+~plan Choose the dot and the direction.
+>> Filled dot at $30$ || Exactly $30$ kg is accepted. || M1
+>> [[nl 0 40 5 | (-oo,30]]] || Shade toward the lighter parcels. || A1
+~rule Graphing an inequality | closed dot for $\le$
+~check The value $20$ is shaded and $35$ is not.
+= Filled dot at $30$, shaded left
+?? 20<=30 and not 35<=30
+@@frq 5 | On-level | Solving
+Use the inequality $f + 3.5 < 10$.
+(a) [2] Solve it.
+~plan Treat it like an equation and remove $3.5$.
+>> $f < 10 - 3.5$ || Subtract $3.5$ from both sides. || M1
+>> $f < 6.5$ || Keep the sign. || A1
+~rule Adding to both sides | subtract $3.5$
+~check Six gives $9.5$, under $10$.
+= $f < 6.5$
+?? 6+3.5<10 and not 6.5+3.5<10
+(b) [1] Is $6.5$ a solution? Explain.
+~plan Test the boundary.
+>> No, since $10 < 10$ is false || Equal is not less. || R1
+~rule Solution of an inequality | $f = 6.5$
+~check The boundary would give exactly $10$.
+= No
+?? not 6.5+3.5<10
+@@frq 1,2 | Multistage | Two jars
+Jar A has $x$ coins. Adding $18$ coins makes $63$.
+(a) [2] Find $x$.
+~plan The coins and the extras total $63$.
+>> $x + 18 = 63$ || Write the story as an equation. || M1
+>> $x = 45$ || Take $18$ from both sides. || A1
+~rule Balancing an equation | subtract $18$
+~check Forty five coins and eighteen more fill out $63$.
+= $45$
+?? 45+18==63
+(b) [2] Jar A has $5$ times as many coins as Jar B. Find the number in Jar B, $y$.
+~plan Five lots of Jar B make Jar A.
+>> $5y = 45$ || Let $y$ be the coins in Jar B. || M1
+>> $y = 9$ || Divide both sides by $5$. || A1
+~rule Multiplying both sides | divide by $5$
+~check Five nines are $45$.
+= $9$
+?? 5*9==45
+@@frq 3,5 | Multistage | A fair
+At a fair, each ride costs $2$ dollars.
+(a) [1] Write an equation for the cost $c$ of $r$ rides.
+~plan Every ride costs the same.
+>> $c = 2r$ || Let $r$ be the rides taken. || A1
+~rule Writing an expression | each means $\times$
+~check Three rides cost $6$ dollars.
+= $c = 2r$
+?? 2*3==6
+(b) [3] Sam has $15$ dollars. Write and solve an inequality for the number of rides, and give the greatest number.
+~plan The cost cannot be more than the money.
+>> $2r \le 15$ || Cost stays within the money. || M1
+>> $r \le 7.5$ || Divide both sides by $2$. || A1
+>> $7$ rides || Only whole rides are sold. || A1
+~rule Multiplying by a positive number | divide by $2$
+~check Seven rides cost $14$ and eight cost $16$.
+= $7$
+?? 2*7<=15 and 2*8>15
