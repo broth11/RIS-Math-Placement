@@ -553,3 +553,8 @@ Inequality words | more than $>$, less than $<$, at least $\ge$, at most or no m
 Graphing an inequality | an open dot for $<$ or $>$, a filled dot for $\le$ or $\ge$, then shade the values that work | The dot shows whether the boundary is a solution and the shading shows the others.
 Counting a prism | a prism with an $n$-sided base has $n + 2$ faces, $3n$ edges and $2n$ vertices | There are two bases with $n$ sides each, joined by $n$ upright edges and $n$ side faces.
 Counting a pyramid | a pyramid with an $n$-sided base has $n + 1$ faces, $2n$ edges and $n + 1$ vertices | One base, plus one side face, one base edge and one slanting edge for each side, meeting at the apex.
+Statistical question | a question answered by collecting data that varies | If everyone would give the same single answer, there is nothing to collect or summarise.
+Median | the middle value of the ordered data, or halfway between the two middle values | Half the values lie on each side, so one extreme value barely moves it.
+Mode | the value that appears most often | It names the most common result, and there can be none or several.
+Range | largest value $-$ smallest value | It is the whole width covered by the data.
+Dot plot | one dot for each value, stacked above a number line | Column heights show how often each value occurs, so peaks, clusters and gaps are visible.

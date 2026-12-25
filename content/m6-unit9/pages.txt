@@ -1,0 +1,523 @@
+@@page 1 | Statistical questions | Recognising questions that have variable answers | | Statistical measures | C
+A statistical question is one you answer by collecting data that varies.
+@@mcq Recognise
+Which is a statistical question?
+* How tall are the students in my class? :: The heights differ from student to student.
+- How tall is our classroom door? :: One measurement answers it. ::: Chose a single fact.
+- How many days are in March? :: The answer is always $31$. ::: Chose a fixed fact.
+- What is the capital of Japan? :: There is one answer. ::: Chose general knowledge.
+~plan Look for a question whose answers vary across a group.
+>> Students have different heights || Data from many people would be needed.
+~rule Statistical question | heights in a class
+~check Asking ten classmates would give several different numbers.
+?? True
+@@mcq Not statistical
+Which question is not statistical?
+* How many pages are in this book? :: One book has one page count.
+- How long do grade $6$ students take to get to school? :: Travel times differ. ::: Missed the variety in travel.
+- How many pets do my classmates have? :: Classmates have different numbers. ::: Missed the variety in pets.
+- How much do apples at the market weigh? :: Apples differ in mass. ::: Missed the variety in apples.
+~plan Find the question with exactly one answer.
+>> The book has a single number of pages || Nothing varies.
+~rule Statistical question | one fixed answer
+~check Counting once settles it, with no data set.
+?? True
+@@mcq Why it works
+Kai asks, "How many siblings do students in my class have?" Why is this statistical?
+* The answers can differ from student to student. :: Variation is what makes it statistical.
+- The answer is a number. :: A single fact can be a number too. ::: Took any number as data.
+- Kai does not know the answer. :: Not knowing does not create variation. ::: Confused unknown with varying.
+- It is about a school. :: The topic does not matter. ::: Judged by topic.
+~plan Ask what makes the answers need collecting.
+>> Different students give different counts || The results form a data set.
+~rule Statistical question | siblings vary
+~check Some students have none and others several, so counts differ.
+?? True
+@@frq Basic | Decide
+Say whether each question is statistical and why.
+(a) [1] How many seconds do runners at our school take to run $400$ m?
+~plan Think about whether runners would differ.
+>> Yes, since runners take different times || Many answers are expected. || R1
+~rule Statistical question | running times
+~check A list of times would show a spread.
+= Yes
+?? True
+(b) [1] How old is our principal?
+~plan Ask whether there is more than one answer.
+>> No, since there is one age || A single fact answers it. || R1
+~rule Statistical question | a single fact
+~check One number settles it, so no data is collected.
+= No
+?? True
+@@frq On-level | Rewriting
+Ines asks, "How many books did I read last month?"
+(a) [1] Change it into a statistical question.
+~plan Ask about a group instead of one person.
+>> How many books did students in my class read last month? || A group gives many answers. || A1
+~rule Statistical question | a group
+~check Each classmate would report their own count.
+= A question about the class
+?? True
+(b) [1] Explain why your question is statistical.
+~plan Point to the variation.
+>> The counts differ between students || The answers vary. || R1
+~rule Statistical question | counts vary
+~check Two students rarely read exactly the same amount.
+= Answers vary
+?? True
+@@frq Advanced | A screen survey
+A class wants to study screen time.
+(a) [1] Write a statistical question about screen time.
+~plan Ask about many people and a measured amount.
+>> How many minutes do students in our grade spend on screens each day? || Students and days differ. || A1
+~rule Statistical question | minutes vary
+~check The question names a group and a unit of time.
+= A suitable question
+?? True
+(b) [2] Describe how to collect the data and why the answers will vary.
+~plan Name a method and a source of variation.
+>> Survey $30$ students, recording minutes for one day || Say who is asked and what is recorded. || A1
+>> People have different habits, homework and bedtimes || These cause the spread. || R1
+~rule Statistical question | collect and compare
+~check Thirty replies give thirty values to summarise.
+= A method and a reason
+?? True
+@@page 2 | Mean | Finding and using the mean | | Statistical measures | C
+The mean shares the total equally among all the values.
+@@mcq Mean
+What is the mean of $12, 15, 9, 20$?
+* $14$ :: The total $56$ shared among $4$ values.
+- $13.5$ :: That is the middle of the ordered list. ::: Found the median.
+- $56$ :: The total still needs sharing. ::: Gave the sum.
+- $11$ :: That is largest minus smallest. ::: Found the range.
+~plan Add the values and divide by how many there are.
+>> $\dfrac{12 + 15 + 9 + 20}{4} = 14$ || Four values share $56$.
+~rule Mean | four values
+~check Four lots of $14$ make $56$.
+?? (12+15+9+20)/4==14
+@@mcq Total
+The mean of $5$ numbers is $18$. What is their total?
+* $90$ :: Five shares of $18$.
+- $23$ :: A total is a product here. ::: Added.
+- $3.6$ :: The mean is already a share. ::: Divided.
+- $18$ :: That is one share only. ::: Took the mean as the total.
+~plan Undo the division used to find a mean.
+>> $18 \times 5 = 90$ || Multiply the mean by the count.
+~rule Mean | total is mean times count
+~check Sharing $90$ into five gives $18$.
+?? 18*5==90
+@@mcq Missing
+Four numbers have a mean of $10$. Three of them are $7$, $12$ and $9$. What is the fourth?
+* $12$ :: The total must be $40$.
+- $10$ :: The fourth need not equal the mean. ::: Repeated the mean.
+- $28$ :: That is the three known values together. ::: Gave the partial sum.
+- $9$ :: Check the total needed. ::: Guessed from the list.
+~plan Find the total first, then take away what is known.
+>> $4 \times 10 - (7 + 12 + 9) = 12$ || Needed total less known total.
+~rule Mean | total is $40$
+~check $7 + 12 + 9 + 12$ is $40$, and $40 \div 4 = 10$.
+?? 4*10-28==12
+@@frq Basic | Finding the mean
+Find the mean of $23, 27, 31, 19, 40$.
+(a) [2] Show the total.
+~plan Sum, then share by the count.
+>> $23 + 27 + 31 + 19 + 40 = 140$ || Total of all five. || M1
+>> $140 \div 5 = 28$ || Share equally. || A1
+~rule Mean | five values
+~check Five shares of $28$ return $140$.
+= $28$
+?? sum([23,27,31,19,40])/5==28
+@@frq On-level | Pages read
+The table shows pages read each day.
+
+| Day ¦ Mon ¦ Tue ¦ Wed ¦ Thu ¦ Fri
+| Pages ¦ 14 ¦ 22 ¦ 18 ¦ 30 ¦ 26
+(a) [2] Find the mean number of pages.
+~plan Add the five counts.
+>> $14 + 22 + 18 + 30 + 26 = 110$ || The week's total. || M1
+>> $110 \div 5 = 22$ pages || Divide by the five days. || A1
+~rule Mean | pages per day
+~check The differences from $22$ are $-8, 0, -4, 8, 4$ and add to zero.
+= $22$
+?? sum([14,22,18,30,26])/5==22
+(b) [1] On which days were more pages read than the mean?
+~plan Compare each day with the mean.
+>> Thursday and Friday || Only $30$ and $26$ pass $22$. || A1
+~rule Mean | compare with $22$
+~check Tuesday equals the mean, so it is not above.
+= Thursday, Friday
+?? True
+@@frq Advanced | Quiz target
+Rui has a mean of $16$ points on $4$ quizzes.
+(a) [1] What is the total of the four scores?
+~plan Mean times count.
+>> $4 \times 16 = 64$ || Four shares of the mean. || A1
+~rule Mean | total of four
+~check Sharing $64$ four ways gives $16$.
+= $64$
+?? 4*16==64
+(b) [2] What score on a fifth quiz raises the mean to $17$?
+~plan Find the new total needed.
+>> $5 \times 17 = 85$ || Total for five quizzes. || M1
+>> $85 - 64 = 21$ points || The extra that is needed. || A1
+~rule Mean | five quizzes
+~check Five quizzes totalling $85$ average $17$.
+= $21$
+?? (64+21)/5==17
+@@page 3 | Median and mode | Finding the median and the mode | | Statistical measures | C
+The median is the middle of the ordered data. The mode is the value that appears most often.
+@@mcq Median
+What is the median of $8, 3, 11, 6, 9$?
+* $8$ :: Ordered, the middle value is $8$.
+- $11$ :: Order the values before picking the middle. ::: Used the unordered middle.
+- $7.4$ :: That shares out the total. ::: Found the mean.
+- $6$ :: Check which value is in the middle. ::: Took the second value.
+~plan Put the values in order, then take the middle.
+>> $3, 6, 8, 9, 11$ || The third of five is the middle.
+~rule Median | five values
+~check Two values lie below $8$ and two above.
+?? sorted([8,3,11,6,9])[2]==8
+@@mcq Even count
+What is the median of $4, 7, 10, 15, 16, 20$?
+* $12.5$ :: Halfway between $10$ and $15$.
+- $10$ :: Both middle values count. ::: Used the lower middle.
+- $15$ :: Both middle values count here too. ::: Used the upper middle.
+- $12$ :: That shares all six values. ::: Found the mean.
+~plan With an even number of values, average the middle pair.
+>> $\dfrac{10 + 15}{2} = 12.5$ || Halfway between the third and fourth.
+~rule Median | six values
+~check Three values lie below $12.5$ and three above.
+?? (10+15)/2==12.5
+@@mcq Mode
+What is the mode of $5, 2, 9, 2, 7, 2, 9$?
+* $2$ :: It appears three times.
+- $9$ :: It appears only twice. ::: Picked the second most frequent.
+- $5$ :: That is a middle value. ::: Confused with the median.
+- $7$ :: It appears once. ::: Picked a large value.
+~plan Count how often each value appears.
+>> $2$ appears $3$ times || No other value appears so often.
+~rule Mode | counts
+~check The other counts are two, one and one.
+?? [5,2,9,2,7,2,9].count(2)==3
+@@frq Basic | Median and mode
+Use the data $12, 9, 15, 12, 18, 11, 12$.
+(a) [1] Find the median.
+~plan Order the list and take the middle.
+>> $9, 11, 12, 12, 12, 15, 18$, so the median is $12$ || The fourth of seven. || A1
+~rule Median | seven values
+~check Three values are on each side of the fourth.
+= $12$
+?? sorted([12,9,15,12,18,11,12])[3]==12
+(b) [1] Find the mode.
+~plan Look for the repeated value.
+>> $12$ appears three times || It is the most common. || A1
+~rule Mode | most common
+~check Every other number appears a single time.
+= $12$
+?? [12,9,15,12,18,11,12].count(12)==3
+@@frq On-level | Bag prices
+Six bags cost $14, 22, 16, 48, 18$ and $16$ dollars.
+(a) [2] Find the median price.
+~plan Order first; the count is even.
+>> $14, 16, 16, 18, 22, 48$ || Put the prices in order. || M1
+>> $\dfrac{16 + 18}{2} = 17$ dollars || Average the middle pair. || A1
+~rule Median | six prices
+~check Three prices are under $17$ and three over.
+= $17$
+?? (16+18)/2==17
+(b) [1] Find the mode.
+~plan Find the price that repeats.
+>> $16$ dollars || It is listed twice. || A1
+~rule Mode | repeated price
+~check No other price appears more than once.
+= $16$
+?? [14,22,16,48,18,16].count(16)==2
+@@frq Advanced | Daily tips
+A worker's tips over six days are $20, 22, 25, 23, 21$ and $90$ dollars.
+(a) [3] Find the mean and the median.
+~plan Share the total, then order the data.
+>> $\dfrac{20+22+25+23+21+90}{6} = 33.5$ || The six tips total $201$. || M1
+>> $20, 21, 22, 23, 25, 90$ || Order for the median. || M1
+>> Median $\dfrac{22 + 23}{2} = 22.5$, mean $33.5$ || Two middle values. || A1
+~rule Mean | against median
+~check The mean is above five of the six tips.
+= mean $33.5$, median $22.5$
+?? (201/6==33.5) and (22+23)/2==22.5
+(b) [1] Which better describes a usual day? Explain.
+~plan Think about the effect of the $90$.
+>> The median, since the $90$ pulls the mean up || One unusual value moves the mean. || R1
+~rule Outlier | the $90$
+~check Without the $90$ the mean is $22.2$, close to the median.
+= median
+?? abs(111/5-22.2)<1e-9
+@@page 4 | Spread: range, IQR and outliers | Range, quartiles, interquartile range and outliers | | Statistical measures | C
+Spread tells how far apart the values are.
+@@mcq Range
+What is the range of $15, 8, 23, 11, 19$?
+* $15$ :: $23 - 8$.
+- $23$ :: Take away the smallest. ::: Gave the maximum.
+- $31$ :: A range is a difference. ::: Added the extremes.
+- $4$ :: The list is not in order yet. ::: Used first and last.
+~plan Subtract the smallest value from the largest.
+>> $23 - 8 = 15$ || Largest less smallest.
+~rule Range | $23$ and $8$
+~check Starting at $8$ and adding $15$ reaches $23$.
+?? max(15,8,23,11,19)-min(15,8,23,11,19)==15
+@@mcq IQR
+A data set has $Q_1 = 12$ and $Q_3 = 27$. What is the interquartile range?
+* $15$ :: $27 - 12$.
+- $39$ :: A range is a difference. ::: Added the quartiles.
+- $27$ :: Take away $Q_1$. ::: Gave $Q_3$.
+- $19.5$ :: That is halfway between them. ::: Averaged.
+~plan Take the lower quartile from the upper one.
+>> $27 - 12 = 15$ || The middle half covers this width.
+~rule Interquartile range | $Q_3 = 27$, $Q_1 = 12$
+~check Twelve plus fifteen returns twenty seven.
+?? 27-12==15
+@@mcq Outlier
+Which value is an outlier in $31, 34, 33, 35, 32, 68$?
+* $68$ :: It lies far from the others.
+- $31$ :: It sits with the group. ::: Chose the smallest.
+- $35$ :: It is close to the rest. ::: Chose the top of the group.
+- $33$ :: It is in the middle. ::: Chose a centre value.
+~plan Look for a value far from the cluster.
+>> $68$ is over $30$ above the next value || The others lie between $31$ and $35$.
+~rule Outlier | $68$
+~check Removing $68$ leaves a group only $4$ wide.
+?? 68-35>30
+@@frq Basic | Range and quartiles
+Use the ordered data $6, 9, 13, 14, 18, 21, 25$.
+(a) [1] Find the range.
+~plan Largest minus smallest.
+>> $25 - 6 = 19$ || Extremes of the list. || A1
+~rule Range | $25$ and $6$
+~check Six plus nineteen is twenty five.
+= $19$
+?? 25-6==19
+(b) [2] Find the interquartile range.
+~plan Split at the median and find the middle of each half.
+>> $Q_1 = 9$ and $Q_3 = 21$ || Middles of $6, 9, 13$ and $18, 21, 25$. || M1
+>> $21 - 9 = 12$ || Upper less lower quartile. || A1
+~rule Interquartile range | quartiles $9$, $21$
+~check The IQR is less than the range of $19$, as it must be.
+= $12$
+?? 21-9==12
+@@frq On-level | Test minutes
+The minutes eight students spent are $44, 50, 39, 47, 53, 41, 56$ and $45$.
+(a) [2] Find the median and the quartiles.
+~plan Order the data and split it into halves.
+>> $39, 41, 44, 45, 47, 50, 53, 56$, median $46$ || Halfway between $45$ and $47$. || M1
+>> $Q_1 = 42.5$, $Q_3 = 51.5$ || Let $Q_1$ and $Q_3$ be the middles of each group of four. || A1
+~rule Median | then quartiles
+~check The four values below $46$ have middle pair $41$ and $44$.
+= $46$, $42.5$, $51.5$
+?? (41+44)/2==42.5 and (50+53)/2==51.5
+(b) [1] Find the interquartile range.
+~plan Subtract the quartiles.
+>> $51.5 - 42.5 = 9$ minutes || Width of the middle half. || A1
+~rule Interquartile range | quartiles $42.5$, $51.5$
+~check It is much smaller than the range of $17$.
+= $9$
+?? 51.5-42.5==9
+@@frq Advanced | A hot day
+The highest temperatures on seven days are $18, 19, 21, 22, 23, 24$ and $41$ degrees.
+(a) [2] Find the range with and without the value $41$.
+~plan Do the subtraction twice.
+>> $41 - 18 = 23$ || Range with every day. || A1
+>> $24 - 18 = 6$ || Range without the unusual day. || A1
+~rule Range | with and without
+~check The single hot day adds $17$ to the range.
+= $23$ and $6$
+?? 41-18==23 and 24-18==6
+(b) [2] Find the interquartile range of all seven values and say why it is less affected.
+~plan Quartiles ignore the ends.
+>> $Q_3 - Q_1 = 24 - 19 = 5$ || Quartiles of the seven values. || M1
+>> It uses the middle half, so one extreme value barely matters || The $41$ lies outside the box. || R1
+~rule Interquartile range | ignores extremes
+~check Changing $41$ to $30$ would leave the IQR at $5$.
+= $5$
+?? 24-19==5
+@@page 5 | Mean absolute deviation | Calculating and interpreting the mean absolute deviation | | Statistical measures | C
+The mean absolute deviation is the typical distance of a value from the mean.
+@@mcq MAD
+What is the mean absolute deviation of $4, 6, 8, 10$?
+* $2$ :: Distances $3, 1, 1, 3$ average $2$.
+- $0$ :: Distances are never negative. ::: Added signed differences.
+- $6$ :: That is the range. ::: Found the range.
+- $8$ :: Divide the total distance by $4$. ::: Gave the total distance.
+~plan Find the mean, then average the distances from it.
+>> $\dfrac{3 + 1 + 1 + 3}{4} = 2$ || The mean is $7$.
+~rule Mean absolute deviation | mean $7$
+~check Two of the values are $1$ away and two are $3$ away.
+?? (3+1+1+3)/4==2
+@@mcq Compare
+Team A has a mean absolute deviation of $1.2$ points and Team B has $4.5$ points. Which scores more consistently?
+* Team A :: A smaller spread means steadier scores.
+- Team B :: A larger deviation means more spread. ::: Read a bigger number as better.
+- Both the same :: The values differ. ::: Ignored the sizes.
+- It cannot be told :: The deviations answer this. ::: Thought the means were needed.
+~plan Think about what a small distance from the mean means.
+>> $1.2 < 4.5$ || Team A stays closer to its mean.
+~rule Mean absolute deviation | smaller is steadier
+~check Scores within about a point of the mean are very regular.
+?? 1.2<4.5
+@@mcq Distance
+The mean of a data set is $20$. How far is the value $14$ from the mean?
+* $6$ :: The gap from $14$ to $20$.
+- $-6$ :: A distance is not negative. ::: Kept the sign.
+- $34$ :: A distance is a difference. ::: Added.
+- $14$ :: That is the value itself. ::: Gave the value.
+~plan A distance is the size of the difference.
+>> $|14 - 20| = 6$ || Count from $14$ up to $20$.
+~rule Mean absolute deviation | one distance
+~check Six more than $14$ is the mean.
+?? abs(14-20)==6
+@@frq Basic | A first deviation
+Use the data $10, 12, 14, 16, 18$.
+(a) [1] Find the mean.
+~plan Add and divide.
+>> $70 \div 5 = 14$ || The five values total $70$. || A1
+~rule Mean | evenly spaced
+~check The middle value of an even spacing is the mean.
+= $14$
+?? sum([10,12,14,16,18])/5==14
+(b) [2] Find the mean absolute deviation.
+~plan Average the distances from $14$.
+>> $4, 2, 0, 2, 4$ || Distance of each value. || M1
+>> $12 \div 5 = 2.4$ || Average those distances. || A1
+~rule Mean absolute deviation | five distances
+~check The distances total $12$, shared among five.
+= $2.4$
+?? (4+2+0+2+4)/5==2.4
+@@frq On-level | Plant heights
+Five plants have heights $21, 25, 22, 28$ and $24$ cm.
+(a) [1] Find the mean height.
+~plan Total over count.
+>> $120 \div 5 = 24$ cm || Total of the five heights. || A1
+~rule Mean | plant heights
+~check Heights above and below $24$ balance out.
+= $24$
+?? sum([21,25,22,28,24])/5==24
+(b) [2] Find the mean absolute deviation.
+~plan Take each distance, then average.
+>> $3, 1, 2, 4, 0$ || Distances from $24$. || M1
+>> $10 \div 5 = 2$ cm || Mean distance. || A1
+~rule Mean absolute deviation | heights
+~check A typical plant is $2$ cm from the mean.
+= $2$
+?? (3+1+2+4+0)/5==2
+@@frq Advanced | Two buses
+Waiting times in minutes for two buses are: A: $5, 6, 7, 6$. B: $2, 10, 3, 9$.
+(a) [2] Show that the means are equal.
+~plan Work out both totals.
+>> A: $24 \div 4 = 6$ || First bus. || M1
+>> B: $24 \div 4 = 6$, so the means match || Second bus. || R1
+~rule Mean | two sets
+~check Both lists total $24$.
+= $6$ each
+?? sum([5,6,7,6])/4==sum([2,10,3,9])/4==6
+(b) [3] Find both mean absolute deviations and say which bus is more reliable.
+~plan Spread decides reliability.
+>> A: $\dfrac{1+0+1+0}{4} = 0.5$ || Distances from $6$ for A. || M1
+>> B: $\dfrac{4+4+3+3}{4} = 3.5$ || Distances from $6$ for B. || M1
+>> A, since its waits stay closer to the mean || Smaller deviation. || R1
+~rule Mean absolute deviation | compare
+~check Bus A never differs from $6$ by more than $1$.
+= A
+?? (1+0+1+0)/4==0.5 and (4+4+3+3)/4==3.5
+@@page 6 | Dot plots | Reading dot plots: clusters, peaks and gaps | | Statistical measures | C
+A dot plot shows each value as a dot. A cluster is a bunch of dots, a peak is the tallest column and a gap has no dots.
+@@mcq Peak
+The dot plot shows hours of sleep. Where is the peak?
+
+[[geo auto | seg -0.6,0 10.2,0 | seg 0,-0.18 0,0.18 | name 0,-0.75 2 | seg 1.2,-0.18 1.2,0.18 | name 1.2,-0.75 3 | seg 2.4,-0.18 2.4,0.18 | name 2.4,-0.75 4 | seg 3.6,-0.18 3.6,0.18 | name 3.6,-0.75 5 | seg 4.8,-0.18 4.8,0.18 | name 4.8,-0.75 6 | seg 6,-0.18 6,0.18 | name 6,-0.75 7 | seg 7.2,-0.18 7.2,0.18 | name 7.2,-0.75 8 | seg 8.4,-0.18 8.4,0.18 | name 8.4,-0.75 9 | seg 9.6,-0.18 9.6,0.18 | name 9.6,-0.75 10 | dot 1.2,0.6 | dot 2.4,0.6 | dot 2.4,1.25 | dot 3.6,0.6 | dot 3.6,1.25 | dot 3.6,1.9 | dot 3.6,2.55 | dot 4.8,0.6 | dot 4.8,1.25 | dot 8.4,0.6]]
+* $5$ :: The column at $5$ is the tallest.
+- $9$ :: It has one dot. ::: Chose the largest value.
+- $4$ :: It has two dots. ::: Chose the second column.
+- $10$ :: No dots are there. ::: Read the axis end.
+~plan Find the tallest column.
+>> $5$ has four dots || No other value has more.
+~rule Dot plot | tallest column
+~check The other columns hold two or one.
+?? [3,4,4,5,5,5,5,6,6,9].count(5)==4
+@@mcq Count
+How many values are shown?
+
+[[geo auto | seg -0.6,0 10.2,0 | seg 0,-0.18 0,0.18 | name 0,-0.75 2 | seg 1.2,-0.18 1.2,0.18 | name 1.2,-0.75 3 | seg 2.4,-0.18 2.4,0.18 | name 2.4,-0.75 4 | seg 3.6,-0.18 3.6,0.18 | name 3.6,-0.75 5 | seg 4.8,-0.18 4.8,0.18 | name 4.8,-0.75 6 | seg 6,-0.18 6,0.18 | name 6,-0.75 7 | seg 7.2,-0.18 7.2,0.18 | name 7.2,-0.75 8 | seg 8.4,-0.18 8.4,0.18 | name 8.4,-0.75 9 | seg 9.6,-0.18 9.6,0.18 | name 9.6,-0.75 10 | dot 1.2,0.6 | dot 2.4,0.6 | dot 2.4,1.25 | dot 3.6,0.6 | dot 3.6,1.25 | dot 3.6,1.9 | dot 3.6,2.55 | dot 4.8,0.6 | dot 4.8,1.25 | dot 8.4,0.6]]
+* $10$ :: Each dot is one value.
+- $5$ :: That counts the different numbers used. ::: Counted columns.
+- $4$ :: That is only the tallest column. ::: Counted the peak.
+- $9$ :: That is the largest value. ::: Read the maximum.
+~plan Count every dot.
+>> $1 + 2 + 4 + 2 + 1 = 10$ || Dots column by column.
+~rule Dot plot | one dot each value
+~check The columns give one, two, four, two and one.
+?? 1+2+4+2+1==10
+@@mcq Gap
+Which describes a gap in the data?
+
+[[geo auto | seg -0.6,0 10.2,0 | seg 0,-0.18 0,0.18 | name 0,-0.75 2 | seg 1.2,-0.18 1.2,0.18 | name 1.2,-0.75 3 | seg 2.4,-0.18 2.4,0.18 | name 2.4,-0.75 4 | seg 3.6,-0.18 3.6,0.18 | name 3.6,-0.75 5 | seg 4.8,-0.18 4.8,0.18 | name 4.8,-0.75 6 | seg 6,-0.18 6,0.18 | name 6,-0.75 7 | seg 7.2,-0.18 7.2,0.18 | name 7.2,-0.75 8 | seg 8.4,-0.18 8.4,0.18 | name 8.4,-0.75 9 | seg 9.6,-0.18 9.6,0.18 | name 9.6,-0.75 10 | dot 1.2,0.6 | dot 2.4,0.6 | dot 2.4,1.25 | dot 3.6,0.6 | dot 3.6,1.25 | dot 3.6,1.9 | dot 3.6,2.55 | dot 4.8,0.6 | dot 4.8,1.25 | dot 8.4,0.6]]
+* No values at $7$ and $8$ :: Nothing lies between $6$ and $9$.
+- No values at $5$ :: There are four dots at $5$. ::: Confused gap with peak.
+- No values at $4$ :: There are two dots at $4$. ::: Misread a column.
+- No values at $3$ :: There is one dot at $3$. ::: Missed a single dot.
+~plan Look for empty positions between dots.
+>> $7$ and $8$ have no dots || The data jumps from $6$ to $9$.
+~rule Dot plot | empty stretch
+~check The dot at $9$ sits apart from the others.
+?? 7 not in [3,4,4,5,5,5,5,6,6,9]
+@@frq Basic | Reading a plot
+The dot plot shows the number of pets in some homes.
+
+[[geo auto | seg -0.6,0 6.6,0 | seg 0,-0.18 0,0.18 | name 0,-0.75 0 | seg 1.2,-0.18 1.2,0.18 | name 1.2,-0.75 1 | seg 2.4,-0.18 2.4,0.18 | name 2.4,-0.75 2 | seg 3.6,-0.18 3.6,0.18 | name 3.6,-0.75 3 | seg 4.8,-0.18 4.8,0.18 | name 4.8,-0.75 4 | seg 6,-0.18 6,0.18 | name 6,-0.75 5 | dot 0,0.6 | dot 0,1.25 | dot 1.2,0.6 | dot 1.2,1.25 | dot 1.2,1.9 | dot 2.4,0.6 | dot 2.4,1.25 | dot 3.6,0.6 | dot 6,0.6]]
+(a) [1] How many homes are shown?
+~plan One dot stands for one home.
+>> $2 + 3 + 2 + 1 + 1 = 9$ || Add the column heights. || A1
+~rule Dot plot | count dots
+~check Nine dots are visible in total.
+= $9$
+?? 2+3+2+1+1==9
+(b) [1] What is the peak?
+~plan The tallest column.
+>> $1$ pet || Three homes have one pet. || A1
+~rule Dot plot | the peak
+~check No other column has three dots.
+= $1$
+?? [0,0,1,1,1,2,2,3,5].count(1)==3
+@@frq On-level | Making a plot
+The goals scored in ten games are $2, 1, 3, 2, 2, 6, 1, 2, 3, 7$.
+(a) [2] Draw a dot plot of the data.
+~plan Mark a scale, then stack a dot for each game.
+>> Count: $1$ twice, $2$ four times, $3$ twice, $6$ once, $7$ once || Tally before drawing. || M1
+>> [[geo auto | seg -0.6,0 10.2,0 | seg 0,-0.18 0,0.18 | name 0,-0.75 0 | seg 1.2,-0.18 1.2,0.18 | name 1.2,-0.75 1 | seg 2.4,-0.18 2.4,0.18 | name 2.4,-0.75 2 | seg 3.6,-0.18 3.6,0.18 | name 3.6,-0.75 3 | seg 4.8,-0.18 4.8,0.18 | name 4.8,-0.75 4 | seg 6,-0.18 6,0.18 | name 6,-0.75 5 | seg 7.2,-0.18 7.2,0.18 | name 7.2,-0.75 6 | seg 8.4,-0.18 8.4,0.18 | name 8.4,-0.75 7 | seg 9.6,-0.18 9.6,0.18 | name 9.6,-0.75 8 | dot 1.2,0.6 | dot 1.2,1.25 | dot 2.4,0.6 | dot 2.4,1.25 | dot 2.4,1.9 | dot 2.4,2.55 | dot 3.6,0.6 | dot 3.6,1.25 | dot 7.2,0.6 | dot 8.4,0.6 | name 4.8,-1.7 goals]] || One dot for each game. || A1
+~rule Dot plot | stack by value
+~check The columns hold ten dots in all.
+= Dot plot as shown
+?? 2+4+2+1+1==10
+(b) [1] Describe a cluster and a gap.
+~plan Find where dots bunch and where they are missing.
+>> Cluster from $1$ to $3$, gap at $4$ and $5$ || No games had those scores. || A1
+~rule Dot plot | cluster and gap
+~check Eight of the ten games lie in the cluster.
+= cluster $1$ to $3$, gap $4$, $5$
+?? [2,1,3,2,2,6,1,2,3,7].count(4)==0
+@@frq Advanced | Describing data
+The dot plot shows the number of minutes a train was late.
+
+[[geo auto | seg -0.6,0 12.6,0 | seg 0,-0.18 0,0.18 | name 0,-0.75 0 | seg 1.2,-0.18 1.2,0.18 | name 1.2,-0.75 1 | seg 2.4,-0.18 2.4,0.18 | name 2.4,-0.75 2 | seg 3.6,-0.18 3.6,0.18 | name 3.6,-0.75 3 | seg 4.8,-0.18 4.8,0.18 | name 4.8,-0.75 4 | seg 6,-0.18 6,0.18 | name 6,-0.75 5 | seg 7.2,-0.18 7.2,0.18 | name 7.2,-0.75 6 | seg 8.4,-0.18 8.4,0.18 | name 8.4,-0.75 7 | seg 9.6,-0.18 9.6,0.18 | name 9.6,-0.75 8 | seg 10.8,-0.18 10.8,0.18 | name 10.8,-0.75 9 | seg 12,-0.18 12,0.18 | name 12,-0.75 10 | dot 0,0.6 | dot 1.2,0.6 | dot 1.2,1.25 | dot 2.4,0.6 | dot 2.4,1.25 | dot 2.4,1.9 | dot 3.6,0.6 | dot 3.6,1.25 | dot 4.8,0.6 | dot 12,0.6]]
+(a) [2] Find the median and the range.
+~plan Read the values in order from the plot.
+>> $10 - 0 = 10$ || Largest less smallest. || A1
+>> $0,1,1,2,2,2,3,3,4,10$, median $2$ || Both middle values are $2$. || A1
+~rule Median | read from a plot
+~check Five values are on each side of the middle pair.
+= median $2$, range $10$
+?? sorted([0,1,1,2,2,2,3,3,4,10])[4]==2 and 10-0==10
+(b) [2] Describe the shape, including anything unusual.
+~plan Mention cluster, gap and outlier.
+>> The data clusters from $0$ to $4$ || Nine of the ten dots. || A1
+>> There is a gap from $5$ to $9$ and an outlier at $10$ || One train was far later. || A1
+~rule Outlier | the dot at $10$
+~check Without that dot the range would be only $4$.
+= cluster, gap, outlier at $10$
+?? 10-4>4

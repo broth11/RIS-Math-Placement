@@ -1,0 +1,171 @@
+@@mcq 1 | Question
+Which question would need data that varies?
+* How long do students in my school sleep? :: Sleep times differ between students.
+- How many sides has a square? :: The answer is always four. ::: Chose a fixed fact.
+- What year did the school open? :: One fact answers it. ::: Chose a date.
+- Who is the class teacher? :: There is one name. ::: Chose a name.
+~plan Find the question that has many different answers.
+>> Sleep differs from student to student || A list of times would result.
+~rule Statistical question | sleep times
+~check Ten students would likely report different hours.
+?? True
+@@mcq 2 | Mean
+What is the mean of $8, 13, 6, 17, 11$?
+* $11$ :: The total $55$ shared five ways.
+- $55$ :: The total still needs sharing. ::: Gave the sum.
+- $6$ :: That is the smallest value. ::: Gave the minimum.
+- $13.75$ :: Share by the number of values, five. ::: Divided by four.
+~plan Add the five numbers, then share.
+>> $55 \div 5 = 11$ || Five values total $55$.
+~rule Mean | five numbers
+~check The gaps from $11$ are $-3, 2, -5, 6, 0$ and sum to zero.
+?? sum([8,13,6,17,11])/5==11
+@@mcq 3 | Median
+What is the median of $21, 17, 30, 25$?
+* $23$ :: Middle pair $21$ and $25$.
+- $23.25$ :: That shares all four. ::: Found the mean.
+- $23.5$ :: Order before choosing the middle. ::: Used unordered middles.
+- $21$ :: Both middle values count. ::: Used one middle.
+~plan Order the values, then average the middle two.
+>> $17, 21, 25, 30$, so $\dfrac{21 + 25}{2} = 23$ || Even number of values.
+~rule Median | four values
+~check Two values are below $23$ and two above.
+?? (21+25)/2==23
+@@mcq 4 | IQR
+The lower quartile is $35$ and the upper quartile is $52$. What is the IQR?
+* $17$ :: $52 - 35$.
+- $87$ :: Subtract the quartiles. ::: Added.
+- $43.5$ :: That is halfway. ::: Averaged.
+- $52$ :: Take away the lower one. ::: Gave $Q_3$.
+~plan Subtract the smaller quartile from the larger.
+>> $52 - 35 = 17$ || Width of the middle half.
+~rule Interquartile range | $52$ and $35$
+~check Adding $17$ to $35$ gives $52$.
+?? 52-35==17
+@@mcq 5 | Deviation
+What is the mean absolute deviation of $5, 9, 7, 7$?
+* $1$ :: Distances $2, 2, 0, 0$ average $1$.
+- $4$ :: The distances still need averaging. ::: Gave the total distance.
+- $0$ :: Distances ignore sign. ::: Used signed differences.
+- $7$ :: That is the mean. ::: Gave the mean.
+~plan Find the mean, then average the gaps to it.
+>> $\dfrac{2 + 2 + 0 + 0}{4} = 1$ || The mean is $7$.
+~rule Mean absolute deviation | mean $7$
+~check Two values sit on the mean and two are $2$ away.
+?? (2+2+0+0)/4==1
+@@mcq 6 | Plot
+Which value is the outlier?
+
+[[geo auto | seg -0.6,0 10.2,0 | seg 0,-0.18 0,0.18 | name 0,-0.75 0 | seg 1.2,-0.18 1.2,0.18 | name 1.2,-0.75 1 | seg 2.4,-0.18 2.4,0.18 | name 2.4,-0.75 2 | seg 3.6,-0.18 3.6,0.18 | name 3.6,-0.75 3 | seg 4.8,-0.18 4.8,0.18 | name 4.8,-0.75 4 | seg 6,-0.18 6,0.18 | name 6,-0.75 5 | seg 7.2,-0.18 7.2,0.18 | name 7.2,-0.75 6 | seg 8.4,-0.18 8.4,0.18 | name 8.4,-0.75 7 | seg 9.6,-0.18 9.6,0.18 | name 9.6,-0.75 8 | dot 1.2,0.6 | dot 2.4,0.6 | dot 2.4,1.25 | dot 3.6,0.6 | dot 3.6,1.25 | dot 3.6,1.9 | dot 4.8,0.6 | dot 8.4,0.6]]
+* $7$ :: It sits alone past a gap.
+- $3$ :: That is the peak. ::: Chose the peak.
+- $1$ :: It joins the cluster. ::: Chose the smallest.
+- $8$ :: No dot is there. ::: Read the axis end.
+~plan Look for a dot far from the rest.
+>> The dot at $7$ is separated by a gap || No values at $5$ or $6$.
+~rule Outlier | dot at $7$
+~check The other seven dots lie between $1$ and $4$.
+?? 7-4>2
+@@frq 1 | On-level | A question
+Maya asks about the number of hours students in her year read each week.
+(a) [2] Write it as a statistical question and explain why it is one.
+~plan State a group and point to variation.
+>> How many hours do students in our year read each week? || The question names a group. || A1
+>> Students read different amounts || The answers vary. || R1
+~rule Statistical question | hours vary
+~check A table of replies would have many values.
+= A question with variation
+?? True
+@@frq 2 | On-level | Goals
+A player scores $3, 0, 2, 5, 4, 4$ goals in six games.
+(a) [2] Find the mean.
+~plan Total over six.
+>> $3+0+2+5+4+4 = 18$ || Goals in all games. || M1
+>> $18 \div 6 = 3$ || Share by the six games. || A1
+~rule Mean | goals per game
+~check Six games of $3$ goals total $18$.
+= $3$
+?? sum([3,0,2,5,4,4])/6==3
+@@frq 3 | On-level | Times
+Times in minutes are $33, 28, 35, 28, 40, 31, 28$.
+(a) [3] Find the median and mode.
+~plan Order the data first.
+>> $28, 28, 28, 31, 33, 35, 40$ || Put the times in order. || M1
+>> Median $31$ || The fourth of seven. || A1
+>> Mode $28$ || It appears three times. || A1
+~rule Median | and mode
+~check Three times are on each side of $31$.
+= median $31$, mode $28$
+?? sorted([33,28,35,28,40,31,28])[3]==31
+@@frq 4 | On-level | Spread
+Use $5, 8, 10, 12, 17, 19, 24, 30$.
+(a) [3] Find the range and the IQR.
+~plan Split the ordered data into halves.
+>> $30 - 5 = 25$ || Range first. || A1
+>> $Q_1 = 9$, $Q_3 = 21.5$ || Middles of each half. || M1
+>> $21.5 - 9 = 12.5$ || Upper less lower. || A1
+~rule Interquartile range | halves of four
+~check The middle half of the data is half as wide as the range.
+= range $25$, IQR $12.5$
+?? (8+10)/2==9 and (19+24)/2==21.5
+@@frq 5 | On-level | Deviation
+Use $30, 34, 38, 42$.
+(a) [3] Find the mean absolute deviation.
+~plan Mean first, then distances.
+>> Mean $= 144 \div 4 = 36$ || Share the total. || M1
+>> Distances $6, 2, 2, 6$ || Gaps from $36$. || M1
+>> $16 \div 4 = 4$ || Average gap. || A1
+~rule Mean absolute deviation | four values
+~check Two values are near the mean and two farther off.
+= $4$
+?? (6+2+2+6)/4==4
+@@frq 6 | On-level | A plot
+The dot plot shows ages of children at a club.
+
+[[geo auto | seg -0.6,0 10.2,0 | seg 0,-0.18 0,0.18 | name 0,-0.75 5 | seg 1.2,-0.18 1.2,0.18 | name 1.2,-0.75 6 | seg 2.4,-0.18 2.4,0.18 | name 2.4,-0.75 7 | seg 3.6,-0.18 3.6,0.18 | name 3.6,-0.75 8 | seg 4.8,-0.18 4.8,0.18 | name 4.8,-0.75 9 | seg 6,-0.18 6,0.18 | name 6,-0.75 10 | seg 7.2,-0.18 7.2,0.18 | name 7.2,-0.75 11 | seg 8.4,-0.18 8.4,0.18 | name 8.4,-0.75 12 | seg 9.6,-0.18 9.6,0.18 | name 9.6,-0.75 13 | dot 1.2,0.6 | dot 2.4,0.6 | dot 2.4,1.25 | dot 3.6,0.6 | dot 3.6,1.25 | dot 3.6,1.9 | dot 4.8,0.6 | dot 4.8,1.25 | dot 8.4,0.6]]
+(a) [2] State the peak and the number of children.
+~plan Count dots and find the tallest column.
+>> Peak at $8$ || Three children are $8$. || A1
+>> $9$ children || One dot each. || A1
+~rule Dot plot | peak and count
+~check The column heights $1, 2, 3, 2, 1$ total nine.
+= $8$, $9$
+?? 1+2+3+2+1==9
+@@frq 2,3 | Multistage | Rainfall
+Monthly rainfall in cm for five months was $4, 9, 5, 6, 21$.
+(a) [3] Find the mean and median.
+~plan Compare two centres.
+>> $45 \div 5 = 9$ || Mean of the five months. || M1
+>> $4, 5, 6, 9, 21$, median $6$ || Order for the middle. || M1
+>> mean $9$, median $6$ || State both. || A1
+~rule Mean | and median
+~check Four of the five months are $9$ or less.
+= mean $9$, median $6$
+?? sum([4,9,5,6,21])/5==9
+(b) [1] Which is more typical? Explain.
+~plan Look at the unusual month.
+>> The median, because $21$ raises the mean || One wet month pulls the mean. || R1
+~rule Outlier | the wet month
+~check Removing $21$ drops the mean to $6$.
+= median
+?? sum([4,9,5,6])/4==6
+@@frq 4,6 | Multistage | Lengths
+The lengths of some leaves in cm are shown.
+
+[[geo auto | seg -0.6,0 12.6,0 | seg 0,-0.18 0,0.18 | name 0,-0.75 3 | seg 1.2,-0.18 1.2,0.18 | name 1.2,-0.75 4 | seg 2.4,-0.18 2.4,0.18 | name 2.4,-0.75 5 | seg 3.6,-0.18 3.6,0.18 | name 3.6,-0.75 6 | seg 4.8,-0.18 4.8,0.18 | name 4.8,-0.75 7 | seg 6,-0.18 6,0.18 | name 6,-0.75 8 | seg 7.2,-0.18 7.2,0.18 | name 7.2,-0.75 9 | seg 8.4,-0.18 8.4,0.18 | name 8.4,-0.75 10 | seg 9.6,-0.18 9.6,0.18 | name 9.6,-0.75 11 | seg 10.8,-0.18 10.8,0.18 | name 10.8,-0.75 12 | seg 12,-0.18 12,0.18 | name 12,-0.75 13 | dot 1.2,0.6 | dot 2.4,0.6 | dot 2.4,1.25 | dot 3.6,0.6 | dot 3.6,1.25 | dot 3.6,1.9 | dot 4.8,0.6 | dot 4.8,1.25 | dot 6,0.6 | dot 10.8,0.6]]
+(a) [2] Find the range and the peak.
+~plan Read the plot.
+>> $12 - 4 = 8$ cm || Extremes on the plot. || A1
+>> Peak at $6$ cm || Tallest column. || A1
+~rule Range | from a plot
+~check The dots run from $4$ to $12$.
+= $8$, $6$
+?? 12-4==8
+(b) [2] Find the IQR and describe a gap.
+~plan Order the values from the dots.
+>> Quartiles $5$ and $7$, IQR $2$ || Take the middle of each half. || M1
+>> Gap from $9$ to $11$ || No leaves there. || A1
+~rule Interquartile range | leaf lengths
+~check The middle half is only $2$ cm wide.
+= IQR $2$, gap $9$ to $11$
+?? 7-5==2

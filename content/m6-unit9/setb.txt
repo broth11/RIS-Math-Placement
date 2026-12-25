@@ -1,0 +1,170 @@
+@@mcq 1 | Not statistical
+Which of these is not a statistical question?
+* How many keys are on this piano? :: The piano has a fixed number.
+- How heavy are the school bags in my class? :: Masses vary. ::: Missed the variation.
+- How many texts do students send each day? :: Counts vary. ::: Missed the variation.
+- How long are the fish in the pond? :: Lengths vary. ::: Missed the variation.
+~plan Find the question with one fixed answer.
+>> One piano has one number of keys || No data set is needed.
+~rule Statistical question | one value
+~check A single count settles it.
+?? True
+@@mcq 2 | Total
+The mean score of $6$ players is $7$. What did they score altogether?
+* $42$ :: Six shares of $7$.
+- $13$ :: Multiply, do not add. ::: Added.
+- $7$ :: That is one share. ::: Gave the mean.
+- $1.2$ :: A total is larger than the mean. ::: Divided.
+~plan A total is the mean times the number of values.
+>> $6 \times 7 = 42$ || Undo the sharing.
+~rule Mean | six players
+~check Sharing $42$ among six gives $7$.
+?? 6*7==42
+@@mcq 3 | Mode
+What is the mode of $14, 19, 14, 23, 19, 14$?
+* $14$ :: It appears three times.
+- $19$ :: It appears twice. ::: Second most common.
+- $23$ :: It appears once. ::: Largest value.
+- $16.5$ :: That is the median. ::: Confused with median.
+~plan Count each value.
+>> $14$ occurs three times || More often than any other.
+~rule Mode | tally
+~check The counts are three, two and one.
+?? [14,19,14,23,19,14].count(14)==3
+@@mcq 4 | Range
+A set of values has smallest $-4$ and range $15$. What is the largest?
+* $11$ :: $-4 + 15$.
+- $19$ :: The smallest is below zero. ::: Ignored the sign.
+- $-19$ :: Add the range to the smallest. ::: Subtracted.
+- $15$ :: That is the range. ::: Gave the range.
+~plan The largest is the smallest plus the range.
+>> $-4 + 15 = 11$ || Step up from the bottom.
+~rule Range | working back
+~check From $-4$ to $11$ is $15$.
+?? -4+15==11
+@@mcq 5 | Spread
+Data set P has mean absolute deviation $0.8$ and Q has $3.1$. Which statement is true?
+* Values in Q are more spread out :: A larger deviation means more spread.
+- Q has the larger mean :: Deviation does not give the mean. ::: Mixed up mean and spread.
+- P has more values :: Deviation does not count values. ::: Mixed up count and spread.
+- Values in P are more spread out :: A smaller deviation means less spread. ::: Reversed.
+~plan Compare what each number measures.
+>> $3.1 > 0.8$ || Q's values sit further from their mean.
+~rule Mean absolute deviation | bigger means wider
+~check A typical Q value is about $3$ from its mean.
+?? 3.1>0.8
+@@mcq 6 | Plot
+Which value is the mode?
+
+[[geo auto | seg -0.6,0 10.2,0 | seg 0,-0.18 0,0.18 | name 0,-0.75 9 | seg 1.2,-0.18 1.2,0.18 | name 1.2,-0.75 10 | seg 2.4,-0.18 2.4,0.18 | name 2.4,-0.75 11 | seg 3.6,-0.18 3.6,0.18 | name 3.6,-0.75 12 | seg 4.8,-0.18 4.8,0.18 | name 4.8,-0.75 13 | seg 6,-0.18 6,0.18 | name 6,-0.75 14 | seg 7.2,-0.18 7.2,0.18 | name 7.2,-0.75 15 | seg 8.4,-0.18 8.4,0.18 | name 8.4,-0.75 16 | seg 9.6,-0.18 9.6,0.18 | name 9.6,-0.75 17 | dot 1.2,0.6 | dot 2.4,0.6 | dot 2.4,1.25 | dot 2.4,1.9 | dot 3.6,0.6 | dot 3.6,1.25 | dot 4.8,0.6 | dot 8.4,0.6]]
+* $11$ :: Three dots sit at $11$.
+- $16$ :: It is far out but single. ::: Chose the outlier.
+- $12$ :: It has two dots. ::: Chose the next column.
+- $13$ :: It has one dot. ::: Chose a later value.
+~plan Find the tallest column of dots.
+>> $11$ has three dots || More than any other.
+~rule Dot plot | the mode
+~check The other columns are shorter.
+?? [10,11,11,11,12,12,13,16].count(11)==3
+@@frq 1 | On-level | Rewrite
+Ben asks, "How far did I walk today?"
+(a) [2] Rewrite it as a statistical question and give a reason.
+~plan Ask about a group.
+>> How far do students in our class walk each day? || Many people, so many distances. || A1
+>> Walking distances differ || The data varies. || R1
+~rule Statistical question | distances vary
+~check Replies would range from short to long.
+= A class question
+?? True
+@@frq 2 | On-level | A missing score
+A mean of $25$ is needed from four scores. Three are $22, 27$ and $24$.
+(a) [2] Find the fourth score.
+~plan Work from the needed total.
+>> $4 \times 25 = 100$ || Total needed. || M1
+>> $100 - 73 = 27$ || Take away the known scores. || A1
+~rule Mean | missing value
+~check The four scores add to $100$.
+= $27$
+?? 4*25-(22+27+24)==27
+@@frq 3 | On-level | Ages
+Ages are $12, 15, 11, 12, 18, 13$.
+(a) [3] Find the median and mode.
+~plan Order the ages.
+>> $11, 12, 12, 13, 15, 18$ || Youngest to oldest. || M1
+>> Median $12.5$ || Halfway between $12$ and $13$. || A1
+>> Mode $12$ || It appears twice. || A1
+~rule Median | and mode
+~check Three ages are below $12.5$.
+= median $12.5$, mode $12$
+?? (12+13)/2==12.5
+@@frq 4 | On-level | An unusual value
+The dot plot shows points scored in some games.
+
+[[geo auto | seg -0.6,0 17.4,0 | seg 0,-0.18 0,0.18 | name 0,-0.75 7 | seg 1.2,-0.18 1.2,0.18 | name 1.2,-0.75 8 | seg 2.4,-0.18 2.4,0.18 | name 2.4,-0.75 9 | seg 3.6,-0.18 3.6,0.18 | name 3.6,-0.75 10 | seg 4.8,-0.18 4.8,0.18 | name 4.8,-0.75 11 | seg 6,-0.18 6,0.18 | name 6,-0.75 12 | seg 7.2,-0.18 7.2,0.18 | name 7.2,-0.75 13 | seg 8.4,-0.18 8.4,0.18 | name 8.4,-0.75 14 | seg 9.6,-0.18 9.6,0.18 | name 9.6,-0.75 15 | seg 10.8,-0.18 10.8,0.18 | name 10.8,-0.75 16 | seg 12,-0.18 12,0.18 | name 12,-0.75 17 | seg 13.2,-0.18 13.2,0.18 | name 13.2,-0.75 18 | seg 14.4,-0.18 14.4,0.18 | name 14.4,-0.75 19 | seg 15.6,-0.18 15.6,0.18 | name 15.6,-0.75 20 | seg 16.8,-0.18 16.8,0.18 | name 16.8,-0.75 21 | dot 1.2,0.6 | dot 2.4,0.6 | dot 2.4,1.25 | dot 3.6,0.6 | dot 3.6,1.25 | dot 4.8,0.6 | dot 6,0.6 | dot 15.6,0.6]]
+(a) [3] Find the outlier and the range without it.
+~plan Identify the far dot first.
+>> $20$ || It is far from the rest. || A1
+>> $12 - 8$ || Extremes of the other values. || M1
+>> $4$ || Much smaller than $12$. || A1
+~rule Outlier | the far dot
+~check Including it, the range would be $12$.
+= $20$, $4$
+?? 12-8==4
+@@frq 5 | On-level | Scores
+Use $2, 4, 9, 9$.
+(a) [3] Find the mean absolute deviation.
+~plan Mean first, then distances.
+>> Mean $= 24 \div 4 = 6$ || Share the total. || M1
+>> Distances $4, 2, 3, 3$ || Gaps from $6$. || M1
+>> $12 \div 4 = 3$ || Average gap. || A1
+~rule Mean absolute deviation | uneven gaps
+~check The two nines are $3$ above and the others below.
+= $3$
+?? (4+2+3+3)/4==3
+@@frq 6 | On-level | A table
+The values are $15, 16, 16, 17, 17, 17, 18, 20$.
+(a) [2] Make a dot plot and name the peak.
+~plan Stack one dot for each value.
+>> [[geo auto | seg -0.6,0 9,0 | seg 0,-0.18 0,0.18 | name 0,-0.75 14 | seg 1.2,-0.18 1.2,0.18 | name 1.2,-0.75 15 | seg 2.4,-0.18 2.4,0.18 | name 2.4,-0.75 16 | seg 3.6,-0.18 3.6,0.18 | name 3.6,-0.75 17 | seg 4.8,-0.18 4.8,0.18 | name 4.8,-0.75 18 | seg 6,-0.18 6,0.18 | name 6,-0.75 19 | seg 7.2,-0.18 7.2,0.18 | name 7.2,-0.75 20 | seg 8.4,-0.18 8.4,0.18 | name 8.4,-0.75 21 | dot 1.2,0.6 | dot 2.4,0.6 | dot 2.4,1.25 | dot 3.6,0.6 | dot 3.6,1.25 | dot 3.6,1.9 | dot 4.8,0.6 | dot 7.2,0.6]] || Eight dots. || M1
+>> Peak at $17$ || The tallest column. || A1
+~rule Dot plot | build and read
+~check The column heights are $1, 2, 3, 1, 1$.
+= $17$
+?? [15,16,16,17,17,17,18,20].count(17)==3
+@@frq 2,5 | Multistage | Two groups
+Group X scored $7, 8, 9$. Group Y scored $2, 8, 14$.
+(a) [2] Find each mean.
+~plan Total over three.
+>> X: $24 \div 3 = 8$ || First group. || A1
+>> Y: $24 \div 3 = 8$ || Second group. || A1
+~rule Mean | equal centres
+~check Both totals are $24$.
+= $8$, $8$
+?? (7+8+9)/3==8 and (2+8+14)/3==8
+(b) [3] Find each mean absolute deviation and compare.
+~plan Measure spread from the mean.
+>> X: $\dfrac{1+0+1}{3} = \dfrac23$ || Distances from $8$. || M1
+>> Y: $\dfrac{6+0+6}{3} = 4$ || Distances from $8$. || M1
+>> Y is much more spread out || Larger typical distance. || R1
+~rule Mean absolute deviation | two groups
+~check Equal means can hide very different spread.
+= $\dfrac23$, $4$; Y wider
+?? (6+0+6)/3==4
+@@frq 3,4 | Multistage | Heights
+Plant heights in cm are $6, 8, 9, 11, 12, 14, 30$.
+(a) [2] Find the median and IQR.
+~plan Use halves of the ordered list.
+>> Median $11$ || The fourth of seven. || A1
+>> $14 - 8 = 6$ cm || Quartiles $8$ and $14$. || A1
+~rule Interquartile range | seven values
+~check The box from $8$ to $14$ contains the middle.
+= $11$, $6$
+?? 14-8==6
+(b) [2] Is the mean or median a better centre? Explain.
+~plan Consider the tallest plant.
+>> The median || The $30$ cm plant raises the mean. || A1
+>> Mean $= 90 \div 7$, above $12$ || Five of seven plants are below it. || R1
+~rule Outlier | the $30$ cm plant
+~check Without $30$, the mean would be $10$.
+= median
+?? sum([6,8,9,11,12,14])/6==10
