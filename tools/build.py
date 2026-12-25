@@ -8,6 +8,8 @@ ROOT = Path(__file__).resolve().parent.parent
 errors = []
 # id used in links and saved progress: (folder in content/, number shown, title)
 UNITS = {
+    # Unit 0: skills to have ready, shared by the IB, AP and Math 10 Accelerated courses (docs/js/app.js picks each course's pages).
+    "z0": ("unit0", 0, "Accuracy, Calculator Use and Notation"),
     "u1": ("unit1", 1, "Solving Equations and Inequalities"),
     "u2": ("unit2", 2, "Solving Quadratic, Root and Exponential Equations"),
     "u3": ("unit3", 3, "Function Modeling and Regression"),
@@ -296,7 +298,8 @@ def pages(unit):
         lv = [q["level"] for q in p["qs"] if q["type"] == "frq"]
         # AP Precalculus pages have two On-level FRQs and five MCQs; every other course has one and at most four.
         apc = unit.startswith("p")
-        if lv != (["Basic", "On-level", "On-level", "Advanced"] if apc else ["Basic", "On-level", "Advanced"]): err(f"page {p['n']}", f"FRQ levels are {lv}")
+        want = ["Basic", "On-level", "On-level", "Advanced"] if apc else ["On-level", "Advanced"] if unit == "z0" else ["Basic", "On-level", "Advanced"]
+        if lv != want: err(f"page {p['n']}", f"FRQ levels are {lv}")
         mc = sum(q["type"] == "mcq" for q in p["qs"])
         if mc != 5 if apc else mc > 4: err(f"page {p['n']}", f"{mc} MCQs")
         for b in p["blocks"]:

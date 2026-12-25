@@ -406,3 +406,20 @@ Positive argument | $\log_b X$ is defined only when $X > 0$ | No power of a posi
 Equal logarithms | if $\log_b M = \log_b N$ with $M, N > 0$, then $M = N$ | A logarithm never repeats a value, so equal outputs come from equal inputs.
 Logarithmic model | $y = a + b\ln x$, with $b > 0$ for slowing growth | It rises by the same amount each time $x$ is multiplied by the same factor.
 Semi-log plot | if $y = ab^x$ with $a > 0$, then $\log y = \log a + x\log b$ is a line in $x$ | The product and power laws turn repeated multiplication into repeated addition.
+
+# Unit 0: accuracy, calculator use and notation
+Decimal places | keep that many digits after the point, and round up when the next digit is $5$ or more | A next digit of $5$ or more means the number is at least halfway to the next value.
+Exact and approximate | $=$ joins two equal values; $\approx$ joins a value and a rounded one | A rounded decimal differs a little from the exact number, so calling them equal is not true.
+Accuracy of a final answer | give the exact value, or round to the accuracy the question or exam asks for | Too few figures lose information, and the exam marks the answer against a set accuracy.
+Rounding to suit the context | items that must cover an amount round up; items that fit inside it round down | A part of a bus, a can or a ticket cannot be bought, so the situation decides the direction.
+Calculator notation | $a\text{E}n$ on a screen means $a \times 10^n$ | The calculator has no room for a raised power, so E stands for "times ten to the power".
+Keep unrounded values | store a value and use every digit until the final answer | A small rounding error grows when the number is multiplied or raised to a power.
+Radian and degree mode | use radian mode for angles in radians and degree mode for angles in degrees | The calculator reads the same number as a different angle in each mode: $\sin 30$ is $\sin$ of $30$ radians or of $30^\circ$.
+Viewing window | choose $x$ values that cover the inputs and $y$ values that cover the outputs you need | The screen shows only the part of the graph inside the window, so features outside it are invisible.
+Equation solver form | enter $ax^2 + bx + c = 0$, or $ax + by = c$, with every term in its place | The solver reads each box as one coefficient, so a term on the wrong side changes the equation.
+Showing the setup | write the equation, function or formula in math notation, then the value | An examiner cannot see the screen, and key presses are not mathematics.
+Union and intersection | $A \cup B$ is in $A$ or $B$ or both; $A \cap B$ is in both | On a number line the union covers everything shaded, and the intersection covers only the overlap.
+Bounds of a rounded value | if $x$ rounds to $r$ in steps of $u$, then $r - \dfrac{u}{2} \le x < r + \dfrac{u}{2}$ | Every value nearer to $r$ than to the next step rounds to $r$, and a halfway value rounds up.
+Sign from a graph | $f(x) > 0$ where the graph is above the $x$-axis, and $f(x) < 0$ where it is below | The height of a point is the value of $f$ there.
+Area of a circle | $A = \pi r^2$, where $r$ is the radius | Cutting a circle into thin slices and fitting them together makes almost a rectangle $r$ high and $\pi r$ long.
+Area from two sides and an angle | $\text{Area} = \dfrac12 ab\sin C$, where $C$ is the angle between sides $a$ and $b$ | The height of the triangle is $b\sin C$, so this is half of base times height.

@@ -24,18 +24,25 @@ const COURSES = {
     later: ['Exponential and Logarithmic Functions', 'Non-Right Triangle Trigonometry', 'Circular Functions', 'Sets, Venn Diagrams and Probability']},
   'ib-maa-sl': {name: 'IB MAA SL', based: 'Math 10 Regular', units: ['t1', 't2', 't3', 't4'], first: 5,
     later: ['Exponential and Logarithmic Functions', 'Non-Right Triangle Trigonometry', 'Circular Functions', 'Sets, Venn Diagrams and Probability']},
+  'ap-statistics': {name: 'AP Statistics', units: [], first: 1, later: []},
   'ap-calculus': {name: 'AP Calculus AB or BC', based: 'AP Precalculus', units: ['p1', 'p2'], first: 2,
     later: ['Trigonometric and Polar Functions', 'More Topics on the Placement Test']},
 };
+// Unit 0 is one set of pages; each course sees the ones it needs. Pages 3, 19 and 20 are the three versions of final-answer accuracy.
+const without = (...out) => [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18].filter(n => !out.includes(n));
+const AP = without(2, 3, 12).concat(19);
+const UNIT0 = {'math-10-accelerated': without(), 'ib-mai-sl': without(8), 'ib-mai-hl': without(), 'ib-maa-sl': without(), 'ib-maa-hl': without(),
+  'ap-precalculus': AP, 'ap-calculus': AP, 'ap-statistics': [1, 4, 5, 6, 7, 13, 14, 20]};
+Object.keys(UNIT0).forEach(c => COURSES[c].units.unshift('z0'));
 const CLASSES = ['math-9-regular', 'math-9-accelerated', 'math-10-regular', 'math-10-accelerated', 'ap-precalculus',
-  'ap-calculus', 'AP Statistics', 'ib-mai-sl', 'ib-mai-hl', 'ib-maa-sl', 'ib-maa-hl'];
+  'ap-calculus', 'ap-statistics', 'ib-mai-sl', 'ib-mai-hl', 'ib-maa-sl', 'ib-maa-hl'];
 
 const pagesIn = u => Object.fromEntries(u.pages.map(p => [p.n, p]));
 // A unit as one course sees it. Pages are renumbered (no) when some are left out; p.n stays fixed for links.
 const views = {};
 function view(c, id) {
   return views[c + id] ||= (() => {
-    const only = COURSES[c].only || (() => true), u = window.UNITS[id], no = COURSES[c].borrowed?.[id];
+    const only = id === 'z0' ? p => UNIT0[c].includes(p.n) : COURSES[c].only || (() => true), u = window.UNITS[id], no = COURSES[c].borrowed?.[id];
     const pages = u.pages.filter(p => only(p, id)).map((p, i) => ({...p, no: i + 1})), has = new Set(pages.map(p => p.n));
     const keep = L => L.filter(q => q.pages.every(n => has.has(n)));
     return {...u, pages, no: no || u.no, set: no ? [] : keep(u.set), setb: no ? undefined : u.setb && keep(u.setb), sp: 'set', key: COURSES[c].only ? `${id}@${c}` : id};
@@ -152,7 +159,7 @@ const count = p => doneIn(p.qs);
 function home() {
   app.innerHTML = `${top()}<main class="wrap"><h1>Which class do you want to enter?</h1>
   <p class="lede">Pick a class to see the skills it builds on, then practice them with full solutions.</p>
-  <div class="classes">${CLASSES.map(c => COURSES[c] ? `<a class="cls" href="#${c}"><b>${COURSES[c].name}</b><span>Based on ${COURSES[c].based}</span></a>` : `<div class="cls"><b>${c}</b><span>Coming later</span></div>`).join('')}</div></main>`;
+  <div class="classes">${CLASSES.map(c => COURSES[c] ? `<a class="cls" href="#${c}"><b>${COURSES[c].name}</b><span>${COURSES[c].based ? `Based on ${COURSES[c].based}` : 'Unit 0 skills'}</span></a>` : `<div class="cls"><b>${c}</b><span>Coming later</span></div>`).join('')}</div></main>`;
 }
 
 /* ---------- course pages: course, unit and skill dropdowns in the top bar, with the page below ---------- */
@@ -230,7 +237,7 @@ function course() {
   const next = all.find(([, p]) => count(p) < p.qs.length), begun = all.some(([, p]) => count(p));
   const pane = shell('overview'), lessons = all.some(([, p]) => p.blocks.length), later = laterUnits(C);
   pane.innerHTML = `<div class="wrap"><h1>Entering ${c.name}</h1>
-  <p class="lede">This practice is based on ${c.based}. Choose a unit, then a skill. Each skill builds on earlier ones, so work in order if the topic is new to you.${lessons ? '' : ' These units have practice questions with full solutions. Lessons will come later.'}</p>
+  <p class="lede">${c.based ? `This practice is based on ${c.based}.` : 'These are skills to have ready before the course starts.'} Choose a unit, then a skill. Each skill builds on earlier ones, so work in order if the topic is new to you.${lessons ? '' : ' These units have practice questions with full solutions. Lessons will come later.'}</p>
   ${c.note ? `<p class="uses">${c.note}</p>` : ''}
   ${next ? `<p><a class="btn primary" href="${to(next[0], 'p' + next[1].n)}">${begun ? 'Continue' : 'Start'}: ${inline(next[1].title)}</a></p>` : ''}
   <h2>Units and skills</h2><div class="map">${us.map(u => { const qs = [...u.pages.flatMap(p => p.qs), ...tests(u).flatMap(t => t[2])]; return `<section class="mu"><h3><b>Unit ${unitNo(u)}</b>${u.title}<small>${doneIn(qs)} of ${qs.length} questions done</small></h3>${skillLinks(C, u.id)}</section>`; }).join('')}${later ? `<section class="mu">${later}</section>` : ''}</div></div>`;

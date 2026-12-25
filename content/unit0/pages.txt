@@ -1,0 +1,1275 @@
+@@page 1 | Decimal places | 1 | | Rounding and accuracy | NC
+Round a number to a given number of decimal places.
+@@mcq Key idea
+Round $7.0496$ to $2$ decimal places.
+* $7.05$ :: The third decimal is $9$, so round up.
+- $7.04$ :: Look at the third decimal. ::: Cut the number off without looking at the next digit.
+- $7.0$ :: That has only one decimal place. ::: Rounded to $1$ decimal place.
+- $7.1$ :: Only look at the digit after the second decimal. ::: Rounded step by step from the right.
+~plan Two decimal places are wanted, so the third decimal decides whether the second one goes up.
+>> $7.04|96$ || Mark the cut after the second decimal and read the next digit, $9$.
+>> $7.05$ || Round the second decimal up.
+~rule Decimal places | two places, next digit $9$
+~check $7.0496$ is closer to $7.05$ than to $7.04$.
+@@mcq Common mistake
+Which number does **not** round to $3.27$ to $2$ decimal places?
+* $3.2751$ :: Its third decimal is $5$, so it rounds to $3.28$.
+- $3.265$ :: Its third decimal is $5$, so it rounds up to $3.27$. ::: Thought a $5$ rounds down.
+- $3.2699$ :: The $9$ rounds $3.26$ up to $3.27$. ::: Looked only at the first two decimals.
+- $3.2749$ :: The third decimal is $4$, so it stays $3.27$. ::: Rounded the $9$ first, then the $4$.
+~plan Round each option once, using only its third decimal.
+>> $3.265 \to 3.27$ and $3.2699 \to 3.27$ || Round the first two options. Their third decimals are $5$ and $9$.
+>> $3.2749 \to 3.27$ and $3.2751 \to 3.28$ || Round the other two. Their third decimals are $4$ and $5$.
+~rule Decimal places | two places
+~check The numbers that round to $3.27$ run from $3.265$ up to, but not including, $3.275$.
+@@frq On-level | Keep the zeros
+A calculator shows $0.06997$.
+(a) [2] Write the number correct to $2$ and to $3$ decimal places.
+~plan Each accuracy is a separate rounding of the original number.
+>> $0.06|997 \approx 0.07$ || Cut after the second decimal. The next digit is $9$. || A1
+>> $0.069|97 \approx 0.070$ || Cut after the third decimal and round up. || A1
+~rule Decimal places | two places, then three
+~check Both results are within $0.0001$ of $0.07$.
+= $0.07$ and $0.070$
+?? round(0.06997,2)==0.07 and round(0.06997,3)==0.07
+(b) [1] Write the number correct to $4$ decimal places.
+~plan Count four digits after the point and look at the fifth.
+>> $0.0699|7 \approx 0.0700$ || Round the fourth decimal up, which carries into the third. || A1
+~rule Decimal places | four places, next digit $7$
+~check The answer has exactly four digits after the point.
+= $0.0700$
+?? round(0.06997,4)==0.07
+@@frq Advanced | What the zeros say
+A length is $2.400$ m, correct to $3$ decimal places.
+(a) [1] Explain why writing $2.4$ m does not show the same accuracy.
+~plan The number of digits after the point tells the reader how finely the length was rounded.
+>> $2.4$ shows only $1$ decimal place, but $2.400$ shows that the next two digits are known to be $0$ after rounding. || Compare the decimal places. || R1
+~rule Decimal places | three places against one
+~check A length such as $2.43$ m rounds to $2.4$ but not to $2.400$.
+= $2.4$ only promises the accuracy of $1$ decimal place
+?? round(2.43,1)==2.4 and round(2.43,3)!=2.4
+(b) [1] Find the smallest length that rounds to $2.400$ m to $3$ decimal places.
+~plan Go half of one step of $0.001$ below the rounded value.
+>> $2.400 - 0.0005 = 2.3995$ || Subtract half a step. || A1
+~rule Bounds of a rounded value | $r = 2.400$, $u = 0.001$
+~check $2.3995$ has a fourth decimal of $5$, so it rounds up to $2.400$.
+= $2.3995$ m
+?? abs(2.400-0.0005-2.3995)<1e-9
+@@page 2 | Significant figures | 2 | 1 | Rounding and accuracy | NC
+Round a number to a given number of significant figures.
+@@mcq Key idea
+Round $0.030482$ to $3$ significant figures.
+* $0.0305$ :: Count from the $3$: the digits are $3$, $0$, $4$, and the next digit is $8$.
+- $0.030$ :: That is $2$ significant figures. ::: Counted $3$ decimal places.
+- $0.0304$ :: Look at the digit after the third figure. ::: Cut off without rounding.
+- $0.03048$ :: That is $4$ significant figures. ::: Counted one figure too many.
+~plan Zeros in front do not count, so start counting at the first digit that is not zero.
+>> $0.0304|82$ || Count three figures from the $3$ and read the next digit, $8$.
+>> $0.0305$ || Round the third figure up.
+~rule Significant figures
+~check $0.0305$ has the three figures $3$, $0$ and $5$.
+@@mcq Common mistake
+Round $58962$ to $3$ significant figures.
+* $59000$ :: The $9$ rounds up and the size of the number stays the same.
+- $58900$ :: The next digit is $6$, so round up. ::: Cut off without rounding.
+- $590$ :: The number must stay about $59000$. ::: Dropped the zeros that hold the place value.
+- $589$ :: The number must stay about $59000$. ::: Kept three digits and threw away the rest.
+~plan Round at the third figure, then fill the later places with zeros so the size does not change.
+>> $589|62$ || Mark the cut after the third figure. The next digit is $6$.
+>> $59000$ || Round $589$ up to $590$ and fill the two remaining places with zeros.
+~rule Significant figures
+~check $59000$ is only $38$ away from $58962$.
+@@frq On-level | Three numbers
+Write each number correct to $3$ significant figures.
+(a) [1] $14.0449$
+~plan Count three figures from the first digit, including zeros that sit between or after figures.
+>> $14.0|449 \approx 14.0$ || Cut after the third figure. The next digit is $4$. || A1
+~rule Significant figures
+~check $14.0$ keeps the zero, so it shows three figures.
+= $14.0$
+?? float(f'{14.0449:.3g}')==14.0
+(b) [1] $0.0059963$
+~plan Start counting at the $5$, not at the zeros in front.
+>> $0.00599|63 \approx 0.00600$ || Round up, which turns $599$ into $600$. || A1
+~rule Significant figures
+~check The two zeros at the end are the second and third figures.
+= $0.00600$
+?? float(f'{0.0059963:.3g}')==0.006
+(c) [1] $208516$
+~plan A large number keeps its size, so replace the later digits with zeros.
+>> $208|516 \approx 209000$ || Round the third figure up and fill with zeros. || A1
+~rule Significant figures
+~check $209000$ is within $500$ of $208516$.
+= $209000$
+?? float(f'{208516:.3g}')==209000
+@@frq Advanced | Figures or places
+A calculator shows $0.0073951$.
+(a) [1] Write the number correct to $3$ significant figures.
+~plan Count figures from the $7$.
+>> $0.00739|51 \approx 0.00740$ || Round the third figure up. || A1
+~rule Significant figures
+~check The answer shows the three figures $7$, $4$ and $0$.
+= $0.00740$
+?? float(f'{0.0073951:.3g}')==0.0074
+(b) [1] Write the number correct to $3$ decimal places.
+~plan Count places from the decimal point, not from the first figure.
+>> $0.007|3951 \approx 0.007$ || Cut after the third decimal. The next digit is $3$. || A1
+~rule Decimal places | three places
+~check Only one figure, the $7$, is left.
+= $0.007$
+?? round(0.0073951,3)==0.007
+(c) [2] Which of the two rounded values is closer to the calculator value? Explain why.
+~plan Compare how far each rounded value is from the number on the screen.
+>> $0.00740 - 0.0073951 = 0.0000049$ and $0.0073951 - 0.007 = 0.0003951$ || Subtract to find each gap. || M1
+>> $0.00740$ is closer, because $3$ decimal places leaves only one significant figure of this small number. || State the choice and the reason. || R1
+~rule Significant figures
+~check The first gap is about $80$ times smaller.
+= $0.00740$, which keeps three figures
+?? abs(0.0074-0.0073951)<abs(0.007-0.0073951)
+@@page 3 | Accuracy in IB answers | 3 | 1, 2 | Rounding and accuracy | C
+Give a final answer exactly, or to $3$ significant figures.
+@@mcq Key idea
+An IB question does not state an accuracy. A calculator shows $23.48651$. Which final answer is best?
+* $23.5$ :: This is $3$ significant figures.
+- $23$ :: This is only $2$ significant figures. ::: Rounded to the nearest whole number.
+- $23.4$ :: Round, do not cut. ::: Cut off after the third figure.
+- $23.487$ :: This is more than IB asks for. ::: Used $3$ decimal places, which is the AP rule.
+~plan With no accuracy stated, IB expects three significant figures.
+>> $23.4|8651$ || Count three figures and read the next digit, $8$.
+>> $23.5$ || Round the third figure up.
+~rule Accuracy of a final answer | three significant figures
+~check $23.5$ has three figures.
+@@mcq First step
+A square has sides of $5$ cm. The question asks for the **exact** length of its diagonal. Which answer is correct?
+* $5\sqrt2$ cm :: A surd form is exact.
+- $7.07$ cm :: This is rounded. ::: Gave $3$ significant figures when exact was asked.
+- $7.0710678$ cm :: Any decimal here is rounded. ::: Thought more digits make a value exact.
+- $25$ cm :: Take the square root of the sum. ::: Added the squares and stopped.
+~plan "Exact" means no rounded decimals, so leave the square root in the answer.
+>> $d^2 = 5^2 + 5^2 = 50$, where $d$ is the diagonal in cm. || Apply the theorem to half of the square.
+~rule Pythagorean theorem | $a = 5$, $b = 5$
+>> $d = \sqrt{50} = 5\sqrt2$ || Take the positive root and simplify it.
+>> [[geo auto | poly 0,0 5,0 5,5 0,5 | seg 0,0 5,5 | side 0,0 5,0 5 cm | side 5,0 5,5 5 cm | name 2,3 d]] || The diagonal d is a hypotenuse.
+~check Squaring the answer gives $25 \times 2 = 50$, the sum of the two squares.
+@@frq On-level | Two forms of one answer
+Solve $x^2 = 12$ for $x > 0$.
+(a) [1] Give the exact value of $x$.
+~plan Undo the square and keep the root form.
+>> $x = \sqrt{12} = 2\sqrt3$ || Take the positive square root. || A1
+~rule Solving with even powers
+~check Square it: $(2\sqrt3)^2 = 4 \times 3 = 12$, the number in the equation.
+= $2\sqrt3$
+?? simplify((2*sqrt(3))**2-12)==0
+(b) [1] Give $x$ correct to $3$ significant figures.
+~plan Evaluate the exact value once and round at the end.
+>> $x = 3.4641\ldots \approx 3.46$ || Evaluate and round to three figures. || A1
+~rule Accuracy of a final answer | three significant figures
+~check Squaring the rounded value gives $11.97$, just under $12$ as rounding down predicts.
+= $3.46$
+?? near(sqrt(12),3.46)
+@@frq Advanced | Area of a circle
+A circle has radius $4.5$ cm.
+(a) [2] Find its exact area.
+~plan Keep $\pi$ as a symbol so that nothing is rounded.
+>> $\text{Area} = \pi(4.5)^2$ || Put the radius into the area formula. || M1
+~rule Area of a circle | $r = 4.5$
+>> $\text{Area} = 20.25\pi$ || Square the radius. || A1
+~check $4.5^2$ lies between $16$ and $25$.
+= $20.25\pi$ cm$^2$
+?? abs(4.5**2-20.25)<1e-12
+(b) [1] Give the area correct to $3$ significant figures.
+~plan Multiply by the stored value of $\pi$, then round.
+>> $20.25\pi = 63.617\ldots \approx 63.6$ || Evaluate and round. || A1
+~rule Accuracy of a final answer | three significant figures
+~check $20 \times 3.14 = 62.8$, so about $64$ is sensible.
+= $63.6$ cm$^2$
+?? near(20.25*pi,63.6)
+(c) [1] A student writes "$20.25\pi = 63.6$". Correct the statement.
+~plan Ask whether the two sides are really equal.
+>> $20.25\pi \approx 63.6$, because $63.6$ is a rounded value. || Replace the equals sign. || R1
+~rule Exact and approximate
+~check $20.25\pi = 63.617\ldots$, which is not $63.6$.
+= $20.25\pi \approx 63.6$
+?? N(20.25*pi)!=63.6
+@@page 19 | Accuracy in AP answers | 3 | 1 | Rounding and accuracy | C
+Give a final answer exactly, or correct to $3$ decimal places.
+@@mcq Common mistake
+An AP question does not state an accuracy. A calculator shows $5.26381$. Which final answer is **not** accurate enough?
+* $5.26$ :: It has only $2$ decimal places.
+- $5.264$ :: This has the $3$ places AP asks for. ::: Thought a rounded last digit is wrong.
+- $5.2638$ :: Extra correct places are accurate. ::: Thought more places are not allowed.
+- $5.26381$ :: This is the screen value. ::: Thought the answer must be rounded.
+~plan AP expects a value that is correct to three decimal places, so count the places in each option.
+>> $5.264$, $5.2638$ and $5.26381$ are each correct to at least $3$ places. || Check the options with three or more places.
+>> $5.26$ has only $2$ places. || Identify the short one.
+~rule Accuracy of a final answer | three decimal places
+~check $5.26$ differs from $5.26381$ by $0.004$, more than half of $0.001$.
+@@mcq Key idea
+A calculator shows $7.41853$. Which is correct to $3$ decimal places?
+* $7.419$ :: The fourth decimal is $5$, so round up.
+- $7.418$ :: Look at the fourth decimal. ::: Cut off without rounding.
+- $7.42$ :: That is $2$ places. ::: Rounded to hundredths.
+- $7.41$ :: That is $2$ places, and cut off. ::: Cut off after two places.
+~plan The fourth decimal decides the third.
+>> $7.418|53$ || Cut after the third decimal and read the next digit, $5$.
+>> $7.419$ || Round the third decimal up.
+~rule Decimal places | three places
+~check $7.41853$ is closer to $7.419$ than to $7.418$.
+@@frq On-level | Exact and decimal
+Solve $x^2 = 12$ for $x > 0$.
+(a) [1] Give the exact value of $x$.
+~plan Undo the square and leave the root in the answer.
+>> $x = \sqrt{12} = 2\sqrt3$ || Take the positive square root. || A1
+~rule Solving with even powers
+~check Put it back into the equation: $4 \times 3 = 12$.
+= $2\sqrt3$
+?? simplify((2*sqrt(3))**2-12)==0
+(b) [1] Give $x$ correct to $3$ decimal places.
+~plan Evaluate the exact value and round once.
+>> $x = 3.46410\ldots \approx 3.464$ || Evaluate and round. || A1
+~rule Accuracy of a final answer | three decimal places
+~check $3.464^2 = 11.999\ldots$, very close to $12$.
+= $3.464$
+?? abs(sqrt(12)-3.464)<0.0005
+@@frq Advanced | Area of a circle
+A circle has radius $4.5$ cm.
+(a) [2] Find its exact area.
+~plan An exact area keeps $\pi$ as a symbol.
+>> $\text{Area} = \pi(4.5)^2$ || Put the radius into the area formula. || M1
+~rule Area of a circle | $r = 4.5$
+>> $\text{Area} = 20.25\pi$ || Square the radius. || A1
+~check $4.5^2$ is between $4^2$ and $5^2$.
+= $20.25\pi$ cm$^2$
+?? abs(4.5**2-20.25)<1e-12
+(b) [1] Give the area correct to $3$ decimal places.
+~plan Use the calculator value of $\pi$ and round only at the end.
+>> $20.25\pi = 63.61725\ldots \approx 63.617$ || Evaluate and round. || A1
+~rule Accuracy of a final answer | three decimal places
+~check Using $3.14$ for $\pi$ gives $63.585$, close but not close enough.
+= $63.617$ cm$^2$
+?? abs(20.25*pi-63.617)<0.0005
+(c) [1] A student writes "$20.25\pi = 63.617$". Correct the statement.
+~plan An equals sign claims the two values are the same.
+>> $20.25\pi \approx 63.617$, because $63.617$ is rounded. || Replace the equals sign. || R1
+~rule Exact and approximate
+~check The next digits, $25\ldots$, were dropped.
+= $20.25\pi \approx 63.617$
+?? N(20.25*pi)!=63.617
+@@page 20 | Accuracy of probabilities | 3 | 1 | Rounding and accuracy | C
+Give probabilities and proportions correct to $4$ decimal places.
+@@mcq Key idea
+A calculator shows a probability of $0.0668072$. Which is correct to $4$ decimal places?
+* $0.0668$ :: The fifth decimal is $0$, so the fourth stays.
+- $0.07$ :: That is only $2$ places. ::: Rounded much too early.
+- $0.067$ :: That is $3$ places. ::: Kept only two digits after the zero.
+- $0.668$ :: The zero after the point must stay. ::: Moved the decimal point.
+~plan Count four places after the point, including the zero.
+>> $0.0668|072$ || Cut after the fourth decimal and read the next digit, $0$.
+>> $0.0668$ || Keep the fourth decimal.
+~rule Decimal places | four places
+~check $0.0668$ is about $6.7\%$, the same size as the screen value.
+@@mcq First step
+Which is $\dfrac{7}{24}$ correct to $4$ decimal places?
+* $0.2917$ :: $\dfrac{7}{24} = 0.29166\ldots$, so round up.
+- $0.2916$ :: The fifth decimal is $6$. ::: Cut off the repeating decimal.
+- $0.29$ :: That is $2$ places. ::: Rounded to hundredths.
+- $0.3$ :: That is $1$ place. ::: Rounded to tenths.
+~plan Divide first, then round once at the fourth decimal.
+>> $\dfrac{7}{24} = 0.291666\ldots$ || Divide $7$ by $24$.
+>> $0.2917$ || Round the fourth decimal up.
+~rule Decimal places | four places
+~check Multiply back: $0.2917 \times 24$ is $7$ to within $0.001$.
+@@frq On-level | A sample proportion
+In a sample, $17$ of $60$ students walk to school.
+(a) [2] Find the sample proportion, correct to $4$ decimal places.
+~plan A proportion is the part divided by the whole.
+>> $\dfrac{17}{60}$ || Divide the number who walk by the sample size. || M1
+>> $\dfrac{17}{60} = 0.28333\ldots \approx 0.2833$ || Round at the fourth decimal. || A1
+~rule Decimal places | four places
+~check The sample size times $0.2833$ returns almost exactly $17$ walkers.
+= $0.2833$
+?? abs(Rational(17,60)-0.2833)<5e-5
+(b) [1] Write the proportion as a percent, correct to $2$ decimal places.
+~plan Multiply the unrounded proportion by $100$.
+>> $\dfrac{17}{60} \times 100 = 28.333\ldots \approx 28.33\%$ || Convert and round. || A1
+~rule Keep unrounded values
+~check A little over a quarter walk, and $28.33\%$ is a little over $25\%$.
+= $28.33\%$
+?? abs(1700/60-28.33)<0.005
+@@frq Advanced | Rounding a probability
+On any day a bus is on time with probability $0.85$, independently of other days. The probability that it is on time on all of $6$ days is $0.85^6$.
+(a) [1] Find this probability, correct to $4$ decimal places.
+~plan Evaluate the power on the calculator and round at the end.
+>> $0.85^6 = 0.377149\ldots \approx 0.3771$ || Evaluate and round. || A1
+~rule Decimal places | four places
+~check The value is below $0.85$, as repeated multiplying by a number below $1$ must be.
+= $0.3771$
+?? round(0.85**6,4)==0.3771
+(b) [2] In $5000$ groups of $6$ days, about how many groups are expected to have the bus on time every day? Give the nearest whole number.
+~plan Multiply the number of groups by the unrounded probability.
+>> $5000 \times 0.377149\ldots$ || Use the stored value of $0.85^6$. || M1
+>> $1885.7\ldots \approx 1886$ || Round to the nearest whole group. || A1
+~rule Keep unrounded values
+~check Using $0.4$ instead would give $2000$, which shows why early rounding matters.
+= $1886$
+?? round(5000*0.85**6)==1886
+@@page 4 | Rounding in context | 4 | 1 | Rounding and accuracy | C
+Decide whether a situation needs rounding up, down or to the nearest value.
+@@mcq Key idea
+A bus holds $44$ students. How many buses are needed for $310$ students?
+* $8$ :: Seven buses leave $2$ students behind.
+- $7$ :: Seven buses hold only $308$. ::: Rounded to the nearest whole number.
+- $7.05$ :: A part of a bus cannot be booked. ::: Gave the quotient without reading the context.
+- $7.045$ :: A part of a bus cannot be booked. ::: Gave three decimals out of habit.
+~plan The buses must cover every student, so a part of a bus means one more bus.
+>> $\dfrac{310}{44} = 7.045\ldots$ || Divide the students by the seats on one bus.
+>> $8$ buses || Round up to cover everyone.
+~rule Rounding to suit the context | buses must cover $310$
+~check Seven buses seat $308$, too few; eight seat $352$, enough.
+@@mcq Common mistake
+Tickets cost $185$ baht each. How many can you buy with $2500$ baht?
+* $13$ :: There is not enough money for a $14$th ticket.
+- $14$ :: $14$ tickets cost $2590$ baht. ::: Rounded to the nearest whole number.
+- $13.5$ :: Half a ticket cannot be bought. ::: Gave the quotient.
+- $13.51$ :: Part of a ticket cannot be bought. ::: Gave the quotient to two places.
+~plan The tickets must fit inside the money, so any part of a ticket is lost.
+>> $\dfrac{2500}{185} = 13.51\ldots$ || Divide the money by the price.
+>> $13$ tickets || Round down.
+~rule Rounding to suit the context | tickets must fit inside $2500$
+~check The $13$ tickets cost $2405$ baht, and one more would pass $2500$.
+@@frq On-level | Passing a target
+An investment is worth $V = 1200(1.035)^t$ baht after $t$ years.
+(a) [3] Find the least whole number of years after which it is worth more than $2000$ baht.
+~plan The value only grows, so find where it reaches $2000$ and then move to the next whole year.
+>> $1200(1.035)^t = 2000$ || Set the value equal to the target. || M1
+>> $t = 14.84\ldots$ || Solve with the graph or a table. || A1
+>> $t = 15$ years || Round up to the first whole year after the crossing. || A1
+~rule Rounding to suit the context | the value must be more than $2000$
+~check Year $14$ gives $1942.43$, still short of the target, and year $15$ gives $2010.42$.
+!> Casio: in Graph, enter Y1$=1200 \times 1.035^x$ and Y2$=2000$, then G-Solv, ISCT. In Desmos, graph both and tap the crossing.
+= $15$ years
+?? 1200*1.035**14<2000<1200*1.035**15
+@@frq Advanced | Paint for a wall
+A wall is $6.4$ m by $2.8$ m and needs two coats of paint. One liter covers $11.5$ m$^2$.
+(a) [2] Find the number of liters needed, correct to $2$ decimal places.
+~plan Two coats double the area, and each liter covers a fixed area.
+>> $\dfrac{2 \times 6.4 \times 2.8}{11.5}$ || Divide the total area to paint by the area per liter. || M1
+~rule Area of a rectangle | $l = 6.4$, $w = 2.8$
+>> $\dfrac{35.84}{11.5} = 3.1165\ldots \approx 3.12$ || Evaluate and round. || A1
+~check $3$ liters cover $34.5$ m$^2$, a little less than $35.84$.
+= $3.12$ liters
+?? abs(2*6.4*2.8/11.5-3.12)<0.005
+(b) [1] Paint is sold in $1$-liter cans. How many cans are needed?
+~plan The cans must cover the whole amount.
+>> $4$ cans || Round $3.12$ up. || A1
+~rule Rounding to suit the context | cans must cover $3.12$ liters
+~check $4$ cans cover $46$ m$^2$, which is enough.
+= $4$ cans
+?? 3*11.5<35.84<=4*11.5
+(c) [1] Explain why rounding to the nearest whole number does not work here.
+~plan Compare the nearest whole number with the amount needed.
+>> The nearest whole number is $3$, which is less than the $3.12$ liters needed. || Say what would go wrong. || R1
+~rule Rounding to suit the context
+~check With $3$ cans, $1.34$ m$^2$ stays unpainted.
+= $3$ cans are not enough
+?? abs(35.84-3*11.5-1.34)<1e-9
+@@page 5 | Scientific notation | 5 | 1 | Rounding and accuracy | C
+Read calculator output and write numbers in scientific notation.
+@@mcq Key idea
+A calculator shows $4.2\text{E}{-}05$. What should you write?
+* $4.2 \times 10^{-5}$ :: E stands for "times ten to the power".
+- $4.2^{-5}$ :: The power belongs to $10$. ::: Read E as a power of the first number.
+- $-4.2 \times 10^{5}$ :: The minus sign belongs to the exponent. ::: Moved the sign to the front.
+- $4.2 \times 10^{5}$ :: This is a very large number. ::: Dropped the sign of the exponent.
+~plan The screen uses a short form, so translate each piece of it.
+>> $4.2\text{E}{-}05 = 4.2 \times 10^{-5}$ || Replace E by a power of ten with the exponent $-5$.
+~rule Calculator notation | $a = 4.2$, $n = -5$
+~check $4.2 \times 10^{-5} = 0.000042$, a small number.
+@@mcq Common mistake
+Which number is written in the form $a \times 10^k$, where $1 \le a < 10$ and $k$ is an integer?
+* $3.06 \times 10^{-4}$ :: The first factor is between $1$ and $10$.
+- $30.6 \times 10^{-5}$ :: The first factor is too big. ::: Checked only for a power of ten.
+- $0.306 \times 10^{-3}$ :: The first factor is below $1$. ::: Thought any decimal times a power of ten counts.
+- $10 \times 10^{4}$ :: The first factor must be less than $10$. ::: Took $10$ as allowed.
+~plan All four are powers of ten, so test only the first factor.
+>> $3.06$ lies between $1$ and $10$; $30.6$, $0.306$ and $10$ do not. || Compare each first factor with the condition.
+~rule Scientific notation
+~check $30.6 \times 10^{-5}$ rewrites as $3.06 \times 10^{-4}$.
+@@frq On-level | Multiply and divide
+Let $p = 6.4 \times 10^7$ and $q = 2.5 \times 10^{-3}$. Give each answer in the form $a \times 10^k$, where $1 \le a < 10$.
+(a) [2] Find $pq$.
+~plan Multiply the numbers and the powers of ten separately, then fix the first factor.
+>> $pq = (6.4 \times 2.5) \times (10^7 \times 10^{-3}) = 16 \times 10^4$ || Group like factors and add the exponents. || M1
+~rule Product rule | $10^7$ and $10^{-3}$
+>> $pq = 1.6 \times 10^5$ || Move one factor of ten into the power. || A1
+~rule Scientific notation
+~check In ordinary numbers this is $64000000 \times 0.0025 = 160000$.
+= $1.6 \times 10^5$
+?? abs(6.4e7*2.5e-3-1.6e5)<1e-6
+(b) [2] Find $\dfrac{p}{q}$.
+~plan Divide the numbers and the powers separately.
+>> $\dfrac{p}{q} = \dfrac{6.4}{2.5} \times 10^{7-(-3)}$ || Separate the two divisions. || M1
+~rule Quotient rule | $10^7$ over $10^{-3}$
+>> $\dfrac{p}{q} = 2.56 \times 10^{10}$ || Divide the numbers and subtract the exponents. || A1
+~check Work backwards: $2.56 \times 10^{10} \times 2.5 \times 10^{-3} = 6.4 \times 10^7$.
+= $2.56 \times 10^{10}$
+?? abs(6.4e7/2.5e-3-2.56e10)<1e-3
+@@frq Advanced | Sunlight
+Light travels $2.998 \times 10^8$ m each second. The Sun is $1.496 \times 10^{11}$ m from Earth.
+(a) [2] Find the time, in seconds, for light to reach Earth. Give it in the form $a \times 10^k$, with $a$ correct to $2$ decimal places.
+~plan Time is distance divided by speed.
+>> $\dfrac{1.496 \times 10^{11}}{2.998 \times 10^8}$ || Divide the distance by the speed. || M1
+~rule Speed | distance $1.496 \times 10^{11}$, speed $2.998 \times 10^8$
+>> $498.99\ldots \approx 4.99 \times 10^2$ || Evaluate, then write in scientific notation. || A1
+~check Rough light speed times the time, $3 \times 10^8 \times 499$, gives about the Sun's distance.
+= $4.99 \times 10^2$ s
+?? abs(1.496e11/2.998e8-499)<0.5
+(b) [1] Find this time in minutes, correct to $2$ decimal places.
+~plan Divide the unrounded number of seconds by $60$.
+>> $\dfrac{498.99\ldots}{60} = 8.3166\ldots \approx 8.32$ || Use the stored value. || A1
+~rule Keep unrounded values
+~check Sunlight takes a little over $8$ minutes.
+= $8.32$ minutes
+?? abs(1.496e11/2.998e8/60-8.32)<0.005
+@@page 6 | Entering expressions | 6 | | Calculator use | C
+Type fractions, roots, powers and negative numbers so the calculator reads them as intended.
+@@mcq Key idea
+You type on one line to find $\dfrac{12 + 6}{5 - 2}$. Which entry is correct?
+* $(12+6)\div(5-2)$ :: Brackets keep the whole top and the whole bottom together.
+- $12+6\div5-2$ :: Without brackets only $6$ is divided by $5$. ::: Typed the fraction as it is read.
+- $(12+6)\div5-2$ :: The $2$ is subtracted after dividing. ::: Put brackets on the top only.
+- $12+6\div(5-2)$ :: The $12$ is not divided. ::: Put brackets on the bottom only.
+~plan A fraction bar groups the top and the bottom, and a one-line entry needs brackets to do the same.
+>> $(12+6)\div(5-2) = 18 \div 3 = 6$ || Bracket the numerator and the denominator.
+~rule Order of operations
+~check The fraction is $\dfrac{18}{3} = 6$.
+@@mcq Common mistake
+A student types $-3^2$ and gets $-9$. What should they type to square $-3$?
+* $(-3)^2$ :: The brackets make the sign part of the number being squared.
+- $-(3^2)$ :: This is the same as what they typed. ::: Added brackets around the power.
+- $-(3)^2$ :: The sign is still outside the square. ::: Bracketed only the digit.
+- $0-3^2$ :: This is still $-9$. ::: Thought the minus key was the problem.
+~plan A power is worked out before a minus sign, so the sign must be inside brackets.
+>> $(-3)^2 = 9$ || Put the negative number in brackets.
+~rule Order of operations
+~check Multiplying the two negatives gives $(-3) \times (-3) = 9$.
+@@frq On-level | Three entries
+Use a calculator. Give each value correct to $3$ decimal places.
+(a) [1] $\sqrt{7.3^2 - 4.1^2}$
+~plan The root covers the whole difference, so both squares go inside it.
+>> $\sqrt{36.48} = 6.03986\ldots \approx 6.040$ || Enter the expression under one root. || A1
+~rule Order of operations
+~check $6.04^2 + 4.1^2 = 53.29 = 7.3^2$ to two places.
+= $6.040$
+?? abs(sqrt(7.3**2-4.1**2)-6.040)<0.0005
+(b) [1] $\dfrac{5.2}{1.7 + 0.86}$
+~plan The whole sum is the denominator.
+>> $\dfrac{5.2}{2.56} = 2.03125 \approx 2.031$ || Bracket the denominator. || A1
+~rule Order of operations
+~check Undo the division: $2.031 \times 2.56 = 5.199$.
+= $2.031$
+?? abs(5.2/(1.7+0.86)-2.031)<0.0005
+(c) [1] $12e^{-0.35 \times 4}$
+~plan The whole product is the exponent.
+>> $12e^{-1.4} = 2.95916\ldots \approx 2.959$ || Bracket the exponent. || A1
+~rule Order of operations
+~check The factor $e^{-1.4}$ is about $\dfrac14$, and a quarter of $12$ is $3$.
+= $2.959$
+?? abs(12*exp(-1.4)-2.959)<0.0005
+@@frq Advanced | The quadratic formula
+Let $x = \dfrac{-b + \sqrt{b^2 - 4ac}}{2a}$, where $a = 2$, $b = -7$ and $c = 1.5$.
+(a) [2] Find $x$, correct to $3$ decimal places.
+~plan Substitute with brackets around each negative number, and group the top and bottom.
+>> $x = \dfrac{-(-7) + \sqrt{(-7)^2 - 4(2)(1.5)}}{2(2)}$ || Substitute the three values. || M1
+~rule Quadratic formula | $a = 2$, $b = -7$, $c = 1.5$
+>> $x = \dfrac{7 + \sqrt{37}}{4} \approx 3.271$ || Evaluate in one entry. || A1
+~check Substituting $3.271$ into $2x^2 - 7x + 1.5$ gives $0.002$, so it solves the equation.
+= $3.271$
+?? abs((7+sqrt(37))/4-3.271)<0.0005
+(b) [1] A student types $(7+\sqrt{37})\div2\times2$ and gets $13.083$. Explain the mistake.
+~plan Follow the calculator from left to right.
+>> The calculator divides by $2$ and then multiplies by $2$. The denominator needs brackets: $\div(2 \times 2)$. || Name the order used and the fix. || R1
+~rule Order of operations
+~check Dividing by $2$ and multiplying by $2$ returns $7 + \sqrt{37} = 13.083$.
+= The denominator $2 \times 2$ needs brackets
+?? abs((7+sqrt(37))/2*2-13.083)<0.001
+@@page 7 | Keeping unrounded values | 7 | 1, 6 | Calculator use | C
+Store a value and reuse it without rounding in the middle of a calculation.
+@@mcq Key idea
+Part of a calculation gives $8.46153846\ldots$, and the next part uses it. Which value should you use?
+* The stored calculator value :: Every digit is kept until the end.
+- $8$ :: Too much is lost. ::: Rounded to a whole number.
+- $8.5$ :: Too much is lost. ::: Rounded to one place.
+- $8.46$ :: Round only the final answer. ::: Reused the rounded final answer.
+~plan The value is not final yet, so it should not be rounded.
+>> Store the value, or use Ans, in the next step. || Keep every digit.
+~rule Keep unrounded values
+~check $8.46153846\ldots \times 13 = 110$, but $8.46 \times 13 = 109.98$.
+@@mcq Common mistake
+A student needs $500(1.0049)^{40}$ but rounds $1.0049$ to $1.00$ first. About how far below the correct value is the student's answer?
+* $108$ :: The rounded base loses all the growth.
+- $0$ :: A small change matters after $40$ multiplications. ::: Thought a change in the third decimal cannot matter.
+- $2.45$ :: That is only one period of growth. ::: Counted the error once, not $40$ times.
+- $98$ :: That leaves out compounding. ::: Multiplied $2.45$ by $40$.
+~plan Work out both values and compare them.
+>> $500(1.0049)^{40} = 607.97\ldots$ || Evaluate with the full base.
+>> $607.97\ldots - 500(1.00)^{40} = 107.97\ldots \approx 108$ || Subtract the rounded result.
+~rule Keep unrounded values
+~check $1.0049^{40}$ is about $1.216$, a rise of about $22\%$.
+@@frq On-level | A cube on a hypotenuse
+A right triangle has legs of $6.2$ cm and $8$ cm.
+
+[[geo auto | poly 0,0 8,0 0,6.2 | rt 0,0 8,0 0,6.2 | side 0,0 8,0 8 cm | side 0,6.2 0,0 6.2 cm]]
+(a) [2] Find the hypotenuse, correct to $2$ decimal places.
+~plan Two legs are known, so use the theorem for right triangles.
+>> $\sqrt{6.2^2 + 8^2}$ || Add the squares and take the root. || M1
+~rule Pythagorean theorem | $a = 6.2$, $b = 8$
+>> $\sqrt{102.44} = 10.1212\ldots \approx 10.12$ || Evaluate and store the value. || A1
+~check The hypotenuse is longer than $8$ and shorter than $14.2$.
+= $10.12$ cm
+?? abs(sqrt(6.2**2+64)-10.12)<0.005
+(b) [2] A cube has edges equal to this hypotenuse. Find its volume, correct to $1$ decimal place.
+~plan The edge is not a final answer here, so cube the stored value.
+>> $(10.1212\ldots)^3$ || Cube the unrounded edge. || M1
+~rule Keep unrounded values
+>> $1036.82\ldots \approx 1036.8$ || Round at the end. || A1
+~check A cube with edge $10$ has volume $1000$.
+= $1036.8$ cm$^3$
+?? abs(sqrt(102.44)**3-1036.8)<0.05
+(c) [1] What volume comes from using $10.1$ cm as the edge? Compare it with part (b).
+~plan Cube the rounded edge and see how much changes.
+>> $10.1^3 = 1030.301 \approx 1030.3$, which is $6.5$ cm$^3$ too small. || Cube and compare with $1036.8$. || R1
+~rule Keep unrounded values
+~check The two volumes differ by $1036.8 - 1030.3 = 6.5$.
+= $1030.3$ cm$^3$, too small by $6.5$
+?? abs(10.1**3-1030.3)<0.05
+@@frq Advanced | A growing population
+A population is $P = 240a^t$ after $t$ years, and $P = 410$ when $t = 6$.
+(a) [2] Find $a$, correct to $3$ decimal places.
+~plan One known point gives one equation for $a$.
+>> $240a^6 = 410$ || Substitute $t = 6$ and $P = 410$. || M1
+>> $a = \left(\dfrac{410}{240}\right)^{1/6} \approx 1.093$ || Divide, then take the sixth root. Store the value. || A1
+~rule Solving with even powers
+~check After $6$ years the model gives $240(1.093)^6 = 409.2$, which matches the data point.
+= $1.093$
+?? abs((410/240)**(1/6)-1.093)<0.0005
+(b) [2] Use the unrounded value of $a$ to find $P$ when $t = 20$, to the nearest whole number.
+~plan Reuse the stored base, since it is raised to a high power.
+>> $P = 240(1.09335\ldots)^{20}$ || Substitute $t = 20$. || M1
+~rule Keep unrounded values
+>> $P = 1430.38\ldots \approx 1430$ || Evaluate and round. || A1
+!> In Desmos (built into AP exams), type $a = (410/240)^{1/6}$ on one line, then $240a^{20}$ on the next. This keeps every digit of $a$.
+~check The population grows by a factor of about $6$ in $20$ years.
+= $1430$
+?? round(240*((410/240)**(1/6))**20)==1430
+(c) [1] How much lower is the answer if you use $a = 1.09$?
+~plan Repeat the calculation with the rounded base and subtract.
+>> $1430 - 240(1.09)^{20} = 1430 - 1345 = 85$ || Evaluate and compare. || A1
+~rule Keep unrounded values
+~check A base that is $0.003$ smaller gives about $6\%$ less after $20$ years.
+= About $85$ lower
+?? round(240*1.09**20)==1345
+@@page 8 | Radian and degree mode | 8 | 6 | Calculator use | C
+Choose the angle mode that matches the question, and check which mode the calculator is in.
+@@mcq Key idea
+A calculator gives $\sin(30) = -0.988$. What does this show?
+* It is in radian mode :: In degree mode $\sin 30$ is $0.5$.
+- It is in degree mode :: Degree mode gives $0.5$. ::: Did not know the value of $\sin 30^\circ$.
+- $30$ is outside the domain of sine :: Sine takes every real number. ::: Read a surprising value as an error.
+- $\sin 30^\circ$ is negative :: An angle of $30^\circ$ is in the first quadrant. ::: Trusted the screen over the angle.
+~plan Compare the screen with the value you know for $30$ degrees.
+>> $\sin 30^\circ = 0.5$, but the screen shows $-0.988$, so it read $30$ as radians. || Test the mode with a known value.
+~rule Radian and degree mode
+~check $30$ radians is between $9\pi$ and $10\pi$, where sine is negative.
+@@mcq Conclusion
+Which question needs radian mode?
+* Find $f(2)$ when $f(t) = 3\sin\left(\dfrac{\pi t}{6}\right)$ :: The angle contains $\pi$ and has no degree sign.
+- Find the height of a triangle with a $40^\circ$ angle :: The angle is in degrees. ::: Linked radian mode to any triangle.
+- Find the bearing of one ship from another :: Bearings are in degrees. ::: Forgot that bearings are measured in degrees.
+- Find the angle, in degrees, of a ramp with slope $0.2$ :: The answer is wanted in degrees. ::: Looked only at the input.
+~plan Look at the units of the angle in each question.
+>> Only $\dfrac{\pi t}{6}$ is an angle in radians. || Find the angle with no degree sign that involves $\pi$.
+~rule Radian and degree mode
+~check At $t = 2$ the angle is $\dfrac{\pi}{3}$, and $3\sin\dfrac{\pi}{3} = 2.598$.
+@@frq On-level | Water in a harbor
+The depth of water in a harbor is $h(t) = 5 + 3\cos\left(\dfrac{\pi t}{6}\right)$ meters, where $t$ is in hours.
+(a) [1] State the mode you need, and why.
+~plan Read the units of the input to cosine.
+>> Radian mode, because $\dfrac{\pi t}{6}$ is an angle in radians. || Name the mode and the reason. || R1
+~rule Radian and degree mode
+~check $h(12)$ should equal $h(0) = 8$, and it does in radian mode.
+= Radian mode
+?? abs(5+3*cos(2*pi)-8)<1e-9
+(b) [2] Find $h(2.5)$, correct to $3$ decimal places.
+~plan Substitute and evaluate in radian mode.
+>> $h(2.5) = 5 + 3\cos\left(\dfrac{2.5\pi}{6}\right)$ || Substitute $t = 2.5$. || M1
+>> $h(2.5) \approx 5.776$ || Evaluate in radian mode. || A1
+!> In Desmos, open the graph settings and choose Radians before you evaluate.
+~rule Radian and degree mode
+~check At $t = 3$ the depth is $5$, so a little before it the depth is a little above $5$.
+= $5.776$ m
+?? abs(5+3*cos(2.5*pi/6)-5.776)<0.0005
+@@frq Advanced | A wrong area
+A triangle has sides of $8$ cm and $11$ cm with an angle of $52^\circ$ between them. A student gets an area of $43.412$ cm$^2$.
+
+[[geo auto | poly 0,0 11,0 4.93,6.3 | side 0,0 11,0 11 cm | side 4.93,6.3 0,0 8 cm | ang 0,0 11,0 4.93,6.3 52°]]
+(a) [2] Find the correct area, correct to $3$ decimal places.
+~plan Two sides and the angle between them give the area directly.
+>> $\text{Area} = \dfrac12(8)(11)\sin 52^\circ$ || Substitute the two sides and the angle. || M1
+~rule Area from two sides and an angle | $a = 8$, $b = 11$, $C = 52^\circ$
+>> $\text{Area} \approx 34.672$ || Evaluate in degree mode. || A1
+~check The area is at most $\dfrac12(8)(11) = 44$.
+= $34.672$ cm$^2$
+?? abs(44*sin(52*pi/180)-34.672)<0.0005
+(b) [1] Identify the student's mistake.
+~plan Work out what the other mode gives.
+>> The calculator was in radian mode: $44\sin(52) = 43.412$. || Evaluate with $52$ read as radians. || R1
+~rule Radian and degree mode
+~check The student's value is almost the largest possible area, which needs an angle near $90^\circ$.
+= The calculator was in radian mode
+?? abs(44*sin(52)-43.412)<0.001
+(c) [1] Describe a quick check of the mode.
+~plan Use an angle whose sine you already know.
+>> Type $\sin 30$. Degree mode gives $0.5$. || Choose a known value. || R1
+~rule Radian and degree mode
+~check In radian mode the screen would show $-0.988$.
+= Type $\sin 30$ and look for $0.5$
+?? abs(sin(30*pi/180)-0.5)<1e-9
+@@page 9 | Viewing windows | 9 | 6 | Calculator use | C
+Choose a window that shows the features of a graph that the question needs.
+@@mcq Key idea
+Which window shows both zeros and the vertex of $y = x^2 - 40x + 300$?
+* $0 \le x \le 40$ and $-120 \le y \le 320$ :: The zeros are $10$ and $30$, and the lowest value is $-100$.
+- $-10 \le x \le 10$ and $-10 \le y \le 10$ :: The vertex is far outside. ::: Kept the standard window.
+- $0 \le x \le 40$ and $-10 \le y \le 10$ :: The lowest point is at $y = -100$. ::: Fixed the $x$ range but not the $y$ range.
+- $-40 \le x \le 0$ and $-120 \le y \le 320$ :: The zeros are positive. ::: Read the sign of $-40x$ as moving left.
+~plan Find where the important points are before choosing the window.
+>> $x^2 - 40x + 300 = (x - 10)(x - 30)$ || Factor to find the zeros.
+>> The vertex is at $(20, -100)$. || Take the midpoint of the zeros and evaluate.
+~rule Viewing window
+>> [[plot 0 40 -140 320 | 1,-40,300 | @ 10,0 30,0 20,-100 | step 10 100]] || The correct window shows all three points.
+~check The point $(20, -100)$ lies inside the chosen window.
+@@mcq Common mistake
+You graph $y = 50 + 0.2x^2$ with $x$ and $y$ both from $-10$ to $10$, and the screen is empty. Why?
+* Every $y$ value is at least $50$, above the window :: The graph is higher than the screen.
+- The function has no graph :: Every input has an output. ::: Trusted the empty screen.
+- The calculator is in degree mode :: There is no angle here. ::: Blamed the mode for any problem.
+- The function has no zeros :: A graph with no zeros can still be seen. ::: Thought only zeros make a graph visible.
+~plan Find the smallest output and compare it with the top of the window.
+>> $0.2x^2 \ge 0$, so $y \ge 50$. || Find the least value of the function.
+~rule Viewing window
+~check At $x = 0$, $y = 50$, which is above $10$.
+@@frq On-level | A thrown ball
+The height of a ball is $h(t) = 1.8 + 14t - 4.9t^2$ meters after $t$ seconds.
+(a) [2] Find when the ball lands, correct to $3$ decimal places.
+~plan Landing means the height is $0$, and only a positive time makes sense.
+>> $1.8 + 14t - 4.9t^2 = 0$ || Set the height equal to $0$. || M1
+>> $t \approx 2.980$ || Find the positive zero with G-Solv, ROOT. || A1
+~rule Zeros of a function
+>> [[plot -0.5 3.5 -2 14 | fn 1.8+14x-4.9x^2 ; 0 2.98 | pt 2.98,0 ne 2.980 | step 1 2 | xl t | yl h]] || The flight ends at the positive zero.
+~check $h(2.980) = 0.006$, very close to $0$.
+!> In Desmos, graph the function and tap the point on the $t$-axis.
+= $2.980$ s
+?? abs(1.8+14*2.980-4.9*2.980**2)<0.01
+(b) [1] Find the greatest height.
+~plan The highest point of the graph is the maximum.
+>> $h = 11.8$ m || Read the maximum with G-Solv, MAX. || A1
+~rule Local and global extrema
+~check The maximum is at $t = \dfrac{14}{9.8}$, and $h$ there is $11.8$.
+= $11.8$ m
+?? abs(1.8+14*(14/9.8)-4.9*(14/9.8)**2-11.8)<1e-9
+(c) [1] Give a window that shows the whole flight.
+~plan Cover the times from the throw to the landing, and the heights from the ground to the top.
+>> For example $0 \le t \le 3.5$ and $0 \le h \le 14$. || Go a little past $2.980$ and $11.8$. || A1
+~rule Viewing window
+~check Both $2.980$ and $11.8$ lie inside these ranges.
+= $0 \le t \le 3.5$, $0 \le h \le 14$
+?? 2.980<3.5 and 11.8<14
+@@frq Advanced | The hidden zero
+Let $f(x) = 0.1x^3 - 2x^2 + 5x + 8$. With $x$ from $-10$ to $10$, a student sees only two zeros.
+
+[[plot -10 10 -60 25 | fn 0.1x^3-2x^2+5x+8 | step 5 10]]
+(a) [2] Explain why there must be another zero.
+~plan Think about what happens far to the right of the window.
+>> $f(10) = -42$, so the graph is below the axis at the right edge. || Evaluate at the edge of the window. || M1
+>> The $x^3$ term is positive, so $f(x)$ becomes positive for large $x$ and must cross again. || Use the end behavior. || R1
+~rule End behavior
+~check Further right the graph is above the axis, since $f(20) = 108 > 0$.
+= The graph goes from below the axis to above it after $x = 10$
+?? 0.1*1000-200+50+8==-42 and 0.1*8000-800+100+8==108
+(b) [2] Find all three zeros, correct to $3$ decimal places.
+~plan Widen the window, then find each zero.
+>> $x \approx -1.095$ and $x \approx 4.370$ || Find the zeros with G-Solv, ROOT. || A1
+~rule Zeros of a function
+>> $x \approx 16.724$ || Widen the window to reach the third zero. || A1
+!> In Desmos, graph the function, zoom out and tap each point where the curve meets the $x$-axis.
+~check The three zeros add to $19.999$, close to $20$, as a cubic with these coefficients requires.
+= $-1.095$, $4.370$, $16.724$
+?? all(abs(0.1*v**3-2*v**2+5*v+8)<0.02 for v in [-1.095,4.370,16.724])
+(c) [1] Give a window that shows all the zeros and both turning points.
+~plan The turning points set the lowest and highest values needed.
+>> For example $-5 \le x \le 20$ and $-60 \le y \le 40$. || Include $x = 16.724$ and the low point near $y = -47$. || A1
+~rule Viewing window
+>> [[plot -5 20 -60 40 | fn 0.1x^3-2x^2+5x+8 | step 5 20]] || All three zeros and both turning points show.
+~check The low point is near $(11.9, -47.2)$ and the high point near $(1.4, 11.4)$, both inside.
+= $-5 \le x \le 20$, $-60 \le y \le 40$
+?? -60<-47.3 and 40>11.4
+@@page 10 | Zeros and intersections | 10 | 9 | Calculator use | C
+Solve equations on a calculator and keep the solutions in the domain.
+@@mcq Key idea
+You graph $y = e^x$ and $y = 5 - x^2$ to solve $e^x = 5 - x^2$. What gives the solutions?
+* The $x$-coordinates of the intersections :: At those inputs both sides have the same value.
+- The $y$-intercepts :: These are values at $x = 0$. ::: Read any intercept as a solution.
+- The $y$-coordinates of the intersections :: These are values of the two sides. ::: Gave the height in place of the input.
+- The maximum of $y = 5 - x^2$ :: This says nothing about where the sides are equal. ::: Picked a feature of one graph.
+~plan A solution is an input that makes the two sides equal.
+>> The graphs meet where $e^x = 5 - x^2$, so read the $x$-values there. || Connect equal heights with the equation.
+~rule Intersections
+~check Put a solution back into both sides and they agree.
+@@mcq Common mistake
+How many solutions does $x^3 - 4x + 1 = 0$ have for $0 \le x \le 3$?
+* $2$ :: The third zero is negative.
+- $0$ :: The graph crosses the axis in this interval. ::: Checked only the two end values, which are both positive.
+- $1$ :: There is a second crossing. ::: Stopped at the first zero.
+- $3$ :: One zero is outside the interval. ::: Ignored the domain.
+~plan Graph the function on the given interval only and count the crossings.
+>> [[plot -1 4 -4 8 | fn x^3-4x+1 ; 0 3 | step 1 2]] || On this interval the graph crosses twice.
+>> $x \approx 0.254$ and $x \approx 1.861$ || Find the zeros with G-Solv, ROOT.
+~rule Zeros of a function
+~check The signs of $f(0) = 1$, $f(1) = -2$ and $f(2) = 1$ change twice.
+@@frq On-level | A log equation
+Solve $\ln x = x - 3$.
+(a) [3] Give all solutions correct to $3$ decimal places.
+~plan The equation cannot be solved by algebra, so find where the two graphs meet.
+>> Graph $y = \ln x$ and $y = x - 3$. || Enter each side as a function. || M1
+>> [[plot -0.5 7 -4 4 | fn ln(x) ; 0.02 7 | line 1,-3 | step 1 1]] || The graphs meet twice.
+>> $x \approx 0.052$ || Find the first intersection with G-Solv, ISCT. || A1
+>> $x \approx 4.505$ || Find the second intersection. || A1
+!> In Desmos, graph both sides and tap each point where the graphs meet.
+~rule Intersections
+~check $\ln 4.505 = 1.505$, which equals $4.505 - 3$.
+!> The first solution is close to the $y$-axis. Zoom in so that it is not missed.
+= $x \approx 0.052$ and $x \approx 4.505$
+?? abs(log(0.052469)-(0.052469-3))<0.001 and abs(log(4.505241)-1.505241)<0.001
+@@frq Advanced | Medicine in the body
+The concentration of a medicine is $C(t) = 6te^{-0.4t}$ mg/L, where $t$ is the number of hours after a dose.
+
+[[plot -1 16 -1 7 | fn 6x*e^(-0.4x) ; 0 15 | step 5 2 | xl t | yl C]]
+(a) [3] Find the two times when $C = 4$, correct to $3$ decimal places.
+~plan Draw the line at height $4$ and find both crossings.
+>> $6te^{-0.4t} = 4$ || Set the concentration equal to $4$. || M1
+>> $t \approx 0.991$ || Find the first intersection with G-Solv, ISCT. || A1
+>> $t \approx 5.074$ || Find the second intersection. || A1
+!> In Desmos, graph $y = 6xe^{-0.4x}$ and $y = 4$, then tap each intersection.
+~rule Intersections
+~check The second time fits the model, because $6(5.074)e^{-0.4(5.074)} = 4.000$.
+= $0.991$ h and $5.074$ h
+?? all(abs(6*v*exp(-0.4*v)-4)<0.002 for v in [0.991,5.074])
+(b) [1] For how long is the concentration above $4$ mg/L?
+~plan The curve is above the line between the two crossings.
+>> $5.073\ldots - 0.990\ldots \approx 4.083$ || Subtract the unrounded times. || A1
+~rule Keep unrounded values
+~check The peak is $5.518$ mg/L at $t = 2.5$, which lies between the two times.
+= $4.083$ hours
+?? abs(5.073973-0.990960-4.083)<0.0005
+@@page 11 | Maximum and minimum points | 11 | 9 | Calculator use | C
+Find the greatest and least values of a function, including at the ends of an interval.
+@@mcq Key idea
+A calculator shows a maximum of $f$ at $X = 2.25$, $Y = 18.6$. What is the maximum value of $f$?
+* $18.6$ :: The value of the function is the $y$-coordinate.
+- $2.25$ :: That is where the maximum happens. ::: Gave the input in place of the value.
+- $(2.25, 18.6)$ :: That is the point, not the value. ::: Gave both coordinates.
+- $20.85$ :: The coordinates are not added. ::: Combined the two numbers.
+~plan A value of a function is an output.
+>> The maximum value is $f(2.25) = 18.6$. || Read the $y$-coordinate.
+~rule Local and global extrema
+~check The point is $(2.25, 18.6)$, and its height is $18.6$.
+@@mcq Common mistake
+What is the greatest value of $f(x) = x^3 - 3x + 2$ for $-2 \le x \le 3$?
+* $20$ :: The right end is higher than the turning point.
+- $4$ :: This is only the local maximum. ::: Did not check the ends of the interval.
+- $3$ :: That is the input where the greatest value happens. ::: Gave the $x$-value.
+- $2$ :: This is $f(0)$. ::: Read the $y$-intercept.
+~plan On a closed interval the greatest value can be at a turning point or at an end.
+>> $f(-1) = 4$ and $f(3) = 20$ || Compare the local maximum with the right end.
+~rule Local and global extrema
+>> [[plot -3 4 -4 22 | fn x^3-3x+2 ; -2 3 | @ -1,4 3,20 | step 1 5]] || The end point is the highest.
+~check $f(-2) = 0$, so the left end is not higher.
+@@frq On-level | A rectangle under a curve
+A rectangle has its base on the $x$-axis and its upper corners on $y = 9 - x^2$. Its area is $A = 2x(9 - x^2)$.
+
+[[plot -4 4 -1 10 | fn 9-x^2 ; -3 3 | poly -2,0 2,0 2,5 -2,5 | pt 2,5 ne (x, y) | step 1 2]]
+(a) [1] State the possible values of $x$.
+~plan Both the width and the height of the rectangle must be positive.
+>> $x > 0$ and $9 - x^2 > 0$, so $0 < x < 3$. || Require a positive width and height. || A1
+~rule Domain and range
+~check The upper limit $x = 3$ would flatten the rectangle to nothing.
+= $0 < x < 3$
+?? 9-3**2==0
+(b) [2] Find the greatest area and the value of $x$ that gives it, each correct to $3$ decimal places.
+~plan Graph the area, not the parabola, and find its maximum.
+>> Graph $y = 2x(9 - x^2)$ for $0 < x < 3$. || Enter the area function. || M1
+>> Greatest area $20.785$ at $x = 1.732$ || Use G-Solv, MAX. || A1
+!> In Desmos, type the area as $y = 2x(9 - x^2)$ and tap the highest point for $0 < x < 3$.
+~rule Local and global extrema
+~check $A(1.5) = 20.25$ and $A(2) = 20$ are both smaller.
+= $20.785$ at $x = 1.732$
+?? abs(12*sqrt(3)-20.785)<0.0005 and abs(sqrt(3)-1.732)<0.0005
+@@frq Advanced | Turning points and range
+Let $f(x) = x^4 - 5x^2 + 2x + 3$.
+(a) [3] Find the coordinates of all local maximum and minimum points, correct to $3$ decimal places.
+~plan A quartic can turn three times, so use a window wide enough to see all the turns.
+>> [[plot -3 3 -8 8 | fn x^4-5x^2+2x+3 | step 1 2]] || The graph turns three times.
+>> Minimum $(-1.673, -6.507)$ || Use G-Solv, MIN on the left. || A1
+>> Maximum $(0.203, 3.202)$ || Use G-Solv, MAX. || A1
+>> Minimum $(1.470, -0.195)$ || Use G-Solv, MIN on the right. || A1
+!> In Desmos, graph the function and tap each turning point to read its coordinates.
+~rule Local and global extrema
+~check $f(0) = 3$ is just below the maximum of $3.202$.
+= $(-1.673, -6.507)$, $(0.203, 3.202)$, $(1.470, -0.195)$
+?? all(abs(4*v**3-10*v+2)<0.02 for v in [-1.673,0.203,1.470]) and abs((-1.67298)**4-5*(-1.67298)**2+2*(-1.67298)+3+6.507)<0.001
+(b) [1] State the range of $f$.
+~plan Both ends rise, so only the lowest point limits the outputs.
+>> $f(x) \ge -6.507$ || Use the lower of the two minimum values. || A1
+~rule Domain and range
+~check The other minimum, $-0.195$, is higher.
+= $f(x) \ge -6.507$
+?? -6.507<-0.195
+@@page 12 | Equation solvers | 12 | | Calculator use | C
+Enter polynomial and simultaneous equations into the calculator's solvers.
+@@mcq Key idea
+Which values of $a$, $b$ and $c$ do you enter in a solver for $ax^2 + bx + c = 0$ to solve $3x^2 = 7x - 2$?
+* $a = 3$, $b = -7$, $c = 2$ :: Moving both terms left changes both signs.
+- $a = 3$, $b = 7$, $c = -2$ :: The terms must move to the left side first. ::: Read the numbers without moving them.
+- $a = 3$, $b = 7$, $c = 2$ :: The sign of the $x$ term changes. ::: Dropped the signs.
+- $a = 3$, $b = -7$, $c = -2$ :: The constant also changes sign. ::: Changed one sign only.
+~plan The solver needs zero on one side.
+>> $3x^2 - 7x + 2 = 0$ || Subtract $7x$ and add $2$ on both sides.
+~rule Equation solver form
+~check One solution, $x = 2$, fits both forms: $3(2)^2 = 12$ and $7(2) - 2 = 12$.
+@@mcq Common mistake
+A solver needs each equation as $ax + by = c$. What do you enter for $y = 4x - 5$?
+* $a = 4$, $b = -1$, $c = 5$ :: This is $4x - y = 5$.
+- $a = 4$, $b = 1$, $c = 5$ :: The sign of $y$ changes when it crosses over. ::: Lost the sign of $y$.
+- $a = 4$, $b = -1$, $c = -5$ :: The constant moves to the other side. ::: Kept the sign of the constant.
+- $a = 1$, $b = 4$, $c = -5$ :: The first box is for $x$. ::: Entered the numbers in the order written.
+~plan Put the $x$ and $y$ terms on one side and the number on the other.
+>> $4x - y = 5$ || Subtract $y$ and add $5$ on both sides.
+~rule Equation solver form
+~check $x = 2$, $y = 3$ fits both $y = 4x - 5$ and $4x - y = 5$.
+@@frq On-level | A cubic
+Solve $2x^3 - 5x^2 = 8x - 6$.
+(a) [3] Give all solutions correct to $3$ significant figures.
+~plan Rewrite with zero on one side, then use the polynomial solver.
+>> $2x^3 - 5x^2 - 8x + 6 = 0$ || Move every term to the left. || M1
+~rule Equation solver form
+>> $x = -1.50$ || Enter $2$, $-5$, $-8$, $6$ in the degree $3$ solver. || A1
+>> $x = 0.586$ or $x = 3.41$ || Read the other two roots. || A1
+~check The roots add to $2.496$, close to $2.5 = \dfrac{5}{2}$.
+= $-1.50$, $0.586$, $3.41$
+?? all(abs(2*v**3-5*v**2-8*v+6)<0.1 for v in [-1.5,0.5858,3.4142])
+@@frq Advanced | Three prices
+Two coffees, one tea and one muffin cost $140.50$ baht. One coffee, three teas and two muffins cost $204$ baht. Three coffees, two teas and four muffins cost $331$ baht.
+(a) [2] Write three equations. Define your letters.
+~plan Each sentence about an order gives one equation.
+>> Let $c$, $t$ and $m$ be the prices of a coffee, a tea and a muffin in baht. || Name the three prices. || M1
+>> $2c + t + m = 140.5$, $c + 3t + 2m = 204$, $3c + 2t + 4m = 331$ || Translate the three orders. || A1
+~rule Equation solver form
+~check Each equation has one term for each item in the order.
+= $2c + t + m = 140.5$, $c + 3t + 2m = 204$, $3c + 2t + 4m = 331$
+?? 2*35+28+42.5==140.5 and 35+3*28+2*42.5==204 and 3*35+2*28+4*42.5==331
+(b) [2] Find each price.
+~plan Enter the coefficients in the simultaneous equation solver with three unknowns.
+>> Enter $2, 1, 1, 140.5$; then $1, 3, 2, 204$; then $3, 2, 4, 331$. || Fill one row for each equation. || M1
+>> Coffee $35$ baht, tea $28$ baht, muffin $42.50$ baht || Read the solution. || A1
+~rule Equation solver form
+~check Squaring by hand agrees: $2(35) + 28 + 42.5 = 140.5$.
+= Coffee $35$, tea $28$, muffin $42.50$ baht
+?? 2*35+28+42.5==140.5
+@@page 13 | Showing the setup | 13 | 10 | Calculator use | C
+Write the mathematics behind a calculator answer.
+@@mcq Key idea
+You solve $x^2e^x = 3$ on a calculator. Which working is best?
+* $x^2e^x = 3$, so $x \approx 1.033$ :: The equation and the value are both written.
+- Y1$=$X²e^X, G-Solv, $1.033$ :: Key presses are not mathematics. ::: Copied the screen.
+- $1.033$ :: Nothing shows where it came from. ::: Wrote only the answer.
+- Used the graph, $x \approx 1.033$ :: Say which equation was graphed. ::: Named the tool, not the setup.
+~plan A reader needs the equation that was solved and the result.
+>> $x^2e^x = 3$, so $x \approx 1.033$ || State the equation, then the value.
+~rule Showing the setup
+~check Compare with the exact value: $1.033^2 e^{1.033} = 3.00$.
+@@mcq First step
+Two sides of a triangle are $5$ and $8$, with a $70^\circ$ angle between them. Which line shows the setup for the third side $c$?
+* $c^2 = 5^2 + 8^2 - 2(5)(8)\cos 70^\circ$ :: The formula is written with the values in it.
+- $\sqrt{}$($5$^$2$+$8$^$2$-$2$*$5$*$8$*COS($70$)) :: This is calculator syntax. ::: Copied the entry line.
+- Cosine rule, $c \approx 7.85$ :: No values are shown. ::: Named the rule and jumped to the answer.
+- $c = 5 + 8 - \cos 70^\circ$ :: This is not a rule for triangles. ::: Combined the numbers without a rule.
+~plan The setup is the rule with the numbers substituted, in normal notation.
+>> $c^2 = 5^2 + 8^2 - 2(5)(8)\cos 70^\circ$ || Substitute into the cosine rule.
+~rule Showing the setup
+>> [[geo auto | poly 0,0 8,0 1.71,4.70 | side 0,0 8,0 8 | side 1.71,4.70 0,0 5 | side 8,0 1.71,4.70 c | ang 0,0 8,0 1.71,4.70 70°]] || The unknown side c is opposite the given angle.
+~check The value $c \approx 7.85$ lies between $8 - 5$ and $8 + 5$.
+@@frq On-level | Where two graphs meet
+The graphs of $y = 2^x$ and $y = 10 - x$ meet at $P$.
+
+[[plot -1 6 -1 12 | fn 2^x | line -1,10 | step 1 2]]
+(a) [1] Write the equation you solve to find the $x$-coordinate of $P$.
+~plan At a meeting point the two $y$ values are equal.
+>> $2^x = 10 - x$ || Set the two expressions equal. || A1
+~rule Intersections
+~check The equation has one unknown, $x$.
+= $2^x = 10 - x$
+?? abs(2**2.83996-(10-2.83996))<0.001
+(b) [2] Find the coordinates of $P$, correct to $3$ decimal places.
+~plan Use the intersection command, then report both coordinates.
+>> $x \approx 2.840$ || Use G-Solv, ISCT. || A1
+>> $y = 10 - 2.83996\ldots \approx 7.160$ || Substitute the unrounded $x$. || A1
+!> In Desmos, graph both functions and tap the point where they meet. It shows both coordinates.
+~rule Showing the setup
+~check Testing a value confirms it: $2^{2.840} = 7.16$.
+= $(2.840, 7.160)$
+?? abs(2**2.83996-7.16004)<0.001
+@@frq Advanced | A complete answer
+A town of $300$ people grows by $10.5\%$ each year. Asked when the population reaches $600$, a student writes only "$6.94$".
+(a) [3] Write a complete answer.
+~plan State the model and equation, say how it was solved, and give the unit.
+>> $300(1.105)^t = 600$, where $t$ is the number of years. || Write the equation. || M1
+~rule Exponential growth | $a = 300$, $r = 0.105$
+>> The graphs of $y = 300(1.105)^t$ and $y = 600$ meet at $t = 6.942\ldots$ || State what was graphed. || A1
+>> The population reaches $600$ after about $6.94$ years. || Answer in words with units. || A1
+~rule Showing the setup
+~check Substituting back shows $300(1.105)^{6.942} = 600.0$.
+= $300(1.105)^t = 600$, so $t \approx 6.942$ years
+?? abs(300*1.105**6.942-600)<0.05
+@@page 14 | Writing inequalities | 14 | | Inequality and interval notation | NC
+Write inequalities from words, number lines and rounded values.
+@@mcq Key idea
+Which means "$x$ is at least $5$ but less than $12$"?
+* $5 \le x < 12$ :: $5$ is allowed and $12$ is not.
+- $5 < x < 12$ :: "At least $5$" includes $5$. ::: Read "at least" as "more than".
+- $5 < x \le 12$ :: The two symbols are swapped. ::: Swapped which end is included.
+- $5 \le x \le 12$ :: "Less than $12$" does not include $12$. ::: Included both ends.
+~plan Decide for each end whether the boundary value is allowed.
+>> At least $5$: $x \ge 5$. Less than $12$: $x < 12$. || Translate each phrase.
+~rule Words for inequalities
+>> [[nl 0 15 1 | [5,12) ]] || Closed at 5, open at 12.
+~check $x = 5$ fits the words and $x = 12$ does not.
+@@mcq Conclusion
+Which inequality does the number line show?
+
+[[nl -5 5 1 | (-2,3] ]]
+
+* $-2 < x \le 3$ :: Open at $-2$ and closed at $3$.
+- $-2 \le x < 3$ :: The open circle is at $-2$. ::: Swapped open and closed circles.
+- $-2 < x < 3$ :: The circle at $3$ is closed. ::: Treated both circles as open.
+- $x < -2$ or $x \ge 3$ :: The shading is between the circles. ::: Described the unshaded parts.
+~plan Read the two ends and the circle at each one, then the shading.
+>> Open circle at $-2$, closed circle at $3$, shading between. || Read the picture.
+~rule Circles on a number line
+~check $x = 0$ is shaded and satisfies $-2 < x \le 3$.
+@@frq On-level | Words to symbols
+Write each statement as an inequality.
+(a) [1] $x$ is no more than $8$.
+~plan "No more than" allows the value itself.
+>> $x \le 8$ || Translate the phrase. || A1
+~rule Words for inequalities
+~check $8$ is no more than $8$.
+= $x \le 8$
+?? 8<=8
+(b) [1] $x$ is positive and at most $20$.
+~plan There are two conditions, and only one of them includes its end.
+>> $0 < x \le 20$ || Combine the two conditions. || A1
+~rule Words for inequalities
+~check $0$ is not positive, and $20$ is allowed.
+= $0 < x \le 20$
+?? 0<20<=20
+(c) [1] $x$ is less than $-1$ or greater than $4$.
+~plan The two parts do not overlap, so they cannot be joined in one chain.
+>> $x < -1$ or $x > 4$ || Write two inequalities joined by "or". || A1
+~rule Compound inequality
+>> [[nl -5 7 1 | (-oo,-1) U (4,oo)]] || Two separate rays.
+~check No number is both below $-1$ and above $4$.
+= $x < -1$ or $x > 4$
+?? -2<-1 and 5>4
+@@frq Advanced | A rounded mass
+A mass $m$ is $6.4$ kg, correct to $1$ decimal place.
+(a) [2] Write the possible values of $m$ as an inequality.
+~plan Go half a step of $0.1$ to each side of $6.4$.
+>> $6.4 - 0.05 = 6.35$ and $6.4 + 0.05 = 6.45$ || Find the two boundaries. || M1
+>> $6.35 \le m < 6.45$ || Include the lower boundary only. || A1
+~rule Bounds of a rounded value | $r = 6.4$, $u = 0.1$
+~check $6.42$ lies in the interval and rounds to $6.4$.
+= $6.35 \le m < 6.45$
+?? abs(6.4-0.05-6.35)<1e-9
+(b) [1] Explain why one end uses $\le$ and the other uses $<$.
+~plan Round each boundary itself and see where it goes.
+>> $6.35$ rounds up to $6.4$, so it is included. $6.45$ rounds up to $6.5$, so it is not. || Test both boundaries. || R1
+~rule Decimal places | one place
+~check $6.449$ still rounds to $6.4$.
+= Only $6.35$ rounds to $6.4$
+?? 6.35<6.45
+@@page 15 | Interval notation | 15 | 14 | Inequality and interval notation | NC
+Change between inequalities, number lines and interval notation.
+@@mcq Key idea
+Write $-3 < x \le 7$ in interval notation.
+* $(-3, 7]$ :: Round at the excluded end, square at the included end.
+- $[-3, 7)$ :: The brackets are the wrong way round. ::: Swapped the two brackets.
+- $(-3, 7)$ :: $7$ is included. ::: Used round brackets for both.
+- $[-3, 7]$ :: $-3$ is not included. ::: Used square brackets for both.
+~plan Choose each bracket from the inequality sign next to that number.
+>> $-3$ is excluded and $7$ is included, so $(-3, 7]$. || Match each end to its bracket.
+~rule Interval notation
+>> [[nl -5 9 1 | (-3,7] ]] || The same interval on a number line.
+~check $7$ belongs to the interval and $-3$ does not.
+@@mcq Common mistake
+Write $x \ge 4$ in interval notation.
+* $[4, \infty)$ :: Infinity always takes a round bracket.
+- $(4, \infty)$ :: $4$ is included. ::: Used a round bracket for $\ge$.
+- $[4, \infty]$ :: Infinity cannot be included. ::: Closed the infinite end.
+- $(-\infty, 4]$ :: That is $x \le 4$. ::: Read the direction backwards.
+~plan The set starts at $4$ and has no upper end.
+>> $[4, \infty)$ || Include $4$ and leave infinity open.
+~rule Interval notation
+~check $5$ is in the set and $3$ is not.
+@@frq On-level | Both directions
+Change each to the other notation. A reversed square bracket, as in $]2, 5]$, is another way to show an excluded end.
+(a) [1] Write $(-\infty, 2.5)$ as an inequality.
+~plan There is no lower end, so only one inequality is needed.
+>> $x < 2.5$ || Read the upper end, which is excluded. || A1
+~rule Interval notation
+~check $2.4$ fits and $2.5$ does not.
+= $x < 2.5$
+?? 2.4<2.5
+(b) [1] Write $-1 \le x < 6$ in interval notation.
+~plan One end is included and the other is not.
+>> $[-1, 6)$ || Square at $-1$, round at $6$. || A1
+~rule Interval notation
+~check The smaller number is written first.
+= $[-1, 6)$
+?? -1<6
+(c) [1] Write $]2, 5]$ as an inequality.
+~plan The bracket at $2$ faces outward, which excludes $2$.
+>> $2 < x \le 5$ || Exclude $2$ and include $5$. || A1
+~rule Interval notation
+~check $]2, 5]$ means the same as $(2, 5]$.
+= $2 < x \le 5$
+?? 2<5<=5
+@@frq Advanced | Find the errors
+Each interval is written incorrectly. Correct it and explain.
+(a) [2] $(5, 2]$, meant to show $2 < x \le 5$.
+~plan Compare the order of the numbers and the bracket beside each.
+>> $(2, 5]$ || Write the smaller number first, keeping each bracket with its own end. || A1
+>> The left number must be the lower end. $2$ is excluded and $5$ is included. || Explain the correction. || R1
+~rule Interval notation
+~check $3$ lies between $2$ and $5$.
+= $(2, 5]$
+?? 2<5
+(b) [2] $[3, \infty]$, meant to show $x \ge 3$.
+~plan Check the bracket at the infinite end.
+>> $[3, \infty)$ || Open the infinite end. || A1
+>> $\infty$ is not a number, so it cannot be included. || Explain the correction. || R1
+~rule Interval notation
+~check Every number from $3$ upward is still in the set.
+= $[3, \infty)$
+?? 3<=100
+@@page 16 | Union and intersection | 16 | 15 | Inequality and interval notation | NC
+Combine intervals with union and intersection.
+@@mcq Key idea
+Write "$x < -2$ or $x \ge 5$" in interval notation.
+* $(-\infty, -2) \cup [5, \infty)$ :: "Or" joins the two rays with a union.
+- $(-\infty, -2) \cap [5, \infty)$ :: No number is in both rays. ::: Read "or" as an intersection.
+- $(-2, 5]$ :: That is the gap between them. ::: Described the values left out.
+- $[5, -2)$ :: An interval runs from the smaller number to the larger. ::: Joined the ends into one interval.
+~plan Each inequality is a ray, and "or" keeps both.
+>> $(-\infty, -2) \cup [5, \infty)$ || Write each ray and join them.
+~rule Union and intersection
+>> [[nl -6 9 1 | (-oo,-2) U [5,oo)]] || Both rays are kept.
+~check $-3$ and $6$ are included, and $0$ is not.
+@@mcq First step
+Find $[-1, 6] \cap (2, 9)$.
+* $(2, 6]$ :: This is where the two intervals overlap.
+- $[-1, 9)$ :: That is the union. ::: Took the union.
+- $[2, 6]$ :: $2$ is not in the second interval. ::: Included an end that one interval leaves out.
+- $(2, 9)$ :: Numbers above $6$ are not in the first interval. ::: Kept the second interval.
+~plan An intersection keeps only the numbers that are in both.
+>> [[nl -3 11 1 | A: [-1,6] | B: (2,9)]] || Draw both intervals.
+>> $(2, 6]$ || Keep the overlap, checking each end.
+~rule Union and intersection
+~check $2$ is missing from $(2, 9)$, and $6$ is in both.
+@@frq On-level | Left out values
+Write each set in interval notation.
+(a) [1] All real numbers except $3$.
+~plan Removing one number splits the line into two rays.
+>> $(-\infty, 3) \cup (3, \infty)$ || Join the parts on each side of $3$. || A1
+~rule Union and intersection
+~check $3$ is in neither part.
+= $(-\infty, 3) \cup (3, \infty)$
+?? 2<3<4
+(b) [2] The domain of $f(x) = \dfrac{1}{(x - 1)(x + 4)}$.
+~plan A fraction is undefined where its denominator is zero.
+>> $x \ne 1$ and $x \ne -4$ || Set each factor of the denominator not equal to $0$. || M1
+~rule Excluded values
+>> $(-\infty, -4) \cup (-4, 1) \cup (1, \infty)$ || Cut the line at both values. || A1
+~check $f(0) = -\dfrac14$ exists, but $f(1)$ does not.
+= $(-\infty, -4) \cup (-4, 1) \cup (1, \infty)$
+?? (1-1)*(1+4)==0 and (-4-1)*(-4+4)==0
+@@frq Advanced | Two sets
+Let $A = (-4, 3]$ and $B = [0, 8)$.
+
+[[nl -6 10 1 | A: (-4,3] | B: [0,8)]]
+(a) [1] Find $A \cap B$.
+~plan Keep the numbers that are in both sets.
+>> $[0, 3]$ || Take the overlap. || A1
+~rule Union and intersection
+~check $0$ and $3$ are each in both sets.
+= $[0, 3]$
+?? 0<=3
+(b) [1] Find $A \cup B$.
+~plan Keep every number that is in at least one set.
+>> $(-4, 8)$ || Join from the lowest end to the highest, since the sets overlap. || A1
+~rule Union and intersection
+~check Neither $-4$ nor $8$ is in either set.
+= $(-4, 8)$
+?? -4<8
+(c) [2] Find the values that are in $A$ but not in $B$.
+~plan Remove from $A$ the part that $B$ also covers.
+>> $B$ begins at $0$ and includes $0$. || Find where the removal starts. || M1
+>> $(-4, 0)$ || Keep what is left of $A$, excluding $0$. || A1
+~rule Interval notation
+~check $-1$ is in $A$ only, and $0$ is in both.
+= $(-4, 0)$
+?? -4<-1<0
+@@page 17 | Domain and range | 17 | 15, 16 | Inequality and interval notation | NC
+State the domain and range of a function in either notation.
+@@mcq Key idea
+What is the domain of the function shown?
+
+[[plot -5 6 -1 8 | fn 1+5((x+3)/7)^2 ; -3 4 | seg -3,1 -3,1 c | open 4,6 | dots -3,1]]
+
+* $[-3, 4)$ :: The left end is included and the right end is not.
+- $(-3, 4]$ :: The closed point is on the left. ::: Swapped the two ends.
+- $[-3, 4]$ :: The point at $x = 4$ is open. ::: Ignored the open circle.
+- $[1, 6)$ :: These are the $y$ values. ::: Gave the range.
+~plan The domain is read along the horizontal axis.
+>> The graph runs from $x = -3$, included, to $x = 4$, excluded. || Read the ends from left to right.
+~rule Domain and range
+~check $x = 0$ has a point on the graph, and $x = 4$ does not.
+@@mcq Common mistake
+What is the range of $f(x) = (x - 2)^2 - 5$?
+* $[-5, \infty)$ :: The lowest value is $-5$, and it is reached.
+- $(-5, \infty)$ :: $-5$ is reached at $x = 2$. ::: Left out the vertex.
+- $[2, \infty)$ :: $2$ is the input at the vertex. ::: Used the $x$ value of the vertex.
+- $(-\infty, -5]$ :: The parabola opens upward. ::: Turned the parabola upside down.
+~plan The square is never negative, so it sets the lowest value.
+>> $(x - 2)^2 \ge 0$, so $f(x) \ge -5$. || Find the least value.
+~rule Vertex form | vertex $(2, -5)$
+~check The graph has its lowest point $(2, -5)$, and $f(0) = -1$ is higher.
+@@frq On-level | A root function
+Let $f(x) = \sqrt{2x - 7} + 1$.
+(a) [2] State the domain in interval notation.
+~plan The number under a square root cannot be negative.
+>> $2x - 7 \ge 0$ || Set the radicand at least $0$. || M1
+~rule Even root domain
+>> $[3.5, \infty)$ || Solve and write the interval. || A1
+~check $f(3.5) = 1$, and $f(3)$ is not real.
+= $[3.5, \infty)$
+?? 2*3.5-7==0
+(b) [1] State the range in interval notation.
+~plan A square root starts at $0$ and grows.
+>> $[1, \infty)$ || Add $1$ to the values $0$ and upward. || A1
+~rule Domain and range
+~check The lowest value, $1$, happens at $x = 3.5$.
+= $[1, \infty)$
+?? sqrt(Integer(0))+1==1 and 2*3.5-7==0
+@@frq Advanced | A restricted domain
+Let $f(x) = x^2 - 6x + 4$ for $1 \le x < 7$.
+(a) [3] Find the range of $f$.
+~plan The vertex may lie inside the domain, so check it as well as both ends.
+>> $x = -\dfrac{-6}{2(1)} = 3$, and $f(3) = -5$ || Find the vertex and check that it is in the domain. || M1
+~rule Axis of symmetry | $a = 1$, $b = -6$
+>> $f(1) = -1$ and $f(x)$ approaches $11$ as $x$ approaches $7$ || Evaluate at both ends. || A1
+>> $[-5, 11)$ || Include the minimum and exclude $11$. || A1
+>> [[plot -1 8 -7 13 | fn x^2-6x+4 ; 1 7 | pt 3,-5 s (3, -5) | dots 1,-1 | open 7,11 | step 1 2]] || The graph on its domain.
+~check $f(6) = 4$ lies inside the range.
+= $[-5, 11)$
+?? 9-18+4==-5 and 1-6+4==-1 and 49-42+4==11
+(b) [1] A student uses $f(1)$ and $f(7)$ and writes $[-1, 11)$. Explain the mistake.
+~plan Ask whether the lowest point is at an end.
+>> The lowest point is the vertex $(3, -5)$, which is inside the domain and not at an end. || Point to the vertex. || R1
+~rule Domain and range
+~check $f(3) = -5$ is below $-1$.
+= The vertex gives the lowest value
+?? -5<-1
+@@page 18 | Intervals from a graph | 18 | 15, 16 | Inequality and interval notation | C
+Read from a graph where a function is negative or increasing, and solve inequalities.
+@@mcq Key idea
+The parabola shown has zeros at $x = -1$ and $x = 4$. Where is $f(x) < 0$?
+
+[[plot -4 7 -7 6 | fn (x+1)(x-4) | step 1 2]]
+
+* $(-1, 4)$ :: The graph is below the axis between the zeros.
+- $(-\infty, -1) \cup (4, \infty)$ :: There the graph is above the axis. ::: Described where $f$ is positive.
+- $[-1, 4]$ :: At the zeros $f(x)$ equals $0$. ::: Included the zeros in a strict inequality.
+- $(-4, 1)$ :: The zeros are $-1$ and $4$. ::: Swapped the signs of the zeros.
+~plan Negative means below the $x$-axis.
+>> The graph is below the axis for $-1 < x < 4$. || Read the part under the axis.
+~rule Sign from a graph
+~check The graph at $x = 0$ is below the axis.
+@@mcq Common mistake
+A cubic graph has a local maximum at $(-2, 5)$ and a local minimum at $(3, -4)$. Where is it increasing?
+
+[[plot -6 7 -7 8 | fn -4+54(x^3/3-x^2/2-6x+13.5)/125 | @ -2,5 3,-4 | step 2 2]]
+
+* $(-\infty, -2)$ and $(3, \infty)$ :: The graph rises before the maximum and after the minimum.
+- $(-2, 3)$ :: The graph falls there. ::: Chose the decreasing part.
+- $(-\infty, 5)$ and $(-4, \infty)$ :: Intervals are given by $x$ values. ::: Used the $y$ values.
+- $(-4, 5)$ :: These are $y$ values. ::: Read along the vertical axis.
+~plan Read from left to right and give the $x$ values where the graph rises.
+>> It rises up to $x = -2$, falls to $x = 3$, then rises. || Follow the curve.
+~rule Increasing and decreasing
+~check At $x = 5$ the graph is climbing.
+@@frq On-level | A quadratic inequality
+Use a graph to solve $x^2 - 3x - 5 \ge 0$.
+(a) [2] Give the answer as an inequality, with end values correct to $3$ decimal places.
+~plan Find the zeros, then keep the parts of the graph on or above the axis.
+>> $x = -1.193$ and $x = 4.193$ || Find the zeros with G-Solv, ROOT. || M1
+>> [[plot -4 7 -9 8 | fn x^2-3x-5 | step 1 2]] || The graph is above the axis outside the zeros.
+>> $x \le -1.193$ or $x \ge 4.193$ || Keep the outside parts, including the zeros. || A1
+!> In Desmos, graph the function and tap the two points on the $x$-axis.
+~rule Sign from a graph
+~check $x = 0$ gives $-5$, so the middle is not included.
+= $x \le -1.193$ or $x \ge 4.193$
+?? abs((3-sqrt(29))/2+1.193)<0.0005 and abs((3+sqrt(29))/2-4.193)<0.0005
+(b) [1] Write the answer in interval notation.
+~plan Two rays need a union.
+>> $(-\infty, -1.193] \cup [4.193, \infty)$ || Include both zeros with square brackets. || A1
+~rule Union and intersection
+~check Infinity has round brackets.
+= $(-\infty, -1.193] \cup [4.193, \infty)$
+?? -1.193<4.193
+@@frq Advanced | Below the line
+Consider $e^{0.3x} < 2x + 1$.
+(a) [2] Sketch $y = e^{0.3x}$ and $y = 2x + 1$ on one set of axes.
+~plan Choose a window wide enough to show both places where the graphs meet.
+>> [[plot -2 12 -3 30 | fn e^(0.3x) | line 2,1 | step 2 5]] || Draw the line through its intercept and the exponential through (0, 1). || A1
+~rule Viewing window
+>> The graphs meet at $(0, 1)$ and again near $x = 10$. || Mark both meeting points. || A1
+~check Both graphs pass through $(0, 1)$.
+= A rising curve and a line meeting at $x = 0$ and near $x = 10$
+?? abs(exp(0)-1)<1e-9
+(b) [2] Solve the inequality, giving end values correct to $3$ decimal places.
+~plan Find the meeting points, then take the inputs where the curve is under the line.
+>> $x = 0$ and $x = 10.216$ || Use G-Solv, ISCT. || M1
+>> $0 < x < 10.216$ || Keep the interval where the curve is below. || A1
+!> In Desmos, graph both sides and tap the two points where they meet.
+~rule Intersections
+~check At $x = 5$, $e^{1.5} = 4.48$ is less than $11$.
+= $0 < x < 10.216$
+?? abs(exp(0.3*10.216)-(2*10.216+1))<0.01
+(c) [1] Explain why the end values are not included.
+~plan Think about what is true at an end value.
+>> At each end the two sides are equal, and $<$ does not allow equality. || State the reason. || R1
+~rule Words for inequalities
+~check The left end shows it: $e^0$ and $2(0) + 1$ are both $1$.
+= The two sides are equal there
+?? exp(0)==1
