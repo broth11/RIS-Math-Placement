@@ -1,0 +1,244 @@
+@@mcq 1 | First step
+In triangle $PQR$, $P = 40^\circ$, $Q = 75^\circ$ and side $PQ = 12$. What should you find first to get side $QR$?
+* Angle $R$ :: It is the angle opposite the known side.
+- Side $PR$ :: That needs angle $R$ too. ::: Skipped a step.
+- The area :: The area needs two sides. ::: Chose an unrelated quantity.
+- $\cos P$ with the cosine relation :: Only one side is known. ::: Used two sides that are not known.
+~plan The sine relation needs a side with its opposite angle.
+>> $R = 180^\circ - 40^\circ - 75^\circ = 65^\circ$ || Complete the angles first.
+~rule Law of sines
+~check The three angles then add to a straight angle.
+?? 180-40-75==65
+@@mcq 2 | Conclusion
+What is the angle between $\langle 4, 0\rangle$ and $\langle 3, 3\rangle$?
+* $45^\circ$ :: $\cos\theta = \dfrac{12}{4 \cdot 3\sqrt2}$.
+- $90^\circ$ :: The dot product is not zero. ::: Took them for perpendicular.
+- $30^\circ$ :: The second arrow has equal parts. ::: Misread the direction.
+- $60^\circ$ :: Equal components give a half right angle. ::: Used the wrong special angle.
+~plan Use the dot product and the two lengths.
+>> $\cos\theta = \dfrac{12}{4\cdot 3\sqrt2} = \dfrac{\sqrt2}{2}$, where $\theta$ is the angle || Divide by the lengths.
+~rule Dot product
+~check The second arrow lies on the line $y = x$.
+?? simplify(12/(4*sqrt(18))-sqrt(2)/2)==0
+@@mcq 3 | Exam style
+If $\dfrac{4}{(x - 1)(x + 3)} = \dfrac{A}{x - 1} + \dfrac{B}{x + 3}$, what is $A + B$?
+* $0$ :: $A = 1$ and $B = -1$.
+- $2$ :: The constants have opposite signs. ::: Gave both a plus sign.
+- $4$ :: That is the numerator. ::: Copied the top.
+- $-2$ :: The first constant is positive. ::: Made both negative.
+~plan Find each constant with a root of its factor.
+>> $4 = A(x + 3) + B(x - 1)$ gives $A = 1$ and $B = -1$ || Substitute each root.
+~rule Partial fractions
+~check The $x$ terms must cancel, so the sum is zero.
+?? 4==1*(1+3)
+@@mcq 4 | Common mistake
+Which equals $\dfrac{2i}{1 + i}$?
+* $1 + i$ :: $\dfrac{2i(1 - i)}{2}$.
+- $2i$ :: The bottom cannot be ignored. ::: Dropped the denominator.
+- $1 - i$ :: $-2i^2 = +2$. ::: Made a sign slip.
+- $i$ :: The $1$ in the bottom matters. ::: Cancelled the $i$ only.
+~plan Multiply by the conjugate of the bottom.
+>> $\dfrac{2i(1 - i)}{1 + 1} = \dfrac{2i + 2}{2}$ || Expand the top.
+~rule Dividing complex numbers
+~check The product $(1 + i)(1 + i)$ equals $2i$.
+?? expand((1+I)*(1+I))==2*I
+@@mcq 5 | First step
+For $f(x) = x^2 + 1$, what is $f(x + h) - f(x)$?
+* $2xh + h^2$ :: The constants cancel.
+- $2xh + h^2 + 2$ :: The $1$ is subtracted. ::: Added the constants.
+- $h^2$ :: The cross term remains. ::: Squared the terms separately.
+- $2x + h$ :: That is after dividing by $h$. ::: Divided too early.
+~plan Expand the new input, then subtract all of the old value.
+>> $(x + h)^2 + 1 - x^2 - 1 = 2xh + h^2$ || Simplify the difference.
+~rule Difference quotient
+~check At $x = 1$, $h = 1$ the change is three.
+?? (4+1)-(1+1)==3
+@@frq 1 | On-level | A sail
+A triangular sail has sides $6$ m, $9$ m and $11$ m.
+
+[[geo auto | poly 0,0 9,0 -0.22,6 | side 9,0 0,0 9 m | side 0,0 -0.22,6 6 m | side -0.22,6 9,0 11 m | tag 0,0 sw C]]
+(a) [3] Find the angle opposite the $11$ m side.
+~plan The cosine relation gives an angle from three sides.
+>> $\cos C = \dfrac{6^2 + 9^2 - 11^2}{2(6)(9)}$, where $C$ faces the $11$ m side || Set up. || M1
+~rule Law of cosines
+>> $\cos C = -\dfrac{1}{27}$ || Reduce. || A1
+>> $C \approx 92.1^\circ$ || Inverse cosine. || A1
+~check A slightly negative cosine is just past a right angle.
+= $92.1^\circ$
+?? Rational(36+81-121,108)==-Rational(1,27) and abs(N(acos(-Rational(1,27))*180/pi)-92.1)<0.05
+(b) [2] Find the area of the sail.
+~plan Use two sides and the angle found.
+>> $\dfrac12(6)(9)\sin 92.1^\circ$ || Set up. || M1
+~rule Area from two sides and an angle
+>> $\approx 27.0$ m$^2$ || Work out the value. || A1
+~check It is close to half of six times nine.
+= $27.0$ m$^2$
+?? abs(N(27*sin(acos(-Rational(1,27))))-26.98)<0.01
+@@frq 2 | On-level | A tow
+Two tugboats pull a barge with forces $\langle 400, 150\rangle$ and $\langle 300, -250\rangle$, in newtons.
+(a) [3] Find the resultant and its magnitude.
+~plan Add components, then use Pythagoras.
+>> $\langle 700, -100\rangle$ || Add matching parts. || A1
+~rule Vector addition
+>> $\sqrt{700^2 + 100^2}$ || Take the length. || M1
+~rule Vector magnitude
+>> $\approx 707$ N || Work out the value. || A1
+~check The resultant is longer than either single pull.
+= $\langle 700, -100\rangle$; $707$ N
+?? abs(N(sqrt(490000+10000))-707.1)<0.05
+(b) [2] Find the direction, measured from the positive $x$-axis.
+~plan The vector lies in quadrant IV.
+>> $\tan\theta = -\dfrac{100}{700}$, where $\theta$ is the direction || Ratio of parts. || M1
+~rule Tangent ratio
+>> $\theta \approx -8.1^\circ$ || Inverse tangent. || A1
+~check A small negative angle means just below the axis.
+= $-8.1^\circ$
+?? abs(N(atan(-Rational(1,7))*180/pi)+8.13)<0.01
+@@frq 3 | On-level | A repeated root
+(a) [4] Decompose $\dfrac{2x + 9}{(x + 3)^2}$.
+~plan Use each power of the factor.
+>> $\dfrac{A}{x + 3} + \dfrac{B}{(x + 3)^2}$ for constants $A$ and $B$ || Set up. || M1
+~rule Fractions with a repeated factor
+>> $2x + 9 = A(x + 3) + B$ || Clear fractions. || M1
+>> $A = 2$ || Compare the $x$ terms. || A1
+>> $B = 3$ || Use $x = -3$. || A1
+~check The sum at $x = 0$ equals one.
+= $\dfrac{2}{x + 3} + \dfrac{3}{(x + 3)^2}$
+?? simplify(2/(x+3)+3/(x+3)**2-(2*x+9)/(x+3)**2)==0
+(b) [2] Solve $\dfrac{2x + 9}{(x + 3)^2} = 0$.
+~plan A fraction is zero when its top is zero.
+>> $2x + 9 = 0$ || Set the numerator to zero. || M1
+~rule Zero of a fraction
+>> $x = -4.5$ || Solve the linear equation for the unknown. || A1
+~check The bottom is not zero there.
+= $x = -4.5$
+?? 2*(-4.5)+9==0
+@@frq 4 | On-level | A circuit
+The current in a circuit is $I = \dfrac{V}{Z}$, where $V = 26$ and $Z = 3 + 2i$.
+(a) [3] Find $I$ in standard form.
+~plan Divide using the conjugate.
+>> $I = \dfrac{26(3 - 2i)}{13}$ || Multiply by the conjugate. || M1
+~rule Dividing complex numbers
+>> $= 2(3 - 2i)$ || Simplify the fraction. || M1
+>> $= 6 - 4i$ || Multiply out the brackets. || A1
+~check $I \cdot Z$ returns $26$.
+= $6 - 4i$
+?? expand((6-4*I)*(3+2*I))==26
+(b) [2] Find $|I|$.
+~plan Length of the answer.
+>> $\sqrt{36 + 16}$ || Square the parts. || M1
+~skip rule: finding the length of a complex number
+>> $= 2\sqrt{13}$ || Collect the like terms. || A1
+~check This equals $26$ over the length of $Z$.
+= $2\sqrt{13}$
+?? simplify(26/sqrt(13)-2*sqrt(13))==0
+@@frq 5 | On-level | A cubic
+Let $f(x) = x^3 - x$.
+(a) [4] Show that $\dfrac{f(x + h) - f(x)}{h} = 3x^2 + 3xh + h^2 - 1$.
+~plan Expand the cube, subtract, then cancel.
+>> $f(x + h) = x^3 + 3x^2h + 3xh^2 + h^3 - x - h$ || Multiply out the brackets. || M1
+>> $f(x + h) - f(x) = 3x^2h + 3xh^2 + h^3 - h$ || Subtract. || A1
+>> $\dfrac{3x^2h + 3xh^2 + h^3 - h}{h}$ || Divide by $h$. || M1
+>> $= 3x^2 + 3xh + h^2 - 1$ || Cancel. || A1
+~rule Difference quotient
+~check Setting $x = 0$ gives $h^2 - 1$, which is $f(h)/h$.
+= Shown
+?? simplify(((x+h)**3-(x+h)-(x**3-x))/h-(3*x**2+3*x*h+h**2-1))==0
+(b) [2] Find the limit as $h \to 0$ and the points where it is zero.
+~plan Set $h$ to zero and solve.
+>> The limit is $3x^2 - 1$ || Let $h$ vanish. || A1
+~skip rule: letting h tend to zero in the simplified form
+>> $x = \pm\dfrac{1}{\sqrt3}$ || Solve $3x^2 - 1 = 0$. || A1
+~check Both roots have the same size.
+= $3x^2 - 1$; $x = \pm\dfrac{1}{\sqrt3}$
+?? simplify(3*(1/sqrt(3))**2-1)==0
+@@frq 1,2 | Multistage | Surveying a lake
+From point $O$, a surveyor measures $OA = 150$ m and $OB = 210$ m with $\angle AOB = 64^\circ$.
+
+[[geo auto | poly 0,0 210,0 65.8,134.8 | side 210,0 0,0 210 m | side 0,0 65.8,134.8 150 m | side 65.8,134.8 210,0 d | ang 0,0 210,0 65.8,134.8 64° | tag 0,0 sw O | tag 210,0 se B | tag 65.8,134.8 n A]]
+(a) [3] Find the distance $AB$ across the lake.
+~plan Use the cosine relation.
+>> Let $d$ be $AB$: $d^2 = 150^2 + 210^2 - 2(150)(210)\cos 64^\circ$ || Set up. || M1
+~rule Law of cosines
+>> $d^2 \approx 38983$ || Work out the value. || A1
+>> $d \approx 197$ m || Take the root. || A1
+~check The distance is less than $150 + 210$.
+= $197$ m
+?? abs(N(sqrt(22500+44100-63000*cos(64*pi/180)))-197.4)<0.1
+(b) [3] Find angle $OAB$.
+~plan Use the sine relation with the known side.
+>> $\dfrac{\sin A}{210} = \dfrac{\sin 64^\circ}{197.4}$, where $A$ is angle $OAB$ || Set up. || M1
+~rule Law of sines
+>> $\sin A \approx 0.956$ || Work out the value. || A1
+>> $A \approx 73.0^\circ$ || Inverse sine; the obtuse value is not possible. || A1
+~rule Ambiguous case
+~check The sides $210$ and $197$ face angles of $73^\circ$ and $64^\circ$.
+= $73.0^\circ$
+?? abs(N(asin(210*sin(64*pi/180)/197.4394)*180/pi)-72.98)<0.05
+(c) [3] Taking $O$ as the origin and $OB$ along the positive $x$-axis, find the vector $\overrightarrow{BA}$.
+~plan Write each point as a vector and subtract.
+>> $\vec B = \langle 210, 0\rangle$ and $\vec A = \langle 150\cos 64^\circ, 150\sin 64^\circ\rangle$ || Resolve the lengths. || M1
+~rule Vector components
+>> $\vec A - \vec B = \langle 65.76 - 210, 134.82\rangle$ || Subtract the parts. || M1
+~rule Vector addition
+>> $\approx \langle -144.2, 134.8\rangle$ || Work out the value. || A1
+~check Its length is about $197$, matching part (a).
+= $\langle -144.2, 134.8\rangle$
+?? abs(N(sqrt((150*cos(64*pi/180)-210)**2+(150*sin(64*pi/180))**2))-197.4)<0.1
+@@frq 3,5 | Multistage | A rate from a split
+Let $g(x) = \dfrac{3}{x^2 + 3x}$.
+(a) [3] Decompose $g$.
+~plan Factor the bottom first.
+>> $x^2 + 3x = x(x + 3)$ || Take out $x$. || M1
+>> $3 = A(x + 3) + Bx$ for constants $A$ and $B$ || Clear the denominators. || M1
+~rule Partial fractions
+>> $g(x) = \dfrac1x - \dfrac{1}{x + 3}$ || Use the roots. || A1
+~check At $x = 1$ this gives three quarters.
+= $\dfrac1x - \dfrac1{x+3}$
+?? simplify(1/x-1/(x+3)-3/(x*(x+3)))==0
+(b) [3] Find the average rate of change of $g$ on $[1, 3]$.
+~plan Use both values.
+>> $g(1) = \dfrac34$ and $g(3) = \dfrac16$ || Work out the value. || A1
+>> $\dfrac{1/6 - 3/4}{3 - 1}$ || Change over change. || M1
+~rule Average rate of change | $p = 1$, $q = 3$
+>> $= -\dfrac{7}{24}$ || Collect the like terms. || A1
+~check The function falls on this interval.
+= $-\dfrac7{24}$
+?? (Rational(1,6)-Rational(3,4))/2==-Rational(7,24)
+(c) [2] Explain what the sign of the answer shows.
+~plan A negative rate means the output falls.
+>> On average $g$ decreases by about $0.29$ per unit || State the meaning. || R1
+>> As $x$ grows, $x^2 + 3x$ grows, so the fraction shrinks || Give the reason. || R1
+~rule Increasing and decreasing
+~check The value at three is below the value at one.
+= $g$ decreases
+?? Rational(1,6)<Rational(3,4)
+@@frq 2,4 | Multistage | Rotations
+Let $z = 1 + \sqrt3\,i$.
+(a) [3] Write $z$ in polar form.
+~plan Find the length and the angle.
+>> $r = 2$ || Modulus. || A1
+>> $\theta = \dfrac\pi3$, where $\theta$ is the argument || Quadrant I. || A1
+>> $z = 2\left(\cos\dfrac\pi3 + i\sin\dfrac\pi3\right)$ || Assemble. || A1
+~rule Polar conversion
+~check Expanding returns $1 + \sqrt3 i$.
+= $2\left(\cos\tfrac\pi3 + i\sin\tfrac\pi3\right)$
+?? simplify(2*(cos(pi/3)+I*sin(pi/3))-(1+sqrt(3)*I))==0
+(b) [3] Find $\dfrac{z}{i}$ in standard and polar forms.
+~plan Dividing by $i$ turns the point clockwise by a quarter turn.
+>> $\dfrac{1 + \sqrt3 i}{i} = \sqrt3 - i$ || Multiply by the conjugate of $i$. || M1
+~rule Dividing complex numbers
+>> Length $2$ and angle $\dfrac\pi3 - \dfrac\pi2 = -\dfrac\pi6$ || Subtract the angle of $i$. || M1
+~rule Dividing in polar form
+>> $2\left(\cos\left(-\dfrac\pi6\right) + i\sin\left(-\dfrac\pi6\right)\right)$ || Write it. || A1
+~check Both forms give $\sqrt3 - i$.
+= $\sqrt3 - i$
+?? simplify((1+sqrt(3)*I)/I-(sqrt(3)-I))==0
+(c) [2] Show that $z$ and $\dfrac{z}{i}$ are perpendicular as vectors.
+~plan Test with the dot product.
+>> $\langle 1, \sqrt3\rangle\cdot\langle\sqrt3, -1\rangle = \sqrt3 - \sqrt3 = 0$ || Multiply matching parts. || M1
+~rule Dot product
+>> So they are perpendicular || State the result. || R1
+~check Their angles differ by a quarter turn.
+= Shown
+?? simplify(1*sqrt(3)+sqrt(3)*(-1))==0

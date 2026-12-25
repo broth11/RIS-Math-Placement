@@ -470,3 +470,18 @@ Double angle for cosine | $\cos 2\theta = \cos^2\theta - \sin^2\theta = 2\cos^2\
 Double angle for tangent | $\tan 2\theta = \dfrac{2\tan\theta}{1 - \tan^2\theta}$ | Put $A = B = \theta$ in the formula for $\tan(A + B)$.
 Ranges of inverse trigonometry | $\sin^{-1}x$ in $\left[-\dfrac\pi2, \dfrac\pi2\right]$, $\cos^{-1}x$ in $[0, \pi]$, $\tan^{-1}x$ in $\left(-\dfrac\pi2, \dfrac\pi2\right)$ | Each trigonometric function repeats, so it is restricted to one stretch where it is one-to-one before it is inverted.
 All solutions on an interval | $\sin\theta = k$: $\theta$ and $\pi - \theta$; $\cos\theta = k$: $\theta$ and $-\theta$; $\tan\theta = k$: $\theta$ and $\theta + \pi$; then add full turns | These are the pairs of points on the unit circle with the same height, the same distance across, or the same slope.
+
+# AP Precalculus: more topics on the placement test
+Law of sines | $\dfrac{a}{\sin A} = \dfrac{b}{\sin B} = \dfrac{c}{\sin C}$ | Each ratio equals the diameter of the circle through the three corners.
+Law of cosines | $c^2 = a^2 + b^2 - 2ab\cos C$ | A height splits the triangle into right triangles, and the cosine term corrects for the angle not being $90^\circ$.
+Ambiguous case | $\sin B = k < 1$ allows $B$ and $180^\circ - B$; keep each one with $A + B < 180^\circ$ | Supplementary angles have the same sine.
+Vector components | a vector of length $r$ in direction $\theta$ is $\langle r\cos\theta, r\sin\theta\rangle$ | The vector is the hypotenuse of a right triangle whose legs are the components.
+Vector magnitude | $|\langle a, b\rangle| = \sqrt{a^2 + b^2}$ | The two components are the legs of a right triangle.
+Vector addition | $\langle a, b\rangle + \langle c, d\rangle = \langle a + c, b + d\rangle$ and $k\langle a, b\rangle = \langle ka, kb\rangle$ | Following one arrow and then the other adds the steps in each direction.
+Unit vector | $\hat v = \dfrac{\vec v}{|\vec v|}$ | Dividing by the length keeps the direction and makes the length $1$.
+Dot product | $\langle a, b\rangle\cdot\langle c, d\rangle = ac + bd = |\vec u|\,|\vec v|\cos\theta$ | It measures how far the two arrows point the same way, so $0$ means they are perpendicular.
+Partial fractions | $\dfrac{px + q}{(x - a)(x - b)} = \dfrac{A}{x - a} + \dfrac{B}{x - b}$ | Adding the two simple fractions gives back the common denominator.
+Fractions with a repeated factor | $\dfrac{px + q}{(x - a)^2} = \dfrac{A}{x - a} + \dfrac{B}{(x - a)^2}$ | Both powers of the factor can appear in the sum.
+Dividing complex numbers | $\dfrac{a + bi}{c + di} = \dfrac{(a + bi)(c - di)}{c^2 + d^2}$ | Multiplying by the conjugate makes the denominator real.
+Dividing in polar form | divide the lengths and subtract the angles | Multiplying complex numbers multiplies their lengths and adds their angles, so dividing undoes both.
+Difference quotient | $\dfrac{f(x + h) - f(x)}{h}$ with $h \ne 0$ | It is the slope of the line through two points of the graph that are $h$ apart.

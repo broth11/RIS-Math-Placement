@@ -1,0 +1,232 @@
+@@mcq 1 | Common mistake
+A triangle has sides $3$ and $5$ with an angle of $120^\circ$ between them. What is the third side?
+* $7$ :: $9 + 25 + 15 = 49$.
+- $\sqrt{19}$ :: The cosine of $120^\circ$ is negative, so the term is added. ::: Lost the sign of the cosine.
+- $\sqrt{34}$ :: The angle is not $90^\circ$. ::: Ignored the cosine term.
+- $8$ :: Sides do not add directly. ::: Added the two sides.
+~plan Use the cosine relation and watch the sign.
+>> $9 + 25 - 2(3)(5)\left(-\dfrac12\right) = 49$ || Put the values in.
+~rule Law of cosines
+~check An obtuse angle gives a side longer than for a right angle.
+?? sqrt(9+25-30*cos(2*pi/3))==7
+@@mcq 2 | First step
+A force of $20$ N acts at $60^\circ$ above the horizontal. What is its horizontal component?
+* $10$ N :: $20\cos 60^\circ$.
+- $10\sqrt3$ N :: That is the vertical part. ::: Used sine.
+- $20$ N :: Only part of the force is horizontal. ::: Kept the whole force.
+- $40$ N :: A component cannot exceed the force. ::: Divided by the cosine.
+~plan The horizontal part uses cosine.
+>> $20\cos 60^\circ = 10$ || Multiply the size by the cosine.
+~rule Vector components
+~check The part is smaller than the whole force.
+?? 20*cos(pi/3)==10
+@@mcq 3 | Conclusion
+Which is the decomposition of $\dfrac{2}{(x - 1)(x + 1)}$?
+* $\dfrac{1}{x - 1} - \dfrac{1}{x + 1}$ :: The numerators are $1$ and $-1$.
+- $\dfrac{1}{x - 1} + \dfrac{1}{x + 1}$ :: That gives $2x$ on top. ::: Used a plus sign.
+- $\dfrac{2}{x - 1} - \dfrac{2}{x + 1}$ :: That gives $4$ on top. ::: Doubled the constants.
+- $\dfrac{1}{x + 1} - \dfrac{1}{x - 1}$ :: That is the negative. ::: Reversed the order.
+~plan Add the options back together.
+>> $\dfrac{(x + 1) - (x - 1)}{(x - 1)(x + 1)} = \dfrac{2}{(x - 1)(x + 1)}$ || Combine the fractions.
+~rule Partial fractions
+~check At $x = 3$ both forms give one quarter.
+?? Rational(1,2)-Rational(1,4)==Rational(2,8)
+@@mcq 4 | Exam style
+What is $\dfrac{10}{3 - i}$?
+* $3 + i$ :: $\dfrac{10(3 + i)}{10}$.
+- $3 - i$ :: The conjugate changes the sign. ::: Kept the sign.
+- $\dfrac{30 + 10i}{8}$ :: The bottom is $9 + 1$. ::: Subtracted the squares.
+- $10(3 + i)$ :: Divide by the modulus squared. ::: Forgot the denominator.
+~plan Multiply by the conjugate.
+>> $\dfrac{10(3 + i)}{9 + 1} = 3 + i$ || Simplify the fraction.
+~rule Dividing complex numbers
+~check The product of the answer and $3 - i$ is ten.
+?? expand((3+I)*(3-I))==10
+@@mcq 5 | Key idea
+For $f(x) = 5 - 2x$, the difference quotient is
+* $-2$ :: The slope of the line.
+- $2$ :: The line falls. ::: Lost the sign.
+- $-2h$ :: The $h$ cancels. ::: Did not divide.
+- $5 - 2x$ :: That is the function. ::: Gave $f(x)$.
+~plan Subtract before dividing.
+>> $\dfrac{-2h}{h} = -2$ || Cancel the common factor.
+~rule Difference quotient
+~check A falling line has a negative quotient.
+?? (5-2*(1+Rational(1,2))-(5-2))/Rational(1,2)==-2
+@@frq 1 | On-level | A field
+A triangular field has two sides of $90$ m and $120$ m with an angle of $75^\circ$ between them.
+
+[[geo auto | poly 0,0 120,0 23.3,86.9 | side 120,0 0,0 120 m | side 0,0 23.3,86.9 90 m | side 23.3,86.9 120,0 c | ang 0,0 120,0 23.3,86.9 75°]]
+(a) [3] Find the length of the third side.
+~plan Use the cosine relation.
+>> $c^2 = 90^2 + 120^2 - 2(90)(120)\cos 75^\circ$, where $c$ is the third side || Set up. || M1
+~rule Law of cosines
+>> $c^2 \approx 16909$ || Work out the value. || A1
+>> $c \approx 130$ m || Take the root. || A1
+~check The side lies between $30$ and $210$.
+= $130$ m
+?? abs(N(sqrt(8100+14400-21600*cos(75*pi/180)))-130.0)<0.1
+(b) [2] Find the area.
+~plan Two sides and their angle.
+>> $\dfrac12(90)(120)\sin 75^\circ$ || Set up the area. || M1
+~rule Area from two sides and an angle
+>> $\approx 5216$ m$^2$ || Work out the value. || A1
+~check Half of $90 \times 120$ is $5400$, and the sine is just below one.
+= $5216$ m$^2$
+?? abs(N(5400*sin(75*pi/180))-5216)<1
+@@frq 2 | On-level | A hiker
+A hiker walks $5$ km due east and then $3$ km on a bearing of $060^\circ$.
+(a) [3] Find the displacement vector, with east and north components.
+~plan Add the two legs as vectors.
+>> First leg $\langle 5, 0\rangle$ and second $\langle 3\sin 60^\circ, 3\cos 60^\circ\rangle$ || A bearing is measured from north. || M1
+~rule Vector components
+>> $\approx \langle 5, 0\rangle + \langle 2.598, 1.5\rangle$ || Evaluate the second leg. || A1
+>> $\langle 7.60, 1.5\rangle$ || Add the parts. || A1
+~rule Vector addition
+~check The walk ends east and a little north.
+= $\langle 7.60, 1.5\rangle$ km
+?? abs(N(5+3*sin(pi/3))-7.598)<0.001
+(b) [2] How far is the hiker from the start?
+~plan Find the length of the displacement.
+>> $\sqrt{7.598^2 + 1.5^2}$ || Use both parts. || M1
+~rule Vector magnitude
+>> $\approx 7.74$ km || Work out the value. || A1
+~check It is less than the $8$ km walked.
+= $7.74$ km
+?? abs(N(sqrt((5+3*sin(pi/3))**2+Rational(9,4)))-7.74)<0.01
+@@frq 3 | On-level | Split and use
+(a) [4] Decompose $\dfrac{x + 11}{(x - 1)(x + 2)}$.
+~plan Clear denominators and use the roots.
+>> $x + 11 = A(x + 2) + B(x - 1)$ for constants $A$ and $B$ || Multiply through. || M1
+~rule Partial fractions
+>> $x = 1$ gives $12 = 3A$, so $A = 4$ || Use the first root. || A1
+>> $x = -2$ gives $9 = -3B$, so $B = -3$ || Use the second root. || A1
+>> $\dfrac{4}{x - 1} - \dfrac{3}{x + 2}$ || Assemble. || A1
+~check At $x = 0$ both sides equal $-5.5$.
+= $\dfrac{4}{x - 1} - \dfrac{3}{x + 2}$
+?? simplify(4/(x-1)-3/(x+2)-(x+11)/((x-1)*(x+2)))==0
+(b) [2] For which values of $x$ is the expression undefined, and what are the asymptotes?
+~plan Set each denominator to zero.
+>> $x = 1$ and $x = -2$ || Zeros of the factors. || A1
+>> Vertical asymptotes there and $y = 0$ || The fractions fade far out. || A1
+~rule Vertical asymptote
+~check The numerator is not zero at either point.
+= $x = 1$, $x = -2$, $y = 0$
+?? 1+11!=0 and -2+11!=0
+@@frq 4 | On-level | A quotient of complex numbers
+Let $w = \dfrac{6 - 8i}{1 - 3i}$.
+(a) [3] Write $w$ in standard form.
+~plan Use the conjugate of the bottom.
+>> $w = \dfrac{(6 - 8i)(1 + 3i)}{10}$ || Multiply by the conjugate. || M1
+~rule Dividing complex numbers
+>> $= \dfrac{30 + 10i}{10}$ || Multiply out the brackets. || M1
+>> $= 3 + i$ || Divide the top by the bottom. || A1
+~check The product of the answer and $1 - 3i$ is $6 - 8i$.
+= $3 + i$
+?? expand((3+I)*(1-3*I))==6-8*I
+(b) [2] Find $|w|$.
+~plan Length of a complex number.
+>> $\sqrt{9 + 1}$ || Square the parts. || M1
+~skip rule: finding the length of a complex number
+>> $= \sqrt{10}$ || Collect the like terms. || A1
+~check It matches $\tfrac{10}{\sqrt{10}}$.
+= $\sqrt{10}$
+?? simplify(10/sqrt(10)-sqrt(10))==0
+@@frq 5 | On-level | A quadratic quotient
+Let $f(x) = 3x^2 - x$.
+(a) [4] Simplify $\dfrac{f(x + h) - f(x)}{h}$.
+~plan Expand, subtract, then cancel.
+>> $f(x + h) = 3x^2 + 6xh + 3h^2 - x - h$ || Expand the new input. || M1
+>> $f(x + h) - f(x) = 6xh + 3h^2 - h$ || Subtract. || A1
+>> $\dfrac{6xh + 3h^2 - h}{h}$ || Form the quotient. || M1
+>> $= 6x + 3h - 1$ || Cancel $h$. || A1
+~rule Difference quotient
+~check For small $h$ it is near $6x - 1$.
+= $6x + 3h - 1$
+?? simplify((3*(x+h)**2-(x+h)-(3*x**2-x))/h-(6*x+3*h-1))==0
+(b) [2] Find the average rate of change from $x = 2$ to $x = 2.5$.
+~plan Put the values into the simplified form.
+>> $h = 0.5$ and $x = 2$ || Identify the values. || A1
+>> $6(2) + 3(0.5) - 1 = 12.5$ || Work out the value. || A1
+~rule Average rate of change
+~check Directly, $(16.25 - 10)$ divided by $0.5$ is also $12.5$.
+= $12.5$
+?? (3*2.5**2-2.5-(3*4-2))/0.5==12.5
+@@frq 1,2 | Multistage | A sailing course
+A boat sails $8$ km due north, then turns and sails $6$ km on a bearing of $135^\circ$.
+(a) [3] Find the angle inside the triangle at the turn and the distance back to the start.
+~plan The turn leaves an angle between the legs.
+>> The angle at the turn is $45^\circ$ || The new bearing is $45^\circ$ short of reversing. || M1
+>> Let $d$ be the distance: $d^2 = 64 + 36 - 96\cos 45^\circ$ || Use the cosine relation. || M1
+~rule Law of cosines
+>> $d \approx 5.67$ km || Work out the value. || A1
+~check The distance is less than $8$.
+= $5.67$ km
+?? abs(N(sqrt(100-96*cos(pi/4)))-5.67)<0.01
+(b) [3] Find the displacement vector of the boat from its start.
+~plan Add the two legs in components.
+>> $\langle 0, 8\rangle + \langle 6\sin 135^\circ, 6\cos 135^\circ\rangle$ || Write both legs. || M1
+~rule Vector components
+>> East part $6\sin 135^\circ \approx 4.243$ || Evaluate the sideways part. || A1
+>> North part $8 + 6\cos 135^\circ \approx 3.757$, giving $\langle 4.243, 3.757\rangle$ || Add the upward parts. || A1
+~rule Vector addition
+~check Its length is $5.67$, as before.
+= $\langle 4.24, 3.76\rangle$
+?? abs(N(sqrt((6*sin(3*pi/4))**2+(8+6*cos(3*pi/4))**2))-5.67)<0.01
+@@frq 3,5 | Multistage | A fraction and its slope
+Let $f(x) = \dfrac{1}{x(x + 1)}$.
+(a) [3] Decompose $f$ into partial fractions.
+~plan Each linear factor gets a fraction.
+>> $1 = A(x + 1) + Bx$ for constants $A$ and $B$ || Clear the denominators. || M1
+~rule Partial fractions
+>> $A = 1$ and $B = -1$ || Use the roots. || A1
+>> $f(x) = \dfrac1x - \dfrac{1}{x + 1}$ || Assemble. || A1
+~check At $x = 1$ this gives one half.
+= $\dfrac1x - \dfrac1{x+1}$
+?? simplify(1/x-1/(x+1)-1/(x*(x+1)))==0
+(b) [3] Hence evaluate $f(1) + f(2) + f(3)$.
+~plan The split terms cancel in a chain.
+>> $\left(1 - \dfrac12\right) + \left(\dfrac12 - \dfrac13\right) + \left(\dfrac13 - \dfrac14\right)$ || Write each value in split form. || M1
+>> The middle terms cancel || Each cancels with the next. || R1
+~skip rule: cancelling a chain of fractions
+>> $= \dfrac34$ || Only the ends remain. || A1
+~check Adding $\tfrac12 + \tfrac16 + \tfrac1{12}$ gives the same.
+= $\dfrac34$
+?? Rational(1,2)+Rational(1,6)+Rational(1,12)==Rational(3,4)
+(c) [3] Find the average rate of change of $f$ on $[1, 2]$.
+~plan Use the two values.
+>> $f(1) = \dfrac12$ and $f(2) = \dfrac16$ || Work out the value. || A1
+>> $\dfrac{1/6 - 1/2}{2 - 1}$ || Set up change in output over change in input. || A1
+>> $= -\dfrac13$ || Simplify the fraction. || A1
+~rule Average rate of change | $p = 1$, $q = 2$
+~check The function falls between these inputs.
+= $-\dfrac13$
+?? Rational(1,6)-Rational(1,2)==-Rational(1,3)
+@@frq 2,4 | Multistage | Complex numbers as arrows
+Let $z = 3 + 3i$ and $w = 1 + i$.
+(a) [2] Find $\dfrac{z}{w}$.
+~plan One number is a multiple of the other.
+>> $\dfrac{(3 + 3i)(1 - i)}{2}$ || Multiply by the conjugate. || M1
+~rule Dividing complex numbers
+>> $= 3$ || Collect the like terms. || A1
+~check $3w$ equals $z$.
+= $3$
+?? simplify((3+3*I)/(1+I))==3
+(b) [3] Treat $z$ and $w$ as vectors and find the angle between them.
+~plan Use the dot product.
+>> $\vec z = \langle 3, 3\rangle$ and $\vec w = \langle 1, 1\rangle$ with dot product $6$ || Multiply matching parts. || M1
+~rule Dot product
+>> $\cos\theta = \dfrac{6}{\sqrt{18}\sqrt2} = 1$, where $\theta$ is the angle || Divide by the lengths. || A1
+>> $\theta = 0^\circ$, so they are parallel || State the result. || A1
+~check One is three times the other.
+= $0^\circ$
+?? Rational(6,6)==1
+(c) [3] Write $z$ in polar form and use it to find $z^2$.
+~plan Lengths multiply and angles add.
+>> $z = 3\sqrt2\left(\cos\dfrac\pi4 + i\sin\dfrac\pi4\right)$ || Modulus and argument. || M1
+~rule Polar conversion
+>> $z^2 = 18\left(\cos\dfrac\pi2 + i\sin\dfrac\pi2\right)$ || Square the length and double the angle. || A1
+>> $= 18i$ || Write it in standard form. || A1
+~check Direct squaring of $3 + 3i$ gives $18i$.
+= $18i$
+?? expand((3+3*I)**2)==18*I

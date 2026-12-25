@@ -54,6 +54,7 @@ UNITS = {
     "p1": ("apc-unit1", 1, "Polynomial and Rational Functions"),
     "p2": ("apc-unit2", 2, "Exponential and Logarithmic Functions"),
     "p3": ("apc-unit3", 3, "Trigonometric and Polar Functions"),
+    "p4": ("apc-unit4", 4, "More Topics on the Placement Test"),
 }
 
 def err(where, msg):

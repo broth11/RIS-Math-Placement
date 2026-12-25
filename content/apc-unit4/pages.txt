@@ -1,0 +1,725 @@
+@@page 1 | Laws of sines and cosines | P.1 | | Triangles without a right angle | C
+Find sides, angles and areas of any triangle, including the case with two possible triangles.
+@@mcq Key idea
+Two sides of a triangle are $5$ and $8$, and the angle between them is $60^\circ$. What is the third side?
+* $7$ :: $c^2 = 25 + 64 - 40 = 49$.
+- $\sqrt{89}$ :: The cosine term must be subtracted. ::: Used the right triangle relation.
+- $\sqrt{129}$ :: The cosine term is subtracted, not added. ::: Added the cosine term.
+- $3$ :: Sides do not subtract like this. ::: Subtracted the two sides.
+~plan Two sides and the angle between them call for the cosine relation.
+>> $c^2 = 5^2 + 8^2 - 2(5)(8)\cos 60^\circ = 49$, so $c = 7$ || Put the three values in.
+~rule Law of cosines
+~check The answer lies between $8 - 5$ and $8 + 5$.
+?? sqrt(25+64-2*5*8*cos(pi/3))==7
+@@mcq Common mistake
+In triangle $ABC$, $A = 30^\circ$, $B = 45^\circ$ and the side opposite $A$ is $6$. What is the side opposite $B$?
+* $6\sqrt2$ :: $\dfrac{6\sin 45^\circ}{\sin 30^\circ}$.
+- $3\sqrt2$ :: The sine of $30^\circ$ goes underneath. ::: Multiplied by both sines.
+- $9$ :: Sides are not proportional to the angles. ::: Scaled by the angle sizes.
+- $\dfrac{6}{\sqrt2}$ :: The ratio is upside down. ::: Swapped the two sines.
+~plan Each side is matched with the angle across from it.
+>> $\dfrac{b}{\sin 45^\circ} = \dfrac{6}{\sin 30^\circ}$, so $b = 6\sqrt2$, where $b$ is the side opposite $B$ || Set up the two ratios.
+~rule Law of sines
+~check The larger angle faces the longer side.
+?? simplify(6*sin(pi/4)/sin(pi/6)-6*sqrt(2))==0
+@@mcq First step
+The three sides of a triangle are $7$, $8$ and $9$. What should you do first to find the largest angle?
+* Use the cosine relation with $9$ opposite the angle :: No angle is known yet.
+- Use the sine relation :: It needs one angle and its opposite side. ::: Had no angle to start from.
+- Assume the angle is $90^\circ$ :: $7^2 + 8^2 \ne 9^2$. ::: Treated it as a right triangle.
+- Divide $180^\circ$ by three :: The sides differ. ::: Assumed an equilateral triangle.
+~plan With three sides, only the cosine relation has one unknown.
+>> $\cos C = \dfrac{7^2 + 8^2 - 9^2}{2(7)(8)} = \dfrac27$, where $C$ faces the side $9$ || Solve for the angle.
+~rule Law of cosines
+~check A positive cosine means the largest angle is acute.
+?? Rational(49+64-81,2*7*8)==Rational(2,7)
+@@mcq Conclusion
+In triangle $ABC$, $A = 30^\circ$, $a = 5$ and $b = 8$. How many triangles fit?
+* $2$ :: $\sin B = 0.8$ gives two angles that work.
+- $1$ :: The obtuse angle also fits. ::: Took only the calculator angle.
+- $0$ :: A sine of $0.8$ is possible. ::: Thought no angle exists.
+- $3$ :: A sine has at most two angles in a triangle. ::: Counted an extra angle.
+~plan Find $\sin B$ and test both angles with that sine.
+>> $\sin B = \dfrac{8\sin 30^\circ}{5} = 0.8$, so $B \approx 53^\circ$ or $127^\circ$ || Both leave room for angle $C$.
+~rule Ambiguous case
+~check Adding $30^\circ$ to $127^\circ$ stays under $180^\circ$.
+?? Rational(8,2)/5==Rational(4,5) and 30+127<180
+@@mcq Exam style
+What is the area of a triangle with sides $10$ and $12$ and an included angle of $150^\circ$?
+* $30$ :: $\dfrac12(10)(12)\sin 150^\circ$.
+- $60$ :: That forgets the sine. ::: Left out the angle.
+- $-30\sqrt3$ :: Area uses the sine, not the cosine. ::: Used cosine.
+- $120$ :: The half and the sine are both missing. ::: Multiplied the sides.
+~plan Area needs two sides and the angle between them.
+>> $\dfrac12(10)(12)\sin 150^\circ = 30$ || Substitute the values.
+~rule Area from two sides and an angle
+~check The sine of $150^\circ$ equals the sine of $30^\circ$, one half.
+?? Rational(1,2)*10*12*sin(5*pi/6)==30
+@@frq Basic | Side and area
+A triangle has sides $b = 9$ and $c = 4$ with angle $A = 60^\circ$ between them.
+
+[[geo auto | poly 0,0 4,0 4.5,7.794 | side 4,0 0,0 c = 4 | side 0,0 4.5,7.794 b = 9 | side 4.5,7.794 4,0 a | ang 0,0 4,0 4.5,7.794 60° | tag 0,0 sw A | tag 4,0 se B | tag 4.5,7.794 n C]]
+
+(a) [2] Find the side $a$ opposite $A$.
+~plan Use the cosine relation with the included angle.
+>> $a^2 = 81 + 16 - 2(9)(4)\cos 60^\circ = 61$ || Put the values in. || M1
+~rule Law of cosines
+>> $a = \sqrt{61} \approx 7.81$ || Take the positive root. || A1
+~check The side is shorter than $b + c = 13$.
+= $\sqrt{61}$
+?? 81+16-72*cos(pi/3)==61
+(b) [2] Find the area of the triangle.
+~plan Two sides and their angle give the area directly.
+>> $\dfrac12(9)(4)\sin 60^\circ$ || Set up the area. || M1
+~rule Area from two sides and an angle
+>> $= 9\sqrt3 \approx 15.6$ || Evaluate with the exact sine. || A1
+~check Half of nine times four is eighteen, and the sine shrinks it slightly.
+= $9\sqrt3$
+?? simplify(Rational(1,2)*9*4*sin(pi/3)-9*sqrt(3))==0
+@@frq On-level | Two sightings
+Points $A$ and $B$ are $200$ m apart on a straight bank. The angles to a tree $C$ across the river are $52^\circ$ at $A$ and $68^\circ$ at $B$.
+
+[[geo auto | poly 0,0 200,0 131.8,168.7 | side 200,0 0,0 200 m | ang 0,0 200,0 131.8,168.7 52° | ang 200,0 131.8,168.7 0,0 68° | tag 0,0 sw A | tag 200,0 se B | tag 131.8,168.7 n C]]
+
+(a) [3] Find the distance from $A$ to the tree.
+~plan Find the third angle, then use the sine relation.
+>> $C = 180^\circ - 52^\circ - 68^\circ = 60^\circ$ || The angles of a triangle add to a straight angle. || M1
+>> $\dfrac{AC}{\sin 68^\circ} = \dfrac{200}{\sin 60^\circ}$ || Match each side with its opposite angle. || M1
+~rule Law of sines
+>> $AC \approx 214$ m || Work out the value. || A1
+~check The largest angle, $68^\circ$, faces the longest side.
+= $214$ m
+?? abs(N(200*sin(68*pi/180)/sin(pi/3))-214.1)<0.05
+(b) [2] Find the width of the river, the distance from $C$ to the line $AB$.
+~plan Drop a height from the tree to the bank.
+>> Width $= AC\sin 52^\circ$ || Use the right triangle below $C$. || M1
+~rule Sine ratio
+>> $\approx 169$ m || Evaluate with the unrounded length. || A1
+~check The width is shorter than the slanted distance.
+= $169$ m
+?? abs(N(200*sin(68*pi/180)/sin(pi/3)*sin(52*pi/180))-168.7)<0.05
+@@frq On-level | Three sides
+A triangle has sides $AC = 11$, $BC = 13$ and $AB = 20$.
+
+[[geo auto | poly 0,0 20,0 8.8,6.6 | side 20,0 0,0 20 | side 0,0 8.8,6.6 11 | side 8.8,6.6 20,0 13 | tag 0,0 sw A | tag 20,0 se B | tag 8.8,6.6 n C]]
+
+(a) [3] Find the largest angle.
+~plan The largest angle faces the longest side, $AB$.
+>> $\cos C = \dfrac{11^2 + 13^2 - 20^2}{2(11)(13)}$ || Solve the cosine relation for the angle. || M1
+~rule Law of cosines
+>> $\cos C = -\dfrac{5}{13}$ || Reduce the fraction. || A1
+>> $C \approx 112.6^\circ$ || Use inverse cosine. || A1
+~check A negative cosine means the angle is obtuse.
+= $112.6^\circ$
+?? Rational(121+169-400,2*11*13)==-Rational(5,13) and abs(N(acos(-Rational(5,13))*180/pi)-112.6)<0.05
+(b) [3] Find the exact area.
+~plan Get the sine from the cosine, then use two sides.
+>> $\sin C = \sqrt{1 - \tfrac{25}{169}} = \dfrac{12}{13}$ || An angle in a triangle has positive sine. || M1
+~rule Pythagorean identity
+>> $\dfrac12(11)(13)\cdot\dfrac{12}{13}$ || Set up the area. || M1
+~rule Area from two sides and an angle
+>> $= 66$ || Collect the like terms. || A1
+~check The height from $C$ is $6.6$ and half of $20 \times 6.6$ is $66$.
+= $66$
+?? Rational(1,2)*11*13*Rational(12,13)==66
+@@frq Advanced | Two possible triangles
+In triangle $ABC$, $A = 35^\circ$, $b = AC = 10$ and $a = BC = 7$.
+
+[[geo auto | poly 0,0 12.2,0 8.19,5.74 | seg 8.19,5.74 4.18,0 | ang 0,0 12.2,0 8.19,5.74 35° | side 0,0 8.19,5.74 10 | side 8.19,5.74 12.2,0 7 | tag 0,0 sw A | tag 4.18,0 s B | tag 12.2,0 se B′ | tag 8.19,5.74 n C]]
+
+(a) [3] Find the two possible sizes of angle $B$.
+~plan One side does not fix the angle, so test both sines.
+>> $\sin B = \dfrac{10\sin 35^\circ}{7} \approx 0.8194$ || Use the sine relation. || M1
+~rule Law of sines
+>> $B \approx 55.0^\circ$ || The calculator angle. || A1
+>> $B \approx 125.0^\circ$ || Its supplement also works, since $35 + 125 < 180$. || A1
+~rule Ambiguous case
+~check The two angles add to $180^\circ$.
+= $55.0^\circ$ or $125.0^\circ$
+?? abs(N(asin(10*sin(35*pi/180)/7)*180/pi)-55.02)<0.01
+(b) [3] Find the two possible lengths of side $AB$.
+~plan Find angle $C$ in each case, then use the sine relation.
+>> $C \approx 90.0^\circ$ or $20.0^\circ$ || Subtract the other two angles from $180^\circ$. || M1
+>> $AB = \dfrac{7\sin C}{\sin 35^\circ}$ || Sine relation for the third side. || M1
+~rule Law of sines
+>> $AB \approx 12.2$ or $4.18$ || Evaluate both. || A1
+~check The longer side goes with the larger angle at $C$.
+= $12.2$ or $4.18$
+?? abs(N(7*sin((180-35-55.0242676)*pi/180)/sin(35*pi/180))-12.204)<0.002 and abs(N(7*sin((180-35-124.9757324)*pi/180)/sin(35*pi/180))-4.179)<0.002
+(c) [2] For which length $a = BC$ would there be exactly one right triangle?
+~plan The single case is when $BC$ just reaches the line $AB$.
+>> $a = 10\sin 35^\circ$ || The height from $C$ to the line. || M1
+~rule Sine ratio
+>> $\approx 5.74$ || Work out the value. || A1
+~check Any shorter side would not reach the line.
+= $5.74$
+?? abs(N(10*sin(35*pi/180))-5.736)<0.001
+@@page 2 | Vectors | P.2 | | Vectors in the plane | C
+Add vectors, find their length and direction, and use the dot product.
+@@mcq Key idea
+What is the magnitude of $\langle -6, 8\rangle$?
+* $10$ :: $\sqrt{36 + 64}$.
+- $2$ :: The signs do not cancel inside a length. ::: Added the components.
+- $14$ :: The components are not added. ::: Added their sizes.
+- $100$ :: A square root is still needed. ::: Forgot the root.
+~plan Magnitude is the length of the arrow.
+>> $\sqrt{(-6)^2 + 8^2} = 10$ || Square, add and take the root.
+~rule Vector magnitude
+~check Six, eight and ten form a right triangle.
+?? sqrt(36+64)==10
+@@mcq Common mistake
+What is $2\langle 3, -1\rangle + \langle -5, 4\rangle$?
+* $\langle 1, 2\rangle$ :: Scale first, then add.
+- $\langle -4, 6\rangle$ :: Only the first vector is doubled. ::: Doubled the sum.
+- $\langle -2, 3\rangle$ :: The first vector must be doubled. ::: Ignored the scalar.
+- $\langle 11, -6\rangle$ :: The second vector is added, not subtracted. ::: Subtracted.
+~plan Multiply each component by the scalar before adding.
+>> $\langle 6, -2\rangle + \langle -5, 4\rangle = \langle 1, 2\rangle$ || Add matching components.
+~rule Vector addition
+~check The first components give $6 - 5$ and the second $-2 + 4$.
+?? (2*3-5, 2*(-1)+4)==(1,2)
+@@mcq First step
+A vector has magnitude $10$ and direction $150^\circ$. What are its components?
+* $\langle -5\sqrt3, 5\rangle$ :: $10\cos 150^\circ$ and $10\sin 150^\circ$.
+- $\langle 5\sqrt3, 5\rangle$ :: The horizontal part points left. ::: Lost the sign of cosine.
+- $\langle 5, -5\sqrt3\rangle$ :: The components are swapped. ::: Used sine for the horizontal part.
+- $\langle -5, 5\sqrt3\rangle$ :: These belong to $120^\circ$. ::: Used the wrong angle.
+~plan Resolve the length along each axis.
+>> $\langle 10\cos 150^\circ, 10\sin 150^\circ\rangle = \langle -5\sqrt3, 5\rangle$ || Use cosine across and sine up.
+~rule Vector components
+~check A direction in quadrant II points left and up.
+?? 10*cos(5*pi/6)==-5*sqrt(3) and 10*sin(5*pi/6)==5
+@@mcq Conclusion
+What is the unit vector in the direction of $\langle 3, -4\rangle$?
+* $\left\langle \dfrac35, -\dfrac45\right\rangle$ :: Divide by the length $5$.
+- $\left\langle \dfrac13, -\dfrac14\right\rangle$ :: Each part is divided by the length. ::: Took reciprocals.
+- $\langle 1, -1\rangle$ :: That does not have length one. ::: Kept only the signs.
+- $\left\langle \dfrac{3}{25}, -\dfrac{4}{25}\right\rangle$ :: Divide by $5$, not its square. ::: Forgot the root.
+~plan A unit vector has length one in the same direction.
+>> $\dfrac15\langle 3, -4\rangle$ || Divide by the magnitude.
+~rule Unit vector
+~check The squares of $\tfrac35$ and $\tfrac45$ add to one.
+?? Rational(3,5)**2+Rational(4,5)**2==1
+@@mcq Exam style
+Which statement about $\vec u = \langle 2, 5\rangle$ and $\vec v = \langle -5, 2\rangle$ is true?
+* They are perpendicular :: Their dot product is $0$.
+- They are parallel :: Neither is a multiple of the other. ::: Judged by the swapped numbers.
+- The angle between them is $45^\circ$ :: A zero dot product means $90^\circ$. ::: Guessed the angle.
+- Their sum is $\vec 0$ :: The sum is $\langle -3, 7\rangle$. ::: Took them for opposites.
+~plan Test the angle with the dot product.
+>> $2(-5) + 5(2) = 0$ || Multiply matching parts and add.
+~rule Dot product
+~check The slopes $\tfrac52$ and $-\tfrac25$ multiply to $-1$.
+?? 2*(-5)+5*2==0
+@@frq Basic | Length and combination
+Let $\vec u = \langle 5, -12\rangle$ and $\vec v = \langle -3, 4\rangle$.
+(a) [2] Find $|\vec u|$ and $|\vec v|$.
+~plan Each length comes from its two components.
+>> $|\vec u| = \sqrt{25 + 144} = 13$ || Square and add the parts of the first. || A1
+>> $|\vec v| = \sqrt{9 + 16} = 5$ || Do the same for the second. || A1
+~rule Vector magnitude
+~check Both are familiar right triangle lengths.
+= $13$, $5$
+?? sqrt(25+144)==13 and sqrt(9+16)==5
+(b) [2] Find $\vec u + 2\vec v$ and its magnitude.
+~plan Double the second vector before adding.
+>> $\vec u + 2\vec v = \langle -1, -4\rangle$ || Add matching parts. || A1
+~rule Vector addition
+>> $\sqrt{1 + 16} = \sqrt{17}$ || Find its length. || A1
+~check Five minus six gives the first part.
+= $\langle -1, -4\rangle$, $\sqrt{17}$
+?? (5+2*(-3), -12+2*4)==(-1,-4)
+@@frq On-level | Two ropes
+Two ropes pull a post: $12$ N due east and $9$ N due north.
+
+[[plot -2 16 -2 12 | arr 0,0 12,0 | arr 0,0 0,9 | arr 0,0 12,9 | tag 6,0 s 12 N | tag 0,4.5 w 9 N | tag 6,4.5 nw R | step 2 2]]
+
+(a) [2] Find the magnitude of the resultant force.
+~plan The forces are at right angles.
+>> Resultant $\vec R = \langle 12, 9\rangle$, where $R$ is the total force || Add the two forces. || M1
+~rule Vector addition
+>> $|\vec R| = 15$ N || Use Pythagoras. || A1
+~rule Vector magnitude
+~check Nine, twelve and fifteen scale the $3, 4, 5$ triangle.
+= $15$ N
+?? sqrt(144+81)==15
+(b) [2] Find the direction of the resultant, measured anticlockwise from east.
+~plan The components give a tangent.
+>> $\tan\theta = \dfrac{9}{12}$, where $\theta$ is the angle from east || Opposite over adjacent. || M1
+~rule Tangent ratio
+>> $\theta \approx 36.9^\circ$ || Use inverse tangent. || A1
+~check The pull is closer to east than to north.
+= $36.9^\circ$
+?? abs(N(atan(Rational(9,12))*180/pi)-36.9)<0.05
+@@frq On-level | A crosswind
+A small plane heads due north at $250$ km/h through air that moves due east at $60$ km/h.
+(a) [2] Find the plane's speed over the ground.
+~plan Add the two velocity vectors.
+>> The ground velocity is $\langle 60, 250\rangle$ || East is the first part and north the second. || M1
+~rule Vector addition
+>> $\sqrt{60^2 + 250^2} \approx 257$ km/h || Take the magnitude. || A1
+~check The speed is a little more than the plane's own.
+= $257$ km/h
+?? abs(N(sqrt(3600+62500))-257.1)<0.05
+(b) [2] Find the bearing the plane actually travels, in degrees east of north.
+~plan The bearing is the angle from the north axis.
+>> $\tan\beta = \dfrac{60}{250}$, where $\beta$ is the bearing || Sideways over forward. || M1
+~rule Tangent ratio
+>> $\beta \approx 13.5^\circ$ || Inverse tangent. || A1
+~check A light crosswind causes a small drift.
+= $13.5^\circ$
+?? abs(N(atan(Rational(60,250))*180/pi)-13.5)<0.05
+(c) [2] Which heading should the pilot take to fly due north?
+~plan The plane's own east part must cancel the wind.
+>> $250\sin\alpha = 60$, where $\alpha$ is the angle west of north || Cancel the sideways motion. || M1
+~rule Vector components
+>> $\alpha \approx 13.9^\circ$ west of north || Inverse sine. || A1
+~check The correction is slightly larger than the drift angle.
+= $13.9^\circ$ W of N
+?? abs(N(asin(Rational(60,250))*180/pi)-13.9)<0.05
+@@frq Advanced | Three forces
+Forces of $15$ N at $30^\circ$, $10$ N at $150^\circ$ and $8$ N at $270^\circ$ act on a point, with angles measured anticlockwise from the positive $x$-axis.
+(a) [3] Find the components of the resultant.
+~plan Resolve each force, then add.
+>> $x = 15\cos 30^\circ + 10\cos 150^\circ + 8\cos 270^\circ \approx 4.33$ || Add the horizontal parts. || M1
+>> $y = 15\sin 30^\circ + 10\sin 150^\circ + 8\sin 270^\circ = 4.5$ || Add the vertical parts. || M1
+>> Resultant $\approx \langle 4.33, 4.5\rangle$ || Write it as a vector. || A1
+~rule Vector components
+~check The exact horizontal part is $\tfrac{5\sqrt3}{2}$.
+= $\langle 4.33, 4.5\rangle$
+?? abs(N(15*cos(pi/6)+10*cos(5*pi/6))-4.330)<0.001 and 15*sin(pi/6)+10*sin(5*pi/6)+8*sin(3*pi/2)==Rational(9,2)
+(b) [3] Find the magnitude and direction of the resultant.
+~plan Use the two parts from before.
+>> $\sqrt{4.330^2 + 4.5^2} \approx 6.24$ N || Take the length. || A1
+~rule Vector magnitude
+>> $\tan\theta = \dfrac{4.5}{4.330}$, where $\theta$ is the direction || Set up the angle. || M1
+>> $\theta \approx 46.1^\circ$ || Inverse tangent in quadrant I. || A1
+~check The square of the length is exactly $39$.
+= $6.24$ N at $46.1^\circ$
+?? abs(N(sqrt((5*sqrt(3)/2)**2+Rational(81,4)))-6.245)<0.001 and abs(N(atan(4.5/(5*sqrt(3)/2))*180/pi)-46.1)<0.05
+(c) [2] What single force would keep the point at rest?
+~plan The extra force must cancel the resultant.
+>> It is the opposite vector $\langle -4.33, -4.5\rangle$ || The total must be zero. || M1
+~rule Vector addition
+>> $6.24$ N at $226.1^\circ$ || Add a half turn to the direction. || A1
+~check Adding it to the resultant gives the zero vector.
+= $6.24$ N at $226.1^\circ$
+?? abs(180+46.1-226.1)<1e-9
+@@page 3 | Partial fractions | P.3 | | Splitting rational expressions | NC
+Write a rational expression as a sum of simpler fractions.
+@@mcq Key idea
+Which form suits the decomposition of $\dfrac{2x + 5}{(x - 1)(x + 3)}$?
+* $\dfrac{A}{x - 1} + \dfrac{B}{x + 3}$ :: One constant over each linear factor.
+- $\dfrac{Ax + B}{(x - 1)(x + 3)}$ :: That is the same expression again. ::: Did not split it.
+- $\dfrac{A}{x - 1} + \dfrac{B}{x - 3}$ :: The second factor is $x + 3$. ::: Changed a sign.
+- $\dfrac{A}{x} + \dfrac{B}{3}$ :: The denominators are the factors. ::: Split the terms of the factor.
+~plan Each distinct linear factor gets its own fraction.
+>> $\dfrac{A}{x - 1} + \dfrac{B}{x + 3}$, where $A$ and $B$ are constants || Match one constant to each factor.
+~rule Partial fractions
+~check Adding the two fractions recreates the denominator.
+?? expand((x-1)*(x+3))==x**2+2*x-3
+@@mcq Common mistake
+$\dfrac{3x + 5}{(x + 1)(x + 2)} = \dfrac{A}{x + 1} + \dfrac{B}{x + 2}$. What is $A$?
+* $2$ :: Put $x = -1$ after multiplying out.
+- $1$ :: That is $B$. ::: Swapped the constants.
+- $5$ :: The constant term is not $A$. ::: Read the numerator.
+- $-2$ :: Watch the sign of $x + 2$ at $x = -1$. ::: Made a sign slip.
+~plan Clear the denominators, then choose a helpful $x$.
+>> $3x + 5 = A(x + 2) + B(x + 1)$, so $x = -1$ gives $A = 2$ || Make one bracket zero.
+~rule Partial fractions
+~check At $x = -2$ the same line gives $B = 1$.
+?? 3*(-1)+5==2*((-1)+2)
+@@mcq First step
+What should you do first with $\dfrac{x^2 + 1}{x^2 - 1}$?
+* Divide, since the degrees are equal :: The top degree must be lower than the bottom.
+- Split at once into $\dfrac{A}{x-1} + \dfrac{B}{x+1}$ :: Those two cannot produce the $x^2$ term. ::: Skipped the division.
+- Cancel the $x^2$ terms :: Terms of a sum do not cancel. ::: Cancelled inside sums.
+- Factor the top :: $x^2 + 1$ has no real factors. ::: Tried to factor a sum of squares.
+~plan Partial fractions need a proper fraction.
+>> $\dfrac{x^2 + 1}{x^2 - 1} = 1 + \dfrac{2}{x^2 - 1}$ || Take out the whole part first.
+~rule Partial fractions
+~check Trying three gives ten eighths on the left and one plus two eighths on the right.
+?? Rational(10,8)==1+Rational(2,8)
+@@mcq Conclusion
+Which equals $\dfrac{1}{x(x + 1)}$?
+* $\dfrac1x - \dfrac{1}{x + 1}$ :: The numerators are $1$ and $-1$.
+- $\dfrac1x + \dfrac{1}{x + 1}$ :: That gives $2x + 1$ on top. ::: Used a plus sign.
+- $\dfrac{1}{x + 1} - \dfrac1x$ :: That has the opposite sign. ::: Subtracted the wrong way.
+- $\dfrac1{x^2} + \dfrac1x$ :: The denominators must be the factors. ::: Split the product wrongly.
+~plan Test by adding the fractions back.
+>> $\dfrac{(x + 1) - x}{x(x + 1)} = \dfrac{1}{x(x + 1)}$ || Combine over the common denominator.
+~rule Partial fractions
+~check At $x = 1$ both forms give one half.
+?? 1-Rational(1,2)==Rational(1,2)
+@@mcq Exam style
+What form does $\dfrac{2x + 3}{(x - 1)^2}$ take?
+* $\dfrac{A}{x - 1} + \dfrac{B}{(x - 1)^2}$ :: Both powers of the repeated factor appear.
+- $\dfrac{A}{x - 1} + \dfrac{B}{x - 1}$ :: That is only one fraction. ::: Repeated the same power.
+- $\dfrac{A}{(x - 1)^2}$ :: A constant cannot give the $x$ term. ::: Kept only the square.
+- $\dfrac{A}{x - 1} + \dfrac{Bx}{x + 1}$ :: There is no factor $x + 1$. ::: Invented a factor.
+~plan A repeated factor needs each power up to the highest.
+>> Use $x - 1$ and $(x - 1)^2$ || Include both powers.
+~rule Fractions with a repeated factor
+~check With $A = 2$ and $B = 5$ the sum reproduces $2x + 3$.
+?? expand(2*(x-1)+5)==2*x+3
+@@frq Basic | Distinct factors
+(a) [3] Decompose $\dfrac{5x - 1}{(x - 2)(x + 1)}$.
+~plan Clear the denominators and pick the roots.
+>> $5x - 1 = A(x + 1) + B(x - 2)$ for constants $A$ and $B$ || Multiply through by the denominator. || M1
+~rule Partial fractions
+>> $x = 2$ gives $9 = 3A$ and $x = -1$ gives $-6 = -3B$ || Choose the values that remove a term. || M1
+>> $\dfrac{3}{x - 2} + \dfrac{2}{x + 1}$ || Write the result. || A1
+~check Zero in the original gives a half, and so does the split form.
+= $\dfrac{3}{x - 2} + \dfrac{2}{x + 1}$
+?? simplify(3/(x-2)+2/(x+1)-(5*x-1)/((x-2)*(x+1)))==0
+(b) [1] State the values of $x$ that are excluded.
+~plan A denominator may not be zero.
+>> $x \ne 2$ and $x \ne -1$ || Each factor vanishes at one value. || A1
+~skip rule: reading the zeros of a denominator
+~check Putting either value into the original gives a zero denominator.
+= $x \ne 2, -1$
+?? (2-2)==0 and (-1+1)==0
+@@frq On-level | A difference of squares
+(a) [4] Decompose $\dfrac{7x + 2}{x^2 - 4}$.
+~plan Factor the denominator first.
+>> $x^2 - 4 = (x - 2)(x + 2)$ || Difference of two squares. || M1
+~rule Difference of squares
+>> $7x + 2 = A(x + 2) + B(x - 2)$ for constants $A$ and $B$ || Clear the fractions. || M1
+~rule Partial fractions
+>> $A = 4$ and $B = 3$ || Use $x = 2$ and $x = -2$. || A1
+>> $\dfrac{4}{x - 2} + \dfrac{3}{x + 2}$ || Assemble. || A1
+~check The numerators add to the coefficient of $x$.
+= $\dfrac{4}{x - 2} + \dfrac{3}{x + 2}$
+?? simplify(4/(x-2)+3/(x+2)-(7*x+2)/(x**2-4))==0
+(b) [2] Use your answer to describe the behaviour of the expression as $x \to \infty$.
+~plan Each simple fraction shrinks toward zero.
+>> Both terms tend to $0$ || The denominators grow without bound. || M1
+~skip rule: taking limits of two simple fractions
+>> The expression tends to $0$, with asymptote $y = 0$ || State the result. || A1
+~check The top has lower degree than the bottom.
+= Tends to $0$
+?? limit((7*x+2)/(x**2-4), x, oo)==0
+@@frq On-level | A repeated factor
+(a) [4] Decompose $\dfrac{4x - 5}{(x - 2)^2}$.
+~plan Use both powers of the repeated factor.
+>> $\dfrac{A}{x - 2} + \dfrac{B}{(x - 2)^2}$ for constants $A$ and $B$ || Set up the form. || M1
+~rule Fractions with a repeated factor
+>> $4x - 5 = A(x - 2) + B$ || Clear the fractions. || M1
+>> $x = 2$ gives $B = 3$ || Make the bracket zero. || A1
+>> Comparing $x$ terms gives $A = 4$ || Match coefficients. || A1
+~check At $x = 3$ both sides equal $7$.
+= $\dfrac{4}{x - 2} + \dfrac{3}{(x - 2)^2}$
+?? simplify(4/(x-2)+3/(x-2)**2-(4*x-5)/(x-2)**2)==0
+(b) [2] What happens to the expression near $x = 2$?
+~plan The squared term dominates close to the root.
+>> $\dfrac{3}{(x - 2)^2}$ grows fastest || It has the higher power. || M1
+~skip rule: comparing the sizes of the two terms
+>> The expression tends to $+\infty$ from both sides || Its square is positive. || A1
+~check At $x = 2.1$ the value is large and positive.
+= Tends to $+\infty$
+?? (4*Rational(21,10)-5)/Rational(1,100)>100
+@@frq Advanced | An improper fraction
+Let $f(x) = \dfrac{2x^2 + x - 7}{x^2 - x - 2}$.
+(a) [4] Write $f(x)$ as a whole number plus partial fractions.
+~plan Divide first because the degrees are equal.
+>> $f(x) = 2 + \dfrac{3x - 3}{x^2 - x - 2}$ || Take out the whole part. || M1
+~rule Partial fractions
+>> $x^2 - x - 2 = (x - 2)(x + 1)$ || Factor the bottom. || A1
+>> $3x - 3 = A(x + 1) + B(x - 2)$ gives $A = 1$ and $B = 2$, for constants $A$ and $B$ || Use the roots. || M1
+>> $f(x) = 2 + \dfrac{1}{x - 2} + \dfrac{2}{x + 1}$ || Assemble. || A1
+~check At $x = 0$ both forms give $\tfrac72$.
+= $2 + \dfrac{1}{x - 2} + \dfrac{2}{x + 1}$
+?? simplify(2+1/(x-2)+2/(x+1)-(2*x**2+x-7)/(x**2-x-2))==0
+(b) [2] Hence state all the asymptotes of $f$.
+~plan Each part of the new form shows one asymptote.
+>> Vertical $x = 2$ and $x = -1$ || Where a denominator is zero. || A1
+>> Horizontal $y = 2$ || The fractions vanish for large $x$. || A1
+~rule Vertical asymptote
+~check Neither numerator root cancels these factors.
+= $x = 2$, $x = -1$, $y = 2$
+?? limit((2*x**2+x-7)/(x**2-x-2), x, oo)==2
+(c) [2] Find the $y$-intercept and one $x$-intercept to the nearest tenth.
+~plan Set $x = 0$, then set the numerator to zero.
+>> $f(0) = 3.5$ || Evaluate at zero. || A1
+>> $x = \dfrac{-1 + \sqrt{57}}{4} \approx 1.6$ || Solve the numerator. || A1
+~rule Quadratic formula
+~check The numerator is near zero at $1.6$.
+= $3.5$; $1.6$
+?? abs(N((-1+sqrt(57))/4)-1.637)<0.001
+@@page 4 | Dividing complex numbers | P.4 | | Complex numbers | NC
+Divide complex numbers in standard form and in polar form.
+@@mcq Key idea
+What is the conjugate of $3 - 2i$?
+* $3 + 2i$ :: Only the sign of the imaginary part changes.
+- $-3 + 2i$ :: The real part keeps its sign. ::: Negated the whole number.
+- $-3 - 2i$ :: That changes the wrong part. ::: Negated the real part.
+- $2 - 3i$ :: The parts are not swapped. ::: Swapped the parts.
+~plan The conjugate reflects the number in the real axis.
+>> $\overline{3 - 2i} = 3 + 2i$ || Flip the sign of the imaginary part.
+~rule Complex conjugate
+~check Their sum, six, is real.
+?? (3-2*I)+(3+2*I)==6
+@@mcq Common mistake
+What is $(2 + i)(2 - i)$?
+* $5$ :: $4 - i^2 = 4 + 1$.
+- $3$ :: $i^2$ is negative, so it adds. ::: Treated $i^2$ as $1$.
+- $4 - i$ :: The middle terms cancel. ::: Multiplied only the ends.
+- $4 + i^2$ :: Simplify the square of $i$. ::: Stopped before using $i^2$.
+~plan This is a difference of squares.
+>> $2^2 - i^2 = 5$ || Use the pair of conjugates.
+~rule Conjugate product
+~check The result is real and positive.
+?? expand((2+I)*(2-I))==5
+@@mcq First step
+To simplify $\dfrac{6 + 4i}{2i}$, what is a good first step?
+* Multiply top and bottom by $-i$ :: This makes the bottom real.
+- Cancel the $i$ from $4i$ only :: Both top terms are divided. ::: Cancelled one term.
+- Multiply by $2 + i$ :: That is not the conjugate of $2i$. ::: Used a wrong partner.
+- Subtract $2i$ from the top :: Division is not subtraction. ::: Changed the operation.
+~plan The bottom must become a real number.
+>> $\dfrac{(6 + 4i)(-i)}{(2i)(-i)} = \dfrac{4 - 6i}{2} = 2 - 3i$ || Multiply by the conjugate of the bottom.
+~rule Dividing complex numbers
+~check Multiplying $2 - 3i$ by $2i$ gives $6 + 4i$.
+?? expand((2-3*I)*2*I)==6+4*I
+@@mcq Conclusion
+What is $\dfrac1i$?
+* $-i$ :: $\dfrac{1}{i}\cdot\dfrac{-i}{-i}$.
+- $i$ :: Then $i \cdot i$ would be $1$. ::: Treated $i$ as its own inverse.
+- $1$ :: The unit is not real. ::: Dropped the $i$.
+- $-1$ :: That is $i^2$. ::: Confused the two.
+~plan Make the denominator real.
+>> $\dfrac{1}{i}\cdot\dfrac{-i}{-i} = -i$ || Multiply by the conjugate.
+~rule Imaginary unit
+~check The product of $i$ and $-i$ is one.
+?? 1/I==-I
+@@mcq Exam style
+What is $\dfrac{3 + i}{1 - i}$?
+* $1 + 2i$ :: $(3 + i)(1 + i) = 2 + 4i$, then halve.
+- $2 + 4i$ :: The bottom is $2$, not $1$. ::: Forgot to divide.
+- $2 - i$ :: Multiply by the conjugate. ::: Divided part by part.
+- $3 - i$ :: That just changes a sign. ::: Took the conjugate.
+~plan Multiply top and bottom by the conjugate.
+>> $\dfrac{(3 + i)(1 + i)}{2} = 1 + 2i$ || Expand and divide.
+~rule Dividing complex numbers
+~check Multiplying the answer by $1 - i$ gives $3 + i$.
+?? expand((1+2*I)*(1-I))==3+I
+@@frq Basic | Into standard form
+(a) [3] Write $\dfrac{5 + 10i}{3 + 4i}$ in the form $a + bi$.
+~plan Multiply by the conjugate of the bottom.
+>> Let $a + bi$ be the answer and multiply by $\dfrac{3 - 4i}{3 - 4i}$ || Use the conjugate. || M1
+~rule Dividing complex numbers
+>> $\dfrac{(5 + 10i)(3 - 4i)}{25} = \dfrac{55 + 10i}{25}$ || Expand the top and the bottom. || M1
+>> $a + bi = \dfrac{11}{5} + \dfrac25 i$ || Divide each part. || A1
+~check Multiplying by $3 + 4i$ returns $5 + 10i$.
+= $\dfrac{11}{5} + \dfrac25 i$
+?? simplify((Rational(11,5)+Rational(2,5)*I)*(3+4*I)-(5+10*I))==0
+(b) [2] Find $\left|\dfrac{5 + 10i}{3 + 4i}\right|$.
+~plan The size of a quotient is the quotient of the sizes.
+>> $\dfrac{\sqrt{125}}{5}$ || Find each length. || M1
+~skip rule: dividing the two lengths
+>> $= \sqrt5$ || Simplify the root. || A1
+~check The square of $\tfrac{11}{5}$ plus the square of $\tfrac25$ is five.
+= $\sqrt5$
+?? sqrt(Rational(11,5)**2+Rational(2,5)**2)==sqrt(5)
+@@frq On-level | Modulus check
+Let $z = \dfrac{7 - i}{1 + 2i}$.
+(a) [3] Write $z$ in standard form.
+~plan Remove $i$ from the bottom.
+>> $z = \dfrac{(7 - i)(1 - 2i)}{5}$ || Multiply by the conjugate. || M1
+~rule Dividing complex numbers
+>> $= \dfrac{5 - 15i}{5}$ || Expand the top. || M1
+>> $= 1 - 3i$ || Divide each part. || A1
+~check The product of the answer and $1 + 2i$ is $7 - i$.
+= $1 - 3i$
+?? expand((1-3*I)*(1+2*I))==7-I
+(b) [2] Show that $|z| = \dfrac{|7 - i|}{|1 + 2i|}$.
+~plan Compute each side separately.
+>> $|z| = \sqrt{10}$ || Length of the answer. || M1
+~skip rule: finding lengths of complex numbers
+>> $\dfrac{\sqrt{50}}{\sqrt5} = \sqrt{10}$ || Lengths of the two parts. || R1
+~check Both sides equal about $3.16$.
+= Shown
+?? abs(N(sqrt(50)/sqrt(5)-sqrt(10)))<1e-12
+@@frq On-level | Solve an equation
+(a) [3] Solve $(2 - i)z = 8 + i$.
+~plan Divide both sides by the coefficient.
+>> $z = \dfrac{8 + i}{2 - i}$ || Isolate the unknown. || M1
+>> $z = \dfrac{(8 + i)(2 + i)}{5}$ || Multiply by the conjugate. || M1
+~rule Dividing complex numbers
+>> $z = 3 + 2i$ || Collect the like terms. || A1
+~check Putting it back gives $8 + i$.
+= $3 + 2i$
+?? expand((2-I)*(3+2*I))==8+I
+(b) [3] Find $\dfrac{1}{z}$ and $\dfrac{z}{\bar z}$ for this $z$.
+~plan Use the conjugate for each quotient.
+>> $\dfrac1z = \dfrac{3 - 2i}{13}$ || Multiply by the conjugate. || A1
+~rule Dividing complex numbers
+>> $\dfrac{z}{\bar z} = \dfrac{(3 + 2i)^2}{13}$ || Rationalize the quotient. || M1
+>> $= \dfrac{5}{13} + \dfrac{12}{13} i$ || Expand the square. || A1
+~check The last quotient has length one.
+= $\dfrac{3 - 2i}{13}$; $\dfrac{5}{13} + \dfrac{12}{13} i$
+?? simplify((3+2*I)/(3-2*I)-(Rational(5,13)+Rational(12,13)*I))==0
+@@frq Advanced | Polar division
+Let $z_1 = 4\left(\cos\dfrac{5\pi}{6} + i\sin\dfrac{5\pi}{6}\right)$ and $z_2 = 2\left(\cos\dfrac{\pi}{3} + i\sin\dfrac\pi3\right)$.
+(a) [2] Find $\dfrac{z_1}{z_2}$ in polar form.
+~plan Divide lengths and subtract angles.
+>> $\dfrac42\left(\cos\left(\dfrac{5\pi}{6} - \dfrac\pi3\right) + i\sin\left(\dfrac{5\pi}{6} - \dfrac\pi3\right)\right)$ || Set up the division. || M1
+~rule Dividing in polar form
+>> $2\left(\cos\dfrac\pi2 + i\sin\dfrac\pi2\right)$ || Simplify the angle. || A1
+~check The answer points straight up with length two.
+= $2\left(\cos\tfrac\pi2 + i\sin\tfrac\pi2\right)$
+?? simplify(2*(cos(pi/2)+I*sin(pi/2))-2*I)==0
+(b) [3] Write $z_1$ and $z_2$ in standard form and divide them to confirm.
+~plan Convert, then use the conjugate.
+>> $z_1 = -2\sqrt3 + 2i$ and $z_2 = 1 + \sqrt3\,i$ || Use the exact values. || A1
+~rule Polar conversion
+>> $\dfrac{(-2\sqrt3 + 2i)(1 - \sqrt3\,i)}{4}$ || Multiply by the conjugate. || M1
+~rule Dividing complex numbers
+>> $= \dfrac{8i}{4} = 2i$ || Expand and divide. || A1
+~check The same value appears as in polar form.
+= $2i$
+?? simplify((-2*sqrt(3)+2*I)/(1+sqrt(3)*I)-2*I)==0
+(c) [2] Find $\dfrac{z_2}{z_1}$ without multiplying out.
+~plan The reverse quotient has the reciprocal length and opposite angle.
+>> Length $\dfrac12$ and angle $-\dfrac\pi2$ || Swap the order in the division. || M1
+~rule Dividing in polar form
+>> $-\dfrac12 i$ || Write the number. || A1
+~check Its product with $2i$ is one.
+= $-\dfrac12 i$
+?? simplify(1/(2*I)+I/2)==0
+@@page 5 | The difference quotient | P.5 | | Average rates with h | NC
+Simplify $\dfrac{f(x + h) - f(x)}{h}$ and use it to describe how a function changes.
+@@mcq Key idea
+For $f(x) = x^2$, the difference quotient simplifies to
+* $2x + h$ :: $(x + h)^2 - x^2 = 2xh + h^2$.
+- $h$ :: The cross term is missing. ::: Squared each term separately.
+- $2x$ :: The $h$ does not vanish while $h \ne 0$. ::: Let $h$ be zero too early.
+- $2x + h^2$ :: Divide every term by $h$. ::: Divided one term only.
+~plan Expand first, then cancel one factor of $h$.
+>> $\dfrac{2xh + h^2}{h} = 2x + h$ || Cancel the common factor.
+~rule Difference quotient
+~check With $x = 1$ and $h = 1$ the slope between $(1,1)$ and $(2,4)$ is three.
+?? (4-1)/1==2*1+1
+@@mcq Common mistake
+For $f(x) = 3x - 5$, what is the difference quotient?
+* $3$ :: A line has constant slope.
+- $3h$ :: The $h$ cancels. ::: Did not divide by $h$.
+- $3x - 5$ :: That is the function. ::: Gave $f(x)$.
+- $3 - \dfrac{10}{h}$ :: The $-5$ terms cancel. ::: Added the constants.
+~plan Watch the signs when subtracting $f(x)$.
+>> $\dfrac{3x + 3h - 5 - 3x + 5}{h} = 3$ || Expand and cancel.
+~rule Difference quotient
+~check The answer is the gradient of the line.
+?? (3*(2+1)-5-(3*2-5))==3
+@@mcq First step
+To find $f(x + h)$ when $f(x) = x^2 - x$, you should
+* Replace every $x$ with $x + h$ :: Then expand.
+- Add $h$ to the whole expression :: That gives $f(x) + h$. ::: Added $h$ to the output.
+- Replace only the first $x$ :: Both occurrences change. ::: Replaced one $x$.
+- Multiply $f(x)$ by $h$ :: The input changes, not the output. ::: Scaled the function.
+~plan The new input goes wherever the old one stood.
+>> $(x + h)^2 - (x + h)$ || Substitute the whole input.
+~rule Difference quotient
+~check Setting $h = 0$ gives back $x^2 - x$.
+?? expand((x+h)**2-(x+h)).subs(h,0)==x**2-x
+@@mcq Conclusion
+For $f(x) = \dfrac1x$, the difference quotient equals
+* $-\dfrac{1}{x(x + h)}$ :: Combine the fractions, then cancel $h$.
+- $\dfrac1h$ :: The fractions must be subtracted first. ::: Subtracted the denominators.
+- $-\dfrac{1}{h}$ :: There is a common denominator. ::: Skipped the subtraction.
+- $\dfrac{1}{x(x + h)}$ :: The numerator is $-h$. ::: Lost the minus sign.
+~plan Join the two fractions with a common denominator.
+>> $\dfrac{x - (x + h)}{h\,x(x + h)} = -\dfrac{1}{x(x + h)}$ || Combine and cancel.
+~rule Difference quotient
+~check A falling curve has a negative quotient.
+?? simplify((1/(x+h)-1/x)/h+1/(x*(x+h)))==0
+@@mcq Exam style
+For $f(x) = x^2$, the difference quotient at $x = 2$ with $h = 0.1$ is
+* $4.1$ :: $2(2) + 0.1$.
+- $4$ :: That is the limit, not this value. ::: Ignored $h$.
+- $0.41$ :: Divide by $h$. ::: Gave the change in $f$.
+- $4.01$ :: The $h$ is added once. ::: Squared $h$.
+~plan Put the numbers into $2x + h$.
+>> $2(2) + 0.1 = 4.1$ || Evaluate the simplified form.
+~rule Difference quotient
+~check The change in $f$ is $4.41 - 4 = 0.41$.
+?? (Rational(21,10)**2-4)/Rational(1,10)==Rational(41,10)
+@@frq Basic | A line and a parabola
+(a) [2] Find the difference quotient of $f(x) = 4x + 7$.
+~plan Expand the new input and subtract.
+>> $\dfrac{4(x + h) + 7 - (4x + 7)}{h}$ || Put in the new input. || M1
+~rule Difference quotient
+>> $= \dfrac{4h}{h} = 4$ || Cancel. || A1
+~check The slope of the line is four.
+= $4$
+?? simplify((4*(x+h)+7-(4*x+7))/h)==4
+(b) [3] Find the difference quotient of $g(x) = x^2 + 3x$.
+~plan Expand the square and watch every sign.
+>> $g(x + h) = x^2 + 2xh + h^2 + 3x + 3h$ || Expand the new input. || M1
+>> $g(x + h) - g(x) = 2xh + h^2 + 3h$ || Subtract the old value. || A1
+>> $\dfrac{2xh + h^2 + 3h}{h} = 2x + h + 3$ || Divide by $h$. || A1
+~rule Difference quotient
+~check At $x = 0$ the quotient is $h + 3$, matching $g(h)/h$.
+= $2x + h + 3$
+?? simplify(((x+h)**2+3*(x+h)-(x**2+3*x))/h-(2*x+h+3))==0
+@@frq On-level | Toward a slope
+Let $f(x) = 2x^2 - 5x + 1$.
+(a) [3] Simplify the difference quotient.
+~plan Substitute, subtract, then cancel.
+>> $f(x + h) = 2x^2 + 4xh + 2h^2 - 5x - 5h + 1$ || Expand the new input. || M1
+>> $f(x + h) - f(x) = 4xh + 2h^2 - 5h$ || Subtract. || A1
+>> $4x + 2h - 5$ || Cancel one $h$. || A1
+~rule Difference quotient
+~check With $h$ tiny this is close to $4x - 5$.
+= $4x + 2h - 5$
+?? simplify((2*(x+h)**2-5*(x+h)+1-(2*x**2-5*x+1))/h-(4*x+2*h-5))==0
+(b) [2] What does the quotient approach at $x = 3$ as $h \to 0$, and what does it mean?
+~plan Let the small change vanish.
+>> $4(3) - 5 = 7$ || Set $h$ to zero in the simplified form. || A1
+~skip rule: letting h tend to zero
+>> It is the rate of change of $f$ at $x = 3$ || State the meaning. || R1
+~check From $x = 3$ to $x = 3.001$ the average rate is close to seven.
+= $7$
+?? abs(N((2*3.001**2-5*3.001+1-(18-15+1))/0.001)-7)<0.01
+@@frq On-level | A rational function
+Let $f(x) = \dfrac{5}{x + 2}$.
+(a) [4] Simplify $\dfrac{f(x + h) - f(x)}{h}$.
+~plan Combine the two fractions before dividing by $h$.
+>> $f(x + h) - f(x) = \dfrac{5}{x + h + 2} - \dfrac{5}{x + 2}$ || Set up the difference. || M1
+>> $= \dfrac{5(x + 2) - 5(x + h + 2)}{(x + 2)(x + h + 2)}$ || Use a common denominator. || M1
+>> $= \dfrac{-5h}{(x + 2)(x + h + 2)}$ || Simplify the top. || A1
+>> $\dfrac{-5}{(x + 2)(x + h + 2)}$ || Divide by $h$. || A1
+~rule Difference quotient
+~check At $x = 0$, $h = 1$ both forms give $-\tfrac56$.
+= $\dfrac{-5}{(x + 2)(x + h + 2)}$
+?? simplify((5/(x+h+2)-5/(x+2))/h+5/((x+2)*(x+h+2)))==0
+(b) [2] Why is the quotient negative for $x > -2$ and small $h > 0$?
+~plan Think about the signs of the factors.
+>> Both factors in the denominator are positive || The inputs are above $-2$. || M1
+>> So the quotient is negative, and $f$ is decreasing || Link to the graph. || R1
+~rule Increasing and decreasing
+~check As $x$ grows, five over a larger number shrinks.
+= $f$ is decreasing
+?? 5/(3+2)>5/(4+2)
+@@frq Advanced | A square root
+Let $f(x) = \sqrt{x}$.
+(a) [4] Show that the difference quotient equals $\dfrac{1}{\sqrt{x + h} + \sqrt{x}}$.
+~plan Multiply by the conjugate to clear the roots on top.
+>> $\dfrac{\sqrt{x + h} - \sqrt x}{h}$ || Write the quotient. || M1
+~rule Difference quotient
+>> $\dfrac{(x + h) - x}{h\left(\sqrt{x + h} + \sqrt x\right)}$ || Multiply top and bottom by the conjugate. || M1
+~rule Rationalizing with a conjugate
+>> $= \dfrac{h}{h\left(\sqrt{x + h} + \sqrt x\right)}$ || Simplify the top. || A1
+>> $= \dfrac{1}{\sqrt{x + h} + \sqrt x}$ || Cancel $h$. || R1
+~check Nine and sixteen have neat roots, and each side comes to one seventh.
+= Shown
+?? simplify((sqrt(16)-sqrt(9))/7-1/(sqrt(16)+sqrt(9)))==0
+(b) [3] Estimate the slope of $f$ at $x = 4$ using $h = 0.01$, then give the exact limit.
+~plan Use the simplified form in both cases.
+>> $\dfrac{1}{\sqrt{4.01} + 2} \approx 0.2498$ || Evaluate with the small change. || A1
+>> As $h \to 0$ it tends to $\dfrac{1}{2 + 2}$ || Let the change vanish. || M1
+~skip rule: letting h tend to zero in the simplified form
+>> $= \dfrac14$ || Collect the like terms. || A1
+~check The estimate is very close to the exact value.
+= $\approx 0.2498$; $\dfrac14$
+?? abs(N(1/(sqrt(Rational(401,100))+2))-0.2498)<0.0001
