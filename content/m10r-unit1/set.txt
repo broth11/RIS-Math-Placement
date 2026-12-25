@@ -247,3 +247,49 @@ Squares of side $x$ cm are cut from the corners of a $16$ cm by $10$ cm sheet, a
 ~check Cuts on each side give less: $V(1.5) = 136.5$ and $V(2.5) = 137.5$.
 = $144$ cm$^3$ at $x = 2$
 ?? solve(diff(4*x**3-52*x**2+160*x,x),x)[0]==2
+@@mcq 19 | First step
+A cylinder of radius $r$ cm and height $h$ cm satisfies $2r + h = 20$. Which gives its volume in terms of $r$?
+
+[[solid cyl 4 6 | r r | h h]]
+
+* $V = \pi r^2(20 - 2r)$ :: Replace $h$ with $20 - 2r$.
+- $V = \pi r^2(20 - r)$ :: Check the rearranging. ::: Lost the $2$. From $2r + h = 20$, the height is $20 - 2r$.
+- $V = 2\pi r(20 - 2r)$ :: That is a surface. ::: $2\pi r h$ is the area of the curved side, not the volume.
+- $V = \pi r^2(10 - r)$ :: The height was not divided. ::: Halved the whole equation and used $10 - r$ as the height. The height is $h$, not $\dfrac h2$.
+~plan The volume formula has two letters. The equation given is the way to remove one of them.
+>> $h = 20 - 2r$ || Make $h$ the subject.
+>> $V = \pi r^2 h = \pi r^2(20 - 2r)$ || Put it into the cylinder formula.
+~rule Cylinder volume | the height is $20 - 2r$
+~check At $r = 5$ the height is $10$, and $2(5) + 10 = 20$.
+@@frq 19 | On-level | A wire frame
+A rectangular box frame is made from $240$ cm of wire, one length of wire for each edge. The box is twice as long as it is wide. Its width is $x$ cm and its height is $h$ cm.
+
+[[solid box 8 4 5 | w 2x | d x | h h]]
+
+(a) [3] Show that the volume of the box is $V = 120x^2 - 6x^3$.
+~plan A box has four edges in each of three directions. Their total is the wire, which links $h$ to $x$.
+>> $4(2x) + 4x + 4h = 240$ || Add the twelve edges. || M1
+>> $h = 60 - 3x$ || Make $h$ the subject. || A1
+>> $V = 2x \cdot x \cdot (60 - 3x)$ || Multiply length, width and height. || A1
+~rule Box volume | length $2x$, width $x$, height $60 - 3x$
+>> $V = 120x^2 - 6x^3$ || Expand the bracket. || AG
+~rule Distributive property
+~check At $x = 10$ the box is $20$ by $10$ by $30$, so $V = 6000 = 12000 - 6000$.
+= $V = 120x^2 - 6x^3$
+?? expand(2*x*x*(60-3*x))==120*x**2-6*x**3
+(b) [1] State the possible values of $x$.
+~plan Width and height must both be positive.
+>> $0 < x < 20$ || Require $x > 0$ and $60 - 3x > 0$. || A1
+~rule Compound inequality | both must be true
+~check At $x = 20$ the height is $0$.
+= $0 < x < 20$
+?? 60-3*20==0
+(c) [2] Find the greatest volume, to $3$ significant figures, and the width that gives it.
+~plan Graph the cubic on the values from part (b) and read its highest point.
+>> G-Solv MAX on $y = 120x^2 - 6x^3$ for $0 < x < 20$ || Use the model from part (a). || M1
+>> $V = 7110$ cm$^3$ at $x = 13.3$ || Read the maximum and round. || A1
+~rule Local and global extrema | the highest point on $0 < x < 20$
+>> [[plot 0 23 0 8200 | fn 120x^2-6x^3 ; 0 20 | pt 13.333,7111 n (13.3, 7110) | step 5 2000 | xl width x (cm) | yl volume (cm³)]]
+~check Nearby widths give less: $V(13) = 7098$ and $V(14) = 7056$.
+= $7110$ cm$^3$ when $x = 13.3$
+?? solve(diff(120*x**2-6*x**3,x),x)==[0,R(40,3)] and 120*13**2-6*13**3==7098

@@ -1186,434 +1186,12 @@ window.UNITS.t3={
    "mai": false
   },
   {
-   "n": 4,
-   "title": "Rewriting a linear over linear",
-   "skills": "3.04",
-   "topic": "Graphs",
-   "uses": [
-    3
-   ],
-   "goal": "Divide $\\dfrac{ax + b}{cx + d}$ to find the transformed reciprocal form.",
-   "blocks": [],
-   "graphs": {},
-   "qs": [
-    {
-     "id": "t3-p4-m1",
-     "type": "mcq",
-     "kind": "First step",
-     "stem": "How do you rewrite $\\dfrac{2x + 5}{x + 1}$?",
-     "opts": [
-      {
-       "t": "Cancel the $x$",
-       "fb": "$x$ is not a factor.",
-       "ok": false,
-       "y": "$x$ is a term, not a factor of the whole top and bottom, so it cannot cancel."
-      },
-      {
-       "t": "Multiply by $x$",
-       "fb": "That changes the function.",
-       "ok": false,
-       "y": "Multiplying by $x$ makes a different function."
-      },
-      {
-       "t": "Cancel $5$ and $1$",
-       "fb": "Terms are not factors.",
-       "ok": false,
-       "y": "Cancelled numbers that are added. Only factors cancel."
-      },
-      {
-       "t": "Write $2x + 5 = 2(x + 1) + 3$",
-       "fb": "This gives $2 + \\tfrac{3}{x+1}$.",
-       "ok": true
-      }
-     ],
-     "sol": [
-      {
-       "p": "Make the denominator appear inside the numerator, so that part divides out."
-      },
-      {
-       "f": "[[plot -7 6 -4 8 | grid | rat 3,-1,2]]",
-       "c": "The graph of y = 2 + 3/(x + 1)."
-      },
-      {
-       "w": "$\\dfrac{2(x + 1) + 3}{x + 1} = 2 + \\dfrac{3}{x + 1}$",
-       "r": "Write $2x + 5$ as $2(x + 1) + 3$, then split.",
-       "rules": [
-        [
-         "Splitting a fraction",
-         "$\\dfrac{p + q}{r} = \\dfrac pr + \\dfrac qr$",
-         ""
-        ]
-       ],
-       "y": "Dividing a sum by a number divides each part of the sum by it."
-      },
-      {
-       "k": "At $x = 0$ both forms give $5$."
-      }
-     ],
-     "marks": 1
-    },
-    {
-     "id": "t3-p4-m2",
-     "type": "mcq",
-     "kind": "Key idea",
-     "stem": "What is the horizontal asymptote of $y = \\dfrac{6x - 1}{2x + 4}$?",
-     "opts": [
-      {
-       "t": "$y = 3$",
-       "fb": "Ratio of leading coefficients $\\tfrac62$.",
-       "ok": true
-      },
-      {
-       "t": "$y = 6$",
-       "fb": "The denominator also has a leading coefficient.",
-       "ok": false,
-       "y": "Used only the top coefficient. Divide by the bottom one too."
-      },
-      {
-       "t": "$y = -2$",
-       "fb": "This is the vertical asymptote value of $x$.",
-       "ok": false,
-       "y": "$-2$ makes the denominator zero, so it belongs to the vertical asymptote."
-      },
-      {
-       "t": "$y = -\\tfrac14$",
-       "fb": "This is the $y$-intercept.",
-       "ok": false,
-       "y": "$-\\tfrac14$ is the value at $x = 0$, the $y$-intercept."
-      }
-     ],
-     "sol": [
-      {
-       "p": "For very large $x$ only the terms with $x$ matter."
-      },
-      {
-       "f": "[[plot -12 9 -7 12 | grid | rat -6.5,-2,3 | tag 6,3 n y = 3]]",
-       "c": ""
-      },
-      {
-       "w": "$\\dfrac{6x}{2x} = 3$, so $y = 3$",
-       "r": "Keep the leading terms.",
-       "rules": [
-        [
-         "Leading coefficients",
-         "$y = \\dfrac{ax + b}{cx + d}$ has horizontal asymptote $y = \\dfrac ac$",
-         "$a = 6$, $c = 2$"
-        ]
-       ],
-       "y": "For very large $x$ the constants hardly matter, so the fraction is close to $\\dfrac{ax}{cx}$."
-      },
-      {
-       "k": "At $x = 1000$ the value is $\\dfrac{5999}{2004} \\approx 2.99$."
-      }
-     ],
-     "marks": 1
-    },
-    {
-     "id": "t3-p4-m3",
-     "type": "mcq",
-     "kind": "Conclusion",
-     "stem": "What is the vertical asymptote of $y = \\dfrac{6x - 1}{2x + 4}$?",
-     "opts": [
-      {
-       "t": "$x = -4$",
-       "fb": "Divide by $2$ as well.",
-       "ok": false,
-       "y": "Stopped at $2x = -4$. Divide by $2$ as well."
-      },
-      {
-       "t": "$x = -2$",
-       "fb": "$2x + 4 = 0$.",
-       "ok": true
-      },
-      {
-       "t": "$x = 2$",
-       "fb": "The sign is wrong.",
-       "ok": false,
-       "y": "Lost the sign: $2x + 4 = 0$ gives a negative $x$."
-      },
-      {
-       "t": "$x = \\tfrac16$",
-       "fb": "This is the zero.",
-       "ok": false,
-       "y": "$\\tfrac16$ makes the numerator zero, which is the $x$-intercept."
-      }
-     ],
-     "sol": [
-      {
-       "p": "Only the denominator decides where the graph breaks."
-      },
-      {
-       "f": "[[plot -12 9 -7 12 | grid | rat -6.5,-2,3 | tag -2,-5 w x = −2]]",
-       "c": ""
-      },
-      {
-       "w": "$2x + 4 = 0$, so $x = -2$",
-       "r": "Set the denominator equal to zero.",
-       "rules": [
-        [
-         "Excluded values",
-         "a denominator can never be $0$",
-         ""
-        ]
-       ],
-       "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
-      },
-      {
-       "k": "At $x = -2$ the top is $-13$, not $0$, so this is an asymptote and not a hole."
-      }
-     ],
-     "marks": 1
-    },
-    {
-     "id": "t3-p4-f1",
-     "type": "frq",
-     "level": "Basic",
-     "title": "Split the fraction",
-     "stem": "",
-     "parts": [
-      {
-       "label": "a",
-       "marks": 3,
-       "text": "Write $f(x) = \\dfrac{3x + 7}{x + 2}$ in the form $k + \\dfrac{a}{x - h}$.",
-       "sol": [
-        {
-         "p": "Rewrite the top so that it contains the whole denominator, $x + 2$."
-        },
-        {
-         "w": "$3x + 7 = 3(x + 2) + 1$",
-         "r": "Match $3x$ with $3$ lots of the denominator and keep what is left.",
-         "m": "M1"
-        },
-        {
-         "w": "$\\dfrac{3(x + 2)}{x + 2} + \\dfrac{1}{x + 2}$",
-         "r": "Split into two fractions.",
-         "m": "M1",
-         "rules": [
-          [
-           "Splitting a fraction",
-           "$\\dfrac{p + q}{r} = \\dfrac pr + \\dfrac qr$",
-           ""
-          ]
-         ],
-         "y": "Dividing a sum by a number divides each part of the sum by it."
-        },
-        {
-         "w": "$f(x) = 3 + \\dfrac{1}{x + 2}$",
-         "r": "Simplify the first fraction.",
-         "m": "A1",
-         "rules": [
-          [
-           "Cancelling a common factor",
-           "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
-           "the common factor is $x + 2$"
-          ]
-         ],
-         "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
-        },
-        {
-         "k": "At $x = 0$, $\\dfrac72$ and $3 + \\dfrac12$ agree."
-        }
-       ],
-       "ans": "$3 + \\dfrac{1}{x+2}$"
-      },
-      {
-       "label": "b",
-       "marks": 2,
-       "text": "State the asymptotes.",
-       "sol": [
-        {
-         "p": "The new form from part (a) shows both asymptotes."
-        },
-        {
-         "w": "$x = -2$",
-         "r": "Set the denominator equal to zero.",
-         "m": "A1"
-        },
-        {
-         "w": "$y = 3$",
-         "r": "Read the constant outside the fraction.",
-         "m": "A1",
-         "rules": [
-          [
-           "Reciprocal function",
-           "$y = \\dfrac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$",
-           "$a = 1$, $h = -2$, $k = 3$"
-          ]
-         ],
-         "y": "At $x = h$ the denominator is $0$. Far from $h$ the fraction gets close to $0$, which leaves $k$."
-        },
-        {
-         "f": "[[plot -8 5 -4 10 | grid | rat 1,-2,3 | tag -2,-2 e x = −2 | tag 3.5,3 s y = 3]]",
-         "c": ""
-        },
-        {
-         "k": "The original form agrees: the leading coefficients give $\\dfrac31 = 3$."
-        }
-       ],
-       "ans": "$x = -2$, $y = 3$"
-      }
-     ],
-     "marks": 5
-    },
-    {
-     "id": "t3-p4-f2",
-     "type": "frq",
-     "level": "On-level",
-     "title": "Negative result",
-     "stem": "$g(x) = \\dfrac{2x - 7}{x - 2}$",
-     "parts": [
-      {
-       "label": "a",
-       "marks": 3,
-       "text": "Rewrite $g$ in transformed form.",
-       "sol": [
-        {
-         "p": "Write the top using $x - 2$, then split. Keep track of what is left over."
-        },
-        {
-         "w": "$2x - 7 = 2(x - 2) - 3$",
-         "r": "$2(x - 2) = 2x - 4$, so take off $3$ more.",
-         "m": "M1"
-        },
-        {
-         "w": "$\\dfrac{2(x - 2)}{x - 2} - \\dfrac{3}{x - 2}$",
-         "r": "Split into two fractions.",
-         "m": "M1",
-         "rules": [
-          [
-           "Splitting a fraction",
-           "$\\dfrac{p + q}{r} = \\dfrac pr + \\dfrac qr$",
-           ""
-          ]
-         ],
-         "y": "Dividing a sum by a number divides each part of the sum by it."
-        },
-        {
-         "w": "$g(x) = 2 - \\dfrac{3}{x - 2}$",
-         "r": "Divide out the common factor.",
-         "m": "A1"
-        },
-        {
-         "k": "Try $x = 3$: the old form is $2 \\cdot 3 - 7 = -1$ over $1$, and the new one is $2 - 3$."
-        }
-       ],
-       "ans": "$g(x) = \\dfrac{-3}{x-2} + 2$"
-      },
-      {
-       "label": "b",
-       "marks": 2,
-       "text": "Find the intercepts.",
-       "sol": [
-        {
-         "p": "One intercept has $x = 0$, the other has a numerator of zero."
-        },
-        {
-         "w": "$g(0) = \\dfrac72$",
-         "r": "Substitute $x = 0$ into the original form.",
-         "m": "A1"
-        },
-        {
-         "w": "$2x - 7 = 0$, so $x = \\dfrac72$",
-         "r": "Set the numerator equal to zero.",
-         "m": "A1",
-         "rules": [
-          [
-           "Zero of a fraction",
-           "$\\dfrac pq = 0$ when $p = 0$ and $q \\ne 0$",
-           "$p = 2x - 7$, $q = x - 2$"
-          ]
-         ],
-         "y": "A fraction is $0$ only when there is nothing on top to share out."
-        },
-        {
-         "f": "[[plot -5 9 -5 8 | grid | rat -3,2,2 | pt 0,3.5 w (0, 7/2) | pt 3.5,0 se (7/2, 0)]]",
-         "c": ""
-        },
-        {
-         "k": "At $x = \\dfrac72$ the denominator is $\\dfrac32$, not $0$, so the point exists."
-        }
-       ],
-       "ans": "$\\left(0,\\tfrac72\\right)$, $\\left(\\tfrac72, 0\\right)$"
-      }
-     ],
-     "marks": 5
-    },
-    {
-     "id": "t3-p4-f3",
-     "type": "frq",
-     "level": "Advanced",
-     "title": "Leading coefficient",
-     "stem": "",
-     "parts": [
-      {
-       "label": "a",
-       "marks": 4,
-       "text": "Write $h(x) = \\dfrac{4x + 1}{2x - 6}$ as $k + \\dfrac{a}{x - 3}$.",
-       "sol": [
-        {
-         "p": "Divide the top by $2x - 6$ first, then take the $2$ out of the denominator to get $x - 3$."
-        },
-        {
-         "w": "$4x + 1 = 2(2x - 6) + 13$",
-         "r": "Divide: $2(2x - 6) = 4x - 12$.",
-         "m": "M1"
-        },
-        {
-         "w": "$h(x) = 2 + \\dfrac{13}{2x - 6}$",
-         "r": "Split the fraction.",
-         "m": "M1",
-         "rules": [
-          [
-           "Splitting a fraction",
-           "$\\dfrac{p + q}{r} = \\dfrac pr + \\dfrac qr$",
-           ""
-          ]
-         ],
-         "y": "Dividing a sum by a number divides each part of the sum by it."
-        },
-        {
-         "w": "$\\dfrac{13}{2x - 6} = \\dfrac{13}{2(x - 3)}$",
-         "r": "Factor $2$ out of the denominator.",
-         "m": "A1",
-         "rules": [
-          [
-           "Distributive property",
-           "$a(b \\pm c) = ab \\pm ac$",
-           ""
-          ]
-         ],
-         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
-        },
-        {
-         "w": "$h(x) = 2 + \\dfrac{13/2}{x - 3}$",
-         "r": "Move the $2$ under the $13$, as the form asks.",
-         "m": "A1"
-        },
-        {
-         "f": "[[plot -9 14 -9 13 | grid | rat 6.5,3,2 | tag 3,-7 e x = 3 | tag 11,2 s y = 2]]",
-         "c": ""
-        },
-        {
-         "k": "Both forms give $8.5$ when $x = 4$, since $\\dfrac{17}{2} = 2 + 6.5$."
-        }
-       ],
-       "ans": "$h(x) = 2 + \\dfrac{13/2}{x-3}$"
-      }
-     ],
-     "marks": 4
-    }
-   ],
-   "calc": false,
-   "mai": false
-  },
-  {
    "n": 5,
    "title": "Intercepts, holes and end behavior",
    "skills": "3.05",
    "topic": "Graphs",
    "uses": [
-    4
+    3
    ],
    "goal": "Factor to find where the graph crosses, where it has a hole and what it does far away.",
    "blocks": [],
@@ -2057,16 +1635,8 @@ window.UNITS.t3={
         },
         {
          "w": "Two branches around $x = 2$ and $y = 1$",
-         "r": "Rewrite first: $h(x) = 1 + \\dfrac{5}{x - 2}$.",
-         "m": "M1",
-         "rules": [
-          [
-           "Reciprocal function",
-           "$y = \\dfrac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$",
-           "$a = 5$, $h = 2$, $k = 1$"
-          ]
-         ],
-         "y": "At $x = h$ the denominator is $0$. Far from $h$ the fraction gets close to $0$, which leaves $k$."
+         "r": "Draw the asymptotes dashed, then a branch through each intercept.",
+         "m": "M1"
         },
         {
          "w": "[[plot -6 8 -8 10 | grid | rat 5,2,1 | open 3,6 | tag 3,6 ne (3, 6) | pt -3,0 sw (−3, 0) | pt 0,-1.5 w (0, −3/2)]]",
@@ -2074,7 +1644,7 @@ window.UNITS.t3={
          "m": "A1"
         },
         {
-         "k": "The numerator $5$ is positive, so the branches are upper right and lower left, as drawn."
+         "k": "At $x = 12$ the value is $\\dfrac{15}{10} = 1.5$, just above $y = 1$, as drawn."
         }
        ],
        "ans": "Reciprocal graph with a hole at $(3, 6)$"
@@ -4334,6 +3904,606 @@ window.UNITS.t3={
    ],
    "calc": false,
    "mai": false
+  },
+  {
+   "n": 12,
+   "title": "Rational models in context",
+   "skills": "3.12",
+   "topic": "Modeling",
+   "uses": [
+    3,
+    5,
+    10
+   ],
+   "goal": "Use a rational model, and say what its domain, range and asymptotes mean.",
+   "blocks": [],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "t3-p12-m1",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "The average cost in dollars of one T-shirt, when $n$ shirts are printed, is $C(n) = \\dfrac{450 + 3n}{n}$. What does the horizontal asymptote $y = 3$ mean?",
+     "opts": [
+      {
+       "t": "The average cost gets close to $\\$3$ but stays above it",
+       "fb": "The set-up cost is shared by more and more shirts.",
+       "ok": true
+      },
+      {
+       "t": "The average cost can never be more than $\\$3$",
+       "fb": "The curve is above the line.",
+       "ok": false,
+       "y": "The average cost is always above $3$, not below it."
+      },
+      {
+       "t": "The total cost is at most $\\$3$",
+       "fb": "$C$ is the cost of one shirt.",
+       "ok": false,
+       "y": "$C(n)$ is an average for each shirt. The total $450 + 3n$ keeps growing."
+      },
+      {
+       "t": "The first shirt costs $\\$3$",
+       "fb": "Try $n = 1$.",
+       "ok": false,
+       "y": "One shirt costs $C(1) = 453$ dollars, because it carries the whole set-up cost."
+      }
+     ],
+     "sol": [
+      {
+       "p": "An asymptote of this kind describes what happens as $n$ gets very large."
+      },
+      {
+       "w": "$C(n) = 3 + \\dfrac{450}{n}$",
+       "r": "Split the fraction.",
+       "rules": [
+        [
+         "Splitting a fraction",
+         "$\\dfrac{p + q}{r} = \\dfrac pr + \\dfrac qr$",
+         ""
+        ]
+       ],
+       "y": "Dividing a sum by a number divides each part of the sum by it."
+      },
+      {
+       "w": "As $n$ grows, $\\dfrac{450}{n}$ shrinks towards $0$",
+       "r": "See what is left when $n$ is large."
+      },
+      {
+       "k": "$C(450) = 4$ and $C(4500) = 3.1$, coming down towards $3$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "t3-p12-m2",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "A drink put in a fridge has temperature $T(t) = 4 + \\dfrac{144}{t + 8}$ degrees Celsius after $t$ minutes. What is the domain of $T$ in this context?",
+     "opts": [
+      {
+       "t": "$t > 4$",
+       "fb": "$4$ belongs to the temperature.",
+       "ok": false,
+       "y": "$4$ is the level the temperature approaches. It says nothing about time."
+      },
+      {
+       "t": "$t \\ne -8$",
+       "fb": "That is the domain of the formula.",
+       "ok": false,
+       "y": "The formula allows negative $t$, but the story starts at $t = 0$."
+      },
+      {
+       "t": "$t \\ge 0$",
+       "fb": "Time is counted from when the drink goes in.",
+       "ok": true
+      },
+      {
+       "t": "All real $t$",
+       "fb": "Think about $t = -8$.",
+       "ok": false,
+       "y": "The formula has no value at $-8$, and negative times are before the drink went in."
+      }
+     ],
+     "sol": [
+      {
+       "p": "\"In this context\" asks which inputs the story allows, not only which the formula allows."
+      },
+      {
+       "w": "$t \\ge 0$",
+       "r": "Start time when the drink goes into the fridge.",
+       "rules": [
+        [
+         "Domain and range",
+         "domain: all the inputs ($x$-values); range: all the outputs ($y$-values)",
+         "domain: the times that happen"
+        ]
+       ],
+       "y": "The domain is read along the horizontal axis and the range along the vertical one."
+      },
+      {
+       "k": "$t = 0$ gives $T = 4 + 18 = 22$, a sensible room temperature."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "t3-p12-m3",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "For $T(t) = 4 + \\dfrac{144}{t + 8}$ with $t \\ge 0$, what is the range?",
+     "opts": [
+      {
+       "t": "$0 \\le T \\le 22$",
+       "fb": "The temperature does not reach $0$.",
+       "ok": false,
+       "y": "The fraction is positive, so $T$ stays above $4$."
+      },
+      {
+       "t": "$4 < T \\le 22$",
+       "fb": "It starts at $22$ and falls towards $4$.",
+       "ok": true
+      },
+      {
+       "t": "$T > 4$",
+       "fb": "There is also a highest value.",
+       "ok": false,
+       "y": "The highest temperature is $T(0) = 22$."
+      },
+      {
+       "t": "$T \\ne 4$",
+       "fb": "That ignores the start.",
+       "ok": false,
+       "y": "That is the range of the formula with every $t$. With $t \\ge 0$ the temperature never passes $22$."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Find where the temperature starts, then what it approaches as time goes on."
+      },
+      {
+       "w": "$T(0) = 4 + \\dfrac{144}{8} = 22$",
+       "r": "Find the highest value, at the start."
+      },
+      {
+       "w": "$T \\to 4$ as $t \\to \\infty$",
+       "r": "The fraction shrinks towards $0$.",
+       "rules": [
+        [
+         "Reciprocal function",
+         "$y = \\dfrac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$",
+         "$a = 144$, $h = -8$, $k = 4$"
+        ]
+       ],
+       "y": "At $x = h$ the denominator is $0$. Far from $h$ the fraction gets close to $0$, which leaves $k$."
+      },
+      {
+       "w": "$4 < T \\le 22$",
+       "r": "Include $22$, which happens, and leave out $4$, which does not."
+      },
+      {
+       "k": "$T(136) = 4 + 1 = 5$, between the two ends."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "t3-p12-m4",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "The cost in thousands of dollars of removing $p$ percent of the waste from a lake is $K(p) = \\dfrac{40p}{100 - p}$. What does the asymptote $p = 100$ mean?",
+     "opts": [
+      {
+       "t": "The cost never passes $\\$100\\,000$",
+       "fb": "Try $p = 90$.",
+       "ok": false,
+       "y": "$K(90) = 360$, which is already $\\$360\\,000$."
+      },
+      {
+       "t": "Removing all the waste costs $\\$100\\,000$",
+       "fb": "There is no value at $p = 100$.",
+       "ok": false,
+       "y": "The formula has no value at $p = 100$, and $100$ is a percent, not a cost."
+      },
+      {
+       "t": "No waste can be removed after $p = 50$",
+       "fb": "Try $p = 80$.",
+       "ok": false,
+       "y": "The model gives a finite cost for every $p$ below $100$."
+      },
+      {
+       "t": "The cost grows without limit as $p$ gets close to $100$",
+       "fb": "Removing all the waste is out of reach.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "A vertical asymptote sits where the denominator is zero. Look at the values just before it."
+      },
+      {
+       "w": "$100 - p \\to 0$, so $K(p)$ grows without limit",
+       "r": "Let $p$ get close to $100$.",
+       "rules": [
+        [
+         "Excluded values",
+         "a denominator can never be $0$",
+         ""
+        ]
+       ],
+       "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+      },
+      {
+       "k": "$K(90) = 360$ and $K(99) = 3960$, rising very fast."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "t3-p12-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "A coach trip",
+     "stem": "A coach costs $\\$540$ to hire, shared equally by $n$ students. Each student also pays a $\\$6$ entry ticket, so one student pays $C(n) = \\dfrac{540}{n} + 6$ dollars.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 1,
+       "text": "Find the cost for one student when $30$ students go.",
+       "sol": [
+        {
+         "p": "The number of students is given, so put it into the model."
+        },
+        {
+         "w": "$C(30) = \\dfrac{540}{30} + 6 = 24$",
+         "r": "Substitute $n = 30$.",
+         "m": "A1"
+        },
+        {
+         "k": "$30$ students paying $24$ dollars give $720$, which is $540 + 30 \\times 6$."
+        }
+       ],
+       "ans": "$\\$24$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "How many students must go for each to pay $\\$21$?",
+       "sol": [
+        {
+         "p": "This time the cost is known and $n$ is wanted, so solve the model for $n$."
+        },
+        {
+         "w": "$\\dfrac{540}{n} = 15$",
+         "r": "Set $C(n) = 21$ and subtract $6$.",
+         "m": "M1"
+        },
+        {
+         "w": "$n = 36$",
+         "r": "Multiply by $n$ and divide by $15$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Cross multiplication",
+           "if $\\dfrac ab = \\dfrac cd$, then $ad = bc$",
+           "$\\dfrac{540}{n} = \\dfrac{15}{1}$"
+          ]
+         ],
+         "y": "Multiply both sides by $bd$ and each denominator cancels."
+        },
+        {
+         "k": "Put $36$ back: each pays $15$ dollars for the coach and $6$ for entry, which makes $21$."
+        }
+       ],
+       "ans": "$36$ students"
+      },
+      {
+       "label": "c",
+       "marks": 2,
+       "text": "State the horizontal asymptote and say what it means.",
+       "sol": [
+        {
+         "p": "Ask what one student pays when a very large number of students share the coach."
+        },
+        {
+         "w": "$y = 6$",
+         "r": "As $n$ grows, $\\dfrac{540}{n}$ approaches $0$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Reciprocal function",
+           "$y = \\dfrac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$",
+           "$a = 540$, $h = 0$, $k = 6$"
+          ]
+         ],
+         "y": "At $x = h$ the denominator is $0$. Far from $h$ the fraction gets close to $0$, which leaves $k$."
+        },
+        {
+         "w": "Each student always pays more than $\\$6$, the price of the ticket",
+         "r": "Say it in terms of the trip.",
+         "m": "R1"
+        },
+        {
+         "f": "[[plot 0 100 0 60 | fn 540/x+6 ; 10 100 | ha 6 | pt 30,24 ne (30, 24) | pt 36,21 s (36, 21) | step 20 10 | xl students n | yl cost (dollars)]]",
+         "c": "The curve levels off above 6."
+        },
+        {
+         "k": "With $540$ students the cost is $1 + 6 = 7$ dollars, close to $6$ and above it."
+        }
+       ],
+       "ans": "$y = 6$: the cost stays above $\\$6$"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "id": "t3-p12-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "A fish population",
+     "stem": "The number of fish in a new pond $t$ months after it is stocked is modeled by $P(t) = \\dfrac{600t + 450}{t + 5}$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "How many fish were put in, and how many are there after $10$ months?",
+       "sol": [
+        {
+         "p": "\"Put in\" is the value at $t = 0$."
+        },
+        {
+         "w": "$P(0) = \\dfrac{450}{5} = 90$",
+         "r": "Substitute $t = 0$.",
+         "m": "A1"
+        },
+        {
+         "w": "$P(10) = \\dfrac{6450}{15} = 430$",
+         "r": "Substitute $t = 10$.",
+         "m": "A1"
+        },
+        {
+         "k": "$430$ is between the start, $90$, and the leading ratio, $600$."
+        }
+       ],
+       "ans": "$90$ fish, then $430$ fish"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "When does the model give $500$ fish?",
+       "sol": [
+        {
+         "p": "The population is known and the time is wanted, so clear the fraction and solve."
+        },
+        {
+         "w": "$600t + 450 = 500(t + 5)$",
+         "r": "Multiply both sides by $t + 5$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Cross multiplication",
+           "if $\\dfrac ab = \\dfrac cd$, then $ad = bc$",
+           "$\\dfrac{600t + 450}{t + 5} = \\dfrac{500}{1}$"
+          ]
+         ],
+         "y": "Multiply both sides by $bd$ and each denominator cancels."
+        },
+        {
+         "w": "$100t = 2050$, so $t = 20.5$ months",
+         "r": "Collect the $t$ terms and divide.",
+         "m": "A1"
+        },
+        {
+         "k": "At $t = 20.5$ the top is $12750$ and the bottom is $25.5$, and $25.5 \\times 500 = 12750$."
+        }
+       ],
+       "ans": "$20.5$ months"
+      },
+      {
+       "label": "c",
+       "marks": 2,
+       "text": "State the domain and range of $P$ in this context.",
+       "sol": [
+        {
+         "p": "The story starts at $t = 0$. Find the value there and the value approached later."
+        },
+        {
+         "w": "Domain: $t \\ge 0$",
+         "r": "Time starts when the pond is stocked.",
+         "m": "A1",
+         "rules": [
+          [
+           "Domain and range",
+           "domain: all the inputs ($x$-values); range: all the outputs ($y$-values)",
+           "domain: the times that happen"
+          ]
+         ],
+         "y": "The domain is read along the horizontal axis and the range along the vertical one."
+        },
+        {
+         "w": "Range: $90 \\le P < 600$",
+         "r": "The population starts at $90$ and rises towards the ratio of the leading coefficients.",
+         "m": "A1",
+         "rules": [
+          [
+           "Leading coefficients",
+           "$y = \\dfrac{ax + b}{cx + d}$ has horizontal asymptote $y = \\dfrac ac$",
+           "$a = 600$, $c = 1$"
+          ]
+         ],
+         "y": "For very large $x$ the constants hardly matter, so the fraction is close to $\\dfrac{ax}{cx}$."
+        },
+        {
+         "k": "$P(1000) \\approx 597$, still below $600$."
+        }
+       ],
+       "ans": "$t \\ge 0$; $90 \\le P < 600$"
+      },
+      {
+       "label": "d",
+       "marks": 2,
+       "text": "Give the horizontal asymptote and say what it means for the pond.",
+       "sol": [
+        {
+         "p": "The asymptote is the level the population approaches after a long time."
+        },
+        {
+         "w": "$y = 600$",
+         "r": "Divide the leading coefficients.",
+         "m": "A1",
+         "rules": [
+          [
+           "Leading coefficients",
+           "$y = \\dfrac{ax + b}{cx + d}$ has horizontal asymptote $y = \\dfrac ac$",
+           "$a = 600$, $c = 1$"
+          ]
+         ],
+         "y": "For very large $x$ the constants hardly matter, so the fraction is close to $\\dfrac{ax}{cx}$."
+        },
+        {
+         "w": "The pond levels off near $600$ fish and the model never reaches it",
+         "r": "Say it in terms of the fish.",
+         "m": "R1"
+        },
+        {
+         "f": "[[plot 0 40 0 700 | fn (600x+450)/(x+5) ; 0 40 | ha 600 | pt 0,90 e (0, 90) | pt 10,430 se (10, 430) | step 10 100 | xl months t | yl fish]]",
+         "c": "The curve rises towards 600."
+        },
+        {
+         "k": "$600 - P(t) = \\dfrac{2550}{t + 5}$, which is never $0$."
+        }
+       ],
+       "ans": "$y = 600$: the population approaches $600$ fish"
+      }
+     ],
+     "marks": 8
+    },
+    {
+     "id": "t3-p12-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Average speed",
+     "stem": "Rui drives $d$ km to a town at $60$ km/h and drives back the same way at $x$ km/h.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Show that the average speed for the whole trip is $v(x) = \\dfrac{120x}{x + 60}$ km/h.\n\n[[geo auto 320 110 | arr 0,1 10,1 | arr 10,-1 0,-1 | dot 0,0 | dot 10,0 | name 5,2.3 60 km/h | name 5,-2.4 x km/h | tag 0,0 w home | tag 10,0 e town | name 5,0 d km]]",
+       "sol": [
+        {
+         "p": "Average speed is the total distance over the total time. Write the time for each half with $d$."
+        },
+        {
+         "w": "Times $\\dfrac{d}{60}$ and $\\dfrac{d}{x}$ hours",
+         "r": "Divide each distance by its speed.",
+         "m": "M1",
+         "rules": [
+          [
+           "Speed",
+           "$\\text{speed} = \\dfrac{\\text{distance}}{\\text{time}}$",
+           "time is distance divided by speed"
+          ]
+         ],
+         "y": "Speed is the distance covered in one unit of time."
+        },
+        {
+         "w": "$v = \\dfrac{2d}{\\dfrac{d}{60} + \\dfrac{d}{x}}$",
+         "r": "Divide the total distance $2d$ by the total time.",
+         "m": "M1A1"
+        },
+        {
+         "w": "$v = \\dfrac{2}{\\dfrac{x + 60}{60x}} = \\dfrac{120x}{x + 60}$",
+         "r": "Cancel $d$, add the two fractions and divide.",
+         "m": "AG",
+         "rules": [
+          [
+           "Dividing fractions",
+           "$\\dfrac ab \\div \\dfrac cd = \\dfrac ab \\cdot \\dfrac dc$",
+           ""
+          ]
+         ],
+         "y": "Dividing by $\\dfrac cd$ asks how many of them fit, which is the same as multiplying by $\\dfrac dc$."
+        },
+        {
+         "k": "With $x = 60$ the formula gives $60$, as it must for the same speed both ways."
+        }
+       ],
+       "ans": "AG"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "What speed on the way back gives an average of $80$ km/h?",
+       "sol": [
+        {
+         "p": "The average is known, so set $v(x) = 80$ and solve."
+        },
+        {
+         "w": "$120x = 80(x + 60)$",
+         "r": "Multiply both sides by $x + 60$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Cross multiplication",
+           "if $\\dfrac ab = \\dfrac cd$, then $ad = bc$",
+           "$\\dfrac{120x}{x + 60} = \\dfrac{80}{1}$"
+          ]
+         ],
+         "y": "Multiply both sides by $bd$ and each denominator cancels."
+        },
+        {
+         "w": "$x = 120$ km/h",
+         "r": "Collect the $x$ terms and divide by $40$.",
+         "m": "A1"
+        },
+        {
+         "k": "For $120$ km each way the times are $2$ hours and $1$ hour, so $240$ km takes $3$ hours."
+        }
+       ],
+       "ans": "$120$ km/h"
+      },
+      {
+       "label": "c",
+       "marks": 3,
+       "text": "State the domain and range of $v$ in this context, and explain what the horizontal asymptote means.",
+       "sol": [
+        {
+         "p": "A speed on the way back must be positive. The asymptote shows what a very fast return can do."
+        },
+        {
+         "w": "Domain $x > 0$, range $0 < v < 120$",
+         "r": "The return speed is positive, and $v$ rises from $0$ towards $120$.",
+         "m": "A1A1",
+         "rules": [
+          [
+           "Leading coefficients",
+           "$y = \\dfrac{ax + b}{cx + d}$ has horizontal asymptote $y = \\dfrac ac$",
+           "$a = 120$, $c = 1$"
+          ]
+         ],
+         "y": "For very large $x$ the constants hardly matter, so the fraction is close to $\\dfrac{ax}{cx}$."
+        },
+        {
+         "w": "However fast the return, the average stays below $120$ km/h",
+         "r": "The time for the first half alone limits the average.",
+         "m": "R1"
+        },
+        {
+         "f": "[[plot 0 600 0 140 | fn 120x/(x+60) ; 0 600 | ha 120 | pt 60,60 se (60, 60) | pt 120,80 se (120, 80) | step 100 20 | xl return speed x | yl average speed v]]",
+         "c": "The curve stays under 120."
+        },
+        {
+         "k": "Even at $x = 5940$ the average is $\\dfrac{120 \\times 5940}{6000} = 118.8$."
+        }
+       ],
+       "ans": "$x > 0$; $0 < v < 120$; the average never reaches $120$ km/h"
+      }
+     ],
+     "marks": 8
+    }
+   ],
+   "calc": true,
+   "mai": false
   }
  ],
  "set": [
@@ -4750,6 +4920,62 @@ window.UNITS.t3={
    "calc": false
   },
   {
+   "id": "t3-a-s-m8",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "The height in meters of a tree $t$ years after planting is $h(t) = 9 - \\dfrac{16}{t + 2}$. What height does the model approach?\n\n[[plot 0 30 0 11 | fn 9-16/(x+2) ; 0 30 | step 5 2 | xl years t | yl height (m)]]",
+   "opts": [
+    {
+     "t": "$1$ m",
+     "fb": "That is the height at planting.",
+     "ok": false,
+     "y": "$h(0) = 9 - 8 = 1$ is where the tree starts, not where it heads."
+    },
+    {
+     "t": "$9$ m",
+     "fb": "The fraction shrinks towards $0$.",
+     "ok": true
+    },
+    {
+     "t": "$2$ m",
+     "fb": "The $2$ is in the denominator.",
+     "ok": false,
+     "y": "The $2$ shifts the graph sideways. It is not a height."
+    },
+    {
+     "t": "$16$ m",
+     "fb": "The $16$ is divided.",
+     "ok": false,
+     "y": "$16$ is the top of the fraction, and the fraction dies away."
+    }
+   ],
+   "sol": [
+    {
+     "p": "\"Approaches\" asks about very large $t$."
+    },
+    {
+     "w": "$\\dfrac{16}{t + 2} \\to 0$, so $h \\to 9$",
+     "r": "See what is left after many years.",
+     "rules": [
+      [
+       "Reciprocal function",
+       "$y = \\dfrac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$",
+       "$a = -16$, $h = -2$, $k = 9$"
+      ]
+     ],
+     "y": "At $x = h$ the denominator is $0$. Far from $h$ the fraction gets close to $0$, which leaves $k$."
+    },
+    {
+     "k": "$h(98) = 9 - 0.16 = 8.84$, close to $9$ and below it."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    12
+   ],
+   "calc": true
+  },
+  {
    "id": "t3-a-s-f1",
    "type": "frq",
    "level": "On-level",
@@ -4860,39 +5086,39 @@ window.UNITS.t3={
    "type": "frq",
    "level": "On-level",
    "title": "Graph features",
-   "stem": "$f(x) = \\dfrac{x + 4}{x - 2}$",
+   "stem": "$f(x) = \\dfrac{6}{x - 2} + 1$",
    "parts": [
     {
      "label": "a",
      "marks": 2,
-     "text": "Rewrite as $k + \\dfrac{a}{x - h}$.",
+     "text": "State the domain and range.",
      "sol": [
       {
-       "p": "Write the top using $x - 2$, so that it splits neatly."
+       "p": "The domain and range leave out exactly the two asymptote values, which this form shows."
       },
       {
-       "w": "$x + 4 = (x - 2) + 6$",
-       "r": "Match the denominator.",
-       "m": "M1"
-      },
-      {
-       "w": "$f(x) = 1 + \\dfrac{6}{x - 2}$",
-       "r": "Split into two fractions and simplify.",
+       "w": "Domain: $x \\ne 2$",
+       "r": "The denominator is zero at $x = 2$.",
        "m": "A1",
        "rules": [
         [
-         "Splitting a fraction",
-         "$\\dfrac{p + q}{r} = \\dfrac pr + \\dfrac qr$",
+         "Excluded values",
+         "a denominator can never be $0$",
          ""
         ]
        ],
-       "y": "Dividing a sum by a number divides each part of the sum by it."
+       "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
       },
       {
-       "k": "The two forms agree at $x = 3$, where each equals $7$."
+       "w": "Range: $y \\ne 1$",
+       "r": "The fraction is never $0$, so $y$ is never $1$.",
+       "m": "A1"
+      },
+      {
+       "k": "Asking for $f(x) = 1$ would need $6$ over something to be $0$."
       }
      ],
-     "ans": "$1 + \\dfrac{6}{x-2}$"
+     "ans": "$x \\ne 2$; $y \\ne 1$"
     },
     {
      "label": "b",
@@ -4900,11 +5126,11 @@ window.UNITS.t3={
      "text": "Sketch the graph with asymptotes and intercepts.\n\n[[plot -8 10 -8 10 | grid]]",
      "sol": [
       {
-       "p": "The form from part (a) gives the asymptotes. The original form gives the intercepts quickly."
+       "p": "Read the asymptotes from the form, then find where the curve crosses each axis."
       },
       {
        "w": "Asymptotes $x = 2$ and $y = 1$",
-       "r": "Read them from the rewritten form.",
+       "r": "Draw them dashed.",
        "m": "M1",
        "rules": [
         [
@@ -4917,16 +5143,16 @@ window.UNITS.t3={
       },
       {
        "w": "Intercepts $(-4, 0)$ and $(0, -2)$",
-       "r": "Set the top to zero, then set $x = 0$.",
+       "r": "Set $f(x) = 0$, then set $x = 0$.",
        "m": "A1",
        "rules": [
         [
-         "Zero of a fraction",
-         "$\\dfrac pq = 0$ when $p = 0$ and $q \\ne 0$",
-         ""
+         "Intercepts",
+         "on the $x$-axis $y = 0$, and on the $y$-axis $x = 0$",
+         "$y = 0$, then $x = 0$"
         ]
        ],
-       "y": "A fraction is $0$ only when there is nothing on top to share out."
+       "y": "Every point on an axis has no distance from that axis."
       },
       {
        "w": "[[plot -8 10 -8 10 | grid | rat 6,2,1 | pt -4,0 sw (−4, 0) | pt 0,-2 w (0, −2)]]",
@@ -4937,13 +5163,12 @@ window.UNITS.t3={
        "k": "The numerator $6$ is positive, so the branches are upper right and lower left."
       }
      ],
-     "ans": "Branches about $x = 2$, $y = 1$"
+     "ans": "Branches about $x = 2$, $y = 1$ through $(-4, 0)$ and $(0, -2)$"
     }
    ],
    "marks": 5,
    "pages": [
-    3,
-    4
+    3
    ],
    "calc": false
   },
@@ -5224,6 +5449,125 @@ window.UNITS.t3={
    "marks": 5,
    "pages": [
     10
+   ],
+   "calc": true
+  },
+  {
+   "id": "t3-a-s-f8",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A poster run",
+   "stem": "A shop charges $\\$90$ to set up a design and $\\$0.40$ for each poster printed.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the average cost $A(n)$ of one poster when $n$ posters are printed.",
+     "sol": [
+      {
+       "p": "An average for each poster is the total cost shared by the number of posters."
+      },
+      {
+       "w": "Total cost $90 + 0.4n$",
+       "r": "Add the set-up charge and the printing.",
+       "m": "M1"
+      },
+      {
+       "w": "$A(n) = \\dfrac{90 + 0.4n}{n}$",
+       "r": "Divide by the number of posters.",
+       "m": "A1"
+      },
+      {
+       "k": "For $1$ poster the formula gives $90.4$, the whole set-up charge and one print."
+      }
+     ],
+     "ans": "$A(n) = \\dfrac{90 + 0.4n}{n}$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "How many posters are needed for the average cost to be $\\$1$?",
+     "sol": [
+      {
+       "p": "Set the average equal to $1$ and solve for $n$."
+      },
+      {
+       "w": "$90 + 0.4n = n$",
+       "r": "Multiply both sides by $n$.",
+       "m": "M1"
+      },
+      {
+       "w": "$0.6n = 90$, so $n = 150$",
+       "r": "Collect the $n$ terms.",
+       "m": "A1",
+       "rules": [
+        [
+         "Cross multiplication",
+         "if $\\dfrac ab = \\dfrac cd$, then $ad = bc$",
+         "$\\dfrac{90 + 0.4n}{n} = \\dfrac{1}{1}$"
+        ]
+       ],
+       "y": "Multiply both sides by $bd$ and each denominator cancels."
+      },
+      {
+       "k": "$150$ posters cost $90 + 60 = 150$ dollars, which is $\\$1$ each."
+      }
+     ],
+     "ans": "$150$ posters"
+    },
+    {
+     "label": "c",
+     "marks": 3,
+     "text": "State the domain and range of $A$ in this context, and interpret the horizontal asymptote.",
+     "sol": [
+      {
+       "p": "The number of posters is a count, so start from $n = 1$ and see where the average heads."
+      },
+      {
+       "w": "Domain: whole numbers $n \\ge 1$",
+       "r": "Posters are counted.",
+       "m": "A1",
+       "rules": [
+        [
+         "Domain and range",
+         "domain: all the inputs ($x$-values); range: all the outputs ($y$-values)",
+         "domain: the numbers of posters possible"
+        ]
+       ],
+       "y": "The domain is read along the horizontal axis and the range along the vertical one."
+      },
+      {
+       "w": "Range: values with $0.4 < A \\le 90.4$",
+       "r": "The highest average is at $n = 1$.",
+       "m": "A1"
+      },
+      {
+       "w": "The average never drops to $\\$0.40$, the cost of printing alone",
+       "r": "Read $y = 0.4$ as a cost.",
+       "m": "R1",
+       "rules": [
+        [
+         "Reciprocal function",
+         "$y = \\dfrac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$",
+         "$A = 0.4 + \\dfrac{90}{n}$, so $k = 0.4$"
+        ]
+       ],
+       "y": "At $x = h$ the denominator is $0$. Far from $h$ the fraction gets close to $0$, which leaves $k$."
+      },
+      {
+       "f": "[[plot 0 400 0 3 | fn 90/x+0.4 ; 34 400 | ha 0.4 | pt 150,1 n (150, 1) | step 100 1 | xl posters n | yl average cost (dollars)]]",
+       "c": "The curve levels off above 0.4."
+      },
+      {
+       "k": "At $n = 9000$ the average is $0.41$ dollars."
+      }
+     ],
+     "ans": "$n \\ge 1$; $0.4 < A \\le 90.4$; above $\\$0.40$ always"
+    }
+   ],
+   "marks": 7,
+   "pages": [
+    12
    ],
    "calc": true
   },
@@ -5819,6 +6163,62 @@ window.UNITS.t3={
    "calc": false
   },
   {
+   "id": "t3-b-s-m8",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "A school newsletter costs $\\$75$ to set up and $\\$0.20$ a copy, so one copy of a run of $n$ costs $A(n) = \\dfrac{75 + 0.2n}{n}$ dollars. At most $500$ copies can be printed. Which is the domain in this context?",
+   "opts": [
+    {
+     "t": "The whole numbers from $1$ to $500$",
+     "fb": "Copies are counted, and there is a limit.",
+     "ok": true
+    },
+    {
+     "t": "The values from $0.35$ to $75.2$",
+     "fb": "Those are costs.",
+     "ok": false,
+     "y": "Those are the outputs, so they describe the range."
+    },
+    {
+     "t": "All real $n \\ne 0$",
+     "fb": "That is the domain of the formula.",
+     "ok": false,
+     "y": "The formula allows negative and part copies, which cannot be printed."
+    },
+    {
+     "t": "All real $n > 0$",
+     "fb": "Copies are counted.",
+     "ok": false,
+     "y": "Half a copy cannot be printed, and the limit of $500$ is missing."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The domain lists the inputs that make sense in the story."
+    },
+    {
+     "w": "$n = 1, 2, \\ldots, 500$",
+     "r": "Keep whole numbers up to the limit.",
+     "rules": [
+      [
+       "Domain and range",
+       "domain: all the inputs ($x$-values); range: all the outputs ($y$-values)",
+       "domain: the numbers of copies possible"
+      ]
+     ],
+     "y": "The domain is read along the horizontal axis and the range along the vertical one."
+    },
+    {
+     "k": "$n = 0$ would divide by $0$, and $n = 501$ is over the limit."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    12
+   ],
+   "calc": true
+  },
+  {
    "id": "t3-b-s-f1",
    "type": "frq",
    "level": "On-level",
@@ -6024,7 +6424,7 @@ window.UNITS.t3={
    "marks": 5,
    "pages": [
     3,
-    4
+    8
    ],
    "calc": false
   },
@@ -6330,6 +6730,112 @@ window.UNITS.t3={
    "marks": 5,
    "pages": [
     10
+   ],
+   "calc": true
+  },
+  {
+   "id": "t3-b-s-f8",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A deer population",
+   "stem": "A herd of deer is modeled by $P(t) = 400 - \\dfrac{k}{t + 5}$, where $t$ is in years. At the start there are $160$ deer.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find $k$.",
+     "sol": [
+      {
+       "p": "\"At the start\" gives a known point, $t = 0$ and $P = 160$."
+      },
+      {
+       "w": "$160 = 400 - \\dfrac{k}{5}$",
+       "r": "Substitute $t = 0$ and $P = 160$.",
+       "m": "M1"
+      },
+      {
+       "w": "$k = 1200$",
+       "r": "Solve for $k$.",
+       "m": "A1"
+      },
+      {
+       "k": "With $k = 1200$ the model starts at the $160$ deer the question gives."
+      }
+     ],
+     "ans": "$k = 1200$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "After how many years are there $340$ deer?",
+     "sol": [
+      {
+       "p": "With $k$ known, the population is given and the time is wanted."
+      },
+      {
+       "w": "$\\dfrac{1200}{t + 5} = 60$",
+       "r": "Set $P(t) = 340$ and rearrange.",
+       "m": "M1"
+      },
+      {
+       "w": "$t = 15$ years",
+       "r": "Multiply up and solve.",
+       "m": "A1",
+       "rules": [
+        [
+         "Cross multiplication",
+         "if $\\dfrac ab = \\dfrac cd$, then $ad = bc$",
+         "$\\dfrac{1200}{t + 5} = \\dfrac{60}{1}$"
+        ]
+       ],
+       "y": "Multiply both sides by $bd$ and each denominator cancels."
+      },
+      {
+       "k": "After $15$ years the herd is short of $400$ by a twentieth of $1200$, which is $60$."
+      }
+     ],
+     "ans": "$15$ years"
+    },
+    {
+     "label": "c",
+     "marks": 3,
+     "text": "State the range of $P$ for $t \\ge 0$, and interpret the horizontal asymptote.",
+     "sol": [
+      {
+       "p": "Find the value at the start, then the value the fraction leaves behind after a long time."
+      },
+      {
+       "w": "$160 \\le P < 400$",
+       "r": "The herd starts at $160$ and rises.",
+       "m": "A1A1",
+       "rules": [
+        [
+         "Reciprocal function",
+         "$y = \\dfrac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$",
+         "$a = -1200$, $h = -5$, $k = 400$"
+        ]
+       ],
+       "y": "At $x = h$ the denominator is $0$. Far from $h$ the fraction gets close to $0$, which leaves $k$."
+      },
+      {
+       "w": "The herd levels off near $400$ deer and the model never reaches that number",
+       "r": "Say what $y = 400$ means.",
+       "m": "R1"
+      },
+      {
+       "f": "[[plot 0 60 0 450 | fn 400-1200/(x+5) ; 0 60 | ha 400 | pt 0,160 e (0, 160) | pt 15,340 se (15, 340) | step 10 100 | xl years t | yl deer]]",
+       "c": "The curve rises towards 400."
+      },
+      {
+       "k": "$P(115) = 400 - 10 = 390$, still below $400$."
+      }
+     ],
+     "ans": "$160 \\le P < 400$; the herd approaches $400$"
+    }
+   ],
+   "marks": 7,
+   "pages": [
+    12
    ],
    "calc": true
   },

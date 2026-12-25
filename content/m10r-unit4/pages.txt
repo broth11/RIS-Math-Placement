@@ -1,3 +1,115 @@
+@@page 10 | Converse of Pythagoras: acute, right or obtuse | 4.10 | | Triangles | NC
+Use three side lengths to decide whether a triangle exists, and whether it is acute, right or obtuse.
+@@mcq First step
+A triangle has sides $8$, $15$ and $17$. What do you compare to decide whether it has a right angle?
+* $17^2$ with $8^2 + 15^2$ :: The longest side goes on its own.
+- $17$ with $8 + 15$ :: That tests whether there is a triangle. ::: Adding the lengths themselves tests whether the sides can meet, not the angle.
+- $8^2$ with $15^2 + 17^2$ :: Which side is longest? ::: The side on its own must be the longest, which is $17$.
+- $17^2$ with $(8 + 15)^2$ :: Square each side separately. ::: Added before squaring. The test adds the two squares.
+~plan Only the longest side can face a right angle. Compare its square with the other two squares.
+>> $17^2 = 289$ and $8^2 + 15^2 = 289$ || Square the longest side and add the squares of the others.
+~rule Pythagorean converse | $a = 8$, $b = 15$, $c = 17$
+~check The two totals match, so the angle facing $17$ is $90^\circ$.
+@@mcq Key idea
+The longest side of a triangle is $c$ and the others are $a$ and $b$. If $c^2 > a^2 + b^2$, the triangle is
+* obtuse :: The side $c$ is longer than a right angle would make it.
+- right :: That needs equal totals. ::: A right triangle has $c^2 = a^2 + b^2$ exactly.
+- acute :: An acute triangle has a shorter $c$. ::: Acute needs $c^2 < a^2 + b^2$.
+- impossible :: Many triangles do this. ::: The sides still make a triangle if $a + b > c$.
+~plan Picture the right triangle first, then ask what making $c$ longer does to the angle facing it.
+>> [[geo auto | poly 0,0 6,0 0,4 | rt 0,0 6,0 0,4 | dash 0,0 -2.5,3.12 | dash -2.5,3.12 6,0 | name 3,-0.8 a | name -0.8,2 b]] || Opening the angle past 90° pushes the far end away, so the third side grows.
+>> A longer $c$ means an angle larger than $90^\circ$ || Compare with the right triangle.
+~rule Acute and obtuse test | $c^2 > a^2 + b^2$
+~check Sides $2$, $2$, $3$: $9 > 8$, and the top angle is about $97^\circ$.
+@@mcq Common mistake
+For sides $13$, $5$ and $12$, a student finds $5^2 = 25$ and $12^2 + 13^2 = 313$ and writes "not a right triangle". What went wrong?
+* The longest side, $13$, must be the one on its own :: $5^2 + 12^2 = 13^2$.
+- The squares should not be added :: Adding squares is right. ::: The test does add two squares. The wrong pair was added.
+- The sides should not be squared :: The test uses squares. ::: Without squares the test says nothing about the angle.
+- Nothing is wrong :: Try the other order. ::: $25 + 144 = 169 = 13^2$, so there is a right angle.
+~plan Check which side the student treated as $c$.
+>> $5^2 + 12^2 = 169 = 13^2$ || Put the longest side alone and add the other two squares.
+~rule Pythagorean converse | $a = 5$, $b = 12$, $c = 13$
+~check $5$, $12$, $13$ is a right triangle.
+@@mcq Conclusion
+Which is true about lengths $4$, $5$ and $10$?
+* They do not make a triangle :: $4 + 5$ is less than $10$.
+- They make an obtuse triangle :: Check that they meet first. ::: $100 > 41$, but the short sides cannot even reach each other.
+- They make an acute triangle :: Check that they meet first. ::: $4 + 5 = 9$, which is shorter than $10$.
+- They make a right triangle :: $16 + 25$ is not $100$. ::: $16 + 25 = 41$, not $100$, and the sides do not meet.
+~plan Before testing the angle, test that the three lengths can close up.
+>> [[geo auto | seg 0,0 10,0 | seg 0,0 3.2,2.4 | seg 10,0 5.6,2.375 | name 5,-0.9 10 | name 0.9,1.8 4 | name 8.6,2 5]] || The two shorter sides cannot meet across the longest one.
+>> $4 + 5 = 9 < 10$ || Add the two shorter lengths and compare with the longest.
+~rule Triangle inequality | $4 + 5 < 10$
+~check Laid end to end along the $10$, the two short pieces leave a gap of $1$.
+@@frq Basic | Two triples
+(a) [2] Is a triangle with sides $20$, $21$ and $29$ a right triangle? Justify your answer.
+~plan Compare the square of the longest side with the sum of the other two squares.
+>> $20^2 + 21^2 = 400 + 441 = 841$ || Add the squares of the two shorter sides. || M1
+>> $29^2 = 841$, so it is a right triangle || Compare with the longest side squared. || R1
+~rule Pythagorean converse | $c = 29$
+~check As a difference of squares, $(29 - 21)(29 + 21) = 400$, which is $20^2$.
+= Yes, it is right
+?? 20**2+21**2==29**2
+(b) [2] Classify the triangle with sides $7$, $8$ and $12$ as acute, right or obtuse.
+~plan The same comparison tells which kind it is, by which total is larger.
+>> $12^2 = 144$ and $7^2 + 8^2 = 113$ || Square the longest side, and add the other squares. || M1
+>> $144 > 113$, so it is obtuse || Compare the two totals. || R1
+~rule Acute and obtuse test | $c = 12$
+~check $7 + 8 = 15 > 12$, so the triangle does exist.
+= Obtuse
+?? 12**2>7**2+8**2 and 7+8>12
+@@frq On-level | Exists, then which kind
+(a) [3] Decide whether lengths $16$, $30$ and $35$ make a triangle. If so, classify it.
+~plan First test that the two shorter sides reach across. Then compare squares.
+>> $16 + 30 = 46 > 35$, so there is a triangle || Test the two shorter lengths. || R1
+~rule Triangle inequality | $16 + 30 > 35$
+>> $35^2 = 1225$ and $16^2 + 30^2 = 1156$ || Square the longest, and add the other squares. || M1
+>> $1225 > 1156$, so it is obtuse || Compare the totals. || A1
+~rule Acute and obtuse test | $c = 35$
+>> [[geo auto | poly 0,0 30,0 -1.15,15.96 | side 30,0 0,0 30 | side 0,0 -1.15,15.96 16 | side -1.15,15.96 30,0 35]] || Drawn to scale, the angle facing 35 is a little more than 90°.
+~check With $34$ the sides would be right, since $34^2 = 1156$. A side of $35$ is longer.
+= A triangle, and it is obtuse
+?? 16+30>35 and 35**2>16**2+30**2 and 34**2==16**2+30**2
+(b) [3] Lengths $9$, $10$ and $k$ make a right triangle, where $k$ is the longest side. Find $k$ as a simplest radical, and say what kind of triangle $9$, $10$ and $13$ make.
+~plan A right angle fixes $k$ exactly. A longer third side than that opens the angle further.
+>> $k = \sqrt{9^2 + 10^2} = \sqrt{181}$ || Use the Pythagorean theorem. || M1A1
+~rule Pythagorean theorem | the legs are $9$ and $10$, and $c = k$
+>> $13^2 = 169 < 181$, so $9$, $10$, $13$ is acute || Compare $13$ with $k$. || A1
+~rule Acute and obtuse test | $c = 13$
+~check $\sqrt{181} \approx 13.5$, and $13$ is just shorter.
+= $k = \sqrt{181}$; acute
+?? 9**2+10**2==181 and 13**2<181
+@@frq Advanced | An unknown side
+Two sides of a triangle are $5$ and $12$, and the third side is $x$.
+(a) [2] Find all values of $x$ for which there is a triangle.
+~plan The third side must be shorter than the other two together and longer than their difference.
+>> $x < 5 + 12$ and $x + 5 > 12$ || Apply the triangle inequality to each possible longest side. || M1
+~rule Triangle inequality | the longest side is $x$ or $12$
+>> $7 < x < 17$ || Join the two conditions. || A1
+~check $x = 10$ works, while $x = 6$ cannot reach, since $5 + 6 < 12$.
+= $7 < x < 17$
+?? 17==5+12 and 7==12-5
+(b) [2] Find the values of $x$ that make a right triangle.
+~plan The right angle can face $x$ or it can face $12$, so there are two cases.
+>> $x^2 = 5^2 + 12^2$, so $x = 13$ || Take $x$ as the longest side. || A1
+~rule Pythagorean theorem | the legs are $5$ and $12$
+>> $x^2 = 12^2 - 5^2 = 119$, so $x = \sqrt{119}$ || Take $12$ as the longest side. || A1
+~check Both lie in $7 < x < 17$, since $\sqrt{119} \approx 10.9$.
+= $x = 13$ or $x = \sqrt{119}$
+?? 13**2==5**2+12**2 and 119+25==144
+(c) [3] Find all values of $x$ for which the triangle is obtuse.
+~plan The obtuse angle faces the longest side. Treat the two cases from part (b) as the boundaries.
+>> $x > 13$ when $x$ is longest || The third side must be longer than in the right triangle. || A1
+~rule Acute and obtuse test | $c = x$
+>> $x < \sqrt{119}$ when $12$ is longest || Now $x$ must be shorter than in the right triangle. || A1
+~rule Acute and obtuse test | $c = 12$
+>> $7 < x < \sqrt{119}$ or $13 < x < 17$ || Keep only values that make a triangle. || A1
+>> [[nl 5 19 1 | (7,10.909) U (13,17)]] || The obtuse values, with √119 ≈ 10.9.
+~check $x = 8$ gives $144 > 25 + 64$, and $x = 15$ gives $225 > 169$.
+= $7 < x < \sqrt{119}$ or $13 < x < 17$
+?? 144>25+64 and 225>169 and 7**2<119
+
 @@page 1 | Sine, cosine and tangent | 4.01 | | Ratios | NC
 Label the sides of a right triangle and write the three ratios.
 @@mcq Key idea
@@ -104,6 +216,130 @@ $\theta$ is acute and $\cos\theta = \dfrac{2}{3}$.
 ~skip rule: this only squares and adds two fractions
 = Shown
 ?? (sqrt(5)/3)**2+R(4,9)==1
+
+@@page 9 | Special right triangles and exact values | 4.09 | 1 | Ratios | NC
+Use the $45$-$45$-$90$ and $30$-$60$-$90$ triangles to find lengths and exact trigonometric values.
+@@mcq First step
+A $30$-$60$-$90$ triangle has hypotenuse $14$. Which side has length $7$?
+
+[[geo auto | poly 0,0 12.12,0 12.12,7 | rt 12.12,0 0,0 12.12,7 | ang 0,0 12.12,0 12.12,7 30° | ang 12.12,7 0,0 12.12,0 60° | side 0,0 12.12,7 14]]
+
+* The side facing the $30^\circ$ angle :: The shortest side is half the hypotenuse.
+- The side facing the $60^\circ$ angle :: That side is longer than half. ::: The side facing $60^\circ$ is $7\sqrt{3}$, about $12.1$.
+- Both of the shorter sides :: They have different lengths. ::: Only an isosceles right triangle has two equal legs, and this one has angles $30^\circ$ and $60^\circ$.
+- The altitude to the hypotenuse :: That is not a side of the triangle. ::: The altitude is $\dfrac{7\sqrt3}{2}$, about $6.1$.
+~plan The smallest side faces the smallest angle. In this triangle it has a fixed share of the hypotenuse.
+>> Shortest side $= \dfrac{14}{2} = 7$ || Halve the hypotenuse.
+~rule 30-60-90 triangle | $2k = 14$, so $k = 7$
+~check The other leg is $7\sqrt3$, and $49 + 147 = 196 = 14^2$.
+@@mcq Key idea
+What is the exact value of $\sin 45^\circ$?
+
+[[geo auto | poly 0,0 4,0 4,4 | rt 4,0 0,0 4,4 | ang 0,0 4,0 4,4 45° | tick 0,0 4,0 | tick 4,0 4,4]]
+
+* $\dfrac{\sqrt2}{2}$ :: Opposite $1$ over hypotenuse $\sqrt2$.
+- $\dfrac12$ :: That is $\sin 30^\circ$. ::: $\dfrac12$ belongs to $30^\circ$.
+- $\dfrac{\sqrt3}{2}$ :: That is $\sin 60^\circ$. ::: $\dfrac{\sqrt3}{2}$ belongs to $60^\circ$.
+- $1$ :: That is $\tan 45^\circ$. ::: $1$ is opposite over adjacent, which is the tangent.
+~plan An isosceles right triangle with legs $1$ gives every exact value for $45^\circ$.
+>> Legs $1$ and $1$, hypotenuse $\sqrt2$ || Draw the simplest such triangle.
+~rule 45-45-90 triangle | the legs are $1$
+>> $\sin 45^\circ = \dfrac{1}{\sqrt2} = \dfrac{\sqrt2}{2}$ || Divide the opposite side by the hypotenuse, then clear the root below.
+~rule Sine ratio | opposite $1$, hypotenuse $\sqrt2$
+~check $\dfrac{\sqrt2}{2} \approx 0.707$, which matches the calculator value of $\sin 45^\circ$.
+@@mcq Common mistake
+The shorter leg of a $30$-$60$-$90$ triangle is $5$. What is the longer leg?
+
+[[geo auto | poly 0,0 8.66,0 8.66,5 | rt 8.66,0 0,0 8.66,5 | ang 0,0 8.66,0 8.66,5 30° | side 8.66,0 8.66,5 5]]
+
+* $5\sqrt3$ :: Multiply the shorter leg by $\sqrt3$.
+- $10$ :: That is the hypotenuse. ::: Doubling the shorter leg gives the hypotenuse.
+- $5\sqrt2$ :: $\sqrt2$ belongs to the other triangle. ::: $\sqrt2$ is the factor in a $45$-$45$-$90$ triangle.
+- $\dfrac{5}{\sqrt3}$ :: The longer leg is longer. ::: Divided instead of multiplying, which gives a length less than $5$.
+~plan Name the three sides of the pattern, then match the one that is given.
+>> Longer leg $= 5\sqrt3$ || Multiply the shorter leg by $\sqrt3$.
+~rule 30-60-90 triangle | $k = 5$
+~check The hypotenuse would be $10$, and Pythagoras agrees: the squares $25$ and $75$ add to $100$.
+@@mcq Conclusion
+If $\theta$ is acute and $\tan\theta = \sqrt3$, then $\theta =$
+* $60^\circ$ :: The side facing $60^\circ$ is $\sqrt3$ times the side next to it.
+- $30^\circ$ :: $\tan 30^\circ$ is less than $1$. ::: $\tan 30^\circ = \dfrac{1}{\sqrt3}$.
+- $45^\circ$ :: $\tan 45^\circ = 1$. ::: At $45^\circ$ the two legs are equal.
+- $90^\circ$ :: A right angle has no tangent. ::: In a right triangle the acute angles are less than $90^\circ$.
+~plan Look for the special triangle whose two legs are in the ratio $\sqrt3$ to $1$.
+>> [[geo auto | poly 0,0 1,0 1,1.732 | rt 1,0 0,0 1,1.732 | side 1,0 0,0 1 | side 1,1.732 1,0 √3 | side 0,0 1,1.732 2 | ang 0,0 1,0 1,1.732 θ]] || The legs are 1 and √3.
+>> $\theta = 60^\circ$ || The side facing $\theta$ is $\sqrt3$ times the side next to it.
+~rule Tangent ratio | opposite $\sqrt3$, adjacent $1$
+~check A tangent above $1$ needs an angle above $45^\circ$.
+@@frq Basic | Two triangles
+(a) [2] A $45$-$45$-$90$ triangle has legs of length $6$. Find the hypotenuse in exact form.
+~plan Both legs are equal, so the hypotenuse follows the isosceles right triangle pattern.
+>> Hypotenuse $=$ leg $\times \sqrt2$ || Use the pattern for this triangle. || M1
+~rule 45-45-90 triangle | the leg is $6$
+>> $6\sqrt2$ || Substitute the leg. || A1
+>> [[geo auto | poly 0,0 6,0 6,6 | rt 6,0 0,0 6,6 | side 6,0 0,0 6 | side 6,6 6,0 6 | side 0,0 6,6 6√2]]
+~check In decimals $6\sqrt2 \approx 8.49$, longer than a leg and shorter than the two legs together.
+= $6\sqrt2$
+?? (6*sqrt(2))**2==72
+(b) [2] A $30$-$60$-$90$ triangle has hypotenuse $18$. Find both legs in exact form.
+~plan The hypotenuse is twice the shortest side, so start by halving it.
+>> Shorter leg $9$ || Halve the hypotenuse. || A1
+~rule 30-60-90 triangle | $2k = 18$
+>> Longer leg $9\sqrt3$ || Multiply the shorter leg by $\sqrt3$. || A1
+~check The longer leg is about $15.6$, which fits between $9$ and $18$.
+= $9$ and $9\sqrt3$
+?? 81+243==18**2
+@@frq On-level | Equilateral triangle
+An equilateral triangle has sides of length $10$.
+
+[[geo auto | poly 0,0 10,0 5,8.66 | side 10,0 0,0 10 | side 5,8.66 10,0 10 | side 0,0 5,8.66 10]]
+
+(a) [2] Find its height and area in exact form.
+~plan A height splits an equilateral triangle into two $30$-$60$-$90$ triangles.
+>> Height $5\sqrt3$ || Halve the base to $5$, then multiply by $\sqrt3$. || A1
+~rule 30-60-90 triangle | $k = 5$
+>> Area $= \dfrac12 (10)(5\sqrt3) = 25\sqrt3$ || Use half of base times height. || A1
+~rule Area of a triangle | $b = 10$, and the height is $5\sqrt3$
+>> [[geo auto | poly 0,0 10,0 5,8.66 | dash 5,8.66 5,0 | rt 5,0 5,8.66 10,0 | side 5,0 0,0 5 | side 5,0 5,8.66 5√3 | side 0,0 5,8.66 10 | ang 0,0 10,0 5,8.66 60°]]
+~check $5^2 + (5\sqrt3)^2 = 100$, so the height fits the side of $10$.
+= $5\sqrt3$ and $25\sqrt3$
+?? 25+75==100
+(b) [3] Without a calculator, find the value of $\sin 60^\circ \times \tan 30^\circ + \cos 60^\circ$.
+~plan Each angle is in the $30$-$60$-$90$ triangle, so read the three ratios from the half triangle in part (a).
+>> $\sin 60^\circ = \dfrac{\sqrt3}{2}$, $\tan 30^\circ = \dfrac{1}{\sqrt3}$, $\cos 60^\circ = \dfrac12$ || Read the exact values. || A1
+~rule 30-60-90 triangle | the sides are $1$, $\sqrt3$ and $2$
+>> $\dfrac{\sqrt3}{2} \times \dfrac{1}{\sqrt3} + \dfrac12$ || Substitute the values. || M1
+>> $\dfrac12 + \dfrac12 = 1$ || Cancel $\sqrt3$ and add. || A1
+~rule Multiplying fractions
+~check In decimals: $0.866 \times 0.577 + 0.5 \approx 1.00$.
+= $1$
+?? sqrt(3)/2*1/sqrt(3)+R(1,2)==1
+@@frq Advanced | A shared height
+In triangle $PQR$ the angle at $P$ is $45^\circ$, the angle at $Q$ is $60^\circ$, and the height from $R$ to $PQ$ is $6$.
+
+[[geo auto | poly 0,0 9.464,0 6,6 | dash 6,6 6,0 | rt 6,0 6,6 9.464,0 | side 6,0 6,6 6 | ang 0,0 9.464,0 6,6 45° | ang 9.464,0 6,6 0,0 60° | tag 0,0 sw P | tag 9.464,0 se Q | tag 6,6 n R]]
+
+(a) [3] Find the exact length of $PQ$.
+~plan The height cuts the triangle into one of each special right triangle. Find each part of the base.
+>> Left part $= 6$ || In the $45$-$45$-$90$ triangle the legs are equal. || A1
+~rule 45-45-90 triangle | the leg is $6$
+>> Right part $= \dfrac{6}{\sqrt3} = 2\sqrt3$ || In the other triangle the height faces $60^\circ$. || A1
+~rule 30-60-90 triangle | $k\sqrt3 = 6$
+>> $PQ = 6 + 2\sqrt3$ || Add the two parts. || A1
+~check $6 + 2\sqrt3 \approx 9.46$, matching the drawing.
+= $6 + 2\sqrt3$
+?? 6+6/sqrt(3)==6+2*sqrt(3)
+(b) [3] Find the exact perimeter of the triangle.
+~plan The two sloping sides are the hypotenuses of the same two right triangles.
+>> $PR = 6\sqrt2$ || Multiply the leg $6$ by $\sqrt2$. || A1
+~rule 45-45-90 triangle | the leg is $6$
+>> $QR = 2 \times 2\sqrt3 = 4\sqrt3$ || Double the shorter leg. || A1
+~rule 30-60-90 triangle | $k = 2\sqrt3$
+>> $6 + 2\sqrt3 + 6\sqrt2 + 4\sqrt3 = 6 + 6\sqrt2 + 6\sqrt3$ || Add the three sides and collect like radicals. || A1
+~rule Like radicals | $2\sqrt3 + 4\sqrt3$
+~check In decimals the sides are $9.46$, $8.49$ and $6.93$, a total of $24.88$.
+= $6 + 6\sqrt2 + 6\sqrt3$
+?? (6+2*sqrt(3))+6*sqrt(2)+4*sqrt(3)==6+6*sqrt(2)+6*sqrt(3)
 
 @@page 2 | Finding side lengths | 4.02 | 1 | Sides | C
 Choose a ratio that links the known side, the angle and the wanted side.

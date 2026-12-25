@@ -10,7 +10,7 @@ Practice for students preparing for an RIS math placement test. Students pick th
 | Math 10 Accelerated | Math 9 Accelerated, Units 1 and 2 | A lesson, then practice |
 | AP Precalculus, IB MAI SL, IB MAA SL | Math 10 Regular, Semester 1 (Units 1 to 4) | Practice only |
 | IB MAA HL | Math 10 Accelerated, Semester 1 (Units 1 to 3) | Practice only |
-| IB MAI HL | The skills in those three units that its placement test or the course itself uses, including all the probability distributions | Practice only |
+| IB MAI HL | The skills in those three units that its placement test or the course itself uses, including all the probability distributions, and Inverse of a rational function from Math 10 Regular | Practice only |
 
 Which units each class sees is set in `COURSES` at the top of `docs/js/app.js`.
 

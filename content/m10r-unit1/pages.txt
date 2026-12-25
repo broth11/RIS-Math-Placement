@@ -1541,98 +1541,156 @@ A cubic has zeros $-1$, $2$ and $4$, and its graph passes through $(1, -12)$.
 = $f(x) = -2(x + 1)(x - 2)(x - 4)$
 ?? -2*2*(-1)*(-3)==-12
 
-@@page 18 | Polynomial regression | 1.18 | 1,16 | Modeling | C
-Fit a polynomial to data on a GDC and judge the predictions.
-@@mcq Key idea
-Data rises, then falls, then rises again. Which model is the best first try?
-* Cubic :: A cubic can turn twice.
-- Linear :: A line never turns. ::: A straight line keeps one direction all the way.
-- Quadratic :: A parabola turns once. ::: A parabola has only one turn.
-- Constant :: A constant does not change. ::: A constant stays level the whole time.
-~plan Count how many times the data changes direction. The model must be able to turn that often.
->> [[plot 0 8 0 10 | dots 1,2 2,5.5 3,6.5 4,5.5 5,4.5 6,5 7,8 | fd 0.15*(x-4.2)^3-1.15*(x-4.2)+5.3]] || An example of data that rises, falls and rises again.
->> Two turning points || Count the changes from rising to falling and back.
-~rule Zeros and turns | $2$ turns need degree at least $3$
-~check A parabola could follow the first rise and fall, but not the second rise.
-@@mcq Common mistake
-A model is fitted to data for $1 \le x \le 6$. Which prediction is least reliable?
-* At $x = 20$ :: This is extrapolation far outside the data.
-- At $x = 3$ :: This is inside the data. ::: This input lies between the smallest and largest data values.
-- At $x = 5.5$ :: This is inside the data. ::: This input is still inside the data.
-- At $x = 2$ :: This is inside the data. ::: This input is inside the data too.
-~plan Compare each input with the range of the data.
->> Interpolation is inside the data; extrapolation is outside || Sort each prediction into one of the two.
-~rule Interpolation and extrapolation | the data runs from $x = 1$ to $x = 6$
-~check Only one choice lies outside the interval from $1$ to $6$.
+@@page 19 | Model a context and find a maximum | 1.19 | 7,16 | Modeling | C
+Write a polynomial model from a description, then use a GDC to find its greatest value.
 @@mcq First step
-On the Casio fx-CG50, where do you enter paired data for regression?
-* In the lists of Statistics mode :: List 1 holds $x$ and List 2 holds $y$.
-- In the Graph mode function list :: That is for equations. ::: That mode takes equations, not raw data.
-- In the Table mode :: That evaluates a function. ::: That mode produces values from an equation you already have.
-- In the Run-Matrix mode :: That does calculations. ::: That mode does single calculations.
-~plan Regression works from pairs of numbers, so ask where the calculator keeps columns of data.
->> Statistics, enter List 1 and List 2, CALC, REG, then X^3 or X^2 || Follow the menus, and set up the graph to see the fit.
-~skip rule: this is a key sequence
-~check A fitted curve passing close to the plotted points shows that the lists went in correctly.
-@@frq Basic | A quadratic model
-| $x$ ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ |
-| $y$ ¦ $2$ ¦ $7$ ¦ $10$ ¦ $11$ ¦ $10$ |
+A box has a square base of side $x$ cm and height $h$ cm, where $4x + h = 84$. Which gives its volume $V$ in terms of $x$?
 
-[[plot 0 7 0 14 | dots 0,2 1,7 2,10 3,11 4,10]]
+[[solid box 4 4 7 | w x | d x | h h]]
 
-(a) [2] Find a quadratic regression model.
-~plan The data rises and then starts to fall, which is the shape of a parabola.
->> Enter the lists, then choose REG, X^2 || Use quadratic regression. || M1
->> $y = -x^2 + 6x + 2$ || Read $a = -1$, $b = 6$ and $c = 2$ from the screen. || A1
-~skip rule: the calculator fits the model
-~check The model gives $7$ at $x = 1$ and $11$ at $x = 3$, as in the table.
-= $y = -x^2 + 6x + 2$
-?? [-t**2+6*t+2 for t in range(5)]==[2,7,10,11,10]
-(b) [2] Predict $y$ when $x = 2.5$.
-~plan Once the model is known, predicting is substitution. Note that $2.5$ lies inside the data.
->> $y = -(2.5)^2 + 6(2.5) + 2$ || Substitute into the model. || M1
->> $y = 10.75$ || Work it out. || A1
-~rule Interpolation and extrapolation | $2.5$ is between $0$ and $4$
->> [[plot 0 7 0 14 | fn -x^2+6x+2 | dots 0,2 1,7 2,10 3,11 4,10 | pt 2.5,10.75 nw (2.5, 10.75)]]
-~check The table gives $10$ at $x = 2$ and $11$ at $x = 3$, and $10.75$ lies between them.
-= $10.75$
-?? -2.5**2+6*2.5+2==10.75
-@@frq On-level | A cubic model
-| $t$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$ |
-| $h$ ¦ $6$ ¦ $11$ ¦ $12$ ¦ $15$ ¦ $26$ |
+* $V = x^2(84 - 4x)$ :: The base area is $x^2$ and the height is $84 - 4x$.
+- $V = x^2(84 - x)$ :: The height uses all of $4x$. ::: Took away only one $x$. From $4x + h = 84$, the height is $84 - 4x$.
+- $V = 4x(84 - 4x)$ :: The base area is not the perimeter. ::: $4x$ is the distance around the base. Volume needs its area, $x^2$.
+- $V = x^2(84 + 4x)$ :: Check the sign. ::: Moving $4x$ across the equals sign changes its sign.
+~plan Volume needs the base area and the height. The equation links the height to $x$, so use it to remove $h$.
+>> $h = 84 - 4x$ || Make $h$ the subject.
+>> $V = x^2 h = x^2(84 - 4x)$ || Put the height into the volume formula.
+~rule Box volume | length $x$, width $x$, height $84 - 4x$
+~check At $x = 10$ the height is $44$, and $4(10) + 44 = 84$.
+@@mcq Key idea
+A cylinder has radius $r$ cm and height $h$ cm with $r + h = 12$, so its volume is $V(r) = \pi r^2(12 - r)$. Which values of $r$ make sense?
 
-[[plot 0 9 0 30 | dots 1,6 2,11 3,12 4,15 5,26 | xl t | yl h]]
+[[solid cyl 4 6 | r r | h h]]
 
-(a) [2] Find a cubic regression model for $h$.
-~plan The data rises, almost levels off, then rises steeply, which a cubic can follow.
->> REG, X^3 with the two lists || Use cubic regression. || M1
->> $h = t^3 - 8t^2 + 22t - 9$ || Read $a$, $b$, $c$ and $d$ from the screen. || A1
-~skip rule: the calculator fits the model
-~check At $t = 5$ the model gives $125 - 200 + 110 - 9 = 26$, the last data value.
-= $h = t^3 - 8t^2 + 22t - 9$
-?? [t**3-8*t**2+22*t-9 for t in range(1,6)]==[6,11,12,15,26]
-(b) [2] Use the model to predict $h$ at $t = 8$, and comment on reliability.
-~plan Substitute, then ask whether $t = 8$ is a value the data can speak for.
->> $h = 512 - 512 + 176 - 9 = 167$ || Substitute $t = 8$. || A1
->> Unreliable, because $8$ is outside the data range $1$ to $5$ || Compare the input with the data. || R1
-~rule Interpolation and extrapolation | $t = 8$ is beyond $t = 5$
->> [[plot 0 9 0 180 | fn x^3-8x^2+22x-9 ; 1 8.2 | dots 1,6 2,11 3,12 4,15 5,26 | pt 8,167 w (8, 167) | xl t | yl h]] || The prediction at t = 8 is far outside the data.
-~check The data never grew by more than $11$ per step, yet this jumps to $167$, a warning sign.
-= $167$, unreliable
-?? 8**3-8*8**2+22*8-9==167
-@@frq Advanced | Choose the model
-| $x$ ¦ $-2$ ¦ $-1$ ¦ $0$ ¦ $1$ ¦ $2$ |
-| $y$ ¦ $-1$ ¦ $3$ ¦ $1$ ¦ $-1$ ¦ $3$ |
+* $0 < r < 12$ :: The radius and the height are both positive.
+- $r > 0$ :: Think about the height too. ::: Above $12$ the height $12 - r$ is negative.
+- $r < 12$ :: Think about the radius too. ::: A radius cannot be zero or negative.
+- $0 < r < 6$ :: The height stays positive beyond $6$. ::: Halved the total. Nothing says the radius must be less than the height.
+~plan Every length in the model must be positive, so test both the radius and the height.
+>> $r > 0$ and $12 - r > 0$ || Require each length to be positive.
+>> $0 < r < 12$ || Put the two conditions together.
+~rule Compound inequality | both must be true
+~check At $r = 11$ the height is $1$, a thin but real cylinder. At $r = 13$ it would be $-1$.
+@@mcq Common mistake
+An open tray holds $V(x) = x^2(9 - x)$ cm$^3$, where $0 < x < 9$. G-Solv MAX shows $X = 6$ and $Y = 108$. What is the greatest volume?
 
-[[plot -3 3 -5 5 | grid | dots -2,-1 -1,3 0,1 1,-1 2,3]]
+[[plot -1 10 -15 135 | fn x^2(9-x) ; 0 9 | pt 6,108 n (6, 108) | step 3 30]]
 
-(a) [3] Explain why a cubic is a sensible model, then find it.
-~plan Read the pattern of the $y$ values. How many times does it change direction?
->> The values rise, fall, then rise, so there are two turns || Look at the pattern in $y$. || R1
-~rule Zeros and turns | $2$ turns need degree $3$ or more
->> Cubic regression with the two lists || Use REG, X^3. || M1
->> $y = x^3 - 3x + 1$ || Read the coefficients. || A1
->> [[plot -3 3 -5 5 | fn x^3-3x+1 | grid | dots -2,-1 -1,3 0,1 1,-1 2,3]]
-~check It reproduces each column; for instance $x = -2$ gives $-8 + 6 + 1 = -1$.
-= $y = x^3 - 3x + 1$
-?? [t**3-3*t+1 for t in range(-2,3)]==[-1,3,1,-1,3]
+* $108$ cm$^3$ :: $Y$ is the value of $V$.
+- $6$ cm$^3$ :: That is the input. ::: $6$ is the value of $x$ where the maximum happens, not the volume.
+- $648$ cm$^3$ :: Nothing needs multiplying. ::: Multiplied the two readings. $Y$ is already the volume.
+- $9$ cm$^3$ :: That is the end of the domain. ::: At $x = 9$ the volume is $0$.
+~plan The calculator gives two numbers. Ask which one the model calls $V$.
+>> $X = 6$ is the value of $x$, and $Y = 108$ is $V(6)$ || Match each reading to the model.
+>> $108$ cm$^3$ || Answer with the volume and its unit.
+~rule Local and global extrema | the highest point on $0 < x < 9$
+~check Substituting: $6^2(9 - 6) = 36 \times 3 = 108$.
+@@mcq Conclusion
+A cylinder with $r + h = 12$ cm has volume $V(r) = \pi r^2(12 - r)$. The volume is greatest when $r = 8$. What are the dimensions of the largest cylinder?
+
+[[solid cyl 4 6 | r r | h h]]
+
+* Radius $8$ cm, height $4$ cm :: The height is $12 - 8$.
+- Radius $8$ cm, height $12$ cm :: $12$ is the total. ::: $12$ is the sum of the radius and the height.
+- Radius $4$ cm, height $8$ cm :: Check which letter is $8$. ::: Swapped the two. The model's input is the radius.
+- Radius $8$ cm, height $8$ cm :: The two must add to $12$. ::: These add to $16$, so they break the condition.
+~plan The model gives one length. The condition that built the model gives the other.
+>> $h = 12 - r = 12 - 8 = 4$ || Put the radius back into the condition.
+~check Nearby radii give less: $V(7) = 245\pi$, $V(8) = 256\pi$ and $V(9) = 243\pi$.
+~skip rule: this is substitution into the condition
+@@frq Basic | A parcel
+A parcel has two square ends of side $x$ cm and a length of $y$ cm. Its length plus the distance around one end is $150$ cm, so $y + 4x = 150$.
+
+[[solid box 8 3 3 | w y | d x | h x]]
+
+(a) [2] Show that the volume is $V = 150x^2 - 4x^3$.
+~plan The volume uses both $x$ and $y$. The condition lets $y$ be written with $x$.
+>> $y = 150 - 4x$ || Make $y$ the subject. || M1
+>> $V = x^2 y = x^2(150 - 4x)$ || Multiply the area of an end by the length. || A1
+~rule Box volume | length $y$, width $x$, height $x$
+>> $V = 150x^2 - 4x^3$ || Expand the bracket. || AG
+~rule Distributive property
+~check At $x = 10$: $y = 110$, so $V = 100 \times 110 = 11000$, and $15000 - 4000 = 11000$.
+= $V = 150x^2 - 4x^3$
+?? expand(x**2*(150-4*x))==150*x**2-4*x**3
+(b) [1] State the possible values of $x$.
+~plan Both lengths must be positive.
+>> $0 < x < 37.5$ || Require $x > 0$ and $150 - 4x > 0$. || A1
+~rule Compound inequality | both must be true
+~check At $x = 37.5$ the length is $0$, so the parcel has no volume.
+= $0 < x < 37.5$
+?? 150-4*R(75,2)==0
+(c) [2] Find the greatest volume and the dimensions that give it.
+~plan The greatest volume is the highest point of the graph of $V$ on the values in part (b).
+>> G-Solv MAX on $y = 150x^2 - 4x^3$: $x = 25$ || Graph from $0$ to $37.5$ and find the highest point. || M1
+~rule Local and global extrema | the highest point on $0 < x < 37.5$
+>> $V = 31\,250$ cm$^3$, with sides $25$ cm, $25$ cm and length $50$ cm || Read $V$, then use $y = 150 - 4(25)$. || A1
+>> [[plot 0 42 0 36000 | fn 150x^2-4x^3 ; 0 37.5 | pt 25,31250 n (25, 31250) | step 10 10000 | xl x (cm) | yl volume (cm³)]]
+~check Nearby sides give less: $V(24) = 31104$ and $V(26) = 31096$.
+= $31\,250$ cm$^3$; $25$ by $25$ by $50$ cm
+?? 150*25**2-4*25**3==31250 and solve(diff(150*x**2-4*x**3,x),x)==[0,25]
+@@frq On-level | An open box
+A box with a square base and no lid is made from $300$ cm$^2$ of card. Its base has side $x$ cm and its height is $h$ cm.
+
+[[solid box 5 5 3 | w x | d x | h h]]
+
+(a) [2] Express $h$ in terms of $x$.
+~plan The card is the base and four sides, so their areas add to $300$.
+>> $x^2 + 4xh = 300$ || Add the area of the base and the four sides. || M1
+~rule Area of a rectangle | the base is $x$ by $x$, and each side is $x$ by $h$
+>> $h = \dfrac{300 - x^2}{4x}$ || Subtract $x^2$, then divide by $4x$. || A1
+~check With $x = 10$ this gives $h = 5$, and $100 + 4(10)(5) = 300$.
+= $h = \dfrac{300 - x^2}{4x}$
+?? simplify(x**2+4*x*(300-x**2)/(4*x)-300)==0
+(b) [2] Write the volume $V$ as a polynomial in $x$, and state the possible values of $x$.
+~plan Substitute the height from part (a), and one $x$ cancels to leave a polynomial.
+>> $V = x^2 \cdot \dfrac{300 - x^2}{4x} = 75x - \dfrac{x^3}{4}$ || Put $h$ into $V = x^2 h$ and cancel one $x$. || A1
+~rule Box volume | length $x$, width $x$, height $h$
+>> $0 < x < \sqrt{300}$ || Require $x > 0$ and $300 - x^2 > 0$. || A1
+~rule Compound inequality | both must be true
+~check At $x = 10$: $75(10) - 250 = 500$, and the box $10$ by $10$ by $5$ holds $500$.
+= $V = 75x - \dfrac{x^3}{4}$, $0 < x < 17.3$
+?? simplify(x**2*(300-x**2)/(4*x)-(75*x-x**3/4))==0
+(c) [3] Find the greatest volume and the height of that box.
+~plan Graph the model on its domain and read the highest point.
+>> Graph $y = 75x - \dfrac{x^3}{4}$ for $0 < x < 17.3$ || Enter the model and set the window. || M1
+>> $x = 10$, $V = 500$ cm$^3$ || Use G-Solv MAX. || A1
+~rule Local and global extrema | the highest point on the domain
+>> $h = \dfrac{300 - 100}{40} = 5$ cm || Put $x = 10$ into the height from part (a). || A1
+>> [[plot 0 20 0 600 | fn 75x-x^3/4 ; 0 17.32 | pt 10,500 n (10, 500) | step 5 100 | xl x (cm) | yl volume (cm³)]]
+~check Nearby sides give less: $V(9) = 492.75$ and $V(11) = 492.25$.
+= $500$ cm$^3$, height $5$ cm
+?? 75*10-10**3/4==500 and R(300-100,40)==5
+@@frq Advanced | A cone
+A cone has a slant height of $9$ cm, radius $r$ cm and height $h$ cm.
+
+[[solid cone 4 5 | r r | h h | s 9 cm]]
+
+(a) [2] Show that its volume is $V = \dfrac{\pi}{3}\left(81h - h^3\right)$.
+~plan The radius, height and slant height make a right triangle, so $r^2$ can be written with $h$.
+>> $r^2 = 81 - h^2$ || Use the right triangle inside the cone. || M1
+~rule Pythagorean theorem | the legs are $r$ and $h$, and $c = 9$
+>> $V = \dfrac13 \pi (81 - h^2) h = \dfrac{\pi}{3}(81h - h^3)$ || Put $r^2$ into the cone formula and expand. || A1
+~rule Cone volume | $r^2 = 81 - h^2$
+~check At $h = 0$ and at $h = 9$ the volume is $0$, as a flat or closed cone should be.
+= AG
+?? expand(pi/3*(81-x**2)*x-pi/3*(81*x-x**3))==0
+(b) [3] Find the greatest volume, and the radius of that cone.
+~plan $V$ is a cubic in $h$. Its highest point for $0 < h < 9$ is the largest cone.
+>> Graph $y = \dfrac{\pi}{3}(81x - x^3)$ for $0 < x < 9$ || Use $x$ for $h$ on the calculator. || M1
+>> $h = 5.196 \ldots$, $V = 294$ cm$^3$ || Use G-Solv MAX. || A1
+~rule Local and global extrema | the highest point on $0 < h < 9$
+>> $r = \sqrt{81 - 5.196^2} = 7.35$ cm || Find the radius from the right triangle. || A1
+~rule Pythagorean theorem | $c = 9$ and one leg is $5.196$
+>> [[plot 0 10 0 340 | fn (3.14159/3)(81x-x^3) ; 0 9 | ha 200 | pt 5.196,293.8 n (5.20, 294) | step 2 50 | xl h (cm) | yl volume (cm³)]]
+~check Nearby heights give less: $V(5) \approx 293$ and $V(5.4) \approx 293$.
+= $294$ cm$^3$, radius $7.35$ cm
+?? near((pi/3*(81*x-x**3)).subs(x,sqrt(27)),293.84) and near(sqrt(54),7.35)
+(c) [3] Find the heights that give a volume of $200$ cm$^3$.
+~plan The volume is known this time, so look for where the graph of $V$ meets the line $y = 200$.
+>> $y_1 = \dfrac{\pi}{3}(81x - x^3)$ and $y_2 = 200$ || Graph both on $0 < x < 9$. || M1
+~rule Intersections
+>> G-Solv INTSECT: $h = 2.57$ and $h = 7.44$ || Read both intersections. || A1A1
+~check At $h = 2.57$: $81(2.57) - 2.57^3 \approx 191.2$, and $\dfrac{\pi}{3} \times 191.2 \approx 200$.
+= $2.57$ cm or $7.44$ cm
+?? near([s for s in Poly(pi/3*(81*x-x**3)-200,x).nroots() if 0<s<9], [2.57,7.44])

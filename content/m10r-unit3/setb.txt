@@ -111,7 +111,7 @@ A school rents a bus for $2400$ baht for a trip. Each student also pays $150$ ba
 ~check $C(1) = 2400 + 150 = 2550$, and every other cost is lower.
 = Whole numbers $1 \le n \le 40$; costs from $210$ to $2550$ baht
 ?? 2400+150==2550
-@@frq 3,4 | On-level | From the other form
+@@frq 3,8 | On-level | From the other form
 $f(x) = 3 - \dfrac{6}{x + 1}$
 (a) [2] Write $f(x)$ as a single fraction.
 ~plan The $3$ has no visible bottom. Give it the bottom $x + 1$, then subtract the tops.
@@ -224,3 +224,40 @@ A tank holds salt water. When $x$ liters of weaker salt water are added, the con
 ~check With $6$ liters the concentration is $8$. Put $8$ into the inverse: $\tfrac{60}{6} - 4$ gives $6$ liters back.
 = $c^{-1}(x) = \dfrac{60}{x - 2} - 4$; the liters to add for a concentration $x$
 ?? 60/(8-2)-4==6
+@@mcq 12 | First step
+A school newsletter costs $\$75$ to set up and $\$0.20$ a copy, so one copy of a run of $n$ costs $A(n) = \dfrac{75 + 0.2n}{n}$ dollars. At most $500$ copies can be printed. Which is the domain in this context?
+* The whole numbers from $1$ to $500$ :: Copies are counted, and there is a limit.
+- All real $n \ne 0$ :: That is the domain of the formula. ::: The formula allows negative and part copies, which cannot be printed.
+- All real $n > 0$ :: Copies are counted. ::: Half a copy cannot be printed, and the limit of $500$ is missing.
+- The values from $0.35$ to $75.2$ :: Those are costs. ::: Those are the outputs, so they describe the range.
+~plan The domain lists the inputs that make sense in the story.
+>> $n = 1, 2, \ldots, 500$ || Keep whole numbers up to the limit.
+~rule Domain and range | domain: the numbers of copies possible
+~check $n = 0$ would divide by $0$, and $n = 501$ is over the limit.
+@@frq 12 | On-level | A deer population
+A herd of deer is modeled by $P(t) = 400 - \dfrac{k}{t + 5}$, where $t$ is in years. At the start there are $160$ deer.
+(a) [2] Find $k$.
+~plan "At the start" gives a known point, $t = 0$ and $P = 160$.
+>> $160 = 400 - \dfrac{k}{5}$ || Substitute $t = 0$ and $P = 160$. || M1
+>> $k = 1200$ || Solve for $k$. || A1
+~skip rule: this is substitution and solving a linear equation
+~check With $k = 1200$ the model starts at the $160$ deer the question gives.
+= $k = 1200$
+?? 400-R(1200,5)==160
+(b) [2] After how many years are there $340$ deer?
+~plan With $k$ known, the population is given and the time is wanted.
+>> $\dfrac{1200}{t + 5} = 60$ || Set $P(t) = 340$ and rearrange. || M1
+>> $t = 15$ years || Multiply up and solve. || A1
+~rule Cross multiplication | $\dfrac{1200}{t + 5} = \dfrac{60}{1}$
+~check After $15$ years the herd is short of $400$ by a twentieth of $1200$, which is $60$.
+= $15$ years
+?? 400-R(1200,20)==340
+(c) [3] State the range of $P$ for $t \ge 0$, and interpret the horizontal asymptote.
+~plan Find the value at the start, then the value the fraction leaves behind after a long time.
+>> $160 \le P < 400$ || The herd starts at $160$ and rises. || A1A1
+~rule Reciprocal function | $a = -1200$, $h = -5$, $k = 400$
+>> The herd levels off near $400$ deer and the model never reaches that number || Say what $y = 400$ means. || R1
+>> [[plot 0 60 0 450 | fn 400-1200/(x+5) ; 0 60 | ha 400 | pt 0,160 e (0, 160) | pt 15,340 se (15, 340) | step 10 100 | xl years t | yl deer]] || The curve rises towards 400.
+~check $P(115) = 400 - 10 = 390$, still below $400$.
+= $160 \le P < 400$; the herd approaches $400$
+?? limit(400-1200/(x+5),x,oo)==400

@@ -241,3 +241,69 @@ A regular hexagonal garden has sides $6$ m.
 ~check The pole is shorter than the distance to it, so the angle is below $45^\circ$.
 = $33.7^\circ$
 ?? near(deg(atan(R(4,6))),33.7)
+@@mcq 10 | Key idea
+A triangle has sides $9$, $10$ and $14$. What kind of triangle is it?
+* Obtuse :: $196$ is more than $181$.
+- Right :: Compare the squares. ::: $9^2 + 10^2 = 181$, which is not $196$.
+- Acute :: Which total is larger? ::: Acute needs the longest side squared to be less than $181$.
+- Not a triangle :: Test whether the sides meet. ::: $9 + 10 = 19 > 14$, so they do.
+~plan Square the longest side and compare it with the other two squares together.
+>> $14^2 = 196 > 9^2 + 10^2 = 181$ || Compare the squares.
+~rule Acute and obtuse test | $c = 14$
+~check With $13$ instead, $169 < 181$ and the triangle would be acute.
+@@mcq 9 | Common mistake
+What is the exact value of $\cos 30^\circ$?
+
+[[geo auto | poly 0,0 8.66,0 8.66,5 | rt 8.66,0 0,0 8.66,5 | ang 0,0 8.66,0 8.66,5 30° | ang 8.66,5 0,0 8.66,0 60°]]
+
+* $\dfrac{\sqrt3}{2}$ :: Adjacent $\sqrt3$ over hypotenuse $2$.
+- $\dfrac12$ :: That is $\sin 30^\circ$. ::: Used the side facing $30^\circ$ and not the side next to it.
+- $\dfrac{\sqrt2}{2}$ :: That belongs to $45^\circ$. ::: $\sqrt2$ comes from the isosceles right triangle.
+- $\sqrt3$ :: A cosine cannot pass $1$. ::: $\sqrt3$ is $\tan 60^\circ$. A cosine is at most $1$.
+~plan Put the pattern $1$, $\sqrt3$, $2$ on the triangle, then read the side next to $30^\circ$.
+>> $\cos 30^\circ = \dfrac{\sqrt3}{2}$ || Divide the adjacent side by the hypotenuse.
+~rule Cosine ratio | adjacent $\sqrt3$, hypotenuse $2$
+~check $\dfrac{\sqrt3}{2} \approx 0.866$, close to $1$ as for a small angle.
+@@frq 9 | On-level | A parallelogram
+A parallelogram has sides $12$ and $8$, with an angle of $60^\circ$ between them.
+
+[[geo auto | poly 0,0 12,0 16,6.93 4,6.93 | side 12,0 0,0 12 | side 0,0 4,6.93 8 | ang 0,0 12,0 4,6.93 60°]]
+
+(a) [3] Find its height and its area in exact form.
+~plan Drop a height from a top corner to make a $30$-$60$-$90$ triangle with hypotenuse $8$.
+>> Base of that triangle $4$, height $4\sqrt3$ || Halve $8$, then multiply by $\sqrt3$. || M1A1
+~rule 30-60-90 triangle | $2k = 8$
+>> Area $= 12 \times 4\sqrt3 = 48\sqrt3$ || Multiply base by height. || A1
+>> [[geo auto | poly 0,0 12,0 16,6.93 4,6.93 | dash 4,6.93 4,0 | rt 4,0 4,6.93 12,0 | side 4,0 0,0 4 | side 4,0 4,6.93 4√3 | side 0,0 4,6.93 8 | ang 0,0 12,0 4,6.93 60°]]
+~check $4^2 + (4\sqrt3)^2 = 64 = 8^2$.
+= $4\sqrt3$ and $48\sqrt3$
+?? 16+48==64
+(b) [2] Find the length of the shorter diagonal in exact form.
+~plan The shorter diagonal joins the $12$ side's far end to the top corner above the near end. Its triangle uses the same height.
+>> Horizontal part $12 - 4 = 8$ || Take the $4$ from the base. || M1
+>> $\sqrt{8^2 + (4\sqrt3)^2} = \sqrt{112} = 4\sqrt7$ || Use the Pythagorean theorem. || A1
+~rule Pythagorean theorem | the legs are $8$ and $4\sqrt3$
+>> [[geo auto | poly 0,0 12,0 16,6.93 4,6.93 | bold 12,0 4,6.93 | dash 4,6.93 4,0 | rt 4,0 4,6.93 12,0 | side 12,0 4,0 8 | side 4,0 4,6.93 4√3]]
+~check $4\sqrt7 \approx 10.6$, between the sides $8$ and $12$.
+= $4\sqrt7$
+?? 64+48==112
+@@frq 10 | On-level | A picture frame
+A carpenter builds a rectangular frame with sides $1.8$ m and $2.4$ m. A diagonal measures $3.1$ m.
+(a) [2] Are the corners right angles? Justify your answer.
+~plan A right corner would make the diagonal the hypotenuse of a right triangle with the two sides.
+>> $1.8^2 + 2.4^2 = 9$ and $3.1^2 = 9.61$ || Compare the squares. || M1
+>> Not equal, so the corner is not a right angle || State the conclusion. || R1
+~rule Pythagorean converse | $c = 3.1$
+~check A right corner would need a diagonal of exactly $3$ m.
+= No
+?? abs(1.8**2+2.4**2-9)<0.001 and 3.1**2>9.5
+(b) [3] Is the angle facing that diagonal more or less than $90^\circ$? What should the diagonal measure for a square corner?
+~plan Which total is larger tells which way the corner has moved.
+>> $9.61 > 9$, so the angle is more than $90^\circ$ || Compare the longest side with the right triangle. || R1
+~rule Acute and obtuse test | $c^2 = 9.61$
+>> $d = \sqrt{1.8^2 + 2.4^2} = 3$ m || Let $d$ be the correct diagonal, and use the Pythagorean theorem. || M1A1
+~rule Pythagorean theorem | the legs are $1.8$ and $2.4$, and $c = d$, the correct diagonal
+>> [[geo auto | poly 0,0 2.4,0 2.4,1.8 0,1.8 | dash 0,0 2.4,1.8 | rt 2.4,0 0,0 2.4,1.8 | side 2.4,0 0,0 2.4 m | side 2.4,1.8 2.4,0 1.8 m | side 0,0 2.4,1.8 d = 3 m]] || The frame when it is square, with diagonal d.
+~check $1.8$, $2.4$, $3$ is the $3$, $4$, $5$ triangle times $0.6$.
+= More than $90^\circ$; $3$ m
+?? abs((1.8**2+2.4**2)**0.5-3)<1e-9

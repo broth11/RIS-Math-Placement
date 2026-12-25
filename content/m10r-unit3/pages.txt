@@ -269,98 +269,7 @@ $g(x) = \dfrac{-4}{x - 1} + 2$
 = Reflect, stretch by $5$, $2$ left, $3$ down
 ?? R(-5,2)-3==R(-11,2)
 
-@@page 4 | Rewriting a linear over linear | 3.04 | 3 | Graphs | NC
-Divide $\dfrac{ax + b}{cx + d}$ to find the transformed reciprocal form.
-@@mcq First step
-How do you rewrite $\dfrac{2x + 5}{x + 1}$?
-* Write $2x + 5 = 2(x + 1) + 3$ :: This gives $2 + \tfrac{3}{x+1}$.
-- Cancel the $x$ :: $x$ is not a factor. ::: $x$ is a term, not a factor of the whole top and bottom, so it cannot cancel.
-- Cancel $5$ and $1$ :: Terms are not factors. ::: Cancelled numbers that are added. Only factors cancel.
-- Multiply by $x$ :: That changes the function. ::: Multiplying by $x$ makes a different function.
-~plan Make the denominator appear inside the numerator, so that part divides out.
->> [[plot -7 6 -4 8 | grid | rat 3,-1,2]] || The graph of y = 2 + 3/(x + 1).
->> $\dfrac{2(x + 1) + 3}{x + 1} = 2 + \dfrac{3}{x + 1}$ || Write $2x + 5$ as $2(x + 1) + 3$, then split.
-~rule Splitting a fraction
-~check At $x = 0$ both forms give $5$.
-?? simplify((2*x+5)/(x+1)-2-3/(x+1))==0
-@@mcq Key idea
-What is the horizontal asymptote of $y = \dfrac{6x - 1}{2x + 4}$?
-* $y = 3$ :: Ratio of leading coefficients $\tfrac62$.
-- $y = 6$ :: The denominator also has a leading coefficient. ::: Used only the top coefficient. Divide by the bottom one too.
-- $y = -\tfrac14$ :: This is the $y$-intercept. ::: $-\tfrac14$ is the value at $x = 0$, the $y$-intercept.
-- $y = -2$ :: This is the vertical asymptote value of $x$. ::: $-2$ makes the denominator zero, so it belongs to the vertical asymptote.
-~plan For very large $x$ only the terms with $x$ matter.
->> [[plot -12 9 -7 12 | grid | rat -6.5,-2,3 | tag 6,3 n y = 3]]
->> $\dfrac{6x}{2x} = 3$, so $y = 3$ || Keep the leading terms.
-~rule Leading coefficients | $a = 6$, $c = 2$
-~check At $x = 1000$ the value is $\dfrac{5999}{2004} \approx 2.99$.
-?? limit((6*x-1)/(2*x+4),x,oo)==3
-@@mcq Conclusion
-What is the vertical asymptote of $y = \dfrac{6x - 1}{2x + 4}$?
-* $x = -2$ :: $2x + 4 = 0$.
-- $x = 2$ :: The sign is wrong. ::: Lost the sign: $2x + 4 = 0$ gives a negative $x$.
-- $x = -4$ :: Divide by $2$ as well. ::: Stopped at $2x = -4$. Divide by $2$ as well.
-- $x = \tfrac16$ :: This is the zero. ::: $\tfrac16$ makes the numerator zero, which is the $x$-intercept.
-~plan Only the denominator decides where the graph breaks.
->> [[plot -12 9 -7 12 | grid | rat -6.5,-2,3 | tag -2,-5 w x = −2]]
->> $2x + 4 = 0$, so $x = -2$ || Set the denominator equal to zero.
-~rule Excluded values
-~check At $x = -2$ the top is $-13$, not $0$, so this is an asymptote and not a hole.
-@@frq Basic | Split the fraction
-(a) [3] Write $f(x) = \dfrac{3x + 7}{x + 2}$ in the form $k + \dfrac{a}{x - h}$.
-~plan Rewrite the top so that it contains the whole denominator, $x + 2$.
->> $3x + 7 = 3(x + 2) + 1$ || Match $3x$ with $3$ lots of the denominator and keep what is left. || M1
->> $\dfrac{3(x + 2)}{x + 2} + \dfrac{1}{x + 2}$ || Split into two fractions. || M1
-~rule Splitting a fraction
->> $f(x) = 3 + \dfrac{1}{x + 2}$ || Simplify the first fraction. || A1
-~rule Cancelling a common factor | the common factor is $x + 2$
-~check At $x = 0$, $\dfrac72$ and $3 + \dfrac12$ agree.
-= $3 + \dfrac{1}{x+2}$
-?? simplify((3*x+7)/(x+2)-3-1/(x+2))==0
-(b) [2] State the asymptotes.
-~plan The new form from part (a) shows both asymptotes.
->> $x = -2$ || Set the denominator equal to zero. || A1
->> $y = 3$ || Read the constant outside the fraction. || A1
-~rule Reciprocal function | $a = 1$, $h = -2$, $k = 3$
->> [[plot -8 5 -4 10 | grid | rat 1,-2,3 | tag -2,-2 e x = −2 | tag 3.5,3 s y = 3]]
-~check The original form agrees: the leading coefficients give $\dfrac31 = 3$.
-= $x = -2$, $y = 3$
-?? limit((3*x+7)/(x+2),x,oo)==3
-@@frq On-level | Negative result
-$g(x) = \dfrac{2x - 7}{x - 2}$
-(a) [3] Rewrite $g$ in transformed form.
-~plan Write the top using $x - 2$, then split. Keep track of what is left over.
->> $2x - 7 = 2(x - 2) - 3$ || $2(x - 2) = 2x - 4$, so take off $3$ more. || M1
->> $\dfrac{2(x - 2)}{x - 2} - \dfrac{3}{x - 2}$ || Split into two fractions. || M1
-~rule Splitting a fraction
->> $g(x) = 2 - \dfrac{3}{x - 2}$ || Divide out the common factor. || A1
-~check Try $x = 3$: the old form is $2 \cdot 3 - 7 = -1$ over $1$, and the new one is $2 - 3$.
-= $g(x) = \dfrac{-3}{x-2} + 2$
-?? simplify((2*x-7)/(x-2)-2+3/(x-2))==0
-(b) [2] Find the intercepts.
-~plan One intercept has $x = 0$, the other has a numerator of zero.
->> $g(0) = \dfrac72$ || Substitute $x = 0$ into the original form. || A1
->> $2x - 7 = 0$, so $x = \dfrac72$ || Set the numerator equal to zero. || A1
-~rule Zero of a fraction | $p = 2x - 7$, $q = x - 2$
->> [[plot -5 9 -5 8 | grid | rat -3,2,2 | pt 0,3.5 w (0, 7/2) | pt 3.5,0 se (7/2, 0)]]
-~check At $x = \dfrac72$ the denominator is $\dfrac32$, not $0$, so the point exists.
-= $\left(0,\tfrac72\right)$, $\left(\tfrac72, 0\right)$
-?? R(-7,-2)==R(7,2)
-@@frq Advanced | Leading coefficient
-(a) [4] Write $h(x) = \dfrac{4x + 1}{2x - 6}$ as $k + \dfrac{a}{x - 3}$.
-~plan Divide the top by $2x - 6$ first, then take the $2$ out of the denominator to get $x - 3$.
->> $4x + 1 = 2(2x - 6) + 13$ || Divide: $2(2x - 6) = 4x - 12$. || M1
->> $h(x) = 2 + \dfrac{13}{2x - 6}$ || Split the fraction. || M1
-~rule Splitting a fraction
->> $\dfrac{13}{2x - 6} = \dfrac{13}{2(x - 3)}$ || Factor $2$ out of the denominator. || A1
-~rule Distributive property
->> $h(x) = 2 + \dfrac{13/2}{x - 3}$ || Move the $2$ under the $13$, as the form asks. || A1
->> [[plot -9 14 -9 13 | grid | rat 6.5,3,2 | tag 3,-7 e x = 3 | tag 11,2 s y = 2]]
-~check Both forms give $8.5$ when $x = 4$, since $\dfrac{17}{2} = 2 + 6.5$.
-= $h(x) = 2 + \dfrac{13/2}{x-3}$
-?? simplify((4*x+1)/(2*x-6)-2-R(13,2)/(x-3))==0
-
-@@page 5 | Intercepts, holes and end behavior | 3.05 | 4 | Graphs | NC
+@@page 5 | Intercepts, holes and end behavior | 3.05 | 3 | Graphs | NC
 Factor to find where the graph crosses, where it has a hole and what it does far away.
 @@mcq Key idea
 $f(x) = \dfrac{(x - 2)(x + 1)}{(x - 2)(x + 3)}$. What happens at $x = 2$?
@@ -458,10 +367,10 @@ $h(x) = \dfrac{x^2 - 9}{x^2 - 5x + 6}$
 
 [[plot -6 8 -8 10 | grid]]
 ~plan Draw the two asymptotes, place the intercepts, then mark the missing point.
->> Two branches around $x = 2$ and $y = 1$ || Rewrite first: $h(x) = 1 + \dfrac{5}{x - 2}$. || M1
-~rule Reciprocal function | $a = 5$, $h = 2$, $k = 1$
+>> Two branches around $x = 2$ and $y = 1$ || Draw the asymptotes dashed, then a branch through each intercept. || M1
+~skip rule: this joins features already found
 >> [[plot -6 8 -8 10 | grid | rat 5,2,1 | open 3,6 | tag 3,6 ne (3, 6) | pt -3,0 sw (−3, 0) | pt 0,-1.5 w (0, −3/2)]] || Mark the hole with an open circle. || A1
-~check The numerator $5$ is positive, so the branches are upper right and lower left, as drawn.
+~check At $x = 12$ the value is $\dfrac{15}{10} = 1.5$, just above $y = 1$, as drawn.
 = Reciprocal graph with a hole at $(3, 6)$
 ?? simplify(1+5/(x-2)-(x+3)/(x-2))==0
 
@@ -912,3 +821,143 @@ $h(x) = \dfrac{2x - 1}{x + 3}$
 ~check The denominator of $h^{-1}(x) = \dfrac{3x + 1}{2 - x}$ is zero at $x = 2$.
 = $x \ne 2$; $y \ne -3$
 ?? limit((2*x-1)/(x+3),x,oo)==2
+
+@@page 12 | Rational models in context | 3.12 | 3,5,10 | Modeling | C
+Use a rational model, and say what its domain, range and asymptotes mean.
+@@mcq Key idea
+The average cost in dollars of one T-shirt, when $n$ shirts are printed, is $C(n) = \dfrac{450 + 3n}{n}$. What does the horizontal asymptote $y = 3$ mean?
+* The average cost gets close to $\$3$ but stays above it :: The set-up cost is shared by more and more shirts.
+- The first shirt costs $\$3$ :: Try $n = 1$. ::: One shirt costs $C(1) = 453$ dollars, because it carries the whole set-up cost.
+- The average cost can never be more than $\$3$ :: The curve is above the line. ::: The average cost is always above $3$, not below it.
+- The total cost is at most $\$3$ :: $C$ is the cost of one shirt. ::: $C(n)$ is an average for each shirt. The total $450 + 3n$ keeps growing.
+~plan An asymptote of this kind describes what happens as $n$ gets very large.
+>> $C(n) = 3 + \dfrac{450}{n}$ || Split the fraction.
+~rule Splitting a fraction
+>> As $n$ grows, $\dfrac{450}{n}$ shrinks towards $0$ || See what is left when $n$ is large.
+~check $C(450) = 4$ and $C(4500) = 3.1$, coming down towards $3$.
+@@mcq First step
+A drink put in a fridge has temperature $T(t) = 4 + \dfrac{144}{t + 8}$ degrees Celsius after $t$ minutes. What is the domain of $T$ in this context?
+* $t \ge 0$ :: Time is counted from when the drink goes in.
+- $t \ne -8$ :: That is the domain of the formula. ::: The formula allows negative $t$, but the story starts at $t = 0$.
+- $t > 4$ :: $4$ belongs to the temperature. ::: $4$ is the level the temperature approaches. It says nothing about time.
+- All real $t$ :: Think about $t = -8$. ::: The formula has no value at $-8$, and negative times are before the drink went in.
+~plan "In this context" asks which inputs the story allows, not only which the formula allows.
+>> $t \ge 0$ || Start time when the drink goes into the fridge.
+~rule Domain and range | domain: the times that happen
+~check $t = 0$ gives $T = 4 + 18 = 22$, a sensible room temperature.
+@@mcq Common mistake
+For $T(t) = 4 + \dfrac{144}{t + 8}$ with $t \ge 0$, what is the range?
+* $4 < T \le 22$ :: It starts at $22$ and falls towards $4$.
+- $T \ne 4$ :: That ignores the start. ::: That is the range of the formula with every $t$. With $t \ge 0$ the temperature never passes $22$.
+- $T > 4$ :: There is also a highest value. ::: The highest temperature is $T(0) = 22$.
+- $0 \le T \le 22$ :: The temperature does not reach $0$. ::: The fraction is positive, so $T$ stays above $4$.
+~plan Find where the temperature starts, then what it approaches as time goes on.
+>> $T(0) = 4 + \dfrac{144}{8} = 22$ || Find the highest value, at the start.
+>> $T \to 4$ as $t \to \infty$ || The fraction shrinks towards $0$.
+~rule Reciprocal function | $a = 144$, $h = -8$, $k = 4$
+>> $4 < T \le 22$ || Include $22$, which happens, and leave out $4$, which does not.
+~check $T(136) = 4 + 1 = 5$, between the two ends.
+@@mcq Conclusion
+The cost in thousands of dollars of removing $p$ percent of the waste from a lake is $K(p) = \dfrac{40p}{100 - p}$. What does the asymptote $p = 100$ mean?
+* The cost grows without limit as $p$ gets close to $100$ :: Removing all the waste is out of reach.
+- Removing all the waste costs $\$100\,000$ :: There is no value at $p = 100$. ::: The formula has no value at $p = 100$, and $100$ is a percent, not a cost.
+- The cost never passes $\$100\,000$ :: Try $p = 90$. ::: $K(90) = 360$, which is already $\$360\,000$.
+- No waste can be removed after $p = 50$ :: Try $p = 80$. ::: The model gives a finite cost for every $p$ below $100$.
+~plan A vertical asymptote sits where the denominator is zero. Look at the values just before it.
+>> $100 - p \to 0$, so $K(p)$ grows without limit || Let $p$ get close to $100$.
+~rule Excluded values
+~check $K(90) = 360$ and $K(99) = 3960$, rising very fast.
+@@frq Basic | A coach trip
+A coach costs $\$540$ to hire, shared equally by $n$ students. Each student also pays a $\$6$ entry ticket, so one student pays $C(n) = \dfrac{540}{n} + 6$ dollars.
+(a) [1] Find the cost for one student when $30$ students go.
+~plan The number of students is given, so put it into the model.
+>> $C(30) = \dfrac{540}{30} + 6 = 24$ || Substitute $n = 30$. || A1
+~skip rule: this is substitution into the model
+~check $30$ students paying $24$ dollars give $720$, which is $540 + 30 \times 6$.
+= $\$24$
+?? R(540,30)+6==24
+(b) [2] How many students must go for each to pay $\$21$?
+~plan This time the cost is known and $n$ is wanted, so solve the model for $n$.
+>> $\dfrac{540}{n} = 15$ || Set $C(n) = 21$ and subtract $6$. || M1
+>> $n = 36$ || Multiply by $n$ and divide by $15$. || A1
+~rule Cross multiplication | $\dfrac{540}{n} = \dfrac{15}{1}$
+~check Put $36$ back: each pays $15$ dollars for the coach and $6$ for entry, which makes $21$.
+= $36$ students
+?? R(540,36)+6==21
+(c) [2] State the horizontal asymptote and say what it means.
+~plan Ask what one student pays when a very large number of students share the coach.
+>> $y = 6$ || As $n$ grows, $\dfrac{540}{n}$ approaches $0$. || A1
+~rule Reciprocal function | $a = 540$, $h = 0$, $k = 6$
+>> Each student always pays more than $\$6$, the price of the ticket || Say it in terms of the trip. || R1
+>> [[plot 0 100 0 60 | fn 540/x+6 ; 10 100 | ha 6 | pt 30,24 ne (30, 24) | pt 36,21 s (36, 21) | step 20 10 | xl students n | yl cost (dollars)]] || The curve levels off above 6.
+~check With $540$ students the cost is $1 + 6 = 7$ dollars, close to $6$ and above it.
+= $y = 6$: the cost stays above $\$6$
+?? limit(540/x+6,x,oo)==6
+@@frq On-level | A fish population
+The number of fish in a new pond $t$ months after it is stocked is modeled by $P(t) = \dfrac{600t + 450}{t + 5}$.
+(a) [2] How many fish were put in, and how many are there after $10$ months?
+~plan "Put in" is the value at $t = 0$.
+>> $P(0) = \dfrac{450}{5} = 90$ || Substitute $t = 0$. || A1
+>> $P(10) = \dfrac{6450}{15} = 430$ || Substitute $t = 10$. || A1
+~skip rule: this is substitution into the model
+~check $430$ is between the start, $90$, and the leading ratio, $600$.
+= $90$ fish, then $430$ fish
+?? R(450,5)==90 and R(6450,15)==430
+(b) [2] When does the model give $500$ fish?
+~plan The population is known and the time is wanted, so clear the fraction and solve.
+>> $600t + 450 = 500(t + 5)$ || Multiply both sides by $t + 5$. || M1
+~rule Cross multiplication | $\dfrac{600t + 450}{t + 5} = \dfrac{500}{1}$
+>> $100t = 2050$, so $t = 20.5$ months || Collect the $t$ terms and divide. || A1
+~check At $t = 20.5$ the top is $12750$ and the bottom is $25.5$, and $25.5 \times 500 = 12750$.
+= $20.5$ months
+?? (600*R(41,2)+450)/(R(41,2)+5)==500
+(c) [2] State the domain and range of $P$ in this context.
+~plan The story starts at $t = 0$. Find the value there and the value approached later.
+>> Domain: $t \ge 0$ || Time starts when the pond is stocked. || A1
+~rule Domain and range | domain: the times that happen
+>> Range: $90 \le P < 600$ || The population starts at $90$ and rises towards the ratio of the leading coefficients. || A1
+~rule Leading coefficients | $a = 600$, $c = 1$
+~check $P(1000) \approx 597$, still below $600$.
+= $t \ge 0$; $90 \le P < 600$
+?? limit((600*x+450)/(x+5),x,oo)==600
+(d) [2] Give the horizontal asymptote and say what it means for the pond.
+~plan The asymptote is the level the population approaches after a long time.
+>> $y = 600$ || Divide the leading coefficients. || A1
+~rule Leading coefficients | $a = 600$, $c = 1$
+>> The pond levels off near $600$ fish and the model never reaches it || Say it in terms of the fish. || R1
+>> [[plot 0 40 0 700 | fn (600x+450)/(x+5) ; 0 40 | ha 600 | pt 0,90 e (0, 90) | pt 10,430 se (10, 430) | step 10 100 | xl months t | yl fish]] || The curve rises towards 600.
+~check $600 - P(t) = \dfrac{2550}{t + 5}$, which is never $0$.
+= $y = 600$: the population approaches $600$ fish
+?? simplify(600-(600*x+450)/(x+5)-2550/(x+5))==0
+@@frq Advanced | Average speed
+Rui drives $d$ km to a town at $60$ km/h and drives back the same way at $x$ km/h.
+(a) [3] Show that the average speed for the whole trip is $v(x) = \dfrac{120x}{x + 60}$ km/h.
+
+[[geo auto 320 110 | arr 0,1 10,1 | arr 10,-1 0,-1 | dot 0,0 | dot 10,0 | name 5,2.3 60 km/h | name 5,-2.4 x km/h | tag 0,0 w home | tag 10,0 e town | name 5,0 d km]]
+
+~plan Average speed is the total distance over the total time. Write the time for each half with $d$.
+>> Times $\dfrac{d}{60}$ and $\dfrac{d}{x}$ hours || Divide each distance by its speed. || M1
+~rule Speed | time is distance divided by speed
+>> $v = \dfrac{2d}{\dfrac{d}{60} + \dfrac{d}{x}}$ || Divide the total distance $2d$ by the total time. || M1A1
+>> $v = \dfrac{2}{\dfrac{x + 60}{60x}} = \dfrac{120x}{x + 60}$ || Cancel $d$, add the two fractions and divide. || AG
+~rule Dividing fractions
+~check With $x = 60$ the formula gives $60$, as it must for the same speed both ways.
+= AG
+?? simplify(2*y/(y/60+y/x)-120*x/(x+60))==0
+(b) [2] What speed on the way back gives an average of $80$ km/h?
+~plan The average is known, so set $v(x) = 80$ and solve.
+>> $120x = 80(x + 60)$ || Multiply both sides by $x + 60$. || M1
+~rule Cross multiplication | $\dfrac{120x}{x + 60} = \dfrac{80}{1}$
+>> $x = 120$ km/h || Collect the $x$ terms and divide by $40$. || A1
+~check For $120$ km each way the times are $2$ hours and $1$ hour, so $240$ km takes $3$ hours.
+= $120$ km/h
+?? R(120*120,180)==80
+(c) [3] State the domain and range of $v$ in this context, and explain what the horizontal asymptote means.
+~plan A speed on the way back must be positive. The asymptote shows what a very fast return can do.
+>> Domain $x > 0$, range $0 < v < 120$ || The return speed is positive, and $v$ rises from $0$ towards $120$. || A1A1
+~rule Leading coefficients | $a = 120$, $c = 1$
+>> However fast the return, the average stays below $120$ km/h || The time for the first half alone limits the average. || R1
+>> [[plot 0 600 0 140 | fn 120x/(x+60) ; 0 600 | ha 120 | pt 60,60 se (60, 60) | pt 120,80 se (120, 80) | step 100 20 | xl return speed x | yl average speed v]] || The curve stays under 120.
+~check Even at $x = 5940$ the average is $\dfrac{120 \times 5940}{6000} = 118.8$.
+= $x > 0$; $0 < v < 120$; the average never reaches $120$ km/h
+?? limit(120*x/(x+60),x,oo)==120

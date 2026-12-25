@@ -261,3 +261,45 @@ A box is $x$ cm high. Its length and height add to $12$ cm. Its width and height
 ~check The heights $3$ and $4$ give $162$ and $160$, both a little less.
 = $164$ cm$^3$ at $x = 3.39$
 ?? near(N((7-sqrt(13))*(5+sqrt(13))*(2+sqrt(13))),164) and near(7-sqrt(13),3.39)
+@@mcq 19 | Conclusion
+A workshop's weekly profit, in hundreds of dollars, is modeled by $P(x)$, where $x$ is the number of chairs made, in tens, and $0 \le x \le 9$. A GDC shows a maximum at $(6, 25)$. What does this mean?
+
+[[plot 0 10 -12 30 | fn -(x-6)^2(x+3)/4+25 ; 0 9 | pt 6,25 n (6, 25) | step 2 5 | xl x (tens of chairs) | yl P (hundred dollars)]]
+
+* Making $60$ chairs gives the greatest profit, $\$2500$ :: Both numbers are read with their units.
+- Making $6$ chairs gives a profit of $\$25$ :: Check the units. ::: Read the numbers without their units. $x$ is in tens and $P$ is in hundreds.
+- Making $25$ chairs gives the greatest profit, $\$600$ :: The coordinates are swapped. ::: The first coordinate is the number of chairs, not the profit.
+- Every chair earns $\$2500$ :: $2500$ is a total. ::: $P$ is the profit for the whole week, not for one chair.
+~plan A maximum point gives an input and an output. Put each back into the words of the question, with its units.
+>> $x = 6$ means $60$ chairs, and $P = 25$ means $\$2500$ || Convert both coordinates.
+~rule Local and global extrema | the highest point on $0 \le x \le 9$
+~check The graph is lower on both sides of $x = 6$.
+@@frq 19 | On-level | Selling lamps
+A shop can sell $x$ hundred lamps if it sets the price at $75 - x^2$ dollars each. Its costs are $27x + 20$ hundred dollars.
+(a) [3] Show that the profit, in hundreds of dollars, is $P(x) = 48x - x^3 - 20$.
+~plan Profit is money in minus money out. Money in is the number sold times the price.
+>> Revenue $= x(75 - x^2)$ hundred dollars || Multiply the number sold by the price. || M1
+~rule Revenue | $x$ hundred lamps at $75 - x^2$ dollars
+>> $P = x(75 - x^2) - (27x + 20)$ || Subtract the costs. || M1
+>> $P = 48x - x^3 - 20$ || Expand and collect like terms. || A1
+~rule Like terms | $75x - 27x$
+~check At $x = 1$: $100$ lamps at $\$74$ bring $74$ hundred dollars, costs are $47$, and $74 - 47 = 27$.
+= $P(x) = 48x - x^3 - 20$
+?? expand(x*(75-x**2)-(27*x+20))==48*x-x**3-20
+(b) [2] Find the greatest profit and the number of lamps that gives it.
+~plan The greatest profit is the highest point of the profit graph for positive $x$.
+>> G-Solv MAX: $x = 4$, $P = 108$ || Graph the model and find its maximum. || M1
+~rule Local and global extrema | the highest point for $x > 0$
+>> $10\,800$ dollars from selling $400$ lamps || Convert from hundreds. || A1
+>> [[plot 0 8 -40 130 | fn 48x-x^3-20 ; 0 7.4 | pt 4,108 n (4, 108) | pt 0.418,0 nw 0.42 | pt 6.71,0 ne 6.71 | step 1 20 | xl x (hundred lamps) | yl P (hundred dollars)]]
+~check Nearby values give less: $P(3) = 97$ and $P(5) = 95$.
+= $\$10\,800$ from $400$ lamps
+?? solve(diff(48*x-x**3-20,x),x)==[-4,4] and 48*4-64-20==108
+(c) [2] Between which numbers of lamps does the shop make a profit?
+~plan A profit means $P(x) > 0$, so the ends of the range are the zeros of the graph.
+>> G-Solv ROOT: $x = 0.418$ and $x = 6.71$ || Find the positive zeros. || M1
+>> From $42$ to $670$ lamps || Keep whole lamps inside the two zeros. || A1
+~rule Zeros of a function | the zeros of $P$
+~check $P(0.418) \approx 0$ and $P(6.71) \approx 0$, with $P(4) > 0$ between them.
+= From $42$ to $670$ lamps
+?? near([s for s in Poly(48*x-x**3-20,x).nroots() if s>0], [0.418,6.71])

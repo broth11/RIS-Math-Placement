@@ -5,6 +5,7 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', 
 
 /* ---------- courses: the class to enter, and the units its placement test expects ---------- */
 // "only" keeps the skills that one class needs from a unit that several classes share.
+// "borrowed" is a unit from another class's course, taken for one or two skills: it gets this number here and no unit set.
 const COURSES = {
   'math-9-regular': {name: 'Math 9 Regular', based: 'Math 8 Regular', units: ['e1', 'e2', 'e3', 'e4', 'e5', 'e6', 'e7', 'e8', 'e9', 'e10'], first: 11, later: []},
   'math-9-accelerated': {name: 'Math 9 Accelerated', based: 'Math 8 Accelerated', units: ['f1', 'f2', 'f3', 'f4', 'f5', 'f6', 'f7', 'f8', 'f9', 'f10', 'f11'], first: 12, later: []},
@@ -12,8 +13,8 @@ const COURSES = {
     later: ['Calculator Graphs, Regression and Piecewise Functions', 'Univariate Statistics', 'Probability', 'Right Angle Trigonometry']},
   'math-10-accelerated': {name: 'Math 10 Accelerated', based: 'Math 9 Accelerated', units: ['u1', 'u2', 'u3', 'u4'], first: 5,
     later: ['Univariate Statistics', 'Probability', 'Triangle Trigonometry', 'Geometry and 3D Trigonometry']},
-  'ib-mai-hl': {name: 'IB MAI HL', based: 'Math 10 Accelerated', units: ['a1', 'a2', 'a3'], first: 4, only: p => p.mai,
-    note: 'IB MAI HL does not expect every skill in Math 10 Accelerated, so this page lists only the ones that its placement test or the course itself uses.',
+  'ib-mai-hl': {name: 'IB MAI HL', based: 'Math 10 Accelerated', units: ['a1', 'a2', 'a3', 't3'], first: 5, only: (p, unit) => unit === 't3' ? p.n === 11 : p.mai, borrowed: {t3: 4},
+    note: 'IB MAI HL does not expect every skill in Math 10 Accelerated, so this page lists only the ones that its placement test or the course itself uses. Unit 4 is one skill it takes from Math 10 Regular.',
     later: ['Exponential and Logarithmic Functions', 'Trigonometry']},
   'ib-maa-hl': {name: 'IB MAA HL', based: 'Math 10 Accelerated', units: ['a1', 'a2', 'a3'], first: 4,
     later: ['Exponential and Logarithmic Functions', 'Rational Functions', 'Trigonometry']},
@@ -32,10 +33,10 @@ const pagesIn = u => Object.fromEntries(u.pages.map(p => [p.n, p]));
 const views = {};
 function view(c, id) {
   return views[c + id] ||= (() => {
-    const only = COURSES[c].only || (() => true), u = window.UNITS[id];
-    const pages = u.pages.filter(only).map((p, i) => ({...p, no: i + 1})), has = new Set(pages.map(p => p.n));
+    const only = COURSES[c].only || (() => true), u = window.UNITS[id], no = COURSES[c].borrowed?.[id];
+    const pages = u.pages.filter(p => only(p, id)).map((p, i) => ({...p, no: i + 1})), has = new Set(pages.map(p => p.n));
     const keep = L => L.filter(q => q.pages.every(n => has.has(n)));
-    return {...u, pages, set: keep(u.set), setb: u.setb && keep(u.setb), sp: 'set', key: COURSES[c].only ? `${id}@${c}` : id};
+    return {...u, pages, no: no || u.no, set: no ? [] : keep(u.set), setb: no ? undefined : u.setb && keep(u.setb), sp: 'set', key: COURSES[c].only ? `${id}@${c}` : id};
   })();
 }
 // The course and unit being shown, its pages by number, and its test length (one minute a mark).
@@ -451,7 +452,7 @@ function route() {
     use(c, m[1], m[5]);
     const p = PAGE[+m[3]], name = `Unit ${unitNo(U)}`;
     title = p ? p.title.replace(/\$/g, '') : setName();
-    if ((m[3] && !p) || (m[5] === 'setb' && !U.setb)) return location.replace('#' + c);
+    if ((m[3] && !p) || (m[5] && !U.set.length) || (m[5] === 'setb' && !U.setb)) return location.replace('#' + c);
     if (p) {
       const nx = U.pages[p.no], end = nx ? ['Next skill →', to(U, 'p' + nx.n)] : U.set.length ? [`${U.setb ? 'Test A' : `${name} set`} →`, to(U, 'set')] : ['All units →', '#' + c];
       // A skill without a lesson goes straight to its questions.

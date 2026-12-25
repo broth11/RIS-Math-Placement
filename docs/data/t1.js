@@ -7023,360 +7023,601 @@ window.UNITS.t1={
    "mai": false
   },
   {
-   "n": 18,
-   "title": "Polynomial regression",
-   "skills": "1.18",
+   "n": 19,
+   "title": "Model a context and find a maximum",
+   "skills": "1.19",
    "topic": "Modeling",
    "uses": [
-    1,
+    7,
     16
    ],
-   "goal": "Fit a polynomial to data on a GDC and judge the predictions.",
+   "goal": "Write a polynomial model from a description, then use a GDC to find its greatest value.",
    "blocks": [],
    "graphs": {},
    "qs": [
     {
-     "id": "t1-p18-m1",
-     "type": "mcq",
-     "kind": "Key idea",
-     "stem": "Data rises, then falls, then rises again. Which model is the best first try?",
-     "opts": [
-      {
-       "t": "Linear",
-       "fb": "A line never turns.",
-       "ok": false,
-       "y": "A straight line keeps one direction all the way."
-      },
-      {
-       "t": "Constant",
-       "fb": "A constant does not change.",
-       "ok": false,
-       "y": "A constant stays level the whole time."
-      },
-      {
-       "t": "Cubic",
-       "fb": "A cubic can turn twice.",
-       "ok": true
-      },
-      {
-       "t": "Quadratic",
-       "fb": "A parabola turns once.",
-       "ok": false,
-       "y": "A parabola has only one turn."
-      }
-     ],
-     "sol": [
-      {
-       "p": "Count how many times the data changes direction. The model must be able to turn that often."
-      },
-      {
-       "f": "[[plot 0 8 0 10 | dots 1,2 2,5.5 3,6.5 4,5.5 5,4.5 6,5 7,8 | fd 0.15*(x-4.2)^3-1.15*(x-4.2)+5.3]]",
-       "c": "An example of data that rises, falls and rises again."
-      },
-      {
-       "w": "Two turning points",
-       "r": "Count the changes from rising to falling and back.",
-       "rules": [
-        [
-         "Zeros and turns",
-         "degree $n$ allows at most $n$ zeros and $n - 1$ turning points",
-         "$2$ turns need degree at least $3$"
-        ]
-       ],
-       "y": "Each zero uses up one factor of $x$, and a polynomial of degree $n$ has room for only $n$ of them."
-      },
-      {
-       "k": "A parabola could follow the first rise and fall, but not the second rise."
-      }
-     ],
-     "marks": 1
-    },
-    {
-     "id": "t1-p18-m2",
-     "type": "mcq",
-     "kind": "Common mistake",
-     "stem": "A model is fitted to data for $1 \\le x \\le 6$. Which prediction is least reliable?",
-     "opts": [
-      {
-       "t": "At $x = 20$",
-       "fb": "This is extrapolation far outside the data.",
-       "ok": true
-      },
-      {
-       "t": "At $x = 3$",
-       "fb": "This is inside the data.",
-       "ok": false,
-       "y": "This input lies between the smallest and largest data values."
-      },
-      {
-       "t": "At $x = 5.5$",
-       "fb": "This is inside the data.",
-       "ok": false,
-       "y": "This input is still inside the data."
-      },
-      {
-       "t": "At $x = 2$",
-       "fb": "This is inside the data.",
-       "ok": false,
-       "y": "This input is inside the data too."
-      }
-     ],
-     "sol": [
-      {
-       "p": "Compare each input with the range of the data."
-      },
-      {
-       "w": "Interpolation is inside the data; extrapolation is outside",
-       "r": "Sort each prediction into one of the two.",
-       "rules": [
-        [
-         "Interpolation and extrapolation",
-         "inside the data range: interpolation. Outside: extrapolation",
-         "the data runs from $x = 1$ to $x = 6$"
-        ]
-       ],
-       "y": "The data only shows the pattern where it was measured, and nothing promises that it continues."
-      },
-      {
-       "k": "Only one choice lies outside the interval from $1$ to $6$."
-      }
-     ],
-     "marks": 1
-    },
-    {
-     "id": "t1-p18-m3",
+     "id": "t1-p19-m1",
      "type": "mcq",
      "kind": "First step",
-     "stem": "On the Casio fx-CG50, where do you enter paired data for regression?",
+     "stem": "A box has a square base of side $x$ cm and height $h$ cm, where $4x + h = 84$. Which gives its volume $V$ in terms of $x$?\n\n[[solid box 4 4 7 | w x | d x | h h]]",
      "opts": [
       {
-       "t": "In the Graph mode function list",
-       "fb": "That is for equations.",
+       "t": "$V = x^2(84 + 4x)$",
+       "fb": "Check the sign.",
        "ok": false,
-       "y": "That mode takes equations, not raw data."
+       "y": "Moving $4x$ across the equals sign changes its sign."
       },
       {
-       "t": "In the Run-Matrix mode",
-       "fb": "That does calculations.",
-       "ok": false,
-       "y": "That mode does single calculations."
-      },
-      {
-       "t": "In the Table mode",
-       "fb": "That evaluates a function.",
-       "ok": false,
-       "y": "That mode produces values from an equation you already have."
-      },
-      {
-       "t": "In the lists of Statistics mode",
-       "fb": "List 1 holds $x$ and List 2 holds $y$.",
+       "t": "$V = x^2(84 - 4x)$",
+       "fb": "The base area is $x^2$ and the height is $84 - 4x$.",
        "ok": true
+      },
+      {
+       "t": "$V = 4x(84 - 4x)$",
+       "fb": "The base area is not the perimeter.",
+       "ok": false,
+       "y": "$4x$ is the distance around the base. Volume needs its area, $x^2$."
+      },
+      {
+       "t": "$V = x^2(84 - x)$",
+       "fb": "The height uses all of $4x$.",
+       "ok": false,
+       "y": "Took away only one $x$. From $4x + h = 84$, the height is $84 - 4x$."
       }
      ],
      "sol": [
       {
-       "p": "Regression works from pairs of numbers, so ask where the calculator keeps columns of data."
+       "p": "Volume needs the base area and the height. The equation links the height to $x$, so use it to remove $h$."
       },
       {
-       "w": "Statistics, enter List 1 and List 2, CALC, REG, then X^3 or X^2",
-       "r": "Follow the menus, and set up the graph to see the fit."
+       "w": "$h = 84 - 4x$",
+       "r": "Make $h$ the subject."
       },
       {
-       "k": "A fitted curve passing close to the plotted points shows that the lists went in correctly."
+       "w": "$V = x^2 h = x^2(84 - 4x)$",
+       "r": "Put the height into the volume formula.",
+       "rules": [
+        [
+         "Box volume",
+         "$V = \\text{length} \\times \\text{width} \\times \\text{height}$",
+         "length $x$, width $x$, height $84 - 4x$"
+        ]
+       ],
+       "y": "One layer of unit cubes covers the base, and the height counts the layers."
+      },
+      {
+       "k": "At $x = 10$ the height is $44$, and $4(10) + 44 = 84$."
       }
      ],
      "marks": 1
     },
     {
-     "id": "t1-p18-f1",
+     "id": "t1-p19-m2",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "A cylinder has radius $r$ cm and height $h$ cm with $r + h = 12$, so its volume is $V(r) = \\pi r^2(12 - r)$. Which values of $r$ make sense?\n\n[[solid cyl 4 6 | r r | h h]]",
+     "opts": [
+      {
+       "t": "$r < 12$",
+       "fb": "Think about the radius too.",
+       "ok": false,
+       "y": "A radius cannot be zero or negative."
+      },
+      {
+       "t": "$0 < r < 6$",
+       "fb": "The height stays positive beyond $6$.",
+       "ok": false,
+       "y": "Halved the total. Nothing says the radius must be less than the height."
+      },
+      {
+       "t": "$r > 0$",
+       "fb": "Think about the height too.",
+       "ok": false,
+       "y": "Above $12$ the height $12 - r$ is negative."
+      },
+      {
+       "t": "$0 < r < 12$",
+       "fb": "The radius and the height are both positive.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "Every length in the model must be positive, so test both the radius and the height."
+      },
+      {
+       "w": "$r > 0$ and $12 - r > 0$",
+       "r": "Require each length to be positive."
+      },
+      {
+       "w": "$0 < r < 12$",
+       "r": "Put the two conditions together.",
+       "rules": [
+        [
+         "Compound inequality",
+         "AND: both statements are true; OR: at least one is true",
+         "both must be true"
+        ]
+       ],
+       "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
+      },
+      {
+       "k": "At $r = 11$ the height is $1$, a thin but real cylinder. At $r = 13$ it would be $-1$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "t1-p19-m3",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "An open tray holds $V(x) = x^2(9 - x)$ cm$^3$, where $0 < x < 9$. G-Solv MAX shows $X = 6$ and $Y = 108$. What is the greatest volume?\n\n[[plot -1 10 -15 135 | fn x^2(9-x) ; 0 9 | pt 6,108 n (6, 108) | step 3 30]]",
+     "opts": [
+      {
+       "t": "$9$ cm$^3$",
+       "fb": "That is the end of the domain.",
+       "ok": false,
+       "y": "At $x = 9$ the volume is $0$."
+      },
+      {
+       "t": "$6$ cm$^3$",
+       "fb": "That is the input.",
+       "ok": false,
+       "y": "$6$ is the value of $x$ where the maximum happens, not the volume."
+      },
+      {
+       "t": "$108$ cm$^3$",
+       "fb": "$Y$ is the value of $V$.",
+       "ok": true
+      },
+      {
+       "t": "$648$ cm$^3$",
+       "fb": "Nothing needs multiplying.",
+       "ok": false,
+       "y": "Multiplied the two readings. $Y$ is already the volume."
+      }
+     ],
+     "sol": [
+      {
+       "p": "The calculator gives two numbers. Ask which one the model calls $V$."
+      },
+      {
+       "w": "$X = 6$ is the value of $x$, and $Y = 108$ is $V(6)$",
+       "r": "Match each reading to the model."
+      },
+      {
+       "w": "$108$ cm$^3$",
+       "r": "Answer with the volume and its unit.",
+       "rules": [
+        [
+         "Local and global extrema",
+         "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+         "the highest point on $0 < x < 9$"
+        ]
+       ],
+       "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
+      },
+      {
+       "k": "Substituting: $6^2(9 - 6) = 36 \\times 3 = 108$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "t1-p19-m4",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "A cylinder with $r + h = 12$ cm has volume $V(r) = \\pi r^2(12 - r)$. The volume is greatest when $r = 8$. What are the dimensions of the largest cylinder?\n\n[[solid cyl 4 6 | r r | h h]]",
+     "opts": [
+      {
+       "t": "Radius $8$ cm, height $12$ cm",
+       "fb": "$12$ is the total.",
+       "ok": false,
+       "y": "$12$ is the sum of the radius and the height."
+      },
+      {
+       "t": "Radius $8$ cm, height $8$ cm",
+       "fb": "The two must add to $12$.",
+       "ok": false,
+       "y": "These add to $16$, so they break the condition."
+      },
+      {
+       "t": "Radius $4$ cm, height $8$ cm",
+       "fb": "Check which letter is $8$.",
+       "ok": false,
+       "y": "Swapped the two. The model's input is the radius."
+      },
+      {
+       "t": "Radius $8$ cm, height $4$ cm",
+       "fb": "The height is $12 - 8$.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "The model gives one length. The condition that built the model gives the other."
+      },
+      {
+       "w": "$h = 12 - r = 12 - 8 = 4$",
+       "r": "Put the radius back into the condition."
+      },
+      {
+       "k": "Nearby radii give less: $V(7) = 245\\pi$, $V(8) = 256\\pi$ and $V(9) = 243\\pi$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "t1-p19-f1",
      "type": "frq",
      "level": "Basic",
-     "title": "A quadratic model",
-     "stem": "| $x$ ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ |\n| $y$ ¦ $2$ ¦ $7$ ¦ $10$ ¦ $11$ ¦ $10$ |\n\n[[plot 0 7 0 14 | dots 0,2 1,7 2,10 3,11 4,10]]",
+     "title": "A parcel",
+     "stem": "A parcel has two square ends of side $x$ cm and a length of $y$ cm. Its length plus the distance around one end is $150$ cm, so $y + 4x = 150$.\n\n[[solid box 8 3 3 | w y | d x | h x]]",
      "parts": [
       {
        "label": "a",
        "marks": 2,
-       "text": "Find a quadratic regression model.",
+       "text": "Show that the volume is $V = 150x^2 - 4x^3$.",
        "sol": [
         {
-         "p": "The data rises and then starts to fall, which is the shape of a parabola."
+         "p": "The volume uses both $x$ and $y$. The condition lets $y$ be written with $x$."
         },
         {
-         "w": "Enter the lists, then choose REG, X^2",
-         "r": "Use quadratic regression.",
+         "w": "$y = 150 - 4x$",
+         "r": "Make $y$ the subject.",
          "m": "M1"
         },
         {
-         "w": "$y = -x^2 + 6x + 2$",
-         "r": "Read $a = -1$, $b = 6$ and $c = 2$ from the screen.",
-         "m": "A1"
-        },
-        {
-         "k": "The model gives $7$ at $x = 1$ and $11$ at $x = 3$, as in the table."
-        }
-       ],
-       "ans": "$y = -x^2 + 6x + 2$"
-      },
-      {
-       "label": "b",
-       "marks": 2,
-       "text": "Predict $y$ when $x = 2.5$.",
-       "sol": [
-        {
-         "p": "Once the model is known, predicting is substitution. Note that $2.5$ lies inside the data."
-        },
-        {
-         "w": "$y = -(2.5)^2 + 6(2.5) + 2$",
-         "r": "Substitute into the model.",
-         "m": "M1"
-        },
-        {
-         "w": "$y = 10.75$",
-         "r": "Work it out.",
+         "w": "$V = x^2 y = x^2(150 - 4x)$",
+         "r": "Multiply the area of an end by the length.",
          "m": "A1",
          "rules": [
           [
-           "Interpolation and extrapolation",
-           "inside the data range: interpolation. Outside: extrapolation",
-           "$2.5$ is between $0$ and $4$"
+           "Box volume",
+           "$V = \\text{length} \\times \\text{width} \\times \\text{height}$",
+           "length $y$, width $x$, height $x$"
           ]
          ],
-         "y": "The data only shows the pattern where it was measured, and nothing promises that it continues."
+         "y": "One layer of unit cubes covers the base, and the height counts the layers."
         },
         {
-         "f": "[[plot 0 7 0 14 | fn -x^2+6x+2 | dots 0,2 1,7 2,10 3,11 4,10 | pt 2.5,10.75 nw (2.5, 10.75)]]",
+         "w": "$V = 150x^2 - 4x^3$",
+         "r": "Expand the bracket.",
+         "m": "AG",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           ""
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+        },
+        {
+         "k": "At $x = 10$: $y = 110$, so $V = 100 \\times 110 = 11000$, and $15000 - 4000 = 11000$."
+        }
+       ],
+       "ans": "$V = 150x^2 - 4x^3$"
+      },
+      {
+       "label": "b",
+       "marks": 1,
+       "text": "State the possible values of $x$.",
+       "sol": [
+        {
+         "p": "Both lengths must be positive."
+        },
+        {
+         "w": "$0 < x < 37.5$",
+         "r": "Require $x > 0$ and $150 - 4x > 0$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Compound inequality",
+           "AND: both statements are true; OR: at least one is true",
+           "both must be true"
+          ]
+         ],
+         "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
+        },
+        {
+         "k": "At $x = 37.5$ the length is $0$, so the parcel has no volume."
+        }
+       ],
+       "ans": "$0 < x < 37.5$"
+      },
+      {
+       "label": "c",
+       "marks": 2,
+       "text": "Find the greatest volume and the dimensions that give it.",
+       "sol": [
+        {
+         "p": "The greatest volume is the highest point of the graph of $V$ on the values in part (b)."
+        },
+        {
+         "w": "G-Solv MAX on $y = 150x^2 - 4x^3$: $x = 25$",
+         "r": "Graph from $0$ to $37.5$ and find the highest point.",
+         "m": "M1",
+         "rules": [
+          [
+           "Local and global extrema",
+           "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+           "the highest point on $0 < x < 37.5$"
+          ]
+         ],
+         "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
+        },
+        {
+         "w": "$V = 31\\,250$ cm$^3$, with sides $25$ cm, $25$ cm and length $50$ cm",
+         "r": "Read $V$, then use $y = 150 - 4(25)$.",
+         "m": "A1"
+        },
+        {
+         "f": "[[plot 0 42 0 36000 | fn 150x^2-4x^3 ; 0 37.5 | pt 25,31250 n (25, 31250) | step 10 10000 | xl x (cm) | yl volume (cm³)]]",
          "c": ""
         },
         {
-         "k": "The table gives $10$ at $x = 2$ and $11$ at $x = 3$, and $10.75$ lies between them."
+         "k": "Nearby sides give less: $V(24) = 31104$ and $V(26) = 31096$."
         }
        ],
-       "ans": "$10.75$"
+       "ans": "$31\\,250$ cm$^3$; $25$ by $25$ by $50$ cm"
       }
      ],
-     "marks": 4
+     "marks": 5
     },
     {
-     "id": "t1-p18-f2",
+     "id": "t1-p19-f2",
      "type": "frq",
      "level": "On-level",
-     "title": "A cubic model",
-     "stem": "| $t$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$ |\n| $h$ ¦ $6$ ¦ $11$ ¦ $12$ ¦ $15$ ¦ $26$ |\n\n[[plot 0 9 0 30 | dots 1,6 2,11 3,12 4,15 5,26 | xl t | yl h]]",
+     "title": "An open box",
+     "stem": "A box with a square base and no lid is made from $300$ cm$^2$ of card. Its base has side $x$ cm and its height is $h$ cm.\n\n[[solid box 5 5 3 | w x | d x | h h]]",
      "parts": [
       {
        "label": "a",
        "marks": 2,
-       "text": "Find a cubic regression model for $h$.",
+       "text": "Express $h$ in terms of $x$.",
        "sol": [
         {
-         "p": "The data rises, almost levels off, then rises steeply, which a cubic can follow."
+         "p": "The card is the base and four sides, so their areas add to $300$."
         },
         {
-         "w": "REG, X^3 with the two lists",
-         "r": "Use cubic regression.",
-         "m": "M1"
+         "w": "$x^2 + 4xh = 300$",
+         "r": "Add the area of the base and the four sides.",
+         "m": "M1",
+         "rules": [
+          [
+           "Area of a rectangle",
+           "$A = lw$",
+           "the base is $x$ by $x$, and each side is $x$ by $h$"
+          ]
+         ],
+         "y": "The unit squares fit in $w$ rows of $l$ squares each."
         },
         {
-         "w": "$h = t^3 - 8t^2 + 22t - 9$",
-         "r": "Read $a$, $b$, $c$ and $d$ from the screen.",
+         "w": "$h = \\dfrac{300 - x^2}{4x}$",
+         "r": "Subtract $x^2$, then divide by $4x$.",
          "m": "A1"
         },
         {
-         "k": "At $t = 5$ the model gives $125 - 200 + 110 - 9 = 26$, the last data value."
+         "k": "With $x = 10$ this gives $h = 5$, and $100 + 4(10)(5) = 300$."
         }
        ],
-       "ans": "$h = t^3 - 8t^2 + 22t - 9$"
+       "ans": "$h = \\dfrac{300 - x^2}{4x}$"
       },
       {
        "label": "b",
        "marks": 2,
-       "text": "Use the model to predict $h$ at $t = 8$, and comment on reliability.",
+       "text": "Write the volume $V$ as a polynomial in $x$, and state the possible values of $x$.",
        "sol": [
         {
-         "p": "Substitute, then ask whether $t = 8$ is a value the data can speak for."
+         "p": "Substitute the height from part (a), and one $x$ cancels to leave a polynomial."
         },
         {
-         "w": "$h = 512 - 512 + 176 - 9 = 167$",
-         "r": "Substitute $t = 8$.",
-         "m": "A1"
-        },
-        {
-         "w": "Unreliable, because $8$ is outside the data range $1$ to $5$",
-         "r": "Compare the input with the data.",
-         "m": "R1",
+         "w": "$V = x^2 \\cdot \\dfrac{300 - x^2}{4x} = 75x - \\dfrac{x^3}{4}$",
+         "r": "Put $h$ into $V = x^2 h$ and cancel one $x$.",
+         "m": "A1",
          "rules": [
           [
-           "Interpolation and extrapolation",
-           "inside the data range: interpolation. Outside: extrapolation",
-           "$t = 8$ is beyond $t = 5$"
+           "Box volume",
+           "$V = \\text{length} \\times \\text{width} \\times \\text{height}$",
+           "length $x$, width $x$, height $h$"
           ]
          ],
-         "y": "The data only shows the pattern where it was measured, and nothing promises that it continues."
+         "y": "One layer of unit cubes covers the base, and the height counts the layers."
         },
         {
-         "f": "[[plot 0 9 0 180 | fn x^3-8x^2+22x-9 ; 1 8.2 | dots 1,6 2,11 3,12 4,15 5,26 | pt 8,167 w (8, 167) | xl t | yl h]]",
-         "c": "The prediction at t = 8 is far outside the data."
+         "w": "$0 < x < \\sqrt{300}$",
+         "r": "Require $x > 0$ and $300 - x^2 > 0$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Compound inequality",
+           "AND: both statements are true; OR: at least one is true",
+           "both must be true"
+          ]
+         ],
+         "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
         },
         {
-         "k": "The data never grew by more than $11$ per step, yet this jumps to $167$, a warning sign."
+         "k": "At $x = 10$: $75(10) - 250 = 500$, and the box $10$ by $10$ by $5$ holds $500$."
         }
        ],
-       "ans": "$167$, unreliable"
-      }
-     ],
-     "marks": 4
-    },
-    {
-     "id": "t1-p18-f3",
-     "type": "frq",
-     "level": "Advanced",
-     "title": "Choose the model",
-     "stem": "| $x$ ¦ $-2$ ¦ $-1$ ¦ $0$ ¦ $1$ ¦ $2$ |\n| $y$ ¦ $-1$ ¦ $3$ ¦ $1$ ¦ $-1$ ¦ $3$ |\n\n[[plot -3 3 -5 5 | grid | dots -2,-1 -1,3 0,1 1,-1 2,3]]",
-     "parts": [
+       "ans": "$V = 75x - \\dfrac{x^3}{4}$, $0 < x < 17.3$"
+      },
       {
-       "label": "a",
+       "label": "c",
        "marks": 3,
-       "text": "Explain why a cubic is a sensible model, then find it.",
+       "text": "Find the greatest volume and the height of that box.",
        "sol": [
         {
-         "p": "Read the pattern of the $y$ values. How many times does it change direction?"
+         "p": "Graph the model on its domain and read the highest point."
         },
         {
-         "w": "The values rise, fall, then rise, so there are two turns",
-         "r": "Look at the pattern in $y$.",
-         "m": "R1",
-         "rules": [
-          [
-           "Zeros and turns",
-           "degree $n$ allows at most $n$ zeros and $n - 1$ turning points",
-           "$2$ turns need degree $3$ or more"
-          ]
-         ],
-         "y": "Each zero uses up one factor of $x$, and a polynomial of degree $n$ has room for only $n$ of them."
-        },
-        {
-         "w": "Cubic regression with the two lists",
-         "r": "Use REG, X^3.",
+         "w": "Graph $y = 75x - \\dfrac{x^3}{4}$ for $0 < x < 17.3$",
+         "r": "Enter the model and set the window.",
          "m": "M1"
         },
         {
-         "w": "$y = x^3 - 3x + 1$",
-         "r": "Read the coefficients.",
+         "w": "$x = 10$, $V = 500$ cm$^3$",
+         "r": "Use G-Solv MAX.",
+         "m": "A1",
+         "rules": [
+          [
+           "Local and global extrema",
+           "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+           "the highest point on the domain"
+          ]
+         ],
+         "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
+        },
+        {
+         "w": "$h = \\dfrac{300 - 100}{40} = 5$ cm",
+         "r": "Put $x = 10$ into the height from part (a).",
          "m": "A1"
         },
         {
-         "f": "[[plot -3 3 -5 5 | fn x^3-3x+1 | grid | dots -2,-1 -1,3 0,1 1,-1 2,3]]",
+         "f": "[[plot 0 20 0 600 | fn 75x-x^3/4 ; 0 17.32 | pt 10,500 n (10, 500) | step 5 100 | xl x (cm) | yl volume (cm³)]]",
          "c": ""
         },
         {
-         "k": "It reproduces each column; for instance $x = -2$ gives $-8 + 6 + 1 = -1$."
+         "k": "Nearby sides give less: $V(9) = 492.75$ and $V(11) = 492.25$."
         }
        ],
-       "ans": "$y = x^3 - 3x + 1$"
+       "ans": "$500$ cm$^3$, height $5$ cm"
       }
      ],
-     "marks": 3
+     "marks": 7
+    },
+    {
+     "id": "t1-p19-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "A cone",
+     "stem": "A cone has a slant height of $9$ cm, radius $r$ cm and height $h$ cm.\n\n[[solid cone 4 5 | r r | h h | s 9 cm]]",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Show that its volume is $V = \\dfrac{\\pi}{3}\\left(81h - h^3\\right)$.",
+       "sol": [
+        {
+         "p": "The radius, height and slant height make a right triangle, so $r^2$ can be written with $h$."
+        },
+        {
+         "w": "$r^2 = 81 - h^2$",
+         "r": "Use the right triangle inside the cone.",
+         "m": "M1",
+         "rules": [
+          [
+           "Pythagorean theorem",
+           "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+           "the legs are $r$ and $h$, and $c = 9$"
+          ]
+         ],
+         "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
+        },
+        {
+         "w": "$V = \\dfrac13 \\pi (81 - h^2) h = \\dfrac{\\pi}{3}(81h - h^3)$",
+         "r": "Put $r^2$ into the cone formula and expand.",
+         "m": "A1",
+         "rules": [
+          [
+           "Cone volume",
+           "$V = \\dfrac13 \\pi r^2 h$",
+           "$r^2 = 81 - h^2$"
+          ]
+         ],
+         "y": "Three full cones of water exactly fill the cylinder with the same base and height."
+        },
+        {
+         "k": "At $h = 0$ and at $h = 9$ the volume is $0$, as a flat or closed cone should be."
+        }
+       ],
+       "ans": "AG"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Find the greatest volume, and the radius of that cone.",
+       "sol": [
+        {
+         "p": "$V$ is a cubic in $h$. Its highest point for $0 < h < 9$ is the largest cone."
+        },
+        {
+         "w": "Graph $y = \\dfrac{\\pi}{3}(81x - x^3)$ for $0 < x < 9$",
+         "r": "Use $x$ for $h$ on the calculator.",
+         "m": "M1"
+        },
+        {
+         "w": "$h = 5.196 \\ldots$, $V = 294$ cm$^3$",
+         "r": "Use G-Solv MAX.",
+         "m": "A1",
+         "rules": [
+          [
+           "Local and global extrema",
+           "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+           "the highest point on $0 < h < 9$"
+          ]
+         ],
+         "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
+        },
+        {
+         "w": "$r = \\sqrt{81 - 5.196^2} = 7.35$ cm",
+         "r": "Find the radius from the right triangle.",
+         "m": "A1",
+         "rules": [
+          [
+           "Pythagorean theorem",
+           "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+           "$c = 9$ and one leg is $5.196$"
+          ]
+         ],
+         "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
+        },
+        {
+         "f": "[[plot 0 10 0 340 | fn (3.14159/3)(81x-x^3) ; 0 9 | ha 200 | pt 5.196,293.8 n (5.20, 294) | step 2 50 | xl h (cm) | yl volume (cm³)]]",
+         "c": ""
+        },
+        {
+         "k": "Nearby heights give less: $V(5) \\approx 293$ and $V(5.4) \\approx 293$."
+        }
+       ],
+       "ans": "$294$ cm$^3$, radius $7.35$ cm"
+      },
+      {
+       "label": "c",
+       "marks": 3,
+       "text": "Find the heights that give a volume of $200$ cm$^3$.",
+       "sol": [
+        {
+         "p": "The volume is known this time, so look for where the graph of $V$ meets the line $y = 200$."
+        },
+        {
+         "w": "$y_1 = \\dfrac{\\pi}{3}(81x - x^3)$ and $y_2 = 200$",
+         "r": "Graph both on $0 < x < 9$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           ""
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
+        },
+        {
+         "w": "G-Solv INTSECT: $h = 2.57$ and $h = 7.44$",
+         "r": "Read both intersections.",
+         "m": "A1A1"
+        },
+        {
+         "k": "At $h = 2.57$: $81(2.57) - 2.57^3 \\approx 191.2$, and $\\dfrac{\\pi}{3} \\times 191.2 \\approx 200$."
+        }
+       ],
+       "ans": "$2.57$ cm or $7.44$ cm"
+      }
+     ],
+     "marks": 8
     }
    ],
    "calc": true,
@@ -7804,6 +8045,66 @@ window.UNITS.t1={
     17
    ],
    "calc": false
+  },
+  {
+   "id": "t1-a-s-m8",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "A cylinder of radius $r$ cm and height $h$ cm satisfies $2r + h = 20$. Which gives its volume in terms of $r$?\n\n[[solid cyl 4 6 | r r | h h]]",
+   "opts": [
+    {
+     "t": "$V = \\pi r^2(10 - r)$",
+     "fb": "The height was not divided.",
+     "ok": false,
+     "y": "Halved the whole equation and used $10 - r$ as the height. The height is $h$, not $\\dfrac h2$."
+    },
+    {
+     "t": "$V = \\pi r^2(20 - 2r)$",
+     "fb": "Replace $h$ with $20 - 2r$.",
+     "ok": true
+    },
+    {
+     "t": "$V = \\pi r^2(20 - r)$",
+     "fb": "Check the rearranging.",
+     "ok": false,
+     "y": "Lost the $2$. From $2r + h = 20$, the height is $20 - 2r$."
+    },
+    {
+     "t": "$V = 2\\pi r(20 - 2r)$",
+     "fb": "That is a surface.",
+     "ok": false,
+     "y": "$2\\pi r h$ is the area of the curved side, not the volume."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The volume formula has two letters. The equation given is the way to remove one of them."
+    },
+    {
+     "w": "$h = 20 - 2r$",
+     "r": "Make $h$ the subject."
+    },
+    {
+     "w": "$V = \\pi r^2 h = \\pi r^2(20 - 2r)$",
+     "r": "Put it into the cylinder formula.",
+     "rules": [
+      [
+       "Cylinder volume",
+       "$V = \\pi r^2 h$",
+       "the height is $20 - 2r$"
+      ]
+     ],
+     "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
+    },
+    {
+     "k": "At $r = 5$ the height is $10$, and $2(5) + 10 = 20$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    19
+   ],
+   "calc": true
   },
   {
    "id": "t1-a-s-f1",
@@ -8287,6 +8588,133 @@ window.UNITS.t1={
     15
    ],
    "calc": false
+  },
+  {
+   "id": "t1-a-s-f10",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A wire frame",
+   "stem": "A rectangular box frame is made from $240$ cm of wire, one length of wire for each edge. The box is twice as long as it is wide. Its width is $x$ cm and its height is $h$ cm.\n\n[[solid box 8 4 5 | w 2x | d x | h h]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Show that the volume of the box is $V = 120x^2 - 6x^3$.",
+     "sol": [
+      {
+       "p": "A box has four edges in each of three directions. Their total is the wire, which links $h$ to $x$."
+      },
+      {
+       "w": "$4(2x) + 4x + 4h = 240$",
+       "r": "Add the twelve edges.",
+       "m": "M1"
+      },
+      {
+       "w": "$h = 60 - 3x$",
+       "r": "Make $h$ the subject.",
+       "m": "A1"
+      },
+      {
+       "w": "$V = 2x \\cdot x \\cdot (60 - 3x)$",
+       "r": "Multiply length, width and height.",
+       "m": "A1",
+       "rules": [
+        [
+         "Box volume",
+         "$V = \\text{length} \\times \\text{width} \\times \\text{height}$",
+         "length $2x$, width $x$, height $60 - 3x$"
+        ]
+       ],
+       "y": "One layer of unit cubes covers the base, and the height counts the layers."
+      },
+      {
+       "w": "$V = 120x^2 - 6x^3$",
+       "r": "Expand the bracket.",
+       "m": "AG",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         ""
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "k": "At $x = 10$ the box is $20$ by $10$ by $30$, so $V = 6000 = 12000 - 6000$."
+      }
+     ],
+     "ans": "$V = 120x^2 - 6x^3$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "State the possible values of $x$.",
+     "sol": [
+      {
+       "p": "Width and height must both be positive."
+      },
+      {
+       "w": "$0 < x < 20$",
+       "r": "Require $x > 0$ and $60 - 3x > 0$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Compound inequality",
+         "AND: both statements are true; OR: at least one is true",
+         "both must be true"
+        ]
+       ],
+       "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
+      },
+      {
+       "k": "At $x = 20$ the height is $0$."
+      }
+     ],
+     "ans": "$0 < x < 20$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Find the greatest volume, to $3$ significant figures, and the width that gives it.",
+     "sol": [
+      {
+       "p": "Graph the cubic on the values from part (b) and read its highest point."
+      },
+      {
+       "w": "G-Solv MAX on $y = 120x^2 - 6x^3$ for $0 < x < 20$",
+       "r": "Use the model from part (a).",
+       "m": "M1"
+      },
+      {
+       "w": "$V = 7110$ cm$^3$ at $x = 13.3$",
+       "r": "Read the maximum and round.",
+       "m": "A1",
+       "rules": [
+        [
+         "Local and global extrema",
+         "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+         "the highest point on $0 < x < 20$"
+        ]
+       ],
+       "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
+      },
+      {
+       "f": "[[plot 0 23 0 8200 | fn 120x^2-6x^3 ; 0 20 | pt 13.333,7111 n (13.3, 7110) | step 5 2000 | xl width x (cm) | yl volume (cm³)]]",
+       "c": ""
+      },
+      {
+       "k": "Nearby widths give less: $V(13) = 7098$ and $V(14) = 7056$."
+      }
+     ],
+     "ans": "$7110$ cm$^3$ when $x = 13.3$"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    19
+   ],
+   "calc": true
   },
   {
    "id": "t1-a-s-f8",
@@ -9009,6 +9437,62 @@ window.UNITS.t1={
    "calc": false
   },
   {
+   "id": "t1-b-s-m8",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "A workshop's weekly profit, in hundreds of dollars, is modeled by $P(x)$, where $x$ is the number of chairs made, in tens, and $0 \\le x \\le 9$. A GDC shows a maximum at $(6, 25)$. What does this mean?\n\n[[plot 0 10 -12 30 | fn -(x-6)^2(x+3)/4+25 ; 0 9 | pt 6,25 n (6, 25) | step 2 5 | xl x (tens of chairs) | yl P (hundred dollars)]]",
+   "opts": [
+    {
+     "t": "Making $60$ chairs gives the greatest profit, $\\$2500$",
+     "fb": "Both numbers are read with their units.",
+     "ok": true
+    },
+    {
+     "t": "Making $6$ chairs gives a profit of $\\$25$",
+     "fb": "Check the units.",
+     "ok": false,
+     "y": "Read the numbers without their units. $x$ is in tens and $P$ is in hundreds."
+    },
+    {
+     "t": "Every chair earns $\\$2500$",
+     "fb": "$2500$ is a total.",
+     "ok": false,
+     "y": "$P$ is the profit for the whole week, not for one chair."
+    },
+    {
+     "t": "Making $25$ chairs gives the greatest profit, $\\$600$",
+     "fb": "The coordinates are swapped.",
+     "ok": false,
+     "y": "The first coordinate is the number of chairs, not the profit."
+    }
+   ],
+   "sol": [
+    {
+     "p": "A maximum point gives an input and an output. Put each back into the words of the question, with its units."
+    },
+    {
+     "w": "$x = 6$ means $60$ chairs, and $P = 25$ means $\\$2500$",
+     "r": "Convert both coordinates.",
+     "rules": [
+      [
+       "Local and global extrema",
+       "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+       "the highest point on $0 \\le x \\le 9$"
+      ]
+     ],
+     "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
+    },
+    {
+     "k": "The graph is lower on both sides of $x = 6$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    19
+   ],
+   "calc": true
+  },
+  {
    "id": "t1-b-s-f1",
    "type": "frq",
    "level": "On-level",
@@ -9507,6 +9991,133 @@ window.UNITS.t1={
     15
    ],
    "calc": false
+  },
+  {
+   "id": "t1-b-s-f10",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Selling lamps",
+   "stem": "A shop can sell $x$ hundred lamps if it sets the price at $75 - x^2$ dollars each. Its costs are $27x + 20$ hundred dollars.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Show that the profit, in hundreds of dollars, is $P(x) = 48x - x^3 - 20$.",
+     "sol": [
+      {
+       "p": "Profit is money in minus money out. Money in is the number sold times the price."
+      },
+      {
+       "w": "Revenue $= x(75 - x^2)$ hundred dollars",
+       "r": "Multiply the number sold by the price.",
+       "m": "M1",
+       "rules": [
+        [
+         "Revenue",
+         "revenue $=$ price $\\times$ number sold",
+         "$x$ hundred lamps at $75 - x^2$ dollars"
+        ]
+       ],
+       "y": "Every item sold brings in the price once."
+      },
+      {
+       "w": "$P = x(75 - x^2) - (27x + 20)$",
+       "r": "Subtract the costs.",
+       "m": "M1"
+      },
+      {
+       "w": "$P = 48x - x^3 - 20$",
+       "r": "Expand and collect like terms.",
+       "m": "A1",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$75x - 27x$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "k": "At $x = 1$: $100$ lamps at $\\$74$ bring $74$ hundred dollars, costs are $47$, and $74 - 47 = 27$."
+      }
+     ],
+     "ans": "$P(x) = 48x - x^3 - 20$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the greatest profit and the number of lamps that gives it.",
+     "sol": [
+      {
+       "p": "The greatest profit is the highest point of the profit graph for positive $x$."
+      },
+      {
+       "w": "G-Solv MAX: $x = 4$, $P = 108$",
+       "r": "Graph the model and find its maximum.",
+       "m": "M1",
+       "rules": [
+        [
+         "Local and global extrema",
+         "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+         "the highest point for $x > 0$"
+        ]
+       ],
+       "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
+      },
+      {
+       "w": "$10\\,800$ dollars from selling $400$ lamps",
+       "r": "Convert from hundreds.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot 0 8 -40 130 | fn 48x-x^3-20 ; 0 7.4 | pt 4,108 n (4, 108) | pt 0.418,0 nw 0.42 | pt 6.71,0 ne 6.71 | step 1 20 | xl x (hundred lamps) | yl P (hundred dollars)]]",
+       "c": ""
+      },
+      {
+       "k": "Nearby values give less: $P(3) = 97$ and $P(5) = 95$."
+      }
+     ],
+     "ans": "$\\$10\\,800$ from $400$ lamps"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Between which numbers of lamps does the shop make a profit?",
+     "sol": [
+      {
+       "p": "A profit means $P(x) > 0$, so the ends of the range are the zeros of the graph."
+      },
+      {
+       "w": "G-Solv ROOT: $x = 0.418$ and $x = 6.71$",
+       "r": "Find the positive zeros.",
+       "m": "M1"
+      },
+      {
+       "w": "From $42$ to $670$ lamps",
+       "r": "Keep whole lamps inside the two zeros.",
+       "m": "A1",
+       "rules": [
+        [
+         "Zeros of a function",
+         "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+         "the zeros of $P$"
+        ]
+       ],
+       "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
+      },
+      {
+       "k": "$P(0.418) \\approx 0$ and $P(6.71) \\approx 0$, with $P(4) > 0$ between them."
+      }
+     ],
+     "ans": "From $42$ to $670$ lamps"
+    }
+   ],
+   "marks": 7,
+   "pages": [
+    19
+   ],
+   "calc": true
   },
   {
    "id": "t1-b-s-f8",

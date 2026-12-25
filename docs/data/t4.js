@@ -5,6 +5,532 @@ window.UNITS.t4={
  "title": "Right Angle Trigonometry",
  "pages": [
   {
+   "n": 10,
+   "title": "Converse of Pythagoras: acute, right or obtuse",
+   "skills": "4.10",
+   "topic": "Triangles",
+   "uses": [],
+   "goal": "Use three side lengths to decide whether a triangle exists, and whether it is acute, right or obtuse.",
+   "blocks": [],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "t4-p10-m1",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "A triangle has sides $8$, $15$ and $17$. What do you compare to decide whether it has a right angle?",
+     "opts": [
+      {
+       "t": "$8^2$ with $15^2 + 17^2$",
+       "fb": "Which side is longest?",
+       "ok": false,
+       "y": "The side on its own must be the longest, which is $17$."
+      },
+      {
+       "t": "$17$ with $8 + 15$",
+       "fb": "That tests whether there is a triangle.",
+       "ok": false,
+       "y": "Adding the lengths themselves tests whether the sides can meet, not the angle."
+      },
+      {
+       "t": "$17^2$ with $(8 + 15)^2$",
+       "fb": "Square each side separately.",
+       "ok": false,
+       "y": "Added before squaring. The test adds the two squares."
+      },
+      {
+       "t": "$17^2$ with $8^2 + 15^2$",
+       "fb": "The longest side goes on its own.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "Only the longest side can face a right angle. Compare its square with the other two squares."
+      },
+      {
+       "w": "$17^2 = 289$ and $8^2 + 15^2 = 289$",
+       "r": "Square the longest side and add the squares of the others.",
+       "rules": [
+        [
+         "Pythagorean converse",
+         "if $a^2 + b^2 = c^2$ for the longest side $c$, the triangle has a right angle",
+         "$a = 8$, $b = 15$, $c = 17$"
+        ]
+       ],
+       "y": "Only a right angle makes the squares balance. A wider angle makes $c^2$ too big and a sharper one too small."
+      },
+      {
+       "k": "The two totals match, so the angle facing $17$ is $90^\\circ$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "t4-p10-m2",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "The longest side of a triangle is $c$ and the others are $a$ and $b$. If $c^2 > a^2 + b^2$, the triangle is",
+     "opts": [
+      {
+       "t": "right",
+       "fb": "That needs equal totals.",
+       "ok": false,
+       "y": "A right triangle has $c^2 = a^2 + b^2$ exactly."
+      },
+      {
+       "t": "acute",
+       "fb": "An acute triangle has a shorter $c$.",
+       "ok": false,
+       "y": "Acute needs $c^2 < a^2 + b^2$."
+      },
+      {
+       "t": "obtuse",
+       "fb": "The side $c$ is longer than a right angle would make it.",
+       "ok": true
+      },
+      {
+       "t": "impossible",
+       "fb": "Many triangles do this.",
+       "ok": false,
+       "y": "The sides still make a triangle if $a + b > c$."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Picture the right triangle first, then ask what making $c$ longer does to the angle facing it."
+      },
+      {
+       "f": "[[geo auto | poly 0,0 6,0 0,4 | rt 0,0 6,0 0,4 | dash 0,0 -2.5,3.12 | dash -2.5,3.12 6,0 | name 3,-0.8 a | name -0.8,2 b]]",
+       "c": "Opening the angle past 90° pushes the far end away, so the third side grows."
+      },
+      {
+       "w": "A longer $c$ means an angle larger than $90^\\circ$",
+       "r": "Compare with the right triangle.",
+       "rules": [
+        [
+         "Acute and obtuse test",
+         "with longest side $c$: $c^2 < a^2 + b^2$ is acute and $c^2 > a^2 + b^2$ is obtuse",
+         "$c^2 > a^2 + b^2$"
+        ]
+       ],
+       "y": "Opening the angle facing $c$ past $90^\\circ$ pushes its ends apart, so $c$ grows longer than in the right triangle. Closing it makes $c$ shorter."
+      },
+      {
+       "k": "Sides $2$, $2$, $3$: $9 > 8$, and the top angle is about $97^\\circ$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "t4-p10-m3",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "For sides $13$, $5$ and $12$, a student finds $5^2 = 25$ and $12^2 + 13^2 = 313$ and writes \"not a right triangle\". What went wrong?",
+     "opts": [
+      {
+       "t": "The squares should not be added",
+       "fb": "Adding squares is right.",
+       "ok": false,
+       "y": "The test does add two squares. The wrong pair was added."
+      },
+      {
+       "t": "The sides should not be squared",
+       "fb": "The test uses squares.",
+       "ok": false,
+       "y": "Without squares the test says nothing about the angle."
+      },
+      {
+       "t": "The longest side, $13$, must be the one on its own",
+       "fb": "$5^2 + 12^2 = 13^2$.",
+       "ok": true
+      },
+      {
+       "t": "Nothing is wrong",
+       "fb": "Try the other order.",
+       "ok": false,
+       "y": "$25 + 144 = 169 = 13^2$, so there is a right angle."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Check which side the student treated as $c$."
+      },
+      {
+       "w": "$5^2 + 12^2 = 169 = 13^2$",
+       "r": "Put the longest side alone and add the other two squares.",
+       "rules": [
+        [
+         "Pythagorean converse",
+         "if $a^2 + b^2 = c^2$ for the longest side $c$, the triangle has a right angle",
+         "$a = 5$, $b = 12$, $c = 13$"
+        ]
+       ],
+       "y": "Only a right angle makes the squares balance. A wider angle makes $c^2$ too big and a sharper one too small."
+      },
+      {
+       "k": "$5$, $12$, $13$ is a right triangle."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "t4-p10-m4",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "Which is true about lengths $4$, $5$ and $10$?",
+     "opts": [
+      {
+       "t": "They make an acute triangle",
+       "fb": "Check that they meet first.",
+       "ok": false,
+       "y": "$4 + 5 = 9$, which is shorter than $10$."
+      },
+      {
+       "t": "They do not make a triangle",
+       "fb": "$4 + 5$ is less than $10$.",
+       "ok": true
+      },
+      {
+       "t": "They make a right triangle",
+       "fb": "$16 + 25$ is not $100$.",
+       "ok": false,
+       "y": "$16 + 25 = 41$, not $100$, and the sides do not meet."
+      },
+      {
+       "t": "They make an obtuse triangle",
+       "fb": "Check that they meet first.",
+       "ok": false,
+       "y": "$100 > 41$, but the short sides cannot even reach each other."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Before testing the angle, test that the three lengths can close up."
+      },
+      {
+       "f": "[[geo auto | seg 0,0 10,0 | seg 0,0 3.2,2.4 | seg 10,0 5.6,2.375 | name 5,-0.9 10 | name 0.9,1.8 4 | name 8.6,2 5]]",
+       "c": "The two shorter sides cannot meet across the longest one."
+      },
+      {
+       "w": "$4 + 5 = 9 < 10$",
+       "r": "Add the two shorter lengths and compare with the longest.",
+       "rules": [
+        [
+         "Triangle inequality",
+         "three lengths make a triangle only when the two shorter ones add to more than the longest",
+         "$4 + 5 < 10$"
+        ]
+       ],
+       "y": "If they add to less, the two shorter sides cannot reach each other across the longest one."
+      },
+      {
+       "k": "Laid end to end along the $10$, the two short pieces leave a gap of $1$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "t4-p10-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Two triples",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Is a triangle with sides $20$, $21$ and $29$ a right triangle? Justify your answer.",
+       "sol": [
+        {
+         "p": "Compare the square of the longest side with the sum of the other two squares."
+        },
+        {
+         "w": "$20^2 + 21^2 = 400 + 441 = 841$",
+         "r": "Add the squares of the two shorter sides.",
+         "m": "M1"
+        },
+        {
+         "w": "$29^2 = 841$, so it is a right triangle",
+         "r": "Compare with the longest side squared.",
+         "m": "R1",
+         "rules": [
+          [
+           "Pythagorean converse",
+           "if $a^2 + b^2 = c^2$ for the longest side $c$, the triangle has a right angle",
+           "$c = 29$"
+          ]
+         ],
+         "y": "Only a right angle makes the squares balance. A wider angle makes $c^2$ too big and a sharper one too small."
+        },
+        {
+         "k": "As a difference of squares, $(29 - 21)(29 + 21) = 400$, which is $20^2$."
+        }
+       ],
+       "ans": "Yes, it is right"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Classify the triangle with sides $7$, $8$ and $12$ as acute, right or obtuse.",
+       "sol": [
+        {
+         "p": "The same comparison tells which kind it is, by which total is larger."
+        },
+        {
+         "w": "$12^2 = 144$ and $7^2 + 8^2 = 113$",
+         "r": "Square the longest side, and add the other squares.",
+         "m": "M1"
+        },
+        {
+         "w": "$144 > 113$, so it is obtuse",
+         "r": "Compare the two totals.",
+         "m": "R1",
+         "rules": [
+          [
+           "Acute and obtuse test",
+           "with longest side $c$: $c^2 < a^2 + b^2$ is acute and $c^2 > a^2 + b^2$ is obtuse",
+           "$c = 12$"
+          ]
+         ],
+         "y": "Opening the angle facing $c$ past $90^\\circ$ pushes its ends apart, so $c$ grows longer than in the right triangle. Closing it makes $c$ shorter."
+        },
+        {
+         "k": "$7 + 8 = 15 > 12$, so the triangle does exist."
+        }
+       ],
+       "ans": "Obtuse"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "t4-p10-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Exists, then which kind",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Decide whether lengths $16$, $30$ and $35$ make a triangle. If so, classify it.",
+       "sol": [
+        {
+         "p": "First test that the two shorter sides reach across. Then compare squares."
+        },
+        {
+         "w": "$16 + 30 = 46 > 35$, so there is a triangle",
+         "r": "Test the two shorter lengths.",
+         "m": "R1",
+         "rules": [
+          [
+           "Triangle inequality",
+           "three lengths make a triangle only when the two shorter ones add to more than the longest",
+           "$16 + 30 > 35$"
+          ]
+         ],
+         "y": "If they add to less, the two shorter sides cannot reach each other across the longest one."
+        },
+        {
+         "w": "$35^2 = 1225$ and $16^2 + 30^2 = 1156$",
+         "r": "Square the longest, and add the other squares.",
+         "m": "M1"
+        },
+        {
+         "w": "$1225 > 1156$, so it is obtuse",
+         "r": "Compare the totals.",
+         "m": "A1",
+         "rules": [
+          [
+           "Acute and obtuse test",
+           "with longest side $c$: $c^2 < a^2 + b^2$ is acute and $c^2 > a^2 + b^2$ is obtuse",
+           "$c = 35$"
+          ]
+         ],
+         "y": "Opening the angle facing $c$ past $90^\\circ$ pushes its ends apart, so $c$ grows longer than in the right triangle. Closing it makes $c$ shorter."
+        },
+        {
+         "f": "[[geo auto | poly 0,0 30,0 -1.15,15.96 | side 30,0 0,0 30 | side 0,0 -1.15,15.96 16 | side -1.15,15.96 30,0 35]]",
+         "c": "Drawn to scale, the angle facing 35 is a little more than 90°."
+        },
+        {
+         "k": "With $34$ the sides would be right, since $34^2 = 1156$. A side of $35$ is longer."
+        }
+       ],
+       "ans": "A triangle, and it is obtuse"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Lengths $9$, $10$ and $k$ make a right triangle, where $k$ is the longest side. Find $k$ as a simplest radical, and say what kind of triangle $9$, $10$ and $13$ make.",
+       "sol": [
+        {
+         "p": "A right angle fixes $k$ exactly. A longer third side than that opens the angle further."
+        },
+        {
+         "w": "$k = \\sqrt{9^2 + 10^2} = \\sqrt{181}$",
+         "r": "Use the Pythagorean theorem.",
+         "m": "M1A1",
+         "rules": [
+          [
+           "Pythagorean theorem",
+           "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+           "the legs are $9$ and $10$, and $c = k$"
+          ]
+         ],
+         "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
+        },
+        {
+         "w": "$13^2 = 169 < 181$, so $9$, $10$, $13$ is acute",
+         "r": "Compare $13$ with $k$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Acute and obtuse test",
+           "with longest side $c$: $c^2 < a^2 + b^2$ is acute and $c^2 > a^2 + b^2$ is obtuse",
+           "$c = 13$"
+          ]
+         ],
+         "y": "Opening the angle facing $c$ past $90^\\circ$ pushes its ends apart, so $c$ grows longer than in the right triangle. Closing it makes $c$ shorter."
+        },
+        {
+         "k": "$\\sqrt{181} \\approx 13.5$, and $13$ is just shorter."
+        }
+       ],
+       "ans": "$k = \\sqrt{181}$; acute"
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "id": "t4-p10-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "An unknown side",
+     "stem": "Two sides of a triangle are $5$ and $12$, and the third side is $x$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Find all values of $x$ for which there is a triangle.",
+       "sol": [
+        {
+         "p": "The third side must be shorter than the other two together and longer than their difference."
+        },
+        {
+         "w": "$x < 5 + 12$ and $x + 5 > 12$",
+         "r": "Apply the triangle inequality to each possible longest side.",
+         "m": "M1",
+         "rules": [
+          [
+           "Triangle inequality",
+           "three lengths make a triangle only when the two shorter ones add to more than the longest",
+           "the longest side is $x$ or $12$"
+          ]
+         ],
+         "y": "If they add to less, the two shorter sides cannot reach each other across the longest one."
+        },
+        {
+         "w": "$7 < x < 17$",
+         "r": "Join the two conditions.",
+         "m": "A1"
+        },
+        {
+         "k": "$x = 10$ works, while $x = 6$ cannot reach, since $5 + 6 < 12$."
+        }
+       ],
+       "ans": "$7 < x < 17$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Find the values of $x$ that make a right triangle.",
+       "sol": [
+        {
+         "p": "The right angle can face $x$ or it can face $12$, so there are two cases."
+        },
+        {
+         "w": "$x^2 = 5^2 + 12^2$, so $x = 13$",
+         "r": "Take $x$ as the longest side.",
+         "m": "A1",
+         "rules": [
+          [
+           "Pythagorean theorem",
+           "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+           "the legs are $5$ and $12$"
+          ]
+         ],
+         "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
+        },
+        {
+         "w": "$x^2 = 12^2 - 5^2 = 119$, so $x = \\sqrt{119}$",
+         "r": "Take $12$ as the longest side.",
+         "m": "A1"
+        },
+        {
+         "k": "Both lie in $7 < x < 17$, since $\\sqrt{119} \\approx 10.9$."
+        }
+       ],
+       "ans": "$x = 13$ or $x = \\sqrt{119}$"
+      },
+      {
+       "label": "c",
+       "marks": 3,
+       "text": "Find all values of $x$ for which the triangle is obtuse.",
+       "sol": [
+        {
+         "p": "The obtuse angle faces the longest side. Treat the two cases from part (b) as the boundaries."
+        },
+        {
+         "w": "$x > 13$ when $x$ is longest",
+         "r": "The third side must be longer than in the right triangle.",
+         "m": "A1",
+         "rules": [
+          [
+           "Acute and obtuse test",
+           "with longest side $c$: $c^2 < a^2 + b^2$ is acute and $c^2 > a^2 + b^2$ is obtuse",
+           "$c = x$"
+          ]
+         ],
+         "y": "Opening the angle facing $c$ past $90^\\circ$ pushes its ends apart, so $c$ grows longer than in the right triangle. Closing it makes $c$ shorter."
+        },
+        {
+         "w": "$x < \\sqrt{119}$ when $12$ is longest",
+         "r": "Now $x$ must be shorter than in the right triangle.",
+         "m": "A1",
+         "rules": [
+          [
+           "Acute and obtuse test",
+           "with longest side $c$: $c^2 < a^2 + b^2$ is acute and $c^2 > a^2 + b^2$ is obtuse",
+           "$c = 12$"
+          ]
+         ],
+         "y": "Opening the angle facing $c$ past $90^\\circ$ pushes its ends apart, so $c$ grows longer than in the right triangle. Closing it makes $c$ shorter."
+        },
+        {
+         "w": "$7 < x < \\sqrt{119}$ or $13 < x < 17$",
+         "r": "Keep only values that make a triangle.",
+         "m": "A1"
+        },
+        {
+         "f": "[[nl 5 19 1 | (7,10.909) U (13,17)]]",
+         "c": "The obtuse values, with √119 ≈ 10.9."
+        },
+        {
+         "k": "$x = 8$ gives $144 > 25 + 64$, and $x = 15$ gives $225 > 169$."
+        }
+       ],
+       "ans": "$7 < x < \\sqrt{119}$ or $13 < x < 17$"
+      }
+     ],
+     "marks": 7
+    }
+   ],
+   "calc": false,
+   "mai": false
+  },
+  {
    "n": 1,
    "title": "Sine, cosine and tangent",
    "skills": "4.01",
@@ -451,6 +977,531 @@ window.UNITS.t4={
       }
      ],
      "marks": 5
+    }
+   ],
+   "calc": false,
+   "mai": false
+  },
+  {
+   "n": 9,
+   "title": "Special right triangles and exact values",
+   "skills": "4.09",
+   "topic": "Ratios",
+   "uses": [
+    1
+   ],
+   "goal": "Use the $45$-$45$-$90$ and $30$-$60$-$90$ triangles to find lengths and exact trigonometric values.",
+   "blocks": [],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "t4-p9-m1",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "A $30$-$60$-$90$ triangle has hypotenuse $14$. Which side has length $7$?\n\n[[geo auto | poly 0,0 12.12,0 12.12,7 | rt 12.12,0 0,0 12.12,7 | ang 0,0 12.12,0 12.12,7 30° | ang 12.12,7 0,0 12.12,0 60° | side 0,0 12.12,7 14]]",
+     "opts": [
+      {
+       "t": "The altitude to the hypotenuse",
+       "fb": "That is not a side of the triangle.",
+       "ok": false,
+       "y": "The altitude is $\\dfrac{7\\sqrt3}{2}$, about $6.1$."
+      },
+      {
+       "t": "The side facing the $60^\\circ$ angle",
+       "fb": "That side is longer than half.",
+       "ok": false,
+       "y": "The side facing $60^\\circ$ is $7\\sqrt{3}$, about $12.1$."
+      },
+      {
+       "t": "The side facing the $30^\\circ$ angle",
+       "fb": "The shortest side is half the hypotenuse.",
+       "ok": true
+      },
+      {
+       "t": "Both of the shorter sides",
+       "fb": "They have different lengths.",
+       "ok": false,
+       "y": "Only an isosceles right triangle has two equal legs, and this one has angles $30^\\circ$ and $60^\\circ$."
+      }
+     ],
+     "sol": [
+      {
+       "p": "The smallest side faces the smallest angle. In this triangle it has a fixed share of the hypotenuse."
+      },
+      {
+       "w": "Shortest side $= \\dfrac{14}{2} = 7$",
+       "r": "Halve the hypotenuse.",
+       "rules": [
+        [
+         "30-60-90 triangle",
+         "the sides facing $30^\\circ$, $60^\\circ$ and $90^\\circ$ are $k$, $k\\sqrt{3}$ and $2k$",
+         "$2k = 14$, so $k = 7$"
+        ]
+       ],
+       "y": "It is half of an equilateral triangle of side $2k$, and the Pythagorean theorem gives its height, $k\\sqrt{3}$."
+      },
+      {
+       "k": "The other leg is $7\\sqrt3$, and $49 + 147 = 196 = 14^2$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "t4-p9-m2",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "What is the exact value of $\\sin 45^\\circ$?\n\n[[geo auto | poly 0,0 4,0 4,4 | rt 4,0 0,0 4,4 | ang 0,0 4,0 4,4 45° | tick 0,0 4,0 | tick 4,0 4,4]]",
+     "opts": [
+      {
+       "t": "$\\dfrac{\\sqrt2}{2}$",
+       "fb": "Opposite $1$ over hypotenuse $\\sqrt2$.",
+       "ok": true
+      },
+      {
+       "t": "$\\dfrac12$",
+       "fb": "That is $\\sin 30^\\circ$.",
+       "ok": false,
+       "y": "$\\dfrac12$ belongs to $30^\\circ$."
+      },
+      {
+       "t": "$1$",
+       "fb": "That is $\\tan 45^\\circ$.",
+       "ok": false,
+       "y": "$1$ is opposite over adjacent, which is the tangent."
+      },
+      {
+       "t": "$\\dfrac{\\sqrt3}{2}$",
+       "fb": "That is $\\sin 60^\\circ$.",
+       "ok": false,
+       "y": "$\\dfrac{\\sqrt3}{2}$ belongs to $60^\\circ$."
+      }
+     ],
+     "sol": [
+      {
+       "p": "An isosceles right triangle with legs $1$ gives every exact value for $45^\\circ$."
+      },
+      {
+       "w": "Legs $1$ and $1$, hypotenuse $\\sqrt2$",
+       "r": "Draw the simplest such triangle.",
+       "rules": [
+        [
+         "45-45-90 triangle",
+         "the legs are equal, and the hypotenuse is a leg $\\times \\sqrt{2}$",
+         "the legs are $1$"
+        ]
+       ],
+       "y": "It is half of a square cut along its diagonal, and $1^2 + 1^2 = (\\sqrt{2})^2$."
+      },
+      {
+       "w": "$\\sin 45^\\circ = \\dfrac{1}{\\sqrt2} = \\dfrac{\\sqrt2}{2}$",
+       "r": "Divide the opposite side by the hypotenuse, then clear the root below.",
+       "rules": [
+        [
+         "Sine ratio",
+         "$\\sin\\theta = \\dfrac{\\text{opposite}}{\\text{hypotenuse}}$",
+         "opposite $1$, hypotenuse $\\sqrt2$"
+        ]
+       ],
+       "y": "Right triangles with the same acute angle are similar, so this ratio of sides is the same in all of them, whatever their size."
+      },
+      {
+       "k": "$\\dfrac{\\sqrt2}{2} \\approx 0.707$, which matches the calculator value of $\\sin 45^\\circ$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "t4-p9-m3",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "The shorter leg of a $30$-$60$-$90$ triangle is $5$. What is the longer leg?\n\n[[geo auto | poly 0,0 8.66,0 8.66,5 | rt 8.66,0 0,0 8.66,5 | ang 0,0 8.66,0 8.66,5 30° | side 8.66,0 8.66,5 5]]",
+     "opts": [
+      {
+       "t": "$10$",
+       "fb": "That is the hypotenuse.",
+       "ok": false,
+       "y": "Doubling the shorter leg gives the hypotenuse."
+      },
+      {
+       "t": "$5\\sqrt2$",
+       "fb": "$\\sqrt2$ belongs to the other triangle.",
+       "ok": false,
+       "y": "$\\sqrt2$ is the factor in a $45$-$45$-$90$ triangle."
+      },
+      {
+       "t": "$5\\sqrt3$",
+       "fb": "Multiply the shorter leg by $\\sqrt3$.",
+       "ok": true
+      },
+      {
+       "t": "$\\dfrac{5}{\\sqrt3}$",
+       "fb": "The longer leg is longer.",
+       "ok": false,
+       "y": "Divided instead of multiplying, which gives a length less than $5$."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Name the three sides of the pattern, then match the one that is given."
+      },
+      {
+       "w": "Longer leg $= 5\\sqrt3$",
+       "r": "Multiply the shorter leg by $\\sqrt3$.",
+       "rules": [
+        [
+         "30-60-90 triangle",
+         "the sides facing $30^\\circ$, $60^\\circ$ and $90^\\circ$ are $k$, $k\\sqrt{3}$ and $2k$",
+         "$k = 5$"
+        ]
+       ],
+       "y": "It is half of an equilateral triangle of side $2k$, and the Pythagorean theorem gives its height, $k\\sqrt{3}$."
+      },
+      {
+       "k": "The hypotenuse would be $10$, and Pythagoras agrees: the squares $25$ and $75$ add to $100$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "t4-p9-m4",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "If $\\theta$ is acute and $\\tan\\theta = \\sqrt3$, then $\\theta =$",
+     "opts": [
+      {
+       "t": "$90^\\circ$",
+       "fb": "A right angle has no tangent.",
+       "ok": false,
+       "y": "In a right triangle the acute angles are less than $90^\\circ$."
+      },
+      {
+       "t": "$45^\\circ$",
+       "fb": "$\\tan 45^\\circ = 1$.",
+       "ok": false,
+       "y": "At $45^\\circ$ the two legs are equal."
+      },
+      {
+       "t": "$30^\\circ$",
+       "fb": "$\\tan 30^\\circ$ is less than $1$.",
+       "ok": false,
+       "y": "$\\tan 30^\\circ = \\dfrac{1}{\\sqrt3}$."
+      },
+      {
+       "t": "$60^\\circ$",
+       "fb": "The side facing $60^\\circ$ is $\\sqrt3$ times the side next to it.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "Look for the special triangle whose two legs are in the ratio $\\sqrt3$ to $1$."
+      },
+      {
+       "f": "[[geo auto | poly 0,0 1,0 1,1.732 | rt 1,0 0,0 1,1.732 | side 1,0 0,0 1 | side 1,1.732 1,0 √3 | side 0,0 1,1.732 2 | ang 0,0 1,0 1,1.732 θ]]",
+       "c": "The legs are 1 and √3."
+      },
+      {
+       "w": "$\\theta = 60^\\circ$",
+       "r": "The side facing $\\theta$ is $\\sqrt3$ times the side next to it.",
+       "rules": [
+        [
+         "Tangent ratio",
+         "$\\tan\\theta = \\dfrac{\\text{opposite}}{\\text{adjacent}}$",
+         "opposite $\\sqrt3$, adjacent $1$"
+        ]
+       ],
+       "y": "Tangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness."
+      },
+      {
+       "k": "A tangent above $1$ needs an angle above $45^\\circ$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "t4-p9-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Two triangles",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "A $45$-$45$-$90$ triangle has legs of length $6$. Find the hypotenuse in exact form.",
+       "sol": [
+        {
+         "p": "Both legs are equal, so the hypotenuse follows the isosceles right triangle pattern."
+        },
+        {
+         "w": "Hypotenuse $=$ leg $\\times \\sqrt2$",
+         "r": "Use the pattern for this triangle.",
+         "m": "M1",
+         "rules": [
+          [
+           "45-45-90 triangle",
+           "the legs are equal, and the hypotenuse is a leg $\\times \\sqrt{2}$",
+           "the leg is $6$"
+          ]
+         ],
+         "y": "It is half of a square cut along its diagonal, and $1^2 + 1^2 = (\\sqrt{2})^2$."
+        },
+        {
+         "w": "$6\\sqrt2$",
+         "r": "Substitute the leg.",
+         "m": "A1"
+        },
+        {
+         "f": "[[geo auto | poly 0,0 6,0 6,6 | rt 6,0 0,0 6,6 | side 6,0 0,0 6 | side 6,6 6,0 6 | side 0,0 6,6 6√2]]",
+         "c": ""
+        },
+        {
+         "k": "In decimals $6\\sqrt2 \\approx 8.49$, longer than a leg and shorter than the two legs together."
+        }
+       ],
+       "ans": "$6\\sqrt2$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "A $30$-$60$-$90$ triangle has hypotenuse $18$. Find both legs in exact form.",
+       "sol": [
+        {
+         "p": "The hypotenuse is twice the shortest side, so start by halving it."
+        },
+        {
+         "w": "Shorter leg $9$",
+         "r": "Halve the hypotenuse.",
+         "m": "A1",
+         "rules": [
+          [
+           "30-60-90 triangle",
+           "the sides facing $30^\\circ$, $60^\\circ$ and $90^\\circ$ are $k$, $k\\sqrt{3}$ and $2k$",
+           "$2k = 18$"
+          ]
+         ],
+         "y": "It is half of an equilateral triangle of side $2k$, and the Pythagorean theorem gives its height, $k\\sqrt{3}$."
+        },
+        {
+         "w": "Longer leg $9\\sqrt3$",
+         "r": "Multiply the shorter leg by $\\sqrt3$.",
+         "m": "A1"
+        },
+        {
+         "k": "The longer leg is about $15.6$, which fits between $9$ and $18$."
+        }
+       ],
+       "ans": "$9$ and $9\\sqrt3$"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "t4-p9-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Equilateral triangle",
+     "stem": "An equilateral triangle has sides of length $10$.\n\n[[geo auto | poly 0,0 10,0 5,8.66 | side 10,0 0,0 10 | side 5,8.66 10,0 10 | side 0,0 5,8.66 10]]",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Find its height and area in exact form.",
+       "sol": [
+        {
+         "p": "A height splits an equilateral triangle into two $30$-$60$-$90$ triangles."
+        },
+        {
+         "w": "Height $5\\sqrt3$",
+         "r": "Halve the base to $5$, then multiply by $\\sqrt3$.",
+         "m": "A1",
+         "rules": [
+          [
+           "30-60-90 triangle",
+           "the sides facing $30^\\circ$, $60^\\circ$ and $90^\\circ$ are $k$, $k\\sqrt{3}$ and $2k$",
+           "$k = 5$"
+          ]
+         ],
+         "y": "It is half of an equilateral triangle of side $2k$, and the Pythagorean theorem gives its height, $k\\sqrt{3}$."
+        },
+        {
+         "w": "Area $= \\dfrac12 (10)(5\\sqrt3) = 25\\sqrt3$",
+         "r": "Use half of base times height.",
+         "m": "A1",
+         "rules": [
+          [
+           "Area of a triangle",
+           "$A = \\dfrac12 bh$",
+           "$b = 10$, and the height is $5\\sqrt3$"
+          ]
+         ],
+         "y": "A triangle is half of a rectangle with the same base and height."
+        },
+        {
+         "f": "[[geo auto | poly 0,0 10,0 5,8.66 | dash 5,8.66 5,0 | rt 5,0 5,8.66 10,0 | side 5,0 0,0 5 | side 5,0 5,8.66 5√3 | side 0,0 5,8.66 10 | ang 0,0 10,0 5,8.66 60°]]",
+         "c": ""
+        },
+        {
+         "k": "$5^2 + (5\\sqrt3)^2 = 100$, so the height fits the side of $10$."
+        }
+       ],
+       "ans": "$5\\sqrt3$ and $25\\sqrt3$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Without a calculator, find the value of $\\sin 60^\\circ \\times \\tan 30^\\circ + \\cos 60^\\circ$.",
+       "sol": [
+        {
+         "p": "Each angle is in the $30$-$60$-$90$ triangle, so read the three ratios from the half triangle in part (a)."
+        },
+        {
+         "w": "$\\sin 60^\\circ = \\dfrac{\\sqrt3}{2}$, $\\tan 30^\\circ = \\dfrac{1}{\\sqrt3}$, $\\cos 60^\\circ = \\dfrac12$",
+         "r": "Read the exact values.",
+         "m": "A1",
+         "rules": [
+          [
+           "30-60-90 triangle",
+           "the sides facing $30^\\circ$, $60^\\circ$ and $90^\\circ$ are $k$, $k\\sqrt{3}$ and $2k$",
+           "the sides are $1$, $\\sqrt3$ and $2$"
+          ]
+         ],
+         "y": "It is half of an equilateral triangle of side $2k$, and the Pythagorean theorem gives its height, $k\\sqrt{3}$."
+        },
+        {
+         "w": "$\\dfrac{\\sqrt3}{2} \\times \\dfrac{1}{\\sqrt3} + \\dfrac12$",
+         "r": "Substitute the values.",
+         "m": "M1"
+        },
+        {
+         "w": "$\\dfrac12 + \\dfrac12 = 1$",
+         "r": "Cancel $\\sqrt3$ and add.",
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying fractions",
+           "$\\dfrac ab \\cdot \\dfrac cd = \\dfrac{ac}{bd}$",
+           ""
+          ]
+         ],
+         "y": "Taking $\\dfrac ab$ of $\\dfrac cd$ cuts into $b$ times as many parts and keeps $a$ times as many of them."
+        },
+        {
+         "k": "In decimals: $0.866 \\times 0.577 + 0.5 \\approx 1.00$."
+        }
+       ],
+       "ans": "$1$"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "id": "t4-p9-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "A shared height",
+     "stem": "In triangle $PQR$ the angle at $P$ is $45^\\circ$, the angle at $Q$ is $60^\\circ$, and the height from $R$ to $PQ$ is $6$.\n\n[[geo auto | poly 0,0 9.464,0 6,6 | dash 6,6 6,0 | rt 6,0 6,6 9.464,0 | side 6,0 6,6 6 | ang 0,0 9.464,0 6,6 45° | ang 9.464,0 6,6 0,0 60° | tag 0,0 sw P | tag 9.464,0 se Q | tag 6,6 n R]]",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Find the exact length of $PQ$.",
+       "sol": [
+        {
+         "p": "The height cuts the triangle into one of each special right triangle. Find each part of the base."
+        },
+        {
+         "w": "Left part $= 6$",
+         "r": "In the $45$-$45$-$90$ triangle the legs are equal.",
+         "m": "A1",
+         "rules": [
+          [
+           "45-45-90 triangle",
+           "the legs are equal, and the hypotenuse is a leg $\\times \\sqrt{2}$",
+           "the leg is $6$"
+          ]
+         ],
+         "y": "It is half of a square cut along its diagonal, and $1^2 + 1^2 = (\\sqrt{2})^2$."
+        },
+        {
+         "w": "Right part $= \\dfrac{6}{\\sqrt3} = 2\\sqrt3$",
+         "r": "In the other triangle the height faces $60^\\circ$.",
+         "m": "A1",
+         "rules": [
+          [
+           "30-60-90 triangle",
+           "the sides facing $30^\\circ$, $60^\\circ$ and $90^\\circ$ are $k$, $k\\sqrt{3}$ and $2k$",
+           "$k\\sqrt3 = 6$"
+          ]
+         ],
+         "y": "It is half of an equilateral triangle of side $2k$, and the Pythagorean theorem gives its height, $k\\sqrt{3}$."
+        },
+        {
+         "w": "$PQ = 6 + 2\\sqrt3$",
+         "r": "Add the two parts.",
+         "m": "A1"
+        },
+        {
+         "k": "$6 + 2\\sqrt3 \\approx 9.46$, matching the drawing."
+        }
+       ],
+       "ans": "$6 + 2\\sqrt3$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Find the exact perimeter of the triangle.",
+       "sol": [
+        {
+         "p": "The two sloping sides are the hypotenuses of the same two right triangles."
+        },
+        {
+         "w": "$PR = 6\\sqrt2$",
+         "r": "Multiply the leg $6$ by $\\sqrt2$.",
+         "m": "A1",
+         "rules": [
+          [
+           "45-45-90 triangle",
+           "the legs are equal, and the hypotenuse is a leg $\\times \\sqrt{2}$",
+           "the leg is $6$"
+          ]
+         ],
+         "y": "It is half of a square cut along its diagonal, and $1^2 + 1^2 = (\\sqrt{2})^2$."
+        },
+        {
+         "w": "$QR = 2 \\times 2\\sqrt3 = 4\\sqrt3$",
+         "r": "Double the shorter leg.",
+         "m": "A1",
+         "rules": [
+          [
+           "30-60-90 triangle",
+           "the sides facing $30^\\circ$, $60^\\circ$ and $90^\\circ$ are $k$, $k\\sqrt{3}$ and $2k$",
+           "$k = 2\\sqrt3$"
+          ]
+         ],
+         "y": "It is half of an equilateral triangle of side $2k$, and the Pythagorean theorem gives its height, $k\\sqrt{3}$."
+        },
+        {
+         "w": "$6 + 2\\sqrt3 + 6\\sqrt2 + 4\\sqrt3 = 6 + 6\\sqrt2 + 6\\sqrt3$",
+         "r": "Add the three sides and collect like radicals.",
+         "m": "A1",
+         "rules": [
+          [
+           "Like radicals",
+           "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
+           "$2\\sqrt3 + 4\\sqrt3$"
+          ]
+         ],
+         "y": "The root is the thing being counted: $2$ of them and $7$ more make $9$ of them."
+        },
+        {
+         "k": "In decimals the sides are $9.46$, $8.49$ and $6.93$, a total of $24.88$."
+        }
+       ],
+       "ans": "$6 + 6\\sqrt2 + 6\\sqrt3$"
+      }
+     ],
+     "marks": 6
     }
    ],
    "calc": false,
@@ -3762,6 +4813,118 @@ window.UNITS.t4={
    "calc": true
   },
   {
+   "id": "t4-a-s-m8",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "A triangle has sides $9$, $10$ and $14$. What kind of triangle is it?",
+   "opts": [
+    {
+     "t": "Right",
+     "fb": "Compare the squares.",
+     "ok": false,
+     "y": "$9^2 + 10^2 = 181$, which is not $196$."
+    },
+    {
+     "t": "Obtuse",
+     "fb": "$196$ is more than $181$.",
+     "ok": true
+    },
+    {
+     "t": "Not a triangle",
+     "fb": "Test whether the sides meet.",
+     "ok": false,
+     "y": "$9 + 10 = 19 > 14$, so they do."
+    },
+    {
+     "t": "Acute",
+     "fb": "Which total is larger?",
+     "ok": false,
+     "y": "Acute needs the longest side squared to be less than $181$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Square the longest side and compare it with the other two squares together."
+    },
+    {
+     "w": "$14^2 = 196 > 9^2 + 10^2 = 181$",
+     "r": "Compare the squares.",
+     "rules": [
+      [
+       "Acute and obtuse test",
+       "with longest side $c$: $c^2 < a^2 + b^2$ is acute and $c^2 > a^2 + b^2$ is obtuse",
+       "$c = 14$"
+      ]
+     ],
+     "y": "Opening the angle facing $c$ past $90^\\circ$ pushes its ends apart, so $c$ grows longer than in the right triangle. Closing it makes $c$ shorter."
+    },
+    {
+     "k": "With $13$ instead, $169 < 181$ and the triangle would be acute."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    10
+   ],
+   "calc": false
+  },
+  {
+   "id": "t4-a-s-m9",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "What is the exact value of $\\cos 30^\\circ$?\n\n[[geo auto | poly 0,0 8.66,0 8.66,5 | rt 8.66,0 0,0 8.66,5 | ang 0,0 8.66,0 8.66,5 30° | ang 8.66,5 0,0 8.66,0 60°]]",
+   "opts": [
+    {
+     "t": "$\\dfrac{\\sqrt2}{2}$",
+     "fb": "That belongs to $45^\\circ$.",
+     "ok": false,
+     "y": "$\\sqrt2$ comes from the isosceles right triangle."
+    },
+    {
+     "t": "$\\dfrac{\\sqrt3}{2}$",
+     "fb": "Adjacent $\\sqrt3$ over hypotenuse $2$.",
+     "ok": true
+    },
+    {
+     "t": "$\\dfrac12$",
+     "fb": "That is $\\sin 30^\\circ$.",
+     "ok": false,
+     "y": "Used the side facing $30^\\circ$ and not the side next to it."
+    },
+    {
+     "t": "$\\sqrt3$",
+     "fb": "A cosine cannot pass $1$.",
+     "ok": false,
+     "y": "$\\sqrt3$ is $\\tan 60^\\circ$. A cosine is at most $1$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Put the pattern $1$, $\\sqrt3$, $2$ on the triangle, then read the side next to $30^\\circ$."
+    },
+    {
+     "w": "$\\cos 30^\\circ = \\dfrac{\\sqrt3}{2}$",
+     "r": "Divide the adjacent side by the hypotenuse.",
+     "rules": [
+      [
+       "Cosine ratio",
+       "$\\cos\\theta = \\dfrac{\\text{adjacent}}{\\text{hypotenuse}}$",
+       "adjacent $\\sqrt3$, hypotenuse $2$"
+      ]
+     ],
+     "y": "Enlarging a right triangle stretches the adjacent side and the hypotenuse by the same factor, so their quotient does not change."
+    },
+    {
+     "k": "$\\dfrac{\\sqrt3}{2} \\approx 0.866$, close to $1$ as for a small angle."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    9
+   ],
+   "calc": false
+  },
+  {
    "id": "t4-a-s-f1",
    "type": "frq",
    "level": "On-level",
@@ -4139,6 +5302,182 @@ window.UNITS.t4={
     8
    ],
    "calc": true
+  },
+  {
+   "id": "t4-a-s-f9",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A parallelogram",
+   "stem": "A parallelogram has sides $12$ and $8$, with an angle of $60^\\circ$ between them.\n\n[[geo auto | poly 0,0 12,0 16,6.93 4,6.93 | side 12,0 0,0 12 | side 0,0 4,6.93 8 | ang 0,0 12,0 4,6.93 60°]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find its height and its area in exact form.",
+     "sol": [
+      {
+       "p": "Drop a height from a top corner to make a $30$-$60$-$90$ triangle with hypotenuse $8$."
+      },
+      {
+       "w": "Base of that triangle $4$, height $4\\sqrt3$",
+       "r": "Halve $8$, then multiply by $\\sqrt3$.",
+       "m": "M1A1",
+       "rules": [
+        [
+         "30-60-90 triangle",
+         "the sides facing $30^\\circ$, $60^\\circ$ and $90^\\circ$ are $k$, $k\\sqrt{3}$ and $2k$",
+         "$2k = 8$"
+        ]
+       ],
+       "y": "It is half of an equilateral triangle of side $2k$, and the Pythagorean theorem gives its height, $k\\sqrt{3}$."
+      },
+      {
+       "w": "Area $= 12 \\times 4\\sqrt3 = 48\\sqrt3$",
+       "r": "Multiply base by height.",
+       "m": "A1"
+      },
+      {
+       "f": "[[geo auto | poly 0,0 12,0 16,6.93 4,6.93 | dash 4,6.93 4,0 | rt 4,0 4,6.93 12,0 | side 4,0 0,0 4 | side 4,0 4,6.93 4√3 | side 0,0 4,6.93 8 | ang 0,0 12,0 4,6.93 60°]]",
+       "c": ""
+      },
+      {
+       "k": "$4^2 + (4\\sqrt3)^2 = 64 = 8^2$."
+      }
+     ],
+     "ans": "$4\\sqrt3$ and $48\\sqrt3$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the length of the shorter diagonal in exact form.",
+     "sol": [
+      {
+       "p": "The shorter diagonal joins the $12$ side's far end to the top corner above the near end. Its triangle uses the same height."
+      },
+      {
+       "w": "Horizontal part $12 - 4 = 8$",
+       "r": "Take the $4$ from the base.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\sqrt{8^2 + (4\\sqrt3)^2} = \\sqrt{112} = 4\\sqrt7$",
+       "r": "Use the Pythagorean theorem.",
+       "m": "A1",
+       "rules": [
+        [
+         "Pythagorean theorem",
+         "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+         "the legs are $8$ and $4\\sqrt3$"
+        ]
+       ],
+       "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
+      },
+      {
+       "f": "[[geo auto | poly 0,0 12,0 16,6.93 4,6.93 | bold 12,0 4,6.93 | dash 4,6.93 4,0 | rt 4,0 4,6.93 12,0 | side 12,0 4,0 8 | side 4,0 4,6.93 4√3]]",
+       "c": ""
+      },
+      {
+       "k": "$4\\sqrt7 \\approx 10.6$, between the sides $8$ and $12$."
+      }
+     ],
+     "ans": "$4\\sqrt7$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    9
+   ],
+   "calc": false
+  },
+  {
+   "id": "t4-a-s-f10",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A picture frame",
+   "stem": "A carpenter builds a rectangular frame with sides $1.8$ m and $2.4$ m. A diagonal measures $3.1$ m.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Are the corners right angles? Justify your answer.",
+     "sol": [
+      {
+       "p": "A right corner would make the diagonal the hypotenuse of a right triangle with the two sides."
+      },
+      {
+       "w": "$1.8^2 + 2.4^2 = 9$ and $3.1^2 = 9.61$",
+       "r": "Compare the squares.",
+       "m": "M1"
+      },
+      {
+       "w": "Not equal, so the corner is not a right angle",
+       "r": "State the conclusion.",
+       "m": "R1",
+       "rules": [
+        [
+         "Pythagorean converse",
+         "if $a^2 + b^2 = c^2$ for the longest side $c$, the triangle has a right angle",
+         "$c = 3.1$"
+        ]
+       ],
+       "y": "Only a right angle makes the squares balance. A wider angle makes $c^2$ too big and a sharper one too small."
+      },
+      {
+       "k": "A right corner would need a diagonal of exactly $3$ m."
+      }
+     ],
+     "ans": "No"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Is the angle facing that diagonal more or less than $90^\\circ$? What should the diagonal measure for a square corner?",
+     "sol": [
+      {
+       "p": "Which total is larger tells which way the corner has moved."
+      },
+      {
+       "w": "$9.61 > 9$, so the angle is more than $90^\\circ$",
+       "r": "Compare the longest side with the right triangle.",
+       "m": "R1",
+       "rules": [
+        [
+         "Acute and obtuse test",
+         "with longest side $c$: $c^2 < a^2 + b^2$ is acute and $c^2 > a^2 + b^2$ is obtuse",
+         "$c^2 = 9.61$"
+        ]
+       ],
+       "y": "Opening the angle facing $c$ past $90^\\circ$ pushes its ends apart, so $c$ grows longer than in the right triangle. Closing it makes $c$ shorter."
+      },
+      {
+       "w": "$d = \\sqrt{1.8^2 + 2.4^2} = 3$ m",
+       "r": "Let $d$ be the correct diagonal, and use the Pythagorean theorem.",
+       "m": "M1A1",
+       "rules": [
+        [
+         "Pythagorean theorem",
+         "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+         "the legs are $1.8$ and $2.4$, and $c = d$, the correct diagonal"
+        ]
+       ],
+       "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
+      },
+      {
+       "f": "[[geo auto | poly 0,0 2.4,0 2.4,1.8 0,1.8 | dash 0,0 2.4,1.8 | rt 2.4,0 0,0 2.4,1.8 | side 2.4,0 0,0 2.4 m | side 2.4,1.8 2.4,0 1.8 m | side 0,0 2.4,1.8 d = 3 m]]",
+       "c": "The frame when it is square, with diagonal d."
+      },
+      {
+       "k": "$1.8$, $2.4$, $3$ is the $3$, $4$, $5$ triangle times $0.6$."
+      }
+     ],
+     "ans": "More than $90^\\circ$; $3$ m"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    10
+   ],
+   "calc": false
   },
   {
    "id": "t4-a-s-f7",
@@ -4888,6 +6227,118 @@ window.UNITS.t4={
    "calc": true
   },
   {
+   "id": "t4-b-s-m8",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "Which set of lengths makes a right triangle?",
+   "opts": [
+    {
+     "t": "$10$, $24$, $25$",
+     "fb": "Compare the squares.",
+     "ok": false,
+     "y": "$625 < 676$, so this triangle is acute."
+    },
+    {
+     "t": "$10$, $24$, $26$",
+     "fb": "$100 + 576 = 676$.",
+     "ok": true
+    },
+    {
+     "t": "$3$, $4$, $8$",
+     "fb": "Do the sides meet?",
+     "ok": false,
+     "y": "$3 + 4 < 8$, so there is no triangle."
+    },
+    {
+     "t": "$5$, $6$, $8$",
+     "fb": "Compare the squares.",
+     "ok": false,
+     "y": "$64 > 61$, so this triangle is obtuse."
+    }
+   ],
+   "sol": [
+    {
+     "p": "In each set, square the longest length and compare it with the other two squares together."
+    },
+    {
+     "w": "$26^2 = 676 = 10^2 + 24^2$",
+     "r": "Test each set in the same way.",
+     "rules": [
+      [
+       "Pythagorean converse",
+       "if $a^2 + b^2 = c^2$ for the longest side $c$, the triangle has a right angle",
+       "$c = 26$"
+      ]
+     ],
+     "y": "Only a right angle makes the squares balance. A wider angle makes $c^2$ too big and a sharper one too small."
+    },
+    {
+     "k": "$10$, $24$, $26$ is $5$, $12$, $13$ doubled."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    10
+   ],
+   "calc": false
+  },
+  {
+   "id": "t4-b-s-m9",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "The sides of a triangle are in the ratio $1 : 1 : \\sqrt2$. What are its angles?",
+   "opts": [
+    {
+     "t": "$45^\\circ$, $45^\\circ$, $90^\\circ$",
+     "fb": "Two equal legs and a right angle.",
+     "ok": true
+    },
+    {
+     "t": "$60^\\circ$, $60^\\circ$, $60^\\circ$",
+     "fb": "That needs equal sides.",
+     "ok": false,
+     "y": "An equilateral triangle has three equal sides."
+    },
+    {
+     "t": "$30^\\circ$, $60^\\circ$, $90^\\circ$",
+     "fb": "Its sides differ.",
+     "ok": false,
+     "y": "That triangle has sides in the ratio $1 : \\sqrt3 : 2$."
+    },
+    {
+     "t": "$30^\\circ$, $30^\\circ$, $120^\\circ$",
+     "fb": "Test for a right angle.",
+     "ok": false,
+     "y": "$1^2 + 1^2 = (\\sqrt2)^2$, so the largest angle is $90^\\circ$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Two sides are equal, and the squares show what the third angle is."
+    },
+    {
+     "w": "$1^2 + 1^2 = 2 = (\\sqrt2)^2$, and the other two angles are equal",
+     "r": "Test for a right angle, then use the equal sides.",
+     "rules": [
+      [
+       "45-45-90 triangle",
+       "the legs are equal, and the hypotenuse is a leg $\\times \\sqrt{2}$",
+       "the legs are $1$"
+      ]
+     ],
+     "y": "It is half of a square cut along its diagonal, and $1^2 + 1^2 = (\\sqrt{2})^2$."
+    },
+    {
+     "k": "$45 + 45 + 90 = 180$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    9
+   ],
+   "calc": false
+  },
+  {
    "id": "t4-b-s-f1",
    "type": "frq",
    "level": "On-level",
@@ -5298,6 +6749,196 @@ window.UNITS.t4={
     8
    ],
    "calc": true
+  },
+  {
+   "id": "t4-b-s-f9",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A support wire",
+   "stem": "A wire $18$ m long runs from level ground to a point $9\\sqrt3$ m up a vertical mast.\n\n[[geo auto | poly 0,0 9,0 9,15.59 | rt 9,0 0,0 9,15.59 | side 9,15.59 9,0 9√3 m | side 0,0 9,15.59 18 m | ang 0,0 9,0 9,15.59 θ]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Without a calculator, find the angle $\\theta$ and the distance from the wire to the foot of the mast.",
+     "sol": [
+      {
+       "p": "Compare the two given sides. Their ratio is one from a special triangle."
+      },
+      {
+       "w": "$\\sin\\theta = \\dfrac{9\\sqrt3}{18} = \\dfrac{\\sqrt3}{2}$",
+       "r": "Divide the height by the wire.",
+       "m": "M1",
+       "rules": [
+        [
+         "Sine ratio",
+         "$\\sin\\theta = \\dfrac{\\text{opposite}}{\\text{hypotenuse}}$",
+         "opposite $9\\sqrt3$, hypotenuse $18$"
+        ]
+       ],
+       "y": "Right triangles with the same acute angle are similar, so this ratio of sides is the same in all of them, whatever their size."
+      },
+      {
+       "w": "$\\theta = 60^\\circ$",
+       "r": "Recognize the exact value.",
+       "m": "A1"
+      },
+      {
+       "w": "Distance $= \\dfrac{18}{2} = 9$ m",
+       "r": "The shortest side is half the hypotenuse.",
+       "m": "A1",
+       "rules": [
+        [
+         "30-60-90 triangle",
+         "the sides facing $30^\\circ$, $60^\\circ$ and $90^\\circ$ are $k$, $k\\sqrt{3}$ and $2k$",
+         "$2k = 18$"
+        ]
+       ],
+       "y": "It is half of an equilateral triangle of side $2k$, and the Pythagorean theorem gives its height, $k\\sqrt{3}$."
+      },
+      {
+       "k": "The cosine agrees: $9$ over $18$ is $\\dfrac12$, which is $\\cos 60^\\circ$."
+      }
+     ],
+     "ans": "$60^\\circ$ and $9$ m"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "A second wire meets the ground at $45^\\circ$ and reaches the same point. Find its length in exact form.",
+     "sol": [
+      {
+       "p": "At $45^\\circ$ the height and the ground distance are equal, so the wire is the hypotenuse of an isosceles right triangle."
+      },
+      {
+       "w": "Length $=$ leg $\\times \\sqrt2$",
+       "r": "Use the height as the leg.",
+       "m": "M1",
+       "rules": [
+        [
+         "45-45-90 triangle",
+         "the legs are equal, and the hypotenuse is a leg $\\times \\sqrt{2}$",
+         "the leg is $9\\sqrt3$"
+        ]
+       ],
+       "y": "It is half of a square cut along its diagonal, and $1^2 + 1^2 = (\\sqrt{2})^2$."
+      },
+      {
+       "w": "$9\\sqrt6$ m",
+       "r": "Multiply the roots.",
+       "m": "A1",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$\\sqrt3 \\cdot \\sqrt2 = \\sqrt6$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+      },
+      {
+       "f": "[[geo auto | poly 0,0 15.59,0 15.59,15.59 | rt 15.59,0 0,0 15.59,15.59 | side 15.59,15.59 15.59,0 9√3 m | ang 0,0 15.59,0 15.59,15.59 45°]]",
+       "c": ""
+      },
+      {
+       "k": "$9\\sqrt6 \\approx 22.0$ m, longer than the first wire, as a lower angle needs."
+      }
+     ],
+     "ans": "$9\\sqrt6$ m"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    9
+   ],
+   "calc": false
+  },
+  {
+   "id": "t4-b-s-f10",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Three points",
+   "stem": "A triangle has corners $A(-2, 1)$, $B(4, -1)$ and $C(6, 5)$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the squares of the three side lengths.",
+     "sol": [
+      {
+       "p": "The test uses squared lengths, so there is no need to take any roots."
+      },
+      {
+       "w": "$AB^2 = 6^2 + (-2)^2 = 40$",
+       "r": "Square the change in $x$ and in $y$, and add.",
+       "m": "M1",
+       "rules": [
+        [
+         "Distance formula",
+         "$d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$",
+         "from $(-2, 1)$ to $(4, -1)$"
+        ]
+       ],
+       "y": "The two differences are the legs of a right triangle, and the distance is its hypotenuse."
+      },
+      {
+       "w": "$BC^2 = 2^2 + 6^2 = 40$",
+       "r": "Do the same from $B$ to $C$.",
+       "m": "A1"
+      },
+      {
+       "w": "$AC^2 = 8^2 + 4^2 = 80$",
+       "r": "Do the same from $A$ to $C$.",
+       "m": "A1"
+      },
+      {
+       "k": "$AB$ goes $6$ across and $2$ down, while $BC$ goes $2$ across and $6$ up, so they are equally long."
+      }
+     ],
+     "ans": "$40$, $40$, $80$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Describe the triangle fully.",
+     "sol": [
+      {
+       "p": "Compare the largest square with the other two, then look for equal sides."
+      },
+      {
+       "w": "$80 = 40 + 40$, so there is a right angle at $B$",
+       "r": "Compare the squares.",
+       "m": "M1",
+       "rules": [
+        [
+         "Pythagorean converse",
+         "if $a^2 + b^2 = c^2$ for the longest side $c$, the triangle has a right angle",
+         "$c = AC$"
+        ]
+       ],
+       "y": "Only a right angle makes the squares balance. A wider angle makes $c^2$ too big and a sharper one too small."
+      },
+      {
+       "w": "Right isosceles, with the right angle at $B$",
+       "r": "Two sides are equal.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -4 8 -3 7 | grid | seg -2,1 4,-1 | seg 4,-1 6,5 | seg -2,1 6,5 | pt -2,1 w A | pt 4,-1 s B | pt 6,5 ne C]]",
+       "c": "The triangle drawn from its corners."
+      },
+      {
+       "k": "The slopes of $AB$ and $BC$ are $-\\dfrac13$ and $3$, and their product is $-1$."
+      }
+     ],
+     "ans": "Right isosceles, right angle at $B$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    10
+   ],
+   "calc": false
   },
   {
    "id": "t4-b-s-f7",

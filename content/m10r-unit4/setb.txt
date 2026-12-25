@@ -267,3 +267,68 @@ A pool has the shape of a regular octagon with sides of $5$ m.
 ~check The angle is well below $45^\circ$, so the pole should be much shorter than $6$ m.
 = $3.21$ m
 ?? near(2.5/tan(22.5*pi/180)*tan(28*pi/180),3.21)
+@@mcq 10 | First step
+Which set of lengths makes a right triangle?
+* $10$, $24$, $26$ :: $100 + 576 = 676$.
+- $10$, $24$, $25$ :: Compare the squares. ::: $625 < 676$, so this triangle is acute.
+- $5$, $6$, $8$ :: Compare the squares. ::: $64 > 61$, so this triangle is obtuse.
+- $3$, $4$, $8$ :: Do the sides meet? ::: $3 + 4 < 8$, so there is no triangle.
+~plan In each set, square the longest length and compare it with the other two squares together.
+>> $26^2 = 676 = 10^2 + 24^2$ || Test each set in the same way.
+~rule Pythagorean converse | $c = 26$
+~check $10$, $24$, $26$ is $5$, $12$, $13$ doubled.
+@@mcq 9 | Key idea
+The sides of a triangle are in the ratio $1 : 1 : \sqrt2$. What are its angles?
+* $45^\circ$, $45^\circ$, $90^\circ$ :: Two equal legs and a right angle.
+- $30^\circ$, $60^\circ$, $90^\circ$ :: Its sides differ. ::: That triangle has sides in the ratio $1 : \sqrt3 : 2$.
+- $60^\circ$, $60^\circ$, $60^\circ$ :: That needs equal sides. ::: An equilateral triangle has three equal sides.
+- $30^\circ$, $30^\circ$, $120^\circ$ :: Test for a right angle. ::: $1^2 + 1^2 = (\sqrt2)^2$, so the largest angle is $90^\circ$.
+~plan Two sides are equal, and the squares show what the third angle is.
+>> $1^2 + 1^2 = 2 = (\sqrt2)^2$, and the other two angles are equal || Test for a right angle, then use the equal sides.
+~rule 45-45-90 triangle | the legs are $1$
+~check $45 + 45 + 90 = 180$.
+@@frq 9 | On-level | A support wire
+A wire $18$ m long runs from level ground to a point $9\sqrt3$ m up a vertical mast.
+
+[[geo auto | poly 0,0 9,0 9,15.59 | rt 9,0 0,0 9,15.59 | side 9,15.59 9,0 9√3 m | side 0,0 9,15.59 18 m | ang 0,0 9,0 9,15.59 θ]]
+
+(a) [3] Without a calculator, find the angle $\theta$ and the distance from the wire to the foot of the mast.
+~plan Compare the two given sides. Their ratio is one from a special triangle.
+>> $\sin\theta = \dfrac{9\sqrt3}{18} = \dfrac{\sqrt3}{2}$ || Divide the height by the wire. || M1
+~rule Sine ratio | opposite $9\sqrt3$, hypotenuse $18$
+>> $\theta = 60^\circ$ || Recognize the exact value. || A1
+>> Distance $= \dfrac{18}{2} = 9$ m || The shortest side is half the hypotenuse. || A1
+~rule 30-60-90 triangle | $2k = 18$
+~check The cosine agrees: $9$ over $18$ is $\dfrac12$, which is $\cos 60^\circ$.
+= $60^\circ$ and $9$ m
+?? 81+243==324
+(b) [2] A second wire meets the ground at $45^\circ$ and reaches the same point. Find its length in exact form.
+~plan At $45^\circ$ the height and the ground distance are equal, so the wire is the hypotenuse of an isosceles right triangle.
+>> Length $=$ leg $\times \sqrt2$ || Use the height as the leg. || M1
+~rule 45-45-90 triangle | the leg is $9\sqrt3$
+>> $9\sqrt6$ m || Multiply the roots. || A1
+~rule Product of roots | $\sqrt3 \cdot \sqrt2 = \sqrt6$
+>> [[geo auto | poly 0,0 15.59,0 15.59,15.59 | rt 15.59,0 0,0 15.59,15.59 | side 15.59,15.59 15.59,0 9√3 m | ang 0,0 15.59,0 15.59,15.59 45°]]
+~check $9\sqrt6 \approx 22.0$ m, longer than the first wire, as a lower angle needs.
+= $9\sqrt6$ m
+?? (9*sqrt(3))**2*2==(9*sqrt(6))**2
+@@frq 10 | On-level | Three points
+A triangle has corners $A(-2, 1)$, $B(4, -1)$ and $C(6, 5)$.
+(a) [3] Find the squares of the three side lengths.
+~plan The test uses squared lengths, so there is no need to take any roots.
+>> $AB^2 = 6^2 + (-2)^2 = 40$ || Square the change in $x$ and in $y$, and add. || M1
+~rule Distance formula | from $(-2, 1)$ to $(4, -1)$
+>> $BC^2 = 2^2 + 6^2 = 40$ || Do the same from $B$ to $C$. || A1
+>> $AC^2 = 8^2 + 4^2 = 80$ || Do the same from $A$ to $C$. || A1
+~check $AB$ goes $6$ across and $2$ down, while $BC$ goes $2$ across and $6$ up, so they are equally long.
+= $40$, $40$, $80$
+?? 36+4==40 and 4+36==40 and 64+16==80
+(b) [2] Describe the triangle fully.
+~plan Compare the largest square with the other two, then look for equal sides.
+>> $80 = 40 + 40$, so there is a right angle at $B$ || Compare the squares. || M1
+~rule Pythagorean converse | $c = AC$
+>> Right isosceles, with the right angle at $B$ || Two sides are equal. || A1
+>> [[plot -4 8 -3 7 | grid | seg -2,1 4,-1 | seg 4,-1 6,5 | seg -2,1 6,5 | pt -2,1 w A | pt 4,-1 s B | pt 6,5 ne C]] || The triangle drawn from its corners.
+~check The slopes of $AB$ and $BC$ are $-\dfrac13$ and $3$, and their product is $-1$.
+= Right isosceles, right angle at $B$
+?? R(-2,6)*3==-1

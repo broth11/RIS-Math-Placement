@@ -197,6 +197,10 @@ Mean | $\text{mean} = \dfrac{\text{sum of the values}}{\text{number of values}}$
 Simple interest | $I = Prt$ | Each year earns the fraction $r$ of the amount $P$, and there are $t$ equal years.
 Celsius to Fahrenheit | $F = \dfrac95 C + 32$ | A step of $5$ degrees Celsius is a step of $9$ degrees Fahrenheit, and water freezes at $0$ and $32$.
 Area of a trapezoid | $A = \dfrac{h(a + b)}{2}$ | Two copies, one turned upside down, make a parallelogram with base $a + b$ and height $h$.
+45-45-90 triangle | the legs are equal, and the hypotenuse is a leg $\times \sqrt{2}$ | It is half of a square cut along its diagonal, and $1^2 + 1^2 = (\sqrt{2})^2$.
+30-60-90 triangle | the sides facing $30^\circ$, $60^\circ$ and $90^\circ$ are $k$, $k\sqrt{3}$ and $2k$ | It is half of an equilateral triangle of side $2k$, and the Pythagorean theorem gives its height, $k\sqrt{3}$.
+Triangle inequality | three lengths make a triangle only when the two shorter ones add to more than the longest | If they add to less, the two shorter sides cannot reach each other across the longest one.
+Acute and obtuse test | with longest side $c$: $c^2 < a^2 + b^2$ is acute and $c^2 > a^2 + b^2$ is obtuse | Opening the angle facing $c$ past $90^\circ$ pushes its ends apart, so $c$ grows longer than in the right triangle. Closing it makes $c$ shorter.
 Angle sum of a triangle | $A + B + C = 180^\circ$ | A line through one corner, parallel to the opposite side, shows the three angles fitting together into a straight line.
 Alternate angles | a line crossing two parallel lines makes equal alternate angles | A straight line meets two parallels at the same slant, so the angles on opposite sides of it match.
 Isosceles triangle altitude | the altitude to the base bisects the base and the top angle | The altitude makes two right triangles with equal hypotenuses and a shared leg, so the two halves are congruent.
