@@ -446,3 +446,27 @@ Complex number in polar form | $a + bi = r(\cos\theta + i\sin\theta)$ with $r = 
 Polar graph shapes | $r = a$ is a circle; $r = a\cos n\theta$ is a rose with $n$ petals if $n$ is odd and $2n$ if even; $r = a \pm b\cos\theta$ is a limaçon, a cardioid when $a = b$ | The distance from the pole repeats as the angle turns.
 Distance from the pole | the distance is $|r|$; it grows when $r$ and its change have the same sign | A positive $r$ that rises, or a negative one that falls, moves away from the origin.
 Domain of inverse sine and cosine | $\arcsin u$ and $\arccos u$ need $-1 \le u \le 1$ | Sine and cosine never give a value outside that interval.
+
+# Math 10 Accelerated Units 4 to 6
+Continuous compounding | $A = Pe^{rt}$ | It is what compound interest tends to as the number of periods in a year grows without limit, because $\left(1 + \dfrac1n\right)^n$ tends to $e$.
+The number e | $\left(1 + \dfrac1n\right)^n \to e = 2.718\ldots$ as $n \to \infty$ | Splitting $100\%$ growth into more and smaller steps raises the total, but it levels off near $2.718$.
+One-to-one function | different inputs give different outputs, so the inverse is a function | If two inputs shared an output, the inverse would have no single answer for it.
+Reciprocal trigonometric functions | $\csc\theta = \dfrac{1}{\sin\theta}$, $\sec\theta = \dfrac{1}{\cos\theta}$, $\cot\theta = \dfrac{1}{\tan\theta}$ | They are names for the other three ratios of the sides, each one turned upside down.
+Quotient identity | $\tan\theta = \dfrac{\sin\theta}{\cos\theta}$, $\cot\theta = \dfrac{\cos\theta}{\sin\theta}$ | Divide opposite over hypotenuse by adjacent over hypotenuse and the hypotenuse cancels.
+Point on the terminal side | $\sin\theta = \dfrac yr$, $\cos\theta = \dfrac xr$, $\tan\theta = \dfrac yx$, with $r = \sqrt{x^2 + y^2}$ | Every point on the same ray makes a similar triangle, so the ratios do not depend on which point is used.
+Signs by quadrant | all positive in I, only sine in II, only tangent in III, only cosine in IV | Cosine has the sign of $x$, sine has the sign of $y$, and tangent has the sign of $\dfrac yx$.
+Degrees and radians | $\pi \text{ rad} = 180^\circ$ | Half a turn on the unit circle has arc length $\pi$.
+Arc length | $s = r\theta$, with $\theta$ in radians | One radian is the angle whose arc is as long as the radius, so $\theta$ radians give $\theta$ radii of arc.
+Sector area | $A = \dfrac12 r^2\theta$, with $\theta$ in radians | The sector is the fraction $\dfrac{\theta}{2\pi}$ of the circle, and $\dfrac{\theta}{2\pi} \cdot \pi r^2 = \dfrac12 r^2 \theta$.
+Period of sine and cosine | period $= \dfrac{2\pi}{|b|}$, or $\dfrac{360^\circ}{|b|}$ | One cycle is complete when the angle $bx$ has grown by one full turn.
+Period of tangent | $\tan(bx)$ and $\cot(bx)$ have period $\dfrac{\pi}{|b|}$ | Half a turn flips the signs of both sine and cosine, so their quotient is unchanged.
+Phase shift | $f(b(x - c))$ is the graph of $f(bx)$ moved $c$ to the right | The value that used to happen at $x = 0$ now happens at $x = c$.
+Highest and lowest values | $d = \dfrac{\max + \min}{2}$ and $|a| = \dfrac{\max - \min}{2}$ | The midline is halfway between the extremes, and the amplitude is half the gap.
+Sine of a sum or difference | $\sin(A \pm B) = \sin A\cos B \pm \cos A\sin B$ | The height of the point after turning $A$ and then $B$ is built from the two smaller turns, one triangle stacked on the other.
+Cosine of a sum or difference | $\cos(A \pm B) = \cos A\cos B \mp \sin A\sin B$ | The distance across after two turns is the part gained along the first turn minus the part lost sideways.
+Tangent of a sum or difference | $\tan(A \pm B) = \dfrac{\tan A \pm \tan B}{1 \mp \tan A\tan B}$ | Divide the sine formula by the cosine formula, then divide top and bottom by $\cos A\cos B$.
+Double angle for sine | $\sin 2\theta = 2\sin\theta\cos\theta$ | Put $A = B = \theta$ in the formula for $\sin(A + B)$.
+Double angle for cosine | $\cos 2\theta = \cos^2\theta - \sin^2\theta = 2\cos^2\theta - 1 = 1 - 2\sin^2\theta$ | Put $A = B = \theta$ in the formula for $\cos(A + B)$, then use $\sin^2\theta + \cos^2\theta = 1$.
+Double angle for tangent | $\tan 2\theta = \dfrac{2\tan\theta}{1 - \tan^2\theta}$ | Put $A = B = \theta$ in the formula for $\tan(A + B)$.
+Ranges of inverse trigonometry | $\sin^{-1}x$ in $\left[-\dfrac\pi2, \dfrac\pi2\right]$, $\cos^{-1}x$ in $[0, \pi]$, $\tan^{-1}x$ in $\left(-\dfrac\pi2, \dfrac\pi2\right)$ | Each trigonometric function repeats, so it is restricted to one stretch where it is one-to-one before it is inverted.
+All solutions on an interval | $\sin\theta = k$: $\theta$ and $\pi - \theta$; $\cos\theta = k$: $\theta$ and $-\theta$; $\tan\theta = k$: $\theta$ and $\theta + \pi$; then add full turns | These are the pairs of points on the unit circle with the same height, the same distance across, or the same slope.

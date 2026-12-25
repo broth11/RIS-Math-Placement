@@ -1,0 +1,1230 @@
+@@page 1 | Vertical and horizontal line tests | 4.01 | | Functions and inverses | NC | mai
+Use a graph to decide whether a relation is a function and whether its inverse is a function.
+@@mcq Key idea
+What does it mean when some horizontal line meets the graph of a function $f$ twice?
+* The inverse of $f$ is not a function :: Two inputs share one output, so the inverse would need two answers there.
+- $f$ is not a function :: That is decided by vertical lines. ::: Swapped the vertical line test with the horizontal one.
+- $f$ has two $y$-intercepts :: A function has at most one $y$-intercept. ::: Read the horizontal line as the $y$-axis.
+- The inverse of $f$ is the same as $f$ :: Meeting a line twice says nothing of the kind. ::: Linked the test to self-inverse functions.
+~plan A horizontal line stands for one output. Ask how many inputs reach it.
+>> [[plot -4 4 -2 8 | fn x^2 | ha 4 | @ -2,4 2,4]] || The line y = 4 is reached from two inputs.
+>> $f(-2) = f(2) = 4$, for example || Read two inputs that give one output.
+~rule Horizontal line test | $y = 4$ meets this graph twice
+>> $f^{-1}(4)$ would be both $-2$ and $2$ || Ask what the inverse should return.
+~rule One-to-one function | this $f$ is not one-to-one
+~check A function sends each input to one output. Here $4$ has no single input to go back to.
+@@mcq Conclusion
+The graph of $y = x^2 - 4$ is shown. Which statement is true?
+
+[[plot -4 4 -5 6 | fn x^2-4]]
+* It is a function, but its inverse is not :: Every vertical line meets it once, and many horizontal lines meet it twice.
+- It is a function, and so is its inverse :: Try a horizontal line such as $y = 0$. ::: Checked vertical lines only.
+- It is not a function, but its inverse is :: Try any vertical line. ::: Swapped the two line tests.
+- Neither it nor its inverse is a function :: Each $x$ has only one point on this graph. ::: Thought a curve that turns cannot be a function.
+~plan Test both directions, vertical lines first and then horizontal lines.
+>> Every vertical line meets the graph once || Slide a vertical line across the picture.
+~rule Vertical line test | the relation passes
+>> $y = 0$ meets it at $x = -2$ and $x = 2$ || Slide a horizontal line up and down.
+~rule Horizontal line test | the graph fails
+~check Solving $x^2 - 4 = 0$ gives two inputs, $\pm 2$, for the single output $0$.
+?? solve(x**2-4,x)==[-2,2]
+@@mcq Common mistake
+Which graph shows a relation that is **not** a function?
+* $x = y^2$ :: At $x = 4$ the points $(4, 2)$ and $(4, -2)$ are both on it.
+- $y = x^3$ :: Each $x$ has one cube. ::: Judged by the shape and did not test a vertical line.
+- $y = |x|$ :: Each $x$ has one absolute value. ::: Thought a corner stops a graph being a function.
+- $y = 3$ :: Every input has the single output $3$. ::: Applied the horizontal line test to decide whether it is a function.
+~plan Look for one input with two outputs.
+>> [[plot -2 6 -3 3 | fn sqrt(x) ; 0 6 | fn -sqrt(x) ; 0 6 | vd 4 | @ 4,2 4,-2]] || The curve x = y² with the line x = 4.
+>> $y^2 = 4$ gives $y = 2$ or $y = -2$ || Put $x = 4$ into $x = y^2$.
+~rule Vertical line test | the line $x = 4$ meets the curve twice
+~check The other three can each be written as $y$ equals one expression in $x$.
+?? sorted(solve(y**2-4,y))==[-2,2]
+@@mcq Definition
+Which function has an inverse function when its domain is all real numbers?
+* $f(x) = x^3 + 2$ :: It increases everywhere, so no output is repeated.
+- $f(x) = x^2 - 3$ :: Compare $f(1)$ with $f(-1)$. ::: Overlooked that opposite inputs share a square.
+- $f(x) = |x - 1|$ :: Compare $f(0)$ with $f(2)$. ::: Missed that the V shape repeats its heights.
+- $f(x) = 5$ :: Every input gives the same output. ::: Thought a horizontal line graph passes the horizontal line test.
+~plan An inverse function exists only when no output is used twice. Look for a graph that never turns or stays level.
+>> $x^3$ increases as $x$ increases || Follow the graph from left to right.
+~rule One-to-one function | adding $2$ only lifts the graph
+>> $f(-1) = f(1)$ for $x^2 - 3$ and $f(0) = f(2)$ for $|x - 1|$ || Find a repeated output in the others.
+~check Solving $y = x^3 + 2$ gives exactly one value, $x = \sqrt[3]{y - 2}$, for every $y$.
+?? (lambda f: f(-1)==f(1))(lambda v: v**2-3) and abs(0-1)==abs(2-1)
+@@frq Basic | A circle
+The graph of $x^2 + y^2 = 9$ is a circle with center $(0, 0)$ and radius $3$.
+(a) [2] Is this relation a function? Give a reason.
+~plan One vertical line that crosses the circle twice is enough to settle it.
+>> $0^2 + y^2 = 9$, so $y = 3$ or $y = -3$ || Put $x = 0$ into the equation. || M1
+~rule Vertical line test | use the line $x = 0$
+>> Not a function, since $x = 0$ has two outputs || State the conclusion with its reason. || R1
+~rule Function | this input has two outputs
+>> [[plot -6 6 -4 4 | fn sqrt(9-x^2) ; -3 3 | fn -sqrt(9-x^2) ; -3 3 | vd 0 | @ 0,3 0,-3]]
+~check The line $x = 1$ also crosses twice, at $y = \pm\sqrt8$.
+= No. The input $0$ has the outputs $3$ and $-3$.
+?? sorted(solve(y**2-9,y))==[-3,3]
+(b) [2] The top half of the circle is $y = \sqrt{9 - x^2}$. Is the inverse of this function a function? Give a reason.
+~plan Now test horizontal lines on the upper half only.
+>> $\sqrt{9 - x^2} = 2$ gives $x^2 = 5$, so $x = \pm\sqrt5$ || Find where one horizontal line, here $y = 2$, meets the graph. || M1
+~rule Horizontal line test | use the line $y = 2$
+>> No, two inputs give the output $2$ || State the conclusion. || R1
+~rule One-to-one function | the top half is not one-to-one
+~check The picture is symmetric in the $y$-axis, so every height below $3$ is reached twice.
+= No. The line $y = 2$ meets the graph twice.
+?? sorted(solve(sqrt(9-x**2)-2,x))==[-sqrt(5),sqrt(5)]
+@@frq On-level | Restrict a parabola
+Let $f(x) = x^2 - 6x + 5$, with domain all real numbers.
+(a) [2] Show that $f$ does not have an inverse function.
+~plan Two different inputs with the same output are enough. The two zeros are easy to find.
+>> $(x - 1)(x - 5) = 0$, so $f(1) = 0$ and $f(5) = 0$ || Factor to find two inputs with one output. || M1
+~rule Zero product property | the factors are $x - 1$ and $x - 5$
+>> $f$ is not one-to-one, so it has no inverse function || Draw the conclusion. || R1
+~rule Horizontal line test | the line $y = 0$ meets the graph twice
+~check Direct values agree: $1 - 6 + 5 = 0$ and $25 - 30 + 5 = 0$.
+= $f(1) = f(5) = 0$
+?? solve(x**2-6*x+5,x)==[1,5]
+(b) [2] Find the smallest value of $k$ for which $f$ with domain $x \ge k$ has an inverse function.
+~plan The graph must be cut where it turns, so that only one side is left.
+>> $k = -\dfrac{-6}{2(1)} = 3$ || Find the $x$-coordinate of the vertex. || M1
+~rule Axis of symmetry | $a = 1$, $b = -6$
+>> [[plot -1 7 -5 6 | fd x^2-6x+5 ; -1 3 | fn x^2-6x+5 ; 3 7 | pt 3,-4 s (3, −4)]] || The solid part, x ≥ 3, never repeats a height.
+>> $k = 3$ || To the right of the vertex the graph only increases. || A1
+~rule One-to-one function | increasing on $x \ge 3$
+~check A smaller start such as $x \ge 2$ would still hold both $f(2) = -3$ and $f(4) = -3$.
+= $k = 3$
+?? solve(diff(x**2-6*x+5,x),x)==[3]
+@@frq Advanced | A cubic with two turns
+The function $f(x) = x^3 - 3x$ has a local maximum at $(-1, 2)$ and a local minimum at $(1, -2)$.
+
+[[plot -3 3 -4 4 | fn x^3-3x | @ -1,2 1,-2]]
+(a) [2] Use $f(-2)$ and $f(1)$ to explain why $f$ has no inverse function.
+~plan Work out the two values asked for and compare them.
+>> $f(-2) = -8 + 6 = -2$ and $f(1) = 1 - 3 = -2$ || Substitute both inputs. || M1
+~rule Function notation | the inputs are $-2$ and $1$
+>> Two inputs share the output $-2$, so the inverse is not a function || Explain what the equal values mean. || R1
+~rule One-to-one function | $f$ repeats an output
+~check On the graph the level line through the minimum meets the curve again at $x = -2$.
+= $f(-2) = f(1) = -2$
+?? (lambda f: f(-2)==f(1)==-2)(lambda v: v**3-3*v)
+(b) [2] Find the largest interval of $x$ containing $0$ on which $f$ has an inverse function.
+~plan Keep the piece through the origin that runs only one way.
+>> $f$ decreases from $x = -1$ to $x = 1$ || Read the part of the graph between the two turning points. || M1
+~rule Increasing and decreasing | it turns at $x = -1$ and at $x = 1$
+>> $-1 \le x \le 1$ || Take the whole of that piece. || A1
+~rule Horizontal line test | each height on this piece is used once
+~check Going past either end makes the graph turn back, which repeats heights.
+= $-1 \le x \le 1$
+?? solve(diff(x**3-3*x,x),x)==[-1,1]
+(c) [2] For this restricted function, state the domain of $f^{-1}$.
+~plan The inverse takes the old outputs as its inputs.
+>> Range of the piece: $f(1) = -2$ up to $f(-1) = 2$ || Find the lowest and highest outputs on the interval. || M1
+~rule Domain and range | the range of the piece is $[-2, 2]$
+>> $-2 \le x \le 2$ || Use that range as the domain of the inverse. || A1
+~rule Inverse domain and range | domain of $f^{-1}$ is the range of $f$
+~check The point $(0, 0)$ of $f$ gives $f^{-1}(0) = 0$, and $0$ lies in this domain.
+= $-2 \le x \le 2$
+?? [(x**3-3*x).subs(x,v) for v in (1,-1)]==[-2,2]
+@@page 2 | Composite functions | 4.02 | | Composite functions | NC | mai
+Put one function inside another, find a value or a formula, and find where the result is defined.
+@@mcq First step
+Let $f(x) = 3x - 1$ and $g(x) = x^2$. What do you work out first to find $(f \circ g)(4)$?
+* $g(4)$ :: The function written nearest to the input acts first.
+- $f(4)$ :: Read $f(g(4))$ from the inside. ::: Read the symbols from left to right.
+- $f(4) \cdot g(4)$ :: The small circle is not a multiplication. ::: Read $\circ$ as a product.
+- $f(g(x))$ for every $x$ :: This works, but it is more than you need first. ::: Thought a formula is needed before any value.
+~plan Rewrite the composite with brackets and start at the innermost one.
+>> $(f \circ g)(4) = f(g(4))$ || Rewrite the circle notation.
+~rule Composite function | $g$ is inside $f$
+>> $g(4) = 16$, then $f(16) = 47$ || Work from the inside out.
+~check In the other order, $g(f(4)) = 121$, which is different, so the order matters.
+?? (lambda f,g: f(g(4))==47 and g(f(4))==121)(lambda v:3*v-1, lambda v:v**2)
+@@mcq Common mistake
+Let $f(x) = x + 4$ and $g(x) = x^2$. Which is $(g \circ f)(x)$?
+* $(x + 4)^2$ :: The whole of $f(x)$ is squared.
+- $x^2 + 4$ :: This puts $g$ inside $f$. ::: Built the composite in the reverse order.
+- $x^3 + 4x^2$ :: Composing is not multiplying. ::: Multiplied the two functions.
+- $x^2 + 16$ :: Squaring a sum gives three terms, not two. ::: Squared each term of the bracket separately.
+~plan The function $f$ is inside, so its whole output goes wherever $g$ has an $x$.
+>> $g(f(x)) = g(x + 4)$ || Replace $f(x)$ by its rule.
+~rule Composite function | the inside is $x + 4$
+>> $g(x + 4) = (x + 4)^2$ || Put the bracket into $g$.
+~check At $x = 1$: $f(1) = 5$ and $g(5) = 25$, and $(1 + 4)^2 = 25$.
+?? expand((x+4)**2)!=x**2+16
+@@mcq Conclusion
+The table shows two functions. What is $g(f(2))$?
+
+| $x$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $5$
+| $f(x)$ ¦ $4$ ¦ $5$ ¦ $1$ ¦ $2$
+| $g(x)$ ¦ $5$ ¦ $1$ ¦ $2$ ¦ $3$
+* $3$ :: $f(2) = 5$ and $g(5) = 3$.
+- $4$ :: This starts with $g$. ::: Worked out $f(g(2))$, the reverse order.
+- $5$ :: This is only the inside value. ::: Stopped after finding $f(2)$.
+- $1$ :: This is $g(2)$, with $f$ left out. ::: Read $g(2)$ straight from the table.
+~plan Find the inside value in the $f$ row, then use it as the input in the $g$ row.
+>> $f(2) = 5$ || Read the $f$ row under $x = 2$.
+~rule Function notation | the input is $2$
+>> $g(5) = 3$ || Use that output as the next input.
+~rule Composite function | $f$ first, then $g$
+~check Going backward, $g$ gives $3$ only at $x = 5$, and $f$ gives $5$ only at $x = 2$.
+@@mcq Key idea
+$h(x) = \sqrt{2x + 7}$ can be written as $f(g(x))$. Which pair works?
+* $g(x) = 2x + 7$ and $f(x) = \sqrt{x}$ :: The inside is under the root, and the root acts last.
+- $g(x) = \sqrt{x}$ and $f(x) = 2x + 7$ :: Test this pair at $x = 1$. ::: Put the outside function inside.
+- $g(x) = 2x$ and $f(x) = \sqrt{x} + 7$ :: The $7$ is under the root in $h$. ::: Took the $7$ out of the root.
+- $g(x) = x + 7$ and $f(x) = \sqrt{2x}$ :: This gives $\sqrt{2x + 14}$. ::: Did not substitute the whole inside into $f$.
+~plan Think of the order of the calculation: what is done to $x$ first, and what is done last?
+>> First $2x + 7$, last the square root || List the operations in order.
+~rule Composite function | $g = 2x + 7$, $f = \sqrt{\;}$
+>> $f(g(x)) = \sqrt{2x + 7}$ || Put the pair together.
+~check At $x = 1$ both sides are $3$.
+?? sqrt(2*1+7)==3
+@@frq Basic | Two composites
+Let $f(x) = 4x - 3$ and $g(x) = x^2 + 1$.
+(a) [2] Find $(f \circ g)(3)$.
+~plan Work from the inside: $g$ first, then $f$.
+>> $g(3) = 9 + 1 = 10$ || Find the inside value. || M1
+~rule Composite function | $(f \circ g)(3) = f(g(3))$
+>> $f(10) = 40 - 3 = 37$ || Put that value into $f$. || A1
+~check The formula $4(x^2 + 1) - 3 = 4x^2 + 1$ also gives $37$ at $x = 3$.
+= $37$
+?? 4*(3**2+1)-3==37
+(b) [2] Find $(g \circ f)(x)$ in expanded form.
+~plan This time all of $f(x)$ goes into $g$.
+>> $g(4x - 3) = (4x - 3)^2 + 1$ || Replace every $x$ in $g$ by $4x - 3$. || M1
+~rule Composite function | the inside is $4x - 3$
+>> $= 16x^2 - 24x + 10$ || Expand the square and add $1$. || A1
+~rule Square of a binomial | $a = 4x$, $b = 3$
+~check At $x = 0$: $f(0) = -3$ and $g(-3) = 10$, which matches the constant term.
+= $16x^2 - 24x + 10$
+?? expand((4*x-3)**2+1)==16*x**2-24*x+10
+@@frq On-level | Solve with a composite
+Let $f(x) = 2x + 5$ and $g(x) = x^2 - x$.
+(a) [3] Show that $g(f(x)) = 4x^2 + 18x + 20$.
+~plan Substitute the whole of $2x + 5$ for each $x$ in $g$, using brackets.
+>> $g(f(x)) = (2x + 5)^2 - (2x + 5)$ || Put $f(x)$ in place of both copies of $x$. || M1
+~rule Composite function | two places take $2x + 5$
+>> $= 4x^2 + 20x + 25 - 2x - 5$ || Expand the square and remove the bracket. || A1
+~rule Square of a binomial | $a = 2x$, $b = 5$
+>> $= 4x^2 + 18x + 20$ || Collect like terms. || A1
+~check At $x = -1$: $f(-1) = 3$ and $g(3) = 6$, while $4 - 18 + 20 = 6$.
+= $4x^2 + 18x + 20$
+?? expand((2*x+5)**2-(2*x+5))==4*x**2+18*x+20
+(b) [3] Solve $g(f(x)) = 0$.
+~plan Use the quadratic from part (a). It factors once the common $2$ is taken out.
+>> $2(2x^2 + 9x + 10) = 0$ || Set the expression to zero and take out $2$. || M1
+>> $2(2x + 5)(x + 2) = 0$ || Factor the trinomial. || A1
+~rule Splitting the middle term | $9 = 4 + 5$, with $4 \times 5 = 2 \times 10$
+>> $x = -\dfrac52$ or $x = -2$ || Set each factor to zero. || A1
+~rule Zero product property | the factors are $2x + 5$ and $x + 2$
+~check $g$ is zero at $0$ and $1$, and $f(-2.5) = 0$, $f(-2) = 1$.
+= $x = -\dfrac52$ or $x = -2$
+?? sorted(solve((2*x+5)**2-(2*x+5),x))==[-R(5,2),-2]
+@@frq Advanced | Domain of a composite
+Let $f(x) = \dfrac{1}{x - 2}$ and $g(x) = \sqrt{x + 3}$.
+(a) [1] Write down $(f \circ g)(x)$.
+~plan Put the root wherever $f$ has an $x$.
+>> $f(g(x)) = \dfrac{1}{\sqrt{x + 3} - 2}$ || Replace $x$ in $f$ by $\sqrt{x + 3}$. || A1
+~rule Composite function | the inside is $\sqrt{x + 3}$
+~check At $x = 6$ the root is $3$ and the value is $1$, the same as $f(3)$.
+= $\dfrac{1}{\sqrt{x + 3} - 2}$
+?? simplify(1/(sqrt(x+3)-2)).subs(x,6)==1
+(b) [3] Find the domain of $f \circ g$.
+~plan The root must exist, and then the denominator must not be zero. Both conditions apply.
+>> $x + 3 \ge 0$, so $x \ge -3$ || Make the inside function defined. || M1
+~rule Even root domain | the radicand is $x + 3$
+>> $\sqrt{x + 3} = 2$ when $x = 1$ || Find where the denominator is zero. || A1
+~rule Excluded values | $\sqrt{x + 3} - 2 \ne 0$
+>> $x \ge -3$, $\; x \ne 1$ || Join the two conditions. || A1
+~rule Domain and range | the inputs that pass both tests
+~check $x = -3$ is allowed, giving $-\tfrac12$, but $x = 1$ makes the bottom $0$.
+= $x \ge -3$, $x \ne 1$
+?? solve(sqrt(x+3)-2,x)==[1]
+(c) [2] Solve $(f \circ g)(x) = \dfrac13$.
+~plan Equal fractions with numerator $1$ have equal denominators.
+>> $\sqrt{x + 3} - 2 = 3$, so $\sqrt{x + 3} = 5$ || Equate the denominators and isolate the root. || M1
+~rule Cross multiplication | $1 \times 3 = 1 \times (\sqrt{x + 3} - 2)$
+>> $x = 22$ || Square both sides and subtract $3$. || A1
+~rule Squaring both sides | $x + 3 = 25$
+~check Going forward again, $g(22) = 5$ and then $f$ returns $\tfrac13$.
+= $x = 22$
+?? solve(1/(sqrt(x+3)-2)-R(1,3),x)==[22]
+@@page 3 | Inverse functions | 4.03 | 1 | Inverse functions | NC | mai
+Find an inverse function, restrict a domain when it is needed, and state the domain and range of the inverse.
+@@mcq Key idea
+$f$ has an inverse function and $f(2) = 7$. What must be true?
+* $f^{-1}(7) = 2$ :: The inverse sends the output $7$ back to the input $2$.
+- $f^{-1}(2) = 7$ :: This repeats $f$ instead of undoing it. ::: Kept the input and output in their original places.
+- $f^{-1}(7) = \dfrac17$ :: The $-1$ is not an exponent here. ::: Read $f^{-1}$ as a reciprocal.
+- $f^{-1}(2) = \dfrac17$ :: The inverse of a function is not one divided by it. ::: Took the reciprocal of the output.
+~plan An inverse runs the function backward, so swap the input and the output.
+>> $(2, 7)$ is on $f$, so $(7, 2)$ is on $f^{-1}$ || Swap the two coordinates.
+~rule Inverse points | $a = 2$, $b = 7$
+~check Then $f(f^{-1}(7)) = f(2) = 7$, so the two undo each other.
+@@mcq Common mistake
+Which is the inverse of $f(x) = 3x + 6$?
+* $f^{-1}(x) = \dfrac{x - 6}{3}$ :: Undo the steps in reverse order: subtract $6$, then divide by $3$.
+- $f^{-1}(x) = \dfrac{x}{3} - 6$ :: Check this with $f(1) = 9$. ::: Undid the steps in the original order.
+- $f^{-1}(x) = \dfrac{1}{3x + 6}$ :: This is the reciprocal. ::: Read the $-1$ as a power.
+- $f^{-1}(x) = -3x - 6$ :: Changing signs does not undo the function. ::: Took the negative of $f$.
+~plan Swap $x$ and $y$, then make $y$ the subject.
+>> $x = 3y + 6$ || Write $y = 3x + 6$ and swap the letters.
+~rule Finding an inverse | $y = 3x + 6$
+>> $y = \dfrac{x - 6}{3}$ || Subtract $6$, then divide by $3$.
+~rule Balancing an equation | the same step on both sides
+~check The point $(1, 9)$ on $f$ comes back as $1$.
+?? solve(3*y+6-x,y)==[x/3-2]
+@@mcq Conclusion
+Let $f(x) = x^3 + 1$. Which point lies on the graph of $y = f^{-1}(x)$?
+* $(9, 2)$ :: Since $f(2) = 9$, the inverse takes $9$ back to $2$.
+- $(2, 9)$ :: This point is on $f$ itself. ::: Did not swap the coordinates.
+- $(-2, -9)$ :: Changing both signs is a half turn. ::: Reflected through the origin instead of in $y = x$.
+- $(2, \tfrac19)$ :: The inverse is not the reciprocal. ::: Took one over the output.
+~plan Find a point of $f$ first, then mirror it in the line $y = x$.
+>> $f(2) = 8 + 1 = 9$ || Work out one point of $f$.
+>> $(9, 2)$ is on $f^{-1}$ || Swap the coordinates.
+~rule Inverse graph | $(2, 9)$ mirrors to $(9, 2)$
+>> [[plot -2 11 -2 11 | fn x^3+1 ; -1.4 2.15 | fn cbrt(x-1) | fd x | pt 2,9 e (2, 9) | pt 9,2 n (9, 2)]] || The two points are mirror images in the dashed line y = x.
+~check Cubing the answer $2$ and adding $1$ rebuilds $9$.
+?? 2**3+1==9
+@@mcq Key idea
+Which restriction of the domain gives $f(x) = (x + 1)^2$ an inverse function?
+* $x \ge -1$ :: The vertex is at $x = -1$, and to its right the graph only increases.
+- $x \ge -2$ :: Compare $f(-2)$ with $f(0)$. ::: Started the domain on the far side of the vertex.
+- $x \le 0$ :: Compare $f(-2)$ with $f(0)$. ::: Cut the graph at the origin in place of the vertex.
+- All real numbers :: Then $f(-2) = f(0)$. ::: Thought every quadratic has an inverse function.
+~plan Cut the parabola at its vertex, so that no height is used twice. Choose the largest such piece among the options.
+>> Vertex $(-1, 0)$ || Read the vertex from the square.
+~rule Vertex form | $h = -1$, $k = 0$
+>> [[plot -5 3 -1 6 | fd (x+1)^2 ; -5 -1 | fn (x+1)^2 ; -1 3 | pt -1,0 n (−1, 0)]]
+>> $x \ge -1$ || Keep one side of the vertex.
+~rule One-to-one function | increasing on $x \ge -1$
+~check On $x \ge -2$ both $-2$ and $0$ give $1$, so that domain fails.
+?? (-2+1)**2==(0+1)**2
+@@frq Basic | A linear function
+Let $f(x) = 5 - 3x$.
+(a) [2] Find $f^{-1}(x)$.
+~plan Swap the letters and solve for the new $y$. Watch the negative coefficient.
+>> $x = 5 - 3y$ || Swap $x$ and $y$ in $y = 5 - 3x$. || M1
+~rule Finding an inverse | $y = 5 - 3x$
+>> $f^{-1}(x) = \dfrac{5 - x}{3}$ || Solve for $y$. || A1
+~rule Balancing an equation | add $3y$, subtract $x$, divide by $3$
+~check Feeding $2$ into the original gives $-1$, which the inverse undoes.
+= $f^{-1}(x) = \dfrac{5 - x}{3}$
+?? solve(5-3*y-x,y)==[R(5,3)-x/3]
+(b) [2] Show that $f(f^{-1}(x)) = x$.
+~plan Put the inverse inside $f$ and simplify until only $x$ is left.
+>> $f\left(\dfrac{5 - x}{3}\right) = 5 - 3 \cdot \dfrac{5 - x}{3}$ || Substitute $f^{-1}(x)$ into $f$. || M1
+~rule Composite function | the inside is the inverse
+>> $= 5 - (5 - x) = x$ || Cancel the $3$ and remove the bracket. || AG
+>> Both functions undo each other || State what has been shown. || R1
+~rule Inverse functions | $f(f^{-1}(x)) = x$
+~check With $x = 8$: $f^{-1}(8) = -1$ and $f(-1) = 8$.
+= $f(f^{-1}(x)) = x$
+?? simplify(5-3*(5-x)/3-x)==0
+@@frq On-level | Half a parabola
+Let $f(x) = (x - 2)^2 + 3$ for $x \ge 2$.
+(a) [3] Find $f^{-1}(x)$.
+~plan Swap the letters, then undo the steps. The domain of $f$ decides the sign of the root.
+>> $x = (y - 2)^2 + 3$ || Swap $x$ and $y$. || M1
+~rule Finding an inverse | the old domain becomes $y \ge 2$
+>> $y - 2 = \sqrt{x - 3}$ || Subtract $3$ and take the root that is not negative, since $y \ge 2$. || A1
+~rule Square root of a square | $y - 2 \ge 0$
+>> $f^{-1}(x) = 2 + \sqrt{x - 3}$ || Add $2$. || A1
+>> [[plot -1 9 -1 9 | fn (x-2)^2+3 ; 2 4.45 | fn 2+sqrt(x-3) ; 3 9 | fd x | pt 2,3 w (2, 3) | pt 3,2 s (3, 2)]] || The graphs mirror each other in y = x.
+~check Test one pair: $f$ sends $4$ to $7$, and the inverse sends $7$ back.
+= $f^{-1}(x) = 2 + \sqrt{x - 3}$
+?? simplify((2+sqrt(x-3)-2)**2+3-x)==0
+(b) [2] State the domain and range of $f^{-1}$.
+~plan They are the range and domain of $f$, swapped.
+>> Range of $f$: $y \ge 3$. Domain of $f$: $x \ge 2$ || Read both from the original function. || M1
+~rule Domain and range | the lowest point is $(2, 3)$
+>> Domain $x \ge 3$, range $y \ge 2$ || Swap them. || A1
+~rule Inverse domain and range | swap the two sets
+~check The root $\sqrt{x - 3}$ needs $x \ge 3$, which agrees.
+= Domain $x \ge 3$, range $y \ge 2$
+?? (2-2)**2+3==3
+(c) [2] Find $a$ such that $f^{-1}(a) = 5$.
+~plan Undoing the inverse means using $f$ itself.
+>> $a = f(5)$ || Apply $f$ to both sides. || M1
+~rule Inverse points | $(a, 5)$ on $f^{-1}$ means $(5, a)$ on $f$
+>> $a = 3^2 + 3 = 12$ || Substitute $5$. || A1
+~check Substituting $12$ lands on $5$, the input we started from.
+= $a = 12$
+?? (5-2)**2+3==12
+@@frq Advanced | A quotient
+Let $f(x) = \dfrac{2x + 1}{x - 3}$, for $x \ne 3$.
+(a) [4] Find $f^{-1}(x)$.
+~plan After swapping, $y$ appears twice. Clear the fraction, then gather every $y$ on one side.
+>> $x = \dfrac{2y + 1}{y - 3}$ || Swap $x$ and $y$. || M1
+~rule Finding an inverse | $y = f(x)$ rewritten with the letters swapped
+>> $x(y - 3) = 2y + 1$ || Multiply both sides by $y - 3$. || A1
+>> $xy - 2y = 3x + 1$ || Expand and collect the terms in $y$ on the left. || M1
+~rule Distributive property | $x(y - 3) = xy - 3x$
+>> $f^{-1}(x) = \dfrac{3x + 1}{x - 2}$ || Take out $y$ and divide by $x - 2$. || A1
+~check Round trip from $4$: out to $9$, and back to $4$.
+= $f^{-1}(x) = \dfrac{3x + 1}{x - 2}$
+?? solve((2*y+1)/(y-3)-x,y)==[(3*x+1)/(x-2)]
+(b) [2] Write down the range of $f$.
+~plan The range of $f$ is the domain of its inverse, so look at the new denominator.
+>> $f^{-1}$ is undefined when $x = 2$ || Find the value that makes $x - 2$ zero. || M1
+~rule Excluded values | $x - 2 \ne 0$
+>> $y \ne 2$ || Every other output is reached by $f$. || A1
+~rule Inverse domain and range | range of $f$ is the domain of $f^{-1}$
+~check Solving $f(x) = 2$ gives $2x + 1 = 2x - 6$, which is impossible.
+= $y \ne 2$
+?? solve((2*x+1)/(x-3)-2,x)==[]
+@@page 4 | Exponential growth and decay graphs | 4.04 | | Exponential functions | NC | mai
+Tell growth from decay, find the asymptote and intercepts, and draw the graph.
+@@mcq Key idea
+Which function shows exponential decay?
+* $y = 4(0.7)^x$ :: The multiplier $0.7$ is between $0$ and $1$.
+- $y = 0.7(4)^x$ :: Look at the number that is raised to the power $x$. ::: Judged by the number in front instead of the base.
+- $y = -4x + 0.7$ :: This falls, but not by a constant factor. ::: Chose a decreasing line.
+- $y = 7(1.4)^x$ :: The multiplier is above $1$. ::: Missed that a base above $1$ means growth.
+~plan Decay means each step of $1$ multiplies by a number below $1$. Read the base, not the coefficient.
+>> Let $b$ be the multiplier, so $b = 0.7$ and $0 < b < 1$ || Read the number that carries the exponent $x$.
+~rule Exponential decay | $a = 4$, multiplier $0.7$
+~check From $x = 0$ to $x = 1$ the value drops from $4$ to $2.8$.
+?? 4*R(7,10)<4
+@@mcq Common mistake
+What is the horizontal asymptote of $y = 2^x - 3$?
+* $y = -3$ :: As $x$ decreases, $2^x$ gets close to $0$, so $y$ gets close to $-3$.
+- $y = 0$ :: That is the asymptote of $2^x$ before it is moved. ::: Forgot the shift down.
+- $x = -3$ :: A horizontal line has the form $y = $ a number. ::: Wrote a vertical line.
+- $y = -2$ :: This is the $y$-intercept, $2^0 - 3$. ::: Mixed up the intercept with the asymptote.
+~plan The graph is $y = 2^x$ moved. See where the original asymptote goes.
+>> As $x \to -\infty$, $2^x \to 0$ || Look at the far left of the graph.
+~rule Exponential asymptote | $b = 2$, $k = -3$
+>> $y \to -3$ || Subtract $3$ from the values.
+>> [[plot -6 4 -5 6 | fn 2^x-3 | ha -3 | name -4,-2.3 y = −3]]
+~check At $x = -5$ the value is $\dfrac{1}{32} - 3$, just above $-3$.
+?? limit(2**x-3,x,-oo)==-3
+@@mcq Conclusion
+Which equation matches the graph?
+
+[[plot -3 4 -1 9 | fn 3*0.5^x | @ 0,3 -1,6]]
+* $y = 3\left(\dfrac12\right)^x$ :: It passes through $(0, 3)$ and halves at each step to the right.
+- $y = 3(2)^x$ :: Does this one fall or rise? ::: Missed that the graph shows decay.
+- $y = \dfrac12(3)^x$ :: Check the $y$-intercept. ::: Swapped the starting value and the multiplier.
+- $y = 6\left(\dfrac12\right)^x$ :: The point $(0, 6)$ is not on the graph. ::: Used the height at $x = -1$ as the starting value.
+~plan The point on the $y$-axis gives the number in front, and a second point gives the multiplier.
+>> The value at $x = 0$ is $3$ || Read the point $(0, 3)$ on the graph.
+~rule Exponential function | the number in front is $3$
+>> The multiplier is $\dfrac12$ || Going right from $(-1, 6)$ to $(0, 3)$ halves the height.
+~rule Exponential decay | $6 \times \tfrac12 = 3$
+~check At $x = 1$ the formula gives $1.5$, and the curve is at that height.
+?? 3*R(1,2)**-1==6
+@@mcq First step
+What is the $y$-intercept of $y = 5(1.2)^x$?
+* $5$ :: $1.2^0 = 1$, so only the $5$ is left.
+- $1.2$ :: This is the multiplier. ::: Gave the base as the intercept.
+- $6$ :: This is the value at $x = 1$. ::: Used $x = 1$ in place of $x = 0$.
+- $0$ :: An exponential graph of this form does not pass through the origin. ::: Took $1.2^0$ to be $0$.
+~plan An intercept on the $y$-axis has $x = 0$.
+>> $y = 5(1.2)^0 = 5(1) = 5$ || Put $x = 0$ into the equation.
+~rule Zero exponent | $1.2^0 = 1$
+~check At $x = 1$ the value is $6$, which is $5$ grown by $20\%$.
+?? 5*R(6,5)**0==5
+@@frq Basic | A table and a sketch
+Let $f(x) = 3 \cdot 2^x$.
+(a) [2] Find $f(-1)$, $f(0)$ and $f(2)$.
+~plan Substitute each input, taking care with the negative exponent.
+>> $f(-1) = 3 \cdot \dfrac12 = \dfrac32$ || Use the negative exponent for $2^{-1}$. || M1
+~rule Negative exponent | $a = 2$, $n = 1$
+>> $f(0) = 3$ and $f(2) = 12$ || Work out the other two powers. || A1
+~check Each step of $1$ doubles: $\dfrac32$, $3$, $6$, $12$.
+= $f(-1) = \dfrac32$, $f(0) = 3$, $f(2) = 12$
+?? [3*2**R(v) for v in (-1,0,2)]==[R(3,2),3,12]
+(b) [2] Sketch the graph of $y = f(x)$, showing the asymptote and the $y$-intercept.
+~plan Plot the three values, then let the curve flatten toward the $x$-axis on the left.
+>> Asymptote $y = 0$, intercept $(0, 3)$ || Read the two key features from the equation. || A1
+~rule Exponential asymptote | nothing is added, so $k = 0$
+>> [[plot -4 3 -1 14 | fn 3*2^x | @ 0,3 2,12 | name -2.8,1.2 y = 0]] || Join the points with a smooth increasing curve that never touches the axis. || A1
+~check The curve passes through $(1, 6)$, which the sketch also shows.
+= A rising curve through $(0, 3)$ with asymptote $y = 0$
+?? 3*2**1==6
+@@frq On-level | Intercepts of a shifted curve
+Let $g(x) = 2^{-x} - 4$.
+(a) [2] State whether $g$ shows growth or decay, and give the equation of the asymptote.
+~plan Rewrite the negative exponent as a power of a fraction, and look at what is subtracted.
+>> $2^{-x} = \left(\dfrac12\right)^x$, a base below $1$ || Write the power with a positive exponent. || M1
+~rule Negative exponent | $2^{-x} = \dfrac{1}{2^x}$
+>> Decay, with asymptote $y = -4$ || Read the shift. || A1
+~rule Exponential asymptote | $b = \dfrac12$, $k = -4$
+~check $g(0) = -3$ and $g(1) = -3.5$, so the values fall toward $-4$.
+= Decay, asymptote $y = -4$
+?? limit(2**(-x)-4,x,oo)==-4
+(b) [3] Find the coordinates of both intercepts.
+~plan Set $x = 0$ for one intercept and $y = 0$ for the other. Match the bases for the second.
+>> $g(0) = 1 - 4 = -3$, giving $(0, -3)$ || Put $x = 0$ into $g$. || A1
+~rule Zero exponent | $2^0 = 1$
+>> $2^{-x} = 4 = 2^2$ || Set $g(x) = 0$ and write $4$ as a power of $2$. || M1
+~rule Matching exponents | base $2$ on both sides
+>> $x = -2$, giving $(-2, 0)$ || Compare the exponents. || A1
+>> [[plot -5 5 -5 6 | fn 2^(-x)-4 | ha -4 | pt 0,-3 ne (0, −3) | pt -2,0 ne (−2, 0)]]
+~check $2^{2} - 4 = 0$ confirms the point $(-2, 0)$.
+= $(0, -3)$ and $(-2, 0)$
+?? solve(2**(-x)-4,x)==[-2]
+(c) [1] State the range of $g$.
+~plan The curve stays above its asymptote.
+>> $y > -4$ || A power of $2$ is positive, so $g(x)$ is more than $-4$. || A1
+~rule Domain and range | the lowest level is not reached
+~check The lowest values drawn, far to the right, are just above $-4$.
+= $y > -4$
+?? (2**(-x)-4).subs(x,20)>-4
+@@frq Advanced | Find the equation
+The graph of $y = a \cdot b^x + c$ has the asymptote $y = 1$. It passes through $(0, 5)$ and $(2, 37)$.
+
+[[plot -3 3 -5 45 | fn 4*3^x+1 | ha 1 | pt 0,5 nw (0, 5) | pt 2,37 nw (2, 37)]]
+(a) [1] Write down the value of $c$.
+~plan The asymptote is the level that the power term is added to.
+>> $c = 1$ || Read the asymptote $y = c$. || A1
+~rule Exponential asymptote | the line is $y = 1$
+~check The curve flattens at height $1$ on the left.
+= $c = 1$
+?? limit(4*3**x+1,x,-oo)==1
+(b) [2] Find the value of $a$.
+~plan At $x = 0$ the power is $1$, so the $y$-intercept gives $a$ directly.
+>> $5 = a \cdot b^0 + 1$ || Substitute the point $(0, 5)$. || M1
+~rule Zero exponent | $b^0 = 1$
+>> $a = 4$ || Solve $5 = a + 1$. || A1
+~check The intercept is $4$ above the asymptote.
+= $a = 4$
+?? 4*1+1==5
+(c) [2] Find the value of $b$.
+~plan Use the second point. The base of an exponential function is positive.
+>> $37 = 4b^2 + 1$ || Substitute the point $(2, 37)$. || M1
+~rule Exponential function | $a = 4$, $c = 1$
+>> $b = 3$ || Then $b^2 = 9$. Take the positive root. || A1
+~rule Solving with even powers | only $b > 0$ is allowed for a base
+~check Putting $9$ back into the line reproduces $37$.
+= $b = 3$
+?? solve(4*b**2+1-37,b)==[-3,3]
+(d) [2] Solve $a \cdot b^x + c = 325$ using your values.
+~plan Isolate the power, then write the other side as a power of the same base.
+>> $4 \cdot 3^x = 324$, so $3^x = 81$ || Subtract $1$ and divide by $4$. || M1
+~rule Balancing an equation | the same steps on both sides
+>> $x = 4$ || Write $81$ as $3^4$. || A1
+~rule Matching exponents | $3^x = 3^4$
+~check The other order, tried at the same input, ends at $325$.
+= $x = 4$
+?? solve(4*3**x+1-325,x)==[4]
+@@page 5 | The number e and compound interest | 4.05 | 4 | Exponential functions | C | mai
+See where the number e comes from and use it for interest that is compounded continuously.
+@@mcq Definition
+Which value does $\left(1 + \dfrac1n\right)^n$ approach as $n$ becomes very large?
+* $2.718\ldots$ :: This limit is the number $e$.
+- $1$ :: The base gets close to $1$, but the exponent grows at the same time. ::: Took the limit of the base and ignored the exponent.
+- $2$ :: This is the value when $n = 1$. ::: Stopped at the first value.
+- It grows without limit :: The values level off. ::: Thought a larger exponent always wins.
+~plan Test the expression for larger and larger $n$ and watch the values.
+>> $n = 10$: $2.5937$. $\; n = 1000$: $2.7169$ || Put two large values of $n$ into the calculator.
+>> [[plot 0 40 1.8 3 | fn (1+1/x)^x ; 1 40 | ha 2.718 | name 30,2.82 y = e | noyt | name 1,2 2]] || The values rise toward the dashed line.
+>> Limit $e = 2.718\ldots$ || Name the number that the values approach.
+~rule The number e | $n \to \infty$
+~check At $n = 10^6$ the calculator shows $2.71828$, the start of $e$.
+?? near(limit((1+1/x)**x,x,oo),2.718)
+@@mcq First step
+$\$2000$ earns $5\%$ per year, compounded continuously. Which expression gives the amount after $3$ years?
+* $2000e^{0.15}$ :: The exponent is the rate times the time, $0.05 \times 3$.
+- $2000e^{15}$ :: Write the rate as a decimal. ::: Used $5$ instead of $0.05$.
+- $2000(1.05)^3$ :: This compounds once each year. ::: Used the yearly formula.
+- $2000e^{0.05} \cdot 3$ :: The time belongs in the exponent. ::: Multiplied by the time.
+~plan The word continuously points to the formula with $e$.
+>> $P = 2000$, $r = 0.05$, $t = 3$ || Let $P$ be the start, $r$ the rate and $t$ the years.
+>> $2000e^{0.05 \times 3} = 2000e^{0.15}$ || Put the values into the formula.
+~rule Continuous compounding | $P = 2000$, $r = 0.05$, $t = 3$
+~check The result, about $2324$, is a little above $2000(1.05)^3 \approx 2315$.
+?? near(2000*exp(R(15,100)),2324,0.001)
+@@mcq Key idea
+The same rate and time are used. Which way of compounding gives the most money?
+* Continuously :: More periods give more interest on interest, and continuous is the limit.
+- Once a year :: This has the fewest periods. ::: Thought one large payment beats many small ones.
+- Monthly :: There is a way with even more periods. ::: Stopped at the most frequent everyday choice.
+- All give the same :: Interest on interest differs between them. ::: Assumed the yearly rate alone fixes the result.
+~plan Compare how often interest is added and starts to earn interest itself.
+>> $\left(1 + \dfrac{0.1}{1}\right)^1 = 1.1$, $\; \left(1 + \dfrac{0.1}{12}\right)^{12} = 1.1047$, $\; e^{0.1} = 1.1052$ || Compare one year at $10\%$.
+~rule Compound interest | $P = 1$, $r = 0.1$, $t = 1$
+~check The three values rise as the number of periods rises.
+?? (1+R(1,120))**12<exp(R(1,10))
+@@mcq Common mistake
+Which is the exact solution of $e^{0.04t} = 2$?
+* $t = \dfrac{\ln 2}{0.04}$ :: Take the natural logarithm of both sides, then divide.
+- $t = \dfrac{2}{0.04}$ :: The exponent cannot be taken down without a logarithm. ::: Dropped the base $e$.
+- $t = \ln\dfrac{2}{0.04}$ :: Take the logarithm first and divide after. ::: Divided inside the logarithm.
+- $t = \dfrac{2}{0.04e}$ :: $e^{0.04t}$ is a power, not a product. ::: Treated the power as $e \times 0.04t$.
+~plan The unknown is in an exponent of $e$, so the natural logarithm brings it down.
+>> $0.04t = \ln 2$ || Take the natural logarithm of both sides.
+~rule Logarithm undoes exponential | $\ln(e^u) = u$
+>> $t = \dfrac{\ln 2}{0.04}$ || Divide by $0.04$.
+~check This is about $17.3$, and $e^{0.693} \approx 2$.
+?? near(exp(0.04*(log(2)/0.04)),2)
+@@frq Basic | A deposit
+Ploy deposits $5000$ baht at $3\%$ per year, compounded continuously.
+(a) [2] Find the value after $8$ years.
+~plan Use the continuous formula with the rate as a decimal.
+>> $A = 5000e^{0.03 \times 8}$ || Substitute the amount, rate and time. || M1
+~rule Continuous compounding | $P = 5000$, $r = 0.03$, $t = 8$
+>> $A = 6356.25 \; (6356.245\ldots)$ baht || Evaluate on the calculator. || A1
+~check Simple interest would give $6200$, and compounding should give a little more.
+= $6356.25$ baht
+?? near(5000*exp(0.24),6356.25,0.0001)
+(b) [2] Find how much interest is earned in those $8$ years.
+~plan Interest is what the account holds beyond the first deposit.
+>> $6356.25 - 5000$ || Subtract the deposit from the final value. || M1
+~rule Compound interest | the start is $5000$
+>> $= 1356.25$ baht || Give the difference. || A1
+~check $1356$ is about $27\%$ of $5000$, more than the simple $24\%$.
+= $1356.25$ baht
+?? near(5000*exp(0.24)-5000,1356.25,0.0001)
+@@frq On-level | Two accounts
+Arun has $20\,000$ baht to invest at $4.2\%$ per year for $5$ years.
+(a) [2] Find the value if the interest is compounded quarterly.
+~plan Quarterly means $4$ periods a year, each with a quarter of the rate.
+>> $A = 20000\left(1 + \dfrac{0.042}{4}\right)^{4 \times 5}$ || Substitute $n = 4$ into the formula. || M1
+~rule Compound interest | $P = 20000$, $r = 0.042$, $n = 4$, $t = 5$
+>> $A = 24\,646.56 \; (24646.562\ldots)$ baht || Work out the power and multiply. || A1
+~check About $4.2\%$ a year for $5$ years is near $23$ percent, so about $24\,600$ is sensible.
+= $24\,646.56$ baht
+?? near(20000*(1+0.042/4)**20,24646.56,0.0000001)
+(b) [2] Find the value if the interest is compounded continuously.
+~plan Replace the period formula by the one with $e$.
+>> $A = 20000e^{0.042 \times 5}$ || Substitute into the continuous formula. || M1
+~rule Continuous compounding | $P = 20000$, $r = 0.042$, $t = 5$
+>> $A = 24\,673.56 \; (24673.560\ldots)$ baht || Work out this power on the calculator. || A1
+~check It must be a little more than the quarterly value, and it is.
+= $24\,673.56$ baht
+?? near(20000*exp(0.21),24673.56,0.00001)
+(c) [1] How much more does continuous compounding give?
+~plan Compare the two unrounded values.
+>> $24673.561\ldots - 24646.562\ldots = 27.00$ baht || Subtract the quarterly value from the continuous one. || A1
+~rule Keep unrounded values | round only the difference
+~check The gap is about $0.1\%$ of the total, small as expected.
+= $27.00$ baht
+?? near(20000*exp(0.21)-20000*(1+0.042/4)**20,27.00,0.001)
+@@frq Advanced | Time and rate
+An account pays interest compounded continuously.
+(a) [3] At $5.5\%$ per year, how long does it take an amount to double?
+~plan The starting amount cancels, so solve for the time when the factor is $2$.
+>> Let $t$ be the number of years, so $e^{0.055t} = 2$ || The start cancels when the amount is twice the start. || M1
+~rule Continuous compounding | $r = 0.055$, and the start cancels
+>> $0.055t = \ln 2$ || Take the natural logarithm of both sides. || M1
+~rule Logarithm undoes exponential | $\ln(e^{0.055t}) = 0.055t$
+>> $t = 12.6 \; (12.603\ldots)$ years || Divide by $0.055$. || A1
+>> [[plot 0 20 0 3 | fn e^(0.055x) | ha 2 | pt 12.6,2 se (12.6, 2) | xl t (years) | yl times the start]]
+~check Growing for $12.6$ years multiplies the money by about $2$.
+= $12.6$ years
+?? near(log(2)/0.055,12.6)
+(b) [3] What rate is needed for the amount to triple in $15$ years? Give it as a percent.
+~plan Now the time is known and the rate is the unknown in the exponent.
+>> $e^{15r} = 3$ || Set the growth factor to $3$. || M1
+~rule Continuous compounding | $t = 15$, final amount $3P$
+>> $r = \dfrac{\ln 3}{15} = 0.0732408\ldots$ || Take logarithms and divide by $15$. || A1
+>> $7.32\%$ per year || Write the decimal as a percent. || A1
+~rule Percent as a decimal | $0.0732 = 7.32\%$
+~check Multiplying time by rate gives $1.098$, whose exponential is close to $3$.
+= $7.32\%$
+?? near(log(3)/15*100,7.32)
+@@page 6 | Compound interest with the calculator | 4.06 | 5 | Exponential functions | C | mai
+Use the compound interest formula with the calculator to find amounts, times and rates.
+@@mcq Key idea
+Money earns $6\%$ per year, compounded monthly. By what factor is it multiplied each month?
+* $1.005$ :: Each month adds $6\% \div 12 = 0.5\%$.
+- $1.06$ :: This is a whole year without monthly compounding. ::: Used the yearly rate each month.
+- $1.5$ :: $0.5\%$ is $0.005$ as a decimal. ::: Read $0.5\%$ as $0.5$.
+- $0.005$ :: This is only the interest, not the factor. ::: Left out the money already there.
+~plan Share the yearly rate over the $12$ periods, then add $1$ for the money already there.
+>> $\dfrac{0.06}{12} = 0.005$ || Find the rate for one month.
+>> $1 + 0.005 = 1.005$ || Add the $100\%$ already there.
+~rule Compound interest | $r = 0.06$, $n = 12$
+~check $1.005^{12} \approx 1.0617$, a little over $6\%$ a year.
+?? 1+R(6,100)/12==R(1005,1000)
+@@mcq First step
+$\$9000$ is invested at $5\%$ per year, compounded twice a year, for $4$ years. How many times is interest added?
+* $8$ :: There are $2$ periods in each of the $4$ years.
+- $4$ :: This counts the years. ::: Ignored the twice a year.
+- $2$ :: This is the number each year. ::: Counted one year only.
+- $24$ :: Twice a year is not monthly. ::: Used $12$ periods a year.
+~plan Multiply the periods each year by the number of years.
+>> $nt = 2 \times 4 = 8$ || Let $n$ be the periods per year and $t$ the years.
+~rule Compound interest | $n = 2$, $t = 4$
+~check Listing them, one in June and one in December of each year, gives eight.
+?? 2*4==8
+@@mcq Common mistake
+To solve $12000(1.004)^m = 15000$ for the number of months $m$, which is correct?
+* $m = \dfrac{\ln 1.25}{\ln 1.004}$ :: Divide by $12000$ first, then use logarithms.
+- $m = \dfrac{15000}{12000 \times 1.004}$ :: The unknown is an exponent, not a factor. ::: Divided by the base as if it were a coefficient.
+- $m = \ln\dfrac{1.25}{1.004}$ :: A quotient of logarithms is not the logarithm of a quotient. ::: Combined the two logarithms wrongly.
+- $m = \dfrac{\ln 15000}{\ln 1.004}$ :: The $12000$ must be removed first. ::: Took logarithms before isolating the power.
+~plan Isolate the power first, then bring the exponent down with logarithms.
+>> $1.004^m = 1.25$ || Divide by $12000$.
+>> $m = \dfrac{\ln 1.25}{\ln 1.004}$ || Take logarithms and divide.
+~rule Power law of logarithms | $\ln(1.004^m) = m\ln 1.004$
+~check The value is about $56$, and $12000(1.004)^{56} \approx 15000$.
+?? near(12000*1.004**(log(1.25)/log(1.004)),15000)
+@@mcq Conclusion
+A savings goal is first reached when $t = 7.2$ years in the formula, but interest is paid only at the end of each full year. When is the goal reached?
+* At the end of year $8$ :: After $7$ years the amount is still short.
+- At the end of year $7$ :: At $t = 7$ the goal is not yet reached. ::: Rounded to the nearest whole number.
+- After exactly $7.2$ years :: No interest is added between year ends. ::: Ignored when the interest is paid.
+- At the end of year $9$ :: Year $8$ is already past $7.2$. ::: Added a whole extra year.
+~plan The amount changes only at year ends, so choose the first year end past $7.2$.
+>> $7 < 7.2 < 8$ || Place the value between two year ends.
+>> The goal is reached at the end of year $8$ || Round up to the next payment.
+~rule Rounding to suit the context | $7.2$ years, paid yearly
+~check At year $7$ the time is still short of $7.2$, so the money is short.
+?? ceiling(R(72,10))==8
+@@frq Basic | Monthly interest
+Mali invests $12\,000$ baht at $3.6\%$ per year, compounded monthly.
+(a) [2] Find the value after $6$ years.
+~plan Count the months and find the rate for one month.
+>> $A = 12000\left(1 + \dfrac{0.036}{12}\right)^{72}$ || Put $n = 12$ and $nt = 72$ into the formula. || M1
+~rule Compound interest | $P = 12000$, $r = 0.036$, $n = 12$, $t = 6$
+>> $A = 14\,888.41 \; (14888.413\ldots)$ baht || Evaluate on the calculator. || A1
+~check Simple interest would give $14\,592$, so a little more is right.
+= $14\,888.41$ baht
+?? near(12000*1.003**72,14888.41,0.00001)
+(b) [2] How much interest has the account earned in that time?
+~plan Take the original deposit away from the value.
+>> $14888.41 - 12000$ || Subtract the deposit. || M1
+~rule Compound interest | the start is $12000$
+>> $= 2888.41$ baht || State the interest. || A1
+~check This is about $24\%$ of the deposit over $6$ years.
+= $2888.41$ baht
+?? near(12000*1.003**72-12000,2888.41,0.00001)
+@@frq On-level | Reaching a target
+Krit invests $12\,000$ baht at $5\%$ per year, compounded once a year.
+(a) [1] Write an expression for the value after $t$ years.
+~plan Each year multiplies the amount by the same factor.
+>> Let $A$ be the value: $A = 12000(1.05)^t$ || Write the start times the yearly factor raised to $t$. || A1
+~rule Exponential growth | $a = 12000$, $r = 0.05$
+~check At $t = 0$ it gives $12\,000$.
+= $12000(1.05)^t$
+?? 12000*R(105,100)**0==12000
+(b) [3] After how many full years is the value first more than $20\,000$ baht?
+~plan Find the exact time when the value equals the target, then round up.
+>> $12000(1.05)^t = 20000$, so $1.05^t = \dfrac53$ || Set the value to the target and divide by $12000$. || M1
+~rule Balancing an equation | divide both sides by $12000$
+>> $t = \dfrac{\ln(5/3)}{\ln 1.05} = 10.47\ldots$ || Solve with logarithms, or use the calculator's solver. || A1
+~rule Power law of logarithms | $\ln(1.05^t) = t\ln 1.05$
+>> $11$ years || Round up, since interest is paid at year ends. || A1
+~rule Rounding to suit the context | $10.47$ years
+>> [[plot 0 14 0 26000 | fn 12000*1.05^x | ha 20000 | xl t (years) | yl baht | step 2 5000]]
+~check After $10$ years the value is $19\,546.74$, and after $11$ it is $20\,524.07$.
+= $11$ years
+?? near(12000*1.05**10,19546.74,0.00001) and near(12000*1.05**11,20524.07,0.00001)
+@@frq Advanced | Find the rate
+An investment of $8000$ baht grows to $11\,500$ baht in $7$ years, with interest compounded quarterly.
+(a) [3] Find the yearly interest rate.
+~plan There are $28$ equal quarters. Undo the power with a root, then undo the quarter.
+>> $8000\left(1 + \dfrac r4\right)^{28} = 11500$ || Write the formula with $n = 4$ and $t = 7$. || M1
+~rule Compound interest | $P = 8000$, $A = 11500$, $nt = 28$
+>> $1 + \dfrac r4 = 1.4375^{1/28}$ || Divide by $8000$ and take the $28$th root. || A1
+~rule Rational exponent | $\sqrt[28]{1.4375} = 1.4375^{1/28}$
+>> $r = 4(1.4375^{1/28} - 1) = 0.05218\ldots$, so $5.22\%$ || Subtract $1$ and multiply by $4$. || A1
+~check Running the account for $28$ quarters at that rate reaches the $11\,500$ target.
+= $5.22\%$
+?? near(4*(R(14375,10000)**R(1,28)-1)*100,5.22)
+(b) [2] At that rate, what is the value after $12$ years?
+~plan Keep the unrounded factor and extend the number of quarters.
+>> $A = 8000 \cdot (1.4375^{1/28})^{48}$ || Use $48$ quarters with the stored factor. || M1
+~rule Keep unrounded values | keep every digit of the quarterly factor
+>> $A = 14\,903$ baht $(14903.04\ldots)$ || Work out the value on the calculator. || A1
+~check $5$ more years at about $5.3\%$ multiplies $11500$ by about $1.3$.
+= $14\,903$ baht
+?? near(8000*R(14375,10000)**R(48,28),14903.04,0.0001)
+@@page 7 | Log functions, graphs and transformations | 4.07 | 3,4 | Logarithmic functions | NC | mai
+Read the domain, asymptote and intercepts of a logarithmic function and describe how its graph has been moved.
+@@mcq Key idea
+What is the domain of $f(x) = \log_2(x - 5)$?
+* $x > 5$ :: The input of a logarithm must be positive.
+- $x \ge 5$ :: A logarithm of $0$ has no value. ::: Included the value that makes the input zero.
+- $x > -5$ :: Set $x - 5 > 0$. ::: Took the sign from the bracket unchanged.
+- $x > 0$ :: That is the domain of $\log_2 x$ before it is moved. ::: Ignored the shift.
+~plan Only positive numbers have logarithms, so require the bracket to be positive.
+>> $x - 5 > 0$ || Write the condition on the input.
+~rule Positive argument | $X = x - 5$
+>> $x > 5$ || Add $5$ to both sides.
+~check $x = 6$ gives $\log_2 1 = 0$, while $x = 5$ would need $\log_2 0$.
+?? solve_univariate_inequality(x-5>0,x,relational=False)==Interval.open(5,oo)
+@@mcq Common mistake
+Which is the vertical asymptote of $y = \ln(x + 4) + 1$?
+* $x = -4$ :: The input of $\ln$ reaches $0$ there.
+- $x = 4$ :: $x + 4 = 0$ gives a negative value. ::: Copied the sign from inside the bracket.
+- $y = 1$ :: A logarithm has a vertical asymptote, not a horizontal one. ::: Treated the $+1$ as an asymptote.
+- $x = 0$ :: That belongs to $\ln x$ before it is moved. ::: Forgot the horizontal shift.
+~plan The asymptote is where the input of the logarithm is zero.
+>> $x + 4 = 0$ || Set the input equal to zero.
+~rule Logarithm graph | the input is $x + 4$
+>> $x = -4$ || Subtract $4$ from both sides.
+~check At $x = -3.999$ the value is very negative, about $-5.9$.
+?? limit(log(x+4)+1,x,-4,'+')==-oo
+@@mcq Conclusion
+Which change takes the graph of $y = \log x$ to the graph of $y = \log(x - 3) + 2$?
+* $3$ units right and $2$ units up :: Inside moves sideways the opposite way, and outside moves up.
+- $3$ units left and $2$ units up :: $x - 3$ moves the graph the other way. ::: Read the minus sign as a move to the left.
+- $2$ units right and $3$ units down :: The two numbers have different jobs. ::: Swapped the inside and outside numbers.
+- $3$ units right and $2$ units down :: The $+2$ raises every point. ::: Read the plus sign outside as a move down.
+~plan Separate the change inside the logarithm from the change outside.
+>> $x - 3$ inside: $3$ right. $\; +2$ outside: $2$ up || Read the two changes.
+~rule Shifting a graph | $h = 3$, $k = 2$
+>> [[plot -1 10 -3 5 | fd ln(x)/ln(10) | fn ln(x-3)/ln(10)+2 | pt 1,0 n (1, 0) | pt 4,2 n (4, 2)]] || The point (1, 0) moves to (4, 2).
+~check The point $(1, 0)$ becomes $(4, 2)$, and $\log 1 + 2 = 2$.
+?? (4-3==1) and log(1,10)+2==2
+@@mcq First step
+Which point is on the graph of $y = \log_3 x - 2$ and on the $x$-axis?
+* $(9, 0)$ :: There $\log_3 x = 2$, so $x = 3^2$.
+- $(2, 0)$ :: Set $\log_3 x = 2$ and rewrite it as a power. ::: Read the $2$ as the $x$-value.
+- $(1, 0)$ :: That is for $\log_3 x$ before it is moved. ::: Used the intercept of the parent graph.
+- $(6, 0)$ :: $3^2$ is not $3 \times 2$. ::: Multiplied the base by the exponent.
+~plan An $x$-intercept has $y = 0$. Then change the logarithm into a power.
+>> $\log_3 x = 2$ || Set $y = 0$.
+>> $x = 3^2 = 9$ || Write the logarithm statement as a power.
+~rule Meaning of a logarithm | $b = 3$, $a = 2$
+~check The height at $x = 9$ really is zero.
+?? log(9,3)-2==0
+@@frq Basic | A table and a sketch
+Let $f(x) = \log_2 x$.
+(a) [2] Find $f\left(\dfrac12\right)$, $f(1)$ and $f(8)$.
+~plan Ask what power of $2$ gives each number.
+>> $2^{-1} = \dfrac12$, so $f\left(\dfrac12\right) = -1$ || Rewrite the first as a power of $2$. || M1
+~rule Meaning of a logarithm | $b = 2$, $c = \dfrac12$
+>> $f(1) = 0$ and $f(8) = 3$ || Since $2^0 = 1$ and $2^3 = 8$. || A1
+~check The graph below passes through all three points.
+= $f\left(\dfrac12\right) = -1$, $f(1) = 0$, $f(8) = 3$
+?? [log(R(1,2),2),log(1,2),log(8,2)]==[-1,0,3]
+(b) [2] Sketch the graph of $y = f(x)$, showing the asymptote.
+~plan A logarithm graph is the mirror image of $y = 2^x$ in the line $y = x$.
+>> Vertical asymptote $x = 0$, intercept $(1, 0)$ || State the key features. || A1
+~rule Logarithm graph | $a = 1$, $b = 2$
+>> [[plot -1 9 -3 4 | fn ln(x)/ln(2) | vd 0 | @ 1,0 8,3 | name 1.2,-2.5 x = 0]] || Draw a smooth increasing curve close to the y-axis on the left. || A1
+~check The points from part (a) lie on the curve.
+= An increasing curve through $(1, 0)$ with asymptote $x = 0$
+?? log(8,2)==3
+@@frq On-level | A moved logarithm
+Let $g(x) = \log_2(x + 4) - 1$.
+(a) [2] Write down the domain and the equation of the asymptote.
+~plan The input of the logarithm fixes both.
+>> $x + 4 > 0$, so $x > -4$ || Require a positive input. || A1
+~rule Positive argument | $X = x + 4$
+>> $x = -4$ || The asymptote is at the edge of the domain. || A1
+~rule Logarithm graph | moved $4$ left
+~check The graph gets steeper toward $x = -4$.
+= Domain $x > -4$, asymptote $x = -4$
+?? limit(log(x+4,2)-1,x,-4,'+')==-oo
+(b) [3] Find both intercepts.
+~plan Set $x = 0$ for the $y$-intercept, and $y = 0$ for the other.
+>> $g(0) = \log_2 4 - 1 = 1$, giving $(0, 1)$ || Substitute $x = 0$. || A1
+~rule Meaning of a logarithm | $\log_2 4 = 2$
+>> $\log_2(x + 4) = 1$ || Set $g(x) = 0$ and isolate the logarithm. || M1
+>> $x + 4 = 2$, so $(-2, 0)$ || Write as a power and solve. || A1
+~rule Meaning of a logarithm | $2^1 = x + 4$
+>> [[plot -5 8 -4 4 | fn ln(x+4)/ln(2)-1 | vd -4 | pt 0,1 nw (0, 1) | pt -2,0 se (−2, 0)]]
+~check $\log_2 2 - 1 = 0$ confirms $(-2, 0)$.
+= $(0, 1)$ and $(-2, 0)$
+?? solve(log(x+4,2)-1,x)==[-2]
+(c) [2] Describe the transformations that take $y = \log_2 x$ to $y = g(x)$.
+~plan Compare the inside and outside changes with the parent function.
+>> $x + 4$ inside moves the graph $4$ units left || Read the change inside. || A1
+~rule Shifting a graph | $h = -4$
+>> $-1$ outside moves it $1$ unit down || Read the change outside. || A1
+~rule Transformations | $k = -1$
+~check The point $(1, 0)$ moves to $(-3, -1)$, and $g(-3) = -1$.
+= $4$ units left and $1$ unit down
+?? log(-3+4,2)-1==-1
+@@frq Advanced | Find the function
+The graph of $y = \log_b(x - h) + k$ has the asymptote $x = 1$. It passes through $(2, 3)$ and $(10, 5)$.
+
+[[plot -1 12 -1 7 | fn ln(x-1)/ln(3)+3 | vd 1 | @ 2,3 10,5]]
+(a) [1] Write down $h$.
+~plan The asymptote is where the input is zero.
+>> $h = 1$ || Read the asymptote $x = h$. || A1
+~rule Logarithm graph | the input $x - h$ is $0$ at $x = 1$
+~check To the left of $x = 1$ there is no curve.
+= $h = 1$
+?? 2-1==1
+(b) [2] Find $k$.
+~plan At $x = 2$ the input is $1$, and the logarithm of $1$ is zero.
+>> $3 = \log_b 1 + k$ || Substitute the point $(2, 3)$. || M1
+~rule Meaning of a logarithm | $\log_b 1 = 0$
+>> $k = 3$ || Read the value. || A1
+~check The point $(2, 3)$ is then on the curve for any base.
+= $k = 3$
+?? log(1,3)+3==3
+(c) [2] Find $b$.
+~plan Use the second point and turn the logarithm into a power.
+>> $5 = \log_b 9 + 3$, so $\log_b 9 = 2$ || Substitute $(10, 5)$ and subtract $3$. || M1
+>> $b^2 = 9$, so $b = 3$ || Write as a power. A base is positive. || A1
+~rule Meaning of a logarithm | $a = 2$, $c = 9$
+~check Testing the second given point, the curve has height $5$ there.
+= $b = 3$
+?? log(9,3)+3==5
+(d) [2] Find the inverse function, $f^{-1}(x)$, where $f(x) = \log_b(x - h) + k$ with your values.
+~plan Swap the letters and undo the logarithm with a power.
+>> $x = \log_3(y - 1) + 3$, so $\log_3(y - 1) = x - 3$ || Swap $x$ and $y$ and isolate the logarithm. || M1
+~rule Finding an inverse | $f(x) = \log_3(x - 1) + 3$
+>> $f^{-1}(x) = 3^{x - 3} + 1$ || Write as a power and add $1$. || A1
+~rule Meaning of a logarithm | $3^{x - 3} = y - 1$
+~check The point $(10, 5)$ on $f$ gives $f^{-1}(5) = 3^2 + 1 = 10$.
+= $f^{-1}(x) = 3^{x - 3} + 1$
+?? log(3**2+1-1,3)+3==5
+@@page 8 | Using exponent and log rules to solve equations | 4.08 | 4,7 | Logarithmic functions | NC | mai
+Use the laws of exponents and logarithms to rewrite expressions and solve equations.
+@@mcq Key idea
+Which is equal to $\log_b \dfrac{x^3}{y}$?
+* $3\log_b x - \log_b y$ :: The quotient gives a subtraction and the power comes down.
+- $\dfrac{3\log_b x}{\log_b y}$ :: A quotient inside is not a quotient outside. ::: Divided the two logarithms.
+- $3(\log_b x - \log_b y)$ :: Only $x$ is cubed. ::: Applied the power to the whole fraction.
+- $\log_b 3x - \log_b y$ :: A power comes down as a factor. ::: Turned the power into a multiplication inside.
+~plan Apply the quotient law first, then the power law to the cubed term.
+>> $\log_b x^3 - \log_b y$ || Split the fraction.
+~rule Quotient law of logarithms | the top is $x^3$
+>> $3\log_b x - \log_b y$ || Bring the power down.
+~rule Power law of logarithms | $n = 3$
+~check With $b = 2$, $x = 4$, $y = 8$: $\log_2 8 = 3$, and $3(2) - 3 = 3$.
+?? log(R(64,8),2)==3
+@@mcq Common mistake
+Which equals $\log 2 + \log 50$?
+* $2$ :: $\log(2 \times 50) = \log 100$.
+- $\log 52$ :: A sum of logarithms is the logarithm of a product. ::: Added the two numbers.
+- $\log 2 \times \log 50$ :: The laws turn a sum into one logarithm of a product. ::: Changed the addition into multiplying the logs.
+- $\log 25$ :: Adding logarithms multiplies the numbers. ::: Divided instead of multiplying.
+~plan Two logarithms with the same base combine into one.
+>> $\log(2 \times 50) = \log 100$ || Combine the sum into one logarithm.
+~rule Product law of logarithms | $x = 2$, $y = 50$
+>> $\log 100 = 2$ || Base $10$ and $10^2 = 100$.
+~check Estimating each logarithm separately, $0.30 + 1.70$ agrees.
+?? 2*50==100 and near(log(100,10),2)
+@@mcq First step
+What is the best first step to solve $2^{x + 1} = 32$?
+* Write $32$ as $2^5$ :: With equal bases, the exponents must be equal.
+- Divide both sides by $2$ to get $x + 1 = 16$ :: The $2$ is a base, not a factor. ::: Divided the base like a coefficient.
+- Take the square root of both sides :: The unknown is in the exponent. ::: Treated the equation as a quadratic.
+- Write $32$ as $16 + 16$ :: A sum does not help match the powers. ::: Used addition in place of a power.
+~plan Make both sides powers of the same base.
+>> $2^{x + 1} = 2^5$, so $x + 1 = 5$ || Write $32$ as a power of $2$ and compare.
+~rule Matching exponents | base $2$
+>> $x = 4$ || Subtract $1$ from both sides.
+~check Raising $2$ to the new exponent rebuilds $32$.
+?? solve(2**(x+1)-32,x)==[4]
+@@mcq Conclusion
+Solving $\log_2(x - 3) + \log_2(x + 3) = 4$ leads to $x = 5$ and $x = -5$. Which values are solutions?
+* $x = 5$ only :: At $x = -5$ both inputs are negative.
+- $x = -5$ and $x = 5$ :: Check the inputs of the logarithms. ::: Kept both roots of the quadratic.
+- $x = -5$ only :: Substituting it gives a logarithm of a negative number. ::: Chose the root that does not fit.
+- Neither :: At $x = 5$ the inputs are $2$ and $8$. ::: Rejected a valid root.
+~plan Each logarithm needs a positive input, so test the roots.
+>> $x = -5$: $x - 3 = -8 < 0$ || Test the first root in the inputs.
+~rule Positive argument | $X = x - 3$
+>> $x = 5$: $\log_2 2 + \log_2 8 = 1 + 3 = 4$ || Test the other root in the equation.
+~rule Extraneous solution | keep only $x = 5$
+~check The product $(x - 3)(x + 3) = 16$ gives $x^2 = 25$, which is where both roots came from.
+?? log(2,2)+log(8,2)==4
+@@frq Basic | Two equations
+Solve each equation.
+(a) [3] $5^{2x - 1} = 125$
+~plan Both sides can be powers of $5$.
+>> $5^{2x - 1} = 5^3$ || Write $125$ as a power of $5$. || M1
+~rule Matching exponents | base $5$ on both sides
+>> $2x - 1 = 3$ || Compare the exponents. || A1
+>> $x = 2$ || Add $1$, then divide by $2$. || A1
+~check With $x = 2$ the left side collapses to $125$.
+= $x = 2$
+?? 5**(2*2-1)==125
+(b) [2] $\log_2(x + 3) = 4$
+~plan Rewrite the logarithm statement as a power.
+>> $x + 3 = 2^4$ || Undo the logarithm. || M1
+~rule Meaning of a logarithm | $b = 2$, $a = 4$
+>> $x = 13$ || Subtract $3$. || A1
+~check Sixteen is $2$ to the fourth, matching the right side.
+= $x = 13$
+?? solve(log(x+3,2)-4,x)==[13]
+@@frq On-level | Laws of logarithms
+Let $\log_a 2 = p$ and $\log_a 5 = q$.
+(a) [2] Write $\log_a 50$ in terms of $p$ and $q$.
+~plan Break $50$ into its factors of $2$ and $5$.
+>> $50 = 2 \times 5^2$ || Factor the number. || M1
+~rule Product law of logarithms | the factors are $2$ and $25$
+>> $\log_a 50 = p + 2q$ || Split the product and bring the power down. || A1
+~rule Power law of logarithms | $\log_a 5^2 = 2q$
+~check Trying base ten, the two sides both come to about $1.699$.
+= $p + 2q$
+?? near(N(log(2,10)+2*log(5,10)),float(N(log(50,10))))
+(b) [2] Write $\log_a \dfrac45$ in terms of $p$ and $q$.
+~plan Write the fraction using only $2$ and $5$.
+>> $\log_a \dfrac{2^2}{5} = 2\log_a 2 - \log_a 5$ || Use the quotient and power laws. || M1
+~rule Quotient law of logarithms | the top is $2^2$
+>> $= 2p - q$ || Substitute $p$ and $q$. || A1
+~check A numerical test in base ten gives about $-0.097$ on each side.
+= $2p - q$
+?? near(N(2*log(2,10)-log(5,10)),float(N(log(R(4,5),10))))
+(c) [4] Solve $\log_6 x + \log_6(x - 5) = 2$.
+~plan Combine the two logarithms into one, then turn it into a quadratic and check the roots.
+>> $\log_6(x(x - 5)) = 2$ || Combine the left side. || M1
+~rule Product law of logarithms | the two inputs are $x$ and $x - 5$
+>> $x^2 - 5x = 36$, so $(x - 9)(x + 4) = 0$ || Write as a power and factor. || A1
+~rule Meaning of a logarithm | $6^2 = 36$
+>> $x = 9$ or $x = -4$ || Use the zero product property. || A1
+~rule Zero product property | the two factors
+>> $x = 9$ only || Reject $-4$, since $\log_6(-4)$ is undefined. || R1
+~rule Positive argument | both $x > 0$ and $x > 5$ are needed
+~check The two logarithms add to $\log_6 36$, which equals $2$.
+= $x = 9$
+?? solve(x*(x-5)-36,x)==[-4,9]
+@@frq Advanced | Hidden quadratics
+Solve each equation.
+(a) [4] $9^x - 4 \cdot 3^x - 45 = 0$
+~plan Since $9^x = (3^x)^2$, the equation is a quadratic in $3^x$.
+>> Let $u$ be $3^x$, so $u^2 - 4u - 45 = 0$ || Write $9^x$ as $(3^x)^2$. || M1
+~rule Power of a power | $9^x = (3^2)^x = (3^x)^2$
+>> $(u - 9)(u + 5) = 0$, so $u = 9$ or $u = -5$ || Factor and solve. || A1
+~rule Factoring a trinomial | $p = -9$, $q = 5$
+>> $3^x = 9$, since $3^x$ is never $-5$ || Reject the negative value. || R1
+>> $x = 2$ || Write $9$ as $3^2$. || A1
+~rule Matching exponents | $3^x = 3^2$
+~check Back in the original equation, the three terms cancel to nothing.
+= $x = 2$
+?? 9**2-4*3**2-45==0
+(b) [3] $(\ln x)^2 - \ln x^5 + 6 = 0$
+~plan Rewrite $\ln x^5$ so that only $\ln x$ appears, then treat it as one unknown.
+>> $(\ln x)^2 - 5\ln x + 6 = 0$ || Bring the power down. || M1
+~rule Power law of logarithms | $\ln x^5 = 5\ln x$
+>> $(\ln x - 2)(\ln x - 3) = 0$, so $\ln x = 2$ or $3$ || Factor in $\ln x$. || A1
+~rule Zero product property | the two brackets
+>> $x = e^2$ or $x = e^3$ || Undo the natural logarithm. || A1
+~rule Logarithm undoes exponential | $e^{\ln x} = x$
+~check At $x = e^2$: $4 - 10 + 6 = 0$.
+= $x = e^2$ or $x = e^3$
+?? sorted(solve(log(x)**2-5*log(x)+6,x),key=N)==[exp(2),exp(3)]
+@@page 9 | Change of base | 4.09 | 7,8 | Logarithmic functions | C | mai
+Rewrite a logarithm in another base, evaluate it with the calculator and solve equations that mix bases.
+@@mcq Key idea
+Which expression is equal to $\log_7 20$?
+* $\dfrac{\log 20}{\log 7}$ :: The argument goes on top and the old base goes underneath.
+- $\dfrac{\log 7}{\log 20}$ :: This is $\log_{20} 7$. ::: Turned the fraction upside down.
+- $\log \dfrac{20}{7}$ :: A quotient of logarithms is not the log of a quotient. ::: Used the quotient law.
+- $\log 20 - \log 7$ :: That is $\log \dfrac{20}{7}$. ::: Subtracted the logarithms in place of dividing.
+~plan Move to base $10$, which is on the calculator.
+>> $\log_7 20 = \dfrac{\log 20}{\log 7}$ || Divide the log of the argument by the log of the base.
+~rule Change of base | $a = 20$, $b = 7$
+~check The quotient is about $1.54$, and $7^{1.54}$ is close to $20$.
+?? near(log(20)/log(7),1.54)
+@@mcq Definition
+What is $\log_4 32$?
+* $\dfrac52$ :: In base $2$ this is $\dfrac{5}{2}$.
+- $8$ :: That is $32 \div 4$. ::: Divided the two numbers.
+- $\dfrac25$ :: The argument goes on top. ::: Inverted the change of base.
+- $28$ :: A logarithm is an exponent. ::: Subtracted the base from the argument.
+~plan Spot that $4$ and $32$ come from $2$, then change base.
+>> $\log_4 32 = \dfrac{\log_2 32}{\log_2 4}$ || Change to base $2$.
+~rule Change of base | new base $2$
+>> $= \dfrac{5}{2}$ || Since $2^5 = 32$ and $2^2 = 4$.
+~check Raising $4$ to the power $\tfrac52$ gives $32$.
+?? 4**R(5,2)==32
+@@mcq Conclusion
+If $a > 1$ and $b > 1$, what is $(\log_a b)(\log_b a)$?
+* $1$ :: The two logarithms are reciprocals.
+- $ab$ :: A logarithm is an exponent, not the number. ::: Multiplied the bases.
+- $0$ :: Neither logarithm is zero here. ::: Thought the two cancel to nothing.
+- $\log(ab)$ :: The product law needs one base and a sum. ::: Used the product law on a product of logarithms.
+~plan Change both to one common base and see what cancels.
+>> $\dfrac{\ln b}{\ln a} \cdot \dfrac{\ln a}{\ln b} = 1$ || Write each logarithm as a quotient and cancel.
+~rule Change of base | new base $e$
+~check With $a = 2$, $b = 8$: $3 \times \tfrac13 = 1$.
+?? simplify(log(b)/log(a)*log(a)/log(b))==1
+@@mcq First step
+What is the best first step to solve $\log_3 x + \log_9 x = 3$?
+* Write $\log_9 x$ in base $3$ :: Then both terms share a base and can be added.
+- Add the arguments to get $\log_{12}(2x)$ :: Bases cannot be added. ::: Added both the bases and the inputs.
+- Combine as $\log_{3} x^2$ :: The product law needs equal bases. ::: Used the product law on different bases.
+- Raise both sides to the power $12$ :: That does not remove the logarithms. ::: Guessed an operation from the two bases.
+~plan Logarithm laws need one base, so convert the second term.
+>> $\log_9 x = \dfrac{\log_3 x}{2}$ || Change the base to $3$.
+~rule Change of base | new base $3$, $\log_3 9 = 2$
+~check At $x = 9$, $\log_9 9 = 1$ and half of $\log_3 9$ is $1$.
+?? log(9,9)==log(9,3)/2
+@@frq Basic | Calculate in base 2 or 10
+Give exact values where possible.
+(a) [2] Find $\log_9 27$.
+~plan Since $9$ and $27$ are both built from $3$, rewrite in base $3$.
+>> $\log_9 27 = \dfrac{\log_3 27}{\log_3 9}$ || Change to base $3$. || M1
+~rule Change of base | new base $3$
+>> $= \dfrac32$ || Since $3^3 = 27$ and $3^2 = 9$. || A1
+~check A power of $9$ with exponent $1.5$ equals $27$.
+= $\dfrac32$
+?? log(27,9)==R(3,2) or 9**R(3,2)==27
+(b) [2] Find $\log_5 40$ to 3 significant figures.
+~plan The calculator works in base $10$ or $e$.
+>> $\log_5 40 = \dfrac{\ln 40}{\ln 5}$ || Change to base $e$. || M1
+~rule Change of base | $a = 40$, $b = 5$
+>> $= 2.29$ || Evaluate on the calculator. || A1
+~check Since $5^{2.292}$ is very close to $40$, the value fits.
+= $2.29$
+?? near(log(40)/log(5),2.29)
+@@frq On-level | Unknown in the exponent
+Solve each equation.
+(a) [3] $3^x = 7^{x - 1}$, giving your answer to 3 significant figures.
+~plan The bases cannot be matched, so take a logarithm of both sides.
+>> $x \ln 3 = (x - 1)\ln 7$ || Take $\ln$ and bring the powers down. || M1
+~rule Power law of logarithms | each side
+>> $x(\ln 7 - \ln 3) = \ln 7$ || Collect the $x$ terms. || M1
+>> $x = 2.30$ || Divide and evaluate. || A1
+~check Both $3^{2.297}$ and $7^{1.297}$ are about $12.5$.
+= $x = 2.30$
+?? near(log(7)/(log(7)-log(3)),2.30)
+(b) [3] $\log_2 x + \log_4 x = 9$
+~plan Bring the second logarithm to base $2$, then add.
+>> $\log_4 x = \dfrac12 \log_2 x$ || Change the base. || M1
+~rule Change of base | $\log_2 4 = 2$
+>> $\dfrac32 \log_2 x = 9$, so $\log_2 x = 6$ || Add the two terms and solve. || A1
+>> $x = 64$ || Write as a power. || A1
+~rule Meaning of a logarithm | $b = 2$, $a = 6$
+~check Adding $6$ from base two and $3$ from base four gives $9$.
+= $x = 64$
+?? log(64,2)+log(64,4)==9
+@@frq Advanced | Reciprocal logarithms
+(a) [2] Show that $\log_x 2 = \dfrac{1}{\log_2 x}$ for $x > 0$, $x \neq 1$.
+~plan Change the left side to base $2$.
+>> $\log_x 2 = \dfrac{\log_2 2}{\log_2 x}$ || Use base $2$ for both. || M1
+~rule Change of base | new base $2$
+>> $= \dfrac{1}{\log_2 x}$, as required || Use $\log_2 2 = 1$. || A1
+~rule Meaning of a logarithm | $2^1 = 2$
+~check At $x = 8$: $\log_8 2 = \tfrac13$, and $\log_2 8 = 3$.
+= Shown
+?? log(2,8)==R(1,3) or 8**R(1,3)==2
+(b) [5] Hence solve $\log_2 x - 6\log_x 2 = 1$.
+~plan Replace the reciprocal using part (a), then solve the quadratic in $\log_2 x$.
+>> Let $u$ be $\log_2 x$, so $u - \dfrac6u = 1$ || Use part (a). || M1
+~rule Change of base | $\log_x 2 = 1/u$
+>> $u^2 - u - 6 = 0$, so $(u - 3)(u + 2) = 0$ || Multiply by $u$ and factor. || M1
+~rule Factoring a trinomial | $-3$ and $2$
+>> $u = 3$ or $u = -2$ || Read both roots. || A1
+~rule Zero product property | the two factors
+>> $x = 8$ from $\log_2 x = 3$ || Undo the first logarithm. || A1
+>> $x = \dfrac14$ from $\log_2 x = -2$ || Undo the second in the same way. || A1
+~rule Meaning of a logarithm | $2^3$ and $2^{-2}$
+~check Testing $x = \tfrac14$: $-2 - 6(-\tfrac12) = 1$.
+= $x = 8$ or $x = \dfrac14$
+?? all(log(v,2)-6/log(v,2)==1 for v in (8,R(1,4)))
+@@page 10 | Modelling with exponential and logarithmic functions | 4.10 | 5,8 | Exponential functions | C | mai
+Build and use exponential and logistic models, read their parameters and find when a value is reached.
+@@mcq Key idea
+A town has $400\,(1.08)^t$ homes after $t$ years. What is the best meaning of $1.08$?
+* The number of homes grows by $8\%$ each year :: The factor is $1$ plus the rate.
+- The town gains $8$ homes each year :: An exponential model multiplies. ::: Read the factor as a number of homes.
+- The town gains $108\%$ each year :: The growth is the part above $100\%$. ::: Took the factor as the growth rate.
+- The town starts with $1.08$ homes :: The start is $400$. ::: Mixed up the start and the factor.
+~plan Compare the base with $1$.
+>> $1.08 = 1 + 0.08$ || Split the factor into start and growth.
+~rule Exponential growth | $r = 0.08$
+~check After one year there are $432$ homes, $8\%$ more than $400$.
+?? 400*R(108,100)==432
+@@mcq Definition
+The temperature of a drink is $T(t) = 22 + 70e^{-0.05t}$ degrees. What does $22$ represent?
+* The room temperature it approaches :: The exponential term dies away, leaving $22$.
+- The starting temperature :: At $t = 0$ the value is $92$. ::: Took the constant for the start.
+- The cooling rate :: The rate is in the exponent. ::: Read the constant as the rate.
+- The time to cool :: The variable for time is $t$. ::: Read a temperature as a time.
+~plan See what happens for very large $t$.
+>> $70e^{-0.05t} \to 0$ || The exponential part vanishes.
+~rule Exponential limits | negative exponent
+>> $T \to 22$ || The constant is left.
+~check After $200$ minutes the model gives about $22.003$.
+?? limit(22+70*exp(-t/20),t,oo)==22
+@@mcq Common mistake
+A colony has $250(1.6)^t$ cells after $t$ hours. Which equation gives the time when it reaches $5000$?
+* $1.6^t = 20$ :: Divide both sides by $250$ first.
+- $(400)^t = 5000$ :: Do not multiply before raising to a power. ::: Multiplied $250$ by $1.6$.
+- $1.6t = 20$ :: The unknown is the exponent. ::: Treated the power as a product.
+- $1.6^t = 4750$ :: Divide by $250$, do not subtract. ::: Subtracted the starting amount.
+~plan Isolate the power before using logarithms.
+>> $250(1.6)^t = 5000$, so $1.6^t = 20$ || Divide by the start.
+~rule Exponential function | $a = 250$
+~check Multiplying $20$ by $250$ gives $5000$ again.
+?? 5000/250==20
+@@mcq Conclusion
+The value of a phone is $900(0.75)^t$ dollars after $t$ years. When is it worth half its price?
+* $t = \dfrac{\ln 0.5}{\ln 0.75}$ :: Set the factor to $0.5$ and take logarithms.
+- $t = \dfrac{0.5}{0.75}$ :: The unknown is an exponent. ::: Divided the numbers.
+- $t = 2$ :: Two years leaves $56\%$. ::: Assumed half the value after two steps.
+- $t = \dfrac{\ln 0.75}{\ln 0.5}$ :: The base goes underneath. ::: Turned the fraction upside down.
+~plan Half price means the factor equals one half.
+>> $0.75^t = 0.5$ || Divide both sides by $900$.
+~rule Exponential decay | $b = 0.75$
+>> $t = \dfrac{\ln 0.5}{\ln 0.75}$ || Take $\ln$ and divide.
+~rule Power law of logarithms | $\ln 0.75^t$
+~check The value is about $2.4$ years, when $0.75^{2.4} \approx 0.50$.
+?? near(log(R(1,2))/log(R(3,4)),2.41)
+@@frq Basic | Reading a model
+A colony has $N(t) = 250(1.6)^t$ cells after $t$ hours.
+(a) [1] Write down the number at the start.
+~plan The start is the value at time zero.
+>> $N(0) = 250$ cells || Substitute $t = 0$. || A1
+~rule Zero exponent | $1.6^0 = 1$
+~check The coefficient of the power is the starting value.
+= $250$
+?? 250*R(16,10)**0==250
+(b) [3] Find the time when there are $5000$ cells.
+~plan Divide first, then use a logarithm.
+>> $1.6^t = 20$ || Divide by $250$. || M1
+>> $t = \dfrac{\ln 20}{\ln 1.6}$ || Take $\ln$ and divide. || M1
+~rule Power law of logarithms | $\ln 1.6^t = t\ln 1.6$
+>> $t = 6.37$ hours || Evaluate on the calculator. || A1
+~check The model gives $250(1.6)^{6.374} \approx 5000$.
+= $t = 6.37$ hours
+?? near(log(20)/log(R(16,10)),6.37)
+@@frq On-level | Cooling
+A pot of water cools so that $T(t) = 24 + 66e^{-0.08t}$ degrees after $t$ minutes.
+
+[[plot 0 40 0 100 | fn 24+66*e^(-0.08x) | ha 24 | xl t | yl T | step 5 20]]
+(a) [2] Find the starting temperature and the room temperature.
+~plan Use time zero and the long run.
+>> $T(0) = 24 + 66 = 90$ degrees || Substitute $t = 0$. || A1
+~rule Zero exponent | $e^0 = 1$
+>> Room temperature $24$ degrees || The exponential term tends to $0$. || A1
+~rule Exponential limits | negative exponent
+~check The graph starts at $90$ and flattens toward $24$.
+= $90$ and $24$ degrees
+?? 24+66==90 and limit(24+66*exp(-t*R(2,25)),t,oo)==24
+(b) [2] Find the temperature after $10$ minutes.
+~plan Put the time into the model.
+>> $T(10) = 24 + 66e^{-0.8}$ || Substitute $t = 10$. || M1
+>> $= 53.7$ degrees || Work it out to 3 significant figures. || A1
+~rule Negative exponent | $e^{-0.8} = 1/e^{0.8}$
+~check The graph at $t = 10$ is a little above $50$.
+= $53.7$ degrees
+?? near(24+66*exp(-0.8),53.7)
+(c) [3] Find when the temperature reaches $40$ degrees.
+~plan Isolate the power, then take a logarithm.
+>> $66e^{-0.08t} = 16$, so $e^{-0.08t} = \dfrac{8}{33}$ || Subtract $24$ and divide. || M1
+>> $-0.08t = \ln \dfrac{8}{33}$ || Take $\ln$ of both sides. || M1
+~rule Logarithm undoes exponential | $\ln e^{-0.08t}$
+>> $t = 17.7$ minutes || Divide by $-0.08$. || A1
+~check At the found time $66e^{-1.417}$ is about $16$.
+= $t = 17.7$ minutes
+?? near(log(R(33,8))/R(8,100),17.7)
+@@frq Advanced | Logistic growth
+The number of users of an app is modelled by $U(t) = \dfrac{900}{1 + 8e^{-0.4t}}$, with $t$ in weeks.
+
+[[plot 0 20 0 1000 | fn 900/(1+8*e^(-0.4x)) | ha 900 | xl t | yl U | step 4 200]]
+(a) [2] Find the number of users at the start and the upper limit.
+~plan Try time zero, then very large time.
+>> $U(0) = \dfrac{900}{9} = 100$ || Use $e^0 = 1$. || A1
+~rule Zero exponent | $t = 0$
+>> Upper limit $900$ || The exponential term in the bottom vanishes. || A1
+~rule Exponential limits | negative exponent
+~check The curve starts at $100$ and levels off under $900$.
+= $100$ at the start, limit $900$
+?? 900/(1+8)==100 and limit(900/(1+8*exp(-t*R(2,5))),t,oo)==900
+(b) [4] Find when there are $600$ users.
+~plan Isolate the exponential term before taking a logarithm.
+>> $1 + 8e^{-0.4t} = 1.5$ || Swap the value and the bottom. || M1
+~rule Cross multiplication | $900 = 600(1 + 8e^{-0.4t})$
+>> $e^{-0.4t} = \dfrac{1}{16}$ || Subtract $1$ and divide by $8$. || A1
+>> $-0.4t = -\ln 16$ || Take $\ln$. || M1
+~rule Logarithm undoes exponential | $\ln e^{-0.4t}$
+>> $t = 6.93$ weeks || Divide by $-0.4$. || A1
+~check Putting $t = 6.93$ back gives a denominator of $1.5$.
+= $t = 6.93$ weeks
+?? near(log(16)/0.4,6.93)

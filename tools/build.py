@@ -49,6 +49,7 @@ UNITS = {
     "a1": ("m10a-unit1", 1, "Quadratics and Complex Numbers"),
     "a2": ("m10a-unit2", 2, "Polynomials"),
     "a3": ("m10a-unit3", 3, "Counting Techniques and Probability Distributions"),
+    "a4": ("m10a-unit4", 4, "Exponential and Logarithmic Functions"),
     # AP Precalculus (p): practice for students entering AP Calculus.
     "p1": ("apc-unit1", 1, "Polynomial and Rational Functions"),
     "p2": ("apc-unit2", 2, "Exponential and Logarithmic Functions"),
