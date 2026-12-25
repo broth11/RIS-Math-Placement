@@ -328,6 +328,19 @@ The equations $3x + 2y = 11$ and $x - 2y = 1$ are added. What results?
 >> $4x = 12$ || Combine like terms.
 ~check The solution $x = 3$, $y = 1$ fits both equations.
 ?? solve([3*x+2*y-11,x-2*y-1],[x,y])=={x:3,y:1}
+
+@@mcq Conclusion
+For which values of $a$ and $c$ do $y = ax + 3$ and $2y = 8x + c$ have infinitely many solutions?
+* $a = 4$ and $c = 6$ :: Both equations then describe the same line.
+- $a = 4$ and $c = 3$ :: Divide the second equation by $2$ before comparing. ::: Compared the constants before making $y$ alone.
+- $a = 8$ and $c = 6$ :: The slope of the second line is not $8$. ::: Read the slope before dividing by $2$.
+- $a = 4$ and $c = 5$ :: Compare where each line crosses the $y$-axis. ::: Matched only the slopes, which gives parallel lines.
+~plan Infinitely many solutions means one line written twice, so write both as $y = mx + b$ and match both numbers.
+>> $y = 4x + \dfrac{c}{2}$ || Divide the second equation by $2$.
+>> $a = 4$ and $\dfrac{c}{2} = 3$, so $c = 6$ || Match the slopes and the intercepts.
+~rule Number of solutions of a system | the same slope $4$ and the same intercept $3$
+~check With $c = 6$, halving $2y = 8x + 6$ gives $y = 4x + 3$.
+
 @@frq Basic | Solve by graphing
 (a) [3] Solve $y = x - 1$ and $y = -2x + 8$ by graphing.
 ~plan Each equation is a line, and the solution is the point that lies on both.
@@ -746,6 +759,119 @@ Let $f(x) = -3x^2 + 12x - 7$.
 ~check Values on both sides, $f(0) = -7$ and $f(4) = -7$, are below $5$.
 = $f(x) \le 5$
 ?? -3*(2)**2+12*2-7==5
+
+@@page 15 | Graphing quadratics by hand | N3.27 | 8, u2.5 | Quadratic modeling
+Draw a parabola from its intercepts and vertex, without a calculator.
+@@mcq Key idea
+Which list describes the graph of $y = (x - 1)(x - 5)$?
+* Intercepts $(1, 0)$ and $(5, 0)$, vertex $(3, -4)$, opens upward :: The vertex is halfway between the intercepts.
+- Intercepts $(1, 0)$ and $(5, 0)$, vertex $(3, 4)$, opens downward :: Look at the sign of the $x^2$ term. ::: Reversed the direction of opening.
+- Intercepts $(-1, 0)$ and $(-5, 0)$, vertex $(-3, -4)$, opens upward :: Each factor is zero at a positive number. ::: Took the signs in the brackets as the intercepts.
+- Intercepts $(1, 0)$ and $(5, 0)$, vertex $(6, 5)$, opens upward :: The axis lies between the intercepts. ::: Added the intercepts without halving.
+~plan Read the intercepts from the factors, then use symmetry for the vertex.
+>> Axis $x = 3$, where $y = (2)(-2) = -4$ || Average the intercepts and substitute.
+~rule Symmetry of a parabola | $p = 1$, $q = 5$
+~check At $x = 0$ the value is $5$, above the vertex.
+?? (3-1)*(3-5)==-4
+@@mcq Common mistake
+A student graphs $y = -(x + 2)^2 + 3$ with its vertex at $(2, 3)$. What went wrong?
+* The vertex is at $(-2, 3)$ :: The square is zero when $x = -2$.
+- The vertex is at $(2, -3)$ :: The number added outside keeps its sign. ::: Changed the sign of the wrong coordinate.
+- The vertex is at $(-2, -3)$ :: The minus in front only turns the graph upside down. ::: Applied the outside minus to the vertex height.
+- Nothing is wrong :: Find which $x$ makes the bracket zero. ::: Read the sign in the bracket directly as the coordinate.
+~plan Find the input that makes the squared bracket zero.
+>> $x + 2 = 0$ gives $x = -2$, and then $y = 3$ || Read the vertex.
+~rule Vertex form | $h = -2$, $k = 3$
+~check At $x = -3$ and $x = -1$ the value is $2$, one below the vertex on each side.
+?? -(-3+2)**2+3==2
+@@mcq Conclusion
+Which equation matches the graph shown?
+
+[[plot -3 5 -3 6 | grid | fn -(x+1)(x-3) | pt 1,4 n (1, 4) | pt -1,0 nw −1 | pt 3,0 ne 3]]
+* $y = -(x + 1)(x - 3)$ :: The intercepts are $-1$ and $3$, and it opens downward.
+- $y = (x + 1)(x - 3)$ :: Check which way the curve opens. ::: Missed that a downward parabola needs a negative in front.
+- $y = -(x - 1)(x + 3)$ :: Set each bracket to zero and compare with the graph. ::: Put the wrong signs in the factors.
+- $y = -(x - 1)^2 - 4$ :: Substitute $x = 1$. ::: Gave the vertex height the wrong sign.
+~plan Use the intercepts for the factors and the direction for the sign.
+>> At $x = 1$: $\; -(2)(-2) = 4$ || Check the vertex in the chosen equation.
+~rule Intercept form | $a = -1$, $p = -1$, $q = 3$
+~check At $x = 0$ the value is $3$, which matches the curve.
+?? -(1+1)*(1-3)==4
+@@frq Basic | From the factors
+Let $f(x) = (x - 1)(x - 5)$.
+(a) [3] Find the $x$-intercepts, the $y$-intercept and the vertex.
+~plan The factors give the intercepts, and symmetry gives the vertex.
+>> $x$-intercepts $(1, 0)$ and $(5, 0)$ || Set each factor to zero. || A1
+~rule Zero product property | $x - 1 = 0$ or $x - 5 = 0$
+>> $y$-intercept $f(0) = 5$, so $(0, 5)$ || Substitute $x = 0$. || A1
+>> Vertex: $x = 3$, $f(3) = -4$ || Average the intercepts and substitute. || A1
+~rule Symmetry of a parabola | $p = 1$, $q = 5$
+~check Expanding, $x^2 - 6x + 5$ has axis $x = 3$.
+= $(1, 0)$, $(5, 0)$, $(0, 5)$; vertex $(3, -4)$
+?? (0-1)*(0-5)==5 and (3-1)*(3-5)==-4
+(b) [2] Draw the graph of $f$.
+
+[[plot -2 8 -6 8 | grid]]
+~plan Plot the points already found and join them with a smooth, symmetric curve.
+>> Plot $(1, 0)$, $(5, 0)$, $(3, -4)$ and $(0, 5)$ || Mark the key points. || M1
+>> [[plot -2 8 -6 8 | grid | fn x^2-6x+5 | pt 1,0 ne 1 | pt 5,0 nw 5 | pt 0,5 ne (0, 5) | pt 3,-4 s (3, −4)]] || Draw a smooth U shape through them. || A1
+~rule Which way a parabola opens | $a = 1$
+~check The point $(6, 5)$ mirrors $(0, 5)$ in the line $x = 3$.
+= A U-shaped parabola through $(0, 5)$, $(1, 0)$, $(3, -4)$ and $(5, 0)$
+?? 6**2-6*6+5==5
+@@frq On-level | From vertex form
+Let $g(x) = -2(x + 1)^2 + 8$.
+(a) [3] Find the vertex, the $y$-intercept and the $x$-intercepts.
+~plan The vertex can be read at once. The intercepts come from $x = 0$ and from $g(x) = 0$.
+>> Vertex $(-1, 8)$ || Read it from the vertex form. || A1
+~rule Vertex form | $a = -2$, $h = -1$, $k = 8$
+>> $g(0) = -2 + 8 = 6$, so $(0, 6)$ || Substitute $x = 0$. || A1
+>> $(x + 1)^2 = 4$, so $x = 1$ or $x = -3$ || Set $g(x) = 0$ and take square roots. || A1
+~rule Solving with even powers | $(x + 1)^2 = 4$
+~check The two $x$-intercepts are each $2$ from the axis $x = -1$.
+= Vertex $(-1, 8)$; $(0, 6)$; $(1, 0)$ and $(-3, 0)$
+?? -2*(0+1)**2+8==6 and -2*(1+1)**2+8==0 and -2*(-3+1)**2+8==0
+(b) [2] Draw the graph of $g$.
+
+[[plot -5 3 -3 10 | grid]]
+~plan Plot the vertex and intercepts, and use the negative coefficient to set the direction.
+>> Plot $(-1, 8)$, $(-3, 0)$, $(1, 0)$ and $(0, 6)$ || Mark the key points. || M1
+>> [[plot -5 3 -3 10 | grid | fn -2(x+1)^2+8 | pt -1,8 n (−1, 8) | pt -3,0 nw −3 | pt 1,0 ne 1 | pt 0,6 ne (0, 6)]] || Draw a smooth curve that opens downward. || A1
+~rule Which way a parabola opens | $a = -2$
+~check Symmetry about $x = -1$ pairs $(0, 6)$ with $(-2, 6)$, and $g(-2) = 6$.
+= A downward parabola with vertex $(-1, 8)$ through $(-3, 0)$, $(0, 6)$ and $(1, 0)$
+?? -2*(-2+1)**2+8==6
+@@frq Advanced | A given domain
+Let $h(x) = 2x^2 - 8x + 6$ for $0 \le x \le 5$.
+(a) [3] Write $h(x)$ in intercept form and find the vertex.
+~plan Take out the common factor, then factor the trinomial. Symmetry then gives the vertex.
+>> $h(x) = 2(x^2 - 4x + 3) = 2(x - 1)(x - 3)$ || Factor out $2$, then factor. || M1
+~rule Factoring a trinomial | product $3$, sum $-4$
+>> Intercepts $x = 1$ and $x = 3$, axis $x = 2$ || Read the factors and average. || A1
+~rule Symmetry of a parabola | $p = 1$, $q = 3$
+>> Vertex $(2, -2)$ || Substitute $x = 2$. || A1
+~check $h(2) = 8 - 16 + 6 = -2$.
+= $2(x - 1)(x - 3)$; vertex $(2, -2)$
+?? expand(2*(x-1)*(x-3))==2*x**2-8*x+6
+(b) [2] Draw the graph of $h$ on its domain.
+
+[[plot -1 6 -4 18 | grid | step 1 2]]
+~plan The curve starts and stops at the ends of the domain, so find those two points first.
+>> $h(0) = 6$ and $h(5) = 16$ || Evaluate at both ends. || M1
+~rule Function notation | $h(0)$ and $h(5)$
+>> [[plot -1 6 -4 18 | grid | fn 2x^2-8x+6 ; 0 5 | pt 0,6 w (0, 6) | pt 5,16 w (5, 16) | pt 2,-2 s (2, −2) | pt 1,0 ne 1 | pt 3,0 nw 3 | step 1 2]] || Draw the curve from $x = 0$ to $x = 5$ only. || A1
+~check The end $(5, 16)$ is higher than $(0, 6)$ because it is farther from the axis.
+= The curve from $(0, 6)$ down to $(2, -2)$ and up to $(5, 16)$
+?? 2*0-0+6==6 and 2*25-40+6==16
+(c) [2] State the range of $h$ on this domain.
+~plan The range runs from the lowest point drawn to the highest point drawn.
+>> Lowest $-2$ at the vertex, highest $16$ at $x = 5$ || Read the extreme heights. || M1
+~rule Domain and range | outputs on $0 \le x \le 5$
+>> $-2 \le h(x) \le 16$ || Write the range. || A1
+~check No point of the drawn curve is below the vertex or above the right end.
+= $-2 \le h(x) \le 16$
+?? 2*4-16+6==-2
+
 @@page 9 | Modeling with quadratics | 3.16 | 8 | Quadratic modeling
 Choose the form that fits the information, then find the missing numbers.
 @@mcq First step
@@ -831,19 +957,20 @@ An arch is $12$ m wide at the ground and $9$ m high at its center. Its shape is 
 ~check The corners of the cart are under the curve at both $x = 3$ and $x = 9$.
 = Yes: the arch is $6.75$ m high at the sides of the cart.
 ?? Rational(-1,4)*3*(3-12)==Rational(27,4)
-@@page 10 | Quadratics on the calculator | 3.17, 3.18, 3.19 | 8 | Graphical applications of quadratics | C
-Set a viewing window that shows the whole parabola, then find its vertex and roots.
+@@page 10 | Quadratics on the calculator | 3.18, 3.19 | 8 | Graphical applications of quadratics | C
+Use the calculator to find the vertex and roots of a parabola, and read them correctly.
 @@mcq Common mistake
-A student graphs $y = -x^2 + 40x$ in the window $-6 \le x \le 6$, $-10 \le y \le 10$ and sees what looks like a steep line. What went wrong?
-* The window shows only a tiny part of the parabola near the origin :: The vertex is at $(20, 400)$, far outside it.
-- The function is linear :: The $x^2$ term makes it a parabola. ::: Trusted the picture over the equation.
-- The calculator cannot graph negative coefficients :: It can graph any quadratic. ::: Blamed the tool for the choice of window.
-- The roots are both $0$ :: The roots are $0$ and $40$. ::: Did not factor out $x$ to see the second root.
-~plan Find where the important points are before blaming the picture.
->> Roots $0$ and $40$, vertex $(20, 400)$ || Factor $-x(x - 40)$ and use symmetry.
-~rule Symmetry of a parabola | roots $0$ and $40$ give the axis $x = 20$
-~check Both $x = 20$ and $y = 400$ lie outside the window used.
-?? -(20)**2+40*20==400
+A student graphs $h(t) = -5t^2 + 20t + 1$, uses G-Solv, MAX, and says the greatest height is $2$ m. What went wrong?
+* $2$ is the time; the height is the $y$-value :: MAX shows both coordinates, and the height is the second one.
+- The command should be MIN :: Look at which way the parabola opens. ::: Chose the command for the lowest point.
+- The height is $1$ m, the constant term :: That is the height at $t = 0$. ::: Took the starting height for the greatest one.
+- The calculator cannot find a maximum for a negative $a$ :: A parabola that opens downward has a highest point. ::: Blamed the tool instead of reading the screen.
+~plan Decide what each coordinate of the point on the screen measures.
+>> The maximum is at $(2, 21)$, so the height is $21$ m after $2$ s || Take the second coordinate as the height.
+~rule Vertex of a parabola | $a = -5 < 0$, so the vertex is the highest point
+~check Substituting, $h(2) = -20 + 40 + 1 = 21$.
+?? -5*4+20*2+1==21
+
 @@mcq Definition
 Which G-Solv command finds the $x$-intercepts of a graph on the calculator?
 * ROOT :: A root is an input that gives $y = 0$.
@@ -855,16 +982,17 @@ Which G-Solv command finds the $x$-intercepts of a graph on the calculator?
 ~rule Zeros of a function | ROOT looks for $f(x) = 0$
 ~check For $y = x - 3$ the command reports $x = 3$, its only intercept.
 @@mcq First step
-You want to see the vertex and both intercepts of $y = (x - 20)(x - 30)$. Which window is best?
-* $x$ from $15$ to $35$ and $y$ from $-30$ to $20$ :: The roots are $20$ and $30$ and the lowest value is $-25$.
-- $x$ from $-10$ to $10$ and $y$ from $-10$ to $10$ :: The roots are far to the right of this window. ::: Kept the default window.
-- $x$ from $15$ to $35$ and $y$ from $0$ to $20$ :: The vertex is below the $x$-axis. ::: Cut off the negative heights.
-- $x$ from $20$ to $30$ and $y$ from $-10$ to $10$ :: The vertex value is $-25$. ::: Chose a height range that misses the vertex.
-~plan Work out the three key points first; the window has to contain all of them.
->> Roots $20$ and $30$, vertex $(25, -25)$ || Read the factors and use the midpoint.
-~rule Symmetry of a parabola | the axis is $x = 25$
-~check $y(25) = 5 \times (-5) = -25$, inside $-30$ to $20$.
-?? (25-20)*(25-30)==-25
+You want to solve $x^2 - 3x = 10$ with the root command of the calculator. What do you graph first?
+* $y = x^2 - 3x - 10$ :: Its roots are the solutions of the equation.
+- $y = x^2 - 3x$ :: The roots of that graph solve a different equation. ::: Left the $10$ behind.
+- $y = x^2 - 3x + 10$ :: Move the $10$ to the left and check its sign. ::: Added the $10$ instead of subtracting it.
+- $y = 10$ :: A single flat line has no roots. ::: Graphed only one side of the equation.
+~plan The root command finds where a graph has height zero, so make one side of the equation zero.
+>> $x^2 - 3x - 10 = 0$ || Subtract $10$ from both sides.
+~rule Zeros of a function | ROOT looks for $y = 0$
+~check At $x = 5$ and $x = -2$ the new expression is $0$.
+?? 25-15-10==0 and 4+6-10==0
+
 @@frq Basic | Vertex and roots
 Let $f(x) = x^2 - 7x + 4$. Use a graphing calculator. Give answers to 3 significant figures.
 (a) [2] Find the coordinates of the vertex.
@@ -905,15 +1033,14 @@ The height of a ball in meters after $t$ seconds is $h(t) = -4.9t^2 + 14t + 1.5$
 ?? near(max(solve(-4.9*x**2+14*x+1.5,x)),2.96)
 @@frq Advanced | Profit from a stall
 A stall's daily profit in dollars at a price of $p$ dollars is $P(p) = -0.8p^2 + 96p - 1500$.
-(a) [2] Give a suitable viewing window that shows the whole hill of the graph.
-~plan Find where the profit is zero and how high it gets, then surround those points.
->> $x$ from $0$ to $120$ || Both break-even prices lie inside this range. || A1
-~rule Zeros of a function | the roots are near $18$ and $102$
->> $y$ from $-200$ to $1600$ || The top of the hill is near $1400$. || A1
-~rule Vertex of a parabola | $a < 0$, so there is one highest point
-~check Every key point of the graph falls inside these limits.
-= For example $0 \le x \le 120$ and $-200 \le y \le 1600$
-?? -0.8*60**2+96*60-1500<1600
+(a) [2] Find the profit at a price of $40$ dollars and at a price of $80$ dollars.
+~plan Each price goes into the same rule.
+>> $P(40) = -0.8(1600) + 96(40) - 1500 = 1060$ || Substitute $p = 40$. || A1
+~rule Function notation | $P(40)$
+>> $P(80) = -0.8(6400) + 96(80) - 1500 = 1060$ || Substitute $p = 80$. || A1
+~check The two prices are $20$ each side of $60$, so a parabola gives them the same profit.
+= $\$1060$ at both prices
+?? -0.8*1600+96*40-1500==1060 and -0.8*6400+96*80-1500==1060
 (b) [2] Find the greatest profit and the price that gives it.
 ~plan The maximum command on the calculator locates the top of the hill.
 >> G-Solv, MAX on $y = -0.8x^2 + 96x - 1500$ || Find the highest point. || M1

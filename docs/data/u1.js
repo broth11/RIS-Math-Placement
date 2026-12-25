@@ -3791,6 +3791,536 @@ window.UNITS.u1={
    "mai": false
   },
   {
+   "n": 15,
+   "title": "Rearranging formulas",
+   "skills": "N1.23",
+   "topic": "Linear equations",
+   "uses": [
+    4,
+    5
+   ],
+   "goal": "Make any letter in a formula the subject, using the same steps that solve an equation.",
+   "blocks": [
+    {
+     "k": "text",
+     "h": "The idea",
+     "t": "A **formula** links several quantities. To **make a letter the subject** means to rewrite the formula so that this letter is alone on one side.\n\nTreat every other letter as if it were a number. Then undo what was done to your letter, one step at a time, in the opposite order.\n\n[[geo auto | poly 0,0 7,0 7,3 0,3 | side 7,0 0,0 l | side 7,3 7,0 w]]\n\nFor a rectangle, $P = 2l + 2w$ gives the perimeter from the sides. Rearranged, the same formula gives a side from the perimeter."
+    },
+    {
+     "k": "ex",
+     "h": "Undo one step at a time",
+     "t": "Make $w$ the subject of $P = 2l + 2w$.",
+     "sol": [
+      {
+       "p": "The letter $w$ is multiplied by $2$ and then has $2l$ added. Undo the adding first, then the multiplying."
+      },
+      {
+       "w": "$P - 2l = 2w$",
+       "r": "Subtract $2l$ from both sides.",
+       "rules": [
+        [
+         "Balancing an equation",
+         "if $a = b$, then $a + c = b + c$, and the same for subtracting",
+         "subtract $2l$"
+        ]
+       ],
+       "y": "A balance stays level when the same weight is added to or taken from both sides."
+      },
+      {
+       "w": "$w = \\dfrac{P - 2l}{2}$",
+       "r": "Divide both sides by $2$."
+      },
+      {
+       "k": "With $l = 5$ and $w = 3$ the perimeter is $16$, and $\\dfrac{16 - 2(5)}{2} = 3$."
+      }
+     ],
+     "ans": "$w = \\dfrac{P - 2l}{2}$"
+    },
+    {
+     "k": "ex",
+     "h": "The letter appears twice",
+     "t": "Make $x$ the subject of $ax + b = cx + d$.",
+     "sol": [
+      {
+       "p": "The letter $x$ is on both sides. Collect those terms on one side, then take $x$ out as a common factor."
+      },
+      {
+       "w": "$ax - cx = d - b$",
+       "r": "Move the $x$-terms left and the other terms right."
+      },
+      {
+       "w": "$x(a - c) = d - b$",
+       "r": "Take out the common factor $x$.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$x(a - c) = ax - cx$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$x = \\dfrac{d - b}{a - c}$",
+       "r": "Divide both sides by the bracket."
+      },
+      {
+       "k": "With $a = 5$, $c = 2$, $b = 1$, $d = 10$ this gives $x = 3$, and $5(3) + 1 = 2(3) + 10$."
+      }
+     ],
+     "ans": "$x = \\dfrac{d - b}{a - c}$, when $a \\neq c$"
+    },
+    {
+     "k": "ex",
+     "h": "A fraction and a square",
+     "t": "The volume of a cone is $V = \\dfrac{1}{3}\\pi r^2 h$. Make $h$ the subject.",
+     "sol": [
+      {
+       "p": "The height is only multiplied by other things. Clear the fraction, then divide by everything that sits beside $h$."
+      },
+      {
+       "f": "[[solid cone 3 5 | r r | h h]]",
+       "c": "The cone has base radius $r$ and height $h$."
+      },
+      {
+       "w": "$3V = \\pi r^2 h$",
+       "r": "Multiply both sides by $3$."
+      },
+      {
+       "w": "$h = \\dfrac{3V}{\\pi r^2}$",
+       "r": "Divide both sides by $\\pi r^2$."
+      },
+      {
+       "k": "Put $h = 5$ back with $r = 3$: the volume is $\\dfrac13 \\pi (9)(5) = 15\\pi$, as it was."
+      }
+     ],
+     "ans": "$h = \\dfrac{3V}{\\pi r^2}$"
+    },
+    {
+     "k": "trap",
+     "h": "Watch out: divide every term",
+     "t": "From $2w = P - 2l$, the result is $w = \\dfrac{P - 2l}{2}$, which is $\\dfrac{P}{2} - l$. Writing $w = \\dfrac{P}{2} - 2l$ divides only one of the two terms."
+    }
+   ],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "p15-m1",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Make $t$ the subject of $v = u + at$.",
+     "opts": [
+      {
+       "t": "$t = \\dfrac{a}{v - u}$",
+       "fb": "Test with numbers: $u = 1$, $a = 2$, $t = 3$.",
+       "ok": false,
+       "y": "Turned the fraction upside down."
+      },
+      {
+       "t": "$t = v - u - a$",
+       "fb": "Ask what operation joins $a$ to $t$.",
+       "ok": false,
+       "y": "Undid a multiplication by subtracting."
+      },
+      {
+       "t": "$t = \\dfrac{v}{a} - u$",
+       "fb": "Dividing by $a$ must reach every term on that side.",
+       "ok": false,
+       "y": "Divided only one of the two terms by $a$."
+      },
+      {
+       "t": "$t = \\dfrac{v - u}{a}$",
+       "fb": "Subtract $u$ first, then divide the whole side by $a$.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "The letter $t$ is multiplied by $a$, and $u$ is then added. Undo these in reverse order."
+      },
+      {
+       "w": "$v - u = at$",
+       "r": "Subtract $u$ from both sides.",
+       "rules": [
+        [
+         "Balancing an equation",
+         "if $a = b$, then $a + c = b + c$, and the same for subtracting",
+         "subtract $u$"
+        ]
+       ],
+       "y": "A balance stays level when the same weight is added to or taken from both sides."
+      },
+      {
+       "w": "$t = \\dfrac{v - u}{a}$",
+       "r": "Divide both sides by $a$."
+      },
+      {
+       "k": "With $u = 1$, $a = 2$, $t = 3$ we get $v = 7$, and $\\dfrac{7 - 1}{2} = 3$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p15-m2",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "A student rearranges $y = 3x + 12$ and writes $x = \\dfrac{y}{3} - 12$. What went wrong?",
+     "opts": [
+      {
+       "t": "The $y$ should not be divided by $3$",
+       "fb": "The whole side $y - 12$ is divided.",
+       "ok": false,
+       "y": "Divided the wrong term only."
+      },
+      {
+       "t": "The $12$ must be divided by $3$ as well",
+       "fb": "Every term on that side is divided by $3$.",
+       "ok": true
+      },
+      {
+       "t": "Nothing is wrong",
+       "fb": "Put $x = 1$ and $y = 15$ into the result.",
+       "ok": false,
+       "y": "Did not test the rearranged formula with numbers."
+      },
+      {
+       "t": "The $12$ should have been added",
+       "fb": "Test $x = 1$, where $y = 15$.",
+       "ok": false,
+       "y": "Changed the operation instead of fixing the division."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Rearrange it yourself and compare with the student's line."
+      },
+      {
+       "w": "$y - 12 = 3x$",
+       "r": "Subtract $12$ from both sides."
+      },
+      {
+       "w": "$x = \\dfrac{y - 12}{3} = \\dfrac{y}{3} - 4$",
+       "r": "Divide the whole side by $3$.",
+       "rules": [
+        [
+         "Balancing an equation",
+         "if $a = b$, then $a + c = b + c$, and the same for subtracting",
+         "subtract $12$, then divide by $3$"
+        ]
+       ],
+       "y": "A balance stays level when the same weight is added to or taken from both sides."
+      },
+      {
+       "k": "$x = 1$ gives $y = 15$, and $\\dfrac{15}{3} - 4 = 1$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p15-m3",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "To make $x$ the subject of $k = \\dfrac{x}{5} - m$, what is the best first step?",
+     "opts": [
+      {
+       "t": "Add $m$ to both sides",
+       "fb": "This leaves the term with $x$ alone, ready to clear the fraction.",
+       "ok": true
+      },
+      {
+       "t": "Subtract $k$ from both sides",
+       "fb": "This moves the wrong term.",
+       "ok": false,
+       "y": "Moved the side that was already apart from $x$."
+      },
+      {
+       "t": "Divide both sides by $5$",
+       "fb": "That makes the fraction smaller, not gone.",
+       "ok": false,
+       "y": "Divided when the letter was already divided."
+      },
+      {
+       "t": "Multiply only the left side by $5$",
+       "fb": "Both sides must change together.",
+       "ok": false,
+       "y": "Changed one side of an equation and not the other."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Find what is furthest from $x$ on its side and undo that first."
+      },
+      {
+       "w": "$k + m = \\dfrac{x}{5}$, so $x = 5(k + m)$",
+       "r": "Add $m$, then multiply both sides by $5$.",
+       "rules": [
+        [
+         "Balancing an equation",
+         "if $a = b$, then $a + c = b + c$, and the same for subtracting",
+         "add $m$"
+        ]
+       ],
+       "y": "A balance stays level when the same weight is added to or taken from both sides."
+      },
+      {
+       "k": "With $x = 20$ and $m = 1$, $k = 3$, and $5(3 + 1) = 20$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p15-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Temperature",
+     "stem": "The formula $F = \\dfrac{9}{5}C + 32$ changes degrees Celsius to degrees Fahrenheit.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Make $C$ the subject.",
+       "sol": [
+        {
+         "p": "The letter $C$ is multiplied by a fraction and then has $32$ added. Undo these in reverse order."
+        },
+        {
+         "w": "$F - 32 = \\dfrac{9}{5}C$",
+         "r": "Subtract $32$ from both sides.",
+         "m": "M1",
+         "rules": [
+          [
+           "Balancing an equation",
+           "if $a = b$, then $a + c = b + c$, and the same for subtracting",
+           "subtract $32$"
+          ]
+         ],
+         "y": "A balance stays level when the same weight is added to or taken from both sides."
+        },
+        {
+         "w": "$C = \\dfrac{5}{9}(F - 32)$",
+         "r": "Multiply both sides by $\\dfrac{5}{9}$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Reciprocal",
+           "the reciprocal of $\\dfrac{a}{b}$ is $\\dfrac{b}{a}$, and their product is $1$",
+           "$a = 9$, $b = 5$"
+          ]
+         ],
+         "y": "$\\dfrac{a}{b} \\cdot \\dfrac{b}{a} = \\dfrac{ab}{ab}$, and a number over itself is $1$."
+        },
+        {
+         "k": "Water boils at $C = 100$, where $F = 212$, and $\\dfrac{5}{9}(180) = 100$."
+        }
+       ],
+       "ans": "$C = \\dfrac{5}{9}(F - 32)$"
+      },
+      {
+       "label": "b",
+       "marks": 1,
+       "text": "Find $C$ when $F = 77$.",
+       "sol": [
+        {
+         "p": "Use the rearranged formula, so only arithmetic is left."
+        },
+        {
+         "w": "$C = \\dfrac{5}{9}(77 - 32) = 25$",
+         "r": "Substitute $F = 77$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Substitution",
+           "if two expressions are equal, one can replace the other",
+           "$F = 77$"
+          ]
+         ],
+         "y": "Equal things have the same value, so swapping them changes nothing."
+        },
+        {
+         "k": "Converting $25$ °C forward again gives $45 + 32 = 77$ °F."
+        }
+       ],
+       "ans": "$25$"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "id": "p15-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "A trapezoid",
+     "stem": "The area of the trapezoid shown is $A = \\dfrac{h}{2}(a + b)$.\n\n[[geo auto | poly 0,0 9,0 6,4 2,4 | side 2,4 6,4 a | side 9,0 0,0 b | dash 2,0 2,4 | side 2,4 2,0 h | rt 2,0 9,0 2,4]]",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Make $h$ the subject.",
+       "sol": [
+        {
+         "p": "The height multiplies a bracket. Clear the $2$, then divide by the whole bracket."
+        },
+        {
+         "w": "$2A = h(a + b)$",
+         "r": "Multiply both sides by $2$.",
+         "m": "M1"
+        },
+        {
+         "w": "$h = \\dfrac{2A}{a + b}$",
+         "r": "Divide both sides by $(a + b)$.",
+         "m": "A1"
+        },
+        {
+         "k": "With $a = 4$, $b = 9$, $h = 4$ the area is $26$, and $\\dfrac{52}{13} = 4$."
+        }
+       ],
+       "ans": "$h = \\dfrac{2A}{a + b}$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Make $b$ the subject.",
+       "sol": [
+        {
+         "p": "This time the letter is inside the bracket. Remove what multiplies the bracket before touching $a$."
+        },
+        {
+         "w": "$\\dfrac{2A}{h} = a + b$",
+         "r": "Multiply by $2$ and divide by $h$.",
+         "m": "M1"
+        },
+        {
+         "w": "$b = \\dfrac{2A}{h} - a$",
+         "r": "Subtract $a$ from both sides.",
+         "m": "A1",
+         "rules": [
+          [
+           "Balancing an equation",
+           "if $a = b$, then $a + c = b + c$, and the same for subtracting",
+           "subtract $a$"
+          ]
+         ],
+         "y": "A balance stays level when the same weight is added to or taken from both sides."
+        },
+        {
+         "k": "With $A = 26$, $h = 4$, $a = 4$ this gives $13 - 4 = 9$."
+        }
+       ],
+       "ans": "$b = \\dfrac{2A}{h} - a$"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "p15-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "A letter in two places",
+     "stem": "These need the letter to be collected before it can be made the subject.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 4,
+       "text": "Make $x$ the subject of $y = \\dfrac{3x + 1}{x - 2}$.",
+       "sol": [
+        {
+         "p": "The letter $x$ is in the top and the bottom. Clear the fraction, gather every $x$-term on one side, then factor."
+        },
+        {
+         "w": "$y(x - 2) = 3x + 1$",
+         "r": "Multiply both sides by $x - 2$.",
+         "m": "M1"
+        },
+        {
+         "w": "$xy - 3x = 2y + 1$",
+         "r": "Expand, then collect the $x$-terms on the left.",
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$y$ multiplies $x$ and $-2$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+        },
+        {
+         "w": "$x(y - 3) = 2y + 1$",
+         "r": "Take out the common factor $x$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$x(y - 3) = xy - 3x$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+        },
+        {
+         "w": "$x = \\dfrac{2y + 1}{y - 3}$",
+         "r": "Divide both sides by $y - 3$.",
+         "m": "A1"
+        },
+        {
+         "k": "At $x = 3$ the formula gives $y = 10$, and $\\dfrac{21}{7} = 3$."
+        }
+       ],
+       "ans": "$x = \\dfrac{2y + 1}{y - 3}$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Make $a$ the subject of $ax + 7 = 3a + b$.",
+       "sol": [
+        {
+         "p": "The letter $a$ appears on both sides, once beside $x$ and once beside $3$."
+        },
+        {
+         "w": "$ax - 3a = b - 7$",
+         "r": "Collect the $a$-terms on the left.",
+         "m": "M1",
+         "rules": [
+          [
+           "Balancing an equation",
+           "if $a = b$, then $a + c = b + c$, and the same for subtracting",
+           "subtract $3a$ and $7$"
+          ]
+         ],
+         "y": "A balance stays level when the same weight is added to or taken from both sides."
+        },
+        {
+         "w": "$a(x - 3) = b - 7$",
+         "r": "Take out the common factor $a$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$a(x - 3) = ax - 3a$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+        },
+        {
+         "w": "$a = \\dfrac{b - 7}{x - 3}$",
+         "r": "Divide both sides by $x - 3$.",
+         "m": "A1"
+        },
+        {
+         "k": "Choose $x = 5$ and $b = 13$, which gives $a = 3$. Both sides of the first equation are then $22$."
+        }
+       ],
+       "ans": "$a = \\dfrac{b - 7}{x - 3}$"
+      }
+     ],
+     "marks": 7
+    }
+   ],
+   "calc": false,
+   "mai": false
+  },
+  {
    "n": 6,
    "title": "One-step inequalities",
    "skills": "1.09, 1.10, 1.11, 1.12",
@@ -10362,6 +10892,586 @@ window.UNITS.u1={
    ],
    "calc": false,
    "mai": false
+  },
+  {
+   "n": 16,
+   "title": "Absolute value statements from a range",
+   "skills": "N1.26",
+   "topic": "Absolute value inequalities",
+   "uses": [
+    11,
+    13
+   ],
+   "goal": "Look at a set of numbers and write the one absolute value statement that describes it.",
+   "blocks": [
+    {
+     "k": "text",
+     "h": "Middle and distance",
+     "t": "An absolute value statement about $x$ says how far $x$ is from a **center**:\n\n$$|x - c| \\le d \\quad \\text{means } x \\text{ is at most } d \\text{ away from } c$$\n\nTo write one from a picture, find two things: the **center** $c$, which is the number halfway between the ends, and the **distance** $d$ from the center to either end.\n\n[[nl -1 9 1 | [1,7]]]\n\nHere the ends are $1$ and $7$. The center is $4$ and each end is $3$ away, so the set is $|x - 4| \\le 3$."
+    },
+    {
+     "k": "text",
+     "h": "Which sign?",
+     "t": "| The picture shows ¦ The statement\n| Only the two end points ¦ $|x - c| = d$\n| The part between the ends ¦ $|x - c| < d$ or $\\le d$\n| The two parts outside the ends ¦ $|x - c| > d$ or $\\ge d$\n\nUse $\\le$ or $\\ge$ when the end dots are filled, and $<$ or $>$ when they are open."
+    },
+    {
+     "k": "ex",
+     "h": "Outside the ends",
+     "t": "Write an absolute value inequality for the numbers shown.\n\n[[nl -6 8 1 | (-oo,-3) U (5,oo)]]",
+     "sol": [
+      {
+       "p": "The shading is away from the middle, and the end dots are open. Find the center and the distance first."
+      },
+      {
+       "w": "Center: $\\dfrac{-3 + 5}{2} = 1$",
+       "r": "Average the two ends.",
+       "rules": [
+        [
+         "Midpoint on a number line",
+         "$\\text{midpoint} = \\dfrac{p + q}{2}$",
+         "$p = -3$, $q = 5$"
+        ]
+       ],
+       "y": "The point halfway between two numbers is their average."
+      },
+      {
+       "w": "Distance: $5 - 1 = 4$",
+       "r": "Measure from the center to an end."
+      },
+      {
+       "w": "$|x - 1| > 4$",
+       "r": "Outside means greater than, and open dots leave out the ends.",
+       "rules": [
+        [
+         "Distance on a number line",
+         "$|x - c|$ is the distance from $x$ to $c$",
+         "$c = 1$"
+        ]
+       ],
+       "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
+      },
+      {
+       "k": "$x = 6$ is shaded and $|6 - 1| = 5 > 4$. $x = 0$ is not shaded and $|0 - 1| = 1$."
+      }
+     ],
+     "ans": "$|x - 1| > 4$"
+    },
+    {
+     "k": "ex",
+     "h": "From words",
+     "t": "A fridge must stay between $2$ °C and $8$ °C, and it may touch either value. Write an absolute value inequality for its temperature $T$.",
+     "sol": [
+      {
+       "p": "An allowed band is the part between two ends. Describe it by its middle and its half-width."
+      },
+      {
+       "w": "Center $5$, distance $3$",
+       "r": "The middle of $2$ and $8$ is $5$.",
+       "rules": [
+        [
+         "Midpoint on a number line",
+         "$\\text{midpoint} = \\dfrac{p + q}{2}$",
+         "$p = 2$, $q = 8$"
+        ]
+       ],
+       "y": "The point halfway between two numbers is their average."
+      },
+      {
+       "f": "[[nl 0 10 1 | [2,8]]]",
+       "c": "The band reaches $3$ each side of $5$."
+      },
+      {
+       "w": "$|T - 5| \\le 3$",
+       "r": "At most $3$ degrees from $5$.",
+       "rules": [
+        [
+         "Distance on a number line",
+         "$|x - c|$ is the distance from $x$ to $c$",
+         "$c = 5$"
+        ]
+       ],
+       "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
+      },
+      {
+       "k": "$T = 2$ and $T = 8$ both give $3$, so both ends are allowed."
+      }
+     ],
+     "ans": "$|T - 5| \\le 3$"
+    },
+    {
+     "k": "trap",
+     "h": "Watch out: half the width",
+     "t": "From $1$ to $7$ the width is $6$, but the distance from the center to an end is $3$. Writing $|x - 4| \\le 6$ describes $-2$ to $10$."
+    }
+   ],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "p16-m1",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Which statement describes the numbers shown?\n\n[[nl -6 10 1 | [-2,6]]]",
+     "opts": [
+      {
+       "t": "$|x - 2| \\le 4$",
+       "fb": "The center is $2$ and each filled end is $4$ away.",
+       "ok": true
+      },
+      {
+       "t": "$|x - 2| \\le 8$",
+       "fb": "Measure from the middle to one end only.",
+       "ok": false,
+       "y": "Used the whole width as the distance."
+      },
+      {
+       "t": "$|x + 2| \\le 4$",
+       "fb": "Find where the bars are zero and compare with the middle of the picture.",
+       "ok": false,
+       "y": "Gave the center the wrong sign."
+      },
+      {
+       "t": "$|x - 2| \\ge 4$",
+       "fb": "Test a number in the middle of the shading.",
+       "ok": false,
+       "y": "Described the parts outside the ends."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Read the two ends, then find the middle and how far the ends are from it."
+      },
+      {
+       "w": "Center $2$, distance $4$",
+       "r": "The ends are $-2$ and $6$.",
+       "rules": [
+        [
+         "Midpoint on a number line",
+         "$\\text{midpoint} = \\dfrac{p + q}{2}$",
+         "$p = -2$, $q = 6$"
+        ]
+       ],
+       "y": "The point halfway between two numbers is their average."
+      },
+      {
+       "w": "$|x - 2| \\le 4$",
+       "r": "The shading is between the ends.",
+       "rules": [
+        [
+         "Distance on a number line",
+         "$|x - c|$ is the distance from $x$ to $c$",
+         "$c = 2$"
+        ]
+       ],
+       "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
+      },
+      {
+       "k": "$|6 - 2| = 4$ and $|-2 - 2| = 4$, so both ends are included."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p16-m2",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "A student writes $|x - 1| < 5$ for the numbers shown. What should change?\n\n[[nl -8 10 1 | (-oo,-4) U (6,oo)]]",
+     "opts": [
+      {
+       "t": "The $<$ should be $>$",
+       "fb": "The shading is farther than $5$ from $1$.",
+       "ok": true
+      },
+      {
+       "t": "The $1$ should be $-1$",
+       "fb": "Check which number is halfway between $-4$ and $6$.",
+       "ok": false,
+       "y": "Doubted the center, which is correct."
+      },
+      {
+       "t": "The $5$ should be $10$",
+       "fb": "Measure from the center to one end.",
+       "ok": false,
+       "y": "Took the full width as the distance."
+      },
+      {
+       "t": "The $<$ should be $\\le$",
+       "fb": "Look at whether the end dots are filled.",
+       "ok": false,
+       "y": "Changed whether the ends count, not which side is shaded."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Test one shaded number in the student's statement."
+      },
+      {
+       "w": "$x = 8$: $\\; |8 - 1| = 7$, which is not less than $5$",
+       "r": "Substitute a shaded number."
+      },
+      {
+       "w": "$|x - 1| > 5$",
+       "r": "The shaded numbers are more than $5$ from $1$.",
+       "rules": [
+        [
+         "Distance on a number line",
+         "$|x - c|$ is the distance from $x$ to $c$",
+         "$c = 1$"
+        ]
+       ],
+       "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
+      },
+      {
+       "k": "$x = 0$ is not shaded, and $|0 - 1| = 1$ is not greater than $5$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p16-m3",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "You want one absolute value inequality for $3 < x < 11$. What do you find first?",
+     "opts": [
+      {
+       "t": "The middle of the two ends, $7$",
+       "fb": "The statement is built around that center.",
+       "ok": true
+      },
+      {
+       "t": "The smaller end, $3$, to use as the center",
+       "fb": "An end cannot be in the middle.",
+       "ok": false,
+       "y": "Built the statement around an end point."
+      },
+      {
+       "t": "The width, $8$, to use as the distance",
+       "fb": "The distance is measured from the middle.",
+       "ok": false,
+       "y": "Used the whole width instead of half."
+      },
+      {
+       "t": "The sum, $14$",
+       "fb": "Halve it before using it.",
+       "ok": false,
+       "y": "Added the ends without halving."
+      }
+     ],
+     "sol": [
+      {
+       "p": "An absolute value measures from one special point, so ask which point that is."
+      },
+      {
+       "w": "Center $\\dfrac{3 + 11}{2} = 7$, distance $4$",
+       "r": "Average the ends, then measure to an end.",
+       "rules": [
+        [
+         "Midpoint on a number line",
+         "$\\text{midpoint} = \\dfrac{p + q}{2}$",
+         "$p = 3$, $q = 11$"
+        ]
+       ],
+       "y": "The point halfway between two numbers is their average."
+      },
+      {
+       "k": "$|x - 7| < 4$ gives $-4 < x - 7 < 4$, which is $3 < x < 11$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p16-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Between two ends",
+     "stem": "The numbers shown are a set of values of $x$.\n\n[[nl -9 3 1 | (-7,1)]]",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Write an absolute value inequality for the set.",
+       "sol": [
+        {
+         "p": "The shading lies between two open dots. Find the middle, then the distance to an end."
+        },
+        {
+         "w": "Center $-3$, distance $4$",
+         "r": "Average $-7$ and $1$, then measure to an end.",
+         "m": "M1",
+         "rules": [
+          [
+           "Midpoint on a number line",
+           "$\\text{midpoint} = \\dfrac{p + q}{2}$",
+           "$p = -7$, $q = 1$"
+          ]
+         ],
+         "y": "The point halfway between two numbers is their average."
+        },
+        {
+         "w": "$|x + 3| < 4$",
+         "r": "Write the distance from $-3$ as less than $4$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Distance on a number line",
+           "$|x - c|$ is the distance from $x$ to $c$",
+           "$c = -3$"
+          ]
+         ],
+         "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
+        },
+        {
+         "k": "$x = -3$ is shaded and gives $0 < 4$."
+        }
+       ],
+       "ans": "$|x + 3| < 4$"
+      },
+      {
+       "label": "b",
+       "marks": 1,
+       "text": "Is $x = -6.5$ in the set? Use your inequality.",
+       "sol": [
+        {
+         "p": "Put the number into the left side and compare."
+        },
+        {
+         "w": "$|-6.5 + 3| = 3.5 < 4$, so yes",
+         "r": "Substitute $x = -6.5$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Distance on a number line",
+           "$|x - c|$ is the distance from $x$ to $c$",
+           "$c = -3$"
+          ]
+         ],
+         "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
+        },
+        {
+         "k": "On the number line, $-6.5$ lies just inside the left end at $-7$."
+        }
+       ],
+       "ans": "Yes, it is in the set"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "id": "p16-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Outside two ends",
+     "stem": "The numbers shown are a set of values of $x$.\n\n[[nl -2 14 1 | (-oo,2] U [10,oo)]]",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Write an absolute value inequality for the set.",
+       "sol": [
+        {
+         "p": "The shading runs away from two filled dots. The same center and distance apply, with the sign that means farther."
+        },
+        {
+         "w": "Center $\\dfrac{2 + 10}{2} = 6$",
+         "r": "Average the two ends.",
+         "m": "M1",
+         "rules": [
+          [
+           "Midpoint on a number line",
+           "$\\text{midpoint} = \\dfrac{p + q}{2}$",
+           "$p = 2$, $q = 10$"
+          ]
+         ],
+         "y": "The point halfway between two numbers is their average."
+        },
+        {
+         "w": "Distance $10 - 6 = 4$",
+         "r": "Measure to an end.",
+         "m": "A1"
+        },
+        {
+         "w": "$|x - 6| \\ge 4$",
+         "r": "Farther than or exactly $4$ from $6$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Distance on a number line",
+           "$|x - c|$ is the distance from $x$ to $c$",
+           "$c = 6$"
+          ]
+         ],
+         "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
+        },
+        {
+         "k": "$x = 0$ gives $6 \\ge 4$, and $x = 6$ gives $0$, which fails as it should."
+        }
+       ],
+       "ans": "$|x - 6| \\ge 4$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Solve your inequality to show that it gives the set shown.",
+       "sol": [
+        {
+         "p": "An absolute value that is large splits into two separate cases."
+        },
+        {
+         "w": "$x - 6 \\ge 4$ or $x - 6 \\le -4$",
+         "r": "Write the two cases.",
+         "m": "M1",
+         "rules": [
+          [
+           "Absolute value outside a bound",
+           "$|A| > k$ means $A > k$ or $A < -k$, for $k > 0$; the same with $\\ge$",
+           "$A = x - 6$, $k = 4$"
+          ]
+         ],
+         "y": "The numbers more than $k$ units from $0$ lie in two separate pieces, one on each side."
+        },
+        {
+         "w": "$x \\ge 10$ or $x \\le 2$",
+         "r": "Add $6$ in each case.",
+         "m": "A1"
+        },
+        {
+         "k": "These are the two shaded parts."
+        }
+       ],
+       "ans": "$x \\le 2$ or $x \\ge 10$"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "id": "p16-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Parts from a machine",
+     "stem": "A machine accepts a rod only if its length $L$, in cm, is from $49.6$ to $50.4$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Write an absolute value inequality for the accepted lengths.",
+       "sol": [
+        {
+         "p": "The accepted lengths are a band around one target length."
+        },
+        {
+         "w": "Center $50$, distance $0.4$",
+         "r": "Find the middle and half the width.",
+         "m": "M1",
+         "rules": [
+          [
+           "Midpoint on a number line",
+           "$\\text{midpoint} = \\dfrac{p + q}{2}$",
+           "$p = 49.6$, $q = 50.4$"
+          ]
+         ],
+         "y": "The point halfway between two numbers is their average."
+        },
+        {
+         "w": "$|L - 50| \\le 0.4$",
+         "r": "Both ends are accepted.",
+         "m": "A1",
+         "rules": [
+          [
+           "Distance on a number line",
+           "$|x - c|$ is the distance from $x$ to $c$",
+           "$c = 50$"
+          ]
+         ],
+         "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
+        },
+        {
+         "k": "$L = 49.6$ gives $0.4$, which is allowed."
+        }
+       ],
+       "ans": "$|L - 50| \\le 0.4$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "A second machine rejects a rod if $L < 119.75$ or $L > 120.25$. Write an absolute value inequality for the rejected lengths.",
+       "sol": [
+        {
+         "p": "Rejected lengths are the two parts outside a band."
+        },
+        {
+         "w": "Center $120$, distance $0.25$",
+         "r": "Find the middle of the two limits.",
+         "m": "M1"
+        },
+        {
+         "w": "$|L - 120| > 0.25$",
+         "r": "Rejected means farther than $0.25$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Distance on a number line",
+           "$|x - c|$ is the distance from $x$ to $c$",
+           "$c = 120$"
+          ]
+         ],
+         "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
+        },
+        {
+         "k": "$L = 120.3$ is rejected, and $0.3 > 0.25$."
+        }
+       ],
+       "ans": "$|L - 120| > 0.25$"
+      },
+      {
+       "label": "c",
+       "marks": 3,
+       "text": "The inequality $|2x - k| < m$ has the solution $3 < x < 9$. Find $k$ and $m$.",
+       "sol": [
+        {
+         "p": "Divide inside the bars by $2$ so that the statement reads as a distance from a center, then match it to the set."
+        },
+        {
+         "w": "$\\left|x - \\dfrac{k}{2}\\right| < \\dfrac{m}{2}$",
+         "r": "Divide both sides by $2$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Distance on a number line",
+           "$|x - c|$ is the distance from $x$ to $c$",
+           "$c = \\dfrac{k}{2}$"
+          ]
+         ],
+         "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
+        },
+        {
+         "w": "$\\dfrac{k}{2} = 6$, so $k = 12$",
+         "r": "The center of $3$ and $9$ is $6$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Midpoint on a number line",
+           "$\\text{midpoint} = \\dfrac{p + q}{2}$",
+           "$p = 3$, $q = 9$"
+          ]
+         ],
+         "y": "The point halfway between two numbers is their average."
+        },
+        {
+         "w": "$\\dfrac{m}{2} = 3$, so $m = 6$",
+         "r": "The distance from $6$ to an end is $3$.",
+         "m": "A1"
+        },
+        {
+         "k": "$|2x - 12| < 6$ gives $-6 < 2x - 12 < 6$, so $3 < x < 9$."
+        }
+       ],
+       "ans": "$k = 12$, $m = 6$"
+      }
+     ],
+     "marks": 7
+    }
+   ],
+   "calc": false,
+   "mai": false
   }
  ],
  "set": [
@@ -11078,6 +12188,134 @@ window.UNITS.u1={
    "pages": [
     13,
     14
+   ],
+   "calc": false
+  },
+  {
+   "id": "a-s-m11",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "Which is $y$ from the equation $4x - 2y = 10$?",
+   "opts": [
+    {
+     "t": "$y = 5 - 2x$",
+     "fb": "Both signs change when dividing by a negative.",
+     "ok": false,
+     "y": "Divided by $2$ instead of $-2$."
+    },
+    {
+     "t": "$y = 2x - 5$",
+     "fb": "Subtract $4x$, then divide every term by $-2$.",
+     "ok": true
+    },
+    {
+     "t": "$y = 2x + 5$",
+     "fb": "Watch the sign of $10$ when dividing by $-2$.",
+     "ok": false,
+     "y": "Lost the negative sign on one term."
+    },
+    {
+     "t": "$y = 4x - 10$",
+     "fb": "The $y$ still has a number in front.",
+     "ok": false,
+     "y": "Stopped before dividing by the coefficient."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Get the term with $y$ alone, then divide by everything in front of $y$."
+    },
+    {
+     "w": "$-2y = 10 - 4x$",
+     "r": "Subtract $4x$ from both sides.",
+     "rules": [
+      [
+       "Balancing an equation",
+       "if $a = b$, then $a + c = b + c$, and the same for subtracting",
+       "subtract $4x$"
+      ]
+     ],
+     "y": "A balance stays level when the same weight is added to or taken from both sides."
+    },
+    {
+     "w": "$y = 2x - 5$",
+     "r": "Divide every term by $-2$."
+    },
+    {
+     "k": "The point $(3, 1)$ satisfies both forms: $2(3) - 5 = 1$ and $12 - 2 = 10$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    15
+   ],
+   "calc": false
+  },
+  {
+   "id": "a-s-m12",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which inequality has the solution set shown?\n\n[[nl -5 11 1 | (-oo,-1) U (7,oo)]]",
+   "opts": [
+    {
+     "t": "$|x - 3| > 8$",
+     "fb": "Measure from the middle to one end.",
+     "ok": false,
+     "y": "Used the whole width as the distance."
+    },
+    {
+     "t": "$|x - 3| > 4$",
+     "fb": "The center is $3$ and the shading is farther than $4$ from it.",
+     "ok": true
+    },
+    {
+     "t": "$|x + 3| > 4$",
+     "fb": "Find the number halfway between the ends.",
+     "ok": false,
+     "y": "Gave the center the wrong sign."
+    },
+    {
+     "t": "$|x - 3| < 4$",
+     "fb": "Test a number that is shaded.",
+     "ok": false,
+     "y": "Described the part between the ends."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Find the middle and the distance, then decide whether the shading is inside or outside."
+    },
+    {
+     "w": "Center $3$, distance $4$",
+     "r": "Average the ends.",
+     "rules": [
+      [
+       "Midpoint on a number line",
+       "$\\text{midpoint} = \\dfrac{p + q}{2}$",
+       "$p = -1$, $q = 7$"
+      ]
+     ],
+     "y": "The point halfway between two numbers is their average."
+    },
+    {
+     "w": "$|x - 3| > 4$",
+     "r": "The shading is outside and the dots are open.",
+     "rules": [
+      [
+       "Distance on a number line",
+       "$|x - c|$ is the distance from $x$ to $c$",
+       "$c = 3$"
+      ]
+     ],
+     "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
+    },
+    {
+     "k": "A shaded number such as $8$ is $5$ from the center, which is more than $4$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    16
    ],
    "calc": false
   },
@@ -12038,6 +13276,189 @@ window.UNITS.u1={
    "marks": 3,
    "pages": [
     14
+   ],
+   "calc": false
+  },
+  {
+   "id": "a-s-f19",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A cone",
+   "stem": "The volume of the cone shown is $V = \\dfrac{1}{3}\\pi r^2 h$.\n\n[[solid cone 3 5 | r r | h h]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Make $h$ the subject.",
+     "sol": [
+      {
+       "p": "Clear the fraction, then divide by what multiplies the height."
+      },
+      {
+       "w": "$3V = \\pi r^2 h$",
+       "r": "Multiply both sides by $3$.",
+       "m": "M1"
+      },
+      {
+       "w": "$h = \\dfrac{3V}{\\pi r^2}$",
+       "r": "Divide by $\\pi r^2$.",
+       "m": "A1"
+      },
+      {
+       "k": "With $r = 3$, $h = 5$ the volume is $15\\pi$, and $\\dfrac{45\\pi}{9\\pi} = 5$."
+      }
+     ],
+     "ans": "$h = \\dfrac{3V}{\\pi r^2}$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Make $r$ the subject, where $r > 0$.",
+     "sol": [
+      {
+       "p": "The radius is squared, so isolate the square before taking a root."
+      },
+      {
+       "w": "$r^2 = \\dfrac{3V}{\\pi h}$",
+       "r": "Multiply by $3$, then divide by $\\pi h$.",
+       "m": "M1"
+      },
+      {
+       "w": "$r = \\sqrt{\\dfrac{3V}{\\pi h}}$",
+       "r": "Take the positive square root.",
+       "m": "A1",
+       "rules": [
+        [
+         "Solving with even powers",
+         "if $x^n = k$, $n$ is even and $k > 0$, then $x = \\pm\\sqrt[n]{k}$",
+         "$r^2 = \\dfrac{3V}{\\pi h}$, and $r > 0$"
+        ]
+       ],
+       "y": "An even power removes the sign, so a positive and a negative number both give $k$."
+      },
+      {
+       "k": "With $V = 15\\pi$ and $h = 5$ this gives $\\sqrt{9} = 3$."
+      }
+     ],
+     "ans": "$r = \\sqrt{\\dfrac{3V}{\\pi h}}$"
+    },
+    {
+     "label": "c",
+     "marks": 1,
+     "text": "Find $h$ when $V = 12\\pi$ and $r = 3$.",
+     "sol": [
+      {
+       "p": "Put the numbers into the formula for $h$."
+      },
+      {
+       "w": "$h = \\dfrac{36\\pi}{9\\pi} = 4$",
+       "r": "Substitute $V = 12\\pi$ and $r = 3$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Substitution",
+         "if two expressions are equal, one can replace the other",
+         "$V = 12\\pi$, $r = 3$"
+        ]
+       ],
+       "y": "Equal things have the same value, so swapping them changes nothing."
+      },
+      {
+       "k": "A cone of radius $3$ and height $4$ holds $12\\pi$, which is the volume given."
+      }
+     ],
+     "ans": "$4$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    15
+   ],
+   "calc": false
+  },
+  {
+   "id": "a-s-f20",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A shaded band",
+   "stem": "The numbers shown are a set of values of $x$.\n\n[[nl -11 1 1 | [-9,-1]]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write an absolute value inequality for the set.",
+     "sol": [
+      {
+       "p": "The shading is one band, so describe it by its middle and half its width."
+      },
+      {
+       "w": "Center $-5$, distance $4$",
+       "r": "Average the ends, then measure to one.",
+       "m": "M1",
+       "rules": [
+        [
+         "Midpoint on a number line",
+         "$\\text{midpoint} = \\dfrac{p + q}{2}$",
+         "$p = -9$, $q = -1$"
+        ]
+       ],
+       "y": "The point halfway between two numbers is their average."
+      },
+      {
+       "w": "$|x + 5| \\le 4$",
+       "r": "Filled dots include the ends.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distance on a number line",
+         "$|x - c|$ is the distance from $x$ to $c$",
+         "$c = -5$"
+        ]
+       ],
+       "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
+      },
+      {
+       "k": "Both ends give exactly $4$."
+      }
+     ],
+     "ans": "$|x + 5| \\le 4$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "A water heater switches on if the water temperature differs from $60$ °C by more than $3$ °C. Write an absolute value inequality for the temperatures $T$ at which it switches on.",
+     "sol": [
+      {
+       "p": "A difference from a set value is a distance from that value."
+      },
+      {
+       "w": "The distance from $60$ is $|T - 60|$",
+       "r": "Write the difference.",
+       "m": "M1",
+       "rules": [
+        [
+         "Distance on a number line",
+         "$|x - c|$ is the distance from $x$ to $c$",
+         "$c = 60$"
+        ]
+       ],
+       "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
+      },
+      {
+       "w": "$|T - 60| > 3$",
+       "r": "More than $3$ means greater than.",
+       "m": "A1"
+      },
+      {
+       "k": "$T = 64$ gives $4 > 3$, so the heater is on."
+      }
+     ],
+     "ans": "$|T - 60| > 3$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    16
    ],
    "calc": false
   },
@@ -13363,6 +14784,122 @@ window.UNITS.u1={
    "calc": false
   },
   {
+   "id": "b-s-m11",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "The area of a rectangle is $A = lw$. Which of these is **not** a correct rearrangement?",
+   "opts": [
+    {
+     "t": "$l = \\dfrac{A}{w}$",
+     "fb": "Test it with $A = 12$ and $w = 3$.",
+     "ok": false,
+     "y": "Thought only one letter can be made the subject."
+    },
+    {
+     "t": "$w = \\dfrac{l}{A}$",
+     "fb": "With $A = 12$ and $l = 4$ this gives $\\dfrac13$, not $3$.",
+     "ok": true
+    },
+    {
+     "t": "$w = \\dfrac{A}{l}$",
+     "fb": "Test it with $A = 12$ and $l = 4$.",
+     "ok": false,
+     "y": "Rejected a correct rearrangement."
+    },
+    {
+     "t": "$\\dfrac{A}{lw} = 1$",
+     "fb": "Both sides were divided by the same thing.",
+     "ok": false,
+     "y": "Did not see that dividing both sides keeps an equation true."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Test each one with one set of numbers that fits the formula."
+    },
+    {
+     "w": "With $l = 4$ and $w = 3$, $A = 12$",
+     "r": "Choose numbers."
+    },
+    {
+     "w": "$\\dfrac{4}{12} = \\dfrac13 \\neq 3$",
+     "r": "Substitute into the choice that fails.",
+     "rules": [
+      [
+       "Area of a rectangle",
+       "$A = lw$",
+       "$l = 4$, $w = 3$"
+      ]
+     ],
+     "y": "The unit squares fit in $w$ rows of $l$ squares each."
+    },
+    {
+     "k": "The other three forms are all true for these numbers."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    15
+   ],
+   "calc": false
+  },
+  {
+   "id": "b-s-m12",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "Which equation has exactly the two solutions marked?\n\n[[nl -4 10 1 | {-2} U {8}]]",
+   "opts": [
+    {
+     "t": "$|x - 3| = 5$",
+     "fb": "Both marked numbers are $5$ from $3$.",
+     "ok": true
+    },
+    {
+     "t": "$|x + 3| = 5$",
+     "fb": "Substitute $x = 8$.",
+     "ok": false,
+     "y": "Gave the center the wrong sign."
+    },
+    {
+     "t": "$|x - 3| = 10$",
+     "fb": "Measure from the middle to one dot.",
+     "ok": false,
+     "y": "Used the gap between the dots as the distance."
+    },
+    {
+     "t": "$|x - 5| = 3$",
+     "fb": "Check which number is halfway between the dots.",
+     "ok": false,
+     "y": "Swapped the center and the distance."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Find the number halfway between the dots and its distance to each."
+    },
+    {
+     "w": "Center $3$, distance $5$",
+     "r": "Average the two numbers.",
+     "rules": [
+      [
+       "Midpoint on a number line",
+       "$\\text{midpoint} = \\dfrac{p + q}{2}$",
+       "$p = -2$, $q = 8$"
+      ]
+     ],
+     "y": "The point halfway between two numbers is their average."
+    },
+    {
+     "k": "Counting from $3$, it is $5$ steps down to $-2$ and $5$ steps up to $8$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    16
+   ],
+   "calc": false
+  },
+  {
    "id": "b-s-f1",
    "type": "frq",
    "level": "On-level",
@@ -14244,6 +15781,189 @@ window.UNITS.u1={
    "marks": 3,
    "pages": [
     14
+   ],
+   "calc": false
+  },
+  {
+   "id": "b-s-f19",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A taxi fare",
+   "stem": "The fare $C$, in baht, for a taxi ride of $d$ km is $C = 35 + 8d$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Make $d$ the subject.",
+     "sol": [
+      {
+       "p": "Undo the adding first and the multiplying second."
+      },
+      {
+       "w": "$C - 35 = 8d$",
+       "r": "Subtract $35$ from both sides.",
+       "m": "M1",
+       "rules": [
+        [
+         "Balancing an equation",
+         "if $a = b$, then $a + c = b + c$, and the same for subtracting",
+         "subtract $35$"
+        ]
+       ],
+       "y": "A balance stays level when the same weight is added to or taken from both sides."
+      },
+      {
+       "w": "$d = \\dfrac{C - 35}{8}$",
+       "r": "Divide by $8$.",
+       "m": "A1"
+      },
+      {
+       "k": "A $2$ km ride costs $51$, and $\\dfrac{51 - 35}{8} = 2$."
+      }
+     ],
+     "ans": "$d = \\dfrac{C - 35}{8}$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "How far can a passenger travel for $131$ baht?",
+     "sol": [
+      {
+       "p": "Put the fare into the rearranged formula."
+      },
+      {
+       "w": "$d = \\dfrac{131 - 35}{8} = 12$ km",
+       "r": "Substitute $C = 131$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Substitution",
+         "if two expressions are equal, one can replace the other",
+         "$C = 131$"
+        ]
+       ],
+       "y": "Equal things have the same value, so swapping them changes nothing."
+      },
+      {
+       "k": "The fare for $12$ km is $35 + 96 = 131$."
+      }
+     ],
+     "ans": "$12$ km"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "A second company charges $C = f + rd$. Make $r$ the subject.",
+     "sol": [
+      {
+       "p": "The rate multiplies the distance and has the fixed charge added to it."
+      },
+      {
+       "w": "$C - f = rd$",
+       "r": "Subtract $f$ from both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$r = \\dfrac{C - f}{d}$",
+       "r": "Divide by $d$.",
+       "m": "A1"
+      },
+      {
+       "k": "With $f = 35$, $d = 12$, $C = 131$ this gives the rate $8$."
+      }
+     ],
+     "ans": "$r = \\dfrac{C - f}{d}$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    15
+   ],
+   "calc": false
+  },
+  {
+   "id": "b-s-f20",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A baby bath",
+   "stem": "A baby bath is comfortable if the water temperature $T$, in °C, is from $36$ to $39$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write an absolute value inequality for the comfortable temperatures.",
+     "sol": [
+      {
+       "p": "A comfortable band is all the temperatures close enough to its middle."
+      },
+      {
+       "w": "Center $37.5$, distance $1.5$",
+       "r": "Find the middle and half the width.",
+       "m": "M1",
+       "rules": [
+        [
+         "Midpoint on a number line",
+         "$\\text{midpoint} = \\dfrac{p + q}{2}$",
+         "$p = 36$, $q = 39$"
+        ]
+       ],
+       "y": "The point halfway between two numbers is their average."
+      },
+      {
+       "w": "$|T - 37.5| \\le 1.5$",
+       "r": "Both ends are comfortable.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distance on a number line",
+         "$|x - c|$ is the distance from $x$ to $c$",
+         "$c = 37.5$"
+        ]
+       ],
+       "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
+      },
+      {
+       "k": "$T = 36$ gives $1.5$, which is allowed."
+      }
+     ],
+     "ans": "$|T - 37.5| \\le 1.5$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Write an absolute value inequality for the temperatures that are **not** comfortable, and show them on a number line.",
+     "sol": [
+      {
+       "p": "The rest of the number line lies farther from the same center."
+      },
+      {
+       "w": "$|T - 37.5| > 1.5$",
+       "r": "Reverse the inequality.",
+       "m": "M1"
+      },
+      {
+       "w": "[[nl 34 41 1 | (-oo,36) U (39,oo)]]",
+       "r": "Open dots, since $36$ and $39$ are comfortable.",
+       "m": "A1",
+       "rules": [
+        [
+         "Absolute value outside a bound",
+         "$|A| > k$ means $A > k$ or $A < -k$, for $k > 0$; the same with $\\ge$",
+         "$A = T - 37.5$, $k = 1.5$"
+        ]
+       ],
+       "y": "The numbers more than $k$ units from $0$ lie in two separate pieces, one on each side."
+      },
+      {
+       "k": "Water at $35$ °C is too cool, and it is $2.5$ degrees from $37.5$."
+      }
+     ],
+     "ans": "$|T - 37.5| > 1.5$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    16
    ],
    "calc": false
   },

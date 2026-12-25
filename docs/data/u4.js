@@ -173,6 +173,62 @@ window.UNITS.u4={
      "marks": 1
     },
     {
+     "id": "u4-p1-m4",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "The graph of $f$ is shown. On which interval is $f$ both negative and decreasing?\n\n[[plot -3 7 -10 7 | grid | fn x^2-4x-5 | pt -1,0 ne −1 | pt 5,0 nw 5 | pt 2,-9 s (2, −9)]]",
+     "opts": [
+      {
+       "t": "$x < 2$",
+       "fb": "Check where the curve is below the axis.",
+       "ok": false,
+       "y": "Gave where $f$ is decreasing and ignored negative."
+      },
+      {
+       "t": "$-9 < x < 0$",
+       "fb": "An interval for this is a set of $x$-values.",
+       "ok": false,
+       "y": "Read the interval from the $y$-axis."
+      },
+      {
+       "t": "$-1 < x < 2$",
+       "fb": "The curve is below the axis and going down there.",
+       "ok": true
+      },
+      {
+       "t": "$-1 < x < 5$",
+       "fb": "Check which part of that interval is going down.",
+       "ok": false,
+       "y": "Gave where $f$ is negative and ignored decreasing."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Find the $x$-values for each property, then keep the overlap."
+      },
+      {
+       "w": "Negative for $-1 < x < 5$; decreasing for $x < 2$",
+       "r": "Read below the axis, then the falling side.",
+       "rules": [
+        [
+         "Increasing and decreasing",
+         "rises left to right: increasing. Falls: decreasing. Give intervals of $x$",
+         "the turning point is at $x = 2$"
+        ]
+       ],
+       "y": "The interval says for which inputs it happens, and the graph changes direction only at a turning point."
+      },
+      {
+       "w": "$-1 < x < 2$",
+       "r": "Keep the $x$-values that are in both."
+      },
+      {
+       "k": "At $x = 0$ the value is $-5$ and at $x = 1$ it is $-8$: negative and falling."
+      }
+     ],
+     "marks": 1
+    },
+    {
      "id": "u4-p1-f1",
      "type": "frq",
      "level": "Basic",
@@ -3012,6 +3068,441 @@ window.UNITS.u4={
    "mai": false
   },
   {
+   "n": 15,
+   "title": "Compound interest",
+   "skills": "N4.33",
+   "topic": "Exponential functions",
+   "uses": [
+    7
+   ],
+   "goal": "Find what money grows to when interest is added at regular intervals, and how long it takes.",
+   "blocks": [],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "u4-p15-m1",
+     "type": "mcq",
+     "kind": "Definition",
+     "stem": "$5000$ baht is invested at $4\\%$ per year, compounded annually. Which gives the value after $t$ years?",
+     "opts": [
+      {
+       "t": "$5000(1 + 0.04t)$",
+       "fb": "That adds the same amount every year.",
+       "ok": false,
+       "y": "Used simple interest, which ignores interest on interest."
+      },
+      {
+       "t": "$5000(0.04)^t$",
+       "fb": "The balance keeps its $100\\%$ as well.",
+       "ok": false,
+       "y": "Used the rate alone as the multiplier."
+      },
+      {
+       "t": "$5000(1.04)^t$",
+       "fb": "Each year the whole balance is multiplied by $1.04$.",
+       "ok": true
+      },
+      {
+       "t": "$5000(1.4)^t$",
+       "fb": "Write $4\\%$ as a decimal first.",
+       "ok": false,
+       "y": "Wrote $4\\%$ as $0.4$."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Ask what one year does to the whole balance."
+      },
+      {
+       "w": "$1 + 0.04 = 1.04$",
+       "r": "Add the rate to one.",
+       "rules": [
+        [
+         "Compound interest",
+         "$A = P\\left(1 + \\dfrac{r}{n}\\right)^{nt}$",
+         "$P = 5000$, $r = 0.04$, $n = 1$"
+        ]
+       ],
+       "y": "Each of the $n$ periods in a year adds the fraction $\\dfrac{r}{n}$, so the amount is multiplied by $1 + \\dfrac{r}{n}$ once in every period."
+      },
+      {
+       "k": "After one year this gives $5200$, which is $200$ of interest."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "u4-p15-m2",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "A rate of $6\\%$ per year is compounded monthly. By what number is the balance multiplied each month?",
+     "opts": [
+      {
+       "t": "$1.5$",
+       "fb": "Change $6\\%$ to a decimal before dividing.",
+       "ok": false,
+       "y": "Divided $6$ by $12$ without changing it to a decimal."
+      },
+      {
+       "t": "$0.005$",
+       "fb": "The balance itself is kept as well.",
+       "ok": false,
+       "y": "Left out the $1$."
+      },
+      {
+       "t": "$1.005$",
+       "fb": "The yearly rate is shared among $12$ months.",
+       "ok": true
+      },
+      {
+       "t": "$1.06$",
+       "fb": "That is the multiplier for a whole year of annual compounding.",
+       "ok": false,
+       "y": "Applied the yearly rate every month."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Find the rate for one month, then add it to one."
+      },
+      {
+       "w": "$1 + \\dfrac{0.06}{12} = 1.005$",
+       "r": "Divide the yearly rate by the number of months.",
+       "rules": [
+        [
+         "Compound interest",
+         "$A = P\\left(1 + \\dfrac{r}{n}\\right)^{nt}$",
+         "$r = 0.06$, $n = 12$"
+        ]
+       ],
+       "y": "Each of the $n$ periods in a year adds the fraction $\\dfrac{r}{n}$, so the amount is multiplied by $1 + \\dfrac{r}{n}$ once in every period."
+      },
+      {
+       "k": "Twelve months give $1.005^{12} \\approx 1.0617$, a little more than $1.06$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "u4-p15-m3",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "A balance is modeled by $V = 2000(1.015)^{4t}$, with $t$ in years. What does this describe?",
+     "opts": [
+      {
+       "t": "$1.5\\%$ per year, compounded quarterly",
+       "fb": "The $1.015$ is for one quarter.",
+       "ok": false,
+       "y": "Read the rate of one period as the yearly rate."
+      },
+      {
+       "t": "$6\\%$ per year, compounded quarterly",
+       "fb": "Four periods a year, each adding $1.5\\%$.",
+       "ok": true
+      },
+      {
+       "t": "$15\\%$ per year, compounded annually",
+       "fb": "The exponent $4t$ counts periods.",
+       "ok": false,
+       "y": "Read $1.015$ as $15\\%$ and ignored the $4$."
+      },
+      {
+       "t": "$1.5\\%$ per year, compounded every $4$ years",
+       "fb": "An exponent of $4t$ means four periods each year.",
+       "ok": false,
+       "y": "Read $4t$ as one period in four years."
+      }
+     ],
+     "sol": [
+      {
+       "p": "The exponent counts periods and the bracket is the multiplier for one period."
+      },
+      {
+       "w": "$4$ periods a year, each with rate $0.015$, so $0.015 \\times 4 = 0.06$",
+       "r": "Read $n$ and the yearly rate.",
+       "rules": [
+        [
+         "Compound interest",
+         "$A = P\\left(1 + \\dfrac{r}{n}\\right)^{nt}$",
+         "$P = 2000$, $n = 4$"
+        ]
+       ],
+       "y": "Each of the $n$ periods in a year adds the fraction $\\dfrac{r}{n}$, so the amount is multiplied by $1 + \\dfrac{r}{n}$ once in every period."
+      },
+      {
+       "k": "Then $\\dfrac{0.06}{4} = 0.015$, the rate in the bracket."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "u4-p15-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Annual interest",
+     "stem": "$16000$ baht is invested at $3.5\\%$ per year, compounded annually.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Find the value after $8$ years, to the nearest baht.",
+       "sol": [
+        {
+         "p": "The rate is added once a year, so multiply by the same factor eight times."
+        },
+        {
+         "w": "$16000(1.035)^8$",
+         "r": "Substitute into the model.",
+         "m": "M1",
+         "rules": [
+          [
+           "Compound interest",
+           "$A = P\\left(1 + \\dfrac{r}{n}\\right)^{nt}$",
+           "$P = 16000$, $r = 0.035$, $n = 1$, $t = 8$"
+          ]
+         ],
+         "y": "Each of the $n$ periods in a year adds the fraction $\\dfrac{r}{n}$, so the amount is multiplied by $1 + \\dfrac{r}{n}$ once in every period."
+        },
+        {
+         "w": "$21069$ baht $(21068.94\\ldots)$",
+         "r": "Evaluate and round.",
+         "m": "A1"
+        },
+        {
+         "k": "Simple interest would give $16000 + 8(560) = 20480$, and compound interest gives more."
+        }
+       ],
+       "ans": "$21069$ baht"
+      },
+      {
+       "label": "b",
+       "marks": 1,
+       "text": "How much interest has been earned?",
+       "sol": [
+        {
+         "p": "Interest is what was added to the money put in."
+        },
+        {
+         "w": "$21069 - 16000 = 5069$ baht",
+         "r": "Subtract the starting amount.",
+         "m": "A1"
+        },
+        {
+         "k": "Adding $5069$ to $16000$ returns $21069$."
+        }
+       ],
+       "ans": "$5069$ baht"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "id": "u4-p15-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Monthly compounding",
+     "stem": "$2500$ dollars is invested at $4.8\\%$ per year, compounded monthly.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Find the value after $6$ years.",
+       "sol": [
+        {
+         "p": "Monthly compounding uses a twelfth of the rate, twelve times each year."
+        },
+        {
+         "w": "$2500\\left(1 + \\dfrac{0.048}{12}\\right)^{72}$",
+         "r": "Use $12 \\times 6 = 72$ months.",
+         "m": "M1",
+         "rules": [
+          [
+           "Compound interest",
+           "$A = P\\left(1 + \\dfrac{r}{n}\\right)^{nt}$",
+           "$P = 2500$, $r = 0.048$, $n = 12$, $t = 6$"
+          ]
+         ],
+         "y": "Each of the $n$ periods in a year adds the fraction $\\dfrac{r}{n}$, so the amount is multiplied by $1 + \\dfrac{r}{n}$ once in every period."
+        },
+        {
+         "w": "$3332.48$ dollars",
+         "r": "Evaluate and round to cents.",
+         "m": "A1"
+        },
+        {
+         "k": "Annual compounding would give about $3312$, and monthly compounding gives slightly more."
+        }
+       ],
+       "ans": "$3332.48$ dollars"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "After how many years is the value $4000$ dollars? Give one decimal place.",
+       "sol": [
+        {
+         "p": "The unknown is in the exponent, so graph the model and the target and find where they meet."
+        },
+        {
+         "w": "Graph $y = 2500(1.004)^{12x}$ and $y = 4000$",
+         "r": "Enter both sides on the calculator.",
+         "m": "M1",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           "the value equals $4000$"
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
+        },
+        {
+         "w": "G-Solv, ISCT: $x = 9.81$ $(9.8113\\ldots)$",
+         "r": "Read the crossing.",
+         "m": "A1"
+        },
+        {
+         "w": "About $9.8$ years",
+         "r": "Answer in years.",
+         "m": "A1"
+        },
+        {
+         "f": "[[plot -1 14 1800 5000 | fn 2500*1.004^(12x) ; 0 13 | dash 0,4000 | pt 9.81,4000 nw (9.81, 4000) | xl t (years) | yl V | step 2 500]]",
+         "c": ""
+        },
+        {
+         "k": "At $t = 9.81$, $2500(1.004)^{117.7}$ is about $4000$."
+        }
+       ],
+       "ans": "About $9.8$ years"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "id": "u4-p15-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Two banks",
+     "stem": "Ana has $10000$ baht. Bank A pays $5\\%$ per year, compounded annually. Bank B pays $4.9\\%$ per year, compounded quarterly.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Which bank gives more after $5$ years, and by how much, to the nearest baht?",
+       "sol": [
+        {
+         "p": "Work out each balance with its own number of periods, then compare."
+        },
+        {
+         "w": "Bank A: $10000(1.05)^5 = 12762.82$",
+         "r": "Five yearly periods.",
+         "m": "M1",
+         "rules": [
+          [
+           "Compound interest",
+           "$A = P\\left(1 + \\dfrac{r}{n}\\right)^{nt}$",
+           "$r = 0.05$, $n = 1$, $t = 5$"
+          ]
+         ],
+         "y": "Each of the $n$ periods in a year adds the fraction $\\dfrac{r}{n}$, so the amount is multiplied by $1 + \\dfrac{r}{n}$ once in every period."
+        },
+        {
+         "w": "Bank B: $10000(1.01225)^{20} = 12757.21$",
+         "r": "Twenty quarterly periods.",
+         "m": "A1",
+         "rules": [
+          [
+           "Compound interest",
+           "$A = P\\left(1 + \\dfrac{r}{n}\\right)^{nt}$",
+           "$r = 0.049$, $n = 4$, $t = 5$"
+          ]
+         ],
+         "y": "Each of the $n$ periods in a year adds the fraction $\\dfrac{r}{n}$, so the amount is multiplied by $1 + \\dfrac{r}{n}$ once in every period."
+        },
+        {
+         "w": "Bank A, by about $6$ baht",
+         "r": "Subtract the two balances.",
+         "m": "A1"
+        },
+        {
+         "k": "The higher rate at bank A just outweighs the more frequent compounding at bank B."
+        }
+       ],
+       "ans": "Bank A, by about $6$ baht"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Write bank B's balance after $t$ years in the form $ab^t$, with $b$ to 4 decimal places.",
+       "sol": [
+        {
+         "p": "Group the four quarters of each year into a single yearly multiplier."
+        },
+        {
+         "w": "$10000(1.01225)^{4t} = 10000(1.01225^4)^t$",
+         "r": "Rewrite the exponent.",
+         "m": "M1",
+         "rules": [
+          [
+           "Power of a power",
+           "$(a^m)^n = a^{mn}$",
+           "$a = 1.01225$, $m = 4$, $n = t$"
+          ]
+         ],
+         "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+        },
+        {
+         "w": "$10000(1.0499)^t$",
+         "r": "Work out $1.01225^4$.",
+         "m": "A1"
+        },
+        {
+         "k": "The yearly multiplier $1.0499$ is just under bank A's $1.05$, which agrees with part (a)."
+        }
+       ],
+       "ans": "$10000(1.0499)^t$"
+      },
+      {
+       "label": "c",
+       "marks": 2,
+       "text": "At bank A, after how many whole years is the money first doubled?",
+       "sol": [
+        {
+         "p": "Find when the balance reaches twice the start, then round up to a whole year."
+        },
+        {
+         "w": "Graph $y = 1.05^x$ and $y = 2$: $x = 14.2$",
+         "r": "Find the crossing.",
+         "m": "M1",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           "the multiplier equals $2$"
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
+        },
+        {
+         "w": "$15$ years",
+         "r": "Interest is added at the end of each year.",
+         "m": "A1"
+        },
+        {
+         "k": "$1.05^{14} = 1.98$ is under $2$, and $1.05^{15} = 2.08$ is over."
+        }
+       ],
+       "ans": "$15$ years"
+      }
+     ],
+     "marks": 7
+    }
+   ],
+   "calc": true,
+   "mai": false
+  },
+  {
    "n": 8,
    "title": "Graphing and writing piecewise functions",
    "skills": "4.15, 4.16",
@@ -4888,6 +5379,70 @@ window.UNITS.u4={
      "marks": 1
     },
     {
+     "id": "u4-p12-m4",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "$f(x) = (x + 3)^2 - 1$. Which restriction on the domain makes $f^{-1}$ a function?",
+     "opts": [
+      {
+       "t": "$x \\ge -4$",
+       "fb": "This still includes points on both sides of the vertex.",
+       "ok": false,
+       "y": "Cut the graph at an intercept instead of the vertex."
+      },
+      {
+       "t": "$x \\ge 3$",
+       "fb": "Find the $x$-value of the vertex first.",
+       "ok": false,
+       "y": "Changed the sign of the vertex's $x$-value and lost part of the branch."
+      },
+      {
+       "t": "$x \\ge -3$",
+       "fb": "One side of the vertex meets each height only once.",
+       "ok": true
+      },
+      {
+       "t": "$x \\ge -1$",
+       "fb": "The split is made at an input, not at an output.",
+       "ok": false,
+       "y": "Used the height of the vertex as the boundary."
+      }
+     ],
+     "sol": [
+      {
+       "p": "An inverse needs each output to come from one input, so split the parabola at its turning point."
+      },
+      {
+       "w": "The vertex is $(-3, -1)$",
+       "r": "Read the vertex form.",
+       "rules": [
+        [
+         "Vertex form",
+         "$y = a(x - h)^2 + k$, with vertex $(h, k)$",
+         "$h = -3$, $k = -1$"
+        ]
+       ],
+       "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
+      },
+      {
+       "w": "$x \\ge -3$ keeps one side",
+       "r": "Take the values from the vertex onward.",
+       "rules": [
+        [
+         "Horizontal line test",
+         "the inverse is a function if no horizontal line meets the graph twice",
+         "no height is met twice on one side"
+        ]
+       ],
+       "y": "A horizontal line is one output. Meeting the graph twice would mean the inverse gives two answers."
+      },
+      {
+       "k": "With $x \\ge -3$, only $x = -2$ gives $0$; the other solution $-4$ is left out."
+      }
+     ],
+     "marks": 1
+    },
+    {
      "id": "u4-p12-f1",
      "type": "frq",
      "level": "Basic",
@@ -5753,50 +6308,50 @@ window.UNITS.u4={
      "id": "u4-p14-m3",
      "type": "mcq",
      "kind": "Conclusion",
-     "stem": "Two models are fitted to one data set. Model A has RMSE $2.1$ and model B has RMSE $7.8$. Which fits better?",
+     "stem": "Two models are fitted to one data set. The residuals of model A are $0.2, -0.3, 0.1, -0.2$ and those of model B are $4, -5, 3, -6$. Which fits better?",
      "opts": [
       {
        "t": "Model B",
-       "fb": "A larger error means a worse fit.",
+       "fb": "A residual is the gap between the data and the model.",
        "ok": false,
-       "y": "Treated RMSE like $R^2$."
+       "y": "Thought larger residuals mean a better fit."
       },
       {
-       "t": "Cannot be told",
-       "fb": "For one data set, RMSE compares fairly.",
+       "t": "It cannot be told without the data",
+       "fb": "The residuals already measure the misses.",
        "ok": false,
-       "y": "Thought RMSE cannot compare models."
+       "y": "Did not see that residuals describe the fit."
       },
       {
-       "t": "Both equally",
-       "fb": "The errors differ a lot.",
+       "t": "Both equally, since each has two positive and two negative",
+       "fb": "Compare how large the gaps are.",
        "ok": false,
-       "y": "Ignored the values."
+       "y": "Compared the signs and not the sizes."
       },
       {
        "t": "Model A",
-       "fb": "Its typical error is smaller.",
+       "fb": "Its predictions are much closer to the data.",
        "ok": true
       }
      ],
      "sol": [
       {
-       "p": "RMSE is a typical size of the errors."
+       "p": "A residual measures one miss, so compare the sizes of the misses."
       },
       {
-       "w": "$2.1 < 7.8$",
-       "r": "Compare.",
+       "w": "Model A misses by at most $0.3$ and model B by up to $6$",
+       "r": "Compare sizes, ignoring signs.",
        "rules": [
         [
-         "Root mean square error",
-         "$\\text{RMSE} = \\sqrt{\\dfrac{\\text{sum of the squared residuals}}{n}}$",
-         "the same data for both"
+         "Residual",
+         "residual $=$ actual value $-$ predicted value",
+         "actual minus predicted"
         ]
        ],
-       "y": "Squaring stops gaps above and below from canceling, and the root returns to the units of $y$."
+       "y": "It is the vertical gap between a data point and the model."
       },
       {
-       "k": "An RMSE of $0$ would mean every point is on the model."
+       "k": "A perfect model would have every residual equal to $0$."
       }
      ],
      "marks": 1
@@ -6040,13 +6595,13 @@ window.UNITS.u4={
       {
        "label": "c",
        "marks": 3,
-       "text": "A linear model for the same data is $y = -7.8t + 84.8$, with RMSE $4.09$. The exponential model has RMSE $0.27$. Which is better, and why? Find the linear residual at $t = 0$.",
+       "text": "A linear model for the same data is $y = -7.8t + 84.8$. Every residual of the exponential model is smaller than $0.5$ in size. Find the residuals of the linear model at $t = 0$ and $t = 4$, then say which model is better.",
        "sol": [
         {
-         "p": "Compare the typical errors, then compute one of them to see where the line misses."
+         "p": "Work out where the line misses, and compare with the size of the exponential model's misses."
         },
         {
-         "w": "Predicted at $t = 0$: $84.8$",
+         "w": "Predicted by the line: $84.8$ at $t = 0$ and $53.6$ at $t = 4$",
          "r": "Substitute into the line.",
          "m": "M1",
          "rules": [
@@ -6059,8 +6614,8 @@ window.UNITS.u4={
          "y": "The line is the picture of every pair $(x, y)$ that satisfies the equation."
         },
         {
-         "w": "Residual $= 90 - 84.8 = 5.2$",
-         "r": "Subtract from the measured value.",
+         "w": "Residuals $90 - 84.8 = 5.2$ and $49 - 53.6 = -4.6$",
+         "r": "Subtract from the measured values.",
          "m": "A1",
          "rules": [
           [
@@ -6072,23 +6627,15 @@ window.UNITS.u4={
          "y": "It is the vertical gap between a data point and the model."
         },
         {
-         "w": "The exponential model, since its RMSE is much smaller",
-         "r": "Compare the errors.",
-         "m": "R1",
-         "rules": [
-          [
-           "Root mean square error",
-           "$\\text{RMSE} = \\sqrt{\\dfrac{\\text{sum of the squared residuals}}{n}}$",
-           "smaller means closer"
-          ]
-         ],
-         "y": "Squaring stops gaps above and below from canceling, and the root returns to the units of $y$."
+         "w": "The exponential model, since its residuals are much smaller",
+         "r": "Compare the sizes.",
+         "m": "R1"
         },
         {
-         "k": "The line also predicts negative temperatures after about $11$ minutes."
+         "k": "The line is too low at the start and too high in the middle, which shows that the data curve."
         }
        ],
-       "ans": "Exponential; the linear residual at $0$ is $5.2$"
+       "ans": "$5.2$ and $-4.6$; the exponential model is better"
       }
      ],
      "marks": 7
@@ -6656,6 +7203,174 @@ window.UNITS.u4={
    "marks": 1,
    "pages": [
     14
+   ],
+   "calc": true
+  },
+  {
+   "id": "u4-a-s-m11",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "The graph of $f$ is shown. For which values of $x$ is $f(x)$ positive?\n\n[[plot -4 6 -6 6 | grid | fn -(x-1)^2+4 | pt 1,4 n (1, 4) | pt -1,0 nw −1 | pt 3,0 ne 3]]",
+   "opts": [
+    {
+     "t": "$0 < y < 4$",
+     "fb": "The question asks for values of $x$.",
+     "ok": false,
+     "y": "Gave outputs instead of inputs."
+    },
+    {
+     "t": "$x < -1$ or $x > 3$",
+     "fb": "Look at the sign of the height there.",
+     "ok": false,
+     "y": "Gave where the function is negative."
+    },
+    {
+     "t": "$-1 < x < 3$",
+     "fb": "The curve is above the axis between its intercepts.",
+     "ok": true
+    },
+    {
+     "t": "$x < 1$",
+     "fb": "That is where the curve is rising.",
+     "ok": false,
+     "y": "Confused positive with increasing."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Positive means the graph is above the $x$-axis."
+    },
+    {
+     "w": "Above the axis for $-1 < x < 3$",
+     "r": "Read between the intercepts.",
+     "rules": [
+      [
+       "Zeros of a function",
+       "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+       "the zeros are $-1$ and $3$"
+      ]
+     ],
+     "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
+    },
+    {
+     "k": "A test value inside, $0$, gives height $3$, while $4$ lies outside and gives $-5$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "u4-a-s-m12",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "$g(x) = (x - 5)^2$ for $x \\le 5$. What is $g^{-1}(x)$?",
+   "opts": [
+    {
+     "t": "$\\dfrac{1}{(x - 5)^2}$",
+     "fb": "An inverse function is not a reciprocal.",
+     "ok": false,
+     "y": "Read $-1$ as a power."
+    },
+    {
+     "t": "$\\sqrt{x} - 5$",
+     "fb": "Undo the subtraction by adding.",
+     "ok": false,
+     "y": "Undid the operations in the wrong order."
+    },
+    {
+     "t": "$5 - \\sqrt{x}$",
+     "fb": "The outputs of $g^{-1}$ must be $5$ or less.",
+     "ok": true
+    },
+    {
+     "t": "$5 + \\sqrt{x}$",
+     "fb": "Check which side of $5$ the domain keeps.",
+     "ok": false,
+     "y": "Took the positive root without looking at the domain."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Solve for the input, and let the domain of $g$ choose the root."
+    },
+    {
+     "w": "$x = (y - 5)^2$, so $y - 5 = -\\sqrt{x}$",
+     "r": "Swap and take the root that keeps $y \\le 5$.",
+     "rules": [
+      [
+       "Inverse domain and range",
+       "the domain of $f^{-1}$ is the range of $f$, and the range of $f^{-1}$ is the domain of $f$",
+       "the range of $g^{-1}$ is $y \\le 5$"
+      ]
+     ],
+     "y": "The inverse runs backwards, so the old outputs are the new inputs."
+    },
+    {
+     "k": "Follow one point through: $g$ sends $3$ to $4$, and the inverse sends $4$ back to $3$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    12
+   ],
+   "calc": false
+  },
+  {
+   "id": "u4-a-s-m13",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "$800$ dollars earns $2\\%$ per year, compounded every half year. Which gives the value after $t$ years?",
+   "opts": [
+    {
+     "t": "$800(1.02)^{t/2}$",
+     "fb": "There are more periods than years, not fewer.",
+     "ok": false,
+     "y": "Divided the time by the number of periods."
+    },
+    {
+     "t": "$800(1.02)^{2t}$",
+     "fb": "The yearly rate has to be shared between the two halves.",
+     "ok": false,
+     "y": "Used the yearly rate in every period."
+    },
+    {
+     "t": "$800(1.01)^{t}$",
+     "fb": "Count the periods in $t$ years.",
+     "ok": false,
+     "y": "Halved the rate but forgot there are two periods a year."
+    },
+    {
+     "t": "$800(1.01)^{2t}$",
+     "fb": "Each half year adds $1\\%$, twice a year.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "Find the rate for one period and the number of periods."
+    },
+    {
+     "w": "Rate $0.01$, periods $2t$",
+     "r": "Split the year in two.",
+     "rules": [
+      [
+       "Compound interest",
+       "$A = P\\left(1 + \\dfrac{r}{n}\\right)^{nt}$",
+       "$P = 800$, $r = 0.02$, $n = 2$"
+      ]
+     ],
+     "y": "Each of the $n$ periods in a year adds the fraction $\\dfrac{r}{n}$, so the amount is multiplied by $1 + \\dfrac{r}{n}$ once in every period."
+    },
+    {
+     "k": "After one year the value is $816.08$, a little over $816$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    15
    ],
    "calc": true
   },
@@ -8353,6 +9068,103 @@ window.UNITS.u4={
    "calc": true
   },
   {
+   "id": "u4-a-s-f18",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Quarterly interest",
+   "stem": "$15000$ baht is invested at $4\\%$ per year, compounded quarterly.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the value after $3$ years, to the nearest baht.",
+     "sol": [
+      {
+       "p": "Four periods a year, each with a quarter of the rate."
+      },
+      {
+       "w": "$15000(1.01)^{12}$",
+       "r": "Use $12$ quarters.",
+       "m": "M1",
+       "rules": [
+        [
+         "Compound interest",
+         "$A = P\\left(1 + \\dfrac{r}{n}\\right)^{nt}$",
+         "$P = 15000$, $r = 0.04$, $n = 4$, $t = 3$"
+        ]
+       ],
+       "y": "Each of the $n$ periods in a year adds the fraction $\\dfrac{r}{n}$, so the amount is multiplied by $1 + \\dfrac{r}{n}$ once in every period."
+      },
+      {
+       "w": "$16902$ baht $(16902.37\\ldots)$",
+       "r": "Evaluate and round.",
+       "m": "A1"
+      },
+      {
+       "k": "Annual compounding gives about $16873$, a little less."
+      }
+     ],
+     "ans": "$16902$ baht"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "How much interest is that?",
+     "sol": [
+      {
+       "p": "Subtract what was put in."
+      },
+      {
+       "w": "$16902 - 15000 = 1902$ baht",
+       "r": "Subtract the start.",
+       "m": "A1"
+      },
+      {
+       "k": "Adding it back gives $16902$."
+      }
+     ],
+     "ans": "$1902$ baht"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "After how many years is the value $20000$ baht? Give one decimal place.",
+     "sol": [
+      {
+       "p": "The unknown is in the exponent, so use the calculator graph."
+      },
+      {
+       "w": "Graph $y = 15000(1.01)^{4x}$ and $y = 20000$",
+       "r": "Enter both sides.",
+       "m": "M1",
+       "rules": [
+        [
+         "Intersections",
+         "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+         "the value equals $20000$"
+        ]
+       ],
+       "y": "At a meeting point both graphs have the same height for the same input."
+      },
+      {
+       "w": "$x = 7.2$ years",
+       "r": "G-Solv, ISCT and round.",
+       "m": "A1"
+      },
+      {
+       "k": "$15000(1.01)^{28.9}$ is about $20000$."
+      }
+     ],
+     "ans": "About $7.2$ years"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    15
+   ],
+   "calc": true
+  },
+  {
    "id": "u4-a-s-f15",
    "type": "frq",
    "level": "Multistage",
@@ -9328,6 +10140,174 @@ window.UNITS.u4={
    "marks": 1,
    "pages": [
     14
+   ],
+   "calc": true
+  },
+  {
+   "id": "u4-b-s-m11",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "The graph of $f(x) = |x - 2| - 3$ is shown. On which interval is $f$ increasing?\n\n[[plot -4 8 -5 5 | grid | abs 1,2,-3 | pt 2,-3 s (2, −3) | pt -1,0 sw −1 | pt 5,0 se 5]]",
+   "opts": [
+    {
+     "t": "$x > 2$",
+     "fb": "The graph goes up to the right of its lowest point.",
+     "ok": true
+    },
+    {
+     "t": "$x < 2$",
+     "fb": "Read the graph from left to right.",
+     "ok": false,
+     "y": "Read the graph from right to left."
+    },
+    {
+     "t": "$x > -3$",
+     "fb": "An interval of increase is read along the $x$-axis.",
+     "ok": false,
+     "y": "Used the height of the vertex."
+    },
+    {
+     "t": "$x > 5$",
+     "fb": "The graph starts rising before it crosses the axis.",
+     "ok": false,
+     "y": "Confused increasing with positive."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Increasing means going up as $x$ moves to the right."
+    },
+    {
+     "w": "The graph turns at $x = 2$ and then rises",
+     "r": "Find the turning point.",
+     "rules": [
+      [
+       "Increasing and decreasing",
+       "rises left to right: increasing. Falls: decreasing. Give intervals of $x$",
+       "the vertex is at $x = 2$"
+      ]
+     ],
+     "y": "The interval says for which inputs it happens, and the graph changes direction only at a turning point."
+    },
+    {
+     "k": "$f(3) = -2$ and $f(6) = 1$, so it is going up."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "u4-b-s-m12",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "What is the smallest $k$ for which $h(x) = x^2 - 6x + 1$, with $x \\ge k$, has an inverse function?",
+   "opts": [
+    {
+     "t": "$-8$",
+     "fb": "A domain is made of inputs.",
+     "ok": false,
+     "y": "Used the height of the vertex."
+    },
+    {
+     "t": "$6$",
+     "fb": "Halve the coefficient of $x$.",
+     "ok": false,
+     "y": "Took the coefficient itself as the boundary."
+    },
+    {
+     "t": "$3$",
+     "fb": "The parabola turns at $x = 3$.",
+     "ok": true
+    },
+    {
+     "t": "$-3$",
+     "fb": "Check the sign in the axis formula.",
+     "ok": false,
+     "y": "Lost a negative sign."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The domain must start at the turning point or later."
+    },
+    {
+     "w": "Axis $x = -\\dfrac{-6}{2} = 3$",
+     "r": "Find the turning point.",
+     "rules": [
+      [
+       "Axis of symmetry",
+       "$x = -\\dfrac{b}{2a}$",
+       "$a = 1$, $b = -6$"
+      ]
+     ],
+     "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
+    },
+    {
+     "k": "$h(2) = h(4) = -7$, so values on both sides of $3$ repeat."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    12
+   ],
+   "calc": false
+  },
+  {
+   "id": "u4-b-s-m13",
+   "type": "mcq",
+   "kind": "Definition",
+   "stem": "An account is modeled by $V = 900(1.0025)^{12t}$, with $t$ in years. What is the yearly interest rate?",
+   "opts": [
+    {
+     "t": "$0.25\\%$",
+     "fb": "That is the rate for one month.",
+     "ok": false,
+     "y": "Read the monthly rate as the yearly rate."
+    },
+    {
+     "t": "$3\\%$",
+     "fb": "Each month adds $0.25\\%$, twelve times a year.",
+     "ok": true
+    },
+    {
+     "t": "$25\\%$",
+     "fb": "Change $0.0025$ to a percent.",
+     "ok": false,
+     "y": "Moved the decimal point one place too few."
+    },
+    {
+     "t": "$12\\%$",
+     "fb": "The $12$ counts periods, not percent.",
+     "ok": false,
+     "y": "Read the number of periods as the rate."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The bracket holds the rate for one period."
+    },
+    {
+     "w": "$0.0025 \\times 12 = 0.03$",
+     "r": "Multiply the monthly rate by the months.",
+     "rules": [
+      [
+       "Compound interest",
+       "$A = P\\left(1 + \\dfrac{r}{n}\\right)^{nt}$",
+       "$P = 900$, $n = 12$"
+      ]
+     ],
+     "y": "Each of the $n$ periods in a year adds the fraction $\\dfrac{r}{n}$, so the amount is multiplied by $1 + \\dfrac{r}{n}$ once in every period."
+    },
+    {
+     "k": "Over a year the monthly rates add to $3\\%$ before any compounding."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    15
    ],
    "calc": true
   },
@@ -11055,6 +12035,103 @@ window.UNITS.u4={
    "marks": 6,
    "pages": [
     14
+   ],
+   "calc": true
+  },
+  {
+   "id": "u4-b-s-f18",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Money needed now",
+   "stem": "Niran wants to have $50000$ baht in $10$ years in an account that pays $3\\%$ per year, compounded annually.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "How much must be invested now, to the nearest baht?",
+     "sol": [
+      {
+       "p": "The final value is known and the starting amount is not, so solve the model for the start."
+      },
+      {
+       "w": "$50000 = P(1.03)^{10}$",
+       "r": "Write the model with what is known.",
+       "m": "M1",
+       "rules": [
+        [
+         "Compound interest",
+         "$A = P\\left(1 + \\dfrac{r}{n}\\right)^{nt}$",
+         "$r = 0.03$, $n = 1$, $t = 10$"
+        ]
+       ],
+       "y": "Each of the $n$ periods in a year adds the fraction $\\dfrac{r}{n}$, so the amount is multiplied by $1 + \\dfrac{r}{n}$ once in every period."
+      },
+      {
+       "w": "$P = \\dfrac{50000}{1.03^{10}}$",
+       "r": "Divide by the growth factor.",
+       "m": "M1"
+      },
+      {
+       "w": "$37205$ baht $(37204.69\\ldots)$",
+       "r": "Evaluate and round.",
+       "m": "A1"
+      },
+      {
+       "k": "Growing $37205$ for $10$ years gives about $50000$."
+      }
+     ],
+     "ans": "$37205$ baht"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "How much of the $50000$ baht is interest?",
+     "sol": [
+      {
+       "p": "Interest is the part that was not put in."
+      },
+      {
+       "w": "$50000 - 37205 = 12795$ baht",
+       "r": "Subtract the investment.",
+       "m": "A1"
+      },
+      {
+       "k": "The two parts add to $50000$."
+      }
+     ],
+     "ans": "$12795$ baht"
+    },
+    {
+     "label": "c",
+     "marks": 1,
+     "text": "By what single number is the investment multiplied over the $10$ years? Give $3$ decimal places.",
+     "sol": [
+      {
+       "p": "Ten yearly multipliers act one after another."
+      },
+      {
+       "w": "$1.03^{10} = 1.344$",
+       "r": "Raise the yearly multiplier to the power $10$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Compound interest",
+         "$A = P\\left(1 + \\dfrac{r}{n}\\right)^{nt}$",
+         "$r = 0.03$, $n = 1$, $t = 10$"
+        ]
+       ],
+       "y": "Each of the $n$ periods in a year adds the fraction $\\dfrac{r}{n}$, so the amount is multiplied by $1 + \\dfrac{r}{n}$ once in every period."
+      },
+      {
+       "k": "The amount $37205 \\times 1.344$ is about $50000$."
+      }
+     ],
+     "ans": "$1.344$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    15
    ],
    "calc": true
   },

@@ -603,3 +603,64 @@ The graph of $p$ passes through $(0, 2)$ and has no jump at $x = 1$.
 ~check Very negative inputs give heights close to zero but never zero.
 = $y > 0$
 ?? 2*Rational(1,3)**9>0
+
+@@mcq 1 | Common mistake
+The graph of $f(x) = |x - 2| - 3$ is shown. On which interval is $f$ increasing?
+
+[[plot -4 8 -5 5 | grid | abs 1,2,-3 | pt 2,-3 s (2, −3) | pt -1,0 sw −1 | pt 5,0 se 5]]
+* $x > 2$ :: The graph goes up to the right of its lowest point.
+- $x > 5$ :: The graph starts rising before it crosses the axis. ::: Confused increasing with positive.
+- $x > -3$ :: An interval of increase is read along the $x$-axis. ::: Used the height of the vertex.
+- $x < 2$ :: Read the graph from left to right. ::: Read the graph from right to left.
+~plan Increasing means going up as $x$ moves to the right.
+>> The graph turns at $x = 2$ and then rises || Find the turning point.
+~rule Increasing and decreasing | the vertex is at $x = 2$
+~check $f(3) = -2$ and $f(6) = 1$, so it is going up.
+?? abs(3-2)-3==-2 and abs(6-2)-3==1
+@@mcq 12 | Key idea
+What is the smallest $k$ for which $h(x) = x^2 - 6x + 1$, with $x \ge k$, has an inverse function?
+* $3$ :: The parabola turns at $x = 3$.
+- $-3$ :: Check the sign in the axis formula. ::: Lost a negative sign.
+- $-8$ :: A domain is made of inputs. ::: Used the height of the vertex.
+- $6$ :: Halve the coefficient of $x$. ::: Took the coefficient itself as the boundary.
+~plan The domain must start at the turning point or later.
+>> Axis $x = -\dfrac{-6}{2} = 3$ || Find the turning point.
+~rule Axis of symmetry | $a = 1$, $b = -6$
+~check $h(2) = h(4) = -7$, so values on both sides of $3$ repeat.
+?? 2**2-6*2+1==4**2-6*4+1
+@@mcq 15 | Definition
+An account is modeled by $V = 900(1.0025)^{12t}$, with $t$ in years. What is the yearly interest rate?
+* $3\%$ :: Each month adds $0.25\%$, twelve times a year.
+- $0.25\%$ :: That is the rate for one month. ::: Read the monthly rate as the yearly rate.
+- $25\%$ :: Change $0.0025$ to a percent. ::: Moved the decimal point one place too few.
+- $12\%$ :: The $12$ counts periods, not percent. ::: Read the number of periods as the rate.
+~plan The bracket holds the rate for one period.
+>> $0.0025 \times 12 = 0.03$ || Multiply the monthly rate by the months.
+~rule Compound interest | $P = 900$, $n = 12$
+~check Over a year the monthly rates add to $3\%$ before any compounding.
+?? Rational(25,10000)*12==Rational(3,100)
+@@frq 15 | On-level | Money needed now
+Niran wants to have $50000$ baht in $10$ years in an account that pays $3\%$ per year, compounded annually.
+(a) [3] How much must be invested now, to the nearest baht?
+~plan The final value is known and the starting amount is not, so solve the model for the start.
+>> $50000 = P(1.03)^{10}$ || Write the model with what is known. || M1
+~rule Compound interest | $r = 0.03$, $n = 1$, $t = 10$
+>> $P = \dfrac{50000}{1.03^{10}}$ || Divide by the growth factor. || M1
+>> $37205$ baht $(37204.69\ldots)$ || Evaluate and round. || A1
+~check Growing $37205$ for $10$ years gives about $50000$.
+= $37205$ baht
+?? near(50000/1.03**10,37200)
+(b) [1] How much of the $50000$ baht is interest?
+~plan Interest is the part that was not put in.
+>> $50000 - 37205 = 12795$ baht || Subtract the investment. || A1
+~skip rule: plain subtraction
+~check The two parts add to $50000$.
+= $12795$ baht
+?? near(50000-50000/1.03**10,12800)
+(c) [1] By what single number is the investment multiplied over the $10$ years? Give $3$ decimal places.
+~plan Ten yearly multipliers act one after another.
+>> $1.03^{10} = 1.344$ || Raise the yearly multiplier to the power $10$. || A1
+~rule Compound interest | $r = 0.03$, $n = 1$, $t = 10$
+~check The amount $37205 \times 1.344$ is about $50000$.
+= $1.344$
+?? near(1.03**10,1.34)

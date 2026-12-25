@@ -32,6 +32,22 @@ What is the $y$-intercept of $f(x) = x^2 - 4x - 12$?
 ~rule Intercepts | on the $y$-axis $x = 0$
 ~check The factored form $(x - 6)(x + 2)$ at $0$ also gives $-12$.
 ?? (0-6)*(0+2)==-12
+
+@@mcq Conclusion
+The graph of $f$ is shown. On which interval is $f$ both negative and decreasing?
+
+[[plot -3 7 -10 7 | grid | fn x^2-4x-5 | pt -1,0 ne −1 | pt 5,0 nw 5 | pt 2,-9 s (2, −9)]]
+* $-1 < x < 2$ :: The curve is below the axis and going down there.
+- $-1 < x < 5$ :: Check which part of that interval is going down. ::: Gave where $f$ is negative and ignored decreasing.
+- $x < 2$ :: Check where the curve is below the axis. ::: Gave where $f$ is decreasing and ignored negative.
+- $-9 < x < 0$ :: An interval for this is a set of $x$-values. ::: Read the interval from the $y$-axis.
+~plan Find the $x$-values for each property, then keep the overlap.
+>> Negative for $-1 < x < 5$; decreasing for $x < 2$ || Read below the axis, then the falling side.
+~rule Increasing and decreasing | the turning point is at $x = 2$
+>> $-1 < x < 2$ || Keep the $x$-values that are in both.
+~check At $x = 0$ the value is $-5$ and at $x = 1$ it is $-8$: negative and falling.
+?? 0-0-5==-5 and 1-4-5==-8
+
 @@frq Basic | Read a relation
 A relation is $\{(-2, 3), (0, 1), (1, 3), (4, -5)\}$.
 (a) [2] State its domain and range.
@@ -654,6 +670,108 @@ Farm A has $800$ fish and grows by $9\%$ each year. Farm B has $2000$ fish and f
 ~check At $t = 8.58$ the farms hold about $1676$ and $1176$ fish.
 = About $8.58$ years
 ?? near(800*1.09**8.58-2000*0.94**8.58,500)
+
+@@page 15 | Compound interest | N4.33 | 7 | Exponential functions | C
+Find what money grows to when interest is added at regular intervals, and how long it takes.
+@@mcq Definition
+$5000$ baht is invested at $4\%$ per year, compounded annually. Which gives the value after $t$ years?
+* $5000(1.04)^t$ :: Each year the whole balance is multiplied by $1.04$.
+- $5000(1 + 0.04t)$ :: That adds the same amount every year. ::: Used simple interest, which ignores interest on interest.
+- $5000(0.04)^t$ :: The balance keeps its $100\%$ as well. ::: Used the rate alone as the multiplier.
+- $5000(1.4)^t$ :: Write $4\%$ as a decimal first. ::: Wrote $4\%$ as $0.4$.
+~plan Ask what one year does to the whole balance.
+>> $1 + 0.04 = 1.04$ || Add the rate to one.
+~rule Compound interest | $P = 5000$, $r = 0.04$, $n = 1$
+~check After one year this gives $5200$, which is $200$ of interest.
+?? Rational(5000*104,100)==5200
+@@mcq Key idea
+A rate of $6\%$ per year is compounded monthly. By what number is the balance multiplied each month?
+* $1.005$ :: The yearly rate is shared among $12$ months.
+- $1.06$ :: That is the multiplier for a whole year of annual compounding. ::: Applied the yearly rate every month.
+- $1.5$ :: Change $6\%$ to a decimal before dividing. ::: Divided $6$ by $12$ without changing it to a decimal.
+- $0.005$ :: The balance itself is kept as well. ::: Left out the $1$.
+~plan Find the rate for one month, then add it to one.
+>> $1 + \dfrac{0.06}{12} = 1.005$ || Divide the yearly rate by the number of months.
+~rule Compound interest | $r = 0.06$, $n = 12$
+~check Twelve months give $1.005^{12} \approx 1.0617$, a little more than $1.06$.
+?? near(1.005**12,1.06168)
+@@mcq Conclusion
+A balance is modeled by $V = 2000(1.015)^{4t}$, with $t$ in years. What does this describe?
+* $6\%$ per year, compounded quarterly :: Four periods a year, each adding $1.5\%$.
+- $1.5\%$ per year, compounded quarterly :: The $1.015$ is for one quarter. ::: Read the rate of one period as the yearly rate.
+- $15\%$ per year, compounded annually :: The exponent $4t$ counts periods. ::: Read $1.015$ as $15\%$ and ignored the $4$.
+- $1.5\%$ per year, compounded every $4$ years :: An exponent of $4t$ means four periods each year. ::: Read $4t$ as one period in four years.
+~plan The exponent counts periods and the bracket is the multiplier for one period.
+>> $4$ periods a year, each with rate $0.015$, so $0.015 \times 4 = 0.06$ || Read $n$ and the yearly rate.
+~rule Compound interest | $P = 2000$, $n = 4$
+~check Then $\dfrac{0.06}{4} = 0.015$, the rate in the bracket.
+?? Rational(15,1000)*4==Rational(6,100)
+@@frq Basic | Annual interest
+$16000$ baht is invested at $3.5\%$ per year, compounded annually.
+(a) [2] Find the value after $8$ years, to the nearest baht.
+~plan The rate is added once a year, so multiply by the same factor eight times.
+>> $16000(1.035)^8$ || Substitute into the model. || M1
+~rule Compound interest | $P = 16000$, $r = 0.035$, $n = 1$, $t = 8$
+>> $21069$ baht $(21068.94\ldots)$ || Evaluate and round. || A1
+~check Simple interest would give $16000 + 8(560) = 20480$, and compound interest gives more.
+= $21069$ baht
+?? near(16000*1.035**8,21069)
+(b) [1] How much interest has been earned?
+~plan Interest is what was added to the money put in.
+>> $21069 - 16000 = 5069$ baht || Subtract the starting amount. || A1
+~skip rule: plain subtraction
+~check Adding $5069$ to $16000$ returns $21069$.
+= $5069$ baht
+?? near(16000*1.035**8-16000,5069)
+@@frq On-level | Monthly compounding
+$2500$ dollars is invested at $4.8\%$ per year, compounded monthly.
+(a) [2] Find the value after $6$ years.
+~plan Monthly compounding uses a twelfth of the rate, twelve times each year.
+>> $2500\left(1 + \dfrac{0.048}{12}\right)^{72}$ || Use $12 \times 6 = 72$ months. || M1
+~rule Compound interest | $P = 2500$, $r = 0.048$, $n = 12$, $t = 6$
+>> $3332.48$ dollars || Evaluate and round to cents. || A1
+~check Annual compounding would give about $3312$, and monthly compounding gives slightly more.
+= $3332.48$ dollars
+?? near(2500*1.004**72,3330)
+(b) [3] After how many years is the value $4000$ dollars? Give one decimal place.
+~plan The unknown is in the exponent, so graph the model and the target and find where they meet.
+>> Graph $y = 2500(1.004)^{12x}$ and $y = 4000$ || Enter both sides on the calculator. || M1
+~rule Intersections | the value equals $4000$
+>> G-Solv, ISCT: $x = 9.81 \; (9.8113\ldots)$ || Read the crossing. || A1
+>> About $9.8$ years || Answer in years. || A1
+>> [[plot -1 14 1800 5000 | fn 2500*1.004^(12x) ; 0 13 | dash 0,4000 | pt 9.81,4000 nw (9.81, 4000) | xl t (years) | yl V | step 2 500]]
+~check At $t = 9.81$, $2500(1.004)^{117.7}$ is about $4000$.
+= About $9.8$ years
+?? near(2500*1.004**(12*9.8113),4000)
+@@frq Advanced | Two banks
+Ana has $10000$ baht. Bank A pays $5\%$ per year, compounded annually. Bank B pays $4.9\%$ per year, compounded quarterly.
+(a) [3] Which bank gives more after $5$ years, and by how much, to the nearest baht?
+~plan Work out each balance with its own number of periods, then compare.
+>> Bank A: $10000(1.05)^5 = 12762.82$ || Five yearly periods. || M1
+~rule Compound interest | $r = 0.05$, $n = 1$, $t = 5$
+>> Bank B: $10000(1.01225)^{20} = 12757.21$ || Twenty quarterly periods. || A1
+~rule Compound interest | $r = 0.049$, $n = 4$, $t = 5$
+>> Bank A, by about $6$ baht || Subtract the two balances. || A1
+~check The higher rate at bank A just outweighs the more frequent compounding at bank B.
+= Bank A, by about $6$ baht
+?? near(10000*1.05**5-10000*1.01225**20,5.61)
+(b) [2] Write bank B's balance after $t$ years in the form $ab^t$, with $b$ to 4 decimal places.
+~plan Group the four quarters of each year into a single yearly multiplier.
+>> $10000(1.01225)^{4t} = 10000(1.01225^4)^t$ || Rewrite the exponent. || M1
+~rule Power of a power | $a = 1.01225$, $m = 4$, $n = t$
+>> $10000(1.0499)^t$ || Work out $1.01225^4$. || A1
+~check The yearly multiplier $1.0499$ is just under bank A's $1.05$, which agrees with part (a).
+= $10000(1.0499)^t$
+?? near(1.01225**4,1.0499,0.001)
+(c) [2] At bank A, after how many whole years is the money first doubled?
+~plan Find when the balance reaches twice the start, then round up to a whole year.
+>> Graph $y = 1.05^x$ and $y = 2$: $x = 14.2$ || Find the crossing. || M1
+~rule Intersections | the multiplier equals $2$
+>> $15$ years || Interest is added at the end of each year. || A1
+~check $1.05^{14} = 1.98$ is under $2$, and $1.05^{15} = 2.08$ is over.
+= $15$ years
+?? 1.05**14<2<1.05**15
+
 @@page 8 | Graphing and writing piecewise functions | 4.15, 4.16 | 1 | Piecewise functions
 Draw a function made of pieces, and write one from its graph.
 @@mcq Key idea
@@ -1066,6 +1184,21 @@ Which is true of the inverse of $f(x) = (x - 1)^2$ for all real $x$?
 ~rule Horizontal line test | the line $y = 1$ meets the graph twice
 ~check Restricting to $x \ge 1$ leaves only one of those inputs.
 ?? (0-1)**2==(2-1)**2
+
+@@mcq First step
+$f(x) = (x + 3)^2 - 1$. Which restriction on the domain makes $f^{-1}$ a function?
+* $x \ge -3$ :: One side of the vertex meets each height only once.
+- $x \ge 3$ :: Find the $x$-value of the vertex first. ::: Changed the sign of the vertex's $x$-value and lost part of the branch.
+- $x \ge -1$ :: The split is made at an input, not at an output. ::: Used the height of the vertex as the boundary.
+- $x \ge -4$ :: This still includes points on both sides of the vertex. ::: Cut the graph at an intercept instead of the vertex.
+~plan An inverse needs each output to come from one input, so split the parabola at its turning point.
+>> The vertex is $(-3, -1)$ || Read the vertex form.
+~rule Vertex form | $h = -3$, $k = -1$
+>> $x \ge -3$ keeps one side || Take the values from the vertex onward.
+~rule Horizontal line test | no height is met twice on one side
+~check With $x \ge -3$, only $x = -2$ gives $0$; the other solution $-4$ is left out.
+?? (-2+3)**2-1==0 and (-4+3)**2-1==0
+
 @@frq Basic | A linear inverse
 (a) [2] For $f(x) = \dfrac{x - 5}{4}$, find $f^{-1}(x)$.
 ~plan Exchange the variables, then isolate $y$.
@@ -1260,15 +1393,16 @@ A model has $R^2 = 0.98$. What does it mean?
 ~rule Coefficient of determination | $R^2 = 0.98$
 ~check A perfect fit would give $1$.
 @@mcq Conclusion
-Two models are fitted to one data set. Model A has RMSE $2.1$ and model B has RMSE $7.8$. Which fits better?
-* Model A :: Its typical error is smaller.
-- Model B :: A larger error means a worse fit. ::: Treated RMSE like $R^2$.
-- Both equally :: The errors differ a lot. ::: Ignored the values.
-- Cannot be told :: For one data set, RMSE compares fairly. ::: Thought RMSE cannot compare models.
-~plan RMSE is a typical size of the errors.
->> $2.1 < 7.8$ || Compare.
-~rule Root mean square error | the same data for both
-~check An RMSE of $0$ would mean every point is on the model.
+Two models are fitted to one data set. The residuals of model A are $0.2, -0.3, 0.1, -0.2$ and those of model B are $4, -5, 3, -6$. Which fits better?
+* Model A :: Its predictions are much closer to the data.
+- Model B :: A residual is the gap between the data and the model. ::: Thought larger residuals mean a better fit.
+- Both equally, since each has two positive and two negative :: Compare how large the gaps are. ::: Compared the signs and not the sizes.
+- It cannot be told without the data :: The residuals already measure the misses. ::: Did not see that residuals describe the fit.
+~plan A residual measures one miss, so compare the sizes of the misses.
+>> Model A misses by at most $0.3$ and model B by up to $6$ || Compare sizes, ignoring signs.
+~rule Residual | actual minus predicted
+~check A perfect model would have every residual equal to $0$.
+
 @@frq Basic | A thrown object
 A video of a throw was tracked. The height $h$ m at time $t$ s is shown.
 
@@ -1337,14 +1471,13 @@ The temperature $y$ of a mug above room temperature, $t$ minutes after it is fil
 ~check Just after $t = 8$ the table shows $27$, so reaching $10$ several minutes later is sensible.
 = After about $14.5$ minutes
 ?? near(89.563*0.860102**14.5475,10)
-(c) [3] A linear model for the same data is $y = -7.8t + 84.8$, with RMSE $4.09$. The exponential model has RMSE $0.27$. Which is better, and why? Find the linear residual at $t = 0$.
-~plan Compare the typical errors, then compute one of them to see where the line misses.
->> Predicted at $t = 0$: $84.8$ || Substitute into the line. || M1
+(c) [3] A linear model for the same data is $y = -7.8t + 84.8$. Every residual of the exponential model is smaller than $0.5$ in size. Find the residuals of the linear model at $t = 0$ and $t = 4$, then say which model is better.
+~plan Work out where the line misses, and compare with the size of the exponential model's misses.
+>> Predicted by the line: $84.8$ at $t = 0$ and $53.6$ at $t = 4$ || Substitute into the line. || M1
 ~rule Point on a line | on the linear model
->> Residual $= 90 - 84.8 = 5.2$ || Subtract from the measured value. || A1
+>> Residuals $90 - 84.8 = 5.2$ and $49 - 53.6 = -4.6$ || Subtract from the measured values. || A1
 ~rule Residual | actual minus predicted
->> The exponential model, since its RMSE is much smaller || Compare the errors. || R1
-~rule Root mean square error | smaller means closer
-~check The line also predicts negative temperatures after about $11$ minutes.
-= Exponential; the linear residual at $0$ is $5.2$
-?? near(90-84.8,5.2)
+>> The exponential model, since its residuals are much smaller || Compare the sizes. || R1
+~check The line is too low at the start and too high in the middle, which shows that the data curve.
+= $5.2$ and $-4.6$; the exponential model is better
+?? near(90-84.8,5.2) and near(49-(-7.8*4+84.8),-4.6)

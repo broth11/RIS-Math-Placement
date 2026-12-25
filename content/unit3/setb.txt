@@ -456,3 +456,50 @@ An arrow's height in meters $t$ seconds after it is shot is $h(t) = -5t^2 + 20t 
 ~check The second arrow has flown $1$ s at $t = 3$, and $h(1) = 16$.
 = $c = 2$, height $16$ m
 ?? -5*9+60+1==16 and -5*1+20+1==16
+
+@@mcq 4 | Key idea
+How many solutions does the system $x + 2y = 5$ and $2x + 4y = 7$ have?
+* None :: The left side doubles but the right side does not.
+- One :: Compare the two slopes. ::: Assumed two different-looking equations always cross.
+- Infinitely many :: Double the first equation and compare the right sides. ::: Compared only the left sides.
+- Two :: Two straight lines cannot cross twice. ::: Counted the equations as solutions.
+~plan Compare the two lines after making the left sides match.
+>> $2x + 4y = 10$ and $2x + 4y = 7$ || Double the first equation.
+~rule Number of solutions of a system | the same slope, different intercepts
+~check Subtracting the two equations gives $3 = 0$, which is false.
+?? solve([x+2*y-5,2*x+4*y-7],[x,y])==[]
+@@mcq 15 | Conclusion
+Which equation matches the graph shown?
+
+[[plot -6 4 -6 5 | grid | fn (x+1)^2-4 | pt -1,-4 s (−1, −4) | pt -3,0 sw −3 | pt 1,0 se 1]]
+* $y = (x + 1)^2 - 4$ :: The vertex is $(-1, -4)$ and it opens upward.
+- $y = (x - 1)^2 - 4$ :: Find the $x$ that makes the bracket zero. ::: Gave the vertex the wrong sign across.
+- $y = (x + 1)^2 + 4$ :: Is the lowest point above or below the axis? ::: Gave the vertex the wrong sign up and down.
+- $y = -(x + 1)^2 - 4$ :: Look at which way it opens. ::: Added a reflection that is not there.
+~plan Read the vertex and the direction from the graph.
+>> Vertex $(-1, -4)$, opens upward || Read the graph.
+~rule Vertex form | $h = -1$, $k = -4$
+~check The graph crosses the axis at $1$, and the equation gives $0$ there.
+?? (1+1)**2-4==0
+@@frq 15 | On-level | A wide parabola
+Let $p(x) = \dfrac{1}{2}(x - 2)^2 - 8$.
+(a) [3] Find the vertex, the $y$-intercept and the $x$-intercepts.
+~plan The form shows the vertex. Zero inputs and zero outputs give the intercepts.
+>> Vertex $(2, -8)$ || Read it from the equation. || A1
+~rule Vertex form | $a = \tfrac12$, $h = 2$, $k = -8$
+>> $p(0) = -6$, so $(0, -6)$ || Substitute $x = 0$. || A1
+>> $(x - 2)^2 = 16$, so $x = 6$ or $x = -2$ || Set $p(x) = 0$ and take square roots. || A1
+~rule Solving with even powers | $(x - 2)^2 = 16$
+~check The intercepts are each $4$ from the axis $x = 2$.
+= Vertex $(2, -8)$; $(0, -6)$; $(-2, 0)$ and $(6, 0)$
+?? Rational(1,2)*(0-2)**2-8==-6 and Rational(1,2)*(6-2)**2-8==0 and Rational(1,2)*(-2-2)**2-8==0
+(b) [2] Draw the graph of $p$.
+
+[[plot -5 9 -10 5 | grid | step 1 2]]
+~plan Plot the four points and join them with a wide, smooth curve.
+>> Plot $(2, -8)$, $(0, -6)$, $(-2, 0)$ and $(6, 0)$ || Mark the key points. || M1
+>> [[plot -5 9 -10 5 | grid | fn 0.5(x-2)^2-8 | pt 2,-8 s (2, −8) | pt -2,0 sw −2 | pt 6,0 se 6 | pt 0,-6 w (0, −6) | step 1 2]] || Draw the curve through them. || A1
+~rule Which way a parabola opens | $a = \tfrac12$
+~check Halfway between $x = 0$ and $x = 4$ is the axis, so both have height $-6$.
+= An upward parabola with vertex $(2, -8)$ through $(-2, 0)$, $(0, -6)$ and $(6, 0)$
+?? Rational(1,2)*(4-2)**2-8==-6

@@ -250,6 +250,9 @@ def graph(head, body):
         g["items"].append(item)
     return gid, g
 
+def folder_name(unit):
+    return UNITS[unit][0]
+
 def pages(unit):
     out, cur = [], None
     pre = "" if unit == "u1" else f"{unit}-"  # u1 ids stay as they were: browsers have saved them
@@ -283,8 +286,10 @@ def pages(unit):
             cur["qs"].append(frq(rest, body, f"{pre}p{cur['n']}-f{i}"))
         else:
             err("pages.txt", f"unknown block @@{head}")
-    for p in out:
-        if any(isinstance(u, int) and u >= p["n"] for u in p["uses"]): err(f"page {p['n']}", "uses a later page")
+    order = [p["n"] for p in out]       # a page added later has a higher number but can sit anywhere in the file
+    if len(set(order)) != len(order): err(folder_name(unit), "two pages have the same number")
+    for i, p in enumerate(out):
+        if any(isinstance(u, int) and u not in order[:i] for u in p["uses"]): err(f"page {p['n']}", "uses a later page")
         lv = [q["level"] for q in p["qs"] if q["type"] == "frq"]
         if lv != ["Basic", "On-level", "Advanced"]: err(f"page {p['n']}", f"FRQ levels are {lv}")
         if sum(q["type"] == "mcq" for q in p["qs"]) > 4: err(f"page {p['n']}", "more than 4 MCQs")
@@ -308,7 +313,8 @@ def unit_set(unit, name="set"):
         q = (mcq if kind == "mcq" else frq)(rest.strip(), body, f"{pre}s-{kind[0]}{i}")
         q["pages"] = uses
         qs.append(q)
-    if (folder / "setb.txt").exists(): qs.sort(key=lambda q: q["type"] != "mcq")   # multiple choice first, then written
+    # Multiple choice first, then written, then the multistage ones, so a question added at the end of the file fits in.
+    if (folder / "setb.txt").exists(): qs.sort(key=lambda q: (q["type"] != "mcq", q.get("level") == "Multistage"))
     return qs
 
 def build(unit):

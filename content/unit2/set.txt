@@ -515,3 +515,35 @@ A colony of bacteria has $N = 50 \cdot 2^{t/3}$ cells after $t$ hours.
 >> [[plot 0 16 0 1400 | fn 50*2^(x/3) | fd 200*2^(x/6) | pt 12,800 nw (12, 800) | xl time t (h) | yl cells]]
 ~check At $12$ hours the first colony has $800$ cells and the second has $200 \cdot 4$.
 = After $12$ hours
+
+@@mcq 17 | Key idea
+Which is equal to $\dfrac{1}{\sqrt{3} + \sqrt{2}}$?
+* $\sqrt{3} - \sqrt{2}$ :: Multiplying by the conjugate leaves $3 - 2 = 1$ below.
+- $\sqrt{3} + \sqrt{2}$ :: The sign changes in the conjugate. ::: Kept the same sign in the multiplier.
+- $\dfrac{\sqrt{3} - \sqrt{2}}{5}$ :: The bottom is a difference of squares. ::: Added $3$ and $2$ instead of subtracting.
+- $\dfrac{1}{\sqrt{5}}$ :: Roots of different numbers do not add under one sign. ::: Added the numbers under the roots.
+~plan Two roots are added below, so multiply by their conjugate.
+>> $\dfrac{\sqrt{3} - \sqrt{2}}{3 - 2}$ || Multiply top and bottom by $\sqrt{3} - \sqrt{2}$.
+~rule Rationalizing with a conjugate | $p = \sqrt{3}$, $q = \sqrt{2}$
+~check Both are about $0.318$.
+?? simplify(1/(sqrt(3)+sqrt(2))-sqrt(3)+sqrt(2))==0
+@@frq 17 | On-level | Clear the roots
+Write each with a rational denominator, in simplest form.
+(a) [2] $\dfrac{15}{\sqrt{5}}$
+~plan One root below is cleared by multiplying by itself.
+>> $\dfrac{15\sqrt{5}}{5}$ || Multiply top and bottom by $\sqrt{5}$. || M1
+~rule Rationalizing a denominator | $a = 15$, $b = 5$
+>> $3\sqrt{5}$ || Divide $15$ by $5$. || A1
+~check Squaring both gives $45$.
+= $3\sqrt{5}$
+?? simplify(15/sqrt(5)-3*sqrt(5))==0
+(b) [3] $\dfrac{6}{\sqrt{7} + 1}$
+~plan The bottom has two terms, so use its conjugate.
+>> $\dfrac{6(\sqrt{7} - 1)}{(\sqrt{7} + 1)(\sqrt{7} - 1)}$ || Multiply by the conjugate. || M1
+~rule Rationalizing with a conjugate | $p = \sqrt{7}$, $q = 1$
+>> $\dfrac{6(\sqrt{7} - 1)}{6}$ || Expand the bottom. || A1
+~rule Difference of squares | $a = \sqrt{7}$, $b = 1$
+>> $\sqrt{7} - 1$ || Cancel the $6$. || A1
+~check Multiplying back, $(\sqrt{7} - 1)(\sqrt{7} + 1) = 6$.
+= $\sqrt{7} - 1$
+?? simplify(6/(sqrt(7)+1)-sqrt(7)+1)==0

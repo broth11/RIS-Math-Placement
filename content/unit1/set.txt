@@ -446,3 +446,76 @@ The side of a square garden is $s$ meters. Its area must be at least $50$ m² an
 >> $8$, $9$, $10$ and $11$ meters || List the whole numbers whose squares lie from $50$ to $128$. || A1
 ~check The ends of the side lengths are about $7.07$ and $11.31$ m, and these four integers lie between.
 = $8$, $9$, $10$ and $11$ meters
+
+@@mcq 15 | First step
+Which is $y$ from the equation $4x - 2y = 10$?
+* $y = 2x - 5$ :: Subtract $4x$, then divide every term by $-2$.
+- $y = 2x + 5$ :: Watch the sign of $10$ when dividing by $-2$. ::: Lost the negative sign on one term.
+- $y = 5 - 2x$ :: Both signs change when dividing by a negative. ::: Divided by $2$ instead of $-2$.
+- $y = 4x - 10$ :: The $y$ still has a number in front. ::: Stopped before dividing by the coefficient.
+~plan Get the term with $y$ alone, then divide by everything in front of $y$.
+>> $-2y = 10 - 4x$ || Subtract $4x$ from both sides.
+~rule Balancing an equation | subtract $4x$
+>> $y = 2x - 5$ || Divide every term by $-2$.
+~check The point $(3, 1)$ satisfies both forms: $2(3) - 5 = 1$ and $12 - 2 = 10$.
+@@frq 15 | On-level | A cone
+The volume of the cone shown is $V = \dfrac{1}{3}\pi r^2 h$.
+
+[[solid cone 3 5 | r r | h h]]
+(a) [2] Make $h$ the subject.
+~plan Clear the fraction, then divide by what multiplies the height.
+>> $3V = \pi r^2 h$ || Multiply both sides by $3$. || M1
+>> $h = \dfrac{3V}{\pi r^2}$ || Divide by $\pi r^2$. || A1
+~skip rule: only multiplying and dividing both sides
+~check With $r = 3$, $h = 5$ the volume is $15\pi$, and $\dfrac{45\pi}{9\pi} = 5$.
+= $h = \dfrac{3V}{\pi r^2}$
+(b) [2] Make $r$ the subject, where $r > 0$.
+~plan The radius is squared, so isolate the square before taking a root.
+>> $r^2 = \dfrac{3V}{\pi h}$ || Multiply by $3$, then divide by $\pi h$. || M1
+>> $r = \sqrt{\dfrac{3V}{\pi h}}$ || Take the positive square root. || A1
+~rule Solving with even powers | $r^2 = \dfrac{3V}{\pi h}$, and $r > 0$
+~check With $V = 15\pi$ and $h = 5$ this gives $\sqrt{9} = 3$.
+= $r = \sqrt{\dfrac{3V}{\pi h}}$
+?? sqrt(3*15*pi/(pi*5))==3
+(c) [1] Find $h$ when $V = 12\pi$ and $r = 3$.
+~plan Put the numbers into the formula for $h$.
+>> $h = \dfrac{36\pi}{9\pi} = 4$ || Substitute $V = 12\pi$ and $r = 3$. || A1
+~rule Substitution | $V = 12\pi$, $r = 3$
+~check A cone of radius $3$ and height $4$ holds $12\pi$, which is the volume given.
+= $4$
+?? 3*12*pi/(pi*9)==4
+@@mcq 16 | Key idea
+Which inequality has the solution set shown?
+
+[[nl -5 11 1 | (-oo,-1) U (7,oo)]]
+* $|x - 3| > 4$ :: The center is $3$ and the shading is farther than $4$ from it.
+- $|x - 3| < 4$ :: Test a number that is shaded. ::: Described the part between the ends.
+- $|x + 3| > 4$ :: Find the number halfway between the ends. ::: Gave the center the wrong sign.
+- $|x - 3| > 8$ :: Measure from the middle to one end. ::: Used the whole width as the distance.
+~plan Find the middle and the distance, then decide whether the shading is inside or outside.
+>> Center $3$, distance $4$ || Average the ends.
+~rule Midpoint on a number line | $p = -1$, $q = 7$
+>> $|x - 3| > 4$ || The shading is outside and the dots are open.
+~rule Distance on a number line | $c = 3$
+~check A shaded number such as $8$ is $5$ from the center, which is more than $4$.
+@@frq 16 | On-level | A shaded band
+The numbers shown are a set of values of $x$.
+
+[[nl -11 1 1 | [-9,-1]]]
+(a) [2] Write an absolute value inequality for the set.
+~plan The shading is one band, so describe it by its middle and half its width.
+>> Center $-5$, distance $4$ || Average the ends, then measure to one. || M1
+~rule Midpoint on a number line | $p = -9$, $q = -1$
+>> $|x + 5| \le 4$ || Filled dots include the ends. || A1
+~rule Distance on a number line | $c = -5$
+~check Both ends give exactly $4$.
+= $|x + 5| \le 4$
+?? abs(-9+5)==4 and abs(-1+5)==4
+(b) [2] A water heater switches on if the water temperature differs from $60$ °C by more than $3$ °C. Write an absolute value inequality for the temperatures $T$ at which it switches on.
+~plan A difference from a set value is a distance from that value.
+>> The distance from $60$ is $|T - 60|$ || Write the difference. || M1
+~rule Distance on a number line | $c = 60$
+>> $|T - 60| > 3$ || More than $3$ means greater than. || A1
+~check $T = 64$ gives $4 > 3$, so the heater is on.
+= $|T - 60| > 3$
+?? abs(64-60)>3 and not abs(62-60)>3

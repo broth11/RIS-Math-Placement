@@ -1858,6 +1858,132 @@ One solution of a quadratic with real coefficients is $3 - 2i$. What is the othe
 ~check Completing the square says $(x - 1)^2 = -4$, and $(2i)^2$ is indeed $-4$.
 = The left side is $0$, so it is a solution
 
+@@page 17 | Rationalizing denominators | N2.28 | 2, u1.2 | Radicals
+Rewrite a fraction so that no root is left in the denominator.
+@@text The idea
+A fraction such as $\dfrac{6}{\sqrt{3}}$ has a root in the denominator. To **rationalize** it, multiply the top and bottom by a number that removes the root below. The fraction is multiplied by $1$, so its value does not change.
+
+$$\frac{6}{\sqrt{3}} \times \frac{\sqrt{3}}{\sqrt{3}} = \frac{6\sqrt{3}}{3} = 2\sqrt{3}$$
+@@text Two terms below
+When the denominator is a sum or difference, such as $3 - \sqrt{5}$, multiply by its **conjugate**, $3 + \sqrt{5}$: the same two terms with the middle sign changed. The product is a difference of squares, so the root disappears:
+
+$$(3 - \sqrt{5})(3 + \sqrt{5}) = 9 - 5 = 4$$
+@@ex One root below
+Rationalize $\dfrac{5}{2\sqrt{10}}$.
+~plan Only the root needs to be cleared. The $2$ in front can stay where it is.
+>> $\dfrac{5}{2\sqrt{10}} \times \dfrac{\sqrt{10}}{\sqrt{10}} = \dfrac{5\sqrt{10}}{2(10)}$ || Multiply the top and bottom by $\sqrt{10}$.
+~rule Rationalizing a denominator | $a = 5$, $b = 10$
+>> $\dfrac{5\sqrt{10}}{20} = \dfrac{\sqrt{10}}{4}$ || Cancel the common factor $5$.
+~check Both $\dfrac{5}{2\sqrt{10}}$ and $\dfrac{\sqrt{10}}{4}$ are about $0.791$.
+= $\dfrac{\sqrt{10}}{4}$
+@@ex A conjugate
+Rationalize $\dfrac{4}{3 - \sqrt{5}}$.
+~plan The denominator has two terms, so multiplying by $\sqrt{5}$ would leave a root behind. Use the conjugate.
+>> $\dfrac{4}{3 - \sqrt{5}} \times \dfrac{3 + \sqrt{5}}{3 + \sqrt{5}}$ || Multiply the top and bottom by the conjugate.
+~rule Rationalizing with a conjugate | $p = 3$, $q = \sqrt{5}$
+>> $\dfrac{4(3 + \sqrt{5})}{9 - 5} = \dfrac{4(3 + \sqrt{5})}{4}$ || Expand the bottom.
+~rule Difference of squares | $a = 3$, $b = \sqrt{5}$
+>> $3 + \sqrt{5}$ || Cancel the $4$.
+~check Multiplying back, $(3 + \sqrt{5})(3 - \sqrt{5}) = 4$, the original top.
+= $3 + \sqrt{5}$
+@@trap Watch out: the same bracket does not help
+$(3 - \sqrt{5})(3 - \sqrt{5}) = 14 - 6\sqrt{5}$ still has a root. The middle sign has to change.
+@@mcq Key idea
+Which is equal to $\dfrac{10}{\sqrt{5}}$?
+* $2\sqrt{5}$ :: Multiplying top and bottom by $\sqrt{5}$ gives $\dfrac{10\sqrt{5}}{5}$.
+- $2$ :: A root does not cancel with the number under it. ::: Divided $10$ by $5$ and dropped the root.
+- $10\sqrt{5}$ :: Whatever multiplies the top must multiply the bottom. ::: Multiplied only the numerator.
+- $\sqrt{2}$ :: Square both numbers to compare. ::: Divided under one root sign, although $10$ was not under a root.
+~plan Clear the root below, then simplify the numbers outside it.
+>> $\dfrac{10\sqrt{5}}{\sqrt{5} \times \sqrt{5}} = \dfrac{10\sqrt{5}}{5} = 2\sqrt{5}$ || Multiply top and bottom by $\sqrt{5}$.
+~rule Rationalizing a denominator | $a = 10$, $b = 5$
+~check Squaring both gives the same number: $\dfrac{100}{5} = 20$ and $(2\sqrt{5})^2 = 20$.
+?? simplify(10/sqrt(5)-2*sqrt(5))==0
+@@mcq First step
+To rationalize $\dfrac{7}{2 + \sqrt{3}}$, what do you multiply by?
+* $\dfrac{2 - \sqrt{3}}{2 - \sqrt{3}}$ :: The conjugate turns the bottom into a difference of squares.
+- $\dfrac{2 + \sqrt{3}}{2 + \sqrt{3}}$ :: Expand the bottom and look for a root. ::: Used the same bracket, which leaves a root.
+- $\dfrac{\sqrt{3}}{\sqrt{3}}$ :: The $2$ would pick up the root. ::: Used the method for a single root on two terms.
+- $2 - \sqrt{3}$ :: This changes the value of the fraction. ::: Multiplied the fraction by a number that is not $1$.
+~plan The new factor must equal $1$ and must remove the root below.
+>> The conjugate of $2 + \sqrt{3}$ is $2 - \sqrt{3}$ || Change the middle sign.
+~rule Rationalizing with a conjugate | $p = 2$, $q = \sqrt{3}$
+~check The new bottom is $(2 + \sqrt{3})(2 - \sqrt{3}) = 4 - 3 = 1$, with no root.
+@@mcq Common mistake
+A student writes $\dfrac{1}{\sqrt{7} - 2} = \dfrac{\sqrt{7} + 2}{11}$. What went wrong?
+* The bottom should be $7 - 4 = 3$ :: Conjugates multiply to a difference of squares.
+- The top should be $\sqrt{7} - 2$ :: The multiplier is the conjugate, top and bottom. ::: Kept the original sign in the multiplier.
+- The bottom should be $\sqrt{7}$ :: Multiply both brackets out. ::: Thought the whole number term vanishes.
+- Nothing is wrong :: Estimate both sides with $\sqrt{7} \approx 2.65$. ::: Did not check the size of the result.
+~plan Expand the denominator yourself.
+>> $(\sqrt{7} - 2)(\sqrt{7} + 2) = 7 - 4 = 3$ || Multiply the conjugates.
+~rule Difference of squares | $a = \sqrt{7}$, $b = 2$
+~check As decimals, $\dfrac{1}{0.646}$ and $\dfrac{4.646}{3}$ are both about $1.55$.
+?? simplify(1/(sqrt(7)-2)-(sqrt(7)+2)/3)==0
+@@frq Basic | A single root
+Write each with a rational denominator, in simplest form.
+(a) [2] $\dfrac{12}{\sqrt{6}}$
+~plan The denominator is one root, so multiply top and bottom by that same root.
+>> $\dfrac{12}{\sqrt{6}} \times \dfrac{\sqrt{6}}{\sqrt{6}} = \dfrac{12\sqrt{6}}{6}$ || Multiply top and bottom by $\sqrt{6}$. || M1
+~rule Rationalizing a denominator | $a = 12$, $b = 6$
+>> $2\sqrt{6}$ || Divide $12$ by $6$. || A1
+~check Squaring both gives $24$: $(2\sqrt{6})^2 = 24$ and $\dfrac{144}{6} = 24$.
+= $2\sqrt{6}$
+?? simplify(12/sqrt(6)-2*sqrt(6))==0
+(b) [2] $\dfrac{3}{2\sqrt{3}}$
+~plan Only the root has to be cleared. Simplify the numbers afterwards.
+>> $\dfrac{3}{2\sqrt{3}} \times \dfrac{\sqrt{3}}{\sqrt{3}} = \dfrac{3\sqrt{3}}{6}$ || Multiply top and bottom by $\sqrt{3}$. || M1
+~rule Rationalizing a denominator | $b = 3$
+>> $\dfrac{\sqrt{3}}{2}$ || Cancel the factor $3$. || A1
+~check Squaring either form gives $\dfrac34$, and both are positive.
+= $\dfrac{\sqrt{3}}{2}$
+?? simplify(3/(2*sqrt(3))-sqrt(3)/2)==0
+@@frq On-level | Two terms below
+Write each with a rational denominator, in simplest form.
+(a) [3] $\dfrac{8}{\sqrt{5} - 1}$
+~plan Two terms below call for the conjugate.
+>> $\dfrac{8}{\sqrt{5} - 1} \times \dfrac{\sqrt{5} + 1}{\sqrt{5} + 1}$ || Multiply by the conjugate over itself. || M1
+~rule Rationalizing with a conjugate | $p = \sqrt{5}$, $q = 1$
+>> $\dfrac{8(\sqrt{5} + 1)}{5 - 1}$ || Expand the bottom. || A1
+~rule Difference of squares | $a = \sqrt{5}$, $b = 1$
+>> $2\sqrt{5} + 2$ || Divide $8$ by $4$ and expand. || A1
+~check Multiplying back, $(2\sqrt{5} + 2)(\sqrt{5} - 1) = 10 - 2 = 8$.
+= $2\sqrt{5} + 2$
+?? simplify(8/(sqrt(5)-1)-2*sqrt(5)-2)==0
+(b) [2] $\dfrac{\sqrt{2}}{\sqrt{2} + 1}$
+~plan The top is a root too, so it must be multiplied into the whole conjugate.
+>> $\dfrac{\sqrt{2}(\sqrt{2} - 1)}{2 - 1}$ || Multiply top and bottom by $\sqrt{2} - 1$. || M1
+~rule Rationalizing with a conjugate | $p = \sqrt{2}$, $q = 1$
+>> $2 - \sqrt{2}$ || Expand the top. || A1
+~check Multiply back: $(2 - \sqrt{2})(\sqrt{2} + 1) = \sqrt{2}$.
+= $2 - \sqrt{2}$
+?? simplify(sqrt(2)/(sqrt(2)+1)-2+sqrt(2))==0
+@@frq Advanced | Roots above and below
+(a) [4] Write $\dfrac{3 + \sqrt{2}}{3 - \sqrt{2}}$ in the form $a + b\sqrt{2}$, where $a$ and $b$ are rational.
+~plan Multiply by the conjugate of the bottom. The top then becomes a squared bracket.
+>> $\dfrac{(3 + \sqrt{2})(3 + \sqrt{2})}{(3 - \sqrt{2})(3 + \sqrt{2})}$ || Multiply top and bottom by the conjugate. || M1
+~rule Rationalizing with a conjugate | $p = 3$, $q = \sqrt{2}$
+>> Top: $9 + 6\sqrt{2} + 2 = 11 + 6\sqrt{2}$ || Expand the square. || A1
+~rule Square of a binomial | $a = 3$, $b = \sqrt{2}$
+>> Bottom: $9 - 2 = 7$ || Use the difference of squares. || A1
+~rule Difference of squares | $a = 3$, $b = \sqrt{2}$
+>> $\dfrac{11}{7} + \dfrac{6}{7}\sqrt{2}$ || Write each term over $7$. || A1
+~check A calculator estimate of $\dfrac{4.414}{1.586}$ is about $2.78$, matching $1.571 + 1.212$.
+= $\dfrac{11}{7} + \dfrac{6}{7}\sqrt{2}$
+?? simplify((3+sqrt(2))/(3-sqrt(2))-Rational(11,7)-Rational(6,7)*sqrt(2))==0
+(b) [3] The rectangle shown has area $14$ cm². Find its length in the form $c + d\sqrt{2}$.
+
+[[geo auto | poly 0,0 8,0 8,3 0,3 | side 8,0 0,0 length | side 8,3 8,0 3 − √2 | name 4,1.5 14 cm²]]
+~plan Length is area divided by width, which puts a two-term expression below.
+>> Length $= \dfrac{14}{3 - \sqrt{2}}$ || Divide the area by the width. || M1
+~rule Area of a rectangle | $A = 14$, $w = 3 - \sqrt{2}$
+>> $\dfrac{14(3 + \sqrt{2})}{9 - 2}$ || Multiply top and bottom by $3 + \sqrt{2}$. || M1
+~rule Rationalizing with a conjugate | $p = 3$, $q = \sqrt{2}$
+>> $6 + 2\sqrt{2}$ cm || Divide $14$ by $7$ and expand. || A1
+~check Length times width is $(6 + 2\sqrt{2})(3 - \sqrt{2}) = 18 - 4 = 14$.
+= $6 + 2\sqrt{2}$ cm
+?? expand((6+2*sqrt(2))*(3-sqrt(2)))==14
+
 @@page 13 | Root equations and extraneous solutions | 2.21, 2.22 | 7, u1.12 | Root equations
 Solve equations with square and cube roots, and check for extraneous solutions.
 @@text The method

@@ -8478,6 +8478,541 @@ window.UNITS.u2={
    "mai": false
   },
   {
+   "n": 17,
+   "title": "Rationalizing denominators",
+   "skills": "N2.28",
+   "topic": "Radicals",
+   "uses": [
+    2,
+    "u1.2"
+   ],
+   "goal": "Rewrite a fraction so that no root is left in the denominator.",
+   "blocks": [
+    {
+     "k": "text",
+     "h": "The idea",
+     "t": "A fraction such as $\\dfrac{6}{\\sqrt{3}}$ has a root in the denominator. To **rationalize** it, multiply the top and bottom by a number that removes the root below. The fraction is multiplied by $1$, so its value does not change.\n\n$$\\frac{6}{\\sqrt{3}} \\times \\frac{\\sqrt{3}}{\\sqrt{3}} = \\frac{6\\sqrt{3}}{3} = 2\\sqrt{3}$$"
+    },
+    {
+     "k": "text",
+     "h": "Two terms below",
+     "t": "When the denominator is a sum or difference, such as $3 - \\sqrt{5}$, multiply by its **conjugate**, $3 + \\sqrt{5}$: the same two terms with the middle sign changed. The product is a difference of squares, so the root disappears:\n\n$$(3 - \\sqrt{5})(3 + \\sqrt{5}) = 9 - 5 = 4$$"
+    },
+    {
+     "k": "ex",
+     "h": "One root below",
+     "t": "Rationalize $\\dfrac{5}{2\\sqrt{10}}$.",
+     "sol": [
+      {
+       "p": "Only the root needs to be cleared. The $2$ in front can stay where it is."
+      },
+      {
+       "w": "$\\dfrac{5}{2\\sqrt{10}} \\times \\dfrac{\\sqrt{10}}{\\sqrt{10}} = \\dfrac{5\\sqrt{10}}{2(10)}$",
+       "r": "Multiply the top and bottom by $\\sqrt{10}$.",
+       "rules": [
+        [
+         "Rationalizing a denominator",
+         "$\\dfrac{a}{\\sqrt{b}} \\times \\dfrac{\\sqrt{b}}{\\sqrt{b}} = \\dfrac{a\\sqrt{b}}{b}$",
+         "$a = 5$, $b = 10$"
+        ]
+       ],
+       "y": "The new factor equals $1$, so the value stays, and $\\sqrt{b} \\times \\sqrt{b} = b$ clears the root from the bottom."
+      },
+      {
+       "w": "$\\dfrac{5\\sqrt{10}}{20} = \\dfrac{\\sqrt{10}}{4}$",
+       "r": "Cancel the common factor $5$."
+      },
+      {
+       "k": "Both $\\dfrac{5}{2\\sqrt{10}}$ and $\\dfrac{\\sqrt{10}}{4}$ are about $0.791$."
+      }
+     ],
+     "ans": "$\\dfrac{\\sqrt{10}}{4}$"
+    },
+    {
+     "k": "ex",
+     "h": "A conjugate",
+     "t": "Rationalize $\\dfrac{4}{3 - \\sqrt{5}}$.",
+     "sol": [
+      {
+       "p": "The denominator has two terms, so multiplying by $\\sqrt{5}$ would leave a root behind. Use the conjugate."
+      },
+      {
+       "w": "$\\dfrac{4}{3 - \\sqrt{5}} \\times \\dfrac{3 + \\sqrt{5}}{3 + \\sqrt{5}}$",
+       "r": "Multiply the top and bottom by the conjugate.",
+       "rules": [
+        [
+         "Rationalizing with a conjugate",
+         "multiply top and bottom by the conjugate: $(p + q)(p - q) = p^2 - q^2$",
+         "$p = 3$, $q = \\sqrt{5}$"
+        ]
+       ],
+       "y": "The new factor equals $1$, so the value stays. The two middle terms cancel, which leaves only the squares, and squaring removes a square root."
+      },
+      {
+       "w": "$\\dfrac{4(3 + \\sqrt{5})}{9 - 5} = \\dfrac{4(3 + \\sqrt{5})}{4}$",
+       "r": "Expand the bottom.",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = 3$, $b = \\sqrt{5}$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "w": "$3 + \\sqrt{5}$",
+       "r": "Cancel the $4$."
+      },
+      {
+       "k": "Multiplying back, $(3 + \\sqrt{5})(3 - \\sqrt{5}) = 4$, the original top."
+      }
+     ],
+     "ans": "$3 + \\sqrt{5}$"
+    },
+    {
+     "k": "trap",
+     "h": "Watch out: the same bracket does not help",
+     "t": "$(3 - \\sqrt{5})(3 - \\sqrt{5}) = 14 - 6\\sqrt{5}$ still has a root. The middle sign has to change."
+    }
+   ],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "u2-p17-m1",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Which is equal to $\\dfrac{10}{\\sqrt{5}}$?",
+     "opts": [
+      {
+       "t": "$2$",
+       "fb": "A root does not cancel with the number under it.",
+       "ok": false,
+       "y": "Divided $10$ by $5$ and dropped the root."
+      },
+      {
+       "t": "$\\sqrt{2}$",
+       "fb": "Square both numbers to compare.",
+       "ok": false,
+       "y": "Divided under one root sign, although $10$ was not under a root."
+      },
+      {
+       "t": "$2\\sqrt{5}$",
+       "fb": "Multiplying top and bottom by $\\sqrt{5}$ gives $\\dfrac{10\\sqrt{5}}{5}$.",
+       "ok": true
+      },
+      {
+       "t": "$10\\sqrt{5}$",
+       "fb": "Whatever multiplies the top must multiply the bottom.",
+       "ok": false,
+       "y": "Multiplied only the numerator."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Clear the root below, then simplify the numbers outside it."
+      },
+      {
+       "w": "$\\dfrac{10\\sqrt{5}}{\\sqrt{5} \\times \\sqrt{5}} = \\dfrac{10\\sqrt{5}}{5} = 2\\sqrt{5}$",
+       "r": "Multiply top and bottom by $\\sqrt{5}$.",
+       "rules": [
+        [
+         "Rationalizing a denominator",
+         "$\\dfrac{a}{\\sqrt{b}} \\times \\dfrac{\\sqrt{b}}{\\sqrt{b}} = \\dfrac{a\\sqrt{b}}{b}$",
+         "$a = 10$, $b = 5$"
+        ]
+       ],
+       "y": "The new factor equals $1$, so the value stays, and $\\sqrt{b} \\times \\sqrt{b} = b$ clears the root from the bottom."
+      },
+      {
+       "k": "Squaring both gives the same number: $\\dfrac{100}{5} = 20$ and $(2\\sqrt{5})^2 = 20$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "u2-p17-m2",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "To rationalize $\\dfrac{7}{2 + \\sqrt{3}}$, what do you multiply by?",
+     "opts": [
+      {
+       "t": "$\\dfrac{2 + \\sqrt{3}}{2 + \\sqrt{3}}$",
+       "fb": "Expand the bottom and look for a root.",
+       "ok": false,
+       "y": "Used the same bracket, which leaves a root."
+      },
+      {
+       "t": "$\\dfrac{\\sqrt{3}}{\\sqrt{3}}$",
+       "fb": "The $2$ would pick up the root.",
+       "ok": false,
+       "y": "Used the method for a single root on two terms."
+      },
+      {
+       "t": "$2 - \\sqrt{3}$",
+       "fb": "This changes the value of the fraction.",
+       "ok": false,
+       "y": "Multiplied the fraction by a number that is not $1$."
+      },
+      {
+       "t": "$\\dfrac{2 - \\sqrt{3}}{2 - \\sqrt{3}}$",
+       "fb": "The conjugate turns the bottom into a difference of squares.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "The new factor must equal $1$ and must remove the root below."
+      },
+      {
+       "w": "The conjugate of $2 + \\sqrt{3}$ is $2 - \\sqrt{3}$",
+       "r": "Change the middle sign.",
+       "rules": [
+        [
+         "Rationalizing with a conjugate",
+         "multiply top and bottom by the conjugate: $(p + q)(p - q) = p^2 - q^2$",
+         "$p = 2$, $q = \\sqrt{3}$"
+        ]
+       ],
+       "y": "The new factor equals $1$, so the value stays. The two middle terms cancel, which leaves only the squares, and squaring removes a square root."
+      },
+      {
+       "k": "The new bottom is $(2 + \\sqrt{3})(2 - \\sqrt{3}) = 4 - 3 = 1$, with no root."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "u2-p17-m3",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "A student writes $\\dfrac{1}{\\sqrt{7} - 2} = \\dfrac{\\sqrt{7} + 2}{11}$. What went wrong?",
+     "opts": [
+      {
+       "t": "Nothing is wrong",
+       "fb": "Estimate both sides with $\\sqrt{7} \\approx 2.65$.",
+       "ok": false,
+       "y": "Did not check the size of the result."
+      },
+      {
+       "t": "The bottom should be $7 - 4 = 3$",
+       "fb": "Conjugates multiply to a difference of squares.",
+       "ok": true
+      },
+      {
+       "t": "The top should be $\\sqrt{7} - 2$",
+       "fb": "The multiplier is the conjugate, top and bottom.",
+       "ok": false,
+       "y": "Kept the original sign in the multiplier."
+      },
+      {
+       "t": "The bottom should be $\\sqrt{7}$",
+       "fb": "Multiply both brackets out.",
+       "ok": false,
+       "y": "Thought the whole number term vanishes."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Expand the denominator yourself."
+      },
+      {
+       "w": "$(\\sqrt{7} - 2)(\\sqrt{7} + 2) = 7 - 4 = 3$",
+       "r": "Multiply the conjugates.",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = \\sqrt{7}$, $b = 2$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "k": "As decimals, $\\dfrac{1}{0.646}$ and $\\dfrac{4.646}{3}$ are both about $1.55$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "u2-p17-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "A single root",
+     "stem": "Write each with a rational denominator, in simplest form.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "$\\dfrac{12}{\\sqrt{6}}$",
+       "sol": [
+        {
+         "p": "The denominator is one root, so multiply top and bottom by that same root."
+        },
+        {
+         "w": "$\\dfrac{12}{\\sqrt{6}} \\times \\dfrac{\\sqrt{6}}{\\sqrt{6}} = \\dfrac{12\\sqrt{6}}{6}$",
+         "r": "Multiply top and bottom by $\\sqrt{6}$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Rationalizing a denominator",
+           "$\\dfrac{a}{\\sqrt{b}} \\times \\dfrac{\\sqrt{b}}{\\sqrt{b}} = \\dfrac{a\\sqrt{b}}{b}$",
+           "$a = 12$, $b = 6$"
+          ]
+         ],
+         "y": "The new factor equals $1$, so the value stays, and $\\sqrt{b} \\times \\sqrt{b} = b$ clears the root from the bottom."
+        },
+        {
+         "w": "$2\\sqrt{6}$",
+         "r": "Divide $12$ by $6$.",
+         "m": "A1"
+        },
+        {
+         "k": "Squaring both gives $24$: $(2\\sqrt{6})^2 = 24$ and $\\dfrac{144}{6} = 24$."
+        }
+       ],
+       "ans": "$2\\sqrt{6}$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "$\\dfrac{3}{2\\sqrt{3}}$",
+       "sol": [
+        {
+         "p": "Only the root has to be cleared. Simplify the numbers afterwards."
+        },
+        {
+         "w": "$\\dfrac{3}{2\\sqrt{3}} \\times \\dfrac{\\sqrt{3}}{\\sqrt{3}} = \\dfrac{3\\sqrt{3}}{6}$",
+         "r": "Multiply top and bottom by $\\sqrt{3}$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Rationalizing a denominator",
+           "$\\dfrac{a}{\\sqrt{b}} \\times \\dfrac{\\sqrt{b}}{\\sqrt{b}} = \\dfrac{a\\sqrt{b}}{b}$",
+           "$b = 3$"
+          ]
+         ],
+         "y": "The new factor equals $1$, so the value stays, and $\\sqrt{b} \\times \\sqrt{b} = b$ clears the root from the bottom."
+        },
+        {
+         "w": "$\\dfrac{\\sqrt{3}}{2}$",
+         "r": "Cancel the factor $3$.",
+         "m": "A1"
+        },
+        {
+         "k": "Squaring either form gives $\\dfrac34$, and both are positive."
+        }
+       ],
+       "ans": "$\\dfrac{\\sqrt{3}}{2}$"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "u2-p17-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Two terms below",
+     "stem": "Write each with a rational denominator, in simplest form.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "$\\dfrac{8}{\\sqrt{5} - 1}$",
+       "sol": [
+        {
+         "p": "Two terms below call for the conjugate."
+        },
+        {
+         "w": "$\\dfrac{8}{\\sqrt{5} - 1} \\times \\dfrac{\\sqrt{5} + 1}{\\sqrt{5} + 1}$",
+         "r": "Multiply by the conjugate over itself.",
+         "m": "M1",
+         "rules": [
+          [
+           "Rationalizing with a conjugate",
+           "multiply top and bottom by the conjugate: $(p + q)(p - q) = p^2 - q^2$",
+           "$p = \\sqrt{5}$, $q = 1$"
+          ]
+         ],
+         "y": "The new factor equals $1$, so the value stays. The two middle terms cancel, which leaves only the squares, and squaring removes a square root."
+        },
+        {
+         "w": "$\\dfrac{8(\\sqrt{5} + 1)}{5 - 1}$",
+         "r": "Expand the bottom.",
+         "m": "A1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$a = \\sqrt{5}$, $b = 1$"
+          ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+        },
+        {
+         "w": "$2\\sqrt{5} + 2$",
+         "r": "Divide $8$ by $4$ and expand.",
+         "m": "A1"
+        },
+        {
+         "k": "Multiplying back, $(2\\sqrt{5} + 2)(\\sqrt{5} - 1) = 10 - 2 = 8$."
+        }
+       ],
+       "ans": "$2\\sqrt{5} + 2$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "$\\dfrac{\\sqrt{2}}{\\sqrt{2} + 1}$",
+       "sol": [
+        {
+         "p": "The top is a root too, so it must be multiplied into the whole conjugate."
+        },
+        {
+         "w": "$\\dfrac{\\sqrt{2}(\\sqrt{2} - 1)}{2 - 1}$",
+         "r": "Multiply top and bottom by $\\sqrt{2} - 1$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Rationalizing with a conjugate",
+           "multiply top and bottom by the conjugate: $(p + q)(p - q) = p^2 - q^2$",
+           "$p = \\sqrt{2}$, $q = 1$"
+          ]
+         ],
+         "y": "The new factor equals $1$, so the value stays. The two middle terms cancel, which leaves only the squares, and squaring removes a square root."
+        },
+        {
+         "w": "$2 - \\sqrt{2}$",
+         "r": "Expand the top.",
+         "m": "A1"
+        },
+        {
+         "k": "Multiply back: $(2 - \\sqrt{2})(\\sqrt{2} + 1) = \\sqrt{2}$."
+        }
+       ],
+       "ans": "$2 - \\sqrt{2}$"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "id": "u2-p17-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Roots above and below",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 4,
+       "text": "Write $\\dfrac{3 + \\sqrt{2}}{3 - \\sqrt{2}}$ in the form $a + b\\sqrt{2}$, where $a$ and $b$ are rational.",
+       "sol": [
+        {
+         "p": "Multiply by the conjugate of the bottom. The top then becomes a squared bracket."
+        },
+        {
+         "w": "$\\dfrac{(3 + \\sqrt{2})(3 + \\sqrt{2})}{(3 - \\sqrt{2})(3 + \\sqrt{2})}$",
+         "r": "Multiply top and bottom by the conjugate.",
+         "m": "M1",
+         "rules": [
+          [
+           "Rationalizing with a conjugate",
+           "multiply top and bottom by the conjugate: $(p + q)(p - q) = p^2 - q^2$",
+           "$p = 3$, $q = \\sqrt{2}$"
+          ]
+         ],
+         "y": "The new factor equals $1$, so the value stays. The two middle terms cancel, which leaves only the squares, and squaring removes a square root."
+        },
+        {
+         "w": "Top: $9 + 6\\sqrt{2} + 2 = 11 + 6\\sqrt{2}$",
+         "r": "Expand the square.",
+         "m": "A1",
+         "rules": [
+          [
+           "Square of a binomial",
+           "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+           "$a = 3$, $b = \\sqrt{2}$"
+          ]
+         ],
+         "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
+        },
+        {
+         "w": "Bottom: $9 - 2 = 7$",
+         "r": "Use the difference of squares.",
+         "m": "A1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$a = 3$, $b = \\sqrt{2}$"
+          ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+        },
+        {
+         "w": "$\\dfrac{11}{7} + \\dfrac{6}{7}\\sqrt{2}$",
+         "r": "Write each term over $7$.",
+         "m": "A1"
+        },
+        {
+         "k": "A calculator estimate of $\\dfrac{4.414}{1.586}$ is about $2.78$, matching $1.571 + 1.212$."
+        }
+       ],
+       "ans": "$\\dfrac{11}{7} + \\dfrac{6}{7}\\sqrt{2}$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "The rectangle shown has area $14$ cm². Find its length in the form $c + d\\sqrt{2}$.\n\n[[geo auto | poly 0,0 8,0 8,3 0,3 | side 8,0 0,0 length | side 8,3 8,0 3 − √2 | name 4,1.5 14 cm²]]",
+       "sol": [
+        {
+         "p": "Length is area divided by width, which puts a two-term expression below."
+        },
+        {
+         "w": "Length $= \\dfrac{14}{3 - \\sqrt{2}}$",
+         "r": "Divide the area by the width.",
+         "m": "M1",
+         "rules": [
+          [
+           "Area of a rectangle",
+           "$A = lw$",
+           "$A = 14$, $w = 3 - \\sqrt{2}$"
+          ]
+         ],
+         "y": "The unit squares fit in $w$ rows of $l$ squares each."
+        },
+        {
+         "w": "$\\dfrac{14(3 + \\sqrt{2})}{9 - 2}$",
+         "r": "Multiply top and bottom by $3 + \\sqrt{2}$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Rationalizing with a conjugate",
+           "multiply top and bottom by the conjugate: $(p + q)(p - q) = p^2 - q^2$",
+           "$p = 3$, $q = \\sqrt{2}$"
+          ]
+         ],
+         "y": "The new factor equals $1$, so the value stays. The two middle terms cancel, which leaves only the squares, and squaring removes a square root."
+        },
+        {
+         "w": "$6 + 2\\sqrt{2}$ cm",
+         "r": "Divide $14$ by $7$ and expand.",
+         "m": "A1"
+        },
+        {
+         "k": "Length times width is $(6 + 2\\sqrt{2})(3 - \\sqrt{2}) = 18 - 4 = 14$."
+        }
+       ],
+       "ans": "$6 + 2\\sqrt{2}$ cm"
+      }
+     ],
+     "marks": 7
+    }
+   ],
+   "calc": false,
+   "mai": false
+  },
+  {
    "n": 13,
    "title": "Root equations and extraneous solutions",
    "skills": "2.21, 2.22",
@@ -12104,6 +12639,62 @@ window.UNITS.u2={
    "calc": false
   },
   {
+   "id": "u2-a-s-m11",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which is equal to $\\dfrac{1}{\\sqrt{3} + \\sqrt{2}}$?",
+   "opts": [
+    {
+     "t": "$\\sqrt{3} - \\sqrt{2}$",
+     "fb": "Multiplying by the conjugate leaves $3 - 2 = 1$ below.",
+     "ok": true
+    },
+    {
+     "t": "$\\sqrt{3} + \\sqrt{2}$",
+     "fb": "The sign changes in the conjugate.",
+     "ok": false,
+     "y": "Kept the same sign in the multiplier."
+    },
+    {
+     "t": "$\\dfrac{\\sqrt{3} - \\sqrt{2}}{5}$",
+     "fb": "The bottom is a difference of squares.",
+     "ok": false,
+     "y": "Added $3$ and $2$ instead of subtracting."
+    },
+    {
+     "t": "$\\dfrac{1}{\\sqrt{5}}$",
+     "fb": "Roots of different numbers do not add under one sign.",
+     "ok": false,
+     "y": "Added the numbers under the roots."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Two roots are added below, so multiply by their conjugate."
+    },
+    {
+     "w": "$\\dfrac{\\sqrt{3} - \\sqrt{2}}{3 - 2}$",
+     "r": "Multiply top and bottom by $\\sqrt{3} - \\sqrt{2}$.",
+     "rules": [
+      [
+       "Rationalizing with a conjugate",
+       "multiply top and bottom by the conjugate: $(p + q)(p - q) = p^2 - q^2$",
+       "$p = \\sqrt{3}$, $q = \\sqrt{2}$"
+      ]
+     ],
+     "y": "The new factor equals $1$, so the value stays. The two middle terms cancel, which leaves only the squares, and squaring removes a square root."
+    },
+    {
+     "k": "Both are about $0.318$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    17
+   ],
+   "calc": false
+  },
+  {
    "id": "u2-a-s-f1",
    "type": "frq",
    "level": "On-level",
@@ -13347,6 +13938,97 @@ window.UNITS.u2={
    "marks": 4,
    "pages": [
     16
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-a-s-f21",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Clear the roots",
+   "stem": "Write each with a rational denominator, in simplest form.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "$\\dfrac{15}{\\sqrt{5}}$",
+     "sol": [
+      {
+       "p": "One root below is cleared by multiplying by itself."
+      },
+      {
+       "w": "$\\dfrac{15\\sqrt{5}}{5}$",
+       "r": "Multiply top and bottom by $\\sqrt{5}$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Rationalizing a denominator",
+         "$\\dfrac{a}{\\sqrt{b}} \\times \\dfrac{\\sqrt{b}}{\\sqrt{b}} = \\dfrac{a\\sqrt{b}}{b}$",
+         "$a = 15$, $b = 5$"
+        ]
+       ],
+       "y": "The new factor equals $1$, so the value stays, and $\\sqrt{b} \\times \\sqrt{b} = b$ clears the root from the bottom."
+      },
+      {
+       "w": "$3\\sqrt{5}$",
+       "r": "Divide $15$ by $5$.",
+       "m": "A1"
+      },
+      {
+       "k": "Squaring both gives $45$."
+      }
+     ],
+     "ans": "$3\\sqrt{5}$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "$\\dfrac{6}{\\sqrt{7} + 1}$",
+     "sol": [
+      {
+       "p": "The bottom has two terms, so use its conjugate."
+      },
+      {
+       "w": "$\\dfrac{6(\\sqrt{7} - 1)}{(\\sqrt{7} + 1)(\\sqrt{7} - 1)}$",
+       "r": "Multiply by the conjugate.",
+       "m": "M1",
+       "rules": [
+        [
+         "Rationalizing with a conjugate",
+         "multiply top and bottom by the conjugate: $(p + q)(p - q) = p^2 - q^2$",
+         "$p = \\sqrt{7}$, $q = 1$"
+        ]
+       ],
+       "y": "The new factor equals $1$, so the value stays. The two middle terms cancel, which leaves only the squares, and squaring removes a square root."
+      },
+      {
+       "w": "$\\dfrac{6(\\sqrt{7} - 1)}{6}$",
+       "r": "Expand the bottom.",
+       "m": "A1",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = \\sqrt{7}$, $b = 1$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "w": "$\\sqrt{7} - 1$",
+       "r": "Cancel the $6$.",
+       "m": "A1"
+      },
+      {
+       "k": "Multiplying back, $(\\sqrt{7} - 1)(\\sqrt{7} + 1) = 6$."
+      }
+     ],
+     "ans": "$\\sqrt{7} - 1$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    17
    ],
    "calc": false
   },
@@ -14798,6 +15480,62 @@ window.UNITS.u2={
    "calc": false
   },
   {
+   "id": "u2-b-s-m11",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "For which fraction do you need a **conjugate** to rationalize the denominator?",
+   "opts": [
+    {
+     "t": "$\\dfrac{\\sqrt{7}}{5}$",
+     "fb": "Look at where the root is.",
+     "ok": false,
+     "y": "Rationalized a root that is in the numerator."
+    },
+    {
+     "t": "$\\dfrac{5}{\\sqrt{7}}$",
+     "fb": "Multiplying by the same root clears it.",
+     "ok": false,
+     "y": "Thought any root below needs a conjugate."
+    },
+    {
+     "t": "$\\dfrac{5}{4\\sqrt{7}}$",
+     "fb": "The $4$ multiplies the root, so this is one term.",
+     "ok": false,
+     "y": "Counted a product as two terms."
+    },
+    {
+     "t": "$\\dfrac{5}{4 + \\sqrt{7}}$",
+     "fb": "Its bottom has two terms, one of them a root.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "A conjugate is needed only when the denominator adds or subtracts a root."
+    },
+    {
+     "w": "Only $4 + \\sqrt{7}$ has two terms with a root",
+     "r": "Count the terms below.",
+     "rules": [
+      [
+       "Rationalizing with a conjugate",
+       "multiply top and bottom by the conjugate: $(p + q)(p - q) = p^2 - q^2$",
+       "$p = 4$, $q = \\sqrt{7}$"
+      ]
+     ],
+     "y": "The new factor equals $1$, so the value stays. The two middle terms cancel, which leaves only the squares, and squaring removes a square root."
+    },
+    {
+     "k": "The product $(4 + \\sqrt{7})(4 - \\sqrt{7}) = 9$ has no root."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    17
+   ],
+   "calc": false
+  },
+  {
    "id": "u2-b-s-f1",
    "type": "frq",
    "level": "On-level",
@@ -15903,6 +16641,89 @@ window.UNITS.u2={
    "marks": 4,
    "pages": [
     16
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-f21",
+   "type": "frq",
+   "level": "On-level",
+   "title": "An equation with a root",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $(2 - \\sqrt{3})x = 5$. Write $x$ with no root in a denominator.",
+     "sol": [
+      {
+       "p": "Dividing by the bracket puts a two-term expression below, which then has to be cleared."
+      },
+      {
+       "w": "$x = \\dfrac{5}{2 - \\sqrt{3}}$",
+       "r": "Divide both sides by the bracket.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\dfrac{5(2 + \\sqrt{3})}{4 - 3}$",
+       "r": "Multiply top and bottom by $2 + \\sqrt{3}$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Rationalizing with a conjugate",
+         "multiply top and bottom by the conjugate: $(p + q)(p - q) = p^2 - q^2$",
+         "$p = 2$, $q = \\sqrt{3}$"
+        ]
+       ],
+       "y": "The new factor equals $1$, so the value stays. The two middle terms cancel, which leaves only the squares, and squaring removes a square root."
+      },
+      {
+       "w": "$x = 10 + 5\\sqrt{3}$",
+       "r": "Expand the bracket.",
+       "m": "A1"
+      },
+      {
+       "k": "Multiplying out, $(2 - \\sqrt{3})(10 + 5\\sqrt{3}) = 20 - 15 = 5$."
+      }
+     ],
+     "ans": "$x = 10 + 5\\sqrt{3}$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Show that $\\dfrac{1}{2 - \\sqrt{3}} - \\sqrt{3} = 2$.",
+     "sol": [
+      {
+       "p": "Rationalize the fraction first, so the roots can be combined."
+      },
+      {
+       "w": "$\\dfrac{1}{2 - \\sqrt{3}} = 2 + \\sqrt{3}$",
+       "r": "Multiply by the conjugate over itself.",
+       "m": "M1",
+       "rules": [
+        [
+         "Rationalizing with a conjugate",
+         "multiply top and bottom by the conjugate: $(p + q)(p - q) = p^2 - q^2$",
+         "$p = 2$, $q = \\sqrt{3}$"
+        ]
+       ],
+       "y": "The new factor equals $1$, so the value stays. The two middle terms cancel, which leaves only the squares, and squaring removes a square root."
+      },
+      {
+       "w": "$2 + \\sqrt{3} - \\sqrt{3} = 2$",
+       "r": "Subtract $\\sqrt{3}$.",
+       "m": "A1"
+      },
+      {
+       "k": "As decimals, $\\dfrac{1}{0.268} - 1.732$ is about $2$."
+      }
+     ],
+     "ans": "$2$, as required"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    17
    ],
    "calc": false
   },

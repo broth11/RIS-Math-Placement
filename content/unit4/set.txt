@@ -588,3 +588,64 @@ $$f(x) = \begin{cases} 2^x - 1 & x \le 2 \\ 7 - 2x & x > 2 \end{cases}$$
 ~check Both values lie in the interval of the rule that produced them.
 = $x = 1$ or $x = 3$
 ?? 2**1-1==1 and 7-2*3==1
+
+@@mcq 1 | Key idea
+The graph of $f$ is shown. For which values of $x$ is $f(x)$ positive?
+
+[[plot -4 6 -6 6 | grid | fn -(x-1)^2+4 | pt 1,4 n (1, 4) | pt -1,0 nw −1 | pt 3,0 ne 3]]
+* $-1 < x < 3$ :: The curve is above the axis between its intercepts.
+- $x < 1$ :: That is where the curve is rising. ::: Confused positive with increasing.
+- $0 < y < 4$ :: The question asks for values of $x$. ::: Gave outputs instead of inputs.
+- $x < -1$ or $x > 3$ :: Look at the sign of the height there. ::: Gave where the function is negative.
+~plan Positive means the graph is above the $x$-axis.
+>> Above the axis for $-1 < x < 3$ || Read between the intercepts.
+~rule Zeros of a function | the zeros are $-1$ and $3$
+~check A test value inside, $0$, gives height $3$, while $4$ lies outside and gives $-5$.
+?? -(0-1)**2+4==3 and -(4-1)**2+4==-5
+@@mcq 12 | Conclusion
+$g(x) = (x - 5)^2$ for $x \le 5$. What is $g^{-1}(x)$?
+* $5 - \sqrt{x}$ :: The outputs of $g^{-1}$ must be $5$ or less.
+- $5 + \sqrt{x}$ :: Check which side of $5$ the domain keeps. ::: Took the positive root without looking at the domain.
+- $\sqrt{x} - 5$ :: Undo the subtraction by adding. ::: Undid the operations in the wrong order.
+- $\dfrac{1}{(x - 5)^2}$ :: An inverse function is not a reciprocal. ::: Read $-1$ as a power.
+~plan Solve for the input, and let the domain of $g$ choose the root.
+>> $x = (y - 5)^2$, so $y - 5 = -\sqrt{x}$ || Swap and take the root that keeps $y \le 5$.
+~rule Inverse domain and range | the range of $g^{-1}$ is $y \le 5$
+~check Follow one point through: $g$ sends $3$ to $4$, and the inverse sends $4$ back to $3$.
+?? (3-5)**2==4 and 5-sqrt(4)==3
+@@mcq 15 | Key idea
+$800$ dollars earns $2\%$ per year, compounded every half year. Which gives the value after $t$ years?
+* $800(1.01)^{2t}$ :: Each half year adds $1\%$, twice a year.
+- $800(1.02)^{2t}$ :: The yearly rate has to be shared between the two halves. ::: Used the yearly rate in every period.
+- $800(1.01)^{t}$ :: Count the periods in $t$ years. ::: Halved the rate but forgot there are two periods a year.
+- $800(1.02)^{t/2}$ :: There are more periods than years, not fewer. ::: Divided the time by the number of periods.
+~plan Find the rate for one period and the number of periods.
+>> Rate $0.01$, periods $2t$ || Split the year in two.
+~rule Compound interest | $P = 800$, $r = 0.02$, $n = 2$
+~check After one year the value is $816.08$, a little over $816$.
+?? near(800*1.01**2,816.08,0.001)
+@@frq 15 | On-level | Quarterly interest
+$15000$ baht is invested at $4\%$ per year, compounded quarterly.
+(a) [2] Find the value after $3$ years, to the nearest baht.
+~plan Four periods a year, each with a quarter of the rate.
+>> $15000(1.01)^{12}$ || Use $12$ quarters. || M1
+~rule Compound interest | $P = 15000$, $r = 0.04$, $n = 4$, $t = 3$
+>> $16902$ baht $(16902.37\ldots)$ || Evaluate and round. || A1
+~check Annual compounding gives about $16873$, a little less.
+= $16902$ baht
+?? near(15000*1.01**12,16900)
+(b) [1] How much interest is that?
+~plan Subtract what was put in.
+>> $16902 - 15000 = 1902$ baht || Subtract the start. || A1
+~skip rule: plain subtraction
+~check Adding it back gives $16902$.
+= $1902$ baht
+?? near(15000*1.01**12-15000,1900)
+(c) [2] After how many years is the value $20000$ baht? Give one decimal place.
+~plan The unknown is in the exponent, so use the calculator graph.
+>> Graph $y = 15000(1.01)^{4x}$ and $y = 20000$ || Enter both sides. || M1
+~rule Intersections | the value equals $20000$
+>> $x = 7.2$ years || G-Solv, ISCT and round. || A1
+~check $15000(1.01)^{28.9}$ is about $20000$.
+= About $7.2$ years
+?? near(15000*1.01**(4*7.228),20000)

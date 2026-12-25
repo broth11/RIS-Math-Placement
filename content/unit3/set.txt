@@ -441,3 +441,48 @@ The height in meters of a drop of water $t$ seconds after it leaves a fountain i
 ~check The crossing is halfway between the two peaks, at $1.5$ s and $2$ s.
 = $t = 1.75$ s at about $11.2$ m
 ?? near(-4.9*1.75**2+14.7*1.75+0.5,11.2) and near(-4.9*1.25**2+14.7*1.25+0.5,11.2)
+
+@@mcq 4 | Conclusion
+The system $3x - 2y = 6$ and $9x - 6y = k$ has infinitely many solutions. What is $k$?
+* $18$ :: The second equation is then three times the first.
+- $6$ :: The left side has been multiplied, so the right side must be too. ::: Copied the constant without scaling it.
+- $2$ :: Compare which way the second equation was scaled. ::: Divided the constant instead of multiplying.
+- Any number except $18$ :: Those systems have parallel lines. ::: Gave the values that leave no solution.
+~plan The two equations must be the same line, so find the multiplier.
+>> $3(3x - 2y) = 3(6)$, so $9x - 6y = 18$ || Multiply the first equation by $3$.
+~rule Number of solutions of a system | the same line
+~check Both lines cross the $y$-axis at $-3$.
+?? 3*6==18
+@@mcq 15 | Common mistake
+Which point is **not** on the graph of $y = (x + 2)(x - 4)$?
+* $(2, 0)$ :: At $x = 2$ the value is $-8$.
+- $(1, -9)$ :: Substitute $x = 1$. ::: Did not recognize the vertex.
+- $(0, -8)$ :: Substitute $x = 0$. ::: Did not check the $y$-intercept.
+- $(4, 0)$ :: Which bracket is zero here? ::: Read the intercept with the wrong sign.
+~plan Put each $x$-value into the equation.
+>> $(2 + 2)(2 - 4) = -8$, not $0$ || Test the point.
+~rule Intercept form | $p = -2$, $q = 4$
+~check The intercepts are $-2$ and $4$, so $2$ is not one.
+?? (2+2)*(2-4)==-8 and (1+2)*(1-4)==-9
+@@frq 15 | On-level | Sketch from factors
+Let $k(x) = -(x - 2)(x - 6)$.
+(a) [3] Find the $x$-intercepts, the $y$-intercept and the vertex.
+~plan The factors give the intercepts, and the vertex lies halfway between them.
+>> $(2, 0)$ and $(6, 0)$ || Set each factor to zero. || A1
+~rule Zero product property | $x - 2 = 0$ or $x - 6 = 0$
+>> $k(0) = -12$, so $(0, -12)$ || Substitute $x = 0$. || A1
+>> Vertex: $k(4) = 4$, so $(4, 4)$ || Average the intercepts and substitute. || A1
+~rule Symmetry of a parabola | $p = 2$, $q = 6$
+~check The values at $x = 3$ and $x = 5$ are both $3$.
+= $(2, 0)$, $(6, 0)$, $(0, -12)$; vertex $(4, 4)$
+?? -(0-2)*(0-6)==-12 and -(4-2)*(4-6)==4
+(b) [2] Draw the graph of $k$.
+
+[[plot -1 9 -14 7 | grid | step 1 2]]
+~plan Plot the points found, and let the negative sign set which way the curve opens.
+>> Plot $(2, 0)$, $(6, 0)$, $(4, 4)$ and $(0, -12)$ || Mark the key points. || M1
+>> [[plot -1 9 -14 7 | grid | fn -(x-2)(x-6) | pt 2,0 nw 2 | pt 6,0 ne 6 | pt 4,4 n (4, 4) | pt 0,-12 e (0, −12) | step 1 2]] || Draw a smooth curve that opens downward. || A1
+~rule Which way a parabola opens | $a = -1$
+~check The point $(8, -12)$ mirrors $(0, -12)$.
+= A downward parabola with vertex $(4, 4)$ through $(2, 0)$ and $(6, 0)$
+?? -(8-2)*(8-6)==-12

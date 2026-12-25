@@ -460,3 +460,72 @@ A flower bed is a rectangle that is twice as long as it is wide. Its width is $w
 ~check The areas are $50$, $72$, $98$ and $128$ m², and all of them are between $36$ and $150$.
 = $5$, $6$, $7$ and $8$ meters
 ?? [w for w in range(1,20) if 36<=2*w*w<=150]==[5,6,7,8]
+
+@@mcq 15 | Common mistake
+The area of a rectangle is $A = lw$. Which of these is **not** a correct rearrangement?
+* $w = \dfrac{l}{A}$ :: With $A = 12$ and $l = 4$ this gives $\dfrac13$, not $3$.
+- $w = \dfrac{A}{l}$ :: Test it with $A = 12$ and $l = 4$. ::: Rejected a correct rearrangement.
+- $l = \dfrac{A}{w}$ :: Test it with $A = 12$ and $w = 3$. ::: Thought only one letter can be made the subject.
+- $\dfrac{A}{lw} = 1$ :: Both sides were divided by the same thing. ::: Did not see that dividing both sides keeps an equation true.
+~plan Test each one with one set of numbers that fits the formula.
+>> With $l = 4$ and $w = 3$, $A = 12$ || Choose numbers.
+>> $\dfrac{4}{12} = \dfrac13 \neq 3$ || Substitute into the choice that fails.
+~rule Area of a rectangle | $l = 4$, $w = 3$
+~check The other three forms are all true for these numbers.
+?? Rational(4,12)!=3
+@@frq 15 | On-level | A taxi fare
+The fare $C$, in baht, for a taxi ride of $d$ km is $C = 35 + 8d$.
+(a) [2] Make $d$ the subject.
+~plan Undo the adding first and the multiplying second.
+>> $C - 35 = 8d$ || Subtract $35$ from both sides. || M1
+~rule Balancing an equation | subtract $35$
+>> $d = \dfrac{C - 35}{8}$ || Divide by $8$. || A1
+~check A $2$ km ride costs $51$, and $\dfrac{51 - 35}{8} = 2$.
+= $d = \dfrac{C - 35}{8}$
+?? Rational(51-35,8)==2
+(b) [1] How far can a passenger travel for $131$ baht?
+~plan Put the fare into the rearranged formula.
+>> $d = \dfrac{131 - 35}{8} = 12$ km || Substitute $C = 131$. || A1
+~rule Substitution | $C = 131$
+~check The fare for $12$ km is $35 + 96 = 131$.
+= $12$ km
+?? Rational(131-35,8)==12
+(c) [2] A second company charges $C = f + rd$. Make $r$ the subject.
+~plan The rate multiplies the distance and has the fixed charge added to it.
+>> $C - f = rd$ || Subtract $f$ from both sides. || M1
+>> $r = \dfrac{C - f}{d}$ || Divide by $d$. || A1
+~skip rule: only subtracting and dividing both sides
+~check With $f = 35$, $d = 12$, $C = 131$ this gives the rate $8$.
+= $r = \dfrac{C - f}{d}$
+?? Rational(131-35,12)==8
+@@mcq 16 | Conclusion
+Which equation has exactly the two solutions marked?
+
+[[nl -4 10 1 | {-2} U {8}]]
+* $|x - 3| = 5$ :: Both marked numbers are $5$ from $3$.
+- $|x - 5| = 3$ :: Check which number is halfway between the dots. ::: Swapped the center and the distance.
+- $|x + 3| = 5$ :: Substitute $x = 8$. ::: Gave the center the wrong sign.
+- $|x - 3| = 10$ :: Measure from the middle to one dot. ::: Used the gap between the dots as the distance.
+~plan Find the number halfway between the dots and its distance to each.
+>> Center $3$, distance $5$ || Average the two numbers.
+~rule Midpoint on a number line | $p = -2$, $q = 8$
+~check Counting from $3$, it is $5$ steps down to $-2$ and $5$ steps up to $8$.
+@@frq 16 | On-level | A baby bath
+A baby bath is comfortable if the water temperature $T$, in °C, is from $36$ to $39$.
+(a) [2] Write an absolute value inequality for the comfortable temperatures.
+~plan A comfortable band is all the temperatures close enough to its middle.
+>> Center $37.5$, distance $1.5$ || Find the middle and half the width. || M1
+~rule Midpoint on a number line | $p = 36$, $q = 39$
+>> $|T - 37.5| \le 1.5$ || Both ends are comfortable. || A1
+~rule Distance on a number line | $c = 37.5$
+~check $T = 36$ gives $1.5$, which is allowed.
+= $|T - 37.5| \le 1.5$
+?? near(37.5-36,1.5) and near(39-37.5,1.5)
+(b) [2] Write an absolute value inequality for the temperatures that are **not** comfortable, and show them on a number line.
+~plan The rest of the number line lies farther from the same center.
+>> $|T - 37.5| > 1.5$ || Reverse the inequality. || M1
+>> [[nl 34 41 1 | (-oo,36) U (39,oo)]] || Open dots, since $36$ and $39$ are comfortable. || A1
+~rule Absolute value outside a bound | $A = T - 37.5$, $k = 1.5$
+~check Water at $35$ °C is too cool, and it is $2.5$ degrees from $37.5$.
+= $|T - 37.5| > 1.5$
+?? abs(35-37.5)>1.5

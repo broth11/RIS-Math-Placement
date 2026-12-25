@@ -360,3 +360,5 @@ Coefficient of determination | $R^2$ is the fraction of the variation in $y$ tha
 Residual | residual $=$ actual value $-$ predicted value | It is the vertical gap between a data point and the model.
 Root mean square error | $\text{RMSE} = \sqrt{\dfrac{\text{sum of the squared residuals}}{n}}$ | Squaring stops gaps above and below from canceling, and the root returns to the units of $y$.
 Balancing an equation | if $a = b$, then $a + c = b + c$, and the same for subtracting | A balance stays level when the same weight is added to or taken from both sides.
+Rationalizing with a conjugate | multiply top and bottom by the conjugate: $(p + q)(p - q) = p^2 - q^2$ | The new factor equals $1$, so the value stays. The two middle terms cancel, which leaves only the squares, and squaring removes a square root.
+Compound interest | $A = P\left(1 + \dfrac{r}{n}\right)^{nt}$ | Each of the $n$ periods in a year adds the fraction $\dfrac{r}{n}$, so the amount is multiplied by $1 + \dfrac{r}{n}$ once in every period.

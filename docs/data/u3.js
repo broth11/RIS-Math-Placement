@@ -1531,6 +1531,62 @@ window.UNITS.u3={
      "marks": 1
     },
     {
+     "id": "u3-p4-m4",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "For which values of $a$ and $c$ do $y = ax + 3$ and $2y = 8x + c$ have infinitely many solutions?",
+     "opts": [
+      {
+       "t": "$a = 4$ and $c = 5$",
+       "fb": "Compare where each line crosses the $y$-axis.",
+       "ok": false,
+       "y": "Matched only the slopes, which gives parallel lines."
+      },
+      {
+       "t": "$a = 8$ and $c = 6$",
+       "fb": "The slope of the second line is not $8$.",
+       "ok": false,
+       "y": "Read the slope before dividing by $2$."
+      },
+      {
+       "t": "$a = 4$ and $c = 6$",
+       "fb": "Both equations then describe the same line.",
+       "ok": true
+      },
+      {
+       "t": "$a = 4$ and $c = 3$",
+       "fb": "Divide the second equation by $2$ before comparing.",
+       "ok": false,
+       "y": "Compared the constants before making $y$ alone."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Infinitely many solutions means one line written twice, so write both as $y = mx + b$ and match both numbers."
+      },
+      {
+       "w": "$y = 4x + \\dfrac{c}{2}$",
+       "r": "Divide the second equation by $2$."
+      },
+      {
+       "w": "$a = 4$ and $\\dfrac{c}{2} = 3$, so $c = 6$",
+       "r": "Match the slopes and the intercepts.",
+       "rules": [
+        [
+         "Number of solutions of a system",
+         "different slopes: one; same slope, different intercepts: none; same line: infinitely many",
+         "the same slope $4$ and the same intercept $3$"
+        ]
+       ],
+       "y": "Each solution is a point that the two lines share."
+      },
+      {
+       "k": "With $c = 6$, halving $2y = 8x + 6$ gives $y = 4x + 3$."
+      }
+     ],
+     "marks": 1
+    },
+    {
      "id": "u3-p4-f1",
      "type": "frq",
      "level": "Basic",
@@ -3499,6 +3555,472 @@ window.UNITS.u3={
    "mai": false
   },
   {
+   "n": 15,
+   "title": "Graphing quadratics by hand",
+   "skills": "N3.27",
+   "topic": "Quadratic modeling",
+   "uses": [
+    8,
+    "u2.5"
+   ],
+   "goal": "Draw a parabola from its intercepts and vertex, without a calculator.",
+   "blocks": [],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "u3-p15-m1",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Which list describes the graph of $y = (x - 1)(x - 5)$?",
+     "opts": [
+      {
+       "t": "Intercepts $(1, 0)$ and $(5, 0)$, vertex $(3, -4)$, opens upward",
+       "fb": "The vertex is halfway between the intercepts.",
+       "ok": true
+      },
+      {
+       "t": "Intercepts $(1, 0)$ and $(5, 0)$, vertex $(6, 5)$, opens upward",
+       "fb": "The axis lies between the intercepts.",
+       "ok": false,
+       "y": "Added the intercepts without halving."
+      },
+      {
+       "t": "Intercepts $(-1, 0)$ and $(-5, 0)$, vertex $(-3, -4)$, opens upward",
+       "fb": "Each factor is zero at a positive number.",
+       "ok": false,
+       "y": "Took the signs in the brackets as the intercepts."
+      },
+      {
+       "t": "Intercepts $(1, 0)$ and $(5, 0)$, vertex $(3, 4)$, opens downward",
+       "fb": "Look at the sign of the $x^2$ term.",
+       "ok": false,
+       "y": "Reversed the direction of opening."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Read the intercepts from the factors, then use symmetry for the vertex."
+      },
+      {
+       "w": "Axis $x = 3$, where $y = (2)(-2) = -4$",
+       "r": "Average the intercepts and substitute.",
+       "rules": [
+        [
+         "Symmetry of a parabola",
+         "points at the same height are equally far from the axis, so the axis is $x = \\dfrac{p + q}{2}$",
+         "$p = 1$, $q = 5$"
+        ]
+       ],
+       "y": "A parabola folds onto itself along its axis, so each point has a partner straight across."
+      },
+      {
+       "k": "At $x = 0$ the value is $5$, above the vertex."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "u3-p15-m2",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "A student graphs $y = -(x + 2)^2 + 3$ with its vertex at $(2, 3)$. What went wrong?",
+     "opts": [
+      {
+       "t": "The vertex is at $(2, -3)$",
+       "fb": "The number added outside keeps its sign.",
+       "ok": false,
+       "y": "Changed the sign of the wrong coordinate."
+      },
+      {
+       "t": "The vertex is at $(-2, 3)$",
+       "fb": "The square is zero when $x = -2$.",
+       "ok": true
+      },
+      {
+       "t": "The vertex is at $(-2, -3)$",
+       "fb": "The minus in front only turns the graph upside down.",
+       "ok": false,
+       "y": "Applied the outside minus to the vertex height."
+      },
+      {
+       "t": "Nothing is wrong",
+       "fb": "Find which $x$ makes the bracket zero.",
+       "ok": false,
+       "y": "Read the sign in the bracket directly as the coordinate."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Find the input that makes the squared bracket zero."
+      },
+      {
+       "w": "$x + 2 = 0$ gives $x = -2$, and then $y = 3$",
+       "r": "Read the vertex.",
+       "rules": [
+        [
+         "Vertex form",
+         "$y = a(x - h)^2 + k$, with vertex $(h, k)$",
+         "$h = -2$, $k = 3$"
+        ]
+       ],
+       "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
+      },
+      {
+       "k": "At $x = -3$ and $x = -1$ the value is $2$, one below the vertex on each side."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "u3-p15-m3",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "Which equation matches the graph shown?\n\n[[plot -3 5 -3 6 | grid | fn -(x+1)(x-3) | pt 1,4 n (1, 4) | pt -1,0 nw −1 | pt 3,0 ne 3]]",
+     "opts": [
+      {
+       "t": "$y = -(x - 1)^2 - 4$",
+       "fb": "Substitute $x = 1$.",
+       "ok": false,
+       "y": "Gave the vertex height the wrong sign."
+      },
+      {
+       "t": "$y = -(x - 1)(x + 3)$",
+       "fb": "Set each bracket to zero and compare with the graph.",
+       "ok": false,
+       "y": "Put the wrong signs in the factors."
+      },
+      {
+       "t": "$y = -(x + 1)(x - 3)$",
+       "fb": "The intercepts are $-1$ and $3$, and it opens downward.",
+       "ok": true
+      },
+      {
+       "t": "$y = (x + 1)(x - 3)$",
+       "fb": "Check which way the curve opens.",
+       "ok": false,
+       "y": "Missed that a downward parabola needs a negative in front."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Use the intercepts for the factors and the direction for the sign."
+      },
+      {
+       "w": "At $x = 1$: $\\; -(2)(-2) = 4$",
+       "r": "Check the vertex in the chosen equation.",
+       "rules": [
+        [
+         "Intercept form",
+         "$y = a(x - p)(x - q)$ has $x$-intercepts $p$ and $q$",
+         "$a = -1$, $p = -1$, $q = 3$"
+        ]
+       ],
+       "y": "Each factor is $0$ at one of these values, so the whole product is $0$ there."
+      },
+      {
+       "k": "At $x = 0$ the value is $3$, which matches the curve."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "u3-p15-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "From the factors",
+     "stem": "Let $f(x) = (x - 1)(x - 5)$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Find the $x$-intercepts, the $y$-intercept and the vertex.",
+       "sol": [
+        {
+         "p": "The factors give the intercepts, and symmetry gives the vertex."
+        },
+        {
+         "w": "$x$-intercepts $(1, 0)$ and $(5, 0)$",
+         "r": "Set each factor to zero.",
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$x - 1 = 0$ or $x - 5 = 0$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+        },
+        {
+         "w": "$y$-intercept $f(0) = 5$, so $(0, 5)$",
+         "r": "Substitute $x = 0$.",
+         "m": "A1"
+        },
+        {
+         "w": "Vertex: $x = 3$, $f(3) = -4$",
+         "r": "Average the intercepts and substitute.",
+         "m": "A1",
+         "rules": [
+          [
+           "Symmetry of a parabola",
+           "points at the same height are equally far from the axis, so the axis is $x = \\dfrac{p + q}{2}$",
+           "$p = 1$, $q = 5$"
+          ]
+         ],
+         "y": "A parabola folds onto itself along its axis, so each point has a partner straight across."
+        },
+        {
+         "k": "Expanding, $x^2 - 6x + 5$ has axis $x = 3$."
+        }
+       ],
+       "ans": "$(1, 0)$, $(5, 0)$, $(0, 5)$; vertex $(3, -4)$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Draw the graph of $f$.\n\n[[plot -2 8 -6 8 | grid]]",
+       "sol": [
+        {
+         "p": "Plot the points already found and join them with a smooth, symmetric curve."
+        },
+        {
+         "w": "Plot $(1, 0)$, $(5, 0)$, $(3, -4)$ and $(0, 5)$",
+         "r": "Mark the key points.",
+         "m": "M1"
+        },
+        {
+         "w": "[[plot -2 8 -6 8 | grid | fn x^2-6x+5 | pt 1,0 ne 1 | pt 5,0 nw 5 | pt 0,5 ne (0, 5) | pt 3,-4 s (3, −4)]]",
+         "r": "Draw a smooth U shape through them.",
+         "m": "A1",
+         "rules": [
+          [
+           "Which way a parabola opens",
+           "$y = ax^2 + \\cdots$: $a > 0$ opens upward, $a < 0$ opens downward",
+           "$a = 1$"
+          ]
+         ],
+         "y": "Far from the axis the $x^2$ term outweighs the others, so its sign sets the direction of both ends."
+        },
+        {
+         "k": "The point $(6, 5)$ mirrors $(0, 5)$ in the line $x = 3$."
+        }
+       ],
+       "ans": "A U-shaped parabola through $(0, 5)$, $(1, 0)$, $(3, -4)$ and $(5, 0)$"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "id": "u3-p15-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "From vertex form",
+     "stem": "Let $g(x) = -2(x + 1)^2 + 8$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Find the vertex, the $y$-intercept and the $x$-intercepts.",
+       "sol": [
+        {
+         "p": "The vertex can be read at once. The intercepts come from $x = 0$ and from $g(x) = 0$."
+        },
+        {
+         "w": "Vertex $(-1, 8)$",
+         "r": "Read it from the vertex form.",
+         "m": "A1",
+         "rules": [
+          [
+           "Vertex form",
+           "$y = a(x - h)^2 + k$, with vertex $(h, k)$",
+           "$a = -2$, $h = -1$, $k = 8$"
+          ]
+         ],
+         "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
+        },
+        {
+         "w": "$g(0) = -2 + 8 = 6$, so $(0, 6)$",
+         "r": "Substitute $x = 0$.",
+         "m": "A1"
+        },
+        {
+         "w": "$(x + 1)^2 = 4$, so $x = 1$ or $x = -3$",
+         "r": "Set $g(x) = 0$ and take square roots.",
+         "m": "A1",
+         "rules": [
+          [
+           "Solving with even powers",
+           "if $x^n = k$, $n$ is even and $k > 0$, then $x = \\pm\\sqrt[n]{k}$",
+           "$(x + 1)^2 = 4$"
+          ]
+         ],
+         "y": "An even power removes the sign, so a positive and a negative number both give $k$."
+        },
+        {
+         "k": "The two $x$-intercepts are each $2$ from the axis $x = -1$."
+        }
+       ],
+       "ans": "Vertex $(-1, 8)$; $(0, 6)$; $(1, 0)$ and $(-3, 0)$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Draw the graph of $g$.\n\n[[plot -5 3 -3 10 | grid]]",
+       "sol": [
+        {
+         "p": "Plot the vertex and intercepts, and use the negative coefficient to set the direction."
+        },
+        {
+         "w": "Plot $(-1, 8)$, $(-3, 0)$, $(1, 0)$ and $(0, 6)$",
+         "r": "Mark the key points.",
+         "m": "M1"
+        },
+        {
+         "w": "[[plot -5 3 -3 10 | grid | fn -2(x+1)^2+8 | pt -1,8 n (−1, 8) | pt -3,0 nw −3 | pt 1,0 ne 1 | pt 0,6 ne (0, 6)]]",
+         "r": "Draw a smooth curve that opens downward.",
+         "m": "A1",
+         "rules": [
+          [
+           "Which way a parabola opens",
+           "$y = ax^2 + \\cdots$: $a > 0$ opens upward, $a < 0$ opens downward",
+           "$a = -2$"
+          ]
+         ],
+         "y": "Far from the axis the $x^2$ term outweighs the others, so its sign sets the direction of both ends."
+        },
+        {
+         "k": "Symmetry about $x = -1$ pairs $(0, 6)$ with $(-2, 6)$, and $g(-2) = 6$."
+        }
+       ],
+       "ans": "A downward parabola with vertex $(-1, 8)$ through $(-3, 0)$, $(0, 6)$ and $(1, 0)$"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "id": "u3-p15-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "A given domain",
+     "stem": "Let $h(x) = 2x^2 - 8x + 6$ for $0 \\le x \\le 5$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Write $h(x)$ in intercept form and find the vertex.",
+       "sol": [
+        {
+         "p": "Take out the common factor, then factor the trinomial. Symmetry then gives the vertex."
+        },
+        {
+         "w": "$h(x) = 2(x^2 - 4x + 3) = 2(x - 1)(x - 3)$",
+         "r": "Factor out $2$, then factor.",
+         "m": "M1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "product $3$, sum $-4$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+        },
+        {
+         "w": "Intercepts $x = 1$ and $x = 3$, axis $x = 2$",
+         "r": "Read the factors and average.",
+         "m": "A1",
+         "rules": [
+          [
+           "Symmetry of a parabola",
+           "points at the same height are equally far from the axis, so the axis is $x = \\dfrac{p + q}{2}$",
+           "$p = 1$, $q = 3$"
+          ]
+         ],
+         "y": "A parabola folds onto itself along its axis, so each point has a partner straight across."
+        },
+        {
+         "w": "Vertex $(2, -2)$",
+         "r": "Substitute $x = 2$.",
+         "m": "A1"
+        },
+        {
+         "k": "$h(2) = 8 - 16 + 6 = -2$."
+        }
+       ],
+       "ans": "$2(x - 1)(x - 3)$; vertex $(2, -2)$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Draw the graph of $h$ on its domain.\n\n[[plot -1 6 -4 18 | grid | step 1 2]]",
+       "sol": [
+        {
+         "p": "The curve starts and stops at the ends of the domain, so find those two points first."
+        },
+        {
+         "w": "$h(0) = 6$ and $h(5) = 16$",
+         "r": "Evaluate at both ends.",
+         "m": "M1",
+         "rules": [
+          [
+           "Function notation",
+           "$f(a)$ is the output when the input is $a$",
+           "$h(0)$ and $h(5)$"
+          ]
+         ],
+         "y": "The brackets name what goes into the rule."
+        },
+        {
+         "w": "[[plot -1 6 -4 18 | grid | fn 2x^2-8x+6 ; 0 5 | pt 0,6 w (0, 6) | pt 5,16 w (5, 16) | pt 2,-2 s (2, −2) | pt 1,0 ne 1 | pt 3,0 nw 3 | step 1 2]]",
+         "r": "Draw the curve from $x = 0$ to $x = 5$ only.",
+         "m": "A1"
+        },
+        {
+         "k": "The end $(5, 16)$ is higher than $(0, 6)$ because it is farther from the axis."
+        }
+       ],
+       "ans": "The curve from $(0, 6)$ down to $(2, -2)$ and up to $(5, 16)$"
+      },
+      {
+       "label": "c",
+       "marks": 2,
+       "text": "State the range of $h$ on this domain.",
+       "sol": [
+        {
+         "p": "The range runs from the lowest point drawn to the highest point drawn."
+        },
+        {
+         "w": "Lowest $-2$ at the vertex, highest $16$ at $x = 5$",
+         "r": "Read the extreme heights.",
+         "m": "M1",
+         "rules": [
+          [
+           "Domain and range",
+           "domain: all the inputs ($x$-values); range: all the outputs ($y$-values)",
+           "outputs on $0 \\le x \\le 5$"
+          ]
+         ],
+         "y": "The domain is read along the horizontal axis and the range along the vertical one."
+        },
+        {
+         "w": "$-2 \\le h(x) \\le 16$",
+         "r": "Write the range.",
+         "m": "A1"
+        },
+        {
+         "k": "No point of the drawn curve is below the vertex or above the right end."
+        }
+       ],
+       "ans": "$-2 \\le h(x) \\le 16$"
+      }
+     ],
+     "marks": 7
+    }
+   ],
+   "calc": false,
+   "mai": false
+  },
+  {
    "n": 9,
    "title": "Modeling with quadratics",
    "skills": "3.16",
@@ -3885,12 +4407,12 @@ window.UNITS.u3={
   {
    "n": 10,
    "title": "Quadratics on the calculator",
-   "skills": "3.17, 3.18, 3.19",
+   "skills": "3.18, 3.19",
    "topic": "Graphical applications of quadratics",
    "uses": [
     8
    ],
-   "goal": "Set a viewing window that shows the whole parabola, then find its vertex and roots.",
+   "goal": "Use the calculator to find the vertex and roots of a parabola, and read them correctly.",
    "blocks": [],
    "graphs": {},
    "qs": [
@@ -3898,50 +4420,50 @@ window.UNITS.u3={
      "id": "u3-p10-m1",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "A student graphs $y = -x^2 + 40x$ in the window $-6 \\le x \\le 6$, $-10 \\le y \\le 10$ and sees what looks like a steep line. What went wrong?",
+     "stem": "A student graphs $h(t) = -5t^2 + 20t + 1$, uses G-Solv, MAX, and says the greatest height is $2$ m. What went wrong?",
      "opts": [
       {
-       "t": "The window shows only a tiny part of the parabola near the origin",
-       "fb": "The vertex is at $(20, 400)$, far outside it.",
+       "t": "$2$ is the time; the height is the $y$-value",
+       "fb": "MAX shows both coordinates, and the height is the second one.",
        "ok": true
       },
       {
-       "t": "The calculator cannot graph negative coefficients",
-       "fb": "It can graph any quadratic.",
+       "t": "The height is $1$ m, the constant term",
+       "fb": "That is the height at $t = 0$.",
        "ok": false,
-       "y": "Blamed the tool for the choice of window."
+       "y": "Took the starting height for the greatest one."
       },
       {
-       "t": "The function is linear",
-       "fb": "The $x^2$ term makes it a parabola.",
+       "t": "The command should be MIN",
+       "fb": "Look at which way the parabola opens.",
        "ok": false,
-       "y": "Trusted the picture over the equation."
+       "y": "Chose the command for the lowest point."
       },
       {
-       "t": "The roots are both $0$",
-       "fb": "The roots are $0$ and $40$.",
+       "t": "The calculator cannot find a maximum for a negative $a$",
+       "fb": "A parabola that opens downward has a highest point.",
        "ok": false,
-       "y": "Did not factor out $x$ to see the second root."
+       "y": "Blamed the tool instead of reading the screen."
       }
      ],
      "sol": [
       {
-       "p": "Find where the important points are before blaming the picture."
+       "p": "Decide what each coordinate of the point on the screen measures."
       },
       {
-       "w": "Roots $0$ and $40$, vertex $(20, 400)$",
-       "r": "Factor $-x(x - 40)$ and use symmetry.",
+       "w": "The maximum is at $(2, 21)$, so the height is $21$ m after $2$ s",
+       "r": "Take the second coordinate as the height.",
        "rules": [
         [
-         "Symmetry of a parabola",
-         "points at the same height are equally far from the axis, so the axis is $x = \\dfrac{p + q}{2}$",
-         "roots $0$ and $40$ give the axis $x = 20$"
+         "Vertex of a parabola",
+         "opens upward: the vertex is the lowest point; opens downward: the highest",
+         "$a = -5 < 0$, so the vertex is the highest point"
         ]
        ],
-       "y": "A parabola folds onto itself along its axis, so each point has a partner straight across."
+       "y": "A parabola turns only once, and it turns at its vertex."
       },
       {
-       "k": "Both $x = 20$ and $y = 400$ lie outside the window used."
+       "k": "Substituting, $h(2) = -20 + 40 + 1 = 21$."
       }
      ],
      "marks": 1
@@ -4002,50 +4524,50 @@ window.UNITS.u3={
      "id": "u3-p10-m3",
      "type": "mcq",
      "kind": "First step",
-     "stem": "You want to see the vertex and both intercepts of $y = (x - 20)(x - 30)$. Which window is best?",
+     "stem": "You want to solve $x^2 - 3x = 10$ with the root command of the calculator. What do you graph first?",
      "opts": [
       {
-       "t": "$x$ from $-10$ to $10$ and $y$ from $-10$ to $10$",
-       "fb": "The roots are far to the right of this window.",
+       "t": "$y = x^2 - 3x$",
+       "fb": "The roots of that graph solve a different equation.",
        "ok": false,
-       "y": "Kept the default window."
+       "y": "Left the $10$ behind."
       },
       {
-       "t": "$x$ from $15$ to $35$ and $y$ from $-30$ to $20$",
-       "fb": "The roots are $20$ and $30$ and the lowest value is $-25$.",
+       "t": "$y = x^2 - 3x - 10$",
+       "fb": "Its roots are the solutions of the equation.",
        "ok": true
       },
       {
-       "t": "$x$ from $15$ to $35$ and $y$ from $0$ to $20$",
-       "fb": "The vertex is below the $x$-axis.",
+       "t": "$y = x^2 - 3x + 10$",
+       "fb": "Move the $10$ to the left and check its sign.",
        "ok": false,
-       "y": "Cut off the negative heights."
+       "y": "Added the $10$ instead of subtracting it."
       },
       {
-       "t": "$x$ from $20$ to $30$ and $y$ from $-10$ to $10$",
-       "fb": "The vertex value is $-25$.",
+       "t": "$y = 10$",
+       "fb": "A single flat line has no roots.",
        "ok": false,
-       "y": "Chose a height range that misses the vertex."
+       "y": "Graphed only one side of the equation."
       }
      ],
      "sol": [
       {
-       "p": "Work out the three key points first; the window has to contain all of them."
+       "p": "The root command finds where a graph has height zero, so make one side of the equation zero."
       },
       {
-       "w": "Roots $20$ and $30$, vertex $(25, -25)$",
-       "r": "Read the factors and use the midpoint.",
+       "w": "$x^2 - 3x - 10 = 0$",
+       "r": "Subtract $10$ from both sides.",
        "rules": [
         [
-         "Symmetry of a parabola",
-         "points at the same height are equally far from the axis, so the axis is $x = \\dfrac{p + q}{2}$",
-         "the axis is $x = 25$"
+         "Zeros of a function",
+         "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+         "ROOT looks for $y = 0$"
         ]
        ],
-       "y": "A parabola folds onto itself along its axis, so each point has a partner straight across."
+       "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
       },
       {
-       "k": "$y(25) = 5 \\times (-5) = -25$, inside $-30$ to $20$."
+       "k": "At $x = 5$ and $x = -2$ the new expression is $0$."
       }
      ],
      "marks": 1
@@ -4216,42 +4738,34 @@ window.UNITS.u3={
       {
        "label": "a",
        "marks": 2,
-       "text": "Give a suitable viewing window that shows the whole hill of the graph.",
+       "text": "Find the profit at a price of $40$ dollars and at a price of $80$ dollars.",
        "sol": [
         {
-         "p": "Find where the profit is zero and how high it gets, then surround those points."
+         "p": "Each price goes into the same rule."
         },
         {
-         "w": "$x$ from $0$ to $120$",
-         "r": "Both break-even prices lie inside this range.",
+         "w": "$P(40) = -0.8(1600) + 96(40) - 1500 = 1060$",
+         "r": "Substitute $p = 40$.",
          "m": "A1",
          "rules": [
           [
-           "Zeros of a function",
-           "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
-           "the roots are near $18$ and $102$"
+           "Function notation",
+           "$f(a)$ is the output when the input is $a$",
+           "$P(40)$"
           ]
          ],
-         "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
+         "y": "The brackets name what goes into the rule."
         },
         {
-         "w": "$y$ from $-200$ to $1600$",
-         "r": "The top of the hill is near $1400$.",
-         "m": "A1",
-         "rules": [
-          [
-           "Vertex of a parabola",
-           "opens upward: the vertex is the lowest point; opens downward: the highest",
-           "$a < 0$, so there is one highest point"
-          ]
-         ],
-         "y": "A parabola turns only once, and it turns at its vertex."
+         "w": "$P(80) = -0.8(6400) + 96(80) - 1500 = 1060$",
+         "r": "Substitute $p = 80$.",
+         "m": "A1"
         },
         {
-         "k": "Every key point of the graph falls inside these limits."
+         "k": "The two prices are $20$ each side of $60$, so a parabola gives them the same profit."
         }
        ],
-       "ans": "For example $0 \\le x \\le 120$ and $-200 \\le y \\le 1600$"
+       "ans": "$\\$1060$ at both prices"
       },
       {
        "label": "b",
@@ -6590,6 +7104,118 @@ window.UNITS.u3={
    "calc": false
   },
   {
+   "id": "u3-a-s-m11",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "The system $3x - 2y = 6$ and $9x - 6y = k$ has infinitely many solutions. What is $k$?",
+   "opts": [
+    {
+     "t": "Any number except $18$",
+     "fb": "Those systems have parallel lines.",
+     "ok": false,
+     "y": "Gave the values that leave no solution."
+    },
+    {
+     "t": "$18$",
+     "fb": "The second equation is then three times the first.",
+     "ok": true
+    },
+    {
+     "t": "$6$",
+     "fb": "The left side has been multiplied, so the right side must be too.",
+     "ok": false,
+     "y": "Copied the constant without scaling it."
+    },
+    {
+     "t": "$2$",
+     "fb": "Compare which way the second equation was scaled.",
+     "ok": false,
+     "y": "Divided the constant instead of multiplying."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The two equations must be the same line, so find the multiplier."
+    },
+    {
+     "w": "$3(3x - 2y) = 3(6)$, so $9x - 6y = 18$",
+     "r": "Multiply the first equation by $3$.",
+     "rules": [
+      [
+       "Number of solutions of a system",
+       "different slopes: one; same slope, different intercepts: none; same line: infinitely many",
+       "the same line"
+      ]
+     ],
+     "y": "Each solution is a point that the two lines share."
+    },
+    {
+     "k": "Both lines cross the $y$-axis at $-3$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "u3-a-s-m12",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "Which point is **not** on the graph of $y = (x + 2)(x - 4)$?",
+   "opts": [
+    {
+     "t": "$(0, -8)$",
+     "fb": "Substitute $x = 0$.",
+     "ok": false,
+     "y": "Did not check the $y$-intercept."
+    },
+    {
+     "t": "$(2, 0)$",
+     "fb": "At $x = 2$ the value is $-8$.",
+     "ok": true
+    },
+    {
+     "t": "$(1, -9)$",
+     "fb": "Substitute $x = 1$.",
+     "ok": false,
+     "y": "Did not recognize the vertex."
+    },
+    {
+     "t": "$(4, 0)$",
+     "fb": "Which bracket is zero here?",
+     "ok": false,
+     "y": "Read the intercept with the wrong sign."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Put each $x$-value into the equation."
+    },
+    {
+     "w": "$(2 + 2)(2 - 4) = -8$, not $0$",
+     "r": "Test the point.",
+     "rules": [
+      [
+       "Intercept form",
+       "$y = a(x - p)(x - q)$ has $x$-intercepts $p$ and $q$",
+       "$p = -2$, $q = 4$"
+      ]
+     ],
+     "y": "Each factor is $0$ at one of these values, so the whole product is $0$ there."
+    },
+    {
+     "k": "The intercepts are $-2$ and $4$, so $2$ is not one."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    15
+   ],
+   "calc": false
+  },
+  {
    "id": "u3-a-s-f1",
    "type": "frq",
    "level": "On-level",
@@ -7740,6 +8366,97 @@ window.UNITS.u3={
    "calc": false
   },
   {
+   "id": "u3-a-s-f19",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Sketch from factors",
+   "stem": "Let $k(x) = -(x - 2)(x - 6)$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the $x$-intercepts, the $y$-intercept and the vertex.",
+     "sol": [
+      {
+       "p": "The factors give the intercepts, and the vertex lies halfway between them."
+      },
+      {
+       "w": "$(2, 0)$ and $(6, 0)$",
+       "r": "Set each factor to zero.",
+       "m": "A1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$x - 2 = 0$ or $x - 6 = 0$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "w": "$k(0) = -12$, so $(0, -12)$",
+       "r": "Substitute $x = 0$.",
+       "m": "A1"
+      },
+      {
+       "w": "Vertex: $k(4) = 4$, so $(4, 4)$",
+       "r": "Average the intercepts and substitute.",
+       "m": "A1",
+       "rules": [
+        [
+         "Symmetry of a parabola",
+         "points at the same height are equally far from the axis, so the axis is $x = \\dfrac{p + q}{2}$",
+         "$p = 2$, $q = 6$"
+        ]
+       ],
+       "y": "A parabola folds onto itself along its axis, so each point has a partner straight across."
+      },
+      {
+       "k": "The values at $x = 3$ and $x = 5$ are both $3$."
+      }
+     ],
+     "ans": "$(2, 0)$, $(6, 0)$, $(0, -12)$; vertex $(4, 4)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Draw the graph of $k$.\n\n[[plot -1 9 -14 7 | grid | step 1 2]]",
+     "sol": [
+      {
+       "p": "Plot the points found, and let the negative sign set which way the curve opens."
+      },
+      {
+       "w": "Plot $(2, 0)$, $(6, 0)$, $(4, 4)$ and $(0, -12)$",
+       "r": "Mark the key points.",
+       "m": "M1"
+      },
+      {
+       "w": "[[plot -1 9 -14 7 | grid | fn -(x-2)(x-6) | pt 2,0 nw 2 | pt 6,0 ne 6 | pt 4,4 n (4, 4) | pt 0,-12 e (0, −12) | step 1 2]]",
+       "r": "Draw a smooth curve that opens downward.",
+       "m": "A1",
+       "rules": [
+        [
+         "Which way a parabola opens",
+         "$y = ax^2 + \\cdots$: $a > 0$ opens upward, $a < 0$ opens downward",
+         "$a = -1$"
+        ]
+       ],
+       "y": "Far from the axis the $x^2$ term outweighs the others, so its sign sets the direction of both ends."
+      },
+      {
+       "k": "The point $(8, -12)$ mirrors $(0, -12)$."
+      }
+     ],
+     "ans": "A downward parabola with vertex $(4, 4)$ through $(2, 0)$ and $(6, 0)$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    15
+   ],
+   "calc": false
+  },
+  {
    "id": "u3-a-s-f15",
    "type": "frq",
    "level": "Multistage",
@@ -8799,6 +9516,118 @@ window.UNITS.u3={
    "marks": 1,
    "pages": [
     14
+   ],
+   "calc": false
+  },
+  {
+   "id": "u3-b-s-m11",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "How many solutions does the system $x + 2y = 5$ and $2x + 4y = 7$ have?",
+   "opts": [
+    {
+     "t": "Infinitely many",
+     "fb": "Double the first equation and compare the right sides.",
+     "ok": false,
+     "y": "Compared only the left sides."
+    },
+    {
+     "t": "None",
+     "fb": "The left side doubles but the right side does not.",
+     "ok": true
+    },
+    {
+     "t": "Two",
+     "fb": "Two straight lines cannot cross twice.",
+     "ok": false,
+     "y": "Counted the equations as solutions."
+    },
+    {
+     "t": "One",
+     "fb": "Compare the two slopes.",
+     "ok": false,
+     "y": "Assumed two different-looking equations always cross."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Compare the two lines after making the left sides match."
+    },
+    {
+     "w": "$2x + 4y = 10$ and $2x + 4y = 7$",
+     "r": "Double the first equation.",
+     "rules": [
+      [
+       "Number of solutions of a system",
+       "different slopes: one; same slope, different intercepts: none; same line: infinitely many",
+       "the same slope, different intercepts"
+      ]
+     ],
+     "y": "Each solution is a point that the two lines share."
+    },
+    {
+     "k": "Subtracting the two equations gives $3 = 0$, which is false."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "u3-b-s-m12",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "Which equation matches the graph shown?\n\n[[plot -6 4 -6 5 | grid | fn (x+1)^2-4 | pt -1,-4 s (−1, −4) | pt -3,0 sw −3 | pt 1,0 se 1]]",
+   "opts": [
+    {
+     "t": "$y = -(x + 1)^2 - 4$",
+     "fb": "Look at which way it opens.",
+     "ok": false,
+     "y": "Added a reflection that is not there."
+    },
+    {
+     "t": "$y = (x + 1)^2 + 4$",
+     "fb": "Is the lowest point above or below the axis?",
+     "ok": false,
+     "y": "Gave the vertex the wrong sign up and down."
+    },
+    {
+     "t": "$y = (x + 1)^2 - 4$",
+     "fb": "The vertex is $(-1, -4)$ and it opens upward.",
+     "ok": true
+    },
+    {
+     "t": "$y = (x - 1)^2 - 4$",
+     "fb": "Find the $x$ that makes the bracket zero.",
+     "ok": false,
+     "y": "Gave the vertex the wrong sign across."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Read the vertex and the direction from the graph."
+    },
+    {
+     "w": "Vertex $(-1, -4)$, opens upward",
+     "r": "Read the graph.",
+     "rules": [
+      [
+       "Vertex form",
+       "$y = a(x - h)^2 + k$, with vertex $(h, k)$",
+       "$h = -1$, $k = -4$"
+      ]
+     ],
+     "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
+    },
+    {
+     "k": "The graph crosses the axis at $1$, and the equation gives $0$ there."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    15
    ],
    "calc": false
   },
@@ -9961,6 +10790,97 @@ window.UNITS.u3={
    "marks": 4,
    "pages": [
     14
+   ],
+   "calc": false
+  },
+  {
+   "id": "u3-b-s-f19",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A wide parabola",
+   "stem": "Let $p(x) = \\dfrac{1}{2}(x - 2)^2 - 8$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the vertex, the $y$-intercept and the $x$-intercepts.",
+     "sol": [
+      {
+       "p": "The form shows the vertex. Zero inputs and zero outputs give the intercepts."
+      },
+      {
+       "w": "Vertex $(2, -8)$",
+       "r": "Read it from the equation.",
+       "m": "A1",
+       "rules": [
+        [
+         "Vertex form",
+         "$y = a(x - h)^2 + k$, with vertex $(h, k)$",
+         "$a = \\tfrac12$, $h = 2$, $k = -8$"
+        ]
+       ],
+       "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
+      },
+      {
+       "w": "$p(0) = -6$, so $(0, -6)$",
+       "r": "Substitute $x = 0$.",
+       "m": "A1"
+      },
+      {
+       "w": "$(x - 2)^2 = 16$, so $x = 6$ or $x = -2$",
+       "r": "Set $p(x) = 0$ and take square roots.",
+       "m": "A1",
+       "rules": [
+        [
+         "Solving with even powers",
+         "if $x^n = k$, $n$ is even and $k > 0$, then $x = \\pm\\sqrt[n]{k}$",
+         "$(x - 2)^2 = 16$"
+        ]
+       ],
+       "y": "An even power removes the sign, so a positive and a negative number both give $k$."
+      },
+      {
+       "k": "The intercepts are each $4$ from the axis $x = 2$."
+      }
+     ],
+     "ans": "Vertex $(2, -8)$; $(0, -6)$; $(-2, 0)$ and $(6, 0)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Draw the graph of $p$.\n\n[[plot -5 9 -10 5 | grid | step 1 2]]",
+     "sol": [
+      {
+       "p": "Plot the four points and join them with a wide, smooth curve."
+      },
+      {
+       "w": "Plot $(2, -8)$, $(0, -6)$, $(-2, 0)$ and $(6, 0)$",
+       "r": "Mark the key points.",
+       "m": "M1"
+      },
+      {
+       "w": "[[plot -5 9 -10 5 | grid | fn 0.5(x-2)^2-8 | pt 2,-8 s (2, −8) | pt -2,0 sw −2 | pt 6,0 se 6 | pt 0,-6 w (0, −6) | step 1 2]]",
+       "r": "Draw the curve through them.",
+       "m": "A1",
+       "rules": [
+        [
+         "Which way a parabola opens",
+         "$y = ax^2 + \\cdots$: $a > 0$ opens upward, $a < 0$ opens downward",
+         "$a = \\tfrac12$"
+        ]
+       ],
+       "y": "Far from the axis the $x^2$ term outweighs the others, so its sign sets the direction of both ends."
+      },
+      {
+       "k": "Halfway between $x = 0$ and $x = 4$ is the axis, so both have height $-6$."
+      }
+     ],
+     "ans": "An upward parabola with vertex $(2, -8)$ through $(-2, 0)$, $(0, -6)$ and $(6, 0)$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    15
    ],
    "calc": false
   },

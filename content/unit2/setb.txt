@@ -516,3 +516,32 @@ A lamp shines down into a lake. At a depth of $d$ meters its brightness is $B = 
 ~check At $10$ m the first lamp has halved twice, to $160$, and the second has doubled twice, to $160$.
 = $10$ m
 ?? R(640,4)==40*4
+
+@@mcq 17 | First step
+For which fraction do you need a **conjugate** to rationalize the denominator?
+* $\dfrac{5}{4 + \sqrt{7}}$ :: Its bottom has two terms, one of them a root.
+- $\dfrac{5}{\sqrt{7}}$ :: Multiplying by the same root clears it. ::: Thought any root below needs a conjugate.
+- $\dfrac{5}{4\sqrt{7}}$ :: The $4$ multiplies the root, so this is one term. ::: Counted a product as two terms.
+- $\dfrac{\sqrt{7}}{5}$ :: Look at where the root is. ::: Rationalized a root that is in the numerator.
+~plan A conjugate is needed only when the denominator adds or subtracts a root.
+>> Only $4 + \sqrt{7}$ has two terms with a root || Count the terms below.
+~rule Rationalizing with a conjugate | $p = 4$, $q = \sqrt{7}$
+~check The product $(4 + \sqrt{7})(4 - \sqrt{7}) = 9$ has no root.
+@@frq 17 | On-level | An equation with a root
+(a) [3] Solve $(2 - \sqrt{3})x = 5$. Write $x$ with no root in a denominator.
+~plan Dividing by the bracket puts a two-term expression below, which then has to be cleared.
+>> $x = \dfrac{5}{2 - \sqrt{3}}$ || Divide both sides by the bracket. || M1
+>> $\dfrac{5(2 + \sqrt{3})}{4 - 3}$ || Multiply top and bottom by $2 + \sqrt{3}$. || M1
+~rule Rationalizing with a conjugate | $p = 2$, $q = \sqrt{3}$
+>> $x = 10 + 5\sqrt{3}$ || Expand the bracket. || A1
+~check Multiplying out, $(2 - \sqrt{3})(10 + 5\sqrt{3}) = 20 - 15 = 5$.
+= $x = 10 + 5\sqrt{3}$
+?? expand((2-sqrt(3))*(10+5*sqrt(3)))==5
+(b) [2] Show that $\dfrac{1}{2 - \sqrt{3}} - \sqrt{3} = 2$.
+~plan Rationalize the fraction first, so the roots can be combined.
+>> $\dfrac{1}{2 - \sqrt{3}} = 2 + \sqrt{3}$ || Multiply by the conjugate over itself. || M1
+~rule Rationalizing with a conjugate | $p = 2$, $q = \sqrt{3}$
+>> $2 + \sqrt{3} - \sqrt{3} = 2$ || Subtract $\sqrt{3}$. || A1
+~check As decimals, $\dfrac{1}{0.268} - 1.732$ is about $2$.
+= $2$, as required
+?? simplify(1/(2-sqrt(3))-sqrt(3))==2
