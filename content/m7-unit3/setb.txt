@@ -1,0 +1,228 @@
+@@mcq 1 | Evaluate
+Which value of $p$ makes $2p^2 - p$ equal to $10$?
+* $p = -2$ :: $2(4) - (-2) = 10$.
+- $p = 2$ :: That gives $6$. ::: Forgot that subtracting a negative adds.
+- $p = 5$ :: That gives $45$. ::: Took the equation as $2p = 10$.
+- $p = -5$ :: That gives $55$. ::: Divided $10$ by $2$ and changed the sign.
+~plan Test each value, using brackets around negatives.
+>> $2(-2)^2 - (-2) = 8 + 2 = 10$ || Substitute $p = -2$.
+~rule Order of operations | power first, then the products
+~check The positive choice $p = 2$ gives only six.
+?? 2*4+2==10
+@@mcq 2 | Missing expression
+$(9q + 2) - \square = 4q - 6$. What goes in the box?
+* $5q + 8$ :: $(9q + 2) - (4q - 6)$.
+- $5q - 4$ :: Subtract $-6$ by adding $6$. ::: Added $2$ and $-6$.
+- $13q - 4$ :: The box is the difference. ::: Added the two expressions.
+- $5q - 8$ :: $2 - (-6)$ is $8$. ::: Subtracted in the wrong order.
+~plan The box is what you take away to get from the first to the last.
+>> $9q + 2 - 4q + 6 = 5q + 8$ || Subtract the result from the starting expression.
+~rule Like terms | $9q$ and $-4q$
+~check Taking $5q + 8$ from $9q + 2$ leaves $4q - 6$.
+?? (9*3+2)-(5*3+8)==4*3-6
+@@mcq 3 | Negative factor
+Which is equal to $-10w - 35$?
+* $-5(2w + 7)$ :: $-5 \times 2w = -10w$ and $-5 \times 7 = -35$.
+- $-5(2w - 7)$ :: That gives $+35$. ::: Kept the minus sign inside the bracket.
+- $5(2w + 7)$ :: That is positive. ::: Took out a positive factor and lost the signs.
+- $-10(w + 35)$ :: $35$ is not divided. ::: Divided only the first term.
+~plan A negative factor changes the sign of each term inside.
+>> $-10w - 35 = -5(2w + 7)$ || Divide each term by $-5$.
+~rule Signs in a quotient | both negative
+~check Expanding the answer gives two negative terms.
+?? -5*(2*2+7)==-10*2-35
+@@mcq 4 | Fractions
+What is the solution of $u + \dfrac35 = -\dfrac{1}{10}$?
+* $u = -\dfrac{7}{10}$ :: $-\dfrac{1}{10} - \dfrac{6}{10}$.
+- $u = \dfrac12$ :: Subtract $\dfrac35$, do not add it. ::: Added $\dfrac35$ to both sides.
+- $u = -\dfrac{4}{15}$ :: Use a common denominator. ::: Subtracted tops and bottoms.
+- $u = \dfrac{7}{10}$ :: Both amounts are to the left. ::: Lost the sign.
+~plan Take $\dfrac35$ away from both sides, working in tenths.
+>> $u = -\dfrac{1}{10} - \dfrac{6}{10} = -\dfrac{7}{10}$ || Subtract $\dfrac35$ from both sides.
+~rule Balancing an equation | subtract $\dfrac35$
+~check Adding three fifths returns minus one tenth.
+?? -R(7,10)+R(3,5)==-R(1,10)
+@@mcq 5 | Which equation
+Which equation has the solution $x = -4$?
+* $7 - 3x = 19$ :: $7 + 12 = 19$.
+- $3x + 7 = 19$ :: That needs $x = 4$. ::: Forgot the sign of $-4$.
+- $\dfrac{x}{2} - 2 = 0$ :: That needs $x = 4$. ::: Missed a negative sign.
+- $2(x - 1) = 6$ :: That needs $x = 4$. ::: Used $x = 4$ to check.
+~plan Put $-4$ into each equation and see which holds.
+>> $7 - 3(-4) = 19$ || Substitute $x = -4$.
+~rule Solution of an equation
+~check Subtracting three negative fours adds twelve.
+?? 7-3*-4==19
+@@mcq 6 | Sentence
+Twenty is eight less than a quarter of a number. Which equation says this?
+* $\dfrac{n}{4} - 8 = 20$ :: A quarter of the number, take away eight.
+- $8 - \dfrac{n}{4} = 20$ :: "Less than" takes eight from the quarter. ::: Reversed the subtraction.
+- $\dfrac{n - 8}{4} = 20$ :: Only the number is divided. ::: Subtracted before dividing.
+- $4n - 8 = 20$ :: A quarter means divide. ::: Multiplied by four.
+~plan Write "a quarter of a number", then take eight from it.
+>> $\dfrac{n}{4} - 8 = 20$ || Translate the sentence.
+~skip rule: this translates words
+~check The number $112$ works: $28 - 8 = 20$.
+?? R(112,4)-8==20
+@@frq 1 | On-level | Is it equal?
+Ada writes $2(5r - 4) - 3r$ and $7r - 4$.
+
+(a) [3] Are they equal for every $r$? Show your work.
+~plan Simplify the first one and compare term by term.
+>> $10r - 8 - 3r$ || Expand the bracket. || M1
+~rule Distributive property | $2(5r - 4)$
+>> $7r - 8$ || Combine the $r$ terms. || A1
+>> No, the constants differ || Compare with $7r - 4$. || R1
+~check At $r = 0$ they give $-8$ and $-4$.
+= No
+?? 2*(5*3-4)-3*3==7*3-8
+(b) [1] What number added to $7r - 8$ gives $7r - 4$?
+~plan Only the constants differ.
+>> $4$ || Find the gap between $-8$ and $-4$. || A1
+~skip rule: this step is plain arithmetic
+~check Adding four moves minus eight to minus four.
+= $4$
+?? 7*5-8+4==7*5-4
+@@frq 2 | On-level | A trip
+A car goes $5y - 3$ km on Monday and $8y + 10$ km on Tuesday.
+
+(a) [2] Write the total distance.
+~plan Add the two expressions.
+>> $(5y - 3) + (8y + 10)$ || Write the sum. || M1
+>> $13y + 7$ || Combine like terms. || A1
+~rule Like terms | $5y$ and $8y$
+~check With $y = 2$ the days are $7$ and $26$, a total of $33$.
+= $13y + 7$
+?? (5*4-3)+(8*4+10)==13*4+7
+(b) [2] How much farther did it go on Tuesday?
+~plan Tuesday take Monday.
+>> $8y + 10 - 5y + 3$ || Change the signs of Monday's terms. || M1
+>> $3y + 13$ || Combine the terms that are alike. || A1
+~rule Subtracting a number | each term of $5y - 3$
+~check When $y = 5$, Tuesday is $50$ and Monday $22$, a gap of $28$.
+= $3y + 13$
+?? (8*5+10)-(5*5-3)==3*5+13
+@@frq 3 | On-level | Two parts
+(a) [2] Factor $\dfrac14 s + 3$ using $\dfrac14$.
+~plan Divide each term by a quarter.
+>> $\dfrac14 s + 3 = \dfrac14 (s + 12)$ || Divide $3$ by $\dfrac14$. || M1
+~rule Dividing fractions | $3 \div \dfrac14$
+>> $\dfrac14 (s + 12)$ || Write the factored form. || A1
+~check A quarter of twelve is three.
+= $\dfrac14 (s + 12)$
+?? R(1,4)*(8+12)==R(1,4)*8+3
+(b) [2] A square's area is $\dfrac14 s + 3$ m² when $s = 24$. Find the side.
+~plan Evaluate, then find the number that squares to it.
+>> $\dfrac14 (36) = 9$ || Put $s = 24$ into the factored form. || M1
+>> $3$ m || Take the side that squares to $9$. || A1
+~skip rule: this step is plain arithmetic
+~check A $3$ m square has area $9$ m².
+= $3$ m
+?? R(1,4)*24+3==9
+@@frq 4 | On-level | Water used
+After $\dfrac{3}{8}$ of a tank is used, $45$ liters are left.
+
+(a) [3] Write and solve an equation for the full capacity $c$.
+~plan What is left is $\dfrac58$ of the tank.
+>> $\dfrac58 c = 45$ || Write the remaining share as an equation. || M1
+>> $c = 45 \times \dfrac85$ || Multiply by the reciprocal. || M1
+~rule Reciprocal | of $\dfrac58$
+>> $c = 72$ liters || Work it out. || A1
+~check Five eighths of $72$ is $45$.
+= $72$ liters
+?? R(5,8)*72==45
+(b) [1] How much was used?
+~plan Take what is left from the whole.
+>> $27$ liters || Subtract $45$ from $72$. || A1
+~skip rule: this step is plain arithmetic
+~check It is $\dfrac38$ of $72$.
+= $27$ liters
+?? 72-45==27
+@@frq 5 | On-level | A shared dinner
+Four friends split a bill after a $\$6$ discount. Each pays $\$14.50$.
+
+(a) [3] Write and solve an equation for the bill $b$ before the discount.
+~plan The discount comes off first, then the rest is shared.
+>> $\dfrac{b - 6}{4} = 14.5$ || Write the payment of one friend. || M1
+>> $b - 6 = 58$ || Multiply both sides by $4$. || M1
+~rule Multiplying both sides | $c = 4$
+>> $b = 64$ || Add $6$. || A1
+~rule Balancing an equation | add $6$
+~check Sixty-four less six is $58$, and a quarter of that is $14.50$.
+= $\$64$
+?? (64-6)/4==14.5
+(b) [1] What fraction of the original bill did the discount take?
+~plan Compare the discount with the bill.
+>> $\dfrac{3}{32}$ || Write $\dfrac{6}{64}$ in lowest terms. || A1
+~skip rule: this step is plain arithmetic
+~check Six dollars is just under a tenth of sixty-four.
+= $\dfrac{3}{32}$
+?? R(6,64)==R(3,32)
+@@frq 6 | On-level | Books on shelves
+A shelf holds $12$ books fewer than twice the number on a second shelf. Together they hold $60$.
+
+(a) [3] Write and solve an equation for the number on the second shelf.
+~plan Name the second shelf $n$ and write the first shelf from it.
+>> $n + (2n - 12) = 60$ || Let $n$ be the second shelf and add both shelves. || M1
+>> $3n - 12 = 60$ || Combine like terms. || M1
+~rule Like terms | $n$ and $2n$
+>> $n = 24$ || Add $12$, then divide by $3$. || A1
+~check Shelves of $36$ and $24$ total $60$.
+= $24$ books
+?? 24+(2*24-12)==60
+(b) [2] How many books must move to make the shelves equal?
+~plan Half of the difference moves from the fuller shelf.
+>> $36 - 24 = 12$ || Find the difference. || M1
+>> $6$ books || Move half of it. || A1
+~skip rule: this step is plain arithmetic
+~check After moving six, both shelves hold thirty.
+= $6$ books
+?? 36-6==24+6
+@@frq 1,2,3 | Multistage | A number machine
+A machine takes $x$, doubles it, subtracts $4$ and then adds the original number.
+
+(a) [2] Write the output in simplest form.
+~plan Track what happens to $x$ step by step.
+>> $(2x - 4) + x$ || Write each step. || M1
+>> $3x - 4$ || Combine like terms. || A1
+~rule Like terms | $2x$ and $x$
+~check Put in $5$: $10 - 4 + 5 = 11$, and $15 - 4 = 11$.
+= $3x - 4$
+?? (2*5-4)+5==3*5-4
+(b) [2] A second machine outputs $3x + 8$. How much more is it than the first?
+~plan Subtract the first output from the second.
+>> $(3x + 8) - (3x - 4)$ || Write the difference. || M1
+~rule Subtracting a number | each term of $3x - 4$
+>> $12$ || The $x$ terms cancel. || A1
+~check At any input the gap stays twelve, such as at zero: $8 - (-4)$.
+= $12$
+?? (3*9+8)-(3*9-4)==12
+(c) [3] The second output can be written as a factor times a bracket when $x$ is replaced by $2y - \dfrac83$. Show that it equals $6y$.
+~plan Substitute the expression for $x$ and simplify.
+>> $3\left(2y - \dfrac83\right) + 8$ || Replace $x$ with the expression. || M1
+>> $6y - 8 + 8$ || Expand the bracket. || M1
+~rule Distributive property | $3\left(2y - \dfrac83\right)$
+>> $6y$ || The constants cancel. || A1
+~check With $y = 1$ the input is $-\dfrac23$ and the output is $6$.
+= $6y$
+?? 3*(2*5-R(8,3))+8==6*5
+@@frq 4,5 | Multistage | Saving for a bike
+A bike costs $\$180$. Tom has $\$36$ and saves $\$12$ a week.
+
+(a) [2] Write and solve an equation for the number of weeks $w$.
+~plan Savings plus weekly amounts reach the price.
+>> $36 + 12w = 180$ || Write the equation. || M1
+>> $w = 12$ || Subtract $36$ and divide by $12$. || A1
+~rule Balancing an equation | subtract $36$
+~check Twelve weeks bring $144$, which with $36$ makes $180$.
+= $12$ weeks
+?? 36+12*12==180
+(b) [3] The shop takes $\dfrac{1}{6}$ off the price. How many weeks now?
+~plan Find the new price first, then solve again.
+>> $\dfrac56 \times 180 = 150$ || Find the sale price. || M1
+~rule Multiplying fractions | $\dfrac56$ of $180$
+>> $12w = 114$ || Subtract what Tom has. || M1
+>> $w = 9.5$, so $10$ weeks || Round up to a whole week. || A1
+~check After nine weeks he has $144$, still short of $150$.
+= $10$ weeks
+?? (150-36)/12==9.5

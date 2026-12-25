@@ -44,6 +44,8 @@ UNITS = {
     "f11": ("m8a-unit11", 11, "Rational Equations and Functions"),
     # Grade 7 (g): practice for students entering Math 8; both Math 8 entry courses share these units.
     "g1": ("m7-unit1", 1, "Integers"),
+    "g2": ("m7-unit2", 2, "Rational Numbers"),
+    "g3": ("m7-unit3", 3, "Expressions and Equations"),
     "t1": ("m10r-unit1", 1, "Polynomial Functions"),
     "t2": ("m10r-unit2", 2, "Rational Exponents and Radical Functions"),
     "t3": ("m10r-unit3", 3, "Rational Functions"),

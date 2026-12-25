@@ -1,0 +1,244 @@
+@@mcq 1 | Coefficient
+In $8 - 5y + y^2$, what is the coefficient of $y$?
+* $-5$ :: The sign belongs to the term $-5y$.
+- $5$ :: The minus sign is part of the term. ::: Left out the sign.
+- $8$ :: That is the constant. ::: Chose the number with no letter.
+- $1$ :: That belongs to $y^2$. ::: Read the coefficient of the square term.
+~plan Find the term that has $y$ to the first power, with the sign in front of it.
+>> $8 + (-5y) + y^2$ || Write the expression as a sum of terms.
+~rule Subtracting a number | $8 - 5y = 8 + (-5y)$
+~check At $y = 1$ the $-5y$ term takes five away.
+?? 8-5+1==4
+@@mcq 2 | Subtracting
+What is $(3n - 8) - (-4n + 1)$?
+* $7n - 9$ :: $3n + 4n - 8 - 1$.
+- $-n - 7$ :: Both signs in the bracket change. ::: Added $-4n$ instead of subtracting it.
+- $7n - 7$ :: The $1$ is subtracted. ::: Changed only the first sign.
+- $-n - 9$ :: Taking away $-4n$ adds $4n$. ::: Kept $-4n$ but changed the $1$.
+~plan Change every sign in the second bracket, then combine.
+>> $3n - 8 + 4n - 1 = 7n - 9$ || Add the opposite of each term.
+~rule Like terms | $3n$ and $4n$
+~check With $n = 1$, the original is $-5 - (-3) = -2$, as is $7 - 9$.
+?? (3*2-8)-(-4*2+1)==7*2-9
+@@mcq 3 | Factor
+Which is $14c - 21d$ factored using the greatest common factor?
+* $7(2c - 3d)$ :: $7$ divides $14$ and $21$.
+- $7(2c - 21d)$ :: Both terms are divided by $7$. ::: Divided only the first term.
+- $14c(1 - 7d)$ :: $c$ is not in the second term. ::: Took out a letter that is not shared.
+- $3(c - 7d)$ :: $3$ does not divide $14$. ::: Chose a factor of one coefficient only.
+~plan Find the greatest number that divides both coefficients; no letter is shared.
+>> $14c - 21d = 7(2c - 3d)$ || Divide each term by $7$.
+~rule Greatest common factor | of $14$ and $21$
+~check Expanding returns the two original terms.
+?? 7*(2*5-3*2)==14*5-21*2
+@@mcq 4 | Decimals
+What is the solution of $2.5x = -15$?
+* $x = -6$ :: $-15 \div 2.5 = -6$.
+- $x = -37.5$ :: Undo multiplying by dividing. ::: Multiplied by $2.5$.
+- $x = 6$ :: Unlike signs give a negative quotient. ::: Dropped the sign.
+- $x = -17.5$ :: $2.5$ multiplies $x$. ::: Subtracted $2.5$.
+~plan $x$ is multiplied by $2.5$, so divide both sides by it.
+>> $x = \dfrac{-15}{2.5} = -6$ || Divide both sides by $2.5$.
+~rule Multiplying both sides | divide by $2.5$
+~check Six lots of $2.5$ make $15$, and the sign is negative.
+?? 2.5*-6==-15
+@@mcq 5 | Two steps
+What is the solution of $\dfrac{m + 9}{2} = -4$?
+* $m = -17$ :: $m + 9 = -8$.
+- $m = -1$ :: Undo the division first. ::: Subtracted $9$ before multiplying by $2$.
+- $m = 1$ :: The product $2 \times (-4)$ is negative. ::: Lost the sign of $-4$.
+- $m = -26$ :: Multiply by $2$, then subtract $9$. ::: Multiplied by $9$ instead.
+~plan The whole of $m + 9$ is halved, so double both sides before anything else.
+>> $m + 9 = -8$ || Multiply both sides by $2$.
+~rule Multiplying both sides | $c = 2$
+>> $m = -17$ || Subtract $9$ from both sides.
+~rule Balancing an equation | subtract $9$
+~check Half of $-8$ is $-4$.
+?? (-17+9)/2==-4
+@@mcq 6 | Translate
+Five times a number, increased by $12$, is $-3$. What is the number?
+* $-3$ :: $5n + 12 = -3$ gives $n = -3$.
+- $3$ :: $5n = -15$. ::: Lost the sign when dividing.
+- $-\dfrac{9}{5}$ :: Subtract $12$ before dividing. ::: Moved $12$ the wrong way.
+- $-15$ :: Divide by $5$ too. ::: Stopped after subtracting.
+~plan Write the sentence as an equation, then undo two operations.
+>> $5n + 12 = -3$ || Translate the words.
+>> $n = -3$ || Subtract $12$, then divide by $5$.
+~rule Balancing an equation | subtract $12$
+~check Five times minus three is minus fifteen, and adding twelve gives minus three.
+?? 5*-3+12==-3
+@@frq 1 | On-level | Area of a frame
+An expression for a frame's area is $12x + 7 - 4x - 2x + 3$.
+
+(a) [2] Simplify it.
+~plan Group the $x$ terms and the numbers.
+>> $(12x - 4x - 2x) + (7 + 3)$ || Put like terms together. || M1
+>> $6x + 10$ || Combine each group. || A1
+~rule Like terms | the three $x$ terms
+~check At $x = 1$ the original is $16$, which matches $6 + 10$.
+= $6x + 10$
+?? 12*2+7-4*2-2*2+3==6*2+10
+(b) [2] Find the area when $x = 1.5$ m.
+~plan Use the short form.
+>> $6(1.5) + 10$ || Substitute $x = 1.5$. || M1
+>> $19$ m² || Multiply and add. || A1
+~skip rule: this is substitution
+~check The first form gives $18 + 7 - 6 - 3 + 3 = 19$ as well.
+= $19$ m²
+?? 6*1.5+10==19
+@@frq 2 | On-level | Money in two jars
+Jar A holds $4x + 7$ coins and jar B holds $x + 15$ coins.
+
+(a) [2] Write an expression for the number of coins in both jars.
+~plan Both amounts are added.
+>> $(4x + 7) + (x + 15)$ || Add the two expressions. || M1
+>> $5x + 22$ || Combine like terms. || A1
+~rule Like terms | $4x$ and $1x$
+~check If $x = 2$, the jars hold $15$ and $17$, and $32 = 5(2) + 22$.
+= $5x + 22$
+?? (4*3+7)+(3+15)==5*3+22
+(b) [2] Write an expression for how many more coins jar A holds than jar B.
+~plan Take jar B away from jar A.
+>> $4x + 7 - x - 15$ || Subtract every term of jar B. || M1
+>> $3x - 8$ || Combine like terms. || A1
+~rule Subtracting a number | each term of $x + 15$
+~check When $x = 10$, A has $47$ and B has $25$, a gap of $22$.
+= $3x - 8$
+?? (4*10+7)-(10+15)==3*10-8
+@@frq 3 | On-level | Rows of chairs
+There are $36a + 24$ chairs set out in $12$ equal rows.
+
+(a) [2] Write the number of chairs in each row.
+~plan Equal rows mean that $12$ is a factor of the total.
+>> $36a + 24 = 12(3a + 2)$ || Factor out $12$. || M1
+~rule Greatest common factor | of $36$ and $24$
+>> $3a + 2$ || Read the bracket. || A1
+~check Twelve rows of $3a + 2$ give back every chair.
+= $3a + 2$
+?? 12*(3*4+2)==36*4+24
+(b) [2] Find the number of rows and chairs per row if each row holds $3a + 2 = 20$.
+~plan Solve for $a$ to find the total.
+>> $a = 6$ || Subtract $2$ from both sides and divide by $3$. || M1
+>> $12$ rows of $20$, $240$ chairs || Find the total. || A1
+~rule Balancing an equation | subtract $2$
+~check The expression $36(6) + 24$ is $240$.
+= $12$ rows of $20$
+?? 36*6+24==240
+@@frq 4 | On-level | Changing temperature
+The temperature falls $6.5^\circ$C to reach $-2^\circ$C.
+
+(a) [3] Write and solve an equation for the starting temperature $t$.
+~plan The start minus the fall equals the end.
+>> $t - 6.5 = -2$ || Write the change as an equation. || M1
+>> $t = -2 + 6.5$ || Add $6.5$ to both sides. || M1
+~rule Balancing an equation | add $6.5$
+>> $t = 4.5^\circ$C || Work out the sum. || A1
+~check Falling $6.5$ from $4.5$ crosses zero and ends two below.
+= $4.5^\circ$C
+?? 4.5-6.5==-2
+(b) [1] What equation would describe a rise of $6.5^\circ$C from $-2^\circ$C to $x$?
+~plan A rise adds to the start.
+>> $-2 + 6.5 = x$ || Add the rise to the start. || A1
+~skip rule: this models the change
+~check It gives $x = 4.5$, the starting value found in (a).
+= $-2 + 6.5 = x$
+@@frq 5 | On-level | Movie club
+A club charges a $\$25$ joining fee and $\$3.50$ for each movie. Lee has paid $\$67$.
+
+(a) [3] Write and solve an equation for the number of movies $n$.
+~plan Separate the one-off fee from the repeating charge.
+>> $25 + 3.5n = 67$ || Write the total as an equation. || M1
+>> $3.5n = 42$ || Subtract the joining fee. || M1
+~rule Balancing an equation | subtract $25$
+>> $n = 12$ || Divide by $3.5$. || A1
+~check Twelve movies cost $42$ dollars, plus the fee of $25$.
+= $12$ movies
+?? 25+3.5*12==67
+(b) [1] What would Lee have paid for $20$ movies?
+~plan Substitute into the left side.
+>> $\$95$ || Work out $25 + 3.5 \times 20$. || A1
+~skip rule: this step is plain arithmetic
+~check The extra eight movies add $28$ dollars to $67$.
+= $\$95$
+?? 25+3.5*20==95
+@@frq 6 | On-level | Triangle sides
+The sides of a triangle are $x$, $x + 3$ and $2x$ centimeters. The perimeter is $43$ cm.
+
+[[geo auto 260 150 | poly 0,0 8,0 2.2,3.4 | side 8,0 0,0 2x | side 0,0 2.2,3.4 x | side 2.2,3.4 8,0 x + 3]]
+
+(a) [3] Write and solve an equation for $x$.
+~plan The perimeter is the sum of the three sides.
+>> $x + (x + 3) + 2x = 43$ || Add the three sides. || M1
+>> $4x + 3 = 43$ || Combine like terms. || M1
+~rule Like terms | $x$, $x$ and $2x$
+>> $x = 10$ || Subtract $3$, then divide by $4$. || A1
+~check Sides of $10$, $13$ and $20$ add to $43$.
+= $x = 10$
+?? 10+13+20==43
+(b) [2] Find the longest side and check that the triangle can be made.
+~plan Compare the two shorter sides with the longest.
+>> Longest $20$ cm || Evaluate $2x$. || A1
+>> $10 + 13 > 20$, so it can || Compare the two shorter sides with the longest. || R1
+~rule Triangle inequality | sides $10$, $13$ and $20$
+~check The two short sides overshoot the long one by $3$ cm.
+= $20$ cm; yes
+?? 10+13>20
+@@frq 1,2,3 | Multistage | A garden bed
+A rectangular garden has length $2x + 6$ m and width $x$ m.
+
+[[geo auto 260 170 | poly 0,0 7,0 7,4 0,4 | side 7,0 0,0 2x + 6 | side 7,4 7,0 x]]
+
+(a) [2] Write the perimeter in simplest form.
+~plan Add two lengths and two widths.
+>> $2(2x + 6) + 2x$ || Write the sum of the sides. || M1
+>> $6x + 12$ || Expand and combine. || A1
+~rule Distributive property | $2(2x + 6)$
+~check For $x = 1$ the sides are $8$ and $1$, a perimeter of $18$.
+= $6x + 12$
+?? 2*(2*1+6)+2*1==6*1+12
+(b) [2] Factor the perimeter completely.
+~plan Both terms share a number.
+>> $6(x + 2)$ || Take out the greatest common factor $6$. || M1
+>> Six sections of $x + 2$ m || Describe what the factors mean. || A1
+~rule Greatest common factor | of $6$ and $12$
+~check Expanding $6(x + 2)$ gives the same perimeter.
+= $6(x + 2)$
+?? 6*(3+2)==6*3+12
+(c) [3] A fence $48$ m long goes round it exactly. Find the width and the area.
+~plan Set the perimeter equal to the fence and solve, then multiply the sides.
+>> $6(x + 2) = 48$ gives $x = 6$ || Divide by $6$, then subtract $2$. || M1
+~rule Multiplying both sides | divide by $6$
+>> Length $18$ m || Evaluate $2x + 6$. || M1
+>> Area $108$ m² || Multiply $18$ by $6$. || A1
+~rule Area of a rectangle | $l = 18$, $w = 6$
+~check The fence is $2 \times 18 + 2 \times 6$, which is $48$.
+= $6$ m wide, $108$ m²
+?? 2*18+2*6==48 and 18*6==108
+@@frq 4,5 | Multistage | Two bike rentals
+Rental P costs $\$6$ plus $\$2.50$ per hour. Rental Q costs $\$3.50$ per hour with no fee.
+
+(a) [2] Find the cost of $4$ hours at each.
+~plan Substitute four hours into both costs.
+>> P: $6 + 2.5 \times 4 = 16$ || Add the fee and the hourly cost. || M1
+>> Q: $3.5 \times 4 = 14$ || Multiply the hourly rate. || A1
+~rule Order of operations | multiply before adding
+~check P is two dollars dearer for a short ride.
+= P $\$16$, Q $\$14$
+?? 6+2.5*4==16 and 3.5*4==14
+(b) [3] For how many hours do they cost the same?
+~plan Let $h$ be the number of hours, write each cost, and set them equal.
+>> $6 + 2.5h = 3.5h$ || Set the two costs equal. || M1
+>> $6 = h$ || Subtract $2.5h$ from both sides. || M1
+~rule Balancing an equation | subtract $2.5h$
+>> $6$ hours || State the time. || A1
+~check Both cost $\$21$ after six hours.
+= $6$ hours
+?? 6+2.5*6==3.5*6
+(c) [2] Which is cheaper for $9$ hours, and by how much?
+~plan Evaluate both at nine hours.
+>> $28.50$ for P and $31.50$ for Q || Substitute nine hours into each cost. || M1
+>> P, by $\$3$ || Compare the two amounts. || A1
+~skip rule: this step is plain arithmetic
+~check Beyond six hours, P pulls ahead by a dollar each hour.
+= P by $\$3$
+?? 3.5*9-(6+2.5*9)==3

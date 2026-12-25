@@ -1,0 +1,164 @@
+@@mcq 1 | Fraction form
+Which fraction equals $0.375$?
+* $\dfrac38$ :: $375$ thousandths reduce to three eighths.
+- $\dfrac{3}{75}$ :: That is $0.04$. ::: Split the digits into top and bottom.
+- $\dfrac{37}{5}$ :: That is more than $1$. ::: Split the digits and ignored the point.
+- $\dfrac{3}{7}$ :: That is about $0.43$. ::: Matched digits without checking by division.
+~plan Write the decimal over $1000$ and reduce.
+>> $\dfrac{375}{1000} = \dfrac38$ || Divide top and bottom by $125$.
+~rule Equivalent fractions | $k = 125$, used backwards
+~check Dividing three by eight by hand gives the same decimal.
+?? R(375,1000)==R(3,8)
+@@mcq 2 | Opposite
+What number must be added to $-2\dfrac35$ to give $1$?
+* $3\dfrac35$ :: $-2\dfrac35 + 3\dfrac35 = 1$.
+- $1\dfrac35$ :: That gives $-1$. ::: Subtracted instead of adding.
+- $-3\dfrac35$ :: A positive number is needed. ::: Gave the wrong sign.
+- $2\dfrac35$ :: That gives $0$. ::: Found the opposite only.
+~plan Go from $-2\dfrac35$ up to zero, then one more.
+>> $1 - \left(-2\dfrac35\right) = 3\dfrac35$ || Subtract the start from the target.
+~rule Subtracting a number | $a = 1$, $b = -2\dfrac35$
+~check In decimals, going $3.6$ up from $-2.6$ arrives at one.
+?? 1+R(13,5)==R(18,5)
+@@mcq 3 | Temperatures
+One city is at $-7.5^\circ$C and another at $-12^\circ$C. Which expression gives how much warmer the first is?
+* $-7.5 - (-12)$ :: Warmer minus colder.
+- $-12 - (-7.5)$ :: That gives a negative gap. ::: Subtracted in the wrong order.
+- $-7.5 - 12$ :: The second temperature is negative. ::: Dropped a negative sign.
+- $-7.5 + (-12)$ :: That is a total. ::: Added instead of finding a difference.
+~plan A difference is the warmer value minus the colder one.
+>> $-7.5 - (-12) = 4.5$ || Subtract the colder temperature from the warmer.
+~rule Subtracting a number | $a = -7.5$, $b = -12$
+~check The colder city plus the gap equals the warmer reading.
+?? abs(-7.5+12-4.5)<1e-9
+@@mcq 4 | Quotient
+$\dfrac{-3}{5} \div n = \dfrac{9}{10}$. What is $n$?
+* $-\dfrac23$ :: $-\dfrac35 \div \dfrac{9}{10} = -\dfrac23$.
+- $\dfrac23$ :: The quotient of unlike signs is positive, so $n$ is negative. ::: Ignored the signs.
+- $-\dfrac32$ :: Divide the dividend by the quotient. ::: Divided the wrong way round.
+- $-\dfrac{27}{50}$ :: A missing divisor is found by dividing. ::: Multiplied the two numbers.
+~plan A missing divisor is the dividend divided by the quotient.
+>> $n = -\dfrac35 \times \dfrac{10}{9} = -\dfrac23$ || Divide $-\dfrac35$ by $\dfrac{9}{10}$.
+~rule Dividing fractions | $-\dfrac35$ by $\dfrac{9}{10}$
+~check With this divisor the division gives the stated nine tenths.
+?? -R(3,5)/(-R(2,3))==R(9,10)
+@@frq 1 | On-level | Race times
+Runners finish $\dfrac{7}{9}$, $0.78$ and $\dfrac{19}{25}$ of a lap in one minute.
+
+(a) [3] Who covers the most, and who the least?
+~plan Turn each share into a decimal with three places.
+>> $\dfrac79 = 0.777\ldots$ || Divide $7$ by $9$. || M1
+~rule Repeating decimal
+>> $\dfrac{19}{25} = 0.76$ || Scale to hundredths. || M1
+~rule Equivalent fractions | $k = 4$
+>> Most $0.78$, least $\dfrac{19}{25}$ || Compare the three decimals. || A1
+~check To three places the order is least $0.760$, then $0.778$, then $0.780$.
+= Most $0.78$, least $\dfrac{19}{25}$
+?? R(19,25)<R(7,9)<R(78,100)
+(b) [1] Write $0.78$ as a fraction in simplest form.
+~plan Hundredths, then reduce by two.
+>> $\dfrac{39}{50}$ || Divide $78$ and $100$ by $2$. || A1
+~rule Equivalent fractions | $k = 2$, used backwards
+~check Doubling top and bottom returns seventy-eight hundredths.
+= $\dfrac{39}{50}$
+?? R(39,50)==R(78,100)
+@@frq 2 | On-level | A science record
+A liquid is at $-3.75^\circ$C. It warms by $5.2^\circ$C and then cools by $2.6^\circ$C.
+
+(a) [3] Find its temperature now.
+~plan Warming adds and cooling adds a negative amount.
+>> $-3.75 + 5.2 + (-2.6)$ || Write the changes as a signed sum. || M1
+>> $1.45 + (-2.6)$ || Add the warming first. || M1
+~rule Adding with different signs | sizes $5.2$ and $3.75$
+>> $-1.15^\circ$C || Add the cooling. || A1
+~rule Adding with different signs | sizes $2.6$ and $1.45$
+~check The net change is $+2.6$, and $-3.75 + 2.6 = -1.15$.
+= $-1.15^\circ$C
+?? abs(-3.75+5.2-2.6+1.15)<1e-9
+(b) [1] What change returns it to $-3.75^\circ$C?
+~plan Undo the net change of the two steps.
+>> $-2.6^\circ$C || Take the opposite of the net change $+2.6$. || A1
+~rule Opposites | the net change is $2.6$
+~check Cooling by the net gain brings the liquid back to the start.
+= $-2.6^\circ$C
+@@frq 3 | On-level | A number line
+On a number line, $P$ is at $-\dfrac{7}{4}$ and $Q$ is $\dfrac{11}{3}$ units to the right of $P$.
+
+(a) [2] Find the position of $Q$.
+~plan Moving right adds the distance.
+>> $-\dfrac74 + \dfrac{11}{3}$ || Add the distance to the position of $P$. || M1
+>> $\dfrac{23}{12}$ || Use twelfths: $-\dfrac{21}{12} + \dfrac{44}{12}$. || A1
+~rule Adding with different signs | sizes $44$ and $21$ twelfths
+~check In decimals the start is $1.75$ left of zero and the move is about $3.67$ right.
+= $\dfrac{23}{12}$
+?? -R(7,4)+R(11,3)==R(23,12)
+(b) [2] $R$ is at $-4$. How far is it from $P$?
+~plan Distance is the size of the difference.
+>> $-\dfrac74 - (-4)$ || Subtract the position of $R$ from that of $P$. || M1
+~rule Distance on a number line | $x = -\dfrac74$, $c = -4$
+>> $\dfrac94$ || Add $4$ as $\dfrac{16}{4}$. || A1
+~check It is $2\dfrac14$, a bit more than two units.
+= $\dfrac94$
+?? -R(7,4)+4==R(9,4)
+@@frq 4 | On-level | Paint
+A wall of area $14\dfrac25$ m² is painted. One can covers $3\dfrac{3}{5}$ m².
+
+(a) [2] How many cans are needed?
+~plan Count how many can areas fit into the wall.
+>> $\dfrac{72}{5} \div \dfrac{18}{5}$ || Write both as improper fractions and divide. || M1
+~rule Dividing fractions | $\dfrac{72}{5}$ by $\dfrac{18}{5}$
+>> $4$ cans || Cancel the fifths and divide. || A1
+~check Four cans cover four lots of $3.6$ m², the whole wall.
+= $4$ cans
+?? R(72,5)/R(18,5)==4
+(b) [2] Each can holds $2.5$ liters. Find the paint used per square meter.
+~plan Total paint divided by total area.
+>> $4 \times 2.5 = 10$ liters || Find the total paint. || M1
+>> $\dfrac{25}{36}$ liter per m² || Divide $10$ by $\dfrac{72}{5}$. || A1
+~rule Dividing fractions | $10 \div \dfrac{72}{5}$
+~check About $0.69$, and $0.69 \times 14.4$ is close to $10$.
+= $\dfrac{25}{36}$ liter per m²
+?? 10/R(72,5)==R(25,36)
+@@frq 2,3,4 | Multistage | A submarine drill
+A submarine is at $-84.6$ m. It rises $7.2$ m each minute for $6$ minutes.
+
+(a) [2] Find its depth after the drill.
+~plan Six equal rises added to the starting position.
+>> $-84.6 + 6 \times 7.2$ || Add six rises to the start. || M1
+>> $-41.4$ m || Work out $43.2$ and combine. || A1
+~rule Adding with different signs | sizes $84.6$ and $43.2$
+~check The start is near $-85$ and six rises of about $7$ bring it up by about $43$.
+= $-41.4$ m
+?? abs(-84.6+6*7.2+41.4)<1e-9
+(b) [3] It then returns to $-84.6$ m in $\dfrac{9}{2}$ minutes. Find the change each minute.
+~plan The change is negative this time. Divide it by the time.
+>> $-84.6 - (-41.4) = -43.2$ || Find the change in position. || M1
+~rule Change | new $-84.6$, old $-41.4$
+>> $-43.2 \div \dfrac92$ || Divide by the time. || M1
+~rule Dividing fractions | divide by $\dfrac92$
+>> $-9.6$ m per minute || Multiply by $\dfrac29$. || A1
+~rule Signs in a quotient | signs differ
+~check Four and a half minutes of falling $9.6$ m covers the $43.2$ m.
+= $-9.6$ m per minute
+?? abs(-43.2/4.5+9.6)<1e-9
+@@frq 1,4 | Multistage | Sharing a cake
+$\dfrac{5}{6}$ of a cake is shared equally among $4$ friends.
+
+(a) [2] What fraction of the whole cake does each get?
+~plan Dividing by four is taking a quarter.
+>> $\dfrac56 \div 4$ || Divide the shared part by the number of friends. || M1
+~rule Dividing fractions | $4 = \dfrac41$
+>> $\dfrac{5}{24}$ || Multiply by $\dfrac14$. || A1
+~check Four shares make $\dfrac{20}{24} = \dfrac56$.
+= $\dfrac{5}{24}$
+?? R(5,6)/4==R(5,24)
+(b) [3] The cake weighs $1.2$ kg. Find the weight of one share in kilograms as a decimal.
+~plan Take that fraction of the total weight.
+>> $\dfrac{5}{24} \times \dfrac{6}{5}$ || Write $1.2$ as $\dfrac65$ and multiply. || M1
+~rule Multiplying fractions | $\dfrac{5}{24}$ of $\dfrac65$
+>> $\dfrac14$ || Cancel the common factors. || M1
+>> $0.25$ kg || Change the fraction to a decimal. || A1
+~rule Fraction as a division | $1 \div 4$
+~check Four shares weigh $1$ kg, which is $\dfrac56$ of $1.2$ kg.
+= $0.25$ kg
+?? R(5,24)*R(6,5)==R(1,4)

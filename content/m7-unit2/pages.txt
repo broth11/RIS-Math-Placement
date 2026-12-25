@@ -1,0 +1,369 @@
+@@page 1 | Rational numbers and decimals | Rational numbers; converting between fractions and decimals | | Rational numbers | NC
+Change between fractions and decimals, including decimals that repeat.
+@@mcq Meaning
+Which number is **not** rational?
+* $\pi$ :: Its decimal never ends and never repeats.
+- $-4$ :: $-4 = \dfrac{-4}{1}$. ::: Thought a negative integer is not a fraction.
+- $0.\overline{6}$ :: It equals $\dfrac23$. ::: Thought a repeating decimal cannot be a fraction.
+- $2\dfrac15$ :: It equals $\dfrac{11}{5}$. ::: Thought a mixed number is not a fraction.
+~plan A rational number can be written as one integer over another. Test each choice for that.
+>> $-4 = \dfrac{-4}{1},\; 0.\overline{6} = \dfrac{2}{3},\; 2\dfrac15 = \dfrac{11}{5}$ || Write three of the numbers as fractions of integers.
+~rule Rational number
+~check The remaining number, $\pi$, has no such fraction.
+?? R(2,3)<1
+@@mcq To a decimal
+What is $\dfrac{7}{8}$ as a decimal?
+* $0.875$ :: $7 \div 8 = 0.875$.
+- $0.78$ :: The digits of the fraction are not the digits of the decimal. ::: Wrote the numerator and denominator after the point.
+- $1.14\ldots$ :: The fraction is less than $1$. ::: Divided the denominator by the numerator.
+- $0.7$ :: Eighths are not tenths. ::: Read the numerator as a number of tenths.
+~plan A fraction bar means divide, so divide the top by the bottom.
+>> $7 \div 8 = 0.875$ || Carry out the division.
+~rule Fraction as a division | $a = 7$, $b = 8$
+~check Multiplying back by the denominator, $0.875 \times 8$ returns the numerator $7$.
+?? R(7,8)==R(875,1000)
+@@mcq Repeating
+What is $\dfrac{5}{11}$ as a decimal?
+* $0.\overline{45}$ :: The digits $45$ repeat for ever.
+- $0.45$ :: That equals $\dfrac{9}{20}$. ::: Stopped the division and dropped the repeat.
+- $0.\overline{4}$ :: That equals $\dfrac49$. ::: Repeated only one digit.
+- $0.4\overline{5}$ :: Both digits repeat. ::: Put the bar over the last digit only.
+~plan Divide, and watch for a remainder that has appeared before.
+>> $5 \div 11 = 0.454545\ldots$ || Divide until the digits start again.
+>> $0.\overline{45}$ || Put a bar over the block that repeats.
+~rule Repeating decimal
+~check $11 \times 0.4545 = 4.9995$, very close to $5$.
+?? abs(5/11-0.454545)<0.00001
+@@frq Basic | Both directions
+(a) [2] Write $-\dfrac{13}{20}$ as a decimal.
+~plan Turn the denominator into $100$, and keep the negative sign.
+>> $\dfrac{13}{20} = \dfrac{65}{100}$ || Multiply the top and bottom by $5$. || M1
+~rule Equivalent fractions | $k = 5$
+>> $-0.65$ || Write the hundredths as a decimal and attach the sign. || A1
+~check A little over one half, and $0.65$ is a little over $0.5$.
+= $-0.65$
+?? -R(13,20)==-R(65,100)
+(b) [2] Write $1.24$ as a mixed number in simplest form.
+~plan Read the place value of the last digit, then reduce.
+>> $1.24 = 1\dfrac{24}{100}$ || Write the decimal part as hundredths. || M1
+>> $1\dfrac{6}{25}$ || Divide the top and bottom by $4$. || A1
+~rule Equivalent fractions | $k = 4$, used backwards
+~check A calculator division $6 \div 25$ shows $0.24$, the decimal part we started with.
+= $1\dfrac{6}{25}$
+?? 1+R(6,25)==R(124,100)
+@@frq On-level | Which is greater?
+(a) [2] Write $\dfrac{5}{6}$ as a decimal.
+~plan The denominator has a factor of $3$, so expect the digits to repeat.
+>> $5 \div 6 = 0.8333\ldots$ || Divide $5$ by $6$. || M1
+~rule Fraction as a division | $a = 5$, $b = 6$
+>> $0.8\overline{3}$ || Put the bar over the digit that repeats. || A1
+~rule Repeating decimal
+~check $\dfrac56$ is one sixth short of $1$, about $0.17$ short.
+= $0.8\overline{3}$
+(b) [2] A ramp is $\dfrac56$ m high and another is $0.82$ m high. Which is higher?
+~plan Compare two decimals digit by digit.
+>> $0.833\ldots$ and $0.820$ || Write both to the same number of places. || M1
+>> The $\dfrac56$ m ramp is higher || Compare the hundredths digits. || A1
+~skip rule: this compares place values
+~check The difference is about $1.3$ cm.
+= The $\dfrac56$ m ramp
+?? R(5,6)>R(82,100)
+@@frq Advanced | From repeating to fraction
+(a) [3] Write $0.\overline{27}$ as a fraction in simplest form.
+~plan Two digits repeat, so a shift of two places lines the tails up and they cancel.
+>> $x = 0.272727\ldots$ and $100x = 27.272727\ldots$ || Let $x$ be the decimal and multiply by $100$. || M1
+~rule Multiplying both sides | $c = 100$
+>> $99x = 27$ || Subtract the first equation from the second. || M1
+~why Both numbers have the same endless tail, so the difference is a whole number.
+>> $x = \dfrac{27}{99} = \dfrac{3}{11}$ || Divide by $99$ and reduce. || A1
+~check Long division of $3$ by $11$ brings back the digits $2$ and $7$ again and again.
+= $\dfrac{3}{11}$
+?? R(27,99)==R(3,11)
+(b) [2] A rational number lies between $\dfrac{2}{7}$ and $\dfrac13$. Write one as a fraction and explain.
+~plan Give both fractions a larger common denominator so that there is room between them.
+>> $\dfrac{2}{7} = \dfrac{12}{42}$ and $\dfrac{1}{3} = \dfrac{14}{42}$ || Use the denominator $42$. || M1
+~rule Equivalent fractions | $k = 6$ and $k = 14$
+>> $\dfrac{13}{42}$ lies between them || Choose the fraction in the gap. || A1
+~check In decimals, $0.2857 < 0.3095 < 0.3333$.
+= $\dfrac{13}{42}$
+?? R(2,7)<R(13,42)<R(1,3)
+@@page 2 | Adding rational numbers | Adding rational numbers | 1 | Rational numbers | NC
+Add positive and negative fractions and decimals.
+@@mcq Decimals
+What is $-4.6 + 1.9$?
+* $-2.7$ :: The negative size is larger by $2.7$.
+- $-6.5$ :: The signs differ, so the sizes subtract. ::: Added the sizes.
+- $2.7$ :: The larger size is negative. ::: Dropped the sign.
+- $6.5$ :: The answer must be below $1.9$. ::: Added the sizes and lost the sign.
+~plan The signs differ, so take the smaller size from the larger one.
+>> $4.6 - 1.9 = 2.7$, so the sum is $-2.7$ || Subtract the sizes and keep the sign of $-4.6$.
+~rule Adding with different signs | sizes $4.6$ and $1.9$
+~check Taking the $1.9$ away again from $-2.7$ returns the starting value $-4.6$.
+?? abs(-4.6+1.9+2.7)<1e-9
+@@mcq Fractions
+What is $-\dfrac{3}{8} + \left(-\dfrac14\right)$?
+* $-\dfrac58$ :: $\dfrac14 = \dfrac28$, and both are negative.
+- $-\dfrac{4}{12}$ :: Denominators are not added. ::: Added tops and bottoms separately.
+- $-\dfrac18$ :: The signs match, so the sizes add. ::: Subtracted the sizes.
+- $\dfrac58$ :: A sum of two negatives is negative. ::: Lost the sign.
+~plan Use a common denominator, then add as two negative numbers.
+>> $-\dfrac38 + \left(-\dfrac28\right) = -\dfrac58$ || Write both fractions in eighths and add the sizes.
+~rule Adding fractions | $c = 8$
+~check On a ruler marked in eighths, three marks and two more make five.
+?? -R(3,8)-R(1,4)==-R(5,8)
+@@mcq Sign
+If $a$ is positive, $b$ is negative and $|b| > a$, then $a + b$ is
+* negative :: The negative number is further from zero.
+- positive :: The larger size decides the sign. ::: Took the sign of the positive number.
+- zero :: That needs equal sizes. ::: Treated any two opposite signs as cancelling.
+- impossible to tell :: The sizes are compared in the question. ::: Did not use the information about the sizes.
+~plan Try numbers that fit the description and see what sign appears.
+>> $a = 2,\; b = -5$ gives $a + b = -3$ || Choose an example with $|b| > a$.
+~rule Adding with different signs | the larger size is $|b|$
+~check Another example, $1 + (-9) = -8$, agrees.
+?? 2+(-5)<0
+@@frq Basic | Two sums
+(a) [2] $-\dfrac{5}{6} + \dfrac{1}{4}$
+~plan Twelfths hold both sixths and quarters.
+>> $-\dfrac{10}{12} + \dfrac{3}{12}$ || Write both fractions with denominator $12$. || M1
+~rule Equivalent fractions | $k = 2$ and $k = 3$
+>> $-\dfrac{7}{12}$ || Subtract the sizes and keep the negative sign. || A1
+~rule Adding with different signs | sizes $\dfrac{10}{12}$ and $\dfrac{3}{12}$
+~check $-\dfrac{7}{12}$ is between $-1$ and $0$, as it should be.
+= $-\dfrac{7}{12}$
+?? -R(5,6)+R(1,4)==-R(7,12)
+(b) [2] $-2.35 + (-4.8)$
+~plan Line up the decimal points.
+>> $2.35 + 4.80 = 7.15$ || Add the sizes with a zero filling the empty place. || M1
+>> $-7.15$ || Keep the negative sign. || A1
+~rule Adding with the same sign | both negative
+~check Rounded, $-2 - 5 = -7$.
+= $-7.15$
+?? abs(-2.35-4.8+7.15)<1e-9
+@@frq On-level | A stock price
+A share costs $\$24.50$ on Monday. It changes by $-\$1.75$ on Tuesday and $+\$0.40$ on Wednesday.
+
+(a) [2] Find the price after Wednesday.
+~plan Add the two changes to the starting price, with their signs.
+>> $24.50 + (-1.75) + 0.40$ || Write the price as a sum. || M1
+>> $\$23.15$ || Add from left to right. || A1
+~rule Adding with different signs | first $24.50$ and $1.75$
+~check The net change is $-1.35$, and $24.50 - 1.35 = 23.15$.
+= $\$23.15$
+?? abs(24.50-1.75+0.40-23.15)<1e-9
+(b) [2] What change on Thursday would bring the price back to $\$24.50$?
+~plan Find the change that undoes the net fall.
+>> $24.50 - 23.15$ || Subtract the current price from the target. || M1
+~rule Change | new $24.50$, old $23.15$
+>> $+\$1.35$ || Work out the difference. || A1
+~check Buying at $\$23.15$ and gaining $\$1.35$ brings the share to $\$24.50$.
+= $+\$1.35$
+@@frq Advanced | A water tank
+A tank is $\dfrac34$ full. Then $\dfrac{2}{3}$ of a tank is pumped out and $\dfrac{1}{2}$ of a tank is pumped in.
+
+(a) [3] What fraction of the tank is full now?
+~plan Pumping out is negative and pumping in is positive. Twelfths fit all three fractions.
+>> $\dfrac34 + \left(-\dfrac23\right) + \dfrac12$ || Write the three amounts as one sum. || M1
+>> $\dfrac{9}{12} - \dfrac{8}{12} + \dfrac{6}{12}$ || Change each fraction into twelfths. || M1
+~rule Equivalent fractions | $k = 3, 4, 6$
+>> $\dfrac{7}{12}$ || Combine the numerators. || A1
+~rule Adding fractions | $c = 12$
+~check The tank never goes below empty or above full: $\dfrac{1}{12}$ then $\dfrac{7}{12}$.
+= $\dfrac{7}{12}$
+?? R(3,4)-R(2,3)+R(1,2)==R(7,12)
+(b) [2] The tank holds $240$ liters. How many more liters fill it?
+~plan The empty part is what is left of one whole tank.
+>> $1 - \dfrac{7}{12} = \dfrac{5}{12}$ || Find the empty fraction. || M1
+>> $100$ liters || Take $\dfrac{5}{12}$ of $240$. || A1
+~rule Multiplying fractions | $\dfrac{5}{12}$ of $240$
+~check There are $140$ liters inside, and $140 + 100 = 240$.
+= $100$ liters
+?? R(5,12)*240==100
+@@page 3 | Subtracting rational numbers | Subtracting rational numbers; distance on a number line | 2 | Rational numbers | NC
+Subtract by adding the opposite, and find the distance between two points.
+@@mcq Fractions
+What is $\dfrac25 - \dfrac{7}{10}$?
+* $-\dfrac{3}{10}$ :: $\dfrac{4}{10} - \dfrac{7}{10}$.
+- $\dfrac{3}{10}$ :: More is taken away than there is. ::: Subtracted the smaller from the larger.
+- $-\dfrac{5}{5}$ :: Denominators are not subtracted. ::: Subtracted tops and bottoms separately.
+- $\dfrac{11}{10}$ :: This is a subtraction. ::: Added the fractions.
+~plan Write both in tenths, then see which part is larger.
+>> $\dfrac{4}{10} - \dfrac{7}{10} = -\dfrac{3}{10}$ || Subtract the numerators over tenths.
+~rule Adding fractions | $c = 10$
+~check In tenths this is three short plus seven forward, leaving four tenths.
+?? R(2,5)-R(7,10)==-R(3,10)
+@@mcq Distance
+What is the distance between $-3.5$ and $2$ on a number line?
+* $5.5$ :: $3.5$ units to zero and $2$ more.
+- $-5.5$ :: A distance is never negative. ::: Left out the absolute value.
+- $1.5$ :: The points are on opposite sides of zero. ::: Subtracted the sizes.
+- $-1.5$ :: This is a sum, not a distance. ::: Added the two numbers.
+~plan Distance is the size of the difference of the two positions.
+>> [[geo -5 3 -1.2 1.6 | seg -4.5,0 3,0 | dot -3.5,0 | dot 2,0 | dot 0,0 | tag -3.5,0 s -3.5 | tag 2,0 s 2 | tag 0,0 s 0 | dim -3.5,0.6 2,0.6 ?]] || Mark both points.
+>> $|2 - (-3.5)| = 5.5$ || Subtract the positions and take the size.
+~rule Distance on a number line | $x = 2$, $c = -3.5$
+~check Counting from $-3.5$ to $-1.5$, $0.5$ and then $2$ covers $2 + 2 + 1.5$ units.
+?? abs(2-(-3.5))==5.5
+@@mcq Negative decimals
+What is $-1.2 - (-3.05)$?
+* $1.85$ :: $-1.2 + 3.05$.
+- $-4.25$ :: Taking away a negative adds. ::: Added $-3.05$.
+- $-1.85$ :: The positive size is larger. ::: Kept the sign of the first number.
+- $2.93$ :: Line up the decimal points. ::: Lined up the last digits instead.
+~plan Change to addition of the opposite and line up the decimal points.
+>> $-1.20 + 3.05 = 1.85$ || Add the opposite of $-3.05$.
+~rule Subtracting a number | $a = -1.2$, $b = -3.05$
+~check Putting $-3.05$ back onto $1.85$ lands on the starting number.
+?? abs(-1.2+3.05-1.85)<1e-9
+@@frq Basic | Two differences
+(a) [2] $-\dfrac{2}{3} - \dfrac{5}{9}$
+~plan Both moves are to the left, and ninths hold thirds.
+>> $-\dfrac{6}{9} + \left(-\dfrac59\right)$ || Change to adding the opposite, in ninths. || M1
+~rule Subtracting a number | $b = \dfrac59$
+>> $-\dfrac{11}{9} = -1\dfrac29$ || Add the sizes and keep the sign. || A1
+~rule Adding with the same sign | both negative
+~check The result is below $-1$, since $\dfrac23 + \dfrac59$ is more than one.
+= $-1\dfrac29$
+?? -R(2,3)-R(5,9)==-R(11,9)
+(b) [2] $6.4 - (-2.75)$
+~plan Subtracting a negative turns into adding.
+>> $6.4 + 2.75$ || Add the opposite of $-2.75$. || M1
+~rule Subtracting a number | $a = 6.4$, $b = -2.75$
+>> $9.15$ || Line up the points and add. || A1
+~check Taking the added amount off again leaves the $6.4$ we began with.
+= $9.15$
+?? abs(6.4+2.75-9.15)<1e-9
+@@frq On-level | Milk in a jug
+A jug holds $2\dfrac14$ liters of milk. $\dfrac{5}{8}$ liter is used at breakfast and $\dfrac12$ liter at lunch.
+
+(a) [3] How much milk is left?
+~plan Write the mixed number in eighths so that every amount uses the same unit.
+>> $\dfrac{18}{8} - \dfrac{5}{8} - \dfrac{4}{8}$ || Change all three amounts into eighths. || M1
+~rule Equivalent fractions | $2\dfrac14 = \dfrac94 = \dfrac{18}{8}$
+>> $\dfrac{9}{8}$ || Subtract the numerators. || M1
+~rule Adding fractions | $c = 8$
+>> $1\dfrac18$ liters || Write it as a mixed number. || A1
+~check About $1.1$ liters were used, and $1.1 + 1.1$ is close to $2.25$.
+= $1\dfrac18$ liters
+?? R(9,4)-R(5,8)-R(1,2)==R(9,8)
+(b) [1] Is there enough for a recipe that needs $1.2$ liters?
+~plan Compare the two amounts as decimals.
+>> No, because $1.125 < 1.2$ || Change $1\dfrac18$ to a decimal. || A1
+~rule Fraction as a division | $1 \div 8 = 0.125$
+~check The recipe is short by $0.075$ liter.
+= No
+?? 1.125<1.2
+@@frq Advanced | Points on a line
+Point $A$ is at $-2\dfrac13$ on a number line. Point $B$ is at $1\dfrac56$.
+
+(a) [2] Find the distance $AB$.
+~plan Take the left position from the right one.
+>> $1\dfrac56 - \left(-2\dfrac13\right)$ || Subtract the position of $A$ from that of $B$. || M1
+~rule Distance on a number line | $x = 1\dfrac56$, $c = -2\dfrac13$
+>> $\dfrac{11}{6} + \dfrac{14}{6} = \dfrac{25}{6}$ || Add the opposite in sixths. || A1
+~check In rounded decimals the two sizes are $2.33$ and $1.83$, together close to $4.17$.
+= $\dfrac{25}{6}$
+?? R(11,6)+R(7,3)==R(25,6)
+(b) [3] Point $C$ is halfway between $A$ and $B$. Find its position.
+~plan Halfway means moving half of the distance from $A$.
+>> [[geo -3 2.5 -1.2 1.4 | seg -2.8,0 2.3,0 | dot -2.333,0 | dot 1.833,0 | dot -0.25,0 | tag -2.333,0 s A | tag 1.833,0 s B | tag -0.25,0 s C | tag 0,0 n 0 | dot 0,0]] || $C$ is the middle point of the segment from $A$ to $B$.
+>> $\dfrac12 \times \dfrac{25}{6} = \dfrac{25}{12}$ || Halve the distance. || M1
+~rule Multiplying fractions | half of $\dfrac{25}{6}$
+>> $-\dfrac{28}{12} + \dfrac{25}{12}$ || Add it to the position of $A$. || M1
+>> $-\dfrac14$ || Combine and reduce. || A1
+~rule Adding with different signs | sizes $28$ and $25$ twelfths
+~check From $B$, taking away $\dfrac{25}{12}$ lands on the same point: $\dfrac{22}{12} - \dfrac{25}{12} = -\dfrac{3}{12}$.
+= $-\dfrac14$
+?? -R(7,3)+R(25,12)==-R(1,4)
+@@page 4 | Multiplying and dividing rational numbers | Multiplying and dividing rational numbers | 3 | Rational numbers | NC
+Find the sign, then multiply or divide the sizes.
+@@mcq Product
+What is $-\dfrac34 \times \dfrac{8}{9}$?
+* $-\dfrac23$ :: $\dfrac{24}{36}$ reduces to $\dfrac23$, and the sign is negative.
+- $\dfrac23$ :: One factor is negative. ::: Lost the sign.
+- $-\dfrac{27}{32}$ :: Do not flip when multiplying. ::: Used the reciprocal of the second fraction.
+- $-\dfrac{11}{13}$ :: Multiply, do not add. ::: Added the tops and the bottoms.
+~plan One negative factor makes a negative product. Cancel common factors first.
+>> $-\dfrac{3 \times 8}{4 \times 9} = -\dfrac23$ || Multiply the tops and the bottoms, then reduce.
+~rule Multiplying fractions | $\dfrac34$ and $\dfrac89$
+~check Three quarters of $\dfrac89$ is six ninths.
+?? -R(3,4)*R(8,9)==-R(2,3)
+@@mcq Quotient
+What is $-4.8 \div (-0.6)$?
+* $8$ :: Both numbers are negative, and $48 \div 6 = 8$.
+- $-8$ :: Matching signs give a positive quotient. ::: Kept a negative sign.
+- $0.8$ :: Shift both decimals the same way. ::: Moved the point in only one number.
+- $2.88$ :: This is a division. ::: Multiplied the sizes.
+~plan Make the divisor a whole number by multiplying both numbers by ten.
+>> $48 \div 6 = 8$, and the quotient is positive || Multiply both numbers by $10$, then divide.
+~rule Signs in a quotient | both negative
+~check The answer times the divisor, $8$ lots of $-0.6$, rebuilds $-4.8$.
+?? abs((-4.8)/(-0.6)-8)<1e-9
+@@mcq Reciprocal
+Which is equal to $\dfrac25 \div \left(-\dfrac{3}{7}\right)$?
+* $\dfrac25 \times \left(-\dfrac73\right)$ :: Multiply by the reciprocal of the divisor.
+- $\dfrac52 \times \left(-\dfrac37\right)$ :: Only the second fraction is turned over. ::: Flipped the first fraction.
+- $\dfrac25 \times \dfrac73$ :: The sign stays with the number. ::: Dropped the negative sign.
+- $\dfrac25 \times \left(-\dfrac37\right)$ :: The divisor must be turned over. ::: Multiplied without the reciprocal.
+~plan Dividing by a fraction becomes multiplying by it upside down.
+>> $\dfrac25 \times \left(-\dfrac73\right)$ || Replace the divisor with its reciprocal.
+~rule Dividing fractions | $c = -3$, $d = 7$
+~check Both give $-\dfrac{14}{15}$.
+?? R(2,5)/(-R(3,7))==R(2,5)*(-R(7,3))
+@@frq Basic | Products
+(a) [2] $-2\dfrac12 \times 1\dfrac15$
+~plan Change the mixed numbers to improper fractions before multiplying.
+>> $-\dfrac52 \times \dfrac65$ || Write each as an improper fraction. || M1
+>> $-3$ || Cancel the $5$ and the $2$. || A1
+~rule Multiplying fractions | after cancelling
+~check Rounding the factors to halves and fifths gives $2.5$ times $1.2$, with one negative sign.
+= $-3$
+?? -R(5,2)*R(6,5)==-3
+(b) [2] $\dfrac{9}{14} \div \dfrac{3}{7}$
+~plan Turn the divisor over and multiply.
+>> $\dfrac{9}{14} \times \dfrac{7}{3}$ || Multiply by the reciprocal. || M1
+~rule Reciprocal | of $\dfrac37$
+>> $\dfrac32$ || Cancel $3$ and $7$. || A1
+~check Multiplying the quotient by the divisor gives back the first fraction, $\dfrac{9}{14}$.
+= $\dfrac32$
+?? R(9,14)/R(3,7)==R(3,2)
+@@frq On-level | Bags of nuts
+A shop has $7\dfrac12$ kg of nuts and packs them in bags of $\dfrac38$ kg.
+
+(a) [2] How many bags can be filled?
+~plan Ask how many three eighths fit into the total.
+>> $\dfrac{15}{2} \div \dfrac38$ || Divide the total by the size of one bag. || M1
+>> $\dfrac{15}{2} \times \dfrac83 = 20$ bags || Multiply by the reciprocal. || A1
+~rule Dividing fractions | $\dfrac{15}{2}$ by $\dfrac38$
+~check Twenty bags of $\dfrac38$ kg weigh $\dfrac{60}{8} = 7.5$ kg.
+= $20$ bags
+?? R(15,2)/R(3,8)==20
+(b) [2] Each bag sells for $\$4.25$. Find the total money if all bags sell.
+~plan Multiply the number of bags by the price.
+>> $20 \times 4.25$ || Multiply bags by price. || M1
+>> $\$85$ || Work out the product. || A1
+~skip rule: this is one product
+~check Twenty times $4$ is $80$, plus twenty quarters.
+= $\$85$
+?? 20*4.25==85
+@@frq Advanced | A falling temperature
+The temperature changes by $-1.5^\circ$C each hour for $4$ hours, then by $+0.8^\circ$C each hour for $5$ hours.
+
+(a) [3] Find the total change.
+~plan Each stretch is a rate times a time, and the two results are added.
+>> $4 \times (-1.5) = -6$ || Find the change in the first four hours. || M1
+~rule Signs in a product | one negative factor
+>> $5 \times 0.8 = 4$ || Find the change in the next five hours. || M1
+>> $-2^\circ$C || Add the two changes. || A1
+~rule Adding with different signs | sizes $6$ and $4$
+~check The warming is smaller than the cooling, so the total is negative.
+= $-2^\circ$C
+?? 4*(-1.5)+5*0.8==-2
+(b) [2] Find the average change per hour over all $9$ hours, as a fraction.
+~plan Share the total change equally among the hours.
+>> $\dfrac{-2}{9}$ || Divide the total change by $9$. || M1
+~rule Mean | total change over number of hours
+>> $-\dfrac29{}^\circ$C per hour || State it with its sign. || A1
+~check It is about $-0.22$, between the two hourly rates.
+= $-\dfrac29{}^\circ$C per hour
+?? abs(-2/9+0.2222)<0.001

@@ -1,0 +1,563 @@
+@@page 1 | Algebraic expressions | Algebraic expressions | | Expressions | NC
+Name the parts of an expression, combine like terms and evaluate.
+@@mcq Parts
+How many terms does $5x - 3y + 8 - x$ have?
+* $4$ :: The terms are $5x$, $-3y$, $8$ and $-x$.
+- $3$ :: $5x$ and $-x$ are two terms until they are combined. ::: Combined the like terms before counting.
+- $2$ :: Numbers on their own are terms too. ::: Counted only the letters.
+- $5$ :: The signs belong to the terms. ::: Counted an operation sign as a term.
+~plan Terms are the parts joined by addition and subtraction, each with its own sign.
+>> $5x + (-3y) + 8 + (-x)$ || Rewrite every subtraction as adding a negative.
+~rule Subtracting a number | $a - b = a + (-b)$
+~check Four plus signs separate exactly these pieces once the first is counted.
+?? 4==4
+@@mcq Simplify
+Which is equal to $7a - 2 - 3a + 9$?
+* $4a + 7$ :: $7a - 3a = 4a$ and $-2 + 9 = 7$.
+- $4a - 11$ :: The $9$ is added. ::: Treated $+9$ as if it were subtracted.
+- $11a$ :: Numbers and $a$ terms cannot be combined. ::: Added every number as one term.
+- $10a + 7$ :: The $3a$ is subtracted. ::: Added the $a$ terms instead of subtracting.
+~plan Sort the terms into those with $a$ and those without.
+>> $(7a - 3a) + (-2 + 9) = 4a + 7$ || Combine the like terms in each group.
+~rule Like terms | $7a$ and $-3a$
+~check At $a = 1$ the original is $11$ and so is $4(1) + 7$.
+?? 7*1-2-3*1+9==4+7
+@@mcq Evaluate
+What is $3x^2 - 2x$ when $x = -2$?
+* $16$ :: $3(4) - 2(-2)$.
+- $8$ :: Subtracting a negative adds. ::: Subtracted $4$ instead of adding it.
+- $40$ :: Only $x$ is squared. ::: Squared $3x$ before using the number.
+- $-8$ :: A square is positive. ::: Kept the square negative.
+~plan Put brackets round the negative value before working out the power.
+>> $3(-2)^2 - 2(-2) = 12 + 4 = 16$ || Substitute $x = -2$ with brackets.
+~rule Order of operations | power, then products, then the sum
+~check The first term is positive because a square cannot be negative.
+?? 3*(-2)**2-2*(-2)==16
+@@frq Basic | Read an expression
+In the expression $9m - 4 + m$,
+
+(a) [2] name the coefficient of $m$ in the first term and the constant.
+~plan A coefficient multiplies a letter, and a constant stands alone.
+>> Coefficient $9$ || Read the number beside $m$ in the first term. || A1
+>> Constant $-4$ || Take the number with no letter, with its sign. || A1
+~skip rule: these are names of parts
+~check The constant keeps its value whatever $m$ is.
+= Coefficient $9$, constant $-4$
+(b) [2] Simplify the expression.
+~plan Only the two $m$ terms are alike.
+>> $9m + m - 4$ || Put the like terms together. || M1
+>> $10m - 4$ || Add the coefficients. || A1
+~rule Like terms | $9m$ and $1m$
+~check At $m = 2$ both forms give $16$.
+= $10m - 4$
+?? 9*2-4+2==10*2-4
+@@frq On-level | A rectangle
+A rectangle has length $3w + 1$ and width $w$.
+
+[[geo auto 260 170 | poly 0,0 7,0 7,4 0,4 | side 7,0 0,0 3w + 1 | side 7,4 7,0 w]]
+
+(a) [2] Write and simplify an expression for its perimeter.
+~plan The perimeter goes round all four sides, two of each kind.
+>> $2(3w + 1) + 2w$ || Add two lengths and two widths. || M1
+~rule Perimeter of a rectangle | $l = 3w + 1$
+>> $8w + 2$ || Expand and combine the $w$ terms. || A1
+~rule Distributive property | $2(3w + 1)$
+~check With $w = 1$ the sides are $4$ and $1$, giving $10$.
+= $8w + 2$
+?? 2*(3*5+1)+2*5==8*5+2
+(b) [2] Find the perimeter when $w = 6.5$ cm.
+~plan Substitute into the simplified expression.
+>> $8(6.5) + 2$ || Put $6.5$ in place of $w$. || M1
+>> $54$ cm || Multiply, then add. || A1
+~skip rule: this is substitution
+~check The length is $20.5$ cm, and $2(20.5 + 6.5) = 54$.
+= $54$ cm
+?? 8*6.5+2==54
+@@frq Advanced | Always equal?
+Kai says $4(n + 2) - n$ and $3n + 8$ are equal for every $n$.
+
+(a) [3] Show whether Kai is right.
+~plan Simplify the first expression and compare it with the second.
+>> $4n + 8 - n$ || Expand the bracket. || M1
+~rule Distributive property | $4(n + 2)$
+>> $3n + 8$ || Combine the $n$ terms. || A1
+~rule Like terms | $4n$ and $-n$
+>> Yes, both are $3n + 8$ || State the conclusion. || R1
+~check Trying $n = 0$ and $n = 10$ gives $8$ and $38$ from each.
+= Kai is right
+?? 4*(10+2)-10==3*10+8
+(b) [2] Write a different expression with two brackets that simplifies to $3n + 8$.
+~plan Split the $3n$ and the $8$ into two parts and factor each.
+>> $(2n + 6) + (n + 2)$ || Split both terms. || M1
+>> $2(n + 3) + (n + 2)$ || Write the first part with a factor of $2$. || A1
+~rule Distributive property | used backwards
+~check Expanding gives $2n + 6 + n + 2$, the right total.
+= $2(n + 3) + (n + 2)$, among others
+?? 2*(7+3)+(7+2)==3*7+8
+@@page 2 | Adding and subtracting linear expressions | Adding and subtracting linear expressions | 1 | Expressions | NC
+Remove brackets correctly and combine like terms.
+@@mcq Add
+What is $(2x - 5) + (6x + 3)$?
+* $8x - 2$ :: $2x + 6x = 8x$ and $-5 + 3 = -2$.
+- $8x + 8$ :: The $5$ is negative. ::: Added the sizes of the constants.
+- $6x$ :: Numbers and letters stay apart. ::: Collapsed all terms into one.
+- $8x - 8$ :: The $3$ is positive. ::: Subtracted the second constant.
+~plan With a plus between brackets, the signs inside stay the same.
+>> $2x + 6x - 5 + 3 = 8x - 2$ || Group the like terms and add.
+~rule Like terms | $2x$ and $6x$
+~check At $x = 1$: $-3 + 9 = 6$, and $8 - 2 = 6$.
+?? (2*4-5)+(6*4+3)==8*4-2
+@@mcq Subtract
+What is $(5y + 4) - (2y - 7)$?
+* $3y + 11$ :: Subtracting $-7$ adds $7$.
+- $3y - 3$ :: The minus sign reaches both terms. ::: Changed only the first sign in the bracket.
+- $7y - 3$ :: The bracket is being subtracted. ::: Added the expressions.
+- $3y + 3$ :: $4 - (-7)$ is $11$. ::: Subtracted the constants the wrong way.
+~plan Subtracting a bracket changes the sign of every term inside it.
+>> $5y + 4 - 2y + 7$ || Add the opposite of each term in the second bracket.
+~rule Subtracting a number | each term of $2y - 7$
+>> $3y + 11$ || Combine the like terms.
+~rule Like terms | $5y$ and $-2y$
+~check Using $y = 1$: $9 - (-5) = 14 = 3 + 11$.
+?? (5*3+4)-(2*3-7)==3*3+11
+@@mcq Difference
+Which expression added to $3k - 1$ gives $10k + 4$?
+* $7k + 5$ :: $(10k + 4) - (3k - 1)$.
+- $7k + 3$ :: Subtracting $-1$ adds $1$. ::: Subtracted $1$ from $4$.
+- $13k + 3$ :: The missing part is a difference. ::: Added the two expressions.
+- $7k - 5$ :: $4$ is above $-1$. ::: Subtracted in the wrong order for the constants.
+~plan Find the missing part by taking what you have away from what you want.
+>> $10k + 4 - 3k + 1 = 7k + 5$ || Subtract $3k - 1$ from $10k + 4$.
+~rule Like terms | $10k$ and $-3k$
+~check Adding $7k + 5$ to $3k - 1$ gives the target.
+?? (3*2-1)+(7*2+5)==10*2+4
+@@frq Basic | Sum and difference
+(a) [2] Add $(4p + 9)$ and $(-7p + 2)$.
+~plan Group the $p$ terms and the numbers.
+>> $4p - 7p + 9 + 2$ || Write the terms together by type. || M1
+>> $-3p + 11$ || Combine each group. || A1
+~rule Like terms | $4p$ and $-7p$
+~check When $p$ is $1$ the parts are $13$ and $-5$, a total of $8$.
+= $-3p + 11$
+?? (4*1+9)+(-7*1+2)==-3*1+11
+(b) [2] Subtract $(x - 8)$ from $(6x - 3)$.
+~plan The expression being taken away is the one after "subtract".
+>> $6x - 3 - x + 8$ || Change both signs in $x - 8$. || M1
+~rule Subtracting a number | each term of $x - 8$
+>> $5x + 5$ || Combine like terms. || A1
+~check Adding $x - 8$ back to $5x + 5$ gives $6x - 3$.
+= $5x + 5$
+?? (6*2-3)-(2-8)==5*2+5
+@@frq On-level | Fraction coefficients
+(a) [3] Simplify $\left(\dfrac12 b + 3\right) - \left(\dfrac14 b - 5\right)$.
+~plan Remove the second bracket with its signs changed, then work in quarters.
+>> $\dfrac12 b + 3 - \dfrac14 b + 5$ || Subtract each term of the second bracket. || M1
+>> $\dfrac24 b - \dfrac14 b + 8$ || Write the coefficients in quarters. || M1
+~rule Equivalent fractions | $\dfrac12 = \dfrac24$
+>> $\dfrac14 b + 8$ || Combine the terms that are alike. || A1
+~rule Like terms | $\dfrac24 b$ and $-\dfrac14 b$
+~check At $b = 4$: $5 - (-4) = 9$, and $1 + 8 = 9$.
+= $\dfrac14 b + 8$
+?? (R(1,2)*4+3)-(R(1,4)*4-5)==R(1,4)*4+8
+(b) [1] Find its value when $b = -12$.
+~plan Substitute into the short form.
+>> $5$ || Take a quarter of $-12$ and add $8$. || A1
+~skip rule: this step is plain arithmetic
+~check A quarter of $-12$ is $-3$, and three short of eight is five.
+= $5$
+?? R(1,4)*(-12)+8==5
+@@frq Advanced | Two shops
+Shop A charges $\$12$ plus $\$3$ for each badge. Shop B charges $\$4$ plus $\$5$ for each badge.
+
+(a) [2] Write an expression for how much more shop A charges than shop B for $n$ badges.
+~plan Write each cost, then subtract B from A.
+>> $(3n + 12) - (5n + 4)$ || Write the difference of the two costs. || M1
+>> $8 - 2n$ || Change the signs of B and combine. || A1
+~rule Like terms | $3n$ and $-5n$
+~check For no badges, A is $\$8$ dearer, matching the fixed fees.
+= $8 - 2n$
+?? (3*10+12)-(5*10+4)==8-2*10
+(b) [3] For which number of badges do they charge the same, and which shop is cheaper for $6$ badges?
+~plan The difference is zero when they match, and its sign shows which is dearer.
+>> $8 - 2n = 0$ gives $n = 4$ || Set the difference to zero. || M1
+~rule Balancing an equation | add $2n$, then halve
+>> At $n = 6$ the difference is $-4$ || Substitute $6$ into the expression. || M1
+>> Shop A is cheaper by $\$4$ || Read the negative sign. || A1
+~check At $6$ badges A costs $30$ and B costs $34$.
+= Same at $4$ badges; shop A is cheaper for $6$
+?? 3*4+12==5*4+4 and (3*6+12)-(5*6+4)==-4
+@@page 3 | Factoring linear expressions | Factoring a linear expression | 2 | Expressions | NC
+Take a common factor or coefficient out of an expression.
+@@mcq GCF
+Which is the factored form of $12x + 18$ using the greatest common factor?
+* $6(2x + 3)$ :: $6$ is the greatest number that divides both.
+- $3(4x + 6)$ :: $4x$ and $6$ still share a factor. ::: Took out a common factor that was not the greatest.
+- $6(2x + 18)$ :: Both terms must be divided. ::: Divided only the first term.
+- $12(x + 6)$ :: $12$ does not divide $18$. ::: Took the coefficient as the factor.
+~plan Find the largest number that divides both $12$ and $18$, then divide each term by it.
+>> $12x + 18 = 6(2x + 3)$ || Divide each term by $6$.
+~rule Greatest common factor | of $12$ and $18$
+~check Multiplying out $6(2x + 3)$ rebuilds both terms.
+?? 6*(2*5+3)==12*5+18
+@@mcq Negative factor
+Factor $-4$ out of $-8y + 20$.
+* $-4(2y - 5)$ :: $-4 \times 2y = -8y$ and $-4 \times (-5) = 20$.
+- $-4(2y + 5)$ :: That gives $-20$. ::: Kept the sign of the second term.
+- $-4(-2y + 5)$ :: That gives $+8y$. ::: Did not change either sign.
+- $-4(2y - 20)$ :: $20$ must be divided by $-4$. ::: Divided only the first term.
+~plan Divide every term by $-4$, so both signs change.
+>> $-8y \div (-4) = 2y$ and $20 \div (-4) = -5$ || Divide each term by the factor.
+~rule Signs in a quotient | for each term
+>> $-4(2y - 5)$ || Write the factor outside the bracket.
+~rule Distributive property | used backwards
+~check Expanding gives $-8y + 20$ again.
+?? -4*(2*3-5)==-8*3+20
+@@mcq Fraction factor
+Which is equal to $\dfrac13 x - 2$?
+* $\dfrac13 (x - 6)$ :: A third of $6$ is $2$.
+- $\dfrac13 (x - 2)$ :: That gives $-\dfrac23$. ::: Did not divide the constant by the factor.
+- $\dfrac13 (x - \dfrac23)$ :: Dividing by a third multiplies by $3$. ::: Multiplied $2$ by the factor.
+- $3(x - 6)$ :: The factor is a third. ::: Used the reciprocal as the factor.
+~plan To take out $\dfrac13$, divide each term by $\dfrac13$, which triples it.
+>> $-2 \div \dfrac13 = -6$, giving $\dfrac13 (x - 6)$ || Divide each term by the factor.
+~rule Dividing fractions | $-2 \div \dfrac13$
+~check A third of $x$ take a third of $6$ is the original.
+?? R(1,3)*(9-6)==R(1,3)*9-2
+@@frq Basic | Factor two expressions
+(a) [2] Factor $15a - 25$ completely.
+~plan The greatest number dividing both is the factor.
+>> $5 \times 3a - 5 \times 5$ || Write each term as $5$ times something. || M1
+~rule Greatest common factor | of $15$ and $25$
+>> $5(3a - 5)$ || Put the $5$ outside. || A1
+~check Distributing the five restores $15a - 25$.
+= $5(3a - 5)$
+?? 5*(3*4-5)==15*4-25
+(b) [2] Factor $24m + 16n + 8$ completely.
+~plan All three terms must be divisible by the factor.
+>> $8 \times 3m + 8 \times 2n + 8 \times 1$ || Divide each term by $8$. || M1
+~rule Greatest common factor | of $24$, $16$ and $8$
+>> $8(3m + 2n + 1)$ || Keep the $1$ for the last term. || A1
+~check The last term would be lost without the $1$ inside.
+= $8(3m + 2n + 1)$
+?? 8*(3*2+2*3+1)==24*2+16*3+8
+@@frq On-level | Side lengths
+The perimeter of a square is $20t + 36$ cm.
+
+[[geo auto 170 170 | poly 0,0 4,0 4,4 0,4 | tick 0,0 4,0 1 | tick 4,0 4,4 1 | tick 4,4 0,4 1 | tick 0,4 0,0 1]]
+
+(a) [2] Find the length of one side.
+~plan Four equal sides make the perimeter, so take out a factor of four.
+>> $20t + 36 = 4(5t + 9)$ || Factor out $4$. || M1
+~rule Distributive property | used backwards
+>> $5t + 9$ cm || The bracket is one side. || A1
+~check Four sides of $5t + 9$ give the perimeter.
+= $5t + 9$ cm
+?? 4*(5*2+9)==20*2+36
+(b) [2] Find the side length when $t = 0.6$.
+~plan Put the value into the side expression.
+>> $5(0.6) + 9$ || Substitute $t = 0.6$. || M1
+>> $12$ cm || Multiply, then add. || A1
+~skip rule: this is substitution
+~check The perimeter is then $48$ cm, which is $20(0.6) + 36$.
+= $12$ cm
+?? 5*0.6+9==12
+@@frq Advanced | Sharing equally
+A class of $6$ groups receives $18b + 42$ counters.
+
+(a) [2] Show that each group can receive the same number, and give it.
+~plan Equal sharing works if $6$ is a factor of both terms.
+>> $18b + 42 = 6(3b + 7)$ || Factor out $6$. || M1
+~rule Greatest common factor | of $18$ and $42$
+>> Each group gets $3b + 7$ || Read the bracket. || A1
+~check Six groups of $3b + 7$ use every counter.
+= $3b + 7$
+?? 6*(3*5+7)==18*5+42
+(b) [3] The counters are shared among $4$ groups instead. Can it be done with no counters left for every whole number $b$? Explain.
+~plan Test whether $4$ divides both terms, then try a value of $b$.
+>> $18$ and $42$ are not multiples of $4$ || Check each coefficient. || M1
+>> At $b = 2$ the total is $78$, and $78 \div 4 = 19.5$ || Test a value. || M1
+>> No, it does not work for every $b$ || State the conclusion with the example. || R1
+~skip rule: one counter example settles this
+~check For $b = 1$ it happens to work, $60 \div 4 = 15$, so one lucky value proves nothing.
+= No
+?? (18*2+42)%4==2
+@@page 4 | One-step equations | Solving equations using addition, subtraction, multiplication or division | 1 | Equations | NC
+Undo one operation to solve an equation.
+@@mcq Add or subtract
+What is the solution of $x - 3.4 = -1.2$?
+* $x = 2.2$ :: $-1.2 + 3.4 = 2.2$.
+- $x = -4.6$ :: Add $3.4$ to undo subtracting. ::: Subtracted again instead of undoing.
+- $x = -2.2$ :: The larger size is positive. ::: Lost the sign when adding.
+- $x = 4.6$ :: $-1.2$ is negative. ::: Added the sizes of the two numbers.
+~plan $3.4$ has been taken from $x$, so put it back on both sides.
+>> $x = -1.2 + 3.4 = 2.2$ || Add $3.4$ to both sides.
+~rule Balancing an equation | add $3.4$
+~check Substituting, $2.2 - 3.4$ is $-1.2$.
+?? abs(2.2-3.4+1.2)<1e-9
+@@mcq Multiply or divide
+What is the solution of $\dfrac{y}{-5} = 7$?
+* $y = -35$ :: Multiply both sides by $-5$.
+- $y = 35$ :: The sign of $-5$ comes too. ::: Multiplied by $5$ instead of $-5$.
+- $y = 12$ :: Division is undone by multiplication. ::: Added $5$ to $7$.
+- $y = -\dfrac{7}{5}$ :: Undo the division by multiplying. ::: Divided again.
+~plan $y$ is divided by $-5$, so multiply both sides by $-5$.
+>> $y = 7 \times (-5) = -35$ || Multiply both sides by $-5$.
+~rule Multiplying both sides | $c = -5$
+~check A fifth of $-35$ with the sign flipped is $7$.
+?? -35/-5==7
+@@mcq Reciprocal
+To solve $\dfrac34 z = 12$, what is the best single step?
+* Multiply both sides by $\dfrac43$ :: That turns the coefficient into $1$.
+- Multiply both sides by $\dfrac34$ :: That squares the coefficient. ::: Used the coefficient itself.
+- Subtract $\dfrac34$ from both sides :: The fraction multiplies $z$. ::: Treated multiplication as addition.
+- Divide both sides by $\dfrac43$ :: That is multiplying by $\dfrac34$ again. ::: Used the reciprocal and the wrong operation.
+~plan The aim is a coefficient of one, and a reciprocal does that.
+>> $z = 12 \times \dfrac43 = 16$ || Multiply both sides by the reciprocal.
+~rule Reciprocal | of $\dfrac34$
+~check Three quarters of $16$ is $12$.
+?? R(3,4)*16==12
+@@frq Basic | Solve two equations
+(a) [2] $n + 8.5 = 2$
+~plan Take $8.5$ from both sides.
+>> $n = 2 - 8.5$ || Subtract $8.5$ from both sides. || M1
+~rule Balancing an equation | subtract $8.5$
+>> $n = -6.5$ || Work out the difference. || A1
+~check Adding $8.5$ to $-6.5$ lands on $2$.
+= $n = -6.5$
+?? 2-8.5==-6.5
+(b) [2] $-9w = 72$
+~plan $w$ is multiplied by $-9$, so divide by $-9$.
+>> $w = \dfrac{72}{-9}$ || Divide both sides by $-9$. || M1
+~rule Multiplying both sides | divide by $-9$
+>> $w = -8$ || Work out the quotient. || A1
+~check Nine lots of $-8$, with the sign reversed, give $72$.
+= $w = -8$
+?? -9*(-8)==72
+@@frq On-level | A savings goal
+Maya saves $\dfrac{2}{5}$ of her money, which is $\$34$.
+
+(a) [2] Write and solve an equation for her total money $m$.
+~plan Two fifths of the unknown total equals the amount saved.
+>> $\dfrac25 m = 34$ || Write the sentence as an equation. || M1
+>> $m = 85$ || Multiply both sides by $\dfrac52$. || A1
+~rule Reciprocal | of $\dfrac25$
+~check A fifth of $85$ is $17$, so two fifths is $34$.
+= $m = 85$
+?? R(2,5)*85==34
+(b) [2] She spends $\$19.75$ of the rest. How much of the rest is left?
+~plan Find what was not saved, then take away the spending.
+>> $85 - 34 = 51$ || Find the money not saved. || M1
+>> $\$31.25$ || Subtract the purchase. || A1
+~skip rule: this step is plain arithmetic
+~check Saved, spent and left total $34 + 19.75 + 31.25 = 85$.
+= $\$31.25$
+?? 34+19.75+31.25==85
+@@frq Advanced | Same solution
+The equation $x + 14 = 5$ has the same solution as $kx = 36$.
+
+(a) [2] Solve the first equation.
+~plan Undo adding $14$.
+>> $x = 5 - 14$ || Subtract $14$ from both sides. || M1
+>> $x = -9$ || Work out the difference. || A1
+~rule Balancing an equation | subtract $14$
+~check Minus nine plus fourteen is five.
+= $x = -9$
+?? -9+14==5
+(b) [2] Find $k$.
+~plan The solution from (a) must work in the second equation.
+>> $k(-9) = 36$ || Substitute $x = -9$. || M1
+>> $k = -4$ || Divide both sides by $-9$. || A1
+~rule Signs in a quotient | signs differ
+~check With $k = -4$, the product $-4 \times -9$ is $36$.
+= $k = -4$
+?? -4*-9==36
+@@page 5 | Two-step equations | Solving two-step equations | 4 | Equations | NC
+Undo two operations in the reverse order.
+@@mcq First step
+What is the best first step to solve $4x - 7 = 25$?
+* Add $7$ to both sides :: Undo the subtraction before the multiplication.
+- Divide both sides by $7$ :: $7$ is not a factor on the left. ::: Divided by the constant.
+- Subtract $7$ from both sides :: That makes $-14$ on the left. ::: Repeated the operation instead of undoing it.
+- Subtract $4$ from both sides :: $4$ multiplies $x$. ::: Treated the coefficient as a term.
+~plan Undo the last operation done to $x$ first.
+>> $4x - 7 + 7 = 25 + 7$ || Add $7$ to both sides.
+~rule Balancing an equation | add $7$
+~check Then $4x = 32$, one step from the answer.
+?? 4*8-7==25
+@@mcq Brackets
+What is the solution of $3(x + 5) = -12$?
+* $x = -9$ :: $x + 5 = -4$.
+- $x = -17$ :: Divide by $3$ before subtracting. ::: Subtracted $5$ from $-12$ first.
+- $x = 1$ :: $-12 \div 3 = -4$. ::: Lost the negative sign.
+- $x = -\dfrac{17}{3}$ :: The $3$ multiplies the whole bracket. ::: Multiplied only $x$ by $3$.
+~plan The bracket is one quantity multiplied by three, so divide first.
+>> $x + 5 = -4$ || Divide both sides by $3$.
+~rule Multiplying both sides | divide by $3$
+>> $x = -9$ || Subtract $5$.
+~rule Balancing an equation | subtract $5$
+~check Three times $-4$ is $-12$.
+?? 3*(-9+5)==-12
+@@mcq Negative coefficient
+What is the solution of $11 - 2t = 3$?
+* $t = 4$ :: $-2t = -8$.
+- $t = -4$ :: A negative over a negative is positive. ::: Lost a negative sign in the division.
+- $t = 7$ :: Divide by the coefficient last. ::: Subtracted $2$ from $9$.
+- $t = -7$ :: Subtract $11$ from both sides. ::: Added $11$ to $3$.
+~plan Move the $11$ first, keeping the minus sign with $2t$.
+>> $-2t = 3 - 11 = -8$ || Subtract $11$ from both sides.
+~rule Balancing an equation | subtract $11$
+>> $t = 4$ || Divide both sides by $-2$.
+~rule Signs in a quotient | both negative
+~check Putting $4$ back: $11 - 8$ is $3$.
+?? 11-2*4==3
+@@frq Basic | Solve
+(a) [2] $5k + 8 = -17$
+~plan Remove the $8$, then the $5$.
+>> $5k = -25$ || Subtract $8$ from both sides. || M1
+~rule Balancing an equation | subtract $8$
+>> $k = -5$ || Divide both sides by $5$. || A1
+~check Five times $-5$ plus eight is $-17$.
+= $k = -5$
+?? 5*-5+8==-17
+(b) [2] $\dfrac{h}{4} - 6 = 1.5$
+~plan Add the $6$, then undo the division by four.
+>> $\dfrac{h}{4} = 7.5$ || Add $6$ to both sides. || M1
+>> $h = 30$ || Multiply both sides by $4$. || A1
+~rule Multiplying both sides | $c = 4$
+~check A quarter of $30$ is $7.5$, and six less is $1.5$.
+= $h = 30$
+?? 30/4-6==1.5
+@@frq On-level | Taxi fare
+A taxi charges $\$4.50$ to start and $\$1.80$ for each kilometer. A ride costs $\$18.90$.
+
+(a) [3] Write and solve an equation for the distance $d$ in kilometers.
+~plan The total is the start fee plus the rate times the distance.
+>> $4.50 + 1.80d = 18.90$ || Write the cost as an equation. || M1
+>> $1.80d = 14.40$ || Subtract the start fee. || M1
+~rule Balancing an equation | subtract $4.50$
+>> $d = 8$ || Divide by the rate. || A1
+~check Eight kilometers at $1.80$ is $14.40$, plus the fee.
+= $8$ km
+?? abs(4.50+1.80*8-18.90)<1e-9
+(b) [1] How much would $12$ km cost?
+~plan Use the same expression with the new distance.
+>> $\$26.10$ || Put $d = 12$ into $4.50 + 1.80d$. || A1
+~skip rule: this step is plain arithmetic
+~check Four more kilometers add $\$7.20$ to $\$18.90$.
+= $\$26.10$
+?? abs(4.50+1.80*12-26.10)<1e-9
+@@frq Advanced | Number puzzle
+I multiply a number by $-3$, add $10$, then divide by $4$. The result is $-5$.
+
+(a) [3] Write an equation and find the number.
+~plan Write the steps as one equation, then undo them from the last to the first.
+>> $\dfrac{-3n + 10}{4} = -5$ || Let $n$ be the number and record each step. || M1
+>> $-3n + 10 = -20$ || Multiply both sides by $4$. || M1
+~rule Multiplying both sides | $c = 4$
+>> $n = 10$ || Subtract $10$, then divide by $-3$. || A1
+~check Following the steps from $10$: $-30$, then $-20$, then $-5$.
+= $n = 10$
+?? (-3*10+10)/4==-5
+(b) [2] Without solving again, say what the result would be if the number were $2$ more.
+~plan An increase of two changes the product first, and the effect passes through.
+>> $-3 \times 2 = -6$ extra before dividing || Find the change in the top. || M1
+>> $-6.5$ || Add $\dfrac{-6}{4}$ to $-5$. || A1
+~skip rule: this step is plain arithmetic
+~check With $n = 12$: $(-36 + 10) \div 4 = -6.5$.
+= $-6.5$
+?? (-3*12+10)/4==-6.5
+@@page 6 | Writing equations from situations | Writing and solving an equation from a sentence or situation | 5 | Equations | NC
+Turn words into an equation, solve it and check it against the story.
+@@mcq Sentence
+Which equation says "six less than twice a number is $40$"?
+* $2n - 6 = 40$ :: Twice the number comes first, then six is taken away.
+- $6 - 2n = 40$ :: "Six less than" takes six from what follows. ::: Reversed the order of the subtraction.
+- $2(n - 6) = 40$ :: Only the number is doubled. ::: Subtracted before doubling.
+- $2n + 6 = 40$ :: "Less than" means subtract. ::: Added where the words say less.
+~plan Translate in pieces: "twice a number" first, then "six less than" it.
+>> $2n - 6 = 40$ || Put the words into symbols.
+~skip rule: this translates words
+~check The solution $23$ gives $46 - 6 = 40$.
+?? 2*23-6==40
+@@mcq Situation
+Sam buys $4$ equal tickets and pays a $\$3$ booking fee. The total is $\$47$. Which equation gives the price $p$?
+* $4p + 3 = 47$ :: Four tickets and one fee.
+- $4(p + 3) = 47$ :: The fee is paid once. ::: Charged the fee on every ticket.
+- $3p + 4 = 47$ :: Four tickets cost $4p$. ::: Swapped the number of tickets with the fee.
+- $4p - 3 = 47$ :: A fee is added. ::: Subtracted the fee.
+~plan Ask which cost repeats and which happens only once.
+>> $4p + 3 = 47$ || Add the once-only fee to the four tickets.
+~skip rule: this models the story
+~check At $\$11$ a ticket the total is $44 + 3 = 47$.
+?? 4*11+3==47
+@@mcq Meaning
+In the equation $25 - 1.5w = 10$, a tank starts with $25$ liters. What can $w$ stand for?
+* The number of minutes, losing $1.5$ liters each minute :: The amount falls at a steady rate.
+- The liters left in the tank :: The liters left are $10$. ::: Took the unknown to be the final amount.
+- The rate of filling in liters per minute :: The tank is losing water. ::: Ignored the minus sign.
+- The starting amount :: That is $25$. ::: Chose a number already given.
+~plan Read each number in the equation as part of the story and see what is missing.
+>> $1.5w$ is the amount lost, so $w$ counts time || Match each term to a quantity.
+~skip rule: this reads an equation
+~check After $10$ minutes $15$ liters are gone and $10$ remain.
+?? 25-1.5*10==10
+@@frq Basic | Consecutive steps
+(a) [3] Three friends share a bill equally, and each adds a $\$2$ tip. Each pays $\$13$. Write and solve an equation for the bill $b$.
+~plan Each person pays a third of the bill plus a tip.
+>> $\dfrac{b}{3} + 2 = 13$ || Write one person's payment. || M1
+>> $\dfrac{b}{3} = 11$ || Subtract the tip. || M1
+~rule Balancing an equation | subtract $2$
+>> $b = 33$ || Multiply by $3$. || A1
+~check A third of $33$ is $11$, and the tip takes it to $13$.
+= $\$33$
+?? R(33,3)+2==13
+(b) [1] How much did the three friends pay together?
+~plan Multiply one payment by three.
+>> $\$39$ || Triple $\$13$. || A1
+~skip rule: this step is plain arithmetic
+~check The bill of $33$ plus three tips of $2$ agrees.
+= $\$39$
+?? 3*13==39
+@@frq On-level | A rectangle's sides
+The length of a rectangle is $5$ cm more than its width. The perimeter is $58$ cm.
+
+[[geo auto 260 170 | poly 0,0 7,0 7,4 0,4 | side 7,0 0,0 w + 5 | side 7,4 7,0 w]]
+
+(a) [3] Find the width.
+~plan Name the width $w$, write the length from it, and use the perimeter.
+>> $2w + 2(w + 5) = 58$ || Let $w$ be the width and add all four sides. || M1
+~rule Perimeter of a rectangle | $l = w + 5$
+>> $4w + 10 = 58$ || Expand and combine. || M1
+>> $w = 12$ cm || Subtract $10$, then divide by $4$. || A1
+~rule Balancing an equation | subtract $10$
+~check Sides $17$ and $12$ give a perimeter of $58$.
+= $12$ cm
+?? 2*12+2*17==58
+(b) [2] Find the area.
+~plan Use the two side lengths found.
+>> $12 \times 17$ || Multiply width by length. || M1
+~rule Area of a rectangle | $w = 12$, $l = 17$
+>> $204$ cm² || Work out the product. || A1
+~check It is $12 \times 17 = 12 \times 10 + 12 \times 7$.
+= $204$ cm²
+?? 12*17==204
+@@frq Advanced | Two phone plans
+Plan A costs $\$8$ plus $\$0.20$ for each minute. Plan B costs $\$14$ and includes $50$ minutes, then $\$0.50$ for each extra minute.
+
+(a) [2] How many minutes does plan A allow for $\$20$?
+~plan Set plan A's cost equal to the money available.
+>> $8 + 0.2m = 20$ || Write the cost equation. || M1
+>> $m = 60$ || Subtract $8$ and divide by $0.2$. || A1
+~rule Balancing an equation | subtract $8$
+~check Sixty minutes at $20$ cents cost $12$ dollars, plus $8$.
+= $60$ minutes
+?? abs(8+0.2*60-20)<1e-9
+(b) [3] Which plan allows more minutes for $\$20$?
+~plan Do the same for plan B, remembering the included minutes.
+>> $14 + 0.5x = 20$ || Let $x$ be the minutes above $50$. || M1
+~rule Balancing an equation | subtract $14$
+>> $x = 12$, so $62$ minutes || Add the included $50$. || A1
+>> Plan B, by $2$ minutes || Compare $62$ with $60$. || R1
+~check At $62$ minutes A would cost $20.40$, over the budget.
+= Plan B
+?? 8+0.2*62>20

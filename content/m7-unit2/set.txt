@@ -1,0 +1,163 @@
+@@mcq 1 | Decimal form
+What is $-\dfrac{9}{40}$ as a decimal?
+* $-0.225$ :: $9 \div 40 = 0.225$.
+- $-0.94$ :: The digits of a fraction are not its decimal. ::: Wrote $9$ and $4$ after the point.
+- $-4.\overline{4}$ :: The size is less than $1$. ::: Divided $40$ by $9$.
+- $-0.0225$ :: Check the place value. ::: Moved the point one place too far.
+~plan Divide, and keep the negative sign.
+>> $-\dfrac{9}{40} = -\dfrac{225}{1000} = -0.225$ || Scale the fraction to thousandths.
+~rule Equivalent fractions | $k = 25$
+~check Forty copies of $0.225$ make exactly $9$.
+?? -R(9,40)==-R(225,1000)
+@@mcq 2 | Sum
+What is $\dfrac{1}{3} + \left(-\dfrac{3}{4}\right)$?
+* $-\dfrac{5}{12}$ :: $\dfrac{4}{12} - \dfrac{9}{12}$.
+- $-\dfrac{2}{7}$ :: Use a common denominator. ::: Added tops and bottoms.
+- $\dfrac{5}{12}$ :: The negative size is larger. ::: Took the wrong sign.
+- $-\dfrac{13}{12}$ :: The signs differ. ::: Added the sizes.
+~plan Put both over twelve and compare the sizes.
+>> $\dfrac{4}{12} + \left(-\dfrac{9}{12}\right) = -\dfrac{5}{12}$ || Change to twelfths and combine.
+~rule Adding with different signs | sizes $\dfrac{9}{12}$ and $\dfrac{4}{12}$
+~check Adding $\dfrac34$ to the result returns $\dfrac13$.
+?? R(1,3)-R(3,4)==-R(5,12)
+@@mcq 3 | Distance
+The distance between $-6.2$ and $x$ is $2.5$, and $x > -6.2$. What is $x$?
+* $-3.7$ :: $-6.2 + 2.5$.
+- $-8.7$ :: That is to the left of $-6.2$. ::: Moved the wrong way.
+- $3.7$ :: The point is still left of zero. ::: Dropped the sign.
+- $8.7$ :: Only $2.5$ units from $-6.2$. ::: Added the sizes.
+~plan Moving right means adding the distance.
+>> $x = -6.2 + 2.5 = -3.7$ || Move $2.5$ units to the right of $-6.2$.
+~rule Distance on a number line | $c = -6.2$
+~check The gap between the answer and $-6.2$ is the required $2.5$.
+?? abs(-6.2+2.5+3.7)<1e-9
+@@mcq 4 | Product
+What is $\left(-\dfrac{2}{3}\right)^2 \times (-9)$?
+* $-4$ :: $\dfrac49 \times (-9)$.
+- $4$ :: Only the square becomes positive. ::: Lost the sign of $-9$.
+- $12$ :: The fraction is squared, not doubled. ::: Doubled the fraction and lost a sign.
+- $-6$ :: Square both top and bottom. ::: Squared neither and multiplied $\dfrac23$ by $9$.
+~plan Do the power first, then the multiplication.
+>> $\dfrac49 \times (-9) = -4$ || Square the fraction and multiply by $-9$.
+~rule Order of operations | power before multiplication
+~check One negative factor remains after squaring.
+?? (-R(2,3))**2*(-9)==-4
+@@frq 1 | On-level | Comparing lengths
+Three planks measure $\dfrac{13}{8}$ m, $1.6$ m and $1\dfrac{2}{3}$ m.
+
+(a) [3] Order them from shortest to longest.
+~plan Change all three into decimals, keeping enough places to tell them apart.
+>> $\dfrac{13}{8} = 1.625$ || Divide $13$ by $8$. || M1
+~rule Fraction as a division | $a = 13$, $b = 8$
+>> $1\dfrac23 = 1.6666\ldots$ || Divide $2$ by $3$. || M1
+~rule Repeating decimal
+>> $1.6,\; \dfrac{13}{8},\; 1\dfrac23$ || Compare digit by digit. || A1
+~check The gaps are about $2.5$ cm and $4$ cm.
+= $1.6,\; \dfrac{13}{8},\; 1\dfrac23$
+?? R(16,10)<R(13,8)<R(5,3)
+(b) [1] Find the difference between the longest and the shortest as a fraction.
+~plan Write $1.6$ as a fraction and subtract.
+>> $\dfrac53 - \dfrac85 = \dfrac{1}{15}$ m || Subtract using denominator $15$. || A1
+~rule Adding fractions | $\dfrac{25}{15} - \dfrac{24}{15}$
+~check One fifteenth of a meter is about $6.7$ cm.
+= $\dfrac{1}{15}$ m
+?? R(5,3)-R(8,5)==R(1,15)
+@@frq 2 | On-level | A bank card
+A card balance is $-\$36.80$. A payment of $\$50$ is made, then a purchase of $\$27.45$.
+
+(a) [3] Find the balance now.
+~plan A payment raises the balance and a purchase lowers it.
+>> $-36.80 + 50 + (-27.45)$ || Write the balance as a signed sum. || M1
+>> $13.20 + (-27.45)$ || Add the payment first. || M1
+~rule Adding with different signs | sizes $50$ and $36.80$
+>> $-\$14.25$ || Add the purchase. || A1
+~rule Adding with different signs | sizes $27.45$ and $13.20$
+~check Both debts total $64.25$, which is $14.25$ more than the payment.
+= $-\$14.25$
+?? abs(-36.80+50-27.45+14.25)<1e-9
+(b) [1] What payment clears the balance?
+~plan The payment must be the opposite of the balance.
+>> $\$14.25$ || Take the opposite. || A1
+~rule Opposites | $a = -14.25$
+~check After paying, the balance is zero.
+= $\$14.25$
+@@frq 3 | On-level | Two elevations
+A lake surface is at $12\dfrac12$ m and its deepest point is at $-20\dfrac34$ m.
+
+(a) [2] How deep is the lake at this point?
+~plan The depth is the distance between the two elevations.
+>> $12\dfrac12 - \left(-20\dfrac34\right)$ || Subtract the bottom elevation from the top. || M1
+~rule Distance on a number line | $x = 12\dfrac12$, $c = -20\dfrac34$
+>> $33\dfrac14$ m || Add the two sizes. || A1
+~check Climbing $33.25$ m from the deepest point reaches the surface height.
+= $33\dfrac14$ m
+?? R(25,2)+R(83,4)==R(133,4)
+(b) [2] The water level drops by $1\dfrac{5}{8}$ m. Find the new surface elevation.
+~plan A drop is taken away from the surface level.
+>> $12\dfrac48 - 1\dfrac58$ || Write both in eighths and subtract. || M1
+~rule Equivalent fractions | $\dfrac12 = \dfrac48$
+>> $10\dfrac78$ m || Borrow one whole as eight eighths. || A1
+~check Putting the lost water back restores the old level of $12.5$ m.
+= $10\dfrac78$ m
+?? R(25,2)-R(13,8)==R(87,8)
+@@frq 4 | On-level | Ribbon
+A roll holds $9.6$ m of ribbon.
+
+(a) [2] How many pieces of $\dfrac{4}{5}$ m can be cut?
+~plan Count how many pieces fit into the roll.
+>> $9.6 \div 0.8$ || Write the piece length as a decimal and divide. || M1
+~rule Fraction as a division | $4 \div 5 = 0.8$
+>> $12$ pieces || Work out the quotient. || A1
+~check Laying twelve pieces end to end uses the whole roll.
+= $12$ pieces
+?? abs(9.6/0.8-12)<1e-9
+(b) [2] Each piece is cut into thirds. How long is each small piece?
+~plan One third of a piece is a multiplication by one third.
+>> $\dfrac45 \times \dfrac13$ || Take one third of the piece. || M1
+~rule Multiplying fractions | $\dfrac45$ and $\dfrac13$
+>> $\dfrac{4}{15}$ m || Multiply tops and bottoms. || A1
+~check Three of them make $\dfrac{12}{15} = \dfrac45$ m.
+= $\dfrac{4}{15}$ m
+?? R(4,5)/3==R(4,15)
+@@frq 2,3,4 | Multistage | A hiking day
+A hiker starts at an elevation of $150.5$ m. She walks downhill, changing elevation by $-12.4$ m each kilometer for $5$ km.
+
+(a) [2] Find her elevation after the $5$ km.
+~plan Five equal changes make one product.
+>> $150.5 + 5 \times (-12.4)$ || Add five changes to the start. || M1
+~rule Signs in a product | one negative factor
+>> $88.5$ m || Take $62$ from $150.5$. || A1
+~rule Adding with different signs | sizes $150.5$ and $62$
+~check Rounding to whole numbers, she starts near $150$ and drops about $60$.
+= $88.5$ m
+?? abs(150.5-5*12.4-88.5)<1e-9
+(b) [3] She then climbs to $130$ m over $\dfrac{5}{2}$ km. Find the average change per kilometer.
+~plan Find the change first, then share it over the distance.
+>> $130 - 88.5 = 41.5$ || Subtract the start of the climb from the end. || M1
+~rule Change | new $130$, old $88.5$
+>> $41.5 \div \dfrac52$ || Divide by the distance. || M1
+~rule Dividing fractions | divide by $\dfrac52$
+>> $16.6$ m per km || Multiply by $\dfrac25$. || A1
+~check At that rate, two and a half kilometers gain $41.5$ m, as needed.
+= $16.6$ m per km
+?? abs(41.5/2.5-16.6)<1e-9
+@@frq 1,4 | Multistage | A recipe
+A recipe for $6$ people uses $\dfrac{3}{4}$ kg of rice and $0.45$ liter of stock.
+
+(a) [2] How much rice is needed for each person?
+~plan Share the total rice among six.
+>> $\dfrac34 \div 6$ || Divide the rice by the number of people. || M1
+~rule Dividing fractions | $6 = \dfrac61$
+>> $\dfrac18$ kg || Multiply by $\dfrac16$ and reduce. || A1
+~check Six eighths make three quarters.
+= $\dfrac18$ kg
+?? R(3,4)/6==R(1,8)
+(b) [3] How much stock is needed for $10$ people? Give a fraction.
+~plan Find the amount for one person, then multiply by ten.
+>> $0.45 \div 6 = 0.075$ || Find the stock for one person. || M1
+>> $0.075 \times 10 = 0.75$ || Multiply by ten people. || M1
+>> $\dfrac34$ liter || Write the decimal as a fraction. || A1
+~rule Equivalent fractions | $\dfrac{75}{100} = \dfrac34$
+~check Ten people is $\dfrac53$ of six, and $\dfrac53 \times 0.45 = 0.75$.
+= $\dfrac34$ liter
+?? abs(0.45/6*10-0.75)<1e-9

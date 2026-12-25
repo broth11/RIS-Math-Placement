@@ -496,3 +496,5 @@ Subtracting a number | $a - b = a + (-b)$ | Taking away $b$ lands in the same pl
 Signs in a product | same signs give a positive product, different signs a negative one | $3 \times (-4)$ is three moves of $-4$, and turning the sign of a factor turns the product.
 Signs in a quotient | same signs give a positive quotient, different signs a negative one | Division undoes multiplication, so the signs follow the same pattern.
 Change | $\text{change} = \text{new} - \text{old}$ | The change is what must be added to the old value to reach the new one.
+Fraction as a division | $\dfrac{a}{b} = a \div b$ | Sharing $a$ wholes among $b$ people gives each one $\dfrac{a}{b}$ of a whole.
+Multiplying both sides | if $a = b$, then $ac = bc$, and the same for dividing by a number that is not $0$ | Equal amounts stay equal when both are scaled in the same way.
