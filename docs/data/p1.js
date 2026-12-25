@@ -516,7 +516,15 @@ window.UNITS.p1={
         {
          "w": "[[plot -1 16 -0.5 5 | fn 0.04x^2 ; 0 5 | fn 1+0.4(x-5) ; 5 10 | fn 3+0.4(x-10)-0.04(x-10)^2 ; 10 15 | pt 5,1 nw (5, 1) | pt 10,3 nw (10, 3) | pt 15,4 n (15, 4) | step 5 1 | xl t | yl d]]",
          "r": "Mark the three points and draw a curve that bends up, then a line, then a curve that bends down.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Concavity",
+           "concave up: the rate of change is increasing; concave down: the rate of change is decreasing",
+           ""
+          ]
+         ],
+         "y": "The graph bends upward when each step up is bigger than the one before it, and downward when each step up is smaller."
         },
         {
          "w": "The graph starts at $(0, 0)$, never falls, and is flat at $t = 15$.",
@@ -1005,7 +1013,7 @@ window.UNITS.p1={
      "type": "frq",
      "level": "On-level",
      "title": "Closing in on a point",
-     "stem": "$f(x) = x^3 - 2x$.",
+     "stem": "$f(x) = x^3 - 3x$.",
      "parts": [
       {
        "label": "a",
@@ -1016,8 +1024,8 @@ window.UNITS.p1={
          "p": "Each rate needs the outputs at both ends. Keep three decimal places."
         },
         {
-         "w": "$\\dfrac{4 - 3.059}{0.1} = 9.41$",
-         "r": "Use $f(1.9) = 3.059$ and $f(2) = 4$.",
+         "w": "$\\dfrac{2 - 1.159}{0.1} = 8.41$",
+         "r": "Use $f(1.9) = 1.159$ and $f(2) = 2$.",
          "m": "A1",
          "rules": [
           [
@@ -1029,15 +1037,15 @@ window.UNITS.p1={
          "y": "It is the slope of the straight line that joins the two points of the graph."
         },
         {
-         "w": "$\\dfrac{5.061 - 4}{0.1} = 10.61$",
-         "r": "Use $f(2.1) = 5.061$ and $f(2) = 4$.",
+         "w": "$\\dfrac{2.961 - 2}{0.1} = 9.61$",
+         "r": "Use $f(2.1) = 2.961$ and $f(2) = 2$.",
          "m": "A1"
         },
         {
          "k": "A larger rate on the right fits a graph that is getting steeper."
         }
        ],
-       "ans": "$9.41$ and $10.61$"
+       "ans": "$8.41$ and $9.61$"
       },
       {
        "label": "b",
@@ -1048,7 +1056,7 @@ window.UNITS.p1={
          "p": "The rate at $2$ lies between the rates just before and just after it."
         },
         {
-         "w": "$\\dfrac{9.41 + 10.61}{2}$",
+         "w": "$\\dfrac{8.41 + 9.61}{2}$",
          "r": "Take the mean of the two rates.",
          "m": "M1",
          "rules": [
@@ -1061,15 +1069,15 @@ window.UNITS.p1={
          "y": "A very short piece of a smooth curve is almost a straight line, so the slope across it is close to the slope at the point."
         },
         {
-         "w": "About $10$",
-         "r": "Round the mean, $10.01$.",
+         "w": "About $9$",
+         "r": "Round the mean, $9.01$.",
          "m": "A1"
         },
         {
-         "k": "Over $[1.99, 2.01]$ the rate is $10.0001$."
+         "k": "Over $[1.99, 2.01]$ the rate is $9.0001$."
         }
        ],
-       "ans": "About $10$"
+       "ans": "About $9$"
       },
       {
        "label": "c",
@@ -1080,7 +1088,7 @@ window.UNITS.p1={
          "p": "Compare the rate to the left of $2$ with the rate to the right of $2$."
         },
         {
-         "w": "The rate goes from $9.41$ to $10.61$, so it is increasing.",
+         "w": "The rate goes from $8.41$ to $9.61$, so it is increasing.",
          "r": "Compare the two rates from left to right.",
          "m": "R1"
         },
@@ -1098,7 +1106,7 @@ window.UNITS.p1={
          "y": "The graph bends upward when each step up is bigger than the one before it, and downward when each step up is smaller."
         },
         {
-         "k": "The graph of $x^3 - 2x$ bends upward for every positive $x$."
+         "k": "The graph of $x^3 - 3x$ bends upward for every positive $x$."
         }
        ],
        "ans": "Increasing, so the graph is concave up there"
@@ -1251,7 +1259,7 @@ window.UNITS.p1={
          "m": "A1"
         },
         {
-         "k": "$g(6) = 12$, and $\\dfrac{12 - (-3)}{5} = 3$."
+         "k": "Going back, $g(6) = 12$ gives a rate of $\\dfrac{12 - (-3)}{5} = 3$, as given."
         }
        ],
        "ans": "$k = 6$"
@@ -1518,7 +1526,7 @@ window.UNITS.p1={
        "y": "The graph bends upward when each step up is bigger than the one before it, and downward when each step up is smaller."
       },
       {
-       "k": "$f(x) = 0.5x^2 + x + 1$ gives $1, 5, 13, 25$."
+       "k": "The formula $f(x) = 0.5x^2 + x + 1$ reproduces the listed outputs $1, 5, 13, 25$."
       }
      ],
      "marks": 1
@@ -2404,7 +2412,7 @@ window.UNITS.p1={
          "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
         },
         {
-         "k": "$f(-1) = 2 + 3 - 12 - 4 = -11$ and $f(2) = -16 + 12 + 24 - 4 = 16$."
+         "k": "The two heights the rate uses are $f(-1) = -11$ and $f(2) = 16$."
         }
        ],
        "ans": "Minimum $(-1, -11)$, maximum $(2, 16)$"
@@ -2637,7 +2645,7 @@ window.UNITS.p1={
          "y": "Both ends go the same way, so the graph has a lowest point when they rise and a highest point when they fall."
         },
         {
-         "k": "$h(10) = 1000 \\times 10 - 8000 + 1800 - 5 = 3795$, far above $-5$."
+         "k": "Far out, $h(10) = 3795$ is far above $-5$."
         }
        ],
        "ans": "Global minimum $-5$, no global maximum"
@@ -2909,7 +2917,7 @@ window.UNITS.p1={
        "y": "Each round of subtracting lowers the degree by one, as $x^2$ gives odd numbers and then a constant $2$."
       },
       {
-       "k": "$f(x) = x^3 - x$ gives $0, 0, 6, 24, 60, 120$."
+       "k": "For comparison, the cubic $x^3 - x$ has the outputs $0, 0, 6, 24, 60, 120$ with the same third differences."
       }
      ],
      "marks": 1
@@ -3044,7 +3052,7 @@ window.UNITS.p1={
          "y": "An even power is never negative, so the sign of the product is the same on both sides of $r$."
         },
         {
-         "f": "[[plot -6 5 -260 140 | fn 2x*(x-3)^2*(x+5) | step 1 50]]",
+         "f": "[[plot -6 5 -480 140 | fn 2x*(x-3)^2*(x+5) | step 1 100]]",
          "c": "The graph shows two crossings and one touch."
         },
         {
@@ -3319,7 +3327,7 @@ window.UNITS.p1={
          "y": "Adding equal amounts to equal amounts keeps the two sides balanced."
         },
         {
-         "k": "$f(x) = x^3 - 4x^2 + x + 6$ gives $f(-1) = -1 - 4 - 1 + 6 = 0$."
+         "k": "Substituting the found zero into $f$ gives $-1 - 4 - 1 + 6 = 0$."
         }
        ],
        "ans": "$a = -4$, $b = 1$"
@@ -3359,7 +3367,7 @@ window.UNITS.p1={
          "y": "A difference in even one coefficient would give two different values for almost every $x$."
         },
         {
-         "k": "$f(2) = 8 - 16 + 2 + 6 = 0$."
+         "k": "The zero is confirmed by $f(2) = 8 - 16 + 2 + 6 = 0$."
         }
        ],
        "ans": "$x = 2$"
@@ -3542,7 +3550,7 @@ window.UNITS.p1={
        "r": "Use the sign of the other factor."
       },
       {
-       "k": "At $x = -5$ the value is $9 \\times (-8) = -72$."
+       "k": "A test input left of every zero, $-5$, gives $9 \\times (-8) = -72$."
       }
      ],
      "marks": 1
@@ -3666,7 +3674,7 @@ window.UNITS.p1={
        "y": "The graph has no breaks, so it cannot get from above the axis to below without meeting it."
       },
       {
-       "k": "$(-1)^3 - 4(-1) = 3 > 0$ and $1 - 4 < 0$."
+       "k": "A test value inside, $x = -1$, gives $3 > 0$, and one outside, $x = 1$, gives $-3 < 0$."
       }
      ],
      "marks": 1
@@ -3749,7 +3757,7 @@ window.UNITS.p1={
          "m": "A1"
         },
         {
-         "k": "$f(0) = -15 \\le 0$ and $f(6) = 9 > 0$."
+         "k": "Just below the answer $f(0) = -15$ fails, and above it $f(6) = 9$ works."
         }
        ],
        "ans": "$-3 \\le x \\le 5$"
@@ -4165,7 +4173,7 @@ window.UNITS.p1={
        "y": "Opposite inputs give opposite outputs, so every point $(x, y)$ has the partner $(-x, -y)$."
       },
       {
-       "k": "$f(1) = -3$ and $f(-1) = 3$."
+       "k": "Opposite inputs give opposite outputs: $f(1) = -3$ and $f(-1) = 3$."
       }
      ],
      "marks": 1
@@ -4341,7 +4349,7 @@ window.UNITS.p1={
        "y": "Opposite inputs give opposite outputs, so every point $(x, y)$ has the partner $(-x, -y)$."
       },
       {
-       "k": "$f(2) = 2$ and $f(-2) = -2$."
+       "k": "A pair of points confirms the half turn: $f(2) = 2$, $f(-2) = -2$."
       }
      ],
      "marks": 1
@@ -4393,7 +4401,7 @@ window.UNITS.p1={
          "m": "R1"
         },
         {
-         "k": "$f(2) = 5$ and $f(-2) = 5$."
+         "k": "The graph has equal heights on both sides of the $y$-axis, since $f(2) = f(-2) = 5$."
         }
        ],
        "ans": "$f(-x) = f(x)$"
@@ -4433,7 +4441,7 @@ window.UNITS.p1={
          "y": "Opposite inputs give opposite outputs, so every point $(x, y)$ has the partner $(-x, -y)$."
         },
         {
-         "k": "$g(1) = 3$ and $g(-1) = -3$."
+         "k": "Trying one input, $g(1) = 3$ while $g(-1) = -3$, so the signs flip."
         }
        ],
        "ans": "$g(-x) = -g(x)$"
@@ -4520,7 +4528,7 @@ window.UNITS.p1={
          "y": "Opposite inputs give opposite outputs, so every point $(x, y)$ has the partner $(-x, -y)$."
         },
         {
-         "k": "$k(2) = 1.5$ and $k(-2) = -1.5$."
+         "k": "With $x = 2$ and $x = -2$ the outputs are $1.5$ and $-1.5$."
         }
        ],
        "ans": "Odd"
@@ -4716,7 +4724,7 @@ window.UNITS.p1={
        "text": "$u$ and $v$ are both odd functions. Show that their product is even.",
        "sol": [
         {
-         "p": "Write the product at $-x$ and use the odd property on each factor."
+         "p": "Put the opposite input into the product and use the odd property on each factor."
         },
         {
          "w": "$u(-x)\\,v(-x) = (-u(x))(-v(x))$",
@@ -4868,7 +4876,7 @@ window.UNITS.p1={
        "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
       },
       {
-       "k": "$p(10) = -19000$ and $p(-10) = -21000$."
+       "k": "Large inputs on each side give $p(10) = -19000$ and $p(-10) = -21000$, both far below zero."
       }
      ],
      "marks": 1
@@ -5123,7 +5131,7 @@ window.UNITS.p1={
          "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
         },
         {
-         "k": "$f(10) = 4301$ and $f(-10) = -5699$."
+         "k": "Far out, $f(10) = 4301$ is positive and $f(-10) = -5699$ is negative."
         }
        ],
        "ans": "$\\infty$ on the right, $-\\infty$ on the left"
@@ -5218,7 +5226,7 @@ window.UNITS.p1={
          "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
-         "f": "[[plot -6 3 -140 40 | fn -2(x-1)^2(x+3)(x+5) | step 1 40]]",
+         "f": "[[plot -6 3 -140 60 | fn -2(x-1)^2(x+3)(x+5) | step 1 40]]",
          "c": "The graph falls at both ends."
         },
         {
@@ -5235,7 +5243,7 @@ window.UNITS.p1={
      "type": "frq",
      "level": "On-level",
      "title": "Read a graph",
-     "stem": "The graph of a polynomial $p$ is shown. All its turning points are visible.\n\n[[plot -4 4 -7 10 | fn (x+3)(x+1)(x-1)(x-3)/2]]",
+     "stem": "The graph of a polynomial $p$ is shown. All its turning points are visible.\n\n[[plot -4 4 -9 10 | fn (x+3)(x+1)(x-1)(x-3)/2]]",
      "parts": [
       {
        "label": "a",
@@ -5378,7 +5386,7 @@ window.UNITS.p1={
          "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
         },
         {
-         "k": "$r(-10) = 30010$."
+         "k": "A trial value on the far left, $r(-10) = 30010$, is large and positive."
         }
        ],
        "ans": "Both limits are $\\infty$"
@@ -5410,7 +5418,7 @@ window.UNITS.p1={
          "m": "R1"
         },
         {
-         "k": "$s(200) = 4\\,000\\,000$."
+         "k": "Already at $x = 200$ the output has reached $4\\,000\\,000$."
         }
        ],
        "ans": "Greatest zero $100$; the limit describes only large $x$"
@@ -5585,7 +5593,7 @@ window.UNITS.p1={
        "y": "For very large $|x|$ only the leading terms matter, and their quotient shows what happens."
       },
       {
-       "k": "$g(100)$ is about $99.98$."
+       "k": "Evaluating far out, $g(100) \\approx 99.98$ keeps tracking the line."
       }
      ],
      "marks": 1
@@ -5771,7 +5779,7 @@ window.UNITS.p1={
          "y": "For very large $|x|$ only the leading terms matter, and their quotient shows what happens."
         },
         {
-         "k": "$f(-1000)$ is about $3.004$."
+         "k": "Far to the left the height is about $3.004$, near the asymptote."
         }
        ],
        "ans": "Both limits equal $3$"
@@ -5850,7 +5858,7 @@ window.UNITS.p1={
          "m": "R1"
         },
         {
-         "k": "$g(-100)$ is about $-0.62$."
+         "k": "A large negative input gives roughly $-0.62$."
         }
        ],
        "ans": "$-\\frac23$: the graph approaches the line $y = -\\frac23$ on the left"
@@ -5863,7 +5871,7 @@ window.UNITS.p1={
      "type": "frq",
      "level": "On-level",
      "title": "Average cost",
-     "stem": "A company's average cost per item, in dollars, when it makes $n$ items is $A(n) = \\dfrac{1200 + 8n}{n}$, where $n > 0$.",
+     "stem": "A company's average cost per item, in baht, when it makes $n$ items is $A(n) = \\dfrac{1200 + 8n}{n}$, where $n > 0$.",
      "parts": [
       {
        "label": "a",
@@ -5892,20 +5900,20 @@ window.UNITS.p1={
          "m": "A1"
         },
         {
-         "w": "As more items are made, the average cost gets close to $\\$8$ but stays above it.",
+         "w": "As more items are made, the average cost gets close to $8$ baht per item but stays above it.",
          "r": "Explain what the asymptote means.",
          "m": "R1"
         },
         {
-         "k": "$A(1000) = 9.20$ and $A(100000) = 8.012$."
+         "k": "Very large inputs close in on $8$: $A(1000) = 9.20$, then $A(100000) = 8.012$."
         }
        ],
-       "ans": "$y = 8$: the average cost approaches $\\$8$ per item"
+       "ans": "$y = 8$: the average cost approaches $8$ baht per item"
       },
       {
        "label": "b",
        "marks": 2,
-       "text": "For which values of $n$ is the average cost less than $\\$10$?",
+       "text": "For which values of $n$ is the average cost less than $10$ baht?",
        "sol": [
         {
          "p": "Set up the inequality. Since $n$ is positive, multiplying by it keeps the direction."
@@ -5971,7 +5979,7 @@ window.UNITS.p1={
          "m": "A1"
         },
         {
-         "k": "$\\dfrac{8x^2}{2x^2} = 4$."
+         "k": "Keeping only the leading terms leaves $\\dfrac{8x^2}{2x^2} = 4$."
         }
        ],
        "ans": "$a = 8$"
@@ -6163,7 +6171,7 @@ window.UNITS.p1={
        "y": "The division writes the function as a line plus a fraction that shrinks to $0$."
       },
       {
-       "k": "At $x = 1$: $9 = 2 \\times 3 + 3$."
+       "k": "Both sides agree at $x = 1$, since $9 = 2 \\times 3 + 3$."
       }
      ],
      "marks": 1
@@ -6383,7 +6391,7 @@ window.UNITS.p1={
          "y": "The division writes the function as a line plus a fraction that shrinks to $0$."
         },
         {
-         "k": "At $x = 0$: $-3 + \\dfrac{3}{-2} = -4.5$, and $f(0) = -4.5$."
+         "k": "The rewritten form and $f$ both give $-4.5$ at $x = 0$."
         }
        ],
        "ans": "$y = x - 3$"
@@ -6473,7 +6481,7 @@ window.UNITS.p1={
          "y": "The division writes the function as a line plus a fraction that shrinks to $0$."
         },
         {
-         "k": "$(3x + 14)(x - 4) + 55 = 3x^2 + 2x - 1$."
+         "k": "Multiplying back, $(3x + 14)(x - 4) + 55$ rebuilds $3x^2 + 2x - 1$."
         }
        ],
        "ans": "$3x + 14 + \\dfrac{55}{x - 4}$, asymptote $y = 3x + 14$"
@@ -6568,7 +6576,7 @@ window.UNITS.p1={
          "y": "The division writes the function as a line plus a fraction that shrinks to $0$."
         },
         {
-         "k": "At $x = 0$: $2 - 1 = 1$, and $h(0) = 1$."
+         "k": "Comparing at zero, $2 - 1 = 1 = h(0)$."
         }
        ],
        "ans": "$y = x + 2$"
@@ -6655,7 +6663,7 @@ window.UNITS.p1={
          "m": "A1"
         },
         {
-         "k": "$(x - 2)(x + 5) + 11 = x^2 + 3x + 1$."
+         "k": "Quotient times divisor plus remainder, $(x - 2)(x + 5) + 11$, returns $x^2 + 3x + 1$."
         }
        ],
        "ans": "$a = 3$"
@@ -6822,7 +6830,7 @@ window.UNITS.p1={
        "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
       },
       {
-       "k": "$g(-2) = \\dfrac{0}{-4} = 0$."
+       "k": "The top vanishes while the bottom is $-4$, so the value at $-2$ really is $0$."
       }
      ],
      "marks": 1
@@ -6890,7 +6898,7 @@ window.UNITS.p1={
        "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
       },
       {
-       "k": "At $x = 0$ the value is $-\\tfrac12$."
+       "k": "The $y$-intercept is $-\\tfrac12$, which lies in a region the answer describes correctly."
       }
      ],
      "marks": 1
@@ -6954,7 +6962,7 @@ window.UNITS.p1={
        "y": "Between those inputs no factor on the top or the bottom changes sign."
       },
       {
-       "k": "$f(-2) = \\tfrac13$ and $f(0) = -3$."
+       "k": "Plugging in gives $f(-2) = \\tfrac13$ and $f(0) = -3$, matching the signs found."
       }
      ],
      "marks": 1
@@ -7010,7 +7018,7 @@ window.UNITS.p1={
        "y": "Between those inputs no factor on the top or the bottom changes sign."
       },
       {
-       "k": "$r(0) = 3$ and $r(2) = -1$."
+       "k": "The sign changes where expected, from $r(0) = 3$ to $r(2) = -1$."
       }
      ],
      "marks": 1
@@ -7097,7 +7105,7 @@ window.UNITS.p1={
          "y": "A fraction is $0$ only when there is nothing on top to share out."
         },
         {
-         "k": "$r(3) = 0$ and $r(-3) = 0$."
+         "k": "Both claimed zeros work, since $r(3) = 0$ and $r(-3) = 0$."
         }
        ],
        "ans": "$x = \\pm 3$"
@@ -7497,7 +7505,7 @@ window.UNITS.p1={
        "y": "Near that input the bottom is tiny and the top is not, so the quotient is huge."
       },
       {
-       "k": "At $x = 3.001$ the value is $1000$."
+       "k": "Just to the right, at $3.001$, the function has already reached $1000$."
       }
      ],
      "marks": 1
@@ -7617,7 +7625,7 @@ window.UNITS.p1={
        "r": "Combine the signs."
       },
       {
-       "k": "At $x = 1.999$ the value is $-2999$."
+       "k": "Just to the left, at $1.999$, the output is $-2999$, heading down."
       }
      ],
      "marks": 1
@@ -7669,7 +7677,7 @@ window.UNITS.p1={
        "y": "The minus signs cancel in pairs, and an odd number of them leaves one over."
       },
       {
-       "k": "At $x = -1.1$ and $x = -0.9$ the value is $100$."
+       "k": "On both sides of $-1$, at $-1.1$ and $-0.9$, the output is $100$."
       }
      ],
      "marks": 1
@@ -7748,7 +7756,7 @@ window.UNITS.p1={
          "y": "Near that input the bottom is tiny and the top is not, so the quotient is huge."
         },
         {
-         "k": "$f(3.9) = -9.87$ and $f(4.1) = 10.12$."
+         "k": "Either side of the asymptote, $f(3.9) = -9.87$ and $f(4.1) = 10.12$."
         }
        ],
        "ans": "$-\\infty$ from the left, $\\infty$ from the right"
@@ -7949,7 +7957,7 @@ window.UNITS.p1={
          "y": "Near that input the bottom is tiny and the top is not, so the quotient is huge."
         },
         {
-         "k": "$h(3.1) = 51$."
+         "k": "Near the asymptote the output is already large, with $h(3.1) = 51$."
         }
        ],
        "ans": "$-\\infty$ from the left, $\\infty$ from the right"
@@ -8246,7 +8254,7 @@ window.UNITS.p1={
        "r": "Let $x$ approach $5$."
       },
       {
-       "k": "At $x = 5.001$ the value is $10.001$."
+       "k": "Close to the hole, $x = 5.001$ gives $10.001$."
       }
      ],
      "marks": 1
@@ -8310,7 +8318,7 @@ window.UNITS.p1={
        "y": "The simplified function matches the original everywhere except at that one input, so it shows where the graph is heading."
       },
       {
-       "k": "$h(3.01)$ is about $-2.015$."
+       "k": "Near the break the value $h(3.01) \\approx -2.015$ approaches the hole."
       }
      ],
      "marks": 1
@@ -8409,7 +8417,7 @@ window.UNITS.p1={
          "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
         },
         {
-         "k": "$f(0) = 3 = 0 + 3$."
+         "k": "The line and the graph agree at the start, both giving $3$ at $x = 0$."
         }
        ],
        "ans": "$f(x) = x + 3$ for $x \\ne 3$"
@@ -8441,7 +8449,7 @@ window.UNITS.p1={
          "m": "A1"
         },
         {
-         "k": "$f(3.001) = 6.001$."
+         "k": "An input just past the hole, $3.001$, gives $6.001$, close to the height found."
         }
        ],
        "ans": "$(3, 6)$"
@@ -8496,7 +8504,7 @@ window.UNITS.p1={
          "m": "A1"
         },
         {
-         "k": "$g(3.001)$ is about $2.4992$."
+         "k": "The output at $3.001$ is close to $2.4992$, just under the limit."
         }
        ],
        "ans": "$\\left(3, \\frac52\\right)$"
@@ -8536,7 +8544,7 @@ window.UNITS.p1={
          "y": "For very large $|x|$ only the leading terms matter, and their quotient shows what happens."
         },
         {
-         "k": "$g(1000)$ is about $1.003$."
+         "k": "Out at $x = 1000$ the graph has settled to about $1.003$."
         }
        ],
        "ans": "$x = 1$ and $y = 1$"
@@ -8591,7 +8599,7 @@ window.UNITS.p1={
          "m": "R1"
         },
         {
-         "k": "$\\dfrac{13}{7}$ is about $1.857$."
+         "k": "The exact height $\\dfrac{13}{7}$ is roughly $1.857$."
         }
        ],
        "ans": "$c = 3$, $L = \\frac{13}{7}$, $p = 1$, $q = 2$"
@@ -8623,7 +8631,7 @@ window.UNITS.p1={
          "m": "A1"
         },
         {
-         "k": "$(x + 4)(x - 4) + 20 = x^2 + 4$."
+         "k": "Expanding $(x + 4)(x - 4) + 20$ recovers the numerator $x^2 + 4$."
         }
        ],
        "ans": "Slant asymptote of slope $1$"
@@ -8678,7 +8686,7 @@ window.UNITS.p1={
          "y": "The simplified function matches the original everywhere except at that one input, so it shows where the graph is heading."
         },
         {
-         "k": "$k(2.01) = 6.01$."
+         "k": "A nearby output, $k(2.01) = 6.01$, is close to the hole height."
         }
        ],
        "ans": "$a = 2$, hole $(2, 6)$"
@@ -8715,7 +8723,7 @@ window.UNITS.p1={
          "m": "A1"
         },
         {
-         "k": "$k(1.99) \\approx 404$ and $k(2.01) \\approx -396$."
+         "k": "Close to the break the outputs are huge: $k(1.99) \\approx 404$, $k(2.01) \\approx -396$."
         }
        ],
        "ans": "Asymptote $x = 2$: up on the left, down on the right"
@@ -8838,7 +8846,7 @@ window.UNITS.p1={
        "y": "It is long division with the powers of $x$ left out, because their places already say which power each number belongs to."
       },
       {
-       "k": "$(x - 2)(x^2 + 4x + 3) = x^3 + 2x^2 - 5x - 6$."
+       "k": "Long division is undone by expanding $(x - 2)(x^2 + 4x + 3)$, which returns the cubic."
       }
      ],
      "marks": 1
@@ -9073,7 +9081,7 @@ window.UNITS.p1={
          "y": "Every power of $1$ is $1$, so only the coefficients are left to add."
         },
         {
-         "k": "$1 + 12 + 54 + 108 + 81 = 256$."
+         "k": "The terms $1, 12, 54, 108, 81$ add to $256 = 4^4$."
         }
        ],
        "ans": "$256$"
@@ -9120,7 +9128,7 @@ window.UNITS.p1={
          "m": "A1"
         },
         {
-         "k": "$(x^2 + 2)(2x - 3) + 1 = 2x^3 - 3x^2 + 4x - 5$."
+         "k": "Rebuilding $(x^2 + 2)(2x - 3) + 1$ gives the original polynomial."
         }
        ],
        "ans": "Quotient $2x - 3$, remainder $1$"
@@ -9286,7 +9294,7 @@ window.UNITS.p1={
          "m": "A1"
         },
         {
-         "k": "$15 \\times 9 = 135$."
+         "k": "The product of the two numbers in that term is $15 \\times 9 = 135$."
         }
        ],
        "ans": "$k = 3$"
@@ -9389,7 +9397,7 @@ window.UNITS.p1={
        "y": "Adding outside changes each output; taking from $x$ makes the same output happen later."
       },
       {
-       "k": "$g(4) = f(1) + 2 = 7$."
+       "k": "Tracing the point through, $g(4) = f(1) + 2 = 7$."
       }
      ],
      "marks": 1
@@ -9605,7 +9613,7 @@ window.UNITS.p1={
        "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
       },
       {
-       "k": "$g(8) = 5f(4) = 0$."
+       "k": "The new point lies on $g$ because $g(8) = 5f(4) = 0$."
       }
      ],
      "marks": 1
@@ -9684,7 +9692,7 @@ window.UNITS.p1={
          "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
         },
         {
-         "k": "$g(1) = 3$."
+         "k": "Reading the moved graph at $x = 1$ gives $3$."
         }
        ],
        "ans": "$(1, 3)$"
@@ -9731,7 +9739,7 @@ window.UNITS.p1={
          "m": "A1"
         },
         {
-         "k": "$g(1) = 2f(3) - 1 = 7$."
+         "k": "Following the rule, $g(1) = 2f(3) - 1 = 7$."
         }
        ],
        "ans": "$(-1, 3)$, $(0, -3)$, $(1, 7)$, $(2, 15)$"
@@ -9763,7 +9771,7 @@ window.UNITS.p1={
          "m": "A1"
         },
         {
-         "k": "$2(-1) - 1 = -3$ and $2(8) - 1 = 15$."
+         "k": "The ends of the new range come from the old ends: $2(-1) - 1 = -3$ and $2(8) - 1 = 15$."
         }
        ],
        "ans": "Domain $[-1, 2]$, range $[-3, 15]$"
@@ -9905,7 +9913,7 @@ window.UNITS.p1={
          "m": "A1"
         },
         {
-         "k": "$f(x + 3) + 9 = (x + 3)^2 - 6(x + 3) + 9 = x^2$."
+         "k": "Undoing the shift, $f(x + 3) + 9$ simplifies to $x^2$."
         }
        ],
        "ans": "$k = 3$, $m = 9$"
@@ -10164,7 +10172,7 @@ window.UNITS.p1={
        "y": "An even power removes the sign, so a positive and a negative number both give $k$."
       },
       {
-       "k": "$h(2\\sqrt2) = 40 - 40 = 0$."
+       "k": "At the end of the domain the height is $40 - 40 = 0$, as a landing should be."
       }
      ],
      "marks": 1
@@ -10251,7 +10259,7 @@ window.UNITS.p1={
         },
         {
          "w": "$V = e^3$, where $e$ is the edge length",
-         "r": "Write the formula.",
+         "r": "Write the relationship.",
          "m": "R1"
         },
         {
@@ -10283,7 +10291,7 @@ window.UNITS.p1={
         },
         {
          "w": "$d = vt$, where $v$ is the steady speed",
-         "r": "Write the formula.",
+         "r": "Let $d$ be the distance and let $t$ be the time.",
          "m": "A1"
         },
         {
@@ -10315,7 +10323,7 @@ window.UNITS.p1={
         },
         {
          "w": "$t = \\dfrac{d}{v}$, so a faster speed gives a shorter time",
-         "r": "Write the formula.",
+         "r": "Write the relationship.",
          "m": "R1"
         },
         {
@@ -10417,7 +10425,7 @@ window.UNITS.p1={
          "p": "Write the volume as a product of its three lengths."
         },
         {
-         "w": "$V = x(30 - 2x)^2$",
+         "w": "$\\text{Volume} = x(30 - 2x)^2$",
          "r": "Multiply height, length and width.",
          "m": "M1",
          "rules": [
@@ -11054,7 +11062,7 @@ window.UNITS.p1={
          "m": "A1"
         },
         {
-         "k": "$I(2) = 80$."
+         "k": "The model returns the measured value $80$ at $d = 2$."
         }
        ],
        "ans": "$I(d) = \\dfrac{320}{d^2}$"
@@ -11073,7 +11081,7 @@ window.UNITS.p1={
          "m": "A1"
         },
         {
-         "k": "$320 \\div 25 = 12.8$."
+         "k": "The arithmetic $320 \\div 25$ gives $12.8$ again."
         }
        ],
        "ans": "$12.8$ units"
@@ -11189,7 +11197,7 @@ window.UNITS.p1={
          "y": "Each rule only describes the function on its own part, so the input decides which rule applies."
         },
         {
-         "k": "$10(10.8) - 8 = 100$."
+         "k": "The total $10(10.8) - 8$ comes to $100$, the required amount."
         }
        ],
        "ans": "$x = 10.8$"
@@ -11202,5 +11210,5531 @@ window.UNITS.p1={
    "mai": false
   }
  ],
- "set": []
+ "set": [
+  {
+   "id": "p1-a-s-m1",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "The table gives values of $f$. Which statement fits the data?\n\n$\\begin{array}{c|cccc} x & 1 & 2 & 3 & 4 \\\\ \\hline f(x) & 50 & 38 & 29 & 23 \\end{array}$",
+   "opts": [
+    {
+     "t": "$f$ is decreasing and its graph is concave up",
+     "fb": "The changes $-12, -9, -6$ are increasing.",
+     "ok": true
+    },
+    {
+     "t": "$f$ is linear",
+     "fb": "The changes are not equal.",
+     "ok": false,
+     "y": "Did not compare neighboring changes."
+    },
+    {
+     "t": "$f$ is decreasing and its graph is concave down",
+     "fb": "The changes are getting closer to $0$, so they increase.",
+     "ok": false,
+     "y": "Read smaller drops as a falling rate of change."
+    },
+    {
+     "t": "$f$ is increasing and its graph is concave up",
+     "fb": "The values go down.",
+     "ok": false,
+     "y": "Looked at the changes of the changes only."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Subtract neighboring values, then compare the changes."
+    },
+    {
+     "w": "$-12, -9, -6$",
+     "r": "Find the changes in $f(x)$.",
+     "rules": [
+      [
+       "Concavity",
+       "concave up: the rate of change is increasing; concave down: the rate of change is decreasing",
+       ""
+      ]
+     ],
+     "y": "The graph bends upward when each step up is bigger than the one before it, and downward when each step up is smaller."
+    },
+    {
+     "k": "The values are falling by less each time."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-m2",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "What is the average rate of change of $f(x) = 2^x$ on $[1, 4]$?",
+   "opts": [
+    {
+     "t": "$9$",
+     "fb": "That is the mean of $2$ and $16$.",
+     "ok": false,
+     "y": "Averaged the outputs."
+    },
+    {
+     "t": "$14$",
+     "fb": "Divide by the length of the interval.",
+     "ok": false,
+     "y": "Gave only the change in $f$."
+    },
+    {
+     "t": "$\\dfrac{16}{3}$",
+     "fb": "Subtract $f(1) = 2$ first.",
+     "ok": false,
+     "y": "Left out the starting value."
+    },
+    {
+     "t": "$\\dfrac{14}{3}$",
+     "fb": "$\\dfrac{16 - 2}{3}$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "Compare the two outputs, then divide by the change in input."
+    },
+    {
+     "w": "$\\dfrac{f(4) - f(1)}{3} = \\dfrac{16 - 2}{3} = \\dfrac{14}{3}$",
+     "r": "Substitute the endpoints.",
+     "rules": [
+      [
+       "Average rate of change",
+       "from $x = p$ to $x = q$: $\\dfrac{f(q) - f(p)}{q - p}$",
+       "$p = 1$, $q = 4$"
+      ]
+     ],
+     "y": "It is the slope of the straight line that joins the two points of the graph."
+    },
+    {
+     "k": "$\\tfrac{14}{3} \\times 3 = 14$, which takes $2$ to $16$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "p1-a-s-m3",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "A quadratic function has the values $1$, $6$, $15$ at $x = 0, 1, 2$. What is its value at $x = 3$?",
+   "opts": [
+    {
+     "t": "$36$",
+     "fb": "The values are not squares.",
+     "ok": false,
+     "y": "Guessed a pattern from the numbers."
+    },
+    {
+     "t": "$24$",
+     "fb": "That repeats the last change.",
+     "ok": false,
+     "y": "Treated the function as linear after $x = 1$."
+    },
+    {
+     "t": "$28$",
+     "fb": "The changes are $5$, $9$, then $13$.",
+     "ok": true
+    },
+    {
+     "t": "$22$",
+     "fb": "The change grows by $4$, not $-2$.",
+     "ok": false,
+     "y": "Added the wrong second difference."
+    }
+   ],
+   "sol": [
+    {
+     "p": "For a quadratic the second differences are constant."
+    },
+    {
+     "w": "Changes $5$, $9$, so the next change is $13$",
+     "r": "Continue the second difference of $4$.",
+     "rules": [
+      [
+       "Second differences",
+       "for equal steps in $x$, constant second differences mean a quadratic",
+       ""
+      ]
+     ],
+     "y": "In $ax^2 + bx + c$ with steps of $1$, each change is $2a$ more than the one before."
+    },
+    {
+     "w": "$15 + 13 = 28$",
+     "r": "Add the next change."
+    },
+    {
+     "k": "As a test, $2x^2 + 3x + 1$ produces $1, 6, 15, 28$, the table given."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-m4",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which must be true for $p(x) = -x^4 + 3x^2$?",
+   "opts": [
+    {
+     "t": "It is increasing for all $x$",
+     "fb": "A quartic has to turn.",
+     "ok": false,
+     "y": "Treated an even degree like an odd degree."
+    },
+    {
+     "t": "It has a global maximum",
+     "fb": "Both ends fall.",
+     "ok": true
+    },
+    {
+     "t": "It has a global minimum",
+     "fb": "Both ends go down without bound.",
+     "ok": false,
+     "y": "Took the ends to be bounded below."
+    },
+    {
+     "t": "It has no local extrema",
+     "fb": "The graph turns three times.",
+     "ok": false,
+     "y": "Looked only at the ends."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Look at the end behavior of an even-degree polynomial with a negative leading coefficient."
+    },
+    {
+     "f": "[[plot -3 3 -6 4 | fn -x^4+3x^2]]",
+     "c": "Both ends fall."
+    },
+    {
+     "w": "A highest point exists",
+     "r": "Follow the two ends down.",
+     "rules": [
+      [
+       "Even degree extremum",
+       "a polynomial of even degree has a global maximum or a global minimum",
+       ""
+      ]
+     ],
+     "y": "Both ends go the same way, so the graph has a lowest point when they rise and a highest point when they fall."
+    },
+    {
+     "k": "One value of the cubic, $p(3) = -54$, has the expected sign."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "p1-a-s-m5",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "A polynomial with real coefficients touches the $x$-axis at $x = -1$ and crosses it at $x = 4$. What is its least possible degree?",
+   "opts": [
+    {
+     "t": "$2$",
+     "fb": "A touch counts twice.",
+     "ok": false,
+     "y": "Counted each zero once."
+    },
+    {
+     "t": "$4$",
+     "fb": "A crossing can have multiplicity $1$.",
+     "ok": false,
+     "y": "Gave the crossing zero multiplicity $2$."
+    },
+    {
+     "t": "$3$",
+     "fb": "A touch needs multiplicity $2$ and a crossing needs $1$.",
+     "ok": true
+    },
+    {
+     "t": "$1$",
+     "fb": "There are two zeros.",
+     "ok": false,
+     "y": "Counted only one zero."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Turn each description into the smallest multiplicity."
+    },
+    {
+     "w": "Multiplicities $2$ and $1$",
+     "r": "Even for touching, odd for crossing.",
+     "rules": [
+      [
+       "Repeated factor",
+       "an even power of $x - r$ touches the axis at $r$, an odd power crosses",
+       ""
+      ]
+     ],
+     "y": "An even power is never negative, so the sign of the product is the same on both sides of $r$."
+    },
+    {
+     "w": "$2 + 1 = 3$",
+     "r": "Add the multiplicities.",
+     "rules": [
+      [
+       "Degree of a product",
+       "degrees add: $x^m \\cdot x^n = x^{m+n}$",
+       ""
+      ]
+     ],
+     "y": "The highest power of the product comes from multiplying the highest power of each factor."
+    },
+    {
+     "k": "$(x + 1)^2(x - 4)$ has degree $3$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-m6",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "What is the solution of $x^2 + x - 12 > 0$?",
+   "opts": [
+    {
+     "t": "$(3, \\infty)$",
+     "fb": "The left side also works.",
+     "ok": false,
+     "y": "Kept only the positive root."
+    },
+    {
+     "t": "$(-\\infty, -4) \\cup (3, \\infty)$",
+     "fb": "The parabola is above the axis outside its zeros.",
+     "ok": true
+    },
+    {
+     "t": "$(-4, 3)$",
+     "fb": "There the value is negative.",
+     "ok": false,
+     "y": "Chose between the zeros."
+    },
+    {
+     "t": "$(-\\infty, -3) \\cup (4, \\infty)$",
+     "fb": "The zeros are $-4$ and $3$.",
+     "ok": false,
+     "y": "Read the factor signs as the zeros."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Factor, then decide where an upward parabola is positive."
+    },
+    {
+     "w": "$(x + 4)(x - 3) > 0$",
+     "r": "Factor the quadratic.",
+     "rules": [
+      [
+       "Sign of a quadratic",
+       "with two roots, $ax^2 + bx + c$ has the sign of $a$ outside them and the opposite sign between them",
+       "$a = 1$"
+      ]
+     ],
+     "y": "The parabola can move from one side of the $x$-axis to the other only at a root."
+    },
+    {
+     "k": "$x = 0$ gives $-12 > 0$, which is false."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    6
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-m7",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which function is even?",
+   "opts": [
+    {
+     "t": "$h(x) = (x + 1)^2$",
+     "fb": "Its graph is symmetric about $x = -1$.",
+     "ok": false,
+     "y": "Took symmetry about any line to mean even."
+    },
+    {
+     "t": "$g(x) = x^5 - 4x$",
+     "fb": "That one is odd.",
+     "ok": false,
+     "y": "Chose an odd function."
+    },
+    {
+     "t": "$f(x) = x^6 - 2x^2 + 5$",
+     "fb": "Every power is even.",
+     "ok": true
+    },
+    {
+     "t": "$k(x) = x^2 + x$",
+     "fb": "The odd term breaks it.",
+     "ok": false,
+     "y": "Looked only at the even term."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Substitute $-x$ and see which expression does not change."
+    },
+    {
+     "w": "$f(-x) = x^6 - 2x^2 + 5 = f(x)$",
+     "r": "Even powers remove the signs.",
+     "rules": [
+      [
+       "Even function",
+       "$f(-x) = f(x)$ for every $x$: the graph is symmetric in the $y$-axis",
+       ""
+      ]
+     ],
+     "y": "Opposite inputs give equal outputs, so every point has a mirror image across the $y$-axis."
+    },
+    {
+     "k": "The two outputs match, $f(1) = f(-1) = 4$, as even symmetry needs."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    7
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-m8",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "What are the limits of $p(x) = -x^5 + 4x^3$ at the ends?",
+   "opts": [
+    {
+     "t": "$\\displaystyle\\lim_{x \\to -\\infty} p = -\\infty$ and $\\displaystyle\\lim_{x \\to \\infty} p = \\infty$",
+     "fb": "The leading coefficient is negative.",
+     "ok": false,
+     "y": "Ignored the sign."
+    },
+    {
+     "t": "Both limits are $-\\infty$",
+     "fb": "An odd degree gives opposite ends.",
+     "ok": false,
+     "y": "Treated degree $5$ as even."
+    },
+    {
+     "t": "$\\displaystyle\\lim_{x \\to -\\infty} p = \\infty$ and $\\displaystyle\\lim_{x \\to \\infty} p = -\\infty$",
+     "fb": "Odd degree with a negative coefficient.",
+     "ok": true
+    },
+    {
+     "t": "Both limits are $\\infty$",
+     "fb": "The leading term is $-x^5$.",
+     "ok": false,
+     "y": "Used the smaller term."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The leading term $-x^5$ decides both ends."
+    },
+    {
+     "w": "Right end falls and left end rises",
+     "r": "Read the sign and the odd degree.",
+     "rules": [
+      [
+       "End behavior",
+       "even degree: both ends go the same way. Odd degree: opposite ways",
+       ""
+      ]
+     ],
+     "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
+    },
+    {
+     "k": "A large input gives $p(10) = -96\\,000$, so the right end falls."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    8
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-m9",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "What is the horizontal asymptote of $f(x) = \\dfrac{1 - 4x^2}{2x^2 + x}$?",
+   "opts": [
+    {
+     "t": "$y = 0$",
+     "fb": "The degrees are equal.",
+     "ok": false,
+     "y": "Used the rule for a smaller top."
+    },
+    {
+     "t": "$y = 2$",
+     "fb": "The leading coefficient on top is $-4$.",
+     "ok": false,
+     "y": "Dropped the minus sign."
+    },
+    {
+     "t": "$y = \\dfrac12$",
+     "fb": "Put the top coefficient on top.",
+     "ok": false,
+     "y": "Inverted the ratio."
+    },
+    {
+     "t": "$y = -2$",
+     "fb": "$\\dfrac{-4}{2}$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "Compare the degrees, then use the leading coefficients."
+    },
+    {
+     "w": "$\\dfrac{-4x^2}{2x^2} = -2$",
+     "r": "Divide the leading terms.",
+     "rules": [
+      [
+       "End behavior of a rational function",
+       "compare degrees: top smaller, $y = 0$; equal, the ratio of leading coefficients; top larger, no horizontal asymptote",
+       "equal degrees"
+      ]
+     ],
+     "y": "For very large $|x|$ only the leading terms matter, and their quotient shows what happens."
+    },
+    {
+     "k": "Testing $x = 1000$ gives nearly $-2$, the horizontal asymptote."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    9
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-m10",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "What is the slant asymptote of $\\dfrac{x^2 - 3x + 4}{x - 1}$?",
+   "opts": [
+    {
+     "t": "$y = x$",
+     "fb": "There is a constant term too.",
+     "ok": false,
+     "y": "Divided only the leading terms."
+    },
+    {
+     "t": "$y = x + 2$",
+     "fb": "Watch the sign.",
+     "ok": false,
+     "y": "Made a sign slip."
+    },
+    {
+     "t": "$y = x - 2$",
+     "fb": "The quotient is $x - 2$ with remainder $2$.",
+     "ok": true
+    },
+    {
+     "t": "$y = x - 3$",
+     "fb": "Subtract with the divisor.",
+     "ok": false,
+     "y": "Kept the middle coefficient."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Divide the top by $x - 1$."
+    },
+    {
+     "w": "$x^2 - 3x + 4 = (x - 1)(x - 2) + 2$",
+     "r": "Divide the top by the bottom.",
+     "rules": [
+      [
+       "Slant asymptote",
+       "when the top has degree one more than the bottom, the quotient of the division is the slant asymptote",
+       ""
+      ]
+     ],
+     "y": "The division writes the function as a line plus a fraction that shrinks to $0$."
+    },
+    {
+     "k": "Putting $x = 0$ into quotient form gives $(-1)(-2) + 2 = 4$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    10
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-m11",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "What are the zeros of $\\dfrac{x^2 - 1}{x^2 + 3x + 2}$?",
+   "opts": [
+    {
+     "t": "$x = 1$ and $x = -1$",
+     "fb": "$x = -1$ makes the bottom $0$.",
+     "ok": false,
+     "y": "Kept a value that is excluded."
+    },
+    {
+     "t": "$x = 1$ only",
+     "fb": "$x = -1$ is not in the domain.",
+     "ok": true
+    },
+    {
+     "t": "None",
+     "fb": "$x = 1$ works.",
+     "ok": false,
+     "y": "Thought a common factor removes all zeros."
+    },
+    {
+     "t": "$x = -2$ and $x = -1$",
+     "fb": "Those are zeros of the bottom.",
+     "ok": false,
+     "y": "Used the denominator."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Zeros of the top that are also zeros of the bottom are not allowed."
+    },
+    {
+     "w": "$\\dfrac{(x - 1)(x + 1)}{(x + 1)(x + 2)}$",
+     "r": "Factor the top and the bottom.",
+     "rules": [
+      [
+       "Zero of a fraction",
+       "$\\dfrac pq = 0$ when $p = 0$ and $q \\ne 0$",
+       ""
+      ]
+     ],
+     "y": "A fraction is $0$ only when there is nothing on top to share out."
+    },
+    {
+     "k": "At $x = 1$ the value is $0$, and at $x = -1$ the function is undefined."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    11
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-m12",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "Where is the vertical asymptote of $\\dfrac{x + 3}{x^2 - 9}$?",
+   "opts": [
+    {
+     "t": "$y = 0$",
+     "fb": "That is horizontal.",
+     "ok": false,
+     "y": "Gave the end behavior."
+    },
+    {
+     "t": "$x = -3$ only",
+     "fb": "That factor cancels.",
+     "ok": false,
+     "y": "Chose the hole."
+    },
+    {
+     "t": "$x = 3$ and $x = -3$",
+     "fb": "$x = -3$ is a hole.",
+     "ok": false,
+     "y": "Treated every denominator zero as an asymptote."
+    },
+    {
+     "t": "$x = 3$ only",
+     "fb": "The factor $x + 3$ cancels.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "Factor the denominator and cancel first."
+    },
+    {
+     "w": "$\\dfrac{x + 3}{(x - 3)(x + 3)} = \\dfrac{1}{x - 3}$ for $x \\ne -3$",
+     "r": "Cancel the common factor.",
+     "rules": [
+      [
+       "Vertical asymptote",
+       "a factor of the denominator that does not cancel gives a vertical asymptote where it is $0$",
+       ""
+      ]
+     ],
+     "y": "Near that input the bottom is tiny and the top is not, so the quotient is huge."
+    },
+    {
+     "k": "Near $x = -3$ the values approach $-\\tfrac16$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    12
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-m13",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "Where is the hole of $\\dfrac{x^2 + 2x - 8}{x - 2}$?",
+   "opts": [
+    {
+     "t": "$(2, 0)$",
+     "fb": "Substitute into the simplified form.",
+     "ok": false,
+     "y": "Read $\\tfrac00$ as $0$."
+    },
+    {
+     "t": "$(2, 6)$",
+     "fb": "The simplified function is $x + 4$.",
+     "ok": true
+    },
+    {
+     "t": "$(2, -2)$",
+     "fb": "The simplified form is $x + 4$.",
+     "ok": false,
+     "y": "Used the wrong factor."
+    },
+    {
+     "t": "$(-4, 0)$",
+     "fb": "That is the zero.",
+     "ok": false,
+     "y": "Confused the zero with the hole."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Factor and cancel, then substitute the value of the cancelled factor."
+    },
+    {
+     "w": "$\\dfrac{(x - 2)(x + 4)}{x - 2} = x + 4$ for $x \\ne 2$",
+     "r": "Factor and cancel.",
+     "rules": [
+      [
+       "Height of a hole",
+       "the $y$-coordinate of a hole is the value of the simplified function there",
+       ""
+      ]
+     ],
+     "y": "The simplified function matches the original everywhere except at that one input, so it shows where the graph is heading."
+    },
+    {
+     "k": "Just right of the hole, $f(2.001) = 6.001$ approaches the height."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    13
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-m14",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "What is the coefficient of $x^3$ in $(x + 4)^5$?",
+   "opts": [
+    {
+     "t": "$40$",
+     "fb": "$4$ is squared.",
+     "ok": false,
+     "y": "Used $4$ instead of $4^2$."
+    },
+    {
+     "t": "$640$",
+     "fb": "That is for $x^2$.",
+     "ok": false,
+     "y": "Used the wrong value of $r$."
+    },
+    {
+     "t": "$10$",
+     "fb": "The powers of $4$ are needed.",
+     "ok": false,
+     "y": "Gave only the binomial coefficient."
+    },
+    {
+     "t": "$160$",
+     "fb": "$\\dbinom52 \\cdot 4^2$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "The $x^3$ term takes $4$ from two of the five brackets."
+    },
+    {
+     "w": "$\\dbinom52 x^3 \\cdot 4^2 = 160x^3$",
+     "r": "Substitute $r = 2$.",
+     "rules": [
+      [
+       "Binomial theorem",
+       "$(a + b)^n$ has the terms $\\dbinom{n}{r}a^{n - r}b^r$ for $r = 0$ to $n$",
+       "$n = 5$, $r = 2$"
+      ]
+     ],
+     "y": "Each term comes from choosing $b$ from $r$ of the $n$ brackets, and there are $\\dbinom{n}{r}$ ways to choose them."
+    },
+    {
+     "k": "The coefficient is $\\dbinom52 = 10$, and then $10 \\times 16 = 160$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    14
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-m15",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "$f$ has range $[1, 7]$. What is the range of $g(x) = -f(x) + 2$?",
+   "opts": [
+    {
+     "t": "$[1, 7]$",
+     "fb": "The graph is flipped and moved.",
+     "ok": false,
+     "y": "Ignored the reflection."
+    },
+    {
+     "t": "$[-5, 1]$",
+     "fb": "Reflect to get $[-7, -1]$, then add $2$.",
+     "ok": true
+    },
+    {
+     "t": "$[3, 9]$",
+     "fb": "The minus sign must be applied first.",
+     "ok": false,
+     "y": "Added $2$ without reflecting."
+    },
+    {
+     "t": "$[-9, -3]$",
+     "fb": "Add $2$, not subtract.",
+     "ok": false,
+     "y": "Applied the shift in the wrong direction."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Reflect the range, then shift it."
+    },
+    {
+     "w": "$-f$ has range $[-7, -1]$, then $g$ has range $[-5, 1]$",
+     "r": "Apply the two changes in order.",
+     "rules": [
+      [
+       "Transformations",
+       "$y = a\\,f(b(x - h)) + k$",
+       "$a = -1$, $k = 2$"
+      ]
+     ],
+     "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
+    },
+    {
+     "k": "$f = 1$ gives $g = 1$, and $f = 7$ gives $-5$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    15
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-m16",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which model best fits the height of a ball thrown upward, ignoring air resistance?",
+   "opts": [
+    {
+     "t": "Rational",
+     "fb": "Nothing is divided by time.",
+     "ok": false,
+     "y": "Picked an unrelated model."
+    },
+    {
+     "t": "Quadratic",
+     "fb": "The vertical speed changes at a steady rate.",
+     "ok": true
+    },
+    {
+     "t": "Exponential",
+     "fb": "The height does not change by a constant factor.",
+     "ok": false,
+     "y": "Chose fast change to mean exponential."
+    },
+    {
+     "t": "Linear",
+     "fb": "The speed is not constant.",
+     "ok": false,
+     "y": "Ignored gravity."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Think about how the rate of change of the height behaves."
+    },
+    {
+     "w": "The speed changes by the same amount each second, so the model is quadratic",
+     "r": "Link gravity to the rate of change.",
+     "rules": [
+      [
+       "Quadratic rates of change",
+       "over equal intervals, the average rates of change of a quadratic change by the same amount each time",
+       ""
+      ]
+     ],
+     "y": "For $x^2$ the rates over unit steps are $1$, $3$, $5$: they rise by $2$ every time."
+    },
+    {
+     "k": "The path rises, turns and falls."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    16
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-m17",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "$P(t) = 3t$ for $0 \\le t \\le 10$ and $P(t) = 30 + 5(t - 10)$ for $t > 10$. What is $P(14)$?",
+   "opts": [
+    {
+     "t": "$30$",
+     "fb": "The second rule adds more after $10$.",
+     "ok": false,
+     "y": "Stopped at the break point."
+    },
+    {
+     "t": "$42$",
+     "fb": "That uses the first rule.",
+     "ok": false,
+     "y": "Used the wrong piece."
+    },
+    {
+     "t": "$100$",
+     "fb": "The extra time is $4$, not $14$.",
+     "ok": false,
+     "y": "Charged $5$ for all $14$."
+    },
+    {
+     "t": "$50$",
+     "fb": "$30 + 5 \\times 4$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "Pick the rule for $t = 14$."
+    },
+    {
+     "w": "$14 > 10$, so $P = 30 + 5(4) = 50$",
+     "r": "Substitute into the second rule.",
+     "rules": [
+      [
+       "Piecewise function",
+       "use the rule whose part of the domain contains the input",
+       ""
+      ]
+     ],
+     "y": "Each rule only describes the function on its own part, so the input decides which rule applies."
+    },
+    {
+     "k": "Both rules give $30$ at $t = 10$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    17
+   ],
+   "calc": true
+  },
+  {
+   "id": "p1-a-s-f1",
+   "type": "frq",
+   "level": "Basic",
+   "title": "Read a temperature graph",
+   "stem": "The graph shows the temperature $T$, in degrees, of an oven at time $t$ minutes.\n\n[[plot -1 14 -20 240 | seg 0,20 4,200 cc | seg 4,200 9,200 cc | seg 9,200 12,120 cc | step 2 40 | xl t | yl T]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "State the intervals where the temperature is increasing and where it is decreasing.",
+     "sol": [
+      {
+       "p": "Read the direction of each part from left to right."
+      },
+      {
+       "w": "Increasing on $(0, 4)$",
+       "r": "Read the rising segment.",
+       "m": "A1"
+      },
+      {
+       "w": "Decreasing on $(9, 12)$",
+       "r": "Read the falling segment.",
+       "m": "A1",
+       "rules": [
+        [
+         "Increasing and decreasing",
+         "rises left to right: increasing. Falls: decreasing. Give intervals of $x$",
+         ""
+        ]
+       ],
+       "y": "The interval says for which inputs it happens, and the graph changes direction only at a turning point."
+      },
+      {
+       "k": "Between $4$ and $9$ the temperature stays at $200$."
+      }
+     ],
+     "ans": "Increasing on $(0, 4)$, decreasing on $(9, 12)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the average rate of change of $T$ from $t = 0$ to $t = 12$, with units.",
+     "sol": [
+      {
+       "p": "Use only the two end points."
+      },
+      {
+       "w": "$\\dfrac{120 - 20}{12 - 0}$",
+       "r": "Divide the change in temperature by the change in time.",
+       "m": "M1",
+       "rules": [
+        [
+         "Average rate of change",
+         "from $x = p$ to $x = q$: $\\dfrac{f(q) - f(p)}{q - p}$",
+         "$p = 0$, $q = 12$"
+        ]
+       ],
+       "y": "It is the slope of the straight line that joins the two points of the graph."
+      },
+      {
+       "w": "$\\dfrac{25}{3} \\approx 8.33$ degrees per minute",
+       "r": "Simplify and give units.",
+       "m": "A1"
+      },
+      {
+       "k": "Twelve times the average $8.33$ returns about $100$, the total."
+      }
+     ],
+     "ans": "$\\frac{25}{3}$ degrees per minute"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Estimate a rate",
+   "stem": "The table gives the distance $s$, in meters, of a car after $t$ seconds.\n\n$\\begin{array}{c|ccccc} t & 4 & 4.9 & 5 & 5.1 & 6 \\\\ \\hline s & 32 & 48.02 & 50 & 52.02 & 72 \\end{array}$",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the average rate of change of $s$ on $[4, 6]$, with units.",
+     "sol": [
+      {
+       "p": "Compare the ends of the interval."
+      },
+      {
+       "w": "$\\dfrac{72 - 32}{2} = 20$ m/s",
+       "r": "Divide the change in distance by the time.",
+       "m": "M1",
+       "rules": [
+        [
+         "Average rate of change",
+         "from $x = p$ to $x = q$: $\\dfrac{f(q) - f(p)}{q - p}$",
+         "$p = 4$, $q = 6$"
+        ]
+       ],
+       "y": "It is the slope of the straight line that joins the two points of the graph."
+      },
+      {
+       "w": "The car averages $20$ meters each second.",
+       "r": "Explain the meaning.",
+       "m": "R1"
+      },
+      {
+       "k": "Adding the change over $20$ units, $32 + 2(20) = 72$, agrees."
+      }
+     ],
+     "ans": "$20$ m/s"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Estimate the rate of change of $s$ at $t = 5$.",
+     "sol": [
+      {
+       "p": "Use the closest inputs on both sides of $5$."
+      },
+      {
+       "w": "$\\dfrac{52.02 - 48.02}{5.1 - 4.9} = 20$",
+       "r": "Use $t = 4.9$ and $t = 5.1$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Rate of change at a point",
+         "average rates of change over smaller and smaller intervals around the point",
+         ""
+        ]
+       ],
+       "y": "A very short piece of a smooth curve is almost a straight line, so the slope across it is close to the slope at the point."
+      },
+      {
+       "w": "About $20$ m/s",
+       "r": "State the estimate with units.",
+       "m": "A1"
+      },
+      {
+       "k": "The one-sided rates are $19.8$ and $20.2$."
+      }
+     ],
+     "ans": "$20$ m/s"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "p1-a-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Find the quadratic",
+   "stem": "A quadratic function $q$ has $q(0) = 6$, $q(2) = 4$ and $q(4) = 10$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the average rates of change of $q$ on $[0, 2]$ and on $[2, 4]$.",
+     "sol": [
+      {
+       "p": "Compare the outputs across each interval."
+      },
+      {
+       "w": "$\\dfrac{4 - 6}{2} = -1$",
+       "r": "Find the first rate.",
+       "m": "A1"
+      },
+      {
+       "w": "$\\dfrac{10 - 4}{2} = 3$",
+       "r": "Find the second rate.",
+       "m": "A1",
+       "rules": [
+        [
+         "Average rate of change",
+         "from $x = p$ to $x = q$: $\\dfrac{f(q) - f(p)}{q - p}$",
+         ""
+        ]
+       ],
+       "y": "It is the slope of the straight line that joins the two points of the graph."
+      },
+      {
+       "k": "A rate that goes from $-1$ to $3$ rises, so the graph is concave up."
+      }
+     ],
+     "ans": "$-1$ and $3$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Find $q(x)$ in the form $ax^2 + bx + c$.",
+     "sol": [
+      {
+       "p": "The value at $0$ gives $c$. Use the two other points for $a$ and $b$."
+      },
+      {
+       "w": "$c = 6$",
+       "r": "Read $q(0)$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Constant term",
+         "$f(0)$ is the constant term",
+         ""
+        ]
+       ],
+       "y": "Every other term has a factor of $x$, so it is $0$ when $x = 0$."
+      },
+      {
+       "w": "$4a + 2b + 6 = 4$ and $16a + 4b + 6 = 10$",
+       "r": "Substitute $x = 2$ and $x = 4$.",
+       "m": "M1"
+      },
+      {
+       "w": "$a = 1$, $b = -3$, so $q(x) = x^2 - 3x + 6$",
+       "r": "Solve the two equations.",
+       "m": "A1"
+      },
+      {
+       "k": "The table values $q(2) = 4$ and $q(4) = 10$ fit the formula."
+      }
+     ],
+     "ans": "$x^2 - 3x + 6$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Turning points",
+   "stem": "Use a graphing calculator. $f(x) = x^3 - 6x^2 + 5$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the coordinates of the local maximum and local minimum.",
+     "sol": [
+      {
+       "p": "Graph $f$ and use the maximum and minimum commands."
+      },
+      {
+       "f": "[[plot -2 7 -30 12 | fn x^3-6x^2+5 | step 1 10]]",
+       "c": "The graph shows a hill and a valley."
+      },
+      {
+       "w": "Local maximum $(0, 5)$",
+       "r": "In Graph, choose G-Solv, then MAX.",
+       "m": "A1"
+      },
+      {
+       "w": "Local minimum $(4, -27)$",
+       "r": "Choose MIN.",
+       "m": "A1",
+       "rules": [
+        [
+         "Local and global extrema",
+         "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+         ""
+        ]
+       ],
+       "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
+      },
+      {
+       "k": "The minimum value comes from $64 - 96 + 5 = -27$."
+      }
+     ],
+     "ans": "Maximum $(0, 5)$, minimum $(4, -27)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "State the intervals where $f$ is decreasing and where it is increasing.",
+     "sol": [
+      {
+       "p": "The turning points divide the graph."
+      },
+      {
+       "w": "Decreasing on $(0, 4)$",
+       "r": "Read the part between the two turns.",
+       "m": "A1"
+      },
+      {
+       "w": "Increasing on $(-\\infty, 0)$ and $(4, \\infty)$",
+       "r": "Read the outer parts.",
+       "m": "A1",
+       "rules": [
+        [
+         "Increasing and decreasing",
+         "rises left to right: increasing. Falls: decreasing. Give intervals of $x$",
+         ""
+        ]
+       ],
+       "y": "The interval says for which inputs it happens, and the graph changes direction only at a turning point."
+      },
+      {
+       "k": "A positive leading coefficient makes the right end rise."
+      }
+     ],
+     "ans": "Decreasing on $(0, 4)$, increasing elsewhere"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "p1-a-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Write from zeros",
+   "stem": "A polynomial $p$ of degree $3$ has real coefficients, leading coefficient $1$, and zeros $-2$ and $1 + 2i$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 1,
+     "text": "State the third zero.",
+     "sol": [
+      {
+       "p": "Non-real zeros come in conjugate pairs."
+      },
+      {
+       "w": "$1 - 2i$",
+       "r": "Take the conjugate.",
+       "m": "A1",
+       "rules": [
+        [
+         "Conjugate roots",
+         "when the coefficients are real, a root $p + qi$ brings the root $p - qi$",
+         "$p = 1$, $q = 2$"
+        ]
+       ],
+       "y": "The quadratic formula adds and subtracts the same imaginary number."
+      },
+      {
+       "k": "There are three zeros for degree $3$."
+      }
+     ],
+     "ans": "$1 - 2i$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Write $p(x)$ in standard form.",
+     "sol": [
+      {
+       "p": "Multiply the conjugate pair first."
+      },
+      {
+       "w": "$(x - 1 - 2i)(x - 1 + 2i) = x^2 - 2x + 5$",
+       "r": "Multiply the pair.",
+       "m": "M1",
+       "rules": [
+        [
+         "Conjugate product",
+         "$(a + bi)(a - bi) = a^2 + b^2$",
+         "$a = x - 1$, $b = 2$"
+        ]
+       ],
+       "y": "It is a difference of squares, $a^2 - b^2 i^2$, and $i^2 = -1$."
+      },
+      {
+       "w": "$p(x) = (x + 2)(x^2 - 2x + 5)$",
+       "r": "Include the real zero.",
+       "m": "M1"
+      },
+      {
+       "w": "$p(x) = x^3 + x + 10$",
+       "r": "Multiply out the brackets.",
+       "m": "A1"
+      },
+      {
+       "k": "Substituting $-2$ into the factor test gives $-8 - 2 + 10 = 0$."
+      }
+     ],
+     "ans": "$x^3 + x + 10$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-f6",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Solve by factoring",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Factor $x^3 + 2x^2 - 8x$ completely.",
+     "sol": [
+      {
+       "p": "Take out the common factor first."
+      },
+      {
+       "w": "$x(x^2 + 2x - 8)$",
+       "r": "Take out $x$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Greatest common factor",
+         "the greatest number, with the lowest power of each variable, that divides every term",
+         ""
+        ]
+       ],
+       "y": "A higher power would not fit into the term that has the lowest one."
+      },
+      {
+       "w": "$x(x + 4)(x - 2)$",
+       "r": "Factor the trinomial.",
+       "m": "A1",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "$p = 4$, $q = -2$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+      },
+      {
+       "k": "A second point, $x = 1$, gives $-5$ from both the factors and the expansion."
+      }
+     ],
+     "ans": "$x(x + 4)(x - 2)$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Solve $x^3 + 2x^2 - 8x \\le 0$.",
+     "sol": [
+      {
+       "p": "Three zeros split the line into four parts."
+      },
+      {
+       "w": "Zeros: $-4$, $0$, $2$",
+       "r": "Set each factor to zero.",
+       "m": "A1"
+      },
+      {
+       "w": "Signs: negative, positive, negative, positive",
+       "r": "Test one value in each part.",
+       "m": "M1",
+       "rules": [
+        [
+         "Sign between zeros",
+         "a polynomial can only change sign at a zero",
+         ""
+        ]
+       ],
+       "y": "The graph has no breaks, so it cannot get from above the axis to below without meeting it."
+      },
+      {
+       "w": "$(-\\infty, -4] \\cup [0, 2]$",
+       "r": "Keep the negative parts and the zeros.",
+       "m": "A1",
+       "rules": [
+        [
+         "Interval notation",
+         "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+         ""
+        ]
+       ],
+       "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
+      },
+      {
+       "k": "$x = 1$ gives $-5$, which is $\\le 0$."
+      }
+     ],
+     "ans": "$(-\\infty, -4] \\cup [0, 2]$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    6
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-f7",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Symmetry",
+   "stem": "$f(x) = 5x^3 - x$ and $g(x) = \\dfrac{x^2}{x^4 + 1}$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Decide whether $f$ is even, odd or neither.",
+     "sol": [
+      {
+       "p": "Work out $f(-x)$ and compare."
+      },
+      {
+       "w": "$f(-x) = -5x^3 + x = -f(x)$",
+       "r": "Replace $x$ by $-x$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Sign of a power",
+         "an even power of a negative number is positive, an odd power is negative",
+         ""
+        ]
+       ],
+       "y": "The minus signs cancel in pairs, and an odd number of them leaves one over."
+      },
+      {
+       "w": "$f$ is odd",
+       "r": "Name the property.",
+       "m": "A1",
+       "rules": [
+        [
+         "Odd function",
+         "$f(-x) = -f(x)$ for every $x$: the graph has half-turn symmetry about the origin",
+         ""
+        ]
+       ],
+       "y": "Opposite inputs give opposite outputs, so every point $(x, y)$ has the partner $(-x, -y)$."
+      },
+      {
+       "k": "Symmetry holds at one pair: $f(1) = 4$ and $f(-1) = -4$."
+      }
+     ],
+     "ans": "Odd"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Decide whether $g$ is even, odd or neither.",
+     "sol": [
+      {
+       "p": "Both powers in $g$ are even, so test with $-x$."
+      },
+      {
+       "w": "$g(-x) = \\dfrac{(-x)^2}{(-x)^4 + 1} = g(x)$",
+       "r": "Replace $x$ by $-x$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Sign of a power",
+         "an even power of a negative number is positive, an odd power is negative",
+         ""
+        ]
+       ],
+       "y": "The minus signs cancel in pairs, and an odd number of them leaves one over."
+      },
+      {
+       "w": "$g$ is even",
+       "r": "Name the property.",
+       "m": "A1",
+       "rules": [
+        [
+         "Even function",
+         "$f(-x) = f(x)$ for every $x$: the graph is symmetric in the $y$-axis",
+         ""
+        ]
+       ],
+       "y": "Opposite inputs give equal outputs, so every point has a mirror image across the $y$-axis."
+      },
+      {
+       "k": "Equal values at $2$ and $-2$, both $\\tfrac4{17}$, fit even symmetry."
+      }
+     ],
+     "ans": "Even"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    7
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-f8",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Ends and intercepts",
+   "stem": "$p(x) = -(x + 2)^3(x - 5)^2$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "State the degree of $p$ and describe its end behavior with limits.",
+     "sol": [
+      {
+       "p": "Multiply the leading terms with their signs."
+      },
+      {
+       "w": "Leading term $-x^5$, so the degree is $5$",
+       "r": "Multiply the leading terms of the factors.",
+       "m": "M1",
+       "rules": [
+        [
+         "Degree of a product",
+         "degrees add: $x^m \\cdot x^n = x^{m+n}$",
+         "$3 + 2 = 5$"
+        ]
+       ],
+       "y": "The highest power of the product comes from multiplying the highest power of each factor."
+      },
+      {
+       "w": "$\\displaystyle\\lim_{x \\to \\infty} p(x) = -\\infty$",
+       "r": "Follow the right end.",
+       "m": "A1"
+      },
+      {
+       "w": "$\\displaystyle\\lim_{x \\to -\\infty} p(x) = \\infty$",
+       "r": "Follow the left end.",
+       "m": "A1",
+       "rules": [
+        [
+         "End behavior",
+         "even degree: both ends go the same way. Odd degree: opposite ways",
+         ""
+        ]
+       ],
+       "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
+      },
+      {
+       "k": "$p(10)$ is negative and $p(-10)$ is positive."
+      }
+     ],
+     "ans": "Degree $5$; $-\\infty$ on the right and $\\infty$ on the left"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "State the zeros and whether the graph crosses or touches the axis at each.",
+     "sol": [
+      {
+       "p": "Use the multiplicities."
+      },
+      {
+       "w": "$-2$, multiplicity $3$: crosses",
+       "r": "Odd multiplicity.",
+       "m": "A1"
+      },
+      {
+       "w": "$5$, multiplicity $2$: touches",
+       "r": "Even multiplicity.",
+       "m": "A1",
+       "rules": [
+        [
+         "Repeated factor",
+         "an even power of $x - r$ touches the axis at $r$, an odd power crosses",
+         ""
+        ]
+       ],
+       "y": "An even power is never negative, so the sign of the product is the same on both sides of $r$."
+      },
+      {
+       "k": "The graph stays on one side near $5$."
+      }
+     ],
+     "ans": "Crosses at $-2$, touches at $5$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    8
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-f9",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A fish population",
+   "stem": "The population of fish in a lake, in hundreds, after $t$ years is modeled by $N(t) = \\dfrac{60t + 20}{t + 4}$, where $t \\ge 0$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the horizontal asymptote of $N$.",
+     "sol": [
+      {
+       "p": "The degrees are equal, so use the leading coefficients."
+      },
+      {
+       "w": "$\\dfrac{60t}{t} = 60$",
+       "r": "Divide the leading terms.",
+       "m": "M1",
+       "rules": [
+        [
+         "End behavior of a rational function",
+         "compare degrees: top smaller, $y = 0$; equal, the ratio of leading coefficients; top larger, no horizontal asymptote",
+         "equal degrees"
+        ]
+       ],
+       "y": "For very large $|x|$ only the leading terms matter, and their quotient shows what happens."
+      },
+      {
+       "w": "$y = 60$",
+       "r": "Write the asymptote.",
+       "m": "A1"
+      },
+      {
+       "k": "After a long time the population is about $59.8$ hundred, still under the limit."
+      }
+     ],
+     "ans": "$y = 60$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Interpret the asymptote and the value $N(0)$ in context.",
+     "sol": [
+      {
+       "p": "Say what the model predicts at the start and far in the future."
+      },
+      {
+       "w": "$N(0) = 5$, so there are $500$ fish at the start.",
+       "r": "Substitute $t = 0$.",
+       "m": "A1"
+      },
+      {
+       "w": "As time passes, the population approaches $6000$ fish but stays below it.",
+       "r": "Explain the asymptote.",
+       "m": "R1"
+      },
+      {
+       "k": "$60$ hundreds is $6000$."
+      }
+     ],
+     "ans": "Starts at $500$ fish and approaches $6000$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    9
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-f10",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Slant asymptote",
+   "stem": "$r(x) = \\dfrac{2x^2 + 7x + 1}{x + 2}$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the slant asymptote.",
+     "sol": [
+      {
+       "p": "Divide by $x + 2$ using $r = -2$."
+      },
+      {
+       "w": "$2x^2 + 7x + 1 = (x + 2)(2x + 3) - 5$",
+       "r": "Divide the top by the bottom.",
+       "m": "M1",
+       "rules": [
+        [
+         "Synthetic division",
+         "to divide by $x - r$: bring down the first coefficient, then multiply by $r$ and add, column by column",
+         "$r = -2$"
+        ]
+       ],
+       "y": "It is long division with the powers of $x$ left out, because their places already say which power each number belongs to."
+      },
+      {
+       "w": "$r(x) = 2x + 3 - \\dfrac{5}{x + 2}$",
+       "r": "Write quotient and remainder.",
+       "m": "A1",
+       "rules": [
+        [
+         "Division statement",
+         "$P(x) = D(x)\\,Q(x) + R(x)$, where the degree of $R$ is less than the degree of $D$",
+         ""
+        ]
+       ],
+       "y": "It is the same as $17 = 5 \\times 3 + 2$ for whole numbers: the groups that fit, plus what is left over."
+      },
+      {
+       "w": "$y = 2x + 3$",
+       "r": "Keep the line.",
+       "m": "A1",
+       "rules": [
+        [
+         "Slant asymptote",
+         "when the top has degree one more than the bottom, the quotient of the division is the slant asymptote",
+         ""
+        ]
+       ],
+       "y": "The division writes the function as a line plus a fraction that shrinks to $0$."
+      },
+      {
+       "k": "The two expressions for $r(0)$ agree on $0.5$."
+      }
+     ],
+     "ans": "$y = 2x + 3$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "State the vertical asymptote.",
+     "sol": [
+      {
+       "p": "The denominator is zero there."
+      },
+      {
+       "w": "$x = -2$",
+       "r": "Set $x + 2 = 0$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Vertical asymptote",
+         "a factor of the denominator that does not cancel gives a vertical asymptote where it is $0$",
+         ""
+        ]
+       ],
+       "y": "Near that input the bottom is tiny and the top is not, so the quotient is huge."
+      },
+      {
+       "k": "The top at $-2$ is $-5$, not $0$."
+      }
+     ],
+     "ans": "$x = -2$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    10
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-f11",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Rational inequality",
+   "stem": "Solve $\\dfrac{x + 1}{x - 4} > 2$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Rewrite the inequality as a single fraction compared with $0$.",
+     "sol": [
+      {
+       "p": "Never multiply by an expression whose sign is unknown. Move everything to one side."
+      },
+      {
+       "w": "$\\dfrac{x + 1}{x - 4} - 2 > 0$",
+       "r": "Subtract $2$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         ""
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays."
+      },
+      {
+       "w": "$\\dfrac{9 - x}{x - 4} > 0$",
+       "r": "Combine with the common denominator.",
+       "m": "A1",
+       "rules": [
+        [
+         "Adding fractions",
+         "$\\dfrac{a}{c} \\pm \\dfrac{b}{c} = \\dfrac{a \\pm b}{c}$",
+         ""
+        ]
+       ],
+       "y": "The denominator names the size of the parts, so only the number of parts is added or taken away."
+      },
+      {
+       "k": "One input from the last region, $5$, makes the fraction $4$, which is positive."
+      }
+     ],
+     "ans": "$\\dfrac{9 - x}{x - 4} > 0$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Solve it.",
+     "sol": [
+      {
+       "p": "Test the parts between the critical values $4$ and $9$."
+      },
+      {
+       "w": "Positive only between $4$ and $9$",
+       "r": "Test $x = 0$, $5$ and $10$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Sign of a rational function",
+         "a rational function can change sign only at a zero or where it is undefined",
+         ""
+        ]
+       ],
+       "y": "Between those inputs no factor on the top or the bottom changes sign."
+      },
+      {
+       "w": "$(4, 9)$",
+       "r": "Write the interval.",
+       "m": "A1"
+      },
+      {
+       "k": "$x = 5$ gives $6 > 2$, and $x = 10$ gives $1.83 > 2$, which is false."
+      }
+     ],
+     "ans": "$(4, 9)$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    11
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-f12",
+   "type": "frq",
+   "level": "On-level",
+   "title": "One asymptote or two?",
+   "stem": "$s(x) = \\dfrac{x + 5}{x^2 - 2x - 15}$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the vertical asymptotes.",
+     "sol": [
+      {
+       "p": "Factor the denominator and check for common factors."
+      },
+      {
+       "w": "$x^2 - 2x - 15 = (x - 5)(x + 3)$",
+       "r": "Factor the top and the bottom.",
+       "m": "M1",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "$p = -5$, $q = 3$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+      },
+      {
+       "w": "$x = 5$ and $x = -3$",
+       "r": "Neither cancels with $x + 5$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Vertical asymptote",
+         "a factor of the denominator that does not cancel gives a vertical asymptote where it is $0$",
+         ""
+        ]
+       ],
+       "y": "Near that input the bottom is tiny and the top is not, so the quotient is huge."
+      },
+      {
+       "k": "The top is $10$ at $5$ and $2$ at $-3$."
+      }
+     ],
+     "ans": "$x = 5$ and $x = -3$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the one-sided limits of $s$ at $x = 5$.",
+     "sol": [
+      {
+       "p": "Near $5$ the top and $x + 3$ are positive."
+      },
+      {
+       "w": "$\\displaystyle\\lim_{x \\to 5^{-}} s(x) = -\\infty$",
+       "r": "Just below $5$, $x - 5$ is negative.",
+       "m": "A1"
+      },
+      {
+       "w": "$\\displaystyle\\lim_{x \\to 5^{+}} s(x) = \\infty$",
+       "r": "Just above $5$, it is positive.",
+       "m": "A1",
+       "rules": [
+        [
+         "Vertical asymptote",
+         "a factor of the denominator that does not cancel gives a vertical asymptote where it is $0$",
+         ""
+        ]
+       ],
+       "y": "Near that input the bottom is tiny and the top is not, so the quotient is huge."
+      },
+      {
+       "k": "Using the model slightly past the point, $s(5.1) = 12.47$."
+      }
+     ],
+     "ans": "$-\\infty$ from the left and $\\infty$ from the right"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    12
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-f13",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Find the hole",
+   "stem": "$h(x) = \\dfrac{2x^2 - 8}{x - 2}$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Simplify $h(x)$ and state the excluded value.",
+     "sol": [
+      {
+       "p": "Factor and cancel."
+      },
+      {
+       "w": "$\\dfrac{2(x - 2)(x + 2)}{x - 2} = 2x + 4$",
+       "r": "Factor and cancel.",
+       "m": "M1",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = x$, $b = 2$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "w": "$x \\ne 2$",
+       "r": "State the excluded value.",
+       "m": "A1",
+       "rules": [
+        [
+         "Excluded values",
+         "a denominator can never be $0$",
+         ""
+        ]
+       ],
+       "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+      },
+      {
+       "k": "The starting value $h(0) = 4$ matches the picture."
+      }
+     ],
+     "ans": "$2x + 4$, $x \\ne 2$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the coordinates of the hole.",
+     "sol": [
+      {
+       "p": "Substitute into the simplified form."
+      },
+      {
+       "w": "$2(2) + 4 = 8$",
+       "r": "Find the height.",
+       "m": "M1",
+       "rules": [
+        [
+         "Height of a hole",
+         "the $y$-coordinate of a hole is the value of the simplified function there",
+         ""
+        ]
+       ],
+       "y": "The simplified function matches the original everywhere except at that one input, so it shows where the graph is heading."
+      },
+      {
+       "w": "$(2, 8)$",
+       "r": "Write the point.",
+       "m": "A1"
+      },
+      {
+       "k": "Approaching the gap from the right, $h(2.001) = 8.002$."
+      }
+     ],
+     "ans": "$(2, 8)$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    13
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-f14",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Divide",
+   "stem": "$P(x) = x^3 - 2x^2 + 3x + 1$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Divide $P(x)$ by $x - 3$, giving the quotient and remainder.",
+     "sol": [
+      {
+       "p": "Use synthetic division with $3$."
+      },
+      {
+       "w": "Quotient $x^2 + x + 6$",
+       "r": "Carry out the division.",
+       "m": "M1",
+       "rules": [
+        [
+         "Synthetic division",
+         "to divide by $x - r$: bring down the first coefficient, then multiply by $r$ and add, column by column",
+         "$r = 3$"
+        ]
+       ],
+       "y": "It is long division with the powers of $x$ left out, because their places already say which power each number belongs to."
+      },
+      {
+       "w": "Remainder $19$",
+       "r": "Read the last number.",
+       "m": "A1"
+      },
+      {
+       "k": "Multiplying the quotient by $x - 3$ and adding $19$ rebuilds $P(x)$."
+      }
+     ],
+     "ans": "Quotient $x^2 + x + 6$, remainder $19$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Without dividing again, find the remainder when $P(x)$ is divided by $x + 1$.",
+     "sol": [
+      {
+       "p": "Use the remainder theorem."
+      },
+      {
+       "w": "$P(-1) = -1 - 2 - 3 + 1$",
+       "r": "Substitute $-1$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Remainder theorem",
+         "dividing $p(x)$ by $x - r$ leaves the remainder $p(r)$",
+         "$r = -1$"
+        ]
+       ],
+       "y": "$p(x)$ equals $x - r$ times the quotient, plus the remainder, and at $x = r$ the first part is $0$."
+      },
+      {
+       "w": "$-5$",
+       "r": "Work out the value.",
+       "m": "A1"
+      },
+      {
+       "k": "Each term was taken with the right sign."
+      }
+     ],
+     "ans": "$-5$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    14
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-f15",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Move a graph",
+   "stem": "The graph of $f$ has vertex $(2, 5)$, domain $[0, 6]$ and range $[-11, 5]$. Let $g(x) = f(x + 4) - 3$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the vertex of $g$.",
+     "sol": [
+      {
+       "p": "An inside change moves left and an outside change moves down."
+      },
+      {
+       "w": "$(2 - 4, 5 - 3)$",
+       "r": "Apply both shifts.",
+       "m": "M1",
+       "rules": [
+        [
+         "Shifting a graph",
+         "$f(x) + k$ moves it up $k$, and $f(x - h)$ moves it right $h$",
+         ""
+        ]
+       ],
+       "y": "Adding outside changes each output; taking from $x$ makes the same output happen later."
+      },
+      {
+       "w": "$(-2, 2)$",
+       "r": "Collect the like terms.",
+       "m": "A1"
+      },
+      {
+       "k": "Applying the shift to a known point gives $g(-2) = f(2) - 3 = 2$."
+      }
+     ],
+     "ans": "$(-2, 2)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the domain and range of $g$.",
+     "sol": [
+      {
+       "p": "Shift the domain left and the range down."
+      },
+      {
+       "w": "Domain $[-4, 2]$",
+       "r": "Subtract $4$ from each end.",
+       "m": "A1"
+      },
+      {
+       "w": "Range $[-14, 2]$",
+       "r": "Subtract $3$ from each end.",
+       "m": "A1",
+       "rules": [
+        [
+         "Domain and range",
+         "domain: all the inputs ($x$-values); range: all the outputs ($y$-values)",
+         ""
+        ]
+       ],
+       "y": "The domain is read along the horizontal axis and the range along the vertical one."
+      },
+      {
+       "k": "The lengths of the domain and range do not change."
+      }
+     ],
+     "ans": "Domain $[-4, 2]$, range $[-14, 2]$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    15
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-f16",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Which model?",
+   "stem": "The table gives values of a function.\n\n$\\begin{array}{c|ccccc} x & 0 & 1 & 2 & 3 & 4 \\\\ \\hline y & 1 & 4 & 15 & 40 & 85 \\end{array}$",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the first, second and third differences.",
+     "sol": [
+      {
+       "p": "Subtract neighboring values three times."
+      },
+      {
+       "w": "First: $3, 11, 25, 45$",
+       "r": "Subtract the values.",
+       "m": "A1",
+       "rules": [
+        [
+         "Third differences",
+         "for equal steps in $x$, constant third differences mean a cubic",
+         ""
+        ]
+       ],
+       "y": "In $ax^3 + bx^2 + cx + d$ with steps of $1$, the third difference is always $6a$."
+      },
+      {
+       "w": "Second: $8, 14, 20$, and third: $6, 6$",
+       "r": "Subtract twice more.",
+       "m": "A1"
+      },
+      {
+       "k": "The last row has two equal numbers."
+      }
+     ],
+     "ans": "First $3, 11, 25, 45$; second $8, 14, 20$; third $6, 6$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Name the best model type and justify it.",
+     "sol": [
+      {
+       "p": "The first row of constant differences gives the degree."
+      },
+      {
+       "w": "Cubic",
+       "r": "Constant third differences mean degree $3$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Third differences",
+         "for equal steps in $x$, constant third differences mean a cubic",
+         ""
+        ]
+       ],
+       "y": "In $ax^3 + bx^2 + cx + d$ with steps of $1$, the third difference is always $6a$."
+      },
+      {
+       "w": "Because the third differences are both $6$",
+       "r": "Give the reason.",
+       "m": "R1"
+      },
+      {
+       "k": "Evaluating $x^3 + x^2 + x + 1$ at $0$ to $4$ returns $1, 4, 15, 40, 85$."
+      }
+     ],
+     "ans": "Cubic, since the third differences are constant"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    16
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-f17",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A regression",
+   "stem": "Use a calculator. The table gives a quantity $y$ at time $x$.\n\n$\\begin{array}{c|ccccc} x & 0 & 1 & 2 & 3 & 4 \\\\ \\hline y & 1.2 & 4.1 & 5.0 & 4.2 & 1.1 \\end{array}$",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find a quadratic regression model, with coefficients to three decimal places.",
+     "sol": [
+      {
+       "p": "Enter the lists and choose quadratic regression."
+      },
+      {
+       "w": "$y = -0.979x^2 + 3.904x + 1.183$",
+       "r": "In Statistics, choose CALC, then REG, then x^2.",
+       "m": "A1"
+      },
+      {
+       "k": "At $x = 2$ the model gives about $5.08$, close to the recorded $5.0$."
+      },
+      {
+       "w": "[[plot -1 5 -1 7 | dots 0,1.2 1,4.1 2,5.0 3,4.2 4,1.1 | fn -0.979x^2+3.904x+1.183 ; 0 4]]",
+       "r": "The curve passes close to the points.",
+       "m": "R1"
+      }
+     ],
+     "ans": "$y = -0.979x^2 + 3.904x + 1.183$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Use the model to find the maximum value of $y$ and where it happens.",
+     "sol": [
+      {
+       "p": "The model is a parabola opening down, so find its vertex."
+      },
+      {
+       "w": "$x = -\\dfrac{3.904}{2(-0.979)} = 1.99$",
+       "r": "Find the axis of symmetry.",
+       "m": "M1",
+       "rules": [
+        [
+         "Axis of symmetry",
+         "$x = -\\dfrac{b}{2a}$",
+         "$a = -0.979$, $b = 3.904$"
+        ]
+       ],
+       "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
+      },
+      {
+       "w": "$y \\approx 5.08$ at $x \\approx 1.99$",
+       "r": "Substitute into the model.",
+       "m": "A1"
+      },
+      {
+       "k": "The data point $(2, 5.0)$ is close to the maximum."
+      }
+     ],
+     "ans": "About $5.08$ at $x \\approx 1.99$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    17
+   ],
+   "calc": true
+  },
+  {
+   "id": "p1-a-s-f18",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A cubic, three ways",
+   "stem": "Use a graphing calculator where needed. $f(x) = -x^3 + 6x^2$ for $0 \\le x \\le 6$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the average rate of change of $f$ on $[0, 3]$ and on $[3, 6]$.",
+     "sol": [
+      {
+       "p": "Compare the values at the ends of each interval."
+      },
+      {
+       "w": "$\\dfrac{f(3) - 0}{3} = \\dfrac{27}{3} = 9$",
+       "r": "Use $f(3) = 27$.",
+       "m": "A1"
+      },
+      {
+       "w": "$\\dfrac{0 - 27}{3} = -9$",
+       "r": "Use $f(6) = 0$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Average rate of change",
+         "from $x = p$ to $x = q$: $\\dfrac{f(q) - f(p)}{q - p}$",
+         ""
+        ]
+       ],
+       "y": "It is the slope of the straight line that joins the two points of the graph."
+      },
+      {
+       "k": "The function rises then falls, so the rates have opposite signs."
+      }
+     ],
+     "ans": "$9$ and $-9$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Find the global maximum of $f$ on its domain, with the value of $x$.",
+     "sol": [
+      {
+       "p": "Compare the turning point with the two ends."
+      },
+      {
+       "f": "[[plot -1 7 -5 40 | fn -x^3+6x^2 ; 0 6 | step 1 10]]",
+       "c": "The curve rises to a hill and returns to 0."
+      },
+      {
+       "w": "Local maximum at $x = 4$",
+       "r": "Use MAX on the graph.",
+       "m": "M1"
+      },
+      {
+       "w": "$f(4) = -64 + 96 = 32$",
+       "r": "Find the height.",
+       "m": "A1"
+      },
+      {
+       "w": "$32$ is larger than $f(0) = 0$ and $f(6) = 0$",
+       "r": "Compare with the ends.",
+       "m": "A1",
+       "rules": [
+        [
+         "Local and global extrema",
+         "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+         ""
+        ]
+       ],
+       "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
+      },
+      {
+       "k": "$f(3) = 27$ and $f(5) = 25$ are both smaller."
+      }
+     ],
+     "ans": "Maximum $32$ at $x = 4$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "The graph changes concavity at $x = 2$. State where $f$ is concave up and where it is concave down on the domain.",
+     "sol": [
+      {
+       "p": "A positive-to-negative change of bending happens at the inflection point."
+      },
+      {
+       "w": "Concave up on $(0, 2)$",
+       "r": "Read the start of the graph.",
+       "m": "A1"
+      },
+      {
+       "w": "Concave down on $(2, 6)$",
+       "r": "Read the rest of the graph.",
+       "m": "A1",
+       "rules": [
+        [
+         "Concavity",
+         "concave up: the rate of change is increasing; concave down: the rate of change is decreasing",
+         ""
+        ]
+       ],
+       "y": "The graph bends upward when each step up is bigger than the one before it, and downward when each step up is smaller."
+      },
+      {
+       "k": "Near $x = 0$ the graph gets steeper, and after $x = 2$ it gets less steep."
+      }
+     ],
+     "ans": "Up on $(0, 2)$, down on $(2, 6)$"
+    }
+   ],
+   "marks": 7,
+   "pages": [
+    1,
+    4,
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "p1-a-s-f19",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A cubic from its zeros",
+   "stem": "$p(x) = (x + 1)(x - 2)(x - 4)$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write $p(x)$ in standard form.",
+     "sol": [
+      {
+       "p": "Multiply two factors first."
+      },
+      {
+       "w": "$(x + 1)(x - 2) = x^2 - x - 2$",
+       "r": "Multiply the first two factors.",
+       "m": "M1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         ""
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$p(x) = x^3 - 5x^2 + 2x + 8$",
+       "r": "Multiply by $x - 4$.",
+       "m": "A1"
+      },
+      {
+       "k": "The intercept agrees with the factors: $(1)(-2)(-4) = 8$."
+      }
+     ],
+     "ans": "$x^3 - 5x^2 + 2x + 8$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Solve $p(x) \\le 0$.",
+     "sol": [
+      {
+       "p": "Three zeros split the line into four parts."
+      },
+      {
+       "w": "Zeros: $-1$, $2$, $4$",
+       "r": "Read them from the factors.",
+       "m": "A1"
+      },
+      {
+       "w": "Signs: negative, positive, negative, positive",
+       "r": "Test one value in each part.",
+       "m": "M1",
+       "rules": [
+        [
+         "Sign between zeros",
+         "a polynomial can only change sign at a zero",
+         ""
+        ]
+       ],
+       "y": "The graph has no breaks, so it cannot get from above the axis to below without meeting it."
+      },
+      {
+       "w": "$(-\\infty, -1] \\cup [2, 4]$",
+       "r": "Keep the negative parts and the zeros.",
+       "m": "A1",
+       "rules": [
+        [
+         "Interval notation",
+         "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+         ""
+        ]
+       ],
+       "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
+      },
+      {
+       "f": "[[plot -2 5 -8 12 | fn (x+1)(x-2)(x-4) | step 1 4]]",
+       "c": "The graph lies on or below the axis there."
+      },
+      {
+       "k": "Reading two points back, $p(3) = -4$ and $p(0) = 8$."
+      }
+     ],
+     "ans": "$(-\\infty, -1] \\cup [2, 4]$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Describe the end behavior of $p$ with limits.",
+     "sol": [
+      {
+       "p": "Odd degree with a positive leading coefficient."
+      },
+      {
+       "w": "$\\displaystyle\\lim_{x \\to \\infty} p(x) = \\infty$",
+       "r": "Follow the right end.",
+       "m": "A1"
+      },
+      {
+       "w": "$\\displaystyle\\lim_{x \\to -\\infty} p(x) = -\\infty$",
+       "r": "Follow the left end.",
+       "m": "A1",
+       "rules": [
+        [
+         "End behavior",
+         "even degree: both ends go the same way. Odd degree: opposite ways",
+         ""
+        ]
+       ],
+       "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
+      },
+      {
+       "k": "The signs match the outer intervals found above."
+      }
+     ],
+     "ans": "$\\infty$ on the right, $-\\infty$ on the left"
+    }
+   ],
+   "marks": 7,
+   "pages": [
+    5,
+    6,
+    8
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-a-s-f20",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A full rational function",
+   "stem": "$r(x) = \\dfrac{(x - 1)(x + 2)}{(x - 1)(x - 3)}$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the coordinates of the hole.",
+     "sol": [
+      {
+       "p": "Cancel the common factor, then substitute."
+      },
+      {
+       "w": "$r(x) = \\dfrac{x + 2}{x - 3}$ for $x \\ne 1$",
+       "r": "Cancel $x - 1$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Cancelling a common factor",
+         "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+         ""
+        ]
+       ],
+       "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
+      },
+      {
+       "w": "Hole $\\left(1, -\\dfrac32\\right)$",
+       "r": "Substitute $x = 1$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Height of a hole",
+         "the $y$-coordinate of a hole is the value of the simplified function there",
+         ""
+        ]
+       ],
+       "y": "The simplified function matches the original everywhere except at that one input, so it shows where the graph is heading."
+      },
+      {
+       "k": "Dividing the two signs gives $\\dfrac{3}{-2} = -1.5$, a negative number."
+      }
+     ],
+     "ans": "$\\left(1, -\\frac32\\right)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "State the vertical and horizontal asymptotes.",
+     "sol": [
+      {
+       "p": "Use the simplified function."
+      },
+      {
+       "w": "$x = 3$",
+       "r": "The factor $x - 3$ does not cancel.",
+       "m": "A1",
+       "rules": [
+        [
+         "Vertical asymptote",
+         "a factor of the denominator that does not cancel gives a vertical asymptote where it is $0$",
+         ""
+        ]
+       ],
+       "y": "Near that input the bottom is tiny and the top is not, so the quotient is huge."
+      },
+      {
+       "w": "$y = 1$",
+       "r": "The degrees are equal.",
+       "m": "A1",
+       "rules": [
+        [
+         "End behavior of a rational function",
+         "compare degrees: top smaller, $y = 0$; equal, the ratio of leading coefficients; top larger, no horizontal asymptote",
+         "equal degrees"
+        ]
+       ],
+       "y": "For very large $|x|$ only the leading terms matter, and their quotient shows what happens."
+      },
+      {
+       "k": "The graph has nearly reached its asymptote by $x = 1000$, with height $1.005$."
+      }
+     ],
+     "ans": "$x = 3$ and $y = 1$"
+    },
+    {
+     "label": "c",
+     "marks": 3,
+     "text": "Solve $r(x) \\le 0$.",
+     "sol": [
+      {
+       "p": "Use the zeros and excluded values of the original function."
+      },
+      {
+       "w": "Zero at $x = -2$; excluded $x = 1$ and $x = 3$",
+       "r": "List the critical values.",
+       "m": "A1"
+      },
+      {
+       "w": "$\\dfrac{x + 2}{x - 3} \\le 0$ between $-2$ and $3$",
+       "r": "Test the parts.",
+       "m": "M1",
+       "rules": [
+        [
+         "Sign of a rational function",
+         "a rational function can change sign only at a zero or where it is undefined",
+         ""
+        ]
+       ],
+       "y": "Between those inputs no factor on the top or the bottom changes sign."
+      },
+      {
+       "w": "$[-2, 1) \\cup (1, 3)$",
+       "r": "Remove the hole at $x = 1$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Excluded values",
+         "a denominator can never be $0$",
+         ""
+        ]
+       ],
+       "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+      },
+      {
+       "k": "The $y$-intercept $-\\tfrac23$ sits where the sketch crosses the axis."
+      }
+     ],
+     "ans": "$[-2, 1) \\cup (1, 3)$"
+    }
+   ],
+   "marks": 7,
+   "pages": [
+    9,
+    11,
+    12,
+    13
+   ],
+   "calc": false
+  }
+ ],
+ "setb": [
+  {
+   "id": "p1-b-s-m1",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "A balloon is inflated so that the volume of air rises at a constant rate. Its radius $r(t)$ grows. Which describes the graph of $r$?",
+   "opts": [
+    {
+     "t": "Increasing and concave down",
+     "fb": "Each new cubic centimeter adds less to a larger radius.",
+     "ok": true
+    },
+    {
+     "t": "Increasing and linear",
+     "fb": "The volume is linear, not the radius.",
+     "ok": false,
+     "y": "Gave the radius the volume's behavior."
+    },
+    {
+     "t": "Decreasing and concave up",
+     "fb": "The radius gets bigger.",
+     "ok": false,
+     "y": "Took slower growth for a decrease."
+    },
+    {
+     "t": "Increasing and concave up",
+     "fb": "A bigger balloon needs more air for the same growth.",
+     "ok": false,
+     "y": "Matched a constant inflow with a speeding radius."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Compare how much radius one unit of air adds when the balloon is small and when it is large."
+    },
+    {
+     "w": "The same air adds less radius as the balloon grows",
+     "r": "Compare a small and a large balloon.",
+     "rules": [
+      [
+       "Concavity",
+       "concave up: the rate of change is increasing; concave down: the rate of change is decreasing",
+       ""
+      ]
+     ],
+     "y": "The graph bends upward when each step up is bigger than the one before it, and downward when each step up is smaller."
+    },
+    {
+     "k": "Doubling the radius needs $8$ times the volume."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-m2",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "The average rate of change of $g$ on $[2, 5]$ is $-4$, and $g(2) = 10$. What is $g(5)$?",
+   "opts": [
+    {
+     "t": "$14$",
+     "fb": "Add three times the rate, with its sign.",
+     "ok": false,
+     "y": "Added the rate with the wrong sign once."
+    },
+    {
+     "t": "$-2$",
+     "fb": "$10 + 3(-4)$.",
+     "ok": true
+    },
+    {
+     "t": "$22$",
+     "fb": "The rate is negative.",
+     "ok": false,
+     "y": "Ignored the negative sign."
+    },
+    {
+     "t": "$6$",
+     "fb": "The rate applies over $3$ units.",
+     "ok": false,
+     "y": "Added the rate once."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The change in output is the rate times the change in input."
+    },
+    {
+     "w": "$g(5) = 10 + (-4)(5 - 2) = -2$",
+     "r": "Rearrange the rate formula.",
+     "rules": [
+      [
+       "Average rate of change",
+       "from $x = p$ to $x = q$: $\\dfrac{f(q) - f(p)}{q - p}$",
+       "$p = 2$, $q = 5$"
+      ]
+     ],
+     "y": "It is the slope of the straight line that joins the two points of the graph."
+    },
+    {
+     "k": "Working backwards, $\\dfrac{-2 - 10}{3}$ returns the rate $-4$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "p1-b-s-m3",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which could be the graph of a function whose average rates of change on equal intervals rise by the same amount?",
+   "opts": [
+    {
+     "t": "A straight line",
+     "fb": "Its rates do not change.",
+     "ok": false,
+     "y": "Took \"steadily rising\" to mean a line."
+    },
+    {
+     "t": "A horizontal line",
+     "fb": "Its rates are all $0$.",
+     "ok": false,
+     "y": "Chose a constant function."
+    },
+    {
+     "t": "A parabola that opens downward",
+     "fb": "Its rates fall.",
+     "ok": false,
+     "y": "Mixed up the direction of the rates."
+    },
+    {
+     "t": "A parabola that opens upward",
+     "fb": "Its rate rises steadily.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "Relate the change of the rates to the shape."
+    },
+    {
+     "w": "Rates that rise by a constant amount describe a quadratic with positive second difference",
+     "r": "Name the model.",
+     "rules": [
+      [
+       "Quadratic rates of change",
+       "over equal intervals, the average rates of change of a quadratic change by the same amount each time",
+       ""
+      ]
+     ],
+     "y": "For $x^2$ the rates over unit steps are $1$, $3$, $5$: they rise by $2$ every time."
+    },
+    {
+     "k": "$x^2$ has rates $1, 3, 5$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-m4",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "The graph of $f$ has one point of inflection at $x = 1$, is concave up on the left and concave down on the right. What happens to the rate of change of $f$ at $x = 1$?",
+   "opts": [
+    {
+     "t": "It changes from increasing to decreasing",
+     "fb": "That is what concavity says.",
+     "ok": true
+    },
+    {
+     "t": "It becomes negative",
+     "fb": "The sign of the rate is a separate fact.",
+     "ok": false,
+     "y": "Mixed up increasing rate and positive rate."
+    },
+    {
+     "t": "It changes from decreasing to increasing",
+     "fb": "That is the reverse change.",
+     "ok": false,
+     "y": "Swapped the two concavities."
+    },
+    {
+     "t": "It becomes $0$",
+     "fb": "Inflection does not force a flat point.",
+     "ok": false,
+     "y": "Confused inflection with a turning point."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Translate concavity into the rate of change."
+    },
+    {
+     "w": "Concave up: rate increasing. Concave down: rate decreasing.",
+     "r": "Apply to each side.",
+     "rules": [
+      [
+       "Point of inflection",
+       "a point where the graph changes from concave up to concave down, or the reverse",
+       ""
+      ]
+     ],
+     "y": "The rate of change stops increasing and starts decreasing there, or the reverse."
+    },
+    {
+     "k": "$-x^3 + 3x^2$ behaves this way at $x = 1$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "p1-b-s-m5",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "Which could be a polynomial with real coefficients, degree $4$, and zeros $1$, $-1$ and $3i$?",
+   "opts": [
+    {
+     "t": "$(x^2 - 1)(x - 3i)$",
+     "fb": "That has non-real coefficients.",
+     "ok": false,
+     "y": "Used one non-real factor without its pair."
+    },
+    {
+     "t": "$(x^2 + 1)(x^2 + 9)$",
+     "fb": "$\\pm 1$ are not zeros.",
+     "ok": false,
+     "y": "Got the real factor wrong."
+    },
+    {
+     "t": "$(x - 1)(x + 1)(x^2 - 9)$",
+     "fb": "Its zeros are all real.",
+     "ok": false,
+     "y": "Used $3$ for $3i$."
+    },
+    {
+     "t": "$(x^2 - 1)(x^2 + 9)$",
+     "fb": "The zeros are $\\pm 1$ and $\\pm 3i$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "Pair $3i$ with its conjugate and combine with the real zeros."
+    },
+    {
+     "w": "$(x - 1)(x + 1)(x - 3i)(x + 3i) = (x^2 - 1)(x^2 + 9)$",
+     "r": "Multiply in pairs.",
+     "rules": [
+      [
+       "Conjugate roots",
+       "when the coefficients are real, a root $p + qi$ brings the root $p - qi$",
+       "$p = 0$, $q = 3$"
+      ]
+     ],
+     "y": "The quadratic formula adds and subtracts the same imaginary number."
+    },
+    {
+     "k": "Both real zeros make the product vanish, at $1$ and at $-1$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-m6",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "The solution of $p(x) \\le 0$ is $[-2, 5]$. Which could be $p(x)$?",
+   "opts": [
+    {
+     "t": "$(x - 2)(x + 5)$",
+     "fb": "Its zeros are $2$ and $-5$.",
+     "ok": false,
+     "y": "Read the signs of the zeros backwards."
+    },
+    {
+     "t": "$-(x + 2)(x - 5)$",
+     "fb": "It is positive between its zeros.",
+     "ok": false,
+     "y": "Ignored the negative sign."
+    },
+    {
+     "t": "$(x + 2)(x - 5)$",
+     "fb": "It is negative between its zeros.",
+     "ok": true
+    },
+    {
+     "t": "$(x + 2)^2(x - 5)^2$",
+     "fb": "It is never negative.",
+     "ok": false,
+     "y": "Used squares, which cannot be below zero."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The zeros are the ends of the interval, and the sign tells the direction."
+    },
+    {
+     "f": "[[plot -4 7 -14 8 | fn (x+2)(x-5) ; -3 6 | step 1 4]]",
+     "c": "Below the axis between -2 and 5."
+    },
+    {
+     "w": "Zeros $-2$, $5$ and an upward opening",
+     "r": "Build the factors.",
+     "rules": [
+      [
+       "Sign of a quadratic",
+       "with two roots, $ax^2 + bx + c$ has the sign of $a$ outside them and the opposite sign between them",
+       "$a = 1$"
+      ]
+     ],
+     "y": "The parabola can move from one side of the $x$-axis to the other only at a root."
+    },
+    {
+     "k": "Between the zeros, at the origin, the product is $-10$, so it is negative there."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    6
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-m7",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "An odd function $f$ has $f(5) = -3$. Which point is on its graph?",
+   "opts": [
+    {
+     "t": "$(-5, -3)$",
+     "fb": "That is an even function.",
+     "ok": false,
+     "y": "Used even symmetry."
+    },
+    {
+     "t": "$(5, 3)$",
+     "fb": "Only the output was changed.",
+     "ok": false,
+     "y": "Changed one coordinate only."
+    },
+    {
+     "t": "$(-5, 3)$",
+     "fb": "An odd function turns both signs.",
+     "ok": true
+    },
+    {
+     "t": "$(3, -5)$",
+     "fb": "The coordinates are swapped.",
+     "ok": false,
+     "y": "Swapped input and output."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Apply the odd property to the given point."
+    },
+    {
+     "w": "$f(-5) = -f(5) = 3$",
+     "r": "Use $f(-x) = -f(x)$.",
+     "rules": [
+      [
+       "Odd function",
+       "$f(-x) = -f(x)$ for every $x$: the graph has half-turn symmetry about the origin",
+       ""
+      ]
+     ],
+     "y": "Opposite inputs give opposite outputs, so every point $(x, y)$ has the partner $(-x, -y)$."
+    },
+    {
+     "k": "The half turn sends $(5, -3)$ to $(-5, 3)$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    7
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-m8",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "Which polynomial has $\\displaystyle\\lim_{x \\to -\\infty} p(x) = -\\infty$ and $\\displaystyle\\lim_{x \\to \\infty} p(x) = -\\infty$?",
+   "opts": [
+    {
+     "t": "$p(x) = -x^6 + x^7$",
+     "fb": "The leading term is $x^7$.",
+     "ok": false,
+     "y": "Used the first term written."
+    },
+    {
+     "t": "$p(x) = -x^5$",
+     "fb": "The ends go opposite ways.",
+     "ok": false,
+     "y": "Ignored the parity."
+    },
+    {
+     "t": "$p(x) = 7 - x^6$",
+     "fb": "Even degree with a negative coefficient.",
+     "ok": true
+    },
+    {
+     "t": "$p(x) = x^6 - 7$",
+     "fb": "Both ends rise.",
+     "ok": false,
+     "y": "Missed the negative sign."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Both ends down means an even degree and a negative leading coefficient."
+    },
+    {
+     "w": "$7 - x^6$ has leading term $-x^6$",
+     "r": "Read the leading term.",
+     "rules": [
+      [
+       "End behavior",
+       "even degree: both ends go the same way. Odd degree: opposite ways",
+       ""
+      ]
+     ],
+     "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
+    },
+    {
+     "k": "Trying $x = 10$ gives $-999\\,993$, which is far below zero."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    8
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-m9",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "$f(x) = \\dfrac{kx - 1}{3x + 2}$ has the horizontal asymptote $y = 4$. What is $k$?",
+   "opts": [
+    {
+     "t": "$4$",
+     "fb": "Divide by the coefficient below.",
+     "ok": false,
+     "y": "Took the asymptote as the coefficient."
+    },
+    {
+     "t": "$-2$",
+     "fb": "That uses the constants.",
+     "ok": false,
+     "y": "Used the constant terms."
+    },
+    {
+     "t": "$\\dfrac43$",
+     "fb": "Multiply, do not divide.",
+     "ok": false,
+     "y": "Inverted the equation."
+    },
+    {
+     "t": "$12$",
+     "fb": "$\\dfrac k3 = 4$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "The ratio of leading coefficients equals the asymptote."
+    },
+    {
+     "w": "$\\dfrac k3 = 4$, so $k = 12$",
+     "r": "Solve the linear equation for the unknown.",
+     "rules": [
+      [
+       "End behavior of a rational function",
+       "compare degrees: top smaller, $y = 0$; equal, the ratio of leading coefficients; top larger, no horizontal asymptote",
+       "equal degrees"
+      ]
+     ],
+     "y": "For very large $|x|$ only the leading terms matter, and their quotient shows what happens."
+    },
+    {
+     "k": "The leading terms alone give $\\dfrac{12x}{3x} = 4$, the asymptote required."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    9
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-m10",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "The graph of a rational function approaches the line $y = 2x + 1$ for large $|x|$. Which could it be?",
+   "opts": [
+    {
+     "t": "$f(x) = 2x + \\dfrac{1}{x - 1}$",
+     "fb": "Its line is $y = 2x$.",
+     "ok": false,
+     "y": "Dropped the constant."
+    },
+    {
+     "t": "$f(x) = \\dfrac{2x + 1}{x - 1}$",
+     "fb": "It approaches $y = 2$.",
+     "ok": false,
+     "y": "Read the line as a fraction."
+    },
+    {
+     "t": "$f(x) = x + \\dfrac{1}{2x}$",
+     "fb": "Its slope is $1$.",
+     "ok": false,
+     "y": "Lost the factor $2$."
+    },
+    {
+     "t": "$f(x) = 2x + 1 + \\dfrac{3}{x - 1}$",
+     "fb": "The fraction fades to $0$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "A slant asymptote is the polynomial part left when the fraction fades."
+    },
+    {
+     "w": "$2x + 1 + \\dfrac{3}{x - 1} \\to 2x + 1$",
+     "r": "Look at the fraction for large $x$.",
+     "rules": [
+      [
+       "Slant asymptote",
+       "when the top has degree one more than the bottom, the quotient of the division is the slant asymptote",
+       ""
+      ]
+     ],
+     "y": "The division writes the function as a line plus a fraction that shrinks to $0$."
+    },
+    {
+     "k": "At $x = 1001$ the fraction is $0.003$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    10
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-m11",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "For which value of $x$ is $\\dfrac{x^2 - 4x}{x^2 - 16} = 0$?",
+   "opts": [
+    {
+     "t": "$x = 0$",
+     "fb": "The top is $0$ and the bottom is not.",
+     "ok": true
+    },
+    {
+     "t": "$x = -4$",
+     "fb": "That is a zero of the bottom.",
+     "ok": false,
+     "y": "Used the denominator."
+    },
+    {
+     "t": "$x = 0$ and $x = 4$",
+     "fb": "At $4$ the function is undefined.",
+     "ok": false,
+     "y": "Did not check the domain."
+    },
+    {
+     "t": "$x = 4$",
+     "fb": "That makes the bottom $0$ too.",
+     "ok": false,
+     "y": "Kept an excluded value."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Zeros of the top must be checked against the domain."
+    },
+    {
+     "w": "$x(x - 4) = 0$ gives $0$ and $4$; reject $4$",
+     "r": "Factor and check.",
+     "rules": [
+      [
+       "Zero of a fraction",
+       "$\\dfrac pq = 0$ when $p = 0$ and $q \\ne 0$",
+       ""
+      ]
+     ],
+     "y": "A fraction is $0$ only when there is nothing on top to share out."
+    },
+    {
+     "k": "The top is zero at the origin while the bottom is $-16$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    11
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-m12",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "Which function has a vertical asymptote $x = 2$ with both sides going down?",
+   "opts": [
+    {
+     "t": "$\\dfrac{-1}{x - 2}$",
+     "fb": "The sides go opposite ways.",
+     "ok": false,
+     "y": "Ignored the multiplicity."
+    },
+    {
+     "t": "$\\dfrac{1}{(x - 2)^2}$",
+     "fb": "Both sides go up.",
+     "ok": false,
+     "y": "Ignored the negative sign."
+    },
+    {
+     "t": "$\\dfrac{-1}{(x - 2)^2}$",
+     "fb": "The even power keeps the sign, and it is negative.",
+     "ok": true
+    },
+    {
+     "t": "$\\dfrac{-1}{(x + 2)^2}$",
+     "fb": "Its asymptote is $x = -2$.",
+     "ok": false,
+     "y": "Read the factor with the wrong sign."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Same direction means an even power, and \"down\" means a negative numerator."
+    },
+    {
+     "w": "$\\dfrac{-1}{(x - 2)^2}$",
+     "r": "Match both features.",
+     "rules": [
+      [
+       "Sign of a power",
+       "an even power of a negative number is positive, an odd power is negative",
+       ""
+      ]
+     ],
+     "y": "The minus signs cancel in pairs, and an odd number of them leaves one over."
+    },
+    {
+     "k": "The values either side of $2$ are equal to $-100$, so both branches fall."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    12
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-m13",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "The graph of $f$ is $y = x - 1$ with an open circle at $x = 3$. Which could be $f(x)$?",
+   "opts": [
+    {
+     "t": "$\\dfrac{(x - 1)(x - 3)}{x - 3}$",
+     "fb": "It is $x - 1$ except at $x = 3$.",
+     "ok": true
+    },
+    {
+     "t": "$\\dfrac{(x - 1)(x + 3)}{x + 3}$",
+     "fb": "Its hole is at $x = -3$.",
+     "ok": false,
+     "y": "Put the hole at the wrong value."
+    },
+    {
+     "t": "$\\dfrac{x - 1}{x - 3}$",
+     "fb": "That has an asymptote.",
+     "ok": false,
+     "y": "Did not cancel."
+    },
+    {
+     "t": "$x - 1$",
+     "fb": "It has no hole.",
+     "ok": false,
+     "y": "Ignored the circle."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The open circle comes from a cancelled factor."
+    },
+    {
+     "w": "Factor $x - 3$ on top and bottom",
+     "r": "Match the open circle.",
+     "rules": [
+      [
+       "Hole in a graph",
+       "a factor that cancels leaves a hole where that factor is $0$",
+       ""
+      ]
+     ],
+     "y": "The original has no value there, but the simplified form agrees with it everywhere else."
+    },
+    {
+     "k": "The hole is at $(3, 2)$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    13
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-m14",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "Which is the fourth term, in descending powers of $x$, of $(x - 2)^5$?",
+   "opts": [
+    {
+     "t": "$-80x^2$",
+     "fb": "$\\dbinom53 x^2(-2)^3$.",
+     "ok": true
+    },
+    {
+     "t": "$80x^2$",
+     "fb": "An odd power of $-2$ is negative.",
+     "ok": false,
+     "y": "Lost the minus sign."
+    },
+    {
+     "t": "$-40x^2$",
+     "fb": "$\\dbinom53 = 10$.",
+     "ok": false,
+     "y": "Used $\\dbinom{5}{3} = 5$."
+    },
+    {
+     "t": "$40x^3$",
+     "fb": "That is the third term.",
+     "ok": false,
+     "y": "Counted $r$ from $1$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Term number four has $r = 3$."
+    },
+    {
+     "w": "$\\dbinom53 x^2 (-2)^3 = 10 \\cdot (-8)x^2$",
+     "r": "Substitute $r = 3$.",
+     "rules": [
+      [
+       "Binomial theorem",
+       "$(a + b)^n$ has the terms $\\dbinom{n}{r}a^{n - r}b^r$ for $r = 0$ to $n$",
+       "$n = 5$, $r = 3$"
+      ]
+     ],
+     "y": "Each term comes from choosing $b$ from $r$ of the $n$ brackets, and there are $\\dbinom{n}{r}$ ways to choose them."
+    },
+    {
+     "k": "$-80x^2$ appears when the bracket is expanded."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    14
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-m15",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "$f(2) = 9$. Which point must be on the graph of $g(x) = 2f(x - 1) + 1$?",
+   "opts": [
+    {
+     "t": "$(3, 20)$",
+     "fb": "Multiply before adding.",
+     "ok": false,
+     "y": "Added $1$ and then doubled."
+    },
+    {
+     "t": "$(1, 19)$",
+     "fb": "$x - 1$ moves right.",
+     "ok": false,
+     "y": "Moved left for $x - 1$."
+    },
+    {
+     "t": "$(3, 10)$",
+     "fb": "The factor $2$ is needed.",
+     "ok": false,
+     "y": "Ignored the stretch."
+    },
+    {
+     "t": "$(3, 19)$",
+     "fb": "The input moves right and the output is $2(9) + 1$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "Solve for the input, then apply the output changes in order."
+    },
+    {
+     "w": "$x - 1 = 2$ gives $x = 3$, and $2(9) + 1 = 19$",
+     "r": "Find both coordinates.",
+     "rules": [
+      [
+       "Transformations",
+       "$y = a\\,f(b(x - h)) + k$",
+       "$a = 2$, $h = 1$, $k = 1$"
+      ]
+     ],
+     "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
+    },
+    {
+     "k": "The point moves correctly because $g(3)$ equals $2f(2) + 1$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    15
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-m16",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "A company's costs are $500$ baht plus $12$ baht per item. What type of model fits the cost per item as a function of the number of items?",
+   "opts": [
+    {
+     "t": "Rational",
+     "fb": "The total cost is divided by the number of items.",
+     "ok": true
+    },
+    {
+     "t": "Quadratic",
+     "fb": "Nothing is squared.",
+     "ok": false,
+     "y": "Chose a model unrelated to the situation."
+    },
+    {
+     "t": "Exponential",
+     "fb": "The items do not multiply the cost.",
+     "ok": false,
+     "y": "Took a changing average for exponential."
+    },
+    {
+     "t": "Linear",
+     "fb": "That is the total cost.",
+     "ok": false,
+     "y": "Modeled the total rather than the cost per item."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Write the average cost as a fraction."
+    },
+    {
+     "w": "$A(n) = \\dfrac{500 + 12n}{n}$",
+     "r": "Let $n$ be the number of items and $A$ the cost per item: total divided by number.",
+     "rules": [
+      [
+       "Inverse variation",
+       "$y = \\dfrac{k}{x}$, so $xy = k$",
+       "the $500$ is shared among $n$ items"
+      ]
+     ],
+     "y": "Doubling $x$ halves $y$, so the product stays at the same number, $k$."
+    },
+    {
+     "k": "Sharing over more items lowers the average: $A(100) = 17$ but $A(500) = 13$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    16
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-m17",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "A model $V(x) = x(10 - 2x)(8 - 2x)$ gives a box volume. Which domain makes sense?",
+   "opts": [
+    {
+     "t": "$0 < x < 5$",
+     "fb": "The side $8 - 2x$ is negative above $4$.",
+     "ok": false,
+     "y": "Checked one side only."
+    },
+    {
+     "t": "$0 < x < 4$",
+     "fb": "Every side length is positive.",
+     "ok": true
+    },
+    {
+     "t": "$x > 0$",
+     "fb": "The sides become negative.",
+     "ok": false,
+     "y": "Kept only the height positive."
+    },
+    {
+     "t": "All real $x$",
+     "fb": "Lengths cannot be negative.",
+     "ok": false,
+     "y": "Ignored the situation."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Require each length to be positive."
+    },
+    {
+     "w": "$x > 0$, $10 - 2x > 0$, $8 - 2x > 0$",
+     "r": "Require all three.",
+     "rules": [
+      [
+       "Words for inequalities",
+       "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
+       ""
+      ]
+     ],
+     "y": "Ask whether the boundary value itself is allowed, then which side of it is allowed."
+    },
+    {
+     "k": "At $x = 4.5$ the side $8 - 2x$ is $-1$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    17
+   ],
+   "calc": true
+  },
+  {
+   "id": "p1-b-s-f1",
+   "type": "frq",
+   "level": "Basic",
+   "title": "Draw from words",
+   "stem": "A rider starts at rest, speeds up for $4$ seconds, keeps the same speed until $t = 8$, and then slows down to rest at $t = 12$. Let $d(t)$ be the distance traveled.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "For which intervals of $t$ is the graph of $d$ concave up, and for which is it concave down?",
+     "sol": [
+      {
+       "p": "Concavity follows the change in speed, which is the rate of change of $d$."
+      },
+      {
+       "w": "Concave up on $(0, 4)$",
+       "r": "The speed is rising.",
+       "m": "A1"
+      },
+      {
+       "w": "Concave down on $(8, 12)$",
+       "r": "The speed is falling.",
+       "m": "A1",
+       "rules": [
+        [
+         "Concavity",
+         "concave up: the rate of change is increasing; concave down: the rate of change is decreasing",
+         ""
+        ]
+       ],
+       "y": "The graph bends upward when each step up is bigger than the one before it, and downward when each step up is smaller."
+      },
+      {
+       "k": "Between $4$ and $8$ the graph is a straight line."
+      }
+     ],
+     "ans": "Up on $(0, 4)$, down on $(8, 12)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Explain whether $d$ is ever decreasing on $0 \\le t \\le 12$.",
+     "sol": [
+      {
+       "p": "Distance traveled only grows while the rider moves forward."
+      },
+      {
+       "w": "$d$ is never decreasing",
+       "r": "The distance traveled cannot get smaller.",
+       "m": "A1"
+      },
+      {
+       "w": "A falling speed makes $d$ rise more slowly, but still rise.",
+       "r": "Separate speed from distance.",
+       "m": "R1"
+      },
+      {
+       "k": "At $t = 12$ the graph is flat but not falling."
+      }
+     ],
+     "ans": "Never"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "From a graph",
+   "stem": "The graph of $f$ is shown, with points at $x = -2$, $0$ and $2$.\n\n[[plot -4 4 -6 8 | fn x^2-x-2 ; -3 3.5 | pt -2,4 nw (−2, 4) | pt 0,-2 sw (0, −2) | pt 2,0 se (2, 0)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the average rate of change of $f$ on $[-2, 0]$ and on $[0, 2]$.",
+     "sol": [
+      {
+       "p": "Read the three points and compare them in pairs."
+      },
+      {
+       "w": "$\\dfrac{-2 - 4}{2} = -3$",
+       "r": "Use the first two points.",
+       "m": "A1"
+      },
+      {
+       "w": "$\\dfrac{0 - (-2)}{2} = 1$",
+       "r": "Use the last two points.",
+       "m": "A1",
+       "rules": [
+        [
+         "Average rate of change",
+         "from $x = p$ to $x = q$: $\\dfrac{f(q) - f(p)}{q - p}$",
+         ""
+        ]
+       ],
+       "y": "It is the slope of the straight line that joins the two points of the graph."
+      },
+      {
+       "k": "The rate goes from negative to positive."
+      }
+     ],
+     "ans": "$-3$ and $1$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "What do these two rates suggest about the concavity of the graph?",
+     "sol": [
+      {
+       "p": "Compare the two rates."
+      },
+      {
+       "w": "The rate increases from $-3$ to $1$",
+       "r": "Compare.",
+       "m": "M1"
+      },
+      {
+       "w": "The graph is concave up",
+       "r": "Link a rising rate to the shape.",
+       "m": "A1",
+       "rules": [
+        [
+         "Concavity",
+         "concave up: the rate of change is increasing; concave down: the rate of change is decreasing",
+         ""
+        ]
+       ],
+       "y": "The graph bends upward when each step up is bigger than the one before it, and downward when each step up is smaller."
+      },
+      {
+       "k": "The picture bends upward."
+      }
+     ],
+     "ans": "Concave up"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "p1-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Linear or quadratic",
+   "stem": "The table gives two functions $u$ and $v$.\n\n$\\begin{array}{c|cccc} x & 1 & 2 & 3 & 4 \\\\ \\hline u(x) & 5 & 8 & 11 & 14 \\\\ v(x) & 2 & 7 & 14 & 23 \\end{array}$",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Which function is linear and which is quadratic? Give a reason.",
+     "sol": [
+      {
+       "p": "Compare first and second differences."
+      },
+      {
+       "w": "$u$ is linear: its first differences are all $3$",
+       "r": "Check $u$.",
+       "m": "A1"
+      },
+      {
+       "w": "$v$ is quadratic: its second differences are all $2$",
+       "r": "Check $v$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Second differences",
+         "for equal steps in $x$, constant second differences mean a quadratic",
+         ""
+        ]
+       ],
+       "y": "In $ax^2 + bx + c$ with steps of $1$, each change is $2a$ more than the one before."
+      },
+      {
+       "k": "The differences of $v$ are $5, 7, 9$."
+      }
+     ],
+     "ans": "$u$ linear, $v$ quadratic"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Write expressions for $u(x)$ and $v(x)$.",
+     "sol": [
+      {
+       "p": "Use the slope for $u$ and the second difference for $v$."
+      },
+      {
+       "w": "$u(x) = 3x + 2$",
+       "r": "Use slope $3$ with $u(1) = 5$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Second differences",
+         "for equal steps in $x$, constant second differences mean a quadratic",
+         ""
+        ]
+       ],
+       "y": "In $ax^2 + bx + c$ with steps of $1$, each change is $2a$ more than the one before."
+      },
+      {
+       "w": "$v(x) = x^2 + 2x - 1$",
+       "r": "Use $2a = 2$, then fit the first two values.",
+       "m": "A1"
+      },
+      {
+       "k": "The last column is reproduced: $u(4) = 14$ and $v(4) = 23$."
+      }
+     ],
+     "ans": "$u(x) = 3x + 2$, $v(x) = x^2 + 2x - 1$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A box of turning points",
+   "stem": "Use a graphing calculator. $f(x) = x^4 - 4x^3$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find every local extremum of $f$.",
+     "sol": [
+      {
+       "p": "Graph and look for changes of direction."
+      },
+      {
+       "f": "[[plot -2 5 -35 20 | fn x^4-4x^3 | step 1 10]]",
+       "c": "Only one low turning point."
+      },
+      {
+       "w": "Local minimum $(3, -27)$",
+       "r": "Use MIN.",
+       "m": "A1"
+      },
+      {
+       "w": "$(0, 0)$ is flat but not an extremum, since $f$ keeps decreasing through it",
+       "r": "Check the graph near $0$.",
+       "m": "R1",
+       "rules": [
+        [
+         "Local and global extrema",
+         "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+         ""
+        ]
+       ],
+       "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
+      },
+      {
+       "k": "$f(-1) = 5$, $f(0) = 0$, $f(1) = -3$: decreasing through $0$."
+      }
+     ],
+     "ans": "Local minimum $(3, -27)$ only"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "State the global maximum and minimum, or explain why one does not exist.",
+     "sol": [
+      {
+       "p": "Look at the end behavior."
+      },
+      {
+       "w": "Global minimum $-27$",
+       "r": "Both ends rise.",
+       "m": "A1",
+       "rules": [
+        [
+         "Even degree extremum",
+         "a polynomial of even degree has a global maximum or a global minimum",
+         ""
+        ]
+       ],
+       "y": "Both ends go the same way, so the graph has a lowest point when they rise and a highest point when they fall."
+      },
+      {
+       "w": "No global maximum, since $f(x) \\to \\infty$ at both ends",
+       "r": "Explain.",
+       "m": "R1"
+      },
+      {
+       "k": "A far value, $f(10) = 6000$, shows that the graph keeps rising."
+      }
+     ],
+     "ans": "Minimum $-27$, no maximum"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "p1-b-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "All the zeros",
+   "stem": "$p(x) = x^3 - 7x^2 + 17x - 15$, and $p(3) = 0$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write $p(x)$ as a product of $x - 3$ and a quadratic.",
+     "sol": [
+      {
+       "p": "Divide by the known factor."
+      },
+      {
+       "w": "$p(x) = (x - 3)(x^2 - 4x + 5)$",
+       "r": "Use synthetic division by $3$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Synthetic division",
+         "to divide by $x - r$: bring down the first coefficient, then multiply by $r$ and add, column by column",
+         "$r = 3$"
+        ]
+       ],
+       "y": "It is long division with the powers of $x$ left out, because their places already say which power each number belongs to."
+      },
+      {
+       "w": "The remainder is $0$, which confirms the factor",
+       "r": "Check.",
+       "m": "A1"
+      },
+      {
+       "k": "The constant terms multiply correctly: $(-3)(5) = -15$."
+      }
+     ],
+     "ans": "$(x - 3)(x^2 - 4x + 5)$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Find all the zeros of $p$.",
+     "sol": [
+      {
+       "p": "Use the quadratic formula on the remaining factor."
+      },
+      {
+       "w": "$x = \\dfrac{4 \\pm \\sqrt{16 - 20}}{2}$",
+       "r": "Apply the formula.",
+       "m": "M1",
+       "rules": [
+        [
+         "Quadratic formula",
+         "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+         "$a = 1$, $b = -4$, $c = 5$"
+        ]
+       ],
+       "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
+      },
+      {
+       "w": "$x = 2 \\pm i$",
+       "r": "Simplify $\\sqrt{-4} = 2i$.",
+       "m": "A1"
+      },
+      {
+       "w": "Zeros $3$, $2 + i$, $2 - i$",
+       "r": "List all three.",
+       "m": "A1"
+      },
+      {
+       "k": "The sum of the zeros is $7$."
+      }
+     ],
+     "ans": "$3$, $2 \\pm i$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-f6",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Where is it positive?",
+   "stem": "The polynomial $q(x) = -(x + 1)(x - 2)^2$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "List the zeros and their multiplicities.",
+     "sol": [
+      {
+       "p": "Read each factor."
+      },
+      {
+       "w": "$-1$, multiplicity $1$",
+       "r": "First factor.",
+       "m": "A1"
+      },
+      {
+       "w": "$2$, multiplicity $2$",
+       "r": "Second factor.",
+       "m": "A1",
+       "rules": [
+        [
+         "Repeated factor",
+         "an even power of $x - r$ touches the axis at $r$, an odd power crosses",
+         ""
+        ]
+       ],
+       "y": "An even power is never negative, so the sign of the product is the same on both sides of $r$."
+      },
+      {
+       "k": "The degree is $3$."
+      }
+     ],
+     "ans": "$-1$ (1), $2$ (2)"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Solve $q(x) > 0$.",
+     "sol": [
+      {
+       "p": "The squared factor never changes sign, so follow $-(x + 1)$."
+      },
+      {
+       "w": "$(x - 2)^2 \\ge 0$, and $0$ only at $2$",
+       "r": "Look at the square.",
+       "m": "M1",
+       "rules": [
+        [
+         "A square is never negative",
+         "$u^2 \\ge 0$ for every real number $u$",
+         ""
+        ]
+       ],
+       "y": "A positive times a positive is positive, and so is a negative times a negative."
+      },
+      {
+       "w": "$q > 0$ when $-(x + 1) > 0$, so $x < -1$",
+       "r": "Solve the other factor.",
+       "m": "A1"
+      },
+      {
+       "w": "$(-\\infty, -1)$",
+       "r": "Write the interval.",
+       "m": "A1",
+       "rules": [
+        [
+         "Interval notation",
+         "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+         ""
+        ]
+       ],
+       "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
+      },
+      {
+       "k": "One value on each side of $-1$: $q(-2) = 16$ is positive and $q(0) = -4$ is not."
+      }
+     ],
+     "ans": "$x < -1$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    6
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-f7",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Complete the graph",
+   "stem": "The graph of $f$ is shown for $x \\ge 0$. $f$ is even.\n\n[[plot -5 5 -3 5 | seg 0,1 2,4 cc | seg 2,4 4,-2 cc | step 1 1]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "State $f(-2)$ and $f(-4)$.",
+     "sol": [
+      {
+       "p": "Even symmetry reflects the graph in the $y$-axis."
+      },
+      {
+       "w": "$f(-2) = f(2) = 4$",
+       "r": "Read the point.",
+       "m": "A1"
+      },
+      {
+       "w": "$f(-4) = f(4) = -2$",
+       "r": "Read the point.",
+       "m": "A1",
+       "rules": [
+        [
+         "Even function",
+         "$f(-x) = f(x)$ for every $x$: the graph is symmetric in the $y$-axis",
+         ""
+        ]
+       ],
+       "y": "Opposite inputs give equal outputs, so every point has a mirror image across the $y$-axis."
+      },
+      {
+       "k": "The reflected points are at the same heights."
+      }
+     ],
+     "ans": "$4$ and $-2$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Sketch the graph of $f$ for $-4 \\le x \\le 4$.",
+     "sol": [
+      {
+       "p": "Reflect each segment in the $y$-axis."
+      },
+      {
+       "w": "[[plot -5 5 -3 5 | seg -4,-2 -2,4 cc | seg -2,4 0,1 cc | seg 0,1 2,4 cc | seg 2,4 4,-2 cc | step 1 1]]",
+       "r": "Reflect the two segments.",
+       "m": "A1"
+      },
+      {
+       "w": "The picture is symmetric about the $y$-axis",
+       "r": "Check the symmetry.",
+       "m": "R1",
+       "rules": [
+        [
+         "Even function",
+         "$f(-x) = f(x)$ for every $x$: the graph is symmetric in the $y$-axis",
+         ""
+        ]
+       ],
+       "y": "Opposite inputs give equal outputs, so every point has a mirror image across the $y$-axis."
+      },
+      {
+       "k": "Points at $\\pm x$ have equal height."
+      }
+     ],
+     "ans": "Mirror image of the given graph in the $y$-axis"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    7
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-f8",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A sketch from facts",
+   "stem": "A polynomial $p$ of degree $4$ has a negative leading coefficient and zeros $-3$, $0$ (multiplicity $2$) and $4$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Describe the end behavior of $p$ with limits.",
+     "sol": [
+      {
+       "p": "Even degree and negative coefficient."
+      },
+      {
+       "w": "Both ends go the same way since the degree is even",
+       "r": "Use parity.",
+       "m": "M1",
+       "rules": [
+        [
+         "End behavior",
+         "even degree: both ends go the same way. Odd degree: opposite ways",
+         ""
+        ]
+       ],
+       "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
+      },
+      {
+       "w": "$\\displaystyle\\lim_{x \\to \\infty} p(x) = -\\infty$",
+       "r": "Right end.",
+       "m": "A1"
+      },
+      {
+       "w": "$\\displaystyle\\lim_{x \\to -\\infty} p(x) = -\\infty$",
+       "r": "Left end.",
+       "m": "A1"
+      },
+      {
+       "k": "$-x^4$ behaves this way."
+      }
+     ],
+     "ans": "Both limits $-\\infty$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Write a possible expression for $p(x)$.",
+     "sol": [
+      {
+       "p": "Build one factor per zero and put a minus sign in front."
+      },
+      {
+       "w": "$p(x) = -x^2(x + 3)(x - 4)$",
+       "r": "Use the factor theorem.",
+       "m": "M1",
+       "rules": [
+        [
+         "Factor theorem",
+         "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+         ""
+        ]
+       ],
+       "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
+      },
+      {
+       "w": "The degree is $4$ and the leading coefficient is $-1$",
+       "r": "Check.",
+       "m": "A1"
+      },
+      {
+       "k": "Choosing $x = 1$ gives $p(1) = 12$, positive as a sketch between $0$ and $4$ should be."
+      }
+     ],
+     "ans": "$-x^2(x + 3)(x - 4)$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    8
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-f9",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Two asymptotes",
+   "stem": "$f(x) = \\dfrac{(3x - 1)(x + 2)}{(x - 4)(x + 5)}$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the horizontal asymptote.",
+     "sol": [
+      {
+       "p": "Compare leading terms."
+      },
+      {
+       "w": "$\\dfrac{3x \\cdot x}{x \\cdot x} = 3$",
+       "r": "Divide the leading terms.",
+       "m": "M1",
+       "rules": [
+        [
+         "End behavior of a rational function",
+         "compare degrees: top smaller, $y = 0$; equal, the ratio of leading coefficients; top larger, no horizontal asymptote",
+         "equal degrees"
+        ]
+       ],
+       "y": "For very large $|x|$ only the leading terms matter, and their quotient shows what happens."
+      },
+      {
+       "w": "$y = 3$",
+       "r": "State it.",
+       "m": "A1"
+      },
+      {
+       "k": "The leading ratio is visible numerically: $f(1000) \\approx 3.00$."
+      }
+     ],
+     "ans": "$y = 3$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the vertical asymptotes.",
+     "sol": [
+      {
+       "p": "Check that no factor cancels."
+      },
+      {
+       "w": "$x = 4$ and $x = -5$",
+       "r": "Zeros of the bottom that are not on top.",
+       "m": "A1",
+       "rules": [
+        [
+         "Vertical asymptote",
+         "a factor of the denominator that does not cancel gives a vertical asymptote where it is $0$",
+         ""
+        ]
+       ],
+       "y": "Near that input the bottom is tiny and the top is not, so the quotient is huge."
+      },
+      {
+       "w": "Neither $3x - 1$ nor $x + 2$ equals $x - 4$ or $x + 5$, so there are no holes",
+       "r": "Justify.",
+       "m": "R1"
+      },
+      {
+       "k": "The top is $66$ at $x = 4$."
+      }
+     ],
+     "ans": "$x = 4$ and $x = -5$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    9
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-f10",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Line and remainder",
+   "stem": "$g(x) = \\dfrac{x^2 + 6x + 2}{x + 1}$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Write $g(x)$ as a linear expression plus a fraction, and give the slant asymptote.",
+     "sol": [
+      {
+       "p": "Divide by $x + 1$."
+      },
+      {
+       "w": "$x^2 + 6x + 2 = (x + 1)(x + 5) - 3$",
+       "r": "Divide the top by the bottom.",
+       "m": "M1",
+       "rules": [
+        [
+         "Synthetic division",
+         "to divide by $x - r$: bring down the first coefficient, then multiply by $r$ and add, column by column",
+         "$r = -1$"
+        ]
+       ],
+       "y": "It is long division with the powers of $x$ left out, because their places already say which power each number belongs to."
+      },
+      {
+       "w": "$g(x) = x + 5 - \\dfrac{3}{x + 1}$",
+       "r": "Write it.",
+       "m": "A1",
+       "rules": [
+        [
+         "Division statement",
+         "$P(x) = D(x)\\,Q(x) + R(x)$, where the degree of $R$ is less than the degree of $D$",
+         ""
+        ]
+       ],
+       "y": "It is the same as $17 = 5 \\times 3 + 2$ for whole numbers: the groups that fit, plus what is left over."
+      },
+      {
+       "w": "$y = x + 5$",
+       "r": "Keep the line.",
+       "m": "A1",
+       "rules": [
+        [
+         "Slant asymptote",
+         "when the top has degree one more than the bottom, the quotient of the division is the slant asymptote",
+         ""
+        ]
+       ],
+       "y": "The division writes the function as a line plus a fraction that shrinks to $0$."
+      },
+      {
+       "k": "The new form matches the old one at zero, where $5 - 3 = 2 = g(0)$."
+      }
+     ],
+     "ans": "$y = x + 5$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "For $x > -1$, is the graph above or below the line? Explain.",
+     "sol": [
+      {
+       "p": "Look at the sign of the remainder fraction."
+      },
+      {
+       "w": "$g(x) - (x + 5) = -\\dfrac{3}{x + 1} < 0$ for $x > -1$",
+       "r": "Subtract the line.",
+       "m": "M1",
+       "rules": [
+        [
+         "Sign of a rational function",
+         "a rational function can change sign only at a zero or where it is undefined",
+         ""
+        ]
+       ],
+       "y": "Between those inputs no factor on the top or the bottom changes sign."
+      },
+      {
+       "w": "Below the line",
+       "r": "Read the sign.",
+       "m": "A1"
+      },
+      {
+       "k": "$g(2) = 6$ and the line gives $7$."
+      }
+     ],
+     "ans": "Below"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    10
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-f11",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A sign test",
+   "stem": "$h(x) = \\dfrac{x - 2}{x^2 - 9}$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "List the critical values, and say which are zeros and which are not in the domain.",
+     "sol": [
+      {
+       "p": "Factor the bottom."
+      },
+      {
+       "w": "$x^2 - 9 = (x - 3)(x + 3)$, so $\\pm 3$ are excluded",
+       "r": "Find the excluded values.",
+       "m": "A1",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = x$, $b = 3$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "w": "$2$ is a zero",
+       "r": "The top is $0$ there.",
+       "m": "A1",
+       "rules": [
+        [
+         "Zero of a fraction",
+         "$\\dfrac pq = 0$ when $p = 0$ and $q \\ne 0$",
+         ""
+        ]
+       ],
+       "y": "A fraction is $0$ only when there is nothing on top to share out."
+      },
+      {
+       "k": "The zero is real because the top vanishes at $2$."
+      }
+     ],
+     "ans": "Zero $2$; excluded $-3$ and $3$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Solve $h(x) \\ge 0$.",
+     "sol": [
+      {
+       "p": "Test the four parts."
+      },
+      {
+       "w": "Signs: negative, positive, negative, positive",
+       "r": "Test $-4$, $0$, $2.5$, $4$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Sign of a rational function",
+         "a rational function can change sign only at a zero or where it is undefined",
+         ""
+        ]
+       ],
+       "y": "Between those inputs no factor on the top or the bottom changes sign."
+      },
+      {
+       "w": "$(-3, 2] \\cup (3, \\infty)$",
+       "r": "Keep positive parts and the zero.",
+       "m": "A1",
+       "rules": [
+        [
+         "Interval notation",
+         "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+         ""
+        ]
+       ],
+       "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
+      },
+      {
+       "w": "$\\pm 3$ use round brackets because they are excluded",
+       "r": "Check the ends.",
+       "m": "A1"
+      },
+      {
+       "k": "The middle region is positive, as $h(0) = \\tfrac29$ shows."
+      }
+     ],
+     "ans": "$(-3, 2] \\cup (3, \\infty)$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    11
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-f12",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Asymptote or not",
+   "stem": "$k(x) = \\dfrac{x^2 - 3x - 10}{x^2 - 25}$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the vertical asymptotes and show why one denominator zero is not one.",
+     "sol": [
+      {
+       "p": "Factor top and bottom."
+      },
+      {
+       "w": "$\\dfrac{(x - 5)(x + 2)}{(x - 5)(x + 5)}$",
+       "r": "Factor the top and the bottom.",
+       "m": "M1",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = x$, $b = 5$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "w": "$x = -5$ is a vertical asymptote",
+       "r": "This factor stays.",
+       "m": "A1",
+       "rules": [
+        [
+         "Vertical asymptote",
+         "a factor of the denominator that does not cancel gives a vertical asymptote where it is $0$",
+         ""
+        ]
+       ],
+       "y": "Near that input the bottom is tiny and the top is not, so the quotient is huge."
+      },
+      {
+       "w": "$x = 5$ is not: the factor cancels, so there is a hole",
+       "r": "Explain.",
+       "m": "R1",
+       "rules": [
+        [
+         "Hole in a graph",
+         "a factor that cancels leaves a hole where that factor is $0$",
+         ""
+        ]
+       ],
+       "y": "The original has no value there, but the simplified form agrees with it everywhere else."
+      },
+      {
+       "k": "The simplified form at $5$ is $\\dfrac{7}{10}$."
+      }
+     ],
+     "ans": "Only $x = -5$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find $\\displaystyle\\lim_{x \\to -5^{+}} k(x)$.",
+     "sol": [
+      {
+       "p": "Use the simplified form and the signs."
+      },
+      {
+       "w": "Top $\\approx -3$ and $x + 5$ small and positive",
+       "r": "Evaluate signs.",
+       "m": "M1",
+       "rules": [
+        [
+         "Sign of a rational function",
+         "a rational function can change sign only at a zero or where it is undefined",
+         ""
+        ]
+       ],
+       "y": "Between those inputs no factor on the top or the bottom changes sign."
+      },
+      {
+       "w": "$-\\infty$",
+       "r": "Combine the negative top with the positive bottom.",
+       "m": "A1"
+      },
+      {
+       "k": "Very close on the right, $k(-4.9) = -29$ is already large and negative."
+      }
+     ],
+     "ans": "$-\\infty$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    12
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-f13",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Design with a hole",
+   "stem": "A rational function has a hole at $(2, 5)$ and otherwise equals a linear function with slope $3$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the linear function.",
+     "sol": [
+      {
+       "p": "The line passes through the hole point."
+      },
+      {
+       "w": "$y - 5 = 3(x - 2)$",
+       "r": "Use point-slope form.",
+       "m": "M1",
+       "rules": [
+        [
+         "Point-slope form",
+         "$y - y_1 = m(x - x_1)$",
+         "$m = 3$"
+        ]
+       ],
+       "y": "The slope from $(x_1, y_1)$ to any point $(x, y)$ on the line is $\\dfrac{y - y_1}{x - x_1} = m$. Multiply across."
+      },
+      {
+       "w": "$y = 3x - 1$",
+       "r": "Collect the like terms.",
+       "m": "A1"
+      },
+      {
+       "k": "The line passes through height $5$ when $x = 2$."
+      }
+     ],
+     "ans": "$y = 3x - 1$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Write a rational function $f$ with these features.",
+     "sol": [
+      {
+       "p": "Multiply the line by a fraction that equals $1$ except at $x = 2$."
+      },
+      {
+       "w": "$f(x) = \\dfrac{(3x - 1)(x - 2)}{x - 2}$",
+       "r": "Include the factor $x - 2$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Hole in a graph",
+         "a factor that cancels leaves a hole where that factor is $0$",
+         ""
+        ]
+       ],
+       "y": "The original has no value there, but the simplified form agrees with it everywhere else."
+      },
+      {
+       "w": "Its domain excludes $2$ and it equals $3x - 1$ elsewhere",
+       "r": "Check.",
+       "m": "A1"
+      },
+      {
+       "k": "The limit at the gap is $5$, the height of the required hole."
+      }
+     ],
+     "ans": "$\\dfrac{(3x - 1)(x - 2)}{x - 2}$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    13
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-f14",
+   "type": "frq",
+   "level": "On-level",
+   "title": "The binomial theorem",
+   "stem": "Consider $(2 - x)^5$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Expand $(2 - x)^5$.",
+     "sol": [
+      {
+       "p": "Row $5$ of Pascal's triangle with $2$ and $-x$."
+      },
+      {
+       "w": "Coefficients $1, 5, 10, 10, 5, 1$",
+       "r": "Use the triangle.",
+       "m": "M1",
+       "rules": [
+        [
+         "Pascal's triangle",
+         "row $n$ starts and ends with $1$, each other number is the sum of the two above it, and the row gives the coefficients of $(a + b)^n$",
+         "$n = 5$"
+        ]
+       ],
+       "y": "Going from $(a + b)^{n}$ to the next power, each new term collects two old terms, one times $a$ and one times $b$."
+      },
+      {
+       "w": "$32 - 5(16)x + 10(8)x^2 - 10(4)x^3 + 5(2)x^4 - x^5$",
+       "r": "Apply the powers.",
+       "m": "M1",
+       "rules": [
+        [
+         "Binomial theorem",
+         "$(a + b)^n$ has the terms $\\dbinom{n}{r}a^{n - r}b^r$ for $r = 0$ to $n$",
+         "$a = 2$, $b = -x$"
+        ]
+       ],
+       "y": "Each term comes from choosing $b$ from $r$ of the $n$ brackets, and there are $\\dbinom{n}{r}$ ways to choose them."
+      },
+      {
+       "w": "$32 - 80x + 80x^2 - 40x^3 + 10x^4 - x^5$",
+       "r": "Multiply out.",
+       "m": "A1"
+      },
+      {
+       "k": "Substituting $1$ makes each side equal to $1$."
+      }
+     ],
+     "ans": "$32 - 80x + 80x^2 - 40x^3 + 10x^4 - x^5$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Use your expansion to find the value of $1.9^5$ to two decimal places.",
+     "sol": [
+      {
+       "p": "Choose $x$ so that $2 - x = 1.9$."
+      },
+      {
+       "w": "$x = 0.1$: $32 - 8 + 0.8 - 0.04 + 0.001 - 0.00001 = 24.76$",
+       "r": "Put the value into the expansion.",
+       "m": "A1"
+      },
+      {
+       "k": "A calculator gives $24.76099$."
+      }
+     ],
+     "ans": "$24.76$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    14
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-f15",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Find the transformation",
+   "stem": "The graph of $g$ is a transformation of $f(x) = x^2$. It opens downward, has vertex $(1, 4)$ and passes through $(3, -4)$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find $g(x)$ in the form $a(x - h)^2 + k$.",
+     "sol": [
+      {
+       "p": "The vertex gives $h$ and $k$, and the point gives $a$."
+      },
+      {
+       "w": "$g(x) = a(x - 1)^2 + 4$",
+       "r": "Use the vertex.",
+       "m": "M1",
+       "rules": [
+        [
+         "Vertex form",
+         "$y = a(x - h)^2 + k$, with vertex $(h, k)$",
+         "$h = 1$, $k = 4$"
+        ]
+       ],
+       "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
+      },
+      {
+       "w": "$-4 = 4a + 4$",
+       "r": "Substitute the point.",
+       "m": "M1"
+      },
+      {
+       "w": "$a = -2$",
+       "r": "Solve the linear equation for the unknown.",
+       "m": "A1"
+      },
+      {
+       "k": "The given point is recovered: $-2(4) + 4 = -4$."
+      }
+     ],
+     "ans": "$-2(x - 1)^2 + 4$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Describe the transformations from $f$ to $g$.",
+     "sol": [
+      {
+       "p": "Read them from the form."
+      },
+      {
+       "w": "Stretch vertically by $2$, reflect in the $x$-axis",
+       "r": "Factor $-2$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Reflection in the x-axis",
+         "$y = -f(x)$",
+         ""
+        ]
+       ],
+       "y": "Each point $(x, y)$ moves to $(x, -y)$, the same distance on the other side of the axis."
+      },
+      {
+       "w": "Shift right $1$ and up $4$",
+       "r": "Read $h$ and $k$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Shifting a graph",
+         "$f(x) + k$ moves it up $k$, and $f(x - h)$ moves it right $h$",
+         ""
+        ]
+       ],
+       "y": "Adding outside changes each output; taking from $x$ makes the same output happen later."
+      },
+      {
+       "k": "The vertex moves from $(0, 0)$ to $(1, 4)$."
+      }
+     ],
+     "ans": "Stretch $2$, reflect, right $1$, up $4$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    15
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-f16",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Choose and justify",
+   "stem": "A taxi's fare is $40$ baht for up to $2$ km and then $7$ baht per km for each extra km.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Name a suitable type of model, with a reason.",
+     "sol": [
+      {
+       "p": "The pricing rule changes at $2$ km."
+      },
+      {
+       "w": "Piecewise linear",
+       "r": "A different rule applies before and after $2$ km.",
+       "m": "A1",
+       "rules": [
+        [
+         "Piecewise function",
+         "use the rule whose part of the domain contains the input",
+         ""
+        ]
+       ],
+       "y": "Each rule only describes the function on its own part, so the input decides which rule applies."
+      },
+      {
+       "w": "The fare is constant up to $2$ km and rises steadily after",
+       "r": "Explain.",
+       "m": "R1"
+      },
+      {
+       "k": "The graph is flat then sloped."
+      }
+     ],
+     "ans": "Piecewise linear"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Write the model $C(d)$ for distance $d > 0$.",
+     "sol": [
+      {
+       "p": "One rule for each part, joined at $d = 2$."
+      },
+      {
+       "w": "$C(d) = 40$ for $0 < d \\le 2$",
+       "r": "First part.",
+       "m": "A1"
+      },
+      {
+       "w": "$C(d) = 40 + 7(d - 2)$ for $d > 2$",
+       "r": "Second part.",
+       "m": "M1"
+      },
+      {
+       "w": "Both give $40$ at $d = 2$, so the graph is continuous",
+       "r": "Check the join.",
+       "m": "A1",
+       "rules": [
+        [
+         "Piecewise function",
+         "use the rule whose part of the domain contains the input",
+         ""
+        ]
+       ],
+       "y": "Each rule only describes the function on its own part, so the input decides which rule applies."
+      },
+      {
+       "k": "A ride of $10$ km costs $96$ baht, which is $40$ plus $8$ extra km at $7$."
+      }
+     ],
+     "ans": "$40$ for $0<d\\le2$, and $40 + 7(d - 2)$ for $d>2$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    16
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-f17",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Fit and predict",
+   "stem": "Use a calculator. The table gives a quantity $y$ for several values of $x$.\n\n$\\begin{array}{c|cccccc} x & 1 & 2 & 3 & 4 & 5 & 6 \\\\ \\hline y & 2.1 & 3.9 & 8.2 & 13.8 & 22.1 & 32.0 \\end{array}$",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find a quadratic regression model, with coefficients to three decimal places.",
+     "sol": [
+      {
+       "p": "Use quadratic regression."
+      },
+      {
+       "w": "$y = 1.009x^2 - 1.071x + 2.130$",
+       "r": "In Statistics, choose REG, then x^2.",
+       "m": "A1"
+      },
+      {
+       "k": "At $x = 6$ the model gives about $32.0$, the last value in the table."
+      },
+      {
+       "w": "The model is close to each point, with no clear pattern in the errors",
+       "r": "Check the fit.",
+       "m": "R1"
+      }
+     ],
+     "ans": "$y = 1.009x^2 - 1.071x + 2.130$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Predict $y$ at $x = 8$ and comment on reliability.",
+     "sol": [
+      {
+       "p": "Substitute, then compare $8$ with the data range."
+      },
+      {
+       "w": "$y \\approx 58.1$",
+       "r": "Substitute $x = 8$.",
+       "m": "A1"
+      },
+      {
+       "w": "Less reliable, since $8$ is outside the data range $1$ to $6$",
+       "r": "Judge it.",
+       "m": "R1",
+       "rules": [
+        [
+         "Interpolation and extrapolation",
+         "inside the data range: interpolation. Outside: extrapolation",
+         ""
+        ]
+       ],
+       "y": "The data only shows the pattern where it was measured, and nothing promises that it continues."
+      },
+      {
+       "k": "The pattern is growing quickly, so $58$ is larger than the last value."
+      }
+     ],
+     "ans": "About $58.1$, an extrapolation"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    17
+   ],
+   "calc": true
+  },
+  {
+   "id": "p1-b-s-f18",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A falling and rising curve",
+   "stem": "The graph of $f(x) = x^3 - 3x^2 - 9x + 4$ is shown. Use a graphing calculator where needed.\n\n[[plot -4 6 -30 18 | fn x^3-3x^2-9x+4 | step 1 10]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the local maximum and local minimum.",
+     "sol": [
+      {
+       "p": "Use the maximum and minimum commands."
+      },
+      {
+       "w": "Maximum $(-1, 9)$",
+       "r": "Use MAX.",
+       "m": "A1"
+      },
+      {
+       "w": "Minimum $(3, -23)$",
+       "r": "Use MIN.",
+       "m": "A1",
+       "rules": [
+        [
+         "Local and global extrema",
+         "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+         ""
+        ]
+       ],
+       "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
+      },
+      {
+       "k": "Substituting both turning points gives $f(-1) = 9$ and $f(3) = -23$."
+      }
+     ],
+     "ans": "$(-1, 9)$ and $(3, -23)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the average rate of change of $f$ between those two points.",
+     "sol": [
+      {
+       "p": "Use the two points from part (a)."
+      },
+      {
+       "w": "$\\dfrac{-23 - 9}{3 - (-1)}$",
+       "r": "Set up the rate.",
+       "m": "M1",
+       "rules": [
+        [
+         "Average rate of change",
+         "from $x = p$ to $x = q$: $\\dfrac{f(q) - f(p)}{q - p}$",
+         "$p = -1$, $q = 3$"
+        ]
+       ],
+       "y": "It is the slope of the straight line that joins the two points of the graph."
+      },
+      {
+       "w": "$-8$",
+       "r": "Collect the like terms.",
+       "m": "A1"
+      },
+      {
+       "k": "$-8 \\times 4 = -32$, from $9$ to $-23$."
+      }
+     ],
+     "ans": "$-8$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "The point of inflection is halfway between the two extrema. State where $f$ is concave up.",
+     "sol": [
+      {
+       "p": "Find the midpoint of the $x$-values, then decide which side bends upward."
+      },
+      {
+       "w": "Inflection at $x = 1$",
+       "r": "Take the midpoint of $-1$ and $3$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Point of inflection",
+         "a point where the graph changes from concave up to concave down, or the reverse",
+         ""
+        ]
+       ],
+       "y": "The rate of change stops increasing and starts decreasing there, or the reverse."
+      },
+      {
+       "w": "Concave up on $(1, \\infty)$",
+       "r": "The graph bends upward to the right.",
+       "m": "A1",
+       "rules": [
+        [
+         "Concavity",
+         "concave up: the rate of change is increasing; concave down: the rate of change is decreasing",
+         ""
+        ]
+       ],
+       "y": "The graph bends upward when each step up is bigger than the one before it, and downward when each step up is smaller."
+      },
+      {
+       "k": "To the right of $1$ the graph turns up through the minimum."
+      }
+     ],
+     "ans": "Concave up on $(1, \\infty)$"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    1,
+    2,
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "p1-b-s-f19",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "From a graph to a formula",
+   "stem": "The graph of a cubic polynomial $p$ is shown. It touches the $x$-axis at $x = -1$, crosses it at $x = 2$, and passes through $(0, -4)$.\n\n[[plot -3 4 -10 8 | fn 2(x+1)^2(x-2) ; -2.3 2.9 | pt 0,-4 se (0, −4) | step 1 2]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find an expression for $p(x)$, including its leading coefficient $a$.",
+     "sol": [
+      {
+       "p": "The zeros and their behavior give the factors. The point gives the leading coefficient."
+      },
+      {
+       "w": "$p(x) = a(x + 1)^2(x - 2)$",
+       "r": "Write the factors with multiplicities.",
+       "m": "M1",
+       "rules": [
+        [
+         "Repeated factor",
+         "an even power of $x - r$ touches the axis at $r$, an odd power crosses",
+         ""
+        ]
+       ],
+       "y": "An even power is never negative, so the sign of the product is the same on both sides of $r$."
+      },
+      {
+       "w": "$-4 = a(1)(-2)$",
+       "r": "Substitute $(0, -4)$.",
+       "m": "M1"
+      },
+      {
+       "w": "$a = 2$",
+       "r": "Solve the linear equation for the unknown.",
+       "m": "A1"
+      },
+      {
+       "k": "The given intercept is recovered from $2(1)(-2) = -4$."
+      }
+     ],
+     "ans": "$2(x + 1)^2(x - 2)$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Solve $p(x) \\ge 0$.",
+     "sol": [
+      {
+       "p": "The squared factor is never negative."
+      },
+      {
+       "w": "$(x + 1)^2 \\ge 0$, so the sign follows $x - 2$",
+       "r": "Look at the square.",
+       "m": "M1",
+       "rules": [
+        [
+         "A square is never negative",
+         "$u^2 \\ge 0$ for every real number $u$",
+         ""
+        ]
+       ],
+       "y": "A positive times a positive is positive, and so is a negative times a negative."
+      },
+      {
+       "w": "$x \\ge 2$ gives $p \\ge 0$, and $x = -1$ gives $p = 0$",
+       "r": "Include both.",
+       "m": "A1"
+      },
+      {
+       "w": "$\\{-1\\} \\cup [2, \\infty)$",
+       "r": "Write the set.",
+       "m": "A1"
+      },
+      {
+       "k": "A test point in the set, $p(3) = 32$, is positive, and $p(0) = -4$ is outside it."
+      }
+     ],
+     "ans": "$x = -1$ or $x \\ge 2$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Write the end behavior of $p$ with limits.",
+     "sol": [
+      {
+       "p": "Degree $3$ with a positive coefficient."
+      },
+      {
+       "w": "$\\displaystyle\\lim_{x \\to \\infty} p(x) = \\infty$",
+       "r": "Right end.",
+       "m": "A1"
+      },
+      {
+       "w": "$\\displaystyle\\lim_{x \\to -\\infty} p(x) = -\\infty$",
+       "r": "Left end.",
+       "m": "A1",
+       "rules": [
+        [
+         "End behavior",
+         "even degree: both ends go the same way. Odd degree: opposite ways",
+         ""
+        ]
+       ],
+       "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
+      },
+      {
+       "k": "The picture rises to the right and falls to the left."
+      }
+     ],
+     "ans": "$\\infty$ right, $-\\infty$ left"
+    }
+   ],
+   "marks": 8,
+   "pages": [
+    5,
+    6,
+    8
+   ],
+   "calc": false
+  },
+  {
+   "id": "p1-b-s-f20",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A function with a gap",
+   "stem": "$w(x) = \\dfrac{(x + 2)(x - 3)}{(x + 2)(x + 4)}$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the hole.",
+     "sol": [
+      {
+       "p": "Cancel the common factor and substitute."
+      },
+      {
+       "w": "$w(x) = \\dfrac{x - 3}{x + 4}$ for $x \\ne -2$",
+       "r": "Cancel $x + 2$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Cancelling a common factor",
+         "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+         ""
+        ]
+       ],
+       "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
+      },
+      {
+       "w": "$\\left(-2, -\\dfrac52\\right)$",
+       "r": "Substitute $x = -2$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Height of a hole",
+         "the $y$-coordinate of a hole is the value of the simplified function there",
+         ""
+        ]
+       ],
+       "y": "The simplified function matches the original everywhere except at that one input, so it shows where the graph is heading."
+      },
+      {
+       "k": "The fraction $\\dfrac{-5}{2}$ is the same as $-2.5$."
+      }
+     ],
+     "ans": "$\\left(-2, -\\frac52\\right)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Give the asymptotes.",
+     "sol": [
+      {
+       "p": "Use the simplified form."
+      },
+      {
+       "w": "$x = -4$",
+       "r": "Factor that stays below.",
+       "m": "A1",
+       "rules": [
+        [
+         "Vertical asymptote",
+         "a factor of the denominator that does not cancel gives a vertical asymptote where it is $0$",
+         ""
+        ]
+       ],
+       "y": "Near that input the bottom is tiny and the top is not, so the quotient is huge."
+      },
+      {
+       "w": "$y = 1$",
+       "r": "Equal degrees.",
+       "m": "A1",
+       "rules": [
+        [
+         "End behavior of a rational function",
+         "compare degrees: top smaller, $y = 0$; equal, the ratio of leading coefficients; top larger, no horizontal asymptote",
+         "equal degrees"
+        ]
+       ],
+       "y": "For very large $|x|$ only the leading terms matter, and their quotient shows what happens."
+      },
+      {
+       "k": "At a large input the height is $0.99$, just below $1$."
+      }
+     ],
+     "ans": "$x = -4$, $y = 1$"
+    },
+    {
+     "label": "c",
+     "marks": 3,
+     "text": "Solve $w(x) > 0$.",
+     "sol": [
+      {
+       "p": "Use zero $3$ and excluded values $-4$ and $-2$."
+      },
+      {
+       "w": "$\\dfrac{x - 3}{x + 4} > 0$ outside $-4$ and $3$",
+       "r": "Sign test.",
+       "m": "M1",
+       "rules": [
+        [
+         "Sign of a rational function",
+         "a rational function can change sign only at a zero or where it is undefined",
+         ""
+        ]
+       ],
+       "y": "Between those inputs no factor on the top or the bottom changes sign."
+      },
+      {
+       "w": "$x < -4$ or $x > 3$",
+       "r": "Read the positive parts.",
+       "m": "A1"
+      },
+      {
+       "w": "$(-\\infty, -4) \\cup (3, \\infty)$; the hole at $-2$ lies where $w < 0$, so nothing else is removed",
+       "r": "Check the hole.",
+       "m": "A1"
+      },
+      {
+       "k": "Testing the two regions, $w(-5) = 8 > 0$ and $w(0) = -\\tfrac34 < 0$."
+      }
+     ],
+     "ans": "$(-\\infty, -4) \\cup (3, \\infty)$"
+    }
+   ],
+   "marks": 7,
+   "pages": [
+    9,
+    11,
+    12,
+    13
+   ],
+   "calc": false
+  }
+ ]
 };

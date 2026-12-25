@@ -1,0 +1,611 @@
+@@mcq 1 | Key idea
+A balloon is inflated so that the volume of air rises at a constant rate. Its radius $r(t)$ grows. Which describes the graph of $r$?
+* Increasing and concave down :: Each new cubic centimeter adds less to a larger radius.
+- Increasing and concave up :: A bigger balloon needs more air for the same growth. ::: Matched a constant inflow with a speeding radius.
+- Increasing and linear :: The volume is linear, not the radius. ::: Gave the radius the volume's behavior.
+- Decreasing and concave up :: The radius gets bigger. ::: Took slower growth for a decrease.
+~plan Compare how much radius one unit of air adds when the balloon is small and when it is large.
+>> The same air adds less radius as the balloon grows || Compare a small and a large balloon.
+~rule Concavity
+~check Doubling the radius needs $8$ times the volume.
+@@mcq 2 | Common mistake
+The average rate of change of $g$ on $[2, 5]$ is $-4$, and $g(2) = 10$. What is $g(5)$?
+* $-2$ :: $10 + 3(-4)$.
+- $6$ :: The rate applies over $3$ units. ::: Added the rate once.
+- $22$ :: The rate is negative. ::: Ignored the negative sign.
+- $14$ :: Add three times the rate, with its sign. ::: Added the rate with the wrong sign once.
+~plan The change in output is the rate times the change in input.
+>> $g(5) = 10 + (-4)(5 - 2) = -2$ || Rearrange the rate formula.
+~rule Average rate of change | $p = 2$, $q = 5$
+~check Working backwards, $\dfrac{-2 - 10}{3}$ returns the rate $-4$.
+?? 10-12==-2
+@@mcq 3 | Key idea
+Which could be the graph of a function whose average rates of change on equal intervals rise by the same amount?
+* A parabola that opens upward :: Its rate rises steadily.
+- A straight line :: Its rates do not change. ::: Took "steadily rising" to mean a line.
+- A parabola that opens downward :: Its rates fall. ::: Mixed up the direction of the rates.
+- A horizontal line :: Its rates are all $0$. ::: Chose a constant function.
+~plan Relate the change of the rates to the shape.
+>> Rates that rise by a constant amount describe a quadratic with positive second difference || Name the model.
+~rule Quadratic rates of change
+~check $x^2$ has rates $1, 3, 5$.
+?? [1-0,4-1,9-4]==[1,3,5]
+@@mcq 4 | Conclusion
+The graph of $f$ has one point of inflection at $x = 1$, is concave up on the left and concave down on the right. What happens to the rate of change of $f$ at $x = 1$?
+* It changes from increasing to decreasing :: That is what concavity says.
+- It changes from decreasing to increasing :: That is the reverse change. ::: Swapped the two concavities.
+- It becomes $0$ :: Inflection does not force a flat point. ::: Confused inflection with a turning point.
+- It becomes negative :: The sign of the rate is a separate fact. ::: Mixed up increasing rate and positive rate.
+~plan Translate concavity into the rate of change.
+>> Concave up: rate increasing. Concave down: rate decreasing. || Apply to each side.
+~rule Point of inflection
+~check $-x^3 + 3x^2$ behaves this way at $x = 1$.
+@@mcq 5 | First step
+Which could be a polynomial with real coefficients, degree $4$, and zeros $1$, $-1$ and $3i$?
+* $(x^2 - 1)(x^2 + 9)$ :: The zeros are $\pm 1$ and $\pm 3i$.
+- $(x^2 - 1)(x - 3i)$ :: That has non-real coefficients. ::: Used one non-real factor without its pair.
+- $(x - 1)(x + 1)(x^2 - 9)$ :: Its zeros are all real. ::: Used $3$ for $3i$.
+- $(x^2 + 1)(x^2 + 9)$ :: $\pm 1$ are not zeros. ::: Got the real factor wrong.
+~plan Pair $3i$ with its conjugate and combine with the real zeros.
+>> $(x - 1)(x + 1)(x - 3i)(x + 3i) = (x^2 - 1)(x^2 + 9)$ || Multiply in pairs.
+~rule Conjugate roots | $p = 0$, $q = 3$
+~check Both real zeros make the product vanish, at $1$ and at $-1$.
+?? expand((x-1)*(x+1)*(x-3*I)*(x+3*I))==expand((x**2-1)*(x**2+9))
+@@mcq 6 | Conclusion
+The solution of $p(x) \le 0$ is $[-2, 5]$. Which could be $p(x)$?
+* $(x + 2)(x - 5)$ :: It is negative between its zeros.
+- $(x - 2)(x + 5)$ :: Its zeros are $2$ and $-5$. ::: Read the signs of the zeros backwards.
+- $-(x + 2)(x - 5)$ :: It is positive between its zeros. ::: Ignored the negative sign.
+- $(x + 2)^2(x - 5)^2$ :: It is never negative. ::: Used squares, which cannot be below zero.
+~plan The zeros are the ends of the interval, and the sign tells the direction.
+>> [[plot -4 7 -14 8 | fn (x+2)(x-5) ; -3 6 | step 1 4]] || Below the axis between -2 and 5.
+>> Zeros $-2$, $5$ and an upward opening || Build the factors.
+~rule Sign of a quadratic | $a = 1$
+~check Between the zeros, at the origin, the product is $-10$, so it is negative there.
+?? (0+2)*(0-5)==-10
+@@mcq 7 | Common mistake
+An odd function $f$ has $f(5) = -3$. Which point is on its graph?
+* $(-5, 3)$ :: An odd function turns both signs.
+- $(-5, -3)$ :: That is an even function. ::: Used even symmetry.
+- $(5, 3)$ :: Only the output was changed. ::: Changed one coordinate only.
+- $(3, -5)$ :: The coordinates are swapped. ::: Swapped input and output.
+~plan Apply the odd property to the given point.
+>> $f(-5) = -f(5) = 3$ || Use $f(-x) = -f(x)$.
+~rule Odd function
+~check The half turn sends $(5, -3)$ to $(-5, 3)$.
+@@mcq 8 | First step
+Which polynomial has $\displaystyle\lim_{x \to -\infty} p(x) = -\infty$ and $\displaystyle\lim_{x \to \infty} p(x) = -\infty$?
+* $p(x) = 7 - x^6$ :: Even degree with a negative coefficient.
+- $p(x) = x^6 - 7$ :: Both ends rise. ::: Missed the negative sign.
+- $p(x) = -x^5$ :: The ends go opposite ways. ::: Ignored the parity.
+- $p(x) = -x^6 + x^7$ :: The leading term is $x^7$. ::: Used the first term written.
+~plan Both ends down means an even degree and a negative leading coefficient.
+>> $7 - x^6$ has leading term $-x^6$ || Read the leading term.
+~rule End behavior
+~check Trying $x = 10$ gives $-999\,993$, which is far below zero.
+?? 7-10**6==-999993
+@@mcq 9 | Key idea
+$f(x) = \dfrac{kx - 1}{3x + 2}$ has the horizontal asymptote $y = 4$. What is $k$?
+* $12$ :: $\dfrac k3 = 4$.
+- $4$ :: Divide by the coefficient below. ::: Took the asymptote as the coefficient.
+- $\dfrac43$ :: Multiply, do not divide. ::: Inverted the equation.
+- $-2$ :: That uses the constants. ::: Used the constant terms.
+~plan The ratio of leading coefficients equals the asymptote.
+>> $\dfrac k3 = 4$, so $k = 12$ || Solve the linear equation for the unknown.
+~rule End behavior of a rational function | equal degrees
+~check The leading terms alone give $\dfrac{12x}{3x} = 4$, the asymptote required.
+?? 12/3==4
+@@mcq 10 | Conclusion
+The graph of a rational function approaches the line $y = 2x + 1$ for large $|x|$. Which could it be?
+* $f(x) = 2x + 1 + \dfrac{3}{x - 1}$ :: The fraction fades to $0$.
+- $f(x) = \dfrac{2x + 1}{x - 1}$ :: It approaches $y = 2$. ::: Read the line as a fraction.
+- $f(x) = 2x + \dfrac{1}{x - 1}$ :: Its line is $y = 2x$. ::: Dropped the constant.
+- $f(x) = x + \dfrac{1}{2x}$ :: Its slope is $1$. ::: Lost the factor $2$.
+~plan A slant asymptote is the polynomial part left when the fraction fades.
+>> $2x + 1 + \dfrac{3}{x - 1} \to 2x + 1$ || Look at the fraction for large $x$.
+~rule Slant asymptote
+~check At $x = 1001$ the fraction is $0.003$.
+?? Rational(3,1000)<0.01
+@@mcq 11 | First step
+For which value of $x$ is $\dfrac{x^2 - 4x}{x^2 - 16} = 0$?
+* $x = 0$ :: The top is $0$ and the bottom is not.
+- $x = 4$ :: That makes the bottom $0$ too. ::: Kept an excluded value.
+- $x = -4$ :: That is a zero of the bottom. ::: Used the denominator.
+- $x = 0$ and $x = 4$ :: At $4$ the function is undefined. ::: Did not check the domain.
+~plan Zeros of the top must be checked against the domain.
+>> $x(x - 4) = 0$ gives $0$ and $4$; reject $4$ || Factor and check.
+~rule Zero of a fraction
+~check The top is zero at the origin while the bottom is $-16$.
+?? (0)/(-16)==0 and 16-16==0
+@@mcq 12 | Common mistake
+Which function has a vertical asymptote $x = 2$ with both sides going down?
+* $\dfrac{-1}{(x - 2)^2}$ :: The even power keeps the sign, and it is negative.
+- $\dfrac{1}{(x - 2)^2}$ :: Both sides go up. ::: Ignored the negative sign.
+- $\dfrac{-1}{x - 2}$ :: The sides go opposite ways. ::: Ignored the multiplicity.
+- $\dfrac{-1}{(x + 2)^2}$ :: Its asymptote is $x = -2$. ::: Read the factor with the wrong sign.
+~plan Same direction means an even power, and "down" means a negative numerator.
+>> $\dfrac{-1}{(x - 2)^2}$ || Match both features.
+~rule Sign of a power
+~check The values either side of $2$ are equal to $-100$, so both branches fall.
+?? abs(-1/(0.1)**2+100)<1e-6
+@@mcq 13 | Key idea
+The graph of $f$ is $y = x - 1$ with an open circle at $x = 3$. Which could be $f(x)$?
+* $\dfrac{(x - 1)(x - 3)}{x - 3}$ :: It is $x - 1$ except at $x = 3$.
+- $\dfrac{(x - 1)(x + 3)}{x + 3}$ :: Its hole is at $x = -3$. ::: Put the hole at the wrong value.
+- $\dfrac{x - 1}{x - 3}$ :: That has an asymptote. ::: Did not cancel.
+- $x - 1$ :: It has no hole. ::: Ignored the circle.
+~plan The open circle comes from a cancelled factor.
+>> Factor $x - 3$ on top and bottom || Match the open circle.
+~rule Hole in a graph
+~check The hole is at $(3, 2)$.
+?? 3-1==2
+@@mcq 14 | Conclusion
+Which is the fourth term, in descending powers of $x$, of $(x - 2)^5$?
+* $-80x^2$ :: $\dbinom53 x^2(-2)^3$.
+- $80x^2$ :: An odd power of $-2$ is negative. ::: Lost the minus sign.
+- $40x^3$ :: That is the third term. ::: Counted $r$ from $1$.
+- $-40x^2$ :: $\dbinom53 = 10$. ::: Used $\dbinom{5}{3} = 5$.
+~plan Term number four has $r = 3$.
+>> $\dbinom53 x^2 (-2)^3 = 10 \cdot (-8)x^2$ || Substitute $r = 3$.
+~rule Binomial theorem | $n = 5$, $r = 3$
+~check $-80x^2$ appears when the bracket is expanded.
+?? expand((x-2)**5).coeff(x,2)==-80
+@@mcq 15 | Common mistake
+$f(2) = 9$. Which point must be on the graph of $g(x) = 2f(x - 1) + 1$?
+* $(3, 19)$ :: The input moves right and the output is $2(9) + 1$.
+- $(1, 19)$ :: $x - 1$ moves right. ::: Moved left for $x - 1$.
+- $(3, 20)$ :: Multiply before adding. ::: Added $1$ and then doubled.
+- $(3, 10)$ :: The factor $2$ is needed. ::: Ignored the stretch.
+~plan Solve for the input, then apply the output changes in order.
+>> $x - 1 = 2$ gives $x = 3$, and $2(9) + 1 = 19$ || Find both coordinates.
+~rule Transformations | $a = 2$, $h = 1$, $k = 1$
+~check The point moves correctly because $g(3)$ equals $2f(2) + 1$.
+?? 2*9+1==19
+@@mcq 16 | First step
+A company's costs are $500$ baht plus $12$ baht per item. What type of model fits the cost per item as a function of the number of items?
+* Rational :: The total cost is divided by the number of items.
+- Linear :: That is the total cost. ::: Modeled the total rather than the cost per item.
+- Quadratic :: Nothing is squared. ::: Chose a model unrelated to the situation.
+- Exponential :: The items do not multiply the cost. ::: Took a changing average for exponential.
+~plan Write the average cost as a fraction.
+>> $A(n) = \dfrac{500 + 12n}{n}$ || Let $n$ be the number of items and $A$ the cost per item: total divided by number.
+~rule Inverse variation | the $500$ is shared among $n$ items
+~check Sharing over more items lowers the average: $A(100) = 17$ but $A(500) = 13$.
+?? (500+1200)/100==17
+@@mcq 17 | Key idea
+A model $V(x) = x(10 - 2x)(8 - 2x)$ gives a box volume. Which domain makes sense?
+* $0 < x < 4$ :: Every side length is positive.
+- $0 < x < 5$ :: The side $8 - 2x$ is negative above $4$. ::: Checked one side only.
+- $x > 0$ :: The sides become negative. ::: Kept only the height positive.
+- All real $x$ :: Lengths cannot be negative. ::: Ignored the situation.
+~plan Require each length to be positive.
+>> $x > 0$, $10 - 2x > 0$, $8 - 2x > 0$ || Require all three.
+~rule Words for inequalities
+~check At $x = 4.5$ the side $8 - 2x$ is $-1$.
+?? 8-2*4.5==-1
+@@frq 1 | Basic | Draw from words
+A rider starts at rest, speeds up for $4$ seconds, keeps the same speed until $t = 8$, and then slows down to rest at $t = 12$. Let $d(t)$ be the distance traveled.
+(a) [2] For which intervals of $t$ is the graph of $d$ concave up, and for which is it concave down?
+~plan Concavity follows the change in speed, which is the rate of change of $d$.
+>> Concave up on $(0, 4)$ || The speed is rising. || A1
+>> Concave down on $(8, 12)$ || The speed is falling. || A1
+~rule Concavity
+~check Between $4$ and $8$ the graph is a straight line.
+= Up on $(0, 4)$, down on $(8, 12)$
+?? 4-0==4 and 12-8==4
+(b) [2] Explain whether $d$ is ever decreasing on $0 \le t \le 12$.
+~plan Distance traveled only grows while the rider moves forward.
+~skip rule: the part asks for an interpretation in words
+>> $d$ is never decreasing || The distance traveled cannot get smaller. || A1
+>> A falling speed makes $d$ rise more slowly, but still rise. || Separate speed from distance. || R1
+~check At $t = 12$ the graph is flat but not falling.
+= Never
+?? 12>0
+@@frq 2 | On-level | From a graph
+The graph of $f$ is shown, with points at $x = -2$, $0$ and $2$.
+
+[[plot -4 4 -6 8 | fn x^2-x-2 ; -3 3.5 | pt -2,4 nw (−2, 4) | pt 0,-2 sw (0, −2) | pt 2,0 se (2, 0)]]
+
+(a) [2] Find the average rate of change of $f$ on $[-2, 0]$ and on $[0, 2]$.
+~plan Read the three points and compare them in pairs.
+>> $\dfrac{-2 - 4}{2} = -3$ || Use the first two points. || A1
+>> $\dfrac{0 - (-2)}{2} = 1$ || Use the last two points. || A1
+~rule Average rate of change
+~check The rate goes from negative to positive.
+= $-3$ and $1$
+?? (-2-4)/2==-3 and (0+2)/2==1
+(b) [2] What do these two rates suggest about the concavity of the graph?
+~plan Compare the two rates.
+>> The rate increases from $-3$ to $1$ || Compare. || M1
+>> The graph is concave up || Link a rising rate to the shape. || A1
+~rule Concavity
+~check The picture bends upward.
+= Concave up
+?? 1>-3
+@@frq 3 | On-level | Linear or quadratic
+The table gives two functions $u$ and $v$.
+
+$\begin{array}{c|cccc} x & 1 & 2 & 3 & 4 \\ \hline u(x) & 5 & 8 & 11 & 14 \\ v(x) & 2 & 7 & 14 & 23 \end{array}$
+
+(a) [2] Which function is linear and which is quadratic? Give a reason.
+~plan Compare first and second differences.
+>> $u$ is linear: its first differences are all $3$ || Check $u$. || A1
+>> $v$ is quadratic: its second differences are all $2$ || Check $v$. || A1
+~rule Second differences
+~check The differences of $v$ are $5, 7, 9$.
+= $u$ linear, $v$ quadratic
+?? [8-5,11-8,14-11]==[3,3,3] and [(14-7)-(7-2),(23-14)-(14-7)]==[2,2]
+(b) [2] Write expressions for $u(x)$ and $v(x)$.
+~plan Use the slope for $u$ and the second difference for $v$.
+>> $u(x) = 3x + 2$ || Use slope $3$ with $u(1) = 5$. || A1
+~rule Second differences
+>> $v(x) = x^2 + 2x - 1$ || Use $2a = 2$, then fit the first two values. || A1
+~check The last column is reproduced: $u(4) = 14$ and $v(4) = 23$.
+= $u(x) = 3x + 2$, $v(x) = x^2 + 2x - 1$
+?? [3*v_+2 for v_ in [1,4]]==[5,14] and [v_**2+2*v_-1 for v_ in [1,2,3,4]]==[2,7,14,23]
+@@frq 4 | On-level | A box of turning points
+Use a graphing calculator. $f(x) = x^4 - 4x^3$.
+(a) [2] Find every local extremum of $f$.
+~plan Graph and look for changes of direction.
+>> [[plot -2 5 -35 20 | fn x^4-4x^3 | step 1 10]] || Only one low turning point.
+>> Local minimum $(3, -27)$ || Use MIN. || A1
+>> $(0, 0)$ is flat but not an extremum, since $f$ keeps decreasing through it || Check the graph near $0$. || R1
+~rule Local and global extrema
+~check $f(-1) = 5$, $f(0) = 0$, $f(1) = -3$: decreasing through $0$.
+= Local minimum $(3, -27)$ only
+?? 81-108==-27 and 1+4==5 and 1-4==-3
+(b) [2] State the global maximum and minimum, or explain why one does not exist.
+~plan Look at the end behavior.
+>> Global minimum $-27$ || Both ends rise. || A1
+~rule Even degree extremum
+>> No global maximum, since $f(x) \to \infty$ at both ends || Explain. || R1
+~check A far value, $f(10) = 6000$, shows that the graph keeps rising.
+= Minimum $-27$, no maximum
+?? limit(x**4-4*x**3,x,oo)==oo
+@@frq 5 | On-level | All the zeros
+$p(x) = x^3 - 7x^2 + 17x - 15$, and $p(3) = 0$.
+(a) [2] Write $p(x)$ as a product of $x - 3$ and a quadratic.
+~plan Divide by the known factor.
+>> $p(x) = (x - 3)(x^2 - 4x + 5)$ || Use synthetic division by $3$. || M1
+~rule Synthetic division | $r = 3$
+>> The remainder is $0$, which confirms the factor || Check. || A1
+~check The constant terms multiply correctly: $(-3)(5) = -15$.
+= $(x - 3)(x^2 - 4x + 5)$
+?? expand((x-3)*(x**2-4*x+5))==x**3-7*x**2+17*x-15
+(b) [3] Find all the zeros of $p$.
+~plan Use the quadratic formula on the remaining factor.
+>> $x = \dfrac{4 \pm \sqrt{16 - 20}}{2}$ || Apply the formula. || M1
+~rule Quadratic formula | $a = 1$, $b = -4$, $c = 5$
+>> $x = 2 \pm i$ || Simplify $\sqrt{-4} = 2i$. || A1
+>> Zeros $3$, $2 + i$, $2 - i$ || List all three. || A1
+~check The sum of the zeros is $7$.
+= $3$, $2 \pm i$
+?? solve(x**2-4*x+5,x)==[2-I,2+I]
+@@frq 6 | On-level | Where is it positive?
+The polynomial $q(x) = -(x + 1)(x - 2)^2$.
+(a) [2] List the zeros and their multiplicities.
+~plan Read each factor.
+>> $-1$, multiplicity $1$ || First factor. || A1
+>> $2$, multiplicity $2$ || Second factor. || A1
+~rule Repeated factor
+~check The degree is $3$.
+= $-1$ (1), $2$ (2)
+?? (-(2+1)*(2-2)**2)==0
+(b) [3] Solve $q(x) > 0$.
+~plan The squared factor never changes sign, so follow $-(x + 1)$.
+>> $(x - 2)^2 \ge 0$, and $0$ only at $2$ || Look at the square. || M1
+~rule A square is never negative
+>> $q > 0$ when $-(x + 1) > 0$, so $x < -1$ || Solve the other factor. || A1
+>> $(-\infty, -1)$ || Write the interval. || A1
+~rule Interval notation
+~check One value on each side of $-1$: $q(-2) = 16$ is positive and $q(0) = -4$ is not.
+= $x < -1$
+?? -(-2+1)*(-4)**2==16 and -(1)*4==-4
+@@frq 7 | On-level | Complete the graph
+The graph of $f$ is shown for $x \ge 0$. $f$ is even.
+
+[[plot -5 5 -3 5 | seg 0,1 2,4 cc | seg 2,4 4,-2 cc | step 1 1]]
+
+(a) [2] State $f(-2)$ and $f(-4)$.
+~plan Even symmetry reflects the graph in the $y$-axis.
+>> $f(-2) = f(2) = 4$ || Read the point. || A1
+>> $f(-4) = f(4) = -2$ || Read the point. || A1
+~rule Even function
+~check The reflected points are at the same heights.
+= $4$ and $-2$
+?? 4==4 and -2==-2
+(b) [2] Sketch the graph of $f$ for $-4 \le x \le 4$.
+~plan Reflect each segment in the $y$-axis.
+>> [[plot -5 5 -3 5 | seg -4,-2 -2,4 cc | seg -2,4 0,1 cc | seg 0,1 2,4 cc | seg 2,4 4,-2 cc | step 1 1]] || Reflect the two segments. || A1
+>> The picture is symmetric about the $y$-axis || Check the symmetry. || R1
+~rule Even function
+~check Points at $\pm x$ have equal height.
+= Mirror image of the given graph in the $y$-axis
+?? 1==1
+@@frq 8 | On-level | A sketch from facts
+A polynomial $p$ of degree $4$ has a negative leading coefficient and zeros $-3$, $0$ (multiplicity $2$) and $4$.
+(a) [3] Describe the end behavior of $p$ with limits.
+~plan Even degree and negative coefficient.
+>> Both ends go the same way since the degree is even || Use parity. || M1
+~rule End behavior
+>> $\displaystyle\lim_{x \to \infty} p(x) = -\infty$ || Right end. || A1
+>> $\displaystyle\lim_{x \to -\infty} p(x) = -\infty$ || Left end. || A1
+~check $-x^4$ behaves this way.
+= Both limits $-\infty$
+?? limit(-(x+3)*x**2*(x-4),x,oo)==-oo and limit(-(x+3)*x**2*(x-4),x,-oo)==-oo
+(b) [2] Write a possible expression for $p(x)$.
+~plan Build one factor per zero and put a minus sign in front.
+>> $p(x) = -x^2(x + 3)(x - 4)$ || Use the factor theorem. || M1
+~rule Factor theorem
+>> The degree is $4$ and the leading coefficient is $-1$ || Check. || A1
+~check Choosing $x = 1$ gives $p(1) = 12$, positive as a sketch between $0$ and $4$ should be.
+= $-x^2(x + 3)(x - 4)$
+?? -(1)*4*(-3)==12
+@@frq 9 | On-level | Two asymptotes
+$f(x) = \dfrac{(3x - 1)(x + 2)}{(x - 4)(x + 5)}$.
+(a) [2] Find the horizontal asymptote.
+~plan Compare leading terms.
+>> $\dfrac{3x \cdot x}{x \cdot x} = 3$ || Divide the leading terms. || M1
+~rule End behavior of a rational function | equal degrees
+>> $y = 3$ || State it. || A1
+~check The leading ratio is visible numerically: $f(1000) \approx 3.00$.
+= $y = 3$
+?? limit((3*x-1)*(x+2)/((x-4)*(x+5)),x,oo)==3
+(b) [2] Find the vertical asymptotes.
+~plan Check that no factor cancels.
+>> $x = 4$ and $x = -5$ || Zeros of the bottom that are not on top. || A1
+~rule Vertical asymptote
+>> Neither $3x - 1$ nor $x + 2$ equals $x - 4$ or $x + 5$, so there are no holes || Justify. || R1
+~check The top is $66$ at $x = 4$.
+= $x = 4$ and $x = -5$
+?? (3*4-1)*6==66
+@@frq 10 | On-level | Line and remainder
+$g(x) = \dfrac{x^2 + 6x + 2}{x + 1}$.
+(a) [3] Write $g(x)$ as a linear expression plus a fraction, and give the slant asymptote.
+~plan Divide by $x + 1$.
+>> $x^2 + 6x + 2 = (x + 1)(x + 5) - 3$ || Divide the top by the bottom. || M1
+~rule Synthetic division | $r = -1$
+>> $g(x) = x + 5 - \dfrac{3}{x + 1}$ || Write it. || A1
+~rule Division statement
+>> $y = x + 5$ || Keep the line. || A1
+~rule Slant asymptote
+~check The new form matches the old one at zero, where $5 - 3 = 2 = g(0)$.
+= $y = x + 5$
+?? expand((x+1)*(x+5)-3)==x**2+6*x+2
+(b) [2] For $x > -1$, is the graph above or below the line? Explain.
+~plan Look at the sign of the remainder fraction.
+>> $g(x) - (x + 5) = -\dfrac{3}{x + 1} < 0$ for $x > -1$ || Subtract the line. || M1
+~rule Sign of a rational function
+>> Below the line || Read the sign. || A1
+~check $g(2) = 6$ and the line gives $7$.
+= Below
+?? (4+12+2)/3==6
+@@frq 11 | On-level | A sign test
+$h(x) = \dfrac{x - 2}{x^2 - 9}$.
+(a) [2] List the critical values, and say which are zeros and which are not in the domain.
+~plan Factor the bottom.
+>> $x^2 - 9 = (x - 3)(x + 3)$, so $\pm 3$ are excluded || Find the excluded values. || A1
+~rule Difference of squares | $a = x$, $b = 3$
+>> $2$ is a zero || The top is $0$ there. || A1
+~rule Zero of a fraction
+~check The zero is real because the top vanishes at $2$.
+= Zero $2$; excluded $-3$ and $3$
+?? (2-2)/(4-9)==0
+(b) [3] Solve $h(x) \ge 0$.
+~plan Test the four parts.
+>> Signs: negative, positive, negative, positive || Test $-4$, $0$, $2.5$, $4$. || M1
+~rule Sign of a rational function
+>> $(-3, 2] \cup (3, \infty)$ || Keep positive parts and the zero. || A1
+~rule Interval notation
+>> $\pm 3$ use round brackets because they are excluded || Check the ends. || A1
+~check The middle region is positive, as $h(0) = \tfrac29$ shows.
+= $(-3, 2] \cup (3, \infty)$
+?? (0-2)/(0-9)>0 and (-4-2)/(16-9)<0 and (4-2)/(16-9)>0 and (2.5-2)/(6.25-9)<0
+@@frq 12 | On-level | Asymptote or not
+$k(x) = \dfrac{x^2 - 3x - 10}{x^2 - 25}$.
+(a) [3] Find the vertical asymptotes and show why one denominator zero is not one.
+~plan Factor top and bottom.
+>> $\dfrac{(x - 5)(x + 2)}{(x - 5)(x + 5)}$ || Factor the top and the bottom. || M1
+~rule Difference of squares | $a = x$, $b = 5$
+>> $x = -5$ is a vertical asymptote || This factor stays. || A1
+~rule Vertical asymptote
+>> $x = 5$ is not: the factor cancels, so there is a hole || Explain. || R1
+~rule Hole in a graph
+~check The simplified form at $5$ is $\dfrac{7}{10}$.
+= Only $x = -5$
+?? simplify((x**2-3*x-10)/(x**2-25)-(x+2)/(x+5))==0
+(b) [2] Find $\displaystyle\lim_{x \to -5^{+}} k(x)$.
+~plan Use the simplified form and the signs.
+>> Top $\approx -3$ and $x + 5$ small and positive || Evaluate signs. || M1
+~rule Sign of a rational function
+>> $-\infty$ || Combine the negative top with the positive bottom. || A1
+~check Very close on the right, $k(-4.9) = -29$ is already large and negative.
+= $-\infty$
+?? abs((-4.9+2)/(-4.9+5)+29)<1e-6
+@@frq 13 | On-level | Design with a hole
+A rational function has a hole at $(2, 5)$ and otherwise equals a linear function with slope $3$.
+(a) [2] Find the linear function.
+~plan The line passes through the hole point.
+>> $y - 5 = 3(x - 2)$ || Use point-slope form. || M1
+~rule Point-slope form | $m = 3$
+>> $y = 3x - 1$ || Collect the like terms. || A1
+~check The line passes through height $5$ when $x = 2$.
+= $y = 3x - 1$
+?? 3*2-1==5
+(b) [2] Write a rational function $f$ with these features.
+~plan Multiply the line by a fraction that equals $1$ except at $x = 2$.
+>> $f(x) = \dfrac{(3x - 1)(x - 2)}{x - 2}$ || Include the factor $x - 2$. || M1
+~rule Hole in a graph
+>> Its domain excludes $2$ and it equals $3x - 1$ elsewhere || Check. || A1
+~check The limit at the gap is $5$, the height of the required hole.
+= $\dfrac{(3x - 1)(x - 2)}{x - 2}$
+?? limit((3*x-1)*(x-2)/(x-2),x,2)==5
+@@frq 14 | On-level | The binomial theorem
+Consider $(2 - x)^5$.
+(a) [3] Expand $(2 - x)^5$.
+~plan Row $5$ of Pascal's triangle with $2$ and $-x$.
+>> Coefficients $1, 5, 10, 10, 5, 1$ || Use the triangle. || M1
+~rule Pascal's triangle | $n = 5$
+>> $32 - 5(16)x + 10(8)x^2 - 10(4)x^3 + 5(2)x^4 - x^5$ || Apply the powers. || M1
+~rule Binomial theorem | $a = 2$, $b = -x$
+>> $32 - 80x + 80x^2 - 40x^3 + 10x^4 - x^5$ || Multiply out. || A1
+~check Substituting $1$ makes each side equal to $1$.
+= $32 - 80x + 80x^2 - 40x^3 + 10x^4 - x^5$
+?? expand((2-x)**5)==32-80*x+80*x**2-40*x**3+10*x**4-x**5
+(b) [1] Use your expansion to find the value of $1.9^5$ to two decimal places.
+~plan Choose $x$ so that $2 - x = 1.9$.
+~skip rule: putting a value into the expansion from part (a)
+>> $x = 0.1$: $32 - 8 + 0.8 - 0.04 + 0.001 - 0.00001 = 24.76$ || Put the value into the expansion. || A1
+~check A calculator gives $24.76099$.
+= $24.76$
+?? abs(1.9**5-24.76)<0.005
+@@frq 15 | On-level | Find the transformation
+The graph of $g$ is a transformation of $f(x) = x^2$. It opens downward, has vertex $(1, 4)$ and passes through $(3, -4)$.
+(a) [3] Find $g(x)$ in the form $a(x - h)^2 + k$.
+~plan The vertex gives $h$ and $k$, and the point gives $a$.
+>> $g(x) = a(x - 1)^2 + 4$ || Use the vertex. || M1
+~rule Vertex form | $h = 1$, $k = 4$
+>> $-4 = 4a + 4$ || Substitute the point. || M1
+>> $a = -2$ || Solve the linear equation for the unknown. || A1
+~check The given point is recovered: $-2(4) + 4 = -4$.
+= $-2(x - 1)^2 + 4$
+?? -2*4+4==-4
+(b) [2] Describe the transformations from $f$ to $g$.
+~plan Read them from the form.
+>> Stretch vertically by $2$, reflect in the $x$-axis || Factor $-2$. || A1
+~rule Reflection in the x-axis
+>> Shift right $1$ and up $4$ || Read $h$ and $k$. || A1
+~rule Shifting a graph
+~check The vertex moves from $(0, 0)$ to $(1, 4)$.
+= Stretch $2$, reflect, right $1$, up $4$
+?? -2*0+4==4
+@@frq 16 | On-level | Choose and justify
+A taxi's fare is $40$ baht for up to $2$ km and then $7$ baht per km for each extra km.
+(a) [2] Name a suitable type of model, with a reason.
+~plan The pricing rule changes at $2$ km.
+>> Piecewise linear || A different rule applies before and after $2$ km. || A1
+~rule Piecewise function
+>> The fare is constant up to $2$ km and rises steadily after || Explain. || R1
+~check The graph is flat then sloped.
+= Piecewise linear
+?? 40+7*0==40
+(b) [3] Write the model $C(d)$ for distance $d > 0$.
+~plan One rule for each part, joined at $d = 2$.
+>> $C(d) = 40$ for $0 < d \le 2$ || First part. || A1
+>> $C(d) = 40 + 7(d - 2)$ for $d > 2$ || Second part. || M1
+>> Both give $40$ at $d = 2$, so the graph is continuous || Check the join. || A1
+~rule Piecewise function
+~check A ride of $10$ km costs $96$ baht, which is $40$ plus $8$ extra km at $7$.
+= $40$ for $0<d\le2$, and $40 + 7(d - 2)$ for $d>2$
+?? 40+7*8==96
+@@frq 17 | On-level | Fit and predict
+Use a calculator. The table gives a quantity $y$ for several values of $x$.
+
+$\begin{array}{c|cccccc} x & 1 & 2 & 3 & 4 & 5 & 6 \\ \hline y & 2.1 & 3.9 & 8.2 & 13.8 & 22.1 & 32.0 \end{array}$
+
+(a) [2] Find a quadratic regression model, with coefficients to three decimal places.
+~plan Use quadratic regression.
+~skip rule: a calculator regression
+>> $y = 1.009x^2 - 1.071x + 2.130$ || In Statistics, choose REG, then x^2. || A1
+~check At $x = 6$ the model gives about $32.0$, the last value in the table.
+>> The model is close to each point, with no clear pattern in the errors || Check the fit. || R1
+= $y = 1.009x^2 - 1.071x + 2.130$
+?? abs(1.00893*36-1.07107*6+2.13-32.0)<0.5
+(b) [2] Predict $y$ at $x = 8$ and comment on reliability.
+~plan Substitute, then compare $8$ with the data range.
+>> $y \approx 58.1$ || Substitute $x = 8$. || A1
+>> Less reliable, since $8$ is outside the data range $1$ to $6$ || Judge it. || R1
+~rule Interpolation and extrapolation
+~check The pattern is growing quickly, so $58$ is larger than the last value.
+= About $58.1$, an extrapolation
+?? abs(1.00893*64-1.07107*8+2.13-58.13)<0.1
+@@frq 1,2,4 | Multistage | A falling and rising curve
+The graph of $f(x) = x^3 - 3x^2 - 9x + 4$ is shown. Use a graphing calculator where needed.
+
+[[plot -4 6 -30 18 | fn x^3-3x^2-9x+4 | step 1 10]]
+
+(a) [2] Find the local maximum and local minimum.
+~plan Use the maximum and minimum commands.
+>> Maximum $(-1, 9)$ || Use MAX. || A1
+>> Minimum $(3, -23)$ || Use MIN. || A1
+~rule Local and global extrema
+~check Substituting both turning points gives $f(-1) = 9$ and $f(3) = -23$.
+= $(-1, 9)$ and $(3, -23)$
+?? -1-3+9+4==9 and 27-27-27+4==-23
+(b) [2] Find the average rate of change of $f$ between those two points.
+~plan Use the two points from part (a).
+>> $\dfrac{-23 - 9}{3 - (-1)}$ || Set up the rate. || M1
+~rule Average rate of change | $p = -1$, $q = 3$
+>> $-8$ || Collect the like terms. || A1
+~check $-8 \times 4 = -32$, from $9$ to $-23$.
+= $-8$
+?? (-23-9)/4==-8
+(c) [2] The point of inflection is halfway between the two extrema. State where $f$ is concave up.
+~plan Find the midpoint of the $x$-values, then decide which side bends upward.
+>> Inflection at $x = 1$ || Take the midpoint of $-1$ and $3$. || A1
+~rule Point of inflection
+>> Concave up on $(1, \infty)$ || The graph bends upward to the right. || A1
+~rule Concavity
+~check To the right of $1$ the graph turns up through the minimum.
+= Concave up on $(1, \infty)$
+?? diff(x**3-3*x**2-9*x+4,x,2).subs(x,1)==0 and diff(x**3-3*x**2-9*x+4,x,2).subs(x,2)>0
+@@frq 5,6,8 | Multistage | From a graph to a formula
+The graph of a cubic polynomial $p$ is shown. It touches the $x$-axis at $x = -1$, crosses it at $x = 2$, and passes through $(0, -4)$.
+
+[[plot -3 4 -10 8 | fn 2(x+1)^2(x-2) ; -2.3 2.9 | pt 0,-4 se (0, −4) | step 1 2]]
+
+(a) [3] Find an expression for $p(x)$, including its leading coefficient $a$.
+~plan The zeros and their behavior give the factors. The point gives the leading coefficient.
+>> $p(x) = a(x + 1)^2(x - 2)$ || Write the factors with multiplicities. || M1
+~rule Repeated factor
+>> $-4 = a(1)(-2)$ || Substitute $(0, -4)$. || M1
+>> $a = 2$ || Solve the linear equation for the unknown. || A1
+~check The given intercept is recovered from $2(1)(-2) = -4$.
+= $2(x + 1)^2(x - 2)$
+?? (2*(0+1)**2*(0-2))==-4
+(b) [3] Solve $p(x) \ge 0$.
+~plan The squared factor is never negative.
+>> $(x + 1)^2 \ge 0$, so the sign follows $x - 2$ || Look at the square. || M1
+~rule A square is never negative
+>> $x \ge 2$ gives $p \ge 0$, and $x = -1$ gives $p = 0$ || Include both. || A1
+>> $\{-1\} \cup [2, \infty)$ || Write the set. || A1
+~check A test point in the set, $p(3) = 32$, is positive, and $p(0) = -4$ is outside it.
+= $x = -1$ or $x \ge 2$
+?? 2*16*1==32
+(c) [2] Write the end behavior of $p$ with limits.
+~plan Degree $3$ with a positive coefficient.
+>> $\displaystyle\lim_{x \to \infty} p(x) = \infty$ || Right end. || A1
+>> $\displaystyle\lim_{x \to -\infty} p(x) = -\infty$ || Left end. || A1
+~rule End behavior
+~check The picture rises to the right and falls to the left.
+= $\infty$ right, $-\infty$ left
+?? limit(2*(x+1)**2*(x-2),x,oo)==oo and limit(2*(x+1)**2*(x-2),x,-oo)==-oo
+@@frq 9,11,12,13 | Multistage | A function with a gap
+$w(x) = \dfrac{(x + 2)(x - 3)}{(x + 2)(x + 4)}$.
+(a) [2] Find the hole.
+~plan Cancel the common factor and substitute.
+>> $w(x) = \dfrac{x - 3}{x + 4}$ for $x \ne -2$ || Cancel $x + 2$. || M1
+~rule Cancelling a common factor
+>> $\left(-2, -\dfrac52\right)$ || Substitute $x = -2$. || A1
+~rule Height of a hole
+~check The fraction $\dfrac{-5}{2}$ is the same as $-2.5$.
+= $\left(-2, -\frac52\right)$
+?? Rational(-2-3,-2+4)==Rational(-5,2)
+(b) [2] Give the asymptotes.
+~plan Use the simplified form.
+>> $x = -4$ || Factor that stays below. || A1
+~rule Vertical asymptote
+>> $y = 1$ || Equal degrees. || A1
+~rule End behavior of a rational function | equal degrees
+~check At a large input the height is $0.99$, just below $1$.
+= $x = -4$, $y = 1$
+?? limit((x-3)/(x+4),x,oo)==1
+(c) [3] Solve $w(x) > 0$.
+~plan Use zero $3$ and excluded values $-4$ and $-2$.
+>> $\dfrac{x - 3}{x + 4} > 0$ outside $-4$ and $3$ || Sign test. || M1
+~rule Sign of a rational function
+>> $x < -4$ or $x > 3$ || Read the positive parts. || A1
+>> $(-\infty, -4) \cup (3, \infty)$; the hole at $-2$ lies where $w < 0$, so nothing else is removed || Check the hole. || A1
+~check Testing the two regions, $w(-5) = 8 > 0$ and $w(0) = -\tfrac34 < 0$.
+= $(-\infty, -4) \cup (3, \infty)$
+?? (-5-3)/(-5+4)==8 and (0-3)/4<0
