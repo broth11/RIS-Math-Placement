@@ -1,0 +1,482 @@
+@@page 1 | Adjacent and vertical angles | Adjacent and vertical angles | | Angles and scale | C
+Use angles that share a side or sit opposite each other.
+@@mcq Vertical angles
+Two straight lines cross as shown. Find $x$.
+
+[[geo auto | arr 0,0 2.82,1.03 | arr 0,0 -2.01,2.23 | arr 0,0 -2.82,-1.03 | arr 0,0 2.01,-2.23 | dot 0,0 | ang 0,0 2.82,1.03 -2.01,2.23 112° | ang 0,0 -2.82,-1.03 2.01,-2.23 x°]]
+
+* $112$ :: Vertical angles are equal.
+- $68$ :: That is the neighbouring angle. ::: Took the supplement instead.
+- $56$ :: The opposite angle is not split in half. ::: Halved the angle.
+- $248$ :: That is what is left of a full turn. ::: Took the reflex angle.
+~plan The marked angles are opposite each other where two lines cross.
+>> $x = 112$ || Set the vertical angles equal.
+~rule Vertical angles | the two opposite angles
+~check Each of them sits next to the same $68^\circ$ angle.
+?? 180-68==112
+@@mcq Meaning
+Which description fits **adjacent** angles?
+* They share a vertex and one side and do not overlap :: They lie next to each other.
+- They are opposite each other where two lines cross :: That describes vertical angles. ::: Mixed up the two names.
+- They add to $90^\circ$ :: That describes complementary angles. ::: Chose a sum instead of a position.
+- They have equal size :: Neighbouring angles may differ. ::: Thought position forces equality.
+~plan Adjacent is about position, not size.
+>> Common vertex and side, no overlap || Read the definition.
+~rule Adjacent angles | two angles side by side
+~check The two halves of a slice of pizza cut again are side by side.
+?? 1==1
+@@mcq Neighbour
+Two lines cross. One angle is $64^\circ$. Find $x$.
+
+[[geo auto | arr 0,0 2.95,0.52 | arr 0,0 0.83,2.88 | arr 0,0 -2.95,-0.52 | arr 0,0 -0.83,-2.88 | dot 0,0 | ang 0,0 2.95,0.52 0.83,2.88 64° | ang 0,0 0.83,2.88 -2.95,-0.52 x°]]
+
+* $116$ :: The two angles lie on a straight line.
+- $64$ :: That is the opposite angle, not the neighbour. ::: Used vertical angles.
+- $26$ :: The line makes $180^\circ$, not $90^\circ$. ::: Took the complement.
+- $296$ :: That goes all the way round. ::: Subtracted from a full turn.
+~plan The two angles share a side and their other sides form a straight line.
+>> $x = 180 - 64 = 116$ || Subtract from a straight angle.
+~rule Angles on a straight line | $64^\circ$ and $x^\circ$
+~check The pair $64$ and $116$ completes a straight line.
+?? 180-64==116
+@@frq Basic | Find x
+(a) [2] Two lines cross. Find $x$.
+
+[[geo auto | arr 0,0 2.9,0.78 | arr 0,0 -1.08,2.8 | arr 0,0 -2.9,-0.78 | arr 0,0 1.08,-2.8 | dot 0,0 | ang 0,0 2.9,0.78 -1.08,2.8 96° | ang 0,0 -2.9,-0.78 1.08,-2.8 3x°]]
+
+~plan The angles are opposite, so they are equal.
+>> $3x = 96$ || Set the vertical angles equal. || M1
+~rule Vertical angles | the two opposite angles
+>> $x = 32$ || Divide by $3$. || A1
+~check $3 \times 32$ gives back $96$.
+= $x = 32$
+?? 3*32==96
+(b) [2] The angles below lie on a straight line. Find $x$.
+
+[[geo auto | arr 0,0 3,0 | arr 0,0 -2.36,1.85 | arr 0,0 -3,0 | dot 0,0 | ang 0,0 3,0 -2.36,1.85 x° | ang 0,0 -2.36,1.85 -3,0 38°]]
+
+~plan A straight line measures $180^\circ$.
+>> $x + 38 = 180$ || Add the two neighbouring angles. || M1
+~rule Angles on a straight line | $x^\circ$ and $38^\circ$
+>> $x = 142$ || Subtract $38$. || A1
+~check The sum $142 + 38$ fills the line.
+= $x = 142$
+?? 142+38==180
+@@frq On-level | Inside a right angle
+The diagram shows two adjacent angles that make a right angle.
+
+[[geo auto | arr 0,0 3,0 | arr 0,0 2.46,1.72 | arr 0,0 0,3 | dot 0,0 | ang 0,0 3,0 2.46,1.72 35° | ang 0,0 2.46,1.72 0,3 (2x+15)° | rt 0,0 3,0 0,3]]
+
+(a) [2] Find $x$.
+~plan The two parts add to $90^\circ$.
+>> $35 + (2x + 15) = 90$ || Add the adjacent parts. || M1
+>> $x = 20$ || Solve $2x + 50 = 90$. || A1
+~rule Complementary angles | $35^\circ$ and $(2x + 15)^\circ$
+~check With $x = 20$ the second part is $55^\circ$, and $35 + 55 = 90$.
+= $x = 20$
+?? 35+2*20+15==90
+(b) [1] What is the size of the larger part?
+~plan Put $x$ back into the expression.
+>> $2(20) + 15 = 55^\circ$ || Put $x = 20$ into the expression. || A1
+~skip rule: this is substitution
+~check It is bigger than $35^\circ$, as the diagram shows.
+= $55^\circ$
+?? 2*20+15==55
+@@frq Advanced | Opposite expressions
+Two lines cross. Two vertical angles are marked.
+
+[[geo auto | arr 0,0 2.6,1.5 | arr 0,0 -0.1,3 | arr 0,0 -2.6,-1.5 | arr 0,0 0.1,-3 | dot 0,0 | ang 0,0 2.6,1.5 -0.1,3 (3x+8)° | ang 0,0 -2.6,-1.5 0.1,-3 (5x−28)°]]
+
+(a) [3] Find $x$ and the size of each marked angle.
+~plan Vertical angles give one equation.
+>> $3x + 8 = 5x - 28$ || Set the angles equal. || M1
+~rule Vertical angles | $(3x + 8)^\circ$ and $(5x - 28)^\circ$
+>> $x = 18$ || Collect the terms. || M1
+>> $62^\circ$ || Substitute into either expression. || A1
+~check The other expression gives $5 \times 18 - 28 = 62$ too.
+= $x = 18$ and $62^\circ$
+?? 3*18+8==5*18-28
+(b) [2] Find the other two angles at the crossing.
+~plan Each unmarked angle sits next to a marked one.
+>> $180 - 62 = 118$ || Take $62$ from a straight angle. || M1
+>> Both are $118^\circ$ || They are vertical to each other. || A1
+~rule Angles on a straight line | $62^\circ$ and $118^\circ$
+~check All four angles make $62 + 118 + 62 + 118 = 360$.
+= $118^\circ$ each
+?? 180-62==118
+@@page 2 | Complementary and supplementary angles | Complementary and supplementary angles | 1 | Angles and scale | C
+Pairs that add to a right angle or to a straight line.
+@@mcq Complement
+What is the complement of a $37^\circ$ angle?
+* $53^\circ$ :: $90 - 37 = 53$.
+- $143^\circ$ :: That is the supplement. ::: Used $180^\circ$.
+- $63^\circ$ :: Subtract carefully from $90$. ::: Slipped in the subtraction.
+- $37^\circ$ :: A complement need not be equal. ::: Copied the angle.
+~plan Complementary angles add to $90^\circ$.
+>> $90 - 37 = 53$ || Subtract from a right angle.
+~rule Complementary angles | $37^\circ$ and $53^\circ$
+~check Together they make a square corner.
+?? 90-37==53
+@@mcq Supplement
+What is the supplement of a $37^\circ$ angle?
+* $143^\circ$ :: $180 - 37 = 143$.
+- $53^\circ$ :: That is the complement. ::: Used $90^\circ$.
+- $323^\circ$ :: That is what is left of a full turn. ::: Used $360^\circ$.
+- $153^\circ$ :: Check the tens. ::: Slipped in the subtraction.
+~plan Supplementary angles add to $180^\circ$.
+>> $180 - 37 = 143$ || Subtract from a straight angle.
+~rule Supplementary angles | $37^\circ$ and $143^\circ$
+~check Adding $37$ back gives a straight line.
+?? 180-37==143
+@@mcq Which pair
+Which pair of angles is complementary?
+* $28^\circ$ and $62^\circ$ :: They add to $90^\circ$.
+- $28^\circ$ and $152^\circ$ :: These add to $180^\circ$. ::: Mixed up the two names.
+- $45^\circ$ and $55^\circ$ :: The sum is $100^\circ$. ::: Added wrongly.
+- $90^\circ$ and $90^\circ$ :: That is a supplementary pair. ::: Took each right angle for the sum.
+~plan Add each pair and look for $90$.
+>> $28 + 62 = 90$ || Test the sum.
+~rule Complementary angles | $28^\circ$ and $62^\circ$
+~check Each is less than a right angle, as a complement must be.
+?? 28+62==90
+@@frq Basic | Name and find
+(a) [1] Are $71^\circ$ and $109^\circ$ complementary, supplementary or neither?
+~plan Add them.
+>> $71 + 109 = 180$, so supplementary || Name the pair from the sum. || A1
+~rule Supplementary angles | $71^\circ$ and $109^\circ$
+~check A straight line could be split into these two parts.
+= Supplementary
+?? 71+109==180
+(b) [2] An angle is $5$ times its complement. Find the angle.
+~plan Let $c$ be the complement, so the angle is $5c$.
+>> $c + 5c = 90$ || Add the pair. || M1
+>> $c = 15$, so the angle is $75^\circ$ || Solve and multiply by $5$. || A1
+~rule Complementary angles | $c^\circ$ and $5c^\circ$
+~check $75$ and $15$ fit, and $75 = 5 \times 15$.
+= $75^\circ$
+?? 15+75==90
+@@frq On-level | A ratio of angles
+Two complementary angles are in the ratio $2 : 3$.
+
+(a) [3] Find both angles.
+~plan The ratio gives $5$ equal parts that fill $90^\circ$.
+>> $2k + 3k = 90$ || Write the angles with $k$ for one part. || M1
+>> $k = 18$ || Divide by $5$. || M1
+>> $36^\circ$ and $54^\circ$ || Multiply each ratio number by $18$. || A1
+~rule Complementary angles | $2k$ and $3k$
+~check The ratio $36 : 54$ reduces to $2 : 3$.
+= $36^\circ$, $54^\circ$
+?? 36+54==90 and 36*3==54*2
+(b) [1] What is the supplement of the smaller angle?
+~plan Subtract from $180^\circ$.
+>> $180 - 36 = 144^\circ$ || Find the supplement. || A1
+~rule Supplementary angles | $36^\circ$ and $144^\circ$
+~check Adding $36$ and $144$ makes a straight angle.
+= $144^\circ$
+?? 180-36==144
+@@frq Advanced | Two conditions
+The supplement of an angle is $30^\circ$ more than twice the angle.
+
+(a) [3] Find the angle.
+~plan Let $a$ be the angle; its supplement is $180 - a$.
+>> $180 - a = 2a + 30$ || Write the sentence as an equation. || M1
+>> $150 = 3a$ || Collect like terms. || M1
+>> $a = 50$ || Divide by $3$. || A1
+~rule Supplementary angles | $a^\circ$ and $(180 - a)^\circ$
+~check The supplement is $130$, and $2 \times 50 + 30 = 130$.
+= $50^\circ$
+?? 180-50==2*50+30
+(b) [2] Find the complement of this angle.
+~plan Take the angle from $90$.
+>> $90 - 50$ || Subtract from a right angle. || M1
+~rule Complementary angles | $50^\circ$ and $40^\circ$
+>> $40^\circ$ || Work it out. || A1
+~check $50$ and $40$ add to a right angle.
+= $40^\circ$
+?? 90-50==40
+@@page 3 | Triangles | Angle sum and classifying triangles | 2 | Angles and scale | C
+Find a missing angle and name the triangle.
+@@mcq Missing angle
+Find $x$.
+
+[[geo auto | poly 0,0 6,0 4.19,4.49 | ang 0,0 6,0 4.19,4.49 47° | ang 6,0 4.19,4.49 0,0 68° | ang 4.19,4.49 0,0 6,0 x°]]
+
+* $65$ :: $180 - 47 - 68 = 65$.
+- $115$ :: That is $47 + 68$. ::: Added without subtracting from $180$.
+- $75$ :: Check the subtraction. ::: Made an arithmetic slip.
+- $245$ :: A triangle holds $180^\circ$, not $360^\circ$. ::: Used a full turn.
+~plan The three angles of a triangle add to $180^\circ$.
+>> $x = 180 - 47 - 68 = 65$ || Take the two known angles from $180$.
+~rule Angle sum of a triangle | $47^\circ$, $68^\circ$, $x^\circ$
+~check Adding the answer to the two given angles fills the triangle's $180^\circ$.
+?? 180-47-68==65
+@@mcq By sides
+A triangle has sides $5$ cm, $5$ cm and $8$ cm. How is it named by its sides?
+* Isosceles :: Two sides are equal.
+- Equilateral :: All three sides would need to match. ::: Took two equal sides as three.
+- Scalene :: A scalene triangle has no equal sides. ::: Ignored the pair of equal sides.
+- Right :: That name is about angles, and this has no right angle. ::: Named by angles instead.
+~plan Count the equal sides.
+>> Two equal sides, so isosceles || Name the triangle.
+~rule Triangle names | sides $5$, $5$, $8$
+~check The check $5 + 5 > 8$ shows the triangle closes.
+?? 5+5>8
+@@mcq By angles
+A triangle has angles $20^\circ$, $70^\circ$ and $90^\circ$. Which description fits?
+* Right scalene :: One right angle and three different angles.
+- Acute scalene :: An angle of $90^\circ$ is not acute. ::: Missed the right angle.
+- Right isosceles :: Equal sides need equal angles. ::: Assumed two equal angles.
+- Obtuse scalene :: No angle is more than $90^\circ$. ::: Took $90^\circ$ as obtuse.
+~plan Look at the largest angle and whether any two match.
+>> Largest is $90$ and all differ || Name it.
+~rule Triangle names | angles $20$, $70$, $90$
+~check Different angles mean different side lengths.
+?? 20+70+90==180
+@@frq Basic | An isosceles triangle
+The marked angles of this isosceles triangle are equal.
+
+[[geo auto | poly 0,0 6,0 3,7.43 | ang 0,0 6,0 3,7.43 x° | ang 6,0 3,7.43 0,0 x° | ang 3,7.43 0,0 6,0 44°]]
+
+(a) [2] Find $x$.
+~plan Two equal angles share what is left after $44^\circ$.
+>> $2x + 44 = 180$ || Add the three angles. || M1
+>> $x = 68$ || Subtract $44$ and halve. || A1
+~rule Angle sum of a triangle | $x^\circ$, $x^\circ$, $44^\circ$
+~check Two base angles of $68$ with the top angle make a full triangle.
+= $x = 68$
+?? 2*68+44==180
+(b) [1] Classify the triangle by its angles and sides.
+~plan All three angles are under $90^\circ$ and two match.
+>> Acute isosceles || Name it. || A1
+~rule Triangle names | angles $68$, $68$, $44$
+~check Equal angles sit opposite equal sides.
+= Acute isosceles
+?? 68<90
+@@frq On-level | Angles in steps
+A triangle has angles $a^\circ$, $(a + 20)^\circ$ and $(a + 40)^\circ$.
+
+(a) [3] Find the three angles.
+~plan Add the angles and set the total to $180$.
+>> $3a + 60 = 180$ || Combine the three angles. || M1
+>> $a = 40$ || Subtract $60$ and divide by $3$. || M1
+>> $40^\circ, 60^\circ, 80^\circ$ || Add the steps back. || A1
+~rule Angle sum of a triangle | $a^\circ$, $(a+20)^\circ$, $(a+40)^\circ$
+~check The three add to $180$.
+= $40^\circ$, $60^\circ$, $80^\circ$
+?? 40+60+80==180
+(b) [1] Classify the triangle.
+~plan All angles are below $90^\circ$ and no two match.
+>> Acute scalene || Name it. || A1
+~rule Triangle names | $40$, $60$, $80$
+~check The largest angle is $80$, short of a right angle.
+= Acute scalene
+?? 80<90
+@@frq Advanced | Two possible triangles
+An isosceles triangle has one angle of $50^\circ$.
+
+(a) [3] Find all the possible sets of angles.
+~plan The $50^\circ$ could be one of the equal angles or the odd one.
+>> If $50^\circ$ is the odd one: $65^\circ, 65^\circ, 50^\circ$ || Share the rest equally. || M1
+>> If $50^\circ$ is one of the pair: $50^\circ, 50^\circ, 80^\circ$ || Take both from $180$. || M1
+>> Two triangles || State both answers. || A1
+~rule Angle sum of a triangle | each set totals $180$
+~check Both sets have two equal angles and include $50^\circ$.
+= $(50, 65, 65)$ or $(50, 50, 80)$
+?? 2*65+50==180 and 2*50+80==180
+(b) [2] Why can an isosceles triangle not have two angles of $100^\circ$?
+~plan Add the two large angles.
+>> $100 + 100 = 200$ || Find the sum of the two. || M1
+>> More than $180^\circ$ is impossible || Compare with the total. || R1
+~skip rule: this is one sum
+~check Even one more angle would push the total higher.
+= The sum already passes $180^\circ$
+?? 200>180
+@@page 4 | Quadrilaterals | Angles and names of quadrilaterals | 3 | Angles and scale | C
+Use the four-angle total and name the shape.
+@@mcq Total
+What is the sum of the angles of any quadrilateral?
+* $360^\circ$ :: A diagonal splits it into two triangles.
+- $180^\circ$ :: That is one triangle. ::: Used the triangle total.
+- $90^\circ$ :: That is one right angle. ::: Took one angle for the total.
+- $540^\circ$ :: That is a pentagon. ::: Added one triangle too many.
+~plan Split the shape into triangles.
+>> $2 \times 180 = 360$ || Count the two triangles.
+~rule Angle sum of a quadrilateral | any four-sided shape
+~check A rectangle has four right angles, and $4 \times 90 = 360$.
+?? 2*180==360
+@@mcq Name
+Which quadrilateral has four right angles and four equal sides?
+* Square :: It meets both conditions.
+- Rectangle :: A rectangle need not have equal sides. ::: Checked only the angles.
+- Rhombus :: A rhombus need not have right angles. ::: Checked only the sides.
+- Trapezoid :: It has only one pair of parallel sides. ::: Picked an unrelated shape.
+~plan Test both the angle and side conditions.
+>> Square || It is the only one with both.
+~rule Quadrilateral names | four right angles and four equal sides
+~check A square is also a rectangle and a rhombus.
+?? 4*90==360
+@@mcq Parallelogram
+A parallelogram has one angle of $65^\circ$. What is the size of a neighbouring angle?
+* $115^\circ$ :: Neighbouring angles of a parallelogram add to $180^\circ$.
+- $65^\circ$ :: Opposite angles are equal, neighbours are not. ::: Used the opposite angle.
+- $25^\circ$ :: The pair makes a straight angle, not a right angle. ::: Took the complement.
+- $295^\circ$ :: That goes round a full turn. ::: Used $360$.
+~plan Parallel sides make the angles next to each other supplementary.
+>> $180 - 65 = 115$ || Subtract from $180$.
+~rule Supplementary angles | neighbours in a parallelogram
+~check The four angles $65, 115, 65, 115$ make $360$.
+?? 2*65+2*115==360
+@@frq Basic | The fourth angle
+(a) [2] Find $x$.
+
+[[geo auto | poly 0,0 6,0 6.33,3.72 0.28,3.19 | ang 0,0 6,0 0.28,3.19 85° | ang 6,0 6.33,3.72 0,0 95° | ang 6.33,3.72 0.28,3.19 6,0 x° | ang 0.28,3.19 0,0 6.33,3.72 100°]]
+
+~plan The four angles add to $360^\circ$.
+>> $x = 360 - 85 - 95 - 100$ || Take the three from the total. || M1
+~rule Angle sum of a quadrilateral | $85$, $95$, $x$, $100$
+>> $x = 80$ || Work it out. || A1
+~check All four angles, with $80$ included, close up to $360^\circ$.
+= $x = 80$
+?? 360-85-95-100==80
+(b) [1] What is a quadrilateral with four equal sides and no right angle called?
+~plan Think of a square pushed over.
+>> A rhombus || Name it. || A1
+~rule Quadrilateral names | four equal sides
+~check A diamond playing-card shape is one.
+= Rhombus
+?? 1==1
+@@frq On-level | A trapezoid
+The top and bottom sides of this trapezoid are parallel.
+
+[[geo auto | poly 0,0 7,0 5,2.85 0.93,2.85 | ang 0,0 7,0 0.93,2.85 72° | ang 7,0 5,2.85 0,0 55° | ang 5,2.85 0.93,2.85 7,0 x° | ang 0.93,2.85 0,0 5,2.85 y°]]
+
+(a) [3] Find $x$ and $y$.
+~plan Each slanted side joins two angles that add to $180^\circ$.
+>> $x = 180 - 55 = 125$ || Use the right-hand side. || M1
+>> $y = 180 - 72 = 108$ || Use the left-hand side. || M1
+>> Both found || State the pair. || A1
+~rule Supplementary angles | angles on the same slanted side
+~check The total $72 + 55 + 125 + 108$ is $360$.
+= $x = 125$, $y = 108$
+?? 72+55+125+108==360
+(b) [1] Which side pairs are parallel?
+~plan A trapezoid has one pair.
+>> Only the top and bottom || Name the parallel pair. || A1
+~rule Quadrilateral names | exactly one pair of parallel sides
+~check The slanted sides lean towards each other.
+= The top and bottom
+?? 1==1
+@@frq Advanced | Algebraic angles
+A quadrilateral has angles $k$, $2k$, $3k - 10$ and $k + 20$ degrees.
+
+(a) [3] Find the four angles.
+~plan All four add to $360$.
+>> $7k + 10 = 360$ || Combine like terms. || M1
+>> $k = 50$ || Subtract $10$ and divide by $7$. || M1
+>> $50^\circ, 100^\circ, 140^\circ, 70^\circ$ || Put $k$ back. || A1
+~rule Angle sum of a quadrilateral | the four expressions
+~check Adding the four sizes returns a complete turn of $360^\circ$.
+= $50^\circ$, $100^\circ$, $140^\circ$, $70^\circ$
+?? 50+100+140+70==360
+(b) [2] Could this be a parallelogram? Explain.
+~plan Opposite angles of a parallelogram are equal in pairs.
+>> No two pairs match || Compare the angles. || M1
+>> So it is not a parallelogram || Give the conclusion. || R1
+~rule Quadrilateral names | a parallelogram has two pairs of equal angles
+~check The four sizes are all different.
+= No
+?? len({50,100,140,70})==4
+@@page 5 | Scale drawings | Scale drawings and scale factors | 3 | Angles and scale | C
+Use a scale to move between a drawing and real life.
+@@mcq Map
+On a map, $1$ cm stands for $5$ km. Two places are $7$ cm apart on the map. How far apart are they?
+* $35$ km :: $7 \times 5 = 35$.
+- $1.4$ km :: Each centimeter stands for more than one kilometer. ::: Divided instead of multiplying.
+- $12$ km :: A scale multiplies. ::: Added the two numbers.
+- $7$ km :: The scale changes the number. ::: Ignored the scale.
+~plan Each centimeter is worth $5$ km.
+>> $7 \times 5 = 35$ || Multiply.
+~rule Scale | $1$ cm to $5$ km
+~check Halfway, $3.5$ cm stands for $17.5$ km.
+?? 7*5==35
+@@mcq Model
+A model has scale $1 : 50$ and is $12$ cm long. How long is the real object?
+* $6$ m :: $12 \times 50 = 600$ cm.
+- $600$ m :: Change centimeters to meters. ::: Kept the number and changed the unit.
+- $0.24$ cm :: The real object is larger than the model. ::: Divided by $50$.
+- $62$ cm :: A scale multiplies. ::: Added $50$.
+~plan Multiply the model length by $50$, then change units.
+>> $12 \times 50 = 600$ cm $= 6$ m || Multiply and convert.
+~rule Scale | $1 : 50$
+~check A $6$ m object shrunk fifty times is $12$ cm.
+?? 12*50/100==6
+@@mcq Area
+A drawing is enlarged so that every length is $3$ times as long. How many times as large is the area?
+* $9$ :: Both directions triple.
+- $3$ :: That is the change in length. ::: Scaled area like a length.
+- $6$ :: The two factors multiply. ::: Added $3$ and $3$.
+- $27$ :: That is for volume. ::: Used the cube.
+~plan Area uses two lengths.
+>> $3 \times 3 = 9$ || Multiply the two length factors.
+~rule Scale | length factor $3$, so area factor $3^2$
+~check A $1 \times 1$ square becomes $3 \times 3$, holding nine unit squares.
+?? 3**2==9
+@@frq Basic | A room plan
+The plan of a room uses $1$ cm to $2$ m.
+
+[[geo auto | poly 0,0 4.5,0 4.5,3 0,3 | side 0,0 4.5,0 4.5 cm | side 4.5,0 4.5,3 3 cm]]
+
+(a) [2] Find the real length and width.
+~plan Multiply each drawing length by $2$.
+>> $4.5 \times 2 = 9$ m || Convert the length. || M1
+>> $3 \times 2 = 6$ m || Convert the width. || A1
+~rule Scale | $1$ cm to $2$ m
+~check The real room keeps the same shape, three to two.
+= $9$ m by $6$ m
+?? 4.5*2==9 and 3*2==6
+(b) [1] Find the real floor area.
+~plan Multiply the real sides.
+>> $9 \times 6 = 54$ m² || Find the area. || A1
+~rule Area of a rectangle | $l = 9$, $w = 6$
+~check The drawing area $13.5$ cm² times $4$ gives $54$.
+= $54$ m²
+?? 9*6==54
+@@frq On-level | Three towns
+Two towns that are $18$ km apart are $6$ cm apart on a map.
+
+(a) [2] Find the scale of the map.
+~plan Divide the real distance by the map distance.
+>> $18 \div 6 = 3$ || Find the kilometers for one centimeter. || M1
+>> $1$ cm to $3$ km || Write the scale. || A1
+~rule Scale | $6$ cm stands for $18$ km
+~check Six centimeters at $3$ km each gives $18$ km.
+= $1$ cm : $3$ km
+?? 18/6==3
+(b) [2] A third town is $10.5$ km away. How far apart are they on the map?
+~plan Divide the real distance by $3$.
+>> $10.5 \div 3$ || Change kilometers into centimeters. || M1
+>> $3.5$ cm || Work it out. || A1
+~rule Scale | $1$ cm to $3$ km
+~check Scaling $3.5$ cm back up gives the $10.5$ km again.
+= $3.5$ cm
+?? 10.5/3==3.5
+@@frq Advanced | A garden drawing
+A rectangular garden is drawn $8$ cm by $5$ cm using $1$ cm to $1.5$ m.
+
+(a) [3] Fencing costs $\$7$ per meter. Find the cost of fencing the whole garden.
+~plan Find the real sides, then the perimeter, then the cost.
+>> $8 \times 1.5 = 12$ m and $5 \times 1.5 = 7.5$ m || Convert both sides. || M1
+>> $2(12 + 7.5) = 39$ m || Find the perimeter. || M1
+~rule Perimeter of a rectangle | $l = 12$, $w = 7.5$
+>> $39 \times 7 = \$273$ || Multiply by the price. || A1
+~check The drawing perimeter is $26$ cm, and $26 \times 1.5 = 39$.
+= $\$273$
+?? 2*(12+7.5)*7==273
+(b) [2] How many times as large is the real area as the drawing area?
+~plan Every length grows by the same factor, counting in the same unit.
+>> $1.5$ m $= 150$ cm, a length factor of $150$ || Write the scale in one unit. || M1
+>> $150^2 = 22\,500$ || Square the length factor. || A1
+~rule Scale | area factor is the length factor squared
+~check $90$ m² is $900\,000$ cm², and $40 \times 22\,500$ is the same.
+= $22\,500$
+?? 150**2==22500

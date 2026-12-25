@@ -1,0 +1,208 @@
+@@mcq 1 | Equal pair
+Two vertical angles add to $140^\circ$. How big is each?
+* $70^\circ$ :: They are equal, so halve the sum.
+- $140^\circ$ :: The $140$ is the total of both. ::: Read the sum as one angle.
+- $40^\circ$ :: That takes $140$ from $180$. ::: Used the supplement.
+- $20^\circ$ :: That takes $140$ from $160$. ::: Guessed a difference.
+~plan Vertical angles have the same size.
+>> $140 \div 2 = 70$ || Share the sum.
+~rule Vertical angles | two equal angles
+~check Two equal angles of $70$ rebuild the stated total.
+?? 140/2==70
+@@mcq 2 | No complement
+Which angle has no complement?
+* $95^\circ$ :: It is already larger than $90^\circ$.
+- $89^\circ$ :: Its complement is $1^\circ$. ::: Missed that a small complement counts.
+- $45^\circ$ :: Its complement is also $45^\circ$. ::: Thought the two cannot be equal.
+- $1^\circ$ :: Its complement is $89^\circ$. ::: Took a tiny angle as having none.
+~plan A complement must be positive.
+>> $90 - 95$ is negative || Test each angle against $90$.
+~rule Complementary angles | the sum must be $90$
+~check No positive angle added to $95$ gives $90$.
+?? 95>90
+@@mcq 3 | Triangle name
+A triangle has two angles of $35^\circ$. Which name fits?
+* Obtuse isosceles :: The third angle is $110^\circ$.
+- Acute isosceles :: The third angle is over $90^\circ$. ::: Did not find the third angle.
+- Obtuse scalene :: Two equal angles give two equal sides. ::: Missed the equal angles.
+- Right isosceles :: The third angle is not $90^\circ$. ::: Assumed a right angle.
+~plan Find the third angle first.
+>> $180 - 35 - 35 = 110$ || Then name it.
+~rule Triangle names | $35$, $35$, $110$
+~check Two equal angles mean two equal sides.
+?? 180-70==110
+@@mcq 4 | Missing angle
+A quadrilateral has angles $72^\circ$, $72^\circ$, $108^\circ$ and $x^\circ$. What is $x$?
+* $108$ :: $360 - 252 = 108$.
+- $72$ :: Then the total would be $324$. ::: Matched the repeated angle.
+- $18$ :: The total is $360$, not $270$. ::: Used the wrong total.
+- $252$ :: That is the sum of the known angles. ::: Stopped before subtracting.
+~plan The total of the four is $360$.
+>> $x = 360 - 252 = 108$ || Subtract the known total.
+~rule Angle sum of a quadrilateral | $72, 72, 108, x$
+~check The angles form two matching pairs.
+?? 360-252==108
+@@mcq 5 | Another scale
+On a plan, $4$ cm stands for $10$ m. What does $14$ cm stand for?
+* $35$ m :: Each centimeter is $2.5$ m.
+- $20$ m :: Ratios multiply, they do not add. ::: Added $10$ to $14 - 4$.
+- $56$ m :: Divide before multiplying. ::: Multiplied $14$ by $4$.
+- $5.6$ m :: The real length grows. ::: Flipped the scale.
+~plan Find what one centimeter stands for.
+>> $10 \div 4 = 2.5$, and $14 \times 2.5 = 35$ || Scale up.
+~rule Scale | $4$ cm to $10$ m
+~check $14$ is three and a half times $4$, and $35$ is three and a half times $10$.
+?? 14*10/4==35
+@@frq 1 | On-level | A straight angle split
+A straight angle is split into two parts, and one is $46^\circ$ more than the other.
+
+[[geo auto | arr 0,0 3,0 | arr 0,0 1.17,2.76 | arr 0,0 -3,0 | dot 0,0 | ang 0,0 3,0 1.17,2.76 a° | ang 0,0 1.17,2.76 -3,0 (a+46)°]]
+
+(a) [2] Find both angles.
+~plan Let $a$ be the smaller angle.
+>> $a + (a + 46) = 180$ || Add the parts. || M1
+>> $67^\circ$ and $113^\circ$ || Solve $2a = 134$. || A1
+~rule Angles on a straight line | $a$ and $a + 46$
+~check The two answers differ by $46$, just as described.
+= $67^\circ$, $113^\circ$
+?? 67+113==180 and 113-67==46
+(b) [1] What is the complement of the smaller angle?
+~plan Take it from a right angle.
+>> $90 - 67 = 23^\circ$ || Subtract. || A1
+~rule Complementary angles | $67$ and $23$
+~check Adding $23$ to the smaller angle gives a right angle.
+= $23^\circ$
+?? 90-67==23
+@@frq 2 | On-level | Three times as large
+The supplement of an angle is $3$ times its complement.
+
+(a) [3] Find the angle.
+~plan Let $a$ be the angle and write both partners.
+>> $180 - a = 3(90 - a)$ || Write the equation. || M1
+>> $180 - a = 270 - 3a$ || Expand the bracket. || M1
+>> $a = 45$ || Solve $2a = 90$. || A1
+~rule Supplementary angles | $a$ and $180 - a$
+~check The complement is $45$ and the supplement is $135$.
+= $45^\circ$
+?? 180-45==3*(90-45)
+(b) [1] Name the supplement as acute, right or obtuse.
+~plan Compare it with $90$.
+>> $135^\circ$ is obtuse || Name it. || A1
+~skip rule: this is a comparison
+~check It sits between $90$ and $180$.
+= Obtuse
+?? 90<135<180
+@@frq 3 | On-level | Equal base angles
+The two base angles of this triangle are equal.
+
+[[geo auto | poly 0,0 9,0 4.5,14.72 | ang 0,0 9,0 4.5,14.72 (2x+5)° | ang 4.5,14.72 0,0 9,0 x°]]
+
+(a) [2] Find $x$.
+~plan The two base angles are $2x + 5$ each.
+>> $2(2x + 5) + x = 180$ || Add the three angles. || M1
+>> $x = 34$ || Solve $5x = 170$. || A1
+~rule Angle sum of a triangle | $2x+5$ twice and $x$
+~check Two copies of $73$ and one of $34$ fit a triangle.
+= $x = 34$
+?? 2*(2*34+5)+34==180
+(b) [2] Find the size of each base angle and classify the triangle by its angles.
+~plan Substitute and compare with $90$.
+>> $2(34) + 5 = 73^\circ$ || Find the base angle. || M1
+>> Acute || All three angles are under $90$. || A1
+~rule Triangle names | $73$, $73$, $34$
+~check The largest is $73$.
+= $73^\circ$, acute
+?? 2*34+5==73
+@@frq 4 | On-level | A parallelogram
+Two neighbouring angles of a parallelogram are $k^\circ$ and $(k + 40)^\circ$.
+
+(a) [2] Find $k$.
+~plan Neighbours add to $180$.
+>> $k + k + 40 = 180$ || Set up the equation. || M1
+>> $k = 70$ || Solve $2k = 140$. || A1
+~rule Supplementary angles | neighbours in a parallelogram
+~check The neighbours $70$ and $110$ form a straight angle.
+= $k = 70$
+?? 70+70+40==180
+(b) [2] List all four angles.
+~plan Opposite angles are equal.
+>> $70^\circ$ and $110^\circ$ || Use the neighbour pair. || M1
+>> $70^\circ, 110^\circ, 70^\circ, 110^\circ$ || Repeat for the opposite corners. || A1
+~rule Quadrilateral names | a parallelogram has equal opposite angles
+~check The four make $360$.
+= $70, 110, 70, 110$
+?? 2*70+2*110==360
+@@frq 5 | On-level | An enlarged photo
+A photo measures $9$ cm by $6$ cm and is enlarged with a scale factor of $5$.
+
+(a) [2] Find the perimeter of the enlarged photo.
+~plan Every length is multiplied by $5$.
+>> $45$ cm by $30$ cm || Enlarge both sides. || M1
+>> $150$ cm || Find the perimeter. || A1
+~rule Perimeter of a rectangle | $l = 45$, $w = 30$
+~check The small perimeter $30$ times $5$ is $150$.
+= $150$ cm
+?? 2*(45+30)==150
+(b) [2] Find the area of the enlarged photo.
+~plan Area grows by the factor squared.
+>> $45 \times 30$ || Multiply the new sides. || M1
+>> $1350$ cm² || Work it out. || A1
+~rule Area of a rectangle | $l = 45$, $w = 30$
+~check $54$ cm² times $25$ is $1350$.
+= $1350$ cm²
+?? 45*30==54*25
+@@frq 1,2,3 | Multistage | A crossing and a shape
+Two lines cross. A pair of vertical angles is $(2x + 10)^\circ$ and $(3x - 15)^\circ$.
+
+[[geo auto | arr 0,0 2.82,1.03 | arr 0,0 0.52,2.95 | arr 0,0 -2.82,-1.03 | arr 0,0 -0.52,-2.95 | dot 0,0 | ang 0,0 2.82,1.03 0.52,2.95 (2x+10)° | ang 0,0 -2.82,-1.03 -0.52,-2.95 (3x−15)°]]
+
+(a) [3] Find $x$ and the size of the marked angles.
+~plan Vertical angles are equal.
+>> $2x + 10 = 3x - 15$ || Set them equal. || M1
+>> $x = 25$ || Take $2x$ from both sides and add $15$. || M1
+>> $60^\circ$ || Put $x = 25$ into one expression. || A1
+~rule Vertical angles | $2x + 10$ and $3x - 15$
+~check Both expressions give $60$.
+= $x = 25$, $60^\circ$
+?? 2*25+10==3*25-15
+(b) [1] Find the other angle at the crossing.
+~plan It sits on a straight line with the marked one.
+>> $120^\circ$ || Take $60$ from $180$. || A1
+~rule Angles on a straight line | $60$ and the unknown
+~check The marked $60$ and its neighbour $120$ fill the line.
+= $120^\circ$
+?? 180-60==120
+(c) [2] A quadrilateral has angles of $120^\circ$, $60^\circ$, $90^\circ$ and $y^\circ$. Find $y$.
+~plan The four angles total $360$.
+>> $y = 360 - 120 - 60 - 90$ || Take the three from $360$. || M1
+>> $y = 90$ || Work it out. || A1
+~rule Angle sum of a quadrilateral | $120$, $60$, $90$, $y$
+~check Going round the four corners, the sizes total a full turn.
+= $y = 90$
+?? 360-120-60-90==90
+@@frq 3,5 | Multistage | A map triangle
+Three towns form a triangle on a map with a scale of $1 : 25\,000$. Two of the angles are $45^\circ$ and $75^\circ$, and one side is $4$ cm long.
+
+(a) [1] Find the third angle.
+~plan The map keeps the angles.
+>> $180 - 45 - 75 = 60^\circ$ || Subtract. || A1
+~rule Angle sum of a triangle | $45$, $75$, $x$
+~check The three map angles $45$, $75$ and $60$ fill a triangle.
+= $60^\circ$
+?? 180-45-75==60
+(b) [2] Find the real length of the $4$ cm side in kilometers.
+~plan Multiply by $25\,000$ and convert.
+>> $4 \times 25\,000 = 100\,000$ cm || Apply the scale. || M1
+>> $1$ km || Change units. || A1
+~rule Scale | $1 : 25\,000$
+~check $100\,000$ cm is $1000$ m.
+= $1$ km
+?? 4*25000==100000
+(c) [2] A walker goes $1$ km at $4$ km per hour. How many minutes is that?
+~plan Divide distance by speed, then use minutes.
+>> $\dfrac14$ hour || Divide $1$ by $4$. || M1
+>> $15$ minutes || Multiply by $60$. || A1
+~skip rule: this is a change of unit
+~check Four such walks take one hour.
+= $15$ minutes
+?? 60/4==15

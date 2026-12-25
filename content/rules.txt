@@ -505,3 +505,9 @@ Percent of change | $\dfrac{\text{amount of change}}{\text{original amount}} \ti
 Discount | $\text{sale price} = \text{original price} - \text{discount}$, with discount $=$ rate $\times$ original price | The percent taken off is a share of the starting price.
 Markup | $\text{selling price} = \text{cost} + \text{markup}$, with markup $=$ rate $\times$ cost | A shop adds a share of what it paid to cover its costs.
 Percent error | $\dfrac{|\text{estimate} - \text{actual}|}{\text{actual}} \times 100$ | It compares the size of the miss with the true amount.
+Adjacent angles | two angles that share a vertex and a side and do not overlap | They sit side by side.
+Complementary angles | two angles that add to $90^\circ$ | Together they fill a right angle.
+Supplementary angles | two angles that add to $180^\circ$ | Together they fill a straight angle.
+Triangle names | by sides: equilateral, isosceles, scalene; by angles: acute, right, obtuse | One name says how many sides match and the other says how large the biggest angle is.
+Quadrilateral names | parallelogram: two pairs of parallel sides; trapezoid: one pair; rhombus: four equal sides; rectangle: four right angles; square: both | Each name adds a condition, so one shape can carry several names.
+Scale | $\text{drawing} : \text{actual}$, the same factor for every length; areas change by the factor squared | A scale drawing keeps the shape, so every length is multiplied by one number, and an area uses two lengths.

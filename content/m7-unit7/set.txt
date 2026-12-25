@@ -1,0 +1,213 @@
+@@mcq 1 | Vertical
+Two lines cross. What is $x$?
+
+[[geo auto | arr 0,0 2.85,0.93 | arr 0,0 1.68,2.49 | arr 0,0 -2.85,-0.93 | arr 0,0 -1.68,-2.49 | dot 0,0 | ang 0,0 2.85,0.93 1.68,2.49 38° | ang 0,0 -2.85,-0.93 -1.68,-2.49 x°]]
+
+* $38$ :: Opposite angles are equal.
+- $142$ :: That is the neighbouring angle. ::: Used the supplement.
+- $52$ :: The pair is not complementary. ::: Took the complement.
+- $322$ :: That is a reflex angle. ::: Used a full turn.
+~plan The marked angle and $x$ are opposite each other.
+>> $x = 38$ || Set them equal.
+~rule Vertical angles | the two opposite angles
+~check Both sit beside an angle of $142^\circ$.
+?? 180-142==38
+@@mcq 2 | Supplement
+What is the supplement of a $126^\circ$ angle?
+* $54^\circ$ :: $180 - 126 = 54$.
+- $36^\circ$ :: A supplement uses $180$. ::: Subtracted from $162$.
+- $234^\circ$ :: That is what remains of a full turn. ::: Used $360$.
+- $126^\circ$ :: A supplement need not be equal. ::: Copied the angle.
+~plan Supplementary angles add to $180^\circ$.
+>> $180 - 126 = 54$ || Subtract.
+~rule Supplementary angles | $126^\circ$ and $54^\circ$
+~check Together they make a straight line.
+?? 180-126==54
+@@mcq 3 | Triangle
+A right triangle has one angle of $27^\circ$. What is the third angle?
+* $63^\circ$ :: $180 - 90 - 27 = 63$.
+- $153^\circ$ :: The right angle also counts. ::: Ignored the right angle.
+- $73^\circ$ :: Check the subtraction. ::: Slipped.
+- $117^\circ$ :: That adds $90$ and $27$. ::: Added without subtracting.
+~plan A right angle is one of the three.
+>> $180 - 90 - 27 = 63$ || Take both known angles from $180$.
+~rule Angle sum of a triangle | $90$, $27$, $x$
+~check With the right angle and $27$, a third angle of $63$ completes the triangle.
+?? 180-90-27==63
+@@mcq 4 | Fourth angle
+Three angles of a quadrilateral are $110^\circ$, $70^\circ$ and $110^\circ$. What is the fourth?
+* $70^\circ$ :: The total is $360^\circ$.
+- $110^\circ$ :: That would give more than $360$. ::: Copied a repeated angle.
+- $90^\circ$ :: Not every quadrilateral has a right angle. ::: Assumed a rectangle.
+- $250^\circ$ :: Subtract from $360$. ::: Took $360 - 110$.
+~plan Take the three from the four-angle total.
+>> $360 - 110 - 70 - 110 = 70$ || Subtract.
+~rule Angle sum of a quadrilateral | $110, 70, 110, x$
+~check The angles come in two equal pairs.
+?? 360-110-70-110==70
+@@mcq 5 | Scale
+A model car has scale $1 : 24$ and is $18$ cm long. How long is the real car?
+* $4.32$ m :: $18 \times 24 = 432$ cm.
+- $0.75$ cm :: The real car is bigger. ::: Divided by $24$.
+- $43.2$ m :: Change $432$ cm to meters carefully. ::: Divided by $10$ instead of $100$.
+- $42$ cm :: A scale multiplies. ::: Added $24$.
+~plan Multiply by $24$ and convert.
+>> $18 \times 24 = 432$ cm || Multiply, then change to meters.
+~rule Scale | $1 : 24$
+~check $4.32$ m shrunk by $24$ is $18$ cm.
+?? 18*24==432
+@@frq 1 | On-level | Three angles on a line
+The angles below lie side by side on a straight line.
+
+[[geo auto | arr 0,0 3,0 | arr 0,0 2.12,2.12 | arr 0,0 -2.12,2.12 | arr 0,0 -3,0 | dot 0,0 | ang 0,0 3,0 2.12,2.12 x° | ang 0,0 2.12,2.12 -2.12,2.12 2x° | ang 0,0 -2.12,2.12 -3,0 45°]]
+
+(a) [2] Find $x$.
+~plan The three angles fill a straight angle.
+>> $x + 2x + 45 = 180$ || Add the angles. || M1
+>> $x = 45$ || Solve $3x = 135$. || A1
+~rule Angles on a straight line | $x$, $2x$, $45$
+~check The three sizes $45$, $90$ and $45$ make a straight line.
+= $x = 45$
+?? 45+2*45+45==180
+(b) [1] What is the size of the angle marked $2x$?
+~plan Double the value of $x$.
+>> $90^\circ$ || Substitute $x = 45$. || A1
+~skip rule: this is substitution
+~check It is a right angle.
+= $90^\circ$
+?? 2*45==90
+@@frq 2 | On-level | A complementary pair
+The angles $(x + 12)^\circ$ and $(2x)^\circ$ are complementary.
+
+(a) [2] Find $x$.
+~plan Complementary angles add to $90$.
+>> $(x + 12) + 2x = 90$ || Set up the equation. || M1
+>> $x = 26$ || Solve $3x = 78$. || A1
+~rule Complementary angles | $(x+12)$ and $2x$
+~check Once found, the two angles make exactly a quarter turn.
+= $x = 26$
+?? 26+12+2*26==90
+(b) [2] Find both angles.
+~plan Substitute into each.
+>> $26 + 12 = 38$ || First angle. || M1
+>> $38^\circ$ and $52^\circ$ || Second angle is $2 \times 26$. || A1
+~skip rule: this is substitution
+~check The two values fill a right angle.
+= $38^\circ$, $52^\circ$
+?? 38+52==90
+@@frq 3 | On-level | A triangle with algebra
+A triangle has angles $(2x)^\circ$, $(3x)^\circ$ and $80^\circ$.
+
+(a) [2] Find $x$.
+~plan The angles of a triangle add to $180$.
+>> $2x + 3x + 80 = 180$ || Write the sum. || M1
+>> $x = 20$ || Solve $5x = 100$. || A1
+~rule Angle sum of a triangle | $2x$, $3x$, $80$
+~check Substituting gives angles of $40$, $60$ and $80$, a true triangle.
+= $x = 20$
+?? 2*20+3*20+80==180
+(b) [2] Classify the triangle by its angles and sides.
+~plan Compare the three sizes.
+>> $40^\circ, 60^\circ, 80^\circ$ || Find the angles. || M1
+>> Acute scalene || All below $90$ and all different. || A1
+~rule Triangle names | $40$, $60$, $80$
+~check The biggest is under a right angle.
+= Acute scalene
+?? 80<90
+@@frq 4 | On-level | Two right angles
+A quadrilateral has two right angles, as shown.
+
+[[geo auto | poly 0,0 5,0 5,6.5 0,3 | ang 0,0 5,0 0,3 90° | ang 5,0 5,6.5 0,0 90° | ang 5,6.5 0,3 5,0 x° | ang 0,3 0,0 5,6.5 125°]]
+
+(a) [2] Find $x$.
+~plan The four angles total $360$.
+>> $x = 360 - 90 - 90 - 125$ || Take the known angles from the total. || M1
+>> $x = 55$ || Work it out. || A1
+~rule Angle sum of a quadrilateral | $90$, $90$, $x$, $125$
+~check With $55$ in place, the corners of the shape make a full turn.
+= $x = 55$
+?? 360-90-90-125==55
+(b) [2] What kind of quadrilateral is it? Give the reason.
+~plan The two right angles sit at the ends of one side.
+>> A trapezoid || Name the shape. || A1
+>> Both right angles make one pair of sides parallel || Give the reason. || R1
+~rule Quadrilateral names | one pair of parallel sides
+~check The other two angles are not equal, so the second pair is not parallel.
+= Trapezoid
+?? 90+90==180
+@@frq 5 | On-level | A blueprint
+A blueprint uses $1$ cm to $0.8$ m.
+
+(a) [2] A wall is $12$ cm long on the blueprint. Find its real length.
+~plan Multiply by the meters for one centimeter.
+>> $12 \times 0.8$ || Set up the product. || M1
+~rule Scale | $1$ cm to $0.8$ m
+>> $9.6$ m || Work it out. || A1
+~check Ten centimeters would be $8$ m and two more add $1.6$ m.
+= $9.6$ m
+?? abs(12*0.8-9.6)<1e-9
+(b) [2] A door is $1.2$ m wide. How wide is it on the blueprint?
+~plan Divide the real size by $0.8$.
+>> $1.2 \div 0.8$ || Set up the division. || M1
+>> $1.5$ cm || Work it out. || A1
+~rule Scale | $1$ cm to $0.8$ m
+~check Drawing $1.5$ cm and scaling up returns the door width.
+= $1.5$ cm
+?? abs(1.2/0.8-1.5)<1e-9
+@@frq 1,2,3 | Multistage | Crossing lines
+Two lines cross. The angles $(4x)^\circ$ and $(x + 30)^\circ$ are next to each other.
+
+[[geo auto | arr 0,0 3,0 | arr 0,0 -1.5,2.6 | arr 0,0 -3,0 | arr 0,0 1.5,-2.6 | dot 0,0 | ang 0,0 3,0 -1.5,2.6 4x° | ang 0,0 -1.5,2.6 -3,0 (x+30)°]]
+
+(a) [3] Find $x$ and the two angles.
+~plan Neighbouring angles on a line add to $180$.
+>> $4x + x + 30 = 180$ || Add the pair. || M1
+>> $x = 30$ || Solve $5x = 150$. || M1
+>> $120^\circ$ and $60^\circ$ || Put $x = 30$ into both expressions. || A1
+~rule Angles on a straight line | $4x$ and $x + 30$
+~check The two neighbours lie along one straight line.
+= $x = 30$; $120^\circ$, $60^\circ$
+?? 4*30+30+30==180
+(b) [1] What are the other two angles at the crossing?
+~plan Opposite angles match.
+>> $120^\circ$ and $60^\circ$ || Use the vertical angles. || A1
+~rule Vertical angles | each angle has an equal partner opposite
+~check The four angles total $360$.
+= $120^\circ$ and $60^\circ$
+?? 2*120+2*60==360
+(c) [2] A triangle has one angle equal to the smaller angle above and another of $75^\circ$. Find its third angle.
+~plan The smaller angle is $60$.
+>> $180 - 60 - 75$ || Take both from $180$. || M1
+>> $45^\circ$ || Work it out. || A1
+~rule Angle sum of a triangle | $60$, $75$, $x$
+~check This triangle's corners, with $45$, make the required total.
+= $45^\circ$
+?? 180-60-75==45
+@@frq 3,5 | Multistage | A triangular park
+A drawing of a triangular park has angles $90^\circ$ and $55^\circ$. The two sides at the right angle are $6$ cm and $8$ cm, and the scale is $1$ cm to $2$ m.
+
+[[geo auto | poly 0,0 8,0 0,6 | rt 0,0 8,0 0,6 | side 0,0 8,0 8 cm | side 0,6 0,0 6 cm]]
+
+(a) [1] What is the third angle of the real park?
+~plan A scale drawing keeps every angle.
+>> $180 - 90 - 55 = 35^\circ$ || Use the triangle total. || A1
+~rule Angle sum of a triangle | $90$, $55$, $x$
+~check The other two angles add to a right angle.
+= $35^\circ$
+?? 180-90-55==35
+(b) [2] Find the real lengths of the two sides at the right angle.
+~plan Multiply by $2$.
+>> $6 \times 2 = 12$ m || Convert the shorter side. || M1
+>> $12$ m and $16$ m || Convert the longer side. || A1
+~rule Scale | $1$ cm to $2$ m
+~check The ratio stays $3 : 4$.
+= $12$ m, $16$ m
+?? 6*2==12 and 8*2==16
+(c) [2] Find the real area of the park.
+~plan The two sides at the right angle are a base and height.
+>> $\dfrac12 \times 16 \times 12$ || Use the area formula. || M1
+~rule Area of a triangle | $b = 16$, $h = 12$
+>> $96$ m² || Work it out. || A1
+~check The drawing area $24$ cm² times $4$ gives $96$.
+= $96$ m²
+?? 16*12/2==96

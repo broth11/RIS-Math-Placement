@@ -49,6 +49,7 @@ UNITS = {
     "g4": ("m7-unit4", 4, "Inequalities"),
     "g5": ("m7-unit5", 5, "Ratios and Proportions"),
     "g6": ("m7-unit6", 6, "Percents"),
+    "g7": ("m7-unit7", 7, "Angles and Scale Drawings"),
     "t1": ("m10r-unit1", 1, "Polynomial Functions"),
     "t2": ("m10r-unit2", 2, "Rational Exponents and Radical Functions"),
     "t3": ("m10r-unit3", 3, "Rational Functions"),
