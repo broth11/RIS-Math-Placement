@@ -278,18 +278,18 @@ A round tray has radius $15$ cm.
 = About $14.13$ dollars
 ?? abs(706.5/100*2-14.13)<1e-9
 @@frq On-level | Two pizza offers
-One offer is a single $16$ inch pizza. The other is two $10$ inch pizzas. The numbers are diameters.
+Offer A is a single $16$ inch pizza. Offer B is two $10$ inch pizzas. The numbers are diameters.
 
-[[geo auto | circ 0,0 3 | dot 0,0 | seg -3,0 3,0 | side -3,0 3,0 16 in]]
+[[geo auto 520 300 | circ 0,0 3 | dot 0,0 | seg -3,0 3,0 | side -3,0 3,0 16 in | circ 5.875,0 1.875 | dot 5.875,0 | seg 4,0 7.75,0 | side 4,0 7.75,0 10 in | circ 9.875,0 1.875 | dot 9.875,0 | seg 8,0 11.75,0 | side 8,0 11.75,0 10 in | name 0,-3.8 Offer A | name 7.875,-3.8 Offer B]]
 
 (a) [3] Which offer gives more pizza?
 ~plan Compare areas, not diameters.
 >> $3.14 \times 8^2 = 200.96$ || Area of the large pizza. || M1
 >> $2 \times 3.14 \times 5^2 = 157$ || Area of the two small ones. || M1
->> The single $16$ inch pizza || Choose the larger area. || A1
+>> Offer A, the single $16$ inch pizza || Choose the larger area. || A1
 ~rule Area of a circle | $r = 8$ and $r = 5$
 ~check Two squares of side $10$ total $200$, less than one of side $16$ at $256$.
-= One $16$ inch pizza
+= Offer A, one $16$ inch pizza
 ?? 3.14*64>2*3.14*25
 (b) [1] By how many square inches?
 ~plan Subtract the smaller area.

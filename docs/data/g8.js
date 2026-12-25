@@ -989,7 +989,7 @@ window.UNITS.g8={
      "type": "frq",
      "level": "On-level",
      "title": "Two pizza offers",
-     "stem": "One offer is a single $16$ inch pizza. The other is two $10$ inch pizzas. The numbers are diameters.\n\n[[geo auto | circ 0,0 3 | dot 0,0 | seg -3,0 3,0 | side -3,0 3,0 16 in]]",
+     "stem": "Offer A is a single $16$ inch pizza. Offer B is two $10$ inch pizzas. The numbers are diameters.\n\n[[geo auto 520 300 | circ 0,0 3 | dot 0,0 | seg -3,0 3,0 | side -3,0 3,0 16 in | circ 5.875,0 1.875 | dot 5.875,0 | seg 4,0 7.75,0 | side 4,0 7.75,0 10 in | circ 9.875,0 1.875 | dot 9.875,0 | seg 8,0 11.75,0 | side 8,0 11.75,0 10 in | name 0,-3.8 Offer A | name 7.875,-3.8 Offer B]]",
      "parts": [
       {
        "label": "a",
@@ -1010,7 +1010,7 @@ window.UNITS.g8={
          "m": "M1"
         },
         {
-         "w": "The single $16$ inch pizza",
+         "w": "Offer A, the single $16$ inch pizza",
          "r": "Choose the larger area.",
          "m": "A1",
          "rules": [
@@ -1026,7 +1026,7 @@ window.UNITS.g8={
          "k": "Two squares of side $10$ total $200$, less than one of side $16$ at $256$."
         }
        ],
-       "ans": "One $16$ inch pizza"
+       "ans": "Offer A, one $16$ inch pizza"
       },
       {
        "label": "b",
