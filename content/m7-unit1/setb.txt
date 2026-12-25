@@ -1,0 +1,169 @@
+@@mcq 1 | Comparing
+Four divers are at these depths: $-12$ m, $-4$ m, $-21$ m and $-9$ m. Which diver is closest to the surface?
+* The diver at $-4$ m :: $|-4| = 4$ is the smallest distance from the surface.
+- The diver at $-21$ m :: That diver is the deepest. ::: Took the largest size as the highest.
+- The diver at $-9$ m :: One diver is nearer to $0$. ::: Did not compare all four depths.
+- The diver at $-12$ m :: One diver is nearer to $0$. ::: Read the list and stopped early.
+~plan The surface is $0$, so look for the depth with the smallest distance from zero.
+>> $|-4| < |-9| < |-12| < |-21|$ || Compare the distances from $0$.
+~rule Absolute value | the four depths
+~check As integers, $-4$ is also the greatest of the four.
+?? abs(-4)<abs(-9)
+@@mcq 2 | Zero pairs
+A counter model shows $5$ positive and $8$ negative counters. Which sum does it show, and what is its value?
+* $5 + (-8) = -3$ :: Five zero pairs cancel and three negatives remain.
+- $5 + 8 = 13$ :: Eight of the counters are negative. ::: Counted all counters as positive.
+- $-5 + 8 = 3$ :: The positive counters are the five. ::: Swapped which color is negative.
+- $-5 + (-8) = -13$ :: Five of the counters are positive. ::: Counted all counters as negative.
+~plan One positive and one negative counter make zero, so pair them and see what is left.
+>> $5 + (-8) = -3$ || Remove five zero pairs.
+~rule Opposites | each pair
+~check Three negative counters are left over, and $8 - 5 = 3$.
+?? 5+(-8)==-3
+@@mcq 3 | Missing number
+What number goes in the box: $7 - \square = 12$?
+* $-5$ :: $7 - (-5) = 12$.
+- $5$ :: $7 - 5 = 2$. ::: Ignored that the result is larger than $7$.
+- $19$ :: $7 - 19 = -12$. ::: Added the two numbers shown.
+- $-19$ :: $7 - (-19) = 26$. ::: Added the sizes and attached a negative sign.
+~plan The result is bigger than the start, so the number taken away must be negative.
+>> $7 - (-5) = 7 + 5 = 12$ || Test a negative number in the box.
+~rule Subtracting a number | $a = 7$, $b = -5$
+~check The gap from $12$ back to $7$ is $5$.
+?? 7-(-5)==12
+@@mcq 4 | Quotient
+The product of $-6$ and a number is $54$. What is the number?
+* $-9$ :: $-6 \times (-9) = 54$.
+- $9$ :: $-6 \times 9 = -54$. ::: Forgot the sign needed for a positive product.
+- $60$ :: A product is undone by dividing. ::: Added $6$ to $54$.
+- $-324$ :: Undo multiplying by dividing. ::: Multiplied the two numbers.
+~plan Undo the multiplication with a division, then check the sign.
+>> $54 \div (-6) = -9$ || Divide the product by the known factor.
+~rule Signs in a quotient | signs differ
+~check A negative times a negative gives the positive $54$.
+?? -6*-9==54
+@@frq 1 | On-level | Golf scores
+In golf the lowest score wins. Four players score $3$, $-5$, $0$ and $-2$.
+
+(a) [2] List the scores from the winner to the last place.
+~plan Winning means lowest, so order from least to greatest.
+>> $-5 < -2 < 0 < 3$ || Compare the four integers. || M1
+>> $-5,\; -2,\; 0,\; 3$ || Write them with the winner first. || A1
+~skip rule: this orders four integers
+~check The only positive score comes last.
+= $-5,\; -2,\; 0,\; 3$
+(b) [2] A fifth player's score has the same absolute value as the winner's, but is not the winning score. Where does that player finish?
+~plan Find the other number at the same distance from zero, then place it in the list.
+>> $|-5| = 5$, so the score is $5$ || Take the opposite of the winning score. || M1
+~rule Absolute value | $a = -5$
+>> Last, since $5 > 3$ || Compare it with the largest score so far. || A1
+~check Five is further right on the number line than any of the four scores.
+= Last place
+?? abs(-5)==5 and 5>3
+@@frq 2 | On-level | Elevator
+An elevator starts at floor $-2$. It goes up $9$ floors, down $12$ floors and then up $3$ floors.
+
+(a) [2] On which floor does it end?
+~plan Up is positive and down is negative, so add the moves to the starting floor.
+>> $-2 + 9 + (-12) + 3$ || Write each move as an integer. || M1
+~rule Adding with different signs | work from left to right
+>> Floor $-2$ || Add in order: $7$, then $-5$, then $-2$. || A1
+~check The three moves cancel, because $9 + 3 = 12$.
+= Floor $-2$
+?? -2+9-12+3==-2
+(b) [2] How many floors does it travel in all?
+~plan Distance travelled ignores direction, so add the sizes of the moves.
+>> $|9| + |-12| + |3|$ || Add the size of every move. || M1
+~rule Absolute value | each move
+>> $24$ floors || Work out the sum. || A1
+~check It travels far but finishes where it began.
+= $24$ floors
+?? 9+12+3==24
+@@frq 3 | On-level | Time line
+A scholar was born in the year $-63$ and another in the year $-4$. Treat the years as integers on a number line.
+
+(a) [2] How many years apart were they born?
+~plan The gap is the later year minus the earlier year.
+>> $-4 - (-63)$ || Subtract the earlier year from the later one. || M1
+>> $59$ years || Add $63$ to $-4$. || A1
+~rule Subtracting a number | $a = -4$, $b = -63$
+~check $-63 + 59 = -4$.
+= $59$ years
+?? -4-(-63)==59
+(b) [2] A third person was born $71$ years after the year $-63$. Find that year.
+~plan Later years are to the right, so add.
+>> $-63 + 71$ || Add the gap to the first year. || M1
+>> Year $8$ || Subtract the sizes and keep the positive sign. || A1
+~rule Adding with different signs | sizes $71$ and $63$
+~check $8 - (-63) = 71$.
+= Year $8$
+?? -63+71==8
+@@frq 4 | On-level | Sharing a loss
+A club of $8$ members loses $\$96$ on a sale and shares the loss equally.
+
+(a) [2] Write the change for each member as an integer.
+~plan A loss is a negative change, divided by the number of members.
+>> $\dfrac{-96}{8}$ || Divide the total change by $8$. || M1
+~rule Signs in a quotient | signs differ
+>> $-\$12$ || Work out the quotient. || A1
+~check Eight changes of $-12$ make $-96$.
+= $-\$12$
+?? -96/8==-12
+(b) [2] Each member then earns $\$5$ on each of $3$ more sales. Find one member's overall change.
+~plan Add the three gains to the member's share of the loss.
+>> $-12 + 3 \times 5$ || Add three gains to the loss. || M1
+~rule Order of operations | multiply before adding
+>> $\$3$ || Add $-12$ and $15$. || A1
+~check The gains of $15$ more than cover the loss of $12$.
+= $\$3$
+?? -12+3*5==3
+@@frq 1,2,4 | Multistage | A pattern of products
+Look at the pattern $1,\; -3,\; 9,\; -27,\; \ldots$
+
+(a) [2] Find the next two terms.
+~plan Compare each term with the one before it to see what it was multiplied by.
+>> $-3 \div 1 = -3$ || Divide a term by the one before it. || M1
+~rule Signs in a quotient | signs differ
+>> $81,\; -243$ || Multiply by $-3$ twice. || A1
+~rule Signs in a product | each new factor is negative
+~check The signs keep alternating.
+= $81,\; -243$
+?? -27*-3==81 and 81*-3==-243
+(b) [3] Find the sum of the first six terms.
+~plan Add in pairs: each pair has one positive and one negative term.
+>> $(1 - 3) + (9 - 27) + (81 - 243)$ || Group the six terms in pairs. || M1
+>> $-2 + (-18) + (-162)$ || Work out each pair. || M1
+~rule Adding with different signs | one pair at a time
+>> $-182$ || Add the three negative numbers. || A1
+~rule Adding with the same sign | three negatives
+~check Positives total $91$ and negatives total $-273$, and $91 - 273 = -182$.
+= $-182$
+?? 1-3+9-27+81-243==-182
+(c) [2] Is the tenth term positive or negative? Explain.
+~plan The sign depends on how many factors of $-3$ a term has.
+>> The tenth term is $(-3)^9$ || Count the multiplications after the first term. || M1
+~rule Sign of a product | nine negative factors
+>> Negative, because $9$ is odd || Give the sign with its reason. || R1
+~check Every even-numbered term in the list, such as the second and fourth, is negative.
+= Negative
+@@frq 2,3,4 | Multistage | Frozen food
+Food at $-18^\circ$C is taken out of a freezer and warms by $3^\circ$C every $10$ minutes.
+
+(a) [2] Find its temperature after $40$ minutes.
+~plan Count how many ten minute periods there are, then add that many rises.
+>> $-18 + 4 \times 3$ || Add four rises to the starting temperature. || M1
+~rule Order of operations | multiply before adding
+>> $-6^\circ$C || Add $-18$ and $12$. || A1
+~rule Adding with different signs | sizes $18$ and $12$
+~check Rising in threes: $-15, -12, -9, -6$.
+= $-6^\circ$C
+?? -18+4*3==-6
+(b) [3] How many minutes does it take to reach $3^\circ$C?
+~plan Find the total rise needed, then turn it into periods and periods into minutes.
+>> $3 - (-18) = 21$ || Find the total rise needed. || M1
+~rule Change | new $3$, old $-18$
+>> $21 \div 3 = 7$ periods || Divide by the rise in one period. || M1
+>> $70$ minutes || Multiply the periods by $10$. || A1
+~check After $70$ minutes: $-18 + 7 \times 3 = 3$.
+= $70$ minutes
+?? -18+7*3==3

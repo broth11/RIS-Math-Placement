@@ -1,0 +1,172 @@
+@@mcq 1 | Absolute value
+Which number has an absolute value of $15$ and is less than $0$?
+* $-15$ :: It is $15$ units left of $0$.
+- $15$ :: That number is greater than $0$. ::: Met the distance condition only.
+- $-\dfrac{1}{15}$ :: Its absolute value is $\dfrac{1}{15}$. ::: Read absolute value as reciprocal.
+- $0$ :: Its absolute value is $0$. ::: Picked the boundary and not a negative number.
+~plan Two conditions: a distance of $15$ from zero, and a position on the negative side.
+>> $|-15| = 15$ and $-15 < 0$ || Test the negative number at that distance.
+~rule Absolute value | $a = -15$
+~check No other number meets both conditions, since only $15$ and $-15$ are $15$ from zero.
+?? abs(-15)==15
+@@mcq 2 | Sum
+What is $-16 + 9$?
+* $-7$ :: The negative size is larger by $7$.
+- $-25$ :: The signs differ. ::: Added the sizes.
+- $7$ :: The larger size is negative. ::: Lost the sign of the larger number.
+- $25$ :: The sum must be below $9$. ::: Added the sizes and made them positive.
+~plan One number is negative and one positive, and the negative one is larger in size.
+>> $16 - 9 = 7$, so the sum is $-7$ || Subtract the sizes and keep the sign of $-16$.
+~rule Adding with different signs | sizes $16$ and $9$
+~check Adding $16$ to $-7$ gives back $9$.
+?? -16+9==-7
+@@mcq 3 | Difference
+What is $-13 - (-8)$?
+* $-5$ :: $-13 + 8 = -5$.
+- $-21$ :: Taking away a negative adds. ::: Added $-8$.
+- $5$ :: The first number is larger in size. ::: Subtracted $-13$ from $-8$.
+- $21$ :: The first number stays negative. ::: Made both numbers positive and added.
+~plan Change the subtraction into adding the opposite, then use the rule for different signs.
+>> $-13 + 8 = -5$ || Add the opposite of $-8$.
+~rule Subtracting a number | $a = -13$, $b = -8$
+~check Counting up from $-13$ by $8$ lands on $-5$.
+?? -13-(-8)==-5
+@@mcq 4 | Product
+Which expression has a negative value?
+* $(-2)(-3)(-4)$ :: Three negative factors.
+- $(-5)(-6)$ :: An even number of negative factors. ::: Thought any negative factor makes a negative product.
+- $-18 \div (-3)$ :: Matching signs give a positive quotient. ::: Kept a negative sign when dividing two negatives.
+- $(-7)^2$ :: A square is positive. ::: Read the square as keeping the sign of the base.
+~plan Count the negative factors in each choice. Only an odd count gives a negative value.
+>> $(-2)(-3)(-4) = -24$ || Multiply in order to confirm the sign.
+~rule Sign of a product | three negative factors
+~check The other three values are $30$, $6$ and $49$.
+?? (-2)*(-3)*(-4)==-24
+@@frq 1 | On-level | Below and above
+The elevations of four places are: a lake $-35$ m, a hill $28$ m, a cave $-41$ m and a village $6$ m.
+
+(a) [2] Order the places from lowest to highest.
+~plan Lower means further left on a number line, so the larger negative size comes first.
+>> $-41 < -35 < 6 < 28$ || Compare the negative elevations first. || M1
+>> Cave, lake, village, hill || Name the places in that order. || A1
+~skip rule: this orders four integers
+~check The two places below sea level come before the two above it.
+= Cave, lake, village, hill
+(b) [2] Which place is closest to sea level, and which is furthest from it?
+~plan Closest and furthest are about distance, so drop the signs.
+>> $|-35| = 35,\; |28| = 28,\; |-41| = 41,\; |6| = 6$ || Find each distance from $0$. || M1
+~rule Absolute value | the four elevations
+>> Closest the village, furthest the cave || Compare the four distances. || A1
+~check The hill is higher than the village but further from sea level.
+= Village closest, cave furthest
+?? abs(-41)>abs(-35)>abs(28)>abs(6)
+@@frq 2 | On-level | Bank account
+An account holds $\$45$. Then these happen in order: a withdrawal of $\$60$, a deposit of $\$25$ and a withdrawal of $\$18$.
+
+(a) [3] Find the balance after all three.
+~plan Money in is positive and money out is negative, so the balance is one sum of signed numbers.
+>> $45 + (-60) + 25 + (-18)$ || Write each transaction as an integer. || M1
+>> $70 + (-78)$ || Group the deposits and the withdrawals. || M1
+~rule Adding with the same sign | $45$ with $25$, and $-60$ with $-18$
+>> $-\$8$ || Combine the two totals. || A1
+~rule Adding with different signs | sizes $78$ and $70$
+~check Step by step: $-15$, then $10$, then $-8$.
+= $-\$8$
+?? 45-60+25-18==-8
+(b) [1] What deposit brings the balance to $0$?
+~plan Zero needs the opposite of the balance.
+>> $\$8$ || Choose the opposite of $-8$. || A1
+~rule Opposites | $a = -8$
+~check The deposit exactly fills the $\$8$ shortfall.
+= $\$8$
+@@frq 3 | On-level | Submarine
+A submarine is at $-189$ m. It rises to $-62$ m.
+
+(a) [2] How far did it rise?
+~plan The change is the new position minus the old one.
+>> $-62 - (-189)$ || Subtract the starting elevation from the new one. || M1
+~rule Change | new $-62$, old $-189$
+>> $127$ m || Add $189$ to $-62$. || A1
+~check Rising $127$ m from $-189$ m passes $-100$ m and stops at $-62$ m.
+= $127$ m
+?? -62-(-189)==127
+(b) [2] It then dives $148$ m. Find its new elevation.
+~plan A dive is taken away from the current elevation.
+>> $-62 - 148$ || Take the dive from the elevation. || M1
+>> $-210$ m || Add the two negative amounts. || A1
+~rule Subtracting a number | $a = -62$, $b = 148$
+~check The new position is deeper than the first one by $21$ m.
+= $-210$ m
+?? -62-148==-210
+@@frq 4 | On-level | Cooling
+A freezer starts at $14^\circ$C. Its temperature changes by $-4^\circ$C each hour.
+
+(a) [2] Find the temperature after $6$ hours.
+~plan Six equal changes make one product, added to the starting temperature.
+>> $14 + 6 \times (-4)$ || Add six hourly changes to the start. || M1
+~rule Signs in a product | one factor negative
+>> $-10^\circ$C || Add $14$ and $-24$. || A1
+~check Counting down in fours: $10, 6, 2, -2, -6, -10$.
+= $-10^\circ$C
+?? 14+6*(-4)==-10
+(b) [2] After how many hours from the start is it $-18^\circ$C?
+~plan Find the total change needed, then see how many hourly changes make it.
+>> $-18 - 14 = -32$ || Find the total change. || M1
+~rule Change | new $-18$, old $14$
+>> $-32 \div (-4) = 8$ hours || Divide by the change each hour. || A1
+~rule Signs in a quotient | both negative
+~check Eight hours of cooling is a drop of $32$ degrees from $14$.
+= $8$ hours
+?? 14+8*(-4)==-18
+@@frq 1,2,3 | Multistage | A week of temperatures
+The noon temperatures, in $^\circ$C, on five days are $-7,\; 3,\; -2,\; -9,\; 5$.
+
+(a) [2] Find the range.
+~plan Pick the greatest and least values first, then find the gap.
+>> $5 - (-9)$ || Subtract the lowest from the highest. || M1
+~rule Subtracting a number | $a = 5$, $b = -9$
+>> $14^\circ$C || Add $9$ to $5$. || A1
+~check Nine degrees up to zero and five more.
+= $14^\circ$C
+(b) [3] Find the mean temperature.
+~plan The mean shares the total equally among the five days.
+>> $-7 + 3 + (-2) + (-9) + 5 = -10$ || Add the five temperatures. || M1
+~rule Adding with different signs | negatives total $-18$, positives $8$
+>> $\dfrac{-10}{5}$ || Divide the total by the number of days. || M1
+~rule Mean | five values
+>> $-2^\circ$C || Work out the quotient. || A1
+~rule Signs in a quotient | signs differ
+~check Differences from $-2$ are $-5, 5, 0, -7, 7$, which cancel.
+= $-2^\circ$C
+?? (-7+3-2-9+5)/5==-2
+(c) [2] On the sixth day the temperature makes the six-day mean equal to $-1^\circ$C. Find it.
+~plan A mean fixes the total: six days with mean $-1$.
+>> $6 \times (-1) = -6$ || Find the total needed for six days. || M1
+~rule Signs in a product | one factor negative
+>> $-6 - (-10) = 4^\circ$C || Take away the total of the first five days. || A1
+~rule Subtracting a number | $a = -6$, $b = -10$
+~check $-10 + 4 = -6$, and $-6 \div 6 = -1$.
+= $4^\circ$C
+?? (-10+4)/6==-1
+@@frq 2,3,4 | Multistage | A quiz game
+In a quiz each right answer scores $5$ points, each wrong answer scores $-3$ points and a blank scores $0$.
+
+(a) [2] Nara has $7$ right, $4$ wrong and $1$ blank. Find Nara's score.
+~plan Multiply each kind of answer by its points and add the parts.
+>> $7 \times 5 + 4 \times (-3)$ || Multiply each count by its points. || M1
+~rule Signs in a product | one factor negative
+>> $23$ || Add $35$ and $-12$. || A1
+~rule Adding with different signs | sizes $35$ and $12$
+~check $35$ points won and $12$ lost.
+= $23$
+?? 7*5+4*(-3)==23
+(b) [3] Ben has $3$ right answers and no blanks, and his score is $-9$. How many wrong answers does he have?
+~plan Take the points from right answers out of the score. What is left comes only from wrong answers.
+>> $3 \times 5 = 15$ || Find the points from right answers. || M1
+>> $-9 - 15 = -24$ || Subtract them from the score. || M1
+~rule Subtracting a number | $a = -9$, $b = 15$
+>> $-24 \div (-3) = 8$ || Divide by the points for one wrong answer. || A1
+~rule Signs in a quotient | both negative
+~check Fifteen points won against $24$ lost leaves a shortfall of $9$.
+= $8$
+?? 3*5+8*(-3)==-9

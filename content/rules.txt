@@ -486,3 +486,13 @@ Dividing complex numbers | $\dfrac{a + bi}{c + di} = \dfrac{(a + bi)(c - di)}{c^
 Dividing in polar form | divide the lengths and subtract the angles | Multiplying complex numbers multiplies their lengths and adds their angles, so dividing undoes both.
 Difference quotient | $\dfrac{f(x + h) - f(x)}{h}$ with $h \ne 0$ | It is the slope of the line through two points of the graph that are $h$ apart.
 Concentration | the fraction of salt $= \dfrac{\text{mass of salt}}{\text{total mass}}$ | A fraction of a mixture compares one part with everything in it.
+
+# Grades 6 and 7: integers
+Absolute value | $|a|$ is the distance of $a$ from $0$ on a number line | A distance is never negative, so $-6$ and $6$ both give $6$.
+Adding with the same sign | add the two sizes and keep the sign | Two moves in the same direction on a number line add up.
+Adding with different signs | subtract the smaller size from the larger, and keep the sign of the larger | The two moves go opposite ways, so part of the longer one is undone.
+Opposites | $a + (-a) = 0$ | Moving $a$ steps one way and then $a$ steps back ends where you began.
+Subtracting a number | $a - b = a + (-b)$ | Taking away $b$ lands in the same place as adding its opposite: $5 - 8$ and $5 + (-8)$ are both $-3$.
+Signs in a product | same signs give a positive product, different signs a negative one | $3 \times (-4)$ is three moves of $-4$, and turning the sign of a factor turns the product.
+Signs in a quotient | same signs give a positive quotient, different signs a negative one | Division undoes multiplication, so the signs follow the same pattern.
+Change | $\text{change} = \text{new} - \text{old}$ | The change is what must be added to the old value to reach the new one.

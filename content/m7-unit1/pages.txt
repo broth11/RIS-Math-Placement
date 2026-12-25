@@ -1,0 +1,405 @@
+@@page 1 | Integers and absolute value | Integers with absolute value | | Integers | NC
+Compare integers and find how far a number is from zero.
+@@mcq Definition
+What is $|-9|$?
+* $9$ :: $-9$ is nine steps from $0$.
+- $-9$ :: A distance cannot be negative. ::: Kept the sign, as if the bars did nothing.
+- $0$ :: That is the point the distance is measured from. ::: Gave the starting point of the distance.
+- $\dfrac19$ :: The bars do not turn a number upside down. ::: Mixed up absolute value with a reciprocal.
+~plan The bars ask how far $-9$ is from $0$, whichever side it is on.
+>> [[geo -11 4 -1.6 2.4 | seg -10,0 3,0 | dot -9,0 | dot 0,0 | tag -9,0 s -9 | tag 0,0 s 0 | dim -9,0.6 0,0.6 9]] || Count the steps from $0$.
+>> $|-9| = 9$ || Read the distance.
+~rule Absolute value | $a = -9$
+~check Nine steps to the right of $-9$ lands on $0$.
+?? abs(-9)==9
+@@mcq Ordering
+Which list is in order from least to greatest?
+* $-8,\; -3,\; 0,\; 2$ :: Further left on the number line means smaller.
+- $-3,\; -8,\; 0,\; 2$ :: $-8$ is below $-3$. ::: Ordered the negative numbers by size, ignoring the sign.
+- $0,\; 2,\; -3,\; -8$ :: Negative numbers are less than $0$. ::: Put zero and the positives first.
+- $2,\; 0,\; -3,\; -8$ :: That is greatest to least. ::: Read the order in the wrong direction.
+~plan Think of the four numbers on a number line and read them from left to right.
+>> $-8 < -3 < 0 < 2$ || Place the numbers from left to right.
+~skip rule: this reads a number line
+~check Each step along the list moves to the right: $5$, then $3$, then $2$ units.
+?? -8<-3<0<2
+@@mcq Common mistake
+Which statement is true?
+* $|-7| > |4|$ :: The distances are $7$ and $4$.
+- $-7 > 4$ :: A negative number is below a positive one. ::: Compared the sizes and ignored the signs.
+- $|-7| < 0$ :: A distance is never negative. ::: Thought the absolute value keeps the minus sign.
+- $|4| = -4$ :: $4$ is four steps from $0$. ::: Thought the bars always change the sign.
+~plan Work out every absolute value first, then compare ordinary numbers.
+>> $|-7| = 7$ and $|4| = 4$ || Find both distances from $0$.
+~rule Absolute value | $a = -7$, then $a = 4$
+>> $7 > 4$ || Compare the two distances.
+~check Without the bars the order turns round, since $-7 < 4$.
+?? abs(-7)>abs(4)
+@@frq Basic | Order and measure
+(a) [2] Order these numbers from least to greatest: $5,\; -6,\; 1,\; -2$.
+~plan The negative numbers come first, and the one furthest from zero is the smallest of them.
+>> $-6 < -2$ || Compare the two negative numbers first. || M1
+>> $-6,\; -2,\; 1,\; 5$ || Add the positive numbers after them. || A1
+~skip rule: this reads a number line
+~check On a thermometer, $-6$ is the coldest and $5$ the warmest.
+= $-6,\; -2,\; 1,\; 5$
+?? sorted([5,-6,1,-2])==[-6,-2,1,5]
+(b) [2] Which of the four numbers is closest to $0$? Which is furthest from $0$?
+~plan Closeness to zero is measured by absolute value, so the signs do not matter here.
+>> $|5| = 5,\; |-6| = 6,\; |1| = 1,\; |-2| = 2$ || Find each distance from $0$. || M1
+~rule Absolute value | each of the four numbers in turn
+>> Closest $1$, furthest $-6$ || Pick the smallest and largest distance. || A1
+~check The furthest number here is also the smallest number, because it lies far to the left.
+= Closest $1$, furthest $-6$
+(c) [1] Write the opposite of $-6$.
+~plan The opposite sits the same distance from zero on the other side.
+>> $6$ || Change the sign. || A1
+~skip rule: this is the meaning of opposite
+~check Adding the two gives $-6 + 6 = 0$.
+= $6$
+@@frq On-level | Fish below the surface
+A red fish is $12$ feet below sea level. A blue fish is $7$ feet below sea level. A bird is $9$ feet above sea level.
+
+(a) [2] Write each position as an integer.
+~plan Sea level is zero, so below it is negative and above it is positive.
+>> Red $-12$, blue $-7$ || Use a negative sign for each position below sea level. || M1
+>> Bird $+9$ || Use a positive number above sea level. || A1
+~skip rule: this turns words into signs
+~check Both fish have the same sign, and the bird has the other.
+= Red $-12$, blue $-7$, bird $9$
+(b) [1] Which fish is higher?
+~plan Higher means greater, not further from the surface.
+>> Blue, because $-7 > -12$ || Compare the two integers. || A1
+~skip rule: this compares two numbers
+~check The blue fish has $5$ fewer feet of water above it.
+= The blue fish
+(c) [2] Which of the three animals is furthest from sea level? Explain.
+~plan Distance from sea level ignores direction, so compare absolute values.
+>> $|-12| = 12,\; |-7| = 7,\; |9| = 9$ || Find each distance from $0$. || M1
+~rule Absolute value | the three positions
+>> The red fish, since $12$ is the greatest distance || State the animal and the reason. || R1
+~check The bird is high up, yet $9$ feet is still less than $12$ feet.
+= The red fish
+@@frq Advanced | Two hidden numbers
+An integer $p$ has $|p| = 8$. An integer $q$ is $3$ units from $p$ on a number line.
+
+(a) [2] Write the two possible values of $p$.
+~plan Two points are the same distance from zero, one on each side.
+>> $p = 8$ || Count $8$ units to the right of $0$. || M1
+>> $p = -8$ || Count $8$ units to the left of $0$. || A1
+~skip rule: this counts along a number line
+~check Both values give $|p| = 8$.
+= $p = -8$ or $p = 8$
+(b) [3] Find the smallest possible value of $q$ and the largest possible value of $|q|$.
+~plan Each value of $p$ has a neighbor on both sides, so list all four places before choosing.
+>> [[geo auto 340 80 | seg -13,0 13,0 | dot 0,0 | dot -8,0 | dot 8,0 | tag 0,0 s 0 | tag -8,0 s -8 | tag 8,0 s 8 | tag -11,0 n -11 | tag -5,0 n -5 | tag 5,0 n 5 | tag 11,0 n 11 | dot -11,0 | dot -5,0 | dot 5,0 | dot 11,0]] || Step $3$ units each way from both values of $p$.
+>> $q = -11,\; -5,\; 5$ or $11$ || List the four possible positions. || M1
+>> Smallest $q$ is $-11$ || Take the position furthest left. || A1
+>> Largest $|q|$ is $11$ || Take the greatest distance from $0$. || A1
+~skip rule: these read the number line
+~check The picture is the same on both sides of $0$, so the furthest points are $11$ units away.
+= Smallest $q = -11$, largest $|q| = 11$
+@@page 2 | Adding integers | Adding integers | 1 | Integers | NC
+Add integers by their signs and sizes, and use zero pairs.
+@@mcq Same sign
+What is $-7 + (-5)$?
+* $-12$ :: Two moves to the left, $7$ and then $5$.
+- $12$ :: Both numbers are negative, so the sum is negative. ::: Added the sizes and lost the sign.
+- $-2$ :: The signs are the same, so the sizes add. ::: Subtracted the sizes, which is the rule for different signs.
+- $35$ :: This is a sum, not a product. ::: Multiplied the numbers.
+~plan Both numbers have the same sign, so the sizes add and the sign stays.
+>> $-7 + (-5) = -12$ || Add $7$ and $5$, and keep the negative sign.
+~rule Adding with the same sign | sizes $7$ and $5$, both negative
+~check A debt of $7$ baht and another of $5$ baht make a debt of $12$ baht.
+?? -7+(-5)==-12
+@@mcq Different signs
+What is $-11 + 4$?
+* $-7$ :: The negative part is larger by $7$.
+- $7$ :: The larger size is negative. ::: Subtracted correctly and dropped the sign of the larger number.
+- $-15$ :: The signs differ, so the sizes subtract. ::: Added the sizes as if both were negative.
+- $15$ :: The answer must lie between $-11$ and $0$. ::: Added the sizes and lost the sign.
+~plan The signs differ, so find how much larger one size is and give it that number's sign.
+>> $11 - 4 = 7$ || Subtract the smaller size from the larger.
+~rule Adding with different signs | sizes $11$ and $4$
+>> $-11 + 4 = -7$ || Give the result the sign of $-11$.
+~check Starting at $-11$ and moving $4$ right stops at $-7$.
+?? -11+4==-7
+@@mcq Zero pairs
+Which number makes this true: $-6 + \square = 0$?
+* $6$ :: A number and its opposite add to zero.
+- $-6$ :: That gives $-12$. ::: Repeated the number instead of taking its opposite.
+- $0$ :: That leaves $-6$. ::: Chose the number that changes nothing.
+- $\dfrac16$ :: The sum would be about $-5.8$. ::: Used the reciprocal, which belongs to multiplying.
+~plan A total of zero means the second number cancels the first one exactly.
+>> $-6 + 6 = 0$ || Add the opposite of $-6$.
+~rule Opposites | $a = -6$
+~check Six red counters and six yellow counters make six zero pairs.
+?? -6+6==0
+@@frq Basic | Three sums
+Find each sum.
+
+(a) [1] $-9 + (-4)$
+~plan The two signs match.
+>> $-13$ || Add the sizes and keep the negative sign. || A1
+~rule Adding with the same sign | sizes $9$ and $4$
+~check Thirteen steps to the left of $0$.
+= $-13$
+(b) [1] $15 + (-6)$
+~plan The signs differ and the positive number is larger.
+>> $9$ || Take $6$ from $15$ and keep the positive sign. || A1
+~rule Adding with different signs | sizes $15$ and $6$
+~check Adding $6$ back to $9$ gives $15$.
+= $9$
+(c) [2] $-8 + 13 + (-7)$
+~plan Three numbers can be added in any order, so group the two negatives together.
+>> $-8 + (-7) = -15$ || Add the two negative numbers first. || M1
+~rule Adding with the same sign | sizes $8$ and $7$
+>> $-15 + 13 = -2$ || Add the positive number. || A1
+~rule Adding with different signs | sizes $15$ and $13$
+~check Left to right also works: $-8 + 13 = 5$, then $5 - 7 = -2$.
+= $-2$
+?? -8+13+(-7)==-2
+@@frq On-level | A hiker's climb
+A hiker starts at an elevation of $-65$ meters. She climbs $40$ meters, then climbs another $52$ meters.
+
+(a) [2] Find her elevation after the first climb.
+~plan A climb is a positive change, added to where she starts.
+>> $-65 + 40$ || Add the climb to the starting elevation. || M1
+>> $-25$ m || Take $40$ from $65$ and keep the negative sign. || A1
+~rule Adding with different signs | sizes $65$ and $40$
+~check She is still $25$ m below sea level, which is less deep than before.
+= $-25$ m
+?? -65+40==-25
+(b) [2] Find her final elevation and say whether she is above or below sea level.
+~plan The second climb starts from the answer to part (a).
+>> $-25 + 52 = 27$ || Add the second climb. || M1
+~rule Adding with different signs | sizes $52$ and $25$
+>> $27$ m, above sea level || Read the sign of the result. || A1
+~check Both climbs together are $92$ m, and $-65 + 92 = 27$.
+= $27$ m, above sea level
+?? -65+40+52==27
+@@frq Advanced | A magic sum
+In this square every row, column and diagonal has the same sum.
+
+| $1$ | $a$ | $-1$ |
+|---|---|---|
+| $-2$ | $b$ | $2$ |
+| $c$ | $d$ | $-1$ |
+
+(a) [2] Find the magic sum, and then $a$.
+~plan One line of the square is already complete enough to fix the sum: look for three known numbers.
+>> $-1 + 2 + (-1) = 0$ || Add the third column, which is complete. || M1
+>> $1 + a + (-1) = 0$, so $a = 0$ || Make the top row add to the magic sum. || A1
+~rule Opposites | $1$ and $-1$
+~check The top row is then $1 + 0 - 1 = 0$.
+= Sum $0$, $a = 0$
+(b) [3] Find $b$, $c$ and $d$.
+~plan Use one line at a time, always choosing a line with only one unknown.
+>> $-2 + b + 2 = 0$, so $b = 0$ || Use the middle row. || M1
+>> $1 + (-2) + c = 0$, so $c = 1$ || Use the first column. || A1
+>> $1 + d + (-1) = 0$, so $d = 0$ || Use the bottom row. || A1
+~rule Opposites | pairs in each line
+~check The diagonal $-1 + b + c = -1 + 0 + 1 = 0$ as well.
+= $b = 0$, $c = 1$, $d = 0$
+?? -1+0+1==0 and 1+0-1==0
+@@page 3 | Subtracting integers | Subtracting integers | 2 | Integers | NC
+Turn a subtraction into adding the opposite.
+@@mcq Rewrite
+Which is equal to $4 - 9$?
+* $4 + (-9)$ :: Subtracting $9$ is adding $-9$.
+- $9 - 4$ :: The order of a subtraction matters. ::: Swapped the two numbers.
+- $-4 + 9$ :: That moves the sign to the wrong number. ::: Changed the sign of the first number.
+- $4 + 9$ :: The sign of $9$ has to change. ::: Changed the operation and kept the number.
+~plan Rewrite the subtraction by changing two things: the operation and the sign of the second number.
+>> $4 - 9 = 4 + (-9)$ || Add the opposite of $9$.
+~rule Subtracting a number | $a = 4$, $b = 9$
+~check Both sides are $-5$.
+?? 4-9==4+(-9)
+@@mcq Two negatives
+What is $-5 - (-12)$?
+* $7$ :: $-5 + 12 = 7$.
+- $-17$ :: Subtracting a negative adds. ::: Added $-12$ instead of its opposite.
+- $-7$ :: The larger size is now positive. ::: Gave the result the sign of the first number.
+- $17$ :: The first number is still negative. ::: Changed the signs of both numbers.
+~plan Taking away a negative number is the same as adding a positive one.
+>> $-5 - (-12) = -5 + 12$ || Add the opposite of $-12$.
+~rule Subtracting a number | $a = -5$, $b = -12$
+>> $7$ || Subtract the sizes and keep the sign of $12$.
+~rule Adding with different signs | sizes $12$ and $5$
+~check Check by adding back: $7 + (-12) = -5$.
+?? -5-(-12)==7
+@@mcq Meaning
+The temperature is $-3^\circ$C at night and $8^\circ$C at noon. Which expression gives the rise?
+* $8 - (-3)$ :: Later value minus earlier value.
+- $-3 - 8$ :: That gives a negative change. ::: Subtracted in the wrong order.
+- $8 - 3$ :: The night value is below zero. ::: Dropped the negative sign of the night temperature.
+- $-3 + 8$ :: That adds the two temperatures. ::: Found a sum instead of a difference.
+~plan A rise is a change: where it ends, minus where it started.
+>> Rise $= 8 - (-3)$ || Subtract the old temperature from the new one.
+~rule Change | new $8$, old $-3$
+~check It is $3$ degrees up to zero and $8$ more to noon, $11$ in all.
+?? 8-(-3)==11
+@@frq Basic | Three differences
+Find each difference.
+
+(a) [1] $6 - 14$
+~plan More is taken away than there is.
+>> $6 + (-14) = -8$ || Add the opposite of $14$. || A1
+~rule Subtracting a number | $a = 6$, $b = 14$
+~check Put the $14$ back: $-8$ rises by $14$ to reach $6$.
+= $-8$
+(b) [1] $-10 - 7$
+~plan Both moves go to the left.
+>> $-10 + (-7) = -17$ || Add the opposite of $7$. || A1
+~rule Subtracting a number | $a = -10$, $b = 7$
+~check Going $7$ to the right from $-17$ returns to $-10$.
+= $-17$
+(c) [2] $-4 - (-4) - 9$
+~plan Work from left to right, and notice that the first pair cancels.
+>> $-4 + 4 - 9$ || Rewrite the first subtraction as an addition. || M1
+~rule Subtracting a number | $a = -4$, $b = -4$
+>> $-9$ || Use the zero pair, then take away $9$. || A1
+~rule Opposites | $a = -4$
+~check A number minus itself is $0$, leaving $0 - 9$.
+= $-9$
+?? -4-(-4)-9==-9
+@@frq On-level | Desert temperatures
+The table shows the temperature in a desert at four times.
+
+| Time | 3 a.m. | 9 a.m. | 2 p.m. | 11 p.m. |
+|---|---|---|---|---|
+| Temperature ($^\circ$C) | $-6$ | $4$ | $13$ | $-2$ |
+
+(a) [2] Find the range of the temperatures.
+~plan The range is the gap between the highest and the lowest value.
+>> $13 - (-6)$ || Subtract the lowest temperature from the highest. || M1
+>> $19^\circ$C || Add the opposite of $-6$. || A1
+~rule Subtracting a number | $a = 13$, $b = -6$
+~check From $-6$ to $0$ is $6$ degrees and from $0$ to $13$ is $13$ degrees.
+= $19^\circ$C
+?? 13-(-6)==19
+(b) [2] Find the change in temperature from 2 p.m. to 11 p.m.
+~plan A change is the later reading minus the earlier one, so its sign shows the direction.
+>> $-2 - 13$ || Take the 2 p.m. reading from the 11 p.m. reading. || M1
+~rule Change | new $-2$, old $13$
+>> $-15^\circ$C || Add the two negative amounts. || A1
+~check A negative answer fits, because the desert cools after the afternoon.
+= $-15^\circ$C
+?? -2-13==-15
+@@frq Advanced | A diver and a bird
+A bird is $18$ m above sea level. A diver is $25$ m below the bird.
+
+(a) [2] Find the elevation of the diver.
+~plan Going down from the bird is a subtraction from its elevation.
+>> $18 - 25$ || Take the distance down from the bird's elevation. || M1
+>> $-7$ m || Add the opposite of $25$. || A1
+~rule Subtracting a number | $a = 18$, $b = 25$
+~check From $-7$ m up to $18$ m is $25$ m.
+= $-7$ m
+(b) [3] The diver goes down a further $15$ m, and the bird drops $11$ m. Find the new vertical distance between them.
+~plan Move each one separately, then take the lower elevation from the higher one.
+>> $-7 - 15 = -22$ and $18 - 11 = 7$ || Find both new elevations. || M1
+>> $7 - (-22)$ || Subtract the diver's elevation from the bird's. || M1
+~rule Subtracting a number | $a = 7$, $b = -22$
+>> $29$ m || Add $22$ to $7$. || A1
+~check The gap started at $25$ m, grew by $15$ m and shrank by $11$ m: $29$ m.
+= $29$ m
+?? 7-(-22)==29 and 25+15-11==29
+@@page 4 | Multiplying and dividing integers | Multiplying integers; dividing integers | 3 | Integers | NC
+Find the sign first, then multiply or divide the sizes.
+@@mcq Sign
+What is $(-6)(-7)$?
+* $42$ :: Two negative factors give a positive product.
+- $-42$ :: The signs match. ::: Kept a negative sign although both factors are negative.
+- $-13$ :: The brackets side by side mean multiply. ::: Added the two numbers.
+- $13$ :: This is a product. ::: Added the sizes and made the result positive.
+~plan Settle the sign first: the two factors have the same sign.
+>> $(-6)(-7) = 42$ || Multiply $6$ by $7$ and make the product positive.
+~rule Signs in a product | both factors negative
+~check $(-6)(7) = -42$, so changing one sign back turns the answer.
+?? (-6)*(-7)==42
+@@mcq Zero
+Which division has no answer?
+* $8 \div 0$ :: No number times $0$ gives $8$.
+- $0 \div 8$ :: This equals $0$. ::: Thought a zero anywhere makes a division impossible.
+- $-8 \div 8$ :: This equals $-1$. ::: Thought a negative number cannot be divided.
+- $-8 \div (-1)$ :: This equals $8$. ::: Thought two negatives cannot be divided.
+~plan A division asks for the number that multiplies back. Test each one that way.
+>> $0 \times \square = 8$ is impossible || Ask what would multiply by $0$ to give $8$.
+~skip rule: this uses the meaning of division
+~check $0 \div 8 = 0$ works, because $8 \times 0 = 0$.
+?? 8*0==0
+@@mcq Powers
+What is $(-2)^3$?
+* $-8$ :: $(-2)(-2)(-2) = 4 \times (-2)$.
+- $8$ :: There are three negative factors. ::: Treated an odd number of negatives as positive.
+- $-6$ :: A power is repeated multiplying. ::: Multiplied the base by the exponent.
+- $6$ :: A power is repeated multiplying. ::: Multiplied the sizes of base and exponent.
+~plan Write the power as repeated multiplication and count the negative factors.
+>> $(-2)(-2)(-2) = -8$ || Multiply two factors at a time.
+~rule Sign of a product | three negative factors
+~check The square $(-2)^2 = 4$ is positive, and one more factor of $-2$ flips it.
+?? (-2)**3==-8
+@@frq Basic | Products and quotients
+Find each value.
+
+(a) [1] $-9 \times 8$
+~plan The factors have different signs.
+>> $-72$ || Multiply $9$ by $8$ and make the product negative. || A1
+~rule Signs in a product | one factor negative
+~check It is eight debts of $9$.
+= $-72$
+(b) [1] $-56 \div (-7)$
+~plan The two numbers have the same sign.
+>> $8$ || Divide $56$ by $7$ and make the quotient positive. || A1
+~rule Signs in a quotient | both numbers negative
+~check Multiplying back, $8 \times (-7) = -56$.
+= $8$
+(c) [2] $(-3)(4)(-5)$
+~plan Multiply two factors at a time and fix the sign at each step.
+>> $(-3)(4) = -12$ || Multiply the first two factors. || M1
+~rule Signs in a product | signs differ
+>> $(-12)(-5) = 60$ || Multiply by the third factor. || A1
+~rule Signs in a product | signs match
+~check Two negative factors in all, so the result should be positive.
+= $60$
+?? (-3)*4*(-5)==60
+@@frq On-level | A falling balloon
+A weather balloon changes height by $-840$ m in $6$ minutes, at a steady rate.
+
+(a) [2] Find the change in height each minute.
+~plan A steady change is shared equally among the minutes.
+>> $\dfrac{-840}{6}$ || Divide the total change by the number of minutes. || M1
+>> $-140$ m each minute || Give the quotient a negative sign. || A1
+~rule Signs in a quotient | signs differ
+~check Six drops of $140$ m make $840$ m.
+= $-140$ m per minute
+?? -840/6==-140
+(b) [2] The balloon starts at $2000$ m. Find its height after $11$ minutes.
+~plan Multiply the rate by the time to get the total change, then add it to the start.
+>> $2000 + 11 \times (-140)$ || Add eleven minutes of change to the starting height. || M1
+~rule Signs in a product | one factor negative
+>> $2000 + (-1540) = 460$ m || Work out the product, then the sum. || A1
+~check From $460$ m, adding $1540$ m goes back to the start.
+= $460$ m
+?? 2000+11*(-140)==460
+@@frq Advanced | Order of operations
+(a) [3] Evaluate $\dfrac{(-4)^2 - 3(-8)}{-10}$.
+~plan The fraction bar groups the whole top, so finish the top before dividing.
+>> $(-4)^2 = 16$ and $3(-8) = -24$ || Work out the power and the product first. || M1
+~rule Order of operations | power and product before the subtraction
+>> $16 - (-24) = 40$ || Subtract on the top. || M1
+~rule Subtracting a number | $a = 16$, $b = -24$
+>> $\dfrac{40}{-10} = -4$ || Divide by the bottom. || A1
+~rule Signs in a quotient | signs differ
+~check Multiplying back, $-4 \times (-10) = 40$.
+= $-4$
+?? ((-4)**2-3*(-8))/(-10)==-4
+(b) [2] Two integers have a product of $-24$ and a sum of $2$. Find them.
+~plan A negative product means the signs differ, so list factor pairs of $24$ and give one a minus sign.
+>> $(-4)(6) = -24$ || Try the factor pairs of $24$ with one sign negative. || M1
+>> $-4 + 6 = 2$, so the integers are $-4$ and $6$ || Test the sum. || A1
+~rule Signs in a product | one factor negative
+~check The other choice, $4$ and $-6$, has a sum of $-2$.
+= $-4$ and $6$
+?? (-4)*6==-24 and -4+6==2

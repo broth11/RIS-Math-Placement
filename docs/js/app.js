@@ -6,7 +6,16 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', 
 /* ---------- courses: the class to enter, and the units its placement test expects ---------- */
 // "only" keeps the skills that one class needs from a unit that several classes share.
 // "borrowed" is a unit from another class's course, taken for one or two skills: it gets this number here and no unit set.
+// Grade 7 units (g) are shared by Math 7 Regular and Accelerated; these pages are taught in Regular only.
+const REGULAR_ONLY = {g3: [6], g6: [6, 7]};
+const G7 = [['g1', 'Integers'], ['g2', 'Rational Numbers'], ['g3', 'Expressions and Equations'], ['g4', 'Inequalities'], ['g5', 'Ratios and Proportions'],
+  ['g6', 'Percents'], ['g7', 'Angles and Scale Drawings'], ['g8', 'Circles and Area'], ['g9', 'Surface Area and Volume'], ['g10', 'Probability and Statistics']];
+const built = L => L.filter(([id]) => window.UNITS[id]).map(([id]) => id), coming = L => L.filter(([id]) => !window.UNITS[id]).map(([, title]) => title);
 const COURSES = {
+  'math-8-regular': {name: 'Math 8 Regular', based: 'Math 7 Regular', units: built(G7), first: built(G7).length + 1, later: coming(G7)},
+  // Units 11 to 16 cover the same skills as these Math 8 units, so they are used here under their own numbers.
+  'math-8-accelerated': {name: 'Math 8 Accelerated', based: 'Math 7 Accelerated', units: [...built(G7), 'e2', 'e3', 'e4', 'e7', 'e8', 'e10'],
+    renumber: {e2: 11, e3: 12, e4: 13, e7: 14, e8: 15, e10: 16}, only: (p, unit) => !REGULAR_ONLY[unit]?.includes(p.n), first: built(G7).length + 1, later: coming(G7)},
   'math-9-regular': {name: 'Math 9 Regular', based: 'Math 8 Regular', units: ['e1', 'e2', 'e3', 'e4', 'e5', 'e6', 'e7', 'e8', 'e9', 'e10'], first: 11, later: []},
   'math-9-accelerated': {name: 'Math 9 Accelerated', based: 'Math 8 Accelerated', units: ['f1', 'f2', 'f3', 'f4', 'f5', 'f6', 'f7', 'f8', 'f9', 'f10', 'f11'], first: 12, later: []},
   'math-10-regular': {name: 'Math 10 Regular', based: 'Math 9 Regular', units: ['r1', 'r2', 'r3', 'r4', 'r5', 'r6'], first: 7,
@@ -33,7 +42,7 @@ const AP = without(2, 3, 12).concat(19);
 const UNIT0 = {'math-10-accelerated': without(), 'ib-mai-sl': without(8), 'ib-mai-hl': without(), 'ib-maa-sl': without(), 'ib-maa-hl': without(),
   'ap-precalculus': AP, 'ap-calculus': AP, 'ap-statistics': [1, 4, 5, 6, 7, 13, 14, 20]};
 Object.keys(UNIT0).forEach(c => COURSES[c].units.unshift('z0'));
-const CLASSES = ['math-9-regular', 'math-9-accelerated', 'math-10-regular', 'math-10-accelerated', 'ap-precalculus',
+const CLASSES = ['math-8-regular', 'math-8-accelerated', 'math-9-regular', 'math-9-accelerated', 'math-10-regular', 'math-10-accelerated', 'ap-precalculus',
   'ap-calculus', 'ap-statistics', 'ib-mai-sl', 'ib-mai-hl', 'ib-maa-sl', 'ib-maa-hl'];
 
 const pagesIn = u => Object.fromEntries(u.pages.map(p => [p.n, p]));
@@ -44,7 +53,7 @@ function view(c, id) {
     const only = id === 'z0' ? p => UNIT0[c].includes(p.n) : COURSES[c].only || (() => true), u = window.UNITS[id], no = COURSES[c].borrowed?.[id];
     const pages = u.pages.filter(p => only(p, id)).map((p, i) => ({...p, no: i + 1})), has = new Set(pages.map(p => p.n));
     const keep = L => L.filter(q => q.pages.every(n => has.has(n)));
-    return {...u, pages, no: no || u.no, set: no ? [] : keep(u.set), setb: no ? undefined : u.setb && keep(u.setb), sp: 'set', key: COURSES[c].only ? `${id}@${c}` : id};
+    return {...u, pages, no: no || COURSES[c].renumber?.[id] || u.no, set: no ? [] : keep(u.set), setb: no ? undefined : u.setb && keep(u.setb), sp: 'set', key: COURSES[c].only ? `${id}@${c}` : id};
   })();
 }
 // The course and unit being shown, its pages by number, and its test length (one minute a mark).
