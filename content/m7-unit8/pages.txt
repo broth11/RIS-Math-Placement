@@ -1,0 +1,423 @@
+@@page 1 | Circles and circumference | Circumference of a circle | | Circles and area | C
+Find the distance round a circle, and work back from it. Use $3.14$ for $\pi$.
+@@mcq Circumference
+A circle has diameter $9$ cm. What is its circumference? Use $\pi \approx 3.14$.
+
+[[geo auto | circ 0,0 3 | dot 0,0 | seg -3,0 3,0 | side -3,0 3,0 9 cm]]
+
+* $28.26$ cm :: $3.14 \times 9 = 28.26$.
+- $14.13$ cm :: That is only half of the way round. ::: Used the radius once.
+- $56.52$ cm :: The diameter is already two radii. ::: Doubled the diameter.
+- $63.585$ cm :: That is the space inside. ::: Found the area.
+~plan The diameter is given, so multiply it by $\pi$.
+>> $3.14 \times 9 = 28.26$ cm || Multiply.
+~rule Circumference | $d = 9$
+~check The answer is a little more than three diameters.
+?? abs(3.14*9-28.26)<1e-9
+@@mcq From the radius
+The radius of a circle is $11$ m. Which is its circumference?
+
+[[geo auto | circ 0,0 3 | dot 0,0 | side 0,0 3,0 11 m]]
+
+* $69.08$ m :: $2 \times 3.14 \times 11 = 69.08$.
+- $34.54$ m :: Use the diameter, not the radius. ::: Multiplied $\pi$ by the radius only.
+- $379.94$ m :: That is the area. ::: Squared the radius.
+- $22$ m :: That is the diameter. ::: Forgot $\pi$.
+~plan Double the radius, then multiply by $\pi$.
+>> $2 \times 3.14 \times 11 = 69.08$ m || Work it out.
+~rule Circumference | $r = 11$
+~check The diameter is $22$ and three of those is about $66$.
+?? abs(2*3.14*11-69.08)<1e-9
+@@mcq Back to the diameter
+The circumference of a circle is $50.24$ cm. What is its diameter?
+
+[[geo auto | circ 0,0 3 | dot 0,0 | name 0,-1 C = 50.24 cm]]
+
+* $16$ cm :: $50.24 \div 3.14 = 16$.
+- $8$ cm :: That is the radius. ::: Halved the answer.
+- $25.12$ cm :: Divide by $\pi$, not by $2$. ::: Divided by two.
+- $157.75$ cm :: The diameter is shorter than the circumference. ::: Multiplied by $\pi$.
+~plan Undo the multiplication by $\pi$.
+>> $50.24 \div 3.14 = 16$ cm || Divide by $3.14$.
+~rule Circumference | $C = 50.24$
+~check $3.14 \times 16$ gives $50.24$.
+?? abs(50.24/3.14-16)<1e-9
+@@frq Basic | A bicycle wheel
+A wheel has diameter $60$ cm. Use $\pi \approx 3.14$.
+
+[[geo auto | circ 0,0 3 | dot 0,0 | seg -3,0 3,0 | side -3,0 3,0 60 cm]]
+
+(a) [2] Find the circumference of the wheel.
+~plan The distance once round is $\pi$ times the diameter.
+>> $3.14 \times 60$ || Put in the diameter. || M1
+>> $188.4$ cm || Multiply it out. || A1
+~rule Circumference | $d = 60$
+~check It is just over three diameters, which is $180$.
+= $188.4$ cm
+?? abs(3.14*60-188.4)<1e-9
+(b) [2] How far does it travel in $50$ turns? Give the distance in meters.
+~plan Each turn covers one circumference.
+>> $188.4 \times 50 = 9420$ cm || Multiply by the number of turns. || M1
+>> $94.2$ m || Change centimeters to meters. || A1
+~skip rule: this is repeated addition of one length
+~check $100$ turns would be $188.4$ m, twice this.
+= $94.2$ m
+?? abs(188.4*50/100-94.2)<1e-9
+@@frq On-level | A garden bed
+A round garden bed has circumference $37.68$ m.
+
+[[geo auto | circ 0,0 3 | dot 0,0 | name 0,-1 C = 37.68 m]]
+
+(a) [2] Find its radius.
+~plan Work backwards: divide by $2\pi$.
+>> $37.68 \div 3.14 = 12$ || Find the diameter first. || M1
+>> $12 \div 2 = 6$ m || Halve the diameter. || A1
+~rule Circumference | $C = 37.68$
+~check Running the formula forwards with $r = 6$ rebuilds the $37.68$ m edge.
+= $6$ m
+?? abs(37.68/3.14/2-6)<1e-9
+(b) [2] Edging costs $4$ dollars per meter. How much does it cost to edge the whole bed?
+~plan The edging runs once round, so it uses the circumference.
+>> $37.68 \times 4$ || Multiply length by price. || M1
+>> $150.72$ dollars || Work it out. || A1
+~skip rule: this is a price per meter
+~check About $38$ m at $4$ each is near $152$.
+= $150.72$ dollars
+?? abs(37.68*4-150.72)<1e-9
+@@frq Advanced | A big wheel
+A big wheel has radius $15$ m.
+
+[[geo auto | circ 0,0 3 | dot 0,0 | side 0,0 3,0 15 m]]
+
+(a) [2] How far does a seat travel in one full turn?
+~plan The seat moves round a circle of radius $15$ m.
+>> $2 \times 3.14 \times 15$ || Set up the circumference. || M1
+>> $94.2$ m || Work it out. || A1
+~rule Circumference | $r = 15$
+~check Six radii make $90$ m, and the circle is a bit longer.
+= $94.2$ m
+?? abs(2*3.14*15-94.2)<1e-9
+(b) [3] One turn takes $6$ minutes. Find the speed of the seat in meters per minute, then the distance it travels in $15$ minutes.
+~plan Speed is distance divided by time.
+>> $94.2 \div 6$ || Divide the distance by the time. || M1
+>> $15.7$ m per minute || State the speed. || A1
+>> $15.7 \times 15 = 235.5$ m || Multiply by the new time. || A1
+~skip rule: this is distance over time
+~check $15$ minutes is two and a half turns, and $2.5 \times 94.2 = 235.5$.
+= $15.7$ m per minute; $235.5$ m
+?? abs(94.2/6*15-235.5)<1e-9
+@@page 2 | Perimeters with curves | Perimeter of semicircles and composite shapes | 1 | Circles and area | C
+Add the straight edges to the curved parts of the outline.
+@@mcq Semicircle
+Find the perimeter of this semicircle of diameter $12$ cm.
+
+[[geo auto | poly -3,0 3,0 2.99,0.26 2.95,0.52 2.9,0.78 2.82,1.03 2.72,1.27 2.6,1.5 2.46,1.72 2.3,1.93 2.12,2.12 1.93,2.3 1.72,2.46 1.5,2.6 1.27,2.72 1.03,2.82 0.78,2.9 0.52,2.95 0.26,2.99 0,3 -0.26,2.99 -0.52,2.95 -0.78,2.9 -1.03,2.82 -1.27,2.72 -1.5,2.6 -1.72,2.46 -1.93,2.3 -2.12,2.12 -2.3,1.93 -2.46,1.72 -2.6,1.5 -2.72,1.27 -2.82,1.03 -2.9,0.78 -2.95,0.52 -2.99,0.26 | side 3,0 -3,0 12 cm | dot 0,0]]
+
+* $30.84$ cm :: The arc is $18.84$ and the straight edge is $12$.
+- $18.84$ cm :: That is only the curve. ::: Left out the straight edge.
+- $37.68$ cm :: That is the whole circle. ::: Used a full circle.
+- $49.68$ cm :: Only half the circle is there. ::: Added the diameter to a full circle.
+~plan The outline is half a circle and one straight edge.
+>> $\dfrac12 \times 3.14 \times 12 + 12 = 30.84$ cm || Add the arc and the diameter.
+~rule Perimeter of a composite shape | arc plus diameter
+~check The curve alone is a bit more than $1.5$ diameters.
+?? abs(0.5*3.14*12+12-30.84)<1e-9
+@@mcq Quarter circle
+A quarter circle has radius $8$ m. What is its perimeter?
+
+[[geo auto | poly 0,0 4,0 4,0.17 3.98,0.35 3.97,0.52 3.94,0.69 3.91,0.87 3.86,1.04 3.81,1.2 3.76,1.37 3.7,1.53 3.63,1.69 3.55,1.85 3.46,2 3.37,2.15 3.28,2.29 3.17,2.44 3.06,2.57 2.95,2.7 2.83,2.83 2.7,2.95 2.57,3.06 2.44,3.17 2.29,3.28 2.15,3.37 2,3.46 1.85,3.55 1.69,3.63 1.53,3.7 1.37,3.76 1.2,3.81 1.04,3.86 0.87,3.91 0.69,3.94 0.52,3.97 0.35,3.98 0.17,4 0,4 | side 4,0 0,0 8 m | rt 0,0 4,0 0,4]]
+
+* $28.56$ m :: The arc is $12.56$ and two radii add $16$.
+- $12.56$ m :: That is just the curve. ::: Forgot both straight edges.
+- $20.56$ m :: There are two straight edges. ::: Added one radius only.
+- $66.24$ m :: Only a quarter of the circle is there. ::: Used the whole circle.
+~plan A quarter circle has one curve and two radii.
+>> $\dfrac14 \times 2 \times 3.14 \times 8 + 16 = 28.56$ m || Add the three edges.
+~rule Perimeter of a composite shape | arc plus two radii
+~check The curve is about $12.6$, more than one radius and less than two.
+?? abs(0.25*2*3.14*8+16-28.56)<1e-9
+@@mcq Rectangle and half circle
+A shape is a rectangle $9$ cm by $4$ cm with a semicircle on one short end. Which is its perimeter?
+
+[[geo auto | poly 0,0 9,0 9.17,0.01 9.35,0.03 9.52,0.07 9.68,0.12 9.85,0.19 10,0.27 10.15,0.36 10.29,0.47 10.41,0.59 10.53,0.71 10.64,0.85 10.73,1 10.81,1.15 10.88,1.32 10.93,1.48 10.97,1.65 10.99,1.83 11,2 10.99,2.17 10.97,2.35 10.93,2.52 10.88,2.68 10.81,2.85 10.73,3 10.64,3.15 10.53,3.29 10.41,3.41 10.29,3.53 10.15,3.64 10,3.73 9.85,3.81 9.68,3.88 9.52,3.93 9.35,3.97 9.17,3.99 9,4 0,4 | side 9,0 0,0 9 cm | side 0,0 0,4 4 cm | dash 9,0 9,4]]
+
+* $28.28$ cm :: Three straight edges and a semicircle arc.
+- $32.28$ cm :: The joining side is inside the shape. ::: Counted the hidden edge.
+- $34.56$ cm :: Only half a circle sticks out. ::: Used a whole circle.
+- $26$ cm :: That is the rectangle alone. ::: Ignored the curve.
+~plan Trace the outside only.
+>> $9 + 9 + 4 + \dfrac12 \times 3.14 \times 4 = 28.28$ cm || Add the outside edges.
+~rule Perimeter of a composite shape | dashed edge left out
+~check The curve of $6.28$ replaces the $4$ cm side.
+?? abs(22+0.5*3.14*4-28.28)<1e-9
+@@frq Basic | A window frame
+A window is a semicircle of diameter $1.2$ m.
+
+[[geo auto | poly -3,0 3,0 2.99,0.26 2.95,0.52 2.9,0.78 2.82,1.03 2.72,1.27 2.6,1.5 2.46,1.72 2.3,1.93 2.12,2.12 1.93,2.3 1.72,2.46 1.5,2.6 1.27,2.72 1.03,2.82 0.78,2.9 0.52,2.95 0.26,2.99 0,3 -0.26,2.99 -0.52,2.95 -0.78,2.9 -1.03,2.82 -1.27,2.72 -1.5,2.6 -1.72,2.46 -1.93,2.3 -2.12,2.12 -2.3,1.93 -2.46,1.72 -2.6,1.5 -2.72,1.27 -2.82,1.03 -2.9,0.78 -2.95,0.52 -2.99,0.26 | side 3,0 -3,0 1.2 m | dot 0,0]]
+
+(a) [2] Find the length of the curved part.
+~plan The curve is half a circumference.
+>> $\dfrac12 \times 3.14 \times 1.2$ || Halve the circumference. || M1
+>> $1.884$ m || Multiply it out. || A1
+~rule Circumference | $d = 1.2$
+~check The curve is longer than the diameter.
+= $1.884$ m
+?? abs(0.5*3.14*1.2-1.884)<1e-9
+(b) [1] How much trim goes round the whole window?
+~plan Add the straight bottom.
+>> $1.884 + 1.2 = 3.084$ m || Add the diameter. || A1
+~rule Perimeter of a composite shape | arc plus diameter
+~check The trim is about two and a half diameters.
+= $3.084$ m
+?? abs(1.884+1.2-3.084)<1e-9
+@@frq On-level | A running track
+A track has two straight sides of $90$ m and a semicircle of diameter $40$ m at each end.
+
+[[geo auto | poly 9,0 9.17,0.01 9.35,0.03 9.52,0.07 9.68,0.12 9.85,0.19 10,0.27 10.15,0.36 10.29,0.47 10.41,0.59 10.53,0.71 10.64,0.85 10.73,1 10.81,1.15 10.88,1.32 10.93,1.48 10.97,1.65 10.99,1.83 11,2 10.99,2.17 10.97,2.35 10.93,2.52 10.88,2.68 10.81,2.85 10.73,3 10.64,3.15 10.53,3.29 10.41,3.41 10.29,3.53 10.15,3.64 10,3.73 9.85,3.81 9.68,3.88 9.52,3.93 9.35,3.97 9.17,3.99 9,4 0,4 -0.17,3.99 -0.35,3.97 -0.52,3.93 -0.68,3.88 -0.85,3.81 -1,3.73 -1.15,3.64 -1.29,3.53 -1.41,3.41 -1.53,3.29 -1.64,3.15 -1.73,3 -1.81,2.85 -1.88,2.68 -1.93,2.52 -1.97,2.35 -1.99,2.17 -2,2 -1.99,1.83 -1.97,1.65 -1.93,1.48 -1.88,1.32 -1.81,1.15 -1.73,1 -1.64,0.85 -1.53,0.71 -1.41,0.59 -1.29,0.47 -1.15,0.36 -1,0.27 -0.85,0.19 -0.68,0.12 -0.52,0.07 -0.35,0.03 -0.17,0.01 0,0 | side 9,0 0,0 90 m | seg 9,0 9,4 | side 9,4 9,0 40 m]]
+
+(a) [2] Find the length of one lap.
+~plan The two semicircles together make one full circle.
+>> $2 \times 90 + 3.14 \times 40$ || Add the straights to the circle. || M1
+>> $305.6$ m || Work it out. || A1
+~rule Perimeter of a composite shape | two straights and one circle
+~check The circle adds about $125$ to the $180$ of straight.
+= $305.6$ m
+?? abs(180+3.14*40-305.6)<1e-9
+(b) [2] A runner wants to run at least $1500$ m. How many whole laps are needed?
+~plan Divide the target by one lap and round up.
+>> $1500 \div 305.6 \approx 4.9$ || Divide the target by the lap. || M1
+>> $5$ laps || Round up to a whole lap. || A1
+~skip rule: this is a division with rounding
+~check Four laps give only $1222.4$ m.
+= $5$ laps
+?? 4*305.6<1500<=5*305.6
+@@frq Advanced | A notched shape
+A rectangle $14$ cm by $8$ cm has a semicircle of diameter $8$ cm cut from one short end.
+
+[[geo auto | poly 0,0 14,0 13.65,0.02 13.31,0.06 12.96,0.14 12.63,0.24 12.31,0.37 12,0.54 11.71,0.72 11.43,0.94 11.17,1.17 10.94,1.43 10.72,1.71 10.54,2 10.37,2.31 10.24,2.63 10.14,2.96 10.06,3.31 10.02,3.65 10,4 10.02,4.35 10.06,4.69 10.14,5.04 10.24,5.37 10.37,5.69 10.54,6 10.72,6.29 10.94,6.57 11.17,6.83 11.43,7.06 11.71,7.28 12,7.46 12.31,7.63 12.63,7.76 12.96,7.86 13.31,7.94 13.65,7.98 14,8 0,8 | side 14,0 0,0 14 cm | side 0,0 0,8 8 cm | dash 14,0 14,8]]
+
+(a) [3] Find the perimeter of the shape that is left.
+~plan The cut adds a curve and takes away one straight side.
+>> $14 + 14 + 8$ || Add the three straight edges. || M1
+>> $\dfrac12 \times 3.14 \times 8 = 12.56$ || Find the curved edge. || M1
+>> $36 + 12.56 = 48.56$ cm || Add them. || A1
+~rule Perimeter of a composite shape | dashed edge left out
+~check It is $4.56$ cm more than the rectangle's $44$ cm.
+= $48.56$ cm
+?? abs(14+14+8+12.56-48.56)<1e-9
+(b) [2] Explain why the perimeter is bigger than the rectangle's even though the area is smaller.
+~plan Compare the edge that was lost with the edge that was gained.
+>> The $8$ cm side is replaced by a curve of $12.56$ cm || Compare the two edges. || M1
+>> A curve between two points is longer than the straight line, while the cut removes area || Give the reason. || R1
+~skip rule: this is an explanation
+~check The difference $12.56 - 8$ is exactly the $4.56$ cm gain.
+= The curve is longer than the side it replaced.
+?? 12.56>8
+@@page 3 | Area of circles | Area of a circle | 1 | Circles and area | C
+Find the space inside a circle or part of a circle.
+@@mcq Area from the radius
+A circle has radius $6$ cm. What is its area?
+
+[[geo auto | circ 0,0 3 | dot 0,0 | side 0,0 3,0 6 cm]]
+
+* $113.04$ cm² :: $3.14 \times 6^2 = 113.04$.
+- $37.68$ cm² :: That is the circumference. ::: Used $2\pi r$.
+- $452.16$ cm² :: Square the radius, not the diameter. ::: Put $12$ in the formula.
+- $18.84$ cm² :: The radius must be squared. ::: Multiplied $\pi$ by the radius.
+~plan The radius is given, so square it first.
+>> $3.14 \times 36 = 113.04$ cm² || Multiply.
+~rule Area of a circle | $r = 6$
+~check It is a bit more than $3 \times 36 = 108$.
+?? abs(3.14*36-113.04)<1e-9
+@@mcq From the diameter
+The diameter of a circle is $18$ m. Find its area.
+
+[[geo auto | circ 0,0 3 | dot 0,0 | seg -3,0 3,0 | side -3,0 3,0 18 m]]
+
+* $254.34$ m² :: The radius is $9$ and $3.14 \times 81 = 254.34$.
+- $1017.36$ m² :: Halve the diameter first. ::: Squared the diameter.
+- $56.52$ m² :: That is the circumference. ::: Used the perimeter formula.
+- $127.17$ m² :: That is half a circle. ::: Took a semicircle.
+~plan Halve the diameter to get the radius.
+>> $3.14 \times 9^2 = 254.34$ m² || Square $9$ and multiply.
+~rule Area of a circle | $r = 9$
+~check The circle fits inside a square of area $324$ m².
+?? abs(3.14*81-254.34)<1e-9
+@@mcq Half a circle
+A semicircle has radius $10$ cm. What is its area?
+
+[[geo auto | poly -3,0 3,0 2.99,0.26 2.95,0.52 2.9,0.78 2.82,1.03 2.72,1.27 2.6,1.5 2.46,1.72 2.3,1.93 2.12,2.12 1.93,2.3 1.72,2.46 1.5,2.6 1.27,2.72 1.03,2.82 0.78,2.9 0.52,2.95 0.26,2.99 0,3 -0.26,2.99 -0.52,2.95 -0.78,2.9 -1.03,2.82 -1.27,2.72 -1.5,2.6 -1.72,2.46 -1.93,2.3 -2.12,2.12 -2.3,1.93 -2.46,1.72 -2.6,1.5 -2.72,1.27 -2.82,1.03 -2.9,0.78 -2.95,0.52 -2.99,0.26 | side 3,0 -3,0 radius 10 cm | dot 0,0]]
+
+* $157$ cm² :: Half of $314$.
+- $314$ cm² :: That is the whole circle. ::: Forgot to halve.
+- $31.4$ cm² :: That is a length. ::: Found the curved edge.
+- $78.5$ cm² :: That is a quarter circle. ::: Halved twice.
+~plan Find the circle, then halve it.
+>> $\dfrac12 \times 3.14 \times 100 = 157$ cm² || Halve the circle's area.
+~rule Area of a circle | half of $r = 10$
+~check A $20 \times 10$ rectangle round it has area $200$.
+?? 0.5*3.14*100==157
+@@frq Basic | A tray
+A round tray has radius $15$ cm.
+
+[[geo auto | circ 0,0 3 | dot 0,0 | side 0,0 3,0 15 cm]]
+
+(a) [2] Find the area of the tray.
+~plan Area needs the radius squared.
+>> $3.14 \times 15^2$ || Square the radius. || M1
+>> $706.5$ cm² || Multiply by $3.14$. || A1
+~rule Area of a circle | $r = 15$
+~check Rounding $3.14$ down to $3$ predicts about $675$ for the tray.
+= $706.5$ cm²
+?? abs(3.14*225-706.5)<1e-9
+(b) [1] Cloth costs $2$ dollars for each $100$ cm². About how much does cloth for the tray cost?
+~plan Count how many hundreds of square centimeters there are.
+>> About $14.13$ dollars || Divide by $100$, then double. || A1
+~skip rule: this is a unit price
+~check About $7$ hundreds at $2$ each is $14$.
+= About $14.13$ dollars
+?? abs(706.5/100*2-14.13)<1e-9
+@@frq On-level | Two pizza offers
+One offer is a single $16$ inch pizza. The other is two $10$ inch pizzas. The numbers are diameters.
+
+[[geo auto | circ 0,0 3 | dot 0,0 | seg -3,0 3,0 | side -3,0 3,0 16 in]]
+
+(a) [3] Which offer gives more pizza?
+~plan Compare areas, not diameters.
+>> $3.14 \times 8^2 = 200.96$ || Area of the large pizza. || M1
+>> $2 \times 3.14 \times 5^2 = 157$ || Area of the two small ones. || M1
+>> The single $16$ inch pizza || Choose the larger area. || A1
+~rule Area of a circle | $r = 8$ and $r = 5$
+~check Two squares of side $10$ total $200$, less than one of side $16$ at $256$.
+= One $16$ inch pizza
+?? 3.14*64>2*3.14*25
+(b) [1] By how many square inches?
+~plan Subtract the smaller area.
+>> $200.96 - 157 = 43.96$ || Subtract. || A1
+~skip rule: this is a difference
+~check Adding $43.96$ to $157$ returns $200.96$.
+= $43.96$ square inches
+?? abs(200.96-157-43.96)<1e-9
+@@frq Advanced | From area to circumference
+A circle has area $200.96$ m².
+
+[[geo auto | circ 0,0 3 | dot 0,0 | name 0,-1 A = 200.96 m²]]
+
+(a) [2] Find its radius.
+~plan Divide by $\pi$, then find the number that squares to it.
+>> $200.96 \div 3.14 = 64$ || Divide by $3.14$ to leave the radius squared. || M1
+>> $\sqrt{64} = 8$ m || Take the positive square root. || A1
+~rule Area of a circle | $A = 200.96$
+~check $3.14 \times 8 \times 8$ returns $200.96$.
+= $8$ m
+?? abs(200.96/3.14-64)<1e-9
+(b) [2] Find its circumference.
+~plan Use the radius just found.
+>> $2 \times 3.14 \times 8$ || Put in the radius. || M1
+>> $50.24$ m || Work it out. || A1
+~rule Circumference | $r = 8$
+~check The circumference is about six radii.
+= $50.24$ m
+?? abs(2*3.14*8-50.24)<1e-9
+@@page 4 | Composite areas | Area of composite shapes | 1 3 | Circles and area | C
+Split a shape into pieces you know, then add or take away.
+@@mcq Adding parts
+A shape is a rectangle $8$ m by $6$ m with a semicircle on one $6$ m end. What is its area?
+
+[[geo auto | poly 0,0 8,0 8.26,0.01 8.52,0.05 8.78,0.1 9.03,0.18 9.27,0.28 9.5,0.4 9.72,0.54 9.93,0.7 10.12,0.88 10.3,1.07 10.46,1.28 10.6,1.5 10.72,1.73 10.82,1.97 10.9,2.22 10.95,2.48 10.99,2.74 11,3 10.99,3.26 10.95,3.52 10.9,3.78 10.82,4.03 10.72,4.27 10.6,4.5 10.46,4.72 10.3,4.93 10.12,5.12 9.93,5.3 9.72,5.46 9.5,5.6 9.27,5.72 9.03,5.82 8.78,5.9 8.52,5.95 8.26,5.99 8,6 0,6 | side 8,0 0,0 8 m | side 0,0 0,6 6 m | dash 8,0 8,6]]
+
+* $62.13$ m² :: $48 + 14.13$.
+- $76.26$ m² :: Only half a circle sticks out. ::: Added a whole circle.
+- $48$ m² :: The curved part counts too. ::: Left the semicircle out.
+- $104.52$ m² :: The radius is $3$, not $6$. ::: Used the diameter as radius.
+~plan Add a rectangle and a half circle of radius $3$.
+>> $8 \times 6 + \dfrac12 \times 3.14 \times 3^2 = 62.13$ m² || Add the two areas.
+~rule Composite area | rectangle plus semicircle
+~check The half circle is smaller than the $6 \times 3$ box around it.
+?? abs(48+0.5*3.14*9-62.13)<1e-9
+@@mcq Taking away
+A circle of diameter $10$ cm is cut out of a square of side $10$ cm. What area is left?
+
+[[geo auto | poly 0,0 6,0 6,6 0,6 | circ 3,3 3 | dot 3,3 | side 6,0 0,0 10 cm]]
+
+* $21.5$ cm² :: $100 - 78.5$.
+- $78.5$ cm² :: That is the hole. ::: Found the circle only.
+- $68.6$ cm² :: Subtract an area, not a length. ::: Took away the circumference.
+- $178.5$ cm² :: The circle is removed, not added. ::: Added the two areas.
+~plan Subtract the circle from the square.
+>> $100 - 3.14 \times 5^2 = 21.5$ cm² || Take the hole from the square.
+~rule Composite area | square minus circle
+~check The corners are a small part of the square.
+?? abs(100-78.5-21.5)<1e-9
+@@mcq L shape
+A $9$ cm by $7$ cm rectangle has a $4$ cm by $3$ cm corner removed. What is the area?
+
+[[geo auto | poly 0,0 9,0 9,4 5,4 5,7 0,7 | side 9,0 0,0 9 cm | side 0,0 0,7 7 cm | side 5,4 9,4 4 cm | side 5,7 5,4 3 cm]]
+
+* $51$ cm² :: $63 - 12$.
+- $63$ cm² :: That is before the corner is cut. ::: Forgot the cut.
+- $75$ cm² :: The corner is removed. ::: Added the corner.
+- $12$ cm² :: That is the removed piece. ::: Found the wrong part.
+~plan Big rectangle minus the corner.
+>> $9 \times 7 - 4 \times 3 = 51$ cm² || Subtract the corner.
+~rule Composite area | rectangle minus corner
+~check Cutting it into two rectangles also gives $51$.
+?? 9*7-4*3==51 and 9*4+5*3==51
+@@frq Basic | A house shape
+A shape is a $6$ m by $4$ m rectangle with a triangle of height $2$ m on top.
+
+[[geo auto | poly 0,0 6,0 6,4 3,6 0,4 | side 6,0 0,0 6 m | side 0,0 0,4 4 m | seg 3,4 3,6 | side 3,4 3,6 2 m | dash 0,4 6,4]]
+
+(a) [3] Find the total area.
+~plan Add the rectangle and the triangle.
+>> $6 \times 4 = 24$ || Rectangle area. || M1
+>> $\dfrac12 \times 6 \times 2 = 6$ || Triangle area. || M1
+>> $30$ m² || Add them. || A1
+~rule Composite area | rectangle plus triangle
+~check The triangle is a quarter of the rectangle here.
+= $30$ m²
+?? 24+6==30
+@@frq On-level | A lawn and a pond
+A lawn $20$ m by $12$ m has a round pond of radius $3$ m in it.
+
+[[geo auto | poly 0,0 10,0 10,6 0,6 | circ 5,3 1.5 | dot 5,3 | side 5,3 6.5,3 3 m | side 10,0 0,0 20 m | side 0,0 0,6 12 m]]
+
+(a) [3] Find the area of grass.
+~plan Subtract the pond from the rectangle.
+>> $20 \times 12 = 240$ || Whole area. || M1
+>> $3.14 \times 3^2 = 28.26$ || Pond area. || M1
+>> $240 - 28.26 = 211.74$ m² || Subtract. || A1
+~rule Composite area | rectangle minus circle
+~check Adding the pond back gives the full $240$ m².
+= $211.74$ m²
+?? abs(240-28.26-211.74)<1e-9
+(b) [2] One bag of seed covers $25$ m². How many bags are needed?
+~plan Divide the area by the cover of one bag and round up.
+>> $211.74 \div 25 \approx 8.5$ || Divide by the cover per bag. || M1
+>> $9$ bags || Round up, since part bags are not sold. || A1
+~skip rule: this is a division with rounding
+~check Eight bags cover only $200$ m².
+= $9$ bags
+?? 8*25<211.74<=9*25
+@@frq Advanced | A path round a pool
+A round pool of radius $4$ m has a path $1$ m wide around it.
+
+[[geo auto | circ 0,0 4 | circ 0,0 2.5 | dot 0,0 | side 0,0 2.5,0 4 m | seg 0,0 0,4 | side 0,2.5 0,4 1 m]]
+
+(a) [3] Find the area of the path.
+~plan The path is a big circle minus the pool.
+>> $3.14 \times 5^2 = 78.5$ || Outer circle, radius $5$. || M1
+>> $3.14 \times 4^2 = 50.24$ || Pool circle. || M1
+>> $28.26$ m² || Subtract the pool. || A1
+~rule Composite area | outer circle minus inner circle
+~check Also $3.14 \times (25 - 16) = 28.26$.
+= $28.26$ m²
+?? abs(78.5-50.24-28.26)<1e-9
+(b) [2] Tiles cost $30$ dollars per square meter. Find the cost of tiling the path.
+~plan Multiply the area by the price.
+>> $28.26 \times 30$ || Set up the cost. || M1
+>> $847.80$ dollars || Work it out. || A1
+~skip rule: this is a price per square meter
+~check About $28$ at $30$ each is $840$.
+= $847.80$ dollars
+?? abs(28.26*30-847.8)<1e-9

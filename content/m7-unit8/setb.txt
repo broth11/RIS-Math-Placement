@@ -1,0 +1,182 @@
+@@mcq 1 | Radius
+A circular plate has circumference $94.2$ cm. What is its radius?
+
+[[geo auto | circ 0,0 3 | dot 0,0 | name 0,-1 C = 94.2 cm]]
+
+* $15$ cm :: $94.2 \div 3.14 = 30$, then halve.
+- $30$ cm :: That is the diameter. ::: Stopped at the diameter.
+- $47.1$ cm :: Divide by $\pi$ too. ::: Only halved.
+- $295.788$ cm :: A radius is shorter than the edge. ::: Multiplied by $\pi$.
+~plan Undo $\pi$, then halve.
+>> $94.2 \div 3.14 = 30$ and $30 \div 2 = 15$ || Divide twice.
+~rule Circumference | $C = 94.2$
+~check A radius of $15$ sends the plate's edge back to $94.2$ cm.
+?? abs(94.2/3.14/2-15)<1e-9
+@@mcq 2 | Quarter turn
+Find the perimeter of a quarter circle with radius $10$ cm.
+
+[[geo auto | poly 0,0 4,0 4,0.17 3.98,0.35 3.97,0.52 3.94,0.69 3.91,0.87 3.86,1.04 3.81,1.2 3.76,1.37 3.7,1.53 3.63,1.69 3.55,1.85 3.46,2 3.37,2.15 3.28,2.29 3.17,2.44 3.06,2.57 2.95,2.7 2.83,2.83 2.7,2.95 2.57,3.06 2.44,3.17 2.29,3.28 2.15,3.37 2,3.46 1.85,3.55 1.69,3.63 1.53,3.7 1.37,3.76 1.2,3.81 1.04,3.86 0.87,3.91 0.69,3.94 0.52,3.97 0.35,3.98 0.17,4 0,4 | side 4,0 0,0 10 cm | rt 0,0 4,0 0,4]]
+
+* $35.7$ cm :: $15.7$ of curve plus $20$ of straight edge.
+- $15.7$ cm :: Count the two radii. ::: Curve only.
+- $25.7$ cm :: There are two radii. ::: Added one radius.
+- $82.8$ cm :: Only a quarter of the circle is there. ::: Used the whole circle.
+~plan Curve plus two radii.
+>> $\dfrac14 \times 62.8 + 20 = 35.7$ cm || Add the edges.
+~rule Perimeter of a composite shape | arc plus two radii
+~check It is a little over three radii.
+?? abs(15.7+20-35.7)<1e-9
+@@mcq 3 | Half disc
+A semicircular table top has diameter $12$ m. What is its area?
+
+[[geo auto | poly -3,0 3,0 2.99,0.26 2.95,0.52 2.9,0.78 2.82,1.03 2.72,1.27 2.6,1.5 2.46,1.72 2.3,1.93 2.12,2.12 1.93,2.3 1.72,2.46 1.5,2.6 1.27,2.72 1.03,2.82 0.78,2.9 0.52,2.95 0.26,2.99 0,3 -0.26,2.99 -0.52,2.95 -0.78,2.9 -1.03,2.82 -1.27,2.72 -1.5,2.6 -1.72,2.46 -1.93,2.3 -2.12,2.12 -2.3,1.93 -2.46,1.72 -2.6,1.5 -2.72,1.27 -2.82,1.03 -2.9,0.78 -2.95,0.52 -2.99,0.26 | side 3,0 -3,0 12 m | dot 0,0]]
+
+* $56.52$ m² :: Half of $3.14 \times 36$.
+- $113.04$ m² :: That is a whole circle. ::: Forgot to halve.
+- $226.08$ m² :: The radius is $6$, not $12$. ::: Used the diameter as radius.
+- $18.84$ m² :: That is the curved edge. ::: Found a length.
+~plan Halve the diameter, then halve the circle.
+>> $\dfrac12 \times 3.14 \times 6^2 = 56.52$ m² || Work it out.
+~rule Area of a circle | half of $r = 6$
+~check A $12$ by $6$ rectangle of area $72$ holds it.
+?? abs(0.5*3.14*36-56.52)<1e-9
+@@mcq 4 | Ring
+A ring is a circle of radius $5$ cm with a circle of radius $3$ cm cut from the middle. What is its area?
+
+[[geo auto | circ 0,0 4 | circ 0,0 2.4 | dot 0,0 | side 0,0 2.4,0 3 cm | seg 0,0 0,4 | name 0.7,3 5 cm]]
+
+* $50.24$ cm² :: $78.5 - 28.26$.
+- $12.56$ cm² :: Subtract areas, not radii. ::: Used $\pi \times 2^2$.
+- $106.76$ cm² :: The hole is removed. ::: Added the areas.
+- $78.5$ cm² :: That is the whole disc. ::: Ignored the hole.
+~plan Big area minus small area.
+>> $3.14 \times 25 - 3.14 \times 9 = 50.24$ cm² || Subtract the hole.
+~rule Composite area | outer circle minus inner circle
+~check $3.14 \times 16 = 50.24$ as well.
+?? abs(3.14*25-3.14*9-50.24)<1e-9
+@@frq 1 | On-level | Measuring with a wheel
+A measuring wheel travels $31.4$ m in $20$ full turns.
+
+(a) [2] How far does it travel in one turn?
+~plan Share the distance between the turns.
+>> $31.4 \div 20$ || Divide by the turns. || M1
+>> $1.57$ m || Work it out. || A1
+~skip rule: this is sharing a length
+~check Twenty lots of $1.57$ make $31.4$.
+= $1.57$ m
+?? abs(31.4/20-1.57)<1e-9
+(b) [2] Find the diameter of the wheel.
+~plan One turn is one circumference.
+>> $d = 1.57 \div 3.14$ || Divide by $\pi$. || M1
+>> $0.5$ m || Work it out. || A1
+~rule Circumference | $C = 1.57$
+~check Half a meter times $3.14$ is $1.57$.
+= $0.5$ m
+?? abs(1.57/3.14-0.5)<1e-9
+@@frq 2 | On-level | Which needs more ribbon
+A round badge has diameter $10$ cm. A square badge has side $8$ cm. A ribbon goes round the edge of each.
+
+[[geo auto | circ 0,0 3 | dot 0,0 | seg -3,0 3,0 | side -3,0 3,0 10 cm | poly 5,-2.4 9.8,-2.4 9.8,2.4 5,2.4 | side 9.8,-2.4 5,-2.4 8 cm]]
+
+(a) [3] Which needs more ribbon, and how much more?
+~plan Find both distances round, then compare.
+>> $3.14 \times 10 = 31.4$ || Round the circle. || M1
+>> $4 \times 8 = 32$ || Round the square. || M1
+>> The square, by $0.6$ cm || Compare them. || A1
+~rule Circumference | $d = 10$
+~check The gap between the two ribbons is only a little over half a centimeter.
+= The square, by $0.6$ cm
+?? abs(32-31.4-0.6)<1e-9
+@@frq 3 | On-level | Sharing a cake
+A round cake has radius $10$ cm and is cut into $8$ equal slices.
+
+[[geo auto | circ 0,0 3 | dot 0,0 | seg 0,0 3,0 | seg 0,0 2.12,2.12 | seg 0,0 0,3 | seg 0,0 -2.12,2.12 | seg 0,0 -3,0 | seg 0,0 -2.12,-2.12 | seg 0,0 0,-3 | seg 0,0 2.12,-2.12 | side 0,0 3,0 10 cm]]
+
+(a) [2] Find the area of the top of the cake.
+~plan Use the radius squared.
+>> $3.14 \times 100$ || Square the radius. || M1
+>> $314$ cm² || Work it out. || A1
+~rule Area of a circle | $r = 10$
+~check It is a little over $3 \times 100$.
+= $314$ cm²
+?? 3.14*100==314
+(b) [1] Find the area of the top of one slice.
+~plan The slices are equal.
+>> $314 \div 8 = 39.25$ cm² || Share the area. || A1
+~skip rule: this is equal sharing
+~check Eight slices of $39.25$ rebuild $314$.
+= $39.25$ cm²
+?? abs(314/8-39.25)<1e-9
+@@frq 4 | On-level | Tiling a floor
+The floor of a room has the L shape shown.
+
+[[geo auto | poly 0,0 9,0 9,5 4,5 4,9 0,9 | side 9,0 0,0 9 m | side 0,0 0,9 9 m | side 4,5 9,5 5 m | side 4,9 4,5 4 m]]
+
+(a) [3] Find the floor area.
+~plan Split the shape into two rectangles.
+>> $9 \times 5 = 45$ || Bottom rectangle. || M1
+>> $4 \times 4 = 16$ || Top rectangle. || M1
+>> $61$ m² || Add them. || A1
+~rule Composite area | two rectangles
+~check A $9 \times 9$ square less the $5 \times 4$ gap also gives $61$.
+= $61$ m²
+?? 45+16==61 and 81-20==61
+(b) [2] Each tile covers $0.25$ m². How many tiles are needed?
+~plan Divide the area by the area of one tile.
+>> $61 \div 0.25$ || Divide by the tile area. || M1
+>> $244$ tiles || Work it out. || A1
+~skip rule: this is a division
+~check Four tiles cover each square meter, and $4 \times 61 = 244$.
+= $244$ tiles
+?? 61/0.25==244
+@@frq 1,3 | Multistage | Doubling a radius
+One circle has radius $3$ m and another has radius $6$ m.
+
+[[geo auto | circ 0,0 1.5 | dot 0,0 | side 0,0 1.5,0 3 m | circ 5,0 3 | dot 5,0 | side 5,0 8,0 6 m]]
+
+(a) [2] Find both circumferences.
+~plan Use $2\pi r$ twice.
+>> $2 \times 3.14 \times 3 = 18.84$ || Small circle. || M1
+>> $18.84$ m and $37.68$ m || Large circle. || A1
+~rule Circumference | $r = 3$ and $r = 6$
+~check The second is exactly twice the first.
+= $18.84$ m, $37.68$ m
+?? abs(2*3.14*6-37.68)<1e-9
+(b) [2] Find both areas.
+~plan Square each radius.
+>> $3.14 \times 9 = 28.26$ || Small area. || M1
+>> $28.26$ m² and $113.04$ m² || Large area. || A1
+~rule Area of a circle | $r = 3$ and $r = 6$
+~check The radius $6$ gives $36$ squared units against $9$.
+= $28.26$ m², $113.04$ m²
+?? abs(3.14*36-113.04)<1e-9
+(c) [1] How many times as large is the second area?
+~plan Divide the areas.
+>> $113.04 \div 28.26 = 4$ || Divide the larger by the smaller. || A1
+~skip rule: this is a ratio of two areas
+~check Doubling a length multiplies an area by two twice.
+= $4$ times
+?? abs(113.04/28.26-4)<1e-9
+@@frq 2,4 | Multistage | An arched window
+A window is a rectangle $1.2$ m wide and $1.5$ m tall with a semicircle on top.
+
+[[geo auto | poly 0,0 2.4,0 2.4,3 2.4,3.1 2.38,3.21 2.36,3.31 2.33,3.41 2.29,3.51 2.24,3.6 2.18,3.69 2.12,3.77 2.05,3.85 1.97,3.92 1.89,3.98 1.8,4.04 1.71,4.09 1.61,4.13 1.51,4.16 1.41,4.18 1.3,4.2 1.2,4.2 1.1,4.2 0.99,4.18 0.89,4.16 0.79,4.13 0.69,4.09 0.6,4.04 0.51,3.98 0.43,3.92 0.35,3.85 0.28,3.77 0.22,3.69 0.16,3.6 0.11,3.51 0.07,3.41 0.04,3.31 0.02,3.21 0,3.1 0,3 | side 2.4,0 0,0 1.2 m | side 0,0 0,3 1.5 m | dash 0,3 2.4,3]]
+
+(a) [3] Find the area of glass.
+~plan Add the rectangle and half a circle of radius $0.6$.
+>> $1.2 \times 1.5 = 1.8$ || Rectangle part. || M1
+>> $\dfrac12 \times 3.14 \times 0.6^2 = 0.5652$ || Semicircle part. || M1
+>> $2.3652$ m² || Add them. || A1
+~rule Composite area | rectangle plus semicircle
+~check The half circle is under a third of the rectangle.
+= $2.3652$ m²
+?? abs(1.8+0.5652-2.3652)<1e-9
+(b) [3] Find the length of the trim around the whole window.
+~plan Count the three straight sides and the arc.
+>> $1.5 + 1.5 + 1.2 = 4.2$ || Add the straight sides. || M1
+>> $\dfrac12 \times 3.14 \times 1.2 = 1.884$ || Find the arc. || M1
+>> $6.084$ m || Add them. || A1
+~rule Perimeter of a composite shape | dashed edge left out
+~check It is a bit under the $6.6$ m round a $2.1$ by $1.2$ rectangle.
+= $6.084$ m
+?? abs(4.2+1.884-6.084)<1e-9

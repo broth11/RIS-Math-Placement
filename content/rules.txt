@@ -511,3 +511,6 @@ Supplementary angles | two angles that add to $180^\circ$ | Together they fill a
 Triangle names | by sides: equilateral, isosceles, scalene; by angles: acute, right, obtuse | One name says how many sides match and the other says how large the biggest angle is.
 Quadrilateral names | parallelogram: two pairs of parallel sides; trapezoid: one pair; rhombus: four equal sides; rectangle: four right angles; square: both | Each name adds a condition, so one shape can carry several names.
 Scale | $\text{drawing} : \text{actual}$, the same factor for every length; areas change by the factor squared | A scale drawing keeps the shape, so every length is multiplied by one number, and an area uses two lengths.
+Circumference | $C = \pi d = 2\pi r$ | $\pi$ is the number of diameters that fit once round any circle.
+Perimeter of a composite shape | add only the edges on the outside | A line inside the shape is not part of its boundary.
+Composite area | area of the whole $=$ sum of the parts, with any cut-out taken away | Parts that do not overlap cover the shape once each.
