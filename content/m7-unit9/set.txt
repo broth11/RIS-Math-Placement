@@ -1,0 +1,204 @@
+@@mcq 1 | Volume
+A box measures $7$ cm by $4$ cm by $5$ cm. What is its volume?
+
+[[solid box 7 4 5 | w 7 cm | d 4 cm | h 5 cm]]
+
+* $140$ cm³ :: $7 \times 4 \times 5 = 140$.
+- $166$ cm³ :: That is the surface area. ::: Added face areas.
+- $16$ cm³ :: Multiply the edges. ::: Added the edges.
+- $28$ cm³ :: The height counts too. ::: Stopped early.
+~plan Multiply the three edges.
+>> $7 \times 4 \times 5 = 140$ cm³ || Multiply.
+~rule Box volume | $7$, $4$, $5$
+~check A layer of $28$ cubes repeated $5$ times.
+?? 7*4*5==140
+@@mcq 2 | Box faces
+Find the surface area of a box $5$ m by $2$ m by $3$ m.
+
+[[solid box 5 2 3 | w 5 m | d 2 m | h 3 m]]
+
+* $62$ m² :: $2 \times (10 + 15 + 6) = 62$.
+- $30$ m² :: That is the volume. ::: Multiplied the edges.
+- $31$ m² :: Faces come in pairs. ::: Counted each once.
+- $42$ m² :: Include every pair of faces. ::: Left one pair out.
+~plan Double one face of each size.
+>> $2 \times (5 \times 2 + 5 \times 3 + 2 \times 3) = 62$ m² || Add the three pairs.
+~rule Surface area of a prism | three pairs
+~check Opposite faces give areas of $20$, $30$ and $12$ square meters.
+?? 2*(10+15+6)==62
+@@mcq 3 | Pyramid faces
+A square pyramid has base side $4$ cm and slant height $7$ cm. Find the surface area.
+
+[[geo auto | poly 0,0 6,0 4.2,7.5 | plain 6,0 8.4,2.2 4.2,7.5 | dash 0,0 2.4,2.2 | dash 2.4,2.2 8.4,2.2 | dash 2.4,2.2 4.2,7.5 | seg 4.2,7.5 3,0 | rt 3,0 6,0 4.2,7.5 | side 6,0 0,0 4 cm | name 4.6,3 7 cm]]
+
+* $72$ cm² :: $16 + 56 = 72$.
+- $56$ cm² :: Add the base too. ::: Left out the base.
+- $128$ cm² :: A triangle is half of base times height. ::: Forgot the half.
+- $30$ cm² :: There are four triangles. ::: Counted one.
+~plan Base plus four triangles.
+>> $4^2 + 4 \times \dfrac12 \times 4 \times 7 = 72$ cm² || Add the faces.
+~rule Surface area of a pyramid | $4$ side, $7$ slant
+~check One side triangle is $14$ cm².
+?? 16+4*14==72
+@@mcq 4 | Pyramid space
+A pyramid has an $8$ m by $3$ m base and height $6$ m. What is its volume?
+
+[[geo auto | poly 0,0 8,0 4.9,5.67 | plain 8,0 9.8,1.35 4.9,5.67 | dash 0,0 1.8,1.35 | dash 1.8,1.35 9.8,1.35 | dash 1.8,1.35 4.9,5.67 | seg 4.9,5.67 4.9,0.68 | dot 4.9,0.68 | side 8,0 0,0 8 m | side 9.8,1.35 8,0 3 m | name 4.1,2.42 6 m]]
+
+* $48$ m³ :: $\dfrac13 \times 24 \times 6 = 48$.
+- $144$ m³ :: Take a third of the prism. ::: Gave the prism.
+- $72$ m³ :: Divide by $3$. ::: Divided by $2$.
+- $17$ m³ :: Multiply the lengths. ::: Added them.
+~plan A third of base area times height.
+>> $\dfrac13 \times 8 \times 3 \times 6 = 48$ m³ || Multiply and take a third.
+~rule Pyramid volume | $24$, $6$
+~check The matching prism holds $144$ m³, three times this.
+?? 24*6/3==48
+@@mcq 5 | Cylinder faces
+A closed cylinder has radius $5$ cm and height $2$ cm. Find its surface area.
+
+[[solid cyl 5 2 | r 5 cm | h 2 cm]]
+
+* $219.8$ cm² :: $157 + 62.8 = 219.8$.
+- $62.8$ cm² :: The two ends count. ::: Found the side only.
+- $157$ cm² :: The side counts too. ::: Found the ends only.
+- $141.3$ cm² :: There are two ends. ::: Added one circle.
+~plan Two circles plus the side.
+>> $2 \times 3.14 \times 25 + 2 \times 3.14 \times 5 \times 2 = 219.8$ cm² || Add the parts.
+~rule Cylinder surface area | $r = 5$, $h = 2$
+~check Another route: circumference $31.4$ times $7$ is $219.8$.
+?? abs(157+62.8-219.8)<1e-9
+@@frq 1 | On-level | A paddling pool
+A rectangular pool is $8$ m long, $5$ m wide and $1.5$ m deep.
+
+[[solid box 8 5 2 | w 8 m | d 5 m | h 1.5 m]]
+
+(a) [2] Find the volume of water that fills it.
+~plan Multiply the three lengths.
+>> $8 \times 5 \times 1.5$ || Set up the volume. || M1
+>> $60$ m³ || Work it out. || A1
+~rule Box volume | $8$, $5$, $1.5$
+~check $8 \times 5 = 40$ and one and a half layers give $60$.
+= $60$ m³
+?? 8*5*1.5==60
+(b) [2] Water flows in at $3$ m³ per hour. How long does it take to fill?
+~plan Divide volume by rate.
+>> $60 \div 3$ || Divide by the rate. || M1
+>> $20$ hours || Work it out. || A1
+~skip rule: this is a rate
+~check Twenty hours at $3$ m³ each is $60$.
+= $20$ hours
+?? 60/3==20
+@@frq 2 | On-level | A cereal box
+A cereal box is $20$ cm by $8$ cm by $30$ cm.
+
+[[solid box 10 4 15 | w 20 cm | d 8 cm | h 30 cm]]
+
+(a) [3] Find the area of card used, with no overlap.
+~plan Add the three different faces, then double.
+>> $20 \times 8 + 20 \times 30 + 8 \times 30 = 1000$ || One of each face. || M1
+>> $2 \times 1000$ || Double it. || M1
+>> $2000$ cm² || Work it out. || A1
+~rule Surface area of a prism | three pairs
+~check Front, side and top pairs are $1200$, $480$ and $320$ cm².
+= $2000$ cm²
+?? 2*(160+600+240)==2000
+@@frq 3 | On-level | A tent top
+The top of a tent is a square pyramid with base side $3$ m and slant height $2.5$ m. It has no floor.
+
+[[geo auto | poly 0,0 6,0 4.2,7.5 | plain 6,0 8.4,2.2 4.2,7.5 | dash 0,0 2.4,2.2 | dash 2.4,2.2 8.4,2.2 | dash 2.4,2.2 4.2,7.5 | seg 4.2,7.5 3,0 | rt 3,0 6,0 4.2,7.5 | side 6,0 0,0 3 m | name 4.6,3 2.5 m]]
+
+(a) [2] Find the area of fabric in the four faces.
+~plan Only the triangles use fabric.
+>> $4 \times \dfrac12 \times 3 \times 2.5$ || Four triangles. || M1
+>> $15$ m² || Work it out. || A1
+~rule Surface area of a pyramid | lateral faces only
+~check Each face is $3.75$ m².
+= $15$ m²
+?? 4*0.5*3*2.5==15
+(b) [2] An extra $10\%$ is bought for the seams. How much fabric is bought?
+~plan Find $10\%$ and add it.
+>> $0.10 \times 15 = 1.5$ || Find the extra. || M1
+>> $16.5$ m² || Add it on. || A1
+~rule Percent of change | increase of $10\%$
+~check $110\%$ of $15$ is $16.5$.
+= $16.5$ m²
+?? abs(15*1.1-16.5)<1e-9
+@@frq 4 | On-level | Glass pyramids
+A glass pyramid has a $5$ cm square base and height $12$ cm.
+
+[[solid pyr 9 10 | w 5 cm | h 12 cm]]
+
+(a) [2] Find its volume.
+~plan Take a third of base area times height.
+>> $\dfrac13 \times 25 \times 12$ || Set up the volume. || M1
+>> $100$ cm³ || Work it out. || A1
+~rule Pyramid volume | $25$, $12$
+~check Around the glass, a $25$ cm² by $12$ cm box holds $300$ cm³.
+= $100$ cm³
+?? 25*12/3==100
+(b) [1] How many such pyramids would hold the same volume as $1000$ cm³?
+~plan Divide by one volume.
+>> $10$ || Divide $1000$ by $100$. || A1
+~skip rule: this is a division
+~check Ten lots of $100$ make $1000$.
+= $10$
+?? 1000/100==10
+@@frq 5 | On-level | A soup can
+A soup can is a closed cylinder with radius $4$ cm and height $12$ cm.
+
+[[solid cyl 4 12 | r 4 cm | h 12 cm]]
+
+(a) [3] Find the area of metal.
+~plan Add the two lids and the curved side.
+>> $2 \times 3.14 \times 16 = 100.48$ || Area of the lids. || M1
+>> $2 \times 3.14 \times 4 \times 12 = 301.44$ || Area of the side. || M1
+>> $401.92$ cm² || Add them. || A1
+~rule Cylinder surface area | $r = 4$, $h = 12$
+~check Circumference $25.12$ times $16$ matches the total.
+= $401.92$ cm²
+?? abs(100.48+301.44-401.92)<1e-9
+@@frq 1,2 | Multistage | Volume and wrapping
+A parcel is a box $10$ cm by $4$ cm by $6$ cm.
+
+[[solid box 10 4 6 | w 10 cm | d 4 cm | h 6 cm]]
+
+(a) [2] Find its volume.
+~plan Multiply the edges.
+>> $10 \times 4 \times 6$ || Set up the volume. || M1
+>> $240$ cm³ || Work it out. || A1
+~rule Box volume | $10$, $4$, $6$
+~check A layer of $40$ cubes, six times.
+= $240$ cm³
+?? 10*4*6==240
+(b) [3] Find the smallest area of paper that covers it.
+~plan Add the three different faces and double.
+>> $40 + 60 + 24 = 124$ || One of each face. || M1
+>> $2 \times 124$ || Double it. || M1
+>> $248$ cm² || Work it out. || A1
+~rule Surface area of a prism | three pairs
+~check Doubling $40$, $60$ and $24$ and adding returns $248$.
+= $248$ cm²
+?? 2*(40+60+24)==248
+@@frq 3,4 | Multistage | One pyramid, two questions
+A square pyramid has base side $10$ cm, height $12$ cm and slant height $13$ cm.
+
+[[geo auto | poly 0,0 6,0 4.2,7.5 | plain 6,0 8.4,2.2 4.2,7.5 | dash 0,0 2.4,2.2 | dash 2.4,2.2 8.4,2.2 | dash 2.4,2.2 4.2,7.5 | seg 4.2,7.5 3,0 | rt 3,0 6,0 4.2,7.5 | side 6,0 0,0 10 cm | name 4.6,3 13 cm]]
+
+(a) [2] Find its volume.
+~plan Use the upright height, not the slant.
+>> $\dfrac13 \times 100 \times 12$ || Set up the volume. || M1
+>> $400$ cm³ || Work it out. || A1
+~rule Pyramid volume | $100$, $12$
+~check A prism on the same base would hold $1200$ cm³.
+= $400$ cm³
+?? 100*12/3==400
+(b) [3] Find its surface area.
+~plan Use the slant height for the triangles.
+>> $10^2 = 100$ || Area of the base. || M1
+>> $4 \times \dfrac12 \times 10 \times 13 = 260$ || Area of the sides. || M1
+>> $360$ cm² || Add them. || A1
+~rule Surface area of a pyramid | $10$ side, $13$ slant
+~check The sides are $4 \times 65$.
+= $360$ cm²
+?? 100+260==360

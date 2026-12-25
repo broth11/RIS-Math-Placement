@@ -1,0 +1,490 @@
+@@page 1 | Volume of prisms | Volume of rectangular and triangular prisms | | Surface area and volume | C
+A prism holds its base area, stacked through its length.
+@@mcq Box volume
+A box measures $8$ cm by $3$ cm by $5$ cm. What is its volume?
+
+[[solid box 8 3 5 | w 8 cm | d 3 cm | h 5 cm]]
+
+* $120$ cm³ :: $8 \times 3 \times 5 = 120$.
+- $16$ cm³ :: Volume multiplies the three lengths. ::: Added the edges.
+- $158$ cm³ :: That counts the faces, not the space. ::: Found the surface area.
+- $24$ cm³ :: The height matters too. ::: Stopped at the base area.
+~plan Multiply the three lengths.
+>> $8 \times 3 \times 5 = 120$ cm³ || Multiply.
+~rule Box volume | $8$, $3$, $5$
+~check One layer is $24$ unit cubes and there are $5$ layers.
+?? 8*3*5==120
+@@mcq Triangular prism
+The end of a prism is a right triangle with legs $6$ m and $4$ m. The prism is $10$ m long. What is its volume?
+
+[[geo auto | poly 0,0 6,0 0,4 | plain 6,0 10,2 4,6 0,4 | dash 0,0 4,2 | dash 4,2 10,2 | dash 4,2 4,6 | rt 0,0 6,0 0,4 | side 6,0 0,0 6 m | side 0,0 0,4 4 m | side 10,2 6,0 10 m]]
+
+* $120$ m³ :: The end area is $12$ and $12 \times 10 = 120$.
+- $240$ m³ :: A triangle is half of a rectangle. ::: Forgot the half.
+- $20$ m³ :: Volume multiplies, it does not add. ::: Added the lengths.
+- $60$ m³ :: Halve only once. ::: Halved twice.
+~plan Find the area of the triangle first, then multiply by the length.
+>> $\dfrac12 \times 6 \times 4 \times 10 = 120$ m³ || Multiply the end area by the length.
+~rule Prism volume | $B = 12$, $h = 10$
+~check A box with the same edges holds $240$, and this is half.
+?? 0.5*6*4*10==120
+@@mcq Find the height
+A prism has volume $150$ cm³ and base area $25$ cm². How tall is it?
+* $6$ cm :: $150 \div 25 = 6$.
+- $3750$ cm :: Undo the multiplication. ::: Multiplied.
+- $125$ cm :: Volume is not base plus height. ::: Subtracted.
+- $175$ cm :: The height is found by dividing. ::: Added.
+~plan Volume is base area times height, so divide.
+>> $150 \div 25 = 6$ cm || Divide by the base area.
+~rule Prism volume | $V = 150$, $B = 25$
+~check Stacking the $25$ cm² base six times rebuilds $150$ cm³.
+?? 150/25==6
+@@frq Basic | A fish tank
+A tank is $60$ cm long, $30$ cm wide and $40$ cm tall.
+
+[[solid box 6 3 4 | w 60 cm | d 30 cm | h 40 cm]]
+
+(a) [2] Find its volume.
+~plan Multiply length, width and height.
+>> $60 \times 30 \times 40$ || Set up the product. || M1
+>> $72\,000$ cm³ || Work it out. || A1
+~rule Box volume | $60$, $30$, $40$
+~check $18$ tens of hundreds, times $40$, is $72\,000$.
+= $72\,000$ cm³
+?? 60*30*40==72000
+(b) [1] One liter is $1000$ cm³. How many liters of water fill the tank?
+~plan Divide by $1000$.
+>> $72$ liters || Change units. || A1
+~skip rule: this is a change of unit
+~check $72$ lots of $1000$ cm³ rebuild the volume.
+= $72$ liters
+?? 72000/1000==72
+@@frq On-level | A tent
+A tent is a triangular prism. Its front is a triangle with base $2$ m and height $1.5$ m, and the tent is $3$ m long.
+
+[[geo auto | poly 0,0 2,0 0,1.5 | plain 2,0 4.4,1.2 2.4,2.7 0,1.5 | dash 0,0 2.4,1.2 | dash 2.4,1.2 4.4,1.2 | dash 2.4,1.2 2.4,2.7 | rt 0,0 2,0 0,1.5 | side 2,0 0,0 2 m | side 0,0 0,1.5 1.5 m | side 4.4,1.2 2,0 3 m]]
+
+(a) [2] Find the volume of the tent.
+~plan The front triangle is the base of the prism.
+>> $\dfrac12 \times 2 \times 1.5 \times 3$ || Area of the triangle times the length. || M1
+>> $4.5$ m³ || Work it out. || A1
+~rule Prism volume | $B = 1.5$, $h = 3$
+~check The box around the tent holds $9$ m³ and the tent is half.
+= $4.5$ m³
+?? 0.5*2*1.5*3==4.5
+(b) [2] Each person needs $2$ m³ of air. How many people can sleep in it?
+~plan Divide the volume by the space per person and round down.
+>> $4.5 \div 2 = 2.25$ || Divide by the space each. || M1
+>> $2$ people || Round down, since a third person does not fit. || A1
+~skip rule: this is a division with rounding
+~check Three people would need $6$ m³.
+= $2$ people
+?? 2*2<=4.5<3*2
+@@frq Advanced | Small cubes in a box
+A box is $12$ cm by $9$ cm by $8$ cm. Cubes of side $2$ cm are packed flat inside.
+
+[[solid box 12 9 8 | w 12 cm | d 9 cm | h 8 cm]]
+
+(a) [3] What is the greatest number of cubes that fit?
+~plan Count how many cubes fit along each edge, using whole cubes only.
+>> $12 \div 2 = 6$ and $8 \div 2 = 4$ || Cubes along two edges. || M1
+>> $9 \div 2 = 4.5$, so only $4$ || Round down along the third edge. || M1
+>> $6 \times 4 \times 4 = 96$ || Multiply. || A1
+~skip rule: this is counting whole cubes
+~check Along $9$ cm, four cubes use $8$ cm and leave $1$ cm spare.
+= $96$ cubes
+?? 6*4*4==96
+(b) [2] What fraction of the box is filled by the cubes?
+~plan Compare the volume of the cubes with the box.
+>> $96 \times 8 = 768$ cm³ || Volume of all the cubes. || M1
+>> $\dfrac{768}{864} = \dfrac89$ || Divide by the box volume. || A1
+~skip rule: this is part over whole
+~check The empty strip is $1$ cm of $9$ cm, which is one ninth.
+= $\dfrac89$
+?? abs(768/864-8/9)<1e-9
+@@page 2 | Surface area of prisms | Surface area of rectangular and triangular prisms | 1 | Surface area and volume | C
+Add the area of every face once.
+@@mcq Box surface
+Find the surface area of a box $4$ cm by $3$ cm by $2$ cm.
+
+[[solid box 4 3 2 | w 4 cm | d 3 cm | h 2 cm]]
+
+* $52$ cm² :: $2 \times (12 + 8 + 6) = 52$.
+- $24$ cm² :: That is the volume. ::: Multiplied the edges.
+- $26$ cm² :: Each face has a partner opposite. ::: Counted three faces.
+- $28$ cm² :: The top and bottom count. ::: Found the side faces only.
+~plan There are three pairs of equal faces.
+>> $2 \times (4 \times 3 + 4 \times 2 + 3 \times 2) = 52$ cm² || Double the three different faces.
+~rule Surface area of a prism | three pairs of faces
+~check The six faces are $12, 12, 8, 8, 6, 6$.
+?? 2*(12+8+6)==52
+@@mcq Cube
+A cube has edges of $7$ cm. What is its surface area?
+
+[[solid box 7 7 7 | w 7 cm | d 7 cm | h 7 cm]]
+
+* $294$ cm² :: Six faces of $49$.
+- $343$ cm² :: That is the volume. ::: Cubed the edge.
+- $49$ cm² :: A cube has more than one face. ::: Found one face.
+- $196$ cm² :: A cube has six faces. ::: Counted four faces.
+~plan All six faces are squares of the same size.
+>> $6 \times 7^2 = 294$ cm² || Multiply one face by $6$.
+~rule Surface area of a prism | six equal faces
+~check Each face holds $49$ unit squares.
+?? 6*49==294
+@@mcq Three-sided prism
+A prism has right-triangle ends with sides $3$, $4$ and $5$ cm. It is $10$ cm long. What is its surface area?
+
+[[geo auto | poly 0,0 4,0 0,3 | plain 4,0 8,2 4,5 0,3 | dash 0,0 4,2 | dash 4,2 8,2 | dash 4,2 4,5 | rt 0,0 4,0 0,3 | side 4,0 0,0 4 cm | side 0,0 0,3 3 cm | side 0,3 4,0 5 cm | side 8,2 4,0 10 cm]]
+
+* $132$ cm² :: Two ends of $6$ and three rectangles totalling $120$.
+- $60$ cm² :: That is the volume. ::: Found the volume.
+- $120$ cm² :: The two ends count too. ::: Added only the rectangles.
+- $126$ cm² :: There is an end at each side. ::: Counted one triangle.
+~plan Add two triangles and three rectangles.
+>> $2 \times 6 + (3 + 4 + 5) \times 10 = 132$ cm² || Add ends and sides.
+~rule Surface area of a prism | two triangles and three rectangles
+~check The rectangles are $30$, $40$ and $50$.
+?? 2*6+(3+4+5)*10==132
+@@frq Basic | A gift box
+A gift box is $10$ cm by $6$ cm by $5$ cm.
+
+[[solid box 10 6 5 | w 10 cm | d 6 cm | h 5 cm]]
+
+(a) [3] Find the area of paper needed to cover it with no overlap.
+~plan Find one face of each kind, then double.
+>> $10 \times 6 + 10 \times 5 + 6 \times 5 = 140$ || Add one of each face. || M1
+>> $2 \times 140$ || Double it. || M1
+>> $280$ cm² || Work it out. || A1
+~rule Surface area of a prism | three pairs of faces
+~check Listing all six, $60+60+50+50+30+30$, gives $280$.
+= $280$ cm²
+?? 2*(60+50+30)==280
+@@frq On-level | Painting a room
+A room is $5$ m long, $4$ m wide and $3$ m tall. The walls and ceiling are painted, but not the floor or a $2$ m² door.
+
+[[solid box 5 4 3 | w 5 m | d 4 m | h 3 m]]
+
+(a) [3] Find the painted area.
+~plan Add four walls and a ceiling, then take away the door.
+>> $2 \times (5 + 4) \times 3 = 54$ || Area of the four walls. || M1
+>> $54 + 5 \times 4 = 74$ || Add the ceiling. || M1
+>> $72$ m² || Take away the door. || A1
+~rule Composite area | walls and ceiling less a door
+~check Walls $15+15+12+12$ plus $20$ less $2$ is $72$.
+= $72$ m²
+?? 54+20-2==72
+(b) [1] One liter of paint covers $8$ m². How many liters are needed?
+~plan Divide the area by the cover.
+>> $9$ liters || Divide $72$ by $8$. || A1
+~skip rule: this is a division
+~check Nine liters cover $72$ m².
+= $9$ liters
+?? 72/8==9
+@@frq Advanced | A wooden wedge
+A prism has right-triangle ends with sides $9$, $12$ and $15$ cm. It is $7$ cm long.
+
+[[geo auto | poly 0,0 12,0 0,9 | plain 12,0 17,2.5 5,11.5 0,9 | dash 0,0 5,2.5 | dash 5,2.5 17,2.5 | dash 5,2.5 5,11.5 | rt 0,0 12,0 0,9 | side 12,0 0,0 12 cm | side 0,0 0,9 9 cm | side 0,9 12,0 15 cm | side 17,2.5 12,0 7 cm]]
+
+(a) [3] Find its surface area.
+~plan Two triangles and three rectangles make the faces.
+>> $2 \times \dfrac12 \times 9 \times 12 = 108$ || Area of the two ends. || M1
+>> $(9 + 12 + 15) \times 7 = 252$ || Area of the three rectangles. || M1
+>> $360$ cm² || Add them. || A1
+~rule Surface area of a prism | ends plus perimeter times length
+~check The rectangles are $63$, $84$ and $105$, total $252$.
+= $360$ cm²
+?? 108+252==360
+(b) [2] Varnish costs $2$ cents per cm². Find the cost in dollars.
+~plan Multiply, then change cents to dollars.
+>> $360 \times 2 = 720$ cents || Price for every square centimeter. || M1
+>> $7.20$ dollars || Divide by $100$. || A1
+~skip rule: this is a unit price
+~check About $7$ dollars for $350$ cm².
+= $7.20$ dollars
+?? 360*2/100==7.2
+@@page 3 | Surface area of pyramids | Surface area of a pyramid | 2 | Surface area and volume | C
+A pyramid has one base and triangles that meet at the top.
+@@mcq Square pyramid
+A square pyramid has base side $6$ cm and slant height $5$ cm. What is its surface area?
+
+[[geo auto | poly 0,0 6,0 4.2,7.5 | plain 6,0 8.4,2.2 4.2,7.5 | dash 0,0 2.4,2.2 | dash 2.4,2.2 8.4,2.2 | dash 2.4,2.2 4.2,7.5 | seg 4.2,7.5 3,0 | rt 3,0 6,0 4.2,7.5 | side 6,0 0,0 6 cm | name 4.6,3 5 cm]]
+
+* $96$ cm² :: $36 + 4 \times 15 = 96$.
+- $60$ cm² :: The base is a face too. ::: Left out the base.
+- $156$ cm² :: Each side face is a triangle. ::: Did not halve.
+- $51$ cm² :: There are four side faces. ::: Counted one triangle.
+~plan Add the square base and four triangles.
+>> $6^2 + 4 \times \dfrac12 \times 6 \times 5 = 96$ cm² || Add the faces.
+~rule Surface area of a pyramid | $6$ side, $5$ slant
+~check The four triangles total $60$, which plus $36$ is $96$.
+?? 36+4*0.5*6*5==96
+@@mcq Sides only
+The base of a square pyramid has side $10$ m and the slant height is $8$ m. What is the lateral area?
+
+[[geo auto | poly 0,0 6,0 4.2,7.5 | plain 6,0 8.4,2.2 4.2,7.5 | dash 0,0 2.4,2.2 | dash 2.4,2.2 8.4,2.2 | dash 2.4,2.2 4.2,7.5 | seg 4.2,7.5 3,0 | rt 3,0 6,0 4.2,7.5 | side 6,0 0,0 10 m | name 4.6,3 8 m]]
+
+* $160$ m² :: Four triangles of $40$.
+- $260$ m² :: Lateral area leaves out the base. ::: Added the base.
+- $320$ m² :: A triangle is half of base times height. ::: Forgot the half.
+- $80$ m² :: There are four faces. ::: Counted two.
+~plan Lateral means the sides only.
+>> $4 \times \dfrac12 \times 10 \times 8 = 160$ m² || Add the four triangles.
+~rule Surface area of a pyramid | triangles only
+~check Half of the perimeter $40$ times $8$ is $160$.
+?? 4*0.5*10*8==160
+@@mcq Counting faces
+A pyramid has a hexagon for its base. How many triangular faces does it have?
+* $6$ :: One triangle stands on each side of the base.
+- $7$ :: The base is not a triangle. ::: Counted the base.
+- $5$ :: A hexagon has six sides. ::: Miscounted the sides.
+- $8$ :: There are only six edges on the base. ::: Added two faces.
+~plan One triangle stands on each side of the base.
+>> A hexagon has $6$ sides, so $6$ triangles || Count the sides.
+~rule Surface area of a pyramid | one triangle per base side
+~check A square pyramid has $4$ for its $4$ sides.
+?? 6==6
+@@frq Basic | A paper pyramid
+A square pyramid has base side $8$ cm and slant height $9$ cm.
+
+[[geo auto | poly 0,0 6,0 4.2,7.5 | plain 6,0 8.4,2.2 4.2,7.5 | dash 0,0 2.4,2.2 | dash 2.4,2.2 8.4,2.2 | dash 2.4,2.2 4.2,7.5 | seg 4.2,7.5 3,0 | rt 3,0 6,0 4.2,7.5 | side 6,0 0,0 8 cm | name 4.6,3 9 cm]]
+
+(a) [3] Find its surface area.
+~plan Find the base, then the four triangles.
+>> $8^2 = 64$ || Area of the base. || M1
+>> $4 \times \dfrac12 \times 8 \times 9 = 144$ || Area of the sides. || M1
+>> $208$ cm² || Add them. || A1
+~rule Surface area of a pyramid | $8$ side, $9$ slant
+~check Each side face is $36$, and $64 + 4 \times 36 = 208$.
+= $208$ cm²
+?? 64+144==208
+@@frq On-level | A roof
+A roof is a square pyramid with base side $4$ m and slant height $3.5$ m. There is no floor to cover.
+
+[[geo auto | poly 0,0 6,0 4.2,7.5 | plain 6,0 8.4,2.2 4.2,7.5 | dash 0,0 2.4,2.2 | dash 2.4,2.2 8.4,2.2 | dash 2.4,2.2 4.2,7.5 | seg 4.2,7.5 3,0 | rt 3,0 6,0 4.2,7.5 | side 6,0 0,0 4 m | name 4.6,3 3.5 m]]
+
+(a) [2] Find the area of the roof.
+~plan Only the four triangles are covered.
+>> $4 \times \dfrac12 \times 4 \times 3.5$ || Set up the four triangles. || M1
+>> $28$ m² || Work it out. || A1
+~rule Surface area of a pyramid | lateral faces only
+~check Each triangle is $7$ m².
+= $28$ m²
+?? 4*0.5*4*3.5==28
+(b) [1] There are $12$ tiles on each square meter. How many tiles are needed?
+~plan Multiply the area by the tiles per meter.
+>> $336$ tiles || Multiply $28$ by $12$. || A1
+~skip rule: this is a rate
+~check $28 \times 12$ is $280 + 56$.
+= $336$ tiles
+?? 28*12==336
+@@frq Advanced | Working backwards
+A square pyramid has base side $6$ cm and total surface area $144$ cm².
+
+[[geo auto | poly 0,0 6,0 4.2,7.5 | plain 6,0 8.4,2.2 4.2,7.5 | dash 0,0 2.4,2.2 | dash 2.4,2.2 8.4,2.2 | dash 2.4,2.2 4.2,7.5 | seg 4.2,7.5 3,0 | rt 3,0 6,0 4.2,7.5 | side 6,0 0,0 6 cm | name 4.6,3 ?]]
+
+(a) [2] Find the total area of the four triangles.
+~plan Take the base away from the total.
+>> $144 - 36$ || Subtract the base area. || M1
+>> $108$ cm² || Work it out. || A1
+~rule Surface area of a pyramid | total less base
+~check Base $36$ plus sides $108$ restores the $144$ total.
+= $108$ cm²
+?? 144-36==108
+(b) [2] Find the slant height.
+~plan Each triangle has the same area, with base $6$.
+>> $108 \div 4 = 27$ || Area of one triangle. || M1
+>> $27 \div 3 = 9$ cm || Undo half of $6$ times the height. || A1
+~rule Area of a triangle | $27 = \dfrac12 \times 6 \times$ height
+~check Half of $6$ times $9$ is $27$.
+= $9$ cm
+?? 0.5*6*9==27
+@@page 4 | Volume of pyramids | Volume of a pyramid | 1 | Surface area and volume | C
+A pyramid holds a third of the prism around it.
+@@mcq Square base
+A pyramid has a square base of side $6$ cm and height $10$ cm. What is its volume?
+
+[[solid pyr 9 9 | w 6 cm | h 10 cm]]
+
+* $120$ cm³ :: $\dfrac13 \times 36 \times 10 = 120$.
+- $360$ cm³ :: That is the prism. ::: Forgot the third.
+- $180$ cm³ :: A pyramid takes a third, not a half. ::: Halved.
+- $20$ cm³ :: Square the side of the base. ::: Used one side.
+~plan Base area times height, then a third.
+>> $\dfrac13 \times 36 \times 10 = 120$ cm³ || Multiply and take a third.
+~rule Pyramid volume | $36$, $10$
+~check Three of these fill a prism of $360$.
+?? 36*10/3==120
+@@mcq Rectangle base
+A pyramid has a $9$ m by $4$ m rectangular base and height $5$ m. Find the volume.
+
+[[geo auto | poly 0,0 9,0 5.7,6.9 | plain 9,0 11.4,1.8 5.7,6.9 | dash 0,0 2.4,1.8 | dash 2.4,1.8 11.4,1.8 | dash 2.4,1.8 5.7,6.9 | seg 5.7,6.9 5.7,0.9 | dot 5.7,0.9 | side 9,0 0,0 9 m | side 11.4,1.8 9,0 4 m | name 4.9,3 5 m]]
+
+* $60$ m³ :: $\dfrac13 \times 36 \times 5 = 60$.
+- $180$ m³ :: Take a third of the prism. ::: Gave the prism volume.
+- $90$ m³ :: Divide by three. ::: Divided by two.
+- $18$ m³ :: Multiply the edges, do not add. ::: Added the lengths.
+~plan Find the base rectangle first.
+>> $\dfrac13 \times 9 \times 4 \times 5 = 60$ m³ || Multiply and divide by $3$.
+~rule Pyramid volume | $36$, $5$
+~check The matching prism holds $180$, three times as much.
+?? 9*4*5/3==60
+@@mcq Same base
+A prism and a pyramid have the same base and height. The prism holds $240$ cm³. What does the pyramid hold?
+* $80$ cm³ :: A third of $240$.
+- $720$ cm³ :: The pyramid is smaller. ::: Multiplied by $3$.
+- $120$ cm³ :: It is a third, not a half. ::: Halved.
+- $240$ cm³ :: The pointed shape holds less. ::: Thought they match.
+~plan A pyramid is a third of its prism.
+>> $240 \div 3 = 80$ cm³ || Divide by $3$.
+~rule Pyramid volume | a third of the prism
+~check Three pyramids of $80$ fill the prism.
+?? 240/3==80
+@@frq Basic | A paperweight
+A paperweight is a pyramid with a $9$ cm square base and height $8$ cm.
+
+[[solid pyr 9 8 | w 9 cm | h 8 cm]]
+
+(a) [2] Find its volume.
+~plan Use a third of base area times height.
+>> $\dfrac13 \times 81 \times 8$ || Set up the volume. || M1
+>> $216$ cm³ || Work it out. || A1
+~rule Pyramid volume | $81$, $8$
+~check One third of $81 \times 8 = 648$ is $216$.
+= $216$ cm³
+?? 81*8/3==216
+@@frq On-level | Sand into a box
+A sand pyramid has a $30$ cm square base and height $20$ cm.
+
+[[solid pyr 6 4 | w 30 cm | h 20 cm]]
+
+(a) [2] Find the volume of sand.
+~plan Use the pyramid formula.
+>> $\dfrac13 \times 900 \times 20$ || Set up the volume. || M1
+>> $6000$ cm³ || Work it out. || A1
+~rule Pyramid volume | $900$, $20$
+~check Three sand pyramids would fill an $18\,000$ cm³ box of the same base.
+= $6000$ cm³
+?? 900*20/3==6000
+(b) [2] The sand is poured flat into a box with a $40$ cm by $25$ cm base. How deep is it?
+~plan The sand keeps its volume, now as a box.
+>> $40 \times 25 = 1000$ || Find the base of the box. || M1
+>> $6000 \div 1000 = 6$ cm || Divide the volume by the base. || A1
+~rule Box volume | depth $=$ volume $\div$ base
+~check A layer $6$ cm deep on that base holds all $6000$ cm³ of sand.
+= $6$ cm
+?? 6000/(40*25)==6
+@@frq Advanced | A missing height
+A square pyramid has volume $400$ cm³ and base side $10$ cm.
+
+[[solid pyr 6 7 | w 10 cm | h ?]]
+
+(a) [3] Find its height.
+~plan Undo the third and the base area.
+>> $400 \times 3 = 1200$ || Undo the division by $3$. || M1
+>> $1200 \div 100$ || Divide by the base area. || M1
+>> $12$ cm || Work it out. || A1
+~rule Pyramid volume | $V = 400$, base $100$
+~check With height $12$ the matching prism holds $1200$, triple the pyramid.
+= $12$ cm
+?? 100*12/3==400
+(b) [1] The height is doubled and the base is unchanged. What is the new volume?
+~plan Volume grows in step with height.
+>> $800$ cm³ || Double the volume. || A1
+~skip rule: this is proportional reasoning
+~check Twice the old $400$ cm³ agrees with the formula.
+= $800$ cm³
+?? 100*24/3==800
+@@page 5 | Surface area of cylinders | Surface area of a cylinder | | Surface area and volume | C
+Two circles and one curved side that unrolls into a rectangle. Use $3.14$ for $\pi$.
+@@mcq Closed cylinder
+A cylinder has radius $3$ cm and height $5$ cm. What is its surface area? Use $\pi \approx 3.14$.
+
+[[solid cyl 3 5 | r 3 cm | h 5 cm]]
+
+* $150.72$ cm² :: Two ends of $28.26$ and a side of $94.2$.
+- $94.2$ cm² :: That is the curved side. ::: Left out both circles.
+- $141.3$ cm² :: That is the volume. ::: Found the volume.
+- $122.46$ cm² :: There is a circle at each end. ::: Added one circle.
+~plan Add two circles and the curved side.
+>> $2 \times 3.14 \times 9 + 2 \times 3.14 \times 3 \times 5 = 150.72$ cm² || Add the parts.
+~rule Cylinder surface area | $r = 3$, $h = 5$
+~check It is also $2 \times 3.14 \times 3 \times (3 + 5)$.
+?? abs(2*3.14*9+2*3.14*15-150.72)<1e-9
+@@mcq The label
+A can has radius $4$ cm and height $10$ cm. A label covers only the curved side. What is the area of the label?
+
+[[solid cyl 4 10 | r 4 cm | h 10 cm]]
+
+* $251.2$ cm² :: $2 \times 3.14 \times 4 \times 10 = 251.2$.
+- $351.68$ cm² :: The ends are not labelled. ::: Added the circles.
+- $125.6$ cm² :: Go all the way round with $2\pi$. ::: Used $\pi r h$.
+- $502.4$ cm² :: That is the volume. ::: Found the volume.
+~plan The label unrolls into a rectangle.
+>> $2 \times 3.14 \times 4 \times 10 = 251.2$ cm² || Circumference times height.
+~rule Circumference | times the height
+~check The circumference is $25.12$ cm and the height is $10$ cm.
+?? abs(2*3.14*4*10-251.2)<1e-9
+@@mcq From the diameter
+A cylinder has diameter $10$ m and height $4$ m. Find its surface area.
+
+[[solid cyl 5 4 | d 10 m | h 4 m]]
+
+* $282.6$ m² :: Radius $5$: $157 + 125.6$.
+- $879.2$ m² :: Use the radius, not the diameter. ::: Put $10$ in as the radius.
+- $125.6$ m² :: The ends count too. ::: Found the side only.
+- $204.1$ m² :: Both ends are circles. ::: Added one end.
+~plan Halve the diameter first.
+>> $2 \times 3.14 \times 25 + 3.14 \times 10 \times 4 = 282.6$ m² || Ends plus side.
+~rule Cylinder surface area | $r = 5$, $h = 4$
+~check Factoring as $2 \times 3.14 \times 5 \times 9$ gives the same area.
+?? abs(157+125.6-282.6)<1e-9
+@@frq Basic | A water tank
+A closed cylinder has radius $2$ m and height $7$ m.
+
+[[solid cyl 2 7 | r 2 m | h 7 m]]
+
+(a) [3] Find its surface area.
+~plan Find the ends and the side separately.
+>> $2 \times 3.14 \times 4 = 25.12$ || Area of the two ends. || M1
+>> $2 \times 3.14 \times 2 \times 7 = 87.92$ || Area of the side. || M1
+>> $113.04$ m² || Add them. || A1
+~rule Cylinder surface area | $r = 2$, $h = 7$
+~check The single product $12.56 \times 9$ reaches $113.04$ too.
+= $113.04$ m²
+?? abs(25.12+87.92-113.04)<1e-9
+@@frq On-level | An open drum
+A drum is open at the top. Its diameter is $40$ cm and its height is $50$ cm.
+
+[[solid cyl 2 5 | d 40 cm | h 50 cm]]
+
+(a) [3] Find the area of metal in the drum.
+~plan There is only one circle, the bottom.
+>> $3.14 \times 20^2 = 1256$ || Area of the bottom. || M1
+>> $3.14 \times 40 \times 50 = 6280$ || Area of the side. || M1
+>> $7536$ cm² || Add them. || A1
+~rule Cylinder surface area | one end only
+~check The side alone is five times the bottom.
+= $7536$ cm²
+?? abs(1256+6280-7536)<1e-9
+@@frq Advanced | A paint roller
+A road roller is a cylinder with diameter $0.6$ m and length $1.5$ m.
+
+[[solid cyl 1 5 | d 0.6 m | h 1.5 m]]
+
+(a) [2] What area does the roller cover in one turn?
+~plan One turn lays down the curved side.
+>> $3.14 \times 0.6 \times 1.5$ || Circumference times length. || M1
+>> $2.826$ m² || Work it out. || A1
+~rule Circumference | $d = 0.6$
+~check It is a bit under $3$ m².
+= $2.826$ m²
+?? abs(3.14*0.6*1.5-2.826)<1e-9
+(b) [2] How many full turns are needed to cover $56.52$ m²?
+~plan Divide the area by the area per turn.
+>> $56.52 \div 2.826$ || Divide by one turn. || M1
+>> $20$ turns || Work it out. || A1
+~skip rule: this is a division
+~check Twenty turns of $2.826$ make $56.52$.
+= $20$ turns
+?? abs(56.52/2.826-20)<1e-9

@@ -51,6 +51,7 @@ UNITS = {
     "g6": ("m7-unit6", 6, "Percents"),
     "g7": ("m7-unit7", 7, "Angles and Scale Drawings"),
     "g8": ("m7-unit8", 8, "Circles and Area"),
+    "g9": ("m7-unit9", 9, "Surface Area and Volume"),
     "t1": ("m10r-unit1", 1, "Polynomial Functions"),
     "t2": ("m10r-unit2", 2, "Rational Exponents and Radical Functions"),
     "t3": ("m10r-unit3", 3, "Rational Functions"),

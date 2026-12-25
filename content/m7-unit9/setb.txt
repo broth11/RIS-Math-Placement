@@ -1,0 +1,192 @@
+@@mcq 1 | Height
+A box has volume $180$ cm³ and a $9$ cm by $4$ cm base. How tall is it?
+* $5$ cm :: $180 \div 36 = 5$.
+- $36$ cm :: That is the base area. ::: Stopped early.
+- $20$ cm :: Divide by both base edges. ::: Divided by $9$ only.
+- $167$ cm :: Divide, do not subtract. ::: Subtracted.
+~plan Divide the volume by the base area.
+>> $180 \div (9 \times 4) = 5$ cm || Divide by $36$.
+~rule Box volume | $V = 180$
+~check Filling a $9$ by $4$ base to a height of $5$ gives $180$.
+?? 180/36==5
+@@mcq 2 | Edge
+A cube has surface area $150$ cm². How long is each edge?
+
+[[solid box 5 5 5 | w ? | d ? | h ?]]
+
+* $5$ cm :: Each face is $25$.
+- $25$ cm :: That is the area of one face. ::: Stopped at the face area.
+- $150$ cm :: Share the area among six faces. ::: Did not divide.
+- $30$ cm :: Divide by six, not five. ::: Divided by $5$.
+~plan Six equal squares share the area.
+>> $150 \div 6 = 25$, and $\sqrt{25} = 5$ cm || Find one face, then its side.
+~rule Surface area of a prism | six equal faces
+~check Six faces of side $5$ come to the stated $150$ cm².
+?? 6*25==150
+@@mcq 3 | Slant
+A square pyramid has base side $6$ m and lateral area $84$ m². What is its slant height?
+
+[[geo auto | poly 0,0 6,0 4.2,7.5 | plain 6,0 8.4,2.2 4.2,7.5 | dash 0,0 2.4,2.2 | dash 2.4,2.2 8.4,2.2 | dash 2.4,2.2 4.2,7.5 | seg 4.2,7.5 3,0 | rt 3,0 6,0 4.2,7.5 | side 6,0 0,0 6 m | name 4.6,3 ?]]
+
+* $7$ m :: Each triangle is $21$, and $21 = 3 \times 7$.
+- $14$ m :: Halve the base length. ::: Used $\dfrac12$ only once.
+- $3.5$ m :: A triangle uses half the base. ::: Forgot the half.
+- $21$ m :: That is one triangle's area. ::: Stopped early.
+~plan Find one triangle, then undo half of $6$ times the height.
+>> $84 \div 4 = 21$ and $21 \div 3 = 7$ m || Divide twice.
+~rule Surface area of a pyramid | lateral faces
+~check With slant $7$, the four triangles total $84$ m².
+?? 4*0.5*6*7==84
+@@mcq 4 | Pyramid height
+A pyramid has volume $50$ cm³ and base area $25$ cm². What is its height?
+* $6$ cm :: $3 \times 50 \div 25 = 6$.
+- $2$ cm :: Multiply by three first. ::: Skipped the third.
+- $12$ cm :: Undo the third, not a sixth. ::: Doubled.
+- $75$ cm :: Divide by the base area. ::: Added.
+~plan Undo the third, then the base.
+>> $50 \times 3 \div 25 = 6$ cm || Multiply by $3$ and divide.
+~rule Pyramid volume | $V = 50$
+~check A prism of the same size would hold $150$, three times $50$.
+?? 25*6/3==50
+@@mcq 5 | Missing height
+The curved side of a cylinder has area $188.4$ cm², and the radius is $3$ cm. Find the height.
+
+[[solid cyl 3 10 | r 3 cm | h ?]]
+
+* $10$ cm :: $188.4 \div 18.84 = 10$.
+- $20$ cm :: The circumference uses $2r$. ::: Used $\pi r$.
+- $62.8$ cm :: Divide by the circumference. ::: Divided by $3$ only.
+- $5$ cm :: Check the circumference. ::: Used the diameter twice.
+~plan The side is circumference times height.
+>> $188.4 \div (2 \times 3.14 \times 3) = 10$ cm || Divide by the circumference.
+~rule Circumference | $r = 3$
+~check A side of height $10$ unrolls to exactly $188.4$ cm².
+?? abs(188.4/(2*3.14*3)-10)<1e-9
+@@frq 1 | On-level | Chocolate boxes
+A chocolate box is a triangular prism. Its end is a triangle with base $4$ cm and height $3.5$ cm, and it is $20$ cm long.
+
+[[geo auto | poly 0,0 4,0 0,3.5 | plain 4,0 10,3 6,6.5 0,3.5 | dash 0,0 6,3 | dash 6,3 10,3 | dash 6,3 6,6.5 | rt 0,0 4,0 0,3.5 | side 4,0 0,0 4 cm | side 0,0 0,3.5 3.5 cm | side 10,3 4,0 20 cm]]
+
+(a) [2] Find its volume.
+~plan The triangle is the base of the prism.
+>> $\dfrac12 \times 4 \times 3.5 \times 20$ || End area times length. || M1
+>> $140$ cm³ || Work it out. || A1
+~rule Prism volume | $B = 7$, $h = 20$
+~check The box around it holds $280$ cm³.
+= $140$ cm³
+?? 0.5*4*3.5*20==140
+(b) [2] Six of these go in a carton of volume $1000$ cm³. How much space is left?
+~plan Take six volumes from the carton.
+>> $6 \times 140 = 840$ || Total for six boxes. || M1
+>> $160$ cm³ || Subtract from $1000$. || A1
+~skip rule: this is multiply then subtract
+~check Six boxes and the empty $160$ cm³ account for the whole carton.
+= $160$ cm³
+?? 1000-6*140==160
+@@frq 2 | On-level | A tray with no lid
+A tray is $30$ cm long, $20$ cm wide and $10$ cm tall, and has no lid.
+
+[[solid box 30 20 10 | w 30 cm | d 20 cm | h 10 cm]]
+
+(a) [3] Find the area of card used.
+~plan There is one bottom and two pairs of sides.
+>> $30 \times 20 = 600$ || Area of the bottom. || M1
+>> $2 \times (30 \times 10) + 2 \times (20 \times 10) = 1000$ || Area of the four sides. || M1
+>> $1600$ cm² || Add them. || A1
+~rule Surface area of a prism | no top face
+~check A closed box would need $600$ more, which is $2200$.
+= $1600$ cm²
+?? 600+1000==1600
+@@frq 3 | On-level | A candle
+A square pyramid candle has base side $10$ cm and total surface area $220$ cm².
+
+[[geo auto | poly 0,0 6,0 4.2,7.5 | plain 6,0 8.4,2.2 4.2,7.5 | dash 0,0 2.4,2.2 | dash 2.4,2.2 8.4,2.2 | dash 2.4,2.2 4.2,7.5 | seg 4.2,7.5 3,0 | rt 3,0 6,0 4.2,7.5 | side 6,0 0,0 10 cm | name 4.6,3 ?]]
+
+(a) [2] Find the area of the four triangular faces.
+~plan Remove the base from the total.
+>> $220 - 100$ || Subtract the base. || M1
+>> $120$ cm² || Work it out. || A1
+~rule Surface area of a pyramid | total less base
+~check Adding the square base back gives the candle's $220$ cm².
+= $120$ cm²
+?? 220-100==120
+(b) [2] Find the slant height.
+~plan Share between four triangles, then undo half of the base.
+>> $120 \div 4 = 30$ || One triangle. || M1
+>> $30 \div 5 = 6$ cm || Divide by half of $10$. || A1
+~rule Area of a triangle | $30 = \dfrac12 \times 10 \times$ height
+~check Half of $10$ times $6$ is $30$.
+= $6$ cm
+?? 0.5*10*6==30
+@@frq 4 | On-level | Which holds more
+A pyramid has an $8$ cm square base and height $9$ cm. A cube has edges of $6$ cm.
+
+[[solid pyr 8 9 | w 8 cm | h 9 cm | box 6 6 6 | w 6 cm]]
+
+(a) [3] Which has the greater volume, and by how much?
+~plan Work out both volumes, then compare.
+>> $\dfrac13 \times 64 \times 9 = 192$ || Volume of the pyramid. || M1
+>> $6^3 = 216$ || Volume of the cube. || M1
+>> The cube, by $24$ cm³ || Compare them. || A1
+~rule Pyramid volume | $64$, $9$
+~check The gap of $24$ cm³ is one ninth of the cube.
+= The cube, by $24$ cm³
+?? 6**3-64*9/3==24
+@@frq 5 | On-level | Two cans
+Can A has radius $3$ cm and height $8$ cm. Can B has radius $4$ cm and height $4$ cm. Both are closed.
+
+[[solid cyl 3 8 | r 3 cm | h 8 cm | cyl 4 4 | r 4 cm | h 4 cm]]
+
+(a) [3] Which uses more metal, and how much more?
+~plan Find both total surface areas.
+>> $2 \times 3.14 \times 3 \times (3 + 8) = 207.24$ || Surface of can A. || M1
+>> $2 \times 3.14 \times 4 \times (4 + 4) = 200.96$ || Surface of can B. || M1
+>> Can A, by $6.28$ cm² || Compare them. || A1
+~rule Cylinder surface area | both cans
+~check Both cans are near $200$ cm², so a small gap makes sense.
+= Can A, by $6.28$ cm²
+?? abs(207.24-200.96-6.28)<1e-9
+@@frq 1,2 | Multistage | An aquarium
+An aquarium is a glass box with no lid, $50$ cm by $20$ cm by $30$ cm.
+
+[[solid box 50 20 30 | w 50 cm | d 20 cm | h 30 cm]]
+
+(a) [2] How many liters of water fill it? One liter is $1000$ cm³.
+~plan Find the volume, then change the unit.
+>> $50 \times 20 \times 30 = 30\,000$ || Volume in cubic centimeters. || M1
+>> $30$ liters || Divide by $1000$. || A1
+~rule Box volume | $50$, $20$, $30$
+~check Thirty lots of $1000$ cm³ rebuild $30\,000$.
+= $30$ liters
+?? 50*20*30/1000==30
+(b) [3] Find the area of glass.
+~plan Count one base and four sides.
+>> $50 \times 20 = 1000$ || The base. || M1
+>> $2 \times (50 \times 30) + 2 \times (20 \times 30) = 4200$ || The four sides. || M1
+>> $5200$ cm² || Add them. || A1
+~rule Surface area of a prism | open top
+~check A lid would add another $1000$ cm².
+= $5200$ cm²
+?? 1000+4200==5200
+@@frq 3,4 | Multistage | A small pyramid
+A square pyramid has base side $6$ cm, height $4$ cm and slant height $5$ cm.
+
+[[geo auto | poly 0,0 6,0 4.2,7.5 | plain 6,0 8.4,2.2 4.2,7.5 | dash 0,0 2.4,2.2 | dash 2.4,2.2 8.4,2.2 | dash 2.4,2.2 4.2,7.5 | seg 4.2,7.5 3,0 | rt 3,0 6,0 4.2,7.5 | side 6,0 0,0 6 cm | name 4.6,3 5 cm]]
+
+(a) [2] Find its volume.
+~plan Use the upright height.
+>> $\dfrac13 \times 36 \times 4$ || Set up the volume. || M1
+>> $48$ cm³ || Work it out. || A1
+~rule Pyramid volume | $36$, $4$
+~check The box round this small pyramid holds $144$ cm³.
+= $48$ cm³
+?? 36*4/3==48
+(b) [3] Find its surface area.
+~plan Use the slant height on each triangle.
+>> $36$ || The base area. || M1
+>> $4 \times \dfrac12 \times 6 \times 5 = 60$ || The four sides. || M1
+>> $96$ cm² || Add them. || A1
+~rule Surface area of a pyramid | $6$ side, $5$ slant
+~check The sides are $4 \times 15$.
+= $96$ cm²
+?? 36+60==96
