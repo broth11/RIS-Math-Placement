@@ -1,0 +1,176 @@
+@@mcq 1 | Underground
+Which integer stands for $6$ floors below ground level?
+* $-6$ :: Below ground is negative.
+- $6$ :: Below is the negative direction. ::: Ignored direction.
+- $-0.6$ :: The size is six. ::: Misplaced the point.
+- $0$ :: The floor is not at ground level. ::: Chose ground.
+~plan Below means negative.
+>> $-6$ || Six steps down.
+~rule Order on a number line | below zero
+~check Six floors up would be positive.
+?? -6<0
+@@mcq 2 | True statement
+Which statement is true?
+* $-1.4 < -1.3$ :: $-1.4$ is further left.
+- $-1.4 > -1.3$ :: With negatives, the order reverses. ::: Compared as positives.
+- $-1.3 < -2$ :: $-2$ is further left. ::: Looked at digits.
+- $-1.4 = -1.3$ :: They differ by a tenth. ::: Matched them.
+~plan Place the numbers on a number line.
+>> $-1.4$ is left of $-1.3$ || Compare positions.
+~rule Order on a number line | $-1.4$ and $-1.3$
+~check A tenth colder than minus one point three.
+?? -1.4<-1.3
+@@mcq 3 | Distance
+What is $|-18|$?
+* $18$ :: Eighteen from zero.
+- $-18$ :: Distances are not negative. ::: Kept the sign.
+- $81$ :: The bars keep the digits. ::: Swapped digits.
+- $0$ :: That is zero's distance. ::: Misread the bars.
+~plan Distance from zero.
+>> $18$ || Count from zero.
+~rule Absolute value | $|-18|$
+~check The same distance as positive eighteen.
+?? abs(-18)==18
+@@mcq 4 | Quadrant
+In which quadrant is $(5, -2)$?
+* IV :: Right and down.
+- I :: The $y$-value is negative. ::: Ignored a sign.
+- II :: That is left and up. ::: Swapped the signs.
+- III :: The $x$-value is positive. ::: Changed a sign.
+~plan Positive across and negative up points to one corner.
+>> $(+,-)$ is IV || Match the signs.
+~rule Quadrants | $(+,-)$
+~check Five right of the origin and two below.
+?? 5>0>-2
+@@mcq 5 | Image
+Reflect $(-7, -4)$ in the $x$-axis.
+* $(-7, 4)$ :: Flip the $y$ sign.
+- $(7, -4)$ :: That is the $y$-axis. ::: Changed $x$.
+- $(7, 4)$ :: Change one value. ::: Changed both.
+- $(-4, -7)$ :: The values do not swap. ::: Swapped.
+~plan Flip $y$ only.
+>> $(-7, 4)$ || Across the $x$-axis.
+~rule Reflecting a point | $x$-axis
+~check Four above mirrors four below.
+?? -(-4)==4
+@@frq 1 | On-level | Temperatures
+At midnight it is $-8$ degrees and at noon it is $3$ degrees.
+(a) [1] Which time is warmer?
+~plan Compare the two numbers.
+>> Noon || $3$ is to the right of $-8$. || A1
+~rule Order on a number line | $3 > -8$
+~check Above zero is warmer than below.
+= noon
+?? 3>-8
+(b) [2] How many degrees warmer is it at noon?
+~plan Count from $-8$ up to $3$ through zero.
+>> $8 + 3$ || To zero, then up. || M1
+>> $11$ degrees || Add. || A1
+~rule Distance on a number line | crossing zero
+~check Eight below zero and three above.
+= $11$
+?? 3-(-8)==11
+@@frq 2 | On-level | Ordering
+Order $-0.6$, $-\dfrac23$, $\dfrac14$ and $-0.7$.
+(a) [3] List them from least to greatest.
+~plan Write each as a decimal.
+>> $-\dfrac23 \approx -0.667$ and $\dfrac14 = 0.25$ || Convert the fractions. || M1
+>> $-0.7 < -0.667 < -0.6 < 0.25$ || Compare. || M1
+>> $-0.7, -\dfrac23, -0.6, \dfrac14$ || Use the original forms. || A1
+~rule Order on a number line | further left is smaller
+~check The positive number comes last.
+= $-0.7, -\dfrac23, -0.6, \dfrac14$
+?? -0.7<-2/3<-0.6<0.25
+@@frq 3 | On-level | Divers
+One diver is at $-14$ m and another at $-9$ m.
+(a) [2] Which diver is farther from the surface, and by how much?
+~plan Compare distances from zero.
+>> $|-14| = 14$ and $|-9| = 9$ || Find the distances. || M1
+>> The first, by $5$ m || Subtract. || A1
+~rule Absolute value | two depths
+~check Five more meters lie between nine and fourteen.
+= the first diver, by $5$ m
+?? abs(-14)-abs(-9)==5
+(b) [1] Which is greater, $-14$ or $-9$?
+~plan The greater number is higher up.
+>> $-9$ || It is nearer the surface. || A1
+~rule Order on a number line | $-9$ is further right
+~check Nine meters down is higher than fourteen.
+= $-9$
+?? -9>-14
+@@frq 4 | On-level | A square
+A square has corners $A(-3, 2)$, $B(1, 2)$ and $C(1, -2)$.
+(a) [2] Find the fourth corner $D$.
+~plan Match the $x$-value of $A$ with the $y$-value of $C$.
+>> $x = -3$ and $y = -2$ || Line up the corner. || M1
+>> $D(-3, -2)$ || State it. || A1
+>> [[plot -5 5 -5 5 | grid | poly -3,2 1,2 1,-2 -3,-2 | pt -3,2 n A | pt 1,2 n B | pt 1,-2 s C | pt -3,-2 s D]] || The square drawn.
+~rule Quadrants | $(-,-)$
+~check All four sides are the same length.
+= $(-3, -2)$
+?? (1-(-3))==(2-(-2))==4
+(b) [1] How long is each side?
+~plan Count along one side.
+>> $4$ units || From $x = -3$ to $x = 1$. || A1
+~rule Distance on a number line | $|1 - (-3)|$
+~check The upright side from $2$ to $-2$ is also four.
+= $4$
+?? 1-(-3)==4
+@@frq 5 | On-level | Distance and image
+Points $P(4, -6)$ and $Q(4, 5)$ are given.
+(a) [2] Find the distance $PQ$.
+~plan Count upward through zero.
+>> $6 + 5$ || To the axis, then up. || M1
+>> $11$ || Add. || A1
+~rule Distance on a number line | $|5 - (-6)|$
+~check Six below and five above the axis.
+= $11$
+?? 5-(-6)==11
+(b) [1] Reflect $Q$ in the $y$-axis.
+~plan Mirroring left to right changes only the first value.
+>> $(-4, 5)$ || Keep $y$. || A1
+~rule Reflecting a point | $y$-axis
+~check The image is as far left as $Q$ is right.
+= $(-4, 5)$
+?? -4==-4
+@@frq 1,3 | Multistage | Bank balances
+Three balances are $-45$, $-20$ and $30$ dollars.
+(a) [2] Order them from least to greatest.
+~plan Negatives first, by size.
+>> $-45 < -20$ || The bigger debt is lower. || M1
+>> $-45, -20, 30$ || Add the positive. || A1
+~rule Order on a number line | debts below zero
+~check The positive balance is the greatest.
+= $-45, -20, 30$
+?? sorted([-45,-20,30])==[-45,-20,30]
+(b) [3] Which balance is farthest from zero, and how far is it from the $30$ balance?
+~plan Find sizes, then count from the lowest to the highest.
+>> $-45$, since $45$ is the largest size || Compare distances from zero. || M1
+>> $45 + 30$ || Up to zero, then on to $30$. || M1
+>> $75$ dollars || Add. || A1
+~rule Distance on a number line | from $-45$ to $30$
+~check Forty five and thirty are both measured from zero.
+= $-45$; $75$ dollars
+?? 30-(-45)==75
+@@frq 4,5 | Multistage | A park map
+A fountain is at $(-3, 4)$, a bench at $(-3, -2)$ and a gate at $(5, 4)$.
+
+[[plot -7 7 -7 7 | grid | pt -3,4 n fountain | pt -3,-2 s bench | pt 5,4 n gate]]
+
+(a) [3] How far is the fountain from the bench and from the gate?
+~plan One pair is upright and the other level.
+>> Bench: $4 + 2 = 6$ || Count down through zero. || M1
+>> Gate: $3 + 5 = 8$ || Count across through zero. || M1
+>> $6$ and $8$ units || State both. || A1
+~rule Distance on a number line | crossing zero
+~check Both distances are found by adding the two halves.
+= $6$ and $8$
+?? 4-(-2)==6 and 5-(-3)==8
+(b) [2] A statue is the reflection of the fountain in the $y$-axis. Where is it?
+~plan The mirror image in the $y$-axis has the opposite first value.
+>> $x$ becomes $3$ || Change the sign. || M1
+>> $(3, 4)$ || Keep $y$. || A1
+~rule Reflecting a point | $y$-axis
+~check The statue is three right, as the fountain is three left.
+= $(3, 4)$
+?? -(-3)==3

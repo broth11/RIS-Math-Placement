@@ -545,3 +545,6 @@ Area of a parallelogram | $A = bh$, with $h$ at right angles to the base | Cutti
 Side length on a grid | for a flat or upright side, subtract the coordinates that differ | Only one coordinate changes along the side, so their gap is its length.
 Ratio | $a : b$ compares two amounts in the order they are named | For every $a$ of the first there are $b$ of the second.
 Equivalent ratios | multiply or divide both parts by the same nonzero number | Scaling both amounts together keeps the comparison the same.
+Order on a number line | the number further to the right is the greater one | Moving right always adds, so every step right gives a bigger value.
+Quadrants | I $(+,+)$, II $(-,+)$, III $(-,-)$, IV $(+,-)$ | The signs of the two coordinates say which side of each axis the point is on.
+Opposite numbers | the opposite of $a$ is $-a$, the same distance from $0$ on the other side | Flipping across zero keeps the distance and changes the direction.

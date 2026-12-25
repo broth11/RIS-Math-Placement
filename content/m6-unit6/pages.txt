@@ -1,0 +1,448 @@
+@@page 1 | Integers | Integers, comparing and ordering | | Integers and the coordinate plane | NC
+Numbers below zero are written with a minus sign.
+@@mcq Representing
+Which integer stands for taking $12$ dollars out of an account?
+* $-12$ :: Money going out is negative.
+- $12$ :: Money leaving lowers the balance. ::: Ignored the direction.
+- $-1.2$ :: The amount is twelve. ::: Misplaced the point.
+- $0$ :: The balance changes. ::: Thought nothing changes.
+~plan Decide whether the amount goes up or down.
+>> Down by $12$ is $-12$ || A decrease is negative.
+~rule Order on a number line | below zero is negative
+~check A deposit of the same size would be positive twelve.
+?? -12<0
+@@mcq Greatest
+Which number is greatest?
+
+[[geo auto | arr 0,0 14.6,0 | arr 0,0 -0.6,0 | seg 0,-0.2 0,0.2 | name 0,-0.85 −12 | seg 1.167,-0.2 1.167,0.2 | seg 2.333,-0.2 2.333,0.2 | name 2.333,-0.85 −10 | seg 3.5,-0.2 3.5,0.2 | seg 4.667,-0.2 4.667,0.2 | name 4.667,-0.85 −8 | seg 5.833,-0.2 5.833,0.2 | seg 7,-0.2 7,0.2 | name 7,-0.85 −6 | seg 8.167,-0.2 8.167,0.2 | seg 9.333,-0.2 9.333,0.2 | name 9.333,-0.85 −4 | seg 10.5,-0.2 10.5,0.2 | seg 11.667,-0.2 11.667,0.2 | name 11.667,-0.85 −2 | seg 12.833,-0.2 12.833,0.2 | seg 14,-0.2 14,0.2 | name 14,-0.85 0 | dot 1.167,0 | name 1.167,0.9 −11 | dot 4.667,0 | name 4.667,0.9 −8 | dot 8.167,0 | name 8.167,0.9 −5 | dot 11.667,0 | name 11.667,0.9 −2]]
+
+* $-2$ :: It lies furthest right.
+- $-11$ :: It is furthest left. ::: Compared the digits only.
+- $-8$ :: A bigger digit after the minus is smaller. ::: Compared digits.
+- $-5$ :: One number is to its right. ::: Stopped early.
+~plan Find the number furthest to the right.
+>> $-11 < -8 < -5 < -2$ || Read the number line from left to right.
+~rule Order on a number line | $-2$ is nearest zero
+~check All four are negative, so the one nearest zero wins.
+?? max(-8,-2,-5,-11)==-2
+@@mcq Opposite
+What is the opposite of $-7$?
+* $7$ :: Same distance from zero on the other side.
+- $-7$ :: That is the number itself. ::: Did not change the sign.
+- $0$ :: That is where the two balance. ::: Gave the middle.
+- $\dfrac{1}{7}$ :: That is a reciprocal. ::: Confused the two ideas.
+~plan Flip to the other side of zero.
+>> $7$ || Seven steps the other way.
+~rule Opposite numbers | $-7$ and $7$
+~check Both are seven steps from zero.
+?? -(-7)==7
+@@frq Basic | Writing integers
+Write an integer for each situation.
+(a) [1] $9$ degrees below zero
+~plan Below zero is negative.
+>> $-9$ || Below zero takes a minus sign. || A1
+~rule Order on a number line | below zero
+~check Nine degrees above would be positive.
+= $-9$
+?? -9<0
+(b) [1] $250$ m above sea level
+~plan Above sea level is positive.
+>> $250$ || Above zero stays positive. || A1
+~rule Order on a number line | above zero
+~check The same depth below would be negative.
+= $250$
+?? 250>0
+@@frq On-level | Ordering integers
+Order the numbers $-4$, $6$, $-10$, $1$, $-1$.
+(a) [2] List them from least to greatest.
+~plan Picture them on a number line.
+>> Negatives first: $-10, -4, -1$ || The further left, the smaller. || M1
+>> $-10, -4, -1, 1, 6$ || Then the positives. || A1
+>> [[geo auto | arr 0,0 14.6,0 | arr 0,0 -0.6,0 | seg 0,-0.2 0,0.2 | name 0,-0.85 −10 | seg 0.875,-0.2 0.875,0.2 | seg 1.75,-0.2 1.75,0.2 | name 1.75,-0.85 −8 | seg 2.625,-0.2 2.625,0.2 | seg 3.5,-0.2 3.5,0.2 | name 3.5,-0.85 −6 | seg 4.375,-0.2 4.375,0.2 | seg 5.25,-0.2 5.25,0.2 | name 5.25,-0.85 −4 | seg 6.125,-0.2 6.125,0.2 | seg 7,-0.2 7,0.2 | name 7,-0.85 −2 | seg 7.875,-0.2 7.875,0.2 | seg 8.75,-0.2 8.75,0.2 | name 8.75,-0.85 0 | seg 9.625,-0.2 9.625,0.2 | seg 10.5,-0.2 10.5,0.2 | name 10.5,-0.85 2 | seg 11.375,-0.2 11.375,0.2 | seg 12.25,-0.2 12.25,0.2 | name 12.25,-0.85 4 | seg 13.125,-0.2 13.125,0.2 | seg 14,-0.2 14,0.2 | name 14,-0.85 6 | dot 0,0 | name 0,0.9 −10 | dot 5.25,0 | name 5.25,0.9 −4 | dot 7.875,0 | name 7.875,0.9 −1 | dot 9.625,0 | name 9.625,0.9 1 | dot 14,0 | name 14,0.9 6]] || The five numbers on a number line.
+~rule Order on a number line | left to right
+~check Each number is to the right of the one before it.
+= $-10, -4, -1, 1, 6$
+?? sorted([-4,6,-10,1,-1])==[-10,-4,-1,1,6]
+(b) [1] Which is greater, $-10$ or $-4$?
+~plan Compare positions.
+>> $-4$ || It is to the right of $-10$. || A1
+~rule Order on a number line | $-4$ is further right
+~check Minus four degrees is warmer than minus ten.
+= $-4$
+?? -4>-10
+@@frq Advanced | City temperatures
+Temperatures in degrees are shown.
+
+| Oslo ¦ Lima ¦ Cairo ¦ Moscow ¦ Toronto |
+| $-6$ ¦ $18$ ¦ $14$ ¦ $-11$ ¦ $-3$ |
+
+(a) [2] List the cities from warmest to coldest.
+~plan Order the values from greatest to least.
+>> $18, 14, -3, -6, -11$ || Positives first, then negatives nearest zero. || M1
+>> Lima, Cairo, Toronto, Oslo, Moscow || Match names to values. || A1
+~rule Order on a number line | warmest is furthest right
+~check The coldest city has the value furthest from zero on the left.
+= Lima, Cairo, Toronto, Oslo, Moscow
+?? sorted([-6,18,14,-11,-3],reverse=True)==[18,14,-3,-6,-11]
+(b) [2] How much warmer is Oslo than Moscow?
+~plan Count the steps between them on a number line.
+>> From $-11$ up to $-6$ is $5$ steps || Count the gap. || M1
+>> $5$ degrees || State the difference. || A1
+~rule Distance on a number line | between $-11$ and $-6$
+~check Eleven below is five further than six below.
+= $5$ degrees
+?? -6-(-11)==5
+@@page 2 | Rational numbers on a number line | Fractions and decimals on a number line | 1 | Integers and the coordinate plane | NC
+Fractions and decimals have places between the integers.
+@@mcq Read the point
+What number is at point $P$?
+
+[[geo auto | arr 0,0 14.6,0 | arr 0,0 -0.6,0 | seg 0,-0.2 0,0.2 | name 0,-0.85 −4 | seg 2,-0.2 2,0.2 | name 2,-0.85 −3 | seg 4,-0.2 4,0.2 | name 4,-0.85 −2 | seg 6,-0.2 6,0.2 | name 6,-0.85 −1 | seg 8,-0.2 8,0.2 | name 8,-0.85 0 | seg 10,-0.2 10,0.2 | name 10,-0.85 1 | seg 12,-0.2 12,0.2 | name 12,-0.85 2 | seg 14,-0.2 14,0.2 | name 14,-0.85 3 | dot 5,0 | name 5,0.9 P]]
+
+* $-1.5$ :: Halfway between $-2$ and $-1$.
+- $-2.5$ :: Count from zero towards the left. ::: Counted one extra step.
+- $1.5$ :: $P$ is left of zero. ::: Lost the sign.
+- $-0.5$ :: It lies beyond $-1$. ::: Stopped too early.
+~plan See which two integers the point sits between.
+>> Halfway from $-2$ to $-1$ || Read the position.
+~rule Order on a number line | $-2 < -1.5 < -1$
+~check Its distance from zero is one and a half.
+?? -2<-1.5<-1
+@@mcq Compare fractions
+Which is true?
+* $-\dfrac23 > -\dfrac34$ :: $-\dfrac23$ is nearer zero.
+- $-\dfrac23 < -\dfrac34$ :: With negatives, the order flips. ::: Compared the sizes as positives.
+- $-\dfrac23 = -\dfrac34$ :: They are different amounts. ::: Matched them.
+- $-\dfrac34 > 0$ :: A negative number is below zero. ::: Ignored the sign.
+~plan Compare the sizes, then remember that negatives reverse.
+>> $\dfrac23 = \dfrac8{12}$ and $\dfrac34 = \dfrac9{12}$, so $-\dfrac8{12}$ is greater || Write both in twelfths.
+~rule Order on a number line | nearer zero is greater for negatives
+~check Minus eight twelfths is one twelfth to the right.
+?? -2/3>-3/4
+@@mcq Opposite of a mixed number
+What is the opposite of $-2\dfrac15$?
+* $2\dfrac15$ :: Same distance, other side.
+- $-2\dfrac15$ :: That is the same number. ::: Left the sign.
+- $\dfrac5{11}$ :: That is a reciprocal. ::: Flipped it.
+- $2\dfrac51$ :: Only the sign changes. ::: Flipped the fraction.
+~plan Change only the sign.
+>> $2\dfrac15$ || Keep the size.
+~rule Opposite numbers | $x$ and $-x$
+~check Both are $2.2$ from zero.
+?? -(-2.2)==2.2
+@@frq Basic | Compare and reflect
+Answer each question.
+(a) [1] Which is less, $-3.2$ or $-3.15$?
+~plan The one further left is less.
+>> $-3.2$ || It is $0.05$ further from zero on the left. || A1
+~rule Order on a number line | further left is less
+~check Compare $3.20$ with $3.15$ and reverse.
+= $-3.2$
+?? -3.2<-3.15
+(b) [1] Write the opposite of $\dfrac49$.
+~plan Change the sign.
+>> $-\dfrac49$ || Same size on the other side. || A1
+~rule Opposite numbers | $\dfrac49$ and $-\dfrac49$
+~check Each sits four ninths of a step from zero.
+= $-\dfrac49$
+?? 4/9+(-4/9)==0
+@@frq On-level | Ordering numbers
+Order $-1.2$, $-\dfrac54$, $-1$ and $\dfrac12$.
+(a) [3] List them from least to greatest.
+~plan Write each as a decimal.
+>> $-\dfrac54 = -1.25$ || Convert the fraction. || M1
+>> $-1.25 < -1.2 < -1 < 0.5$ || Compare on a number line. || M1
+>> $-\dfrac54, -1.2, -1, \dfrac12$ || Answer with the original forms. || A1
+~rule Order on a number line | decimals side by side
+~check Five quarters below zero is the furthest left.
+= $-\dfrac54, -1.2, -1, \dfrac12$
+?? -1.25<-1.2<-1<0.5
+@@frq Advanced | Water level
+A water level changes by $-0.8$ m on Monday, $\dfrac25$ m on Tuesday and $-\dfrac7{10}$ m on Wednesday.
+(a) [2] Order the changes from least to greatest.
+~plan Write the fractions as decimals.
+>> $\dfrac25 = 0.4$ and $-\dfrac7{10} = -0.7$ || Convert both. || M1
+>> $-0.8, -\dfrac7{10}, \dfrac25$ || Order them. || A1
+~rule Order on a number line | the fall of $0.8$ is furthest left
+~check Both falls come before the rise.
+= $-0.8, -\dfrac7{10}, \dfrac25$
+?? -0.8<-0.7<0.4
+(b) [1] On which day did the level fall the most?
+~plan Pick the most negative change.
+>> Monday || Its change is the furthest below zero. || A1
+~rule Absolute value | the size of each fall
+~check Eight tenths is more than seven tenths.
+= Monday
+?? abs(-0.8)>abs(-0.7)
+@@page 3 | Absolute value | Absolute value | 2 | Integers and the coordinate plane | NC
+Absolute value is the distance from zero.
+@@mcq Value
+What is $|-13|$?
+* $13$ :: The distance from zero is thirteen.
+- $-13$ :: A distance is never negative. ::: Kept the sign.
+- $0$ :: That is zero's distance. ::: Misread the bars.
+- $\dfrac1{13}$ :: The bars do not flip a number. ::: Used a reciprocal.
+~plan Find how far $-13$ is from zero.
+>> $|-13| = 13$ || Count the steps from zero.
+~rule Absolute value | $|-13|$
+~check Thirteen itself has the same distance.
+?? abs(-13)==13
+@@mcq Greatest distance
+Which has the greatest absolute value?
+* $-15$ :: It is fifteen from zero.
+- $14$ :: Its distance is fourteen. ::: Picked the largest positive.
+- $12$ :: Twelve is nearer zero. ::: Compared signs.
+- $-9$ :: Nine is nearer zero. ::: Compared signs.
+~plan Compare the sizes without the signs.
+>> $15 > 14 > 12 > 9$ || Look at each distance.
+~rule Absolute value | distances from zero
+~check On a number line $-15$ reaches furthest out.
+?? max([-15,12,-9,14],key=abs)==-15
+@@mcq Two values
+Which numbers satisfy $|x| = 6$?
+* $6$ and $-6$ :: Both are six from zero.
+- $6$ only :: There is one on each side. ::: Forgot the negative.
+- $-6$ only :: There is one on each side. ::: Forgot the positive.
+- $0$ and $6$ :: Zero is no distance from zero. ::: Added zero.
+~plan Find all points six from zero.
+>> $x = 6$ or $x = -6$ || One on each side.
+>> [[geo auto | arr 0,0 14.6,0 | arr 0,0 -0.6,0 | seg 0,-0.2 0,0.2 | name 0,-0.85 −7 | seg 1,-0.2 1,0.2 | name 1,-0.85 −6 | seg 2,-0.2 2,0.2 | name 2,-0.85 −5 | seg 3,-0.2 3,0.2 | name 3,-0.85 −4 | seg 4,-0.2 4,0.2 | name 4,-0.85 −3 | seg 5,-0.2 5,0.2 | name 5,-0.85 −2 | seg 6,-0.2 6,0.2 | name 6,-0.85 −1 | seg 7,-0.2 7,0.2 | name 7,-0.85 0 | seg 8,-0.2 8,0.2 | name 8,-0.85 1 | seg 9,-0.2 9,0.2 | name 9,-0.85 2 | seg 10,-0.2 10,0.2 | name 10,-0.85 3 | seg 11,-0.2 11,0.2 | name 11,-0.85 4 | seg 12,-0.2 12,0.2 | name 12,-0.85 5 | seg 13,-0.2 13,0.2 | name 13,-0.85 6 | seg 14,-0.2 14,0.2 | name 14,-0.85 7 | dot 1,0 | name 1,0.9 −6 | dot 13,0 | name 13,0.9 6]] || The two points are the same distance out.
+~rule Absolute value | two points
+~check Both give a distance of six.
+?? abs(6)==abs(-6)==6
+@@frq Basic | Finding values
+Find each value.
+(a) [1] $|-4.5|$
+~plan Take the distance from zero.
+>> $4.5$ || The sign is dropped. || A1
+~rule Absolute value | $|-4.5|$
+~check It sits halfway between $4$ and $5$.
+= $4.5$
+?? abs(-4.5)==4.5
+(b) [1] $\left|\dfrac78\right|$
+~plan A positive number is its own distance.
+>> $\dfrac78$ || Already positive. || A1
+~rule Absolute value | a positive number
+~check Its distance to zero is seven eighths.
+= $\dfrac78$
+?? abs(7/8)==7/8
+@@frq On-level | Balances
+Three account balances are $-25$, $-40$ and $15$ dollars.
+(a) [2] Which account owes the most money?
+~plan A debt is a negative balance; compare the sizes.
+>> $|-25| = 25$ and $|-40| = 40$ || Sizes of the debts. || M1
+>> The $-40$ account || The bigger debt. || A1
+~rule Absolute value | sizes of the debts
+~check The third account has money in it.
+= the $-40$ account
+?? abs(-40)>abs(-25)
+(b) [1] Which balances are debts of more than $30$ dollars?
+~plan Look for debts with size over thirty.
+>> Only $-40$ || Its size is above $30$. || A1
+~rule Absolute value | size above $30$
+~check Twenty five is below thirty.
+= $-40$
+?? [b for b in (-25,-40,15) if b<-30]==[-40]
+@@frq Advanced | Sea level
+A submarine is at $-75$ m and a bird is $60$ m above sea level.
+(a) [2] Which is farther from sea level?
+~plan Compare absolute values.
+>> $|-75| = 75$ and $|60| = 60$ || Distances from zero. || M1
+>> The submarine || $75$ is more than $60$. || A1
+~rule Absolute value | heights as distances
+~check The sign tells above or below, not distance.
+= the submarine
+?? abs(-75)>abs(60)
+(b) [2] Give an elevation below sea level that is as far away as the bird.
+~plan Use the opposite of the bird's height.
+>> $-60$ || Opposite of $60$. || A1
+>> The two are both $60$ m from zero || Check the distance. || R1
+~rule Opposite numbers | $60$ and $-60$
+~check Sixty below matches sixty above.
+= $-60$ m
+?? abs(-60)==60
+@@page 4 | The coordinate plane | Four quadrants | 3 | Integers and the coordinate plane | NC
+The signs of the coordinates say where a point is.
+@@mcq Quadrant
+In which quadrant is $(-3, 5)$?
+* II :: Left and up.
+- I :: The $x$-value is negative. ::: Ignored the sign of $x$.
+- III :: The $y$-value is positive. ::: Gave both signs as negative.
+- IV :: That is right and down. ::: Swapped the signs.
+~plan Read the two signs.
+>> $(-,+)$ is quadrant II || Match the signs.
+>> [[plot -6 6 -6 6 | grid | pt -3,5 n (−3, 5)]] || The point $(-3, 5)$ is left of the $y$-axis and above the $x$-axis.
+~rule Quadrants | $(-,+)$
+~check Three left and five up from the origin.
+?? -3<0<5
+@@mcq Read coordinates
+What are the coordinates of point $A$?
+
+[[plot -6 6 -6 6 | grid | pt 2,-4 s A]]
+
+* $(2, -4)$ :: Right two, down four.
+- $(-4, 2)$ :: The $x$-value comes first. ::: Swapped the order.
+- $(2, 4)$ :: The point is below the axis. ::: Lost the sign.
+- $(-2, -4)$ :: The point is to the right. ::: Changed the sign of $x$.
+~plan Read across first, then up or down.
+>> Across $2$, down $4$ || Follow the grid lines.
+~rule Quadrants | $(+,-)$
+~check The point lies in the lower right quarter.
+?? (2,-4)==(2,-4)
+@@mcq On an axis
+Which point is on the $y$-axis?
+* $(0, -6)$ :: Its $x$-value is zero.
+- $(-6, 0)$ :: That is on the $x$-axis. ::: Swapped the axes.
+- $(6, 6)$ :: Neither value is zero. ::: Picked a diagonal point.
+- $(1, -6)$ :: Its $x$-value is not zero. ::: Looked at $y$ only.
+~plan Points on the $y$-axis have no sideways move.
+>> $x = 0$ gives $(0, -6)$ || Look for a zero first coordinate.
+~rule Quadrants | on an axis
+~check Six down, none across.
+?? 0==0
+@@frq Basic | Two points
+Points $B$ and $C$ are shown.
+
+[[plot -6 6 -6 6 | grid | pt -4,1 n B | pt 3,-2 s C]]
+
+(a) [2] Write the coordinates of $B$ and $C$.
+~plan Read across then up or down for each.
+>> $B(-4, 1)$ || Left four, up one. || A1
+>> $C(3, -2)$ || Right three, down two. || A1
+~rule Quadrants | read $x$ first
+~check Each pair matches its position on the grid.
+= $B(-4,1)$, $C(3,-2)$
+?? -4<0<1 and 3>0>-2
+(b) [1] In which quadrant is each point?
+~plan Use the signs.
+>> $B$ is in II and $C$ is in IV || Signs $(-,+)$ and $(+,-)$. || A1
+~rule Quadrants | two quadrants
+~check One is up and left, the other down and right.
+= II and IV
+?? True
+@@frq On-level | A map
+The school is at $(0, 0)$. The library is $4$ blocks east and $2$ blocks south.
+(a) [2] What are the library's coordinates?
+~plan East is positive $x$ and south is negative $y$.
+>> $x = 4$ and $y = -2$ || East is positive, south is negative. || M1
+>> $(4, -2)$ || State the point. || A1
+~rule Quadrants | IV
+~check Right of the school and below it.
+= $(4, -2)$
+?? 4>0>-2
+(b) [2] The gym is $3$ blocks west of the library. Where is it?
+~plan West changes only the $x$-value.
+>> $x = 4 - 3 = 1$ || Move three to the left. || M1
+>> $(1, -2)$ || The $y$-value stays. || A1
+>> [[plot -6 6 -6 6 | grid | pt 0,0 n school | pt 4,-2 s library | pt 1,-2 s gym]] || School, library and gym on the grid.
+~rule Distance on a number line | three units left
+~check It stays two blocks south, so only the first value changed.
+= $(1, -2)$
+?? 4-3==1
+@@frq Advanced | A rectangle
+Three corners of a rectangle are $P(-2, 3)$, $Q(3, 3)$ and $R(3, -1)$.
+(a) [2] Find the fourth corner.
+~plan Let $S$ be the missing corner, with the $x$-value of $P$ and the $y$-value of $R$.
+>> $x = -2$ and $y = -1$ || Line up with the other corners. || M1
+>> $S(-2, -1)$ || State the point. || A1
+>> [[plot -6 6 -6 6 | grid | poly -2,3 3,3 3,-1 -2,-1 | pt -2,3 n P | pt 3,3 n Q | pt 3,-1 s R | pt -2,-1 s S]] || The completed rectangle.
+~rule Quadrants | $(-,-)$
+~check The sides are level or upright, as a rectangle needs.
+= $(-2, -1)$
+?? (-2,-1)==(-2,-1)
+(b) [1] In which quadrant is $S$?
+~plan Both coordinates of the new corner tell us.
+>> III || Both values are negative. || A1
+~rule Quadrants | both negative
+~check Left of the origin and below it.
+= III
+?? -2<0 and -1<0
+@@page 5 | Reflections and distance | Reflecting points and distance between points | 4 | Integers and the coordinate plane | NC
+Reflect across an axis by changing one sign.
+@@mcq Across the x-axis
+Reflect $(2, -7)$ in the $x$-axis. What is the image?
+* $(2, 7)$ :: The $y$ sign changes.
+- $(-2, -7)$ :: That is a reflection in the $y$-axis. ::: Changed $x$.
+- $(-2, 7)$ :: Change one coordinate only. ::: Changed both.
+- $(-7, 2)$ :: The values do not swap. ::: Swapped.
+~plan Keep $x$ and flip the sign of $y$.
+>> $(2, -7) \to (2, 7)$ || Across the horizontal axis.
+~rule Reflecting a point | $x$-axis
+~check The two points are the same distance above and below.
+?? -(-7)==7
+@@mcq Across the y-axis
+Reflect $(-4, 1)$ in the $y$-axis. What is the image?
+* $(4, 1)$ :: The $x$ sign changes.
+- $(-4, -1)$ :: That is a reflection in the $x$-axis. ::: Changed $y$.
+- $(4, -1)$ :: Change one coordinate only. ::: Changed both.
+- $(1, -4)$ :: The values do not swap. ::: Swapped.
+~plan Keep $y$ and flip the sign of $x$.
+>> $(-4, 1) \to (4, 1)$ || Across the upright axis.
+~rule Reflecting a point | $y$-axis
+~check Both points are four from the axis.
+?? -(-4)==4
+@@mcq Distance
+How far apart are $(-2, 5)$ and $(-2, -3)$?
+* $8$ :: $5 + 3$.
+- $2$ :: The points are on opposite sides. ::: Subtracted the sizes.
+- $-8$ :: A distance is positive. ::: Kept a sign.
+- $4$ :: Only the $y$-values differ. ::: Used the $x$-value.
+~plan Count from one to the other along the upright line.
+>> $5$ units above and $3$ below make $8$ || Cross the $x$-axis.
+>> [[plot -6 6 -6 6 | grid | poly -2,5 -2,-3 | pt -2,5 n (−2, 5) | pt -2,-3 s (−2, −3)]] || The upright segment between the two points.
+~rule Distance on a number line | $|5 - (-3)|$
+~check Five steps down to the axis and three more.
+?? 5-(-3)==8
+@@frq Basic | Reflect and measure
+Answer each.
+(a) [1] Reflect $(6, 2)$ in the $y$-axis.
+~plan A mirror on the $y$-axis turns $x$ into $-x$.
+>> $(-6, 2)$ || Keep $y$. || A1
+~rule Reflecting a point | $y$-axis
+~check It is six units on the other side.
+= $(-6, 2)$
+?? -6==-6
+(b) [2] Find the distance between $(-5, 4)$ and $(3, 4)$.
+~plan The points are level, so count across.
+>> $5 + 3$ || From $-5$ to $0$, then to $3$. || M1
+>> $8$ units || Add the two parts. || A1
+~rule Distance on a number line | $|3 - (-5)|$
+~check Five to the left of zero and three to the right.
+= $8$
+?? 3-(-5)==8
+@@frq On-level | Two reflections
+Point $M$ is at $(-3, -2)$.
+(a) [2] Reflect $M$ in the $x$-axis, then in the $y$-axis.
+~plan Change one sign at a time.
+>> $(-3, 2)$ after the $x$-axis || Flip $y$. || M1
+>> $(3, 2)$ || Then flip $x$. || A1
+~rule Reflecting a point | both axes
+~check Both signs have changed by the end.
+= $(3, 2)$
+?? (-(-3), -(-2))==(3,2)
+(b) [1] How far is $M$ from the $x$-axis?
+~plan The distance is the size of $y$.
+>> $2$ units || $|-2| = 2$. || A1
+~rule Absolute value | $|-2|$
+~check Two steps up reaches the axis.
+= $2$
+?? abs(-2)==2
+@@frq Advanced | A rectangle on the plane
+A rectangle has corners $(-4, -1)$, $(2, -1)$, $(2, 3)$ and $(-4, 3)$.
+(a) [3] Find its perimeter.
+~plan Find the width and the height.
+>> Width $4 + 2 = 6$ || Across the $y$-axis. || M1
+>> Height $3 + 1 = 4$ || Across the $x$-axis. || M1
+>> $20$ || $2 \times 6 + 2 \times 4 = 20$. || A1
+~rule Distance on a number line | crossing zero
+~check Six plus four, taken twice.
+= $20$
+?? 2*(6+4)==20
+(b) [2] Reflect it in the $y$-axis. Give the new corners.
+~plan Flip each $x$-value.
+>> $(4, -1)$ and $(-2, -1)$ || The lower corners. || M1
+>> $(-2, 3)$ and $(4, 3)$ || The upper corners. || A1
+~rule Reflecting a point | $y$-axis
+~check The image is the same size, moved to the other side.
+= $(4,-1), (-2,-1), (-2,3), (4,3)$
+?? [-(-4),-2]==[4,-2]
