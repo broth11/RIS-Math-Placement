@@ -181,10 +181,9 @@ A hiker starts at an elevation of $-65$ meters. She climbs $40$ meters, then cli
 @@frq Advanced | A magic sum
 In this square every row, column and diagonal has the same sum.
 
-| $1$ | $a$ | $-1$ |
-|---|---|---|
-| $-2$ | $b$ | $2$ |
-| $c$ | $d$ | $-1$ |
+| $1$ ¦ $a$ ¦ $-1$
+| $-2$ ¦ $b$ ¦ $2$
+| $c$ ¦ $d$ ¦ $-1$
 
 (a) [2] Find the magic sum, and then $a$.
 ~plan One line of the square is already complete enough to fix the sum: look for three known numbers.
@@ -266,9 +265,8 @@ Find each difference.
 @@frq On-level | Along the coast
 The table shows the height of four places compared with sea level.
 
-| Place | Lighthouse | Beach | Sea cave | Reef |
-|---|---|---|---|---|
-| Height (m) | $31$ | $3$ | $-8$ | $-17$ |
+| Place ¦ Lighthouse ¦ Beach ¦ Sea cave ¦ Reef
+| Height (m) ¦ $31$ ¦ $3$ ¦ $-8$ ¦ $-17$
 
 (a) [2] How far apart in height are the highest and lowest places?
 ~plan The gap in height is the highest value minus the lowest.

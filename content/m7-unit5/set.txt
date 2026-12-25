@@ -1,0 +1,208 @@
+@@mcq 1 | Unit rate
+A pump moves $420$ liters of water in $12$ minutes. What is its rate in liters per minute?
+* $35$ :: $420 \div 12 = 35$.
+- $\dfrac{1}{35}$ :: That is minutes for each liter. ::: Divided the wrong way round.
+- $408$ :: A rate comes from dividing. ::: Subtracted the minutes.
+- $5040$ :: One minute moves less than twelve minutes. ::: Multiplied.
+~plan "Per minute" means liters divided by minutes.
+>> $420 \div 12 = 35$ || Share the liters over the minutes.
+~rule Unit rate | $420$ liters over $12$ minutes
+~check $35 \times 12 = 420$ liters.
+?? 420/12==35
+@@mcq 2 | Proportional or not
+Which situation is proportional?
+* Earning $\$9$ for each hour, with nothing else added :: Zero hours earn $\$0$, at a fixed rate.
+- A taxi with a $\$3$ start fee and $\$2$ per km :: The fee means $0$ km still costs money. ::: Ignored the starting fee.
+- The area of a square and its side length :: Doubling the side makes the area four times as large. ::: Took any growth for proportion.
+- A child's age and height :: There is no fixed rate between them. ::: Took "both increase" as enough.
+~plan Ask whether the rate is fixed and whether zero goes with zero.
+>> Pay $= 9 \times$ hours || It has the form $y = kx$.
+~rule Proportional relationship | $k = 9$
+~check $4$ hours earn $\$36$ and $8$ hours earn $\$72$, twice as much.
+?? 9*8==2*9*4
+@@mcq 3 | Solve
+Solve $\dfrac58 = \dfrac{35}{p}$.
+* $p = 56$ :: $5p = 280$.
+- $p = 38$ :: A ratio is kept by multiplying. ::: Added $30$ to $8$.
+- $p = \dfrac{175}{8}$ :: The product with $p$ is $5p$. ::: Multiplied straight across.
+- $p = 280$ :: Divide by $5$ at the end. ::: Stopped at $5p$.
+~plan Cross multiply so that $p$ comes out of the bottom.
+>> $5p = 280$, so $p = 56$ || Cross multiply and divide.
+~rule Cross multiplication | $a = 5$, $b = 8$, $c = 35$, $d = p$
+~check Top and bottom of $\dfrac58$ were each multiplied by seven.
+?? R(5,8)==R(35,56)
+@@mcq 4 | Slope
+What is the slope of the line through $(-1, 4)$ and $(3, -4)$?
+* $-2$ :: A change of $-8$ over $4$.
+- $2$ :: The line falls, so the slope is negative. ::: Lost the sign.
+- $-\dfrac12$ :: Rise goes on top. ::: Turned the fraction over.
+- $0$ :: Only a flat line has slope $0$. ::: Added the $y$-values.
+~plan Subtract the coordinates in the same order.
+>> $m = \dfrac{-4 - 4}{3 - (-1)} = \dfrac{-8}{4} = -2$ || Substitute both points.
+~rule Slope | $(-1, 4)$ and $(3, -4)$
+~check Four steps to the right at $-2$ each takes $4$ down to $-4$.
+?? R(-4-4,3+1)==-2
+@@mcq 5 | Equation
+$y$ varies directly with $x$, and $y = 4.5$ when $x = 3$. Which equation is right?
+* $y = 1.5x$ :: $4.5 \div 3 = 1.5$.
+- $y = x + 1.5$ :: Direct variation multiplies. ::: Added the difference.
+- $y = \dfrac23 x$ :: $k$ is $y$ over $x$. ::: Divided the wrong way round.
+- $y = 13.5x$ :: Divide to find $k$. ::: Multiplied the two values.
+~plan Find $k$ from the pair of values.
+>> $k = \dfrac{4.5}{3} = 1.5$, so $y = 1.5x$ || Divide and write the equation.
+~rule Direct variation | $x = 3$, $y = 4.5$
+~check At $x = 3$ the equation gives $4.5$.
+?? 1.5*3==4.5
+@@frq 1 | On-level | Two juice bottles
+A $1.5$ L bottle of juice costs $\$2.40$. A $2$ L bottle costs $\$3.10$.
+
+(a) [3] Which bottle is the better buy?
+~plan Compare the price of one liter.
+>> $2.40 \div 1.5 = 1.60$ || Price per liter of the small bottle. || M1
+~rule Unit rate | price over liters
+>> $3.10 \div 2 = 1.55$ || Price per liter of the large bottle. || M1
+>> The $2$ L bottle || Choose the lower price for a liter. || A1
+~check Six liters cost $\$9.60$ in small bottles and $\$9.30$ in large ones.
+= The $2$ L bottle
+?? 3.10/2<2.40/1.5
+(b) [1] How much does $6$ L cost using the better buy?
+~plan Count the large bottles.
+>> $3 \times 3.10 = 9.30$ || Three bottles make $6$ L. || A1
+~skip rule: this is one product
+~check At $\$1.55$ a liter, $6$ liters cost $\$9.30$.
+= $\$9.30$
+?? 3*3.10==9.30
+@@frq 2 | On-level | Weekend pay
+| Hours ¦ $3$ ¦ $5$ ¦ $8$
+| Pay (dollars) ¦ $27$ ¦ $45$ ¦ $72$
+
+(a) [2] Show that pay is proportional to hours.
+~plan Every quotient of pay by hours must match.
+>> $\dfrac{27}{3} = \dfrac{45}{5} = \dfrac{72}{8} = 9$ || Divide in each column. || M1
+>> Yes, the rate is $\$9$ an hour || State the conclusion. || R1
+~rule Proportional relationship | $k = 9$
+~check $3 + 5 = 8$ hours pay $27 + 45 = 72$ dollars.
+= Yes
+?? 27/3==45/5 and 45/5==72/8
+(b) [2] Write an equation for the pay $p$ for $h$ hours, and find the pay for $11$ hours.
+~plan Use the rate as the constant.
+>> $p = 9h$ || Write the equation. || A1
+>> $9 \times 11 = 99$ dollars || Substitute $h = 11$. || A1
+~rule Proportional relationship | $k = 9$
+~check $11$ hours is $3 + 8$, paying $27 + 72$.
+= $p = 9h$, $\$99$
+?? 9*11==27+72
+@@frq 3 | On-level | Smoothie
+A smoothie uses $250$ mL of milk for every $2$ bananas.
+
+(a) [2] How much milk is needed for $7$ bananas?
+~plan Keep milk over bananas on both sides.
+>> $\dfrac{250}{2} = \dfrac{v}{7}$ || Write the proportion with $v$ for the milk. || M1
+>> $v = 875$ mL || Multiply both sides by $7$. || A1
+~rule Multiplying both sides | $c = 7$
+~check One banana needs $125$ mL, and seven need $875$ mL.
+= $875$ mL
+?? 250/2*7==875
+(b) [2] How many bananas go with $1.5$ L of milk?
+~plan Change liters to milliliters first.
+>> $1.5$ L $= 1500$ mL || Use one unit. || M1
+>> $1500 \div 125 = 12$ bananas || Divide by the milk for one banana. || A1
+~skip rule: this is a change of unit and one division
+~check $12$ bananas are $6$ lots of $2$, and $6 \times 250 = 1500$.
+= $12$ bananas
+?? 1500/125==12
+@@frq 4 | On-level | A growing plant
+The graph shows the height of a plant.
+
+[[plot -0.5 6 -1 11 | step 1 2 | line 1.5,2 | pt 0,2 nw (0, 2) | pt 4,8 nw (4, 8) | xl Time (weeks) | yl Height (cm)]]
+
+(a) [2] Find the slope and say what it means.
+~plan Use the two marked points.
+>> $\dfrac{8 - 2}{4 - 0} = 1.5$ || Divide the change in height by the change in time. || M1
+~rule Slope | $(0, 2)$ and $(4, 8)$
+>> The plant grows $1.5$ cm each week || Attach units. || A1
+~check Four weeks of $1.5$ cm add $6$ cm to the starting $2$ cm.
+= $1.5$ cm per week
+?? R(8-2,4)==R(3,2)
+(b) [2] If the growth stays the same, how tall is the plant after $10$ weeks?
+~plan Add the growth to the starting height.
+>> $2 + 1.5 \times 10$ || Start height plus ten weeks of growth. || M1
+>> $17$ cm || Work it out. || A1
+~skip rule: this is one product and one sum
+~check Week $4$ is $8$ cm, and six more weeks add $9$ cm.
+= $17$ cm
+?? 2+1.5*10==17
+@@frq 5 | On-level | Wire
+The cost of wire varies directly with its length. A $12$ m length costs $\$21$.
+
+(a) [2] Find the constant of variation and say what it means.
+~plan Cost depends on length, so divide cost by length.
+>> $k = \dfrac{21}{12} = 1.75$ || Divide the cost by the meters. || M1
+~rule Direct variation | $x = 12$, $y = 21$
+>> $\$1.75$ for each meter || Give the meaning. || A1
+~check Twelve meters at $\$1.75$ come to $\$21$.
+= $k = 1.75$
+?? 21/12==1.75
+(b) [2] What length costs $\$56$?
+~plan Divide the money by the price of one meter.
+>> $56 = 1.75L$ || Write the equation with $L$ for length. || M1
+>> $L = 32$ m || Divide by $1.75$. || A1
+~rule Multiplying both sides | divide by $1.75$
+~check Buying $32$ meters at the meter price spends exactly $\$56$.
+= $32$ m
+?? 56/1.75==32
+@@frq 1,2,3 | Multistage | A bakery
+A bakery machine makes $96$ rolls in $40$ minutes at a steady rate.
+
+(a) [2] Find the number of rolls it makes each minute.
+~plan Divide rolls by minutes.
+>> $96 \div 40$ || Set up the rate. || M1
+~rule Unit rate | $96$ rolls over $40$ minutes
+>> $2.4$ rolls per minute || Carry out the division. || A1
+~check Forty minutes at $2.4$ rolls give $96$.
+= $2.4$ rolls per minute
+?? 96/40==2.4
+(b) [3] Write and solve a proportion for the minutes $t$ needed to make $300$ rolls.
+~plan Put rolls over minutes on both sides.
+>> $\dfrac{96}{40} = \dfrac{300}{t}$ || Write the proportion. || M1
+>> $96t = 12\,000$ || Cross multiply. || M1
+~rule Cross multiplication | $a = 96$, $b = 40$, $c = 300$, $d = t$
+>> $t = 125$ minutes || Divide by $96$. || A1
+~check $125 \times 2.4 = 300$ rolls.
+= $125$ minutes
+?? R(96,40)==R(300,125)
+(c) [2] A second machine makes $1.6$ rolls each minute. With both working, how long do $300$ rolls take?
+~plan The two rates add.
+>> $2.4 + 1.6 = 4$ rolls per minute || Add the rates. || M1
+>> $300 \div 4 = 75$ minutes || Divide the rolls by the joint rate. || A1
+~skip rule: this is a sum and one division
+~check In $75$ minutes the machines make $180$ and $120$ rolls.
+= $75$ minutes
+?? 300/(2.4+1.6)==75
+@@frq 3,4,5 | Multistage | Filling a tank
+A tank starts empty. It holds $21$ liters after $3$ minutes and $49$ liters after $7$ minutes, filling at a steady rate.
+
+(a) [2] Find the slope of the graph of volume against time.
+~plan The slope is the change in volume over the change in time.
+>> $\dfrac{49 - 21}{7 - 3}$ || Use the two readings as points. || M1
+~rule Slope | $(3, 21)$ and $(7, 49)$
+>> $7$ liters per minute || Reduce the fraction. || A1
+~check Four more minutes add $28$ liters.
+= $7$
+?? R(49-21,4)==7
+(b) [2] Is the volume $V$ in direct variation with the time $t$? Give an equation.
+~plan Test whether $V \div t$ is the same number each time.
+>> $\dfrac{21}{3} = 7$ and $\dfrac{49}{7} = 7$ || Find both quotients. || M1
+>> Yes, $V = 7t$ || State the equation. || A1
+~rule Direct variation | $k = 7$
+~check At $t = 0$ the equation gives an empty tank.
+= Yes, $V = 7t$
+?? 7*3==21 and 7*7==49
+(c) [2] After how many minutes does the tank hold $105$ liters?
+~plan Put the volume into the equation.
+>> $105 = 7t$ || Put the volume into the equation. || M1
+>> $t = 15$ minutes || Divide by $7$. || A1
+~rule Multiplying both sides | divide by $7$
+~check $15 \times 7 = 105$ liters.
+= $15$ minutes
+?? 105/7==15

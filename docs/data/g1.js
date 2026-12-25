@@ -766,7 +766,7 @@ window.UNITS.g1={
      "type": "frq",
      "level": "Advanced",
      "title": "A magic sum",
-     "stem": "In this square every row, column and diagonal has the same sum.\n\n| $1$ | $a$ | $-1$ |\n|---|---|---|\n| $-2$ | $b$ | $2$ |\n| $c$ | $d$ | $-1$ |",
+     "stem": "In this square every row, column and diagonal has the same sum.\n\n| $1$ ¦ $a$ ¦ $-1$\n| $-2$ ¦ $b$ ¦ $2$\n| $c$ ¦ $d$ ¦ $-1$",
      "parts": [
       {
        "label": "a",
@@ -1133,7 +1133,7 @@ window.UNITS.g1={
      "type": "frq",
      "level": "On-level",
      "title": "Along the coast",
-     "stem": "The table shows the height of four places compared with sea level.\n\n| Place | Lighthouse | Beach | Sea cave | Reef |\n|---|---|---|---|---|\n| Height (m) | $31$ | $3$ | $-8$ | $-17$ |",
+     "stem": "The table shows the height of four places compared with sea level.\n\n| Place ¦ Lighthouse ¦ Beach ¦ Sea cave ¦ Reef\n| Height (m) ¦ $31$ ¦ $3$ ¦ $-8$ ¦ $-17$",
      "parts": [
       {
        "label": "a",

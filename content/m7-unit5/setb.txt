@@ -1,0 +1,205 @@
+@@mcq 1 | Ratio with units
+What is the ratio of $2$ hours to $45$ minutes in simplest form?
+* $8 : 3$ :: $120 : 45$ divided by $15$.
+- $2 : 45$ :: Both times need the same unit first. ::: Kept hours and minutes mixed.
+- $3 : 8$ :: The order of the words sets the order of the ratio. ::: Swapped the two times.
+- $4 : 3$ :: An hour has $60$ minutes, so $2$ hours are $120$. ::: Used one hour only.
+~plan Change both times to minutes, then simplify.
+>> $120 : 45 = 8 : 3$ || Convert and divide by $15$.
+~rule Greatest common factor | $120$ and $45$
+~check Cross products match: eight lots of $45$ and three lots of $120$.
+?? 120*3==45*8
+@@mcq 2 | Same relationship
+A proportional relationship includes the point $(5, 8)$. Which other point belongs to it?
+* $(15, 24)$ :: Both coordinates are tripled.
+- $(8, 11)$ :: Adding $3$ to each changes the ratio. ::: Added the same amount.
+- $(8, 5)$ :: The order of the coordinates matters. ::: Swapped $x$ and $y$.
+- $(10, 13)$ :: Multiply both, do not add. ::: Doubled $x$ and added $5$ to $y$.
+~plan Look for the point with the same quotient $y \div x$.
+>> $\dfrac{24}{15} = \dfrac85$ || Compare the quotients.
+~rule Proportional relationship | $k = \dfrac85$
+~check $\dfrac85 = 1.6$ and $1.6 \times 15 = 24$.
+?? R(24,15)==R(8,5)
+@@mcq 3 | Which value
+Which value of $n$ makes $\dfrac{12}{n} = \dfrac{1.5}{2}$ true?
+* $n = 16$ :: $1.5n = 24$.
+- $n = 9$ :: The product to use is $12 \times 2$. ::: Multiplied $12$ by $1.5$ and halved.
+- $n = 12.5$ :: A ratio is kept by multiplying. ::: Added $0.5$ to $12$.
+- $n = 24$ :: That is $1.5n$, so divide once more. ::: Stopped early.
+~plan Cross multiply and divide.
+>> $1.5n = 24$, so $n = 16$ || Cross multiply.
+~rule Cross multiplication | $a = 12$, $b = n$, $c = 1.5$, $d = 2$
+~check $\dfrac{12}{16}$ and $\dfrac{1.5}{2}$ both equal $0.75$.
+?? 12/16==1.5/2
+@@mcq 4 | Run from rise
+A line has slope $\dfrac35$. Between two points it rises $12$ units. How far does it go to the right?
+* $20$ :: $\dfrac{12}{20} = \dfrac35$.
+- $7.2$ :: Rise is the top of the slope. ::: Multiplied $12$ by $\dfrac35$.
+- $14$ :: Keep the ratio by multiplying. ::: Added $2$ to $12$.
+- $60$ :: That is $12 \times 5$, which still needs dividing by $3$. ::: Stopped early.
+~plan Let $r$ be the run, and set rise over run equal to the slope.
+>> $\dfrac{12}{r} = \dfrac35$, so $r = 20$ || Solve for the run $r$.
+~rule Slope | rise $12$ over run $r$
+~check $20$ is four lots of $5$, and $12$ is four lots of $3$.
+?? R(12,20)==R(3,5)
+@@mcq 5 | Tripling
+$y$ varies directly with $x$. What happens to $y$ when $x$ is tripled?
+* $y$ is tripled :: $y = k(3x) = 3kx$.
+- $y$ increases by $3$ :: Multiplying $x$ multiplies $y$. ::: Added instead of multiplied.
+- $y$ is divided by $3$ :: The two move the same way. ::: Used the opposite kind of variation.
+- $y$ stays the same :: Only $k$ stays the same. ::: Confused $y$ with the constant.
+~plan Put $3x$ into $y = kx$.
+>> $k(3x) = 3(kx)$ || The new value is three times the old one.
+~rule Direct variation | $x$ replaced by $3x$
+~check With $k = 2$: $x = 4$ gives $8$, and $x = 12$ gives $24$.
+?? 2*12==3*2*4
+@@frq 1 | On-level | Two cars
+Car P goes $312$ km on $24$ liters of fuel. Car Q goes $14$ km on each liter.
+
+(a) [2] How far does car P go on one liter?
+~plan Divide kilometers by liters.
+>> $312 \div 24$ || Set up the rate. || M1
+~rule Unit rate | $312$ km over $24$ liters
+>> $13$ km per liter || Carry out the division. || A1
+~check $24$ liters at $13$ km each cover $312$ km.
+= $13$ km per liter
+?? 312/24==13
+(b) [2] For a $546$ km trip, how much less fuel does Q use than P?
+~plan Find the fuel for each car, then subtract.
+>> $546 \div 13 = 42$ and $546 \div 14 = 39$ || Divide the distance by each rate. || M1
+>> $3$ liters || Subtract. || A1
+~skip rule: this is two divisions and a difference
+~check $3$ liters would take car Q another $42$ km.
+= $3$ liters
+?? 546/13-546/14==3
+@@frq 2 | On-level | Three points
+The points $(2, 5)$, $(6, 15)$ and $(8, 21)$ are plotted.
+
+(a) [2] Do the three points come from a proportional relationship? Explain.
+~plan Compare the quotient of the coordinates at each point.
+>> $\dfrac52 = 2.5,\; \dfrac{15}{6} = 2.5,\; \dfrac{21}{8} = 2.625$ || Divide $y$ by $x$ at each point. || M1
+>> No, since the third quotient differs || State why. || R1
+~rule Proportional relationship | one constant $k$ is needed
+~check A line from the origin through $(2, 5)$ passes below $(8, 21)$.
+= No
+?? R(21,8)!=R(5,2)
+(b) [2] Change one coordinate of the third point so that all three fit.
+~plan Keep $x = 8$ and use $k = 2.5$.
+>> $2.5 \times 8$ || Multiply by the constant. || M1
+>> $(8, 20)$ || Write the corrected point. || A1
+~rule Proportional relationship | $k = 2.5$
+~check $\dfrac{20}{8}$ reduces to $\dfrac52$.
+= $(8, 20)$
+?? 2.5*8==20
+@@frq 3 | On-level | Protein
+A $250$ g serving of yogurt has $9$ g of protein.
+
+(a) [2] How much protein is in $600$ g?
+~plan Keep protein over yogurt on both sides.
+>> $\dfrac{9}{250} = \dfrac{x}{600}$ || Write the proportion with $x$ for the protein. || M1
+>> $x = 21.6$ g || Multiply both sides by $600$. || A1
+~rule Multiplying both sides | $c = 600$
+~check $600$ g is $2.4$ servings, and $2.4 \times 9 = 21.6$.
+= $21.6$ g
+?? 9*600/250==21.6
+(b) [2] How much yogurt gives $27$ g of protein?
+~plan $27$ g is a whole number of servings.
+>> $27 \div 9 = 3$ servings || Compare the protein amounts. || M1
+>> $750$ g || Multiply by the serving size. || A1
+~skip rule: this is a division and a product
+~check $750$ g holds three lots of $9$ g.
+= $750$ g
+?? 27/9*250==750
+@@frq 4 | On-level | A ski slope
+A ski run drops $45$ m over a horizontal distance of $180$ m, at a steady angle.
+
+(a) [2] Find the slope, going downhill from left to right.
+~plan A drop is a negative rise.
+>> $\dfrac{-45}{180}$ || Put the change in height over the horizontal change. || M1
+~rule Slope | rise $-45$ over run $180$
+>> $-0.25$ || Reduce the fraction. || A1
+~check Every $4$ m across loses $1$ m of height.
+= $-0.25$
+?? -45/180==-0.25
+(b) [2] At the same slope, how far does the run drop over $300$ m horizontally?
+~plan Multiply the slope by the horizontal distance.
+>> $-0.25 \times 300$ || Find the change in height. || M1
+>> A drop of $75$ m || State it as a drop. || A1
+~skip rule: this is one product
+~check $300$ m is five thirds of $180$ m, and five thirds of $45$ is $75$.
+= $75$ m
+?? 0.25*300==75
+@@frq 5 | On-level | Rope
+The mass of a rope varies directly with its length. An $8$ m length has a mass of $1.4$ kg.
+
+(a) [2] Write an equation for the mass $M$ of a length of $L$ meters.
+~plan Mass depends on length, so divide mass by length.
+>> $k = \dfrac{1.4}{8} = 0.175$ || Find the mass of one meter. || M1
+~rule Direct variation | $x = 8$, $y = 1.4$
+>> $M = 0.175L$ || Write the equation. || A1
+~check Eight meters at $0.175$ kg each weigh $1.4$ kg.
+= $M = 0.175L$
+?? 1.4/8==0.175
+(b) [2] What length has a mass of $5.6$ kg?
+~plan Solve the equation for $L$.
+>> $5.6 = 0.175L$ || Substitute the mass. || M1
+>> $L = 32$ m || Divide by $0.175$. || A1
+~rule Multiplying both sides | divide by $0.175$
+~check $5.6$ is four times $1.4$, and $32$ is four times $8$.
+= $32$ m
+?? R(56,10)/R(175,1000)==32
+@@frq 1,2,3 | Multistage | Running laps
+Maya runs $5$ laps of a $400$ m track in $8$ minutes at a steady speed.
+
+(a) [2] Find her speed in meters per minute.
+~plan Find the total distance, then divide by the time.
+>> $5 \times 400 \div 8$ || Total meters over minutes. || M1
+~rule Unit rate | $2000$ m over $8$ minutes
+>> $250$ m per minute || Work it out. || A1
+~check Eight minutes at $250$ m give $2000$ m.
+= $250$ m per minute
+?? 5*400/8==250
+(b) [2] How long would she take to run $3$ km at this speed?
+~plan Change kilometers to meters, then use the speed.
+>> $\dfrac{250}{1} = \dfrac{3000}{t}$ || Write the proportion with $t$ for minutes. || M1
+>> $t = 12$ minutes || Cross multiply and divide by $250$. || A1
+~rule Cross multiplication | $a = 250$, $b = 1$, $c = 3000$, $d = t$
+~check $12 \times 250 = 3000$ m.
+= $12$ minutes
+?? 3000/250==12
+(c) [3] Sam runs $1.2$ km in $5$ minutes. Who is faster, and by how many meters each minute?
+~plan Put Sam's speed in the same units.
+>> $1200 \div 5 = 240$ || Find Sam's meters per minute. || M1
+~rule Unit rate | $1200$ m over $5$ minutes
+>> Maya is faster || Compare $250$ with $240$. || A1
+>> by $10$ m per minute || Subtract. || A1
+~check In $5$ minutes Maya covers $1250$ m against $1200$ m.
+= Maya, by $10$ m per minute
+?? 2000/8-1200/5==10
+@@frq 3,4,5 | Multistage | A download
+A download has $84$ MB after $6$ seconds and $196$ MB after $14$ seconds. It began at $0$ MB.
+
+(a) [2] Find the slope of the graph of size against time.
+~plan Divide the change in size by the change in time.
+>> $\dfrac{196 - 84}{14 - 6}$ || Treat the readings as points. || M1
+~rule Slope | $(6, 84)$ and $(14, 196)$
+>> $14$ MB per second || Reduce the fraction. || A1
+~check Eight more seconds bring $112$ MB.
+= $14$
+?? R(196-84,8)==14
+(b) [2] Show that the size $S$ varies directly with the time $t$, and write the equation.
+~plan Both quotients $S \div t$ must equal the slope.
+>> $\dfrac{84}{6} = 14$ and $\dfrac{196}{14} = 14$ || Check the two readings. || M1
+>> $S = 14t$ || Write the equation. || A1
+~rule Direct variation | $k = 14$
+~check The equation gives $0$ MB at the start, as stated.
+= $S = 14t$
+?? 14*6==84 and 14*14==196
+(c) [2] The file is $1050$ MB. How long does the whole download take?
+~plan Solve for the time.
+>> $1050 = 14t$ || Substitute the size. || M1
+>> $t = 75$ seconds || Divide by $14$. || A1
+~rule Multiplying both sides | divide by $14$
+~check $75 \times 14 = 1050$ MB.
+= $75$ seconds
+?? 1050/14==75

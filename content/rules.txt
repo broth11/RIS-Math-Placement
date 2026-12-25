@@ -498,3 +498,4 @@ Signs in a quotient | same signs give a positive quotient, different signs a neg
 Change | $\text{change} = \text{new} - \text{old}$ | The change is what must be added to the old value to reach the new one.
 Fraction as a division | $\dfrac{a}{b} = a \div b$ | Sharing $a$ wholes among $b$ people gives each one $\dfrac{a}{b}$ of a whole.
 Multiplying both sides | if $a = b$, then $ac = bc$, and the same for dividing by a number that is not $0$ | Equal amounts stay equal when both are scaled in the same way.
+Unit rate | $\text{unit rate} = \dfrac{\text{amount}}{\text{number of units}}$ | Sharing the amount equally over all the units leaves the amount for one unit.

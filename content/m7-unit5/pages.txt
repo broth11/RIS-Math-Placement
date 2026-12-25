@@ -1,0 +1,470 @@
+@@page 1 | Ratios and rates | Ratios and unit rates | | Ratios and proportions | NC
+Write a ratio in simplest form, find a unit rate and compare rates.
+@@mcq Ratio
+A mix uses $18$ cups of flour and $12$ cups of oats. What is the ratio of flour to oats in simplest form?
+* $3 : 2$ :: Both numbers divide by $6$.
+- $2 : 3$ :: The order of the words sets the order of the numbers. ::: Swapped flour and oats.
+- $6 : 4$ :: This is equal, yet $6$ and $4$ still share a factor of $2$. ::: Stopped before simplest form.
+- $3 : 5$ :: The second number is the oats, not the total. ::: Compared flour with the whole mix.
+~plan Keep the order flour then oats, and divide both by their greatest common factor.
+>> $18 : 12 = 3 : 2$ || Divide both numbers by $6$.
+~rule Greatest common factor | $18$ and $12$
+~check $3 \times 12 = 36$ and $2 \times 18 = 36$ agree.
+?? 18*2==12*3
+@@mcq Unit rate
+Ira reads $132$ pages in $6$ days. What is the unit rate in pages per day?
+* $22$ :: $132 \div 6 = 22$.
+- $\dfrac{1}{22}$ :: That is days for each page. ::: Divided the wrong way round.
+- $126$ :: A rate comes from dividing. ::: Subtracted the days.
+- $792$ :: One day has fewer pages than six days. ::: Multiplied instead of dividing.
+~plan "Pages per day" means pages divided by days.
+>> $132 \div 6 = 22$ || Share the pages over the days.
+~rule Unit rate | $132$ pages over $6$ days
+~check $22 \times 6 = 132$ pages.
+?? 132/6==22
+@@mcq Better buy
+Shop A sells $8$ pens for $\$5.60$ and shop B sells $5$ pens for $\$3.75$. Which statement is true?
+* Shop A is cheaper for each pen :: $\$0.70$ against $\$0.75$.
+- Shop B is cheaper for each pen :: Compare the price of one pen, not the price of the pack. ::: Compared the two totals.
+- Both cost the same for each pen :: The two unit prices differ by $5$ cents. ::: Did not divide.
+- It cannot be decided because the packs differ :: One pen is a common unit for both. ::: Missed the unit price.
+~plan Find the price of one pen in each shop.
+>> $5.60 \div 8 = 0.70$ and $3.75 \div 5 = 0.75$ || Divide each price by its number of pens.
+~rule Unit rate | price over number of pens
+~check For $40$ pens, A charges $\$28$ and B charges $\$30$.
+?? 5.60/8<3.75/5
+@@frq Basic | A ratio and a rate
+(a) [2] A box has $45$ blue beads and $27$ red beads. Write the ratio of blue to red as a fraction in simplest form.
+~plan Put blue on top, then remove the common factor.
+>> $\dfrac{45}{27}$ || Write blue over red. || M1
+>> $\dfrac53$ || Divide the top and bottom by $9$. || A1
+~rule Equivalent fractions | $k = 9$, used backwards
+~check $5 \times 27 = 135$ and $3 \times 45 = 135$.
+= $\dfrac53$
+?? R(45,27)==R(5,3)
+(b) [2] Omar types $168$ words in $3.5$ minutes. Find the unit rate in words per minute.
+~plan Divide the words by the minutes.
+>> $168 \div 3.5$ || Set up the division. || M1
+~rule Unit rate | $168$ words over $3.5$ minutes
+>> $48$ words per minute || Carry out the division. || A1
+~check Three and a half minutes at $48$ gives $144 + 24$ words.
+= $48$ words per minute
+?? 168/3.5==48
+@@frq On-level | Two printers
+Printer A prints $84$ pages in $4$ minutes. Printer B prints $110$ pages in $5$ minutes.
+
+(a) [3] Which printer is faster? Show both unit rates.
+~plan Compare pages in one minute.
+>> $84 \div 4 = 21$ || Find the rate for A. || M1
+~rule Unit rate | pages over minutes
+>> $110 \div 5 = 22$ || Find the rate for B. || M1
+>> Printer B, by $1$ page each minute || Compare the two rates. || A1
+~check In $20$ minutes A makes $420$ pages and B makes $440$.
+= Printer B
+?? 110/5>84/4
+(b) [2] How long does printer B take to print $330$ pages?
+~plan Ask how many groups of $22$ pages fit into $330$.
+>> $330 \div 22$ || Divide the pages by the rate. || M1
+>> $15$ minutes || Work out the quotient. || A1
+~skip rule: this is one division
+~check $15 \times 22 = 330$ pages.
+= $15$ minutes
+?? 330/22==15
+@@frq Advanced | Fractions in a rate
+Noor runs $\dfrac34$ of a mile in $\dfrac18$ of an hour.
+
+(a) [3] Find the speed in miles per hour.
+~plan A speed is distance divided by time, even when both are fractions.
+>> $\dfrac34 \div \dfrac18$ || Divide the distance by the time. || M1
+~rule Unit rate | $\dfrac34$ mile over $\dfrac18$ hour
+>> $\dfrac34 \times 8$ || Multiply by the reciprocal. || M1
+~rule Dividing fractions | $\dfrac34$ by $\dfrac18$
+>> $6$ miles per hour || Reduce the fraction. || A1
+~check Eight stretches of one eighth of an hour give $8 \times \dfrac34$ miles.
+= $6$ miles per hour
+?? R(3,4)/R(1,8)==6
+(b) [2] At this speed, how many minutes does it take to run $2$ miles?
+~plan Find the time in hours, then change to minutes.
+>> $2 \div 6 = \dfrac13$ hour || Divide the distance by the speed. || M1
+>> $20$ minutes || Take one third of $60$ minutes. || A1
+~skip rule: this is one division and a change of unit
+~check In $20$ minutes there are a third of $6$ miles.
+= $20$ minutes
+?? R(2,6)*60==20
+@@page 2 | Proportional relationships | Recognizing proportional relationships; writing proportions | 1 | Ratios and proportions | NC
+Decide whether two quantities are proportional and write a proportion.
+@@mcq Table
+Which set of $(x, y)$ pairs is a proportional relationship?
+* $(2, 7),\; (4, 14),\; (6, 21)$ :: Every quotient $y \div x$ is $3.5$.
+- $(1, 4),\; (2, 6),\; (3, 8)$ :: Equal steps are not enough, the quotient must stay fixed. ::: Looked only at the steps.
+- $(2, 4),\; (3, 9),\; (4, 16)$ :: The quotients are $2$, $3$ and $4$. ::: Saw a pattern and stopped.
+- $(1, 5),\; (2, 5),\; (3, 5)$ :: Here $y$ stays fixed while $x$ changes. ::: Took a constant value for a constant rate.
+~plan Work out $y \div x$ for every pair and see whether it stays the same.
+>> $7 \div 2 = 14 \div 4 = 21 \div 6 = 3.5$ || Divide in each pair.
+~rule Proportional relationship | $k = 3.5$
+~check Doubling $x$ from $2$ to $4$ doubles $y$ from $7$ to $14$.
+?? 7/2==14/4 and 14/4==21/6
+@@mcq Graph
+The graph of a relationship is a straight line. When is the relationship proportional?
+* When the line passes through $(0, 0)$ :: Zero of one quantity then goes with zero of the other.
+- Whenever the line goes up :: A line can rise and still miss the origin. ::: Took rising to mean proportional.
+- When the line crosses the $y$-axis above $0$ :: There $y$ is not $0$ when $x$ is $0$. ::: Picked a line with a starting amount.
+- Only when the line rises $1$ for each step of $1$ :: Any constant rate is allowed. ::: Thought the rate must be $1$.
+~plan Recall what a proportional graph looks like: straight, and through one special point.
+>> Straight and through $(0, 0)$ || Both conditions are needed.
+~rule Proportional relationship | the graph of $y = kx$
+~check Putting $x = 0$ into $y = kx$ gives $y = 0$ for every $k$.
+?? 5*0==0
+@@mcq Write it
+Seven tickets cost $\$31.50$. Which proportion gives the cost $c$ of $12$ tickets?
+* $\dfrac{7}{31.50} = \dfrac{12}{c}$ :: Tickets over cost on both sides.
+- $\dfrac{7}{31.50} = \dfrac{c}{12}$ :: The two sides need the same order. ::: Flipped one side.
+- $\dfrac{7}{12} = \dfrac{c}{31.50}$ :: More tickets must cost more in the same ratio. ::: Matched the wrong quantities.
+- $\dfrac{31.50}{12} = \dfrac{c}{7}$ :: $\$31.50$ pays for $7$ tickets, not $12$. ::: Paired the price with the wrong number.
+~plan Put the same quantity on top on both sides.
+>> $\dfrac{7}{31.50} = \dfrac{12}{c}$ || Write tickets over cost twice.
+~rule Equivalent fractions | the two rates name the same price
+~check It gives $c = 54$, and $\$54$ for $12$ is $\$4.50$ each, the same as for $7$.
+?? R(7,1)/R(315,10)==R(12,54)
+@@frq Basic | Check a table
+| $x$ ¦ $4$ ¦ $6$ ¦ $10$
+| $y$ ¦ $10$ ¦ $15$ ¦ $25$
+
+(a) [2] Is $y$ proportional to $x$? Show how you know.
+~plan Divide each $y$ by its $x$.
+>> $\dfrac{10}{4} = \dfrac{15}{6} = \dfrac{25}{10} = 2.5$ || Find all three quotients. || M1
+>> Yes, the quotient is always $2.5$ || State the conclusion with the reason. || R1
+~rule Proportional relationship | $k = 2.5$
+~check $x = 10$ is $4 + 6$, and $y = 25$ is $10 + 15$.
+= Yes
+?? R(10,4)==R(15,6) and R(15,6)==R(25,10)
+(b) [1] Write an equation that relates $x$ and $y$.
+~plan Use the constant quotient.
+>> $y = 2.5x$ || Multiply $x$ by the rate. || A1
+~rule Proportional relationship | $k = 2.5$
+~check At $x = 6$ the equation gives $15$.
+= $y = 2.5x$
+?? 2.5*6==15
+@@frq On-level | A ride with a fee
+A ride costs $\$2$ to start and then $\$1.50$ for each kilometer.
+
+| Kilometers ¦ $1$ ¦ $2$ ¦ $4$
+| Cost (dollars) ¦ $3.50$ ¦ $5.00$ ¦ $8.00$
+
+(a) [2] Is the cost proportional to the distance? Explain.
+~plan Find the cost for each kilometer in every column.
+>> $3.50,\; 2.50,\; 2.00$ per km || Divide each cost by its distance. || M1
+>> No, the rate is not constant || Compare the quotients. || R1
+~rule Unit rate | cost over kilometers
+~check A trip of $0$ km would still cost $\$2$, so the graph misses the origin.
+= No
+?? R(35,10)/1!=R(5,1)/2
+(b) [2] What single change to the price would make it proportional? Find the cost of $4$ km then.
+~plan A proportional price has nothing extra at the start.
+>> Take away the starting charge || Name the change. || A1
+>> $4 \times 1.50 = \$6$ || Find the new cost. || A1
+~rule Proportional relationship | $k = 1.50$
+~check The new quotient $6 \div 4$ is $1.50$ again.
+= Remove the fee, then $\$6$
+?? 4*1.5==6
+@@frq Advanced | Mixing paint
+Green paint is made with $3$ liters of blue for every $5$ liters of yellow.
+
+(a) [3] Write and solve a proportion for the liters $y$ of yellow needed with $12$ liters of blue.
+~plan Keep blue over yellow on both sides.
+>> $\dfrac35 = \dfrac{12}{y}$ || Write the two ratios. || M1
+>> $3y = 60$ || Cross multiply. || M1
+~rule Cross multiplication | $a = 3$, $b = 5$, $c = 12$, $d = y$
+>> $y = 20$ liters || Divide by $3$. || A1
+~check Four batches of $3$ and $5$ give $12$ and $20$.
+= $20$ liters
+?? R(3,5)==R(12,20)
+(b) [2] How much blue is in $32$ liters of the green paint?
+~plan The whole batch has $3 + 5$ equal parts.
+>> $\dfrac{3}{8} \times 32$ || Take the blue share of the total. || M1
+>> $12$ liters || Work out the product. || A1
+~skip rule: this takes a fraction of a total
+~check The rest, $20$ liters, is yellow, which matches part (a).
+= $12$ liters
+?? R(3,8)*32==12
+@@page 3 | Solving proportions | Solving proportions | 2 | Ratios and proportions | NC
+Find the missing number in a proportion.
+@@mcq Whole answer
+Solve $\dfrac{x}{12} = \dfrac{5}{8}$.
+* $x = 7.5$ :: $8x = 60$.
+- $x = 19.2$ :: Multiply $12$ by $5$, then divide by $8$. ::: Flipped the second ratio.
+- $x = 9$ :: Adding the same amount does not keep a ratio. ::: Added $12 - 8$ to $5$.
+- $x = 60$ :: That is $8x$, not $x$. ::: Forgot the last division.
+~plan Cross multiply, then divide.
+>> $8x = 60$, so $x = 7.5$ || Cross multiply and divide by $8$.
+~rule Cross multiplication | $a = x$, $b = 12$, $c = 5$, $d = 8$
+~check As decimals, each side of the proportion comes to $0.625$.
+?? R(75,10)/12==R(5,8)
+@@mcq Unknown below
+Solve $\dfrac{9}{y} = \dfrac{6}{14}$.
+* $y = 21$ :: $6y = 126$.
+- $y = 17$ :: A ratio is kept by multiplying, not adding. ::: Added $14 - 6$ to $9$.
+- $y = \dfrac{27}{7}$ :: The product to use is $9 \times 14$. ::: Multiplied straight across.
+- $y = 126$ :: Divide by $6$ as the last step. ::: Stopped at $6y$.
+~plan The unknown is below, and cross multiplying brings it up.
+>> $6y = 126$, so $y = 21$ || Cross multiply and divide by $6$.
+~rule Cross multiplication | $a = 9$, $b = y$, $c = 6$, $d = 14$
+~check $\dfrac{9}{21}$ and $\dfrac{6}{14}$ both reduce to $\dfrac37$.
+?? R(9,21)==R(6,14)
+@@mcq A sum on top
+Solve $\dfrac{t + 1}{4} = \dfrac{9}{6}$.
+* $t = 5$ :: $t + 1 = 6$.
+- $t = 6$ :: That is the value of $t + 1$. ::: Stopped one step early.
+- $t = 7$ :: Undo $+1$ by subtracting. ::: Added $1$ at the end.
+- $t = \dfrac{35}{6}$ :: The whole of $t + 1$ is multiplied by $6$. ::: Multiplied only $t$ by $6$.
+~plan Treat $t + 1$ as one quantity first.
+>> $t + 1 = 4 \times \dfrac96 = 6$ || Multiply both sides by $4$.
+>> $t = 5$ || Subtract $1$.
+~rule Multiplying both sides | $c = 4$
+~check With $t = 5$ the left side is $\dfrac64$, which equals one and a half, like the right side.
+?? R(6,4)==R(9,6)
+@@frq Basic | Two proportions
+(a) [2] $\dfrac{n}{15} = \dfrac{4}{6}$
+~plan Cross multiply.
+>> $6n = 60$ || Form the two cross products. || M1
+~rule Cross multiplication | $a = n$, $b = 15$, $c = 4$, $d = 6$
+>> $n = 10$ || Divide by $6$. || A1
+~check Both sides equal two thirds.
+= $n = 10$
+?? R(10,15)==R(4,6)
+(b) [2] $\dfrac{2.4}{m} = \dfrac{3}{7.5}$
+~plan The same method works with decimals.
+>> $3m = 18$ || Cross multiply $2.4$ with $7.5$. || M1
+~rule Cross multiplication | $a = 2.4$, $b = m$, $c = 3$, $d = 7.5$
+>> $m = 6$ || Divide by $3$. || A1
+~check Putting $6$ back, the two quotients each give $0.4$.
+= $m = 6$
+?? 2.4*7.5==3*6
+@@frq On-level | Fuel for a trip
+A car uses $9$ liters of fuel to travel $126$ km, and it keeps using fuel at that rate.
+
+(a) [3] Write and solve a proportion for the liters $f$ needed for $350$ km.
+~plan Put liters over kilometers on both sides.
+>> $\dfrac{9}{126} = \dfrac{f}{350}$ || Write the proportion. || M1
+>> $126f = 3150$ || Cross multiply. || M1
+~rule Cross multiplication | $a = 9$, $b = 126$, $c = f$, $d = 350$
+>> $f = 25$ liters || Divide by $126$. || A1
+~check One liter takes the car $14$ km, and $25 \times 14 = 350$.
+= $25$ liters
+?? R(9,126)==R(25,350)
+(b) [2] How far can the car go on $40$ liters?
+~plan Use the distance for one liter.
+>> $126 \div 9 = 14$ km per liter || Find the unit rate. || M1
+~rule Unit rate | kilometers over liters
+>> $560$ km || Multiply by $40$. || A1
+~check $560$ km is $1.6$ times $350$ km, and $40$ is $1.6$ times $25$.
+= $560$ km
+?? 14*40==560
+@@frq Advanced | Walkers and riders
+The ratio of students who walk to students who take the bus is $2 : 7$. There are $85$ more bus riders than walkers.
+
+(a) [3] Write a proportion using $w$ for the number of walkers, and find $w$.
+~plan Bus riders are $w + 85$, so one unknown is enough.
+>> $\dfrac{w}{w + 85} = \dfrac27$ || Write walkers over bus riders. || M1
+>> $7w = 2w + 170$ || Cross multiply and expand. || M1
+~rule Cross multiplication | $a = w$, $b = w + 85$, $c = 2$, $d = 7$
+>> $w = 34$ || Subtract $2w$ and divide by $5$. || A1
+~check With $34$ walkers there are $119$ riders, and $34 : 119$ reduces to $2 : 7$.
+= $w = 34$
+?? R(34,119)==R(2,7)
+(b) [2] What fraction of these students walk?
+~plan The total has $2 + 7$ parts.
+>> $\dfrac{34}{34 + 119}$ || Put walkers over everyone counted. || M1
+>> $\dfrac29$ || Reduce the fraction. || A1
+~rule Equivalent fractions | $k = 17$, used backwards
+~check Two parts out of nine equal parts is the same share.
+= $\dfrac29$
+?? R(34,153)==R(2,9)
+@@page 4 | Slope | Finding and interpreting slope | 3 | Ratios and proportions | NC
+Measure how steep a line is from two points or from its graph.
+@@mcq Two points
+What is the slope of the line through $(2, 3)$ and $(6, 11)$?
+* $2$ :: A rise of $8$ over a run of $4$.
+- $\dfrac12$ :: Rise goes on top. ::: Put the run over the rise.
+- $-2$ :: Subtract in the same order top and bottom. ::: Mixed the order of the points.
+- $8$ :: The rise must be shared over the run. ::: Gave only the change in $y$.
+~plan Divide the change in $y$ by the change in $x$.
+>> $m = \dfrac{11 - 3}{6 - 2} = 2$ || Put the two points into the formula.
+~rule Slope | $(2, 3)$ and $(6, 11)$
+~check Going $4$ right from $(2, 3)$ at $2$ up per step lands on height $11$.
+?? R(11-3,6-2)==2
+@@mcq From a graph
+What is the slope of the line in the graph?
+
+[[plot -1 6 -3 4 | grid | line -0.5,1 | pt 0,1 ne (0, 1) | pt 4,-1 ne (4, −1)]]
+
+* $-\dfrac12$ :: Down $2$ for $4$ across.
+- $\dfrac12$ :: The line falls from left to right. ::: Ignored the direction.
+- $-2$ :: Rise goes over run. ::: Turned the fraction over.
+- $1$ :: That is where the line crosses the $y$-axis. ::: Read the intercept instead.
+~plan Read two clear points and compare the changes.
+>> $\text{slope} = \dfrac{-1 - 1}{4 - 0} = -\dfrac12$ || Use the two labelled points.
+~rule Slope | $(0, 1)$ and $(4, -1)$
+~check Two steps right should drop $1$, which gives the point $(2, 0)$ on the line.
+?? R(-1-1,4)==R(-1,2)
+@@mcq Meaning
+A line has slope $\dfrac34$. What does this mean?
+* It rises $3$ units for every $4$ units to the right :: Rise is on top.
+- It rises $4$ units for every $3$ units to the right :: The top number is the rise. ::: Swapped rise and run.
+- It passes through the point $(4, 3)$ :: Slope gives steepness, not a fixed point. ::: Read the slope as a point.
+- It falls $3$ units for every $4$ units to the right :: A positive slope goes up. ::: Read the wrong direction.
+~plan Read the fraction as rise over run.
+>> Rise $3$, run $4$, upward || The sign is positive.
+~rule Slope | rise $3$ over run $4$
+~check Eight across would rise $6$, and $6 \div 8 = 0.75$.
+?? R(6,8)==R(3,4)
+@@frq Basic | Two slopes
+(a) [2] Find the slope of the line through $(1, 2)$ and $(5, 12)$.
+~plan Change in $y$ over change in $x$.
+>> $\dfrac{12 - 2}{5 - 1}$ || Substitute both points. || M1
+~rule Slope | $(1, 2)$ and $(5, 12)$
+>> $\dfrac52$ || Reduce the fraction. || A1
+~check Four steps of $2.5$ climb $10$.
+= $\dfrac52$
+?? R(10,4)==R(5,2)
+(b) [2] Find the slope of the line through $(-2, 5)$ and $(4, 2)$.
+~plan Take care with the negative coordinate.
+>> $\dfrac{2 - 5}{4 - (-2)}$ || Substitute in the same order. || M1
+~rule Slope | $(-2, 5)$ and $(4, 2)$
+>> $-\dfrac12$ || Reduce the fraction. || A1
+~check The second point is to the right and lower, so a negative value fits.
+= $-\dfrac12$
+?? R(2-5,4+2)==R(-1,2)
+@@frq On-level | A cyclist
+The graph shows the distance a cyclist covers at a steady speed.
+
+[[plot -0.5 4 -5 45 | step 1 10 | line 17,0 | pt 2,34 nw (2, 34) | xl Time (h) | yl Distance (km)]]
+
+(a) [2] Find the slope of the line and say what it means.
+~plan Use the origin and the marked point.
+>> $\dfrac{34 - 0}{2 - 0} = 17$ || Divide the change in distance by the change in time. || M1
+~rule Slope | $(0, 0)$ and $(2, 34)$
+>> The cyclist goes $17$ km each hour || Give the number its units. || A1
+~check Two hours at $17$ km per hour is $34$ km.
+= $17$ km per hour
+?? R(34,2)==17
+(b) [2] How far does the cyclist go in $3.5$ hours?
+~plan Distance is the slope times the time.
+>> $17 \times 3.5$ || Multiply speed by time. || M1
+>> $59.5$ km || Work out the product. || A1
+~skip rule: this is one product
+~check Three hours give $51$ km and half an hour adds $8.5$ km.
+= $59.5$ km
+?? 17*3.5==59.5
+@@frq Advanced | Two ramps
+Ramp A rises $0.9$ m over a horizontal distance of $12$ m. Ramp B rises $0.6$ m over $7.5$ m.
+
+(a) [3] Which ramp is steeper?
+~plan Steepness is rise divided by run, so compare the two slopes.
+>> $\dfrac{0.9}{12} = 0.075$ || Find the slope of A. || M1
+~rule Slope | rise over run for each ramp
+>> $\dfrac{0.6}{7.5} = 0.08$ || Find the slope of B. || M1
+>> Ramp B || Compare the two values. || A1
+~check Over $60$ m, A would climb $4.5$ m and B would climb $4.8$ m.
+= Ramp B
+?? 0.6/7.5>0.9/12
+(b) [2] A rule says a ramp's slope can be at most $\dfrac{1}{12}$. What is the greatest rise for a ramp $9$ m long horizontally?
+~plan At the limit, rise over run equals $\dfrac{1}{12}$.
+>> $\dfrac{r}{9} = \dfrac{1}{12}$ || Write the limit with $r$ for the rise. || M1
+>> $r = 0.75$ m || Multiply both sides by $9$. || A1
+~rule Multiplying both sides | $c = 9$
+~check $0.75 \div 9$ equals $1 \div 12$.
+= $0.75$ m
+?? R(75,100)/9==R(1,12)
+@@page 5 | Direct variation | Direct variation | 3, 4 | Ratios and proportions | NC
+Recognize $y = kx$, find $k$ and use it.
+@@mcq Recognize
+Which equation shows direct variation?
+* $y = -4x$ :: It has the form $y = kx$ with $k = -4$.
+- $y = x - 4$ :: Taking $4$ away means $(0, 0)$ is not on the line. ::: Chose an added constant.
+- $xy = -4$ :: Here $y$ shrinks in size as $x$ grows. ::: Took any product for direct variation.
+- $y = -4x + 1$ :: The extra $1$ stops $y \div x$ from being constant. ::: Looked only at the $x$ term.
+~plan Look for $y$ equal to a number times $x$, with nothing added.
+>> $y = -4x$ || It matches $y = kx$.
+~rule Direct variation | $k = -4$
+~check At $x = 2$ and $x = 5$ the quotient $y \div x$ is $-4$ both times.
+?? -4*2/2==-4*5/5
+@@mcq Find k
+$y$ varies directly with $x$, and $y = 21$ when $x = 6$. What is the constant $k$?
+* $3.5$ :: $21 \div 6$.
+- $\dfrac27$ :: $k$ is $y$ over $x$. ::: Divided $x$ by $y$.
+- $15$ :: Direct variation multiplies. ::: Subtracted.
+- $126$ :: That is the product, which belongs to a different kind of variation. ::: Multiplied.
+~plan The constant is $y$ divided by $x$.
+>> $k = \dfrac{21}{6} = 3.5$ || Divide the two values.
+~rule Direct variation | $x = 6$, $y = 21$
+~check Six lots of $3.5$ bring back $y = 21$.
+?? R(21,6)==R(7,2)
+@@mcq Use it
+$y$ varies directly with $x$, and $y = 18$ when $x = 4$. What is $y$ when $x = 10$?
+* $45$ :: $k = 4.5$.
+- $24$ :: Adding the same amount to both is not direct variation. ::: Added $6$ to $18$.
+- $72$ :: Multiply $10$ by $k$, not by $4$. ::: Multiplied $18$ by $4$.
+- $7.2$ :: That divides the known values the wrong way. ::: Found $18 \times 4 \div 10$.
+~plan Find $k$ first, then use it.
+>> $k = 4.5$, so $y = 4.5 \times 10 = 45$ || Divide, then multiply.
+~rule Direct variation | $x = 4$, $y = 18$
+~check Both variables grew by the same factor, $2.5$.
+?? R(18,4)*10==45
+@@frq Basic | Find the equation
+$y$ varies directly with $x$, and $y = 15$ when $x = 25$.
+
+(a) [2] Write the equation.
+~plan Find $k$, then write $y = kx$.
+>> $k = \dfrac{15}{25} = 0.6$ || Divide $y$ by $x$. || M1
+~rule Direct variation | $x = 25$, $y = 15$
+>> $y = 0.6x$ || Put $k$ into the form. || A1
+~check The equation must return $15$ when $25$ goes in, and it does.
+= $y = 0.6x$
+?? R(15,25)==R(6,10)
+(b) [1] Find $y$ when $x = 40$.
+~plan Substitute into the equation.
+>> $0.6 \times 40 = 24$ || Multiply. || A1
+~skip rule: this is substitution
+~check The quotient $24 \div 40$ is still $0.6$.
+= $24$
+?? 0.6*40==24
+@@frq On-level | A spring
+The stretch $d$ of a spring varies directly with the mass $m$ hung on it. A $250$ g mass stretches it $6$ cm.
+
+(a) [2] Write an equation for $d$ in terms of $m$.
+~plan Stretch is the quantity that depends on mass, so $k$ is stretch over mass.
+>> $k = \dfrac{6}{250} = 0.024$ || Divide the stretch by the mass. || M1
+~rule Direct variation | $m = 250$, $d = 6$
+>> $d = 0.024m$ || Write the equation. || A1
+~check $0.024 \times 250 = 6$ cm.
+= $d = 0.024m$
+?? R(6,250)==R(24,1000)
+(b) [2] What mass stretches the spring $9$ cm?
+~plan Set $d$ equal to $9$ and solve.
+>> $9 = 0.024m$ || Substitute the stretch. || M1
+>> $m = 375$ g || Divide by $0.024$. || A1
+~rule Multiplying both sides | divide by $0.024$
+~check $9$ cm is one and a half times $6$ cm, and $375$ g is one and a half times $250$ g.
+= $375$ g
+?? R(24,1000)*375==9
+@@frq Advanced | A line through the origin
+The graph of a direct variation passes through $(4, -10)$.
+
+(a) [3] Find the constant of variation and the value of $y$ when $x = -6$.
+~plan One point is enough, because the line also goes through $(0, 0)$.
+>> $k = \dfrac{-10}{4} = -2.5$ || Divide $y$ by $x$. || M1
+~rule Direct variation | $x = 4$, $y = -10$
+>> $y = -2.5 \times (-6)$ || Substitute $x = -6$. || M1
+>> $y = 15$ || Multiply two negatives. || A1
+~check The point $(-6, 15)$ is on the other side of the origin, higher up, as a falling line should be.
+= $k = -2.5$, $y = 15$
+?? R(-10,4)*(-6)==15
+(b) [2] Does the graph of $3y = 7x$ also show direct variation? Explain.
+~plan Rearrange it so that $y$ is alone.
+>> $y = \dfrac73 x$ || Divide both sides by $3$. || M1
+~rule Multiplying both sides | divide by $3$
+>> Yes, it has the form $y = kx$ || Name the form and the constant. || R1
+~check The point $(3, 7)$ and the origin both fit $3y = 7x$.
+= Yes, with $k = \dfrac73$
+?? 3*R(7,3)*5==7*5
