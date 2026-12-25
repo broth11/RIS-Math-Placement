@@ -12,6 +12,7 @@ from sympy import *
 
 x, y = symbols('x y')
 k, n, p, m, c = symbols('k n p m c', real=True)
+a, b, h, r, s, t, u, w, z = symbols('a b h r s t u w z', real=True)
 R = Rational
 def _f(v): return float(re(N(v)))      # re is sympy's real part
 def near(got, want, tol=0.0051):
@@ -32,7 +33,7 @@ def invn(area, m, s): return _n.ppf(area, m, s)
 
 ROOT = Path(__file__).resolve().parent.parent / 'content'
 bad = total = 0
-for unit in sys.argv[1:] or [f'm9r-unit{i}' for i in range(1, 7)] + [f'm10r-unit{i}' for i in range(1, 5)] + ['m10a-unit1', 'm10a-unit2', 'm10a-unit3', 'm8-shared'] + [f'm8r-unit{i}' for i in range(1, 11)] + [f'm8a-unit{i}' for i in range(1, 12)]:
+for unit in sys.argv[1:] or [f'm9r-unit{i}' for i in range(1, 7)] + [f'm10r-unit{i}' for i in range(1, 5)] + ['m10a-unit1', 'm10a-unit2', 'm10a-unit3', 'm8-shared'] + [f'm8r-unit{i}' for i in range(1, 11)] + [f'm8a-unit{i}' for i in range(1, 12)] + [f.name for f in sorted(ROOT.glob('apc-unit*'))]:
     for name in sorted(f.name for f in (ROOT / unit).glob('*.txt')):
         head, need = '', None
         for i, line in enumerate((ROOT / unit / name).read_text(encoding='utf-8').splitlines(), 1):

@@ -47,6 +47,8 @@ UNITS = {
     "a1": ("m10a-unit1", 1, "Quadratics and Complex Numbers"),
     "a2": ("m10a-unit2", 2, "Polynomials"),
     "a3": ("m10a-unit3", 3, "Counting Techniques and Probability Distributions"),
+    # AP Precalculus (p): practice for students entering AP Calculus.
+    "p1": ("apc-unit1", 1, "Polynomial and Rational Functions"),
 }
 
 def err(where, msg):
@@ -291,8 +293,11 @@ def pages(unit):
     for i, p in enumerate(out):
         if any(isinstance(u, int) and u not in order[:i] for u in p["uses"]): err(f"page {p['n']}", "uses a later page")
         lv = [q["level"] for q in p["qs"] if q["type"] == "frq"]
-        if lv != ["Basic", "On-level", "Advanced"]: err(f"page {p['n']}", f"FRQ levels are {lv}")
-        if sum(q["type"] == "mcq" for q in p["qs"]) > 4: err(f"page {p['n']}", "more than 4 MCQs")
+        # AP Precalculus pages have two On-level FRQs and five MCQs; every other course has one and at most four.
+        apc = unit.startswith("p")
+        if lv != (["Basic", "On-level", "On-level", "Advanced"] if apc else ["Basic", "On-level", "Advanced"]): err(f"page {p['n']}", f"FRQ levels are {lv}")
+        mc = sum(q["type"] == "mcq" for q in p["qs"])
+        if mc != 5 if apc else mc > 4: err(f"page {p['n']}", f"{mc} MCQs")
         for b in p["blocks"]:
             for g in re.findall(r"\[\[desmos ([\w-]+)\]\]", b["t"]):
                 if g not in p["graphs"]: err(f"page {p['n']}", f"no graph {g}")

@@ -24,9 +24,11 @@ const COURSES = {
     later: ['Exponential and Logarithmic Functions', 'Non-Right Triangle Trigonometry', 'Circular Functions', 'Sets, Venn Diagrams and Probability']},
   'ib-maa-sl': {name: 'IB MAA SL', based: 'Math 10 Regular', units: ['t1', 't2', 't3', 't4'], first: 5,
     later: ['Exponential and Logarithmic Functions', 'Non-Right Triangle Trigonometry', 'Circular Functions', 'Sets, Venn Diagrams and Probability']},
+  'ap-calculus': {name: 'AP Calculus AB or BC', based: 'AP Precalculus', units: ['p1'], first: 2,
+    later: ['Exponential and Logarithmic Functions', 'Trigonometric and Polar Functions', 'More Topics on the Placement Test']},
 };
 const CLASSES = ['math-9-regular', 'math-9-accelerated', 'math-10-regular', 'math-10-accelerated', 'ap-precalculus',
-  'AP Calculus AB or BC', 'AP Statistics', 'ib-mai-sl', 'ib-mai-hl', 'ib-maa-sl', 'ib-maa-hl'];
+  'ap-calculus', 'AP Statistics', 'ib-mai-sl', 'ib-mai-hl', 'ib-maa-sl', 'ib-maa-hl'];
 
 const pagesIn = u => Object.fromEntries(u.pages.map(p => [p.n, p]));
 // A unit as one course sees it. Pages are renumbered (no) when some are left out; p.n stays fixed for links.

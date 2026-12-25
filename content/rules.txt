@@ -371,3 +371,17 @@ Hemisphere volume | $V = \dfrac23 \pi r^3$ | A half sphere is half of $\dfrac43 
 Composite solid | volume of the whole $=$ sum of its parts, with any hole taken away | Parts that do not overlap fill the space once each.
 Measurement error | error $= |\text{measured} - \text{true}|$ | The smaller the gap from the true value, the more accurate the measurement is.
 Sensible accuracy | give a product to the fewest significant figures among its measurements | A measurement is only known to its last figure, so extra figures in the answer are not real.
+Concavity | concave up: the rate of change is increasing; concave down: the rate of change is decreasing | The graph bends upward when each step up is bigger than the one before it, and downward when each step up is smaller.
+Rate of change at a point | average rates of change over smaller and smaller intervals around the point | A very short piece of a smooth curve is almost a straight line, so the slope across it is close to the slope at the point.
+Quadratic rates of change | over equal intervals, the average rates of change of a quadratic change by the same amount each time | For $x^2$ the rates over unit steps are $1$, $3$, $5$: they rise by $2$ every time.
+Extrema between zeros | between two different real zeros, a polynomial has a local maximum or minimum | The graph leaves the axis at one zero and has to turn back to reach the next one.
+Even degree extremum | a polynomial of even degree has a global maximum or a global minimum | Both ends go the same way, so the graph has a lowest point when they rise and a highest point when they fall.
+Point of inflection | a point where the graph changes from concave up to concave down, or the reverse | The rate of change stops increasing and starts decreasing there, or the reverse.
+Constant differences | for equal steps in $x$, the degree is the number of the first difference row that is constant | Each round of subtracting lowers the degree by one, as $x^2$ gives odd numbers and then a constant $2$.
+Sign of a product | a product is negative when it has an odd number of negative factors | Each pair of negative factors makes a positive.
+Sign of a rational function | a rational function can change sign only at a zero or where it is undefined | Between those inputs no factor on the top or the bottom changes sign.
+End behavior of a rational function | compare degrees: top smaller, $y = 0$; equal, the ratio of leading coefficients; top larger, no horizontal asymptote | For very large $|x|$ only the leading terms matter, and their quotient shows what happens.
+Slant asymptote | when the top has degree one more than the bottom, the quotient of the division is the slant asymptote | The division writes the function as a line plus a fraction that shrinks to $0$.
+Vertical asymptote | a factor of the denominator that does not cancel gives a vertical asymptote where it is $0$ | Near that input the bottom is tiny and the top is not, so the quotient is huge.
+Height of a hole | the $y$-coordinate of a hole is the value of the simplified function there | The simplified function matches the original everywhere except at that one input, so it shows where the graph is heading.
+Binomial theorem | $(a + b)^n$ has the terms $\dbinom{n}{r}a^{n - r}b^r$ for $r = 0$ to $n$ | Each term comes from choosing $b$ from $r$ of the $n$ brackets, and there are $\dbinom{n}{r}$ ways to choose them.
