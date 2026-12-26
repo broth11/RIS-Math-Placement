@@ -12965,6 +12965,10 @@ window.UNITS.a1={
        "y": "No real number has a negative square or fourth power, so there is no real even root of a negative number."
       },
       {
+       "f": "[[plot -4 7 -8 14 | fn 10+3x-x^2 | under 10+3x-x^2 ; -2 5 | pt -2,0 nw −2 | pt 5,0 ne 5]]",
+       "c": "The expression under the root is not negative between −2 and 5."
+      },
+      {
        "w": "$x^2 - 3x - 10 \\le 0$",
        "r": "Multiply every term by $-1$ and reverse the inequality.",
        "m": "",
@@ -13010,10 +13014,6 @@ window.UNITS.a1={
       },
       {
        "n": "Interval notation, $[-2, 5]$, is also accepted."
-      },
-      {
-       "f": "[[plot -4 7 -8 14 | fn 10+3x-x^2 | under 10+3x-x^2 ; -2 5 | pt -2,0 nw −2 | pt 5,0 ne 5]]",
-       "c": "The expression under the root is not negative between −2 and 5."
       },
       {
        "k": "At $x = 0$ the number under the root is $10$, but at $x = 6$ it is $-8$."

@@ -98,8 +98,8 @@ $f(x) = -(x + 3)(x - 1)(x - 4)$
 ~plan The sign "$\ge 0$" means on or above the axis, so the zeros themselves are included.
 >> Zeros $-3, 1, 4$ || Split the line at the zeros. || M1
 ~rule Sign between zeros
->> $(-\infty, -3] \cup [1, 4]$ || Pick the pieces on or above the axis, with square brackets at the zeros. || A1
 >> [[plot -5 6 -20 20 | -1,2,11,-12 | under -(x+3)(x-1)(x-4) ; -5 -3 | under -(x+3)(x-1)(x-4) ; 1 4 | pt -3,0 ne −3 | pt 1,0 nw 1 | pt 4,0 ne 4]] || The shaded parts are above the x-axis.
+>> $(-\infty, -3] \cup [1, 4]$ || Pick the pieces on or above the axis, with square brackets at the zeros. || A1
 ~check $f(2) = 10$ is positive inside the answer and $f(0) = -12$ is negative outside it.
 = $(-\infty, -3] \cup [1, 4]$
 ?? -(-4+3)*(-4-1)*(-4-4)>0 and -(2+3)*(2-1)*(2-4)>0
@@ -222,9 +222,9 @@ Squares of side $x$ cm are cut from the corners of a $16$ cm by $10$ cm sheet, a
 
 (a) [2] Write the volume $V(x)$ in factored form and state the possible values of $x$.
 ~plan Each cut removes $x$ from both ends of a side, and the height is the size of the cut.
+>> [[solid box 9 5 2.2 | w 16 − 2x | d 10 − 2x | h x]] || After folding, each side of the sheet is shorter by two corner squares.
 >> $V(x) = x(16 - 2x)(10 - 2x)$ || Multiply length, width and height. || A1
 >> $0 < x < 5$ || Require every side to be positive. || A1
->> [[solid box 9 5 2.2 | w 16 − 2x | d 10 − 2x | h x]] || The open box after folding.
 ~skip rule: this is length times width times height
 ~check With $x = 2$ the sides are $12$, $6$ and $2$, all positive.
 = $V = x(16 - 2x)(10 - 2x)$, $0 < x < 5$

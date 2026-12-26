@@ -293,8 +293,8 @@ A rectangular garden is $w$ meters wide. Its length is $4$ meters less than thre
 
 (a) [1] Write an expression for the length.
 ~plan Translate "$4$ meters less than three times its width" from the end: triple the width, then take $4$.
+>> [[geo auto 230 110 | poly 0,0 10,0 10,4.2 0,4.2 | side 10,0 0,0 3w − 4 | side 10,4.2 10,0 w]] || Label the width $w$, then write the length from it.
 >> $3w - 4$ || Take $4$ from three times the width. || A1
->> [[geo auto 230 110 | poly 0,0 10,0 10,4.2 0,4.2 | side 10,0 0,0 3w − 4 | side 10,4.2 10,0 w]]
 ~check A width of $9$ m gives a length of $27 - 4 = 23$ m.
 ~skip rule: this only turns words into an expression
 = $3w - 4$

@@ -87,6 +87,7 @@ On a number line, $P$ is at $-\dfrac{7}{4}$ and $Q$ is $\dfrac{11}{3}$ units to 
 
 (a) [2] Find the position of $Q$.
 ~plan Moving right adds the distance.
+>> [[geo auto 330 120 | arr 0,0 11,0 | arr 0,0 -1,0 | dot 0.0,0 | name 0.0,0.7 P | name 0.0,-1 −7/4 | dot 4.773,0 | name 4.773,-1 0 | dot 10.0,0 | name 10.0,0.7 Q | name 10.0,-1 ? | arr 0,1.6 10,1.6 | name 5,2 11/3]] || Start at $P$ and move right.
 >> $-\dfrac74 + \dfrac{11}{3}$ || Add the distance to the position of $P$. || M1
 >> $\dfrac{23}{12}$ || Use twelfths: $-\dfrac{21}{12} + \dfrac{44}{12}$. || A1
 ~rule Adding with different signs | sizes $44$ and $21$ twelfths
@@ -95,6 +96,7 @@ On a number line, $P$ is at $-\dfrac{7}{4}$ and $Q$ is $\dfrac{11}{3}$ units to 
 ?? -R(7,4)+R(11,3)==R(23,12)
 (b) [2] $R$ is at $-4$. How far is it from $P$?
 ~plan Distance is the size of the difference.
+>> [[geo auto 330 120 | arr 0,0 11,0 | arr 0,0 -1,0 | dot 0.0,0 | name 0.0,0.7 R | name 0.0,-1 −4 | dot 5.625,0 | name 5.625,0.7 P | name 5.625,-1 −7/4 | dot 10.0,0 | name 10.0,-1 0]] || $R$ is to the left of $P$, so subtract the position of $R$.
 >> $-\dfrac74 - (-4)$ || Subtract the position of $R$ from that of $P$. || M1
 ~rule Distance on a number line | $x = -\dfrac74$, $c = -4$
 >> $\dfrac94$ || Add $4$ as $\dfrac{16}{4}$. || A1

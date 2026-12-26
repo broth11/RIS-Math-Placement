@@ -218,11 +218,11 @@ A photo is $10$ cm wide and $15$ cm tall. It is enlarged to a similar poster tha
 
 (a) [2] Find the height of the poster.
 ~plan The photo and poster are similar, so width pairs with width and height with height.
+>> [[geo auto 200 220 | poly 0,0 40,0 40,60 0,60 | side 40,0 0,0 40 cm | side 40,60 40,0 h]]
 >> $\dfrac{h}{15} = \dfrac{40}{10}$ || Let $h$ be the poster's height in cm, and compare poster with photo. || M1
 ~rule Similar figures | one ratio for both pairs
 >> $h = 60$ cm || Multiply both sides by $15$. || A1
 ~skip rule: the last step solves the proportion
->> [[geo auto 200 220 | poly 0,0 40,0 40,60 0,60 | side 40,0 0,0 40 cm | side 40,60 40,0 h = 60 cm]]
 ~check Each side of the poster is $4$ times the matching side of the photo.
 = $60$ cm
 ?? 15*R(40,10)==60

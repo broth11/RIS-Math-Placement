@@ -1175,6 +1175,10 @@ window.UNITS.g2={
          "p": "Take the left position from the right one."
         },
         {
+         "f": "[[geo auto 330 120 | arr 0,0 11,0 | arr 0,0 -1,0 | dot 0.0,0 | name 0.0,0.7 A | name 0.0,-1 −2 1/3 | dot 5.6,0 | name 5.6,-1 0 | dot 10.0,0 | name 10.0,0.7 B | name 10.0,-1 1 5/6]]",
+         "c": "$A$ and $B$ are on opposite sides of zero, so the distance is the two sizes added."
+        },
+        {
          "w": "$1\\dfrac56 - \\left(-2\\dfrac13\\right)$",
          "r": "Subtract the position of $A$ from that of $B$.",
          "m": "M1",
@@ -2070,6 +2074,10 @@ window.UNITS.g2={
        "p": "The depth is the distance between the two elevations."
       },
       {
+       "f": "[[geo auto 260 230 | dash -3,0 5,0 | name -4.8,-0.2 sea level | dot 0,2.5 | name -2.6,2.3 surface 12½ | dot 0,-4.15 | name -2.6,-4.3500000000000005 bottom −20¾ | arr 1.2,0 1.2,2.5 | name 2.4,1.05 12½ | arr 1.2,0 1.2,-4.15 | name 2.4,-2.2750000000000004 20¾]]",
+       "c": "The surface is above sea level and the bottom is below it, so the two sizes add."
+      },
+      {
        "w": "$12\\dfrac12 - \\left(-20\\dfrac34\\right)$",
        "r": "Subtract the bottom elevation from the top.",
        "m": "M1",
@@ -2810,6 +2818,10 @@ window.UNITS.g2={
        "p": "Moving right adds the distance."
       },
       {
+       "f": "[[geo auto 330 120 | arr 0,0 11,0 | arr 0,0 -1,0 | dot 0.0,0 | name 0.0,0.7 P | name 0.0,-1 −7/4 | dot 4.773,0 | name 4.773,-1 0 | dot 10.0,0 | name 10.0,0.7 Q | name 10.0,-1 ? | arr 0,1.6 10,1.6 | name 5,2 11/3]]",
+       "c": "Start at $P$ and move right."
+      },
+      {
        "w": "$-\\dfrac74 + \\dfrac{11}{3}$",
        "r": "Add the distance to the position of $P$.",
        "m": "M1"
@@ -2840,6 +2852,10 @@ window.UNITS.g2={
      "sol": [
       {
        "p": "Distance is the size of the difference."
+      },
+      {
+       "f": "[[geo auto 330 120 | arr 0,0 11,0 | arr 0,0 -1,0 | dot 0.0,0 | name 0.0,0.7 R | name 0.0,-1 −4 | dot 5.625,0 | name 5.625,0.7 P | name 5.625,-1 −7/4 | dot 10.0,0 | name 10.0,-1 0]]",
+       "c": "$R$ is to the left of $P$, so subtract the position of $R$."
       },
       {
        "w": "$-\\dfrac74 - (-4)$",

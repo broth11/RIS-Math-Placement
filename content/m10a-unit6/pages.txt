@@ -7,9 +7,9 @@ A right triangle has the side opposite angle $\theta$ equal to $7$, the adjacent
 - $\dfrac{24}{25}$ :: That is $\cos\theta$. ::: Found the cosine.
 - $\dfrac{24}{7}$ :: The opposite side goes on top. ::: Turned the ratio over.
 ~plan Name the three sides relative to the angle, then choose the ratio.
+>> [[geo auto | poly 0,0 24,0 24,7 | rt 24,0 0,0 24,7 | side 24,0 0,0 24 | side 24,7 24,0 7 | side 0,0 24,7 25 | arc 0,0 24,0 24,7 | tag 2.6,0 ne θ]]
 >> $\tan\theta = \dfrac{7}{24}$ || Opposite is $7$, adjacent is $24$.
 ~rule Tangent ratio | opposite $7$, adjacent $24$
->> [[geo auto | poly 0,0 24,0 24,7 | rt 24,0 0,0 24,7 | side 24,0 0,0 24 | side 24,7 24,0 7 | side 0,0 24,7 25 | arc 0,0 24,0 24,7 | tag 2.6,0 ne θ]]
 ~check The three sides satisfy $7^2 + 24^2 = 625 = 25^2$.
 ?? 7**2+24**2==25**2
 @@mcq First step
@@ -19,9 +19,9 @@ The hypotenuse of a right triangle is $10$ and one angle is $40^\circ$. Which eq
 - $x = \dfrac{10}{\cos 40^\circ}$ :: The adjacent side is shorter than the hypotenuse. ::: Divided instead of multiplying.
 - $x = 10\tan 40^\circ$ :: Tangent does not use the hypotenuse. ::: Used a ratio with the other two sides.
 ~plan Identify which two sides are involved.
+>> [[geo auto | poly 0,0 7.66,0 7.66,6.43 | rt 7.66,0 0,0 7.66,6.43 | side 7.66,0 0,0 x | side 0,0 7.66,6.43 10 | ang 0,0 7.66,0 7.66,6.43 40°]]
 >> $\cos 40^\circ = \dfrac{x}{10}$ || Adjacent over hypotenuse.
 ~rule Cosine ratio | adjacent $x$, hypotenuse $10$
->> [[geo auto | poly 0,0 7.66,0 7.66,6.43 | rt 7.66,0 0,0 7.66,6.43 | side 7.66,0 0,0 x | side 0,0 7.66,6.43 10 | ang 0,0 7.66,0 7.66,6.43 40°]]
 ~check The answer, about $7.66$, is less than the hypotenuse.
 ?? near(10*cos(40*pi/180),7.66)
 @@mcq Common mistake
@@ -44,9 +44,9 @@ The angle of elevation from a point to the top of a tree is $32^\circ$ and the p
 - $h = \dfrac{15}{\tan 32^\circ}$ :: Check which side is opposite. ::: Divided by the tangent.
 - $h = 15\cos 32^\circ$ :: Cosine gives a side adjacent to the angle. ::: Chose cosine for the height.
 ~plan The height and the ground are the two legs.
+>> [[geo auto | poly 0,0 15,0 15,9.37 | rt 15,0 0,0 15,9.37 | side 15,0 0,0 15 m | side 15,9.37 15,0 h | ang 0,0 15,0 15,9.37 32°]]
 >> $\tan 32^\circ = \dfrac{h}{15}$ || Opposite over adjacent.
 ~rule Tangent ratio | opposite $h$, adjacent $15$
->> [[geo auto | poly 0,0 15,0 15,9.37 | rt 15,0 0,0 15,9.37 | side 15,0 0,0 15 m | side 15,9.37 15,0 h | ang 0,0 15,0 15,9.37 32°]]
 ~check The height, about $9.4$ m, is less than the distance, as for an angle below $45^\circ$.
 ?? near(15*tan(32*pi/180),9.37)
 @@frq Basic | Two sides of a triangle
@@ -103,13 +103,13 @@ From point $A$ the angle of elevation of the top of a tower is $28^\circ$. From 
 [[geo auto 300 200 | seg 0,0 79.4,0 | bold 79.4,0 79.4,42.2 | rt 79.4,0 0,0 79.4,42.2 | seg 0,0 79.4,42.2 | seg 40,0 79.4,42.2 | ang 0,0 79.4,0 79.4,42.2 28° | ang 40,0 79.4,0 79.4,42.2 47° | tag 0,0 s A | tag 40,0 s B | side 40,0 0,0 40 m]]
 (a) [4] Find the height of the tower.
 ~plan Write the distance to the tower from each point in terms of the height.
+>> [[geo auto 260 180 | seg 0,0 79.4,0 | bold 79.4,0 79.4,42.2 | rt 79.4,0 0,0 79.4,42.2 | seg 40,0 79.4,42.2 | tag 40,0 s B | side 79.4,42.2 79.4,0 h]] || Two right triangles share the height $h$. Their bases differ by $40$ m.
 >> Let $h$ be the height of the tower in metres. From $A$ the distance is $\dfrac{h}{\tan 28^\circ}$, from $B$ it is $\dfrac{h}{\tan 47^\circ}$ || Rearrange the tangent ratio. || M1
 ~rule Tangent ratio | height $h$
 >> $\dfrac{h}{\tan 28^\circ} - \dfrac{h}{\tan 47^\circ} = 40$ || The difference of the distances is $40$. || M1
 >> $h = \dfrac{40}{\dfrac{1}{\tan 28^\circ} - \dfrac{1}{\tan 47^\circ}}$ || Factor out $h$. || A1
 ~rule Greatest common factor | the factor $h$
 >> $h = 42.2$ m || Evaluate on the calculator. || A1
->> [[geo auto 260 180 | seg 0,0 79.4,0 | bold 79.4,0 79.4,42.2 | rt 79.4,0 0,0 79.4,42.2 | seg 40,0 79.4,42.2 | tag 40,0 s B | side 79.4,42.2 79.4,0 h]]
 ~check The distances are $79.4$ m and $39.4$ m, which differ by $40$.
 = $42.2$ m
 ?? near(40/(1/tan(28*pi/180)-1/tan(47*pi/180)),42.2)
@@ -130,8 +130,8 @@ What is the three-figure bearing of due west?
 - $180^\circ$ :: That is due south. ::: Stopped at half a turn.
 - $360^\circ$ :: That is north again. ::: Turned a full circle.
 ~plan Start at north and turn clockwise.
->> North $000$, east $090$, south $180$, west $270$ || Each quarter turn adds $90^\circ$.
 >> [[geo auto | dot 0,0 | north 0,0 2 | arr 0,0 -2,0 | dash 0,0 0,-1.8 | bear 0,0 270 270°]]
+>> North $000$, east $090$, south $180$, west $270$ || Each quarter turn adds $90^\circ$.
 ~skip rule: bearings are a naming convention
 ~check West is three quarter turns from north.
 ?? 3*90==270
@@ -155,9 +155,9 @@ A ship sails $10$ km on a bearing of $060^\circ$. How far north of its start is 
 - $10$ km :: It did not sail directly north. ::: Used the whole distance.
 - $10\tan 60^\circ$ km :: A leg cannot be longer than the path. ::: Used tangent with the hypotenuse.
 ~plan Draw the north line and the path; the angle is at the start.
+>> [[geo auto | north 0,0 6 | arr 0,0 8.66,5 | dash 0,5 8.66,5 | rt 0,5 0,0 8.66,5 | bear 0,0 060 060° | side 0,0 8.66,5 10 km | side 0,5 0,0 north]]
 >> $\cos 60^\circ = \dfrac{\text{north}}{10}$ || North is adjacent to the angle.
 ~rule Cosine ratio | hypotenuse $10$
->> [[geo auto | north 0,0 6 | arr 0,0 8.66,5 | dash 0,5 8.66,5 | rt 0,5 0,0 8.66,5 | bear 0,0 060 060° | side 0,0 8.66,5 10 km | side 0,5 0,0 5]]
 ~check Five kilometres north and about $8.7$ km east give a path of $10$.
 ?? 10*cos(pi/3)==5
 @@mcq Conclusion
@@ -167,8 +167,8 @@ A point $Q$ is on a bearing of $135^\circ$ from $P$. In which direction is $Q$ f
 - Southwest :: That is $225^\circ$. ::: Turned a quarter turn too far.
 - Northwest :: That is $315^\circ$. ::: Measured anticlockwise.
 ~plan Turn clockwise from north.
->> $90 < 135 < 180$ || Between east and south.
 >> [[geo auto | north 0,0 3 | arr 0,0 2.12,-2.12 | bear 0,0 135 135° | tag 2.12,-2.12 se Q | tag 0,0 w P]]
+>> $90 < 135 < 180$ || Between east and south.
 ~skip rule: the direction is read from the angle
 ~check The angle is exactly halfway between $090^\circ$ and $180^\circ$.
 ?? (90+180)/2==135
@@ -258,9 +258,9 @@ Which point on the unit circle matches an angle of $90^\circ$?
 - $(0, -1)$ :: This is $270^\circ$. ::: Turned the wrong way.
 - $(-1, 0)$ :: This is $180^\circ$. ::: Turned twice as far.
 ~plan Turn counterclockwise from $(1, 0)$.
+>> [[geo auto 280 280 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | pt 0,1 ne (0, 1)]]
 >> $(\cos 90^\circ, \sin 90^\circ) = (0, 1)$ || The top of the circle.
 ~rule Unit circle | angle $90^\circ$
->> [[geo auto 280 280 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | pt 0,1 ne (0, 1)]]
 ~check The sine of a right angle is $1$.
 ?? (cos(pi/2),sin(pi/2))==(0,1)
 @@mcq Definition
@@ -355,10 +355,10 @@ It is given that $\sin\theta = -\dfrac35$ and $\cos\theta > 0$.
 ?? (R(4,5))**2+(R(-3,5))**2==1
 (b) [2] Find $\sin(180^\circ - \theta)$ and $\cos(180^\circ + \theta)$.
 ~plan Picture where each related angle lands on the circle.
+>> [[geo auto 280 280 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | pt 0.8,-0.6 se θ | pt -0.8,-0.6 sw 180°−θ | pt -0.8,0.6 nw 180°+θ]]
 >> $\sin(180^\circ - \theta) = \sin\theta = -\dfrac35$ || The height is unchanged by reflecting in the $y$-axis. || A1
 ~rule Unit circle | reflection in the $y$-axis
 >> $\cos(180^\circ + \theta) = -\cos\theta = -\dfrac45$ || A half turn reverses both coordinates. || A1
->> [[geo auto 280 280 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | pt 0.8,-0.6 se θ | pt -0.8,-0.6 sw 180°−θ | pt -0.8,0.6 nw 180°+θ]]
 ~check Testing with $\theta \approx -36.9^\circ$ gives the same two values.
 = $-\dfrac35$ and $-\dfrac45$
 ?? near(N(sin(pi-asin(-R(3,5)))),-0.6) and near(N(cos(pi+asin(-R(3,5)))),-0.8)
@@ -480,9 +480,9 @@ An arc of a circle of radius $6$ subtends an angle of $2$ radians. How long is t
 - $36$ :: That is the sector area. ::: Used the area expression.
 - $12\pi$ :: The angle is already in radians. ::: Multiplied by an extra $\pi$.
 ~plan With radians, the arc is the radius times the angle.
+>> [[geo auto | circ 0,0 6 | seg 0,0 6,0 | seg 0,0 -2.5,5.46 | arc 0,0 6,0 -2.5,5.46 | side 6,0 0,0 6 | tag 1,1 ne 2 rad]]
 >> Arc $=$ radius $\times$ angle $= 6 \times 2 = 12$ || Put in the radius and angle.
 ~rule Arc length | $r = 6$, $\theta = 2$
->> [[geo auto | circ 0,0 6 | seg 0,0 6,0 | seg 0,0 -2.5,5.46 | arc 0,0 6,0 -2.5,5.46 | side 6,0 0,0 6 | tag 1,1 ne 2 rad]]
 ~check Two radians is about $115^\circ$, roughly a third of the circle, and a third of $12\pi$ is about $12$.
 ?? 6*2==12
 @@mcq Definition

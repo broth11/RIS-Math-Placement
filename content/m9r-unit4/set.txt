@@ -124,22 +124,22 @@ Which method fits $x^3 - x^2 + 7x - 7$ best?
 Expand and simplify.
 (a) [2] $(2x + 9)(4x - 1)$
 ~plan Multiply each term of the first binomial by each term of the second.
+>> [[area 4x −1 | 2x 9 | 8x² −2x ; 36x −9]]
 >> $8x^2 - 2x + 36x - 9$ || Write all four products. || M1
 ~rule Distributive property | with $2x$, then with $9$
 >> $8x^2 + 34x - 9$ || Combine the middle terms. || A1
 ~rule Like terms
->> [[area 4x −1 | 2x 9 | 8x² −2x ; 36x −9]]
 ~check The factors give $11 \times 3$ at $x = 1$, equal to $8 + 34 - 9$.
 = $8x^2 + 34x - 9$
 ?? expand((2*x+9)*(4*x-1))==8*x**2+34*x-9
 (b) [3] $(x - 3)(x^2 - 2x + 5)$
 ~plan Each term of $x - 3$ multiplies all of the trinomial.
+>> [[area x² −2x 5 | x −3 | x³ −2x² 5x ; −3x² 6x −15]]
 >> $x^3 - 2x^2 + 5x$ || Multiply the trinomial by $x$. || M1
 ~rule Distributive property | with $x$ outside
 >> $-3x^2 + 6x - 15$ || Multiply the trinomial by $-3$. || M1
 >> $x^3 - 5x^2 + 11x - 15$ || Combine like terms. || A1
 ~rule Like terms
->> [[area x² −2x 5 | x −3 | x³ −2x² 5x ; −3x² 6x −15]]
 ~check For $x = 1$ the product is $-2$ times $4$, which the cubic also gives.
 = $x^3 - 5x^2 + 11x - 15$
 ?? expand((x-3)*(x**2-2*x+5))==x**3-5*x**2+11*x-15
@@ -147,10 +147,10 @@ Expand and simplify.
 Expand.
 (a) [2] $(3x - 8)^2$
 ~plan A squared difference: square each end and double the product, keeping the minus.
+>> [[area 3x −8 | 3x −8 | 9x² −24x ; −24x 64]]
 >> $(3x)^2 - 2(3x)(8) + 8^2$ || Put $3x$ and $8$ into the pattern. || M1
 ~rule Square of a binomial | $a = 3x$ and $b = 8$
 >> $9x^2 - 48x + 64$ || Work out each term. || A1
->> [[area 3x −8 | 3x −8 | 9x² −24x ; −24x 64]]
 ~check At $x = 3$ the bracket equals $1$, and so does $81 - 144 + 64$.
 = $9x^2 - 48x + 64$
 ?? expand((3*x-8)**2)==9*x**2-48*x+64
@@ -269,10 +269,10 @@ A sheet of card is $(4x + 10)$ cm by $(3x + 8)$ cm. A square with sides of $x$ c
 
 (a) [2] Find expressions for the length and the width of the base.
 ~plan Every side of the sheet loses a square at both ends.
+>> [[solid box 7 5 2 | w 2x + 10 | d x + 8 | h x]] || After folding, each side of the sheet is shorter by two corner squares.
 >> Length: $4x + 10 - 2x = 2x + 10$ || Remove $x$ cm from both ends. || A1
 >> Width: $3x + 8 - 2x = x + 8$ || Do the same with the other side. || A1
 ~skip rule: taking away two corner squares from a side is plain subtraction
->> [[solid box 7 5 2 | w 2x + 10 | d x + 8 | h x]] || The open box after folding.
 ~check At $x = 1$ the sheet is $14$ by $11$ and the base $12$ by $9$.
 = $2x + 10$ and $x + 8$
 ?? expand(4*x+10-2*x)==2*x+10

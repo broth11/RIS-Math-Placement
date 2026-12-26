@@ -41,19 +41,19 @@ The vertical line $x = 2$ meets a graph at two points. What does this tell you?
 Say if each relation is a function. Give a reason.
 (a) [2] $\{(-4, 1), (-1, 6), (0, 1), (3, 8)\}$
 ~plan A set of points is a function unless two points share an $x$-value, so list the inputs.
+>> [[map -4 -1 0 3 | 1 6 8 | -4>1 -1>6 0>1 3>8 | x ; y]]
 >> Inputs: $-4$, $-1$, $0$, $3$ || List the $x$-values and look for a repeat. || M1
 >> It is a function || Conclude from the list. The output $1$ may appear twice. || R1
 ~rule Function | each input has one output
->> [[map -4 -1 0 3 | 1 6 8 | -4>1 -1>6 0>1 3>8 | x ; y]]
 ~check Four points and four different $x$-values: no input can have two outputs.
 = Yes, it is a function.
 ?? len({-4,-1,0,3})==4
 (b) [2] $\{(5, 2), (3, 0), (5, -2), (1, 4)\}$
 ~plan Look first for an $x$-value that is used by two of the points.
+>> [[map 1 3 5 | -2 0 2 4 | 5>2 3>0 5>-2 1>4 | x ; y]]
 >> The input $5$ appears twice || Find where it is used: with $2$ and with $-2$. || M1
 >> It is not a function || State that one input has two different outputs. || R1
 ~rule Function | $(5, 2)$ and $(5, -2)$ have the same input
->> [[map 1 3 5 | -2 0 2 4 | 5>2 3>0 5>-2 1>4 | x ; y]]
 ~check In the map diagram, two arrows leave the $5$.
 = No, it is not a function.
 ?? len({5,3,5,1})==3
@@ -303,13 +303,13 @@ A graph has a lowest point at $(2, -5)$ and goes up forever on both sides. What 
 
 [[plot -8 8 -6 6 | grid | seg -5,-3 3,5 co]]
 ~plan Read the two ends of the segment: a filled end counts and an open end does not.
+>> [[plot -8 8 -6 6 | grid | seg -5,-3 3,5 co | guide -5,0 -5,-3 | guide 3,0 3,5 | guide 0,-3 -5,-3 | guide 0,5 3,5]] || The dashed lines show the first and last values of x and y.
 >> $-5 \le x < 3$ || Look from left to right. || A1
 ~rule Domain and range | the inputs run from $-5$ to $3$
 >> $[-5, 3)$ || Use $[$ for the closed end and $)$ for the open end. || A1
 ~rule Interval notation | $-5$ included and $3$ left out
 >> $-3 \le y < 5$ || Look from bottom to top. || A1
 >> $[-3, 5)$ || Use the same kinds of bracket for the outputs. || A1
->> [[plot -8 8 -6 6 | grid | seg -5,-3 3,5 co | guide -5,0 -5,-3 | guide 3,0 3,5 | guide 0,-3 -5,-3 | guide 0,5 3,5]] || The dashed lines show the first and last values of x and y.
 ~check The segment rises, so the closed left end is also the lowest point: both square brackets go with it.
 = Domain $-5 \le x < 3$, $[-5, 3)$. Range $-3 \le y < 5$, $[-3, 5)$.
 ?? -5+2==-3 and 3+2==5
@@ -399,10 +399,10 @@ A line gives the cost, $C$ baht, of a taxi ride of $d$ km. Its slope is $6.5$. W
 @@frq Basic | Two points and a table
 (a) [2] Find the slope of the line through $(-2, 5)$ and $(6, 1)$.
 ~plan Two points are enough for a slope: the change in $y$ over the change in $x$.
+>> [[plot -4 8 -2 8 | grid | line -0.5,4 | slope -2,5 6,1 | pt -2,5 sw (−2, 5) | pt 6,1 e (6, 1)]]
 >> Slope $= \dfrac{1 - 5}{6 - (-2)}$ || Subtract in the same order on top and bottom. || M1
 ~rule Slope | $(x_1, y_1) = (-2, 5)$ and $(x_2, y_2) = (6, 1)$
 >> Slope $= \dfrac{-4}{8} = -\dfrac{1}{2}$ || Work out the top and the bottom, then reduce. || A1
->> [[plot -4 8 -2 8 | grid | line -0.5,4 | slope -2,5 6,1 | pt -2,5 sw (−2, 5) | pt 6,1 e (6, 1)]]
 ~check From $(-2, 5)$, $8$ steps right at $-\tfrac12$ each drop $4$, landing at height $1$.
 = $-\dfrac{1}{2}$
 ?? R(1-5,6+2)==-R(1,2)
@@ -423,13 +423,13 @@ A line gives the cost, $C$ baht, of a taxi ride of $d$ km. Its slope is $6.5$. W
 
 [[plot -8 8 -6 6 | grid | line 0.6666666667,1 | line -3,-4 | name 6,3.6 A | name -3.7,4.5 B]]
 ~plan For each line, pick two points that sit exactly on grid corners, then count rise and run.
+>> [[plot -8 8 -6 6 | grid | line 0.667,1 | line -3,-4 | slope -3,-1 3,3 | slope -3,5 -2,2 | name 6,3.6 A | name -4.6,4.5 B]]
 >> $A$ passes through $(0, 1)$ and $(3, 3)$ || Choose two clear points on $A$. || M1
 >> Slope of $A = \dfrac{3 - 1}{3 - 0} = \dfrac{2}{3}$ || Count up $2$ and right $3$. || A1
 ~rule Slope | the points $(0, 1)$ and $(3, 3)$
 >> $B$ passes through $(-2, 2)$ and $(0, -4)$ || Choose two clear points on $B$. || M1
 >> Slope of $B = \dfrac{-4 - 2}{0 - (-2)} = \dfrac{-6}{2} = -3$ || Keep the minus sign, since the line falls. || A1
 ~rule Slope | the points $(-2, 2)$ and $(0, -4)$
->> [[plot -8 8 -6 6 | grid | line 0.667,1 | line -3,-4 | slope -3,-1 3,3 | slope -3,5 -2,2 | name 6,3.6 A | name -4.6,4.5 B]]
 ~check $A$ goes up to the right and is gentle. $B$ goes down and is steep. The signs and sizes agree.
 = $m_A = \dfrac{2}{3}$ and $m_B = -3$
 ?? R(2,3)*3+1==3 and -3*(-2)-4==2
@@ -693,24 +693,24 @@ A line has the equation $2x - 5y = -10$.
 %% sketch
 (a) [3] The line $3x + 2y = 18$ and the axes make a triangle. Find its area.
 ~plan The axes meet at a right angle, so the two intercepts give the base and height of the triangle.
+>> [[plot -2 9 -2 11 | grid | tri 0,0 6,0 0,9 | line -1.5,9 | pt 6,0 ne (6, 0) | pt 0,9 ne (0, 9)]] || The line meets the axes to make a right triangle.
 >> $(6, 0)$ and $(0, 9)$ || Put $y = 0$, then $x = 0$, to find the intercepts. || M1
 ~rule Intercepts | one letter is $0$ on each axis
 >> Base $6$ and height $9$ || Read the lengths along the axes. || A1
 >> Area $= \dfrac{1}{2}(6)(9) = 27$ square units || Take half of base times height. || A1
 ~rule Area of a triangle | $b = 6$ and $h = 9$
->> [[plot -2 9 -2 11 | grid | tri 0,0 6,0 0,9 | line -1.5,9 | pt 6,0 ne (6, 0) | pt 0,9 ne (0, 9)]]
 ~check The rectangle $6$ by $9$ has area $54$, and the triangle is half of it.
 = $27$ square units
 ?? R(1,2)*6*9==27
 (b) [4] Find the area enclosed by $x = 2$, $y = -1$ and $x + y = 7$.
 ~plan Three lines make three corners. Two of the lines are upright and flat, so there is a right angle.
+>> [[plot -1 10 -3 7 | grid | tri 2,-1 8,-1 2,5 | vl 2 | line 0,-1 | line -1,7 | pt 2,-1 sw (2, −1) | pt 8,-1 ne (8, −1) | pt 2,5 ne (2, 5)]]
 >> $x = 2$ and $y = -1$ meet at $(2, -1)$ || Find the corner with the right angle. || A1
 ~rule Vertical and horizontal lines | $x = 2$ is vertical and $y = -1$ is horizontal
 >> $x = 2$: $\; y = 5$, so $(2, 5)$ || Put $x = 2$ into $x + y = 7$. || A1
 >> $y = -1$: $\; x = 8$, so $(8, -1)$ || Put $y = -1$ into $x + y = 7$. || A1
 >> Area $= \dfrac{1}{2}(8 - 2)(5 - (-1)) = \dfrac{1}{2}(6)(6) = 18$ square units || Use the two sides at the right angle as base and height. || A1
 ~rule Area of a triangle | $b = 6$ and $h = 6$
->> [[plot -1 10 -3 7 | grid | tri 2,-1 8,-1 2,5 | vl 2 | line 0,-1 | line -1,7 | pt 2,-1 sw (2, −1) | pt 8,-1 ne (8, −1) | pt 2,5 ne (2, 5)]]
 ~check The sloped side runs $6$ across and $6$ down, half of a $6$ by $6$ square.
 = $18$ square units
 ?? R(1,2)*(8-2)*(5+1)==18
@@ -797,10 +797,10 @@ Write each equation in slope-intercept form.
 A line passes through $(-4, 7)$ and $(2, -5)$.
 (a) [2] Find its slope.
 ~plan Subtract the coordinates of the two points in the same order.
+>> [[plot -7 6 -7 9 | grid | line -2,-1 | slope -4,7 2,-5 | pt -4,7 w (−4, 7) | pt 2,-5 e (2, −5)]]
 >> Slope $= \dfrac{-5 - 7}{2 - (-4)}$ || Put both points into the fraction. || M1
 ~rule Slope | $(-4, 7)$ and $(2, -5)$
 >> Slope $= \dfrac{-12}{6} = -2$ || Work out the top and the bottom. || A1
->> [[plot -7 6 -7 9 | grid | line -2,-1 | slope -4,7 2,-5 | pt -4,7 w (−4, 7) | pt 2,-5 e (2, −5)]]
 ~check From $(-4, 7)$, $6$ steps right at $-2$ each drop $12$, landing on $-5$.
 = $-2$
 ?? R(-5-7,2+4)==-2
@@ -1038,11 +1038,11 @@ $P$ is $(-3, 8)$ and $Q$ is $(5, 2)$.
 ?? (R(-3+5,2),R(8+2,2))==(1,5)
 (b) [3] Find the length of $PQ$.
 ~plan The length is the hypotenuse of the right triangle made by the change across and the change up.
+>> [[plot -5 8 -1 10 | grid | seg -3,8 5,2 cc | slope -3,8 5,2 | tag -3,8 w P | tag 5,2 e Q]] || Draw the right triangle. The length of $PQ$ is its hypotenuse.
 >> Length $PQ = \sqrt{(5 - (-3))^2 + (2 - 8)^2}$ || Put the two ends in. || M1
 ~rule Distance formula | $(x_1, y_1) = (-3, 8)$ and $(x_2, y_2) = (5, 2)$
 >> Length $PQ = \sqrt{64 + 36}$ || Square $8$ and $-6$. Both squares are positive. || A1
 >> Length $PQ = \sqrt{100} = 10$ || Add, then take the square root. || A1
->> [[plot -5 8 -1 10 | grid | seg -3,8 5,2 cc | slope -3,8 5,2 | tag -3,8 w P | tag 5,2 e Q]]
 ~check The legs $8$ and $6$ are twice $4$ and $3$, so the hypotenuse is twice $5$.
 = $10$
 ?? sqrt(8**2+6**2)==10
@@ -1085,23 +1085,23 @@ $AB$ is a diameter of a circle, with $A(-4, 1)$ and $B(2, 9)$.
 ?? sqrt(36+64)/2==5
 (b) [2] Is $P(3, 8)$ on the circle?
 ~plan A point is on the circle exactly when it is one radius from the center, so measure that distance.
+>> [[geo auto | circ -1,5 5 | seg -4,1 2,9 | seg -1,5 3,8 | dot -1,5 -4,1 2,9 3,8 | tag -4,1 sw A(−4, 1) | tag 2,9 ne B(2, 9) | tag 3,8 e P(3, 8) | tag -1,5 nw C(−1, 5)]]
 >> Distance from the center: $\sqrt{(3 + 1)^2 + (8 - 5)^2} = \sqrt{16 + 9} = 5$ || Measure from $(-1, 5)$ to $P$. || M1
 ~rule Distance formula | from $(-1, 5)$ to $P(3, 8)$
 >> Yes, because the distance equals the radius || Compare: $5 = 5$. || R1
 ~rule Points on a circle | the radius is $5$
->> [[geo auto | circ -1,5 5 | seg -4,1 2,9 | seg -1,5 3,8 | dot -1,5 -4,1 2,9 3,8 | tag -4,1 sw A(−4, 1) | tag 2,9 ne B(2, 9) | tag 3,8 e P(3, 8) | tag -1,5 nw C(−1, 5) | side -1,5 3,8 5]]
 ~check The step from the center is $4$ across and $3$ up, a $3$, $4$, $5$ triangle.
 = Yes
 ?? sqrt(16+9)==5
 (c) [3] Find the area of triangle $APB$. You may use the fact that the angle at $P$ is $90^\circ$.
 ~plan With the right angle at $P$, the two sides that meet there are a base and a height.
+>> [[geo auto | circ -1,5 5 | part -4,1 3,8 2,9 | rt 3,8 2,9 -4,1 | tag -4,1 sw A | tag 2,9 ne B | tag 3,8 e P]] || The angle at P is a right angle, so AP and BP are the base and height.
 >> $AP = \sqrt{(3 + 4)^2 + (8 - 1)^2} = \sqrt{98} = 7\sqrt{2}$ || Find one side next to the right angle. || A1
 ~rule Distance formula | from $A(-4, 1)$ to $P(3, 8)$
 >> $PB = \sqrt{(2 - 3)^2 + (9 - 8)^2} = \sqrt{2}$ || Find the other side next to the right angle. || A1
 ~rule Distance formula | from $P(3, 8)$ to $B(2, 9)$
 >> Area $= \dfrac{1}{2} \times 7\sqrt{2} \times \sqrt{2} = \dfrac{1}{2}(14) = 7$ || Take half of the product of the two sides. || A1
 ~rule Area of a triangle | $b = 7\sqrt2$ and $h = \sqrt2$
->> [[geo auto | circ -1,5 5 | part -4,1 3,8 2,9 | rt 3,8 2,9 -4,1 | tag -4,1 sw A | tag 2,9 ne B | tag 3,8 e P]] || The angle at P is a right angle, so AP and BP are the base and height.
 ~check Pythagoras agrees: $AP^2 + PB^2 = 98 + 2 = 100$, the square of the diameter.
 = $7$ square units
 ?? R(1,2)*sqrt(98)*sqrt(2)==7 and 98+2==100

@@ -1449,6 +1449,10 @@ window.UNITS.e6={
          "p": "Follow the distance from home through the walk, the wait and the return."
         },
         {
+         "f": "[[plot 0 13 0 500 | seg 0,0 5,400 | seg 5,400 8,400 | seg 8,400 12,0 | xl time (minutes) | yl distance (m)]]",
+         "c": "Draw one straight piece for each stage of the trip."
+        },
+        {
          "w": "A rising line, then a flat line",
          "r": "Distance rises, then stays.",
          "m": "A1",
@@ -1473,10 +1477,6 @@ window.UNITS.e6={
           ]
          ],
          "y": "Reading from left to right, $x$ only moves forward, so the height alone shows the change."
-        },
-        {
-         "f": "[[plot 0 13 0 500 | seg 0,0 5,400 | seg 5,400 8,400 | seg 8,400 12,0 | xl time (minutes) | yl distance (m)]]",
-         "c": ""
         },
         {
          "k": "The graph starts and ends at distance $0$, because Ben starts and ends at home."
@@ -1536,6 +1536,10 @@ window.UNITS.e6={
          "p": "The tank holds most at the moment filling stops."
         },
         {
+         "f": "[[plot 0 16 0 140 | seg 0,0 6,120 | seg 6,120 10,120 | seg 10,120 14,0 | xl time (minutes) | yl water (L)]]",
+         "c": "One straight piece for each stage. The highest point is where filling stops."
+        },
+        {
          "w": "$20 \\times 6$",
          "r": "Multiply the rate by the time.",
          "m": "M1"
@@ -1544,10 +1548,6 @@ window.UNITS.e6={
          "w": "$120$ L",
          "r": "Work out the product.",
          "m": "A1"
-        },
-        {
-         "f": "[[plot 0 16 0 140 | seg 0,0 6,120 | seg 6,120 10,120 | seg 10,120 14,0 | xl time (minutes) | yl water (L)]]",
-         "c": ""
         },
         {
          "k": "The top of the graph is at $120$ L."

@@ -174,6 +174,7 @@ There are $720$ ways to arrange some people in a line, and $240$ of these have A
 (a) [2] In how many ways can gold, silver and bronze medals go to $12$ runners?
 ~plan Gold, silver and bronze are different prizes, so order counts.
 # Method 1: Multiply the choices
+>> [[geo auto 180 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 12 | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 11 | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 10 | tag 0.5,0 s gold | tag 1.75,0 s silver | tag 3,0 s bronze]] || One box for each medal, with the number of runners still left.
 >> $12 \times 11 \times 10$ || Fill one medal at a time. || M1
 ~rule Multiplication principle | $12$, then $11$, then $10$ choices
 >> $= 1320$ || Multiply. || A1
@@ -181,16 +182,15 @@ There are $720$ ways to arrange some people in a line, and $240$ of these have A
 >> $\dfrac{12!}{(12 - 3)!} = \dfrac{12!}{9!}$ || Order $3$ of the $12$ runners. || M1
 ~rule Permutations | $n = 12$, $r = 3$
 >> $= 1320$ || On the calculator, use nPr. || A1
->> [[geo auto 180 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 12 | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 11 | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 10 | tag 0.5,0 s gold | tag 1.75,0 s silver | tag 3,0 s bronze]] || The number of choices for each medal.
 ~check Ignoring order there are $220$ sets of three, and each can take the medals in $6$ ways.
 = $1320$
 ?? perm(12,3)==1320
 (b) [2] How many $4$-letter codes can be made from the $26$ letters, if letters can repeat?
 ~plan Repeats are allowed, so every place has the full choice of letters.
+>> [[geo auto 230 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 26 | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 26 | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 26 | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 26 | tag 0.5,0 s 1st | tag 1.75,0 s 2nd | tag 3,0 s 3rd | tag 4.25,0 s 4th]] || The number of choices for each letter.
 >> $26 \times 26 \times 26 \times 26 = 26^4$ || Count place by place. || M1
 ~rule Multiplication principle | $26$ choices, four times
 >> $= 456\,976$ || Work out the power. || A1
->> [[geo auto 230 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 26 | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 26 | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 26 | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 26 | tag 0.5,0 s 1st | tag 1.75,0 s 2nd | tag 3,0 s 3rd | tag 4.25,0 s 4th]] || The number of choices for each letter.
 ~check Squaring the two letter count, $676^2$, also gives $456\,976$.
 = $456\,976$
 ?? 26**4==456976
@@ -205,10 +205,10 @@ Three teachers and five students stand in a row for a photo.
 ?? factorial(8)==40320
 (b) [2] In how many do the three teachers stand together?
 ~plan People who stay together act as one object, with its own inside order.
+>> [[geo auto 330 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 TTT | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 S | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 S | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 S | poly 5,0 6,0 6,1 5,1 | name 5.5,0.5 S | poly 6.25,0 7.25,0 7.25,1 6.25,1 | name 6.75,0.5 S]] || The three teachers are one block, so there are 6 objects to arrange.
 >> $6! \times 3!$ || One block and five students, then the teachers inside. || M1
 ~rule Multiplication principle | $6!$ outside, $3!$ inside
 >> $= 720 \times 6 = 4320$ || Multiply. || A1
->> [[geo auto 330 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 TTT | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 S | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 S | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 S | poly 5,0 6,0 6,1 5,1 | name 5.5,0.5 S | poly 6.25,0 7.25,0 7.25,1 6.25,1 | name 6.75,0.5 S]] || The three teachers are one block, so there are 6 objects to arrange.
 ~check The block can start in $6$ positions, giving $6 \times 3! \times 5! = 4320$.
 = $4320$
 ?? factorial(6)*6==4320
@@ -216,12 +216,12 @@ Three teachers and five students stand in a row for a photo.
 ~plan Seat the people with no condition first, then slot the others into gaps.
 >> $5! = 120$ || Order the students. || M1
 ~rule Factorial
+>> [[geo auto 370 60 | plain 0,0 1,0 1,1 0,1 | name 0.5,0.5 – | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 S | plain 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 – | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 S | plain 5,0 6,0 6,1 5,1 | name 5.5,0.5 – | poly 6.25,0 7.25,0 7.25,1 6.25,1 | name 6.75,0.5 S | plain 7.5,0 8.5,0 8.5,1 7.5,1 | name 8,0.5 – | poly 8.75,0 9.75,0 9.75,1 8.75,1 | name 9.25,0.5 S | plain 10,0 11,0 11,1 10,1 | name 10.5,0.5 – | poly 11.25,0 12.25,0 12.25,1 11.25,1 | name 11.75,0.5 S | plain 12.5,0 13.5,0 13.5,1 12.5,1 | name 13,0.5 –]] || The 5 students (S) leave 6 gaps (–). Each teacher goes in a different gap.
 >> $\_\,S\,\_\,S\,\_\,S\,\_\,S\,\_\,S\,\_$ gives $6 \times 5 \times 4 = 120$ || Give each teacher a different gap. || M1
 ~rule Permutations | $n = 6$ gaps, $r = 3$ teachers
 >> $120 \times 120 = 14\,400$ || Combine the two stages. || A1
 ~rule Multiplication principle | students, then teachers
 !> "All teachers together" is not the complement of this. Two teachers could be together and the third one apart.
->> [[geo auto 370 60 | plain 0,0 1,0 1,1 0,1 | name 0.5,0.5 – | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 S | plain 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 – | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 S | plain 5,0 6,0 6,1 5,1 | name 5.5,0.5 – | poly 6.25,0 7.25,0 7.25,1 6.25,1 | name 6.75,0.5 S | plain 7.5,0 8.5,0 8.5,1 7.5,1 | name 8,0.5 – | poly 8.75,0 9.75,0 9.75,1 8.75,1 | name 9.25,0.5 S | plain 10,0 11,0 11,1 10,1 | name 10.5,0.5 – | poly 11.25,0 12.25,0 12.25,1 11.25,1 | name 11.75,0.5 S | plain 12.5,0 13.5,0 13.5,1 12.5,1 | name 13,0.5 –]] || The 5 students (S) leave 6 gaps (–). Each teacher goes in a different gap.
 ~check It is $\tfrac{14\,400}{40\,320} = \tfrac{5}{14}$ of all the arrangements, a believable share.
 = $14\,400$
 ?? 120*perm(6,3)==14400
@@ -1060,10 +1060,10 @@ A discrete variable $X$ has this distribution.
 ?? near(1-0.7,0.3)
 (b) [2] Find $P(X \ge 1)$ and $P(X > 1)$.
 ~plan The two inequalities differ only in whether $1$ is counted.
+>> [[bars 0.1 0.35 0.3 0.25 | 0 1 2 3 | xl x | yl P(X = x) | vals | hl 2,3,4]] || The darker bars show X ≥ 1.
 >> $P(X \ge 1) = 0.35 + 0.3 + 0.25 = 0.9$ || Include the value $1$. || A1
 ~rule Addition principle | each value is a separate case
 >> $P(X > 1) = 0.3 + 0.25 = 0.55$ || Leave the value $1$ out. || A1
->> [[bars 0.1 0.35 0.3 0.25 | 0 1 2 3 | xl x | yl P(X = x) | vals | hl 2,3,4]] || The darker bars show X ≥ 1.
 ~check The difference, $0.9 - 0.55 = 0.35$, is exactly $P(X = 1)$.
 = $0.9$ and $0.55$
 ?? near(0.3+0.25,0.55)
@@ -1207,10 +1207,10 @@ A spinner shows blue with probability $\tfrac14$. It is spun $7$ times.
 ?? near(bpdf(7,0.25,3),0.173)
 (b) [2] Find the probability of at least one blue.
 ~plan The only way to miss "at least one blue" is to get none.
+>> [[bars 0.1335 0.3115 0.3115 0.1730 0.0577 0.0115 0.0013 0.0001 | 0 1 2 3 4 5 6 7 | xl number of blues | yl probability | hl 2,3,4,5,6,7,8]] || The darker bars show at least one blue.
 >> $1 - \left(\tfrac34\right)^7$ || Take the chance of no blue from $1$. || M1
 ~rule Complement rule | the event is "no blue"
 >> $= 0.867 \; (0.866516\ldots)$ || Work out the value on the calculator. || A1
->> [[bars 0.1335 0.3115 0.3115 0.1730 0.0577 0.0115 0.0013 0.0001 | 0 1 2 3 4 5 6 7 | xl number of blues | yl probability | hl 2,3,4,5,6,7,8]] || The darker bars show at least one blue.
 ~check The bars for one to seven blues add up to this same value.
 = $0.867$
 ?? near(1-0.75**7,0.867)
@@ -1313,18 +1313,18 @@ A company says $5\%$ of its bulbs are faulty. In a sample of $40$, there are $9$
 $X \sim B(16, 0.35)$. Find each probability.
 (a) [1] $P(X \le 4)$
 ~plan "At most $4$" is a running total from $0$, which the calculator gives directly.
+>> [[bars 0.0010 0.0087 0.0353 0.0888 0.1553 0.2008 0.1982 0.1524 0.0923 0.0442 0.0167 0.0049 0.0011 | 0 1 2 3 4 5 6 7 8 9 10 11 12 | xl number of successes | yl probability | hl 1,2,3,4,5]]
 >> $P(X \le 4) = 0.289 \; (0.289206\ldots)$ || Use Bcd with lower $0$, upper $4$, $n = 16$, $p = 0.35$. || A1
 ~rule Addition principle | the values $0$ to $4$ are separate cases
->> [[bars 0.0010 0.0087 0.0353 0.0888 0.1553 0.2008 0.1982 0.1524 0.0923 0.0442 0.0167 0.0049 0.0011 | 0 1 2 3 4 5 6 7 8 9 10 11 12 | xl number of successes | yl probability | hl 1,2,3,4,5]]
 ~check The mean is $5.6$, so a total up to $4$ should be under one half.
 = $0.289$
 ?? near(bcdf(16,0.35,4),0.289)
 (b) [2] $P(X > 7)$
 ~plan "More than $7$" begins at $8$, so remove $0$ to $7$.
+>> [[bars 0.0010 0.0087 0.0353 0.0888 0.1553 0.2008 0.1982 0.1524 0.0923 0.0442 0.0167 0.0049 0.0011 | 0 1 2 3 4 5 6 7 8 9 10 11 12 | xl number of successes | yl probability | hl 9,10,11,12,13]]
 >> $P(X > 7) = 1 - P(X \le 7)$ || Turn the tail into a complement. || M1
 ~rule Complement rule | the event is "$7$ or fewer"
 >> $= 1 - 0.840594\ldots = 0.159 \; (0.159405\ldots)$ || Find the cumulative value with Bcd. || A1
->> [[bars 0.0010 0.0087 0.0353 0.0888 0.1553 0.2008 0.1982 0.1524 0.0923 0.0442 0.0167 0.0049 0.0011 | 0 1 2 3 4 5 6 7 8 9 10 11 12 | xl number of successes | yl probability | hl 9,10,11,12,13]]
 ~check Entering lower $8$ and upper $16$ straight into Bcd gives the same tail.
 = $0.159$
 ?? near(1-bcdf(16,0.35,7),0.159)
@@ -1347,11 +1347,11 @@ A bus has $30$ seats, and the company sells $33$ tickets. Each passenger comes w
 ?? near(33*0.88,29.0)
 (b) [3] Find the probability that there are not enough seats.
 ~plan The seats run out only when $31$ or more people come.
+>> [[bars 0.0002 0.0009 0.0030 0.0093 0.0244 0.0551 0.1048 0.1647 0.2083 0.2037 0.1445 0.0662 0.0147 | 21 22 23 24 25 26 27 28 29 30 31 32 33 | xl passengers who come | yl probability | hl 11,12,13]] || There are not enough seats when 31, 32 or 33 passengers come.
 >> $P(X > 30) = P(X \ge 31)$ || Turn the words into values. || M1
 >> $= 1 - P(X \le 30) = 1 - 0.774505\ldots$ || Use Bcd for the complement. || M1
 ~rule Complement rule | the event is "everyone gets a seat"
 >> $= 0.225 \; (0.225494\ldots)$ || Subtract from $1$. || A1
->> [[bars 0.0002 0.0009 0.0030 0.0093 0.0244 0.0551 0.1048 0.1647 0.2083 0.2037 0.1445 0.0662 0.0147 | 21 22 23 24 25 26 27 28 29 30 31 32 33 | xl passengers who come | yl probability | hl 11,12,13]] || There are not enough seats when 31, 32 or 33 passengers come.
 ~check Lower $31$ and upper $33$ in Bcd add up the same three bars.
 = $0.225$
 ?? near(1-bcdf(33,0.88,30),0.225)
@@ -1367,10 +1367,10 @@ A bus has $30$ seats, and the company sells $33$ tickets. Each passenger comes w
 A player scores a free throw with probability $0.7$.
 (a) [2] In a set of $10$ throws, find the probability that the player scores at least $8$.
 ~plan "At least $8$" is what is left after removing $0$ to $7$.
+>> [[bars 0.0001 0.0014 0.0090 0.0368 0.1029 0.2001 0.2668 0.2335 0.1211 0.0282 | 1 2 3 4 5 6 7 8 9 10 | xl scores in 10 throws | yl probability | hl 8,9,10]]
 >> $X \sim B(10, 0.7)$, $\; P(X \ge 8) = 1 - P(X \le 7)$ || Let $X$ count the scores. $B$ stands for binomial. || M1
 ~rule Complement rule | the event is "$7$ or fewer"
 >> $= 1 - 0.617217\ldots = 0.383 \; (0.382782\ldots)$ || Use Bcd. || A1
->> [[bars 0.0001 0.0014 0.0090 0.0368 0.1029 0.2001 0.2668 0.2335 0.1211 0.0282 | 1 2 3 4 5 6 7 8 9 10 | xl scores in 10 throws | yl probability | hl 8,9,10]]
 ~check The bars for $8$, $9$ and $10$ add to about $0.23 + 0.12 + 0.03$.
 = $0.383$
 ?? near(1-bcdf(10,0.7,7),0.383)
@@ -1469,10 +1469,10 @@ The masses of apples are normally distributed with mean $150$ g and standard dev
 ?? near(ncdf(160,oo,150,12),0.202)
 (b) [2] Find $P(140 < X < 155)$.
 ~plan Shade the band from $140$ to $155$, which straddles the mean.
+>> [[normal 150 12 | 140 155]]
 >> $P(140 < X < 155)$ || Write the two limits of the area. || M1
 ~rule Area under a density curve | $a = 140$, $b = 155$
 >> $= 0.459 \; (0.459210\ldots)$ || Use Ncd with those limits, $\sigma = 12$, $\mu = 150$. || A1
->> [[normal 150 12 | 140 155 | in 0.459]]
 ~check The band is $15$ g wide near the center, so a little under half is believable.
 = $0.459$
 ?? near(ncdf(140,155,150,12),0.459)
@@ -1481,9 +1481,9 @@ The masses of apples are normally distributed with mean $150$ g and standard dev
 A machine fills bottles with $X$ ml of juice, where $X$ is normal with mean $505$ and standard deviation $4$. A bottle is rejected if it has less than $498$ ml.
 (a) [2] Find the probability that a bottle is rejected.
 ~plan A bottle fails on the low side only, so find the area below $498$.
+>> [[normal 505 4 | -oo 498 | xl volume (ml)]]
 >> $X \sim N(505, 4^2)$, $\; P(X < 498)$ || Let $X$ be the volume in ml. $N$ stands for normal. || M1
 >> $= 0.0401 \; (0.0400591\ldots)$ || Use Ncd from $-10^{99}$ to $498$ with $\sigma = 4$, $\mu = 505$. || A1
->> [[normal 505 4 | -oo 498 | in 0.0401 | xl volume (ml)]]
 ~rule Area under a density curve
 ~check The limit is $1.75$ standard deviations low, so only a few percent fall below it.
 = $0.0401$
@@ -1498,12 +1498,12 @@ A machine fills bottles with $X$ ml of juice, where $X$ is normal with mean $505
 ?? round(2000*float(ncdf(-oo,498,505,4)))==80
 (c) [3] Find the probability that a bottle has more than $510$ ml, given that it was not rejected.
 ~plan Only bottles that passed are considered, so they form the new whole.
+>> [[normal 505 4 | 510 oo | xl volume (ml)]]
 >> $\dfrac{P(X > 510)}{P(X \ge 498)}$ || Every bottle above $510$ also passed, so the overlap is that event. || M1
 ~rule Conditional probability
 >> $= \dfrac{0.105649\ldots}{1 - 0.0400591\ldots}$ || Use Ncd on top and part (a) underneath. || A1
 ~rule Complement rule | the event is rejection
 >> $= 0.110 \; (0.110058\ldots)$ || Divide the unrounded values. || A1
->> [[normal 505 4 | 510 oo | in 0.106 | xl volume (ml)]]
 ~check Removing the rejects raises the share a little, from $0.106$ to $0.110$.
 = $0.110$
 ?? near(ncdf(510,oo,505,4)/ncdf(498,oo,505,4),0.110)
@@ -1512,9 +1512,9 @@ A machine fills bottles with $X$ ml of juice, where $X$ is normal with mean $505
 The time a student takes to travel to school is normal with mean $32$ minutes and standard deviation $5$ minutes. The student is late if it takes more than $40$ minutes.
 (a) [2] Find the probability of being late on one day.
 ~plan "Late" is the area to the right of $40$ minutes.
+>> [[normal 32 5 | 40 oo | xl time (minutes)]]
 >> $X \sim N(32, 5^2)$, $\; P(X > 40)$ || Let $X$ be the travel time. $N$ stands for normal. || M1
 >> $= 0.0548 \; (0.0547992\ldots)$ || Use Ncd from $40$ to $10^{99}$ with $\sigma = 5$, $\mu = 32$. || A1
->> [[normal 32 5 | 40 oo | in 0.0548 | xl time (minutes)]]
 ~rule Area under a density curve
 ~check Forty minutes is $1.6$ standard deviations above the mean, so lateness is uncommon.
 = $0.0548$
@@ -1597,19 +1597,19 @@ A value in a normal distribution has the $z$-score $-1.5$. What does this mean?
 Test scores are normal with mean $64$ and standard deviation $9$.
 (a) [2] $75\%$ of students score less than $a$. Find $a$.
 ~plan The given $75\%$ is already an area on the left, so InvN can use it directly.
+>> [[normal 64 9 | -oo 70.1 | in 75% | lab a]]
 >> $P(X < a) = 0.75$, where $X \sim N(64, 9^2)$ || Let $X$ be a test score. $N$ stands for normal. || M1
 ~rule Area under a density curve
 >> $a = 70.1 \; (70.0704\ldots)$ || Use InvN, tail Left, area $0.75$, $\sigma = 9$, $\mu = 64$. || A1
->> [[normal 64 9 | -oo 70.1 | in 75% | lab a]]
 ~check More than half lie below $a$, so it must be above the mean of $64$.
 = $a = 70.1$
 ?? near(invn(0.75,64,9),70.1)
 (b) [2] The top $5\%$ of students receive a prize. Find the lowest score that receives a prize.
 ~plan The top $5\%$ is a right tail, so find the area below the cut.
+>> [[normal 64 9 | 78.8 oo | in 5% | lab k]]
 >> $P(X < k) = 1 - 0.05 = 0.95$ || Let $k$ be the lowest prize score. || M1
 ~rule Complement rule | the event is winning a prize
 >> $k = 78.8 \; (78.8036\ldots)$ || Use InvN, tail Left, area $0.95$. || A1
->> [[normal 64 9 | 78.8 oo | in 5%]]
 ~check The cut is about $1.6$ standard deviations up, well above the score in part (a).
 = $78.8$
 ?? near(invn(0.95,64,9),78.8)
@@ -1618,21 +1618,21 @@ Test scores are normal with mean $64$ and standard deviation $9$.
 The lengths of fish in a lake are normal with mean $28$ cm and standard deviation $3.5$ cm.
 (a) [3] Find the interval, symmetric about the mean, that contains $90\%$ of the lengths.
 ~plan A symmetric middle of $90\%$ leaves equal tails.
+>> [[normal 28 3.5 | 22.2 33.8 | in 90% | lab lower upper | xl length (cm)]]
 >> $\dfrac{1 - 0.90}{2} = 0.05$ || Find the area of each tail. || M1
 ~rule Normal curve symmetry
 >> Lower end: $22.2 \; (22.2430\ldots)$ cm || Use InvN with left area $0.05$, $\sigma = 3.5$, $\mu = 28$. || A1
 >> Upper end: $33.8 \; (33.7569\ldots)$ cm || Use InvN with left area $0.95$. || A1
->> [[normal 28 3.5 | 22.2 33.8 | in 90% | xl length (cm)]]
 ~check Both ends are $5.757$ cm from the mean.
 = From $22.2$ cm to $33.8$ cm
 ?? near([invn(0.05,28,3.5),invn(0.95,28,3.5)],[22.2,33.8])
 (b) [2] Find the interquartile range.
 ~plan The quartiles cut off a quarter at each end.
+>> [[normal 28 3.5 | 25.6 30.4 | in 50% | lab Q₁ Q₃ | xl length (cm)]]
 >> $25.6392\ldots$ and $30.3607\ldots$ || Use InvN with left areas $0.25$ and $0.75$. || M1
 ~rule Area under a density curve
 >> $30.3607\ldots - 25.6392\ldots = 4.72 \; (4.72142\ldots)$ cm || Take the lower quartile from the upper one. || A1
 ~rule Interquartile range
->> [[normal 28 3.5 | 25.6 30.4 | in 50% | xl length (cm)]]
 ~check For any normal curve the result is about $1.35\sigma$, here $1.35 \times 3.5$.
 = $4.72$ cm
 ?? near(invn(0.75,28,3.5)-invn(0.25,28,3.5),4.72)

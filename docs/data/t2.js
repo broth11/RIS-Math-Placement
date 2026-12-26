@@ -3026,6 +3026,10 @@ window.UNITS.t2={
        "p": "The number inside the bracket moves the graph across, and the number outside moves it up or down."
       },
       {
+       "f": "[[plot -3 8 -1 9 | fd x^2 | fn (x-3)^2+2 | arr 0,0 2.8,1.9 | pt 3,2 s | tag 1.5,0 s h = 3 | tag 3.4,1 e k = 2]]",
+       "c": "An example with f(x) = x². The dashed graph moves 3 right and 2 up."
+      },
+      {
        "w": "$h = 3$ and $k = 2$",
        "r": "Let $h$ be the shift right and $k$ the shift up in $y = f(x - h) + k$.",
        "rules": [
@@ -3036,10 +3040,6 @@ window.UNITS.t2={
         ]
        ],
        "y": "At $x = 3$ the bracket is $0$, so what happened at $0$ now happens $3$ to the right."
-      },
-      {
-       "f": "[[plot -3 8 -1 9 | fd x^2 | fn (x-3)^2+2 | arr 0,0 2.8,1.9 | pt 3,2 s | tag 1.5,0 s h = 3 | tag 3.4,1 e k = 2]]",
-       "c": "An example with f(x) = x². The dashed graph moves 3 right and 2 up."
       },
       {
        "k": "With $f(x) = x^2$, the lowest point moves from $(0, 0)$ to $(3, 2)$."

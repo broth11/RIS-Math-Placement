@@ -242,13 +242,13 @@ A student says a reflection and a translation give the same kind of image. What 
 $R(-2, 4)$ is reflected in the $y$-axis and then translated $3$ units down.
 (a) [3] Find the final image.
 ~plan Do the two moves in the order given. The slide starts where the reflection ends.
+>> [[plot -6 6 -2 7 | grid | pt -2,4 w R | guide -2,4 2,4 | pt 2,4 e reflected | guide 2,4 2,1 | pt 2,1 e R′ (2, 1)]] || Reflect across the $y$-axis first, then slide straight down.
 >> $(-2, 4) \to (2, 4)$ || Change the sign of $x$. || M1
 ~rule Reflecting a point | the mirror is the $y$-axis
 >> $(2, 4 - 3)$ || Moving down subtracts from $y$. || M1
 ~rule Translation rule | nothing across and $3$ down
 >> $(2, 1)$ || Write the image. || A1
 ~skip rule: the last step is arithmetic
->> [[plot -6 6 -2 7 | grid | pt -2,4 w R | guide -2,4 2,4 | pt 2,4 e reflected | guide 2,4 2,1 | pt 2,1 e R′ (2, 1)]]
 ~check Undo both: $3$ up gives $(2, 4)$, and mirroring that gives $(-2, 4)$.
 = $(2, 1)$
 ?? (2,4-3)==(2,1)
@@ -353,13 +353,13 @@ The point is $P(3, -2)$.
 %% sketch
 (a) [3] Show that rotating $(2, 5)$ by $180^\circ$ gives the same point as reflecting it in the $x$-axis and then in the $y$-axis.
 ~plan Work out each route separately and show that they end at the same point.
+>> [[plot -8 8 -6 6 | grid | pt 2,5 e (2, 5) | pt 2,-5 e (2, −5) | pt -2,-5 w (−2, −5) | guide 2,5 2,-5 | guide 2,-5 -2,-5 | seg 2,5 -2,-5]] || The half turn (solid) and the two reflections (dashed) end at the same point.
 >> Half turn: $(-2, -5)$ || Change both signs. || M1
 ~rule Rotation rules | the $180^\circ$ turn
 >> Two reflections: $(2, -5)$, then $(-2, -5)$ || Mirror in the $x$-axis, then in the $y$-axis. || M1
 ~rule Reflecting a point | first $y$ changes sign, then $x$
 >> Both give $(-2, -5)$ || Compare the results. || A1
 ~skip rule: the last step compares
->> [[plot -8 8 -6 6 | grid | pt 2,5 e (2, 5) | pt 2,-5 e (2, −5) | pt -2,-5 w (−2, −5) | guide 2,5 2,-5 | guide 2,-5 -2,-5 | seg 2,5 -2,-5]] || The half turn (solid) and the two reflections (dashed) end at the same point.
 ~check It works for every point, since both routes change both signs.
 = Shown: both give $(-2, -5)$
 ?? (-2,-5)==(-2,-5)
@@ -449,11 +449,11 @@ The vertices are $X(-8, -6)$, $Y(-4, -6)$ and $Z(-4, -2)$.
 A dilation about the origin sends $(4, -10)$ to $(6, -15)$.
 (a) [2] Find the scale factor.
 ~plan A dilation multiplies both coordinates by one number. Divide an image coordinate by the original to find it.
+>> [[plot -4 12 -16 4 | guide 0,0 6,-15 | pt 4,-10 w (4, −10) | pt 6,-15 e (6, −15) | name 8.5,-4 scale factor k]]
 >> $k = \dfrac{6}{4} = \dfrac32$ || Let $k$ be the scale factor, and divide image by original. || M1
 ~rule Dilation | $6 = k \times 4$
 >> Check: $\dfrac{-15}{-10} = \dfrac32$ || Confirm with the other coordinate. || A1
 ~skip rule: the second line repeats the division
->> [[plot -4 12 -16 4 | guide 0,0 6,-15 | pt 4,-10 w (4, −10) | pt 6,-15 e (6, −15) | name 8.5,-4 k = 1.5]]
 ~check The factor is above $1$, and $(6, -15)$ is farther from the origin than $(4, -10)$.
 = $\dfrac32$
 ?? R(6,4)==R(15,10)
@@ -544,11 +544,11 @@ Triangle $1$ has sides $4, 6, 8$. Triangle $2$ has sides $6, 9, 12$.
 The scale on a map is $2$ cm to $75$ km.
 (a) [2] Two cities are $9$ cm apart on the map. How far apart are they really?
 ~plan A map is similar to the land it shows, so real distance and map distance keep one ratio.
+>> [[geo -1 10 -2 2 | seg 0,0 9,0 | pt 0,0 s city | pt 9,0 s city | name 4.5,0.8 9 cm on the map | name 4.5,-0.8 d km on the ground]]
 >> $\dfrac{d}{9} = \dfrac{75}{2}$ || Let $d$ be the real distance in km, and write real over map on both sides. || M1
 ~rule Similar figures | one scale for every length on the map
 >> $d = 337.5$ km || Multiply by $9$. || A1
 ~skip rule: the last step solves the proportion
->> [[geo -1 10 -2 2 | seg 0,0 9,0 | pt 0,0 s city | pt 9,0 s city | name 4.5,0.8 9 cm on the map | name 4.5,-0.8 d km on the ground]]
 ~check Each map centimeter stands for $37.5$ km, and $9 \times 37.5 = 337.5$.
 = $337.5$ km
 ?? R(75,2)*9==R(675,2)
@@ -582,11 +582,11 @@ Each side of a square is tripled. What happens to its perimeter and area?
 - Both $\times 9$ :: Perimeter is a length. ::: Treated the perimeter like an area.
 - Perimeter $\times 12$, area $\times 9$ :: Perimeter scales with the side. ::: Counted the four sides twice over.
 ~plan Try it with a square of any side, and compare the measurements before and after.
+>> [[geo auto 260 160 | poly 0,0 2,0 2,2 0,2 | poly 5,0 11,0 11,6 5,6 | dash 7,0 7,6 | dash 9,0 9,6 | dash 5,2 11,2 | dash 5,4 11,4 | side 2,0 0,0 s | side 11,0 5,0 3s | name 8,7 k = 3]]
 >> Perimeter: $4s \to 12s$, which is $\times 3$ || Let $s$ be the side, and let $k = 3$ be the number it is multiplied by.
 ~rule Perimeters of similar figures | the factor is $3$
 >> Area: $s^2 \to 9s^2$, which is $\times 9$ || Square the new side: $(3s)^2 = 9s^2$.
 ~rule Areas of similar figures | $3^2 = 9$
->> [[geo auto 260 160 | poly 0,0 2,0 2,2 0,2 | poly 5,0 11,0 11,6 5,6 | dash 7,0 7,6 | dash 9,0 9,6 | dash 5,2 11,2 | dash 5,4 11,4 | side 2,0 0,0 s | side 11,0 5,0 3s | name 8,7 k = 3]]
 ~check With a side of $1$, the perimeter goes from $4$ to $12$ and the area from $1$ to $9$.
 @@mcq Common mistake
 The areas of two similar triangles are $9$ and $25$. A student says the side ratio is $9 : 25$. What is it?

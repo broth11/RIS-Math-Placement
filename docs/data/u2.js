@@ -1027,6 +1027,10 @@ window.UNITS.u2={
          "p": "One term outside and two inside, so there are two products to find."
         },
         {
+         "f": "[[area 3x −5 | 4x | 12x² −20x]]",
+         "c": ""
+        },
+        {
          "w": "$4x \\cdot 3x + 4x \\cdot (-5)$",
          "r": "Multiply each term in the bracket by $4x$.",
          "m": "M1",
@@ -1053,10 +1057,6 @@ window.UNITS.u2={
          "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
         },
         {
-         "f": "[[area 3x −5 | 4x | 12x² −20x]]",
-         "c": ""
-        },
-        {
          "k": "Divide back: $12x^2 \\div 4x = 3x$ and $-20x \\div 4x = -5$, the two terms of the bracket."
         }
        ],
@@ -1069,6 +1069,10 @@ window.UNITS.u2={
        "sol": [
         {
          "p": "Expect four products, two of which turn out to be like terms."
+        },
+        {
+         "f": "[[area x 7 | x 4 | x² 7x ; 4x 28]]",
+         "c": ""
         },
         {
          "w": "$x^2 + 7x + 4x + 28$",
@@ -1095,10 +1099,6 @@ window.UNITS.u2={
           ]
          ],
          "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
-        },
-        {
-         "f": "[[area x 7 | x 4 | x² 7x ; 4x 28]]",
-         "c": ""
         },
         {
          "k": "At $x = -4$ the first bracket is zero, and $16 - 44 + 28$ is zero too."
@@ -12769,6 +12769,10 @@ window.UNITS.u2={
        "p": "Every term of the first bracket must meet every term of the second."
       },
       {
+       "f": "[[area x² 2x 4 | x −2 | x³ 2x² 4x ; −2x² −4x −8]]",
+       "c": "The middle parts cancel in pairs."
+      },
+      {
        "w": "$x(x^2 + 2x + 4) - 2(x^2 + 2x + 4)$",
        "r": "Split the first bracket.",
        "m": "M1",
@@ -12798,10 +12802,6 @@ window.UNITS.u2={
         ]
        ],
        "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
-      },
-      {
-       "f": "[[area x² 2x 4 | x −2 | x³ 2x² 4x ; −2x² −4x −8]]",
-       "c": "The middle parts cancel in pairs."
       },
       {
        "k": "This is a difference of cubes, so it must be zero at $x = 2$, and $8 - 8 = 0$."

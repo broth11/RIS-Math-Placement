@@ -261,19 +261,19 @@ A region is given by $x \ge -2$, $y \ge x - 1$ and $x + 2y \le 10$.
 ~plan One boundary already gives $y$, so substitute it into the other.
 >> $x + 2(x - 1) = 10$ || Substitute for $y$. || M1
 ~rule Substitution | $y$ is replaced by $x - 1$
+>> [[plot -5 8 -5 8 | grid | tri -2,-3 4,3 -2,6 | vl -2 | line 1,-1 | line -0.5,5 | pt -2,-3 e (−2, −3) | pt -2,6 ne (−2, 6) | pt 4,3 e ?]] || The third corner is where the two slanted lines meet.
 >> $3x = 12$, so $x = 4$ || Expand, add $2$, then divide by $3$. || A1
 ~rule Distributive property | $2(x - 1) = 2x - 2$
 >> $y = 4 - 1 = 3$, so $(4, 3)$ || Substitute back. || A1
->> [[plot -5 8 -5 8 | grid | tri -2,-3 4,3 -2,6 | vl -2 | line 1,-1 | line -0.5,5 | pt -2,-3 e (−2, −3) | pt -2,6 ne (−2, 6) | pt 4,3 e (4, 3)]]
 ~check $(4, 3)$ fits the slanted boundary: $4 + 6 = 10$.
 = $(4, 3)$
 ?? solve([y-x+1,x+2*y-10],[x,y])=={x:4,y:3}
 (c) [2] Is $(1, 5)$ in the region?
 ~plan A point is in the region only if all three inequalities hold.
+>> [[plot -5 8 -5 8 | grid | tri -2,-3 4,3 -2,6 | vl -2 | line 1,-1 | line -0.5,5 | pt 1,5 ne (1, 5)]] || The point is just outside the triangle.
 >> $1 \ge -2$ and $5 \ge 0$ are true, but $1 + 2(5) = 11$ || Test each inequality. || M1
 ~rule System of inequalities | all three must be true
 >> $11 \le 10$ is false, so it is not in the region || Judge the third test. || A1
->> [[plot -5 8 -5 8 | grid | tri -2,-3 4,3 -2,6 | vl -2 | line 1,-1 | line -0.5,5 | pt 1,5 ne (1, 5)]]
 ~check On the line $x = 1$ the region stops at height $4.5$, below $5$.
 = No
 ?? 1+10>10

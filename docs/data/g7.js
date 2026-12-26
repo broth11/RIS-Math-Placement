@@ -1113,6 +1113,10 @@ window.UNITS.g7={
          "p": "The $50^\\circ$ could be one of the equal angles or the odd one."
         },
         {
+         "f": "[[geo auto 380 220 | poly 0,0 4,0 2.000,4.289 | tick 0,0 2.000,4.289 1 | tick 4,0 2.000,4.289 1 | ang 0,0 4,0 2.000,4.289 ? | ang 4,0 2.000,4.289 0,0 ? | ang 2.000,4.289 0,0 4,0 50° | poly 6.5,0 12.5,0 9.500,3.575 | tick 6.5,0 9.500,3.575 1 | tick 12.5,0 9.500,3.575 1 | ang 6.5,0 12.5,0 9.500,3.575 50° | ang 12.5,0 9.500,3.575 6.5,0 50° | ang 9.500,3.575 6.5,0 12.5,0 ?]]",
+         "c": "The equal sides are marked. The $50^\\circ$ can be between them (left) or at the end of one (right)."
+        },
+        {
          "w": "If $50^\\circ$ is the odd one: $65^\\circ, 65^\\circ, 50^\\circ$",
          "r": "Share the rest equally.",
          "m": "M1"
@@ -1322,6 +1326,10 @@ window.UNITS.g7={
      "sol": [
       {
        "p": "Parallel sides make the angles next to each other supplementary."
+      },
+      {
+       "f": "[[geo auto 280 150 | poly 0,0 5,0 6.17,2.5 1.17,2.5 | para 0,0 5,0 | para 1.17,2.5 6.17,2.5 | ang 0,0 5,0 1.17,2.5 65° | ang 5,0 6.17,2.5 0,0 ?]]",
+       "c": "The two angles are inside a pair of parallel sides, so together they make $180^\\circ$."
       },
       {
        "w": "$180 - 65 = 115$",
@@ -3354,6 +3362,10 @@ window.UNITS.g7={
        "p": "Neighbours add to $180$."
       },
       {
+       "f": "[[geo auto 300 170 | poly 0,0 5,0 5.91,2.5 0.91,2.5 | ang 0,0 5,0 0.91,2.5 k° | ang 5,0 5.91,2.5 0,0 (k + 40)°]]",
+       "c": "The two angles share a side."
+      },
+      {
        "w": "$k + k + 40 = 180$",
        "r": "Set up the equation.",
        "m": "M1"
@@ -3384,6 +3396,10 @@ window.UNITS.g7={
      "sol": [
       {
        "p": "Opposite angles are equal."
+      },
+      {
+       "f": "[[geo auto 300 170 | poly 0,0 5,0 5.91,2.5 0.91,2.5 | ang 0,0 5,0 0.91,2.5 70° | ang 5,0 5.91,2.5 0,0 110° | ang 5.91,2.5 0.91,2.5 5,0 70° | ang 0.91,2.5 0,0 5.91,2.5 110°]]",
+       "c": "Equal angles are at opposite corners."
       },
       {
        "w": "$70^\\circ$ and $110^\\circ$",

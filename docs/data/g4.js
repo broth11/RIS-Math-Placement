@@ -1511,6 +1511,10 @@ window.UNITS.g4={
          "p": "The perimeter is twice the sum of the sides, and it has both a lower and an upper limit."
         },
         {
+         "f": "[[geo auto 300 160 | poly 0,0 9,0 9,4 0,4 | name 4.5,1.8 perimeter P | side 9,0 0,0 x + 6 | side 9,4 9,0 x | side 0,4 9,4 x + 6 | side 0,0 0,4 x]]",
+         "c": "Label all four sides before adding."
+        },
+        {
          "w": "$P = 4x + 12$",
          "r": "Add two lengths and two widths.",
          "m": "M1",

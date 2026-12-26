@@ -146,10 +146,10 @@ A square has sides of $5$ cm. The question asks for the **exact** length of its 
 - $7.0710678$ cm :: Any decimal here is rounded. ::: Thought more digits make a value exact.
 - $25$ cm :: Take the square root of the sum. ::: Added the squares and stopped.
 ~plan "Exact" means no rounded decimals, so leave the square root in the answer.
+>> [[geo auto | poly 0,0 5,0 5,5 0,5 | seg 0,0 5,5 | side 0,0 5,0 5 cm | side 5,0 5,5 5 cm | name 2,3 d]] || The diagonal d is a hypotenuse.
 >> $d^2 = 5^2 + 5^2 = 50$, where $d$ is the diagonal in cm. || Apply the theorem to half of the square.
 ~rule Pythagorean theorem | $a = 5$, $b = 5$
 >> $d = \sqrt{50} = 5\sqrt2$ || Take the positive root and simplify it.
->> [[geo auto | poly 0,0 5,0 5,5 0,5 | seg 0,0 5,5 | side 0,0 5,0 5 cm | side 5,0 5,5 5 cm | name 2,3 d]] || The diagonal d is a hypotenuse.
 ~check Squaring the answer gives $25 \times 2 = 50$, the sum of the two squares.
 @@frq On-level | Two forms of one answer
 Solve $x^2 = 12$ for $x > 0$.
@@ -905,9 +905,9 @@ Two sides of a triangle are $5$ and $8$, with a $70^\circ$ angle between them. W
 - Cosine rule, $c \approx 7.85$ :: No values are shown. ::: Named the rule and jumped to the answer.
 - $c = 5 + 8 - \cos 70^\circ$ :: This is not a rule for triangles. ::: Combined the numbers without a rule.
 ~plan The setup is the rule with the numbers substituted, in normal notation.
+>> [[geo auto | poly 0,0 8,0 1.71,4.70 | side 0,0 8,0 8 | side 1.71,4.70 0,0 5 | side 8,0 1.71,4.70 c | ang 0,0 8,0 1.71,4.70 70°]] || The unknown side c is opposite the given angle.
 >> $c^2 = 5^2 + 8^2 - 2(5)(8)\cos 70^\circ$ || Substitute into the cosine rule.
 ~rule Showing the setup
->> [[geo auto | poly 0,0 8,0 1.71,4.70 | side 0,0 8,0 8 | side 1.71,4.70 0,0 5 | side 8,0 1.71,4.70 c | ang 0,0 8,0 1.71,4.70 70°]] || The unknown side c is opposite the given angle.
 ~check The value $c \approx 7.85$ lies between $8 - 5$ and $8 + 5$.
 @@frq On-level | Where two graphs meet
 The graphs of $y = 2^x$ and $y = 10 - x$ meet at $P$.

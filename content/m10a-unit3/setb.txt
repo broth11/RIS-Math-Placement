@@ -107,10 +107,10 @@ $X$ is normal with mean $60$ and standard deviation $5$. Which probability is th
 - $P(X > 60)$ :: What fraction of the curve is to the right of the mean? ::: This is exactly $0.5$.
 - $P(60 < X < 80)$ :: Does this include any area to the left of the mean? ::: The interval is wide, but it holds only half of the curve at most.
 ~plan A probability is an area under the curve. Compare the areas with the mean as the middle line.
+>> [[normal 60 5 | -oo 65 | in 84%]]
 >> $P(X < 65) \approx 0.5 + 0.34 = 0.84$ || Add the left half and the part from $60$ to $65$.
 ~rule One standard deviation | $60 \pm 5$, about $68\%$
 ~rule Normal curve symmetry | half of $68\%$ is $34\%$
->> [[normal 60 5 | -oo 65 | in 84%]]
 ~check The others are about $0.68$, $0.5$ and just under $0.5$.
 ?? near(_n.cdf(1),0.841)
 @@mcq 12 | Common mistake
@@ -360,10 +360,10 @@ The scores on a test are normal with mean $54$. $8\%$ of the scores are greater 
 ?? near(21/_n.ppf(0.92),14.9)
 (b) [2] Students in the lowest $20\%$ get extra lessons. Find the score below which a student gets them.
 ~plan Now the area is on the left already. Use the unrounded standard deviation from the first part.
+>> [[normal 54 14.95 | -oo 41.42 | in 20% | lab k | xl score]]
 >> $P(X < k) = 0.2$ || Let $k$ be the score. || M1
 ~rule Area under a density curve | left area $0.2$
 >> $k = 41.4$ || Use the inverse normal command with $\mu = 54$ and $\sigma = 14.94\ldots$. || A1
->> [[normal 54 14.95 | -oo 41.42 | in 20% | lab k=41.4 | xl score]]
 ~check $k$ is $0.84$ standard deviations below the mean: $54 - 0.84 \times 14.95 = 41.4$.
 = $41.4$
 ?? near(54+_n.ppf(0.2)*21/_n.ppf(0.92),41.4)
@@ -501,10 +501,10 @@ The time that a patient waits at a clinic is normal with mean $18$ minutes and s
 ?? near(_n.sf(25,18,6),0.122)
 (c) [2] The clinic says that $90\%$ of patients wait less than $w$ minutes. Find $w$.
 ~plan The area is known and the time is not. The area is already on the left.
+>> [[normal 18 6 | -oo 25.69 | in 90% | lab w | xl waiting time (min)]]
 >> $P(T < w) = 0.9$ || Write the statement with $T$ for the waiting time. || M1
 ~rule Area under a density curve | left area $0.9$
 >> $w = 25.7$ minutes || Use the inverse normal command with mean $18$ and standard deviation $6$. || A1
->> [[normal 18 6 | -oo 25.69 | in 90% | lab w=25.7 | xl waiting time (min)]]
 ~check $w$ is about $1.28$ standard deviations above the mean: $18 + 1.28 \times 6 = 25.7$.
 = $w = 25.7$
 ?? near(_n.ppf(0.9,18,6),25.7)

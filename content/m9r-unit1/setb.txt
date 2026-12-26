@@ -196,12 +196,12 @@ The two equal sides of a triangle are each $4$ cm longer than twice the base. Th
 ?? 7+2*(2*7+4)==43
 (b) [3] Find the length of each side.
 ~plan Expand and collect to find the base. Then remember that the question asks for all the sides.
+>> [[geo auto 150 200 | poly 0,0 7,0 3.5,17.7 | side 7,0 0,0 b | side 3.5,17.7 7,0 2b + 4 | tick 7,0 3.5,17.7 1 | tick 3.5,17.7 0,0 1]] || The marked sides are equal, so each one is $2b + 4$.
 >> $b + 4b + 8 = 43$ || Expand the bracket. || M1
 ~rule Distributive property | $2$ multiplies $2b + 4$
 >> $5b = 35$, so $b = 7$ || Combine like terms, subtract $8$, then divide by $5$. || A1
 ~rule Like terms | $b + 4b = 5b$
 >> Equal sides: $2(7) + 4 = 18$ cm || Put $b = 7$ into the expression for an equal side. || A1
->> [[geo auto 150 200 | poly 0,0 7,0 3.5,17.7 | side 7,0 0,0 7 | side 3.5,17.7 7,0 18 | tick 7,0 3.5,17.7 1 | tick 3.5,17.7 0,0 1]]
 ~check The three sides add to $7 + 18 + 18 = 43$ cm.
 = Base $7$ cm, equal sides $18$ cm
 ?? solve(x+2*(2*x+4)-43,x)==[7]

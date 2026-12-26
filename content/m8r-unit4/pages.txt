@@ -27,12 +27,12 @@ Measure how steep a line is from two points or from a graph.
 @@frq Advanced | A missing coordinate
 (a) [3] The line through $(1, 4)$ and $(5, k)$ has slope $2$. Find $k$.
 ~plan The slope between any two points of the line is the same. Write it with these two.
+>> [[plot 0 10 0 22 | line 2,2 | slope 1,4 5,12 | pt 1,4 nw (1, 4) | pt 5,12 nw (5, k)]]
 >> $\dfrac{k - 4}{5 - 1} = 2$ || Put the unknown $k$ in as a coordinate. || M1
 ~rule Slope | the points $(1, 4)$ and $(5, k)$
 >> $k - 4 = 8$ || Multiply both sides by $4$. || M1
 >> $k = 12$ || Add $4$. || A1
 ~skip rule: the later steps solve the equation
->> [[plot 0 10 0 22 | line 2,2 | slope 1,4 5,12 | pt 1,4 nw (1, 4) | pt 5,12 nw (5, k)]]
 ~check From $(1, 4)$, going $4$ right at slope $2$ climbs $8$, to $12$.
 = $k = 12$
 ?? R(12-4,4)==2
@@ -180,6 +180,7 @@ Find intercepts and graph a line written as $Ax + By = C$.
 The line $3x + 4y = 24$ and the two axes make a triangle.
 (a) [2] Find the intercepts.
 ~plan An intercept is where the line meets an axis, so the other coordinate is $0$.
+>> [[plot -2 10 -2 8 | grid | tri 0,0 8,0 0,6 | line -0.75,6 | dots 8,0 0,6]] || A sketch shows what to find: the points where the line meets the two axes.
 >> $y = 0$: $x = 8$ || Set $y = 0$. || A1
 >> $x = 0$: $y = 6$ || Set $x = 0$. || A1
 ~skip rule: these substitute zero into the equation
@@ -204,11 +205,11 @@ Write the equation of a line from its slope, a point or two points.
 A line passes through $(2, 1)$ and $(6, 9)$.
 (a) [2] Write its equation.
 ~plan Two points give the slope. One of them then shows where the line crosses the $y$-axis.
+>> [[plot -2 10 -4 12 | line 2,-3 | slope 2,1 6,9 | pt 2,1 nw (2, 1) | pt 6,9 nw (6, 9) | pt 0,-3 e b | name 8,5 slope m]]
 >> $m = \dfrac{9 - 1}{6 - 2} = 2$ || Let $m$ be the slope, found from the two points. || M1
 ~rule Slope | the points $(2, 1)$ and $(6, 9)$
 >> $y = 2x - 3$ || Let $b$ be the $y$-intercept: $1 = 2(2) + b$ gives $b = -3$. || A1
 ~rule Slope-intercept form | $m = 2$ and $b = -3$
->> [[plot -2 10 -4 12 | line 2,-3 | slope 2,1 6,9 | pt 2,1 nw (2, 1) | pt 6,9 nw (6, 9) | pt 0,-3 e b = −3 | name 8,5 m = 2]]
 ~check The other point fits too: $2(6) - 3 = 9$.
 = $y = 2x - 3$
 ?? 2*6-3==9

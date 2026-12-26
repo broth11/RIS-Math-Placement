@@ -202,11 +202,11 @@ The graph shows the temperature over $8$ hours.
 Ben walks $400$ m in $5$ minutes, waits $3$ minutes, then walks back home in $4$ minutes.
 (a) [2] Describe the shape of the distance-from-home graph.
 ~plan Follow the distance from home through the walk, the wait and the return.
+>> [[plot 0 13 0 500 | seg 0,0 5,400 | seg 5,400 8,400 | seg 8,400 12,0 | xl time (minutes) | yl distance (m)]] || Draw one straight piece for each stage of the trip.
 >> A rising line, then a flat line || Distance rises, then stays. || A1
 ~rule Shape of a graph | walking away rises, waiting is flat
 >> Then a falling line back to $0$ || Distance from home returns to zero. || A1
 ~rule Shape of a graph | walking home falls
->> [[plot 0 13 0 500 | seg 0,0 5,400 | seg 5,400 8,400 | seg 8,400 12,0 | xl time (minutes) | yl distance (m)]]
 ~check The graph starts and ends at distance $0$, because Ben starts and ends at home.
 = Up, flat, down
 ?? True
@@ -224,10 +224,10 @@ Ben walks $400$ m in $5$ minutes, waits $3$ minutes, then walks back home in $4$
 A tank is filled for $6$ minutes at $20$ L per minute from empty. Then it is left for $4$ minutes, and then drained at $30$ L per minute until empty.
 (a) [2] What is the largest amount of water in the tank?
 ~plan The tank holds most at the moment filling stops.
+>> [[plot 0 16 0 140 | seg 0,0 6,120 | seg 6,120 10,120 | seg 10,120 14,0 | xl time (minutes) | yl water (L)]] || One straight piece for each stage. The highest point is where filling stops.
 >> $20 \times 6$ || Multiply the rate by the time. || M1
 >> $120$ L || Work out the product. || A1
 ~skip rule: amount is rate times time
->> [[plot 0 16 0 140 | seg 0,0 6,120 | seg 6,120 10,120 | seg 10,120 14,0 | xl time (minutes) | yl water (L)]]
 ~check The top of the graph is at $120$ L.
 = $120$ L
 ?? 20*6==120

@@ -217,10 +217,10 @@ A rectangular park is $30$ m by $20$ m. Two straight paths of equal width $x$ m 
 
 (a) [2] Write an equation for $x$ in the form $x^2 + bx + c = 0$.
 ~plan Push the four pieces of grass together. They make one rectangle that is $x$ shorter in each direction.
+>> [[geo auto 240 170 | poly 0,0 27,0 27,17 0,17 | side 27,0 0,0 30 − x | side 27,17 27,0 20 − x | name 13.5,8.5 grass]]
 >> $(30 - x)(20 - x) = 480$ || Multiply the length and width of the grass. || M1
 ~rule Area of a rectangle | $l = 30 - x$, $w = 20 - x$
 >> $600 - 50x + x^2 = 480$, so $x^2 - 50x + 120 = 0$ || Expand, then subtract $480$ from both sides. || A1
->> [[geo auto 240 170 | poly 0,0 27,0 27,17 0,17 | side 27,0 0,0 30 − x | side 27,17 27,0 20 − x | name 13.5,8.5 grass]]
 ~check With $x = 0$ the left side is $120$, the area that the paths must take from $600$.
 = $x^2 - 50x + 120 = 0$
 ?? expand((30-x)*(20-x)-480)==x**2-50*x+120
@@ -280,12 +280,12 @@ The two legs of a right triangle add to $20$ cm. One leg is $x$ cm long.
 
 (a) [2] Show that the area is $A = 10x - \dfrac{1}{2}x^2$.
 ~plan The legs meet at a right angle, so one is the base and the other the height. Write both with $x$.
+>> [[geo auto 230 140 | poly 0,0 14,0 0,6 | rt 0,0 14,0 0,6 | side 0,0 0,6 x | side 14,0 0,0 20 − x]]
 >> The other leg is $20 - x$ || Take $x$ from the sum of the legs. || M1
 >> $A = \dfrac{1}{2}x(20 - x)$ || Multiply half of one leg by the other. || A1
 ~rule Area of a triangle | $b = 20 - x$, $h = x$
 >> $A = 10x - \dfrac{1}{2}x^2$ || Expand the bracket. || AG
 ~rule Distributive property | $\tfrac12x$ multiplies $20 - x$
->> [[geo auto 230 140 | poly 0,0 14,0 0,6 | rt 0,0 14,0 0,6 | side 0,0 0,6 x | side 14,0 0,0 20 − x]]
 ~check For $x = 2$ the legs are $2$ and $18$, with area $18$, and $20 - 2 = 18$.
 = $A = 10x - \dfrac{1}{2}x^2$ (AG)
 ?? expand(x*(20-x)/2-10*x+x**2/2)==0

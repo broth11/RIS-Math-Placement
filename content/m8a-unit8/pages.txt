@@ -169,11 +169,11 @@ A solar cooker is a parabolic bowl with vertex at the origin. The pot sits at th
 ?? R(1,100)==R(1,4*25)
 (b) [3] The bowl is $80$ cm wide. How deep is it?
 ~plan The depth is the height of the rim, and the rim is half the width from the axis.
+>> [[plot -50 50 -5 35 | fn x^2/100 ; -40 40 | pt 0,25 e pot | guide -40,16 40,16 | pt 40,16 ne (40, ?) | xl x (cm) | yl y (cm)]] || The edge of the bowl is 40 cm from the axis.
 >> Half the width is $40$ cm || The bowl is symmetric. || M1
 ~rule Symmetry of a parabola | the axis runs down the middle of the bowl
 >> $y = \dfrac{1600}{100}$ || Substitute $x = 40$. || M1
 >> $16$ cm || Work out the value. || A1
->> [[plot -50 50 -5 35 | fn x^2/100 ; -40 40 | pt 0,25 e pot | guide -40,16 40,16 | pt 40,16 ne (40, 16) | xl x (cm) | yl y (cm)]] || The edge of the bowl is 40 cm from the axis.
 ~check A bowl $16$ cm deep has its rim below the pot, which sits at $25$ cm, as the picture shows.
 = $16$ cm
 ?? R(1600,100)==16
@@ -339,6 +339,7 @@ $y = -(x - 5)^2 + 3$ has
 %% sketch
 (a) [3] A parabola has vertex $(2, -3)$ and passes through $(4, 5)$. Write its equation.
 ~plan The vertex supplies two of the three numbers, and the extra point finds the third.
+>> [[plot -2 6 -4 8 | fn 2(x-2)^2-3 | pt 2,-3 se (2, −3) | pt 4,5 e (4, 5) | tag 2,7 n y = a(x − 2)² − 3]] || Mark the vertex and the point. The curve opens upward, so expect $a$ to be positive.
 >> $y = a(x - 2)^2 - 3$ || Use the vertex form. || M1
 ~rule Vertex form | $h = 2$ and $k = -3$, with $a$ still unknown
 >> $5 = 4a - 3$, so $a = 2$ || Substitute the point. || M1
@@ -348,10 +349,10 @@ $y = -(x - 5)^2 + 3$ has
 ?? 2*(4-2)**2-3==5
 (b) [2] Find another point on it with $y = 5$.
 ~plan Heights repeat on the two sides of the axis, so step as far left of it as $(4, 5)$ is right.
+>> [[plot -2 6 -4 8 | fn 2(x-2)^2-3 | va 2 | pt 2,-3 se (2, −3) | pt 4,5 e (4, 5) | pt 0,5 w (0, 5)]] || The two points at y = 5 are the same distance from the axis of symmetry.
 >> By symmetry, $x = 2 - 2$ || Reflect in the axis $x = 2$. || M1
 ~rule Symmetry of a parabola | $(4, 5)$ is $2$ units to the right of the axis
 >> $(0, 5)$ || Write the point. || A1
->> [[plot -2 6 -4 8 | fn 2(x-2)^2-3 | va 2 | pt 2,-3 se (2, −3) | pt 4,5 e (4, 5) | pt 0,5 w (0, 5)]] || The two points at y = 5 are the same distance from the axis of symmetry.
 ~check The new point works, because $2(0 - 2)^2 - 3$ comes to $8 - 3 = 5$.
 = $(0, 5)$
 ?? 2*(0-2)**2-3==5

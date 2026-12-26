@@ -108,13 +108,13 @@ The cost $y$ baht of a delivery of $x$ km is a straight line through $(2, 70)$ a
 
 (a) [3] Write an equation for $y$.
 ~plan The graph is a straight line with two marked points, which is enough for its equation.
+>> [[plot 0 8 0 180 | seg 0,30 7.5,180 | slope 2,70 6,150 | pt 0,30 se b | pt 2,70 nw (2, 70) | pt 6,150 nw (6, 150) | name 6,60 slope m | xl distance x (km) | yl cost y (baht)]]
 >> $m = \dfrac{150 - 70}{6 - 2} = 20$ || Let $m$ be the slope. || M1
 ~rule Slope | the points $(2, 70)$ and $(6, 150)$
 >> $70 = 20(2) + b$ || Let $b$ be the cost at $0$ km, and put in a point. || M1
 ~rule Slope-intercept form | $m = 20$
 >> $y = 20x + 30$ || Solve for $b = 30$. || A1
 ~skip rule: the last step solves for the intercept
->> [[plot 0 8 0 180 | seg 0,30 7.5,180 | slope 2,70 6,150 | pt 0,30 se b = 30 | pt 2,70 nw (2, 70) | pt 6,150 nw (6, 150) | name 6,60 m = 20 | xl distance x (km) | yl cost y (baht)]]
 ~check At $x = 6$ the equation gives $150$, the second point.
 = $y = 20x + 30$
 ?? 20*6+30==150

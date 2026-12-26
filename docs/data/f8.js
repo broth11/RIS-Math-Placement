@@ -731,6 +731,10 @@ window.UNITS.f8={
          "p": "The depth is the height of the rim, and the rim is half the width from the axis."
         },
         {
+         "f": "[[plot -50 50 -5 35 | fn x^2/100 ; -40 40 | pt 0,25 e pot | guide -40,16 40,16 | pt 40,16 ne (40, ?) | xl x (cm) | yl y (cm)]]",
+         "c": "The edge of the bowl is 40 cm from the axis."
+        },
+        {
          "w": "Half the width is $40$ cm",
          "r": "The bowl is symmetric.",
          "m": "M1",
@@ -752,10 +756,6 @@ window.UNITS.f8={
          "w": "$16$ cm",
          "r": "Work out the value.",
          "m": "A1"
-        },
-        {
-         "f": "[[plot -50 50 -5 35 | fn x^2/100 ; -40 40 | pt 0,25 e pot | guide -40,16 40,16 | pt 40,16 ne (40, 16) | xl x (cm) | yl y (cm)]]",
-         "c": "The edge of the bowl is 40 cm from the axis."
         },
         {
          "k": "A bowl $16$ cm deep has its rim below the pot, which sits at $25$ cm, as the picture shows."
@@ -1525,6 +1525,10 @@ window.UNITS.f8={
          "p": "The vertex supplies two of the three numbers, and the extra point finds the third."
         },
         {
+         "f": "[[plot -2 6 -4 8 | fn 2(x-2)^2-3 | pt 2,-3 se (2, −3) | pt 4,5 e (4, 5) | tag 2,7 n y = a(x − 2)² − 3]]",
+         "c": "Mark the vertex and the point. The curve opens upward, so expect $a$ to be positive."
+        },
+        {
          "w": "$y = a(x - 2)^2 - 3$",
          "r": "Use the vertex form.",
          "m": "M1",
@@ -1562,6 +1566,10 @@ window.UNITS.f8={
          "p": "Heights repeat on the two sides of the axis, so step as far left of it as $(4, 5)$ is right."
         },
         {
+         "f": "[[plot -2 6 -4 8 | fn 2(x-2)^2-3 | va 2 | pt 2,-3 se (2, −3) | pt 4,5 e (4, 5) | pt 0,5 w (0, 5)]]",
+         "c": "The two points at y = 5 are the same distance from the axis of symmetry."
+        },
+        {
          "w": "By symmetry, $x = 2 - 2$",
          "r": "Reflect in the axis $x = 2$.",
          "m": "M1",
@@ -1578,10 +1586,6 @@ window.UNITS.f8={
          "w": "$(0, 5)$",
          "r": "Write the point.",
          "m": "A1"
-        },
-        {
-         "f": "[[plot -2 6 -4 8 | fn 2(x-2)^2-3 | va 2 | pt 2,-3 se (2, −3) | pt 4,5 e (4, 5) | pt 0,5 w (0, 5)]]",
-         "c": "The two points at y = 5 are the same distance from the axis of symmetry."
         },
         {
          "k": "The new point works, because $2(0 - 2)^2 - 3$ comes to $8 - 3 = 5$."
@@ -2801,6 +2805,10 @@ window.UNITS.f8={
        "p": "The focus is $(0, p)$, so $p$ is its height, which is negative here. Its sign also gives the direction."
       },
       {
+       "f": "[[plot -16 16 -12 3 | fn -x^2/20 | pt 0,-5 e focus (0, p), p = −5]]",
+       "c": "The curve bends around its focus, so it opens downward."
+      },
+      {
        "w": "$p = -5$",
        "r": "Read $p$ from the focus.",
        "m": "M1"
@@ -2830,10 +2838,6 @@ window.UNITS.f8={
         ]
        ],
        "y": "Far from the axis the $x^2$ term outweighs the others, so its sign sets the direction of both ends."
-      },
-      {
-       "f": "[[plot -16 16 -12 3 | fn -x^2/20 | pt 0,-5 e focus (0, p), p = −5]]",
-       "c": ""
       },
       {
        "k": "The point $(10, -5)$ is on the curve, $10$ from the focus and $10$ below the line $y = 5$."
@@ -3437,6 +3441,10 @@ window.UNITS.f8={
      "p": "The focus is $(0, p)$, so read $p$ and put it into the focus form."
     },
     {
+     "f": "[[plot -8 8 -6 2 | fn -x^2/8 | pt 0,-2 e focus (0, −2)]]",
+     "c": "The curve bends around its focus, so it opens downward and $a$ is negative."
+    },
+    {
      "w": "$y = \\dfrac{1}{4p}x^2$ with $p = -2$",
      "r": "Substitute into the standard form.",
      "rules": [
@@ -3782,6 +3790,10 @@ window.UNITS.f8={
        "p": "Match the number under $x^2$ with $4p$, where $p$ is the height of the focus."
       },
       {
+       "f": "[[plot -12 12 -2 9 | fn x^2/16 | guide 0,0 0,4 | pt 0,4 e focus (0, p) | name -0.8,1.7 p]]",
+       "c": "The focus is on the axis of symmetry, $p$ above the vertex."
+      },
+      {
        "w": "$4p = 16$, so $p = 4$",
        "r": "Compare with $y = \\dfrac{1}{4p}x^2$.",
        "m": "M1",
@@ -3814,13 +3826,13 @@ window.UNITS.f8={
        "p": "A point is on the curve if its coordinates satisfy the equation."
       },
       {
+       "f": "[[plot -12 12 -2 9 | fn x^2/16 | pt 0,4 nw focus | pt 8,4 e (8, 4) | guide 0,4 8,4]]",
+       "c": ""
+      },
+      {
        "w": "$\\dfrac{1}{16}(8)^2 = 4$",
        "r": "Put $x = 8$ into the equation. The result matches the height of the focus.",
        "m": "A1"
-      },
-      {
-       "f": "[[plot -12 12 -2 9 | fn x^2/16 | pt 0,4 nw focus | pt 8,4 e (8, 4) | guide 0,4 8,4]]",
-       "c": ""
       },
       {
        "k": "The point is $8$ from the focus and also $8$ above the line $y = -4$."

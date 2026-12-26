@@ -87,6 +87,7 @@ A lake surface is at $12\dfrac12$ m and its deepest point is at $-20\dfrac34$ m.
 
 (a) [2] How deep is the lake at this point?
 ~plan The depth is the distance between the two elevations.
+>> [[geo auto 260 230 | dash -3,0 5,0 | name -4.8,-0.2 sea level | dot 0,2.5 | name -2.6,2.3 surface 12½ | dot 0,-4.15 | name -2.6,-4.3500000000000005 bottom −20¾ | arr 1.2,0 1.2,2.5 | name 2.4,1.05 12½ | arr 1.2,0 1.2,-4.15 | name 2.4,-2.2750000000000004 20¾]] || The surface is above sea level and the bottom is below it, so the two sizes add.
 >> $12\dfrac12 - \left(-20\dfrac34\right)$ || Subtract the bottom elevation from the top. || M1
 ~rule Distance on a number line | $x = 12\dfrac12$, $c = -20\dfrac34$
 >> $33\dfrac14$ m || Add the two sizes. || A1

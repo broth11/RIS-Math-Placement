@@ -905,6 +905,10 @@ window.UNITS.a2={
          "p": "Multiply the trinomial by $x$, then by $-3$, and combine."
         },
         {
+         "f": "[[area x² 4x −2 | x −3 | x³ 4x² −2x ; −3x² −12x 6]]",
+         "c": "Multiply each term across the top by each term down the side."
+        },
+        {
          "w": "$x(x^2 + 4x - 2) - 3(x^2 + 4x - 2)$",
          "r": "Multiply the second bracket by each term of the first.",
          "m": "M1",
@@ -934,10 +938,6 @@ window.UNITS.a2={
           ]
          ],
          "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
-        },
-        {
-         "f": "[[area x² 4x −2 | x −3 | x³ 4x² −2x ; −3x² −12x 6]]",
-         "c": ""
         },
         {
          "k": "At $x = 3$ the factor $x - 3$ is $0$, and $27 + 9 - 42 + 6 = 0$."
@@ -1004,6 +1004,10 @@ window.UNITS.a2={
          "p": "Three terms times three terms gives nine products. Keep them in order."
         },
         {
+         "f": "[[area x² 2x −1 | 2x² −x 3 | 2x⁴ 4x³ −2x² ; −x³ −2x² x ; 3x² 6x −3]]",
+         "c": "Multiply each term across the top by each term down the side."
+        },
+        {
          "w": "$(2x^2 - x + 3)(x^2 + 2x - 1)$",
          "r": "Write the product, then multiply the second bracket by each term of the first.",
          "m": "M1"
@@ -1033,10 +1037,6 @@ window.UNITS.a2={
           ]
          ],
          "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
-        },
-        {
-         "f": "[[area x² 2x −1 | 2x² −x 3 | 2x⁴ 4x³ −2x² ; −x³ −2x² x ; 3x² 6x −3]]",
-         "c": ""
         },
         {
          "k": "At $x = 1$ the factors are $4$ and $2$, and the answer gives $8$."
@@ -1108,6 +1108,10 @@ window.UNITS.a2={
          "p": "Find the length, width and height of the folded box in terms of $x$."
         },
         {
+         "f": "[[solid box 9 5 2 | w 30 − 2x | d 20 − 2x | h x]]",
+         "c": "After folding, each side of the sheet is shorter by two corner squares."
+        },
+        {
          "w": "$V = x(30 - 2x)(20 - 2x)$",
          "r": "A square is cut from both ends of each side, so each length loses $2x$. The height is $x$.",
          "m": "M1",
@@ -1145,10 +1149,6 @@ window.UNITS.a2={
           ]
          ],
          "y": "Adding in a different order does not change the value, and this order puts the leading term first."
-        },
-        {
-         "f": "[[solid box 9 5 2 | w 30 − 2x | d 20 − 2x | h x]]",
-         "c": "The open box after folding."
         },
         {
          "k": "At $x = 5$ the box is $20$ by $10$ by $5$, which is $1000$, and the polynomial agrees."
@@ -5663,6 +5663,10 @@ window.UNITS.a2={
          "y": "A positive times a positive is positive, and so is a negative times a negative."
         },
         {
+         "f": "[[plot -2 4 -50 30 | fn 2x^4-5x^3+5x^2-20x-12 | under 2x^4-5x^3+5x^2-20x-12 ; -0.5 3 | pt -0.5,0 sw −½ | pt 3,0 nw 3]]",
+         "c": "The graph crosses the axis at the zeros, so the sign can only change there."
+        },
+        {
          "w": "$-\\tfrac12 < x < 3$",
          "r": "The parabola $(x - 3)(2x + 1)$ opens upward, so it is negative between its zeros.",
          "m": "A1",
@@ -5674,10 +5678,6 @@ window.UNITS.a2={
           ]
          ],
          "y": "The parabola can move from one side of the $x$-axis to the other only at a root."
-        },
-        {
-         "f": "[[plot -2 4 -50 30 | fn 2x^4-5x^3+5x^2-20x-12 | under 2x^4-5x^3+5x^2-20x-12 ; -0.5 3 | pt -0.5,0 sw −½ | pt 3,0 nw 3]]",
-         "c": ""
         },
         {
          "k": "At $x = 0$ the value of $P$ is $-12$, and at $x = 4$ it is $180$."
@@ -6100,13 +6100,13 @@ window.UNITS.a2={
          "y": "A positive times a positive is positive, and so is a negative times a negative."
         },
         {
+         "f": "[[plot -4 4 -14 24 | fn 3(x+2)(x-1)^2 | under 3(x+2)(x-1)^2 ; -2 4 | pt -2,0 nw −2 | pt 1,0 s 1 | pt 0,6 w (0, 6)]]",
+         "c": "At $x = 1$ the graph only touches the axis, so it does not change sign there."
+        },
+        {
          "w": "$x > -2$, $x \\ne 1$",
          "r": "Leave out $x = 1$, because $f(1) = 0$ is not greater than $0$.",
          "m": "A1"
-        },
-        {
-         "f": "[[plot -4 4 -14 24 | fn 3(x+2)(x-1)^2 | under 3(x+2)(x-1)^2 ; -2 4 | pt -2,0 nw −2 | pt 1,0 s 1 | pt 0,6 w (0, 6)]]",
-         "c": ""
         },
         {
          "k": "At $x = -3$ the value is negative, and at $x = 0$ and $x = 2$ it is positive."

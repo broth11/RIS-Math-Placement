@@ -1002,6 +1002,10 @@ window.UNITS.e2={
          "p": "Do the two moves in the order given. The slide starts where the reflection ends."
         },
         {
+         "f": "[[plot -6 6 -2 7 | grid | pt -2,4 w R | guide -2,4 2,4 | pt 2,4 e reflected | guide 2,4 2,1 | pt 2,1 e R′ (2, 1)]]",
+         "c": "Reflect across the $y$-axis first, then slide straight down."
+        },
+        {
          "w": "$(-2, 4) \\to (2, 4)$",
          "r": "Change the sign of $x$.",
          "m": "M1",
@@ -1031,10 +1035,6 @@ window.UNITS.e2={
          "w": "$(2, 1)$",
          "r": "Write the image.",
          "m": "A1"
-        },
-        {
-         "f": "[[plot -6 6 -2 7 | grid | pt -2,4 w R | guide -2,4 2,4 | pt 2,4 e reflected | guide 2,4 2,1 | pt 2,1 e R′ (2, 1)]]",
-         "c": ""
         },
         {
          "k": "Undo both: $3$ up gives $(2, 4)$, and mirroring that gives $(-2, 4)$."
@@ -1466,6 +1466,10 @@ window.UNITS.e2={
          "p": "Work out each route separately and show that they end at the same point."
         },
         {
+         "f": "[[plot -8 8 -6 6 | grid | pt 2,5 e (2, 5) | pt 2,-5 e (2, −5) | pt -2,-5 w (−2, −5) | guide 2,5 2,-5 | guide 2,-5 -2,-5 | seg 2,5 -2,-5]]",
+         "c": "The half turn (solid) and the two reflections (dashed) end at the same point."
+        },
+        {
          "w": "Half turn: $(-2, -5)$",
          "r": "Change both signs.",
          "m": "M1",
@@ -1495,10 +1499,6 @@ window.UNITS.e2={
          "w": "Both give $(-2, -5)$",
          "r": "Compare the results.",
          "m": "A1"
-        },
-        {
-         "f": "[[plot -8 8 -6 6 | grid | pt 2,5 e (2, 5) | pt 2,-5 e (2, −5) | pt -2,-5 w (−2, −5) | guide 2,5 2,-5 | guide 2,-5 -2,-5 | seg 2,5 -2,-5]]",
-         "c": "The half turn (solid) and the two reflections (dashed) end at the same point."
         },
         {
          "k": "It works for every point, since both routes change both signs."
@@ -1856,6 +1856,10 @@ window.UNITS.e2={
          "p": "A dilation multiplies both coordinates by one number. Divide an image coordinate by the original to find it."
         },
         {
+         "f": "[[plot -4 12 -16 4 | guide 0,0 6,-15 | pt 4,-10 w (4, −10) | pt 6,-15 e (6, −15) | name 8.5,-4 scale factor k]]",
+         "c": ""
+        },
+        {
          "w": "$k = \\dfrac{6}{4} = \\dfrac32$",
          "r": "Let $k$ be the scale factor, and divide image by original.",
          "m": "M1",
@@ -1872,10 +1876,6 @@ window.UNITS.e2={
          "w": "Check: $\\dfrac{-15}{-10} = \\dfrac32$",
          "r": "Confirm with the other coordinate.",
          "m": "A1"
-        },
-        {
-         "f": "[[plot -4 12 -16 4 | guide 0,0 6,-15 | pt 4,-10 w (4, −10) | pt 6,-15 e (6, −15) | name 8.5,-4 k = 1.5]]",
-         "c": ""
         },
         {
          "k": "The factor is above $1$, and $(6, -15)$ is farther from the origin than $(4, -10)$."
@@ -2203,6 +2203,10 @@ window.UNITS.e2={
          "p": "A map is similar to the land it shows, so real distance and map distance keep one ratio."
         },
         {
+         "f": "[[geo -1 10 -2 2 | seg 0,0 9,0 | pt 0,0 s city | pt 9,0 s city | name 4.5,0.8 9 cm on the map | name 4.5,-0.8 d km on the ground]]",
+         "c": ""
+        },
+        {
          "w": "$\\dfrac{d}{9} = \\dfrac{75}{2}$",
          "r": "Let $d$ be the real distance in km, and write real over map on both sides.",
          "m": "M1",
@@ -2219,10 +2223,6 @@ window.UNITS.e2={
          "w": "$d = 337.5$ km",
          "r": "Multiply by $9$.",
          "m": "A1"
-        },
-        {
-         "f": "[[geo -1 10 -2 2 | seg 0,0 9,0 | pt 0,0 s city | pt 9,0 s city | name 4.5,0.8 9 cm on the map | name 4.5,-0.8 d km on the ground]]",
-         "c": ""
         },
         {
          "k": "Each map centimeter stands for $37.5$ km, and $9 \\times 37.5 = 337.5$."
@@ -2364,6 +2364,10 @@ window.UNITS.e2={
        "p": "Try it with a square of any side, and compare the measurements before and after."
       },
       {
+       "f": "[[geo auto 260 160 | poly 0,0 2,0 2,2 0,2 | poly 5,0 11,0 11,6 5,6 | dash 7,0 7,6 | dash 9,0 9,6 | dash 5,2 11,2 | dash 5,4 11,4 | side 2,0 0,0 s | side 11,0 5,0 3s | name 8,7 k = 3]]",
+       "c": ""
+      },
+      {
        "w": "Perimeter: $4s \\to 12s$, which is $\\times 3$",
        "r": "Let $s$ be the side, and let $k = 3$ be the number it is multiplied by.",
        "rules": [
@@ -2386,10 +2390,6 @@ window.UNITS.e2={
         ]
        ],
        "y": "An area has two directions, length and width, and both are multiplied by the scale factor."
-      },
-      {
-       "f": "[[geo auto 260 160 | poly 0,0 2,0 2,2 0,2 | poly 5,0 11,0 11,6 5,6 | dash 7,0 7,6 | dash 9,0 9,6 | dash 5,2 11,2 | dash 5,4 11,4 | side 2,0 0,0 s | side 11,0 5,0 3s | name 8,7 k = 3]]",
-       "c": ""
       },
       {
        "k": "With a side of $1$, the perimeter goes from $4$ to $12$ and the area from $1$ to $9$."
@@ -3518,6 +3518,10 @@ window.UNITS.e2={
        "p": "The shorter side $14$ cm pairs with the shorter side $6$ cm of Rectangle $1$."
       },
       {
+       "f": "[[geo auto 200 200 | poly 0,0 14,0 14,21 0,21 | side 14,0 0,0 14 cm | side 14,21 14,0 y cm | name 7,10.5 third]]",
+       "c": ""
+      },
+      {
        "w": "$\\dfrac{y}{9} = \\dfrac{14}{6}$",
        "r": "Let $y$ be the longer side in cm, and pair long with long.",
        "m": "M1",
@@ -3534,10 +3538,6 @@ window.UNITS.e2={
        "w": "$y = 21$ cm",
        "r": "Multiply both sides by $9$.",
        "m": "A1"
-      },
-      {
-       "f": "[[geo auto 200 200 | poly 0,0 14,0 14,21 0,21 | side 14,0 0,0 14 cm | side 14,21 14,0 y cm | name 7,10.5 third]]",
-       "c": ""
       },
       {
        "k": "Both $14 : 21$ and $6 : 9$ simplify to $2 : 3$."
@@ -4733,6 +4733,10 @@ window.UNITS.e2={
        "p": "The photo and poster are similar, so width pairs with width and height with height."
       },
       {
+       "f": "[[geo auto 200 220 | poly 0,0 40,0 40,60 0,60 | side 40,0 0,0 40 cm | side 40,60 40,0 h]]",
+       "c": ""
+      },
+      {
        "w": "$\\dfrac{h}{15} = \\dfrac{40}{10}$",
        "r": "Let $h$ be the poster's height in cm, and compare poster with photo.",
        "m": "M1",
@@ -4749,10 +4753,6 @@ window.UNITS.e2={
        "w": "$h = 60$ cm",
        "r": "Multiply both sides by $15$.",
        "m": "A1"
-      },
-      {
-       "f": "[[geo auto 200 220 | poly 0,0 40,0 40,60 0,60 | side 40,0 0,0 40 cm | side 40,60 40,0 h = 60 cm]]",
-       "c": ""
       },
       {
        "k": "Each side of the poster is $4$ times the matching side of the photo."

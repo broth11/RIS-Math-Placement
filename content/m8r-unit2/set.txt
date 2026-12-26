@@ -227,11 +227,11 @@ Rectangle $1$ is $6$ cm by $9$ cm. Rectangle $2$ is $10$ cm by $15$ cm.
 ?? R(6,10)==R(9,15)
 (b) [2] A third rectangle is similar to Rectangle $1$. Its shorter side is $14$ cm. Find its longer side.
 ~plan The shorter side $14$ cm pairs with the shorter side $6$ cm of Rectangle $1$.
+>> [[geo auto 200 200 | poly 0,0 14,0 14,21 0,21 | side 14,0 0,0 14 cm | side 14,21 14,0 y cm | name 7,10.5 third]]
 >> $\dfrac{y}{9} = \dfrac{14}{6}$ || Let $y$ be the longer side in cm, and pair long with long. || M1
 ~rule Similar figures | one ratio for both pairs
 >> $y = 21$ cm || Multiply both sides by $9$. || A1
 ~skip rule: the last step solves the proportion
->> [[geo auto 200 200 | poly 0,0 14,0 14,21 0,21 | side 14,0 0,0 14 cm | side 14,21 14,0 y cm | name 7,10.5 third]]
 ~check Both $14 : 21$ and $6 : 9$ simplify to $2 : 3$.
 = $21$ cm
 ?? 9*R(14,6)==21

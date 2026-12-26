@@ -1502,6 +1502,10 @@ window.UNITS.f5={
          "p": "The two values are two points. Find the slope, then the starting value."
         },
         {
+         "f": "[[plot -1 10 -1 12 | line 0.667,3.667 | slope 2,5 8,9 | pt 2,5 nw (2, 5) | pt 8,9 nw (8, 9)]]",
+         "c": ""
+        },
+        {
          "w": "Slope $= \\dfrac{9 - 5}{8 - 2} = \\dfrac23$",
          "r": "Find the slope from the two points.",
          "m": "M1",
@@ -1531,10 +1535,6 @@ window.UNITS.f5={
          "w": "$f(x) = \\dfrac23 x + \\dfrac{11}{3}$",
          "r": "Write the function.",
          "m": "A1"
-        },
-        {
-         "f": "[[plot -1 10 -1 12 | line 0.667,3.667 | slope 2,5 8,9 | pt 2,5 nw (2, 5) | pt 8,9 nw (8, 9)]]",
-         "c": ""
         },
         {
          "k": "At $x = 8$ the rule gives $\\tfrac{16}{3} + \\tfrac{11}{3} = 9$."

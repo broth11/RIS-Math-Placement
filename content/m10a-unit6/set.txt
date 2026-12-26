@@ -6,9 +6,9 @@ A ramp rises $1.2$ m and makes an angle of $5^\circ$ with the ground. Which give
 - $L = \dfrac{1.2}{\cos 5^\circ}$ :: Cosine links the ground distance. ::: Used cosine for the height.
 - $L = \dfrac{1.2}{\tan 5^\circ}$ :: That gives the ground distance. ::: Found the other leg.
 ~plan The unknown is the slanted side and the known side is opposite the angle.
+>> [[geo auto | poly 0,0 13.7,0 13.7,1.2 | rt 13.7,0 0,0 13.7,1.2 | side 13.7,1.2 13.7,0 1.2 m | side 0,0 13.7,1.2 L | arc 0,0 13.7,0 13.7,1.2 | tag 2,0.4 ne 5°]]
 >> $\sin 5^\circ = \dfrac{1.2}{L}$ || Opposite over hypotenuse.
 ~rule Sine ratio | opposite $1.2$
->> [[geo auto | poly 0,0 13.7,0 13.7,1.2 | rt 13.7,0 0,0 13.7,1.2 | side 13.7,1.2 13.7,0 1.2 m | side 0,0 13.7,1.2 L | arc 0,0 13.7,0 13.7,1.2 | tag 2,0.4 ne 5°]]
 ~check The length is about $13.8$ m, much longer than the rise.
 ?? near(1.2/sin(5*pi/180),13.8)
 @@mcq 2 | Common mistake

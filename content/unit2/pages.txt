@@ -246,20 +246,20 @@ What is $(5x^3)(2x^4)$?
 Expand and simplify.
 (a) [2] $4x(3x - 5)$
 ~plan One term outside and two inside, so there are two products to find.
+>> [[area 3x −5 | 4x | 12x² −20x]]
 >> $4x \cdot 3x + 4x \cdot (-5)$ || Multiply each term in the bracket by $4x$. || M1
 ~rule Distributive property | $a = 4x$, $b = 3x$, $c = 5$
 >> $12x^2 - 20x$ || Multiply the coefficients, with $x \cdot x = x^2$. || A1
 ~rule Product rule | $a = x$, $m = 1$, $n = 1$
->> [[area 3x −5 | 4x | 12x² −20x]]
 ~check Divide back: $12x^2 \div 4x = 3x$ and $-20x \div 4x = -5$, the two terms of the bracket.
 = $12x^2 - 20x$
 (b) [2] $(x + 4)(x + 7)$
 ~plan Expect four products, two of which turn out to be like terms.
+>> [[area x 7 | x 4 | x² 7x ; 4x 28]]
 >> $x^2 + 7x + 4x + 28$ || Multiply each term by each term. There are four products. || M1
 ~rule Distributive property | $x$ and $4$ each multiply $x + 7$
 >> $x^2 + 11x + 28$ || Combine $7x + 4x$. || A1
 ~rule Like terms | $7x$ and $4x$
->> [[area x 7 | x 4 | x² 7x ; 4x 28]]
 ~check At $x = -4$ the first bracket is zero, and $16 - 44 + 28$ is zero too.
 = $x^2 + 11x + 28$
 @@frq On-level | Use the patterns

@@ -7200,13 +7200,13 @@ window.UNITS.r1={
        "p": "Translate \"$4$ meters less than three times its width\" from the end: triple the width, then take $4$."
       },
       {
+       "f": "[[geo auto 230 110 | poly 0,0 10,0 10,4.2 0,4.2 | side 10,0 0,0 3w − 4 | side 10,4.2 10,0 w]]",
+       "c": "Label the width $w$, then write the length from it."
+      },
+      {
        "w": "$3w - 4$",
        "r": "Take $4$ from three times the width.",
        "m": "A1"
-      },
-      {
-       "f": "[[geo auto 230 110 | poly 0,0 10,0 10,4.2 0,4.2 | side 10,0 0,0 3w − 4 | side 10,4.2 10,0 w]]",
-       "c": ""
       },
       {
        "k": "A width of $9$ m gives a length of $27 - 4 = 23$ m."
@@ -8408,6 +8408,10 @@ window.UNITS.r1={
        "p": "Expand and collect to find the base. Then remember that the question asks for all the sides."
       },
       {
+       "f": "[[geo auto 150 200 | poly 0,0 7,0 3.5,17.7 | side 7,0 0,0 b | side 3.5,17.7 7,0 2b + 4 | tick 7,0 3.5,17.7 1 | tick 3.5,17.7 0,0 1]]",
+       "c": "The marked sides are equal, so each one is $2b + 4$."
+      },
+      {
        "w": "$b + 4b + 8 = 43$",
        "r": "Expand the bracket.",
        "m": "M1",
@@ -8437,10 +8441,6 @@ window.UNITS.r1={
        "w": "Equal sides: $2(7) + 4 = 18$ cm",
        "r": "Put $b = 7$ into the expression for an equal side.",
        "m": "A1"
-      },
-      {
-       "f": "[[geo auto 150 200 | poly 0,0 7,0 3.5,17.7 | side 7,0 0,0 7 | side 3.5,17.7 7,0 18 | tick 7,0 3.5,17.7 1 | tick 3.5,17.7 0,0 1]]",
-       "c": ""
       },
       {
        "k": "The three sides add to $7 + 18 + 18 = 43$ cm."

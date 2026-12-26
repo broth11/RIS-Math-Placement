@@ -187,12 +187,12 @@ In the expansion of $(x + 2)(x^2 + kx - 5)$ there is no $x^2$ term. What is $k$?
 @@frq Basic | Expand
 (a) [3] Expand and simplify $(x - 3)(x^2 + 4x - 2)$.
 ~plan Multiply the trinomial by $x$, then by $-3$, and combine.
+>> [[area x² 4x −2 | x −3 | x³ 4x² −2x ; −3x² −12x 6]] || Multiply each term across the top by each term down the side.
 >> $x(x^2 + 4x - 2) - 3(x^2 + 4x - 2)$ || Multiply the second bracket by each term of the first. || M1
 ~rule Distributive property | the trinomial is shared by $x$ and $-3$
 >> $= x^3 + 4x^2 - 2x - 3x^2 - 12x + 6$ || Write all $6$ products. Watch the sign: $-3 \times (-2) = 6$. || A1
 >> $= x^3 + x^2 - 14x + 6$ || Combine $4x^2 - 3x^2$ and $-2x - 12x$. || A1
 ~rule Like terms | $4x^2$ with $-3x^2$
->> [[area x² 4x −2 | x −3 | x³ 4x² −2x ; −3x² −12x 6]]
 ~check At $x = 3$ the factor $x - 3$ is $0$, and $27 + 9 - 42 + 6 = 0$.
 = $x^3 + x^2 - 14x + 6$
 ?? expand((x-3)*(x**2+4*x-2))==x**3+x**2-14*x+6
@@ -209,12 +209,12 @@ In the expansion of $(x + 2)(x^2 + kx - 5)$ there is no $x^2$ term. What is $k$?
 Let $P(x) = 2x^2 - x + 3$ and $Q(x) = x^2 + 2x - 1$.
 (a) [3] Find $P(x) \cdot Q(x)$.
 ~plan Three terms times three terms gives nine products. Keep them in order.
+>> [[area x² 2x −1 | 2x² −x 3 | 2x⁴ 4x³ −2x² ; −x³ −2x² x ; 3x² 6x −3]] || Multiply each term across the top by each term down the side.
 >> $(2x^2 - x + 3)(x^2 + 2x - 1)$ || Write the product, then multiply the second bracket by each term of the first. || M1
 >> $= 2x^4 + 4x^3 - 2x^2 - x^3 - 2x^2 + x + 3x^2 + 6x - 3$ || Write all $9$ products. || A1
 ~rule Distributive property | each of three terms times the whole second bracket
 >> $= 2x^4 + 3x^3 - x^2 + 7x - 3$ || Combine like terms: $4 - 1 = 3$, $\; -2 - 2 + 3 = -1$ and $1 + 6 = 7$. || A1
 ~rule Like terms | collect each power
->> [[area x² 2x −1 | 2x² −x 3 | 2x⁴ 4x³ −2x² ; −x³ −2x² x ; 3x² 6x −3]]
 ~check At $x = 1$ the factors are $4$ and $2$, and the answer gives $8$.
 = $2x^4 + 3x^3 - x^2 + 7x - 3$
 ?? expand((2*x**2-x+3)*(x**2+2*x-1))==2*x**4+3*x**3-x**2+7*x-3
@@ -235,13 +235,13 @@ Squares of side $x$ cm are cut from the corners of a $30$ cm by $20$ cm card. Th
 
 (a) [3] Write the volume $V(x)$ in standard form.
 ~plan Find the length, width and height of the folded box in terms of $x$.
+>> [[solid box 9 5 2 | w 30 − 2x | d 20 − 2x | h x]] || After folding, each side of the sheet is shorter by two corner squares.
 >> $V = x(30 - 2x)(20 - 2x)$ || A square is cut from both ends of each side, so each length loses $2x$. The height is $x$. || M1
 ~rule Box volume | the sides are $30 - 2x$ and $20 - 2x$, the height $x$
 >> $(30 - 2x)(20 - 2x) = 600 - 100x + 4x^2$ || Expand the area of the base. || A1
 ~rule Distributive property | four products, two of them alike
 >> $V(x) = 4x^3 - 100x^2 + 600x$ || Multiply by $x$, and write the powers in order. || A1
 ~rule Standard form | greatest power first
->> [[solid box 9 5 2 | w 30 − 2x | d 20 − 2x | h x]] || The open box after folding.
 ~check At $x = 5$ the box is $20$ by $10$ by $5$, which is $1000$, and the polynomial agrees.
 = $V(x) = 4x^3 - 100x^2 + 600x$
 ?? expand(x*(30-2*x)*(20-2*x))==4*x**3-100*x**2+600*x
@@ -1175,9 +1175,9 @@ Let $P(x) = 2x^4 - 5x^3 + 5x^2 - 20x - 12$.
 ~plan One factor is always positive, so it cannot change the sign.
 >> $x^2 + 4 > 0$ for all real $x$, so $(x - 3)(2x + 1) < 0$ || Divide both sides by the positive factor. || M1
 ~rule A square is never negative | $x^2 + 4$ is at least $4$
+>> [[plot -2 4 -50 30 | fn 2x^4-5x^3+5x^2-20x-12 | under 2x^4-5x^3+5x^2-20x-12 ; -0.5 3 | pt -0.5,0 sw −½ | pt 3,0 nw 3]] || The graph crosses the axis at the zeros, so the sign can only change there.
 >> $-\tfrac12 < x < 3$ || The parabola $(x - 3)(2x + 1)$ opens upward, so it is negative between its zeros. || A1
 ~rule Sign of a quadratic | zeros $-\tfrac12$ and $3$
->> [[plot -2 4 -50 30 | fn 2x^4-5x^3+5x^2-20x-12 | under 2x^4-5x^3+5x^2-20x-12 ; -0.5 3 | pt -0.5,0 sw −½ | pt 3,0 nw 3]]
 ~check At $x = 0$ the value of $P$ is $-12$, and at $x = 4$ it is $180$.
 = $-\tfrac12 < x < 3$
 ?? solveset((x-3)*(2*x+1)<0,x,S.Reals)==Interval.open(-R(1,2),3)
@@ -1271,8 +1271,8 @@ Let $f(x) = 3(x + 2)(x - 1)^2$.
 ~plan Only the factor with an odd power can change the sign. Watch the point where $f$ is zero.
 >> $3(x - 1)^2 \ge 0$, so $f(x) > 0$ needs $x + 2 > 0$ || The other factor never turns negative. || M1
 ~rule A square is never negative | the square of $x - 1$
+>> [[plot -4 4 -14 24 | fn 3(x+2)(x-1)^2 | under 3(x+2)(x-1)^2 ; -2 4 | pt -2,0 nw −2 | pt 1,0 s 1 | pt 0,6 w (0, 6)]] || At $x = 1$ the graph only touches the axis, so it does not change sign there.
 >> $x > -2$, $x \ne 1$ || Leave out $x = 1$, because $f(1) = 0$ is not greater than $0$. || A1
->> [[plot -4 4 -14 24 | fn 3(x+2)(x-1)^2 | under 3(x+2)(x-1)^2 ; -2 4 | pt -2,0 nw −2 | pt 1,0 s 1 | pt 0,6 w (0, 6)]]
 ~check At $x = -3$ the value is negative, and at $x = 0$ and $x = 2$ it is positive.
 = $x > -2$, $x \ne 1$
 ?? (3*(x+2)*(x-1)**2).subs(x,1)==0

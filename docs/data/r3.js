@@ -5212,6 +5212,10 @@ window.UNITS.r3={
        "y": "Equal things have the same value, so swapping them changes nothing."
       },
       {
+       "f": "[[plot -5 8 -5 8 | grid | tri -2,-3 4,3 -2,6 | vl -2 | line 1,-1 | line -0.5,5 | pt -2,-3 e (−2, −3) | pt -2,6 ne (−2, 6) | pt 4,3 e ?]]",
+       "c": "The third corner is where the two slanted lines meet."
+      },
+      {
        "w": "$3x = 12$, so $x = 4$",
        "r": "Expand, add $2$, then divide by $3$.",
        "m": "A1",
@@ -5230,10 +5234,6 @@ window.UNITS.r3={
        "m": "A1"
       },
       {
-       "f": "[[plot -5 8 -5 8 | grid | tri -2,-3 4,3 -2,6 | vl -2 | line 1,-1 | line -0.5,5 | pt -2,-3 e (−2, −3) | pt -2,6 ne (−2, 6) | pt 4,3 e (4, 3)]]",
-       "c": ""
-      },
-      {
        "k": "$(4, 3)$ fits the slanted boundary: $4 + 6 = 10$."
       }
      ],
@@ -5246,6 +5246,10 @@ window.UNITS.r3={
      "sol": [
       {
        "p": "A point is in the region only if all three inequalities hold."
+      },
+      {
+       "f": "[[plot -5 8 -5 8 | grid | tri -2,-3 4,3 -2,6 | vl -2 | line 1,-1 | line -0.5,5 | pt 1,5 ne (1, 5)]]",
+       "c": "The point is just outside the triangle."
       },
       {
        "w": "$1 \\ge -2$ and $5 \\ge 0$ are true, but $1 + 2(5) = 11$",
@@ -5264,10 +5268,6 @@ window.UNITS.r3={
        "w": "$11 \\le 10$ is false, so it is not in the region",
        "r": "Judge the third test.",
        "m": "A1"
-      },
-      {
-       "f": "[[plot -5 8 -5 8 | grid | tri -2,-3 4,3 -2,6 | vl -2 | line 1,-1 | line -0.5,5 | pt 1,5 ne (1, 5)]]",
-       "c": ""
       },
       {
        "k": "On the line $x = 1$ the region stops at height $4.5$, below $5$."

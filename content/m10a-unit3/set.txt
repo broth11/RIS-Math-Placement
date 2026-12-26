@@ -159,10 +159,10 @@ Ana's score has the $z$-score $1.2$ in math and $0.8$ in science. What can you c
 The digits $1, 2, 3, 4, 5, 6, 7$ are used to make $4$-digit numbers. No digit is repeated.
 (a) [2] How many of the numbers are even?
 ~plan Evenness is decided by the last digit, so fill that place first.
+>> [[geo auto 230 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 4 | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 5 | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 6 | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 3 | tag 0.5,0 s 1st | tag 1.75,0 s 2nd | tag 3,0 s 3rd | tag 4.25,0 s last]] || Choose the last digit first: 2, 4 or 6.
 >> Last digit: $3$ choices ($2$, $4$ or $6$) || Only an even digit can end the number. || M1
 >> $3 \times 6 \times 5 \times 4 = 360$ || Fill the other three places from what is left. || A1
 ~rule Multiplication principle | last place, then the other three
->> [[geo auto 230 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 4 | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 5 | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 6 | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 3 | tag 0.5,0 s 1st | tag 1.75,0 s 2nd | tag 3,0 s 3rd | tag 4.25,0 s last]] || Choose the last digit first: 2, 4 or 6.
 ~check All $4$-digit numbers total $840$, and $\tfrac37$ of them end in an even digit.
 = $360$
 ?? sum(1 for w in permutations(range(1,8),4) if w[-1]%2==0)==360
@@ -336,10 +336,10 @@ $6\%$ of the tiles from a factory are chipped. A box has $25$ tiles. A box is re
 ?? near(25*0.06,1.5)
 (b) [2] Find the probability that a box is returned.
 ~plan A box goes back with $4$ or more chipped tiles.
+>> [[bars 0.2129 0.3398 0.2602 0.1273 0.0447 0.0120 0.0026 0.0004 0.0001 | 0 1 2 3 4 5 6 7 8 | xl chipped tiles in a box | yl probability | hl 5,6,7,8,9]] || The darker bars show more than 3 chipped tiles.
 >> $1 - P(X \le 3) = 1 - 0.940243\ldots$ || Remove $0$ to $3$ using Bcd. || M1
 ~rule Complement rule | the event is keeping the box
 >> $= 0.0598 \; (0.0597567\ldots)$ || Subtract. || A1
->> [[bars 0.2129 0.3398 0.2602 0.1273 0.0447 0.0120 0.0026 0.0004 0.0001 | 0 1 2 3 4 5 6 7 8 | xl chipped tiles in a box | yl probability | hl 5,6,7,8,9]] || The darker bars show more than 3 chipped tiles.
 ~check With only $1.5$ expected, four or more should be rare.
 = $0.0598$
 ?? near(1-bcdf(25,0.06,3),0.0598)
@@ -348,20 +348,20 @@ $6\%$ of the tiles from a factory are chipped. A box has $25$ tiles. A box is re
 Reaction times are normal with mean $0.28$ s and standard deviation $0.04$ s.
 (a) [2] Find the probability that a time is between $0.25$ s and $0.35$ s.
 ~plan Shade the times between the two limits.
+>> [[normal 0.28 0.04 | 0.25 0.35 | xl time (s)]]
 >> $X \sim N(0.28, 0.04^2)$, $\; P(0.25 < X < 0.35)$ || Let $X$ be the time in seconds. $N$ stands for normal. || M1
 >> $= 0.733 \; (0.733313\ldots)$ || Use Ncd from $0.25$ to $0.35$ with $\sigma = 0.04$, $\mu = 0.28$. || A1
 ~rule Area under a density curve
->> [[normal 0.28 0.04 | 0.25 0.35 | in 0.733 | xl time (s)]]
 ~check The limits are under one deviation below and nearly two above, so most times fit.
 = $0.733$
 ?? near(ncdf(0.25,0.35,0.28,0.04),0.733)
 (b) [2] Of $300$ people, about how many have a time under $0.22$ s?
 ~plan Find the chance for one person, then scale up.
+>> [[normal 0.28 0.04 | -oo 0.22 | xl time (s)]]
 >> $P(X < 0.22) = 0.0668 \; (0.0668072\ldots)$ || Use Ncd from $-10^{99}$ to $0.22$. || M1
 ~rule Area under a density curve
 >> $300 \times 0.0668072\ldots = 20.0$, so about $20$ people || Multiply by the number of people. || A1
 ~rule Expected number | $n = 300$
->> [[normal 0.28 0.04 | -oo 0.22 | in 0.0668 | xl time (s)]]
 ~check The time $0.22$ is $1.5$ standard deviations low, a thin tail.
 = About $20$
 ?? near(ncdf(-oo,0.22,0.28,0.04),0.0668) and round(300*float(ncdf(-oo,0.22,0.28,0.04)))==20
@@ -381,9 +381,9 @@ The life of a phone battery is normal with standard deviation $1.6$ hours. $97\%
 ?? near(15-1.6*invn(0.03,0,1),18.0)
 (b) [2] Find the life that only $10\%$ of batteries reach.
 ~plan Only a tenth last longer, so nine tenths lie below the value.
+>> [[normal 18 1.6 | 20.1 oo | in 10% | lab k | xl battery life (hours)]]
 >> $P(X < k) = 0.90$ || Let $k$ be the life that is wanted. || M1
 >> $k = 20.1 \; (20.0597\ldots)$ hours || Use InvN with area $0.9$, $\sigma = 1.6$ and the unrounded mean. || A1
->> [[normal 18 1.6 | 20.1 oo | in 10% | xl battery life (hours)]]
 ~rule Area under a density curve
 ~check It is $1.28$ standard deviations above $18.0$, matching the usual value for a top tenth.
 = $20.1$ hours
@@ -464,12 +464,12 @@ A club has $7$ girls and $5$ boys.
 ?? binomial(11,3)-binomial(6,3)==145
 (d) [3] The team of two girls and two boys sits in a row. In how many ways can they sit so that girls and boys alternate, for one chosen team?
 ~plan Fix which kind sits first, then order each pair.
+>> [[geo auto 230 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 G | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 B | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 G | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 B]] || One of the two patterns. The other starts with a boy.
 >> G B G B or B G B G: $\; 2$ patterns || A girl or a boy leads. || M1
 >> $2! \times 2! = 4$ || Order the two girls and the two boys in their seats. || M1
 ~rule Factorial
 >> $2 \times 4 = 8$ || Combine patterns and orders. || A1
 ~rule Multiplication principle | pattern, girls, boys
->> [[geo auto 230 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 G | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 B | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 G | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 B]] || One of the two patterns. The other starts with a boy.
 ~check Of the $24$ ways to seat four people, one third alternate.
 = $8$
 ?? 2*2*2==8
@@ -528,19 +528,19 @@ The diameter of an orange is normal with mean $7.4$ cm and standard deviation $0
 ?? True
 (b) [2] Find the probability that an orange is small.
 ~plan "Small" is the left tail below $6.6$ cm.
+>> [[normal 7.4 0.5 | -oo 6.6 | xl diameter (cm)]]
 >> $X \sim N(7.4, 0.5^2)$, $\; P(X < 6.6)$ || Let $X$ be the diameter. $N$ stands for normal. || M1
 >> $= 0.0548 \; (0.0547992\ldots)$ || Use Ncd from $-10^{99}$ to $6.6$ with $\sigma = 0.5$, $\mu = 7.4$. || A1
->> [[normal 7.4 0.5 | -oo 6.6 | in 0.0548 | xl diameter (cm)]]
 ~rule Area under a density curve
 ~check The cut is $1.6$ standard deviations low, which leaves only a few percent.
 = $0.0548$
 ?? near(ncdf(-oo,6.6,7.4,0.5),0.0548)
 (c) [2] The largest $15\%$ of oranges are "extra large". Find the least diameter of an extra large orange.
 ~plan The largest $15\%$ lie to the right, so $85\%$ lie to the left.
+>> [[normal 7.4 0.5 | 7.92 oo | in 15% | lab d | xl diameter (cm)]]
 >> $P(X < d) = 0.85$ || Let $d$ be the cut-off diameter. || M1
 ~rule Complement rule | the event is being extra large
 >> $d = 7.92 \; (7.91821\ldots)$ cm || Use InvN with area $0.85$, $\sigma = 0.5$, $\mu = 7.4$. || A1
->> [[normal 7.4 0.5 | 7.92 oo | in 15% | xl diameter (cm)]]
 ~check The cut sits about one standard deviation above the mean.
 = $7.92$ cm
 ?? near(invn(0.85,7.4,0.5),7.92)

@@ -1219,6 +1219,10 @@ window.UNITS.g1={
          "p": "Going down from the bird is a subtraction from its elevation."
         },
         {
+         "f": "[[geo auto 260 230 | dash -3,0 5,0 | name -4.6,-0.2 sea level | dot 0,3.6 | dot 0,-1.4 | name -1.6,-1.6 diver ? | name -1.6,3.4 bird 18 | arr 0,3.6 0,-1.4 | name 1.2,0.9000000000000001 25 m]]",
+         "c": "Measure from the bird, not from the sea. $25$ m down passes sea level."
+        },
+        {
          "w": "$18 - 25$",
          "r": "Take the distance down from the bird's elevation.",
          "m": "M1"
@@ -1251,9 +1255,17 @@ window.UNITS.g1={
          "p": "Move each one separately, then take the lower elevation from the higher one."
         },
         {
+         "f": "[[geo auto 260 230 | dash -3,0 5,0 | name -4.6,-0.2 sea level | dot 0,3.6 | name -1.6,3.4 bird 18 | dot 0,-1.4 | name -1.6,-1.5999999999999999 diver −7 | arr 0,3.6 0,1.4 | name 1.2,2.3 11 m | arr 0,-1.4 0,-4.4 | name 1.2,-3.1000000000000005 15 m]]",
+         "c": "Both of them move down, each by its own amount."
+        },
+        {
          "w": "$-7 - 15 = -22$ and $18 - 11 = 7$",
          "r": "Find both new elevations.",
          "m": "M1"
+        },
+        {
+         "f": "[[geo auto 260 230 | dash -3,0 5,0 | name -4.6,-0.2 sea level | dot 0,1.4 | name -1.6,1.2 bird 7 | dot 0,-4.4 | name -1.6,-4.6000000000000005 diver −22 | arr 1.2,0.0 1.2,1.4 | name 2.4,0.49999999999999994 7 | arr 1.2,0.0 1.2,-4.4 | name 2.4,-2.4000000000000004 22]]",
+         "c": "They are on opposite sides of sea level, so the two distances add."
         },
         {
          "w": "$7 - (-22)$",

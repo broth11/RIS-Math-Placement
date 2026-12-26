@@ -290,6 +290,7 @@ A bird is $18$ m above sea level. A diver is $25$ m below the bird.
 
 (a) [2] Find the elevation of the diver.
 ~plan Going down from the bird is a subtraction from its elevation.
+>> [[geo auto 260 230 | dash -3,0 5,0 | name -4.6,-0.2 sea level | dot 0,3.6 | dot 0,-1.4 | name -1.6,-1.6 diver ? | name -1.6,3.4 bird 18 | arr 0,3.6 0,-1.4 | name 1.2,0.9000000000000001 25 m]] || Measure from the bird, not from the sea. $25$ m down passes sea level.
 >> $18 - 25$ || Take the distance down from the bird's elevation. || M1
 >> $-7$ m || Add the opposite of $25$. || A1
 ~rule Subtracting a number | $a = 18$, $b = 25$
@@ -297,7 +298,9 @@ A bird is $18$ m above sea level. A diver is $25$ m below the bird.
 = $-7$ m
 (b) [3] The diver goes down a further $15$ m, and the bird drops $11$ m. Find the new vertical distance between them.
 ~plan Move each one separately, then take the lower elevation from the higher one.
+>> [[geo auto 260 230 | dash -3,0 5,0 | name -4.6,-0.2 sea level | dot 0,3.6 | name -1.6,3.4 bird 18 | dot 0,-1.4 | name -1.6,-1.5999999999999999 diver −7 | arr 0,3.6 0,1.4 | name 1.2,2.3 11 m | arr 0,-1.4 0,-4.4 | name 1.2,-3.1000000000000005 15 m]] || Both of them move down, each by its own amount.
 >> $-7 - 15 = -22$ and $18 - 11 = 7$ || Find both new elevations. || M1
+>> [[geo auto 260 230 | dash -3,0 5,0 | name -4.6,-0.2 sea level | dot 0,1.4 | name -1.6,1.2 bird 7 | dot 0,-4.4 | name -1.6,-4.6000000000000005 diver −22 | arr 1.2,0.0 1.2,1.4 | name 2.4,0.49999999999999994 7 | arr 1.2,0.0 1.2,-4.4 | name 2.4,-2.4000000000000004 22]] || They are on opposite sides of sea level, so the two distances add.
 >> $7 - (-22)$ || Subtract the diver's elevation from the bird's. || M1
 ~rule Subtracting a number | $a = 7$, $b = -22$
 >> $29$ m || Add $22$ to $7$. || A1

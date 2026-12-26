@@ -266,12 +266,12 @@ Find the rule of a linear function from a table, graph or pattern.
 A linear function has $f(2) = 5$ and $f(8) = 9$.
 (a) [3] Find $f(x)$.
 ~plan The two values are two points. Find the slope, then the starting value.
+>> [[plot -1 10 -1 12 | line 0.667,3.667 | slope 2,5 8,9 | pt 2,5 nw (2, 5) | pt 8,9 nw (8, 9)]]
 >> Slope $= \dfrac{9 - 5}{8 - 2} = \dfrac23$ || Find the slope from the two points. || M1
 ~rule Slope | the points $(2, 5)$ and $(8, 9)$
 >> $5 = \dfrac23 (2) + \dfrac{11}{3}$ || Substitute a point to find the intercept, $\dfrac{11}{3}$. || M1
 ~rule Slope-intercept form | slope $\tfrac23$ through $(2, 5)$
 >> $f(x) = \dfrac23 x + \dfrac{11}{3}$ || Write the function. || A1
->> [[plot -1 10 -1 12 | line 0.667,3.667 | slope 2,5 8,9 | pt 2,5 nw (2, 5) | pt 8,9 nw (8, 9)]]
 ~check At $x = 8$ the rule gives $\tfrac{16}{3} + \tfrac{11}{3} = 9$.
 = $f(x) = \dfrac23 x + \dfrac{11}{3}$
 ?? R(2,3)*8+R(11,3)==9

@@ -1927,6 +1927,10 @@ window.UNITS.t1={
          "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
+         "f": "[[plot -4 6 -6 8 | fn x^2-2x-3 | under x^2-2x-3 ; -4 -1 | under x^2-2x-3 ; 3 6]]",
+         "c": "The shaded parts show where f(x) > 0."
+        },
+        {
          "w": "$(-\\infty, -1) \\cup (3, \\infty)$",
          "r": "Pick the pieces where the graph is above the axis.",
          "m": "A1",
@@ -1938,10 +1942,6 @@ window.UNITS.t1={
           ]
          ],
          "y": "The graph has no breaks, so it cannot get from above the axis to below without meeting it."
-        },
-        {
-         "f": "[[plot -4 6 -6 8 | fn x^2-2x-3 | under x^2-2x-3 ; -4 -1 | under x^2-2x-3 ; 3 6]]",
-         "c": "The shaded parts show where f(x) > 0."
         },
         {
          "k": "$f(0) = -3$, so the middle piece is negative and rightly left out."
@@ -2053,6 +2053,10 @@ window.UNITS.t1={
          "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
+         "f": "[[plot -3 3 -5 5 | fn x^3-3x | under x^3-3x ; -3 -1.732 | under x^3-3x ; 0 1.732 | pt -1.732,0 nw −√3 | pt 1.732,0 ne √3 | pt 0,0 ne]]",
+         "c": "The graph crosses the axis at the zeros, so the sign can only change there. The shaded parts are below the axis."
+        },
+        {
          "w": "Below the axis left of $-\\sqrt3$",
          "r": "Test a value there: $g(-2) = -2 < 0$.",
          "m": "A1",
@@ -2069,10 +2073,6 @@ window.UNITS.t1={
          "w": "$(-\\infty, -\\sqrt3) \\cup (0, \\sqrt3)$",
          "r": "Test $g(1) = -2 < 0$ too, which adds the second piece.",
          "m": "A1"
-        },
-        {
-         "f": "[[plot -3 3 -5 5 | fn x^3-3x | under x^3-3x ; -3 -1.732 | under x^3-3x ; 0 1.732 | pt -1.732,0 nw −√3 | pt 1.732,0 ne √3 | pt 0,0 ne]]",
-         "c": "The shaded parts show where g(x) < 0."
         },
         {
          "k": "The other two pieces are positive: $g(-1) = 2$ and $g(2) = 2$."
@@ -2113,6 +2113,10 @@ window.UNITS.t1={
          "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
+         "f": "[[plot -4 3 -10 12 | fn -(x+2)(x-1)^2 | under -(x+2)(x-1)^2 ; -4 -2 | pt -2,0 ne −2 | pt 1,0 n 1]]",
+         "c": "The graph crosses the axis at the zeros, so the sign can only change there."
+        },
+        {
          "w": "$h(-3) = 16$, $h(0) = -2$, $h(2) = -4$",
          "r": "Substitute one test value from each interval.",
          "m": "M1",
@@ -2129,10 +2133,6 @@ window.UNITS.t1={
          "w": "$h(x) > 0$ on $(-\\infty, -2)$",
          "r": "Keep the interval whose test value is positive.",
          "m": "A1"
-        },
-        {
-         "f": "[[plot -4 3 -10 12 | fn -(x+2)(x-1)^2 | under -(x+2)(x-1)^2 ; -4 -2 | pt -2,0 ne −2 | pt 1,0 n 1]]",
-         "c": ""
         },
         {
          "k": "For very negative $x$ the leading term $-x^3$ is positive, which agrees."
@@ -2838,6 +2838,10 @@ window.UNITS.t1={
          "p": "One term multiplies a bracket of three, so there are three products."
         },
         {
+         "f": "[[area 2x² 5x −3 | 4x³ | 8x⁵ 20x⁴ −12x³]]",
+         "c": ""
+        },
+        {
          "w": "$4x^3 \\cdot 2x^2 + 4x^3 \\cdot 5x - 4x^3 \\cdot 3$",
          "r": "Multiply each term by $4x^3$.",
          "m": "M1",
@@ -2864,10 +2868,6 @@ window.UNITS.t1={
          "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
         },
         {
-         "f": "[[area 2x² 5x −3 | 4x³ | 8x⁵ 20x⁴ −12x³]]",
-         "c": ""
-        },
-        {
          "k": "Taking $4x^3$ back out of each term leaves $2x^2 + 5x - 3$."
         }
        ],
@@ -2880,6 +2880,10 @@ window.UNITS.t1={
        "sol": [
         {
          "p": "Each term of the first bracket multiplies both terms of the second, and the minus stays with the $3$."
+        },
+        {
+         "f": "[[area 2x −3 | x 5 | 2x² −3x ; 10x −15]]",
+         "c": ""
         },
         {
          "w": "$2x^2 + 10x - 3x - 15$",
@@ -2906,10 +2910,6 @@ window.UNITS.t1={
           ]
          ],
          "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
-        },
-        {
-         "f": "[[area 2x −3 | x 5 | 2x² −3x ; 10x −15]]",
-         "c": ""
         },
         {
          "k": "The product must vanish at $x = -5$, and $50 - 35 - 15 = 0$."
@@ -3024,6 +3024,10 @@ window.UNITS.t1={
          "p": "Multiply two brackets into one, then multiply that result by the third."
         },
         {
+         "f": "[[area x² −2x −3 | 2x 1 | 2x³ −4x² −6x ; x² −2x −3]]",
+         "c": "First expand (x + 1)(x − 3) = x² − 2x − 3, then multiply by 2x + 1."
+        },
+        {
          "w": "$(x + 1)(x - 3) = x^2 - 2x - 3$",
          "r": "Multiply two brackets first.",
          "m": "M1",
@@ -3066,10 +3070,6 @@ window.UNITS.t1={
           ]
          ],
          "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
-        },
-        {
-         "f": "[[area x² −2x −3 | 2x 1 | 2x³ −4x² −6x ; x² −2x −3]]",
-         "c": "First expand (x + 1)(x − 3) = x² − 2x − 3, then multiply by 2x + 1."
         },
         {
          "k": "The bracket $x - 3$ means $x = 3$ must give $0$: $54 - 27 - 24 - 3 = 0$."
@@ -3284,6 +3284,10 @@ window.UNITS.t1={
          "p": "This is a sum squared: two squares and twice the product."
         },
         {
+         "f": "[[area x 7 | x 7 | x² 7x ; 7x 49]]",
+         "c": ""
+        },
+        {
          "w": "$x^2 + 2(x)(7) + 7^2$",
          "r": "Write the square of a sum.",
          "m": "M1",
@@ -3302,10 +3306,6 @@ window.UNITS.t1={
          "m": "A1"
         },
         {
-         "f": "[[area x 7 | x 7 | x² 7x ; 7x 49]]",
-         "c": ""
-        },
-        {
          "k": "Try $x = 3$: the square is $100$, and so is $9 + 42 + 49$."
         }
        ],
@@ -3318,6 +3318,10 @@ window.UNITS.t1={
        "sol": [
         {
          "p": "The brackets differ only in one sign, which is the mark of a difference of squares."
+        },
+        {
+         "f": "[[area 3x −4 | 3x 4 | 9x² −12x ; 12x −16]]",
+         "c": ""
         },
         {
          "w": "$(3x)^2 - 4^2$",
@@ -3336,10 +3340,6 @@ window.UNITS.t1={
          "w": "$9x^2 - 16$",
          "r": "Square $3x$ and $4$.",
          "m": "A1"
-        },
-        {
-         "f": "[[area 3x −4 | 3x 4 | 9x² −12x ; 12x −16]]",
-         "c": ""
         },
         {
          "k": "Test $x = 2$: the brackets are $2$ and $10$, giving $20 = 36 - 16$."
@@ -8177,13 +8177,13 @@ window.UNITS.t1={
        "y": "The graph has no breaks, so it cannot get from above the axis to below without meeting it."
       },
       {
+       "f": "[[plot -5 6 -20 20 | -1,2,11,-12 | under -(x+3)(x-1)(x-4) ; -5 -3 | under -(x+3)(x-1)(x-4) ; 1 4 | pt -3,0 ne −3 | pt 1,0 nw 1 | pt 4,0 ne 4]]",
+       "c": "The shaded parts are above the x-axis."
+      },
+      {
        "w": "$(-\\infty, -3] \\cup [1, 4]$",
        "r": "Pick the pieces on or above the axis, with square brackets at the zeros.",
        "m": "A1"
-      },
-      {
-       "f": "[[plot -5 6 -20 20 | -1,2,11,-12 | under -(x+3)(x-1)(x-4) ; -5 -3 | under -(x+3)(x-1)(x-4) ; 1 4 | pt -3,0 ne −3 | pt 1,0 nw 1 | pt 4,0 ne 4]]",
-       "c": "The shaded parts are above the x-axis."
       },
       {
        "k": "$f(2) = 10$ is positive inside the answer and $f(0) = -12$ is negative outside it."
@@ -8890,6 +8890,10 @@ window.UNITS.t1={
        "p": "Each cut removes $x$ from both ends of a side, and the height is the size of the cut."
       },
       {
+       "f": "[[solid box 9 5 2.2 | w 16 − 2x | d 10 − 2x | h x]]",
+       "c": "After folding, each side of the sheet is shorter by two corner squares."
+      },
+      {
        "w": "$V(x) = x(16 - 2x)(10 - 2x)$",
        "r": "Multiply length, width and height.",
        "m": "A1"
@@ -8898,10 +8902,6 @@ window.UNITS.t1={
        "w": "$0 < x < 5$",
        "r": "Require every side to be positive.",
        "m": "A1"
-      },
-      {
-       "f": "[[solid box 9 5 2.2 | w 16 − 2x | d 10 − 2x | h x]]",
-       "c": "The open box after folding."
       },
       {
        "k": "With $x = 2$ the sides are $12$, $6$ and $2$, all positive."

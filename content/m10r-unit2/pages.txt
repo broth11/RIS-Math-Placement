@@ -678,10 +678,10 @@ In $y = f(x - 3) + 2$, how is the graph of $f$ moved?
 - $3$ right and $2$ down :: The outside $+2$ moves up. ::: Read the outside $+2$ as a move down.
 - $2$ right and $3$ up :: The numbers are swapped. ::: Swapped which number is the sideways move.
 ~plan The number inside the bracket moves the graph across, and the number outside moves it up or down.
+>> [[plot -3 8 -1 9 | fd x^2 | fn (x-3)^2+2 | arr 0,0 2.8,1.9 | pt 3,2 s | tag 1.5,0 s h = 3 | tag 3.4,1 e k = 2]] || An example with f(x) = x². The dashed graph moves 3 right and 2 up.
 >> $h = 3$ and $k = 2$ || Let $h$ be the shift right and $k$ the shift up in $y = f(x - h) + k$.
 ~rule Transformations | $a = 1$, $b = 1$, $h = 3$, $k = 2$
 ~why At $x = 3$ the bracket is $0$, so what happened at $0$ now happens $3$ to the right.
->> [[plot -3 8 -1 9 | fd x^2 | fn (x-3)^2+2 | arr 0,0 2.8,1.9 | pt 3,2 s | tag 1.5,0 s h = 3 | tag 3.4,1 e k = 2]] || An example with f(x) = x². The dashed graph moves 3 right and 2 up.
 ~check With $f(x) = x^2$, the lowest point moves from $(0, 0)$ to $(3, 2)$.
 @@mcq Common mistake
 What does $y = f(2x)$ do to the graph of $y = f(x)$?

@@ -280,6 +280,7 @@ An isosceles triangle has one angle of $50^\circ$.
 
 (a) [3] Find all the possible sets of angles.
 ~plan The $50^\circ$ could be one of the equal angles or the odd one.
+>> [[geo auto 380 220 | poly 0,0 4,0 2.000,4.289 | tick 0,0 2.000,4.289 1 | tick 4,0 2.000,4.289 1 | ang 0,0 4,0 2.000,4.289 ? | ang 4,0 2.000,4.289 0,0 ? | ang 2.000,4.289 0,0 4,0 50° | poly 6.5,0 12.5,0 9.500,3.575 | tick 6.5,0 9.500,3.575 1 | tick 12.5,0 9.500,3.575 1 | ang 6.5,0 12.5,0 9.500,3.575 50° | ang 12.5,0 9.500,3.575 6.5,0 50° | ang 9.500,3.575 6.5,0 12.5,0 ?]] || The equal sides are marked. The $50^\circ$ can be between them (left) or at the end of one (right).
 >> If $50^\circ$ is the odd one: $65^\circ, 65^\circ, 50^\circ$ || Share the rest equally. || M1
 >> If $50^\circ$ is one of the pair: $50^\circ, 50^\circ, 80^\circ$ || Take both from $180$. || M1
 >> Two triangles || State both answers. || A1
@@ -327,6 +328,7 @@ A parallelogram has one angle of $65^\circ$. What is the size of a neighbouring 
 - $25^\circ$ :: The pair makes a straight angle, not a right angle. ::: Took the complement.
 - $295^\circ$ :: That goes round a full turn. ::: Used $360$.
 ~plan Parallel sides make the angles next to each other supplementary.
+>> [[geo auto 280 150 | poly 0,0 5,0 6.17,2.5 1.17,2.5 | para 0,0 5,0 | para 1.17,2.5 6.17,2.5 | ang 0,0 5,0 1.17,2.5 65° | ang 5,0 6.17,2.5 0,0 ?]] || The two angles are inside a pair of parallel sides, so together they make $180^\circ$.
 >> $180 - 65 = 115$ || Subtract from $180$.
 ~rule Supplementary angles | neighbours in a parallelogram
 ~check The four angles $65, 115, 65, 115$ make $360$.

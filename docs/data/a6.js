@@ -49,6 +49,10 @@ window.UNITS.a6={
        "p": "Name the three sides relative to the angle, then choose the ratio."
       },
       {
+       "f": "[[geo auto | poly 0,0 24,0 24,7 | rt 24,0 0,0 24,7 | side 24,0 0,0 24 | side 24,7 24,0 7 | side 0,0 24,7 25 | arc 0,0 24,0 24,7 | tag 2.6,0 ne θ]]",
+       "c": ""
+      },
+      {
        "w": "$\\tan\\theta = \\dfrac{7}{24}$",
        "r": "Opposite is $7$, adjacent is $24$.",
        "rules": [
@@ -59,10 +63,6 @@ window.UNITS.a6={
         ]
        ],
        "y": "Tangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness."
-      },
-      {
-       "f": "[[geo auto | poly 0,0 24,0 24,7 | rt 24,0 0,0 24,7 | side 24,0 0,0 24 | side 24,7 24,0 7 | side 0,0 24,7 25 | arc 0,0 24,0 24,7 | tag 2.6,0 ne θ]]",
-       "c": ""
       },
       {
        "k": "The three sides satisfy $7^2 + 24^2 = 625 = 25^2$."
@@ -105,6 +105,10 @@ window.UNITS.a6={
        "p": "Identify which two sides are involved."
       },
       {
+       "f": "[[geo auto | poly 0,0 7.66,0 7.66,6.43 | rt 7.66,0 0,0 7.66,6.43 | side 7.66,0 0,0 x | side 0,0 7.66,6.43 10 | ang 0,0 7.66,0 7.66,6.43 40°]]",
+       "c": ""
+      },
+      {
        "w": "$\\cos 40^\\circ = \\dfrac{x}{10}$",
        "r": "Adjacent over hypotenuse.",
        "rules": [
@@ -115,10 +119,6 @@ window.UNITS.a6={
         ]
        ],
        "y": "Enlarging a right triangle stretches the adjacent side and the hypotenuse by the same factor, so their quotient does not change."
-      },
-      {
-       "f": "[[geo auto | poly 0,0 7.66,0 7.66,6.43 | rt 7.66,0 0,0 7.66,6.43 | side 7.66,0 0,0 x | side 0,0 7.66,6.43 10 | ang 0,0 7.66,0 7.66,6.43 40°]]",
-       "c": ""
       },
       {
        "k": "The answer, about $7.66$, is less than the hypotenuse."
@@ -218,6 +218,10 @@ window.UNITS.a6={
        "p": "The height and the ground are the two legs."
       },
       {
+       "f": "[[geo auto | poly 0,0 15,0 15,9.37 | rt 15,0 0,0 15,9.37 | side 15,0 0,0 15 m | side 15,9.37 15,0 h | ang 0,0 15,0 15,9.37 32°]]",
+       "c": ""
+      },
+      {
        "w": "$\\tan 32^\\circ = \\dfrac{h}{15}$",
        "r": "Opposite over adjacent.",
        "rules": [
@@ -228,10 +232,6 @@ window.UNITS.a6={
         ]
        ],
        "y": "Tangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness."
-      },
-      {
-       "f": "[[geo auto | poly 0,0 15,0 15,9.37 | rt 15,0 0,0 15,9.37 | side 15,0 0,0 15 m | side 15,9.37 15,0 h | ang 0,0 15,0 15,9.37 32°]]",
-       "c": ""
       },
       {
        "k": "The height, about $9.4$ m, is less than the distance, as for an angle below $45^\\circ$."
@@ -435,6 +435,10 @@ window.UNITS.a6={
          "p": "Write the distance to the tower from each point in terms of the height."
         },
         {
+         "f": "[[geo auto 260 180 | seg 0,0 79.4,0 | bold 79.4,0 79.4,42.2 | rt 79.4,0 0,0 79.4,42.2 | seg 40,0 79.4,42.2 | tag 40,0 s B | side 79.4,42.2 79.4,0 h]]",
+         "c": "Two right triangles share the height $h$. Their bases differ by $40$ m."
+        },
+        {
          "w": "Let $h$ be the height of the tower in metres. From $A$ the distance is $\\dfrac{h}{\\tan 28^\\circ}$, from $B$ it is $\\dfrac{h}{\\tan 47^\\circ}$",
          "r": "Rearrange the tangent ratio.",
          "m": "M1",
@@ -469,10 +473,6 @@ window.UNITS.a6={
          "w": "$h = 42.2$ m",
          "r": "Evaluate on the calculator.",
          "m": "A1"
-        },
-        {
-         "f": "[[geo auto 260 180 | seg 0,0 79.4,0 | bold 79.4,0 79.4,42.2 | rt 79.4,0 0,0 79.4,42.2 | seg 40,0 79.4,42.2 | tag 40,0 s B | side 79.4,42.2 79.4,0 h]]",
-         "c": ""
         },
         {
          "k": "The distances are $79.4$ m and $39.4$ m, which differ by $40$."
@@ -566,12 +566,12 @@ window.UNITS.a6={
        "p": "Start at north and turn clockwise."
       },
       {
-       "w": "North $000$, east $090$, south $180$, west $270$",
-       "r": "Each quarter turn adds $90^\\circ$."
-      },
-      {
        "f": "[[geo auto | dot 0,0 | north 0,0 2 | arr 0,0 -2,0 | dash 0,0 0,-1.8 | bear 0,0 270 270°]]",
        "c": ""
+      },
+      {
+       "w": "North $000$, east $090$, south $180$, west $270$",
+       "r": "Each quarter turn adds $90^\\circ$."
       },
       {
        "k": "West is three quarter turns from north."
@@ -668,6 +668,10 @@ window.UNITS.a6={
        "p": "Draw the north line and the path; the angle is at the start."
       },
       {
+       "f": "[[geo auto | north 0,0 6 | arr 0,0 8.66,5 | dash 0,5 8.66,5 | rt 0,5 0,0 8.66,5 | bear 0,0 060 060° | side 0,0 8.66,5 10 km | side 0,5 0,0 north]]",
+       "c": ""
+      },
+      {
        "w": "$\\cos 60^\\circ = \\dfrac{\\text{north}}{10}$",
        "r": "North is adjacent to the angle.",
        "rules": [
@@ -678,10 +682,6 @@ window.UNITS.a6={
         ]
        ],
        "y": "Enlarging a right triangle stretches the adjacent side and the hypotenuse by the same factor, so their quotient does not change."
-      },
-      {
-       "f": "[[geo auto | north 0,0 6 | arr 0,0 8.66,5 | dash 0,5 8.66,5 | rt 0,5 0,0 8.66,5 | bear 0,0 060 060° | side 0,0 8.66,5 10 km | side 0,5 0,0 5]]",
-       "c": ""
       },
       {
        "k": "Five kilometres north and about $8.7$ km east give a path of $10$."
@@ -724,12 +724,12 @@ window.UNITS.a6={
        "p": "Turn clockwise from north."
       },
       {
-       "w": "$90 < 135 < 180$",
-       "r": "Between east and south."
-      },
-      {
        "f": "[[geo auto | north 0,0 3 | arr 0,0 2.12,-2.12 | bear 0,0 135 135° | tag 2.12,-2.12 se Q | tag 0,0 w P]]",
        "c": ""
+      },
+      {
+       "w": "$90 < 135 < 180$",
+       "r": "Between east and south."
       },
       {
        "k": "The angle is exactly halfway between $090^\\circ$ and $180^\\circ$."
@@ -1080,6 +1080,10 @@ window.UNITS.a6={
        "p": "Turn counterclockwise from $(1, 0)$."
       },
       {
+       "f": "[[geo auto 280 280 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | pt 0,1 ne (0, 1)]]",
+       "c": ""
+      },
+      {
        "w": "$(\\cos 90^\\circ, \\sin 90^\\circ) = (0, 1)$",
        "r": "The top of the circle.",
        "rules": [
@@ -1090,10 +1094,6 @@ window.UNITS.a6={
         ]
        ],
        "y": "On a circle of radius $1$ the ratios of the triangle are its sides."
-      },
-      {
-       "f": "[[geo auto 280 280 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | pt 0,1 ne (0, 1)]]",
-       "c": ""
       },
       {
        "k": "The sine of a right angle is $1$."
@@ -1497,6 +1497,10 @@ window.UNITS.a6={
          "p": "Picture where each related angle lands on the circle."
         },
         {
+         "f": "[[geo auto 280 280 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | pt 0.8,-0.6 se θ | pt -0.8,-0.6 sw 180°−θ | pt -0.8,0.6 nw 180°+θ]]",
+         "c": ""
+        },
+        {
          "w": "$\\sin(180^\\circ - \\theta) = \\sin\\theta = -\\dfrac35$",
          "r": "The height is unchanged by reflecting in the $y$-axis.",
          "m": "A1",
@@ -1513,10 +1517,6 @@ window.UNITS.a6={
          "w": "$\\cos(180^\\circ + \\theta) = -\\cos\\theta = -\\dfrac45$",
          "r": "A half turn reverses both coordinates.",
          "m": "A1"
-        },
-        {
-         "f": "[[geo auto 280 280 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | pt 0.8,-0.6 se θ | pt -0.8,-0.6 sw 180°−θ | pt -0.8,0.6 nw 180°+θ]]",
-         "c": ""
         },
         {
          "k": "Testing with $\\theta \\approx -36.9^\\circ$ gives the same two values."
@@ -2064,6 +2064,10 @@ window.UNITS.a6={
        "p": "With radians, the arc is the radius times the angle."
       },
       {
+       "f": "[[geo auto | circ 0,0 6 | seg 0,0 6,0 | seg 0,0 -2.5,5.46 | arc 0,0 6,0 -2.5,5.46 | side 6,0 0,0 6 | tag 1,1 ne 2 rad]]",
+       "c": ""
+      },
+      {
        "w": "Arc $=$ radius $\\times$ angle $= 6 \\times 2 = 12$",
        "r": "Put in the radius and angle.",
        "rules": [
@@ -2074,10 +2078,6 @@ window.UNITS.a6={
         ]
        ],
        "y": "One radian is the angle whose arc is as long as the radius, so $\\theta$ radians give $\\theta$ radii of arc."
-      },
-      {
-       "f": "[[geo auto | circ 0,0 6 | seg 0,0 6,0 | seg 0,0 -2.5,5.46 | arc 0,0 6,0 -2.5,5.46 | side 6,0 0,0 6 | tag 1,1 ne 2 rad]]",
-       "c": ""
       },
       {
        "k": "Two radians is about $115^\\circ$, roughly a third of the circle, and a third of $12\\pi$ is about $12$."
@@ -6082,6 +6082,10 @@ window.UNITS.a6={
      "p": "The unknown is the slanted side and the known side is opposite the angle."
     },
     {
+     "f": "[[geo auto | poly 0,0 13.7,0 13.7,1.2 | rt 13.7,0 0,0 13.7,1.2 | side 13.7,1.2 13.7,0 1.2 m | side 0,0 13.7,1.2 L | arc 0,0 13.7,0 13.7,1.2 | tag 2,0.4 ne 5°]]",
+     "c": ""
+    },
+    {
      "w": "$\\sin 5^\\circ = \\dfrac{1.2}{L}$",
      "r": "Opposite over hypotenuse.",
      "rules": [
@@ -6092,10 +6096,6 @@ window.UNITS.a6={
       ]
      ],
      "y": "Right triangles with the same acute angle are similar, so this ratio of sides is the same in all of them, whatever their size."
-    },
-    {
-     "f": "[[geo auto | poly 0,0 13.7,0 13.7,1.2 | rt 13.7,0 0,0 13.7,1.2 | side 13.7,1.2 13.7,0 1.2 m | side 0,0 13.7,1.2 L | arc 0,0 13.7,0 13.7,1.2 | tag 2,0.4 ne 5°]]",
-     "c": ""
     },
     {
      "k": "The length is about $13.8$ m, much longer than the rise."
@@ -8480,12 +8480,12 @@ window.UNITS.a6={
      "p": "Northwest is halfway between west and north."
     },
     {
-     "w": "$\\dfrac{270 + 360}{2} = 315$",
-     "r": "Average the two bearings."
-    },
-    {
      "f": "[[geo auto | north 0,0 3 | arr 0,0 -2,2 | dash 0,0 0,-2 | bear 0,0 315 315°]]",
      "c": ""
+    },
+    {
+     "w": "$\\dfrac{270 + 360}{2} = 315$",
+     "r": "Average the two bearings."
     },
     {
      "k": "The angle is between $270^\\circ$ and $360^\\circ$."
@@ -9940,6 +9940,10 @@ window.UNITS.a6={
        "p": "Call the inner angle a new letter."
       },
       {
+       "f": "[[geo auto 180 | poly 0,0 3,0 3,4 | rt 3,0 0,0 3,4 | side 0,0 3,4 1 | side 3,0 0,0 x | side 3,4 3,0 sin u | tag 0.6,0.2 ne u]]",
+       "c": ""
+      },
+      {
        "w": "Let $u$ be $\\arccos x$, so $\\cos u = x$ with $u \\in [0, \\pi]$",
        "r": "Name it.",
        "m": "M1",
@@ -9964,10 +9968,6 @@ window.UNITS.a6={
         ]
        ],
        "y": "The point $(\\cos\\theta, \\sin\\theta)$ is one unit from the origin."
-      },
-      {
-       "f": "[[geo auto 180 | poly 0,0 3,0 3,4 | rt 3,0 0,0 3,4 | side 0,0 3,4 1 | side 3,0 0,0 x | side 3,4 3,0 √(1−x²) | tag 0.6,0.2 ne u]]",
-       "c": ""
       },
       {
        "k": "Zero has arccosine $\\tfrac{\\pi}{2}$, whose sine is $1$."

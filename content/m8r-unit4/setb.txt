@@ -148,6 +148,7 @@ Seedling A is $6$ cm tall and grows $1.5$ cm each week. Seedling B's height is i
 A line passes through $(4, 5)$ and is parallel to $y = -\dfrac12 x + 3$.
 (a) [2] Write its equation in slope-intercept form.
 ~plan A parallel line keeps the slope $-\dfrac12$, so only the point is new.
+>> [[plot -2 15 -1 9 | grid | line -0.5,7 | dash -0.5,3 | pt 4,5 ne (4, 5)]] || The new line has the same slope as the dashed line, but goes through $(4, 5)$.
 >> $y - 5 = -\dfrac12 (x - 4)$ || Use the same slope with the given point. || M1
 ~rule Point-slope form | the point is $(4, 5)$
 >> $y = -\dfrac12 x + 7$ || Multiply out and add $5$. || A1
@@ -165,6 +166,7 @@ A line passes through $(4, 5)$ and is parallel to $y = -\dfrac12 x + 3$.
 ?? -R(1,2)*14+7==0
 (c) [2] Find the area of the triangle this line makes with the axes.
 ~plan The intercepts give the two sides that meet at the origin.
+>> [[plot -2 16 -2 9 | grid | tri 0,0 14,0 0,7 | line -0.5,7 | pt 14,0 ne (14, 0) | pt 0,7 ne (0, 7)]] || The axes meet at a right angle, so the intercepts give the base and the height.
 >> $\dfrac12 \times 14 \times 7$ || Use half of base times height. || M1
 ~rule Area of a triangle | base $14$ and height $7$
 >> $49$ square units || Work out the value. || A1

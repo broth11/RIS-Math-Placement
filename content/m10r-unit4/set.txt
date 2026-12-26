@@ -197,10 +197,10 @@ A ramp of length $6$ m rises to a door $0.9$ m above the ground.
 ?? near(deg(asin(0.15)),8.63)
 (b) [2] Find the horizontal length.
 ~plan Two sides of the right triangle are known and no angle is needed for the third.
+>> [[geo auto | poly 0,0 8,0 8,1.6 | rt 8,0 0,0 8,1.6 | side 8,0 0,0 ? | side 8,1.6 8,0 0.9 m | side 0,0 8,1.6 6 m | ang 0,0 8,1.6 8,0 8.63°]] || The ramp is the hypotenuse. Not to scale.
 >> $\sqrt{6^2 - 0.9^2}$ || Set up the missing leg. || M1
 ~rule Pythagorean theorem | $c = 6$ and one leg is $0.9$
 >> $5.93$ m || Work out the square root. || A1
->> [[geo auto | poly 0,0 8,0 8,1.6 | rt 8,0 0,0 8,1.6 | side 8,0 0,0 5.93 m | side 8,1.6 8,0 0.9 m | side 0,0 8,1.6 6 m | ang 0,0 8,1.6 8,0 8.63°]] || Not to scale
 ~check A leg is shorter than the hypotenuse, and $5.93 < 6$, only just, because the ramp is gentle.
 = $5.93$ m
 ?? near(sqrt(36-0.81),5.93)
@@ -272,19 +272,19 @@ A parallelogram has sides $12$ and $8$, with an angle of $60^\circ$ between them
 
 (a) [3] Find its height and its area in exact form.
 ~plan Drop a height from a top corner to make a $30$-$60$-$90$ triangle with hypotenuse $8$.
+>> [[geo auto | poly 0,0 12,0 16,6.93 4,6.93 | dash 4,6.93 4,0 | rt 4,0 4,6.93 12,0 | side 4,0 0,0 4 | side 4,0 4,6.93 ? | side 0,0 4,6.93 8 | ang 0,0 12,0 4,6.93 60°]] || The height, a base part of $4$ and the side of $8$ make a $30$-$60$-$90$ triangle.
 >> Base of that triangle $4$, height $4\sqrt3$ || Halve $8$, then multiply by $\sqrt3$. || M1A1
 ~rule 30-60-90 triangle | $2k = 8$
 >> Area $= 12 \times 4\sqrt3 = 48\sqrt3$ || Multiply base by height. || A1
->> [[geo auto | poly 0,0 12,0 16,6.93 4,6.93 | dash 4,6.93 4,0 | rt 4,0 4,6.93 12,0 | side 4,0 0,0 4 | side 4,0 4,6.93 4√3 | side 0,0 4,6.93 8 | ang 0,0 12,0 4,6.93 60°]]
 ~check $4^2 + (4\sqrt3)^2 = 64 = 8^2$.
 = $4\sqrt3$ and $48\sqrt3$
 ?? 16+48==64
 (b) [2] Find the length of the shorter diagonal in exact form.
 ~plan The shorter diagonal joins the $12$ side's far end to the top corner above the near end. Its triangle uses the same height.
+>> [[geo auto | poly 0,0 12,0 16,6.93 4,6.93 | bold 12,0 4,6.93 | dash 4,6.93 4,0 | rt 4,0 4,6.93 12,0 | side 12,0 4,0 8 | side 4,0 4,6.93 4√3]]
 >> Horizontal part $12 - 4 = 8$ || Take the $4$ from the base. || M1
 >> $\sqrt{8^2 + (4\sqrt3)^2} = \sqrt{112} = 4\sqrt7$ || Use the Pythagorean theorem. || A1
 ~rule Pythagorean theorem | the legs are $8$ and $4\sqrt3$
->> [[geo auto | poly 0,0 12,0 16,6.93 4,6.93 | bold 12,0 4,6.93 | dash 4,6.93 4,0 | rt 4,0 4,6.93 12,0 | side 12,0 4,0 8 | side 4,0 4,6.93 4√3]]
 ~check $4\sqrt7 \approx 10.6$, between the sides $8$ and $12$.
 = $4\sqrt7$
 ?? 64+48==112
@@ -301,11 +301,11 @@ A carpenter builds a rectangular frame with sides $1.8$ m and $2.4$ m. A diagona
 ?? abs(1.8**2+2.4**2-9)<0.001 and 3.1**2>9.5
 (b) [3] Is the angle facing that diagonal more or less than $90^\circ$? What should the diagonal measure for a square corner?
 ~plan Which total is larger tells which way the corner has moved.
+>> [[geo auto | poly 0,0 2.4,0 2.4,1.8 0,1.8 | dash 0,0 2.4,1.8 | rt 2.4,0 0,0 2.4,1.8 | side 2.4,0 0,0 2.4 m | side 2.4,1.8 2.4,0 1.8 m | side 0,0 2.4,1.8 d]] || The frame when it is square, with diagonal d.
 >> $9.61 > 9$, so the angle is more than $90^\circ$ || Compare the longest side with the right triangle. || R1
 ~rule Acute and obtuse test | $c^2 = 9.61$
 >> $d = \sqrt{1.8^2 + 2.4^2} = 3$ m || Let $d$ be the correct diagonal, and use the Pythagorean theorem. || M1A1
 ~rule Pythagorean theorem | the legs are $1.8$ and $2.4$, and $c = d$, the correct diagonal
->> [[geo auto | poly 0,0 2.4,0 2.4,1.8 0,1.8 | dash 0,0 2.4,1.8 | rt 2.4,0 0,0 2.4,1.8 | side 2.4,0 0,0 2.4 m | side 2.4,1.8 2.4,0 1.8 m | side 0,0 2.4,1.8 d = 3 m]] || The frame when it is square, with diagonal d.
 ~check $1.8$, $2.4$, $3$ is the $3$, $4$, $5$ triangle times $0.6$.
 = More than $90^\circ$; $3$ m
 ?? abs((1.8**2+2.4**2)**0.5-3)<1e-9

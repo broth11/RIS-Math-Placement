@@ -682,6 +682,10 @@ window.UNITS.z0={
        "p": "\"Exact\" means no rounded decimals, so leave the square root in the answer."
       },
       {
+       "f": "[[geo auto | poly 0,0 5,0 5,5 0,5 | seg 0,0 5,5 | side 0,0 5,0 5 cm | side 5,0 5,5 5 cm | name 2,3 d]]",
+       "c": "The diagonal d is a hypotenuse."
+      },
+      {
        "w": "$d^2 = 5^2 + 5^2 = 50$, where $d$ is the diagonal in cm.",
        "r": "Apply the theorem to half of the square.",
        "rules": [
@@ -696,10 +700,6 @@ window.UNITS.z0={
       {
        "w": "$d = \\sqrt{50} = 5\\sqrt2$",
        "r": "Take the positive root and simplify it."
-      },
-      {
-       "f": "[[geo auto | poly 0,0 5,0 5,5 0,5 | seg 0,0 5,5 | side 0,0 5,0 5 cm | side 5,0 5,5 5 cm | name 2,3 d]]",
-       "c": "The diagonal d is a hypotenuse."
       },
       {
        "k": "Squaring the answer gives $25 \\times 2 = 50$, the sum of the two squares."
@@ -4078,6 +4078,10 @@ window.UNITS.z0={
        "p": "The setup is the rule with the numbers substituted, in normal notation."
       },
       {
+       "f": "[[geo auto | poly 0,0 8,0 1.71,4.70 | side 0,0 8,0 8 | side 1.71,4.70 0,0 5 | side 8,0 1.71,4.70 c | ang 0,0 8,0 1.71,4.70 70°]]",
+       "c": "The unknown side c is opposite the given angle."
+      },
+      {
        "w": "$c^2 = 5^2 + 8^2 - 2(5)(8)\\cos 70^\\circ$",
        "r": "Substitute into the cosine rule.",
        "rules": [
@@ -4088,10 +4092,6 @@ window.UNITS.z0={
         ]
        ],
        "y": "An examiner cannot see the screen, and key presses are not mathematics."
-      },
-      {
-       "f": "[[geo auto | poly 0,0 8,0 1.71,4.70 | side 0,0 8,0 8 | side 1.71,4.70 0,0 5 | side 8,0 1.71,4.70 c | ang 0,0 8,0 1.71,4.70 70°]]",
-       "c": "The unknown side c is opposite the given angle."
       },
       {
        "k": "The value $c \\approx 7.85$ lies between $8 - 5$ and $8 + 5$."

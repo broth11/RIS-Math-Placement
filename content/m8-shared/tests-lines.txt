@@ -120,9 +120,9 @@ Which equation has this graph?
 - $y = -\dfrac12 x - 2$ :: This line goes down. ::: Chose a line that falls.
 - $y = \dfrac12 x + 4$ :: $4$ is the $x$-intercept, not the $y$-intercept. ::: Read where it crosses the other axis as $b$.
 ~plan Read the intercept first, then find the slope from the two marked points.
+>> [[plot -3 8 -5 4 | grid | line 0.5,-2 | slope 0,-2 4,0 | pt 0,-2 se (0, −2) | pt 4,0 se (4, 0) | tag 6,2 nw slope m | tag -1,-2 nw b]] || The line rises 2 over a run of 4.
 >> $m = \dfrac{0 - (-2)}{4 - 0} = \dfrac12$, $b = -2$ || Let $m$ be the slope and $b$ the $y$-intercept.
 ~rule Slope | the points $(0, -2)$ and $(4, 0)$
->> [[plot -3 8 -5 4 | grid | line 0.5,-2 | slope 0,-2 4,0 | pt 0,-2 se (0, −2) | pt 4,0 se (4, 0) | tag 6,2 nw m = ½ | tag -1,-2 nw b = −2]] || The line rises 2 over a run of 4.
 ~check The equation gives height $\tfrac12(4) - 2 = 0$ at the second marked point.
 ?? R(1,2)*4-2==0
 @@bank a-si-f

@@ -277,10 +277,10 @@ If $\theta$ is acute and $\tan\theta = \sqrt3$, then $\theta =$
 %% sketch
 (a) [2] A $45$-$45$-$90$ triangle has legs of length $6$. Find the hypotenuse in exact form.
 ~plan Both legs are equal, so the hypotenuse follows the isosceles right triangle pattern.
+>> [[geo auto | poly 0,0 6,0 6,6 | rt 6,0 0,0 6,6 | side 6,0 0,0 6 | side 6,6 6,0 6 | side 0,0 6,6 ?]]
 >> Hypotenuse $=$ leg $\times \sqrt2$ || Use the pattern for this triangle. || M1
 ~rule 45-45-90 triangle | the leg is $6$
 >> $6\sqrt2$ || Substitute the leg. || A1
->> [[geo auto | poly 0,0 6,0 6,6 | rt 6,0 0,0 6,6 | side 6,0 0,0 6 | side 6,6 6,0 6 | side 0,0 6,6 6√2]]
 ~check In decimals $6\sqrt2 \approx 8.49$, longer than a leg and shorter than the two legs together.
 = $6\sqrt2$
 ?? (6*sqrt(2))**2==72
@@ -299,11 +299,11 @@ An equilateral triangle has sides of length $10$.
 
 (a) [2] Find its height and area in exact form.
 ~plan A height splits an equilateral triangle into two $30$-$60$-$90$ triangles.
+>> [[geo auto | poly 0,0 10,0 5,8.66 | dash 5,8.66 5,0 | rt 5,0 5,8.66 10,0 | side 5,0 0,0 5 | side 5,0 5,8.66 height | side 0,0 5,8.66 10 | ang 0,0 10,0 5,8.66 60°]] || The height cuts the base in half, which makes a right triangle.
 >> Height $5\sqrt3$ || Halve the base to $5$, then multiply by $\sqrt3$. || A1
 ~rule 30-60-90 triangle | $k = 5$
 >> Area $= \dfrac12 (10)(5\sqrt3) = 25\sqrt3$ || Use half of base times height. || A1
 ~rule Area of a triangle | $b = 10$, and the height is $5\sqrt3$
->> [[geo auto | poly 0,0 10,0 5,8.66 | dash 5,8.66 5,0 | rt 5,0 5,8.66 10,0 | side 5,0 0,0 5 | side 5,0 5,8.66 5√3 | side 0,0 5,8.66 10 | ang 0,0 10,0 5,8.66 60°]]
 ~check $5^2 + (5\sqrt3)^2 = 100$, so the height fits the side of $10$.
 = $5\sqrt3$ and $25\sqrt3$
 ?? 25+75==100
@@ -431,12 +431,12 @@ A right triangle $ABC$ has the right angle at $B$, $AB = 12$ cm and $\angle A = 
 (a) [4] Find $CD$.
 ~plan $CD$ is not a side of a right triangle, but $BC$ and $BD$ both are. Find each from the shared side $AB$, then subtract.
 ~chain Side $AB$ > tangent of $55^\circ$ and $30^\circ$ > Sides $BC$ and $BD$ > subtract > Length $CD$
+>> [[geo auto 240 260 | poly 0,0 12,0 12,17.138 | seg 0,0 12,6.928 | part 0,0 12,6.928 12,17.138 | rt 12,0 0,0 12,17 | ang 0,0 12,0 12,6.928 30° | side 12,0 0,0 12 cm | tag 0,0 w A | tag 12,0 se B | tag 12,17.14 ne C | tag 12,6.93 e D]] || $BC$ is a leg of the large triangle and $BD$ is a leg of the small one. $CD$ is the difference.
 >> $BC = 12\tan 55^\circ = 17.14$ cm || In triangle $ABC$, $BC$ faces the $55^\circ$ angle and $AB$ touches it. || M1A1
 ~rule Tangent ratio | $\theta = 55^\circ$, opposite $BC$, adjacent $12$
 >> $BD = 12\tan 30^\circ = 6.93$ cm || Do the same in triangle $ABD$ with $30^\circ$. || A1
 ~rule Tangent ratio | $\theta = 30^\circ$, opposite $BD$, adjacent $12$
 >> $CD = 17.138 - 6.928 = 10.2$ cm || Subtract, keeping extra decimals until the end. || A1
->> [[geo auto 240 260 | poly 0,0 12,0 12,17.138 | seg 0,0 12,6.928 | part 0,0 12,6.928 12,17.138 | rt 12,0 0,0 12,17 | ang 0,0 12,0 12,6.928 30° | side 12,0 0,0 12 cm | side 12,6.928 12,0 6.93 | side 12,17.138 12,6.928 10.2 | tag 0,0 w A | tag 12,0 se B | tag 12,17.14 ne C | tag 12,6.93 e D]] || CD is the difference BC − BD.
 ~check Test $BC$ another way: $AC = \dfrac{12}{\cos 55^\circ} = 20.92$, and $\sqrt{12^2 + 17.14^2} = 20.92$ too.
 = $10.2$ cm
 ?? near(12*tan(rad(55))-12*tan(rad(30)),10.2)
@@ -531,10 +531,10 @@ A ladder $5.2$ m long leans on a vertical wall. Its top is $4.6$ m above the gro
 ?? near(sqrt(5.2**2-4.6**2),2.42) and near(deg(asin(4.6/5.2)),62.2)
 (b) [2] Find the angle between the ladder and the wall.
 ~plan The wall, ground and ladder make a triangle with a right angle, so the top angle is what is left beside $\theta$.
+>> [[geo auto | poly 0,0 2.425,0 2.425,4.6 | rt 2.425,0 0,0 2.425,4.6 | side 2.425,0 0,0 2.42 m | side 2.425,4.6 2.425,0 4.6 m | side 0,0 2.425,4.6 5.2 m | ang 0,0 2.425,4.6 2.425,0 62.2° | ang 2.425,4.6 2.425,0 0,0 ? | seg 2.43,0 2.43,5.2 | seg -1,0 3.4,0]] || The two sharp angles of a right triangle add to $90^\circ$.
 >> $90^\circ - 62.2^\circ$ || The wall is at right angles to the ground, so take the ground angle from $90^\circ$. || M1
 ~rule Angle sum of a triangle | the right angle and $62.2^\circ$ are known
 >> $27.8^\circ$ || Subtract. || A1
->> [[geo auto | poly 0,0 2.425,0 2.425,4.6 | rt 2.425,0 0,0 2.425,4.6 | side 2.425,0 0,0 2.42 m | side 2.425,4.6 2.425,0 4.6 m | side 0,0 2.425,4.6 5.2 m | ang 0,0 2.425,4.6 2.425,0 62.2° | ang 2.425,4.6 2.425,0 0,0 27.8° | seg 2.43,0 2.43,5.2 | seg -1,0 3.4,0]]
 ~check From the top, the distance $d$ faces this angle: $5.2\sin 27.8^\circ \approx 2.4$ m.
 = $27.8^\circ$
 ?? near(90-deg(asin(4.6/5.2)),27.8)
@@ -787,13 +787,13 @@ From a point on level ground $50$ m from a building, the angle of elevation of t
 
 (a) [4] Find the height of the flagpole.
 ~plan The flagpole is not a side of a right triangle. Find how high its top and its foot are, using the same $50$ m, then subtract.
+>> [[geo auto 260 250 | poly 0,0 50,0 50,41.955 | seg 0,0 50,51.777 | bold 50,41.955 50,51.777 | rt 50,0 0,0 50,40 | ang 0,0 50,0 50,41.955 40° | side 50,0 0,0 50 m]] || Two right triangles share the $50$ m base. The angle to the top of the flagpole is $46^\circ$.
 >> Roof height $50\tan 40^\circ = 41.95$ m || In the triangle up to the roof, the height faces $40^\circ$. || M1
 ~rule Tangent ratio | opposite is the roof height, adjacent $50$
 >> Top height $50\tan 46^\circ = 51.78$ m || In the triangle up to the top of the flagpole, use $46^\circ$. || M1
 ~rule Tangent ratio | opposite is the top height, adjacent $50$
 >> $51.777 - 41.955$ || Subtract the two heights, keeping extra decimals. || A1
 >> $9.82$ m || The flagpole is the difference, rounded at the end. || A1
->> [[geo auto 260 250 | poly 0,0 50,0 50,41.955 | seg 0,0 50,51.777 | bold 50,41.955 50,51.777 | rt 50,0 0,0 50,40 | ang 0,0 50,0 50,41.955 40° | side 50,0 0,0 50 m | side 50,51.777 50,41.955 9.82 m | side 50,41.955 50,0 41.95 m]] || The angle of elevation of the top of the flagpole is 46°.
 ~check The angles differ by only $6^\circ$, so the flagpole should be much shorter than the building: $9.82$ against $41.95$.
 = $9.82$ m
 ?? near(50*(tan(rad(46))-tan(rad(40))),9.82)
@@ -805,6 +805,7 @@ A right triangle has its right angle at $C$, legs $CA = 6$ and $CB = 8$. $CD$ is
 (a) [4] Find $CD$ and $AD$.
 ~plan $CD$ and $AD$ are in the small triangle $ACD$, which has only one known side. Borrow angle $A$ from the big triangle.
 ~chain Big triangle $ABC$ > angle $A$ > Small triangle $ACD$
+>> [[geo auto 290 180 | poly 0,0 10,0 3.6,4.8 | seg 3.6,0 3.6,4.8 | rt 3.6,4.8 0,0 10,0 | rt 3.6,0 3.6,4.8 10,0 | side 0,0 3.6,4.8 6 | side 3.6,4.8 10,0 8 | tag 0,0 w A | tag 10,0 e B | tag 3.6,4.8 n C | tag 3.6,0 s D]] || $CD$ splits off a small right triangle with hypotenuse $6$ and the same angle at $A$.
 >> $AB = 10$ and $\tan A = \dfrac86$, so $A = 53.13^\circ$ || Solve the big triangle: its hypotenuse is $10$, and its legs give angle $A$. || M1A1
 ~rule Tangent ratio | opposite $8$, adjacent $6$
 ~rule Inverse trigonometric ratio
@@ -812,7 +813,6 @@ A right triangle has its right angle at $C$, legs $CA = 6$ and $CB = 8$. $CD$ is
 ~rule Sine ratio | opposite $CD$, hypotenuse $6$
 >> $AD = 6\cos A = 3.6$ || $AD$ is the side that touches angle $A$. || A1
 ~rule Cosine ratio | adjacent $AD$, hypotenuse $6$
->> [[geo auto 290 180 | poly 0,0 10,0 3.6,4.8 | seg 3.6,0 3.6,4.8 | rt 3.6,4.8 0,0 10,0 | rt 3.6,0 3.6,4.8 10,0 | side 0,0 3.6,4.8 6 | side 3.6,4.8 10,0 8 | tag 0,0 w A | tag 10,0 e B | tag 3.6,4.8 n C | tag 3.6,0 s D | name 4.3,1.9 4.8 | side 3.6,0 0,0 3.6]]
 ~check The area two ways agrees: $\dfrac12(6)(8) = 24$ and $\dfrac12(10)(4.8) = 24$.
 = $CD = 4.8$, $AD = 3.6$
 ?? 6*R(8,10)==R(24,5) and 6*R(6,10)==R(18,5)
@@ -909,10 +909,10 @@ A ship sails $15$ km due north, then $20$ km due east.
 ?? sqrt(625)==25 and near(deg(atan(R(4,3))),53.1)
 (b) [2] Find the bearing of the start from the ship.
 ~plan Looking back is the reverse direction, so only the bearing from part (a) is needed.
+>> [[geo auto | north 0,0 20 | north 20,15 6 | seg 0,0 20,15 | bear 0,0 53.13 053° | bear 20,15 233.13 ? | tag 0,0 s start | tag 20,15 nw ship]] || Draw a second north line at the ship. The way back is a half turn from the way out.
 >> $053 + 180$ || Add half a turn to reverse the direction. || M1
 ~rule Back bearing | the bearing is $053^\circ$
 >> $233^\circ$ || Add. || A1
->> [[geo auto | north 0,0 20 | north 20,15 6 | seg 0,0 20,15 | bear 0,0 53.13 053° | bear 20,15 233.13 233° | tag 0,0 s start | tag 20,15 nw ship]]
 ~check The ship is northeast of the start, so home must be southwest, which $233^\circ$ is.
 = $233^\circ$
 ?? 53+180==233

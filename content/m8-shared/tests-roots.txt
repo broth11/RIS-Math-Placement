@@ -22,10 +22,10 @@ A cube has a volume of $216$ cm³. Its surface area is
 - $72$ cm² :: A cube has six faces. ::: Counted too few faces.
 - $1296$ cm² :: Take the cube root first. ::: Used the volume as if it were an area.
 ~plan A cube's surface is six equal squares. First find the side from the volume.
+>> [[solid box 6 6 6 | w s = 6 cm]]
 >> $s = \sqrt[3]{216} = 6$ || Let $s$ be the side length of the cube.
 ~rule Meaning of an nth root | $a = 216$, $n = 3$
 >> $6 s^2 = 6 \times 36 = 216$ cm² || Six faces, each $6 \times 6$.
->> [[solid box 6 6 6 | w s = 6 cm]]
 ~check A side of $6$ gives back the volume $6^3 = 216$.
 ?? 6*6**2==216
 @@bank a-root-f
@@ -114,6 +114,7 @@ A triangle has sides $8$ cm, $15$ cm and $17$ cm.
 ?? 8**2+15**2==17**2
 (b) [2] Find its area.
 ~plan The two shorter sides meet at the right angle, so one is the base and the other the height.
+>> [[geo auto 300 180 | poly 0,0 15,0 0,8 | rt 0,0 15,0 0,8 | side 15,0 0,0 15 cm | side 0,0 0,8 8 cm | side 0,8 15,0 17 cm]] || The right angle is opposite the longest side.
 >> $\dfrac12 \times 8 \times 15$ || Use the legs as base and height. || M1
 ~rule Area of a triangle | base $8$, height $15$
 >> $60$ cm² || Work out the value. || A1
@@ -178,10 +179,10 @@ A screen is $32$ inches wide and $24$ inches tall.
 
 (a) [2] Find the length of its diagonal.
 ~plan The diagonal splits the screen into two right triangles.
+>> [[geo auto 220 170 | poly 0,0 8,0 8,6 0,6 | dash 0,0 8,6 | side 8,0 0,0 32 | side 0,6 0,0 24 | name 3.2,3.2 d]]
 >> $d^2 = 32^2 + 24^2 = 1600$ || Let $d$ be the diagonal, the hypotenuse. || M1
 ~rule Pythagorean theorem | $a = 32$, $b = 24$
 >> $d = 40$ inches || Take the square root. || A1
->> [[geo auto 220 170 | poly 0,0 8,0 8,6 0,6 | dash 0,0 8,6 | side 8,0 0,0 32 | side 0,6 0,0 24 | name 3.2,3.2 d = 40]]
 ~check The sides $32$, $24$, $40$ are $3$, $4$, $5$ with each side taken $8$ times.
 = $40$ inches
 ?? 32**2+24**2==40**2
@@ -201,10 +202,10 @@ A park is a rectangle $60$ m by $45$ m. Ming walks straight across from one corn
 
 (a) [2] How long is the path across?
 ~plan The path is the diagonal of the rectangle, a hypotenuse.
+>> [[geo auto 220 170 | poly 0,0 8,0 8,6 0,6 | dash 0,0 8,6 | side 8,0 0,0 60 m | side 0,6 0,0 45 m | name 3,3.2 d]]
 >> $d^2 = 60^2 + 45^2 = 5625$ || Let $d$ be the length of the path. || M1
 ~rule Pythagorean theorem | $a = 60$, $b = 45$
 >> $d = 75$ m || Take the square root. || A1
->> [[geo auto 220 170 | poly 0,0 8,0 8,6 0,6 | dash 0,0 8,6 | side 8,0 0,0 60 m | side 0,6 0,0 45 m | name 3,3.2 d = 75 m]]
 ~check It is $3$, $4$, $5$ scaled by $15$.
 = $75$ m
 ?? 60**2+45**2==75**2

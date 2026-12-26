@@ -872,6 +872,10 @@ window.UNITS.a3={
          "h": "Method 1: Multiply the choices"
         },
         {
+         "f": "[[geo auto 180 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 12 | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 11 | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 10 | tag 0.5,0 s gold | tag 1.75,0 s silver | tag 3,0 s bronze]]",
+         "c": "One box for each medal, with the number of runners still left."
+        },
+        {
          "w": "$12 \\times 11 \\times 10$",
          "r": "Fill one medal at a time.",
          "m": "M1",
@@ -911,10 +915,6 @@ window.UNITS.a3={
          "m": "A1"
         },
         {
-         "f": "[[geo auto 180 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 12 | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 11 | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 10 | tag 0.5,0 s gold | tag 1.75,0 s silver | tag 3,0 s bronze]]",
-         "c": "The number of choices for each medal."
-        },
-        {
          "k": "Ignoring order there are $220$ sets of three, and each can take the medals in $6$ ways."
         }
        ],
@@ -927,6 +927,10 @@ window.UNITS.a3={
        "sol": [
         {
          "p": "Repeats are allowed, so every place has the full choice of letters."
+        },
+        {
+         "f": "[[geo auto 230 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 26 | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 26 | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 26 | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 26 | tag 0.5,0 s 1st | tag 1.75,0 s 2nd | tag 3,0 s 3rd | tag 4.25,0 s 4th]]",
+         "c": "The number of choices for each letter."
         },
         {
          "w": "$26 \\times 26 \\times 26 \\times 26 = 26^4$",
@@ -945,10 +949,6 @@ window.UNITS.a3={
          "w": "$= 456\\,976$",
          "r": "Work out the power.",
          "m": "A1"
-        },
-        {
-         "f": "[[geo auto 230 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 26 | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 26 | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 26 | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 26 | tag 0.5,0 s 1st | tag 1.75,0 s 2nd | tag 3,0 s 3rd | tag 4.25,0 s 4th]]",
-         "c": "The number of choices for each letter."
         },
         {
          "k": "Squaring the two letter count, $676^2$, also gives $456\\,976$."
@@ -1002,6 +1002,10 @@ window.UNITS.a3={
          "p": "People who stay together act as one object, with its own inside order."
         },
         {
+         "f": "[[geo auto 330 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 TTT | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 S | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 S | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 S | poly 5,0 6,0 6,1 5,1 | name 5.5,0.5 S | poly 6.25,0 7.25,0 7.25,1 6.25,1 | name 6.75,0.5 S]]",
+         "c": "The three teachers are one block, so there are 6 objects to arrange."
+        },
+        {
          "w": "$6! \\times 3!$",
          "r": "One block and five students, then the teachers inside.",
          "m": "M1",
@@ -1018,10 +1022,6 @@ window.UNITS.a3={
          "w": "$= 720 \\times 6 = 4320$",
          "r": "Multiply.",
          "m": "A1"
-        },
-        {
-         "f": "[[geo auto 330 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 TTT | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 S | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 S | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 S | poly 5,0 6,0 6,1 5,1 | name 5.5,0.5 S | poly 6.25,0 7.25,0 7.25,1 6.25,1 | name 6.75,0.5 S]]",
-         "c": "The three teachers are one block, so there are 6 objects to arrange."
         },
         {
          "k": "The block can start in $6$ positions, giving $6 \\times 3! \\times 5! = 4320$."
@@ -1051,6 +1051,10 @@ window.UNITS.a3={
          "y": "There are $n$ choices for the first place, $n - 1$ for the second, and so on down to $1$."
         },
         {
+         "f": "[[geo auto 370 60 | plain 0,0 1,0 1,1 0,1 | name 0.5,0.5 – | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 S | plain 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 – | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 S | plain 5,0 6,0 6,1 5,1 | name 5.5,0.5 – | poly 6.25,0 7.25,0 7.25,1 6.25,1 | name 6.75,0.5 S | plain 7.5,0 8.5,0 8.5,1 7.5,1 | name 8,0.5 – | poly 8.75,0 9.75,0 9.75,1 8.75,1 | name 9.25,0.5 S | plain 10,0 11,0 11,1 10,1 | name 10.5,0.5 – | poly 11.25,0 12.25,0 12.25,1 11.25,1 | name 11.75,0.5 S | plain 12.5,0 13.5,0 13.5,1 12.5,1 | name 13,0.5 –]]",
+         "c": "The 5 students (S) leave 6 gaps (–). Each teacher goes in a different gap."
+        },
+        {
          "w": "$\\_\\,S\\,\\_\\,S\\,\\_\\,S\\,\\_\\,S\\,\\_\\,S\\,\\_$ gives $6 \\times 5 \\times 4 = 120$",
          "r": "Give each teacher a different gap.",
          "m": "M1",
@@ -1078,10 +1082,6 @@ window.UNITS.a3={
         },
         {
          "n": "\"All teachers together\" is not the complement of this. Two teachers could be together and the third one apart."
-        },
-        {
-         "f": "[[geo auto 370 60 | plain 0,0 1,0 1,1 0,1 | name 0.5,0.5 – | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 S | plain 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 – | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 S | plain 5,0 6,0 6,1 5,1 | name 5.5,0.5 – | poly 6.25,0 7.25,0 7.25,1 6.25,1 | name 6.75,0.5 S | plain 7.5,0 8.5,0 8.5,1 7.5,1 | name 8,0.5 – | poly 8.75,0 9.75,0 9.75,1 8.75,1 | name 9.25,0.5 S | plain 10,0 11,0 11,1 10,1 | name 10.5,0.5 – | poly 11.25,0 12.25,0 12.25,1 11.25,1 | name 11.75,0.5 S | plain 12.5,0 13.5,0 13.5,1 12.5,1 | name 13,0.5 –]]",
-         "c": "The 5 students (S) leave 6 gaps (–). Each teacher goes in a different gap."
         },
         {
          "k": "It is $\\tfrac{14\\,400}{40\\,320} = \\tfrac{5}{14}$ of all the arrangements, a believable share."
@@ -4733,6 +4733,10 @@ window.UNITS.a3={
          "p": "The two inequalities differ only in whether $1$ is counted."
         },
         {
+         "f": "[[bars 0.1 0.35 0.3 0.25 | 0 1 2 3 | xl x | yl P(X = x) | vals | hl 2,3,4]]",
+         "c": "The darker bars show X ≥ 1."
+        },
+        {
          "w": "$P(X \\ge 1) = 0.35 + 0.3 + 0.25 = 0.9$",
          "r": "Include the value $1$.",
          "m": "A1",
@@ -4749,10 +4753,6 @@ window.UNITS.a3={
          "w": "$P(X > 1) = 0.3 + 0.25 = 0.55$",
          "r": "Leave the value $1$ out.",
          "m": "A1"
-        },
-        {
-         "f": "[[bars 0.1 0.35 0.3 0.25 | 0 1 2 3 | xl x | yl P(X = x) | vals | hl 2,3,4]]",
-         "c": "The darker bars show X ≥ 1."
         },
         {
          "k": "The difference, $0.9 - 0.55 = 0.35$, is exactly $P(X = 1)$."
@@ -5363,6 +5363,10 @@ window.UNITS.a3={
          "p": "The only way to miss \"at least one blue\" is to get none."
         },
         {
+         "f": "[[bars 0.1335 0.3115 0.3115 0.1730 0.0577 0.0115 0.0013 0.0001 | 0 1 2 3 4 5 6 7 | xl number of blues | yl probability | hl 2,3,4,5,6,7,8]]",
+         "c": "The darker bars show at least one blue."
+        },
+        {
          "w": "$1 - \\left(\\tfrac34\\right)^7$",
          "r": "Take the chance of no blue from $1$.",
          "m": "M1",
@@ -5379,10 +5383,6 @@ window.UNITS.a3={
          "w": "$= 0.867$ $(0.866516\\ldots)$",
          "r": "Work out the value on the calculator.",
          "m": "A1"
-        },
-        {
-         "f": "[[bars 0.1335 0.3115 0.3115 0.1730 0.0577 0.0115 0.0013 0.0001 | 0 1 2 3 4 5 6 7 | xl number of blues | yl probability | hl 2,3,4,5,6,7,8]]",
-         "c": "The darker bars show at least one blue."
         },
         {
          "k": "The bars for one to seven blues add up to this same value."
@@ -5846,6 +5846,10 @@ window.UNITS.a3={
          "p": "\"At most $4$\" is a running total from $0$, which the calculator gives directly."
         },
         {
+         "f": "[[bars 0.0010 0.0087 0.0353 0.0888 0.1553 0.2008 0.1982 0.1524 0.0923 0.0442 0.0167 0.0049 0.0011 | 0 1 2 3 4 5 6 7 8 9 10 11 12 | xl number of successes | yl probability | hl 1,2,3,4,5]]",
+         "c": ""
+        },
+        {
          "w": "$P(X \\le 4) = 0.289$ $(0.289206\\ldots)$",
          "r": "Use Bcd with lower $0$, upper $4$, $n = 16$, $p = 0.35$.",
          "m": "A1",
@@ -5857,10 +5861,6 @@ window.UNITS.a3={
           ]
          ],
          "y": "Separate cases share nothing, so no result is counted twice."
-        },
-        {
-         "f": "[[bars 0.0010 0.0087 0.0353 0.0888 0.1553 0.2008 0.1982 0.1524 0.0923 0.0442 0.0167 0.0049 0.0011 | 0 1 2 3 4 5 6 7 8 9 10 11 12 | xl number of successes | yl probability | hl 1,2,3,4,5]]",
-         "c": ""
         },
         {
          "k": "The mean is $5.6$, so a total up to $4$ should be under one half."
@@ -5875,6 +5875,10 @@ window.UNITS.a3={
        "sol": [
         {
          "p": "\"More than $7$\" begins at $8$, so remove $0$ to $7$."
+        },
+        {
+         "f": "[[bars 0.0010 0.0087 0.0353 0.0888 0.1553 0.2008 0.1982 0.1524 0.0923 0.0442 0.0167 0.0049 0.0011 | 0 1 2 3 4 5 6 7 8 9 10 11 12 | xl number of successes | yl probability | hl 9,10,11,12,13]]",
+         "c": ""
         },
         {
          "w": "$P(X > 7) = 1 - P(X \\le 7)$",
@@ -5893,10 +5897,6 @@ window.UNITS.a3={
          "w": "$= 1 - 0.840594\\ldots = 0.159$ $(0.159405\\ldots)$",
          "r": "Find the cumulative value with Bcd.",
          "m": "A1"
-        },
-        {
-         "f": "[[bars 0.0010 0.0087 0.0353 0.0888 0.1553 0.2008 0.1982 0.1524 0.0923 0.0442 0.0167 0.0049 0.0011 | 0 1 2 3 4 5 6 7 8 9 10 11 12 | xl number of successes | yl probability | hl 9,10,11,12,13]]",
-         "c": ""
         },
         {
          "k": "Entering lower $8$ and upper $16$ straight into Bcd gives the same tail."
@@ -5982,6 +5982,10 @@ window.UNITS.a3={
          "p": "The seats run out only when $31$ or more people come."
         },
         {
+         "f": "[[bars 0.0002 0.0009 0.0030 0.0093 0.0244 0.0551 0.1048 0.1647 0.2083 0.2037 0.1445 0.0662 0.0147 | 21 22 23 24 25 26 27 28 29 30 31 32 33 | xl passengers who come | yl probability | hl 11,12,13]]",
+         "c": "There are not enough seats when 31, 32 or 33 passengers come."
+        },
+        {
          "w": "$P(X > 30) = P(X \\ge 31)$",
          "r": "Turn the words into values.",
          "m": "M1"
@@ -6003,10 +6007,6 @@ window.UNITS.a3={
          "w": "$= 0.225$ $(0.225494\\ldots)$",
          "r": "Subtract from $1$.",
          "m": "A1"
-        },
-        {
-         "f": "[[bars 0.0002 0.0009 0.0030 0.0093 0.0244 0.0551 0.1048 0.1647 0.2083 0.2037 0.1445 0.0662 0.0147 | 21 22 23 24 25 26 27 28 29 30 31 32 33 | xl passengers who come | yl probability | hl 11,12,13]]",
-         "c": "There are not enough seats when 31, 32 or 33 passengers come."
         },
         {
          "k": "Lower $31$ and upper $33$ in Bcd add up the same three bars."
@@ -6065,6 +6065,10 @@ window.UNITS.a3={
          "p": "\"At least $8$\" is what is left after removing $0$ to $7$."
         },
         {
+         "f": "[[bars 0.0001 0.0014 0.0090 0.0368 0.1029 0.2001 0.2668 0.2335 0.1211 0.0282 | 1 2 3 4 5 6 7 8 9 10 | xl scores in 10 throws | yl probability | hl 8,9,10]]",
+         "c": ""
+        },
+        {
          "w": "$X \\sim B(10, 0.7)$, $\\; P(X \\ge 8) = 1 - P(X \\le 7)$",
          "r": "Let $X$ count the scores. $B$ stands for binomial.",
          "m": "M1",
@@ -6081,10 +6085,6 @@ window.UNITS.a3={
          "w": "$= 1 - 0.617217\\ldots = 0.383$ $(0.382782\\ldots)$",
          "r": "Use Bcd.",
          "m": "A1"
-        },
-        {
-         "f": "[[bars 0.0001 0.0014 0.0090 0.0368 0.1029 0.2001 0.2668 0.2335 0.1211 0.0282 | 1 2 3 4 5 6 7 8 9 10 | xl scores in 10 throws | yl probability | hl 8,9,10]]",
-         "c": ""
         },
         {
          "k": "The bars for $8$, $9$ and $10$ add to about $0.23 + 0.12 + 0.03$."
@@ -6531,6 +6531,10 @@ window.UNITS.a3={
          "p": "Shade the band from $140$ to $155$, which straddles the mean."
         },
         {
+         "f": "[[normal 150 12 | 140 155]]",
+         "c": ""
+        },
+        {
          "w": "$P(140 < X < 155)$",
          "r": "Write the two limits of the area.",
          "m": "M1",
@@ -6547,10 +6551,6 @@ window.UNITS.a3={
          "w": "$= 0.459$ $(0.459210\\ldots)$",
          "r": "Use Ncd with those limits, $\\sigma = 12$, $\\mu = 150$.",
          "m": "A1"
-        },
-        {
-         "f": "[[normal 150 12 | 140 155 | in 0.459]]",
-         "c": ""
         },
         {
          "k": "The band is $15$ g wide near the center, so a little under half is believable."
@@ -6578,6 +6578,10 @@ window.UNITS.a3={
          "p": "A bottle fails on the low side only, so find the area below $498$."
         },
         {
+         "f": "[[normal 505 4 | -oo 498 | xl volume (ml)]]",
+         "c": ""
+        },
+        {
          "w": "$X \\sim N(505, 4^2)$, $\\; P(X < 498)$",
          "r": "Let $X$ be the volume in ml. $N$ stands for normal.",
          "m": "M1"
@@ -6594,10 +6598,6 @@ window.UNITS.a3={
           ]
          ],
          "y": "The whole area is $1$, so each slice of area is a share of all the results."
-        },
-        {
-         "f": "[[normal 505 4 | -oo 498 | in 0.0401 | xl volume (ml)]]",
-         "c": ""
         },
         {
          "k": "The limit is $1.75$ standard deviations low, so only a few percent fall below it."
@@ -6646,6 +6646,10 @@ window.UNITS.a3={
          "p": "Only bottles that passed are considered, so they form the new whole."
         },
         {
+         "f": "[[normal 505 4 | 510 oo | xl volume (ml)]]",
+         "c": ""
+        },
+        {
          "w": "$\\dfrac{P(X > 510)}{P(X \\ge 498)}$",
          "r": "Every bottle above $510$ also passed, so the overlap is that event.",
          "m": "M1",
@@ -6677,10 +6681,6 @@ window.UNITS.a3={
          "m": "A1"
         },
         {
-         "f": "[[normal 505 4 | 510 oo | in 0.106 | xl volume (ml)]]",
-         "c": ""
-        },
-        {
          "k": "Removing the rejects raises the share a little, from $0.106$ to $0.110$."
         }
        ],
@@ -6706,6 +6706,10 @@ window.UNITS.a3={
          "p": "\"Late\" is the area to the right of $40$ minutes."
         },
         {
+         "f": "[[normal 32 5 | 40 oo | xl time (minutes)]]",
+         "c": ""
+        },
+        {
          "w": "$X \\sim N(32, 5^2)$, $\\; P(X > 40)$",
          "r": "Let $X$ be the travel time. $N$ stands for normal.",
          "m": "M1"
@@ -6722,10 +6726,6 @@ window.UNITS.a3={
           ]
          ],
          "y": "The whole area is $1$, so each slice of area is a share of all the results."
-        },
-        {
-         "f": "[[normal 32 5 | 40 oo | in 0.0548 | xl time (minutes)]]",
-         "c": ""
         },
         {
          "k": "Forty minutes is $1.6$ standard deviations above the mean, so lateness is uncommon."
@@ -7101,6 +7101,10 @@ window.UNITS.a3={
          "p": "The given $75\\%$ is already an area on the left, so InvN can use it directly."
         },
         {
+         "f": "[[normal 64 9 | -oo 70.1 | in 75% | lab a]]",
+         "c": ""
+        },
+        {
          "w": "$P(X < a) = 0.75$, where $X \\sim N(64, 9^2)$",
          "r": "Let $X$ be a test score. $N$ stands for normal.",
          "m": "M1",
@@ -7119,10 +7123,6 @@ window.UNITS.a3={
          "m": "A1"
         },
         {
-         "f": "[[normal 64 9 | -oo 70.1 | in 75% | lab a]]",
-         "c": ""
-        },
-        {
          "k": "More than half lie below $a$, so it must be above the mean of $64$."
         }
        ],
@@ -7135,6 +7135,10 @@ window.UNITS.a3={
        "sol": [
         {
          "p": "The top $5\\%$ is a right tail, so find the area below the cut."
+        },
+        {
+         "f": "[[normal 64 9 | 78.8 oo | in 5% | lab k]]",
+         "c": ""
         },
         {
          "w": "$P(X < k) = 1 - 0.05 = 0.95$",
@@ -7153,10 +7157,6 @@ window.UNITS.a3={
          "w": "$k = 78.8$ $(78.8036\\ldots)$",
          "r": "Use InvN, tail Left, area $0.95$.",
          "m": "A1"
-        },
-        {
-         "f": "[[normal 64 9 | 78.8 oo | in 5%]]",
-         "c": ""
         },
         {
          "k": "The cut is about $1.6$ standard deviations up, well above the score in part (a)."
@@ -7184,6 +7184,10 @@ window.UNITS.a3={
          "p": "A symmetric middle of $90\\%$ leaves equal tails."
         },
         {
+         "f": "[[normal 28 3.5 | 22.2 33.8 | in 90% | lab lower upper | xl length (cm)]]",
+         "c": ""
+        },
+        {
          "w": "$\\dfrac{1 - 0.90}{2} = 0.05$",
          "r": "Find the area of each tail.",
          "m": "M1",
@@ -7207,10 +7211,6 @@ window.UNITS.a3={
          "m": "A1"
         },
         {
-         "f": "[[normal 28 3.5 | 22.2 33.8 | in 90% | xl length (cm)]]",
-         "c": ""
-        },
-        {
          "k": "Both ends are $5.757$ cm from the mean."
         }
        ],
@@ -7223,6 +7223,10 @@ window.UNITS.a3={
        "sol": [
         {
          "p": "The quartiles cut off a quarter at each end."
+        },
+        {
+         "f": "[[normal 28 3.5 | 25.6 30.4 | in 50% | lab Q₁ Q₃ | xl length (cm)]]",
+         "c": ""
         },
         {
          "w": "$25.6392\\ldots$ and $30.3607\\ldots$",
@@ -7249,10 +7253,6 @@ window.UNITS.a3={
           ]
          ],
          "y": "The quartiles cut off the lowest and highest quarters, leaving the middle half."
-        },
-        {
-         "f": "[[normal 28 3.5 | 25.6 30.4 | in 50% | xl length (cm)]]",
-         "c": ""
         },
         {
          "k": "For any normal curve the result is about $1.35\\sigma$, here $1.35 \\times 3.5$."
@@ -8218,6 +8218,10 @@ window.UNITS.a3={
        "p": "Evenness is decided by the last digit, so fill that place first."
       },
       {
+       "f": "[[geo auto 230 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 4 | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 5 | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 6 | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 3 | tag 0.5,0 s 1st | tag 1.75,0 s 2nd | tag 3,0 s 3rd | tag 4.25,0 s last]]",
+       "c": "Choose the last digit first: 2, 4 or 6."
+      },
+      {
        "w": "Last digit: $3$ choices ($2$, $4$ or $6$)",
        "r": "Only an even digit can end the number.",
        "m": "M1"
@@ -8234,10 +8238,6 @@ window.UNITS.a3={
         ]
        ],
        "y": "Each of the $a$ first choices can be followed by all $b$ second choices."
-      },
-      {
-       "f": "[[geo auto 230 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 4 | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 5 | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 6 | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 3 | tag 0.5,0 s 1st | tag 1.75,0 s 2nd | tag 3,0 s 3rd | tag 4.25,0 s last]]",
-       "c": "Choose the last digit first: 2, 4 or 6."
       },
       {
        "k": "All $4$-digit numbers total $840$, and $\\tfrac37$ of them end in an even digit."
@@ -8983,6 +8983,10 @@ window.UNITS.a3={
        "p": "A box goes back with $4$ or more chipped tiles."
       },
       {
+       "f": "[[bars 0.2129 0.3398 0.2602 0.1273 0.0447 0.0120 0.0026 0.0004 0.0001 | 0 1 2 3 4 5 6 7 8 | xl chipped tiles in a box | yl probability | hl 5,6,7,8,9]]",
+       "c": "The darker bars show more than 3 chipped tiles."
+      },
+      {
        "w": "$1 - P(X \\le 3) = 1 - 0.940243\\ldots$",
        "r": "Remove $0$ to $3$ using Bcd.",
        "m": "M1",
@@ -8999,10 +9003,6 @@ window.UNITS.a3={
        "w": "$= 0.0598$ $(0.0597567\\ldots)$",
        "r": "Subtract.",
        "m": "A1"
-      },
-      {
-       "f": "[[bars 0.2129 0.3398 0.2602 0.1273 0.0447 0.0120 0.0026 0.0004 0.0001 | 0 1 2 3 4 5 6 7 8 | xl chipped tiles in a box | yl probability | hl 5,6,7,8,9]]",
-       "c": "The darker bars show more than 3 chipped tiles."
       },
       {
        "k": "With only $1.5$ expected, four or more should be rare."
@@ -9034,6 +9034,10 @@ window.UNITS.a3={
        "p": "Shade the times between the two limits."
       },
       {
+       "f": "[[normal 0.28 0.04 | 0.25 0.35 | xl time (s)]]",
+       "c": ""
+      },
+      {
        "w": "$X \\sim N(0.28, 0.04^2)$, $\\; P(0.25 < X < 0.35)$",
        "r": "Let $X$ be the time in seconds. $N$ stands for normal.",
        "m": "M1"
@@ -9052,10 +9056,6 @@ window.UNITS.a3={
        "y": "The whole area is $1$, so each slice of area is a share of all the results."
       },
       {
-       "f": "[[normal 0.28 0.04 | 0.25 0.35 | in 0.733 | xl time (s)]]",
-       "c": ""
-      },
-      {
        "k": "The limits are under one deviation below and nearly two above, so most times fit."
       }
      ],
@@ -9068,6 +9068,10 @@ window.UNITS.a3={
      "sol": [
       {
        "p": "Find the chance for one person, then scale up."
+      },
+      {
+       "f": "[[normal 0.28 0.04 | -oo 0.22 | xl time (s)]]",
+       "c": ""
       },
       {
        "w": "$P(X < 0.22) = 0.0668$ $(0.0668072\\ldots)$",
@@ -9094,10 +9098,6 @@ window.UNITS.a3={
         ]
        ],
        "y": "In the long run, $A$ happens in the fraction $P(A)$ of all trials."
-      },
-      {
-       "f": "[[normal 0.28 0.04 | -oo 0.22 | in 0.0668 | xl time (s)]]",
-       "c": ""
       },
       {
        "k": "The time $0.22$ is $1.5$ standard deviations low, a thin tail."
@@ -9178,6 +9178,10 @@ window.UNITS.a3={
        "p": "Only a tenth last longer, so nine tenths lie below the value."
       },
       {
+       "f": "[[normal 18 1.6 | 20.1 oo | in 10% | lab k | xl battery life (hours)]]",
+       "c": ""
+      },
+      {
        "w": "$P(X < k) = 0.90$",
        "r": "Let $k$ be the life that is wanted.",
        "m": "M1"
@@ -9194,10 +9198,6 @@ window.UNITS.a3={
         ]
        ],
        "y": "The whole area is $1$, so each slice of area is a share of all the results."
-      },
-      {
-       "f": "[[normal 18 1.6 | 20.1 oo | in 10% | xl battery life (hours)]]",
-       "c": ""
       },
       {
        "k": "It is $1.28$ standard deviations above $18.0$, matching the usual value for a top tenth."
@@ -9548,6 +9548,10 @@ window.UNITS.a3={
        "p": "Fix which kind sits first, then order each pair."
       },
       {
+       "f": "[[geo auto 230 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 G | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 B | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 G | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 B]]",
+       "c": "One of the two patterns. The other starts with a boy."
+      },
+      {
        "w": "G B G B or B G B G: $\\; 2$ patterns",
        "r": "A girl or a boy leads.",
        "m": "M1"
@@ -9577,10 +9581,6 @@ window.UNITS.a3={
         ]
        ],
        "y": "Each of the $a$ first choices can be followed by all $b$ second choices."
-      },
-      {
-       "f": "[[geo auto 230 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 G | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 B | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 G | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 B]]",
-       "c": "One of the two patterns. The other starts with a boy."
       },
       {
        "k": "Of the $24$ ways to seat four people, one third alternate."
@@ -9816,6 +9816,10 @@ window.UNITS.a3={
        "p": "\"Small\" is the left tail below $6.6$ cm."
       },
       {
+       "f": "[[normal 7.4 0.5 | -oo 6.6 | xl diameter (cm)]]",
+       "c": ""
+      },
+      {
        "w": "$X \\sim N(7.4, 0.5^2)$, $\\; P(X < 6.6)$",
        "r": "Let $X$ be the diameter. $N$ stands for normal.",
        "m": "M1"
@@ -9834,10 +9838,6 @@ window.UNITS.a3={
        "y": "The whole area is $1$, so each slice of area is a share of all the results."
       },
       {
-       "f": "[[normal 7.4 0.5 | -oo 6.6 | in 0.0548 | xl diameter (cm)]]",
-       "c": ""
-      },
-      {
        "k": "The cut is $1.6$ standard deviations low, which leaves only a few percent."
       }
      ],
@@ -9850,6 +9850,10 @@ window.UNITS.a3={
      "sol": [
       {
        "p": "The largest $15\\%$ lie to the right, so $85\\%$ lie to the left."
+      },
+      {
+       "f": "[[normal 7.4 0.5 | 7.92 oo | in 15% | lab d | xl diameter (cm)]]",
+       "c": ""
       },
       {
        "w": "$P(X < d) = 0.85$",
@@ -9868,10 +9872,6 @@ window.UNITS.a3={
        "w": "$d = 7.92$ $(7.91821\\ldots)$ cm",
        "r": "Use InvN with area $0.85$, $\\sigma = 0.5$, $\\mu = 7.4$.",
        "m": "A1"
-      },
-      {
-       "f": "[[normal 7.4 0.5 | 7.92 oo | in 15% | xl diameter (cm)]]",
-       "c": ""
       },
       {
        "k": "The cut sits about one standard deviation above the mean."
@@ -10466,6 +10466,10 @@ window.UNITS.a3={
      "p": "A probability is an area under the curve. Compare the areas with the mean as the middle line."
     },
     {
+     "f": "[[normal 60 5 | -oo 65 | in 84%]]",
+     "c": ""
+    },
+    {
      "w": "$P(X < 65) \\approx 0.5 + 0.34 = 0.84$",
      "r": "Add the left half and the part from $60$ to $65$.",
      "rules": [
@@ -10481,10 +10485,6 @@ window.UNITS.a3={
       ]
      ],
      "y": "Every normal curve is a stretched and shifted copy of the same shape, so the share is always the same.\nThe curve is a mirror image on the two sides of the mean $\\mu$."
-    },
-    {
-     "f": "[[normal 60 5 | -oo 65 | in 84%]]",
-     "c": ""
     },
     {
      "k": "The others are about $0.68$, $0.5$ and just under $0.5$."
@@ -11594,6 +11594,10 @@ window.UNITS.a3={
        "p": "Now the area is on the left already. Use the unrounded standard deviation from the first part."
       },
       {
+       "f": "[[normal 54 14.95 | -oo 41.42 | in 20% | lab k | xl score]]",
+       "c": ""
+      },
+      {
        "w": "$P(X < k) = 0.2$",
        "r": "Let $k$ be the score.",
        "m": "M1",
@@ -11610,10 +11614,6 @@ window.UNITS.a3={
        "w": "$k = 41.4$",
        "r": "Use the inverse normal command with $\\mu = 54$ and $\\sigma = 14.94\\ldots$.",
        "m": "A1"
-      },
-      {
-       "f": "[[normal 54 14.95 | -oo 41.42 | in 20% | lab k=41.4 | xl score]]",
-       "c": ""
       },
       {
        "k": "$k$ is $0.84$ standard deviations below the mean: $54 - 0.84 \\times 14.95 = 41.4$."
@@ -12187,6 +12187,10 @@ window.UNITS.a3={
        "p": "The area is known and the time is not. The area is already on the left."
       },
       {
+       "f": "[[normal 18 6 | -oo 25.69 | in 90% | lab w | xl waiting time (min)]]",
+       "c": ""
+      },
+      {
        "w": "$P(T < w) = 0.9$",
        "r": "Write the statement with $T$ for the waiting time.",
        "m": "M1",
@@ -12203,10 +12207,6 @@ window.UNITS.a3={
        "w": "$w = 25.7$ minutes",
        "r": "Use the inverse normal command with mean $18$ and standard deviation $6$.",
        "m": "A1"
-      },
-      {
-       "f": "[[normal 18 6 | -oo 25.69 | in 90% | lab w=25.7 | xl waiting time (min)]]",
-       "c": ""
       },
       {
        "k": "$w$ is about $1.28$ standard deviations above the mean: $18 + 1.28 \\times 6 = 25.7$."

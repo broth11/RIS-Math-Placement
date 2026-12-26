@@ -82,12 +82,12 @@ For $x = 1, 2, 3, 4$ the values of $y$ are $5, 10, 20, 40$. The best model is
 %% sketch
 (a) [3] A parabola has its vertex at the origin and focus $(0, -5)$. Write its equation and say which way it opens.
 ~plan The focus is $(0, p)$, so $p$ is its height, which is negative here. Its sign also gives the direction.
+>> [[plot -16 16 -12 3 | fn -x^2/20 | pt 0,-5 e focus (0, p), p = −5]] || The curve bends around its focus, so it opens downward.
 >> $p = -5$ || Read $p$ from the focus. || M1
 >> $y = -\dfrac{1}{20}x^2$ || Use $y = \dfrac{1}{4p}x^2$. || A1
 ~rule Focus of a parabola | $4p = 4(-5) = -20$
 >> It opens downward, because the focus is below the vertex || Compare the focus with the vertex. || A1
 ~rule Which way a parabola opens | the multiplier is negative
->> [[plot -16 16 -12 3 | fn -x^2/20 | pt 0,-5 e focus (0, p), p = −5]]
 ~check The point $(10, -5)$ is on the curve, $10$ from the focus and $10$ below the line $y = 5$.
 = $y = -\dfrac{1}{20}x^2$, opening downward
 ?? 4*(-5)==-20

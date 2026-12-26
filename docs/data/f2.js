@@ -608,6 +608,10 @@ window.UNITS.f2={
          "p": "Compare how far the second point is above the first with how far it is to the right."
         },
         {
+         "f": "[[plot 0 7 0 16 | line 3,-1 | slope 1,2 5,14 | pt 1,2 w (1, 2) | pt 5,14 w (5, 14) | tag 4,11 w slope m]]",
+         "c": ""
+        },
+        {
          "w": "$m = \\dfrac{14 - 2}{5 - 1}$",
          "r": "Let $m$ be the slope, change in $y$ over change in $x$.",
          "m": "M1",
@@ -626,10 +630,6 @@ window.UNITS.f2={
          "m": "A1"
         },
         {
-         "f": "[[plot 0 7 0 16 | line 3,-1 | slope 1,2 5,14 | pt 1,2 w (1, 2) | pt 5,14 w (5, 14) | tag 4,11 w m = 3]]",
-         "c": ""
-        },
-        {
          "k": "Four steps of $3$ from a height of $2$ reach $14$."
         }
        ],
@@ -642,6 +642,10 @@ window.UNITS.f2={
        "sol": [
         {
          "p": "The line may fall, so keep the signs and subtract in the same order twice."
+        },
+        {
+         "f": "[[plot -5 3 -5 7 | grid | line -2,-1 | slope -3,5 1,-3 | pt -3,5 e (−3, 5) | pt 1,-3 e (1, −3)]]",
+         "c": "The line falls 8 units over a run of 4."
         },
         {
          "w": "$m = \\dfrac{-3 - 5}{1 - (-3)}$",
@@ -660,10 +664,6 @@ window.UNITS.f2={
          "w": "$m = \\dfrac{-8}{4} = -2$",
          "r": "Carry out the division.",
          "m": "A1"
-        },
-        {
-         "f": "[[plot -5 3 -5 7 | grid | line -2,-1 | slope -3,5 1,-3 | pt -3,5 e (−3, 5) | pt 1,-3 e (1, −3)]]",
-         "c": "The line falls 8 units over a run of 4."
         },
         {
          "k": "A negative result suits a line that drops from left to right."
@@ -1325,6 +1325,10 @@ window.UNITS.f2={
          "y": "Every point on an axis has no distance from that axis."
         },
         {
+         "f": "[[plot -3 6 -5 2.5 | grid | tri 0,0 3,0 0,-4 | line 1.3333,-4 | pt 3,0 nw (3, 0) | pt 0,-4 se (0, −4)]]",
+         "c": "The line and the axes make a right triangle."
+        },
+        {
          "w": "$\\dfrac12 \\times 3 \\times 4$",
          "r": "Use lengths, which are positive.",
          "m": "M1",
@@ -1341,10 +1345,6 @@ window.UNITS.f2={
          "w": "$6$",
          "r": "Multiply.",
          "m": "A1"
-        },
-        {
-         "f": "[[plot -3 6 -5 2.5 | grid | tri 0,0 3,0 0,-4 | line 1.3333,-4 | pt 3,0 nw (3, 0) | pt 0,-4 se (0, −4)]]",
-         "c": ""
         },
         {
          "k": "The triangle is half of a $3$ by $4$ rectangle."
@@ -2030,6 +2030,10 @@ window.UNITS.f2={
          "p": "One of the points lies on the $y$-axis, so only the slope needs work."
         },
         {
+         "f": "[[plot -2 5 -4 10 | line 3,-1 | slope 0,-1 3,8 | pt 0,-1 w (0, −1) | pt 3,8 nw (3, 8)]]",
+         "c": ""
+        },
+        {
          "w": "$m = \\dfrac{8 - (-1)}{3 - 0} = 3$",
          "r": "Let $m$ be the slope.",
          "m": "M1",
@@ -2056,10 +2060,6 @@ window.UNITS.f2={
          "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
         },
         {
-         "f": "[[plot -2 5 -4 10 | line 3,-1 | slope 0,-1 3,8 | pt 0,-1 w (0, −1) | pt 3,8 nw (3, 8)]]",
-         "c": ""
-        },
-        {
          "k": "The second point fits, since $3(3) - 1 = 8$."
         }
        ],
@@ -2082,6 +2082,10 @@ window.UNITS.f2={
        "sol": [
         {
          "p": "Neither point is on the $y$-axis. Find the slope first, then use a point to find the intercept."
+        },
+        {
+         "f": "[[plot 0 8 0 20 | line 3,1 | slope 2,7 5,16 | pt 2,7 nw (2, 7) | pt 5,16 nw (5, 16) | tag 4,13 nw slope m | pt 0,1 e b]]",
+         "c": ""
         },
         {
          "w": "$m = \\dfrac{16 - 7}{5 - 2} = 3$",
@@ -2113,10 +2117,6 @@ window.UNITS.f2={
           ]
          ],
          "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
-        },
-        {
-         "f": "[[plot 0 8 0 20 | line 3,1 | slope 2,7 5,16 | pt 2,7 nw (2, 7) | pt 5,16 nw (5, 16) | tag 4,13 nw m = 3 | pt 0,1 e b = 1]]",
-         "c": ""
         },
         {
          "k": "The unused point agrees: $3(5) + 1 = 16$."
@@ -2584,6 +2584,10 @@ window.UNITS.f2={
          "p": "Point-slope form needs a slope, and the two points supply it."
         },
         {
+         "f": "[[plot -4 6 -2 10 | grid | line -2,6 | slope -1,8 3,0 | pt -1,8 ne (−1, 8) | pt 3,0 ne (3, 0) | tag 1,4 ne slope m]]",
+         "c": "The line falls 8 over a run of 4."
+        },
+        {
          "w": "$m = \\dfrac{0 - 8}{3 - (-1)} = -2$",
          "r": "Let $m$ be the slope.",
          "m": "M1",
@@ -2611,10 +2615,6 @@ window.UNITS.f2={
         },
         {
          "n": "Using $(-1, 8)$ gives $y - 8 = -2(x + 1)$, which is the same line."
-        },
-        {
-         "f": "[[plot -4 6 -2 10 | grid | line -2,6 | slope -1,8 3,0 | pt -1,8 ne (−1, 8) | pt 3,0 ne (3, 0) | tag 1,4 ne m = −2]]",
-         "c": "The line falls 8 over a run of 4."
         },
         {
          "k": "The other point fits: $-2(-1 - 3) = 8$."
@@ -3341,6 +3341,10 @@ window.UNITS.f2={
          "p": "In a rectangle, side $CD$ copies side $BA$: same length, same direction."
         },
         {
+         "f": "[[plot -4 8 -1.5 7.5 | grid | poly 0,0 4,2 2,6 -2,4 | pt 0,0 se A | pt 4,2 e B | pt 2,6 n C | pt -2,4 w D]]",
+         "c": ""
+        },
+        {
          "w": "$\\vec{BA}$: from $B$ to $A$ is left $4$, down $2$",
          "r": "Opposite sides match in length and direction.",
          "m": "M1"
@@ -3354,10 +3358,6 @@ window.UNITS.f2={
          "w": "$D = (-2, 4)$",
          "r": "Work out the coordinates.",
          "m": "A1"
-        },
-        {
-         "f": "[[plot -4 8 -1.5 7.5 | grid | poly 0,0 4,2 2,6 -2,4 | pt 0,0 se A | pt 4,2 e B | pt 2,6 n C | pt -2,4 w D(−2, 4)]]",
-         "c": ""
         },
         {
          "k": "Both diagonals, $AC$ and $BD$, have midpoint $(1, 3)$."
@@ -4656,6 +4656,10 @@ window.UNITS.f2={
      "p": "Read the intercept first, then find the slope from the two marked points."
     },
     {
+     "f": "[[plot -3 8 -5 4 | grid | line 0.5,-2 | slope 0,-2 4,0 | pt 0,-2 se (0, −2) | pt 4,0 se (4, 0) | tag 6,2 nw slope m | tag -1,-2 nw b]]",
+     "c": "The line rises 2 over a run of 4."
+    },
+    {
      "w": "$m = \\dfrac{0 - (-2)}{4 - 0} = \\dfrac12$, $b = -2$",
      "r": "Let $m$ be the slope and $b$ the $y$-intercept.",
      "rules": [
@@ -4666,10 +4670,6 @@ window.UNITS.f2={
       ]
      ],
      "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
-    },
-    {
-     "f": "[[plot -3 8 -5 4 | grid | line 0.5,-2 | slope 0,-2 4,0 | pt 0,-2 se (0, −2) | pt 4,0 se (4, 0) | tag 6,2 nw m = ½ | tag -1,-2 nw b = −2]]",
-     "c": "The line rises 2 over a run of 4."
     },
     {
      "k": "The equation gives height $\\tfrac12(4) - 2 = 0$ at the second marked point."

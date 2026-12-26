@@ -1237,6 +1237,10 @@ window.UNITS.t4={
          "p": "Both legs are equal, so the hypotenuse follows the isosceles right triangle pattern."
         },
         {
+         "f": "[[geo auto | poly 0,0 6,0 6,6 | rt 6,0 0,0 6,6 | side 6,0 0,0 6 | side 6,6 6,0 6 | side 0,0 6,6 ?]]",
+         "c": ""
+        },
+        {
          "w": "Hypotenuse $=$ leg $\\times \\sqrt2$",
          "r": "Use the pattern for this triangle.",
          "m": "M1",
@@ -1253,10 +1257,6 @@ window.UNITS.t4={
          "w": "$6\\sqrt2$",
          "r": "Substitute the leg.",
          "m": "A1"
-        },
-        {
-         "f": "[[geo auto | poly 0,0 6,0 6,6 | rt 6,0 0,0 6,6 | side 6,0 0,0 6 | side 6,6 6,0 6 | side 0,0 6,6 6√2]]",
-         "c": ""
         },
         {
          "k": "In decimals $6\\sqrt2 \\approx 8.49$, longer than a leg and shorter than the two legs together."
@@ -1315,6 +1315,10 @@ window.UNITS.t4={
          "p": "A height splits an equilateral triangle into two $30$-$60$-$90$ triangles."
         },
         {
+         "f": "[[geo auto | poly 0,0 10,0 5,8.66 | dash 5,8.66 5,0 | rt 5,0 5,8.66 10,0 | side 5,0 0,0 5 | side 5,0 5,8.66 height | side 0,0 5,8.66 10 | ang 0,0 10,0 5,8.66 60°]]",
+         "c": "The height cuts the base in half, which makes a right triangle."
+        },
+        {
          "w": "Height $5\\sqrt3$",
          "r": "Halve the base to $5$, then multiply by $\\sqrt3$.",
          "m": "A1",
@@ -1339,10 +1343,6 @@ window.UNITS.t4={
           ]
          ],
          "y": "A triangle is half of a rectangle with the same base and height."
-        },
-        {
-         "f": "[[geo auto | poly 0,0 10,0 5,8.66 | dash 5,8.66 5,0 | rt 5,0 5,8.66 10,0 | side 5,0 0,0 5 | side 5,0 5,8.66 5√3 | side 0,0 5,8.66 10 | ang 0,0 10,0 5,8.66 60°]]",
-         "c": ""
         },
         {
          "k": "$5^2 + (5\\sqrt3)^2 = 100$, so the height fits the side of $10$."
@@ -1844,6 +1844,10 @@ window.UNITS.t4={
          ]
         },
         {
+         "f": "[[geo auto 240 260 | poly 0,0 12,0 12,17.138 | seg 0,0 12,6.928 | part 0,0 12,6.928 12,17.138 | rt 12,0 0,0 12,17 | ang 0,0 12,0 12,6.928 30° | side 12,0 0,0 12 cm | tag 0,0 w A | tag 12,0 se B | tag 12,17.14 ne C | tag 12,6.93 e D]]",
+         "c": "$BC$ is a leg of the large triangle and $BD$ is a leg of the small one. $CD$ is the difference."
+        },
+        {
          "w": "$BC = 12\\tan 55^\\circ = 17.14$ cm",
          "r": "In triangle $ABC$, $BC$ faces the $55^\\circ$ angle and $AB$ touches it.",
          "m": "M1A1",
@@ -1873,10 +1877,6 @@ window.UNITS.t4={
          "w": "$CD = 17.138 - 6.928 = 10.2$ cm",
          "r": "Subtract, keeping extra decimals until the end.",
          "m": "A1"
-        },
-        {
-         "f": "[[geo auto 240 260 | poly 0,0 12,0 12,17.138 | seg 0,0 12,6.928 | part 0,0 12,6.928 12,17.138 | rt 12,0 0,0 12,17 | ang 0,0 12,0 12,6.928 30° | side 12,0 0,0 12 cm | side 12,6.928 12,0 6.93 | side 12,17.138 12,6.928 10.2 | tag 0,0 w A | tag 12,0 se B | tag 12,17.14 ne C | tag 12,6.93 e D]]",
-         "c": "CD is the difference BC − BD."
         },
         {
          "k": "Test $BC$ another way: $AC = \\dfrac{12}{\\cos 55^\\circ} = 20.92$, and $\\sqrt{12^2 + 17.14^2} = 20.92$ too."
@@ -2267,6 +2267,10 @@ window.UNITS.t4={
          "p": "The wall, ground and ladder make a triangle with a right angle, so the top angle is what is left beside $\\theta$."
         },
         {
+         "f": "[[geo auto | poly 0,0 2.425,0 2.425,4.6 | rt 2.425,0 0,0 2.425,4.6 | side 2.425,0 0,0 2.42 m | side 2.425,4.6 2.425,0 4.6 m | side 0,0 2.425,4.6 5.2 m | ang 0,0 2.425,4.6 2.425,0 62.2° | ang 2.425,4.6 2.425,0 0,0 ? | seg 2.43,0 2.43,5.2 | seg -1,0 3.4,0]]",
+         "c": "The two sharp angles of a right triangle add to $90^\\circ$."
+        },
+        {
          "w": "$90^\\circ - 62.2^\\circ$",
          "r": "The wall is at right angles to the ground, so take the ground angle from $90^\\circ$.",
          "m": "M1",
@@ -2283,10 +2287,6 @@ window.UNITS.t4={
          "w": "$27.8^\\circ$",
          "r": "Subtract.",
          "m": "A1"
-        },
-        {
-         "f": "[[geo auto | poly 0,0 2.425,0 2.425,4.6 | rt 2.425,0 0,0 2.425,4.6 | side 2.425,0 0,0 2.42 m | side 2.425,4.6 2.425,0 4.6 m | side 0,0 2.425,4.6 5.2 m | ang 0,0 2.425,4.6 2.425,0 62.2° | ang 2.425,4.6 2.425,0 0,0 27.8° | seg 2.43,0 2.43,5.2 | seg -1,0 3.4,0]]",
-         "c": ""
         },
         {
          "k": "From the top, the distance $d$ faces this angle: $5.2\\sin 27.8^\\circ \\approx 2.4$ m."
@@ -3295,6 +3295,10 @@ window.UNITS.t4={
          "p": "The flagpole is not a side of a right triangle. Find how high its top and its foot are, using the same $50$ m, then subtract."
         },
         {
+         "f": "[[geo auto 260 250 | poly 0,0 50,0 50,41.955 | seg 0,0 50,51.777 | bold 50,41.955 50,51.777 | rt 50,0 0,0 50,40 | ang 0,0 50,0 50,41.955 40° | side 50,0 0,0 50 m]]",
+         "c": "Two right triangles share the $50$ m base. The angle to the top of the flagpole is $46^\\circ$."
+        },
+        {
          "w": "Roof height $50\\tan 40^\\circ = 41.95$ m",
          "r": "In the triangle up to the roof, the height faces $40^\\circ$.",
          "m": "M1",
@@ -3331,10 +3335,6 @@ window.UNITS.t4={
          "m": "A1"
         },
         {
-         "f": "[[geo auto 260 250 | poly 0,0 50,0 50,41.955 | seg 0,0 50,51.777 | bold 50,41.955 50,51.777 | rt 50,0 0,0 50,40 | ang 0,0 50,0 50,41.955 40° | side 50,0 0,0 50 m | side 50,51.777 50,41.955 9.82 m | side 50,41.955 50,0 41.95 m]]",
-         "c": "The angle of elevation of the top of the flagpole is 46°."
-        },
-        {
          "k": "The angles differ by only $6^\\circ$, so the flagpole should be much shorter than the building: $9.82$ against $41.95$."
         }
        ],
@@ -3362,6 +3362,10 @@ window.UNITS.t4={
           "angle $A$",
           "Small triangle $ACD$"
          ]
+        },
+        {
+         "f": "[[geo auto 290 180 | poly 0,0 10,0 3.6,4.8 | seg 3.6,0 3.6,4.8 | rt 3.6,4.8 0,0 10,0 | rt 3.6,0 3.6,4.8 10,0 | side 0,0 3.6,4.8 6 | side 3.6,4.8 10,0 8 | tag 0,0 w A | tag 10,0 e B | tag 3.6,4.8 n C | tag 3.6,0 s D]]",
+         "c": "$CD$ splits off a small right triangle with hypotenuse $6$ and the same angle at $A$."
         },
         {
          "w": "$AB = 10$ and $\\tan A = \\dfrac86$, so $A = 53.13^\\circ$",
@@ -3406,10 +3410,6 @@ window.UNITS.t4={
           ]
          ],
          "y": "Enlarging a right triangle stretches the adjacent side and the hypotenuse by the same factor, so their quotient does not change."
-        },
-        {
-         "f": "[[geo auto 290 180 | poly 0,0 10,0 3.6,4.8 | seg 3.6,0 3.6,4.8 | rt 3.6,4.8 0,0 10,0 | rt 3.6,0 3.6,4.8 10,0 | side 0,0 3.6,4.8 6 | side 3.6,4.8 10,0 8 | tag 0,0 w A | tag 10,0 e B | tag 3.6,4.8 n C | tag 3.6,0 s D | name 4.3,1.9 4.8 | side 3.6,0 0,0 3.6]]",
-         "c": ""
         },
         {
          "k": "The area two ways agrees: $\\dfrac12(6)(8) = 24$ and $\\dfrac12(10)(4.8) = 24$."
@@ -3796,6 +3796,10 @@ window.UNITS.t4={
          "p": "Looking back is the reverse direction, so only the bearing from part (a) is needed."
         },
         {
+         "f": "[[geo auto | north 0,0 20 | north 20,15 6 | seg 0,0 20,15 | bear 0,0 53.13 053° | bear 20,15 233.13 ? | tag 0,0 s start | tag 20,15 nw ship]]",
+         "c": "Draw a second north line at the ship. The way back is a half turn from the way out."
+        },
+        {
          "w": "$053 + 180$",
          "r": "Add half a turn to reverse the direction.",
          "m": "M1",
@@ -3812,10 +3816,6 @@ window.UNITS.t4={
          "w": "$233^\\circ$",
          "r": "Add.",
          "m": "A1"
-        },
-        {
-         "f": "[[geo auto | north 0,0 20 | north 20,15 6 | seg 0,0 20,15 | bear 0,0 53.13 053° | bear 20,15 233.13 233° | tag 0,0 s start | tag 20,15 nw ship]]",
-         "c": ""
         },
         {
          "k": "The ship is northeast of the start, so home must be southwest, which $233^\\circ$ is."
@@ -5326,6 +5326,10 @@ window.UNITS.t4={
        "p": "Drop a height from a top corner to make a $30$-$60$-$90$ triangle with hypotenuse $8$."
       },
       {
+       "f": "[[geo auto | poly 0,0 12,0 16,6.93 4,6.93 | dash 4,6.93 4,0 | rt 4,0 4,6.93 12,0 | side 4,0 0,0 4 | side 4,0 4,6.93 ? | side 0,0 4,6.93 8 | ang 0,0 12,0 4,6.93 60°]]",
+       "c": "The height, a base part of $4$ and the side of $8$ make a $30$-$60$-$90$ triangle."
+      },
+      {
        "w": "Base of that triangle $4$, height $4\\sqrt3$",
        "r": "Halve $8$, then multiply by $\\sqrt3$.",
        "m": "M1A1",
@@ -5344,10 +5348,6 @@ window.UNITS.t4={
        "m": "A1"
       },
       {
-       "f": "[[geo auto | poly 0,0 12,0 16,6.93 4,6.93 | dash 4,6.93 4,0 | rt 4,0 4,6.93 12,0 | side 4,0 0,0 4 | side 4,0 4,6.93 4√3 | side 0,0 4,6.93 8 | ang 0,0 12,0 4,6.93 60°]]",
-       "c": ""
-      },
-      {
        "k": "$4^2 + (4\\sqrt3)^2 = 64 = 8^2$."
       }
      ],
@@ -5360,6 +5360,10 @@ window.UNITS.t4={
      "sol": [
       {
        "p": "The shorter diagonal joins the $12$ side's far end to the top corner above the near end. Its triangle uses the same height."
+      },
+      {
+       "f": "[[geo auto | poly 0,0 12,0 16,6.93 4,6.93 | bold 12,0 4,6.93 | dash 4,6.93 4,0 | rt 4,0 4,6.93 12,0 | side 12,0 4,0 8 | side 4,0 4,6.93 4√3]]",
+       "c": ""
       },
       {
        "w": "Horizontal part $12 - 4 = 8$",
@@ -5378,10 +5382,6 @@ window.UNITS.t4={
         ]
        ],
        "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
-      },
-      {
-       "f": "[[geo auto | poly 0,0 12,0 16,6.93 4,6.93 | bold 12,0 4,6.93 | dash 4,6.93 4,0 | rt 4,0 4,6.93 12,0 | side 12,0 4,0 8 | side 4,0 4,6.93 4√3]]",
-       "c": ""
       },
       {
        "k": "$4\\sqrt7 \\approx 10.6$, between the sides $8$ and $12$."
@@ -5445,6 +5445,10 @@ window.UNITS.t4={
        "p": "Which total is larger tells which way the corner has moved."
       },
       {
+       "f": "[[geo auto | poly 0,0 2.4,0 2.4,1.8 0,1.8 | dash 0,0 2.4,1.8 | rt 2.4,0 0,0 2.4,1.8 | side 2.4,0 0,0 2.4 m | side 2.4,1.8 2.4,0 1.8 m | side 0,0 2.4,1.8 d]]",
+       "c": "The frame when it is square, with diagonal d."
+      },
+      {
        "w": "$9.61 > 9$, so the angle is more than $90^\\circ$",
        "r": "Compare the longest side with the right triangle.",
        "m": "R1",
@@ -5469,10 +5473,6 @@ window.UNITS.t4={
         ]
        ],
        "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
-      },
-      {
-       "f": "[[geo auto | poly 0,0 2.4,0 2.4,1.8 0,1.8 | dash 0,0 2.4,1.8 | rt 2.4,0 0,0 2.4,1.8 | side 2.4,0 0,0 2.4 m | side 2.4,1.8 2.4,0 1.8 m | side 0,0 2.4,1.8 d = 3 m]]",
-       "c": "The frame when it is square, with diagonal d."
       },
       {
        "k": "$1.8$, $2.4$, $3$ is the $3$, $4$, $5$ triangle times $0.6$."
@@ -5547,6 +5547,10 @@ window.UNITS.t4={
        "p": "Two sides of the right triangle are known and no angle is needed for the third."
       },
       {
+       "f": "[[geo auto | poly 0,0 8,0 8,1.6 | rt 8,0 0,0 8,1.6 | side 8,0 0,0 ? | side 8,1.6 8,0 0.9 m | side 0,0 8,1.6 6 m | ang 0,0 8,1.6 8,0 8.63°]]",
+       "c": "The ramp is the hypotenuse. Not to scale."
+      },
+      {
        "w": "$\\sqrt{6^2 - 0.9^2}$",
        "r": "Set up the missing leg.",
        "m": "M1",
@@ -5563,10 +5567,6 @@ window.UNITS.t4={
        "w": "$5.93$ m",
        "r": "Work out the square root.",
        "m": "A1"
-      },
-      {
-       "f": "[[geo auto | poly 0,0 8,0 8,1.6 | rt 8,0 0,0 8,1.6 | side 8,0 0,0 5.93 m | side 8,1.6 8,0 0.9 m | side 0,0 8,1.6 6 m | ang 0,0 8,1.6 8,0 8.63°]]",
-       "c": "Not to scale"
       },
       {
        "k": "A leg is shorter than the hypotenuse, and $5.93 < 6$, only just, because the ramp is gentle."
@@ -5986,6 +5986,10 @@ window.UNITS.t4={
      "p": "The angle of depression is measured from the horizontal, outside the triangle. Move it down to the boat first."
     },
     {
+     "f": "[[geo auto | poly 0,0 64.34,0 0,30 | rt 0,0 64.34,0 0,30 | side 0,30 0,0 30 | side 64.34,0 0,0 x | ang 64.34,0 0,30 0,0 25° | tag 64.34,0 e boat]]",
+     "c": "The angle of depression equals the angle at the boat, because the horizontal lines are parallel."
+    },
+    {
      "w": "The angle at the boat is $25^\\circ$",
      "r": "Use the two horizontal lines, which are parallel.",
      "rules": [
@@ -6008,10 +6012,6 @@ window.UNITS.t4={
       ]
      ],
      "y": "Tangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness."
-    },
-    {
-     "f": "[[geo auto | poly 0,0 64.34,0 0,30 | rt 0,0 64.34,0 0,30 | side 0,30 0,0 30 | side 64.34,0 0,0 x | ang 64.34,0 0,30 0,0 25° | tag 64.34,0 e boat]]",
-     "c": ""
     },
     {
      "k": "This is about $64$ m. The angle is less than $45^\\circ$, so the distance should be more than the height."
@@ -6195,6 +6195,10 @@ window.UNITS.t4={
      "p": "Find the shadow of the space diagonal on the base. The angle is between the diagonal and this shadow."
     },
     {
+     "f": "[[geo auto | poly 0,0 5,0 5,5 | rt 5,0 0,0 5,5 | side 5,0 0,0 5 | side 5,5 5,0 5 | ang 0,0 5,0 5,5 θ]]",
+     "c": "The space diagonal, the base diagonal and the height make a right triangle."
+    },
+    {
      "w": "Base diagonal: $\\sqrt{3^2 + 4^2} = 5$",
      "r": "Use the right triangle in the base.",
      "rules": [
@@ -6222,10 +6226,6 @@ window.UNITS.t4={
       ]
      ],
      "y": "Tangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness.\nThe inverse runs the ratio backwards: it takes the ratio of the sides and gives the acute angle that has it."
-    },
-    {
-     "f": "[[geo auto | poly 0,0 5,0 5,5 | rt 5,0 0,0 5,5 | side 5,0 0,0 5 | side 5,5 5,0 5 | ang 0,0 5,0 5,5 θ]]",
-     "c": ""
     },
     {
      "k": "The upright triangle has two equal legs, and such a right triangle has angles of $45^\\circ$."
@@ -6426,6 +6426,10 @@ window.UNITS.t4={
        "p": "The diagonal cuts the rectangle into right triangles, and the diagonal is the hypotenuse."
       },
       {
+       "f": "[[geo auto | poly 0,0 16,0 16,12 | rt 16,0 0,0 16,12 | side 16,0 0,0 l | side 16,12 16,0 12 | side 0,0 16,12 20 | ang 0,0 16,0 16,12 θ]]",
+       "c": ""
+      },
+      {
        "w": "$l^2 + 12^2 = 20^2$",
        "r": "Let $l$ be the length of the screen.",
        "m": "M1",
@@ -6468,10 +6472,6 @@ window.UNITS.t4={
         ]
        ],
        "y": "The inverse runs the ratio backwards: it takes the ratio of the sides and gives the acute angle that has it."
-      },
-      {
-       "f": "[[geo auto | poly 0,0 16,0 16,12 | rt 16,0 0,0 16,12 | side 16,0 0,0 l | side 16,12 16,0 12 | side 0,0 16,12 20 | ang 0,0 16,0 16,12 θ]]",
-       "c": ""
       },
       {
        "k": "With the other ratio, $\\tan^{-1}\\left(\\tfrac{12}{16}\\right) = 36.9^\\circ$ as well."
@@ -6823,6 +6823,10 @@ window.UNITS.t4={
        "p": "At $45^\\circ$ the height and the ground distance are equal, so the wire is the hypotenuse of an isosceles right triangle."
       },
       {
+       "f": "[[geo auto | poly 0,0 15.59,0 15.59,15.59 | rt 15.59,0 0,0 15.59,15.59 | side 15.59,15.59 15.59,0 9√3 m | ang 0,0 15.59,0 15.59,15.59 45°]]",
+       "c": ""
+      },
+      {
        "w": "Length $=$ leg $\\times \\sqrt2$",
        "r": "Use the height as the leg.",
        "m": "M1",
@@ -6847,10 +6851,6 @@ window.UNITS.t4={
         ]
        ],
        "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
-      },
-      {
-       "f": "[[geo auto | poly 0,0 15.59,0 15.59,15.59 | rt 15.59,0 0,0 15.59,15.59 | side 15.59,15.59 15.59,0 9√3 m | ang 0,0 15.59,0 15.59,15.59 45°]]",
-       "c": ""
       },
       {
        "k": "$9\\sqrt6 \\approx 22.0$ m, longer than the first wire, as a lower angle needs."

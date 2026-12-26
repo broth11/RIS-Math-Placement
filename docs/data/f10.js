@@ -2061,6 +2061,10 @@ window.UNITS.f10={
        "p": "The two shorter sides meet at the right angle, so one is the base and the other the height."
       },
       {
+       "f": "[[geo auto 300 180 | poly 0,0 15,0 0,8 | rt 0,0 15,0 0,8 | side 15,0 0,0 15 cm | side 0,0 0,8 8 cm | side 0,8 15,0 17 cm]]",
+       "c": "The right angle is opposite the longest side."
+      },
+      {
        "w": "$\\dfrac12 \\times 8 \\times 15$",
        "r": "Use the legs as base and height.",
        "m": "M1",
@@ -2107,6 +2111,10 @@ window.UNITS.f10={
        "p": "The diagonal splits the screen into two right triangles."
       },
       {
+       "f": "[[geo auto 220 170 | poly 0,0 8,0 8,6 0,6 | dash 0,0 8,6 | side 8,0 0,0 32 | side 0,6 0,0 24 | name 3.2,3.2 d]]",
+       "c": ""
+      },
+      {
        "w": "$d^2 = 32^2 + 24^2 = 1600$",
        "r": "Let $d$ be the diagonal, the hypotenuse.",
        "m": "M1",
@@ -2123,10 +2131,6 @@ window.UNITS.f10={
        "w": "$d = 40$ inches",
        "r": "Take the square root.",
        "m": "A1"
-      },
-      {
-       "f": "[[geo auto 220 170 | poly 0,0 8,0 8,6 0,6 | dash 0,0 8,6 | side 8,0 0,0 32 | side 0,6 0,0 24 | name 3.2,3.2 d = 40]]",
-       "c": ""
       },
       {
        "k": "The sides $32$, $24$, $40$ are $3$, $4$, $5$ with each side taken $8$ times."
@@ -2851,6 +2855,10 @@ window.UNITS.f10={
        "p": "The path is the diagonal of the rectangle, a hypotenuse."
       },
       {
+       "f": "[[geo auto 220 170 | poly 0,0 8,0 8,6 0,6 | dash 0,0 8,6 | side 8,0 0,0 60 m | side 0,6 0,0 45 m | name 3,3.2 d]]",
+       "c": ""
+      },
+      {
        "w": "$d^2 = 60^2 + 45^2 = 5625$",
        "r": "Let $d$ be the length of the path.",
        "m": "M1",
@@ -2867,10 +2875,6 @@ window.UNITS.f10={
        "w": "$d = 75$ m",
        "r": "Take the square root.",
        "m": "A1"
-      },
-      {
-       "f": "[[geo auto 220 170 | poly 0,0 8,0 8,6 0,6 | dash 0,0 8,6 | side 8,0 0,0 60 m | side 0,6 0,0 45 m | name 3,3.2 d = 75 m]]",
-       "c": ""
       },
       {
        "k": "It is $3$, $4$, $5$ scaled by $15$."

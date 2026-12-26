@@ -16,8 +16,8 @@ What is the three-figure bearing of northwest?
 - $135^\circ$ :: That is southeast. ::: Picked the opposite side.
 - $225^\circ$ :: That is southwest. ::: Turned a quarter too little.
 ~plan Northwest is halfway between west and north.
->> $\dfrac{270 + 360}{2} = 315$ || Average the two bearings.
 >> [[geo auto | north 0,0 3 | arr 0,0 -2,2 | dash 0,0 0,-2 | bear 0,0 315 315°]]
+>> $\dfrac{270 + 360}{2} = 315$ || Average the two bearings.
 ~skip rule: bearings are a naming convention
 ~check The angle is between $270^\circ$ and $360^\circ$.
 ?? (270+360)/2==315
@@ -337,11 +337,11 @@ $x$ is acute and $\tan x = \dfrac13$.
 @@frq 11 | On-level | Inverse pairs
 (a) [2] Simplify $\sin(\arccos x)$ for $-1 \leq x \leq 1$.
 ~plan Call the inner angle a new letter.
+>> [[geo auto 180 | poly 0,0 3,0 3,4 | rt 3,0 0,0 3,4 | side 0,0 3,4 1 | side 3,0 0,0 x | side 3,4 3,0 sin u | tag 0.6,0.2 ne u]]
 >> Let $u$ be $\arccos x$, so $\cos u = x$ with $u \in [0, \pi]$ || Name it. || M1
 ~rule Ranges of inverse trigonometry | arccosine
 >> $\sin u = \sqrt{1 - x^2}$ || Sine is not negative there. || A1
 ~rule Pythagorean identity | $\sin^2 u = 1 - x^2$
->> [[geo auto 180 | poly 0,0 3,0 3,4 | rt 3,0 0,0 3,4 | side 0,0 3,4 1 | side 3,0 0,0 x | side 3,4 3,0 √(1−x²) | tag 0.6,0.2 ne u]]
 ~check Zero has arccosine $\tfrac{\pi}{2}$, whose sine is $1$.
 = $\sqrt{1 - x^2}$
 ?? simplify(sin(acos(x))-sqrt(1-x**2))==0

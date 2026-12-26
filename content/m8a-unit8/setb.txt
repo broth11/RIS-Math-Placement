@@ -20,6 +20,7 @@ A parabola has its vertex at the origin and focus $(0, -2)$. Its equation is
 - $y = -2x^2$ :: $-2$ is $p$, not $a$. ::: Used the focus height as the multiplier.
 - $y = -\dfrac12 x^2$ :: Use $\dfrac{1}{4p}$, not $\dfrac{1}{p}$. ::: Left out the $4$ in $4p$.
 ~plan The focus is $(0, p)$, so read $p$ and put it into the focus form.
+>> [[plot -8 8 -6 2 | fn -x^2/8 | pt 0,-2 e focus (0, −2)]] || The curve bends around its focus, so it opens downward and $a$ is negative.
 >> $y = \dfrac{1}{4p}x^2$ with $p = -2$ || Substitute into the standard form.
 ~rule Focus of a parabola | $4p = -8$
 ~check The point $(4, -2)$ lies on it, $4$ from the focus and $4$ under the line $y = 2$.
@@ -97,6 +98,7 @@ The graph of $y = ax^2$ passes through $(2, -12)$.
 A parabola has equation $y = \dfrac{1}{16}x^2$.
 (a) [2] Find its focus.
 ~plan Match the number under $x^2$ with $4p$, where $p$ is the height of the focus.
+>> [[plot -12 12 -2 9 | fn x^2/16 | guide 0,0 0,4 | pt 0,4 e focus (0, p) | name -0.8,1.7 p]] || The focus is on the axis of symmetry, $p$ above the vertex.
 >> $4p = 16$, so $p = 4$ || Compare with $y = \dfrac{1}{4p}x^2$. || M1
 ~rule Focus of a parabola | $\dfrac{1}{4p} = \dfrac{1}{16}$
 >> Focus $(0, 4)$ || The focus is $p$ units above the vertex. || A1
@@ -105,8 +107,8 @@ A parabola has equation $y = \dfrac{1}{16}x^2$.
 ?? R(16,4)==4
 (b) [1] Show that the point $(8, 4)$ is on the parabola, level with the focus.
 ~plan A point is on the curve if its coordinates satisfy the equation.
->> $\dfrac{1}{16}(8)^2 = 4$ || Put $x = 8$ into the equation. The result matches the height of the focus. || A1
 >> [[plot -12 12 -2 9 | fn x^2/16 | pt 0,4 nw focus | pt 8,4 e (8, 4) | guide 0,4 8,4]]
+>> $\dfrac{1}{16}(8)^2 = 4$ || Put $x = 8$ into the equation. The result matches the height of the focus. || A1
 ~skip rule: substituting a point into an equation
 ~check The point is $8$ from the focus and also $8$ above the line $y = -4$.
 = AG

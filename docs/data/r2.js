@@ -214,6 +214,10 @@ window.UNITS.r2={
          "p": "A set of points is a function unless two points share an $x$-value, so list the inputs."
         },
         {
+         "f": "[[map -4 -1 0 3 | 1 6 8 | -4>1 -1>6 0>1 3>8 | x ; y]]",
+         "c": ""
+        },
+        {
          "w": "Inputs: $-4$, $-1$, $0$, $3$",
          "r": "List the $x$-values and look for a repeat.",
          "m": "M1"
@@ -232,10 +236,6 @@ window.UNITS.r2={
          "y": "A function is something you can rely on: the same input must always give the same result."
         },
         {
-         "f": "[[map -4 -1 0 3 | 1 6 8 | -4>1 -1>6 0>1 3>8 | x ; y]]",
-         "c": ""
-        },
-        {
          "k": "Four points and four different $x$-values: no input can have two outputs."
         }
        ],
@@ -248,6 +248,10 @@ window.UNITS.r2={
        "sol": [
         {
          "p": "Look first for an $x$-value that is used by two of the points."
+        },
+        {
+         "f": "[[map 1 3 5 | -2 0 2 4 | 5>2 3>0 5>-2 1>4 | x ; y]]",
+         "c": ""
         },
         {
          "w": "The input $5$ appears twice",
@@ -266,10 +270,6 @@ window.UNITS.r2={
           ]
          ],
          "y": "A function is something you can rely on: the same input must always give the same result."
-        },
-        {
-         "f": "[[map 1 3 5 | -2 0 2 4 | 5>2 3>0 5>-2 1>4 | x ; y]]",
-         "c": ""
         },
         {
          "k": "In the map diagram, two arrows leave the $5$."
@@ -1351,6 +1351,10 @@ window.UNITS.r2={
          "p": "Read the two ends of the segment: a filled end counts and an open end does not."
         },
         {
+         "f": "[[plot -8 8 -6 6 | grid | seg -5,-3 3,5 co | guide -5,0 -5,-3 | guide 3,0 3,5 | guide 0,-3 -5,-3 | guide 0,5 3,5]]",
+         "c": "The dashed lines show the first and last values of x and y."
+        },
+        {
          "w": "$-5 \\le x < 3$",
          "r": "Look from left to right.",
          "m": "A1",
@@ -1385,10 +1389,6 @@ window.UNITS.r2={
          "w": "$[-3, 5)$",
          "r": "Use the same kinds of bracket for the outputs.",
          "m": "A1"
-        },
-        {
-         "f": "[[plot -8 8 -6 6 | grid | seg -5,-3 3,5 co | guide -5,0 -5,-3 | guide 3,0 3,5 | guide 0,-3 -5,-3 | guide 0,5 3,5]]",
-         "c": "The dashed lines show the first and last values of x and y."
         },
         {
          "k": "The segment rises, so the closed left end is also the lowest point: both square brackets go with it."
@@ -1794,6 +1794,10 @@ window.UNITS.r2={
          "p": "Two points are enough for a slope: the change in $y$ over the change in $x$."
         },
         {
+         "f": "[[plot -4 8 -2 8 | grid | line -0.5,4 | slope -2,5 6,1 | pt -2,5 sw (−2, 5) | pt 6,1 e (6, 1)]]",
+         "c": ""
+        },
+        {
          "w": "Slope $= \\dfrac{1 - 5}{6 - (-2)}$",
          "r": "Subtract in the same order on top and bottom.",
          "m": "M1",
@@ -1810,10 +1814,6 @@ window.UNITS.r2={
          "w": "Slope $= \\dfrac{-4}{8} = -\\dfrac{1}{2}$",
          "r": "Work out the top and the bottom, then reduce.",
          "m": "A1"
-        },
-        {
-         "f": "[[plot -4 8 -2 8 | grid | line -0.5,4 | slope -2,5 6,1 | pt -2,5 sw (−2, 5) | pt 6,1 e (6, 1)]]",
-         "c": ""
         },
         {
          "k": "From $(-2, 5)$, $8$ steps right at $-\\tfrac12$ each drop $4$, landing at height $1$."
@@ -1875,6 +1875,10 @@ window.UNITS.r2={
          "p": "For each line, pick two points that sit exactly on grid corners, then count rise and run."
         },
         {
+         "f": "[[plot -8 8 -6 6 | grid | line 0.667,1 | line -3,-4 | slope -3,-1 3,3 | slope -3,5 -2,2 | name 6,3.6 A | name -4.6,4.5 B]]",
+         "c": ""
+        },
+        {
          "w": "$A$ passes through $(0, 1)$ and $(3, 3)$",
          "r": "Choose two clear points on $A$.",
          "m": "M1"
@@ -1909,10 +1913,6 @@ window.UNITS.r2={
           ]
          ],
          "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
-        },
-        {
-         "f": "[[plot -8 8 -6 6 | grid | line 0.667,1 | line -3,-4 | slope -3,-1 3,3 | slope -3,5 -2,2 | name 6,3.6 A | name -4.6,4.5 B]]",
-         "c": ""
         },
         {
          "k": "$A$ goes up to the right and is gentle. $B$ goes down and is steep. The signs and sizes agree."
@@ -3079,6 +3079,10 @@ window.UNITS.r2={
          "p": "The axes meet at a right angle, so the two intercepts give the base and height of the triangle."
         },
         {
+         "f": "[[plot -2 9 -2 11 | grid | tri 0,0 6,0 0,9 | line -1.5,9 | pt 6,0 ne (6, 0) | pt 0,9 ne (0, 9)]]",
+         "c": "The line meets the axes to make a right triangle."
+        },
+        {
          "w": "$(6, 0)$ and $(0, 9)$",
          "r": "Put $y = 0$, then $x = 0$, to find the intercepts.",
          "m": "M1",
@@ -3110,10 +3114,6 @@ window.UNITS.r2={
          "y": "A triangle is half of a rectangle with the same base and height."
         },
         {
-         "f": "[[plot -2 9 -2 11 | grid | tri 0,0 6,0 0,9 | line -1.5,9 | pt 6,0 ne (6, 0) | pt 0,9 ne (0, 9)]]",
-         "c": ""
-        },
-        {
          "k": "The rectangle $6$ by $9$ has area $54$, and the triangle is half of it."
         }
        ],
@@ -3126,6 +3126,10 @@ window.UNITS.r2={
        "sol": [
         {
          "p": "Three lines make three corners. Two of the lines are upright and flat, so there is a right angle."
+        },
+        {
+         "f": "[[plot -1 10 -3 7 | grid | tri 2,-1 8,-1 2,5 | vl 2 | line 0,-1 | line -1,7 | pt 2,-1 sw (2, −1) | pt 8,-1 ne (8, −1) | pt 2,5 ne (2, 5)]]",
+         "c": ""
         },
         {
          "w": "$x = 2$ and $y = -1$ meet at $(2, -1)$",
@@ -3162,10 +3166,6 @@ window.UNITS.r2={
           ]
          ],
          "y": "A triangle is half of a rectangle with the same base and height."
-        },
-        {
-         "f": "[[plot -1 10 -3 7 | grid | tri 2,-1 8,-1 2,5 | vl 2 | line 0,-1 | line -1,7 | pt 2,-1 sw (2, −1) | pt 8,-1 ne (8, −1) | pt 2,5 ne (2, 5)]]",
-         "c": ""
         },
         {
          "k": "The sloped side runs $6$ across and $6$ down, half of a $6$ by $6$ square."
@@ -3567,6 +3567,10 @@ window.UNITS.r2={
          "p": "Subtract the coordinates of the two points in the same order."
         },
         {
+         "f": "[[plot -7 6 -7 9 | grid | line -2,-1 | slope -4,7 2,-5 | pt -4,7 w (−4, 7) | pt 2,-5 e (2, −5)]]",
+         "c": ""
+        },
+        {
          "w": "Slope $= \\dfrac{-5 - 7}{2 - (-4)}$",
          "r": "Put both points into the fraction.",
          "m": "M1",
@@ -3583,10 +3587,6 @@ window.UNITS.r2={
          "w": "Slope $= \\dfrac{-12}{6} = -2$",
          "r": "Work out the top and the bottom.",
          "m": "A1"
-        },
-        {
-         "f": "[[plot -7 6 -7 9 | grid | line -2,-1 | slope -4,7 2,-5 | pt -4,7 w (−4, 7) | pt 2,-5 e (2, −5)]]",
-         "c": ""
         },
         {
          "k": "From $(-4, 7)$, $6$ steps right at $-2$ each drop $12$, landing on $-5$."
@@ -4641,6 +4641,10 @@ window.UNITS.r2={
          "p": "The length is the hypotenuse of the right triangle made by the change across and the change up."
         },
         {
+         "f": "[[plot -5 8 -1 10 | grid | seg -3,8 5,2 cc | slope -3,8 5,2 | tag -3,8 w P | tag 5,2 e Q]]",
+         "c": "Draw the right triangle. The length of $PQ$ is its hypotenuse."
+        },
+        {
          "w": "Length $PQ = \\sqrt{(5 - (-3))^2 + (2 - 8)^2}$",
          "r": "Put the two ends in.",
          "m": "M1",
@@ -4662,10 +4666,6 @@ window.UNITS.r2={
          "w": "Length $PQ = \\sqrt{100} = 10$",
          "r": "Add, then take the square root.",
          "m": "A1"
-        },
-        {
-         "f": "[[plot -5 8 -1 10 | grid | seg -3,8 5,2 cc | slope -3,8 5,2 | tag -3,8 w P | tag 5,2 e Q]]",
-         "c": ""
         },
         {
          "k": "The legs $8$ and $6$ are twice $4$ and $3$, so the hypotenuse is twice $5$."
@@ -4847,6 +4847,10 @@ window.UNITS.r2={
          "p": "A point is on the circle exactly when it is one radius from the center, so measure that distance."
         },
         {
+         "f": "[[geo auto | circ -1,5 5 | seg -4,1 2,9 | seg -1,5 3,8 | dot -1,5 -4,1 2,9 3,8 | tag -4,1 sw A(−4, 1) | tag 2,9 ne B(2, 9) | tag 3,8 e P(3, 8) | tag -1,5 nw C(−1, 5)]]",
+         "c": ""
+        },
+        {
          "w": "Distance from the center: $\\sqrt{(3 + 1)^2 + (8 - 5)^2} = \\sqrt{16 + 9} = 5$",
          "r": "Measure from $(-1, 5)$ to $P$.",
          "m": "M1",
@@ -4873,10 +4877,6 @@ window.UNITS.r2={
          "y": "A circle is made of all the points at one fixed distance from its center."
         },
         {
-         "f": "[[geo auto | circ -1,5 5 | seg -4,1 2,9 | seg -1,5 3,8 | dot -1,5 -4,1 2,9 3,8 | tag -4,1 sw A(−4, 1) | tag 2,9 ne B(2, 9) | tag 3,8 e P(3, 8) | tag -1,5 nw C(−1, 5) | side -1,5 3,8 5]]",
-         "c": ""
-        },
-        {
          "k": "The step from the center is $4$ across and $3$ up, a $3$, $4$, $5$ triangle."
         }
        ],
@@ -4889,6 +4889,10 @@ window.UNITS.r2={
        "sol": [
         {
          "p": "With the right angle at $P$, the two sides that meet there are a base and a height."
+        },
+        {
+         "f": "[[geo auto | circ -1,5 5 | part -4,1 3,8 2,9 | rt 3,8 2,9 -4,1 | tag -4,1 sw A | tag 2,9 ne B | tag 3,8 e P]]",
+         "c": "The angle at P is a right angle, so AP and BP are the base and height."
         },
         {
          "w": "$AP = \\sqrt{(3 + 4)^2 + (8 - 1)^2} = \\sqrt{98} = 7\\sqrt{2}$",
@@ -4928,10 +4932,6 @@ window.UNITS.r2={
           ]
          ],
          "y": "A triangle is half of a rectangle with the same base and height."
-        },
-        {
-         "f": "[[geo auto | circ -1,5 5 | part -4,1 3,8 2,9 | rt 3,8 2,9 -4,1 | tag -4,1 sw A | tag 2,9 ne B | tag 3,8 e P]]",
-         "c": "The angle at P is a right angle, so AP and BP are the base and height."
         },
         {
          "k": "Pythagoras agrees: $AP^2 + PB^2 = 98 + 2 = 100$, the square of the diameter."
@@ -7659,6 +7659,10 @@ window.UNITS.r2={
      "p": "The changes in $x$ and $y$ are the legs of a right triangle, and the distance is its hypotenuse. Test that, not their sum."
     },
     {
+     "f": "[[plot -4 4 0 8 | grid | seg 1,2 -2,6 cc | guide 1,2 -2,2 | guide -2,2 -2,6 | tag 1,2 e (1, 2) | tag -2,6 w (−2, 6) | name -0.2,4.6 d | tag -0.5,2 s 3 | tag -2,4 w 4]]",
+     "c": ""
+    },
+    {
      "w": "$d = \\sqrt{(-2 - 1)^2 + (6 - 2)^2}$",
      "r": "Let $d$ be the distance. Substitute $(1, 2)$ and $(-2, 6)$.",
      "rules": [
@@ -7673,10 +7677,6 @@ window.UNITS.r2={
     {
      "w": "$= \\sqrt{9 + 16} = \\sqrt{25} = 5$",
      "r": "Square the changes, add, then take the root."
-    },
-    {
-     "f": "[[plot -4 4 0 8 | grid | seg 1,2 -2,6 cc | guide 1,2 -2,2 | guide -2,2 -2,6 | tag 1,2 e (1, 2) | tag -2,6 w (−2, 6) | name -0.2,4.6 d | tag -0.5,2 s 3 | tag -2,4 w 4]]",
-     "c": ""
     },
     {
      "k": "The legs $3$ and $4$ belong to the well-known right triangle with sides $3$, $4$ and $5$."
@@ -8688,6 +8688,10 @@ window.UNITS.r2={
        "p": "Find $M$ first. $A$ and $M$ are at the same height, so only $MB$ needs the distance formula."
       },
       {
+       "f": "[[plot -5 9 -2 7 | grid | poly -3,1 7,1 5,5 | seg 2,1 5,5 cc | tag -3,1 w A | tag 7,1 e C | tag 5,5 n B | tag 2,1 s M]]",
+       "c": "Mark $M$ halfway along $AC$, then join it to $B$."
+      },
+      {
        "w": "$M = \\left(\\dfrac{-3 + 7}{2}, \\dfrac{1 + 1}{2}\\right) = (2, 1)$",
        "r": "Take the means of the coordinates of $A$ and $C$.",
        "m": "M1",
@@ -8717,10 +8721,6 @@ window.UNITS.r2={
         ]
        ],
        "y": "The two differences are the legs of a right triangle, and the distance is its hypotenuse."
-      },
-      {
-       "f": "[[plot -5 9 -2 7 | grid | poly -3,1 7,1 5,5 | seg 2,1 5,5 cc | tag -3,1 w A | tag 7,1 e C | tag 5,5 n B | tag 2,1 s M]]",
-       "c": ""
       },
       {
        "k": "$M$ is also $5$ from $C$, so a circle with center $M$ passes through all three corners."

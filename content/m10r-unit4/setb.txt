@@ -53,11 +53,11 @@ From the top of a $30$ m cliff, the angle of depression of a boat is $25^\circ$.
 - $\dfrac{30}{\sin 25^\circ}$ :: Which side is the hypotenuse here? ::: This is the straight line from the cliff top to the boat, not the distance along the sea.
 - $30\cos 25^\circ$ :: Is the $30$ m the hypotenuse? ::: Treated the cliff as the longest side of the triangle.
 ~plan The angle of depression is measured from the horizontal, outside the triangle. Move it down to the boat first.
+>> [[geo auto | poly 0,0 64.34,0 0,30 | rt 0,0 64.34,0 0,30 | side 0,30 0,0 30 | side 64.34,0 0,0 x | ang 64.34,0 0,30 0,0 25° | tag 64.34,0 e boat]] || The angle of depression equals the angle at the boat, because the horizontal lines are parallel.
 >> The angle at the boat is $25^\circ$ || Use the two horizontal lines, which are parallel.
 ~rule Alternate angles | the line of sight crosses both horizontals
 >> $\tan 25^\circ = \dfrac{30}{x}$, so $x = \dfrac{30}{\tan 25^\circ}$ || Let $x$ be the distance. Write opposite over adjacent, then solve for $x$.
 ~rule Tangent ratio | opposite $30$, adjacent $x$
->> [[geo auto | poly 0,0 64.34,0 0,30 | rt 0,0 64.34,0 0,30 | side 0,30 0,0 30 | side 64.34,0 0,0 x | ang 64.34,0 0,30 0,0 25° | tag 64.34,0 e boat]]
 ~check This is about $64$ m. The angle is less than $45^\circ$, so the distance should be more than the height.
 ?? near(30/tan(25*pi/180),64.3)
 @@mcq 7 | Key idea
@@ -101,12 +101,12 @@ A box has a base of $3$ cm by $4$ cm and a height of $5$ cm. What angle does its
 - $90^\circ$ :: Which edge is at $90^\circ$ to the base? ::: This is the angle of a vertical edge. The space diagonal leans.
 - $59.0^\circ$ :: Which line in the base lies under the space diagonal? ::: Used the side of $3$ cm instead of the diagonal of the base.
 ~plan Find the shadow of the space diagonal on the base. The angle is between the diagonal and this shadow.
+>> [[geo auto | poly 0,0 5,0 5,5 | rt 5,0 0,0 5,5 | side 5,0 0,0 5 | side 5,5 5,0 5 | ang 0,0 5,0 5,5 θ]] || The space diagonal, the base diagonal and the height make a right triangle.
 >> Base diagonal: $\sqrt{3^2 + 4^2} = 5$ || Use the right triangle in the base.
 ~rule Pythagorean theorem | $a = 3$, $b = 4$
 >> $\tan\theta = \dfrac55 = 1$, so $\theta = 45^\circ$ || Let $\theta$ be the angle. Compare the height with the shadow.
 ~rule Tangent ratio | opposite $5$, adjacent $5$
 ~rule Inverse trigonometric ratio | $\tan^{-1} 1$
->> [[geo auto | poly 0,0 5,0 5,5 | rt 5,0 0,0 5,5 | side 5,0 0,0 5 | side 5,5 5,0 5 | ang 0,0 5,0 5,5 θ]]
 ~check The upright triangle has two equal legs, and such a right triangle has angles of $45^\circ$.
 ?? near(atan(5/sqrt(25))*180/pi,45)
 @@frq 1,2 | On-level | A support wire
@@ -132,6 +132,7 @@ A rectangular screen is $12$ cm high. Its diagonal is $20$ cm.
 
 (a) [4] Find the length of the screen, and the angle between the diagonal and the longer side.
 ~plan The diagonal cuts the rectangle into right triangles, and the diagonal is the hypotenuse.
+>> [[geo auto | poly 0,0 16,0 16,12 | rt 16,0 0,0 16,12 | side 16,0 0,0 l | side 16,12 16,0 12 | side 0,0 16,12 20 | ang 0,0 16,0 16,12 θ]]
 >> $l^2 + 12^2 = 20^2$ || Let $l$ be the length of the screen. || M1
 ~rule Pythagorean theorem | hypotenuse $20$, one leg $12$
 >> $l = \sqrt{400 - 144} = 16$ cm || Subtract, then take the root. || A1
@@ -139,7 +140,6 @@ A rectangular screen is $12$ cm high. Its diagonal is $20$ cm.
 ~rule Sine ratio | opposite $12$, hypotenuse $20$
 >> $\theta = \sin^{-1}(0.6) = 36.9^\circ$ $(36.86\ldots^\circ)$ || Use the inverse of sine. || A1
 ~rule Inverse trigonometric ratio | $k = 0.6$
->> [[geo auto | poly 0,0 16,0 16,12 | rt 16,0 0,0 16,12 | side 16,0 0,0 l | side 16,12 16,0 12 | side 0,0 16,12 20 | ang 0,0 16,0 16,12 θ]]
 ~check With the other ratio, $\tan^{-1}\left(\tfrac{12}{16}\right) = 36.9^\circ$ as well.
 = $16$ cm and $36.9^\circ$
 ?? near(asin(R(12,20))*180/pi,36.9) and 12**2+16**2==20**2
@@ -308,11 +308,11 @@ A wire $18$ m long runs from level ground to a point $9\sqrt3$ m up a vertical m
 ?? 81+243==324
 (b) [2] A second wire meets the ground at $45^\circ$ and reaches the same point. Find its length in exact form.
 ~plan At $45^\circ$ the height and the ground distance are equal, so the wire is the hypotenuse of an isosceles right triangle.
+>> [[geo auto | poly 0,0 15.59,0 15.59,15.59 | rt 15.59,0 0,0 15.59,15.59 | side 15.59,15.59 15.59,0 9√3 m | ang 0,0 15.59,0 15.59,15.59 45°]]
 >> Length $=$ leg $\times \sqrt2$ || Use the height as the leg. || M1
 ~rule 45-45-90 triangle | the leg is $9\sqrt3$
 >> $9\sqrt6$ m || Multiply the roots. || A1
 ~rule Product of roots | $\sqrt3 \cdot \sqrt2 = \sqrt6$
->> [[geo auto | poly 0,0 15.59,0 15.59,15.59 | rt 15.59,0 0,0 15.59,15.59 | side 15.59,15.59 15.59,0 9√3 m | ang 0,0 15.59,0 15.59,15.59 45°]]
 ~check $9\sqrt6 \approx 22.0$ m, longer than the first wire, as a lower angle needs.
 = $9\sqrt6$ m
 ?? (9*sqrt(3))**2*2==(9*sqrt(6))**2

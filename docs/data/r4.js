@@ -1213,6 +1213,10 @@ window.UNITS.r4={
          "p": "The monomial outside multiplies both terms in the bracket, sign included."
         },
         {
+         "f": "[[area 2x −7 | −3x | −6x² 21x]]",
+         "c": ""
+        },
+        {
          "w": "$-3x(2x) - 3x(-7)$",
          "r": "Multiply each term by $-3x$.",
          "m": "M1",
@@ -1239,10 +1243,6 @@ window.UNITS.r4={
          "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
         },
         {
-         "f": "[[area 2x −7 | −3x | −6x² 21x]]",
-         "c": ""
-        },
-        {
          "k": "Choose $x = 1$: the original is $-3$ times $-5$, which equals $-6 + 21$."
         }
        ],
@@ -1255,6 +1255,10 @@ window.UNITS.r4={
        "sol": [
         {
          "p": "Expand as four products, then tidy the two in the middle."
+        },
+        {
+         "f": "[[area x 9 | x −5 | x² 9x ; −5x −45]]",
+         "c": ""
         },
         {
          "w": "$x^2 + 9x - 5x - 45$",
@@ -1283,10 +1287,6 @@ window.UNITS.r4={
          "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
         },
         {
-         "f": "[[area x 9 | x −5 | x² 9x ; −5x −45]]",
-         "c": ""
-        },
-        {
          "k": "At $x = 5$ the product is $0$, and $25 + 20 - 45 = 0$."
         }
        ],
@@ -1309,6 +1309,10 @@ window.UNITS.r4={
        "sol": [
         {
          "p": "Both brackets have a number on $x$, so take care with each of the four products."
+        },
+        {
+         "f": "[[area 3x −4 | 5x 2 | 15x² −20x ; 6x −8]]",
+         "c": ""
         },
         {
          "w": "$15x^2 - 20x + 6x - 8$",
@@ -1337,10 +1341,6 @@ window.UNITS.r4={
          "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
         },
         {
-         "f": "[[area 3x −4 | 5x 2 | 15x² −20x ; 6x −8]]",
-         "c": ""
-        },
-        {
          "k": "The brackets become $7$ and $-1$ for $x = 1$, and the trinomial is $-7$ too."
         }
        ],
@@ -1353,6 +1353,10 @@ window.UNITS.r4={
        "sol": [
         {
          "p": "Split the binomial: let each of its terms multiply the whole trinomial."
+        },
+        {
+         "f": "[[area x² 4x −6 | 2x −1 | 2x³ 8x² −12x ; −x² −4x 6]]",
+         "c": ""
         },
         {
          "w": "$2x(x^2 + 4x - 6) = 2x^3 + 8x^2 - 12x$",
@@ -1384,10 +1388,6 @@ window.UNITS.r4={
           ]
          ],
          "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
-        },
-        {
-         "f": "[[area x² 4x −6 | 2x −1 | 2x³ 8x² −12x ; −x² −4x 6]]",
-         "c": ""
         },
         {
          "k": "At $x = 1$ the two factors multiply to $-1$, the same as adding the four coefficients."
@@ -1715,6 +1715,10 @@ window.UNITS.r4={
          "p": "A square of a difference: square each end and double the product."
         },
         {
+         "f": "[[area x −6 | x −6 | x² −6x ; −6x 36]]",
+         "c": ""
+        },
+        {
          "w": "$(a - b)^2 = a^2 - 2ab + b^2 = x^2 - 2(x)(6) + 6^2$",
          "r": "Use the pattern on $x$ and $6$.",
          "m": "M1",
@@ -1733,10 +1737,6 @@ window.UNITS.r4={
          "m": "A1"
         },
         {
-         "f": "[[area x −6 | x −6 | x² −6x ; −6x 36]]",
-         "c": ""
-        },
-        {
          "k": "At $x = 6$ both $(x - 6)^2$ and $36 - 72 + 36$ are $0$."
         }
        ],
@@ -1749,6 +1749,10 @@ window.UNITS.r4={
        "sol": [
         {
          "p": "The brackets differ only in one sign, so a short pattern applies."
+        },
+        {
+         "f": "[[area x 11 | x −11 | x² 11x ; −11x −121]]",
+         "c": ""
         },
         {
          "w": "$(a + b)(a - b) = a^2 - b^2 = x^2 - 11^2$",
@@ -1767,10 +1771,6 @@ window.UNITS.r4={
          "w": "$x^2 - 121$",
          "r": "Work out $11^2$.",
          "m": "A1"
-        },
-        {
-         "f": "[[area x 11 | x −11 | x² 11x ; −11x −121]]",
-         "c": ""
         },
         {
          "k": "At $x = 11$ the product is $0$, and $121 - 121 = 0$."
@@ -1797,6 +1797,10 @@ window.UNITS.r4={
          "p": "Square the whole first term, coefficient included, and double the product."
         },
         {
+         "f": "[[area 5x 4 | 5x 4 | 25x² 20x ; 20x 16]]",
+         "c": ""
+        },
+        {
          "w": "$(5x)^2 + 2(5x)(4) + 4^2$",
          "r": "Put $5x$ and $4$ into the pattern.",
          "m": "M1",
@@ -1813,10 +1817,6 @@ window.UNITS.r4={
          "w": "$25x^2 + 40x + 16$",
          "r": "Square the $5$ as well as the $x$.",
          "m": "A1"
-        },
-        {
-         "f": "[[area 5x 4 | 5x 4 | 25x² 20x ; 20x 16]]",
-         "c": ""
         },
         {
          "k": "With $x = 1$ this is nine squared, $81$, matching $25 + 40 + 16$."
@@ -5926,6 +5926,10 @@ window.UNITS.r4={
        "p": "Multiply each term of the first binomial by each term of the second."
       },
       {
+       "f": "[[area 4x −1 | 2x 9 | 8x² −2x ; 36x −9]]",
+       "c": ""
+      },
+      {
        "w": "$8x^2 - 2x + 36x - 9$",
        "r": "Write all four products.",
        "m": "M1",
@@ -5952,10 +5956,6 @@ window.UNITS.r4={
        "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
       },
       {
-       "f": "[[area 4x −1 | 2x 9 | 8x² −2x ; 36x −9]]",
-       "c": ""
-      },
-      {
        "k": "The factors give $11 \\times 3$ at $x = 1$, equal to $8 + 34 - 9$."
       }
      ],
@@ -5968,6 +5968,10 @@ window.UNITS.r4={
      "sol": [
       {
        "p": "Each term of $x - 3$ multiplies all of the trinomial."
+      },
+      {
+       "f": "[[area x² −2x 5 | x −3 | x³ −2x² 5x ; −3x² 6x −15]]",
+       "c": ""
       },
       {
        "w": "$x^3 - 2x^2 + 5x$",
@@ -6001,10 +6005,6 @@ window.UNITS.r4={
        "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
       },
       {
-       "f": "[[area x² −2x 5 | x −3 | x³ −2x² 5x ; −3x² 6x −15]]",
-       "c": ""
-      },
-      {
        "k": "For $x = 1$ the product is $-2$ times $4$, which the cubic also gives."
       }
      ],
@@ -6033,6 +6033,10 @@ window.UNITS.r4={
        "p": "A squared difference: square each end and double the product, keeping the minus."
       },
       {
+       "f": "[[area 3x −8 | 3x −8 | 9x² −24x ; −24x 64]]",
+       "c": ""
+      },
+      {
        "w": "$(3x)^2 - 2(3x)(8) + 8^2$",
        "r": "Put $3x$ and $8$ into the pattern.",
        "m": "M1",
@@ -6049,10 +6053,6 @@ window.UNITS.r4={
        "w": "$9x^2 - 48x + 64$",
        "r": "Work out each term.",
        "m": "A1"
-      },
-      {
-       "f": "[[area 3x −8 | 3x −8 | 9x² −24x ; −24x 64]]",
-       "c": ""
       },
       {
        "k": "At $x = 3$ the bracket equals $1$, and so does $81 - 144 + 64$."
@@ -6588,6 +6588,10 @@ window.UNITS.r4={
        "p": "Every side of the sheet loses a square at both ends."
       },
       {
+       "f": "[[solid box 7 5 2 | w 2x + 10 | d x + 8 | h x]]",
+       "c": "After folding, each side of the sheet is shorter by two corner squares."
+      },
+      {
        "w": "Length: $4x + 10 - 2x = 2x + 10$",
        "r": "Remove $x$ cm from both ends.",
        "m": "A1"
@@ -6596,10 +6600,6 @@ window.UNITS.r4={
        "w": "Width: $3x + 8 - 2x = x + 8$",
        "r": "Do the same with the other side.",
        "m": "A1"
-      },
-      {
-       "f": "[[solid box 7 5 2 | w 2x + 10 | d x + 8 | h x]]",
-       "c": "The open box after folding."
       },
       {
        "k": "At $x = 1$ the sheet is $14$ by $11$ and the base $12$ by $9$."

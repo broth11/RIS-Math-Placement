@@ -258,6 +258,7 @@ The function $g(x) = \sqrt{10 + 3x - x^2}$ gives real values only when the expre
 ~plan A square root needs a number that is not negative underneath. That is a quadratic inequality.
 >> $10 + 3x - x^2 \ge 0$ || The number under the root cannot be negative. || M1
 ~rule Even root domain | the radicand is $10 + 3x - x^2$
+>> [[plot -4 7 -8 14 | fn 10+3x-x^2 | under 10+3x-x^2 ; -2 5 | pt -2,0 nw −2 | pt 5,0 ne 5]] || The expression under the root is not negative between −2 and 5.
 >> $x^2 - 3x - 10 \le 0$ || Multiply every term by $-1$ and reverse the inequality.
 ~rule Multiplying by a negative number | the sign turns round
 >> $(x - 5)(x + 2) \le 0$ || The numbers $-5$ and $2$ have product $-10$ and sum $-3$. || A1
@@ -266,7 +267,6 @@ The function $g(x) = \sqrt{10 + 3x - x^2}$ gives real values only when the expre
 >> $-2 \le x \le 5$ || The parabola opens upward, so it is on or below the axis between the roots. || A1
 ~rule Sign of a quadratic | $a = 1$, roots $-2$ and $5$
 !> Interval notation, $[-2, 5]$, is also accepted.
->> [[plot -4 7 -8 14 | fn 10+3x-x^2 | under 10+3x-x^2 ; -2 5 | pt -2,0 nw −2 | pt 5,0 ne 5]] || The expression under the root is not negative between −2 and 5.
 ~check At $x = 0$ the number under the root is $10$, but at $x = 6$ it is $-8$.
 = $-2 \le x \le 5$
 ?? solveset(10+3*x-x**2>=0,x,S.Reals)==Interval(-2,5)

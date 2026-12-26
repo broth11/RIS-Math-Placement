@@ -7029,6 +7029,10 @@ window.UNITS.r5={
        "p": "Push the four pieces of grass together. They make one rectangle that is $x$ shorter in each direction."
       },
       {
+       "f": "[[geo auto 240 170 | poly 0,0 27,0 27,17 0,17 | side 27,0 0,0 30 − x | side 27,17 27,0 20 − x | name 13.5,8.5 grass]]",
+       "c": ""
+      },
+      {
        "w": "$(30 - x)(20 - x) = 480$",
        "r": "Multiply the length and width of the grass.",
        "m": "M1",
@@ -7045,10 +7049,6 @@ window.UNITS.r5={
        "w": "$600 - 50x + x^2 = 480$, so $x^2 - 50x + 120 = 0$",
        "r": "Expand, then subtract $480$ from both sides.",
        "m": "A1"
-      },
-      {
-       "f": "[[geo auto 240 170 | poly 0,0 27,0 27,17 0,17 | side 27,0 0,0 30 − x | side 27,17 27,0 20 − x | name 13.5,8.5 grass]]",
-       "c": ""
       },
       {
        "k": "With $x = 0$ the left side is $120$, the area that the paths must take from $600$."
@@ -7300,6 +7300,10 @@ window.UNITS.r5={
        "p": "The legs meet at a right angle, so one is the base and the other the height. Write both with $x$."
       },
       {
+       "f": "[[geo auto 230 140 | poly 0,0 14,0 0,6 | rt 0,0 14,0 0,6 | side 0,0 0,6 x | side 14,0 0,0 20 − x]]",
+       "c": ""
+      },
+      {
        "w": "The other leg is $20 - x$",
        "r": "Take $x$ from the sum of the legs.",
        "m": "M1"
@@ -7329,10 +7333,6 @@ window.UNITS.r5={
         ]
        ],
        "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
-      },
-      {
-       "f": "[[geo auto 230 140 | poly 0,0 14,0 0,6 | rt 0,0 14,0 0,6 | side 0,0 0,6 x | side 14,0 0,0 20 − x]]",
-       "c": ""
       },
       {
        "k": "For $x = 2$ the legs are $2$ and $18$, with area $18$, and $20 - 2 = 18$."

@@ -120,6 +120,7 @@ Two neighbouring angles of a parallelogram are $k^\circ$ and $(k + 40)^\circ$.
 
 (a) [2] Find $k$.
 ~plan Neighbours add to $180$.
+>> [[geo auto 300 170 | poly 0,0 5,0 5.91,2.5 0.91,2.5 | ang 0,0 5,0 0.91,2.5 k° | ang 5,0 5.91,2.5 0,0 (k + 40)°]] || The two angles share a side.
 >> $k + k + 40 = 180$ || Set up the equation. || M1
 >> $k = 70$ || Solve $2k = 140$. || A1
 ~rule Supplementary angles | neighbours in a parallelogram
@@ -128,6 +129,7 @@ Two neighbouring angles of a parallelogram are $k^\circ$ and $(k + 40)^\circ$.
 ?? 70+70+40==180
 (b) [2] List all four angles.
 ~plan Opposite angles are equal.
+>> [[geo auto 300 170 | poly 0,0 5,0 5.91,2.5 0.91,2.5 | ang 0,0 5,0 0.91,2.5 70° | ang 5,0 5.91,2.5 0,0 110° | ang 5.91,2.5 0.91,2.5 5,0 70° | ang 0.91,2.5 0,0 5.91,2.5 110°]] || Equal angles are at opposite corners.
 >> $70^\circ$ and $110^\circ$ || Use the neighbour pair. || M1
 >> $70^\circ, 110^\circ, 70^\circ, 110^\circ$ || Repeat for the opposite corners. || A1
 ~rule Quadrilateral names | a parallelogram has equal opposite angles

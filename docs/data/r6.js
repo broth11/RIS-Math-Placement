@@ -3004,6 +3004,10 @@ window.UNITS.r6={
          "p": "The zeros split the line into regions where the sign stays the same."
         },
         {
+         "f": "[[plot -6 6 -6 7 | grid | 1,-2,-3 | under x^2-2x-3 ; -1 3]]",
+         "c": "The shaded part shows where the graph is below the x-axis."
+        },
+        {
          "w": "$f(x) < 0$: $\\; -1 < x < 3$",
          "r": "Pick the part below the axis.",
          "m": "A1"
@@ -3020,10 +3024,6 @@ window.UNITS.r6={
           ]
          ],
          "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
-        },
-        {
-         "f": "[[plot -6 6 -6 7 | grid | 1,-2,-3 | under x^2-2x-3 ; -1 3]]",
-         "c": "The shaded part shows where the graph is below the x-axis."
         },
         {
          "k": "A test value inside, $x = 0$, gives $-3$, and one outside, $x = 4$, gives $5$."
@@ -3113,6 +3113,10 @@ window.UNITS.r6={
          "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
+         "f": "[[plot -4 6 -4 11 | fn -x^2+2x+8 | under -x^2+2x+8 ; -2 4 | pt -2,0 nw (−2, 0) | pt 4,0 ne (4, 0)]]",
+         "c": "The graph crosses the axis at the zeros, so the sign can only change there."
+        },
+        {
          "w": "The graph opens downward",
          "r": "Note that the part above the axis is between the zeros.",
          "m": "M1",
@@ -3129,10 +3133,6 @@ window.UNITS.r6={
          "w": "$-2 \\le x \\le 4$",
          "r": "Include the ends, because of $\\ge$.",
          "m": "A1"
-        },
-        {
-         "f": "[[plot -4 6 -4 11 | fn -x^2+2x+8 | under -x^2+2x+8 ; -2 4 | pt -2,0 nw (−2, 0) | pt 4,0 ne (4, 0)]]",
-         "c": ""
         },
         {
          "k": "One test point inside, $x = 1$, gives $9$; one outside, $x = 5$, gives $-7$."
@@ -5448,6 +5448,10 @@ window.UNITS.r6={
        "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
       },
       {
+       "f": "[[plot -8 6 -28 12 | fn x^2+2x-24 | under x^2+2x-24 ; -6 4 | pt -6,0 ne (−6, 0) | pt 4,0 nw (4, 0)]]",
+       "c": "The graph crosses the axis at the zeros, so the sign can only change there."
+      },
+      {
        "w": "The graph opens upward",
        "r": "Note that it is below the axis between the zeros.",
        "m": "M1",
@@ -5464,10 +5468,6 @@ window.UNITS.r6={
        "w": "$-6 \\le x \\le 4$",
        "r": "Include the zeros.",
        "m": "A1"
-      },
-      {
-       "f": "[[plot -8 6 -28 12 | fn x^2+2x-24 | under x^2+2x-24 ; -6 4 | pt -6,0 ne (−6, 0) | pt 4,0 nw (4, 0)]]",
-       "c": ""
       },
       {
        "k": "Inside the interval $f(0)$ is negative, and outside it $f(5) = 11$ is positive."
