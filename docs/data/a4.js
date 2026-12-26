@@ -117,6 +117,10 @@ window.UNITS.a4={
        "p": "Test both directions, vertical lines first and then horizontal lines."
       },
       {
+       "f": "[[plot -4 4 -5 6 | fn x^2-4 | vd 1 | dots 1,-3 -2,0 2,0]]",
+       "c": "The dashed vertical line meets the graph once. The $x$-axis, a horizontal line, meets it twice."
+      },
+      {
        "w": "Every vertical line meets the graph once",
        "r": "Slide a vertical line across the picture.",
        "rules": [
@@ -251,6 +255,10 @@ window.UNITS.a4={
       {
        "w": "$f(-1) = f(1)$ for $x^2 - 3$ and $f(0) = f(2)$ for $|x - 1|$",
        "r": "Find a repeated output in the others."
+      },
+      {
+       "f": "[[plot -3 3 -9 9 | fn x^3 | ha 4 | dots 1.587,4 | step 1 3]]",
+       "c": "Every horizontal line meets $y = x^3$ once."
       },
       {
        "k": "Solving $y = x^3 + 2$ gives exactly one value, $x = \\sqrt[3]{y - 2}$, for every $y$."
@@ -463,6 +471,10 @@ window.UNITS.a4={
          "p": "Work out the two values asked for and compare them."
         },
         {
+         "f": "[[plot -3 3 -4 4 | fn x^3-3x | ha -2 | dots -2,-2 1,-2]]",
+         "c": "The horizontal line $y = -2$ meets the graph twice."
+        },
+        {
          "w": "$f(-2) = -8 + 6 = -2$ and $f(1) = 1 - 3 = -2$",
          "r": "Substitute both inputs.",
          "m": "M1",
@@ -501,6 +513,10 @@ window.UNITS.a4={
        "sol": [
         {
          "p": "Keep the piece through the origin that runs only one way."
+        },
+        {
+         "f": "[[plot -3 3 -4 4 | fd x^3-3x | fn x^3-3x ; -1 1 | dots -1,2 1,-2]]",
+         "c": "The solid piece only falls."
         },
         {
          "w": "$f$ decreases from $x = -1$ to $x = 1$",
@@ -626,6 +642,10 @@ window.UNITS.a4={
        "p": "Rewrite the composite with brackets and start at the innermost one."
       },
       {
+       "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 4 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 f | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]]",
+       "c": "$g$ is inside, so it works first."
+      },
+      {
        "w": "$(f \\circ g)(4) = f(g(4))$",
        "r": "Rewrite the circle notation.",
        "rules": [
@@ -682,6 +702,10 @@ window.UNITS.a4={
        "p": "The function $f$ is inside, so its whole output goes wherever $g$ has an $x$."
       },
       {
+       "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 f | poly 3.5,0 6.3,0 6.3,1.2 3.5,1.2 | name 4.9,0.6 x + 4 | arr 6.4,0.6 8.1,0.6 | name 7.25,1.25 g | part 8.2,0 9.8,0 9.8,1.2 8.2,1.2 | name 9,0.6 ?]]",
+       "c": "Everything that $f$ gives goes into $g$."
+      },
+      {
        "w": "$g(f(x)) = g(x + 4)$",
        "r": "Replace $f(x)$ by its rule.",
        "rules": [
@@ -736,6 +760,10 @@ window.UNITS.a4={
      "sol": [
       {
        "p": "Find the inside value in the $f$ row, then use it as the input in the $g$ row."
+      },
+      {
+       "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 2 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 f | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 g | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]]",
+       "c": "The output of $f$ is the input of $g$."
       },
       {
        "w": "$f(2) = 5$",
@@ -802,6 +830,10 @@ window.UNITS.a4={
        "p": "Think of the order of the calculation: what is done to $x$ first, and what is done last?"
       },
       {
+       "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 6.72,0 6.72,1.2 3.5,1.2 | name 5.11,0.6 2x + 7 | arr 6.82,0.6 8.52,0.6 | name 7.67,1.25 f | part 8.62,0 13.1,0 13.1,1.2 8.62,1.2 | name 10.86,0.6 √(2x + 7)]]",
+       "c": "Name what is done first and what is done last."
+      },
+      {
        "w": "First $2x + 7$, last the square root",
        "r": "List the operations in order.",
        "rules": [
@@ -837,6 +869,10 @@ window.UNITS.a4={
        "sol": [
         {
          "p": "Work from the inside: $g$ first, then $f$."
+        },
+        {
+         "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 3 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 f | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]]",
+         "c": "Work from the inside out."
         },
         {
          "w": "$g(3) = 9 + 1 = 10$",
@@ -1087,6 +1123,10 @@ window.UNITS.a4={
          "y": "The domain is read along the horizontal axis and the range along the vertical one."
         },
         {
+         "f": "[[nl -5 5 1 | [-3,1) U (1,oo)]]",
+         "c": "Everything from $-3$ on, except $1$."
+        },
+        {
          "k": "$x = -3$ is allowed, giving $-\\tfrac12$, but $x = 1$ makes the bottom $0$."
         }
        ],
@@ -1186,6 +1226,10 @@ window.UNITS.a4={
        "p": "An inverse runs the function backward, so swap the input and the output."
       },
       {
+       "f": "[[plot -1 9 -1 9 | grid | dash 1,0 | pt 2,7 n (2, 7) | pt 7,2 e (7, 2)]]",
+       "c": "The points are mirror images in the line $y = x$."
+      },
+      {
        "w": "$(2, 7)$ is on $f$, so $(7, 2)$ is on $f^{-1}$",
        "r": "Swap the two coordinates.",
        "rules": [
@@ -1236,6 +1280,10 @@ window.UNITS.a4={
      "sol": [
       {
        "p": "Swap $x$ and $y$, then make $y$ the subject."
+      },
+      {
+       "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.76,0.6 | name 2.73,1.25 × 3 | poly 3.86,0 5.46,0 5.46,1.2 3.86,1.2 | name 4.66,0.6 3x | arr 5.56,0.6 7.62,0.6 | name 6.59,1.25 + 6 | part 7.72,0 10.94,0 10.94,1.2 7.72,1.2 | name 9.33,0.6 3x + 6]]",
+       "c": "To go back, undo the last operation first."
       },
       {
        "w": "$x = 3y + 6$",
@@ -1713,6 +1761,10 @@ window.UNITS.a4={
          "y": "The inverse runs backwards, so the old outputs are the new inputs."
         },
         {
+         "f": "[[plot -8 14 -8 12 | fn (2*x+1)/(x-3) ; -8 2.3 | fn (2*x+1)/(x-3) ; 3.7 14 | vd 3 | ha 2 | step 2 2]]",
+         "c": "The graph of $f$ never reaches the height $2$."
+        },
+        {
          "k": "Solving $f(x) = 2$ gives $2x + 1 = 2x - 6$, which is impossible."
         }
        ],
@@ -1780,6 +1832,10 @@ window.UNITS.a4={
         ]
        ],
        "y": "Losing the fraction $r$ leaves $1 - r$ of the amount after each period."
+      },
+      {
+       "f": "[[plot -4 6 -1 5 | fn 0.7^x | pt 0,1 ne (0, 1) | tag 4,3 s b = 0.7]]",
+       "c": "The graph of $y = 0.7^x$ falls from left to right."
       },
       {
        "k": "From $x = 0$ to $x = 1$ the value drops from $4$ to $2.8$."
@@ -1956,6 +2012,10 @@ window.UNITS.a4={
         ]
        ],
        "y": "$\\dfrac{a^3}{a^3}$ is $1$, and the quotient rule writes it as $a^{3-3} = a^0$."
+      },
+      {
+       "f": "[[plot -6 7 -2 18 | fn 5*1.2^x | pt 0,5 nw (0, 5) | step 2 2]]",
+       "c": ""
       },
       {
        "k": "At $x = 1$ the value is $6$, which is $5$ grown by $20\\%$."
@@ -2531,6 +2591,10 @@ window.UNITS.a4={
        "p": "The unknown is in an exponent of $e$, so the natural logarithm brings it down."
       },
       {
+       "f": "[[plot -2 32 -0.4 3.6 | fn e^(0.04*x) ; 0 32 | guide 17.33,0 17.33,2 | guide 0,2 17.33,2 | pt 17.33,2 nw (?, 2) | step 5 1 | xl t]]",
+       "c": "Look for the time when the height is $2$."
+      },
+      {
        "w": "$0.04t = \\ln 2$",
        "r": "Take the natural logarithm of both sides.",
        "rules": [
@@ -3046,6 +3110,10 @@ window.UNITS.a4={
        "p": "The amount changes only at year ends, so choose the first year end past $7.2$."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 5 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 6 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 7 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 8 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 9 | seg 12,-0.15 12,0.15 | name 12,-0.65 10 | arr 5.28,0.75 7.2,0.75 | name 6.24,1.25 wait | dot 5.28,0]]",
+       "c": "At $7$ years the goal is not reached yet."
+      },
+      {
        "w": "$7 < 7.2 < 8$",
        "r": "Place the value between two year ends."
       },
@@ -3390,6 +3458,10 @@ window.UNITS.a4={
        "r": "Add $5$ to both sides."
       },
       {
+       "f": "[[plot -1 14 -4 5 | fn ln(x-5)/ln(2) ; 5.05 14 | vd 5]]",
+       "c": "The graph exists only to the right of $x = 5$."
+      },
+      {
        "k": "$x = 6$ gives $\\log_2 1 = 0$, while $x = 5$ would need $\\log_2 0$."
       }
      ],
@@ -3444,6 +3516,10 @@ window.UNITS.a4={
       {
        "w": "$x = -4$",
        "r": "Subtract $4$ from both sides."
+      },
+      {
+       "f": "[[plot -6 6 -4 5 | fn ln(x+4)+1 ; -3.99 6 | vd -4]]",
+       "c": ""
       },
       {
        "k": "At $x = -3.999$ the value is very negative, about $-5.9$."
@@ -3556,6 +3632,10 @@ window.UNITS.a4={
         ]
        ],
        "y": "A logarithm is the exponent that the base needs to make $c$."
+      },
+      {
+       "f": "[[plot -1 14 -5 3 | fn ln(x)/ln(3)-2 ; 0.03 14 | pt 9,0 nw (9, 0)]]",
+       "c": ""
       },
       {
        "k": "The height at $x = 9$ really is zero."
@@ -4145,6 +4225,10 @@ window.UNITS.a4={
        "p": "Each logarithm needs a positive input, so test the roots."
       },
       {
+       "f": "[[plot -7 9 -4 8 | fn (ln(x-3)+ln(x+3))/ln(2) ; 3.01 9 | vd 3 | ha 4 | pt 5,4 se (5, 4)]]",
+       "c": "The left side exists only for $x > 3$."
+      },
+      {
        "w": "$x = -5$: $x - 3 = -8 < 0$",
        "r": "Test the first root in the inputs.",
        "rules": [
@@ -4459,6 +4543,10 @@ window.UNITS.a4={
           ]
          ],
          "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
+        },
+        {
+         "f": "[[plot -3 3 -60 60 | fn 9^x-4*3^x-45 ; -3 2.5 | pt 2,0 nw (2, 0) | tag -1.6,-20 n u = 3ˣ | step 1 20]]",
+         "c": "The graph of $y = 9^x - 4 \\cdot 3^x - 45$ crosses the $x$-axis once."
         },
         {
          "k": "Back in the original equation, the three terms cancel to nothing."
@@ -4864,6 +4952,10 @@ window.UNITS.a4={
          "m": "A1"
         },
         {
+         "f": "[[plot -1 3.5 -3 24 | fn 3^x | fd 7^(x-1) | pt 2.297,12.47 nw (2.30, 12.5) | step 1 4]]",
+         "c": "$y = 3^x$ is solid and $y = 7^{x - 1}$ is dashed."
+        },
+        {
          "k": "Both $3^{2.297}$ and $7^{1.297}$ are about $12.5$."
         }
        ],
@@ -5090,6 +5182,10 @@ window.UNITS.a4={
        "p": "Compare the base with $1$."
       },
       {
+       "f": "[[geo auto 320 100 | poly 0,0 9,0 9,1.2 0,1.2 | name 4.5,0.6 400 | name -1.79,0.6 one year | poly 0,-1.75 9,-1.75 9,-0.55 0,-0.55 | name 4.5,-1.15 400 | part 9,-1.75 9.9,-1.75 9.9,-0.55 9,-0.55 | tag 9.9,-1.15 e 8% more | name -1.79,-1.15 next year]]",
+       "c": "Each year has all of the last one and $8\\%$ more."
+      },
+      {
        "w": "$1.08 = 1 + 0.08$",
        "r": "Split the factor into start and growth.",
        "rules": [
@@ -5156,6 +5252,10 @@ window.UNITS.a4={
       {
        "w": "$T \\to 22$",
        "r": "The constant is left."
+      },
+      {
+       "f": "[[plot -4 84 -8 100 | fn 22+70*e^(-0.05*x) ; 0 84 | ha 22 | step 20 20 | xl t | yl T]]",
+       "c": "The curve levels off at the dashed line."
       },
       {
        "k": "After $200$ minutes the model gives about $22.003$."
@@ -5250,6 +5350,10 @@ window.UNITS.a4={
        "p": "Half price means the factor equals one half."
       },
       {
+       "f": "[[plot -0.6 9 -80 1000 | fn 900*0.75^x ; 0 9 | guide 2.409,0 2.409,450 | guide 0,450 2.409,450 | pt 2.409,450 ne (?, 450) | step 2 150 | xl t (years) | yl value (dollars)]]",
+       "c": "Half of $900$ is $450$."
+      },
+      {
        "w": "$0.75^t = 0.5$",
        "r": "Divide both sides by $900$.",
        "rules": [
@@ -5320,6 +5424,10 @@ window.UNITS.a4={
        "sol": [
         {
          "p": "Divide first, then use a logarithm."
+        },
+        {
+         "f": "[[plot -0.6 8 -500 7000 | fn 250*1.6^x ; 0 7.1 | guide 6.374,0 6.374,5000 | guide 0,5000 6.374,5000 | pt 6.374,5000 nw (?, 5000) | step 2 1000 | xl t (hours) | yl N (cells)]]",
+         "c": "Go across from $5000$ to the curve, then down."
         },
         {
          "w": "$1.6^t = 20$",
@@ -5441,6 +5549,10 @@ window.UNITS.a4={
          "p": "Isolate the power, then take a logarithm."
         },
         {
+         "f": "[[plot 0 40 0 100 | fn 24+66*e^(-0.08x) | ha 24 | guide 0,40 17.71,40 | guide 17.71,0 17.71,40 | pt 17.71,40 ne (?, 40) | xl t | yl T | step 5 20]]",
+         "c": "Go across from $40$ to the curve, then down."
+        },
+        {
          "w": "$66e^{-0.08t} = 16$, so $e^{-0.08t} = \\dfrac{8}{33}$",
          "r": "Subtract $24$ and divide.",
          "m": "M1"
@@ -5526,6 +5638,10 @@ window.UNITS.a4={
        "sol": [
         {
          "p": "Isolate the exponential term before taking a logarithm."
+        },
+        {
+         "f": "[[plot 0 20 0 1000 | fn 900/(1+8*e^(-0.4x)) | ha 900 | guide 0,600 6.931,600 | guide 6.931,0 6.931,600 | pt 6.931,600 se (?, 600) | xl t | yl U | step 4 200]]",
+         "c": "Go across from $600$ to the curve, then down."
         },
         {
          "w": "$1 + 8e^{-0.4t} = 1.5$",
@@ -5677,6 +5793,10 @@ window.UNITS.a4={
      "p": "Work from the inside function outward."
     },
     {
+     "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 2 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 f | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]]",
+     "c": "$g$ is inside, so it works first."
+    },
+    {
      "w": "$g(2) = 3(2) - 4 = 2$",
      "r": "Apply the inside function first.",
      "rules": [
@@ -5735,6 +5855,10 @@ window.UNITS.a4={
    "sol": [
     {
      "p": "An inverse function undoes $f$."
+    },
+    {
+     "f": "[[plot -4 9 -4 9 | grid | dash 1,0 | pt 7,-2 e (7, −2) | pt -2,7 n (−2, 7)]]",
+     "c": "The points are mirror images in the line $y = x$."
     },
     {
      "w": "$f(7) = -2$, so $f^{-1}(-2) = 7$",
@@ -5975,6 +6099,10 @@ window.UNITS.a4={
       ]
      ],
      "y": "It is the reflection of an exponential graph in the line $y = x$."
+    },
+    {
+     "f": "[[plot -1 12 -3 3 | fn ln(2*x-8)/ln(5) ; 4.005 12 | vd 4]]",
+     "c": ""
     },
     {
      "k": "Just above $4$, at $x = 4.0001$, the value is very negative."
@@ -6526,6 +6654,10 @@ window.UNITS.a4={
        "p": "Isolate the power, then match bases."
       },
       {
+       "f": "[[plot -5 4 -1 28 | fn 3*2^x+2 | ha 2 | guide 0,26 3,26 | guide 3,0 3,26 | pt 3,26 nw (?, 26) | step 1 4]]",
+       "c": "Go across from $26$ to the curve, then down."
+      },
+      {
        "w": "$3 \\cdot 2^x + 2 = 26$, so $2^x = 8$",
        "r": "Subtract $2$ and divide by $3$.",
        "m": "M1"
@@ -6602,6 +6734,10 @@ window.UNITS.a4={
      "sol": [
       {
        "p": "The unknown is in the exponent, so take a natural logarithm."
+      },
+      {
+       "f": "[[plot -0.8 11 -500 8000 | fn 5000*e^(0.036*x) ; 0 11 | guide 7.288,0 7.288,6500 | guide 0,6500 7.288,6500 | pt 7.288,6500 nw (?, 6500) | step 2 1000 | xl years t | yl value (dollars)]]",
+       "c": ""
       },
       {
        "w": "$5000e^{0.036t} = 6500$, so $e^{0.036t} = 1.3$",
@@ -7143,6 +7279,10 @@ window.UNITS.a4={
      "sol": [
       {
        "p": "The unknown is in the exponent, so use logarithms."
+      },
+      {
+       "f": "[[plot 0 12 0 260 | fn 240*0.82^x | guide 0,50 7.904,50 | guide 7.904,0 7.904,50 | pt 7.904,50 ne (?, 50) | xl t | yl A | step 2 40]]",
+       "c": "After this time the curve is below $50$."
       },
       {
        "w": "$240(0.82)^t = 50$, so $0.82^t = \\dfrac{5}{24}$",
@@ -7716,6 +7856,10 @@ window.UNITS.a4={
      "r": "Require a number that is not negative under the root."
     },
     {
+     "f": "[[plot -1 20 -2 5 | fn sqrt(x-9) ; 9 20 | pt 9,0 nw (9, 0) | step 3 1]]",
+     "c": "The graph of $y = \\sqrt{x - 9}$ starts at $x = 9$."
+    },
+    {
      "k": "$x = 8$ gives $\\sqrt{-1}$, which is not real."
     }
    ],
@@ -7890,6 +8034,10 @@ window.UNITS.a4={
     {
      "w": "The values approach $e \\approx 2.718$",
      "r": "Compare with the constant."
+    },
+    {
+     "f": "[[plot -1 21 -0.4 3.4 | fn (1+1/x)^x ; 0.3 21 | ha 2.71828 | tag 3,2.75 n e | step 5 1 | xl n]]",
+     "c": "The values climb towards the dashed line."
     },
     {
      "k": "At $n = 10^6$ the value is $2.71828$."
@@ -8194,6 +8342,10 @@ window.UNITS.a4={
     {
      "w": "$C(t) \\to 15$",
      "r": "The constant remains."
+    },
+    {
+     "f": "[[plot -1 22 -6 82 | fn 15+60*e^(-0.2*x) ; 0 22 | ha 15 | step 5 15 | xl t | yl C]]",
+     "c": "The curve levels off at the dashed line."
     },
     {
      "k": "After $30$ time units the reading is almost $15$."
@@ -9088,6 +9240,10 @@ window.UNITS.a4={
         ]
        ],
        "y": "No power of a positive base is zero or negative."
+      },
+      {
+       "f": "[[plot -4 9 -3 5 | fn ln(x)/ln(2) ; 0.13 9 | fd ln(3*x+10)/ln(4) ; -3.3 9 | pt 5,2.322 se x = 5]]",
+       "c": "The graphs of the two sides meet once."
       },
       {
        "k": "Both logarithms have the same value, about $2.32$."

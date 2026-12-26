@@ -91,6 +91,7 @@ A table has $x = 0, 2, 4, 6$ and constant second differences of $8$. What is the
 - $2$ :: Dividing by the step once is not enough. Use $h^2 = 4$. ::: Divided by the step only once.
 - $8$ :: This is the second difference itself. ::: Took the second difference to be the coefficient.
 ~plan The rule for second differences depends on the step in $x$. Here the step is $2$, not $1$.
+>> [[geo auto 320 130 | name 0,2 0 | name 3,2 4 | name 6,2 16 | name 9,2 36 | name 1.5,1 4 | name 4.5,1 12 | name 7.5,1 20 | name 3,0 8 | name 6,0 8 | tag -1.2,2 w x² | seg 0.3,1.75 1.2,1.25 | seg 2.7,1.75 1.8,1.25 | seg 3.3,1.75 4.2,1.25 | seg 5.7,1.75 4.8,1.25 | seg 6.3,1.75 7.2,1.25 | seg 8.7,1.75 7.8,1.25 | seg 1.8,0.75 2.7,0.25 | seg 4.2,0.75 3.3,0.25 | seg 4.8,0.75 5.7,0.25 | seg 7.2,0.75 6.3,0.25]] || Differences of $x^2$ when $x$ goes up in steps of $2$.
 >> $x^2$ at $0, 2, 4, 6$ gives $0, 4, 16, 36$ || See what $y = x^2$ does with a step of $2$.
 >> First differences $4, 12, 20$, second differences $8, 8$ || So a number $1$ in front of $x^2$ gives a second difference of $8$.
 ~rule Second differences | the step is $2$, so the value is $4$ times as large
@@ -117,6 +118,7 @@ Which is always true for a complex number $z = a + bi$ with $a$ and $b$ real?
 - $z + \overline{z} = 0$ :: The sum is $2a$. ::: Thought that the real parts cancel too, but only the imaginary parts do.
 - $|z| = a + b$ :: The modulus is $\sqrt{a^2 + b^2}$. ::: Added the parts instead of using the Pythagorean theorem.
 ~plan Both options use the conjugate. Write $z$ with its two parts and compute each side.
+>> [[geo auto 230 180 | arr -1,0 5.4,0 | arr 0,-1 0,4.6 | tag 5.4,0 e Re | tag 0,4.6 n Im | poly 0,0 4,0 4,3 | rt 4,0 0,0 4,3 | side 4,0 0,0 a | side 4,3 4,0 b | side 0,0 4,3 ∣z∣ | dot 4,3 | tag 4,3 ne z]] || The modulus is the hypotenuse, so $|z|^2 = a^2 + b^2$.
 >> $z\overline{z} = (a + bi)(a - bi) = a^2 + b^2$ || Multiply $z$ by its conjugate.
 ~rule Conjugate product | the parts are $a$ and $b$
 >> $|z|^2 = a^2 + b^2$ || Square the modulus. The two results are the same.
@@ -279,6 +281,7 @@ The function $g(x) = \sqrt{10 + 3x - x^2}$ gives real values only when the expre
 >> $(2k)^2 - 4(1)(5k + 6) < 0$, so $4k^2 - 20k - 24 < 0$ || Substitute the coefficients into $b^2 - 4ac$ and expand. || A1
 >> $(k - 6)(k + 1) < 0$ || Divide by $4$, then factor. || A1
 ~rule Factoring a trinomial | the variable is $k$, with $p = -6$, $q = 1$
+>> [[plot -4 9 -54 26 | fn 4*x^2-20*x-24 | dots -1,0 6,0 | xl k | yl discriminant | step 1 10]] || The discriminant is negative between its zeros.
 >> $-1 < k < 6$ || This quadratic in $k$ is negative between its roots. || A1
 ~rule Sign of a quadratic | $a = 1$, roots $-1$ and $6$
 # Method 2: Complete the square

@@ -20,6 +20,7 @@ What is the horizontal asymptote of $y = \dfrac{6x - 1}{2x + 5}$?
 - $x = -\dfrac52$ :: A horizontal asymptote is a value of $y$. ::: Gave the vertical asymptote.
 ~plan Compare the degrees of the top and bottom.
 >> $y = \dfrac{6}{2} = 3$ || Both have degree $1$, so use the leading coefficients.
+>> [[plot -14 12 -10 16 | fn (6*x-1)/(2*x+5) ; -14 -3.1 | fn (6*x-1)/(2*x+5) ; -1.9 12 | vd -2.5 | ha 3 | step 2 2]] || Far to the left and right the curve gets close to $y = 3$.
 ~rule End behavior of a rational function | equal degrees
 ~check At $x = 1000$ the fraction is $5999 \div 2005$, close to $3$.
 ?? limit((6*x-1)/(2*x+5),x,oo)==3
@@ -146,6 +147,7 @@ What is the oblique asymptote of $y = \dfrac{x^2 + 3x + 5}{x + 1}$?
 >> $x^2 + 3x + 5 = (x + 1)(x + 2) + 3$ || Divide the top by the bottom.
 ~rule Division statement | divisor $x + 1$
 >> $y = x + 2 + \dfrac{3}{x + 1}$ || The fraction dies away for large $x$.
+>> [[plot -8 7 -10 12 | fn (x^2+3*x+5)/(x+1) ; -8 -1.25 | fn (x^2+3*x+5)/(x+1) ; -0.75 7 | vd -1 | dash 1,2 | step 1 2]] || The curve gets close to the slanted dashed line $y = x + 2$.
 ~rule Slant asymptote | quotient $x + 2$
 ~check Expanding $(x + 1)(x + 2)$ and adding $3$ rebuilds the top.
 ?? expand((x+1)*(x+2)+3)==x**2+3*x+5
@@ -168,6 +170,7 @@ What is the best first step to find the oblique asymptote of $y = \dfrac{2x^2 - 
 - Put $x = 0$ :: That gives the $y$-intercept. ::: Found an intercept.
 ~plan The slanted line is what remains after the division.
 >> $\dfrac{2x^2 - x + 4}{x - 3} = 2x + 5 + \dfrac{19}{x - 3}$ || Dividing gives the line and a remainder.
+>> [[plot -8 14 -30 60 | fn (2*x^2-x+4)/(x-3) ; -8 2.6 | fn (2*x^2-x+4)/(x-3) ; 3.4 14 | vd 3 | dash 2,5 | step 2 10]] || The slanted dashed line is $y = 2x + 5$.
 ~rule Polynomial long division | divide by $x - 3$
 ~check Both forms agree at $x = 4$, each giving $32$.
 ?? cancel((2*x+5+19/(x-3))-(2*x**2-x+4)/(x-3))==0
@@ -230,6 +233,7 @@ Let $h(x) = \dfrac{2x^2 + 3x - 7}{x - 2}$.
 ~plan A crossing needs the two heights to be equal.
 >> $h(x) - (2x + 7) = \dfrac{7}{x - 2}$ || Subtract the line from the function. || M1
 >> This is never $0$, since the top is $7$ || So no point is on both. || R1
+>> [[plot -8 12 -20 40 | fn (2*x^2+3*x-7)/(x-2) ; -8 1.75 | fn (2*x^2+3*x-7)/(x-2) ; 2.25 12 | vd 2 | dash 2,7 | step 2 5]] || The curve stays above the dashed line on the right and below it on the left.
 ~rule Zero of a fraction | the top is a nonzero constant
 ~check For $x > 2$ the difference is positive and for $x < 2$ negative, but never zero.
 = The difference $\dfrac{7}{x - 2}$ is never zero
@@ -387,6 +391,7 @@ Solve $\dfrac{5}{x - 2} = 1$.
 - $x = -3$ :: Move the $2$ with the right sign. ::: Added with the wrong sign.
 ~plan Clear the fraction, keeping in mind that the bottom cannot be zero.
 >> $5 = x - 2$, so $x = 7$ || Multiply by $x - 2$.
+>> [[plot -5 11 -6 8 | fn 5/(x-2) ; -5 1.4 | fn 5/(x-2) ; 2.6 11 | vd 2 | ha 1 | pt 7,1 ne (7, 1) | step 1 2]] || The curve reaches the height $1$ once.
 ~rule Balancing an equation | times $x - 2$
 ~check Putting $7$ back gives five over five.
 ?? solve(5/(x-2)-1,x)==[7]
@@ -422,6 +427,7 @@ Which is the solution of $\dfrac{x - 5}{x + 1} \leq 0$?
 - $x < -1$ or $x \geq 5$ :: That is where the fraction is positive or zero. ::: Reversed the sign.
 - $x \leq 5$ :: Values below $-1$ make it positive. ::: Looked at the top only.
 ~plan Find the critical values and test a point between them.
+>> [[plot -8 10 -8 10 | fn (x-5)/(x+1) ; -8 -1.5 | fn (x-5)/(x+1) ; -0.5 10 | vd -1 | pt 5,0 nw (5, 0) | step 1 2]] || Look for the part of the graph on or below the $x$-axis.
 >> Critical values $-1$ and $5$ || From the bottom and top.
 ~rule Sign of a rational function | test $x = 0$
 >> At $x = 0$ the value is $-5$, so $-1 < x \leq 5$ || Include $5$, exclude $-1$.
@@ -446,6 +452,7 @@ Solve each equation.
 >> $x^2 - x - 6 = 0$, so $(x - 3)(x + 2) = 0$ || Expand and factor. || M1
 ~rule Factoring a trinomial | $-3$ and $2$
 >> $x = 3$ or $x = -2$ || Neither makes the bottom zero. || A1
+>> [[plot -7 7 -8 8 | fn 4/(x+1) ; -7 -1.45 | fn 4/(x+1) ; -0.55 7 | vd -1 | fd x-2 | pt 3,1 se (3, 1) | pt -2,-4 nw (−2, −4) | step 1 2]] || The graphs of the two sides meet twice.
 ~rule Zero product property | the two brackets
 ~check At $x = -2$ the left side is $-4$ and so is the right.
 = $x = 3$ or $x = -2$
@@ -507,6 +514,7 @@ The average cost per item is $C(n) = \dfrac{1200 + 8n}{n}$ dollars. What does $C
 - $1208$ :: That is $C(1)$. ::: Used one item.
 ~plan Compare the leading terms of the top and bottom.
 >> $C(n) = \dfrac{1200}{n} + 8 \to 8$ || Split the fraction.
+>> [[plot -20 420 -4 44 | fn (1200+8*x)/x ; 33 420 | ha 8 | step 100 10 | xl items n | yl cost (dollars)]] || The curve levels off at $8$ dollars.
 ~rule Splitting a fraction | numerator $1200 + 8n$
 ~check For $10\,000$ items the average is $8.12$.
 ?? limit((1200+8*x)/x,x,oo)==8
@@ -529,6 +537,7 @@ One pipe fills a tank in $4$ hours and another in $6$ hours. How long do they ta
 - $10$ hours :: Adding times makes the job slower. ::: Added the times.
 - $2$ hours :: The slower pipe does less than half. ::: Took half of the faster time.
 ~plan Add the rates, not the times.
+>> [[geo auto 320 90 | part 0,0 3,0 3,1.2 0,1.2 | name 1.5,0.6 1/4 | part 3,0 5,0 5,1.2 3,1.2 | name 4,0.6 1/6 | poly 5,0 12,0 12,1.2 5,1.2 | dim 0,1.6 12,1.6 full after t hours | seg 6,2.96 6,2.96]] || The tank after one hour with both pipes.
 >> $\dfrac14 + \dfrac16 = \dfrac{5}{12}$ || Parts filled in one hour.
 ~rule Rate of work | each pipe's share of one hour
 >> Let $t$ be the time together: $t = \dfrac{12}{5} = 2.4$ || The time is the reciprocal.
@@ -608,6 +617,7 @@ A tank holds $100$ L of pure water. Salt water with $30$ g of salt per litre flo
 ?? 150*10/(100+5*10)==10
 (b) [3] Find when the concentration reaches $20$ g per litre.
 ~plan Set the function equal to the target and clear the fraction.
+>> [[plot 0 120 0 35 | fn 150x/(100+5x) | ha 30 | guide 0,20 40,20 | guide 40,0 40,20 | pt 40,20 se (?, 20) | xl t | yl c | step 20 5]] || Go across from $20$ to the curve, then down.
 >> $150t = 20(100 + 5t)$ || Multiply by the denominator. || M1
 ~rule Cross multiplication | $\dfrac{150t}{100 + 5t} = 20$
 >> $50t = 2000$ || Collect the $t$ terms. || M1
@@ -658,6 +668,7 @@ What is the domain of $y = \dfrac{\sqrt x}{x - 4}$?
 - $x \geq 0$ :: At $4$ the bottom is zero. ::: Looked at the root only.
 ~plan Apply the condition from each part of the quotient.
 >> $x \geq 0$ and $x - 4 \neq 0$ || Combine the two conditions.
+>> [[nl -2 9 1 | [0,4) U (4,oo)]] || Start at $0$ and leave out $4$.
 ~rule Even root domain | under the root: $x$
 ~rule Excluded values | $x = 4$
 ~check $x = 1$ works, $x = -1$ and $x = 4$ do not.

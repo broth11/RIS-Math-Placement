@@ -513,6 +513,10 @@ window.UNITS.t3={
        "y": "Doubling $x$ doubles $y$, so the quotient stays at the same number, $k$."
       },
       {
+       "f": "[[plot -1 12 -5 60 | fn 5*x ; 0 12 | guide 9,0 9,45 | guide 0,45 9,45 | pt 9,45 nw (9, 45) | step 3 15]]",
+       "c": "Direct variation is a line through the origin."
+      },
+      {
        "k": "$5 \\times 9 = 45$, which matches the given pair."
       }
      ],
@@ -3966,6 +3970,10 @@ window.UNITS.t3={
        "y": "Dividing a sum by a number divides each part of the sum by it."
       },
       {
+       "f": "[[plot -5 105 -2 24 | fn (450+3*x)/x ; 20 105 | ha 3 | step 20 5 | xl shirts n | yl cost (dollars)]]",
+       "c": "The curve gets closer to $y = 3$ but stays above it."
+      },
+      {
        "w": "As $n$ grows, $\\dfrac{450}{n}$ shrinks towards $0$",
        "r": "See what is left when $n$ is large."
       },
@@ -4008,6 +4016,10 @@ window.UNITS.t3={
      "sol": [
       {
        "p": "\"In this context\" asks which inputs the story allows, not only which the formula allows."
+      },
+      {
+       "f": "[[plot -2 42 -2 26 | fn 4+144/(x+8) ; 0 42 | pt 0,22 ne start | step 10 5 | xl time t (min) | yl T (°C)]]",
+       "c": "The graph starts when the drink goes in, at $t = 0$."
       },
       {
        "w": "$t \\ge 0$",
@@ -4082,6 +4094,10 @@ window.UNITS.t3={
        "r": "Include $22$, which happens, and leave out $4$, which does not."
       },
       {
+       "f": "[[plot -2 42 -2 26 | fn 4+144/(x+8) ; 0 42 | pt 0,22 ne (0, 22) | ha 4 | step 10 5 | xl time t (min) | yl T (°C)]]",
+       "c": "The heights go from $22$ down towards $4$, but never reach $4$."
+      },
+      {
        "k": "$T(136) = 4 + 1 = 5$, between the two ends."
       }
      ],
@@ -4120,6 +4136,10 @@ window.UNITS.t3={
      "sol": [
       {
        "p": "A vertical asymptote sits where the denominator is zero. Look at the values just before it."
+      },
+      {
+       "f": "[[plot -5 115 -40 800 | fn 40*x/(100-x) ; 0 95.2 | vd 100 | step 25 200 | xl p | yl cost]]",
+       "c": "Near $p = 100$ the curve rises without limit."
       },
       {
        "w": "$100 - p \\to 0$, so $K(p)$ grows without limit",
@@ -5769,6 +5789,10 @@ window.UNITS.t3={
      "r": "Look for the same product."
     },
     {
+     "f": "[[plot -1 14 -1 14 | fn 24/x ; 1.75 14 | pt 3,8 ne (3, 8) | pt 12,2 n (12, 2) | tag 7,6 ne xy = k | step 2 2]]",
+     "c": "Let $k$ be the product of the coordinates. Both points have the same product."
+    },
+    {
      "k": "From $3$ to $12$ is $4$ times as large, and from $8$ to $2$ is a quarter."
     }
    ],
@@ -5827,6 +5851,10 @@ window.UNITS.t3={
     {
      "w": "$y = \\dfrac{3}{x + 2} + 5$",
      "r": "Add the height of the horizontal asymptote."
+    },
+    {
+     "f": "[[plot -8 5 -3 13 | fn 3/(x+2)+5 ; -8 -2.35 | fn 3/(x+2)+5 ; -1.63 5 | vd -2 | ha 5 | step 1 2]]",
+     "c": "The curve gets close to both dashed lines."
     },
     {
      "k": "At $x = 298$ the fraction is $0.01$, so $y = 5.01$, very close to $5$."
@@ -5895,6 +5923,10 @@ window.UNITS.t3={
       ]
      ],
      "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+    },
+    {
+     "f": "[[plot -6 7 -5 5 | fn 1/(x+1) ; -6 -1.2 | fn 1/(x+1) ; -0.8 7 | open 4,0.2 | vd -1 | tag 4,0.2 n hole]]",
+     "c": "The factor that cancels leaves a hole. The one that stays gives the asymptote."
     },
     {
      "k": "After cancelling, $y = \\dfrac{x + 2}{x + 1}$, which has the value $\\tfrac65$ at $x = 4$. So the hole is at that height."
@@ -6264,6 +6296,10 @@ window.UNITS.t3={
      "sol": [
       {
        "p": "Take away the ticket. What is left is one student's share of the bus."
+      },
+      {
+       "f": "[[plot -2 44 -20 460 | fn 2400/x+150 ; 7.8 40 | guide 0,230 30,230 | guide 30,0 30,230 | pt 30,230 ne (?, 230) | step 10 50 | xl students n | yl cost (baht)]]",
+       "c": "Go across from $230$ to the curve, then down."
       },
       {
        "w": "$\\dfrac{2400}{n} = 230 - 150 = 80$",

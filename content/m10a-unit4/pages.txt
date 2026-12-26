@@ -22,6 +22,7 @@ The graph of $y = x^2 - 4$ is shown. Which statement is true?
 - It is not a function, but its inverse is :: Try any vertical line. ::: Swapped the two line tests.
 - Neither it nor its inverse is a function :: Each $x$ has only one point on this graph. ::: Thought a curve that turns cannot be a function.
 ~plan Test both directions, vertical lines first and then horizontal lines.
+>> [[plot -4 4 -5 6 | fn x^2-4 | vd 1 | dots 1,-3 -2,0 2,0]] || The dashed vertical line meets the graph once. The $x$-axis, a horizontal line, meets it twice.
 >> Every vertical line meets the graph once || Slide a vertical line across the picture.
 ~rule Vertical line test | the relation passes
 >> $y = 0$ meets it at $x = -2$ and $x = 2$ || Slide a horizontal line up and down.
@@ -50,6 +51,7 @@ Which function has an inverse function when its domain is all real numbers?
 >> $x^3$ increases as $x$ increases || Follow the graph from left to right.
 ~rule One-to-one function | adding $2$ only lifts the graph
 >> $f(-1) = f(1)$ for $x^2 - 3$ and $f(0) = f(2)$ for $|x - 1|$ || Find a repeated output in the others.
+>> [[plot -3 3 -9 9 | fn x^3 | ha 4 | dots 1.587,4 | step 1 3]] || Every horizontal line meets $y = x^3$ once.
 ~check Solving $y = x^3 + 2$ gives exactly one value, $x = \sqrt[3]{y - 2}$, for every $y$.
 ?? (lambda f: f(-1)==f(1))(lambda v: v**2-3) and abs(0-1)==abs(2-1)
 @@frq Basic | A circle
@@ -101,6 +103,7 @@ The function $f(x) = x^3 - 3x$ has a local maximum at $(-1, 2)$ and a local mini
 [[plot -3 3 -4 4 | fn x^3-3x | @ -1,2 1,-2]]
 (a) [2] Use $f(-2)$ and $f(1)$ to explain why $f$ has no inverse function.
 ~plan Work out the two values asked for and compare them.
+>> [[plot -3 3 -4 4 | fn x^3-3x | ha -2 | dots -2,-2 1,-2]] || The horizontal line $y = -2$ meets the graph twice.
 >> $f(-2) = -8 + 6 = -2$ and $f(1) = 1 - 3 = -2$ || Substitute both inputs. || M1
 ~rule Function notation | the inputs are $-2$ and $1$
 >> Two inputs share the output $-2$, so the inverse is not a function || Explain what the equal values mean. || R1
@@ -110,6 +113,7 @@ The function $f(x) = x^3 - 3x$ has a local maximum at $(-1, 2)$ and a local mini
 ?? (lambda f: f(-2)==f(1)==-2)(lambda v: v**3-3*v)
 (b) [2] Find the largest interval of $x$ containing $0$ on which $f$ has an inverse function.
 ~plan Keep the piece through the origin that runs only one way.
+>> [[plot -3 3 -4 4 | fd x^3-3x | fn x^3-3x ; -1 1 | dots -1,2 1,-2]] || The solid piece only falls.
 >> $f$ decreases from $x = -1$ to $x = 1$ || Read the part of the graph between the two turning points. || M1
 ~rule Increasing and decreasing | it turns at $x = -1$ and at $x = 1$
 >> $-1 \le x \le 1$ || Take the whole of that piece. || A1
@@ -135,6 +139,7 @@ Let $f(x) = 3x - 1$ and $g(x) = x^2$. What do you work out first to find $(f \ci
 - $f(4) \cdot g(4)$ :: The small circle is not a multiplication. ::: Read $\circ$ as a product.
 - $f(g(x))$ for every $x$ :: This works, but it is more than you need first. ::: Thought a formula is needed before any value.
 ~plan Rewrite the composite with brackets and start at the innermost one.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 4 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 f | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]] || $g$ is inside, so it works first.
 >> $(f \circ g)(4) = f(g(4))$ || Rewrite the circle notation.
 ~rule Composite function | $g$ is inside $f$
 >> $g(4) = 16$, then $f(16) = 47$ || Work from the inside out.
@@ -147,6 +152,7 @@ Let $f(x) = x + 4$ and $g(x) = x^2$. Which is $(g \circ f)(x)$?
 - $x^3 + 4x^2$ :: Composing is not multiplying. ::: Multiplied the two functions.
 - $x^2 + 16$ :: Squaring a sum gives three terms, not two. ::: Squared each term of the bracket separately.
 ~plan The function $f$ is inside, so its whole output goes wherever $g$ has an $x$.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 f | poly 3.5,0 6.3,0 6.3,1.2 3.5,1.2 | name 4.9,0.6 x + 4 | arr 6.4,0.6 8.1,0.6 | name 7.25,1.25 g | part 8.2,0 9.8,0 9.8,1.2 8.2,1.2 | name 9,0.6 ?]] || Everything that $f$ gives goes into $g$.
 >> $g(f(x)) = g(x + 4)$ || Replace $f(x)$ by its rule.
 ~rule Composite function | the inside is $x + 4$
 >> $g(x + 4) = (x + 4)^2$ || Put the bracket into $g$.
@@ -163,6 +169,7 @@ The table shows two functions. What is $g(f(2))$?
 - $5$ :: This is only the inside value. ::: Stopped after finding $f(2)$.
 - $1$ :: This is $g(2)$, with $f$ left out. ::: Read $g(2)$ straight from the table.
 ~plan Find the inside value in the $f$ row, then use it as the input in the $g$ row.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 2 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 f | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 g | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]] || The output of $f$ is the input of $g$.
 >> $f(2) = 5$ || Read the $f$ row under $x = 2$.
 ~rule Function notation | the input is $2$
 >> $g(5) = 3$ || Use that output as the next input.
@@ -175,6 +182,7 @@ $h(x) = \sqrt{2x + 7}$ can be written as $f(g(x))$. Which pair works?
 - $g(x) = 2x$ and $f(x) = \sqrt{x} + 7$ :: The $7$ is under the root in $h$. ::: Took the $7$ out of the root.
 - $g(x) = x + 7$ and $f(x) = \sqrt{2x}$ :: This gives $\sqrt{2x + 14}$. ::: Did not substitute the whole inside into $f$.
 ~plan Think of the order of the calculation: what is done to $x$ first, and what is done last?
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 6.72,0 6.72,1.2 3.5,1.2 | name 5.11,0.6 2x + 7 | arr 6.82,0.6 8.52,0.6 | name 7.67,1.25 f | part 8.62,0 13.1,0 13.1,1.2 8.62,1.2 | name 10.86,0.6 √(2x + 7)]] || Name what is done first and what is done last.
 >> First $2x + 7$, last the square root || List the operations in order.
 ~rule Composite function | $g = 2x + 7$, $f = \sqrt{\;}$
 >> $f(g(x)) = \sqrt{2x + 7}$ || Put the pair together.
@@ -184,6 +192,7 @@ $h(x) = \sqrt{2x + 7}$ can be written as $f(g(x))$. Which pair works?
 Let $f(x) = 4x - 3$ and $g(x) = x^2 + 1$.
 (a) [2] Find $(f \circ g)(3)$.
 ~plan Work from the inside: $g$ first, then $f$.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 3 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 f | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]] || Work from the inside out.
 >> $g(3) = 9 + 1 = 10$ || Find the inside value. || M1
 ~rule Composite function | $(f \circ g)(3) = f(g(3))$
 >> $f(10) = 40 - 3 = 37$ || Put that value into $f$. || A1
@@ -237,6 +246,7 @@ Let $f(x) = \dfrac{1}{x - 2}$ and $g(x) = \sqrt{x + 3}$.
 >> $\sqrt{x + 3} = 2$ when $x = 1$ || Find where the denominator is zero. || A1
 ~rule Excluded values | $\sqrt{x + 3} - 2 \ne 0$
 >> $x \ge -3$, $\; x \ne 1$ || Join the two conditions. || A1
+>> [[nl -5 5 1 | [-3,1) U (1,oo)]] || Everything from $-3$ on, except $1$.
 ~rule Domain and range | the inputs that pass both tests
 ~check $x = -3$ is allowed, giving $-\tfrac12$, but $x = 1$ makes the bottom $0$.
 = $x \ge -3$, $x \ne 1$
@@ -259,6 +269,7 @@ $f$ has an inverse function and $f(2) = 7$. What must be true?
 - $f^{-1}(7) = \dfrac17$ :: The $-1$ is not an exponent here. ::: Read $f^{-1}$ as a reciprocal.
 - $f^{-1}(2) = \dfrac17$ :: The inverse of a function is not one divided by it. ::: Took the reciprocal of the output.
 ~plan An inverse runs the function backward, so swap the input and the output.
+>> [[plot -1 9 -1 9 | grid | dash 1,0 | pt 2,7 n (2, 7) | pt 7,2 e (7, 2)]] || The points are mirror images in the line $y = x$.
 >> $(2, 7)$ is on $f$, so $(7, 2)$ is on $f^{-1}$ || Swap the two coordinates.
 ~rule Inverse points | $a = 2$, $b = 7$
 ~check Then $f(f^{-1}(7)) = f(2) = 7$, so the two undo each other.
@@ -269,6 +280,7 @@ Which is the inverse of $f(x) = 3x + 6$?
 - $f^{-1}(x) = \dfrac{1}{3x + 6}$ :: This is the reciprocal. ::: Read the $-1$ as a power.
 - $f^{-1}(x) = -3x - 6$ :: Changing signs does not undo the function. ::: Took the negative of $f$.
 ~plan Swap $x$ and $y$, then make $y$ the subject.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.76,0.6 | name 2.73,1.25 × 3 | poly 3.86,0 5.46,0 5.46,1.2 3.86,1.2 | name 4.66,0.6 3x | arr 5.56,0.6 7.62,0.6 | name 6.59,1.25 + 6 | part 7.72,0 10.94,0 10.94,1.2 7.72,1.2 | name 9.33,0.6 3x + 6]] || To go back, undo the last operation first.
 >> $x = 3y + 6$ || Write $y = 3x + 6$ and swap the letters.
 ~rule Finding an inverse | $y = 3x + 6$
 >> $y = \dfrac{x - 6}{3}$ || Subtract $6$, then divide by $3$.
@@ -371,6 +383,7 @@ Let $f(x) = \dfrac{2x + 1}{x - 3}$, for $x \ne 3$.
 >> $f^{-1}$ is undefined when $x = 2$ || Find the value that makes $x - 2$ zero. || M1
 ~rule Excluded values | $x - 2 \ne 0$
 >> $y \ne 2$ || Every other output is reached by $f$. || A1
+>> [[plot -8 14 -8 12 | fn (2*x+1)/(x-3) ; -8 2.3 | fn (2*x+1)/(x-3) ; 3.7 14 | vd 3 | ha 2 | step 2 2]] || The graph of $f$ never reaches the height $2$.
 ~rule Inverse domain and range | range of $f$ is the domain of $f^{-1}$
 ~check Solving $f(x) = 2$ gives $2x + 1 = 2x - 6$, which is impossible.
 = $y \ne 2$
@@ -385,6 +398,7 @@ Which function shows exponential decay?
 - $y = 7(1.4)^x$ :: The multiplier is above $1$. ::: Missed that a base above $1$ means growth.
 ~plan Decay means each step of $1$ multiplies by a number below $1$. Read the base, not the coefficient.
 >> Let $b$ be the multiplier, so $b = 0.7$ and $0 < b < 1$ || Read the number that carries the exponent $x$.
+>> [[plot -4 6 -1 5 | fn 0.7^x | pt 0,1 ne (0, 1) | tag 4,3 s b = 0.7]] || The graph of $y = 0.7^x$ falls from left to right.
 ~rule Exponential decay | $a = 4$, multiplier $0.7$
 ~check From $x = 0$ to $x = 1$ the value drops from $4$ to $2.8$.
 ?? 4*R(7,10)<4
@@ -424,6 +438,7 @@ What is the $y$-intercept of $y = 5(1.2)^x$?
 - $0$ :: An exponential graph of this form does not pass through the origin. ::: Took $1.2^0$ to be $0$.
 ~plan An intercept on the $y$-axis has $x = 0$.
 >> $y = 5(1.2)^0 = 5(1) = 5$ || Put $x = 0$ into the equation.
+>> [[plot -6 7 -2 18 | fn 5*1.2^x | pt 0,5 nw (0, 5) | step 2 2]]
 ~rule Zero exponent | $1.2^0 = 1$
 ~check At $x = 1$ the value is $6$, which is $5$ grown by $20\%$.
 ?? 5*R(6,5)**0==5
@@ -556,6 +571,7 @@ Which is the exact solution of $e^{0.04t} = 2$?
 - $t = \ln\dfrac{2}{0.04}$ :: Take the logarithm first and divide after. ::: Divided inside the logarithm.
 - $t = \dfrac{2}{0.04e}$ :: $e^{0.04t}$ is a power, not a product. ::: Treated the power as $e \times 0.04t$.
 ~plan The unknown is in an exponent of $e$, so the natural logarithm brings it down.
+>> [[plot -2 32 -0.4 3.6 | fn e^(0.04*x) ; 0 32 | guide 17.33,0 17.33,2 | guide 0,2 17.33,2 | pt 17.33,2 nw (?, 2) | step 5 1 | xl t]] || Look for the time when the height is $2$.
 >> $0.04t = \ln 2$ || Take the natural logarithm of both sides.
 ~rule Logarithm undoes exponential | $\ln(e^u) = u$
 >> $t = \dfrac{\ln 2}{0.04}$ || Divide by $0.04$.
@@ -671,6 +687,7 @@ A savings goal is first reached when $t = 7.2$ years in the formula, but interes
 - After exactly $7.2$ years :: No interest is added between year ends. ::: Ignored when the interest is paid.
 - At the end of year $9$ :: Year $8$ is already past $7.2$. ::: Added a whole extra year.
 ~plan The amount changes only at year ends, so choose the first year end past $7.2$.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 5 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 6 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 7 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 8 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 9 | seg 12,-0.15 12,0.15 | name 12,-0.65 10 | arr 5.28,0.75 7.2,0.75 | name 6.24,1.25 wait | dot 5.28,0]] || At $7$ years the goal is not reached yet.
 >> $7 < 7.2 < 8$ || Place the value between two year ends.
 >> The goal is reached at the end of year $8$ || Round up to the next payment.
 ~rule Rounding to suit the context | $7.2$ years, paid yearly
@@ -747,6 +764,7 @@ What is the domain of $f(x) = \log_2(x - 5)$?
 >> $x - 5 > 0$ || Write the condition on the input.
 ~rule Positive argument | $X = x - 5$
 >> $x > 5$ || Add $5$ to both sides.
+>> [[plot -1 14 -4 5 | fn ln(x-5)/ln(2) ; 5.05 14 | vd 5]] || The graph exists only to the right of $x = 5$.
 ~check $x = 6$ gives $\log_2 1 = 0$, while $x = 5$ would need $\log_2 0$.
 ?? solve_univariate_inequality(x-5>0,x,relational=False)==Interval.open(5,oo)
 @@mcq Common mistake
@@ -759,6 +777,7 @@ Which is the vertical asymptote of $y = \ln(x + 4) + 1$?
 >> $x + 4 = 0$ || Set the input equal to zero.
 ~rule Logarithm graph | the input is $x + 4$
 >> $x = -4$ || Subtract $4$ from both sides.
+>> [[plot -6 6 -4 5 | fn ln(x+4)+1 ; -3.99 6 | vd -4]]
 ~check At $x = -3.999$ the value is very negative, about $-5.9$.
 ?? limit(log(x+4)+1,x,-4,'+')==-oo
 @@mcq Conclusion
@@ -782,6 +801,7 @@ Which point is on the graph of $y = \log_3 x - 2$ and on the $x$-axis?
 ~plan An $x$-intercept has $y = 0$. Then change the logarithm into a power.
 >> $\log_3 x = 2$ || Set $y = 0$.
 >> $x = 3^2 = 9$ || Write the logarithm statement as a power.
+>> [[plot -1 14 -5 3 | fn ln(x)/ln(3)-2 ; 0.03 14 | pt 9,0 nw (9, 0)]]
 ~rule Meaning of a logarithm | $b = 3$, $a = 2$
 ~check The height at $x = 9$ really is zero.
 ?? log(9,3)-2==0
@@ -916,6 +936,7 @@ Solving $\log_2(x - 3) + \log_2(x + 3) = 4$ leads to $x = 5$ and $x = -5$. Which
 - $x = -5$ only :: Substituting it gives a logarithm of a negative number. ::: Chose the root that does not fit.
 - Neither :: At $x = 5$ the inputs are $2$ and $8$. ::: Rejected a valid root.
 ~plan Each logarithm needs a positive input, so test the roots.
+>> [[plot -7 9 -4 8 | fn (ln(x-3)+ln(x+3))/ln(2) ; 3.01 9 | vd 3 | ha 4 | pt 5,4 se (5, 4)]] || The left side exists only for $x > 3$.
 >> $x = -5$: $x - 3 = -8 < 0$ || Test the first root in the inputs.
 ~rule Positive argument | $X = x - 3$
 >> $x = 5$: $\log_2 2 + \log_2 8 = 1 + 3 = 4$ || Test the other root in the equation.
@@ -983,6 +1004,7 @@ Solve each equation.
 ~rule Factoring a trinomial | $p = -9$, $q = 5$
 >> $3^x = 9$, since $3^x$ is never $-5$ || Reject the negative value. || R1
 >> $x = 2$ || Write $9$ as $3^2$. || A1
+>> [[plot -3 3 -60 60 | fn 9^x-4*3^x-45 ; -3 2.5 | pt 2,0 nw (2, 0) | tag -1.6,-20 n u = 3ˣ | step 1 20]] || The graph of $y = 9^x - 4 \cdot 3^x - 45$ crosses the $x$-axis once.
 ~rule Matching exponents | $3^x = 3^2$
 ~check Back in the original equation, the three terms cancel to nothing.
 = $x = 2$
@@ -1071,6 +1093,7 @@ Solve each equation.
 ~rule Power law of logarithms | each side
 >> $x(\ln 7 - \ln 3) = \ln 7$ || Collect the $x$ terms. || M1
 >> $x = 2.30$ || Divide and evaluate. || A1
+>> [[plot -1 3.5 -3 24 | fn 3^x | fd 7^(x-1) | pt 2.297,12.47 nw (2.30, 12.5) | step 1 4]] || $y = 3^x$ is solid and $y = 7^{x - 1}$ is dashed.
 ~check Both $3^{2.297}$ and $7^{1.297}$ are about $12.5$.
 = $x = 2.30$
 ?? near(log(7)/(log(7)-log(3)),2.30)
@@ -1117,6 +1140,7 @@ A town has $400\,(1.08)^t$ homes after $t$ years. What is the best meaning of $1
 - The town gains $108\%$ each year :: The growth is the part above $100\%$. ::: Took the factor as the growth rate.
 - The town starts with $1.08$ homes :: The start is $400$. ::: Mixed up the start and the factor.
 ~plan Compare the base with $1$.
+>> [[geo auto 320 100 | poly 0,0 9,0 9,1.2 0,1.2 | name 4.5,0.6 400 | name -1.79,0.6 one year | poly 0,-1.75 9,-1.75 9,-0.55 0,-0.55 | name 4.5,-1.15 400 | part 9,-1.75 9.9,-1.75 9.9,-0.55 9,-0.55 | tag 9.9,-1.15 e 8% more | name -1.79,-1.15 next year]] || Each year has all of the last one and $8\%$ more.
 >> $1.08 = 1 + 0.08$ || Split the factor into start and growth.
 ~rule Exponential growth | $r = 0.08$
 ~check After one year there are $432$ homes, $8\%$ more than $400$.
@@ -1131,6 +1155,7 @@ The temperature of a drink is $T(t) = 22 + 70e^{-0.05t}$ degrees. What does $22$
 >> $70e^{-0.05t} \to 0$ || The exponential part vanishes.
 ~rule Exponential limits | negative exponent
 >> $T \to 22$ || The constant is left.
+>> [[plot -4 84 -8 100 | fn 22+70*e^(-0.05*x) ; 0 84 | ha 22 | step 20 20 | xl t | yl T]] || The curve levels off at the dashed line.
 ~check After $200$ minutes the model gives about $22.003$.
 ?? limit(22+70*exp(-t/20),t,oo)==22
 @@mcq Common mistake
@@ -1151,6 +1176,7 @@ The value of a phone is $900(0.75)^t$ dollars after $t$ years. When is it worth 
 - $t = 2$ :: Two years leaves $56\%$. ::: Assumed half the value after two steps.
 - $t = \dfrac{\ln 0.75}{\ln 0.5}$ :: The base goes underneath. ::: Turned the fraction upside down.
 ~plan Half price means the factor equals one half.
+>> [[plot -0.6 9 -80 1000 | fn 900*0.75^x ; 0 9 | guide 2.409,0 2.409,450 | guide 0,450 2.409,450 | pt 2.409,450 ne (?, 450) | step 2 150 | xl t (years) | yl value (dollars)]] || Half of $900$ is $450$.
 >> $0.75^t = 0.5$ || Divide both sides by $900$.
 ~rule Exponential decay | $b = 0.75$
 >> $t = \dfrac{\ln 0.5}{\ln 0.75}$ || Take $\ln$ and divide.
@@ -1168,6 +1194,7 @@ A colony has $N(t) = 250(1.6)^t$ cells after $t$ hours.
 ?? 250*R(16,10)**0==250
 (b) [3] Find the time when there are $5000$ cells.
 ~plan Divide first, then use a logarithm.
+>> [[plot -0.6 8 -500 7000 | fn 250*1.6^x ; 0 7.1 | guide 6.374,0 6.374,5000 | guide 0,5000 6.374,5000 | pt 6.374,5000 nw (?, 5000) | step 2 1000 | xl t (hours) | yl N (cells)]] || Go across from $5000$ to the curve, then down.
 >> $1.6^t = 20$ || Divide by $250$. || M1
 >> $t = \dfrac{\ln 20}{\ln 1.6}$ || Take $\ln$ and divide. || M1
 ~rule Power law of logarithms | $\ln 1.6^t = t\ln 1.6$
@@ -1198,6 +1225,7 @@ A pot of water cools so that $T(t) = 24 + 66e^{-0.08t}$ degrees after $t$ minute
 ?? near(24+66*exp(-0.8),53.7)
 (c) [3] Find when the temperature reaches $40$ degrees.
 ~plan Isolate the power, then take a logarithm.
+>> [[plot 0 40 0 100 | fn 24+66*e^(-0.08x) | ha 24 | guide 0,40 17.71,40 | guide 17.71,0 17.71,40 | pt 17.71,40 ne (?, 40) | xl t | yl T | step 5 20]] || Go across from $40$ to the curve, then down.
 >> $66e^{-0.08t} = 16$, so $e^{-0.08t} = \dfrac{8}{33}$ || Subtract $24$ and divide. || M1
 >> $-0.08t = \ln \dfrac{8}{33}$ || Take $\ln$ of both sides. || M1
 ~rule Logarithm undoes exponential | $\ln e^{-0.08t}$
@@ -1220,6 +1248,7 @@ The number of users of an app is modelled by $U(t) = \dfrac{900}{1 + 8e^{-0.4t}}
 ?? 900/(1+8)==100 and limit(900/(1+8*exp(-t*R(2,5))),t,oo)==900
 (b) [4] Find when there are $600$ users.
 ~plan Isolate the exponential term before taking a logarithm.
+>> [[plot 0 20 0 1000 | fn 900/(1+8*e^(-0.4x)) | ha 900 | guide 0,600 6.931,600 | guide 6.931,0 6.931,600 | pt 6.931,600 se (?, 600) | xl t | yl U | step 4 200]] || Go across from $600$ to the curve, then down.
 >> $1 + 8e^{-0.4t} = 1.5$ || Swap the value and the bottom. || M1
 ~rule Cross multiplication | $900 = 600(1 + 8e^{-0.4t})$
 >> $e^{-0.4t} = \dfrac{1}{16}$ || Subtract $1$ and divide by $8$. || A1

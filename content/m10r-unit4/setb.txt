@@ -279,6 +279,7 @@ Which set of lengths makes a right triangle?
 - $3$, $4$, $8$ :: Do the sides meet? ::: $3 + 4 < 8$, so there is no triangle.
 ~plan In each set, square the longest length and compare it with the other two squares together.
 >> $26^2 = 676 = 10^2 + 24^2$ || Test each set in the same way.
+>> [[geo auto 230 160 | poly 0,0 26,0 3.846,9.231 | side 26,0 0,0 26 | side 3.846,9.231 26,0 24 | side 0,0 3.846,9.231 10 | rt 3.846,9.231 0,0 26,0]] || The right angle is opposite the longest side.
 ~rule Pythagorean converse | $c = 26$
 ~check $10$, $24$, $26$ is $5$, $12$, $13$ doubled.
 @@mcq 9 | Key idea
@@ -289,6 +290,7 @@ The sides of a triangle are in the ratio $1 : 1 : \sqrt2$. What are its angles?
 - $30^\circ$, $30^\circ$, $120^\circ$ :: Test for a right angle. ::: $1^2 + 1^2 = (\sqrt2)^2$, so the largest angle is $90^\circ$.
 ~plan Two sides are equal, and the squares show what the third angle is.
 >> $1^2 + 1^2 = 2 = (\sqrt2)^2$, and the other two angles are equal || Test for a right angle, then use the equal sides.
+>> [[geo auto 220 170 | poly 0,0 4,0 4,4 | rt 4,0 0,0 4,4 | side 4,0 0,0 1 | side 4,4 4,0 1 | side 0,0 4,4 √2 | ang 0,0 4,0 4,4 45° | ang 4,4 0,0 4,0 45°]]
 ~rule 45-45-90 triangle | the legs are $1$
 ~check $45 + 45 + 90 = 180$.
 @@frq 9 | On-level | A support wire

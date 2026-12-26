@@ -49,6 +49,10 @@ window.UNITS.t4={
        "p": "Only the longest side can face a right angle. Compare its square with the other two squares."
       },
       {
+       "f": "[[geo auto 230 160 | poly 0,0 17,0 3.765,7.059 | side 17,0 0,0 17 | side 3.765,7.059 17,0 15 | side 0,0 3.765,7.059 8 | ang 3.765,7.059 0,0 17,0 ?]]",
+       "c": "The largest angle is opposite the longest side."
+      },
+      {
        "w": "$17^2 = 289$ and $8^2 + 15^2 = 289$",
        "r": "Square the longest side and add the squares of the others.",
        "rules": [
@@ -169,6 +173,10 @@ window.UNITS.t4={
        "y": "Only a right angle makes the squares balance. A wider angle makes $c^2$ too big and a sharper one too small."
       },
       {
+       "f": "[[geo auto 230 160 | poly 0,0 13,0 1.923,4.615 | side 13,0 0,0 13 | side 1.923,4.615 13,0 12 | side 0,0 1.923,4.615 5 | rt 1.923,4.615 0,0 13,0]]",
+       "c": "The longest side stays alone. Here it is the hypotenuse."
+      },
+      {
        "k": "$5$, $12$, $13$ is a right triangle."
       }
      ],
@@ -246,6 +254,10 @@ window.UNITS.t4={
          "p": "Compare the square of the longest side with the sum of the other two squares."
         },
         {
+         "f": "[[geo auto 230 160 | poly 0,0 29,0 13.793,14.483 | side 29,0 0,0 29 | side 13.793,14.483 29,0 21 | side 0,0 13.793,14.483 20 | ang 13.793,14.483 0,0 29,0 ?]]",
+         "c": "If there is a right angle, it is opposite $29$."
+        },
+        {
          "w": "$20^2 + 21^2 = 400 + 441 = 841$",
          "r": "Add the squares of the two shorter sides.",
          "m": "M1"
@@ -294,6 +306,10 @@ window.UNITS.t4={
           ]
          ],
          "y": "Opening the angle facing $c$ past $90^\\circ$ pushes its ends apart, so $c$ grows longer than in the right triangle. Closing it makes $c$ shorter."
+        },
+        {
+         "f": "[[geo auto 230 160 | poly 0,0 12,0 5.375,4.484 | side 12,0 0,0 12 | side 5.375,4.484 12,0 8 | side 0,0 5.375,4.484 7 | ang 5.375,4.484 0,0 12,0 obtuse]]",
+         "c": "The angle opposite $12$ is greater than $90^\\circ$."
         },
         {
          "k": "$7 + 8 = 15 > 12$, so the triangle does exist."
@@ -1031,6 +1047,10 @@ window.UNITS.t4={
        "p": "The smallest side faces the smallest angle. In this triangle it has a fixed share of the hypotenuse."
       },
       {
+       "f": "[[geo auto 220 170 | poly 0,0 8.66,0 8.66,5 | rt 8.66,0 0,0 8.66,5 | side 8.66,0 0,0 x√3 | side 8.66,5 8.66,0 x | side 0,0 8.66,5 2x = 14 | ang 0,0 8.66,0 8.66,5 30° | ang 8.66,5 0,0 8.66,0 60°]]",
+       "c": "Let $x$ be the shortest side. It is opposite $30^\\circ$."
+      },
+      {
        "w": "Shortest side $= \\dfrac{14}{2} = 7$",
        "r": "Halve the hypotenuse.",
        "rules": [
@@ -1081,6 +1101,10 @@ window.UNITS.t4={
      "sol": [
       {
        "p": "An isosceles right triangle with legs $1$ gives every exact value for $45^\\circ$."
+      },
+      {
+       "f": "[[geo auto 220 170 | poly 0,0 4,0 4,4 | rt 4,0 0,0 4,4 | side 4,0 0,0 1 | side 4,4 4,0 1 | side 0,0 4,4 √2 | ang 0,0 4,0 4,4 45°]]",
+       "c": "Half of a unit square."
       },
       {
        "w": "Legs $1$ and $1$, hypotenuse $\\sqrt2$",
@@ -1145,6 +1169,10 @@ window.UNITS.t4={
      "sol": [
       {
        "p": "Name the three sides of the pattern, then match the one that is given."
+      },
+      {
+       "f": "[[geo auto 220 170 | poly 0,0 8.66,0 8.66,5 | rt 8.66,0 0,0 8.66,5 | side 8.66,0 0,0 ? | side 8.66,5 8.66,0 5 | side 0,0 8.66,5 10 | ang 0,0 8.66,0 8.66,5 30° | ang 8.66,5 0,0 8.66,0 60°]]",
+       "c": "The hypotenuse is twice the shorter leg."
       },
       {
        "w": "Longer leg $= 5\\sqrt3$",
@@ -1457,6 +1485,10 @@ window.UNITS.t4={
        "sol": [
         {
          "p": "The two sloping sides are the hypotenuses of the same two right triangles."
+        },
+        {
+         "f": "[[geo auto | poly 0,0 9.464,0 6,6 | dash 6,6 6,0 | rt 6,0 6,6 9.464,0 | side 6,6 6,0 6 | side 6,0 0,0 6 | side 9.464,0 6,0 2√3 | side 0,0 6,6 ? | side 6,6 9.464,0 ? | tag 0,0 sw P | tag 9.464,0 se Q | tag 6,6 n R]]",
+         "c": "The two slanted sides are the hypotenuses of the two special triangles."
         },
         {
          "w": "$PR = 6\\sqrt2$",
@@ -1938,6 +1970,10 @@ window.UNITS.t4={
        "p": "The ratio is known and the angle is wanted, so the tangent has to be undone."
       },
       {
+       "f": "[[geo auto 90 160 | poly 0,0 2.5,0 2.5,5 | rt 2.5,0 0,0 2.5,5 | side 2.5,0 0,0 1 | side 2.5,5 2.5,0 2 | ang 0,0 2.5,0 2.5,5 θ]]",
+       "c": "The opposite side is twice the adjacent side."
+      },
+      {
        "w": "$\\theta = \\tan^{-1}(2) \\approx 63.4^\\circ$",
        "r": "Use the inverse tangent, SHIFT tan on the calculator.",
        "rules": [
@@ -2052,6 +2088,10 @@ window.UNITS.t4={
      "sol": [
       {
        "p": "A right triangle has already used $90^\\circ$. The other two angles share what is left."
+      },
+      {
+       "f": "[[geo auto 220 170 | poly 0,0 6,0 6,4 | rt 6,0 0,0 6,4 | ang 0,0 6,0 6,4 A | ang 6,4 0,0 6,0 B]]",
+       "c": "Let $A$ and $B$ be the acute angles. All three angles add to $180^\\circ$."
       },
       {
        "w": "$180^\\circ - 90^\\circ = 90^\\circ$",
@@ -3998,6 +4038,10 @@ window.UNITS.t4={
        "p": "The base is a rectangle, so its diagonal is the hypotenuse of a right triangle made by two base edges."
       },
       {
+       "f": "[[geo auto 220 170 | poly 0,0 7,0 7,4 | rt 7,0 0,0 7,4 | side 7,0 0,0 a | side 7,4 7,0 b | side 0,0 7,4 ?]]",
+       "c": "The base is flat, so the diagonal is the hypotenuse of this triangle."
+      },
+      {
        "w": "$\\text{diagonal} = \\sqrt{a^2 + b^2}$",
        "r": "Use the two edges of the base.",
        "rules": [
@@ -4588,6 +4632,10 @@ window.UNITS.t4={
      "y": "The inverse runs the ratio backwards: it takes the ratio of the sides and gives the acute angle that has it."
     },
     {
+     "f": "[[geo auto 220 170 | poly 0,0 8.66,0 8.66,5 | rt 8.66,0 0,0 8.66,5 | side 8.66,5 8.66,0 1 | side 0,0 8.66,5 2 | ang 0,0 8.66,0 8.66,5 30°]]",
+     "c": "The opposite side is half of the hypotenuse."
+    },
+    {
      "k": "Going forwards, $\\sin 30^\\circ = \\dfrac12$."
     }
    ],
@@ -4809,6 +4857,10 @@ window.UNITS.t4={
      "r": "Take the angle between the pole and any line on the ground through its foot."
     },
     {
+     "f": "[[geo auto 180 140 | seg -4,0 4,0 | bold 0,0 0,5 | rt 0,0 4,0 0,5 | tag 0,2.5 w pole | tag 3,0 s ground]]",
+     "c": ""
+    },
+    {
      "k": "Seen from the east, the north or anywhere else, a pole that does not lean looks square to the ground."
     }
    ],
@@ -4865,6 +4917,10 @@ window.UNITS.t4={
      "y": "Opening the angle facing $c$ past $90^\\circ$ pushes its ends apart, so $c$ grows longer than in the right triangle. Closing it makes $c$ shorter."
     },
     {
+     "f": "[[geo auto 230 160 | poly 0,0 14,0 6.321,6.406 | side 14,0 0,0 14 | side 6.321,6.406 14,0 10 | side 0,0 6.321,6.406 9 | ang 6.321,6.406 0,0 14,0 obtuse]]",
+     "c": "The longest side is a little too long for a right angle."
+    },
+    {
      "k": "With $13$ instead, $169 < 181$ and the triangle would be acute."
     }
    ],
@@ -4907,6 +4963,10 @@ window.UNITS.t4={
    "sol": [
     {
      "p": "Put the pattern $1$, $\\sqrt3$, $2$ on the triangle, then read the side next to $30^\\circ$."
+    },
+    {
+     "f": "[[geo auto 220 170 | poly 0,0 8.66,0 8.66,5 | rt 8.66,0 0,0 8.66,5 | side 8.66,0 0,0 √3 | side 8.66,5 8.66,0 1 | side 0,0 8.66,5 2 | ang 0,0 8.66,0 8.66,5 30° | ang 8.66,5 0,0 8.66,0 60°]]",
+     "c": "The side next to $30^\\circ$ is the longer leg."
     },
     {
      "w": "$\\cos 30^\\circ = \\dfrac{\\sqrt3}{2}$",
@@ -6284,6 +6344,10 @@ window.UNITS.t4={
      "y": "Only a right angle makes the squares balance. A wider angle makes $c^2$ too big and a sharper one too small."
     },
     {
+     "f": "[[geo auto 230 160 | poly 0,0 26,0 3.846,9.231 | side 26,0 0,0 26 | side 3.846,9.231 26,0 24 | side 0,0 3.846,9.231 10 | rt 3.846,9.231 0,0 26,0]]",
+     "c": "The right angle is opposite the longest side."
+    },
+    {
      "k": "$10$, $24$, $26$ is $5$, $12$, $13$ doubled."
     }
    ],
@@ -6338,6 +6402,10 @@ window.UNITS.t4={
       ]
      ],
      "y": "It is half of a square cut along its diagonal, and $1^2 + 1^2 = (\\sqrt{2})^2$."
+    },
+    {
+     "f": "[[geo auto 220 170 | poly 0,0 4,0 4,4 | rt 4,0 0,0 4,4 | side 4,0 0,0 1 | side 4,4 4,0 1 | side 0,0 4,4 √2 | ang 0,0 4,0 4,4 45° | ang 4,4 0,0 4,0 45°]]",
+     "c": ""
     },
     {
      "k": "$45 + 45 + 90 = 180$."

@@ -76,6 +76,7 @@ $f(x) = 2x$ and $g(x) = x - 3$. What is $f(g(5))$?
 - $20$ :: This multiplies. ::: Multiplied $f(5) = 10$ by $g(5) = 2$.
 - $12$ :: This adds. ::: Added $f(5) = 10$ and $g(5) = 2$.
 ~plan The function written inside acts first, so start with $g(5)$.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 5 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 f | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]] || $g$ is inside, so it works first.
 >> $g(5) = 5 - 3 = 2$ || Put $5$ into the inside function.
 >> $f(2) = 2(2) = 4$ || Put that result into the outside function.
 ~rule Composite function | $f$ is outside and $g$ is inside

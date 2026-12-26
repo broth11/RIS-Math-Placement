@@ -20,6 +20,7 @@ In a class, every student who studies French also studies history. What is $P(\t
 - $P(\text{history})$ :: This would mean that the events are independent. ::: Ignored that knowing about French settles the history question.
 - It cannot be found without numbers :: The statement gives it directly. ::: Missed that the sentence itself fixes the overlap.
 ~plan Restrict attention to the French students and ask how many of them study history.
+>> [[geo auto 220 170 | circ 0,0 3 | circ 0.6,-0.3 1.4 | name -1.6,1.4 H | name 0.6,-0.3 F]] || The circle $F$ is completely inside the circle $H$.
 >> $P(H \mid F) = \dfrac{P(H \cap F)}{P(F)}$ || Let $F$ be French and $H$ be history.
 ~rule Conditional probability
 >> $P(H \cap F) = P(F)$ || Every French student is also in the history group.

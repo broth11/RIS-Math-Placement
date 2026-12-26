@@ -34,6 +34,7 @@ If $\sin\theta = 0.5$ and $\theta$ is acute, then $\theta =$
 - $50^\circ$ :: The ratio is not the angle. ::: Read the ratio as a share of $100$. The sine does not grow in step with the angle.
 ~plan The ratio is known and the angle is wanted, so undo the sine.
 >> $\theta = \sin^{-1}(0.5) = 30^\circ$ || Use the inverse sine.
+>> [[geo auto 220 170 | poly 0,0 8.66,0 8.66,5 | rt 8.66,0 0,0 8.66,5 | side 8.66,5 8.66,0 1 | side 0,0 8.66,5 2 | ang 0,0 8.66,0 8.66,5 30°]] || The opposite side is half of the hypotenuse.
 ~rule Inverse trigonometric ratio | the ratio is $\sin\theta = 0.5$
 ~check Going forwards, $\sin 30^\circ = \dfrac12$.
 ?? asin(R(1,2))==pi/6
@@ -84,6 +85,7 @@ The angle between a vertical pole and level ground is
 - $180^\circ$ :: That is a straight line. ::: $180^\circ$ is a straight line, with no turn up from the ground.
 ~plan A vertical line meets level ground square, whichever direction you measure from.
 >> Perpendicular to the ground, so $90^\circ$ || Take the angle between the pole and any line on the ground through its foot.
+>> [[geo auto 180 140 | seg -4,0 4,0 | bold 0,0 0,5 | rt 0,0 4,0 0,5 | tag 0,2.5 w pole | tag 3,0 s ground]]
 ~check Seen from the east, the north or anywhere else, a pole that does not lean looks square to the ground.
 ~skip rule: this is a definition
 @@frq 1,2 | On-level | Solve with one angle
@@ -250,6 +252,7 @@ A triangle has sides $9$, $10$ and $14$. What kind of triangle is it?
 - Not a triangle :: Test whether the sides meet. ::: $9 + 10 = 19 > 14$, so they do.
 ~plan Square the longest side and compare it with the other two squares together.
 >> $14^2 = 196 > 9^2 + 10^2 = 181$ || Compare the squares.
+>> [[geo auto 230 160 | poly 0,0 14,0 6.321,6.406 | side 14,0 0,0 14 | side 6.321,6.406 14,0 10 | side 0,0 6.321,6.406 9 | ang 6.321,6.406 0,0 14,0 obtuse]] || The longest side is a little too long for a right angle.
 ~rule Acute and obtuse test | $c = 14$
 ~check With $13$ instead, $169 < 181$ and the triangle would be acute.
 @@mcq 9 | Common mistake
@@ -262,6 +265,7 @@ What is the exact value of $\cos 30^\circ$?
 - $\dfrac{\sqrt2}{2}$ :: That belongs to $45^\circ$. ::: $\sqrt2$ comes from the isosceles right triangle.
 - $\sqrt3$ :: A cosine cannot pass $1$. ::: $\sqrt3$ is $\tan 60^\circ$. A cosine is at most $1$.
 ~plan Put the pattern $1$, $\sqrt3$, $2$ on the triangle, then read the side next to $30^\circ$.
+>> [[geo auto 220 170 | poly 0,0 8.66,0 8.66,5 | rt 8.66,0 0,0 8.66,5 | side 8.66,0 0,0 √3 | side 8.66,5 8.66,0 1 | side 0,0 8.66,5 2 | ang 0,0 8.66,0 8.66,5 30° | ang 8.66,5 0,0 8.66,0 60°]] || The side next to $30^\circ$ is the longer leg.
 >> $\cos 30^\circ = \dfrac{\sqrt3}{2}$ || Divide the adjacent side by the hypotenuse.
 ~rule Cosine ratio | adjacent $\sqrt3$, hypotenuse $2$
 ~check $\dfrac{\sqrt3}{2} \approx 0.866$, close to $1$ as for a small angle.

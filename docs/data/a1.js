@@ -1083,6 +1083,10 @@ window.UNITS.a1={
        "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
       },
       {
+       "f": "[[plot -7 8 -10 20 | fn (x-3)*(x+2) | ha 14 | pt -4,14 sw (−4, 14) | pt 5,14 se (5, 14) | step 1 5]]",
+       "c": "The curve reaches the height $14$ at the two solutions."
+      },
+      {
        "k": "In the original, $(5 - 3)(5 + 2) = 14$ and $(-4 - 3)(-4 + 2) = 14$."
       }
      ],
@@ -1141,6 +1145,10 @@ window.UNITS.a1={
         ]
        ],
        "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "f": "[[plot -7 3 -26 12 | fn (3*x-2)*(x+5) | pt -5,0 ne (−5, 0) | pt 0.667,0 se (⅔, 0) | step 1 5]]",
+       "c": "The graph of $y = (3x - 2)(x + 5)$ crosses at both solutions."
       },
       {
        "k": "Putting $x = \\tfrac23$ in gives $3x - 2 = 0$, and $x = -5$ gives $x + 5 = 0$."
@@ -1808,6 +1816,10 @@ window.UNITS.a1={
       {
        "w": "$3(x + 4)^2 - 41$",
        "r": "Write the square and combine $7 - 48 = -41$."
+      },
+      {
+       "f": "[[plot -9 1 -45 20 | fn 3*x^2+24*x+7 | pt -4,-41 s (−4, −41) | step 1 10]]",
+       "c": "The vertex agrees with $3(x + 4)^2 - 41$."
       },
       {
        "k": "At $x = 0$ the result is $3(16) - 41 = 7$, the same as the original."
@@ -2756,6 +2768,10 @@ window.UNITS.a1={
       {
        "w": "$x = \\dfrac{7 \\pm \\sqrt{129}}{10}$",
        "r": "Using it gives the exact solutions in one step."
+      },
+      {
+       "f": "[[plot -2 4 -8 14 | fn 5*x^2-7*x-4 | pt -0.436,0 sw −0.44 | pt 1.836,0 se 1.84 | step 1 2]]",
+       "c": "The graph of $y = 5x^2 - 7x - 4$ crosses the axis between whole numbers."
       },
       {
        "k": "The other three each have a shortcut: two factors, a square root on both sides, and a common factor."
@@ -4031,6 +4047,10 @@ window.UNITS.a1={
        "r": "Work out the square and the product."
       },
       {
+       "f": "[[plot -3 5 -2 18 | fn 2*x^2-3*x+5 | step 1 2]]",
+       "c": "The discriminant is negative, and the graph never reaches the $x$-axis."
+      },
+      {
        "k": "The parabola $y = 2x^2 - 3x + 5$ has its lowest point above the axis, so a negative value is expected."
       }
      ],
@@ -4143,6 +4163,10 @@ window.UNITS.a1={
        "p": "\"No real solutions\" is a statement about the sign of the discriminant. Write it with $k$ in place."
       },
       {
+       "f": "[[plot -12 6 -4 30 | fn x^2+6*x+16 | fd x^2+8*x+16 | tag 0.2,18 e k = 6 | tag -8.4,18 w k = 8 | step 2 5]]",
+       "c": "With $k = 8$ the graph touches the axis. With $k = 6$ it stays above it."
+      },
+      {
        "w": "$k^2 - 4(1)(16) < 0$",
        "r": "Substitute into $b^2 - 4ac$ and make it negative.",
        "rules": [
@@ -4225,6 +4249,10 @@ window.UNITS.a1={
         ]
        ],
        "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
+      },
+      {
+       "f": "[[plot -3 5 -8 10 | fn 2*x^2-3*x-5 | dots -1,0 2.5,0 | tag 1.7,6.5 n a = 2, b = −3 | step 1 2]]",
+       "c": "Let $a$ and $b$ be the first two coefficients. One example: $2x^2 - 3x - 5 = 0$ has the discriminant $49$ and two rational solutions."
       },
       {
        "k": "An example: $x^2 - 7x = 0$ has discriminant $49$, factors as $x(x - 7)$ and has two solutions."
@@ -5524,6 +5552,10 @@ window.UNITS.a1={
      "sol": [
       {
        "p": "Subtract the whole of $g$. Brackets make sure that the minus sign reaches both of its terms."
+      },
+      {
+       "f": "[[plot -3 5 -6 12 | fn 10-x^2 ; -1.45 3.45 | fd x^2-4*x ; -1.45 3.45 | seg 1,9 1,-3 cc | tag 1,4.5 e d(x) | tag -0.8,9.4 nw f | tag 2.6,-3.6 s g]]",
+       "c": "The distance is measured from the lower graph up to the upper one."
       },
       {
        "w": "$d(x) = (10 - x^2) - (x^2 - 4x)$",
@@ -7087,6 +7119,10 @@ window.UNITS.a1={
        "y": "Every item sold brings in the price once."
       },
       {
+       "f": "[[plot -12 22 -120 960 | fn (10+x)*(80-4*x) ; -10 20 | pt 5,900 n (5, 900) | step 5 200 | xl increases n | yl revenue R (dollars)]]",
+       "c": "The revenue rises at first and then falls."
+      },
+      {
        "k": "With $n = 1$, $11$ dollars times $76$ mugs is $836$, and the formula agrees."
       }
      ],
@@ -7689,6 +7725,10 @@ window.UNITS.a1={
      "sol": [
       {
        "p": "For steps of $1$, the second difference is linked to $a$ alone. Find that link with the general quadratic."
+      },
+      {
+       "f": "[[geo auto 320 150 | name 0,2 c | name 3.4,2 a + b + c | name 7.6,2 4a + 2b + c | name 1.6,1 a + b | name 5.4,1 3a + b | name 3.5,0 2a | seg 0.2,1.75 1.2,1.25 | seg 3,1.75 2,1.25 | seg 3.8,1.75 4.8,1.25 | seg 7.2,1.75 6.1,1.25 | seg 2,0.75 3.1,0.25 | seg 5,0.75 3.9,0.25]]",
+       "c": "Top row: the values at $x = 0, 1, 2$. Each lower row holds the differences."
       },
       {
        "w": "$y$: $\\; c, \\; a + b + c, \\; 4a + 2b + c$",
@@ -8669,6 +8709,10 @@ window.UNITS.a1={
          "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
         },
         {
+         "f": "[[geo auto 330 170 | plain 0,0 10,0 10,5 0,5 | poly 0.35,0.35 6.75,0.35 6.75,4.05 0.35,4.05 | part 0.7,0.7 3.7,0.7 3.7,3.1 0.7,3.1 | plain 10.6,0 15,0 15,5 10.6,5 | name 5,4.5 rational | name 3.5,3.5 integer | name 2.2,2.6 natural | name 12.8,4.5 irrational | dot 1.85,1.5 | tag 1.85,1.5 e 10 | dot 4.95,1.9 | tag 4.95,1.9 e −6 | dot 4.95,0.9 | tag 4.95,0.9 e −9]]",
+         "c": "Every number in an inner box also belongs to the boxes around it."
+        },
+        {
          "w": "Integer, rational, real",
          "r": "It is negative, so it is not natural or whole.",
          "m": "A1",
@@ -9401,6 +9445,10 @@ window.UNITS.a1={
          "h": "Method 1: Use the cycle of powers"
         },
         {
+         "f": "[[geo auto 230 220 | circ 0,0 1 | arr -1.4,0 1.45,0 | arr 0,-1.4 0,1.45 | pt 1,0 ne 1 | pt 0,1 ne i | pt -1,0 nw −1 | pt 0,-1 se −i | tag 1.45,0 e Re | tag 0,1.45 n Im]]",
+         "c": "Each multiplication by $i$ is a quarter turn, so four powers in a row cancel."
+        },
+        {
          "w": "$i^{10} = -1$, $\\; i^{11} = -i$, $\\; i^{12} = 1$, $\\; i^{13} = i$",
          "r": "Divide each exponent by $4$ and use the remainder.",
          "m": "M1",
@@ -9582,6 +9630,10 @@ window.UNITS.a1={
          "w": "$a = 2$ gives $b = 3$, and $a = -2$ gives $b = -3$, so the roots are $2 + 3i$ and $-2 - 3i$",
          "r": "Substitute into $b = \\tfrac6a$.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto 230 230 | arr -4.05,0 4.05,0 | arr 0,-4.05 0,4.05 | tag 4.05,0 e Re | tag 0,4.05 n Im | arr 0,0 2,3 | dot 2,3 | tag 2,3 ne 2 + 3i | arr 0,0 -2,-3 | dot -2,-3 | tag -2,-3 sw −2 − 3i]]",
+         "c": "The two square roots are opposite each other."
         },
         {
          "k": "Squaring, $(2 + 3i)^2 = 4 + 12i - 9 = -5 + 12i$."
@@ -9821,6 +9873,10 @@ window.UNITS.a1={
      "sol": [
       {
        "p": "Write both sides with a real part and an imaginary part, then compare them."
+      },
+      {
+       "f": "[[geo auto 230 230 | arr -4.05,0 4.05,0 | arr 0,-4.05 0,4.05 | tag 4.05,0 e Re | tag 0,4.05 n Im | arr 0,0 3,2 | dot 3,2 | tag 3,2 ne z | arr 0,0 3,-2 | dot 3,-2 | tag 3,-2 se conjugate | dash 3,-2 3,2 | tag 1.6,0 n a | tag 3,1 e b]]",
+       "c": "Let $a$ be the real part and let $b$ be the imaginary part. The conjugate is the reflection in the real axis."
       },
       {
        "w": "$a + bi = a - bi$",
@@ -10397,6 +10453,10 @@ window.UNITS.a1={
        "r": "Use $\\sqrt{49} = 7$."
       },
       {
+       "f": "[[plot -10 10 -10 110 | fn x^2+49 | pt 0,49 se (0, 49) | step 2 20]]",
+       "c": "The graph of $y = x^2 + 49$ never reaches the $x$-axis, so there are no real solutions."
+      },
+      {
        "k": "Squaring, $(7i)^2 = 49i^2 = -49$, and the same for $-7i$."
       }
      ],
@@ -10531,6 +10591,10 @@ window.UNITS.a1={
         ]
        ],
        "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "f": "[[plot -4 4 -45 40 | fn x^4+5*x^2-36 | pt -2,0 sw (−2, 0) | pt 2,0 se (2, 0) | tag 0,-24 e u = x² | step 1 10]]",
+       "c": "Let $u$ be $x^2$, so the graph is $y = u^2 + 5u - 36$. Only the two real solutions show on the graph."
       },
       {
        "k": "The real root $x = 2$ fits the first equation, because $2^4$ and $5 \\cdot 2^2$ are $16$ and $20$, total $36$."
@@ -10996,6 +11060,10 @@ window.UNITS.a1={
        "p": "One root that is not real brings a second one with it. Each root gives a factor."
       },
       {
+       "f": "[[geo auto 230 230 | arr -6.5,0 6.5,0 | arr 0,-6.5 0,6.5 | tag 6.5,0 e Re | tag 0,6.5 n Im | arr 0,0 2,5 | dot 2,5 | tag 2,5 e 2 + 5i | arr 0,0 2,-5 | dot 2,-5 | tag 2,-5 e 2 − 5i]]",
+       "c": "With real coefficients, the roots are mirror images."
+      },
+      {
        "w": "The other root is $2 - 5i$",
        "r": "The coefficients are real.",
        "rules": [
@@ -11070,6 +11138,10 @@ window.UNITS.a1={
      "sol": [
       {
        "p": "Add the two roots and multiply them. The imaginary parts should disappear in both."
+      },
+      {
+       "f": "[[geo auto 230 230 | arr -5.5,0 5.5,0 | arr 0,-5.5 0,5.5 | tag 5.5,0 e Re | tag 0,5.5 n Im | arr 0,0 3,4 | dot 3,4 | tag 3,4 e 3 + 4i | arr 0,0 3,-4 | dot 3,-4 | tag 3,-4 e 3 − 4i]]",
+       "c": "The imaginary parts cancel in the sum."
       },
       {
        "w": "$(3 + 4i) + (3 - 4i) = 6$",
@@ -11234,6 +11306,10 @@ window.UNITS.a1={
       {
        "w": "$a = 2$, so $y = 2(x^2 + 9)$",
        "r": "Solve for $a$."
+      },
+      {
+       "f": "[[plot -4 4 -3 40 | fn 2*(x^2+9) | fd x^2+9 | pt 1,20 e (1, 20) | step 1 5]]",
+       "c": "The dashed graph is $y = x^2 + 9$. It misses the point."
       },
       {
        "k": "At $x = 1$ the new equation gives $2 \\times 10 = 20$, but $x^2 + 9$ gives only $10$."
@@ -12145,6 +12221,10 @@ window.UNITS.a1={
      "p": "The rule for second differences depends on the step in $x$. Here the step is $2$, not $1$."
     },
     {
+     "f": "[[geo auto 320 130 | name 0,2 0 | name 3,2 4 | name 6,2 16 | name 9,2 36 | name 1.5,1 4 | name 4.5,1 12 | name 7.5,1 20 | name 3,0 8 | name 6,0 8 | tag -1.2,2 w x² | seg 0.3,1.75 1.2,1.25 | seg 2.7,1.75 1.8,1.25 | seg 3.3,1.75 4.2,1.25 | seg 5.7,1.75 4.8,1.25 | seg 6.3,1.75 7.2,1.25 | seg 8.7,1.75 7.8,1.25 | seg 1.8,0.75 2.7,0.25 | seg 4.2,0.75 3.3,0.25 | seg 4.8,0.75 5.7,0.25 | seg 7.2,0.75 6.3,0.25]]",
+     "c": "Differences of $x^2$ when $x$ goes up in steps of $2$."
+    },
+    {
      "w": "$x^2$ at $0, 2, 4, 6$ gives $0, 4, 16, 36$",
      "r": "See what $y = x^2$ does with a step of $2$."
     },
@@ -12280,6 +12360,10 @@ window.UNITS.a1={
    "sol": [
     {
      "p": "Both options use the conjugate. Write $z$ with its two parts and compute each side."
+    },
+    {
+     "f": "[[geo auto 230 180 | arr -1,0 5.4,0 | arr 0,-1 0,4.6 | tag 5.4,0 e Re | tag 0,4.6 n Im | poly 0,0 4,0 4,3 | rt 4,0 0,0 4,3 | side 4,0 0,0 a | side 4,3 4,0 b | side 0,0 4,3 ∣z∣ | dot 4,3 | tag 4,3 ne z]]",
+     "c": "The modulus is the hypotenuse, so $|z|^2 = a^2 + b^2$."
     },
     {
      "w": "$z\\overline{z} = (a + bi)(a - bi) = a^2 + b^2$",
@@ -13080,6 +13164,10 @@ window.UNITS.a1={
         ]
        ],
        "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+      },
+      {
+       "f": "[[plot -4 9 -54 26 | fn 4*x^2-20*x-24 | dots -1,0 6,0 | xl k | yl discriminant | step 1 10]]",
+       "c": "The discriminant is negative between its zeros."
       },
       {
        "w": "$-1 < k < 6$",
@@ -15460,6 +15548,10 @@ window.UNITS.a1={
      "p": "The number inside the bracket changes the $x$-coordinate. The number outside changes the $y$-coordinate."
     },
     {
+     "f": "[[plot -1 12 -14 10 | fn (x-4)^2-6 | fd 2*((x-7)^2-6) | pt 4,-6 sw (4, −6) | pt 7,-12 se (?, ?) | step 1 2]]",
+     "c": "One example of $f$ is solid and the new graph is dashed."
+    },
+    {
      "w": "$x - 3 = 4$, so $x = 7$",
      "r": "Find the input that sends $4$ into $f$.",
      "rules": [
@@ -15826,6 +15918,10 @@ window.UNITS.a1={
       ]
      ],
      "y": "It is the distance from $0$ to the point $(a, b)$, by the Pythagorean theorem."
+    },
+    {
+     "f": "[[geo auto 240 240 | circ 0,0 7.071 | arr -9,0 9,0 | arr 0,-9 0,9 | tag 9,0 e Re | tag 0,9 n Im | seg 0,0 7,1 | seg 0,0 5,-5 | pt 7,1 ne 7 + i | pt 5,-5 se 5 − 5i]]",
+     "c": "Equal moduli are at the same distance from the origin."
     },
     {
      "k": "Both moduli are $\\sqrt{50} \\approx 7.07$. The others are $5.66$, $9.90$ and $6.93$."
@@ -16247,6 +16343,10 @@ window.UNITS.a1={
        "m": "A1"
       },
       {
+       "f": "[[plot -3 7 -5 9 | grid | fn 1/x+4 ; -3 -0.1 | fn 1/x+4 ; 0.1 7 | fd x | pt 4.236,4.236 se 2 + √5]]",
+       "c": "The positive solution is where $y = x$ meets $y = \\dfrac1x + 4$."
+      },
+      {
        "k": "$x \\approx 4.236$ and $\\tfrac1x \\approx 0.236$, which differ by $4$."
       }
      ],
@@ -16375,6 +16475,10 @@ window.UNITS.a1={
         ]
        ],
        "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+      },
+      {
+       "f": "[[plot -3 6 -8 8 | fn x^2-3*x-4 | dots -1,0 4,0 | xl k | step 1 2]]",
+       "c": "The graph of $y = k^2 - 3k - 4$ is below the axis between $-1$ and $4$."
       },
       {
        "w": "$-1 < k < 4$",
@@ -17067,6 +17171,10 @@ window.UNITS.a1={
        "h": "Method 1: From the equation"
       },
       {
+       "f": "[[geo auto 230 200 | arr -3.9,0 3.95,0 | arr 0,-3.9 0,3.95 | tag 3.95,0 e x | tag 0,3.95 n y | poly 0,0 3,0 3,-3 | rt 3,0 0,0 3,-3 | dot 3,-3 | tag 1.5,0 n 3 | tag 3,-1.5 e −3 | tag 1.5,-1.5 sw ∣z∣ | tag 3,-3 se 3 − 3i]]",
+       "c": "The modulus is the hypotenuse."
+      },
+      {
        "w": "$|z| = \\dfrac{|9 - 3i|}{|2 + i|} = \\dfrac{\\sqrt{90}}{\\sqrt5}$",
        "r": "Find the modulus of each number.",
        "m": "M1",
@@ -17272,6 +17380,10 @@ window.UNITS.a1={
        "p": "These are the $x$-intercepts of the graph. The equation is already a square and a number, so undo it."
       },
       {
+       "f": "[[plot 0 13 -10 12 | fn 0.5(x-6)^2-8 ; 0 12 | step 2 5 | xl x (hours) | yl T (°C) | pt 2,0 ne (?, 0) | pt 10,0 nw (?, 0)]]",
+       "c": "The temperature is $0$ where the graph crosses the axis."
+      },
+      {
        "w": "$0.5(x - 6)^2 = 8$, so $(x - 6)^2 = 16$",
        "r": "Set $T = 0$, add $8$, then multiply by $2$.",
        "m": "M1",
@@ -17344,6 +17456,10 @@ window.UNITS.a1={
        "p": "\"At most\" means that the graph is at or below a horizontal line. Find where they meet, then choose inside or outside."
       },
       {
+       "f": "[[plot 0 13 -10 12 | fn 0.5(x-6)^2-8 ; 0 12 | step 2 5 | xl x (hours) | yl T (°C) | ha -3.5 | pt 3,-3.5 sw (?, −3.5) | pt 9,-3.5 se (?, −3.5)]]",
+       "c": "Look for the part on or below the dashed line."
+      },
+      {
        "w": "$0.5(x - 6)^2 - 8 \\le -3.5$, so $(x - 6)^2 \\le 9$",
        "r": "Add $8$ and multiply by $2$.",
        "m": "M1",
@@ -17400,6 +17516,10 @@ window.UNITS.a1={
         ]
        ],
        "y": "Every point moves $a$ units across and $b$ units up, so the shape, the size and the way it faces all stay the same."
+      },
+      {
+       "f": "[[plot 0 15 -10 14 | fd 0.5(x-6)^2-8 ; 0 12 | fn 0.5(x-8)^2-5 ; 2 14 | arr 6,-8 8,-5 | pt 6,-8 sw (6, −8) | pt 8,-5 e (8, −5) | step 2 5 | xl x (hours) | yl T (°C)]]",
+       "c": "The whole curve moves $2$ right and $3$ up."
       },
       {
        "w": "$T = 0.5(x - 8)^2 - 5$",
@@ -17851,6 +17971,10 @@ window.UNITS.a1={
        "p": "The coefficients are real, so the second solution needs no new working."
       },
       {
+       "f": "[[geo auto 230 230 | arr -4.05,0 4.05,0 | arr 0,-4.05 0,4.05 | tag 4.05,0 e Re | tag 0,4.05 n Im | arr 0,0 1,3 | dot 1,3 | tag 1,3 e 1 + 3i | arr 0,0 1,-3 | dot 1,-3 | tag 1,-3 e 1 − 3i]]",
+       "c": "The roots are mirror images. The modulus is the length of the arrow."
+      },
+      {
        "w": "The other solution is $1 - 3i$",
        "r": "Change the sign of the imaginary part.",
        "m": "A1",
@@ -17952,6 +18076,10 @@ window.UNITS.a1={
        "w": "$y = -2(x^2 - 2x + 10) = -2x^2 + 4x - 20$",
        "r": "Multiply all three terms by $-2$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -4 6 -70 5 | fn -2*x^2+4*x-20 | pt 1,-18 n (1, −18) | step 1 10]]",
+       "c": "The graph never reaches the $x$-axis, as expected for imaginary roots."
       },
       {
        "k": "In vertex form it is $-2(x - 1)^2 - 18$. It opens downward from below the axis, so it has no real zeros."

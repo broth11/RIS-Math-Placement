@@ -110,6 +110,7 @@ $x$ varies directly with $y$ and $y = 45$ when $x = 9$. Which equation is right?
 - $y = \dfrac{x}{5}$ :: This gives $\tfrac95$ at $x = 9$. ::: Turned the quotient over. $\dfrac yx = \dfrac{45}{9} = 5$.
 ~plan "Varies directly" fixes the quotient $\dfrac yx$. Find it from the given pair.
 >> $\dfrac yx = \dfrac{45}{9} = 5$, so $y = 5x$ || Divide $y$ by $x$, then multiply up.
+>> [[plot -1 12 -5 60 | fn 5*x ; 0 12 | guide 9,0 9,45 | guide 0,45 9,45 | pt 9,45 nw (9, 45) | step 3 15]] || Direct variation is a line through the origin.
 ~rule Direct variation | $x = 9$, $y = 45$
 ~check $5 \times 9 = 45$, which matches the given pair.
 @@mcq Conclusion
@@ -833,6 +834,7 @@ The average cost in dollars of one T-shirt, when $n$ shirts are printed, is $C(n
 ~plan An asymptote of this kind describes what happens as $n$ gets very large.
 >> $C(n) = 3 + \dfrac{450}{n}$ || Split the fraction.
 ~rule Splitting a fraction
+>> [[plot -5 105 -2 24 | fn (450+3*x)/x ; 20 105 | ha 3 | step 20 5 | xl shirts n | yl cost (dollars)]] || The curve gets closer to $y = 3$ but stays above it.
 >> As $n$ grows, $\dfrac{450}{n}$ shrinks towards $0$ || See what is left when $n$ is large.
 ~check $C(450) = 4$ and $C(4500) = 3.1$, coming down towards $3$.
 @@mcq First step
@@ -842,6 +844,7 @@ A drink put in a fridge has temperature $T(t) = 4 + \dfrac{144}{t + 8}$ degrees 
 - $t > 4$ :: $4$ belongs to the temperature. ::: $4$ is the level the temperature approaches. It says nothing about time.
 - All real $t$ :: Think about $t = -8$. ::: The formula has no value at $-8$, and negative times are before the drink went in.
 ~plan "In this context" asks which inputs the story allows, not only which the formula allows.
+>> [[plot -2 42 -2 26 | fn 4+144/(x+8) ; 0 42 | pt 0,22 ne start | step 10 5 | xl time t (min) | yl T (°C)]] || The graph starts when the drink goes in, at $t = 0$.
 >> $t \ge 0$ || Start time when the drink goes into the fridge.
 ~rule Domain and range | domain: the times that happen
 ~check $t = 0$ gives $T = 4 + 18 = 22$, a sensible room temperature.
@@ -856,6 +859,7 @@ For $T(t) = 4 + \dfrac{144}{t + 8}$ with $t \ge 0$, what is the range?
 >> $T \to 4$ as $t \to \infty$ || The fraction shrinks towards $0$.
 ~rule Reciprocal function | $a = 144$, $h = -8$, $k = 4$
 >> $4 < T \le 22$ || Include $22$, which happens, and leave out $4$, which does not.
+>> [[plot -2 42 -2 26 | fn 4+144/(x+8) ; 0 42 | pt 0,22 ne (0, 22) | ha 4 | step 10 5 | xl time t (min) | yl T (°C)]] || The heights go from $22$ down towards $4$, but never reach $4$.
 ~check $T(136) = 4 + 1 = 5$, between the two ends.
 @@mcq Conclusion
 The cost in thousands of dollars of removing $p$ percent of the waste from a lake is $K(p) = \dfrac{40p}{100 - p}$. What does the asymptote $p = 100$ mean?
@@ -864,6 +868,7 @@ The cost in thousands of dollars of removing $p$ percent of the waste from a lak
 - The cost never passes $\$100\,000$ :: Try $p = 90$. ::: $K(90) = 360$, which is already $\$360\,000$.
 - No waste can be removed after $p = 50$ :: Try $p = 80$. ::: The model gives a finite cost for every $p$ below $100$.
 ~plan A vertical asymptote sits where the denominator is zero. Look at the values just before it.
+>> [[plot -5 115 -40 800 | fn 40*x/(100-x) ; 0 95.2 | vd 100 | step 25 200 | xl p | yl cost]] || Near $p = 100$ the curve rises without limit.
 >> $100 - p \to 0$, so $K(p)$ grows without limit || Let $p$ get close to $100$.
 ~rule Excluded values
 ~check $K(90) = 360$ and $K(99) = 3960$, rising very fast.

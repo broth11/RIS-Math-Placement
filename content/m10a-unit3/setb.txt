@@ -47,6 +47,7 @@ Which question has the answer $\dfrac{8!}{5!}$?
 >> $\dfrac{8!}{5!} = 8 \times 7 \times 6$ || Cancel the factors $5 \times 4 \times 3 \times 2 \times 1$.
 ~rule Factorial | $8! = 8 \times 7 \times 6 \times 5!$
 >> Three places in order, with no repeats || Match the shrinking number of choices with first, second and third.
+>> [[geo auto 150 70 | part 0,0 1.4,0 1.4,1.2 0,1.2 | name 0.7,0.6 8 | part 1.7,0 3.1,0 3.1,1.2 1.7,1.2 | name 2.4,0.6 7 | part 3.4,0 4.8,0 4.8,1.2 3.4,1.2 | name 4.1,0.6 6]] || Three places in order, with one choice fewer each time.
 ~rule Permutations | $n = 8$, $r = 3$
 ~check It is $336$. The other questions give $56$, $40\,320$ and $512$.
 ?? factorial(8)/factorial(5)==336 and factorial(8)==40320 and 8**3==512
@@ -70,6 +71,7 @@ Out of $1000$ emails, $200$ are spam. The word "win" is in $90$ of the spam emai
 - $0.09$ :: Can the email be one without "win"? ::: This is $90$ out of all $1000$ emails.
 - $0.2$ :: Did you use the new information? ::: This is the probability of spam before the word was seen.
 ~plan The word "win" is the thing you know. So the bottom of the fraction counts only the emails with that word.
+>> [[geo auto 320 60 | part 0,0 8.6,0 8.6,1.2 0,1.2 | name 4.3,0.6 spam: 90 | poly 8.6,0 12,0 12,1.2 8.6,1.2 | name 10.3,0.6 not spam: 10]] || This bar is every email that contains "win".
 >> $90 + 10 = 100$ emails contain "win" || Add both sources of the word.
 >> $\dfrac{90}{100} = 0.9$ || Put the spam ones over all of them.
 ~rule Bayes' formula | cause: spam, result: "win"
@@ -93,6 +95,7 @@ $X \sim B(10, 0.5)$. Which probability is equal to $P(X \le 3)$?
 - $P(X > 7)$ :: Does this include $X = 7$? ::: Left out $X = 7$, which matches $X = 3$.
 - $P(X = 7)$ :: How many values does $P(X \le 3)$ cover? ::: Matched only the one value $X = 3$.
 ~plan With $p = 0.5$, success and failure are equally likely. So the distribution is the same from both ends.
+>> [[bars 0.0010 0.0098 0.0439 0.1172 0.2051 0.2461 0.2051 0.1172 0.0439 0.0098 0.0010 | 0 1 2 3 4 5 6 7 8 9 10 | xl number of successes | yl probability | hl 1,2,3,4]] || The distribution is symmetric, so the left end matches the right end.
 >> $3$ or fewer successes match $3$ or fewer failures || Swap the words success and failure.
 ~rule Binomial probability | $n = 10$, $p = 0.5$, and $1 - p = 0.5$
 >> $3$ or fewer failures means $7$ or more successes || There are $10$ trials in total.
@@ -123,6 +126,7 @@ $X$ is normal and $P(X < k) = 0.35$. What do you know about $k$?
 >> $P(X < \text{mean}) = 0.5$ || The mean cuts the curve in half.
 ~rule Normal curve symmetry | half of the area on each side
 >> $0.35 < 0.5$, so $k$ is to the left of the mean || A smaller left area means a smaller value.
+>> [[normal 0 1 | -oo -0.385 | in 35% | lab k]] || The shaded area is less than half, so $k$ is left of the mean.
 ~check The inverse normal with area $0.35$, mean $0$ and standard deviation $1$ gives $-0.385$, below the mean.
 ?? near(_n.ppf(0.35),-0.385)
 @@frq 1 | On-level | Factorials with letters
@@ -146,6 +150,7 @@ $X$ is normal and $P(X < k) = 0.35$. What do you know about $k$?
 A locker code has three different letters from A, B, C, D, E, F, G, H, followed by two digits from $0$ to $9$. The digits can repeat.
 (a) [2] How many codes are possible?
 ~plan Fill the five places from left to right. The letters run out, but the digits do not.
+>> [[geo auto 260 70 | part 0,0 1.4,0 1.4,1.2 0,1.2 | name 0.7,0.6 8 | part 1.7,0 3.1,0 3.1,1.2 1.7,1.2 | name 2.4,0.6 7 | part 3.4,0 4.8,0 4.8,1.2 3.4,1.2 | name 4.1,0.6 6 | part 5.1,0 6.5,0 6.5,1.2 5.1,1.2 | name 5.8,0.6 10 | part 6.8,0 8.2,0 8.2,1.2 6.8,1.2 | name 7.5,0.6 10]] || Three letters without repeats, then two digits.
 >> $8 \times 7 \times 6 \times 10 \times 10$ || Write the number of choices for each place. || M1
 ~rule Multiplication principle | $8$, $7$, $6$, $10$ and $10$ choices
 >> $= 33\,600$ || Multiply. $336 \times 100$ || A1
@@ -154,6 +159,7 @@ A locker code has three different letters from A, B, C, D, E, F, G, H, followed 
 ?? 8*7*6*100==33600
 (b) [3] How many of the codes start with a vowel (A or E) and have two different digits?
 ~plan Start with the place that has the strictest rule. Then see what is left for the others.
+>> [[geo auto 260 70 | part 0,0 1.4,0 1.4,1.2 0,1.2 | name 0.7,0.6 2 | part 1.7,0 3.1,0 3.1,1.2 1.7,1.2 | name 2.4,0.6 7 | part 3.4,0 4.8,0 4.8,1.2 3.4,1.2 | name 4.1,0.6 6 | part 5.1,0 6.5,0 6.5,1.2 5.1,1.2 | name 5.8,0.6 10 | part 6.8,0 8.2,0 8.2,1.2 6.8,1.2 | name 7.5,0.6 9]] || Fill the most restricted place first.
 >> $2$ choices for the first letter || Only A and E are allowed. || M1
 >> $7 \times 6$ for the other letters, $10 \times 9$ for the digits || No letter is used twice, and the second digit is different from the first. || M1
 ~rule Multiplication principle | five places in all
@@ -296,6 +302,7 @@ $X$ takes the values $1, 2, 3, 4$, and $P(X = x) = kx$, where $k$ is a constant.
 A quiz has $8$ questions, each with $5$ choices and one correct answer. A student guesses every answer.
 (a) [2] Find the probability of exactly $2$ correct answers.
 ~plan The number of trials is fixed and each guess has the same chance. That is a binomial situation.
+>> [[bars 0.1678 0.3355 0.2936 0.1468 0.0459 0.0092 0.0011 0.0001 | 0 1 2 3 4 5 6 7 | xl number of correct answers | yl probability | hl 3]] || The darker bar is the probability that is wanted.
 >> $\dbinom82(0.2)^2(0.8)^6$ || Two successes and six failures, in any order. || M1
 ~rule Binomial probability | $n = 8$, $p = 0.2$, $k = 2$
 >> $= 0.294$ || Use the binomial PD command, or multiply. || A1
@@ -304,6 +311,7 @@ A quiz has $8$ questions, each with $5$ choices and one correct answer. A studen
 ?? near(28*0.04*0.8**6,0.294)
 (b) [2] Find the probability that the **first** correct answer is on question $3$.
 ~plan The order is fixed here: wrong, wrong, correct. So there is only one path, and nothing to choose.
+>> [[geo auto 310 60 | poly 0,0 4,0 4,1.2 0,1.2 | name 2,0.6 wrong 0.8 | poly 4,0 8,0 8,1.2 4,1.2 | name 6,0.6 wrong 0.8 | part 8,0 12,0 12,1.2 8,1.2 | name 10,0.6 right 0.2]] || Only one order works.
 >> $0.8 \times 0.8 \times 0.2$ || Multiply along the path. What happens later does not matter. || M1
 ~rule Independent events | wrong $0.8$, correct $0.2$
 >> $= 0.128$ || Work out the product. || A1
@@ -322,6 +330,7 @@ An archer hits the target with probability $0.85$. The shots are independent.
 ?? 40*R(85,100)==34
 (b) [2] The archer takes $20$ shots. Find the probability of at least $18$ hits.
 ~plan "At least $18$" is $18$, $19$ or $20$. The calculator adds from the bottom, so use the opposite.
+>> [[bars 0.0011 0.0046 0.0160 0.0454 0.1028 0.1821 0.2428 0.2293 0.1368 0.0388 | 11 12 13 14 15 16 17 18 19 20 | xl number of hits | yl probability | hl 8,9,10]] || The darker bars show at least $18$ hits.
 >> $P(X \ge 18) = 1 - P(X \le 17)$ || Let $X$ be the number of hits, $X \sim B(20, 0.85)$. || M1
 ~rule Complement rule | the opposite of at least $18$ is at most $17$
 >> $= 1 - 0.595 = 0.405$ || Use the binomial CD command with $n = 20$ and $p = 0.85$. || A1
@@ -400,6 +409,7 @@ A company asks $120$ customers how they shop. $70$ customers are under $30$, and
 ?? R(70,120)*R(60,120)!=R(42,120)
 (d) [3] Two different customers under $30$ are chosen at random. Find the probability that one shops online and the other shops in the store.
 ~plan There are $42$ online and $28$ in the store. The two can be chosen in either order, so there are two paths.
+>> [[tree web 42/70 > web 41/69, shop 28/69 | shop 28/70 > web 42/69, shop 27/69]] || Web means online, and shop means in the store. Two paths give one of each.
 >> $\dfrac{42}{70} \times \dfrac{28}{69}$ || Follow one path: online, then store. The second bottom is smaller by $1$. || M1
 ~rule Tree diagram paths | without replacement
 >> $2 \times \dfrac{42}{70} \times \dfrac{28}{69}$ || Double it for the other order. || M1
@@ -411,6 +421,7 @@ A company asks $120$ customers how they shop. $70$ customers are under $30$, and
 A student has $5$ different novels and $4$ different poetry books.
 (a) [2] In how many ways can all $9$ books stand on a shelf with the novels on the left and the poetry on the right?
 ~plan There are two separate jobs: order the novels, then order the poetry books.
+>> [[geo auto 320 60 | poly 0,0 1,0 1,1.3 0,1.3 | poly 1.1,0 2.1,0 2.1,1.3 1.1,1.3 | poly 2.2,0 3.2,0 3.2,1.3 2.2,1.3 | poly 3.3,0 4.3,0 4.3,1.3 3.3,1.3 | poly 4.4,0 5.4,0 5.4,1.3 4.4,1.3 | part 5.8,0 6.8,0 6.8,1.3 5.8,1.3 | part 6.9,0 7.9,0 7.9,1.3 6.9,1.3 | part 8,0 9,0 9,1.3 8,1.3 | part 9.1,0 10.1,0 10.1,1.3 9.1,1.3 | name 0.5,0.65 N | name 1.6,0.65 N | name 2.7,0.65 N | name 3.8,0.65 N | name 4.9,0.65 N | name 6.3,0.65 P | name 7.4,0.65 P | name 8.5,0.65 P | name 9.6,0.65 P]] || Novels (N) are arranged on the left and poetry (P) on the right.
 >> $5! \times 4!$ || Order each group on its own side, then multiply. || M1
 ~rule Factorial | $5! = 120$ and $4! = 24$
 ~rule Multiplication principle | two jobs
@@ -439,6 +450,7 @@ A student has $5$ different novels and $4$ different poetry books.
 ?? binomial(9,3)-binomial(5,3)==74 and 40+30+4==74
 (d) [3] In how many ways can all $9$ books stand on a shelf with the $4$ poetry books next to each other?
 ~plan Tie the poetry books together into one block. The block can be anywhere among the novels.
+>> [[geo auto 320 60 | poly 0,0 1,0 1,1.3 0,1.3 | name 0.5,0.65 N | poly 1.1,0 2.1,0 2.1,1.3 1.1,1.3 | name 1.6,0.65 N | poly 6.9,0 7.9,0 7.9,1.3 6.9,1.3 | name 7.4,0.65 N | poly 8,0 9,0 9,1.3 8,1.3 | name 8.5,0.65 N | poly 9.1,0 10.1,0 10.1,1.3 9.1,1.3 | name 9.6,0.65 N | part 2.3,-0.15 6.7,-0.15 6.7,1.45 2.3,1.45 | name 2.85,0.65 P | name 3.95,0.65 P | name 5.05,0.65 P | name 6.15,0.65 P]] || One example. The four poetry books move as one block.
 >> $6!$ ways to order the block and the $5$ novels || Count the block as one object, so there are $6$ objects. || M1
 ~rule Factorial | $6! = 720$
 >> $4!$ ways to order the books inside the block || The poetry books can change places in the block. || M1
@@ -462,6 +474,7 @@ A player's first serve is in with probability $0.6$. When it is in, the player w
 ?? R(6,10)*R(3,4)+R(4,10)*R(1,2)==R(65,100)
 (b) [2] The player wins the point. Find the probability that the first serve was in.
 ~plan The result is known, and you want the cause. Put one winning path over all the winning paths.
+>> [[geo auto 320 60 | part 0,0 8.3,0 8.3,1.2 0,1.2 | name 4.15,0.6 in: 0.45 | poly 8.3,0 12,0 12,1.2 8.3,1.2 | name 10.15,0.6 out: 0.20]] || This bar is every point that is won, $0.65$ in total.
 >> $\dfrac{0.6 \times 0.75}{0.6 \times 0.75 + 0.4 \times 0.5}$ || The top is the path in-win. || M1
 ~rule Bayes' formula | cause: in, result: win
 >> $= \dfrac{0.45}{0.65} = 0.692$ || Divide the unrounded numbers. || A1
@@ -470,6 +483,7 @@ A player's first serve is in with probability $0.6$. When it is in, the player w
 ?? R(45,65)==R(9,13)
 (c) [2] The player wins each serving point with probability $0.65$, independently. Find the probability of winning exactly $6$ of the next $8$.
 ~plan There is a fixed number of points and one probability for each. The order of the wins does not matter.
+>> [[bars 0.0002 0.0033 0.0217 0.0808 0.1875 0.2786 0.2587 0.1373 0.0319 | 0 1 2 3 4 5 6 7 8 | xl points won | yl probability | hl 7]] || The darker bar is the probability that is wanted.
 >> $\dbinom86(0.65)^6(0.35)^2$ || Six wins and two losses. || M1
 ~rule Binomial probability | $n = 8$, $p = 0.65$, $k = 6$
 >> $= 0.259$ || Use the binomial PD command. || A1

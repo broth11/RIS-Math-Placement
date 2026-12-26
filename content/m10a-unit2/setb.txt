@@ -8,6 +8,7 @@ Which polynomial has a graph that goes down at **both** ends?
 >> $x^2 \cdot (-x) \cdot x = -x^4$ || Take the leading term of each factor in the first option.
 ~rule Degree of a product | $2 + 1 + 1 = 4$
 >> Both ends go down || The degree is even and the leading coefficient is negative.
+>> [[plot -4 5 -20 20 | fn x^2*(3-x)*(x+2) | step 1 5]] || One graph with the leading term $-x^4$. Both ends go down.
 ~rule End behavior | $n = 4$, $a = -1$
 ~check At $x = 10$ the value is $64 \times (-5) \times 11 < 0$, and at $x = -10$ it is $144 \times 15 \times (-9) < 0$.
 ?? Poly((x-2)**2*(5-x)*(x+1),x).LC()==-1 and degree((x-2)**2*(5-x)*(x+1),x)==4
@@ -112,6 +113,7 @@ $f$ is a polynomial with $f(2) = 5$ and $f(6) = -1$. Which must be true?
 - $f(4) = 2$ :: Is $f$ a line? ::: Took the middle of both intervals. That works only for a straight line.
 - $f$ has exactly one zero between $2$ and $6$ :: Could it cross the axis three times? ::: There is at least one zero, but there may be more.
 ~plan The graph goes from height $5$ to height $-1$ without a break. Ask which heights it cannot avoid.
+>> [[plot -1 8 -3 7 | fn 5-1.5*(x-2) ; 2 6 | ha 3 | dots 3.333,3 | pt 2,5 ne (2, 5) | pt 6,-1 sw (6, −1)]] || Any unbroken graph from one point to the other crosses the dashed line.
 >> $-1 < 3 < 5$ || Compare $3$ with the heights at the two ends.
 >> $f(x) = 3$ for some $x$ between $2$ and $6$ || The graph is continuous, so it passes through every height in between.
 ~rule Intermediate value theorem | $k = 3$, from $5$ to $-1$
@@ -124,6 +126,7 @@ A function has $f(2) = 5$ and $f(-2) = -5$. What can you conclude?
 - It is even :: What would $f(-2)$ be for an even function? ::: Mixed up the two definitions. An even function gives equal values.
 - It is neither even nor odd :: Does this pair break the rule for an odd function? ::: The pair fits an odd function, so odd is still possible.
 ~plan Test each definition with the pair. One example can break a rule, but it cannot prove one.
+>> [[plot -4 4 -8 8 | pt 2,5 e (2, 5) | pt -2,-5 w (−2, −5) | seg -2,-5 2,5 -- | step 1 2]] || The two points are a half turn apart, but nothing is known about the others.
 >> $f(-2) \ne f(2)$, so $f$ is not even || An even function would give $5$ again.
 ~rule Even function | $x = 2$
 >> $f(-2) = -f(2)$ fits an odd function, but only at $x = 2$ || Other values of $x$ are not known.
@@ -145,6 +148,7 @@ $P(x) = k(x - 2)(x + 1)^2(3 - x)$, and the $y$-intercept of the graph is $12$.
 >> $-2 \cdot x \cdot x^2 \cdot (-x) = 2x^4$ || Take the leading term of each factor. || M1
 ~rule Leading term | degree $1 + 2 + 1 = 4$
 >> $P(x) \to \infty$ at both ends || The degree is even and the leading coefficient is positive. || A1
+>> [[plot -3 5 -14 26 | fn 2*(x-2)*(x+1)^2*(x-3) | pt 0,12 nw (0, 12) | step 1 5]] || The graph passes through $(0, 12)$ and goes up at both ends.
 ~rule End behavior | $n = 4$, $a = 2$
 ~check At $x = 10$ the value is $-2 \times 8 \times 121 \times (-7)$, which is large and positive.
 = Up at both ends
@@ -227,6 +231,7 @@ A concrete beam has length $2x$ cm. Its rectangular end is $(x + 4)$ cm by $(x +
 >> $x^3 - 2x^2 + 3x - 6 = (x - 2)(x^2 + 3)$ || Factor by grouping: $x^2(x - 2) + 3(x - 2)$. || M1
 ~rule Factoring by grouping | common bracket $x - 2$
 >> $x^2 + 3 = 0$ has no real solutions, so $2$ is the only real zero || $x^2$ would have to be $-3$. || R1
+>> [[plot -3 4 -20 16 | fn x^3-2*x^2+3*x-6 | pt 2,0 se (2, 0) | step 1 5]] || The graph crosses the $x$-axis once.
 ~rule A square is never negative | $x^2 + 3 \ge 3$
 ~check The discriminant of $x^2 + 3$ is $0 - 12$, which is negative.
 = $k = 2$, and $P(x) = (x - 2)(x^2 + 3)$
@@ -259,6 +264,7 @@ A concrete beam has length $2x$ cm. Its rectangular end is $(x + 4)$ cm by $(x +
 >> $2(x + 3)(x^2 - 4x + 5)$ || Add the third factor and the leading coefficient. || M1
 ~rule Factor theorem | $c = -3$
 >> $2(x^3 - x^2 - 7x + 15) = 2x^3 - 2x^2 - 14x + 30$ || Expand, then multiply by $2$. || A1
+>> [[plot -5 5 -20 60 | fn 2*(x+3)*(x^2-4*x+5) | pt -3,0 se (−3, 0) | step 1 10]] || The only real zero is $-3$.
 ~rule Distributive property | $x$ and $3$ each multiply three terms
 ~check The product of the zeros is $-3 \times 5 = -15$, and $-\tfrac{30}{2} = -15$.
 = $2x^3 - 2x^2 - 14x + 30$
@@ -273,6 +279,7 @@ A concrete beam has length $2x$ cm. Its rectangular end is $(x + 4)$ cm by $(x +
 >> $x^4 - 4x^3 + 3x^2 + 2x - 6 = (x^2 - 2x + 2)(x^2 - 2x - 3)$ || Divide the quartic by the quadratic factor. || M1A1
 ~rule Polynomial long division | quotient $x^2 - 2x - 3$, remainder $0$
 >> $(x - 3)(x + 1) = 0$, so the other zeros are $3$ and $-1$ || Factor the quotient. || A1
+>> [[plot -3 5 -12 14 | fn x^4-4*x^3+3*x^2+2*x-6 | pt -1,0 sw (−1, 0) | pt 3,0 se (3, 0) | step 1 2]] || The graph shows the two real zeros.
 ~rule Factoring a trinomial | product $-3$, sum $-2$
 ~check The four zeros add to $4$, as the coefficient $-4$ says. Their product is $2 \times (-3) = -6$.
 = $1 \pm i$, $3$, $-1$
@@ -299,6 +306,7 @@ The graph shows a quartic polynomial. It touches the $x$-axis at $x = -1$.
 ~plan Turn "meet" into a zero. Subtract the two rules and look at the sign at each end.
 >> $x^4 - 3x - 5$ is $-7$ at $x = 1$ and $5$ at $x = 2$ || Subtract, then put in both ends. || M1
 >> The sign changes and a polynomial is continuous, so the difference is $0$ between $1$ and $2$ || Where the difference is $0$, the graphs meet. || R1
+>> [[plot -1 3 -2 18 | fn x^4 | fd 3*x+5 | pt 1,1 nw (1, 1) | pt 1,8 nw (1, 8) | pt 2,16 nw (2, 16) | pt 2,11 se (2, 11) | step 1 2]] || At $x = 1$ the curve is below the line. At $x = 2$ it is above.
 ~rule Intermediate value theorem | $k = 0$, from $-7$ to $5$
 ~check At $x = 1$ the heights are $1$ and $8$. At $x = 2$ they are $16$ and $11$, so the order has changed.
 = The difference changes sign, as required
@@ -420,6 +428,7 @@ $P(x) = x^3 + ax^2 + bx + 10$, and $x^2 - x - 2$ is a factor of $P(x)$.
 >> $1 - 6 + 3 + 10 = 8$ || Put in $x = 1$. || A1
 ~rule Remainder theorem | $c = 1$
 >> The graph passes through $(1, 8)$ || The remainder is the height of the graph at $x = 1$. || R1
+>> [[plot -3 7 -12 14 | fn x^3-6*x^2+3*x+10 | pt 1,8 ne (1, 8) | dots -1,0 2,0 5,0 | step 1 2]]
 ~check From the factors: $(1 - 2)(1 + 1)(1 - 5) = (-1)(2)(-4) = 8$.
 = $8$; the point $(1, 8)$ is on the graph
 ?? 1-6+3+10==8
@@ -454,6 +463,7 @@ Let $z = 2 + i$.
 >> $x^2 + 1 = 0$, so $x = \pm i$ || Solve for the zeros of the second factor. || A1
 ~rule Imaginary unit | $x^2 = -1$
 >> The other zeros are $2 - i$, $i$ and $-i$ || Include the conjugate of $2 + i$. || A1
+>> [[geo auto 230 230 | arr -2.7,0 2.7,0 | arr 0,-2.7 0,2.7 | tag 2.7,0 e Re | tag 0,2.7 n Im | arr 0,0 2,1 | dot 2,1 | tag 2,1 e 2 + i | arr 0,0 2,-1 | dot 2,-1 | tag 2,-1 e 2 − i | arr 0,0 0,1 | dot 0,1 | tag 0,1 nw i | arr 0,0 0,-1 | dot 0,-1 | tag 0,-1 sw −i]] || The four zeros come in mirror pairs.
 ~rule Conjugate roots | $2 + i$ and $2 - i$
 ~check The four zeros add to $4 + 0 = 4$, which matches the coefficient $-4$ of $x^3$.
 = $2 - i$, $i$, $-i$
@@ -465,6 +475,7 @@ The height of a rail track is $h(x) = 0.01x^3 - 0.3x^2 + 2x + 10$ meters, where 
 
 (a) [2] Find the greatest height of the track, and where it happens.
 ~plan Use the graph on the given domain. Compare the local maximum with the heights at the two ends.
+>> [[plot 0 21 0 16 | fn 0.01x^3-0.3x^2+2x+10 ; 0 20 | step 5 5 | xl x (m) | yl height h (m) | pt 4.226,13.85 n maximum]] || Use the calculator to find the highest point on the interval.
 >> The local maximum is $(4.23, 13.8)$ || Graph $h$ for $0 \le x \le 20$ and use G-Solv, then MAX. || M1
 ~rule Local and global extrema | higher than both ends, $h(0) = 10$ and $h(20) = 10$
 >> $13.8$ m, at $x = 4.23$ m || Read both coordinates, $(4.226\ldots, 13.84\ldots)$. || A1
@@ -473,6 +484,7 @@ The height of a rail track is $h(x) = 0.01x^3 - 0.3x^2 + 2x + 10$ meters, where 
 ?? near(R(1,100)*4.2265**3-0.3*4.2265**2+2*4.2265+10,13.8)
 (b) [2] State the range of $h$ for $0 \le x \le 20$.
 ~plan The range goes from the lowest height to the highest one. Look for the lowest point inside the domain.
+>> [[plot 0 21 0 16 | fn 0.01x^3-0.3x^2+2x+10 ; 0 20 | step 5 5 | xl x (m) | yl height h (m) | pt 4.226,13.85 n maximum | pt 15.774,6.15 s minimum]] || The range runs from the lowest to the highest point.
 >> The local minimum is $(15.8, 6.15)$ || Use G-Solv, then MIN. It is lower than both ends. || M1
 ~rule Local and global extrema | lowest point on $0 \le x \le 20$
 >> $6.15 \le h \le 13.8$ || Join it with the greatest height, $13.84\ldots$ m. || A1
@@ -483,6 +495,7 @@ The height of a rail track is $h(x) = 0.01x^3 - 0.3x^2 + 2x + 10$ meters, where 
 (c) [3] Show that the track is exactly $12$ m high at some point between $x = 7$ and $x = 8$, then find that point.
 ~plan Show that $12$ lies between the heights at the two ends. Then let the calculator find the point.
 >> $h(7) = 12.73$ and $h(8) = 11.92$ || Put in both ends. || M1
+>> [[plot 0 21 0 16 | fn 0.01x^3-0.3x^2+2x+10 ; 0 20 | step 5 5 | xl x (m) | yl height h (m) | ha 12 | pt 7.905,12 ne (?, 12)]] || The track passes through the height $12$ on its way down.
 >> $12$ is between these heights and $h$ is continuous, so $h(x) = 12$ in between || Name the reason. || R1
 ~rule Intermediate value theorem | $k = 12$, from $12.73$ to $11.92$
 >> $x = 7.91$ m || Graph $y = 12$ too and use G-Solv, then ISCT. || A1

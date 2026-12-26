@@ -1039,6 +1039,10 @@ window.UNITS.t2={
        "r": "Add $1$ to both sides."
       },
       {
+       "f": "[[plot -3 5 -10 14 | fn (x-1)^3 | ha 8 | pt 3,8 se (3, 8) | step 1 4]]",
+       "c": "The curve reaches the height $8$ once."
+      },
+      {
        "k": "Put $x = 3$ into the equation: the bracket is $2$, and $2^3 = 8$."
       }
      ],
@@ -2467,6 +2471,10 @@ window.UNITS.t2={
          "p": "This is a sum of two terms, squared. There is a middle term, so it is not just $9 + 5$."
         },
         {
+         "f": "[[area 3 √5 | 3 √5 | 9 3√5 ; 3√5 5]]",
+         "c": "The two middle boxes are the same."
+        },
+        {
          "w": "$(3 + \\sqrt5)^2 = 9 + 6\\sqrt5 + 5$",
          "r": "Square the first term, double the product, and square the second.",
          "m": "M1A1",
@@ -3436,6 +3444,10 @@ window.UNITS.t2={
      "sol": [
       {
        "p": "The equation has two shifts and one stretch. Ask which feature of the graph gives away the shifts."
+      },
+      {
+       "f": "[[plot -1 9 -1 5 | grid | fn sqrt(x-2)+1 ; 2 9 | pt 2,1 sw (h, k) | pt 6,3 nw (6, 3) | tag 5.8,1.5 s y = a √(x − h) + k]]",
+       "c": "Let $h$ and $k$ be the coordinates of the start, and let $a$ be the stretch. One more point gives $a$."
       },
       {
        "w": "$y = a\\sqrt{x - h} + k$",
@@ -4787,6 +4799,10 @@ window.UNITS.t2={
          "m": "R1"
         },
         {
+         "f": "[[map 4 5 7 | 1 2 3 4 | 4>1 5>2 4>3 7>4 | y ; x]]",
+         "c": "Reverse every arrow. The input $4$ now has two outputs."
+        },
+        {
          "w": "The inverse is not a function",
          "r": "See that the $y$-value $4$ appears twice.",
          "m": "R1",
@@ -4824,6 +4840,10 @@ window.UNITS.t2={
          "m": "A1"
         },
         {
+         "f": "[[map 4 5 7 | 2 3 4 | 5>2 4>3 7>4 | y ; x]]",
+         "c": "Now every input of the inverse has one output."
+        },
+        {
          "k": "The inverse is now $(5, 2)$, $(4, 3)$, $(7, 4)$, with no first value repeated."
         }
        ],
@@ -4846,6 +4866,10 @@ window.UNITS.t2={
        "sol": [
         {
          "p": "The value of $k$ changes the shape of the graph. Treat a sloping line and a flat line separately."
+        },
+        {
+         "f": "[[plot -5 5 -3 9 | grid | fn 2*x+3 | fd 3 | tag 1.6,6.2 w k = 2 | tag 4,3 s k = 0]]",
+         "c": "A horizontal line meets the sloping line once and lies along the flat one."
         },
         {
          "w": "If $k \\ne 0$, the graph is a sloping line",
@@ -5045,6 +5069,10 @@ window.UNITS.t2={
      "sol": [
       {
        "p": "Follow one point from $f$ to its inverse and see where the $x$-value goes."
+      },
+      {
+       "f": "[[plot -1 7 -1 7 | fn x^2/4+1 ; 0 4.8 | fd 2*sqrt(x-1) ; 1 7 | dash 1,0 | pt 4,5 nw (a, b) | pt 5,4 se (b, a)]]",
+       "c": "Let $a$ be an input of $f$ and let $b$ be its output. The inverse is dashed."
       },
       {
        "w": "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
@@ -5454,6 +5482,10 @@ window.UNITS.t2={
        "p": "A point shared by $f$ and its mirror image is often one that the mirror does not move."
       },
       {
+       "f": "[[plot -4 6 -4 6 | grid | fn 2*x-3 | fd (x+3)/2 | dash 1,0 | pt 3,3 nw (a, a)]]",
+       "c": "Here $f(x) = 2x - 3$ is solid. Let $a$ be the $x$-value where the graphs meet. The point is on the line $y = x$."
+      },
+      {
        "w": "$f(a) = a$ means $f^{-1}(a) = a$",
        "r": "Look for a point that reflects onto itself.",
        "rules": [
@@ -5706,6 +5738,10 @@ window.UNITS.t2={
        "p": "The small circle chains two functions. Work out which one acts on $x$ first."
       },
       {
+       "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.88,0 5.88,1.2 3.5,1.2 | name 4.69,0.6 g(x) | arr 5.98,0.6 7.68,0.6 | name 6.83,1.25 f | part 7.78,0 11.42,0 11.42,1.2 7.78,1.2 | name 9.6,0.6 f(g(x))]]",
+       "c": "The inside function works first."
+      },
+      {
        "w": "$(f \\circ g)(x) = f(g(x))$",
        "r": "Apply $g$ to $x$ first, then apply $f$ to that result.",
        "rules": [
@@ -5756,6 +5792,10 @@ window.UNITS.t2={
      "sol": [
       {
        "p": "Work from the inside out: find $f(2)$ first, then use that number as the input of $g$."
+      },
+      {
+       "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 2 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 f | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 g | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]]",
+       "c": "Work from the inside out."
       },
       {
        "w": "$f(2) = 2 + 1 = 3$",
@@ -5955,6 +5995,10 @@ window.UNITS.t2={
        "sol": [
         {
          "p": "There is no equation, so each value is looked up. Find $f(1)$ first and feed it into $g$."
+        },
+        {
+         "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 1 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 f | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 g | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]]",
+         "c": "The output of $f$ is the input of $g$."
         },
         {
          "w": "$f(1) = 3$",
@@ -6478,6 +6522,10 @@ window.UNITS.t2={
    "sol": [
     {
      "p": "The function written inside acts first, so start with $g(5)$."
+    },
+    {
+     "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 5 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 f | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]]",
+     "c": "$g$ is inside, so it works first."
     },
     {
      "w": "$g(5) = 5 - 3 = 2$",
@@ -7818,6 +7866,10 @@ window.UNITS.t2={
        "p": "Treat the roots like letters: there are four products. Two of them turn into whole numbers."
       },
       {
+       "f": "[[area √3 −√5 | 2√3 √5 | 6 −2√15 ; √15 −5]]",
+       "c": "Each box is one product."
+      },
+      {
        "w": "$2\\sqrt3\\sqrt3 - 2\\sqrt3\\sqrt5 + \\sqrt5\\sqrt3 - \\sqrt5\\sqrt5$",
        "r": "Multiply each term by each term.",
        "m": "M1",
@@ -8062,6 +8114,10 @@ window.UNITS.t2={
        "w": "$x = 9$ only",
        "r": "Test both. $2 - \\sqrt9 = -1$ is not $5$, so reject $x = 2$.",
        "m": "R1"
+      },
+      {
+       "f": "[[plot -8 13 -6 8 | grid | fn sqrt(x+7) ; -7 13 | fd x-5 | pt 9,4 se (9, 4) | step 2 2]]",
+       "c": "$y = \\sqrt{x + 7}$ and $y = x - 5$ meet only at $x = 9$. At $x = 2$ the line is below the axis."
       },
       {
        "k": "$x = 9$ makes the root exactly $4$, and $9 - 4$ is the $5$ that is needed."
@@ -8328,6 +8384,10 @@ window.UNITS.t2={
        "p": "The inverse runs backwards, so a known value of $f$ needs no new work. The second value comes from the rule."
       },
       {
+       "f": "[[plot -6 10 -6 10 | fn (x+2)^3-1 ; -4 0.2 | fd cbrt(x+1)-2 ; -6 10 | dash 1,0 | pt 0,7 e (0, 7) | pt 7,0 se (7, 0) | step 2 2]]",
+       "c": "The inverse is dashed. Swapping the coordinates gives a point on it."
+      },
+      {
        "w": "$f^{-1}(7) = 0$",
        "r": "Swap the input and the output.",
        "m": "A1",
@@ -8414,6 +8474,10 @@ window.UNITS.t2={
      "sol": [
       {
        "p": "Now the unknown is under the root, so square both sides to reach it."
+      },
+      {
+       "f": "[[plot -10 140 -4 46 | fn sqrt(13*x) ; 0 140 | guide 117,0 117,39 | guide 0,39 117,39 | pt 117,39 nw (?, 39) | step 20 10 | xl h (m) | yl d (km)]]",
+       "c": "Go across from $39$ to the curve, then down."
       },
       {
        "w": "$39 = \\sqrt{13h}$",

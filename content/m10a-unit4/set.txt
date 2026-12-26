@@ -18,6 +18,7 @@ If $f(x) = x^2 + 1$ and $g(x) = 3x - 4$, what is $(f \circ g)(2)$?
 - $10$ :: A composition is not a product. ::: Multiplied $f(2)$ by $g(2)$.
 - $7$ :: A composition is not a sum. ::: Added $f(2)$ and $g(2)$.
 ~plan Work from the inside function outward.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 2 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 f | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]] || $g$ is inside, so it works first.
 >> $g(2) = 3(2) - 4 = 2$ || Apply the inside function first.
 ~rule Composite function | $x = 2$
 >> $f(2) = 2^2 + 1 = 5$ || Feed the result into $f$.
@@ -30,6 +31,7 @@ A function $f$ has an inverse and $f(7) = -2$. Which point must be on the graph 
 - $(-7, 2)$ :: An inverse swaps, it does not change signs. ::: Negated both coordinates.
 - $\left(7, -\dfrac12\right)$ :: The $-1$ in $f^{-1}$ is not a power. ::: Read the inverse as a reciprocal.
 ~plan An inverse function undoes $f$.
+>> [[plot -4 9 -4 9 | grid | dash 1,0 | pt 7,-2 e (7, −2) | pt -2,7 n (−2, 7)]] || The points are mirror images in the line $y = x$.
 >> $f(7) = -2$, so $f^{-1}(-2) = 7$ || Swap the input and output.
 ~rule Inverse points | the point $(7, -2)$
 ~check Applying $f$ to $7$ returns $-2$ again.
@@ -76,6 +78,7 @@ What is the vertical asymptote of $y = \log_5(2x - 8)$?
 - $y = 4$ :: A logarithm has a vertical asymptote. ::: Wrote a horizontal line.
 ~plan The asymptote is where the input of the logarithm is zero.
 >> $2x - 8 = 0$, so $x = 4$ || Set the input equal to zero.
+>> [[plot -1 12 -3 3 | fn ln(2*x-8)/ln(5) ; 4.005 12 | vd 4]]
 ~rule Logarithm graph | the input is $2x - 8$
 ~check Just above $4$, at $x = 4.0001$, the value is very negative.
 ?? solve(2*x-8,x)==[4]
@@ -200,6 +203,7 @@ The graph shows $y = a \cdot 2^x + c$. It passes through $(0, 5)$ and has the as
 ?? 3*2**0+2==5
 (b) [2] Find $x$ when $y = 26$.
 ~plan Isolate the power, then match bases.
+>> [[plot -5 4 -1 28 | fn 3*2^x+2 | ha 2 | guide 0,26 3,26 | guide 3,0 3,26 | pt 3,26 nw (?, 26) | step 1 4]] || Go across from $26$ to the curve, then down.
 >> $3 \cdot 2^x + 2 = 26$, so $2^x = 8$ || Subtract $2$ and divide by $3$. || M1
 >> $x = 3$ || Write $8 = 2^3$. || A1
 ~rule Matching exponents | base $2$
@@ -218,6 +222,7 @@ $5000$ dollars is invested at $3.6\%$ a year, compounded continuously.
 ?? near(5000*exp(0.144),5774.42,0.000001)
 (b) [3] Find how long it takes to reach $6500$ dollars.
 ~plan The unknown is in the exponent, so take a natural logarithm.
+>> [[plot -0.8 11 -500 8000 | fn 5000*e^(0.036*x) ; 0 11 | guide 7.288,0 7.288,6500 | guide 0,6500 7.288,6500 | pt 7.288,6500 nw (?, 6500) | step 2 1000 | xl years t | yl value (dollars)]]
 >> $5000e^{0.036t} = 6500$, so $e^{0.036t} = 1.3$ || Set up and isolate the power. || M1
 >> $0.036t = \ln 1.3$ || Take $\ln$ of both sides. || M1
 ~rule Logarithm undoes exponential | $\ln e^{0.036t} = 0.036t$
@@ -339,6 +344,7 @@ The amount of a medicine in the body $t$ hours after a dose is $A(t) = 240(0.82)
 ?? near(240*0.82**5,89.0)
 (c) [3] Find when the amount first falls below $50$ mg.
 ~plan The unknown is in the exponent, so use logarithms.
+>> [[plot 0 12 0 260 | fn 240*0.82^x | guide 0,50 7.904,50 | guide 7.904,0 7.904,50 | pt 7.904,50 ne (?, 50) | xl t | yl A | step 2 40]] || After this time the curve is below $50$.
 >> $240(0.82)^t = 50$, so $0.82^t = \dfrac{5}{24}$ || Set up and isolate the power. || M1
 >> $t = \dfrac{\ln(5/24)}{\ln 0.82}$ || Take $\ln$ of both sides. || M1
 ~rule Power law of logarithms | exponent $t$

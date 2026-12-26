@@ -231,6 +231,7 @@ To solve $(x - 1)^3 = 8$, what comes first?
 >> $x - 1 = \sqrt[3]{8}$ || Take the cube root of both sides.
 ~rule Solving with odd powers | $n = 3$, $k = 8$
 >> $x - 1 = 2$, so $x = 3$ || Add $1$ to both sides.
+>> [[plot -3 5 -10 14 | fn (x-1)^3 | ha 8 | pt 3,8 se (3, 8) | step 1 4]] || The curve reaches the height $8$ once.
 ~check Put $x = 3$ into the equation: the bracket is $2$, and $2^3 = 8$.
 @@frq Basic | Isolate and root
 (a) [3] Solve $5x^4 = 35$.
@@ -542,6 +543,7 @@ What is $\sqrt{27} \cdot \sqrt{12}$?
 @@frq Advanced | Brackets
 (a) [3] Expand and simplify $(3 + \sqrt{5})^2$.
 ~plan This is a sum of two terms, squared. There is a middle term, so it is not just $9 + 5$.
+>> [[area 3 √5 | 3 √5 | 9 3√5 ; 3√5 5]] || The two middle boxes are the same.
 >> $(3 + \sqrt5)^2 = 9 + 6\sqrt5 + 5$ || Square the first term, double the product, and square the second. || M1A1
 ~rule Square of a binomial | $a = 3$, $b = \sqrt5$
 >> $14 + 6\sqrt{5}$ || Add the whole numbers. || A1
@@ -773,6 +775,7 @@ To write the equation of a shifted square root graph, what do you find first?
 - The slope :: A root curve has no single slope. ::: A single slope belongs to a straight line. This curve keeps getting flatter.
 - The domain length :: The domain has no end. ::: The domain goes on forever, so it has no length to measure.
 ~plan The equation has two shifts and one stretch. Ask which feature of the graph gives away the shifts.
+>> [[plot -1 9 -1 5 | grid | fn sqrt(x-2)+1 ; 2 9 | pt 2,1 sw (h, k) | pt 6,3 nw (6, 3) | tag 5.8,1.5 s y = a √(x − h) + k]] || Let $h$ and $k$ be the coordinates of the start, and let $a$ be the stretch. One more point gives $a$.
 >> $y = a\sqrt{x - h} + k$ || Write the general equation for a shifted square root.
 ~rule Square root graph
 >> Read the start of the curve for $h$ and $k$, then use another point for $a$ || Decide the order of work.
@@ -1078,6 +1081,7 @@ $R = \{(1, 4), (2, 5), (3, 4), (4, 7)\}$
 (a) [2] Is $R$ a function? Is its inverse a function?
 ~plan A function needs each $x$ once. Its inverse needs each $y$ once, so look along both lists.
 >> $R$ is a function || See that no $x$-value is listed twice. || R1
+>> [[map 4 5 7 | 1 2 3 4 | 4>1 5>2 4>3 7>4 | y ; x]] || Reverse every arrow. The input $4$ now has two outputs.
 >> The inverse is not a function || See that the $y$-value $4$ appears twice. || R1
 ~rule Inverse points
 ~check Swapped, the pairs are $(4, 1)$, $(5, 2)$, $(4, 3)$ and $(7, 4)$: $4$ goes to both $1$ and $3$.
@@ -1087,6 +1091,7 @@ $R = \{(1, 4), (2, 5), (3, 4), (4, 7)\}$
 ~plan Find the output that repeats. Removing either one of its pairs fixes the problem.
 >> Remove $(1, 4)$ || Take away one of the two pairs with output $4$. || M1
 >> $\{(2, 5), (3, 4), (4, 7)\}$ || List what is left and confirm that every output is different. || A1
+>> [[map 4 5 7 | 2 3 4 | 5>2 4>3 7>4 | y ; x]] || Now every input of the inverse has one output.
 ~check The inverse is now $(5, 2)$, $(4, 3)$, $(7, 4)$, with no first value repeated.
 ~skip rule: this reuses the idea from part (a)
 = Remove $(1,4)$ or $(3,4)$
@@ -1094,6 +1099,7 @@ $R = \{(1, 4), (2, 5), (3, 4), (4, 7)\}$
 @@frq Advanced | Parameters
 (a) [3] For which values of $k$ is $f(x) = kx + 3$ one-to-one? Explain.
 ~plan The value of $k$ changes the shape of the graph. Treat a sloping line and a flat line separately.
+>> [[plot -5 5 -3 9 | grid | fn 2*x+3 | fd 3 | tag 1.6,6.2 w k = 2 | tag 4,3 s k = 0]] || A horizontal line meets the sloping line once and lies along the flat one.
 >> If $k \ne 0$, the graph is a sloping line || Check that a sloping line meets each horizontal line exactly once. || M1
 ~rule Horizontal line test
 >> If $k = 0$, $f(x) = 3$ for every $x$ || See that the flat line fails the test. || M1
@@ -1134,6 +1140,7 @@ How do the domain of $f$ and range of $f^{-1}$ compare?
 - They are unrelated :: The inverse reverses the pairs. ::: The inverse is built from the pairs of $f$, so the two are closely linked.
 - The range is always bigger :: They are the same set. ::: Each input of $f$ is an output of $f^{-1}$ and nothing extra is added.
 ~plan Follow one point from $f$ to its inverse and see where the $x$-value goes.
+>> [[plot -1 7 -1 7 | fn x^2/4+1 ; 0 4.8 | fd 2*sqrt(x-1) ; 1 7 | dash 1,0 | pt 4,5 nw (a, b) | pt 5,4 se (b, a)]] || Let $a$ be an input of $f$ and let $b$ be its output. The inverse is dashed.
 >> $(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$ || Swap the coordinates of a point.
 ~rule Inverse points
 >> The input $a$ of $f$ becomes an output of $f^{-1}$ || Read where $a$ ends up.
@@ -1223,6 +1230,7 @@ Where do the graphs of $f$ and $f^{-1}$ often meet?
 - At $(0, 0)$ only :: Other points are possible. ::: $2x - 4$ meets its inverse at $(4, 4)$, so the origin is not the only place.
 - They never meet :: Lines like $2x - 4$ show they can. ::: Many functions meet their inverses, as $2x - 4$ does at $(4, 4)$.
 ~plan A point shared by $f$ and its mirror image is often one that the mirror does not move.
+>> [[plot -4 6 -4 6 | grid | fn 2*x-3 | fd (x+3)/2 | dash 1,0 | pt 3,3 nw (a, a)]] || Here $f(x) = 2x - 3$ is solid. Let $a$ be the $x$-value where the graphs meet. The point is on the line $y = x$.
 >> $f(a) = a$ means $f^{-1}(a) = a$ || Look for a point that reflects onto itself.
 ~rule Inverse points
 ~check $2x - 4$ and its inverse $\tfrac12 x + 2$ both pass through $(4, 4)$.
@@ -1282,6 +1290,7 @@ What does $(f \circ g)(x)$ mean?
 - $f(x) \cdot g(x)$ :: A circle is not multiplication. ::: The small circle does not mean multiply.
 - $f(x) + g(x)$ :: This is a sum. ::: Nothing is added. One output is fed into the other function.
 ~plan The small circle chains two functions. Work out which one acts on $x$ first.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.88,0 5.88,1.2 3.5,1.2 | name 4.69,0.6 g(x) | arr 5.98,0.6 7.68,0.6 | name 6.83,1.25 f | part 7.78,0 11.42,0 11.42,1.2 7.78,1.2 | name 9.6,0.6 f(g(x))]] || The inside function works first.
 >> $(f \circ g)(x) = f(g(x))$ || Apply $g$ to $x$ first, then apply $f$ to that result.
 ~rule Composite function
 ~check With $f(x) = x + 1$ and $g(x) = x^2$, $f(g(3)) = 10$ but $g(f(3)) = 16$, so order matters.
@@ -1292,6 +1301,7 @@ $f(x) = x + 1$ and $g(x) = x^2$. What is $g(f(2))$?
 - $12$ :: This multiplies the two. ::: Multiplied $f(2)$ by $g(2)$ instead of feeding one into the other.
 - $7$ :: This adds them. ::: Added $f(2)$ and $g(2)$ instead of composing them.
 ~plan Work from the inside out: find $f(2)$ first, then use that number as the input of $g$.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 2 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 f | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 g | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]] || Work from the inside out.
 >> $f(2) = 2 + 1 = 3$ || Put $2$ into $f$.
 >> $g(3) = 3^2 = 9$ || Put that result into $g$.
 ~rule Composite function | $g$ is outside and $f$ is inside
@@ -1340,6 +1350,7 @@ $g(x) = \sqrt{x^2 + 4}$
 | $g(x)$ ¦ $1$ ¦ $4$ ¦ $6$ ¦ $-5$ |
 (a) [2] Find $f(1)$ and $g(f(1))$.
 ~plan There is no equation, so each value is looked up. Find $f(1)$ first and feed it into $g$.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 1 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 f | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 g | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]] || The output of $f$ is the input of $g$.
 >> $f(1) = 3$ || Find $x = 1$ in the table and read row $f$. || A1
 >> $g(3) = 6$ || Use that output as the input of $g$. || A1
 ~rule Composite function | $g$ is outside and $f$ is inside

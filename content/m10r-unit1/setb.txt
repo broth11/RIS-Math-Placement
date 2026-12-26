@@ -20,6 +20,7 @@ For which function does $f(x) \to -\infty$ at both ends?
 >> $x^3 - 2x^4 = -2x^4 + x^3$ || Write the term with the greatest power first.
 ~rule Leading term | $-2x^4$
 >> Both ends down || Use the even degree, $4$, and the negative coefficient, $-2$.
+>> [[plot -2 2 -4 2 | grid | fn x^3-2*x^4 | step 1 1]] || The graph of $y = x^3 - 2x^4$ goes down at both ends.
 ~rule End behavior | even degree, negative coefficient
 ~check $f(10) = 1000 - 20\,000$ and $f(-10) = -1000 - 20\,000$ are both far below zero.
 ?? 10**3-2*10**4<0 and (-10)**3-2*(-10)**4<0
@@ -70,6 +71,7 @@ Which equation has exactly one real solution?
 >> $x(x^2 + 4) = 0$ || Take out the common factor $x$.
 ~rule Greatest common factor | $x$ divides both terms
 >> $x = 0$, or $x^2 = -4$, which has no real solution || Set each factor equal to $0$.
+>> [[plot -3 3 -12 12 | grid | fn x^3+4*x | pt 0,0 se (0, 0) | step 1 4]] || The graph of $y = x^3 + 4x$ crosses the $x$-axis once.
 ~rule Zero product property | $p = x$, $q = x^2 + 4$
 ~rule A square is never negative | $u = x$
 ~check $x^3 + 4x$ always increases, so its graph can cross the axis only once.
@@ -102,6 +104,7 @@ $f(x) = (x + 3)(x + 1)(x - 1)(x - 2)$
 ?? degree(expand((x+3)*(x+1)*(x-1)*(x-2)),x)==4
 (b) [2] State where $f(x) < 0$.
 ~plan Negative means below the $x$-axis. Read the pieces of the graph between the zeros.
+>> [[plot -5 4 -16 16 | fd (x+3)*(x+1)*(x-1)*(x-2) | fn (x+3)*(x+1)*(x-1)*(x-2) ; -3 -1 | fn (x+3)*(x+1)*(x-1)*(x-2) ; 1 2 | dots -3,0 -1,0 1,0 2,0 | step 1 4]] || The solid parts are below the $x$-axis.
 >> $(-3, -1)$ and $(1, 2)$ || Find the intervals where the graph is below the axis. || M1
 ~rule Sign between zeros | the zeros are $-3$, $-1$, $1$ and $2$
 >> $(-3, -1) \cup (1, 2)$ || Join the two pieces. Leave out the zeros, because $0$ is not negative. || A1

@@ -8,6 +8,7 @@ What does the graph of $y = \dfrac{x^2 - x}{x}$ have at $x = 0$?
 >> $\dfrac{x(x - 1)}{x} = x - 1$, $x \neq 0$ || Factor out $x$.
 ~rule Hole in a graph | the factor $x$
 >> Height $0 - 1 = -1$ || Use the simplified form.
+>> [[plot -4 5 -5 5 | grid | fn x-1 | open 0,-1]] || The graph is a line with one point missing.
 ~rule Height of a hole | $x = 0$
 ~check Near zero the values are close to $-1$.
 ?? limit((x**2-x)/x,x,0)==-1
@@ -19,6 +20,7 @@ What is the oblique asymptote of $y = \dfrac{x^2 - 7}{x + 3}$?
 - $y = x - 7$ :: Do not take the constant from the top. ::: Read the constant from the numerator.
 ~plan Divide the top by the bottom.
 >> $x^2 - 7 = (x + 3)(x - 3) + 2$ || Use the difference of squares.
+>> [[plot -11 9 -18 12 | fn (x^2-7)/(x+3) ; -11 -3.15 | fn (x^2-7)/(x+3) ; -2.85 9 | vd -3 | dash 1,-3 | step 1 3]] || The slanted dashed line is $y = x - 3$.
 ~rule Division statement | divisor $x + 3$
 ~check Putting zero into each side, both give $-7$.
 ?? expand((x+3)*(x-3)+2)==x**2-7
@@ -43,6 +45,7 @@ What are the solutions of $\dfrac{8}{x} = \dfrac{x}{2}$?
 >> $16 = x^2$ || Cross multiply.
 ~rule Cross multiplication | $8 \cdot 2 = x \cdot x$
 >> $x = \pm 4$ || Both square roots.
+>> [[plot -8 8 -7 7 | grid | fn 8/x ; -8 -1.1 | fn 8/x ; 1.1 8 | fd x/2 | pt 4,2 n (4, 2) | pt -4,-2 s (−4, −2) | step 2 1]] || The graphs of the two sides meet twice.
 ~rule Square roots of a number | $x^2 = 16$
 ~check Putting in $-4$ gives $-2$ on each side.
 ?? sorted(solve(8/x-x/2,x))==[-4,4]
@@ -53,6 +56,7 @@ The average cost of $n$ items is $C(n) = \dfrac{600 + 5n}{n}$ dollars. For which
 - $75$ :: Subtract $5n$ from $8n$. ::: Divided $600$ by $8$.
 - $46$ :: Clear the fraction first. ::: Guessed from the numbers.
 ~plan Set the average equal to the target and clear the fraction.
+>> [[plot -20 420 -2 22 | fn (600+5*x)/x ; 35 420 | guide 200,0 200,8 | guide 0,8 200,8 | pt 200,8 ne (?, 8) | step 100 5 | xl items n | yl cost (dollars)]]
 >> $600 + 5n = 8n$, so $n = 200$ || Multiply by $n$, then solve.
 ~rule Balancing an equation | times $n$
 ~check Two hundred items cost $1600$ in all, which is $8$ each.

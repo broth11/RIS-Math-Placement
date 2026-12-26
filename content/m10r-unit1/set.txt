@@ -108,6 +108,7 @@ $f(x) = -(x + 3)(x - 1)(x - 4)$
 ~plan Deal with the square first, then multiply by the other bracket.
 >> $(x^2 - 6x + 9)(x + 2)$ || Square the binomial first. || M1
 ~rule Square of a binomial | $a = x$, $b = -3$
+>> [[area x² −6x 9 | x 2 | x³ −6x² 9x ; 2x² −12x 18]] || Each box is one product.
 >> $x^3 + 2x^2 - 6x^2 - 12x + 9x + 18$ || Multiply each term. || M1
 ~rule Distributive property
 >> $x^3 - 4x^2 - 3x + 18$ || Collect the matching terms. || A1

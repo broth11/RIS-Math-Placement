@@ -20,6 +20,7 @@ Let $f(x) = \sqrt x$ and $g(x) = x - 9$. What is the domain of $(f \circ g)(x)$?
 >> $(f \circ g)(x) = \sqrt{x - 9}$ || Substitute $g$ into $f$.
 ~rule Composite function | inside $x - 9$
 >> $x - 9 \ge 0$, so $x \ge 9$ || Require a number that is not negative under the root.
+>> [[plot -1 20 -2 5 | fn sqrt(x-9) ; 9 20 | pt 9,0 nw (9, 0) | step 3 1]] || The graph of $y = \sqrt{x - 9}$ starts at $x = 9$.
 ~check $x = 8$ gives $\sqrt{-1}$, which is not real.
 ?? solve_univariate_inequality(x-9>=0,x,relational=False)==Interval(9,oo)
 @@mcq 3 | First step
@@ -55,6 +56,7 @@ As $n \to \infty$, what does $\left(1 + \dfrac1n\right)^n$ approach?
 >> $n = 10$: $2.594$, $\; n = 1000$: $2.717$ || Evaluate some terms.
 ~rule The number e | large $n$
 >> The values approach $e \approx 2.718$ || Compare with the constant.
+>> [[plot -1 21 -0.4 3.4 | fn (1+1/x)^x ; 0.3 21 | ha 2.71828 | tag 3,2.75 n e | step 5 1 | xl n]] || The values climb towards the dashed line.
 ~check At $n = 10^6$ the value is $2.71828$.
 ?? limit((1+1/n)**n,n,oo)==E
 @@mcq 6 | First step
@@ -115,6 +117,7 @@ The temperature of a cup is $C(t) = 15 + 60e^{-0.2t}$ degrees. What temperature 
 >> $e^{-0.2t} \to 0$ as $t \to \infty$ || The exponential term vanishes.
 ~rule Exponential limits | negative exponent
 >> $C(t) \to 15$ || The constant remains.
+>> [[plot -1 22 -6 82 | fn 15+60*e^(-0.2*x) ; 0 22 | ha 15 | step 5 15 | xl t | yl C]] || The curve levels off at the dashed line.
 ~check After $30$ time units the reading is almost $15$.
 ?? limit(15+60*exp(-t/5),t,oo)==15
 @@frq 1 | On-level | A circle
@@ -311,6 +314,7 @@ Solve each equation.
 >> $(x - 5)(x + 2) = 0$ || Bring every term to one side and factor. || A1
 ~rule Zero product property | the two factors
 >> $x = 5$ only || $\log_2(-2)$ is undefined. || R1
+>> [[plot -4 9 -3 5 | fn ln(x)/ln(2) ; 0.13 9 | fd ln(3*x+10)/ln(4) ; -3.3 9 | pt 5,2.322 se x = 5]] || The graphs of the two sides meet once.
 ~rule Positive argument | $x > 0$
 ~check Both logarithms have the same value, about $2.32$.
 = $x = 5$

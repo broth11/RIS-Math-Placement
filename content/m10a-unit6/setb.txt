@@ -5,6 +5,7 @@ A right triangle has $\tan\theta = 2.4$. Which gives $\theta$ to the nearest deg
 - $2.4^\circ$ :: The ratio is not the angle. ::: Copied the ratio.
 - $45^\circ$ :: $\tan 45^\circ$ is $1$. ::: Picked a familiar angle.
 ~plan Undo the tangent.
+>> [[geo auto 110 190 | poly 0,0 5,0 5,12 | rt 5,0 0,0 5,12 | side 5,0 0,0 1 | side 5,12 5,0 2.4 | ang 0,0 5,0 5,12 θ]] || The opposite side is $2.4$ times the adjacent side.
 >> $\theta = \tan^{-1}2.4 = 67.4^\circ$ || Inverse tangent.
 ~rule Inverse trigonometric ratio | $\tan\theta = 2.4$
 ~check $\tan 67.4^\circ$ is close to $2.4$.
@@ -28,6 +29,7 @@ $\sin\theta < 0$ and $\cos\theta < 0$. In which quadrant is $\theta$?
 - IV :: Cosine is positive there. ::: Chose the lower right.
 - I :: Both are positive there. ::: Chose the first quadrant.
 ~plan Cosine is $x$ and sine is $y$.
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.643,-0.766 | pt -0.643,-0.766 sw (−, −) | dash -0.643,-0.766 -0.643,0]] || Both coordinates are negative.
 >> $x < 0$ and $y < 0$ || The lower left.
 ~rule Signs by quadrant | both negative
 ~check An angle of $225^\circ$ has these signs.
@@ -50,6 +52,7 @@ A sector has radius $10$ and angle $\dfrac{\pi}{5}$. What is its area?
 - $2\pi$ :: That is the arc length. ::: Used the arc expression.
 - $50\pi$ :: Use the angle $\dfrac{\pi}{5}$, not $\pi$. ::: Dropped the $5$.
 ~plan Use the sector area with radians.
+>> [[geo auto 220 200 | poly 0,0 10,0 9.998,0.175 9.994,0.349 9.986,0.523 9.976,0.698 9.962,0.872 9.945,1.045 9.925,1.219 9.903,1.392 9.877,1.564 9.848,1.736 9.816,1.908 9.781,2.079 9.744,2.25 9.703,2.419 9.659,2.588 9.613,2.756 9.563,2.924 9.511,3.09 9.455,3.256 9.397,3.42 9.336,3.584 9.272,3.746 9.205,3.907 9.135,4.067 9.063,4.226 8.988,4.384 8.91,4.54 8.829,4.695 8.746,4.848 8.66,5 8.572,5.15 8.48,5.299 8.387,5.446 8.29,5.592 8.192,5.736 8.09,5.878 | side 10,0 0,0 10 | tag 9.511,3.09 ne  | ang 0,0 10,0 8.09,5.878 π/5]]
 >> $\dfrac12\cdot 100\cdot\dfrac{\pi}{5} = 10\pi$ || Put in the radius and angle.
 ~rule Sector area | $r = 10$
 ~check It is one tenth of the circle area $100\pi$.
@@ -62,6 +65,7 @@ What is the range of $y = \sec x$?
 - $y \geq 1$ :: Negative values occur too. ::: Kept only the upper part.
 ~plan Take reciprocals of the values of cosine.
 >> $|\cos x| \leq 1$, so $|\sec x| \geq 1$ || Reciprocate.
+>> [[plot -0.5 6.8 -5 5 | fd cos(x) ; 0 6.2832 | fn 1/cos(x) ; 0 1.37 | fn 1/cos(x) ; 1.772 4.511 | fn 1/cos(x) ; 4.913 6.2832 | vd 1.5708 | vd 4.7124 | pix 2 | step 1 1]] || The dashed wave is $\cos x$. No branch enters the band between $-1$ and $1$.
 ~rule Reciprocal trigonometric functions | $\sec x$
 ~check At $x = 0$ it equals $1$, the lowest upper value.
 ?? 1/cos(0)==1 and 1/cos(pi)==-1
@@ -73,6 +77,7 @@ What is the value of $y = -3\cos x$ at $x = 0$?
 - $1$ :: The amplitude multiplies. ::: Ignored the coefficient.
 ~plan Substitute into the expression.
 >> $-3\cos 0 = -3(1) = -3$ || The cosine of zero is one.
+>> [[plot -0.5 6.8 -4 4 | fn -3*cos(x) ; 0 6.2832 | pt 0,-3 e (0, −3) | pix 2 | step 1 1]] || The minus sign turns the cosine wave upside down.
 ~rule Unit circle | $\cos 0 = 1$
 ~check A negative cosine starts at its lowest point.
 ?? -3*cos(0)==-3
@@ -84,6 +89,7 @@ Which function is periodic?
 - $y = e^x$ :: It only increases. ::: Chose an increasing function.
 ~plan Ask if some shift leaves the graph unchanged.
 >> $|\sin(x + \pi)| = |-\sin x| = |\sin x|$ || Shift by $\pi$.
+>> [[plot -0.5 10 -0.5 1.6 | fn abs(sin(x)) ; 0 9.8 | pix 2 | step 1 1]] || The graph of $y = |\sin x|$ repeats every $\pi$.
 ~rule Periodic function | $|\sin x|$
 ~check The graph is a row of equal arches.
 ?? abs(sin(1+pi))==abs(sin(1))
@@ -94,6 +100,7 @@ A wheel carries a seat between $2$ m and $32$ m above the ground. What are the m
 - Midline $16$, amplitude $30$ :: The amplitude is half the range. ::: Used the whole difference.
 - Midline $30$, amplitude $2$ :: These are not averages. ::: Used the given numbers.
 ~plan Average the extremes and halve their difference.
+>> [[geo auto 230 220 | circ 0,17 15 | seg -20,0 20,0 | dash -20,17 20,17 | dot 0,17 | dot 0,32 | dot 0,2 | tag 0,32 n 32 m | tag 0,2 ne 2 m | tag 20,17 e midline | tag -12,0 s ground]] || The midline is at the center of the wheel. The amplitude is its radius.
 >> $\dfrac{32 + 2}{2} = 17$, $\dfrac{32 - 2}{2} = 15$ || Compute.
 ~rule Amplitude and midline | min $2$, max $32$
 ~check The midline plus amplitude gives $32$.
@@ -106,6 +113,7 @@ What is $\sin\left(x - \dfrac{\pi}{2}\right)$?
 - $\sin x$ :: A quarter turn changes the function. ::: Ignored the shift.
 ~plan Expand with the difference of angles.
 >> $\sin x\cos\dfrac{\pi}{2} - \cos x\sin\dfrac{\pi}{2} = -\cos x$ || The cosine term is zero.
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.643,0.766 | pt 0.643,0.766 ne x | dash 0.643,0.766 0.643,0 | seg 0,0 0.766,-0.643 | pt 0.766,-0.643 se x − π/2 | dash 0.766,-0.643 0.766,0]] || A quarter turn back. The new height is the old $x$-coordinate with the sign changed.
 ~rule Sine of a sum or difference | $b = \pi/2$
 ~check Each form gives $-1$ when $x$ is zero.
 ?? simplify(sin(x-pi/2)+cos(x))==0
@@ -117,6 +125,7 @@ What is the domain of $y = \arccos 2x$?
 - $0 \leq x \leq \pi$ :: These are outputs. ::: Gave the range.
 ~plan The input of arccosine lies between $-1$ and $1$.
 >> $-1 \leq 2x \leq 1$ || Divide by $2$.
+>> [[nl -1 1 0.5 | [-0.5,0.5] ]]
 ~rule Ranges of inverse trigonometry | domain of arccosine
 ~check At $x = 0.5$ the input is $1$.
 ?? acos(2*R(1,2))==0
@@ -128,6 +137,7 @@ Solve $\sin x = -1$ for $0 \leq x < 2\pi$.
 - $0$ :: There sine is $0$. ::: Took the start.
 ~plan Find where the height on the circle is lowest.
 >> $x = \dfrac{3\pi}{2}$ || Three quarters of a turn.
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0,-1 | pt 0,-1 se 3π/2]] || Only the lowest point has the height $-1$.
 ~rule Unit circle | point $(0, -1)$
 ~check Only one angle in one turn reaches the lowest height.
 ?? sin(3*pi/2)==-1
@@ -137,8 +147,10 @@ From the top of a $45$ m cliff, the angle of depression of a boat is $18^\circ$.
 [[geo auto 300 160 | seg 0,0 150,0 | bold 0,0 0,45 | dash 0,45 150,45 | seg 0,45 138.5,0 | seg 0,45 72,0 | dot 138.5,0 | dot 72,0 | side 0,0 0,45 45 m | ang 0,45 150,45 138.5,0 18°]]
 (a) [3] How far from the foot of the cliff was the boat each time?
 ~plan The angle of depression equals the angle of elevation from the boat.
+>> [[geo auto 280 130 | poly 0,0 138.5,0 138.5,45 | rt 138.5,0 0,0 138.5,45 | side 138.5,0 0,0 ? | side 138.5,45 138.5,0 45 m | ang 0,0 138.5,0 138.5,45 18°]] || The angle at the boat equals the angle of depression.
 >> First distance $= \dfrac{45}{\tan 18^\circ} = 138$ m || Opposite over adjacent. || M1A1
 ~rule Tangent ratio | height $45$
+>> [[geo auto 180 140 | poly 0,0 72,0 72,45 | rt 72,0 0,0 72,45 | side 72,0 0,0 ? | side 72,45 72,0 45 m | ang 0,0 72,0 72,45 32°]] || The same height with the larger angle.
 >> Second distance $= \dfrac{45}{\tan 32^\circ} = 72.0$ m || The same ratio. || A1
 ~rule Alternate angles | depression equals elevation
 ~check The boat is closer when the angle is bigger.
@@ -166,6 +178,7 @@ A walker goes $5$ km due south and then $12$ km due west.
 ?? sqrt(25+144)==13
 (b) [3] Find the bearing of the walker from the start.
 ~plan Find the angle from south, then add it to $180$.
+>> [[geo auto 260 170 | poly 0,0 -12,-5 0,-5 | rt 0,-5 0,0 -12,-5 | side 0,0 0,-5 5 | side 0,-5 -12,-5 12 | ang 0,0 -12,-5 0,-5 θ | north 0,0 3]] || Let $\theta$ be the angle past south.
 >> $\tan\theta = \dfrac{12}{5}$, so $\theta = 67.4^\circ$ || Angle west of south. || M1A1
 ~rule Inverse trigonometric ratio | $\tan^{-1}2.4$
 >> $180 + 67.4 = 247^\circ$ || Turn past south toward west. || A1
@@ -185,6 +198,7 @@ The terminal side of $\theta$ passes through $(8, -6)$.
 [[plot -2 10 -8 4 | arr 0,0 8,-6 | pt 8,-6 e P | step 2 2]]
 (a) [3] Find $\sin\theta$, $\cos\theta$ and $\tan\theta$.
 ~plan Find the radius first.
+>> [[geo auto 230 200 | arr -10.4,0 10.45,0 | arr 0,-10.4 0,10.45 | tag 10.45,0 e x | tag 0,10.45 n y | poly 0,0 8,0 8,-6 | rt 8,0 0,0 8,-6 | dot 8,-6 | tag 4,0 n 8 | tag 8,-3 e −6 | tag 4,-3 sw ?]] || The radius is the hypotenuse. The $y$-coordinate is negative.
 >> Radius $= \sqrt{8^2 + 6^2} = 10$ || Distance from the origin. || M1
 ~rule Pythagorean theorem | $8$ and $6$
 >> $\sin\theta = -\dfrac35$, $\cos\theta = \dfrac45$ || Divide the coordinates by the radius. || A1
@@ -205,6 +219,7 @@ The terminal side of $\theta$ passes through $(8, -6)$.
 Give exact values.
 (a) [3] $\cos\left(-\dfrac{\pi}{3}\right) + \sin\dfrac{3\pi}{2}$
 ~plan Use the unit circle for each.
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.5,-0.866 | pt 0.5,-0.866 se −π/3 | dash 0.5,-0.866 0.5,0 | seg 0,0 0,-1 | pt 0,-1 se 3π/2]]
 >> $\cos\left(-\dfrac{\pi}{3}\right) = \dfrac12$ || Cosine is even. || A1
 ~rule Unit circle | angle $-60^\circ$
 >> $\sin\dfrac{3\pi}{2} = -1$ || Bottom of the circle. || A1
@@ -216,6 +231,7 @@ Give exact values.
 ~plan Remove a full turn first.
 >> $\dfrac{10\pi}{3} - 2\pi = \dfrac{4\pi}{3}$ || Coterminal angle. || M1
 ~rule All solutions on an interval | period $2\pi$
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.5,-0.866 | pt -0.5,-0.866 sw 4π/3 | dash -0.5,-0.866 -0.5,0 | ang 0,0 -1,0 -0.5,-0.866 π/3]] || The height is negative.
 >> $-\dfrac{\sqrt3}{2}$ || Sine is negative in III. || A1
 ~rule Signs by quadrant | quadrant III
 ~check The angle $600^\circ$ ends at $240^\circ$.
@@ -225,6 +241,7 @@ Give exact values.
 A sector has arc length $8$ cm and area $40$ cm$^2$.
 (a) [4] Find its radius and its angle in radians.
 ~plan Combine the arc and area expressions.
+>> [[geo auto 220 200 | poly 0,0 10,0 9.998,0.222 9.99,0.444 9.978,0.666 9.961,0.888 9.938,1.109 9.911,1.329 9.879,1.549 9.842,1.768 9.801,1.987 9.754,2.204 9.703,2.42 9.647,2.635 9.586,2.849 9.52,3.061 9.45,3.272 9.375,3.481 9.295,3.689 9.211,3.894 9.122,4.098 9.028,4.3 8.931,4.499 8.829,4.696 8.722,4.891 8.611,5.084 8.496,5.274 8.377,5.462 8.253,5.646 8.126,5.828 7.994,6.008 7.859,6.184 7.72,6.357 7.576,6.527 7.429,6.693 7.279,6.857 7.125,7.017 6.967,7.174 | side 10,0 0,0 r | tag 9.211,3.894 ne 8 cm | ang 0,0 10,0 6.967,7.174 θ]] || Let $r$ be the radius and let $\theta$ be the angle in radians.
 >> $r\theta = 8$ and $\dfrac12 r^2\theta = 40$ || Write both facts. || M1
 ~rule Arc length | arc $8$
 >> $\dfrac12 r (r\theta) = 40$, so $4r = 40$ || Substitute $r\theta$. || M1
@@ -275,6 +292,7 @@ The graph shows $y = a\cos bx + d$.
 ?? 3*cos(R(1,2)*2*pi)+2==-1
 (b) [2] Find the first positive $x$ with $y = 2$.
 ~plan This is where the cosine is zero.
+>> [[plot -0.5 13.1 -2 6 | fn 3cos(0.5x)+2 ; 0 12.566 | ha 2 | pt 3.1416,2 ne first | pix 1 | step 1 1]] || The height $2$ is the midline.
 >> $\cos\dfrac x2 = 0$ || Set equal to the midline. || M1
 >> $x = \pi$ || First root. || A1
 ~rule All solutions on an interval | first root
@@ -304,6 +322,7 @@ $f$ has period $3$ with $f(1) = 4$ and $f(2) = -1$.
 The hours of daylight on day $t$ are $D(t) = 12.2 + 1.6\sin\dfrac{2\pi(t - 80)}{365}$.
 (a) [3] Find the greatest and least number of hours, and the first day with the greatest.
 ~plan Use the extremes of the sine.
+>> [[plot -12 372 -1 16 | fn 12.2+1.6*sin(6.28319*(x-80)/365) ; 0 365 | step 60 2 | xl day t | yl hours D | ha 12.2 | pt 171.25,13.8 n greatest | pt 353.75,10.6 s least]] || The wave goes $1.6$ above and below $12.2$.
 >> Greatest $13.8$, least $10.6$ || $12.2 \pm 1.6$. || A1A1
 ~rule Highest and lowest values | amplitude $1.6$
 >> Day $80 + \dfrac{365}{4} = 171$ || The sine is $1$. || A1
@@ -313,6 +332,7 @@ The hours of daylight on day $t$ are $D(t) = 12.2 + 1.6\sin\dfrac{2\pi(t - 80)}{
 ?? near(80+R(365,4),171)
 (b) [3] For how many days is $D(t) \geq 13$?
 ~plan Find where the sine equals a half.
+>> [[plot -12 372 -1 16 | fn 12.2+1.6*sin(6.28319*(x-80)/365) ; 0 365 | step 60 2 | xl day t | yl hours D | ha 13 | dots 110.4,13 232.1,13]] || Count the days between the two points.
 >> $\sin\dfrac{2\pi(t - 80)}{365} \geq \dfrac12$ || Make the sine the subject. || M1
 >> Between angles $\dfrac{\pi}{6}$ and $\dfrac{5\pi}{6}$ || One stretch. || M1
 ~rule All solutions on an interval | one cycle
@@ -363,6 +383,7 @@ $x$ is acute and $\tan x = \dfrac13$.
 ~rule Square roots of a number | $\tan^2 x$
 >> Reference angle $\dfrac{\pi}{6}$ || The angle for $1/\sqrt3$. || M1
 ~rule Reference angle | $\pi/6$
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.866,0.5 | pt 0.866,0.5 ne π/6 | dash 0.866,0.5 0.866,0 | seg 0,0 -0.866,0.5 | pt -0.866,0.5 nw 5π/6 | dash -0.866,0.5 -0.866,0 | seg 0,0 -0.866,-0.5 | pt -0.866,-0.5 sw 7π/6 | dash -0.866,-0.5 -0.866,0 | seg 0,0 0.866,-0.5 | pt 0.866,-0.5 se 11π/6 | dash 0.866,-0.5 0.866,0]] || Each quadrant has one angle with this reference angle.
 >> $x = \dfrac{\pi}{6}, \dfrac{5\pi}{6}, \dfrac{7\pi}{6}, \dfrac{11\pi}{6}$ || One in each quadrant. || A1A1
 ~rule All solutions on an interval | four angles
 ~check Each angle gives a tangent squared of $\tfrac13$.
@@ -450,6 +471,7 @@ The height of a weight on a spring is $d(t) = 10 + 4\cos\pi t$ cm, $t$ in second
 ?? 2*pi/pi==2
 (b) [3] Find the first time when the height is $8$ cm.
 ~plan Set the model to $8$ and solve.
+>> [[plot -0.3 4.4 -1 16 | fn 10+4*cos(3.14159*x) ; 0 4 | ha 8 | pt 0.6667,8 sw (?, 8) | step 1 2 | xl t (s) | yl d (cm)]] || Find the first time the curve reaches the dashed line.
 >> $\cos\pi t = -\dfrac12$ || Make the cosine the subject. || M1
 ~rule Signs by quadrant | cosine negative
 >> $\pi t = \dfrac{2\pi}{3}$ || First angle with that cosine. || A1
@@ -459,6 +481,7 @@ The height of a weight on a spring is $d(t) = 10 + 4\cos\pi t$ cm, $t$ in second
 ?? 10+4*cos(pi*R(2,3))==8
 (c) [3] For how long in each period is the height below $8$ cm?
 ~plan Find both times when it is $8$.
+>> [[plot -0.3 4.4 -1 16 | fd 10+4*cos(3.14159*x) ; 0 4 | fn 10+4*cos(3.14159*x) ; 0.6667 1.3333 | fn 10+4*cos(3.14159*x) ; 2.6667 3.3333 | ha 8 | step 1 2 | xl t (s) | yl d (cm)]] || The solid parts are below $8$ cm.
 >> $\cos\pi t < -\dfrac12$ || Make the cosine the subject. || M1
 >> $\dfrac23 < t < \dfrac43$ || One period. || A1
 ~rule All solutions on an interval | $0 \leq t \leq 2$
@@ -481,6 +504,7 @@ Let $h(x) = \sin 2x - \cos x$.
 >> $\cos x = 0$ gives $\dfrac{\pi}{2}, \dfrac{3\pi}{2}$ || First factor. || M1A1
 ~rule Zero product property | two factors
 >> $\sin x = \dfrac12$ gives $\dfrac{\pi}{6}, \dfrac{5\pi}{6}$ || Second factor. || A1A1
+>> [[plot -0.5 6.8 -2.4 2.4 | fn sin(2*x)-cos(x) ; 0 6.2832 | dots 0.5236,0 1.5708,0 2.618,0 4.7124,0 | pix 2 | step 1 1]] || The graph of $h$ meets the $x$-axis four times.
 ~rule All solutions on an interval | $0 \leq x < 2\pi$
 ~check There are four solutions in one turn.
 = $\dfrac{\pi}{6}, \dfrac{\pi}{2}, \dfrac{5\pi}{6}, \dfrac{3\pi}{2}$

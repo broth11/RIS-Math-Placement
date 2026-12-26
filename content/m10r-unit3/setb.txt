@@ -8,6 +8,7 @@ $y$ varies inversely with $x$, and the graph passes through $(3, 8)$. Which othe
 >> $k = 3 \times 8 = 24$ || Multiply the coordinates of the given point.
 ~rule Inverse variation | $x = 3$, $y = 8$
 >> $12 \times 2 = 24$ || Look for the same product.
+>> [[plot -1 14 -1 14 | fn 24/x ; 1.75 14 | pt 3,8 ne (3, 8) | pt 12,2 n (12, 2) | tag 7,6 ne xy = k | step 2 2]] || Let $k$ be the product of the coordinates. Both points have the same product.
 ~check From $3$ to $12$ is $4$ times as large, and from $8$ to $2$ is a quarter.
 ?? 3*8==12*2
 @@mcq 3 | Key idea
@@ -20,6 +21,7 @@ Which function has the asymptotes $x = -2$ and $y = 5$?
 >> $x + 2 = 0$ at $x = -2$ || Choose the bottom that is $0$ there.
 ~rule Reciprocal function | $h = -2$, $k = 5$
 >> $y = \dfrac{3}{x + 2} + 5$ || Add the height of the horizontal asymptote.
+>> [[plot -8 5 -3 13 | fn 3/(x+2)+5 ; -8 -2.35 | fn 3/(x+2)+5 ; -1.63 5 | vd -2 | ha 5 | step 1 2]] || The curve gets close to both dashed lines.
 ~check At $x = 298$ the fraction is $0.01$, so $y = 5.01$, very close to $5$.
 ?? near(3/(298+2)+5,5.01)
 @@mcq 5 | Key idea
@@ -32,6 +34,7 @@ Which function has a hole at $x = 4$ and a vertical asymptote at $x = -1$?
 >> $x - 4$ must be on the top and the bottom || Make the factor for the hole cancel.
 ~rule Hole in a graph | the factor is $x - 4$
 >> $x + 1$ must be on the bottom only || Keep the factor for the asymptote.
+>> [[plot -6 7 -5 5 | fn 1/(x+1) ; -6 -1.2 | fn 1/(x+1) ; -0.8 7 | open 4,0.2 | vd -1 | tag 4,0.2 n hole]] || The factor that cancels leaves a hole. The one that stays gives the asymptote.
 ~rule Excluded values | $x \ne 4$ and $x \ne -1$
 ~check After cancelling, $y = \dfrac{x + 2}{x + 1}$, which has the value $\tfrac65$ at $x = 4$. So the hole is at that height.
 ?? R(4+2,4+1)==R(6,5)
@@ -97,6 +100,7 @@ A school rents a bus for $2400$ baht for a trip. Each student also pays $150$ ba
 ?? 2400/16+150==300 and 2400/40+150==210
 (b) [2] How many students are there if each one pays $230$ baht?
 ~plan Take away the ticket. What is left is one student's share of the bus.
+>> [[plot -2 44 -20 460 | fn 2400/x+150 ; 7.8 40 | guide 0,230 30,230 | guide 30,0 30,230 | pt 30,230 ne (?, 230) | step 10 50 | xl students n | yl cost (baht)]] || Go across from $230$ to the curve, then down.
 >> $\dfrac{2400}{n} = 230 - 150 = 80$ || Subtract $150$ from both sides. || M1
 >> $n = \dfrac{2400}{80} = 30$ || Multiply by $n$ and divide by $80$. || A1
 ~rule Inverse variation | the share times the number of students is always $2400$

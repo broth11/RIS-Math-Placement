@@ -605,6 +605,10 @@ window.UNITS.a2={
          "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
         },
         {
+         "f": "[[plot -4 4 -40 12 | fn -6*x^4+5*x-1 | step 1 10]]",
+         "c": "The graph for $k = -3$ goes down at both ends."
+        },
+        {
          "k": "With $k = -3$ the two brackets are $-6$ and $0$, so only the $x^3$ term disappears."
         }
        ],
@@ -1356,6 +1360,10 @@ window.UNITS.a2={
      "sol": [
       {
        "p": "The $x^3$ term is the second one. Use its coefficient, and raise all of $2x$ to the power."
+      },
+      {
+       "f": "[[geo auto 260 170 | name 0,4 1 | name -1,3 1 | name 1,3 1 | name -2,2 1 | name 0,2 2 | name 2,2 1 | name -3,1 1 | name -1,1 3 | name 1,1 3 | name 3,1 1 | name -4,0 1 | poly -2.5,-0.4 -1.5,-0.4 -1.5,0.4 -2.5,0.4 | name -2,0 4 | name 0,0 6 | name 2,0 4 | name 4,0 1]]",
+       "c": "The second entry of row $4$ goes with $x^3$."
       },
       {
        "w": "Power $4$: $1, 4, 6, 4, 1$",
@@ -4482,6 +4490,10 @@ window.UNITS.a2={
        "y": "Every such polynomial has at least one complex zero. Divide its factor out and repeat on what is left, $n$ times in all."
       },
       {
+       "f": "[[plot -2 3 -6 8 | fn x^5-4*x^2+1 | step 1 2]]",
+       "c": "The graph shows $3$ real solutions. The other $2$ are not real."
+      },
+      {
        "k": "A simple case: $x^2 = 0$ has degree $2$ and the solution $0$ counted twice."
       }
      ],
@@ -4548,6 +4560,10 @@ window.UNITS.a2={
       {
        "w": "$x^2 - 8x + 9$",
        "r": "Both coefficients are rational. With only one of the zeros this would not work."
+      },
+      {
+       "f": "[[plot -1 9 -9 11 | fn x^2-8*x+9 | pt 1.354,0 sw 4 − √7 | pt 6.646,0 se 4 + √7 | vd 4 | step 1 3]]",
+       "c": "The zeros of $y = x^2 - 8x + 9$ are the same distance from $x = 4$."
       },
       {
        "k": "Completing the square, $(x - 4)^2 = 16 - 9 = 7$, which returns both numbers."
@@ -4705,6 +4721,10 @@ window.UNITS.a2={
        "sol": [
         {
          "p": "Real coefficients mean that each imaginary zero brings its conjugate."
+        },
+        {
+         "f": "[[geo auto 230 230 | arr -4.05,0 4.05,0 | arr 0,-4.05 0,4.05 | tag 4.05,0 e Re | tag 0,4.05 n Im | arr 0,0 0,-1 | dot 0,-1 | tag 0,-1 se −i | arr 0,0 0,1 | dot 0,1 | tag 0,1 nw ? | arr 0,0 2,3 | dot 2,3 | tag 2,3 e 2 + 3i | arr 0,0 2,-3 | dot 2,-3 | tag 2,-3 e ?]]",
+         "c": "Reflect each zero in the real axis."
         },
         {
          "w": "$-i$ is a zero, so $i$ is a zero",
@@ -5154,6 +5174,10 @@ window.UNITS.a2={
         ]
        ],
        "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+      },
+      {
+       "f": "[[plot -7 3 -20 20 | fn x^3+6*x^2+3*x-10 | pt -5,0 nw (−5, 0) | pt -2,0 ne (−2, 0) | pt 1,0 se (1, 0) | tag -6.2,14 e y = P(x) | step 1 5]]",
+       "c": "Let $P$ be the polynomial. The graph crosses at all three solutions."
       },
       {
        "k": "The solutions add to $-6$, the opposite of the coefficient of $x^2$."
@@ -5810,6 +5834,10 @@ window.UNITS.a2={
      "sol": [
       {
        "p": "Each crossing gives a factor. A constant in front is fixed by one more point."
+      },
+      {
+       "f": "[[plot -4 4 -9 9 | fn (x+2)*(x+1)*(x-2) | tag -2,0 nw x + 2 | tag -1,0 ne x + 1 | tag 2,0 se x − 2 | dots -2,0 -1,0 2,0 | pt 0,-4 se (0, −4)]]",
+       "c": "Each crossing gives a factor. The $y$-intercept gives the number in front."
       },
       {
        "w": "$x$-intercepts $-2$, $-1$ and $2$",
@@ -6475,6 +6503,10 @@ window.UNITS.a2={
      "sol": [
       {
        "p": "Think about what could let a graph jump from below the axis to above it without touching."
+      },
+      {
+       "f": "[[plot -1 7 -4 5 | fn 0.25*(x-1)^2-2 ; 1 5.5 | dots 1,-2 5.5,3.0625 | ha 1 | dots 4.464,1 | tag 1,-2 s a | tag 5.5,3.06 ne b]]",
+       "c": "With no gap, the curve must cross every height between its ends."
       },
       {
        "w": "Continuous on $[a, b]$",
@@ -7203,6 +7235,10 @@ window.UNITS.a2={
         ]
        ],
        "y": "Opposite inputs give opposite outputs, so every point $(x, y)$ has the partner $(-x, -y)$."
+      },
+      {
+       "f": "[[plot -3 3 -10 10 | fn x^3+2*x-1 | pt -1,-4 nw (−1, −4) | pt 1,2 se (1, 2) | step 1 2]]",
+       "c": "The two points are not reflections in the $y$-axis or half turns about the origin."
       },
       {
        "k": "Here $f(1) = 2$ and $f(-1) = -4$, neither equal nor opposite."
@@ -10901,6 +10937,10 @@ window.UNITS.a2={
      "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
     },
     {
+     "f": "[[plot -4 5 -20 20 | fn x^2*(3-x)*(x+2) | step 1 5]]",
+     "c": "One graph with the leading term $-x^4$. Both ends go down."
+    },
+    {
      "k": "At $x = 10$ the value is $64 \\times (-5) \\times 11 < 0$, and at $x = -10$ it is $144 \\times 15 \\times (-9) < 0$."
     }
    ],
@@ -11426,6 +11466,10 @@ window.UNITS.a2={
      "p": "The graph goes from height $5$ to height $-1$ without a break. Ask which heights it cannot avoid."
     },
     {
+     "f": "[[plot -1 8 -3 7 | fn 5-1.5*(x-2) ; 2 6 | ha 3 | dots 3.333,3 | pt 2,5 ne (2, 5) | pt 6,-1 sw (6, −1)]]",
+     "c": "Any unbroken graph from one point to the other crosses the dashed line."
+    },
+    {
      "w": "$-1 < 3 < 5$",
      "r": "Compare $3$ with the heights at the two ends."
     },
@@ -11481,6 +11525,10 @@ window.UNITS.a2={
    "sol": [
     {
      "p": "Test each definition with the pair. One example can break a rule, but it cannot prove one."
+    },
+    {
+     "f": "[[plot -4 4 -8 8 | pt 2,5 e (2, 5) | pt -2,-5 w (−2, −5) | seg -2,-5 2,5 -- | step 1 2]]",
+     "c": "The two points are a half turn apart, but nothing is known about the others."
     },
     {
      "w": "$f(-2) \\ne f(2)$, so $f$ is not even",
@@ -11588,6 +11636,10 @@ window.UNITS.a2={
         ]
        ],
        "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
+      },
+      {
+       "f": "[[plot -3 5 -14 26 | fn 2*(x-2)*(x+1)^2*(x-3) | pt 0,12 nw (0, 12) | step 1 5]]",
+       "c": "The graph passes through $(0, 12)$ and goes up at both ends."
       },
       {
        "k": "At $x = 10$ the value is $-2 \\times 8 \\times 121 \\times (-7)$, which is large and positive."
@@ -11999,6 +12051,10 @@ window.UNITS.a2={
        "y": "A positive times a positive is positive, and so is a negative times a negative."
       },
       {
+       "f": "[[plot -3 4 -20 16 | fn x^3-2*x^2+3*x-6 | pt 2,0 se (2, 0) | step 1 5]]",
+       "c": "The graph crosses the $x$-axis once."
+      },
+      {
        "k": "The discriminant of $x^2 + 3$ is $0 - 12$, which is negative."
       }
      ],
@@ -12181,6 +12237,10 @@ window.UNITS.a2={
        "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
+       "f": "[[plot -5 5 -20 60 | fn 2*(x+3)*(x^2-4*x+5) | pt -3,0 se (−3, 0) | step 1 10]]",
+       "c": "The only real zero is $-3$."
+      },
+      {
        "k": "The product of the zeros is $-3 \\times 5 = -15$, and $-\\tfrac{30}{2} = -15$."
       }
      ],
@@ -12259,6 +12319,10 @@ window.UNITS.a2={
         ]
        ],
        "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+      },
+      {
+       "f": "[[plot -3 5 -12 14 | fn x^4-4*x^3+3*x^2+2*x-6 | pt -1,0 sw (−1, 0) | pt 3,0 se (3, 0) | step 1 2]]",
+       "c": "The graph shows the two real zeros."
       },
       {
        "k": "The four zeros add to $4$, as the coefficient $-4$ says. Their product is $2 \\times (-3) = -6$."
@@ -12373,6 +12437,10 @@ window.UNITS.a2={
         ]
        ],
        "y": "A graph with no breaks cannot get from one height to another without passing through every height in between."
+      },
+      {
+       "f": "[[plot -1 3 -2 18 | fn x^4 | fd 3*x+5 | pt 1,1 nw (1, 1) | pt 1,8 nw (1, 8) | pt 2,16 nw (2, 16) | pt 2,11 se (2, 11) | step 1 2]]",
+       "c": "At $x = 1$ the curve is below the line. At $x = 2$ it is above."
       },
       {
        "k": "At $x = 1$ the heights are $1$ and $8$. At $x = 2$ they are $16$ and $11$, so the order has changed."
@@ -12911,6 +12979,10 @@ window.UNITS.a2={
        "m": "R1"
       },
       {
+       "f": "[[plot -3 7 -12 14 | fn x^3-6*x^2+3*x+10 | pt 1,8 ne (1, 8) | dots -1,0 2,0 5,0 | step 1 2]]",
+       "c": ""
+      },
+      {
        "k": "From the factors: $(1 - 2)(1 + 1)(1 - 5) = (-1)(2)(-4) = 8$."
       }
      ],
@@ -13086,6 +13158,10 @@ window.UNITS.a2={
        "y": "The quadratic formula adds and subtracts the same imaginary number."
       },
       {
+       "f": "[[geo auto 230 230 | arr -2.7,0 2.7,0 | arr 0,-2.7 0,2.7 | tag 2.7,0 e Re | tag 0,2.7 n Im | arr 0,0 2,1 | dot 2,1 | tag 2,1 e 2 + i | arr 0,0 2,-1 | dot 2,-1 | tag 2,-1 e 2 − i | arr 0,0 0,1 | dot 0,1 | tag 0,1 nw i | arr 0,0 0,-1 | dot 0,-1 | tag 0,-1 sw −i]]",
+       "c": "The four zeros come in mirror pairs."
+      },
+      {
        "k": "The four zeros add to $4 + 0 = 4$, which matches the coefficient $-4$ of $x^3$."
       }
      ],
@@ -13114,6 +13190,10 @@ window.UNITS.a2={
      "sol": [
       {
        "p": "Use the graph on the given domain. Compare the local maximum with the heights at the two ends."
+      },
+      {
+       "f": "[[plot 0 21 0 16 | fn 0.01x^3-0.3x^2+2x+10 ; 0 20 | step 5 5 | xl x (m) | yl height h (m) | pt 4.226,13.85 n maximum]]",
+       "c": "Use the calculator to find the highest point on the interval."
       },
       {
        "w": "The local maximum is $(4.23, 13.8)$",
@@ -13146,6 +13226,10 @@ window.UNITS.a2={
      "sol": [
       {
        "p": "The range goes from the lowest height to the highest one. Look for the lowest point inside the domain."
+      },
+      {
+       "f": "[[plot 0 21 0 16 | fn 0.01x^3-0.3x^2+2x+10 ; 0 20 | step 5 5 | xl x (m) | yl height h (m) | pt 4.226,13.85 n maximum | pt 15.774,6.15 s minimum]]",
+       "c": "The range runs from the lowest to the highest point."
       },
       {
        "w": "The local minimum is $(15.8, 6.15)$",
@@ -13191,6 +13275,10 @@ window.UNITS.a2={
        "w": "$h(7) = 12.73$ and $h(8) = 11.92$",
        "r": "Put in both ends.",
        "m": "M1"
+      },
+      {
+       "f": "[[plot 0 21 0 16 | fn 0.01x^3-0.3x^2+2x+10 ; 0 20 | step 5 5 | xl x (m) | yl height h (m) | ha 12 | pt 7.905,12 ne (?, 12)]]",
+       "c": "The track passes through the height $12$ on its way down."
       },
       {
        "w": "$12$ is between these heights and $h$ is continuous, so $h(x) = 12$ in between",

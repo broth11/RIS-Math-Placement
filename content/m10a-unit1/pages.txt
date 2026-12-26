@@ -233,6 +233,7 @@ What is the best first step to solve $(x - 3)(x + 2) = 14$ by factoring?
 >> $(x - 5)(x + 4) = 0$ || Find two numbers with product $-20$ and sum $-1$: they are $-5$ and $4$.
 ~rule Factoring a trinomial | $p = -5$, $q = 4$
 >> $x = 5$ or $x = -4$ || Set each factor equal to $0$.
+>> [[plot -7 8 -10 20 | fn (x-3)*(x+2) | ha 14 | pt -4,14 sw (−4, 14) | pt 5,14 se (5, 14) | step 1 5]] || The curve reaches the height $14$ at the two solutions.
 ~rule Zero product property | $p = x - 5$, $q = x + 4$
 ~check In the original, $(5 - 3)(5 + 2) = 14$ and $(-4 - 3)(-4 + 2) = 14$.
 ?? expand((x-3)*(x+2)-14)==expand((x-5)*(x+4))
@@ -246,6 +247,7 @@ A quadratic equation has the solutions $x = \tfrac23$ and $x = -5$. Which equati
 >> $x = \tfrac23$, so $3x - 2 = 0$ || Multiply by $3$ to clear the fraction, then subtract $2$.
 >> $x = -5$, so $x + 5 = 0$ || Do the same with the second solution.
 >> $(3x - 2)(x + 5) = 0$ || Multiply the factors.
+>> [[plot -7 3 -26 12 | fn (3*x-2)*(x+5) | pt -5,0 ne (−5, 0) | pt 0.667,0 se (⅔, 0) | step 1 5]] || The graph of $y = (3x - 2)(x + 5)$ crosses at both solutions.
 ~rule Zero product property | $p = 3x - 2$, $q = x + 5$
 ~check Putting $x = \tfrac23$ in gives $3x - 2 = 0$, and $x = -5$ gives $x + 5 = 0$.
 @@frq Basic | Factor and solve
@@ -389,6 +391,7 @@ A student writes $3x^2 + 24x + 7 = 3(x^2 + 8x + 16) + 7 - 16$. What is the mista
 >> $3(x^2 + 8x + 16) + 7 - 3(16)$ || Adding $16$ inside adds $3 \times 16 = 48$ in total, so subtract $48$.
 ~rule Completing the square | $b = 8$
 >> $3(x + 4)^2 - 41$ || Write the square and combine $7 - 48 = -41$.
+>> [[plot -9 1 -45 20 | fn 3*x^2+24*x+7 | pt -4,-41 s (−4, −41) | step 1 10]] || The vertex agrees with $3(x + 4)^2 - 41$.
 ~check At $x = 0$ the result is $3(16) - 41 = 7$, the same as the original.
 ?? expand(3*(x+4)**2-41)==3*x**2+24*x+7
 @@mcq Conclusion
@@ -590,6 +593,7 @@ Which equation is best solved with the quadratic formula, because the other meth
 ~rule Quadratic formula | $a = 5$, $b = -7$, $c = -4$
 >> $11^2 = 121$ and $12^2 = 144$ || $129$ is not a perfect square, so there are no factors with whole numbers.
 >> $x = \dfrac{7 \pm \sqrt{129}}{10}$ || Using it gives the exact solutions in one step.
+>> [[plot -2 4 -8 14 | fn 5*x^2-7*x-4 | pt -0.436,0 sw −0.44 | pt 1.836,0 se 1.84 | step 1 2]] || The graph of $y = 5x^2 - 7x - 4$ crosses the axis between whole numbers.
 ~check The other three each have a shortcut: two factors, a square root on both sides, and a common factor.
 ?? discriminant(5*x**2-7*x-4,x)==129
 @@frq Basic | Use the formula
@@ -864,6 +868,7 @@ What is the discriminant of $2x^2 - 3x + 5 = 0$?
 >> $\Delta = (-3)^2 - 4(2)(5)$ || Substitute into $b^2 - 4ac$.
 ~rule Discriminant test | $a = 2$, $b = -3$, $c = 5$
 >> $\Delta = 9 - 40 = -31$ || Work out the square and the product.
+>> [[plot -3 5 -2 18 | fn 2*x^2-3*x+5 | step 1 2]] || The discriminant is negative, and the graph never reaches the $x$-axis.
 ~check The parabola $y = 2x^2 - 3x + 5$ has its lowest point above the axis, so a negative value is expected.
 ?? discriminant(2*x**2-3*x+5,x)==-31
 @@mcq Key idea
@@ -887,6 +892,7 @@ For which condition does $x^2 + kx + 16 = 0$ have no real solutions?
 - $k^2 - 16 < 0$ :: $4ac$ is $4(1)(16) = 64$. ::: Left the $4$ out of $4ac$, or the $16$.
 - $k - 64 < 0$ :: The formula uses $b^2$, so $k$ is squared. ::: Forgot to square $b$.
 ~plan "No real solutions" is a statement about the sign of the discriminant. Write it with $k$ in place.
+>> [[plot -12 6 -4 30 | fn x^2+6*x+16 | fd x^2+8*x+16 | tag 0.2,18 e k = 6 | tag -8.4,18 w k = 8 | step 2 5]] || With $k = 8$ the graph touches the axis. With $k = 6$ it stays above it.
 >> $k^2 - 4(1)(16) < 0$ || Substitute into $b^2 - 4ac$ and make it negative.
 ~rule Discriminant test | $a = 1$, $b = k$, $c = 16$
 >> $k^2 - 64 < 0$ || Multiply. This is true for $-8 < k < 8$.
@@ -902,6 +908,7 @@ The discriminant of a quadratic with integer coefficients is $49$. What does thi
 ~rule Quadratic formula | $b^2 - 4ac = 49$
 >> $-b + 7$, $-b - 7$ and $2a$ are integers || The coefficients are integers, so both solutions are fractions of integers.
 >> Two different rational solutions || Rational solutions give factors with integer coefficients.
+>> [[plot -3 5 -8 10 | fn 2*x^2-3*x-5 | dots -1,0 2.5,0 | tag 1.7,6.5 n a = 2, b = −3 | step 1 2]] || Let $a$ and $b$ be the first two coefficients. One example: $2x^2 - 3x - 5 = 0$ has the discriminant $49$ and two rational solutions.
 ~rule Discriminant test | $49 > 0$, so there are two
 ~check An example: $x^2 - 7x = 0$ has discriminant $49$, factors as $x(x - 7)$ and has two solutions.
 @@frq Basic | Count the solutions
@@ -1184,6 +1191,7 @@ $f(x) = 10 - x^2$ and $g(x) = x^2 - 4x$. Which is the distance $d(x) = f(x) - g(
 - $-4x + 10$ :: $-x^2 - x^2 = -2x^2$, so the squares do not cancel. ::: Lost the sign change on the $x^2$ term, so the squares cancelled.
 - $2x^2 - 4x - 10$ :: This is $g(x) - f(x)$. ::: Subtracted in the other order.
 ~plan Subtract the whole of $g$. Brackets make sure that the minus sign reaches both of its terms.
+>> [[plot -3 5 -6 12 | fn 10-x^2 ; -1.45 3.45 | fd x^2-4*x ; -1.45 3.45 | seg 1,9 1,-3 cc | tag 1,4.5 e d(x) | tag -0.8,9.4 nw f | tag 2.6,-3.6 s g]] || The distance is measured from the lower graph up to the upper one.
 >> $d(x) = (10 - x^2) - (x^2 - 4x)$ || Write each function in brackets.
 >> $d(x) = 10 - x^2 - x^2 + 4x$ || The minus sign changes both signs inside the second bracket.
 ~rule Distributive property | the bracket is multiplied by $-1$
@@ -1541,6 +1549,7 @@ A shop sells $80$ mugs a week at $10$ dollars each. For each increase of $1$ dol
 ~plan Revenue is price times number sold. Write each of the two after $n$ increases.
 >> Price $= 10 + n$ and number sold $= 80 - 4n$ || Each increase adds $1$ dollar and loses $4$ sales.
 >> $R = (10 + n)(80 - 4n)$ || Multiply price by number sold.
+>> [[plot -12 22 -120 960 | fn (10+x)*(80-4*x) ; -10 20 | pt 5,900 n (5, 900) | step 5 200 | xl increases n | yl revenue R (dollars)]] || The revenue rises at first and then falls.
 ~rule Revenue | price $10 + n$, number sold $80 - 4n$
 ~check With $n = 1$, $11$ dollars times $76$ mugs is $836$, and the formula agrees.
 @@frq Basic | A thrown ball
@@ -1676,6 +1685,7 @@ The $x$-values go up by $1$, and the constant second difference is $6$. What is 
 - $12$ :: Divide by $2$ instead of multiplying. ::: Multiplied by $2$ instead of dividing.
 - $1$ :: Dividing by $6$ is for a cubic, where the third difference is $6a$. ::: Used the rule for third differences.
 ~plan For steps of $1$, the second difference is linked to $a$ alone. Find that link with the general quadratic.
+>> [[geo auto 320 150 | name 0,2 c | name 3.4,2 a + b + c | name 7.6,2 4a + 2b + c | name 1.6,1 a + b | name 5.4,1 3a + b | name 3.5,0 2a | seg 0.2,1.75 1.2,1.25 | seg 3,1.75 2,1.25 | seg 3.8,1.75 4.8,1.25 | seg 7.2,1.75 6.1,1.25 | seg 2,0.75 3.1,0.25 | seg 5,0.75 3.9,0.25]] || Top row: the values at $x = 0, 1, 2$. Each lower row holds the differences.
 >> $y$: $\; c, \; a + b + c, \; 4a + 2b + c$ || Write the outputs at $x = 0, 1, 2$.
 >> First differences: $a + b$ and $3a + b$ || Subtract neighboring outputs.
 >> Second difference: $(3a + b) - (a + b) = 2a$ || Subtract again.
@@ -1899,6 +1909,7 @@ List **every** set that contains the number. Choose from natural, whole, integer
 ~plan Work out the value first. The sets depend on the number, not on the way it is written.
 >> $-\sqrt{36} = -6$ || Find the root first, then apply the minus sign. || M1
 ~rule Meaning of an nth root | $\sqrt{36} = 6$ because $6^2 = 36$
+>> [[geo auto 330 170 | plain 0,0 10,0 10,5 0,5 | poly 0.35,0.35 6.75,0.35 6.75,4.05 0.35,4.05 | part 0.7,0.7 3.7,0.7 3.7,3.1 0.7,3.1 | plain 10.6,0 15,0 15,5 10.6,5 | name 5,4.5 rational | name 3.5,3.5 integer | name 2.2,2.6 natural | name 12.8,4.5 irrational | dot 1.85,1.5 | tag 1.85,1.5 e 10 | dot 4.95,1.9 | tag 4.95,1.9 e −6 | dot 4.95,0.9 | tag 4.95,0.9 e −9]] || Every number in an inner box also belongs to the boxes around it.
 >> Integer, rational, real || It is negative, so it is not natural or whole. || A1
 ~rule Number sets | $-6$ is first reached at the integers
 ~check As a fraction it is $\tfrac{-6}{1}$, and it sits left of $0$ on the number line.
@@ -2058,6 +2069,7 @@ Let $z = 4 - 3i$ and $w = -1 + 5i$. Write each in the form $a + bi$.
 (b) [2] Simplify $i^{10} + i^{11} + i^{12} + i^{13}$.
 ~plan Four powers in a row go once round the cycle. Reduce each one, or take out the smallest power.
 # Method 1: Use the cycle of powers
+>> [[geo auto 230 220 | circ 0,0 1 | arr -1.4,0 1.45,0 | arr 0,-1.4 0,1.45 | pt 1,0 ne 1 | pt 0,1 ne i | pt -1,0 nw −1 | pt 0,-1 se −i | tag 1.45,0 e Re | tag 0,1.45 n Im]] || Each multiplication by $i$ is a quarter turn, so four powers in a row cancel.
 >> $i^{10} = -1$, $\; i^{11} = -i$, $\; i^{12} = 1$, $\; i^{13} = i$ || Divide each exponent by $4$ and use the remainder. || M1
 ~rule Imaginary unit | $i^2 = -1$, $i^3 = -i$, $i^4 = 1$
 >> $-1 - i + 1 + i = 0$ || Add the four values. || A1
@@ -2095,6 +2107,7 @@ $a$ and $b$ are real numbers.
 ~rule Factoring a trinomial | the variable is $a^2$, with $p = 9$, $q = -4$
 >> $a^2 = 4$, so $a = \pm 2$ || Reject $a^2 = -9$, because $a$ is real.
 >> $a = 2$ gives $b = 3$, and $a = -2$ gives $b = -3$, so the roots are $2 + 3i$ and $-2 - 3i$ || Substitute into $b = \tfrac6a$. || A1
+>> [[geo auto 230 230 | arr -4.05,0 4.05,0 | arr 0,-4.05 0,4.05 | tag 4.05,0 e Re | tag 0,4.05 n Im | arr 0,0 2,3 | dot 2,3 | tag 2,3 ne 2 + 3i | arr 0,0 -2,-3 | dot -2,-3 | tag -2,-3 sw −2 − 3i]] || The two square roots are opposite each other.
 ~check Squaring, $(2 + 3i)^2 = 4 + 12i - 9 = -5 + 12i$.
 = $2 + 3i$ and $-2 - 3i$
 ?? expand((2+3*I)**2)==-5+12*I
@@ -2144,6 +2157,7 @@ A complex number $z$ satisfies $z = \overline{z}$, where $\overline{z}$ is the c
 - $z$ is a multiple of $i$ :: For those, $\overline{z} = -z$. ::: Chose the numbers whose conjugate is their opposite.
 - This is impossible :: It is true for every real number. ::: Missed that every real number works.
 ~plan Write both sides with a real part and an imaginary part, then compare them.
+>> [[geo auto 230 230 | arr -4.05,0 4.05,0 | arr 0,-4.05 0,4.05 | tag 4.05,0 e Re | tag 0,4.05 n Im | arr 0,0 3,2 | dot 3,2 | tag 3,2 ne z | arr 0,0 3,-2 | dot 3,-2 | tag 3,-2 se conjugate | dash 3,-2 3,2 | tag 1.6,0 n a | tag 3,1 e b]] || Let $a$ be the real part and let $b$ be the imaginary part. The conjugate is the reflection in the real axis.
 >> $a + bi = a - bi$ || Write $z = a + bi$ with real numbers $a$ and $b$.
 >> $2bi = 0$, so $b = 0$ || Subtract $a$ from both sides and add $bi$ to both sides.
 ~rule Equal complex numbers | the imaginary parts $b$ and $-b$ must match
@@ -2264,6 +2278,7 @@ What are the solutions of $x^2 + 49 = 0$?
 >> $x = \pm\sqrt{-49}$ || Take both square roots.
 ~rule Roots of a negative number | $u = x$, $k = 49$
 >> $x = \pm 7i$ || Use $\sqrt{49} = 7$.
+>> [[plot -10 10 -10 110 | fn x^2+49 | pt 0,49 se (0, 49) | step 2 20]] || The graph of $y = x^2 + 49$ never reaches the $x$-axis, so there are no real solutions.
 ~check Squaring, $(7i)^2 = 49i^2 = -49$, and the same for $-7i$.
 ?? set(solve(x**2+49,x))=={7*I,-7*I}
 @@mcq Conclusion
@@ -2290,6 +2305,7 @@ Solve $x^4 + 5x^2 - 36 = 0$. What is a good first step?
 >> $(u + 9)(u - 4) = 0$ || The numbers $9$ and $-4$ have product $-36$ and sum $5$.
 ~rule Factoring a trinomial | $p = 9$, $q = -4$
 >> $x^2 = -9$ or $x^2 = 4$ || So $x = \pm 3i$ or $x = \pm 2$.
+>> [[plot -4 4 -45 40 | fn x^4+5*x^2-36 | pt -2,0 sw (−2, 0) | pt 2,0 se (2, 0) | tag 0,-24 e u = x² | step 1 10]] || Let $u$ be $x^2$, so the graph is $y = u^2 + 5u - 36$. Only the two real solutions show on the graph.
 ~rule Zero product property | the factors are $u + 9$ and $u - 4$
 ~check The real root $x = 2$ fits the first equation, because $2^4$ and $5 \cdot 2^2$ are $16$ and $20$, total $36$.
 ?? set(solve(x**4+5*x**2-36,x))=={2,-2,3*I,-3*I}
@@ -2387,6 +2403,7 @@ A parabola with real coefficients has the root $2 + 5i$. Which product should yo
 - $\big(x + (2 + 5i)\big)\big(x + (2 - 5i)\big)$ :: A root $r$ gives the factor $x - r$. ::: Added the root inside each factor.
 - $\big(x - (2 + 5i)\big)\big(x - (-2 - 5i)\big)$ :: $-2 - 5i$ is the opposite, not the conjugate. ::: Paired the root with its opposite instead of its conjugate.
 ~plan One root that is not real brings a second one with it. Each root gives a factor.
+>> [[geo auto 230 230 | arr -6.5,0 6.5,0 | arr 0,-6.5 0,6.5 | tag 6.5,0 e Re | tag 0,6.5 n Im | arr 0,0 2,5 | dot 2,5 | tag 2,5 e 2 + 5i | arr 0,0 2,-5 | dot 2,-5 | tag 2,-5 e 2 − 5i]] || With real coefficients, the roots are mirror images.
 >> The other root is $2 - 5i$ || The coefficients are real.
 ~rule Conjugate roots | $p = 2$, $q = 5$
 >> $\big(x - (2 + 5i)\big)\big(x - (2 - 5i)\big)$ || Each root gives a factor.
@@ -2402,6 +2419,7 @@ The roots of a quadratic are $3 \pm 4i$. What are their sum and product?
 - Sum $8i$, product $25$ :: Adding conjugates cancels the imaginary parts. ::: Subtracted the roots instead of adding them.
 - Sum $3$, product $12$ :: Add and multiply the two complete roots. ::: Used only parts of each root.
 ~plan Add the two roots and multiply them. The imaginary parts should disappear in both.
+>> [[geo auto 230 230 | arr -5.5,0 5.5,0 | arr 0,-5.5 0,5.5 | tag 5.5,0 e Re | tag 0,5.5 n Im | arr 0,0 3,4 | dot 3,4 | tag 3,4 e 3 + 4i | arr 0,0 3,-4 | dot 3,-4 | tag 3,-4 e 3 − 4i]] || The imaginary parts cancel in the sum.
 >> $(3 + 4i) + (3 - 4i) = 6$ || Add the roots. The imaginary parts cancel.
 ~rule Adding complex numbers | $4i$ and $-4i$ cancel
 >> $(3 + 4i)(3 - 4i) = 9 + 16 = 25$ || Multiply the roots.
@@ -2433,6 +2451,7 @@ A parabola has roots $\pm 3i$ and passes through $(1, 20)$. A student writes $y 
 >> $20 = a(1^2 + 9)$ || Substitute the point $(1, 20)$.
 ~rule Point on a line | the point $(1, 20)$ is on the curve
 >> $a = 2$, so $y = 2(x^2 + 9)$ || Solve for $a$.
+>> [[plot -4 4 -3 40 | fn 2*(x^2+9) | fd x^2+9 | pt 1,20 e (1, 20) | step 1 5]] || The dashed graph is $y = x^2 + 9$. It misses the point.
 ~check At $x = 1$ the new equation gives $2 \times 10 = 20$, but $x^2 + 9$ gives only $10$.
 ?? (2*(x**2+9)).subs(x,1)==20
 @@frq Basic | From a root to an equation

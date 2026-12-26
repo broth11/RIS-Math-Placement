@@ -173,6 +173,10 @@ window.UNITS.a6={
        "y": "The calculator reads the same number as a different angle in each mode: $\\sin 30$ is $\\sin$ of $30$ radians or of $30^\\circ$."
       },
       {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.866,0.5 | pt 0.866,0.5 ne 30° | dash 0.866,0.5 0.866,0 | seg 0,0 0.154,-0.988 | pt 0.154,-0.988 se 30 radians | dash 0.154,-0.988 0.154,0]]",
+       "c": "An angle of $30$ radians is almost five full turns, so it ends in another place."
+      },
+      {
        "w": "$\\sin(30 \\text{ radians}) = -0.988$",
        "r": "The display matches radians."
       },
@@ -391,6 +395,10 @@ window.UNITS.a6={
        "sol": [
         {
          "p": "Now two sides are known, so use an inverse ratio."
+        },
+        {
+         "f": "[[geo auto 150 190 | poly 0,0 3,0 3,5.196 | rt 3,0 0,0 3,5.196 | side 3,0 0,0 3 m | side 0,0 3,5.196 6 m | ang 0,0 3,0 3,5.196 θ]]",
+         "c": "The ladder is still the hypotenuse."
         },
         {
          "w": "$\\cos\\theta = \\dfrac36$",
@@ -757,6 +765,10 @@ window.UNITS.a6={
          "p": "The north distance is adjacent to the bearing angle."
         },
         {
+         "f": "[[geo auto 230 210 | poly 0,0 5.142,6.128 0,6.128 | rt 0,6.128 0,0 5.142,6.128 | side 0,0 0,6.128 north | side 0,6.128 5.142,6.128 east | side 5.142,6.128 0,0 8 km | ang 0,0 0,6.128 5.142,6.128 40°]]",
+         "c": "The angle is measured from north, so north is the adjacent side."
+        },
+        {
          "w": "$\\text{north} = 8\\cos 40^\\circ$",
          "r": "Cosine gives the adjacent side.",
          "m": "M1",
@@ -861,6 +873,10 @@ window.UNITS.a6={
        "sol": [
         {
          "p": "The bearing is the angle from north at the start."
+        },
+        {
+         "f": "[[geo auto 230 230 | poly 0,0 9,12 0,12 | rt 0,12 0,0 9,12 | side 0,0 0,12 12 km | side 0,12 9,12 9 km | ang 0,0 0,12 9,12 θ]]",
+         "c": "The bearing is the angle from north."
         },
         {
          "w": "$\\tan\\theta = \\dfrac{9}{12}$, so $\\theta = 36.9^\\circ$",
@@ -980,6 +996,10 @@ window.UNITS.a6={
        "sol": [
         {
          "p": "Find the angle at $P$ and add it to the first bearing."
+        },
+        {
+         "f": "[[geo auto 270 200 | north 0,0 8 | poly 0,0 24.96,1.37 15.32,12.86 | rt 15.32,12.86 0,0 24.96,1.37 | tag 0,0 w P | tag 15.32,12.86 n Q | tag 24.96,1.37 e R | side 0,0 15.32,12.86 20 | side 15.32,12.86 24.96,1.37 15 | ang 0,0 24.96,1.37 15.32,12.86 ? | side 24.96,1.37 0,0 25]]",
+         "c": "Add this angle to the bearing of Q."
         },
         {
          "w": "$\\tan P = \\dfrac{15}{20}$, so $P = 36.9^\\circ$",
@@ -1140,6 +1160,10 @@ window.UNITS.a6={
        "p": "Find the nearest part of the $x$-axis."
       },
       {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.866,0.5 | pt -0.866,0.5 nw 150° | dash -0.866,0.5 -0.866,0 | ang 0,0 -0.866,0.5 -1,0 ?]]",
+       "c": "The reference angle is measured to the $x$-axis."
+      },
+      {
        "w": "$180^\\circ - 150^\\circ = 30^\\circ$",
        "r": "The distance to the negative $x$-axis.",
        "rules": [
@@ -1190,6 +1214,10 @@ window.UNITS.a6={
      "sol": [
       {
        "p": "Cosine is the $x$-coordinate and sine the $y$-coordinate."
+      },
+      {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.574,0.819 | pt -0.574,0.819 nw (−, +) | dash -0.574,0.819 -0.574,0]]",
+       "c": "Cosine is the $x$-coordinate and sine is the $y$-coordinate."
       },
       {
        "w": "$x < 0$, $y > 0$ is upper left",
@@ -1299,6 +1327,10 @@ window.UNITS.a6={
          "c": "The point is $45^\\circ$ from the negative $x$-axis. Its height is positive and its $x$-value is negative."
         },
         {
+         "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.707,-0.707 | pt 0.707,-0.707 se −π/4 | dash 0.707,-0.707 0.707,0]]",
+         "c": "Arcsin gives angles in the right half."
+        },
+        {
          "w": "Reference angle $45^\\circ$, in quadrant II",
          "r": "Find the acute angle to the axis.",
          "m": "M1",
@@ -1339,6 +1371,10 @@ window.UNITS.a6={
          "p": "Divide the two values from part (a)."
         },
         {
+         "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.5,0.866 | pt -0.5,0.866 nw 2π/3 | dash -0.5,0.866 -0.5,0 | ang 0,0 -0.5,0.866 -1,0 π/3]]",
+         "c": "Arccos gives angles in the top half. The $x$-coordinate is $-\\dfrac12$."
+        },
+        {
          "w": "$\\tan 135^\\circ = -1$",
          "r": "Sine over cosine.",
          "m": "A1",
@@ -1374,6 +1410,10 @@ window.UNITS.a6={
        "sol": [
         {
          "p": "Use the two coordinates as legs."
+        },
+        {
+         "f": "[[geo auto 230 200 | arr -15.6,0 15.65,0 | arr 0,-15.6 0,15.65 | tag 15.65,0 e x | tag 0,15.65 n y | poly 0,0 -5,0 -5,12 | rt -5,0 0,0 -5,12 | dot -5,12 | tag -2.5,0 s 5 | tag -5,6 w 12 | tag -2.5,6 ne r]]",
+         "c": "Let $r$ be the distance from the origin. It is the hypotenuse."
         },
         {
          "w": "$r^2 = (-5)^2 + 12^2 = 169$",
@@ -1588,6 +1628,10 @@ window.UNITS.a6={
        "p": "A full turn is $2\\pi$ radians."
       },
       {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 1,0 | pt 1,0 ne 0 | seg 0,0 -1,0 | pt -1,0 nw π | seg 0,0 0,-1 | pt 0,-1 se 3π/2 | seg 0,0 0,1 | pt 0,1 ne π/2]]",
+       "c": "A half turn is half of $2\\pi$."
+      },
+      {
        "w": "$360^\\circ = 2\\pi$, so $180^\\circ = \\pi$",
        "r": "Halve both.",
        "rules": [
@@ -1704,6 +1748,10 @@ window.UNITS.a6={
        "y": "Half a turn on the unit circle has arc length $\\pi$."
       },
       {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.866,0.5 | pt -0.866,0.5 nw 5π/6 | dash -0.866,0.5 -0.866,0 | ang 0,0 -0.866,0.5 -1,0 30°]]",
+       "c": ""
+      },
+      {
        "k": "The angle is just under a half turn."
       }
      ],
@@ -1755,6 +1803,10 @@ window.UNITS.a6={
         ]
        ],
        "y": "Half a turn on the unit circle has arc length $\\pi$."
+      },
+      {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.416,0.909 | pt -0.416,0.909 w 2 rad | seg 0,0 -0.174,0.985 | pt -0.174,0.985 n 100°]]",
+       "c": "$2$ radians is the larger turn."
       },
       {
        "k": "One radian is a little under $60^\\circ$, so two are under $120^\\circ$."
@@ -1852,6 +1904,10 @@ window.UNITS.a6={
          "p": "Find the reference angle and the sign."
         },
         {
+         "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.5,0.866 | pt -0.5,0.866 nw 2π/3 | dash -0.5,0.866 -0.5,0 | ang 0,0 -0.5,0.866 -1,0 π/3]]",
+         "c": "The point on the unit circle gives the sign. The reference angle gives the size."
+        },
+        {
          "w": "Reference angle $\\dfrac{\\pi}{3}$, quadrant II",
          "r": "Subtract from $\\pi$.",
          "m": "M1",
@@ -1882,6 +1938,10 @@ window.UNITS.a6={
        "sol": [
         {
          "p": "The angle is just past a half turn."
+        },
+        {
+         "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.866,-0.5 | pt -0.866,-0.5 sw 7π/6 | dash -0.866,-0.5 -0.866,0 | ang 0,0 -1,0 -0.866,-0.5 π/6]]",
+         "c": "Both coordinates are negative here."
         },
         {
          "w": "Reference angle $\\dfrac{\\pi}{6}$, quadrant III",
@@ -1922,6 +1982,10 @@ window.UNITS.a6={
        "sol": [
         {
          "p": "Both sine and cosine are negative there."
+        },
+        {
+         "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.707,-0.707 | pt -0.707,-0.707 sw 5π/4 | dash -0.707,-0.707 -0.707,0 | ang 0,0 -1,0 -0.707,-0.707 π/4]]",
+         "c": "Both coordinates are negative, so the tangent is positive."
         },
         {
          "w": "Reference angle $\\dfrac{\\pi}{4}$",
@@ -2140,6 +2204,10 @@ window.UNITS.a6={
        "p": "Use the area expression with radians."
       },
       {
+       "f": "[[geo auto 220 200 | poly 0,0 4,0 3.997,0.167 3.986,0.333 3.969,0.499 3.945,0.664 3.914,0.827 3.876,0.99 3.831,1.15 3.78,1.309 3.722,1.465 3.658,1.619 3.587,1.77 3.51,1.918 3.427,2.062 3.339,2.203 3.244,2.34 3.144,2.473 3.038,2.602 2.927,2.727 2.811,2.846 2.69,2.961 2.564,3.07 2.434,3.174 2.3,3.273 2.161,3.366 2.019,3.453 1.874,3.534 1.725,3.609 1.573,3.678 1.418,3.74 1.261,3.796 1.102,3.845 0.941,3.888 0.778,3.924 0.614,3.953 0.449,3.975 0.283,3.99 | side 4,0 0,0 4 | tag 2.927,2.727 ne  | ang 0,0 4,0 0.283,3.99 1.5 | name 1.9,1.9 A]]",
+       "c": "Let $A$ be the area."
+      },
+      {
        "w": "$A = \\dfrac12 (4^2)(1.5) = 12$",
        "r": "Put in the radius and angle.",
        "rules": [
@@ -2190,6 +2258,10 @@ window.UNITS.a6={
      "sol": [
       {
        "p": "Compare the answer with the size of the circle."
+      },
+      {
+       "f": "[[geo auto 220 200 | poly 0,0 10,0 9.996,0.291 9.983,0.581 9.962,0.872 9.932,1.161 9.894,1.449 9.848,1.736 9.793,2.022 9.73,2.306 9.659,2.588 9.58,2.868 9.492,3.145 9.397,3.42 9.293,3.692 9.182,3.961 9.063,4.226 8.936,4.488 8.802,4.746 8.66,5 8.511,5.25 8.355,5.495 8.192,5.736 8.021,5.972 7.844,6.202 7.66,6.428 7.47,6.648 7.274,6.862 7.071,7.071 6.862,7.274 6.648,7.47 6.428,7.66 6.202,7.844 5.972,8.021 5.736,8.192 5.495,8.355 5.25,8.511 5,8.66 | side 10,0 0,0 10 | tag 8.66,5 ne arc ? | ang 0,0 10,0 5,8.66 60°]]",
+       "c": "The arc is only a little longer than the radius."
       },
       {
        "w": "Circumference $20\\pi \\approx 63$",
@@ -2246,6 +2318,10 @@ window.UNITS.a6={
      "sol": [
       {
        "p": "The expression for arc length only works with one unit."
+      },
+      {
+       "f": "[[geo auto 220 200 | poly 0,0 8,0 7.998,0.175 7.992,0.349 7.983,0.523 7.97,0.697 7.952,0.871 7.932,1.044 7.907,1.217 7.878,1.389 7.846,1.561 7.81,1.732 7.771,1.901 7.727,2.071 7.68,2.239 7.63,2.406 7.575,2.572 7.518,2.736 7.456,2.9 7.391,3.061 7.322,3.222 7.25,3.381 7.175,3.538 7.096,3.694 7.014,3.848 6.928,4 6.839,4.15 6.747,4.298 6.652,4.445 6.553,4.589 6.452,4.73 6.347,4.87 6.239,5.007 6.128,5.142 6.015,5.275 5.898,5.405 5.779,5.532 5.657,5.657 | side 8,0 0,0 8 | tag 7.391,3.061 ne arc ? | ang 0,0 8,0 5.657,5.657 45°]]",
+       "c": ""
       },
       {
        "w": "$45^\\circ = \\dfrac{\\pi}{4}$",
@@ -2368,6 +2444,10 @@ window.UNITS.a6={
          "p": "Convert the angle, then multiply."
         },
         {
+         "f": "[[geo auto 220 200 | poly 0,0 12,0 11.996,0.291 11.986,0.582 11.968,0.872 11.944,1.162 11.912,1.451 11.873,1.739 11.828,2.027 11.775,2.313 11.716,2.597 11.649,2.881 11.576,3.162 11.496,3.442 11.409,3.719 11.316,3.995 11.215,4.268 11.109,4.539 10.995,4.807 10.876,5.072 10.749,5.334 10.617,5.593 10.478,5.848 10.334,6.101 10.183,6.349 10.026,6.594 9.863,6.835 9.694,7.072 9.52,7.305 9.34,7.534 9.155,7.758 8.964,7.978 8.768,8.193 8.567,8.403 8.361,8.608 8.15,8.808 7.934,9.003 7.713,9.193 | side 12,0 0,0 12 cm | tag 10.876,5.072 ne arc ? | ang 0,0 12,0 7.713,9.193 50°]]",
+         "c": ""
+        },
+        {
          "w": "$50^\\circ = \\dfrac{5\\pi}{18}$",
          "r": "Change to radians.",
          "m": "M1",
@@ -2430,6 +2510,10 @@ window.UNITS.a6={
        "sol": [
         {
          "p": "The boundary is two radii and the arc."
+        },
+        {
+         "f": "[[geo auto 220 200 | poly 0,0 12,0 11.996,0.291 11.986,0.582 11.968,0.872 11.944,1.162 11.912,1.451 11.873,1.739 11.828,2.027 11.775,2.313 11.716,2.597 11.649,2.881 11.576,3.162 11.496,3.442 11.409,3.719 11.316,3.995 11.215,4.268 11.109,4.539 10.995,4.807 10.876,5.072 10.749,5.334 10.617,5.593 10.478,5.848 10.334,6.101 10.183,6.349 10.026,6.594 9.863,6.835 9.694,7.072 9.52,7.305 9.34,7.534 9.155,7.758 8.964,7.978 8.768,8.193 8.567,8.403 8.361,8.608 8.15,8.808 7.934,9.003 7.713,9.193 | side 12,0 0,0 12 cm | tag 10.876,5.072 ne 10.5 cm | ang 0,0 12,0 7.713,9.193 50° | side 0,0 7.713,9.193 12 cm]]",
+         "c": "The perimeter has one arc and two radii."
         },
         {
          "w": "Perimeter $= 12 + 12 + 10.47\\ldots$",
@@ -2669,6 +2753,10 @@ window.UNITS.a6={
        "y": "They are names for the other three ratios of the sides, each one turned upside down."
       },
       {
+       "f": "[[plot -0.5 6.8 -5 5 | fd cos(x) ; 0 6.2832 | fn 1/cos(x) ; 0 1.37 | fn 1/cos(x) ; 1.772 4.511 | fn 1/cos(x) ; 4.913 6.2832 | vd 1.5708 | vd 4.7124 | pix 2 | step 1 1]]",
+       "c": "The dashed wave is $\\cos x$. Where it is zero, $\\sec x$ has an asymptote."
+      },
+      {
        "k": "At $x = \\tfrac{\\pi}{2}$ cosine is zero."
       }
      ],
@@ -2723,6 +2811,10 @@ window.UNITS.a6={
       {
        "w": "$|\\csc x| \\geq 1$",
        "r": "Reciprocals of small numbers are large."
+      },
+      {
+       "f": "[[plot -0.5 6.8 -5 5 | fd sin(x) ; 0 6.2832 | fn 1/sin(x) ; 0.2 2.94 | fn 1/sin(x) ; 3.343 6.082 | vd 3.1416 | vd 6.2832 | pix 2 | step 1 1]]",
+       "c": "The dashed wave is $\\sin x$. The branches of $\\csc x$ never enter the band between $-1$ and $1$."
       },
       {
        "k": "When $\\sin x = 0.5$ the value is $2$, outside the band."
@@ -3111,6 +3203,10 @@ window.UNITS.a6={
        "p": "Amplitude measures from the middle to the top."
       },
       {
+       "f": "[[plot -0.5 6.8 -1 8.5 | fn 3*sin(x)+4 ; 0 6.2832 | ha 4 | ha 7 | ha 1 | seg 1.5708,4 1.5708,7 -- | tag 1.5708,5.5 e amplitude | tag 5.6,4 n midline | pix 2 | step 1 1]]",
+       "c": "The amplitude is half of the full height."
+      },
+      {
        "w": "$\\dfrac{7 - 1}{2} = 3$",
        "r": "Half the range.",
        "rules": [
@@ -3161,6 +3257,10 @@ window.UNITS.a6={
      "sol": [
       {
        "p": "Average the highest and lowest values."
+      },
+      {
+       "f": "[[plot -0.5 6.8 -1 8.5 | fn 3*sin(x)+4 ; 0 6.2832 | ha 4 | ha 7 | ha 1 | tag 5.6,4 n midline | pix 2 | step 1 1]]",
+       "c": "The midline is halfway between the top and the bottom."
       },
       {
        "w": "$\\dfrac{7 + 1}{2} = 4$",
@@ -3227,6 +3327,10 @@ window.UNITS.a6={
        "y": "One cycle is complete when the angle $bx$ has grown by one full turn."
       },
       {
+       "f": "[[plot -0.3 6.8 -1.6 1.6 | fn sin(4*x) ; 0 6.2832 | pix 2 | step 1 1]]",
+       "c": "There are $4$ full waves in $2\\pi$."
+      },
+      {
        "k": "$\\sin 4x$ completes one cycle in $\\dfrac{\\pi}{2}$."
       }
      ],
@@ -3279,6 +3383,10 @@ window.UNITS.a6={
        "y": "The midline is halfway between the extremes, and the amplitude is half the gap."
       },
       {
+       "f": "[[plot -0.5 6.8 -1.6 1.6 | fn cos(x) ; 0 6.2832 | pt 0,1 ne start | pix 2 | step 1 1]]",
+       "c": ""
+      },
+      {
        "k": "At $x = 0$ the value is $a + d$, the maximum."
       }
      ],
@@ -3298,6 +3406,10 @@ window.UNITS.a6={
        "sol": [
         {
          "p": "Use the highest and lowest points."
+        },
+        {
+         "f": "[[plot -0.5 6.8 -3 5 | fn 3cos(x)+1 ; 0 6.2832 | ha 1 | ha 4 | ha -2 | seg 3.1416,1 3.1416,-2 -- | tag 3.2,-0.6 e amplitude | tag 5.2,1 nw midline | pix 2 | step 1 1]]",
+         "c": "The midline is halfway between the top and the bottom."
         },
         {
          "w": "Amplitude $\\dfrac{4 - (-2)}{2} = 3$",
@@ -3399,6 +3511,10 @@ window.UNITS.a6={
        "sol": [
         {
          "p": "Read the distance between two peaks."
+        },
+        {
+         "f": "[[plot -0.5 6.8 -4 2.5 | fn 2sin(2x)-1 ; 0 6.2832 | dots 0.7854,1 3.927,1 | arr 2.3,1.5 0.7854,1.5 | arr 2.3,1.5 3.927,1.5 | tag 2.356,1.5 n period | pix 2 | step 1 1]]",
+         "c": "One period runs from one top to the next."
         },
         {
          "w": "Period $\\pi$, from $\\dfrac{\\pi}{4}$ to $\\dfrac{5\\pi}{4}$",
@@ -3680,6 +3796,10 @@ window.UNITS.a6={
        "p": "Take away whole periods until the input is one you know."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 0.667,-0.15 0.667,0.15 | seg 1.333,-0.15 1.333,0.15 | name 1.333,-0.65 2 | seg 2,-0.15 2,0.15 | seg 2.667,-0.15 2.667,0.15 | name 2.667,-0.65 4 | seg 3.333,-0.15 3.333,0.15 | seg 4,-0.15 4,0.15 | name 4,-0.65 6 | seg 4.667,-0.15 4.667,0.15 | seg 5.333,-0.15 5.333,0.15 | name 5.333,-0.65 8 | seg 6,-0.15 6,0.15 | seg 6.667,-0.15 6.667,0.15 | name 6.667,-0.65 10 | seg 7.333,-0.15 7.333,0.15 | seg 8,-0.15 8,0.15 | name 8,-0.65 12 | seg 8.667,-0.15 8.667,0.15 | seg 9.333,-0.15 9.333,0.15 | name 9.333,-0.65 14 | seg 10,-0.15 10,0.15 | seg 10.667,-0.15 10.667,0.15 | name 10.667,-0.65 16 | seg 11.333,-0.15 11.333,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 18 | arr 11.333,0.75 8,0.75 | name 9.667,1.25  | arr 8,1.9 4.667,1.9 | name 6.333,2.4  | dash 8,0.75 8,1.9 | arr 4.667,3.05 1.333,3.05 | name 3,3.55  | dash 4.667,1.9 4.667,3.05 | dot 1.333,0 | dot 11.333,0]]",
+       "c": "Step back by whole periods until the input is known."
+      },
+      {
        "w": "$17 - 3 \\times 5 = 2$",
        "r": "Remove three periods.",
        "rules": [
@@ -3748,6 +3868,10 @@ window.UNITS.a6={
        "y": "The outputs repeat in the same order after every $p$ units."
       },
       {
+       "f": "[[plot -6.8 6.8 -7 7 | fn x+sin(x) | pix 1 | step 1 2 | arr 0,-4.5 6.2832,-4.5 | tag 3.1416,-4.5 n p]]",
+       "c": "Let $p$ be a possible period. The graph of $y = x + \\sin x$ keeps climbing, so its heights never repeat."
+      },
+      {
        "k": "The value at $x + 2\\pi$ is larger by $2\\pi$."
       }
      ],
@@ -3798,6 +3922,10 @@ window.UNITS.a6={
         ]
        ],
        "y": "One cycle is complete when the angle $bx$ has grown by one full turn."
+      },
+      {
+       "f": "[[plot -1 20 -1.6 1.6 | fn sin(x/3) ; 0 18.8496 | pix 1 | step 1 1]]",
+       "c": "One full wave takes $6\\pi$."
       },
       {
        "k": "The inside runs from $0$ to $2\\pi$ as $x$ runs from $0$ to $6\\pi$."
@@ -4316,6 +4444,10 @@ window.UNITS.a6={
        "p": "Amplitude is half of the total swing."
       },
       {
+       "f": "[[plot -0.5 6.8 -1 10.5 | fn 3*sin(x)+6 ; 0 6.2832 | ha 6 | ha 9 | ha 3 | seg 1.5708,6 1.5708,9 -- | tag 1.5708,7.4 e ? | pix 2 | step 1 3]]",
+       "c": "The amplitude goes from the midline to the top."
+      },
+      {
        "w": "$\\dfrac{9 - 3}{2} = 3$",
        "r": "Compute.",
        "rules": [
@@ -4347,6 +4479,10 @@ window.UNITS.a6={
        "sol": [
         {
          "p": "The sine moves between $-1$ and $1$."
+        },
+        {
+         "f": "[[plot -1 26 -3 28 | fn 18+6*sin(3.1416*x/12) ; 0 24 | ha 18 | pt 6,24 n highest | pt 18,12 s lowest | step 6 6 | xl t (hours) | yl T (degrees)]]",
+         "c": "The wave goes $6$ above and $6$ below the midline."
         },
         {
          "w": "Highest $18 + 6 = 24$",
@@ -4453,6 +4589,10 @@ window.UNITS.a6={
        "sol": [
         {
          "p": "Find where the depth equals $9.5$, then measure the allowed time."
+        },
+        {
+         "f": "[[plot 0 24 0 12 | fd 8+3cos(0.5236x) | fn 8+3cos(0.5236x) ; 0 2 | fn 8+3cos(0.5236x) ; 10 12 | ha 9.5 | dots 2,9.5 10,9.5 | xl t | yl d | step 4 2]]",
+         "c": "The solid parts are at least $9.5$ m, in the first $12$ hours."
         },
         {
          "w": "$\\cos\\dfrac{\\pi t}{6} \\geq \\dfrac12$",
@@ -4739,6 +4879,10 @@ window.UNITS.a6={
         ]
        ],
        "y": "The height of the point after turning $A$ and then $B$ is built from the two smaller turns, one triangle stacked on the other."
+      },
+      {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.766,0.643 | pt 0.766,0.643 ne x | dash 0.766,0.643 0.766,0 | seg 0,0 -0.766,-0.643 | pt -0.766,-0.643 sw x + π | dash -0.766,-0.643 -0.766,0]]",
+       "c": "Half a turn changes the sign of the height."
       },
       {
        "k": "Putting in $\\tfrac{\\pi}{2}$ turns each expression into $-1$."
@@ -5109,6 +5253,10 @@ window.UNITS.a6={
        "p": "The inverse sine gives one angle in a fixed range."
       },
       {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.866,0.5 | pt 0.866,0.5 ne height ½ | dash 0.866,0.5 0.866,0]]",
+       "c": "Which angle in the right half gives this height?"
+      },
+      {
        "w": "$\\sin\\dfrac{\\pi}{6} = \\dfrac12$",
        "r": "Choose the angle in the range.",
        "rules": [
@@ -5173,6 +5321,10 @@ window.UNITS.a6={
        "y": "Each trigonometric function repeats, so it is restricted to one stretch where it is one-to-one before it is inverted."
       },
       {
+       "f": "[[plot -1.6 1.6 -0.6 3.9 | fn acos(x) ; -1 1 | ha 3.1416 | dots -1,3.1416 1,0 | tag 0.9,3.1416 s y = π]]",
+       "c": "The heights run from $0$ to $\\pi$."
+      },
+      {
        "k": "$\\arccos(-1) = \\pi$ and $\\arccos 1 = 0$."
       }
      ],
@@ -5223,6 +5375,10 @@ window.UNITS.a6={
         ]
        ],
        "y": "On a circle of radius $1$ the ratios of the triangle are its sides."
+      },
+      {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.5,-0.866 | pt 0.5,-0.866 se 5π/3 | dash 0.5,-0.866 0.5,0 | seg 0,0 0.5,0.866 | pt 0.5,0.866 ne ? | dash 0.5,0.866 0.5,0]]",
+       "c": "Both angles have the same cosine. Arccos gives the one in the top half."
       },
       {
        "w": "$\\arccos\\dfrac12 = \\dfrac{\\pi}{3}$",
@@ -5287,6 +5443,10 @@ window.UNITS.a6={
         ]
        ],
        "y": "Each trigonometric function repeats, so it is restricted to one stretch where it is one-to-one before it is inverted."
+      },
+      {
+       "f": "[[plot -1.6 1.6 -2 2 | fn asin(x) ; -1 1 | dots -1,-1.5708 1,1.5708 | step 1 1]]",
+       "c": "The graph of $y = \\arcsin x$ exists only from $-1$ to $1$."
       },
       {
        "k": "$\\arcsin(-1) = -\\dfrac{\\pi}{2}$ exists."
@@ -5855,6 +6015,10 @@ window.UNITS.a6={
        "y": "On a circle of radius $1$ the ratios of the triangle are its sides."
       },
       {
+       "f": "[[plot -0.5 6.8 -1.6 1.6 | fn cos(x) ; 0 6.2832 | dots 1.5708,0 4.7124,0 | pix 2 | step 1 1]]",
+       "c": "The wave crosses the axis twice in one turn."
+      },
+      {
        "k": "Both points are directly above or below the centre."
       }
      ],
@@ -6072,6 +6236,10 @@ window.UNITS.a6={
          "y": "These are the pairs of points on the unit circle with the same height, the same distance across, or the same slope."
         },
         {
+         "f": "[[plot -0.5 6.8 -2.2 2.2 | fn sin(2*x) ; 0 6.2832 | fd 1.7321*cos(x) ; 0 6.2832 | dots 1.0472,0.866 1.5708,0 2.0944,-0.866 4.7124,0 | pix 2 | step 1 1]]",
+         "c": "The graphs of the two sides meet four times."
+        },
+        {
          "k": "The root $\\tfrac{\\pi}{3}$ gives $\\tfrac{\\sqrt3}{2}$ on each side."
         }
        ],
@@ -6243,6 +6411,10 @@ window.UNITS.a6={
      "p": "Find the reference angle and the quadrant."
     },
     {
+     "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.5,-0.866 | pt 0.5,-0.866 se 300° | dash 0.5,-0.866 0.5,0 | ang 0,0 0.5,-0.866 1,0 60°]]",
+     "c": "The $x$-coordinate is positive."
+    },
+    {
      "w": "$360 - 300 = 60^\\circ$",
      "r": "Measured to the positive $x$-axis.",
      "rules": [
@@ -6367,6 +6539,10 @@ window.UNITS.a6={
      "p": "Rearrange the arc expression."
     },
     {
+     "f": "[[geo auto 240 140 | poly 0,0 5,0 4.983,0.416 4.931,0.829 4.845,1.237 4.725,1.636 4.572,2.024 4.388,2.397 4.173,2.754 3.929,3.092 3.658,3.408 3.362,3.701 3.042,3.968 2.702,4.207 2.342,4.418 1.966,4.597 1.577,4.745 1.176,4.86 0.768,4.941 0.354,4.987 -0.063,5 -0.479,4.977 -0.891,4.92 -1.298,4.829 -1.695,4.704 -2.081,4.546 -2.452,4.358 -2.806,4.138 -3.141,3.89 -3.454,3.615 -3.743,3.315 -4.006,2.992 -4.241,2.649 -4.447,2.286 -4.622,1.908 -4.764,1.517 -4.874,1.115 -4.95,0.706 | side 5,0 0,0 5 cm | tag 0.354,4.987 ne 15 cm | ang 0,0 5,0 -4.95,0.706 θ]]",
+     "c": "The arc is three times as long as the radius."
+    },
+    {
      "w": "$\\theta = \\dfrac{15}{5} = 3$",
      "r": "Divide the arc by the radius.",
      "rules": [
@@ -6435,6 +6611,10 @@ window.UNITS.a6={
      "y": "They are names for the other three ratios of the sides, each one turned upside down."
     },
     {
+     "f": "[[plot -0.5 6.8 -5 5 | fd sin(x) ; 0 6.2832 | fn 1/tan(x) ; 0.2 2.94 | fn 1/tan(x) ; 3.342 6.083 | vd 3.1416 | vd 6.2832 | vd 0.001 | pix 2 | step 1 1]]",
+     "c": "The dashed wave is $\\sin x$. Where it is zero, $\\cot x$ has an asymptote."
+    },
+    {
      "k": "At $x = \\pi$ the sine vanishes."
     }
    ],
@@ -6489,6 +6669,10 @@ window.UNITS.a6={
       ]
      ],
      "y": "The wave swings equally far above and below its middle."
+    },
+    {
+     "f": "[[plot -0.5 6.8 -7 3.5 | fn 4*sin(x)-2 ; 0 6.2832 | ha -2 | pt 1.5708,2 n maximum | pix 2 | step 1 1]]",
+     "c": "The top is $4$ above the midline."
     },
     {
      "k": "A quarter turn in, the curve reaches height $2$."
@@ -6547,6 +6731,10 @@ window.UNITS.a6={
      "y": "One cycle is complete when the angle $bx$ has grown by one full turn."
     },
     {
+     "f": "[[plot -0.6 11 -1.6 1.6 | fn cos(6.28319*x/5) ; 0 11 | dots 0,1 5,1 10,1]]",
+     "c": "The tops are $5$ apart."
+    },
+    {
      "k": "The inside goes from $0$ to $2\\pi$ as $x$ goes from $0$ to $5$."
     }
    ],
@@ -6601,6 +6789,10 @@ window.UNITS.a6={
       ]
      ],
      "y": "The midline is halfway between the extremes, and the amplitude is half the gap."
+    },
+    {
+     "f": "[[plot -0.8 13 -1 8.5 | fn 5+2*sin(3.1416*x/6) ; 0 13 | ha 5 | pt 3,7 n first maximum | step 3 1 | xl t | yl height (m)]]",
+     "c": ""
     },
     {
      "k": "At $t = 3$ the height is $7$."
@@ -6715,6 +6907,10 @@ window.UNITS.a6={
      "y": "Each trigonometric function repeats, so it is restricted to one stretch where it is one-to-one before it is inverted."
     },
     {
+     "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.707,-0.707 | pt 0.707,-0.707 se −π/4 | dash 0.707,-0.707 0.707,0]]",
+     "c": "Arctan gives angles in the right half. The coordinates here are opposite in sign and equal in size."
+    },
+    {
      "k": "Tangent is negative just below zero."
     }
    ],
@@ -6757,6 +6953,10 @@ window.UNITS.a6={
    "sol": [
     {
      "p": "Reference angle first, then the quadrants where cosine is negative."
+    },
+    {
+     "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.5,0.866 | pt -0.5,0.866 nw ? | dash -0.5,0.866 -0.5,0 | seg 0,0 -0.5,-0.866 | pt -0.5,-0.866 sw ? | dash -0.5,-0.866 -0.5,0 | ang 0,0 -0.5,0.866 -1,0 π/3 | dash -0.5,-1.2 -0.5,1.2 | tag -0.5,1.2 n x = −½]]",
+     "c": "Two points on the circle have the $x$-coordinate $-\\dfrac12$."
     },
     {
      "w": "Reference $\\dfrac{\\pi}{3}$; quadrants II and III",
@@ -7086,6 +7286,10 @@ window.UNITS.a6={
        "p": "Find each value with a reference angle."
       },
       {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.866,0.5 | pt -0.866,0.5 nw 5π/6 | dash -0.866,0.5 -0.866,0 | seg 0,0 -0.5,-0.866 | pt -0.5,-0.866 sw 4π/3 | dash -0.5,-0.866 -0.5,0]]",
+       "c": "The height gives the sine. The $x$-coordinate gives the cosine."
+      },
+      {
        "w": "$\\sin\\dfrac{5\\pi}{6} = \\dfrac12$",
        "r": "Reference $\\tfrac{\\pi}{6}$, positive.",
        "m": "A1",
@@ -7129,6 +7333,10 @@ window.UNITS.a6={
      "sol": [
       {
        "p": "The angle is just short of a full turn."
+      },
+      {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.866,-0.5 | pt 0.866,-0.5 se 11π/6 | dash 0.866,-0.5 0.866,0 | ang 0,0 0.866,-0.5 1,0 π/6]]",
+       "c": "The $x$-coordinate is positive and the $y$-coordinate is negative."
       },
       {
        "w": "Reference angle $\\dfrac{\\pi}{6}$, quadrant IV",
@@ -7399,6 +7607,10 @@ window.UNITS.a6={
        "p": "The curve is on its midline when the cosine is zero."
       },
       {
+       "f": "[[plot -0.5 6.8 -1 6 | fn -2cos(2x)+3 ; 0 6.2832 | ha 3 | pt 0.7854,3 nw first | pix 2 | step 1 1]]",
+       "c": "The height $3$ is the midline."
+      },
+      {
        "w": "$\\cos 2x = 0$",
        "r": "Set $y = 3$.",
        "m": "M1"
@@ -7475,6 +7687,10 @@ window.UNITS.a6={
      "sol": [
       {
        "p": "Count the solutions in one period and multiply."
+      },
+      {
+       "f": "[[plot -1 13 -0.5 5 | fn x(4-x) ; 0 4 | fn (x-4)(8-x) ; 4 8 | fn (x-8)(12-x) ; 8 12 | ha 3 | dots 1,3 3,3 5,3 7,3 9,3 11,3 | step 2 1]]",
+       "c": "Count where the graph meets the dashed line."
       },
       {
        "w": "$x(4 - x) = 3$ gives $x = 1, 3$",
@@ -7872,6 +8088,10 @@ window.UNITS.a6={
        "w": "$\\sin x = \\dfrac12$, since $\\sin x \\neq -2$",
        "r": "Reject the impossible value.",
        "m": "R1"
+      },
+      {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.866,0.5 | pt 0.866,0.5 ne ? | dash 0.866,0.5 0.866,0 | seg 0,0 -0.866,0.5 | pt -0.866,0.5 nw ? | dash -0.866,0.5 -0.866,0]]",
+       "c": "Two points on the circle have the height $\\dfrac12$."
       },
       {
        "w": "$x = \\dfrac{\\pi}{6}, \\dfrac{5\\pi}{6}$",
@@ -8417,6 +8637,10 @@ window.UNITS.a6={
        "m": "A1"
       },
       {
+       "f": "[[plot -0.5 6.8 -7 2 | fn cos(2*x)+3*sin(x)-2 ; 0 6.2832 | dots 0.5236,0 1.5708,0 2.618,0 | pix 2 | step 1 1]]",
+       "c": "The graph of $f$ meets the $x$-axis at the three solutions."
+      },
+      {
        "k": "The top of the circle satisfies it, as $-1 + 3 - 2$ is zero."
       }
      ],
@@ -8498,6 +8722,10 @@ window.UNITS.a6={
    "sol": [
     {
      "p": "Undo the tangent."
+    },
+    {
+     "f": "[[geo auto 110 190 | poly 0,0 5,0 5,12 | rt 5,0 0,0 5,12 | side 5,0 0,0 1 | side 5,12 5,0 2.4 | ang 0,0 5,0 5,12 θ]]",
+     "c": "The opposite side is $2.4$ times the adjacent side."
     },
     {
      "w": "$\\theta = \\tan^{-1}2.4 = 67.4^\\circ$",
@@ -8606,6 +8834,10 @@ window.UNITS.a6={
    "sol": [
     {
      "p": "Cosine is $x$ and sine is $y$."
+    },
+    {
+     "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.643,-0.766 | pt -0.643,-0.766 sw (−, −) | dash -0.643,-0.766 -0.643,0]]",
+     "c": "Both coordinates are negative."
     },
     {
      "w": "$x < 0$ and $y < 0$",
@@ -8720,6 +8952,10 @@ window.UNITS.a6={
      "p": "Use the sector area with radians."
     },
     {
+     "f": "[[geo auto 220 200 | poly 0,0 10,0 9.998,0.175 9.994,0.349 9.986,0.523 9.976,0.698 9.962,0.872 9.945,1.045 9.925,1.219 9.903,1.392 9.877,1.564 9.848,1.736 9.816,1.908 9.781,2.079 9.744,2.25 9.703,2.419 9.659,2.588 9.613,2.756 9.563,2.924 9.511,3.09 9.455,3.256 9.397,3.42 9.336,3.584 9.272,3.746 9.205,3.907 9.135,4.067 9.063,4.226 8.988,4.384 8.91,4.54 8.829,4.695 8.746,4.848 8.66,5 8.572,5.15 8.48,5.299 8.387,5.446 8.29,5.592 8.192,5.736 8.09,5.878 | side 10,0 0,0 10 | tag 9.511,3.09 ne  | ang 0,0 10,0 8.09,5.878 π/5]]",
+     "c": ""
+    },
+    {
      "w": "$\\dfrac12\\cdot 100\\cdot\\dfrac{\\pi}{5} = 10\\pi$",
      "r": "Put in the radius and angle.",
      "rules": [
@@ -8788,6 +9024,10 @@ window.UNITS.a6={
      "y": "They are names for the other three ratios of the sides, each one turned upside down."
     },
     {
+     "f": "[[plot -0.5 6.8 -5 5 | fd cos(x) ; 0 6.2832 | fn 1/cos(x) ; 0 1.37 | fn 1/cos(x) ; 1.772 4.511 | fn 1/cos(x) ; 4.913 6.2832 | vd 1.5708 | vd 4.7124 | pix 2 | step 1 1]]",
+     "c": "The dashed wave is $\\cos x$. No branch enters the band between $-1$ and $1$."
+    },
+    {
      "k": "At $x = 0$ it equals $1$, the lowest upper value."
     }
    ],
@@ -8842,6 +9082,10 @@ window.UNITS.a6={
       ]
      ],
      "y": "On a circle of radius $1$ the ratios of the triangle are its sides."
+    },
+    {
+     "f": "[[plot -0.5 6.8 -4 4 | fn -3*cos(x) ; 0 6.2832 | pt 0,-3 e (0, −3) | pix 2 | step 1 1]]",
+     "c": "The minus sign turns the cosine wave upside down."
     },
     {
      "k": "A negative cosine starts at its lowest point."
@@ -8900,6 +9144,10 @@ window.UNITS.a6={
      "y": "The outputs repeat in the same order after every $p$ units."
     },
     {
+     "f": "[[plot -0.5 10 -0.5 1.6 | fn abs(sin(x)) ; 0 9.8 | pix 2 | step 1 1]]",
+     "c": "The graph of $y = |\\sin x|$ repeats every $\\pi$."
+    },
+    {
      "k": "The graph is a row of equal arches."
     }
    ],
@@ -8942,6 +9190,10 @@ window.UNITS.a6={
    "sol": [
     {
      "p": "Average the extremes and halve their difference."
+    },
+    {
+     "f": "[[geo auto 230 220 | circ 0,17 15 | seg -20,0 20,0 | dash -20,17 20,17 | dot 0,17 | dot 0,32 | dot 0,2 | tag 0,32 n 32 m | tag 0,2 ne 2 m | tag 20,17 e midline | tag -12,0 s ground]]",
+     "c": "The midline is at the center of the wheel. The amplitude is its radius."
     },
     {
      "w": "$\\dfrac{32 + 2}{2} = 17$, $\\dfrac{32 - 2}{2} = 15$",
@@ -9012,6 +9264,10 @@ window.UNITS.a6={
      "y": "The height of the point after turning $A$ and then $B$ is built from the two smaller turns, one triangle stacked on the other."
     },
     {
+     "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.643,0.766 | pt 0.643,0.766 ne x | dash 0.643,0.766 0.643,0 | seg 0,0 0.766,-0.643 | pt 0.766,-0.643 se x − π/2 | dash 0.766,-0.643 0.766,0]]",
+     "c": "A quarter turn back. The new height is the old $x$-coordinate with the sign changed."
+    },
+    {
      "k": "Each form gives $-1$ when $x$ is zero."
     }
    ],
@@ -9066,6 +9322,10 @@ window.UNITS.a6={
       ]
      ],
      "y": "Each trigonometric function repeats, so it is restricted to one stretch where it is one-to-one before it is inverted."
+    },
+    {
+     "f": "[[nl -1 1 0.5 | [-0.5,0.5] ]]",
+     "c": ""
     },
     {
      "k": "At $x = 0.5$ the input is $1$."
@@ -9124,6 +9384,10 @@ window.UNITS.a6={
      "y": "On a circle of radius $1$ the ratios of the triangle are its sides."
     },
     {
+     "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0,-1 | pt 0,-1 se 3π/2]]",
+     "c": "Only the lowest point has the height $-1$."
+    },
+    {
      "k": "Only one angle in one turn reaches the lowest height."
     }
    ],
@@ -9149,6 +9413,10 @@ window.UNITS.a6={
        "p": "The angle of depression equals the angle of elevation from the boat."
       },
       {
+       "f": "[[geo auto 280 130 | poly 0,0 138.5,0 138.5,45 | rt 138.5,0 0,0 138.5,45 | side 138.5,0 0,0 ? | side 138.5,45 138.5,0 45 m | ang 0,0 138.5,0 138.5,45 18°]]",
+       "c": "The angle at the boat equals the angle of depression."
+      },
+      {
        "w": "First distance $= \\dfrac{45}{\\tan 18^\\circ} = 138$ m",
        "r": "Opposite over adjacent.",
        "m": "M1A1",
@@ -9160,6 +9428,10 @@ window.UNITS.a6={
         ]
        ],
        "y": "Tangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness."
+      },
+      {
+       "f": "[[geo auto 180 140 | poly 0,0 72,0 72,45 | rt 72,0 0,0 72,45 | side 72,0 0,0 ? | side 72,45 72,0 45 m | ang 0,0 72,0 72,45 32°]]",
+       "c": "The same height with the larger angle."
       },
       {
        "w": "Second distance $= \\dfrac{45}{\\tan 32^\\circ} = 72.0$ m",
@@ -9267,6 +9539,10 @@ window.UNITS.a6={
        "p": "Find the angle from south, then add it to $180$."
       },
       {
+       "f": "[[geo auto 260 170 | poly 0,0 -12,-5 0,-5 | rt 0,-5 0,0 -12,-5 | side 0,0 0,-5 5 | side 0,-5 -12,-5 12 | ang 0,0 -12,-5 0,-5 θ | north 0,0 3]]",
+       "c": "Let $\\theta$ be the angle past south."
+      },
+      {
        "w": "$\\tan\\theta = \\dfrac{12}{5}$, so $\\theta = 67.4^\\circ$",
        "r": "Angle west of south.",
        "m": "M1A1",
@@ -9338,6 +9614,10 @@ window.UNITS.a6={
      "sol": [
       {
        "p": "Find the radius first."
+      },
+      {
+       "f": "[[geo auto 230 200 | arr -10.4,0 10.45,0 | arr 0,-10.4 0,10.45 | tag 10.45,0 e x | tag 0,10.45 n y | poly 0,0 8,0 8,-6 | rt 8,0 0,0 8,-6 | dot 8,-6 | tag 4,0 n 8 | tag 8,-3 e −6 | tag 4,-3 sw ?]]",
+       "c": "The radius is the hypotenuse. The $y$-coordinate is negative."
       },
       {
        "w": "Radius $= \\sqrt{8^2 + 6^2} = 10$",
@@ -9431,6 +9711,10 @@ window.UNITS.a6={
        "p": "Use the unit circle for each."
       },
       {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.5,-0.866 | pt 0.5,-0.866 se −π/3 | dash 0.5,-0.866 0.5,0 | seg 0,0 0,-1 | pt 0,-1 se 3π/2]]",
+       "c": ""
+      },
+      {
        "w": "$\\cos\\left(-\\dfrac{\\pi}{3}\\right) = \\dfrac12$",
        "r": "Cosine is even.",
        "m": "A1",
@@ -9481,6 +9765,10 @@ window.UNITS.a6={
        "y": "These are the pairs of points on the unit circle with the same height, the same distance across, or the same slope."
       },
       {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.5,-0.866 | pt -0.5,-0.866 sw 4π/3 | dash -0.5,-0.866 -0.5,0 | ang 0,0 -1,0 -0.5,-0.866 π/3]]",
+       "c": "The height is negative."
+      },
+      {
        "w": "$-\\dfrac{\\sqrt3}{2}$",
        "r": "Sine is negative in III.",
        "m": "A1",
@@ -9520,6 +9808,10 @@ window.UNITS.a6={
      "sol": [
       {
        "p": "Combine the arc and area expressions."
+      },
+      {
+       "f": "[[geo auto 220 200 | poly 0,0 10,0 9.998,0.222 9.99,0.444 9.978,0.666 9.961,0.888 9.938,1.109 9.911,1.329 9.879,1.549 9.842,1.768 9.801,1.987 9.754,2.204 9.703,2.42 9.647,2.635 9.586,2.849 9.52,3.061 9.45,3.272 9.375,3.481 9.295,3.689 9.211,3.894 9.122,4.098 9.028,4.3 8.931,4.499 8.829,4.696 8.722,4.891 8.611,5.084 8.496,5.274 8.377,5.462 8.253,5.646 8.126,5.828 7.994,6.008 7.859,6.184 7.72,6.357 7.576,6.527 7.429,6.693 7.279,6.857 7.125,7.017 6.967,7.174 | side 10,0 0,0 r | tag 9.211,3.894 ne 8 cm | ang 0,0 10,0 6.967,7.174 θ]]",
+       "c": "Let $r$ be the radius and let $\\theta$ be the angle in radians."
       },
       {
        "w": "$r\\theta = 8$ and $\\dfrac12 r^2\\theta = 40$",
@@ -9728,6 +10020,10 @@ window.UNITS.a6={
        "p": "This is where the cosine is zero."
       },
       {
+       "f": "[[plot -0.5 13.1 -2 6 | fn 3cos(0.5x)+2 ; 0 12.566 | ha 2 | pt 3.1416,2 ne first | pix 1 | step 1 1]]",
+       "c": "The height $2$ is the midline."
+      },
+      {
        "w": "$\\cos\\dfrac x2 = 0$",
        "r": "Set equal to the midline.",
        "m": "M1"
@@ -9857,6 +10153,10 @@ window.UNITS.a6={
        "p": "Use the extremes of the sine."
       },
       {
+       "f": "[[plot -12 372 -1 16 | fn 12.2+1.6*sin(6.28319*(x-80)/365) ; 0 365 | step 60 2 | xl day t | yl hours D | ha 12.2 | pt 171.25,13.8 n greatest | pt 353.75,10.6 s least]]",
+       "c": "The wave goes $1.6$ above and below $12.2$."
+      },
+      {
        "w": "Greatest $13.8$, least $10.6$",
        "r": "$12.2 \\pm 1.6$.",
        "m": "A1A1",
@@ -9895,6 +10195,10 @@ window.UNITS.a6={
      "sol": [
       {
        "p": "Find where the sine equals a half."
+      },
+      {
+       "f": "[[plot -12 372 -1 16 | fn 12.2+1.6*sin(6.28319*(x-80)/365) ; 0 365 | step 60 2 | xl day t | yl hours D | ha 13 | dots 110.4,13 232.1,13]]",
+       "c": "Count the days between the two points."
       },
       {
        "w": "$\\sin\\dfrac{2\\pi(t - 80)}{365} \\geq \\dfrac12$",
@@ -10144,6 +10448,10 @@ window.UNITS.a6={
         ]
        ],
        "y": "The triangle drawn to the $x$-axis has the same side lengths, only the signs change."
+      },
+      {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.866,0.5 | pt 0.866,0.5 ne π/6 | dash 0.866,0.5 0.866,0 | seg 0,0 -0.866,0.5 | pt -0.866,0.5 nw 5π/6 | dash -0.866,0.5 -0.866,0 | seg 0,0 -0.866,-0.5 | pt -0.866,-0.5 sw 7π/6 | dash -0.866,-0.5 -0.866,0 | seg 0,0 0.866,-0.5 | pt 0.866,-0.5 se 11π/6 | dash 0.866,-0.5 0.866,0]]",
+       "c": "Each quadrant has one angle with this reference angle."
       },
       {
        "w": "$x = \\dfrac{\\pi}{6}, \\dfrac{5\\pi}{6}, \\dfrac{7\\pi}{6}, \\dfrac{11\\pi}{6}$",
@@ -10531,6 +10839,10 @@ window.UNITS.a6={
        "p": "Set the model to $8$ and solve."
       },
       {
+       "f": "[[plot -0.3 4.4 -1 16 | fn 10+4*cos(3.14159*x) ; 0 4 | ha 8 | pt 0.6667,8 sw (?, 8) | step 1 2 | xl t (s) | yl d (cm)]]",
+       "c": "Find the first time the curve reaches the dashed line."
+      },
+      {
        "w": "$\\cos\\pi t = -\\dfrac12$",
        "r": "Make the cosine the subject.",
        "m": "M1",
@@ -10566,6 +10878,10 @@ window.UNITS.a6={
      "sol": [
       {
        "p": "Find both times when it is $8$."
+      },
+      {
+       "f": "[[plot -0.3 4.4 -1 16 | fd 10+4*cos(3.14159*x) ; 0 4 | fn 10+4*cos(3.14159*x) ; 0.6667 1.3333 | fn 10+4*cos(3.14159*x) ; 2.6667 3.3333 | ha 8 | step 1 2 | xl t (s) | yl d (cm)]]",
+       "c": "The solid parts are below $8$ cm."
       },
       {
        "w": "$\\cos\\pi t < -\\dfrac12$",
@@ -10676,6 +10992,10 @@ window.UNITS.a6={
         ]
        ],
        "y": "These are the pairs of points on the unit circle with the same height, the same distance across, or the same slope."
+      },
+      {
+       "f": "[[plot -0.5 6.8 -2.4 2.4 | fn sin(2*x)-cos(x) ; 0 6.2832 | dots 0.5236,0 1.5708,0 2.618,0 4.7124,0 | pix 2 | step 1 1]]",
+       "c": "The graph of $h$ meets the $x$-axis four times."
       },
       {
        "k": "There are four solutions in one turn."

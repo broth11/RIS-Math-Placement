@@ -7,6 +7,7 @@ What does $6!$ mean?
 - $6^6$ :: The factors go down by $1$ each time. ::: Kept the factor the same instead of counting down.
 - $6 \times 1$ :: Every whole number between $6$ and $1$ is included. ::: Multiplied only the two end numbers.
 ~plan A factorial is a product that counts down to $1$, so write it out.
+>> [[geo auto 260 70 | part 0,0 1.4,0 1.4,1.2 0,1.2 | name 0.7,0.6 6 | part 1.7,0 3.1,0 3.1,1.2 1.7,1.2 | name 2.4,0.6 5 | part 3.4,0 4.8,0 4.8,1.2 3.4,1.2 | name 4.1,0.6 4 | part 5.1,0 6.5,0 6.5,1.2 5.1,1.2 | name 5.8,0.6 3 | part 6.8,0 8.2,0 8.2,1.2 6.8,1.2 | name 7.5,0.6 2 | part 8.5,0 9.9,0 9.9,1.2 8.5,1.2 | name 9.2,0.6 1 | tag 4.95,1.2 n n = 6 places]] || Let $n$ be the number of places. Six places in a line: $6$ choices for the first place, then $5$, and so on.
 >> $n! = n \times (n - 1) \times \cdots \times 1$ || Start from the definition.
 ~rule Factorial
 >> $6! = 6 \times 5 \times 4 \times 3 \times 2 \times 1 = 720$ || Use $6$ for the starting number.
@@ -166,6 +167,7 @@ There are $720$ ways to arrange some people in a line, and $240$ of these have A
 - $960$ :: Subtract from the total instead of adding. ::: Added the part to the total.
 - $3$ :: This is $720 \div 240$, which is not a count of arrangements. ::: Divided two counts, which gives no count.
 ~plan Together and apart split all the arrangements between them.
+>> [[geo auto 320 60 | poly 0,0 4,0 4,1.2 0,1.2 | name 2,0.6 together 240 | part 4,0 12,0 12,1.2 4,1.2 | name 8,0.6 apart ?]] || The whole bar is all $720$ ways.
 >> All $=$ together $+$ apart || Each arrangement is exactly one of the two.
 >> $720 - 240 = 480$ || Take away the unwanted ones.
 ~rule Counting the opposite | all is $720$, unwanted is $240$
@@ -285,6 +287,7 @@ A club has $6$ juniors and $5$ seniors. A team needs $2$ juniors **and** $2$ sen
 ~plan Choose each part of the team separately, then join the choices.
 >> $\dbinom{6}{2} = 15$ and $\dbinom{5}{2} = 10$ || Juniors, then seniors.
 ~rule Combinations | $2$ from $6$, and $2$ from $5$
+>> [[geo auto 300 110 | poly 0,0 4.5,0 4.5,1.6 0,1.6 | poly 5.6,0 10.1,0 10.1,1.6 5.6,1.6 | name 2.25,0.8 2 of 6 juniors | name 7.85,0.8 2 of 5 seniors | name 5.05,0.8 ×]] || Every pair of juniors can go with every pair of seniors.
 >> $15 \times 10 = 150$ || Both choices are made, so multiply.
 ~rule Multiplication principle | $15$ junior pairs, $10$ senior pairs
 ~check All teams of four from $11$ number $330$, and $150$ is a sensible part of them.
@@ -296,6 +299,7 @@ A committee of $4$ is chosen from $7$ women and $6$ men. You want **at least one
 - Add the cases with $1$, $2$ and $3$ men :: The case with $4$ men is missing. All four cases together would also work. ::: Left out one of the four cases.
 - Multiply $\dbinom{7}{3}$ by $\dbinom{6}{1}$ :: This counts exactly one man. ::: Counted only committees with exactly one man.
 ~plan "At least one" is easiest through its opposite, "none".
+>> [[geo auto 320 60 | poly 0,0 2.4,0 2.4,1.2 0,1.2 | name 1.2,0.6 0 men | part 2.4,0 12,0 12,1.2 2.4,1.2 | name 7.2,0.6 1, 2, 3 or 4 men]] || Take away the one part that is not wanted.
 >> At least one man $=$ all $-$ no men || Only one case has to be removed.
 ~rule Counting the opposite
 >> $\dbinom{13}{4} = 715$ and $\dbinom{7}{4} = 35$ || All committees, then all women ones.
@@ -503,6 +507,7 @@ A drawer has $5$ black socks and $4$ gray socks. Two socks are taken at random, 
 ?? R(5,9)*R(4,8)==R(5,18)
 (b) [3] Find the probability that the socks are the same color.
 ~plan Matching socks happen in two ways, so find both paths.
+>> [[tree B 5/9 > B✓ 4/8, G 4/8 | G 4/9 > B 5/8, G✓ 3/8]] || The ticked paths have two socks of one color.
 >> $\dfrac49 \times \dfrac38 = \dfrac{3}{18}$ || Follow the gray branch twice. || M1
 ~rule Tree diagram paths | both branches are gray
 >> $\dfrac{5}{18} + \dfrac{3}{18}$ || Add the black path to it. || M1
@@ -562,6 +567,7 @@ What does $P(A \mid B)$ mean?
 - The probability of $B$, given that $A$ has happened :: The condition comes after the line. ::: Swapped the event and the condition.
 - The probability of $A$ divided by the probability of $B$ :: The line is not a division sign. ::: Read the bar as a division sign.
 ~plan The bar is read as "given", and what follows it becomes the new total.
+>> [[geo auto 260 170 | plain -4,-2.6 4.4,-2.6 4.4,2.6 -4,2.6 | circ -1.1,0 1.8 | circ 1.1,0 1.8 | name -1.9,0 A | name 1.95,0 B | name 0,0 both]] || Only the circle of $B$ counts as the whole. The part of it inside $A$ is wanted.
 >> $P(A \mid B) = \dfrac{P(A \cap B)}{P(B)}$ || Measure the overlap against $B$.
 ~rule Conditional probability
 >> $B$ is the new whole || Outcomes outside it are ruled out.
@@ -722,6 +728,7 @@ A student says, "Mutually exclusive events are independent, because they have no
 - It is correct :: Compare $P(A \cap B) = 0$ with $P(A)P(B) > 0$. ::: Accepted the claim without testing the product.
 - Independent events must have equal probabilities :: They do not need to. ::: Added a condition that independence does not have.
 ~plan Compare the overlap with the product that independence requires.
+>> [[geo auto 260 140 | plain -4.6,-2.2 4.6,-2.2 4.6,2.2 -4.6,2.2 | circ -2.1,0 1.6 | circ 2.1,0 1.6 | name -2.1,0 A | name 2.1,0 B]] || The circles do not overlap. If $A$ happens, $B$ cannot.
 >> $P(A \cap B) = 0$ || They never occur together.
 ~rule Mutually exclusive events
 >> $P(A) \cdot P(B) > 0$ || Both factors are positive.
@@ -735,6 +742,7 @@ Which pair of events is dependent?
 - Drawing a red card, putting it back, then drawing another red card :: The pack is the same each time. ::: Replacing the card restores the same pack.
 - Tossing heads on a coin and rolling an even number on a die :: The coin does not affect the die. ::: The coin and the die cannot influence each other.
 ~plan Events are dependent when the first one changes the chances for the second.
+>> [[tree R 26/52 > R 25/51, B 26/51 | B 26/52 > R 26/51, B 25/51]] || Cards kept out: the second set of branches depends on the first card.
 >> $\tfrac{26}{52}$ if the first card goes back || Nothing has changed.
 >> $\tfrac{25}{51}$ if a red card stays out || The chance has moved, so the draws depend.
 ~rule Conditional probability | $25$ red cards among $51$
@@ -763,6 +771,7 @@ A spinner lands on green with probability $0.3$. A fair die is rolled at the sam
 ?? R(3,10)*R(2,6)==R(1,10)
 (b) [2] Find the probability of green or a number greater than $4$.
 ~plan Add the two chances and remove the case counted twice.
+>> [[venn G >4 | 0.2 | 0.1 | 0.23 | 0.47]] || The overlap is counted once in the union.
 >> $P(G \cup F) = 0.3 + \dfrac13 - 0.1$ || Use the overlap from before. || M1
 ~rule Addition rule
 >> $= \dfrac{8}{15} = 0.533 \; (0.533333\ldots)$ || Combine the three terms. || A1
@@ -905,6 +914,7 @@ A cafe buys $70\%$ of its bread from bakery A and $30\%$ from bakery B. Of the l
 ?? near(0.7*0.04+0.3*0.1,0.058)
 (b) [2] A loaf is late. Find the probability that it came from bakery B.
 ~plan "Late" is now known, so compare the path through B with all the late paths.
+>> [[geo auto 330 60 | poly 0,0 6.8,0 6.8,1.2 0,1.2 | name 3.4,0.6 P(A and L) = 0.028 | part 6.8,0 14,0 14,1.2 6.8,1.2 | name 10.4,0.6 P(B and L) = 0.030]] || Let $L$ mean that the loaf is late, and let $P$ stand for probability. The whole bar is all the late bread, $0.058$.
 >> $P(B \mid L) = \dfrac{P(B)\,P(L \mid B)}{P(L)} = \dfrac{0.030}{0.058}$ || Let $B$ be bakery B and $L$ a late loaf. || M1
 ~rule Bayes' formula
 >> $= 0.517 \; (0.517241\ldots)$ || Divide the two decimals. || A1
@@ -962,6 +972,7 @@ A driver takes route A, B or C with probabilities $0.5$, $0.3$ and $0.2$. The pr
 ?? near(0.05+0.06,0.11)
 (b) [3] Find $x$.
 ~plan The given $\tfrac{4}{15}$ is route C's share of all late days.
+>> [[geo auto 320 60 | poly 0,0 4,0 4,1.2 0,1.2 | name 2,0.6 A: 0.05 | poly 4,0 8,0 8,1.2 4,1.2 | name 6,0.6 B: 0.06 | part 8,0 12,0 12,1.2 8,1.2 | name 10,0.6 C: 0.2x]] || This bar is all the late days. The darker part is route C.
 >> $\dfrac{0.2x}{0.11 + 0.2x} = \dfrac{4}{15}$ || Put the route C path over the total. || M1
 ~rule Bayes' formula
 >> $15(0.2x) = 4(0.11 + 0.2x)$, so $3x = 0.44 + 0.8x$ || Cross multiply and expand. || A1
@@ -1013,6 +1024,7 @@ $X$ is the number of goals in a match. A student writes $P(X > 2) = P(X \ge 2)$.
 - Goals are continuous :: Goals are counted. ::: Changed the type of the variable instead of testing the two events.
 - $P(X > 2)$ is always $0$ :: A match can have three or more goals. ::: Cut off all the scores above two, which are clearly possible.
 ~plan Goals are counted, so list which values each event contains.
+>> [[nl -1 7 1 | {3} U {4} U {5} U {6}]] || $X > 2$ starts at $3$. $X \ge 2$ would also include the point $2$.
 >> $X > 2$ covers $3, 4, 5, \ldots$ and $X \ge 2$ covers $2, 3, 4, \ldots$ || Write the two lists.
 >> $P(X \ge 2) = P(X = 2) + P(X > 2)$ || The second list has one more value.
 ~rule Addition principle | the value $2$ is separate from the values above it
@@ -1025,6 +1037,7 @@ A height is recorded as "$172$ cm, to the nearest cm". What does this tell you a
 - Height is neither one :: It is measured, so it is continuous. ::: Ruled out both kinds, although every numerical measurement is one of them.
 ~plan Separate the quantity itself from the way it was recorded.
 ~skip rule: this names the type of variable
+>> [[nl 171 173 0.5 | [171.5,172.5)]] || Every height in this interval rounds to $172$.
 >> $171.5 \le h < 172.5$ || Here $h$ is the true height in cm.
 >> $h$ can be any value in this interval || So height is continuous, and only the record is rounded.
 ~check A sharper ruler could report $172.3$ cm or $171.84$ cm for people recorded as $172$.
@@ -1155,6 +1168,7 @@ A seed grows with probability $0.85$. You plant $10$ seeds and want the probabil
 - Find $(0.15)^1(0.85)^9$ :: This is one order with exactly one failure. ::: Fixed which seed fails and allowed only one failure.
 - Find $10 \times 0.15$ :: This is the expected number that do not grow. ::: Found an average number of failures, which is not a probability.
 ~plan "At least one" covers many cases, but its opposite is just one.
+>> [[bars 0.0012 0.0085 0.0401 0.1298 0.2759 0.3474 0.1969 | 4 5 6 7 8 9 10 | xl number of seeds that grow | yl probability | hl 1,2,3,4,5,6]] || All the darker bars are wanted, so take away the last one.
 >> $1 - P(\text{all grow})$ || "Not even one fails" means all ten grow.
 ~rule Complement rule | the event is "all grow"
 >> $= 1 - (0.85)^{10}$ || Multiply the growth chance ten times.
@@ -1280,6 +1294,7 @@ $X \sim B(50, 0.08)$. What does $E(X) = 4$ mean?
 - $P(X = 4) = 0.08$ :: $0.08$ is the probability of success in one trial. ::: Confused the chance for one trial with the chance of one total.
 - At least $4$ successes are certain :: Fewer are possible, including $0$. ::: Treated the average as a floor under every result.
 ~plan An expected value describes many repeats, not one.
+>> [[bars 0.0155 0.0672 0.1433 0.1993 0.2037 0.1629 0.1063 0.0581 0.0271 0.0110 0.0039 0.0012 | 0 1 2 3 4 5 6 7 8 9 10 11 | xl x | yl probability | hl 5]] || The distribution is centered near $4$, but other values also happen.
 >> $E(X) = np = 50(0.08) = 4$ || Here $E$ stands for expected value and $p$ is the success chance.
 ~rule Expected number | $n = 50$, $P = 0.08$
 >> Over many samples of $50$, the mean number is near $4$ || One sample may give more or fewer.
@@ -1439,6 +1454,7 @@ $X \sim N(20, 9)$, written as $N(\mu, \sigma^2)$. Which standard deviation do yo
 >> $\sigma^2 = 9$ || The notation $N(20, 9)$ gives the variance second.
 ~rule Variance
 >> $\sigma = \sqrt9 = 3$ || The calculator asks for the standard deviation.
+>> [[normal 20 3 | 17 23 | in 68% | lab 17 23]] || One standard deviation is $3$ on each side of the mean.
 ~check With $\sigma = 3$, most values lie between about $11$ and $29$.
 @@mcq Conclusion
 %% sketch

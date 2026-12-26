@@ -7,6 +7,7 @@ A triangle has sides $8$, $15$ and $17$. What do you compare to decide whether i
 - $8^2$ with $15^2 + 17^2$ :: Which side is longest? ::: The side on its own must be the longest, which is $17$.
 - $17^2$ with $(8 + 15)^2$ :: Square each side separately. ::: Added before squaring. The test adds the two squares.
 ~plan Only the longest side can face a right angle. Compare its square with the other two squares.
+>> [[geo auto 230 160 | poly 0,0 17,0 3.765,7.059 | side 17,0 0,0 17 | side 3.765,7.059 17,0 15 | side 0,0 3.765,7.059 8 | ang 3.765,7.059 0,0 17,0 ?]] || The largest angle is opposite the longest side.
 >> $17^2 = 289$ and $8^2 + 15^2 = 289$ || Square the longest side and add the squares of the others.
 ~rule Pythagorean converse | $a = 8$, $b = 15$, $c = 17$
 ~check The two totals match, so the angle facing $17$ is $90^\circ$.
@@ -29,6 +30,7 @@ For sides $13$, $5$ and $12$, a student finds $5^2 = 25$ and $12^2 + 13^2 = 313$
 - Nothing is wrong :: Try the other order. ::: $25 + 144 = 169 = 13^2$, so there is a right angle.
 ~plan Check which side the student treated as $c$.
 >> $5^2 + 12^2 = 169 = 13^2$ || Put the longest side alone and add the other two squares.
+>> [[geo auto 230 160 | poly 0,0 13,0 1.923,4.615 | side 13,0 0,0 13 | side 1.923,4.615 13,0 12 | side 0,0 1.923,4.615 5 | rt 1.923,4.615 0,0 13,0]] || The longest side stays alone. Here it is the hypotenuse.
 ~rule Pythagorean converse | $a = 5$, $b = 12$, $c = 13$
 ~check $5$, $12$, $13$ is a right triangle.
 @@mcq Conclusion
@@ -45,6 +47,7 @@ Which is true about lengths $4$, $5$ and $10$?
 @@frq Basic | Two triples
 (a) [2] Is a triangle with sides $20$, $21$ and $29$ a right triangle? Justify your answer.
 ~plan Compare the square of the longest side with the sum of the other two squares.
+>> [[geo auto 230 160 | poly 0,0 29,0 13.793,14.483 | side 29,0 0,0 29 | side 13.793,14.483 29,0 21 | side 0,0 13.793,14.483 20 | ang 13.793,14.483 0,0 29,0 ?]] || If there is a right angle, it is opposite $29$.
 >> $20^2 + 21^2 = 400 + 441 = 841$ || Add the squares of the two shorter sides. || M1
 >> $29^2 = 841$, so it is a right triangle || Compare with the longest side squared. || R1
 ~rule Pythagorean converse | $c = 29$
@@ -55,6 +58,7 @@ Which is true about lengths $4$, $5$ and $10$?
 ~plan The same comparison tells which kind it is, by which total is larger.
 >> $12^2 = 144$ and $7^2 + 8^2 = 113$ || Square the longest side, and add the other squares. || M1
 >> $144 > 113$, so it is obtuse || Compare the two totals. || R1
+>> [[geo auto 230 160 | poly 0,0 12,0 5.375,4.484 | side 12,0 0,0 12 | side 5.375,4.484 12,0 8 | side 0,0 5.375,4.484 7 | ang 5.375,4.484 0,0 12,0 obtuse]] || The angle opposite $12$ is greater than $90^\circ$.
 ~rule Acute and obtuse test | $c = 12$
 ~check $7 + 8 = 15 > 12$, so the triangle does exist.
 = Obtuse
@@ -231,6 +235,7 @@ A $30$-$60$-$90$ triangle has hypotenuse $14$. Which side has length $7$?
 - Both of the shorter sides :: They have different lengths. ::: Only an isosceles right triangle has two equal legs, and this one has angles $30^\circ$ and $60^\circ$.
 - The altitude to the hypotenuse :: That is not a side of the triangle. ::: The altitude is $\dfrac{7\sqrt3}{2}$, about $6.1$.
 ~plan The smallest side faces the smallest angle. In this triangle it has a fixed share of the hypotenuse.
+>> [[geo auto 220 170 | poly 0,0 8.66,0 8.66,5 | rt 8.66,0 0,0 8.66,5 | side 8.66,0 0,0 x√3 | side 8.66,5 8.66,0 x | side 0,0 8.66,5 2x = 14 | ang 0,0 8.66,0 8.66,5 30° | ang 8.66,5 0,0 8.66,0 60°]] || Let $x$ be the shortest side. It is opposite $30^\circ$.
 >> Shortest side $= \dfrac{14}{2} = 7$ || Halve the hypotenuse.
 ~rule 30-60-90 triangle | $2k = 14$, so $k = 7$
 ~check The other leg is $7\sqrt3$, and $49 + 147 = 196 = 14^2$.
@@ -244,6 +249,7 @@ What is the exact value of $\sin 45^\circ$?
 - $\dfrac{\sqrt3}{2}$ :: That is $\sin 60^\circ$. ::: $\dfrac{\sqrt3}{2}$ belongs to $60^\circ$.
 - $1$ :: That is $\tan 45^\circ$. ::: $1$ is opposite over adjacent, which is the tangent.
 ~plan An isosceles right triangle with legs $1$ gives every exact value for $45^\circ$.
+>> [[geo auto 220 170 | poly 0,0 4,0 4,4 | rt 4,0 0,0 4,4 | side 4,0 0,0 1 | side 4,4 4,0 1 | side 0,0 4,4 √2 | ang 0,0 4,0 4,4 45°]] || Half of a unit square.
 >> Legs $1$ and $1$, hypotenuse $\sqrt2$ || Draw the simplest such triangle.
 ~rule 45-45-90 triangle | the legs are $1$
 >> $\sin 45^\circ = \dfrac{1}{\sqrt2} = \dfrac{\sqrt2}{2}$ || Divide the opposite side by the hypotenuse, then clear the root below.
@@ -259,6 +265,7 @@ The shorter leg of a $30$-$60$-$90$ triangle is $5$. What is the longer leg?
 - $5\sqrt2$ :: $\sqrt2$ belongs to the other triangle. ::: $\sqrt2$ is the factor in a $45$-$45$-$90$ triangle.
 - $\dfrac{5}{\sqrt3}$ :: The longer leg is longer. ::: Divided instead of multiplying, which gives a length less than $5$.
 ~plan Name the three sides of the pattern, then match the one that is given.
+>> [[geo auto 220 170 | poly 0,0 8.66,0 8.66,5 | rt 8.66,0 0,0 8.66,5 | side 8.66,0 0,0 ? | side 8.66,5 8.66,0 5 | side 0,0 8.66,5 10 | ang 0,0 8.66,0 8.66,5 30° | ang 8.66,5 0,0 8.66,0 60°]] || The hypotenuse is twice the shorter leg.
 >> Longer leg $= 5\sqrt3$ || Multiply the shorter leg by $\sqrt3$.
 ~rule 30-60-90 triangle | $k = 5$
 ~check The hypotenuse would be $10$, and Pythagoras agrees: the squares $25$ and $75$ add to $100$.
@@ -334,6 +341,7 @@ In triangle $PQR$ the angle at $P$ is $45^\circ$, the angle at $Q$ is $60^\circ$
 ?? 6+6/sqrt(3)==6+2*sqrt(3)
 (b) [3] Find the exact perimeter of the triangle.
 ~plan The two sloping sides are the hypotenuses of the same two right triangles.
+>> [[geo auto | poly 0,0 9.464,0 6,6 | dash 6,6 6,0 | rt 6,0 6,6 9.464,0 | side 6,6 6,0 6 | side 6,0 0,0 6 | side 9.464,0 6,0 2√3 | side 0,0 6,6 ? | side 6,6 9.464,0 ? | tag 0,0 sw P | tag 9.464,0 se Q | tag 6,6 n R]] || The two slanted sides are the hypotenuses of the two special triangles.
 >> $PR = 6\sqrt2$ || Multiply the leg $6$ by $\sqrt2$. || A1
 ~rule 45-45-90 triangle | the leg is $6$
 >> $QR = 2 \times 2\sqrt3 = 4\sqrt3$ || Double the shorter leg. || A1
@@ -450,6 +458,7 @@ If $\tan\theta = 2$, how do you find $\theta$?
 - $\theta = \tan(2)$ :: This treats $2$ as an angle. ::: Put $2$ in as an angle. The $2$ is the ratio, and the angle is what is unknown.
 - $\theta = 2\tan$ :: This has no meaning. ::: Treated $\tan$ as a number multiplying $\theta$. It is a function and needs an angle.
 ~plan The ratio is known and the angle is wanted, so the tangent has to be undone.
+>> [[geo auto 90 160 | poly 0,0 2.5,0 2.5,5 | rt 2.5,0 0,0 2.5,5 | side 2.5,0 0,0 1 | side 2.5,5 2.5,0 2 | ang 0,0 2.5,0 2.5,5 θ]] || The opposite side is twice the adjacent side.
 >> $\theta = \tan^{-1}(2) \approx 63.4^\circ$ || Use the inverse tangent, SHIFT tan on the calculator.
 ~rule Inverse trigonometric ratio | the ratio is $\tan\theta = 2$
 ~check Going forwards again, $\tan 63.4^\circ \approx 2.00$.
@@ -476,6 +485,7 @@ The two acute angles of a right triangle add to
 - $45^\circ$ :: Only in no case for two angles together. ::: $45^\circ$ is each angle only when the two legs are equal. It is not their sum.
 - $60^\circ$ :: This is one angle of a special triangle. ::: $60^\circ$ is one angle of a $30$-$60$-$90$ triangle, not two angles together.
 ~plan A right triangle has already used $90^\circ$. The other two angles share what is left.
+>> [[geo auto 220 170 | poly 0,0 6,0 6,4 | rt 6,0 0,0 6,4 | ang 0,0 6,0 6,4 A | ang 6,4 0,0 6,0 B]] || Let $A$ and $B$ be the acute angles. All three angles add to $180^\circ$.
 >> $180^\circ - 90^\circ = 90^\circ$ || Take the right angle from the total.
 ~rule Angle sum of a triangle
 ~check In the $30$-$60$-$90$ triangle, $30 + 60 = 90$.
@@ -959,6 +969,7 @@ In a cuboid $a \times b \times c$, what is the diagonal of the base?
 - $\sqrt{a^2 + c^2}$ :: That uses the height, not the base width. ::: Used the height $c$, which is not part of the base.
 - $\sqrt{a^2 + b^2 + c^2}$ :: That is the space diagonal. ::: That is the space diagonal, which climbs through the box to the far corner.
 ~plan The base is a rectangle, so its diagonal is the hypotenuse of a right triangle made by two base edges.
+>> [[geo auto 220 170 | poly 0,0 7,0 7,4 | rt 7,0 0,0 7,4 | side 7,0 0,0 a | side 7,4 7,0 b | side 0,0 7,4 ?]] || The base is flat, so the diagonal is the hypotenuse of this triangle.
 >> $\text{diagonal} = \sqrt{a^2 + b^2}$ || Use the two edges of the base.
 ~rule Pythagorean theorem | the legs are $a$ and $b$
 ~check For a $3$ by $4$ base this gives $5$, and the height plays no part.

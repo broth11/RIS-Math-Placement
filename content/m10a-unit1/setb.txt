@@ -48,6 +48,7 @@ The vertex of $y = f(x)$ is $(4, -6)$. What is the vertex of $y = 2f(x - 3)$?
 - $(8, -9)$ :: Which number changes the heights? ::: Swapped the roles: doubled the $x$-value and took $3$ from the $y$-value.
 - $(7, -3)$ :: What does a factor of $2$ outside do to a height? ::: Halved the height. That is what a factor of $\tfrac12$ would do.
 ~plan The number inside the bracket changes the $x$-coordinate. The number outside changes the $y$-coordinate.
+>> [[plot -1 12 -14 10 | fn (x-4)^2-6 | fd 2*((x-7)^2-6) | pt 4,-6 sw (4, −6) | pt 7,-12 se (?, ?) | step 1 2]] || One example of $f$ is solid and the new graph is dashed.
 >> $x - 3 = 4$, so $x = 7$ || Find the input that sends $4$ into $f$.
 ~rule Transformations | right $3$
 >> $y = 2 \times (-6) = -12$ || Multiply the old height by $2$.
@@ -122,6 +123,7 @@ Which complex number has the same modulus as $7 + i$?
 >> $7^2 + 1^2 = 50$ || Square the two parts of $7 + i$ and add.
 ~rule Modulus | $a = 7$, $b = 1$
 >> $5^2 + (-5)^2 = 50$ || Find the option with the same sum.
+>> [[geo auto 240 240 | circ 0,0 7.071 | arr -9,0 9,0 | arr 0,-9 0,9 | tag 9,0 e Re | tag 0,9 n Im | seg 0,0 7,1 | seg 0,0 5,-5 | pt 7,1 ne 7 + i | pt 5,-5 se 5 − 5i]] || Equal moduli are at the same distance from the origin.
 ~rule Modulus | $a = 5$, $b = -5$
 ~check Both moduli are $\sqrt{50} \approx 7.07$. The others are $5.66$, $9.90$ and $6.93$.
 ?? 7**2+1==50 and 25+25==50 and 16+16!=50 and 49+49!=50
@@ -214,6 +216,7 @@ Let $f(x) = -2x^2 - 16x - 21$.
 >> $(x - 2)^2 = 5$ || Add $1$, then add $4$ to both sides. || M1
 ~rule Completing the square | half of $-4$ is $-2$
 >> $x = 2 + \sqrt5$ || Take the positive root only, because $2 - \sqrt5 < 0$. || A1
+>> [[plot -3 7 -5 9 | grid | fn 1/x+4 ; -3 -0.1 | fn 1/x+4 ; 0.1 7 | fd x | pt 4.236,4.236 se 2 + √5]] || The positive solution is where $y = x$ meets $y = \dfrac1x + 4$.
 ~check $x \approx 4.236$ and $\tfrac1x \approx 0.236$, which differ by $4$.
 = $2 + \sqrt5$
 ?? simplify(2+sqrt(5)-1/(2+sqrt(5)))==4
@@ -238,6 +241,7 @@ Let $f(x) = -2x^2 - 16x - 21$.
 ~rule Discriminant test | $a = k$, $b = 4$, $c = k - 3$
 >> $k^2 - 3k - 4 < 0$, so $(k - 4)(k + 1) < 0$ || Expand, divide by $-4$ and flip the sign, then factor. || A1
 ~rule Factoring a trinomial | product $-4$, sum $-3$
+>> [[plot -3 6 -8 8 | fn x^2-3*x-4 | dots -1,0 4,0 | xl k | step 1 2]] || The graph of $y = k^2 - 3k - 4$ is below the axis between $-1$ and $4$.
 >> $-1 < k < 4$ || The graph in $k$ opens upward, so it is negative between its zeros. || A1
 ~rule Sign of a quadratic | zeros $-1$ and $4$
 >> $k \ne 0$ || For $k = 0$ the equation is $4x - 3 = 0$, which has only one solution. || R1
@@ -401,6 +405,7 @@ The complex number $z$ satisfies $(2 + i)z = 9 - 3i$.
 (b) [2] Find $|z|$ in simplest form.
 ~plan There is no need for the answer to part (a). The modulus of a quotient is the quotient of the moduli.
 # Method 1: From the equation
+>> [[geo auto 230 200 | arr -3.9,0 3.95,0 | arr 0,-3.9 0,3.95 | tag 3.95,0 e x | tag 0,3.95 n y | poly 0,0 3,0 3,-3 | rt 3,0 0,0 3,-3 | dot 3,-3 | tag 1.5,0 n 3 | tag 3,-1.5 e −3 | tag 1.5,-1.5 sw ∣z∣ | tag 3,-3 se 3 − 3i]] || The modulus is the hypotenuse.
 >> $|z| = \dfrac{|9 - 3i|}{|2 + i|} = \dfrac{\sqrt{90}}{\sqrt5}$ || Find the modulus of each number. || M1
 ~rule Modulus of a quotient | $9 - 3i$ over $2 + i$
 ~rule Modulus | $81 + 9 = 90$ and $4 + 1 = 5$
@@ -446,6 +451,7 @@ The temperature on a mountain is modeled by $T = 0.5(x - 6)^2 - 8$, where $T$ is
 
 (a) [2] Find the two times when the temperature is $0$ °C.
 ~plan These are the $x$-intercepts of the graph. The equation is already a square and a number, so undo it.
+>> [[plot 0 13 -10 12 | fn 0.5(x-6)^2-8 ; 0 12 | step 2 5 | xl x (hours) | yl T (°C) | pt 2,0 ne (?, 0) | pt 10,0 nw (?, 0)]] || The temperature is $0$ where the graph crosses the axis.
 >> $0.5(x - 6)^2 = 8$, so $(x - 6)^2 = 16$ || Set $T = 0$, add $8$, then multiply by $2$. || M1
 ~rule Zeros of a function | $T = 0$
 >> $x = 6 \pm 4$, so $x = 2$ and $x = 10$ || Take both square roots. The times are 2 a.m. and 10 a.m. || A1
@@ -463,6 +469,7 @@ The temperature on a mountain is modeled by $T = 0.5(x - 6)^2 - 8$, where $T$ is
 ?? True
 (c) [3] For which values of $x$ is the temperature at most $-3.5$ °C?
 ~plan "At most" means that the graph is at or below a horizontal line. Find where they meet, then choose inside or outside.
+>> [[plot 0 13 -10 12 | fn 0.5(x-6)^2-8 ; 0 12 | step 2 5 | xl x (hours) | yl T (°C) | ha -3.5 | pt 3,-3.5 sw (?, −3.5) | pt 9,-3.5 se (?, −3.5)]] || Look for the part on or below the dashed line.
 >> $0.5(x - 6)^2 - 8 \le -3.5$, so $(x - 6)^2 \le 9$ || Add $8$ and multiply by $2$. || M1
 ~rule Words for inequalities | at most means $\le$
 >> The ends are $x = 6 \pm 3$, which are $3$ and $9$ || Solve the matching equation. || A1
@@ -475,6 +482,7 @@ The temperature on a mountain is modeled by $T = 0.5(x - 6)^2 - 8$, where $T$ is
 ~plan "Later" changes the input and "warmer" changes the output. Move the vertex and keep the stretch.
 >> The vertex moves from $(6, -8)$ to $(8, -5)$ || Add $2$ to the time and $3$ to the temperature. || M1
 ~rule Translation rule | right $2$, up $3$
+>> [[plot 0 15 -10 14 | fd 0.5(x-6)^2-8 ; 0 12 | fn 0.5(x-8)^2-5 ; 2 14 | arr 6,-8 8,-5 | pt 6,-8 sw (6, −8) | pt 8,-5 e (8, −5) | step 2 5 | xl x (hours) | yl T (°C)]] || The whole curve moves $2$ right and $3$ up.
 >> $T = 0.5(x - 8)^2 - 5$ || Write the new vertex in the equation. || A1
 ~rule Vertex form | $a = 0.5$, $h = 8$, $k = -5$
 ~check On the first night $T = 0$ at $x = 10$. The new equation gives $0.5 \times 16 - 5 = 3$ at $x = 12$.
@@ -577,6 +585,7 @@ Let $z = 1 + 3i$.
 ?? expand((1+3*I)**2-2*(1+3*I)+10)==0
 (b) [2] Write down the other solution of $x^2 - 2x + 10 = 0$, and find $|z|$.
 ~plan The coefficients are real, so the second solution needs no new working.
+>> [[geo auto 230 230 | arr -4.05,0 4.05,0 | arr 0,-4.05 0,4.05 | tag 4.05,0 e Re | tag 0,4.05 n Im | arr 0,0 1,3 | dot 1,3 | tag 1,3 e 1 + 3i | arr 0,0 1,-3 | dot 1,-3 | tag 1,-3 e 1 − 3i]] || The roots are mirror images. The modulus is the length of the arrow.
 >> The other solution is $1 - 3i$ || Change the sign of the imaginary part. || A1
 ~rule Conjugate roots | $1 + 3i$ and $1 - 3i$
 >> $|z| = \sqrt{1^2 + 3^2} = \sqrt{10}$ || Square the two parts and add. || A1
@@ -599,6 +608,7 @@ Let $z = 1 + 3i$.
 >> $1 - 2 + 10 = 9$, and $\dfrac{-18}{9} = -2$ || Find the height of $x^2 - 2x + 10$ at $x = 1$, then compare it with $-18$. || M1
 ~rule Stretching a graph | the factor is $-2$
 >> $y = -2(x^2 - 2x + 10) = -2x^2 + 4x - 20$ || Multiply all three terms by $-2$. || A1
+>> [[plot -4 6 -70 5 | fn -2*x^2+4*x-20 | pt 1,-18 n (1, −18) | step 1 10]] || The graph never reaches the $x$-axis, as expected for imaginary roots.
 ~check In vertex form it is $-2(x - 1)^2 - 18$. It opens downward from below the axis, so it has no real zeros.
 = $y = -2x^2 + 4x - 20$
 ?? expand(-2*(x-1)**2-18)==-2*x**2+4*x-20

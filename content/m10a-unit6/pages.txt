@@ -33,6 +33,7 @@ A student types $\sin 30$ and the calculator shows $-0.988$. What went wrong?
 ~plan Compare with the value you expect for a small acute angle.
 >> $\sin 30^\circ = 0.5$ || The expected value in degrees.
 ~rule Radian and degree mode | set degrees for $30^\circ$
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.866,0.5 | pt 0.866,0.5 ne 30° | dash 0.866,0.5 0.866,0 | seg 0,0 0.154,-0.988 | pt 0.154,-0.988 se 30 radians | dash 0.154,-0.988 0.154,0]] || An angle of $30$ radians is almost five full turns, so it ends in another place.
 >> $\sin(30 \text{ radians}) = -0.988$ || The display matches radians.
 ~check Switching the mode to degrees gives $0.5$.
 ?? near(sin(30),-0.988) and near(sin(30*pi/180),0.5)
@@ -91,6 +92,7 @@ A ladder $6$ m long leans against a vertical wall and makes an angle of $68^\cir
 ?? near(6*cos(68*pi/180),2.25)
 (c) [2] The foot is moved so that it is $3$ m from the wall. Find the new angle with the ground.
 ~plan Now two sides are known, so use an inverse ratio.
+>> [[geo auto 150 190 | poly 0,0 3,0 3,5.196 | rt 3,0 0,0 3,5.196 | side 3,0 0,0 3 m | side 0,0 3,5.196 6 m | ang 0,0 3,0 3,5.196 θ]] || The ladder is still the hypotenuse.
 >> $\cos\theta = \dfrac36$ || Adjacent over hypotenuse. || M1
 ~rule Inverse trigonometric ratio | $\theta = \cos^{-1}\dfrac12$
 >> $\theta = 60^\circ$ || The ground angle. || A1
@@ -179,6 +181,7 @@ A hiker walks $8$ km on a bearing of $040^\circ$.
 [[geo auto | north 0,0 7 | arr 0,0 5.14,6.13 | bear 0,0 040 040° | side 0,0 5.14,6.13 8 km]]
 (a) [2] How far north has the hiker gone?
 ~plan The north distance is adjacent to the bearing angle.
+>> [[geo auto 230 210 | poly 0,0 5.142,6.128 0,6.128 | rt 0,6.128 0,0 5.142,6.128 | side 0,0 0,6.128 north | side 0,6.128 5.142,6.128 east | side 5.142,6.128 0,0 8 km | ang 0,0 0,6.128 5.142,6.128 40°]] || The angle is measured from north, so north is the adjacent side.
 >> $\text{north} = 8\cos 40^\circ$ || Cosine gives the adjacent side. || M1
 ~rule Cosine ratio | hypotenuse $8$
 >> $= 6.13$ km || Round to three figures. || A1
@@ -207,6 +210,7 @@ A boat sails $12$ km due north and then $9$ km due east.
 ?? sqrt(12**2+9**2)==15
 (b) [2] Find the bearing of the boat from the start.
 ~plan The bearing is the angle from north at the start.
+>> [[geo auto 230 230 | poly 0,0 9,12 0,12 | rt 0,12 0,0 9,12 | side 0,0 0,12 12 km | side 0,12 9,12 9 km | ang 0,0 0,12 9,12 θ]] || The bearing is the angle from north.
 >> $\tan\theta = \dfrac{9}{12}$, so $\theta = 36.9^\circ$ || Opposite is the east leg. || M1
 ~rule Inverse trigonometric ratio | $\theta = \tan^{-1} 0.75$
 >> Bearing $037^\circ$ || Write three figures. || A1
@@ -237,6 +241,7 @@ A ship sails from port $P$ for $20$ km on a bearing of $050^\circ$ to $Q$, then 
 ?? sqrt(20**2+15**2)==25
 (b) [3] Find the bearing of $R$ from $P$.
 ~plan Find the angle at $P$ and add it to the first bearing.
+>> [[geo auto 270 200 | north 0,0 8 | poly 0,0 24.96,1.37 15.32,12.86 | rt 15.32,12.86 0,0 24.96,1.37 | tag 0,0 w P | tag 15.32,12.86 n Q | tag 24.96,1.37 e R | side 0,0 15.32,12.86 20 | side 15.32,12.86 24.96,1.37 15 | ang 0,0 24.96,1.37 15.32,12.86 ? | side 24.96,1.37 0,0 25]] || Add this angle to the bearing of Q.
 >> $\tan P = \dfrac{15}{20}$, so $P = 36.9^\circ$ || Angle between $PQ$ and $PR$. || M1A1
 ~rule Tangent ratio | opposite $QR$, adjacent $PQ$
 >> $50 + 36.9 = 86.9^\circ$, so $086.9^\circ$ || Turn clockwise from $PQ$. || A1
@@ -271,6 +276,7 @@ What is the reference angle of $150^\circ$?
 - $150^\circ$ :: A reference angle is acute. ::: Left the angle unchanged.
 - $210^\circ$ :: Do not add. ::: Added instead of subtracting.
 ~plan Find the nearest part of the $x$-axis.
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.866,0.5 | pt -0.866,0.5 nw 150° | dash -0.866,0.5 -0.866,0 | ang 0,0 -0.866,0.5 -1,0 ?]] || The reference angle is measured to the $x$-axis.
 >> $180^\circ - 150^\circ = 30^\circ$ || The distance to the negative $x$-axis.
 ~rule Reference angle | angle in quadrant II
 ~check A reference angle of $30^\circ$ is acute.
@@ -282,6 +288,7 @@ In which quadrant is $\cos\theta$ negative and $\sin\theta$ positive?
 - III :: Both are negative there. ::: Both signs negative.
 - IV :: Cosine is positive there. ::: Swapped the signs.
 ~plan Cosine is the $x$-coordinate and sine the $y$-coordinate.
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.574,0.819 | pt -0.574,0.819 nw (−, +) | dash -0.574,0.819 -0.574,0]] || Cosine is the $x$-coordinate and sine is the $y$-coordinate.
 >> $x < 0$, $y > 0$ is upper left || Read the signs.
 ~rule Signs by quadrant | $\cos < 0$, $\sin > 0$
 ~check An angle of $120^\circ$ has these signs.
@@ -307,6 +314,7 @@ Give exact values.
 (a) [2] $\sin 135^\circ$ and $\cos 135^\circ$
 ~plan Use the reference angle and the quadrant.
 >> [[geo auto 260 260 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.707,0.707 | pt -0.707,0.707 nw 135° | dash -0.707,0.707 -0.707,0]] || The point is $45^\circ$ from the negative $x$-axis. Its height is positive and its $x$-value is negative.
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.707,-0.707 | pt 0.707,-0.707 se −π/4 | dash 0.707,-0.707 0.707,0]] || Arcsin gives angles in the right half.
 >> Reference angle $45^\circ$, in quadrant II || Find the acute angle to the axis. || M1
 ~rule Reference angle | $180 - 135$
 >> $\sin 135^\circ = \dfrac{\sqrt2}{2}$, $\cos 135^\circ = -\dfrac{\sqrt2}{2}$ || Attach the signs. || A1
@@ -316,6 +324,7 @@ Give exact values.
 ?? sin(3*pi/4)==sqrt(2)/2 and cos(3*pi/4)==-sqrt(2)/2
 (b) [1] $\tan 135^\circ$
 ~plan Divide the two values from part (a).
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.5,0.866 | pt -0.5,0.866 nw 2π/3 | dash -0.5,0.866 -0.5,0 | ang 0,0 -0.5,0.866 -1,0 π/3]] || Arccos gives angles in the top half. The $x$-coordinate is $-\dfrac12$.
 >> $\tan 135^\circ = -1$ || Sine over cosine. || A1
 ~rule Quotient identity | the two values from (a)
 ~check The line at $135^\circ$ has a slope of minus one.
@@ -327,6 +336,7 @@ The terminal side of angle $\theta$ passes through $P(-5, 12)$.
 [[plot -8 4 -2 14 | arr 0,0 -5,12 | pt -5,12 nw P | step 2 2]]
 (a) [2] Find the distance $r$ from the origin to $P$.
 ~plan Use the two coordinates as legs.
+>> [[geo auto 230 200 | arr -15.6,0 15.65,0 | arr 0,-15.6 0,15.65 | tag 15.65,0 e x | tag 0,15.65 n y | poly 0,0 -5,0 -5,12 | rt -5,0 0,0 -5,12 | dot -5,12 | tag -2.5,0 s 5 | tag -5,6 w 12 | tag -2.5,6 ne r]] || Let $r$ be the distance from the origin. It is the hypotenuse.
 >> $r^2 = (-5)^2 + 12^2 = 169$ || Square both coordinates. || M1
 ~rule Pythagorean theorem | legs $5$, $12$
 >> $r = 13$ || The distance is positive. || A1
@@ -374,6 +384,7 @@ How many radians are in $180^\circ$?
 - $\dfrac{\pi}{2}$ :: That is a right angle. ::: Halved the angle.
 - $180$ :: Degrees and radians are different units. ::: Kept the same number.
 ~plan A full turn is $2\pi$ radians.
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 1,0 | pt 1,0 ne 0 | seg 0,0 -1,0 | pt -1,0 nw π | seg 0,0 0,-1 | pt 0,-1 se 3π/2 | seg 0,0 0,1 | pt 0,1 ne π/2]] || A half turn is half of $2\pi$.
 >> $360^\circ = 2\pi$, so $180^\circ = \pi$ || Halve both.
 ~rule Degrees and radians | half turn
 ~check Two of these make one complete circle.
@@ -397,6 +408,7 @@ What is $\dfrac{5\pi}{6}$ in degrees?
 - $300^\circ$ :: That is $\dfrac{5\pi}{3}$. ::: Used $\dfrac{\pi}{3}$ as the unit.
 ~plan Use $\pi = 180^\circ$.
 >> $\dfrac{5 \times 180}{6} = 150$ || Replace $\pi$ by $180$.
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.866,0.5 | pt -0.866,0.5 nw 5π/6 | dash -0.866,0.5 -0.866,0 | ang 0,0 -0.866,0.5 -1,0 30°]]
 ~rule Degrees and radians | $\pi = 180^\circ$
 ~check The angle is just under a half turn.
 ?? 5*180/6==150
@@ -409,6 +421,7 @@ Which is larger, $2$ radians or $100^\circ$?
 - Cannot compare :: Both measure angles. ::: Thought the units are unrelated.
 ~plan Convert to the same unit.
 >> $2 \times \dfrac{180}{\pi} \approx 114.6^\circ$ || Change radians to degrees.
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.416,0.909 | pt -0.416,0.909 w 2 rad | seg 0,0 -0.174,0.985 | pt -0.174,0.985 n 100°]] || $2$ radians is the larger turn.
 ~rule Degrees and radians | $2$ radians
 ~check One radian is a little under $60^\circ$, so two are under $120^\circ$.
 ?? 2*180/pi>100
@@ -433,6 +446,7 @@ Which is larger, $2$ radians or $100^\circ$?
 Give exact values.
 (a) [2] $\sin\dfrac{2\pi}{3}$
 ~plan Find the reference angle and the sign.
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.5,0.866 | pt -0.5,0.866 nw 2π/3 | dash -0.5,0.866 -0.5,0 | ang 0,0 -0.5,0.866 -1,0 π/3]] || The point on the unit circle gives the sign. The reference angle gives the size.
 >> Reference angle $\dfrac{\pi}{3}$, quadrant II || Subtract from $\pi$. || M1
 ~rule Reference angle | $\pi - \tfrac{2\pi}{3}$
 >> $\dfrac{\sqrt3}{2}$ || Sine is positive. || A1
@@ -441,6 +455,7 @@ Give exact values.
 ?? sin(2*pi/3)==sqrt(3)/2
 (b) [2] $\cos\dfrac{7\pi}{6}$
 ~plan The angle is just past a half turn.
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.866,-0.5 | pt -0.866,-0.5 sw 7π/6 | dash -0.866,-0.5 -0.866,0 | ang 0,0 -1,0 -0.866,-0.5 π/6]] || Both coordinates are negative here.
 >> Reference angle $\dfrac{\pi}{6}$, quadrant III || Subtract $\pi$. || M1
 ~rule Reference angle | $\tfrac{7\pi}{6} - \pi$
 >> $-\dfrac{\sqrt3}{2}$ || Cosine is negative. || A1
@@ -450,6 +465,7 @@ Give exact values.
 ?? cos(7*pi/6)==-sqrt(3)/2
 (c) [2] $\tan\dfrac{5\pi}{4}$
 ~plan Both sine and cosine are negative there.
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.707,-0.707 | pt -0.707,-0.707 sw 5π/4 | dash -0.707,-0.707 -0.707,0 | ang 0,0 -1,0 -0.707,-0.707 π/4]] || Both coordinates are negative, so the tangent is positive.
 >> Reference angle $\dfrac{\pi}{4}$ || Subtract $\pi$. || M1
 ~rule Signs by quadrant | tangent positive in III
 >> $1$ || The quotient of two negatives. || A1
@@ -497,6 +513,7 @@ What is the area of a sector with radius $4$ and angle $1.5$ radians?
 - $6$ :: That is the arc length. ::: Used $r\theta$.
 - $9$ :: Square the radius, not the angle. ::: Squared the angle.
 ~plan Use the area expression with radians.
+>> [[geo auto 220 200 | poly 0,0 4,0 3.997,0.167 3.986,0.333 3.969,0.499 3.945,0.664 3.914,0.827 3.876,0.99 3.831,1.15 3.78,1.309 3.722,1.465 3.658,1.619 3.587,1.77 3.51,1.918 3.427,2.062 3.339,2.203 3.244,2.34 3.144,2.473 3.038,2.602 2.927,2.727 2.811,2.846 2.69,2.961 2.564,3.07 2.434,3.174 2.3,3.273 2.161,3.366 2.019,3.453 1.874,3.534 1.725,3.609 1.573,3.678 1.418,3.74 1.261,3.796 1.102,3.845 0.941,3.888 0.778,3.924 0.614,3.953 0.449,3.975 0.283,3.99 | side 4,0 0,0 4 | tag 2.927,2.727 ne  | ang 0,0 4,0 0.283,3.99 1.5 | name 1.9,1.9 A]] || Let $A$ be the area.
 >> $A = \dfrac12 (4^2)(1.5) = 12$ || Put in the radius and angle.
 ~rule Sector area | $r = 4$, $\theta = 1.5$
 ~check A full circle would be about $50$, and $1.5$ rad is about a quarter of it.
@@ -508,6 +525,7 @@ A student finds the arc of radius $10$ and angle $60^\circ$ as $10 \times 60 = 6
 - The arc is $r^2\theta$ :: Arc length does not square the radius. ::: Mixed up with area.
 - The answer is too small :: $600$ is far longer than the whole circle. ::: Ignored the size of the circle.
 ~plan Compare the answer with the size of the circle.
+>> [[geo auto 220 200 | poly 0,0 10,0 9.996,0.291 9.983,0.581 9.962,0.872 9.932,1.161 9.894,1.449 9.848,1.736 9.793,2.022 9.73,2.306 9.659,2.588 9.58,2.868 9.492,3.145 9.397,3.42 9.293,3.692 9.182,3.961 9.063,4.226 8.936,4.488 8.802,4.746 8.66,5 8.511,5.25 8.355,5.495 8.192,5.736 8.021,5.972 7.844,6.202 7.66,6.428 7.47,6.648 7.274,6.862 7.071,7.071 6.862,7.274 6.648,7.47 6.428,7.66 6.202,7.844 5.972,8.021 5.736,8.192 5.495,8.355 5.25,8.511 5,8.66 | side 10,0 0,0 10 | tag 8.66,5 ne arc ? | ang 0,0 10,0 5,8.66 60°]] || The arc is only a little longer than the radius.
 >> Circumference $20\pi \approx 63$ || The arc cannot be longer.
 >> Arc $= 10 \times \dfrac{\pi}{3} \approx 10.5$ || Use radians.
 ~rule Arc length | angle in radians
@@ -520,6 +538,7 @@ To find the arc length for radius $8$ and angle $45^\circ$, what should you do f
 - Divide $45$ by $8$ :: The angle and radius multiply. ::: Divided.
 - Double the radius :: The expression uses the radius as it is. ::: Used the diameter.
 ~plan The expression for arc length only works with one unit.
+>> [[geo auto 220 200 | poly 0,0 8,0 7.998,0.175 7.992,0.349 7.983,0.523 7.97,0.697 7.952,0.871 7.932,1.044 7.907,1.217 7.878,1.389 7.846,1.561 7.81,1.732 7.771,1.901 7.727,2.071 7.68,2.239 7.63,2.406 7.575,2.572 7.518,2.736 7.456,2.9 7.391,3.061 7.322,3.222 7.25,3.381 7.175,3.538 7.096,3.694 7.014,3.848 6.928,4 6.839,4.15 6.747,4.298 6.652,4.445 6.553,4.589 6.452,4.73 6.347,4.87 6.239,5.007 6.128,5.142 6.015,5.275 5.898,5.405 5.779,5.532 5.657,5.657 | side 8,0 0,0 8 | tag 7.391,3.061 ne arc ? | ang 0,0 8,0 5.657,5.657 45°]]
 >> $45^\circ = \dfrac{\pi}{4}$ || Convert.
 ~rule Degrees and radians | $45^\circ$
 >> Arc $= 8 \times \dfrac{\pi}{4} = 2\pi$ || Then multiply.
@@ -551,6 +570,7 @@ A sector has radius $9$ cm and angle $1.4$ radians.
 A sector has radius $12$ cm and angle $50^\circ$.
 (a) [2] Find the arc length.
 ~plan Convert the angle, then multiply.
+>> [[geo auto 220 200 | poly 0,0 12,0 11.996,0.291 11.986,0.582 11.968,0.872 11.944,1.162 11.912,1.451 11.873,1.739 11.828,2.027 11.775,2.313 11.716,2.597 11.649,2.881 11.576,3.162 11.496,3.442 11.409,3.719 11.316,3.995 11.215,4.268 11.109,4.539 10.995,4.807 10.876,5.072 10.749,5.334 10.617,5.593 10.478,5.848 10.334,6.101 10.183,6.349 10.026,6.594 9.863,6.835 9.694,7.072 9.52,7.305 9.34,7.534 9.155,7.758 8.964,7.978 8.768,8.193 8.567,8.403 8.361,8.608 8.15,8.808 7.934,9.003 7.713,9.193 | side 12,0 0,0 12 cm | tag 10.876,5.072 ne arc ? | ang 0,0 12,0 7.713,9.193 50°]]
 >> $50^\circ = \dfrac{5\pi}{18}$ || Change to radians. || M1
 ~rule Degrees and radians | $50^\circ$
 >> Arc $= 12 \times \dfrac{5\pi}{18} = 10.5$ cm || Multiply by the radius. || A1
@@ -567,6 +587,7 @@ A sector has radius $12$ cm and angle $50^\circ$.
 ?? near(R(1,2)*144*5*pi/18,62.8)
 (c) [2] Find the perimeter of the sector.
 ~plan The boundary is two radii and the arc.
+>> [[geo auto 220 200 | poly 0,0 12,0 11.996,0.291 11.986,0.582 11.968,0.872 11.944,1.162 11.912,1.451 11.873,1.739 11.828,2.027 11.775,2.313 11.716,2.597 11.649,2.881 11.576,3.162 11.496,3.442 11.409,3.719 11.316,3.995 11.215,4.268 11.109,4.539 10.995,4.807 10.876,5.072 10.749,5.334 10.617,5.593 10.478,5.848 10.334,6.101 10.183,6.349 10.026,6.594 9.863,6.835 9.694,7.072 9.52,7.305 9.34,7.534 9.155,7.758 8.964,7.978 8.768,8.193 8.567,8.403 8.361,8.608 8.15,8.808 7.934,9.003 7.713,9.193 | side 12,0 0,0 12 cm | tag 10.876,5.072 ne 10.5 cm | ang 0,0 12,0 7.713,9.193 50° | side 0,0 7.713,9.193 12 cm]] || The perimeter has one arc and two radii.
 >> Perimeter $= 12 + 12 + 10.47\ldots$ || Add the three parts. || M1
 >> $= 34.5$ cm || Round at the end. || A1
 ~rule Keep unrounded values | the arc from part (a)
@@ -618,6 +639,7 @@ Where does $y = \sec x$ have vertical asymptotes?
 - Nowhere :: A zero denominator makes an asymptote. ::: Forgot the denominator.
 ~plan Write secant as a fraction.
 >> $\sec x = \dfrac{1}{\cos x}$ || The bottom is zero at odd multiples of $\tfrac{\pi}{2}$.
+>> [[plot -0.5 6.8 -5 5 | fd cos(x) ; 0 6.2832 | fn 1/cos(x) ; 0 1.37 | fn 1/cos(x) ; 1.772 4.511 | fn 1/cos(x) ; 4.913 6.2832 | vd 1.5708 | vd 4.7124 | pix 2 | step 1 1]] || The dashed wave is $\cos x$. Where it is zero, $\sec x$ has an asymptote.
 ~rule Reciprocal trigonometric functions | $\sec x$
 ~check At $x = \tfrac{\pi}{2}$ cosine is zero.
 ?? cos(pi/2)==0
@@ -631,6 +653,7 @@ What is the range of $y = \csc x$?
 >> $-1 \leq \sin x \leq 1$, $\sin x \neq 0$ || The range of sine.
 ~rule Reciprocal trigonometric functions | $\csc x = 1/\sin x$
 >> $|\csc x| \geq 1$ || Reciprocals of small numbers are large.
+>> [[plot -0.5 6.8 -5 5 | fd sin(x) ; 0 6.2832 | fn 1/sin(x) ; 0.2 2.94 | fn 1/sin(x) ; 3.343 6.082 | vd 3.1416 | vd 6.2832 | pix 2 | step 1 1]] || The dashed wave is $\sin x$. The branches of $\csc x$ never enter the band between $-1$ and $1$.
 ~check When $\sin x = 0.5$ the value is $2$, outside the band.
 ?? 1/sin(pi/6)==2
 @@mcq Conclusion
@@ -717,6 +740,7 @@ A wave has a maximum of $7$ and a minimum of $1$. What is its amplitude?
 - $4$ :: That is the midline. ::: Found the average.
 - $8$ :: Add is not needed. ::: Added the values.
 ~plan Amplitude measures from the middle to the top.
+>> [[plot -0.5 6.8 -1 8.5 | fn 3*sin(x)+4 ; 0 6.2832 | ha 4 | ha 7 | ha 1 | seg 1.5708,4 1.5708,7 -- | tag 1.5708,5.5 e amplitude | tag 5.6,4 n midline | pix 2 | step 1 1]] || The amplitude is half of the full height.
 >> $\dfrac{7 - 1}{2} = 3$ || Half the range.
 ~rule Amplitude and midline | max $7$, min $1$
 ~check The midline $4$ plus $3$ gives $7$.
@@ -728,6 +752,7 @@ A wave has a maximum of $7$ and a minimum of $1$. What is its midline?
 - $y = 6$ :: That is the range. ::: Took the difference.
 - $y = 8$ :: Halve the total. ::: Added without halving.
 ~plan Average the highest and lowest values.
+>> [[plot -0.5 6.8 -1 8.5 | fn 3*sin(x)+4 ; 0 6.2832 | ha 4 | ha 7 | ha 1 | tag 5.6,4 n midline | pix 2 | step 1 1]] || The midline is halfway between the top and the bottom.
 >> $\dfrac{7 + 1}{2} = 4$ || The middle height.
 ~rule Amplitude and midline | max $7$, min $1$
 ~check The top is $3$ above and the bottom $3$ below.
@@ -740,6 +765,7 @@ A wave has period $\dfrac{\pi}{2}$. What is $b$ in $y = \sin bx$?
 - $\dfrac{\pi}{2}$ :: $b$ is not the period. ::: Copied the period.
 ~plan Set the period expression equal to the given value.
 >> $\dfrac{2\pi}{b} = \dfrac{\pi}{2}$, so $b = 4$ || Solve for $b$.
+>> [[plot -0.3 6.8 -1.6 1.6 | fn sin(4*x) ; 0 6.2832 | pix 2 | step 1 1]] || There are $4$ full waves in $2\pi$.
 ~rule Period of sine and cosine | period $\pi/2$
 ~check $\sin 4x$ completes one cycle in $\dfrac{\pi}{2}$.
 ?? 2*pi/4==pi/2
@@ -751,6 +777,7 @@ A graph starts at its maximum at $x = 0$. Which form fits best?
 - $y = a\tan bx$ :: Tangent has no maximum. ::: Chose a graph without a peak.
 ~plan Compare the starting height of the basic graphs.
 >> $\cos 0 = 1$ is the top || Cosine starts at a peak.
+>> [[plot -0.5 6.8 -1.6 1.6 | fn cos(x) ; 0 6.2832 | pt 0,1 ne start | pix 2 | step 1 1]]
 ~rule Highest and lowest values | cosine at $0$
 ~check At $x = 0$ the value is $a + d$, the maximum.
 ?? cos(0)==1
@@ -760,6 +787,7 @@ The graph shows $y = a\cos x + d$.
 [[plot -0.5 6.8 -3 5 | fn 3cos(x)+1 ; 0 6.2832 | dots 0,4 3.1416,-2 6.2832,4 | pix 2 | step 1 1]]
 (a) [2] Find the amplitude and the midline.
 ~plan Use the highest and lowest points.
+>> [[plot -0.5 6.8 -3 5 | fn 3cos(x)+1 ; 0 6.2832 | ha 1 | ha 4 | ha -2 | seg 3.1416,1 3.1416,-2 -- | tag 3.2,-0.6 e amplitude | tag 5.2,1 nw midline | pix 2 | step 1 1]] || The midline is halfway between the top and the bottom.
 >> Amplitude $\dfrac{4 - (-2)}{2} = 3$ || Half the range. || A1
 ~rule Amplitude and midline | max $4$, min $-2$
 >> Midline $y = 1$ || The average. || A1
@@ -787,6 +815,7 @@ The graph shows $y = a\sin bx + d$.
 ?? (1-(-3))/2==2 and (1+(-3))/2==-1
 (b) [2] Find $b$.
 ~plan Read the distance between two peaks.
+>> [[plot -0.5 6.8 -4 2.5 | fn 2sin(2x)-1 ; 0 6.2832 | dots 0.7854,1 3.927,1 | arr 2.3,1.5 0.7854,1.5 | arr 2.3,1.5 3.927,1.5 | tag 2.356,1.5 n period | pix 2 | step 1 1]] || One period runs from one top to the next.
 >> Period $\pi$, from $\dfrac{\pi}{4}$ to $\dfrac{5\pi}{4}$ || Two maxima are one period apart. || M1
 >> $b = 2$ || Since $2\pi/b = \pi$. || A1
 ~rule Period of sine and cosine | period $\pi$
@@ -851,6 +880,7 @@ $f$ has period $5$ and $f(2) = 7$. What is $f(17)$?
 - $2$ :: Do not swap input and output. ::: Gave the input.
 - $35$ :: Periodicity does not multiply values. ::: Multiplied $7$ by $5$.
 ~plan Take away whole periods until the input is one you know.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 0.667,-0.15 0.667,0.15 | seg 1.333,-0.15 1.333,0.15 | name 1.333,-0.65 2 | seg 2,-0.15 2,0.15 | seg 2.667,-0.15 2.667,0.15 | name 2.667,-0.65 4 | seg 3.333,-0.15 3.333,0.15 | seg 4,-0.15 4,0.15 | name 4,-0.65 6 | seg 4.667,-0.15 4.667,0.15 | seg 5.333,-0.15 5.333,0.15 | name 5.333,-0.65 8 | seg 6,-0.15 6,0.15 | seg 6.667,-0.15 6.667,0.15 | name 6.667,-0.65 10 | seg 7.333,-0.15 7.333,0.15 | seg 8,-0.15 8,0.15 | name 8,-0.65 12 | seg 8.667,-0.15 8.667,0.15 | seg 9.333,-0.15 9.333,0.15 | name 9.333,-0.65 14 | seg 10,-0.15 10,0.15 | seg 10.667,-0.15 10.667,0.15 | name 10.667,-0.65 16 | seg 11.333,-0.15 11.333,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 18 | arr 11.333,0.75 8,0.75 | name 9.667,1.25  | arr 8,1.9 4.667,1.9 | name 6.333,2.4  | dash 8,0.75 8,1.9 | arr 4.667,3.05 1.333,3.05 | name 3,3.55  | dash 4.667,1.9 4.667,3.05 | dot 1.333,0 | dot 11.333,0]] || Step back by whole periods until the input is known.
 >> $17 - 3 \times 5 = 2$ || Remove three periods.
 ~rule Periodic function | period $5$
 >> $f(17) = f(2) = 7$ || Same output.
@@ -864,6 +894,7 @@ Which function is **not** periodic?
 - $y = 3 - \tan x$ :: This repeats every $\pi$. ::: Thought a moved graph is not periodic.
 ~plan Ask whether the graph can ever return to the same shape at the same height.
 >> $(x + p) + \sin(x + p) \neq x + \sin x$ || The height keeps rising.
+>> [[plot -6.8 6.8 -7 7 | fn x+sin(x) | pix 1 | step 1 2 | arr 0,-4.5 6.2832,-4.5 | tag 3.1416,-4.5 n p]] || Let $p$ be a possible period. The graph of $y = x + \sin x$ keeps climbing, so its heights never repeat.
 ~rule Periodic function | requires $f(x + p) = f(x)$
 ~check The value at $x + 2\pi$ is larger by $2\pi$.
 ?? simplify((x+2*pi+sin(x+2*pi))-(x+sin(x)))==2*pi
@@ -875,6 +906,7 @@ What is the period of $y = \sin\dfrac{x}{3}$?
 - $2\pi$ :: The inner coefficient changes the period. ::: Ignored the coefficient.
 ~plan Use the coefficient of $x$ inside the sine.
 >> $\dfrac{2\pi}{1/3} = 6\pi$ || Divide by the coefficient of $x$.
+>> [[plot -1 20 -1.6 1.6 | fn sin(x/3) ; 0 18.8496 | pix 1 | step 1 1]] || One full wave takes $6\pi$.
 ~rule Period of sine and cosine | $b = \tfrac13$
 ~check The inside runs from $0$ to $2\pi$ as $x$ runs from $0$ to $6\pi$.
 ?? 2*pi/R(1,3)==6*pi
@@ -997,6 +1029,7 @@ A wave reaches a high of $9$ and a low of $3$. What is its amplitude?
 - $12$ :: That adds the values. ::: Added them.
 - $6.5$ :: That is not the difference. ::: Averaged wrongly.
 ~plan Amplitude is half of the total swing.
+>> [[plot -0.5 6.8 -1 10.5 | fn 3*sin(x)+6 ; 0 6.2832 | ha 6 | ha 9 | ha 3 | seg 1.5708,6 1.5708,9 -- | tag 1.5708,7.4 e ? | pix 2 | step 1 3]] || The amplitude goes from the midline to the top.
 >> $\dfrac{9 - 3}{2} = 3$ || Compute.
 ~rule Amplitude and midline | max $9$, min $3$
 ~check The midline $6$ is $3$ from each extreme.
@@ -1005,6 +1038,7 @@ A wave reaches a high of $9$ and a low of $3$. What is its amplitude?
 The temperature in a room is $T(t) = 18 + 6\sin\dfrac{\pi t}{12}$ degrees, where $t$ is in hours.
 (a) [2] Write down the highest and lowest temperatures.
 ~plan The sine moves between $-1$ and $1$.
+>> [[plot -1 26 -3 28 | fn 18+6*sin(3.1416*x/12) ; 0 24 | ha 18 | pt 6,24 n highest | pt 18,12 s lowest | step 6 6 | xl t (hours) | yl T (degrees)]] || The wave goes $6$ above and $6$ below the midline.
 >> Highest $18 + 6 = 24$ || Sine equals $1$. || A1
 >> Lowest $18 - 6 = 12$ || Sine equals $-1$. || A1
 ~rule Highest and lowest values | amplitude $6$
@@ -1033,6 +1067,7 @@ The depth of water in a harbour is $d(t) = 8 + 3\cos\dfrac{\pi t}{6}$ metres, $t
 ?? 8+3*cos(0)==11 and 8+3*cos(pi)==5
 (b) [3] A ship needs a depth of at least $9.5$ m. During the first $12$ hours, find for how many hours it can be in the harbour.
 ~plan Find where the depth equals $9.5$, then measure the allowed time.
+>> [[plot 0 24 0 12 | fd 8+3cos(0.5236x) | fn 8+3cos(0.5236x) ; 0 2 | fn 8+3cos(0.5236x) ; 10 12 | ha 9.5 | dots 2,9.5 10,9.5 | xl t | yl d | step 4 2]] || The solid parts are at least $9.5$ m, in the first $12$ hours.
 >> $\cos\dfrac{\pi t}{6} \geq \dfrac12$ || Rearrange the inequality. || M1
 >> $\dfrac{\pi t}{6} \leq \dfrac{\pi}{3}$ or $\geq \dfrac{5\pi}{3}$ || Solve on one cycle. || M1
 ~rule All solutions on an interval | $0 \leq \tfrac{\pi t}{6} \leq 2\pi$
@@ -1095,6 +1130,7 @@ What is $\sin(x + \pi)$?
 - $\cos x$ :: A quarter turn changes to cosine, not a half turn. ::: Used a quarter turn.
 ~plan Use the sum identity and the values at $\pi$.
 >> $\sin x\cos\pi + \cos x\sin\pi = -\sin x$ || Expand and simplify.
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.766,0.643 | pt 0.766,0.643 ne x | dash 0.766,0.643 0.766,0 | seg 0,0 -0.766,-0.643 | pt -0.766,-0.643 sw x + π | dash -0.766,-0.643 -0.766,0]] || Half a turn changes the sign of the height.
 ~rule Sine of a sum or difference | $b = \pi$
 ~check Putting in $\tfrac{\pi}{2}$ turns each expression into $-1$.
 ?? simplify(sin(x+pi)+sin(x))==0
@@ -1174,6 +1210,7 @@ What is $\arcsin\dfrac12$?
 - $\dfrac{\pi}{3}$ :: Its sine is $\dfrac{\sqrt3}{2}$. ::: Used the wrong angle.
 - $30$ :: The answer is an angle in radians here. ::: Gave degrees without saying.
 ~plan The inverse sine gives one angle in a fixed range.
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.866,0.5 | pt 0.866,0.5 ne height ½ | dash 0.866,0.5 0.866,0]] || Which angle in the right half gives this height?
 >> $\sin\dfrac{\pi}{6} = \dfrac12$ || Choose the angle in the range.
 ~rule Ranges of inverse trigonometry | arcsine
 ~check The sine of $\dfrac{\pi}{6}$ is one half.
@@ -1186,6 +1223,7 @@ What is the range of $y = \arccos x$?
 - $[0, 2\pi]$ :: Cosine repeats values on this interval. ::: Took a full turn.
 ~plan An inverse needs a part of cosine that never repeats.
 >> $y \in [0, \pi]$ || Cosine decreases from $1$ to $-1$.
+>> [[plot -1.6 1.6 -0.6 3.9 | fn acos(x) ; -1 1 | ha 3.1416 | dots -1,3.1416 1,0 | tag 0.9,3.1416 s y = π]] || The heights run from $0$ to $\pi$.
 ~rule Ranges of inverse trigonometry | arccosine
 ~check $\arccos(-1) = \pi$ and $\arccos 1 = 0$.
 ?? acos(-1)==pi and acos(1)==0
@@ -1198,6 +1236,7 @@ What is $\arccos\left(\cos\dfrac{5\pi}{3}\right)$?
 ~plan First find the cosine, then ask which angle in the range gives it.
 >> $\cos\dfrac{5\pi}{3} = \dfrac12$ || Evaluate inside.
 ~rule Unit circle | quadrant IV
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.5,-0.866 | pt 0.5,-0.866 se 5π/3 | dash 0.5,-0.866 0.5,0 | seg 0,0 0.5,0.866 | pt 0.5,0.866 ne ? | dash 0.5,0.866 0.5,0]] || Both angles have the same cosine. Arccos gives the one in the top half.
 >> $\arccos\dfrac12 = \dfrac{\pi}{3}$ || Choose the angle in the range.
 ~rule Ranges of inverse trigonometry | $[0, \pi]$
 ~check The two cosines, of $\dfrac{\pi}{3}$ and $\dfrac{5\pi}{3}$, agree.
@@ -1210,6 +1249,7 @@ For which $x$ is $\arcsin x$ defined?
 - $x \geq 0$ :: Negative values are allowed. ::: Excluded negatives.
 ~plan The inputs of an inverse are the outputs of the original.
 >> $-1 \leq \sin\theta \leq 1$ || Range of sine.
+>> [[plot -1.6 1.6 -2 2 | fn asin(x) ; -1 1 | dots -1,-1.5708 1,1.5708 | step 1 1]] || The graph of $y = \arcsin x$ exists only from $-1$ to $1$.
 ~rule Ranges of inverse trigonometry | domain
 ~check $\arcsin(-1) = -\dfrac{\pi}{2}$ exists.
 ?? asin(-1)==-pi/2
@@ -1338,6 +1378,7 @@ Solve $\cos x = 0$ for $0 \leq x < 2\pi$.
 - $x = \dfrac{\pi}{2}, \pi$ :: At $\pi$ cosine is $-1$. ::: Guessed a second point.
 ~plan Cosine is the horizontal coordinate, so it is zero at the top and bottom.
 >> $x = \dfrac{\pi}{2}, \dfrac{3\pi}{2}$ || Read the circle.
+>> [[plot -0.5 6.8 -1.6 1.6 | fn cos(x) ; 0 6.2832 | dots 1.5708,0 4.7124,0 | pix 2 | step 1 1]] || The wave crosses the axis twice in one turn.
 ~rule Unit circle | points $(0, \pm1)$
 ~check Both points are directly above or below the centre.
 ?? cos(pi/2)==0 and cos(3*pi/2)==0
@@ -1385,6 +1426,7 @@ Solve for $0 \leq x < 2\pi$.
 ~rule Zero product property | two factors
 >> $\cos x = 0$ gives $x = \dfrac{\pi}{2}, \dfrac{3\pi}{2}$ || First factor. || A1
 >> $\sin x = \dfrac{\sqrt3}{2}$ gives $x = \dfrac{\pi}{3}, \dfrac{2\pi}{3}$ || Second factor. || A1A1
+>> [[plot -0.5 6.8 -2.2 2.2 | fn sin(2*x) ; 0 6.2832 | fd 1.7321*cos(x) ; 0 6.2832 | dots 1.0472,0.866 1.5708,0 2.0944,-0.866 4.7124,0 | pix 2 | step 1 1]] || The graphs of the two sides meet four times.
 ~rule All solutions on an interval | $0 \leq x < 2\pi$
 ~check The root $\tfrac{\pi}{3}$ gives $\tfrac{\sqrt3}{2}$ on each side.
 = $\dfrac{\pi}{3}, \dfrac{\pi}{2}, \dfrac{2\pi}{3}, \dfrac{3\pi}{2}$

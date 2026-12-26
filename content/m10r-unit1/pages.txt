@@ -325,6 +325,7 @@ Which function has this graph?
 - $y = x^2 - 4$ :: A parabola has at most two zeros. ::: It has degree $2$ and meets the axis only twice.
 - $y = x(x - 4)$ :: Its zeros are $0$ and $4$. ::: Its zeros are $0$ and $4$, which do not match the picture.
 ~plan Read two things from the picture: where the curve meets the $x$-axis, and which way it goes on the right.
+>> [[plot -4 4 -8 8 | grid | fn x*(x-2)*(x+2) | pt -2,0 nw x + 2 | pt 0,0 ne x | pt 2,0 se x − 2]] || Each crossing gives one factor.
 >> $x + 2$, $x$ and $x - 2$ are factors || Turn each of the $x$-intercepts $-2, 0, 2$ into a factor.
 ~rule Factor theorem
 >> $y = x(x - 2)(x + 2)$ || Keep the coefficient positive, because the right end rises.
@@ -431,6 +432,7 @@ The graph shows $y = f(x) = x^2 - 4$. On which interval is $f$ decreasing?
 ~plan Decreasing is about direction, so follow the curve from left to right and find where it goes down.
 >> Vertex at $x = 0$ || Find the turning point, where falling changes to rising.
 ~rule Axis of symmetry | $a = 1$, $b = 0$
+>> [[plot -5 5 -6 8 | fn x^2-4 ; -5 0 | fd x^2-4 ; 0 5 | pt 0,-4 se (0, −4)]] || The solid half goes down from left to right.
 >> $f$ decreases on $(-\infty, 0)$ || Write the interval with $x$-values.
 ~rule Increasing and decreasing
 ~check $f(-3) = 5$ and $f(-1) = -3$: moving right, the value goes down.
@@ -776,6 +778,7 @@ In the expansion of $(x + 2)^3$, what is the coefficient of $x$?
 ~rule Square of a binomial | $a = 2x$, $b = -1$
 >> $(4x^2 - 4x + 1)(2x - 1)$ || Multiply by the third factor. || M1
 ~rule Distributive property
+>> [[area 4x² −4x 1 | 2x −1 | 8x³ −8x² 2x ; −4x² 4x −1]] || Each box is one product. Add the like terms.
 >> $8x^3 - 12x^2 + 6x - 1$ || Combine the matching terms. || A1
 ~rule Like terms
 ~check At $x = 1$ the bracket is $1$, and $8 - 12 + 6 - 1$ is $1$ too.
@@ -889,6 +892,7 @@ Factor completely.
 
 [[solid cyl 4 6 | r r | h h]]
 ~plan Both terms contain $2\pi r$. Taking it out leaves $h$ in one place, ready to find.
+>> [[geo auto 300 220 | part 0,0 12.566,0 12.566,3 0,3 | circ 3.77,-2 2 | circ 3.77,5 2 | side 0,0 0,3 h | side 12.566,0 6.912,0 2πr | dot 3.77,-2 | seg 3.77,-2 5.77,-2 | tag 5.77,-2 e r]] || The solid unfolds into two circles and a rectangle.
 >> $S = 2\pi r(r + h)$ || Take out $2\pi r$. || M1
 ~rule Distributive property | read backwards, with $a = 2\pi r$
 >> $80\pi = 8\pi(4 + h)$, so $h = 6$ || Substitute $S$ and $r$, divide by $8\pi$, then subtract $4$. || A1
@@ -1145,6 +1149,7 @@ Which factor cannot be factored further using rational numbers?
 - $x^2 - 6x + 9$ :: This is $(x - 3)^2$. ::: It is a perfect square.
 ~plan Test each one against a pattern, or ask whether it can ever equal zero.
 >> $x^2 + 9 = 0$ has no real solution || Notice that $x^2$ is never negative, so the sum is at least $9$.
+>> [[plot -5 5 -3 20 | grid | fn x^2+9 | pt 0,9 se (0, 9) | step 1 5]] || The graph of $y = x^2 + 9$ never reaches the $x$-axis.
 ~rule Factor theorem | no real zero means no real linear factor
 ~check The other three all break up, for instance $x^2 - 9 = (x - 3)(x + 3)$.
 @@frq Basic | Common factor first
@@ -1408,6 +1413,7 @@ A GDC window shows only one root of a cubic. What should you check?
 - The angle unit :: This affects trigonometry only. ::: The angle setting matters only for trigonometry.
 - The number of decimal places :: This does not hide roots. ::: Rounding changes digits, not how many roots are in view.
 ~plan A screen shows only part of a graph. Ask what could lie outside it.
+>> [[plot -4 12 -30 20 | fn 0.2*(x+1)*(x-5)*(x-9)*1 | poly -3,-10 3,-10 3,10 -3,10 | dots -1,0 5,0 9,0 | step 2 10]] || The box is a small window. Two more roots are outside it.
 >> Zoom out or widen $x_{\min}$ and $x_{\max}$ || Change the viewing window and look again.
 ~rule Zeros and turns | a cubic has at most $3$ zeros
 ~rule End behavior | it tells where the ends should go
@@ -1483,6 +1489,7 @@ A polynomial with rational coefficients has the root $\sqrt{11}$. Which other ro
 - $\dfrac{1}{\sqrt{11}}$ :: The reciprocal is not forced. ::: The reciprocal does not clear the square root from the coefficients.
 - None :: Then the coefficients would be irrational. ::: A single factor would leave an irrational coefficient.
 ~plan Rational coefficients mean the square root has to disappear when the factors are multiplied.
+>> [[plot -5 5 -13 8 | grid | fn x^2-11 | pt -3.317,0 nw −√11 | pt 3.317,0 ne √11 | step 1 2]] || The graph of $y = x^2 - 11$ is symmetric, so the roots come in a pair.
 >> $(x - \sqrt{11})(x + \sqrt{11}) = x^2 - 11$ || Multiply the two factors and see that no root remains.
 ~rule Surd pairs | $k = 11$
 ~rule Difference of squares | $a = x$, $b = \sqrt{11}$
@@ -1522,6 +1529,7 @@ Roots $1$ and $5$, and $f(0) = 10$. What is $f(x)$?
 >> $(x - 5)(x^2 - 3)$ || Multiply the two square root factors into one bracket. || A1
 ~rule Difference of squares | $a = x$, $b = \sqrt3$
 >> $x^3 - 5x^2 - 3x + 15$ || Multiply out the two brackets. || A1
+>> [[plot -4 7 -40 30 | fn x^3-5*x^2-3*x+15 | pt -1.732,0 nw −√3 | pt 1.732,0 ne √3 | pt 5,0 nw 5 | step 1 10]] || The graph crosses at the three roots.
 ~rule Distributive property
 ~check The zero $5$ checks out: $125 - 125 - 15 + 15 = 0$.
 = $x^3 - 5x^2 - 3x + 15$
@@ -1570,6 +1578,7 @@ A cylinder has radius $r$ cm and height $h$ cm with $r + h = 12$, so its volume 
 ~plan Every length in the model must be positive, so test both the radius and the height.
 >> $r > 0$ and $12 - r > 0$ || Require each length to be positive.
 >> $0 < r < 12$ || Put the two conditions together.
+>> [[nl -2 14 2 | (0,12)]] || Both ends are open, because a radius or height of $0$ gives no cylinder.
 ~rule Compound inequality | both must be true
 ~check At $r = 11$ the height is $1$, a thin but real cylinder. At $r = 13$ it would be $-1$.
 @@mcq Common mistake
@@ -1596,6 +1605,7 @@ A cylinder with $r + h = 12$ cm has volume $V(r) = \pi r^2(12 - r)$. The volume 
 - Radius $4$ cm, height $8$ cm :: Check which letter is $8$. ::: Swapped the two. The model's input is the radius.
 - Radius $8$ cm, height $8$ cm :: The two must add to $12$. ::: These add to $16$, so they break the condition.
 ~plan The model gives one length. The condition that built the model gives the other.
+>> [[plot -1 13 -80 950 | fn 3.1416*x^2*(12-x) ; 0 12 | guide 8,0 8,804 | pt 8,804 n r = 8 | step 4 200 | xl r (cm) | yl V (cm³)]] || The top of the graph gives $r$. The height still has to be found.
 >> $h = 12 - r = 12 - 8 = 4$ || Put the radius back into the condition.
 ~check Nearby radii give less: $V(7) = 245\pi$, $V(8) = 256\pi$ and $V(9) = 243\pi$.
 ~skip rule: this is substitution into the condition

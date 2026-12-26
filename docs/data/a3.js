@@ -49,6 +49,10 @@ window.UNITS.a3={
        "p": "A factorial is a product that counts down to $1$, so write it out."
       },
       {
+       "f": "[[geo auto 260 70 | part 0,0 1.4,0 1.4,1.2 0,1.2 | name 0.7,0.6 6 | part 1.7,0 3.1,0 3.1,1.2 1.7,1.2 | name 2.4,0.6 5 | part 3.4,0 4.8,0 4.8,1.2 3.4,1.2 | name 4.1,0.6 4 | part 5.1,0 6.5,0 6.5,1.2 5.1,1.2 | name 5.8,0.6 3 | part 6.8,0 8.2,0 8.2,1.2 6.8,1.2 | name 7.5,0.6 2 | part 8.5,0 9.9,0 9.9,1.2 8.5,1.2 | name 9.2,0.6 1 | tag 4.95,1.2 n n = 6 places]]",
+       "c": "Let $n$ be the number of places. Six places in a line: $6$ choices for the first place, then $5$, and so on."
+      },
+      {
        "w": "$n! = n \\times (n - 1) \\times \\cdots \\times 1$",
        "r": "Start from the definition.",
        "rules": [
@@ -832,6 +836,10 @@ window.UNITS.a3={
        "p": "Together and apart split all the arrangements between them."
       },
       {
+       "f": "[[geo auto 320 60 | poly 0,0 4,0 4,1.2 0,1.2 | name 2,0.6 together 240 | part 4,0 12,0 12,1.2 4,1.2 | name 8,0.6 apart ?]]",
+       "c": "The whole bar is all $720$ ways."
+      },
+      {
        "w": "All $=$ together $+$ apart",
        "r": "Each arrangement is exactly one of the two."
       },
@@ -1363,6 +1371,10 @@ window.UNITS.a3={
        "y": "$\\dfrac{n!}{(n - r)!}$ counts ordered choices. Each group of $r$ was counted $r!$ times, so divide by $r!$."
       },
       {
+       "f": "[[geo auto 300 110 | poly 0,0 4.5,0 4.5,1.6 0,1.6 | poly 5.6,0 10.1,0 10.1,1.6 5.6,1.6 | name 2.25,0.8 2 of 6 juniors | name 7.85,0.8 2 of 5 seniors | name 5.05,0.8 ×]]",
+       "c": "Every pair of juniors can go with every pair of seniors."
+      },
+      {
        "w": "$15 \\times 10 = 150$",
        "r": "Both choices are made, so multiply.",
        "rules": [
@@ -1413,6 +1425,10 @@ window.UNITS.a3={
      "sol": [
       {
        "p": "\"At least one\" is easiest through its opposite, \"none\"."
+      },
+      {
+       "f": "[[geo auto 320 60 | poly 0,0 2.4,0 2.4,1.2 0,1.2 | name 1.2,0.6 0 men | part 2.4,0 12,0 12,1.2 2.4,1.2 | name 7.2,0.6 1, 2, 3 or 4 men]]",
+       "c": "Take away the one part that is not wanted."
       },
       {
        "w": "At least one man $=$ all $-$ no men",
@@ -2341,6 +2357,10 @@ window.UNITS.a3={
          "p": "Matching socks happen in two ways, so find both paths."
         },
         {
+         "f": "[[tree B 5/9 > B✓ 4/8, G 4/8 | G 4/9 > B 5/8, G✓ 3/8]]",
+         "c": "The ticked paths have two socks of one color."
+        },
+        {
          "w": "$\\dfrac49 \\times \\dfrac38 = \\dfrac{3}{18}$",
          "r": "Follow the gray branch twice.",
          "m": "M1",
@@ -2601,6 +2621,10 @@ window.UNITS.a3={
      "sol": [
       {
        "p": "The bar is read as \"given\", and what follows it becomes the new total."
+      },
+      {
+       "f": "[[geo auto 260 170 | plain -4,-2.6 4.4,-2.6 4.4,2.6 -4,2.6 | circ -1.1,0 1.8 | circ 1.1,0 1.8 | name -1.9,0 A | name 1.95,0 B | name 0,0 both]]",
+       "c": "Only the circle of $B$ counts as the whole. The part of it inside $A$ is wanted."
       },
       {
        "w": "$P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)}$",
@@ -3277,6 +3301,10 @@ window.UNITS.a3={
        "p": "Compare the overlap with the product that independence requires."
       },
       {
+       "f": "[[geo auto 260 140 | plain -4.6,-2.2 4.6,-2.2 4.6,2.2 -4.6,2.2 | circ -2.1,0 1.6 | circ 2.1,0 1.6 | name -2.1,0 A | name 2.1,0 B]]",
+       "c": "The circles do not overlap. If $A$ happens, $B$ cannot."
+      },
+      {
        "w": "$P(A \\cap B) = 0$",
        "r": "They never occur together.",
        "rules": [
@@ -3343,6 +3371,10 @@ window.UNITS.a3={
      "sol": [
       {
        "p": "Events are dependent when the first one changes the chances for the second."
+      },
+      {
+       "f": "[[tree R 26/52 > R 25/51, B 26/51 | B 26/52 > R 26/51, B 25/51]]",
+       "c": "Cards kept out: the second set of branches depends on the first card."
       },
       {
        "w": "$\\tfrac{26}{52}$ if the first card goes back",
@@ -3472,6 +3504,10 @@ window.UNITS.a3={
        "sol": [
         {
          "p": "Add the two chances and remove the case counted twice."
+        },
+        {
+         "f": "[[venn G >4 | 0.2 | 0.1 | 0.23 | 0.47]]",
+         "c": "The overlap is counted once in the union."
         },
         {
          "w": "$P(G \\cup F) = 0.3 + \\dfrac13 - 0.1$",
@@ -4095,6 +4131,10 @@ window.UNITS.a3={
          "p": "\"Late\" is now known, so compare the path through B with all the late paths."
         },
         {
+         "f": "[[geo auto 330 60 | poly 0,0 6.8,0 6.8,1.2 0,1.2 | name 3.4,0.6 P(A and L) = 0.028 | part 6.8,0 14,0 14,1.2 6.8,1.2 | name 10.4,0.6 P(B and L) = 0.030]]",
+         "c": "Let $L$ mean that the loaf is late, and let $P$ stand for probability. The whole bar is all the late bread, $0.058$."
+        },
+        {
          "w": "$P(B \\mid L) = \\dfrac{P(B)\\,P(L \\mid B)}{P(L)} = \\dfrac{0.030}{0.058}$",
          "r": "Let $B$ be bakery B and $L$ a late loaf.",
          "m": "M1",
@@ -4323,6 +4363,10 @@ window.UNITS.a3={
        "sol": [
         {
          "p": "The given $\\tfrac{4}{15}$ is route C's share of all late days."
+        },
+        {
+         "f": "[[geo auto 320 60 | poly 0,0 4,0 4,1.2 0,1.2 | name 2,0.6 A: 0.05 | poly 4,0 8,0 8,1.2 4,1.2 | name 6,0.6 B: 0.06 | part 8,0 12,0 12,1.2 8,1.2 | name 10,0.6 C: 0.2x]]",
+         "c": "This bar is all the late days. The darker part is route C."
         },
         {
          "w": "$\\dfrac{0.2x}{0.11 + 0.2x} = \\dfrac{4}{15}$",
@@ -4566,6 +4610,10 @@ window.UNITS.a3={
        "p": "Goals are counted, so list which values each event contains."
       },
       {
+       "f": "[[nl -1 7 1 | {3} U {4} U {5} U {6}]]",
+       "c": "$X > 2$ starts at $3$. $X \\ge 2$ would also include the point $2$."
+      },
+      {
        "w": "$X > 2$ covers $3, 4, 5, \\ldots$ and $X \\ge 2$ covers $2, 3, 4, \\ldots$",
        "r": "Write the two lists."
       },
@@ -4620,6 +4668,10 @@ window.UNITS.a3={
      "sol": [
       {
        "p": "Separate the quantity itself from the way it was recorded."
+      },
+      {
+       "f": "[[nl 171 173 0.5 | [171.5,172.5)]]",
+       "c": "Every height in this interval rounds to $172$."
       },
       {
        "w": "$171.5 \\le h < 172.5$",
@@ -5157,6 +5209,10 @@ window.UNITS.a3={
        "p": "\"At least one\" covers many cases, but its opposite is just one."
       },
       {
+       "f": "[[bars 0.0012 0.0085 0.0401 0.1298 0.2759 0.3474 0.1969 | 4 5 6 7 8 9 10 | xl number of seeds that grow | yl probability | hl 1,2,3,4,5,6]]",
+       "c": "All the darker bars are wanted, so take away the last one."
+      },
+      {
        "w": "$1 - P(\\text{all grow})$",
        "r": "\"Not even one fails\" means all ten grow.",
        "rules": [
@@ -5687,6 +5743,10 @@ window.UNITS.a3={
      "sol": [
       {
        "p": "An expected value describes many repeats, not one."
+      },
+      {
+       "f": "[[bars 0.0155 0.0672 0.1433 0.1993 0.2037 0.1629 0.1063 0.0581 0.0271 0.0110 0.0039 0.0012 | 0 1 2 3 4 5 6 7 8 9 10 11 | xl x | yl probability | hl 5]]",
+       "c": "The distribution is centered near $4$, but other values also happen."
       },
       {
        "w": "$E(X) = np = 50(0.08) = 4$",
@@ -6403,6 +6463,10 @@ window.UNITS.a3={
       {
        "w": "$\\sigma = \\sqrt9 = 3$",
        "r": "The calculator asks for the standard deviation."
+      },
+      {
+       "f": "[[normal 20 3 | 17 23 | in 68% | lab 17 23]]",
+       "c": "One standard deviation is $3$ on each side of the mean."
       },
       {
        "k": "With $\\sigma = 3$, most values lie between about $11$ and $29$."
@@ -7497,6 +7561,10 @@ window.UNITS.a3={
    "sol": [
     {
      "p": "Restrict attention to the French students and ask how many of them study history."
+    },
+    {
+     "f": "[[geo auto 220 170 | circ 0,0 3 | circ 0.6,-0.3 1.4 | name -1.6,1.4 H | name 0.6,-0.3 F]]",
+     "c": "The circle $F$ is completely inside the circle $H$."
     },
     {
      "w": "$P(H \\mid F) = \\dfrac{P(H \\cap F)}{P(F)}$",
@@ -10187,6 +10255,10 @@ window.UNITS.a3={
      "y": "There are $n$ choices for the first place, one fewer for each next place, and the division cuts the product off after $r$ places."
     },
     {
+     "f": "[[geo auto 150 70 | part 0,0 1.4,0 1.4,1.2 0,1.2 | name 0.7,0.6 8 | part 1.7,0 3.1,0 3.1,1.2 1.7,1.2 | name 2.4,0.6 7 | part 3.4,0 4.8,0 4.8,1.2 3.4,1.2 | name 4.1,0.6 6]]",
+     "c": "Three places in order, with one choice fewer each time."
+    },
+    {
      "k": "It is $336$. The other questions give $56$, $40\\,320$ and $512$."
     }
    ],
@@ -10298,6 +10370,10 @@ window.UNITS.a3={
    "sol": [
     {
      "p": "The word \"win\" is the thing you know. So the bottom of the fraction counts only the emails with that word."
+    },
+    {
+     "f": "[[geo auto 320 60 | part 0,0 8.6,0 8.6,1.2 0,1.2 | name 4.3,0.6 spam: 90 | poly 8.6,0 12,0 12,1.2 8.6,1.2 | name 10.3,0.6 not spam: 10]]",
+     "c": "This bar is every email that contains \"win\"."
     },
     {
      "w": "$90 + 10 = 100$ emails contain \"win\"",
@@ -10414,6 +10490,10 @@ window.UNITS.a3={
    "sol": [
     {
      "p": "With $p = 0.5$, success and failure are equally likely. So the distribution is the same from both ends."
+    },
+    {
+     "f": "[[bars 0.0010 0.0098 0.0439 0.1172 0.2051 0.2461 0.2051 0.1172 0.0439 0.0098 0.0010 | 0 1 2 3 4 5 6 7 8 9 10 | xl number of successes | yl probability | hl 1,2,3,4]]",
+     "c": "The distribution is symmetric, so the left end matches the right end."
     },
     {
      "w": "$3$ or fewer successes match $3$ or fewer failures",
@@ -10559,6 +10639,10 @@ window.UNITS.a3={
      "r": "A smaller left area means a smaller value."
     },
     {
+     "f": "[[normal 0 1 | -oo -0.385 | in 35% | lab k]]",
+     "c": "The shaded area is less than half, so $k$ is left of the mean."
+    },
+    {
      "k": "The inverse normal with area $0.35$, mean $0$ and standard deviation $1$ gives $-0.385$, below the mean."
     }
    ],
@@ -10662,6 +10746,10 @@ window.UNITS.a3={
        "p": "Fill the five places from left to right. The letters run out, but the digits do not."
       },
       {
+       "f": "[[geo auto 260 70 | part 0,0 1.4,0 1.4,1.2 0,1.2 | name 0.7,0.6 8 | part 1.7,0 3.1,0 3.1,1.2 1.7,1.2 | name 2.4,0.6 7 | part 3.4,0 4.8,0 4.8,1.2 3.4,1.2 | name 4.1,0.6 6 | part 5.1,0 6.5,0 6.5,1.2 5.1,1.2 | name 5.8,0.6 10 | part 6.8,0 8.2,0 8.2,1.2 6.8,1.2 | name 7.5,0.6 10]]",
+       "c": "Three letters without repeats, then two digits."
+      },
+      {
        "w": "$8 \\times 7 \\times 6 \\times 10 \\times 10$",
        "r": "Write the number of choices for each place.",
        "m": "M1",
@@ -10692,6 +10780,10 @@ window.UNITS.a3={
      "sol": [
       {
        "p": "Start with the place that has the strictest rule. Then see what is left for the others."
+      },
+      {
+       "f": "[[geo auto 260 70 | part 0,0 1.4,0 1.4,1.2 0,1.2 | name 0.7,0.6 2 | part 1.7,0 3.1,0 3.1,1.2 1.7,1.2 | name 2.4,0.6 7 | part 3.4,0 4.8,0 4.8,1.2 3.4,1.2 | name 4.1,0.6 6 | part 5.1,0 6.5,0 6.5,1.2 5.1,1.2 | name 5.8,0.6 10 | part 6.8,0 8.2,0 8.2,1.2 6.8,1.2 | name 7.5,0.6 9]]",
+       "c": "Fill the most restricted place first."
       },
       {
        "w": "$2$ choices for the first letter",
@@ -11325,6 +11417,10 @@ window.UNITS.a3={
        "p": "The number of trials is fixed and each guess has the same chance. That is a binomial situation."
       },
       {
+       "f": "[[bars 0.1678 0.3355 0.2936 0.1468 0.0459 0.0092 0.0011 0.0001 | 0 1 2 3 4 5 6 7 | xl number of correct answers | yl probability | hl 3]]",
+       "c": "The darker bar is the probability that is wanted."
+      },
+      {
        "w": "$\\dbinom82(0.2)^2(0.8)^6$",
        "r": "Two successes and six failures, in any order.",
        "m": "M1",
@@ -11355,6 +11451,10 @@ window.UNITS.a3={
      "sol": [
       {
        "p": "The order is fixed here: wrong, wrong, correct. So there is only one path, and nothing to choose."
+      },
+      {
+       "f": "[[geo auto 310 60 | poly 0,0 4,0 4,1.2 0,1.2 | name 2,0.6 wrong 0.8 | poly 4,0 8,0 8,1.2 4,1.2 | name 6,0.6 wrong 0.8 | part 8,0 12,0 12,1.2 8,1.2 | name 10,0.6 right 0.2]]",
+       "c": "Only one order works."
       },
       {
        "w": "$0.8 \\times 0.8 \\times 0.2$",
@@ -11433,6 +11533,10 @@ window.UNITS.a3={
      "sol": [
       {
        "p": "\"At least $18$\" is $18$, $19$ or $20$. The calculator adds from the bottom, so use the opposite."
+      },
+      {
+       "f": "[[bars 0.0011 0.0046 0.0160 0.0454 0.1028 0.1821 0.2428 0.2293 0.1368 0.0388 | 11 12 13 14 15 16 17 18 19 20 | xl number of hits | yl probability | hl 8,9,10]]",
+       "c": "The darker bars show at least $18$ hits."
       },
       {
        "w": "$P(X \\ge 18) = 1 - P(X \\le 17)$",
@@ -11773,6 +11877,10 @@ window.UNITS.a3={
        "p": "There are $42$ online and $28$ in the store. The two can be chosen in either order, so there are two paths."
       },
       {
+       "f": "[[tree web 42/70 > web 41/69, shop 28/69 | shop 28/70 > web 42/69, shop 27/69]]",
+       "c": "Web means online, and shop means in the store. Two paths give one of each."
+      },
+      {
        "w": "$\\dfrac{42}{70} \\times \\dfrac{28}{69}$",
        "r": "Follow one path: online, then store. The second bottom is smaller by $1$.",
        "m": "M1",
@@ -11824,6 +11932,10 @@ window.UNITS.a3={
      "sol": [
       {
        "p": "There are two separate jobs: order the novels, then order the poetry books."
+      },
+      {
+       "f": "[[geo auto 320 60 | poly 0,0 1,0 1,1.3 0,1.3 | poly 1.1,0 2.1,0 2.1,1.3 1.1,1.3 | poly 2.2,0 3.2,0 3.2,1.3 2.2,1.3 | poly 3.3,0 4.3,0 4.3,1.3 3.3,1.3 | poly 4.4,0 5.4,0 5.4,1.3 4.4,1.3 | part 5.8,0 6.8,0 6.8,1.3 5.8,1.3 | part 6.9,0 7.9,0 7.9,1.3 6.9,1.3 | part 8,0 9,0 9,1.3 8,1.3 | part 9.1,0 10.1,0 10.1,1.3 9.1,1.3 | name 0.5,0.65 N | name 1.6,0.65 N | name 2.7,0.65 N | name 3.8,0.65 N | name 4.9,0.65 N | name 6.3,0.65 P | name 7.4,0.65 P | name 8.5,0.65 P | name 9.6,0.65 P]]",
+       "c": "Novels (N) are arranged on the left and poetry (P) on the right."
       },
       {
        "w": "$5! \\times 4!$",
@@ -11948,6 +12060,10 @@ window.UNITS.a3={
        "p": "Tie the poetry books together into one block. The block can be anywhere among the novels."
       },
       {
+       "f": "[[geo auto 320 60 | poly 0,0 1,0 1,1.3 0,1.3 | name 0.5,0.65 N | poly 1.1,0 2.1,0 2.1,1.3 1.1,1.3 | name 1.6,0.65 N | poly 6.9,0 7.9,0 7.9,1.3 6.9,1.3 | name 7.4,0.65 N | poly 8,0 9,0 9,1.3 8,1.3 | name 8.5,0.65 N | poly 9.1,0 10.1,0 10.1,1.3 9.1,1.3 | name 9.6,0.65 N | part 2.3,-0.15 6.7,-0.15 6.7,1.45 2.3,1.45 | name 2.85,0.65 P | name 3.95,0.65 P | name 5.05,0.65 P | name 6.15,0.65 P]]",
+       "c": "One example. The four poetry books move as one block."
+      },
+      {
        "w": "$6!$ ways to order the block and the $5$ novels",
        "r": "Count the block as one object, so there are $6$ objects.",
        "m": "M1",
@@ -12041,6 +12157,10 @@ window.UNITS.a3={
        "p": "The result is known, and you want the cause. Put one winning path over all the winning paths."
       },
       {
+       "f": "[[geo auto 320 60 | part 0,0 8.3,0 8.3,1.2 0,1.2 | name 4.15,0.6 in: 0.45 | poly 8.3,0 12,0 12,1.2 8.3,1.2 | name 10.15,0.6 out: 0.20]]",
+       "c": "This bar is every point that is won, $0.65$ in total."
+      },
+      {
        "w": "$\\dfrac{0.6 \\times 0.75}{0.6 \\times 0.75 + 0.4 \\times 0.5}$",
        "r": "The top is the path in-win.",
        "m": "M1",
@@ -12071,6 +12191,10 @@ window.UNITS.a3={
      "sol": [
       {
        "p": "There is a fixed number of points and one probability for each. The order of the wins does not matter."
+      },
+      {
+       "f": "[[bars 0.0002 0.0033 0.0217 0.0808 0.1875 0.2786 0.2587 0.1373 0.0319 | 0 1 2 3 4 5 6 7 8 | xl points won | yl probability | hl 7]]",
+       "c": "The darker bar is the probability that is wanted."
       },
       {
        "w": "$\\dbinom86(0.65)^6(0.35)^2$",

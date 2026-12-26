@@ -115,6 +115,7 @@ $f(x) = 2x$, and $f(g(x)) = 2x + 6$. What is $g(x)$?
 @@frq 5,6 | On-level | Brackets and a rectangle
 (a) [3] Expand and simplify $\left(2\sqrt3 + \sqrt5\right)\left(\sqrt3 - \sqrt5\right)$.
 ~plan Treat the roots like letters: there are four products. Two of them turn into whole numbers.
+>> [[area √3 −√5 | 2√3 √5 | 6 −2√15 ; √15 −5]] || Each box is one product.
 >> $2\sqrt3\sqrt3 - 2\sqrt3\sqrt5 + \sqrt5\sqrt3 - \sqrt5\sqrt5$ || Multiply each term by each term. || M1
 ~rule Distributive property | $2\sqrt3$ and then $\sqrt5$ multiply the second bracket
 >> $= 6 - 2\sqrt{15} + \sqrt{15} - 5$ || Work out each product. || A1
@@ -169,6 +170,7 @@ $g(x) = \sqrt[3]{x + 1} - 2$
 >> $x^2 - 11x + 18 = 0$, so $x = 9$ or $x = 2$ || Collect the terms and factor: $(x - 9)(x - 2) = 0$. || A1
 ~rule Factoring a trinomial | $p = -9$, $q = -2$
 >> $x = 9$ only || Test both. $2 - \sqrt9 = -1$ is not $5$, so reject $x = 2$. || R1
+>> [[plot -8 13 -6 8 | grid | fn sqrt(x+7) ; -7 13 | fd x-5 | pt 9,4 se (9, 4) | step 2 2]] || $y = \sqrt{x + 7}$ and $y = x - 5$ meet only at $x = 9$. At $x = 2$ the line is below the axis.
 ~check $x = 9$ makes the root exactly $4$, and $9 - 4$ is the $5$ that is needed.
 = $x = 9$
 ?? 9-sqrt(16)==5 and 2-sqrt(9)!=5 and set(solve(x**2-11*x+18,x))=={9,2}
@@ -228,6 +230,7 @@ $f(x) = (x + 2)^3 - 1$
 ?? root(27,3)-2==1 and 3**3-1==26
 (c) [2] Use $f(0) = 7$ to write down $f^{-1}(7)$. Then find $f^{-1}(-9)$.
 ~plan The inverse runs backwards, so a known value of $f$ needs no new work. The second value comes from the rule.
+>> [[plot -6 10 -6 10 | fn (x+2)^3-1 ; -4 0.2 | fd cbrt(x+1)-2 ; -6 10 | dash 1,0 | pt 0,7 e (0, 7) | pt 7,0 se (7, 0) | step 2 2]] || The inverse is dashed. Swapping the coordinates gives a point on it.
 >> $f^{-1}(7) = 0$ || Swap the input and the output. || A1
 ~rule Inverse points | $(0, 7)$ is on $f$
 >> $f^{-1}(-9) = \sqrt[3]{-9 + 1} - 2 = -2 - 2 = -4$ || Put $-9$ into the inverse. || A1
@@ -247,6 +250,7 @@ From a height of $h$ meters above the sea, the distance to the horizon is about 
 ?? sqrt(13*52)==26
 (b) [3] Find $h$ when $d = 39$.
 ~plan Now the unknown is under the root, so square both sides to reach it.
+>> [[plot -10 140 -4 46 | fn sqrt(13*x) ; 0 140 | guide 117,0 117,39 | guide 0,39 117,39 | pt 117,39 nw (?, 39) | step 20 10 | xl h (m) | yl d (km)]] || Go across from $39$ to the curve, then down.
 >> $39 = \sqrt{13h}$ || Put in $d = 39$. || M1
 >> $1521 = 13h$ || Square both sides. || A1
 ~rule Squaring both sides | $A = 39$, $B = \sqrt{13h}$

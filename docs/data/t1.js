@@ -1373,6 +1373,10 @@ window.UNITS.t1={
        "p": "Read two things from the picture: where the curve meets the $x$-axis, and which way it goes on the right."
       },
       {
+       "f": "[[plot -4 4 -8 8 | grid | fn x*(x-2)*(x+2) | pt -2,0 nw x + 2 | pt 0,0 ne x | pt 2,0 se x − 2]]",
+       "c": "Each crossing gives one factor."
+      },
+      {
        "w": "$x + 2$, $x$ and $x - 2$ are factors",
        "r": "Turn each of the $x$-intercepts $-2, 0, 2$ into a factor.",
        "rules": [
@@ -1819,6 +1823,10 @@ window.UNITS.t1={
         ]
        ],
        "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
+      },
+      {
+       "f": "[[plot -5 5 -6 8 | fn x^2-4 ; -5 0 | fd x^2-4 ; 0 5 | pt 0,-4 se (0, −4)]]",
+       "c": "The solid half goes down from left to right."
       },
       {
        "w": "$f$ decreases on $(-\\infty, 0)$",
@@ -3421,6 +3429,10 @@ window.UNITS.t1={
          "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
+         "f": "[[area 4x² −4x 1 | 2x −1 | 8x³ −8x² 2x ; −4x² 4x −1]]",
+         "c": "Each box is one product. Add the like terms."
+        },
+        {
          "w": "$8x^3 - 12x^2 + 6x - 1$",
          "r": "Combine the matching terms.",
          "m": "A1",
@@ -3932,6 +3944,10 @@ window.UNITS.t1={
        "sol": [
         {
          "p": "Both terms contain $2\\pi r$. Taking it out leaves $h$ in one place, ready to find."
+        },
+        {
+         "f": "[[geo auto 300 220 | part 0,0 12.566,0 12.566,3 0,3 | circ 3.77,-2 2 | circ 3.77,5 2 | side 0,0 0,3 h | side 12.566,0 6.912,0 2πr | dot 3.77,-2 | seg 3.77,-2 5.77,-2 | tag 5.77,-2 e r]]",
+         "c": "The solid unfolds into two circles and a rectangle."
         },
         {
          "w": "$S = 2\\pi r(r + h)$",
@@ -5204,6 +5220,10 @@ window.UNITS.t1={
        "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
       },
       {
+       "f": "[[plot -5 5 -3 20 | grid | fn x^2+9 | pt 0,9 se (0, 9) | step 1 5]]",
+       "c": "The graph of $y = x^2 + 9$ never reaches the $x$-axis."
+      },
+      {
        "k": "The other three all break up, for instance $x^2 - 9 = (x - 3)(x + 3)$."
       }
      ],
@@ -6443,6 +6463,10 @@ window.UNITS.t1={
        "p": "A screen shows only part of a graph. Ask what could lie outside it."
       },
       {
+       "f": "[[plot -4 12 -30 20 | fn 0.2*(x+1)*(x-5)*(x-9)*1 | poly -3,-10 3,-10 3,10 -3,10 | dots -1,0 5,0 9,0 | step 2 10]]",
+       "c": "The box is a small window. Two more roots are outside it."
+      },
+      {
        "w": "Zoom out or widen $x_{\\min}$ and $x_{\\max}$",
        "r": "Change the viewing window and look again.",
        "rules": [
@@ -6756,6 +6780,10 @@ window.UNITS.t1={
        "p": "Rational coefficients mean the square root has to disappear when the factors are multiplied."
       },
       {
+       "f": "[[plot -5 5 -13 8 | grid | fn x^2-11 | pt -3.317,0 nw −√11 | pt 3.317,0 ne √11 | step 1 2]]",
+       "c": "The graph of $y = x^2 - 11$ is symmetric, so the roots come in a pair."
+      },
+      {
        "w": "$(x - \\sqrt{11})(x + \\sqrt{11}) = x^2 - 11$",
        "r": "Multiply the two factors and see that no root remains.",
        "rules": [
@@ -6960,6 +6988,10 @@ window.UNITS.t1={
          "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
+         "f": "[[plot -4 7 -40 30 | fn x^3-5*x^2-3*x+15 | pt -1.732,0 nw −√3 | pt 1.732,0 ne √3 | pt 5,0 nw 5 | step 1 10]]",
+         "c": "The graph crosses at the three roots."
+        },
+        {
          "k": "The zero $5$ checks out: $125 - 125 - 15 + 15 = 0$."
         }
        ],
@@ -7143,6 +7175,10 @@ window.UNITS.t1={
        "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
       },
       {
+       "f": "[[nl -2 14 2 | (0,12)]]",
+       "c": "Both ends are open, because a radius or height of $0$ gives no cylinder."
+      },
+      {
        "k": "At $r = 11$ the height is $1$, a thin but real cylinder. At $r = 13$ it would be $-1$."
       }
      ],
@@ -7237,6 +7273,10 @@ window.UNITS.t1={
      "sol": [
       {
        "p": "The model gives one length. The condition that built the model gives the other."
+      },
+      {
+       "f": "[[plot -1 13 -80 950 | fn 3.1416*x^2*(12-x) ; 0 12 | guide 8,0 8,804 | pt 8,804 n r = 8 | step 4 200 | xl r (cm) | yl V (cm³)]]",
+       "c": "The top of the graph gives $r$. The height still has to be found."
       },
       {
        "w": "$h = 12 - r = 12 - 8 = 4$",
@@ -8228,6 +8268,10 @@ window.UNITS.t1={
        "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
       },
       {
+       "f": "[[area x² −6x 9 | x 2 | x³ −6x² 9x ; 2x² −12x 18]]",
+       "c": "Each box is one product."
+      },
+      {
        "w": "$x^3 + 2x^2 - 6x^2 - 12x + 9x + 18$",
        "r": "Multiply each term.",
        "m": "M1",
@@ -9112,6 +9156,10 @@ window.UNITS.t1={
      "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
     },
     {
+     "f": "[[plot -2 2 -4 2 | grid | fn x^3-2*x^4 | step 1 1]]",
+     "c": "The graph of $y = x^3 - 2x^4$ goes down at both ends."
+    },
+    {
      "k": "$f(10) = 1000 - 20\\,000$ and $f(-10) = -1000 - 20\\,000$ are both far below zero."
     }
    ],
@@ -9369,6 +9417,10 @@ window.UNITS.t1={
      "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero.\nA positive times a positive is positive, and so is a negative times a negative."
     },
     {
+     "f": "[[plot -3 3 -12 12 | grid | fn x^3+4*x | pt 0,0 se (0, 0) | step 1 4]]",
+     "c": "The graph of $y = x^3 + 4x$ crosses the $x$-axis once."
+    },
+    {
      "k": "$x^3 + 4x$ always increases, so its graph can cross the axis only once."
     }
    ],
@@ -9548,6 +9600,10 @@ window.UNITS.t1={
      "sol": [
       {
        "p": "Negative means below the $x$-axis. Read the pieces of the graph between the zeros."
+      },
+      {
+       "f": "[[plot -5 4 -16 16 | fd (x+3)*(x+1)*(x-1)*(x-2) | fn (x+3)*(x+1)*(x-1)*(x-2) ; -3 -1 | fn (x+3)*(x+1)*(x-1)*(x-2) ; 1 2 | dots -3,0 -1,0 1,0 2,0 | step 1 4]]",
+       "c": "The solid parts are below the $x$-axis."
       },
       {
        "w": "$(-3, -1)$ and $(1, 2)$",

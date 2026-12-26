@@ -117,6 +117,10 @@ window.UNITS.a5={
        "y": "For very large $|x|$ only the leading terms matter, and their quotient shows what happens."
       },
       {
+       "f": "[[plot -14 12 -10 16 | fn (6*x-1)/(2*x+5) ; -14 -3.1 | fn (6*x-1)/(2*x+5) ; -1.9 12 | vd -2.5 | ha 3 | step 2 2]]",
+       "c": "Far to the left and right the curve gets close to $y = 3$."
+      },
+      {
        "k": "At $x = 1000$ the fraction is $5999 \\div 2005$, close to $3$."
       }
      ],
@@ -664,6 +668,10 @@ window.UNITS.a5={
        "y": "The division writes the function as a line plus a fraction that shrinks to $0$."
       },
       {
+       "f": "[[plot -8 7 -10 12 | fn (x^2+3*x+5)/(x+1) ; -8 -1.25 | fn (x^2+3*x+5)/(x+1) ; -0.75 7 | vd -1 | dash 1,2 | step 1 2]]",
+       "c": "The curve gets close to the slanted dashed line $y = x + 2$."
+      },
+      {
        "k": "Expanding $(x + 1)(x + 2)$ and adding $3$ rebuilds the top."
       }
      ],
@@ -766,6 +774,10 @@ window.UNITS.a5={
         ]
        ],
        "y": "Each round removes the highest power that is left, until what remains is too small to divide."
+      },
+      {
+       "f": "[[plot -8 14 -30 60 | fn (2*x^2-x+4)/(x-3) ; -8 2.6 | fn (2*x^2-x+4)/(x-3) ; 3.4 14 | vd 3 | dash 2,5 | step 2 10]]",
+       "c": "The slanted dashed line is $y = 2x + 5$."
       },
       {
        "k": "Both forms agree at $x = 4$, each giving $32$."
@@ -1045,6 +1057,10 @@ window.UNITS.a5={
           ]
          ],
          "y": "A fraction is $0$ only when there is nothing on top to share out."
+        },
+        {
+         "f": "[[plot -8 12 -20 40 | fn (2*x^2+3*x-7)/(x-2) ; -8 1.75 | fn (2*x^2+3*x-7)/(x-2) ; 2.25 12 | vd 2 | dash 2,7 | step 2 5]]",
+         "c": "The curve stays above the dashed line on the right and below it on the left."
         },
         {
          "k": "For $x > 2$ the difference is positive and for $x < 2$ negative, but never zero."
@@ -1776,6 +1792,10 @@ window.UNITS.a5={
        "y": "A balance stays level when the same weight is added to or taken from both sides."
       },
       {
+       "f": "[[plot -5 11 -6 8 | fn 5/(x-2) ; -5 1.4 | fn 5/(x-2) ; 2.6 11 | vd 2 | ha 1 | pt 7,1 ne (7, 1) | step 1 2]]",
+       "c": "The curve reaches the height $1$ once."
+      },
+      {
        "k": "Putting $7$ back gives five over five."
       }
      ],
@@ -1936,6 +1956,10 @@ window.UNITS.a5={
        "p": "Find the critical values and test a point between them."
       },
       {
+       "f": "[[plot -8 10 -8 10 | fn (x-5)/(x+1) ; -8 -1.5 | fn (x-5)/(x+1) ; -0.5 10 | vd -1 | pt 5,0 nw (5, 0) | step 1 2]]",
+       "c": "Look for the part of the graph on or below the $x$-axis."
+      },
+      {
        "w": "Critical values $-1$ and $5$",
        "r": "From the bottom and top.",
        "rules": [
@@ -2055,6 +2079,10 @@ window.UNITS.a5={
           ]
          ],
          "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+        },
+        {
+         "f": "[[plot -7 7 -8 8 | fn 4/(x+1) ; -7 -1.45 | fn 4/(x+1) ; -0.55 7 | vd -1 | fd x-2 | pt 3,1 se (3, 1) | pt -2,-4 nw (−2, −4) | step 1 2]]",
+         "c": "The graphs of the two sides meet twice."
         },
         {
          "k": "At $x = -2$ the left side is $-4$ and so is the right."
@@ -2354,6 +2382,10 @@ window.UNITS.a5={
        "y": "Dividing a sum by a number divides each part of the sum by it."
       },
       {
+       "f": "[[plot -20 420 -4 44 | fn (1200+8*x)/x ; 33 420 | ha 8 | step 100 10 | xl items n | yl cost (dollars)]]",
+       "c": "The curve levels off at $8$ dollars."
+      },
+      {
        "k": "For $10\\,000$ items the average is $8.12$."
       }
      ],
@@ -2445,6 +2477,10 @@ window.UNITS.a5={
      "sol": [
       {
        "p": "Add the rates, not the times."
+      },
+      {
+       "f": "[[geo auto 320 90 | part 0,0 3,0 3,1.2 0,1.2 | name 1.5,0.6 1/4 | part 3,0 5,0 5,1.2 3,1.2 | name 4,0.6 1/6 | poly 5,0 12,0 12,1.2 5,1.2 | dim 0,1.6 12,1.6 full after t hours | seg 6,2.96 6,2.96]]",
+       "c": "The tank after one hour with both pipes."
       },
       {
        "w": "$\\dfrac14 + \\dfrac16 = \\dfrac{5}{12}$",
@@ -2754,6 +2790,10 @@ window.UNITS.a5={
          "p": "Set the function equal to the target and clear the fraction."
         },
         {
+         "f": "[[plot 0 120 0 35 | fn 150x/(100+5x) | ha 30 | guide 0,20 40,20 | guide 40,0 40,20 | pt 40,20 se (?, 20) | xl t | yl c | step 20 5]]",
+         "c": "Go across from $20$ to the curve, then down."
+        },
+        {
          "w": "$150t = 20(100 + 5t)$",
          "r": "Multiply by the denominator.",
          "m": "M1",
@@ -3000,6 +3040,10 @@ window.UNITS.a5={
         ]
        ],
        "y": "No real number has a negative square or fourth power, so there is no real even root of a negative number.\nDivision by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+      },
+      {
+       "f": "[[nl -2 9 1 | [0,4) U (4,oo)]]",
+       "c": "Start at $0$ and leave out $4$."
       },
       {
        "k": "$x = 1$ works, $x = -1$ and $x = 4$ do not."
@@ -3406,6 +3450,10 @@ window.UNITS.a5={
      "y": "For very large $|x|$ only the leading terms matter, and their quotient shows what happens."
     },
     {
+     "f": "[[plot -14 12 -20 14 | fn (3-4*x)/(x+2) ; -14 -2.6 | fn (3-4*x)/(x+2) ; -1.4 12 | vd -2 | ha -4 | step 2 4]]",
+     "c": ""
+    },
+    {
      "k": "At $x = 998$ the value is $-3989 \\div 1000$, near $-4$."
     }
    ],
@@ -3460,6 +3508,10 @@ window.UNITS.a5={
       ]
      ],
      "y": "Dividing a sum by a number divides each part of the sum by it."
+    },
+    {
+     "f": "[[plot -5 6 -18 18 | fn (3*x^2-2*x+1)/x ; -5 -0.06 | fn (3*x^2-2*x+1)/x ; 0.06 6 | vd 0 | dash 3,-2 | step 1 3]]",
+     "c": "The slanted dashed line is $y = 3x - 2$."
     },
     {
      "k": "The leftover $\\tfrac1x$ goes to zero for large $x$."
@@ -3562,6 +3614,10 @@ window.UNITS.a5={
      "p": "Find where the sign can change and test one value."
     },
     {
+     "f": "[[plot -10 8 -8 10 | fn (x-2)/(x+3) ; -10 -3.5 | fn (x-2)/(x+3) ; -2.5 8 | vd -3 | open 2,0 | step 1 2]]",
+     "c": "Look for the part of the graph below the $x$-axis."
+    },
+    {
      "w": "Critical values $-3$ and $2$",
      "r": "From the bottom and the top.",
      "rules": [
@@ -3620,6 +3676,10 @@ window.UNITS.a5={
    "sol": [
     {
      "p": "Find the rate for one hour, then multiply by the time."
+    },
+    {
+     "f": "[[geo auto 320 60 | part 0,0 2,0 2,1.2 0,1.2 | name 1,0.6 1 h | part 2,0 4,0 4,1.2 2,1.2 | name 3,0.6 1 h | poly 4,0 6,0 6,1.2 4,1.2 | poly 6,0 8,0 8,1.2 6,1.2 | poly 8,0 10,0 10,1.2 8,1.2 | poly 10,0 12,0 12,1.2 10,1.2]]",
+     "c": "Each hour does one of six equal parts."
     },
     {
      "w": "$\\dfrac16 \\times 2 = \\dfrac13$",
@@ -4155,6 +4215,10 @@ window.UNITS.a5={
        "m": "M1"
       },
       {
+       "f": "[[geo auto 320 80 | part 0,0 4,0 4,1.2 0,1.2 | name 2,0.6 1/x | part 4,0 6,0 6,1.2 4,1.2 | poly 6,0 12,0 12,1.2 6,1.2 | tag 5,1.2 n 1/(x + 3)]]",
+       "c": "One hour of work together paints half the room, because the whole room takes $2$ hours."
+      },
+      {
        "w": "$\\dfrac1x + \\dfrac{1}{x + 3} = \\dfrac12$",
        "r": "Together the rate is one half of a room an hour.",
        "m": "A1",
@@ -4259,6 +4323,10 @@ window.UNITS.a5={
        "y": "The screen shows only the part of the graph inside the window, so features outside it are invisible."
       },
       {
+       "f": "[[plot 0 12 0 7 | fn 8x/e^(0.5x) | xl t | yl C | step 2 1 | guide 2,0 2,5.886 | pt 2,5.886 ne maximum]]",
+       "c": "Use the maximum command on the calculator."
+      },
+      {
        "w": "$(2, 5.89)$",
        "r": "G-Solv, MAX.",
        "m": "A1"
@@ -4281,6 +4349,10 @@ window.UNITS.a5={
      "sol": [
       {
        "p": "Find the two times when the curve meets the level $3$."
+      },
+      {
+       "f": "[[plot 0 12 0 7 | fn 8x/e^(0.5x) | xl t | yl C | step 2 1 | ha 3 | dots 0.476,3 5.3,3]]",
+       "c": "The drug works while the curve is above the dashed line."
       },
       {
        "w": "Intersect with $y = 3$: $t = 0.476$ and $t = 5.30$",
@@ -4713,6 +4785,10 @@ window.UNITS.a5={
      "y": "The simplified function matches the original everywhere except at that one input, so it shows where the graph is heading."
     },
     {
+     "f": "[[plot -4 5 -5 5 | grid | fn x-1 | open 0,-1]]",
+     "c": "The graph is a line with one point missing."
+    },
+    {
      "k": "Near zero the values are close to $-1$."
     }
    ],
@@ -4767,6 +4843,10 @@ window.UNITS.a5={
       ]
      ],
      "y": "It is the same as $17 = 5 \\times 3 + 2$ for whole numbers: the groups that fit, plus what is left over."
+    },
+    {
+     "f": "[[plot -11 9 -18 12 | fn (x^2-7)/(x+3) ; -11 -3.15 | fn (x^2-7)/(x+3) ; -2.85 9 | vd -3 | dash 1,-3 | step 1 3]]",
+     "c": "The slanted dashed line is $y = x - 3$."
     },
     {
      "k": "Putting zero into each side, both give $-7$."
@@ -4893,6 +4973,10 @@ window.UNITS.a5={
      "y": "A negative number squared is positive, so both signs give back $a$."
     },
     {
+     "f": "[[plot -8 8 -7 7 | grid | fn 8/x ; -8 -1.1 | fn 8/x ; 1.1 8 | fd x/2 | pt 4,2 n (4, 2) | pt -4,-2 s (−4, −2) | step 2 1]]",
+     "c": "The graphs of the two sides meet twice."
+    },
+    {
      "k": "Putting in $-4$ gives $-2$ on each side."
     }
    ],
@@ -4935,6 +5019,10 @@ window.UNITS.a5={
    "sol": [
     {
      "p": "Set the average equal to the target and clear the fraction."
+    },
+    {
+     "f": "[[plot -20 420 -2 22 | fn (600+5*x)/x ; 35 420 | guide 200,0 200,8 | guide 0,8 200,8 | pt 200,8 ne (?, 8) | step 100 5 | xl items n | yl cost (dollars)]]",
+     "c": ""
     },
     {
      "w": "$600 + 5n = 8n$, so $n = 200$",
