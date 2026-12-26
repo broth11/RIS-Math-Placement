@@ -130,7 +130,7 @@ $$11 = 11$$
 
 ## 2. Multi-step equations
 
-File: `multi-step-equations.json`. 211 words, about 85 seconds. Example from: new example, built on the Common mistake question of e1 page 2
+File: `multi-step-equations.json`. 219 words, about 90 seconds. Example from: new example, built on the Common mistake question of e1 page 2
 
 - **Key understanding:** Distribute to every term and combine like terms before using inverse operations.
 - **Common mistake:** Distributing -2 to x only, or writing -10 in place of +10. With -10 the result is x = 8, which is not a solution.
@@ -190,25 +190,25 @@ $$x = 3$$
 >
 > and we get x equals three.
 
-**6. graph both sides**, on screen: Graph the left-hand and right-hand sides.
+**6. check x = 3**, on screen: Substitute $3$ for $x$.
 
-$$y = -2(x - 5) + 6x$$
+$$-2((3) - 5) + 6(3) = 22$$
 
-$$y = 22$$
+$$-2(-2) + 18 = 22$$
 
-> Let's check with a graph of the original equation.
+$$4 + 18 = 22$$
+
+$$22 = 22$$
+
+> Let's check our answer by substituting three in for x in the original equation.
 >
-> Here's the left-hand side,
+> Three minus five is negative two, and six times three is eighteen.
 >
-> and here's the right-hand side.
+> Negative two times negative two is four,
+>
+> and four plus eighteen is twenty-two. This verifies that x equals three is a solution.
 
-**7. where they intersect**, on screen: The two sides are equal at $x = 3$.
-
-$$x = 3$$
-
-> They intersect at x equals three, where both sides are equal to twenty-two. This verifies that x equals three is a solution.
-
-**8. takeaways**
+**7. takeaways**
 
 > So remember.
 >

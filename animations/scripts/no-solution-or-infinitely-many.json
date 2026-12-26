@@ -1,0 +1,71 @@
+{
+ "title": "Equations with no solution or infinitely many",
+ "scenes": [
+  {
+   "scene": "first equation",
+   "lines": [
+    {"from": 0, "to": 1.5, "say": "We want to solve for x, and notice that x is on both sides of the equation."}
+   ]
+  },
+  {
+   "scene": "distribute",
+   "lines": [
+    {"from": 2.4, "to": 6.2, "say": "First, we distribute the three. Three times x is three x, and three times two is six."}
+   ]
+  },
+  {
+   "scene": "subtract 3x and 6",
+   "lines": [
+    {"from": 6.8, "to": 9.4, "say": "Let's subtract three x from both sides of the equation. The x terms cancel on both sides,"},
+    {"from": 9.4, "to": 10.8, "say": "and we have six equals eleven."},
+    {"from": 10.8, "to": 14.8, "say": "If we also subtract six from both sides, we have zero equals five."}
+   ]
+  },
+  {
+   "scene": "a false statement",
+   "lines": [
+    {"from": 15.4, "to": 17.4, "say": "This does not mean that x equals zero. There is no x left in the equation."},
+    {"from": 17.4, "to": 20.2, "say": "Zero equals five is a false statement for every value of x. Therefore, the equation has no solution."}
+   ]
+  },
+  {
+   "scene": "graph the first equation",
+   "lines": [
+    {"from": 21, "to": 22.2, "say": "Let's graph the two sides of the original equation."},
+    {"from": 22.2, "to": 23.8, "say": "Here's the left-hand side,"},
+    {"from": 23.8, "to": 25.4, "say": "and here's the right-hand side."},
+    {"from": 25.4, "to": 26.6, "say": "The lines are parallel, so they never intersect. This verifies that there is no solution."}
+   ]
+  },
+  {
+   "scene": "second equation",
+   "lines": [
+    {"from": 27.4, "to": 32.4, "say": "Now let's change the eleven to a six, and distribute the three again."},
+    {"from": 32.4, "to": 33.4, "say": "The left-hand side and the right-hand side are identical."}
+   ]
+  },
+  {
+   "scene": "a true statement",
+   "lines": [
+    {"from": 34, "to": 40.8, "say": "When we subtract three x, and subtract six, from both sides, we have zero equals zero."},
+    {"from": 40.8, "to": 43, "say": "This is a true statement for every value of x. Therefore, the equation has infinitely many solutions."},
+    {"from": 43, "to": 44.4, "say": "We call this equation an identity."}
+   ]
+  },
+  {
+   "scene": "graph the second equation",
+   "lines": [
+    {"from": 45, "to": 49.6, "say": "On the graph, the two sides are the same line, so they are equal at every value of x."}
+   ]
+  },
+  {
+   "scene": "takeaways",
+   "lines": [
+    {"from": 50.4, "to": 52.3, "say": "So remember."},
+    {"from": 52.3, "to": 53.4, "say": "When the variable cancels, we look at the statement that is left."},
+    {"from": 53.4, "to": 54.5, "say": "A false statement means that there is no solution,"},
+    {"from": 54.5, "to": 56.4, "say": "and a statement that is always true means that there are infinitely many solutions."}
+   ]
+  }
+ ]
+}

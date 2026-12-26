@@ -12,10 +12,8 @@
    "say": ["Now that the left-hand side is simplified, let's subtract ten from both sides of the equation,", "and four x is equal to twelve."]},
   {"scene": "divide by 4", "shows": ["\\dfrac{4x}{4} = \\dfrac{12}{4}", "x = 3"], "caption": "Divide both sides by $4$.",
    "say": ["Four is multiplying x, so we divide both sides by four,", "and we get x equals three."]},
-  {"scene": "graph both sides", "shows": ["y = -2(x - 5) + 6x", "y = 22"], "caption": "Graph the left-hand and right-hand sides.",
-   "say": ["Let's check with a graph of the original equation.", "Here's the left-hand side,", "and here's the right-hand side."]},
-  {"scene": "where they intersect", "shows": ["x = 3"], "caption": "The two sides are equal at $x = 3$.",
-   "say": ["They intersect at x equals three, where both sides are equal to twenty-two. This verifies that x equals three is a solution."]},
+  {"scene": "check x = 3", "shows": ["-2((3) - 5) + 6(3) = 22", "-2(-2) + 18 = 22", "4 + 18 = 22", "22 = 22"], "caption": "Substitute $3$ for $x$.",
+   "say": ["Let's check our answer by substituting three in for x in the original equation.", "Three minus five is negative two, and six times three is eighteen.", "Negative two times negative two is four,", "and four plus eighteen is twenty-two. This verifies that x equals three is a solution."]},
   {"scene": "takeaways",
    "say": ["So remember.", "We distribute to every term in the parentheses, and we keep the sign of each term.", "Then we combine like terms,", "and use inverse operations to isolate the variable."]}
  ],
