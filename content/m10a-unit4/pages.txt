@@ -74,6 +74,7 @@ The graph of $x^2 + y^2 = 9$ is a circle with center $(0, 0)$ and radius $3$.
 = No. The line $y = 2$ meets the graph twice.
 ?? sorted(solve(sqrt(9-x**2)-2,x))==[-sqrt(5),sqrt(5)]
 @@frq On-level | Restrict a parabola
+%% sketch
 Let $f(x) = x^2 - 6x + 5$, with domain all real numbers.
 (a) [2] Show that $f$ does not have an inverse function.
 ~plan Two different inputs with the same output are enough. The two zeros are easy to find.

@@ -124,6 +124,7 @@ A parabola has the vertex $(-3, 8)$ and passes through $(1, 0)$. What do you wri
 ~check With $a = -\tfrac12$ the value at $x = 1$ is $-8 + 8 = 0$.
 ?? 16*(-R(1,2))+8==0
 @@mcq Conclusion
+%% sketch
 The vertex of a parabola is $(2, 6)$, and it passes through $(5, 1)$. What do you know about $a$?
 * $a < 0$ :: The other point is lower than the vertex, so the parabola opens downward.
 - $a > 0$ :: Then every other point would be higher than $6$. ::: Said the graph would rise above the vertex, which puts other points higher.
@@ -193,6 +194,7 @@ A student solves $-6 = a(4 - 1)^2 + 3$ and writes $-6 = 9a + 3$, so $a = -\dfrac
 = $y = -x^2 - 6x - 4$
 ?? expand(-(x+3)**2+5)==-x**2-6*x-4
 @@frq Advanced | Two points at one height
+%% sketch
 A parabola passes through $(-1, 7)$ and $(5, 7)$. Its minimum value is $-2$.
 (a) [2] Find the vertex.
 ~plan Two points at the same height sit on either side of the axis, and the least value is the vertex height.
@@ -356,6 +358,7 @@ How do you find the axis of symmetry of $y = 2x^2 - 16x + 3$?
 >> $x = -\dfrac{-16}{2(2)} = \dfrac{16}{4} = 4$ || Substitute, keeping the sign of $b$.
 ~check The value at $x = 3$ and at $x = 5$ is $-27$ both times.
 @@mcq Key idea
+%% sketch
 The graph of $y = x^2 - 4x + 1$ has the axis $x = 2$. Which point is the reflection of the $y$-intercept?
 * $(4, 1)$ :: $(0, 1)$ is $2$ units left of the axis, so its partner is $2$ units right.
 - $(-4, 1)$ :: The axis is $x = 2$, not $x = -2$. ::: Used $x = -2$ as the axis.
@@ -607,6 +610,7 @@ How do you see the solutions of $f(x) > 0$ on a graph?
 ~rule Zeros of a function | the zeros are where the sign can change
 ~check At $x = 4$ the example gives $16 - 8 - 3 = 5$, positive, where it is shaded.
 @@mcq Conclusion
+%% sketch
 A parabola opens downward and has the zeros $-2$ and $4$. Where is $f(x) > 0$?
 * $-2 < x < 4$ :: The graph is above the axis between the zeros.
 - $x < -2$ or $x > 4$ :: The graph is below the axis there. ::: Chose the parts where the graph is below the axis.
@@ -655,6 +659,7 @@ The graph shows $y = f(x)$.
 = $-1 < x < 3$; $x < -1$ or $x > 3$
 ?? solveset(x**2-2*x-3<0,x,S.Reals)==Interval.open(-1,3)
 @@frq On-level | With an equation
+%% sketch
 Let $g(x) = -x^2 + 2x + 8$.
 (a) [3] Solve $g(x) = 5$, and explain the result on the graph.
 ~plan Set the function equal to $5$, make one side $0$, and link the answers to the graph.
@@ -779,6 +784,7 @@ The height of a frog is $h(t) = -5t^2 + 6t$ meters after $t$ seconds.
 = $1.8$ m
 ?? abs(-5*.36+3.6-1.8)<1e-9
 @@frq On-level | Build the model
+%% sketch
 A drone takes off from a roof $6$ m high. Its path is a parabola. After $5$ seconds it reaches its greatest height, $31$ m.
 (a) [3] Write its height, $h(t)$, in vertex form.
 ~plan The top of the path is given, so vertex form leaves one number to find from the start.

@@ -24,6 +24,7 @@ A parabola has the vertex $(-1, 8)$ and passes through $(2, -10)$. What is $a$ i
 ~check From the vertex, $3$ steps across change the height by $-2 \times 9 = -18$, from $8$ to $-10$.
 ?? -2*(2+1)**2+8==-10
 @@mcq 3 | Conclusion
+%% sketch
 A parabola has the axis of symmetry $x = 3$, and one of its zeros is $-4$. Which equation could it have?
 * $y = 2(x + 4)(x - 10)$ :: $-4$ and $10$ are both $7$ units from $3$.
 - $y = 2(x + 4)(x - 3)$ :: Find the number halfway between the zeros. ::: Used the axis as the second zero.
@@ -75,6 +76,7 @@ For which function is $f(x) > 0$ exactly when $x < -1$ or $x > 5$?
 ~check $f(0) = -5$ is negative and $f(6) = 7$ is positive.
 ?? (0+1)*(0-5)==-5 and (6+1)*(6-5)==7
 @@mcq 7 | Conclusion
+%% sketch
 A ball is thrown up, and its height $h(t)$ after $t$ seconds is quadratic. If $h(1) = h(4)$, when is the ball at its highest?
 * After $2.5$ seconds :: This is halfway between $1$ and $4$.
 - After $4$ seconds :: The ball passes this height twice. ::: Chose the later of the two times, when the ball is already coming down.

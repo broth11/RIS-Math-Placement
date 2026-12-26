@@ -176,6 +176,7 @@ Tank A holds $50$ L and fills at $4$ L per minute. Tank B holds $110$ L and drai
 Find intercepts and graph a line written as $Ax + By = C$.
 @@shared std-form
 @@frq Advanced | Triangle under a line
+%% sketch
 The line $3x + 4y = 24$ and the two axes make a triangle.
 (a) [2] Find the intercepts.
 ~plan An intercept is where the line meets an axis, so the other coordinate is $0$.

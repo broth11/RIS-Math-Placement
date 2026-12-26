@@ -123,6 +123,7 @@ If $a$ is positive, $b$ is negative and $|b| > a$, then $a + b$ is
 ~check Another example, $1 + (-9) = -8$, agrees.
 ?? 2+(-5)<0
 @@frq Basic | Two sums
+%% estimate
 (a) [2] $-\dfrac{5}{6} + \dfrac{1}{4}$
 ~plan Twelfths hold both sixths and quarters.
 >> $-\dfrac{10}{12} + \dfrac{3}{12}$ || Write both fractions with denominator $12$. || M1
@@ -254,6 +255,7 @@ A tin holds $2\dfrac14$ liters of paint. $\dfrac{5}{8}$ liter is used on a door 
 = No
 ?? 1.125<1.2
 @@frq Advanced | Points on a line
+%% sketch
 Point $A$ is at $-2\dfrac13$ on a number line. Point $B$ is at $1\dfrac56$.
 
 (a) [2] Find the distance $AB$.
@@ -289,6 +291,7 @@ What is $-\dfrac34 \times \dfrac{8}{9}$?
 ~check Three quarters of $\dfrac89$ is six ninths.
 ?? -R(3,4)*R(8,9)==-R(2,3)
 @@mcq Quotient
+%% estimate
 What is $-4.8 \div (-0.6)$?
 * $8$ :: Both numbers are negative, and $48 \div 6 = 8$.
 - $-8$ :: Matching signs give a positive quotient. ::: Kept a negative sign.
@@ -311,6 +314,7 @@ Which is equal to $\dfrac25 \div \left(-\dfrac{3}{7}\right)$?
 ~check Both give $-\dfrac{14}{15}$.
 ?? R(2,5)/(-R(3,7))==R(2,5)*(-R(7,3))
 @@frq Basic | Products
+%% estimate
 (a) [2] $-2\dfrac12 \times 1\dfrac15$
 ~plan Change the mixed numbers to improper fractions before multiplying.
 >> $-\dfrac52 \times \dfrac65$ || Write each as an improper fraction. || M1

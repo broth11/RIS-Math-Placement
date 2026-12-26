@@ -41,6 +41,7 @@ The sides of a triangle are $x$ cm, $(2x - 1)$ cm and $(x + 5)$ cm. The perimete
 = $17$ cm
 ?? max(9,2*9-1,9+5)==17
 @@frq 3 | On-level | Two data plans
+%% unknown
 Plan A costs $199$ baht plus $2$ baht for each GB of data. Plan B costs $99$ baht plus $12$ baht for each GB.
 (a) [3] For how many GB do the two plans cost the same?
 ~plan Each plan's cost is a fixed fee plus a price per GB. Set the two costs equal.
@@ -111,6 +112,7 @@ A quadrilateral has angles $x^\circ$, $2x^\circ$, $(x + 20)^\circ$ and $100^\cir
 = $n = \dfrac{S}{180} + 2$; $9$ sides
 ?? 180*(9-2)==1260
 @@frq 3,1 | Multistage | Two bike shops
+%% unknown
 Shop A rents a bike for $150$ baht plus $40$ baht an hour. Shop B has no fixed fee and charges $60$ baht an hour.
 (a) [3] After how many hours do the two shops cost the same?
 ~plan Write each shop's charge in terms of the hours, then find when they match.

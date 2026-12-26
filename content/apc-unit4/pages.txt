@@ -1,6 +1,7 @@
 @@page 1 | Laws of sines and cosines | P.1 | | Triangles without a right angle | C
 Find sides, angles and areas of any triangle, including the case with two possible triangles.
 @@mcq Key idea
+%% sketch
 Two sides of a triangle are $5$ and $8$, and the angle between them is $60^\circ$. What is the third side?
 * $7$ :: $c^2 = 25 + 64 - 40 = 49$.
 - $\sqrt{89}$ :: The cosine term must be subtracted. ::: Used the right triangle relation.
@@ -12,6 +13,7 @@ Two sides of a triangle are $5$ and $8$, and the angle between them is $60^\circ
 ~check The answer lies between $8 - 5$ and $8 + 5$.
 ?? sqrt(25+64-2*5*8*cos(pi/3))==7
 @@mcq Common mistake
+%% sketch
 In triangle $ABC$, $A = 30^\circ$, $B = 45^\circ$ and the side opposite $A$ is $6$. What is the side opposite $B$?
 * $6\sqrt2$ :: $\dfrac{6\sin 45^\circ}{\sin 30^\circ}$.
 - $3\sqrt2$ :: The sine of $30^\circ$ goes underneath. ::: Multiplied by both sines.
@@ -23,6 +25,7 @@ In triangle $ABC$, $A = 30^\circ$, $B = 45^\circ$ and the side opposite $A$ is $
 ~check The larger angle faces the longer side.
 ?? simplify(6*sin(pi/4)/sin(pi/6)-6*sqrt(2))==0
 @@mcq First step
+%% sketch
 The three sides of a triangle are $7$, $8$ and $9$. What should you do first to find the largest angle?
 * Use the cosine relation with $9$ opposite the angle :: No angle is known yet.
 - Use the sine relation :: It needs one angle and its opposite side. ::: Had no angle to start from.
@@ -45,6 +48,7 @@ In triangle $ABC$, $A = 30^\circ$, $a = 5$ and $b = 8$. How many triangles fit?
 ~check Adding $30^\circ$ to $127^\circ$ stays under $180^\circ$.
 ?? Rational(8,2)/5==Rational(4,5) and 30+127<180
 @@mcq Exam style
+%% sketch
 What is the area of a triangle with sides $10$ and $12$ and an included angle of $150^\circ$?
 * $30$ :: $\dfrac12(10)(12)\sin 150^\circ$.
 - $60$ :: That forgets the sine. ::: Left out the angle.
@@ -179,6 +183,7 @@ What is $2\langle 3, -1\rangle + \langle -5, 4\rangle$?
 ~check The first components give $6 - 5$ and the second $-2 + 4$.
 ?? (2*3-5, 2*(-1)+4)==(1,2)
 @@mcq First step
+%% sketch
 A vector has magnitude $10$ and direction $150^\circ$. What are its components?
 * $\langle -5\sqrt3, 5\rangle$ :: $10\cos 150^\circ$ and $10\sin 150^\circ$.
 - $\langle 5\sqrt3, 5\rangle$ :: The horizontal part points left. ::: Lost the sign of cosine.
@@ -252,6 +257,7 @@ Two ropes pull a post: $12$ N due east and $9$ N due north.
 = $36.9^\circ$
 ?? abs(N(atan(Rational(9,12))*180/pi)-36.9)<0.05
 @@frq On-level | A crosswind
+%% sketch
 A small plane heads due north at $250$ km/h through air that moves due east at $60$ km/h.
 (a) [2] Find the plane's speed over the ground.
 ~plan Add the two velocity vectors.
@@ -278,6 +284,7 @@ A small plane heads due north at $250$ km/h through air that moves due east at $
 = $13.9^\circ$ W of N
 ?? abs(N(asin(Rational(60,250))*180/pi)-13.9)<0.05
 @@frq Advanced | Three forces
+%% sketch
 Forces of $15$ N at $30^\circ$, $10$ N at $150^\circ$ and $8$ N at $270^\circ$ act on a point, with angles measured anticlockwise from the positive $x$-axis.
 (a) [3] Find the components of the resultant.
 ~plan Resolve each force, then add.

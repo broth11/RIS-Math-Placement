@@ -991,6 +991,7 @@ window.UNITS.e2={
      "level": "On-level",
      "title": "Reflect then slide",
      "stem": "$R(-2, 4)$ is reflected in the $y$-axis and then translated $3$ units down.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -1207,6 +1208,7 @@ window.UNITS.e2={
      "type": "mcq",
      "kind": "First step",
      "stem": "Rotate $(4, 1)$ by $90^\\circ$ counterclockwise about the origin.",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$(-1, 4)$",
@@ -1453,6 +1455,7 @@ window.UNITS.e2={
      "level": "Advanced",
      "title": "Two ways",
      "stem": "",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -2836,6 +2839,7 @@ window.UNITS.e2={
    "type": "mcq",
    "kind": "Turn a point",
    "stem": "The point $(2, 5)$ is rotated $90^\\circ$ counterclockwise about the origin. The image is",
+   "hint": "sketch",
    "opts": [
     {
      "t": "$(-5, 2)$",
@@ -4070,6 +4074,7 @@ window.UNITS.e2={
    "type": "mcq",
    "kind": "Name the turn",
    "stem": "A rotation about the origin takes $(3, 4)$ to $(4, -3)$. The rotation is",
+   "hint": "sketch",
    "opts": [
     {
      "t": "$90^\\circ$ counterclockwise",
@@ -4990,6 +4995,7 @@ window.UNITS.e2={
    "level": "Multistage",
    "title": "A garden plan",
    "stem": "On a plan, a garden is a right triangle with sides $3$ cm, $4$ cm and $5$ cm. In the real garden, the shortest side is $12$ m.\n\n[[geo auto 320 190 | poly 0,0 4,0 0,3 | rt 0,0 4,0 0,3 | side 4,0 0,0 4 cm | side 0,0 0,3 3 cm | side 0,3 4,0 5 cm | name 2,-1.6 plan | poly 7,0 15,0 7,6 | rt 7,0 15,0 7,6 | side 7,0 7,6 12 m | name 11,-1.6 garden]]",
+   "hint": "units",
    "parts": [
     {
      "label": "a",

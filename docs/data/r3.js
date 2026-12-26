@@ -2585,6 +2585,7 @@ window.UNITS.r3={
      "level": "On-level",
      "title": "Ages and coins",
      "stem": "",
+     "hint": "unknown",
      "parts": [
       {
        "label": "a",
@@ -4726,6 +4727,7 @@ window.UNITS.r3={
    "level": "On-level",
    "title": "Theater seats",
    "stem": "A theater has $420$ seats. A seat at the front costs $250$ baht and a seat at the back costs $150$ baht. A full theater earns $77\\,000$ baht.",
+   "hint": "unknown",
    "parts": [
     {
      "label": "a",
@@ -5154,6 +5156,7 @@ window.UNITS.r3={
    "level": "Multistage",
    "title": "A triangle of solutions",
    "stem": "A region is given by $x \\ge -2$, $y \\ge x - 1$ and $x + 2y \\le 10$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -6575,6 +6578,7 @@ window.UNITS.r3={
    "level": "Multistage",
    "title": "A region with three sides",
    "stem": "A region is given by $y \\ge -1$, $2x - y \\ge -5$ and $x + y \\le 2$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",

@@ -1514,6 +1514,7 @@ window.UNITS.f8={
      "level": "Advanced",
      "title": "Write the equation",
      "stem": "",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -2789,6 +2790,7 @@ window.UNITS.f8={
    "level": "On-level",
    "title": "From the focus",
    "stem": "",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -3404,6 +3406,7 @@ window.UNITS.f8={
    "type": "mcq",
    "kind": "From the focus",
    "stem": "A parabola has its vertex at the origin and focus $(0, -2)$. Its equation is",
+   "hint": "sketch",
    "opts": [
     {
      "t": "$y = -\\dfrac12 x^2$",
@@ -3768,6 +3771,7 @@ window.UNITS.f8={
    "level": "On-level",
    "title": "Level with the focus",
    "stem": "A parabola has equation $y = \\dfrac{1}{16}x^2$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",

@@ -47,6 +47,7 @@ Which must be true for $p(x) = -x^4 + 3x^2$?
 ~check One value of the cubic, $p(3) = -54$, has the expected sign.
 ?? -81+27==-54
 @@mcq 5 | Common mistake
+%% sketch
 A polynomial with real coefficients touches the $x$-axis at $x = -1$ and crosses it at $x = 4$. What is its least possible degree?
 * $3$ :: A touch needs multiplicity $2$ and a crossing needs $1$.
 - $2$ :: A touch counts twice. ::: Counted each zero once.
@@ -349,6 +350,7 @@ $p(x) = -(x + 2)^3(x - 5)^2$.
 = Crosses at $-2$, touches at $5$
 ?? (-(-2+2)**3*(-2-5)**2)==0
 @@frq 9 | On-level | A fish population
+%% units
 The population of fish in a lake, in hundreds, after $t$ years is modeled by $N(t) = \dfrac{60t + 20}{t + 4}$, where $t \ge 0$.
 (a) [2] Find the horizontal asymptote of $N$.
 ~plan The degrees are equal, so use the leading coefficients.
@@ -550,6 +552,7 @@ Use a graphing calculator where needed. $f(x) = -x^3 + 6x^2$ for $0 \le x \le 6$
 = Up on $(0, 2)$, down on $(2, 6)$
 ?? diff(-x**3+6*x**2,x,2).subs(x,1)>0 and diff(-x**3+6*x**2,x,2).subs(x,3)<0
 @@frq 5,6,8 | Multistage | A cubic from its zeros
+%% sketch
 $p(x) = (x + 1)(x - 2)(x - 4)$.
 (a) [2] Write $p(x)$ in standard form.
 ~plan Multiply two factors first.

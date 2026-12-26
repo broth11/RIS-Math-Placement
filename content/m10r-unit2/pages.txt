@@ -648,6 +648,7 @@ $g(x) = 2\sqrt[3]{x - 1}$
 = Domain and range all real numbers
 ?? 2*root(1,3)==2
 @@frq Advanced | Reflect and shift
+%% sketch
 $h(x) = -\sqrt{4 - x} + 1$
 (a) [3] Find the domain, range and starting point.
 ~plan The $x$ inside has a minus sign, so expect the graph to run to the left. The minus in front flips it downwards.
@@ -1168,6 +1169,7 @@ Let $f(x) = \sqrt{x - 5}$ for $x \ge 5$.
 = $y \ge 0$ and $y \ge 5$
 ?? sqrt(5-5)==0
 @@frq Advanced | Restrict the domain
+%% sketch
 $g(x) = (x - 2)^2 + 1$
 (a) [2] Explain why $g$ has no inverse function on all real numbers, and give a restriction.
 ~plan A parabola gives the same height on both sides of its vertex. Keep only one side.

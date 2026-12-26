@@ -13,6 +13,7 @@ What is the solution of $0.4x = 1.2$?
 ~check Four tenths of $3$ is $1.2$.
 ?? R(12,10)/R(4,10)==3
 @@frq Advanced | A number puzzle
+%% unknown
 (a) [3] I think of a number, divide it by $3$, then subtract $7$. The result is $-2$. Write an equation and find the number.
 ~plan Turn the puzzle into an equation in the order it is told, then undo the steps from the end.
 >> $\dfrac{n}{3} - 7 = -2$ || Let $n$ be the number, and write each step of the puzzle. || M1

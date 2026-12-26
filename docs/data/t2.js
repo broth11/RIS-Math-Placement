@@ -2905,6 +2905,7 @@ window.UNITS.t2={
      "level": "Advanced",
      "title": "Reflect and shift",
      "stem": "$h(x) = -\\sqrt{4 - x} + 1$",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -5203,6 +5204,7 @@ window.UNITS.t2={
      "level": "Advanced",
      "title": "Restrict the domain",
      "stem": "$g(x) = (x - 2)^2 + 1$",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",

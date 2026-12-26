@@ -574,7 +574,6 @@ A student solves $\dfrac{x}{x - 1} = \dfrac{1}{x - 1}$ and writes $x = 1$. What 
 ~check Multiplying by $x - 1$ forced $x = 1$, the single value that is barred.
 ?? 1-1==0
 @@frq Basic | Cross multiply
-%% test
 (a) [3] Solve $\dfrac{x}{x - 1} = \dfrac{12}{x + 5}$.
 ~plan Cross multiply, solve the quadratic and check the denominators.
 >> $x(x + 5) = 12(x - 1)$ || Cross multiply. || M1
@@ -597,6 +596,7 @@ A student solves $\dfrac{x}{x - 1} = \dfrac{1}{x - 1}$ and writes $x = 1$. What 
 = $12$
 ?? R(3,12)+R(1,4)==R(12-6,12)
 @@frq Advanced | Working together
+%% unknown
 One pipe fills a tank in $9$ hours and a second pipe fills it in $18$ hours.
 (a) [3] How long does it take with both pipes open?
 ~plan Add the fractions of the tank that each pipe fills in an hour. Let $t$ be the joint time in hours.

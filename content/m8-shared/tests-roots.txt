@@ -102,6 +102,7 @@ A right triangle has a hypotenuse of $25$ cm and one leg of $7$ cm. The other le
 ?? 25**2-7**2==24**2
 @@bank a-pyth-f
 @@frq On-level | Is it a right triangle
+%% sketch
 A triangle has sides $8$ cm, $15$ cm and $17$ cm.
 (a) [2] Show that it is a right triangle.
 ~plan Test whether the two shorter squares add up to the longest one.

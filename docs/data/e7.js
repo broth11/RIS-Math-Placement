@@ -1465,6 +1465,7 @@ window.UNITS.e7={
      "type": "mcq",
      "kind": "Common mistake",
      "stem": "To find the distance between $(1, 2)$ and $(4, 6)$, a student writes $3 + 4 = 7$. What is wrong?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "Use $3 \\times 4$",
@@ -2631,6 +2632,7 @@ window.UNITS.e7={
    "level": "On-level",
    "title": "Is it a right triangle",
    "stem": "A triangle has sides $8$ cm, $15$ cm and $17$ cm.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",

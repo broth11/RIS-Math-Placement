@@ -140,6 +140,7 @@ Which pair of angles is complementary?
 ~check Each is less than a right angle, as a complement must be.
 ?? 28+62==90
 @@frq Basic | Name and find
+%% unknown
 (a) [1] Are $71^\circ$ and $109^\circ$ complementary, supplementary or neither?
 ~plan Add them.
 >> $71 + 109 = 180$, so supplementary || Name the pair from the sum. || A1
@@ -156,6 +157,7 @@ Which pair of angles is complementary?
 = $75^\circ$
 ?? 15+75==90
 @@frq On-level | A ratio of angles
+%% unknown
 Two complementary angles are in the ratio $2 : 3$.
 
 (a) [3] Find both angles.
@@ -175,6 +177,7 @@ Two complementary angles are in the ratio $2 : 3$.
 = $144^\circ$
 ?? 180-36==144
 @@frq Advanced | Two conditions
+%% unknown
 The supplement of an angle is $30^\circ$ more than twice the angle.
 
 (a) [3] Find the angle.
@@ -272,6 +275,7 @@ A triangle has angles $a^\circ$, $(a + 20)^\circ$ and $(a + 40)^\circ$.
 = Acute scalene
 ?? 80<90
 @@frq Advanced | Two possible triangles
+%% sketch
 An isosceles triangle has one angle of $50^\circ$.
 
 (a) [3] Find all the possible sets of angles.
@@ -316,6 +320,7 @@ Which quadrilateral has four right angles and four equal sides?
 ~check A square is also a rectangle and a rhombus.
 ?? 4*90==360
 @@mcq Parallelogram
+%% sketch
 A parallelogram has one angle of $65^\circ$. What is the size of a neighbouring angle?
 * $115^\circ$ :: Neighbouring angles of a parallelogram add to $180^\circ$.
 - $65^\circ$ :: Opposite angles are equal, neighbours are not. ::: Used the opposite angle.
@@ -400,6 +405,7 @@ On a map, $1$ cm stands for $5$ km. Two places are $7$ cm apart on the map. How 
 ~check Halfway, $3.5$ cm stands for $17.5$ km.
 ?? 7*5==35
 @@mcq Model
+%% units
 A model has scale $1 : 50$ and is $12$ cm long. How long is the real object?
 * $6$ m :: $12 \times 50 = 600$ cm.
 - $600$ m :: Change centimeters to meters. ::: Kept the number and changed the unit.
@@ -461,6 +467,7 @@ Two towns that are $18$ km apart are $6$ cm apart on a map.
 = $3.5$ cm
 ?? 10.5/3==3.5
 @@frq Advanced | A garden drawing
+%% units
 A rectangular garden is drawn $8$ cm by $5$ cm using $1$ cm to $1.5$ m.
 
 (a) [3] Fencing costs $\$7$ per meter. Find the cost of fencing the whole garden.

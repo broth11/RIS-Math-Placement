@@ -148,6 +148,7 @@ A small van can carry up to $500$ kg. It already holds a $45$ kg trolley, and bo
 = $7$
 ?? 17-10==7
 @@frq 3,4 | Multistage | Rent or buy
+%% unknown
 A skate rental costs $\$6$ each visit. Buying skates costs $\$84$ and then $\$2$ each visit.
 
 (a) [3] For how many visits is buying cheaper than renting?

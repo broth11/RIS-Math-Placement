@@ -46,6 +46,7 @@ Three angles of a quadrilateral are $110^\circ$, $70^\circ$ and $110^\circ$. Wha
 ~check The angles come in two equal pairs.
 ?? 360-110-70-110==70
 @@mcq 5 | Scale
+%% units
 A model car has scale $1 : 24$ and is $18$ cm long. How long is the real car?
 * $4.32$ m :: $18 \times 24 = 432$ cm.
 - $0.75$ cm :: The real car is bigger. ::: Divided by $24$.

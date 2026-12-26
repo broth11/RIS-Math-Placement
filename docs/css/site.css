@@ -199,6 +199,7 @@ details>div{padding:2px 0 4px}
 .q .fg{margin:0 auto;max-width:min(100%,calc(var(--w,420px)*1.25))}
 .hint{margin:1.1em 0}.hint span{display:inline-flex;align-items:center;gap:9px;padding:7px 14px 7px 11px;border-radius:10px;background:var(--accent-soft);color:var(--accent);font:600 15px/1.4 var(--ui)}
 .hint svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.hint .lt{stroke-width:1.2;opacity:.55}.hint .on{fill:currentColor;stroke-width:1}
+.hint.top{flex:none;margin:0}
 .xfig{margin-top:1.4em;padding-top:.9em;border-top:1px solid var(--line)}
 .xfig .for{font:700 13px/1.4 var(--ui);color:var(--muted);margin:0}.xfig.on .for{color:var(--accent)}
 .infig{display:none}
@@ -280,6 +281,7 @@ details>div{padding:2px 0 4px}
  .stops{order:9;flex:1 0 100%}
 }
 @media(max-width:600px){
+ .hint.top{margin-inline:auto}.hint.top span{font-size:13px;gap:6px;padding:6px 10px 6px 8px}.hint.top svg{width:17px;height:17px}.hint.top~.sp{display:none}
  .draft{display:none}
  .prac,.pane.prac{height:auto;min-height:100dvh;overflow:visible}
  .shell{height:auto;min-height:100dvh}

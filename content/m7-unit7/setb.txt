@@ -74,6 +74,7 @@ A straight angle is split into two parts, and one is $46^\circ$ more than the ot
 = $23^\circ$
 ?? 90-67==23
 @@frq 2 | On-level | Three times as large
+%% unknown
 The supplement of an angle is $3$ times its complement.
 
 (a) [3] Find the angle.
@@ -114,6 +115,7 @@ The two base angles of this triangle are equal.
 = $73^\circ$, acute
 ?? 2*34+5==73
 @@frq 4 | On-level | A parallelogram
+%% sketch
 Two neighbouring angles of a parallelogram are $k^\circ$ and $(k + 40)^\circ$.
 
 (a) [2] Find $k$.
@@ -181,6 +183,7 @@ Two lines cross. A pair of vertical angles is $(2x + 10)^\circ$ and $(3x - 15)^\
 = $y = 90$
 ?? 360-120-60-90==90
 @@frq 3,5 | Multistage | A map triangle
+%% units
 Three towns form a triangle on a map with a scale of $1 : 25\,000$. Two of the angles are $45^\circ$ and $75^\circ$, and one side is $4$ cm long.
 
 (a) [1] Find the third angle.

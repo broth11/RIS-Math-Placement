@@ -62,6 +62,7 @@ A show sold $120$ tickets. Adult tickets cost $200$ baht and child tickets cost 
 Add or subtract the equations to remove one variable.
 @@shared sys-elim
 @@frq Advanced | Fruit prices
+%% unknown
 Three mangoes and two papayas cost $165$ baht. Five mangoes and four papayas cost $295$ baht.
 (a) [2] Write the system.
 ~plan Each purchase gives one equation, with the two prices as the unknowns.

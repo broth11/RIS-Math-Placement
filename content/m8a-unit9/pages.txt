@@ -12,6 +12,7 @@ The real solutions of $x^2 - 4 = 0$ are shown on the graph of $y = x^2 - 4$ as
 ~rule Zeros of a function | the zeros of $x^2 - 4$ are $-2$ and $2$
 ~check Either crossing works when substituted, since each square is $4$ and $4 - 4 = 0$.
 @@mcq Key idea
+%% sketch
 A parabola opens upward with vertex $(1, 2)$. How many real solutions does $y = 0$ have?
 * none :: The whole graph is above the $x$-axis.
 - one :: That needs the vertex on the axis. ::: One solution needs the vertex exactly on the axis, but it is $2$ units above.

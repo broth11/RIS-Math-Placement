@@ -545,6 +545,7 @@ $4$ coffees and $1$ cake cost $310$ baht. $2$ coffees and $3$ cakes cost $330$ b
 = A coffee is $60$ baht and a cake is $70$ baht.
 ?? solve([4*x+y-310,2*x+3*y-330],[x,y])=={x:60,y:70}
 @@frq On-level | Ages and coins
+%% unknown
 (a) [4] Som is $4$ years older than twice Tan's age. In $5$ years the sum of their ages will be $44$. Find their ages now.
 ~plan Write "older than twice" and "in $5$ years" as two equations about today's ages.
 >> $s = 2t + 4$ || Let $s$ and $t$ be the ages of Som and Tan now. || A1

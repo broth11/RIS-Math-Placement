@@ -40,6 +40,7 @@ $\begin{array}{c|ccccc} x & 0 & 2 & 4 & 6 & 8 \\ \hline f(x) & 5 & 9 & 12 & 14 &
 ~rule Concavity
 ~check The rate over each step is half the change: $2, 1.5, 1, 0.5$, which is falling.
 @@mcq Conclusion
+%% sketch
 Water flows at a constant rate into a vase that is narrow at the bottom and gets wider toward the top. Let $h(t)$ be the height of the water at time $t$. Which describes the graph of $h$?
 * Increasing and concave down :: The level rises, more slowly as the vase widens.
 - Increasing and concave up :: That needs a vase that gets narrower. ::: Thought that a wider vase makes the water climb faster.
@@ -514,6 +515,7 @@ At a point of inflection of a polynomial, which is true?
 ~rule Point of inflection
 ~check At $(0, 0)$ on $y = x^3 - 3x$ the slope is $-3$, not $0$.
 @@mcq Common mistake
+%% sketch
 A polynomial $p$ has zeros at $x = -2$ and $x = 5$, and it is not $0$ between them. What must be true on $(-2, 5)$?
 * $p$ has at least one local maximum or minimum :: It leaves the axis and has to come back.
 - $p$ has a zero :: The question says it has none there. ::: Looked for a zero between zeros.
@@ -928,6 +930,7 @@ $g(x) = x^3 - 3x^2 - 4x + 12$.
 = $[-2, 2] \cup [3, \infty)$
 ?? 2.5**3-3*6.25-10+12<0 and 64-48-16+12==12
 @@frq Advanced | When is there a profit?
+%% units
 A company sells $x$ hundred items, where $x \ge 0$. Its profit, in thousands of dollars, is $P(x) = -x^3 + 9x^2 - 6x - 16$.
 (a) [3] Show that $x = 2$ is a zero of $P$, and factor $P(x)$ completely.
 ~plan Test the given value, then divide out the matching factor.
@@ -2413,6 +2416,7 @@ Equal squares of side $x$ cm are cut from the corners of a square card of side $
 = The card is thin enough to ignore
 ?? 30>0
 @@frq Advanced | A piecewise story
+%% sketch
 A pool holds $200$ liters. A hose adds $15$ liters per minute for $20$ minutes, then is turned off for $10$ minutes, and then the pool is drained at $25$ liters per minute until it is empty. Let $V(t)$ be the volume in liters after $t$ minutes.
 (a) [3] Write a piecewise model for $V(t)$.
 ~plan One rule for each stage, each starting from where the last one ended.

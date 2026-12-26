@@ -107,6 +107,7 @@ The residuals of a linear fit are positive, then negative, then positive again a
 ~rule Residual | signs in a run
 ~check A well chosen model leaves residuals with no clear shape.
 @@frq 1 | On-level | A curve on an interval
+%% sketch
 Let $h(x) = -x^2 + 4x + 5$ for $-2 \le x \le 5$.
 (a) [2] Find the intercepts with both axes.
 ~plan Put zero for one variable at a time.
@@ -480,6 +481,7 @@ The charge $y$ percent left in a battery after $x$ hours of use was recorded.
 = About $13.1$ hours; an extrapolation
 ?? near((20-98.37)/-5.993,13.1)
 @@frq 14 | On-level | Price and profit
+%% units
 A shop records its weekly profit $y$, in thousands of baht, at different prices $x$, in hundreds of baht.
 
 | $x$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$
@@ -618,6 +620,7 @@ The graph of $f(x) = |x - 2| - 3$ is shown. On which interval is $f$ increasing?
 ~check $f(3) = -2$ and $f(6) = 1$, so it is going up.
 ?? abs(3-2)-3==-2 and abs(6-2)-3==1
 @@mcq 12 | Key idea
+%% sketch
 What is the smallest $k$ for which $h(x) = x^2 - 6x + 1$, with $x \ge k$, has an inverse function?
 * $3$ :: The parabola turns at $x = 3$.
 - $-3$ :: Check the sign in the axis formula. ::: Lost a negative sign.

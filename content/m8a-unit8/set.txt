@@ -79,6 +79,7 @@ For $x = 1, 2, 3, 4$ the values of $y$ are $5, 10, 20, 40$. The best model is
 = Wider than $y = x^2$
 ?? R(1,2)*16==8
 @@frq 2 | On-level | From the focus
+%% sketch
 (a) [3] A parabola has its vertex at the origin and focus $(0, -5)$. Write its equation and say which way it opens.
 ~plan The focus is $(0, p)$, so $p$ is its height, which is negative here. Its sign also gives the direction.
 >> $p = -5$ || Read $p$ from the focus. || M1

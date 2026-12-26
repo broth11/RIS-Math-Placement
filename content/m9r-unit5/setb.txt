@@ -25,6 +25,7 @@ What is $\sqrt{50} - \sqrt{8}$ in simplest form?
 ~check By decimals, $7.07 - 2.83 = 4.24$, and $3 \times 1.414 = 4.24$.
 ?? simplify(sqrt(50)-sqrt(8)-3*sqrt(2))==0
 @@mcq 3 | Conclusion
+%% sketch
 A parabola opens downward and its vertex is $(2, 4)$. The function is $f$. How many solutions does $f(x) = -1$ have?
 * Two :: The line $y = -1$ is below the highest point, so it cuts both sides.
 - One :: Only the height of the vertex is reached once. ::: Mixed this up with $f(x) = 4$, where the line touches the top.
@@ -75,6 +76,7 @@ Completing the square gave $(x + 5)^2 = 18$. What was the equation at the start?
 ~check Go forward again: half of $10$ is $5$, and $x^2 + 10x = -7$ becomes $(x + 5)^2 = -7 + 25 = 18$.
 ?? expand((x+5)**2-18)==x**2+10*x+7
 @@mcq 7 | Conclusion
+%% sketch
 Which graph does **not** meet the $x$-axis?
 * $y = x^2 + 4x + 5$ :: $16 - 20 = -4$ is negative.
 - $y = x^2 + 4x + 4$ :: Work out $b^2 - 4ac$. ::: The discriminant is $0$, so the graph touches the axis once.
@@ -125,6 +127,7 @@ Which graph does **not** meet the $x$-axis?
 = $x = \dfrac{2\sqrt{6}}{3}$
 ?? simplify(2*sqrt(6)/3*sqrt(6))==4
 @@frq 3 | On-level | From a description
+%% sketch
 The graph of a quadratic function $f$ crosses the $x$-axis at $-2$ and $4$. The greatest value of $f$ is $4.5$.
 (a) [3] Find the axis of symmetry and the vertex. Does the graph open upward or downward?
 ~plan There is no graph to read, but a parabola is symmetric, so the two zeros place everything else.

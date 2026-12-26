@@ -2413,6 +2413,7 @@ window.UNITS.a3={
      "level": "Advanced",
      "title": "An unknown overlap",
      "stem": "In a school, $70\\%$ of students take a language, $45\\%$ play a sport, and $12\\%$ do neither.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -3016,6 +3017,7 @@ window.UNITS.a3={
      "level": "Advanced",
      "title": "Two draws with a condition",
      "stem": "A pack holds $7$ working batteries and $3$ dead ones. Two are taken at random without replacement.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -3837,6 +3839,7 @@ window.UNITS.a3={
      "type": "mcq",
      "kind": "First step",
      "stem": "Machine X makes $60\\%$ of the parts and machine Y makes $40\\%$. Of these, $2\\%$ from X and $5\\%$ from Y are faulty. A part is faulty, and you want the probability that it came from Y. What do you find first?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$0.4 + 0.05$",
@@ -4116,6 +4119,7 @@ window.UNITS.a3={
      "level": "On-level",
      "title": "A screening test",
      "stem": "$2\\%$ of a population has a condition. A test is positive for $95\\%$ of people with it and for $8\\%$ of people without it.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -6403,6 +6407,7 @@ window.UNITS.a3={
      "type": "mcq",
      "kind": "Conclusion",
      "stem": "For a normal distribution, about $68\\%$ of the values are within $1$ standard deviation of the mean. The mean is $170$ cm and the standard deviation is $8$ cm. About what percentage are taller than $178$ cm?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$16\\%$",
@@ -6562,6 +6567,7 @@ window.UNITS.a3={
      "level": "On-level",
      "title": "Bottles",
      "stem": "A machine fills bottles with $X$ ml of juice, where $X$ is normal with mean $505$ and standard deviation $4$. A bottle is rejected if it has less than $498$ ml.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -6689,6 +6695,7 @@ window.UNITS.a3={
      "level": "Advanced",
      "title": "Normal, then binomial",
      "stem": "The time a student takes to travel to school is normal with mean $32$ minutes and standard deviation $5$ minutes. The student is late if it takes more than $40$ minutes.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -6827,6 +6834,7 @@ window.UNITS.a3={
      "type": "mcq",
      "kind": "First step",
      "stem": "$X$ is normal, and you want the value $k$ with $P(X > k) = 0.1$. Your calculator uses the area on the **left**. Which area do you enter?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$0.1$",
@@ -6952,6 +6960,7 @@ window.UNITS.a3={
      "type": "mcq",
      "kind": "Common mistake",
      "stem": "You want the middle $80\\%$ of a normal distribution. A student enters a left area of $0.8$ for the upper boundary. What should they enter?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$0.9$",
@@ -7081,6 +7090,7 @@ window.UNITS.a3={
      "level": "Basic",
      "title": "Find a boundary",
      "stem": "Test scores are normal with mean $64$ and standard deviation $9$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -7163,6 +7173,7 @@ window.UNITS.a3={
      "level": "On-level",
      "title": "The middle of the data",
      "stem": "The lengths of fish in a lake are normal with mean $28$ cm and standard deviation $3.5$ cm.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -7258,6 +7269,7 @@ window.UNITS.a3={
      "level": "Advanced",
      "title": "Unknown mean and standard deviation",
      "stem": "",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -8390,6 +8402,7 @@ window.UNITS.a3={
    "level": "On-level",
    "title": "Three circles into two",
    "stem": "In a group of $90$ people, $48$ have a cat, $39$ have a dog and $17$ have neither.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -8559,6 +8572,7 @@ window.UNITS.a3={
    "level": "On-level",
    "title": "Two alarms",
    "stem": "Two smoke alarms work independently. The first detects smoke with probability $0.9$ and the second with probability $0.85$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -8659,6 +8673,7 @@ window.UNITS.a3={
    "level": "On-level",
    "title": "Email filter",
    "stem": "Of all emails to an office, $35\\%$ are spam. The word \"prize\" is in $24\\%$ of spam and in $1\\%$ of other emails.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -9008,6 +9023,7 @@ window.UNITS.a3={
    "level": "On-level",
    "title": "Reaction times",
    "stem": "Reaction times are normal with mean $0.28$ s and standard deviation $0.04$ s.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -9102,6 +9118,7 @@ window.UNITS.a3={
    "level": "On-level",
    "title": "Set the limit",
    "stem": "The life of a phone battery is normal with standard deviation $1.6$ hours. $97\\%$ of batteries last at least $15$ hours.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -9586,6 +9603,7 @@ window.UNITS.a3={
    "level": "Multistage",
    "title": "Two suppliers",
    "stem": "A shop buys $65\\%$ of its light bulbs from supplier A and $35\\%$ from supplier B. Of the bulbs, $3\\%$ from A and $8\\%$ from B are faulty.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -9768,6 +9786,7 @@ window.UNITS.a3={
    "level": "Multistage",
    "title": "Sorting oranges",
    "stem": "The diameter of an orange is normal with mean $7.4$ cm and standard deviation $0.5$ cm. Oranges with a diameter under $6.6$ cm are \"small\".",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -10416,6 +10435,7 @@ window.UNITS.a3={
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "$X$ is normal with mean $60$ and standard deviation $5$. Which probability is the greatest?",
+   "hint": "sketch",
    "opts": [
     {
      "t": "$P(55 < X < 65)$",
@@ -10802,6 +10822,7 @@ window.UNITS.a3={
    "level": "On-level",
    "title": "Three pens",
    "stem": "A box has $12$ pens, and $4$ of them do not work. Three pens are taken at random, one after the other, without replacement.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -10893,6 +10914,7 @@ window.UNITS.a3={
    "level": "On-level",
    "title": "Two conditions, one overlap",
    "stem": "$P(A \\cap B) = 0.18$, $P(A \\mid B) = 0.3$ and $P(B \\mid A) = 0.4$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -10991,6 +11013,7 @@ window.UNITS.a3={
    "level": "On-level",
    "title": "Two students, one problem",
    "stem": "Amy and Ben try to solve a problem independently. Amy solves it with probability $0.6$. The probability that neither solves it is $0.1$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -11089,6 +11112,7 @@ window.UNITS.a3={
    "level": "On-level",
    "title": "Work back to a rate",
    "stem": "Machine X makes $40\\%$ of the screws in a factory, and machine Y makes the rest. $6\\%$ of the screws from X are bent. In the whole factory, $4.5\\%$ of the screws are bent.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -11427,6 +11451,7 @@ window.UNITS.a3={
    "level": "On-level",
    "title": "Bags of rice",
    "stem": "The mass of a bag of rice is normal with mean $5.02$ kg and standard deviation $0.03$ kg.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -11513,6 +11538,7 @@ window.UNITS.a3={
    "level": "On-level",
    "title": "Find the spread",
    "stem": "The scores on a test are normal with mean $54$. $8\\%$ of the scores are greater than $75$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -12094,6 +12120,7 @@ window.UNITS.a3={
    "level": "Multistage",
    "title": "Waiting at a clinic",
    "stem": "The time that a patient waits at a clinic is normal with mean $18$ minutes and standard deviation $6$ minutes. A wait of more than $25$ minutes is \"long\".",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",

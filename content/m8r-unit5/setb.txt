@@ -25,6 +25,7 @@ The graph shows two lines.
 = $(2, 2)$
 ?? R(1,2)*2+1==2 and -2+4==2
 @@frq 2 | On-level | Two numbers
+%% unknown
 One number is $3$ more than twice another. Their sum is $27$.
 (a) [4] Find the two numbers using a system.
 ~plan Name the two numbers, then write one equation for each sentence.
@@ -37,6 +38,7 @@ One number is $3$ more than twice another. Their sum is $27$.
 = $8$ and $19$
 ?? 8+19==27 and 2*8+3==19
 @@frq 3 | On-level | At a café
+%% unknown
 Three coffees and two cakes cost $255$ baht. Five coffees and two cakes cost $365$ baht.
 (a) [4] Find the price of one coffee and of one cake.
 ~plan Both orders have two cakes, so subtracting one order from the other removes the cakes.

@@ -1,4 +1,5 @@
 @@mcq 1 | First step
+%% sketch
 In triangle $PQR$, $P = 40^\circ$, $Q = 75^\circ$ and side $PQ = 12$. What should you find first to get side $QR$?
 * Angle $R$ :: It is the angle opposite the known side.
 - Side $PR$ :: That needs angle $R$ too. ::: Skipped a step.
@@ -75,6 +76,7 @@ A triangular sail has sides $6$ m, $9$ m and $11$ m.
 = $27.0$ m$^2$
 ?? abs(N(27*sin(acos(-Rational(1,27))))-26.98)<0.01
 @@frq 2 | On-level | A tow
+%% sketch
 Two tugboats pull a barge with forces $\langle 400, 150\rangle$ and $\langle 300, -250\rangle$, in newtons.
 (a) [3] Find the resultant and its magnitude.
 ~plan Add components, then use Pythagoras.

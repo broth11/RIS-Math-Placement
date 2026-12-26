@@ -238,6 +238,7 @@ A student says a reflection and a translation give the same kind of image. What 
 = $(1, -1)$, $(4, -1)$, $(4, -3)$
 ?? [(x,-y) for x,y in [(1,1),(4,1),(4,3)]]==[(1,-1),(4,-1),(4,-3)]
 @@frq On-level | Reflect then slide
+%% sketch
 $R(-2, 4)$ is reflected in the $y$-axis and then translated $3$ units down.
 (a) [3] Find the final image.
 ~plan Do the two moves in the order given. The slide starts where the reflection ends.
@@ -285,6 +286,7 @@ Rotating $(x, y)$ by $180^\circ$ about the origin gives
 ~rule Rotation rules | the $180^\circ$ turn
 ~check Turning $(3, 2)$ half way gives $(-3, -2)$, and turning again brings it home.
 @@mcq First step
+%% sketch
 Rotate $(4, 1)$ by $90^\circ$ counterclockwise about the origin.
 * $(-1, 4)$ :: Use $(x, y) \to (-y, x)$.
 - $(1, -4)$ :: That is a clockwise turn. ::: Turned the other way round.
@@ -348,6 +350,7 @@ The point is $P(3, -2)$.
 = $(2, 3)$
 ?? (-(-2),3)==(2,3)
 @@frq Advanced | Two ways
+%% sketch
 (a) [3] Show that rotating $(2, 5)$ by $180^\circ$ gives the same point as reflecting it in the $x$-axis and then in the $y$-axis.
 ~plan Work out each route separately and show that they end at the same point.
 >> Half turn: $(-2, -5)$ || Change both signs. || M1

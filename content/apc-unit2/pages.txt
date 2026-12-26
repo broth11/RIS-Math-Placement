@@ -381,6 +381,7 @@ The graph of $f(x) = ab^x$ passes through $(0, 3)$ and $(1, 6)$.
 = Range $(0, \infty)$; the limit is $0$
 ?? limit(3*2**x,x,-oo)==0
 @@frq On-level | Two ends of a graph
+%% sketch
 $h(x) = -5\left(\dfrac14\right)^x$.
 (a) [2] Find $\displaystyle\lim_{x \to \infty} h(x)$ and $\displaystyle\lim_{x \to -\infty} h(x)$.
 ~plan Find what the power does at each end and then apply the sign.
@@ -554,6 +555,7 @@ $g(x) = 4 \cdot 3^x$.
 = Yes, $y = 0$
 ?? 4*3**(-20)<1e-8 and 3**(-22)<1e-8
 @@frq On-level | Change the time unit
+%% units
 A culture of cells has size $N(t) = 300(8)^{t/6}$, where $t$ is in hours.
 (a) [2] Write $N(t)$ in the form $300 \cdot b^t$ with $b$ exact.
 ~plan Move the $\tfrac16$ inside the base.

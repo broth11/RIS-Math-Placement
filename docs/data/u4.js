@@ -311,6 +311,7 @@ window.UNITS.u4={
      "level": "On-level",
      "title": "A line on an interval",
      "stem": "Let $f(x) = 3x - 4$ for $-1 \\le x \\le 5$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -8295,6 +8296,7 @@ window.UNITS.u4={
    "level": "On-level",
    "title": "Solving in pieces",
    "stem": "$$f(x) = \\begin{cases} 2x + 9 & x < -2 \\\\ x^2 - 4 & -2 \\le x \\le 3 \\\\ \\sqrt{x + 1} + 3 & x > 3 \\end{cases}$$",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -10204,6 +10206,7 @@ window.UNITS.u4={
    "type": "mcq",
    "kind": "Key idea",
    "stem": "What is the smallest $k$ for which $h(x) = x^2 - 6x + 1$, with $x \\ge k$, has an inverse function?",
+   "hint": "sketch",
    "opts": [
     {
      "t": "$-8$",
@@ -10317,6 +10320,7 @@ window.UNITS.u4={
    "level": "On-level",
    "title": "A curve on an interval",
    "stem": "Let $h(x) = -x^2 + 4x + 5$ for $-2 \\le x \\le 5$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -11922,6 +11926,7 @@ window.UNITS.u4={
    "level": "On-level",
    "title": "Price and profit",
    "stem": "A shop records its weekly profit $y$, in thousands of baht, at different prices $x$, in hundreds of baht.\n\n| $x$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$\n| $y$ ¦ $7$ ¦ $12$ ¦ $15$ ¦ $14$ ¦ $11$",
+   "hint": "units",
    "parts": [
     {
      "label": "a",

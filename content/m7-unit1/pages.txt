@@ -285,6 +285,7 @@ The table shows the height of four places compared with sea level.
 = $-39$ m
 ?? -8-31==-39
 @@frq Advanced | A diver and a bird
+%% sketch
 A bird is $18$ m above sea level. A diver is $25$ m below the bird.
 
 (a) [2] Find the elevation of the diver.

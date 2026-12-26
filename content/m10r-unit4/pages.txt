@@ -138,6 +138,7 @@ Which ratio is $\tan\theta$?
 ~rule Tangent ratio
 ~check $\tan\theta$ can be bigger than $1$, when the opposite leg is the longer one. A ratio with the hypotenuse on the bottom never can.
 @@mcq Conclusion
+%% sketch
 In a right triangle $\sin\theta = \dfrac35$. What is $\cos\theta$?
 * $\dfrac45$ :: The third side is $4$.
 - $\dfrac34$ :: That is the tangent. ::: Found the third side correctly, then used opposite over adjacent, which is tangent.
@@ -195,6 +196,7 @@ A right triangle has legs $8$ and $15$. Angle $\theta$ is opposite the leg of le
 = $\dfrac{8}{17}$, $\dfrac{15}{17}$, $\dfrac{8}{15}$
 ?? sqrt(64+225)==17
 @@frq Advanced | From one ratio
+%% sketch
 $\theta$ is acute and $\cos\theta = \dfrac{2}{3}$.
 (a) [3] Find $\sin\theta$ and $\tan\theta$ exactly.
 ~plan One ratio fixes the shape of the triangle. Draw it with adjacent side $2$ and hypotenuse $3$, and find the missing side.
@@ -272,6 +274,7 @@ If $\theta$ is acute and $\tan\theta = \sqrt3$, then $\theta =$
 ~rule Tangent ratio | opposite $\sqrt3$, adjacent $1$
 ~check A tangent above $1$ needs an angle above $45^\circ$.
 @@frq Basic | Two triangles
+%% sketch
 (a) [2] A $45$-$45$-$90$ triangle has legs of length $6$. Find the hypotenuse in exact form.
 ~plan Both legs are equal, so the hypotenuse follows the isosceles right triangle pattern.
 >> Hypotenuse $=$ leg $\times \sqrt2$ || Use the pattern for this triangle. || M1
@@ -766,6 +769,7 @@ Why keep unrounded values until the end?
 ~check For example, $100 \times 1.4 = 140$, but $100 \times 1.41421 \approx 141$. Rounding early moved the answer.
 ~skip rule: this is about accuracy, not a formula
 @@mcq Key idea
+%% sketch
 The altitude from the right angle splits a right triangle into
 * two triangles similar to the original :: All have the same angles.
 - two congruent triangles :: Only when it is isosceles. ::: Congruent means the same size too, which happens only when the big triangle is isosceles.
@@ -888,6 +892,7 @@ A boat sails $12$ km on a bearing of $062^\circ$.
 = $5.63$ km north, $10.6$ km east
 ?? near(12*cos(rad(62)),5.63) and near(12*sin(rad(62)),10.6)
 @@frq On-level | Two legs
+%% sketch
 A ship sails $15$ km due north, then $20$ km due east.
 (a) [4] Find its distance and bearing from the start.
 ~plan North and then east make a right angle. The distance is the hypotenuse, and the angle at the start gives the bearing.
@@ -958,6 +963,7 @@ In a cuboid $a \times b \times c$, what is the diagonal of the base?
 ~rule Pythagorean theorem | the legs are $a$ and $b$
 ~check For a $3$ by $4$ base this gives $5$, and the height plays no part.
 @@mcq Conclusion
+%% sketch
 The space diagonal of a cube of side $s$ makes what angle with the base?
 * $35.3^\circ$ :: $\tan^{-1}\left(\tfrac{1}{\sqrt2}\right)$.
 - $45^\circ$ :: That is for a face diagonal. ::: $45^\circ$ is the angle of a face diagonal with the base, where both legs are $s$.

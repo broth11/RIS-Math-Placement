@@ -159,6 +159,7 @@ Four friends split a bill after a $\$6$ discount. Each pays $\$14.50$.
 = $\dfrac{3}{32}$
 ?? R(6,64)==R(3,32)
 @@frq 6 | On-level | Books on shelves
+%% unknown
 A shelf holds $12$ books fewer than twice the number on a second shelf. Together they hold $60$.
 
 (a) [3] Write and solve an equation for the number on the second shelf.

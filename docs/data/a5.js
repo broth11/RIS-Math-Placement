@@ -2416,6 +2416,7 @@ window.UNITS.a5={
      "type": "mcq",
      "kind": "Common mistake",
      "stem": "One pipe fills a tank in $4$ hours and another in $6$ hours. How long do they take together?",
+     "hint": "unknown",
      "opts": [
       {
        "t": "$2$ hours",

@@ -40,6 +40,7 @@ $f(x) = -(x + 2)(x - 1)^2$. What does the graph do at $x = 1$?
 ~check Neither neighbor of $1$ gives a positive value.
 ?? [(-(x+2)*(x-1)**2).subs(x,i) for i in (0,2)]==[-2,-4]
 @@mcq 13 | Definition
+%% sketch
 A quartic has turning points $(-2, 3)$, $(0, -1)$ and $(3, 8)$, and both ends go down. What is its greatest value?
 * $8$ :: The highest turning point is the global maximum, because the ends go down.
 - $3$ :: This is a local maximum, but $8$ is higher. ::: Took the first peak without comparing.
@@ -105,6 +106,7 @@ A quartic with real coefficients has exactly two different real zeros, and each 
 ~rule Conjugate roots | the coefficients are real
 ~check The sketched example has the other factor $x^2 + 1$, with zeros $i$ and $-i$.
 @@mcq 11 | Key idea
+%% sketch
 $f$ is a polynomial with the values $f(0) = 3$, $f(1) = -2$, $f(2) = -5$ and $f(3) = 4$. What is the least number of zeros between $0$ and $3$?
 * $2$ :: The sign changes between $0$ and $1$ and again between $2$ and $3$.
 - $1$ :: Look for every change of sign in the list. ::: Stopped after the first sign change.

@@ -114,6 +114,7 @@ What is $15\%$ of $60$?
 ~check $10\%$ is $6$ and $5\%$ is $3$.
 ?? R(15,100)*60==9
 @@mcq Find the whole
+%% estimate
 $24$ is $30\%$ of what number?
 * $80$ :: $24 \times \dfrac{100}{30}$.
 - $7.2$ :: That takes $30\%$ of $24$. ::: Found a part, not the whole.
@@ -125,6 +126,7 @@ $24$ is $30\%$ of what number?
 ~check Three tenths of $80$ makes $24$, the number we started with.
 ?? R(24,80)==R(30,100)
 @@frq Basic | Two percent questions
+%% estimate
 (a) [2] $45$ is what percent of $180$?
 ~plan The part is $45$ and the whole is $180$.
 >> $\dfrac{45}{180} = \dfrac{p}{100}$ || Write the proportion. || M1
@@ -142,6 +144,7 @@ $24$ is $30\%$ of what number?
 = $42$
 ?? R(12,10)*35==42
 @@frq On-level | A survey
+%% estimate
 In a survey of $240$ people, $84$ chose swimming.
 
 (a) [2] What percent chose swimming?
@@ -161,6 +164,7 @@ In a survey of $240$ people, $84$ chose swimming.
 = $24$ people
 ?? 0.45*240-84==24
 @@frq Advanced | Working backward
+%% unknown
 After spending $35\%$ of her savings, Lin has $\$52$ left.
 
 (a) [3] Find her savings before she spent any money.
@@ -194,6 +198,7 @@ Which equation answers "what percent of $50$ is $12$?"
 ~check It gives $p = 0.24$, and $24\%$ of $50$ is $12$.
 ?? 12==0.24*50
 @@mcq Part
+%% estimate
 What is $7.5\%$ of $200$?
 * $15$ :: $0.075 \times 200$.
 - $150$ :: The percent is $0.075$, not $0.75$. ::: Slipped one place.
@@ -216,6 +221,7 @@ $18 = 0.6w$. What is $w$?
 ~check Putting $30$ back into the left side returns $18$.
 ?? abs(18/0.6-30)<1e-9
 @@frq Basic | Use the equation
+%% estimate
 (a) [2] What percent of $64$ is $16$?
 ~plan Put $p$ in front of the whole.
 >> $16 = 64p$ || Write the equation. || M1
@@ -385,6 +391,7 @@ A shop buys a lamp for $\$24$ and marks it up by $50\%$. What is the selling pri
 ~check $36$ is one and a half lots of $24$.
 ?? 24*1.5==36
 @@mcq Find the original
+%% unknown
 A sale price is $\$51$ after a $15\%$ discount. What was the original price?
 * $\$60$ :: $51 \div 0.85$.
 - $\$58.65$ :: Adding $15\%$ of the sale price uses the wrong base. ::: Added $15\%$ to $51$.
@@ -396,6 +403,7 @@ A sale price is $\$51$ after a $15\%$ discount. What was the original price?
 ~check Discounting the answer by $\$9$ brings it down to the sale price.
 ?? abs(51/0.85-60)<1e-9
 @@frq Basic | One discount, one markup
+%% estimate
 (a) [2] Find the sale price of a $\$64$ coat with a $25\%$ discount.
 ~plan The discount is a share of the price.
 >> $0.25 \times 64 = 16$ || Find the discount. || M1
@@ -475,6 +483,7 @@ A meal costs $\$22$ and the tip is $15\%$. How much is the tip?
 ~check $10\%$ is $2.20$ and $5\%$ is $1.10$.
 ?? abs(0.15*22-3.3)<1e-9
 @@mcq Reverse
+%% unknown
 The total with $5\%$ tax is $\$84$. What was the price before tax?
 * $\$80$ :: $84 \div 1.05$.
 - $\$79.80$ :: Taking $5\%$ off the total uses the wrong base. ::: Subtracted $5\%$ of $84$.
@@ -682,6 +691,7 @@ $\$300$ earns $\$27$ simple interest in $2$ years. What is the yearly rate?
 = $\$920$
 ?? 800+120==920
 @@frq On-level | A short loan
+%% units
 Sam borrows $\$1200$ at $6\%$ simple interest for $18$ months.
 
 (a) [3] How much interest does Sam pay?

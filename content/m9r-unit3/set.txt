@@ -151,6 +151,7 @@ Say how many solutions each system has, and if it is consistent.
 = Infinitely many, consistent
 ?? expand(-3*(x+5*y-4)-(-3*x-15*y+12))==0
 @@frq 5 | On-level | Theater seats
+%% unknown
 A theater has $420$ seats. A seat at the front costs $250$ baht and a seat at the back costs $150$ baht. A full theater earns $77\,000$ baht.
 (a) [2] Write a system of equations.
 ~plan One equation counts the seats and the other counts the money.
@@ -246,6 +247,7 @@ Gym A costs $500$ baht to join and $900$ baht a month. Gym B costs $1700$ baht t
 = $p = 900$ (or any higher price)
 ?? solve(900*x+500-900*x-1700,x)==[]
 @@frq 3,6,7 | Multistage | A triangle of solutions
+%% sketch
 A region is given by $x \ge -2$, $y \ge x - 1$ and $x + 2y \le 10$.
 (a) [2] Find where $x = -2$ meets each of the other two boundary lines.
 ~plan Each meeting point has $x = -2$, so only the two heights are needed.

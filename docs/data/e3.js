@@ -683,6 +683,7 @@ window.UNITS.e3={
      "level": "Advanced",
      "title": "A ratio",
      "stem": "",
+     "hint": "unknown",
      "parts": [
       {
        "label": "a",
@@ -2448,6 +2449,7 @@ window.UNITS.e3={
    "type": "mcq",
    "kind": "Exterior angle",
    "stem": "An exterior angle of a triangle measures $130^\\circ$. One of the two interior angles not next to it is $55^\\circ$. The other one is",
+   "hint": "sketch",
    "opts": [
     {
      "t": "$185^\\circ$",

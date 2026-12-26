@@ -297,6 +297,7 @@ function practice(qs, name, back, mode, end) {
   if (full) app.innerHTML = `<div class="prac"><header class="bar"><a class="btn" href="${back}">← <span>Back</span></a><span class="setname">${inline(name)}</span>${nav}${mode === 'test' ? '<span id="clock" role="timer"></span><button class="primary" id="finish">Finish</button>' : ''}${themeBtn()}</header><main class="work"></main></div>`;
   else {
     const pane = shell('prac');
+    if (SOLVING.includes(U.id)) $('.crumbs').insertAdjacentHTML('afterend', `<p class="hint top">${hintText(TEST)}</p>`);
     pane.innerHTML = `<div class="bar sub">${back ? `<a class="btn" href="${back[1]}">${back[0]}</a>` : ''}${nav}</div><div class="work"></div>`;
   }
   clearInterval(tick);
@@ -333,9 +334,12 @@ const HINTS = {
   unknown: ['Name the unknown', '<path d="M12.3 2.8H20A1.2 1.2 0 0 1 21.2 4v7.7L11.9 21a1.6 1.6 0 0 1-2.3 0L3 14.4a1.6 1.6 0 0 1 0-2.3z"/><circle cx="16.8" cy="7.2" r="1.3"/>'],
   units: ['Check the units', '<path d="M2 7.5h20v9H2zM6 7.5v4M10 7.5v5.5M14 7.5v4M18 7.5v5.5"/>'],
   estimate: ['Estimate first', '<path d="M3 9.5c3-4 6-4 9-1.5s6 2.5 9-1.5M3 17c3-4 6-4 9-1.5s6 2.5 9-1.5"/>'],
-  test: ['Test your answers', '<path d="M20 12a8 8 0 1 1-4-6.9M8.5 11.5l3.5 3.5 9-10"/>'],
 };
-const hintLabel = h => h ? `<p class="hint"><span><svg viewBox="0 0 24 24" aria-hidden="true">${HINTS[h][1]}</svg>${HINTS[h][0]}</span></p>` : '';
+const hintText = ([name, icon]) => `<span><svg viewBox="0 0 24 24" aria-hidden="true">${icon}</svg>${name}</span>`;
+const hintLabel = h => h ? `<p class="hint">${hintText(HINTS[h])}</p>` : '';
+// High school units where students solve equations or inequalities: one reminder in the top bar covers every question.
+const SOLVING = 'e1 e4 e5 f1 f2 f3 f4 f6 f7 f9 f10 f11 r1 r2 r3 r5 r6 u1 u2 u3 u4 a1 a2 a4 a5 a6 t1 t2 t3 p1 p2 p3'.split(' ');
+const TEST = ['Test your answers', '<path d="M20 12a8 8 0 1 1-4-6.9M8.5 11.5l3.5 3.5 9-10"/>'];
 function show(i) {
   S.i = i; S.fig = -1; S.keep = null;
   const q = S.qs[i], mc = q.type === 'mcq', mk = S.mode === 'mark', t = S.mode === 'test';

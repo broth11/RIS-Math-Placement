@@ -321,6 +321,7 @@ window.UNITS.g5={
      "level": "Advanced",
      "title": "Fractions in a rate",
      "stem": "Noor runs $\\dfrac34$ of a mile in $\\dfrac18$ of an hour.",
+     "hint": "units",
      "parts": [
       {
        "label": "a",
@@ -2406,6 +2407,7 @@ window.UNITS.g5={
    "level": "On-level",
    "title": "Smoothie",
    "stem": "A smoothie uses $250$ mL of milk for every $2$ bananas.",
+   "hint": "units",
    "parts": [
     {
      "label": "a",
@@ -2846,6 +2848,7 @@ window.UNITS.g5={
    "type": "mcq",
    "kind": "Ratio with units",
    "stem": "What is the ratio of $2$ hours to $45$ minutes in simplest form?",
+   "hint": "units",
    "opts": [
     {
      "t": "$3 : 8$",
@@ -3493,6 +3496,7 @@ window.UNITS.g5={
    "level": "Multistage",
    "title": "Running laps",
    "stem": "Maya runs $5$ laps of a $400$ m track in $8$ minutes at a steady speed.",
+   "hint": "units",
    "parts": [
     {
      "label": "a",

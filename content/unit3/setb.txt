@@ -58,6 +58,7 @@ Which graph does $y = -|x - 4| + 3$ describe?
 ~rule Absolute value graph | vertex $(h, k)$
 ~check At $x = 4$ the value is $3$ and at $x = 6$ it is $1$, lower.
 @@mcq 7 | Key idea
+%% sketch
 For which value of $k$ does $|x + 3| = k$ have two solutions?
 * $k = 5$ :: A positive number is reached on both arms.
 - $k = 0$ :: Only the vertex, $x = -3$, gives zero. ::: Counted a single touching point as two.
@@ -149,6 +150,7 @@ The line shown crosses the axes at $(-3, 0)$ and $(0, 6)$.
 = $2x - y = -6$
 ?? 2*-3-0==-6 and 2*0-6==-6
 @@frq 3 | On-level | Is it a right angle
+%% sketch
 (a) [4] The points $P(-2, 1)$, $Q(2, 9)$ and $R(6, -3)$ form a triangle. Decide whether the angle at $P$ is a right angle.
 ~plan The sides from $P$ are perpendicular exactly when their slopes multiply to $-1$.
 >> Slope of $PQ = \dfrac{9 - 1}{2 + 2} = 2$ || Find the first slope from $P$. || M1
@@ -178,6 +180,7 @@ Two lines are shown. One passes through $(0, 1)$ and $(2, 5)$. The other passes 
 = $(2, 5)$
 ?? solve([y-2*x-1,y+x-7],[x,y])=={x:2,y:5}
 @@frq 5 | On-level | Two phone plans
+%% unknown
 Plan A costs $200$ baht a month plus $3$ baht a minute. Plan B costs $320$ baht a month plus $1.5$ baht a minute.
 (a) [3] Find the number of minutes at which the plans cost the same, and that cost.
 ~plan Write each cost as a line in the minutes and find where they are equal.
@@ -298,6 +301,7 @@ The cost in dollars of making $x$ toys is $C(x) = 0.5x^2 - 30x + 700$. Use a gra
 = $12.7$ and $47.3$
 ?? near(sorted(solve(0.5*x**2-30*x+300,x))[0],12.7) and near(sorted(solve(0.5*x**2-30*x+300,x))[1],47.3)
 @@frq 11 | On-level | Above a level
+%% sketch
 The height in meters of a ball at horizontal distance $x$ m is $h(x) = -x^2 + 6x + 1$.
 (a) [3] For which distances is the ball higher than $6$ m?
 ~plan Find where the height is exactly $6$, then keep the part above it.
@@ -411,6 +415,7 @@ Let $f(x) = -x^2 + 10x - 21$.
 = $c > -5$, $(-5, \infty)$
 ?? discriminant(x**2-8*x+16,x)==0 and discriminant(x**2-8*x+17,x)<0
 @@frq 6,7 | Multistage | A V and a level
+%% sketch
 Let $g(x) = 0.5|x + 4| - 3$.
 (a) [2] Describe how the graph of $y = |x|$ becomes the graph of $g$.
 ~plan Read each number as one change to the parent graph.

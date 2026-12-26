@@ -187,6 +187,7 @@ window.UNITS.a6={
      "type": "mcq",
      "kind": "Conclusion",
      "stem": "The angle of elevation from a point to the top of a tree is $32^\\circ$ and the point is $15$ m from the base. Which gives the height $h$?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$h = 15\\sin 32^\\circ$",
@@ -583,6 +584,7 @@ window.UNITS.a6={
      "type": "mcq",
      "kind": "First step",
      "stem": "A boat sails on a bearing of $070^\\circ$. On what bearing must it sail to return the same way?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$250^\\circ$",
@@ -635,6 +637,7 @@ window.UNITS.a6={
      "type": "mcq",
      "kind": "Definition",
      "stem": "A ship sails $10$ km on a bearing of $060^\\circ$. How far north of its start is it?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$10$ km",
@@ -1207,6 +1210,7 @@ window.UNITS.a6={
      "type": "mcq",
      "kind": "First step",
      "stem": "What is $\\sin 210^\\circ$?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$\\dfrac12$",
@@ -1272,6 +1276,7 @@ window.UNITS.a6={
      "level": "Basic",
      "title": "Exact values",
      "stem": "Give exact values.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -1428,6 +1433,7 @@ window.UNITS.a6={
      "level": "Advanced",
      "title": "One ratio and a sign",
      "stem": "It is given that $\\sin\\theta = -\\dfrac35$ and $\\cos\\theta > 0$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -1696,6 +1702,7 @@ window.UNITS.a6={
      "type": "mcq",
      "kind": "Common mistake",
      "stem": "Which is larger, $2$ radians or $100^\\circ$?",
+     "hint": "units",
      "opts": [
       {
        "t": "They are equal",
@@ -1937,6 +1944,7 @@ window.UNITS.a6={
      "level": "Advanced",
      "title": "Coterminal angles",
      "stem": "",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -2329,6 +2337,7 @@ window.UNITS.a6={
      "level": "On-level",
      "title": "Degrees given",
      "stem": "A sector has radius $12$ cm and angle $50^\\circ$.",
+     "hint": "units",
      "parts": [
       {
        "label": "a",
@@ -4200,6 +4209,7 @@ window.UNITS.a6={
      "type": "mcq",
      "kind": "Common mistake",
      "stem": "A Ferris wheel rider starts at the lowest point at $t = 0$. Which form fits, with $a > 0$?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$h = -a\\cos bt + d$",
@@ -4825,6 +4835,7 @@ window.UNITS.a6={
      "level": "On-level",
      "title": "Two angles",
      "stem": "$A$ and $B$ are acute angles with $\\sin A = \\dfrac35$ and $\\cos B = \\dfrac{5}{13}$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -5352,6 +5363,7 @@ window.UNITS.a6={
      "level": "On-level",
      "title": "Ratios of inverses",
      "stem": "",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -5716,6 +5728,7 @@ window.UNITS.a6={
      "type": "mcq",
      "kind": "Common mistake",
      "stem": "How many solutions does $\\sin 2x = \\dfrac12$ have for $0 \\leq x < 2\\pi$?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$1$",
@@ -5821,6 +5834,7 @@ window.UNITS.a6={
      "level": "Basic",
      "title": "One ratio",
      "stem": "Solve for $0 \\leq x < 2\\pi$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -6037,6 +6051,7 @@ window.UNITS.a6={
    "type": "mcq",
    "kind": "First step",
    "stem": "A ramp rises $1.2$ m and makes an angle of $5^\\circ$ with the ground. Which gives the length $L$ of the ramp?",
+   "hint": "sketch",
    "opts": [
     {
      "t": "$L = 1.2\\sin 5^\\circ$",
@@ -6097,6 +6112,7 @@ window.UNITS.a6={
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "A ship returns along a path it sailed on a bearing of $285^\\circ$. What bearing is this?",
+   "hint": "sketch",
    "opts": [
     {
      "t": "$105^\\circ$",
@@ -6944,6 +6960,7 @@ window.UNITS.a6={
    "level": "On-level",
    "title": "One ratio and a quadrant",
    "stem": "$\\theta$ is in quadrant III and $\\cos\\theta = -\\dfrac23$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -7456,6 +7473,7 @@ window.UNITS.a6={
    "level": "On-level",
    "title": "A tide",
    "stem": "High water of $5.4$ m is at 03:00 and the next low water of $1.2$ m is at 09:15. The depth $t$ hours after midnight is modelled by $h(t) = a\\cos(b(t - 3)) + d$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -7552,6 +7570,7 @@ window.UNITS.a6={
    "level": "On-level",
    "title": "Double an obtuse angle",
    "stem": "$A$ is obtuse with $\\sin A = \\dfrac{5}{13}$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -7646,6 +7665,7 @@ window.UNITS.a6={
    "level": "On-level",
    "title": "Inverse functions inside",
    "stem": "",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -8118,6 +8138,7 @@ window.UNITS.a6={
    "level": "Multistage",
    "title": "A windmill blade",
    "stem": "The hub of a windmill is $30$ m above the ground and each blade is $20$ m long. The blades turn once every $6$ seconds. A tip starts at the top.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -9841,6 +9862,7 @@ window.UNITS.a6={
    "level": "On-level",
    "title": "From a tangent",
    "stem": "$x$ is acute and $\\tan x = \\dfrac13$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",

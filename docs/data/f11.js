@@ -2719,7 +2719,6 @@ window.UNITS.f11={
      "level": "Basic",
      "title": "Cross multiply",
      "stem": "",
-     "hint": "test",
      "parts": [
       {
        "label": "a",
@@ -2830,6 +2829,7 @@ window.UNITS.f11={
      "level": "Advanced",
      "title": "Working together",
      "stem": "One pipe fills a tank in $9$ hours and a second pipe fills it in $18$ hours.",
+     "hint": "unknown",
      "parts": [
       {
        "label": "a",

@@ -82,6 +82,7 @@ A liquid is at $-3.75^\circ$C. It warms by $5.2^\circ$C and then cools by $2.6^\
 ~check Cooling by the net gain brings the liquid back to the start.
 = $-2.6^\circ$C
 @@frq 3 | On-level | A number line
+%% sketch
 On a number line, $P$ is at $-\dfrac{7}{4}$ and $Q$ is $\dfrac{11}{3}$ units to the right of $P$.
 
 (a) [2] Find the position of $Q$.

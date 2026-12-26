@@ -268,6 +268,7 @@ A parcel weighs exactly $2$ kg. Which reading is the most accurate?
 ~check The other gaps, $0.01$, $0.1$ and $0.1$, are all larger.
 ?? 2-R(1996,1000)<R(1,100)
 @@mcq Area units
+%% sketch
 How many square feet are in $3$ square yards? One yard is $3$ feet.
 * $27$ :: Each square yard is $3 \times 3 = 9$ square feet.
 - $9$ :: That is one square yard. ::: Converted a single square yard and forgot there are three.
@@ -299,6 +300,7 @@ How many square feet are in $3$ square yards? One yard is $3$ feet.
 = $25$ m/s
 ?? R(90*1000,3600)==25
 @@frq On-level | Which is faster
+%% units
 A cheetah runs at $30$ m/s. A car drives at $100$ km/h.
 
 (a) [3] Which is faster?
@@ -320,6 +322,7 @@ A cheetah runs at $30$ m/s. A car drives at $100$ km/h.
 = $9$ km
 ?? R(30*300,1000)==9
 @@frq Advanced | A sensible volume
+%% units
 A box measures $7.3$ cm by $2.8$ cm by $4.1$ cm. Each length is given to two significant figures.
 
 [[solid box 7.3 4.1 2.8 | w 7.3 cm | d 4.1 cm | h 2.8 cm]]

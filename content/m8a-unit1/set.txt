@@ -30,6 +30,7 @@ Which length is the longest?
 ~check The others are $1400$ m, $900$ m and $1200$ m, all shorter.
 ?? max(1500,1400,R(90000,100),R(1200000,1000))==1500
 @@frq 1 | On-level | A fraction coefficient
+%% unknown
 (a) [2] Solve $\dfrac34 x - \dfrac52 = 2$.
 ~plan Clear the fractions, or move the constant first and then multiply by a reciprocal.
 # Method 1: Clear the fractions
@@ -120,6 +121,7 @@ Which length is the longest?
 = $39.7$ mm and $40.3$ mm
 ?? abs(abs(39.7-40)-0.3)<1e-9
 @@frq 6 | On-level | Filling a tank
+%% units
 A tap fills a tank at $12$ liters per minute. One cubic meter is $1000$ liters.
 
 (a) [3] Write this rate in cubic meters per hour.

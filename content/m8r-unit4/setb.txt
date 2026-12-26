@@ -144,6 +144,7 @@ Seedling A is $6$ cm tall and grows $1.5$ cm each week. Seedling B's height is i
 = $4$ weeks
 ?? 1.5*4+6==2.5*4+2
 @@frq 7,5 | Multistage | A parallel line
+%% sketch
 A line passes through $(4, 5)$ and is parallel to $y = -\dfrac12 x + 3$.
 (a) [2] Write its equation in slope-intercept form.
 ~plan A parallel line keeps the slope $-\dfrac12$, so only the point is new.

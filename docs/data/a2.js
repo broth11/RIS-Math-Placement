@@ -5922,6 +5922,7 @@ window.UNITS.a2={
      "type": "mcq",
      "kind": "Conclusion",
      "stem": "A graph crosses the $x$-axis at $x = -3$ and $x = 1$, touches it at $x = 4$, and has no other $x$-intercepts. What is the least possible degree?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$2$",
@@ -5995,6 +5996,7 @@ window.UNITS.a2={
      "level": "Basic",
      "title": "Read a factored form",
      "stem": "Let $f(x) = 3(x + 2)(x - 1)^2$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -6212,6 +6214,7 @@ window.UNITS.a2={
      "level": "Advanced",
      "title": "Work with an unknown intercept",
      "stem": "A cubic $P(x) = a(x - 2)^2(x - k)$ passes through $(0, 12)$ and $(1, 2)$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -7842,6 +7845,7 @@ window.UNITS.a2={
      "type": "mcq",
      "kind": "Conclusion",
      "stem": "A polynomial graph has exactly $3$ turning points and goes up at both ends. What can you conclude?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "It has four real zeros",
@@ -8450,6 +8454,7 @@ window.UNITS.a2={
    "type": "mcq",
    "kind": "Definition",
    "stem": "A quartic has turning points $(-2, 3)$, $(0, -1)$ and $(3, 8)$, and both ends go down. What is its greatest value?",
+   "hint": "sketch",
    "opts": [
     {
      "t": "$-1$",
@@ -8805,6 +8810,7 @@ window.UNITS.a2={
    "type": "mcq",
    "kind": "Key idea",
    "stem": "$f$ is a polynomial with the values $f(0) = 3$, $f(1) = -2$, $f(2) = -5$ and $f(3) = 4$. What is the least number of zeros between $0$ and $3$?",
+   "hint": "sketch",
    "opts": [
     {
      "t": "$3$",
@@ -11033,6 +11039,7 @@ window.UNITS.a2={
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "A cubic $f$ has a local maximum at $(-1, 6)$ and a local minimum at $(2, -3)$. How many real solutions does $f(x) = 7$ have?",
+   "hint": "sketch",
    "opts": [
     {
      "t": "One",
@@ -12410,6 +12417,7 @@ window.UNITS.a2={
    "level": "On-level",
    "title": "Use the symmetry",
    "stem": "Let $g(x) = x^3(x^2 - 4)$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",

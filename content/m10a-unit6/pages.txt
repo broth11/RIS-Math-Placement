@@ -37,6 +37,7 @@ A student types $\sin 30$ and the calculator shows $-0.988$. What went wrong?
 ~check Switching the mode to degrees gives $0.5$.
 ?? near(sin(30),-0.988) and near(sin(30*pi/180),0.5)
 @@mcq Conclusion
+%% sketch
 The angle of elevation from a point to the top of a tree is $32^\circ$ and the point is $15$ m from the base. Which gives the height $h$?
 * $h = 15\tan 32^\circ$ :: The height is opposite and the distance is adjacent.
 - $h = 15\sin 32^\circ$ :: The distance is not the hypotenuse. ::: Treated the ground as the slope.
@@ -135,6 +136,7 @@ What is the three-figure bearing of due west?
 ~check West is three quarter turns from north.
 ?? 3*90==270
 @@mcq First step
+%% sketch
 A boat sails on a bearing of $070^\circ$. On what bearing must it sail to return the same way?
 * $250^\circ$ :: A back bearing differs by $180^\circ$.
 - $110^\circ$ :: Subtracting from $180^\circ$ is not the back bearing. ::: Used a supplement.
@@ -146,6 +148,7 @@ A boat sails on a bearing of $070^\circ$. On what bearing must it sail to return
 ~check Adding another $180^\circ$ returns to $070^\circ$ after subtracting a full turn.
 ?? (70+180)%360==250
 @@mcq Definition
+%% sketch
 A ship sails $10$ km on a bearing of $060^\circ$. How far north of its start is it?
 * $10\cos 60^\circ = 5$ km :: The north part is next to the angle measured from north.
 - $10\sin 60^\circ$ km :: That is the east part. ::: Swapped north and east.
@@ -283,6 +286,7 @@ In which quadrant is $\cos\theta$ negative and $\sin\theta$ positive?
 ~check An angle of $120^\circ$ has these signs.
 ?? cos(2*pi/3)<0 and sin(2*pi/3)>0
 @@mcq First step
+%% sketch
 What is $\sin 210^\circ$?
 * $-\dfrac12$ :: The reference angle is $30^\circ$ and sine is negative in quadrant III.
 - $\dfrac12$ :: The angle is below the $x$-axis. ::: Forgot the sign.
@@ -296,6 +300,7 @@ What is $\sin 210^\circ$?
 ~check The point at $210^\circ$ lies below the axis, so the value is negative.
 ?? sin(7*pi/6)==-R(1,2)
 @@frq Basic | Exact values
+%% sketch
 Give exact values.
 (a) [2] $\sin 135^\circ$ and $\cos 135^\circ$
 ~plan Use the reference angle and the quadrant.
@@ -335,6 +340,7 @@ The terminal side of angle $\theta$ passes through $P(-5, 12)$.
 = $\dfrac{12}{13}$, $-\dfrac{5}{13}$, $-\dfrac{12}{5}$
 ?? (R(12,13))**2+(R(-5,13))**2==1
 @@frq Advanced | One ratio and a sign
+%% sketch
 It is given that $\sin\theta = -\dfrac35$ and $\cos\theta > 0$.
 (a) [3] State the quadrant and find $\cos\theta$ and $\tan\theta$.
 ~plan The signs choose the quadrant. A right triangle gives the sizes.
@@ -392,6 +398,7 @@ What is $\dfrac{5\pi}{6}$ in degrees?
 ~check The angle is just under a half turn.
 ?? 5*180/6==150
 @@mcq Common mistake
+%% units
 Which is larger, $2$ radians or $100^\circ$?
 * $2$ radians :: It is about $115^\circ$.
 - $100^\circ$ :: One radian is about $57^\circ$. ::: Read $2$ as smaller than $100$.
@@ -447,6 +454,7 @@ Give exact values.
 = $1$
 ?? tan(5*pi/4)==1
 @@frq Advanced | Coterminal angles
+%% sketch
 (a) [3] Find the angle $\theta$ in $0 \leq \theta < 2\pi$ that is coterminal with $-\dfrac{11\pi}{3}$, and hence find $\sin\theta$.
 ~plan Add full turns until the angle is in the range.
 >> $-\dfrac{11\pi}{3} + 4\pi = \dfrac{\pi}{3}$ || Add two full turns. || M1A1
@@ -534,6 +542,7 @@ A sector has radius $9$ cm and angle $1.4$ radians.
 = $56.7$ cm$^2$
 ?? R(1,2)*81*R(14,10)==R(567,10)
 @@frq On-level | Degrees given
+%% units
 A sector has radius $12$ cm and angle $50^\circ$.
 (a) [2] Find the arc length.
 ~plan Convert the angle, then multiply.
@@ -964,6 +973,7 @@ A tide has a period of $12.4$ hours. Which value of $b$ fits $\cos bt$ with $t$ 
 ~check At $t = 12.4$ the input is exactly $2\pi$.
 ?? simplify(2*pi/R(124,10)*R(124,10)-2*pi)==0
 @@mcq Common mistake
+%% sketch
 A Ferris wheel rider starts at the lowest point at $t = 0$. Which form fits, with $a > 0$?
 * $h = -a\cos bt + d$ :: A negative cosine begins at the bottom.
 - $h = a\cos bt + d$ :: This starts at the top. ::: Used a positive cosine.
@@ -1105,6 +1115,7 @@ If $\sin x = \dfrac13$, what is $\cos 2x$?
 = $\dfrac{\sqrt6 - \sqrt2}{4}$
 ?? near(N((sqrt(6)-sqrt(2))/4),float(N(cos(5*pi/12))))
 @@frq On-level | Two angles
+%% sketch
 $A$ and $B$ are acute angles with $\sin A = \dfrac35$ and $\cos B = \dfrac{5}{13}$.
 (a) [4] Find $\sin(A + B)$.
 ~plan Find the missing ratios from the right triangles.
@@ -1219,6 +1230,7 @@ Find the exact value of each.
 = $\dfrac{\pi}{3}$
 ?? atan(sqrt(3))==pi/3
 @@frq On-level | Ratios of inverses
+%% sketch
 (a) [2] Find $\sin\left(\arccos\dfrac35\right)$.
 ~plan Draw the triangle with the given ratio.
 >> [[geo auto 220 | poly 0,0 3,0 3,4 | rt 3,0 0,0 3,4 | side 3,0 0,0 3 | side 3,4 3,0 4 | side 0,0 3,4 5 | tag 0.6,0.2 ne θ]] || The angle with cosine 3 over 5. || M1
@@ -1299,6 +1311,7 @@ What is the best first step to solve $2\sin^2 x - \sin x = 0$?
 ~check Expanding gives $2\sin^2 x - \sin x$ again.
 ?? expand(x*(2*x-1))==2*x**2-x
 @@mcq Common mistake
+%% sketch
 How many solutions does $\sin 2x = \dfrac12$ have for $0 \leq x < 2\pi$?
 * $4$ :: $2x$ runs through two full turns.
 - $2$ :: That is for $\sin x = \dfrac12$. ::: Ignored the double angle.
@@ -1321,6 +1334,7 @@ Solve $\cos x = 0$ for $0 \leq x < 2\pi$.
 ~check Both points are directly above or below the centre.
 ?? cos(pi/2)==0 and cos(3*pi/2)==0
 @@frq Basic | One ratio
+%% sketch
 Solve for $0 \leq x < 2\pi$.
 (a) [3] $2\cos x + \sqrt3 = 0$
 ~plan Isolate the cosine, then use the reference angle.

@@ -10,6 +10,7 @@ Which number is the greatest?
 ~check Two thirds of $300$ is $200$, above $195$ and $198$.
 ?? R(2,3)>0.66 and R(33,50)==R(66,100)
 @@mcq 2 | Small percent
+%% estimate
 What is $4\%$ of $350$?
 * $14$ :: $0.04 \times 350$.
 - $140$ :: $4\%$ is $0.04$. ::: Multiplied by $0.4$.
@@ -21,6 +22,7 @@ What is $4\%$ of $350$?
 ~check Find one percent first, $3.5$, then take four of them.
 ?? abs(0.04*350-14)<1e-9
 @@mcq 3 | Whole
+%% estimate
 $27$ is $90\%$ of what number?
 * $30$ :: $27 \div 0.9$.
 - $24.3$ :: That is $90\%$ of $27$. ::: Multiplied.
@@ -180,6 +182,7 @@ A $\$60$ jacket is $30\%$ off, and a coupon takes another $20\%$ off the sale pr
 = $44\%$
 ?? abs((60-33.6)/60-0.44)<1e-9
 @@frq 6 | On-level | A receipt
+%% unknown
 A bill of $\$64.80$ includes $8\%$ tax.
 
 (a) [2] Find the price before tax.
@@ -265,6 +268,7 @@ A library has $1200$ books and $35\%$ are fiction.
 = about $19\%$
 ?? abs(80/420*100-19.05)<0.01
 @@frq 4,5,8 | Multistage | A television
+%% units
 A shop buys a television for $\$300$ and marks it up by $40\%$.
 
 (a) [2] Find the selling price.

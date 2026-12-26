@@ -336,6 +336,7 @@ $y = -(x - 5)^2 + 3$ has
 = $3$
 ?? -2*1+5==3
 @@frq Advanced | Write the equation
+%% sketch
 (a) [3] A parabola has vertex $(2, -3)$ and passes through $(4, 5)$. Write its equation.
 ~plan The vertex supplies two of the three numbers, and the extra point finds the third.
 >> $y = a(x - 2)^2 - 3$ || Use the vertex form. || M1

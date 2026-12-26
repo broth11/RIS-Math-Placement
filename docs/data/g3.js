@@ -1931,6 +1931,7 @@ window.UNITS.g3={
      "level": "Advanced",
      "title": "Number puzzle",
      "stem": "I multiply a number by $-3$, add $10$, then divide by $4$. The result is $-5$.",
+     "hint": "unknown",
      "parts": [
       {
        "label": "a",
@@ -3314,6 +3315,7 @@ window.UNITS.g3={
    "level": "Multistage",
    "title": "Two bike rentals",
    "stem": "Rental P costs $\\$6$ plus $\\$2.50$ per hour. Rental Q costs $\\$3.50$ per hour with no fee.",
+   "hint": "unknown",
    "parts": [
     {
      "label": "a",
@@ -4118,6 +4120,7 @@ window.UNITS.g3={
    "level": "On-level",
    "title": "Books on shelves",
    "stem": "A shelf holds $12$ books fewer than twice the number on a second shelf. Together they hold $60$.",
+   "hint": "unknown",
    "parts": [
     {
      "label": "a",

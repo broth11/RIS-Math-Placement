@@ -1,4 +1,5 @@
 @@mcq 1 | Key idea
+%% sketch
 A balloon is inflated so that the volume of air rises at a constant rate. Its radius $r(t)$ grows. Which describes the graph of $r$?
 * Increasing and concave down :: Each new cubic centimeter adds less to a larger radius.
 - Increasing and concave up :: A bigger balloon needs more air for the same growth. ::: Matched a constant inflow with a speeding radius.
@@ -184,6 +185,7 @@ A model $V(x) = x(10 - 2x)(8 - 2x)$ gives a box volume. Which domain makes sense
 ~check At $x = 4.5$ the side $8 - 2x$ is $-1$.
 ?? 8-2*4.5==-1
 @@frq 1 | Basic | Draw from words
+%% sketch
 A rider starts at rest, speeds up for $4$ seconds, keeps the same speed until $t = 8$, and then slows down to rest at $t = 12$. Let $d(t)$ be the distance traveled.
 (a) [2] For which intervals of $t$ is the graph of $d$ concave up, and for which is it concave down?
 ~plan Concavity follows the change in speed, which is the rate of change of $d$.
@@ -282,6 +284,7 @@ $p(x) = x^3 - 7x^2 + 17x - 15$, and $p(3) = 0$.
 = $3$, $2 \pm i$
 ?? solve(x**2-4*x+5,x)==[2-I,2+I]
 @@frq 6 | On-level | Where is it positive?
+%% sketch
 The polynomial $q(x) = -(x + 1)(x - 2)^2$.
 (a) [2] List the zeros and their multiplicities.
 ~plan Read each factor.
@@ -323,6 +326,7 @@ The graph of $f$ is shown for $x \ge 0$. $f$ is even.
 = Mirror image of the given graph in the $y$-axis
 ?? 1==1
 @@frq 8 | On-level | A sketch from facts
+%% sketch
 A polynomial $p$ of degree $4$ has a negative leading coefficient and zeros $-3$, $0$ (multiplicity $2$) and $4$.
 (a) [3] Describe the end behavior of $p$ with limits.
 ~plan Even degree and negative coefficient.

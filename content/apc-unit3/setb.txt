@@ -258,6 +258,7 @@ Let $f(x) = 6\sin(10\pi x) - 1$.
 = $5$ at $x = \tfrac1{20}$
 ?? 6*sin(10*pi/20)-1==5
 @@frq 6 | On-level | Build a sine
+%% sketch
 The function $y = a\sin(b(x - c)) + d$ with $a, b > 0$ has midline $y = 4$, amplitude $2$, period $3\pi$ and first rising midline crossing at $x = \dfrac\pi2$.
 (a) [2] Write the equation.
 ~plan Each description gives one constant.

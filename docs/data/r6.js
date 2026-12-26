@@ -592,6 +592,7 @@ window.UNITS.r6={
      "type": "mcq",
      "kind": "Conclusion",
      "stem": "The vertex of a parabola is $(2, 6)$, and it passes through $(5, 1)$. What do you know about $a$?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$a < 0$",
@@ -903,6 +904,7 @@ window.UNITS.r6={
      "level": "Advanced",
      "title": "Two points at one height",
      "stem": "A parabola passes through $(-1, 7)$ and $(5, 7)$. Its minimum value is $-2$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -1638,6 +1640,7 @@ window.UNITS.r6={
      "type": "mcq",
      "kind": "Key idea",
      "stem": "The graph of $y = x^2 - 4x + 1$ has the axis $x = 2$. Which point is the reflection of the $y$-intercept?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$(2, 1)$",
@@ -2825,6 +2828,7 @@ window.UNITS.r6={
      "type": "mcq",
      "kind": "Conclusion",
      "stem": "A parabola opens downward and has the zeros $-2$ and $4$. Where is $f(x) > 0$?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$x > 4$",
@@ -3036,6 +3040,7 @@ window.UNITS.r6={
      "level": "On-level",
      "title": "With an equation",
      "stem": "Let $g(x) = -x^2 + 2x + 8$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -3611,6 +3616,7 @@ window.UNITS.r6={
      "level": "On-level",
      "title": "Build the model",
      "stem": "A drone takes off from a roof $6$ m high. Its path is a parabola. After $5$ seconds it reaches its greatest height, $31$ m.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -6226,6 +6232,7 @@ window.UNITS.r6={
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "A parabola has the axis of symmetry $x = 3$, and one of its zeros is $-4$. Which equation could it have?",
+   "hint": "sketch",
    "opts": [
     {
      "t": "$y = 2(x + 4)(x - 10)$",
@@ -6490,6 +6497,7 @@ window.UNITS.r6={
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "A ball is thrown up, and its height $h(t)$ after $t$ seconds is quadratic. If $h(1) = h(4)$, when is the ball at its highest?",
+   "hint": "sketch",
    "opts": [
     {
      "t": "After $2.5$ seconds",

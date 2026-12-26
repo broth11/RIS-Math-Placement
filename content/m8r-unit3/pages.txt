@@ -176,6 +176,7 @@ The two remote interior angles of a triangle are $2x^\circ$ and $(3x - 8)^\circ$
 = $x = 25$, $117^\circ$
 ?? 2*25+3*25-8==4*25+17==117
 @@frq Advanced | A ratio
+%% unknown
 (a) [3] The acute angles of a right triangle are in the ratio $4 : 11$. Find the smaller angle.
 ~plan A ratio of $4 : 11$ means $4$ equal parts and $11$ of the same parts. Find the size of one part.
 >> [[geo auto | poly 0,0 4.5,0 4.5,10.107 | rt 4.5,0 0,0 4.5,10.107 | ang 0,0 4.5,10.107 4.5,0 11k | ang 4.5,10.107 4.5,0 0,0 4k]] || Call the two acute angles 4k and 11k.

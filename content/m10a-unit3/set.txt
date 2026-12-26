@@ -198,6 +198,7 @@ A playlist of $6$ songs is chosen from $9$ pop songs and $7$ rock songs. The ord
 = $3612$
 ?? binomial(9,4)*binomial(7,2)+binomial(9,5)*7+binomial(9,6)==3612
 @@frq 4 | On-level | Three circles into two
+%% sketch
 In a group of $90$ people, $48$ have a cat, $39$ have a dog and $17$ have neither.
 (a) [2] How many have both?
 ~plan Find how many own at least one pet, then see how much the two totals overshoot.
@@ -237,6 +238,7 @@ $P(A) = 0.6$, $P(B \mid A) = 0.35$ and $P(B \mid A') = 0.5$.
 = $0.8$
 ?? near(0.6+0.41-0.21,0.8)
 @@frq 6 | On-level | Two alarms
+%% sketch
 Two smoke alarms work independently. The first detects smoke with probability $0.9$ and the second with probability $0.85$.
 (a) [2] Find the probability that at least one alarm detects smoke.
 ~plan Failing to detect smoke needs both alarms to fail.
@@ -259,6 +261,7 @@ Two smoke alarms work independently. The first detects smoke with probability $0
 = $0.0863$
 ?? near(0.085/0.985,0.0863)
 @@frq 7 | On-level | Email filter
+%% sketch
 Of all emails to an office, $35\%$ are spam. The word "prize" is in $24\%$ of spam and in $1\%$ of other emails.
 (a) [2] Find the probability that an email contains "prize".
 ~plan The word can arrive in spam or in other mail.
@@ -341,6 +344,7 @@ $6\%$ of the tiles from a factory are chipped. A box has $25$ tiles. A box is re
 = $0.0598$
 ?? near(1-bcdf(25,0.06,3),0.0598)
 @@frq 11 | On-level | Reaction times
+%% sketch
 Reaction times are normal with mean $0.28$ s and standard deviation $0.04$ s.
 (a) [2] Find the probability that a time is between $0.25$ s and $0.35$ s.
 ~plan Shade the times between the two limits.
@@ -362,6 +366,7 @@ Reaction times are normal with mean $0.28$ s and standard deviation $0.04$ s.
 = About $20$
 ?? near(ncdf(-oo,0.22,0.28,0.04),0.0668) and round(300*float(ncdf(-oo,0.22,0.28,0.04)))==20
 @@frq 12 | On-level | Set the limit
+%% sketch
 The life of a phone battery is normal with standard deviation $1.6$ hours. $97\%$ of batteries last at least $15$ hours.
 (a) [3] Find the mean battery life.
 ~plan Convert the percentage to a $z$-score, then work back to the mean.
@@ -469,6 +474,7 @@ A club has $7$ girls and $5$ boys.
 = $8$
 ?? 2*2*2==8
 @@frq 7,9,10 | Multistage | Two suppliers
+%% sketch
 A shop buys $65\%$ of its light bulbs from supplier A and $35\%$ from supplier B. Of the bulbs, $3\%$ from A and $8\%$ from B are faulty.
 (a) [2] Find the probability that a random bulb is faulty.
 ~plan A faulty bulb comes from one supplier or the other.
@@ -511,6 +517,7 @@ A shop buys $65\%$ of its light bulbs from supplier A and $35\%$ from supplier B
 = $14$
 ?? near(0.9525**14,0.506) and near(0.9525**15,0.482)
 @@frq 8,10,11,12 | Multistage | Sorting oranges
+%% sketch
 The diameter of an orange is normal with mean $7.4$ cm and standard deviation $0.5$ cm. Oranges with a diameter under $6.6$ cm are "small".
 (a) [1] Is the diameter discrete or continuous?
 ~plan Ask whether a diameter is counted or measured.

@@ -17,6 +17,7 @@ The two lines are parallel and $\angle 1 = 110^\circ$. Which other angles also m
 ~check All four are the obtuse angles in the picture, and the other four are acute.
 ?? 180-110==70
 @@mcq 2 | Exterior angle
+%% sketch
 An exterior angle of a triangle measures $130^\circ$. One of the two interior angles not next to it is $55^\circ$. The other one is
 * $75^\circ$ :: The exterior angle equals the sum of the two interior angles: $130 - 55 = 75$.
 - $50^\circ$ :: That is the interior angle next to the exterior angle. ::: Found the neighbor of the exterior angle.

@@ -5290,6 +5290,7 @@ window.UNITS.z0={
      "level": "Advanced",
      "title": "A restricted domain",
      "stem": "Let $f(x) = x^2 - 6x + 4$ for $1 \\le x < 7$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",

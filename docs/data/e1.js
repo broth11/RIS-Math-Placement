@@ -358,6 +358,7 @@ window.UNITS.e1={
      "level": "Advanced",
      "title": "A number puzzle",
      "stem": "",
+     "hint": "unknown",
      "parts": [
       {
        "label": "a",
@@ -1124,6 +1125,7 @@ window.UNITS.e1={
      "level": "On-level",
      "title": "Brackets on both sides",
      "stem": "",
+     "hint": "unknown",
      "parts": [
       {
        "label": "a",
@@ -2051,6 +2053,7 @@ window.UNITS.e1={
    "level": "On-level",
    "title": "Two data plans",
    "stem": "Plan A costs $199$ baht plus $2$ baht for each GB of data. Plan B costs $99$ baht plus $12$ baht for each GB.",
+   "hint": "unknown",
    "parts": [
     {
      "label": "a",
@@ -2322,6 +2325,7 @@ window.UNITS.e1={
    "level": "Multistage",
    "title": "Two bike shops",
    "stem": "Shop A rents a bike for $150$ baht plus $40$ baht an hour. Shop B has no fixed fee and charges $60$ baht an hour.",
+   "hint": "unknown",
    "parts": [
     {
      "label": "a",

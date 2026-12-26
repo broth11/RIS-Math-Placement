@@ -480,6 +480,7 @@ Give each answer in scientific notation.
 ~check As decimals, $0.0061 - 0.0005 = 0.0056$.
 = $5.6 \times 10^{-3}$
 @@frq Advanced | Sheets of paper
+%% units
 A stack of $500$ sheets of paper is $5.2$ cm thick.
 (a) [2] Find the thickness of one sheet in centimeters. Give your answer in scientific notation.
 ~plan The thickness of the stack is shared equally by all the sheets, so one sheet comes from a division.
@@ -1752,6 +1753,7 @@ Write the solution of each compound inequality in its simplest form.
 ~check The value $-5$ works in the first, $5$ in the second, and $0$ in both.
 = All real numbers
 @@frq Advanced | Choose the number
+%% sketch
 In each statement, $k$ is a constant.
 (a) [2] For which values of $k$ does "$x > k$ and $x < 4$" have no solution?
 ~plan Move $k$ along the number line and watch for the moment the two sets stop overlapping.
@@ -2497,6 +2499,7 @@ A student writes $|x - 1| < 5$ for the numbers shown. What should change?
 ~rule Distance on a number line | $c = 1$
 ~check $x = 0$ is not shaded, and $|0 - 1| = 1$ is not greater than $5$.
 @@mcq First step
+%% sketch
 You want one absolute value inequality for $3 < x < 11$. What do you find first?
 * The middle of the two ends, $7$ :: The statement is built around that center.
 - The width, $8$, to use as the distance :: The distance is measured from the middle. ::: Used the whole width instead of half.

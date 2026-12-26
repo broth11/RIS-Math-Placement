@@ -1121,6 +1121,7 @@ window.UNITS.r5={
      "type": "mcq",
      "kind": "Key idea",
      "stem": "A parabola crosses the $x$-axis at $x = -2$ and $x = 6$. Where is its axis of symmetry?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$x = 2$",
@@ -1181,6 +1182,7 @@ window.UNITS.r5={
      "type": "mcq",
      "kind": "Conclusion",
      "stem": "A parabola opens upward and its vertex is $(3, 5)$. How many solutions does $f(x) = 0$ have?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "One",
@@ -1491,6 +1493,7 @@ window.UNITS.r5={
      "level": "Advanced",
      "title": "Use the symmetry",
      "stem": "A parabola has its vertex at $(4, -9)$, and one of its $x$-intercepts is $(1, 0)$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -6136,6 +6139,7 @@ window.UNITS.r5={
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "A parabola opens downward and its vertex is $(2, 4)$. The function is $f$. How many solutions does $f(x) = -1$ have?",
+   "hint": "sketch",
    "opts": [
     {
      "t": "One",
@@ -6387,6 +6391,7 @@ window.UNITS.r5={
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "Which graph does **not** meet the $x$-axis?",
+   "hint": "sketch",
    "opts": [
     {
      "t": "$y = x^2 + 4x + 3$",
@@ -6616,6 +6621,7 @@ window.UNITS.r5={
    "level": "On-level",
    "title": "From a description",
    "stem": "The graph of a quadratic function $f$ crosses the $x$-axis at $-2$ and $4$. The greatest value of $f$ is $4.5$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",

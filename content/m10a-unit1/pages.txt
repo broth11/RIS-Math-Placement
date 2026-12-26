@@ -126,6 +126,7 @@ Let $f(x) = x^2 - 5x + 2$ and $g(x) = 2x - 6$.
 = $x^2 - 7x + 8 = 0$
 ?? expand((x**2-5*x+2)-(2*x-6))==x**2-7*x+8
 @@frq Advanced | How many solutions?
+%% sketch
 Let $f(x) = x^2 - 8x + 10$.
 (a) [2] Find the coordinates of the lowest point of the graph.
 ~plan The graph is a parabola that opens upward, so its lowest point is the vertex. The vertex is on the axis of symmetry.
@@ -740,6 +741,7 @@ A student solves $x^2 > 25$ and writes $x > \pm 5$. What is the correct answer?
 ~rule Sign of a quadratic | $a = 1$, roots $-5$ and $5$
 ~check Test $x = -6$, $0$ and $6$: the squares are $36$, $0$ and $36$, so only the outer two exceed $25$.
 @@mcq Conclusion
+%% sketch
 A quadratic $f$ has a negative leading coefficient and **no** real roots. What is the solution of $f(x) < 0$?
 * All real numbers :: The graph opens downward and never touches the axis, so it is always below it.
 - No solution :: That is the solution of $f(x) > 0$. ::: Solved the opposite inequality, $f(x) > 0$.
@@ -1189,6 +1191,7 @@ $f(x) = 10 - x^2$ and $g(x) = x^2 - 4x$. Which is the distance $d(x) = f(x) - g(
 ~check At $x = 1$: $f(1) - g(1) = 9 - (-3) = 12$, and $-2 + 4 + 10 = 12$.
 ?? expand(10-x**2-(x**2-4*x))==-2*x**2+4*x+10
 @@mcq Conclusion
+%% sketch
 The vertical distance between two graphs is $d(x) = -x^2 + 10x - 16$ for $2 \le x \le 4$. Where is it greatest?
 * At $x = 4$ :: The vertex is at $x = 5$, which is outside the domain. The distance is still increasing up to $x = 4$.
 - At $x = 5$ :: This is the vertex, but it is not in the domain $2 \le x \le 4$. ::: Used the vertex although it is outside the domain.
@@ -1204,6 +1207,7 @@ The vertical distance between two graphs is $d(x) = -x^2 + 10x - 16$ for $2 \le 
 ~check A point between gives less: $d(3) = 5$, below $8$.
 ?? [(-x**2+10*x-16).subs(x,i) for i in (2,3,4)]==[0,5,8]
 @@frq Basic | A line above a parabola
+%% sketch
 Let $f(x) = x + 6$ and $g(x) = x^2$.
 (a) [2] Find the $x$-values where the graphs meet.
 ~plan The graphs meet where both functions give the same height, so set them equal.
@@ -1246,6 +1250,7 @@ Let $f(x) = x + 6$ and $g(x) = x^2$.
 = $6.25$
 ?? maximum(x+6-x**2,x)==R(25,4)
 @@frq On-level | Two parabolas
+%% sketch
 Let $f(x) = -x^2 + 6x + 1$ and $g(x) = x^2 - 4x + 9$.
 (a) [2] Find the $x$-values where the graphs meet.
 ~plan The graphs meet where the two functions are equal. Set them equal and simplify before factoring.
@@ -1350,6 +1355,7 @@ What is the width of the rectangle?
 ~rule Symmetry of a parabola | the axis is $x = 0$, so the two ends are $-x$ and $x$
 ~check At $x = 1$ the sides are at $-1$ and $1$, which are $2$ apart.
 @@mcq Key idea
+%% sketch
 Which function gives the area of a rectangle with width $2x$ and height $9 - x^2$?
 * $A(x) = 18x - 2x^3$ :: Multiply the width by the height.
 - $A(x) = 9x - x^3$ :: This uses half of the width. ::: Used only half of the width.

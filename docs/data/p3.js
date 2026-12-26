@@ -354,6 +354,7 @@ window.UNITS.p3={
      "level": "On-level",
      "title": "A turning wheel",
      "stem": "A wheel of radius $3$ m turns once every $12$ seconds, and $t$ is the time in seconds. A point on the rim starts at the lowest position, $0.5$ m above the ground.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -911,6 +912,7 @@ window.UNITS.p3={
      "level": "Basic",
      "title": "Coordinates and ratios",
      "stem": "The point $P = (-4, -3)$ is on the terminal side of an angle $\\theta$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -1094,6 +1096,7 @@ window.UNITS.p3={
      "level": "On-level",
      "title": "Tangent as slope",
      "stem": "The terminal side of $\\theta$ lies on the line $y = -2x$ in quadrant II.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -1173,6 +1176,7 @@ window.UNITS.p3={
      "level": "Advanced",
      "title": "Reflections on the circle",
      "stem": "An angle $\\theta$ in quadrant I has $\\cos\\theta = a$ and $\\sin\\theta = b$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -1847,6 +1851,7 @@ window.UNITS.p3={
      "level": "Advanced",
      "title": "From one value",
      "stem": "It is given that $\\sin\\theta = -\\dfrac35$ and $\\dfrac{3\\pi}{2} < \\theta < 2\\pi$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -2826,6 +2831,7 @@ window.UNITS.p3={
      "type": "mcq",
      "kind": "Exam style",
      "stem": "A sinusoidal function has a maximum at $x = 1$ and the next minimum at $x = 4$. What is its period?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$3$",
@@ -4091,6 +4097,7 @@ window.UNITS.p3={
      "type": "mcq",
      "kind": "First step",
      "stem": "A seat on a Ferris wheel is lowest at $t = 0$. Which function form is easiest to fit?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$h(t) = a\\tan(bt) + d$",
@@ -4248,6 +4255,7 @@ window.UNITS.p3={
      "level": "Basic",
      "title": "A wheel",
      "stem": "A Ferris wheel of radius $20$ m has its centre $22$ m above the ground. It turns once every $8$ minutes, and a rider starts at the bottom at $t = 0$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -5771,6 +5779,7 @@ window.UNITS.p3={
      "level": "On-level",
      "title": "Use a calculator",
      "stem": "",
+     "hint": "units",
      "parts": [
       {
        "label": "a",
@@ -5877,6 +5886,7 @@ window.UNITS.p3={
      "level": "Advanced",
      "title": "Inverses in context",
      "stem": "A camera on the ground is $40$ m from the launch pad of a model rocket. When the rocket is $h$ metres high, the camera tilts at an angle $\\theta = \\arctan\\left(\\dfrac{h}{40}\\right)$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -7722,6 +7732,7 @@ window.UNITS.p3={
      "level": "On-level",
      "title": "Two angles",
      "stem": "Angles $a$ and $b$ are in quadrant I with $\\sin a = \\dfrac{4}{5}$ and $\\cos b = \\dfrac{5}{13}$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -8061,6 +8072,7 @@ window.UNITS.p3={
      "type": "mcq",
      "kind": "First step",
      "stem": "To convert $(-1, \\sqrt3)$ to polar form with $r > 0$, which angle should you use?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$\\dfrac{2\\pi}{3}$",
@@ -10303,6 +10315,7 @@ window.UNITS.p3={
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "A buoy rises and falls between $1.2$ m and $3.0$ m every $6$ seconds, starting at its lowest point. Which model fits?",
+   "hint": "sketch",
    "opts": [
     {
      "t": "$h = -0.9\\cos\\left(\\dfrac{\\pi t}{3}\\right) + 2.1$",
@@ -11815,6 +11828,7 @@ window.UNITS.p3={
    "level": "On-level",
    "title": "Point and complex number",
    "stem": "",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -13719,6 +13733,7 @@ window.UNITS.p3={
    "level": "On-level",
    "title": "Build a sine",
    "stem": "The function $y = a\\sin(b(x - c)) + d$ with $a, b > 0$ has midline $y = 4$, amplitude $2$, period $3\\pi$ and first rising midline crossing at $x = \\dfrac\\pi2$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",

@@ -271,6 +271,7 @@ Tank P holds $480$ liters and is being emptied at $12$ liters a minute. Tank Q h
 = $r = 12$; the graphs are parallel lines
 ?? (480-60)-(120-60)==360
 @@frq 3,6,7 | Multistage | A region with three sides
+%% sketch
 A region is given by $y \ge -1$, $2x - y \ge -5$ and $x + y \le 2$.
 (a) [3] Use elimination to find where $2x - y = -5$ and $x + y = 2$ meet.
 ~plan The $y$-terms are already opposites, so one addition removes them.

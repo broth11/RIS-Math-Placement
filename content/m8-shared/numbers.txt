@@ -352,6 +352,7 @@ To test if $9, 40, 41$ make a right triangle, what should you do first?
 ~check The difference $41^2 - 40^2$ is $81$, which is $9^2$.
 ?? 81+1600==41**2
 @@mcq Common mistake
+%% sketch
 To find the distance between $(1, 2)$ and $(4, 6)$, a student writes $3 + 4 = 7$. What is wrong?
 * Use $\sqrt{3^2 + 4^2}$ :: The distance is the hypotenuse, $5$.
 - Use $4^2 - 3^2$ :: The distance is a hypotenuse, so add the squares. ::: Subtracting squares is how a leg is found.

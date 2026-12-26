@@ -197,6 +197,7 @@ The rectangle and the square have the same perimeter. All lengths are in centime
 = $x = 7$
 ?? 2*(17+7)==4*12
 @@frq 5 | On-level | There and back
+%% unknown
 A hiker walks from a village to a lake at $4$ km/h and comes back on the same path at $6$ km/h. The whole walk takes $2\tfrac12$ hours.
 (a) [4] Find the distance from the village to the lake.
 ~plan Time is distance divided by speed. The two times add to the total, so the distance appears in two fractions.

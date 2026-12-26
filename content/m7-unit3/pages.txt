@@ -447,6 +447,7 @@ A taxi charges $\$4.50$ to start and $\$1.80$ for each kilometer. A ride costs $
 = $\$26.10$
 ?? abs(4.50+1.80*12-26.10)<1e-9
 @@frq Advanced | Number puzzle
+%% unknown
 I multiply a number by $-3$, add $10$, then divide by $4$. The result is $-5$.
 
 (a) [3] Write an equation and find the number.

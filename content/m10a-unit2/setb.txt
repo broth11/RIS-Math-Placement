@@ -38,6 +38,7 @@ $f(x) = x^2(x + 3)(x - 5)$. What is the solution of $f(x) < 0$?
 ~check $f(-1) = 1 \times 2 \times (-6) = -12$ and $f(1) = 1 \times 4 \times (-4) = -16$ are both negative.
 ?? [(x**2*(x+3)*(x-5)).subs(x,i) for i in (-1,0,1)]==[-12,0,-16]
 @@mcq 13 | Conclusion
+%% sketch
 A cubic $f$ has a local maximum at $(-1, 6)$ and a local minimum at $(2, -3)$. How many real solutions does $f(x) = 7$ have?
 * One :: The graph passes the height $7$ only on its last rise.
 - None :: Is $6$ the greatest value of the whole graph? ::: Treated the local maximum as the greatest value. A cubic has no greatest value.
@@ -311,6 +312,7 @@ The graph shows a quartic polynomial. It touches the $x$-axis at $x = -1$.
 = Greater than $1.5$
 ?? near(1.5**4-4.5-5,-4.4375)
 @@frq 12 | On-level | Use the symmetry
+%% sketch
 Let $g(x) = x^3(x^2 - 4)$.
 (a) [2] Show that $g$ is an odd function.
 ~plan Replace every $x$ with $-x$ and simplify. Compare the result with $-g(x)$.

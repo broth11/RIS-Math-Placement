@@ -1208,6 +1208,7 @@ window.UNITS.g1={
      "level": "Advanced",
      "title": "A diver and a bird",
      "stem": "A bird is $18$ m above sea level. A diver is $25$ m below the bird.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",

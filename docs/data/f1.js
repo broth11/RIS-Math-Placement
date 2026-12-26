@@ -1175,6 +1175,7 @@ window.UNITS.f1={
      "level": "On-level",
      "title": "Brackets on both sides",
      "stem": "",
+     "hint": "unknown",
      "parts": [
       {
        "label": "a",
@@ -2364,6 +2365,7 @@ window.UNITS.f1={
      "type": "mcq",
      "kind": "Area units",
      "stem": "How many square feet are in $3$ square yards? One yard is $3$ feet.",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$27$",
@@ -2499,6 +2501,7 @@ window.UNITS.f1={
      "level": "On-level",
      "title": "Which is faster",
      "stem": "A cheetah runs at $30$ m/s. A car drives at $100$ km/h.",
+     "hint": "units",
      "parts": [
       {
        "label": "a",
@@ -2586,6 +2589,7 @@ window.UNITS.f1={
      "level": "Advanced",
      "title": "A sensible volume",
      "stem": "A box measures $7.3$ cm by $2.8$ cm by $4.1$ cm. Each length is given to two significant figures.\n\n[[solid box 7.3 4.1 2.8 | w 7.3 cm | d 4.1 cm | h 2.8 cm]]",
+     "hint": "units",
      "parts": [
       {
        "label": "a",
@@ -3027,6 +3031,7 @@ window.UNITS.f1={
    "level": "On-level",
    "title": "A fraction coefficient",
    "stem": "",
+   "hint": "unknown",
    "parts": [
     {
      "label": "a",
@@ -3420,6 +3425,7 @@ window.UNITS.f1={
    "level": "On-level",
    "title": "Filling a tank",
    "stem": "A tap fills a tank at $12$ liters per minute. One cubic meter is $1000$ liters.",
+   "hint": "units",
    "parts": [
     {
      "label": "a",
@@ -4423,6 +4429,7 @@ window.UNITS.f1={
    "level": "On-level",
    "title": "Two runners",
    "stem": "Mina runs $400$ m in $80$ s. Theo runs at $17$ km/h.",
+   "hint": "units",
    "parts": [
     {
      "label": "a",
@@ -4514,6 +4521,7 @@ window.UNITS.f1={
    "level": "Multistage",
    "title": "Number puzzle",
    "stem": "Half of a number, plus $4$, is equal to one third of the same number, plus $7$.",
+   "hint": "unknown",
    "parts": [
     {
      "label": "a",

@@ -19,6 +19,7 @@ window.UNITS.p4={
      "type": "mcq",
      "kind": "Key idea",
      "stem": "Two sides of a triangle are $5$ and $8$, and the angle between them is $60^\\circ$. What is the third side?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$\\sqrt{89}$",
@@ -71,6 +72,7 @@ window.UNITS.p4={
      "type": "mcq",
      "kind": "Common mistake",
      "stem": "In triangle $ABC$, $A = 30^\\circ$, $B = 45^\\circ$ and the side opposite $A$ is $6$. What is the side opposite $B$?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$3\\sqrt2$",
@@ -123,6 +125,7 @@ window.UNITS.p4={
      "type": "mcq",
      "kind": "First step",
      "stem": "The three sides of a triangle are $7$, $8$ and $9$. What should you do first to find the largest angle?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "Divide $180^\\circ$ by three",
@@ -227,6 +230,7 @@ window.UNITS.p4={
      "type": "mcq",
      "kind": "Exam style",
      "stem": "What is the area of a triangle with sides $10$ and $12$ and an included angle of $150^\\circ$?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$-30\\sqrt3$",
@@ -766,6 +770,7 @@ window.UNITS.p4={
      "type": "mcq",
      "kind": "First step",
      "stem": "A vector has magnitude $10$ and direction $150^\\circ$. What are its components?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$\\langle -5, 5\\sqrt3\\rangle$",
@@ -1079,6 +1084,7 @@ window.UNITS.p4={
      "level": "On-level",
      "title": "A crosswind",
      "stem": "A small plane heads due north at $250$ km/h through air that moves due east at $60$ km/h.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -1185,6 +1191,7 @@ window.UNITS.p4={
      "level": "Advanced",
      "title": "Three forces",
      "stem": "Forces of $15$ N at $30^\\circ$, $10$ N at $150^\\circ$ and $8$ N at $270^\\circ$ act on a point, with angles measured anticlockwise from the positive $x$-axis.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -3138,6 +3145,7 @@ window.UNITS.p4={
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "A triangle has sides $3$ and $5$ with an angle of $120^\\circ$ between them. What is the third side?",
+   "hint": "sketch",
    "opts": [
     {
      "t": "$8$",
@@ -3194,6 +3202,7 @@ window.UNITS.p4={
    "type": "mcq",
    "kind": "First step",
    "stem": "A force of $20$ N acts at $60^\\circ$ above the horizontal. What is its horizontal component?",
+   "hint": "sketch",
    "opts": [
     {
      "t": "$10$ N",
@@ -3502,6 +3511,7 @@ window.UNITS.p4={
    "level": "On-level",
    "title": "A hiker",
    "stem": "A hiker walks $5$ km due east and then $3$ km on a bearing of $060^\\circ$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -3844,6 +3854,7 @@ window.UNITS.p4={
    "level": "Multistage",
    "title": "A sailing course",
    "stem": "A boat sails $8$ km due north, then turns and sails $6$ km on a bearing of $135^\\circ$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -4181,6 +4192,7 @@ window.UNITS.p4={
    "type": "mcq",
    "kind": "First step",
    "stem": "In triangle $PQR$, $P = 40^\\circ$, $Q = 75^\\circ$ and side $PQ = 12$. What should you find first to get side $QR$?",
+   "hint": "sketch",
    "opts": [
     {
      "t": "Angle $R$",
@@ -4545,6 +4557,7 @@ window.UNITS.p4={
    "level": "On-level",
    "title": "A tow",
    "stem": "Two tugboats pull a barge with forces $\\langle 400, 150\\rangle$ and $\\langle 300, -250\\rangle$, in newtons.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",

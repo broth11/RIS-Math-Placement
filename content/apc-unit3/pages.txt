@@ -77,6 +77,7 @@ The function $f$ is periodic with period $4$. Its values for $0 \le x \le 3$ are
 = $3$ and $0$
 ?? (-3)%4==1 and (-6)%4==2
 @@frq On-level | A turning wheel
+%% sketch
 A wheel of radius $3$ m turns once every $12$ seconds, and $t$ is the time in seconds. A point on the rim starts at the lowest position, $0.5$ m above the ground.
 (a) [2] State the maximum height of the point and the period of the height.
 ~plan The wheel's diameter lifts the point from its lowest position.
@@ -205,6 +206,7 @@ Which angle is coterminal with $-\dfrac{\pi}{3}$?
 ~check Both point into quadrant IV.
 ?? simplify(-pi/3+2*pi-5*pi/3)==0
 @@frq Basic | Coordinates and ratios
+%% sketch
 The point $P = (-4, -3)$ is on the terminal side of an angle $\theta$.
 (a) [2] Find the distance from the origin to $P$, and state $\cos\theta$ and $\sin\theta$.
 ~plan Use the distance, then divide each coordinate by it.
@@ -249,6 +251,7 @@ A point moves on a circle of radius $6$ centred at the origin, starting at $(6, 
 = $(6\cos\theta, 6\sin\theta)$; $\dfrac{3\pi}{2}$
 ?? 6*sin(3*pi/2)==-6 and 6*cos(3*pi/2)==0
 @@frq On-level | Tangent as slope
+%% sketch
 The terminal side of $\theta$ lies on the line $y = -2x$ in quadrant II.
 (a) [2] Find a point on the side at distance $\sqrt5$ from the origin.
 ~plan In quadrant II, $x$ is negative and $y$ is positive.
@@ -268,6 +271,7 @@ The terminal side of $\theta$ lies on the line $y = -2x$ in quadrant II.
 = $\dfrac{2}{\sqrt5}$, $-\dfrac{1}{\sqrt5}$, $-2$
 ?? simplify((2/sqrt(5))**2+(1/sqrt(5))**2-1)==0
 @@frq Advanced | Reflections on the circle
+%% sketch
 An angle $\theta$ in quadrant I has $\cos\theta = a$ and $\sin\theta = b$.
 (a) [2] In terms of $a$ and $b$, give the coordinates on the unit circle for $\pi - \theta$ and $\pi + \theta$.
 ~plan Reflect the point and watch the signs.
@@ -420,6 +424,7 @@ What is $\tan\dfrac{4\pi}{3}$?
 = $\dfrac{5\pi}{6}$; $\dfrac12$
 ?? 29*pi/6-4*pi==5*pi/6
 @@frq Advanced | From one value
+%% sketch
 It is given that $\sin\theta = -\dfrac35$ and $\dfrac{3\pi}{2} < \theta < 2\pi$.
 (a) [2] Find $\cos\theta$ and $\tan\theta$.
 ~plan Use the unit circle, with the sign for quadrant IV.
@@ -651,6 +656,7 @@ The frequency of a sinusoidal function is $5$ cycles per $\pi$ units. What is it
 ~check Five such pieces fill a length of $\pi$.
 ?? simplify(5*(pi/5)-pi)==0
 @@mcq Exam style
+%% sketch
 A sinusoidal function has a maximum at $x = 1$ and the next minimum at $x = 4$. What is its period?
 * $6$ :: A half cycle is $3$.
 - $3$ :: That is only half a cycle. ::: Took maximum to minimum as a full period.
@@ -954,6 +960,7 @@ A tide has period $12.4$ hours. Which model has that period, with $t$ in hours?
 ~check At $t = 12.4$ the angle is a full turn.
 ?? simplify(2*pi/(2*pi/Rational(62,5))-Rational(62,5))==0
 @@mcq First step
+%% sketch
 A seat on a Ferris wheel is lowest at $t = 0$. Which function form is easiest to fit?
 * $h(t) = -a\cos(bt) + d$ :: It starts at its minimum.
 - $h(t) = a\sin(bt) + d$ :: It starts at the midline. ::: Ignored where the motion begins.
@@ -987,6 +994,7 @@ Daylight hours are modeled by $D(t) = 2.5\sin\left(\dfrac{2\pi}{365}(t - 80)\rig
 ~check There the sine is very close to one.
 ?? abs(80+Rational(365,4)-171)<Rational(1,2)
 @@frq Basic | A wheel
+%% sketch
 A Ferris wheel of radius $20$ m has its centre $22$ m above the ground. It turns once every $8$ minutes, and a rider starts at the bottom at $t = 0$.
 (a) [2] State the amplitude, midline and period of the rider's height $h(t)$.
 ~plan Read each value from the wheel.
@@ -1349,6 +1357,7 @@ What is $\sin\left(\arctan\dfrac34\right)$?
 = $\dfrac{\sqrt{1 - x^2}}{x}$
 ?? simplify(tan(acos(Rational(1,2)))-sqrt(1-Rational(1,4))/Rational(1,2))==0
 @@frq On-level | Use a calculator
+%% units
 (a) [2] Find all $\theta$ in $[0, 2\pi)$ with $\cos\theta = 0.3$.
 ~plan Arccosine gives one angle and symmetry gives the other.
 >> $\theta_1 = \arccos 0.3 \approx 1.266$ || The calculator value. || A1
@@ -1374,6 +1383,7 @@ What is $\sin\left(\arctan\dfrac34\right)$?
 = $1.4$ is not in the domain
 ?? 1.4>1
 @@frq Advanced | Inverses in context
+%% sketch
 A camera on the ground is $40$ m from the launch pad of a model rocket. When the rocket is $h$ metres high, the camera tilts at an angle $\theta = \arctan\left(\dfrac{h}{40}\right)$.
 (a) [2] Find $\theta$ in degrees when $h = 40$ and $h = 120$.
 ~plan Put each height into the inverse tangent.
@@ -1784,6 +1794,7 @@ Which is equivalent to $\dfrac{\sin 2x}{2\cos x}$ where $\cos x \ne 0$?
 = Shown
 ?? simplify(sin(pi/3)/(1-cos(pi/3))-(1+cos(pi/3))/sin(pi/3))==0
 @@frq On-level | Two angles
+%% sketch
 Angles $a$ and $b$ are in quadrant I with $\sin a = \dfrac{4}{5}$ and $\cos b = \dfrac{5}{13}$.
 (a) [2] Find $\cos a$ and $\sin b$.
 ~plan Use the unit circle for the missing values.
@@ -1861,6 +1872,7 @@ Which polar coordinates name the same point as $\left(3, \dfrac\pi4\right)$?
 ~check Both give the same rectangular pair.
 ?? simplify(-3*cos(5*pi/4)-3*cos(pi/4))==0 and simplify(-3*sin(5*pi/4)-3*sin(pi/4))==0
 @@mcq First step
+%% sketch
 To convert $(-1, \sqrt3)$ to polar form with $r > 0$, which angle should you use?
 * $\dfrac{2\pi}{3}$ :: The point is in quadrant II.
 - $-\dfrac\pi3$ :: That angle is in quadrant IV. ::: Used $\arctan(y/x)$ directly.

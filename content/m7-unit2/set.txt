@@ -82,6 +82,7 @@ A card balance is $-\$36.80$. A payment of $\$50$ is made, then a purchase of $\
 ~check After paying, the balance is zero.
 = $\$14.25$
 @@frq 3 | On-level | Two elevations
+%% sketch
 A lake surface is at $12\dfrac12$ m and its deepest point is at $-20\dfrac34$ m.
 
 (a) [2] How deep is the lake at this point?

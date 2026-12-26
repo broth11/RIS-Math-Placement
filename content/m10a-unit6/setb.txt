@@ -321,6 +321,7 @@ The hours of daylight on day $t$ are $D(t) = 12.2 + 1.6\sin\dfrac{2\pi(t - 80)}{
 = About $122$ days
 ?? near(365/R(3),122)
 @@frq 10 | On-level | From a tangent
+%% sketch
 $x$ is acute and $\tan x = \dfrac13$.
 (a) [4] Find $\sin 2x$ and $\cos 2x$.
 ~plan Build a right triangle from the tangent.

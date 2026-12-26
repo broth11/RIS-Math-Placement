@@ -198,6 +198,7 @@ The graph shows the temperature over $8$ hours.
 = $-3$ per hour
 ?? R(23-32,3)==-3
 @@frq On-level | A trip
+%% sketch
 Ben walks $400$ m in $5$ minutes, waits $3$ minutes, then walks back home in $4$ minutes.
 (a) [2] Describe the shape of the distance-from-home graph.
 ~plan Follow the distance from home through the walk, the wait and the return.
@@ -219,6 +220,7 @@ Ben walks $400$ m in $5$ minutes, waits $3$ minutes, then walks back home in $4$
 = Going back
 ?? R(400,5)<R(400,4)
 @@frq Advanced | Sketch and interpret
+%% sketch
 A tank is filled for $6$ minutes at $20$ L per minute from empty. Then it is left for $4$ minutes, and then drained at $30$ L per minute until empty.
 (a) [2] What is the largest amount of water in the tank?
 ~plan The tank holds most at the moment filling stops.

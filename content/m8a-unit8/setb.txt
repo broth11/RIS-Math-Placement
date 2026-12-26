@@ -13,6 +13,7 @@ Which equation matches the graph?
 ~check The left branch agrees, since $x = -1$ also gives $4$.
 ?? 4*1**2==4
 @@mcq 2 | From the focus
+%% sketch
 A parabola has its vertex at the origin and focus $(0, -2)$. Its equation is
 * $y = -\dfrac18 x^2$ :: $p = -2$, so $\dfrac{1}{4p} = -\dfrac18$.
 - $y = \dfrac18 x^2$ :: The focus is below the vertex, so $a$ is negative. ::: Dropped the negative sign of the focus height.
@@ -92,6 +93,7 @@ The graph of $y = ax^2$ passes through $(2, -12)$.
 = Narrower, opening downward
 ?? abs(-3)>1
 @@frq 2 | On-level | Level with the focus
+%% sketch
 A parabola has equation $y = \dfrac{1}{16}x^2$.
 (a) [2] Find its focus.
 ~plan Match the number under $x^2$ with $4p$, where $p$ is the height of the focus.

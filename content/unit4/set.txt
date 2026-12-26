@@ -316,6 +316,7 @@ $$f(x) = \begin{cases} x + 4 & x < -1 \\ x^2 & -1 \le x \le 2 \\ 4 & x > 2 \end{
 = Range $y \le 4$; jump at $x = -1$
 ?? -1+4==3 and (-1)**2==1
 @@frq 9 | On-level | Solving in pieces
+%% sketch
 $$f(x) = \begin{cases} 2x + 9 & x < -2 \\ x^2 - 4 & -2 \le x \le 3 \\ \sqrt{x + 1} + 3 & x > 3 \end{cases}$$
 (a) [2] Find $f(8)$ and $f(f(-5))$.
 ~plan Choose the rule by looking at the input each time.

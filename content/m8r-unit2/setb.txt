@@ -42,6 +42,7 @@ Which point does not move when it is reflected in the $y$-axis?
 ~check Changing the sign of $0$ leaves $0$, so $(0, 6)$ stays where it is.
 ?? -0==0
 @@mcq 4 | Name the turn
+%% sketch
 A rotation about the origin takes $(3, 4)$ to $(4, -3)$. The rotation is
 * $90^\circ$ clockwise :: The rule $(x, y) \to (y, -x)$ gives $(4, -3)$.
 - $90^\circ$ counterclockwise :: That gives $(-4, 3)$. ::: Turned the wrong way.
@@ -289,6 +290,7 @@ Triangle $1$ has vertices $(1, 1)$, $(4, 1)$ and $(4, 3)$. Triangle $2$ has vert
 = $(3, -2)$
 ?? (-2+5,-2)==(3,-2)
 @@frq 5,6,7 | Multistage | A garden plan
+%% units
 On a plan, a garden is a right triangle with sides $3$ cm, $4$ cm and $5$ cm. In the real garden, the shortest side is $12$ m.
 
 [[geo auto 320 190 | poly 0,0 4,0 0,3 | rt 0,0 4,0 0,3 | side 4,0 0,0 4 cm | side 0,0 0,3 3 cm | side 0,3 4,0 5 cm | name 2,-1.6 plan | poly 7,0 15,0 7,6 | rt 7,0 15,0 7,6 | side 7,0 7,6 12 m | name 11,-1.6 garden]]

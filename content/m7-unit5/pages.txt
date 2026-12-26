@@ -71,6 +71,7 @@ Printer A prints $84$ pages in $4$ minutes. Printer B prints $110$ pages in $5$ 
 = $15$ minutes
 ?? 330/22==15
 @@frq Advanced | Fractions in a rate
+%% units
 Noor runs $\dfrac34$ of a mile in $\dfrac18$ of an hour.
 
 (a) [3] Find the speed in miles per hour.

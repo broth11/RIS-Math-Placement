@@ -275,6 +275,7 @@ A workshop's weekly profit, in hundreds of dollars, is modeled by $P(x)$, where 
 ~rule Local and global extrema | the highest point on $0 \le x \le 9$
 ~check The graph is lower on both sides of $x = 6$.
 @@frq 19 | On-level | Selling lamps
+%% units
 A shop can sell $x$ hundred lamps if it sets the price at $75 - x^2$ dollars each. Its costs are $27x + 20$ hundred dollars.
 (a) [3] Show that the profit, in hundreds of dollars, is $P(x) = 48x - x^3 - 20$.
 ~plan Profit is money in minus money out. Money in is the number sold times the price.

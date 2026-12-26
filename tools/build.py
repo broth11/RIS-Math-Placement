@@ -217,7 +217,7 @@ def text(lines):
     return "\n".join(lines).strip()
 
 # The habit named under a question. The label and icon of each are in docs/js/app.js.
-HINTS = {"sketch", "unknown", "units", "estimate", "test"}
+HINTS = {"sketch", "unknown", "units", "estimate"}
 def hint(body, qid):
     """Take the '%% name' line out of a question. A question has at most one."""
     found = [l[2:].strip() for l in body if l.startswith("%%")]

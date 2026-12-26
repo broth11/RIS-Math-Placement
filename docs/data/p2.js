@@ -1630,6 +1630,7 @@ window.UNITS.p2={
      "level": "On-level",
      "title": "Two ends of a graph",
      "stem": "$h(x) = -5\\left(\\dfrac14\\right)^x$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -2373,6 +2374,7 @@ window.UNITS.p2={
      "level": "On-level",
      "title": "Change the time unit",
      "stem": "A culture of cells has size $N(t) = 300(8)^{t/6}$, where $t$ is in hours.",
+     "hint": "units",
      "parts": [
       {
        "label": "a",

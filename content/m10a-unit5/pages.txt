@@ -522,6 +522,7 @@ A car travels $240$ km at $v$ km/h. Which expression gives the time in hours?
 ~check At $60$ km/h the trip takes $4$ hours.
 ?? 240/60==4
 @@mcq Common mistake
+%% unknown
 One pipe fills a tank in $4$ hours and another in $6$ hours. How long do they take together?
 * $2.4$ hours :: Add the parts of the tank filled in one hour.
 - $5$ hours :: Together they are faster than either. ::: Averaged the times.

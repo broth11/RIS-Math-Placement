@@ -168,6 +168,7 @@ The number of square centimeters in the area of a square is equal to the number 
 = $s = 4$
 ?? 4**2==4*4
 @@frq 4 | On-level | Two numbers
+%% unknown
 One number is $5$ more than another number. Their product is $36$.
 (a) [3] Find all possible pairs of numbers.
 ~plan Call the smaller number $n$. The product gives a quadratic, so expect two pairs.

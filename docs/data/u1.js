@@ -2161,6 +2161,7 @@ window.UNITS.u1={
      "level": "Advanced",
      "title": "Sheets of paper",
      "stem": "A stack of $500$ sheets of paper is $5.2$ cm thick.",
+     "hint": "units",
      "parts": [
       {
        "label": "a",
@@ -7802,6 +7803,7 @@ window.UNITS.u1={
      "level": "Advanced",
      "title": "Choose the number",
      "stem": "In each statement, $k$ is a constant.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -11131,6 +11133,7 @@ window.UNITS.u1={
      "type": "mcq",
      "kind": "First step",
      "stem": "You want one absolute value inequality for $3 < x < 11$. What do you find first?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "The middle of the two ends, $7$",
@@ -15171,6 +15174,7 @@ window.UNITS.u1={
    "level": "On-level",
    "title": "There and back",
    "stem": "A hiker walks from a village to a lake at $4$ km/h and comes back on the same path at $6$ km/h. The whole walk takes $2\\tfrac12$ hours.",
+   "hint": "unknown",
    "parts": [
     {
      "label": "a",

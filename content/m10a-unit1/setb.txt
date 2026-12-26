@@ -55,6 +55,7 @@ The vertex of $y = f(x)$ is $(4, -6)$. What is the vertex of $y = 2f(x - 3)$?
 ~check Put $x = 7$ into the new rule: $2f(7 - 3) = 2f(4) = -12$.
 ?? 7-3==4 and 2*(-6)==-12
 @@mcq 3,6 | Conclusion
+%% sketch
 The parabola $y = ax^2 + bx + c$ has its vertex at $(4, -2)$ and passes through $(0, 6)$. What do you know about $b^2 - 4ac$?
 * It is positive :: The parabola opens upward from a point below the $x$-axis.
 - It is zero :: Is the vertex on the $x$-axis? ::: This would need the vertex to be on the $x$-axis.
@@ -199,6 +200,7 @@ Let $f(x) = -2x^2 - 16x - 21$.
 = $c > 11$
 ?? 256-8*(21+11)==0
 @@frq 4 | On-level | A number and its reciprocal
+%% unknown
 () [4] A positive number is $4$ more than its reciprocal. Find the exact value of the number.
 ~plan Write the sentence as an equation. Clear the fraction, and a quadratic appears that does not factor.
 >> $x = \dfrac1x + 4$ || Let $x$ be the number. Its reciprocal is $\tfrac1x$. || M1
@@ -264,6 +266,7 @@ The graph of $g(x) = a(x + 3)^2 + 4$ passes through $(-1, 2)$.
 = Left $3$; vertical shrink by $\tfrac12$ and reflection in the $x$-axis; up $4$
 ?? -R(1,2)*4+4==2
 @@frq 8 | On-level | Work back from the gap
+%% sketch
 () [4] For $0 \le x \le 3$, the greatest vertical distance between $y = k - x^2$ and $y = x^2 - 4x$ is $10$, and the first graph is above the second. Find $k$.
 ~plan Write the distance as usual, with $k$ still in it. Its vertex does not depend on $k$, so find that first.
 >> $(k - x^2) - (x^2 - 4x) = -2x^2 + 4x + k$ || Subtract the lower graph from the upper graph. || M1

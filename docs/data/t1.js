@@ -2089,6 +2089,7 @@ window.UNITS.t1={
      "level": "Advanced",
      "title": "From factors",
      "stem": "$h(x) = -(x + 2)(x - 1)^2$",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -7746,6 +7747,7 @@ window.UNITS.t1={
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "A graph is above the $x$-axis and falling at $x = 2$. Which is true there?",
+   "hint": "sketch",
    "opts": [
     {
      "t": "$f(2) = 0$",
@@ -9998,6 +10000,7 @@ window.UNITS.t1={
    "level": "On-level",
    "title": "Selling lamps",
    "stem": "A shop can sell $x$ hundred lamps if it sets the price at $75 - x^2$ dollars each. Its costs are $27x + 20$ hundred dollars.",
+   "hint": "units",
    "parts": [
     {
      "label": "a",

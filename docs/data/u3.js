@@ -1991,6 +1991,7 @@ window.UNITS.u3={
      "level": "Basic",
      "title": "Sum and difference",
      "stem": "Two numbers have a sum of $47$ and a difference of $11$.",
+     "hint": "unknown",
      "parts": [
       {
        "label": "a",
@@ -2065,6 +2066,7 @@ window.UNITS.u3={
      "level": "On-level",
      "title": "Crates of fruit",
      "stem": "A café buys $40$ crates of fruit for $\\$812$. A crate of mangoes costs $\\$26$ and a crate of bananas costs $\\$14$.",
+     "hint": "unknown",
      "parts": [
       {
        "label": "a",
@@ -2133,6 +2135,7 @@ window.UNITS.u3={
      "level": "Advanced",
      "title": "A river trip",
      "stem": "A boat travels $48$ km downstream in $2$ hours. The return trip of $48$ km upstream takes $3$ hours. The speed of the boat in still water and the speed of the current are constant.",
+     "hint": "unknown",
      "parts": [
       {
        "label": "a",
@@ -5120,6 +5123,7 @@ window.UNITS.u3={
      "level": "On-level",
      "title": "A drone",
      "stem": "A drone's height in meters after $t$ seconds is $h(t) = -2t^2 + 16t + 3$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -5187,6 +5191,7 @@ window.UNITS.u3={
      "level": "Advanced",
      "title": "Two parabolas",
      "stem": "Let $f(x) = x^2 - 4x + 1$ and $g(x) = -x^2 + 2x + 9$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -5303,6 +5308,7 @@ window.UNITS.u3={
      "type": "mcq",
      "kind": "Key idea",
      "stem": "Which describes the solutions of $(x - 2)(x + 5) < 0$?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$x < 2$",
@@ -5476,6 +5482,7 @@ window.UNITS.u3={
      "level": "Basic",
      "title": "Factor and sign",
      "stem": "",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -6824,6 +6831,7 @@ window.UNITS.u3={
    "type": "mcq",
    "kind": "Key idea",
    "stem": "The graphs of $y = |x - 1|$ and $y = k$ meet exactly once. What is $k$?",
+   "hint": "sketch",
    "opts": [
     {
      "t": "$1$",
@@ -7529,6 +7537,7 @@ window.UNITS.u3={
    "level": "On-level",
    "title": "Coffee and muffins",
    "stem": "At a café, $4$ coffees and $3$ muffins cost $390$ baht, and $2$ coffees and $5$ muffins cost $370$ baht.",
+   "hint": "unknown",
    "parts": [
     {
      "label": "a",
@@ -8072,6 +8081,7 @@ window.UNITS.u3={
    "level": "On-level",
    "title": "Parabola and line",
    "stem": "Consider $y = x^2 - 6x + 5$ and $y = 2x - 7$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -8462,6 +8472,7 @@ window.UNITS.u3={
    "level": "Multistage",
    "title": "A foot of a perpendicular",
    "stem": "The line $L$ passes through $A(0, 2)$ and $B(6, 5)$. The point $C$ is $(7, -2)$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -9232,6 +9243,7 @@ window.UNITS.u3={
    "type": "mcq",
    "kind": "Key idea",
    "stem": "For which value of $k$ does $|x + 3| = k$ have two solutions?",
+   "hint": "sketch",
    "opts": [
     {
      "t": "No value of $k$",
@@ -9801,6 +9813,7 @@ window.UNITS.u3={
    "level": "On-level",
    "title": "Is it a right angle",
    "stem": "",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -9945,6 +9958,7 @@ window.UNITS.u3={
    "level": "On-level",
    "title": "Two phone plans",
    "stem": "Plan A costs $200$ baht a month plus $3$ baht a minute. Plan B costs $320$ baht a month plus $1.5$ baht a minute.",
+   "hint": "unknown",
    "parts": [
     {
      "label": "a",
@@ -10484,6 +10498,7 @@ window.UNITS.u3={
    "level": "On-level",
    "title": "Above a level",
    "stem": "The height in meters of a ball at horizontal distance $x$ m is $h(x) = -x^2 + 6x + 1$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -11141,6 +11156,7 @@ window.UNITS.u3={
    "level": "Multistage",
    "title": "A V and a level",
    "stem": "Let $g(x) = 0.5|x + 4| - 3$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",

@@ -572,6 +572,7 @@ window.UNITS.a1={
      "level": "Advanced",
      "title": "How many solutions?",
      "stem": "Let $f(x) = x^2 - 8x + 10$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -3456,6 +3457,7 @@ window.UNITS.a1={
      "type": "mcq",
      "kind": "Conclusion",
      "stem": "A quadratic $f$ has a negative leading coefficient and **no** real roots. What is the solution of $f(x) < 0$?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "All real numbers",
@@ -5558,6 +5560,7 @@ window.UNITS.a1={
      "type": "mcq",
      "kind": "Conclusion",
      "stem": "The vertical distance between two graphs is $d(x) = -x^2 + 10x - 16$ for $2 \\le x \\le 4$. Where is it greatest?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "At $x = 3$",
@@ -5631,6 +5634,7 @@ window.UNITS.a1={
      "level": "Basic",
      "title": "A line above a parabola",
      "stem": "Let $f(x) = x + 6$ and $g(x) = x^2$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -5829,6 +5833,7 @@ window.UNITS.a1={
      "level": "On-level",
      "title": "Two parabolas",
      "stem": "Let $f(x) = -x^2 + 6x + 1$ and $g(x) = x^2 - 4x + 9$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -6280,6 +6285,7 @@ window.UNITS.a1={
      "type": "mcq",
      "kind": "Key idea",
      "stem": "Which function gives the area of a rectangle with width $2x$ and height $9 - x^2$?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$A(x) = 18x - x^3$",
@@ -12310,6 +12316,7 @@ window.UNITS.a1={
    "type": "mcq",
    "kind": "First step",
    "stem": "You want the greatest value of a quadratic $A(x)$ on a domain $p \\le x \\le q$. What must you check after finding the vertex?",
+   "hint": "sketch",
    "opts": [
     {
      "t": "Nothing, because the vertex always gives the greatest value",
@@ -15487,6 +15494,7 @@ window.UNITS.a1={
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "The parabola $y = ax^2 + bx + c$ has its vertex at $(4, -2)$ and passes through $(0, 6)$. What do you know about $b^2 - 4ac$?",
+   "hint": "sketch",
    "opts": [
     {
      "t": "It cannot be known without the equation",
@@ -16164,6 +16172,7 @@ window.UNITS.a1={
    "level": "On-level",
    "title": "A number and its reciprocal",
    "stem": "",
+   "hint": "unknown",
    "parts": [
     {
      "label": "",
@@ -16495,6 +16504,7 @@ window.UNITS.a1={
    "level": "On-level",
    "title": "Work back from the gap",
    "stem": "",
+   "hint": "sketch",
    "parts": [
     {
      "label": "",

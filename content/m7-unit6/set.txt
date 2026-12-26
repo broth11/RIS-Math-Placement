@@ -21,6 +21,7 @@ $12$ is what percent of $48$?
 ~check Four lots of $12$ make $48$.
 ?? R(12,48)==R(25,100)
 @@mcq 3 | Percent of
+%% estimate
 What is $35\%$ of $140$?
 * $49$ :: $0.35 \times 140$.
 - $4$ :: A percent of a number is a product. ::: Divided $140$ by $35$.
@@ -125,6 +126,7 @@ A hall has $300$ seats and $171$ of them are sold.
 = $69$
 ?? 0.8*300-171==69
 @@frq 3 | On-level | Muffins
+%% estimate
 A baker made $225$ muffins and sold $64\%$ of them.
 
 (a) [2] How many did the baker sell?
@@ -220,6 +222,7 @@ A jar holds $375$ sweets. Jo guesses $450$.
 = $360$
 ?? abs(360-375)/375==0.04
 @@frq 8 | On-level | Savings account
+%% units
 Mia deposits $\$1500$ at $4\%$ simple interest for $30$ months.
 
 (a) [2] Find the interest.

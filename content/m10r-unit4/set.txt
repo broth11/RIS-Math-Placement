@@ -149,6 +149,7 @@ A kite string is $70$ m long and makes $48^\circ$ with the ground. The hand hold
 = $53.2$ m
 ?? near(70*sin(rad(48))+1.2,53.2)
 @@frq 3,7 | On-level | A bearing
+%% sketch
 A plane flies $90$ km east and then $40$ km south.
 (a) [4] Find its distance and bearing from the start.
 ~plan East and then south make a right angle. A bearing starts at north, so the angle found from east needs $90^\circ$ added.
@@ -288,6 +289,7 @@ A parallelogram has sides $12$ and $8$, with an angle of $60^\circ$ between them
 = $4\sqrt7$
 ?? 64+48==112
 @@frq 10 | On-level | A picture frame
+%% sketch
 A carpenter builds a rectangular frame with sides $1.8$ m and $2.4$ m. A diagonal measures $3.1$ m.
 (a) [2] Are the corners right angles? Justify your answer.
 ~plan A right corner would make the diagonal the hypotenuse of a right triangle with the two sides.

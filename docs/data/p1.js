@@ -187,6 +187,7 @@ window.UNITS.p1={
      "type": "mcq",
      "kind": "Conclusion",
      "stem": "Water flows at a constant rate into a vase that is narrow at the bottom and gets wider toward the top. Let $h(t)$ be the height of the water at time $t$. Which describes the graph of $h$?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "Increasing and concave up",
@@ -2137,6 +2138,7 @@ window.UNITS.p1={
      "type": "mcq",
      "kind": "Common mistake",
      "stem": "A polynomial $p$ has zeros at $x = -2$ and $x = 5$, and it is not $0$ between them. What must be true on $(-2, 5)$?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$p$ has a local maximum",
@@ -3952,6 +3954,7 @@ window.UNITS.p1={
      "level": "Advanced",
      "title": "When is there a profit?",
      "stem": "A company sells $x$ hundred items, where $x \\ge 0$. Its profit, in thousands of dollars, is $P(x) = -x^3 + 9x^2 - 6x - 16$.",
+     "hint": "units",
      "parts": [
       {
        "label": "a",
@@ -10516,6 +10519,7 @@ window.UNITS.p1={
      "level": "Advanced",
      "title": "A piecewise story",
      "stem": "A pool holds $200$ liters. A hose adds $15$ liters per minute for $20$ minutes, then is turned off for $10$ minutes, and then the pool is drained at $25$ liters per minute until it is empty. Let $V(t)$ be the volume in liters after $t$ minutes.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -11448,6 +11452,7 @@ window.UNITS.p1={
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "A polynomial with real coefficients touches the $x$-axis at $x = -1$ and crosses it at $x = 4$. What is its least possible degree?",
+   "hint": "sketch",
    "opts": [
     {
      "t": "$2$",
@@ -12872,6 +12877,7 @@ window.UNITS.p1={
    "level": "On-level",
    "title": "A fish population",
    "stem": "The population of fish in a lake, in hundreds, after $t$ years is modeled by $N(t) = \\dfrac{60t + 20}{t + 4}$, where $t \\ge 0$.",
+   "hint": "units",
    "parts": [
     {
      "label": "a",
@@ -13719,6 +13725,7 @@ window.UNITS.p1={
    "level": "Multistage",
    "title": "A cubic from its zeros",
    "stem": "$p(x) = (x + 1)(x - 2)(x - 4)$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -13991,6 +13998,7 @@ window.UNITS.p1={
    "type": "mcq",
    "kind": "Key idea",
    "stem": "A balloon is inflated so that the volume of air rises at a constant rate. Its radius $r(t)$ grows. Which describes the graph of $r$?",
+   "hint": "sketch",
    "opts": [
     {
      "t": "Increasing and concave down",
@@ -14948,6 +14956,7 @@ window.UNITS.p1={
    "level": "Basic",
    "title": "Draw from words",
    "stem": "A rider starts at rest, speeds up for $4$ seconds, keeps the same speed until $t = 8$, and then slows down to rest at $t = 12$. Let $d(t)$ be the distance traveled.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -15339,6 +15348,7 @@ window.UNITS.p1={
    "level": "On-level",
    "title": "Where is it positive?",
    "stem": "The polynomial $q(x) = -(x + 1)(x - 2)^2$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -15508,6 +15518,7 @@ window.UNITS.p1={
    "level": "On-level",
    "title": "A sketch from facts",
    "stem": "A polynomial $p$ of degree $4$ has a negative leading coefficient and zeros $-3$, $0$ (multiplicity $2$) and $4$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",

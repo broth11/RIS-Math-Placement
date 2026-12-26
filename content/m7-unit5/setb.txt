@@ -1,4 +1,5 @@
 @@mcq 1 | Ratio with units
+%% units
 What is the ratio of $2$ hours to $45$ minutes in simplest form?
 * $8 : 3$ :: $120 : 45$ divided by $15$.
 - $2 : 45$ :: Both times need the same unit first. ::: Kept hours and minutes mixed.
@@ -149,6 +150,7 @@ The mass of a rope varies directly with its length. An $8$ m length has a mass o
 = $32$ m
 ?? R(56,10)/R(175,1000)==32
 @@frq 1,2,3 | Multistage | Running laps
+%% units
 Maya runs $5$ laps of a $400$ m track in $8$ minutes at a steady speed.
 
 (a) [2] Find her speed in meters per minute.

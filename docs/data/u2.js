@@ -15718,6 +15718,7 @@ window.UNITS.u2={
    "level": "On-level",
    "title": "Two numbers",
    "stem": "One number is $5$ more than another number. Their product is $36$.",
+   "hint": "unknown",
    "parts": [
     {
      "label": "a",

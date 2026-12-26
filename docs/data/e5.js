@@ -1052,6 +1052,7 @@ window.UNITS.e5={
      "level": "Advanced",
      "title": "Fruit prices",
      "stem": "Three mangoes and two papayas cost $165$ baht. Five mangoes and four papayas cost $295$ baht.",
+     "hint": "unknown",
      "parts": [
       {
        "label": "a",
@@ -2493,6 +2494,7 @@ window.UNITS.e5={
    "level": "On-level",
    "title": "Two numbers",
    "stem": "One number is $3$ more than twice another. Their sum is $27$.",
+   "hint": "unknown",
    "parts": [
     {
      "label": "a",
@@ -2541,6 +2543,7 @@ window.UNITS.e5={
    "level": "On-level",
    "title": "At a café",
    "stem": "Three coffees and two cakes cost $255$ baht. Five coffees and two cakes cost $365$ baht.",
+   "hint": "unknown",
    "parts": [
     {
      "label": "a",

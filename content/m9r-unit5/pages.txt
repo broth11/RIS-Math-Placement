@@ -251,6 +251,7 @@ What are the $x$-intercepts of $y = f(x)$ also called?
 >> Zeros, roots, or solutions of $f(x) = 0$ || Collect the usual names for these $x$-values.
 ~check In the example graph, $x^2 - 2x - 3$ is $0$ at $-1$ and at $3$.
 @@mcq Key idea
+%% sketch
 A parabola crosses the $x$-axis at $x = -2$ and $x = 6$. Where is its axis of symmetry?
 * $x = 2$ :: It is halfway between the zeros: $\tfrac{-2 + 6}{2} = 2$.
 - $x = 4$ :: This is half of the distance between the zeros. ::: Took the distance between the intercepts and halved it, but did not move to the middle point.
@@ -263,6 +264,7 @@ A parabola crosses the $x$-axis at $x = -2$ and $x = 6$. Where is its axis of sy
 >> The axis is the line $x = 2$ || Write it as an equation of a vertical line.
 ~check The line $x = 2$ is $4$ units from each intercept.
 @@mcq Conclusion
+%% sketch
 A parabola opens upward and its vertex is $(3, 5)$. How many solutions does $f(x) = 0$ have?
 * None :: The lowest point is above the $x$-axis.
 - One :: The vertex would have to be on the $x$-axis. ::: Counted a graph that only touches the axis, which would need the vertex at height $0$.
@@ -335,6 +337,7 @@ The graph shows $y = g(x)$.
 = $x = -4.24$ and $x = 0.24$
 ?? abs(max(solve(-x**2-4*x+1,x))-0.236)<0.001 and abs(min(solve(-x**2-4*x+1,x))+4.236)<0.001
 @@frq Advanced | Use the symmetry
+%% sketch
 A parabola has its vertex at $(4, -9)$, and one of its $x$-intercepts is $(1, 0)$.
 (a) [2] Find the other $x$-intercept.
 ~plan An $x$-intercept has a partner on the other side of the axis of symmetry, the same distance away.

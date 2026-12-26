@@ -1,4 +1,5 @@
 @@mcq 1 | Key idea
+%% sketch
 In a right triangle $ABC$ with the right angle at $C$, $\sin A = \dfrac{5}{13}$. What is $\cos B$?
 * $\dfrac{5}{13}$ :: The side opposite $A$ is the side next to $B$.
 - $\dfrac{12}{13}$ :: Which leg is next to angle $B$? ::: This is $\cos A$. Seen from $B$ the two legs change roles.
@@ -28,6 +29,7 @@ A leg next to a $35^\circ$ angle is $10$. Which is the hypotenuse?
 ~check This is about $12.2$, which is longer than the leg, as a hypotenuse must be.
 ?? near(10/cos(35*pi/180),12.2)
 @@mcq 3 | Conclusion
+%% sketch
 In a right triangle, the leg next to the angle $\theta$ is half as long as the hypotenuse. What is $\theta$?
 * $60^\circ$ :: $\cos 60^\circ = 0.5$.
 - $30^\circ$ :: Is the short leg next to $\theta$ or opposite it? ::: Used $\sin\theta = 0.5$. That needs the opposite leg to be half of the hypotenuse.
@@ -59,6 +61,7 @@ From the top of a $30$ m cliff, the angle of depression of a boat is $25^\circ$.
 ~check This is about $64$ m. The angle is less than $45^\circ$, so the distance should be more than the height.
 ?? near(30/tan(25*pi/180),64.3)
 @@mcq 7 | Key idea
+%% sketch
 Town $B$ is due southeast of town $A$. What is the bearing of $A$ from $B$?
 * $315^\circ$ :: From $B$ you look northwest, which is $360^\circ - 45^\circ$.
 - $135^\circ$ :: From which town are you looking? ::: This is the bearing of $B$ from $A$, the opposite direction.
@@ -174,6 +177,7 @@ A student stands on level ground, $35$ m from a building. The student's eyes are
 = $28.9$ m
 ?? near(35*tan(38*pi/180)+1.6,28.9)
 @@frq 3,7 | On-level | The way back
+%% sketch
 A ship is $30$ km west and $45$ km north of a port.
 (a) [4] Find the distance to the port and the bearing of the port from the ship.
 ~plan Stand at the ship. The port is to the east and to the south, so the bearing is between $090^\circ$ and $180^\circ$.
@@ -313,6 +317,7 @@ A wire $18$ m long runs from level ground to a point $9\sqrt3$ m up a vertical m
 = $9\sqrt6$ m
 ?? (9*sqrt(3))**2*2==(9*sqrt(6))**2
 @@frq 10 | On-level | Three points
+%% sketch
 A triangle has corners $A(-2, 1)$, $B(4, -1)$ and $C(6, 5)$.
 (a) [3] Find the squares of the three side lengths.
 ~plan The test uses squared lengths, so there is no need to take any roots.

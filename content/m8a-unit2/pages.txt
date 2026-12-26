@@ -85,6 +85,7 @@ A student says the slope of $3y = -2x + 9$ is $-2$. What is wrong?
 ~check At $x = 3$ this gives $y = 1$, and $3(1) = -6 + 9$.
 ?? solve(3*y+2*x-9,y)==[-R(2,3)*x+3]
 @@frq Advanced | Rearrange and graph
+%% sketch
 For $4x - 3y = 12$:
 (a) [2] Write it in slope-intercept form.
 ~plan Move the $x$ term across, then divide so that $y$ has coefficient $1$.

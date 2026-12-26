@@ -519,6 +519,7 @@ A drawer has $5$ black socks and $4$ gray socks. Two socks are taken at random, 
 = $\dfrac59$
 ?? 1-R(4,9)==R(5,9)
 @@frq Advanced | An unknown overlap
+%% sketch
 In a school, $70\%$ of students take a language, $45\%$ play a sport, and $12\%$ do neither.
 (a) [3] Find the percentage who do both.
 ~plan Those who do something are everyone except the "neither" group. Then solve for the overlap.
@@ -665,6 +666,7 @@ $P(A) = 0.55$, $P(B) = 0.4$ and $P(A \cup B) = 0.73$.
 = $0.55$
 ?? near(0.33/0.6,0.55)
 @@frq Advanced | Two draws with a condition
+%% sketch
 A pack holds $7$ working batteries and $3$ dead ones. Two are taken at random without replacement.
 (a) [2] Find the probability that at least one is dead.
 ~plan "At least one dead" is the opposite of "both work".
@@ -847,6 +849,7 @@ When do you need Bayes' formula?
 ~rule Bayes' formula
 ~check The known probability has the cause after the bar, and the wanted one has the result there.
 @@mcq First step
+%% sketch
 Machine X makes $60\%$ of the parts and machine Y makes $40\%$. Of these, $2\%$ from X and $5\%$ from Y are faulty. A part is faulty, and you want the probability that it came from Y. What do you find first?
 * $P(\text{faulty}) = 0.6(0.02) + 0.4(0.05)$ :: This is the denominator: every path that ends in "faulty".
 - $0.05 - 0.02$ :: The difference is not a probability of anything here. ::: Subtracted two conditional values that have different totals behind them.
@@ -907,6 +910,7 @@ A cafe buys $70\%$ of its bread from bakery A and $30\%$ from bakery B. Of the l
 = $0.517$
 ?? near(0.03/0.058,0.517)
 @@frq On-level | A screening test
+%% sketch
 $2\%$ of a population has a condition. A test is positive for $95\%$ of people with it and for $8\%$ of people without it.
 (a) [3] Find the probability that a random person tests positive.
 ~plan A positive result can come from someone with or without the condition.
@@ -1435,6 +1439,7 @@ $X \sim N(20, 9)$, written as $N(\mu, \sigma^2)$. Which standard deviation do yo
 >> $\sigma = \sqrt9 = 3$ || The calculator asks for the standard deviation.
 ~check With $\sigma = 3$, most values lie between about $11$ and $29$.
 @@mcq Conclusion
+%% sketch
 For a normal distribution, about $68\%$ of the values are within $1$ standard deviation of the mean. The mean is $170$ cm and the standard deviation is $8$ cm. About what percentage are taller than $178$ cm?
 * $16\%$ :: $32\%$ are outside, and half of these are on the right.
 - $32\%$ :: This includes the values below $162$ cm. ::: Gave both tails together.
@@ -1472,6 +1477,7 @@ The masses of apples are normally distributed with mean $150$ g and standard dev
 = $0.459$
 ?? near(ncdf(140,155,150,12),0.459)
 @@frq On-level | Bottles
+%% sketch
 A machine fills bottles with $X$ ml of juice, where $X$ is normal with mean $505$ and standard deviation $4$. A bottle is rejected if it has less than $498$ ml.
 (a) [2] Find the probability that a bottle is rejected.
 ~plan A bottle fails on the low side only, so find the area below $498$.
@@ -1502,6 +1508,7 @@ A machine fills bottles with $X$ ml of juice, where $X$ is normal with mean $505
 = $0.110$
 ?? near(ncdf(510,oo,505,4)/ncdf(498,oo,505,4),0.110)
 @@frq Advanced | Normal, then binomial
+%% sketch
 The time a student takes to travel to school is normal with mean $32$ minutes and standard deviation $5$ minutes. The student is late if it takes more than $40$ minutes.
 (a) [2] Find the probability of being late on one day.
 ~plan "Late" is the area to the right of $40$ minutes.
@@ -1534,6 +1541,7 @@ The time a student takes to travel to school is normal with mean $32$ minutes an
 @@page 12 | The inverse normal distribution | 3.09 | 11 | Probability distributions | C | mai
 Find a value, a mean or a standard deviation from a given probability.
 @@mcq First step
+%% sketch
 $X$ is normal, and you want the value $k$ with $P(X > k) = 0.1$. Your calculator uses the area on the **left**. Which area do you enter?
 * $0.9$ :: If $0.1$ is on the right, then $0.9$ is on the left.
 - $0.1$ :: This gives the value with $0.1$ below it. ::: Entered the tail that lies above the wanted value.
@@ -1559,6 +1567,7 @@ When do you use the inverse normal command instead of the normal cumulative comm
 ~rule Area under a density curve
 ~check A question that ends with "find the value of $k$" after giving a percentage calls for InvN.
 @@mcq Common mistake
+%% sketch
 You want the middle $80\%$ of a normal distribution. A student enters a left area of $0.8$ for the upper boundary. What should they enter?
 * $0.9$ :: The $20\%$ outside is split equally, with $10\%$ in each tail.
 - $0.8$ :: This puts all $20\%$ in the right tail. ::: Entered the middle share as though it all lay to the left.
@@ -1584,6 +1593,7 @@ A value in a normal distribution has the $z$-score $-1.5$. What does this mean?
 >> $x = \mu - 1.5\sigma$ || So the value is $1.5$ standard deviations below the mean.
 ~check With $\mu = 100$ and $\sigma = 10$, the value would be $85$.
 @@frq Basic | Find a boundary
+%% sketch
 Test scores are normal with mean $64$ and standard deviation $9$.
 (a) [2] $75\%$ of students score less than $a$. Find $a$.
 ~plan The given $75\%$ is already an area on the left, so InvN can use it directly.
@@ -1604,6 +1614,7 @@ Test scores are normal with mean $64$ and standard deviation $9$.
 = $78.8$
 ?? near(invn(0.95,64,9),78.8)
 @@frq On-level | The middle of the data
+%% sketch
 The lengths of fish in a lake are normal with mean $28$ cm and standard deviation $3.5$ cm.
 (a) [3] Find the interval, symmetric about the mean, that contains $90\%$ of the lengths.
 ~plan A symmetric middle of $90\%$ leaves equal tails.
@@ -1626,6 +1637,7 @@ The lengths of fish in a lake are normal with mean $28$ cm and standard deviatio
 = $4.72$ cm
 ?? near(invn(0.75,28,3.5)-invn(0.25,28,3.5),4.72)
 @@frq Advanced | Unknown mean and standard deviation
+%% sketch
 (a) [3] $X$ is normal with standard deviation $6$, and $P(X < 40) = 0.3$. Find the mean.
 ~plan Turn the probability into a $z$-score, which links the value, the mean and the spread.
 >> [[normal 43.1 6 | -oo 40 | mean μ | in 0.3]]

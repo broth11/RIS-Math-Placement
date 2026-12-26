@@ -77,6 +77,7 @@ window.UNITS.f9={
      "type": "mcq",
      "kind": "Key idea",
      "stem": "A parabola opens upward with vertex $(1, 2)$. How many real solutions does $y = 0$ have?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "infinitely many",

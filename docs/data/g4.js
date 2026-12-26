@@ -1500,6 +1500,7 @@ window.UNITS.g4={
      "level": "Advanced",
      "title": "Perimeter limit",
      "stem": "A rectangle has length $x + 6$ cm and width $x$ cm. Its perimeter is less than $40$ cm and more than $20$ cm.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -2915,6 +2916,7 @@ window.UNITS.g4={
    "level": "Multistage",
    "title": "Rent or buy",
    "stem": "A skate rental costs $\\$6$ each visit. Buying skates costs $\\$84$ and then $\\$2$ each visit.",
+   "hint": "unknown",
    "parts": [
     {
      "label": "a",

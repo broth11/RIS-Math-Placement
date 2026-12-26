@@ -123,6 +123,7 @@ Which is always true for a complex number $z = a + bi$ with $a$ and $b$ real?
 ~rule Modulus | squaring removes the root
 ~check With $z = 3 + 4i$, both sides are $25$.
 @@mcq 8,9 | First step
+%% sketch
 You want the greatest value of a quadratic $A(x)$ on a domain $p \le x \le q$. What must you check after finding the vertex?
 * Whether the vertex is inside the domain :: If it is outside, the greatest value is at an endpoint.
 - Whether $A(0)$ is positive :: This does not affect where the greatest value is. ::: Looked at a value that may not even be in the domain.

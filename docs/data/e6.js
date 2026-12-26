@@ -1438,6 +1438,7 @@ window.UNITS.e6={
      "level": "On-level",
      "title": "A trip",
      "stem": "Ben walks $400$ m in $5$ minutes, waits $3$ minutes, then walks back home in $4$ minutes.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -1524,6 +1525,7 @@ window.UNITS.e6={
      "level": "Advanced",
      "title": "Sketch and interpret",
      "stem": "A tank is filled for $6$ minutes at $20$ L per minute from empty. Then it is left for $4$ minutes, and then drained at $30$ L per minute until empty.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",

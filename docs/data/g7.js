@@ -562,6 +562,7 @@ window.UNITS.g7={
      "level": "Basic",
      "title": "Name and find",
      "stem": "",
+     "hint": "unknown",
      "parts": [
       {
        "label": "a",
@@ -631,6 +632,7 @@ window.UNITS.g7={
      "level": "On-level",
      "title": "A ratio of angles",
      "stem": "Two complementary angles are in the ratio $2 : 3$.",
+     "hint": "unknown",
      "parts": [
       {
        "label": "a",
@@ -705,6 +707,7 @@ window.UNITS.g7={
      "level": "Advanced",
      "title": "Two conditions",
      "stem": "The supplement of an angle is $30^\\circ$ more than twice the angle.",
+     "hint": "unknown",
      "parts": [
       {
        "label": "a",
@@ -1099,6 +1102,7 @@ window.UNITS.g7={
      "level": "Advanced",
      "title": "Two possible triangles",
      "stem": "An isosceles triangle has one angle of $50^\\circ$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -1289,6 +1293,7 @@ window.UNITS.g7={
      "type": "mcq",
      "kind": "Parallelogram",
      "stem": "A parallelogram has one angle of $65^\\circ$. What is the size of a neighbouring angle?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$115^\\circ$",
@@ -1631,6 +1636,7 @@ window.UNITS.g7={
      "type": "mcq",
      "kind": "Model",
      "stem": "A model has scale $1 : 50$ and is $12$ cm long. How long is the real object?",
+     "hint": "units",
      "opts": [
       {
        "t": "$600$ m",
@@ -1879,6 +1885,7 @@ window.UNITS.g7={
      "level": "Advanced",
      "title": "A garden drawing",
      "stem": "A rectangular garden is drawn $8$ cm by $5$ cm using $1$ cm to $1.5$ m.",
+     "hint": "units",
      "parts": [
       {
        "label": "a",
@@ -2187,6 +2194,7 @@ window.UNITS.g7={
    "type": "mcq",
    "kind": "Scale",
    "stem": "A model car has scale $1 : 24$ and is $18$ cm long. How long is the real car?",
+   "hint": "units",
    "opts": [
     {
      "t": "$42$ cm",
@@ -3186,6 +3194,7 @@ window.UNITS.g7={
    "level": "On-level",
    "title": "Three times as large",
    "stem": "The supplement of an angle is $3$ times its complement.",
+   "hint": "unknown",
    "parts": [
     {
      "label": "a",
@@ -3334,6 +3343,7 @@ window.UNITS.g7={
    "level": "On-level",
    "title": "A parallelogram",
    "stem": "Two neighbouring angles of a parallelogram are $k^\\circ$ and $(k + 40)^\\circ$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -3602,6 +3612,7 @@ window.UNITS.g7={
    "level": "Multistage",
    "title": "A map triangle",
    "stem": "Three towns form a triangle on a map with a scale of $1 : 25\\,000$. Two of the angles are $45^\\circ$ and $75^\\circ$, and one side is $4$ cm long.",
+   "hint": "units",
    "parts": [
     {
      "label": "a",

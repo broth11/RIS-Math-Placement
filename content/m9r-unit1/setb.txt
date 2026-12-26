@@ -162,6 +162,7 @@ A shop prints team shirts. The cost of an order is $C = 250 + 90n$ baht, where $
 = $55$ shirts
 ?? 250+90*55==5200
 @@frq 5 | On-level | A cyclist
+%% units
 A cyclist rides $150$ m in $20$ seconds at a steady speed.
 (a) [2] How far does the cyclist ride in $90$ seconds?
 ~plan The speed is steady, so distance and time grow in the same ratio.
@@ -332,6 +333,7 @@ The frame of a lantern is made from straight pieces of wire along the edges of a
 = $1344$ cm$^3$
 ?? 8*8+4*21==148 and 8*8*21==1344
 @@frq 5,8,9,11 | Multistage | A drone
+%% units
 A drone may fly only at heights from $45$ m to $75$ m.
 (a) [2] Write the allowed heights, $h$ meters, as an absolute value inequality.
 ~plan An absolute value measures distance from a center, so first find the middle of the allowed heights.

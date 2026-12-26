@@ -1887,6 +1887,7 @@ window.UNITS.e4={
      "level": "Advanced",
      "title": "Triangle under a line",
      "stem": "The line $3x + 4y = 24$ and the two axes make a triangle.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -5755,6 +5756,7 @@ window.UNITS.e4={
    "level": "Multistage",
    "title": "A parallel line",
    "stem": "A line passes through $(4, 5)$ and is parallel to $y = -\\dfrac12 x + 3$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",

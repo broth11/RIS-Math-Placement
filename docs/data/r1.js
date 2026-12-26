@@ -2439,6 +2439,7 @@ window.UNITS.r1={
      "level": "Advanced",
      "title": "Two units at once",
      "stem": "A sky train moves at $72$ km/h.",
+     "hint": "units",
      "parts": [
       {
        "label": "a",
@@ -3468,6 +3469,7 @@ window.UNITS.r1={
      "level": "Advanced",
      "title": "Integers in an interval",
      "stem": "",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -4615,6 +4617,7 @@ window.UNITS.r1={
      "level": "Advanced",
      "title": "Overlap or not",
      "stem": "",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -6640,6 +6643,7 @@ window.UNITS.r1={
    "level": "On-level",
    "title": "Water from a tap",
    "stem": "A tap fills a $1.5$ liter bottle in $20$ seconds.",
+   "hint": "units",
    "parts": [
     {
      "label": "a",
@@ -8286,6 +8290,7 @@ window.UNITS.r1={
    "level": "On-level",
    "title": "A cyclist",
    "stem": "A cyclist rides $150$ m in $20$ seconds at a steady speed.",
+   "hint": "units",
    "parts": [
     {
      "label": "a",
@@ -9027,6 +9032,7 @@ window.UNITS.r1={
    "level": "Multistage",
    "title": "A drone",
    "stem": "A drone may fly only at heights from $45$ m to $75$ m.",
+   "hint": "units",
    "parts": [
     {
      "label": "a",

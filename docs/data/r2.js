@@ -1193,6 +1193,7 @@ window.UNITS.r2={
      "type": "mcq",
      "kind": "Conclusion",
      "stem": "A graph has a lowest point at $(2, -5)$ and goes up forever on both sides. What is its range?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$(-\\infty, \\infty)$",
@@ -3067,6 +3068,7 @@ window.UNITS.r2={
      "level": "Advanced",
      "title": "The area between lines",
      "stem": "",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -3962,6 +3964,7 @@ window.UNITS.r2={
      "type": "mcq",
      "kind": "Common mistake",
      "stem": "A student says that the line perpendicular to $y = 4$ through $(3, 1)$ is $y = 1$. What should it be?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$y = 1$",
@@ -4591,6 +4594,7 @@ window.UNITS.r2={
      "level": "Basic",
      "title": "Use the formulas",
      "stem": "$P$ is $(-3, 8)$ and $Q$ is $(5, 2)$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -4678,6 +4682,7 @@ window.UNITS.r2={
      "level": "On-level",
      "title": "Exact lengths",
      "stem": "",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -4778,6 +4783,7 @@ window.UNITS.r2={
      "level": "Advanced",
      "title": "A circle and a triangle",
      "stem": "$AB$ is a diameter of a circle, with $A(-4, 1)$ and $B(2, 9)$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -7622,6 +7628,7 @@ window.UNITS.r2={
    "type": "mcq",
    "kind": "Key idea",
    "stem": "Which point is $5$ units from $(1, 2)$?",
+   "hint": "sketch",
    "opts": [
     {
      "t": "$(6, 7)$",

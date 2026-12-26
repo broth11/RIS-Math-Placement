@@ -580,6 +580,7 @@ window.UNITS.g2={
      "level": "Basic",
      "title": "Two sums",
      "stem": "",
+     "hint": "estimate",
      "parts": [
       {
        "label": "a",
@@ -1163,6 +1164,7 @@ window.UNITS.g2={
      "level": "Advanced",
      "title": "Points on a line",
      "stem": "Point $A$ is at $-2\\dfrac13$ on a number line. Point $B$ is at $1\\dfrac56$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -1321,6 +1323,7 @@ window.UNITS.g2={
      "type": "mcq",
      "kind": "Quotient",
      "stem": "What is $-4.8 \\div (-0.6)$?",
+     "hint": "estimate",
      "opts": [
       {
        "t": "$8$",
@@ -1426,6 +1429,7 @@ window.UNITS.g2={
      "level": "Basic",
      "title": "Products",
      "stem": "",
+     "hint": "estimate",
      "parts": [
       {
        "label": "a",
@@ -2055,6 +2059,7 @@ window.UNITS.g2={
    "level": "On-level",
    "title": "Two elevations",
    "stem": "A lake surface is at $12\\dfrac12$ m and its deepest point is at $-20\\dfrac34$ m.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -2794,6 +2799,7 @@ window.UNITS.g2={
    "level": "On-level",
    "title": "A number line",
    "stem": "On a number line, $P$ is at $-\\dfrac{7}{4}$ and $Q$ is $\\dfrac{11}{3}$ units to the right of $P$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",

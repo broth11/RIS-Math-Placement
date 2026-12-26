@@ -41,6 +41,7 @@ The point $(4, -7)$ is reflected in the $x$-axis. The image is
 ~check The point was $7$ below the axis and its image is $7$ above it.
 ?? (4,-(-7))==(4,7)
 @@mcq 4 | Turn a point
+%% sketch
 The point $(2, 5)$ is rotated $90^\circ$ counterclockwise about the origin. The image is
 * $(-5, 2)$ :: A quarter turn counterclockwise gives $(x, y) \to (-y, x)$.
 - $(5, -2)$ :: That is the turn clockwise. ::: Turned clockwise.

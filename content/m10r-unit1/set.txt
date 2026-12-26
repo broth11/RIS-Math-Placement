@@ -21,6 +21,7 @@ A polynomial graph falls on the left and rises on the right. Which is possible?
 ~rule End behavior
 ~check $f(-2) = -14$ is low and $f(2) = 14$ is high.
 @@mcq 5 | Common mistake
+%% sketch
 A graph is above the $x$-axis and falling at $x = 2$. Which is true there?
 * $f(2) > 0$ and $f$ is decreasing :: Position and direction are separate facts.
 - $f(2) < 0$ and $f$ is decreasing :: Above the axis means positive. ::: Above the axis means that the value is positive.

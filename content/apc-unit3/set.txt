@@ -65,6 +65,7 @@ Which equation is $y = \cos x$ shifted $\dfrac\pi6$ to the right and reflected i
 ~check At $x = \tfrac\pi6$ the value is $-1$.
 ?? -cos(pi/6-pi/6)==-1
 @@mcq 7 | Common mistake
+%% sketch
 A buoy rises and falls between $1.2$ m and $3.0$ m every $6$ seconds, starting at its lowest point. Which model fits?
 * $h = -0.9\cos\left(\dfrac{\pi t}{3}\right) + 2.1$ :: Low at $t = 0$, period $6$.
 - $h = 0.9\cos\left(\dfrac{\pi t}{3}\right) + 2.1$ :: That starts high. ::: Ignored the starting point.
@@ -392,6 +393,7 @@ Let $y = 2\tan\left(x + \dfrac\pi4\right)$.
 = $-1$
 ?? cos(pi/2)-sin(pi/2)==-1
 @@frq 13 | On-level | Point and complex number
+%% sketch
 (a) [3] Write $3 - 3i$ in the form $r(\cos\theta + i\sin\theta)$ with $0 \le \theta < 2\pi$.
 ~plan Find the modulus and the argument from the point.
 >> $r = \sqrt{18} = 3\sqrt2$ || Modulus. || A1

@@ -93,6 +93,7 @@ A $1.5$ L bottle of juice costs $\$2.40$. A $2$ L bottle costs $\$3.10$.
 = $p = 9h$, $\$99$
 ?? 9*11==27+72
 @@frq 3 | On-level | Smoothie
+%% units
 A smoothie uses $250$ mL of milk for every $2$ bananas.
 
 (a) [2] How much milk is needed for $7$ bananas?

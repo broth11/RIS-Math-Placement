@@ -115,6 +115,7 @@ The temperature in a fridge goes from a low of $1^\circ$C to a high of $6^\circ$
 = $x = 6$ or $x = \dfrac43$
 ?? abs(2*6-5)==7 and abs(2*R(4,3)-5)==R(4,3)+1
 @@frq 6 | On-level | Two runners
+%% units
 Mina runs $400$ m in $80$ s. Theo runs at $17$ km/h.
 
 (a) [3] Who is faster?
@@ -136,6 +137,7 @@ Mina runs $400$ m in $80$ s. Theo runs at $17$ km/h.
 = $2800$ m²
 ?? 62*45==2790
 @@frq 1,3 | Multistage | Number puzzle
+%% unknown
 Half of a number, plus $4$, is equal to one third of the same number, plus $7$.
 (a) [3] Find the number.
 ~plan Write each phrase as an expression in the unknown number, then set them equal.

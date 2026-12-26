@@ -563,6 +563,7 @@ Show the units in your working.
 = $5.49$ m
 ?? near(18*12*2.54/100,5.49)
 @@frq Advanced | Two units at once
+%% units
 A sky train moves at $72$ km/h.
 (a) [3] Change this speed to meters per second.
 ~plan A speed has two units, one of length and one of time, so each needs its own fraction.
@@ -809,6 +810,7 @@ A student writes $x \ge 3$ as $[3, \infty]$. What should be changed?
 = The temperature is at least $-5$ degrees and less than $4$ degrees.
 ?? True
 @@frq Advanced | Integers in an interval
+%% sketch
 (a) [2] List the integers in $(-3, 2]$.
 ~plan Write the interval as an inequality first, so that it is clear which ends belong.
 >> $-3 < x \le 2$ || Change the interval to an inequality. || M1
@@ -1050,6 +1052,7 @@ Solve each compound inequality and graph the solution.
 = $x < -4$ or $x \ge 2$
 ?? solveset(7-3*x>19,x,S.Reals)==Interval.open(-oo,-4) and solveset(7-3*x<=1,x,S.Reals)==Interval(2,oo)
 @@frq Advanced | Overlap or not
+%% sketch
 (a) [3] Solve $2x + 1 > 9$ and $5 - x > 3$.
 ~plan AND means one number must satisfy both, so solve each and then look for an overlap.
 >> $2x > 8$, so $x > 4$ || Subtract $1$, then divide by $2$. || A1

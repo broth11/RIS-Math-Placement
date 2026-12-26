@@ -347,6 +347,7 @@ To finish a challenge you must read at least $900$ pages. You have read $248$ pa
 = $15$
 ?? 248+45*15==923
 @@frq Advanced | Perimeter limit
+%% sketch
 A rectangle has length $x + 6$ cm and width $x$ cm. Its perimeter is less than $40$ cm and more than $20$ cm.
 
 (a) [3] Write and solve two inequalities for $x$.

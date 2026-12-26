@@ -217,6 +217,7 @@ Solve each equation.
 = $w = 6$
 ?? 9*6-5==4*6+25
 @@frq On-level | Brackets on both sides
+%% unknown
 (a) [3] Solve $3(2t + 1) = 4(t - 2) + 1$.
 ~plan Clear both brackets first. Then gather the variable on one side and the numbers on the other.
 >> $6t + 3 = 4t - 7$ || Multiply out both brackets, then combine $-8 + 1$. || M1

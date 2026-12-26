@@ -358,6 +358,7 @@ window.UNITS.a4={
      "level": "On-level",
      "title": "Restrict a parabola",
      "stem": "Let $f(x) = x^2 - 6x + 5$, with domain all real numbers.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",

@@ -1232,6 +1232,7 @@ $f(x) = (x + 1)^2(x - 3)$. For which values of $x$ is $f(x) > 0$?
 ~check Only the value taken to the right of $3$ came out positive.
 ?? [((x+1)**2*(x-3)).subs(x,i) for i in (-2,0,4)]==[-5,-3,25]
 @@mcq Conclusion
+%% sketch
 A graph crosses the $x$-axis at $x = -3$ and $x = 1$, touches it at $x = 4$, and has no other $x$-intercepts. What is the least possible degree?
 * $4$ :: Two single factors and one squared factor give $1 + 1 + 2$.
 - $3$ :: The point where it touches counts at least twice. ::: Counted the touching point once.
@@ -1246,6 +1247,7 @@ A graph crosses the $x$-axis at $x = -3$ and $x = 1$, touches it at $x = 4$, and
 ~rule Degree of a product | degrees add
 ~check Degree $3$ would leave only one for the point where the graph touches.
 @@frq Basic | Read a factored form
+%% sketch
 Let $f(x) = 3(x + 2)(x - 1)^2$.
 (a) [2] State the $x$-intercepts, and say whether the graph crosses or touches the axis at each one.
 ~plan Each factor gives an intercept, and its exponent tells you what happens there.
@@ -1300,6 +1302,7 @@ It crosses the $x$-axis at $x = 3$ and at one other point.
 = $a = \tfrac12$, and $y = -12$
 ?? (R(1,2)*(x+1)**2*(x-3)*(x+2)).subs(x,0)==-3 and (R(1,2)*(x+1)**2*(x-3)*(x+2)).subs(x,1)==-12
 @@frq Advanced | Work with an unknown intercept
+%% sketch
 A cubic $P(x) = a(x - 2)^2(x - k)$ passes through $(0, 12)$ and $(1, 2)$.
 (a) [4] Find $a$ and $k$.
 ~plan Two points give two equations. Look for the product $ak$ in both.
@@ -1649,6 +1652,7 @@ $f(x) = x^3 - 3x$ has a local maximum at $(-1, 2)$. A student says the greatest 
 ~check Even $f(2.5) = 8.125$ is already above $2$.
 ?? (x**3-3*x).subs(x,3)==18
 @@mcq Conclusion
+%% sketch
 A polynomial graph has exactly $3$ turning points and goes up at both ends. What can you conclude?
 * Its degree is even and at least $4$ :: Matching ends mean an even degree, and $3$ turning points need degree $4$ or more.
 - Its degree is exactly $4$ :: Degree $6$ can also have $3$ turning points. ::: Took the smallest possible degree as certain.

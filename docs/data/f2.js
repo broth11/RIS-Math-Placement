@@ -1269,6 +1269,7 @@ window.UNITS.f2={
      "level": "Advanced",
      "title": "Rearrange and graph",
      "stem": "For $4x - 3y = 12$:",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",

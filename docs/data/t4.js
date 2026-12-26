@@ -649,6 +649,7 @@ window.UNITS.t4={
      "type": "mcq",
      "kind": "Conclusion",
      "stem": "In a right triangle $\\sin\\theta = \\dfrac35$. What is $\\cos\\theta$?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$\\dfrac53$",
@@ -896,6 +897,7 @@ window.UNITS.t4={
      "level": "Advanced",
      "title": "From one ratio",
      "stem": "$\\theta$ is acute and $\\cos\\theta = \\dfrac{2}{3}$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -1224,6 +1226,7 @@ window.UNITS.t4={
      "level": "Basic",
      "title": "Two triangles",
      "stem": "",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -3224,6 +3227,7 @@ window.UNITS.t4={
      "type": "mcq",
      "kind": "Key idea",
      "stem": "The altitude from the right angle splits a right triangle into",
+     "hint": "sketch",
      "opts": [
       {
        "t": "a triangle and a square",
@@ -3723,6 +3727,7 @@ window.UNITS.t4={
      "level": "On-level",
      "title": "Two legs",
      "stem": "A ship sails $15$ km due north, then $20$ km due east.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -4015,6 +4020,7 @@ window.UNITS.t4={
      "type": "mcq",
      "kind": "Conclusion",
      "stem": "The space diagonal of a cube of side $s$ makes what angle with the base?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$35.3^\\circ$",
@@ -5173,6 +5179,7 @@ window.UNITS.t4={
    "level": "On-level",
    "title": "A bearing",
    "stem": "A plane flies $90$ km east and then $40$ km south.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -5395,6 +5402,7 @@ window.UNITS.t4={
    "level": "On-level",
    "title": "A picture frame",
    "stem": "A carpenter builds a rectangular frame with sides $1.8$ m and $2.4$ m. A diagonal measures $3.1$ m.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -5742,6 +5750,7 @@ window.UNITS.t4={
    "type": "mcq",
    "kind": "Key idea",
    "stem": "In a right triangle $ABC$ with the right angle at $C$, $\\sin A = \\dfrac{5}{13}$. What is $\\cos B$?",
+   "hint": "sketch",
    "opts": [
     {
      "t": "$\\dfrac{13}{5}$",
@@ -5874,6 +5883,7 @@ window.UNITS.t4={
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "In a right triangle, the leg next to the angle $\\theta$ is half as long as the hypotenuse. What is $\\theta$?",
+   "hint": "sketch",
    "opts": [
     {
      "t": "$30^\\circ$",
@@ -6018,6 +6028,7 @@ window.UNITS.t4={
    "type": "mcq",
    "kind": "Key idea",
    "stem": "Town $B$ is due southeast of town $A$. What is the bearing of $A$ from $B$?",
+   "hint": "sketch",
    "opts": [
     {
      "t": "$045^\\circ$",
@@ -6611,6 +6622,7 @@ window.UNITS.t4={
    "level": "On-level",
    "title": "The way back",
    "stem": "A ship is $30$ km west and $45$ km north of a port.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -6859,6 +6871,7 @@ window.UNITS.t4={
    "level": "On-level",
    "title": "Three points",
    "stem": "A triangle has corners $A(-2, 1)$, $B(4, -1)$ and $C(6, 5)$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",

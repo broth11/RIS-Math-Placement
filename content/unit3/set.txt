@@ -53,6 +53,7 @@ The graph of $y = |x|$ is moved $5$ units left and $2$ units down. Which is its 
 ~rule Absolute value graph | $h = -5$, $k = -2$
 ~check The vertex $(-5, -2)$ gives $|-5 + 5| - 2 = -2$.
 @@mcq 7 | Key idea
+%% sketch
 The graphs of $y = |x - 1|$ and $y = k$ meet exactly once. What is $k$?
 * $0$ :: Only the vertex touches the line.
 - $1$ :: That gives two meeting points, $x = 0$ and $x = 2$. ::: Took the horizontal position of the vertex.
@@ -167,6 +168,7 @@ A line has equation $4x + 3y = 24$.
 = $x = 2$, $y = -3$
 ?? solve([5*x+2*y-4,3*x-4*y-18],[x,y])=={x:2,y:-3}
 @@frq 5 | On-level | Coffee and muffins
+%% unknown
 At a café, $4$ coffees and $3$ muffins cost $390$ baht, and $2$ coffees and $5$ muffins cost $370$ baht.
 (a) [3] Find the price of a coffee and of a muffin.
 ~plan Two purchases give two equations in the same two prices.
@@ -285,6 +287,7 @@ The height in meters of a ball $t$ seconds after it is kicked is $h(t) = -4.9t^2
 = $2.55$ s
 ?? near(max(solve(-4.9*x**2+12*x+1.2,x)),2.55)
 @@frq 11 | On-level | Parabola and line
+%% sketch
 Consider $y = x^2 - 6x + 5$ and $y = 2x - 7$.
 (a) [3] Find the points of intersection.
 ~plan Equate the two expressions for $y$.
@@ -343,6 +346,7 @@ Consider $y = x^2 - 6x + 5$ and $y = 2x - 7$.
 = $c = 3$, point $(2, 9)$
 ?? discriminant(x**2-4*x+4,x)==0 and 4-2+7==9==3*2+3
 @@frq 1,3,4 | Multistage | A foot of a perpendicular
+%% sketch
 The line $L$ passes through $A(0, 2)$ and $B(6, 5)$. The point $C$ is $(7, -2)$.
 (a) [2] Find the equation of $L$.
 ~plan One of the given points sits on the $y$-axis, which gives the intercept.

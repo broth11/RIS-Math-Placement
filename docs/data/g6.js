@@ -514,6 +514,7 @@ window.UNITS.g6={
      "type": "mcq",
      "kind": "Find the whole",
      "stem": "$24$ is $30\\%$ of what number?",
+     "hint": "estimate",
      "opts": [
       {
        "t": "$80$",
@@ -567,6 +568,7 @@ window.UNITS.g6={
      "level": "Basic",
      "title": "Two percent questions",
      "stem": "",
+     "hint": "estimate",
      "parts": [
       {
        "label": "a",
@@ -641,6 +643,7 @@ window.UNITS.g6={
      "level": "On-level",
      "title": "A survey",
      "stem": "In a survey of $240$ people, $84$ chose swimming.",
+     "hint": "estimate",
      "parts": [
       {
        "label": "a",
@@ -715,6 +718,7 @@ window.UNITS.g6={
      "level": "Advanced",
      "title": "Working backward",
      "stem": "After spending $35\\%$ of her savings, Lin has $\\$52$ left.",
+     "hint": "unknown",
      "parts": [
       {
        "label": "a",
@@ -853,6 +857,7 @@ window.UNITS.g6={
      "type": "mcq",
      "kind": "Part",
      "stem": "What is $7.5\\%$ of $200$?",
+     "hint": "estimate",
      "opts": [
       {
        "t": "$26.7$",
@@ -958,6 +963,7 @@ window.UNITS.g6={
      "level": "Basic",
      "title": "Use the equation",
      "stem": "",
+     "hint": "estimate",
      "parts": [
       {
        "label": "a",
@@ -1693,6 +1699,7 @@ window.UNITS.g6={
      "type": "mcq",
      "kind": "Find the original",
      "stem": "A sale price is $\\$51$ after a $15\\%$ discount. What was the original price?",
+     "hint": "unknown",
      "opts": [
       {
        "t": "$\\$43.35$",
@@ -1746,6 +1753,7 @@ window.UNITS.g6={
      "level": "Basic",
      "title": "One discount, one markup",
      "stem": "",
+     "hint": "estimate",
      "parts": [
       {
        "label": "a",
@@ -2087,6 +2095,7 @@ window.UNITS.g6={
      "type": "mcq",
      "kind": "Reverse",
      "stem": "The total with $5\\%$ tax is $\\$84$. What was the price before tax?",
+     "hint": "unknown",
      "opts": [
       {
        "t": "$\\$79$",
@@ -2965,6 +2974,7 @@ window.UNITS.g6={
      "level": "On-level",
      "title": "A short loan",
      "stem": "Sam borrows $\\$1200$ at $6\\%$ simple interest for $18$ months.",
+     "hint": "units",
      "parts": [
       {
        "label": "a",
@@ -3232,6 +3242,7 @@ window.UNITS.g6={
    "type": "mcq",
    "kind": "Percent of",
    "stem": "What is $35\\%$ of $140$?",
+   "hint": "estimate",
    "opts": [
     {
      "t": "$4$",
@@ -3725,6 +3736,7 @@ window.UNITS.g6={
    "level": "On-level",
    "title": "Muffins",
    "stem": "A baker made $225$ muffins and sold $64\\%$ of them.",
+   "hint": "estimate",
    "parts": [
     {
      "label": "a",
@@ -4107,6 +4119,7 @@ window.UNITS.g6={
    "level": "On-level",
    "title": "Savings account",
    "stem": "Mia deposits $\\$1500$ at $4\\%$ simple interest for $30$ months.",
+   "hint": "units",
    "parts": [
     {
      "label": "a",
@@ -4463,6 +4476,7 @@ window.UNITS.g6={
    "type": "mcq",
    "kind": "Small percent",
    "stem": "What is $4\\%$ of $350$?",
+   "hint": "estimate",
    "opts": [
     {
      "t": "$1400$",
@@ -4519,6 +4533,7 @@ window.UNITS.g6={
    "type": "mcq",
    "kind": "Whole",
    "stem": "$27$ is $90\\%$ of what number?",
+   "hint": "estimate",
    "opts": [
     {
      "t": "$3$",
@@ -5238,6 +5253,7 @@ window.UNITS.g6={
    "level": "On-level",
    "title": "A receipt",
    "stem": "A bill of $\\$64.80$ includes $8\\%$ tax.",
+   "hint": "unknown",
    "parts": [
     {
      "label": "a",
@@ -5589,6 +5605,7 @@ window.UNITS.g6={
    "level": "Multistage",
    "title": "A television",
    "stem": "A shop buys a television for $\\$300$ and marks it up by $40\\%$.",
+   "hint": "units",
    "parts": [
     {
      "label": "a",
