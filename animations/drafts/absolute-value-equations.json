@@ -1,0 +1,26 @@
+{
+ "plan": 9, "title": "Absolute value equations: two cases", "source": "u1 page 12, second example, with the absolute value not yet isolated",
+ "mistake": "Writing only the positive case, or keeping x = 2, which does not satisfy the original equation.",
+ "scenes": [
+  {"scene": "the equation", "shows": ["|x - 1| + 5 = 2x"], "caption": "Solve for $x$.",
+   "say": ["Here we have an absolute value equation. The absolute value of x minus one, plus five, is equal to two x."]},
+  {"scene": "isolate the absolute value", "shows": ["-5 \\text{ below both sides}", "|x - 1| = 2x - 5"], "caption": "Isolate the absolute value.",
+   "say": ["First, we isolate the absolute value. Let's subtract five from both sides of the equation,", "giving us the equation: the absolute value of x minus one is equal to two x minus five."]},
+  {"scene": "two cases", "shows": ["x - 1 = 2x - 5", "x - 1 = -(2x - 5)"], "caption": "Write a positive and a negative case.",
+   "say": ["A number and its opposite have the same absolute value, so we need two cases.", "In the positive case, x minus one is equal to two x minus five.", "In the negative case, x minus one is equal to the opposite of the entire right-hand side.", "A common mistake is to write only the positive case."]},
+  {"scene": "positive case", "shows": ["x - 1 = 2x - 5", "-x \\text{ and } +5 \\text{ below both sides}", "4 = x"], "caption": "Solve the positive case.",
+   "say": ["Let's solve the positive case. We subtract x from both sides, and add five to both sides,", "so x could equal four."]},
+  {"scene": "negative case", "shows": ["x - 1 = -2x + 5", "+2x \\text{ and } +1 \\text{ below both sides}", "3x = 6", "x = 2"], "caption": "Solve the negative case.",
+   "say": ["In the negative case, we distribute the negative to every term.", "Then we add two x to both sides, and add one to both sides,", "giving us the equation: three x is equal to six. So x could equal two."]},
+  {"scene": "check x = 4", "shows": ["|4 - 1| + 5 = 2(4)", "3 + 5 = 8", "8 = 8"], "caption": "Substitute $4$ for $x$.",
+   "say": ["Now that we have our two possible solutions, we should check both of them in the original equation.", "We'll substitute four for x. The absolute value of three is three, and three plus five is eight.", "The right-hand side is also eight, so x equals four is a solution."]},
+  {"scene": "check x = 2", "shows": ["|2 - 1| + 5 = 2(2)", "1 + 5 = 4", "6 \\ne 4"], "caption": "Substitute $2$ for $x$.",
+   "say": ["Now we'll substitute two for x. The left-hand side is six, but the right-hand side is four.", "Therefore, x equals two is not a solution. We call x equals two an extraneous solution."]},
+  {"scene": "graph both sides", "shows": ["y = |x - 1| + 5", "y = 2x"], "caption": "The two sides meet only at $x = 4$.",
+   "say": ["Let's graph the original equation. Here's the left-hand side,", "and here's the right-hand side.", "The two functions meet only at x equals four. This verifies that x equals four is our only solution."]},
+  {"scene": "takeaways",
+   "say": ["So remember.", "We isolate the absolute value first.", "Then we write a positive case and a negative case,", "and we check for extraneous solutions in the original equation."]}
+ ],
+ "takeaways": ["Isolate the absolute value first.", "Write a positive case and a negative case.", "Check for extraneous solutions."],
+ "check": "x = 4: |3| + 5 = 8 and 2(4) = 8. x = 2: |1| + 5 = 6 but 2(2) = 4, so x = 2 is extraneous"
+}

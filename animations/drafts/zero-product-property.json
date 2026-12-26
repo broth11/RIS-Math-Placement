@@ -1,0 +1,26 @@
+{
+ "plan": 11, "title": "Zero-product property", "source": "new example",
+ "mistake": "Dividing both sides of x^2 = 5x by x, which gives only x = 5 and loses the solution x = 0.",
+ "scenes": [
+  {"scene": "the equation", "shows": ["x^2 = 5x"], "caption": "Solve for $x$.",
+   "say": ["Here we have a quadratic equation. x squared is equal to five x."]},
+  {"scene": "do not divide by x", "shows": ["\\dfrac{x^2}{x} = \\dfrac{5x}{x}", "x = 5"], "caption": "Dividing by $x$ loses a solution.",
+   "say": ["A common mistake is to divide both sides by x. That gives only x equals five.", "Since x could equal zero, and division by zero is undefined, we cannot divide by x. We would lose a solution."]},
+  {"scene": "make one side zero", "shows": ["x^2 = 5x", "-5x \\text{ below both sides}", "x^2 - 5x = 0"], "caption": "Set one side equal to zero.",
+   "say": ["Instead, we set one side equal to zero. Let's subtract five x from both sides of the equation,", "giving us the equation: x squared minus five x is equal to zero."]},
+  {"scene": "factor", "shows": ["x(x - 5) = 0"], "caption": "Factor out the common factor $x$.",
+   "say": ["Now we can factor. Both terms on the left-hand side have a common factor of x,", "so we have x times the quantity x minus five."]},
+  {"scene": "zero-product property", "shows": ["x = 0 \\quad \\text{or} \\quad x - 5 = 0"], "caption": "At least one factor is zero.",
+   "say": ["The product of these two factors is zero.", "The Zero Product Property says that at least one of these factors must be zero.", "So x equals zero, or x minus five equals zero."]},
+  {"scene": "both solutions", "shows": ["x = 0 \\quad \\text{or} \\quad x = 5"], "caption": "Solve each equation.",
+   "say": ["In the second equation, we add five to both sides.", "Therefore, x equals zero, or x equals five."]},
+  {"scene": "check with algebra", "shows": ["(0)^2 = 5(0), \\quad 0 = 0", "(5)^2 = 5(5), \\quad 25 = 25"], "caption": "Substitute $0$ and $5$ for $x$.",
+   "say": ["Let's check our answers by substituting them for x in the original equation.", "When x equals zero, both sides are equal to zero.", "When x equals five, both sides are equal to twenty-five. This verifies that both are solutions."]},
+  {"scene": "graph both sides", "shows": ["y = x^2", "y = 5x"], "caption": "The two sides meet at two points.",
+   "say": ["We can also see both solutions on a graph. Here's the left-hand side,", "and here's the right-hand side.", "They intersect at x equals zero and at x equals five."]},
+  {"scene": "takeaways",
+   "say": ["So remember.", "We set one side equal to zero before we factor.", "Then the Zero Product Property lets us set each factor equal to zero.", "We never divide both sides by a variable that could equal zero."]}
+ ],
+ "takeaways": ["Set one side equal to zero, then factor.", "Set each factor equal to zero.", "Never divide by a variable that could be zero."],
+ "check": "x = 0: 0 = 0. x = 5: 25 = 25. Dividing by x gives x = 5 only"
+}

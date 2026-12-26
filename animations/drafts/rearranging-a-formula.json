@@ -1,0 +1,24 @@
+{
+ "plan": 7, "title": "Rearranging a formula", "source": "e1 page 4, Common mistake question",
+ "mistake": "Dividing only P by 2, which gives l = P/2 - 2w. The term 2w must be divided by 2 as well.",
+ "scenes": [
+  {"scene": "the formula", "shows": ["P = 2l + 2w"], "caption": "Solve the formula for $l$.",
+   "say": ["Here we have the formula for the perimeter of a rectangle. P is equal to two l plus two w.", "We want to solve for l. That means that we isolate l on one side of the equation."]},
+  {"scene": "plan the steps", "shows": ["l \\to 2l \\to 2l + 2w \\text{ and back}"], "caption": "Use the same inverse operations.",
+   "say": ["We use the same inverse operations that we use to solve an equation with numbers. We treat P and w as if they were numbers.", "l is multiplied by two, and then two w is added. We undo the addition first, since that is the last operation to have happened to the l."]},
+  {"scene": "subtract 2w", "shows": ["-2w \\text{ below both sides}", "P - 2w = 2l"], "caption": "Subtract $2w$ from both sides.",
+   "say": ["Let's subtract two w from both sides of the equation,", "giving us the equation: P minus two w is equal to two l.", "P and two w are not like terms, so we cannot combine them."]},
+  {"scene": "divide by 2", "shows": ["\\dfrac{P - 2w}{2} = \\dfrac{2l}{2}", "l = \\dfrac{P - 2w}{2}"], "caption": "Divide both sides by $2$.",
+   "say": ["Two is multiplying l, so we divide both sides by two.", "Therefore, l is equal to P minus two w, all over two."]},
+  {"scene": "divide every term", "shows": ["l = \\dfrac{P}{2} - \\dfrac{2w}{2}", "l = \\dfrac{P}{2} - w"], "caption": "Divide every term by $2$.",
+   "say": ["We can also write this as two separate fractions.", "A common mistake is to divide only the P by two. Remember that we are dividing the entire side by two, and that affects each term.", "P is divided by two, and two w divided by two is w."]},
+  {"scene": "check with a rectangle", "shows": ["l = 5, \\; w = 3", "P = 2(5) + 2(3) = 16"], "caption": "Choose a rectangle to check.",
+   "say": ["Let's check our formula with a rectangle that has a length of five and a width of three.", "The perimeter is two times five, plus two times three, which is sixteen."]},
+  {"scene": "substitute", "shows": ["l = \\dfrac{16 - 2(3)}{2}", "l = \\dfrac{10}{2} = 5"], "caption": "Substitute $P = 16$ and $w = 3$.",
+   "say": ["Now we'll substitute sixteen for P and three for w in our new formula.", "Sixteen minus six is ten, and ten divided by two is five.", "This verifies that our formula gives the correct length."]},
+  {"scene": "takeaways",
+   "say": ["So remember.", "We use inverse operations to isolate the variable that we want.", "We treat the other variables as if they were numbers,", "and when we divide a side, we divide every term on that side."]}
+ ],
+ "takeaways": ["Use inverse operations to isolate the variable.", "Treat the other variables as numbers.", "Divide every term by the coefficient."],
+ "check": "l = 5, w = 3: P = 16 and (16 - 6)/2 = 5. The mistake gives 16/2 - 2(3) = 2, not 5"
+}

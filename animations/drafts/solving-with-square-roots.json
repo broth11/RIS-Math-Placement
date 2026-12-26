@@ -1,0 +1,26 @@
+{
+ "plan": 10, "title": "Solving with square roots: positive and negative", "source": "f9 page 2, first written question and Common mistake question",
+ "mistake": "Writing only the positive square root, so x = -7 is omitted in x^2 = 49 and x = -11 is omitted in (x + 3)^2 = 64.",
+ "scenes": [
+  {"scene": "first equation", "shows": ["x^2 = 49"], "caption": "Find every number with a square of $49$.",
+   "say": ["Here we have the equation x squared is equal to forty-nine.", "We are looking for every number that has a square of forty-nine."]},
+  {"scene": "two square roots", "shows": ["7 \\cdot 7 = 49", "(-7) \\cdot (-7) = 49"], "caption": "$49$ has two square roots.",
+   "say": ["Seven times seven is forty-nine,", "and negative seven times negative seven is also forty-nine.", "A positive number has two square roots, one positive and one negative."]},
+  {"scene": "write both solutions", "shows": ["x = \\pm\\sqrt{49}", "x = \\pm 7"], "caption": "Write $\\pm$ for both square roots.",
+   "say": ["To undo the square, we take the square root of both sides, and we write plus or minus.", "Therefore, x equals positive seven or negative seven.", "A common mistake is to write only x equals seven, and omit the negative solution."]},
+  {"scene": "graph both sides", "shows": ["y = x^2", "y = 49"], "caption": "The two sides meet at two points.",
+   "say": ["Let's check with a graph of the original equation. Here's the left-hand side,", "and here's the right-hand side.", "They intersect at x equals negative seven and at x equals seven. This verifies that there are two solutions."]},
+  {"scene": "second equation", "shows": ["(x + 3)^2 = 64"], "caption": "The square is already isolated.",
+   "say": ["Now let's solve an equation where the square is on a binomial. The quantity x plus three, squared, is equal to sixty-four."]},
+  {"scene": "take both square roots", "shows": ["x + 3 = \\pm\\sqrt{64}", "x + 3 = \\pm 8"], "caption": "Take both square roots.",
+   "say": ["The square is already isolated, so we take the square root of both sides,", "and x plus three is equal to positive or negative eight."]},
+  {"scene": "two equations", "shows": ["x + 3 = 8 \\quad \\text{or} \\quad x + 3 = -8", "-3 \\text{ below both sides of each}", "x = 5 \\quad \\text{or} \\quad x = -11"], "caption": "Subtract $3$ from both sides of each.",
+   "say": ["This gives us two equations. x plus three equals eight, or x plus three equals negative eight.", "Let's subtract three from both sides of each equation,", "and we get x equals five, or x equals negative eleven."]},
+  {"scene": "check both solutions", "shows": ["(5 + 3)^2 = 8^2 = 64", "(-11 + 3)^2 = (-8)^2 = 64"], "caption": "Substitute $5$ and $-11$ for $x$.",
+   "say": ["Let's check our answers by substituting them for x in the original equation.", "Five plus three is eight, and eight squared is sixty-four.", "Negative eleven plus three is negative eight, and the square of negative eight is also sixty-four.", "This verifies that both are solutions."]},
+  {"scene": "takeaways",
+   "say": ["So remember.", "We isolate the square first.", "Then we take both the positive and the negative square root,", "because a positive number has two square roots."]}
+ ],
+ "takeaways": ["Isolate the square first.", "A positive number has two square roots.", "If $x^2 = k$ and $k > 0$, then $x = \\pm\\sqrt{k}$."],
+ "check": "7^2 = 49 and (-7)^2 = 49. x = 5: 8^2 = 64. x = -11: (-8)^2 = 64"
+}

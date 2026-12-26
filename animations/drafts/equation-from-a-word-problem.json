@@ -1,0 +1,28 @@
+{
+ "plan": 8, "title": "Writing an equation from a word problem", "source": "new example",
+ "mistake": "Translating \"5 less than three times the price\" as 5 - 3h. That gives 3h = -11, a negative price.",
+ "scenes": [
+  {"scene": "the problem", "shows": ["\\text{A shirt costs 5 dollars less than}", "\\text{three times the price of a hat.}", "\\text{The shirt costs 16 dollars.}"], "caption": "Find the price of the hat.",
+   "say": ["A shirt costs five dollars less than three times the price of a hat. The shirt costs sixteen dollars.", "We want to find the price of the hat."]},
+  {"scene": "define the variable", "shows": ["h = \\text{the price of the hat, in dollars}"], "caption": "Define the variable.",
+   "say": ["First, we define the variable. Let h be the price of the hat, in dollars."]},
+  {"scene": "three times the price", "shows": ["\\text{three times the price of a hat}", "3h"], "caption": "Translate one phrase at a time.",
+   "say": ["Now we can translate each phrase into an operation.", "Three times the price of the hat is three h."]},
+  {"scene": "five less than", "shows": ["\\text{5 less than } 3h", "3h - 5"], "caption": "Subtract $5$ from $3h$.",
+   "say": ["Five less than three h means that we start with three h, and then we subtract five.", "So the expression is three h minus five."]},
+  {"scene": "the wrong order", "shows": ["5 - 3h \\ne 3h - 5"], "caption": "The order of subtraction matters.",
+   "say": ["A common mistake is to write five minus three h, because the five comes first in the sentence.", "Subtraction is not commutative, so the order matters. Five minus three h means three h less than five."]},
+  {"scene": "write the equation", "shows": ["3h - 5 = 16"], "caption": "Both sides are the price of the shirt.",
+   "say": ["This expression represents the price of the shirt, and the shirt costs sixteen dollars.", "Therefore, our equation is three h minus five is equal to sixteen."]},
+  {"scene": "add 5", "shows": ["+5 \\text{ below both sides}", "3h = 21"], "caption": "Add $5$ to both sides.",
+   "say": ["Now that we have our equation, we can solve it. Let's add five to both sides of the equation,", "giving us the equation: three h is equal to twenty-one."]},
+  {"scene": "divide by 3", "shows": ["\\dfrac{3h}{3} = \\dfrac{21}{3}", "h = 7"], "caption": "Divide both sides by $3$.",
+   "say": ["Three is multiplying h, so we divide both sides by three,", "and we get h equals seven. The hat costs seven dollars."]},
+  {"scene": "check with the problem", "shows": ["3 \\cdot 7 = 21", "21 - 5 = 16"], "caption": "Check with the original problem.",
+   "say": ["Let's check our answer in the original word problem.", "Three times seven dollars is twenty-one dollars, and five dollars less than that is sixteen dollars.", "This verifies that the price of the hat is seven dollars."]},
+  {"scene": "takeaways",
+   "say": ["So remember.", "We define the variable first.", "Then we translate each phrase into an operation.", "In a less than phrase, the amount that we subtract is written second."]}
+ ],
+ "takeaways": ["Define the variable first.", "Translate each phrase into an operation.", "\"5 less than $n$\" means $n - 5$."],
+ "check": "h = 7: 3(7) - 5 = 16. The mistake 5 - 3h = 16 gives h = -11/3, and a price cannot be negative"
+}
