@@ -14,6 +14,7 @@ The parts of each animation are stored apart, so that one can change without the
 
 - **Timing file:** `length` is the length of the recording in seconds, `starts` has one number for each line of the script, in order, and `script` is a fingerprint of the words that were recorded. If the fingerprint differs from the others for the same skill, that recording is out of date.
 - **Kokoro voices:** Michael and Heart, both American. `tools/narrate.py` holds their settings and records them. Run `python animations/tools/narrate.py animations/scripts/<skill>.json <output folder> [voices]`. The top of the file lists the packages and model files it needs.
+- **From the animation editor,** the Send button starts Claude Code with one request. What each request does is in `.claude/skills/animation-editor/SKILL.md`.
 - **To write the next scripts,** open this repository in Claude Code and ask for `/animation-scripts Solving equations 5`. The rules are in `.claude/skills/animation-scripts/SKILL.md`.
 - **In a script,** math is written in words, and `*word*` is spoken with stress.
 - **To make the silent page for the site,** run `node animations/tools/build.js <skill>`. It writes `docs/animations/<skill>.html`.
