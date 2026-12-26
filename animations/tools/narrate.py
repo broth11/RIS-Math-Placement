@@ -9,8 +9,7 @@ from misaki import en
 MODEL = os.environ.get('KOKORO', 'kokoro')
 SR, HOP = 24000, 600
 VOICES = {  # name: (mix of Kokoro voices, British pronunciation, careful t sounds, speed that gives about 168 words a minute)
-    'michael': ({'am_michael': 1}, 0, 0, 1), 'george': ({'bm_george': 1}, 1, 0, 1),
-    'heart': ({'af_heart': 1}, 0, 0, .94), 'bella': ({'af_bella': 1}, 0, 0, .98)}
+    'michael': ({'am_michael': 1}, 0, 0, 1), 'heart': ({'af_heart': 1}, 0, 0, .94)}
 TEMPOS = [1]
 
 
