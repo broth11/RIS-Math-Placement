@@ -5,6 +5,7 @@ An arithmetic sequence has $a_1 = 50$ and $a_2 = 43$. What is $a_6$?
 - $85$ :: The difference is negative. ::: Added where the sequence falls.
 - $22$ :: That is $50 - 4(7)$. ::: Used four steps.
 ~plan Count five steps from the first term.
+>> [[plot -0.6 8 -6 58 | dots 1,50 2,43 3,36 4,29 5,22 6,15 | tag 1,50 e a₁ | tag 6,15 e a₆ = ? | xl term number | yl term | step 1 10]] || From term $1$ to term $6$ there are $5$ steps.
 >> $a_6 = 50 + 5(-7) = 15$ || Apply the common difference five times.
 ~rule Arithmetic sequence
 ~check The terms run $50, 43, 36, 29, 22, 15$.
@@ -16,6 +17,7 @@ Over each equal interval, $p$ loses $12$ units and $q$ loses $12\%$. Which is co
 - Both are linear. :: A percent loss shrinks in size. ::: Treated a percent as a fixed amount.
 - Both are exponential. :: A fixed amount is not a factor. ::: Treated a fixed loss as a factor.
 ~plan Ask whether the change is an amount or a factor.
+>> [[plot -0.6 8 -10 110 | line -12,100 | fd 100*0.88^x ; 0 8 | step 1 20]] || One example with both starting at $100$. Solid: $p$. Dashed: $q$.
 >> Fixed amount for $p$, fixed factor $0.88$ for $q$ || Name each pattern.
 ~rule Linear and exponential change
 ~check From $100$, the values are $88, 76$ for $p$ and $88, 77.44$ for $q$.
@@ -28,6 +30,7 @@ Which statement about $y = 7\left(\dfrac{5}{3}\right)^x$ is true?
 - It is concave down. :: The coefficient is positive. ::: Took the base to set the bend.
 ~plan Compare the base with $1$ and check the sign.
 >> $\dfrac53 > 1$ and $7 > 0$ || Read the two numbers.
+>> [[plot -4 4 -4 44 | fn 7*(5/3)^x | pt 0,7 nw (0, 7) | step 1 10]] || The graph rises and gets steeper.
 ~rule Exponential limits | $b = \tfrac53$
 ~check Far to the left, at $-10$, the value is already tiny.
 ?? 7*Rational(5,3)**(-10)<0.1
@@ -49,6 +52,7 @@ A substance has a half-life of $30$ years and starts at $64$ grams. How much is 
 - $21.3$ grams :: The amount is not divided by $3$. ::: Divided by the number of periods.
 - $0$ grams :: Exponential decay never reaches $0$. ::: Took a linear loss.
 ~plan Count the half-lives.
+>> [[plot -8 110 -6 72 | fn 64*0.5^(x/30) ; 0 110 | pt 0,64 ne (0, 64) | pt 30,32 ne (30, 32) | pt 60,16 ne (60, 16) | pt 90,8 ne (90, ?) | xl years | yl grams | step 30 16]] || The amount halves every $30$ years, so there are three halvings.
 >> $64 \cdot \left(\dfrac12\right)^3 = 8$ || Halve three times.
 ~rule Exponential decay
 ~check Halving in turn: $32$, then $16$, then $8$.
@@ -60,6 +64,7 @@ A model predicts $200$ but the actual value is $188$. The residual and the model
 - $-12$, an underestimate :: A high model is an overestimate. ::: Matched a negative residual with a low model.
 - $12$, an overestimate :: The sign is wrong. ::: Kept the sign of predicted minus actual.
 ~plan Actual minus predicted.
+>> [[geo auto 200 150 | dot 0,12 | tag 0,12 e model 200 | dot 0,0 | tag 0,0 e actual 188 | arr 0,12 0,0 | tag 0,6 w residual ?]] || The actual value is below the prediction.
 >> $188 - 200 = -12$ || Subtract the prediction from the data.
 ~rule Over and under estimates
 ~check The model lies above the point.
@@ -71,6 +76,7 @@ $h(x) = (x^2 + 1)^{5}$. Which inner function $g$ gives $h = f \circ g$ with $f(x
 - $g(x) = x^2$ :: The $1$ is lost. ::: Left out part of the inside.
 - $g(x) = x^{10} + 1$ :: That expands the power wrongly. ::: Multiplied the exponents onto each term.
 ~plan Find what is being raised.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 f | part 7,0 11.48,0 11.48,1.2 7,1.2 | name 9.24,0.6 (x² + 1)⁵]] || $g$ is what happens first, inside the brackets.
 >> $g(x) = x^2 + 1$ || Read the bracket.
 ~rule Composite function
 ~check At $x = 1$: $2^5 = 32$.
@@ -82,6 +88,7 @@ $f$ is one-to-one with $f(3) = -5$ and $f(-5) = 8$. What is $f^{-1}(-5)$?
 - $-\dfrac15$ :: The inverse is not a reciprocal. ::: Took the reciprocal.
 - $5$ :: Only the sign changed. ::: Negated the number.
 ~plan Find the input that produced $-5$.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 3 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 f | part 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 −5]] || $f$ sends $3$ to $-5$, so $f^{-1}$ sends $-5$ back.
 >> $f^{-1}(-5) = 3$ || Read the pair backwards.
 ~rule Inverse points
 ~check $f(3) = -5$ confirms it.
@@ -105,6 +112,7 @@ The inverse of $y = \log_7(x + 2)$ is:
 - $y = \dfrac{1}{\log_7(x+2)}$ :: That is a reciprocal. ::: Took the inverse for a reciprocal.
 ~plan Swap and solve.
 >> $x = \log_7(y + 2)$, so $y = 7^x - 2$ || Write as a power and subtract.
+>> [[plot -4 8 -4 8 | fn ln(x+2)/ln(7) ; -1.99 8 | fd 7^x-2 ; -4 1.18 | dash 1,0 | vd -2 | ha -2 | step 2 2]] || The inverse is dashed. The asymptote $x = -2$ becomes $y = -2$.
 ~rule Finding an inverse
 ~check $(5, 1)$ on the log, since $\log_7 7 = 1$, gives $(1, 5)$ on the inverse.
 ?? 7**1-2==5
@@ -115,6 +123,7 @@ $f(x) = \log_5 x$ and $g(x) = \log_5 x + 2$. How is $g$ related to $f$?
 - It is $f$ stretched by $2$. :: Nothing multiplies. ::: Read a sum as a product.
 - It has a different vertical asymptote. :: The asymptote stays at $x = 0$. ::: Moved the asymptote with a vertical shift.
 ~plan Changes outside the function act on the outputs.
+>> [[plot -1 9 -3 5 | fd ln(x)/ln(5) ; 0.008 9 | fn ln(x)/ln(5)+2 ; 0.0004 9 | arr 5,1 5,3 | dots 5,1 1,0 1,2 | tag 5,2 e 2]] || Dashed: $y = f(x)$. Every point moves up $2$.
 >> Every output rises by $2$ || Read the added constant.
 ~rule Shifting a graph
 ~check $g(1) = 2$ while $f(1) = 0$.
@@ -138,6 +147,7 @@ Which is the solution of $\ln x = -1$?
 - $x = 1 - e$ :: That is not an inverse operation. ::: Subtracted instead of raising.
 ~plan Undo the logarithm.
 >> $x = e^{-1} \approx 0.37$ || Rewrite as a power.
+>> [[plot -0.5 4 -3 2 | fn ln(x) ; 0.05 4 | ha -1 | pt 0.368,-1 se (0.37, −1)]] || The graph is below the axis for $x$ between $0$ and $1$.
 ~rule Meaning of a logarithm
 ~check Since $e^{-1}$ is about $0.37$, its logarithm is $-1$.
 ?? abs(N(log(exp(-1)))+1)<1e-12
@@ -149,6 +159,7 @@ In the model $N(t) = 90 + 40\ln t$, what happens to $N$ when $t$ is multiplied b
 - It rises by $\ln 3$. :: The coefficient $40$ matters. ::: Dropped the coefficient.
 ~plan Subtract $N(t)$ from $N(3t)$.
 >> $40\ln 3$ || Use the difference of logarithms.
+>> [[plot -1 11 -20 220 | fn 90+40*ln(x) ; 1 11 | guide 1,90 3,90 | guide 3,90 3,133.9 | guide 3,133.9 9,133.9 | guide 9,133.9 9,177.9 | dots 1,90 3,133.9 9,177.9 | xl t | yl N | step 1 40]] || Each time $t$ is multiplied by $3$, the curve rises by the same step.
 ~rule Quotient law of logarithms
 ~check From $t = 2$ to $6$ the change is about $43.9$.
 ?? abs(N(40*log(3))-43.94)<0.01
@@ -159,6 +170,7 @@ A plot of $y$ on a logarithmic scale against $x$ is a line with negative slope. 
 - Logarithmic decay :: The variable $x$ is not logged. ::: Logged the wrong axis.
 - Exponential growth :: A negative slope means shrinking. ::: Ignored the sign of the slope.
 ~plan A line in $\log y$ means a constant factor, and a negative slope means the factor is below $1$.
+>> [[plot -1 7 -1 4 | line -0.4,3 | dots 0,3 | tag 3.5,1.6 ne slope log b | tag 0,3.3 w log a | yl log y | step 1 1]] || One example. Let $a$ be the value at $0$ and let $b$ be the factor for each step. The log of $y$ falls by the same amount each step, so $b$ is less than $1$.
 >> $y = a b^x$ with $0 < b < 1$ || Translate the line.
 ~rule Semi-log plot
 ~check A slope of $\log 0.5$ halves $y$ every step.
@@ -167,6 +179,7 @@ A plot of $y$ on a logarithmic scale against $x$ is a line with negative slope. 
 The seats in a hall form an arithmetic sequence by row: row $4$ has $26$ seats and row $15$ has $59$.
 (a) [2] Find the common difference and the number of seats in row $1$.
 ~plan Eleven steps separate the rows.
+>> [[plot -1 19 -6 70 | line 3,14 | guide 4,26 15,26 | guide 15,26 15,59 | pt 4,26 nw (4, 26) | pt 15,59 nw (15, 59) | tag 9.5,26 s 11 rows | tag 15,43 e 11d = 33 | xl row | yl seats | step 1 10]] || Let $d$ be the common difference. The rise is shared equally by the $11$ steps.
 >> $d = \dfrac{59 - 26}{11} = 3$ || Divide the change by the steps. || A1
 ~rule Term from a known term | arithmetic with $k = 4$ and $n = 15$
 >> Row $1$: $26 - 3 \cdot 3 = 17$ || Step back three rows. || A1
@@ -189,6 +202,7 @@ $\begin{array}{c|cccc} t & 0 & 3 & 6 & 9 \\ \hline r(t) & 500 & 400 & 320 & 256 
 (a) [2] Which is exponential and which is linear? Give a reason.
 ~plan Test ratios for one and differences for the other.
 >> $r$: ratios of $0.8$, so exponential || Divide neighbors. || A1
+>> [[plot -0.6 10 -50 560 | dots 0,500 3,400 6,320 9,256 | open 0,500 3,440 6,380 9,320 | line -20,500 | fd 500*0.8^(x/3) ; 0 10 | xl t | step 3 100]] || Solid points: $r$ is on a curve. Open points: $s$ is on a line.
 >> $s$: differences of $-60$, so linear || Subtract neighbors. || A1
 ~rule Linear and exponential change
 ~check The last ratio is $256 \div 320 = 0.8$.
@@ -214,6 +228,7 @@ $g(x) = -4(3)^x + 12$.
 ?? -4*3+12==0 and -4+12==8
 (b) [2] State whether $g$ is increasing or decreasing and its concavity, with a reason.
 ~plan Use the sign of the coefficient and the base.
+>> [[plot -4 3 -12 16 | fn 12-4*3^x | ha 12 | pt 0,8 ne (0, 8) | pt 1,0 ne (1, 0) | step 1 4]] || The graph falls and bends downward, below its asymptote.
 >> Decreasing and concave down || The coefficient is negative and the base exceeds $1$. || A1
 ~rule Exponential concavity
 >> The range is $(-\infty, 12)$. || Read the range from the asymptote. || A1
@@ -232,6 +247,7 @@ The value of a painting is $V(t) = 20\,000 (4)^{t/10}$ baht, with $t$ in years.
 ?? abs(N(4**(Rational(1,10)))-1.1487)<0.0001
 (b) [2] How many years does the value take to double?
 ~plan Set the factor equal to $2$.
+>> [[plot -1 12 -10000 100000 | fn 20000*4^(x/10) ; 0 11.4 | dots 0,20000 10,80000 | guide 0,40000 5,40000 | guide 5,0 5,40000 | pt 5,40000 nw (?, 40000) | xl t (years) | yl V (baht) | step 1 20000]] || Go across from twice the starting value to the curve, then down.
 >> $4^{t/10} = 2$, so $\dfrac{2t}{10} = 1$ || Write $4$ as $2^2$. || M1
 ~rule Matching exponents
 >> $t = 5$ || Solve the linear equation for the unknown. || A1
@@ -250,6 +266,7 @@ A phone loses charge so that its percent charge after $t$ hours is $C(t) = 100(0
 ?? abs(100*0.84**4-49.79)<0.01
 (b) [3] When does the charge fall to $10\%$?
 ~plan Isolate the power and take logarithms.
+>> [[plot -1.5 18 -10 110 | fn 100*0.84^x ; 0 18 | guide 0,10 13.2,10 | guide 13.2,0 13.2,10 | pt 13.2,10 ne (?, 10) | pt 4,49.8 ne (4, 49.8) | xl t (hours) | yl charge (%) | step 2 20]] || Go across from $10$ to the curve, then down.
 >> $0.84^t = 0.1$ || Divide by $100$. || M1
 >> $t = \dfrac{\ln 0.1}{\ln 0.84}$ || Use logarithms. || M1
 ~rule Power law of logarithms
@@ -261,6 +278,7 @@ A phone loses charge so that its percent charge after $t$ hours is $C(t) = 100(0
 The residuals of a model at six points are $-3.1, -0.2, 2.4, 2.9, 0.4, -2.6$.
 (a) [2] Describe the pattern and state what it suggests.
 ~plan Read the signs and sizes from left to right.
+>> [[plot -0.6 7 -4 4 | dots 1,-3.1 2,-0.2 3,2.4 4,2.9 5,0.4 6,-2.6 | yl residual | step 1 1]] || The points follow a curve.
 >> Negative, then positive, then negative: a curved pattern || Describe the shape. || A1
 >> The model type is not suitable. || Draw the conclusion. || R1
 ~rule Residual plot
@@ -278,6 +296,7 @@ The residuals of a model at six points are $-3.1, -0.2, 2.4, 2.9, 0.4, -2.6$.
 Let $f(x) = 1.8x + 32$ change Celsius to Fahrenheit, and $g(t) = 20 + 3t$ give the Celsius temperature after $t$ minutes.
 (a) [2] Find $f(g(5))$ and explain what it means.
 ~plan Evaluate $g$ first.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 5 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 f | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]] || Minutes to Celsius first, then Celsius to Fahrenheit.
 >> $g(5) = 35$ and $f(35) = 95$ || Inside first. || A1
 >> The temperature after $5$ minutes is $95$ degrees Fahrenheit. || Interpret. || R1
 ~rule Composite function
@@ -307,6 +326,7 @@ $f(x) = \sqrt{x - 1} + 2$.
 (b) [1] Describe the relationship between the two graphs.
 ~plan Use the mirror property.
 >> They are reflections of each other in the line $y = x$. || State the reflection. || A1
+>> [[plot -1 11 -1 11 | fn sqrt(x-1)+2 ; 1 11 | fd (x-2)^2+1 ; 2 5.16 | dash 1,0 | pt 1,2 nw (1, 2) | pt 2,1 se (2, 1) | step 1 1]] || Solid: $f$. Dashed: $f^{-1}$.
 ~rule Inverse graph
 ~check The point $(5, 4)$ reflects to $(4, 5)$.
 = Reflections in $y = x$
@@ -314,6 +334,7 @@ $f(x) = \sqrt{x - 1} + 2$.
 @@frq 9 | On-level | Between powers
 (a) [2] Without a calculator, give the two consecutive integers around $\log_5 80$.
 ~plan Compare $80$ with powers of $5$.
+>> [[plot -0.6 4 -12 140 | fn 5^x | ha 80 | pt 2,25 se (2, 25) | pt 3,125 se (3, 125) | guide 2.72,0 2.72,80 | step 1 20]] || The curve $y = 5^x$ reaches the height $80$ between $2$ and $3$.
 >> $25 < 80 < 125$ || Trap the number. || M1
 >> So $2 < \log_5 80 < 3$ || State the bounds. || A1
 ~rule Meaning of a logarithm
@@ -343,6 +364,7 @@ $h(x) = \log_4(x) - 1$.
 ~plan Reflect the asymptote with the graph.
 >> $h$: $x = 0$ || The argument approaches $0$. || A1
 >> $h^{-1}$: $y = 0$ || A reflection swaps them. || A1
+>> [[plot -5 9 -5 9 | fn ln(x)/ln(4)-1 ; 0.004 9 | fd 4^(x+1) ; -5 0.58 | dash 1,0 | step 2 2]] || Solid: $h$. Dashed: $h^{-1}$. The reflection swaps the asymptotes.
 ~rule Inverse graph
 ~check $4^{-20}$ is tiny.
 = $x = 0$ and $y = 0$
@@ -360,6 +382,7 @@ $k(x) = -2\ln(x - 1)$.
 ?? abs(N(-2*log(Rational(1,1000)))-13.82)<0.01
 (b) [2] Solve $k(x) = -4$.
 ~plan Isolate the logarithm and use $e$.
+>> [[plot -1 11 -6 6 | fn -2*ln(x-1) ; 1.05 11 | vd 1 | ha -4 | pt 8.389,-4 ne (?, −4) | pt 2,0 ne (2, 0) | step 1 2]] || Go across at the height $-4$ to the curve.
 >> $\ln(x - 1) = 2$ || Divide by $-2$. || M1
 >> $x = 1 + e^2$ || Undo the logarithm. || A1
 ~rule Meaning of a logarithm
@@ -397,6 +420,7 @@ $k(x) = -2\ln(x - 1)$.
 ~plan Combine, form a quadratic and check the domain.
 >> $x(x - 6) = 16$ || Use the product law. || M1
 ~rule Product law of logarithms
+>> [[plot -4 11 -4 7 | fn (ln(x)+ln(x-6))/ln(2) ; 6.011 11 | vd 6 | ha 4 | pt 8,4 nw (8, 4)]] || The left side exists only for $x > 6$.
 >> $x = 8$ or $x = -2$ || Factor $x^2 - 6x - 16 = 0$. || M1
 >> $x = 8$ only, since arguments must be positive || Reject $-2$. || A1
 ~rule Positive argument
@@ -415,6 +439,7 @@ Monthly sales (in thousands) are modeled by $S(t) = 6 + 5\ln t$, for $t \ge 1$ m
 ?? abs(N(6+5*log(12))-18.42)<0.01
 (b) [2] When do sales reach $20$ thousand?
 ~plan Isolate $\ln t$.
+>> [[plot -1.5 20 -2 26 | fn 6+5*ln(x) ; 1 20 | guide 0,20 16.4,20 | guide 16.4,0 16.4,20 | pt 16.4,20 nw (?, 20) | pt 1,6 se (1, 6) | xl t (months) | yl sales (thousands) | step 2 4]] || Go across from $20$ to the curve, then down.
 >> $\ln t = 2.8$ || Solve for the logarithm. || M1
 >> $t = e^{2.8} \approx 16.4$ months || Undo it. || A1
 ~rule Meaning of a logarithm
@@ -425,6 +450,7 @@ Monthly sales (in thousands) are modeled by $S(t) = 6 + 5\ln t$, for $t \ge 1$ m
 A semi-log plot of $\log_{10} y$ against $x$ passes through $(1, 2)$ and $(4, 1.1)$ in a straight line.
 (a) [2] Find the slope and intercept of the line.
 ~plan Use the two points.
+>> [[plot -1 6 -0.5 3 | line -0.3,2.3 | pt 1,2 ne (1, 2) | pt 4,1.1 ne (4, 1.1) | guide 1,1.1 1,2 | guide 1,1.1 4,1.1 | tag 1,1.55 w −0.9 | tag 2.5,1.1 s 3 | yl log y | step 1 1]] || The line falls $0.9$ over a run of $3$.
 >> Slope $\dfrac{1.1 - 2}{4 - 1} = -0.3$ || Divide the change. || A1
 ~rule Slope
 >> Intercept $2.3$ || Step back one unit from $(1, 2)$. || A1
@@ -451,6 +477,7 @@ Town A has $P(t) = 5000(1.04)^t$ people and town B has $Q(t) = 8000(1.01)^t$, $t
 ?? abs(5000*1.04**10-7401)<1 and abs(8000*1.01**10-8837)<1
 (b) [3] When does town A overtake town B?
 ~plan Set the models equal and use logarithms.
+>> [[plot -2 26 -1000 15000 | fn 5000*1.04^x ; 0 26 | fd 8000*1.01^x ; 0 26 | guide 16.1,0 16.1,9400 | pt 16.1,9400 nw (?, ?) | xl t (years) | yl people | step 2 3000]] || Solid: town A. Dashed: town B. They are equal at one time.
 >> $\left(\dfrac{1.04}{1.01}\right)^t = 1.6$ || Divide the two models. || M1
 ~rule Quotient rule
 >> $t = \dfrac{\ln 1.6}{\ln(1.04/1.01)}$ || Take $\ln$. || M1
@@ -470,6 +497,7 @@ Town A has $P(t) = 5000(1.04)^t$ people and town B has $Q(t) = 8000(1.01)^t$, $t
 $f(x) = 3^{x} + 1$ and $g(x) = x - 2$.
 (a) [2] Find $f(g(4))$ and $g(f(0))$.
 ~plan Inside function first.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 4 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 f | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]] || For $f(g(4))$, $g$ works first.
 >> $f(2) = 10$ || Since $g(4) = 2$. || A1
 >> $g(2) = 0$ || Since $f(0) = 2$. || A1
 ~rule Composite function
@@ -480,6 +508,7 @@ $f(x) = 3^{x} + 1$ and $g(x) = x - 2$.
 ~plan Substitute and watch the constant.
 >> $f(g(x)) = 3^{x - 2} + 1$ || Replace $x$ by $x - 2$. || A1
 >> Range $(1, \infty)$ || The power is positive. || A1
+>> [[plot -3 5 -1 14 | fn 3^(x-2)+1 | ha 1 | pt 2,2 se (2, 2) | step 1 2]] || The graph of $y = 3^{x - 2} + 1$ stays above $y = 1$.
 ~rule Exponential asymptote
 ~check The smallest interesting input, $2$, gives $2$.
 = $3^{x-2} + 1$; $(1, \infty)$
@@ -515,6 +544,7 @@ Let $p(x) = \log_2(x + 6) + \log_2(x - 1)$.
 ?? (2+6)*(2-1)==8
 (c) [2] Solve $p(x) > 3$.
 ~plan Use that $\log_2$ increases.
+>> [[plot -2 6 -4 7 | fn (ln(x+6)+ln(x-1))/ln(2) ; 1.009 6 | vd 1 | ha 3 | open 2,3 | step 1 1]] || The graph of $p$ is above the dashed line to the right of $x = 2$.
 >> $(x + 6)(x - 1) > 8$ on the domain || Compare the arguments. || M1
 >> $x > 2$ || Intersect with $x > 1$. || A1
 ~skip rule: using the increasing logarithm with the solved equation

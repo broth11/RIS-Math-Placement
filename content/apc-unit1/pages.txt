@@ -21,6 +21,7 @@ The graph of $f$ is shown, with turning points at $x = -1$ and $x = 3$. On which
 - $(1, \infty)$ :: This is about where the graph is concave up. ::: Confused decreasing with the way the graph bends.
 - $(3, \infty)$ :: The graph rises after $x = 3$. ::: Looked at where the graph is low, not at whether it is falling.
 ~plan Read the graph from left to right. Decreasing is about the direction of travel, not about height or bending.
+>> [[plot -4 6 -5 4 | fd (x^3/3-x^2-3*x)/3 | fn (x^3/3-x^2-3*x)/3 ; -1 3 | dots -1,0.556 3,-3]] || The solid part goes down from left to right.
 >> The graph falls from $x = -1$ to $x = 3$. || Follow the curve between the turning points.
 ~rule Increasing and decreasing
 >> $(-1, 3)$ || Give the answer as an interval of $x$-values.
@@ -35,6 +36,7 @@ $\begin{array}{c|ccccc} x & 0 & 2 & 4 & 6 & 8 \\ \hline f(x) & 5 & 9 & 12 & 14 &
 - Decreasing at a decreasing rate :: The values go up. ::: Read the shrinking changes as a shrinking function.
 - Increasing at a constant rate :: The changes are not equal. ::: Did not subtract neighboring values to compare the changes.
 ~plan The inputs are equally spaced, so subtract neighboring outputs. The signs give the direction and the sizes give the concavity.
+>> [[plot -1 9 -2 17 | dots 0,5 2,9 4,12 6,14 8,15 | seg 0,5 2,9 -- | seg 2,9 4,12 -- | seg 4,12 6,14 -- | seg 6,14 8,15 -- | step 1 2]] || Every piece rises, and each piece is less steep than the one before.
 >> $9 - 5 = 4$, $12 - 9 = 3$, $14 - 12 = 2$, $15 - 14 = 1$ || Subtract each value from the next one.
 >> All changes are positive and each is smaller than the last. || Describe the signs, then the sizes.
 ~rule Concavity
@@ -81,6 +83,7 @@ The graph of $g$ is made of three line segments.
 ?? min(-2,3,-1,1)==-2 and max(-2,3,-1,1)==3
 (b) [2] State the intervals where $g$ is increasing and where $g$ is decreasing.
 ~plan Each segment has one direction, so follow the graph segment by segment from left to right.
+>> [[plot -5 5 -4 5 | seg -4,-2 -1,3 cc | guide -1,3 2,-1 | seg 2,-1 4,1 cc]] || The solid pieces rise. The dashed piece falls.
 >> Increasing on $(-4, -1)$ and $(2, 4)$ || List the $x$-intervals of the segments that go up. || A1
 >> Decreasing on $(-1, 2)$ || List the $x$-interval of the segment that goes down. || A1
 ~rule Increasing and decreasing
@@ -104,6 +107,7 @@ $\begin{array}{c|ccccc} t & 0 & 1 & 2 & 3 & 4 \\ \hline V(t) & 200 & 170 & 146 &
 ~plan Concavity is about how the rate of change itself changes, so compare the changes with each other.
 >> $-30 < -24 < -18 < -12$ || Put the changes over equal time steps in order. || M1
 >> Concave up, because the rate of change is increasing. || Name the concavity and give the reason. || R1
+>> [[plot -0.4 4.6 -20 220 | dots 0,200 1,170 2,146 3,128 4,116 | seg 0,200 1,170 -- | seg 1,170 2,146 -- | seg 2,146 3,128 -- | seg 3,128 4,116 -- | xl t | yl V (liters) | step 1 40]] || Each piece falls less steeply than the one before, so the shape bends upward.
 ~rule Concavity
 ~check The differences of the changes are $6, 6, 6$, all positive.
 = Concave up, since the rate of change is increasing
@@ -151,6 +155,7 @@ The graph of $f$ is shown for $0 \le x \le 4$. Its turning points are at $x = 1$
 ~plan Find where each property holds, then look for the overlap.
 >> Concave up on $(2, 4)$ || The graph bends upward to the right of $x = 2$. || M1
 ~rule Point of inflection
+>> [[plot -1 5 -3 3 | fd x^3-6*x^2+9*x-2 ; 0 4 | fn x^3-6*x^2+9*x-2 ; 3 4 | dots 2,0]] || On the solid part the graph rises and bends upward. The bending changes at $x = 2$.
 >> Both hold on $(3, 4)$, where $f$ also increases. || Take the overlap with the increasing intervals. || A1
 ~check On $(3, 4)$ the graph rises and gets steeper.
 = $(3, 4)$
@@ -158,6 +163,7 @@ The graph of $f$ is shown for $0 \le x \le 4$. Its turning points are at $x = 1$
 (c) [2] A student says that $f$ is decreasing wherever $f(x)$ is negative. Use the graph to show that the student is wrong.
 ~plan One input where $f$ is negative but rising is enough. Look for a part of the graph below the axis that goes up.
 ~skip rule: reading height and direction from the graph
+>> [[plot -1 5 -3 3 | fd x^3-6*x^2+9*x-2 ; 0 4 | fn x^3-6*x^2+9*x-2 ; 0 0.268 | dots 0,-2]] || The solid part is below the axis and still rises.
 >> Just to the right of $x = 0$ the graph is below the $x$-axis: $f(0) = -2$. || Find a part of the graph with negative values. || M1
 >> There $f$ is increasing, so negative values do not mean that $f$ is decreasing. || State what this shows. || R1
 ~check The sign of $f$ is about height, and decreasing is about direction. They are separate facts.
@@ -174,6 +180,7 @@ $f(x) = x^2 + 3x$. What is the average rate of change of $f$ from $x = 1$ to $x 
 - $5$ :: That is the rate at one kind of midpoint estimate, not this calculation. ::: Put a single input into an expression such as $2x$ instead of using both ends.
 ~plan An average rate of change compares two points: change in output divided by change in input.
 >> $f(1) = 4$ and $f(4) = 28$ || Work out the output at each end.
+>> [[plot -1 5 -4 32 | fn x^2+3*x | seg 1,4 4,28 -- | guide 1,4 4,4 | guide 4,4 4,28 | pt 1,4 se (1, 4) | pt 4,28 nw (4, 28) | tag 2.5,4 s 3 | tag 4,16 e 24 | step 1 4]] || The average rate of change is the slope between the two points.
 >> $\dfrac{28 - 4}{4 - 1} = 8$ || Divide the change in output by the change in input.
 ~rule Average rate of change | $p = 1$, $q = 4$
 ~check A line from $(1, 4)$ rising $8$ for each of $3$ steps ends at $4 + 24 = 28$.
@@ -187,6 +194,7 @@ The average rate of change of $f$ on $[2, 6]$ is negative. What must be true?
 ~plan Write the rate as a fraction and look at which part can be negative.
 >> $\dfrac{f(6) - f(2)}{6 - 2} < 0$ || Write what the sentence says.
 ~rule Average rate of change | $p = 2$, $q = 6$
+>> [[plot -1 8 -1 7 | dots 2,5 6,2 | seg 2,5 6,2 -- | pt 2,5 n (2, f(2)) | pt 6,2 e (6, f(6))]] || A negative rate means the second point is lower.
 >> $f(6) - f(2) < 0$, so $f(6) < f(2)$ || The bottom is $4$, which is positive, so the top must be negative.
 ~check A graph can rise and then fall further, so it need not decrease the whole way.
 @@mcq Common mistake
@@ -197,6 +205,7 @@ A ball's height in meters after $t$ seconds is $h(t) = 1 + 20t - 4.9t^2$. What i
 - $-0.4$ m/s :: The height at $3$ s is larger than at $1$ s. ::: Subtracted the outputs and inputs in opposite orders.
 ~plan Find the two heights, then divide their difference by the time between them.
 >> $h(1) = 16.1$ and $h(3) = 16.9$ || Substitute both times.
+>> [[plot -0.3 4.4 -2 24 | fn 1+20*x-4.9*x^2 ; 0 4.13 | seg 1,16.1 3,16.9 -- | guide 1,16.1 3,16.1 | guide 3,16.1 3,16.9 | pt 1,16.1 nw (1, 16.1) | pt 3,16.9 ne (3, 16.9) | xl t (s) | yl h (m) | step 1 4]] || The ball goes up and comes down between the two points, so the slope between them is small.
 >> $\dfrac{16.9 - 16.1}{3 - 1} = 0.4$ || Divide the change in height by the change in time.
 ~rule Average rate of change | $p = 1$, $q = 3$
 ~check The ball goes up and comes back down between these times, so a small net rate is sensible.
@@ -226,6 +235,7 @@ The graph of $f$ is shown with four points marked. At which point is the rate of
 - $A$ :: The graph is flat at $A$. ::: Chose a turning point, where the rate of change is $0$.
 - $D$ :: The graph is falling at $D$. ::: Ignored the direction: the rate there is negative.
 ~plan Rate of change is steepness with a sign. Compare how fast the graph climbs at each point.
+>> [[plot -4 5 -8 8 | fd 4*x-x^3/3 ; -3.5 4 | seg -3,-5.33 -1,-5.33 -- | seg -0.8,-3.2 0.8,3.2 -- | seg 0.7,3.475 2.3,6.275 -- | seg 2.5,5.5 3.5,0.5 -- | pt -2,-5.33 sw A | pt 0,0 nw B | pt 1.5,4.875 nw C | pt 3,3 ne D]] || The short lines show the slope at each point.
 >> At $A$ the graph is flat, at $B$ it rises steeply, at $C$ it rises gently and at $D$ it falls. || Read the steepness and direction at each point.
 >> $B$ || Choose the steepest rise.
 ~rule Rate of change at a point
@@ -245,6 +255,7 @@ $\begin{array}{c|cccc} t & 0 & 5 & 10 & 15 \\ \hline P(t) & 1200 & 1450 & 1800 &
 ?? (1800-1200)/10==60
 (b) [2] Find the average rate of change from $t = 10$ to $t = 15$, and compare it with your answer to part (a).
 ~plan Use the last two columns, then set the two rates side by side.
+>> [[plot -1 17 -200 2600 | dots 0,1200 5,1450 10,1800 15,2300 | seg 0,1200 5,1450 -- | seg 5,1450 10,1800 -- | seg 10,1800 15,2300 -- | xl t (years) | yl P | step 5 400]] || The last piece is the steepest.
 >> $\dfrac{2300 - 1800}{15 - 10} = 100$ || Divide the change in population by the change in years. || M1
 ~rule Average rate of change | $p = 10$, $q = 15$
 >> $100$ people per year, so the town grows faster than in the first ten years. || Compare with $60$ people per year. || A1
@@ -290,6 +301,7 @@ The temperature of a cup of tea, in degrees Celsius, $t$ minutes after it is pou
 (b) [2] Find the average rate of change from $t = 5$ to $t = 10$, to three decimal places.
 ~plan The same calculation on the next five minutes.
 >> $T(10) = 42.66410\ldots$ || Substitute $t = 10$. || M1
+>> [[plot -0.6 12 -8 96 | fn 20+65*0.9^x ; 0 12 | seg 0,85 5,58.38 -- | seg 5,58.38 10,42.66 -- | dots 0,85 5,58.38 10,42.66 | xl t (min) | yl T (°C) | step 1 20]] || The second secant line is less steep than the first.
 >> $\dfrac{42.66410 - 58.38185}{5} = -3.144$ degrees per minute || Divide the change in temperature by $5$ minutes. || A1
 ~rule Average rate of change | $p = 5$, $q = 10$
 ~check The second drop is smaller, as expected when tea gets closer to room temperature.
@@ -307,6 +319,7 @@ The temperature of a cup of tea, in degrees Celsius, $t$ minutes after it is pou
 $g(x) = x^2 - 4x$.
 (a) [3] The average rate of change of $g$ from $x = 1$ to $x = k$, where $k > 1$, is $3$. Find $k$.
 ~plan Write the average rate with $k$ as the right endpoint, then solve the equation.
+>> [[plot -1 7 -5 14 | fn x^2-4*x | seg 1,-3 6,12 -- | pt 1,-3 sw (1, −3) | pt 6,12 nw (k, k² − 4k) | step 1 2]] || The line between the two points has the slope $3$.
 >> $\dfrac{(k^2 - 4k) - (-3)}{k - 1} = 3$ || Use $g(1) = -3$ and $g(k) = k^2 - 4k$. || M1
 ~rule Average rate of change | $p = 1$, $q = k$
 >> $\dfrac{(k - 1)(k - 3)}{k - 1} = 3$ || Factor the top, $k^2 - 4k + 3$. || M1
@@ -368,6 +381,7 @@ $\begin{array}{c|cccc} x & 0 & 2 & 4 & 6 \\ \hline f(x) & 1 & 5 & 13 & 25 \end{a
 - $f$ could be quadratic, with a graph that is concave down :: The rate of change is rising. ::: Mixed up the direction of concavity.
 - $f$ is exponential, because the values grow quickly :: The values are not multiplied by a constant. ::: Judged the type from fast growth alone.
 ~plan Take first differences, then differences of those.
+>> [[geo auto 330 130 | name 0,2 1 | name 3,2 5 | name 6,2 13 | name 9,2 25 | name 1.5,1 4 | name 4.5,1 8 | name 7.5,1 12 | seg 0.3,1.75 1.15,1.28 | seg 2.7,1.75 1.85,1.28 | seg 3.3,1.75 4.15,1.28 | seg 5.7,1.75 4.85,1.28 | seg 6.3,1.75 7.15,1.28 | seg 8.7,1.75 7.85,1.28 | name 3,0 4 | name 6,0 4 | seg 1.8,0.75 2.65,0.28 | seg 4.2,0.75 3.35,0.28 | seg 4.8,0.75 5.65,0.28 | seg 7.2,0.75 6.35,0.28]] || First differences in the middle row, second differences in the bottom row.
 >> First differences: $4, 8, 12$ || Subtract neighboring values.
 >> Second differences: $4, 4$ || Subtract the first differences.
 ~rule Second differences
@@ -383,6 +397,7 @@ What is the average rate of change of $q(x) = 2x^2 - x$ from $x = 1$ to $x = 3$?
 - $3$ :: That is the rate at $x = 1$. ::: Used the rate at one end for the whole interval.
 ~plan Compare the outputs at the two ends.
 >> $q(1) = 1$ and $q(3) = 15$ || Substitute the endpoints.
+>> [[plot -1 4 -3 18 | fn 2*x^2-x | seg 1,1 3,15 -- | guide 1,1 3,1 | guide 3,1 3,15 | pt 1,1 nw (1, 1) | pt 3,15 nw (3, 15) | tag 2.2,1 n 2 | tag 3,8 e 14 | step 1 3]] || Rise over run between the two points.
 >> $\dfrac{15 - 1}{3 - 1} = 7$ || Divide the change in output by the change in input.
 ~rule Average rate of change | $p = 1$, $q = 3$
 ~check For a quadratic the rate over an interval equals the rate at its middle: at $x = 2$ it is $4(2) - 1 = 7$.
@@ -396,6 +411,7 @@ A quadratic function has average rates of change $10$, $6$ and $2$ on three equa
 ~plan Find the constant change between the rates, then read its sign.
 >> $6 - 10 = 2 - 6 = -4$ || Subtract neighboring rates.
 ~rule Quadratic rates of change
+>> [[plot -0.5 4.6 -2 22 | dots 0,0 1,10 2,16 3,18 4,16 | seg 0,0 1,10 -- | seg 1,10 2,16 -- | seg 2,16 3,18 -- | seg 3,18 4,16 -- | tag 0.5,5 e slope 10 | tag 1.5,13 e slope 6 | tag 2.5,17 n slope 2 | tag 3.6,17.2 ne slope ? | step 1 4]] || One example with intervals of width $1$. The slopes drop by $4$ each time.
 >> $2 - 4 = -2$ || Continue the pattern.
 >> The rate of change is decreasing, so the graph is concave down. || Use the sign of the change.
 ~rule Concavity
@@ -410,6 +426,7 @@ $\begin{array}{c|cccc} x & 2 & 5 & 8 & 11 \\ \hline f(x) & 20 & 14 & 8 & 2 \end{
 ~plan A linear function has one rate everywhere. Check the rate on each interval.
 >> $\dfrac{14 - 20}{3} = \dfrac{8 - 14}{3} = \dfrac{2 - 8}{3} = -2$ || Find the rate on each of the three intervals. || M1
 ~rule Average rate of change
+>> [[plot -1 13 -2 24 | dots 2,20 5,14 8,8 11,2 | line -2,24 | step 1 4]] || All four points are on one line.
 >> The rate is the same on every interval, so $f$ could be linear. || State the conclusion. || R1
 ~rule Linear function
 ~check The inputs rise by $3$ and the outputs fall by $6$ every time.
@@ -430,6 +447,7 @@ $\begin{array}{c|ccccc} x & 0 & 1 & 2 & 3 & 4 \\ \hline g(x) & 3 & 4 & 9 & 18 & 
 
 (a) [2] Explain why $g$ could be quadratic.
 ~plan Look for a constant second difference.
+>> [[geo auto 330 130 | name 0,2 3 | name 3,2 4 | name 6,2 9 | name 9,2 18 | name 12,2 31 | name 1.5,1 1 | name 4.5,1 5 | name 7.5,1 9 | name 10.5,1 13 | seg 0.3,1.75 1.15,1.28 | seg 2.7,1.75 1.85,1.28 | seg 3.3,1.75 4.15,1.28 | seg 5.7,1.75 4.85,1.28 | seg 6.3,1.75 7.15,1.28 | seg 8.7,1.75 7.85,1.28 | seg 9.3,1.75 10.15,1.28 | seg 11.7,1.75 10.85,1.28 | name 3,0 4 | name 6,0 4 | name 9,0 4 | seg 1.8,0.75 2.65,0.28 | seg 4.2,0.75 3.35,0.28 | seg 4.8,0.75 5.65,0.28 | seg 7.2,0.75 6.35,0.28 | seg 7.8,0.75 8.65,0.28 | seg 10.2,0.75 9.35,0.28]] || First differences in the middle row, second differences in the bottom row.
 >> First differences: $1, 5, 9, 13$ || Subtract neighboring values. || M1
 >> Second differences are all $4$, so $g$ could be quadratic. || Subtract again and state the conclusion. || R1
 ~rule Second differences
@@ -443,6 +461,7 @@ $\begin{array}{c|ccccc} x & 0 & 1 & 2 & 3 & 4 \\ \hline g(x) & 3 & 4 & 9 & 18 & 
 >> $c = g(0) = 3$ and $g(1) = 2 + b + 3 = 4$ || Use the first two entries of the table. || M1
 ~rule Constant term | $g(0) = c$
 >> $g(x) = 2x^2 - x + 3$ || Solve $b = -1$ and write the function. || A1
+>> [[plot -1 5 -4 34 | dots 0,3 1,4 2,9 3,18 4,31 | fn 2*x^2-x+3 | step 1 4]] || The curve $y = 2x^2 - x + 3$ passes through every point of the table.
 ~check $g(4) = 32 - 4 + 3 = 31$, the last entry.
 = $g(x) = 2x^2 - x + 3$
 ?? [2*v*v-v+3 for v in [0,1,2,3,4]]==[3,4,9,18,31]
@@ -454,6 +473,7 @@ $\begin{array}{c|cccc} x & 1 & 3 & 5 & 7 \\ \hline h(x) & 4 & 14 & 32 & w \end{a
 (a) [3] Find the value of $w$.
 ~plan The inputs are equally spaced, so the changes in $h$ rise by a constant amount. Let $w$ be the missing output.
 >> $14 - 4 = 10$ and $32 - 14 = 18$ || Find the known changes. || M1
+>> [[geo auto 320 130 | name 0,2 4 | name 3,2 14 | name 6,2 32 | name 9,2 w | name 1.5,1 10 | name 4.5,1 18 | name 7.5,1 ? | name 3,0 8 | name 6,0 8 | seg 0.3,1.75 1.15,1.28 | seg 2.6999999999999997,1.75 1.85,1.28 | seg 3.3,1.75 4.1499999999999995,1.28 | seg 5.699999999999999,1.75 4.85,1.28 | seg 6.3,1.75 7.1499999999999995,1.28 | seg 8.7,1.75 7.85,1.28 | seg 1.8,0.75 2.65,0.28 | seg 4.2,0.75 3.35,0.28 | seg 4.8,0.75 5.6499999999999995,0.28 | seg 7.199999999999999,0.75 6.35,0.28]] || The bottom row must stay constant, because $h$ is quadratic.
 >> $18 - 10 = 8$, so the next change is $18 + 8 = 26$ || Continue the constant second difference. || M1
 ~rule Second differences
 >> $w = 32 + 26 = 58$ || Add the next change to the last known value. || A1
@@ -464,6 +484,7 @@ $\begin{array}{c|cccc} x & 1 & 3 & 5 & 7 \\ \hline h(x) & 4 & 14 & 32 & w \end{a
 ~plan Divide each change by the length of its interval, then see whether the rates rise or fall.
 >> Rates: $5, 9, 13$ || Divide the changes $10, 18, 26$ by $2$. || M1
 ~rule Average rate of change
+>> [[plot -1 8 -6 64 | dots 1,4 3,14 5,32 7,58 | seg 1,4 3,14 -- | seg 3,14 5,32 -- | seg 5,32 7,58 -- | tag 2,9 se slope 5 | tag 4,23 se slope 9 | tag 6,45 se slope 13 | step 1 10]] || Each piece is steeper than the one before.
 >> Concave up, because the rate of change is increasing. || State the concavity with its reason. || R1
 ~rule Concavity
 ~check A quadratic with a positive second difference opens upward.
@@ -479,6 +500,7 @@ $f$ is a quadratic function with $f(0) = 5$. Its average rate of change on $[0, 
 ~rule Average rate of change | $p = 2$, $q = 4$
 >> $4a = 8$, so $a = 2$ and $b = -3$ || Subtract the first equation from the second. || A1
 >> $f(x) = 2x^2 - 3x + 5$ || Put the values back into the form. || A1
+>> [[plot -1 5 -4 30 | fn 2*x^2-3*x+5 | seg 0,5 2,7 -- | seg 2,7 4,25 -- | dots 0,5 2,7 4,25 | tag 1,6 nw slope 1 | tag 3,16 nw slope 9 | step 1 5]] || The two secant lines have the slopes that were given.
 ~check $f(2) = 7$ and $f(4) = 25$, so the rates are $1$ and $9$.
 = $f(x) = 2x^2 - 3x + 5$
 ?? [(2*4-6+5-5)/2,(32-12+5-7)/2]==[1,9]
@@ -561,6 +583,7 @@ The graph of $f(x) = x^3 - 3x$ is shown for all real $x$. Its turning points are
 
 (a) [2] State the coordinates of the local maximum and the local minimum.
 ~plan Put each given $x$-value into $f$ to find the height.
+>> [[plot -3 3 -5 5 | fn x^3-3*x | pt -1,2 n (?, ?) | pt 1,-2 s (?, ?)]] || Read the highest and lowest points nearby.
 >> Local maximum $(-1, 2)$ || Substitute $x = -1$. || A1
 >> Local minimum $(1, -2)$ || Substitute $x = 1$. || A1
 ~rule Local and global extrema
@@ -664,6 +687,7 @@ A polynomial with real coefficients has zeros $2$ and $1 + 3i$. What is the leas
 - $4$ :: The real zero does not need a partner. ::: Gave the real zero a conjugate partner too.
 - $6$ :: Multiplicity is not needed here. ::: Counted the real and imaginary parts as separate zeros.
 ~plan Count every zero that must be there, including partners that are not listed.
+>> [[geo auto 230 230 | arr -4.05,0 4.05,0 | arr 0,-4.05 0,4.05 | tag 4.05,0 e Re | tag 0,4.05 n Im | arr 0,0 2,0 | dot 2,0 | tag 2,0 ne 2 | arr 0,0 1,3 | dot 1,3 | tag 1,3 e 1 + 3i | arr 0,0 1,-3 | dot 1,-3 | tag 1,-3 e 1 − 3i]] || Non-real zeros come in mirror pairs when the coefficients are real.
 >> $2$, $1 + 3i$, $1 - 3i$ || Add the conjugate of the non-real zero.
 ~rule Conjugate roots | $p = 1$, $q = 3$
 ~check $(x - 2)(x^2 - 2x + 10)$ has real coefficients and degree $3$.
@@ -699,6 +723,7 @@ $\begin{array}{c|cccccc} x & 0 & 1 & 2 & 3 & 4 & 5 \\ \hline f(x) & 0 & 0 & 6 & 
 - $4$ :: The third row is already constant. ::: Took one row of differences too many.
 - $5$ :: The number of points does not give the degree. ::: Used the number of steps in the table.
 ~plan Subtract repeatedly until a row is constant. That row number is the degree.
+>> [[geo auto 340 170 | name 0,3 0 | name 3,3 0 | name 6,3 6 | name 9,3 24 | name 12,3 60 | name 15,3 120 | name 1.5,2 0 | name 4.5,2 6 | name 7.5,2 18 | name 10.5,2 36 | name 13.5,2 60 | seg 0.3,2.75 1.15,2.28 | seg 2.7,2.75 1.85,2.28 | seg 3.3,2.75 4.15,2.28 | seg 5.7,2.75 4.85,2.28 | seg 6.3,2.75 7.15,2.28 | seg 8.7,2.75 7.85,2.28 | seg 9.3,2.75 10.15,2.28 | seg 11.7,2.75 10.85,2.28 | seg 12.3,2.75 13.15,2.28 | seg 14.7,2.75 13.85,2.28 | name 3,1 6 | name 6,1 12 | name 9,1 18 | name 12,1 24 | seg 1.8,1.75 2.65,1.28 | seg 4.2,1.75 3.35,1.28 | seg 4.8,1.75 5.65,1.28 | seg 7.2,1.75 6.35,1.28 | seg 7.8,1.75 8.65,1.28 | seg 10.2,1.75 9.35,1.28 | seg 10.8,1.75 11.65,1.28 | seg 13.2,1.75 12.35,1.28 | name 4.5,0 6 | name 7.5,0 6 | name 10.5,0 6 | seg 3.3,0.75 4.15,0.28 | seg 5.7,0.75 4.85,0.28 | seg 6.3,0.75 7.15,0.28 | seg 8.7,0.75 7.85,0.28 | seg 9.3,0.75 10.15,0.28 | seg 11.7,0.75 10.85,0.28]] || Keep taking differences until a row is constant.
 >> First differences: $0, 6, 18, 36, 60$ || Subtract neighboring values.
 >> Second: $6, 12, 18, 24$. Third: $6, 6, 6$ || Subtract again, twice.
 ~rule Constant differences
@@ -754,6 +779,7 @@ A polynomial $m$ of degree $4$ has real coefficients and leading coefficient $2$
 >> $m(x) = 2(x^2 + 2x + 1)(x^2 - 4x + 5)$ || Square $x + 1$. || M1
 ~rule Square of a binomial | $a = x$, $b = 1$
 >> $m(x) = 2x^4 - 4x^3 - 4x^2 + 12x + 10$ || Expand and collect like terms. || A1
+>> [[plot -4 5 -10 60 | fn 2*(x+1)^2*(x^2-4*x+5) | pt -1,0 s (−1, 0) | step 1 10]] || The graph touches the $x$-axis at $-1$. The non-real zeros do not show.
 ~check $m(0) = 10$, and the factored form gives $2 \cdot 1 \cdot 5 = 10$.
 = $2x^4 - 4x^3 - 4x^2 + 12x + 10$
 ?? expand(2*(x+1)**2*(x**2-4*x+5))==2*x**4-4*x**3-4*x**2+12*x+10
@@ -776,6 +802,7 @@ $f(x) = x^3 - 8x^2 + 22x - 20$.
 >> $x = \dfrac{6 \pm \sqrt{36 - 40}}{2}$ || Use the quadratic formula. || M1
 ~rule Quadratic formula | $a = 1$, $b = -6$, $c = 10$
 >> $x = 3 \pm i$ || Write $\sqrt{-4} = 2i$ and divide both terms by $2$. || A1
+>> [[plot -1 6 -12 12 | fn x^3-8*x^2+22*x-20 | pt 2,0 nw (2, 0) | step 1 4]] || The graph crosses the $x$-axis only once, so the other two zeros are not real.
 ~rule Imaginary unit
 ~check The two zeros are conjugates, and their sum with $2$ is $8$, as the $x^2$ coefficient says.
 = $x = 3 + i$ and $x = 3 - i$
@@ -799,6 +826,7 @@ $x + 1$ and $x - 3$ are factors of $f(x) = x^3 + ax^2 + bx + 6$.
 >> $(x + 1)(x - 3)(x - r) = x^3 - 4x^2 + x + 6$ || Let $r$ be the third zero, so that $x - r$ is its factor. || M1
 ~rule Factor theorem
 >> $3r = 6$, so $r = 2$ || Match the constant terms: $(1)(-3)(-r) = 3r$. || A1
+>> [[plot -3 5 -8 10 | fn x^3-4*x^2+x+6 | dots -1,0 2,0 3,0 | step 1 2]] || The graph crosses at all three zeros.
 ~rule Equal polynomials
 ~check The zero is confirmed by $f(2) = 8 - 16 + 2 + 6 = 0$.
 = $x = 2$
@@ -838,6 +866,7 @@ Solve $(x + 2)^2(x - 3) \le 0$.
 >> $(x + 2)^2 \ge 0$ for all $x$ || Look at the squared factor.
 ~rule A square is never negative | $u = x + 2$
 >> The product is $\le 0$ when $x - 3 \le 0$, so $x \le 3$ || Use the sign of the other factor.
+>> [[plot -5 5 -24 20 | fd (x+2)^2*(x-3) | fn (x+2)^2*(x-3) ; -5 3 | pt -2,0 n (−2, 0) | pt 3,0 se (3, 0) | step 1 4]] || The solid part is on or below the axis. At $x = -2$ the graph only touches it.
 ~check A test input left of every zero, $-5$, gives $9 \times (-8) = -72$.
 ?? (-5+2)**2*(-5-3)==-72
 @@mcq Conclusion
@@ -850,6 +879,7 @@ The graph of $f$ is shown, with zeros at $-3$, $0$ and $2$. On which set is $f(x
 - $[-3, 2]$ :: The graph dips below between $0$ and $2$. ::: Joined the first and last zeros into one interval.
 - $(-3, 0) \cup (2, \infty)$ :: The zeros make $f(x) = 0$, which is allowed. ::: Left out the endpoints for $\ge$.
 ~plan Read where the graph is at or above the $x$-axis, and keep the zeros because of $\ge$.
+>> [[plot -4 3 -8 8 | fd x*(x+3)*(x-2) | fn x*(x+3)*(x-2) ; -3 0 | fn x*(x+3)*(x-2) ; 2 3 | dots -3,0 0,0 2,0]] || The solid parts are on or above the $x$-axis.
 >> Above the axis on $(-3, 0)$ and $(2, \infty)$ || Follow the graph from left to right.
 >> $[-3, 0] \cup [2, \infty)$ || Include the three zeros.
 ~rule Interval notation
@@ -902,6 +932,7 @@ Solve $2x^2 + 5x > 3$.
 ~plan Find where the factors are zero, then decide where the product is positive.
 >> Zeros: $x = \dfrac12$ and $x = -3$ || Set each factor equal to zero. || A1
 ~rule Zero product property
+>> [[plot -5 3 -8 10 | fd 2*x^2+5*x-3 ; -3 0.5 | fn 2*x^2+5*x-3 ; -5 -3 | fn 2*x^2+5*x-3 ; 0.5 3 | open -3,0 0.5,0 | step 1 2]] || $y = 2x^2 + 5x - 3$ is above the axis outside its zeros.
 >> Positive outside the zeros || The parabola opens upward. || M1
 ~rule Sign of a quadratic | $a = 2$
 >> $(-\infty, -3) \cup \left(\dfrac12, \infty\right)$ || Use round brackets because the sign is strict. || A1
@@ -987,6 +1018,7 @@ $f$ is even with $f(3) = 7$, and $g$ is odd with $g(3) = 4$. What is $f(-3) + g(
 - $-11$ :: An even function keeps its sign. ::: Treated $f$ as odd too.
 - $-3$ :: The signs are the other way round. ::: Swapped the rules for even and odd.
 ~plan Use each symmetry on its own function.
+>> [[plot -5 5 -7 9 | pt 3,7 e (3, 7) | pt -3,7 w (−3, ?) | pt 3,4 e (3, 4) | pt -3,-4 w (−3, ?) | arr 2.7,7 -2.7,7 | arr 2.8,3.73 -2.8,-3.73 | step 1 2]] || Even: reflect in the $y$-axis. Odd: half a turn about the origin.
 >> $f(-3) = f(3) = 7$ || Use the even property.
 ~rule Even function
 >> $g(-3) = -g(3) = -4$, so the sum is $3$ || Use the odd property and add.
@@ -1001,6 +1033,7 @@ What kind of function is $p(x) = x^2 + x$?
 - Both even and odd :: Only the zero function is both. ::: Took a mix of powers to give both properties.
 ~plan One input that breaks each property is enough to rule it out.
 >> $p(1) = 2$ and $p(-1) = 0$ || Test a pair of opposite inputs.
+>> [[plot -4 3 -2 8 | fn x^2+x | pt 1,2 se (1, 2) | pt -1,0 nw (−1, 0)]] || The two points are not mirror images, and not half a turn apart.
 >> $p(-1) \ne p(1)$ and $p(-1) \ne -p(1)$ || Compare with both conditions.
 ~rule Even function
 ~check $p(-x) = x^2 - x$ matches neither $x^2 + x$ nor $-x^2 - x$.
@@ -1029,6 +1062,7 @@ $f(x) = x^4 - 3x^2 + 1$ and $g(x) = 2x^3 + x$.
 >> $f(-x) = x^4 - 3x^2 + 1 = f(x)$ || Even powers remove the minus signs. || AG
 ~rule Sign of a power
 >> So $f$ is even. || State the conclusion. || R1
+>> [[plot -3 3 -3 7 | fn x^4-3*x^2+1]] || The graph is symmetric in the $y$-axis.
 ~check The graph has equal heights on both sides of the $y$-axis, since $f(2) = f(-2) = 5$.
 = $f(-x) = f(x)$
 ?? expand((-x)**4-3*(-x)**2+1-(x**4-3*x**2+1))==0
@@ -1037,6 +1071,7 @@ $f(x) = x^4 - 3x^2 + 1$ and $g(x) = 2x^3 + x$.
 >> $g(-x) = 2(-x)^3 + (-x) = -2x^3 - x$ || Replace $x$ by $-x$. || M1
 ~rule Sign of a power
 >> $g(-x) = -g(x)$, so $g$ is odd || Take out $-1$. || A1
+>> [[plot -3 3 -8 8 | fn 2*x^3+x | pt 1,3 e (1, 3) | pt -1,-3 w (−1, −3) | step 1 2]] || Half a turn about the origin gives the same graph.
 ~rule Odd function
 ~check Trying one input, $g(1) = 3$ while $g(-1) = -3$, so the signs flip.
 = $g(-x) = -g(x)$
@@ -1047,6 +1082,7 @@ $h(x) = x^3 + x^2$ and $k(x) = \dfrac{x^2 - 1}{x}$, where $x \ne 0$ for $k$.
 ~plan To prove that a property fails, one pair of inputs that breaks it is enough.
 >> $h(1) = 2$ and $h(-1) = 0$ || Choose $x = 1$ and $x = -1$. || M1
 >> $h(-1) \ne h(1)$ and $h(-1) \ne -h(1)$, so $h$ is neither || Compare with both definitions. || R1
+>> [[plot -3 3 -6 8 | fn x^3+x^2 | pt 1,2 e (1, 2) | pt -1,0 n (−1, 0) | step 1 2]] || The graph has neither symmetry.
 ~rule Even function
 ~check The graph of $h$ has no symmetry about the $y$-axis or the origin.
 = $h(-1) = 0$ differs from $h(1) = 2$ and from $-h(1) = -2$
@@ -1057,6 +1093,7 @@ $h(x) = x^3 + x^2$ and $k(x) = \dfrac{x^2 - 1}{x}$, where $x \ne 0$ for $k$.
 >> $k(-x) = -\dfrac{x^2 - 1}{x}$ || The square removes the sign on top, and the bottom keeps it. || A1
 ~rule Sign of a power
 >> $k(-x) = -k(x)$, so $k$ is odd || Compare with $k(x)$. || R1
+>> [[plot -5 5 -6 6 | fn (x^2-1)/x ; -5 -0.165 | fn (x^2-1)/x ; 0.165 5 | vd 0 | step 1 2]] || Each branch is a half turn of the other.
 ~rule Odd function
 ~check With $x = 2$ and $x = -2$ the outputs are $1.5$ and $-1.5$.
 = Odd
@@ -1068,6 +1105,7 @@ $\begin{array}{c|ccc} x & 1 & 2 & 4 \\ \hline f(x) & 3 & 1 & -2 \end{array}$
 
 (a) [2] If $f$ is even, find $f(-1)$, $f(-2)$ and $f(-4)$.
 ~plan An even function gives the same output at opposite inputs.
+>> [[plot -5 5 -4 5 | grid | dots 1,3 2,1 4,-2 | open -1,3 -2,1 -4,-2]] || Reflect each point in the $y$-axis. The open points are the images.
 >> $f(-x) = f(x)$ || Write the even property. || M1
 ~rule Even function
 >> $f(-1) = 3$, $f(-2) = 1$, $f(-4) = -2$ || Copy the outputs. || A1
@@ -1076,6 +1114,7 @@ $\begin{array}{c|ccc} x & 1 & 2 & 4 \\ \hline f(x) & 3 & 1 & -2 \end{array}$
 ?? [3,1,-2]==[3,1,-2]
 (b) [2] If instead $f$ is odd, find $f(-1)$, $f(-2)$ and $f(-4)$.
 ~plan An odd function changes the sign of the output when the input changes sign.
+>> [[plot -5 5 -4 5 | grid | dots 1,3 2,1 4,-2 | open -1,-3 -2,-1 -4,2]] || Turn each point half a turn about the origin.
 >> $f(-x) = -f(x)$ || Write the odd property. || M1
 ~rule Odd function
 >> $f(-1) = -3$, $f(-2) = -1$, $f(-4) = 2$ || Change the sign of each output. || A1
@@ -1140,6 +1179,7 @@ For which function is $\displaystyle\lim_{x \to -\infty} p(x) = -\infty$ and $\d
 - $p(x) = x^3 - x^4 + x^5$ :: The leading term is $x^5$. ::: Chose the negative term, which is not the leading one.
 ~plan Both ends going the same way means an even degree. Both going down fixes the sign.
 >> The leading term is $-2x^4$: even degree and negative coefficient || Read the leading term.
+>> [[plot -3 3 -10 4 | fn -2*x^4+3*x^2+1 | step 1 2]] || One graph with the leading term $-2x^4$. Both ends fall.
 ~rule End behavior
 ~check Large inputs on each side give $p(10) = -19000$ and $p(-10) = -21000$, both far below zero.
 ?? -2*10**4+10**3==-19000 and -2*10**4-10**3==-21000
@@ -1153,6 +1193,7 @@ $q(x) = (2 - x)(x + 1)^2(x - 4)$. What happens to $q(x)$ at the two ends?
 >> $(-x)(x^2)(x) = -x^4$ || Take the leading term of each factor.
 ~rule Degree of a product | $1 + 2 + 1 = 4$
 >> Even degree with a negative coefficient: both ends fall || Read the end behavior.
+>> [[plot -3 6 -30 40 | fn (2-x)*(x+1)^2*(x-4) | dots -1,0 2,0 4,0 | step 1 10]] || Both ends of the graph fall.
 ~rule End behavior
 ~check At $x = 10$ the product is $(-8)(121)(6) < 0$, and at $x = -10$ it is $(12)(81)(-14) < 0$.
 ?? (-8)*121*6<0 and 12*81*(-14)<0
@@ -1177,6 +1218,7 @@ $f(x) = ax^7 - 5x^2 + 1$, where $a < 0$. Which is $\displaystyle\lim_{x \to -\in
 >> As $x \to -\infty$, $x^7 \to -\infty$ || An odd power keeps the sign.
 ~rule Sign of a power
 >> $ax^7 \to \infty$ because $a < 0$ || A negative times a negative is positive.
+>> [[plot -3 3 -10 10 | fn -x^7-5*x^2+1 | tag 2,6 n a = −1 | step 1 2]] || One example with $a = -1$. The left end rises.
 ~rule Leading term
 ~check With $a = -1$, $f(-10) = 10^7 - 499$.
 ?? -(-10)**7-500+1==10**7-499
@@ -1194,6 +1236,7 @@ $f(x) = 5x^3 - 7x^2 + 1$.
 ~plan Odd degree and a positive coefficient fix both ends.
 >> $\displaystyle\lim_{x \to \infty} f(x) = \infty$ || Follow the right end. || A1
 >> $\displaystyle\lim_{x \to -\infty} f(x) = -\infty$ || Follow the left end. || A1
+>> [[plot -3 4 -20 20 | fn 5*x^3-7*x^2+1 | step 1 5]] || The right end rises and the left end falls.
 ~rule End behavior
 ~check Far out, $f(10) = 4301$ is positive and $f(-10) = -5699$ is negative.
 = $\infty$ on the right, $-\infty$ on the left
@@ -1235,6 +1278,7 @@ The graph of a polynomial $p$ is shown. All its turning points are visible.
 ?? Poly((x+3)*(x+1)*(x-1)*(x-3)/2,x).LC()>0
 (b) [2] What is the least possible degree of $p$? Explain.
 ~plan Count the zeros and the turning points that the graph shows.
+>> [[plot -4 4 -9 10 | fn (x+3)*(x+1)*(x-1)*(x-3)/2 | dots -3,0 -1,0 1,0 3,0 | open -2.236,-8 0,4.5 2.236,-8]] || Solid points are zeros. Open points are turning points.
 >> There are $4$ zeros and $3$ turning points. || Count them on the graph. || M1
 >> The degree is at least $4$. || A polynomial of degree $n$ has at most $n$ zeros. || R1
 ~rule Zeros and turns
@@ -1256,6 +1300,7 @@ $r(x) = (k - 1)x^5 + 3x^4 - x$.
 >> $r(x) = 3x^4 - x$ || Substitute $k = 1$. || M1
 ~rule Leading term | $3x^4$
 >> $\displaystyle\lim_{x \to \infty} r(x) = \infty$ and $\displaystyle\lim_{x \to -\infty} r(x) = \infty$ || Even degree and positive coefficient. || A1
+>> [[plot -2 2 -1 8 | fn 3*x^4-x]] || The graph of $y = 3x^4 - x$ rises at both ends.
 ~rule End behavior
 ~check A trial value on the far left, $r(-10) = 30010$, is large and positive.
 = Both limits are $\infty$
@@ -1264,6 +1309,7 @@ $r(x) = (k - 1)x^5 + 3x^4 - x$.
 ~plan Factor to find the zeros. The limit speaks only about very large inputs.
 >> $s(x) = x^2(x - 100)$, so the greatest zero is $100$ || Take out $x^2$. || M1
 ~rule Zero product property
+>> [[plot -30 130 -160000 200000 | fn x^3-100*x^2 | pt 100,0 nw (100, 0) | step 20 40000]] || The graph is far below the axis for a long way, and then it rises.
 >> $s(x) > 0$ for all $x > 100$, so the graph still rises without bound later || Behavior near $10$ says nothing about the far end. || R1
 ~check Already at $x = 200$ the output has reached $4\,000\,000$.
 = Greatest zero $100$; the limit describes only large $x$
@@ -1279,6 +1325,7 @@ What is the horizontal asymptote of $f(x) = \dfrac{3x^2 + 1}{x^2 - 4}$?
 - $x = 2$ :: That is a vertical line, not a horizontal asymptote. ::: Gave a zero of the denominator.
 ~plan Only the leading terms matter for very large $x$, so compare the degrees first.
 >> $\dfrac{3x^2}{x^2} = 3$ || Keep the leading term of the top and of the bottom.
+>> [[plot -10 10 -10 14 | fn (3*x^2+1)/(x^2-4) ; -10 -2.28 | fn (3*x^2+1)/(x^2-4) ; -1.73 1.73 | fn (3*x^2+1)/(x^2-4) ; 2.28 10 | vd -2 | vd 2 | ha 3 | step 2 2]] || Both ends get close to $y = 3$.
 ~rule End behavior of a rational function | equal degrees, ratio $\dfrac31$
 ~check $f(100) = \dfrac{30001}{9996}$, about $3.001$.
 ?? abs((3*10000+1)/(10000-4)-3)<0.01
@@ -1290,6 +1337,7 @@ What is $\displaystyle\lim_{x \to \infty} \dfrac{2x + 5}{x^2 + 1}$?
 - $\infty$ :: The fraction gets smaller, not larger. ::: Thought a growing top makes the fraction grow.
 ~plan Compare the degrees of the top and the bottom.
 >> Degree $1$ over degree $2$ || Read the two degrees.
+>> [[plot -8 14 -2 7 | fn (2*x+5)/(x^2+1) | step 2 1]] || Far to the right the graph gets close to the $x$-axis.
 ~rule End behavior of a rational function | top smaller
 ~check At $x = 1000$ the fraction is about $0.002$.
 ?? abs((2000+5)/(10**6+1)-0.002)<0.0001
@@ -1301,6 +1349,7 @@ Which describes the end behavior of $g(x) = \dfrac{x^3 - 1}{x^2 + 2}$ as $x \to 
 - $g(x) \to -\dfrac12$ :: That is $g(0)$. ::: Used the constant terms.
 ~plan The degree on top is one more than on the bottom, so the fraction behaves like $x$.
 >> $\dfrac{x^3}{x^2} = x$ || Divide the leading terms.
+>> [[plot -8 8 -8 8 | fn (x^3-1)/(x^2+2) | dash 1,0 | step 2 2]] || The graph follows the dashed line $y = x$.
 ~rule End behavior of a rational function | top larger
 ~check Evaluating far out, $g(100) \approx 99.98$ keeps tracking the line.
 ?? abs((10**6-1)/(10**4+2)-99.98)<0.01
@@ -1311,6 +1360,7 @@ What is $\displaystyle\lim_{x \to -\infty} \dfrac{4x^3 - x}{2x^2 + 7}$?
 - $2$ :: The degrees differ. ::: Divided the leading coefficients only.
 - $0$ :: The top has the higher degree. ::: Used the rule for a smaller top degree.
 ~plan Divide the leading terms, then think about what that expression does for very negative inputs.
+>> [[plot -8 8 -16 16 | fn (4*x^3-x)/(2*x^2+7) | dash 2,0 | step 2 4]] || Far from the origin the graph follows the dashed line $y = 2x$.
 >> $\dfrac{4x^3}{2x^2} = 2x$ || Divide the leading terms.
 ~rule End behavior of a rational function | top larger
 >> As $x \to -\infty$, $2x \to -\infty$ || Follow the sign.
@@ -1344,6 +1394,7 @@ $f(x) = \dfrac{6x - 5}{2x + 1}$.
 (b) [1] Write the end behavior of $f$ using limit notation.
 ~plan Both ends approach the same asymptote.
 >> $\displaystyle\lim_{x \to \infty} f(x) = 3$ and $\displaystyle\lim_{x \to -\infty} f(x) = 3$ || Write a limit for each end. || A1
+>> [[plot -8 8 -8 14 | fn (6*x-5)/(2*x+1) ; -8 -0.868 | fn (6*x-5)/(2*x+1) ; -0.132 8 | vd -0.5 | ha 3 | step 2 2]] || Both ends get close to $y = 3$.
 ~rule End behavior of a rational function | $y = 3$
 ~check Far to the left the height is about $3.004$, near the asymptote.
 = Both limits equal $3$
@@ -1363,6 +1414,7 @@ $g(x) = \dfrac{(2x - 1)(x + 4)}{(x - 3)(1 - 3x)}$.
 ~plan A horizontal asymptote is reached from both ends.
 >> $\displaystyle\lim_{x \to -\infty} g(x) = -\dfrac23$ || Use the same ratio for the left end. || A1
 ~rule End behavior of a rational function
+>> [[plot -12 12 -8 8 | fn (2*x-1)*(x+4)/((x-3)*(1-3*x)) ; -12 0.297 | fn (2*x-1)*(x+4)/((x-3)*(1-3*x)) ; 0.357 2.496 | fn (2*x-1)*(x+4)/((x-3)*(1-3*x)) ; 3.612 12 | vd 0.333 | vd 3 | ha -0.6667 | step 2 2]] || Look at the far left of the graph.
 >> Far to the left the graph gets closer and closer to the line $y = -\dfrac23$. || Describe the limit in words. || R1
 ~check A large negative input gives roughly $-0.62$.
 = $-\frac23$: the graph approaches the line $y = -\frac23$ on the left
@@ -1383,6 +1435,7 @@ A company's average cost per item, in baht, when it makes $n$ items is $A(n) = \
 >> $1200 + 8n < 10n$ || Multiply both sides by $n > 0$. || M1
 ~rule Multiplying by a positive number | $c = n$
 >> $n > 600$ || Subtract $8n$ and divide by $2$. || A1
+>> [[plot -60 1500 -3 30 | fn (1200+8*x)/x ; 55 1500 | ha 8 | guide 0,10 600,10 | guide 600,0 600,10 | pt 600,10 ne (600, 10) | xl items n | yl cost (baht) | step 200 5]] || To the right of $600$ the curve is below $10$, and it stays above $8$.
 ~check $A(600) = 10$ exactly, and $A(700)$ is about $9.71$.
 = $n > 600$
 ?? (1200+8*600)/600==10
@@ -1410,6 +1463,7 @@ $h(x) = \dfrac{ax^2 + 3}{2x^2 - bx}$. The graph of $h$ has the horizontal asympt
 ~rule Cross multiplication
 >> $3 = -24x$ || Subtract $8x^2$ from both sides. || M1
 >> $\left(-\dfrac18, 4\right)$ || Divide by $-24$ and give the point. || A1
+>> [[plot -6 9 -8 16 | fn (8*x^2+3)/(2*x^2-6*x) ; -6 -0.037 | fn (8*x^2+3)/(2*x^2-6*x) ; 0.068 1.935 | fn (8*x^2+3)/(2*x^2-6*x) ; 4.035 9 | vd 0 | vd 3 | ha 4 | pt -0.125,4 nw (−⅛, 4) | step 1 4]] || The left branch crosses the dashed line close to the $y$-axis.
 ~check $x = -\tfrac18$ does not make the denominator $0$.
 = $\left(-\frac18, 4\right)$
 ?? (8*Rational(1,64)+3)/(2*Rational(1,64)+6*Rational(1,8))==4
@@ -1435,6 +1489,7 @@ What is the slant asymptote of $f(x) = \dfrac{x^2 + 3x + 5}{x + 1}$?
 - $y = x + 4$ :: The second term of the quotient has the wrong sign. ::: Added $1$ instead of subtracting it.
 ~plan The slant asymptote is the quotient from long division, without the remainder.
 >> $x^2 + 3x + 5 = (x + 1)(x + 2) + 3$ || Divide the top by $x + 1$.
+>> [[plot -8 7 -10 12 | fn (x^2+3*x+5)/(x+1) ; -8 -1.285 | fn (x^2+3*x+5)/(x+1) ; -0.715 7 | vd -1 | dash 1,2 | step 1 2]] || The graph gets close to the dashed line $y = x + 2$.
 ~rule Slant asymptote
 ~check Both sides agree at $x = 1$, since $9 = 2 \times 3 + 3$.
 ?? expand((x+1)*(x+2)+3)==x**2+3*x+5
@@ -1447,6 +1502,7 @@ When $\dfrac{2x^2 - x}{x + 3}$ is written as $2x - 7 + \dfrac{21}{x + 3}$, what 
 ~plan As $x$ grows, one part of this expression fades away. What remains is the line.
 >> $\dfrac{21}{x + 3} \to 0$ || Look at the fraction for large $x$.
 >> $y = 2x - 7$ || Keep the other terms.
+>> [[plot -14 12 -50 30 | fn (2*x^2-x)/(x+3) ; -14 -3.598 | fn (2*x^2-x)/(x+3) ; -2.493 12 | vd -3 | dash 2,-7 | step 2 10]] || The graph gets close to the dashed line $y = 2x - 7$.
 ~rule Slant asymptote
 ~check At $x = 997$ the function is $1987.021$, and the line gives $1987$.
 ?? abs((2*997**2-997)/1000-(2*997-7))<0.03
@@ -1458,6 +1514,7 @@ $g(x) = \dfrac{x^2 - 4}{x - 1}$. Which is true?
 - The graph approaches $y = x - 1$ :: The sign of the constant is wrong. ::: Subtracted instead of adding when dividing.
 ~plan Divide to find the line, then read the line's end behavior.
 >> $x^2 - 4 = (x - 1)(x + 1) - 3$ || Divide by $x - 1$.
+>> [[plot -7 9 -8 10 | fn (x^2-4)/(x-1) ; -7 0.64 | fn (x^2-4)/(x-1) ; 1.296 9 | vd 1 | dash 1,1 | step 1 2]] || The graph has a vertical asymptote and the slant asymptote $y = x + 1$.
 ~rule Slant asymptote
 ~check $g(101) = \dfrac{10197}{100} = 101.97$, close to $102$.
 ?? expand((x-1)*(x+1)-3)==x**2-4
@@ -1488,6 +1545,7 @@ $f(x) = \dfrac{x^2 - 5x + 9}{x - 2}$.
 (b) [1] State the vertical asymptote of $f$.
 ~plan The bottom is zero where the top is not.
 >> $x = 2$ || Set the denominator equal to zero. || A1
+>> [[plot -7 11 -14 12 | fn (x^2-5*x+9)/(x-2) ; -7 1.757 | fn (x^2-5*x+9)/(x-2) ; 2.243 11 | vd 2 | dash 1,-3 | step 1 2]] || The two dashed lines are the asymptotes.
 ~rule Vertical asymptote
 ~check The top at $2$ is $3$, so there is no hole.
 = $x = 2$
@@ -1507,6 +1565,7 @@ $g(x) = \dfrac{3x^2 + 2x - 1}{x - 4}$.
 ?? expand((3*x+14)*(x-4)+55)==3*x**2+2*x-1
 (b) [2] Describe the end behavior of $g$ with limits.
 ~plan At the ends the function follows its slant asymptote.
+>> [[plot -12 20 -40 100 | fn (3*x^2+2*x-1)/(x-4) ; -12 3.12 | fn (3*x^2+2*x-1)/(x-4) ; 4.768 20 | vd 4 | dash 3,14 | step 4 20]] || Far from $x = 4$ the graph follows the dashed line $y = 3x + 14$.
 >> $\displaystyle\lim_{x \to \infty} g(x) = \infty$ || Follow the line on the right. || A1
 >> $\displaystyle\lim_{x \to -\infty} g(x) = -\infty$ || Follow the line on the left. || A1
 ~rule Slant asymptote
@@ -1531,6 +1590,7 @@ $h(x) = \dfrac{x^3 + 2x^2 - x + 1}{x^2 + 1}$.
 >> $-2x - 1 = 0$ || Set the top of the remainder fraction equal to zero. || M1
 ~rule Zero of a fraction
 >> $\left(-\dfrac12, \dfrac32\right)$ || Solve, then put $x$ into the line. || A1
+>> [[plot -6 6 -5 8 | fn (x^3+2*x^2-x+1)/(x^2+1) | dash 1,2 | pt -0.5,1.5 se (−½, 1½)]] || The curve crosses its slant asymptote once.
 ~check $h(-\tfrac12)$ is $1.875 \div 1.25 = 1.5$.
 = $\left(-\frac12, \frac32\right)$
 ?? ((-Rational(1,2))**3+2*Rational(1,4)+Rational(1,2)+1)/(Rational(1,4)+1)==Rational(3,2)
@@ -1550,6 +1610,7 @@ The graph of $k(x) = \dfrac{x^2 + ax + 1}{x - 2}$ has the slant asymptote $y = x
 ~plan Compare the function with the line by looking at the difference between them.
 >> $k(x) - (x + 5) = \dfrac{11}{x - 2}$ || Subtract the line from the function. || M1
 ~rule Slant asymptote
+>> [[plot -10 14 -20 36 | fn (x^2+3*x+1)/(x-2) ; -10 1.58 | fn (x^2+3*x+1)/(x-2) ; 2.396 14 | vd 2 | dash 1,5 | step 2 4]] || Compare the right branch with the dashed line.
 >> The difference is positive for $x > 2$, so the graph is above the line. || Read the sign of the difference. || R1
 ~check $k(3) = 19$, while the line gives $8$.
 = Above, since $k(x) - (x + 5) = \dfrac{11}{x - 2} > 0$
@@ -1565,6 +1626,7 @@ What are the zeros of $f(x) = \dfrac{(x - 3)(x + 1)}{x - 5}$?
 - $x = -3$ and $x = 1$ :: The signs are reversed. ::: Read the zeros with the signs written in the factors.
 ~plan A fraction is $0$ only when its top is $0$ and its bottom is not.
 >> $(x - 3)(x + 1) = 0$ gives $x = 3$, $x = -1$ || Set the numerator equal to zero.
+>> [[plot -5 12 -12 28 | fn (x-3)*(x+1)/(x-5) ; -5 4.38 | fn (x-3)*(x+1)/(x-5) ; 5.62 12 | vd 5 | dots 3,0 -1,0 | step 1 4]] || The graph crosses the $x$-axis where the top is zero.
 ~rule Zero of a fraction
 ~check The bottom at $3$ is $-2$ and at $-1$ is $-6$, neither zero.
 ?? (3-5)!=0 and (-1-5)!=0
@@ -1577,6 +1639,7 @@ What are the zeros of $g(x) = \dfrac{x^2 - 4}{x - 2}$?
 ~plan Find the zeros of the top, then check each one against the domain.
 >> $(x - 2)(x + 2) = 0$ gives $x = \pm 2$ || Factor the numerator.
 ~rule Difference of squares | $a = x$, $b = 2$
+>> [[plot -5 5 -3 7 | fn x+2 | open 2,4 | pt -2,0 nw (−2, 0)]] || At $x = 2$ there is a hole, not a zero.
 >> Reject $x = 2$, so $x = -2$ || Remove the value that makes the denominator zero.
 ~rule Excluded values
 ~check The top vanishes while the bottom is $-4$, so the value at $-2$ really is $0$.
@@ -1604,6 +1667,7 @@ On which set is $f(x) = \dfrac{x + 3}{x^2 - 1}$ positive?
 ~plan Mark every zero of the top and bottom, then test one input in each part.
 >> Critical values: $-3$, $-1$, $1$ || Factor $x^2 - 1 = (x - 1)(x + 1)$.
 ~rule Difference of squares | $a = x$, $b = 1$
+>> [[plot -7 5 -8 8 | fn (x+3)/(x^2-1) ; -7 -1.114 | fn (x+3)/(x^2-1) ; -0.85 0.73 | fn (x+3)/(x^2-1) ; 1.24 5 | vd -1 | vd 1 | pt -3,0 n (−3, 0) | step 1 2]] || Read the sign from the graph between the critical values.
 >> Signs: negative, positive, negative, positive || Test $-4$, $-2$, $0$, $2$.
 ~rule Sign of a rational function
 ~check Plugging in gives $f(-2) = \tfrac13$ and $f(0) = -3$, matching the signs found.
@@ -1639,6 +1703,7 @@ $r(x) = \dfrac{x^2 - 9}{x^2 + x - 2}$.
 >> $x^2 - 9 = (x - 3)(x + 3) = 0$ || Factor the numerator. || M1
 ~rule Difference of squares | $a = x$, $b = 3$
 >> $x = 3$ and $x = -3$ || Neither is excluded. || A1
+>> [[plot -8 8 -8 8 | fn (x^2-9)/(x^2+x-2) ; -8 -2.176 | fn (x^2-9)/(x^2+x-2) ; -1.72 0.576 | fn (x^2-9)/(x^2+x-2) ; 1.288 8 | vd -2 | vd 1 | dots 3,0 -3,0 | step 1 2]] || The graph crosses the $x$-axis at both zeros and has breaks at $-2$ and $1$.
 ~rule Zero of a fraction
 ~check Both claimed zeros work, since $r(3) = 0$ and $r(-3) = 0$.
 = $x = \pm 3$
@@ -1677,6 +1742,7 @@ Solve $\dfrac{x^2 - x - 6}{x - 1} < 0$.
 ?? expand((x-3)*(x+2))==x**2-x-6
 (b) [3] Solve the inequality.
 ~plan Four parts come from three critical values. Test each one.
+>> [[plot -6 7 -12 12 | fn (x^2-x-6)/(x-1) ; -6 0.474 | fn (x^2-x-6)/(x-1) ; 1.448 7 | vd 1 | dots -2,0 3,0 | step 1 2]] || Look for the parts of the graph below the $x$-axis.
 >> Signs: negative, positive, negative, positive || Test $-3$, $0$, $2$ and $4$. || M1
 ~rule Sign of a rational function
 >> $(-\infty, -2) \cup (1, 3)$ || Keep the negative parts. || A1
@@ -1702,6 +1768,7 @@ A student solves $\dfrac{3}{x - 2} > 1$ by writing $3 > x - 2$, so $x < 5$.
 >> $\dfrac{5 - x}{x - 2} > 0$ || Write over the common denominator $x - 2$. || A1
 ~rule Adding fractions
 >> $(2, 5)$ || Positive only between the critical values $2$ and $5$. || A1
+>> [[plot -4 9 -6 8 | fn 3/(x-2) ; -4 1.5 | fn 3/(x-2) ; 2.377 9 | vd 2 | ha 1 | open 5,1 | step 1 2]] || The graph is above the dashed line only between $2$ and $5$.
 ~rule Sign of a rational function
 ~check $x = 3$ gives $3 > 1$, which is true, and $x = 6$ gives $0.75$, which is false.
 = $2 < x < 5$
@@ -1717,6 +1784,7 @@ Where are the vertical asymptotes of $f(x) = \dfrac{x + 1}{(x - 2)(x + 5)}$?
 - $y = 0$ :: That is a horizontal asymptote. ::: Gave the end behavior instead.
 ~plan An asymptote appears where the denominator is $0$ and nothing cancels.
 >> $(x - 2)(x + 5) = 0$ || Set the denominator equal to zero.
+>> [[plot -10 8 -4 4 | fn (x+1)/((x-2)*(x+5)) ; -10 -5.153 | fn (x+1)/((x-2)*(x+5)) ; -4.856 1.892 | fn (x+1)/((x-2)*(x+5)) ; 2.117 8 | vd -5 | vd 2 | step 2 1]] || The graph has a break at each zero of the bottom.
 ~rule Vertical asymptote
 ~check At $x = 2$ and $x = -5$ the top is $3$ and $-4$, not $0$.
 ?? 2+1==3 and -5+1==-4
@@ -1742,6 +1810,7 @@ Where does $g(x) = \dfrac{x - 1}{(x - 1)^2}$ have a vertical asymptote?
 >> $\dfrac{x - 1}{(x - 1)^2} = \dfrac{1}{x - 1}$ for $x \ne 1$ || Cancel one copy of $x - 1$.
 ~rule Cancelling a common factor
 >> A factor remains below, so $x = 1$ is an asymptote. || Check what is left in the denominator.
+>> [[plot -4 6 -6 6 | fn 1/(x-1) ; -4 0.83 | fn 1/(x-1) ; 1.17 6 | vd 1 | step 1 2]] || The graph is $y = \dfrac{1}{x - 1}$, which breaks at $x = 1$.
 ~rule Vertical asymptote
 ~check The simplified graph is the reciprocal function shifted right by $1$.
 ?? simplify((x-1)/(x-1)**2-1/(x-1))==0
@@ -1752,6 +1821,7 @@ What is $\displaystyle\lim_{x \to 2^{-}} \dfrac{x + 1}{x - 2}$?
 - $3$ :: The top is near $3$ but the bottom is near $0$. ::: Gave the value of the numerator.
 - $0$ :: The bottom shrinks, so the size grows. ::: Confused a small denominator with a small value.
 ~plan Find the sign of top and bottom separately, just left of $2$.
+>> [[plot -5 9 -10 12 | fn (x+1)/(x-2) ; -5 1.727 | fn (x+1)/(x-2) ; 2.273 9 | vd 2 | step 1 2]] || Come to the dashed line from the left.
 >> Top near $3$, bottom near $0$ and negative || Test $x = 1.999$.
 ~rule Vertical asymptote
 >> A positive number over a tiny negative one is large and negative. || Combine the signs.
@@ -1784,6 +1854,7 @@ $f(x) = \dfrac{2x}{x^2 - 16}$.
 ?? 16-16==0
 (b) [2] Find $\displaystyle\lim_{x \to 4^{-}} f(x)$ and $\displaystyle\lim_{x \to 4^{+}} f(x)$.
 ~plan Near $x = 4$ the top is about $8$, so the sign comes from the bottom.
+>> [[plot -10 10 -5 5 | fn 2*x/(x^2-16) ; -10 -4.21 | fn 2*x/(x^2-16) ; -3.8 3.8 | fn 2*x/(x^2-16) ; 4.21 10 | vd -4 | vd 4 | step 2 1]] || Look at the two sides of the line $x = 4$.
 >> Left limit: $-\infty$, since $x^2 - 16 < 0$ just below $4$. || Test $x = 3.9$. || A1
 >> Right limit: $\infty$, since $x^2 - 16 > 0$ just above $4$. || Test $x = 4.1$. || A1
 ~rule Vertical asymptote
@@ -1803,6 +1874,7 @@ $g(x) = \dfrac{x - 3}{(x + 2)^2(x - 1)}$.
 (b) [2] Find $\displaystyle\lim_{x \to -2} g(x)$.
 ~plan The squared factor is positive on both sides, so decide the sign of the rest.
 >> Near $-2$: $x - 3 \approx -5$ and $x - 1 \approx -3$ || Evaluate the factors that do not vanish. || M1
+>> [[plot -5 0.6 -1 12 | fn (x-3)/((x+2)^2*(x-1)) ; -5 -2.367 | fn (x-3)/((x+2)^2*(x-1)) ; -1.616 0.6 | vd -2 | step 1 2]] || Both sides of $x = -2$ go the same way.
 >> $\displaystyle\lim_{x \to -2} g(x) = \infty$ || A negative over a negative, divided by a small positive number, is large and positive. || A1
 ~rule Sign of a power
 ~check $g(-2.01)$ and $g(-1.99)$ are both large and positive.
@@ -1810,6 +1882,7 @@ $g(x) = \dfrac{x - 3}{(x + 2)^2(x - 1)}$.
 ?? (-2.01-3)/((-0.01)**2*(-3.01))>0 and (-1.99-3)/((0.01)**2*(-2.99))>0
 (c) [2] Find $\displaystyle\lim_{x \to 1^{-}} g(x)$ and $\displaystyle\lim_{x \to 1^{+}} g(x)$.
 ~plan At $x = 1$ the single factor changes sign, so the two sides differ.
+>> [[plot -0.5 5 -6 6 | fn (x-3)/((x+2)^2*(x-1)) ; -0.5 0.959 | fn (x-3)/((x+2)^2*(x-1)) ; 1.036 5 | vd 1 | step 1 2]] || The two sides of $x = 1$ go opposite ways.
 >> Left: $\infty$ || $x - 3 \approx -2$, and $x - 1$ is a small negative number. || A1
 >> Right: $-\infty$ || $x - 1$ is a small positive number. || A1
 ~rule Vertical asymptote
@@ -1831,6 +1904,7 @@ $h(x) = \dfrac{x^2 - 4}{x^2 - 5x + 6}$.
 ?? simplify((x**2-4)/(x**2-5*x+6)-(x+2)/(x-3))==0
 (b) [2] Find the one-sided limits of $h$ at $x = 3$.
 ~plan Use the simplified form, where the top is about $5$.
+>> [[plot -4 10 -10 12 | fn (x+2)/(x-3) ; -4 2.545 | fn (x+2)/(x-3) ; 3.455 10 | vd 3 | open 2,-4 | step 1 2]] || The open point is the hole. Look at the two sides of $x = 3$.
 >> $\displaystyle\lim_{x \to 3^{-}} h(x) = -\infty$ || Just below $3$ the denominator is negative. || A1
 >> $\displaystyle\lim_{x \to 3^{+}} h(x) = \infty$ || Just above $3$ it is positive. || A1
 ~rule Vertical asymptote
@@ -1861,6 +1935,7 @@ A rational function $f$ has vertical asymptotes $x = -1$ and $x = 4$, its only z
 ~plan Put $x = 0$ into the expression.
 ~skip rule: a direct substitution into the model
 >> $f(0) = \dfrac{12}{-4} = -3$ || Substitute $0$. || A1
+>> [[plot -10 13 -10 16 | fn 3*(x-2)^2/((x+1)*(x-4)) ; -10 -1.403 | fn 3*(x-2)^2/((x+1)*(x-4)) ; -0.563 3.793 | fn 3*(x-2)^2/((x+1)*(x-4)) ; 4.172 13 | vd -1 | vd 4 | ha 3 | pt 2,0 s (2, 0) | pt 0,-3 sw (0, −3) | step 2 2]] || The graph has every feature that was asked for.
 ~check The graph is below the axis at $x = 0$.
 = $-3$
 ?? 3*4/(1*(-4))==-3
@@ -1876,6 +1951,7 @@ Where is the hole in the graph of $f(x) = \dfrac{x^2 - 1}{x - 1}$?
 ~plan A factor that cancels marks a hole. The height comes from the simplified function.
 >> $\dfrac{(x - 1)(x + 1)}{x - 1} = x + 1$ for $x \ne 1$ || Factor and cancel.
 ~rule Difference of squares | $a = x$, $b = 1$
+>> [[plot -4 4 -3 5 | fn x+1 | open 1,2 | guide 1,0 1,2 | guide 0,2 1,2]] || The graph is the line $y = x + 1$ with one point missing.
 >> At $x = 1$, $x + 1 = 2$, so the hole is $(1, 2)$ || Use the simplified form for the height.
 ~rule Height of a hole
 ~check The graph of $x + 1$ with one point removed.
@@ -1888,6 +1964,7 @@ $g(x) = \dfrac{x - 2}{(x - 2)(x + 3)}$. Which describes the graph?
 - Holes at $x = 2$ and $x = -3$ :: Only a factor that cancels gives a hole. ::: Treated every denominator zero as a hole.
 ~plan Sort each denominator zero by whether its factor cancels.
 >> $x - 2$ is on both top and bottom; $x + 3$ is only below || Compare the factors.
+>> [[plot -8 6 -5 5 | fn 1/(x+3) ; -8 -3.203 | fn 1/(x+3) ; -2.797 6 | vd -3 | open 2,0.2 | tag 2,0.4 n hole | step 1 1]] || The factor that cancels leaves a hole. The factor that stays gives an asymptote.
 ~rule Hole in a graph
 ~check The simplified form is $\dfrac{1}{x + 3}$, with a hole at $\left(2, \tfrac15\right)$.
 ?? Rational(1,5)==1/Rational(5)
@@ -1900,6 +1977,7 @@ What is $\displaystyle\lim_{x \to 5} \dfrac{x^2 - 25}{x - 5}$?
 ~plan $\tfrac00$ means that a common factor can be cancelled before taking the limit.
 >> $\dfrac{(x - 5)(x + 5)}{x - 5} = x + 5$ for $x \ne 5$ || Factor and cancel.
 ~rule Difference of squares | $a = x$, $b = 5$
+>> [[plot -2 9 -2 14 | fn x+5 | open 5,10 | guide 5,0 5,10 | guide 0,10 5,10 | step 1 2]] || Both sides of the hole lead to the same height.
 >> $x + 5 \to 10$ || Let $x$ approach $5$.
 ~check Close to the hole, $x = 5.001$ gives $10.001$.
 ?? abs((5.001**2-25)/0.001-10.001)<1e-6
@@ -1912,6 +1990,7 @@ The graph of $h(x) = \dfrac{(x - 3)(x + 1)}{(x - 3)(x - 5)}$ has a hole. What is
 ~plan Cancel the common factor first, then substitute the input of the hole.
 >> $h(x) = \dfrac{x + 1}{x - 5}$ for $x \ne 3$ || Cancel $x - 3$.
 ~rule Cancelling a common factor
+>> [[plot -6 14 -8 10 | fn (x+1)/(x-5) ; -6 4.33 | fn (x+1)/(x-5) ; 5.67 14 | vd 5 | open 3,-2 | tag 3,-2 w (3, ?) | step 2 2]] || Put $x = 3$ into the simplified rule.
 >> $\dfrac{4}{-2} = -2$ || Substitute $x = 3$.
 ~rule Height of a hole
 ~check Near the break the value $h(3.01) \approx -2.015$ approaches the hole.
@@ -1943,6 +2022,7 @@ $f(x) = \dfrac{x^2 - 9}{x - 3}$.
 ?? simplify((x**2-9)/(x-3)-x-3)==0
 (b) [2] Find the coordinates of the hole.
 ~plan The height of the hole is the value the graph approaches.
+>> [[plot -4 7 -2 10 | fn x+3 | open 3,6 | guide 3,0 3,6 | guide 0,6 3,6 | step 1 2]] || The graph is the line $y = x + 3$ with one point missing.
 >> $\displaystyle\lim_{x \to 3} f(x) = 3 + 3 = 6$ || Substitute into the simplified form. || M1
 ~rule Height of a hole
 >> $(3, 6)$ || Write the point. || A1
@@ -1966,6 +2046,7 @@ $g(x) = \dfrac{x^2 - x - 6}{x^2 - 4x + 3}$.
 >> $x = 1$ || The factor $x - 1$ does not cancel. || A1
 ~rule Vertical asymptote
 >> $y = 1$ || Both degrees are equal with leading coefficients $1$. || A1
+>> [[plot -6 9 -8 10 | fn (x+2)/(x-1) ; -6 0.663 | fn (x+2)/(x-1) ; 1.338 9 | vd 1 | ha 1 | open 3,2.5 | tag 3,2.7 ne hole | step 1 2]] || The graph has one hole and two asymptotes.
 ~rule End behavior of a rational function | equal degrees
 ~check Out at $x = 1000$ the graph has settled to about $1.003$.
 = $x = 1$ and $y = 1$
@@ -1979,6 +2060,7 @@ $h(x) = \dfrac{(x - 3)(x^2 + 4)}{(x - 3)(x + 4)}$.
 >> $L = \dfrac{3^2 + 4}{3 + 4} = \dfrac{13}{7}$ || Substitute into the simplified function. || M1
 ~rule Height of a hole
 >> $p = 1$ and $q = 2$, since $7 < 13 < 14$ || Compare $13$ with multiples of $7$. || R1
+>> [[plot -2 7 -1 5 | fn (x^2+4)/(x+4) | open 3,1.857 | ha 1 | ha 2 | tag 3,1.8 se (c, L)]] || The hole is between the heights $1$ and $2$.
 ~check The exact height $\dfrac{13}{7}$ is roughly $1.857$.
 = $c = 3$, $L = \frac{13}{7}$, $p = 1$, $q = 2$
 ?? Rational(13,7)>1 and Rational(13,7)<2
@@ -1998,12 +2080,14 @@ $k(x) = \dfrac{x^2 + ax - 8}{x - 2}$.
 ~rule Hole in a graph
 >> $a = 2$ || Solve the linear equation. || A1
 >> Hole at $(2, 6)$, because $k(x) = x + 4$ for $x \ne 2$ || Factor as $(x - 2)(x + 4)$ and substitute $2$. || A1
+>> [[plot -6 5 -3 9 | fn x+4 | open 2,6 | tag 2,6 nw (2, 6) | step 1 2]] || With $a = 2$ the graph is a line with a hole.
 ~rule Height of a hole
 ~check A nearby output, $k(2.01) = 6.01$, is close to the hole height.
 = $a = 2$, hole $(2, 6)$
 ?? 4+2*2-8==0 and expand((x-2)*(x+4))==x**2+2*x-8
 (b) [3] When $a = 0$, describe the behavior of $k$ near $x = 2$.
 ~plan Now the top is not zero at $2$, so there is an asymptote. Find the sign on each side.
+>> [[plot -5 9 -12 16 | fn (x^2-8)/(x-2) ; -5 1.671 | fn (x^2-8)/(x-2) ; 2.252 9 | vd 2 | step 1 4]] || With $a = 0$ nothing cancels, so the graph breaks at $x = 2$.
 >> Top: $4 - 8 = -4 \ne 0$, so $x = 2$ is a vertical asymptote || Evaluate the top at $2$. || M1
 ~rule Vertical asymptote
 >> $\displaystyle\lim_{x \to 2^{-}} k(x) = \infty$ || A negative over a small negative. || A1
@@ -2042,6 +2126,7 @@ What is the coefficient of $x^2$ in the expansion of $(x + 2)^4$?
 - $4$ :: That is $2^2$. ::: Gave the power of $2$ without the coefficient.
 - $12$ :: The coefficient is $6$, not $3$. ::: Used a wrong row of Pascal's triangle.
 ~plan The $x^2$ term takes $x$ from two brackets and $2$ from the other two.
+>> [[geo auto 260 170 | poly -0.55,-0.4 0.55,-0.4 0.55,0.4 -0.55,0.4 | name 0,4 1 | name -1,3 1 | name 1,3 1 | name -2,2 1 | name 0,2 2 | name 2,2 1 | name -3,1 1 | name -1,1 3 | name 1,1 3 | name 3,1 1 | name -4,0 1 | name -2,0 4 | name 0,0 6 | name 2,0 4 | name 4,0 1]] || Row $4$ starts with $x^4$, so the third entry goes with $x^2$.
 >> $\dbinom42 x^2 (2)^2 = 24x^2$ || Write the term with $x^2$.
 ~rule Binomial theorem | $a = x$, $b = 2$, $n = 4$, $r = 2$
 ~check The full row is $1, 4, 6, 4, 1$, and $6 \times 4 = 24$.
@@ -2071,6 +2156,7 @@ What is the third term, in descending powers of $x$, of $(3x - y)^4$?
 @@frq Basic | Expand
 (a) [3] Expand $(x + 3)^4$.
 ~plan Use row $4$ of Pascal's triangle with the powers of $x$ going down and the powers of $3$ going up.
+>> [[geo auto 260 170 | poly -4.55,-0.4 -3.45,-0.4 -3.45,0.4 -4.55,0.4 | poly -2.55,-0.4 -1.45,-0.4 -1.45,0.4 -2.55,0.4 | poly -0.55,-0.4 0.55,-0.4 0.55,0.4 -0.55,0.4 | poly 1.45,-0.4 2.55,-0.4 2.55,0.4 1.45,0.4 | poly 3.45,-0.4 4.55,-0.4 4.55,0.4 3.45,0.4 | name 0,4 1 | name -1,3 1 | name 1,3 1 | name -2,2 1 | name 0,2 2 | name 2,2 1 | name -3,1 1 | name -1,1 3 | name 1,1 3 | name 3,1 1 | name -4,0 1 | name -2,0 4 | name 0,0 6 | name 2,0 4 | name 4,0 1]] || Row $4$ gives the coefficients.
 >> Coefficients: $1, 4, 6, 4, 1$ || Read row $4$ of the triangle. || M1
 ~rule Pascal's triangle | $n = 4$
 >> $x^4 + 4(3)x^3 + 6(9)x^2 + 4(27)x + 81$ || Attach the powers of $3$. || M1
@@ -2102,6 +2188,7 @@ $P(x) = 2x^3 - 3x^2 + 4x - 5$ and $D(x) = x^2 + 2$.
 >> $\dfrac{P(x)}{D(x)} = 2x - 3 + \dfrac{1}{x^2 + 2}$ || Divide the division statement by $D(x)$. || A1
 ~rule Division statement
 >> $y = 2x - 3$ || The fraction fades to $0$. || A1
+>> [[plot -4 5 -9 8 | fn (2*x^3-3*x^2+4*x-5)/(x^2+2) | dash 2,-3]] || The graph gets close to the dashed line $y = 2x - 3$.
 ~rule Slant asymptote
 ~check At $x = 100$ the fraction is about $0.0001$.
 = $2x - 3 + \dfrac{1}{x^2 + 2}$, asymptote $y = 2x - 3$
@@ -2112,6 +2199,7 @@ Consider $(2x - 3)^5$ and $(1 - 2x)^4$.
 ~plan Find which $r$ gives the power $x^3$.
 >> $x^3$ needs $5 - r = 3$, so $r = 2$ || Match the power of $x$. || M1
 ~rule Binomial theorem | $a = 2x$, $b = -3$, $n = 5$
+>> [[geo auto 280 190 | poly -1.55,-0.4 -0.45,-0.4 -0.45,0.4 -1.55,0.4 | name 0,5 1 | name -1,4 1 | name 1,4 1 | name -2,3 1 | name 0,3 2 | name 2,3 1 | name -3,2 1 | name -1,2 3 | name 1,2 3 | name 3,2 1 | name -4,1 1 | name -2,1 4 | name 0,1 6 | name 2,1 4 | name 4,1 1 | name -5,0 1 | name -3,0 5 | name -1,0 10 | name 1,0 10 | name 3,0 5 | name 5,0 1]] || The third entry of row $5$ goes with $r = 2$.
 >> $\dbinom52 (2x)^3(-3)^2 = 10 \cdot 8x^3 \cdot 9$ || Substitute into the term. || M1
 >> $720x^3$ || Multiply the numbers. || A1
 ~check $(-3)^2$ is positive, so the term is positive.
@@ -2129,6 +2217,7 @@ Consider $(2x - 3)^5$ and $(1 - 2x)^4$.
 In the expansion of $(x + k)^6$, where $k > 0$, the coefficient of $x^4$ is $135$.
 (a) [3] Find the value of $k$.
 ~plan Write the $x^4$ term with $k$ in it and match the coefficient.
+>> [[geo auto 300 210 | poly -2.55,-0.4 -1.45,-0.4 -1.45,0.4 -2.55,0.4 | name 0,6 1 | name -1,5 1 | name 1,5 1 | name -2,4 1 | name 0,4 2 | name 2,4 1 | name -3,3 1 | name -1,3 3 | name 1,3 3 | name 3,3 1 | name -4,2 1 | name -2,2 4 | name 0,2 6 | name 2,2 4 | name 4,2 1 | name -5,1 1 | name -3,1 5 | name -1,1 10 | name 1,1 10 | name 3,1 5 | name 5,1 1 | name -6,0 1 | name -4,0 6 | name -2,0 15 | name 0,0 20 | name 2,0 15 | name 4,0 6 | name 6,0 1]] || The third entry of row $6$ goes with $r = 2$.
 >> $x^4$ needs $r = 2$: $\dbinom62 x^4 k^2 = 15k^2x^4$ || Write the term. || M1
 ~rule Binomial theorem | $a = x$, $b = k$, $n = 6$, $r = 2$
 >> $15k^2 = 135$ || Set the coefficient equal to $135$. || M1
@@ -2154,6 +2243,7 @@ The point $(1, 5)$ is on the graph of $f$. Which point is on the graph of $g(x) 
 - $(4, 3)$ :: The outside $+2$ moves up. ::: Subtracted the outside constant.
 - $(-2, 3)$ :: Both moves are reversed. ::: Reversed both shifts.
 ~plan An inside change acts on the input, in the opposite direction. An outside change acts on the output.
+>> [[plot -1 7 -1 9 | grid | pt 1,5 w (1, 5) | pt 4,7 e (?, ?) | arr 1,5 4,5 | arr 4,5 4,7 | tag 2.5,5 s 3 right | tag 4,5.9 e 2 up]] || The point moves $3$ right and $2$ up.
 >> Input: $x - 3 = 1$, so $x = 4$. Output: $5 + 2 = 7$. || Solve for the new input, then change the output.
 ~rule Shifting a graph | right $3$, up $2$
 ~check Tracing the point through, $g(4) = f(1) + 2 = 7$.
@@ -2165,6 +2255,7 @@ How does the graph of $y = f(2x)$ compare with the graph of $y = f(x)$?
 - It is stretched vertically by the factor $2$ :: That would be $2f(x)$. ::: Moved the factor to the output.
 - It moves $2$ to the left :: That is a shift. ::: Confused a dilation with a translation.
 ~plan A factor on $x$ changes how fast the inputs are used up.
+>> [[plot -1 7 -1 5 | fn 4-(x-3)^2*4/9 ; 0 6 | fd 4-(2*x-3)^2*4/9 ; 0 3 | pt 6,0 ne 6 | pt 3,0 s 3]] || One example. Solid: $y = f(x)$. Dashed: $y = f(2x)$, which is half as wide.
 >> $f(2x)$ at $x = 3$ uses the old value at $6$ || Compare the inputs.
 ~rule Transformations | $b = 2$
 ~check The point $(6, f(6))$ moves to $(3, f(6))$.
@@ -2178,6 +2269,7 @@ $f$ has domain $[0, 6]$. What is the domain of $g(x) = f(x + 2)$?
 >> $0 \le x + 2 \le 6$ || Require the inside to be in the domain of $f$.
 ~rule Domain and range
 >> $-2 \le x \le 4$ || Subtract $2$ throughout.
+>> [[plot -3 7 -1 4 | fn 1+x*(6-x)/4.5 ; 0 6 | fd 1+(x+2)*(4-x)/4.5 ; -2 4 | dots 0,1 6,1 -2,1 4,1]] || One example. The whole graph moves $2$ to the left, and so does the domain.
 ~check $g(-2) = f(0)$ is defined, but $g(-3) = f(-1)$ is not.
 ?? 0-2==-2 and 6-2==4
 @@mcq Conclusion
@@ -2188,6 +2280,7 @@ $f$ has a vertical asymptote $x = 1$ and a horizontal asymptote $y = 2$. What ar
 - $x = 1$ and $y = 6$ :: The $-1$ also applies. ::: Stretched but did not shift.
 ~plan Vertical changes affect only the $y$-values.
 >> Input unchanged, so $x = 1$ stays || Look for inside changes.
+>> [[plot -6 8 -8 16 | fn 1/(x-1)+2 ; -6 0.895 | fn 1/(x-1)+2 ; 1.077 8 | vd 1 | ha 2 | ha 5 | arr 6,2.4 6,4.6 | step 1 4]] || One example of $f$. The horizontal asymptote moves. The vertical one stays.
 >> $y = 3(2) - 1 = 5$ || Apply the outside changes to the horizontal asymptote.
 ~rule Transformations | $a = 3$, $k = -1$
 ~check Far out, $f$ is near $2$, so $g$ is near $5$.
@@ -2199,6 +2292,7 @@ $f$ has a zero at $x = 4$. At which value of $x$ does $g(x) = 5f\!\left(\dfrac x
 - $x = 20$ :: The outside $5$ does not move zeros. ::: Applied the output factor to the input.
 - $x = 4$ :: The inside factor changes the input. ::: Ignored the inside dilation.
 ~plan $g$ is zero when the input of $f$ is its zero. The outside factor changes heights, not zeros.
+>> [[plot -1 11 -3 5 | fn 4-x ; 0 6 | fd 4-x/2 ; 0 10 | pt 4,0 sw 4 | pt 8,0 ne ?]] || One example. Stretching by $2$ from the $y$-axis moves the zero.
 >> $\dfrac x2 = 4$, so $x = 8$ || Set the inside equal to the zero of $f$.
 ~rule Transformations | $b = \dfrac12$
 ~check The new point lies on $g$ because $g(8) = 5f(4) = 0$.
@@ -2212,6 +2306,7 @@ $g(x) = -2(x - 1)^2 + 3$.
 >> Stretch vertically by $2$ and reflect in the $x$-axis || Read the factor $-2$. || A1
 ~rule Reflection in the x-axis
 >> Shift $3$ up || Read the $+3$. || A1
+>> [[plot -3 4 -8 6 | fd x^2 | fn -2*(x-1)^2+3 | pt 1,3 e (1, 3) | step 1 2]] || Dashed: $y = x^2$. Solid: $y = g(x)$.
 ~check The new vertex is $(1, 3)$ and the parabola opens downward.
 = Right $1$, stretch by $2$, reflect in the $x$-axis, up $3$
 ?? expand(-2*(x-1)**2+3).subs(x,1)==3
@@ -2270,6 +2365,7 @@ $f(x) = x^2 - 6x$.
 ~plan Find the vertex of $f$, then decide what moves it to the origin.
 >> $f(x) = (x - 3)^2 - 9$, with vertex $(3, -9)$ || Complete the square. || M1
 ~rule Completing the square | $b = -6$
+>> [[plot -5 8 -11 8 | fn x^2-6*x | fd x^2 | arr 3,-9 0,0 | pt 3,-9 e (3, −9) | step 1 2]] || The whole graph moves so that the vertex goes to the origin.
 >> $f(x + k) + m$ has its vertex at $(3 - k, -9 + m)$ || Apply the shifts to the vertex. || M1
 ~rule Shifting a graph
 >> $k = 3$ and $m = 9$ || Set both coordinates equal to zero. || A1
@@ -2294,6 +2390,7 @@ Which type of function best models the area of a square as a function of its sid
 - Cubic :: That is the volume of a cube. ::: Took area for volume.
 - Exponential :: The side is not in an exponent. ::: Took fast growth to mean exponential.
 ~plan Write the relationship in words and look at how the variable appears.
+>> [[geo auto 130 130 | poly 0,0 3,0 3,3 0,3 | side 3,0 0,0 s | side 3,3 3,0 s | name 1.5,1.5 A]] || Let $s$ be the side length and let $A$ be the area.
 >> $A = s^2$ || Write the formula for the area.
 ~rule Square
 ~check Doubling the side multiplies the area by $4$.
@@ -2315,6 +2412,7 @@ A car park charges $50$ baht for the first hour and $20$ baht for each extra hou
 - A quadratic function :: The cost rises in equal steps. ::: Took stepping for curving.
 - A rational function :: Nothing is divided by the time. ::: Chose a model unrelated to the pricing.
 ~plan Think about how the cost behaves between whole hours.
+>> [[plot -0.4 5.4 -10 130 | seg 0,50 1,50 oc | seg 1,70 2,70 oc | seg 2,90 3,90 oc | seg 3,110 4,110 oc | xl hours | yl cost (baht) | step 1 20]] || The graph is flat and then jumps at each whole hour.
 >> The cost stays the same during each hour and then jumps. || Look at what happens inside an hour.
 ~rule Piecewise function
 ~check At $1.2$ and $1.9$ hours the cost is the same, $70$ baht.
@@ -2326,6 +2424,7 @@ A ball is dropped from $40$ m, and its height is modeled by $h(t) = 40 - 5t^2$. 
 - $0 \le t \le 8$ :: The height is $0$ when $t^2 = 8$. ::: Forgot to take the square root.
 - $t \ge 0$ :: The ball stops at the ground. ::: Kept the lower end but not the upper end.
 ~plan The model starts at the drop and ends when the ball reaches the ground.
+>> [[plot -0.4 3.6 -5 48 | fn 40-5*x^2 ; 0 2.828 | pt 0,40 ne (0, 40) | pt 2.828,0 ne (?, 0) | xl t (s) | yl h (m) | step 1 10]] || The model starts at the drop and ends at the ground.
 >> $40 - 5t^2 = 0$ gives $t = \sqrt8 = 2\sqrt2$ || Solve for the landing time.
 ~rule Solving with even powers | $n = 2$
 ~check At the end of the domain the height is $40 - 40 = 0$, as a landing should be.
@@ -2337,6 +2436,7 @@ A linear model is used for the amount of water left in a leaking tank. Which ass
 - The tank is a cylinder :: The shape of the tank is not part of the model. ::: Confused the model with the geometry.
 - The amount is halved every hour :: That is an exponential model. ::: Mixed up linear and exponential change.
 ~plan A linear model says one thing about the rate of change.
+>> [[plot -0.4 6 -10 110 | fn 100-18*x ; 0 5.55 | xl time | yl water | step 1 20]] || On a line, equal times give equal drops.
 >> The average rate of change is constant || State what linear means.
 ~rule Linear function
 ~check If the level falls faster when the tank is full, a line is a poor model.
@@ -2362,6 +2462,7 @@ Name a suitable type of function model for each situation, and give a reason.
 ~plan The product of time and speed stays fixed.
 >> Rational (inverse proportion) || The time is the distance divided by the speed. || A1
 ~rule Inverse variation
+>> [[plot -8 130 -1 12 | fn 100/x ; 8.5 130 | xl speed v | yl time t | step 20 2]] || One example with $d = 100$. A faster speed gives a shorter time.
 >> $t = \dfrac{d}{v}$, so a faster speed gives a shorter time || Write the relationship. || R1
 ~check Doubling the speed halves the time.
 = Rational: $t = \dfrac{d}{v}$
@@ -2374,6 +2475,7 @@ $\begin{array}{c|ccccc} t & 0 & 1 & 2 & 3 & 4 \\ \hline h & 2 & 3 & 8 & 17 & 30 
 (a) [2] Which type of model fits these values? Give a reason.
 ~plan Take differences until a row is constant.
 >> First differences $1, 5, 9, 13$ || Subtract neighboring values. || M1
+>> [[geo auto 330 130 | name 0,2 2 | name 3,2 3 | name 6,2 8 | name 9,2 17 | name 12,2 30 | name 1.5,1 1 | name 4.5,1 5 | name 7.5,1 9 | name 10.5,1 13 | seg 0.3,1.75 1.15,1.28 | seg 2.7,1.75 1.85,1.28 | seg 3.3,1.75 4.15,1.28 | seg 5.7,1.75 4.85,1.28 | seg 6.3,1.75 7.15,1.28 | seg 8.7,1.75 7.85,1.28 | seg 9.3,1.75 10.15,1.28 | seg 11.7,1.75 10.85,1.28 | name 3,0 4 | name 6,0 4 | name 9,0 4 | seg 1.8,0.75 2.65,0.28 | seg 4.2,0.75 3.35,0.28 | seg 4.8,0.75 5.65,0.28 | seg 7.2,0.75 6.35,0.28 | seg 7.8,0.75 8.65,0.28 | seg 10.2,0.75 9.35,0.28]] || First differences in the middle row, second differences in the bottom row.
 >> Quadratic, because the second differences are all $4$ || Subtract again and name the model. || R1
 ~rule Constant differences
 ~check The fit $2t^2 - t + 2$ gives $2, 3, 8, 17, 30$.
@@ -2405,6 +2507,7 @@ Equal squares of side $x$ cm are cut from the corners of a square card of side $
 ~plan Every length must be positive.
 >> $x > 0$ and $30 - 2x > 0$ || Require each length to be positive. || M1
 >> $0 < x < 15$ || Solve the inequality. || A1
+>> [[plot -1 17 -200 2300 | fn x*(30-2*x)^2 ; 0 15 | dots 0,0 15,0 | xl x (cm) | yl volume (cm³) | step 5 400]] || The volume is $0$ at both ends of the domain and positive between them.
 ~rule Words for inequalities
 ~check At $x = 15$ the base has no width.
 = $0 < x < 15$
@@ -2456,6 +2559,7 @@ The time $T$ to finish a journey is inversely proportional to the speed $v$. At 
 ~plan Find the constant product of speed and time first.
 >> $T = \dfrac{k}{v}$ with $k = 6 \times 60 = 360$ || Use the given pair.
 ~rule Inverse variation
+>> [[plot -8 150 -1 12 | fn 360/x ; 31 150 | pt 60,6 ne (60, 6) | pt 90,4 ne (90, ?) | xl v (km/h) | yl T (hours) | step 30 2]] || A faster speed gives a shorter time.
 >> $T(90) = \dfrac{360}{90} = 4$ || Substitute $v = 90$.
 ~check The distance $360$ km at $90$ km/h takes $4$ hours.
 ?? Rational(360,90)==4
@@ -2466,6 +2570,7 @@ A quadratic model has a maximum of $20$ at $t = 3$ and passes through $(0, 2)$. 
 - $y = -(t - 3)^2 + 20$ :: At $t = 0$ this gives $11$. ::: Did not use the point to find the coefficient.
 - $y = -2(t + 3)^2 + 20$ :: The vertex is at $t = 3$. ::: Reversed the sign of the shift.
 ~plan Vertex form gives the maximum straight away. Use the point for the coefficient.
+>> [[plot -1 7 -4 24 | fn -2*(x-3)^2+20 | pt 3,20 n (3, 20) | pt 0,2 se (0, 2) | step 1 4]] || The vertex and one more point fix the parabola.
 >> $y = a(t - 3)^2 + 20$ with $y(0) = 2$: $9a + 20 = 2$, $a = -2$ || Substitute the point.
 ~rule Vertex form | $h = 3$, $k = 20$
 ~check At $t = 6$ the value is also $2$.
@@ -2477,6 +2582,7 @@ A taxi charges $C(m) = 35$ if $0 < m \le 2$, and $C(m) = 35 + 6(m - 2)$ if $m > 
 - $35$ baht :: That rule is only up to $2$ km. ::: Used the first rule for every distance.
 - $42$ baht :: The extra distance is $5$ km, charged at $6$ each. ::: Added the extra distance without the rate.
 ~plan Choose the rule that matches the input.
+>> [[plot -0.5 9 -8 80 | seg 0,35 2,35 oc | fn 35+6*(x-2) ; 2 9 | guide 7,0 7,65 | pt 7,65 nw (7, ?) | xl m (km) | yl C (baht) | step 1 10]] || At $m = 7$ the point is on the second piece.
 >> $7 > 2$, so use the second rule: $35 + 6(7 - 2) = 65$ || Substitute $m = 7$.
 ~rule Piecewise function
 ~check At $m = 2$ both rules give $35$.
@@ -2491,6 +2597,7 @@ $\begin{array}{c|ccccc} x & 1 & 2 & 3 & 4 & 5 \\ \hline y & 3.1 & 6.8 & 9.2 & 9.
 - $9.1$ :: The curve is still falling after $x = 5$. ::: Repeated the last value.
 - $8.3$ :: The fall is faster than the last step. ::: Continued with the last difference only.
 ~plan The values rise then fall, which suggests a quadratic. Fit it on the calculator, then substitute.
+>> [[plot -0.5 7 -1 12 | dots 1,3.1 2,6.8 3,9.2 4,9.9 5,9.1 | fn -0.764*x^2+6.096*x-2.26 | guide 6,0 6,6.8 | pt 6,6.8 ne (6, ?) | step 1 2]] || The curve follows the points and then continues to $x = 6$.
 >> $y = -0.764x^2 + 6.096x - 2.26$ || Run quadratic regression in Statistics.
 >> At $x = 6$: $y \approx 6.8$ || Substitute $6$.
 ~rule Interpolation and extrapolation | $6$ is just outside the data
@@ -2503,6 +2610,7 @@ A model built from data for $0 \le t \le 5$ predicts a population at $t = 30$. W
 - Time cannot be larger than the data :: Time keeps going. ::: Treated the domain as fixed by the data.
 - The answer is not a whole number :: Rounding is not the problem. ::: Focused on the form of the answer.
 ~plan Ask whether the input is inside or outside the data used to build the model.
+>> [[nl 0 35 5 | [0,5] U {30}]] || The data cover only the short segment. The prediction is far outside it.
 >> $30$ is far outside $[0, 5]$ || Compare the input with the data range.
 ~rule Interpolation and extrapolation
 ~check A quadratic fit to early growth can even turn down later.
@@ -2521,6 +2629,7 @@ A quadratic model passes through $(0, 5)$ and has its vertex at $(2, 1)$.
 ~plan Substitute into the model.
 ~skip rule: a direct substitution into the model
 >> $y = (5 - 2)^2 + 1 = 10$ || Put $x = 5$. || A1
+>> [[plot -2 6 -1 12 | fn (x-2)^2+1 | pt 0,5 sw (0, 5) | pt 2,1 s (2, 1) | pt 5,10 nw (5, 10) | step 1 2]] || The model passes through both given points.
 ~check $10$ is higher than $5$, as the parabola opens upward.
 = $10$
 ?? (5-2)**2+1==10
@@ -2565,6 +2674,7 @@ The intensity $I$ of light is inversely proportional to the square of the distan
 ?? 320/25==12.8
 (c) [2] Find the average rate of change of $I$ from $d = 2$ to $d = 5$, and interpret it.
 ~plan Use the two values and say what the sign means.
+>> [[plot -0.4 7 -10 110 | fn 320/x^2 ; 1.71 7 | seg 2,80 5,12.8 -- | pt 2,80 ne (2, 80) | pt 5,12.8 ne (5, 12.8) | xl d (m) | yl I | step 1 20]] || The rate is the slope between the two points.
 >> $\dfrac{12.8 - 80}{5 - 2} = -22.4$ || Divide the change in intensity by the change in distance. || M1
 ~rule Average rate of change | $p = 2$, $q = 5$
 >> The intensity falls by $22.4$ units per meter on average between $2$ m and $5$ m. || State the meaning in context. || R1
@@ -2585,6 +2695,7 @@ A function $f$ is defined by $f(x) = ax^2$ for $0 \le x \le 4$ and by $f(x) = mx
 ?? 2*16==32 and 10*4-8==32
 (b) [2] Solve $f(x) = 100$.
 ~plan Decide which piece reaches $100$.
+>> [[plot -1 12.5 -10 120 | fn 2*x^2 ; 0 4 | fn 10*x-8 ; 4 12.5 | guide 0,100 10.8,100 | guide 10.8,0 10.8,100 | pt 4,32 se (4, 32) | pt 10.8,100 nw (?, 100) | step 1 20]] || The height $100$ is on the straight piece.
 >> $f(4) = 32 < 100$, so use the line: $10x - 8 = 100$ || Choose the right piece. || M1
 >> $x = 10.8$ || Add $8$ and divide by $10$. || A1
 ~rule Piecewise function

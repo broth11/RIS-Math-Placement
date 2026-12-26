@@ -16,6 +16,7 @@ A function has $f(0) = 6$, $f(1) = 9$ and $f(2) = 13.5$. Which best describes it
 - Exponential with factor $3$ :: The factor is a ratio, not a difference. ::: Took the first difference for the ratio.
 - Quadratic with constant second difference :: Three points cannot settle that, and the ratio is constant. ::: Guessed a curve from the differences.
 ~plan Compare both ratios of neighboring values.
+>> [[plot -1 4 -2 24 | dots 0,6 1,9 2,13.5 | fd 6*1.5^x | step 1 4]] || The steps up get larger, so the points are not on a line.
 >> $\dfrac96 = \dfrac{13.5}{9} = 1.5$ || Divide neighboring outputs.
 ~rule Linear and exponential change
 ~check Two more factors of $1.5$ turn $6$ into the third value.
@@ -28,6 +29,7 @@ Which function increases and is concave down?
 - $y = 4(2)^x$ :: It is concave up. ::: Chose increasing only.
 ~plan A negative coefficient makes the graph concave down, then the base sets the direction.
 >> $a < 0$ and $0 < b < 1$ || Match the two features.
+>> [[plot -2 6 -8 2 | fn -3*0.5^x | pt 0,-3 se (0, −3) | tag 3,-4 s a = −3, b = 0.5 | step 1 2]] || Let $a$ be the value at $0$ and let $b$ be the factor. One example has $a = -3$ and $b = 0.5$. It rises and levels off.
 ~rule Exponential concavity
 ~check The values $-4, -2, -1$ rise by smaller steps.
 ?? (-2)-(-4)>(-1)-(-2)
@@ -49,6 +51,7 @@ The number of views of a video triples every $5$ days from a start of $200$. Whi
 - $200(5)^{t/3}$ :: The factor and period are swapped. ::: Exchanged the two numbers.
 - $200 + 120t$ :: The growth is not linear. ::: Spread the increase evenly.
 ~plan The exponent counts how many $5$-day periods pass.
+>> [[plot -1 17 -400 6000 | fn 200*3^(x/5) ; 0 15.4 | dots 0,200 5,600 10,1800 15,5400 | xl t (days) | yl views | step 5 1000]] || Each marked point is three times as high as the one before.
 >> $200 \cdot 3^{t/5}$ || Let $t$ be in days.
 ~rule Exponential function
 ~check At $t = 5$ the count is $600$.
@@ -60,6 +63,7 @@ A residual plot of an exponential model shows points randomly above and below ze
 - A linear model is needed. :: Nothing suggests it. ::: Switched without a pattern.
 - The data are exact. :: The residuals are not all zero. ::: Read scatter as exactness.
 ~plan Random scatter means nothing systematic is missing.
+>> [[plot -1 8 -3 3 | dots 1,1 2,-1.4 3,0.6 4,1.5 5,-0.8 6,-1.2 7,0.7 | yl residual | step 1 1]] || One example. There is no curve in the points.
 >> No pattern, so suitable || Judge the shape of the residuals.
 ~rule Residual plot
 ~check A missed curve would show a shape.
@@ -71,6 +75,7 @@ $f(x) = x - 5$ and $g(x) = x^2$. Which is $g(f(x))$?
 - $x^2 - 25$ :: The middle term is missing. ::: Squared the two parts separately.
 - $x^3 - 5x^2$ :: That is a product. ::: Multiplied the two functions.
 ~plan $f$ is on the inside.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 f | poly 3.5,0 6.3,0 6.3,1.2 3.5,1.2 | name 4.9,0.6 x − 5 | arr 6.4,0.6 8.1,0.6 | name 7.25,1.25 g | part 8.2,0 9.8,0 9.8,1.2 8.2,1.2 | name 9,0.6 ?]] || $f$ is inside, so it works first.
 >> $(x - 5)^2 = x^2 - 10x + 25$ || Square the whole bracket.
 ~rule Square of a binomial
 ~check The argument shifted by five vanishes there.
@@ -82,6 +87,7 @@ The inverse of $f(x) = \dfrac{x - 4}{3}$ is:
 - $3(x + 4)$ :: Undo the division first. ::: Reversed the order.
 - $\dfrac{x + 4}{3}$ :: Only the sign changed. ::: Did not reverse the division.
 ~plan Reverse the operations in reverse order.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.76,0.6 | name 2.73,1.25 − 4 | poly 3.86,0 6.66,0 6.66,1.2 3.86,1.2 | name 5.26,0.6 x − 4 | arr 6.76,0.6 8.82,0.6 | name 7.79,1.25 ÷ 3 | part 8.92,0 13.4,0 13.4,1.2 8.92,1.2 | name 11.16,0.6 (x − 4)/3]] || To go back, undo the last operation first.
 >> $x = \dfrac{y - 4}{3}$, so $y = 3x + 4$ || Swap and solve.
 ~rule Finding an inverse
 ~check The pair $(10, 2)$ is undone by the new rule, which returns $10$.
@@ -93,6 +99,7 @@ Which value is closest to $\log_2 70$?
 - $7$ :: $2^7 = 128$. ::: Chose the next power.
 - $1.85$ :: That is $\log_{10} 70$. ::: Used base ten.
 ~plan Trap the number between powers of $2$.
+>> [[plot -0.6 8 -12 140 | fn 2^x | ha 70 | pt 6,64 w (6, 64) | pt 7,128 nw (7, 128) | guide 6.13,0 6.13,70 | step 1 20]] || The curve $y = 2^x$ reaches the height $70$ just after $6$.
 >> $64 < 70 < 128$, close to $64$ || Compare powers.
 ~rule Meaning of a logarithm
 ~check A calculator confirms that $2$ to the power $6.13$ is near $70$.
@@ -116,6 +123,7 @@ Which function has the vertical asymptote $x = 3$?
 - $y = 3^x$ :: It has a horizontal asymptote. ::: Chose an exponential.
 ~plan Find where the argument reaches $0$.
 >> $x - 3 = 0$ at $x = 3$ || Set the argument to zero.
+>> [[plot -1 10 -4 4 | fn ln(x-3) ; 3.019 10 | vd 3]] || A graph with this asymptote.
 ~rule Positive argument
 ~check Just right of $3$ the values are very negative.
 ?? Rational(10)**(-3)==Rational(1,1000)
@@ -159,6 +167,7 @@ A semi-log plot of $\ln y$ against $x$ is a line with slope $0.5$ and intercept 
 - $3 + 0.5x$ :: The logarithm was forgotten. ::: Treated the line as $y$.
 - $e^{3} \cdot 0.5^{x}$ :: That reverses both parts. ::: Put the slope in the base.
 ~plan Undo $\ln$ on the whole equation.
+>> [[plot -1 5 -1 5 | line 0.5,1.0986 | pt 0,1.099 nw ln 3 | tag 3,2.8 nw slope 0.5 | yl ln y | step 1 1]] || The intercept gives the starting value and the slope gives the growth.
 >> $y = e^{\ln 3 + 0.5x} = 3e^{0.5x}$ || Split the sum of exponents.
 ~rule Semi-log plot
 ~check The curve meets the vertical axis at $3$, matching the intercept.
@@ -167,6 +176,7 @@ A semi-log plot of $\ln y$ against $x$ is a line with slope $0.5$ and intercept 
 A geometric sequence has $g_3 = 20$ and $g_6 = 160$.
 (a) [2] Find the common ratio.
 ~plan Three steps separate the two terms.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 20 | arr 1.7,0.6 3.76,0.6 | name 2.73,1.25 × r | poly 3.86,0 5.46,0 5.46,1.2 3.86,1.2 | name 4.66,0.6 ? | arr 5.56,0.6 7.62,0.6 | name 6.59,1.25 × r | poly 7.72,0 9.32,0 9.32,1.2 7.72,1.2 | name 8.52,0.6 ? | arr 9.42,0.6 11.48,0.6 | name 10.45,1.25 × r | part 11.58,0 13.54,0 13.54,1.2 11.58,1.2 | name 12.56,0.6 160]] || Let $r$ be the common ratio. From term $3$ to term $6$ there are three steps.
 >> $160 = 20r^3$ || Relate the terms. || M1
 ~rule Term from a known term | geometric with $k = 3$ and $n = 6$
 >> $r = 2$ || Take the cube root. || A1
@@ -194,6 +204,7 @@ A phone plan costs $300$ baht in month $1$ and $345$ baht in month $2$.
 ?? 300+45==345 and abs(300*1.15-345)<1e-9
 (b) [2] Find the difference between the two costs in month $6$, to the nearest baht.
 ~plan Evaluate both rules at $n = 6$.
+>> [[plot -0.5 7.4 -50 700 | dots 1,345 2,390 3,435 4,480 5,525 | open 1,345 2,396.75 3,456.26 4,524.7 5,603.41 | tag 5,525 e 525 | tag 5,603.41 e 603.41 | xl months after month 1 | yl cost (baht) | step 1 100]] || Solid points: a fixed amount. Open points: a fixed percent. Month $6$ is $5$ months after month $1$.
 >> $525$ and $603.41$ || Substitute $n = 6$. || M1
 ~skip rule: a direct substitution into both rules
 >> Difference about $78$ baht || Subtract. || A1
@@ -213,6 +224,7 @@ $f(x) = 10(0.6)^x - 2$.
 ?? 10-2==8 and 10*0.6-2==4
 (b) [2] Find $\displaystyle\lim_{x \to -\infty} f(x)$ and the value of $x$ for which $f(x) = 0$, to two decimal places.
 ~plan Look to the left, then solve with a logarithm.
+>> [[plot -2 7 -4 16 | fn 10*0.6^x-2 | ha -2 | pt 0,8 ne (0, 8) | pt 3.15,0 ne (?, 0) | step 1 2]] || To the left the graph rises without end. It crosses the $x$-axis once.
 >> $\infty$ || A base below $1$ grows on the left. || A1
 >> $x = \dfrac{\ln 0.2}{\ln 0.6} \approx 3.15$ || Solve $0.6^x = 0.2$. || A1
 ~rule Power law of logarithms
@@ -250,6 +262,7 @@ A new club has $72$ members after $t = 1$ month and $162$ after $t = 3$ months. 
 (b) [2] Find the average rate of change of $P$ from $t = 1$ to $t = 4$, with units.
 ~plan Compute $P(4)$ and divide the change by $3$.
 >> $P(4) = 243$ || Multiply $162$ by $1.5$. || M1
+>> [[plot -0.6 5 -30 320 | fn 48*1.5^x ; 0 4.6 | seg 1,72 4,243 -- | pt 1,72 se (1, 72) | pt 4,243 nw (4, 243) | xl t (months) | yl members P | step 1 50]] || The rate is the slope between the two points.
 >> $\dfrac{243 - 72}{3} = 57$ members per month || Divide the change. || A1
 ~rule Average rate of change | $p = 1$, $q = 4$
 ~check Three months at the average rate recover $P(4)$.
@@ -267,6 +280,7 @@ A model $y = 50(0.9)^x$ is compared with data. At $x = 3$ the actual value is $3
 ?? abs(38-50*0.9**3-1.55)<0.005 and abs(28-50*0.9**5+1.52)<0.005
 (b) [2] State whether the model overestimates or underestimates at each point.
 ~plan Use the sign of each residual.
+>> [[plot -0.6 7 -5 58 | fn 50*0.9^x ; 0 7 | pt 3,38 ne (3, 38) | pt 5,28 sw (5, 28) | step 1 10]] || One point is above the model and the other is below it.
 >> At $x = 3$ underestimate || The residual is positive. || A1
 >> At $x = 5$ overestimate || The residual is negative. || A1
 ~rule Over and under estimates
@@ -277,6 +291,7 @@ A model $y = 50(0.9)^x$ is compared with data. At $x = 3$ the actual value is $3
 $f(x) = \sqrt{x + 1}$ and $g(x) = x^2 - 2x$.
 (a) [2] Find $f(g(4))$ and $g(f(8))$.
 ~plan Inside function first.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 4 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 f | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]] || For $f(g(4))$, $g$ works first.
 >> $g(4) = 8$, so $f(8) = 3$ || Evaluate inside then outside. || A1
 >> $f(8) = 3$, so $g(3) = 3$ || Evaluate inside then outside. || A1
 ~rule Composite function
@@ -288,6 +303,7 @@ $f(x) = \sqrt{x + 1}$ and $g(x) = x^2 - 2x$.
 >> $f(g(x)) = \sqrt{x^2 - 2x + 1} = |x - 1|$ || Recognize the square. || A1
 ~rule Square root of a square
 >> Domain all real numbers || The square is never negative. || A1
+>> [[plot -3 5 -1 5 | fn abs(x-1) | pt 1,0 s (1, 0)]] || The graph of $y = |x - 1|$ exists for every $x$.
 ~check A negative input, $-3$, still gives a positive distance of $4$.
 = $|x - 1|$; all real numbers
 ?? sqrt((-3)**2-2*(-3)+1)==4
@@ -305,6 +321,7 @@ $f(x) = \dfrac{x + 2}{x - 4}$.
 (b) [1] State the number that $f^{-1}$ cannot take.
 ~plan The denominator of the inverse cannot vanish.
 >> $x = 1$ || It is the horizontal asymptote of $f$. || A1
+>> [[plot -9 11 -8 14 | fn (4*x+2)/(x-1) ; -9 0.5 | fn (4*x+2)/(x-1) ; 1.6 11 | vd 1 | ha 4 | step 2 2]] || The graph of $f^{-1}$ has the asymptotes $x = 1$ and $y = 4$.
 ~rule Inverse domain and range
 ~check $\dfrac{x+2}{x-4} = 1$ has no solution.
 = $1$
@@ -339,6 +356,7 @@ The amount is $A(t) = 250 \cdot 2^{t/6}$, with $t$ in years.
 ?? 6*log(Rational(500,250),2)==6
 (b) [2] After how long is the amount $2000$?
 ~plan Put $2000$ into the inverse.
+>> [[plot -2 21 -200 2600 | fn 250*2^(x/6) ; 0 19.9 | dots 0,250 6,500 12,1000 | guide 0,2000 18,2000 | guide 18,0 18,2000 | pt 18,2000 nw (?, 2000) | xl t (years) | yl A | step 6 500]] || Each marked point is twice as high as the one before.
 >> $t = 6\log_2 8 = 18$ years || Work out the value. || A1
 >> Three doublings of $250$ reach $2000$. || Explain. || R1
 ~rule Logarithm undoes exponential
@@ -358,6 +376,7 @@ $k(x) = \log_2(x + 4) - 1$.
 ?? log(-2+4,2)-1==0
 (b) [2] Find $k(4)$ and $k(12)$, and say what the two values show about concavity.
 ~plan Compare the rises over equal steps.
+>> [[plot -6 14 -4 5 | fn ln(x+4)/ln(2)-1 ; -3.87 14 | vd -4 | pt -2,0 se (−2, 0) | pt 4,2 se (4, 2) | pt 12,3 se (12, 3) | step 2 1]] || The steps up take longer and longer.
 >> $k(4) = 2$ and $k(12) = 3$ || Work out the value. || M1
 ~skip rule: substituting two values
 >> From $-2$ to $4$ the rise is $2$, from $4$ to $12$ only $1$ for a wider step, so concave down || Compare rates. || R1
@@ -385,6 +404,7 @@ $k(x) = \log_2(x + 4) - 1$.
 @@frq 13 | On-level | An inequality in base 2
 (a) [2] Solve $2^{x} < 40$ exactly.
 ~plan Take $\log_2$, which keeps the order.
+>> [[plot -1 7 -6 70 | fn 2^x ; -1 5.32 | fd 2^x ; 5.32 6.13 | ha 40 | open 5.32,40 | step 1 10]] || The solid part of $y = 2^x$ is below the height $40$.
 >> $x < \log_2 40$ || Since $\log_2$ increases. || A1
 ~rule Meaning of a logarithm
 >> $\approx 5.32$ || Work out the value. || A1
@@ -398,6 +418,7 @@ $k(x) = \log_2(x + 4) - 1$.
 >> $x + 1 \le 8$ || Undo the logarithm. || M1
 ~rule Meaning of a logarithm
 >> $-1 < x \le 7$ || Intersect the two. || A1
+>> [[nl -2 9 1 | (-1,7] ]] || The domain gives the left end.
 ~check The boundary value $7$ makes the logarithm exactly $3$.
 = $-1 < x \le 7$
 ?? log(8,2)==3
@@ -413,6 +434,7 @@ A model for the number of words learned is $W(t) = 120 + 90\ln t$, with $t \ge 1
 ?? abs(N(exp(3))-20.09)<0.01
 (b) [2] Find the increase from day $10$ to day $20$, and say what the model predicts for day $20$ to day $40$.
 ~plan Each doubling adds the same amount.
+>> [[plot -4 44 -40 520 | fn 120+90*ln(x) ; 1 44 | guide 10,327.2 20,327.2 | guide 20,327.2 20,389.6 | guide 20,389.6 40,389.6 | guide 40,389.6 40,452 | dots 10,327.2 20,389.6 40,452 | xl t (days) | yl words W | step 10 100]] || Each time $t$ doubles, the curve rises by the same step.
 >> $90\ln 2 \approx 62$ words || Subtract the two values. || M1
 ~rule Quotient law of logarithms
 >> The same, about $62$ words || Both are doublings. || A1
@@ -431,6 +453,7 @@ Data give the line $\log y = 0.25x + 1.5$.
 ?? abs(N(10**Rational(3,2))-31.623)<0.001 and abs(N(10**Rational(1,4))-1.778)<0.001
 (b) [2] Find $x$ when $y = 1000$.
 ~plan Use $\log 1000 = 3$.
+>> [[plot -1 9 -0.5 5 | line 0.25,1.5 | pt 6,3 nw (?, 3) | pt 0,1.5 nw (0, 1.5) | guide 0,3 6,3 | guide 6,0 6,3 | yl log y | step 1 1]] || $\log 1000 = 3$, so go across from $3$ to the line, then down.
 >> $0.25x + 1.5 = 3$ || Put $\log y = 3$. || M1
 ~rule Logarithm undoes exponential
 >> $x = 6$ || Solve the linear equation. || A1
@@ -450,6 +473,7 @@ An account starts with $12\,000$ baht and earns $5\%$ a year, so $B(t) = 12\,000
 (b) [2] Find $B(10)$ to the nearest baht and the average rate of change over the first ten years.
 ~plan Evaluate, then divide the change by $10$.
 >> $B(10) \approx 19\,547$ || Substitute $t = 10$. || A1
+>> [[plot -1 12 -2000 24000 | fn 12000*1.05^x ; 0 12 | seg 0,12000 10,19547 -- | pt 0,12000 se (0, 12000) | pt 10,19547 nw (10, 19547) | xl t (years) | yl B (baht) | step 1 4000]] || The rate is the slope between the two points.
 >> $\approx 755$ baht per year || Divide $7547$ by $10$. || A1
 ~rule Average rate of change | $p = 0$, $q = 10$
 ~check The first year adds $600$, less than the average over ten years.
@@ -479,6 +503,7 @@ $f(x) = 2^{x} - 3$.
 ~rule Finding an inverse
 >> $f^{-1}(x) = \log_2(x + 3)$ || Read as a logarithm. || A1
 ~rule Meaning of a logarithm
+>> [[plot -5 9 -5 9 | fn 2^x-3 ; -5 3.58 | fd ln(x+3)/ln(2) ; -2.96 9 | dash 1,0 | ha -3 | vd -3 | step 2 2]] || The inverse is dashed. The asymptote $y = -3$ becomes $x = -3$.
 >> Domain $x > -3$ || The range of $f$. || A1
 ~rule Inverse domain and range
 ~check A point check: the inverse sends $5$ to $3$, and $f(3)$ is $5$.

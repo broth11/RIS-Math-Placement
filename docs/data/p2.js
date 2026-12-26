@@ -49,6 +49,10 @@ window.UNITS.p2={
        "p": "Divide each term by the one before and see whether the result stays the same."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 3 | seg 3,-0.15 3,0.15 | name 3,-0.65 6 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 9 | seg 6,-0.15 6,0.15 | name 6,-0.65 12 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 15 | seg 9,-0.15 9,0.15 | name 9,-0.65 18 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 21 | seg 12,-0.15 12,0.15 | name 12,-0.65 24 | arr 1.5,0.75 3,0.75 | name 2.25,1.25 × 2 | arr 3,1.9 6,1.9 | name 4.5,2.4 × 2 | dash 3,0.75 3,1.9 | arr 6,3.05 12,3.05 | name 9,3.55 × 2 | dash 6,1.9 6,3.05 | dot 1.5,0 | dot 3,0 | dot 6,0 | dot 12,0]]",
+       "c": "Each jump multiplies by $2$, so the jumps get longer."
+      },
+      {
        "w": "$\\dfrac{6}{3} = \\dfrac{12}{6} = \\dfrac{24}{12} = 2$",
        "r": "Compare neighboring ratios.",
        "rules": [
@@ -99,6 +103,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "The change between two terms is the number of steps times the difference."
+      },
+      {
+       "f": "[[plot -1 12 -4 42 | dots 4,11 5,15 6,19 7,23 8,27 9,31 10,35 | pt 4,11 nw (4, 11) | pt 10,35 nw (10, 35) | guide 4,11 10,11 | guide 10,11 10,35 | tag 7,11 s 6 steps | tag 10,23 e 6d | step 1 6]]",
+       "c": "Let $d$ be the common difference. From term $4$ to term $10$ there are $6$ steps."
       },
       {
        "w": "$11 + 6d = 35$, so $d = 4$",
@@ -205,6 +213,10 @@ window.UNITS.p2={
        "p": "Find the change in the term when $n$ grows by $1$."
       },
       {
+       "f": "[[plot -1 7 -14 8 | dots 1,4 2,1 3,-2 4,-5 5,-8 | tag 3.6,1.5 e n = term number | xl n | yl bₙ | step 1 2]]",
+       "c": "Each point is $3$ lower than the one before."
+      },
+      {
        "w": "$b_{n+1} - b_n = -3$",
        "r": "Subtract neighboring terms.",
        "rules": [
@@ -257,6 +269,10 @@ window.UNITS.p2={
        "p": "A sequence is a function on whole numbers, so compare it with the exponential curve."
       },
       {
+       "f": "[[plot -1 5 -10 90 | dots 1,10 2,20 3,40 4,80 | fn 5*2^x | xl n | yl aₙ | step 1 10]]",
+       "c": "Each point is twice as high as the one before."
+      },
+      {
        "w": "$\\dfrac{a_{n+1}}{a_n} = \\dfrac{5 \\cdot 2^{n+1}}{5 \\cdot 2^n} = 2$",
        "r": "Form the ratio of neighboring terms.",
        "rules": [
@@ -301,6 +317,10 @@ window.UNITS.p2={
           ]
          ],
          "y": "Reaching term $n$ from term $1$ takes $n - 1$ equal steps."
+        },
+        {
+         "f": "[[plot -1 6 -6 70 | dots 1,5 2,9 3,13 4,17 | open 1,64 2,48 3,36 4,27 | xl term number | yl term | step 1 10]]",
+         "c": "Solid points: the first sequence lies on a line. Open points: the second one curves."
         },
         {
          "w": "Second: ratios $\\dfrac{48}{64} = \\dfrac{36}{48} = \\dfrac34$, so it is geometric with $r = \\dfrac34$.",
@@ -362,6 +382,10 @@ window.UNITS.p2={
        "sol": [
         {
          "p": "Both terms are given, so compare the change in value with the number of steps."
+        },
+        {
+         "f": "[[plot -1 14 -5 40 | dots 5,23 6,20 7,17 8,14 9,11 10,8 11,5 12,2 | pt 5,23 ne (5, 23) | pt 12,2 ne (12, 2) | guide 5,2 5,23 | guide 5,2 12,2 | tag 9.5,2 n 7 steps | tag 5,12 w 7d | step 1 5]]",
+         "c": "Let $d$ be the common difference. From term $5$ to term $12$ there are $7$ steps."
         },
         {
          "w": "$2 = 23 + 7d$",
@@ -460,6 +484,10 @@ window.UNITS.p2={
        "sol": [
         {
          "p": "Two steps separate the given terms, so the ratio is squared between them."
+        },
+        {
+         "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 6 | arr 1.7,0.6 3.76,0.6 | name 2.73,1.25 × r | poly 3.86,0 5.46,0 5.46,1.2 3.86,1.2 | name 4.66,0.6 ? | arr 5.56,0.6 7.62,0.6 | name 6.59,1.25 × r | part 7.72,0 9.32,0 9.32,1.2 7.72,1.2 | name 8.52,0.6 54]]",
+         "c": "Let $r$ be the common ratio. From term $2$ to term $4$ there are two steps."
         },
         {
          "w": "$54 = 6r^2$",
@@ -591,6 +619,10 @@ window.UNITS.p2={
          "m": "M1"
         },
         {
+         "f": "[[plot -0.5 5 -4 36 | dots 1,4 2,10 3,16 4,22 | open 1,4 2,8 3,16 4,32 | tag 4,22 e a₄ | tag 4,32 e g₄ | xl n | yl term | step 1 4]]",
+         "c": "Solid points: arithmetic. Open points: geometric."
+        },
+        {
          "w": "The geometric steps keep doubling while the arithmetic step stays $6$, so $g_n$ stays ahead.",
          "r": "Compare the sizes of the steps.",
          "m": "R1",
@@ -616,6 +648,10 @@ window.UNITS.p2={
        "sol": [
         {
          "p": "Look at the middle terms found in part (a)."
+        },
+        {
+         "f": "[[plot 0.5 3.4 0 20 | line 6,-2 | fn 4*2^(x-1) | dots 1,4 3,16 | pt 2,10 nw a₂ | pt 2,8 se g₂ | xl n | yl term | step 1 4]]",
+         "c": "Between the shared points the curve is below the line."
         },
         {
          "w": "$g_2 < a_2$, so between the shared points the curve lies below the line",
@@ -732,6 +768,10 @@ window.UNITS.p2={
        "p": "Divide each change in output by its change in input."
       },
       {
+       "f": "[[plot -1 6 -2 20 | dots 0,4 2,10 4,16 | line 3,4 | step 1 4]]",
+       "c": "Equal steps across give equal steps up."
+      },
+      {
        "w": "$\\dfrac{10 - 4}{2} = \\dfrac{16 - 10}{2} = 3$",
        "r": "Compare the rates.",
        "rules": [
@@ -782,6 +822,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "The value at $0$ is the coefficient, and the ratio over two steps gives the square of the base."
+      },
+      {
+       "f": "[[plot -1.5 3 -5 60 | fn 5*3^x | pt 0,5 nw (0, 5) | pt 2,45 nw (2, 45) | pt 1,15 se (1, ?) | step 1 10]]",
+       "c": "From $x = 0$ to $x = 2$ the value is multiplied by $b$ twice."
       },
       {
        "w": "$b^2 = \\dfrac{45}{5} = 9$, so $b = 3$",
@@ -836,6 +880,10 @@ window.UNITS.p2={
        "p": "Compare what each account gains in one month as the balance rises."
       },
       {
+       "f": "[[plot -10 110 -500 11000 | fn 500+50*x ; 0 110 | fd 500*1.03^x ; 0 104 | xl months | yl balance (baht) | step 20 2000]]",
+       "c": "One example, both starting at $500$ baht. The dashed curve overtakes the line."
+      },
+      {
        "w": "$3\\%$ of a large balance is more than $50$",
        "r": "Think about large balances.",
        "rules": [
@@ -888,6 +936,10 @@ window.UNITS.p2={
        "p": "Find the slope of the line and the ratio of the exponential from the two shared points."
       },
       {
+       "f": "[[plot -1 3 -2 24 | line 4,8 | fd 8*1.5^x | dots 0,8 1,12 | pt 2,16 se g(2) | pt 2,18 nw h(2) | step 1 4]]",
+       "c": "The two functions agree at $x = 0$ and at $x = 1$, and then they separate."
+      },
+      {
        "w": "$g(2) = 8 + 2(4) = 16$ and $h(2) = 8\\left(\\dfrac{12}{8}\\right)^2 = 18$",
        "r": "Extend each pattern.",
        "rules": [
@@ -924,6 +976,10 @@ window.UNITS.p2={
          "w": "$p$ has constant differences of $5$, so it is linear.",
          "r": "Subtract neighboring outputs.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -0.5 4 -2 26 | dots 0,7 1,12 2,17 3,22 | open 0,4 1,6 2,9 3,13.5 | line 5,7 | fd 4*1.5^x | step 1 4]]",
+         "c": "Solid points: $p$ lies on a line. Open points: $q$ lies on a curve."
         },
         {
          "w": "$q$ has a constant ratio of $1.5$, so it is exponential.",
@@ -1064,6 +1120,10 @@ window.UNITS.p2={
          "p": "Evaluate both models."
         },
         {
+         "f": "[[plot -0.6 6 -80 1200 | line 125,75 | fd 133.333*1.5^x | dots 1,200 3,450 | guide 5,0 5,1012.5 | pt 5,700 se L(5) | pt 5,1012.5 nw E(5) | xl t (years) | step 1 200]]",
+         "c": "The curve is dashed. After $t = 3$ it is above the line."
+        },
+        {
          "w": "$L(5) = 700$ and $E(5) = 1012.5$, so the exponential model is larger",
          "r": "Substitute $t = 5$.",
          "m": "A1"
@@ -1091,6 +1151,10 @@ window.UNITS.p2={
        "sol": [
         {
          "p": "Compare what is lost in the first year with what is lost in the second."
+        },
+        {
+         "f": "[[plot -0.5 6 -60000 900000 | fn 800000*0.85^x ; 0 6 | dots 0,800000 1,680000 2,578000 3,491300 | xl t (years) | yl value (baht) | step 1 200000]]",
+         "c": "Each yearly drop is smaller than the one before."
         },
         {
          "w": "The first year loses $120\\,000$ and the second $102\\,000$",
@@ -1263,6 +1327,10 @@ window.UNITS.p2={
          "p": "Join the two points with a line."
         },
         {
+         "f": "[[plot -0.5 6 -20 120 | fn 3*2^x | dash 28,-44 | pt 2,12 nw (2, 12) | pt 5,96 nw (5, 96) | guide 3,0 3,40 | dots 3,24 3,40 | step 1 20]]",
+         "c": "The dashed line joins the two points of the curve. At $x = 3$ it is above the curve."
+        },
+        {
          "w": "$y = 28x - 44$ gives $40$ at $x = 3$, while $f(3) = 24$, so the line is larger",
          "r": "Compare the line with the curve.",
          "m": "A1"
@@ -1337,6 +1405,10 @@ window.UNITS.p2={
        "y": "Each step of $1$ in $x$ multiplies $y$ by $b$ once more, and $b^0 = 1$ leaves $a$ at the start."
       },
       {
+       "f": "[[plot -3 7 -1 12 | fn 4*0.7^x | pt 0,4 ne (0, 4) | step 1 2]]",
+       "c": "The graph of $y = 4(0.7)^x$ falls towards the $x$-axis."
+      },
+      {
        "k": "The values $4, 2.8, 1.96$ fall."
       }
      ],
@@ -1375,6 +1447,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Picture $3(2)^x$ and reflect it in the $x$-axis."
+      },
+      {
+       "f": "[[plot -4 3 -20 4 | fn -3*2^x | dots 0,-3 1,-6 2,-12 | step 1 4]]",
+       "c": "The graph falls, and it gets steeper."
       },
       {
        "w": "The values $-3, -6, -12$ fall faster and faster",
@@ -1441,6 +1517,10 @@ window.UNITS.p2={
        "y": "Repeated multiplication by more than $1$ grows without bound, and by less than $1$ shrinks toward $0$."
       },
       {
+       "f": "[[plot -5 2 -2 20 | fn 5*3^x | pt 0,5 nw (0, 5) | step 1 4]]",
+       "c": "Far to the left the graph gets close to the $x$-axis."
+      },
+      {
        "k": "The graph gets close to the $x$-axis on the left."
       }
      ],
@@ -1493,6 +1573,10 @@ window.UNITS.p2={
        "y": "Repeated multiplication by more than $1$ grows without bound, and by less than $1$ shrinks toward $0$."
       },
       {
+       "f": "[[plot -2 7 -2 16 | fn 6*0.5^x | pt 0,6 ne (0, 6) | step 1 2]]",
+       "c": "To the right the graph gets close to the $x$-axis."
+      },
+      {
        "k": "At $x = 10$ the value is less than $0.01$."
       }
      ],
@@ -1543,6 +1627,10 @@ window.UNITS.p2={
         ]
        ],
        "y": "Its rate of change is a multiple of $b^x$ that keeps rising when $a > 0$, and a negative $a$ turns the graph over."
+      },
+      {
+       "f": "[[plot -2 4 -2 14 | fn 2*(1/3)^x | pt 0,2 ne (0, 2) | step 1 2]]",
+       "c": "The graph of $y = 2\\left(\\dfrac13\\right)^x$ falls and bends upward."
       },
       {
        "k": "The values $2, \\dfrac23, \\dfrac29$ drop by smaller amounts."
@@ -1881,6 +1969,10 @@ window.UNITS.p2={
          "p": "Compute both rates and compare them."
         },
         {
+         "f": "[[plot -0.6 4.4 -180 20 | fn -2*3^x | seg 0,-2 2,-18 -- | seg 2,-18 4,-162 -- | pt 2,-18 sw (2, −18) | pt 4,-162 w (4, −162) | tag 0.1,-4 sw (0, −2) | step 1 40]]",
+         "c": "The second secant line is much steeper than the first."
+        },
+        {
          "w": "$\\dfrac{-18 - (-2)}{2} = -8$ and $\\dfrac{-162 - (-18)}{2} = -72$",
          "r": "Use the values at $0$, $2$ and $4$.",
          "m": "M1",
@@ -1974,6 +2066,10 @@ window.UNITS.p2={
         ]
        ],
        "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
+      },
+      {
+       "f": "[[plot -5 3 -2 20 | fd 2^x | fn 8*2^x | pt 0,1 nw (0, 1) | pt -3,1 nw (−3, 1) | pt 0,8 ne (0, 8) | step 1 4]]",
+       "c": "Dashed: $y = 2^x$. A shift of $3$ left and a stretch by $8$ give the same graph."
       },
       {
        "k": "At $x = 0$ both give $8$."
@@ -2078,6 +2174,10 @@ window.UNITS.p2={
         ]
        ],
        "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+      },
+      {
+       "f": "[[plot -3 4 -1 12 | fd 2^x | fn 4^x | guide 0,4 2,4 | pt 2,4 se (2, 4) | pt 1,4 nw (1, 4) | step 1 2]]",
+       "c": "Dashed: $y = 2^x$. The solid graph reaches each height at half the $x$-value."
       },
       {
        "k": "One step of $f$ reaches $4$, the value $g$ needs two steps to reach."
@@ -2279,6 +2379,10 @@ window.UNITS.p2={
          "p": "Write the coefficient $4$ as a power of $3$."
         },
         {
+         "f": "[[plot -4 3 -2 16 | fd 3^x | fn 4*3^x | arr 1.262,4 0,4 | pt 0,4 nw (0, 4) | tag 0.7,4 s ? | step 1 2]]",
+         "c": "Dashed: $y = 3^x$. It reaches the height $4$ at $x = \\log_3 4$."
+        },
+        {
          "w": "$4 = 3^{\\log_3 4}$, so $g(x) = 3^{x + \\log_3 4}$",
          "r": "Combine the two powers.",
          "m": "M1",
@@ -2453,6 +2557,10 @@ window.UNITS.p2={
          "p": "Use the form with base $\\sqrt2$."
         },
         {
+         "f": "[[plot -0.6 7 -200 2800 | fn 300*1.41421^x ; 0 6.4 | dots 0,300 2,600 4,1200 6,2400 | xl t (hours) | yl N | step 1 400]]",
+         "c": "Each marked point is twice as high as the one before."
+        },
+        {
          "w": "$(\\sqrt2)^2 = 2$, so it takes $2$ hours",
          "r": "Find the power that gives $2$.",
          "m": "A1"
@@ -2522,6 +2630,10 @@ window.UNITS.p2={
          "w": "$4^x = \\dfrac12$",
          "r": "Divide both sides by $10$.",
          "m": "M1"
+        },
+        {
+         "f": "[[plot -3 2 -4 40 | fn 10*4^x | ha 5 | pt -0.5,5 nw (?, 5) | step 1 10]]",
+         "c": "The graph of $y = 10 \\cdot 4^x$ reaches the height $5$ to the left of the $y$-axis."
         },
         {
          "w": "$x = -\\dfrac12$",
@@ -2626,6 +2738,10 @@ window.UNITS.p2={
        "p": "Keep the whole amount and add the percent."
       },
       {
+       "f": "[[geo auto 320 100 | poly 0,2 10,2 10,3.2 0,3.2 | name 5,2.6 1500 | poly 0,0 10,0 10,1.2 0,1.2 | name 5,0.6 1500 | part 10,0 10.6,0 10.6,1.2 10,1.2 | tag 10.6,0.6 e 4% more | tag 0,2.6 w start | tag 0,0.6 w next year]]",
+       "c": "Each year keeps the whole amount and adds $4\\%$ of it."
+      },
+      {
        "w": "$1 + 0.04 = 1.04$",
        "r": "Turn the percent into a multiplier.",
        "rules": [
@@ -2676,6 +2792,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Find the value of $t$ that makes the exponent equal to $1$."
+      },
+      {
+       "f": "[[plot -3 40 -8 90 | fn 80*0.5^(x/12) ; 0 40 | guide 0,40 12,40 | guide 12,0 12,40 | guide 12,40 24,40 | guide 24,40 24,20 | pt 0,80 ne (0, 80) | pt 12,40 ne (12, 40) | pt 24,20 ne (24, 20) | xl t (days) | yl M | step 4 20]]",
+       "c": "The amount halves in the first $12$ days, and again in the next $12$."
       },
       {
        "w": "$\\dfrac{t}{12} = 1$ when $t = 12$, and $M(12) = 40$",
@@ -2846,6 +2966,10 @@ window.UNITS.p2={
        "y": "Each step of $1$ in $x$ multiplies $y$ by $b$ once more, and $b^0 = 1$ leaves $a$ at the start."
       },
       {
+       "f": "[[plot -0.6 5.4 -3 32 | fn 6.2*1.35^x ; 0 5.4 | guide 4,0 4,20.6 | guide 0,20.6 4,20.6 | pt 4,20.6 nw (4, 20.6) | step 1 5]]",
+       "c": "Go up from $4$ to the curve, then across."
+      },
+      {
        "k": "The value grows from $6.2$ by about a factor of $3.3$."
       }
      ],
@@ -2897,6 +3021,10 @@ window.UNITS.p2={
        "sol": [
         {
          "p": "Substitute the number of years."
+        },
+        {
+         "f": "[[plot -1 11 -5000 64000 | fn 40000*1.035^x ; 0 11 | guide 8,0 8,52672 | guide 0,52672 8,52672 | pt 8,52672 nw (8, ?) | xl t (years) | yl amount (baht) | step 1 10000]]",
+         "c": "Go up from $8$ to the curve, then across."
         },
         {
          "w": "$A(8) = 40\\,000(1.035)^8$",
@@ -3000,6 +3128,10 @@ window.UNITS.p2={
          "w": "$U(10) \\approx 10\\,758$",
          "r": "Use the unrounded $a$ and $b$.",
          "m": "M1"
+        },
+        {
+         "f": "[[plot -0.8 11.5 -1000 13000 | fn 836.564*1.291^x ; 0 10.7 | seg 3,1800 10,10758 -- | pt 3,1800 se (3, 1800) | pt 10,10758 nw (10, 10758) | xl t (months) | yl users U | step 1 2000]]",
+         "c": "The rate is the slope between the two points."
         },
         {
          "w": "$\\dfrac{10\\,758 - 1800}{7} \\approx 1280$ users per month",
@@ -3177,6 +3309,10 @@ window.UNITS.p2={
          "p": "Isolate the power, then solve with a graph or a logarithm."
         },
         {
+         "f": "[[plot -3 50 -3 32 | fn 27-22*0.94^x ; 0 50 | ha 27 | guide 0,20 18.5,20 | guide 18.5,0 18.5,20 | pt 18.5,20 se (?, 20) | pt 0,5 se (0, 5) | xl t (min) | yl D (°C) | step 5 5]]",
+         "c": "Go across from $20$ to the curve, then down."
+        },
+        {
          "w": "$22(0.94)^t = 7$",
          "r": "Rearrange $27 - 22(0.94)^t = 20$.",
          "m": "M1"
@@ -3289,6 +3425,10 @@ window.UNITS.p2={
        "p": "A suitable model leaves residuals scattered around zero with no shape."
       },
       {
+       "f": "[[plot -1 8 -5 5 | dots 1,3.5 2,1 3,-1.2 4,-2 5,-1.3 6,0.9 7,3.4 | xl x | yl residual | step 1 1]]",
+       "c": "One example of a residual plot with a U shape."
+      },
+      {
        "w": "A U shape is a pattern, so the model is missing a curve",
        "r": "Read what is left over.",
        "rules": [
@@ -3339,6 +3479,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Residual is actual minus predicted."
+      },
+      {
+       "f": "[[geo auto 200 150 | dot 0,5 | tag 0,5 e actual 63 | dot 0,0 | tag 0,0 e model 58 | arr 0,0 0,5 | tag 0,2.5 w residual ?]]",
+       "c": "The actual value is above the prediction."
       },
       {
        "w": "$63 - 58 = 5 > 0$",
@@ -3445,6 +3589,10 @@ window.UNITS.p2={
        "p": "Check for a trend or a shape in the signs and sizes."
       },
       {
+       "f": "[[plot -1 6 -1 1 | dots 1,0.4 2,-0.3 3,0.2 4,-0.5 | yl residual | step 1 0.5]]",
+       "c": "The points jump above and below $0$ with no pattern."
+      },
+      {
        "w": "Small values with mixed signs and no shape",
        "r": "Describe the pattern.",
        "rules": [
@@ -3495,6 +3643,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Find the prediction, then subtract it from the actual value."
+      },
+      {
+       "f": "[[plot -0.6 4 -15 180 | fn 40*1.5^x | open 3,135 | pt 3,128 se (3, 128) | tag 3,137 nw (3, ?) | step 1 30]]",
+       "c": "The open point is on the model. The actual value is a little lower."
       },
       {
        "w": "$40(1.5)^3 = 135$ and $128 - 135 = -7$",
@@ -3596,6 +3748,10 @@ window.UNITS.p2={
          "p": "Predict at $3$ and compare with the table."
         },
         {
+         "f": "[[plot -0.6 6 -80 1050 | fn 950.095*0.803^x ; 0 6 | dots 0,950 1,760 2,615 3,490 4,398 5,315 | guide 3,0 3,491.6 | step 1 200]]",
+         "c": "The points are very close to the curve, so the error at $x = 3$ is small."
+        },
+        {
          "w": "Predicted $\\approx 491.6$",
          "r": "Put $x = 3$ into the model.",
          "m": "M1"
@@ -3692,6 +3848,10 @@ window.UNITS.p2={
          "w": "Linear: positive, then negative, then positive, a curved pattern",
          "r": "Describe the first row.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -0.6 6 -9 9 | dots 1,6 2,-2 3,-7 4,-3 5,6 | open 1,0.5 2,-0.4 3,0.3 4,-0.2 5,-0.1 | yl residual | step 1 3]]",
+         "c": "Solid points: the linear model. Open points: the exponential model."
         },
         {
          "w": "Exponential: small values with mixed signs and no clear shape",
@@ -3795,6 +3955,10 @@ window.UNITS.p2={
          "p": "Compute the first and second differences."
         },
         {
+         "f": "[[geo auto 330 130 | name 0,2 3 | name 3,2 6 | name 6,2 11 | name 9,2 18 | name 12,2 27 | name 1.5,1 3 | name 4.5,1 5 | name 7.5,1 7 | name 10.5,1 9 | seg 0.3,1.75 1.15,1.28 | seg 2.7,1.75 1.85,1.28 | seg 3.3,1.75 4.15,1.28 | seg 5.7,1.75 4.85,1.28 | seg 6.3,1.75 7.15,1.28 | seg 8.7,1.75 7.85,1.28 | seg 9.3,1.75 10.15,1.28 | seg 11.7,1.75 10.85,1.28 | name 3,0 2 | name 6,0 2 | name 9,0 2 | seg 1.8,0.75 2.65,0.28 | seg 4.2,0.75 3.35,0.28 | seg 4.8,0.75 5.65,0.28 | seg 7.2,0.75 6.35,0.28 | seg 7.8,0.75 8.65,0.28 | seg 10.2,0.75 9.35,0.28]]",
+         "c": "First differences in the middle row, second differences in the bottom row."
+        },
+        {
          "w": "First differences $3, 5, 7, 9$",
          "r": "Subtract neighboring heights.",
          "m": "M1"
@@ -3825,6 +3989,10 @@ window.UNITS.p2={
        "sol": [
         {
          "p": "Predict at $5$ and subtract."
+        },
+        {
+         "f": "[[plot -0.6 6 -3 36 | fd 1.91*1.732^x | dots 1,3 2,6 3,11 4,18 5,27 | guide 5,0 5,29.8 | open 5,29.8 | step 1 5]]",
+         "c": "The open point is on the exponential model. The actual value is below it."
         },
         {
          "w": "Predicted $\\approx 29.8$",
@@ -3926,6 +4094,10 @@ window.UNITS.p2={
        "p": "Work from the inside out."
       },
       {
+       "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 3 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 f | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]]",
+       "c": "$g$ is inside, so it works first."
+      },
+      {
        "w": "$g(3) = 9$, then $f(9) = 13$",
        "r": "Apply $g$ first and then $f$.",
        "rules": [
@@ -3976,6 +4148,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Replace the input of $g$ with the whole expression $f(x)$."
+      },
+      {
+       "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 f | poly 3.5,0 6.72,0 6.72,1.2 3.5,1.2 | name 5.11,0.6 2x − 1 | arr 6.82,0.6 8.52,0.6 | name 7.67,1.25 g | part 8.62,0 10.22,0 10.22,1.2 8.62,1.2 | name 9.42,0.6 ?]]",
+       "c": "Everything that $f$ gives goes into $g$."
       },
       {
        "w": "$(2x - 1)^2 + 1 = 4x^2 - 4x + 2$",
@@ -4030,6 +4206,10 @@ window.UNITS.p2={
        "p": "Look up the inside value first."
       },
       {
+       "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 2 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 u | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 v | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]]",
+       "c": "$u$ is inside, so it works first."
+      },
+      {
        "w": "$u(2) = 4$, then $v(4) = 2$",
        "r": "Read the table twice.",
        "rules": [
@@ -4080,6 +4260,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Find the last operation; that is the outside function."
+      },
+      {
+       "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 6.72,0 6.72,1.2 3.5,1.2 | name 5.11,0.6 3x + 5 | arr 6.82,0.6 8.52,0.6 | name 7.67,1.25 f | part 8.62,0 13.1,0 13.1,1.2 8.62,1.2 | name 10.86,0.6 √(3x + 5)]]",
+       "c": "Name what is done first and what is done last."
       },
       {
        "w": "The square root is applied last, to $3x + 5$",
@@ -4167,6 +4351,10 @@ window.UNITS.p2={
          "p": "Do the inside function first each time."
         },
         {
+         "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 2 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 f | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]]",
+         "c": "For $f(g(2))$, $g$ works first."
+        },
+        {
          "w": "$f(g(2)) = f(4) = 10$",
          "r": "Square, then triple and subtract $2$.",
          "m": "A1"
@@ -4244,6 +4432,10 @@ window.UNITS.p2={
          "w": "$g(1) = 4$, so $f(4) = 3$",
          "r": "Use the table, then the graph.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 7 -1 7 | seg 0,1 2,5 cc | seg 2,5 4,3 cc | seg 4,3 6,6 cc | guide 4,0 4,3 | guide 0,3 4,3 | guide 2,0 2,5 | guide 0,5 2,5 | step 1 1]]",
+         "c": "Read $f(4)$ and $f(2)$: go up to the graph, then across."
         },
         {
          "w": "$f(2) = 5$, so $g(5) = 0$",
@@ -4329,6 +4521,10 @@ window.UNITS.p2={
        "sol": [
         {
          "p": "Follow the order in which the price changes."
+        },
+        {
+         "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 c | poly 3.5,0 6.3,0 6.3,1.2 3.5,1.2 | name 4.9,0.6 x − p | arr 6.4,0.6 8.1,0.6 | name 7.25,1.25 T | part 8.2,0 9.8,0 9.8,1.2 8.2,1.2 | name 9,0.6 ?]]",
+         "c": "The coupon works first, then the tax."
         },
         {
          "w": "$T(c(x)) = 1.07(x - p)$",
@@ -4555,6 +4751,10 @@ window.UNITS.p2={
        "p": "The inverse sends outputs back to inputs."
       },
       {
+       "f": "[[plot -1 9 -1 9 | grid | dash 1,0 | pt 2,7 n (2, 7) | pt 7,2 e (?, ?)]]",
+       "c": "The points are mirror images in the line $y = x$."
+      },
+      {
        "w": "$f(2) = 7$ means $f^{-1}(7) = 2$",
        "r": "Swap the two coordinates.",
        "rules": [
@@ -4619,6 +4819,10 @@ window.UNITS.p2={
        "y": "A horizontal line is one output. Meeting the graph twice would mean the inverse gives two answers."
       },
       {
+       "f": "[[plot -3 3 -8 10 | fn x^3+1 | ha 4 | dots 1.442,4 | step 1 2]]",
+       "c": "Every horizontal line meets the graph of $y = x^3 + 1$ once."
+      },
+      {
        "k": "$g(1) = g(-1) = 2$, so $g$ fails."
       }
      ],
@@ -4657,6 +4861,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Swapping turns output into input, then solving restores the form $y = \\ldots$"
+      },
+      {
+       "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.76,0.6 | name 2.73,1.25 × 4 | poly 3.86,0 5.46,0 5.46,1.2 3.86,1.2 | name 4.66,0.6 4x | arr 5.56,0.6 7.62,0.6 | name 6.59,1.25 − 3 | part 7.72,0 10.94,0 10.94,1.2 7.72,1.2 | name 9.33,0.6 4x − 3]]",
+       "c": "To go back, undo the last operation first."
       },
       {
        "w": "$x = 4y - 3$, so $y = \\dfrac{x + 3}{4}$",
@@ -4709,6 +4917,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Inputs and outputs swap roles."
+      },
+      {
+       "f": "[[plot -6 10 -6 10 | fn -4+6*((x-1)/8)^0.7 ; 1 9 | fd 1+8*((x+4)/6)^1.4286 ; -4 2 | dash 1,0 | dots 1,-4 9,2 -4,1 2,9 | step 2 2]]",
+       "c": "One example. The inverse is dashed. The reflection swaps across with up."
       },
       {
        "w": "Old range becomes new domain",
@@ -4794,6 +5006,10 @@ window.UNITS.p2={
        "sol": [
         {
          "p": "Look for the given number among the outputs."
+        },
+        {
+         "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 1 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 f | part 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 4]]",
+         "c": "$f$ sends $1$ to $4$, so $f^{-1}$ sends $4$ back to $1$."
         },
         {
          "w": "$f^{-1}(4) = 1$",
@@ -5050,6 +5266,10 @@ window.UNITS.p2={
          "p": "Find the turning point of the parabola."
         },
         {
+         "f": "[[plot -2 6 -1 12 | fd (x-2)^2+3 | fn (x-2)^2+3 ; 2 6 | ha 7 | dots 0,7 4,7 | pt 2,3 s (2, 3) | step 1 2]]",
+         "c": "A horizontal line meets the whole graph twice, but the solid half only once."
+        },
+        {
          "w": "Two inputs on either side of $2$ give the same output, for example $h(1) = h(3) = 4$",
          "r": "Show a repeated output.",
          "m": "R1",
@@ -5138,6 +5358,10 @@ window.UNITS.p2={
           ]
          ],
          "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
+        },
+        {
+         "f": "[[plot -1 11 -1 11 | fn (x-2)^2+3 ; 2 5 | fd 2+sqrt(x-3) ; 3 11 | dash 1,0 | step 1 1]]",
+         "c": "The two graphs are mirror images, and neither one reaches the line $y = x$."
         },
         {
          "k": "The discriminant is $25 - 28 = -3$."
@@ -5351,6 +5575,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Each step on the scale multiplies the quantity by $10$."
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 3 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 4 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 5 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 6 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 7 | seg 12,-0.15 12,0.15 | name 12,-0.65 8 | arr 2.4,0.75 4.8,0.75 | name 3.6,1.25 × 10 | arr 4.8,1.9 7.2,1.9 | name 6,2.4 × 10 | dash 4.8,0.75 4.8,1.9 | arr 7.2,3.05 9.6,3.05 | name 8.4,3.55 × 10 | dash 7.2,1.9 7.2,3.05 | dot 2.4,0 | name 2.4,0.7 A | dot 9.6,0 | name 9.6,0.7 B]]",
+       "c": "From $4$ to $7$ there are three steps."
       },
       {
        "w": "$10^{7 - 4} = 1000$",
@@ -5679,6 +5907,10 @@ window.UNITS.p2={
          "y": "A logarithm is the exponent that the base needs to make $c$."
         },
         {
+         "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 2 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 3 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 4 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 5 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 6 | seg 12,-0.15 12,0.15 | name 12,-0.65 7 | arr 4.8,0.75 2.4,0.75 | name 3.6,1.25 × 10 | arr 7.2,1.9 4.8,1.9 | name 6,2.4 × 10 | dash 7.2,0.75 7.2,1.9 | dot 2.4,0 | name 2.4,-1.4 pH 3 | dot 7.2,0 | name 7.2,-1.4 pH 5]]",
+         "c": "Each step down in pH multiplies $H$ by $10$."
+        },
+        {
          "w": "$\\dfrac{10^{-3}}{10^{-5}} = 100$",
          "r": "Divide the two levels.",
          "m": "A1",
@@ -5746,6 +5978,10 @@ window.UNITS.p2={
          "w": "$2^5 = 32 < 50 < 64 = 2^6$",
          "r": "Trap the argument between powers.",
          "m": "M1"
+        },
+        {
+         "f": "[[plot -0.6 7 -8 75 | fn 2^x | ha 50 | pt 5,32 se (5, 32) | pt 6,64 nw (6, 64) | guide 5.644,0 5.644,50 | step 1 10]]",
+         "c": "The curve $y = 2^x$ reaches the height $50$ between $5$ and $6$."
         },
         {
          "w": "So $5 < \\log_2 50 < 6$",
@@ -5894,6 +6130,10 @@ window.UNITS.p2={
        "y": "A logarithm is the exponent that the base needs to make $c$."
       },
       {
+       "f": "[[plot -4 8 -4 8 | fn 5^x ; -4 1.29 | fd ln(x)/ln(5) ; 0.0016 8 | dash 1,0 | step 2 2]]",
+       "c": "The inverse is dashed. It is the reflection in the line $y = x$."
+      },
+      {
        "k": "The point $(1, 5)$ on $f$ becomes $(5, 1)$."
       }
      ],
@@ -5932,6 +6172,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Find a point on $g$ and swap its coordinates."
+      },
+      {
+       "f": "[[plot -2 10 -2 10 | fn ln(x)/ln(2) ; 0.25 10 | fd 2^x ; -2 3.32 | dash 1,0 | pt 8,3 se (8, 3) | pt 3,8 w (?, ?) | step 2 2]]",
+       "c": "Solid: $y = \\log_2 x$. Dashed: its inverse."
       },
       {
        "w": "$\\log_2 8 = 3$, so the inverse passes through $(3, 8)$",
@@ -6050,6 +6294,10 @@ window.UNITS.p2={
        "y": "Swapping the two coordinates of a point gives its mirror image in the line $y = x$."
       },
       {
+       "f": "[[plot -4 8 -4 8 | fn 4^x ; -4 1.5 | fd ln(x)/ln(4) ; 0.004 8 | dash 1,0 | step 2 2]]",
+       "c": "The reflection turns a horizontal asymptote into a vertical one."
+      },
+      {
        "k": "$\\log_4 x$ falls without bound as $x$ nears $0$."
       }
      ],
@@ -6100,6 +6348,10 @@ window.UNITS.p2={
         ]
        ],
        "y": "The swap says that input and output have changed places, and solving for $y$ gives the rule for the new output."
+      },
+      {
+       "f": "[[plot -4 10 -4 10 | fn e^x+3 ; -4 1.94 | fd ln(x-3) ; 3.001 10 | dash 1,0 | ha 3 | vd 3 | step 2 2]]",
+       "c": "The asymptote $y = 3$ becomes $x = 3$."
       },
       {
        "k": "Since $f$ sends $0$ to $4$, the inverse should send $4$ back, and $\\ln 1 = 0$."
@@ -6195,6 +6447,10 @@ window.UNITS.p2={
          "y": "The inverse runs backwards, so the old outputs are the new inputs."
         },
         {
+         "f": "[[plot -3 11 -3 3 | fn ln(x)/ln(10) ; 0.001 11 | pt 1,0 se (1, 0) | pt 10,1 n (10, 1) | step 1 1]]",
+         "c": "The graph of $y = \\log x$ is only to the right of the $y$-axis."
+        },
+        {
          "k": "No input to $\\log$ may be $0$ or negative."
         }
        ],
@@ -6275,6 +6531,10 @@ window.UNITS.p2={
           ]
          ],
          "y": "No power of a positive base is zero or negative."
+        },
+        {
+         "f": "[[plot -8 12 -5 5 | fn ln((x+6)/3)/ln(2) ; -5.9 12 | vd -6 | pt -3,0 nw (−3, 0) | step 2 1]]",
+         "c": "The graph of $f^{-1}$ exists only to the right of $x = -6$."
         },
         {
          "w": "Vertical asymptote $x = -6$",
@@ -6563,6 +6823,10 @@ window.UNITS.p2={
        "y": "No power of a positive base is zero or negative."
       },
       {
+       "f": "[[plot -1 12 -4 4 | fn ln(x-4) ; 4.018 12 | vd 4 | pt 5,0 se (5, 0)]]",
+       "c": "The graph exists only to the right of $x = 4$."
+      },
+      {
        "k": "At $x = 5$ the value is $\\ln 1 = 0$."
       }
      ],
@@ -6601,6 +6865,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Reflect the graph of $3^x$ in the line $y = x$."
+      },
+      {
+       "f": "[[plot -1 11 -3 4 | fn ln(x)/ln(3) ; 0.037 11 | pt 1,0 se (1, 0) | pt 3,1 se (3, 1) | pt 9,2 se (9, 2)]]",
+       "c": "Each step up takes three times as much $x$."
       },
       {
        "w": "Values rise by $1$ each time $x$ triples",
@@ -6667,6 +6935,10 @@ window.UNITS.p2={
        "y": "It is the reflection of an exponential graph in the line $y = x$."
       },
       {
+       "f": "[[plot -1 9 -6 4 | fn ln(x)/ln(2) ; 0.016 9 | pt 1,0 se (1, 0) | step 1 2]]",
+       "c": "Close to the $y$-axis the graph drops without end."
+      },
+      {
        "k": "Each halving lowers the value by $1$."
       }
      ],
@@ -6705,6 +6977,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Inputs are multiplied by $3$ each time, so outputs should add a fixed amount."
+      },
+      {
+       "f": "[[geo auto 320 130 | name 0,2 2 | name 3,2 6 | name 6,2 18 | name 9,2 54 | tag 1.5,2 n × 3 | tag 4.5,2 n × 3 | tag 7.5,2 n × 3 | name 0,0 5 | name 3,0 8 | name 6,0 11 | name 9,0 ? | tag 1.5,0 s + 3 | tag 4.5,0 s + 3 | tag 7.5,0 s + 3 | arr 0.7,2 2.3,2 | arr 3.7,2 5.3,2 | arr 6.7,2 8.3,2 | arr 0.7,0 2.3,0 | arr 3.7,0 5.3,0 | arr 6.7,0 8.3,0 | tag -0.8,2 w x | tag -0.8,0 w y]]",
+       "c": "Multiplying $x$ by $3$ adds $3$ to $y$."
       },
       {
        "w": "$11 + 3 = 14$",
@@ -6769,6 +7045,10 @@ window.UNITS.p2={
         ]
        ],
        "y": "Each point $(x, y)$ moves to $(x, -y)$, the same distance on the other side of the axis."
+      },
+      {
+       "f": "[[plot -3 8 -4 5 | fn -ln(x+1)/ln(2) ; -0.969 8 | vd -1 | pt 0,0 ne (0, 0)]]",
+       "c": "The graph falls and has the asymptote $x = -1$."
       },
       {
        "k": "Plotting two points, the graph goes from $0$ down to $-1$."
@@ -6948,6 +7228,10 @@ window.UNITS.p2={
          "y": "A logarithm is the exponent that the base needs to make $c$."
         },
         {
+         "f": "[[plot -1 9 -6 10 | fn 2*ln(x-1)/ln(3)+4 ; 1.005 9 | vd 1 | pt 1.111,0 se (10/9, 0) | step 1 2]]",
+         "c": "The graph crosses the $x$-axis very close to its asymptote."
+        },
+        {
          "k": "The zero is confirmed since a ninth is three to the power $-2$."
         }
        ],
@@ -7010,6 +7294,10 @@ window.UNITS.p2={
        "sol": [
         {
          "p": "Isolate the logarithm and rewrite it."
+        },
+        {
+         "f": "[[plot -4 9 -3 8 | fn 3+ln(x+2)/ln(2) ; -1.985 9 | vd -2 | pt 0,4 se (0, 4) | guide 0,6 6,6 | guide 6,0 6,6 | pt 6,6 nw (?, 6) | step 1 1]]",
+         "c": "Go across from $6$ to the curve, then down."
         },
         {
          "w": "$\\log_2(x + 2) = 3$",
@@ -7381,6 +7669,10 @@ window.UNITS.p2={
        "p": "Split the product and see what is added."
       },
       {
+       "f": "[[plot -1 9 -4 7 | fd ln(x)/ln(2) ; 0.0625 9 | fn ln(8*x)/ln(2) ; 0.0078 9 | arr 4,2 4,5 | dots 1,0 1,3 4,2 | tag 4,3.5 e ? | step 1 1]]",
+       "c": "Dashed: $y = \\log_2 x$. Every point moves up by the same amount."
+      },
+      {
        "w": "$\\log_2(8x) = \\log_2 8 + \\log_2 x$",
        "r": "Separate the constant.",
        "rules": [
@@ -7715,6 +8007,10 @@ window.UNITS.p2={
          "y": "Every height is multiplied by $a$ while the inputs stay where they are."
         },
         {
+         "f": "[[plot -1 28 -2 3 | fd ln(x)/ln(5) ; 0.04 28 | fn ln(x)/ln(25) ; 0.0016 28 | pt 25,2 nw (25, 2) | pt 25,1 se (25, 1) | step 5 1]]",
+         "c": "Dashed: $y = \\log_5 x$. The solid graph is half as high."
+        },
+        {
          "k": "Every height of the first graph is halved."
         }
        ],
@@ -7906,6 +8202,10 @@ window.UNITS.p2={
        "y": "A logarithm is the exponent that the base needs to make $c$."
       },
       {
+       "f": "[[plot -1 2.4 -3 30 | fn 7^x | guide 0,20 1.54,20 | guide 1.54,0 1.54,20 | pt 1.54,20 nw (?, 20) | step 1 5]]",
+       "c": "The solution is between $1$ and $2$."
+      },
+      {
        "k": "$7^1 = 7 < 20 < 49 = 7^2$, so $x$ is between $1$ and $2$."
       }
      ],
@@ -7944,6 +8244,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Every argument of a logarithm must be positive."
+      },
+      {
+       "f": "[[plot -3 7 -4 6 | fn (ln(x)+ln(x-2))/ln(2) ; 2.031 7 | vd 2 | ha 3 | pt 4,3 se (4, 3)]]",
+       "c": "The left side exists only for $x > 2$, so only one solution can work."
       },
       {
        "w": "$x = 4$ gives $\\log_2 4 + \\log_2 2 = 3$, while $x = -2$ fails",
@@ -8050,6 +8354,10 @@ window.UNITS.p2={
        "p": "Use the domain first and then the increasing behavior of $\\ln$."
       },
       {
+       "f": "[[plot -1 6 -4 3 | fn ln(x-1) ; 2 6 | fd ln(x-1) ; 1.02 2 | vd 1 | pt 2,0 se (2, 0)]]",
+       "c": "The dashed part of the graph is below the $x$-axis."
+      },
+      {
        "w": "$0 < x - 1 \\le 1$",
        "r": "Combine the domain with the inequality.",
        "rules": [
@@ -8112,6 +8420,10 @@ window.UNITS.p2={
         ]
        ],
        "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "f": "[[plot -2 2 -2 8 | fn e^(2x)-5*e^x+6 | pt 0.693,0 sw ln 2 | pt 1.099,0 se ln 3 | step 1 2]]",
+       "c": "The graph crosses the $x$-axis twice."
       },
       {
        "k": "$e^{\\ln 3} = 3$ makes $9 - 15 + 6 = 0$."
@@ -8256,6 +8568,10 @@ window.UNITS.p2={
          "y": "No power of a positive base is zero or negative."
         },
         {
+         "f": "[[plot -5 6 -2 3 | fn (ln(x+2)+ln(x-1))/ln(10) ; 1.004 6 | vd 1 | ha 1 | pt 3,1 nw (3, 1)]]",
+         "c": "The left side does not exist at $x = -4$."
+        },
+        {
          "k": "Both arguments are positive and their logarithms total $1$."
         }
        ],
@@ -8375,6 +8691,10 @@ window.UNITS.p2={
          "y": "Dividing powers of $b$ subtracts their exponents."
         },
         {
+         "f": "[[plot -1 3 -5 50 | fn 2^(x+3) | fd 5^x | pt 2.269,38.6 nw (2.269, 38.6) | step 1 10]]",
+         "c": "Solid: $y = 2^{x + 3}$. Dashed: $y = 5^x$. They meet once."
+        },
+        {
          "k": "$2^{5.269} \\approx 38.56$ and $5^{2.269} \\approx 38.56$."
         }
        ],
@@ -8455,6 +8775,10 @@ window.UNITS.p2={
           ]
          ],
          "y": "The parabola can move from one side of the $x$-axis to the other only at a root."
+        },
+        {
+         "f": "[[plot -3 4.4 -32 40 | fd 4^x-6*2^x-16 ; 3 3.4 | fn 4^x-6*2^x-16 ; -3 3 | open 3,0 | step 1 8]]",
+         "c": "The solid part is below the $x$-axis."
         },
         {
          "w": "$x < 3$",
@@ -8551,6 +8875,10 @@ window.UNITS.p2={
        "p": "Logarithms rise fast, then slowly, but keep rising."
       },
       {
+       "f": "[[plot -1 12 -1 5 | fn 1.5*ln(x)+0.5 ; 0.7 12 | step 2 1]]",
+       "c": "One example. It keeps rising, but more and more slowly."
+      },
+      {
        "w": "Slowing growth that never turns around",
        "r": "Match the shape.",
        "rules": [
@@ -8613,6 +8941,10 @@ window.UNITS.p2={
         ]
        ],
        "y": "Dividing powers of $b$ subtracts their exponents."
+      },
+      {
+       "f": "[[plot -1 9 -4 32 | fn 15+6*ln(x) ; 0.08 9 | dots 1,15 2,19.16 4,23.32 8,27.48 | guide 1,15 2,15 | guide 2,15 2,19.16 | guide 2,19.16 4,19.16 | guide 4,19.16 4,23.32 | guide 4,23.32 8,23.32 | guide 8,23.32 8,27.48 | step 1 5]]",
+       "c": "Each time $x$ doubles, the graph rises by the same step."
       },
       {
        "k": "From $x = 5$ to $10$ the change is about $4.16$."
@@ -8719,6 +9051,10 @@ window.UNITS.p2={
        "y": "It rises by the same amount each time $x$ is multiplied by the same factor."
       },
       {
+       "f": "[[plot -1 12 -4 48 | fn 20+9*ln(x) ; 1 12 | pt 1,20 se (1, 20) | xl t (weeks) | yl S | step 1 10]]",
+       "c": "The graph starts at the point $(1, 20)$."
+      },
+      {
        "k": "The constant is the whole value in week one, since $\\ln 1$ vanishes."
       }
      ],
@@ -8822,6 +9158,10 @@ window.UNITS.p2={
        "sol": [
         {
          "p": "Isolate $\\ln t$ and use $e$."
+        },
+        {
+         "f": "[[plot -1 11 -8 84 | fn 45+12*ln(x) ; 1 11 | guide 0,70 8.03,70 | guide 8.03,0 8.03,70 | pt 8.03,70 nw (?, 70) | pt 1,45 se (1, 45) | xl t (weeks) | yl S | step 1 10]]",
+         "c": "Go across from $70$ to the curve, then down."
         },
         {
          "w": "$\\ln t = \\dfrac{25}{12}$",
@@ -8986,6 +9326,10 @@ window.UNITS.p2={
        "sol": [
         {
          "p": "Sixteen is $4^2$, so the logarithm doubles."
+        },
+        {
+         "f": "[[plot -1 18 -4 38 | fn 8+8.656*ln(x) ; 1 18 | pt 1,8 se (1, 8) | pt 4,20 se (4, 20) | pt 16,32 nw (16, ?) | xl t (weeks) | yl h (cm) | step 2 4]]",
+         "c": "From $1$ to $4$ and from $4$ to $16$, time is multiplied by $4$ each time."
         },
         {
          "w": "$h(16) = 8 + b\\ln 16 = 8 + 2 \\cdot 12$",
@@ -9196,6 +9540,10 @@ window.UNITS.p2={
        "p": "A line means $\\log y = mx + c$, so raise $10$ to both sides."
       },
       {
+       "f": "[[plot -1 6 -1 5 | line 0.6,1 | pt 0,1 nw (0, c) | slope 1,1.6 3,2.8 | tag 4.2,4 w slope m | yl log y | step 1 1]]",
+       "c": "Let $m$ be the slope of the line and let $c$ be its height at $x = 0$."
+      },
+      {
        "w": "$y = 10^{c} \\cdot (10^{m})^{x}$",
        "r": "Let $m$ be the slope and $c$ the intercept, then undo the logarithm.",
        "rules": [
@@ -9352,6 +9700,10 @@ window.UNITS.p2={
        "p": "Undo $\\log$ on both parts of the line."
       },
       {
+       "f": "[[plot -1 6 -0.5 3 | line 0.17609,1.60206 | pt 0,1.602 nw log 40 | tag 4,2.35 nw slope log 1.5 | yl log y | step 1 1]]",
+       "c": "The intercept gives the starting value and the slope gives the multiplier."
+      },
+      {
        "w": "$a = 40$, $b = 1.5$",
        "r": "Take the inverse of each logarithm.",
        "rules": [
@@ -9416,6 +9768,10 @@ window.UNITS.p2={
        "y": "Multiplying two powers of $b$ adds their exponents, and a logarithm is an exponent."
       },
       {
+       "f": "[[plot -1 5 -1 9 | line 1,3 | pt 0,3 nw (0, 3) | pt 2,5 nw (2, 5) | slope 0,3 2,5 | yl log₂ y | step 1 1]]",
+       "c": "The graph of $\\log_2 y$ against $x$ is a line."
+      },
+      {
        "k": "The line predicts $4$ at $x = 1$, which matches $16 = 2^4$."
       }
      ],
@@ -9435,6 +9791,10 @@ window.UNITS.p2={
        "sol": [
         {
          "p": "Use the slope between the points and the intercept."
+        },
+        {
+         "f": "[[plot -1 5 -1 4 | line 0.5,1 | pt 0,1 nw (0, 1) | pt 2,2 nw (2, 2) | slope 0,1 2,2 | yl log y | step 1 1]]",
+         "c": "Rise over run between the two points."
         },
         {
          "w": "Slope $\\dfrac{2 - 1}{2} = 0.5$",
@@ -9516,6 +9876,10 @@ window.UNITS.p2={
          "m": "M1"
         },
         {
+         "f": "[[plot -0.5 5 -0.3 3 | dots 0,0.699 1,1.114 2,1.491 3,1.892 4,2.292 | yl log y | step 1 0.5]]",
+         "c": "The points are close to a line."
+        },
+        {
          "w": "The differences are about $0.4$ each, so the points are nearly on a line.",
          "r": "Describe the steps.",
          "m": "R1",
@@ -9541,6 +9905,10 @@ window.UNITS.p2={
        "sol": [
         {
          "p": "Do a linear regression on the transformed data, then undo the logarithm."
+        },
+        {
+         "f": "[[plot -0.5 5 -0.3 3 | dots 0,0.699 1,1.114 2,1.491 3,1.892 4,2.292 | line 0.396,0.705 | tag 0.1,0.75 nw log a | tag 2.6,1.85 nw slope log b | yl log y | step 1 0.5]]",
+         "c": "Let $a$ be the value at $0$ and let $b$ be the factor. The fitted line goes through the points."
         },
         {
          "w": "$\\log y = 0.396x + 0.705$",
@@ -9647,6 +10015,10 @@ window.UNITS.p2={
        "sol": [
         {
          "p": "Equal quantities have equal logarithms."
+        },
+        {
+         "f": "[[plot -1 10 -0.5 4 | line 0.2,1 | dash 0.3,0.5 | pt 5,2 nw (?, 2) | yl log | step 1 1]]",
+         "c": "Solid: $\\log p$. Dashed: $\\log q$. They meet once."
         },
         {
          "w": "$0.2x + 1 = 0.3x + 0.5$",
@@ -9763,6 +10135,10 @@ window.UNITS.p2={
          "p": "Solve the linear equation in $t$."
         },
         {
+         "f": "[[plot -2 26 -0.5 3 | line -0.0969,2.398 | guide 0,1 14.4,1 | guide 14.4,0 14.4,1 | pt 14.4,1 ne (?, 1) | xl t | yl log y | step 2 1]]",
+         "c": "Go across from $1$ to the line, then down."
+        },
+        {
          "w": "$1 = 2.398 - 0.097t$",
          "r": "Substitute $\\log y = 1$.",
          "m": "M1"
@@ -9790,6 +10166,10 @@ window.UNITS.p2={
        "sol": [
         {
          "p": "A line in $y$ needs equal differences."
+        },
+        {
+         "f": "[[plot -0.5 8 -25 280 | fn 250*0.8^x ; 0 8 | dots 0,250 1,200 2,160 | xl t | yl y | step 1 50]]",
+         "c": "The graph of $y$ itself is a curve. The drops get smaller."
         },
         {
          "w": "$y$ loses a percent, not a fixed amount: $250, 200, 160$",
@@ -9910,6 +10290,10 @@ window.UNITS.p2={
      "p": "Compare both ratios of neighboring values."
     },
     {
+     "f": "[[plot -1 4 -2 24 | dots 0,6 1,9 2,13.5 | fd 6*1.5^x | step 1 4]]",
+     "c": "The steps up get larger, so the points are not on a line."
+    },
+    {
      "w": "$\\dfrac96 = \\dfrac{13.5}{9} = 1.5$",
      "r": "Divide neighboring outputs.",
      "rules": [
@@ -9976,6 +10360,10 @@ window.UNITS.p2={
       ]
      ],
      "y": "Its rate of change is a multiple of $b^x$ that keeps rising when $a > 0$, and a negative $a$ turns the graph over."
+    },
+    {
+     "f": "[[plot -2 6 -8 2 | fn -3*0.5^x | pt 0,-3 se (0, −3) | tag 3,-4 s a = −3, b = 0.5 | step 1 2]]",
+     "c": "Let $a$ be the value at $0$ and let $b$ be the factor. One example has $a = -3$ and $b = 0.5$. It rises and levels off."
     },
     {
      "k": "The values $-4, -2, -1$ rise by smaller steps."
@@ -10078,6 +10466,10 @@ window.UNITS.p2={
      "p": "The exponent counts how many $5$-day periods pass."
     },
     {
+     "f": "[[plot -1 17 -400 6000 | fn 200*3^(x/5) ; 0 15.4 | dots 0,200 5,600 10,1800 15,5400 | xl t (days) | yl views | step 5 1000]]",
+     "c": "Each marked point is three times as high as the one before."
+    },
+    {
      "w": "$200 \\cdot 3^{t/5}$",
      "r": "Let $t$ be in days.",
      "rules": [
@@ -10132,6 +10524,10 @@ window.UNITS.p2={
    "sol": [
     {
      "p": "Random scatter means nothing systematic is missing."
+    },
+    {
+     "f": "[[plot -1 8 -3 3 | dots 1,1 2,-1.4 3,0.6 4,1.5 5,-0.8 6,-1.2 7,0.7 | yl residual | step 1 1]]",
+     "c": "One example. There is no curve in the points."
     },
     {
      "w": "No pattern, so suitable",
@@ -10190,6 +10586,10 @@ window.UNITS.p2={
      "p": "$f$ is on the inside."
     },
     {
+     "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 f | poly 3.5,0 6.3,0 6.3,1.2 3.5,1.2 | name 4.9,0.6 x − 5 | arr 6.4,0.6 8.1,0.6 | name 7.25,1.25 g | part 8.2,0 9.8,0 9.8,1.2 8.2,1.2 | name 9,0.6 ?]]",
+     "c": "$f$ is inside, so it works first."
+    },
+    {
      "w": "$(x - 5)^2 = x^2 - 10x + 25$",
      "r": "Square the whole bracket.",
      "rules": [
@@ -10246,6 +10646,10 @@ window.UNITS.p2={
      "p": "Reverse the operations in reverse order."
     },
     {
+     "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.76,0.6 | name 2.73,1.25 − 4 | poly 3.86,0 6.66,0 6.66,1.2 3.86,1.2 | name 5.26,0.6 x − 4 | arr 6.76,0.6 8.82,0.6 | name 7.79,1.25 ÷ 3 | part 8.92,0 13.4,0 13.4,1.2 8.92,1.2 | name 11.16,0.6 (x − 4)/3]]",
+     "c": "To go back, undo the last operation first."
+    },
+    {
      "w": "$x = \\dfrac{y - 4}{3}$, so $y = 3x + 4$",
      "r": "Swap and solve.",
      "rules": [
@@ -10300,6 +10704,10 @@ window.UNITS.p2={
    "sol": [
     {
      "p": "Trap the number between powers of $2$."
+    },
+    {
+     "f": "[[plot -0.6 8 -12 140 | fn 2^x | ha 70 | pt 6,64 w (6, 64) | pt 7,128 nw (7, 128) | guide 6.13,0 6.13,70 | step 1 20]]",
+     "c": "The curve $y = 2^x$ reaches the height $70$ just after $6$."
     },
     {
      "w": "$64 < 70 < 128$, close to $64$",
@@ -10424,6 +10832,10 @@ window.UNITS.p2={
       ]
      ],
      "y": "No power of a positive base is zero or negative."
+    },
+    {
+     "f": "[[plot -1 10 -4 4 | fn ln(x-3) ; 3.019 10 | vd 3]]",
+     "c": "A graph with this asymptote."
     },
     {
      "k": "Just right of $3$ the values are very negative."
@@ -10638,6 +11050,10 @@ window.UNITS.p2={
      "p": "Undo $\\ln$ on the whole equation."
     },
     {
+     "f": "[[plot -1 5 -1 5 | line 0.5,1.0986 | pt 0,1.099 nw ln 3 | tag 3,2.8 nw slope 0.5 | yl ln y | step 1 1]]",
+     "c": "The intercept gives the starting value and the slope gives the growth."
+    },
+    {
      "w": "$y = e^{\\ln 3 + 0.5x} = 3e^{0.5x}$",
      "r": "Split the sum of exponents.",
      "rules": [
@@ -10673,6 +11089,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Three steps separate the two terms."
+      },
+      {
+       "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 20 | arr 1.7,0.6 3.76,0.6 | name 2.73,1.25 × r | poly 3.86,0 5.46,0 5.46,1.2 3.86,1.2 | name 4.66,0.6 ? | arr 5.56,0.6 7.62,0.6 | name 6.59,1.25 × r | poly 7.72,0 9.32,0 9.32,1.2 7.72,1.2 | name 8.52,0.6 ? | arr 9.42,0.6 11.48,0.6 | name 10.45,1.25 × r | part 11.58,0 13.54,0 13.54,1.2 11.58,1.2 | name 12.56,0.6 160]]",
+       "c": "Let $r$ be the common ratio. From term $3$ to term $6$ there are three steps."
       },
       {
        "w": "$160 = 20r^3$",
@@ -10793,6 +11213,10 @@ window.UNITS.p2={
        "p": "Evaluate both rules at $n = 6$."
       },
       {
+       "f": "[[plot -0.5 7.4 -50 700 | dots 1,345 2,390 3,435 4,480 5,525 | open 1,345 2,396.75 3,456.26 4,524.7 5,603.41 | tag 5,525 e 525 | tag 5,603.41 e 603.41 | xl months after month 1 | yl cost (baht) | step 1 100]]",
+       "c": "Solid points: a fixed amount. Open points: a fixed percent. Month $6$ is $5$ months after month $1$."
+      },
+      {
        "w": "$525$ and $603.41$",
        "r": "Substitute $n = 6$.",
        "m": "M1"
@@ -10869,6 +11293,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Look to the left, then solve with a logarithm."
+      },
+      {
+       "f": "[[plot -2 7 -4 16 | fn 10*0.6^x-2 | ha -2 | pt 0,8 ne (0, 8) | pt 3.15,0 ne (?, 0) | step 1 2]]",
+       "c": "To the left the graph rises without end. It crosses the $x$-axis once."
       },
       {
        "w": "$\\infty$",
@@ -11032,6 +11460,10 @@ window.UNITS.p2={
        "m": "M1"
       },
       {
+       "f": "[[plot -0.6 5 -30 320 | fn 48*1.5^x ; 0 4.6 | seg 1,72 4,243 -- | pt 1,72 se (1, 72) | pt 4,243 nw (4, 243) | xl t (months) | yl members P | step 1 50]]",
+       "c": "The rate is the slope between the two points."
+      },
+      {
        "w": "$\\dfrac{243 - 72}{3} = 57$ members per month",
        "r": "Divide the change.",
        "m": "A1",
@@ -11105,6 +11537,10 @@ window.UNITS.p2={
        "p": "Use the sign of each residual."
       },
       {
+       "f": "[[plot -0.6 7 -5 58 | fn 50*0.9^x ; 0 7 | pt 3,38 ne (3, 38) | pt 5,28 sw (5, 28) | step 1 10]]",
+       "c": "One point is above the model and the other is below it."
+      },
+      {
        "w": "At $x = 3$ underestimate",
        "r": "The residual is positive.",
        "m": "A1"
@@ -11149,6 +11585,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Inside function first."
+      },
+      {
+       "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 4 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 f | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]]",
+       "c": "For $f(g(4))$, $g$ works first."
       },
       {
        "w": "$g(4) = 8$, so $f(8) = 3$",
@@ -11199,6 +11639,10 @@ window.UNITS.p2={
        "w": "Domain all real numbers",
        "r": "The square is never negative.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -3 5 -1 5 | fn abs(x-1) | pt 1,0 s (1, 0)]]",
+       "c": "The graph of $y = |x - 1|$ exists for every $x$."
       },
       {
        "k": "A negative input, $-3$, still gives a positive distance of $4$."
@@ -11277,6 +11721,10 @@ window.UNITS.p2={
         ]
        ],
        "y": "The inverse runs backwards, so the old outputs are the new inputs."
+      },
+      {
+       "f": "[[plot -9 11 -8 14 | fn (4*x+2)/(x-1) ; -9 0.5 | fn (4*x+2)/(x-1) ; 1.6 11 | vd 1 | ha 4 | step 2 2]]",
+       "c": "The graph of $f^{-1}$ has the asymptotes $x = 1$ and $y = 4$."
       },
       {
        "k": "$\\dfrac{x+2}{x-4} = 1$ has no solution."
@@ -11417,6 +11865,10 @@ window.UNITS.p2={
        "p": "Put $2000$ into the inverse."
       },
       {
+       "f": "[[plot -2 21 -200 2600 | fn 250*2^(x/6) ; 0 19.9 | dots 0,250 6,500 12,1000 | guide 0,2000 18,2000 | guide 18,0 18,2000 | pt 18,2000 nw (?, 2000) | xl t (years) | yl A | step 6 500]]",
+       "c": "Each marked point is twice as high as the one before."
+      },
+      {
        "w": "$t = 6\\log_2 8 = 18$ years",
        "r": "Work out the value.",
        "m": "A1"
@@ -11501,6 +11953,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Compare the rises over equal steps."
+      },
+      {
+       "f": "[[plot -6 14 -4 5 | fn ln(x+4)/ln(2)-1 ; -3.87 14 | vd -4 | pt -2,0 se (−2, 0) | pt 4,2 se (4, 2) | pt 12,3 se (12, 3) | step 2 1]]",
+       "c": "The steps up take longer and longer."
       },
       {
        "w": "$k(4) = 2$ and $k(12) = 3$",
@@ -11627,6 +12083,10 @@ window.UNITS.p2={
        "p": "Take $\\log_2$, which keeps the order."
       },
       {
+       "f": "[[plot -1 7 -6 70 | fn 2^x ; -1 5.32 | fd 2^x ; 5.32 6.13 | ha 40 | open 5.32,40 | step 1 10]]",
+       "c": "The solid part of $y = 2^x$ is below the height $40$."
+      },
+      {
        "w": "$x < \\log_2 40$",
        "r": "Since $\\log_2$ increases.",
        "m": "A1",
@@ -11690,6 +12150,10 @@ window.UNITS.p2={
        "m": "A1"
       },
       {
+       "f": "[[nl -2 9 1 | (-1,7] ]]",
+       "c": "The domain gives the left end."
+      },
+      {
        "k": "The boundary value $7$ makes the logarithm exactly $3$."
       }
      ],
@@ -11748,6 +12212,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Each doubling adds the same amount."
+      },
+      {
+       "f": "[[plot -4 44 -40 520 | fn 120+90*ln(x) ; 1 44 | guide 10,327.2 20,327.2 | guide 20,327.2 20,389.6 | guide 20,389.6 40,389.6 | guide 40,389.6 40,452 | dots 10,327.2 20,389.6 40,452 | xl t (days) | yl words W | step 10 100]]",
+       "c": "Each time $t$ doubles, the curve rises by the same step."
       },
       {
        "w": "$90\\ln 2 \\approx 62$ words",
@@ -11826,6 +12294,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Use $\\log 1000 = 3$."
+      },
+      {
+       "f": "[[plot -1 9 -0.5 5 | line 0.25,1.5 | pt 6,3 nw (?, 3) | pt 0,1.5 nw (0, 1.5) | guide 0,3 6,3 | guide 6,0 6,3 | yl log y | step 1 1]]",
+       "c": "$\\log 1000 = 3$, so go across from $3$ to the line, then down."
       },
       {
        "w": "$0.25x + 1.5 = 3$",
@@ -11909,6 +12381,10 @@ window.UNITS.p2={
        "w": "$B(10) \\approx 19\\,547$",
        "r": "Substitute $t = 10$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -1 12 -2000 24000 | fn 12000*1.05^x ; 0 12 | seg 0,12000 10,19547 -- | pt 0,12000 se (0, 12000) | pt 10,19547 nw (10, 19547) | xl t (years) | yl B (baht) | step 1 4000]]",
+       "c": "The rate is the slope between the two points."
       },
       {
        "w": "$\\approx 755$ baht per year",
@@ -12043,6 +12519,10 @@ window.UNITS.p2={
         ]
        ],
        "y": "A logarithm is the exponent that the base needs to make $c$."
+      },
+      {
+       "f": "[[plot -5 9 -5 9 | fn 2^x-3 ; -5 3.58 | fd ln(x+3)/ln(2) ; -2.96 9 | dash 1,0 | ha -3 | vd -3 | step 2 2]]",
+       "c": "The inverse is dashed. The asymptote $y = -3$ becomes $x = -3$."
       },
       {
        "w": "Domain $x > -3$",
@@ -12261,6 +12741,10 @@ window.UNITS.p2={
      "p": "Count five steps from the first term."
     },
     {
+     "f": "[[plot -0.6 8 -6 58 | dots 1,50 2,43 3,36 4,29 5,22 6,15 | tag 1,50 e a₁ | tag 6,15 e a₆ = ? | xl term number | yl term | step 1 10]]",
+     "c": "From term $1$ to term $6$ there are $5$ steps."
+    },
+    {
      "w": "$a_6 = 50 + 5(-7) = 15$",
      "r": "Apply the common difference five times.",
      "rules": [
@@ -12315,6 +12799,10 @@ window.UNITS.p2={
    "sol": [
     {
      "p": "Ask whether the change is an amount or a factor."
+    },
+    {
+     "f": "[[plot -0.6 8 -10 110 | line -12,100 | fd 100*0.88^x ; 0 8 | step 1 20]]",
+     "c": "One example with both starting at $100$. Solid: $p$. Dashed: $q$."
     },
     {
      "w": "Fixed amount for $p$, fixed factor $0.88$ for $q$",
@@ -12383,6 +12871,10 @@ window.UNITS.p2={
       ]
      ],
      "y": "Repeated multiplication by more than $1$ grows without bound, and by less than $1$ shrinks toward $0$."
+    },
+    {
+     "f": "[[plot -4 4 -4 44 | fn 7*(5/3)^x | pt 0,7 nw (0, 7) | step 1 10]]",
+     "c": "The graph rises and gets steeper."
     },
     {
      "k": "Far to the left, at $-10$, the value is already tiny."
@@ -12485,6 +12977,10 @@ window.UNITS.p2={
      "p": "Count the half-lives."
     },
     {
+     "f": "[[plot -8 110 -6 72 | fn 64*0.5^(x/30) ; 0 110 | pt 0,64 ne (0, 64) | pt 30,32 ne (30, 32) | pt 60,16 ne (60, 16) | pt 90,8 ne (90, ?) | xl years | yl grams | step 30 16]]",
+     "c": "The amount halves every $30$ years, so there are three halvings."
+    },
+    {
      "w": "$64 \\cdot \\left(\\dfrac12\\right)^3 = 8$",
      "r": "Halve three times.",
      "rules": [
@@ -12539,6 +13035,10 @@ window.UNITS.p2={
    "sol": [
     {
      "p": "Actual minus predicted."
+    },
+    {
+     "f": "[[geo auto 200 150 | dot 0,12 | tag 0,12 e model 200 | dot 0,0 | tag 0,0 e actual 188 | arr 0,12 0,0 | tag 0,6 w residual ?]]",
+     "c": "The actual value is below the prediction."
     },
     {
      "w": "$188 - 200 = -12$",
@@ -12597,6 +13097,10 @@ window.UNITS.p2={
      "p": "Find what is being raised."
     },
     {
+     "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 f | part 7,0 11.48,0 11.48,1.2 7,1.2 | name 9.24,0.6 (x² + 1)⁵]]",
+     "c": "$g$ is what happens first, inside the brackets."
+    },
+    {
      "w": "$g(x) = x^2 + 1$",
      "r": "Read the bracket.",
      "rules": [
@@ -12651,6 +13155,10 @@ window.UNITS.p2={
    "sol": [
     {
      "p": "Find the input that produced $-5$."
+    },
+    {
+     "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 3 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 f | part 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 −5]]",
+     "c": "$f$ sends $3$ to $-5$, so $f^{-1}$ sends $-5$ back."
     },
     {
      "w": "$f^{-1}(-5) = 3$",
@@ -12777,6 +13285,10 @@ window.UNITS.p2={
      "y": "The swap says that input and output have changed places, and solving for $y$ gives the rule for the new output."
     },
     {
+     "f": "[[plot -4 8 -4 8 | fn ln(x+2)/ln(7) ; -1.99 8 | fd 7^x-2 ; -4 1.18 | dash 1,0 | vd -2 | ha -2 | step 2 2]]",
+     "c": "The inverse is dashed. The asymptote $x = -2$ becomes $y = -2$."
+    },
+    {
      "k": "$(5, 1)$ on the log, since $\\log_7 7 = 1$, gives $(1, 5)$ on the inverse."
     }
    ],
@@ -12819,6 +13331,10 @@ window.UNITS.p2={
    "sol": [
     {
      "p": "Changes outside the function act on the outputs."
+    },
+    {
+     "f": "[[plot -1 9 -3 5 | fd ln(x)/ln(5) ; 0.008 9 | fn ln(x)/ln(5)+2 ; 0.0004 9 | arr 5,1 5,3 | dots 5,1 1,0 1,2 | tag 5,2 e 2]]",
+     "c": "Dashed: $y = f(x)$. Every point moves up $2$."
     },
     {
      "w": "Every output rises by $2$",
@@ -12945,6 +13461,10 @@ window.UNITS.p2={
      "y": "A logarithm is the exponent that the base needs to make $c$."
     },
     {
+     "f": "[[plot -0.5 4 -3 2 | fn ln(x) ; 0.05 4 | ha -1 | pt 0.368,-1 se (0.37, −1)]]",
+     "c": "The graph is below the axis for $x$ between $0$ and $1$."
+    },
+    {
      "k": "Since $e^{-1}$ is about $0.37$, its logarithm is $-1$."
     }
    ],
@@ -13001,6 +13521,10 @@ window.UNITS.p2={
      "y": "Dividing powers of $b$ subtracts their exponents."
     },
     {
+     "f": "[[plot -1 11 -20 220 | fn 90+40*ln(x) ; 1 11 | guide 1,90 3,90 | guide 3,90 3,133.9 | guide 3,133.9 9,133.9 | guide 9,133.9 9,177.9 | dots 1,90 3,133.9 9,177.9 | xl t | yl N | step 1 40]]",
+     "c": "Each time $t$ is multiplied by $3$, the curve rises by the same step."
+    },
+    {
      "k": "From $t = 2$ to $6$ the change is about $43.9$."
     }
    ],
@@ -13045,6 +13569,10 @@ window.UNITS.p2={
      "p": "A line in $\\log y$ means a constant factor, and a negative slope means the factor is below $1$."
     },
     {
+     "f": "[[plot -1 7 -1 4 | line -0.4,3 | dots 0,3 | tag 3.5,1.6 ne slope log b | tag 0,3.3 w log a | yl log y | step 1 1]]",
+     "c": "One example. Let $a$ be the value at $0$ and let $b$ be the factor for each step. The log of $y$ falls by the same amount each step, so $b$ is less than $1$."
+    },
+    {
      "w": "$y = a b^x$ with $0 < b < 1$",
      "r": "Translate the line.",
      "rules": [
@@ -13080,6 +13608,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Eleven steps separate the rows."
+      },
+      {
+       "f": "[[plot -1 19 -6 70 | line 3,14 | guide 4,26 15,26 | guide 15,26 15,59 | pt 4,26 nw (4, 26) | pt 15,59 nw (15, 59) | tag 9.5,26 s 11 rows | tag 15,43 e 11d = 33 | xl row | yl seats | step 1 10]]",
+       "c": "Let $d$ be the common difference. The rise is shared equally by the $11$ steps."
       },
       {
        "w": "$d = \\dfrac{59 - 26}{11} = 3$",
@@ -13163,6 +13695,10 @@ window.UNITS.p2={
        "w": "$r$: ratios of $0.8$, so exponential",
        "r": "Divide neighbors.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -0.6 10 -50 560 | dots 0,500 3,400 6,320 9,256 | open 0,500 3,440 6,380 9,320 | line -20,500 | fd 500*0.8^(x/3) ; 0 10 | xl t | step 3 100]]",
+       "c": "Solid points: $r$ is on a curve. Open points: $s$ is on a line."
       },
       {
        "w": "$s$: differences of $-60$, so linear",
@@ -13270,6 +13806,10 @@ window.UNITS.p2={
        "p": "Use the sign of the coefficient and the base."
       },
       {
+       "f": "[[plot -4 3 -12 16 | fn 12-4*3^x | ha 12 | pt 0,8 ne (0, 8) | pt 1,0 ne (1, 0) | step 1 4]]",
+       "c": "The graph falls and bends downward, below its asymptote."
+      },
+      {
        "w": "Decreasing and concave down",
        "r": "The coefficient is negative and the base exceeds $1$.",
        "m": "A1",
@@ -13346,6 +13886,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Set the factor equal to $2$."
+      },
+      {
+       "f": "[[plot -1 12 -10000 100000 | fn 20000*4^(x/10) ; 0 11.4 | dots 0,20000 10,80000 | guide 0,40000 5,40000 | guide 5,0 5,40000 | pt 5,40000 nw (?, 40000) | xl t (years) | yl V (baht) | step 1 20000]]",
+       "c": "Go across from twice the starting value to the curve, then down."
       },
       {
        "w": "$4^{t/10} = 2$, so $\\dfrac{2t}{10} = 1$",
@@ -13426,6 +13970,10 @@ window.UNITS.p2={
        "p": "Isolate the power and take logarithms."
       },
       {
+       "f": "[[plot -1.5 18 -10 110 | fn 100*0.84^x ; 0 18 | guide 0,10 13.2,10 | guide 13.2,0 13.2,10 | pt 13.2,10 ne (?, 10) | pt 4,49.8 ne (4, 49.8) | xl t (hours) | yl charge (%) | step 2 20]]",
+       "c": "Go across from $10$ to the curve, then down."
+      },
+      {
        "w": "$0.84^t = 0.1$",
        "r": "Divide by $100$.",
        "m": "M1"
@@ -13475,6 +14023,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Read the signs and sizes from left to right."
+      },
+      {
+       "f": "[[plot -0.6 7 -4 4 | dots 1,-3.1 2,-0.2 3,2.4 4,2.9 5,0.4 6,-2.6 | yl residual | step 1 1]]",
+       "c": "The points follow a curve."
       },
       {
        "w": "Negative, then positive, then negative: a curved pattern",
@@ -13548,6 +14100,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Evaluate $g$ first."
+      },
+      {
+       "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 5 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 f | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]]",
+       "c": "Minutes to Celsius first, then Celsius to Fahrenheit."
       },
       {
        "w": "$g(5) = 35$ and $f(35) = 95$",
@@ -13686,6 +14242,10 @@ window.UNITS.p2={
        "y": "Swapping the two coordinates of a point gives its mirror image in the line $y = x$."
       },
       {
+       "f": "[[plot -1 11 -1 11 | fn sqrt(x-1)+2 ; 1 11 | fd (x-2)^2+1 ; 2 5.16 | dash 1,0 | pt 1,2 nw (1, 2) | pt 2,1 se (2, 1) | step 1 1]]",
+       "c": "Solid: $f$. Dashed: $f^{-1}$."
+      },
+      {
        "k": "The point $(5, 4)$ reflects to $(4, 5)$."
       }
      ],
@@ -13712,6 +14272,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Compare $80$ with powers of $5$."
+      },
+      {
+       "f": "[[plot -0.6 4 -12 140 | fn 5^x | ha 80 | pt 2,25 se (2, 25) | pt 3,125 se (3, 125) | guide 2.72,0 2.72,80 | step 1 20]]",
+       "c": "The curve $y = 5^x$ reaches the height $80$ between $2$ and $3$."
       },
       {
        "w": "$25 < 80 < 125$",
@@ -13850,6 +14414,10 @@ window.UNITS.p2={
        "y": "Swapping the two coordinates of a point gives its mirror image in the line $y = x$."
       },
       {
+       "f": "[[plot -5 9 -5 9 | fn ln(x)/ln(4)-1 ; 0.004 9 | fd 4^(x+1) ; -5 0.58 | dash 1,0 | step 2 2]]",
+       "c": "Solid: $h$. Dashed: $h^{-1}$. The reflection swaps the asymptotes."
+      },
+      {
        "k": "$4^{-20}$ is tiny."
       }
      ],
@@ -13916,6 +14484,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Isolate the logarithm and use $e$."
+      },
+      {
+       "f": "[[plot -1 11 -6 6 | fn -2*ln(x-1) ; 1.05 11 | vd 1 | ha -4 | pt 8.389,-4 ne (?, −4) | pt 2,0 ne (2, 0) | step 1 2]]",
+       "c": "Go across at the height $-4$ to the curve."
       },
       {
        "w": "$\\ln(x - 1) = 2$",
@@ -14087,6 +14659,10 @@ window.UNITS.p2={
        "y": "Multiplying two powers of $b$ adds their exponents, and a logarithm is an exponent."
       },
       {
+       "f": "[[plot -4 11 -4 7 | fn (ln(x)+ln(x-6))/ln(2) ; 6.011 11 | vd 6 | ha 4 | pt 8,4 nw (8, 4)]]",
+       "c": "The left side exists only for $x > 6$."
+      },
+      {
        "w": "$x = 8$ or $x = -2$",
        "r": "Factor $x^2 - 6x - 16 = 0$.",
        "m": "M1"
@@ -14165,6 +14741,10 @@ window.UNITS.p2={
        "p": "Isolate $\\ln t$."
       },
       {
+       "f": "[[plot -1.5 20 -2 26 | fn 6+5*ln(x) ; 1 20 | guide 0,20 16.4,20 | guide 16.4,0 16.4,20 | pt 16.4,20 nw (?, 20) | pt 1,6 se (1, 6) | xl t (months) | yl sales (thousands) | step 2 4]]",
+       "c": "Go across from $20$ to the curve, then down."
+      },
+      {
        "w": "$\\ln t = 2.8$",
        "r": "Solve for the logarithm.",
        "m": "M1"
@@ -14209,6 +14789,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Use the two points."
+      },
+      {
+       "f": "[[plot -1 6 -0.5 3 | line -0.3,2.3 | pt 1,2 ne (1, 2) | pt 4,1.1 ne (4, 1.1) | guide 1,1.1 1,2 | guide 1,1.1 4,1.1 | tag 1,1.55 w −0.9 | tag 2.5,1.1 s 3 | yl log y | step 1 1]]",
+       "c": "The line falls $0.9$ over a run of $3$."
       },
       {
        "w": "Slope $\\dfrac{1.1 - 2}{4 - 1} = -0.3$",
@@ -14321,6 +14905,10 @@ window.UNITS.p2={
        "p": "Set the models equal and use logarithms."
       },
       {
+       "f": "[[plot -2 26 -1000 15000 | fn 5000*1.04^x ; 0 26 | fd 8000*1.01^x ; 0 26 | guide 16.1,0 16.1,9400 | pt 16.1,9400 nw (?, ?) | xl t (years) | yl people | step 2 3000]]",
+       "c": "Solid: town A. Dashed: town B. They are equal at one time."
+      },
+      {
        "w": "$\\left(\\dfrac{1.04}{1.01}\\right)^t = 1.6$",
        "r": "Divide the two models.",
        "m": "M1",
@@ -14409,6 +14997,10 @@ window.UNITS.p2={
        "p": "Inside function first."
       },
       {
+       "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 4 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 f | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]]",
+       "c": "For $f(g(4))$, $g$ works first."
+      },
+      {
        "w": "$f(2) = 10$",
        "r": "Since $g(4) = 2$.",
        "m": "A1"
@@ -14457,6 +15049,10 @@ window.UNITS.p2={
         ]
        ],
        "y": "The power $b^x$ gets as close to $0$ as you like but never reaches it, so $y$ gets close to $k$."
+      },
+      {
+       "f": "[[plot -3 5 -1 14 | fn 3^(x-2)+1 | ha 1 | pt 2,2 se (2, 2) | step 1 2]]",
+       "c": "The graph of $y = 3^{x - 2} + 1$ stays above $y = 1$."
       },
       {
        "k": "The smallest interesting input, $2$, gives $2$."
@@ -14604,6 +15200,10 @@ window.UNITS.p2={
      "sol": [
       {
        "p": "Use that $\\log_2$ increases."
+      },
+      {
+       "f": "[[plot -2 6 -4 7 | fn (ln(x+6)+ln(x-1))/ln(2) ; 1.009 6 | vd 1 | ha 3 | open 2,3 | step 1 1]]",
+       "c": "The graph of $p$ is above the dashed line to the right of $x = 2$."
       },
       {
        "w": "$(x + 6)(x - 1) > 8$ on the domain",

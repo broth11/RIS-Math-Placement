@@ -105,6 +105,10 @@ window.UNITS.p1={
        "p": "Read the graph from left to right. Decreasing is about the direction of travel, not about height or bending."
       },
       {
+       "f": "[[plot -4 6 -5 4 | fd (x^3/3-x^2-3*x)/3 | fn (x^3/3-x^2-3*x)/3 ; -1 3 | dots -1,0.556 3,-3]]",
+       "c": "The solid part goes down from left to right."
+      },
+      {
        "w": "The graph falls from $x = -1$ to $x = 3$.",
        "r": "Follow the curve between the turning points.",
        "rules": [
@@ -159,6 +163,10 @@ window.UNITS.p1={
      "sol": [
       {
        "p": "The inputs are equally spaced, so subtract neighboring outputs. The signs give the direction and the sizes give the concavity."
+      },
+      {
+       "f": "[[plot -1 9 -2 17 | dots 0,5 2,9 4,12 6,14 8,15 | seg 0,5 2,9 -- | seg 2,9 4,12 -- | seg 4,12 6,14 -- | seg 6,14 8,15 -- | step 1 2]]",
+       "c": "Every piece rises, and each piece is less steep than the one before."
       },
       {
        "w": "$9 - 5 = 4$, $12 - 9 = 3$, $14 - 12 = 2$, $15 - 14 = 1$",
@@ -347,6 +355,10 @@ window.UNITS.p1={
          "p": "Each segment has one direction, so follow the graph segment by segment from left to right."
         },
         {
+         "f": "[[plot -5 5 -4 5 | seg -4,-2 -1,3 cc | guide -1,3 2,-1 | seg 2,-1 4,1 cc]]",
+         "c": "The solid pieces rise. The dashed piece falls."
+        },
+        {
          "w": "Increasing on $(-4, -1)$ and $(2, 4)$",
          "r": "List the $x$-intervals of the segments that go up.",
          "m": "A1"
@@ -437,6 +449,10 @@ window.UNITS.p1={
           ]
          ],
          "y": "The graph bends upward when each step up is bigger than the one before it, and downward when each step up is smaller."
+        },
+        {
+         "f": "[[plot -0.4 4.6 -20 220 | dots 0,200 1,170 2,146 3,128 4,116 | seg 0,200 1,170 -- | seg 1,170 2,146 -- | seg 2,146 3,128 -- | seg 3,128 4,116 -- | xl t | yl V (liters) | step 1 40]]",
+         "c": "Each piece falls less steeply than the one before, so the shape bends upward."
         },
         {
          "k": "The differences of the changes are $6, 6, 6$, all positive."
@@ -606,6 +622,10 @@ window.UNITS.p1={
          "y": "The rate of change stops increasing and starts decreasing there, or the reverse."
         },
         {
+         "f": "[[plot -1 5 -3 3 | fd x^3-6*x^2+9*x-2 ; 0 4 | fn x^3-6*x^2+9*x-2 ; 3 4 | dots 2,0]]",
+         "c": "On the solid part the graph rises and bends upward. The bending changes at $x = 2$."
+        },
+        {
          "w": "Both hold on $(3, 4)$, where $f$ also increases.",
          "r": "Take the overlap with the increasing intervals.",
          "m": "A1"
@@ -623,6 +643,10 @@ window.UNITS.p1={
        "sol": [
         {
          "p": "One input where $f$ is negative but rising is enough. Look for a part of the graph below the axis that goes up."
+        },
+        {
+         "f": "[[plot -1 5 -3 3 | fd x^3-6*x^2+9*x-2 ; 0 4 | fn x^3-6*x^2+9*x-2 ; 0 0.268 | dots 0,-2]]",
+         "c": "The solid part is below the axis and still rises."
         },
         {
          "w": "Just to the right of $x = 0$ the graph is below the $x$-axis: $f(0) = -2$.",
@@ -698,6 +722,10 @@ window.UNITS.p1={
        "r": "Work out the output at each end."
       },
       {
+       "f": "[[plot -1 5 -4 32 | fn x^2+3*x | seg 1,4 4,28 -- | guide 1,4 4,4 | guide 4,4 4,28 | pt 1,4 se (1, 4) | pt 4,28 nw (4, 28) | tag 2.5,4 s 3 | tag 4,16 e 24 | step 1 4]]",
+       "c": "The average rate of change is the slope between the two points."
+      },
+      {
        "w": "$\\dfrac{28 - 4}{4 - 1} = 8$",
        "r": "Divide the change in output by the change in input.",
        "rules": [
@@ -762,6 +790,10 @@ window.UNITS.p1={
        "y": "It is the slope of the straight line that joins the two points of the graph."
       },
       {
+       "f": "[[plot -1 8 -1 7 | dots 2,5 6,2 | seg 2,5 6,2 -- | pt 2,5 n (2, f(2)) | pt 6,2 e (6, f(6))]]",
+       "c": "A negative rate means the second point is lower."
+      },
+      {
        "w": "$f(6) - f(2) < 0$, so $f(6) < f(2)$",
        "r": "The bottom is $4$, which is positive, so the top must be negative."
       },
@@ -808,6 +840,10 @@ window.UNITS.p1={
       {
        "w": "$h(1) = 16.1$ and $h(3) = 16.9$",
        "r": "Substitute both times."
+      },
+      {
+       "f": "[[plot -0.3 4.4 -2 24 | fn 1+20*x-4.9*x^2 ; 0 4.13 | seg 1,16.1 3,16.9 -- | guide 1,16.1 3,16.1 | guide 3,16.1 3,16.9 | pt 1,16.1 nw (1, 16.1) | pt 3,16.9 ne (3, 16.9) | xl t (s) | yl h (m) | step 1 4]]",
+       "c": "The ball goes up and comes down between the two points, so the slope between them is small."
       },
       {
        "w": "$\\dfrac{16.9 - 16.1}{3 - 1} = 0.4$",
@@ -918,6 +954,10 @@ window.UNITS.p1={
        "p": "Rate of change is steepness with a sign. Compare how fast the graph climbs at each point."
       },
       {
+       "f": "[[plot -4 5 -8 8 | fd 4*x-x^3/3 ; -3.5 4 | seg -3,-5.33 -1,-5.33 -- | seg -0.8,-3.2 0.8,3.2 -- | seg 0.7,3.475 2.3,6.275 -- | seg 2.5,5.5 3.5,0.5 -- | pt -2,-5.33 sw A | pt 0,0 nw B | pt 1.5,4.875 nw C | pt 3,3 ne D]]",
+       "c": "The short lines show the slope at each point."
+      },
+      {
        "w": "At $A$ the graph is flat, at $B$ it rises steeply, at $C$ it rises gently and at $D$ it falls.",
        "r": "Read the steepness and direction at each point."
       },
@@ -985,6 +1025,10 @@ window.UNITS.p1={
        "sol": [
         {
          "p": "Use the last two columns, then set the two rates side by side."
+        },
+        {
+         "f": "[[plot -1 17 -200 2600 | dots 0,1200 5,1450 10,1800 15,2300 | seg 0,1200 5,1450 -- | seg 5,1450 10,1800 -- | seg 10,1800 15,2300 -- | xl t (years) | yl P | step 5 400]]",
+         "c": "The last piece is the steepest."
         },
         {
          "w": "$\\dfrac{2300 - 1800}{15 - 10} = 100$",
@@ -1172,6 +1216,10 @@ window.UNITS.p1={
          "m": "M1"
         },
         {
+         "f": "[[plot -0.6 12 -8 96 | fn 20+65*0.9^x ; 0 12 | seg 0,85 5,58.38 -- | seg 5,58.38 10,42.66 -- | dots 0,85 5,58.38 10,42.66 | xl t (min) | yl T (°C) | step 1 20]]",
+         "c": "The second secant line is less steep than the first."
+        },
+        {
          "w": "$\\dfrac{42.66410 - 58.38185}{5} = -3.144$ degrees per minute",
          "r": "Divide the change in temperature by $5$ minutes.",
          "m": "A1",
@@ -1231,6 +1279,10 @@ window.UNITS.p1={
        "sol": [
         {
          "p": "Write the average rate with $k$ as the right endpoint, then solve the equation."
+        },
+        {
+         "f": "[[plot -1 7 -5 14 | fn x^2-4*x | seg 1,-3 6,12 -- | pt 1,-3 sw (1, −3) | pt 6,12 nw (k, k² − 4k) | step 1 2]]",
+         "c": "The line between the two points has the slope $3$."
         },
         {
          "w": "$\\dfrac{(k^2 - 4k) - (-3)}{k - 1} = 3$",
@@ -1503,6 +1555,10 @@ window.UNITS.p1={
        "p": "Take first differences, then differences of those."
       },
       {
+       "f": "[[geo auto 330 130 | name 0,2 1 | name 3,2 5 | name 6,2 13 | name 9,2 25 | name 1.5,1 4 | name 4.5,1 8 | name 7.5,1 12 | seg 0.3,1.75 1.15,1.28 | seg 2.7,1.75 1.85,1.28 | seg 3.3,1.75 4.15,1.28 | seg 5.7,1.75 4.85,1.28 | seg 6.3,1.75 7.15,1.28 | seg 8.7,1.75 7.85,1.28 | name 3,0 4 | name 6,0 4 | seg 1.8,0.75 2.65,0.28 | seg 4.2,0.75 3.35,0.28 | seg 4.8,0.75 5.65,0.28 | seg 7.2,0.75 6.35,0.28]]",
+       "c": "First differences in the middle row, second differences in the bottom row."
+      },
+      {
        "w": "First differences: $4, 8, 12$",
        "r": "Subtract neighboring values."
       },
@@ -1575,6 +1631,10 @@ window.UNITS.p1={
        "r": "Substitute the endpoints."
       },
       {
+       "f": "[[plot -1 4 -3 18 | fn 2*x^2-x | seg 1,1 3,15 -- | guide 1,1 3,1 | guide 3,1 3,15 | pt 1,1 nw (1, 1) | pt 3,15 nw (3, 15) | tag 2.2,1 n 2 | tag 3,8 e 14 | step 1 3]]",
+       "c": "Rise over run between the two points."
+      },
+      {
        "w": "$\\dfrac{15 - 1}{3 - 1} = 7$",
        "r": "Divide the change in output by the change in input.",
        "rules": [
@@ -1639,6 +1699,10 @@ window.UNITS.p1={
        "y": "For $x^2$ the rates over unit steps are $1$, $3$, $5$: they rise by $2$ every time."
       },
       {
+       "f": "[[plot -0.5 4.6 -2 22 | dots 0,0 1,10 2,16 3,18 4,16 | seg 0,0 1,10 -- | seg 1,10 2,16 -- | seg 2,16 3,18 -- | seg 3,18 4,16 -- | tag 0.5,5 e slope 10 | tag 1.5,13 e slope 6 | tag 2.5,17 n slope 2 | tag 3.6,17.2 ne slope ? | step 1 4]]",
+       "c": "One example with intervals of width $1$. The slopes drop by $4$ each time."
+      },
+      {
        "w": "$2 - 4 = -2$",
        "r": "Continue the pattern."
       },
@@ -1687,6 +1751,10 @@ window.UNITS.p1={
           ]
          ],
          "y": "It is the slope of the straight line that joins the two points of the graph."
+        },
+        {
+         "f": "[[plot -1 13 -2 24 | dots 2,20 5,14 8,8 11,2 | line -2,24 | step 1 4]]",
+         "c": "All four points are on one line."
         },
         {
          "w": "The rate is the same on every interval, so $f$ could be linear.",
@@ -1758,6 +1826,10 @@ window.UNITS.p1={
          "p": "Look for a constant second difference."
         },
         {
+         "f": "[[geo auto 330 130 | name 0,2 3 | name 3,2 4 | name 6,2 9 | name 9,2 18 | name 12,2 31 | name 1.5,1 1 | name 4.5,1 5 | name 7.5,1 9 | name 10.5,1 13 | seg 0.3,1.75 1.15,1.28 | seg 2.7,1.75 1.85,1.28 | seg 3.3,1.75 4.15,1.28 | seg 5.7,1.75 4.85,1.28 | seg 6.3,1.75 7.15,1.28 | seg 8.7,1.75 7.85,1.28 | seg 9.3,1.75 10.15,1.28 | seg 11.7,1.75 10.85,1.28 | name 3,0 4 | name 6,0 4 | name 9,0 4 | seg 1.8,0.75 2.65,0.28 | seg 4.2,0.75 3.35,0.28 | seg 4.8,0.75 5.65,0.28 | seg 7.2,0.75 6.35,0.28 | seg 7.8,0.75 8.65,0.28 | seg 10.2,0.75 9.35,0.28]]",
+         "c": "First differences in the middle row, second differences in the bottom row."
+        },
+        {
          "w": "First differences: $1, 5, 9, 13$",
          "r": "Subtract neighboring values.",
          "m": "M1"
@@ -1821,6 +1893,10 @@ window.UNITS.p1={
          "m": "A1"
         },
         {
+         "f": "[[plot -1 5 -4 34 | dots 0,3 1,4 2,9 3,18 4,31 | fn 2*x^2-x+3 | step 1 4]]",
+         "c": "The curve $y = 2x^2 - x + 3$ passes through every point of the table."
+        },
+        {
          "k": "$g(4) = 32 - 4 + 3 = 31$, the last entry."
         }
        ],
@@ -1848,6 +1924,10 @@ window.UNITS.p1={
          "w": "$14 - 4 = 10$ and $32 - 14 = 18$",
          "r": "Find the known changes.",
          "m": "M1"
+        },
+        {
+         "f": "[[geo auto 320 130 | name 0,2 4 | name 3,2 14 | name 6,2 32 | name 9,2 w | name 1.5,1 10 | name 4.5,1 18 | name 7.5,1 ? | name 3,0 8 | name 6,0 8 | seg 0.3,1.75 1.15,1.28 | seg 2.6999999999999997,1.75 1.85,1.28 | seg 3.3,1.75 4.1499999999999995,1.28 | seg 5.699999999999999,1.75 4.85,1.28 | seg 6.3,1.75 7.1499999999999995,1.28 | seg 8.7,1.75 7.85,1.28 | seg 1.8,0.75 2.65,0.28 | seg 4.2,0.75 3.35,0.28 | seg 4.8,0.75 5.6499999999999995,0.28 | seg 7.199999999999999,0.75 6.35,0.28]]",
+         "c": "The bottom row must stay constant, because $h$ is quadratic."
         },
         {
          "w": "$18 - 10 = 8$, so the next change is $18 + 8 = 26$",
@@ -1893,6 +1973,10 @@ window.UNITS.p1={
           ]
          ],
          "y": "It is the slope of the straight line that joins the two points of the graph."
+        },
+        {
+         "f": "[[plot -1 8 -6 64 | dots 1,4 3,14 5,32 7,58 | seg 1,4 3,14 -- | seg 3,14 5,32 -- | seg 5,32 7,58 -- | tag 2,9 se slope 5 | tag 4,23 se slope 9 | tag 6,45 se slope 13 | step 1 10]]",
+         "c": "Each piece is steeper than the one before."
         },
         {
          "w": "Concave up, because the rate of change is increasing.",
@@ -1966,6 +2050,10 @@ window.UNITS.p1={
          "w": "$f(x) = 2x^2 - 3x + 5$",
          "r": "Put the values back into the form.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 5 -4 30 | fn 2*x^2-3*x+5 | seg 0,5 2,7 -- | seg 2,7 4,25 -- | dots 0,5 2,7 4,25 | tag 1,6 nw slope 1 | tag 3,16 nw slope 9 | step 1 5]]",
+         "c": "The two secant lines have the slopes that were given."
         },
         {
          "k": "$f(2) = 7$ and $f(4) = 25$, so the rates are $1$ and $9$."
@@ -2320,6 +2408,10 @@ window.UNITS.p1={
        "sol": [
         {
          "p": "Put each given $x$-value into $f$ to find the height."
+        },
+        {
+         "f": "[[plot -3 3 -5 5 | fn x^3-3*x | pt -1,2 n (?, ?) | pt 1,-2 s (?, ?)]]",
+         "c": "Read the highest and lowest points nearby."
         },
         {
          "w": "Local maximum $(-1, 2)$",
@@ -2747,6 +2839,10 @@ window.UNITS.p1={
        "p": "Count every zero that must be there, including partners that are not listed."
       },
       {
+       "f": "[[geo auto 230 230 | arr -4.05,0 4.05,0 | arr 0,-4.05 0,4.05 | tag 4.05,0 e Re | tag 0,4.05 n Im | arr 0,0 2,0 | dot 2,0 | tag 2,0 ne 2 | arr 0,0 1,3 | dot 1,3 | tag 1,3 e 1 + 3i | arr 0,0 1,-3 | dot 1,-3 | tag 1,-3 e 1 − 3i]]",
+       "c": "Non-real zeros come in mirror pairs when the coefficients are real."
+      },
+      {
        "w": "$2$, $1 + 3i$, $1 - 3i$",
        "r": "Add the conjugate of the non-real zero.",
        "rules": [
@@ -2905,6 +3001,10 @@ window.UNITS.p1={
      "sol": [
       {
        "p": "Subtract repeatedly until a row is constant. That row number is the degree."
+      },
+      {
+       "f": "[[geo auto 340 170 | name 0,3 0 | name 3,3 0 | name 6,3 6 | name 9,3 24 | name 12,3 60 | name 15,3 120 | name 1.5,2 0 | name 4.5,2 6 | name 7.5,2 18 | name 10.5,2 36 | name 13.5,2 60 | seg 0.3,2.75 1.15,2.28 | seg 2.7,2.75 1.85,2.28 | seg 3.3,2.75 4.15,2.28 | seg 5.7,2.75 4.85,2.28 | seg 6.3,2.75 7.15,2.28 | seg 8.7,2.75 7.85,2.28 | seg 9.3,2.75 10.15,2.28 | seg 11.7,2.75 10.85,2.28 | seg 12.3,2.75 13.15,2.28 | seg 14.7,2.75 13.85,2.28 | name 3,1 6 | name 6,1 12 | name 9,1 18 | name 12,1 24 | seg 1.8,1.75 2.65,1.28 | seg 4.2,1.75 3.35,1.28 | seg 4.8,1.75 5.65,1.28 | seg 7.2,1.75 6.35,1.28 | seg 7.8,1.75 8.65,1.28 | seg 10.2,1.75 9.35,1.28 | seg 10.8,1.75 11.65,1.28 | seg 13.2,1.75 12.35,1.28 | name 4.5,0 6 | name 7.5,0 6 | name 10.5,0 6 | seg 3.3,0.75 4.15,0.28 | seg 5.7,0.75 4.85,0.28 | seg 6.3,0.75 7.15,0.28 | seg 8.7,0.75 7.85,0.28 | seg 9.3,0.75 10.15,0.28 | seg 11.7,0.75 10.85,0.28]]",
+       "c": "Keep taking differences until a row is constant."
       },
       {
        "w": "First differences: $0, 6, 18, 36, 60$",
@@ -3157,6 +3257,10 @@ window.UNITS.p1={
          "m": "A1"
         },
         {
+         "f": "[[plot -4 5 -10 60 | fn 2*(x+1)^2*(x^2-4*x+5) | pt -1,0 s (−1, 0) | step 1 10]]",
+         "c": "The graph touches the $x$-axis at $-1$. The non-real zeros do not show."
+        },
+        {
          "k": "$m(0) = 10$, and the factored form gives $2 \\cdot 1 \\cdot 5 = 10$."
         }
        ],
@@ -3265,6 +3369,10 @@ window.UNITS.p1={
          "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
         },
         {
+         "f": "[[plot -1 6 -12 12 | fn x^3-8*x^2+22*x-20 | pt 2,0 nw (2, 0) | step 1 4]]",
+         "c": "The graph crosses the $x$-axis only once, so the other two zeros are not real."
+        },
+        {
          "k": "The two zeros are conjugates, and their sum with $2$ is $8$, as the $x^2$ coefficient says."
         }
        ],
@@ -3371,6 +3479,10 @@ window.UNITS.p1={
           ]
          ],
          "y": "A difference in even one coefficient would give two different values for almost every $x$."
+        },
+        {
+         "f": "[[plot -3 5 -8 10 | fn x^3-4*x^2+x+6 | dots -1,0 2,0 3,0 | step 1 2]]",
+         "c": "The graph crosses at all three zeros."
         },
         {
          "k": "The zero is confirmed by $f(2) = 8 - 16 + 2 + 6 = 0$."
@@ -3556,6 +3668,10 @@ window.UNITS.p1={
        "r": "Use the sign of the other factor."
       },
       {
+       "f": "[[plot -5 5 -24 20 | fd (x+2)^2*(x-3) | fn (x+2)^2*(x-3) ; -5 3 | pt -2,0 n (−2, 0) | pt 3,0 se (3, 0) | step 1 4]]",
+       "c": "The solid part is on or below the axis. At $x = -2$ the graph only touches it."
+      },
+      {
        "k": "A test input left of every zero, $-5$, gives $9 \\times (-8) = -72$."
       }
      ],
@@ -3594,6 +3710,10 @@ window.UNITS.p1={
      "sol": [
       {
        "p": "Read where the graph is at or above the $x$-axis, and keep the zeros because of $\\ge$."
+      },
+      {
+       "f": "[[plot -4 3 -8 8 | fd x*(x+3)*(x-2) | fn x*(x+3)*(x-2) ; -3 0 | fn x*(x+3)*(x-2) ; 2 3 | dots -3,0 0,0 2,0]]",
+       "c": "The solid parts are on or above the $x$-axis."
       },
       {
        "w": "Above the axis on $(-3, 0)$ and $(2, \\infty)$",
@@ -3825,6 +3945,10 @@ window.UNITS.p1={
           ]
          ],
          "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+        },
+        {
+         "f": "[[plot -5 3 -8 10 | fd 2*x^2+5*x-3 ; -3 0.5 | fn 2*x^2+5*x-3 ; -5 -3 | fn 2*x^2+5*x-3 ; 0.5 3 | open -3,0 0.5,0 | step 1 2]]",
+         "c": "$y = 2x^2 + 5x - 3$ is above the axis outside its zeros."
         },
         {
          "w": "Positive outside the zeros",
@@ -4220,6 +4344,10 @@ window.UNITS.p1={
        "p": "Use each symmetry on its own function."
       },
       {
+       "f": "[[plot -5 5 -7 9 | pt 3,7 e (3, 7) | pt -3,7 w (−3, ?) | pt 3,4 e (3, 4) | pt -3,-4 w (−3, ?) | arr 2.7,7 -2.7,7 | arr 2.8,3.73 -2.8,-3.73 | step 1 2]]",
+       "c": "Even: reflect in the $y$-axis. Odd: half a turn about the origin."
+      },
+      {
        "w": "$f(-3) = f(3) = 7$",
        "r": "Use the even property.",
        "rules": [
@@ -4286,6 +4414,10 @@ window.UNITS.p1={
       {
        "w": "$p(1) = 2$ and $p(-1) = 0$",
        "r": "Test a pair of opposite inputs."
+      },
+      {
+       "f": "[[plot -4 3 -2 8 | fn x^2+x | pt 1,2 se (1, 2) | pt -1,0 nw (−1, 0)]]",
+       "c": "The two points are not mirror images, and not half a turn apart."
       },
       {
        "w": "$p(-1) \\ne p(1)$ and $p(-1) \\ne -p(1)$",
@@ -4408,6 +4540,10 @@ window.UNITS.p1={
          "m": "R1"
         },
         {
+         "f": "[[plot -3 3 -3 7 | fn x^4-3*x^2+1]]",
+         "c": "The graph is symmetric in the $y$-axis."
+        },
+        {
          "k": "The graph has equal heights on both sides of the $y$-axis, since $f(2) = f(-2) = 5$."
         }
        ],
@@ -4446,6 +4582,10 @@ window.UNITS.p1={
           ]
          ],
          "y": "Opposite inputs give opposite outputs, so every point $(x, y)$ has the partner $(-x, -y)$."
+        },
+        {
+         "f": "[[plot -3 3 -8 8 | fn 2*x^3+x | pt 1,3 e (1, 3) | pt -1,-3 w (−1, −3) | step 1 2]]",
+         "c": "Half a turn about the origin gives the same graph."
         },
         {
          "k": "Trying one input, $g(1) = 3$ while $g(-1) = -3$, so the signs flip."
@@ -4488,6 +4628,10 @@ window.UNITS.p1={
           ]
          ],
          "y": "Opposite inputs give equal outputs, so every point has a mirror image across the $y$-axis."
+        },
+        {
+         "f": "[[plot -3 3 -6 8 | fn x^3+x^2 | pt 1,2 e (1, 2) | pt -1,0 n (−1, 0) | step 1 2]]",
+         "c": "The graph has neither symmetry."
         },
         {
          "k": "The graph of $h$ has no symmetry about the $y$-axis or the origin."
@@ -4535,6 +4679,10 @@ window.UNITS.p1={
          "y": "Opposite inputs give opposite outputs, so every point $(x, y)$ has the partner $(-x, -y)$."
         },
         {
+         "f": "[[plot -5 5 -6 6 | fn (x^2-1)/x ; -5 -0.165 | fn (x^2-1)/x ; 0.165 5 | vd 0 | step 1 2]]",
+         "c": "Each branch is a half turn of the other."
+        },
+        {
          "k": "With $x = 2$ and $x = -2$ the outputs are $1.5$ and $-1.5$."
         }
        ],
@@ -4557,6 +4705,10 @@ window.UNITS.p1={
        "sol": [
         {
          "p": "An even function gives the same output at opposite inputs."
+        },
+        {
+         "f": "[[plot -5 5 -4 5 | grid | dots 1,3 2,1 4,-2 | open -1,3 -2,1 -4,-2]]",
+         "c": "Reflect each point in the $y$-axis. The open points are the images."
         },
         {
          "w": "$f(-x) = f(x)$",
@@ -4589,6 +4741,10 @@ window.UNITS.p1={
        "sol": [
         {
          "p": "An odd function changes the sign of the output when the input changes sign."
+        },
+        {
+         "f": "[[plot -5 5 -4 5 | grid | dots 1,3 2,1 4,-2 | open -1,-3 -2,-1 -4,2]]",
+         "c": "Turn each point half a turn about the origin."
         },
         {
          "w": "$f(-x) = -f(x)$",
@@ -4883,6 +5039,10 @@ window.UNITS.p1={
        "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
       },
       {
+       "f": "[[plot -3 3 -10 4 | fn -2*x^4+3*x^2+1 | step 1 2]]",
+       "c": "One graph with the leading term $-2x^4$. Both ends fall."
+      },
+      {
        "k": "Large inputs on each side give $p(10) = -19000$ and $p(-10) = -21000$, both far below zero."
       }
      ],
@@ -4945,6 +5105,10 @@ window.UNITS.p1={
         ]
        ],
        "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
+      },
+      {
+       "f": "[[plot -3 6 -30 40 | fn (2-x)*(x+1)^2*(x-4) | dots -1,0 2,0 4,0 | step 1 10]]",
+       "c": "Both ends of the graph fall."
       },
       {
        "k": "At $x = 10$ the product is $(-8)(121)(6) < 0$, and at $x = -10$ it is $(12)(81)(-14) < 0$."
@@ -5067,6 +5231,10 @@ window.UNITS.p1={
        "y": "At $x = 100$, $x^3$ is $1\\,000\\,000$ while $5x^2$ is only $50\\,000$. The gap keeps growing."
       },
       {
+       "f": "[[plot -3 3 -10 10 | fn -x^7-5*x^2+1 | tag 2,6 n a = −1 | step 1 2]]",
+       "c": "One example with $a = -1$. The left end rises."
+      },
+      {
        "k": "With $a = -1$, $f(-10) = 10^7 - 499$."
       }
      ],
@@ -5136,6 +5304,10 @@ window.UNITS.p1={
           ]
          ],
          "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
+        },
+        {
+         "f": "[[plot -3 4 -20 20 | fn 5*x^3-7*x^2+1 | step 1 5]]",
+         "c": "The right end rises and the left end falls."
         },
         {
          "k": "Far out, $f(10) = 4301$ is positive and $f(-10) = -5699$ is negative."
@@ -5293,6 +5465,10 @@ window.UNITS.p1={
          "p": "Count the zeros and the turning points that the graph shows."
         },
         {
+         "f": "[[plot -4 4 -9 10 | fn (x+3)*(x+1)*(x-1)*(x-3)/2 | dots -3,0 -1,0 1,0 3,0 | open -2.236,-8 0,4.5 2.236,-8]]",
+         "c": "Solid points are zeros. Open points are turning points."
+        },
+        {
          "w": "There are $4$ zeros and $3$ turning points.",
          "r": "Count them on the graph.",
          "m": "M1"
@@ -5393,6 +5569,10 @@ window.UNITS.p1={
          "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
         },
         {
+         "f": "[[plot -2 2 -1 8 | fn 3*x^4-x]]",
+         "c": "The graph of $y = 3x^4 - x$ rises at both ends."
+        },
+        {
          "k": "A trial value on the far left, $r(-10) = 30010$, is large and positive."
         }
        ],
@@ -5418,6 +5598,10 @@ window.UNITS.p1={
           ]
          ],
          "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+        },
+        {
+         "f": "[[plot -30 130 -160000 200000 | fn x^3-100*x^2 | pt 100,0 nw (100, 0) | step 20 40000]]",
+         "c": "The graph is far below the axis for a long way, and then it rises."
         },
         {
          "w": "$s(x) > 0$ for all $x > 100$, so the graph still rises without bound later",
@@ -5496,6 +5680,10 @@ window.UNITS.p1={
        "y": "For very large $|x|$ only the leading terms matter, and their quotient shows what happens."
       },
       {
+       "f": "[[plot -10 10 -10 14 | fn (3*x^2+1)/(x^2-4) ; -10 -2.28 | fn (3*x^2+1)/(x^2-4) ; -1.73 1.73 | fn (3*x^2+1)/(x^2-4) ; 2.28 10 | vd -2 | vd 2 | ha 3 | step 2 2]]",
+       "c": "Both ends get close to $y = 3$."
+      },
+      {
        "k": "$f(100) = \\dfrac{30001}{9996}$, about $3.001$."
       }
      ],
@@ -5546,6 +5734,10 @@ window.UNITS.p1={
         ]
        ],
        "y": "For very large $|x|$ only the leading terms matter, and their quotient shows what happens."
+      },
+      {
+       "f": "[[plot -8 14 -2 7 | fn (2*x+5)/(x^2+1) | step 2 1]]",
+       "c": "Far to the right the graph gets close to the $x$-axis."
       },
       {
        "k": "At $x = 1000$ the fraction is about $0.002$."
@@ -5600,6 +5792,10 @@ window.UNITS.p1={
        "y": "For very large $|x|$ only the leading terms matter, and their quotient shows what happens."
       },
       {
+       "f": "[[plot -8 8 -8 8 | fn (x^3-1)/(x^2+2) | dash 1,0 | step 2 2]]",
+       "c": "The graph follows the dashed line $y = x$."
+      },
+      {
        "k": "Evaluating far out, $g(100) \\approx 99.98$ keeps tracking the line."
       }
      ],
@@ -5638,6 +5834,10 @@ window.UNITS.p1={
      "sol": [
       {
        "p": "Divide the leading terms, then think about what that expression does for very negative inputs."
+      },
+      {
+       "f": "[[plot -8 8 -16 16 | fn (4*x^3-x)/(2*x^2+7) | dash 2,0 | step 2 4]]",
+       "c": "Far from the origin the graph follows the dashed line $y = 2x$."
       },
       {
        "w": "$\\dfrac{4x^3}{2x^2} = 2x$",
@@ -5786,6 +5986,10 @@ window.UNITS.p1={
          "y": "For very large $|x|$ only the leading terms matter, and their quotient shows what happens."
         },
         {
+         "f": "[[plot -8 8 -8 14 | fn (6*x-5)/(2*x+1) ; -8 -0.868 | fn (6*x-5)/(2*x+1) ; -0.132 8 | vd -0.5 | ha 3 | step 2 2]]",
+         "c": "Both ends get close to $y = 3$."
+        },
+        {
          "k": "Far to the left the height is about $3.004$, near the asymptote."
         }
        ],
@@ -5858,6 +6062,10 @@ window.UNITS.p1={
           ]
          ],
          "y": "For very large $|x|$ only the leading terms matter, and their quotient shows what happens."
+        },
+        {
+         "f": "[[plot -12 12 -8 8 | fn (2*x-1)*(x+4)/((x-3)*(1-3*x)) ; -12 0.297 | fn (2*x-1)*(x+4)/((x-3)*(1-3*x)) ; 0.357 2.496 | fn (2*x-1)*(x+4)/((x-3)*(1-3*x)) ; 3.612 12 | vd 0.333 | vd 3 | ha -0.6667 | step 2 2]]",
+         "c": "Look at the far left of the graph."
         },
         {
          "w": "Far to the left the graph gets closer and closer to the line $y = -\\dfrac23$.",
@@ -5942,6 +6150,10 @@ window.UNITS.p1={
          "w": "$n > 600$",
          "r": "Subtract $8n$ and divide by $2$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -60 1500 -3 30 | fn (1200+8*x)/x ; 55 1500 | ha 8 | guide 0,10 600,10 | guide 600,0 600,10 | pt 600,10 ne (600, 10) | xl items n | yl cost (baht) | step 200 5]]",
+         "c": "To the right of $600$ the curve is below $10$, and it stays above $8$."
         },
         {
          "k": "$A(600) = 10$ exactly, and $A(700)$ is about $9.71$."
@@ -6053,6 +6265,10 @@ window.UNITS.p1={
          "w": "$\\left(-\\dfrac18, 4\\right)$",
          "r": "Divide by $-24$ and give the point.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 9 -8 16 | fn (8*x^2+3)/(2*x^2-6*x) ; -6 -0.037 | fn (8*x^2+3)/(2*x^2-6*x) ; 0.068 1.935 | fn (8*x^2+3)/(2*x^2-6*x) ; 4.035 9 | vd 0 | vd 3 | ha 4 | pt -0.125,4 nw (−⅛, 4) | step 1 4]]",
+         "c": "The left branch crosses the dashed line close to the $y$-axis."
         },
         {
          "k": "$x = -\\tfrac18$ does not make the denominator $0$."
@@ -6178,6 +6394,10 @@ window.UNITS.p1={
        "y": "The division writes the function as a line plus a fraction that shrinks to $0$."
       },
       {
+       "f": "[[plot -8 7 -10 12 | fn (x^2+3*x+5)/(x+1) ; -8 -1.285 | fn (x^2+3*x+5)/(x+1) ; -0.715 7 | vd -1 | dash 1,2 | step 1 2]]",
+       "c": "The graph gets close to the dashed line $y = x + 2$."
+      },
+      {
        "k": "Both sides agree at $x = 1$, since $9 = 2 \\times 3 + 3$."
       }
      ],
@@ -6234,6 +6454,10 @@ window.UNITS.p1={
        "y": "The division writes the function as a line plus a fraction that shrinks to $0$."
       },
       {
+       "f": "[[plot -14 12 -50 30 | fn (2*x^2-x)/(x+3) ; -14 -3.598 | fn (2*x^2-x)/(x+3) ; -2.493 12 | vd -3 | dash 2,-7 | step 2 10]]",
+       "c": "The graph gets close to the dashed line $y = 2x - 7$."
+      },
+      {
        "k": "At $x = 997$ the function is $1987.021$, and the line gives $1987$."
       }
      ],
@@ -6284,6 +6508,10 @@ window.UNITS.p1={
         ]
        ],
        "y": "The division writes the function as a line plus a fraction that shrinks to $0$."
+      },
+      {
+       "f": "[[plot -7 9 -8 10 | fn (x^2-4)/(x-1) ; -7 0.64 | fn (x^2-4)/(x-1) ; 1.296 9 | vd 1 | dash 1,1 | step 1 2]]",
+       "c": "The graph has a vertical asymptote and the slant asymptote $y = x + 1$."
       },
       {
        "k": "$g(101) = \\dfrac{10197}{100} = 101.97$, close to $102$."
@@ -6425,6 +6653,10 @@ window.UNITS.p1={
          "y": "Near that input the bottom is tiny and the top is not, so the quotient is huge."
         },
         {
+         "f": "[[plot -7 11 -14 12 | fn (x^2-5*x+9)/(x-2) ; -7 1.757 | fn (x^2-5*x+9)/(x-2) ; 2.243 11 | vd 2 | dash 1,-3 | step 1 2]]",
+         "c": "The two dashed lines are the asymptotes."
+        },
+        {
          "k": "The top at $2$ is $3$, so there is no hole."
         }
        ],
@@ -6500,6 +6732,10 @@ window.UNITS.p1={
        "sol": [
         {
          "p": "At the ends the function follows its slant asymptote."
+        },
+        {
+         "f": "[[plot -12 20 -40 100 | fn (3*x^2+2*x-1)/(x-4) ; -12 3.12 | fn (3*x^2+2*x-1)/(x-4) ; 4.768 20 | vd 4 | dash 3,14 | step 4 20]]",
+         "c": "Far from $x = 4$ the graph follows the dashed line $y = 3x + 14$."
         },
         {
          "w": "$\\displaystyle\\lim_{x \\to \\infty} g(x) = \\infty$",
@@ -6615,6 +6851,10 @@ window.UNITS.p1={
          "m": "A1"
         },
         {
+         "f": "[[plot -6 6 -5 8 | fn (x^3+2*x^2-x+1)/(x^2+1) | dash 1,2 | pt -0.5,1.5 se (−½, 1½)]]",
+         "c": "The curve crosses its slant asymptote once."
+        },
+        {
          "k": "$h(-\\tfrac12)$ is $1.875 \\div 1.25 = 1.5$."
         }
        ],
@@ -6697,6 +6937,10 @@ window.UNITS.p1={
          "y": "The division writes the function as a line plus a fraction that shrinks to $0$."
         },
         {
+         "f": "[[plot -10 14 -20 36 | fn (x^2+3*x+1)/(x-2) ; -10 1.58 | fn (x^2+3*x+1)/(x-2) ; 2.396 14 | vd 2 | dash 1,5 | step 2 4]]",
+         "c": "Compare the right branch with the dashed line."
+        },
+        {
          "w": "The difference is positive for $x > 2$, so the graph is above the line.",
          "r": "Read the sign of the difference.",
          "m": "R1"
@@ -6773,6 +7017,10 @@ window.UNITS.p1={
        "y": "A fraction is $0$ only when there is nothing on top to share out."
       },
       {
+       "f": "[[plot -5 12 -12 28 | fn (x-3)*(x+1)/(x-5) ; -5 4.38 | fn (x-3)*(x+1)/(x-5) ; 5.62 12 | vd 5 | dots 3,0 -1,0 | step 1 4]]",
+       "c": "The graph crosses the $x$-axis where the top is zero."
+      },
+      {
        "k": "The bottom at $3$ is $-2$ and at $-1$ is $-6$, neither zero."
       }
      ],
@@ -6823,6 +7071,10 @@ window.UNITS.p1={
         ]
        ],
        "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "f": "[[plot -5 5 -3 7 | fn x+2 | open 2,4 | pt -2,0 nw (−2, 0)]]",
+       "c": "At $x = 2$ there is a hole, not a zero."
       },
       {
        "w": "Reject $x = 2$, so $x = -2$",
@@ -6955,6 +7207,10 @@ window.UNITS.p1={
         ]
        ],
        "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "f": "[[plot -7 5 -8 8 | fn (x+3)/(x^2-1) ; -7 -1.114 | fn (x+3)/(x^2-1) ; -0.85 0.73 | fn (x+3)/(x^2-1) ; 1.24 5 | vd -1 | vd 1 | pt -3,0 n (−3, 0) | step 1 2]]",
+       "c": "Read the sign from the graph between the critical values."
       },
       {
        "w": "Signs: negative, positive, negative, positive",
@@ -7112,6 +7368,10 @@ window.UNITS.p1={
          "y": "A fraction is $0$ only when there is nothing on top to share out."
         },
         {
+         "f": "[[plot -8 8 -8 8 | fn (x^2-9)/(x^2+x-2) ; -8 -2.176 | fn (x^2-9)/(x^2+x-2) ; -1.72 0.576 | fn (x^2-9)/(x^2+x-2) ; 1.288 8 | vd -2 | vd 1 | dots 3,0 -3,0 | step 1 2]]",
+         "c": "The graph crosses the $x$-axis at both zeros and has breaks at $-2$ and $1$."
+        },
+        {
          "k": "Both claimed zeros work, since $r(3) = 0$ and $r(-3) = 0$."
         }
        ],
@@ -7267,6 +7527,10 @@ window.UNITS.p1={
          "p": "Four parts come from three critical values. Test each one."
         },
         {
+         "f": "[[plot -6 7 -12 12 | fn (x^2-x-6)/(x-1) ; -6 0.474 | fn (x^2-x-6)/(x-1) ; 1.448 7 | vd 1 | dots -2,0 3,0 | step 1 2]]",
+         "c": "Look for the parts of the graph below the $x$-axis."
+        },
+        {
          "w": "Signs: negative, positive, negative, positive",
          "r": "Test $-3$, $0$, $2$ and $4$.",
          "m": "M1",
@@ -7385,6 +7649,10 @@ window.UNITS.p1={
          "y": "Between those inputs no factor on the top or the bottom changes sign."
         },
         {
+         "f": "[[plot -4 9 -6 8 | fn 3/(x-2) ; -4 1.5 | fn 3/(x-2) ; 2.377 9 | vd 2 | ha 1 | open 5,1 | step 1 2]]",
+         "c": "The graph is above the dashed line only between $2$ and $5$."
+        },
+        {
          "k": "$x = 3$ gives $3 > 1$, which is true, and $x = 6$ gives $0.75$, which is false."
         }
        ],
@@ -7454,6 +7722,10 @@ window.UNITS.p1={
         ]
        ],
        "y": "Near that input the bottom is tiny and the top is not, so the quotient is huge."
+      },
+      {
+       "f": "[[plot -10 8 -4 4 | fn (x+1)/((x-2)*(x+5)) ; -10 -5.153 | fn (x+1)/((x-2)*(x+5)) ; -4.856 1.892 | fn (x+1)/((x-2)*(x+5)) ; 2.117 8 | vd -5 | vd 2 | step 2 1]]",
+       "c": "The graph has a break at each zero of the bottom."
       },
       {
        "k": "At $x = 2$ and $x = -5$ the top is $3$ and $-4$, not $0$."
@@ -7576,6 +7848,10 @@ window.UNITS.p1={
        "y": "Near that input the bottom is tiny and the top is not, so the quotient is huge."
       },
       {
+       "f": "[[plot -4 6 -6 6 | fn 1/(x-1) ; -4 0.83 | fn 1/(x-1) ; 1.17 6 | vd 1 | step 1 2]]",
+       "c": "The graph is $y = \\dfrac{1}{x - 1}$, which breaks at $x = 1$."
+      },
+      {
        "k": "The simplified graph is the reciprocal function shifted right by $1$."
       }
      ],
@@ -7614,6 +7890,10 @@ window.UNITS.p1={
      "sol": [
       {
        "p": "Find the sign of top and bottom separately, just left of $2$."
+      },
+      {
+       "f": "[[plot -5 9 -10 12 | fn (x+1)/(x-2) ; -5 1.727 | fn (x+1)/(x-2) ; 2.273 9 | vd 2 | step 1 2]]",
+       "c": "Come to the dashed line from the left."
       },
       {
        "w": "Top near $3$, bottom near $0$ and negative",
@@ -7745,6 +8025,10 @@ window.UNITS.p1={
          "p": "Near $x = 4$ the top is about $8$, so the sign comes from the bottom."
         },
         {
+         "f": "[[plot -10 10 -5 5 | fn 2*x/(x^2-16) ; -10 -4.21 | fn 2*x/(x^2-16) ; -3.8 3.8 | fn 2*x/(x^2-16) ; 4.21 10 | vd -4 | vd 4 | step 2 1]]",
+         "c": "Look at the two sides of the line $x = 4$."
+        },
+        {
          "w": "Left limit: $-\\infty$, since $x^2 - 16 < 0$ just below $4$.",
          "r": "Test $x = 3.9$.",
          "m": "A1"
@@ -7824,6 +8108,10 @@ window.UNITS.p1={
          "m": "M1"
         },
         {
+         "f": "[[plot -5 0.6 -1 12 | fn (x-3)/((x+2)^2*(x-1)) ; -5 -2.367 | fn (x-3)/((x+2)^2*(x-1)) ; -1.616 0.6 | vd -2 | step 1 2]]",
+         "c": "Both sides of $x = -2$ go the same way."
+        },
+        {
          "w": "$\\displaystyle\\lim_{x \\to -2} g(x) = \\infty$",
          "r": "A negative over a negative, divided by a small positive number, is large and positive.",
          "m": "A1",
@@ -7849,6 +8137,10 @@ window.UNITS.p1={
        "sol": [
         {
          "p": "At $x = 1$ the single factor changes sign, so the two sides differ."
+        },
+        {
+         "f": "[[plot -0.5 5 -6 6 | fn (x-3)/((x+2)^2*(x-1)) ; -0.5 0.959 | fn (x-3)/((x+2)^2*(x-1)) ; 1.036 5 | vd 1 | step 1 2]]",
+         "c": "The two sides of $x = 1$ go opposite ways."
         },
         {
          "w": "Left: $\\infty$",
@@ -7944,6 +8236,10 @@ window.UNITS.p1={
        "sol": [
         {
          "p": "Use the simplified form, where the top is about $5$."
+        },
+        {
+         "f": "[[plot -4 10 -10 12 | fn (x+2)/(x-3) ; -4 2.545 | fn (x+2)/(x-3) ; 3.455 10 | vd 3 | open 2,-4 | step 1 2]]",
+         "c": "The open point is the hole. Look at the two sides of $x = 3$."
         },
         {
          "w": "$\\displaystyle\\lim_{x \\to 3^{-}} h(x) = -\\infty$",
@@ -8070,6 +8366,10 @@ window.UNITS.p1={
          "m": "A1"
         },
         {
+         "f": "[[plot -10 13 -10 16 | fn 3*(x-2)^2/((x+1)*(x-4)) ; -10 -1.403 | fn 3*(x-2)^2/((x+1)*(x-4)) ; -0.563 3.793 | fn 3*(x-2)^2/((x+1)*(x-4)) ; 4.172 13 | vd -1 | vd 4 | ha 3 | pt 2,0 s (2, 0) | pt 0,-3 sw (0, −3) | step 2 2]]",
+         "c": "The graph has every feature that was asked for."
+        },
+        {
          "k": "The graph is below the axis at $x = 0$."
         }
        ],
@@ -8141,6 +8441,10 @@ window.UNITS.p1={
        "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
       },
       {
+       "f": "[[plot -4 4 -3 5 | fn x+1 | open 1,2 | guide 1,0 1,2 | guide 0,2 1,2]]",
+       "c": "The graph is the line $y = x + 1$ with one point missing."
+      },
+      {
        "w": "At $x = 1$, $x + 1 = 2$, so the hole is $(1, 2)$",
        "r": "Use the simplified form for the height.",
        "rules": [
@@ -8205,6 +8509,10 @@ window.UNITS.p1={
        "y": "The original has no value there, but the simplified form agrees with it everywhere else."
       },
       {
+       "f": "[[plot -8 6 -5 5 | fn 1/(x+3) ; -8 -3.203 | fn 1/(x+3) ; -2.797 6 | vd -3 | open 2,0.2 | tag 2,0.4 n hole | step 1 1]]",
+       "c": "The factor that cancels leaves a hole. The factor that stays gives an asymptote."
+      },
+      {
        "k": "The simplified form is $\\dfrac{1}{x + 3}$, with a hole at $\\left(2, \\tfrac15\\right)$."
       }
      ],
@@ -8255,6 +8563,10 @@ window.UNITS.p1={
         ]
        ],
        "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "f": "[[plot -2 9 -2 14 | fn x+5 | open 5,10 | guide 5,0 5,10 | guide 0,10 5,10 | step 1 2]]",
+       "c": "Both sides of the hole lead to the same height."
       },
       {
        "w": "$x + 5 \\to 10$",
@@ -8311,6 +8623,10 @@ window.UNITS.p1={
         ]
        ],
        "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
+      },
+      {
+       "f": "[[plot -6 14 -8 10 | fn (x+1)/(x-5) ; -6 4.33 | fn (x+1)/(x-5) ; 5.67 14 | vd 5 | open 3,-2 | tag 3,-2 w (3, ?) | step 2 2]]",
+       "c": "Put $x = 3$ into the simplified rule."
       },
       {
        "w": "$\\dfrac{4}{-2} = -2$",
@@ -8438,6 +8754,10 @@ window.UNITS.p1={
          "p": "The height of the hole is the value the graph approaches."
         },
         {
+         "f": "[[plot -4 7 -2 10 | fn x+3 | open 3,6 | guide 3,0 3,6 | guide 0,6 3,6 | step 1 2]]",
+         "c": "The graph is the line $y = x + 3$ with one point missing."
+        },
+        {
          "w": "$\\displaystyle\\lim_{x \\to 3} f(x) = 3 + 3 = 6$",
          "r": "Substitute into the simplified form.",
          "m": "M1",
@@ -8551,6 +8871,10 @@ window.UNITS.p1={
          "y": "For very large $|x|$ only the leading terms matter, and their quotient shows what happens."
         },
         {
+         "f": "[[plot -6 9 -8 10 | fn (x+2)/(x-1) ; -6 0.663 | fn (x+2)/(x-1) ; 1.338 9 | vd 1 | ha 1 | open 3,2.5 | tag 3,2.7 ne hole | step 1 2]]",
+         "c": "The graph has one hole and two asymptotes."
+        },
+        {
          "k": "Out at $x = 1000$ the graph has settled to about $1.003$."
         }
        ],
@@ -8604,6 +8928,10 @@ window.UNITS.p1={
          "w": "$p = 1$ and $q = 2$, since $7 < 13 < 14$",
          "r": "Compare $13$ with multiples of $7$.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -2 7 -1 5 | fn (x^2+4)/(x+4) | open 3,1.857 | ha 1 | ha 2 | tag 3,1.8 se (c, L)]]",
+         "c": "The hole is between the heights $1$ and $2$."
         },
         {
          "k": "The exact height $\\dfrac{13}{7}$ is roughly $1.857$."
@@ -8693,6 +9021,10 @@ window.UNITS.p1={
          "y": "The simplified function matches the original everywhere except at that one input, so it shows where the graph is heading."
         },
         {
+         "f": "[[plot -6 5 -3 9 | fn x+4 | open 2,6 | tag 2,6 nw (2, 6) | step 1 2]]",
+         "c": "With $a = 2$ the graph is a line with a hole."
+        },
+        {
          "k": "A nearby output, $k(2.01) = 6.01$, is close to the hole height."
         }
        ],
@@ -8705,6 +9037,10 @@ window.UNITS.p1={
        "sol": [
         {
          "p": "Now the top is not zero at $2$, so there is an asymptote. Find the sign on each side."
+        },
+        {
+         "f": "[[plot -5 9 -12 16 | fn (x^2-8)/(x-2) ; -5 1.671 | fn (x^2-8)/(x-2) ; 2.252 9 | vd 2 | step 1 4]]",
+         "c": "With $a = 0$ nothing cancels, so the graph breaks at $x = 2$."
         },
         {
          "w": "Top: $4 - 8 = -4 \\ne 0$, so $x = 2$ is a vertical asymptote",
@@ -8893,6 +9229,10 @@ window.UNITS.p1={
        "p": "The $x^2$ term takes $x$ from two brackets and $2$ from the other two."
       },
       {
+       "f": "[[geo auto 260 170 | poly -0.55,-0.4 0.55,-0.4 0.55,0.4 -0.55,0.4 | name 0,4 1 | name -1,3 1 | name 1,3 1 | name -2,2 1 | name 0,2 2 | name 2,2 1 | name -3,1 1 | name -1,1 3 | name 1,1 3 | name 3,1 1 | name -4,0 1 | name -2,0 4 | name 0,0 6 | name 2,0 4 | name 4,0 1]]",
+       "c": "Row $4$ starts with $x^4$, so the third entry goes with $x^2$."
+      },
+      {
        "w": "$\\dbinom42 x^2 (2)^2 = 24x^2$",
        "r": "Write the term with $x^2$.",
        "rules": [
@@ -9028,6 +9368,10 @@ window.UNITS.p1={
        "sol": [
         {
          "p": "Use row $4$ of Pascal's triangle with the powers of $x$ going down and the powers of $3$ going up."
+        },
+        {
+         "f": "[[geo auto 260 170 | poly -4.55,-0.4 -3.45,-0.4 -3.45,0.4 -4.55,0.4 | poly -2.55,-0.4 -1.45,-0.4 -1.45,0.4 -2.55,0.4 | poly -0.55,-0.4 0.55,-0.4 0.55,0.4 -0.55,0.4 | poly 1.45,-0.4 2.55,-0.4 2.55,0.4 1.45,0.4 | poly 3.45,-0.4 4.55,-0.4 4.55,0.4 3.45,0.4 | name 0,4 1 | name -1,3 1 | name 1,3 1 | name -2,2 1 | name 0,2 2 | name 2,2 1 | name -3,1 1 | name -1,1 3 | name 1,1 3 | name 3,1 1 | name -4,0 1 | name -2,0 4 | name 0,0 6 | name 2,0 4 | name 4,0 1]]",
+         "c": "Row $4$ gives the coefficients."
         },
         {
          "w": "Coefficients: $1, 4, 6, 4, 1$",
@@ -9175,6 +9519,10 @@ window.UNITS.p1={
          "y": "The division writes the function as a line plus a fraction that shrinks to $0$."
         },
         {
+         "f": "[[plot -4 5 -9 8 | fn (2*x^3-3*x^2+4*x-5)/(x^2+2) | dash 2,-3]]",
+         "c": "The graph gets close to the dashed line $y = 2x - 3$."
+        },
+        {
          "k": "At $x = 100$ the fraction is about $0.0001$."
         }
        ],
@@ -9210,6 +9558,10 @@ window.UNITS.p1={
           ]
          ],
          "y": "Each term comes from choosing $b$ from $r$ of the $n$ brackets, and there are $\\dbinom{n}{r}$ ways to choose them."
+        },
+        {
+         "f": "[[geo auto 280 190 | poly -1.55,-0.4 -0.45,-0.4 -0.45,0.4 -1.55,0.4 | name 0,5 1 | name -1,4 1 | name 1,4 1 | name -2,3 1 | name 0,3 2 | name 2,3 1 | name -3,2 1 | name -1,2 3 | name 1,2 3 | name 3,2 1 | name -4,1 1 | name -2,1 4 | name 0,1 6 | name 2,1 4 | name 4,1 1 | name -5,0 1 | name -3,0 5 | name -1,0 10 | name 1,0 10 | name 3,0 5 | name 5,0 1]]",
+         "c": "The third entry of row $5$ goes with $r = 2$."
         },
         {
          "w": "$\\dbinom52 (2x)^3(-3)^2 = 10 \\cdot 8x^3 \\cdot 9$",
@@ -9276,6 +9628,10 @@ window.UNITS.p1={
        "sol": [
         {
          "p": "Write the $x^4$ term with $k$ in it and match the coefficient."
+        },
+        {
+         "f": "[[geo auto 300 210 | poly -2.55,-0.4 -1.45,-0.4 -1.45,0.4 -2.55,0.4 | name 0,6 1 | name -1,5 1 | name 1,5 1 | name -2,4 1 | name 0,4 2 | name 2,4 1 | name -3,3 1 | name -1,3 3 | name 1,3 3 | name 3,3 1 | name -4,2 1 | name -2,2 4 | name 0,2 6 | name 2,2 4 | name 4,2 1 | name -5,1 1 | name -3,1 5 | name -1,1 10 | name 1,1 10 | name 3,1 5 | name 5,1 1 | name -6,0 1 | name -4,0 6 | name -2,0 15 | name 0,0 20 | name 2,0 15 | name 4,0 6 | name 6,0 1]]",
+         "c": "The third entry of row $6$ goes with $r = 2$."
         },
         {
          "w": "$x^4$ needs $r = 2$: $\\dbinom62 x^4 k^2 = 15k^2x^4$",
@@ -9392,6 +9748,10 @@ window.UNITS.p1={
        "p": "An inside change acts on the input, in the opposite direction. An outside change acts on the output."
       },
       {
+       "f": "[[plot -1 7 -1 9 | grid | pt 1,5 w (1, 5) | pt 4,7 e (?, ?) | arr 1,5 4,5 | arr 4,5 4,7 | tag 2.5,5 s 3 right | tag 4,5.9 e 2 up]]",
+       "c": "The point moves $3$ right and $2$ up."
+      },
+      {
        "w": "Input: $x - 3 = 1$, so $x = 4$. Output: $5 + 2 = 7$.",
        "r": "Solve for the new input, then change the output.",
        "rules": [
@@ -9442,6 +9802,10 @@ window.UNITS.p1={
      "sol": [
       {
        "p": "A factor on $x$ changes how fast the inputs are used up."
+      },
+      {
+       "f": "[[plot -1 7 -1 5 | fn 4-(x-3)^2*4/9 ; 0 6 | fd 4-(2*x-3)^2*4/9 ; 0 3 | pt 6,0 ne 6 | pt 3,0 s 3]]",
+       "c": "One example. Solid: $y = f(x)$. Dashed: $y = f(2x)$, which is half as wide."
       },
       {
        "w": "$f(2x)$ at $x = 3$ uses the old value at $6$",
@@ -9512,6 +9876,10 @@ window.UNITS.p1={
        "r": "Subtract $2$ throughout."
       },
       {
+       "f": "[[plot -3 7 -1 4 | fn 1+x*(6-x)/4.5 ; 0 6 | fd 1+(x+2)*(4-x)/4.5 ; -2 4 | dots 0,1 6,1 -2,1 4,1]]",
+       "c": "One example. The whole graph moves $2$ to the left, and so does the domain."
+      },
+      {
        "k": "$g(-2) = f(0)$ is defined, but $g(-3) = f(-1)$ is not."
       }
      ],
@@ -9554,6 +9922,10 @@ window.UNITS.p1={
       {
        "w": "Input unchanged, so $x = 1$ stays",
        "r": "Look for inside changes."
+      },
+      {
+       "f": "[[plot -6 8 -8 16 | fn 1/(x-1)+2 ; -6 0.895 | fn 1/(x-1)+2 ; 1.077 8 | vd 1 | ha 2 | ha 5 | arr 6,2.4 6,4.6 | step 1 4]]",
+       "c": "One example of $f$. The horizontal asymptote moves. The vertical one stays."
       },
       {
        "w": "$y = 3(2) - 1 = 5$",
@@ -9606,6 +9978,10 @@ window.UNITS.p1={
      "sol": [
       {
        "p": "$g$ is zero when the input of $f$ is its zero. The outside factor changes heights, not zeros."
+      },
+      {
+       "f": "[[plot -1 11 -3 5 | fn 4-x ; 0 6 | fd 4-x/2 ; 0 10 | pt 4,0 sw 4 | pt 8,0 ne ?]]",
+       "c": "One example. Stretching by $2$ from the $y$-axis moves the zero."
       },
       {
        "w": "$\\dfrac x2 = 4$, so $x = 8$",
@@ -9670,6 +10046,10 @@ window.UNITS.p1={
          "w": "Shift $3$ up",
          "r": "Read the $+3$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 4 -8 6 | fd x^2 | fn -2*(x-1)^2+3 | pt 1,3 e (1, 3) | step 1 2]]",
+         "c": "Dashed: $y = x^2$. Solid: $y = g(x)$."
         },
         {
          "k": "The new vertex is $(1, 3)$ and the parabola opens downward."
@@ -9902,6 +10282,10 @@ window.UNITS.p1={
          "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
         },
         {
+         "f": "[[plot -5 8 -11 8 | fn x^2-6*x | fd x^2 | arr 3,-9 0,0 | pt 3,-9 e (3, −9) | step 1 2]]",
+         "c": "The whole graph moves so that the vertex goes to the origin."
+        },
+        {
          "w": "$f(x + k) + m$ has its vertex at $(3 - k, -9 + m)$",
          "r": "Apply the shifts to the vertex.",
          "m": "M1",
@@ -10011,6 +10395,10 @@ window.UNITS.p1={
        "p": "Write the relationship in words and look at how the variable appears."
       },
       {
+       "f": "[[geo auto 130 130 | poly 0,0 3,0 3,3 0,3 | side 3,0 0,0 s | side 3,3 3,0 s | name 1.5,1.5 A]]",
+       "c": "Let $s$ be the side length and let $A$ be the area."
+      },
+      {
        "w": "$A = s^2$",
        "r": "Write the formula for the area.",
        "rules": [
@@ -10115,6 +10503,10 @@ window.UNITS.p1={
        "p": "Think about how the cost behaves between whole hours."
       },
       {
+       "f": "[[plot -0.4 5.4 -10 130 | seg 0,50 1,50 oc | seg 1,70 2,70 oc | seg 2,90 3,90 oc | seg 3,110 4,110 oc | xl hours | yl cost (baht) | step 1 20]]",
+       "c": "The graph is flat and then jumps at each whole hour."
+      },
+      {
        "w": "The cost stays the same during each hour and then jumps.",
        "r": "Look at what happens inside an hour.",
        "rules": [
@@ -10167,6 +10559,10 @@ window.UNITS.p1={
        "p": "The model starts at the drop and ends when the ball reaches the ground."
       },
       {
+       "f": "[[plot -0.4 3.6 -5 48 | fn 40-5*x^2 ; 0 2.828 | pt 0,40 ne (0, 40) | pt 2.828,0 ne (?, 0) | xl t (s) | yl h (m) | step 1 10]]",
+       "c": "The model starts at the drop and ends at the ground."
+      },
+      {
        "w": "$40 - 5t^2 = 0$ gives $t = \\sqrt8 = 2\\sqrt2$",
        "r": "Solve for the landing time.",
        "rules": [
@@ -10217,6 +10613,10 @@ window.UNITS.p1={
      "sol": [
       {
        "p": "A linear model says one thing about the rate of change."
+      },
+      {
+       "f": "[[plot -0.4 6 -10 110 | fn 100-18*x ; 0 5.55 | xl time | yl water | step 1 20]]",
+       "c": "On a line, equal times give equal drops."
       },
       {
        "w": "The average rate of change is constant",
@@ -10329,6 +10729,10 @@ window.UNITS.p1={
          "y": "Doubling $x$ halves $y$, so the product stays at the same number, $k$."
         },
         {
+         "f": "[[plot -8 130 -1 12 | fn 100/x ; 8.5 130 | xl speed v | yl time t | step 20 2]]",
+         "c": "One example with $d = 100$. A faster speed gives a shorter time."
+        },
+        {
          "w": "$t = \\dfrac{d}{v}$, so a faster speed gives a shorter time",
          "r": "Write the relationship.",
          "m": "R1"
@@ -10361,6 +10765,10 @@ window.UNITS.p1={
          "w": "First differences $1, 5, 9, 13$",
          "r": "Subtract neighboring values.",
          "m": "M1"
+        },
+        {
+         "f": "[[geo auto 330 130 | name 0,2 2 | name 3,2 3 | name 6,2 8 | name 9,2 17 | name 12,2 30 | name 1.5,1 1 | name 4.5,1 5 | name 7.5,1 9 | name 10.5,1 13 | seg 0.3,1.75 1.15,1.28 | seg 2.7,1.75 1.85,1.28 | seg 3.3,1.75 4.15,1.28 | seg 5.7,1.75 4.85,1.28 | seg 6.3,1.75 7.15,1.28 | seg 8.7,1.75 7.85,1.28 | seg 9.3,1.75 10.15,1.28 | seg 11.7,1.75 10.85,1.28 | name 3,0 4 | name 6,0 4 | name 9,0 4 | seg 1.8,0.75 2.65,0.28 | seg 4.2,0.75 3.35,0.28 | seg 4.8,0.75 5.65,0.28 | seg 7.2,0.75 6.35,0.28 | seg 7.8,0.75 8.65,0.28 | seg 10.2,0.75 9.35,0.28]]",
+         "c": "First differences in the middle row, second differences in the bottom row."
         },
         {
          "w": "Quadratic, because the second differences are all $4$",
@@ -10488,6 +10896,10 @@ window.UNITS.p1={
           ]
          ],
          "y": "Ask whether the boundary value itself is allowed, then which side of it is allowed."
+        },
+        {
+         "f": "[[plot -1 17 -200 2300 | fn x*(30-2*x)^2 ; 0 15 | dots 0,0 15,0 | xl x (cm) | yl volume (cm³) | step 5 400]]",
+         "c": "The volume is $0$ at both ends of the domain and positive between them."
         },
         {
          "k": "At $x = 15$ the base has no width."
@@ -10683,6 +11095,10 @@ window.UNITS.p1={
        "y": "Doubling $x$ halves $y$, so the product stays at the same number, $k$."
       },
       {
+       "f": "[[plot -8 150 -1 12 | fn 360/x ; 31 150 | pt 60,6 ne (60, 6) | pt 90,4 ne (90, ?) | xl v (km/h) | yl T (hours) | step 30 2]]",
+       "c": "A faster speed gives a shorter time."
+      },
+      {
        "w": "$T(90) = \\dfrac{360}{90} = 4$",
        "r": "Substitute $v = 90$."
       },
@@ -10725,6 +11141,10 @@ window.UNITS.p1={
      "sol": [
       {
        "p": "Vertex form gives the maximum straight away. Use the point for the coefficient."
+      },
+      {
+       "f": "[[plot -1 7 -4 24 | fn -2*(x-3)^2+20 | pt 3,20 n (3, 20) | pt 0,2 se (0, 2) | step 1 4]]",
+       "c": "The vertex and one more point fix the parabola."
       },
       {
        "w": "$y = a(t - 3)^2 + 20$ with $y(0) = 2$: $9a + 20 = 2$, $a = -2$",
@@ -10779,6 +11199,10 @@ window.UNITS.p1={
        "p": "Choose the rule that matches the input."
       },
       {
+       "f": "[[plot -0.5 9 -8 80 | seg 0,35 2,35 oc | fn 35+6*(x-2) ; 2 9 | guide 7,0 7,65 | pt 7,65 nw (7, ?) | xl m (km) | yl C (baht) | step 1 10]]",
+       "c": "At $m = 7$ the point is on the second piece."
+      },
+      {
        "w": "$7 > 2$, so use the second rule: $35 + 6(7 - 2) = 65$",
        "r": "Substitute $m = 7$.",
        "rules": [
@@ -10829,6 +11253,10 @@ window.UNITS.p1={
      "sol": [
       {
        "p": "The values rise then fall, which suggests a quadratic. Fit it on the calculator, then substitute."
+      },
+      {
+       "f": "[[plot -0.5 7 -1 12 | dots 1,3.1 2,6.8 3,9.2 4,9.9 5,9.1 | fn -0.764*x^2+6.096*x-2.26 | guide 6,0 6,6.8 | pt 6,6.8 ne (6, ?) | step 1 2]]",
+       "c": "The curve follows the points and then continues to $x = 6$."
       },
       {
        "w": "$y = -0.764x^2 + 6.096x - 2.26$",
@@ -10885,6 +11313,10 @@ window.UNITS.p1={
      "sol": [
       {
        "p": "Ask whether the input is inside or outside the data used to build the model."
+      },
+      {
+       "f": "[[nl 0 35 5 | [0,5] U {30}]]",
+       "c": "The data cover only the short segment. The prediction is far outside it."
       },
       {
        "w": "$30$ is far outside $[0, 5]$",
@@ -10960,6 +11392,10 @@ window.UNITS.p1={
          "w": "$y = (5 - 2)^2 + 1 = 10$",
          "r": "Put $x = 5$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 6 -1 12 | fn (x-2)^2+1 | pt 0,5 sw (0, 5) | pt 2,1 s (2, 1) | pt 5,10 nw (5, 10) | step 1 2]]",
+         "c": "The model passes through both given points."
         },
         {
          "k": "$10$ is higher than $5$, as the parabola opens upward."
@@ -11107,6 +11543,10 @@ window.UNITS.p1={
          "p": "Use the two values and say what the sign means."
         },
         {
+         "f": "[[plot -0.4 7 -10 110 | fn 320/x^2 ; 1.71 7 | seg 2,80 5,12.8 -- | pt 2,80 ne (2, 80) | pt 5,12.8 ne (5, 12.8) | xl d (m) | yl I | step 1 20]]",
+         "c": "The rate is the slope between the two points."
+        },
+        {
          "w": "$\\dfrac{12.8 - 80}{5 - 2} = -22.4$",
          "r": "Divide the change in intensity by the change in distance.",
          "m": "M1",
@@ -11191,6 +11631,10 @@ window.UNITS.p1={
          "p": "Decide which piece reaches $100$."
         },
         {
+         "f": "[[plot -1 12.5 -10 120 | fn 2*x^2 ; 0 4 | fn 10*x-8 ; 4 12.5 | guide 0,100 10.8,100 | guide 10.8,0 10.8,100 | pt 4,32 se (4, 32) | pt 10.8,100 nw (?, 100) | step 1 20]]",
+         "c": "The height $100$ is on the straight piece."
+        },
+        {
          "w": "$f(4) = 32 < 100$, so use the line: $10x - 8 = 100$",
          "r": "Choose the right piece.",
          "m": "M1"
@@ -11258,6 +11702,10 @@ window.UNITS.p1={
      "p": "Subtract neighboring values, then compare the changes."
     },
     {
+     "f": "[[plot -0.4 5 -6 58 | dots 1,50 2,38 3,29 4,23 | seg 1,50 2,38 -- | seg 2,38 3,29 -- | seg 3,29 4,23 -- | step 1 10]]",
+     "c": "Each piece falls less steeply than the one before."
+    },
+    {
      "w": "$-12, -9, -6$",
      "r": "Find the changes in $f(x)$.",
      "rules": [
@@ -11314,6 +11762,10 @@ window.UNITS.p1={
      "p": "Compare the two outputs, then divide by the change in input."
     },
     {
+     "f": "[[plot -1 5 -2 20 | fn 2^x | seg 1,2 4,16 -- | guide 1,2 4,2 | guide 4,2 4,16 | pt 1,2 se (1, 2) | pt 4,16 nw (4, 16) | tag 2.5,2 s 3 | tag 4,9 e 14 | step 1 4]]",
+     "c": "Rise over run between the two points."
+    },
+    {
      "w": "$\\dfrac{f(4) - f(1)}{3} = \\dfrac{16 - 2}{3} = \\dfrac{14}{3}$",
      "r": "Substitute the endpoints.",
      "rules": [
@@ -11368,6 +11820,10 @@ window.UNITS.p1={
    "sol": [
     {
      "p": "For a quadratic the second differences are constant."
+    },
+    {
+     "f": "[[geo auto 320 130 | name 0,2 1 | name 3,2 6 | name 6,2 15 | name 9,2 ? | name 1.5,1 5 | name 4.5,1 9 | name 7.5,1 ? | name 3,0 4 | name 6,0 4 | seg 0.3,1.75 1.15,1.28 | seg 2.6999999999999997,1.75 1.85,1.28 | seg 3.3,1.75 4.1499999999999995,1.28 | seg 5.699999999999999,1.75 4.85,1.28 | seg 6.3,1.75 7.1499999999999995,1.28 | seg 8.7,1.75 7.85,1.28 | seg 1.8,0.75 2.65,0.28 | seg 4.2,0.75 3.35,0.28 | seg 4.8,0.75 5.6499999999999995,0.28 | seg 7.199999999999999,0.75 6.35,0.28]]",
+     "c": "The bottom row stays constant."
     },
     {
      "w": "Changes $5$, $9$, so the next change is $13$",
@@ -11575,6 +12031,10 @@ window.UNITS.p1={
      "y": "The parabola can move from one side of the $x$-axis to the other only at a root."
     },
     {
+     "f": "[[plot -7 6 -15 14 | fd x^2+x-12 ; -4 3 | fn x^2+x-12 ; -7 -4 | fn x^2+x-12 ; 3 6 | open -4,0 3,0 | step 1 5]]",
+     "c": "The solid parts are above the $x$-axis."
+    },
+    {
      "k": "$x = 0$ gives $-12 > 0$, which is false."
     }
    ],
@@ -11631,6 +12091,10 @@ window.UNITS.p1={
      "y": "Opposite inputs give equal outputs, so every point has a mirror image across the $y$-axis."
     },
     {
+     "f": "[[plot -3 3 -2 12 | fn x^6-2*x^2+5 | step 1 2]]",
+     "c": "The graph is symmetric in the $y$-axis."
+    },
+    {
      "k": "The two outputs match, $f(1) = f(-1) = 4$, as even symmetry needs."
     }
    ],
@@ -11673,6 +12137,10 @@ window.UNITS.p1={
    "sol": [
     {
      "p": "The leading term $-x^5$ decides both ends."
+    },
+    {
+     "f": "[[plot -4 4 -14 14 | fn -x^5+4*x^3 | step 1 4]]",
+     "c": "The left end rises and the right end falls."
     },
     {
      "w": "Right end falls and left end rises",
@@ -11743,6 +12211,10 @@ window.UNITS.p1={
      "y": "For very large $|x|$ only the leading terms matter, and their quotient shows what happens."
     },
     {
+     "f": "[[plot -7 7 -10 8 | fn (1-4*x^2)/(2*x^2+x) ; -7 -0.126 | fn (1-4*x^2)/(2*x^2+x) ; 0.105 7 | vd 0 | ha -2 | open -0.5,-4 | step 1 2]]",
+     "c": "Both ends get close to $y = -2$."
+    },
+    {
      "k": "Testing $x = 1000$ gives nearly $-2$, the horizontal asymptote."
     }
    ],
@@ -11797,6 +12269,10 @@ window.UNITS.p1={
       ]
      ],
      "y": "The division writes the function as a line plus a fraction that shrinks to $0$."
+    },
+    {
+     "f": "[[plot -7 9 -12 10 | fn (x^2-3*x+4)/(x-1) ; -7 0.808 | fn (x^2-3*x+4)/(x-1) ; 1.192 9 | vd 1 | dash 1,-2 | step 1 2]]",
+     "c": "The graph gets close to the dashed line $y = x - 2$."
     },
     {
      "k": "Putting $x = 0$ into quotient form gives $(-1)(-2) + 2 = 4$."
@@ -11855,6 +12331,10 @@ window.UNITS.p1={
      "y": "A fraction is $0$ only when there is nothing on top to share out."
     },
     {
+     "f": "[[plot -8 6 -8 10 | fn (x-1)/(x+2) ; -8 -2.336 | fn (x-1)/(x+2) ; -1.664 6 | vd -2 | open -1,-2 | tag -1,-2.2 se hole | pt 1,0 ne (1, 0) | step 1 2]]",
+     "c": "There is a hole at $x = -1$, and only one zero."
+    },
+    {
      "k": "At $x = 1$ the value is $0$, and at $x = -1$ the function is undefined."
     }
    ],
@@ -11909,6 +12389,10 @@ window.UNITS.p1={
       ]
      ],
      "y": "Near that input the bottom is tiny and the top is not, so the quotient is huge."
+    },
+    {
+     "f": "[[plot -7 9 -5 5 | fn 1/(x-3) ; -7 2.8 | fn 1/(x-3) ; 3.2 9 | vd 3 | open -3,-0.1667 | tag -3,-0.5 s hole | step 1 1]]",
+     "c": "The graph has a hole at $x = -3$ and breaks at $x = 3$."
     },
     {
      "k": "Near $x = -3$ the values approach $-\\tfrac16$."
@@ -11967,6 +12451,10 @@ window.UNITS.p1={
      "y": "The simplified function matches the original everywhere except at that one input, so it shows where the graph is heading."
     },
     {
+     "f": "[[plot -6 5 -3 10 | fn x+4 | open 2,6 | tag 2,6 nw (2, 6) | step 1 2]]",
+     "c": "The graph is the line $y = x + 4$ with one point missing."
+    },
+    {
      "k": "Just right of the hole, $f(2.001) = 6.001$ approaches the height."
     }
    ],
@@ -12009,6 +12497,10 @@ window.UNITS.p1={
    "sol": [
     {
      "p": "The $x^3$ term takes $4$ from two of the five brackets."
+    },
+    {
+     "f": "[[geo auto 280 190 | poly -1.55,-0.4 -0.45,-0.4 -0.45,0.4 -1.55,0.4 | name 0,5 1 | name -1,4 1 | name 1,4 1 | name -2,3 1 | name 0,3 2 | name 2,3 1 | name -3,2 1 | name -1,2 3 | name 1,2 3 | name 3,2 1 | name -4,1 1 | name -2,1 4 | name 0,1 6 | name 2,1 4 | name 4,1 1 | name -5,0 1 | name -3,0 5 | name -1,0 10 | name 1,0 10 | name 3,0 5 | name 5,0 1]]",
+     "c": "Row $5$ starts with $x^5$, so the third entry goes with $x^3$."
     },
     {
      "w": "$\\dbinom52 x^3 \\cdot 4^2 = 160x^3$",
@@ -12065,6 +12557,10 @@ window.UNITS.p1={
    "sol": [
     {
      "p": "Reflect the range, then shift it."
+    },
+    {
+     "f": "[[nl -8 8 1 | f: [1,7] | −f: [-7,-1] | g: [-5,1] ]]",
+     "c": "Reflect the interval in $0$, then move it $2$ up."
     },
     {
      "w": "$-f$ has range $[-7, -1]$, then $g$ has range $[-5, 1]$",
@@ -12135,6 +12631,10 @@ window.UNITS.p1={
      "y": "For $x^2$ the rates over unit steps are $1$, $3$, $5$: they rise by $2$ every time."
     },
     {
+     "f": "[[plot -0.3 4.6 -2 24 | fn 1+20*x-4.9*x^2 ; 0 4.13 | xl time (s) | yl height (m) | step 1 5]]",
+     "c": "One example. The height rises, slows and falls along a parabola."
+    },
+    {
      "k": "The path rises, turns and falls."
     }
    ],
@@ -12177,6 +12677,10 @@ window.UNITS.p1={
    "sol": [
     {
      "p": "Pick the rule for $t = 14$."
+    },
+    {
+     "f": "[[plot -1 17 -5 60 | fn 3*x ; 0 10 | fn 30+5*(x-10) ; 10 16 | guide 14,0 14,50 | pt 10,30 nw (10, 30) | pt 14,50 nw (14, ?) | xl t | yl P | step 2 10]]",
+     "c": "At $t = 14$ the point is on the second piece."
     },
     {
      "w": "$14 > 10$, so $P = 30 + 5(4) = 50$",
@@ -12246,6 +12750,10 @@ window.UNITS.p1={
      "sol": [
       {
        "p": "Use only the two end points."
+      },
+      {
+       "f": "[[plot -1 14 -20 240 | guide 0,20 4,200 | guide 4,200 9,200 | guide 9,200 12,120 | seg 0,20 12,120 -- | pt 0,20 se (0, 20) | pt 12,120 e (12, 120) | step 2 40 | xl t | yl T]]",
+       "c": "Only the two end points count. The solid line joins them."
       },
       {
        "w": "$\\dfrac{120 - 20}{12 - 0}$",
@@ -12370,6 +12878,10 @@ window.UNITS.p1={
      "sol": [
       {
        "p": "Compare the outputs across each interval."
+      },
+      {
+       "f": "[[plot -1 6 -1 12 | dots 0,6 2,4 4,10 | seg 0,6 2,4 -- | seg 2,4 4,10 -- | pt 0,6 ne (0, 6) | pt 2,4 s (2, 4) | pt 4,10 e (4, 10) | step 1 2]]",
+       "c": "Each rate is the slope of one piece."
       },
       {
        "w": "$\\dfrac{4 - 6}{2} = -1$",
@@ -12537,6 +13049,10 @@ window.UNITS.p1={
        "p": "Non-real zeros come in conjugate pairs."
       },
       {
+       "f": "[[geo auto 230 230 | arr -2.7,0 2.7,0 | arr 0,-2.7 0,2.7 | tag 2.7,0 e Re | tag 0,2.7 n Im | arr 0,0 -2,0 | dot -2,0 | tag -2,0 nw −2 | arr 0,0 1,2 | dot 1,2 | tag 1,2 e 1 + 2i | arr 0,0 1,-2 | dot 1,-2 | tag 1,-2 e ?]]",
+       "c": "With real coefficients, the non-real zeros are mirror images."
+      },
+      {
        "w": "$1 - 2i$",
        "r": "Take the conjugate.",
        "m": "A1",
@@ -12660,6 +13176,10 @@ window.UNITS.p1={
        "m": "A1"
       },
       {
+       "f": "[[plot -6 4 -14 20 | fd x^3+2*x^2-8*x | fn x^3+2*x^2-8*x ; -6 -4 | fn x^3+2*x^2-8*x ; 0 2 | dots -4,0 0,0 2,0 | step 1 4]]",
+       "c": "The solid parts are on or below the $x$-axis."
+      },
+      {
        "w": "Signs: negative, positive, negative, positive",
        "r": "Test one value in each part.",
        "m": "M1",
@@ -12740,6 +13260,10 @@ window.UNITS.p1={
        "y": "Opposite inputs give opposite outputs, so every point $(x, y)$ has the partner $(-x, -y)$."
       },
       {
+       "f": "[[plot -2 2 -6 6 | fn 5*x^3-x | step 1 2]]",
+       "c": "Half a turn about the origin gives the same graph."
+      },
+      {
        "k": "Symmetry holds at one pair: $f(1) = 4$ and $f(-1) = -4$."
       }
      ],
@@ -12778,6 +13302,10 @@ window.UNITS.p1={
         ]
        ],
        "y": "Opposite inputs give equal outputs, so every point has a mirror image across the $y$-axis."
+      },
+      {
+       "f": "[[plot -4 4 -0.2 0.8 | fn x^2/(x^4+1) | step 1 0.2]]",
+       "c": "The graph is symmetric in the $y$-axis."
       },
       {
        "k": "Equal values at $2$ and $-2$, both $\\tfrac4{17}$, fit even symmetry."
@@ -12871,6 +13399,10 @@ window.UNITS.p1={
        "y": "An even power is never negative, so the sign of the product is the same on both sides of $r$."
       },
       {
+       "f": "[[plot -4 7 -500 300 | fn -(x+2)^3*(x-5)^2 | pt -2,0 ne (−2, 0) | pt 5,0 n (5, 0) | step 1 100]]",
+       "c": "The graph crosses at $-2$ and touches at $5$."
+      },
+      {
        "k": "The graph stays on one side near $5$."
       }
      ],
@@ -12935,6 +13467,10 @@ window.UNITS.p1={
        "w": "$N(0) = 5$, so there are $500$ fish at the start.",
        "r": "Substitute $t = 0$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -2 60 -6 72 | fn (60*x+20)/(x+4) ; 0 60 | ha 60 | pt 0,5 e (0, 5) | xl t (years) | yl N (hundreds) | step 10 10]]",
+       "c": "The curve climbs towards the dashed line but does not reach it."
       },
       {
        "w": "As time passes, the population approaches $6000$ fish but stays below it.",
@@ -13036,6 +13572,10 @@ window.UNITS.p1={
        "y": "Near that input the bottom is tiny and the top is not, so the quotient is huge."
       },
       {
+       "f": "[[plot -9 6 -20 18 | fn (2*x^2+7*x+1)/(x+2) ; -9 -2.262 | fn (2*x^2+7*x+1)/(x+2) ; -1.737 6 | vd -2 | dash 2,3 | step 1 4]]",
+       "c": "The two dashed lines are the asymptotes."
+      },
+      {
        "k": "The top at $-2$ is $-5$, not $0$."
       }
      ],
@@ -13102,6 +13642,10 @@ window.UNITS.p1={
      "sol": [
       {
        "p": "Test the parts between the critical values $4$ and $9$."
+      },
+      {
+       "f": "[[plot -4 13 -8 12 | fn (x+1)/(x-4) ; -4 3.439 | fn (x+1)/(x-4) ; 4.459 13 | vd 4 | ha 2 | open 9,2 | step 1 2]]",
+       "c": "The graph of $y = \\dfrac{x + 1}{x - 4}$ is above the dashed line $y = 2$ between $4$ and $9$."
       },
       {
        "w": "Positive only between $4$ and $9$",
@@ -13188,6 +13732,10 @@ window.UNITS.p1={
      "sol": [
       {
        "p": "Near $5$ the top and $x + 3$ are positive."
+      },
+      {
+       "f": "[[plot -8 11 -6 6 | fn (x+5)/(x^2-2*x-15) ; -8 -3.048 | fn (x+5)/(x^2-2*x-15) ; -2.952 4.781 | fn (x+5)/(x^2-2*x-15) ; 5.209 11 | vd -3 | vd 5 | step 2 2]]",
+       "c": "Look at the two sides of $x = 5$."
       },
       {
        "w": "$\\displaystyle\\lim_{x \\to 5^{-}} s(x) = -\\infty$",
@@ -13292,6 +13840,10 @@ window.UNITS.p1={
        "w": "$(2, 8)$",
        "r": "Write the point.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -4 5 -4 14 | fn 2*x+4 | open 2,8 | tag 2,8 nw (2, 8) | step 1 2]]",
+       "c": "The graph is the line $y = 2x + 4$ with one point missing."
       },
       {
        "k": "Approaching the gap from the right, $h(2.001) = 8.002$."
@@ -13400,6 +13952,10 @@ window.UNITS.p1={
        "p": "An inside change moves left and an outside change moves down."
       },
       {
+       "f": "[[plot -5 7 -15 8 | fn 5-(x-2)^2 ; 0 6 | fd 2-(x+2)^2 ; -4 2 | arr 2,5 -2,2 | pt 2,5 ne (2, 5) | pt -2,2 nw (?, ?) | step 1 3]]",
+       "c": "One example of $f$. Every point moves $4$ left and $3$ down."
+      },
+      {
        "w": "$(2 - 4, 5 - 3)$",
        "r": "Apply both shifts.",
        "m": "M1",
@@ -13476,6 +14032,10 @@ window.UNITS.p1={
      "sol": [
       {
        "p": "Subtract neighboring values three times."
+      },
+      {
+       "f": "[[geo auto 330 170 | name 0,3 1 | name 3,3 4 | name 6,3 15 | name 9,3 40 | name 12,3 85 | name 1.5,2 3 | name 4.5,2 11 | name 7.5,2 25 | name 10.5,2 45 | seg 0.3,2.75 1.15,2.28 | seg 2.7,2.75 1.85,2.28 | seg 3.3,2.75 4.15,2.28 | seg 5.7,2.75 4.85,2.28 | seg 6.3,2.75 7.15,2.28 | seg 8.7,2.75 7.85,2.28 | seg 9.3,2.75 10.15,2.28 | seg 11.7,2.75 10.85,2.28 | name 3,1 8 | name 6,1 14 | name 9,1 20 | seg 1.8,1.75 2.65,1.28 | seg 4.2,1.75 3.35,1.28 | seg 4.8,1.75 5.65,1.28 | seg 7.2,1.75 6.35,1.28 | seg 7.8,1.75 8.65,1.28 | seg 10.2,1.75 9.35,1.28 | name 4.5,0 6 | name 7.5,0 6 | seg 3.3,0.75 4.15,0.28 | seg 5.7,0.75 4.85,0.28 | seg 6.3,0.75 7.15,0.28 | seg 8.7,0.75 7.85,0.28]]",
+       "c": "Keep taking differences until a row is constant."
       },
       {
        "w": "First: $3, 11, 25, 45$",
@@ -13962,6 +14522,10 @@ window.UNITS.p1={
        "m": "A1"
       },
       {
+       "f": "[[plot -7 11 -8 10 | fn (x+2)/(x-3) ; -7 2.442 | fn (x+2)/(x-3) ; 3.558 11 | vd 3 | ha 1 | open 1,-1.5 | pt -2,0 nw (−2, 0) | step 1 2]]",
+       "c": "Look for the part on or below the $x$-axis. Leave out the hole."
+      },
+      {
        "w": "$\\dfrac{x + 2}{x - 3} \\le 0$ between $-2$ and $3$",
        "r": "Test the parts.",
        "m": "M1",
@@ -14101,6 +14665,10 @@ window.UNITS.p1={
      "p": "The change in output is the rate times the change in input."
     },
     {
+     "f": "[[plot -1 7 -4 12 | seg 2,10 5,-2 -- | guide 2,10 5,10 | guide 5,10 5,-2 | pt 2,10 w (2, 10) | pt 5,-2 se (5, ?) | tag 3.5,10 n 3 | tag 5,4 e −4 × 3 | step 1 2]]",
+     "c": "From the first point go $3$ across and $4 \\times 3$ down."
+    },
+    {
      "w": "$g(5) = 10 + (-4)(5 - 2) = -2$",
      "r": "Rearrange the rate formula.",
      "rules": [
@@ -14155,6 +14723,10 @@ window.UNITS.p1={
    "sol": [
     {
      "p": "Relate the change of the rates to the shape."
+    },
+    {
+     "f": "[[plot -0.5 4.5 -1 11 | dots 0,1 1,1.5 2,3 3,5.5 4,9 | seg 0,1 1,1.5 -- | seg 1,1.5 2,3 -- | seg 2,3 3,5.5 -- | seg 3,5.5 4,9 -- | tag 0.5,1.2 n 0.5 | tag 1.5,2.3 nw 1.5 | tag 2.5,4.3 nw 2.5 | tag 3.5,7.3 nw 3.5 | step 1 2]]",
+     "c": "One example. The slopes rise by the same amount each time."
     },
     {
      "w": "Rates that rise by a constant amount describe a quadratic with positive second difference",
@@ -14213,6 +14785,10 @@ window.UNITS.p1={
      "p": "Translate concavity into the rate of change."
     },
     {
+     "f": "[[plot -3 5 -5 5 | fn 3*(x-1)-(x-1)^3/3 | seg 0.2,-2.4 1.8,2.4 -- | pt 1,0 se x = 1 | step 1 1]]",
+     "c": "One example. The slope grows up to $x = 1$ and then gets smaller."
+    },
+    {
      "w": "Concave up: rate increasing. Concave down: rate decreasing.",
      "r": "Apply to each side.",
      "rules": [
@@ -14267,6 +14843,10 @@ window.UNITS.p1={
    "sol": [
     {
      "p": "Pair $3i$ with its conjugate and combine with the real zeros."
+    },
+    {
+     "f": "[[geo auto 230 230 | arr -4.05,0 4.05,0 | arr 0,-4.05 0,4.05 | tag 4.05,0 e Re | tag 0,4.05 n Im | arr 0,0 1,0 | dot 1,0 | tag 1,0 ne 1 | arr 0,0 -1,0 | dot -1,0 | tag -1,0 nw −1 | arr 0,0 0,3 | dot 0,3 | tag 0,3 e 3i | arr 0,0 0,-3 | dot 0,-3 | tag 0,-3 e −3i]]",
+     "c": "The zero $3i$ brings its mirror image $-3i$."
     },
     {
      "w": "$(x - 1)(x + 1)(x - 3i)(x + 3i) = (x^2 - 1)(x^2 + 9)$",
@@ -14385,6 +14965,10 @@ window.UNITS.p1={
      "p": "Apply the odd property to the given point."
     },
     {
+     "f": "[[plot -7 7 -5 5 | pt 5,-3 e (5, −3) | pt -5,3 w (−5, ?) | arr 4.7,-2.82 -4.7,2.82]]",
+     "c": "An odd function is unchanged by half a turn about the origin."
+    },
+    {
      "w": "$f(-5) = -f(5) = 3$",
      "r": "Use $f(-x) = -f(x)$.",
      "rules": [
@@ -14451,6 +15035,10 @@ window.UNITS.p1={
       ]
      ],
      "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
+    },
+    {
+     "f": "[[plot -2.5 2.5 -12 10 | fn 7-x^6 | step 1 2]]",
+     "c": "Both ends of $y = 7 - x^6$ fall."
     },
     {
      "k": "Trying $x = 10$ gives $-999\\,993$, which is far below zero."
@@ -14565,6 +15153,10 @@ window.UNITS.p1={
      "y": "The division writes the function as a line plus a fraction that shrinks to $0$."
     },
     {
+     "f": "[[plot -7 9 -14 20 | fn 2*x+1+3/(x-1) ; -7 0.816 | fn 2*x+1+3/(x-1) ; 1.184 9 | vd 1 | dash 2,1 | step 1 4]]",
+     "c": "The graph gets close to the dashed line $y = 2x + 1$."
+    },
+    {
      "k": "At $x = 1001$ the fraction is $0.003$."
     }
    ],
@@ -14619,6 +15211,10 @@ window.UNITS.p1={
       ]
      ],
      "y": "A fraction is $0$ only when there is nothing on top to share out."
+    },
+    {
+     "f": "[[plot -10 9 -6 8 | fn x/(x+4) ; -10 -4.58 | fn x/(x+4) ; -3.42 9 | vd -4 | open 4,0.5 | pt 0,0 se (0, 0) | tag 4,0.7 n hole | step 1 2]]",
+     "c": "The graph crosses the axis only at $0$. At $x = 4$ there is a hole."
     },
     {
      "k": "The top is zero at the origin while the bottom is $-16$."
@@ -14677,6 +15273,10 @@ window.UNITS.p1={
      "y": "The minus signs cancel in pairs, and an odd number of them leaves one over."
     },
     {
+     "f": "[[plot -3 7 -10 3 | fn -1/(x-2)^2 ; -3 1.68 | fn -1/(x-2)^2 ; 2.32 7 | vd 2 | step 1 2]]",
+     "c": "The square keeps the sign the same on both sides."
+    },
+    {
      "k": "The values either side of $2$ are equal to $-100$, so both branches fall."
     }
    ],
@@ -14719,6 +15319,10 @@ window.UNITS.p1={
    "sol": [
     {
      "p": "The open circle comes from a cancelled factor."
+    },
+    {
+     "f": "[[plot -3 6 -4 5 | fn x-1 | open 3,2]]",
+     "c": "The factor $x - 3$ makes the hole."
     },
     {
      "w": "Factor $x - 3$ on top and bottom",
@@ -14777,6 +15381,10 @@ window.UNITS.p1={
      "p": "Term number four has $r = 3$."
     },
     {
+     "f": "[[geo auto 280 190 | poly 0.45,-0.4 1.55,-0.4 1.55,0.4 0.45,0.4 | name 0,5 1 | name -1,4 1 | name 1,4 1 | name -2,3 1 | name 0,3 2 | name 2,3 1 | name -3,2 1 | name -1,2 3 | name 1,2 3 | name 3,2 1 | name -4,1 1 | name -2,1 4 | name 0,1 6 | name 2,1 4 | name 4,1 1 | name -5,0 1 | name -3,0 5 | name -1,0 10 | name 1,0 10 | name 3,0 5 | name 5,0 1]]",
+     "c": "The fourth entry of row $5$ goes with the fourth term."
+    },
+    {
      "w": "$\\dbinom53 x^2 (-2)^3 = 10 \\cdot (-8)x^2$",
      "r": "Substitute $r = 3$.",
      "rules": [
@@ -14831,6 +15439,10 @@ window.UNITS.p1={
    "sol": [
     {
      "p": "Solve for the input, then apply the output changes in order."
+    },
+    {
+     "f": "[[plot -1 6 -2 22 | grid | pt 2,9 w (2, 9) | pt 3,19 e (?, ?) | arr 2,9 3,9 | arr 3,9 3,19 | step 1 3]]",
+     "c": "The input moves $1$ right. The output is doubled, then raised by $1$."
     },
     {
      "w": "$x - 1 = 2$ gives $x = 3$, and $2(9) + 1 = 19$",
@@ -14889,6 +15501,10 @@ window.UNITS.p1={
      "p": "Write the average cost as a fraction."
     },
     {
+     "f": "[[plot -15 210 -5 80 | fn (500+12*x)/x ; 7.4 210 | ha 12 | tag 120,45 n A = cost per item | xl items n | yl A (baht) | step 50 10]]",
+     "c": "The cost per item falls towards $12$ baht."
+    },
+    {
      "w": "$A(n) = \\dfrac{500 + 12n}{n}$",
      "r": "Let $n$ be the number of items and $A$ the cost per item: total divided by number.",
      "rules": [
@@ -14943,6 +15559,10 @@ window.UNITS.p1={
    "sol": [
     {
      "p": "Require each length to be positive."
+    },
+    {
+     "f": "[[geo auto 230 190 | poly 0,0 10,0 10,8 0,8 | dash 2,0 2,2 0,2 | dash 8,0 8,2 10,2 | dash 2,8 2,6 0,6 | dash 8,8 8,6 10,6 | side 2,0 0,0 x | side 8,0 2,0 10 − 2x | side 10,6 10,2 8 − 2x]]",
+     "c": "Every length must be positive."
     },
     {
      "w": "$x > 0$, $10 - 2x > 0$, $8 - 2x > 0$",
@@ -15089,6 +15709,10 @@ window.UNITS.p1={
        "p": "Compare the two rates."
       },
       {
+       "f": "[[plot -4 4 -6 8 | fd x^2-x-2 ; -3 3.5 | seg -2,4 0,-2 -- | seg 0,-2 2,0 -- | dots -2,4 0,-2 2,0 | tag -1,1 sw slope −3 | tag 1.1,-1.1 se slope 1]]",
+       "c": "The slope goes up from the first piece to the second."
+      },
+      {
        "w": "The rate increases from $-3$ to $1$",
        "r": "Compare.",
        "m": "M1"
@@ -15138,6 +15762,10 @@ window.UNITS.p1={
        "w": "$u$ is linear: its first differences are all $3$",
        "r": "Check $u$.",
        "m": "A1"
+      },
+      {
+       "f": "[[geo auto 330 130 | name 0,2 2 | name 3,2 7 | name 6,2 14 | name 9,2 23 | name 1.5,1 5 | name 4.5,1 7 | name 7.5,1 9 | seg 0.3,1.75 1.15,1.28 | seg 2.7,1.75 1.85,1.28 | seg 3.3,1.75 4.15,1.28 | seg 5.7,1.75 4.85,1.28 | seg 6.3,1.75 7.15,1.28 | seg 8.7,1.75 7.85,1.28 | name 3,0 2 | name 6,0 2 | seg 1.8,0.75 2.65,0.28 | seg 4.2,0.75 3.35,0.28 | seg 4.8,0.75 5.65,0.28 | seg 7.2,0.75 6.35,0.28]]",
+       "c": "The differences of $v$."
       },
       {
        "w": "$v$ is quadratic: its second differences are all $2$",
@@ -15348,6 +15976,10 @@ window.UNITS.p1={
        "w": "Zeros $3$, $2 + i$, $2 - i$",
        "r": "List all three.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -1 6 -10 14 | fn x^3-7*x^2+17*x-15 | pt 3,0 se (3, 0) | step 1 4]]",
+       "c": "The graph crosses the $x$-axis only at $3$, so the other zeros are not real."
       },
       {
        "k": "The sum of the zeros is $7$."
@@ -15690,6 +16322,10 @@ window.UNITS.p1={
        "m": "R1"
       },
       {
+       "f": "[[plot -14 14 -12 18 | fn (3*x-1)*(x+2)/((x-4)*(x+5)) ; -14 -5.35 | fn (3*x-1)*(x+2)/((x-4)*(x+5)) ; -4.622 3.482 | fn (3*x-1)*(x+2)/((x-4)*(x+5)) ; 4.476 14 | vd -5 | vd 4 | ha 3 | step 2 4]]",
+       "c": "The graph has two vertical asymptotes and one horizontal asymptote."
+      },
+      {
        "k": "The top is $66$ at $x = 4$."
       }
      ],
@@ -15769,6 +16405,10 @@ window.UNITS.p1={
      "sol": [
       {
        "p": "Look at the sign of the remainder fraction."
+      },
+      {
+       "f": "[[plot -9 8 -10 16 | fn (x^2+6*x+2)/(x+1) ; -9 -1.246 | fn (x^2+6*x+2)/(x+1) ; -0.788 8 | vd -1 | dash 1,5 | step 1 2]]",
+       "c": "Compare the right branch with the dashed line."
       },
       {
        "w": "$g(x) - (x + 5) = -\\dfrac{3}{x + 1} < 0$ for $x > -1$",
@@ -15855,6 +16495,10 @@ window.UNITS.p1={
      "sol": [
       {
        "p": "Test the four parts."
+      },
+      {
+       "f": "[[plot -7 8 -5 5 | fn (x-2)/(x^2-9) ; -7 -3.172 | fn (x-2)/(x^2-9) ; -2.828 2.963 | fn (x-2)/(x^2-9) ; 3.037 8 | vd -3 | vd 3 | pt 2,0 nw (2, 0) | step 1 1]]",
+       "c": "Read the sign from the graph between the critical values."
       },
       {
        "w": "Signs: negative, positive, negative, positive",
@@ -15969,6 +16613,10 @@ window.UNITS.p1={
        "p": "Use the simplified form and the signs."
       },
       {
+       "f": "[[plot -12 9 -10 12 | fn (x+2)/(x+5) ; -12 -5.273 | fn (x+2)/(x+5) ; -4.727 9 | vd -5 | open 5,0.7 | step 2 2]]",
+       "c": "Come to $x = -5$ from the right. The open point is the hole."
+      },
+      {
        "w": "Top $\\approx -3$ and $x + 5$ small and positive",
        "r": "Evaluate signs.",
        "m": "M1",
@@ -16013,6 +16661,10 @@ window.UNITS.p1={
      "sol": [
       {
        "p": "The line passes through the hole point."
+      },
+      {
+       "f": "[[plot -2 5 -4 12 | fn 3*x-1 | open 2,5 | tag 2,5 se (2, 5) | step 1 2]]",
+       "c": "The line has slope $3$ and passes through the hole."
       },
       {
        "w": "$y - 5 = 3(x - 2)$",
@@ -16093,6 +16745,10 @@ window.UNITS.p1={
        "p": "Row $5$ of Pascal's triangle with $2$ and $-x$."
       },
       {
+       "f": "[[geo auto 280 190 | poly -5.55,-0.4 -4.45,-0.4 -4.45,0.4 -5.55,0.4 | poly -3.55,-0.4 -2.45,-0.4 -2.45,0.4 -3.55,0.4 | poly -1.55,-0.4 -0.45,-0.4 -0.45,0.4 -1.55,0.4 | poly 0.45,-0.4 1.55,-0.4 1.55,0.4 0.45,0.4 | poly 2.45,-0.4 3.55,-0.4 3.55,0.4 2.45,0.4 | poly 4.45,-0.4 5.55,-0.4 5.55,0.4 4.45,0.4 | name 0,5 1 | name -1,4 1 | name 1,4 1 | name -2,3 1 | name 0,3 2 | name 2,3 1 | name -3,2 1 | name -1,2 3 | name 1,2 3 | name 3,2 1 | name -4,1 1 | name -2,1 4 | name 0,1 6 | name 2,1 4 | name 4,1 1 | name -5,0 1 | name -3,0 5 | name -1,0 10 | name 1,0 10 | name 3,0 5 | name 5,0 1]]",
+       "c": "Row $5$ gives the coefficients."
+      },
+      {
        "w": "Coefficients $1, 5, 10, 10, 5, 1$",
        "r": "Use the triangle.",
        "m": "M1",
@@ -16169,6 +16825,10 @@ window.UNITS.p1={
      "sol": [
       {
        "p": "The vertex gives $h$ and $k$, and the point gives $a$."
+      },
+      {
+       "f": "[[plot -3 5 -10 6 | fd x^2 | fn -2*(x-1)^2+4 | pt 1,4 ne (1, 4) | pt 3,-4 e (3, −4) | step 1 2]]",
+       "c": "Dashed: $y = x^2$. Solid: $y = g(x)$."
       },
       {
        "w": "$g(x) = a(x - 1)^2 + 4$",
@@ -16260,6 +16920,10 @@ window.UNITS.p1={
      "sol": [
       {
        "p": "The pricing rule changes at $2$ km."
+      },
+      {
+       "f": "[[plot -0.5 9 -8 100 | seg 0,40 2,40 oc | fn 40+7*(x-2) ; 2 9 | pt 2,40 se (2, 40) | xl distance d (km) | yl fare (baht) | step 1 20]]",
+       "c": "The graph is flat and then rises in a straight line."
       },
       {
        "w": "Piecewise linear",
@@ -16369,6 +17033,10 @@ window.UNITS.p1={
        "p": "Substitute, then compare $8$ with the data range."
       },
       {
+       "f": "[[plot -0.6 9 -5 70 | dots 1,2.1 2,3.9 3,8.2 4,13.8 5,22.1 6,32 | fn 1.009*x^2-1.071*x+2.130 ; 0 9 | guide 8,0 8,58.1 | pt 8,58.1 nw (8, ?) | step 1 10]]",
+       "c": "The points stop at $x = 6$. The curve is used beyond them."
+      },
+      {
        "w": "$y \\approx 58.1$",
        "r": "Substitute $x = 8$.",
        "m": "A1"
@@ -16447,6 +17115,10 @@ window.UNITS.p1={
        "p": "Use the two points from part (a)."
       },
       {
+       "f": "[[plot -4 6 -30 18 | fn x^3-3*x^2-9*x+4 | seg -1,9 3,-23 -- | pt -1,9 n (−1, 9) | pt 3,-23 s (3, −23) | step 1 10]]",
+       "c": "The rate is the slope of the line between the two points."
+      },
+      {
        "w": "$\\dfrac{-23 - 9}{3 - (-1)}$",
        "r": "Set up the rate.",
        "m": "M1",
@@ -16477,6 +17149,10 @@ window.UNITS.p1={
      "sol": [
       {
        "p": "Find the midpoint of the $x$-values, then decide which side bends upward."
+      },
+      {
+       "f": "[[plot -4 6 -30 18 | fd x^3-3*x^2-9*x+4 | fn x^3-3*x^2-9*x+4 ; 1 6 | pt 1,-7 ne (1, −7) | step 1 10]]",
+       "c": "The solid part bends upward."
       },
       {
        "w": "Inflection at $x = 1$",
@@ -16583,6 +17259,10 @@ window.UNITS.p1={
         ]
        ],
        "y": "A positive times a positive is positive, and so is a negative times a negative."
+      },
+      {
+       "f": "[[plot -3 4 -10 8 | fd 2*(x+1)^2*(x-2) ; -2.3 2 | fn 2*(x+1)^2*(x-2) ; 2 2.9 | dots -1,0 2,0 | step 1 2]]",
+       "c": "The solid part and the point at $-1$ are on or above the axis."
       },
       {
        "w": "$x \\ge 2$ gives $p \\ge 0$, and $x = -1$ gives $p = 0$",
@@ -16735,6 +17415,10 @@ window.UNITS.p1={
      "sol": [
       {
        "p": "Use zero $3$ and excluded values $-4$ and $-2$."
+      },
+      {
+       "f": "[[plot -12 9 -10 12 | fn (x-3)/(x+4) ; -12 -4.641 | fn (x-3)/(x+4) ; -3.36 9 | vd -4 | ha 1 | open -2,-2.5 | pt 3,0 se (3, 0) | step 2 2]]",
+       "c": "Look for the parts above the $x$-axis."
       },
       {
        "w": "$\\dfrac{x - 3}{x + 4} > 0$ outside $-4$ and $3$",
