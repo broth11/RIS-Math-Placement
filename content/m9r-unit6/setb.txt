@@ -31,6 +31,7 @@ A parabola has the axis of symmetry $x = 3$, and one of its zeros is $-4$. Which
 - $y = 2(x - 4)(x - 2)$ :: Which value of $x$ makes the first bracket $0$? ::: The axis is right, but the zero here is $4$, not $-4$.
 - $y = 2(x + 4)(x - 4)$ :: Find the number halfway between the zeros. ::: Used the opposite number as the second zero, which works only when the axis is $x = 0$.
 ~plan The axis is halfway between the zeros, so the second zero is as far to the right of $3$ as $-4$ is to the left.
+>> [[plot -6 13 -11 6 | fn 0.2(x+4)(x-10) | va 3 | pt -4,0 ne −4 | pt 10,0 nw ? | arr 3,1.5 -4,1.5 | arr 3,1.5 10,1.5]] || The two zeros are the same distance from the axis of symmetry.
 >> $3 - (-4) = 7$, so the other zero is $3 + 7 = 10$ || Measure the distance to the axis and repeat it on the other side.
 ~rule Symmetry of a parabola | $p = -4$, $q = 10$
 >> $y = 2(x + 4)(x - 10)$ || Write a factor for each zero.
@@ -83,6 +84,7 @@ A ball is thrown up, and its height $h(t)$ after $t$ seconds is quadratic. If $h
 - After $5$ seconds :: Use the middle of the two times, not their sum. ::: Added the times and forgot to divide by $2$. If the ball starts at ground level, it lands then.
 - It cannot be found without the rule for $h$ :: Use the symmetry of the graph. ::: Two equal heights are enough, because a parabola is symmetric.
 ~plan The ball is at one height twice: once going up and once coming down. The top is halfway between.
+>> [[plot 0 6 0 8 | noyt | fn 6.5-(x-2.5)^2 ; 0 5.05 | pt 1,4.25 w | pt 4,4.25 e | dash 0,4.25 | va 2.5 | xl t (s) | yl height]] || The heights at $1$ s and $4$ s are equal, so the highest point is halfway between them.
 >> $\dfrac{1 + 4}{2} = 2.5$ || Find the mean of the two times.
 ~rule Symmetry of a parabola | $p = 1$, $q = 4$
 ~check Both times are $1.5$ seconds away from $2.5$.

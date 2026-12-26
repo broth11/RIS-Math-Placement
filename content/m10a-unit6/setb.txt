@@ -325,6 +325,7 @@ The hours of daylight on day $t$ are $D(t) = 12.2 + 1.6\sin\dfrac{2\pi(t - 80)}{
 $x$ is acute and $\tan x = \dfrac13$.
 (a) [4] Find $\sin 2x$ and $\cos 2x$.
 ~plan Build a right triangle from the tangent.
+>> [[geo auto 200 160 | poly 0,0 3,0 3,1 | rt 3,0 0,0 3,1 | side 3,0 0,0 3 | side 3,1 3,0 1 | side 0,0 3,1 √10 | ang 0,0 3,0 3,1 x]] || Opposite $1$ and adjacent $3$ give the hypotenuse $\sqrt{1 + 9}$.
 >> $\sin x = \dfrac{1}{\sqrt{10}}$, $\cos x = \dfrac{3}{\sqrt{10}}$ || Legs $1$ and $3$. || M1A1
 ~rule Pythagorean theorem | legs $1$, $3$
 >> $\sin 2x = 2\cdot\dfrac{3}{10} = \dfrac35$ || Double angle. || A1

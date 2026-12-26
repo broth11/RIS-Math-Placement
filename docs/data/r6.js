@@ -915,6 +915,10 @@ window.UNITS.r6={
          "p": "Two points at the same height sit on either side of the axis, and the least value is the vertex height."
         },
         {
+         "f": "[[plot -3 7 -4 10 | fn (x-2)^2-2 | va 2 | pt -1,7 w (−1, 7) | pt 5,7 e (5, 7) | pt 2,-2 se minimum −2]]",
+         "c": "The axis of symmetry is halfway between the two points at the same height."
+        },
+        {
          "w": "Axis: $x = \\dfrac{-1 + 5}{2} = 2$",
          "r": "Average the two $x$-values.",
          "m": "M1",
@@ -939,10 +943,6 @@ window.UNITS.r6={
           ]
          ],
          "y": "A parabola turns only once, and it turns at its vertex."
-        },
-        {
-         "f": "[[plot -3 7 -4 10 | fn (x-2)^2-2 | va 2 | pt -1,7 w (−1, 7) | pt 5,7 e (5, 7) | pt 2,-2 se (2, −2)]]",
-         "c": "The axis of symmetry is halfway between the two points at the same height."
         },
         {
          "k": "Both given points are $3$ units from $x = 2$ and $9$ units above $-2$."
@@ -1002,6 +1002,10 @@ window.UNITS.r6={
        "sol": [
         {
          "p": "A height of $14$ turns the equation into one with a single square."
+        },
+        {
+         "f": "[[plot -3 8 -4 17 | fn (x-2)^2-2 | dash 0,14 | pt 6,14 se (p, 14) | pt -2,14 e]]",
+         "c": "Two points have the height $14$. The one on the right has $p > 0$."
         },
         {
          "w": "$(p - 2)^2 - 2 = 14$, so $(p - 2)^2 = 16$",
@@ -3069,6 +3073,10 @@ window.UNITS.r6={
          "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
+         "f": "[[plot -4 6 -4 11 | fn -x^2+2x+8 | ha 5 | pt -1,5 nw (−1, 5) | pt 3,5 ne (3, 5)]]",
+         "c": ""
+        },
+        {
          "w": "The graph meets the line $y = 5$ at $(3, 5)$ and $(-1, 5)$",
          "r": "Note that each solution is the $x$-value of a meeting point.",
          "m": "R1",
@@ -3080,10 +3088,6 @@ window.UNITS.r6={
           ]
          ],
          "y": "At a meeting point both graphs have the same height for the same input."
-        },
-        {
-         "f": "[[plot -4 6 -4 11 | fn -x^2+2x+8 | ha 5 | pt -1,5 nw (−1, 5) | pt 3,5 ne (3, 5)]]",
-         "c": ""
         },
         {
          "k": "Putting the larger solution back: $-9 + 6 + 8$ is $5$, the required height."
@@ -3627,6 +3631,10 @@ window.UNITS.r6={
          "p": "The top of the path is given, so vertex form leaves one number to find from the start."
         },
         {
+         "f": "[[plot 0 12 0 36 | fn -(x-5)^2+31 ; 0 10.568 | pt 0,6 e (0, 6) | pt 5,31 n (5, 31) | tag 5,14 n h = a(t − 5)² + 31 | xl time (s) | yl height (m)]]",
+         "c": "The highest point is the vertex. The start gives one more point. The curve opens downward, so expect $a$ to be negative."
+        },
+        {
          "w": "$h(t) = a(t - 5)^2 + 31$",
          "r": "Let $a$ be the number in front, with vertex $(5, 31)$.",
          "m": "M1",
@@ -3742,6 +3750,10 @@ window.UNITS.r6={
          "p": "Find the two times at exactly $22$ m, and the drone is higher between them."
         },
         {
+         "f": "[[plot 0 12 0 36 | fn -(x-5)^2+31 ; 0 10.568 | ha 22 | dots 2,22 8,22 | xl time (s) | yl height (m)]]",
+         "c": "The drone is above the dashed line between the two marked times."
+        },
+        {
          "w": "$-(t - 5)^2 + 31 = 22$, so $(t - 5)^2 = 9$ and $t = 2$ or $t = 8$",
          "r": "Solve for the times at $22$ m.",
          "m": "M1",
@@ -3758,10 +3770,6 @@ window.UNITS.r6={
          "w": "$8 - 2 = 6$ s",
          "r": "Subtract the start of the time window from its end.",
          "m": "A1"
-        },
-        {
-         "f": "[[plot 0 12 0 36 | fn -(x-5)^2+31 ; 0 10.568 | ha 22 | pt 2,22 nw (2, 22) | pt 8,22 ne (8, 22) | xl time (s) | yl height (m)]]",
-         "c": ""
         },
         {
          "k": "At $t = 5$ the drone is at $31$ m, well above $22$."
@@ -6263,6 +6271,10 @@ window.UNITS.r6={
      "p": "The axis is halfway between the zeros, so the second zero is as far to the right of $3$ as $-4$ is to the left."
     },
     {
+     "f": "[[plot -6 13 -11 6 | fn 0.2(x+4)(x-10) | va 3 | pt -4,0 ne −4 | pt 10,0 nw ? | arr 3,1.5 -4,1.5 | arr 3,1.5 10,1.5]]",
+     "c": "The two zeros are the same distance from the axis of symmetry."
+    },
+    {
      "w": "$3 - (-4) = 7$, so the other zero is $3 + 7 = 10$",
      "r": "Measure the distance to the axis and repeat it on the other side.",
      "rules": [
@@ -6526,6 +6538,10 @@ window.UNITS.r6={
    "sol": [
     {
      "p": "The ball is at one height twice: once going up and once coming down. The top is halfway between."
+    },
+    {
+     "f": "[[plot 0 6 0 8 | noyt | fn 6.5-(x-2.5)^2 ; 0 5.05 | pt 1,4.25 w | pt 4,4.25 e | dash 0,4.25 | va 2.5 | xl t (s) | yl height]]",
+     "c": "The heights at $1$ s and $4$ s are equal, so the highest point is halfway between them."
     },
     {
      "w": "$\\dfrac{1 + 4}{2} = 2.5$",

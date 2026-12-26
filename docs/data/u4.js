@@ -335,6 +335,10 @@ window.UNITS.u4={
          "y": "The brackets name what goes into the rule."
         },
         {
+         "f": "[[plot -3 7 -9 13 | seg -1,-7 5,11 cc | pt -1,-7 nw (−1, −7) | pt 5,11 nw (5, 11)]]",
+         "c": ""
+        },
+        {
          "w": "$-7 \\le f(x) \\le 11$",
          "r": "Write the range.",
          "m": "A1",
@@ -346,10 +350,6 @@ window.UNITS.u4={
           ]
          ],
          "y": "The domain is read along the horizontal axis and the range along the vertical one."
-        },
-        {
-         "f": "[[plot -3 7 -9 13 | seg -1,-7 5,11 cc | pt -1,-7 nw (−1, −7) | pt 5,11 nw (5, 11)]]",
-         "c": ""
         },
         {
          "k": "The slope $3$ times the $6$ units of the domain matches the rise from $-7$ to $11$."
@@ -8347,6 +8347,10 @@ window.UNITS.u4={
        "p": "Solve each rule separately and test every root against its interval."
       },
       {
+       "f": "[[plot -8 9 -8 9 | grid | seg -8,-7 -2,5 -o | fn x^2-4 ; -2 3 | dots -2,0 3,5 | fn sqrt(x+1)+3 ; 3 9 | dash 0,4]]",
+       "c": "The line $y = 4$ meets the graph twice, so there are two solutions. Any other value found must be rejected."
+      },
+      {
        "w": "$2x + 9 = 4$ gives $x = -\\dfrac52$",
        "r": "Solve the first rule.",
        "m": "A1",
@@ -8398,6 +8402,10 @@ window.UNITS.u4={
      "sol": [
       {
        "p": "Repeat the test with the new height."
+      },
+      {
+       "f": "[[plot -8 9 -8 9 | grid | seg -8,-7 -2,5 -o | fn x^2-4 ; -2 3 | dots -2,0 3,5 | fn sqrt(x+1)+3 ; 3 9 | dash 0,-4]]",
+       "c": "The line $y = -4$ meets the first piece and the lowest point of the second."
       },
       {
        "w": "$x = -\\dfrac{13}{2}$ and $x = 0$ are solutions",
@@ -10237,6 +10245,10 @@ window.UNITS.u4={
      "p": "The domain must start at the turning point or later."
     },
     {
+     "f": "[[plot -2 8 -10 6 | fd x^2-6x+1 ; -2 3 | fn x^2-6x+1 ; 3 8 | va 3 | pt 3,-8 s]]",
+     "c": "The solid half passes the horizontal line test. It starts at the axis of symmetry."
+    },
+    {
      "w": "Axis $x = -\\dfrac{-6}{2} = 3$",
      "r": "Find the turning point.",
      "rules": [
@@ -10331,6 +10343,10 @@ window.UNITS.u4={
        "p": "Put zero for one variable at a time."
       },
       {
+       "f": "[[plot -4 7 -9 11 | fn -x^2+4*x+5 ; -2 5 | dots -1,0 5,0 0,5 | step 1 2]]",
+       "c": "A quick sketch shows one $y$-intercept and two $x$-intercepts."
+      },
+      {
        "w": "$(0, 5)$",
        "r": "Substitute $x = 0$.",
        "m": "A1",
@@ -10384,6 +10400,10 @@ window.UNITS.u4={
        "y": "A parabola turns only once, and it turns at its vertex."
       },
       {
+       "f": "[[plot -4 7 -9 11 | fn -x^2+4*x+5 ; -2 5 | pt -2,-7 se (−2, −7) | pt 2,9 n (2, 9) | pt 5,0 ne (5, 0) | pt -1,0 nw (−1, 0) | pt 0,5 nw (0, 5) | step 1 2]]",
+       "c": "Read the range from the lowest end point to the highest point."
+      },
+      {
        "w": "$-7 \\le y \\le 9$",
        "r": "The left end gives $-7$, the lowest.",
        "m": "A1",
@@ -10395,10 +10415,6 @@ window.UNITS.u4={
         ]
        ],
        "y": "The domain is read along the horizontal axis and the range along the vertical one."
-      },
-      {
-       "f": "[[plot -4 7 -9 11 | fn -x^2+4*x+5 ; -2 5 | pt -2,-7 se (−2, −7) | pt 2,9 n (2, 9) | pt 5,0 ne (5, 0) | pt -1,0 nw (−1, 0) | pt 0,5 nw (0, 5) | step 1 2]]",
-       "c": ""
       },
       {
        "k": "The end $x = 5$ gives height $0$, between the two extremes."
@@ -10413,6 +10429,10 @@ window.UNITS.u4={
      "sol": [
       {
        "p": "Positive values are above the horizontal axis."
+      },
+      {
+       "f": "[[plot -4 7 -9 11 | fn -x^2+4*x+5 ; -2 5 | under -x^2+4*x+5 ; -1 5 | dots -1,0 5,0 | step 1 2]]",
+       "c": "The graph is above the axis between the intercepts."
       },
       {
        "w": "$-1 < x < 5$",

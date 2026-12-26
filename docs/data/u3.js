@@ -5134,6 +5134,10 @@ window.UNITS.u3={
          "p": "Find the two times at exactly $27$ m, then measure the stretch of time between them."
         },
         {
+         "f": "[[plot -1 9 -5 40 | fn -2x^2+16x+3 | dash 0,27 | dots 2,27 6,27 | xl t (s) | yl h (m) | step 2 10]]",
+         "c": "The drone is higher than $27$ m between the two marked times."
+        },
+        {
          "w": "$-2t^2 + 16t + 3 = 27$, so $t^2 - 8t + 12 = 0$",
          "r": "Set the height equal to $27$ and simplify by $-2$.",
          "m": "M1",
@@ -5173,10 +5177,6 @@ window.UNITS.u3={
          "y": "The parabola can move from one side of the $x$-axis to the other only at a root."
         },
         {
-         "f": "[[plot -1 9 -5 40 | fn -2x^2+16x+3 | dash 0,27 | pt 2,27 nw (2, 27) | pt 6,27 ne (6, 27) | xl t (s) | yl h (m) | step 2 10]]",
-         "c": ""
-        },
-        {
          "k": "At $t = 4$ the drone is at $35$ m, above $27$."
         }
        ],
@@ -5200,6 +5200,10 @@ window.UNITS.u3={
        "sol": [
         {
          "p": "Equal heights means the expressions are equal, which leaves a quadratic."
+        },
+        {
+         "f": "[[plot -3 6 -5 13 | fn x^2-4x+1 | fd -x^2+2x+9 | dots -1,6 4,1 | tag 5.2,8.5 w f | tag 3.4,6.3 e g]]",
+         "c": "$f$ opens upward and $g$ opens downward, so expect two meeting points."
         },
         {
          "w": "$x^2 - 4x + 1 = -x^2 + 2x + 9$",
@@ -5247,8 +5251,12 @@ window.UNITS.u3={
          "p": "Subtract the lower graph from the upper one; the result is a parabola with a highest point."
         },
         {
+         "f": "[[plot -3 6 -5 13 | fn x^2-4x+1 | fd -x^2+2x+9 | dots -1,6 4,1 | seg 1,-2 1,10 cc | tag 1,4 e d(x) | tag 5.2,8.5 w f | tag 3.4,6.3 e g]]",
+         "c": "Between the meeting points $g$ is above $f$, so subtract $f$ from $g$."
+        },
+        {
          "w": "$d(x) = g(x) - f(x) = -2x^2 + 6x + 8$",
-         "r": "Form the difference, with $g$ on top.",
+         "r": "Let $d$ be the vertical distance. Form the difference, with $g$ on top.",
          "m": "M1",
          "rules": [
           [
@@ -5519,6 +5527,10 @@ window.UNITS.u3={
          "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
+         "f": "[[nl 0 7 | [2,5]]]",
+         "c": ""
+        },
+        {
          "w": "$2 \\le x \\le 5$, or $[2, 5]$",
          "r": "A parabola opening upward is below zero between its zeros.",
          "m": "A1",
@@ -5530,10 +5542,6 @@ window.UNITS.u3={
           ]
          ],
          "y": "The parabola can move from one side of the $x$-axis to the other only at a root."
-        },
-        {
-         "f": "[[nl 0 7 | [2,5]]]",
-         "c": ""
         },
         {
          "k": "At $x = 3$ the value is $-2$, and at $x = 6$ it is $4$."
@@ -8483,6 +8491,10 @@ window.UNITS.u3={
        "p": "One of the given points sits on the $y$-axis, which gives the intercept."
       },
       {
+       "f": "[[plot -2 9 -4 8 | grid | line 0.5,2 | slope 0,2 6,5 | pt 0,2 nw A | pt 6,5 nw B | pt 7,-2 ne C]]",
+       "c": "Plot the points and draw $L$. The dashed lines show the run and the rise."
+      },
+      {
        "w": "Slope $= \\dfrac{5 - 2}{6 - 0} = \\dfrac12$",
        "r": "Find the slope.",
        "m": "M1",
@@ -8521,6 +8533,10 @@ window.UNITS.u3={
      "sol": [
       {
        "p": "Turn the slope over, then fix the line at $C$."
+      },
+      {
+       "f": "[[plot -2 9 -4 8 | grid | line 0.5,2 | dash -2,12 | pt 0,2 nw A | pt 6,5 nw B | pt 7,-2 ne C]]",
+       "c": "The new line goes through $C$ and meets $L$ at a right angle."
       },
       {
        "w": "$y + 2 = -2(x - 7)$",
@@ -8563,6 +8579,10 @@ window.UNITS.u3={
        "p": "Set the two expressions for $y$ equal."
       },
       {
+       "f": "[[plot -2 9 -4 8 | line 0.5,2 | line -2,12 | pt 0,2 nw A | pt 6,5 nw B | pt 7,-2 ne C | pt 4,4 n ?]]",
+       "c": ""
+      },
+      {
        "w": "$\\dfrac12x + 2 = -2x + 12$",
        "r": "Equate the lines.",
        "m": "M1",
@@ -8584,10 +8604,6 @@ window.UNITS.u3={
        "w": "$y = 4$, point $(4, 4)$",
        "r": "Substitute back.",
        "m": "A1"
-      },
-      {
-       "f": "[[plot -2 9 -4 8 | line 0.5,2 | line -2,12 | pt 0,2 nw A | pt 6,5 nw B | pt 7,-2 ne C | pt 4,4 n (4, 4)]]",
-       "c": ""
       },
       {
        "k": "Using $y = -2x + 12$ at $x = 4$ also yields $4$."
@@ -9274,6 +9290,10 @@ window.UNITS.u3={
      "p": "Think of the V with its vertex on the axis and slide a horizontal line."
     },
     {
+     "f": "[[plot -10 5 -2 8 | abs 1,-3,0 | dash 0,5 | dots -8,5 2,5 | tag 4,5 n y = k]]",
+     "c": "A horizontal line above the corner meets both arms."
+    },
+    {
      "w": "$k > 0$, such as $5$: $\\; x = 2$ or $x = -8$",
      "r": "Solve for one positive value.",
      "rules": [
@@ -9822,6 +9842,10 @@ window.UNITS.u3={
      "sol": [
       {
        "p": "The sides from $P$ are perpendicular exactly when their slopes multiply to $-1$."
+      },
+      {
+       "f": "[[plot -4 8 -5 11 | grid | seg -2,1 2,9 | seg -2,1 6,-3 | seg 2,9 6,-3 | pt -2,1 w P | pt 2,9 n Q | pt 6,-3 s R]]",
+       "c": "The angle at $P$ is between $PQ$ and $PR$, so compare those two slopes."
       },
       {
        "w": "Slope of $PQ = \\dfrac{9 - 1}{2 + 2} = 2$",
@@ -10509,6 +10533,10 @@ window.UNITS.u3={
        "p": "Find where the height is exactly $6$, then keep the part above it."
       },
       {
+       "f": "[[plot -1 8 -2 13 | fn -x^2+6x+1 ; 0 6.162 | dash 0,6 | dots 1,6 5,6 | xl x (m) | yl h (m)]]",
+       "c": "The ball is higher than $6$ m between the two marked points."
+      },
+      {
        "w": "$-x^2 + 6x + 1 = 6$, so $x^2 - 6x + 5 = 0$",
        "r": "Set the height equal to $6$.",
        "m": "M1",
@@ -10560,6 +10588,10 @@ window.UNITS.u3={
      "sol": [
       {
        "p": "Compare the line with the highest point of the curve."
+      },
+      {
+       "f": "[[plot -1 8 -2 13 | fn -x^2+6x+1 ; 0 6.162 | dash 0,10.5 | pt 3,10 s | xl x (m) | yl h (m)]]",
+       "c": "Compare the highest point with the line."
       },
       {
        "w": "Vertex at $x = 3$, $h(3) = 10$",
@@ -11167,6 +11199,10 @@ window.UNITS.u3={
        "p": "Read each number as one change to the parent graph."
       },
       {
+       "f": "[[plot -11 7 -5 7 | fd abs(x) | abs 0.5,-4,-3 | arr 0,0 -3.8,-2.9 | pt -4,-3 s (−4, −3)]]",
+       "c": "The dashed graph is $y = |x|$. The arrow shows where its corner goes."
+      },
+      {
        "w": "Stretched vertically by $0.5$",
        "r": "Read the coefficient.",
        "m": "A1",
@@ -11207,6 +11243,10 @@ window.UNITS.u3={
        "p": "The two points are symmetric about the vertex, so each is $8$ units from it."
       },
       {
+       "f": "[[plot -15 8 -5 4 | abs 0.5,-4,-3 | dash 0,1 | pt -12,1 nw ? | pt 4,1 ne ? | step 4 1]]",
+       "c": "The two points are the same distance from the axis $x = -4$, so each is $8$ away."
+      },
+      {
        "w": "Points at $x = -4 \\pm 8$, that is $x = 4$ and $x = -12$",
        "r": "Use the symmetry of the V.",
        "m": "M1",
@@ -11228,10 +11268,6 @@ window.UNITS.u3={
        "w": "$k = 1$",
        "r": "Evaluate the expression.",
        "m": "A1"
-      },
-      {
-       "f": "[[plot -15 8 -5 4 | abs 0.5,-4,-3 | dash 0,1 | pt -12,1 nw (−12, 1) | pt 4,1 ne (4, 1) | step 4 1]]",
-       "c": ""
       },
       {
        "k": "The other point gives $g(-12) = 4 - 3 = 1$ too."

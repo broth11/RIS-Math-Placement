@@ -72,7 +72,8 @@ A buoy rises and falls between $1.2$ m and $3.0$ m every $6$ seconds, starting a
 - $h = -1.8\cos\left(\dfrac{\pi t}{3}\right) + 2.1$ :: The amplitude is half the range. ::: Used the full range.
 - $h = -0.9\cos(6t) + 2.1$ :: That period is $\dfrac\pi3$. ::: Put the period inside.
 ~plan Fit the start, amplitude, midline and period.
->> Amplitude $0.9$, midline $2.1$, $b = \dfrac\pi3$ || Read the four features.
+>> [[plot 0 8 0 3.6 | fn 2.1-0.9cos(1.0472x) ; 0 8 | ha 2.1 | pt 0,1.2 e (0, 1.2) | pt 3,3 n (3, 3) | tag 5.6,2.5 n h = −a cos(b t) + d | xl t (s) | yl h (m)]] || The dashed line is halfway between the lowest and highest points. The graph starts low.
+>> Amplitude $0.9$, midline $2.1$, $b = \dfrac\pi3$ || Read the features. Let $b$ be the number that sets the period, $\frac{2\pi}{b} = 6$.
 ~rule Sinusoidal form
 ~check The model gives $1.2$ at the start and $3$ after three seconds.
 ?? -Rational(9,10)*cos(0)+Rational(21,10)==Rational(6,5) and -Rational(9,10)*cos(pi*3/3)+Rational(21,10)==3
@@ -396,6 +397,7 @@ Let $y = 2\tan\left(x + \dfrac\pi4\right)$.
 %% sketch
 (a) [3] Write $3 - 3i$ in the form $r(\cos\theta + i\sin\theta)$ with $0 \le \theta < 2\pi$.
 ~plan Find the modulus and the argument from the point.
+>> [[geo auto 240 200 | arr -4.05,0 4.05,0 | arr 0,-4.05 0,4.05 | tag 4.05,0 e x | tag 0,4.05 n y | poly 0,0 3,0 3,-3 | rt 3,0 0,0 3,-3 | dot 3,-3 | name 1.5,0.324 3 | tag 3,-1.5 e −3 | name 1.013,-2.051 r]] || Plot $3$ across and $-3$ up. The point is in quadrant IV, $45^\circ$ below the axis.
 >> $r = \sqrt{18} = 3\sqrt2$ || Modulus. || A1
 >> $\theta = \dfrac{7\pi}{4}$ || Quadrant IV. || A1
 >> $3\sqrt2\left(\cos\dfrac{7\pi}{4} + i\sin\dfrac{7\pi}{4}\right)$ || Assemble. || A1
@@ -405,6 +407,7 @@ Let $y = 2\tan\left(x + \dfrac\pi4\right)$.
 ?? simplify(3*sqrt(2)*(cos(7*pi/4)+I*sin(7*pi/4))-(3-3*I))==0
 (b) [2] Give polar coordinates of the point $(3, -3)$ with a negative radius.
 ~plan Flip the radius and turn half way.
+>> [[geo auto 230 200 | arr -3.8,0 3.8,0 | arr 0,-3.8 0,3.8 | tag 3.8,0 e x | tag 0,3.8 n y | arr 0,0 -3,3 | dash 0,0 3,-3 | dot 3,-3 | tag -3,3 nw 3π/4 | tag 3,-3 se (3, −3)]] || Face the opposite way, at $\frac{3\pi}{4}$, then go backward to reach the point.
 >> Change $r$ to $-3\sqrt2$ || A negative radius points the opposite way. || A1
 >> $\left(-3\sqrt2, \dfrac{3\pi}{4}\right)$ || Subtract $\pi$ from the angle. || A1
 ~rule Other names for a polar point

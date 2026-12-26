@@ -50,6 +50,10 @@ window.UNITS.p4={
        "p": "Two sides and the angle between them call for the cosine relation."
       },
       {
+       "f": "[[geo auto 230 180 | poly 0,0 8,0 2.5,4.33 | side 8,0 0,0 8 | side 0,0 2.5,4.33 5 | side 2.5,4.33 8,0 c | ang 0,0 8,0 2.5,4.33 60°]]",
+       "c": "The known angle is between the two known sides, so use the law of cosines."
+      },
+      {
        "w": "$c^2 = 5^2 + 8^2 - 2(5)(8)\\cos 60^\\circ = 49$, so $c = 7$",
        "r": "Put the three values in.",
        "rules": [
@@ -101,6 +105,10 @@ window.UNITS.p4={
      "sol": [
       {
        "p": "Each side is matched with the angle across from it."
+      },
+      {
+       "f": "[[geo auto 260 170 | poly 0,0 11.59,0 7.35,4.243 | side 0,0 7.35,4.243 b | side 7.35,4.243 11.59,0 6 | ang 0,0 11.59,0 7.35,4.243 30° | ang 11.59,0 7.35,4.243 0,0 45° | tag 0,0 w A | tag 11.59,0 e B | tag 7.35,4.243 n C]]",
+       "c": "Match each side with the angle across from it: $6$ with $30^\\circ$ and $b$ with $45^\\circ$."
       },
       {
        "w": "$\\dfrac{b}{\\sin 45^\\circ} = \\dfrac{6}{\\sin 30^\\circ}$, so $b = 6\\sqrt2$, where $b$ is the side opposite $B$",
@@ -156,7 +164,11 @@ window.UNITS.p4={
        "p": "With three sides, only the cosine relation has one unknown."
       },
       {
-       "w": "$\\cos C = \\dfrac{7^2 + 8^2 - 9^2}{2(7)(8)} = \\dfrac27$, where $C$ faces the side $9$",
+       "f": "[[geo auto 230 180 | poly 0,0 8,0 2,6.708 | side 8,0 0,0 8 | side 0,0 2,6.708 7 | side 2,6.708 8,0 9 | ang 0,0 8,0 2,6.708 C]]",
+       "c": "The largest angle is across from the longest side."
+      },
+      {
+       "w": "$\\cos C = \\dfrac{7^2 + 8^2 - 9^2}{2(7)(8)} = \\dfrac27$, where $C$ is the angle that faces the side $9$",
        "r": "Solve for the angle.",
        "rules": [
         [
@@ -259,6 +271,10 @@ window.UNITS.p4={
      "sol": [
       {
        "p": "Area needs two sides and the angle between them."
+      },
+      {
+       "f": "[[geo auto 270 150 | poly 0,0 12,0 -8.66,5 | side 12,0 0,0 12 | side 0,0 -8.66,5 10 | arc 0,0 12,0 -8.66,5 | tag 0,0 s 150°]]",
+       "c": "The angle is between the two known sides, so no height is needed."
       },
       {
        "w": "$\\dfrac12(10)(12)\\sin 150^\\circ = 30$",
@@ -801,6 +817,10 @@ window.UNITS.p4={
        "p": "Resolve the length along each axis."
       },
       {
+       "f": "[[geo auto 250 190 | arr -10.825,0 4.33,0 | arr 0,-1.25 0,6.75 | arr 0,0 -8.66,5 | dash -8.66,5 -8.66,0 | ang 0,0 8.66,0 -8.66,5 150° | tag -4.33,2.5 sw 10]]",
+       "c": "The vector points left and up, so the first component is negative and the second is positive."
+      },
+      {
        "w": "$\\langle 10\\cos 150^\\circ, 10\\sin 150^\\circ\\rangle = \\langle -5\\sqrt3, 5\\rangle$",
        "r": "Use cosine across and sine up.",
        "rules": [
@@ -1095,6 +1115,10 @@ window.UNITS.p4={
          "p": "Add the two velocity vectors."
         },
         {
+         "f": "[[geo auto 180 240 | arr 0,0 0,250 | tag 0,125 w 250 | arr 0,250 60,250 | tag 30,250 n 60 | arr 0,0 60,250 | tag 30,125 e ground]]",
+         "c": "Put the wind arrow at the tip of the heading arrow. The third side is the path over the ground."
+        },
+        {
          "w": "The ground velocity is $\\langle 60, 250\\rangle$",
          "r": "East is the first part and north the second.",
          "m": "M1",
@@ -1127,6 +1151,10 @@ window.UNITS.p4={
          "p": "The bearing is the angle from the north axis."
         },
         {
+         "f": "[[geo auto 180 240 | arr 0,0 0,250 | arr 0,250 60,250 | arr 0,0 60,250 | rt 0,250 0,0 60,250 | tag 0,125 w 250 | tag 30,250 n 60 | arc 0,0 60,250 0,250 | tag 6,75 n β]]",
+         "c": "The bearing is the angle from north to the path."
+        },
+        {
          "w": "$\\tan\\beta = \\dfrac{60}{250}$, where $\\beta$ is the bearing",
          "r": "Sideways over forward.",
          "m": "M1",
@@ -1157,6 +1185,10 @@ window.UNITS.p4={
        "sol": [
         {
          "p": "The plane's own east part must cancel the wind."
+        },
+        {
+         "f": "[[geo auto 180 240 | arr 0,0 -60,242.7 | arr -60,242.7 0,242.7 | arr 0,0 0,242.7 | rt 0,242.7 -60,242.7 0,0 | tag -30,121 w 250 | tag -30,242.7 n 60 | tag 0,121 e north | arc 0,0 0,242.7 -60,242.7 | tag -8,75 n α]]",
+         "c": "The pilot points west of north, so that the wind pushes the plane back onto the north line. Now $250$ is the hypotenuse."
         },
         {
          "w": "$250\\sin\\alpha = 60$, where $\\alpha$ is the angle west of north",
@@ -1202,6 +1234,10 @@ window.UNITS.p4={
          "p": "Resolve each force, then add."
         },
         {
+         "f": "[[geo auto 270 210 | arr 0,0 12.99,7.5 | arr 0,0 -8.66,5 | arr 0,0 0,-8 | dash -10,0 14,0 | tag 12.99,7.5 e 15 N | tag -8.66,5 w 10 N | tag 0,-8 e 8 N | ang 0,0 13,0 12.99,7.5 30°]]",
+         "c": "Draw the three forces from one point. Right and up are positive."
+        },
+        {
          "w": "$x = 15\\cos 30^\\circ + 10\\cos 150^\\circ + 8\\cos 270^\\circ \\approx 4.33$",
          "r": "Add the horizontal parts.",
          "m": "M1"
@@ -1239,6 +1275,10 @@ window.UNITS.p4={
          "p": "Use the two parts from before."
         },
         {
+         "f": "[[geo auto 210 200 | arr 0,0 4.33,4.5 | dash 0,0 4.33,0 | dash 4.33,0 4.33,4.5 | rt 4.33,0 0,0 4.33,4.5 | tag 2.2,0 s 4.33 | tag 4.33,2.2 e 4.5 | ang 0,0 4.33,0 4.33,4.5 θ]]",
+         "c": "The components are the legs of a right triangle, and the resultant is the hypotenuse."
+        },
+        {
          "w": "$\\sqrt{4.330^2 + 4.5^2} \\approx 6.24$ N",
          "r": "Take the length.",
          "m": "A1",
@@ -1274,6 +1314,10 @@ window.UNITS.p4={
        "sol": [
         {
          "p": "The extra force must cancel the resultant."
+        },
+        {
+         "f": "[[geo auto 210 200 | arr 0,0 4.33,4.5 | arr 0,0 -4.33,-4.5 | dot 0,0 | tag 4.33,4.5 ne resultant | tag -4.33,-4.5 sw balance]]",
+         "c": "The balancing force has the same size and points the opposite way."
         },
         {
          "w": "It is the opposite vector $\\langle -4.33, -4.5\\rangle$",
@@ -3176,6 +3220,10 @@ window.UNITS.p4={
      "p": "Use the cosine relation and watch the sign."
     },
     {
+     "f": "[[geo auto 250 150 | poly 0,0 5,0 -1.5,2.598 | side 5,0 0,0 5 | side 0,0 -1.5,2.598 3 | side -1.5,2.598 5,0 ? | ang 0,0 5,0 -1.5,2.598 120°]]",
+     "c": "The angle is more than $90^\\circ$, so its cosine is negative and the third side is long."
+    },
+    {
      "w": "$9 + 25 - 2(3)(5)\\left(-\\dfrac12\\right) = 49$",
      "r": "Put the values in.",
      "rules": [
@@ -3231,6 +3279,10 @@ window.UNITS.p4={
    "sol": [
     {
      "p": "The horizontal part uses cosine."
+    },
+    {
+     "f": "[[geo auto 250 190 | arr -3,0 13.5,0 | arr 0,-4.33 0,23.382 | arr 0,0 10,17.32 | dash 10,17.32 10,0 | ang 0,0 10,0 10,17.32 60° | tag 10,17.32 e 20 N | tag 5,0 s ?]]",
+     "c": "The horizontal component is next to the angle, so use cosine."
     },
     {
      "w": "$20\\cos 60^\\circ = 10$",
@@ -3522,6 +3574,10 @@ window.UNITS.p4={
        "p": "Add the two legs as vectors."
       },
       {
+       "f": "[[geo auto 300 170 | arr 0,0 5,0 | arr 5,0 7.598,1.5 | north 5,0 1.5 | bear 5,0 60 060° | dash 7.598,1.5 7.598,0 | dash 5,0 7.598,0 | side 5,0 0,0 5 km | side 7.598,1.5 5,0 3 km]]",
+       "c": "The bearing is measured from north, so the east part of the second leg uses sine."
+      },
+      {
        "w": "First leg $\\langle 5, 0\\rangle$ and second $\\langle 3\\sin 60^\\circ, 3\\cos 60^\\circ\\rangle$",
        "r": "A bearing is measured from north.",
        "m": "M1",
@@ -3565,6 +3621,10 @@ window.UNITS.p4={
      "sol": [
       {
        "p": "Find the length of the displacement."
+      },
+      {
+       "f": "[[geo auto 300 150 | poly 0,0 7.598,0 7.598,1.5 | rt 7.598,0 0,0 7.598,1.5 | side 7.598,0 0,0 7.60 | side 7.598,1.5 7.598,0 1.5 | side 0,0 7.598,1.5 ?]]",
+       "c": "The distance is the hypotenuse of the east and north parts."
       },
       {
        "w": "$\\sqrt{7.598^2 + 1.5^2}$",
@@ -3863,6 +3923,10 @@ window.UNITS.p4={
      "sol": [
       {
        "p": "The turn leaves an angle between the legs."
+      },
+      {
+       "f": "[[geo auto 210 260 | poly 0,0 4.243,3.757 0,8 | north 0,8 2 | bear 0,8 135 135° | ang 0,8 0,0 4.243,3.757 ? | side 0,0 0,8 8 km | side 0,8 4.243,3.757 6 km | side 4.243,3.757 0,0 d | tag 0,0 s start]]",
+       "c": "The inside angle and $135^\\circ$ make a straight line."
       },
       {
        "w": "The angle at the turn is $45^\\circ$",
@@ -4223,6 +4287,10 @@ window.UNITS.p4={
      "p": "The sine relation needs a side with its opposite angle."
     },
     {
+     "f": "[[geo auto 240 190 | poly 0,0 12,0 9.797,8.221 | side 12,0 0,0 12 | ang 0,0 12,0 9.797,8.221 40° | ang 12,0 9.797,8.221 0,0 75° | tag 0,0 w P | tag 12,0 e Q | tag 9.797,8.221 n R]]",
+     "c": "The known side $PQ$ is across from $R$, so $R$ makes the first matched pair."
+    },
+    {
      "w": "$R = 180^\\circ - 40^\\circ - 75^\\circ = 65^\\circ$",
      "r": "Complete the angles first.",
      "rules": [
@@ -4568,6 +4636,10 @@ window.UNITS.p4={
        "p": "Add components, then use Pythagoras."
       },
       {
+       "f": "[[geo auto 320 170 | arr 0,0 4,1.5 | tag 2,0.75 nw ⟨400, 150⟩ | arr 4,1.5 7,-1 | tag 5.5,0.25 ne ⟨300, −250⟩ | arr 0,0 7,-1 | tag 3.5,-0.5 s resultant]]",
+       "c": "Put the second force at the tip of the first. The resultant joins the start to the end."
+      },
+      {
        "w": "$\\langle 700, -100\\rangle$",
        "r": "Add matching parts.",
        "m": "A1",
@@ -4611,6 +4683,10 @@ window.UNITS.p4={
      "sol": [
       {
        "p": "The vector lies in quadrant IV."
+      },
+      {
+       "f": "[[geo auto 320 120 | arr 0,0 7,-1 | dash 0,0 7,0 | dash 7,0 7,-1 | rt 7,0 0,0 7,-1 | tag 3.5,0 n 700 | tag 7,-0.5 e 100 | tag 2.2,0.02 s θ]]",
+       "c": "The resultant points slightly below the $x$-axis, so the angle is negative."
       },
       {
        "w": "$\\tan\\theta = -\\dfrac{100}{700}$, where $\\theta$ is the direction",

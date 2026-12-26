@@ -1306,6 +1306,7 @@ It crosses the $x$-axis at $x = 3$ and at one other point.
 A cubic $P(x) = a(x - 2)^2(x - k)$ passes through $(0, 12)$ and $(1, 2)$.
 (a) [4] Find $a$ and $k$.
 ~plan Two points give two equations. Look for the product $ak$ in both.
+>> [[plot -1 5 -6 14 | noxt | fn -(x-2)^2(x-3) | pt 0,12 e (0, 12) | pt 1,2 w (1, 2) | pt 2,0 s 2 | pt 3,0 ne k]] || The square factor means the graph touches the axis at $2$. It crosses at $k$, which is not known yet.
 >> $a(-2)^2(0 - k) = 12$, so $ak = -3$ || Substitute the point $(0, 12)$. || M1
 ~rule Point on a line | both points are on the curve
 >> $a(-1)^2(1 - k) = 2$, so $a - ak = 2$ || Substitute the point $(1, 2)$ and expand. || A1
@@ -1329,6 +1330,7 @@ A cubic $P(x) = a(x - 2)^2(x - k)$ passes through $(0, 12)$ and $(1, 2)$.
 ~plan The squared factor is never negative, so only $-(x - 3)$ decides the sign.
 >> $-(x - 3) \ge 0$, or $x = 2$ || Where the square is positive, the other factor must not be negative. At $x = 2$, $P$ is $0$. || M1
 ~rule Repeated factor | no sign change at $2$
+>> [[plot -1 5 -6 14 | fn -(x-2)^2(x-3) | under -(x-2)^2(x-3) ; -1 3 | pt 2,0 s 2 | pt 3,0 ne 3]] || The graph is on or above the axis up to $x = 3$.
 >> $x \le 3$ || Multiply $-(x - 3) \ge 0$ by $-1$ and reverse the inequality. This includes $x = 2$. || A1
 ~rule Multiplying by a negative number | the sign turns round
 ~check Testing $0$ and $5$ gives $P(0) = 12$ above the axis and $P(5) = -18$ below it.

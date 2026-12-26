@@ -83,6 +83,7 @@ Which graph does **not** meet the $x$-axis?
 - $y = x^2 + 4x + 3$ :: Work out $b^2 - 4ac$. ::: The discriminant is $4$, so the graph crosses the axis twice.
 - $y = x^2 + 4x - 5$ :: Work out $b^2 - 4ac$. ::: The discriminant is $36$. A negative constant always gives two crossings here.
 ~plan The graph meets the $x$-axis where the quadratic equals $0$, so count real solutions. Only the constant changes from option to option.
+>> [[plot -6 3 -1 8 | fn x^2+4x+5 | pt -2,1 s (−2, 1)]] || The lowest point is above the $x$-axis, so expect a negative discriminant.
 >> $b^2 - 4ac = 4^2 - 4(1)(5) = -4$ || Substitute the coefficients of $x^2 + 4x + 5$.
 ~rule Discriminant test | $a = 1$, $b = 4$, $c = 5$
 ~check $x^2 + 4x + 5 = (x + 2)^2 + 1$, which is never less than $1$.
@@ -131,12 +132,12 @@ Which graph does **not** meet the $x$-axis?
 The graph of a quadratic function $f$ crosses the $x$-axis at $-2$ and $4$. The greatest value of $f$ is $4.5$.
 (a) [3] Find the axis of symmetry and the vertex. Does the graph open upward or downward?
 ~plan There is no graph to read, but a parabola is symmetric, so the two zeros place everything else.
+>> [[plot -5 7 -4 6 | grid | fn -0.5*(x+2)*(x-4) | pt 1,4.5 n height 4.5 | pt -2,0 nw −2 | pt 4,0 ne 4 | vd 1]] || Mark the two crossings and the greatest height. The highest point is halfway between the crossings.
 >> $x = \dfrac{-2 + 4}{2} = 1$ || Find the line halfway between the zeros. || A1
 ~rule Symmetry of a parabola | $p = -2$, $q = 4$
 >> Vertex $(1, 4.5)$ || The vertex is on the axis, at the greatest height. || A1
 ~rule Vertex of a parabola | the greatest value is $4.5$
 >> It opens downward || A graph with a highest point opens downward. || R1
->> [[plot -5 7 -4 6 | grid | fn -0.5*(x+2)*(x-4) | pt 1,4.5 n (1, 4.5) | pt -2,0 nw −2 | pt 4,0 ne 4 | vd 1]]
 ~check Both zeros are $3$ units from the line $x = 1$.
 = $x = 1$; $(1, 4.5)$; downward
 ?? R(-2+4,2)==1
@@ -144,6 +145,7 @@ The graph of a quadratic function $f$ crosses the $x$-axis at $-2$ and $4$. The 
 ~plan Think of a horizontal line at height $k$ and move it up and down past the vertex.
 >> The highest point is at height $4.5$ || Compare the line with the greatest value. || M1
 ~rule Vertex of a parabola | the greatest value is $4.5$
+>> [[plot -5 7 -4 6 | grid | fn -0.5*(x+2)*(x-4) | dash 0,2 | tag 5.5,2 n y = k]] || A line below the highest point meets the graph twice.
 >> $k < 4.5$ || Take every line below the vertex. It cuts both sides. || A1
 ~check $k = 0$ is below $4.5$, and it gives the two zeros $-2$ and $4$.
 = $k < 4.5$

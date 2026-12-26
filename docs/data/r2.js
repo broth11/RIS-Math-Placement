@@ -4605,6 +4605,10 @@ window.UNITS.r2={
          "p": "Halfway between two points means taking the mean of the $x$-values and the mean of the $y$-values."
         },
         {
+         "f": "[[plot -5 8 -1 10 | grid | seg -3,8 5,2 cc | pt 1,5 ne midpoint | tag -3,8 w P | tag 5,2 e Q]]",
+         "c": "The midpoint is halfway along $PQ$."
+        },
+        {
          "w": "Midpoint $= \\left(\\dfrac{-3 + 5}{2}, \\dfrac{8 + 2}{2}\\right)$",
          "r": "Put the two ends in.",
          "m": "M1",
@@ -4621,10 +4625,6 @@ window.UNITS.r2={
          "w": "Midpoint $= (1, 5)$",
          "r": "Work out each mean.",
          "m": "A1"
-        },
-        {
-         "f": "[[plot -5 8 -1 10 | grid | seg -3,8 5,2 cc | pt 1,5 ne (1, 5) | tag -3,8 w P | tag 5,2 e Q]]",
-         "c": ""
         },
         {
          "k": "Both steps match: $P$ to the middle is $4$ right and $3$ down, and so is the middle to $Q$."

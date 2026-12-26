@@ -1516,7 +1516,7 @@ window.UNITS.g4={
         },
         {
          "w": "$P = 4x + 12$",
-         "r": "Add two lengths and two widths.",
+         "r": "Let $P$ be the perimeter. Add two lengths and two widths.",
          "m": "M1",
          "rules": [
           [

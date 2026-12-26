@@ -385,6 +385,7 @@ The graph of $f(x) = ab^x$ passes through $(0, 3)$ and $(1, 6)$.
 $h(x) = -5\left(\dfrac14\right)^x$.
 (a) [2] Find $\displaystyle\lim_{x \to \infty} h(x)$ and $\displaystyle\lim_{x \to -\infty} h(x)$.
 ~plan Find what the power does at each end and then apply the sign.
+>> [[plot -2 4 -12 2 | fn -5*0.25^x | pt 0,-5 e (0, −5)]] || A decay curve, reflected in the $x$-axis by the negative coefficient.
 >> $\displaystyle\lim_{x \to \infty} h(x) = 0$ || The power shrinks to $0$. || A1
 >> $\displaystyle\lim_{x \to -\infty} h(x) = -\infty$ || The power grows and the minus sign turns it downward. || A1
 ~rule Exponential limits | $b = \tfrac14$

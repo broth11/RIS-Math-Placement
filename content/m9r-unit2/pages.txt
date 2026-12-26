@@ -1029,10 +1029,10 @@ $M(2, 5)$ is the midpoint of $AB$, and $A$ is $(-1, 3)$. Which equation finds th
 $P$ is $(-3, 8)$ and $Q$ is $(5, 2)$.
 (a) [2] Find the midpoint of $PQ$.
 ~plan Halfway between two points means taking the mean of the $x$-values and the mean of the $y$-values.
+>> [[plot -5 8 -1 10 | grid | seg -3,8 5,2 cc | pt 1,5 ne midpoint | tag -3,8 w P | tag 5,2 e Q]] || The midpoint is halfway along $PQ$.
 >> Midpoint $= \left(\dfrac{-3 + 5}{2}, \dfrac{8 + 2}{2}\right)$ || Put the two ends in. || M1
 ~rule Midpoint formula | $P(-3, 8)$ and $Q(5, 2)$
 >> Midpoint $= (1, 5)$ || Work out each mean. || A1
->> [[plot -5 8 -1 10 | grid | seg -3,8 5,2 cc | pt 1,5 ne (1, 5) | tag -3,8 w P | tag 5,2 e Q]]
 ~check Both steps match: $P$ to the middle is $4$ right and $3$ down, and so is the middle to $Q$.
 = $(1, 5)$
 ?? (R(-3+5,2),R(8+2,2))==(1,5)

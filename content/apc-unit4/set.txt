@@ -6,6 +6,7 @@ A triangle has sides $3$ and $5$ with an angle of $120^\circ$ between them. What
 - $\sqrt{34}$ :: The angle is not $90^\circ$. ::: Ignored the cosine term.
 - $8$ :: Sides do not add directly. ::: Added the two sides.
 ~plan Use the cosine relation and watch the sign.
+>> [[geo auto 250 150 | poly 0,0 5,0 -1.5,2.598 | side 5,0 0,0 5 | side 0,0 -1.5,2.598 3 | side -1.5,2.598 5,0 ? | ang 0,0 5,0 -1.5,2.598 120°]] || The angle is more than $90^\circ$, so its cosine is negative and the third side is long.
 >> $9 + 25 - 2(3)(5)\left(-\dfrac12\right) = 49$ || Put the values in.
 ~rule Law of cosines
 ~check An obtuse angle gives a side longer than for a right angle.
@@ -18,6 +19,7 @@ A force of $20$ N acts at $60^\circ$ above the horizontal. What is its horizonta
 - $20$ N :: Only part of the force is horizontal. ::: Kept the whole force.
 - $40$ N :: A component cannot exceed the force. ::: Divided by the cosine.
 ~plan The horizontal part uses cosine.
+>> [[geo auto 250 190 | arr -3,0 13.5,0 | arr 0,-4.33 0,23.382 | arr 0,0 10,17.32 | dash 10,17.32 10,0 | ang 0,0 10,0 10,17.32 60° | tag 10,17.32 e 20 N | tag 5,0 s ?]] || The horizontal component is next to the angle, so use cosine.
 >> $20\cos 60^\circ = 10$ || Multiply the size by the cosine.
 ~rule Vector components
 ~check The part is smaller than the whole force.
@@ -81,6 +83,7 @@ A triangular field has two sides of $90$ m and $120$ m with an angle of $75^\cir
 A hiker walks $5$ km due east and then $3$ km on a bearing of $060^\circ$.
 (a) [3] Find the displacement vector, with east and north components.
 ~plan Add the two legs as vectors.
+>> [[geo auto 300 170 | arr 0,0 5,0 | arr 5,0 7.598,1.5 | north 5,0 1.5 | bear 5,0 60 060° | dash 7.598,1.5 7.598,0 | dash 5,0 7.598,0 | side 5,0 0,0 5 km | side 7.598,1.5 5,0 3 km]] || The bearing is measured from north, so the east part of the second leg uses sine.
 >> First leg $\langle 5, 0\rangle$ and second $\langle 3\sin 60^\circ, 3\cos 60^\circ\rangle$ || A bearing is measured from north. || M1
 ~rule Vector components
 >> $\approx \langle 5, 0\rangle + \langle 2.598, 1.5\rangle$ || Evaluate the second leg. || A1
@@ -91,6 +94,7 @@ A hiker walks $5$ km due east and then $3$ km on a bearing of $060^\circ$.
 ?? abs(N(5+3*sin(pi/3))-7.598)<0.001
 (b) [2] How far is the hiker from the start?
 ~plan Find the length of the displacement.
+>> [[geo auto 300 150 | poly 0,0 7.598,0 7.598,1.5 | rt 7.598,0 0,0 7.598,1.5 | side 7.598,0 0,0 7.60 | side 7.598,1.5 7.598,0 1.5 | side 0,0 7.598,1.5 ?]] || The distance is the hypotenuse of the east and north parts.
 >> $\sqrt{7.598^2 + 1.5^2}$ || Use both parts. || M1
 ~rule Vector magnitude
 >> $\approx 7.74$ km || Work out the value. || A1
@@ -160,6 +164,7 @@ Let $f(x) = 3x^2 - x$.
 A boat sails $8$ km due north, then turns and sails $6$ km on a bearing of $135^\circ$.
 (a) [3] Find the angle inside the triangle at the turn and the distance back to the start.
 ~plan The turn leaves an angle between the legs.
+>> [[geo auto 210 260 | poly 0,0 4.243,3.757 0,8 | north 0,8 2 | bear 0,8 135 135° | ang 0,8 0,0 4.243,3.757 ? | side 0,0 0,8 8 km | side 0,8 4.243,3.757 6 km | side 4.243,3.757 0,0 d | tag 0,0 s start]] || The inside angle and $135^\circ$ make a straight line.
 >> The angle at the turn is $45^\circ$ || The new bearing is $45^\circ$ short of reversing. || M1
 >> Let $d$ be the distance: $d^2 = 64 + 36 - 96\cos 45^\circ$ || Use the cosine relation. || M1
 ~rule Law of cosines

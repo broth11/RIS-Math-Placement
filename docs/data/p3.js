@@ -365,6 +365,10 @@ window.UNITS.p3={
          "p": "The wheel's diameter lifts the point from its lowest position."
         },
         {
+         "f": "[[geo auto 220 230 | circ 0,3.5 3 | seg -4,0 4,0 | dash 0,0.5 0,6.5 | dot 0,3.5 0,0.5 0,6.5 3,3.5 -3,3.5 | tag 0,0.5 ne t = 0 | tag 0,6.5 n t = 6 | tag 3,3.5 e t = 3 | tag -3,3.5 w t = 9 | name 0.75,4.7 3 m]]",
+         "c": "The wheel is $0.5$ m above the ground. Mark the point every quarter turn, which is $3$ seconds."
+        },
+        {
          "w": "Maximum $0.5 + 6 = 6.5$ m",
          "r": "Add the diameter.",
          "m": "A1"
@@ -923,6 +927,10 @@ window.UNITS.p3={
          "p": "Use the distance, then divide each coordinate by it."
         },
         {
+         "f": "[[geo auto 240 200 | arr -5.4,0 5.4,0 | arr 0,-5.4 0,5.4 | tag 5.4,0 e x | tag 0,5.4 n y | poly 0,0 -4,0 -4,-3 | rt -4,0 0,0 -4,-3 | dot -4,-3 | name -2,0.432 −4 | tag -4,-1.5 w −3 | name -1.449,-2.31 r]]",
+         "c": "The distance $r$ is the hypotenuse. The coordinates keep their signs."
+        },
+        {
          "w": "$r = \\sqrt{16 + 9} = 5$",
          "r": "Apply the distance formula.",
          "m": "M1",
@@ -1107,6 +1115,10 @@ window.UNITS.p3={
          "p": "In quadrant II, $x$ is negative and $y$ is positive."
         },
         {
+         "f": "[[geo auto 240 200 | arr -2.7,0 2.7,0 | arr 0,-2.7 0,2.7 | tag 2.7,0 e x | tag 0,2.7 n y | poly 0,0 -1,0 -1,2 | rt -1,0 0,0 -1,2 | dot -1,2 | name -0.5,-0.432 x | tag -1,1 w −2x | name -0.089,1.1 √5]]",
+         "c": "The point is on the line $y = -2x$, so its height is $-2x$."
+        },
+        {
          "w": "$x^2 + 4x^2 = 5$",
          "r": "Use the distance.",
          "m": "M1",
@@ -1185,6 +1197,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Reflect the point and watch the signs."
+        },
+        {
+         "f": "[[geo auto 260 260 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.643,0.766 | pt 0.643,0.766 ne (a, b) | dash 0.643,0.766 0.643,0 | seg 0,0 -0.643,0.766 | pt -0.643,0.766 nw π − θ | dash -0.643,0.766 -0.643,0 | seg 0,0 -0.643,-0.766 | pt -0.643,-0.766 sw π + θ | dash -0.643,-0.766 -0.643,0]]",
+         "c": "The points are mirror images, so they have the same sizes and only the signs change."
         },
         {
          "w": "$\\pi - \\theta$: $(-a, b)$",
@@ -1862,6 +1878,10 @@ window.UNITS.p3={
          "p": "Use the unit circle, with the sign for quadrant IV."
         },
         {
+         "f": "[[geo auto 240 200 | arr -5.4,0 5.4,0 | arr 0,-5.4 0,5.4 | tag 5.4,0 e x | tag 0,5.4 n y | poly 0,0 4,0 4,-3 | rt 4,0 0,0 4,-3 | dot 4,-3 | name 2,0.432 ? | tag 4,-1.5 e −3 | name 1.449,-2.31 5]]",
+         "c": "The angle is in quadrant IV, so the $x$-value is positive."
+        },
+        {
          "w": "$\\cos\\theta = \\sqrt{1 - \\tfrac{9}{25}} = \\dfrac45$",
          "r": "Choose the positive root in quadrant IV.",
          "m": "M1",
@@ -1892,6 +1912,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Use symmetry of the circle."
+        },
+        {
+         "f": "[[geo auto 260 260 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.8,-0.6 | pt 0.8,-0.6 se θ | dash 0.8,-0.6 0.8,0 | seg 0,0 -0.8,0.6 | pt -0.8,0.6 nw θ + π | dash -0.8,0.6 -0.8,0 | seg 0,0 0.8,0.6 | pt 0.8,0.6 ne 2π − θ | dash 0.8,0.6 0.8,0]]",
+         "c": "Adding $\\pi$ is a half turn. $2\\pi - \\theta$ is a reflection in the $x$-axis."
         },
         {
          "w": "$\\sin(\\theta + \\pi) = \\dfrac35$",
@@ -2860,6 +2884,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "Peak to trough is half a period."
+      },
+      {
+       "f": "[[plot 0 9 -1.6 1.6 | noyt | fn cos(1.0472(x-1)) ; 0 9 | pt 1,1 n maximum | pt 4,-1 s minimum | arr 1,0.3 4,0.3 | arr 4,0.3 1,0.3 | tag 2.5,0.3 n half]]",
+       "c": "From a maximum to the next minimum is half of a period."
       },
       {
        "w": "$2(4 - 1) = 6$",
@@ -4128,6 +4156,10 @@ window.UNITS.p3={
        "p": "Match the starting point of the motion."
       },
       {
+       "f": "[[plot 0 7 -1.5 1.5 | pix 1 | fd cos(x) ; 0 6.28 | fn -cos(x) ; 0 6.28]]",
+       "c": "The dashed curve is $\\cos$, which starts high. The solid curve is $-\\cos$, which starts low."
+      },
+      {
        "w": "$-\\cos 0 = -1$, a minimum",
        "r": "Test the start value.",
        "rules": [
@@ -4264,6 +4296,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Read each value from the wheel."
+        },
+        {
+         "f": "[[plot 0 17 0 48 | fn 22-20cos(0.7854x) ; 0 16 | ha 22 | pt 0,2 e (0, 2) | pt 4,42 n (4, 42) | pt 8,2 s | xl t (min) | yl h (m)]]",
+         "c": "The rider starts at the bottom, $22 - 20 = 2$ m up, and reaches the top after half a turn."
         },
         {
          "w": "Amplitude $20$, midline $h = 22$",
@@ -5897,6 +5933,10 @@ window.UNITS.p3={
          "p": "Put each height into the inverse tangent."
         },
         {
+         "f": "[[geo auto 230 200 | poly 0,0 4,0 4,4 | rt 4,0 0,0 4,4 | side 4,0 0,0 40 m | side 4,4 4,0 h | ang 0,0 4,0 4,4 θ | tag 0,0 w camera | tag 4,4 n rocket]]",
+         "c": "The height is opposite the tilt angle and the $40$ m is adjacent to it."
+        },
+        {
          "w": "$\\arctan 1 = 45^\\circ$",
          "r": "Equal height and distance.",
          "m": "A1"
@@ -5951,6 +5991,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Think about the range of arctangent."
+        },
+        {
+         "f": "[[plot 0 420 0 105 | fn atan(x/40)*57.2958 ; 0 420 | dash 0,90 | xl h (m) | yl θ (degrees)]]",
+         "c": "The curve gets closer to the dashed line but stays below it."
         },
         {
          "w": "$\\theta \\to 90^\\circ$",
@@ -7743,6 +7787,10 @@ window.UNITS.p3={
          "p": "Use the unit circle for the missing values."
         },
         {
+         "f": "[[geo auto 360 170 | poly 0,0 3,0 3,4 | rt 3,0 0,0 3,4 | side 3,0 0,0 3 | side 3,4 3,0 4 | side 0,0 3,4 5 | ang 0,0 3,0 3,4 a | poly 6,0 7.9,0 7.9,4.56 | rt 7.9,0 6,0 7.9,4.56 | side 7.9,0 6,0 5 | side 7.9,4.56 7.9,0 12 | side 6,0 7.9,4.56 13 | ang 6,0 7.9,0 7.9,4.56 b]]",
+         "c": "Draw a right triangle for each angle and find its third side. Not to the same scale."
+        },
+        {
          "w": "$\\cos a = \\dfrac35$",
          "r": "The squares add to one.",
          "m": "A1"
@@ -8101,6 +8149,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "Calculate the reference angle, then place the quadrant."
+      },
+      {
+       "f": "[[geo auto 240 200 | arr -2.338,0 2.338,0 | arr 0,-2.338 0,2.338 | tag 2.338,0 e x | tag 0,2.338 n y | poly 0,0 -1,0 -1,1.732 | rt -1,0 0,0 -1,1.732 | dot -1,1.732 | name -0.5,-0.374 −1 | tag -1,0.866 w √3 | name -0.156,0.971 2]]",
+       "c": "The point is in quadrant II."
       },
       {
        "w": "$\\tan\\theta = -\\sqrt3$ with $x < 0$, $y > 0$, so $\\theta = \\dfrac{2\\pi}{3}$",
@@ -10346,8 +10398,12 @@ window.UNITS.p3={
      "p": "Fit the start, amplitude, midline and period."
     },
     {
+     "f": "[[plot 0 8 0 3.6 | fn 2.1-0.9cos(1.0472x) ; 0 8 | ha 2.1 | pt 0,1.2 e (0, 1.2) | pt 3,3 n (3, 3) | tag 5.6,2.5 n h = −a cos(b t) + d | xl t (s) | yl h (m)]]",
+     "c": "The dashed line is halfway between the lowest and highest points. The graph starts low."
+    },
+    {
      "w": "Amplitude $0.9$, midline $2.1$, $b = \\dfrac\\pi3$",
-     "r": "Read the four features.",
+     "r": "Read the features. Let $b$ be the number that sets the period, $\\frac{2\\pi}{b} = 6$.",
      "rules": [
       [
        "Sinusoidal form",
@@ -11839,6 +11895,10 @@ window.UNITS.p3={
        "p": "Find the modulus and the argument from the point."
       },
       {
+       "f": "[[geo auto 240 200 | arr -4.05,0 4.05,0 | arr 0,-4.05 0,4.05 | tag 4.05,0 e x | tag 0,4.05 n y | poly 0,0 3,0 3,-3 | rt 3,0 0,0 3,-3 | dot 3,-3 | name 1.5,0.324 3 | tag 3,-1.5 e −3 | name 1.013,-2.051 r]]",
+       "c": "Plot $3$ across and $-3$ up. The point is in quadrant IV, $45^\\circ$ below the axis."
+      },
+      {
        "w": "$r = \\sqrt{18} = 3\\sqrt2$",
        "r": "Modulus.",
        "m": "A1"
@@ -11874,6 +11934,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "Flip the radius and turn half way."
+      },
+      {
+       "f": "[[geo auto 230 200 | arr -3.8,0 3.8,0 | arr 0,-3.8 0,3.8 | tag 3.8,0 e x | tag 0,3.8 n y | arr 0,0 -3,3 | dash 0,0 3,-3 | dot 3,-3 | tag -3,3 nw 3π/4 | tag 3,-3 se (3, −3)]]",
+       "c": "Face the opposite way, at $\\frac{3\\pi}{4}$, then go backward to reach the point."
       },
       {
        "w": "Change $r$ to $-3\\sqrt2$",
@@ -13744,6 +13808,10 @@ window.UNITS.p3={
        "p": "Each description gives one constant."
       },
       {
+       "f": "[[plot 0 12 0 7 | pix 2 | fn 2sin((2/3)*(x-1.5708))+4 ; 0 11.5 | ha 4 | pt 1.5708,4 se start | arr 1.5708,1 10.9956,1 | tag 6.3,1 n period 3π]]",
+       "c": "The curve starts each wave where it rises through the midline."
+      },
+      {
        "w": "$b = \\dfrac{2\\pi}{3\\pi} = \\dfrac23$",
        "r": "From the period.",
        "m": "A1"
@@ -13774,6 +13842,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "The inside must equal a quarter turn."
+      },
+      {
+       "f": "[[plot 0 12 0 7 | pix 2 | fn 2sin((2/3)*(x-1.5708))+4 ; 0 11.5 | ha 4 | pt 1.5708,4 se start | pt 3.927,6 n largest]]",
+       "c": "The first peak is a quarter of a wave after the start."
       },
       {
        "w": "$\\dfrac23\\left(x - \\dfrac\\pi2\\right) = \\dfrac\\pi2$",

@@ -1121,13 +1121,13 @@ Where do $y = x^2$ and $y = 8 - x^2$ meet?
 A drone's height in meters after $t$ seconds is $h(t) = -2t^2 + 16t + 3$.
 (a) [3] For how long is the drone higher than $27$ m?
 ~plan Find the two times at exactly $27$ m, then measure the stretch of time between them.
+>> [[plot -1 9 -5 40 | fn -2x^2+16x+3 | dash 0,27 | dots 2,27 6,27 | xl t (s) | yl h (m) | step 2 10]] || The drone is higher than $27$ m between the two marked times.
 >> $-2t^2 + 16t + 3 = 27$, so $t^2 - 8t + 12 = 0$ || Set the height equal to $27$ and simplify by $-2$. || M1
 ~rule Scaling an equation | dividing by $-2$
 >> $t = 2$ or $t = 6$ || Factor, or use G-Solv, ISCT. || A1
 ~rule Zero product property | $(t - 2)(t - 6) = 0$
 >> $6 - 2 = 4$ seconds || The height is above $27$ m between these times. || A1
 ~rule Sign of a quadratic | $h - 27$ is positive between its roots
->> [[plot -1 9 -5 40 | fn -2x^2+16x+3 | dash 0,27 | pt 2,27 nw (2, 27) | pt 6,27 ne (6, 27) | xl t (s) | yl h (m) | step 2 10]]
 ~check At $t = 4$ the drone is at $35$ m, above $27$.
 = $4$ seconds
 ?? solve(-2*x**2+16*x+3-27,x)==[2,6]
@@ -1136,6 +1136,7 @@ A drone's height in meters after $t$ seconds is $h(t) = -2t^2 + 16t + 3$.
 Let $f(x) = x^2 - 4x + 1$ and $g(x) = -x^2 + 2x + 9$.
 (a) [3] Find the points where the two graphs meet.
 ~plan Equal heights means the expressions are equal, which leaves a quadratic.
+>> [[plot -3 6 -5 13 | fn x^2-4x+1 | fd -x^2+2x+9 | dots -1,6 4,1 | tag 5.2,8.5 w f | tag 3.4,6.3 e g]] || $f$ opens upward and $g$ opens downward, so expect two meeting points.
 >> $x^2 - 4x + 1 = -x^2 + 2x + 9$ || Set the two functions equal. || M1
 ~rule Intersections | $f(x) = g(x)$
 >> $x^2 - 3x - 4 = 0$, so $x = -1$ or $x = 4$ || Collect terms, divide by $2$ and factor. || A1
@@ -1146,7 +1147,8 @@ Let $f(x) = x^2 - 4x + 1$ and $g(x) = -x^2 + 2x + 9$.
 ?? set(solve([y-x**2+4*x-1,y+x**2-2*x-9],[x,y]))=={(-1,6),(4,1)}
 (b) [3] Find the greatest vertical distance between the graphs for $-1 \le x \le 4$.
 ~plan Subtract the lower graph from the upper one; the result is a parabola with a highest point.
->> $d(x) = g(x) - f(x) = -2x^2 + 6x + 8$ || Form the difference, with $g$ on top. || M1
+>> [[plot -3 6 -5 13 | fn x^2-4x+1 | fd -x^2+2x+9 | dots -1,6 4,1 | seg 1,-2 1,10 cc | tag 1,4 e d(x) | tag 5.2,8.5 w f | tag 3.4,6.3 e g]] || Between the meeting points $g$ is above $f$, so subtract $f$ from $g$.
+>> $d(x) = g(x) - f(x) = -2x^2 + 6x + 8$ || Let $d$ be the vertical distance. Form the difference, with $g$ on top. || M1
 ~rule Vertical distance | $g$ is above $f$ between the meeting points
 >> $x = -\dfrac{6}{2(-2)} = 1.5$ || Find the axis of the difference. || A1
 ~rule Axis of symmetry | $a = -2$, $b = 6$
@@ -1200,9 +1202,9 @@ What is the solution set of $x^2 + 4 < 0$?
 ~rule Factoring a trinomial | $p = -2$, $q = -5$
 >> Zeros at $x = 2$ and $x = 5$ || Read each factor. || A1
 ~rule Zero product property | each factor gives one zero
+>> [[nl 0 7 | [2,5]]]
 >> $2 \le x \le 5$, or $[2, 5]$ || A parabola opening upward is below zero between its zeros. || A1
 ~rule Sign of a quadratic | $a = 1 > 0$
->> [[nl 0 7 | [2,5]]]
 ~check At $x = 3$ the value is $-2$, and at $x = 6$ it is $4$.
 = $2 \le x \le 5$
 ?? (3**2-7*3+10)<0 and 2**2-7*2+10==0 and 5**2-7*5+10==0

@@ -687,6 +687,10 @@ window.UNITS.a1={
          "h": "Method 1: Think about the graph"
         },
         {
+         "f": "[[plot -1 9 -8 14 | fn x^2-8x+10 | dash 0,6 | dash 0,-6 | tag 8.2,6 n y = 6 | tag 8.2,-6 n y = −6 | pt 4,-6 s (4, −6)]]",
+         "c": "A horizontal line usually meets the graph twice or not at all. It meets it once only at the lowest point."
+        },
+        {
          "w": "$y = f(x)$ and $y = c$",
          "r": "Solutions of $f(x) = c$ are where the line $y = c$ meets the parabola. One solution means it touches once.",
          "m": "M1",
@@ -790,6 +794,10 @@ window.UNITS.a1={
          "y": "A parabola turns only once, and it turns at its vertex."
         },
         {
+         "f": "[[plot -1 9 -8 14 | fn x^2-8x+10 | dash 0,10 | dash 0,-6 | pt 0,10 ne (0, 10) | pt 4,-6 s (4, −6)]]",
+         "c": "Lines between $y = -6$ and $y = 10$ meet the graph at two positive $x$-values."
+        },
+        {
          "w": "$f(0) = 0^2 - 8(0) + 10 = 10$",
          "r": "The smaller solution is $0$ when the line passes through the $y$-intercept, so find $f(0)$.",
          "m": "",
@@ -835,10 +843,6 @@ window.UNITS.a1={
         },
         {
          "h": "Then"
-        },
-        {
-         "f": "[[plot -1 9 -8 14 | fn x^2-8x+10 | ha 10 | ha -6 | pt 0,10 ne (0, 10) | pt 4,-6 s (4, −6)]]",
-         "c": "Lines between y = −6 and y = 10 meet the graph at two positive x-values."
         },
         {
          "k": "Try $c = 3$: $x^2 - 8x + 7 = 0$ gives $x = 1$ and $x = 7$, two positive solutions."
@@ -5725,6 +5729,10 @@ window.UNITS.a1={
          "p": "Write the gap as one function, upper minus lower. Its greatest value is at the vertex of a parabola that opens downward."
         },
         {
+         "f": "[[plot -4 5 -1 12 | fn x+6 ; -2 3 | fn x^2 ; -2 3 | seg 1.5,7.5 1.5,2.25 cc | tag 1.5,4.7 e d(x) | pt -2,4 nw (−2, 4) | pt 3,9 se (3, 9)]]",
+         "c": "The distance is measured straight up, from the parabola to the line."
+        },
+        {
          "w": "$d(x) = x + 6 - x^2$",
          "r": "Let $d$ be the gap, written $d(x)$. The line is above here: at $x = 0$ the heights are $6$ and $0$.",
          "m": "M1",
@@ -5813,10 +5821,6 @@ window.UNITS.a1={
         },
         {
          "n": "The question asks for the distance, $6.25$, not the value of $x$."
-        },
-        {
-         "f": "[[plot -4 5 -1 12 | fn x+6 ; -2 3 | fn x^2 ; -2 3 | seg 0.5,6.5 0.5,0.25 cc | tag 0.5,3.375 e d = 6.25 | pt -2,4 nw (−2, 4) | pt 3,9 se (3, 9)]]",
-         "c": ""
         },
         {
          "k": "Nearby gaps are smaller: $d(0) = 6$ and $d(1) = 6$."
@@ -5934,6 +5938,10 @@ window.UNITS.a1={
          "m": ""
         },
         {
+         "f": "[[plot -1 7 -1 13 | fn -x^2+6x+1 ; 1 4 | fn x^2-4x+9 ; 1 4 | seg 2,9 2,5 cc | tag 2,7 e d(x) | pt 1,6 w (1, 6) | pt 4,9 e (4, 9)]]",
+         "c": "$f$ is above $g$ between the meeting points. The distance is measured straight up."
+        },
+        {
          "w": "$d(x) = (-x^2 + 6x + 1) - (x^2 - 4x + 9) = -2x^2 + 10x - 8$",
          "r": "Let $d$ be the gap, written $d(x)$. Subtract the lower function in brackets.",
          "m": "M1",
@@ -5990,10 +5998,6 @@ window.UNITS.a1={
         },
         {
          "h": "Then"
-        },
-        {
-         "f": "[[plot -1 7 -1 13 | fn -x^2+6x+1 ; 1 4 | fn x^2-4x+9 ; 1 4 | seg 2.5,9.75 2.5,5.25 cc | tag 2.5,7.5 e d = 4.5 | pt 1,6 w (1, 6) | pt 4,9 e (4, 9)]]",
-         "c": ""
         },
         {
          "k": "The gap at $x = 2$ and at $x = 3$ is $4$, a little less than $4.5$."
@@ -15525,6 +15529,10 @@ window.UNITS.a1={
      "p": "The discriminant tells how many times the graph meets the $x$-axis. A quick sketch can show the same thing."
     },
     {
+     "f": "[[plot -2 10 -4 8 | noyt | fn 0.5(x-4)^2-2 | pt 4,-2 s (4, −2) | pt 0,6 ne (0, 6)]]",
+     "c": ""
+    },
+    {
      "w": "The point $(0, 6)$ is above the vertex $(4, -2)$, so the parabola opens upward",
      "r": "Compare the two heights.",
      "rules": [
@@ -15547,10 +15555,6 @@ window.UNITS.a1={
       ]
      ],
      "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
-    },
-    {
-     "f": "[[plot -2 10 -4 8 | noyt | fn 0.5(x-4)^2-2 | pt 4,-2 s (4, −2) | pt 0,6 ne (0, 6)]]",
-     "c": ""
     },
     {
      "k": "The equation is $y = \\tfrac12(x - 4)^2 - 2 = \\tfrac12x^2 - 4x + 6$, and $16 - 12 = 4$."
@@ -16515,6 +16519,10 @@ window.UNITS.a1={
        "p": "Write the distance as usual, with $k$ still in it. Its vertex does not depend on $k$, so find that first."
       },
       {
+       "f": "[[plot -1 4 -5 10 | fn 8-x^2 ; 0 3 | fn x^2-4x ; 0 3 | seg 1,-3 1,7 cc | tag 1,2 e 10 | pt 1,7 ne (1, 7) | pt 1,-3 s (1, −3)]]",
+       "c": ""
+      },
+      {
        "w": "$(k - x^2) - (x^2 - 4x) = -2x^2 + 4x + k$",
        "r": "Subtract the lower graph from the upper graph.",
        "m": "M1",
@@ -16549,10 +16557,6 @@ window.UNITS.a1={
        "w": "$k = 8$",
        "r": "Subtract $2$.",
        "m": "A1"
-      },
-      {
-       "f": "[[plot -1 4 -5 10 | fn 8-x^2 ; 0 3 | fn x^2-4x ; 0 3 | seg 1,-3 1,7 cc | tag 1,2 e 10 | pt 1,7 ne (1, 7) | pt 1,-3 s (1, −3)]]",
-       "c": ""
       },
       {
        "k": "With $k = 8$ the heights at $x = 1$ are $7$ and $-3$. At the ends the gaps are $8$ and $2$, both smaller."

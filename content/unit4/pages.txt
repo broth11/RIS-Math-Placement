@@ -73,9 +73,9 @@ Let $f(x) = 3x - 4$ for $-1 \le x \le 5$.
 ~plan A line keeps rising or falling, so only the two ends need checking.
 >> $f(-1) = -7$ and $f(5) = 11$ || Evaluate at both ends. || M1
 ~rule Function notation | $f(-1)$ and $f(5)$
+>> [[plot -3 7 -9 13 | seg -1,-7 5,11 cc | pt -1,-7 nw (−1, −7) | pt 5,11 nw (5, 11)]]
 >> $-7 \le f(x) \le 11$ || Write the range. || A1
 ~rule Domain and range | the outputs run between the end values
->> [[plot -3 7 -9 13 | seg -1,-7 5,11 cc | pt -1,-7 nw (−1, −7) | pt 5,11 nw (5, 11)]]
 ~check The slope $3$ times the $6$ units of the domain matches the rise from $-7$ to $11$.
 = $-7 \le f(x) \le 11$
 ?? 3*-1-4==-7 and 3*5-4==11

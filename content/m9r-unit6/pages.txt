@@ -198,11 +198,11 @@ A student solves $-6 = a(4 - 1)^2 + 3$ and writes $-6 = 9a + 3$, so $a = -\dfrac
 A parabola passes through $(-1, 7)$ and $(5, 7)$. Its minimum value is $-2$.
 (a) [2] Find the vertex.
 ~plan Two points at the same height sit on either side of the axis, and the least value is the vertex height.
+>> [[plot -3 7 -4 10 | fn (x-2)^2-2 | va 2 | pt -1,7 w (−1, 7) | pt 5,7 e (5, 7) | pt 2,-2 se minimum −2]] || The axis of symmetry is halfway between the two points at the same height.
 >> Axis: $x = \dfrac{-1 + 5}{2} = 2$ || Average the two $x$-values. || M1
 ~rule Symmetry of a parabola | $p = -1$ and $q = 5$
 >> Vertex $(2, -2)$ || Note that the minimum value is the height of the vertex. || A1
 ~rule Vertex of a parabola | a minimum means it opens upward
->> [[plot -3 7 -4 10 | fn (x-2)^2-2 | va 2 | pt -1,7 w (−1, 7) | pt 5,7 e (5, 7) | pt 2,-2 se (2, −2)]] || The axis of symmetry is halfway between the two points at the same height.
 ~check Both given points are $3$ units from $x = 2$ and $9$ units above $-2$.
 = $(2, -2)$
 ?? R(-1+5,2)==2
@@ -218,6 +218,7 @@ A parabola passes through $(-1, 7)$ and $(5, 7)$. Its minimum value is $-2$.
 ?? (5-2)**2-2==7 and (-1-2)**2-2==7
 (c) [2] The point $(p, 14)$ is on the parabola and $p > 0$. Find $p$.
 ~plan A height of $14$ turns the equation into one with a single square.
+>> [[plot -3 8 -4 17 | fn (x-2)^2-2 | dash 0,14 | pt 6,14 se (p, 14) | pt -2,14 e]] || Two points have the height $14$. The one on the right has $p > 0$.
 >> $(p - 2)^2 - 2 = 14$, so $(p - 2)^2 = 16$ || Substitute the point and isolate the square. || M1
 ~rule Substitution | the point gives $x = p$ and $y = 14$
 >> $p - 2 = 4$ or $p - 2 = -4$, so $p = 6$ || Take both roots, then reject $p = -2$, because $p > 0$. || A1
@@ -666,9 +667,9 @@ Let $g(x) = -x^2 + 2x + 8$.
 >> $-x^2 + 2x + 8 = 5$, so $x^2 - 2x - 3 = 0$ || Subtract $5$, then multiply by $-1$. || M1
 >> $(x - 3)(x + 1) = 0$, so $x = 3$ or $x = -1$ || Factor, then set each factor to $0$. || A1
 ~rule Zero product property | $p = x - 3$ and $q = x + 1$
+>> [[plot -4 6 -4 11 | fn -x^2+2x+8 | ha 5 | pt -1,5 nw (−1, 5) | pt 3,5 ne (3, 5)]]
 >> The graph meets the line $y = 5$ at $(3, 5)$ and $(-1, 5)$ || Note that each solution is the $x$-value of a meeting point. || R1
 ~rule Intersections | $g(x) = 5$
->> [[plot -4 6 -4 11 | fn -x^2+2x+8 | ha 5 | pt -1,5 nw (−1, 5) | pt 3,5 ne (3, 5)]]
 ~check Putting the larger solution back: $-9 + 6 + 8$ is $5$, the required height.
 = $x = 3$ or $x = -1$
 ?? set(solve(-x**2+2*x+3,x))=={3,-1}
@@ -788,6 +789,7 @@ The height of a frog is $h(t) = -5t^2 + 6t$ meters after $t$ seconds.
 A drone takes off from a roof $6$ m high. Its path is a parabola. After $5$ seconds it reaches its greatest height, $31$ m.
 (a) [3] Write its height, $h(t)$, in vertex form.
 ~plan The top of the path is given, so vertex form leaves one number to find from the start.
+>> [[plot 0 12 0 36 | fn -(x-5)^2+31 ; 0 10.568 | pt 0,6 e (0, 6) | pt 5,31 n (5, 31) | tag 5,14 n h = a(t − 5)² + 31 | xl time (s) | yl height (m)]] || The highest point is the vertex. The start gives one more point. The curve opens downward, so expect $a$ to be negative.
 >> $h(t) = a(t - 5)^2 + 31$ || Let $a$ be the number in front, with vertex $(5, 31)$. || M1
 ~rule Vertex form | $h = 5$ and $k = 31$, the time and height of the top
 >> $6 = a(0 - 5)^2 + 31$, so $25a = -25$ and $a = -1$ || Use the roof: the height is $6$ at time $0$. || A1
@@ -814,10 +816,10 @@ A drone takes off from a roof $6$ m high. Its path is a parabola. After $5$ seco
 ?? near(5+sqrt(31),10.6)
 (c) [2] For how long is the drone higher than $22$ m?
 ~plan Find the two times at exactly $22$ m, and the drone is higher between them.
+>> [[plot 0 12 0 36 | fn -(x-5)^2+31 ; 0 10.568 | ha 22 | dots 2,22 8,22 | xl time (s) | yl height (m)]] || The drone is above the dashed line between the two marked times.
 >> $-(t - 5)^2 + 31 = 22$, so $(t - 5)^2 = 9$ and $t = 2$ or $t = 8$ || Solve for the times at $22$ m. || M1
 ~rule Square roots of a number | $a = 9$
 >> $8 - 2 = 6$ s || Subtract the start of the time window from its end. || A1
->> [[plot 0 12 0 36 | fn -(x-5)^2+31 ; 0 10.568 | ha 22 | pt 2,22 nw (2, 22) | pt 8,22 ne (8, 22) | xl time (s) | yl height (m)]]
 ~check At $t = 5$ the drone is at $31$ m, well above $22$.
 = $6$ seconds
 ?? -(2-5)**2+31==22 and -(8-5)**2+31==22

@@ -321,6 +321,7 @@ A wire $18$ m long runs from level ground to a point $9\sqrt3$ m up a vertical m
 A triangle has corners $A(-2, 1)$, $B(4, -1)$ and $C(6, 5)$.
 (a) [3] Find the squares of the three side lengths.
 ~plan The test uses squared lengths, so there is no need to take any roots.
+>> [[plot -4 8 -3 7 | grid | seg -2,1 4,-1 | seg 4,-1 6,5 | seg -2,1 6,5 | guide -2,1 4,1 | guide 4,1 4,-1 | name 1,1.25 6 | name 3.6,0.15 2 | pt -2,1 w A | pt 4,-1 s B | pt 6,5 ne C]] || Plot the corners. Each side is the hypotenuse of a right triangle on the grid. The one for $AB$ is dashed.
 >> $AB^2 = 6^2 + (-2)^2 = 40$ || Square the change in $x$ and in $y$, and add. || M1
 ~rule Distance formula | from $(-2, 1)$ to $(4, -1)$
 >> $BC^2 = 2^2 + 6^2 = 40$ || Do the same from $B$ to $C$. || A1
@@ -330,10 +331,10 @@ A triangle has corners $A(-2, 1)$, $B(4, -1)$ and $C(6, 5)$.
 ?? 36+4==40 and 4+36==40 and 64+16==80
 (b) [2] Describe the triangle fully.
 ~plan Compare the largest square with the other two, then look for equal sides.
+>> [[plot -4 8 -3 7 | grid | seg -2,1 4,-1 | seg 4,-1 6,5 | seg -2,1 6,5 | pt -2,1 w A | pt 4,-1 s B | pt 6,5 ne C | name 0.6,-0.7 √40 | name 5.8,1.7 √40 | name 1.6,3.6 √80]] || Write the lengths on the sides. $AC$ is the longest, and it is opposite $B$.
 >> $80 = 40 + 40$, so there is a right angle at $B$ || Compare the squares. || M1
 ~rule Pythagorean converse | $c = AC$
 >> Right isosceles, with the right angle at $B$ || Two sides are equal. || A1
->> [[plot -4 8 -3 7 | grid | seg -2,1 4,-1 | seg 4,-1 6,5 | seg -2,1 6,5 | pt -2,1 w A | pt 4,-1 s B | pt 6,5 ne C]] || The triangle drawn from its corners.
 ~check The slopes of $AB$ and $BC$ are $-\dfrac13$ and $3$, and their product is $-1$.
 = Right isosceles, right angle at $B$
 ?? R(-2,6)*3==-1

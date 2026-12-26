@@ -523,6 +523,7 @@ A drawer has $5$ black socks and $4$ gray socks. Two socks are taken at random, 
 In a school, $70\%$ of students take a language, $45\%$ play a sport, and $12\%$ do neither.
 (a) [3] Find the percentage who do both.
 ~plan Those who do something are everyone except the "neither" group. Then solve for the overlap.
+>> [[venn L S | 70% − ? | ? | 45% − ? | 12%]] || Fill in what is known. The overlap is in both circles, so it is counted twice in $70\% + 45\%$.
 >> $P(L \cup S) = 1 - 0.12 = 0.88$ || Let $L$ be language and $S$ be sport. || M1
 ~rule Complement rule | "neither" has probability $0.12$
 >> $0.88 = 0.70 + 0.45 - P(L \cap S)$ || Fill in the addition rule. || M1
@@ -534,6 +535,7 @@ In a school, $70\%$ of students take a language, $45\%$ play a sport, and $12\%$
 ?? near(0.70+0.45-0.88,0.27)
 (b) [2] Find the probability that a student does exactly one of the two.
 ~plan Exactly one means each circle without the shared part.
+>> [[venn L S | 43% | 27% | 18% | 12%]] || Exactly one means the two outer parts, without the overlap.
 >> $(0.70 - 0.27) + (0.45 - 0.27)$ || Language only, plus sport only. || M1
 ~rule Addition principle | the two regions are separate
 >> $= 0.43 + 0.18 = 0.61$ || Add. || A1

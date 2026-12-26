@@ -81,6 +81,7 @@ The function $f$ is periodic with period $4$. Its values for $0 \le x \le 3$ are
 A wheel of radius $3$ m turns once every $12$ seconds, and $t$ is the time in seconds. A point on the rim starts at the lowest position, $0.5$ m above the ground.
 (a) [2] State the maximum height of the point and the period of the height.
 ~plan The wheel's diameter lifts the point from its lowest position.
+>> [[geo auto 220 230 | circ 0,3.5 3 | seg -4,0 4,0 | dash 0,0.5 0,6.5 | dot 0,3.5 0,0.5 0,6.5 3,3.5 -3,3.5 | tag 0,0.5 ne t = 0 | tag 0,6.5 n t = 6 | tag 3,3.5 e t = 3 | tag -3,3.5 w t = 9 | name 0.75,4.7 3 m]] || The wheel is $0.5$ m above the ground. Mark the point every quarter turn, which is $3$ seconds.
 >> Maximum $0.5 + 6 = 6.5$ m || Add the diameter. || A1
 >> Period $12$ s || One turn repeats the height. || A1
 ~rule Periodic function
@@ -210,6 +211,7 @@ Which angle is coterminal with $-\dfrac{\pi}{3}$?
 The point $P = (-4, -3)$ is on the terminal side of an angle $\theta$.
 (a) [2] Find the distance from the origin to $P$, and state $\cos\theta$ and $\sin\theta$.
 ~plan Use the distance, then divide each coordinate by it.
+>> [[geo auto 240 200 | arr -5.4,0 5.4,0 | arr 0,-5.4 0,5.4 | tag 5.4,0 e x | tag 0,5.4 n y | poly 0,0 -4,0 -4,-3 | rt -4,0 0,0 -4,-3 | dot -4,-3 | name -2,0.432 −4 | tag -4,-1.5 w −3 | name -1.449,-2.31 r]] || The distance $r$ is the hypotenuse. The coordinates keep their signs.
 >> $r = \sqrt{16 + 9} = 5$ || Apply the distance formula. || M1
 ~rule Distance formula
 >> $\cos\theta = -\dfrac45$ and $\sin\theta = -\dfrac35$ || Divide by $r$. || A1
@@ -255,6 +257,7 @@ A point moves on a circle of radius $6$ centred at the origin, starting at $(6, 
 The terminal side of $\theta$ lies on the line $y = -2x$ in quadrant II.
 (a) [2] Find a point on the side at distance $\sqrt5$ from the origin.
 ~plan In quadrant II, $x$ is negative and $y$ is positive.
+>> [[geo auto 240 200 | arr -2.7,0 2.7,0 | arr 0,-2.7 0,2.7 | tag 2.7,0 e x | tag 0,2.7 n y | poly 0,0 -1,0 -1,2 | rt -1,0 0,0 -1,2 | dot -1,2 | name -0.5,-0.432 x | tag -1,1 w −2x | name -0.089,1.1 √5]] || The point is on the line $y = -2x$, so its height is $-2x$.
 >> $x^2 + 4x^2 = 5$ || Use the distance. || M1
 ~rule Pythagorean theorem
 >> The point $(-1, 2)$ || Choose the negative $x$. || A1
@@ -275,6 +278,7 @@ The terminal side of $\theta$ lies on the line $y = -2x$ in quadrant II.
 An angle $\theta$ in quadrant I has $\cos\theta = a$ and $\sin\theta = b$.
 (a) [2] In terms of $a$ and $b$, give the coordinates on the unit circle for $\pi - \theta$ and $\pi + \theta$.
 ~plan Reflect the point and watch the signs.
+>> [[geo auto 260 260 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.643,0.766 | pt 0.643,0.766 ne (a, b) | dash 0.643,0.766 0.643,0 | seg 0,0 -0.643,0.766 | pt -0.643,0.766 nw π − θ | dash -0.643,0.766 -0.643,0 | seg 0,0 -0.643,-0.766 | pt -0.643,-0.766 sw π + θ | dash -0.643,-0.766 -0.643,0]] || The points are mirror images, so they have the same sizes and only the signs change.
 >> $\pi - \theta$: $(-a, b)$ || Reflect in the $y$-axis. || A1
 >> $\pi + \theta$: $(-a, -b)$ || Half turn about the origin. || A1
 ~rule Reference angle
@@ -428,6 +432,7 @@ What is $\tan\dfrac{4\pi}{3}$?
 It is given that $\sin\theta = -\dfrac35$ and $\dfrac{3\pi}{2} < \theta < 2\pi$.
 (a) [2] Find $\cos\theta$ and $\tan\theta$.
 ~plan Use the unit circle, with the sign for quadrant IV.
+>> [[geo auto 240 200 | arr -5.4,0 5.4,0 | arr 0,-5.4 0,5.4 | tag 5.4,0 e x | tag 0,5.4 n y | poly 0,0 4,0 4,-3 | rt 4,0 0,0 4,-3 | dot 4,-3 | name 2,0.432 ? | tag 4,-1.5 e −3 | name 1.449,-2.31 5]] || The angle is in quadrant IV, so the $x$-value is positive.
 >> $\cos\theta = \sqrt{1 - \tfrac{9}{25}} = \dfrac45$ || Choose the positive root in quadrant IV. || M1
 ~rule Pythagorean identity
 >> $\tan\theta = -\dfrac34$ || Divide sine by cosine. || A1
@@ -436,6 +441,7 @@ It is given that $\sin\theta = -\dfrac35$ and $\dfrac{3\pi}{2} < \theta < 2\pi$.
 ?? Rational(3,5)**2+Rational(4,5)**2==1
 (b) [2] Find $\sin(\theta + \pi)$ and $\cos(2\pi - \theta)$.
 ~plan Use symmetry of the circle.
+>> [[geo auto 260 260 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.8,-0.6 | pt 0.8,-0.6 se θ | dash 0.8,-0.6 0.8,0 | seg 0,0 -0.8,0.6 | pt -0.8,0.6 nw θ + π | dash -0.8,0.6 -0.8,0 | seg 0,0 0.8,0.6 | pt 0.8,0.6 ne 2π − θ | dash 0.8,0.6 0.8,0]] || Adding $\pi$ is a half turn. $2\pi - \theta$ is a reflection in the $x$-axis.
 >> $\sin(\theta + \pi) = \dfrac35$ || A half turn reverses both coordinates. || A1
 >> $\cos(2\pi - \theta) = \dfrac45$ || Reflection in the $x$-axis keeps $x$. || A1
 ~rule Reference angle
@@ -663,6 +669,7 @@ A sinusoidal function has a maximum at $x = 1$ and the next minimum at $x = 4$. 
 - $12$ :: That doubles twice. ::: Multiplied by four.
 - $5$ :: That adds the two inputs. ::: Summed instead of subtracting.
 ~plan Peak to trough is half a period.
+>> [[plot 0 9 -1.6 1.6 | noyt | fn cos(1.0472(x-1)) ; 0 9 | pt 1,1 n maximum | pt 4,-1 s minimum | arr 1,0.3 4,0.3 | arr 4,0.3 1,0.3 | tag 2.5,0.3 n half]] || From a maximum to the next minimum is half of a period.
 >> $2(4 - 1) = 6$ || Double the gap.
 ~rule Half period
 ~check The next maximum is then at $x = 7$.
@@ -967,6 +974,7 @@ A seat on a Ferris wheel is lowest at $t = 0$. Which function form is easiest to
 - $h(t) = a\cos(bt) + d$ :: It starts at its maximum. ::: Missed the reflection.
 - $h(t) = a\tan(bt) + d$ :: Tangent does not stay bounded. ::: Chose an unbounded function.
 ~plan Match the starting point of the motion.
+>> [[plot 0 7 -1.5 1.5 | pix 1 | fd cos(x) ; 0 6.28 | fn -cos(x) ; 0 6.28]] || The dashed curve is $\cos$, which starts high. The solid curve is $-\cos$, which starts low.
 >> $-\cos 0 = -1$, a minimum || Test the start value.
 ~rule Sinusoidal form
 ~check With $a > 0$ the start value is $d - a$.
@@ -998,6 +1006,7 @@ Daylight hours are modeled by $D(t) = 2.5\sin\left(\dfrac{2\pi}{365}(t - 80)\rig
 A Ferris wheel of radius $20$ m has its centre $22$ m above the ground. It turns once every $8$ minutes, and a rider starts at the bottom at $t = 0$.
 (a) [2] State the amplitude, midline and period of the rider's height $h(t)$.
 ~plan Read each value from the wheel.
+>> [[plot 0 17 0 48 | fn 22-20cos(0.7854x) ; 0 16 | ha 22 | pt 0,2 e (0, 2) | pt 4,42 n (4, 42) | pt 8,2 s | xl t (min) | yl h (m)]] || The rider starts at the bottom, $22 - 20 = 2$ m up, and reaches the top after half a turn.
 >> Amplitude $20$, midline $h = 22$ || Radius and centre height. || A1
 >> Period $8$ minutes || One turn. || A1
 ~rule Sinusoidal form
@@ -1387,6 +1396,7 @@ What is $\sin\left(\arctan\dfrac34\right)$?
 A camera on the ground is $40$ m from the launch pad of a model rocket. When the rocket is $h$ metres high, the camera tilts at an angle $\theta = \arctan\left(\dfrac{h}{40}\right)$.
 (a) [2] Find $\theta$ in degrees when $h = 40$ and $h = 120$.
 ~plan Put each height into the inverse tangent.
+>> [[geo auto 230 200 | poly 0,0 4,0 4,4 | rt 4,0 0,0 4,4 | side 4,0 0,0 40 m | side 4,4 4,0 h | ang 0,0 4,0 4,4 θ | tag 0,0 w camera | tag 4,4 n rocket]] || The height is opposite the tilt angle and the $40$ m is adjacent to it.
 >> $\arctan 1 = 45^\circ$ || Equal height and distance. || A1
 >> $\arctan 3 \approx 71.6^\circ$ || Calculator value. || A1
 ~rule Tangent ratio
@@ -1403,6 +1413,7 @@ A camera on the ground is $40$ m from the launch pad of a model rocket. When the
 ?? abs(N(40*sqrt(3))-69.3)<0.05
 (c) [3] As $h$ increases without bound, what does $\theta$ approach? Explain why it never reaches it.
 ~plan Think about the range of arctangent.
+>> [[plot 0 420 0 105 | fn atan(x/40)*57.2958 ; 0 420 | dash 0,90 | xl h (m) | yl θ (degrees)]] || The curve gets closer to the dashed line but stays below it.
 >> $\theta \to 90^\circ$ || The right end of the range. || M1
 >> The tangent of $90^\circ$ is undefined, so no finite height gives it || State the reason. || R1
 >> For example $\arctan 1000 \approx 89.94^\circ$ || Give a sample value. || A1
@@ -1798,6 +1809,7 @@ Which is equivalent to $\dfrac{\sin 2x}{2\cos x}$ where $\cos x \ne 0$?
 Angles $a$ and $b$ are in quadrant I with $\sin a = \dfrac{4}{5}$ and $\cos b = \dfrac{5}{13}$.
 (a) [2] Find $\cos a$ and $\sin b$.
 ~plan Use the unit circle for the missing values.
+>> [[geo auto 360 170 | poly 0,0 3,0 3,4 | rt 3,0 0,0 3,4 | side 3,0 0,0 3 | side 3,4 3,0 4 | side 0,0 3,4 5 | ang 0,0 3,0 3,4 a | poly 6,0 7.9,0 7.9,4.56 | rt 7.9,0 6,0 7.9,4.56 | side 7.9,0 6,0 5 | side 7.9,4.56 7.9,0 12 | side 6,0 7.9,4.56 13 | ang 6,0 7.9,0 7.9,4.56 b]] || Draw a right triangle for each angle and find its third side. Not to the same scale.
 >> $\cos a = \dfrac35$ || The squares add to one. || A1
 >> $\sin b = \dfrac{12}{13}$ || Same method. || A1
 ~rule Pythagorean identity
@@ -1879,6 +1891,7 @@ To convert $(-1, \sqrt3)$ to polar form with $r > 0$, which angle should you use
 - $\dfrac\pi3$ :: That is in quadrant I. ::: Ignored the sign of $x$.
 - $\dfrac{5\pi}{3}$ :: That points down to the right. ::: Chose the opposite quadrant.
 ~plan Calculate the reference angle, then place the quadrant.
+>> [[geo auto 240 200 | arr -2.338,0 2.338,0 | arr 0,-2.338 0,2.338 | tag 2.338,0 e x | tag 0,2.338 n y | poly 0,0 -1,0 -1,1.732 | rt -1,0 0,0 -1,1.732 | dot -1,1.732 | name -0.5,-0.374 −1 | tag -1,0.866 w √3 | name -0.156,0.971 2]] || The point is in quadrant II.
 >> $\tan\theta = -\sqrt3$ with $x < 0$, $y > 0$, so $\theta = \dfrac{2\pi}{3}$ || Choose the angle in quadrant II.
 ~rule Polar conversion
 ~check Its cosine is negative and sine positive.

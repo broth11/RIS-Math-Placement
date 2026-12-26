@@ -615,6 +615,10 @@ window.UNITS.a6={
        "p": "The return direction is opposite, half a turn away."
       },
       {
+       "f": "[[geo auto 260 200 | north 0,0 1.6 | north 2.819,1.026 1.6 | arr 0,0 2.819,1.026 | bear 0,0 70 070° | bear 2.819,1.026 250 ?]]",
+       "c": "The two north lines are parallel. Turning to face back is a half turn."
+      },
+      {
        "w": "$070 + 180 = 250$",
        "r": "Add half a turn.",
        "rules": [
@@ -1241,6 +1245,10 @@ window.UNITS.a6={
        "p": "Use the reference angle, then decide the sign."
       },
       {
+       "f": "[[geo auto 260 260 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.866,-0.5 | pt -0.866,-0.5 sw 210° | dash -0.866,-0.5 -0.866,0]]",
+       "c": "The point is $30^\\circ$ past the negative $x$-axis, and its height is negative."
+      },
+      {
        "w": "$210 - 180 = 30^\\circ$",
        "r": "Reference angle.",
        "rules": [
@@ -1285,6 +1293,10 @@ window.UNITS.a6={
        "sol": [
         {
          "p": "Use the reference angle and the quadrant."
+        },
+        {
+         "f": "[[geo auto 260 260 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.707,0.707 | pt -0.707,0.707 nw 135° | dash -0.707,0.707 -0.707,0]]",
+         "c": "The point is $45^\\circ$ from the negative $x$-axis. Its height is positive and its $x$-value is negative."
         },
         {
          "w": "Reference angle $45^\\circ$, in quadrant II",
@@ -1968,6 +1980,10 @@ window.UNITS.a6={
          "y": "On a circle of radius $1$ the ratios of the triangle are its sides."
         },
         {
+         "f": "[[geo auto 260 260 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.5,0.866 | pt 0.5,0.866 ne π/3 | dash 0.5,0.866 0.5,0]]",
+         "c": "Two full turns end at the same point."
+        },
+        {
          "w": "$\\sin\\dfrac{\\pi}{3} = \\dfrac{\\sqrt3}{2}$",
          "r": "Exact value.",
          "m": "A1"
@@ -1990,6 +2006,10 @@ window.UNITS.a6={
          "w": "$\\dfrac{23\\pi}{6} - 2\\pi = \\dfrac{11\\pi}{6}$",
          "r": "Remove one turn.",
          "m": "M1A1"
+        },
+        {
+         "f": "[[geo auto 260 260 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.866,-0.5 | pt 0.866,-0.5 se 11π/6 | dash 0.866,-0.5 0.866,0]]",
+         "c": "The point is $\\frac{\\pi}{6}$ below the positive $x$-axis, so its $x$-value is positive."
         },
         {
          "w": "$\\cos\\dfrac{11\\pi}{6} = \\dfrac{\\sqrt3}{2}$",
@@ -4240,6 +4260,10 @@ window.UNITS.a6={
        "p": "Compare each function at time zero."
       },
       {
+       "f": "[[plot 0 7 -1.5 5 | pix 1 | noyt | fn 2-1.5cos(x) ; 0 6.28 | dash 0,2 | dots 0,0.5 | tag 3.5,2 s d | xl t | yl h]]",
+       "c": "The height starts at its lowest value, then rises."
+      },
+      {
        "w": "$-a\\cos 0 + d = d - a$",
        "r": "The lowest point.",
        "rules": [
@@ -4844,6 +4868,10 @@ window.UNITS.a6={
        "sol": [
         {
          "p": "Find the missing ratios from the right triangles."
+        },
+        {
+         "f": "[[geo auto 360 170 | poly 0,0 4,0 4,3 | rt 4,0 0,0 4,3 | side 4,0 0,0 4 | side 4,3 4,0 3 | side 0,0 4,3 5 | ang 0,0 4,0 4,3 A | poly 7,0 9.5,0 9.5,6 | rt 9.5,0 7,0 9.5,6 | side 9.5,0 7,0 5 | side 9.5,6 9.5,0 12 | side 7,0 9.5,6 13 | ang 7,0 9.5,0 9.5,6 B]]",
+         "c": "Draw a right triangle for each angle and find its third side."
         },
         {
          "w": "$\\cos A = \\dfrac45$, $\\sin B = \\dfrac{12}{13}$",
@@ -5759,6 +5787,10 @@ window.UNITS.a6={
        "p": "Count the turns made by the angle inside."
       },
       {
+       "f": "[[plot 0 6.6 -1.4 1.4 | pix 2 | fn sin(2x) ; 0 6.28 | dash 0,0.5 | dots 0.2618,0.5 1.309,0.5 3.403,0.5 4.451,0.5]]",
+       "c": "The graph makes two full waves, and the line $y = \\frac12$ cuts each wave twice."
+      },
+      {
        "w": "$0 \\leq 2x < 4\\pi$, two solutions per turn",
        "r": "Double the interval.",
        "rules": [
@@ -5850,6 +5882,10 @@ window.UNITS.a6={
          "m": "M1"
         },
         {
+         "f": "[[geo auto 260 260 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.866,0.5 | pt -0.866,0.5 nw  | dash -0.866,0.5 -0.866,0 | seg 0,0 -0.866,-0.5 | pt -0.866,-0.5 sw  | dash -0.866,-0.5 -0.866,0]]",
+         "c": "Cosine is the $x$-value. It is negative on the left side of the circle."
+        },
+        {
          "w": "Reference angle $\\dfrac{\\pi}{6}$, quadrants II and III",
          "r": "Cosine negative.",
          "m": "A1",
@@ -5893,6 +5929,10 @@ window.UNITS.a6={
           ]
          ],
          "y": "Cosine has the sign of $x$, sine has the sign of $y$, and tangent has the sign of $\\dfrac yx$."
+        },
+        {
+         "f": "[[geo auto 260 260 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.707,0.707 | pt -0.707,0.707 nw 3π/4 | dash -0.707,0.707 -0.707,0 | seg 0,0 0.707,-0.707 | pt 0.707,-0.707 se 7π/4 | dash 0.707,-0.707 0.707,0]]",
+         "c": "The slope of the radius is $-1$ in quadrants II and IV."
         },
         {
          "w": "$x = \\dfrac{3\\pi}{4}$ and $\\dfrac{7\\pi}{4}$",
@@ -6141,6 +6181,10 @@ window.UNITS.a6={
    "sol": [
     {
      "p": "Go half a turn from the given bearing."
+    },
+    {
+     "f": "[[geo auto 260 200 | north 0,0 1.6 | north -2.898,0.776 1.6 | arr 0,0 -2.898,0.776 | bear 0,0 285 | tag 0.5,0.4 e 285° | bear -2.898,0.776 105 ?]]",
+     "c": "The two north lines are parallel. Turning to face back is a half turn."
     },
     {
      "w": "$285 - 180 = 105$",
@@ -6971,6 +7015,10 @@ window.UNITS.a6={
        "p": "Use the circle equation, then the signs."
       },
       {
+       "f": "[[geo auto 240 200 | arr -3.019,0 3.019,0 | arr 0,-3.019 0,3.019 | tag 3.019,0 e x | tag 0,3.019 n y | poly 0,0 -2,0 -2,-2.236 | rt -2,0 0,0 -2,-2.236 | dot -2,-2.236 | name -1,0.241 −2 | tag -2,-1.118 w ? | name -0.617,-1.51 3]]",
+       "c": "In quadrant III both coordinates are negative. The hypotenuse is always positive."
+      },
+      {
        "w": "$\\sin^2\\theta = 1 - \\dfrac49 = \\dfrac59$",
        "r": "Make $\\sin^2\\theta$ the subject.",
        "m": "M1",
@@ -7484,6 +7532,10 @@ window.UNITS.a6={
        "p": "Use the two heights, and half a period between high and low."
       },
       {
+       "f": "[[plot 0 16 0 6.5 | fn 2.1cos(0.50265(x-3))+3.3 ; 0 15.5 | ha 3.3 | pt 3,5.4 n (3, 5.4) | pt 9.25,1.2 s (9.25, 1.2) | tag 14.5,3.3 s d | xl t (hours) | yl depth (m)]]",
+       "c": "High water to low water is half a period. The dashed line is halfway between them."
+      },
+      {
        "w": "$a = 2.1$, $d = 3.3$",
        "r": "Half the difference and the average.",
        "m": "A1",
@@ -7527,6 +7579,10 @@ window.UNITS.a6={
      "sol": [
       {
        "p": "Solve the model for the cosine, then the time."
+      },
+      {
+       "f": "[[plot 0 16 0 6.5 | fn 2.1cos(0.50265(x-3))+3.3 ; 0 15.5 | dash 0,2.5 | pt 6.90,2.5 ne | xl t (hours) | yl depth (m)]]",
+       "c": "Look for the first crossing after high water."
       },
       {
        "w": "$\\cos(b(t - 3)) = \\dfrac{2.5 - 3.3}{2.1}$",
@@ -7579,6 +7635,10 @@ window.UNITS.a6={
      "sol": [
       {
        "p": "Find the cosine first, with its sign."
+      },
+      {
+       "f": "[[geo auto 240 200 | arr -16.2,0 16.2,0 | arr 0,-16.2 0,16.2 | tag 16.2,0 e x | tag 0,16.2 n y | poly 0,0 -12,0 -12,5 | rt -12,0 0,0 -12,5 | dot -12,5 | name -6,-2.592 −12 | tag -12,2.5 w 5 | name -4.941,4.257 13]]",
+       "c": "An obtuse angle is in quadrant II, so the $x$-value is negative."
       },
       {
        "w": "$\\cos A = -\\dfrac{12}{13}$",
@@ -7676,6 +7736,10 @@ window.UNITS.a6={
        "p": "Draw a right triangle for the inner angle."
       },
       {
+       "f": "[[geo auto 200 160 | poly 0,0 15,0 15,8 | rt 15,0 0,0 15,8 | side 15,0 0,0 15 | side 15,8 15,0 8 | side 0,0 15,8 ? | ang 0,0 15,0 15,8 θ]]",
+       "c": "The arctan is an angle $\\theta$ with opposite $8$ and adjacent $15$."
+      },
+      {
        "w": "Opposite $8$, adjacent $15$, hypotenuse $17$",
        "r": "Use the ratio.",
        "m": "M1",
@@ -7714,6 +7778,10 @@ window.UNITS.a6={
      "sol": [
       {
        "p": "Name the inner angle and use the double angle."
+      },
+      {
+       "f": "[[geo auto 200 160 | poly 0,0 2.828,0 2.828,1 | rt 2.828,0 0,0 2.828,1 | side 2.828,0 0,0 √8 | side 2.828,1 2.828,0 1 | side 0,0 2.828,1 3 | ang 0,0 2.828,0 2.828,1 θ]]",
+       "c": "The arcsin is an angle $\\theta$ with opposite $1$ and hypotenuse $3$. The third side is $\\sqrt{9 - 1} = 2\\sqrt2$."
       },
       {
        "w": "$\\sin\\theta = \\dfrac13$, $\\cos\\theta = \\dfrac{2\\sqrt2}{3}$",
@@ -8149,6 +8217,10 @@ window.UNITS.a6={
        "p": "A cosine starts at its highest value."
       },
       {
+       "f": "[[geo auto 220 260 | circ 0,30 20 | bold 0,30 0,50 | seg 0,30 0,0 | seg -22,0 22,0 | dot 0,30 | tag 0,50 n start | name 0,-7 h = 30 + 20 cos(b t) | side 0,30 0,50 20 m | side 0,0 0,30 30 m]]",
+       "c": "The tip starts at the top, $20$ m above the hub, so use a positive cosine."
+      },
+      {
        "w": "$h = 30 + 20\\cos bt$",
        "r": "Midline and amplitude.",
        "m": "A1",
@@ -8163,7 +8235,7 @@ window.UNITS.a6={
       },
       {
        "w": "$b = \\dfrac{2\\pi}{6} = \\dfrac{\\pi}{3}$",
-       "r": "One turn in $6$ s.",
+       "r": "Let $b$ set the period of $6$ seconds. One turn in $6$ s.",
        "m": "A1",
        "rules": [
         [
@@ -8192,6 +8264,10 @@ window.UNITS.a6={
      "sol": [
       {
        "p": "Solve the inequality over one period."
+      },
+      {
+       "f": "[[plot 0 7 0 56 | fn 30+20cos(3.14159x/3) ; 0 6 | dash 0,40 | dots 1,40 5,40 | xl t (s) | yl h (m)]]",
+       "c": "The tip is above the dashed line at the start and at the end of each turn."
       },
       {
        "w": "$\\cos\\dfrac{\\pi t}{3} \\geq \\dfrac12$",
@@ -9871,6 +9947,10 @@ window.UNITS.a6={
      "sol": [
       {
        "p": "Build a right triangle from the tangent."
+      },
+      {
+       "f": "[[geo auto 200 160 | poly 0,0 3,0 3,1 | rt 3,0 0,0 3,1 | side 3,0 0,0 3 | side 3,1 3,0 1 | side 0,0 3,1 √10 | ang 0,0 3,0 3,1 x]]",
+       "c": "Opposite $1$ and adjacent $3$ give the hypotenuse $\\sqrt{1 + 9}$."
       },
       {
        "w": "$\\sin x = \\dfrac{1}{\\sqrt{10}}$, $\\cos x = \\dfrac{3}{\\sqrt{10}}$",

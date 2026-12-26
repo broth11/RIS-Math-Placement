@@ -47,6 +47,7 @@ Water flows at a constant rate into a vase that is narrow at the bottom and gets
 - Increasing and linear :: The width changes, so the speed of rise changes. ::: Used the constant flow of water as if it were a constant rise in height.
 - Decreasing and concave up :: The water is being added. ::: Read "wider" as something getting smaller.
 ~plan The same volume of water arrives each second. Ask how much height that volume makes when the vase is wider.
+>> [[geo auto 340 170 | poly 0,0 1.2,0 2.6,4 -1.4,4 | dash -0.35,1 1.55,1 | dash -0.7,2 1.9,2 | dash -1.05,3 2.25,3 | arr 5,0 9.6,0 | arr 5,0 5,4.4 | bold 5,0 5.35,1 | bold 5.35,1 6,2 | bold 6,2 7.2,3 | bold 7.2,3 9,4 | tag 9.6,0 s t | tag 5,4.4 w h]] || Each dashed level is the same height above the last, but it takes more water, so it takes longer.
 >> A wider part needs more water for each centimeter of height. || Compare the bottom of the vase with the top.
 >> So the height increases, more and more slowly. || Turn that into a statement about the rate of change of $h$.
 ~rule Concavity
@@ -2420,6 +2421,7 @@ Equal squares of side $x$ cm are cut from the corners of a square card of side $
 A pool holds $200$ liters. A hose adds $15$ liters per minute for $20$ minutes, then is turned off for $10$ minutes, and then the pool is drained at $25$ liters per minute until it is empty. Let $V(t)$ be the volume in liters after $t$ minutes.
 (a) [3] Write a piecewise model for $V(t)$.
 ~plan One rule for each stage, each starting from where the last one ended.
+>> [[plot 0 55 0 560 | seg 0,200 20,500 cc | seg 20,500 30,500 | seg 30,500 50,0 cc | pt 0,200 e 200 | xl t (min) | yl V (L)]] || Three stages, so three pieces: filling, waiting and draining.
 >> $V = 200 + 15t$ for $0 \le t \le 20$, ending at $500$ || Fill at a steady rate. || A1
 ~rule Piecewise function
 >> $V = 500$ for $20 < t \le 30$ || The volume does not change. || A1

@@ -262,6 +262,7 @@ Let $f(x) = 6\sin(10\pi x) - 1$.
 The function $y = a\sin(b(x - c)) + d$ with $a, b > 0$ has midline $y = 4$, amplitude $2$, period $3\pi$ and first rising midline crossing at $x = \dfrac\pi2$.
 (a) [2] Write the equation.
 ~plan Each description gives one constant.
+>> [[plot 0 12 0 7 | pix 2 | fn 2sin((2/3)*(x-1.5708))+4 ; 0 11.5 | ha 4 | pt 1.5708,4 se start | arr 1.5708,1 10.9956,1 | tag 6.3,1 n period 3π]] || The curve starts each wave where it rises through the midline.
 >> $b = \dfrac{2\pi}{3\pi} = \dfrac23$ || From the period. || A1
 >> $y = 2\sin\left(\dfrac23\left(x - \dfrac\pi2\right)\right) + 4$ || Put in the rest. || A1
 ~rule Sinusoidal form
@@ -270,6 +271,7 @@ The function $y = a\sin(b(x - c)) + d$ with $a, b > 0$ has midline $y = 4$, ampl
 ?? 2*sin(Rational(2,3)*(pi/2-pi/2))+4==4
 (b) [3] Find the first $x > 0$ where $y$ is largest.
 ~plan The inside must equal a quarter turn.
+>> [[plot 0 12 0 7 | pix 2 | fn 2sin((2/3)*(x-1.5708))+4 ; 0 11.5 | ha 4 | pt 1.5708,4 se start | pt 3.927,6 n largest]] || The first peak is a quarter of a wave after the start.
 >> $\dfrac23\left(x - \dfrac\pi2\right) = \dfrac\pi2$ || Set up. || M1
 >> $x - \dfrac\pi2 = \dfrac{3\pi}{4}$ || Multiply by $\tfrac32$. || A1
 >> $x = \dfrac{5\pi}{4}$ || Add the shift. || A1

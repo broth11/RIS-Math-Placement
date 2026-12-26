@@ -187,6 +187,7 @@ A test has $10$ questions: $6$ in Part A and $4$ in Part B. A student must answe
 A box has $12$ pens, and $4$ of them do not work. Three pens are taken at random, one after the other, without replacement.
 (a) [2] Find the probability that all three pens work.
 ~plan Follow one path of a tree. Each time a working pen is taken, both numbers go down by $1$.
+>> [[geo auto 230 90 | poly 0.0,0 1.0,0 1.0,1 0.0,1 | name 0.5,0.35 8/12 | poly 1.3,0 2.3,0 2.3,1 1.3,1 | name 1.8,0.35 7/11 | poly 2.6,0 3.6,0 3.6,1 2.6,1 | name 3.1,0.35 6/10]] || One box for each pen. After each working pen is taken, there is one fewer working pen and one fewer pen.
 >> $\dfrac{8}{12} \times \dfrac{7}{11} \times \dfrac{6}{10}$ || Multiply along the path: works, works, works. || M1
 ~rule Tree diagram paths | three stages
 >> $= \dfrac{14}{55} = 0.255$ || Cancel the common factors. || A1
@@ -195,6 +196,7 @@ A box has $12$ pens, and $4$ of them do not work. Three pens are taken at random
 ?? R(8,12)*R(7,11)*R(6,10)==R(14,55)
 (b) [3] Find the probability that exactly one pen does not work.
 ~plan The bad pen can be first, second or third. The three paths have the same factors in a different order.
+>> [[geo auto 190 170 | part 0.0,2.6 1.0,2.6 1.0,3.6 0.0,3.6 | name 0.5,2.95 N | poly 1.3,2.6 2.3,2.6 2.3,3.6 1.3,3.6 | name 1.8,2.95 W | poly 2.6,2.6 3.6,2.6 3.6,3.6 2.6,3.6 | name 3.1,2.95 W | poly 0.0,1.3 1.0,1.3 1.0,2.3 0.0,2.3 | name 0.5,1.65 W | part 1.3,1.3 2.3,1.3 2.3,2.3 1.3,2.3 | name 1.8,1.65 N | poly 2.6,1.3 3.6,1.3 3.6,2.3 2.6,2.3 | name 3.1,1.65 W | poly 0.0,0 1.0,0 1.0,1 0.0,1 | name 0.5,0.35 W | poly 1.3,0 2.3,0 2.3,1 1.3,1 | name 1.8,0.35 W | part 2.6,0 3.6,0 3.6,1 2.6,1 | name 3.1,0.35 N]] || W works and N does not. The pen that does not work can come first, second or third, which gives three orders.
 >> $\dfrac{4}{12} \times \dfrac{8}{11} \times \dfrac{7}{10} = \dfrac{28}{165}$ || Find one path: the first pen does not work. || M1
 ~rule Tree diagram paths | $4$ bad pens, then $8$ and $7$ working ones
 >> $3 \times \dfrac{28}{165}$ || Multiply by the three positions of the bad pen. || M1
@@ -208,6 +210,7 @@ A box has $12$ pens, and $4$ of them do not work. Three pens are taken at random
 $P(A \cap B) = 0.18$, $P(A \mid B) = 0.3$ and $P(B \mid A) = 0.4$.
 (a) [2] Find $P(A)$ and $P(B)$.
 ~plan Each conditional probability has the same top, $0.18$. The bottom is the event after the bar.
+>> [[venn A B | ? | 0.18 | ? | ?]] || $P(A \mid B)$ compares the overlap with the whole of circle $B$. $P(B \mid A)$ compares it with circle $A$.
 >> $0.3 = \dfrac{0.18}{P(B)}$, so $P(B) = 0.6$ || Use $P(A \mid B)$. || A1
 ~rule Conditional probability | condition $B$
 >> $0.4 = \dfrac{0.18}{P(A)}$, so $P(A) = 0.45$ || Use $P(B \mid A)$. || A1
@@ -217,11 +220,11 @@ $P(A \cap B) = 0.18$, $P(A \mid B) = 0.3$ and $P(B \mid A) = 0.4$.
 ?? R(18,100)/R(3,10)==R(6,10) and R(18,100)/R(4,10)==R(45,100)
 (b) [2] Find the probability that neither $A$ nor $B$ happens.
 ~plan Find the probability of at least one of them. The rest is the outside of the Venn diagram.
+>> [[venn A B | 0.27 | 0.18 | 0.42 | ?]] || Neither is the part outside both circles.
 >> $P(A \cup B) = 0.45 + 0.6 - 0.18 = 0.87$ || Add the two and take away the overlap. || M1
 ~rule Addition rule | $P(A) = 0.45$, $P(B) = 0.6$
 >> $1 - 0.87 = 0.13$ || Subtract from $1$. || A1
 ~rule Complement rule | $P(A \cup B) = 0.87$
->> [[venn A B | 0.27 | 0.18 | 0.42 | 0.13]]
 ~check The four parts are $0.27$, $0.18$, $0.42$ and $0.13$, with the sum $1$.
 = $0.13$
 ?? R(27+18+42+13,100)==1
@@ -230,6 +233,7 @@ $P(A \cap B) = 0.18$, $P(A \mid B) = 0.3$ and $P(B \mid A) = 0.4$.
 Amy and Ben try to solve a problem independently. Amy solves it with probability $0.6$. The probability that neither solves it is $0.1$.
 (a) [2] Find the probability that Ben solves it.
 ~plan "Neither" is a product, because the two are independent. One of its factors is known.
+>> [[tree Amy 0.6 > Ben ?, not ? | not 0.4 > Ben ?, not ?]] || Neither solves it along the bottom path, so that path multiplies to $0.1$.
 >> $0.4 \times P(\text{Ben fails}) = 0.1$ || Amy fails with probability $1 - 0.6 = 0.4$. || M1
 ~rule Independent events | Amy fails and Ben fails
 >> $P(\text{Ben fails}) = 0.25$, so Ben solves it with probability $0.75$ || Divide by $0.4$, then subtract from $1$. || A1
@@ -239,11 +243,11 @@ Amy and Ben try to solve a problem independently. Amy solves it with probability
 ?? 1-R(1,10)/R(4,10)==R(3,4)
 (b) [3] Exactly one of them solves it. Find the probability that it was Ben.
 ~plan This is a conditional probability. Find the chance of "exactly one" first, then Ben's part of it.
+>> [[tree Amy 0.6 > Ben 0.75, not 0.25 | not 0.4 > Ben 0.75, not 0.25]] || Exactly one happens on the two middle paths.
 >> $0.6 \times 0.25 + 0.4 \times 0.75 = 0.15 + 0.3 = 0.45$ || Add "only Amy" and "only Ben". || M1A1
 ~rule Tree diagram paths | two paths with one success
 >> $\dfrac{0.3}{0.45} = \dfrac23 = 0.667$ || Put "only Ben" over "exactly one". || A1
 ~rule Conditional probability | $P(\text{exactly one}) = 0.45$
->> [[tree Amy 0.6 > Ben 0.75, not 0.25 | not 0.4 > Ben 0.75, not 0.25]]
 ~check "Only Ben" ($0.3$) is twice as likely as "only Amy" ($0.15$), so two parts out of three is right.
 = $\dfrac23 \; (0.667)$
 ?? R(30,100)/(R(15,100)+R(30,100))==R(2,3)

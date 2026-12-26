@@ -5314,6 +5314,10 @@ window.UNITS.z0={
          "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
         },
         {
+         "f": "[[plot -1 8 -7 13 | fn x^2-6x+4 ; 1 7 | pt 3,-5 s (3, -5) | dots 1,-1 | open 7,11 | step 1 2]]",
+         "c": "The graph on its domain. The lowest point is inside, and the right end is open."
+        },
+        {
          "w": "$f(1) = -1$ and $f(x)$ approaches $11$ as $x$ approaches $7$",
          "r": "Evaluate at both ends.",
          "m": "A1"
@@ -5322,10 +5326,6 @@ window.UNITS.z0={
          "w": "$[-5, 11)$",
          "r": "Include the minimum and exclude $11$.",
          "m": "A1"
-        },
-        {
-         "f": "[[plot -1 8 -7 13 | fn x^2-6x+4 ; 1 7 | pt 3,-5 s (3, -5) | dots 1,-1 | open 7,11 | step 1 2]]",
-         "c": "The graph on its domain."
         },
         {
          "k": "$f(6) = 4$ lies inside the range."

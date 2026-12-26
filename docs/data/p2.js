@@ -1641,6 +1641,10 @@ window.UNITS.p2={
          "p": "Find what the power does at each end and then apply the sign."
         },
         {
+         "f": "[[plot -2 4 -12 2 | fn -5*0.25^x | pt 0,-5 e (0, −5)]]",
+         "c": "A decay curve, reflected in the $x$-axis by the negative coefficient."
+        },
+        {
          "w": "$\\displaystyle\\lim_{x \\to \\infty} h(x) = 0$",
          "r": "The power shrinks to $0$.",
          "m": "A1"

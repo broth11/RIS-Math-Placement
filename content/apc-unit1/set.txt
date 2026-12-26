@@ -54,6 +54,7 @@ A polynomial with real coefficients touches the $x$-axis at $x = -1$ and crosses
 - $4$ :: A crossing can have multiplicity $1$. ::: Gave the crossing zero multiplicity $2$.
 - $1$ :: There are two zeros. ::: Counted only one zero.
 ~plan Turn each description into the smallest multiplicity.
+>> [[plot -3 6 -20 12 | noyt | fn (x+1)^2(x-4) | pt -1,0 n −1 | pt 4,0 nw 4]] || The graph turns back at $-1$ and passes through at $4$.
 >> Multiplicities $2$ and $1$ || Even for touching, odd for crossing.
 ~rule Repeated factor
 >> $2 + 1 = 3$ || Add the multiplicities.
@@ -565,11 +566,11 @@ $p(x) = (x + 1)(x - 2)(x - 4)$.
 (b) [3] Solve $p(x) \le 0$.
 ~plan Three zeros split the line into four parts.
 >> Zeros: $-1$, $2$, $4$ || Read them from the factors. || A1
+>> [[plot -2 5 -8 12 | fn (x+1)(x-2)(x-4) | step 1 4]] || The sign changes at each zero, because each one is crossed.
 >> Signs: negative, positive, negative, positive || Test one value in each part. || M1
 ~rule Sign between zeros
 >> $(-\infty, -1] \cup [2, 4]$ || Keep the negative parts and the zeros. || A1
 ~rule Interval notation
->> [[plot -2 5 -8 12 | fn (x+1)(x-2)(x-4) | step 1 4]] || The graph lies on or below the axis there.
 ~check Reading two points back, $p(3) = -4$ and $p(0) = 8$.
 = $(-\infty, -1] \cup [2, 4]$
 ?? (4)*(1)*(-1)<0 and 1*(-2)*(-4)==8

@@ -1504,6 +1504,10 @@ window.UNITS.r5={
          "p": "An $x$-intercept has a partner on the other side of the axis of symmetry, the same distance away."
         },
         {
+         "f": "[[plot -1 10 -11 9 | fn (x-1)(x-7) | va 4 | pt 4,-9 se (4, −9) | pt 1,0 ne (1, 0) | pt 7,0 nw ?]]",
+         "c": "The two x-intercepts are the same distance from the axis, x = 4."
+        },
+        {
          "w": "$4 - 1 = 3$",
          "r": "Measure from the known intercept to the axis $x = 4$.",
          "m": "M1"
@@ -1520,10 +1524,6 @@ window.UNITS.r5={
           ]
          ],
          "y": "A parabola folds onto itself along its axis, so each point has a partner straight across."
-        },
-        {
-         "f": "[[plot -1 10 -11 9 | fn (x-1)(x-7) | va 4 | pt 4,-9 se (4, −9) | pt 1,0 ne (1, 0) | pt 7,0 nw (7, 0)]]",
-         "c": "The two x-intercepts are the same distance from the axis, x = 4."
         },
         {
          "k": "The average of $1$ and $7$ is $4$, the $x$-coordinate of the vertex."
@@ -1551,6 +1551,10 @@ window.UNITS.r5={
           ]
          ],
          "y": "A parabola turns only once, and it turns at its vertex."
+        },
+        {
+         "f": "[[plot -1 10 -12 6 | fn (x-1)(x-7) | dash 0,-5 | dash 0,-9 | dash 0,-11 | tag 9.5,-5 n k = −5 | tag 9.5,-9 n k = −9 | tag 9.5,-11 n k = −11]]",
+         "c": "Slide a horizontal line up and down, and count how often it meets the graph."
         },
         {
          "w": "Two: $k > -9$. One: $k = -9$.",
@@ -1590,6 +1594,10 @@ window.UNITS.r5={
          "y": "A parabola folds onto itself along its axis, so each point has a partner straight across."
         },
         {
+         "f": "[[plot -1 10 -11 9 | fn (x-1)(x-7) | ha 7 | pt 0,7 ne (0, 7) | pt 8,7 nw (8, 7) | pt 1,0 ne (1, 0) | pt 7,0 nw (7, 0)]]",
+         "c": ""
+        },
+        {
          "w": "The graph is on or below the $x$-axis between the intercepts",
          "r": "Note that the vertex, at $x = 4$, is below the axis.",
          "m": "M1"
@@ -1598,10 +1606,6 @@ window.UNITS.r5={
          "w": "$1 \\le x \\le 7$",
          "r": "Include the intercepts, because of $\\le$.",
          "m": "A1"
-        },
-        {
-         "f": "[[plot -1 10 -11 9 | fn (x-1)(x-7) | ha 7 | pt 0,7 ne (0, 7) | pt 8,7 nw (8, 7) | pt 1,0 ne (1, 0) | pt 7,0 nw (7, 0)]]",
-         "c": ""
         },
         {
          "k": "Test values: $x = 4$ gives $-9 \\le 0$, while $x = 0$ gives $7$, which is not allowed."
@@ -6422,6 +6426,10 @@ window.UNITS.r5={
      "p": "The graph meets the $x$-axis where the quadratic equals $0$, so count real solutions. Only the constant changes from option to option."
     },
     {
+     "f": "[[plot -6 3 -1 8 | fn x^2+4x+5 | pt -2,1 s (−2, 1)]]",
+     "c": "The lowest point is above the $x$-axis, so expect a negative discriminant."
+    },
+    {
      "w": "$b^2 - 4ac = 4^2 - 4(1)(5) = -4$",
      "r": "Substitute the coefficients of $x^2 + 4x + 5$.",
      "rules": [
@@ -6632,6 +6640,10 @@ window.UNITS.r5={
        "p": "There is no graph to read, but a parabola is symmetric, so the two zeros place everything else."
       },
       {
+       "f": "[[plot -5 7 -4 6 | grid | fn -0.5*(x+2)*(x-4) | pt 1,4.5 n height 4.5 | pt -2,0 nw −2 | pt 4,0 ne 4 | vd 1]]",
+       "c": "Mark the two crossings and the greatest height. The highest point is halfway between the crossings."
+      },
+      {
        "w": "$x = \\dfrac{-2 + 4}{2} = 1$",
        "r": "Find the line halfway between the zeros.",
        "m": "A1",
@@ -6663,10 +6675,6 @@ window.UNITS.r5={
        "m": "R1"
       },
       {
-       "f": "[[plot -5 7 -4 6 | grid | fn -0.5*(x+2)*(x-4) | pt 1,4.5 n (1, 4.5) | pt -2,0 nw −2 | pt 4,0 ne 4 | vd 1]]",
-       "c": ""
-      },
-      {
        "k": "Both zeros are $3$ units from the line $x = 1$."
       }
      ],
@@ -6692,6 +6700,10 @@ window.UNITS.r5={
         ]
        ],
        "y": "A parabola turns only once, and it turns at its vertex."
+      },
+      {
+       "f": "[[plot -5 7 -4 6 | grid | fn -0.5*(x+2)*(x-4) | dash 0,2 | tag 5.5,2 n y = k]]",
+       "c": "A line below the highest point meets the graph twice."
       },
       {
        "w": "$k < 4.5$",

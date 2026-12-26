@@ -2424,6 +2424,10 @@ window.UNITS.a3={
          "p": "Those who do something are everyone except the \"neither\" group. Then solve for the overlap."
         },
         {
+         "f": "[[venn L S | 70% − ? | ? | 45% − ? | 12%]]",
+         "c": "Fill in what is known. The overlap is in both circles, so it is counted twice in $70\\% + 45\\%$."
+        },
+        {
          "w": "$P(L \\cup S) = 1 - 0.12 = 0.88$",
          "r": "Let $L$ be language and $S$ be sport.",
          "m": "M1",
@@ -2471,6 +2475,10 @@ window.UNITS.a3={
        "sol": [
         {
          "p": "Exactly one means each circle without the shared part."
+        },
+        {
+         "f": "[[venn L S | 43% | 27% | 18% | 12%]]",
+         "c": "Exactly one means the two outer parts, without the overlap."
         },
         {
          "w": "$(0.70 - 0.27) + (0.45 - 0.27)$",
@@ -8413,6 +8421,10 @@ window.UNITS.a3={
        "p": "Find how many own at least one pet, then see how much the two totals overshoot."
       },
       {
+       "f": "[[venn C D | 48 − ? | ? | 39 − ? | 17]]",
+       "c": "Fill in what is known. The overlap is counted twice in $48 + 39$."
+      },
+      {
        "w": "$90 - 17 = 73$",
        "r": "Remove the people with no pet.",
        "m": "M1",
@@ -10833,6 +10845,10 @@ window.UNITS.a3={
        "p": "Follow one path of a tree. Each time a working pen is taken, both numbers go down by $1$."
       },
       {
+       "f": "[[geo auto 230 90 | poly 0.0,0 1.0,0 1.0,1 0.0,1 | name 0.5,0.35 8/12 | poly 1.3,0 2.3,0 2.3,1 1.3,1 | name 1.8,0.35 7/11 | poly 2.6,0 3.6,0 3.6,1 2.6,1 | name 3.1,0.35 6/10]]",
+       "c": "One box for each pen. After each working pen is taken, there is one fewer working pen and one fewer pen."
+      },
+      {
        "w": "$\\dfrac{8}{12} \\times \\dfrac{7}{11} \\times \\dfrac{6}{10}$",
        "r": "Multiply along the path: works, works, works.",
        "m": "M1",
@@ -10863,6 +10879,10 @@ window.UNITS.a3={
      "sol": [
       {
        "p": "The bad pen can be first, second or third. The three paths have the same factors in a different order."
+      },
+      {
+       "f": "[[geo auto 190 170 | part 0.0,2.6 1.0,2.6 1.0,3.6 0.0,3.6 | name 0.5,2.95 N | poly 1.3,2.6 2.3,2.6 2.3,3.6 1.3,3.6 | name 1.8,2.95 W | poly 2.6,2.6 3.6,2.6 3.6,3.6 2.6,3.6 | name 3.1,2.95 W | poly 0.0,1.3 1.0,1.3 1.0,2.3 0.0,2.3 | name 0.5,1.65 W | part 1.3,1.3 2.3,1.3 2.3,2.3 1.3,2.3 | name 1.8,1.65 N | poly 2.6,1.3 3.6,1.3 3.6,2.3 2.6,2.3 | name 3.1,1.65 W | poly 0.0,0 1.0,0 1.0,1 0.0,1 | name 0.5,0.35 W | poly 1.3,0 2.3,0 2.3,1 1.3,1 | name 1.8,0.35 W | part 2.6,0 3.6,0 3.6,1 2.6,1 | name 3.1,0.35 N]]",
+       "c": "W works and N does not. The pen that does not work can come first, second or third, which gives three orders."
       },
       {
        "w": "$\\dfrac{4}{12} \\times \\dfrac{8}{11} \\times \\dfrac{7}{10} = \\dfrac{28}{165}$",
@@ -10925,6 +10945,10 @@ window.UNITS.a3={
        "p": "Each conditional probability has the same top, $0.18$. The bottom is the event after the bar."
       },
       {
+       "f": "[[venn A B | ? | 0.18 | ? | ?]]",
+       "c": "$P(A \\mid B)$ compares the overlap with the whole of circle $B$. $P(B \\mid A)$ compares it with circle $A$."
+      },
+      {
        "w": "$0.3 = \\dfrac{0.18}{P(B)}$, so $P(B) = 0.6$",
        "r": "Use $P(A \\mid B)$.",
        "m": "A1",
@@ -10965,6 +10989,10 @@ window.UNITS.a3={
        "p": "Find the probability of at least one of them. The rest is the outside of the Venn diagram."
       },
       {
+       "f": "[[venn A B | 0.27 | 0.18 | 0.42 | ?]]",
+       "c": "Neither is the part outside both circles."
+      },
+      {
        "w": "$P(A \\cup B) = 0.45 + 0.6 - 0.18 = 0.87$",
        "r": "Add the two and take away the overlap.",
        "m": "M1",
@@ -10989,10 +11017,6 @@ window.UNITS.a3={
         ]
        ],
        "y": "$A$ either happens or it does not, so the two chances add to $1$."
-      },
-      {
-       "f": "[[venn A B | 0.27 | 0.18 | 0.42 | 0.13]]",
-       "c": ""
       },
       {
        "k": "The four parts are $0.27$, $0.18$, $0.42$ and $0.13$, with the sum $1$."
@@ -11022,6 +11046,10 @@ window.UNITS.a3={
      "sol": [
       {
        "p": "\"Neither\" is a product, because the two are independent. One of its factors is known."
+      },
+      {
+       "f": "[[tree Amy 0.6 > Ben ?, not ? | not 0.4 > Ben ?, not ?]]",
+       "c": "Neither solves it along the bottom path, so that path multiplies to $0.1$."
       },
       {
        "w": "$0.4 \\times P(\\text{Ben fails}) = 0.1$",
@@ -11064,6 +11092,10 @@ window.UNITS.a3={
        "p": "This is a conditional probability. Find the chance of \"exactly one\" first, then Ben's part of it."
       },
       {
+       "f": "[[tree Amy 0.6 > Ben 0.75, not 0.25 | not 0.4 > Ben 0.75, not 0.25]]",
+       "c": "Exactly one happens on the two middle paths."
+      },
+      {
        "w": "$0.6 \\times 0.25 + 0.4 \\times 0.75 = 0.15 + 0.3 = 0.45$",
        "r": "Add \"only Amy\" and \"only Ben\".",
        "m": "M1A1",
@@ -11088,10 +11120,6 @@ window.UNITS.a3={
         ]
        ],
        "y": "Knowing that $B$ happened leaves only the outcomes in $B$. Count how many of those are also in $A$."
-      },
-      {
-       "f": "[[tree Amy 0.6 > Ben 0.75, not 0.25 | not 0.4 > Ben 0.75, not 0.25]]",
-       "c": ""
       },
       {
        "k": "\"Only Ben\" ($0.3$) is twice as likely as \"only Amy\" ($0.15$), so two parts out of three is right."

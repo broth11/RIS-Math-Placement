@@ -62,11 +62,11 @@ The parabola $y = ax^2 + bx + c$ has its vertex at $(4, -2)$ and passes through 
 - It is negative :: How many times does the graph cross the $x$-axis? ::: Used the sign of the vertex height. The discriminant counts the crossings.
 - It cannot be known without the equation :: Sketch the two points. ::: The picture is enough to count the crossings.
 ~plan The discriminant tells how many times the graph meets the $x$-axis. A quick sketch can show the same thing.
+>> [[plot -2 10 -4 8 | noyt | fn 0.5(x-4)^2-2 | pt 4,-2 s (4, −2) | pt 0,6 ne (0, 6)]]
 >> The point $(0, 6)$ is above the vertex $(4, -2)$, so the parabola opens upward || Compare the two heights.
 ~rule Which way a parabola opens | the vertex is the lowest point
 >> It crosses the $x$-axis twice, so $b^2 - 4ac > 0$ || It starts below the axis and rises on both sides.
 ~rule Discriminant test | two real solutions
->> [[plot -2 10 -4 8 | noyt | fn 0.5(x-4)^2-2 | pt 4,-2 s (4, −2) | pt 0,6 ne (0, 6)]]
 ~check The equation is $y = \tfrac12(x - 4)^2 - 2 = \tfrac12x^2 - 4x + 6$, and $16 - 12 = 4$.
 ?? expand(R(1,2)*(x-4)**2-2)==x**2/2-4*x+6 and 16-4*R(1,2)*6==4
 @@mcq 4,15 | Key idea
@@ -269,13 +269,13 @@ The graph of $g(x) = a(x + 3)^2 + 4$ passes through $(-1, 2)$.
 %% sketch
 () [4] For $0 \le x \le 3$, the greatest vertical distance between $y = k - x^2$ and $y = x^2 - 4x$ is $10$, and the first graph is above the second. Find $k$.
 ~plan Write the distance as usual, with $k$ still in it. Its vertex does not depend on $k$, so find that first.
+>> [[plot -1 4 -5 10 | fn 8-x^2 ; 0 3 | fn x^2-4x ; 0 3 | seg 1,-3 1,7 cc | tag 1,2 e 10 | pt 1,7 ne (1, 7) | pt 1,-3 s (1, −3)]]
 >> $(k - x^2) - (x^2 - 4x) = -2x^2 + 4x + k$ || Subtract the lower graph from the upper graph. || M1
 ~rule Vertical distance | upper $k - x^2$, lower $x^2 - 4x$
 >> The vertex is at $x = -\dfrac{4}{2(-2)} = 1$ || This is inside $0 \le x \le 3$, and the parabola opens downward. || A1
 ~rule Axis of symmetry | $a = -2$, $b = 4$
 >> $-2 + 4 + k = 10$ || Put $x = 1$ into the distance and set it equal to $10$. || M1
 >> $k = 8$ || Subtract $2$. || A1
->> [[plot -1 4 -5 10 | fn 8-x^2 ; 0 3 | fn x^2-4x ; 0 3 | seg 1,-3 1,7 cc | tag 1,2 e 10 | pt 1,7 ne (1, 7) | pt 1,-3 s (1, −3)]]
 ~check With $k = 8$ the heights at $x = 1$ are $7$ and $-3$. At the ends the gaps are $8$ and $2$, both smaller.
 = $k = 8$
 ?? [(-2*x**2+4*x+8).subs(x,i) for i in (0,1,3)]==[8,10,2]

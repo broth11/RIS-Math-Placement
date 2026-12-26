@@ -1058,9 +1058,9 @@ Solve each compound inequality and graph the solution.
 >> $2x > 8$, so $x > 4$ || Subtract $1$, then divide by $2$. || A1
 >> $-x > -2$, so $x < 2$ || Subtract $5$, then multiply by $-1$ and reverse the symbol. || A1
 ~rule Multiplying by a negative number | $c = -1$
+>> [[nl -1 7 1 | (4,oo) | (-oo,2)]] || The two graphs do not overlap.
 >> No solution || No number is more than $4$ and less than $2$. || R1
 ~rule Compound inequality | AND, with no overlap
->> [[nl -1 7 1 | (4,oo) | (-oo,2)]] || The two graphs do not overlap.
 ~check At $x = 5$ the first statement holds, since $11 > 9$, but the second fails, since $0 > 3$ is false.
 = No solution
 ?? Intersection(solveset(2*x+1>9,x,S.Reals),solveset(5-x>3,x,S.Reals))==S.EmptySet
@@ -1070,8 +1070,8 @@ Solve each compound inequality and graph the solution.
 ~rule Compound inequality | a chain means AND
 >> $4 < 2x$, so $x > 2$, and $x \le 7$ || Subtract $x$ from the first, and $2x$ from the second. || A1
 ~rule Adding to both sides | subtract $x$, then subtract $2x$
->> $2 < x \le 7$ || Keep the values that satisfy both. || A1
 >> [[nl 0 9 1 | (2,oo) | (-oo,7] | (2,7]]] || The bottom row is the overlap.
+>> $2 < x \le 7$ || Keep the values that satisfy both. || A1
 ~check At $x = 3$: $7 < 9 \le 13$. At $x = 2$: $6 < 6$ fails. At $x = 7$: $11 < 21 \le 21$ holds.
 = $2 < x \le 7$
 ?? Intersection(solveset(x+4<3*x,x,S.Reals),solveset(3*x<=2*x+7,x,S.Reals))==Interval.Lopen(2,7)
@@ -1079,8 +1079,8 @@ Solve each compound inequality and graph the solution.
 ~plan A number must be above $k$ and below $5$, so think about when no room is left between them.
 >> $k < 5$ gives numbers between $k$ and $5$ || Find when there is an overlap: $k$ is less than $5$. || M1
 ~rule Compound inequality | AND needs an overlap
->> $k \ge 5$ || Take all other values. At $k = 5$ no number is both above and below $5$. || A1
 >> [[nl 2 9 1 | (6,oo) | (-oo,5)]] || An example with k = 6: no overlap.
+>> $k \ge 5$ || Take all other values. At $k = 5$ no number is both above and below $5$. || A1
 ~check With $k = 4$ the number $4.5$ works. With $k = 5$ or $k = 6$, nothing does.
 = $k \ge 5$
 ?? Intersection(Interval.open(5,oo),Interval.open(-oo,5))==S.EmptySet

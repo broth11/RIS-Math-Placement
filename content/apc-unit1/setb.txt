@@ -6,6 +6,7 @@ A balloon is inflated so that the volume of air rises at a constant rate. Its ra
 - Increasing and linear :: The volume is linear, not the radius. ::: Gave the radius the volume's behavior.
 - Decreasing and concave up :: The radius gets bigger. ::: Took slower growth for a decrease.
 ~plan Compare how much radius one unit of air adds when the balloon is small and when it is large.
+>> [[plot 0 10 0 3 | noxt | noyt | fn cbrt(x) ; 0 10 | xl t | yl r]] || The curve keeps rising, but it gets flatter.
 >> The same air adds less radius as the balloon grows || Compare a small and a large balloon.
 ~rule Concavity
 ~check Doubling the radius needs $8$ times the volume.
@@ -189,6 +190,7 @@ A model $V(x) = x(10 - 2x)(8 - 2x)$ gives a box volume. Which domain makes sense
 A rider starts at rest, speeds up for $4$ seconds, keeps the same speed until $t = 8$, and then slows down to rest at $t = 12$. Let $d(t)$ be the distance traveled.
 (a) [2] For which intervals of $t$ is the graph of $d$ concave up, and for which is it concave down?
 ~plan Concavity follows the change in speed, which is the rate of change of $d$.
+>> [[plot 0 13 0 72 | noyt | fn x^2 ; 0 4 | seg 4,16 8,48 | fn 64-(x-12)^2 ; 8 12 | dots 4,16 8,48 | xl t (s) | yl d]] || The slope of $d$ is the speed. It grows, then stays the same, then shrinks.
 >> Concave up on $(0, 4)$ || The speed is rising. || A1
 >> Concave down on $(8, 12)$ || The speed is falling. || A1
 ~rule Concavity
@@ -298,6 +300,7 @@ The polynomial $q(x) = -(x + 1)(x - 2)^2$.
 ~plan The squared factor never changes sign, so follow $-(x + 1)$.
 >> $(x - 2)^2 \ge 0$, and $0$ only at $2$ || Look at the square. || M1
 ~rule A square is never negative
+>> [[plot -3 4 -12 12 | fn -(x+1)(x-2)^2 | under -(x+1)(x-2)^2 ; -3 -1 | pt -1,0 ne −1 | pt 2,0 n 2]] || The graph crosses the axis at $-1$ but only touches it at $2$.
 >> $q > 0$ when $-(x + 1) > 0$, so $x < -1$ || Solve the other factor. || A1
 >> $(-\infty, -1)$ || Write the interval. || A1
 ~rule Interval notation
@@ -330,6 +333,7 @@ The graph of $f$ is shown for $x \ge 0$. $f$ is even.
 A polynomial $p$ of degree $4$ has a negative leading coefficient and zeros $-3$, $0$ (multiplicity $2$) and $4$.
 (a) [3] Describe the end behavior of $p$ with limits.
 ~plan Even degree and negative coefficient.
+>> [[plot -4.5 5.5 -40 80 | noyt | fn -x^2(x+3)(x-4) | pt -3,0 nw −3 | pt 0,0 s | pt 4,0 ne 4]] || Both ends go down. The graph crosses at $-3$ and $4$, and touches at $0$.
 >> Both ends go the same way since the degree is even || Use parity. || M1
 ~rule End behavior
 >> $\displaystyle\lim_{x \to \infty} p(x) = -\infty$ || Right end. || A1

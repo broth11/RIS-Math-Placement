@@ -353,7 +353,7 @@ A rectangle has length $x + 6$ cm and width $x$ cm. Its perimeter is less than $
 (a) [3] Write and solve two inequalities for $x$.
 ~plan The perimeter is twice the sum of the sides, and it has both a lower and an upper limit.
 >> [[geo auto 300 160 | poly 0,0 9,0 9,4 0,4 | name 4.5,1.8 perimeter P | side 9,0 0,0 x + 6 | side 9,4 9,0 x | side 0,4 9,4 x + 6 | side 0,0 0,4 x]] || Label all four sides before adding.
->> $P = 4x + 12$ || Add two lengths and two widths. || M1
+>> $P = 4x + 12$ || Let $P$ be the perimeter. Add two lengths and two widths. || M1
 ~rule Perimeter of a rectangle | $l = x + 6$, $w = x$
 >> $4x + 12 < 40$ gives $x < 7$ || Solve the upper limit. || A1
 >> $4x + 12 > 20$ gives $x > 2$ || Solve the lower limit. || A1

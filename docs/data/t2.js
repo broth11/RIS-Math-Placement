@@ -2934,6 +2934,10 @@ window.UNITS.t2={
          "m": "A1"
         },
         {
+         "f": "[[plot -8 6 -4 4 | grid | fn 1-sqrt(4-x) ; -8 4 | pt 4,1 n (4, 1)]]",
+         "c": "The graph starts at $(4, 1)$ and goes left and down."
+        },
+        {
          "w": "Range $y \\le 1$",
          "r": "Taking away a root that is $0$ or more can only lower the $1$.",
          "m": "A1"
@@ -5228,13 +5232,13 @@ window.UNITS.t2={
          "y": "A horizontal line is one output. Meeting the graph twice would mean the inverse gives two answers."
         },
         {
+         "f": "[[plot -2 6 -1 9 | fd (x-2)^2+1 ; -2 2 | fn (x-2)^2+1 ; 2 6 | pt 2,1 s (2, 1)]]",
+         "c": "The solid half, with x ≥ 2, passes the horizontal line test."
+        },
+        {
          "w": "Restrict to $x \\ge 2$",
          "r": "Cut the parabola at the vertex and keep the right side.",
          "m": "A1"
-        },
-        {
-         "f": "[[plot -2 6 -1 9 | fd (x-2)^2+1 ; -2 2 | fn (x-2)^2+1 ; 2 6 | pt 2,1 s (2, 1)]]",
-         "c": "The solid half, with x ≥ 2, passes the horizontal line test."
         },
         {
          "k": "On $x \\ge 2$ the values $g(2) = 1$, $g(3) = 2$, $g(4) = 5$ only increase."

@@ -8,6 +8,7 @@ Two sides of a triangle are $5$ and $8$, and the angle between them is $60^\circ
 - $\sqrt{129}$ :: The cosine term is subtracted, not added. ::: Added the cosine term.
 - $3$ :: Sides do not subtract like this. ::: Subtracted the two sides.
 ~plan Two sides and the angle between them call for the cosine relation.
+>> [[geo auto 230 180 | poly 0,0 8,0 2.5,4.33 | side 8,0 0,0 8 | side 0,0 2.5,4.33 5 | side 2.5,4.33 8,0 c | ang 0,0 8,0 2.5,4.33 60°]] || The known angle is between the two known sides, so use the law of cosines.
 >> $c^2 = 5^2 + 8^2 - 2(5)(8)\cos 60^\circ = 49$, so $c = 7$ || Put the three values in.
 ~rule Law of cosines
 ~check The answer lies between $8 - 5$ and $8 + 5$.
@@ -20,6 +21,7 @@ In triangle $ABC$, $A = 30^\circ$, $B = 45^\circ$ and the side opposite $A$ is $
 - $9$ :: Sides are not proportional to the angles. ::: Scaled by the angle sizes.
 - $\dfrac{6}{\sqrt2}$ :: The ratio is upside down. ::: Swapped the two sines.
 ~plan Each side is matched with the angle across from it.
+>> [[geo auto 260 170 | poly 0,0 11.59,0 7.35,4.243 | side 0,0 7.35,4.243 b | side 7.35,4.243 11.59,0 6 | ang 0,0 11.59,0 7.35,4.243 30° | ang 11.59,0 7.35,4.243 0,0 45° | tag 0,0 w A | tag 11.59,0 e B | tag 7.35,4.243 n C]] || Match each side with the angle across from it: $6$ with $30^\circ$ and $b$ with $45^\circ$.
 >> $\dfrac{b}{\sin 45^\circ} = \dfrac{6}{\sin 30^\circ}$, so $b = 6\sqrt2$, where $b$ is the side opposite $B$ || Set up the two ratios.
 ~rule Law of sines
 ~check The larger angle faces the longer side.
@@ -32,7 +34,8 @@ The three sides of a triangle are $7$, $8$ and $9$. What should you do first to 
 - Assume the angle is $90^\circ$ :: $7^2 + 8^2 \ne 9^2$. ::: Treated it as a right triangle.
 - Divide $180^\circ$ by three :: The sides differ. ::: Assumed an equilateral triangle.
 ~plan With three sides, only the cosine relation has one unknown.
->> $\cos C = \dfrac{7^2 + 8^2 - 9^2}{2(7)(8)} = \dfrac27$, where $C$ faces the side $9$ || Solve for the angle.
+>> [[geo auto 230 180 | poly 0,0 8,0 2,6.708 | side 8,0 0,0 8 | side 0,0 2,6.708 7 | side 2,6.708 8,0 9 | ang 0,0 8,0 2,6.708 C]] || The largest angle is across from the longest side.
+>> $\cos C = \dfrac{7^2 + 8^2 - 9^2}{2(7)(8)} = \dfrac27$, where $C$ is the angle that faces the side $9$ || Solve for the angle.
 ~rule Law of cosines
 ~check A positive cosine means the largest angle is acute.
 ?? Rational(49+64-81,2*7*8)==Rational(2,7)
@@ -55,6 +58,7 @@ What is the area of a triangle with sides $10$ and $12$ and an included angle of
 - $-30\sqrt3$ :: Area uses the sine, not the cosine. ::: Used cosine.
 - $120$ :: The half and the sine are both missing. ::: Multiplied the sides.
 ~plan Area needs two sides and the angle between them.
+>> [[geo auto 270 150 | poly 0,0 12,0 -8.66,5 | side 12,0 0,0 12 | side 0,0 -8.66,5 10 | arc 0,0 12,0 -8.66,5 | tag 0,0 s 150°]] || The angle is between the two known sides, so no height is needed.
 >> $\dfrac12(10)(12)\sin 150^\circ = 30$ || Substitute the values.
 ~rule Area from two sides and an angle
 ~check The sine of $150^\circ$ equals the sine of $30^\circ$, one half.
@@ -190,6 +194,7 @@ A vector has magnitude $10$ and direction $150^\circ$. What are its components?
 - $\langle 5, -5\sqrt3\rangle$ :: The components are swapped. ::: Used sine for the horizontal part.
 - $\langle -5, 5\sqrt3\rangle$ :: These belong to $120^\circ$. ::: Used the wrong angle.
 ~plan Resolve the length along each axis.
+>> [[geo auto 250 190 | arr -10.825,0 4.33,0 | arr 0,-1.25 0,6.75 | arr 0,0 -8.66,5 | dash -8.66,5 -8.66,0 | ang 0,0 8.66,0 -8.66,5 150° | tag -4.33,2.5 sw 10]] || The vector points left and up, so the first component is negative and the second is positive.
 >> $\langle 10\cos 150^\circ, 10\sin 150^\circ\rangle = \langle -5\sqrt3, 5\rangle$ || Use cosine across and sine up.
 ~rule Vector components
 ~check A direction in quadrant II points left and up.
@@ -261,6 +266,7 @@ Two ropes pull a post: $12$ N due east and $9$ N due north.
 A small plane heads due north at $250$ km/h through air that moves due east at $60$ km/h.
 (a) [2] Find the plane's speed over the ground.
 ~plan Add the two velocity vectors.
+>> [[geo auto 180 240 | arr 0,0 0,250 | tag 0,125 w 250 | arr 0,250 60,250 | tag 30,250 n 60 | arr 0,0 60,250 | tag 30,125 e ground]] || Put the wind arrow at the tip of the heading arrow. The third side is the path over the ground.
 >> The ground velocity is $\langle 60, 250\rangle$ || East is the first part and north the second. || M1
 ~rule Vector addition
 >> $\sqrt{60^2 + 250^2} \approx 257$ km/h || Take the magnitude. || A1
@@ -269,6 +275,7 @@ A small plane heads due north at $250$ km/h through air that moves due east at $
 ?? abs(N(sqrt(3600+62500))-257.1)<0.05
 (b) [2] Find the bearing the plane actually travels, in degrees east of north.
 ~plan The bearing is the angle from the north axis.
+>> [[geo auto 180 240 | arr 0,0 0,250 | arr 0,250 60,250 | arr 0,0 60,250 | rt 0,250 0,0 60,250 | tag 0,125 w 250 | tag 30,250 n 60 | arc 0,0 60,250 0,250 | tag 6,75 n β]] || The bearing is the angle from north to the path.
 >> $\tan\beta = \dfrac{60}{250}$, where $\beta$ is the bearing || Sideways over forward. || M1
 ~rule Tangent ratio
 >> $\beta \approx 13.5^\circ$ || Inverse tangent. || A1
@@ -277,6 +284,7 @@ A small plane heads due north at $250$ km/h through air that moves due east at $
 ?? abs(N(atan(Rational(60,250))*180/pi)-13.5)<0.05
 (c) [2] Which heading should the pilot take to fly due north?
 ~plan The plane's own east part must cancel the wind.
+>> [[geo auto 180 240 | arr 0,0 -60,242.7 | arr -60,242.7 0,242.7 | arr 0,0 0,242.7 | rt 0,242.7 -60,242.7 0,0 | tag -30,121 w 250 | tag -30,242.7 n 60 | tag 0,121 e north | arc 0,0 0,242.7 -60,242.7 | tag -8,75 n α]] || The pilot points west of north, so that the wind pushes the plane back onto the north line. Now $250$ is the hypotenuse.
 >> $250\sin\alpha = 60$, where $\alpha$ is the angle west of north || Cancel the sideways motion. || M1
 ~rule Vector components
 >> $\alpha \approx 13.9^\circ$ west of north || Inverse sine. || A1
@@ -288,6 +296,7 @@ A small plane heads due north at $250$ km/h through air that moves due east at $
 Forces of $15$ N at $30^\circ$, $10$ N at $150^\circ$ and $8$ N at $270^\circ$ act on a point, with angles measured anticlockwise from the positive $x$-axis.
 (a) [3] Find the components of the resultant.
 ~plan Resolve each force, then add.
+>> [[geo auto 270 210 | arr 0,0 12.99,7.5 | arr 0,0 -8.66,5 | arr 0,0 0,-8 | dash -10,0 14,0 | tag 12.99,7.5 e 15 N | tag -8.66,5 w 10 N | tag 0,-8 e 8 N | ang 0,0 13,0 12.99,7.5 30°]] || Draw the three forces from one point. Right and up are positive.
 >> $x = 15\cos 30^\circ + 10\cos 150^\circ + 8\cos 270^\circ \approx 4.33$ || Add the horizontal parts. || M1
 >> $y = 15\sin 30^\circ + 10\sin 150^\circ + 8\sin 270^\circ = 4.5$ || Add the vertical parts. || M1
 >> Resultant $\approx \langle 4.33, 4.5\rangle$ || Write it as a vector. || A1
@@ -297,6 +306,7 @@ Forces of $15$ N at $30^\circ$, $10$ N at $150^\circ$ and $8$ N at $270^\circ$ a
 ?? abs(N(15*cos(pi/6)+10*cos(5*pi/6))-4.330)<0.001 and 15*sin(pi/6)+10*sin(5*pi/6)+8*sin(3*pi/2)==Rational(9,2)
 (b) [3] Find the magnitude and direction of the resultant.
 ~plan Use the two parts from before.
+>> [[geo auto 210 200 | arr 0,0 4.33,4.5 | dash 0,0 4.33,0 | dash 4.33,0 4.33,4.5 | rt 4.33,0 0,0 4.33,4.5 | tag 2.2,0 s 4.33 | tag 4.33,2.2 e 4.5 | ang 0,0 4.33,0 4.33,4.5 θ]] || The components are the legs of a right triangle, and the resultant is the hypotenuse.
 >> $\sqrt{4.330^2 + 4.5^2} \approx 6.24$ N || Take the length. || A1
 ~rule Vector magnitude
 >> $\tan\theta = \dfrac{4.5}{4.330}$, where $\theta$ is the direction || Set up the angle. || M1
@@ -306,6 +316,7 @@ Forces of $15$ N at $30^\circ$, $10$ N at $150^\circ$ and $8$ N at $270^\circ$ a
 ?? abs(N(sqrt((5*sqrt(3)/2)**2+Rational(81,4)))-6.245)<0.001 and abs(N(atan(4.5/(5*sqrt(3)/2))*180/pi)-46.1)<0.05
 (c) [2] What single force would keep the point at rest?
 ~plan The extra force must cancel the resultant.
+>> [[geo auto 210 200 | arr 0,0 4.33,4.5 | arr 0,0 -4.33,-4.5 | dot 0,0 | tag 4.33,4.5 ne resultant | tag -4.33,-4.5 sw balance]] || The balancing force has the same size and points the opposite way.
 >> It is the opposite vector $\langle -4.33, -4.5\rangle$ || The total must be zero. || M1
 ~rule Vector addition
 >> $6.24$ N at $226.1^\circ$ || Add a half turn to the direction. || A1

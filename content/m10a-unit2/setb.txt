@@ -45,9 +45,9 @@ A cubic $f$ has a local maximum at $(-1, 6)$ and a local minimum at $(2, -3)$. H
 - Two :: Sketch the line $y = 7$ on the graph. ::: This happens only when the line goes through a turning point.
 - Three :: Is $7$ between $-3$ and $6$? ::: Heights between the two turning points are reached three times, but $7$ is above both.
 ~plan Turn the question into a picture: where does the horizontal line $y = 7$ cross the graph?
+>> [[plot -3.2 5 -8 12 | noyt | fn (2x^3-3x^2-12x+11)/3 | dash 0,7 | pt -1,6 s (−1, 6) | pt 2,-3 s (2, −3)]] || The line $y = 7$ is above the local maximum, so it crosses only the last part.
 >> The graph rises to $6$, falls to $-3$, then rises without end || Put the turning points in order.
 ~rule Local and global extrema | the maximum $6$ is only local
->> [[plot -3.2 5 -8 12 | noyt | fn (2x^3-3x^2-12x+11)/3 | dash 0,7 | pt -1,6 s (−1, 6) | pt 2,-3 s (2, −3)]] || The line $y = 7$ is above the local maximum, so it crosses only the last part.
 ~rule End behavior | the graph goes up on the right
 ~check The curve $f(x) = \tfrac13(2x^3 - 3x^2 - 12x + 11)$ has these turning points, and $f(4) = 15$ is above $7$.
 ?? [((2*x**3-3*x**2-12*x+11)/3).subs(x,i) for i in (-1,2,4)]==[6,-3,R(43,3)]
@@ -325,10 +325,10 @@ Let $g(x) = x^3(x^2 - 4)$.
 ?? expand((x**3*(x**2-4)).subs(x,-x)+x**3*(x**2-4))==0
 (b) [2] For $x > 0$, $g(x) > 0$ only when $x > 2$. Use symmetry to solve $g(x) > 0$ for all real $x$.
 ~plan An odd function changes the sign when you change sides. So find where the right side is negative first.
+>> [[plot -3 3 -15 15 | fn x^5-4x^3 | @ -2,0 0,0 2,0]] || A half turn about the origin takes the right side of the graph to the left side.
 >> For $0 < x < 2$, $g$ is negative, so for $-2 < x < 0$ it is positive || A half turn about the origin changes the sign. || R1
 ~rule Odd function | $g(-1) = -g(1) = 3$
 >> $-2 < x < 0$ or $x > 2$ || Join the two parts. || A1
->> [[plot -3 3 -15 15 | fn x^5-4x^3 | @ -2,0 0,0 2,0]]
 ~check A point in each part: $g(-1) = 3$ is positive, but $g(-3) = -135$ is not.
 = $-2 < x < 0$ or $x > 2$
 ?? (-1)**3*(1-4)==3 and (-3)**3*(9-4)<0

@@ -6882,6 +6882,10 @@ window.UNITS.t4={
        "p": "The test uses squared lengths, so there is no need to take any roots."
       },
       {
+       "f": "[[plot -4 8 -3 7 | grid | seg -2,1 4,-1 | seg 4,-1 6,5 | seg -2,1 6,5 | guide -2,1 4,1 | guide 4,1 4,-1 | name 1,1.25 6 | name 3.6,0.15 2 | pt -2,1 w A | pt 4,-1 s B | pt 6,5 ne C]]",
+       "c": "Plot the corners. Each side is the hypotenuse of a right triangle on the grid. The one for $AB$ is dashed."
+      },
+      {
        "w": "$AB^2 = 6^2 + (-2)^2 = 40$",
        "r": "Square the change in $x$ and in $y$, and add.",
        "m": "M1",
@@ -6919,6 +6923,10 @@ window.UNITS.t4={
        "p": "Compare the largest square with the other two, then look for equal sides."
       },
       {
+       "f": "[[plot -4 8 -3 7 | grid | seg -2,1 4,-1 | seg 4,-1 6,5 | seg -2,1 6,5 | pt -2,1 w A | pt 4,-1 s B | pt 6,5 ne C | name 0.6,-0.7 √40 | name 5.8,1.7 √40 | name 1.6,3.6 √80]]",
+       "c": "Write the lengths on the sides. $AC$ is the longest, and it is opposite $B$."
+      },
+      {
        "w": "$80 = 40 + 40$, so there is a right angle at $B$",
        "r": "Compare the squares.",
        "m": "M1",
@@ -6935,10 +6943,6 @@ window.UNITS.t4={
        "w": "Right isosceles, with the right angle at $B$",
        "r": "Two sides are equal.",
        "m": "A1"
-      },
-      {
-       "f": "[[plot -4 8 -3 7 | grid | seg -2,1 4,-1 | seg 4,-1 6,5 | seg -2,1 6,5 | pt -2,1 w A | pt 4,-1 s B | pt 6,5 ne C]]",
-       "c": "The triangle drawn from its corners."
       },
       {
        "k": "The slopes of $AB$ and $BC$ are $-\\dfrac13$ and $3$, and their product is $-1$."

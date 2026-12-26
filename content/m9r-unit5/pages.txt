@@ -341,10 +341,10 @@ The graph shows $y = g(x)$.
 A parabola has its vertex at $(4, -9)$, and one of its $x$-intercepts is $(1, 0)$.
 (a) [2] Find the other $x$-intercept.
 ~plan An $x$-intercept has a partner on the other side of the axis of symmetry, the same distance away.
+>> [[plot -1 10 -11 9 | fn (x-1)(x-7) | va 4 | pt 4,-9 se (4, −9) | pt 1,0 ne (1, 0) | pt 7,0 nw ?]] || The two x-intercepts are the same distance from the axis, x = 4.
 >> $4 - 1 = 3$ || Measure from the known intercept to the axis $x = 4$. || M1
 >> $4 + 3 = 7$, so $(7, 0)$ || Step the same distance past the axis. || A1
 ~rule Symmetry of a parabola | $p = 1$ and the axis is $x = 4$
->> [[plot -1 10 -11 9 | fn (x-1)(x-7) | va 4 | pt 4,-9 se (4, −9) | pt 1,0 ne (1, 0) | pt 7,0 nw (7, 0)]] || The two x-intercepts are the same distance from the axis, x = 4.
 ~check The average of $1$ and $7$ is $4$, the $x$-coordinate of the vertex.
 = $(7, 0)$
 ?? R(1+7,2)==4
@@ -352,6 +352,7 @@ A parabola has its vertex at $(4, -9)$, and one of its $x$-intercepts is $(1, 0)
 ~plan A line $y = k$ meets the parabola twice, once or not at all, depending on its height compared with the vertex.
 >> The vertex is the lowest point || The vertex is below the intercepts, so the graph opens upward.
 ~rule Vertex of a parabola | it opens upward and the lowest height is $-9$
+>> [[plot -1 10 -12 6 | fn (x-1)(x-7) | dash 0,-5 | dash 0,-9 | dash 0,-11 | tag 9.5,-5 n k = −5 | tag 9.5,-9 n k = −9 | tag 9.5,-11 n k = −11]] || Slide a horizontal line up and down, and count how often it meets the graph.
 >> Two: $k > -9$. One: $k = -9$. || Compare the height $k$ with $-9$. || A1
 >> None: $k < -9$ || The graph never goes below $-9$. || A1
 ~check For example $k = 0$ gives the two intercepts, and $k = -10$ gives no point.
@@ -361,9 +362,9 @@ A parabola has its vertex at $(4, -9)$, and one of its $x$-intercepts is $(1, 0)
 ~plan $(0, 7)$ is on the graph, so use symmetry to find its partner. The sign of $f$ changes only at the intercepts.
 >> $(8, 7)$ || Go $4$ units right of the axis, as $0$ is $4$ units left of it. || A1
 ~rule Symmetry of a parabola | $p = 0$ and the axis is $x = 4$
+>> [[plot -1 10 -11 9 | fn (x-1)(x-7) | ha 7 | pt 0,7 ne (0, 7) | pt 8,7 nw (8, 7) | pt 1,0 ne (1, 0) | pt 7,0 nw (7, 0)]]
 >> The graph is on or below the $x$-axis between the intercepts || Note that the vertex, at $x = 4$, is below the axis. || M1
 >> $1 \le x \le 7$ || Include the intercepts, because of $\le$. || A1
->> [[plot -1 10 -11 9 | fn (x-1)(x-7) | ha 7 | pt 0,7 ne (0, 7) | pt 8,7 nw (8, 7) | pt 1,0 ne (1, 0) | pt 7,0 nw (7, 0)]]
 ~check Test values: $x = 4$ gives $-9 \le 0$, while $x = 0$ gives $7$, which is not allowed.
 = $(8, 7)$; $1 \le x \le 7$
 ?? ((x-4)**2-9).subs(x,0)==7 and ((x-4)**2-9).subs(x,8)==7

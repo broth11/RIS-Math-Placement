@@ -65,6 +65,7 @@ For which value of $k$ does $|x + 3| = k$ have two solutions?
 - $k = -2$ :: An absolute value cannot be negative. ::: Chose a value below the graph.
 - No value of $k$ :: Every positive $k$ works. ::: Thought a V meets a line only once.
 ~plan Think of the V with its vertex on the axis and slide a horizontal line.
+>> [[plot -10 5 -2 8 | abs 1,-3,0 | dash 0,5 | dots -8,5 2,5 | tag 4,5 n y = k]] || A horizontal line above the corner meets both arms.
 >> $k > 0$, such as $5$: $\; x = 2$ or $x = -8$ || Solve for one positive value.
 ~rule Absolute value equation | $A = x + 3$, $k = 5$
 ~check Both $|2 + 3|$ and $|-8 + 3|$ equal $5$.
@@ -153,6 +154,7 @@ The line shown crosses the axes at $(-3, 0)$ and $(0, 6)$.
 %% sketch
 (a) [4] The points $P(-2, 1)$, $Q(2, 9)$ and $R(6, -3)$ form a triangle. Decide whether the angle at $P$ is a right angle.
 ~plan The sides from $P$ are perpendicular exactly when their slopes multiply to $-1$.
+>> [[plot -4 8 -5 11 | grid | seg -2,1 2,9 | seg -2,1 6,-3 | seg 2,9 6,-3 | pt -2,1 w P | pt 2,9 n Q | pt 6,-3 s R]] || The angle at $P$ is between $PQ$ and $PR$, so compare those two slopes.
 >> Slope of $PQ = \dfrac{9 - 1}{2 + 2} = 2$ || Find the first slope from $P$. || M1
 ~rule Slope | $P(-2, 1)$ and $Q(2, 9)$
 >> Slope of $PR = \dfrac{-3 - 1}{6 + 2} = -\dfrac12$ || Find the second slope from $P$. || A1
@@ -305,6 +307,7 @@ The cost in dollars of making $x$ toys is $C(x) = 0.5x^2 - 30x + 700$. Use a gra
 The height in meters of a ball at horizontal distance $x$ m is $h(x) = -x^2 + 6x + 1$.
 (a) [3] For which distances is the ball higher than $6$ m?
 ~plan Find where the height is exactly $6$, then keep the part above it.
+>> [[plot -1 8 -2 13 | fn -x^2+6x+1 ; 0 6.162 | dash 0,6 | dots 1,6 5,6 | xl x (m) | yl h (m)]] || The ball is higher than $6$ m between the two marked points.
 >> $-x^2 + 6x + 1 = 6$, so $x^2 - 6x + 5 = 0$ || Set the height equal to $6$. || M1
 ~rule Balancing an equation | move all terms
 >> $x = 1$ or $x = 5$ || Factor into $(x - 1)(x - 5) = 0$. || A1
@@ -316,6 +319,7 @@ The height in meters of a ball at horizontal distance $x$ m is $h(x) = -x^2 + 6x
 ?? solve(-x**2+6*x-5,x)==[1,5]
 (b) [2] Does the graph meet the line $y = 10.5$? Explain.
 ~plan Compare the line with the highest point of the curve.
+>> [[plot -1 8 -2 13 | fn -x^2+6x+1 ; 0 6.162 | dash 0,10.5 | pt 3,10 s | xl x (m) | yl h (m)]] || Compare the highest point with the line.
 >> Vertex at $x = 3$, $h(3) = 10$ || Find the maximum. || M1
 ~rule Axis of symmetry | $a = -1$, $b = 6$
 >> No: the greatest height $10$ is below $10.5$ || Compare. || R1
@@ -419,6 +423,7 @@ Let $f(x) = -x^2 + 10x - 21$.
 Let $g(x) = 0.5|x + 4| - 3$.
 (a) [2] Describe how the graph of $y = |x|$ becomes the graph of $g$.
 ~plan Read each number as one change to the parent graph.
+>> [[plot -11 7 -5 7 | fd abs(x) | abs 0.5,-4,-3 | arr 0,0 -3.8,-2.9 | pt -4,-3 s (−4, −3)]] || The dashed graph is $y = |x|$. The arrow shows where its corner goes.
 >> Stretched vertically by $0.5$ || Read the coefficient. || A1
 ~rule Stretching a graph | $a = 0.5$
 >> Moved $4$ units left and $3$ units down || Read the two shifts. || A1
@@ -428,11 +433,11 @@ Let $g(x) = 0.5|x + 4| - 3$.
 ?? 0.5*abs(-4+4)-3==-3
 (b) [3] The line $y = k$ meets the graph of $g$ at two points that are $16$ units apart. Find $k$.
 ~plan The two points are symmetric about the vertex, so each is $8$ units from it.
+>> [[plot -15 8 -5 4 | abs 0.5,-4,-3 | dash 0,1 | pt -12,1 nw ? | pt 4,1 ne ? | step 4 1]] || The two points are the same distance from the axis $x = -4$, so each is $8$ away.
 >> Points at $x = -4 \pm 8$, that is $x = 4$ and $x = -12$ || Use the symmetry of the V. || M1
 ~rule Absolute value equation | two points at equal distance
 >> $k = g(4) = 0.5(8) - 3$ || Substitute one of them. || M1
 >> $k = 1$ || Evaluate the expression. || A1
->> [[plot -15 8 -5 4 | abs 0.5,-4,-3 | dash 0,1 | pt -12,1 nw (−12, 1) | pt 4,1 ne (4, 1) | step 4 1]]
 ~check The other point gives $g(-12) = 4 - 3 = 1$ too.
 = $k = 1$
 ?? 0.5*abs(-12+4)-3==1 and 4-(-12)==16

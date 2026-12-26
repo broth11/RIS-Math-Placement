@@ -655,6 +655,7 @@ $h(x) = -\sqrt{4 - x} + 1$
 >> $4 - x \ge 0$ gives $x \le 4$ || Require the radicand to be $0$ or more. Dividing by $-1$ reverses the sign. || M1
 ~rule Even root domain | the radicand is $4 - x$
 >> Starting point $(4, 1)$ || Put $x = 4$, where the radicand is zero, into $h$. || A1
+>> [[plot -8 6 -4 4 | grid | fn 1-sqrt(4-x) ; -8 4 | pt 4,1 n (4, 1)]] || The graph starts at $(4, 1)$ and goes left and down.
 >> Range $y \le 1$ || Taking away a root that is $0$ or more can only lower the $1$. || A1
 ~check Try $x = 0$: $h(0) = -2 + 1 = -1$, which is left of $4$ and below $1$.
 = Domain $x \le 4$, range $y \le 1$, start $(4, 1)$
@@ -1175,8 +1176,8 @@ $g(x) = (x - 2)^2 + 1$
 ~plan A parabola gives the same height on both sides of its vertex. Keep only one side.
 >> $g(1) = g(3) = 2$ || Find two inputs that share an output. || R1
 ~rule Horizontal line test
->> Restrict to $x \ge 2$ || Cut the parabola at the vertex and keep the right side. || A1
 >> [[plot -2 6 -1 9 | fd (x-2)^2+1 ; -2 2 | fn (x-2)^2+1 ; 2 6 | pt 2,1 s (2, 1)]] || The solid half, with x ≥ 2, passes the horizontal line test.
+>> Restrict to $x \ge 2$ || Cut the parabola at the vertex and keep the right side. || A1
 ~check On $x \ge 2$ the values $g(2) = 1$, $g(3) = 2$, $g(4) = 5$ only increase.
 = Not one-to-one; take $x \ge 2$
 ?? (1-2)**2+1==(3-2)**2+1

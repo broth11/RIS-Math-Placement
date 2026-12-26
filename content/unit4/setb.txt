@@ -111,6 +111,7 @@ The residuals of a linear fit are positive, then negative, then positive again a
 Let $h(x) = -x^2 + 4x + 5$ for $-2 \le x \le 5$.
 (a) [2] Find the intercepts with both axes.
 ~plan Put zero for one variable at a time.
+>> [[plot -4 7 -9 11 | fn -x^2+4*x+5 ; -2 5 | dots -1,0 5,0 0,5 | step 1 2]] || A quick sketch shows one $y$-intercept and two $x$-intercepts.
 >> $(0, 5)$ || Substitute $x = 0$. || A1
 ~rule Intercepts | on the $y$-axis
 >> $-(x - 5)(x + 1) = 0$, so $(-1, 0)$ and $(5, 0)$ || Factor out the negative and solve. || A1
@@ -122,14 +123,15 @@ Let $h(x) = -x^2 + 4x + 5$ for $-2 \le x \le 5$.
 ~plan Find the turning point and compare it with both ends.
 >> Vertex $(2, 9)$ || Use $x = -\dfrac{b}{2a}$. || M1
 ~rule Vertex of a parabola | $a = -1$, $b = 4$
+>> [[plot -4 7 -9 11 | fn -x^2+4*x+5 ; -2 5 | pt -2,-7 se (−2, −7) | pt 2,9 n (2, 9) | pt 5,0 ne (5, 0) | pt -1,0 nw (−1, 0) | pt 0,5 nw (0, 5) | step 1 2]] || Read the range from the lowest end point to the highest point.
 >> $-7 \le y \le 9$ || The left end gives $-7$, the lowest. || A1
 ~rule Domain and range | ends at $x = -2$ and $x = 5$
->> [[plot -4 7 -9 11 | fn -x^2+4*x+5 ; -2 5 | pt -2,-7 se (−2, −7) | pt 2,9 n (2, 9) | pt 5,0 ne (5, 0) | pt -1,0 nw (−1, 0) | pt 0,5 nw (0, 5) | step 1 2]]
 ~check The end $x = 5$ gives height $0$, between the two extremes.
 = $-7 \le y \le 9$
 ?? -4-8+5==-7 and -4+8+5==9
 (c) [1] For which values of $x$ is $h(x)$ positive?
 ~plan Positive values are above the horizontal axis.
+>> [[plot -4 7 -9 11 | fn -x^2+4*x+5 ; -2 5 | under -x^2+4*x+5 ; -1 5 | dots -1,0 5,0 | step 1 2]] || The graph is above the axis between the intercepts.
 >> $-1 < x < 5$ || Take the inputs between the two roots. || A1
 ~rule Solution of an inequality | the curve is above the axis
 ~check The midpoint $x = 2$ gives $9$, which is positive.
@@ -627,6 +629,7 @@ What is the smallest $k$ for which $h(x) = x^2 - 6x + 1$, with $x \ge k$, has an
 - $-8$ :: A domain is made of inputs. ::: Used the height of the vertex.
 - $6$ :: Halve the coefficient of $x$. ::: Took the coefficient itself as the boundary.
 ~plan The domain must start at the turning point or later.
+>> [[plot -2 8 -10 6 | fd x^2-6x+1 ; -2 3 | fn x^2-6x+1 ; 3 8 | va 3 | pt 3,-8 s]] || The solid half passes the horizontal line test. It starts at the axis of symmetry.
 >> Axis $x = -\dfrac{-6}{2} = 3$ || Find the turning point.
 ~rule Axis of symmetry | $a = 1$, $b = -6$
 ~check $h(2) = h(4) = -7$, so values on both sides of $3$ repeat.

@@ -7827,13 +7827,13 @@ window.UNITS.u1={
          "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
         },
         {
+         "f": "[[nl 0 9 1 | x > 5: (5,oo) | x < 4: (-oo,4) | AND: none]]",
+         "c": "An example with k = 5."
+        },
+        {
          "w": "$k = 4$: $\\; x > 4$ and $x < 4$ has no solution, so $k \\ge 4$",
          "r": "Test the end value on its own.",
          "m": "A1"
-        },
-        {
-         "f": "[[nl 0 9 1 | x > 5: (5,oo) | x < 4: (-oo,4) | AND: none]]",
-         "c": "An example with k = 5."
         },
         {
          "k": "With $k = 3$ the number $3.5$ fits both. With $k = 4$ or $k = 5$ nothing does."
@@ -7900,13 +7900,13 @@ window.UNITS.u1={
          "y": "Both sides move the same distance along the number line, so their order stays.\nA positive factor stretches the number line without turning it, so the order stays."
         },
         {
+         "f": "[[nl 0 9 1 | x ≥ 4: [4,oo) | x ≤ 4: (-oo,4] | AND: {4}]]",
+         "c": "The two rays share exactly one number when they start at the same point."
+        },
+        {
          "w": "$\\dfrac{k - 1}{2} = 4$, so $k - 1 = 8$ and $k = 9$",
          "r": "Make the two ends the same number.",
          "m": "A1"
-        },
-        {
-         "f": "[[nl 0 9 1 | x ≥ 4: [4,oo) | x ≤ 4: (-oo,4] | AND: {4}]]",
-         "c": "With k = 9 the first inequality is x ≥ 4."
         },
         {
          "k": "With $k = 9$ the first condition reads $2x + 1 \\ge 9$, so $x \\ge 4$, and only $4$ also has $x \\le 4$."
@@ -11162,6 +11162,10 @@ window.UNITS.u1={
      "sol": [
       {
        "p": "An absolute value measures from one special point, so ask which point that is."
+      },
+      {
+       "f": "[[nl 1 13 1 | (3,11)]]",
+       "c": "The interval is centered halfway between its ends."
       },
       {
        "w": "Center $\\dfrac{3 + 11}{2} = 7$, distance $4$",

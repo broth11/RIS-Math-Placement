@@ -6225,6 +6225,10 @@ window.UNITS.a2={
          "p": "Two points give two equations. Look for the product $ak$ in both."
         },
         {
+         "f": "[[plot -1 5 -6 14 | noxt | fn -(x-2)^2(x-3) | pt 0,12 e (0, 12) | pt 1,2 w (1, 2) | pt 2,0 s 2 | pt 3,0 ne k]]",
+         "c": "The square factor means the graph touches the axis at $2$. It crosses at $k$, which is not known yet."
+        },
+        {
          "w": "$a(-2)^2(0 - k) = 12$, so $ak = -3$",
          "r": "Substitute the point $(0, 12)$.",
          "m": "M1",
@@ -6330,6 +6334,10 @@ window.UNITS.a2={
           ]
          ],
          "y": "An even power is never negative, so the sign of the product is the same on both sides of $r$."
+        },
+        {
+         "f": "[[plot -1 5 -6 14 | fn -(x-2)^2(x-3) | under -(x-2)^2(x-3) ; -1 3 | pt 2,0 s 2 | pt 3,0 ne 3]]",
+         "c": "The graph is on or above the axis up to $x = 3$."
         },
         {
          "w": "$x \\le 3$",
@@ -11070,6 +11078,10 @@ window.UNITS.a2={
      "p": "Turn the question into a picture: where does the horizontal line $y = 7$ cross the graph?"
     },
     {
+     "f": "[[plot -3.2 5 -8 12 | noyt | fn (2x^3-3x^2-12x+11)/3 | dash 0,7 | pt -1,6 s (−1, 6) | pt 2,-3 s (2, −3)]]",
+     "c": "The line $y = 7$ is above the local maximum, so it crosses only the last part."
+    },
+    {
      "w": "The graph rises to $6$, falls to $-3$, then rises without end",
      "r": "Put the turning points in order.",
      "rules": [
@@ -11085,10 +11097,6 @@ window.UNITS.a2={
       ]
      ],
      "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones.\nAn even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
-    },
-    {
-     "f": "[[plot -3.2 5 -8 12 | noyt | fn (2x^3-3x^2-12x+11)/3 | dash 0,7 | pt -1,6 s (−1, 6) | pt 2,-3 s (2, −3)]]",
-     "c": "The line $y = 7$ is above the local maximum, so it crosses only the last part."
     },
     {
      "k": "The curve $f(x) = \\tfrac13(2x^3 - 3x^2 - 12x + 11)$ has these turning points, and $f(4) = 15$ is above $7$."
@@ -12468,6 +12476,10 @@ window.UNITS.a2={
        "p": "An odd function changes the sign when you change sides. So find where the right side is negative first."
       },
       {
+       "f": "[[plot -3 3 -15 15 | fn x^5-4x^3 | @ -2,0 0,0 2,0]]",
+       "c": "A half turn about the origin takes the right side of the graph to the left side."
+      },
+      {
        "w": "For $0 < x < 2$, $g$ is negative, so for $-2 < x < 0$ it is positive",
        "r": "A half turn about the origin changes the sign.",
        "m": "R1",
@@ -12484,10 +12496,6 @@ window.UNITS.a2={
        "w": "$-2 < x < 0$ or $x > 2$",
        "r": "Join the two parts.",
        "m": "A1"
-      },
-      {
-       "f": "[[plot -3 3 -15 15 | fn x^5-4x^3 | @ -2,0 0,0 2,0]]",
-       "c": ""
       },
       {
        "k": "A point in each part: $g(-1) = 3$ is positive, but $g(-3) = -135$ is not."

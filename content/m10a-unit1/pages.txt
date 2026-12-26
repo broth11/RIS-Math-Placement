@@ -153,6 +153,7 @@ Let $f(x) = x^2 - 8x + 10$.
 (b) [3] The equation $f(x) = c$ has exactly one solution. Find $c$ and the solution.
 ~plan Picture $f(x) = c$ as a horizontal line meeting the parabola. Exactly one solution means the line only touches it.
 # Method 1: Think about the graph
+>> [[plot -1 9 -8 14 | fn x^2-8x+10 | dash 0,6 | dash 0,-6 | tag 8.2,6 n y = 6 | tag 8.2,-6 n y = −6 | pt 4,-6 s (4, −6)]] || A horizontal line usually meets the graph twice or not at all. It meets it once only at the lowest point.
 >> $y = f(x)$ and $y = c$ || Solutions of $f(x) = c$ are where the line $y = c$ meets the parabola. One solution means it touches once. || M1
 ~rule Intersections | $g(x) = c$
 >> $c = -6$ || The line touches only at the lowest point $(4, -6)$, so $c$ is its $y$-coordinate. || A1
@@ -174,6 +175,7 @@ Let $f(x) = x^2 - 8x + 10$.
 # Method 1: Think about the graph
 >> $c > -6$ || Two solutions need the line $y = c$ to be above the lowest point. || M1
 ~rule Vertex of a parabola | the lowest point is $(4, -6)$
+>> [[plot -1 9 -8 14 | fn x^2-8x+10 | dash 0,10 | dash 0,-6 | pt 0,10 ne (0, 10) | pt 4,-6 s (4, −6)]] || Lines between $y = -6$ and $y = 10$ meet the graph at two positive $x$-values.
 >> $f(0) = 0^2 - 8(0) + 10 = 10$ || The smaller solution is $0$ when the line passes through the $y$-intercept, so find $f(0)$.
 ~rule Constant term | the constant term is $10$
 >> $-6 < c < 10$ || Below $10$, both meeting points are to the right of the $y$-axis. || A1
@@ -183,7 +185,6 @@ Let $f(x) = x^2 - 8x + 10$.
 >> $4 - \sqrt{c + 6} > 0$, so $\sqrt{c + 6} < 4$ || Make the smaller solution positive.
 >> $c + 6 < 16$, so $-6 < c < 10$ || Square both sides, then combine with $c > -6$. || A1
 # Then
->> [[plot -1 9 -8 14 | fn x^2-8x+10 | ha 10 | ha -6 | pt 0,10 ne (0, 10) | pt 4,-6 s (4, −6)]] || Lines between y = −6 and y = 10 meet the graph at two positive x-values.
 ~check Try $c = 3$: $x^2 - 8x + 7 = 0$ gives $x = 1$ and $x = 7$, two positive solutions.
 = $-6 < c < 10$
 ?? min(solve(x**2-8*x+10-10,x))==0
@@ -1228,6 +1229,7 @@ Let $f(x) = x + 6$ and $g(x) = x^2$.
 ?? set(solve(x**2-x-6,x))=={-2,3}
 (b) [3] Find the greatest vertical distance between the graphs for $-2 \le x \le 3$.
 ~plan Write the gap as one function, upper minus lower. Its greatest value is at the vertex of a parabola that opens downward.
+>> [[plot -4 5 -1 12 | fn x+6 ; -2 3 | fn x^2 ; -2 3 | seg 1.5,7.5 1.5,2.25 cc | tag 1.5,4.7 e d(x) | pt -2,4 nw (−2, 4) | pt 3,9 se (3, 9)]] || The distance is measured straight up, from the parabola to the line.
 >> $d(x) = x + 6 - x^2$ || Let $d$ be the gap, written $d(x)$. The line is above here: at $x = 0$ the heights are $6$ and $0$. || M1
 ~rule Vertical distance | upper $x + 6$, lower $x^2$
 # Method 1: Axis of symmetry
@@ -1245,7 +1247,6 @@ Let $f(x) = x + 6$ and $g(x) = x^2$.
 >> Greatest distance $6.25$ || Read the $y$-coordinate. || A1
 # Then
 !> The question asks for the distance, $6.25$, not the value of $x$.
->> [[plot -4 5 -1 12 | fn x+6 ; -2 3 | fn x^2 ; -2 3 | seg 0.5,6.5 0.5,0.25 cc | tag 0.5,3.375 e d = 6.25 | pt -2,4 nw (−2, 4) | pt 3,9 se (3, 9)]]
 ~check Nearby gaps are smaller: $d(0) = 6$ and $d(1) = 6$.
 = $6.25$
 ?? maximum(x+6-x**2,x)==R(25,4)
@@ -1273,6 +1274,7 @@ Let $f(x) = -x^2 + 6x + 1$ and $g(x) = x^2 - 4x + 9$.
 (b) [3] Find the greatest vertical distance between the graphs for $1 \le x \le 4$.
 ~plan First find which graph is on top. Then subtract to get one quadratic, and find its highest point.
 >> $f(2) = 9$ and $g(2) = 5$ || Test a value between $1$ and $4$. Here $f$ is above.
+>> [[plot -1 7 -1 13 | fn -x^2+6x+1 ; 1 4 | fn x^2-4x+9 ; 1 4 | seg 2,9 2,5 cc | tag 2,7 e d(x) | pt 1,6 w (1, 6) | pt 4,9 e (4, 9)]] || $f$ is above $g$ between the meeting points. The distance is measured straight up.
 >> $d(x) = (-x^2 + 6x + 1) - (x^2 - 4x + 9) = -2x^2 + 10x - 8$ || Let $d$ be the gap, written $d(x)$. Subtract the lower function in brackets. || M1
 ~rule Vertical distance | upper $f(x)$, lower $g(x)$
 # Method 1: Axis of symmetry
@@ -1284,7 +1286,6 @@ Let $f(x) = -x^2 + 6x + 1$ and $g(x) = x^2 - 4x + 9$.
 ~rule Vertex of a parabola | it opens downward, so look for the maximum
 >> Greatest distance $4.5$ || Read the $y$-coordinate. || A1
 # Then
->> [[plot -1 7 -1 13 | fn -x^2+6x+1 ; 1 4 | fn x^2-4x+9 ; 1 4 | seg 2.5,9.75 2.5,5.25 cc | tag 2.5,7.5 e d = 4.5 | pt 1,6 w (1, 6) | pt 4,9 e (4, 9)]]
 ~check The gap at $x = 2$ and at $x = 3$ is $4$, a little less than $4.5$.
 = $4.5$
 ?? maximum(-2*x**2+10*x-8,x)==R(9,2)

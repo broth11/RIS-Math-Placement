@@ -202,6 +202,7 @@ A playlist of $6$ songs is chosen from $9$ pop songs and $7$ rock songs. The ord
 In a group of $90$ people, $48$ have a cat, $39$ have a dog and $17$ have neither.
 (a) [2] How many have both?
 ~plan Find how many own at least one pet, then see how much the two totals overshoot.
+>> [[venn C D | 48 − ? | ? | 39 − ? | 17]] || Fill in what is known. The overlap is counted twice in $48 + 39$.
 >> $90 - 17 = 73$ || Remove the people with no pet. || M1
 ~rule Counting the opposite | all $90$, unwanted $17$
 >> $48 + 39 - 73 = 14$ || The excess over $73$ was counted twice. || A1

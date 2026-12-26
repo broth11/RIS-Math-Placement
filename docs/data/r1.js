@@ -4646,6 +4646,10 @@ window.UNITS.r1={
          "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
         },
         {
+         "f": "[[nl -1 7 1 | (4,oo) | (-oo,2)]]",
+         "c": "The two graphs do not overlap."
+        },
+        {
          "w": "No solution",
          "r": "No number is more than $4$ and less than $2$.",
          "m": "R1",
@@ -4657,10 +4661,6 @@ window.UNITS.r1={
           ]
          ],
          "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
-        },
-        {
-         "f": "[[nl -1 7 1 | (4,oo) | (-oo,2)]]",
-         "c": "The two graphs do not overlap."
         },
         {
          "k": "At $x = 5$ the first statement holds, since $11 > 9$, but the second fails, since $0 > 3$ is false."
@@ -4703,13 +4703,13 @@ window.UNITS.r1={
          "y": "Both sides move the same distance along the number line, so their order stays."
         },
         {
+         "f": "[[nl 0 9 1 | (2,oo) | (-oo,7] | (2,7]]]",
+         "c": "The bottom row is the overlap."
+        },
+        {
          "w": "$2 < x \\le 7$",
          "r": "Keep the values that satisfy both.",
          "m": "A1"
-        },
-        {
-         "f": "[[nl 0 9 1 | (2,oo) | (-oo,7] | (2,7]]]",
-         "c": "The bottom row is the overlap."
         },
         {
          "k": "At $x = 3$: $7 < 9 \\le 13$. At $x = 2$: $6 < 6$ fails. At $x = 7$: $11 < 21 \\le 21$ holds."
@@ -4739,13 +4739,13 @@ window.UNITS.r1={
          "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
         },
         {
+         "f": "[[nl 2 9 1 | (6,oo) | (-oo,5)]]",
+         "c": "An example with k = 6: no overlap."
+        },
+        {
          "w": "$k \\ge 5$",
          "r": "Take all other values. At $k = 5$ no number is both above and below $5$.",
          "m": "A1"
-        },
-        {
-         "f": "[[nl 2 9 1 | (6,oo) | (-oo,5)]]",
-         "c": "An example with k = 6: no overlap."
         },
         {
          "k": "With $k = 4$ the number $4.5$ works. With $k = 5$ or $k = 6$, nothing does."

@@ -218,6 +218,10 @@ window.UNITS.p1={
        "p": "The same volume of water arrives each second. Ask how much height that volume makes when the vase is wider."
       },
       {
+       "f": "[[geo auto 340 170 | poly 0,0 1.2,0 2.6,4 -1.4,4 | dash -0.35,1 1.55,1 | dash -0.7,2 1.9,2 | dash -1.05,3 2.25,3 | arr 5,0 9.6,0 | arr 5,0 5,4.4 | bold 5,0 5.35,1 | bold 5.35,1 6,2 | bold 6,2 7.2,3 | bold 7.2,3 9,4 | tag 9.6,0 s t | tag 5,4.4 w h]]",
+       "c": "Each dashed level is the same height above the last, but it takes more water, so it takes longer."
+      },
+      {
        "w": "A wider part needs more water for each centimeter of height.",
        "r": "Compare the bottom of the vase with the top."
       },
@@ -10530,6 +10534,10 @@ window.UNITS.p1={
          "p": "One rule for each stage, each starting from where the last one ended."
         },
         {
+         "f": "[[plot 0 55 0 560 | seg 0,200 20,500 cc | seg 20,500 30,500 | seg 30,500 50,0 cc | pt 0,200 e 200 | xl t (min) | yl V (L)]]",
+         "c": "Three stages, so three pieces: filling, waiting and draining."
+        },
+        {
          "w": "$V = 200 + 15t$ for $0 \\le t \\le 20$, ending at $500$",
          "r": "Fill at a steady rate.",
          "m": "A1",
@@ -11481,6 +11489,10 @@ window.UNITS.p1={
    "sol": [
     {
      "p": "Turn each description into the smallest multiplicity."
+    },
+    {
+     "f": "[[plot -3 6 -20 12 | noyt | fn (x+1)^2(x-4) | pt -1,0 n −1 | pt 4,0 nw 4]]",
+     "c": "The graph turns back at $-1$ and passes through at $4$."
     },
     {
      "w": "Multiplicities $2$ and $1$",
@@ -13773,6 +13785,10 @@ window.UNITS.p1={
        "m": "A1"
       },
       {
+       "f": "[[plot -2 5 -8 12 | fn (x+1)(x-2)(x-4) | step 1 4]]",
+       "c": "The sign changes at each zero, because each one is crossed."
+      },
+      {
        "w": "Signs: negative, positive, negative, positive",
        "r": "Test one value in each part.",
        "m": "M1",
@@ -13797,10 +13813,6 @@ window.UNITS.p1={
         ]
        ],
        "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
-      },
-      {
-       "f": "[[plot -2 5 -8 12 | fn (x+1)(x-2)(x-4) | step 1 4]]",
-       "c": "The graph lies on or below the axis there."
       },
       {
        "k": "Reading two points back, $p(3) = -4$ and $p(0) = 8$."
@@ -14027,6 +14039,10 @@ window.UNITS.p1={
    "sol": [
     {
      "p": "Compare how much radius one unit of air adds when the balloon is small and when it is large."
+    },
+    {
+     "f": "[[plot 0 10 0 3 | noxt | noyt | fn cbrt(x) ; 0 10 | xl t | yl r]]",
+     "c": "The curve keeps rising, but it gets flatter."
     },
     {
      "w": "The same air adds less radius as the balloon grows",
@@ -14967,6 +14983,10 @@ window.UNITS.p1={
        "p": "Concavity follows the change in speed, which is the rate of change of $d$."
       },
       {
+       "f": "[[plot 0 13 0 72 | noyt | fn x^2 ; 0 4 | seg 4,16 8,48 | fn 64-(x-12)^2 ; 8 12 | dots 4,16 8,48 | xl t (s) | yl d]]",
+       "c": "The slope of $d$ is the speed. It grows, then stays the same, then shrinks."
+      },
+      {
        "w": "Concave up on $(0, 4)$",
        "r": "The speed is rising.",
        "m": "A1"
@@ -15404,6 +15424,10 @@ window.UNITS.p1={
        "y": "A positive times a positive is positive, and so is a negative times a negative."
       },
       {
+       "f": "[[plot -3 4 -12 12 | fn -(x+1)(x-2)^2 | under -(x+1)(x-2)^2 ; -3 -1 | pt -1,0 ne −1 | pt 2,0 n 2]]",
+       "c": "The graph crosses the axis at $-1$ but only touches it at $2$."
+      },
+      {
        "w": "$q > 0$ when $-(x + 1) > 0$, so $x < -1$",
        "r": "Solve the other factor.",
        "m": "A1"
@@ -15527,6 +15551,10 @@ window.UNITS.p1={
      "sol": [
       {
        "p": "Even degree and negative coefficient."
+      },
+      {
+       "f": "[[plot -4.5 5.5 -40 80 | noyt | fn -x^2(x+3)(x-4) | pt -3,0 nw −3 | pt 0,0 s | pt 4,0 ne 4]]",
+       "c": "Both ends go down. The graph crosses at $-3$ and $4$, and touches at $0$."
       },
       {
        "w": "Both ends go the same way since the degree is even",
