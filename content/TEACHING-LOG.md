@@ -107,3 +107,4 @@ Rule: no question may rely on another. Every question stem on the site was read,
 | 2026-12-26 | AP Statistics Unit 6, skill pages and both tests (folder aps-unit6) | 71 | New unit, written to this standard. Every diagram looked at; every solution opened wide and on a phone. Each question with rounded answers states its precision. |
 | 2026-12-26 | AP Statistics Unit 4, skill pages and both tests (folder aps-unit4) | 97 | As for Unit 6. |
 | 2026-12-26 | AP Statistics Unit 2, skill pages and both tests (folder aps-unit2) | 84 | As for Unit 6. |
+| 2026-12-26 | AP Statistics Unit 1, skill pages and both tests (folder aps-unit1) | 97 | As for Unit 6. |

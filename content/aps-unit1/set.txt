@@ -1,0 +1,375 @@
+@@mcq 1 | Common mistake
+A teacher asks, "What percent of the $1400$ students at our school have a pet cat?" and gets answers from $70$ students. Which sentence is right?
+* The population is the $1400$ students and the sample is the $70$ students. :: The question is about the whole school.
+- The population is the $70$ students and the sample is the $1400$ students. :: A sample is a part of the population. ::: Swapped the two words.
+- The population is all cats and the sample is the students. :: The question is about students. ::: Named the topic and not the group.
+- The population is the percent and the sample is the answer. :: A population is a group, not a number. ::: Took a result as a group.
+~plan Find the group in the question first, then the group that answered.
+>> "Students at our school": population. "Got answers from": sample || Match the words.
+~rule Population and sample
+~check The sample is $\dfrac{70}{1400} = 5\%$ of the population.
+?? 70/1400==0.05
+@@mcq 2 | Exam style
+Which method gives a simple random sample of $12$ of the $96$ members of a choir?
+* Write $96$ names on equal cards, mix them well and draw $12$. :: All groups of $12$ are equally likely.
+- Take the $12$ members who stand in the front row. :: They are easy to reach. ::: Chose a convenience sample.
+- Ask who would like to take part and use the first $12$. :: The members choose themselves. ::: Chose a voluntary response sample.
+- Let the conductor pick $12$ members without looking at a list. :: A person is not a chance process. ::: Took a person's choice as random.
+~plan Look for a real chance process that treats all members alike.
+>> Mixed cards of equal size || Only this method leaves the choice to chance.
+~rule Simple random sample
+~check With the cards, even the $12$ tallest members could be the sample. With the front row they never could.
+@@mcq 3 | Key idea
+In a survey, workers ask people on the street, "Do you agree that our beautiful old market must be saved?" What is the main problem?
+* Response bias from the wording :: "Beautiful" and "must be saved" push toward yes.
+- Nonresponse, because some people walk on :: This may happen, but the question itself has a clear problem. ::: Chose a possible problem in place of the visible one.
+- There is no problem, because everyone can say no. :: The words still make "yes" more likely. ::: Thought that freedom to answer removes bias.
+- The sample is too large. :: Nothing is said about the size. ::: Looked for a problem in the number.
+~plan Read the question as if you had no opinion. Does it tell you what to say?
+>> "Beautiful old market must be saved" praises one side || Find the words that are not neutral.
+~rule Response bias
+~check A neutral version: "Should the old market be kept or replaced?"
+@@mcq 4 | First step
+A study finds that people with large kitchens cook at home more often. You want to know if a large kitchen is the cause. What do you do first?
+* Think of another variable that goes with both, such as income :: It could explain the link.
+- Count how many people have a kitchen :: This does not help with the cause. ::: Asked for a detail.
+- Conclude that a large kitchen makes people cook :: The study only observed people. ::: Took an association as a cause.
+- Conclude that there is no link :: The link was found. ::: Rejected the data.
+~plan Nobody gave kitchens to people by chance. Look for differences between the groups.
+>> Income or family size could affect the kitchen and the cooking || Name a possible confounding variable.
+~rule Confounding
+~check A family of six needs a larger kitchen and also saves more by cooking at home.
+@@mcq 5 | Common mistake
+To test a new shampoo, a company gives it to $50$ people. After a month, $41$ of them say that their hair looks better. What is missing in this experiment?
+* A comparison group :: Nobody knows what would happen with the old shampoo.
+- A larger percent :: $82\%$ is large, but it cannot be compared with anything. ::: Judged the result, not the design.
+- A random sample of hair :: This is not the main problem. ::: Looked for the word "random" in the wrong place.
+- Nothing, because most people are happy :: Hopes can change opinions. ::: Took a high percent as evidence.
+~plan Go through the four principles and look for the first one that is not there.
+>> Comparison is missing || Without it, $82\%$ has no meaning.
+~rule Principles of a good experiment
+~check If $80\%$ of the people with the old shampoo had said the same, the new one would hardly be better.
+?? 41/50==0.82
+@@mcq 6 | Conclusion
+Chance chose $300$ of the adults in a town. They were asked if they garden and how happy they feel. People who garden felt happier. What can be said?
+* For adults in this town, gardening and feeling happy are associated. :: Random sample, but no random assignment.
+- Gardening makes adults in this town happier. :: Nobody was told to garden. ::: Claimed a cause without random assignment.
+- Gardening makes these $300$ adults happier, but nothing is known about the others. :: Both parts are wrong. ::: Mixed up the two jobs of chance.
+- Only for these $300$ adults are gardening and happiness associated. :: They are a random sample of the town. ::: Did not use the random sample.
+~plan Two checks: were the people chosen by chance, and were the activities given by chance?
+>> Chosen by chance: speak about the town || First check.
+~rule Generalizing
+>> Activities not given by chance: speak only of an association || Second check.
+~rule Observational study
+~check Retired people may have more time to garden and may also feel less stress.
+@@mcq 7 | Exam style
+$18$ people taste two kinds of rice and say which one is organic. $12$ are right. In $400$ simulated trials of guessing, $12$ or more were right in $48$ trials. What is the best conclusion?
+* There is not enough evidence that people can tell the difference. :: $12\%$ is more than $5\%$.
+- People can tell the difference, because $12$ is more than half. :: Guessing gives $12$ or more quite often. ::: Compared only with the expected number.
+- People can tell the difference, because $48$ is more than $5$. :: Compare percents: $12\%$ and $5\%$. ::: Compared a count with a percent.
+- It is proved that nobody can tell the difference. :: Weak evidence is no proof of the opposite. ::: Took "not significant" as a proof.
+~plan Change the $48$ trials into a percent and compare it with the limit.
+>> $\dfrac{48}{400} = 12\% > 5\%$ || The result is not significant.
+~rule Statistically significant
+~check The limit would be $20$ trials out of $400$, and $48$ is more than twice as many.
+?? 48/400==0.12 and 0.05*400==20
+@@frq 1 | On-level | Cleaner beaches
+A group wants to know how much plastic lies on the beaches of an island. The island has $36$ beaches. The group counts the pieces of plastic on $8$ of them.
+(a) [2] Name the population and the sample.
+~plan What is counted on? The individuals here are beaches, not people.
+>> Population: all $36$ beaches of the island || The question is about the island's beaches. || A1
+>> Sample: the $8$ beaches where plastic is counted || They give the data. || A1
+~rule Population and sample
+~check Individuals in a study can be things or places as well as people.
+= Population: the $36$ beaches; sample: the $8$ beaches
+?? 8<36
+(b) [2] Name the variable, say if it is quantitative, and suggest a graph.
+~plan Ask what is written down for each beach.
+>> The number of pieces of plastic, which is quantitative || Name the variable and its type. || A1
+>> A dotplot || Eight numbers fit well into a dotplot. || A1
+~rule Choosing a display
+~check A bar graph with one bar for each beach would show the data, but not their distribution.
+= Number of pieces of plastic, quantitative; a dotplot
+?? True
+(c) [2] The group chose the $8$ beaches next to hotels. How could this affect the conclusion?
+~plan Compare beaches next to hotels with the others.
+>> Hotels may clean their beaches every day || Say how they may differ. || R1
+>> So the conclusion for the island could give too little plastic || Give the direction. || R1
+~rule Convenience sample
+~check With $8$ beaches chosen at random, some would be far from any hotel.
+= Hotel beaches may be cleaner, so the result may be too low
+?? True
+@@frq 2 | On-level | Choosing houses
+A village has $275$ houses, numbered from $1$ to $275$. A nurse wants to visit a simple random sample of $15$.
+(a) [3] Describe how the nurse can choose the houses.
+~plan The numbers exist already. Say how chance picks different ones and when to stop.
+>> Use a generator for whole numbers from $1$ to $275$ || Fit the range to the houses. || A1
+>> Leave out repeated numbers || One house is visited only once. || A1
+>> Continue until there are $15$ different numbers, and visit these houses || Say when to stop. || A1
+~rule Random numbers
+~check No house number is outside the range, so every number that comes up belongs to a house.
+= Random whole numbers from $1$ to $275$, without repeats, until there are $15$
+?? 15<275
+(b) [2] The numbers begin with $41, \; 203, \; 41, \; 8, \; 266$. Which houses are the first four?
+~plan Read from left to right and skip any number that is already in the sample.
+>> Keep $41$ and $203$, and skip the second $41$ || It is a repeat. || M1
+>> $41, \; 203, \; 8, \; 266$ || Go on until there are four. || A1
+~rule Random numbers
+~check Four different numbers, each from $1$ to $275$.
+= Houses $41$, $203$, $8$ and $266$
+?? len({41,203,8,266})==4
+(c) [2] The nurse is tired and visits the first $15$ houses on the main road. Name this kind of sample and one possible problem.
+~plan Ask why these houses were taken.
+>> Convenience sample || They are easy to reach. || A1
+~rule Convenience sample
+>> Families on the main road may live nearer to a doctor, so they may be healthier than others || Say how they may differ. || R1
+~check Houses far up in the hills would have no chance to be visited.
+= Convenience sample; houses on the main road may differ from the rest
+?? True
+@@frq 3 | On-level | Library survey
+A library sends a questionnaire to $800$ of its members, chosen at random. $176$ send it back. One question is, "How many books did you finish last year?"
+(a) [2] Find the percent of members who did not answer, and name the possible bias.
+~plan Find how many are missing, then give their share of all members who were chosen.
+>> $\dfrac{800 - 176}{800} = \dfrac{624}{800} = 78\%$ || Divide the missing answers by the forms sent. || A1
+~rule Relative frequency
+>> Nonresponse bias || They were chosen but gave no data. || A1
+~rule Nonresponse bias
+~check $\dfrac{176}{800} = 22\%$ answered, and $22\% + 78\% = 100\%$.
+= $78\%$; nonresponse bias
+?? 624/800==0.78 and 176/800==0.22
+(b) [2] Is the mean number of books in the answers probably too high or too low for all members? Explain.
+~plan Think about which members are happy to answer a question about books.
+>> Too high || Give the direction. || A1
+>> Members who read a lot are more likely to send the form back || Give the reason. || R1
+~rule Bias
+~check A member who has not finished any book might feel bad and throw the form away.
+= Too high: keen readers answer more often
+?? True
+(c) [2] Give a reason for response bias in this question.
+~plan Now think only about the members who do answer. Are their numbers true?
+>> People may not remember how many books they finished in a whole year || Think about memory. || R1
+>> Or they may name a higher number to look good, so the answers are not exact || Think about pride. || R1
+~rule Response bias
+~check The library could compare the answers with its own list of borrowed books.
+= They may not remember, or may say a higher number to look good
+?? True
+@@frq 4 | On-level | Early start, late start
+A researcher compares $15$ schools that start at $8{:}00$ with $15$ schools that start at $8{:}45$. Students at the later schools have better grades on average.
+(a) [2] Is this an experiment? Explain.
+~plan Ask who decided on the starting times.
+>> No, it is an observational study || Name the design. || A1
+>> The schools chose their own starting times || Give the reason. || R1
+~rule Observational study
+~check The researcher found the starting times as they were and changed nothing.
+= No: the schools chose the times themselves
+?? True
+(b) [3] Name a confounding variable, and explain both of its links.
+~plan Find something that goes with a later start and that also affects grades.
+>> The money that a school has || Name the variable. || A1
+>> Richer schools may have more buses and can choose a later start || Link it with the starting time. || R1
+>> They may also have smaller classes, which helps the grades || Link it with the result. || R1
+~rule Confounding
+~check If all schools had the same money, this variable could not explain the difference.
+= For example, the school's money: linked with later starts and with better grades
+?? True
+(c) [2] Describe an experiment that could test the effect of the starting time.
+~plan The researcher must decide, by chance, which school starts when.
+>> Choose at random $15$ of the $30$ schools to start at $8{:}45$, and let the others start at $8{:}00$ || Use random assignment. || A1
+~rule Random assignment
+>> After a year, compare the mean grades of the two groups || Compare. || A1
+~check Rich and poor schools would then be in both groups in about equal numbers.
+= Assign starting times to the $30$ schools at random, then compare the grades
+?? 30-15==15
+@@frq 5 | Advanced | Two creams
+$36$ people have dry skin on both hands. A company wants to compare Cream P and Cream Q.
+(a) [3] Plan 1 uses two groups of $18$. Describe the plan with random assignment, control and a comparison.
+~plan Divide the people by chance, treat them alike, and say what is compared.
+>> Number the people from $1$ to $36$. A generator chooses $18$ for Cream P, and the others get Cream Q || Assign at random. || A1
+~rule Random assignment
+>> Everyone uses the same amount, at the same times, for $4$ weeks || Keep the rest the same. || A1
+~rule Control
+>> Compare how much the skin has improved in the two groups || Compare. || A1
+>> [[flow 36 people | 18 | Cream P | 18 | Cream Q | Compare the skin]] || Draw the plan.
+~check The people are in one group only, so no one uses both creams in this plan.
+= $18$ people at random get P and $18$ get Q, same amount and time; compare the improvement
+?? 18+18==36
+(b) [2] Plan 2: each person uses P on one hand and Q on the other. A coin decides which hand gets P. What is the advantage of this plan?
+~plan Compare what is different between the two treated hands in Plan 2 with what is different between two groups in Plan 1.
+>> Both creams are tested on the same person || Name the difference in design. || A1
+>> So age, food and work are the same for both creams, and a small effect is easier to see || Say why it helps. || R1
+~rule Control
+~check Each person then gives one direct comparison, $36$ in all, and not $18$ against $18$.
+= Both hands belong to the same person, so other differences between people do not matter
+?? True
+(c) [2] Why does a coin decide and not "P always on the right hand"?
+~plan Most people use one hand more than the other.
+>> Most people work more with the right hand, which affects the skin || Name the difference between the hands. || R1
+>> Then the hand and the cream would be confounded || Name the problem. || R1
+~rule Confounding
+~check With the coin, about half of the right hands get each cream.
+= The right hand is usually used more, so hand and cream would be mixed
+?? True
+@@frq 6 | On-level | Learning with videos
+$90$ volunteers from an evening school are assigned at random to learn with videos or with a book. The video group does significantly better on a test.
+(a) [2] Can the difference be due to the videos? Explain.
+~plan Check how the two groups were made.
+>> Yes, the videos probably caused the better results || State the claim. || A1
+>> The groups were made at random, so they were alike at the start, and the difference is significant || Give the reason. || R1
+~rule Cause and effect
+~check People who like videos were spread over both groups by chance.
+= Yes, because of the random assignment and the significant difference
+?? True
+(b) [2] Can the result be used for all adults in the country? Explain.
+~plan Check how the $90$ people were chosen.
+>> No || State the answer. || A1
+>> They are volunteers from one evening school, not a random sample of adults || Give the reason. || R1
+~rule Generalizing
+~check Adults at an evening school may be used to learning after work, unlike many others.
+= No, there was no random sample
+?? True
+(c) [2] What would have to change so that both conclusions are possible?
+~plan One part of the design is already good. Name only the part that is missing.
+>> Choose the $90$ people at random from all adults in the country || Add a random sample. || A1
+~rule Generalizing
+>> Keep the random assignment to video or book || Do not lose the good part. || A1
+~rule Cause and effect
+~check In practice this is hard, since adults who are chosen can say no.
+= Take a random sample of adults and keep the random assignment
+?? True
+@@frq 7 | On-level | Which door?
+A mouse can choose between a red door and a blue door $16$ times. It takes the red door $13$ times. A scientist asks if the mouse prefers red.
+(a) [2] Describe a simulation of a mouse with no preference.
+~plan With no preference, each choice is like a coin.
+>> Toss a coin $16$ times. Heads means the red door || Model one mouse. || A1
+>> Count the heads, and repeat this many times || Collect the results of chance. || A1
+~rule Simulation
+~check A mouse with no preference would take the red door about $8$ times.
+= $16$ coin tosses, count the heads, repeat many times
+?? 16/2==8
+(b) [2] The graph shows $300$ trials. Find the percent with $13$ or more red doors, to $1$ decimal place.
+
+[[bars 2 8 20 37 53 59 52 37 20 8 3 1 | 3 4 5 6 7 8 9 10 11 12 13 14 | xl Red doors out of 16 | yl Trials | vals]]
+~plan Add the bars from $13$ on.
+>> $\dfrac{3 + 1}{300}$ || Divide the number of trials by $300$. || M1
+~rule Simulation
+>> $= 1.3\% \; (1.3333\ldots)$ || Round. || A1
+~check $1\%$ of $300$ is $3$ trials, and here there are $4$.
+= $1.3\%$
+?? 2+8+20+37+53+59+52+37+20+8+3+1==300 and near(4/300*100,1.3333,1e-4)
+(c) [2] What should the scientist conclude?
+~plan Compare the percent with the limit, then answer the question about the mouse.
+>> $1.3\% < 5\%$, so the result is statistically significant || Compare. || A1
+~rule Statistically significant
+>> There is convincing evidence that the mouse prefers the red door || Answer in context. || A1
+~check With $11$ red doors the percent would be $\dfrac{32}{300} = 10.7\%$, too much for such a conclusion.
+= Convincing evidence that the mouse prefers red
+?? near(32/300*100,10.67) and 20+8+3+1==32
+@@frq 1,2,3 | Multistage | The new menu
+A company with $1600$ workers has a cafeteria. The manager wants to know what percent of the workers like the new menu.
+(a) [1] Name the population.
+~plan Look at the group in the manager's question.
+>> All $1600$ workers of the company || "The workers" has no other limit. || A1
+~rule Population and sample
+~check Visitors who eat in the cafeteria do not belong to it, because they are not workers.
+= All $1600$ workers
+?? True
+(b) [2] Assistant A asks the first $80$ people in the lunch line. Name this kind of sample, and explain why the percent is probably too high.
+~plan Ask who stands in the lunch line and who does not.
+>> Convenience sample || Name the kind. || A1
+~rule Convenience sample
+>> Workers who dislike the menu bring their own food and are not in the line || Explain the direction. || R1
+~check The line has only people who decided to eat there today.
+= Convenience sample; people who dislike the menu are not in the line
+?? True
+(c) [2] Assistant B sends an email to a simple random sample of $200$ workers. $90$ answer. Name a possible problem and suggest a way to reduce it.
+~plan The choice is fair. Look at what happens after it.
+>> Nonresponse: $110$ of the $200$ did not answer || Name the problem. || A1
+~rule Nonresponse bias
+>> Send a reminder, or ask these workers in person || Suggest a way. || A1
+~check $\dfrac{110}{200} = 55\%$ are missing, more than half.
+= Nonresponse; send a reminder or ask in person
+?? 200-90==110 and 110/200==0.55
+(d) [2] Among the $90$ answers, $63$ like the menu. The manager writes, "$70\%$ of our workers like the menu." Is this sentence correct? Write a better one.
+~plan Check the number, then ask who it can speak for.
+>> $\dfrac{63}{90} = 70\%$ is right only for the workers who answered || Check the claim. || A1
+~rule Relative frequency
+>> "Of the $90$ workers who answered, $70\%$ like the menu" || Say exactly who is meant. || A1
+~check If none of the other $110$ liked it, the percent for the sample would be only $\dfrac{63}{200} = 31.5\%$.
+= Only for those who answered: "Of the $90$ workers who answered, $70\%$ like the menu"
+?? 63/90==0.7 and 63/200==0.315
+@@frq 4,5,6 | Multistage | Coffee and memory
+Researchers want to know if coffee improves memory.
+(a) [2] First they ask $500$ people how much coffee they drink and test their memory. Coffee drinkers do better. Why does this not show that coffee is the cause?
+~plan Nobody told people to drink coffee. Find something else that goes with it.
+>> This is an observational study || Name the design. || R1
+~rule Observational study
+>> Coffee drinkers may be people who work a lot with their minds, which also trains memory || Give a confounding variable. || R1
+~rule Confounding
+~check Such people would do better on the test even without a cup of coffee.
+= Observational study; for example, the kind of work may be the reason
+?? True
+(b) [3] Next they have $80$ student volunteers. Describe a good experiment. Use coffee without caffeine for one group.
+~plan Two groups by chance, everything alike except the caffeine, then the same test.
+>> Number the students from $1$ to $80$. A generator chooses $40$ for normal coffee || Assign at random. || A1
+~rule Random assignment
+>> The other $40$ get coffee without caffeine that looks and tastes the same, in the same amount || Keep the rest the same. || A1
+~rule Control group
+>> All do the same memory test, and the mean scores are compared || Compare. || A1
+>> [[flow 80 students | 40 | Coffee | 40 | No caffeine | Compare memory]] || Draw the plan.
+~check The students cannot tell which drink they have, so their hopes are the same in both groups.
+= Random groups of $40$: coffee, or coffee without caffeine; same test; compare the means
+?? 40+40==80
+(c) [2] The coffee group does significantly better. What can the researchers conclude, and for whom?
+~plan Answer two questions: cause or not, and which people.
+>> Coffee with caffeine improves memory on this test || Random assignment and a significant result. || A1
+~rule Cause and effect
+>> For students like these volunteers, not for all adults || There was no random sample. || A1
+~rule Generalizing
+~check Older people may react to caffeine in another way than students do.
+= Caffeine improves the results, for students like these volunteers
+?? True
+(d) [2] A critic says, "With only $80$ students, chance could be the reason." How do you answer?
+~plan The critic asks about chance. This is what the word "significant" is for.
+>> The difference is statistically significant || Use the result. || R1
+>> So it would happen by chance alone in less than $5\%$ of the cases || Say what this means. || R1
+~rule Statistically significant
+~check It is still possible that chance was the reason, but it is not a good explanation.
+= The result is significant: chance alone gives it less than $5\%$ of the time
+?? True
+@@frq 5,7 | Multistage | A quieter classroom
+A school tests if plants on the wall make a room feel quieter. $48$ students are assigned at random to two rooms, $24$ in each. The rooms are the same except for the plants. $17$ students in the room with plants say "quiet", and $9$ in the other room.
+(a) [2] Which principles of a good experiment can you find in this text? Name two and show where.
+~plan Go through the four principles and look for the words that belong to them.
+>> Random assignment: the students were "assigned at random" || Quote the text. || A1
+~rule Random assignment
+>> Control: "the rooms are the same except for the plants" || Quote the text. || A1
+~rule Control
+~check Comparison (two rooms) and replication ($24$ students in each) are there too.
+= For example, random assignment and control
+?? 24+24==48
+(b) [2] Find the difference between the percents who say "quiet", to $1$ decimal place.
+~plan Both groups have $24$ students, so subtract the counts first.
+>> $\dfrac{17}{24} - \dfrac{9}{24} = \dfrac{8}{24}$ || Subtract the shares. || M1
+~rule Relative frequency
+>> $= 33.3\% \; (33.3333\ldots)$ || Change to a percent. || A1
+~check The percents are $70.8\%$ and $37.5\%$.
+= $33.3$ percentage points
+?? near(Rational(8,24)*100,33.3333,1e-5) and near(17/24,0.708) and 9/24==0.375
+(c) [2] Describe how to use $48$ cards to simulate what chance alone would do.
+~plan Keep the answers as they are and let chance form the two rooms again.
+>> Write "quiet" on $17 + 9 = 26$ cards and "not quiet" on $22$ || Prepare the cards. || A1
+>> Mix them, deal $24$ to each room and find the difference. Repeat many times || Run the simulation. || A1
+~rule Simulation
+~check $26 + 22 = 48$ cards, one for each student.
+= $26$ "quiet" and $22$ "not quiet" cards, mixed and dealt into two groups of $24$, many times
+?? 17+9==26 and 48-26==22
+(d) [3] In $500$ trials, $11$ gave a difference of at least $33.3$ percentage points. Write a full conclusion.
+~plan Find the percent of trials, compare it with $5\%$, and use the design for the claim.
+>> $\dfrac{11}{500} = 2.2\%$ || Find the percent. || A1
+>> $2.2\% < 5\%$, so the difference is statistically significant || Compare. || A1
+~rule Statistically significant
+>> There is convincing evidence that the plants cause students like these to feel that the room is quieter || Conclude in context. || A1
+~rule Cause and effect
+~check The random assignment allows the word "cause".
+= $2.2\% < 5\%$: convincing evidence that the plants make the room feel quieter
+?? 11/500==0.022

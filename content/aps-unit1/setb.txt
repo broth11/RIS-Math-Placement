@@ -1,0 +1,388 @@
+@@mcq 1 | Exam style
+Which question can be answered with the statistical process?
+* How many minutes do people in this city wait for a taxi in the evening? :: The waiting times vary.
+- Which taxi was the first one to arrive today? :: This has a single answer. ::: Chose a question about one event.
+- How much does a taxi with $4$ seats cost at this dealer? :: One price tag answers it. ::: Chose a question with a fixed number.
+- Is a taxi faster than walking for $20$ km? :: Common sense answers it without data. ::: Chose a question that needs no data.
+~plan Look for a question whose answers differ from one person or moment to the next.
+>> Waiting times differ, so many values are needed || Look for variability.
+~rule Statistical question
+~check The answer would be a distribution with a center, for example "about $7$ minutes".
+@@mcq 2 | Common mistake
+A website with $2$ million visitors gets $40\,000$ answers to the question "Do you trust online shops?" A friend says, "So many answers must give the right result." What do you reply?
+* The visitors chose themselves to answer, and a large number does not repair this. :: This is a voluntary response sample.
+- You are right, because $40\,000$ is more than enough. :: The method matters more than the size. ::: Trusted the number.
+- You are wrong, because all $2$ million must answer. :: A good sample would be enough. ::: Rejected all samples.
+- You are right, because the question is short. :: A short question can still go to the wrong people. ::: Looked at the question, not at the sample.
+~plan Ask how these $40\,000$ people got into the sample.
+>> They saw the question and decided to answer || No chance process was used.
+~rule Voluntary response sample
+~check People who do not trust anything online would probably not answer on a website.
+?? 40000/2000000==0.02
+@@mcq 3 | First step
+A survey about night buses is done by phone between $9$ p.m. and midnight, with numbers chosen at random from a list of all adults. You look for bias. What do you think about first?
+* Who is unable to answer at this time, such as people on a night bus :: They were chosen but will be missing.
+- Whether the list has too many names :: The list has all adults, as it should. ::: Looked for a problem in a good part of the plan.
+- Whether the numbers are odd or even :: This has nothing to do with buses. ::: Looked at a detail.
+- Whether random numbers are fair :: Chance is the strong part of this plan. ::: Doubted the random choice.
+~plan The choice is random and the list is complete. So look at the moment of the call.
+>> People who travel or work at night do not answer || Find who is missing.
+~rule Nonresponse bias
+~check These are exactly the people who use night buses most, so the result would be too low.
+@@mcq 4 | Conclusion
+Children with larger feet read better. This is true for a group of $300$ children from $5$ to $12$ years old. What is the best explanation?
+* Older children have larger feet and also read better. :: Age is behind both.
+- Large feet help children to read. :: There is no reason for this. ::: Took an association as a cause.
+- Reading makes the feet grow. :: This is no better. ::: Turned the cause around.
+- The data must be wrong. :: The link is real because of age. ::: Rejected a true association.
+~plan The children have very different ages. Ask what grows with age.
+>> Age goes up: feet grow, reading gets better || Name the confounding variable.
+~rule Confounding
+~check Among children of exactly $8$ years, the size of the feet should say nothing about reading.
+@@mcq 5 | Key idea
+An experiment uses $200$ plants in place of $10$. Which principle is this, and what does it do?
+* Replication: with many plants, one unusual plant has little effect. :: Chance differences get smaller.
+- Random assignment: with many plants, the groups are made by chance. :: The number alone does not make groups by chance. ::: Mixed up size and method.
+- Control: with many plants, all get the same light. :: This depends on where they stand. ::: Mixed up size and equal conditions.
+- Comparison: with many plants, there are two groups. :: Even $10$ plants can form two groups. ::: Mixed up size and comparison.
+~plan Only the number of plants changes. Name the principle that is about numbers.
+>> More plants for each treatment || This is replication.
+~rule Replication
+~check If one plant dies, the share changes by $20$ percentage points in a group of $5$, but by only $1$ in a group of $100$.
+?? 1/5==0.2 and 1/100==0.01
+@@mcq 6 | Exam style
+$64$ patients of one hospital agree to test a new tea against colds. Chance decides who gets the tea and who gets warm water. The tea group is ill for significantly fewer days. Which conclusion is allowed?
+* The tea shortens colds for patients like these. :: Random assignment, but no random sample.
+- The tea shortens colds for all people in the country. :: The patients are volunteers from one hospital. ::: Spoke about a population without a random sample.
+- The tea and shorter colds are associated for all people in the country. :: The population is still too wide. ::: Corrected the wrong part of the claim.
+- There is no conclusion about the tea, because the patients agreed to take part. :: They did not choose the drink. ::: Mixed up agreeing to a study with choosing a treatment.
+~plan Check the cause and the population one after the other.
+>> Drink given by chance: a cause is allowed || First check.
+~rule Cause and effect
+>> Volunteers from one hospital: only people like them || Second check.
+~rule Generalizing
+~check The group with warm water makes sure that a warm drink alone is not the reason.
+@@mcq 7 | Common mistake
+In a study, the difference between two groups is $0.8$ points. In $1000$ simulated trials with chance alone, $9$ gave a difference of $0.8$ or more. A student says, "$0.8$ is so small that it is surely just chance." What is right?
+* The difference is significant, because chance alone gives it in only $0.9\%$ of the trials. :: The simulation decides, not the size.
+- The student is right, because $0.8$ is less than $5$. :: The $5\%$ is compared with the trials, not with the points. ::: Compared the difference with $5$.
+- The student is right, because $9$ is more than $5$. :: $9$ of $1000$ is $0.9\%$. ::: Compared a count with a percent.
+- Nothing can be said without the names of the groups. :: The simulation gives enough information. ::: Did not use the given results.
+~plan "Small" and "due to chance" are two different things. Use the result of the simulation for the second.
+>> $\dfrac{9}{1000} = 0.9\% < 5\%$ || Compare the percent with the limit.
+~rule Statistically significant
+~check The difference is real, but it may still be too small to matter in daily life.
+?? 9/1000==0.009
+@@frq 1 | On-level | A question for a town
+The mayor of a town asks, "Are people happy here?"
+(a) [2] Give two reasons why this is not a good statistical question.
+~plan Check if it is clear who is asked and what is measured.
+>> "People" is not clear: all adults, or children and visitors too? || Look for the population. || R1
+>> "Happy" is not something that can be measured directly || Look for the variable. || R1
+~rule Statistical question
+~check Two workers of the mayor could collect very different data for this question.
+= Neither the population nor the variable is clear
+?? True
+(b) [2] Write a better question.
+~plan Name the population and a variable with clear values.
+>> "On a scale from $1$ to $10$, how happy are adults who live in this town with their life?" || Write the question. || A1
+>> Population: adults of the town. Variable: a number from $1$ to $10$ || Check that both are clear. || A1
+~rule Statistical question
+~check The answers are numbers that vary, so a mean or a histogram makes sense.
+= For example: "On a scale from $1$ to $10$, how happy are the adults of this town with their life?"
+?? True
+(c) [2] Of $240$ adults chosen at random, $150$ give an answer of $7$ or more. Write a conclusion for the town.
+~plan Find the percent, then speak carefully about the population.
+>> $\dfrac{150}{240} = 62.5\%$ || Find the percent in the sample. || A1
+~rule Relative frequency
+>> About $62.5\%$ of the adults in this town would probably give an answer of $7$ or more || Speak about the population with "about". || A1
+~rule Generalizing
+~check Another sample of $240$ adults would give a slightly different percent.
+= About $62.5\%$ of the town's adults would probably answer $7$ or more
+?? 150/240==0.625
+@@frq 2 | On-level | Prizes at a concert
+At a concert with $5000$ visitors, $20$ will win a prize. Three methods are suggested.
+
+- Method 1: the first $20$ visitors at the gate
+- Method 2: the $20$ visitors who shout the loudest
+- Method 3: $20$ different random numbers from $1$ to $5000$ that are printed on the tickets
+
+(a) [3] Name the kind of sample in each method.
+~plan For each method, ask who or what decides.
+>> Method 1: convenience || The first ones are easy to find. || A1
+~rule Convenience sample
+>> Method 2: voluntary response || They decide to shout. || A1
+~rule Voluntary response sample
+>> Method 3: simple random sample || Chance decides. || A1
+~rule Simple random sample
+~check Only in Method 3 can a quiet visitor who comes late win as easily as anyone else.
+= Convenience; voluntary response; simple random sample
+?? True
+(b) [1] What is the chance of one visitor in Method 3?
+~plan $20$ of the $5000$ tickets win, and all tickets are alike.
+>> $\dfrac{20}{5000} = 0.004$ || Divide the prizes by the tickets. || A1
+~rule Relative frequency
+~check This is one prize for every $250$ visitors.
+= $0.004$
+?? 20/5000==0.004 and 5000/20==250
+(c) [2] A visitor complains, "The $20$ winners all have numbers above $1000$, so the choice was not random." Reply.
+~plan Ask what a random choice promises and what it does not.
+>> Chance does not promise an even mix in every sample || Explain. || R1
+>> $80\%$ of the tickets have such numbers, so this can happen, although it is rare || Use the numbers. || R1
+~rule Simple random sample
+~check The probability of $20$ winners above $1000$ is about $0.8^{20} = 0.0115$, small but not $0$.
+= A random sample need not be evenly spread; $80\%$ of the numbers are above $1000$
+?? near(0.8**20,0.0115) and 4000/5000==0.8
+@@frq 3 | Advanced | Three polls before a vote
+A town votes on a new airport. Before the vote there are three polls.
+
+| ¦ How ¦ Answers ¦ For
+| Poll 1 ¦ Online, open to all ¦ $9000$ ¦ $31\%$
+| Poll 2 ¦ At the business center ¦ $400$ ¦ $74\%$
+| Poll 3 ¦ Random sample of voters, by phone ¦ $600$ ¦ $52\%$
+
+In the vote, $54\%$ are for the airport.
+(a) [3] Name the problem of Poll 1 and of Poll 2, and explain the direction of each error.
+~plan Compare each poll with $54\%$, then ask who took part.
+>> Poll 1: voluntary response. People against the airport are angry and answer more often, so $31\%$ is too low || Explain Poll 1. || A1
+~rule Voluntary response sample
+>> Poll 2: convenience sample || Name the problem. || A1
+~rule Convenience sample
+>> People at a business center gain more from an airport, so $74\%$ is too high || Explain the direction. || R1
+~check The errors go in opposite directions, $23$ points down and $20$ points up.
+= Poll 1: voluntary response, too low; Poll 2: convenience sample, too high
+?? 54-31==23 and 74-54==20
+(b) [2] Poll 3 was not exactly right either. Was it a bad poll?
+~plan Think about what a random sample can promise.
+>> No, $52\%$ is close to $54\%$ || Compare. || A1
+>> Every random sample differs a little from the population by chance || Explain. || R1
+~rule Generalizing
+~check An error of $2$ points is far smaller than those of the other two polls.
+= No, small differences by chance are normal
+?? 54-52==2
+(c) [2] In Poll 3 the question was, "Do you support the new airport, which will bring $3000$ jobs?" What could this do, and how do you explain that the poll was still close?
+~plan Look at the words, then remember that this is only one of many things that can affect a result.
+>> The words about jobs push people toward "yes" || Name the response bias. || A1
+~rule Response bias
+>> Another error may have pushed the other way, for example people for the airport not answering the phone || Two errors can cancel. || R1
+~check A poll with two errors that cancel is luck and cannot be trusted the next time.
+= It pushes toward "yes"; another error may have canceled it by luck
+?? True
+@@frq 4 | On-level | Gardens and age
+A doctor notices that people who work in a garden live longer.
+(a) [2] Describe an observational study about this.
+~plan Watch and compare, without changing what people do.
+>> Ask many people if they work in a garden || Find the groups as they are. || A1
+>> Write down how old they get, and compare the groups || Compare the result. || A1
+~rule Observational study
+~check The doctor tells nobody to start or stop, so it is not an experiment.
+= Ask who gardens, follow the people, and compare how long they live
+?? True
+(b) [2] Name a confounding variable with its two links.
+~plan Find something that makes gardening more likely and life longer.
+>> Good health: healthy people are able to work in a garden || Link it with gardening. || R1
+>> And healthy people live longer anyway || Link it with the length of life. || R1
+~rule Confounding
+~check People who are already very ill cannot garden, so they are all in the other group.
+= Health: it makes gardening possible and life longer
+?? True
+(c) [2] Why is an experiment hardly possible?
+~plan Imagine the treatment and how long it would take.
+>> People would have to garden, or not garden, for many years because a researcher says so || Describe the treatment. || R1
+>> Few would agree, and the result would come only after decades || Give the practical problem. || R1
+~rule Experiment
+~check A shorter experiment could measure something else, such as blood pressure after $3$ months.
+= Nobody can tell people to garden or not for their whole life
+?? True
+@@frq 5 | On-level | A faster way to school
+A bus company tests a new route with $20$ trips on the old route and $20$ on the new one.
+(a) [2] The company drives the old route in the rainy season and the new route in the dry season. What is the problem?
+~plan Look for something that changes together with the route.
+>> The season changes together with the route || Name the second variable. || A1
+>> Rain slows traffic, so a faster trip may come from dry roads and not from the route || Explain. || R1
+~rule Confounding
+~check Even the old route would be faster in the dry season.
+= Route and season are confounded
+?? True
+(b) [3] Design a better experiment with the same $40$ trips.
+~plan Let chance decide on which day each route is used, and keep the rest alike.
+>> Choose $40$ school days in the same season || Keep the season the same. || A1
+~rule Control
+>> Let chance choose $20$ of the days for the new route, and use the old route on the others || Assign at random. || A1
+~rule Random assignment
+>> Same driver, bus and starting time. Compare the mean times || Control and compare. || A1
+>> [[flow 40 days | 20 | Old route | 20 | New route | Compare times]] || Draw the plan.
+~check Rainy and dry days, busy Mondays and quiet Fridays are now spread over both routes by chance.
+= $40$ days in one season, $20$ chosen at random for each route, same bus and time; compare the means
+?? 20+20==40
+(c) [1] Why not use just one trip on each route?
+~plan Think about one accident on the road.
+>> One unusual trip would decide the result, so many trips are needed || Name the principle, replication. || R1
+~rule Replication
+~check With $20$ trips, one trip that is $20$ minutes late changes the mean by only $1$ minute.
+= One unusual trip would have too much influence
+?? 20/20==1
+@@frq 6 | On-level | Homework by hand
+Study 1: A random sample of $250$ of a school's students is asked if they write homework by hand or on a computer. Those who write by hand have better grades. Study 2: $70$ volunteers are assigned at random to one of the two ways for a term. There is no significant difference in their grades.
+(a) [2] What can be concluded from Study 1?
+~plan Random sample, but the students had chosen their own way.
+>> At this school, writing by hand and better grades are associated || Claim an association for the school. || A1
+~rule Generalizing
+>> It does not show that writing by hand is the cause || Limit the claim. || A1
+~rule Observational study
+~check Careful students may like to write by hand and may also learn more.
+= An association for the students of this school, not a cause
+?? True
+(b) [2] What can be concluded from Study 2?
+~plan Chance made the groups, but the result was not significant.
+>> There is no convincing evidence that the way of writing changes the grades || Use the result. || A1
+~rule Statistically significant
+>> For students like these volunteers || Limit the group. || A1
+~rule Generalizing
+~check This is not a proof that there is no effect at all. A larger study might find a small one.
+= No convincing evidence of an effect, for students like these
+?? True
+(c) [2] How can both results be true at the same time?
+~plan Ask what differs between the groups in Study 1 but not in Study 2.
+>> In Study 1, students who write by hand may differ in other ways, such as being more careful || Name a confounding variable. || R1
+~rule Confounding
+>> In Study 2, chance spreads careful students over both groups, so this difference disappears || Use the random assignment. || R1
+~rule Random assignment
+~check So the better grades in Study 1 probably come from the students and not from the pen.
+= Study 1 mixes the way of writing with the kind of student; Study 2 does not
+?? True
+@@frq 7 | On-level | Better aim with music?
+$40$ basketball players are assigned at random to shoot with music or in silence, $20$ in each group. Each player shoots once. With music $14$ hit, and without music $11$ hit.
+(a) [1] Find the difference between the percents.
+~plan Both groups have $20$ players.
+>> $\dfrac{14}{20} - \dfrac{11}{20} = \dfrac{3}{20} = 15\%$ || Subtract the shares. || A1
+~rule Relative frequency
+~check One player is $5\%$ of a group, and the counts differ by three players.
+= $15$ percentage points
+?? 14/20-11/20-0.15<1e-9 and Rational(3,20)==Rational(15,100)
+(b) [2] In $250$ trials with mixed cards, the difference was $15$ percentage points or more in $65$ trials. Find the percent.
+~plan Divide by the number of trials.
+>> $\dfrac{65}{250}$ || Use the trials that are at least as extreme. || M1
+~rule Simulation
+>> $= 26\%$ || Change to a percent. || A1
+~check A quarter of $250$ is $62.5$, so a little more than $25\%$ is right.
+= $26\%$
+?? 65/250==0.26
+(c) [3] A coach says, "Music helps, so we will always play it." Write a reply that uses the result.
+~plan Compare with $5\%$, then say what this means for the coach's claim.
+>> $26\% > 5\%$, so the difference is not significant || Compare. || A1
+~rule Statistically significant
+>> Chance alone gives such a difference in about one trial in four || Explain in plain words. || R1
+>> So there is no convincing evidence that music helps, but it is also not proved that it does not || Give a careful conclusion. || A1
+~check With more players or more shots for each player, a real effect would be easier to see.
+= Not significant ($26\% > 5\%$): no convincing evidence that music helps
+?? 0.26>0.05
+@@frq 1,2,3 | Multistage | How far do they live?
+A university has $12\,000$ students. A group wants to find how far students live from the campus.
+(a) [2] Name the variable, and explain why the question is statistical.
+~plan Say what is written down for each student and if it varies.
+>> The distance from home to the campus || Name the variable. || A1
+>> The distance varies from student to student || Give the reason. || R1
+~rule Statistical question
+~check Distances can be shown in a histogram, probably with a tail to the right.
+= Distance from home to campus; it varies
+?? True
+(b) [2] Mint suggests asking $100$ students in the campus dormitory. What would go wrong?
+~plan Ask where these students live.
+>> They all live on the campus, so the distances would be much too short || Give the direction. || R1
+>> It is a convenience sample, and students who live elsewhere have no chance || Name the problem. || A1
+~rule Undercoverage
+~check The mean of these answers would be close to $0$ km.
+= Convenience sample; the distances would be far too short
+?? True
+(c) [3] Describe how to choose a simple random sample of $100$ students.
+~plan Use a complete list and a generator.
+>> Get the list of all students and number them from $1$ to $12\,000$ || Prepare the list. || A1
+>> Let a generator choose numbers from $1$ to $12\,000$ and skip repeats || Let chance choose. || A1
+>> Stop at $100$ different numbers, and contact these students || Finish the sample. || A1
+~rule Random numbers
+~check Each student has the chance $\dfrac{100}{12\,000}$, less than $1\%$, and it is the same for all.
+= Number the full list, use random numbers without repeats, stop at $100$
+?? 100/12000<0.01
+(d) [2] Of the $100$, only $58$ answer. The question was sent as "How far do you live from the campus? (Answer in our app.)" Why could the mean be wrong in spite of the random sample?
+~plan The choice was fair. Think about the students who did not answer.
+>> Nonresponse: $42$ students are missing || Name the problem. || A1
+~rule Nonresponse bias
+>> Students who live far away may use the app less, so their long distances are missing || Say how they may differ. || R1
+~check If the $42$ lived just as far away as the others, the mean would still be fine.
+= $42$ did not answer, and they may live farther away than the others
+?? 100-58==42
+@@frq 4,5 | Multistage | Blue light in the evening
+Many people use a screen before they sleep. A researcher thinks that glasses that block blue light help people fall asleep faster.
+(a) [2] The researcher asks $150$ people who already own such glasses. They fall asleep faster than $150$ people without them. Name the kind of study and a confounding variable.
+~plan The people bought the glasses themselves. Ask who buys such glasses.
+>> Observational study || Name the design. || A1
+~rule Observational study
+>> People who buy the glasses care more about sleep, so they may also go to bed at regular times || Name the variable and its links. || R1
+~rule Confounding
+~check Regular times help people to fall asleep with or without glasses.
+= Observational study; for example, regular sleep times
+?? True
+(b) [3] Now $60$ volunteers take part in an experiment. Describe it. Include glasses with clear lenses.
+~plan Both groups should wear glasses, so that only the lenses differ.
+>> Number the volunteers. A generator chooses $30$ for the glasses that block blue light || Assign at random. || A1
+~rule Random assignment
+>> The other $30$ wear glasses with clear lenses for the same time each evening || Use a control group. || A1
+~rule Control group
+>> Compare the mean time to fall asleep after two weeks || Compare. || A1
+>> [[flow 60 volunteers | 30 | Block blue light | 30 | Clear lenses | Compare times]] || Draw the plan.
+~check Wearing glasses at all could change how people behave in the evening. Now it does so in both groups.
+= Random groups of $30$: blocking or clear lenses, same time each evening; compare the times
+?? 30+30==60
+(c) [2] Why are the volunteers not told which glasses they have?
+~plan Think about what people do when they believe in a treatment.
+>> People who think that they have the real glasses may relax and fall asleep faster || Name the effect of hope. || R1
+>> If nobody knows, this effect is the same in both groups || Say why it helps. || R1
+~rule Control
+~check If they were told, belief and lenses would be mixed.
+= Belief could change the result; now it is the same in both groups
+?? True
+(d) [1] Three volunteers in one group stop after a day. Which principle makes the experiment still useful?
+~plan Think about how many people are left.
+>> Replication, because $27$ people are left in this group || Name the principle. || A1
+~rule Replication
+~check In a group of only $4$ people, the loss of $3$ would end the experiment.
+= Replication
+?? 30-3==27
+@@frq 6,7 | Multistage | Smaller plates
+A hotel wants to waste less food. Chance decides for each of $50$ breakfast days if small or large plates are used, $25$ days each. The mean waste is $6.2$ kg with small plates and $8.0$ kg with large plates.
+(a) [1] Find the difference between the means.
+~plan Subtract the smaller mean from the larger one.
+>> $8.0 - 6.2 = 1.8$ kg || Subtract. || A1
+~rule Comparing groups
+~check Small plates save a bit more than a fifth of $8$ kg, since $\dfrac15 \times 8 = 1.6$.
+= $1.8$ kg
+?? near(8-6.2,1.8)
+(b) [3] The graph shows the difference in $100$ simulated trials with chance alone. Is the real difference significant?
+
+[[bars 2 7 16 24 23 17 8 3 0 | -2 -1.5 -1 -0.5 0 0.5 1 1.5 2 | xl Difference (kg), to the nearest 0.5 | yl Trials | vals]]
+~plan Look for trials that are at least as far out as $1.8$ kg.
+>> $1.8$ rounds to $2$, and the bar at $2$ has $0$ trials || Find the right bar. || M1
+~rule Simulation
+>> $\dfrac{0}{100} = 0\% < 5\%$ || Compare with the limit. || A1
+~rule Statistically significant
+>> Yes, the difference is significant || State the result. || A1
+~check Even the bar at $1.5$ has only $3$ trials, so $3\%$ of the trials reached about $1.5$ kg or more.
+= Yes: none of the $100$ trials reached it
+?? 2+7+16+24+23+17+8+3+0==100
+(c) [2] Can the hotel say that small plates cause less waste? Explain.
+~plan Check how the days were given to the plates.
+>> Yes || State the answer. || A1
+>> The plates were assigned to the days at random, and the difference is significant || Give both reasons. || R1
+~rule Cause and effect
+~check Days with many guests were spread over both kinds of plates by chance.
+= Yes: random assignment and a significant difference
+?? True
+(d) [2] The hotel's owner has $30$ other hotels in many countries. Can the result be used for them?
+~plan Ask where the data come from.
+>> Not directly, because the $50$ days were all in one hotel || Check the sample. || A1
+>> Guests and food in other hotels may be different, so the test should be repeated there || Say what may differ. || R1
+~rule Generalizing
+~check A hotel without a buffet, for example, would have no plates that guests fill themselves.
+= Not directly; the data are from one hotel only
+?? True

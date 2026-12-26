@@ -7,8 +7,7 @@ What is the right order of the statistical process?
 - Ask a question, make a conclusion, collect data, analyze the data :: The conclusion must come from the data. ::: Decided on the answer first.
 - Analyze the data, collect data, ask a question, make a conclusion :: There is nothing to analyze yet. ::: Mixed up the order of the middle steps.
 ~plan Ask for each step what it needs before it can begin.
->> [[flow Question | Collect data | Analyze data | Conclusion]] || Every arrow means "is needed for".
->> Question, data, analysis, conclusion || Read the plan from the start.
+>> Question $\to$ data $\to$ analysis $\to$ conclusion || Read each arrow as "is needed for".
 ~rule Statistical process
 ~check A conclusion needs an analysis, an analysis needs data, and data need a question.
 @@mcq Common mistake

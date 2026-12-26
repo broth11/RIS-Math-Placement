@@ -37,7 +37,7 @@ const COURSES = {
     later: ['Exponential and Logarithmic Functions', 'Non-Right Triangle Trigonometry', 'Circular Functions', 'Sets, Venn Diagrams and Probability']},
   'ib-maa-sl': {name: 'IB MAA SL', based: 'Math 10 Regular', units: ['t1', 't2', 't3', 't4'], first: 5,
     later: ['Exponential and Logarithmic Functions', 'Non-Right Triangle Trigonometry', 'Circular Functions', 'Sets, Venn Diagrams and Probability']},
-  'ap-statistics': {name: 'AP Statistics', based: 'Statistics & Data Science', units: ['s2', 's3', 's4', 's6'], first: 7, later: []},
+  'ap-statistics': {name: 'AP Statistics', based: 'Statistics & Data Science', units: ['s1', 's2', 's3', 's4', 's6'], first: 7, later: []},
   'ap-calculus': {name: 'AP Calculus AB or BC', based: 'AP Precalculus', units: ['p1', 'p2', 'p3', 'p4'], first: 5, later: []},
 };
 // Unit 0 is one set of pages; each course sees the ones it needs. Pages 3, 19 and 20 are the three versions of final-answer accuracy.

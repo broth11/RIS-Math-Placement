@@ -642,3 +642,20 @@ Generalizing | a random sample lets you speak about the population it came from 
 Cause and effect | random assignment and a significant difference allow a claim of cause | The groups were alike at the start, so the treatment is the best explanation.
 Simulation | repeat a chance model many times and see which results are common | It shows what can happen by chance alone.
 Statistically significant | a result that would happen by chance alone less than $5\%$ of the time | When chance is a poor explanation, there is convincing evidence of something else.
+
+# Probability (AP Statistics, Unit 5)
+Long-run proportion | a probability is the proportion of times an event happens over many, many trials | Single results cannot be predicted, but their proportion settles down as the trials go on.
+Law of large numbers | with more and more trials, the proportion gets closer to the probability | Early streaks are not paid back. They only count for less and less among many trials.
+Estimate from trials | $P(A) \approx \dfrac{\text{trials with } A}{\text{all trials}}$ | The proportion in many trials is close to the long-run proportion.
+Equally likely outcomes | $P(A) = \dfrac{\text{outcomes in } A}{\text{all outcomes}}$ | Each outcome has the same share of the total $1$, so counting them is enough.
+Mutually exclusive events | $P(A \text{ or } B) = P(A) + P(B)$ when $A$ and $B$ cannot happen together | With no overlap, no outcome is counted twice.
+General addition rule | $P(A \text{ or } B) = P(A) + P(B) - P(A \text{ and } B)$ | The sum counts the overlap twice, so take it away once.
+Regions of a Venn diagram | overlap first, then "only $A$" $= A - $ overlap, and all regions add to the total | Each outcome lies in exactly one region.
+Conditional probability rule | $P(A \mid B) = \dfrac{P(A \text{ and } B)}{P(B)}$ | Knowing $B$ makes $B$ the new whole, and only the part of $A$ inside $B$ still counts.
+Multiplication of independent events | $P(A \text{ and } B) = P(A) \times P(B)$ | If $A$ does not change the chance of $B$, the same share of the cases with $A$ also has $B$.
+General multiplication rule | $P(A \text{ and } B) = P(A) \times P(B \mid A)$ | Take the share with $A$, then the share of those that also has $B$.
+Paths of a tree diagram | multiply along a path, add the paths that count | Along a path all steps happen, and different paths cannot happen together.
+Multiplication principle | $m$ ways for one choice and $n$ ways for the next give $m \times n$ ways | Every first choice can be joined with every second choice.
+Order matters or not | arrangements, codes, ranks: permutations; groups, teams, hands: combinations | Ask if a swap of two members gives a new result.
+Permutations formula | ${}_{n}P_{r} = \dfrac{n!}{(n - r)!} = n(n - 1)\cdots$ ($r$ factors) | There is one choice fewer for each new place.
+Combinations formula | ${}_{n}C_{r} = \dfrac{{}_{n}P_{r}}{r!} = \dfrac{n!}{r!\,(n - r)!}$ | Each group of $r$ was counted once for every one of its $r!$ orders.
