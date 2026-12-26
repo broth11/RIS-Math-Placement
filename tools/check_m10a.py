@@ -7,7 +7,7 @@ import re as regex, sys
 from itertools import combinations, permutations
 from math import perm
 from pathlib import Path
-from scipy.stats import binom as _b, norm as _n
+from scipy.stats import binom as _b, linregress as _l, norm as _n
 from sympy import *
 
 x, y = symbols('x y')
@@ -30,6 +30,14 @@ def bpdf(n, p, k): return _b.pmf(k, n, p)
 def bcdf(n, p, k): return _b.cdf(k, n, p)
 def ncdf(lo, hi, m, s): return _n.cdf(float(hi), m, s) - _n.cdf(float(lo), m, s)
 def invn(area, m, s): return _n.ppf(area, m, s)
+def lin(xs, ys):
+    "The least-squares line of the data: its slope, intercept and correlation."
+    f = _l(xs, ys)
+    return f.slope, f.intercept, f.rvalue
+def expfit(xs, ys):
+    "The calculator's exponential model a * b^x: the values of a and b."
+    f = _l(xs, [_f(log(y)) for y in ys])
+    return _f(exp(f.intercept)), _f(exp(f.slope))
 
 ROOT = Path(__file__).resolve().parent.parent / 'content'
 bad = total = 0

@@ -1,0 +1,301 @@
+@@mcq 1 | First step
+The table gives the distribution of $X$, the number of boats that leave a pier in an hour.
+
+| $x$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$
+| $P(x)$ ¦ $0.25$ ¦ $c$ ¦ $2c$ ¦ $0.15$
+
+What is $P(X \le 2)$?
+* $0.45$ :: First $c = 0.2$, then add two probabilities.
+- $0.2$ :: This is $c$, the chance of exactly $2$. ::: Stopped after finding $c$.
+- $0.25$ :: $2$ is included. ::: Used "fewer than $2$".
+- $0.65$ :: The second value has probability $c$, not $2c$. ::: Added $2c$ to $0.25$.
+~plan The probability needs $c$, and the fixed total gives it.
+>> $0.25 + c + 2c + 0.15 = 1$, so $c = 0.2$ || Make the probabilities add to $1$.
+~rule Probability distribution
+>> $0.25 + 0.2 = 0.45$ || Add the probabilities of $1$ and $2$.
+~check The other two values have $0.4 + 0.15 = 0.55$.
+?? near(0.25+0.2+0.4+0.15,1)
+@@mcq 2 | Exam style
+A stall owner earns $600$ baht on a dry day and loses $150$ baht on a rainy day. It rains with probability $0.4$. What is the expected profit for a day?
+* $300$ baht :: $360 - 60$.
+- $420$ baht :: A loss has a negative sign. ::: Added the loss as if it were a gain.
+- $225$ baht :: The two kinds of day are not equally likely. ::: Took half of $600 - 150$.
+- $150$ baht :: Check which probability goes with which day. ::: Swapped the probabilities of rain and no rain.
+~plan Two results with their probabilities make a small distribution. Keep the sign of the loss.
+>> $600(0.6) + (-150)(0.4)$ || Weight each result by its probability.
+~rule Mean of a random variable
+>> $= 360 - 60 = 300$ || Work out the products.
+~check In $10$ days: $6 \times 600 - 4 \times 150 = 3000$ baht, or $300$ a day.
+?? 600*0.6-150*0.4==300
+@@mcq 3 | Conclusion
+Beam throws darts until the target is hit $3$ times. Let $X$ be the number of throws. Why is $X$ **not** binomial?
+* The number of throws is not fixed. :: It depends on the results.
+- Each throw has more than two outcomes. :: Each dart hits the target or misses it. ::: Did not reduce the results to success and failure.
+- The throws cannot be independent. :: Nothing in the question says so. ::: Assumed a dependence that is not described.
+- Three hits are too few. :: There is no such condition. ::: Mixed up the target of $3$ hits with the number of trials.
+~plan Compare the situation with the four conditions and find the one that is broken.
+>> Beam stops after the third hit, which can be the 3rd throw, the 10th throw or later || Look at the number of trials.
+~rule Binomial conditions
+~check The number of hits in exactly $10$ throws would be a binomial variable.
+@@mcq 4 | Common mistake
+In a city, $30\%$ of adults ride a bicycle to work. $18$ adults are chosen at random. What is the probability that at least $8$ of them ride a bicycle to work? Give the answer to $3$ significant figures.
+* $0.141$ :: Use Lower $8$ and Upper $18$.
+- $0.0596$ :: $8$ must be included. ::: Used "more than $8$".
+- $0.940$ :: This is the chance of $8$ or fewer. ::: Used the wrong side.
+- $0.0811$ :: This is the chance of exactly $8$. ::: Used Bpd for one value.
+~plan "At least $8$" starts at $8$ and goes up to $18$.
+>> [[binom 18 0.3 | to 13 | hl 8 18 | br $X \ge 8$ | xl $x$, number who ride]]
+>> $P(8 \le X \le 18) = 0.141 \; (0.140683\ldots)$ || Use Bcd with Numtrial $18$, $p = 0.3$.
+~rule Binomial on the calculator | Lower $8$, Upper $18$
+~check The mean is $5.4$ and the standard deviation $1.94$, so $8$ is more than one standard deviation up.
+?? near(1-bcdf(18,0.3,7),0.141) and near(1-bcdf(18,0.3,8),0.0596) and near(bcdf(18,0.3,8),0.940) and near(bpdf(18,0.3,8),0.0811)
+@@mcq 5 | Key idea
+$X$ is binomial with $p = 0.05$. What is the smallest $n$ for which a normal approximation is allowed by the Large Counts condition?
+* $200$ :: Then $np = 10$.
+- $10$ :: Multiply by $p$. ::: Used the limit itself as the sample size.
+- $11$ :: The successes are the rare outcome. ::: Used only $n(1 - p) \ge 10$.
+- $30$ :: This gives an expected $1.5$ successes. ::: Used a limit from another topic.
+~plan Of the two expected counts, the smaller one decides. With $p = 0.05$ it is the number of successes.
+>> $0.05n \ge 10$ || Write the condition for the successes.
+~rule Large Counts condition | $p = 0.05$
+>> $n \ge 200$ || Divide by $0.05$.
+~check With $n = 200$ there are $190$ expected failures, more than enough.
+?? near(10/0.05,200)
+@@frq 1 | On-level | Broken elevators
+Let $X$ be the number of elevators out of order in a building on a random day.
+
+| $x$ ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$
+| $P(x)$ ¦ $0.35$ ¦ $k$ ¦ $0.20$ ¦ $0.15$
+
+Give rounded answers to $4$ decimal places.
+(a) [1] Show that $k = 0.30$.
+~plan Use the total of the row.
+>> $k = 1 - (0.35 + 0.20 + 0.15) = 0.30$ || Subtract the known probabilities from $1$. || A1
+~rule Probability distribution
+~check Together the four probabilities make $0.35 + 0.30 + 0.20 + 0.15 = 1$.
+= $k = 0.30$, as given
+?? near(1-0.7,0.3)
+(b) [3] Find the mean of $X$ and interpret it.
+~plan Weight each number of elevators, then describe the result over many days.
+>> $0(0.35) + 1(0.30) + 2(0.20) + 3(0.15)$ || Write the sum of the products. || M1
+~rule Mean of a random variable
+>> $= 1.15$ || Add $0.30$, $0.40$ and $0.45$. || A1
+>> Over many days, about $1.15$ elevators a day are out of order on average || Refer to the long run and the context. || A1
+~check In $100$ days this makes $115$ broken elevators.
+= $1.15$: the long-run average number out of order in a day
+?? near(0.3+0.4+0.45,1.15)
+(c) [2] Given that at least one elevator is out of order, find the probability that all $3$ are.
+~plan The days with no problem are ruled out, so the total becomes smaller.
+>> $\dfrac{0.15}{1 - 0.35}$ || Divide by the probability of at least one. || M1
+~rule Conditional probability | $A$: all three; $B$: at least one
+>> $= 0.2308 \; (0.230769\ldots)$ || Work out $\dfrac{0.15}{0.65}$. || A1
+~check The new value is greater than $0.15$, because fewer days are left.
+= $0.2308$
+?? near(0.15/0.65,0.2308)
+@@frq 2 | On-level | A prize wheel
+A phone shop has a wheel. A customer pays $180$ baht to spin it and gets nothing with probability $0.6$, a cover worth $200$ baht with probability $0.3$, or headphones worth $1000$ baht with probability $0.1$. Give rounded answers to $3$ significant figures.
+(a) [2] Find the expected value of the prize.
+~plan Weight the value of each prize by its probability.
+>> $0(0.6) + 200(0.3) + 1000(0.1)$ || Multiply each value by its probability. || M1
+~rule Mean of a random variable
+>> $= 160$ baht || Add $60$ and $100$. || A1
+~check The large prize adds the most, although it is rare.
+= $160$ baht
+?? 60+100==160
+(b) [3] Find the standard deviation of the value of the prize.
+~plan Average the squared distances from $160$ and take the root.
+>> $(0-160)^2(0.6) + (200-160)^2(0.3) + (1000-160)^2(0.1)$ || Weight the squared distances. || M1
+~rule SD of a random variable | $\mu = 160$
+>> $= 86\,400$ || Add $15\,360$, $480$ and $70\,560$. || A1
+>> $\sigma = 294 \; (293.938\ldots)$ baht || Take the square root. || A1
+~check The spread is greater than the mean, as expected when a few prizes are very large.
+= $294$ baht
+?? near(0.6*160**2+0.3*40**2+0.1*840**2,86400) and near(sqrt(86400),294)
+(c) [1] Is it a good idea for a customer to spin many times? Use expected value.
+~plan Compare the expected prize with the price of a spin.
+>> No, a customer loses $180 - 160 = 20$ baht a spin on average || Use the expected net gain. || R1
+~rule Fair game
+~check In $50$ spins the average loss adds up to about $1000$ baht.
+= No, the expected net gain is $-20$ baht
+?? 180-160==20
+@@frq 3 | On-level | Penalty kicks
+A player scores with probability $0.75$ in each penalty kick, independently. The player takes $6$ kicks. Give rounded answers to $4$ decimal places.
+(a) [2] Find the probability of scoring exactly $5$ times.
+~plan Five goals and one miss, and the miss can come at any of the six kicks.
+>> $\dbinom65(0.75)^5(0.25)$ || Put $x = 5$ into the formula. || M1
+~rule Binomial formula | $n = 6$, $x = 5$, $p = 0.75$
+>> $= 0.3560 \; (0.355957\ldots)$ || Work out the product. || A1
+~check The mean is $4.5$ goals, so $5$ should be among the most likely results.
+= $0.3560$
+?? near(bpdf(6,0.75,5),0.3560)
+(b) [2] Find the probability of scoring at least $5$ times.
+~plan Only two results count, so add them.
+>> $0.355957\ldots + 0.75^6$ || Add the chance of six goals to the answer of part (a). || M1
+~rule Addition principle
+>> $= 0.5339 \; (0.533935\ldots)$ || Add $0.177978\ldots$ || A1
+~check Bcd with Lower $5$ and Upper $6$ agrees.
+= $0.5339$
+?? near(1-bcdf(6,0.75,4),0.5339)
+(c) [2] The coach says that the chance of a goal falls when the player gets tired. Explain what this means for your model.
+~plan Match the coach's remark with one of the conditions.
+>> The probability would not be the same for each kick || Name the condition that fails. || R1
+~rule Binomial conditions
+>> The number of goals would then not be binomial, and the answers would be too high || Say what happens to the results. || R1
+~check With a lower chance in the last kicks, five or six goals are less likely.
+= The model needs the same $p$ for every kick, so it would not hold
+?? True
+@@frq 4 | On-level | Wrong orders
+$15\%$ of the orders at a busy restaurant have a mistake. On one evening there are $30$ orders. Assume that the orders are independent. Give rounded answers to $3$ significant figures.
+(a) [2] Find the mean and the standard deviation of the number of orders with a mistake.
+~plan The number of mistakes is binomial with $30$ trials.
+>> $\mu = 30(0.15) = 4.5$ || Use $np$. || A1
+>> $\sigma = \sqrt{30(0.15)(0.85)} = 1.96 \; (1.95576\ldots)$ || Use $\sqrt{np(1 - p)}$. || A1
+~rule Mean and SD of a binomial variable | $n = 30$, $p = 0.15$
+~check $\sigma^2 = 3.825$ is $85\%$ of the mean.
+= $\mu = 4.5$, $\sigma = 1.96$
+?? near(30*0.15,4.5) and near(sqrt(3.825),1.96)
+(b) [1] Find the probability of exactly $3$ mistakes.
+~plan One value only, so Bpd is enough.
+>> $P(X = 3) = 0.170 \; (0.170259\ldots)$ || Let $X$ be the number of mistakes. Use Bpd with $x = 3$, Numtrial $30$, $p = 0.15$. || A1
+~rule Binomial on the calculator | $x = 3$
+~check $3$ is one of the values closest to the mean, so about one chance in six is reasonable.
+= $0.170$
+?? near(bpdf(30,0.15,3),0.170)
+(c) [3] A meal is free when an order has a mistake. The restaurant prepared $6$ extra meals. Find the probability that these are not enough.
+~plan The meals run out when there are $7$ mistakes or more.
+>> [[binom 30 0.15 | to 14 | hl 7 30 | br $X \ge 7$ | xl $x$, number of mistakes]]
+>> $P(X \ge 7) = 1 - P(X \le 6)$ || Use the opposite event. || M1
+~rule Complement rule | the event is $7$ or more mistakes
+>> $= 1 - 0.847419\ldots$ || Use Bcd with Lower $0$, Upper $6$. || A1
+~rule Binomial on the calculator | Lower $0$, Upper $6$
+>> $= 0.153 \; (0.152580\ldots)$ || Subtract from $1$. || A1
+~check $7$ is $1.28$ standard deviations above the mean, so a chance near $15\%$ fits.
+= $0.153$
+?? near(1-bcdf(30,0.15,6),0.153)
+@@frq 5 | On-level | Contact lenses
+In a large company, $20\%$ of the workers wear contact lenses. A random sample has $250$ workers. Give rounded answers to $4$ decimal places.
+(a) [2] Show that a normal approximation is suitable for the number of workers with contact lenses.
+~plan Find the expected number with and without lenses.
+>> $250(0.2) = 50$ and $250(0.8) = 200$ || Work out both counts. || M1
+~rule Large Counts condition | $n = 250$, $p = 0.2$
+>> Both are at least $10$ || Compare with the limit. || R1
+~check $50 + 200 = 250$, the whole sample.
+= $50 \ge 10$ and $200 \ge 10$
+?? 250*0.2==50
+(b) [4] Use the normal approximation to estimate the probability that $60$ or more of them wear contact lenses.
+~plan Find both parameters of the curve, then the area on the right of $60$.
+>> $\mu = 50$ and $\sigma = \sqrt{250(0.2)(0.8)} = 6.32 \; (6.32455\ldots)$ || Use the binomial formulas. || A1
+~rule Mean and SD of a binomial variable | $n = 250$, $p = 0.2$
+>> [[normal 50 6.32456 | 60 oo | xl $x$, number of workers]]
+>> $z = \dfrac{60 - 50}{6.32455\ldots} = 1.58 \; (1.58113\ldots)$ || Find the position of $60$. || M1
+~rule Standard score | $x = 60$, $\mu = 50$
+>> $P(X \ge 60)$ || Let $X$ be the number of workers with lenses. Write the area. || M1
+~rule Normal probability | $a = 60$, no upper limit
+>> $\approx 0.0569 \; (0.0569231\ldots)$ || Use Ncd from $60$ to $10^{99}$. || A1
+~check The exact value from Bcd is $0.0689$, about $0.01$ higher because of the wide bar at $60$.
+= $0.0569$
+?? near(ncdf(60,oo,50,sqrt(40)),0.0569) and near(1-bcdf(250,0.2,59),0.0689)
+@@frq 1,2 | Multistage | Choosing a job
+Two part-time jobs pay different amounts for a day.
+
+| Job A: pay (baht) ¦ $400$ ¦ $500$ ¦ $600$
+| Probability ¦ $0.25$ ¦ $0.5$ ¦ $0.25$
+
+| Job B: pay (baht) ¦ $200$ ¦ $500$ ¦ $1000$
+| Probability ¦ $0.4$ ¦ $0.4$ ¦ $0.2$
+
+Give rounded answers to $3$ significant figures.
+(a) [2] Find the mean pay for each job.
+~plan Job A is symmetric, but job B needs the full sum.
+>> A: $400(0.25) + 500(0.5) + 600(0.25) = 500$ baht || Weight each pay by its probability. || A1
+~rule Mean of a random variable
+>> B: $200(0.4) + 500(0.4) + 1000(0.2) = 480$ baht || Do the same for job B. || A1
+~check For job A the pay is balanced around $500$ baht.
+= A $500$ baht, B $480$ baht
+?? near(100+250+150,500) and near(80+200+200,480)
+(b) [4] Find the standard deviation of the pay for each job.
+~plan Use each job's own mean for the distances.
+>> A: $(-100)^2(0.25) + 0^2(0.5) + 100^2(0.25) = 5000$ || Find the variance for job A. || M1
+~rule SD of a random variable | $\mu = 500$
+>> $\sigma = \sqrt{5000} = 70.7$ baht || Take the root. || A1
+>> B: $(-280)^2(0.4) + 20^2(0.4) + 520^2(0.2) = 85\,600$ || Find the variance for job B. || M1
+~rule SD of a random variable | $\mu = 480$
+>> $\sigma = \sqrt{85\,600} = 293 \; (292.574\ldots)$ baht || Take the root. || A1
+~check The pay of job B reaches from $200$ to $1000$ baht, so its spread must be much greater.
+= A $70.7$ baht, B $293$ baht
+?? near(sqrt(5000),70.7) and near(0.4*280**2+0.4*400+0.2*520**2,85600) and near(sqrt(85600),293)
+(c) [2] Give one reason to choose job A and one reason to choose job B.
+~plan Use the center and the spread for one, and the best result for the other.
+>> A: a higher mean and more regular pay || Use the results of parts (a) and (b). || R1
+~rule SD of a random variable
+>> B: a chance of $1000$ baht, which job A never pays || Use the distribution. || R1
+~check On $5$ days job B pays $1000$ baht about once.
+= A: higher and steadier pay; B: a $20\%$ chance of $1000$ baht
+?? True
+@@frq 2,3,4 | Multistage | Checking light bulbs
+A shop gets boxes of $10$ bulbs. Each bulb is broken with probability $0.08$, independently. The shop refuses a box if it finds $2$ or more broken bulbs. Give rounded answers to $4$ decimal places.
+(a) [3] Find the probability that a box is refused.
+~plan "Two or more" leaves out only the cases with $0$ and $1$ broken bulbs.
+>> $P(X = 0) = 0.92^{10} = 0.434 \; (0.434388\ldots)$ || Let $X$ be the number of broken bulbs in a box. || A1
+~rule Binomial formula | $n = 10$, $x = 0$, $p = 0.08$
+>> $P(X = 1) = 10(0.08)(0.92)^9 = 0.378 \; (0.377729\ldots)$ || Use the formula for one broken bulb. || M1
+~rule Binomial formula | $n = 10$, $x = 1$, $p = 0.08$
+>> $1 - 0.434388\ldots - 0.377729\ldots = 0.1879 \; (0.187882\ldots)$ || Take both away from $1$. || A1
+~rule Complement rule | the event is $X \ge 2$
+~check Bcd with Lower $2$ and Upper $10$ gives $0.1879$.
+= $0.1879$
+?? near(1-bcdf(10,0.08,1),0.1879)
+(b) [2] The shop gets $25$ boxes in a month. Find the probability that at least $5$ are refused.
+~plan Each box is a new trial, and "refused" is the success with the probability from part (a).
+>> $n = 25$, $p = 0.187882\ldots$ || Set up a second binomial variable. Here $n$ is the number of boxes and $p$ the probability of refusing one. || M1
+~rule Binomial conditions
+>> $P(Y \ge 5) = 0.5183 \; (0.518312\ldots)$ || Let $Y$ be the number of refused boxes. Use Bcd with Lower $5$, Upper $25$. || A1
+~rule Binomial on the calculator | Lower $5$, Upper $25$
+~check The mean is $25 \times 0.1879 = 4.7$ boxes, so five or more is about as likely as not.
+= $0.5183$
+?? near(1-bcdf(25,1-bcdf(10,0.08,1),4),0.5183)
+(c) [2] The shop pays $40$ baht to send back a refused box. Find the expected cost for a month.
+~plan The expected number of refused boxes times the cost of one.
+>> $25(0.187882\ldots) = 4.70 \; (4.69705\ldots)$ boxes || Find the mean number. || M1
+~rule Mean and SD of a binomial variable | $n = 25$, $p = 0.187882\ldots$
+>> $4.69705\ldots \times 40 = 188$ baht || Multiply by the cost of one box. || A1
+~rule Mean of a random variable
+~check Five boxes would cost $200$ baht, slightly more.
+= $188$ baht
+?? near(25*40*(1-bcdf(10,0.08,1)),188)
+@@frq 3,4,5 | Multistage | Is the coin fair?
+Kai tosses a coin $300$ times and gets $130$ heads. The maker says that the chance of heads is $0.48$. Give rounded answers to $3$ significant figures.
+(a) [2] Explain why the number of heads $X$ is binomial if the maker is right, and state $n$ and $p$.
+~plan Go through the conditions for tosses of one coin.
+>> Heads or not heads, independent tosses, a fixed number of tosses, the same chance each time || Check the four conditions. || R1
+~rule Binomial conditions
+>> $n = 300$, $p = 0.48$ || State the values. || A1
+~check $X$ can be any whole number from $0$ to $300$.
+= Binomial with $n = 300$, $p = 0.48$
+?? True
+(b) [3] Find the mean and the standard deviation of $X$, and check that a normal approximation is suitable.
+~plan Both expected counts are needed for the check, and one of them is the mean.
+>> $\mu = 300(0.48) = 144$ || Find the expected number of heads. || A1
+>> $\sigma = \sqrt{300(0.48)(0.52)} = 8.65 \; (8.65332\ldots)$ || Find the spread. || A1
+~rule Mean and SD of a binomial variable | $n = 300$, $p = 0.48$
+>> $144 \ge 10$ and $156 \ge 10$, so it is suitable || Check heads and tails. || R1
+~rule Large Counts condition | $n = 300$, $p = 0.48$
+~check The mean is a little under half of $300$, which fits a chance just under $0.5$.
+= $\mu = 144$, $\sigma = 8.65$; suitable
+?? near(sqrt(300*0.48*0.52),8.65)
+(c) [2] Estimate the probability of $130$ or fewer heads.
+~plan The result is below the mean, so the area is on the left.
+>> [[normal 144 8.65332 | -oo 130 | xl $x$, number of heads]]
+>> $P(X \le 130)$ with $\sigma = 8.65332\ldots$, $\mu = 144$ || Write the area. || M1
+~rule Normal probability | no lower limit, $b = 130$
+>> $\approx 0.0528 \; (0.0528447\ldots)$ || Use Ncd from $-10^{99}$ to $130$. || A1
+~check The exact value with Bcd is $0.0592$.
+= $0.0528$
+?? near(ncdf(-oo,130,144,sqrt(300*0.48*0.52)),0.0528) and near(bcdf(300,0.48,130),0.0592)
+(d) [1] With a limit of $5\%$, does the result give strong evidence that the chance of heads is less than $0.48$?
+~plan A result is surprising only if its probability is under the limit.
+>> No, $0.0528 > 0.05$, so such a result can happen by chance || Compare and conclude. || R1
+~skip rule: a comparison with the given limit
+~check One head fewer would bring the estimate down to $0.0415$, under the limit, so this is a close case.
+= No, but it is close
+?? near(ncdf(-oo,129,144,sqrt(300*0.48*0.52)),0.0415)

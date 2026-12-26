@@ -1,0 +1,297 @@
+@@mcq 1 | First step
+A random variable $X$ is $5$, $10$ or $20$. $P(X = 5) = 0.4$ and $P(X = 10) = 0.35$. What is the mean of $X$?
+* $10.5$ :: The missing probability is $0.25$.
+- $5.5$ :: The value $20$ is missing. ::: Left out the third value, because its probability was not given.
+- $11.7$ :: The values are not equally likely. ::: Averaged $5$, $10$ and $20$.
+- $3.5$ :: The probabilities already add to $1$. ::: Divided the sum of the products by $3$.
+~plan The third probability is not given, but the total of all three is known.
+>> $P(X = 20) = 1 - 0.4 - 0.35 = 0.25$ || Subtract the known probabilities from $1$.
+~rule Probability distribution
+>> $5(0.4) + 10(0.35) + 20(0.25) = 10.5$ || Weight each value and add.
+~rule Mean of a random variable
+~check The products are $2$, $3.5$ and $5$, which add to $10.5$.
+?? near(2+3.5+5,10.5)
+@@mcq 2 | Exam style
+A raffle ticket costs $30$ baht. It wins $50$ baht with probability $0.2$, $150$ baht with probability $0.1$, and otherwise nothing. What is the expected net gain of a buyer?
+* $-5$ baht :: The expected prize is $25$ baht.
+- $25$ baht :: Take off the price. ::: Gave the expected prize.
+- $5$ baht :: Look at the direction of the difference. ::: Gave the gain of the seller.
+- $-30$ baht :: This is the most likely result. ::: Used one result and not the average.
+~plan Find the expected prize, then take away what everyone pays.
+>> $50(0.2) + 150(0.1) = 25$ baht || Weight each prize by its probability.
+~rule Mean of a random variable
+>> $25 - 30 = -5$ baht || Subtract the price of the ticket.
+~check With net gains, $20(0.2) + 120(0.1) - 30(0.7) = -5$ as well.
+?? near(50*0.2+150*0.1-30,-5) and near(20*0.2+120*0.1-30*0.7,-5)
+@@mcq 3 | Conclusion
+Which change makes this variable binomial? "$X$ is the number of girls when $4$ students are chosen, one after another, from a group of $9$ girls and $6$ boys."
+* Each student goes back into the group before the next choice. :: Then the chance of a girl is always $0.6$.
+- Choose until the second girl is found. :: Then the number of choices is not fixed. ::: Broke a condition that was true before.
+- Choose $5$ students instead of $4$. :: The chance still changes after each choice. ::: Changed $n$, which was not the problem.
+- Count the boys instead of the girls. :: The chance of a boy changes too. ::: Changed the name of a success and nothing else.
+~plan Find the condition that fails now, then look for the change that repairs it.
+>> The first chance of a girl is $\dfrac{9}{15}$, and the next one is $\dfrac{8}{14}$ or $\dfrac{9}{14}$ || Follow the chance from one choice to the next.
+>> Putting the student back keeps it at $\dfrac{9}{15} = 0.6$ || Repair the condition of a constant probability.
+~rule Binomial conditions
+~check With replacement, $n = 4$ and $p = 0.6$ hold for every choice.
+?? near(9/15,0.6)
+@@mcq 4 | Common mistake
+A basket of $24$ eggs has been moved, and each egg is still whole with probability $0.85$, independently. What is the probability that fewer than $20$ eggs are whole? Give the answer to $3$ significant figures.
+* $0.287$ :: The largest number that counts is $19$.
+- $0.495$ :: $20$ is not fewer than $20$. ::: Included the bar at $20$.
+- $0.713$ :: This is for $20$ or more. ::: Used the other side.
+- $0.209$ :: This is the chance of exactly $20$. ::: Used one bar.
+~plan "Fewer than $20$" ends at $19$.
+>> [[binom 24 0.85 | from 12 | hl 12 19 | br $X \le 19$ | xl $x$, number of whole eggs]]
+>> $P(0 \le X \le 19) = 0.287 \; (0.286617\ldots)$ || Use Bcd with Numtrial $24$, $p = 0.85$.
+~rule Binomial on the calculator | Lower $0$, Upper $19$
+~check The expected number is $20.4$ whole eggs, so fewer than $20$ should have a chance below a half.
+?? near(bcdf(24,0.85,19),0.287) and near(bcdf(24,0.85,20),0.495) and near(bpdf(24,0.85,20),0.209)
+@@mcq 5 | Key idea
+Three binomial variables all have $n = 50$. For which value of $p$ does the distribution look most like a normal curve?
+* $p = 0.45$ :: $22.5$ and $27.5$ are both at least $10$.
+- $p = 0.05$ :: Only $2.5$ successes are expected. ::: Chose the case with the longest right tail.
+- $p = 0.95$ :: Only $2.5$ failures are expected. ::: Checked $np$ but not $n(1 - p)$.
+- All three look equally normal, because $n$ is the same. :: The value of $p$ changes the shape. ::: Judged the shape by $n$ only.
+~plan Compare the expected numbers of successes and failures for the three values.
+>> $50(0.45) = 22.5$ and $50(0.55) = 27.5$ || Both counts pass the test.
+~rule Large Counts condition | $n = 50$, $p = 0.45$
+>> For $p = 0.05$ and $p = 0.95$ one count is only $2.5$ || These two are strongly skewed.
+~check The closer $p$ is to $0.5$, the more symmetric the binomial distribution becomes.
+?? near(50*0.45,22.5) and near(50*0.05,2.5)
+@@frq 1 | On-level | Rooms in an apartment
+Let $X$ be the number of rooms in a randomly chosen apartment of a building.
+
+[[bars 0.15 0.4 0.35 0.1 | 2 3 4 5 | xl $x$, number of rooms | yl Probability | vals]]
+(a) [2] Show that this is a probability distribution.
+~plan Two conditions must be checked: the size of each probability and their total.
+>> Each probability is between $0$ and $1$ || Look at the four heights. || R1
+~rule Probability distribution
+>> $0.15 + 0.40 + 0.35 + 0.10 = 1$ || Add the heights. || A1
+~check The two middle bars make $0.75$ and the outer ones $0.25$.
+= All are from $0$ to $1$ and the total is $1$
+?? near(0.15+0.4+0.35+0.1,1)
+(b) [2] Find the mean number of rooms.
+~plan The graph gives each value and its weight.
+>> $2(0.15) + 3(0.40) + 4(0.35) + 5(0.10)$ || Multiply each number of rooms by the height of its bar. || M1
+~rule Mean of a random variable
+>> $= 3.4$ rooms || Add $0.3$, $1.2$, $1.4$ and $0.5$. || A1
+~check The balance point is between the two tallest bars, at $3$ and $4$.
+= $3.4$ rooms
+?? near(0.3+1.2+1.4+0.5,3.4)
+(c) [2] The building has $80$ apartments. If the mean is exact for this building, how many rooms are there in total? How many apartments have more than $3$ rooms?
+~plan Use the mean for the total, and a probability for the number of apartments.
+>> $80 \times 3.4 = 272$ rooms || Multiply the mean by the number of apartments. || A1
+~rule Mean
+>> $80 \times (0.35 + 0.10) = 36$ apartments || Multiply the probability of $4$ or $5$ rooms by $80$. || A1
+~rule Expected number | $n = 80$
+~check The four groups have $12, 32, 28$ and $8$ apartments, and $28 + 8 = 36$.
+= $272$ rooms; $36$ apartments
+?? near(80*3.4,272) and near(80*0.45,36)
+@@frq 2 | On-level | Fishing trip
+A fisher spends $300$ baht on fuel for each trip. The catch is worth $0$ baht with probability $0.2$, $400$ baht with probability $0.5$, and $900$ baht with probability $0.3$. Give rounded answers to $2$ decimal places.
+(a) [2] Find the expected profit for a trip.
+~plan Profit is the value of the catch minus the fuel, so find the expected value first.
+>> $0(0.2) + 400(0.5) + 900(0.3) = 470$ || Weight the value of each catch. || M1
+~rule Mean of a random variable
+>> $470 - 300 = 170$ baht || Subtract the cost of the fuel. || A1
+~check The three profits are $-300$, $100$ and $600$, with mean $-60 + 50 + 180 = 170$.
+= $170$ baht
+?? near(200+270-300,170) and near(-60+50+180,170)
+(b) [3] Find the standard deviation of the profit.
+~plan The fuel is the same each time, so the profit spreads as much as the value of the catch.
+>> $(0-470)^2(0.2) + (400-470)^2(0.5) + (900-470)^2(0.3)$ || Weight the squared distances from $470$. || M1
+~rule SD of a random variable | $\mu = 470$
+>> $= 102\,100$ || Add $44\,180$, $2450$ and $55\,470$. || A1
+>> $\sigma = 319.53 \; (319.530\ldots)$ baht || Take the square root. || A1
+~check Subtracting $300$ moves all the values together, so it does not change this result.
+= $319.53$ baht
+?? near(470**2*0.2+70**2*0.5+430**2*0.3,102100) and near(sqrt(102100),319.53)
+(c) [1] Another place gives a sure profit of $150$ baht a trip. Why might the fisher choose it?
+~plan Compare the two means, then the two spreads.
+>> The profit is only $20$ baht lower on average, and there is no risk of losing $300$ baht || Weigh the small loss in the mean against the missing spread. || R1
+~rule SD of a random variable
+~check At the first place, one trip in five brings a loss.
+= Almost the same mean, but no risk
+?? 170-150==20
+@@frq 3 | On-level | Color vision
+In a group, each person has a rare type of color vision with probability $0.4$, independently. $7$ people are tested. Give rounded answers to $3$ significant figures.
+(a) [2] Find the probability that exactly $3$ have it.
+~plan Three successes and four failures in any order.
+>> $\dbinom73(0.4)^3(0.6)^4$ || Put $x = 3$ into the formula. || M1
+~rule Binomial formula | $n = 7$, $x = 3$, $p = 0.4$
+>> $= 0.290 \; (0.290304)$ || Work out $35(0.064)(0.1296)$. || A1
+~check The mean is $2.8$ people, so $3$ is the most likely number.
+= $0.290$
+?? near(bpdf(7,0.4,3),0.290)
+(b) [2] Find the probability that at least one person has it.
+~plan The opposite is that all seven do not have it.
+>> $1 - 0.6^7$ || Take the case "nobody" away from $1$. || M1
+~rule At least one
+>> $= 0.972 \; (0.972006\ldots)$ || Subtract $0.0279936$. || A1
+~check With seven people and a chance of $0.4$ each, "nobody" is very unlikely.
+= $0.972$
+?? near(1-0.6**7,0.972)
+(c) [2] Four of the seven people are from one family. Color vision is inherited. Which binomial condition is in doubt, and why?
+~plan Ask if one person's result gives information about another's.
+>> Independence || Name the condition. || A1
+~rule Binomial conditions
+>> If one family member has it, the others are more likely to have it || Give a reason from the context. || R1
+~check For $7$ unrelated people, one result says nothing about the next.
+= Independence, because relatives are alike
+?? True
+@@frq 4 | On-level | Watching a series
+$70\%$ of the students at a university watch a popular series. $40$ students are chosen at random. Give rounded answers to $3$ significant figures.
+(a) [2] Find the mean and the standard deviation of the number of students in the sample who watch it.
+~plan The number is binomial, so use the two short formulas.
+>> $\mu = 40(0.7) = 28$ || Multiply the sample size by the probability. || A1
+>> $\sigma = \sqrt{40(0.7)(0.3)} = 2.90 \; (2.89827\ldots)$ || Take the root of $np(1 - p)$. || A1
+~rule Mean and SD of a binomial variable | $n = 40$, $p = 0.7$
+~check For those who do not watch, the mean is $12$ and the spread is the same.
+= $\mu = 28$, $\sigma = 2.90$
+?? near(sqrt(8.4),2.90)
+(b) [2] Find the probability that at least $32$ of them watch it.
+~plan Go from $32$ up to the whole sample.
+>> [[binom 40 0.7 | from 18 | hl 32 40 | br $X \ge 32$ | xl $x$, number who watch]]
+>> $P(32 \le X \le 40)$ || Let $X$ be the number who watch. Write the limits. || M1
+~rule Binomial on the calculator | Lower $32$, Upper $40$
+>> $= 0.111 \; (0.111009\ldots)$ || Use Bcd with Numtrial $40$, $p = 0.7$. || A1
+~check $32$ is $1.38$ standard deviations above the mean, so a chance near one in ten is right.
+= $0.111$
+?? near(1-bcdf(40,0.7,31),0.111)
+(c) [2] In a sample of $40$ students from another university, $19$ watch the series. Is it reasonable to think that $70\%$ of the students there watch it too?
+~plan Find how far $19$ is from what the $70\%$ predicts.
+>> $\dfrac{19 - 28}{2.89827\ldots} = -3.11 \; (-3.10529\ldots)$ || Find the $z$-score of $19$. || M1
+~rule Standard score | $x = 19$, $\mu = 28$
+>> No: more than $3$ standard deviations below the mean is very rare if the $70\%$ is right || Conclude in context. || R1
+~check Bcd gives $P(X \le 19) = 0.00240$, well below $5\%$.
+= No, $19$ is far too low
+?? near((19-28)/sqrt(8.4),-3.11) and near(bcdf(40,0.7,19),0.00240,0.05)
+@@frq 5 | On-level | Growing orchids
+A farm knows that $25\%$ of its orchids have white flowers. It sells a random group of $320$ orchids. Give rounded answers to $3$ significant figures.
+(a) [3] State why the number of white orchids is approximately normal, and find its mean and standard deviation.
+~plan One check and two formulas are needed.
+>> $320(0.25) = 80 \ge 10$ and $320(0.75) = 240 \ge 10$ || Check Large Counts. || R1
+~rule Large Counts condition | $n = 320$, $p = 0.25$
+>> $\mu = 80$ || Use $np$. || A1
+>> $\sigma = \sqrt{320(0.25)(0.75)} = 7.75 \; (7.74596\ldots)$ || Use the formula for the spread. || A1
+~rule Mean and SD of a binomial variable | $n = 320$, $p = 0.25$
+~check $\sigma^2 = 60$ is three quarters of the mean.
+= $\mu = 80$, $\sigma = 7.75$
+?? near(sqrt(60),7.75)
+(b) [2] Estimate the probability that $70$ or fewer orchids are white.
+~plan $70$ is $10$ below the center, so find the left tail.
+>> [[normal 80 7.74597 | -oo 70 | xl $x$, number of white orchids]]
+>> $P(X \le 70)$ || Let $X$ be the number of white orchids. || M1
+~rule Normal probability | no lower limit, $b = 70$
+>> $\approx 0.0984 \; (0.0983528\ldots)$ || Use Ncd with $\sigma = 7.74596\ldots$, $\mu = 80$. || A1
+~check The binomial command gives $0.109$, a little more.
+= $0.0984$
+?? near(ncdf(-oo,70,80,sqrt(60)),0.0984) and near(bcdf(320,0.25,70),0.109)
+(c) [2] The farm wants to promise "at least $k$ white orchids" and be right about $90\%$ of the time. Use the normal approximation to find $k$.
+~plan "At least $k$" for $90\%$ leaves $10\%$ on the left of $k$.
+>> $P(X < k) = 0.1$ || Turn the promise into an area on the left. || M1
+~rule Complement rule | the event is $X \ge k$
+>> $k = 70$, from $70.0731\ldots$ || Use InvN with area $0.1$, $\sigma = 7.74596\ldots$, $\mu = 80$, and round to a whole orchid. || A1
+~rule Inverse normal
+~check Part (b) says that about $10\%$ of groups have $70$ or fewer, which matches.
+= $k = 70$
+?? near(invn(0.1,80,60**0.5),70.1)
+@@frq 1,2 | Multistage | A carnival game
+In a game you pay $p$ baht and roll a fair die. A $6$ wins $120$ baht, a $4$ or $5$ wins $30$ baht, and anything else wins nothing. Give rounded answers to $2$ decimal places.
+(a) [2] Write the distribution of the prize $X$.
+~plan Group the six faces by the prize they give.
+>> Three faces win $0$, two faces win $30$, one face wins $120$ || Count the faces for each prize. || M1
+>> $P(0) = \dfrac12, \; P(30) = \dfrac13, \; P(120) = \dfrac16$ || Divide each count by $6$. || A1
+~rule Probability
+~check $\dfrac36$ and $\dfrac26$ and $\dfrac16$ cover the six faces.
+= $0$, $30$, $120$ with probabilities $\dfrac12$, $\dfrac13$, $\dfrac16$
+?? Rational(1,2)+Rational(1,3)+Rational(1,6)==1
+(b) [2] For which price $p$ is the game fair?
+~plan A fair game gives back, on average, exactly what it costs.
+>> $0\left(\dfrac12\right) + 30\left(\dfrac13\right) + 120\left(\dfrac16\right) = 30$ || Find the expected prize. || M1
+~rule Mean of a random variable
+>> $p = 30$ baht || Set the price equal to the expected prize. || A1
+~rule Fair game
+~check In six typical rolls the prizes are $30 + 30 + 120 = 180$ baht, and the price is $6 \times 30 = 180$ baht.
+= $p = 30$
+?? 10+20==30
+(c) [3] Find the standard deviation of the prize.
+~plan Use $30$ as the center and weight the squared distances.
+>> $(0-30)^2\left(\dfrac12\right) + (30-30)^2\left(\dfrac13\right) + (120-30)^2\left(\dfrac16\right)$ || Write the variance. || M1
+~rule SD of a random variable | $\mu = 30$
+>> $= 1800$ || Add $450$, $0$ and $1350$. || A1
+>> $\sigma = \sqrt{1800} = 42.43 \; (42.4264\ldots)$ baht || Take the root. || A1
+~check The prizes of $0$ and $120$ are far from $30$, so the spread is greater than the mean.
+= $42.43$ baht
+?? near(sqrt(1800),42.43)
+(d) [2] The owner sets the price at $35$ baht and changes the prize for a $6$. Find the prize $w$ for which the owner earns $8$ baht a play on average.
+~plan The expected prize must be $8$ baht less than the price.
+>> $30\left(\dfrac13\right) + w\left(\dfrac16\right) = 35 - 8$ || Let $w$ be the new prize for a $6$. || M1
+~rule Mean of a random variable
+>> $w = 102$ baht || Subtract $10$ from $27$, then multiply by $6$. || A1
+~check $\dfrac{102}{6} + 10 = 27$, and $35 - 27 = 8$.
+= $w = 102$ baht
+?? 10+102/6==27
+@@frq 2,3,4 | Multistage | Boxes of glasses
+A box holds $8$ glasses. Each glass has a hand-painted flower with probability $0.6$, independently. A box is called "special" if it has at least $6$ such glasses. Give rounded answers to $3$ significant figures.
+(a) [3] Find the probability that a box is special.
+~plan At least six out of eight means $6$, $7$ or $8$.
+>> $P(X \ge 6) = P(X = 6) + P(X = 7) + P(X = 8)$ || Let $X$ be the number of glasses with a flower. || M1
+~rule Addition principle
+>> $= 0.209 + 0.0896 + 0.0168$ || Use the formula for each value, or Bpd. || A1
+~rule Binomial formula | $n = 8$, $p = 0.6$
+>> $= 0.315 \; (0.315394\ldots)$ || Add the unrounded values. || A1
+~check Bcd with Lower $6$ and Upper $8$ agrees.
+= $0.315$
+?? near(1-bcdf(8,0.6,5),0.315) and near(bpdf(8,0.6,6),0.209) and near(bpdf(8,0.6,7),0.0896) and near(bpdf(8,0.6,8),0.0168)
+(b) [2] A shop opens $30$ boxes. Find the probability that more than $12$ are special.
+~plan Count boxes now. The chance from part (a) is the chance of success.
+>> $P(Y \ge 13)$ with $30$ trials and probability $0.315394\ldots$ || Let $Y$ be the number of special boxes. "More than $12$" starts at $13$. || M1
+~rule Binomial on the calculator | Lower $13$, Upper $30$
+>> $= 0.118 \; (0.117761\ldots)$ || Use Bcd. || A1
+~check The mean is $9.46$ boxes, so $13$ or more is above average but not extreme.
+= $0.118$
+?? near(1-bcdf(30,1-bcdf(8,0.6,5),12),0.118)
+(c) [2] A special box sells for $900$ baht and another box for $500$ baht. Find the expected price of a box.
+~plan There are only two prices, with the probability from part (a) and its opposite.
+>> $900(0.315394\ldots) + 500(0.684605\ldots)$ || Weight each price by its probability. || M1
+~rule Mean of a random variable
+>> $= 626 \; (626.157\ldots)$ baht || Add the products. || A1
+~check A box costs $500$ baht plus an extra $400$ baht in about $31.5\%$ of the cases, and $500 + 126 = 626$.
+= $626$ baht
+?? near(500+400*(1-bcdf(8,0.6,5)),626)
+@@frq 3,4,5 | Multistage | A new vaccine
+With an old vaccine, $15\%$ of patients get a mild fever. $400$ patients get a new vaccine, and $44$ of them get a mild fever. Give rounded answers to $3$ significant figures.
+(a) [2] If the new vaccine is like the old one, find the mean and the standard deviation of the number of patients with a fever.
+~plan Suppose the old $15\%$ is still true, and use the binomial formulas.
+>> $\mu = 400(0.15) = 60$ || Use $np$. || A1
+>> $\sigma = \sqrt{400(0.15)(0.85)} = 7.14 \; (7.14142\ldots)$ || Use the formula for the spread. || A1
+~rule Mean and SD of a binomial variable | $n = 400$, $p = 0.15$
+~check $51$ is just over $7^2 = 49$, so the root is just over $7$.
+= $\mu = 60$, $\sigma = 7.14$
+?? near(sqrt(51),7.14)
+(b) [1] Show that Large Counts holds.
+~plan Work out the expected numbers with and without a fever.
+>> $400(0.15) = 60 \ge 10$ and $400(0.85) = 340 \ge 10$ || Compare both counts with $10$. || R1
+~rule Large Counts condition | $n = 400$, $p = 0.15$
+~check The two counts add to the $400$ patients.
+= $60$ and $340$ are both at least $10$
+?? 60+340==400
+(c) [2] Estimate the probability of $44$ or fewer patients with a fever.
+~plan Look at the lower tail of the normal curve.
+>> [[normal 60 7.14143 | -oo 44 | xl $x$, patients with a fever]]
+>> $P(X \le 44)$ || Let $X$ be the number of patients with a fever. || M1
+~rule Normal probability | no lower limit, $b = 44$
+>> $\approx 0.0125 \; (0.0125309\ldots)$ || Use Ncd with $\sigma = 7.14142\ldots$, $\mu = 60$. || A1
+~check $44$ is $2.24$ standard deviations below the mean, so the tail is under $2.5\%$.
+= $0.0125$
+?? near(ncdf(-oo,44,60,sqrt(51)),0.0125)
+(d) [2] What does this suggest about the new vaccine? What would you need to know about the patients before you trust this conclusion?
+~plan Read the small probability first, then question the binomial model.
+>> Such a low number is rare if $15\%$ is right, so the new vaccine seems to cause fewer fevers || Interpret the probability. || R1
+>> The patients should be like those who got the old vaccine, for example in age || Name something that could change $p$. || R1
+~rule Binomial conditions
+~check The sample has $\dfrac{44}{400} = 11\%$ with a fever, clearly less than $15\%$.
+= It seems to cause fewer fevers, if the patients are similar
+?? near(44/400,0.11)

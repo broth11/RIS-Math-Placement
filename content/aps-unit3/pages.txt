@@ -91,6 +91,8 @@ The delivery times of a noodle shop have mean $34$ minutes and standard deviatio
 The dotplot shows how many books each of $25$ students read last year.
 
 [[dotplot 0 14 1 | 1x2 2x3 3x4 4x5 5x4 6x3 7x2 9 13 | xl Books read]]
+
+Give rounded answers to $3$ significant figures.
 (a) [2] Find the percentile of a student who read $5$ books.
 ~plan The word "percentile" means at or below, so include all the dots at $5$.
 >> $2 + 3 + 4 + 5 + 4 = 18$ || Count the students who read $5$ books or fewer. || M1
@@ -257,7 +259,7 @@ The distances that a group of runners ran last week, in miles, have these statis
 | Mean ¦ Median ¦ Standard deviation ¦ Interquartile range ¦ Longest
 | $4.5$ ¦ $4$ ¦ $1.2$ ¦ $1.5$ ¦ $9$
 
-One mile is about $1.6$ km. The distances are changed to kilometers.
+One mile is about $1.6$ km. The distances are changed to kilometers. Give rounded answers to $3$ significant figures.
 (a) [3] Find the new mean, standard deviation and interquartile range.
 ~plan A change of units multiplies every distance, so both the center and the gaps are stretched.
 >> Mean: $1.6 \times 4.5 = 7.2$ km || Multiply the mean by the factor. || A1
@@ -284,7 +286,7 @@ One mile is about $1.6$ km. The distances are changed to kilometers.
 = Still skewed to the right
 ?? near(1.6*4,6.4)
 @@frq On-level | Taxi fares
-A taxi company charges $35$ baht plus $6.5$ baht for each kilometer. Yesterday's trips had mean distance $8$ km, standard deviation $3$ km, shortest distance $2$ km and longest distance $15$ km.
+A taxi company charges $35$ baht plus $6.5$ baht for each kilometer. Yesterday's trips had mean distance $8$ km, standard deviation $3$ km, shortest distance $2$ km and longest distance $15$ km. Give rounded answers to $3$ significant figures.
 (a) [1] Write a formula for the fare $F$ of a trip of $d$ kilometers.
 ~plan Separate the part that is fixed from the part that grows with the distance.
 >> $F = 35 + 6.5d$ || Add the fixed charge and $6.5$ for each kilometer. || A1
@@ -312,7 +314,7 @@ A taxi company charges $35$ baht plus $6.5$ baht for each kilometer. Yesterday's
 = $84.5$ baht
 ?? 6.5*13==84.5 and 35+6.5*15-48==84.5
 @@frq Advanced | Rescaling a test
-Test scores $x$ have mean $58$ and standard deviation $12$. The school wants new scores $y = a + bx$, with $b > 0$, that have mean $70$ and standard deviation $8$.
+Test scores $x$ have mean $58$ and standard deviation $12$. The school wants new scores $y = a + bx$, with $b > 0$, that have mean $70$ and standard deviation $8$. Give rounded answers to $2$ decimal places.
 (a) [4] Find $a$ and $b$.
 ~plan Only $b$ affects the spread, so find it first. Then use the mean to find $a$.
 >> $12b = 8$ || Set the new standard deviation equal to $8$. || M1
@@ -320,9 +322,9 @@ Test scores $x$ have mean $58$ and standard deviation $12$. The school wants new
 >> $b = \dfrac23$ || Divide both sides by $12$. || A1
 >> $a + \dfrac23(58) = 70$ || Set the new mean equal to $70$. || M1
 ~rule Linear change of data | $\bar{x} = 58$, $\bar{y} = 70$
->> $a = 31.3 \; (31.3333\ldots)$ || Subtract $38.6666\ldots$ from both sides. || A1
+>> $a = 31.33 \; (31.3333\ldots)$ || Subtract $38.6666\ldots$ from both sides. || A1
 ~check The mean score gives $31.333 + 38.667 = 70$, as wanted.
-= $a = 31.3$, $b = \dfrac23$
+= $a = 31.33$, $b = \dfrac23$
 ?? near(70-Rational(2,3)*58,31.3333) and 12*Rational(2,3)==8
 (b) [2] Which score does not change?
 ~plan "Does not change" means that the old and the new score are equal.
@@ -501,6 +503,8 @@ The curve shows the lengths of leaves from a mango tree. The dashed lines are wh
 The time $X$, in hours, that a visitor stays in a museum has the density curve shown. It is a straight line from $(0, 0)$ up to $(5, h)$, and it is $0$ after $5$ hours.
 
 [[density -1 6 1 | poly 0,0 5,0.4 5,0 | mark 5 5 | noticks | xl Time (hours)]]
+
+Give rounded answers to $3$ significant figures.
 (a) [2] Find $h$.
 ~plan Write the area of the triangle in terms of $h$ and use the total area of a density curve.
 >> $\dfrac12(5)h = 1$ || Set the area of the triangle equal to $1$. || M1
@@ -604,7 +608,7 @@ Times for a task are normal with mean $500$ seconds and standard deviation $20$ 
 ~check The 16th percentile is under the 50th, so the time has to be less than the mean.
 ?? near(ncdf(-oo,480,500,20),0.16,0.12)
 @@frq Basic | Battery life
-The battery life of a laptop model is normal with mean $20$ hours and standard deviation $1.5$ hours. Use the empirical rule.
+The battery life of a laptop model is normal with mean $20$ hours and standard deviation $1.5$ hours. Use the empirical rule. Give rounded answers to $3$ significant figures.
 (a) [2] Between which two values are the middle $68\%$ of battery lives?
 ~plan The middle $68\%$ is the part within one standard deviation of the mean.
 >> [[density 15.5 24.5 1.5 | n 20 1.5 | br 18.5 21.5 1 68% | xl Battery life (hours)]]
@@ -625,7 +629,7 @@ The battery life of a laptop model is normal with mean $20$ hours and standard d
 = About $2.5\%$
 ?? near(ncdf(23,oo,20,1.5),0.025,0.12)
 @@frq On-level | Eggs on a farm
-A farm collects $800$ eggs. Their masses are normal with mean $58$ g and standard deviation $4$ g. Use the empirical rule.
+A farm collects $800$ eggs. Their masses are normal with mean $58$ g and standard deviation $4$ g. Use the empirical rule. Give rounded answers to $3$ significant figures.
 (a) [3] About what percent of the eggs have a mass between $54$ g and $66$ g?
 ~plan The two limits are at different distances from $58$ g, so work on each side of the mean.
 >> [[density 46 70 4 | n 58 4 | under 54 66 | br 54 58 1 34% | br 58 66 1 47.5% | xl Mass (g)]]
@@ -682,6 +686,8 @@ An engineer tests $200$ ropes. Their strengths have mean $45$ kN and standard de
 | within $1$ standard deviation ¦ $138$
 | within $2$ standard deviations ¦ $191$
 | within $3$ standard deviations ¦ $199$
+
+Give rounded answers to $3$ significant figures.
 (a) [3] Decide if a normal distribution is a reasonable model for the strengths.
 ~plan Turn the counts into percents and put them beside the percents of the empirical rule.
 >> $\dfrac{138}{200} = 69\%$ and $\dfrac{191}{200} = 95.5\%$ || Write the first two counts as percents. || M1
@@ -728,7 +734,7 @@ $X$ is normal with mean $50$ and standard deviation $8$, and $Z$ is the standard
 ?? near(ncdf(-oo,62,50,8),0.933) and near(ncdf(-oo,1.5,0,1),0.933)
 @@mcq Common mistake
 %% sketch
-Daily rainfall in a wet month is normal with mean $24$ mm and standard deviation $5$ mm. What is the probability of more than $30$ mm on one day?
+Daily rainfall in a wet month is normal with mean $24$ mm and standard deviation $5$ mm. What is the probability of more than $30$ mm on one day? Give the answer to $3$ significant figures.
 * $0.115$ :: This is the area on the right of $30$.
 - $0.885$ :: This is the area on the left. ::: Found the probability of less than $30$ mm.
 - $0.385$ :: This is the area from the mean to $30$. ::: Started from the mean instead of from $30$.
@@ -766,7 +772,7 @@ The height of a plant has $z$-score $1.2$ in a normal distribution. Which statem
 ?? near(ncdf(-oo,1.2,0,1),0.885)
 @@mcq Exam style
 %% sketch
-$X$ is normal with mean $55$ and standard deviation $6$. What is $P(45 < X < 60)$?
+$X$ is normal with mean $55$ and standard deviation $6$. What is $P(45 < X < 60)$? Give the answer to $3$ significant figures.
 * $0.750$ :: This is the area between the two values.
 - $0.798$ :: This includes everything below $45$. ::: Used no lower limit.
 - $0.952$ :: This is the area above $45$. ::: Used no upper limit.
@@ -781,14 +787,16 @@ $X$ is normal with mean $55$ and standard deviation $6$. What is $P(45 < X < 60)
 The masses of the mangoes on a farm are normal with mean $320$ g and standard deviation $40$ g.
 
 [[normal 320 40 | -oo 350 | xl Mass (g)]]
+
+Give rounded answers to $4$ decimal places.
 (a) [2] Find the probability that a mango has a mass less than $350$ g.
 ~plan The question is about the area on the left of $350$, already shaded in the diagram.
 >> $P(X < 350)$, where $X$ is the mass in grams || Write the probability you need. || M1
 ~rule Normal probability | no lower limit, $b = 350$
->> $= 0.773 \; (0.773372\ldots)$ || Use Ncd from $-10^{99}$ to $350$ with $\sigma = 40$, $\mu = 320$. || A1
+>> $= 0.7734 \; (0.773372\ldots)$ || Use Ncd from $-10^{99}$ to $350$ with $\sigma = 40$, $\mu = 320$. || A1
 ~check $350$ g is above the mean, so the answer must be more than $0.5$.
-= $0.773$
-?? near(ncdf(-oo,350,320,40),0.773)
+= $0.7734$
+?? near(ncdf(-oo,350,320,40),0.7734)
 (b) [2] A mango of more than $400$ g is sold as "extra large". What percent of the mangoes are extra large?
 ~plan "More than" moves the shading to the right-hand tail.
 >> [[normal 320 40 | 400 oo | xl Mass (g)]]
@@ -800,7 +808,7 @@ The masses of the mangoes on a farm are normal with mean $320$ g and standard de
 ?? near(ncdf(400,oo,320,40),0.0228)
 @@frq On-level | Late trains
 %% sketch
-The delay of a morning train is normal with mean $6$ minutes and standard deviation $2.5$ minutes.
+The delay of a morning train is normal with mean $6$ minutes and standard deviation $2.5$ minutes. Give rounded answers to $3$ significant figures.
 (a) [2] Find the probability that a train is more than $10$ minutes late.
 ~plan Shade the long delays, to the right of $10$ minutes.
 >> [[normal 6 2.5 | 10 oo | xl Delay (minutes)]]
@@ -833,6 +841,8 @@ A rod is accepted if its length is between $49.5$ mm and $50.5$ mm. The lengths 
 | Machine ¦ Mean (mm) ¦ Standard deviation (mm)
 | A ¦ $50$ ¦ $0.4$
 | B ¦ $50.1$ ¦ $0.2$
+
+Give rounded answers to $3$ significant figures.
 (a) [4] Find the percent of rods from each machine that is accepted.
 ~plan The limits are the same for both machines. Only $\mu$ and $\sigma$ change.
 >> [[density 48.8 51.2 0.4 | n 50 0.4 A | n 50.1 0.2 B | xl Length (mm)]] || B is slightly off center, but much narrower.
@@ -855,17 +865,17 @@ A rod is accepted if its length is between $49.5$ mm and $50.5$ mm. The lengths 
 ?? near(1000*(1-ncdf(49.5,50.5,50,0.4)),211) and near(1000*(1-ncdf(49.5,50.5,50.1,0.2)),24.1)
 @@frq Advanced | A bicycle route
 %% sketch
-The time that a cyclist takes for a route is normal with mean $48$ minutes and standard deviation $6$ minutes.
+The time that a cyclist takes for a route is normal with mean $48$ minutes and standard deviation $6$ minutes. Give rounded answers to $4$ decimal places.
 (a) [2] Find the probability that a ride takes less than $42$ minutes. Compare it with the empirical rule.
 ~plan $42$ is one standard deviation below the mean, so there are two ways to get the area.
 >> [[normal 48 6 | -oo 42 | xl Time (minutes)]]
->> $P(X < 42) = 0.159 \; (0.158655\ldots)$ || Use Ncd from $-10^{99}$ to $42$ with $\sigma = 6$, $\mu = 48$. || A1
+>> $P(X < 42) = 0.1587 \; (0.158655\ldots)$ || Use Ncd from $-10^{99}$ to $42$ with $\sigma = 6$, $\mu = 48$. || A1
 ~rule Normal probability | no lower limit, $b = 42$
 >> The empirical rule gives $\dfrac{100\% - 68\%}{2} = 16\%$, almost the same || Halve the share outside one standard deviation. || A1
 ~rule Empirical rule
 ~check The two differ by less than $0.2$ percentage points.
-= $0.159$, close to $16\%$
-?? near(ncdf(-oo,42,48,6),0.159)
+= $0.1587$, close to $16\%$
+?? near(ncdf(-oo,42,48,6),0.1587)
 (b) [3] A ride took longer than the mean. Find the probability that it took longer than $57$ minutes.
 ~plan We already know the ride is in the upper half, so that half becomes the new whole.
 >> [[normal 48 6 | 57 oo | xl Time (minutes)]]
@@ -873,19 +883,19 @@ The time that a cyclist takes for a route is normal with mean $48$ minutes and s
 ~rule Normal probability | $a = 57$, no upper limit
 >> $\dfrac{0.0668072\ldots}{0.5}$ || Divide by the probability of being above the mean. || M1
 ~rule Conditional probability | $A$: longer than $57$; $B$: longer than the mean
->> $= 0.134 \; (0.133614\ldots)$ || Work out the quotient. || A1
+>> $= 0.1336 \; (0.133614\ldots)$ || Work out the quotient. || A1
 ~check Knowing that the ride was slow doubles the chance, since half of all rides are ruled out.
-= $0.134$
-?? near(ncdf(57,oo,48,6)/0.5,0.134)
+= $0.1336$
+?? near(ncdf(57,oo,48,6)/0.5,0.1336)
 (c) [3] Today the ride took $62$ minutes. Call a time unusual if fewer than $5\%$ of rides take that long or longer. Is today's ride unusual? Suggest what this could mean.
 ~plan Find the share of rides at least as long as today's, then compare it with $5\%$.
->> $P(X \ge 62) = 0.00982 \; (0.00981533\ldots)$ || Use Ncd from $62$ to $10^{99}$. || M1
+>> $P(X \ge 62) = 0.0098 \; (0.00981533\ldots)$ || Use Ncd from $62$ to $10^{99}$. || M1
 ~rule Normal probability | $a = 62$, no upper limit
 >> This is less than $5\%$, so the ride is unusual || Compare with the limit. || A1
 >> Something may have been different today, such as a flat tire or road work || Offer a cause that fits the context. || R1
 ~check The $z$-score is $\dfrac{62 - 48}{6} = 2.33$, beyond two standard deviations.
-= Yes, unusual ($0.00982 < 0.05$)
-?? near(ncdf(62,oo,48,6),0.00982) and near(Rational(14,6),2.33)
+= Yes, unusual ($0.0098 < 0.05$)
+?? near(ncdf(62,oo,48,6),0.0098,0.01) and near(Rational(14,6),2.33)
 
 @@page 6 | Inverse normal, and finding an unknown mean or standard deviation | 3.6 | 1, 5 | The normal distribution | C
 Work backward from a share of the data to a value, a mean or a standard deviation.
@@ -943,7 +953,7 @@ A normal variable has mean $65$, and $15\%$ of its values are above $74$. What i
 ~check About $16\%$ would be above one standard deviation, so $\sigma$ should be just under $9$.
 ?? near(9/invn(0.85,0,1),8.68)
 @@mcq Exam style
-$X$ is normal with mean $82$ and standard deviation $7$. What is the 30th percentile of $X$?
+$X$ is normal with mean $82$ and standard deviation $7$. What is the 30th percentile of $X$? Give the answer to $3$ significant figures.
 * $78.3$ :: $30\%$ of the values are below this.
 - $85.7$ :: This has $70\%$ below it. ::: Used the area on the right.
 - $24.6$ :: This is $30\%$ of the mean. ::: Took a percent of the mean.
@@ -957,7 +967,7 @@ $X$ is normal with mean $82$ and standard deviation $7$. What is the 30th percen
 ?? near(invn(0.3,82,7),78.3) and near(invn(0.7,82,7),85.7) and near(82-0.3*7,79.9)
 @@frq Basic | Jars of honey
 %% sketch
-The mass of honey in a jar is normal with mean $250$ g and standard deviation $6$ g.
+The mass of honey in a jar is normal with mean $250$ g and standard deviation $6$ g. Give rounded answers to $3$ significant figures.
 (a) [2] Find the 90th percentile of the masses.
 ~plan The 90th percentile has $90\%$ of the area on its left.
 >> [[normal 250 6 | -oo 257.69 | lab $x$ | in 90% | xl Mass (g)]]
@@ -980,7 +990,7 @@ The mass of honey in a jar is normal with mean $250$ g and standard deviation $6
 ?? near(invn(0.05,250,6),240)
 @@frq On-level | Setting a machine
 %% sketch
-A machine fills cups with coffee. The volume is normal with standard deviation $3.2$ ml, and the mean $\mu$ can be set. The company wants only $10\%$ of the cups to have less than $200$ ml.
+A machine fills cups with coffee. The volume is normal with standard deviation $3.2$ ml, and the mean $\mu$ can be set. The company wants only $10\%$ of the cups to have less than $200$ ml. Give rounded answers to $2$ decimal places.
 (a) [2] Find the $z$-score of $200$ ml.
 ~plan The share below $200$ ml is given, so the standard normal curve gives the $z$-score.
 >> [[normal 0 1 | -oo -1.2816 | lab 200 | mean $\mu$ | in 10% | xl Volume (ml)]]
@@ -995,10 +1005,10 @@ A machine fills cups with coffee. The volume is normal with standard deviation $
 >> $-1.28155\ldots = \dfrac{200 - \mu}{3.2}$ || Put the $z$-score into the formula. || M1
 ~rule Standard score | $x = 200$, $\sigma = 3.2$
 >> $200 - \mu = -4.10096\ldots$ || Multiply both sides by $3.2$. || M1
->> $\mu = 204 \; (204.100\ldots)$ ml || Subtract from $200$. || A1
+>> $\mu = 204.10 \; (204.100\ldots)$ ml || Subtract from $200$. || A1
 ~check With $\mu = 204.1$, Ncd gives $P(X < 200) = 0.1$.
-= $204$ ml
-?? near(200-3.2*invn(0.1,0,1),204) and near(ncdf(-oo,200,204.100965,3.2),0.1)
+= $204.10$ ml
+?? near(200-3.2*invn(0.1,0,1),204.10) and near(ncdf(-oo,200,204.100965,3.2),0.1)
 (c) [1] The company buys a machine with a smaller standard deviation. Should it set a higher or a lower mean to keep the $10\%$? Explain.
 ~plan Keep the $z$-score fixed and see what happens to the distance between $200$ and $\mu$.
 >> Lower: $200$ ml must stay $1.28$ standard deviations below the mean, and each one is now shorter || Say how the distance changes. || R1
@@ -1008,7 +1018,7 @@ A machine fills cups with coffee. The volume is normal with standard deviation $
 ?? near(200-invn(0.1,0,1),201.28)
 @@frq On-level | The middle of the times
 %% sketch
-The time that customers spend in a café is normal with mean $50$ minutes. The middle $80\%$ of customers stay between $38$ and $62$ minutes.
+The time that customers spend in a café is normal with mean $50$ minutes. The middle $80\%$ of customers stay between $38$ and $62$ minutes. Give rounded answers to $3$ significant figures.
 (a) [3] Find the standard deviation.
 ~plan Work out how much area is on the left of $62$. This gives its $z$-score.
 >> [[normal 50 9.3636 | 38 62 | in 80% | xl Time (minutes)]] || The remaining $20\%$ is shared by the two tails, so $90\%$ is on the left of $62$.
@@ -1032,7 +1042,7 @@ The time that customers spend in a café is normal with mean $50$ minutes. The m
 ?? near(ncdf(70,oo,50,12/invn(0.9,0,1)),0.0163)
 @@frq Advanced | Two unknowns
 %% sketch
-The lengths of a kind of fish are normal. $15\%$ of the fish are shorter than $12$ cm and $25\%$ are longer than $20$ cm.
+The lengths of a kind of fish are normal. $15\%$ of the fish are shorter than $12$ cm and $25\%$ are longer than $20$ cm. Give rounded answers to $3$ significant figures.
 (a) [2] Find the $z$-scores of $12$ cm and $20$ cm.
 ~plan Each length comes with a share, so each gives one $z$-score. Watch which side the share is on.
 >> [[density 0 34 0 | n 16.846 4.676 | under 2.8 12 15% | mark 12 12 | mark 20 20 | br 20 30.9 1 25% | noticks | xl Length (cm)]] || $75\%$ of the area is on the left of $20$ cm.

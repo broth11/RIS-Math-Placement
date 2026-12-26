@@ -688,7 +688,7 @@ function density(src) {
     if (s) { const m = (u + v) / 2; g += H - Y(F[0].f(m)) < 34 ? txt(X(m) + (m > (lo + hi) / 2 ? 14 : -14), Y(F[0].f(m)) - 14, s, 'fg-l') : txt(X(m), Math.max(Y(F[0].f(m)) + 24, Math.min(H - 12, (H + Y(F[0].f(m))) / 2 + 8)), s, 'fg-l'); }
   }
   F.forEach((c, i) => { g += `<path class="fg-c${i ? ' two' : ''}" d="M${line(c, lo, hi)}"/>` + (c.n ? txt(X(c.at), Y(c.f(c.at)) - 7, c.n, 'fg-l') : ''); });
-  for (const [x, ...t] of all('mark')) g += ln(X(+x), Y(F[0].f(+x)), X(+x), H, 'fg-s') + txt(X(+x), H + 19, t.join(' '), 'fg-l');
+  for (const [x, ...t] of all('mark')) g += ln(X(+x), Y(Math.max(...F.map(c => c.f(+x)))), X(+x), H, 'fg-s') + txt(X(+x), H + 19, t.join(' '), 'fg-l');
   for (const [p, q, k, ...t] of B) { const y = -k * 24 + 12, m = X((+p + +q) / 2), w = wide(t.join(' ')) / 2 + 5; g += ln(X(+p), y - 5, X(+p), H, 'fg-g') + ln(X(+q), y - 5, X(+q), H, 'fg-g') + dimension(X(+p), y, m - w, y).replace(/<path class="fg-ah"[^>]*>$/, '') + dimension(m + w, y, X(+q), y).replace(/<path class="fg-ah"[^>]*>/, '') + txt(m, y + 5, t.join(' '), 'fg-l'); }
   let y = H;
   if (st) for (const v of steps(lo, hi, st)) g += ln(X(v), H - 3, X(v), H + 4) + (rows.includes('noticks') ? '' : txt(X(v), H + 19, v, 'fg-t'));

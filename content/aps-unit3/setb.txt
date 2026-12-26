@@ -83,6 +83,8 @@ $X$ is normal with mean $36$. $30\%$ of the values are greater than $40$. What i
 The dotplot shows the hours of sleep of $20$ teachers last night. The mean is $6.5$ hours and the standard deviation is $1.24$ hours.
 
 [[dotplot 3 10 1 | 4 5x3 6x6 7x6 8x3 9 | xl Hours of sleep]]
+
+Give rounded answers to $3$ significant figures.
 (a) [2] Find the percentile of a teacher who slept $7$ hours.
 ~plan Add the columns from the left, up to and including the one at $7$.
 >> $1 + 3 + 6 + 6 = 16$ || Count the teachers who slept $7$ hours or less. || M1
@@ -196,16 +198,16 @@ The heights of sunflowers in a field are normal. The middle $68\%$ are between $
 ?? near(0.135*2000,270) and 320-50==270
 @@frq 5 | On-level | Walking to school
 %% sketch
-The time that Tan needs to walk to school is normal with mean $18$ minutes and standard deviation $2.5$ minutes.
+The time that Tan needs to walk to school is normal with mean $18$ minutes and standard deviation $2.5$ minutes. Give rounded answers to $4$ decimal places.
 (a) [2] Find the probability that a walk takes between $16$ and $21$ minutes.
 ~plan Mark both times on the axis and find the area between them.
 >> [[normal 18 2.5 | 16 21 | xl Time (minutes)]]
 >> $P(16 < X < 21)$, where $X$ is the time in minutes || Write the probability. || M1
 ~rule Normal probability | $a = 16$, $b = 21$
->> $= 0.673 \; (0.673074\ldots)$ || Use Ncd with $\sigma = 2.5$, $\mu = 18$. || A1
+>> $= 0.6731 \; (0.673074\ldots)$ || Use Ncd with $\sigma = 2.5$, $\mu = 18$. || A1
 ~check The width of $5$ minutes is two standard deviations, so close to $68\%$ is right.
-= $0.673$
-?? near(ncdf(16,21,18,2.5),0.673)
+= $0.6731$
+?? near(ncdf(16,21,18,2.5),0.6731)
 (b) [2] School starts at 08:00. Tan leaves home at 07:46. Find the probability that Tan is on time.
 ~plan Turn the clock times into a walking time first.
 >> [[normal 18 2.5 | -oo 14 | xl Time (minutes)]] || Tan has $14$ minutes.
@@ -225,7 +227,7 @@ The time that Tan needs to walk to school is normal with mean $18$ minutes and s
 ?? near(ncdf(-oo,23,18,2.5),0.977) and near(ncdf(-oo,22,18,2.5),0.945)
 @@frq 6 | Advanced | Juice bottles
 %% sketch
-The volumes of juice in bottles are normal with mean $\mu$ and standard deviation $4$ ml. Only $2\%$ of the bottles have less than $330$ ml.
+The volumes of juice in bottles are normal with mean $\mu$ and standard deviation $4$ ml. Only $2\%$ of the bottles have less than $330$ ml. Give rounded answers to $3$ significant figures.
 (a) [3] Find $\mu$.
 ~plan $330$ ml is far to the left of the center. Its $z$-score tells how far.
 >> [[normal 338.215 4 | -oo 330 | in 2% | mean $\mu$ | xl Volume (ml)]]
@@ -247,7 +249,7 @@ The volumes of juice in bottles are normal with mean $\mu$ and standard deviatio
 = $2.92$ ml; the volumes vary less
 ?? near(-6/invn(0.02,0,1),2.92)
 @@frq 1,2,4 | Multistage | A long-distance bus
-The travel times of a bus between two cities are normal with mean $3.5$ hours and standard deviation $0.25$ hours.
+The travel times of a bus between two cities are normal with mean $3.5$ hours and standard deviation $0.25$ hours. Give rounded answers to $3$ significant figures.
 (a) [2] About $16\%$ of the trips take longer than Nok's trip. Use the empirical rule to find the $z$-score and the time of Nok's trip.
 ~plan An upper tail of $16\%$ belongs to a boundary that you know from the rule.
 >> $z = 1$ || Outside the middle $68\%$ there is $16\%$ on each side. || A1
@@ -280,7 +282,7 @@ The travel times of a bus between two cities are normal with mean $3.5$ hours an
 ?? near(100-2.5-16,81.5)
 @@frq 3,5,6 | Multistage | A choice of model
 %% sketch
-A drink machine gives between $180$ ml and $220$ ml. One engineer uses a uniform model for the volume. Another uses a normal model with mean $200$ ml and standard deviation $10$ ml.
+A drink machine gives between $180$ ml and $220$ ml. One engineer uses a uniform model for the volume. Another uses a normal model with mean $200$ ml and standard deviation $10$ ml. Give rounded answers to $3$ significant figures.
 (a) [2] With the uniform model, find the probability of a volume of less than $186$ ml.
 ~plan Draw the rectangle from $180$ to $220$ and find the strip on the left.
 >> [[density 170 230 10 | u 180 220 | under 180 186 | xl Volume (ml)]]
@@ -319,7 +321,7 @@ A drink machine gives between $180$ ml and $220$ ml. One engineer uses a uniform
 ?? near(38/500,0.076) and near(500*ncdf(-oo,186,200,10),40.4)
 @@frq 1,5,6 | Multistage | Monthly rent
 %% sketch
-The prices of small rooms in a town are normal. $5\%$ of the rooms cost less than $2150$ baht a month and $60\%$ cost less than $2600$ baht.
+The prices of small rooms in a town are normal. $5\%$ of the rooms cost less than $2150$ baht a month and $60\%$ cost less than $2600$ baht. Give rounded answers to $3$ significant figures.
 (a) [4] Find the mean and the standard deviation of the prices.
 ~plan Both shares are already areas on the left. Each one gives a $z$-score, and the two $z$-scores give two equations.
 >> $z = -1.64485\ldots$ and $z = 0.253347\ldots$ || Use InvN with areas $0.05$ and $0.6$, $\sigma = 1$, $\mu = 0$. || M1

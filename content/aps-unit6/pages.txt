@@ -1,0 +1,890 @@
+@@page 1 | Discrete probability distributions and their mean | 6.1 | | Random variables | C
+Read and complete a probability distribution, and find and interpret its mean.
+@@mcq Key idea
+A random variable $X$ can be $1$, $2$, $3$ or $4$. Which list can be the probabilities of these four values, in order?
+* $0.2, \; 0.3, \; 0.1, \; 0.4$ :: All are from $0$ to $1$ and they add to $1$.
+- $0.5, \; 0.3, \; 0.3, \; 0.1$ :: Add them. ::: Checked each value but not the total, which is $1.2$.
+- $0.6, \; 0.5, \; -0.2, \; 0.1$ :: Look at each number alone. ::: Checked the total only and accepted a negative probability.
+- $0.25, \; 0.25, \; 0.25, \; 0.15$ :: Add them. ::: Accepted a total of $0.9$, which leaves some chance with no value.
+~plan There are two things to test: each number by itself, and then the total.
+>> $0.2 + 0.3 + 0.1 + 0.4 = 1$ || Add the four probabilities and check that none is negative.
+~rule Probability distribution
+~check The other totals are $1.2$, $1.0$ with a negative entry, and $0.9$.
+?? near(0.2+0.3+0.1+0.4,1) and near(0.5+0.3+0.3+0.1,1.2) and near(0.25*3+0.15,0.9)
+@@mcq Common mistake
+The table gives the distribution of $X$.
+
+| $x$ ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$
+| $P(x)$ ¦ $0.1$ ¦ $0.2$ ¦ $0.3$ ¦ $0.4$
+
+What is the mean of $X$?
+* $2$ :: Larger values are more likely, so the mean is above $1.5$.
+- $1.5$ :: The four values are not equally likely. ::: Averaged $0, 1, 2, 3$ and ignored the probabilities.
+- $0.5$ :: The probabilities already do the sharing out. ::: Divided the sum of the products by $4$.
+- $3$ :: This is the most likely value. ::: Gave the value with the greatest probability.
+~plan The mean is a weighted average, so each value counts by its probability.
+>> $0(0.1) + 1(0.2) + 2(0.3) + 3(0.4)$ || Multiply each value by its probability.
+~rule Mean of a random variable
+>> $= 0 + 0.2 + 0.6 + 1.2 = 2$ || Add the products.
+~check The bars get taller to the right, so the balance point is right of the middle, $1.5$.
+?? near(0.2+0.6+1.2,2)
+@@mcq First step
+In the distribution below, $k$ is a number. How do you find it?
+
+| $x$ ¦ $10$ ¦ $20$ ¦ $30$ ¦ $40$
+| $P(x)$ ¦ $k$ ¦ $2k$ ¦ $0.3$ ¦ $0.1$
+* Solve $k + 2k + 0.3 + 0.1 = 1$ :: The probabilities have a fixed total.
+- Solve $10k + 40k + 9 + 4 = 1$ :: This total is the mean, which is not given. ::: Set the mean equal to $1$ instead of the sum of the probabilities.
+- Solve $k + 2k = 0.3 + 0.1$ :: The two halves need not be equal. ::: Balanced the unknown and the known probabilities.
+- Solve $k + 2k = 1$ :: There are two more values. ::: Left out the known probabilities.
+~plan One fact links all the probabilities, whatever the values of $X$ are.
+>> $3k + 0.4 = 1$ || Add the four probabilities and set the sum equal to $1$.
+~rule Probability distribution
+>> $k = 0.2$ || Subtract $0.4$, then divide by $3$.
+~check The row becomes $0.2, 0.4, 0.3, 0.1$, which adds to $1$.
+?? near(0.2+0.4+0.3+0.1,1)
+@@mcq Conclusion
+Let $X$ be the number of people in a car that enters a parking lot. The mean of $X$ is $2.4$. What does this mean?
+* Over very many cars, the average number of people is about $2.4$. :: The mean describes the long run.
+- Most cars have $2.4$ people. :: No car can have $2.4$ people. ::: Took the mean for the most common value.
+- The next car will have $2$ or $3$ people. :: One car can have any number. ::: Used a long-run average to predict a single result.
+- Half of the cars have more than $2.4$ people. :: That describes a median. ::: Confused the mean with the middle value.
+~plan A mean of a random variable describes many repetitions, not one result.
+>> $\mu = \sum x\,P(x) = 2.4$ || Each number of people is weighted by how often it happens.
+~rule Mean of a random variable
+>> So many cars have about $2.4$ people each on average || Put this into the context.
+~check In $1000$ cars you would expect about $2400$ people.
+@@mcq Exam style
+The bar graph shows the distribution of the number of parcels $X$ that an office receives in a day. What is $P(X \ge 2)$?
+
+[[bars 0.15 0.35 0.3 0.2 | 0 1 2 3 | xl $x$ | yl Probability | vals]]
+* $0.5$ :: Add the bars at $2$ and $3$.
+- $0.2$ :: $2$ is included. ::: Used "more than $2$" instead of "at least $2$".
+- $0.8$ :: This is the chance of $2$ or fewer. ::: Added the bars on the wrong side.
+- $0.3$ :: This is $P(X = 2)$. ::: Used one bar only.
+~plan "At least $2$" covers the bar at $2$ and everything to its right.
+>> [[bars 0.15 0.35 0.3 0.2 | 0 1 2 3 | xl $x$ | yl Probability | hl 3,4]] || The two darker bars are the values that count.
+>> $0.3 + 0.2 = 0.5$ || Add the probabilities of $2$ and $3$.
+~rule Addition principle
+~check The bars that are left out have $0.15 + 0.35 = 0.5$.
+?? near(0.3+0.2,0.5)
+@@frq Basic | Drinks in a day
+Let $X$ be the number of cups of coffee that a randomly chosen teacher drinks in a day.
+
+| $x$ ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$
+| $P(x)$ ¦ $0.10$ ¦ $0.25$ ¦ $0.30$ ¦ $0.20$ ¦ $0.15$
+
+Give rounded answers to $3$ significant figures.
+(a) [1] Find the probability that the teacher drinks at least $3$ cups.
+~plan "At least $3$" means $3$ or $4$ here.
+>> [[bars 0.1 0.25 0.3 0.2 0.15 | 0 1 2 3 4 | xl $x$, cups of coffee | yl Probability | hl 4,5]]
+>> $0.20 + 0.15 = 0.35$ || Add the probabilities of $3$ and $4$ cups. || A1
+~rule Addition principle
+~check The first three probabilities add to $0.65$, which is the rest.
+= $0.35$
+?? near(0.2+0.15,0.35) and near(0.1+0.25+0.3,0.65)
+(b) [2] Find the mean of $X$.
+~plan Weight each number of cups by its probability.
+>> $0(0.10) + 1(0.25) + 2(0.30) + 3(0.20) + 4(0.15)$ || Multiply across each column. || M1
+~rule Mean of a random variable
+>> $= 2.05$ cups || Add the five products. || A1
+~check The tallest bar is at $2$, and the graph is nearly balanced there.
+= $2.05$ cups
+?? near(0.25+0.6+0.6+0.6,2.05)
+(c) [1] Interpret the mean.
+~plan Write a sentence about many teachers, with the unit.
+>> Over many randomly chosen teachers, the average is about $2.05$ cups a day || Mention the long run, the number and the context. || A1
+~rule Mean of a random variable
+~check $2.05$ is not a possible value of $X$, so the sentence cannot be about one teacher.
+= On average, about $2.05$ cups a day over many teachers
+?? True
+@@frq On-level | Goals in a match
+Let $X$ be the number of goals that a team scores in a match.
+
+| $x$ ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$
+| $P(x)$ ¦ $0.20$ ¦ $0.30$ ¦ $0.25$ ¦ $k$ ¦ $0.10$
+
+Give rounded answers to $3$ significant figures.
+(a) [2] Find $k$.
+~plan Only one probability is missing, so it must fill up the total.
+>> $0.20 + 0.30 + 0.25 + k + 0.10 = 1$ || Write the sum of all the probabilities. || M1
+~rule Probability distribution
+>> $k = 0.15$ || Subtract $0.85$ from $1$. || A1
+~check $0.15$ is a possible probability, between the values for $2$ and $4$ goals.
+= $k = 0.15$
+?? near(1-0.85,0.15)
+(b) [2] Find the mean number of goals.
+~plan With the table complete, multiply each number of goals by its probability.
+>> $0(0.20) + 1(0.30) + 2(0.25) + 3(0.15) + 4(0.10)$ || Write the sum of the products. || M1
+~rule Mean of a random variable
+>> $= 1.65$ goals || Add $0.30$, $0.50$, $0.45$ and $0.40$. || A1
+~check In $100$ matches the team would score about $165$ goals.
+= $1.65$ goals
+?? near(0.3+0.5+0.45+0.4,1.65)
+(c) [2] Find the probability that the team scores more goals than its mean.
+~plan Decide which whole numbers are greater than $1.65$.
+>> $P(X > 1.65) = P(X \ge 2)$ || Goals are whole numbers, so start at $2$. || M1
+>> $0.25 + 0.15 + 0.10 = 0.5$ || Add the probabilities. || A1
+~rule Addition principle
+~check $0$ and $1$ goals together have probability $0.5$ too.
+= $0.5$
+?? near(0.25+0.15+0.1,0.5)
+@@frq On-level | Two spinners
+Two fair spinners each show $1$, $2$ or $3$ with equal probability. Let $T$ be the total of the two numbers.
+(a) [3] Write the probability distribution of $T$ in a table.
+~plan List all nine pairs in a grid, then count how often each total appears.
+>> There are $3 \times 3 = 9$ equally likely pairs || Count the pairs of numbers. || M1
+~rule Multiplication principle
+>> Totals $2, 3, 4, 5, 6$ come from $1, 2, 3, 2, 1$ pairs || Count the pairs for each total. || M1
+>> $P(2) = \dfrac19, \; P(3) = \dfrac29, \; P(4) = \dfrac39, \; P(5) = \dfrac29, \; P(6) = \dfrac19$ || Divide each count by $9$. || A1
+~rule Probability
+~check The counts add to $1 + 2 + 3 + 2 + 1 = 9$.
+= Totals $2, 3, 4, 5, 6$ with probabilities $\dfrac19, \dfrac29, \dfrac39, \dfrac29, \dfrac19$
+?? [sum(1 for i in range(1,4) for j in range(1,4) if i+j==k) for k in range(2,7)]==[1,2,3,2,1]
+(b) [2] Find the mean of $T$.
+~plan The distribution is symmetric, but show the sum to confirm where it balances.
+>> [[bars 1 2 3 2 1 | 2 3 4 5 6 | xl $t$, total | yl Number of pairs | ystep 1]] || The graph has a line of symmetry at $4$.
+>> $\dfrac{2(1) + 3(2) + 4(3) + 5(2) + 6(1)}{9}$ || Multiply each total by its probability, with $9$ as the common denominator. || M1
+~rule Mean of a random variable
+>> $= \dfrac{36}{9} = 4$ || Add the products and divide. || A1
+~check Each spinner has mean $2$, and $2 + 2 = 4$.
+= $4$
+?? Rational(2+6+12+10+6,9)==4
+(c) [1] Find $P(T \ge 5)$.
+~plan Use the two largest totals.
+>> $\dfrac29 + \dfrac19 = \dfrac13$ || Add the probabilities of $5$ and $6$. || A1
+~rule Addition principle
+~check The pairs are $(2,3)$, $(3,2)$ and $(3,3)$, three out of nine.
+= $\dfrac13$
+?? Rational(3,9)==Rational(1,3)
+@@frq Advanced | Two missing probabilities
+A random variable $X$ has mean $2.5$ and this distribution.
+
+| $x$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$
+| $P(x)$ ¦ $a$ ¦ $0.3$ ¦ $b$ ¦ $0.2$
+(a) [4] Find $a$ and $b$.
+~plan Two unknowns need two equations. The total gives one and the mean gives the other.
+>> $a + b = 0.5$ || Make the probabilities add to $1$. || M1
+~rule Probability distribution
+>> $a + 0.6 + 3b + 0.8 = 2.5$, so $a + 3b = 1.1$ || Write the mean as a sum of products. || M1
+~rule Mean of a random variable | $\mu = 2.5$
+>> $2b = 0.6$, so $b = 0.3$ || Subtract the first equation from the second. || A1
+>> $a = 0.2$ || Use $a + b = 0.5$. || A1
+~check The mean is then $0.2 + 0.6 + 0.9 + 0.8 = 2.5$.
+= $a = 0.2$, $b = 0.3$
+?? near(0.2+0.6+0.9+0.8,2.5) and near(0.2+0.3+0.3+0.2,1)
+(b) [3] $X$ is observed twice, and the two results are independent. Find the probability that they add to $5$.
+~plan List the pairs that add to $5$ and remember that the order can be reversed.
+>> $(1, 4), (4, 1), (2, 3), (3, 2)$ || Write all the pairs with total $5$. || M1
+>> $2(0.2)(0.2) + 2(0.3)(0.3)$ || Multiply for each pair, then add. || M1
+~rule Two independent events | multiply the probabilities of the two results
+>> $= 0.26$ || Add $0.08$ and $0.18$. || A1
+~check The mean total is $2 \times 2.5 = 5$, so a total of $5$ should be a common result.
+= $0.26$
+?? near(2*0.2*0.2+2*0.3*0.3,0.26)
+
+@@page 2 | Expected value, standard deviation and decisions | 6.2 | 1 | Random variables | C
+Measure how much a random variable varies, and use expected values to make decisions.
+@@mcq Key idea
+For each play of a game, the expected net gain of the player is $-5$ baht. What does this mean?
+* Over many plays, the player loses about $5$ baht a play on average. :: Expected value is a long-run average.
+- The player loses exactly $5$ baht in each play. :: One play can end in a win. ::: Used the average as the result of every play.
+- The game costs $5$ baht to play. :: The price is only one part of the net gain. ::: Confused the price with the expected loss.
+- The player has a $5\%$ chance to win. :: The number is an amount of money. ::: Read an amount in baht as a percent.
+~plan Say what is averaged, and over what.
+>> $\mu = \sum x\,P(x) = -5$ || Every possible gain, positive or negative, is weighted by its probability.
+~rule Mean of a random variable
+>> In $1000$ plays the total loss is about $5000$ baht || Use the average for many plays.
+~check A player can still win on some days, because $-5$ is only an average.
+?? 1000*5==5000
+@@mcq Common mistake
+For a random variable, $\sum (x - \mu)^2 P(x) = 2.25$. What is its standard deviation?
+* $1.5$ :: Take the square root of the variance.
+- $2.25$ :: This is the variance. ::: Stopped before the square root.
+- $1.125$ :: Halving is not the inverse of squaring. ::: Divided by $2$ instead of taking the root.
+- $5.06$ :: The distances are already squared. ::: Squared once more.
+~plan The sum is an average of squared distances. One step brings it back to the original unit.
+>> $\sigma = \sqrt{2.25} = 1.5$ || Take the square root.
+~rule SD of a random variable
+~check Squaring $1.5$ gives $2.25$.
+?? sqrt(2.25)==1.5
+@@mcq First step
+A ticket costs $50$ baht. With probability $0.1$ it wins a prize of $400$ baht, and otherwise it wins nothing. Which values does the net gain $X$ of a buyer have?
+* $350$ and $-50$ :: Take the price off both results.
+- $400$ and $0$ :: The price of the ticket is missing. ::: Used the prize and not the net gain.
+- $400$ and $-50$ :: The winner also paid for the ticket. ::: Took off the price only for a loss.
+- $450$ and $-50$ :: The price is paid, not received. ::: Added the price to the prize.
+~plan Net gain is what comes in minus what goes out, for each possible result.
+>> $400 - 50 = 350$ and $0 - 50 = -50$ || Subtract the price from the prize in both cases.
+>> $\mu = 350(0.1) + (-50)(0.9) = -10$ || Then the expected gain follows.
+~rule Mean of a random variable
+~check The average prize is $0.1 \times 400 = 40$ baht, $10$ baht less than the price.
+?? near(350*0.1-50*0.9,-10)
+@@mcq Conclusion
+Two delivery routes have the same mean time, $40$ minutes. Route A has standard deviation $3$ minutes and route B has $12$ minutes. A customer needs the food within $50$ minutes. Which route is better?
+* Route A, because its times stay closer to $40$ minutes :: $50$ minutes is far from the mean for A.
+- Route B, because a greater standard deviation means faster trips :: Spread does not say which side. ::: Read a wide spread as an advantage in speed.
+- Neither, because the mean times are equal :: The limit of $50$ minutes matters. ::: Compared only the centers.
+- Route B, because its times can be much shorter than $40$ minutes :: They can also be much longer. ::: Looked only at the good side of a wide spread.
+~plan The centers are equal, so the choice depends on how often a trip goes past $50$ minutes.
+>> [[density 0 80 10 | n 40 3 A | n 40 12 B | mark 50 | xl Time (minutes)]] || An example with normal curves. Much more of B is on the right of $50$ minutes.
+>> A: $\dfrac{50 - 40}{3} = 3.33$. B: $\dfrac{50 - 40}{12} = 0.833$ || Count the standard deviations up to the limit.
+~rule Standard score | $x = 50$, $\mu = 40$
+~check A trip on route B passes $50$ minutes with a time less than one standard deviation above the mean, which is common.
+?? near(Rational(10,3),3.33) and near(Rational(10,12),0.833)
+@@mcq Exam style
+$X$ is $0$, $1$ or $2$ with probabilities $0.25$, $0.5$ and $0.25$. What is the standard deviation of $X$? Give the answer to $3$ significant figures.
+* $0.707$ :: The variance is $0.5$.
+- $0.5$ :: This is the variance. ::: Left out the square root.
+- $1$ :: This is the mean. ::: Gave the center and not the spread.
+- $0.816$ :: This is for three equally likely values. ::: Ignored the probabilities.
+~plan Find the mean from the symmetry, then average the squared distances from it.
+>> $\mu = 1$ || The distribution is symmetric about $1$.
+>> $(0-1)^2(0.25) + (1-1)^2(0.5) + (2-1)^2(0.25) = 0.5$ || Weight each squared distance by its probability.
+>> $\sigma = \sqrt{0.5} = 0.707 \; (0.707106\ldots)$ || Take the square root.
+~rule SD of a random variable | $\mu = 1$
+~check The distances from the mean are $0$ or $1$, so a typical distance between them is right.
+?? near(sqrt(0.5),0.707) and near(sqrt(Rational(2,3)),0.816)
+@@frq Basic | Repairing a motorbike
+Let $X$ be the repair cost of a motorbike in one month, in baht.
+
+| $x$ ¦ $0$ ¦ $500$ ¦ $2000$
+| $P(x)$ ¦ $0.7$ ¦ $0.2$ ¦ $0.1$
+(a) [2] Find the expected repair cost.
+~plan "Expected" is another word for the mean, so weight each cost by its probability.
+>> $0(0.7) + 500(0.2) + 2000(0.1)$ || Write the sum of the products. || M1
+~rule Mean of a random variable
+>> $= 300$ baht || Add $100$ and $200$. || A1
+~check In $10$ typical months the costs are two times $500$ and once $2000$, a total of $3000$ baht.
+= $300$ baht
+?? 100+200==300
+(b) [3] Find the standard deviation of the cost.
+~plan Find how far each cost is from $300$, square it, and weight it.
+>> $(0-300)^2(0.7) + (500-300)^2(0.2) + (2000-300)^2(0.1)$ || Write the weighted sum of the squared distances. || M1
+~rule SD of a random variable | $\mu = 300$
+>> $= 63\,000 + 8000 + 289\,000 = 360\,000$ || Work out the three terms. || A1
+>> $\sigma = \sqrt{360\,000} = 600$ baht || Take the square root. || A1
+~check On the calculator, 1-Variable statistics with the costs as the list and the probabilities as the frequency also gives $\sigma x = 600$.
+= $600$ baht
+?? 0.7*90000+0.2*40000+0.1*1700**2==360000
+(c) [1] The owner saves $300$ baht each month for repairs. Why may this not be enough in a short time?
+~plan Compare the size of the spread with the size of the mean.
+>> The cost varies a lot, and one month in ten costs $2000$ baht, much more than the savings || Use the spread or the largest cost. || R1
+~rule SD of a random variable
+~check The standard deviation is twice the mean, so single months are far from average.
+= A single repair of $2000$ baht can come before enough is saved
+?? True
+@@frq On-level | A game at the school fair
+A player pays $20$ baht and draws one ball from a bag. A gold ball wins $100$ baht, a blue ball wins $30$ baht and a white ball wins nothing. The probabilities are $0.1$, $0.3$ and $0.6$.
+(a) [2] Write the distribution of the net gain $X$ of the player.
+~plan Take the price off each prize. The probabilities stay as they are.
+>> $100 - 20 = 80$, $\; 30 - 20 = 10$, $\; 0 - 20 = -20$ || Subtract $20$ baht from each prize. || M1
+>> $P(80) = 0.1, \; P(10) = 0.3, \; P(-20) = 0.6$ || Write each gain with its probability. || A1
+~rule Probability distribution
+~check The three probabilities add to $1$.
+= $80$, $10$, $-20$ with probabilities $0.1$, $0.3$, $0.6$
+?? near(0.1+0.3+0.6,1)
+(b) [2] Find the expected net gain, and say if the game is fair.
+~plan Find the mean of $X$ and compare it with $0$.
+>> $80(0.1) + 10(0.3) + (-20)(0.6) = -1$ baht || Weight each gain by its probability. || A1
+~rule Mean of a random variable
+>> Not fair: the player loses $1$ baht a play on average || Compare with an expected gain of $0$. || R1
+~rule Fair game
+~check The average prize is $10 + 9 = 19$ baht, one baht less than the price.
+= $-1$ baht; not fair
+?? near(8+3-12,-1)
+(c) [2] The school hopes to raise $1000$ baht with this game. About how many plays are needed? Suggest one change so that fewer plays are needed.
+~plan What the player loses, the school gains.
+>> $\dfrac{1000}{1} = 1000$ plays || Divide the target by the expected gain of the school for one play. || A1
+~rule Expected number | each play earns $1$ baht on average
+>> Raise the price, or lower a prize or its probability || Any change that makes the gain of the player more negative. || R1
+~check At a price of $25$ baht the school gains $6$ baht a play, so about $167$ plays are enough.
+= About $1000$ plays; for example, raise the price
+?? near(1000/6,167)
+@@frq On-level | Machine stops
+Let $X$ be the number of times that a machine stops in one day.
+
+| $x$ ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$
+| $P(x)$ ¦ $0.5$ ¦ $0.3$ ¦ $0.1$ ¦ $0.1$
+
+Give rounded answers to $3$ significant figures.
+(a) [4] Find the mean and the standard deviation of $X$.
+~plan The standard deviation measures distance from the mean, so find the mean first.
+>> $\mu = 0(0.5) + 1(0.3) + 2(0.1) + 3(0.1) = 0.8$ || Multiply and add. || A1
+~rule Mean of a random variable
+>> $(0-0.8)^2(0.5) + (1-0.8)^2(0.3) + (2-0.8)^2(0.1) + (3-0.8)^2(0.1)$ || Weight the squared distances from $0.8$. || M1
+~rule SD of a random variable | $\mu = 0.8$
+>> $= 0.96$ || Add $0.32$, $0.012$, $0.144$ and $0.484$. || A1
+>> $\sigma = \sqrt{0.96} = 0.980 \; (0.979795\ldots)$ || Take the square root. || A1
+~check All the values are within about $2.2$ of the mean, so a spread near $1$ is reasonable.
+= $\mu = 0.8$, $\sigma = 0.980$
+?? near(0.32+0.012+0.144+0.484,0.96) and near(sqrt(0.96),0.980)
+(b) [2] A day is "bad" if the number of stops is more than $2$ standard deviations above the mean. Find the probability of a bad day.
+~plan Work out the limit first, then see which values of $X$ are above it.
+>> $0.8 + 2(0.979795\ldots) = 2.76 \; (2.75959\ldots)$ || Go two standard deviations above the mean. || M1
+~rule Value from a z-score | $\mu = 0.8$, $z = 2$
+>> $P(X > 2.76) = P(X = 3) = 0.1$ || Only $3$ stops is above the limit. || A1
+~check $2$ stops is only about $1.2$ standard deviations above the mean, so it is not bad.
+= $0.1$
+?? near(0.8+2*sqrt(0.96),2.76)
+(c) [1] Interpret the standard deviation in this context.
+~plan Say how far a typical day is from the mean, with units.
+>> On a typical day, the number of stops is about $0.98$ away from the mean of $0.8$ stops || Name the distance, the center and the context. || A1
+~rule SD of a random variable
+~check Half of the days have $0$ stops, which is $0.8$ from the mean, close to $0.98$.
+= The number of stops typically differs from $0.8$ by about $0.98$
+?? True
+@@frq Advanced | Phone insurance
+Insurance for a phone costs $900$ baht for a year. A company finds that in one year a phone needs no repair with probability $0.85$, a repair of $3000$ baht with probability $0.10$, and a repair of $8000$ baht with probability $0.05$.
+(a) [3] Find the expected repair cost, and the expected profit of the company from one phone.
+~plan The company receives a fixed price and pays a random cost, so find the mean cost first.
+>> $0(0.85) + 3000(0.10) + 8000(0.05)$ || Weight each cost by its probability. || M1
+~rule Mean of a random variable
+>> $= 700$ baht || Add $300$ and $400$. || A1
+>> $900 - 700 = 200$ baht profit || Subtract the expected cost from the price. || A1
+~check For $100$ phones the company gets $90\,000$ baht and pays about $70\,000$ baht.
+= $700$ baht; $200$ baht profit
+?? 300+400==700 and 900-700==200
+(b) [2] The expected net gain of a buyer is negative. Give one reason why it can still be sensible to buy the insurance.
+~plan Compare what happens to one buyer in the worst case with what happens on average.
+>> The average loss is only $200$ baht, but a repair could cost $8000$ baht at once || Compare the small sure loss with the large possible one. || R1
+>> A person who cannot pay $8000$ baht may prefer the small fixed cost || Link it to the buyer's situation. || R1
+~rule SD of a random variable
+~check A buyer has one phone, so the long-run average does not protect them, while the company has thousands.
+= It protects the buyer from a large, unlikely cost
+?? True
+(c) [3] The chance of the $8000$ baht repair goes up to $q$, and the chance of the $3000$ baht repair stays the same. For which $q$ does the company make no expected profit?
+~plan No expected profit means that the expected cost equals the price.
+>> $3000(0.10) + 8000q = 900$ || Set the expected cost equal to $900$. || M1
+~rule Fair game
+>> $8000q = 600$ || Subtract $300$. || M1
+>> $q = 0.075$ || Divide by $8000$. || A1
+~check The expected cost is then $300 + 600 = 900$ baht.
+= $q = 0.075$
+?? near(300+8000*0.075,900)
+
+@@page 3 | Binomial conditions and the binomial formula | 6.3 | 1 | Binomial distributions | C
+Decide if a random variable is binomial, and use the formula for the probability of an exact number of successes.
+@@mcq Key idea
+Which random variable is binomial?
+* The number of sixes in $10$ rolls of a fair die :: There are $10$ independent rolls with the same chance.
+- The number of rolls of a die until the first six :: The number of trials is not fixed. ::: Checked for success and failure but not for a fixed $n$.
+- The total of $10$ rolls of a die :: This is not a count of successes. ::: Saw a fixed number of rolls but not that each roll has six results.
+- The number of red cards when $5$ cards are dealt from a pack without putting any back :: The chance changes with each card. ::: Did not notice that the draws are not independent.
+~plan Test each option for all four conditions, and look for the one that fails.
+>> Six or not six; rolls are independent; $n = 10$; $p = \dfrac16$ every time || Check the four conditions for the first option.
+~rule Binomial conditions
+~check For the other three, the condition that fails is the fixed number, the two outcomes and the independence, in that order.
+@@mcq Common mistake
+$X$ is binomial with $n = 5$ and $p = 0.3$. What is $P(X = 2)$, to 3 significant figures?
+* $0.309$ :: There are $10$ orders for the two successes.
+- $0.0309$ :: This is the chance of one order only. ::: Left out the number of ways to place the successes.
+- $0.09$ :: The three failures are missing. ::: Used only $0.3^2$.
+- $0.9$ :: This is far too likely. ::: Multiplied $10$ by $0.3^2$ and left out the failures.
+~plan Exactly $2$ successes means also exactly $3$ failures, in any order.
+>> $\dbinom52 = 10$ || Count the orders of $2$ successes in $5$ trials.
+~rule Combinations | $n = 5$, $r = 2$
+>> $10(0.3)^2(0.7)^3 = 0.309 \; (0.3087)$ || Multiply the number of orders by the chance of one order.
+~rule Binomial formula | $n = 5$, $x = 2$, $p = 0.3$
+~check The mean is $5 \times 0.3 = 1.5$, so $2$ should be one of the most likely values.
+?? near(bpdf(5,0.3,2),0.309) and near(0.09*0.343,0.0309)
+@@mcq First step
+Each spin of a wheel wins with probability $0.2$. You spin $5$ times. Which is the quickest way to find the probability of at least one win?
+* $1 - 0.8^5$ :: Take away the case with no win.
+- $5(0.2)(0.8)^4$ :: This is exactly one win. ::: Left out two, three, four and five wins.
+- $0.2^5$ :: This is five wins. ::: Found "all" instead of "at least one".
+- $5(0.2)$ :: This gives $1$, but a win is not certain. ::: Added the chances of events that can happen together.
+~plan "At least one" covers five cases. The opposite is just one case.
+>> $P(\text{no win}) = 0.8^5$ || Every one of the $5$ spins must lose.
+>> $1 - 0.8^5 = 0.672 \; (0.67232)$ || Subtract from $1$.
+~rule At least one
+~check Adding the binomial formula for $1$ to $5$ wins gives the same number.
+?? near(1-0.8**5,0.672) and near(sum(bpdf(5,0.2,k) for k in range(1,6)),0.672)
+@@mcq Conclusion
+A box holds $10$ batteries and $4$ of them are empty. You take $3$ batteries without putting any back. Is the number of empty ones binomial?
+* No, because the chance of an empty one changes after each draw :: The draws are not independent.
+- Yes, because each battery is empty or not empty :: Check the other conditions too. ::: Stopped after the condition about two outcomes.
+- Yes, with $n = 3$ and $p = 0.4$ :: The second draw does not always have $p = 0.4$. ::: Used the first probability for every draw.
+- No, because $3$ is too small :: Any fixed $n$ is allowed. ::: Invented a condition about the size of $n$.
+~plan Follow the probability from the first draw to the second.
+>> First draw: $\dfrac{4}{10}$ || There are $4$ empty ones among $10$.
+>> Second draw: $\dfrac39$ or $\dfrac49$ || It depends on what came first.
+~rule Binomial conditions
+~check If each battery is put back before the next draw, the chance stays at $0.4$ and the variable is binomial.
+@@mcq Exam style
+In a town, $25\%$ of families have a dog. Six families are chosen at random. What is the probability that exactly three have a dog? Give the answer to $3$ significant figures.
+* $0.132$ :: Use $n = 6$, $x = 3$, $p = 0.25$.
+- $0.00659$ :: The three families can be any of the six. ::: Forgot the factor $\binom63$.
+- $0.312$ :: This is for $p = 0.5$. ::: Treated "has a dog" and "has no dog" as equally likely.
+- $0.0156$ :: The other three families must have no dog. ::: Used only $0.25^3$.
+~plan There are $6$ trials with the same chance, and we count the successes.
+>> [[binom 6 0.25 | hl 3 3 | xl $x$, number of families with a dog]]
+>> $\dbinom63(0.25)^3(0.75)^3$ || Put the numbers into the formula.
+~rule Binomial formula | $n = 6$, $x = 3$, $p = 0.25$
+>> $= 20(0.015625)(0.421875) = 0.132 \; (0.131835\ldots)$ || Multiply the three factors.
+~check The expected number is $1.5$ families, so three is possible but not the most likely.
+?? near(bpdf(6,0.25,3),0.132) and near(0.25**3*0.75**3,0.00659) and near(bpdf(6,0.5,3),0.312,0.01)
+@@frq Basic | Growing seeds
+A gardener plants $4$ seeds. Each seed grows with probability $0.7$, independently of the others. Let $X$ be the number of seeds that grow. Give rounded answers to $3$ significant figures.
+(a) [2] Show that $X$ is binomial, and state $n$ and $p$.
+~plan Go through the four conditions one at a time in this context.
+>> Each seed grows or does not; the seeds are independent; there are $4$ seeds; the chance is $0.7$ for each || Check all four conditions. || R1
+~rule Binomial conditions
+>> $n = 4$, $p = 0.7$ || State the two values. || A1
+~check $X$ can be $0, 1, 2, 3$ or $4$, which is a count of successes.
+= $X$ is binomial with $n = 4$, $p = 0.7$
+?? True
+(b) [2] Find the probability that all $4$ seeds grow.
+~plan All four must succeed, and there is only one order for that.
+>> $0.7^4$ || Multiply the four equal probabilities. || M1
+~rule Binomial formula | $n = 4$, $x = 4$, $p = 0.7$
+>> $= 0.240 \; (0.2401)$ || Work out the power. || A1
+~check It is close to a quarter, since $0.7^2$ is close to $0.5$.
+= $0.240$
+?? near(bpdf(4,0.7,4),0.240)
+(c) [2] Find the probability that exactly $3$ seeds grow.
+~plan One seed fails, and it can be any of the four.
+>> $\dbinom43(0.7)^3(0.3)^1$ || Put $x = 3$ into the formula. || M1
+~rule Binomial formula | $n = 4$, $x = 3$, $p = 0.7$
+>> $= 0.412 \; (0.4116)$ || Work out $4(0.343)(0.3)$. || A1
+~check The mean is $2.8$ seeds, so $3$ should be the most likely number.
+= $0.412$
+?? near(bpdf(4,0.7,3),0.412)
+@@frq On-level | Guessing on a quiz
+A quiz has $5$ multiple choice questions with $4$ options each. Win guesses every answer. Let $X$ be the number of correct answers. Give rounded answers to $4$ decimal places.
+(a) [2] Find $P(X = 2)$.
+~plan A guess is right with probability $\dfrac14$, and the five guesses do not affect each other.
+>> [[binom 5 0.25 | hl 2 2 | xl $x$, number of correct answers]]
+>> $\dbinom52(0.25)^2(0.75)^3$ || Use the formula with two successes and three failures. || M1
+~rule Binomial formula | $n = 5$, $x = 2$, $p = 0.25$
+>> $= 0.2637 \; (0.263671\ldots)$ || Work out the product. || A1
+~check Bpd with $x = 2$, Numtrial $5$, $p = 0.25$ gives the same value.
+= $0.2637$
+?? near(bpdf(5,0.25,2),0.2637)
+(b) [2] Find the probability that Win gets at least one answer right.
+~plan Only one case is unwanted: all five wrong.
+>> $1 - (0.75)^5$ || Subtract the chance of no correct answer from $1$. || M1
+~rule At least one
+>> $= 0.7627 \; (0.762695\ldots)$ || Work out the difference. || A1
+~check The answer must be greater than $0.25$, the chance with only one question.
+= $0.7627$
+?? near(1-0.75**5,0.7627)
+(c) [1] A friend knows some of the answers and guesses the rest. Explain why the friend's number of correct answers is not binomial.
+~plan Look for the condition that no longer holds for every question.
+>> The chance of a correct answer is not the same for each question || It is $1$ for the known answers and $0.25$ for the guesses. || R1
+~rule Binomial conditions
+~check The count from the guessed questions alone would still be binomial.
+= The probability is not the same for every question
+?? True
+@@frq On-level | Why the formula works
+Each morning a train is full with probability $0.35$, independently of other mornings. Let $X$ be the number of full trains in $3$ mornings. Give rounded answers to $3$ significant figures.
+(a) [2] List the orders with exactly one full train, and find the probability of each order.
+~plan Write F for a full train and N for one that is not full. Move the single F through the three mornings.
+>> FNN, NFN, NNF || List every place for the one full train. || A1
+>> Each has probability $0.35(0.65)^2 = 0.148 \; (0.147875)$ || Multiply along each order. || A1
+~rule Independent events | the three mornings
+~check The factors are the same in each order, only in a different place.
+= FNN, NFN, NNF, each $0.148$
+?? near(0.35*0.65**2,0.148)
+(b) [2] Use part (a) to find $P(X = 1)$, and show where each number is in the binomial formula.
+~plan Add the equal probabilities of the orders, then match the pieces with the formula.
+>> $3(0.147875) = 0.444 \; (0.443625)$ || Add three equal probabilities. || A1
+>> $\dbinom31 = 3$ counts the orders, and $0.35^1(0.65)^2$ is the chance of one order || Match the pieces. || R1
+~rule Binomial formula | $n = 3$, $x = 1$, $p = 0.35$
+~check The chances of $0$, $1$, $2$ and $3$ are $0.275$, $0.444$, $0.239$ and $0.043$, close to $1$ in all.
+= $0.444$
+?? near(bpdf(3,0.35,1),0.444) and near(0.274625+0.443625+0.238875+0.042875,1)
+(c) [2] Find the probability of exactly one full train in $5$ mornings.
+~plan Use the same idea with five places for the full train and four other mornings.
+>> $\dbinom51(0.35)(0.65)^4$ || Put $n = 5$ and $x = 1$ into the formula. || M1
+~rule Binomial formula | $n = 5$, $x = 1$, $p = 0.35$
+>> $= 0.312 \; (0.312385\ldots)$ || Work out the product. || A1
+~check With more mornings, one full train alone is less likely than it was with three.
+= $0.312$
+?? near(bpdf(5,0.35,1),0.312)
+@@frq Advanced | How many tries?
+A claw machine in a game center gives a win with probability $0.2$ in each try, independently. Give rounded answers to $3$ significant figures.
+(a) [3] Find the smallest number of tries for which the probability of at least one win is $0.95$ or more.
+~plan Write "at least one" through its opposite, then look for the number of tries that makes "none" rare enough.
+>> $1 - 0.8^n \ge 0.95$, so $0.8^n \le 0.05$ || Let $n$ be the number of tries. || M1
+~rule At least one
+>> $0.8^{13} = 0.0550$ and $0.8^{14} = 0.0440$ || Test whole numbers on both sides of $0.05$. || M1
+>> $n = 14$ || Take the first one that works. || A1
+~check With $14$ tries the probability is $0.956$, and with $13$ it is only $0.945$.
+= $14$ tries
+?? near(0.8**13,0.0550) and near(0.8**14,0.0440)
+(b) [3] In another game, the probability of $4$ wins in $4$ tries is $0.0081$. Find the probability of exactly $2$ wins in $4$ tries.
+~plan Four wins in four tries depends only on $p$, so find $p$ first.
+>> $p^4 = 0.0081$, so $p = 0.3$ || Let $p$ be the probability of a win. Take the fourth root. || M1
+~rule Binomial formula | $n = 4$, $x = 4$
+>> $\dbinom42(0.3)^2(0.7)^2$ || Use this probability in the formula. || M1
+~rule Binomial formula | $n = 4$, $x = 2$, $p = 0.3$
+>> $= 0.265 \; (0.2646)$ || Work out $6(0.09)(0.49)$. || A1
+~check $0.3^4 = 0.0081$, so the value of $p$ is right.
+= $0.265$
+?? near(0.3**4,0.0081) and near(bpdf(4,0.3,2),0.265)
+(c) [2] A player says, "I have lost $10$ times, so a win is now more likely." Is the player right? Explain.
+~plan Think about what independent tries mean for the next result.
+>> No, the chance of a win in the next try is still $0.2$ || State the probability. || A1
+>> The tries are independent, so earlier results have no effect || Give the reason. || R1
+~rule Binomial conditions
+~check The chance of a win in the next $10$ tries is $0.893$, the same as it was at the start.
+= No, it is still $0.2$
+?? near(1-0.8**10,0.893)
+
+@@page 4 | Binomial probabilities, mean and standard deviation with a calculator | 6.4 | 3 | Binomial distributions | C
+Use Bpd and Bcd for "at most", "at least" and "between", and find the mean and standard deviation of a binomial variable.
+@@mcq Key idea
+$20\%$ of the customers of a shop pay with cash. For $50$ random customers, what are the mean and the standard deviation of the number who pay with cash? Give the answer to $3$ significant figures.
+* Mean $10$, standard deviation $2.83$ :: Use $np$ and $\sqrt{np(1 - p)}$.
+- Mean $10$, standard deviation $8$ :: This is the variance. ::: Left out the square root.
+- Mean $10$, standard deviation $3.16$ :: Use the chance of not paying with cash too. ::: Took the square root of the mean and left out $1 - p$.
+- Mean $40$, standard deviation $2.83$ :: This is the expected number who do not pay with cash. ::: Used $1 - p$ in place of $p$ for the mean.
+~plan The count is binomial, so there is a short formula for each number.
+>> $\mu = 50(0.2) = 10$ || Multiply the number of customers by the probability.
+>> $\sigma = \sqrt{50(0.2)(0.8)} = \sqrt8 = 2.83 \; (2.82842\ldots)$ || Multiply by $1 - p$ as well, then take the root.
+~rule Mean and SD of a binomial variable | $n = 50$, $p = 0.2$
+~check Most counts are within two standard deviations, from about $4$ to $16$ customers.
+?? near(sqrt(50*0.2*0.8),2.83) and near(sqrt(10),3.16)
+@@mcq Common mistake
+$X$ is binomial with $n = 20$ and $p = 0.3$. Which entry gives $P(X < 5)$?
+* Bcd with Lower $0$, Upper $4$ :: The largest whole number under $5$ is $4$.
+- Bcd with Lower $0$, Upper $5$ :: This includes $5$. ::: Read "less than" as "at most".
+- Bpd with $x = 5$ :: This gives one bar only. ::: Used the command for an exact number.
+- Bcd with Lower $5$, Upper $20$ :: This is the other side. ::: Shaded "at least $5$".
+~plan Write the values that count: $0, 1, 2, 3, 4$. The first and the last are the two limits.
+>> [[binom 20 0.3 | to 13 | hl 0 4 | br $X < 5$]] || The bar at $5$ is not included.
+>> $P(X < 5) = P(0 \le X \le 4) = 0.238 \; (0.237507\ldots)$ || Enter Numtrial $20$ and $p = 0.3$.
+~rule Binomial on the calculator | Lower $0$, Upper $4$
+~check With the bar at $5$ the total would be $0.416$, which is $P(X \le 5)$.
+?? near(bcdf(20,0.3,4),0.238) and near(bcdf(20,0.3,5),0.416)
+@@mcq First step
+$X$ is binomial with $n = 12$. Which expression is equal to $P(X \ge 6)$?
+* $1 - P(X \le 5)$ :: The opposite of "$6$ or more" is "$5$ or fewer".
+- $1 - P(X \le 6)$ :: This leaves out $6$. ::: Took the boundary away with the rest.
+- $P(X \le 6)$ :: This is the other side. ::: Used "at most" for "at least".
+- $1 - P(X = 6)$ :: This is everything except $6$. ::: Took away one value only.
+~plan Split the values from $0$ to $12$ into the part you want and the part you do not.
+>> [[binom 12 0.4 | hl 6 12 | br $X \ge 6$]] || An example with $p = 0.4$. The light bars go up to $5$.
+>> $P(X \ge 6) = 1 - P(X \le 5)$ || Take away $0$ to $5$ from the whole.
+~rule Complement rule | the event is $X \ge 6$
+~check Bcd with Lower $6$ and Upper $12$ gives the same value in one step.
+?? near(1-bcdf(12,0.4,5),sum(bpdf(12,0.4,k) for k in range(6,13)))
+@@mcq Conclusion
+A company says that $80\%$ of its customers are happy. In a random sample of $10$ customers, only $4$ are happy. If the company is right, $P(X \le 4) = 0.00637$. What should you conclude?
+* The result is very unlikely if the claim is true, so there is reason to doubt the claim. :: Fewer than $1\%$ of samples would be this low.
+- The claim is true, because the sample is random. :: A random sample can speak against a claim. ::: Used the way of sampling as proof of the claim.
+- The claim is certainly false. :: The result is rare but possible. ::: Turned a small probability into an impossible event.
+- $0.637\%$ of all customers are happy. :: The probability is about samples. ::: Read the probability as a share of the customers.
+~plan The probability tells how surprising the sample is if the company is right.
+>> [[binom 10 0.8 | hl 0 4 | br $P(X \le 4)$ | xl $x$, number of happy customers]] || The bars from $0$ to $4$ are almost invisible.
+>> $0.00637 < 0.05$ || Compare with the usual limit for a rare result.
+~rule Binomial on the calculator | $n = 10$, $p = 0.8$, Lower $0$, Upper $4$
+~check The company's claim predicts $10 \times 0.8 = 8$ happy customers, twice as many as in the sample.
+?? near(bcdf(10,0.8,4),0.00637)
+@@mcq Exam style
+$60\%$ of the students in a large school walk to school. $20$ students are chosen at random. What is the probability that from $10$ to $14$ of them (both included) walk to school? Give the answer to $3$ significant figures.
+* $0.747$ :: Use Lower $10$ and Upper $14$.
+- $0.505$ :: Both ends are included. ::: Used only $11$, $12$ and $13$.
+- $0.874$ :: This includes everything below $10$. ::: Used Lower $0$.
+- $0.124$ :: This is only one bar. ::: Used Bpd for $14$ alone.
+~plan "From $10$ to $14$" gives both limits directly.
+>> [[binom 20 0.6 | from 4 | hl 10 14 | br $10 \le X \le 14$ | xl $x$, number who walk]]
+>> $P(10 \le X \le 14) = 0.747 \; (0.746879\ldots)$ || Use Bcd with Numtrial $20$, $p = 0.6$.
+~rule Binomial on the calculator | Lower $10$, Upper $14$
+~check The mean is $12$, and these are the five values nearest to it.
+?? near(bcdf(20,0.6,14)-bcdf(20,0.6,9),0.747) and near(bcdf(20,0.6,13)-bcdf(20,0.6,10),0.505) and near(bcdf(20,0.6,14),0.874) and near(bpdf(20,0.6,14),0.124)
+@@frq Basic | Late buses
+The probability that a bus is late is $0.2$, independently of other buses. Let $X$ be the number of late buses among $15$ buses. Give rounded answers to $3$ significant figures.
+(a) [2] Find the mean and the standard deviation of $X$.
+~plan $X$ counts late buses, so it is binomial with $n = 15$ and $p = 0.2$.
+>> $\mu = 15(0.2) = 3$ || Use $np$. || A1
+>> $\sigma = \sqrt{15(0.2)(0.8)} = 1.55 \; (1.54919\ldots)$ || Use $\sqrt{np(1-p)}$. || A1
+~rule Mean and SD of a binomial variable | $n = 15$, $p = 0.2$
+~check One bus in five is late, and a fifth of $15$ is $3$.
+= $\mu = 3$, $\sigma = 1.55$
+?? near(sqrt(2.4),1.55)
+(b) [1] Find the probability that exactly $3$ buses are late.
+~plan "Exactly" means one bar, so use the command for a single value.
+>> $P(X = 3) = 0.250 \; (0.250138\ldots)$ || Use Bpd with $x = 3$, Numtrial $15$, $p = 0.2$. || A1
+~rule Binomial on the calculator | $x = 3$
+~check The formula gives $\dbinom{15}{3}(0.2)^3(0.8)^{12} = 0.250$.
+= $0.250$
+?? near(bpdf(15,0.2,3),0.250)
+(c) [2] Find the probability that at most $3$ buses are late.
+~plan "At most $3$" means $0, 1, 2$ or $3$.
+>> [[binom 15 0.2 | to 10 | hl 0 3 | br $X \le 3$ | xl $x$, number of late buses]]
+>> $P(0 \le X \le 3)$ || Write the two limits. || M1
+~rule Binomial on the calculator | Lower $0$, Upper $3$
+>> $= 0.648 \; (0.648162\ldots)$ || Use Bcd. || A1
+~check The mean, $3$, is included, so the answer must be more than a half.
+= $0.648$
+?? near(bcdf(15,0.2,3),0.648)
+@@frq On-level | Left-handed players
+In a sport, $35\%$ of the players are left-handed. $12$ players are chosen at random. Let $X$ be the number of left-handed players. Give rounded answers to $3$ significant figures.
+(a) [2] Find $P(X \le 3)$.
+~plan Start at $0$ and stop at $3$.
+>> $P(0 \le X \le 3)$ || Write the limits. There are $12$ trials with probability $0.35$. || M1
+~rule Binomial on the calculator | Lower $0$, Upper $3$
+>> $= 0.347 \; (0.346652\ldots)$ || Use Bcd. || A1
+~check The mean is $4.2$, so three or fewer has a chance below a half.
+= $0.347$
+?? near(bcdf(12,0.35,3),0.347)
+(b) [2] Find the probability that more than $5$ of the players are left-handed.
+~plan "More than $5$" starts at $6$, so everything up to $5$ is taken away.
+>> $P(X > 5) = 1 - P(X \le 5)$ || Use the opposite event. || M1
+~rule Complement rule | the event is $X > 5$
+>> $= 0.213 \; (0.212735\ldots)$ || Use Bcd with Lower $0$, Upper $5$, then subtract from $1$. || A1
+~rule Binomial on the calculator | Lower $0$, Upper $5$
+~check Bcd with Lower $6$ and Upper $12$ gives $0.213$ directly.
+= $0.213$
+?? near(1-bcdf(12,0.35,5),0.213)
+(c) [2] Find the probability that $X$ is within one standard deviation of its mean.
+~plan Work out the interval first, then find the whole numbers inside it.
+>> $4.2 \pm 1.65$, from $2.55$ to $5.85$ || Use $\mu = 12(0.35) = 4.2$ and $\sigma = \sqrt{12(0.35)(0.65)} = 1.65$. || M1
+~rule Mean and SD of a binomial variable | $n = 12$, $p = 0.35$
+>> $P(3 \le X \le 5) = 0.636 \; (0.635978\ldots)$ || Use Bcd with the whole numbers $3$, $4$ and $5$. || A1
+~rule Binomial on the calculator | Lower $3$, Upper $5$
+~check This is close to the $68\%$ of a normal distribution.
+= $0.636$
+?? near(bcdf(12,0.35,5)-bcdf(12,0.35,2),0.636) and near(sqrt(12*0.35*0.65),1.65)
+@@frq On-level | Too many tickets
+A small boat has $22$ seats, but the company sells $25$ tickets, because some people do not come. Each person comes with probability $0.88$, independently. Give rounded answers to $3$ significant figures.
+(a) [2] Find the expected number of people who come, and the standard deviation.
+~plan The number who come is binomial with $25$ trials.
+>> $\mu = 25(0.88) = 22$ || Multiply the tickets by the probability. || A1
+>> $\sigma = \sqrt{25(0.88)(0.12)} = 1.62 \; (1.62480\ldots)$ || Use the formula for the spread. || A1
+~rule Mean and SD of a binomial variable | $n = 25$, $p = 0.88$
+~check On average $3$ of the $25$ people stay away, which is $12\%$.
+= $22$ people, $1.62$ people
+?? near(sqrt(25*0.88*0.12),1.62)
+(b) [2] Find the probability that more people come than there are seats.
+~plan There are too many people if $23$, $24$ or $25$ come.
+>> [[binom 25 0.88 | from 14 | hl 23 25 | br too many | xl $x$, number of people who come]]
+>> $P(23 \le X \le 25)$ || Write the limits. || M1
+~rule Binomial on the calculator | Lower $23$, Upper $25$
+>> $= 0.409 \; (0.408816\ldots)$ || Use Bcd with Numtrial $25$, $p = 0.88$. || A1
+~check The mean equals the number of seats, so a chance somewhat under a half makes sense.
+= $0.409$
+?? near(1-bcdf(25,0.88,22),0.409)
+(c) [2] Friends often travel together. Which binomial condition may fail, and why?
+~plan Ask if one person's decision tells you something about another's.
+>> Independence || Name the condition. || A1
+~rule Binomial conditions
+>> If one friend stays at home, the others are more likely to stay at home too || Explain with the context. || R1
+~check The number of tickets is still fixed and each person comes or not, so those conditions hold.
+= Independence, because friends come or stay away together
+?? True
+@@frq Advanced | Working back to n and p
+The number $X$ of students in a class who choose Spanish is modeled as binomial with mean $12$ and standard deviation $3$. Give rounded answers to $3$ significant figures.
+(a) [4] Find $n$ and $p$.
+~plan The mean is $np$ and the variance is $np(1 - p)$. Their quotient leaves only $1 - p$.
+>> $np = 12$ and $np(1 - p) = 9$ || Square the standard deviation to get the variance. || M1
+~rule Mean and SD of a binomial variable
+>> $1 - p = \dfrac{9}{12} = 0.75$ || Divide the second equation by the first. || M1
+>> $p = 0.25$ || Subtract from $1$. || A1
+>> $n = \dfrac{12}{0.25} = 48$ || Use $np = 12$. || A1
+~check $\sqrt{48(0.25)(0.75)} = 3$.
+= $n = 48$, $p = 0.25$
+?? near(48*0.25,12) and near(sqrt(48*0.25*0.75),3)
+(b) [2] Find the probability that $X$ is within one standard deviation of the mean, ends included.
+~plan One standard deviation each way gives whole numbers here.
+>> $12 - 3 = 9$ and $12 + 3 = 15$ || Find the two limits. || M1
+>> $P(9 \le X \le 15) = 0.758 \; (0.757773\ldots)$ || Use Bcd with Numtrial $48$, $p = 0.25$. || A1
+~rule Binomial on the calculator | Lower $9$, Upper $15$
+~check It is more than $68\%$ because both end bars are counted in full.
+= $0.758$
+?? near(bcdf(48,0.25,15)-bcdf(48,0.25,8),0.758)
+(c) [2] Another student claims that a binomial variable can have mean $5$ and standard deviation $3$. Show that this is impossible.
+~plan Repeat the division from part (a) and look at the result.
+>> $1 - p = \dfrac{9}{5} = 1.8$ || Divide the variance by the mean. || M1
+~rule Mean and SD of a binomial variable | $\mu = 5$, $\sigma = 3$
+>> Impossible, because $1 - p$ is a probability and cannot be more than $1$ || Interpret the value. || R1
+~check The variance of a binomial variable is always smaller than its mean, and $9 > 5$.
+= $1 - p$ would be $1.8$
+?? near(9/5,1.8)
+
+@@page 5 | The normal approximation to a binomial distribution | 6.5 | 4 | Binomial distributions | C
+Check the Large Counts condition, and use a normal curve for a binomial variable with many trials.
+@@mcq Key idea
+For which binomial variable is a normal curve a good approximation?
+* $n = 60$, $p = 0.3$ :: $18$ successes and $42$ failures are expected.
+- $n = 60$, $p = 0.1$ :: Only $6$ successes are expected. ::: Looked at the size of $n$ without $p$.
+- $n = 15$, $p = 0.5$ :: $7.5$ is less than $10$. ::: Relied on the symmetry of $p = 0.5$ and not on the condition.
+- $n = 200$, $p = 0.98$ :: Only $4$ failures are expected. ::: Checked the successes but not the failures.
+~plan Work out the expected number of successes and of failures for each pair.
+>> $60(0.3) = 18$ and $60(0.7) = 42$ || Find $np$ and $n(1 - p)$ for the first option.
+~rule Large Counts condition | $n = 60$, $p = 0.3$
+>> Both are at least $10$ || Compare with the limit.
+~check In each of the other three options one of the two counts is $6$, $7.5$ or $4$.
+?? near(60*0.3,18) and near(200*0.02,4)
+@@mcq Common mistake
+$X$ is binomial with $n = 225$ and $p = 0.2$. Which normal distribution approximates $X$?
+* Mean $45$, standard deviation $6$ :: $\sqrt{225(0.2)(0.8)} = 6$.
+- Mean $45$, standard deviation $36$ :: This is the variance. ::: Forgot the square root.
+- Mean $45$, standard deviation $6.71$ :: The factor $0.8$ is missing. ::: Took $\sqrt{np}$.
+- Mean $180$, standard deviation $6$ :: This is the mean number of failures. ::: Used $n(1 - p)$ for the mean.
+~plan The normal curve must have the same center and the same spread as the binomial variable.
+>> $\mu = 225(0.2) = 45$ || Find the binomial mean.
+>> $\sigma = \sqrt{225(0.2)(0.8)} = \sqrt{36} = 6$ || Find the binomial standard deviation.
+~rule Mean and SD of a binomial variable | $n = 225$, $p = 0.2$
+~check Large Counts holds, because $45$ and $180$ are both at least $10$.
+?? near(sqrt(225*0.2*0.8),6) and near(sqrt(45),6.71)
+@@mcq First step
+A student wants to use a normal curve for the number of heads in $500$ tosses of a coin. What must be checked first?
+* That $np$ and $n(1 - p)$ are both at least $10$ :: This decides if the shape is close to normal.
+- That $n$ is greater than $30$ :: The size of $p$ matters too. ::: Used a condition from another topic.
+- That the mean is $0$ and the standard deviation is $1$ :: This is only for the standard normal curve. ::: Thought that every normal model must be standardized.
+- That $p = 0.5$ :: Other values of $p$ can work as well. ::: Believed that only a symmetric binomial variable can be approximated.
+~plan The shape of a binomial distribution depends on $n$ and $p$ together.
+>> $500(0.5) = 250$ and $500(0.5) = 250$ || Find both expected counts.
+~rule Large Counts condition | $n = 500$, $p = 0.5$
+~check Both are far above $10$, so the normal curve fits very well here.
+?? 500*0.5==250
+@@mcq Conclusion
+The graph shows the binomial distribution with $n = 40$ and $p = 0.1$. Why is a normal curve not a good model here?
+
+[[binom 40 0.1 | to 14]]
+* The distribution is skewed to the right, because only $4$ successes are expected. :: $np = 4 < 10$.
+- The distribution is skewed to the left, because $p$ is small. :: Look for the long tail. ::: Named the skew after the side with the high bars.
+- $n = 40$ is too small for any value of $p$. :: With $p = 0.5$ it would work. ::: Judged by $n$ alone.
+- The bars do not add to $1$. :: They do for every distribution. ::: Doubted a fact that always holds.
+~plan Compare the shape in the graph with a bell shape, then explain it with the condition.
+>> The right tail is longer, and the left side is cut off at $0$ || Describe the shape.
+~rule Shape of a distribution
+>> $np = 40(0.1) = 4$, which is less than $10$ || Check the condition.
+~rule Large Counts condition | $n = 40$, $p = 0.1$
+~check A normal curve with mean $4$ and standard deviation $1.90$ would put some area below $0$ successes.
+?? near(sqrt(40*0.1*0.9),1.90)
+@@mcq Exam style
+$X$ is binomial with $n = 225$ and $p = 0.2$. Use a normal approximation to estimate the probability that $X$ is more than $54$. Give the answer to $3$ significant figures.
+* $0.0668$ :: $z = 1.5$.
+- $0.933$ :: This is the area on the left. ::: Took the wrong side of $54$.
+- $0.401$ :: The standard deviation is $6$. ::: Used the variance, $36$, as the standard deviation.
+- $0.0228$ :: This is for two standard deviations. ::: Rounded the $z$-score up to $2$.
+~plan Replace the bars with a normal curve that has mean $45$ and standard deviation $6$.
+>> $\mu = 45$ and $\sigma = \sqrt{225(0.2)(0.8)} = 6$ || Find the parameters of the curve.
+~rule Mean and SD of a binomial variable | $n = 225$, $p = 0.2$
+>> [[normal 45 6 | 54 oo | xl $x$]]
+>> $P(X > 54) \approx 0.0668 \; (0.0668072\ldots)$ || Use Ncd from $54$ to $10^{99}$.
+~rule Normal probability | $a = 54$, no upper limit
+~check The exact binomial value is $0.0597$, so the estimate is close.
+?? near(ncdf(54,oo,45,6),0.0668) and near(1-bcdf(225,0.2,54),0.0597,0.03) and near(ncdf(54,oo,45,36),0.401)
+@@frq Basic | Vegetarian meals
+At a large conference, $30\%$ of the guests choose the vegetarian meal. Consider $80$ random guests, and let $X$ be the number who choose it. Give rounded answers to $3$ significant figures.
+(a) [2] Check that a normal approximation can be used.
+~plan Compare both expected counts with $10$.
+>> $80(0.3) = 24$ and $80(0.7) = 56$ || Find the expected numbers of both meals. || M1
+~rule Large Counts condition | $n = 80$, $p = 0.3$
+>> Both are at least $10$, so it can be used || State the conclusion. || R1
+~check The two counts add to all $80$ guests.
+= Yes, $24 \ge 10$ and $56 \ge 10$
+?? near(80*0.3,24) and near(80*0.7,56)
+(b) [2] Find the mean and the standard deviation of $X$.
+~plan Use the two binomial formulas.
+>> $\mu = 24$ || Use $np$ from part (a). || A1
+>> $\sigma = \sqrt{80(0.3)(0.7)} = 4.10 \; (4.09878\ldots)$ || Use $\sqrt{np(1 - p)}$. || A1
+~rule Mean and SD of a binomial variable | $n = 80$, $p = 0.3$
+~check $\sqrt{16.8}$ is just above $\sqrt{16} = 4$.
+= $\mu = 24$, $\sigma = 4.10$
+?? near(sqrt(16.8),4.10)
+(c) [2] Use the normal approximation to estimate the probability that fewer than $20$ guests choose the vegetarian meal.
+~plan Shade the left tail of the normal curve with this mean and standard deviation.
+>> [[normal 24 4.09878 | -oo 20 | xl $x$, number of vegetarian meals]]
+>> $P(X < 20)$ with $\sigma = 4.09878\ldots$, $\mu = 24$ || Write the area. || M1
+~rule Normal probability | no lower limit, $b = 20$
+>> $\approx 0.165 \; (0.164556\ldots)$ || Use Ncd from $-10^{99}$ to $20$. || A1
+~check $20$ is almost one standard deviation below the mean, where the tail is $16\%$.
+= $0.165$
+?? near(ncdf(-oo,20,24,sqrt(16.8)),0.165)
+@@frq On-level | Broken tiles
+$10\%$ of the tiles from a factory have a small fault. A builder buys $400$ tiles. Let $X$ be the number with a fault. Give rounded answers to $3$ significant figures.
+(a) [3] Explain why $X$ is approximately normal, and give its mean and standard deviation.
+~plan Check the condition first, then find the two parameters.
+>> $400(0.1) = 40 \ge 10$ and $400(0.9) = 360 \ge 10$ || Check both expected counts. || R1
+~rule Large Counts condition | $n = 400$, $p = 0.1$
+>> $\mu = 40$ || The mean is $np$. || A1
+>> $\sigma = \sqrt{400(0.1)(0.9)} = 6$ || Take the root of the variance, $36$. || A1
+~rule Mean and SD of a binomial variable | $n = 400$, $p = 0.1$
+~check Three standard deviations each way, $22$ to $58$, stay well above $0$.
+= Large Counts holds; $\mu = 40$, $\sigma = 6$
+?? near(sqrt(36),6)
+(b) [2] Use the normal approximation to estimate $P(X \le 30)$.
+~plan $30$ is below the mean, so expect a small left tail.
+>> [[normal 40 6 | -oo 30 | xl $x$, number of faulty tiles]]
+>> $z = \dfrac{30 - 40}{6} = -1.67 \; (-1.66666\ldots)$ || Find the position of $30$. || M1
+~rule Standard score | $x = 30$, $\mu = 40$, $\sigma = 6$
+>> $P(X \le 30) \approx 0.0478 \; (0.0477903\ldots)$ || Use Ncd from $-10^{99}$ to $30$ with $\sigma = 6$, $\mu = 40$. || A1
+~rule Normal probability | no lower limit, $b = 30$
+~check The answer lies between $2.5\%$ (two standard deviations) and $16\%$ (one).
+= $0.0478$
+?? near(ncdf(-oo,30,40,6),0.0478)
+(c) [2] Use the binomial command to find $P(X \le 30)$, and compare.
+~plan The exact value adds all the bars from $0$ to $30$.
+>> $0.0524 \; (0.0523912\ldots)$ || Use Bcd with Lower $0$, Upper $30$, Numtrial $400$, $p = 0.1$. || A1
+~rule Binomial on the calculator | Lower $0$, Upper $30$
+>> The approximation is less than $0.005$ too low, so it is good || Compare the two values. || R1
+~check $0.0524 - 0.0478 = 0.0046$.
+= $0.0524$; the values are close
+?? near(bcdf(400,0.1,30),0.0524)
+@@frq On-level | A claim about recycling
+A city says that $35\%$ of homes recycle glass. In a random sample of $200$ homes, $80$ recycle glass. Give rounded answers to $3$ significant figures.
+(a) [3] If the city is right, what are the mean and the standard deviation of the number of homes in the sample that recycle? Is a normal model suitable?
+~plan Use the city's $35\%$, not the result of the sample, for $p$.
+>> $\mu = 200(0.35) = 70$ || Find the expected number. || A1
+>> $\sigma = \sqrt{200(0.35)(0.65)} = 6.75 \; (6.74536\ldots)$ || Find the spread. || A1
+~rule Mean and SD of a binomial variable | $n = 200$, $p = 0.35$
+>> Yes, since $70$ and $130$ are both at least $10$ || Check the two counts. || R1
+~rule Large Counts condition | $n = 200$, $p = 0.35$
+~check The counts $70$ and $130$ add to $200$ homes.
+= $\mu = 70$, $\sigma = 6.75$; yes
+?? near(sqrt(45.5),6.75)
+(b) [2] Estimate the probability of $80$ or more such homes if the city is right.
+~plan The result is above the mean, so shade the right tail.
+>> [[normal 70 6.74537 | 80 oo | xl $x$, number of homes]]
+>> $P(X \ge 80)$ with $\sigma = 6.74536\ldots$, $\mu = 70$ || Write the area. || M1
+~rule Normal probability | $a = 80$, no upper limit
+>> $\approx 0.0691 \; (0.0691038\ldots)$ || Use Ncd from $80$ to $10^{99}$. || A1
+~check The $z$-score is $1.48$, so the tail is smaller than $16\%$.
+= $0.0691$
+?? near(ncdf(80,oo,70,sqrt(45.5)),0.0691)
+(c) [2] Does the sample give strong evidence that more than $35\%$ of homes recycle glass? Use a limit of $5\%$.
+~plan Decide if the result would be rare under the city's claim.
+>> $0.0691 > 0.05$ || Compare the probability with the limit. || M1
+>> No: a result like this happens by chance in about $7\%$ of samples, so it is not rare enough || Give the conclusion in context. || R1
+~rule Binomial conditions
+~check $82$ homes, with probability $0.0377$, would have passed the limit.
+= No, $0.0691 > 0.05$
+?? near(ncdf(82,oo,70,sqrt(45.5)),0.0377,0.01)
+@@frq Advanced | Planning a survey
+$40\%$ of the people in a town read news on paper. $X$ is the number of them in a random sample of $150$ people. Give rounded answers to $3$ significant figures.
+(a) [3] Use a normal approximation to estimate the probability that $X$ is between $50$ and $70$.
+~plan Find the parameters, then use an area that is symmetric about the mean.
+>> $\mu = 60$ and $\sigma = \sqrt{150(0.4)(0.6)} = 6$ || Work out both parameters. || A1
+~rule Mean and SD of a binomial variable | $n = 150$, $p = 0.4$
+>> [[normal 60 6 | 50 70 | xl $x$, number of people]]
+>> $P(50 < X < 70)$ || Write the area between the two numbers. || M1
+~rule Normal probability | $a = 50$, $b = 70$
+>> $\approx 0.904 \; (0.904419\ldots)$ || Use Ncd with $\sigma = 6$, $\mu = 60$. || A1
+~check The ends are $1.67$ standard deviations away, between the $68\%$ and $95\%$ limits.
+= $0.904$
+?? near(ncdf(50,70,60,6),0.904)
+(b) [2] The exact value of $P(50 \le X \le 70)$ is $0.920$. Suggest why the normal value is lower.
+~plan Think of each binomial probability as a bar of width $1$.
+>> The bars at $50$ and $70$ reach from $49.5$ to $70.5$ || Describe the true width of the bars. || R1
+>> The normal area from $50$ to $70$ cuts off half of each end bar || Explain the missing area. || R1
+~rule Area under a density curve
+~check Ncd from $49.5$ to $70.5$ gives $0.920$.
+= Half of each end bar is cut off
+?? near(bcdf(150,0.4,70)-bcdf(150,0.4,49),0.920) and near(ncdf(49.5,70.5,60,6),0.920)
+(c) [3] In another town only $4\%$ of the people read news on paper. Find the smallest sample size for which the Large Counts condition holds, and the usual range of $X$ (within $2$ standard deviations) for this size.
+~plan The successes are the rare outcome here, so they decide the sample size.
+>> $0.04n \ge 10$, so $n = 250$ || Let $n$ be the sample size. Solve for the smallest whole number. || M1
+~rule Large Counts condition | $p = 0.04$
+>> $\sigma = \sqrt{250(0.04)(0.96)} = 3.10 \; (3.09838\ldots)$ || Find the spread for $n = 250$. || A1
+~rule Mean and SD of a binomial variable | $n = 250$, $p = 0.04$
+>> $10 \pm 2(3.10)$: from about $4$ to $16$ people || Go two standard deviations each way. || A1
+~rule Empirical rule
+~check The expected number of failures, $240$, is far above $10$.
+= $n = 250$; about $4$ to $16$ people
+?? near(250*0.04,10) and near(sqrt(250*0.04*0.96),3.10)

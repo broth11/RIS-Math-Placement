@@ -50,7 +50,7 @@ The diameters of oranges are normal with mean $72$ mm and standard deviation $5$
 ?? (95-68)/2==13.5 and near(ncdf(62,67,72,5),0.135,0.02)
 @@mcq 5 | Conclusion
 %% sketch
-The life of a light is normal with mean $5.2$ years and standard deviation $0.6$ years. The maker claims that at least $90\%$ of the lights last more than $4.5$ years. Is the claim true under this model?
+The life of a light is normal with mean $5.2$ years and standard deviation $0.6$ years. The maker claims that at least $90\%$ of the lights last more than $4.5$ years. Is the claim true under this model? Give the answer to $3$ significant figures.
 * No, because $P(X > 4.5) = 0.878$. :: This is just under $90\%$.
 - Yes, because $P(X > 4.5) = 0.878$. :: Compare this number with $90\%$. ::: Found the right probability but compared it wrongly.
 - Yes, because $4.5$ years is less than the mean. :: That only shows more than half last longer. ::: Used the position of the mean instead of the area.
@@ -64,7 +64,7 @@ The life of a light is normal with mean $5.2$ years and standard deviation $0.6$
 ?? near(ncdf(4.5,oo,5.2,0.6),0.878)
 @@mcq 6 | Exam style
 %% sketch
-The masses of puppies are normal with mean $5.2$ kg and standard deviation $0.6$ kg. $15\%$ of the puppies are heavier than $k$ kg. What is $k$?
+The masses of puppies are normal with mean $5.2$ kg and standard deviation $0.6$ kg. $15\%$ of the puppies are heavier than $k$ kg. What is $k$? Give the answer to $3$ significant figures.
 * $5.82$ :: $85\%$ of the puppies are lighter than this.
 - $4.58$ :: $15\%$ of the puppies are lighter than this. ::: Entered $0.15$ as the area on the left.
 - $5.29$ :: $0.15$ is not a number of standard deviations. ::: Added $0.15$ standard deviations to the mean.
@@ -83,6 +83,8 @@ Beam competes in the long jump and the high jump.
 | Event ¦ Beam's result (m) ¦ Mean of all students (m) ¦ Standard deviation (m)
 | Long jump ¦ $5.40$ ¦ $4.90$ ¦ $0.40$
 | High jump ¦ $1.52$ ¦ $1.40$ ¦ $0.08$
+
+Give rounded answers to $3$ significant figures.
 (a) [3] In which event did Beam do better compared with the other students? Show your working.
 ~plan A jump of $5.40$ m cannot be compared with one of $1.52$ m directly. Standardize both.
 >> Long jump: $z = \dfrac{5.40 - 4.90}{0.40} = 1.25$ || Use the mean and standard deviation of this event. || M1
@@ -155,7 +157,7 @@ A customer arrives at a random time during a $20$-minute period. The arrival tim
 = $10$ minutes
 ?? (0+20)/2==10
 @@frq 4 | On-level | Reaction scores
-The scores on a memory test are normal with mean $100$ and standard deviation $12$. $600$ people take the test. Use the empirical rule.
+The scores on a memory test are normal with mean $100$ and standard deviation $12$. $600$ people take the test. Use the empirical rule. Give rounded answers to $3$ significant figures.
 (a) [3] About what percent of the people score between $76$ and $112$?
 ~plan Count standard deviations to each limit, then add one part from each side of $100$.
 >> [[density 64 136 12 | n 100 12 | under 76 112 | br 76 100 1 47.5% | br 100 112 1 34% | xl Score]]
@@ -178,7 +180,7 @@ The scores on a memory test are normal with mean $100$ and standard deviation $1
 ?? near(0.025*600,15)
 @@frq 5 | On-level | Water in a tank
 %% sketch
-The amount of water used by a house in a day is normal with mean $640$ liters and standard deviation $80$ liters.
+The amount of water used by a house in a day is normal with mean $640$ liters and standard deviation $80$ liters. Give rounded answers to $3$ significant figures.
 (a) [2] Find the probability that the house uses more than $700$ liters in a day.
 ~plan The high amounts are on the right of $700$, less than one standard deviation from the mean.
 >> [[normal 640 80 | 700 oo | xl Water (liters)]]
@@ -207,7 +209,7 @@ The amount of water used by a house in a day is normal with mean $640$ liters an
 ?? near(365*ncdf(700,oo,640,80),82.7)
 @@frq 6 | Advanced | Speed on a road
 %% sketch
-The speeds of cars on a road are normal with standard deviation $5$ km/h. $80\%$ of the cars drive faster than $30$ km/h.
+The speeds of cars on a road are normal with standard deviation $5$ km/h. $80\%$ of the cars drive faster than $30$ km/h. Give rounded answers to $2$ decimal places.
 (a) [3] Find the mean speed.
 ~plan Turn "$80\%$ are faster" into an area on the left, then into a $z$-score.
 >> [[normal 34.208 5 | 30 oo | in 80% | mean $\mu$ | xl Speed (km/h)]] || The area on the left of $30$ is $0.2$.
@@ -215,22 +217,22 @@ The speeds of cars on a road are normal with standard deviation $5$ km/h. $80\%$
 ~rule Inverse normal
 >> $-0.841621\ldots = \dfrac{30 - \mu}{5}$ || Put the $z$-score into the formula. || M1
 ~rule Standard score | $x = 30$, $\sigma = 5$
->> $\mu = 34.2 \; (34.2081\ldots)$ km/h || Multiply by $5$ and solve for $\mu$. || A1
+>> $\mu = 34.21 \; (34.2081\ldots)$ km/h || Multiply by $5$ and solve for $\mu$. || A1
 ~check Most cars are faster than $30$ km/h, so the mean must be greater than $30$.
-= $34.2$ km/h
-?? near(30-5*invn(0.2,0,1),34.2)
+= $34.21$ km/h
+?? near(30-5*invn(0.2,0,1),34.21)
 (b) [2] The fastest $3\%$ of drivers get a warning. Above which speed does a driver get a warning?
 ~plan With the mean known, this is an inverse normal question on the real scale.
->> [[normal 34.208 5 | 43.612 oo | lab $k$ | in 3% | mean 34.2 | xl Speed (km/h)]]
+>> [[normal 34.208 5 | 43.612 oo | lab $k$ | in 3% | mean 34.21 | xl Speed (km/h)]]
 >> $P(X < k) = 0.97$ || Let $X$ be the speed of a car and let $k$ be the limit for a warning. || M1
 ~rule Complement rule | the event is getting a warning
->> $k = 43.6 \; (43.6120\ldots)$ km/h || Use InvN with area $0.97$, $\sigma = 5$, $\mu = 34.2081\ldots$ || A1
+>> $k = 43.61 \; (43.6120\ldots)$ km/h || Use InvN with area $0.97$, $\sigma = 5$, $\mu = 34.2081\ldots$ || A1
 ~rule Inverse normal
 ~check This is $1.88$ standard deviations above the mean, close to the $2$ that leave $2.5\%$.
-= $43.6$ km/h
-?? near(invn(0.97,30-5*invn(0.2,0,1),5),43.6)
+= $43.61$ km/h
+?? near(invn(0.97,30-5*invn(0.2,0,1),5),43.61)
 @@frq 1,2,4 | Multistage | Changing the thermometer
-The highest temperatures on days in a city are normal with mean $32^\circ$C and standard deviation $2.5^\circ$C. To change to degrees Fahrenheit, use $F = 1.8C + 32$.
+The highest temperatures on days in a city are normal with mean $32^\circ$C and standard deviation $2.5^\circ$C. To change to degrees Fahrenheit, use $F = 1.8C + 32$. Give rounded answers to $3$ significant figures.
 (a) [2] Find the $z$-score of a day with $37^\circ$C and explain what it means.
 ~plan Standardize, then put the number back into the story of the temperatures.
 >> $z = \dfrac{37 - 32}{2.5} = 2$ || Divide the distance from the mean by the standard deviation. || A1
@@ -261,7 +263,7 @@ The highest temperatures on days in a city are normal with mean $32^\circ$C and 
 ?? near((94.1-89.6)/4.5,1) and near(1.8*34.5+32,94.1)
 @@frq 3,5,6 | Multistage | Two suppliers of rope
 %% sketch
-A shop buys pieces of rope that should be about $2$ m long. Lengths from supplier N are normal with mean $2$ m and standard deviation $0.3$ m. Lengths from supplier U are uniform between $1.4$ m and $2.6$ m. A piece is useful if it is between $1.8$ m and $2.4$ m.
+A shop buys pieces of rope that should be about $2$ m long. Lengths from supplier N are normal with mean $2$ m and standard deviation $0.3$ m. Lengths from supplier U are uniform between $1.4$ m and $2.6$ m. A piece is useful if it is between $1.8$ m and $2.4$ m. Give rounded answers to $3$ significant figures.
 (a) [2] Find the probability that a piece from supplier U is useful.
 ~plan For a uniform model the probability is the area of a rectangle.
 >> [[density 1.2 2.8 0.2 | u 1.4 2.6 | under 1.8 2.4 | xl Length (m)]]
@@ -299,7 +301,7 @@ A shop buys pieces of rope that should be about $2$ m long. Lengths from supplie
 ?? True
 @@frq 1,5,6 | Multistage | Entrance exam
 %% sketch
-The marks in an entrance exam are normal. $35\%$ of the students get less than $72$ marks and $10\%$ get more than $90$ marks.
+The marks in an entrance exam are normal. $35\%$ of the students get less than $72$ marks and $10\%$ get more than $90$ marks. Give rounded answers to $3$ significant figures.
 (a) [2] Find the $z$-scores of $72$ and $90$ marks.
 ~plan Write each share as an area on the left, then use the standard normal curve.
 >> $72$: $z = -0.385 \; (-0.385320\ldots)$ || Use InvN with area $0.35$, $\sigma = 1$, $\mu = 0$. || A1
@@ -323,7 +325,7 @@ The marks in an entrance exam are normal. $35\%$ of the students get less than $
 (c) [3] A student gets $80$ marks. Find the student's percentile, and say if the student is in the top $40\%$.
 ~plan The percentile is the area on the left of $80$. Compare it with the boundary for the top $40\%$.
 >> [[normal 76.161 10.799 | -oo 80 | mean $\mu$ | xl Marks]]
->> $P(X < 80) = 0.639 \; (0.638893\ldots)$ || Use Ncd with $\sigma = 10.7986\ldots$, $\mu = 76.1609\ldots$ || M1
+>> $P(X < 80) = 0.639 \; (0.638896\ldots)$ || Use Ncd with $\sigma = 10.7986\ldots$, $\mu = 76.1609\ldots$ || M1
 ~rule Normal probability | no lower limit, $b = 80$
 >> The student is at about the 64th percentile || Write the area as a percent. || A1
 ~rule Percentile

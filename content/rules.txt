@@ -577,3 +577,31 @@ Reading a normal curve | the peak is at $\mu$, and the curve changes from bendin
 Empirical rule | for a normal distribution, about $68\%$, $95\%$ and $99.7\%$ of values lie within $1$, $2$ and $3$ SDs of the mean | Every normal curve is a stretched and shifted copy of one shape, so these shares never change.
 Normal probability | $P(a < X < b)$ is the area under the normal curve from $a$ to $b$ (Ncd) | The curve encloses area $1$, so the area over an interval is the share of all values that fall in it.
 Inverse normal | InvN turns an area on the left into the value at its right edge | Areas to the left grow steadily from $0$ to $1$, so each area belongs to exactly one value.
+
+# Random variables (AP Statistics, Unit 6)
+Probability distribution | every probability is from $0$ to $1$, and all of them add to $1$ | Exactly one of the listed values happens each time, so the chances share out the whole.
+Mean of a random variable | $\mu = \sum x\,P(x)$ | In the long run each value turns up in the fraction $P(x)$ of the trials, so the average gives it that weight.
+SD of a random variable | $\sigma = \sqrt{\sum (x - \mu)^2\,P(x)}$ | It averages the squared distances from the mean with the same weights, and the root brings back the original units.
+Fair game | the expected net gain is $0$ | Over many plays, wins and losses then balance out for both sides.
+Binomial conditions | two outcomes, independent trials, a fixed number $n$, the same probability $p$ each time | The formula multiplies the same $p$ and $1 - p$ for each of $n$ trials, and that needs all four conditions.
+Binomial formula | $P(X = x) = \dbinom{n}{x}p^x(1 - p)^{n - x}$ | $p^x(1 - p)^{n - x}$ is the chance of one order of successes and failures, and $\dbinom{n}{x}$ counts the orders.
+At least one | $P(\text{at least one}) = 1 - P(\text{none})$ | "None" is the only case left out, so it is quicker to find that one case.
+Binomial on the calculator | Bpd gives $P(X = x)$; Bcd gives $P(\text{Lower} \le X \le \text{Upper})$ | Bcd adds the binomial formula for every whole number from Lower to Upper, with both ends included.
+Mean and SD of a binomial variable | $\mu = np$ and $\sigma = \sqrt{np(1 - p)}$ | Each of the $n$ trials adds $p$ successes on average, and the spread is largest when $p$ is near $0.5$.
+Large Counts condition | $np \ge 10$ and $n(1 - p) \ge 10$ | With enough expected successes and failures, neither end cuts the distribution off, so it looks like a normal curve.
+
+# Statistics: two variables (AP Statistics, Unit 4)
+Joint relative frequency | $\dfrac{\text{one cell}}{\text{grand total}}$ | Both descriptions must be true, and everyone in the table could have been chosen.
+Marginal relative frequency | $\dfrac{\text{row or column total}}{\text{grand total}}$ | It uses only the margins of the table, so the other variable is ignored.
+Conditional relative frequency | $\dfrac{\text{one cell}}{\text{total of the given group}}$ | "Of the" or "given" limits the count to one row or one column, so only that total matters.
+Comparing groups | compare the percents within each group, not the counts | A bigger group has bigger counts even when nothing else is different.
+Association of categories | the variables are associated when the conditional percents differ from group to group | If knowing the group changes the percents, then the group tells you something about the other variable.
+Describing a scatterplot | direction, form, strength and unusual features, in context | Together these say what a person who cannot see the graph needs to know.
+Properties of r | $r$ has no units and stays the same when $x$ and $y$ swap or change units | It is built from $z$-scores, and a $z$-score has no units and treats both variables alike.
+Least-squares line | $\hat{y} = a + bx$ makes the sum of the squared residuals as small as possible | It balances the misses of all the points at once, so no other line misses by less overall.
+Slope of a regression line | the predicted change in $y$ for each increase of $1$ in $x$ | One more unit of $x$ adds $b$ to $a + bx$, whatever the starting value.
+Intercept of a regression line | the predicted $y$ when $x = 0$ | The term $bx$ is $0$ there, so only $a$ is left.
+Line from the calculator | Statistics menu: lists, then CALC, REG, X, ax+b; "a" is the slope and "b" the intercept | It works out the least-squares line from every point in the lists, so nothing is read by eye.
+Exponential model | $\hat{y} = ab^x$: start at $a$, then multiply by $b$ for each step of $1$ | A curve that grows by the same percent each step has a constant multiplier in place of a constant difference.
+Multiple regression model | $\hat{y} = a + b_1x_1 + b_2x_2$ | Each variable adds its own part to the prediction.
+Coefficient in multiple regression | the predicted change in $y$ for an increase of $1$ in that variable, with the others kept the same | The other terms do not move, so only this one changes the total.

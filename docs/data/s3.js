@@ -413,7 +413,7 @@ window.UNITS.s3={
      "type": "frq",
      "level": "On-level",
      "title": "Books in a year",
-     "stem": "The dotplot shows how many books each of $25$ students read last year.\n\n[[dotplot 0 14 1 | 1x2 2x3 3x4 4x5 5x4 6x3 7x2 9 13 | xl Books read]]",
+     "stem": "The dotplot shows how many books each of $25$ students read last year.\n\n[[dotplot 0 14 1 | 1x2 2x3 3x4 4x5 5x4 6x3 7x2 9 13 | xl Books read]]\n\nGive rounded answers to $3$ significant figures.",
      "parts": [
       {
        "label": "a",
@@ -1120,7 +1120,7 @@ window.UNITS.s3={
      "type": "frq",
      "level": "On-level",
      "title": "Miles to kilometers",
-     "stem": "The distances that a group of runners ran last week, in miles, have these statistics.\n\n| Mean ¦ Median ¦ Standard deviation ¦ Interquartile range ¦ Longest\n| $4.5$ ¦ $4$ ¦ $1.2$ ¦ $1.5$ ¦ $9$\n\nOne mile is about $1.6$ km. The distances are changed to kilometers.",
+     "stem": "The distances that a group of runners ran last week, in miles, have these statistics.\n\n| Mean ¦ Median ¦ Standard deviation ¦ Interquartile range ¦ Longest\n| $4.5$ ¦ $4$ ¦ $1.2$ ¦ $1.5$ ¦ $9$\n\nOne mile is about $1.6$ km. The distances are changed to kilometers. Give rounded answers to $3$ significant figures.",
      "parts": [
       {
        "label": "a",
@@ -1234,7 +1234,7 @@ window.UNITS.s3={
      "type": "frq",
      "level": "On-level",
      "title": "Taxi fares",
-     "stem": "A taxi company charges $35$ baht plus $6.5$ baht for each kilometer. Yesterday's trips had mean distance $8$ km, standard deviation $3$ km, shortest distance $2$ km and longest distance $15$ km.",
+     "stem": "A taxi company charges $35$ baht plus $6.5$ baht for each kilometer. Yesterday's trips had mean distance $8$ km, standard deviation $3$ km, shortest distance $2$ km and longest distance $15$ km. Give rounded answers to $3$ significant figures.",
      "parts": [
       {
        "label": "a",
@@ -1348,7 +1348,7 @@ window.UNITS.s3={
      "type": "frq",
      "level": "Advanced",
      "title": "Rescaling a test",
-     "stem": "Test scores $x$ have mean $58$ and standard deviation $12$. The school wants new scores $y = a + bx$, with $b > 0$, that have mean $70$ and standard deviation $8$.",
+     "stem": "Test scores $x$ have mean $58$ and standard deviation $12$. The school wants new scores $y = a + bx$, with $b > 0$, that have mean $70$ and standard deviation $8$. Give rounded answers to $2$ decimal places.",
      "parts": [
       {
        "label": "a",
@@ -1390,7 +1390,7 @@ window.UNITS.s3={
          "y": "Multiplying stretches the gaps, and adding only slides the values, so $a$ has no effect on spread."
         },
         {
-         "w": "$a = 31.3$ $(31.3333\\ldots)$",
+         "w": "$a = 31.33$ $(31.3333\\ldots)$",
          "r": "Subtract $38.6666\\ldots$ from both sides.",
          "m": "A1"
         },
@@ -1398,7 +1398,7 @@ window.UNITS.s3={
          "k": "The mean score gives $31.333 + 38.667 = 70$, as wanted."
         }
        ],
-       "ans": "$a = 31.3$, $b = \\dfrac23$"
+       "ans": "$a = 31.33$, $b = \\dfrac23$"
       },
       {
        "label": "b",
@@ -2113,7 +2113,7 @@ window.UNITS.s3={
      "type": "frq",
      "level": "Advanced",
      "title": "A triangle of times",
-     "stem": "The time $X$, in hours, that a visitor stays in a museum has the density curve shown. It is a straight line from $(0, 0)$ up to $(5, h)$, and it is $0$ after $5$ hours.\n\n[[density -1 6 1 | poly 0,0 5,0.4 5,0 | mark 5 5 | noticks | xl Time (hours)]]",
+     "stem": "The time $X$, in hours, that a visitor stays in a museum has the density curve shown. It is a straight line from $(0, 0)$ up to $(5, h)$, and it is $0$ after $5$ hours.\n\n[[density -1 6 1 | poly 0,0 5,0.4 5,0 | mark 5 5 | noticks | xl Time (hours)]]\n\nGive rounded answers to $3$ significant figures.",
      "parts": [
       {
        "label": "a",
@@ -2601,7 +2601,7 @@ window.UNITS.s3={
      "type": "frq",
      "level": "Basic",
      "title": "Battery life",
-     "stem": "The battery life of a laptop model is normal with mean $20$ hours and standard deviation $1.5$ hours. Use the empirical rule.",
+     "stem": "The battery life of a laptop model is normal with mean $20$ hours and standard deviation $1.5$ hours. Use the empirical rule. Give rounded answers to $3$ significant figures.",
      "parts": [
       {
        "label": "a",
@@ -2691,7 +2691,7 @@ window.UNITS.s3={
      "type": "frq",
      "level": "On-level",
      "title": "Eggs on a farm",
-     "stem": "A farm collects $800$ eggs. Their masses are normal with mean $58$ g and standard deviation $4$ g. Use the empirical rule.",
+     "stem": "A farm collects $800$ eggs. Their masses are normal with mean $58$ g and standard deviation $4$ g. Use the empirical rule. Give rounded answers to $3$ significant figures.",
      "parts": [
       {
        "label": "a",
@@ -2916,7 +2916,7 @@ window.UNITS.s3={
      "type": "frq",
      "level": "Advanced",
      "title": "Is it normal?",
-     "stem": "An engineer tests $200$ ropes. Their strengths have mean $45$ kN and standard deviation $6$ kN.\n\n| Distance from the mean ¦ Number of ropes\n| within $1$ standard deviation ¦ $138$\n| within $2$ standard deviations ¦ $191$\n| within $3$ standard deviations ¦ $199$",
+     "stem": "An engineer tests $200$ ropes. Their strengths have mean $45$ kN and standard deviation $6$ kN.\n\n| Distance from the mean ¦ Number of ropes\n| within $1$ standard deviation ¦ $138$\n| within $2$ standard deviations ¦ $191$\n| within $3$ standard deviations ¦ $199$\n\nGive rounded answers to $3$ significant figures.",
      "parts": [
       {
        "label": "a",
@@ -3127,7 +3127,7 @@ window.UNITS.s3={
      "id": "s3-p5-m2",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "Daily rainfall in a wet month is normal with mean $24$ mm and standard deviation $5$ mm. What is the probability of more than $30$ mm on one day?",
+     "stem": "Daily rainfall in a wet month is normal with mean $24$ mm and standard deviation $5$ mm. What is the probability of more than $30$ mm on one day? Give the answer to $3$ significant figures.",
      "hint": "sketch",
      "opts": [
       {
@@ -3301,7 +3301,7 @@ window.UNITS.s3={
      "id": "s3-p5-m5",
      "type": "mcq",
      "kind": "Exam style",
-     "stem": "$X$ is normal with mean $55$ and standard deviation $6$. What is $P(45 < X < 60)$?",
+     "stem": "$X$ is normal with mean $55$ and standard deviation $6$. What is $P(45 < X < 60)$? Give the answer to $3$ significant figures.",
      "hint": "sketch",
      "opts": [
       {
@@ -3359,7 +3359,7 @@ window.UNITS.s3={
      "type": "frq",
      "level": "Basic",
      "title": "Mangoes",
-     "stem": "The masses of the mangoes on a farm are normal with mean $320$ g and standard deviation $40$ g.\n\n[[normal 320 40 | -oo 350 | xl Mass (g)]]",
+     "stem": "The masses of the mangoes on a farm are normal with mean $320$ g and standard deviation $40$ g.\n\n[[normal 320 40 | -oo 350 | xl Mass (g)]]\n\nGive rounded answers to $4$ decimal places.",
      "parts": [
       {
        "label": "a",
@@ -3383,7 +3383,7 @@ window.UNITS.s3={
          "y": "The curve encloses area $1$, so the area over an interval is the share of all values that fall in it."
         },
         {
-         "w": "$= 0.773$ $(0.773372\\ldots)$",
+         "w": "$= 0.7734$ $(0.773372\\ldots)$",
          "r": "Use Ncd from $-10^{99}$ to $350$ with $\\sigma = 40$, $\\mu = 320$.",
          "m": "A1"
         },
@@ -3391,7 +3391,7 @@ window.UNITS.s3={
          "k": "$350$ g is above the mean, so the answer must be more than $0.5$."
         }
        ],
-       "ans": "$0.773$"
+       "ans": "$0.7734$"
       },
       {
        "label": "b",
@@ -3437,7 +3437,7 @@ window.UNITS.s3={
      "type": "frq",
      "level": "On-level",
      "title": "Late trains",
-     "stem": "The delay of a morning train is normal with mean $6$ minutes and standard deviation $2.5$ minutes.",
+     "stem": "The delay of a morning train is normal with mean $6$ minutes and standard deviation $2.5$ minutes. Give rounded answers to $3$ significant figures.",
      "hint": "sketch",
      "parts": [
       {
@@ -3552,7 +3552,7 @@ window.UNITS.s3={
      "type": "frq",
      "level": "On-level",
      "title": "Two cutting machines",
-     "stem": "A rod is accepted if its length is between $49.5$ mm and $50.5$ mm. The lengths from two machines are normal.\n\n| Machine ¦ Mean (mm) ¦ Standard deviation (mm)\n| A ¦ $50$ ¦ $0.4$\n| B ¦ $50.1$ ¦ $0.2$",
+     "stem": "A rod is accepted if its length is between $49.5$ mm and $50.5$ mm. The lengths from two machines are normal.\n\n| Machine ¦ Mean (mm) ¦ Standard deviation (mm)\n| A ¦ $50$ ¦ $0.4$\n| B ¦ $50.1$ ¦ $0.2$\n\nGive rounded answers to $3$ significant figures.",
      "parts": [
       {
        "label": "a",
@@ -3648,7 +3648,7 @@ window.UNITS.s3={
      "type": "frq",
      "level": "Advanced",
      "title": "A bicycle route",
-     "stem": "The time that a cyclist takes for a route is normal with mean $48$ minutes and standard deviation $6$ minutes.",
+     "stem": "The time that a cyclist takes for a route is normal with mean $48$ minutes and standard deviation $6$ minutes. Give rounded answers to $4$ decimal places.",
      "hint": "sketch",
      "parts": [
       {
@@ -3664,7 +3664,7 @@ window.UNITS.s3={
          "c": ""
         },
         {
-         "w": "$P(X < 42) = 0.159$ $(0.158655\\ldots)$",
+         "w": "$P(X < 42) = 0.1587$ $(0.158655\\ldots)$",
          "r": "Use Ncd from $-10^{99}$ to $42$ with $\\sigma = 6$, $\\mu = 48$.",
          "m": "A1",
          "rules": [
@@ -3693,7 +3693,7 @@ window.UNITS.s3={
          "k": "The two differ by less than $0.2$ percentage points."
         }
        ],
-       "ans": "$0.159$, close to $16\\%$"
+       "ans": "$0.1587$, close to $16\\%$"
       },
       {
        "label": "b",
@@ -3734,7 +3734,7 @@ window.UNITS.s3={
          "y": "Knowing that $B$ happened leaves only the outcomes in $B$. Count how many of those are also in $A$."
         },
         {
-         "w": "$= 0.134$ $(0.133614\\ldots)$",
+         "w": "$= 0.1336$ $(0.133614\\ldots)$",
          "r": "Work out the quotient.",
          "m": "A1"
         },
@@ -3742,7 +3742,7 @@ window.UNITS.s3={
          "k": "Knowing that the ride was slow doubles the chance, since half of all rides are ruled out."
         }
        ],
-       "ans": "$0.134$"
+       "ans": "$0.1336$"
       },
       {
        "label": "c",
@@ -3753,7 +3753,7 @@ window.UNITS.s3={
          "p": "Find the share of rides at least as long as today's, then compare it with $5\\%$."
         },
         {
-         "w": "$P(X \\ge 62) = 0.00982$ $(0.00981533\\ldots)$",
+         "w": "$P(X \\ge 62) = 0.0098$ $(0.00981533\\ldots)$",
          "r": "Use Ncd from $62$ to $10^{99}$.",
          "m": "M1",
          "rules": [
@@ -3779,7 +3779,7 @@ window.UNITS.s3={
          "k": "The $z$-score is $\\dfrac{62 - 48}{6} = 2.33$, beyond two standard deviations."
         }
        ],
-       "ans": "Yes, unusual ($0.00982 < 0.05$)"
+       "ans": "Yes, unusual ($0.0098 < 0.05$)"
       }
      ],
      "marks": 8
@@ -4060,7 +4060,7 @@ window.UNITS.s3={
      "id": "s3-p6-m5",
      "type": "mcq",
      "kind": "Exam style",
-     "stem": "$X$ is normal with mean $82$ and standard deviation $7$. What is the 30th percentile of $X$?",
+     "stem": "$X$ is normal with mean $82$ and standard deviation $7$. What is the 30th percentile of $X$? Give the answer to $3$ significant figures.",
      "opts": [
       {
        "t": "$24.6$",
@@ -4122,7 +4122,7 @@ window.UNITS.s3={
      "type": "frq",
      "level": "Basic",
      "title": "Jars of honey",
-     "stem": "The mass of honey in a jar is normal with mean $250$ g and standard deviation $6$ g.",
+     "stem": "The mass of honey in a jar is normal with mean $250$ g and standard deviation $6$ g. Give rounded answers to $3$ significant figures.",
      "hint": "sketch",
      "parts": [
       {
@@ -4221,7 +4221,7 @@ window.UNITS.s3={
      "type": "frq",
      "level": "On-level",
      "title": "Setting a machine",
-     "stem": "A machine fills cups with coffee. The volume is normal with standard deviation $3.2$ ml, and the mean $\\mu$ can be set. The company wants only $10\\%$ of the cups to have less than $200$ ml.",
+     "stem": "A machine fills cups with coffee. The volume is normal with standard deviation $3.2$ ml, and the mean $\\mu$ can be set. The company wants only $10\\%$ of the cups to have less than $200$ ml. Give rounded answers to $2$ decimal places.",
      "hint": "sketch",
      "parts": [
       {
@@ -4287,7 +4287,7 @@ window.UNITS.s3={
          "m": "M1"
         },
         {
-         "w": "$\\mu = 204$ $(204.100\\ldots)$ ml",
+         "w": "$\\mu = 204.10$ $(204.100\\ldots)$ ml",
          "r": "Subtract from $200$.",
          "m": "A1"
         },
@@ -4295,7 +4295,7 @@ window.UNITS.s3={
          "k": "With $\\mu = 204.1$, Ncd gives $P(X < 200) = 0.1$."
         }
        ],
-       "ans": "$204$ ml"
+       "ans": "$204.10$ ml"
       },
       {
        "label": "c",
@@ -4332,7 +4332,7 @@ window.UNITS.s3={
      "type": "frq",
      "level": "On-level",
      "title": "The middle of the times",
-     "stem": "The time that customers spend in a café is normal with mean $50$ minutes. The middle $80\\%$ of customers stay between $38$ and $62$ minutes.",
+     "stem": "The time that customers spend in a café is normal with mean $50$ minutes. The middle $80\\%$ of customers stay between $38$ and $62$ minutes. Give rounded answers to $3$ significant figures.",
      "hint": "sketch",
      "parts": [
       {
@@ -4433,7 +4433,7 @@ window.UNITS.s3={
      "type": "frq",
      "level": "Advanced",
      "title": "Two unknowns",
-     "stem": "The lengths of a kind of fish are normal. $15\\%$ of the fish are shorter than $12$ cm and $25\\%$ are longer than $20$ cm.",
+     "stem": "The lengths of a kind of fish are normal. $15\\%$ of the fish are shorter than $12$ cm and $25\\%$ are longer than $20$ cm. Give rounded answers to $3$ significant figures.",
      "hint": "sketch",
      "parts": [
       {
@@ -4808,7 +4808,7 @@ window.UNITS.s3={
    "id": "s3-a-s-m5",
    "type": "mcq",
    "kind": "Conclusion",
-   "stem": "The life of a light is normal with mean $5.2$ years and standard deviation $0.6$ years. The maker claims that at least $90\\%$ of the lights last more than $4.5$ years. Is the claim true under this model?",
+   "stem": "The life of a light is normal with mean $5.2$ years and standard deviation $0.6$ years. The maker claims that at least $90\\%$ of the lights last more than $4.5$ years. Is the claim true under this model? Give the answer to $3$ significant figures.",
    "hint": "sketch",
    "opts": [
     {
@@ -4873,7 +4873,7 @@ window.UNITS.s3={
    "id": "s3-a-s-m6",
    "type": "mcq",
    "kind": "Exam style",
-   "stem": "The masses of puppies are normal with mean $5.2$ kg and standard deviation $0.6$ kg. $15\\%$ of the puppies are heavier than $k$ kg. What is $k$?",
+   "stem": "The masses of puppies are normal with mean $5.2$ kg and standard deviation $0.6$ kg. $15\\%$ of the puppies are heavier than $k$ kg. What is $k$? Give the answer to $3$ significant figures.",
    "hint": "sketch",
    "opts": [
     {
@@ -4947,7 +4947,7 @@ window.UNITS.s3={
    "type": "frq",
    "level": "On-level",
    "title": "Two jumps",
-   "stem": "Beam competes in the long jump and the high jump.\n\n| Event ¦ Beam's result (m) ¦ Mean of all students (m) ¦ Standard deviation (m)\n| Long jump ¦ $5.40$ ¦ $4.90$ ¦ $0.40$\n| High jump ¦ $1.52$ ¦ $1.40$ ¦ $0.08$",
+   "stem": "Beam competes in the long jump and the high jump.\n\n| Event ¦ Beam's result (m) ¦ Mean of all students (m) ¦ Standard deviation (m)\n| Long jump ¦ $5.40$ ¦ $4.90$ ¦ $0.40$\n| High jump ¦ $1.52$ ¦ $1.40$ ¦ $0.08$\n\nGive rounded answers to $3$ significant figures.",
    "parts": [
     {
      "label": "a",
@@ -5264,7 +5264,7 @@ window.UNITS.s3={
    "type": "frq",
    "level": "On-level",
    "title": "Reaction scores",
-   "stem": "The scores on a memory test are normal with mean $100$ and standard deviation $12$. $600$ people take the test. Use the empirical rule.",
+   "stem": "The scores on a memory test are normal with mean $100$ and standard deviation $12$. $600$ people take the test. Use the empirical rule. Give rounded answers to $3$ significant figures.",
    "parts": [
     {
      "label": "a",
@@ -5367,7 +5367,7 @@ window.UNITS.s3={
    "type": "frq",
    "level": "On-level",
    "title": "Water in a tank",
-   "stem": "The amount of water used by a house in a day is normal with mean $640$ liters and standard deviation $80$ liters.",
+   "stem": "The amount of water used by a house in a day is normal with mean $640$ liters and standard deviation $80$ liters. Give rounded answers to $3$ significant figures.",
    "hint": "sketch",
    "parts": [
     {
@@ -5486,7 +5486,7 @@ window.UNITS.s3={
    "type": "frq",
    "level": "Advanced",
    "title": "Speed on a road",
-   "stem": "The speeds of cars on a road are normal with standard deviation $5$ km/h. $80\\%$ of the cars drive faster than $30$ km/h.",
+   "stem": "The speeds of cars on a road are normal with standard deviation $5$ km/h. $80\\%$ of the cars drive faster than $30$ km/h. Give rounded answers to $2$ decimal places.",
    "hint": "sketch",
    "parts": [
     {
@@ -5528,7 +5528,7 @@ window.UNITS.s3={
        "y": "It counts how many standard deviations $x$ lies from the mean."
       },
       {
-       "w": "$\\mu = 34.2$ $(34.2081\\ldots)$ km/h",
+       "w": "$\\mu = 34.21$ $(34.2081\\ldots)$ km/h",
        "r": "Multiply by $5$ and solve for $\\mu$.",
        "m": "A1"
       },
@@ -5536,7 +5536,7 @@ window.UNITS.s3={
        "k": "Most cars are faster than $30$ km/h, so the mean must be greater than $30$."
       }
      ],
-     "ans": "$34.2$ km/h"
+     "ans": "$34.21$ km/h"
     },
     {
      "label": "b",
@@ -5547,7 +5547,7 @@ window.UNITS.s3={
        "p": "With the mean known, this is an inverse normal question on the real scale."
       },
       {
-       "f": "[[normal 34.208 5 | 43.612 oo | lab $k$ | in 3% | mean 34.2 | xl Speed (km/h)]]",
+       "f": "[[normal 34.208 5 | 43.612 oo | lab $k$ | in 3% | mean 34.21 | xl Speed (km/h)]]",
        "c": ""
       },
       {
@@ -5564,7 +5564,7 @@ window.UNITS.s3={
        "y": "$A$ either happens or it does not, so the two chances add to $1$."
       },
       {
-       "w": "$k = 43.6$ $(43.6120\\ldots)$ km/h",
+       "w": "$k = 43.61$ $(43.6120\\ldots)$ km/h",
        "r": "Use InvN with area $0.97$, $\\sigma = 5$, $\\mu = 34.2081\\ldots$",
        "m": "A1",
        "rules": [
@@ -5580,7 +5580,7 @@ window.UNITS.s3={
        "k": "This is $1.88$ standard deviations above the mean, close to the $2$ that leave $2.5\\%$."
       }
      ],
-     "ans": "$43.6$ km/h"
+     "ans": "$43.61$ km/h"
     }
    ],
    "marks": 5,
@@ -5594,7 +5594,7 @@ window.UNITS.s3={
    "type": "frq",
    "level": "Multistage",
    "title": "Changing the thermometer",
-   "stem": "The highest temperatures on days in a city are normal with mean $32^\\circ$C and standard deviation $2.5^\\circ$C. To change to degrees Fahrenheit, use $F = 1.8C + 32$.",
+   "stem": "The highest temperatures on days in a city are normal with mean $32^\\circ$C and standard deviation $2.5^\\circ$C. To change to degrees Fahrenheit, use $F = 1.8C + 32$. Give rounded answers to $3$ significant figures.",
    "parts": [
     {
      "label": "a",
@@ -5731,7 +5731,7 @@ window.UNITS.s3={
    "type": "frq",
    "level": "Multistage",
    "title": "Two suppliers of rope",
-   "stem": "A shop buys pieces of rope that should be about $2$ m long. Lengths from supplier N are normal with mean $2$ m and standard deviation $0.3$ m. Lengths from supplier U are uniform between $1.4$ m and $2.6$ m. A piece is useful if it is between $1.8$ m and $2.4$ m.",
+   "stem": "A shop buys pieces of rope that should be about $2$ m long. Lengths from supplier N are normal with mean $2$ m and standard deviation $0.3$ m. Lengths from supplier U are uniform between $1.4$ m and $2.6$ m. A piece is useful if it is between $1.8$ m and $2.4$ m. Give rounded answers to $3$ significant figures.",
    "hint": "sketch",
    "parts": [
     {
@@ -5884,7 +5884,7 @@ window.UNITS.s3={
    "type": "frq",
    "level": "Multistage",
    "title": "Entrance exam",
-   "stem": "The marks in an entrance exam are normal. $35\\%$ of the students get less than $72$ marks and $10\\%$ get more than $90$ marks.",
+   "stem": "The marks in an entrance exam are normal. $35\\%$ of the students get less than $72$ marks and $10\\%$ get more than $90$ marks. Give rounded answers to $3$ significant figures.",
    "hint": "sketch",
    "parts": [
     {
@@ -5986,7 +5986,7 @@ window.UNITS.s3={
        "c": ""
       },
       {
-       "w": "$P(X < 80) = 0.639$ $(0.638893\\ldots)$",
+       "w": "$P(X < 80) = 0.639$ $(0.638896\\ldots)$",
        "r": "Use Ncd with $\\sigma = 10.7986\\ldots$, $\\mu = 76.1609\\ldots$",
        "m": "M1",
        "rules": [
@@ -6429,7 +6429,7 @@ window.UNITS.s3={
    "type": "frq",
    "level": "On-level",
    "title": "Hours of sleep",
-   "stem": "The dotplot shows the hours of sleep of $20$ teachers last night. The mean is $6.5$ hours and the standard deviation is $1.24$ hours.\n\n[[dotplot 3 10 1 | 4 5x3 6x6 7x6 8x3 9 | xl Hours of sleep]]",
+   "stem": "The dotplot shows the hours of sleep of $20$ teachers last night. The mean is $6.5$ hours and the standard deviation is $1.24$ hours.\n\n[[dotplot 3 10 1 | 4 5x3 6x6 7x6 8x3 9 | xl Hours of sleep]]\n\nGive rounded answers to $3$ significant figures.",
    "parts": [
     {
      "label": "a",
@@ -6917,7 +6917,7 @@ window.UNITS.s3={
    "type": "frq",
    "level": "On-level",
    "title": "Walking to school",
-   "stem": "The time that Tan needs to walk to school is normal with mean $18$ minutes and standard deviation $2.5$ minutes.",
+   "stem": "The time that Tan needs to walk to school is normal with mean $18$ minutes and standard deviation $2.5$ minutes. Give rounded answers to $4$ decimal places.",
    "hint": "sketch",
    "parts": [
     {
@@ -6946,7 +6946,7 @@ window.UNITS.s3={
        "y": "The curve encloses area $1$, so the area over an interval is the share of all values that fall in it."
       },
       {
-       "w": "$= 0.673$ $(0.673074\\ldots)$",
+       "w": "$= 0.6731$ $(0.673074\\ldots)$",
        "r": "Use Ncd with $\\sigma = 2.5$, $\\mu = 18$.",
        "m": "A1"
       },
@@ -6954,7 +6954,7 @@ window.UNITS.s3={
        "k": "The width of $5$ minutes is two standard deviations, so close to $68\\%$ is right."
       }
      ],
-     "ans": "$0.673$"
+     "ans": "$0.6731$"
     },
     {
      "label": "b",
@@ -7036,7 +7036,7 @@ window.UNITS.s3={
    "type": "frq",
    "level": "Advanced",
    "title": "Juice bottles",
-   "stem": "The volumes of juice in bottles are normal with mean $\\mu$ and standard deviation $4$ ml. Only $2\\%$ of the bottles have less than $330$ ml.",
+   "stem": "The volumes of juice in bottles are normal with mean $\\mu$ and standard deviation $4$ ml. Only $2\\%$ of the bottles have less than $330$ ml. Give rounded answers to $3$ significant figures.",
    "hint": "sketch",
    "parts": [
     {
@@ -7137,7 +7137,7 @@ window.UNITS.s3={
    "type": "frq",
    "level": "Multistage",
    "title": "A long-distance bus",
-   "stem": "The travel times of a bus between two cities are normal with mean $3.5$ hours and standard deviation $0.25$ hours.",
+   "stem": "The travel times of a bus between two cities are normal with mean $3.5$ hours and standard deviation $0.25$ hours. Give rounded answers to $3$ significant figures.",
    "parts": [
     {
      "label": "a",
@@ -7287,7 +7287,7 @@ window.UNITS.s3={
    "type": "frq",
    "level": "Multistage",
    "title": "A choice of model",
-   "stem": "A drink machine gives between $180$ ml and $220$ ml. One engineer uses a uniform model for the volume. Another uses a normal model with mean $200$ ml and standard deviation $10$ ml.",
+   "stem": "A drink machine gives between $180$ ml and $220$ ml. One engineer uses a uniform model for the volume. Another uses a normal model with mean $200$ ml and standard deviation $10$ ml. Give rounded answers to $3$ significant figures.",
    "hint": "sketch",
    "parts": [
     {
@@ -7453,7 +7453,7 @@ window.UNITS.s3={
    "type": "frq",
    "level": "Multistage",
    "title": "Monthly rent",
-   "stem": "The prices of small rooms in a town are normal. $5\\%$ of the rooms cost less than $2150$ baht a month and $60\\%$ cost less than $2600$ baht.",
+   "stem": "The prices of small rooms in a town are normal. $5\\%$ of the rooms cost less than $2150$ baht a month and $60\\%$ cost less than $2600$ baht. Give rounded answers to $3$ significant figures.",
    "hint": "sketch",
    "parts": [
     {
