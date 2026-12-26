@@ -1,0 +1,333 @@
+@@mcq 1 | Key idea
+The list shows the ages of $10$ players in order: $13, 14, 14, 15, 16, 16, 16, 17, 18, 21$. What is the percentile of a player aged $16$?
+* 70th :: Seven players are $16$ or younger.
+- 40th :: Include the players who are $16$. ::: Counted only the players who are younger.
+- 60th :: Three players share the age $16$. ::: Included the value $16$ only twice.
+- 30th :: These are the older players. ::: Counted the wrong side of the value.
+~plan Count everyone at or below $16$, including all players of that age.
+>> $1 + 2 + 1 + 3 = 7$ players || Add the players aged $13$, $14$, $15$ and $16$.
+>> $\dfrac{7}{10} = 70\%$ || Divide by the size of the group.
+~rule Percentile
+~check Three players are older, which leaves $7$ of the $10$.
+?? len([v for v in [13,14,14,15,16,16,16,17,18,21] if v<=16])==7
+@@mcq 2 | Common mistake
+The daily pay of the workers in a shop has mean $450$ baht and standard deviation $60$ baht. Everyone's pay is raised by $5\%$ and then by another $25$ baht. What is the new standard deviation?
+* $63$ baht :: Only the $5\%$ spreads the pay out.
+- $88$ baht :: The $25$ baht is the same for everyone. ::: Added the fixed raise to the spread.
+- $60$ baht :: A percent raise gives more to those who earn more. ::: Assumed that a raise never changes the spread.
+- $85$ baht :: The $5\%$ matters and the $25$ baht does not. ::: Used only the part that has no effect.
+~plan A raise of $5\%$ multiplies by $1.05$. Check each part of the raise for its effect on distances.
+>> $1.05 \times 60 = 63$ || Multiply the spread and leave out the fixed amount.
+~rule Linear change of data | $a = 25$, $b = 1.05$, $s_x = 60$
+~check Workers on $400$ and $460$ baht move to $445$ and $508$ baht, and the gap of $60$ becomes $63$.
+?? near(1.05*60,63) and near((1.05*460+25)-(1.05*400+25),63)
+@@mcq 3 | First step
+%% sketch
+The delay of a flight is uniform between $0$ and $40$ minutes. Which calculation gives the probability of a delay of more than $25$ minutes?
+* $15 \times \dfrac{1}{40}$ :: The strip goes from $25$ to $40$.
+- $25 \times \dfrac{1}{40}$ :: This is the chance of a shorter delay. ::: Used the part below $25$ minutes.
+- $15 \times \dfrac{1}{25}$ :: The rectangle is $40$ minutes wide. ::: Divided by the boundary and not by the full width.
+- $1 - \dfrac{15}{40}$ :: This takes away the part you want. ::: Subtracted the wanted area from the whole.
+~plan Sketch the rectangle and find the base and height of the part on the right of $25$.
+>> [[density -5 45 5 | u 0 40 | under 25 40 | xl Delay (minutes)]]
+>> $(40 - 25) \times \dfrac{1}{40} = 0.375$ || Multiply the base of the strip by the height.
+~rule Uniform density | $a = 0$, $b = 40$
+~check The part below $25$ minutes has area $0.625$, and the two areas make the whole.
+?? near(15/40,0.375) and near(25/40,0.625)
+@@mcq 4 | Exam style
+The diameters of oranges are normal with mean $72$ mm and standard deviation $5$ mm. About what percent of oranges have a diameter between $62$ mm and $67$ mm?
+* $13.5\%$ :: This is the strip from two to one standard deviations below the mean.
+- $27\%$ :: This also counts the strip on the other side. ::: Subtracted $68\%$ from $95\%$ and forgot to halve.
+- $34\%$ :: This strip is next to the mean. ::: Took the part between $67$ mm and $72$ mm.
+- $47.5\%$ :: This goes all the way to the mean. ::: Took the part between $62$ mm and $72$ mm.
+~plan Write both limits in standard deviations, then find the strip as a difference of two areas.
+>> [[density 57 87 5 | n 72 5 | under 62 67 | br 67 77 1 68% | br 62 82 2 95% | xl Diameter (mm)]] || The shaded strip is half of what is between the two middle parts.
+>> $62 = 72 - 2(5)$ and $67 = 72 - 5$ || Locate the limits.
+~rule Value from a z-score | $\mu = 72$, $\sigma = 5$
+>> $\dfrac{95\% - 68\%}{2} = 13.5\%$ || Take away the inner part and halve the rest.
+~rule Empirical rule
+~check From the mean outward the parts are $34 + 13.5 + 2.5 = 50$, one half of the curve.
+?? (95-68)/2==13.5 and near(ncdf(62,67,72,5),0.135,0.02)
+@@mcq 5 | Conclusion
+%% sketch
+The life of a light is normal with mean $5.2$ years and standard deviation $0.6$ years. The maker claims that at least $90\%$ of the lights last more than $4.5$ years. Is the claim true under this model?
+* No, because $P(X > 4.5) = 0.878$. :: This is just under $90\%$.
+- Yes, because $P(X > 4.5) = 0.878$. :: Compare this number with $90\%$. ::: Found the right probability but compared it wrongly.
+- Yes, because $4.5$ years is less than the mean. :: That only shows more than half last longer. ::: Used the position of the mean instead of the area.
+- No, because $P(X < 4.5) = 0.878$. :: Check which side the area is on. ::: Exchanged the two sides of the boundary.
+~plan Find the share of lights above $4.5$ years and compare it with the share in the claim.
+>> [[normal 5.2 0.6 | 4.5 oo | xl Life (years)]]
+>> $P(X > 4.5) = 0.878 \; (0.878327\ldots)$ || Use Ncd from $4.5$ to $10^{99}$ with $\sigma = 0.6$, $\mu = 5.2$.
+~rule Normal probability | $a = 4.5$, no upper limit
+>> $0.878 < 0.90$ || Compare with the claim.
+~check Then about $12\%$ fail before $4.5$ years, more than the $10\%$ that the claim allows.
+?? near(ncdf(4.5,oo,5.2,0.6),0.878)
+@@mcq 6 | Exam style
+%% sketch
+The masses of puppies are normal with mean $5.2$ kg and standard deviation $0.6$ kg. $15\%$ of the puppies are heavier than $k$ kg. What is $k$?
+* $5.82$ :: $85\%$ of the puppies are lighter than this.
+- $4.58$ :: $15\%$ of the puppies are lighter than this. ::: Entered $0.15$ as the area on the left.
+- $5.29$ :: $0.15$ is not a number of standard deviations. ::: Added $0.15$ standard deviations to the mean.
+- $5.98$ :: This is $15\%$ more than the mean. ::: Raised the mean by $15\%$.
+~plan "Heavier" is an area on the right. Change it to the area on the left for InvN.
+>> [[normal 5.2 0.6 | 5.8219 oo | lab $k$ | in 15% | xl Mass (kg)]]
+>> $1 - 0.15 = 0.85$ || Find the area on the left of $k$.
+~rule Complement rule | the event is being heavier than $k$
+>> $k = 5.82 \; (5.82186\ldots)$ || Use InvN with area $0.85$, $\sigma = 0.6$, $\mu = 5.2$.
+~rule Inverse normal
+~check Only $15\%$ are heavier, so $k$ is about one standard deviation up, near $5.8$ kg.
+?? near(invn(0.85,5.2,0.6),5.82) and near(invn(0.15,5.2,0.6),4.58) and near(5.2*1.15,5.98)
+@@frq 1 | On-level | Two jumps
+Beam competes in the long jump and the high jump.
+
+| Event ¦ Beam's result (m) ¦ Mean of all students (m) ¦ Standard deviation (m)
+| Long jump ¦ $5.40$ ¦ $4.90$ ¦ $0.40$
+| High jump ¦ $1.52$ ¦ $1.40$ ¦ $0.08$
+(a) [3] In which event did Beam do better compared with the other students? Show your working.
+~plan A jump of $5.40$ m cannot be compared with one of $1.52$ m directly. Standardize both.
+>> Long jump: $z = \dfrac{5.40 - 4.90}{0.40} = 1.25$ || Use the mean and standard deviation of this event. || M1
+~rule Standard score | $x = 5.40$, $\mu = 4.90$, $\sigma = 0.40$
+>> High jump: $z = \dfrac{1.52 - 1.40}{0.08} = 1.5$ || Do the same for the other event. || A1
+~rule Standard score | $x = 1.52$, $\mu = 1.40$, $\sigma = 0.08$
+>> The high jump, since $1.5 > 1.25$ and a longer or higher jump is better || Compare the two positions. || R1
+~check In the long jump Beam would need $4.90 + 1.5(0.40) = 5.50$ m to match the high jump.
+= The high jump
+?? near(0.5/0.4,1.25) and near(0.12/0.08,1.5) and near(4.9+1.5*0.4,5.5)
+(b) [2] Another student has a $z$-score of $-0.75$ in the long jump. How far did this student jump?
+~plan A negative $z$-score puts this student below the mean by three quarters of a standard deviation.
+>> $x = 4.90 + (-0.75)(0.40)$ || Start at the mean and move down. || M1
+~rule Value from a z-score | $\mu = 4.90$, $z = -0.75$, $\sigma = 0.40$
+>> $= 4.60$ m || Subtract $0.30$ m. || A1
+~check The jump is shorter than $4.90$ m but longer than $4.50$ m, one standard deviation below.
+= $4.60$ m
+?? near(4.9-0.75*0.4,4.6)
+@@frq 2 | On-level | Electric scooters
+Renting a scooter costs $15$ baht plus $2.4$ baht for each minute. Last month, the lengths of the rentals had these statistics.
+
+| Mean ¦ Median ¦ Standard deviation ¦ Interquartile range
+| $25$ min ¦ $20$ min ¦ $10$ min ¦ $15$ min
+(a) [4] Find the same four statistics for the costs.
+~plan Cost is a stretch by $2.4$ and a slide by $15$. Use both for center, and only the stretch for spread.
+>> Mean: $15 + 2.4(25) = 75$ baht || Put the mean into the cost formula. || M1
+~rule Linear change of data | $a = 15$, $b = 2.4$, $\bar{x} = 25$
+>> Median: $15 + 2.4(20) = 63$ baht || Put the median in the same way. || A1
+>> Standard deviation: $2.4(10) = 24$ baht || Multiply only. || A1
+~rule Linear change of data | $b = 2.4$, $s_x = 10$
+>> Interquartile range: $2.4(15) = 36$ baht || Multiply only. || A1
+~rule Multiplying by a constant | the constant is $2.4$
+~check The mean is still $\dfrac{75 - 63}{24} = 0.5$ standard deviations above the median, as it was with $5$ out of $10$ minutes.
+= Mean $75$, median $63$, standard deviation $24$, interquartile range $36$, all in baht
+?? near(15+2.4*25,75) and near(15+2.4*20,63) and near(2.4*10,24) and near(2.4*15,36)
+(b) [2] One rental cost $123$ baht. Find its $z$-score, and the length of the rental.
+~plan Standardize the cost. The same $z$-score holds for the length.
+>> $z = \dfrac{123 - 75}{24} = 2$ || Use the mean and standard deviation of the costs. || A1
+~rule Standard score | $x = 123$, $\mu = 75$, $\sigma = 24$
+>> $25 + 2(10) = 45$ minutes || Move two standard deviations up from the mean length. || A1
+~rule Value from a z-score | $\mu = 25$, $z = 2$, $\sigma = 10$
+~check The formula gives $15 + 2.4(45) = 123$ baht.
+= $z = 2$; $45$ minutes
+?? near(15+2.4*45,123)
+@@frq 3 | On-level | Arriving at a café
+A customer arrives at a random time during a $20$-minute period. The arrival time $X$, in minutes after 08:05, is uniform from $0$ to $20$.
+(a) [2] Find the probability that the customer arrives between $4$ and $11$ minutes after 08:05.
+~plan Draw the rectangle for $20$ minutes and shade the part you want.
+>> [[density -5 25 5 | u 0 20 | under 4 11 | xl Minutes after 08:05]]
+>> $(11 - 4) \times \dfrac{1}{20}$ || Multiply the base of the strip by the height of the curve. || M1
+~rule Uniform density | $a = 0$, $b = 20$
+>> $= 0.35$ || Work out $\dfrac{7}{20}$. || A1
+~check Each minute has probability $0.05$, and $7 \times 0.05 = 0.35$.
+= $0.35$
+?? near(7/20,0.35)
+(b) [2] $80\%$ of customers arrive before time $t$. Find $t$.
+~plan Here the area is given, so write an equation for the base of the strip.
+>> $t \times \dfrac{1}{20} = 0.8$ || Set the area on the left of $t$ equal to $0.8$. || M1
+~rule Percentile
+~rule Uniform density | base $t$, height $\dfrac{1}{20}$
+>> $t = 16$ minutes || Multiply both sides by $20$. || A1
+~check The remaining $4$ minutes are $20\%$ of the period.
+= $t = 16$
+?? near(16/20,0.8)
+(c) [1] State the mean of $X$ and explain how the shape shows it.
+~plan Look for a line of symmetry of the density curve.
+>> $10$ minutes, because the rectangle is symmetric about its middle || Give the balance point with the reason. || R1
+~rule Mean and median of a density curve
+~check The middle of $0$ and $20$ is $10$.
+= $10$ minutes
+?? (0+20)/2==10
+@@frq 4 | On-level | Reaction scores
+The scores on a memory test are normal with mean $100$ and standard deviation $12$. $600$ people take the test. Use the empirical rule.
+(a) [3] About what percent of the people score between $76$ and $112$?
+~plan Count standard deviations to each limit, then add one part from each side of $100$.
+>> [[density 64 136 12 | n 100 12 | under 76 112 | br 76 100 1 47.5% | br 100 112 1 34% | xl Score]]
+>> $76$ is $2$ standard deviations below and $112$ is $1$ above || Divide each distance by $12$. || M1
+~rule Standard score | $\mu = 100$, $\sigma = 12$
+>> $\dfrac{95\%}{2} + \dfrac{68\%}{2}$ || Take half of each middle part. || M1
+~rule Empirical rule
+>> $= 81.5\%$ || Add $47.5$ and $34$. || A1
+~check Outside the region are $2.5\%$ on the left and $16\%$ on the right, $18.5\%$ in total.
+= About $81.5\%$
+?? 47.5+34==81.5 and near(ncdf(76,112,100,12),0.815,0.02)
+(b) [2] About how many people score more than $124$?
+~plan $124$ is two standard deviations up, so find that tail and apply it to $600$ people.
+>> $\dfrac{100\% - 95\%}{2} = 2.5\%$ || Halve the share outside two standard deviations. || M1
+~rule Empirical rule
+>> $0.025 \times 600 = 15$ people || Multiply by the number of people. || A1
+~rule Expected number | $n = 600$
+~check $1\%$ of the people is $6$, so $2.5\%$ is $15$.
+= About $15$ people
+?? near(0.025*600,15)
+@@frq 5 | On-level | Water in a tank
+%% sketch
+The amount of water used by a house in a day is normal with mean $640$ liters and standard deviation $80$ liters.
+(a) [2] Find the probability that the house uses more than $700$ liters in a day.
+~plan The high amounts are on the right of $700$, less than one standard deviation from the mean.
+>> [[normal 640 80 | 700 oo | xl Water (liters)]]
+>> $P(X > 700)$, where $X$ is the amount in liters || Write the area you need. || M1
+~rule Normal probability | $a = 700$, no upper limit
+>> $= 0.227 \; (0.226627\ldots)$ || Use Ncd from $700$ to $10^{99}$ with $\sigma = 80$, $\mu = 640$. || A1
+~check $16\%$ of days are above $720$ liters, so a little more than that is right for $700$.
+= $0.227$
+?? near(ncdf(700,oo,640,80),0.227)
+(b) [2] Find the probability that it uses between $600$ and $750$ liters.
+~plan Use the two amounts as the ends of one area.
+>> [[normal 640 80 | 600 750 | xl Water (liters)]]
+>> $P(600 < X < 750)$ || Write both ends. || M1
+~rule Normal probability | $a = 600$, $b = 750$
+>> $= 0.607 \; (0.606896\ldots)$ || Use Ncd with these limits. || A1
+~check The mean is inside the band, and the band is almost $1.9$ standard deviations wide, so a bit more than half is reasonable.
+= $0.607$
+?? near(ncdf(600,750,640,80),0.607)
+(c) [2] On about how many days in a year of $365$ days does the house use more than $700$ liters?
+~plan Use the unrounded probability from part (a) for each day.
+>> $365 \times 0.226627\ldots$ || Multiply the number of days by the probability. || M1
+~rule Expected number | $n = 365$
+>> $= 82.7$, so about $83$ days || Round to whole days. || A1
+~check A quarter of a year is about $91$ days, and $0.227$ is a little less than a quarter.
+= About $83$ days
+?? near(365*ncdf(700,oo,640,80),82.7)
+@@frq 6 | Advanced | Speed on a road
+%% sketch
+The speeds of cars on a road are normal with standard deviation $5$ km/h. $80\%$ of the cars drive faster than $30$ km/h.
+(a) [3] Find the mean speed.
+~plan Turn "$80\%$ are faster" into an area on the left, then into a $z$-score.
+>> [[normal 34.208 5 | 30 oo | in 80% | mean $\mu$ | xl Speed (km/h)]] || The area on the left of $30$ is $0.2$.
+>> $z = -0.842 \; (-0.841621\ldots)$ || Use InvN with area $1 - 0.8 = 0.2$, $\sigma = 1$, $\mu = 0$. || M1
+~rule Inverse normal
+>> $-0.841621\ldots = \dfrac{30 - \mu}{5}$ || Put the $z$-score into the formula. || M1
+~rule Standard score | $x = 30$, $\sigma = 5$
+>> $\mu = 34.2 \; (34.2081\ldots)$ km/h || Multiply by $5$ and solve for $\mu$. || A1
+~check Most cars are faster than $30$ km/h, so the mean must be greater than $30$.
+= $34.2$ km/h
+?? near(30-5*invn(0.2,0,1),34.2)
+(b) [2] The fastest $3\%$ of drivers get a warning. Above which speed does a driver get a warning?
+~plan With the mean known, this is an inverse normal question on the real scale.
+>> [[normal 34.208 5 | 43.612 oo | lab $k$ | in 3% | mean 34.2 | xl Speed (km/h)]]
+>> $P(X < k) = 0.97$ || Let $X$ be the speed of a car and let $k$ be the limit for a warning. || M1
+~rule Complement rule | the event is getting a warning
+>> $k = 43.6 \; (43.6120\ldots)$ km/h || Use InvN with area $0.97$, $\sigma = 5$, $\mu = 34.2081\ldots$ || A1
+~rule Inverse normal
+~check This is $1.88$ standard deviations above the mean, close to the $2$ that leave $2.5\%$.
+= $43.6$ km/h
+?? near(invn(0.97,30-5*invn(0.2,0,1),5),43.6)
+@@frq 1,2,4 | Multistage | Changing the thermometer
+The highest temperatures on days in a city are normal with mean $32^\circ$C and standard deviation $2.5^\circ$C. To change to degrees Fahrenheit, use $F = 1.8C + 32$.
+(a) [2] Find the $z$-score of a day with $37^\circ$C and explain what it means.
+~plan Standardize, then put the number back into the story of the temperatures.
+>> $z = \dfrac{37 - 32}{2.5} = 2$ || Divide the distance from the mean by the standard deviation. || A1
+~rule Standard score | $x = 37$, $\mu = 32$, $\sigma = 2.5$
+>> The day is $2$ standard deviations hotter than the mean day || Say what is measured and in which direction. || R1
+~check Two steps of $2.5$ degrees make the $5$ degrees between $32$ and $37$.
+= $z = 2$: two standard deviations above the mean
+?? near(5/2.5,2)
+(b) [3] Find the mean and the standard deviation in degrees Fahrenheit.
+~plan The formula multiplies and adds. Decide which of the two changes each statistic.
+>> $1.8(32) + 32$ || Put the mean into the formula. || M1
+~rule Linear change of data | $a = 32$, $b = 1.8$, $\bar{x} = 32$
+>> $= 89.6^\circ$F || Work out $57.6 + 32$. || A1
+>> $1.8(2.5) = 4.5^\circ$F || Multiply the standard deviation, without adding $32$. || A1
+~rule Linear change of data | $b = 1.8$, $s_x = 2.5$
+~check A day of $37^\circ$C is $98.6^\circ$F, and $89.6 + 2(4.5) = 98.6$.
+= $89.6^\circ$F and $4.5^\circ$F
+?? near(1.8*32+32,89.6) and near(1.8*2.5,4.5) and near(1.8*37+32,98.6)
+(c) [2] Use the empirical rule to find about what percent of days are hotter than $94.1^\circ$F.
+~plan Find the position of $94.1$ on the Fahrenheit scale first.
+>> $\dfrac{94.1 - 89.6}{4.5} = 1$ || Standardize with the Fahrenheit values. || M1
+~rule Standard score | $x = 94.1$, $\mu = 89.6$, $\sigma = 4.5$
+>> [[density 76.1 103.1 4.5 | n 89.6 4.5 | under 94.1 103.1 16% | br 85.1 94.1 1 68% | xl Temperature (°F)]]
+>> $\dfrac{100\% - 68\%}{2} = 16\%$ || Halve the share outside one standard deviation. || A1
+~rule Empirical rule
+~check In Celsius this is $34.5^\circ$C, also one standard deviation above the mean.
+= About $16\%$
+?? near((94.1-89.6)/4.5,1) and near(1.8*34.5+32,94.1)
+@@frq 3,5,6 | Multistage | Two suppliers of rope
+%% sketch
+A shop buys pieces of rope that should be about $2$ m long. Lengths from supplier N are normal with mean $2$ m and standard deviation $0.3$ m. Lengths from supplier U are uniform between $1.4$ m and $2.6$ m. A piece is useful if it is between $1.8$ m and $2.4$ m.
+(a) [2] Find the probability that a piece from supplier U is useful.
+~plan For a uniform model the probability is the area of a rectangle.
+>> [[density 1.2 2.8 0.2 | u 1.4 2.6 | under 1.8 2.4 | xl Length (m)]]
+>> $(2.4 - 1.8) \times \dfrac{1}{2.6 - 1.4}$ || Multiply the base of the strip by the height. || M1
+~rule Uniform density | $a = 1.4$, $b = 2.6$
+>> $= 0.5$ || Divide $0.6$ by $1.2$. || A1
+~check The useful part is $0.6$ m wide, half of the full $1.2$ m.
+= $0.5$
+?? near(0.6/1.2,0.5)
+(b) [2] Find the probability that a piece from supplier N is useful.
+~plan The limits are the same as before, but now the area is under a normal curve.
+>> [[normal 2 0.3 | 1.8 2.4 | xl Length (m)]]
+>> $P(1.8 < X < 2.4)$, where $X$ is the length in meters || Write the area. || M1
+~rule Normal probability | $a = 1.8$, $b = 2.4$
+>> $= 0.656 \; (0.656296\ldots)$ || Use Ncd with $\sigma = 0.3$, $\mu = 2$. || A1
+~check More pieces from N are near $2$ m, so a greater probability than for U makes sense.
+= $0.656$
+?? near(ncdf(1.8,2.4,2,0.3),0.656)
+(c) [3] For each supplier, find the length that $25\%$ of the pieces are shorter than.
+~plan The 25th percentile has area $0.25$ on its left in both models.
+>> N: $1.80 \; (1.79765\ldots)$ m || Use InvN with area $0.25$, $\sigma = 0.3$, $\mu = 2$. || A1
+~rule Inverse normal
+>> U: $(x - 1.4) \times \dfrac{1}{1.2} = 0.25$ || Let $x$ be the length. Set the area of the strip equal to $0.25$. || M1
+~rule Uniform density | base $x - 1.4$, height $\dfrac{1}{1.2}$
+>> $x = 1.70$ m || Multiply by $1.2$ and add $1.4$. || A1
+~check The normal model has fewer very short pieces, so its 25th percentile is closer to $2$ m.
+= N $1.80$ m, U $1.70$ m
+?? near(invn(0.25,2,0.3),1.80) and near(1.4+0.3,1.7)
+(d) [1] Which supplier should the shop choose?
+~plan The shop wants useful pieces, so compare parts (a) and (b).
+>> Supplier N, because $0.656 > 0.5$ || Choose the greater share of useful pieces. || R1
+~skip rule: a comparison of two probabilities already found
+~check Out of $100$ pieces, N gives about $66$ useful ones and U gives $50$.
+= Supplier N
+?? True
+@@frq 1,5,6 | Multistage | Entrance exam
+%% sketch
+The marks in an entrance exam are normal. $35\%$ of the students get less than $72$ marks and $10\%$ get more than $90$ marks.
+(a) [2] Find the $z$-scores of $72$ and $90$ marks.
+~plan Write each share as an area on the left, then use the standard normal curve.
+>> $72$: $z = -0.385 \; (-0.385320\ldots)$ || Use InvN with area $0.35$, $\sigma = 1$, $\mu = 0$. || A1
+~rule Inverse normal
+>> $90$: $z = 1.28 \; (1.28155\ldots)$ || Use InvN with area $1 - 0.1 = 0.9$. || A1
+~check Less than half of the students are below $72$, so its $z$-score is negative.
+= $-0.385$ and $1.28$
+?? near(invn(0.35,0,1),-0.385) and near(invn(0.9,0,1),1.28)
+(b) [4] Find the mean and the standard deviation of the marks.
+~plan The $18$ marks between the two values match the distance between their $z$-scores.
+>> [[density 44 108 0 | n 76.16 10.8 | mark 72 72 | mark 90 90 | under 44 72 35% | noticks | xl Marks]] || The mean is between the two values, much closer to $72$.
+>> $90 - 72 = (1.28155\ldots + 0.385320\ldots)\sigma$ || Write the gap in marks and in standard deviations. || M1
+~rule Value from a z-score | the gap between two values is the difference of their $z$-scores times $\sigma$
+>> $\sigma = \dfrac{18}{1.66687\ldots} = 10.8 \; (10.7986\ldots)$ || Divide by the number of standard deviations. || A1
+>> $\mu = 90 - 1.28155\ldots(10.7986\ldots)$ || Go down from $90$ to the mean. || M1
+~rule Value from a z-score | $x = 90$, $z = 1.28155\ldots$
+>> $= 76.2 \; (76.1609\ldots)$ || Work out the mean. || A1
+~check From the other side, $76.161 - 0.3853(10.799) = 72.0$.
+= $\mu = 76.2$, $\sigma = 10.8$
+?? near(18/(invn(0.9,0,1)-invn(0.35,0,1)),10.8) and near(90-invn(0.9,0,1)*18/(invn(0.9,0,1)-invn(0.35,0,1)),76.2)
+(c) [3] A student gets $80$ marks. Find the student's percentile, and say if the student is in the top $40\%$.
+~plan The percentile is the area on the left of $80$. Compare it with the boundary for the top $40\%$.
+>> [[normal 76.161 10.799 | -oo 80 | mean $\mu$ | xl Marks]]
+>> $P(X < 80) = 0.639 \; (0.638893\ldots)$ || Use Ncd with $\sigma = 10.7986\ldots$, $\mu = 76.1609\ldots$ || M1
+~rule Normal probability | no lower limit, $b = 80$
+>> The student is at about the 64th percentile || Write the area as a percent. || A1
+~rule Percentile
+>> Yes: the top $40\%$ starts at the 60th percentile, and $64 > 60$ || Compare the two positions. || R1
+~check About $36\%$ of the students have more than $80$ marks, which is fewer than $40\%$.
+= 64th percentile; yes
+?? near(ncdf(-oo,80,76.16094832859686,10.79866939690576),0.639)

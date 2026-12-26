@@ -12,7 +12,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
-COURSE = {"d": "math-7", "g": "math-8-regular", "e": "math-9-regular", "f": "math-9-accelerated", "r": "math-10-regular", "u": "math-10-accelerated", "t": "ap-precalculus", "a": "ib-maa-hl", "p": "ap-calculus", "z": "ib-mai-hl"}
+COURSE = {"d": "math-7", "g": "math-8-regular", "e": "math-9-regular", "f": "math-9-accelerated", "r": "math-10-regular", "u": "math-10-accelerated", "t": "ap-precalculus", "a": "ib-maa-hl", "p": "ap-calculus", "s": "ap-statistics", "z": "ib-mai-hl"}
 LOOK = r"""async () => {
   const bad = [], ph = innerWidth <= 600, sc = ph ? document.scrollingElement : document.querySelector('.ws');
   const wait = () => new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));

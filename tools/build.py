@@ -79,6 +79,8 @@ UNITS = {
     "p2": ("apc-unit2", 2, "Exponential and Logarithmic Functions"),
     "p3": ("apc-unit3", 3, "Trigonometric and Polar Functions"),
     "p4": ("apc-unit4", 4, "More Topics on the Placement Test"),
+    # AP Statistics (s): the Statistics & Data Science course, which follows Math Medic's Intro to Statistics, Units 1 to 6.
+    "s3": ("aps-unit3", 3, "Analyzing Data for One Variable"),
 }
 
 def err(where, msg):
@@ -335,8 +337,8 @@ def pages(unit):
     for i, p in enumerate(out):
         if any(isinstance(u, int) and u not in order[:i] for u in p["uses"]): err(f"page {p['n']}", "uses a later page")
         lv = [q["level"] for q in p["qs"] if q["type"] == "frq"]
-        # AP Precalculus pages have two On-level FRQs and five MCQs; every other course has one and at most four.
-        apc = unit.startswith("p")
+        # AP Precalculus and AP Statistics pages have two On-level FRQs and five MCQs; every other course has one and at most four.
+        apc = unit[0] in "ps"
         want = ["Basic", "On-level", "On-level", "Advanced"] if apc else ["On-level", "Advanced"] if unit == "z0" else ["Basic", "On-level", "Advanced"]
         if lv != want: err(f"page {p['n']}", f"FRQ levels are {lv}")
         mc = sum(q["type"] == "mcq" for q in p["qs"])

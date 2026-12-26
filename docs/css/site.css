@@ -106,6 +106,10 @@ div.cls{background:transparent;border-style:dashed;color:var(--muted)}
 .fg{display:block;width:100%;max-width:calc(var(--w,420px)*1.12);height:auto;margin:.4em 0 1em;font:500 14px var(--body)}
 .fg text{fill:var(--ink)}.fg .fg-t{font-size:13px;fill:var(--muted)}.fg .fg-v{font-size:17px}.fg .fg-n{font-size:17px}.fg .fg-x{font-size:15px}
 .fg .fg-l{font-size:15.5px}.fg .fg-l,.fg .fg-t,.fg .fg-n,.fg .fg-v{paint-order:stroke;stroke:var(--figbg,var(--surface));stroke-width:4px;stroke-linejoin:round}
+.fg .mi{font-family:KaTeX_Math,serif;font-style:italic;font-weight:400}.fg .mr{font-family:KaTeX_Main,serif;font-weight:400}.fg .ms{font-size:.72em}
+.fg text.flat{stroke:none}.fg text.halo{fill:none}
+.fg.tex .num{font-family:KaTeX_Main,serif;font-weight:400}.fg.tex .mi,.fg.tex .mr{font-size:1.08em}.fg.tex .ms .mi,.fg.tex .ms .mr{font-size:1em}
+.fg-a2{fill:var(--muted);fill-opacity:.32;stroke:var(--muted);stroke-width:1.5}.fg-a3{fill:var(--accent);fill-opacity:.55;stroke:var(--accent);stroke-width:1.5}.fg-c.two{stroke:var(--muted);stroke-width:2.4}
 .fg-g{stroke:var(--line);stroke-width:1;fill:none}.fg-ax,.fg-k{stroke:var(--ink);stroke-width:1.4;fill:none;stroke-linejoin:round}.fg-ah{fill:var(--ink)}
 .fg-d{stroke:var(--ink);stroke-width:1;fill:none}
 .fg-c{stroke:var(--accent);stroke-width:2.4;fill:none;stroke-linejoin:round}.fg-c.dash{stroke-dasharray:8 5}.fg-c.thin{stroke-width:2}

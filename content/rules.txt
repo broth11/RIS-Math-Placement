@@ -562,3 +562,18 @@ Stem-and-leaf plot | each value is split into a stem, its leading digits, and a 
 Histogram | equal intervals on the axis, bar heights give the number of values in each, and the bars touch | Grouping shows the shape of large data sets at the cost of the single values.
 Shape of a distribution | symmetric, skewed left, skewed right or uniform; the skew is named for the long tail | The tail shows which side has the few unusual values.
 Five-number summary | smallest, lower quartile, median, upper quartile, largest | The three cuts split the ordered data into four parts with about a quarter in each.
+
+# Statistics: one variable (AP Statistics, Unit 3)
+Percentile | the percent of the data values that are at or below a value | It gives a position among the others, so it needs only a count and not the size of the values.
+Value from a z-score | $x = \mu + z\sigma$ | Start at the mean and move $z$ steps, each one standard deviation long. A negative $z$ moves down.
+Mean and SD of z-scores | a full set of $z$-scores has mean $0$ and standard deviation $1$ | Subtracting the mean moves the center to $0$, and dividing by the standard deviation makes it the unit of length.
+Adding a constant | center and position measures change by $c$; range, IQR and SD do not change | Every value slides the same distance, so the gaps between values stay the same.
+Multiplying by a constant | center, position and spread measures are all multiplied by the constant (by its size, for spread) | Every value and every gap between values is stretched by the same factor.
+Linear change of data | $y = a + bx$ gives $\bar{y} = a + b\bar{x}$ and $s_y = \lvert b\rvert\, s_x$ | Multiplying stretches the gaps, and adding only slides the values, so $a$ has no effect on spread.
+Density curve | never below the axis, with total area $1$ | The area over an interval is the share of the values there, and all the shares together make the whole.
+Uniform density | $\text{height} = \dfrac{1}{b - a}$ and $\text{area} = \text{base} \times \text{height}$ | The region is a rectangle of area $1$, so its height is $1$ divided by its width.
+Mean and median of a density curve | the median halves the area; the mean is the balance point, pulled toward the long tail | Values far out in a tail weigh more in an average, but each one counts only once for the halfway point.
+Reading a normal curve | the peak is at $\mu$, and the curve changes from bending down to bending up at $\mu \pm \sigma$ | The two numbers $\mu$ and $\sigma$ fix the whole curve, so its center and those turning points give both.
+Empirical rule | for a normal distribution, about $68\%$, $95\%$ and $99.7\%$ of values lie within $1$, $2$ and $3$ SDs of the mean | Every normal curve is a stretched and shifted copy of one shape, so these shares never change.
+Normal probability | $P(a < X < b)$ is the area under the normal curve from $a$ to $b$ (Ncd) | The curve encloses area $1$, so the area over an interval is the share of all values that fall in it.
+Inverse normal | InvN turns an area on the left into the value at its right edge | Areas to the left grow steadily from $0$ to $1$, so each area belongs to exactly one value.

@@ -46,7 +46,7 @@ def unexplained(s):
     """Letters that the working brings in: not in the question, and not explained in words or labelled on a diagram.
     With a figure in the question or solution, a new letter has to be on a diagram of the solution as well."""
     asked, sol = " ".join(s["before"] + s["ask"]), "\n".join(l for _, l in s["sol"])
-    had = letters(asked) | labelled(asked) | labelled(s["earlier"]) | letters(s["earlier"]) | {"x", "y", "e", "i"}
+    had = letters(asked) | labelled(asked) | labelled(s["earlier"]) | letters(s["earlier"]) | {"x", "y", "e", "i", "P"}
     working = [l.split("||")[0] for _, l in s["sol"] if l.startswith(">>") and not re.match(r">>\s*\[\[", l)]
     if not FIGURE.search(asked + sol):      # without a figure, the letters of a rule box on the page explain themselves
         for n, t in lines(s, "rule"): had |= letters(" ".join(RULE[t.split(" | ")[0].strip()]))
@@ -98,7 +98,7 @@ def done(s): return bool(lines(s, "plan"))
 def problems(s):
     skip = {w: t.split(":", 1)[-1].strip() for _, l in lines(s, "skip") for w, t in [(l.split(":")[0], l)]}
     plan, check, why = lines(s, "plan"), lines(s, "check"), lines(s, "why")
-    steps = [(i, n, l) for i, (n, l) in enumerate(s["sol"]) if l.startswith(">>") and not re.match(r">>\s*\[\[[^|]*\|[^$]*\]\]\s*(\|\|[^|]*)?$", l)]
+    steps = [(i, n, l) for i, (n, l) in enumerate(s["sol"]) if l.startswith(">>") and not re.match(r">>\s*\[\[[^|]*\|.*\]\]\s*(\|\|[^|]*)?$", l)]
     if len(plan) > 1: yield "more than one plan"
     if s["sol"][0][1][:5] != "~plan": yield "the plan is not first"
     if len(check) != 1 and "check" not in skip: yield f"{len(check)} checks. Write one, or '~skip check: reason'"

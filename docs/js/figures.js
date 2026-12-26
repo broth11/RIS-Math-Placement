@@ -48,16 +48,49 @@ window.numberLine = src => {
 // Static figures in questions and solutions. The format is in content/DIAGRAMS.md.
 // They follow the house style of the IB past paper site: serif labels, italic variables, thin ink outlines, arrowheads on axes.
 let uid = 0;
-const svg = (w, h, say, g, x = 0, y = 0) => `<svg class="fg" viewBox="${x} ${y} ${w} ${h}" style="--w:${Math.round(w)}px" role="img" aria-label="${say.replace(/"/g, '').replace(/&/g, '&amp;').replace(/</g, '&lt;')}">${g}</svg>`;
+const svg = (w, h, say, g, x = 0, y = 0) => `<svg class="fg${/class="m[ri]"/.test(g) ? ' tex' : ''}" viewBox="${x} ${y} ${w} ${h}" style="--w:${Math.round(w)}px" role="img" aria-label="${(/\$/.test(say) ? plainly(say) : say).replace(/"/g, '').replace(/&/g, '&amp;').replace(/</g, '&lt;')}">${g}</svg>`;
 // A letter on its own is a variable, so it is italic. "5 m" is a unit and "a line" is a word, so those stay upright.
-const rich = s => NS(String(s)).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/(^|[^A-Za-z&])([a-zθπ])(?![A-Za-z;])/g, (m, b, c, i, all) => {
+const plain = s => NS(String(s)).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/(^|[^A-Za-z&])([a-zθπ])(?![A-Za-z;])/g, (m, b, c, i, all) => {
   const before = all.slice(0, i + b.length), after = all.slice(i + m.length);
-  if (c === 'π' || (/ \($/.test(before) && 'mghsl'.includes(c) && /^[²³]?\)/.test(after)) || (/[\d)½¼¾⅓⅔²³] $/.test(before) && 'mghsl'.includes(c) && !/^ [=+−]/.test(after)) || (c === 'a' && /^ [A-Za-z]/.test(after)) || (c === 's' && /['’]$/.test(before))) return m;
+  if (c === 'π' || (/ \($/.test(before) && 'mghsl'.includes(c) && /^[²³]?\)/.test(after)) || (/[\d)½¼¾⅓⅔²³] $/.test(before) && 'mghsl'.includes(c) && !/^ [=+−]/.test(after)) || (/[a-z]\/$/.test(before) && 'hs'.includes(c)) || (c === 'a' && /^ [A-Za-z]/.test(after)) || (c === 's' && /['’]$/.test(before))) return m;
   return `${b}<tspan font-style="italic">${c}</tspan>`;
 }).replace(/(^|[^A-Za-z])(ab|ax|bx|kx|xy)(?![A-Za-z])/g, '$1<tspan font-style="italic">$2</tspan>');
-const txt = (x, y, s, c = '', a = 'middle') => `<text x="${+x.toFixed(1)}" y="${+y.toFixed(1)}" class="${c}" text-anchor="${a}">${rich(s)}</text>`;
+// Maths between dollar signs, set in the KaTeX fonts like the maths in the text: letters italic, everything else upright.
+// It knows letters, numbers, signs, the commands in SIGN, \bar and \hat on a letter, and one level of _ and ^.
+const SIGN = {mu: 'μ', sigma: 'σ', theta: 'θ', ge: '≥', le: '≤', ne: '≠', approx: '≈', times: '×', cdot: '⋅', mid: '∣', pm: '±', infty: '∞'};
+const tex = src => {
+  let out = '', gap = 0, last = '';
+  const put = (t, c, a = '') => { out += `<tspan class="${c}"${gap ? ` dx="${gap}em"` : ''}${a}>${t}</tspan>`; gap = 0; last = t; };
+  const run = (s, small) => {
+    for (const [all, cmd, arg, letter, num, script, group, one, sign] of s.matchAll(/\\([a-z]+|%)(?:\{([^}]*)\})?|([A-Za-z])|(\d[\d.,]*%?)|([_^])(?:\{([^}]*)\}|(\\[a-z]+|.))|(\S)/g)) {
+      if (cmd === 'text') { gap ||= /^ /.test(arg) ? .25 : 0; put(arg.trim(), 'mr'); if (/ $/.test(arg)) gap = .25; }
+      else if (cmd === 'bar' || cmd === 'hat') { put(arg, 'mi'); gap = -.54; put(cmd === 'bar' ? 'ˉ' : '^', 'mr', ` dy="${cmd === 'bar' ? 0 : -.02}em"`); gap = .04; }
+      else if (script) {
+        const d = script === '_' ? .22 : -.38;
+        out += `<tspan dy="${d}em" class="ms">`; run(group ?? one, true); out += `</tspan><tspan dy="${-d * .72}em">\u200b</tspan>`;
+      } else if (letter || cmd === 'mu' || cmd === 'sigma' || cmd === 'theta') put(letter || SIGN[cmd], 'mi');
+      else if (num) put(num, 'mr');
+      else {
+        const t = cmd ? SIGN[cmd] || cmd : sign === '-' || sign === '−' ? '−' : sign.replace('&', '&amp;').replace('<', '&lt;');
+        const w = small || !out ? 0 : /[=<>≥≤≠≈∣]|&lt;/.test(t) ? .28 : /[+−×±⋅]/.test(t) && last && !/[(=<>≥≤,∣]$/.test(last) ? .2 : 0;
+        gap = w; put(t, 'mr'); gap = t === ',' ? .16 : w;
+      }
+    }
+  };
+  run(src); return out;
+};
+const isTex = s => /\$[^$]+\$/.test(s);
+const rich = s => isTex(String(s)) ? String(s).split(/(\$[^$]+\$)/).map(b => b[0] === '$' && b.length > 1 ? tex(b.slice(1, -1)) : b && plain(b.replace(/^-(?=[a-z])/i, '\u2010'))).join('') : plain(s);
+const plainly = s => String(s).replace(/\\(?:bar|hat|text)\{([^}]*)\}/g, '$1').replace(/\\([a-z]+)/g, (m, c) => SIGN[c] || c).replace(/[${}\\_^]/g, '');
+const ISNUM = /^[−-]?[\d.,]+%?$/;
+const txt = (x, y, s, c = '', a = 'middle') => {
+  const at = `x="${+x.toFixed(1)}" y="${+y.toFixed(1)}"`, end = `text-anchor="${a}"`, t = rich(s);
+  // Each piece of a LaTeX label would paint its clear edge over the piece before it, so the edge is drawn first, as its own layer.
+  if (isTex(String(s)) && c) return `<text ${at} class="${c} halo" ${end} aria-hidden="true">${t}</text><text ${at} class="${c} flat" ${end}>${t}</text>`;
+  return `<text ${at} class="${c}${ISNUM.test(s) ? ' num' : ''}" ${end}>${t}</text>`;
+};
 const pts = s => s.trim().split(/\s+/).map(p => p.split(',').map(Number));
-const wide = s => String(s).length * 7.4;      // about how wide a label is
+const wide = s => (isTex(String(s)) ? plainly(s) : String(s)).length * 7.4;      // about how wide a label is
 const f1 = v => +v.toFixed(2);
 // An arrowhead at (x, y) pointing along (dx, dy).
 const head = (x, y, dx, dy, c = 'fg-ah', r = 8) => {
@@ -97,7 +130,7 @@ function formula(src) {
 // Leaves out the numbers on the axes that a point's label would cover.
 const box = (x, y, a, s, size) => { const w = s.replace(/<[^>]*>/g, '').length * size * .5; return [a === 'start' ? +x : a === 'end' ? x - w : x - w / 2, y - size * .75, w, size]; };
 const clear = (ticks, top) => {
-  const all = s => [...s.matchAll(/<text x="([^"]+)" y="([^"]+)" class="(fg-[lt])" text-anchor="(\w+)">(.*?)<\/text>/g)];
+  const all = s => [...s.matchAll(/<text x="([^"]+)" y="([^"]+)" class="(fg-[lt])(?: num| flat)?" text-anchor="(\w+)">(.*?)<\/text>/g)];
   const labels = all(top).filter(m => m[3] === 'fg-l').map(m => box(m[1], m[2], m[4], m[5], 16));
   return all(ticks).reduce((s, m) => {
     const [x, y, w, h] = box(m[1], m[2], m[4], m[5], 13);
@@ -421,13 +454,13 @@ function solid(src) {
 function boxplot(src) {
   const [a, ...rows] = src.split('|').map(s => s.trim()), [lo, hi, st] = a.split(/\s+/).map(Number), xl = rows.find(r => r.startsWith('xl '))?.slice(3);
   const P = [];
-  for (const r of rows) if (/^-?[\d.]+( -?[\d.]+){4}$/.test(r)) P.push([r.split(' ').map(Number), '']); else if (!r.startsWith('xl ')) P.at(-1)[1] = r;
+  for (const r of rows) if (/^-?[\d.]+( -?[\d.]+){4}$/.test(r)) P.push([r.split(' ').map(Number), '', []]); else if (r.startsWith('out ')) P.at(-1)[2] = r.slice(4).split(/\s+/).map(Number); else if (!r.startsWith('xl ')) P.at(-1)[1] = r;
   const lab = Math.max(0, ...P.map(p => wide(p[1]))) + 10, W = 400, X = v => lab + 12 + (v - lo) / (hi - lo) * (W - 24), H = P.length * 50 + 8;
   let g = '', say = [];
-  P.forEach(([[m, q, d, u, x], n], i) => {
+  P.forEach(([[m, q, d, u, x], n, far], i) => {
     const y = 26 + i * 50;
-    g += ln(X(m), y, X(q), y) + ln(X(u), y, X(x), y) + ln(X(m), y - 8, X(m), y + 8) + ln(X(x), y - 8, X(x), y + 8) + `<path class="fg-o" d="M${f1(X(q))} ${y - 15}H${f1(X(u))}V${y + 15}H${f1(X(q))}Z"/>` + ln(X(d), y - 15, X(d), y + 15, 'fg-c thin') + (n ? txt(lab - 2, y + 5, n, 'fg-l', 'end') : '');
-    say.push(`${n || 'box plot'}: least ${m}, lower quartile ${q}, median ${d}, upper quartile ${u}, greatest ${x}`);
+    g += ln(X(m), y, X(q), y) + ln(X(u), y, X(x), y) + ln(X(m), y - 8, X(m), y + 8) + ln(X(x), y - 8, X(x), y + 8) + `<path class="fg-o" d="M${f1(X(q))} ${y - 15}H${f1(X(u))}V${y + 15}H${f1(X(q))}Z"/>` + ln(X(d), y - 15, X(d), y + 15, 'fg-c thin') + far.map(v => `<circle class="fg-po" cx="${f1(X(v))}" cy="${y}" r="4"/>`).join('') + (n ? txt(lab - 2, y + 5, n, 'fg-l', 'end') : '');
+    say.push(`${n || 'box plot'}: least ${m}, lower quartile ${q}, median ${d}, upper quartile ${u}, greatest ${x}${far.length ? `, outliers ${far.join(' and ')}` : ''}`);
   });
   g += ln(lab, H, lab + W, H);
   for (let v = lo; v <= hi + 1e-9; v += st) g += ln(X(v), H - 4, X(v), H + 4) + txt(X(v), H + 19, +v.toFixed(4), 'fg-t');
@@ -437,7 +470,7 @@ function boxplot(src) {
 // Bars: "bars 8 5 3 | Red Blue Green | xl Color | yl Students". Write "hist" first for bars that touch, with one more label than bars.
 // "hl 2,3" fills those bars more strongly (counted from 1), and "vals" writes each height above its bar.
 function bars(src) {
-  const [v, n, ...rows] = src.split('|').map(s => s.trim()), hist = v.startsWith('hist'), V = v.replace('hist ', '').split(/\s+/).map(Number), N = n.split(/\s+/).map(s => s.replace(/_/g, ' '));
+  const [v, n, ...rows] = src.split('|').map(s => s.trim()), hist = v.startsWith('hist'), V = v.replace('hist ', '').split(/\s+/).map(Number), N = n.split(/\s+/).map(s => isTex(s) ? s : s.replace(/_/g, ' '));
   const get = k => rows.find(r => r.startsWith(k + ' '))?.slice(k.length + 1), hl = (get('hl') || '').split(',').map(Number), xl = get('xl'), yl = get('yl'), base = +(get('from') || 0);
   const W = 380, H = 210, max = +(get('top') || Math.max(...V)), span = max - base, st = +(get('ystep') || [.02, .05, .1, .2, .5, 1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000].find(s => span / s <= 6)), high = Math.ceil((max + 1e-9 - base) / st - 1e-6) * st + base;
   const Y = y => H - (y - base) / (high - base) * H, w = W / V.length, gap = hist ? 0 : Math.min(w * .28, 24);
@@ -483,7 +516,7 @@ function areaModel(src) {
 }
 // "T C | 16 | 11 | 15 | 8": names, left only, both, right only, neither
 function venn(src) {
-  const [names, a, b, c, d] = src.split('|').map(s => s.trim()), [A, B] = names.split(' ');
+  const [names, a, b, c, d] = src.split('|').map(s => s.trim()), [A, B] = names.split(' ').map(n => n.replace(/_/g, ' '));
   return svg(360, 210, `Venn diagram. ${A} only: ${a}. ${A} and ${B}: ${b}. ${B} only: ${c}. Neither: ${d}.`,
     `<rect class="fg-r" x="2" y="2" width="356" height="206" rx="6"/><circle class="fg-o" cx="140" cy="108" r="72"/><circle class="fg-o" cx="220" cy="108" r="72"/>
      ${txt(82, 40, A, 'fg-v')}${txt(278, 40, B, 'fg-v')}${txt(108, 114, a, 'fg-n')}${txt(180, 114, b, 'fg-n')}${txt(252, 114, c, 'fg-n')}${txt(334, 194, d, 'fg-n')}`);
@@ -491,24 +524,27 @@ function venn(src) {
 // "B 5/9 > B 4/8, G 4/8 | G 4/9 > B 5/8, G 3/8"
 function tree(src) {
   const br = s => { const i = s.trim().lastIndexOf(' '); return [s.trim().slice(0, i), s.trim().slice(i + 1)]; };
-  const T = src.split('|').map(s => { const [a, b] = s.split('>'); return [br(a), b.split(',').map(br)]; });
+  const rows = src.split('|').map(s => s.trim()), ends = rows.find(r => r.startsWith('ends '))?.slice(5).split(/\s+/);      // what each whole path is worth
+  const T = rows.filter(r => !r.startsWith('ends ')).map(s => { const [a, b] = s.split('>'); return [br(a), b.split(',').map(br)]; });
   const leaves = T.reduce((n, t) => n + t[1].length, 0), H = leaves * 46 + 14;
   let k = 0, g = '', say = [];
   const mids = T.map(t => { const s = k; k += t[1].length; return (s + k - 1) / 2; }), Y = i => 30 + i * 46;
   k = 0;
   // The probability sits above the middle of its branch.
   const arm = (x, y, X2, y2, p) => `<path class="fg-ax" d="M${x} ${y}L${X2} ${y2}"/>${txt((x + X2) / 2, (y + y2) / 2 + (y2 <= y ? -8 : 18), p, 'fg-l')}`;
+  const name = s => isTex(s) ? s : s.replace(/_/g, ' '), room = L => Math.max(18, ...L.map(s => s.length > 1 ? wide(name(s)) * 1.12 : 0));
+  const w1 = room(T.map(t => t[0][0])), w2 = room(T.flatMap(t => t[1].map(l => l[0]))), x1 = f1(154 + w1), x2 = f1(x1 + 130), right = x2 + 7 + w2;
   T.forEach(([[n, p], L], i) => {
     const y = Y(mids[i]);
-    g += arm(10, H / 2, 140, y, p) + txt(155, y + 5, n, 'fg-n');
-    L.forEach(([m, q]) => { g += arm(172, y, 302, Y(k), q) + txt(318, Y(k) + 5, m, 'fg-n'); k++; say.push(`${n} (${p}) then ${m} (${q})`); });
+    g += arm(10, H / 2, 140, y, p) + txt(146 + w1 / 2, y + 5, name(n), 'fg-n');
+    L.forEach(([m, q]) => { g += arm(x1, y, x2, Y(k), q) + txt(x2 + 7 + w2 / 2, Y(k) + 5, name(m), 'fg-n') + (ends ? txt(right + 16, Y(k) + 5, name(ends[k]), 'fg-l', 'start') : ''); k++; say.push(`${name(n)} (${p}) then ${name(m)} (${q})`); });
   });
-  return svg(345, H, `Tree diagram: ${say.join('; ')}.`, g);
+  return svg(f1(right + 18 + (ends ? Math.max(...ends.map(wide)) + 12 : 0)), H, `Tree diagram: ${say.join('; ')}.`, g);
 }
 // "mean sd | low high", where oo means no limit
 function normal(src) {
   const [a, b, ...rows] = src.split('|').map(s => s.trim()), [m, s] = a.split(' ').map(Number), W = 380;
-  const get = k => rows.find(r => r.startsWith(k + ' '))?.slice(k.length + 1), lab = get('lab')?.split(/\s+/).map(t => t.replace(/_/g, ' ')), inside = get('in'), xl = get('xl'), mean = get('mean') || String(m);
+  const get = k => rows.find(r => r.startsWith(k + ' '))?.slice(k.length + 1), lab = get('lab')?.split(/\s+/).map(t => isTex(t) ? t : t.replace(/_/g, ' ')), inside = get('in'), xl = get('xl'), mean = get('mean') || String(m);
   const [lo, hi] = b.split(' ').map(v => v === 'oo' ? Infinity : v === '-oo' ? -Infinity : +v), H = xl ? 194 : 170;
   const X = z => 190 + z * 52, Y = z => 138 - 118 * Math.exp(-z * z / 2);
   const run = (p, q) => { let d = ''; for (let i = 0; i <= 90; i++) { const z = p + (q - p) * i / 90; d += `${i ? 'L' : 'M'}${X(z).toFixed(1)} ${Y(z).toFixed(1)}`; } return d; };
@@ -528,7 +564,162 @@ function normal(src) {
   if (xl) g += txt(190, 184, xl, 'fg-x');
   return svg(W, H, `Normal curve with mean ${mean}. The area from ${lo === -Infinity ? 'the left end' : lab ? lab[0] : lo} to ${hi === Infinity ? 'the right end' : lab ? lab.at(-1) : hi} is shaded.`, g);
 }
-const KINDS = {plot, geo, solid, venn, tree, normal, bars, boxplot, map: mapping, area: areaModel};
+// The statistics diagrams. Their numbers are always set in the KaTeX fonts, as are labels between dollar signs.
+const stat = (...a) => svg(...a).replace('class="fg"', 'class="fg tex"');
+const options = rows => k => rows.find(r => r.startsWith(k + ' '))?.slice(k.length + 1);
+const steps = (lo, hi, st) => Array.from({length: Math.round((hi - lo) / st) + 1}, (_, i) => +(lo + i * st).toFixed(6));
+const niceStep = span => [.01, .02, .05, .1, .2, .5, 1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000].find(s => span / s <= 6);
+const sideways = (x, y, s) => `<text class="fg-x" text-anchor="middle" transform="translate(${f1(x)} ${f1(y)}) rotate(-90)">${rich(s)}</text>`;
+// Dotplots on one shared scale: "lo hi step | 3 4x3 5 | name | ... | xl title". "4x3" is three dots at 4.
+function dotplot(src) {
+  const [a, ...rows] = src.split('|').map(s => s.trim()), [lo, hi, st] = a.split(/\s+/).map(Number), xl = options(rows)('xl'), P = [];
+  for (const r of rows) if (/^-?[\d.]+(x\d+)?( -?[\d.]+(x\d+)?)*$/.test(r)) P.push([r.split(' ').map(v => v.split('x').map(Number)), '']); else if (!r.startsWith('xl ')) P.at(-1)[1] = r;
+  const L = Math.max(0, ...P.map(p => p[1] ? wide(p[1]) + 14 : 0)), W = 400, X = v => 14 + (v - lo) / (hi - lo) * (W - 28), r = 4.6;
+  let g = '', y = 0, say = [];
+  for (const [V, n] of P) {
+    const at = {}, h = Math.max(...V.map(([v, k = 1]) => { at[v] = (at[v] || 0) + k; return at[v]; })) * 11 + 12;
+    y += h;
+    for (const v of steps(lo, hi, st)) g += ln(X(v), y - h + 4, X(v), y, 'fg-g');
+    g += ln(0, y, W, y);
+    for (const v in at) for (let i = 0; i < at[v]; i++) g += `<circle class="fg-p" cx="${f1(X(+v))}" cy="${f1(y - 7 - i * 11)}" r="${r}"/>`;
+    if (n) g += txt(-10, y - 6, n, 'fg-l', 'end');
+    say.push(`${n || 'Dotplot'}: ${Object.keys(at).map(Number).sort((p, q) => p - q).map(v => `${v}${at[v] > 1 ? ` (${at[v]} dots)` : ''}`).join(', ')}`);
+    y += 10;
+  }
+  y -= 10;
+  for (const v of steps(lo, hi, st)) g += ln(X(v), y - 3, X(v), y + 4) + txt(X(v), y + 19, v, 'fg-t');
+  if (xl) g += txt(W / 2, y + 40, xl, 'fg-x');
+  return stat(W + L + 4, y + (xl ? 50 : 26), `Dotplot. ${say.join('. ')}.`, g, -L, 0);
+}
+const FILL = ['fg-a3', 'fg-a', 'fg-a2', 'fg-o'];
+const legend = (names, x, y) => names.map((n, i) => { const g = `<rect class="${FILL[i]}" x="${f1(x)}" y="${y - 11}" width="13" height="13"/>` + txt(x + 19, y, n, 'fg-t', 'start'); x += wide(n) * .95 + 42; return g; }).join('');
+// Segmented bars, each 100% long: "Yes No | Grade_9 60 40 | Grade_10 35 65 | xl Percent of students"
+function segbar(src) {
+  const [a, ...rows] = src.split('|').map(s => s.trim()), N = a.split(/\s+/).map(s => s.replace(/_/g, ' ')), xl = options(rows)('xl'), R = rows.filter(r => !r.startsWith('xl ')).map(r => r.split(/\s+/)), hide = rows.includes('novals');
+  const B = R.filter(r => r.length > 1), W = 360, L = Math.max(...B.map(r => wide(r[0]))) + 14, H = B.length * 44 + 4;
+  let g = legend(N, 0, 0);
+  B.forEach(([n, ...V], i) => {
+    const t = V.reduce((s, v) => s + +v, 0), y = 16 + i * 44; let x = 0;
+    g += txt(-9, y + 20, n.replace(/_/g, ' '), 'fg-l', 'end');
+    V.forEach((v, j) => { const w = v / t * W; g += `<rect class="${FILL[j]}" x="${f1(x)}" y="${y}" width="${f1(w)}" height="30"/>` + (w > 30 && !hide ? txt(x + w / 2, y + 20.5, `${v}%`, 'fg-l') : ''); x += w; });
+  });
+  for (const v of steps(0, 100, 20)) g += ln(v / 100 * W, 16 + H - 6, v / 100 * W, 16 + H) + txt(v / 100 * W, H + 32, v, 'fg-t');
+  g += ln(0, 10 + H, W, 10 + H);
+  if (xl) g += txt(W / 2, H + 53, xl, 'fg-x');
+  return stat(L + W + 14, H + (xl ? 78 : 54), `Segmented bar graph. ${B.map(([n, ...V]) => `${n}: ${V.map((v, j) => `${N[j]} ${v}%`).join(', ')}`).join('. ')}.`, g, -L, -18);
+}
+// Bars side by side: "A B C | Boys 3 4 5 | Girls 2 6 1 | yl Students"
+function gbars(src) {
+  const [a, ...rows] = src.split('|').map(s => s.trim()), N = a.split(/\s+/).map(s => s.replace(/_/g, ' ')), get = options(rows), xl = get('xl'), yl = get('yl');
+  const S = rows.filter(r => !/^(xl|yl|vals|top)\b/.test(r)).map(r => r.split(/\s+/)), max = +(get('top') || Math.max(...S.flatMap(s => s.slice(1).map(Number)))), st = niceStep(max), top = Math.ceil(max / st - 1e-9) * st, W = 380, H = 190, w = W / N.length, b = w * .74 / S.length, Y = v => H - v / top * H;
+  let g = legend(S.map(s => s[0].replace(/_/g, ' ')), 0, -18);
+  for (const v of steps(0, top, st)) g += ln(0, Y(v), W, Y(v), 'fg-g') + txt(-7, Y(v) + 4.5, v, 'fg-t', 'end');
+  S.forEach(([, ...V], j) => V.forEach((v, i) => { const x = i * w + w * .13 + j * b; g += `<rect class="${FILL[j]}" x="${f1(x)}" y="${f1(Y(v))}" width="${f1(b)}" height="${f1(H - Y(v))}"/>` + (rows.includes('vals') ? txt(x + b / 2, Y(v) - 5, v, 'fg-l') : ''); }));
+  N.forEach((n, i) => { g += txt((i + .5) * w, H + 18, n, 'fg-t'); });
+  g += ln(0, H, W, H) + ln(0, H, 0, -4);
+  if (xl) g += txt(W / 2, H + 40, xl, 'fg-x');
+  if (yl) g += sideways(-42, H / 2, yl);
+  const L = yl ? 62 : 44;
+  return stat(W + L + 10, H + (xl ? 48 : 26) + 38, `Bar graph with side-by-side bars. ${S.map(([n, ...V]) => `${n}: ${V.map((v, i) => `${N[i]} ${v}`).join(', ')}`).join('. ')}.`, g, -L, -38);
+}
+// "Bus 40 | Car 25 | Walk 35", in percents or counts. "count" writes the counts, "novals" writes only the names.
+function pie(src) {
+  const rows = src.split('|').map(s => s.trim()), P = rows.filter(r => / [\d.]+$/.test(r)).map(r => { const i = r.lastIndexOf(' '); return [r.slice(0, i), +r.slice(i + 1)]; }), t = P.reduce((s, p) => s + p[1], 0), r = 88;
+  const at = (q, k) => { const a = 2 * Math.PI * q - Math.PI / 2; return [k * Math.cos(a), k * Math.sin(a)]; };
+  let g = '', q = 0;
+  P.forEach(([n, v], i) => {
+    const s = v / t, [x1, y1] = at(q, r), [x2, y2] = at(q + s, r), [mx, my] = at(q + s / 2, r + 12), [ix, iy] = at(q + s / 2, r * .62);
+    g += `<path class="${FILL[i % 4]}" style="stroke:var(--ink)" d="M0 0L${f1(x1)} ${f1(y1)}A${r} ${r} 0 ${s > .5 ? 1 : 0} 1 ${f1(x2)} ${f1(y2)}Z"/>`;
+    g += txt(mx, my + (my > 0 ? 10 : 0), n, 'fg-l', mx > 12 ? 'start' : mx < -12 ? 'end' : 'middle');
+    if (!rows.includes('novals')) g += txt(ix, iy + 5, rows.includes('count') ? v : `${v}%`, 'fg-l');
+    q += s;
+  });
+  const w = Math.max(...P.map(p => wide(p[0]))) + r + 22;
+  return stat(2 * w, 2 * r + 60, `Pie chart: ${P.map(p => `${p[0]} ${p[1]}`).join(', ')}.`, g, -w, -r - 30);
+}
+// The plan of an experiment: "60 volunteers | 30 | New app | 30 | Usual notes | Compare test scores", with more groups as more pairs.
+function flow(src) {
+  const B = src.split('|').map(s => s.trim()), G = B.slice(1, -1).reduce((o, s, i) => (i % 2 ? o.at(-1).push(s) : o.push([s]), o), []), W = 420, n = G.length, bw = Math.min(180, (W - 6 - 18 * (n - 1)) / n), cx = i => W / 2 + (i - (n - 1) / 2) * (n === 2 ? 214 : bw + 18);
+  const box = (x, y, w, L) => `<rect class="fg-o" x="${f1(x - w / 2)}" y="${y}" width="${f1(w)}" height="${L.length * 19 + 15}" rx="6"/>` + L.map((s, i) => txt(x, y + 22 + i * 19, s, 'fg-l')).join('');
+  const arrow = (x1, y1, x2, y2) => ln(x1, y1, x2, y2) + head(x2, y2, x2 - x1, y2 - y1);
+  let g = box(W / 2, 2, wide(B[0]) + 44, [B[0]]) + txt(W / 2, 74, 'Random assignment', 'fg-x') + ln(W / 2, 37, W / 2, 56) + ln(W / 2, 82, W / 2, 92);
+  G.forEach(([k, t], i) => { const x = cx(i); g += arrow(W / 2, 92, x, 114) + box(x, 116, Math.min(bw, 130), [`Group ${i + 1}: ${k}`]) + arrow(x, 151, x, 172) + box(x, 174, bw, t.split(';').map(s => s.trim())); });
+  const low = 174 + Math.max(...G.map(([, t]) => t.split(';').length)) * 19 + 15, last = B.at(-1);
+  G.forEach(([, t], i) => { g += arrow(cx(i), 174 + t.split(';').length * 19 + 15, W / 2 + (i - (n - 1) / 2) * 50, low + 26); });
+  return stat(W, low + 66, `Plan of an experiment: ${B[0]} are randomly assigned. ${G.map(([k, t], i) => `Group ${i + 1}, ${k}: ${t}`).join('. ')}. Then: ${last}.`, g + box(W / 2, low + 28, Math.max(150, wide(last) + 36), [last]));
+}
+// Binomial probabilities as bars: "8 0.4 | hl 5 8 | br $P(X \ge 5) = 0.174$ | xl title". "from 2 | to 14" cuts the tails, "normal" draws the normal curve over it.
+function binom(src) {
+  const [a, ...rows] = src.split('|').map(s => s.trim()), [n, p] = a.split(/\s+/).map(Number), get = options(rows), lo = +(get('from') || 0), hi = +(get('to') || n), [h1, h2] = (get('hl') || '-1 -1').split(' ').map(Number), xl = get('xl') || '$x$', br = get('br');
+  const P = []; for (let k = 0, q = (1 - p) ** n; k <= n; k++) { P.push(q); q *= (n - k) / (k + 1) * p / (1 - p); }
+  const V = P.slice(lo, hi + 1), W = 380, H = 180, max = Math.max(...V), st = niceStep(max), top = Math.ceil(max / st) * st, w = W / V.length, Y = v => H - v / top * H, sk = Math.ceil(V.length / 13);
+  let g = '';
+  for (const v of steps(0, top, st)) g += ln(0, Y(v), W, Y(v), 'fg-g') + txt(-7, Y(v) + 4.5, v, 'fg-t', 'end');
+  V.forEach((v, i) => { const k = lo + i, on = k >= h1 && k <= h2; g += `<rect class="${on ? 'fg-a3' : 'fg-a'}" x="${f1(i * w + w * .08)}" y="${f1(Y(v))}" width="${f1(w * .84)}" height="${f1(H - Y(v))}"/>` + (k % sk ? '' : txt((i + .5) * w, H + 18, k, 'fg-t')); });
+  g += ln(0, H, W, H) + ln(0, H, 0, -4);
+  if (rows.includes('normal')) { const m = n * p, s = Math.sqrt(m * (1 - p)); let d = ''; for (let i = 0; i <= 120; i++) { const x = lo - .5 + V.length * i / 120; d += `${i ? 'L' : 'M'}${f1(i / 120 * W)} ${f1(Y(Math.exp(-((x - m) ** 2) / 2 / s / s) / s / Math.sqrt(2 * Math.PI)))}`; } g += `<path class="fg-c" d="${d}"/>`; }
+  let up = 14;
+  if (br) {
+    const x1 = Math.max(0, h1 - lo) * w + 2, x2 = (Math.min(h2, hi) - lo + 1) * w - 2, y = Y(Math.max(...V.slice(Math.max(0, h1 - lo), h2 - lo + 1))) - 9, c = Math.min(W - wide(br) / 2 - 2, Math.max(wide(br) / 2 + 2, (x1 + x2) / 2));
+    g += `<path class="fg-d" d="M${f1(x1)} ${f1(y + 5)}V${f1(y)}H${f1(x2)}V${f1(y + 5)}"/>` + txt(c, y - 8, br, 'fg-l'); up = Math.max(up, 28 - y);
+  }
+  g += txt(W / 2, H + 40, xl, 'fg-x') + sideways(-46, H / 2, get('yl') || 'Probability');
+  return stat(W + 72, H + 48 + up, `Bar graph of the binomial probabilities for n = ${n} and p = ${p}${h1 >= 0 ? `, with ${h1} to ${h2} highlighted` : ''}.`, g, -62, -up);
+}
+// Density curves on one axis: "lo hi step | n mean sd name | u a b name | skew r | skew l | poly x,y x,y | under a b label | mark x label | br a b level text | z mean sd | xl title".
+// Shading belongs to the first curve. "noticks" hides the numbers, "br" draws a measuring line above the curve, "z" adds a row of z-scores.
+function density(src) {
+  const [a, ...rows] = src.split('|').map(s => s.trim()), [lo, hi, st] = a.split(/\s+/).map(Number), get = options(rows), xl = get('xl'), W = 400, H = 150, X = v => (v - lo) / (hi - lo) * W, F = [];
+  const all = k => rows.filter(r => r.startsWith(k + ' ')).map(r => r.slice(k.length + 1).split(/\s+/));
+  for (const r of rows) {
+    const [k, ...w] = r.split(/\s+/);
+    if (k === 'n') { const [m, s] = w.map(Number); F.push({f: x => Math.exp(-((x - m) ** 2) / 2 / s / s) / s, n: w.slice(2).join(' '), at: m}); }
+    if (k === 'u') { const [p, q] = w.map(Number); F.push({p: [[p, 0], [p, 1 / (q - p)], [q, 1 / (q - p)], [q, 0]], n: w.slice(2).join(' '), at: q}); }
+    if (k === 'poly') F.push({p: w.map(t => t.split(',').map(Number)), n: '', at: 0});
+    if (k === 'skew') { const s = (hi - lo) / 9, f = t => t > 0 ? t ** 1.6 * Math.exp(-t * 1.05) : 0; F.push({f: w[0] === 'r' ? x => f((x - lo) / s) : x => f((hi - x) / s), n: '', at: 0}); }
+  }
+  for (const c of F) if (c.p) c.f = x => { for (let i = 1; i < c.p.length; i++) { const [p, u] = c.p[i - 1], [q, v] = c.p[i]; if (q > p && x >= p - 1e-9 && x <= q + 1e-9) return u + (v - u) * (x - p) / (q - p); } return 0; };
+  const max = Math.max(...F.flatMap(c => steps(0, 300, 1).map(i => c.f(lo + (hi - lo) * i / 300)))), B = all('br'), up = B.length ? Math.max(...B.map(b => +b[2])) * 24 + 12 : F.some(c => c.n) ? 20 : 8, Y = v => H - v / max * (H - 8);
+  const line = (c, p, q) => c.p && p === lo && q === hi ? c.p.map(([x, y]) => `${f1(X(x))} ${f1(Y(y))}`).join('L') : steps(0, 140, 1).map(i => { const x = p + (q - p) * i / 140; return `${f1(X(x))} ${f1(Y(c.f(x)))}`; }).join('L');
+  let g = '', say = [];
+  for (const [p, q, ...t] of all('under')) {
+    const u = p === '-oo' ? lo : +p, v = q === 'oo' ? hi : +q, s = t.join(' ');
+    g += `<path class="fg-h" d="M${f1(X(u))} ${H}L${line(F[0], u, v)}L${f1(X(v))} ${H}Z"/>`; say.push(`shaded from ${u} to ${v}`);
+    if (s) { const m = (u + v) / 2; g += H - Y(F[0].f(m)) < 34 ? txt(X(m) + (m > (lo + hi) / 2 ? 14 : -14), Y(F[0].f(m)) - 14, s, 'fg-l') : txt(X(m), Math.max(Y(F[0].f(m)) + 24, Math.min(H - 12, (H + Y(F[0].f(m))) / 2 + 8)), s, 'fg-l'); }
+  }
+  F.forEach((c, i) => { g += `<path class="fg-c${i ? ' two' : ''}" d="M${line(c, lo, hi)}"/>` + (c.n ? txt(X(c.at), Y(c.f(c.at)) - 7, c.n, 'fg-l') : ''); });
+  for (const [x, ...t] of all('mark')) g += ln(X(+x), Y(F[0].f(+x)), X(+x), H, 'fg-s') + txt(X(+x), H + 19, t.join(' '), 'fg-l');
+  for (const [p, q, k, ...t] of B) { const y = -k * 24 + 12, m = X((+p + +q) / 2), w = wide(t.join(' ')) / 2 + 5; g += ln(X(+p), y - 5, X(+p), H, 'fg-g') + ln(X(+q), y - 5, X(+q), H, 'fg-g') + dimension(X(+p), y, m - w, y).replace(/<path class="fg-ah"[^>]*>$/, '') + dimension(m + w, y, X(+q), y).replace(/<path class="fg-ah"[^>]*>/, '') + txt(m, y + 5, t.join(' '), 'fg-l'); }
+  let y = H;
+  if (st) for (const v of steps(lo, hi, st)) g += ln(X(v), H - 3, X(v), H + 4) + (rows.includes('noticks') ? '' : txt(X(v), H + 19, v, 'fg-t'));
+  g += ln(0, H, W, H); y += rows.includes('noticks') && !all('mark').length ? 6 : 24;
+  if (xl) { g += txt(W / 2, y + 16, xl, 'fg-x'); y += 24; }
+  if (get('z')) { const [m, s] = get('z').split(' ').map(Number); y += 8; g += ln(0, y, W, y); for (let k = -4; k <= 4; k++) if (m + k * s >= lo - 1e-9 && m + k * s <= hi + 1e-9) g += ln(X(m + k * s), y - 3, X(m + k * s), y + 4) + txt(X(m + k * s), y + 19, k, 'fg-t'); g += txt(W / 2, y + 38, '$z$-score', 'fg-x'); y += 44; }
+  return stat(W + 32, y + up + 4, `Density curve${F.length > 1 ? 's' : ''} from ${lo} to ${hi}${say.length ? `, ${say.join(', ')}` : ''}${B.length ? `. ${B.map(([p, q, , ...t]) => `From ${p} to ${q}: ${t.join(' ')}`).join('. ')}` : ''}.`, g, -16, -up);
+}
+// A scatterplot or residual plot: "xlo xhi xstep ylo yhi ystep | dots x,y x,y | open x,y | line slope,intercept | dash m,b | exp a,b | res x,y m,b text | tag x,y dir text | zero | xl | yl".
+function scatter(src) {
+  const [a, ...rows] = src.split('|').map(s => s.trim()), [x0, x1, xs, y0, y1, ys] = a.split(/\s+/).map(Number), get = options(rows), xl = get('xl'), yl = get('yl'), W = 380, H = 230, X = x => (x - x0) / (x1 - x0) * W, Y = y => H - (y - y0) / (y1 - y0) * H;
+  const all = k => rows.filter(r => r.startsWith(k + ' ')).map(r => r.slice(k.length + 1).split(/\s+/)), id = 'sc' + ++uid;
+  let g = `<defs><clipPath id="${id}"><rect width="${W}" height="${H}"/></clipPath></defs>`, say = [];
+  for (const v of steps(x0, x1, xs)) g += ln(X(v), 0, X(v), H, 'fg-g') + (rows.includes('noxt') ? '' : txt(X(v), H + 18, v, 'fg-t'));
+  for (const v of steps(y0, y1, ys)) g += ln(0, Y(v), W, Y(v), 'fg-g') + (rows.includes('noyt') ? '' : txt(-7, Y(v) + 4.5, v, 'fg-t', 'end'));
+  g += ln(0, H, W, H) + ln(0, H, 0, 0);
+  if (rows.includes('zero')) g += ln(0, Y(0), W, Y(0));
+  let c = '';
+  for (const [k, cls] of [['line', 'fg-c thin'], ['dash', 'fg-c thin dash']]) for (const [t] of all(k)) { const [m, b] = t.split(',').map(Number); c += ln(0, Y(m * x0 + b), W, Y(m * x1 + b), cls); }
+  for (const [t] of all('exp')) { const [p, b] = t.split(',').map(Number); c += `<path class="fg-c thin" d="M${steps(0, 100, 1).map(i => { const x = x0 + (x1 - x0) * i / 100; return `${f1(X(x))} ${f1(Y(p * b ** x))}`; }).join('L')}"/>`; }
+  g += `<g clip-path="url(#${id})">${c}</g>`;
+  for (const [p, l, ...t] of all('res')) { const [x, y] = p.split(',').map(Number), [m, b] = l.split(',').map(Number), q = m * x + b; g += ln(X(x), Y(y), X(x), Y(q), 'fg-s') + txt(X(x) + 8, (Y(y) + Y(q)) / 2 + 5, t.join(' '), 'fg-l', 'start'); }
+  for (const [k, cls] of [['dots', 'fg-p'], ['open', 'fg-po']]) for (const L of all(k)) for (const t of L) { const [x, y] = t.split(',').map(Number); g += `<circle class="${cls}" cx="${f1(X(x))}" cy="${f1(Y(y))}" r="4.4"/>`; say.push(t.replace(',', ', ')); }
+  for (const [p, d, ...t] of all('tag')) { const [x, y] = p.split(',').map(Number); g += beside(X(x), Y(y), t.join(' '), d); }
+  if (xl) g += txt(W / 2, H + 40, xl, 'fg-x');
+  const far = rows.includes('noyt') ? 14 : Math.max(...steps(y0, y1, ys).map(v => String(v).length)) * 7 + 22;
+  if (yl) g += sideways(-far, H / 2, yl);
+  const L = (yl ? far + 18 : far);
+  return stat(W + L + 14, H + (xl ? 48 : 26) + 10, `${rows.includes('zero') ? 'Residual plot' : 'Scatterplot'}${yl ? ` of ${yl}` : ''}${xl ? ` against ${xl}` : ''}, with points ${say.map(s => `(${s})`).join(', ')}.`, g, -L, -10);
+}
+const KINDS = {plot, geo, solid, venn, tree, normal, bars, boxplot, map: mapping, area: areaModel, dotplot, segbar, gbars, pie, flow, binom, density, scatter};
 window.FIGURES = Object.keys(KINDS).join('|');
 window.figure = (kind, src) => KINDS[kind](src);
 

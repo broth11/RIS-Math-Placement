@@ -109,6 +109,23 @@ Directions are `n ne e se s sw w nw`.
 | `[[map 1 2 3 \| 4 5 \| 1>4 2>5 3>5 \| Input ; Output]]` | A mapping diagram |
 | `[[area x 4 \| x 4 \| x² 4x ; 4x 16]]` | An area model for multiplying or factoring |
 
+**Statistics**
+
+| Line | Draws |
+|---|---|
+| `[[dotplot 0 10 1 \| 2x3 3 5 \| Class A \| 4 5x2 \| Class B \| xl Books]]` | Dotplots on one shared scale. `2x3` is three dots at 2. |
+| `[[boxplot 0 60 10 \| 5 12 20 28 40 \| Bus \| out 55 \| ... ]]` | `out` after a box plot adds its outliers. The fifth value is then the largest value that is not an outlier. |
+| `[[segbar Yes No \| Grade_9 60 40 \| Grade_10 35 65 \| xl Percent]]` | Segmented bars, 100% each. `novals` leaves out the percents. |
+| `[[gbars Bus Car \| Grade_9 30 70 \| Grade_10 45 55 \| yl Percent \| vals]]` | Bars side by side |
+| `[[pie Bus 40 \| Car 25 \| Walk 35]]` | A pie chart. `count` or `novals` changes the labels. |
+| `[[flow 60 volunteers \| 30 \| New app \| 30 \| Usual notes \| Compare scores]]` | The plan of an experiment, with 2 or 3 groups |
+| `[[binom 8 0.4 \| hl 5 8 \| br $P(X \ge 5) = 0.174$]]` | Binomial probabilities, worked out by the tool. `from 4`, `to 26` cut the tails, `normal` adds the normal curve. |
+| `[[density 20 80 10 \| n 50 10 \| under 40 60 68% \| br 30 70 2 95% \| z 50 10 \| xl Mass (g)]]` | Density curves: `n mean sd name`, `u a b name` (uniform), `skew r`, `skew l`, `poly x,y x,y`. `under` shades the first curve, `br a b level text` draws a measuring line above, `mark x text` a dashed line, `z mean sd` a row of $z$-scores, `noticks` hides the numbers. |
+| `[[scatter 0 10 2 0 50 10 \| dots 1,8 2,14 \| line 4.4,4.2 \| xl $x$ \| yl $y$]]` | A scatterplot. Also `open`, `dash m,b`, `exp a,b`, `res x,y m,b text` (a residual), `tag x,y dir text`, and `zero` for a residual plot |
+| `[[tree Rain 0.3 > Late 0.4, On_time 0.6 \| ... \| ends 0.12 0.18 ...]]` | `ends` writes a value after each path. Write `_` for a space. |
+
+**LaTeX in labels.** Put maths in a label between dollar signs: `mean $\mu$`, `lab $x_1$`, `br $P(X \ge 5) = 0.174$`, `yl $\hat{y}$`. It is set in the same fonts as the maths in the text. It knows letters, numbers, signs, `\mu \sigma \theta \ge \le \ne \approx \times \cdot \mid \pm`, `\bar{x}`, `\hat{y}`, `\text{ }`, and one level of `_` and `^`. In `lab`, which splits at spaces, write it with no spaces. Write `\mid`, not a bar.
+
 To see a real example of any of these, search `content/` for its name, such as `[[boxplot`.
 
 ## Before you publish

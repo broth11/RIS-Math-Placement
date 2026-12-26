@@ -29,7 +29,7 @@ DRAW = r"""F => {
     const s = c.querySelector('svg'), id = c.dataset.id;
     if (!s) continue;
     if (/NaN|undefined/.test(s.outerHTML)) bad.push([id, 'has a value that is not a number']);
-    const S = s.getBoundingClientRect(), T = [...s.querySelectorAll('text')].map(e => [e, e.getBoundingClientRect()]), P = [];
+    const S = s.getBoundingClientRect(), T = [...s.querySelectorAll('text:not(.halo)')].map(e => [e, e.getBoundingClientRect()]), P = [];
     T.forEach(([e, r], i) => {
       if (r.left < S.left - 1 || r.right > S.right + 1 || r.top < S.top - 2 || r.bottom > S.bottom + 3) bad.push([id, `"${e.textContent}" is cut off`]);
       for (const [f, q] of T.slice(i + 1))
@@ -57,7 +57,7 @@ def figures(unit):
 def main():
     todo, out = list(figures(sys.argv[1] if len(sys.argv) > 1 else "")), Path(sys.argv[2]) if len(sys.argv) > 2 else None
     if out: out.mkdir(parents=True, exist_ok=True)
-    css, js = ((ROOT / "docs" / p).read_text(encoding="utf-8") for p in ("css/site.css", "js/figures.js"))
+    css, js = ("\n".join((ROOT / "docs" / q).read_text(encoding="utf-8") for q in p.split()) for p in ("vendor/katex.css css/site.css", "js/figures.js"))
     bad = []
     with sync_playwright() as p:
         page = p.chromium.launch(executable_path=os.environ.get("CHROMIUM")).new_page(viewport={"width": 1820, "height": 900})

@@ -37,14 +37,14 @@ const COURSES = {
     later: ['Exponential and Logarithmic Functions', 'Non-Right Triangle Trigonometry', 'Circular Functions', 'Sets, Venn Diagrams and Probability']},
   'ib-maa-sl': {name: 'IB MAA SL', based: 'Math 10 Regular', units: ['t1', 't2', 't3', 't4'], first: 5,
     later: ['Exponential and Logarithmic Functions', 'Non-Right Triangle Trigonometry', 'Circular Functions', 'Sets, Venn Diagrams and Probability']},
-  'ap-statistics': {name: 'AP Statistics', units: [], first: 1, later: []},
+  'ap-statistics': {name: 'AP Statistics', based: 'Statistics & Data Science', units: ['s3'], first: 7, later: []},
   'ap-calculus': {name: 'AP Calculus AB or BC', based: 'AP Precalculus', units: ['p1', 'p2', 'p3', 'p4'], first: 5, later: []},
 };
 // Unit 0 is one set of pages; each course sees the ones it needs. Pages 3, 19 and 20 are the three versions of final-answer accuracy.
 const without = (...out) => [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18].filter(n => !out.includes(n));
 const AP = without(2, 3, 12).concat(19);
 const UNIT0 = {'math-10-accelerated': without(), 'ib-mai-sl': without(8), 'ib-mai-hl': without(), 'ib-maa-sl': without(), 'ib-maa-hl': without(),
-  'ap-precalculus': AP, 'ap-calculus': AP, 'ap-statistics': [1, 4, 5, 6, 7, 13, 14, 20]};
+  'ap-precalculus': AP, 'ap-calculus': AP, 'ap-statistics': [1, 2, 4, 5, 6, 7, 13, 14, 20]};
 Object.keys(UNIT0).forEach(c => COURSES[c].units.unshift('z0'));
 const CLASSES = ['math-7', 'math-8-regular', 'math-8-accelerated', 'math-9-regular', 'math-9-accelerated', 'math-10-regular', 'math-10-accelerated', 'ap-precalculus',
   'ap-calculus', 'ap-statistics', 'ib-mai-sl', 'ib-mai-hl', 'ib-maa-sl', 'ib-maa-hl'];

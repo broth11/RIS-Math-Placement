@@ -1,0 +1,1062 @@
+@@page 1 | Percentiles and z-scores | 3.1 | | Position | C
+Describe where a value stands in its distribution with a percentile and with a $z$-score.
+@@mcq Key idea
+Nam's journey to school is at the 80th percentile of journey times in the class. What does this mean?
+* About $80\%$ of the class have a journey as long as Nam's or shorter. :: A percentile counts the values at or below.
+- Nam's journey takes $80$ minutes. :: A percentile is a position, not a time. ::: Read the percentile in the units of the data.
+- About $80\%$ of the class have a longer journey. :: Check which side a percentile counts. ::: Counted the values above instead of those at or below.
+- Nam's journey is $80\%$ of the longest one. :: Nothing is compared with the longest journey. ::: Took the percentile as a fraction of the largest value.
+~plan A percentile compares one person with the group, so ask what is being counted and on which side.
+>> [[density 0 10 0 | skew r | under 0 5.1 80% | mark 5.1 Nam | noticks | xl Journey time]] || The shaded area holds the journeys at or below Nam's.
+>> $80\%$ of the values are at or below Nam's || Put the meaning of the percentile into the context.
+~rule Percentile
+~check The other $20\%$ of the class travel for longer, which fits a journey on the long side.
+@@mcq Common mistake
+%% sketch
+Scores on a quiz have mean $62$ and standard deviation $8$. Mint's $z$-score is $-0.5$. What is Mint's score?
+* $58$ :: Half a standard deviation is $4$ points.
+- $66$ :: Look at the sign of the $z$-score. ::: Moved up from the mean although $z$ is negative.
+- $61.5$ :: A $z$-score is not measured in points. ::: Added $-0.5$ points instead of $-0.5$ standard deviations.
+- $54$ :: That is a full standard deviation below. ::: Went down $1$ standard deviation, not half of one.
+~plan The $z$-score says how many standard deviations to move from the mean, and its sign gives the direction.
+>> [[density 38 86 8 | n 62 8 | mark 58 $z=-0.5$ | z 62 8 | noticks]] || Mint is halfway between the mean and one standard deviation below it.
+>> $x = 62 + (-0.5)(8) = 58$ || Move half of a standard deviation down from the mean.
+~rule Value from a z-score | $\mu = 62$, $z = -0.5$, $\sigma = 8$
+~check Going back, $\dfrac{58 - 62}{8} = -0.5$.
+?? 62-0.5*8==58
+@@mcq First step
+Ploy scored $74$ in Biology and $68$ in History. You want to know in which subject Ploy did better compared with the class. What do you find first?
+* The $z$-score of each result in its own class :: This puts both results on the same scale.
+- The difference $74 - 68$ :: The two classes may have different averages. ::: Compared raw scores from two different distributions.
+- The mean of $74$ and $68$ :: This does not compare them with anyone. ::: Averaged the results instead of placing each in its class.
+- The percent of marks lost in each subject :: This still ignores how the class did. ::: Used the total marks, which say nothing about the other students.
+~plan "Compared with the class" asks for a position in a group, not for a number of points.
+>> $z = \dfrac{x - \mu}{\sigma}$ for each subject || Use each class's own mean and standard deviation.
+~rule Standard score
+>> The larger $z$-score is the better result compared with the class || Compare the two positions.
+~check If Biology had mean $80$ and History had mean $60$, the lower mark of $68$ would be the better result.
+@@mcq Conclusion
+A teacher changes the heights of all $32$ students in a class to $z$-scores. What are the mean and the standard deviation of the $32$ $z$-scores?
+* Mean $0$ and standard deviation $1$ :: This is true for any set of data.
+- Mean $1$ and standard deviation $0$ :: A standard deviation of $0$ would make all heights equal. ::: Swapped the two values.
+- They depend on the heights :: The change to $z$-scores removes the original center and spread. ::: Did not see that subtracting and dividing cancel the original values.
+- Mean $32$ and standard deviation $1$ :: The number of students is not a center. ::: Used the number of values as the mean.
+~plan Follow what happens to the center and to the spread in the $z$-score formula.
+>> $\dfrac{\mu - \mu}{\sigma} = 0$ || Put the mean height into the formula.
+~rule Standard score | $x = \mu$
+>> The spread is divided by itself, so it becomes $1$ || Every distance from the mean is divided by $\sigma$.
+~rule Mean and SD of z-scores
+~check For the data $1, 3$ the mean is $2$ and $\sigma = 1$, so the $z$-scores are $-1$ and $1$, centered at $0$.
+@@mcq Exam style
+The dotplot shows how many hours of sport $20$ students did last week. What is the percentile of the student who did $6$ hours?
+
+[[dotplot 0 10 1 | 1x2 2x3 3x5 4x4 5x2 6 7x2 9 | xl Sport last week (hours)]]
+* 85th :: $17$ of the $20$ students did $6$ hours or less.
+- 80th :: Count the student at $6$ hours too. ::: Left out the value itself and counted only those below.
+- 60th :: A percentile is not the value divided by the largest scale number. ::: Used $6$ out of $10$ hours.
+- 15th :: These are the students above $6$ hours. ::: Counted the wrong side.
+~plan Count the dots at or to the left of $6$, then write the count as a percent of all the dots.
+>> $2 + 3 + 5 + 4 + 2 + 1 = 17$ || Add the dots from $1$ hour up to $6$ hours.
+>> $\dfrac{17}{20} = 85\%$ || Divide by the number of students.
+~rule Percentile
+~check Three dots are above $6$ hours, and $3$ out of $20$ is $15\%$, which leaves $85\%$.
+?? 2+3+5+4+2+1==17 and Rational(17,20)==Rational(85,100) and 2+3+5+4+2+1+2+1==20
+@@frq Basic | Delivery times
+The delivery times of a noodle shop have mean $34$ minutes and standard deviation $6$ minutes.
+(a) [2] Find the $z$-score of a delivery that took $43$ minutes.
+~plan Find how far $43$ is from the mean, then count that distance in standard deviations.
+>> $z = \dfrac{43 - 34}{6}$ || Put the time, the mean and the standard deviation into the formula. || M1
+~rule Standard score | $x = 43$, $\mu = 34$, $\sigma = 6$
+>> $= 1.5$ || Divide the $9$ minutes by $6$. || A1
+~check One standard deviation up is $40$ minutes and two is $46$, so $43$ is halfway between.
+= $1.5$
+?? Rational(43-34,6)==Rational(3,2)
+(b) [1] Say what this $z$-score means in this context.
+~plan A full answer names the distance, its unit, its direction and what it is measured from.
+>> The delivery took $1.5$ standard deviations longer than the mean delivery time || Write the number, the unit, the side and the context. || A1
+~rule Standard score
+~check The sign is positive, which matches a time longer than $34$ minutes.
+= It took $1.5$ standard deviations longer than the mean time
+?? True
+(c) [2] Another delivery has a $z$-score of $-2$. How long did it take?
+~plan This time the position is known, so start at the mean and move two steps down.
+>> [[density 16 52 6 | n 34 6 | mark 22 | z 34 6 | xl Delivery time (minutes)]] || Two steps of $6$ minutes to the left of the mean.
+>> $x = 34 + (-2)(6)$ || Move $2$ standard deviations below the mean. || M1
+~rule Value from a z-score | $\mu = 34$, $z = -2$, $\sigma = 6$
+>> $= 22$ minutes || Subtract $12$ from $34$. || A1
+~check Its $z$-score is $\dfrac{22 - 34}{6} = -2$.
+= $22$ minutes
+?? 34-2*6==22
+@@frq On-level | Books in a year
+The dotplot shows how many books each of $25$ students read last year.
+
+[[dotplot 0 14 1 | 1x2 2x3 3x4 4x5 5x4 6x3 7x2 9 13 | xl Books read]]
+(a) [2] Find the percentile of a student who read $5$ books.
+~plan The word "percentile" means at or below, so include all the dots at $5$.
+>> $2 + 3 + 4 + 5 + 4 = 18$ || Count the students who read $5$ books or fewer. || M1
+>> $\dfrac{18}{25} = 0.72$, the 72nd percentile || Write the count as a percent of all $25$ students. || A1
+~rule Percentile
+~check Seven students read more than $5$ books, and $7$ out of $25$ is $28\%$.
+= 72nd percentile
+?? 2+3+4+5+4==18 and Rational(18,25)==Rational(72,100) and 18+3+2+1+1==25
+(b) [2] Lek is at the 92nd percentile. How many books did Lek read?
+~plan Turn the percent back into a number of students, then count along the dots.
+>> $0.92 \times 25 = 23$ || Find how many students are at or below Lek. || M1
+~rule Percentile
+>> $7$ books || The 23rd dot from the left is at $7$. || A1
+~check Only two students are above Lek, at $9$ and $13$ books.
+= $7$ books
+?? 0.92*25==23 and 18+3+2==23
+(c) [2] The mean is $4.56$ books and the standard deviation is $2.63$ books. Is the student who read $13$ books more than $3$ standard deviations above the mean? Show your working.
+~plan Standardize $13$ and compare the result with $3$.
+>> $z = \dfrac{13 - 4.56}{2.63} = 3.21 \; (3.20912\ldots)$ || Count the distance in standard deviations. || M1
+~rule Standard score | $x = 13$, $\mu = 4.56$, $\sigma = 2.63$
+>> Yes, because $3.21 > 3$ || Compare the $z$-score with $3$. || R1
+~check The mark for $3$ standard deviations is $4.56 + 3(2.63) = 12.45$ books, and $13$ is past it.
+= Yes, $z = 3.21$
+?? near((13-4.56)/2.63,3.21) and near(sum([1*2,2*3,3*4,4*5,5*4,6*3,7*2,9,13])/25,4.56)
+@@frq On-level | Swim or run
+Fah competes in a $100$ m swim and a $5$ km run. In both, a lower time is better.
+
+| Event ¦ Fah's time ¦ Mean of all athletes ¦ Standard deviation
+| Swim (seconds) ¦ $71$ ¦ $80$ ¦ $6$
+| Run (minutes) ¦ $22.8$ ¦ $25.2$ ¦ $2$
+(a) [3] Find the $z$-score of each of Fah's times.
+~plan The events use different units, so work out each position inside its own event.
+>> $z = \dfrac{71 - 80}{6}$ || Standardize the swim time with the swim mean and standard deviation. || M1
+~rule Standard score | $x = 71$, $\mu = 80$, $\sigma = 6$
+>> $= -1.5$ || Divide $-9$ by $6$. || A1
+>> Run: $z = \dfrac{22.8 - 25.2}{2} = -1.2$ || Repeat with the numbers for the run. || A1
+~rule Standard score | $x = 22.8$, $\mu = 25.2$, $\sigma = 2$
+~check Both results are negative, which fits two times that beat the mean.
+= Swim $-1.5$, run $-1.2$
+?? Rational(71-80,6)==Rational(-3,2) and abs((22.8-25.2)/2+1.2)<1e-9
+(b) [2] In which event did Fah do better compared with the other athletes? Explain.
+~plan Low times are good here, so decide which end of the scale is the better one before you compare.
+>> [[density -4 4 1 | n 0 1 | mark -1.5 $-1.5$ | mark -1.2 | noticks | z 0 1]] || Both times on one scale of $z$-scores. The swim is further to the left.
+>> $-1.5 < -1.2$ || Compare the two positions. || M1
+>> The swim: it is further below the mean, and a lower time is better || Say why the smaller $z$-score is the better one. || R1
+~rule Standard score
+~check In the run Fah would need $25.2 - 1.5(2) = 22.2$ minutes to do as well as in the swim.
+= The swim
+?? abs(25.2-1.5*2-22.2)<1e-9
+@@frq Advanced | Two results, one class
+In a class, a test score of $82$ has $z$-score $1.5$ and a test score of $61$ has $z$-score $-2$.
+(a) [4] Find the standard deviation and the mean of the scores.
+~plan The gap between the two scores can be counted in points and in standard deviations. Matching them gives $\sigma$ first.
+>> [[density 55 91 6 | n 73 6 | mark 61 $z=-2$ | mark 82 $z=1.5$ | noticks | xl Test score]] || From $z = -2$ to $z = 1.5$ is a distance of $3.5$ standard deviations.
+>> $82 - 61 = 3.5\sigma$ || Write the gap in points and in standard deviations. || M1
+~rule Value from a z-score | the gap between two values is the difference of their $z$-scores times $\sigma$
+>> $\sigma = \dfrac{21}{3.5} = 6$ || Divide both sides by $3.5$. || A1
+>> $82 = \mu + 1.5(6)$ || Use either score to find the mean. || M1
+~rule Value from a z-score | $x = 82$, $z = 1.5$, $\sigma = 6$
+>> $\mu = 73$ || Subtract $9$ from both sides. || A1
+~check The other score agrees: $73 - 2(6) = 61$.
+= $\sigma = 6$, $\mu = 73$
+?? 73+1.5*6==82 and 73-2*6==61
+(b) [2] Another class takes the same test, with mean $70$ and standard deviation $10$. A student there scores $82$. Which class gives a score of $82$ the higher position? Explain.
+~plan The score is the same, so only the center and the spread of each class matter.
+>> $z = \dfrac{82 - 70}{10} = 1.2$ || Find the position of $82$ in the second class. || M1
+~rule Standard score | $x = 82$, $\mu = 70$, $\sigma = 10$
+>> The first class, since $1.5 > 1.2$ || Compare the $z$-scores. || R1
+~check The second mean is lower, yet its wider spread makes $12$ points count for less.
+= The first class
+?? (82-70)/10==1.2
+(c) [2] A student says, "A $z$-score of $1.5$ means the student is at the 85th percentile, whatever the data." Explain why this is wrong.
+~plan Ask what each measure is built from: one uses distance, the other uses counting.
+>> A $z$-score measures distance from the mean in standard deviations || State what the $z$-score gives. || R1
+~rule Standard score
+>> The percentile depends on how many values lie below, which changes with the shape of the distribution || State what the percentile needs. || R1
+~rule Percentile
+~check In the data $0, 0, 0, 0, 10$ the value $10$ has $z = 2$ but nothing is above it, so shape decides the percentile.
+= The percent at or below depends on the shape of the distribution
+?? near((10-2)/sqrt(Rational(4*4+64,5)),2)
+
+@@page 2 | Adding to or multiplying every value | 3.2 | 1 | Position | C
+Predict what happens to the center, the spread and the shape when every value is changed in the same way.
+@@mcq Key idea
+A shop raises the price of every item by $20$ baht. Which statistics of the prices change?
+* The mean and the median, but not the range or the standard deviation :: All prices slide up together.
+- All of them :: Think about the gaps between the prices. ::: Assumed that any change in the values changes the spread.
+- The range and the standard deviation, but not the mean or the median :: The prices are higher now. ::: Swapped the effect on center and on spread.
+- None of them, because every price changes equally :: A typical price is now higher. ::: Saw that the gaps stay the same and applied it to the center too.
+~plan Picture the dotplot of prices sliding to the right without changing its shape.
+>> [[dotplot 40 140 10 | 50 60x3 70x2 90 | Before | 70 80x3 90x2 110 | After | xl Price (baht)]] || An example: every dot moves $20$ to the right.
+>> The center moves up by $20$ || Every value, so also every average, is $20$ higher.
+~rule Adding a constant | $c = 20$
+>> The gaps between the prices are the same || So measures of spread keep their value.
+~check The range before is $90 - 50 = 40$ and after is $110 - 70 = 40$.
+?? 90-50==110-70
+@@mcq Common mistake
+The times in a race have range $14$ minutes. The clock was started late, so $3$ minutes are added to every time. What is the range of the corrected times?
+* $14$ minutes :: The longest and the shortest time both grow by $3$.
+- $17$ minutes :: Both ends of the range move. ::: Added the correction to the spread.
+- $20$ minutes :: The two changes do not add up. ::: Added $3$ for each end instead of letting them cancel.
+- $11$ minutes :: Nothing is taken away. ::: Subtracted the correction from the spread.
+~plan Write the range as a difference and see what the extra $3$ does to it.
+>> $(\text{max} + 3) - (\text{min} + 3) = \text{max} - \text{min}$ || Add $3$ to both ends, then subtract.
+~rule Adding a constant | $c = 3$
+>> $= 14$ || The two threes cancel.
+~check Times from $20$ to $34$ become $23$ to $37$, which are still $14$ apart.
+?? (34+3)-(20+3)==14
+@@mcq First step
+Daily temperatures in Celsius have standard deviation $5$. They are changed to Fahrenheit with $F = 1.8C + 32$. Which calculation gives the new standard deviation?
+* $1.8 \times 5$ :: Only the multiplier stretches the spread.
+- $1.8 \times 5 + 32$ :: Adding slides the data without spreading it. ::: Treated the standard deviation like a temperature.
+- $5 + 32$ :: The values are also multiplied. ::: Used only the constant, which is the part with no effect.
+- $1.8^2 \times 5$ :: Squaring belongs to a different measure. ::: Squared the multiplier, as for a variance.
+~plan Split the change into a stretch and a slide, and ask which of the two alters distances.
+>> New standard deviation $= 1.8 \times 5 = 9$ || Multiply the spread by $1.8$ and leave out the $32$.
+~rule Linear change of data | $a = 32$, $b = 1.8$, $s_x = 5$
+~check Temperatures of $20^\circ$C and $25^\circ$C become $68^\circ$F and $77^\circ$F: a gap of $5$ turns into $9$.
+?? 1.8*5==9 and (1.8*25+32)-(1.8*20+32)==9
+@@mcq Conclusion
+The masses of some parcels are changed from kilograms to grams. What happens to the $z$-score of each parcel?
+* It stays the same. :: The unit cancels in the formula.
+- It is multiplied by $1000$. :: The standard deviation changes as well. ::: Scaled the distance from the mean but not the standard deviation.
+- It is divided by $1000$. :: Look at the top and the bottom of the fraction. ::: Scaled only the bottom of the fraction.
+- It cannot be found without the mean. :: The size of the mean is not needed here. ::: Thought a number was needed although the factor cancels for any mean.
+~plan Multiply every quantity in the $z$-score formula by $1000$ and simplify.
+>> $\dfrac{1000x - 1000\mu}{1000\sigma} = \dfrac{x - \mu}{\sigma}$ || The factor $1000$ divides out.
+~rule Multiplying by a constant | the constant is $1000$
+~check A parcel $2$ standard deviations above the mean is still $2$ standard deviations above it in grams.
+@@mcq Exam style
+The items in an online shop have mean price $240$ baht and standard deviation $30$ baht. The shop takes $10\%$ off every price, then adds $20$ baht for delivery. What are the new mean and standard deviation?
+* Mean $236$, standard deviation $27$ :: The delivery fee changes only the mean.
+- Mean $236$, standard deviation $47$ :: The fee is the same for every item. ::: Added the fee to the spread as well.
+- Mean $236$, standard deviation $30$ :: Multiplying the prices brings them closer together. ::: Thought that spread never changes.
+- Mean $216$, standard deviation $27$ :: Each customer also pays the fee. ::: Left out the $20$ baht for the mean.
+~plan Taking off $10\%$ multiplies by $0.9$. Apply the stretch first, then the slide.
+>> Mean: $0.9(240) + 20 = 236$ || Multiply the mean, then add the fee.
+~rule Linear change of data | $a = 20$, $b = 0.9$, $\bar{x} = 240$
+>> Standard deviation: $0.9(30) = 27$ || Multiply the spread and ignore the fee.
+~rule Linear change of data | $b = 0.9$, $s_x = 30$
+~check Prices of $210$ and $240$ become $209$ and $236$, now $27$ apart instead of $30$.
+?? 0.9*240+20==236 and 0.9*30==27 and abs(0.9*210+20-209)<1e-9
+@@frq Basic | Bonus marks
+A quiz has mean $13$, median $14$, standard deviation $2.5$ and interquartile range $4$. One question was unfair, so the teacher adds $3$ marks to every score.
+(a) [2] Find the new mean and the new median.
+~plan Both measure the center, so they move with the scores.
+>> Mean: $13 + 3 = 16$ || Add the bonus to the mean. || A1
+~rule Adding a constant | $c = 3$
+>> Median: $14 + 3 = 17$ || Add the bonus to the median. || A1
+~check The median was $1$ mark above the mean, and it still is.
+= Mean $16$, median $17$
+?? 13+3==16 and 14+3==17
+(b) [2] Find the new standard deviation and the new interquartile range. Explain why.
+~plan Spread is about distances between scores, so ask if the bonus changed any distance.
+>> Standard deviation $2.5$ and interquartile range $4$ || Keep both values. || A1
+~rule Adding a constant | $c = 3$
+>> Every score moves up by the same amount, so the distances between scores do not change || Give the reason. || R1
+~check The quartiles both rise by $3$, and their difference is still $4$.
+= $2.5$ and $4$, both unchanged
+?? True
+@@frq On-level | Miles to kilometers
+The distances that a group of runners ran last week, in miles, have these statistics.
+
+| Mean ¦ Median ¦ Standard deviation ¦ Interquartile range ¦ Longest
+| $4.5$ ¦ $4$ ¦ $1.2$ ¦ $1.5$ ¦ $9$
+
+One mile is about $1.6$ km. The distances are changed to kilometers.
+(a) [3] Find the new mean, standard deviation and interquartile range.
+~plan A change of units multiplies every distance, so both the center and the gaps are stretched.
+>> Mean: $1.6 \times 4.5 = 7.2$ km || Multiply the mean by the factor. || A1
+~rule Multiplying by a constant | the constant is $1.6$
+>> Standard deviation: $1.6 \times 1.2 = 1.92$ km || Stretch the typical distance from the mean. || A1
+>> Interquartile range: $1.6 \times 1.5 = 2.4$ km || Stretch the width of the middle half. || A1
+~check Each new value is a little more than one and a half times the old one, as a kilometer is shorter than a mile.
+= $7.2$ km, $1.92$ km, $2.4$ km
+?? near(1.6*4.5,7.2) and near(1.6*1.2,1.92) and near(1.6*1.5,2.4)
+(b) [2] Show that the longest run has the same $z$-score in miles and in kilometers.
+~plan Work out the $z$-score twice, once in each unit.
+>> Miles: $\dfrac{9 - 4.5}{1.2} = 3.75$ || Standardize the longest run in miles. || M1
+~rule Standard score | $x = 9$, $\mu = 4.5$, $\sigma = 1.2$
+>> Kilometers: $\dfrac{14.4 - 7.2}{1.92} = 3.75$, the same || Use $1.6 \times 9 = 14.4$ km and the answers from part (a). || A1
+~rule Standard score | $x = 14.4$, $\mu = 7.2$, $\sigma = 1.92$
+~check The factor $1.6$ appears in the top and in the bottom, so it cancels.
+= Both are $3.75$
+?? near(4.5/1.2,3.75) and near((14.4-7.2)/1.92,3.75)
+(c) [1] The dotplot of the distances in miles is skewed to the right. Describe the shape of the dotplot in kilometers.
+~plan Think of the same picture with a new scale written under the axis.
+>> It is still skewed to the right || Multiplying by a positive number stretches the picture evenly. || A1
+~rule Multiplying by a constant | the constant is $1.6$
+~check The mean stays above the median ($7.2 > 6.4$), as for a tail on the right.
+= Still skewed to the right
+?? near(1.6*4,6.4)
+@@frq On-level | Taxi fares
+A taxi company charges $35$ baht plus $6.5$ baht for each kilometer. Yesterday's trips had mean distance $8$ km, standard deviation $3$ km, shortest distance $2$ km and longest distance $15$ km.
+(a) [1] Write a formula for the fare $F$ of a trip of $d$ kilometers.
+~plan Separate the part that is fixed from the part that grows with the distance.
+>> $F = 35 + 6.5d$ || Add the fixed charge and $6.5$ for each kilometer. || A1
+~skip rule: writing a linear formula from its description
+~check A trip of $2$ km costs $35 + 13 = 48$ baht.
+= $F = 35 + 6.5d$
+?? 35+6.5*2==48
+(b) [3] Find the mean and the standard deviation of the fares.
+~plan The fare is a stretch by $6.5$ and a slide by $35$. The slide matters for only one of the two.
+>> Mean: $35 + 6.5(8)$ || Put the mean distance into the formula. || M1
+~rule Linear change of data | $a = 35$, $b = 6.5$, $\bar{x} = 8$
+>> $= 87$ baht || Work out $35 + 52$. || A1
+>> Standard deviation: $6.5(3) = 19.5$ baht || Multiply only, because a fixed charge does not spread the fares. || A1
+~rule Linear change of data | $b = 6.5$, $s_x = 3$
+~check A trip one standard deviation above the mean is $11$ km and costs $106.5$ baht, which is $87 + 19.5$.
+= Mean $87$ baht, standard deviation $19.5$ baht
+?? 35+6.5*8==87 and 6.5*3==19.5 and 35+6.5*11==106.5
+(c) [2] Find the range of the fares.
+~plan The range is a distance between two fares, so the fixed charge will cancel.
+>> $15 - 2 = 13$ km || Find the range of the distances. || M1
+~rule Range
+>> $6.5 \times 13 = 84.5$ baht || Stretch it by the price for each kilometer. || A1
+~rule Multiplying by a constant | the constant is $6.5$
+~check The fares themselves give $132.5 - 48 = 84.5$.
+= $84.5$ baht
+?? 6.5*13==84.5 and 35+6.5*15-48==84.5
+@@frq Advanced | Rescaling a test
+Test scores $x$ have mean $58$ and standard deviation $12$. The school wants new scores $y = a + bx$, with $b > 0$, that have mean $70$ and standard deviation $8$.
+(a) [4] Find $a$ and $b$.
+~plan Only $b$ affects the spread, so find it first. Then use the mean to find $a$.
+>> $12b = 8$ || Set the new standard deviation equal to $8$. || M1
+~rule Linear change of data | $s_x = 12$, $s_y = 8$
+>> $b = \dfrac23$ || Divide both sides by $12$. || A1
+>> $a + \dfrac23(58) = 70$ || Set the new mean equal to $70$. || M1
+~rule Linear change of data | $\bar{x} = 58$, $\bar{y} = 70$
+>> $a = 31.3 \; (31.3333\ldots)$ || Subtract $38.6666\ldots$ from both sides. || A1
+~check The mean score gives $31.333 + 38.667 = 70$, as wanted.
+= $a = 31.3$, $b = \dfrac23$
+?? near(70-Rational(2,3)*58,31.3333) and 12*Rational(2,3)==8
+(b) [2] Which score does not change?
+~plan "Does not change" means that the old and the new score are equal.
+>> $x = \dfrac{94}{3} + \dfrac23x$ || Set $y = x$, with $a$ as the exact fraction. || M1
+~skip rule: solving a linear equation
+>> $x = 94$ || Subtract $\dfrac23x$, then multiply by $3$. || A1
+~check It is $3$ standard deviations up on both scales: $58 + 36 = 94$ and $70 + 24 = 94$.
+= $94$
+?? Rational(94,3)+Rational(2,3)*94==94 and 58+36==94 and 70+24==94
+(c) [2] A student with a score of $94$ or less says, "The change can only help me." Is this correct? Use a score of $40$ as an example and explain.
+~plan Test the claim with the given example, then look at how the gap changes for scores below $94$.
+>> $y = \dfrac{94}{3} + \dfrac23(40) = 58$, a gain of $18$ marks || Work out the new score for $40$. || M1
+~rule Linear change of data | $b = \dfrac23$
+>> Correct: the gap up to $94$ is multiplied by $\dfrac23$, so every score below $94$ moves up toward it || Give a reason that covers every score. || R1
+~check The position in the class stays the same: $\dfrac{40 - 58}{12} = -1.5$ and $\dfrac{58 - 70}{8} = -1.5$. Marks go up, ranking does not.
+= Yes, no score of $94$ or less goes down
+?? Rational(94,3)+Rational(2,3)*40==58 and Rational(-18,12)==Rational(-12,8)
+
+@@page 3 | Density curves and the normal shape | 3.3 | 1 | The normal distribution | C
+Use area under a density curve as a share of the data, and read the mean and standard deviation from a normal curve.
+@@mcq Key idea
+A density curve is a horizontal line from $x = 0$ to $x = 5$ and is $0$ everywhere else. What is its height?
+* $0.2$ :: The area must be $1$.
+- $1$ :: Then the area would be $5$. ::: Made the height $1$ instead of the area.
+- $5$ :: Then the area would be $25$. ::: Used the width as the height.
+- $0.5$ :: Then the area would be $2.5$. ::: Took half, as if for a triangle or a midpoint.
+~plan The region is a rectangle, and the area under any density curve is fixed.
+>> [[density -1 6 1 | u 0 5 | under 0 5 area $= 1$]] || The whole rectangle holds all of the data.
+>> $\dfrac{1}{5 - 0} = 0.2$ || Divide the area by the width.
+~rule Uniform density | $a = 0$, $b = 5$
+~check Base times height gives $5 \times 0.2 = 1$.
+?? 5*0.2==1
+@@mcq Common mistake
+The density curve shows waiting times at a clinic. Which statement is true?
+
+[[density 0 10 0 | skew r | noticks | xl Waiting time]]
+* The mean is greater than the median. :: The long tail is on the right.
+- The mean is less than the median. :: Look for the side with the long tail. ::: Matched "skewed right" with the side where most values are.
+- The mean and the median are equal. :: That happens for a symmetric curve. ::: Used a fact about symmetric curves for a skewed one.
+- The mean is at the peak of the curve. :: The peak shows the most common waiting time. ::: Confused the mean with the mode.
+~plan Find the long tail, because it pulls one of the two measures more than the other.
+>> The tail is on the right, so a few people wait very long || Read the shape.
+~rule Shape of a distribution
+>> Those long waits raise the mean but hardly move the median || Compare what each measure reacts to.
+~rule Mean and median of a density curve
+~check With waits of $1, 2, 3, 4, 20$ minutes the median is $3$ and the mean is $6$.
+?? (1+2+3+4+20)/5==6
+@@mcq First step
+%% sketch
+The time until the next train is uniform between $2$ and $10$ minutes. Which calculation gives $P(4 < X < 7)$?
+* $3 \times \dfrac18$ :: The base is $7 - 4$ and the height is $\dfrac{1}{10 - 2}$.
+- $3 \times \dfrac{1}{10}$ :: The times do not start at $0$. ::: Used the largest value as the width.
+- $\dfrac{7}{8} - \dfrac{4}{10}$ :: Both parts need the same height. ::: Mixed two different widths.
+- $7 \times \dfrac18$ :: This starts from $0$ minutes. ::: Used the upper end as the base.
+~plan Draw the rectangle, shade from $4$ to $7$ and find the area of that strip.
+>> [[density 0 12 2 | u 2 10 | under 4 7 | xl Time (minutes)]] || The strip is $3$ wide.
+>> Height $= \dfrac{1}{10 - 2} = \dfrac18$ || The whole rectangle has area $1$.
+~rule Uniform density | $a = 2$, $b = 10$
+>> $3 \times \dfrac18 = 0.375$ || Multiply the base of the strip by the height.
+~check The strip is $3$ of the $8$ equal minutes, a bit more than a third.
+?? near(3/8,0.375)
+@@mcq Conclusion
+The two normal curves show the scores of classes A and B. Which conclusion is correct?
+
+[[density 30 90 10 | n 50 4 A | n 62 8 B | xl Score]]
+* B has a greater mean and a greater standard deviation. :: Its center is further right and it is wider.
+- A has a greater mean, because its curve is taller. :: Height shows how tightly the scores are packed. ::: Read the height of the curve as the size of the scores.
+- B has a greater mean and a smaller standard deviation. :: Compare the widths of the curves. ::: Took a lower curve as a sign of less spread.
+- A and B have the same standard deviation, because both curves are normal. :: Normal curves can be narrow or wide. ::: Thought that all normal curves have the same spread.
+~plan Read the center from the position of the peak and the spread from the width.
+>> The peaks are near $50$ and $62$, so the mean of B is greater || Compare the peaks along the axis.
+~rule Reading a normal curve
+>> B is wider, so its standard deviation is greater || Compare how far the scores reach from each peak.
+~check A wider curve has to be lower, because each curve has area $1$. B is indeed the lower one.
+@@mcq Exam style
+The density curve is a triangle. What is $P(X < 2)$?
+
+[[density -1 5 1 | poly 0,0 4,0.5 4,0 | xl $x$]]
+* $0.25$ :: The small triangle has base $2$ and height $0.25$.
+- $0.5$ :: The curve is not level, so half of the base does not hold half of the area. ::: Used the share of the base instead of the area.
+- $1$ :: This is the area of the whole triangle. ::: Gave the total area.
+- $0.125$ :: This would need a height of $0.125$ at $x = 2$. ::: Halved the area once more than needed.
+~plan The probability is the area of the smaller triangle from $0$ to $2$. First find its height.
+>> [[density -1 5 1 | poly 0,0 4,0.5 4,0 | under 0 2 | xl $x$]] || Halfway along, the line is at half of its final height.
+>> Total: $\dfrac12(4)(0.5) = 1$, so the height at $x = 4$ is $0.5$ || The whole area must be $1$.
+~rule Density curve
+>> $\dfrac12(2)(0.25) = 0.25$ || The height at $x = 2$ is half of $0.5$.
+~rule Area of a triangle | $b = 2$, $h = 0.25$
+~check The small triangle is a half-size copy of the large one, so it has $\left(\dfrac12\right)^2 = \dfrac14$ of the area.
+?? Rational(1,2)*2*Rational(1,4)==Rational(1,4) and Rational(1,2)*4*Rational(1,2)==1
+@@frq Basic | Waiting for a boat
+A ferry leaves every $12$ minutes. If you arrive at a random moment, your waiting time $X$ is uniform from $0$ to $12$ minutes.
+
+[[density -2 14 2 | u 0 12 | xl Waiting time (minutes)]]
+(a) [1] Find the height of the density curve.
+~plan Use the fact that the rectangle has area $1$.
+>> $\dfrac{1}{12} = 0.0833 \; (0.08333\ldots)$ || Divide $1$ by the width. || A1
+~rule Uniform density | $a = 0$, $b = 12$
+~check $12$ strips of width $1$ and area $\dfrac{1}{12}$ make $1$.
+= $\dfrac{1}{12}$
+?? near(Rational(1,12),0.0833)
+(b) [2] Find the probability that you wait more than $9$ minutes.
+~plan "More than $9$" is the strip at the right end of the rectangle.
+>> [[density -2 14 2 | u 0 12 | under 9 12 | xl Waiting time (minutes)]] || The strip goes from $9$ to $12$.
+>> $(12 - 9) \times \dfrac{1}{12}$ || Multiply the base of the strip by the height. || M1
+~rule Uniform density | base $3$, height $\dfrac{1}{12}$
+>> $= 0.25$ || Work out $\dfrac{3}{12}$. || A1
+~check The strip is one quarter of the width of the rectangle.
+= $0.25$
+?? near(3/12,0.25)
+(c) [1] What are the mean and the median waiting time?
+~plan A rectangle is symmetric, so both are in the same place.
+>> Both are $6$ minutes || Take the point halfway between $0$ and $12$. || A1
+~rule Mean and median of a density curve
+~check Half of the area, $6 \times \dfrac{1}{12} = 0.5$, is on each side.
+= Both $6$ minutes
+?? near(6/12,0.5)
+@@frq On-level | Random numbers
+A computer picks a number $X$ that is uniform between $20$ and $60$.
+(a) [2] Find $P(28 < X < 50)$.
+~plan Every part of the interval is equally likely, so the probability is a strip of a rectangle.
+>> [[density 10 70 10 | u 20 60 | under 28 50 | xl $x$]]
+>> $(50 - 28) \times \dfrac{1}{60 - 20}$ || Multiply the base of the strip by the height of the curve. || M1
+~rule Uniform density | $a = 20$, $b = 60$
+>> $= 0.55$ || Work out $\dfrac{22}{40}$. || A1
+~check The strip covers $22$ of $40$ units, slightly more than half.
+= $0.55$
+?? Rational(22,40)==Rational(55,100)
+(b) [2] Find the 35th percentile of $X$.
+~plan Now the area is known and the end of the strip is not.
+>> $(x - 20) \times \dfrac{1}{40} = 0.35$ || Let $x$ be the 35th percentile. The area on its left is $0.35$. || M1
+~rule Percentile
+~rule Uniform density | $a = 20$, $b = 60$
+>> $x = 34$ || Multiply by $40$, then add $20$. || A1
+~check $34$ is $14$ units into an interval of $40$, and $\dfrac{14}{40} = 0.35$.
+= $34$
+?? Rational(14,40)==Rational(35,100)
+(c) [2] Find $P(X = 30)$ and explain your answer.
+~plan Think of how much area stands above one single point.
+>> $P(X = 30) = 0$ || The base of the strip is $30 - 30 = 0$. || A1
+~rule Density curve
+>> A single value has no width, so there is no area above it || Explain with area. || R1
+~check The strip from $29.9$ to $30.1$ has area $0.005$, and narrower strips have less.
+= $0$, because one value has no area
+?? near(0.2/40,0.005)
+@@frq On-level | Reading a normal curve
+The curve shows the lengths of leaves from a mango tree. The dashed lines are where the curve changes from bending down to bending up.
+
+[[density 11 29 3 | n 20 3 | mark 17 | mark 23 | xl Leaf length (cm)]]
+(a) [2] Find the mean and the standard deviation of the leaf lengths.
+~plan The peak gives the center. The two dashed lines are one standard deviation away from it.
+>> Mean: $20$ cm || Take the value under the peak, halfway between $17$ and $23$. || A1
+~rule Reading a normal curve | $\mu - \sigma = 17$, $\mu + \sigma = 23$
+>> Standard deviation: $23 - 20 = 3$ cm || Measure from the peak to a dashed line. || A1
+~check The curve almost touches the axis at $11$ and $29$, which are $3$ standard deviations from the center.
+= $20$ cm and $3$ cm
+?? (17+23)/2==20 and 23-20==3
+(b) [2] Leaves from a second tree have mean $20$ cm and standard deviation $1.5$ cm. Describe how their normal curve differs from the first one.
+~plan Compare the position of the peak, the width and, using the total area, the height.
+>> [[density 11 29 3 | n 20 3 First | n 20 1.5 Second | xl Leaf length (cm)]]
+>> It has the same center but is narrower || The standard deviation is half as large. || A1
+~rule Reading a normal curve
+>> It is also taller, because both areas are $1$ || A narrower region needs more height for the same area. || A1
+~rule Density curve
+~check Half the width and twice the height keep the area the same.
+= Same center, narrower and taller
+?? True
+(c) [1] A friend says that the median length for the first tree is $17$ cm, "because the curve bends there". Correct your friend.
+~plan Find the value that cuts the area into two halves.
+>> The curve is symmetric about $20$ cm, so the median is $20$ cm || Half of the area is on each side of the center. || R1
+~rule Mean and median of a density curve
+~check Much less than half of the area lies on the left of $17$ cm.
+= The median is $20$ cm
+?? True
+@@frq Advanced | A triangle of times
+The time $X$, in hours, that a visitor stays in a museum has the density curve shown. It is a straight line from $(0, 0)$ up to $(5, h)$, and it is $0$ after $5$ hours.
+
+[[density -1 6 1 | poly 0,0 5,0.4 5,0 | mark 5 5 | noticks | xl Time (hours)]]
+(a) [2] Find $h$.
+~plan Write the area of the triangle in terms of $h$ and use the total area of a density curve.
+>> $\dfrac12(5)h = 1$ || Set the area of the triangle equal to $1$. || M1
+~rule Density curve
+~rule Area of a triangle | base $5$, height $h$
+>> $h = 0.4$ || Divide $1$ by $2.5$. || A1
+~check $\dfrac12 \times 5 \times 0.4 = 1$.
+= $h = 0.4$
+?? near(0.5*5*0.4,1)
+(b) [3] Find the probability that a visitor stays less than $3$ hours.
+~plan The part on the left of $3$ is a smaller triangle, so find its height first.
+>> [[density -1 6 1 | poly 0,0 5,0.4 5,0 | under 0 3 | xl Time (hours)]]
+>> Height at $3$: $\dfrac35(0.4) = 0.24$ || The line rises in proportion to $x$. || M1
+~rule Similar figures | the scale factor is $\dfrac35$
+>> $P(X < 3) = \dfrac12(3)(0.24)$ || Use the area of the small triangle. || M1
+~rule Area of a triangle | base $3$, height $0.24$
+>> $= 0.36$ || Multiply. || A1
+~check The scale factor is $\dfrac35$, and $\left(\dfrac35\right)^2 = 0.36$.
+= $0.36$
+?? near(0.5*3*0.24,0.36) and Rational(9,25)==Rational(36,100)
+(c) [3] Find the median time, and decide if the mean is greater or less than it.
+~plan The median leaves half of the area on its left. The shape tells you which way the mean is pulled.
+>> $\left(\dfrac{m}{5}\right)^2 = 0.5$ || Let $m$ be the median. The triangle up to $m$ has scale factor $\dfrac{m}{5}$. || M1
+~rule Areas of similar figures
+>> $m = 5\sqrt{0.5} = 3.54 \; (3.53553\ldots)$ hours || Take the positive square root and multiply by $5$. || A1
+>> The mean is less, because the tail is on the left || The curve is skewed to the left. || R1
+~rule Mean and median of a density curve
+~check The balance point of this triangle is at $\dfrac23(5) = 3.33$ hours, just under the median.
+= $3.54$ hours; the mean is less
+?? near(5*sqrt(0.5),3.54) and near(Rational(10,3),3.33)
+
+@@page 4 | The empirical rule | 3.4 | 1, 3 | The normal distribution | C
+Use $68\%$, $95\%$ and $99.7\%$ to estimate shares of normal data without a table or a calculator command.
+@@mcq Key idea
+%% sketch
+Phone calls to a help desk are normal with mean $30$ minutes and standard deviation $4$ minutes. Between which times are about $95\%$ of the calls?
+* $22$ and $38$ minutes :: This is two standard deviations each way.
+- $26$ and $34$ minutes :: This holds about $68\%$. ::: Went only one standard deviation each way.
+- $18$ and $42$ minutes :: This holds about $99.7\%$. ::: Went three standard deviations each way.
+- $28$ and $32$ minutes :: The step is $4$ minutes. ::: Used $2$ minutes instead of $2$ standard deviations.
+~plan Match $95\%$ with its number of standard deviations, then step out from the mean on both sides.
+>> [[density 18 42 4 | n 30 4 | br 22 38 1 95% | xl Length of call (minutes)]]
+>> $30 - 2(4) = 22$ and $30 + 2(4) = 38$ || Take two steps of $4$ minutes in each direction.
+~rule Empirical rule | $\mu = 30$, $\sigma = 4$
+~check The two ends are $8$ minutes from the mean on either side.
+?? 30-8==22 and 30+8==38 and near(ncdf(22,38,30,4),0.954)
+@@mcq Common mistake
+The masses of parcels are normal. About what percent of the parcels are more than $2$ standard deviations **above** the mean?
+* $2.5\%$ :: Half of the $5\%$ outside is on this side.
+- $5\%$ :: This also counts the very light parcels. ::: Gave both tails together.
+- $95\%$ :: This is the middle part. ::: Gave the share within two standard deviations.
+- $47.5\%$ :: This lies between the mean and the boundary. ::: Gave half of the middle part.
+~plan The rule gives the middle, so find what is outside and share it between the two ends.
+>> [[density -4 4 1 | n 0 1 | under 2 4 | br -2 2 1 95% | xl $z$]] || Only the shaded end on the right is wanted.
+>> $100\% - 95\% = 5\%$ || Find the share outside two standard deviations.
+~rule Empirical rule
+>> $\dfrac{5\%}{2} = 2.5\%$ || Take one of the two equal tails.
+~rule Normal curve symmetry | $d = 2\sigma$
+~check The parts $2.5 + 95 + 2.5$ make $100$.
+?? near(ncdf(2,oo,0,1),0.025,0.12)
+@@mcq First step
+%% sketch
+$X$ is normal with mean $\mu$ and standard deviation $\sigma$. You want the percent of values between $\mu - \sigma$ and $\mu + 2\sigma$. How should you split it?
+* $34\% + 47.5\%$ :: This is one part on each side of the mean.
+- $68\% + 95\%$ :: This is more than $100\%$. ::: Added the two full middle parts, which overlap.
+- $95\% - 68\%$ :: This leaves two strips outside the middle. ::: Subtracted, which gives the ring between the two intervals.
+- $\dfrac{68\% + 95\%}{3}$ :: The boundary is not a third of the way. ::: Averaged the percents by counting steps.
+~plan The two ends are at different distances, so cut the region at the mean and treat each side alone.
+>> [[density -4 4 1 | n 0 1 | under -1 2 | br -1 0 1 34% | br 0 2 1 47.5% | xl $z$]]
+>> Left of the mean: $\dfrac{68\%}{2} = 34\%$ || Take half of the share within one standard deviation.
+~rule Empirical rule
+>> Right of the mean: $\dfrac{95\%}{2} = 47.5\%$ || Take half of the share within two.
+~rule Normal curve symmetry
+~check The total, $81.5\%$, lies between $68\%$ and $95\%$, as the region does.
+?? near(ncdf(-1,2,0,1),0.815,0.02)
+@@mcq Conclusion
+The money that customers spend in a shop is strongly skewed to the right, with mean $150$ baht and standard deviation $90$ baht. Can you say that about $95\%$ of customers spend between $0$ and $330$ baht because of the empirical rule?
+* No, because the rule is only for normal distributions. :: A strong skew breaks the condition.
+- Yes, because $0$ and $330$ are about two standard deviations from the mean. :: Check the shape before you use the rule. ::: Checked the distance but not the condition.
+- Yes, because the rule works for every distribution with a known mean. :: The shares come from the normal shape. ::: Thought that knowing $\mu$ and $\sigma$ is enough.
+- No, because the money spent is not a whole number. :: The kind of number does not matter here. ::: Rejected the claim for the wrong reason.
+~plan Check the condition of the rule before you check the numbers.
+>> [[density 0 10 0 | skew r | noticks | xl Money spent]] || The data has one long tail, unlike a normal curve.
+>> The shape is strongly skewed, so it is not normal || Read the shape from the question.
+~rule Shape of a distribution
+>> The percents $68$, $95$ and $99.7$ cannot be used || They belong to the normal curve only.
+~rule Empirical rule
+~check Two standard deviations below the mean is $150 - 180 = -30$ baht, which nobody can spend.
+@@mcq Exam style
+Times for a task are normal with mean $500$ seconds and standard deviation $20$ seconds. Which time is at about the 16th percentile?
+* $480$ seconds :: About $16\%$ of the times are below this.
+- $460$ seconds :: Only about $2.5\%$ are below this. ::: Went two standard deviations down.
+- $520$ seconds :: About $84\%$ are below this. ::: Went up from the mean instead of down.
+- $484$ seconds :: The percentile is not a number of seconds. ::: Subtracted $16$ from the mean.
+~plan A 16th percentile has $16\%$ on its left. Look for that share in the empirical rule.
+>> [[density 440 560 20 | n 500 20 | under 440 480 | br 480 520 1 68% | xl Time (seconds)]] || Outside the middle $68\%$ there is $32\%$, so $16\%$ on each side.
+>> $\dfrac{100\% - 68\%}{2} = 16\%$ || Find the share below $\mu - \sigma$.
+~rule Empirical rule
+>> $500 - 20 = 480$ || Go one standard deviation below the mean.
+~rule Value from a z-score | $\mu = 500$, $z = -1$, $\sigma = 20$
+~check The 16th percentile is under the 50th, so the time has to be less than the mean.
+?? near(ncdf(-oo,480,500,20),0.16,0.12)
+@@frq Basic | Battery life
+The battery life of a laptop model is normal with mean $20$ hours and standard deviation $1.5$ hours. Use the empirical rule.
+(a) [2] Between which two values are the middle $68\%$ of battery lives?
+~plan The middle $68\%$ is the part within one standard deviation of the mean.
+>> [[density 15.5 24.5 1.5 | n 20 1.5 | br 18.5 21.5 1 68% | xl Battery life (hours)]]
+>> $20 - 1.5$ and $20 + 1.5$ || Take one step in each direction. || M1
+~rule Empirical rule | $\mu = 20$, $\sigma = 1.5$
+>> $18.5$ and $21.5$ hours || Work out both ends. || A1
+~check The interval is $3$ hours wide, which is two standard deviations.
+= $18.5$ and $21.5$ hours
+?? 20-1.5==18.5 and 20+1.5==21.5
+(b) [2] About what percent of the batteries last longer than $23$ hours?
+~plan See how many standard deviations $23$ is above the mean, then find the tail.
+>> $\dfrac{23 - 20}{1.5} = 2$ || Count the standard deviations. || M1
+~rule Standard score | $x = 23$, $\mu = 20$, $\sigma = 1.5$
+>> [[density 15.5 24.5 1.5 | n 20 1.5 | under 23 24.5 | br 17 23 1 95% | xl Battery life (hours)]] || The shaded tail is half of what is outside the middle part.
+>> $\dfrac{100\% - 95\%}{2} = 2.5\%$ || Halve the share outside two standard deviations. || A1
+~rule Empirical rule
+~check This is much less than the $16\%$ that last longer than $21.5$ hours.
+= About $2.5\%$
+?? near(ncdf(23,oo,20,1.5),0.025,0.12)
+@@frq On-level | Eggs on a farm
+A farm collects $800$ eggs. Their masses are normal with mean $58$ g and standard deviation $4$ g. Use the empirical rule.
+(a) [3] About what percent of the eggs have a mass between $54$ g and $66$ g?
+~plan The two limits are at different distances from $58$ g, so work on each side of the mean.
+>> [[density 46 70 4 | n 58 4 | under 54 66 | br 54 58 1 34% | br 58 66 1 47.5% | xl Mass (g)]]
+>> $54 = 58 - 4$ and $66 = 58 + 2(4)$ || Write each limit in standard deviations. || M1
+~rule Value from a z-score | $\mu = 58$, $\sigma = 4$
+>> $34\% + 47.5\%$ || Add half of $68\%$ and half of $95\%$. || M1
+~rule Empirical rule
+>> $= 81.5\%$ || Add the two parts. || A1
+~check The rest is $16\%$ below $54$ g and $2.5\%$ above $66$ g, and $81.5 + 16 + 2.5 = 100$.
+= About $81.5\%$
+?? 34+47.5==81.5 and near(ncdf(54,66,58,4),0.815,0.02)
+(b) [1] About how many of the eggs is this?
+~plan Turn the percent into a number of eggs.
+>> $0.815 \times 800 = 652$ eggs || Multiply the share by the number of eggs. || A1
+~rule Expected number | $n = 800$
+~check $80\%$ of $800$ is $640$, so a little more is right.
+= About $652$ eggs
+?? 0.815*800==652
+(c) [2] Eggs under $50$ g are sold as "small". About how many are small?
+~plan Find how far $50$ g is from the mean, then use one tail.
+>> $\dfrac{50 - 58}{4} = -2$, so about $2.5\%$ are lighter || Two standard deviations below the mean leaves the lower tail. || M1
+~rule Empirical rule
+>> $0.025 \times 800 = 20$ eggs || Multiply by the number of eggs. || A1
+~rule Expected number | $n = 800$
+~check One egg in $40$ is $2.5\%$, and $\dfrac{800}{40} = 20$.
+= About $20$ eggs
+?? 0.025*800==20
+@@frq On-level | Working backward
+The ages of the players in a running club are normal. The middle $95\%$ of the ages are between $12$ and $28$ years.
+(a) [3] Find the mean and the standard deviation.
+~plan The two ends are equally far from the mean, and the rule says how many standard deviations apart they are.
+>> [[density 8 32 4 | n 20 4 | br 12 28 1 95% | noticks | mark 12 12 | mark 28 28 | mark 20 $\mu$ | xl Age (years)]] || From one end to the other is $4$ standard deviations.
+>> $\mu = \dfrac{12 + 28}{2} = 20$ || Take the middle of the interval. || A1
+~rule Normal curve symmetry
+>> $4\sigma = 28 - 12$ || Two standard deviations on each side make four. || M1
+~rule Empirical rule
+>> $\sigma = 4$ || Divide $16$ by $4$. || A1
+~check $20 + 2(4) = 28$ and $20 - 2(4) = 12$.
+= $\mu = 20$ years, $\sigma = 4$ years
+?? 20+8==28 and 20-8==12
+(b) [2] About $0.15\%$ of the players are older than a certain age. Find this age.
+~plan Look for the tail that is half of what is outside $99.7\%$.
+>> $\dfrac{100\% - 99.7\%}{2} = 0.15\%$ || So the age is three standard deviations above the mean. || M1
+~rule Empirical rule
+>> $20 + 3(4) = 32$ years || Go up three steps of $4$ years. || A1
+~rule Value from a z-score | $\mu = 20$, $z = 3$, $\sigma = 4$
+~check Such a small share needs an age far to the right of $28$.
+= $32$ years
+?? 20+12==32 and near((100-99.7)/2,0.15)
+@@frq Advanced | Is it normal?
+An engineer tests $200$ ropes. Their strengths have mean $45$ kN and standard deviation $6$ kN.
+
+| Distance from the mean ¦ Number of ropes
+| within $1$ standard deviation ¦ $138$
+| within $2$ standard deviations ¦ $191$
+| within $3$ standard deviations ¦ $199$
+(a) [3] Decide if a normal distribution is a reasonable model for the strengths.
+~plan Turn the counts into percents and put them beside the percents of the empirical rule.
+>> $\dfrac{138}{200} = 69\%$ and $\dfrac{191}{200} = 95.5\%$ || Write the first two counts as percents. || M1
+~rule Relative frequency
+>> $\dfrac{199}{200} = 99.5\%$ || Do the same with the third count. || A1
+>> Yes, since these are close to $68\%$, $95\%$ and $99.7\%$ || Compare all three with the rule. || R1
+~rule Empirical rule
+~check The largest difference is $1$ percentage point, which is only $2$ ropes.
+= Yes, the percents are close to $68$, $95$ and $99.7$
+?? 138/200==0.69 and 191/200==0.955 and 199/200==0.995
+(b) [2] With this model, about how many of the $200$ ropes have a strength above $51$ kN?
+~plan $51$ is one standard deviation up, so use the share outside the middle $68\%$.
+>> [[density 27 63 6 | n 45 6 | under 51 63 16% | xl Strength (kN)]]
+>> $\dfrac{100\% - 68\%}{2} = 16\%$ || Find the share above $\mu + \sigma$. || M1
+~rule Empirical rule | $\mu = 45$, $\sigma = 6$
+>> $0.16 \times 200 = 32$ ropes || Multiply by the number of ropes. || A1
+~rule Expected number | $n = 200$
+~check The test found $200 - 138 = 62$ ropes outside one standard deviation, and half of that is $31$.
+= About $32$ ropes
+?? 0.16*200==32 and 200-138==62
+(c) [2] The number of small faults on a rope has mean $1.2$ and standard deviation $1.5$. Explain why these counts cannot be close to normal.
+~plan See what a normal model would say about impossible values.
+>> $\dfrac{0 - 1.2}{1.5} = -0.8$ || Find how far $0$ is from the mean. || M1
+~rule Standard score | $x = 0$, $\mu = 1.2$, $\sigma = 1.5$
+>> A normal curve would put more than $16\%$ of the ropes below $0$ faults, which is impossible || Compare the model with what can happen. || R1
+~rule Empirical rule
+~check More than $16\%$ is right, because $0$ is nearer to the mean than one standard deviation.
+= A normal model would give many ropes fewer than $0$ faults
+?? near(-1.2/1.5,-0.8) and ncdf(-oo,0,1.2,1.5)>0.16
+
+@@page 5 | Normal probabilities | 3.5 | 3, 4 | The normal distribution | C
+Find the share of values below, above or between given values of a normal distribution.
+@@mcq Key idea
+$X$ is normal with mean $50$ and standard deviation $8$, and $Z$ is the standard normal variable. Which probability equals $P(X < 62)$?
+* $P(Z < 1.5)$ :: $62$ is $1.5$ standard deviations above $50$.
+- $P(Z < 12)$ :: Divide by the standard deviation as well. ::: Found the distance from the mean and stopped.
+- $P(Z > 1.5)$ :: Keep the direction of the inequality. ::: Turned the inequality round when standardizing.
+- $P(Z < 7.75)$ :: Subtract the mean first. ::: Divided $62$ by $8$ without taking away the mean.
+~plan Standardizing changes the scale but not the area. So change $62$ to a $z$-score.
+>> [[density 26 74 8 | n 50 8 | under 26 62 | z 50 8 | xl $x$]] || The same area on the scale of $x$ and on the scale of $z$.
+>> $z = \dfrac{62 - 50}{8} = 1.5$ || Standardize the boundary.
+~rule Standard score | $x = 62$, $\mu = 50$, $\sigma = 8$
+~check Both give $0.933$ on the calculator.
+?? near(ncdf(-oo,62,50,8),0.933) and near(ncdf(-oo,1.5,0,1),0.933)
+@@mcq Common mistake
+%% sketch
+Daily rainfall in a wet month is normal with mean $24$ mm and standard deviation $5$ mm. What is the probability of more than $30$ mm on one day?
+* $0.115$ :: This is the area on the right of $30$.
+- $0.885$ :: This is the area on the left. ::: Found the probability of less than $30$ mm.
+- $0.385$ :: This is the area from the mean to $30$. ::: Started from the mean instead of from $30$.
+- $0.0388$ :: This is the height of the curve at $30$. ::: Used Npd, which gives a height, instead of Ncd, which gives an area.
+~plan Shade the wanted side first. "More than" means the area on the right.
+>> [[normal 24 5 | 30 oo | xl Rainfall (mm)]]
+>> $P(X > 30) = 0.115 \; (0.115069\ldots)$ || Use Ncd with lower $30$, upper $10^{99}$, $\sigma = 5$, $\mu = 24$.
+~rule Normal probability | $a = 30$, no upper limit
+~check $30$ mm is $1.2$ standard deviations up, so the tail is less than the $16\%$ above one standard deviation.
+?? near(ncdf(30,oo,24,5),0.115) and near(1/(5*sqrt(2*pi))*exp(-Rational(36,50)),0.0388)
+@@mcq First step
+The mass of a rice bag is normal with mean $20$ kg and standard deviation $3$ kg. You want $P(X < 18)$ on a Casio fx-CG50. What do you enter in Ncd?
+* Lower $-10^{99}$, Upper $18$, $\sigma = 3$, $\mu = 20$ :: The area starts at the far left.
+- Lower $18$, Upper $10^{99}$, $\sigma = 3$, $\mu = 20$ :: This gives the bags above $18$ kg. ::: Chose the wrong side.
+- Lower $0$, Upper $18$, $\sigma = 20$, $\mu = 3$ :: Check the order of the last two boxes. ::: Swapped the mean and the standard deviation.
+- Lower $18$, Upper $20$, $\sigma = 3$, $\mu = 20$ :: This stops at the mean. ::: Found the area between the value and the mean.
+~plan Name the left end and the right end of the shaded area. These are the two limits.
+>> [[normal 20 3 | -oo 18 | xl Mass (kg)]] || The area has no left end, so use a very large negative number.
+>> $-10^{99}$ to $18$ || Write the two limits, then $\sigma$ and $\mu$ in the order on the screen.
+~rule Normal probability | no lower limit, $b = 18$
+~check The calculator gives $0.252$, less than a half, as it should for a value below the mean.
+?? near(ncdf(-oo,18,20,3),0.252)
+@@mcq Conclusion
+The height of a plant has $z$-score $1.2$ in a normal distribution. Which statement is correct?
+* It is at about the 88th percentile. :: $P(Z < 1.2) = 0.885$.
+- It is at about the 12th percentile. :: This is the share of taller plants. ::: Used the area on the right.
+- It is at about the 38th percentile. :: The area must start at the far left. ::: Used the area from the mean to the value.
+- It is at the 120th percentile. :: A percentile cannot be more than $100$. ::: Changed the $z$-score itself into a percent.
+~plan In a normal distribution a $z$-score fixes the area on its left, and this area is the percentile.
+>> [[normal 0 1 | -oo 1.2 | lab $z=1.2$ | in ? | xl $z$]] || The shaded area is the share of plants that are as tall or shorter.
+>> $P(Z < 1.2) = 0.885 \; (0.884930\ldots)$ || Use Ncd from $-10^{99}$ to $1.2$ with $\sigma = 1$, $\mu = 0$.
+~rule Normal probability | $b = 1.2$
+~rule Percentile
+~check One standard deviation up is about the 84th percentile, so $1.2$ is a bit higher.
+?? near(ncdf(-oo,1.2,0,1),0.885)
+@@mcq Exam style
+%% sketch
+$X$ is normal with mean $55$ and standard deviation $6$. What is $P(45 < X < 60)$?
+* $0.750$ :: This is the area between the two values.
+- $0.798$ :: This includes everything below $45$. ::: Used no lower limit.
+- $0.952$ :: This is the area above $45$. ::: Used no upper limit.
+- $0.250$ :: This is the area outside the two values. ::: Subtracted from $1$ at the end.
+~plan Two boundaries are given, one on each side of the mean, so the answer should be large.
+>> [[normal 55 6 | 45 60 | xl $x$]]
+>> $P(45 < X < 60) = 0.750 \; (0.749881\ldots)$ || Use Ncd with lower $45$, upper $60$, $\sigma = 6$, $\mu = 55$.
+~rule Normal probability | $a = 45$, $b = 60$
+~check The tails are about $0.0478$ and $0.202$, and together with $0.750$ they make $1$.
+?? near(ncdf(45,60,55,6),0.750) and near(ncdf(-oo,60,55,6),0.798) and near(ncdf(45,oo,55,6),0.952) and near(ncdf(-oo,45,55,6),0.0478)
+@@frq Basic | Mangoes
+The masses of the mangoes on a farm are normal with mean $320$ g and standard deviation $40$ g.
+
+[[normal 320 40 | -oo 350 | xl Mass (g)]]
+(a) [2] Find the probability that a mango has a mass less than $350$ g.
+~plan The question is about the area on the left of $350$, already shaded in the diagram.
+>> $P(X < 350)$, where $X$ is the mass in grams || Write the probability you need. || M1
+~rule Normal probability | no lower limit, $b = 350$
+>> $= 0.773 \; (0.773372\ldots)$ || Use Ncd from $-10^{99}$ to $350$ with $\sigma = 40$, $\mu = 320$. || A1
+~check $350$ g is above the mean, so the answer must be more than $0.5$.
+= $0.773$
+?? near(ncdf(-oo,350,320,40),0.773)
+(b) [2] A mango of more than $400$ g is sold as "extra large". What percent of the mangoes are extra large?
+~plan "More than" moves the shading to the right-hand tail.
+>> [[normal 320 40 | 400 oo | xl Mass (g)]]
+>> $P(X > 400)$ || Write the probability for this tail. || M1
+~rule Normal probability | $a = 400$, no upper limit
+>> $= 0.0228$, so about $2.28\%$ || Use Ncd from $400$ to $10^{99}$. || A1
+~check $400$ g is two standard deviations up, where the empirical rule leaves about $2.5\%$.
+= $2.28\%$
+?? near(ncdf(400,oo,320,40),0.0228)
+@@frq On-level | Late trains
+%% sketch
+The delay of a morning train is normal with mean $6$ minutes and standard deviation $2.5$ minutes.
+(a) [2] Find the probability that a train is more than $10$ minutes late.
+~plan Shade the long delays, to the right of $10$ minutes.
+>> [[normal 6 2.5 | 10 oo | xl Delay (minutes)]]
+>> $P(X > 10)$, where $X$ is the delay in minutes || Name the variable and the area. || M1
+~rule Normal probability | $a = 10$, no upper limit
+>> $= 0.0548 \; (0.0547992\ldots)$ || Use Ncd from $10$ to $10^{99}$ with $\sigma = 2.5$, $\mu = 6$. || A1
+~check The $z$-score is $1.6$, and only a small tail lies beyond it.
+= $0.0548$
+?? near(ncdf(10,oo,6,2.5),0.0548)
+(b) [2] Find the probability that a train is between $5$ and $8$ minutes late.
+~plan This is a band around the center, with an end on each side of the mean.
+>> [[normal 6 2.5 | 5 8 | xl Delay (minutes)]]
+>> $P(5 < X < 8)$ || Write both limits. || M1
+~rule Normal probability | $a = 5$, $b = 8$
+>> $= 0.444 \; (0.443566\ldots)$ || Use Ncd with these limits. || A1
+~check The band is narrower than $3.5$ to $8.5$, which holds about $68\%$.
+= $0.444$
+?? near(ncdf(5,8,6,2.5),0.444)
+(c) [2] In a year, $400$ morning trains run. About how many are more than $10$ minutes late?
+~plan Apply the probability from part (a) to every train of the year.
+>> $400 \times 0.0547992\ldots$ || Multiply the number of trains by the probability. || M1
+~rule Expected number | $n = 400$
+>> $= 21.9$, so about $22$ trains || Round to a whole number of trains. || A1
+~check $5\%$ of $400$ is $20$, so a few more fits.
+= About $22$ trains
+?? near(400*ncdf(10,oo,6,2.5),21.9)
+@@frq On-level | Two cutting machines
+A rod is accepted if its length is between $49.5$ mm and $50.5$ mm. The lengths from two machines are normal.
+
+| Machine ¦ Mean (mm) ¦ Standard deviation (mm)
+| A ¦ $50$ ¦ $0.4$
+| B ¦ $50.1$ ¦ $0.2$
+(a) [4] Find the percent of rods from each machine that is accepted.
+~plan The limits are the same for both machines. Only $\mu$ and $\sigma$ change.
+>> [[density 48.8 51.2 0.4 | n 50 0.4 A | n 50.1 0.2 B | xl Length (mm)]] || B is slightly off center, but much narrower.
+>> A: $P(49.5 < X < 50.5)$ with $\sigma = 0.4$, $\mu = 50$ || Write the area for machine A. || M1
+~rule Normal probability | $a = 49.5$, $b = 50.5$
+>> $= 0.789$, so $78.9\%$ || Use Ncd. || A1
+>> B: $P(49.5 < X < 50.5)$ with $\sigma = 0.2$, $\mu = 50.1$ || Write the area for machine B. || M1
+~rule Normal probability | $a = 49.5$, $b = 50.5$
+>> $= 0.976$, so $97.6\%$ || Use Ncd again with the new values. || A1
+~check For A the limits are $1.25$ standard deviations away, between the $68\%$ and the $95\%$ marks.
+= A $78.9\%$, B $97.6\%$
+?? near(ncdf(49.5,50.5,50,0.4),0.789) and near(ncdf(49.5,50.5,50.1,0.2),0.976)
+(b) [2] The manager prefers machine A "because its mean is exactly right". Use your answers to advise the manager.
+~plan The aim is accepted rods, so judge each machine by its share of them.
+>> B gives $97.6\%$ accepted rods against $78.9\%$ for A || Quote the numbers that decide it. || M1
+>> Choose B: its lengths vary less, and this matters more than being $0.1$ mm off center || Give the advice with a reason about spread. || R1
+~rule Reading a normal curve
+~check In $1000$ rods, A would waste about $211$ and B about $24$.
+= Machine B, because its smaller spread gives more accepted rods
+?? near(1000*(1-ncdf(49.5,50.5,50,0.4)),211) and near(1000*(1-ncdf(49.5,50.5,50.1,0.2)),24.1)
+@@frq Advanced | A bicycle route
+%% sketch
+The time that a cyclist takes for a route is normal with mean $48$ minutes and standard deviation $6$ minutes.
+(a) [2] Find the probability that a ride takes less than $42$ minutes. Compare it with the empirical rule.
+~plan $42$ is one standard deviation below the mean, so there are two ways to get the area.
+>> [[normal 48 6 | -oo 42 | xl Time (minutes)]]
+>> $P(X < 42) = 0.159 \; (0.158655\ldots)$ || Use Ncd from $-10^{99}$ to $42$ with $\sigma = 6$, $\mu = 48$. || A1
+~rule Normal probability | no lower limit, $b = 42$
+>> The empirical rule gives $\dfrac{100\% - 68\%}{2} = 16\%$, almost the same || Halve the share outside one standard deviation. || A1
+~rule Empirical rule
+~check The two differ by less than $0.2$ percentage points.
+= $0.159$, close to $16\%$
+?? near(ncdf(-oo,42,48,6),0.159)
+(b) [3] A ride took longer than the mean. Find the probability that it took longer than $57$ minutes.
+~plan We already know the ride is in the upper half, so that half becomes the new whole.
+>> [[normal 48 6 | 57 oo | xl Time (minutes)]]
+>> $P(X > 57) = 0.0668 \; (0.0668072\ldots)$ || Find the tail beyond $57$ minutes. || A1
+~rule Normal probability | $a = 57$, no upper limit
+>> $\dfrac{0.0668072\ldots}{0.5}$ || Divide by the probability of being above the mean. || M1
+~rule Conditional probability | $A$: longer than $57$; $B$: longer than the mean
+>> $= 0.134 \; (0.133614\ldots)$ || Work out the quotient. || A1
+~check Knowing that the ride was slow doubles the chance, since half of all rides are ruled out.
+= $0.134$
+?? near(ncdf(57,oo,48,6)/0.5,0.134)
+(c) [3] Today the ride took $62$ minutes. Call a time unusual if fewer than $5\%$ of rides take that long or longer. Is today's ride unusual? Suggest what this could mean.
+~plan Find the share of rides at least as long as today's, then compare it with $5\%$.
+>> $P(X \ge 62) = 0.00982 \; (0.00981533\ldots)$ || Use Ncd from $62$ to $10^{99}$. || M1
+~rule Normal probability | $a = 62$, no upper limit
+>> This is less than $5\%$, so the ride is unusual || Compare with the limit. || A1
+>> Something may have been different today, such as a flat tire or road work || Offer a cause that fits the context. || R1
+~check The $z$-score is $\dfrac{62 - 48}{6} = 2.33$, beyond two standard deviations.
+= Yes, unusual ($0.00982 < 0.05$)
+?? near(ncdf(62,oo,48,6),0.00982) and near(Rational(14,6),2.33)
+
+@@page 6 | Inverse normal, and finding an unknown mean or standard deviation | 3.6 | 1, 5 | The normal distribution | C
+Work backward from a share of the data to a value, a mean or a standard deviation.
+@@mcq Key idea
+Which question needs the inverse normal command (InvN)?
+* The fastest $15\%$ of runners win a medal. What time do they need? :: The share is known and the value is not.
+- What percent of runners finish in under $50$ minutes? :: Here the value is known. ::: Chose InvN for a question that asks for an area.
+- What is the probability that a runner needs more than an hour? :: This asks for an area. ::: Did not see that a probability is the answer, not the input.
+- How many standard deviations is $50$ minutes from the mean? :: This needs only the $z$-score formula. ::: Mixed up the inverse normal with standardizing.
+~plan Sort the information: which one is given, the area or the value on the axis?
+>> [[normal 0 1 | -oo -1.0364 | lab ? | mean $\mu$ | in 15% | xl Time]] || The area is known and the boundary is wanted.
+>> InvN goes from an area to a value || This matches "$15\%$" given and "what time" asked.
+~rule Inverse normal
+~check The other three give a time and never a share.
+@@mcq Common mistake
+%% sketch
+The top $20\%$ of scores get an A. Scores are normal. Which area on the left do you enter in InvN to find the lowest A?
+* $0.8$ :: The area on the left of the boundary is $1 - 0.2$.
+- $0.2$ :: This gives a score below the mean. ::: Entered the area on the right.
+- $0.3$ :: The area must start at the far left. ::: Entered the area between the mean and the boundary.
+- $0.6$ :: Only one tail is cut off. ::: Took away $0.2$ at both ends.
+~plan InvN counts from the far left, so turn "top" into the share below.
+>> [[normal 0 1 | -oo 0.8416 | lab lowest_A | mean $\mu$ | in 0.8 | xl Score]] || The A grades are the unshaded $20\%$ on the right.
+>> $1 - 0.2 = 0.8$ || Take the top share from the whole area.
+~rule Complement rule | the event is getting an A
+~rule Inverse normal
+~check The boundary must be above the mean, so its area on the left must be more than $0.5$.
+@@mcq First step
+The heights of some plants are normal with an unknown mean $\mu$ and standard deviation $5$ cm. You know that $30\%$ of the plants are shorter than $40$ cm. What do you find first?
+* The $z$-score with an area of $0.3$ on its left :: It needs no mean or standard deviation.
+- $\mu = \dfrac{40}{0.3}$ :: A share of the plants is not a share of the height. ::: Treated the percent as part of the mean.
+- InvN with area $0.3$, $\sigma = 5$, $\mu = 40$ :: $40$ is not the mean. ::: Used the given value in place of the mean.
+- $\mu = 40 + 0.3(5)$ :: $0.3$ is an area, not a number of standard deviations. ::: Used the area as a $z$-score.
+~plan The mean is missing, so the calculator cannot use the real scale yet. Use the standard scale.
+>> [[normal 0 1 | -oo -0.5244 | lab 40 | mean $\mu$ | in 0.3 | xl Height (cm)]] || $40$ cm is at the point with $30\%$ of the area on its left.
+>> $z = -0.524 \; (-0.524400\ldots)$ || Use InvN with area $0.3$, $\sigma = 1$, $\mu = 0$.
+~rule Inverse normal
+>> $-0.524400\ldots = \dfrac{40 - \mu}{5}$ || Then one equation gives the mean.
+~rule Standard score | $x = 40$, $\sigma = 5$
+~check Fewer than half are below $40$ cm, so $z$ should be negative.
+?? near(invn(0.3,0,1),-0.524)
+@@mcq Conclusion
+%% sketch
+A normal variable has mean $65$, and $15\%$ of its values are above $74$. What is the standard deviation, to 3 significant figures?
+* $8.68$ :: $z = 1.036$ matches a distance of $9$.
+- $-8.68$ :: A standard deviation is never negative. ::: Used the $z$-score of the lower tail.
+- $9.33$ :: Use the $z$-score, not a product. ::: Multiplied $9$ by the $z$-score.
+- $60$ :: $0.15$ is an area. ::: Divided the distance by the area.
+~plan The distance $74 - 65$ is known in units. Find it in standard deviations too.
+>> [[normal 65 8.6836 | 74 oo | in 15%]] || The boundary has $85\%$ of the area on its left.
+>> $z = 1.036 \; (1.03643\ldots)$ || Use InvN with area $0.85$, $\sigma = 1$, $\mu = 0$.
+~rule Inverse normal
+>> $\sigma = \dfrac{74 - 65}{1.03643\ldots} = 8.68$ || Solve $z = \dfrac{x - \mu}{\sigma}$ for $\sigma$.
+~rule Standard score | $x = 74$, $\mu = 65$
+~check About $16\%$ would be above one standard deviation, so $\sigma$ should be just under $9$.
+?? near(9/invn(0.85,0,1),8.68)
+@@mcq Exam style
+$X$ is normal with mean $82$ and standard deviation $7$. What is the 30th percentile of $X$?
+* $78.3$ :: $30\%$ of the values are below this.
+- $85.7$ :: This has $70\%$ below it. ::: Used the area on the right.
+- $24.6$ :: This is $30\%$ of the mean. ::: Took a percent of the mean.
+- $79.9$ :: This moves $0.3$ standard deviations down. ::: Used $0.3$ as the $z$-score.
+~plan A percentile is an area on the left, so InvN can take it as it is.
+>> [[normal 82 7 | -oo 78.33 | lab ? | in 30% | xl $x$]]
+>> $78.3 \; (78.3291\ldots)$ || Use InvN with tail Left, area $0.3$, $\sigma = 7$, $\mu = 82$.
+~rule Inverse normal
+~rule Percentile
+~check The value is about half a standard deviation below the mean, as the 30th percentile should be.
+?? near(invn(0.3,82,7),78.3) and near(invn(0.7,82,7),85.7) and near(82-0.3*7,79.9)
+@@frq Basic | Jars of honey
+%% sketch
+The mass of honey in a jar is normal with mean $250$ g and standard deviation $6$ g.
+(a) [2] Find the 90th percentile of the masses.
+~plan The 90th percentile has $90\%$ of the area on its left.
+>> [[normal 250 6 | -oo 257.69 | lab $x$ | in 90% | xl Mass (g)]]
+>> $P(X < x) = 0.9$ || Let $x$ be the 90th percentile and $X$ the mass of a jar. || M1
+~rule Percentile
+>> $x = 258 \; (257.689\ldots)$ g || Use InvN with tail Left, area $0.9$, $\sigma = 6$, $\mu = 250$. || A1
+~rule Inverse normal
+~check $258$ g is between one and two standard deviations above the mean.
+= $258$ g
+?? near(invn(0.9,250,6),258)
+(b) [2] The lightest $5\%$ of the jars are filled again. Below which mass is a jar filled again?
+~plan "Lightest" means the left tail, so its area goes straight into InvN.
+>> [[normal 250 6 | -oo 240.13 | lab $k$ | in 5% | xl Mass (g)]]
+>> $P(X < k) = 0.05$ || Let $k$ be the limit in grams. || M1
+~rule Normal probability | no lower limit, $b = k$
+>> $k = 240 \; (240.130\ldots)$ g || Use InvN with area $0.05$. || A1
+~rule Inverse normal
+~check The answer is on the left of the mean, as the lightest jars are.
+= $240$ g
+?? near(invn(0.05,250,6),240)
+@@frq On-level | Setting a machine
+%% sketch
+A machine fills cups with coffee. The volume is normal with standard deviation $3.2$ ml, and the mean $\mu$ can be set. The company wants only $10\%$ of the cups to have less than $200$ ml.
+(a) [2] Find the $z$-score of $200$ ml.
+~plan The share below $200$ ml is given, so the standard normal curve gives the $z$-score.
+>> [[normal 0 1 | -oo -1.2816 | lab 200 | mean $\mu$ | in 10% | xl Volume (ml)]]
+>> $P(Z < z) = 0.1$ || Let $Z$ be the standard normal variable. || M1
+~rule Inverse normal
+>> $z = -1.28 \; (-1.28155\ldots)$ || Use InvN with area $0.1$, $\sigma = 1$, $\mu = 0$. || A1
+~check $200$ ml is below the mean, so a negative $z$-score is right.
+= $-1.28$
+?? near(invn(0.1,0,1),-1.28)
+(b) [3] Find the mean that the company should set.
+~plan The $z$-score links the value, the mean and the standard deviation. Only the mean is unknown.
+>> $-1.28155\ldots = \dfrac{200 - \mu}{3.2}$ || Put the $z$-score into the formula. || M1
+~rule Standard score | $x = 200$, $\sigma = 3.2$
+>> $200 - \mu = -4.10096\ldots$ || Multiply both sides by $3.2$. || M1
+>> $\mu = 204 \; (204.100\ldots)$ ml || Subtract from $200$. || A1
+~check With $\mu = 204.1$, Ncd gives $P(X < 200) = 0.1$.
+= $204$ ml
+?? near(200-3.2*invn(0.1,0,1),204) and near(ncdf(-oo,200,204.100965,3.2),0.1)
+(c) [1] The company buys a machine with a smaller standard deviation. Should it set a higher or a lower mean to keep the $10\%$? Explain.
+~plan Keep the $z$-score fixed and see what happens to the distance between $200$ and $\mu$.
+>> Lower: $200$ ml must stay $1.28$ standard deviations below the mean, and each one is now shorter || Say how the distance changes. || R1
+~rule Value from a z-score | $x = 200$, $z = -1.28$
+~check With $\sigma = 1$ the mean would be only $201$ ml, which also saves coffee.
+= Lower
+?? near(200-invn(0.1,0,1),201.28)
+@@frq On-level | The middle of the times
+%% sketch
+The time that customers spend in a café is normal with mean $50$ minutes. The middle $80\%$ of customers stay between $38$ and $62$ minutes.
+(a) [3] Find the standard deviation.
+~plan Work out how much area is on the left of $62$. This gives its $z$-score.
+>> [[normal 50 9.3636 | 38 62 | in 80% | xl Time (minutes)]] || The remaining $20\%$ is shared by the two tails, so $90\%$ is on the left of $62$.
+>> $0.1 + 0.8 = 0.9$, so $z = 1.28 \; (1.28155\ldots)$ || Use InvN with area $0.9$, $\sigma = 1$, $\mu = 0$. || M1
+~rule Inverse normal
+~rule Normal curve symmetry
+>> $1.28155\ldots = \dfrac{62 - 50}{\sigma}$ || Put the $z$-score of $62$ into the formula. || M1
+~rule Standard score | $x = 62$, $\mu = 50$
+>> $\sigma = 9.36 \; (9.36364\ldots)$ minutes || Divide $12$ by the $z$-score. || A1
+~check The middle $80\%$ reaches further than one standard deviation, so $\sigma$ must be under $12$.
+= $9.36$ minutes
+?? near(12/invn(0.9,0,1),9.36)
+(b) [2] Find the probability that a customer stays longer than $70$ minutes.
+~plan The spread is known now, so this is an area question again.
+>> [[normal 50 9.3636 | 70 oo | xl Time (minutes)]]
+>> $P(X > 70)$ with $\sigma = 9.36364\ldots$ || Use the unrounded standard deviation. || M1
+~rule Normal probability | $a = 70$, no upper limit
+>> $= 0.0163 \; (0.0163429\ldots)$ || Use Ncd from $70$ to $10^{99}$ with $\mu = 50$. || A1
+~check $70$ is more than two standard deviations up, so the tail is below $2.5\%$.
+= $0.0163$
+?? near(ncdf(70,oo,50,12/invn(0.9,0,1)),0.0163)
+@@frq Advanced | Two unknowns
+%% sketch
+The lengths of a kind of fish are normal. $15\%$ of the fish are shorter than $12$ cm and $25\%$ are longer than $20$ cm.
+(a) [2] Find the $z$-scores of $12$ cm and $20$ cm.
+~plan Each length comes with a share, so each gives one $z$-score. Watch which side the share is on.
+>> [[density 0 34 0 | n 16.846 4.676 | under 2.8 12 15% | mark 12 12 | mark 20 20 | br 20 30.9 1 25% | noticks | xl Length (cm)]] || $75\%$ of the area is on the left of $20$ cm.
+>> $12$ cm: $z = -1.04 \; (-1.03643\ldots)$ || Use InvN with area $0.15$, $\sigma = 1$, $\mu = 0$. || A1
+~rule Inverse normal
+>> $20$ cm: $z = 0.674 \; (0.674489\ldots)$ || Use InvN with area $1 - 0.25 = 0.75$. || A1
+~check The signs differ, so the mean is between $12$ cm and $20$ cm.
+= $-1.04$ and $0.674$
+?? near(invn(0.15,0,1),-1.04) and near(invn(0.75,0,1),0.674)
+(b) [4] Find the mean and the standard deviation.
+~plan Two $z$-scores give two equations in $\mu$ and $\sigma$. Subtracting them removes $\mu$.
+>> $12 = \mu - 1.03643\ldots\sigma$ and $20 = \mu + 0.674489\ldots\sigma$ || Write each length from its $z$-score. || M1
+~rule Value from a z-score | $x = 12$ and $x = 20$
+>> $8 = 1.71092\ldots\sigma$ || Subtract the first equation from the second. || M1
+>> $\sigma = 4.68 \; (4.67583\ldots)$ cm || Divide by $1.71092\ldots$ || A1
+>> $\mu = 20 - 0.674489\ldots(4.67583\ldots) = 16.8 \; (16.8461\ldots)$ cm || Use one of the equations. || A1
+~check The first equation agrees: $16.846 - 1.0364(4.6758) = 12.0$.
+= $\mu = 16.8$ cm, $\sigma = 4.68$ cm
+?? near(8/(invn(0.75,0,1)-invn(0.15,0,1)),4.68) and near(20-invn(0.75,0,1)*8/(invn(0.75,0,1)-invn(0.15,0,1)),16.8)
+(c) [2] A net catches only fish between $15$ cm and $18$ cm. What share of the fish is this?
+~plan Use the two unrounded values from part (b) in Ncd.
+>> $P(15 < X < 18)$ with $\sigma = 4.67583\ldots$, $\mu = 16.8461\ldots$ || Write the area between the two lengths. || M1
+~rule Normal probability | $a = 15$, $b = 18$
+>> $= 0.251 \; (0.250971\ldots)$ || Use Ncd. || A1
+~check The band is $3$ cm wide, less than one standard deviation, so well under $68\%$ is right.
+= $0.251$, about a quarter
+?? near(ncdf(15,18,16.846195,4.675838),0.251)
