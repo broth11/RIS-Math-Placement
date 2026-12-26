@@ -30,6 +30,17 @@ def bpdf(n, p, k): return _b.pmf(k, n, p)
 def bcdf(n, p, k): return _b.cdf(k, n, p)
 def ncdf(lo, hi, m, s): return _n.cdf(float(hi), m, s) - _n.cdf(float(lo), m, s)
 def invn(area, m, s): return _n.ppf(area, m, s)
+def mean(xs): return sum(xs) / len(xs)
+def sd(xs):
+    "The sample standard deviation (divide by n - 1)."
+    return _f(sqrt(sum((x - mean(xs)) ** 2 for x in xs) / (len(xs) - 1)))
+def med(xs):
+    v, n = sorted(xs), len(xs)
+    return v[n // 2] if n % 2 else (v[n // 2 - 1] + v[n // 2]) / 2
+def five(xs):
+    "The five-number summary; the median is left out of both halves, as on the calculator."
+    v, n = sorted(xs), len(xs)
+    return [v[0], med(v[:n // 2]), med(v), med(v[(n + 1) // 2:]), v[-1]]
 def lin(xs, ys):
     "The least-squares line of the data: its slope, intercept and correlation."
     f = _l(xs, ys)

@@ -80,6 +80,8 @@ UNITS = {
     "p3": ("apc-unit3", 3, "Trigonometric and Polar Functions"),
     "p4": ("apc-unit4", 4, "More Topics on the Placement Test"),
     # AP Statistics (s): the Statistics & Data Science course, which follows Math Medic's Intro to Statistics, Units 1 to 6.
+    "s4": ("aps-unit4", 4, "Exploring Data for Two Variables"),
+    "s2": ("aps-unit2", 2, "Visualizing Data for One Variable"),
     "s6": ("aps-unit6", 6, "Analyzing Random Variables"),
     "s3": ("aps-unit3", 3, "Analyzing Data for One Variable"),
 }

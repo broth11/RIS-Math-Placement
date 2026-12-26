@@ -605,3 +605,16 @@ Line from the calculator | Statistics menu: lists, then CALC, REG, X, ax+b; "a" 
 Exponential model | $\hat{y} = ab^x$: start at $a$, then multiply by $b$ for each step of $1$ | A curve that grows by the same percent each step has a constant multiplier in place of a constant difference.
 Multiple regression model | $\hat{y} = a + b_1x_1 + b_2x_2$ | Each variable adds its own part to the prediction.
 Coefficient in multiple regression | the predicted change in $y$ for an increase of $1$ in that variable, with the others kept the same | The other terms do not move, so only this one changes the total.
+
+# Statistics: displays and summaries (AP Statistics, Unit 2)
+Comparing two dotplots | shape, center, variability and unusual values, with comparing words | A list of facts about each group is not a comparison; words such as "greater than" are.
+Left endpoint of a bar | a value on the edge belongs to the bar on its right | Each value must be counted once, so one of the two bars has to take it.
+Relative frequency histogram | $\text{relative frequency} = \dfrac{\text{count in the interval}}{\text{number of values}}$ | Percents make groups of different sizes comparable.
+Resistant measure | the median and the IQR hardly change with an extreme value; the mean, SD and range do | Only the order of the middle values counts for the median and the IQR, not how far away the ends are.
+Mean and shape | the mean is pulled toward the long tail; in a symmetric distribution mean and median are about equal | Far values add a lot to the total but count as only one value for the median.
+Sample standard deviation | $s_x = \sqrt{\dfrac{\sum(x - \bar{x})^2}{n - 1}}$ | It is a typical distance from the mean: square the distances, average them, and take the root to return to the units.
+Statistics from the calculator | Statistics menu: list, CALC, 1VAR gives $\bar{x}$, $s_x$, Q1, Med, Q3 | It uses every value in the list, so there is no long working to go wrong.
+Choosing summary measures | symmetric with no outliers: mean and SD; skewed or with outliers: median and IQR | Extreme values distort the mean and SD, so use them only when there are none.
+1.5 times IQR rule | outlier if below $Q_1 - 1.5\,\text{IQR}$ or above $Q_3 + 1.5\,\text{IQR}$ | It measures how far a value is from the middle half, in units of that half's width.
+Boxplot | box from $Q_1$ to $Q_3$, line at the median, whiskers to the last values that are not outliers | It draws the five-number summary, so each part holds about a quarter of the data.
+Pie chart angle | $\text{angle} = \text{relative frequency} \times 360^\circ$ | The full circle stands for $100\%$, so each group gets the same share of the angle.

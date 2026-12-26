@@ -165,6 +165,7 @@ details>div{padding:2px 0 4px}
 .go{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:40px 0 0;padding:20px;border-radius:14px;background:var(--surface);border:1px solid var(--line)}
 .go p{flex:1 1 300px;margin:0}
 .nav2{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:20px}
+.tb{position:relative;overflow-x:auto;margin:14px 0}.tb table{margin:0!important}
 .lesson table,.txt table{border-collapse:collapse;margin:14px 0;width:100%;font-size:17px}
 .lesson th,.lesson td,.txt th,.txt td{border:1px solid var(--line);padding:9px 12px;text-align:left;background:var(--surface)}
 .lesson th,.txt th{font:600 15px var(--ui);background:var(--accent-soft)}
@@ -285,6 +286,7 @@ details>div{padding:2px 0 4px}
  .stops{order:9;flex:1 0 100%}
 }
 @media(max-width:600px){
+  .tb th,.tb td{padding:7px 8px}
  .hint.top{margin-inline:auto}.hint.top span{font-size:13px;gap:6px;padding:6px 10px 6px 8px}.hint.top svg{width:17px;height:17px}.hint.top~.sp{display:none}
  .draft{display:none}
  .prac,.pane.prac{height:auto;min-height:100dvh;overflow:visible}

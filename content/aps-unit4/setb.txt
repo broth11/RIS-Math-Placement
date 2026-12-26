@@ -1,0 +1,423 @@
+@@mcq 1 | Exam style
+A library records its $500$ visitors on one day.
+
+| ¦ Borrowed ¦ Did not borrow
+| Adult ¦ $135$ ¦ $165$
+| Child ¦ $140$ ¦ $60$
+
+Which question has the answer $70\%$?
+* What percent of the children borrowed something? :: $140$ of the $200$ children.
+- What percent of the visitors were children who borrowed something? :: That is $\dfrac{140}{500} = 28\%$. ::: Mixed up joint and conditional.
+- What percent of the borrowers were children? :: That is $\dfrac{140}{275} = 50.9\%$. ::: Turned the condition around.
+- What percent of the visitors borrowed something? :: That is $\dfrac{275}{500} = 55\%$. ::: Ignored the difference between adults and children.
+~plan Work out the totals first. Then test each question by asking what its denominator is.
+>> Children: $140 + 60 = 200$ || Add the row for children.
+~rule Two-way table totals
+>> $\dfrac{140}{200} = 70\%$ || Divide the borrowers among the children by all the children.
+~rule Conditional relative frequency | $140$ out of $200$
+~check For adults the same question gives $\dfrac{135}{300} = 45\%$, so $70\%$ belongs to the children only.
+?? 135+165+140+60==500 and Rational(140,200)==Rational(7,10) and near(Rational(140,275),0.509) and Rational(135,300)==Rational(45,100)
+@@mcq 2 | Key idea
+Two bars of a segmented bar graph are split in exactly the same places. What does this say about the two variables?
+* There is no association between them in this sample. :: The group makes no difference to the percents.
+- There is a perfect association between them. :: That would need very different bars. ::: Took "exactly the same" as a strong link.
+- The two groups have the same number of people. :: The bars show only percents. ::: Read bars as counts.
+- The categories are all equally common. :: The parts inside a bar may still differ. ::: Compared inside a bar in place of between bars.
+~plan Imagine that you are told the group of one person. Ask if your guess about the other variable changes.
+>> Same splits, same percents, so the group gives no information || Compare bar with bar.
+~rule Association of categories
+~check For example, $30\%$ and $70\%$ in both bars: your guess for either group is the same.
+@@mcq 3 | First step
+You are given a scatterplot of the number of pages and the price of $25$ books, and asked to describe the relationship. What do you do first?
+* Look at the overall pattern from left to right for its direction and form :: Start with the whole cloud of points.
+- Find the most expensive book :: One point is not the pattern. ::: Started with a single value.
+- Join the points in order :: A scatterplot is not a line graph. ::: Treated separate books as one path.
+- Find the mean price :: This uses one variable only. ::: Studied one variable in place of the relationship.
+~plan A description moves from the big picture to the details: pattern first, unusual points after.
+>> Direction, form, strength, then unusual features || Go through the list in this order.
+~rule Describing a scatterplot
+~check An outlier can be named only when you know the pattern that it leaves, so it cannot come first.
+@@mcq 4 | Common mistake
+For $20$ students, the correlation between height in centimeters and arm length in centimeters is $r = 0.88$. The heights are changed to inches by dividing by $2.54$. What is $r$ now?
+* $0.88$ :: $r$ does not depend on units.
+- $0.346$ :: Only values with units are divided. ::: Divided $r$ by $2.54$.
+- $2.24$ :: $r$ can never be greater than $1$. ::: Multiplied $r$ by $2.54$.
+- It cannot be found without the data. :: The change of units has no effect at all. ::: Did not use the properties of $r$.
+~plan Ask whether the picture changes when the numbers on one axis are replaced by other units.
+>> The points keep their places, so $r = 0.88$ || Only the labels on the axis change.
+~rule Properties of r
+~check $r$ is built from $z$-scores, and a person has the same $z$-score for height in both units.
+?? near(0.88/2.54,0.346) and near(0.88*2.54,2.24)
+@@mcq 5 | Exam style
+A line that predicts the monthly water bill $y$, in baht, from the number of people $x$ in a home is $\hat{y} = 85 + 62x$. Which statement is right?
+* Each extra person raises the predicted bill by $62$ baht. :: The slope is the change for $1$ more person.
+- Each extra person raises the predicted bill by $85$ baht. :: $85$ is the prediction for $0$ people. ::: Swapped slope and intercept.
+- A home with $1$ person has a predicted bill of $62$ baht. :: It is $85 + 62 = 147$ baht. ::: Left out the intercept.
+- $62\%$ of the homes have a bill above $85$ baht. :: The line says nothing about percents of homes. ::: Read the slope as a percent.
+~plan Compare the predictions for $x$ people and $x + 1$ people.
+>> $62$ baht for each person || Read the number that multiplies $x$, with its units.
+~rule Slope of a regression line | $b = 62$
+~check $2$ people: $209$ baht. $3$ people: $271$ baht. The difference is $62$.
+?? 85+62*2==209 and 85+62*3==271 and 85+62==147
+@@mcq 6 | Conclusion
+The table shows the mass of a crystal each day.
+
+| Day ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$
+| Mass (g) ¦ $5.0$ ¦ $6.1$ ¦ $7.1$ ¦ $8.0$ ¦ $9.1$
+
+Which model fits best, and why?
+* Linear, because the mass grows by about $1$ g each day :: The differences are $1.1$, $1.0$, $0.9$, $1.1$.
+- Exponential, because the mass always grows :: Lines can grow as well. ::: Thought that growth means exponential.
+- Exponential, because the ratios are all equal :: The ratios fall from $1.22$ to $1.14$. ::: Did not check the ratios.
+- Neither, because the differences are not all exactly $1$ :: Real data vary a little. ::: Expected a perfect pattern.
+~plan Test both patterns: equal differences for a line, equal ratios for an exponential model.
+>> $1.1$, $1.0$, $0.9$, $1.1$ || Subtract neighbors. They stay near $1$.
+~rule Linear function
+>> $1.22$, $1.16$, $1.13$, $1.14$ || Divide neighbors. They get smaller.
+~rule Exponential model
+~check Starting at $5$ g and adding $1$ g a day gives $9$ g on day $5$, close to $9.1$ g.
+?? near([6.1-5,7.1-6.1,8-7.1,9.1-8],[1.1,1.0,0.9,1.1]) and near([6.1/5,7.1/6.1,8/7.1,9.1/8],[1.22,1.16,1.13,1.14])
+@@mcq 7 | First step
+Predicted electric bill $= 150 + 9(\text{fan hours}) + 32(\text{cooling hours})$. Two homes have the same number of fan hours. How do you find the difference in their predicted bills most quickly?
+* Multiply $32$ by the difference in cooling hours :: The other parts are the same and cancel.
+- Work out $150 + 9 + 32$ :: This is the bill for $1$ hour of each. ::: Added the numbers of the model.
+- Multiply $9$ by the difference in cooling hours :: $9$ belongs to the fan. ::: Used the wrong coefficient.
+- Add $150$ to the difference in cooling hours :: The constant is the same for both homes. ::: Counted a part that cancels.
+~plan Write the two predictions under each other and cross out the parts that are equal.
+>> $32 \times (\text{difference in cooling hours})$ || Only this part is left.
+~rule Coefficient in multiple regression | $b_2 = 32$
+~check With $10$ fan hours and $3$ or $5$ cooling hours the bills are $336$ and $400$ baht, and $32 \times 2 = 64$.
+?? 150+90+96==336 and 150+90+160==400
+@@frq 1 | On-level | Allergy and pollen
+A clinic asks $250$ people if they have an allergy to pollen. Of the $150$ people who live in the city, $48$ have the allergy. Of the $100$ people who live in the country, $17$ have it.
+(a) [3] Make a two-way table with totals.
+~plan Use the area for the rows. The missing cells come from subtracting inside each row.
+>> City: $150 - 48 = 102$ without. Country: $100 - 17 = 83$ without || Complete the rows. || M1
+~rule Two-way table totals
+>> $48 + 17 = 65$ and $102 + 83 = 185$ || Add the columns. || M1
+
+| ¦ Allergy ¦ No allergy ¦ Total
+| City ¦ $48$ ¦ $102$ ¦ $150$
+| Country ¦ $17$ ¦ $83$ ¦ $100$
+| Total ¦ $65$ ¦ $185$ ¦ $250$
+
+>> The grand total is $250$ || Write the totals in the margins. || A1
+~check $65 + 185 = 250$, which agrees with the number of people asked.
+= City $48, 102$; country $17, 83$; totals $65, 185$
+?? 150-48==102 and 100-17==83 and 48+17==65 and 102+83==185 and 65+185==250
+(b) [1] What percent of the $250$ people live in the city and have the allergy?
+~plan "And" with everyone as the group means one cell over the grand total.
+>> $\dfrac{48}{250} = 19.2\%$ || Divide the cell by $250$. || A1
+~rule Joint relative frequency | $48$ out of $250$
+~check A fifth of $250$ is $50$, so just under $20\%$ is right.
+= $19.2\%$
+?? near(Rational(48,250),0.192)
+(c) [2] Does the allergy seem to be associated with the area? Use percents.
+~plan Find the percent with the allergy in each area and compare.
+>> City: $\dfrac{48}{150} = 32\%$, country: $\dfrac{17}{100} = 17\%$ || Use the row totals. || M1
+~rule Conditional relative frequency | $48$ out of $150$, then $17$ out of $100$
+>> Yes, a greater percent of the city people have the allergy || Compare in context. || A1
+~check With no association, both areas would be near the overall value, $\dfrac{65}{250} = 26\%$.
+= Yes: $32\%$ in the city and $17\%$ in the country
+?? Rational(48,150)==Rational(32,100) and Rational(65,250)==Rational(26,100)
+@@frq 2 | On-level | Choosing a language
+In a school, $90$ students in Grade 6 and $60$ students in Grade 11 choose a language class.
+
+| ¦ Chinese ¦ Japanese ¦ French
+| Grade 6 ¦ $45$ ¦ $27$ ¦ $18$
+| Grade 11 ¦ $18$ ¦ $27$ ¦ $15$
+
+(a) [3] Find the percents that a segmented bar graph would show for each grade.
+~plan One bar for each grade. Divide the three counts by the size of the grade.
+>> Grade 6: $\dfrac{45}{90} = 50\%$, $\dfrac{27}{90} = 30\%$, $\dfrac{18}{90} = 20\%$ || Use $90$ as the total. || A1
+~rule Conditional relative frequency
+>> Grade 11: $\dfrac{18}{60} = 30\%$, $\dfrac{27}{60} = 45\%$, $\dfrac{15}{60} = 25\%$ || Use $60$ as the total. || A1
+>> [[segbar Chinese Japanese French | Grade_6 50 30 20 | Grade_11 30 45 25 | xl Percent]] || Draw the bars from these percents. || A1
+~check Each list of three adds up to a full bar of $100\%$.
+= Grade 6: $50\%$, $30\%$, $20\%$; Grade 11: $30\%$, $45\%$, $25\%$
+?? Rational(45,90)==Rational(1,2) and Rational(27,90)==Rational(3,10) and Rational(27,60)==Rational(45,100) and Rational(15,60)==Rational(1,4)
+(b) [2] A student says, "Japanese is equally popular in both grades, because $27$ students choose it in each." Correct the statement.
+~plan The grades have $90$ and $60$ students, so equal counts are different percents.
+>> $30\%$ of Grade 6 but $45\%$ of Grade 11 choose Japanese || Use the percents from (a). || M1
+~rule Comparing groups
+>> Japanese is more popular in Grade 11 || State the correct comparison. || A1
+~check If Grade 6 liked it as much as Grade 11 does, $0.45 \times 90 \approx 41$ students would choose it, not $27$.
+= Japanese is more popular in Grade 11: $45\%$ compared with $30\%$
+?? near(0.45*90,40.5)
+(c) [1] Is there an association between grade and language in this school?
+~plan Look at the two bars once more: are the splits alike or not?
+>> Yes, the percents for the languages change from Grade 6 to Grade 11 || Give the reason. || A1
+~rule Association of categories
+~check Chinese goes from the most popular language in Grade 6 to the second place in Grade 11.
+= Yes, the percents differ between the grades
+?? 50!=30
+@@frq 3 | On-level | Bridges
+The scatterplot shows the length and the building time of $10$ bridges.
+
+[[scatter 0 400 50 0 60 10 | dots 40,8 70,11 100,16 130,17 160,23 200,26 240,33 280,35 320,42 | open 340,14 | xl Length (m) | yl Building time (months)]]
+
+(a) [3] Describe the relationship in context, without the open point.
+~plan Say something about direction, form and strength, and name the two variables.
+>> Positive: longer bridges tend to take more time to build || Give the direction in context. || A1
+>> Linear || Give the form. || A1
+>> Strong: the points are close to a line || Give the strength. || A1
+~rule Describing a scatterplot
+~check $40$ m takes $8$ months and $320$ m takes $42$ months, with a steady rise between them.
+= Strong, positive, linear: longer bridges tend to take longer to build
+?? True
+(b) [2] Describe the open point and compare it with the pattern.
+~plan Read its two values, then look at what the other bridges suggest for that length.
+>> It is $340$ m long and was built in $14$ months || Read the graph. || A1
+>> The pattern suggests about $44$ months, so it was built much faster than expected || Compare with the pattern. || A1
+~rule Outlier
+~check Its building time is not unusual by itself, since short bridges take $11$ to $17$ months.
+= $340$ m in only $14$ months, far below the pattern
+?? near(lin([40,70,100,130,160,200,240,280,320],[8,11,16,17,23,26,33,35,42])[0]*340+lin([40,70,100,130,160,200,240,280,320],[8,11,16,17,23,26,33,35,42])[1],43.6,0.02)
+(c) [1] Would $r$ be closer to $1$ with or without the open point?
+~plan $r$ is near $1$ only if all the points stay close to one rising line.
+>> Without it, because the other points are close to a line || Give the answer with its reason. || R1
+~rule Correlation coefficient
+~check With the point, the line is pulled down on the right and misses many of the bridges.
+= Without it
+?? lin([40,70,100,130,160,200,240,280,320],[8,11,16,17,23,26,33,35,42])[2]>lin([40,70,100,130,160,200,240,280,320,340],[8,11,16,17,23,26,33,35,42,14])[2]
+@@frq 4 | Advanced | Chocolate and prizes
+For $12$ countries, a student finds $r = 0.79$ between the chocolate eaten per person and the number of science prizes per million people.
+(a) [2] Interpret $r$ in context.
+~plan Turn the sign and the size into words about countries.
+>> A fairly strong, positive, linear relationship || Read the value. || A1
+>> Countries that eat more chocolate per person tend to have more prizes per million people || Use both variables. || A1
+~rule Correlation coefficient
+~check The value is well above $0$ but not close to $1$, so some countries lie far from the line.
+= Fairly strong, positive, linear: more chocolate goes with more prizes
+?? True
+(b) [2] The student writes, "Eating chocolate makes people better at science." Explain why this does not follow, with another variable that could explain the link.
+~plan Look for something that helps both chocolate sales and science.
+>> Correlation does not show causation || Name the problem. || R1
+~rule Association and cause
+>> Richer countries can buy more chocolate and also spend more on schools and research || Say how one variable affects both. || R1
+~check The data describe whole countries, so they do not even say if the prize winners eat chocolate.
+= Correlation is not causation; the wealth of a country may explain both
+?? True
+(c) [2] One country with much chocolate and very few prizes is removed. The points left lie closer to a rising line. How does $r$ change? Another student changes "per million people" to "per $100\,000$ people". How does that change $r$?
+~plan Treat the two changes separately. One removes a point from the pattern, the other changes a unit.
+>> Removing the point makes $r$ larger, closer to $1$ || The points left are closer to a rising line. || A1
+~rule Outlier
+>> The new unit does not change $r$ || Units have no effect. || A1
+~rule Properties of r
+~check Dividing every $y$-value by $10$ only gives the axis new numbers.
+= $r$ moves closer to $1$; the change of unit has no effect
+?? True
+@@frq 5 | On-level | Growing bamboo
+A gardener measures a bamboo plant on six days.
+
+| Day ¦ $4$ ¦ $6$ ¦ $7$ ¦ $9$ ¦ $11$ ¦ $13$
+| Height (cm) ¦ $21$ ¦ $25$ ¦ $28$ ¦ $30$ ¦ $35$ ¦ $37$
+
+(a) [2] Find the regression line for predicting height from the day. Give both values to $2$ decimal places.
+~plan The day explains the height, so the days go into List 1.
+>> Slope $1.79518\ldots$, intercept $14.3734\ldots$ || Use CALC, REG, X, ax+b. || M1
+~rule Line from the calculator
+>> $\hat{y} = 14.37 + 1.80x$ || Let $x$ be the day and $\hat{y}$ the predicted height. || A1
+~check On day $9$ the line gives $30.57$ cm, close to the measured $30$ cm.
+= $\hat{y} = 14.37 + 1.80x$
+?? near(lin([4,6,7,9,11,13],[21,25,28,30,35,37])[0],1.79518,1e-5) and near(lin([4,6,7,9,11,13],[21,25,28,30,35,37])[1],14.3734,1e-5) and near(14.37+1.8*9,30.57)
+(b) [2] Predict the height on day $10$, to $1$ decimal place.
+~plan Day $10$ lies inside the data, so the line can be used.
+>> $14.37 + 1.80(10)$ || Put $x = 10$ into the line. || M1
+~rule Least-squares line | $a = 14.37$, $b = 1.80$, $x = 10$
+>> $= 32.4 \; (32.37)$ || Add and round. || A1
+~check The heights on days $9$ and $11$ are $30$ and $35$ cm, and the middle of these is $32.5$ cm.
+= $32.4$ cm
+?? near(14.37+1.8*10,32.37)
+(c) [2] Interpret the intercept in context, and say if it is reliable.
+~plan Put day $0$ into the line, then compare day $0$ with the data.
+>> On day $0$ the predicted height is $14.37$ cm || Read the intercept. || A1
+~rule Intercept of a regression line | $a = 14.37$
+>> It is not very reliable, because the first measurement was on day $4$ || Check the range. || R1
+~rule Line of fit predictions
+~check Four days at $1.80$ cm a day before day $4$ take $7.2$ cm off about $21.6$ cm, which leaves $14.4$ cm.
+= $14.37$ cm on day $0$; not very reliable, since the data start on day $4$
+?? near(1.8*4,7.2) and near(21.57-7.2,14.37)
+@@frq 6 | On-level | Medicine in the blood
+A nurse measures the amount of a medicine in the blood each hour.
+
+| Hour ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$
+| Amount (mg) ¦ $50$ ¦ $41$ ¦ $33$ ¦ $27$ ¦ $22.5$ ¦ $18$
+
+(a) [2] The residual plot is for the regression line. What does it show about the line?
+
+[[scatter 0 6 1 -4 4 1 | zero | dots 0,2.26 1,-0.41 2,-2.08 3,-1.75 4,0.08 5,1.9 | xl Hour | yl Residual (mg)]]
+~plan Go from left to right and ask if the residuals follow a shape.
+>> The residuals fall and then rise, like a U || Describe the shape. || A1
+>> The line is not a suitable model || Draw the conclusion. || A1
+~rule Residual plot
+~check The hourly drops are $9$, $8$, $6$, $4.5$ and $4.5$ mg, so the data flatten out while a line cannot.
+= A curved pattern, so a line is not suitable
+?? near([50-41,41-33,33-27,27-22.5,22.5-18],[9,8,6,4.5,4.5]) and near(41-(47.738-6.32857),-0.4094) and near(18-(47.738-6.32857*5),1.9049)
+(b) [3] Find an exponential model with your calculator and predict the amount after $7$ hours. Give the amount to $1$ decimal place.
+~plan Use the exponential regression, then put $x = 7$ into the model with its full values.
+>> $49.9703\ldots$ and $0.816183\ldots$ || Use CALC, REG, EXP, $ab^x$. || M1
+~rule Exponential model
+>> $\hat{y} = 50.0(0.816)^x$ || Round both to $3$ significant figures. || A1
+>> $49.9703\ldots \times (0.816183\ldots)^7 = 12.1 \; (12.0565\ldots)$ || Use $x = 7$. || A1
+~check Two more steps from $18$ mg give $18 \times 0.816^2 = 12.0$.
+= $\hat{y} = 50.0(0.816)^x$; about $12.1$ mg
+?? near(expfit([0,1,2,3,4,5],[50,41,33,27,22.5,18])[0],49.9703,3e-6) and near(expfit([0,1,2,3,4,5],[50,41,33,27,22.5,18])[1],0.816183,2e-6) and near(expfit([0,1,2,3,4,5],[50,41,33,27,22.5,18])[0]*expfit([0,1,2,3,4,5],[50,41,33,27,22.5,18])[1]**7,12.0565,1e-4) and near(18*0.816**2,12.0)
+(c) [1] What percent of the medicine leaves the blood each hour, by the model?
+~plan The multiplier $0.816$ is the part that stays.
+>> $1 - 0.816 = 0.184$, so $18.4\%$ || Find the part that is lost. || A1
+~rule Exponential decay | $1 - r = 0.816$
+~check In the first hour, $\dfrac{9}{50} = 18\%$ left the blood.
+= $18.4\%$
+?? near(1-0.816,0.184) and 9/50==0.18
+@@frq 7 | On-level | Hotel rooms
+A travel website predicts the price of a hotel room in baht: predicted price $= 900 + 420(\text{stars}) - 35(\text{distance})$, with the distance to the beach in kilometers.
+(a) [2] Hotel P has $4$ stars and is $6$ km from the beach. It costs $2550$ baht. Find its residual.
+~plan Find the predicted price, then compare it with the real one.
+>> $900 + 420(4) - 35(6) = 2370$ || Put in the values. || M1
+~rule Multiple regression model | $x_1 = 4$, $x_2 = 6$
+>> $2550 - 2370 = 180$ || Take actual minus predicted. || A1
+~rule Residual | actual $2550$, predicted $2370$
+~check The room is more expensive than the model expects, which fits a residual above $0$.
+= $180$ baht
+?? 900+420*4-35*6==2370 and 2550-2370==180
+(b) [2] Interpret the coefficient $-35$ in context.
+~plan Move a hotel $1$ km farther from the beach and keep its stars.
+>> For hotels with the same number of stars, each extra kilometer from the beach || Name the change and what stays the same. || M1
+~rule Coefficient in multiple regression | $b_2 = -35$
+>> Lowers the predicted price by $35$ baht || Give the size and direction. || A1
+~check Hotel P at $7$ km would have a predicted price of $2335$ baht, $35$ less than before.
+= For the same stars, each extra kilometer lowers the predicted price by $35$ baht
+?? 2370-35==2335
+(c) [2] Hotel Q has $1$ star more than Hotel P but the same predicted price. How far is it from the beach?
+~plan The extra star adds $420$ baht. The extra distance must take away the same amount.
+>> $35d = 420$, so $d = 12$ || Let $d$ be the extra distance in kilometers. || M1
+~rule Coefficient in multiple regression
+>> $6 + 12 = 18$ km || Add the distance of Hotel P. || A1
+~check For $5$ stars and $18$ km the model gives $900 + 2100 - 630 = 2370$ baht.
+= $18$ km
+?? 420/35==12 and 900+2100-630==2370
+@@frq 1,2 | Multistage | Help after school
+A school offers help after class. The table shows $280$ students, with their level and whether they come.
+
+| ¦ Comes ¦ Does not come ¦ Total
+| Beginner ¦ $63$ ¦ $27$ ¦ $90$
+| Middle ¦ $60$ ¦ $60$ ¦ $120$
+| Advanced ¦ $21$ ¦ $49$ ¦ $70$
+
+(a) [2] What percent of the students who come are beginners?
+~plan The group is "students who come", so add up that column first.
+>> $\dfrac{63}{63 + 60 + 21} = \dfrac{63}{144}$ || Divide by the column total. || M1
+~rule Conditional relative frequency | $63$ out of $144$
+>> $= 43.75\%$ || Change to a percent. || A1
+~check Beginners are the largest of the three numbers in the column, but less than half of $144$.
+= $43.75\%$
+?? 63+60+21==144 and Rational(63,144)==Rational(4375,10000)
+(b) [3] Find the percent that comes for each level, and sketch a segmented bar graph.
+~plan Now each level is a group and gets its own bar.
+>> $\dfrac{63}{90} = 70\%$, $\dfrac{60}{120} = 50\%$, $\dfrac{21}{70} = 30\%$ || Divide by each row total. || M1
+~rule Conditional relative frequency
+>> The parts that do not come are $30\%$, $50\%$ and $70\%$ || Fill up to $100\%$. || A1
+>> [[segbar Comes Does_not | Beginner 70 30 | Middle 50 50 | Advanced 30 70 | xl Percent]] || Draw one bar for each level. || A1
+~check The table gives $\dfrac{49}{70}$ for advanced students who do not come, which is $70\%$ too.
+= Beginner $70\%$, middle $50\%$, advanced $30\%$
+?? Rational(63,90)==Rational(7,10) and Rational(21,70)==Rational(3,10) and Rational(49,70)==Rational(7,10)
+(c) [2] Describe the association.
+~plan Follow the first part of the bars from beginner to advanced.
+>> The higher the level, the smaller the percent that comes || State the direction. || A1
+>> It falls from $70\%$ to $50\%$ to $30\%$ || Support it with values. || A1
+~rule Association of categories
+~check Each step up in level lowers the percent by the same $20$ points.
+= Higher levels come less often: $70\%$, $50\%$, $30\%$
+?? 70-50==20 and 50-30==20
+(d) [2] A teacher finds that students who come have lower test scores than students who do not, and says, "The help lowers scores." Give a better explanation.
+~plan Use part (c) to see who comes.
+>> Beginners come more often, and they had lower scores before the help || Name the other variable. || R1
+~rule Association and cause
+>> To judge the help, compare students of the same level, or assign the help at random || Suggest a fair comparison. || R1
+~check A hospital works the same way: people inside are less healthy than people outside, but the hospital is not the reason.
+= The level explains it: beginners come more and already have lower scores
+?? True
+@@frq 3,4,5 | Multistage | Bicycle stations
+A city records how many docks each bicycle station has, $x$, and how many bicycles are taken in an hour, $y$.
+
+| $x$ ¦ $6$ ¦ $10$ ¦ $12$ ¦ $15$ ¦ $18$ ¦ $20$
+| $y$ ¦ $9$ ¦ $14$ ¦ $17$ ¦ $24$ ¦ $29$ ¦ $31$
+
+(a) [2] Draw a scatterplot of the data.
+~plan The number of docks explains the number of bicycles taken, so it goes across.
+>> Plot $(6, 9)$, $(10, 14)$, $(12, 17)$, $(15, 24)$, $(18, 29)$, $(20, 31)$ || One point for each station. || M1
+>> [[scatter 0 24 4 0 40 10 | dots 6,9 10,14 12,17 15,24 18,29 20,31 | xl Number of docks | yl Bicycles in an hour]] || Label the axes. || A1
+~rule Describing a scatterplot
+~check Six columns in the table and six points on the graph.
+= Six points rising from $(6, 9)$ to $(20, 31)$
+?? True
+(b) [2] Find $r$ to $3$ decimal places and interpret it.
+~plan Let the calculator find $r$, then say what it means for stations.
+>> $r = 0.994 \; (0.994229\ldots)$ || Use CALC, REG, X, ax+b. || A1
+~rule Line from the calculator
+>> Strong, positive and linear: stations with more docks tend to have more bicycles taken || Interpret in context. || A1
+~rule Correlation coefficient
+~check Every station with more docks also has more bicycles taken, which supports a high positive value.
+= $r = 0.994$: a strong, positive, linear relationship
+?? near(lin([6,10,12,15,18,20],[9,14,17,24,29,31])[2],0.994229,2e-6)
+(c) [3] Find the regression line, with values to $3$ significant figures, and predict $y$ for a station with $14$ docks.
+~plan Read slope and intercept from the same screen, then use $x = 14$.
+>> $\hat{y} = -1.85 + 1.67x$ || Round the two values. || A1
+~rule Line from the calculator
+>> $-1.85 + 1.67(14)$ || Put $x = 14$ into the line. || M1
+~rule Least-squares line | $a = -1.85$, $b = 1.67$, $x = 14$
+>> $= 21.5 \; (21.53)$ || Work it out. || A1
+~check It is between the values for $12$ and $15$ docks, $17$ and $24$.
+= $\hat{y} = -1.85 + 1.67x$; about $21.5$ bicycles
+?? near(lin([6,10,12,15,18,20],[9,14,17,24,29,31])[0],1.67) and near(lin([6,10,12,15,18,20],[9,14,17,24,29,31])[1],-1.85) and near(-1.85+1.67*14,21.53)
+(d) [3] The city plans to add $10$ docks to a quiet station and expects about $17$ more bicycles taken each hour. Where does $17$ come from, and why may it not happen?
+~plan Connect $17$ with the slope. Then ask if building docks causes people to ride.
+>> $1.67 \times 10 = 16.7$ || Use the slope for $10$ more docks. || M1
+~rule Slope of a regression line | $b = 1.67$
+>> The line describes the difference between stations, and it does not show that docks cause more riding || Separate association and cause. || R1
+~rule Association and cause
+>> Large stations were probably built in busy places, so the place may be the reason || Give another variable. || R1
+~check In a quiet street, $10$ empty docks would not bring any new riders.
+= $17 \approx 1.67 \times 10$; the stations were not chosen at random, so a busy place may be the real reason
+?? near(1.67*10,16.7)
+@@frq 5,6,7 | Multistage | Visitors to a new website
+A new website counts its visitors in thousands each month.
+
+| Month ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$ ¦ $6$
+| Visitors ¦ $20$ ¦ $26$ ¦ $35$ ¦ $45$ ¦ $60$ ¦ $79$
+
+(a) [2] The regression line is $\hat{y} = 3.47 + 11.6x$. Find the residual for month $3$ to $2$ decimal places and interpret it.
+~plan Predict month $3$ with the line and compare with the table.
+>> $35 - (3.47 + 11.6(3)) = 35 - 38.27 = -3.27$ || Take actual minus predicted. || M1
+~rule Residual | actual $35$, predicted $38.27$
+>> There were $3.27$ thousand fewer visitors than the line predicts || Read the sign and the units. || A1
+~check The line lies above the point in month $3$, which agrees with a negative residual.
+= $-3.27$: $3.27$ thousand fewer visitors than predicted
+?? near(3.47+11.6*3,38.27) and near(35-38.27,-3.27) and near(lin([1,2,3,4,5,6],[20,26,35,45,60,79])[0],11.6) and near(lin([1,2,3,4,5,6],[20,26,35,45,60,79])[1],3.47)
+(b) [2] All six residuals are $4.93$, $-0.67$, $-3.27$, $-4.87$, $-1.47$, $5.93$. Plot them and say if the line is suitable.
+~plan Put the months across and the residuals up, with a line at $0$.
+>> [[scatter 0 7 1 -6 6 2 | zero | dots 1,4.93 2,-0.67 3,-3.27 4,-4.87 5,-1.47 6,5.93 | xl Month | yl Residual (thousand)]] || Plot the six points. || M1
+>> They form a U shape, so the line is not suitable || Read the pattern. || A1
+~rule Residual plot
+~check The monthly increases $6$, $9$, $10$, $15$, $19$ keep growing, as a curve that bends upward does.
+= A U shape, so the line is not suitable
+?? near(20-(3.47+11.6),4.93) and near(26-(3.47+23.2),-0.67) and near(45-(3.47+46.4),-4.87) and near(60-(3.47+58),-1.47) and near(79-(3.47+69.6),5.93)
+(c) [3] Find an exponential model, with both values to $3$ significant figures, and use the rounded model to predict month $8$. Is this prediction reliable?
+~plan Use the exponential regression. Then compare month $8$ with the months in the data.
+>> $\hat{y} = 15.1(1.32)^x$ || Use CALC, REG, EXP, $ab^x$. || A1
+~rule Exponential model
+>> $15.1(1.32)^8 = 139 \; (139.17\ldots)$ || Put $x = 8$ into the model. || A1
+>> Not fully, because month $8$ is outside the data, and growth may slow down || Check the range. || R1
+~rule Line of fit predictions
+~check Two more steps from month $6$: $79 \times 1.32^2 = 138$.
+= $\hat{y} = 15.1(1.32)^x$; about $139$ thousand, but outside the data
+?? near(expfit([1,2,3,4,5,6],[20,26,35,45,60,79]),[15.1,1.32]) and near(15.1*1.32**8,139.17,1e-3) and near(79*1.32**2,138)
+(d) [2] Another model for many websites is predicted visitors $= 2 + 0.6(\text{articles}) + 8(\text{app})$, in thousands, where "app" is $1$ if the site has an app and $0$ if not. Interpret the coefficient of "app".
+~plan Compare two sites with the same number of articles, one with an app and one without.
+>> For websites with the same number of articles || Keep the other variable the same. || M1
+~rule Coefficient in multiple regression | $b_2 = 8$
+>> A site with an app has $8$ thousand more predicted visitors || Give the difference with its units. || A1
+~check With $50$ articles, the predictions are $40$ and $32$ thousand visitors.
+= For the same number of articles, an app goes with $8$ thousand more predicted visitors
+?? 2+0.6*50+8==40 and 2+0.6*50==32

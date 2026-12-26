@@ -1,0 +1,692 @@
+@@page 1 | Bar graphs, pie charts and misleading graphs | 2.1 | | Categorical data | C
+Read and make graphs of one categorical variable, and see how a graph can mislead.
+@@mcq Key idea
+Which variable is best shown with a bar graph?
+* The way each student travels to school :: Each student falls into a category.
+- The height of each student :: Heights are measurements. ::: Chose a quantitative variable.
+- The time each student sleeps :: Time is a measurement. ::: Chose a quantitative variable.
+- The number of steps each student takes in a day :: These are numbers on a scale, with many different values. ::: Took every count as a category.
+~plan Ask if the answer for one student is a name of a group or a number that you could average.
+>> "Bus", "car" and "walk" are names of groups || A bar graph has one bar for each group.
+~rule Choosing a display
+~check An "average way to travel" has no meaning, so the variable is categorical.
+@@mcq Common mistake
+The graph shows the customers of two shops in one week.
+
+[[bars 520 580 | Shop_A Shop_B | from 500 | yl Customers]]
+
+A report says, "Shop B had $4$ times as many customers as Shop A." What is wrong?
+* The axis starts at $500$, so the bars exaggerate the difference. :: The real numbers are $520$ and $580$.
+- The graph should be a pie chart. :: A bar graph can show these data well. ::: Blamed the kind of graph, not its axis.
+- Shop A had more customers. :: The taller bar has the greater number. ::: Read the graph backward.
+- Nothing is wrong, because one bar is $4$ times as tall. :: Heights show amounts only when the axis starts at $0$. ::: Compared heights without reading the scale.
+~plan Before you compare bars, look at where the axis starts.
+>> $\dfrac{580}{520} = 1.12$ || Compare the numbers, not the heights. Shop B had about $12\%$ more.
+~rule Fair bar graph
+>> [[bars 520 580 | Shop_A Shop_B | yl Customers]] || With an axis from $0$, the bars are almost equal.
+~check $4$ times $520$ would be $2080$ customers, far above the scale of the graph.
+?? near(Rational(580,520),1.12) and 4*520==2080 and 80/20==4
+@@mcq First step
+A survey gives the number of students who chose each of five clubs. You want to draw a pie chart. What do you find first?
+* The total number of students :: Each part is a fraction of the whole.
+- The difference between the largest and smallest club :: A pie chart shows parts of a whole, not differences. ::: Found a range.
+- The mean number of students in a club :: The mean has no place in a pie chart. ::: Used a measure for quantitative data.
+- The angle of the largest club :: An angle needs the total first. ::: Skipped a step.
+~plan A pie chart shows each group as a part of the whole, so the whole must be known.
+>> $\dfrac{\text{club}}{\text{total}} \times 360^\circ$ || Every angle needs the total in the denominator.
+~rule Pie chart angle
+~check If a club had all the students, the fraction would be $1$ and the angle a full circle.
+@@mcq Conclusion
+In a picture graph, one house stands for $100$ homes built in 2010. For $200$ homes in 2020 the artist draws a house that is twice as wide and twice as tall. What impression does it give?
+* The number of homes seems to have grown $4$ times. :: The area of the picture is $4$ times as large.
+- The number of homes seems to have doubled, which is right. :: The eye sees the area, not only the height. ::: Looked at one side only.
+- The number of homes seems to have stayed the same. :: The second picture is clearly larger. ::: Missed the change in size.
+- The number of homes seems to have fallen. :: The picture grows. ::: Read the change backward.
+~plan People compare the sizes of pictures by area. Find how the area changes.
+>> $2 \times 2 = 4$ || Multiply the change in width by the change in height.
+~rule Fair bar graph
+~check Two houses of the first size side by side would show $200$ homes fairly.
+?? 2*2==4
+@@mcq Exam style
+The pie chart shows how $240$ guests chose their breakfast.
+
+[[pie Rice 35 | Noodles 25 | Bread 30 | Fruit 10]]
+
+How many more guests chose rice than noodles?
+* $24$ :: $10\%$ of $240$.
+- $10$ :: This is the difference in percent. ::: Read percentage points as people.
+- $84$ :: This is the number who chose rice. ::: Stopped after the first group.
+- $36$ :: This is $10\%$ of $360$. ::: Used the degrees of the circle as the total.
+~plan The chart gives percents of $240$. Find the difference in percent, then change it to people.
+>> $35\% - 25\% = 10\%$ || Subtract the two percents.
+>> $0.10 \times 240 = 24$ || Take this percent of all the guests.
+~rule Percent equation | $p = 10$, $w = 240$
+~check Rice: $84$ guests. Noodles: $60$ guests. $84 - 60 = 24$.
+?? 0.35*240==84 and 0.25*240==60 and 84-60==24
+@@frq Basic | Favorite sports
+A class of $30$ students votes for a sport.
+
+| Sport ¦ Football ¦ Badminton ¦ Swimming ¦ Other
+| Students ¦ $12$ ¦ $9$ ¦ $6$ ¦ $3$
+
+(a) [2] Draw a bar graph of the results.
+~plan Four categories need four separate bars of the same width, with an axis that starts at $0$.
+>> Heights: $12$, $9$, $6$, $3$ || Take the heights from the table. || M1
+>> [[bars 12 9 6 3 | Football Badminton Swimming Other | xl Sport | yl Students]] || Label the bars and the axis, and leave gaps. || A1
+~rule Fair bar graph
+~check The heights add to $30$, the number of students.
+= Bars of height $12$, $9$, $6$, $3$
+?? 12+9+6+3==30
+(b) [2] Find the relative frequency of badminton as a percent, and its angle in a pie chart.
+~plan Divide by the total for the relative frequency, then take the same share of the circle.
+>> $\dfrac{9}{30} = 30\%$ || Divide the votes by all votes. || A1
+~rule Relative frequency
+>> $0.30 \times 360^\circ = 108^\circ$ || Multiply the share by the full angle. || A1
+~rule Pie chart angle | relative frequency $0.30$
+~check The angle is a little more than a right angle, and $30\%$ is a little more than a quarter.
+= $30\%$, $108^\circ$
+?? Rational(9,30)==Rational(3,10) and near(0.3*360,108)
+@@frq On-level | Rainy headlines
+A news site shows the number of floods in a province in three years.
+
+[[bars 21 24 27 | 2023 2024 2025 | from 18 | yl Floods | vals]]
+
+The headline is "Floods triple in two years".
+(a) [2] Explain how the graph supports this wrong headline.
+~plan Compare the heights of the bars with the numbers written on them.
+>> The axis starts at $18$, so the bars have heights $3$, $6$ and $9$ above it || Read the start of the axis. || M1
+>> The last bar looks $3$ times as tall as the first || Say what the eye sees. || A1
+~rule Fair bar graph
+~check $27 - 18 = 9$ and $21 - 18 = 3$, and $9 \div 3 = 3$.
+= The axis starts at $18$, so the last bar looks $3$ times as tall
+?? (27-18)/(21-18)==3
+(b) [2] Find the real percent increase from 2023 to 2025. Give the answer to $1$ decimal place.
+~plan Use the numbers on the bars. An increase is measured from the first value.
+>> $\dfrac{27 - 21}{21} \times 100$ || Divide the change by the value for 2023. || M1
+~rule Percent increase | old $21$, new $27$
+>> $= 28.6\% \; (28.5714\ldots)$ || Round to $1$ decimal place. || A1
+~check A triple would be an increase of $200\%$, to $63$ floods.
+= $28.6\%$
+?? near(Rational(6,21)*100,28.5714,1e-5) and 3*21==63
+(c) [1] How would you change the graph to make it fair?
+~plan Fix what caused the wrong impression.
+>> Start the axis at $0$ || Then the heights show the real amounts. || A1
+>> [[bars 21 24 27 | 2023 2024 2025 | yl Floods | vals]] || The growth now looks as small as it is.
+~rule Fair bar graph
+~check In the new graph the last bar is $\dfrac{27}{21} = 1.29$ times as tall as the first.
+= Start the axis at $0$
+?? near(Rational(27,21),1.29)
+@@frq On-level | Two schools and their buses
+The table shows how students in two schools come to school.
+
+| ¦ Bus ¦ Car ¦ Walk ¦ Total
+| North School ¦ $90$ ¦ $60$ ¦ $50$ ¦ $200$
+| South School ¦ $108$ ¦ $180$ ¦ $72$ ¦ $360$
+
+(a) [3] Find the relative frequencies for each school as percents.
+~plan Divide each count by the total for its own school.
+>> North: $\dfrac{90}{200} = 45\%$, $\dfrac{60}{200} = 30\%$, $\dfrac{50}{200} = 25\%$ || Use the total $200$. || A1
+~rule Relative frequency
+>> South: $\dfrac{108}{360} = 30\%$, $\dfrac{180}{360} = 50\%$ || Use the total $360$. || M1
+>> $\dfrac{72}{360} = 20\%$ || Find the last one. || A1
+~check The percents add to $45 + 30 + 25 = 100$ and to $30 + 50 + 20 = 100$.
+= North $45\%$, $30\%$, $25\%$; South $30\%$, $50\%$, $20\%$
+?? Rational(90,200)==Rational(45,100) and Rational(108,360)==Rational(3,10) and Rational(72,360)==Rational(1,5) and 90+60+50==200 and 108+180+72==360
+(b) [2] In which school is the bus more popular? Explain why the counts could mislead you.
+~plan Popular means a large share of the school, not a large number.
+>> North School, $45\%$ compared with $30\%$ || Compare the percents. || A1
+>> South School has more bus students, $108$ to $90$, only because it is larger || Explain the counts. || R1
+~rule Comparing groups
+~check If South School had the same share as North School, $0.45 \times 360 = 162$ students would take the bus.
+= North School; the counts are larger in South School because it has more students
+?? near(0.45*360,162)
+(c) [1] The school board wants one graph that compares the two schools. Would you show counts or percents?
+~plan Think about the sizes of the schools.
+>> Percents, because the schools have different sizes || Give the reason. || R1
+>> [[gbars Bus Car Walk | North 45 30 25 | South 30 50 20 | yl Percent | vals]] || Bars side by side make the comparison easy.
+~rule Comparing groups
+~check With counts, all three bars for South School would be taller than those for North School.
+= Percents
+?? 108>90 and 180>60 and 72>50
+@@frq Advanced | A phone company's advertisement
+An advertisement says, "$9$ out of $10$ users love us!" It shows a pie chart with "Love" at $60\%$, "Like" at $30\%$ and "Do not like" at $10\%$. The small print says, "$40$ users asked on our web page. $1200$ were invited."
+(a) [2] What percent of the users who answered chose "Love"? Compare this with the headline.
+~plan Read the pie chart by its own labels and see which parts the headline has put together.
+>> $60\%$, which is $6$ out of $10$ || Read the "Love" part. || A1
+>> The headline adds "Like" to "Love": $60\% + 30\% = 90\%$ || Find where $9$ out of $10$ comes from. || A1
+~rule Relative frequency
+~check $60\%$ of $40$ is $24$ users, but $9$ out of $10$ would be $36$.
+= $60\%$; the headline counts "Like" as "Love"
+?? 0.6*40==24 and 0.9*40==36
+(b) [2] What percent of the invited users answered? Why does this matter? Give the percent to $1$ decimal place.
+~plan Compare the number who answered with the number invited, then think about who would answer.
+>> $\dfrac{40}{1200} = 3.3\% \; (3.3333\ldots)$ || Divide the answers by the invitations. || A1
+~rule Relative frequency
+>> People who like the company may be more willing to answer, so the result may not represent all users || Say how the group may differ. || R1
+~check The other $1160$ users said nothing, and even a few different answers from them could change the chart.
+= $3.3\%$; those who answered may not be like all the users
+?? near(Rational(40,1200)*100,3.3333,1e-4) and 1200-40==1160
+(c) [2] Next year $50$ users answer, and "Love" is $58\%$. The company says, "More users love us than ever." Is this true? Is it a fair message?
+~plan Work out the numbers of users for both years, then compare the shares.
+>> $0.58 \times 50 = 29$, more than $24$, so the count is higher || Compare the counts. || A1
+~rule Percent equation | $p = 58$, $w = 50$
+>> The share fell from $60\%$ to $58\%$, so the message is not fair || Compare the percents. || R1
+~check With the same share as before, $0.60 \times 50 = 30$ users would have chosen "Love".
+= The count rose from $24$ to $29$, but the share fell, so it misleads
+?? near(0.58*50,29) and 0.6*50==30
+@@page 2 | Dotplots and describing a distribution | 2.2 | | One quantitative variable | C
+Describe a dotplot by its shape, center, variability and unusual values, in context.
+@@mcq Key idea
+You are asked to describe the distribution of a quantitative variable. What should a full description include?
+* Shape, center, variability and any unusual values, in context :: These four parts give the whole picture.
+- The largest and the smallest value :: These say little about the rest. ::: Gave only the ends.
+- The mean only :: Two very different groups can have the same mean. ::: Gave only the center.
+- A list of all the values :: A list is the data, not a description. ::: Repeated the data.
+~plan Imagine that you must describe a graph to a friend on the phone. What would the friend need to draw it?
+>> Shape, center, variability, unusual values || Go through the four parts.
+~rule Shape of a distribution
+~check Leave out any one part and your friend could draw a very different graph.
+@@mcq Common mistake
+The dotplot shows the time that $16$ customers waited for a table.
+
+[[dotplot 0 16 2 | 1x3 2x4 3x3 4x2 5 7 10 15 | xl Waiting time (min)]]
+
+What is the shape of the distribution?
+* Skewed right :: The long tail is on the right.
+- Skewed left :: Name the side with the tail, not the side with the peak. ::: Named the side where most dots are.
+- Roughly symmetric :: The two sides do not match. ::: Did not see the long tail.
+- Uniform :: The columns have different heights. ::: Mixed up the shapes.
+~plan Find where most of the dots are, then see on which side the values stretch out far.
+>> Most dots are between $1$ and $4$, and the tail goes up to $15$ || Look for the long tail.
+~rule Shape of a distribution
+~check From the tallest column at $2$, the values reach only $1$ to the left but $13$ to the right.
+?? 3+4+3+2+4==16 and 15-2==13
+@@mcq First step
+You want to compare the sleep times of students in two classes with dotplots. What should you do first?
+* Draw both dotplots on the same scale :: Then the positions can be compared directly.
+- Draw each dotplot on the scale that fits it best :: Different scales hide real differences. ::: Chose two scales.
+- Put all the values in one dotplot with one color :: Then the classes cannot be told apart. ::: Mixed the two groups.
+- Remove the largest value of each class :: Real values should stay in the graph. ::: Deleted data before looking.
+~plan A comparison by eye works only if equal distances mean equal amounts in both graphs.
+>> One shared number line, one plot above the other || Fix the scale first.
+~rule Dot plot
+~check On two scales, the value $3$ could be in the middle of one graph and at the edge of the other.
+@@mcq Conclusion
+The dotplots show the number of goals scored in $12$ games by two teams.
+
+[[dotplot 0 8 1 | 0x2 1x4 2x3 3x2 4 | Team A | 2 3x3 4x4 5x2 6 7 | Team B | xl Goals]]
+
+Which sentence is the best comparison?
+* Team B has a greater typical number of goals than Team A. :: It says which is greater and in what.
+- Team A's center is about $1.5$ and Team B's center is about $4$. :: These are two facts without a comparing word. ::: Listed the values and did not compare them.
+- Team B is better in every game. :: Team A scored $4$ goals once and Team B only $2$ goals once. ::: Read a difference in center as a difference in every game.
+- The two teams have the same shape, so they play equally well. :: The shape does not say where the center is. ::: Compared shape in place of center.
+~plan A comparison needs a comparing word, such as "greater than", and the context.
+>> Team B's dots lie farther to the right || Compare the centers.
+~rule Comparing two dotplots
+~check The median is $1.5$ goals for Team A and $4$ goals for Team B.
+?? med([0,0,1,1,1,1,2,2,2,3,3,4])==1.5 and med([2,3,3,3,4,4,4,4,5,5,6,7])==4
+@@mcq Exam style
+The dotplot shows the number of pull-ups that $18$ students did.
+
+[[dotplot 0 16 2 | 3 4x2 5x3 6x4 7x4 8x2 9 15 | xl Pull-ups]]
+
+Which description is best?
+* Roughly symmetric around $6$ pull-ups, from $3$ to $9$, with one possible outlier at $15$ :: It covers all four parts.
+- Skewed left around $6$ pull-ups, from $3$ to $15$ :: There is no long tail on the left. ::: Named the wrong side.
+- Uniform from $3$ to $15$ :: The middle columns are much taller. ::: Took a list of values as an even spread.
+- Symmetric around $9$ pull-ups, which is the middle of $3$ and $15$ :: Most students did fewer than $9$. ::: Used the middle of the scale as the center.
+~plan Cover the outlier with your finger, describe the rest, and then report the outlier.
+>> Most dots form one group with a peak at $6$ and $7$ || Give shape and center.
+>> The dot at $15$ is far from all others || Name the unusual value.
+~rule Shape of a distribution
+~check Ten of the $18$ students did $6$ pull-ups or fewer, so the center is close to $6$.
+?? med([3,4,4,5,5,5,6,6,6,6,7,7,7,7,8,8,9,15])==6
+@@frq Basic | Books in a month
+$15$ students say how many books they read last month:
+
+$2, \; 0, \; 1, \; 3, \; 1, \; 2, \; 1, \; 0, \; 4, \; 2, \; 1, \; 3, \; 2, \; 1, \; 8$
+(a) [2] Draw a dotplot.
+~plan Draw a number line that reaches the largest value, then put one dot for each student.
+>> $0$: $2$ dots, $1$: $5$, $2$: $4$, $3$: $2$, $4$: $1$, $8$: $1$ || Count each value. || M1
+>> [[dotplot 0 9 1 | 0x2 1x5 2x4 3x2 4 8 | xl Books]] || Stack the dots and label the axis. || A1
+~rule Dot plot
+~check $2 + 5 + 4 + 2 + 1 + 1 = 15$ dots.
+= Columns: $0$ ($2$), $1$ ($5$), $2$ ($4$), $3$ ($2$), $4$ ($1$), $8$ ($1$)
+?? 2+5+4+2+1+1==15
+(b) [2] Describe the shape and name any unusual value.
+~plan Look for the peak, the tail and any dot that stands alone.
+>> Skewed right || Most dots are at $0$ to $2$, with a tail to the right. || A1
+>> The student with $8$ books is a possible outlier || It is far from the others. || A1
+~rule Shape of a distribution
+~check There is a gap of $4$ books between this student and the next one.
+= Skewed right, with a possible outlier at $8$ books
+?? 8-4==4
+@@frq On-level | Morning and evening trains
+The dotplots show how many minutes late $20$ trains were, $10$ in the morning and $10$ in the evening.
+
+[[dotplot 0 12 1 | 0 1x3 2x3 3x2 4 | Morning | 1 3 4x2 5 6x2 8 9 11 | Evening | xl Minutes late]]
+
+(a) [2] Compare the centers of the two distributions.
+~plan Find the median of each group of $10$, halfway between the 5th and 6th dots.
+>> Morning: $2$ minutes, evening: $5.5$ minutes || Count in from the left. || M1
+~rule Median
+>> The typical delay is greater in the evening than in the morning || Compare in context. || A1
+~check Only one morning train was $4$ or more minutes late, but $8$ evening trains were.
+= The median delay is greater in the evening ($5.5$ min) than in the morning ($2$ min)
+?? med([0,1,1,1,2,2,2,3,3,4])==2 and med([1,3,4,4,5,6,6,8,9,11])==5.5 and len([4,4,5,6,6,8,9,11])==8
+(b) [2] Compare the variability.
+~plan See how far the dots stretch in each graph.
+>> Morning: from $0$ to $4$, evening: from $1$ to $11$ || Find the range, $4$ and $10$ minutes. || M1
+~rule Range
+>> The delays vary more in the evening || Compare in context. || A1
+~check The evening dots are spread over the whole scale while the morning dots form a tight group.
+= The delays vary more in the evening (range $10$ min) than in the morning (range $4$ min)
+?? 4-0==4 and 11-1==10
+(c) [1] Which trains would you choose if you must not be more than $5$ minutes late? Give a reason from the graph.
+~plan Count the trains that would fail in each group.
+>> Morning, because none of the $10$ trains was more than $5$ minutes late, but $5$ evening trains were || Use the counts. || R1
+~rule Comparing two dotplots
+~check The evening trains over $5$ minutes are at $6$, $6$, $8$, $9$ and $11$.
+= Morning trains: $0$ of $10$ were over $5$ minutes late, compared with $5$ of $10$
+?? len([6,6,8,9,11])==5
+@@frq On-level | Eggs in a nest
+A biologist counts the eggs in $24$ nests.
+
+[[dotplot 0 9 1 | 1 2x2 3x3 4x5 5x7 6x5 7 | xl Eggs in a nest]]
+
+(a) [3] Describe the distribution in context.
+~plan Go through shape, center, variability and unusual values.
+>> Slightly skewed left with one peak at $5$ eggs || Give the shape. || A1
+>> The center is about $5$ eggs || The median is halfway between the 12th and 13th nests. || A1
+>> The numbers go from $1$ to $7$ eggs, with no outliers || Give the variability and unusual values. || A1
+~rule Shape of a distribution
+~check The columns up to $4$ hold $11$ nests, so the 12th and 13th nests both have $5$ eggs.
+= Slightly skewed left, center about $5$ eggs, from $1$ to $7$ eggs, no outliers
+?? 1+2+3+5==11 and 1+2+3+5+7+5+1==24
+(b) [2] What percent of the nests have at least $5$ eggs? Give the answer to $1$ decimal place.
+~plan "At least $5$" includes $5$. Add those columns and divide by all the nests.
+>> $\dfrac{7 + 5 + 1}{24} = \dfrac{13}{24}$ || Count the nests with $5$, $6$ or $7$ eggs. || M1
+~rule Relative frequency
+>> $= 54.2\% \; (54.1666\ldots)$ || Change to a percent. || A1
+~check Half of the nests is $12$, so $13$ nests should be a little more than $50\%$.
+= $54.2\%$
+?? near(Rational(13,24)*100,54.1666,1e-5)
+@@frq Advanced | Two hidden groups
+The dotplot shows the finishing times of $20$ people in a fun run.
+
+[[dotplot 20 50 5 | 24 25x2 26x3 27x2 28 30 36 38x2 39x3 40x2 41 42 | xl Time (min)]]
+
+(a) [2] Describe the shape. What might explain it?
+~plan Count the peaks. Two peaks often come from two different kinds of people.
+>> Two groups with peaks near $26$ and $39$ minutes, and a gap between || Describe the shape. || A1
+>> Perhaps some people ran and others walked || Suggest two groups. || R1
+~rule Shape of a distribution
+~check Ten people finished in $30$ minutes or less and ten in $36$ minutes or more, so both groups are the same size.
+= Two peaks, near $26$ and $39$ minutes; for example, runners and walkers
+?? 1+2+3+2+1+1==10 and 1+2+3+2+1+1==10
+(b) [3] The mean time is $32.8$ minutes. Explain why "a typical time is $32.8$ minutes" is a poor summary, and write a better one.
+~plan Look for people near the mean in the graph.
+>> Nobody finished between $31$ and $35$ minutes || Read the graph near $32.8$. || R1
+>> The mean falls into the gap between the groups || Say why it is not typical. || R1
+>> Better: one group finished in about $26$ minutes and the other in about $39$ minutes || Describe each group. || A1
+~rule Shape of a distribution
+~check The means of the two groups are $26.4$ and $39.2$ minutes, and $32.8$ is halfway between.
+= $32.8$ is in the gap where nobody finished; report the two groups, about $26$ and $39$ minutes
+?? near(mean([24,25,25,26,26,26,27,27,28,30]),26.4) and near(mean([36,38,38,39,39,39,40,40,41,42]),39.2) and near((26.4+39.2)/2,32.8)
+(c) [2] Next year only the walkers will come. How will the center and the variability of the times change?
+~plan Keep only the group on the right and compare it with the whole graph.
+>> The center will be greater, about $39$ minutes || One group is left, on the right. || A1
+>> The variability will be smaller, from about $36$ to $42$ minutes || The gap has gone. || A1
+~rule Comparing two dotplots
+~check The range goes from $42 - 24 = 18$ minutes down to $42 - 36 = 6$ minutes.
+= Greater center (about $39$ min) and smaller variability
+?? 42-24==18 and 42-36==6
+@@page 3 | Histograms and comparing distributions | 2.3 | | One quantitative variable | C
+Make and read a histogram, and compare distributions of a quantitative variable.
+@@mcq Key idea
+How is a histogram different from a bar graph?
+* A histogram shows intervals of a number scale, so its bars touch. :: The scale continues from bar to bar.
+- A histogram shows categories, so its bars have gaps. :: This describes a bar graph. ::: Swapped the two graphs.
+- A histogram always has bars of the same height. :: The heights show how many values are in each interval. ::: Mixed up equal widths with equal heights.
+- A histogram shows every single value. :: The values are grouped, so single values are lost. ::: Mixed it up with a dotplot.
+~plan Look at the axis under the bars: does it have names or a number scale?
+>> Number scale with equal intervals: the bars touch || Think of what lies between two bars.
+~rule Histogram
+~check You could reorder the bars of a bar graph, but intervals such as $10$ to $20$ and $20$ to $30$ have a fixed order.
+@@mcq Common mistake
+The histogram shows the ages of the $30$ members of a choir. Each interval includes its left endpoint. In which bar is a person of exactly $30$?
+
+[[bars hist 4 9 8 6 3 | 10 20 30 40 50 60 | xl Age (years) | yl Members]]
+* The bar from $30$ to $40$ :: The left endpoint belongs to the bar.
+- The bar from $20$ to $30$ :: This bar holds ages from $20$ to just under $30$. ::: Included the right endpoint.
+- Both bars that meet at $30$ :: Then one person would be counted twice. ::: Counted the value in both bars.
+- Neither bar :: Every member must be counted once. ::: Left out a value on the edge.
+~plan Read the rule for the edges. It says which end is included.
+>> $30 \le \text{age} < 40$ || Write the interval as an inequality.
+~rule Left endpoint of a bar
+~check The bars add to $4 + 9 + 8 + 6 + 3 = 30$, so each member is in exactly one bar.
+?? 4+9+8+6+3==30
+@@mcq First step
+You want to compare the weekly exercise of $40$ office workers and $250$ students with histograms. What should you do?
+* Use relative frequencies and the same intervals for both :: The groups have very different sizes.
+- Use counts and the same intervals for both :: The bars for students would be taller everywhere. ::: Forgot that the group sizes differ.
+- Use relative frequencies with different intervals :: Different intervals change the look of the shape. ::: Fixed the size problem but not the scale.
+- Take away $210$ students, so that the groups are equal :: Throwing away data loses information. ::: Changed the data in place of the graph.
+~plan Think of two things that could make the graphs hard to compare: the size of the groups and the scale.
+>> Percent on the vertical axis, equal intervals on the other || Solve both problems.
+~rule Relative frequency histogram
+~check $20$ workers are $50\%$ of their group, but $20$ students are only $8\%$ of theirs.
+?? 20/40==0.5 and 20/250==0.08
+@@mcq Conclusion
+The histogram shows the time that $50$ people spent in a museum.
+
+[[bars hist 2 4 8 15 21 | 0 20 40 60 80 100 | xl Time (min) | yl People]]
+
+What can you conclude?
+* More than half of the people stayed for at least $60$ minutes. :: $15 + 21 = 36$ of $50$.
+- The longest visit lasted exactly $100$ minutes. :: The bar shows only that some visits were from $80$ to under $100$. ::: Read the end of the bar as a value.
+- The times are skewed right. :: The long tail is on the left. ::: Named the side of the tall bars.
+- $21$ people stayed for exactly $80$ minutes. :: They stayed from $80$ to under $100$ minutes. ::: Read an interval as one value.
+~plan Use only what a histogram shows: counts in intervals and the overall shape.
+>> $\dfrac{36}{50} = 72\%$ || Add the last two bars and divide by all the people.
+~rule Relative frequency
+~check The other bars hold $2 + 4 + 8 = 14$ people, less than half.
+?? 2+4+8+15+21==50 and Rational(36,50)==Rational(72,100)
+@@mcq Exam style
+The histograms show the quiz scores of two groups of $20$ students.
+
+[[bars hist 1 3 6 6 3 1 | 0 2 4 6 8 10 12 | xl Score, Group 1 | yl Students]]
+
+[[bars hist 5 4 1 1 4 5 | 0 2 4 6 8 10 12 | xl Score, Group 2 | yl Students]]
+
+Which statement is right?
+* The centers are about the same, but Group 2 has greater variability. :: Group 2 has many scores at both ends.
+- Group 1 has greater variability, because its bars have more different heights. :: Variability is about the scores, along the horizontal axis. ::: Judged the spread by the heights of the bars.
+- The groups have the same variability, because both go from $0$ to $12$. :: Most of Group 1 is close to the center. ::: Looked only at the ends.
+- Group 2 has a greater center. :: Both are balanced around $6$. ::: Took the tall bar on the right as the center.
+~plan Find the middle of each graph, then ask how far a typical score is from it.
+>> Both graphs are symmetric around $6$ || Compare the centers.
+>> Group 1: $12$ students are within $2$ points of $6$. Group 2: only $2$ are || Compare the distances from the center.
+~rule Comparing two dotplots
+~check In Group 2, $10$ students are in the two end bars, but in Group 1 only $2$ are.
+?? 1+3+6+6+3+1==20 and 5+4+1+1+4+5==20 and 6+6==12
+@@frq Basic | Waiting for the elevator
+The histogram shows how long $40$ people waited for an elevator. Each interval includes its left endpoint.
+
+[[bars hist 14 12 7 4 2 1 | 0 20 40 60 80 100 120 | xl Waiting time (s) | yl People]]
+
+(a) [2] How many people waited for less than $40$ seconds, and what percent is this?
+~plan "Less than $40$" covers the first two bars.
+>> $14 + 12 = 26$ || Add the two bars. || A1
+>> $\dfrac{26}{40} = 65\%$ || Divide by the number of people. || A1
+~rule Relative frequency
+~check The other four bars hold $14$ people, and $14$ of $40$ is $35\%$.
+= $26$ people, $65\%$
+?? 14+12==26 and Rational(26,40)==Rational(65,100) and 7+4+2+1==14
+(b) [1] Describe the shape.
+~plan Find the side where the bars get lower and lower.
+>> Skewed right || The tail goes to the long waiting times. || A1
+~rule Shape of a distribution
+~check The tallest bar is the first one, and each bar after it is lower.
+= Skewed right
+?? 14>12>7>4>2>1
+@@frq On-level | Rain in May
+The table shows the rain in $25$ towns in May, in millimeters.
+
+| Rain ¦ $100$ to $<150$ ¦ $150$ to $<200$ ¦ $200$ to $<250$ ¦ $250$ to $<300$
+| Towns ¦ $4$ ¦ $9$ ¦ $10$ ¦ $2$
+
+(a) [2] Draw a histogram.
+~plan The intervals are equal, so the heights are the counts. The bars touch.
+>> Heights: $4$, $9$, $10$, $2$ || Take the heights from the table. || M1
+>> [[bars hist 4 9 10 2 | 100 150 200 250 300 | xl Rain (mm) | yl Towns]] || Mark the ends of the intervals on the axis. || A1
+~rule Histogram
+~check $4 + 9 + 10 + 2 = 25$ towns.
+= Four touching bars of height $4$, $9$, $10$, $2$
+?? 4+9+10+2==25
+(b) [2] In which interval is the median?
+~plan With $25$ towns, the median is the 13th value. Count through the bars.
+>> The first two bars hold $4 + 9 = 13$ towns || Add from the left until you reach the 13th. || M1
+~rule Median
+>> $150$ to $<200$ mm || The 13th town is the last one in the second bar. || A1
+~check There are $12$ towns below the 13th and $12$ above it.
+= $150$ to $<200$ mm
+?? 4+9==13 and (25+1)/2==13
+(c) [1] A person says that the largest value is $300$ mm. Explain the mistake.
+~plan Ask what the last bar really says.
+>> The last bar only shows that $2$ towns had from $250$ to less than $300$ mm || The single values are lost in the groups. || R1
+~rule Histogram
+~check The two values could be $255$ and $261$, for example.
+= The largest value is somewhere from $250$ to under $300$ mm, but unknown
+?? True
+@@frq On-level | Two bus lines
+The histograms show the relative frequency of trip times for two bus lines, for $200$ trips on Line 1 and $80$ trips on Line 2.
+
+[[bars hist 10 40 35 10 5 0 | 20 25 30 35 40 45 50 | xl Trip time (min), Line 1 | yl Percent]]
+
+[[bars hist 0 5 20 40 25 10 | 20 25 30 35 40 45 50 | xl Trip time (min), Line 2 | yl Percent]]
+
+(a) [2] How many trips on each line took at least $40$ minutes?
+~plan Add the percents from $40$ minutes on, then use the number of trips of that line.
+>> Line 1: $5\%$ of $200 = 10$ || Use the last two bars. || A1
+~rule Percent equation
+>> Line 2: $25\% + 10\% = 35\%$, and $0.35 \times 80 = 28$ || Do the same for Line 2. || A1
+~check Line 2 has fewer trips in all but more long trips, which fits its graph.
+= Line 1: $10$ trips, Line 2: $28$ trips
+?? 0.05*200==10 and 0.35*80==28
+(b) [3] Compare the two distributions in context.
+~plan Compare center, variability and shape, with comparing words.
+>> Center: trips on Line 2 typically take longer than on Line 1, about $35$ to $40$ minutes compared with about $25$ to $35$ || Compare the centers. || A1
+>> Variability: both lines vary by a similar amount, over about $25$ minutes || Compare the variability. || A1
+>> Shape: Line 1 is skewed right, and Line 2 is roughly symmetric || Compare the shapes. || A1
+~rule Comparing two dotplots
+~check Below $35$ minutes there are $85\%$ of the trips on Line 1, but only $25\%$ on Line 2.
+= Line 2 has a greater center, similar variability, and is more symmetric than Line 1
+?? 10+40+35==85 and 0+5+20==25
+(c) [1] Why are percents used here and not counts?
+~plan Compare the numbers of trips.
+>> The lines have different numbers of trips, $200$ and $80$ || Give the reason. || R1
+~rule Relative frequency histogram
+~check The tallest bar has $80$ trips for Line 1 and $32$ for Line 2, although both show $40\%$.
+= The two lines have different numbers of trips
+?? 0.4*200==80 and 0.4*80==32
+@@frq Advanced | The same data, two histograms
+A teacher draws two histograms of the same $24$ test scores.
+
+[[bars hist 6 12 6 | 40 60 80 100 | xl Score, Graph 1 | yl Students]]
+
+[[bars hist 5 1 2 10 1 5 | 40 50 60 70 80 90 100 | xl Score, Graph 2 | yl Students]]
+
+(a) [2] Show that the two graphs can come from the same data.
+~plan Each wide interval of Graph 1 is made of two intervals of Graph 2. Compare the counts.
+>> $5 + 1 = 6$, $2 + 10 = 12$, $1 + 5 = 6$ || Add the bars of Graph 2 in pairs. || M1
+~rule Histogram
+>> These are the three bars of Graph 1 || Compare. || A1
+~check Both graphs have $24$ students in all.
+= The pairs $5 + 1$, $2 + 10$, $1 + 5$ give $6$, $12$, $6$
+?? 5+1==6 and 2+10==12 and 6+12+6==24 and 5+1+2+10+1+5==24
+(b) [2] What does Graph 2 show that Graph 1 hides?
+~plan Look for peaks and low places that exist in only one of the graphs.
+>> Three separate groups of students, near $45$, $75$ and $95$ || Count the peaks. || A1
+>> Graph 1 looks like one symmetric group || Say what the wide intervals do. || R1
+~rule Shape of a distribution
+~check The bars from $50$ to $60$ and from $80$ to $90$ have only one student each.
+= Three groups, near $45$, $75$ and $95$; Graph 1 looks like a single peak
+?? True
+(c) [2] What would happen with intervals of width $1$, and what does this say about choosing intervals?
+~plan Go to the extreme: $60$ very narrow bars for only $24$ students.
+>> Most bars would have a height of $0$ or $1$, so no shape could be seen || Describe the graph. || A1
+>> The intervals should be narrow enough to show peaks, but wide enough to hold several values || Say what a good choice does. || R1
+~rule Histogram
+~check With one bar from $40$ to $100$, the opposite extreme, the graph would show only the number $24$.
+= Many tiny bars with no clear shape; choose a width between the extremes
+?? 100-40==60
+@@page 4 | Mean and median | 2.4 | | Center | C
+Find the mean and the median, and choose the better measure of center from the shape.
+@@mcq Key idea
+A few houses in a small town are extremely expensive. How do the mean and the median price compare?
+* The mean is greater than the median. :: The very high prices pull the mean up.
+- The median is greater than the mean. :: The tail is on the high side. ::: Reversed the effect of the tail.
+- They are equal. :: This happens for symmetric data. ::: Used the rule for a symmetric distribution.
+- Nothing can be said without the prices. :: The shape already gives the order. ::: Did not use the shape.
+~plan Think about which measure uses the actual size of the highest prices.
+>> The mean adds up all prices, the median only looks at the middle one || Compare how they are found.
+~rule Mean and shape
+~check Prices $2$, $2$, $3$, $4$, $29$ (in million baht) have median $3$ and mean $8$.
+?? med([2,2,3,4,29])==3 and mean([2,2,3,4,29])==8
+@@mcq Common mistake
+Find the median of $14, \; 9, \; 21, \; 6, \; 17, \; 10$.
+* $12$ :: Halfway between $10$ and $14$ in the ordered list.
+- $13.5$ :: This is halfway between $21$ and $6$, the middle of the unordered list. ::: Forgot to put the values in order.
+- $12.8$ :: This is the mean. ::: Found the mean in place of the median.
+- $10$ :: There are two middle values. ::: Took only the lower of the two.
+~plan Put the values in order first. With $6$ values there are two in the middle.
+>> $6, \; 9, \; 10, \; 14, \; 17, \; 21$ || Write the values in order.
+>> $\dfrac{10 + 14}{2} = 12$ || Take the point halfway between the 3rd and 4th values.
+~rule Median
+~check Three values are below $12$ and three are above.
+?? med([14,9,21,6,17,10])==12 and near(mean([14,9,21,6,17,10]),12.8) and (21+6)/2==13.5
+@@mcq First step
+The mean of $8$ numbers is $15$. One number, $22$, is removed. How do you start to find the new mean?
+* Find the total: $8 \times 15$ :: The total changes by exactly $22$.
+- Subtract: $15 - 22$ :: A mean and a value cannot be combined in this way. ::: Took the value away from the mean.
+- Divide: $15 \div 7$ :: The total must be found first. ::: Divided the mean by the new number of values.
+- Find the median of the $8$ numbers :: The numbers are not known. ::: Changed to another measure.
+~plan You do not know the single numbers, but the mean and the number of values give their total.
+>> $8 \times 15 = 120$ || Multiply back to get the total.
+~rule Mean
+>> $\dfrac{120 - 22}{7} = 14$ || Remove $22$ and divide by $7$.
+~check The number that left was above the mean, so the mean has to go down.
+?? 8*15==120 and (120-22)/7==14
+@@mcq Conclusion
+A company says, "The average pay is $62$ thousand baht a month." The median pay is $34$ thousand baht. What do these numbers suggest?
+* A few people earn much more than most of the others. :: The mean is far above the median.
+- Half of the staff earn more than $62$ thousand baht. :: Half earn more than the median, $34$ thousand. ::: Read the mean as the middle.
+- Most people earn about $62$ thousand baht. :: At least half earn $34$ thousand or less. ::: Took the mean as the typical value.
+- One of the numbers must be wrong. :: Mean and median can be very different. ::: Expected the two to agree.
+~plan Compare the two measures. A big gap tells you about the shape.
+>> $62 > 34$, so the distribution is skewed right || Use the order of mean and median.
+~rule Mean and shape
+~check Eight people at $30$, one at $50$ and a director at $330$ would have the median $30$ and the mean $62$.
+?? mean([30]*8+[50,330])==62
+@@mcq Exam style
+The dotplot shows the number of apps that $9$ students opened in an hour.
+
+[[dotplot 0 16 2 | 3 4x2 5x2 6x2 7 14 | xl Apps opened]]
+
+The student with $14$ made a mistake, and the value should be $8$. How do the mean and median change?
+* The mean falls and the median stays the same. :: Only the total changes, not the middle value.
+- Both fall. :: The 5th value is still $5$. ::: Thought that every change moves the median.
+- The mean stays the same and the median falls. :: The total falls by $6$. ::: Swapped the two measures.
+- Neither changes. :: The total is part of the mean. ::: Thought that one value cannot matter.
+~plan Follow the change through each measure: the total for the mean and the middle position for the median.
+>> Mean: from $\dfrac{54}{9} = 6$ to $\dfrac{48}{9} = 5.33$ || The total falls by $6$.
+~rule Mean
+>> Median: the 5th value is $5$ before and after || The order in the middle is unchanged.
+~rule Resistant measure
+~check $8$ is still the largest value, so the first eight values keep their places.
+?? mean([3,4,4,5,5,6,6,7,14])==6 and near(mean([3,4,4,5,5,6,6,7,8]),5.33) and med([3,4,4,5,5,6,6,7,14])==5 and med([3,4,4,5,5,6,6,7,8])==5
+@@frq Basic | Goals in training
+In seven training games a player scores $1, \; 4, \; 2, \; 6, \; 3, \; 2, \; 3$ goals.
+(a) [2] Find the mean.
+~plan Share the total number of goals equally among the seven games.
+>> $\dfrac{1 + 4 + 2 + 6 + 3 + 2 + 3}{7} = \dfrac{21}{7}$ || Add the goals and divide by the number of games. || M1
+~rule Mean
+>> $= 3$ || Work it out. || A1
+~check The distances below the mean, $2 + 1 + 1 = 4$, equal the distances above it, $1 + 3 = 4$.
+= $3$ goals
+?? mean([1,4,2,6,3,2,3])==3
+(b) [2] Find the median.
+~plan Order the values and take the middle one, the 4th of $7$.
+>> $1, \; 2, \; 2, \; 3, \; 3, \; 4, \; 6$ || Write them in order. || M1
+>> $3$ || Take the 4th value. || A1
+~rule Median
+~check Three values are on each side of the 4th one.
+= $3$ goals
+?? med([1,4,2,6,3,2,3])==3
+@@frq On-level | Pocket money
+Ten students write down their weekly pocket money in baht.
+
+| Student ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$ ¦ $6$ ¦ $7$ ¦ $8$ ¦ $9$ ¦ $10$
+| Money ¦ $200$ ¦ $250$ ¦ $250$ ¦ $300$ ¦ $300$ ¦ $320$ ¦ $350$ ¦ $380$ ¦ $400$ ¦ $1500$
+
+(a) [2] Find the mean and the median.
+~plan The values are already in order. With ten values, the median is halfway between the 5th and the 6th.
+>> $\bar{x} = \dfrac{4250}{10} = 425$ || Divide the total by $10$. || A1
+~rule Mean
+>> $\dfrac{300 + 320}{2} = 310$ || Take the middle of the 5th and 6th values. || A1
+~rule Median
+~check The mean is pulled above nine of the ten values, a sign of an extreme value.
+= Mean $425$ baht, median $310$ baht
+?? mean([200,250,250,300,300,320,350,380,400,1500])==425 and med([200,250,250,300,300,320,350,380,400,1500])==310
+(b) [2] Which measure describes a typical student better? Explain.
+~plan Ask if one value has too much influence.
+>> The median || Choose the measure. || A1
+>> The value $1500$ pulls the mean up to $425$, more than nine of the ten students get || Give the reason with numbers. || R1
+~rule Resistant measure
+~check Without the last student the mean would be about $306$ baht, close to the median.
+= The median, because $1500$ is an outlier that raises the mean
+?? near((4250-1500)/9,305.6)
+(c) [2] An eleventh student joins, and the mean becomes $410$ baht. How much does this student get?
+~plan Compare the new total with the old one.
+>> $11 \times 410 = 4510$ || Find the new total. || M1
+~rule Mean
+>> $4510 - 4250 = 260$ || Subtract the old total. || A1
+~check $260$ is less than $425$, and the mean did go down.
+= $260$ baht
+?? 11*410-4250==260
+@@frq On-level | Two sections of a class
+Section A has $24$ students with a mean score of $71$. Section B has $16$ students with a mean score of $81$.
+(a) [3] Find the mean score of all $40$ students.
+~plan The sections have different sizes, so go back to the totals.
+>> $24 \times 71 = 1704$ and $16 \times 81 = 1296$ || Find the total score of each section. || M1
+~rule Mean
+>> $\dfrac{1704 + 1296}{40} = \dfrac{3000}{40}$ || Divide the whole total by all the students. || M1
+>> $= 75$ || Work it out. || A1
+~check The answer is closer to $71$, the mean of the larger section.
+= $75$
+?? 24*71==1704 and 16*81==1296 and 3000/40==75
+(b) [1] A student says that the answer is $76$. What did the student do?
+~plan Find where $76$ comes from.
+>> The student took the middle of $71$ and $81$, as if the sections had equal sizes || $\dfrac{71 + 81}{2} = 76$. || R1
+~rule Mean
+~check With $20$ students in each section, $76$ would be right.
+= Averaged the two means and ignored the sizes of the sections
+?? (71+81)/2==76
+(c) [2] Can you find the median score of all $40$ students from the medians of the two sections? Explain.
+~plan Ask what information the median needs.
+>> No || State the answer. || A1
+>> The median needs the ordered list of all $40$ scores, and the two medians do not give this || Say what is missing. || R1
+~rule Median
+~check The totals can be rebuilt from two means, but no list can be rebuilt from two medians.
+= No, because all $40$ scores would have to be put in order
+?? True
+@@frq Advanced | Building a data set
+(a) [3] Five whole numbers have median $8$, mean $9$ and largest value $15$. The smallest value is $5$, and it appears once. Find the other two numbers if all five are different.
+~plan Write the ordered list with letters for the unknown numbers, then use the total.
+>> $5, \; a, \; 8, \; b, \; 15$ || Let $a$ and $b$ be the 2nd and 4th numbers. || M1
+~rule Median
+>> $5 + a + 8 + b + 15 = 45$, so $a + b = 17$ || The total is $5 \times 9$. || M1
+~rule Mean
+>> $a = 6$, $b = 11$ or $a = 7$, $b = 10$ || $a$ must be $6$ or $7$, and $b$ must be from $9$ to $14$. || A1
+~check $5 + 6 + 8 + 11 + 15 = 45$ and $5 + 7 + 8 + 10 + 15 = 45$.
+= $6$ and $11$, or $7$ and $10$
+?? mean([5,6,8,11,15])==9 and mean([5,7,8,10,15])==9 and med([5,7,8,10,15])==8
+(b) [2] The largest value, $15$, is changed to $40$. Without the other numbers, find the new median and the new mean.
+~plan The middle place does not move, but the total grows.
+>> The median stays $8$ || The 3rd value is the same. || A1
+~rule Resistant measure
+>> $\dfrac{45 + 25}{5} = 14$ || The total grows by $40 - 15 = 25$. || A1
+~rule Mean
+~check The mean rises by $\dfrac{25}{5} = 5$, from $9$ to $14$.
+= Median $8$, mean $14$
+?? mean([5,6,8,11,40])==14 and med([5,6,8,11,40])==8
+(c) [2] Describe data for which the mean is smaller than the median, and give an example with five values.
+~plan The mean follows the tail, so put the tail on the low side.
+>> Data that are skewed left, with a few very small values || Describe the shape. || A1
+~rule Mean and shape
+>> For example $1, \; 8, \; 9, \; 9, \; 10$: median $9$, mean $7.4$ || Give and check an example. || A1
+~check Four of the five values are above the mean, because $1$ pulls it down.
+= Skewed left, for example $1, 8, 9, 9, 10$
+?? near(mean([1,8,9,9,10]),7.4) and med([1,8,9,9,10])==9
