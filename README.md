@@ -26,5 +26,5 @@ Which units each class sees is set in `COURSES` at the top of `docs/js/app.js`.
 - **To check the teaching in the solutions,** run `python3 tools/check_teaching.py`. It counts the solutions that meet the current standard and lists problems. `python3 tools/shoot_solutions.py` opens them on the site and saves pictures. Progress and readings are in [content/TEACHING-LOG.md](content/TEACHING-LOG.md).
 - **To check answers by computer,** run `python3 tools/check_answers.py` and `python3 tools/check_unit2.py` (Math 9 Accelerated Units 1 and 2), and `python3 tools/check_m10a.py` (Math 10 Accelerated, Math 10 Regular, Math 9 Regular and Math 8). They need sympy, and the last one also needs scipy.
 - **The Desmos key** is in `docs/js/config.js`. Lessons still work without it, but the graphs show a message.
-- **Animations** are single pages in `docs/animations/`, each with a storyboard. Add `?theme=dark` or `?theme=light`.
+- **Animations** are single pages in `docs/animations/`, each with a storyboard. Add `?theme=dark` or `?theme=light`. New skill animations, with their scripts and voices, are stored in [animations/](animations/README.md) until they go on the site.
 - **Student data:** progress stays in the student's own browser. Nothing is sent anywhere.
