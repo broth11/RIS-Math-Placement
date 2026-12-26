@@ -1,0 +1,392 @@
+@@mcq 1 | First step
+A newspaper graph shows two bars. One looks $5$ times as tall as the other. What should you check first?
+* If the vertical axis starts at $0$ :: Only then do the heights show the real amounts.
+- If the bars have different colors :: Color does not change the amounts. ::: Looked at the design, not at the scale.
+- If the bars are in order of size :: The order does not change the amounts. ::: Looked at the position of the bars.
+- If the total is $100\%$ :: A bar graph of amounts does not need this. ::: Used a check for a pie chart.
+~plan The eye compares heights. Ask what must be true for the heights to be fair.
+>> Read the lowest number on the axis || Then compare the numbers and not the picture.
+~rule Fair bar graph
+~check With an axis from $90$, the values $92$ and $100$ give bars of $2$ and $10$, a picture of "$5$ times" for a small difference.
+?? (100-90)/(92-90)==5
+@@mcq 2 | Common mistake
+The dotplots show the number of parcels delivered in an hour by two drivers.
+
+[[dotplot 0 14 2 | 5x2 6x4 7x4 8x2 | Driver A | 1 3 5 6x2 7x2 8 9 10 12 13 | Driver B | xl Parcels in an hour]]
+
+Which statement about variability is right?
+* Driver B's numbers vary more. :: They go from $1$ to $13$.
+- Driver A's numbers vary more, because the columns are taller. :: Tall columns mean that many values are equal. ::: Judged variability by the height of the columns.
+- They vary equally, because both have $12$ dots. :: The number of dots is not a measure of spread. ::: Used the number of values.
+- They vary equally, because both centers are near $7$. :: The center does not tell you the spread. ::: Mixed up center and variability.
+~plan Variability is about how far the dots stretch along the number line, not up.
+>> Driver A: from $5$ to $8$. Driver B: from $1$ to $13$ || Compare the ranges, $3$ and $12$.
+~rule Range
+~check All of Driver A's dots fit into a small part in the middle of Driver B's dots.
+?? 8-5==3 and 13-1==12 and 2+4+4+2==12
+@@mcq 3 | Exam style
+The histogram shows the number of points in $40$ basketball games.
+
+[[bars hist 3 6 13 12 4 2 | 50 60 70 80 90 100 110 | xl Points | yl Games | vals]]
+
+Which statement can be checked from the histogram?
+* In $18$ games there were at least $80$ points. :: $12 + 4 + 2 = 18$.
+- In exactly $3$ games there were $55$ points. :: The bar covers from $50$ to under $60$. ::: Used the middle of the bar as a value.
+- The highest number of points was $110$. :: It was from $100$ to under $110$. ::: Read the end of the scale as a value.
+- The median number of points was exactly $75$. :: Only the interval of the median can be found. ::: Took the middle of a bar as the median.
+~plan Single values are lost in a histogram. A claim can be checked only if it uses the edges of the intervals.
+>> At least $80$: the last three bars || $80$ is an edge.
+~rule Histogram
+>> $12 + 4 + 2 = 18$ || Add the counts.
+~check The other games are $3 + 6 + 13 = 22$, and $22 + 18 = 40$.
+?? 12+4+2==18 and 3+6+13==22
+@@mcq 4 | Key idea
+A distribution is symmetric with no outliers. What do you know about its mean and median?
+* They are about equal. :: Both lie at the line of symmetry.
+- The mean is clearly greater. :: This is typical for a right skew. ::: Used the rule for a tail on the right.
+- The median is clearly greater. :: This is typical for a left skew. ::: Used the rule for a tail on the left.
+- They are both $0$. :: The center can be any number. ::: Mixed it up with the sum of the distances from the mean.
+~plan Fold the graph at its center. Ask where the balance point and the middle value are.
+>> Each value on one side has a partner on the other || Both measures end up at the fold.
+~rule Mean and shape
+~check For $2, 5, 6, 7, 10$ the mean is $6$ and the median is $6$.
+?? mean([2,5,6,7,10])==6 and med([2,5,6,7,10])==6
+@@mcq 5 | Conclusion
+Two classes took the same test. Both have mean $70$. The standard deviations are $4$ in Class 1 and $15$ in Class 2. What is the best conclusion?
+* Scores in Class 1 are closer together, so the students are at a more similar level. :: A small standard deviation means small distances from the mean.
+- Class 2 did better on the test. :: The means are equal. ::: Took a larger standard deviation as a better result.
+- Class 2 has more students. :: The standard deviation does not count students. ::: Mixed up spread and size.
+- Every student in Class 1 has a score from $66$ to $74$. :: Some scores are more than one standard deviation away. ::: Took the standard deviation as a strict limit.
+~plan Translate each standard deviation into words: a typical distance from $70$.
+>> Class 1: about $4$ points, Class 2: about $15$ points || Compare the distances.
+~rule Sample standard deviation
+~check The best and the weakest student are probably both in Class 2.
+@@mcq 6 | Common mistake
+Which boxplot shows the data $4, \; 7, \; 8, \; 10, \; 11, \; 13, \; 14, \; 16, \; 29$ correctly?
+
+[[boxplot 0 32 4 | 4 7.5 11 15 16 | P | out 29 | 4 7.5 11 15 29 | Q | 4 7.5 11 15 26.25 | R | out 29 | 4 8 11 14 16 | S | out 29]]
+* P :: The whisker stops at $16$, and $29$ is an outlier.
+- Q :: $29$ is above the limit of $26.25$. ::: Did not test for outliers.
+- R :: No value of $26.25$ exists in the data. ::: Drew the whisker to the limit and not to a data value.
+- S :: The quartiles are $7.5$ and $15$. ::: Counted the median in both halves.
+~plan Find the quartiles, then the upper limit, and then the last value inside it.
+>> $Q_1 = \dfrac{7 + 8}{2} = 7.5$, $Q_3 = \dfrac{14 + 16}{2} = 15$ || Leave out the median, $11$, and use the four values on each side.
+~rule Five-number summary
+>> $15 + 1.5(7.5) = 26.25$ || Find the upper limit.
+~rule 1.5 times IQR rule | $Q_3 = 15$, $\text{IQR} = 7.5$
+>> $29$ is an outlier, and the whisker goes to $16$ || Take the largest value inside the limit.
+~check $16 < 26.25 < 29$, so exactly one value is outside.
+?? five([4,7,8,10,11,13,14,16,29])==[4,7.5,11,15,29] and 15+1.5*7.5==26.25
+@@frq 1 | On-level | How people pay
+A shop looks at the way $320$ customers paid.
+
+| ¦ Cash ¦ Card ¦ Phone
+| Customers ¦ $48$ ¦ $112$ ¦ $160$
+
+(a) [3] Find the relative frequencies as percents, and draw a pie chart.
+~plan Divide each number by the total of $320$. Half of the customers should fill half of the circle.
+>> $\dfrac{48}{320} = 15\%$, $\dfrac{112}{320} = 35\%$ || Divide by the total. || M1
+~rule Relative frequency
+>> $\dfrac{160}{320} = 50\%$ || Do the last one. || A1
+>> [[pie Cash 15 | Card 35 | Phone 50]] || Use angles of $54^\circ$, $126^\circ$ and $180^\circ$. || A1
+~rule Pie chart angle
+~check The angles fill the circle: $54 + 126 + 180 = 360$.
+= Cash $15\%$, card $35\%$, phone $50\%$
+?? Rational(48,320)==Rational(15,100) and Rational(112,320)==Rational(35,100) and near(0.15*360,54) and near(0.35*360,126)
+(b) [2] A year ago, $30\%$ of $200$ customers paid in cash. Has the number of cash customers changed by much? Has the percent?
+~plan Find last year's number, then compare both the counts and the percents.
+>> $0.30 \times 200 = 60$, so the number fell from $60$ to $48$ || Compare the counts. || A1
+~rule Percent equation
+>> The percent fell by half, from $30\%$ to $15\%$ || Compare the percents. || A1
+~check The shop has $120$ more customers now, so a similar count is a much smaller share.
+= The number fell a little, from $60$ to $48$, but the percent halved
+?? 0.3*200==60 and 320-200==120
+(c) [1] Why would a histogram be wrong for these data?
+~plan Ask what kind of variable "way of paying" is.
+>> The variable is categorical, and a histogram needs a number scale || Name the type. || R1
+~rule Histogram
+~check "Card" is not between "cash" and "phone" in any sense, so touching bars would make no sense.
+= The way of paying is a category, not a number
+?? True
+@@frq 2 | Advanced | Matching data and shape
+Three dotplots show data for $12$ people each.
+
+[[dotplot 0 10 1 | 1 2x2 3x2 4x2 5x2 6x2 7 | P | 0x5 1x3 2x2 4 7 | Q | 3 5 7x2 8x3 9x5 | R]]
+
+(a) [3] Match each plot with a variable, and explain each choice.
+
+- Number of times a person went to a cinema this month
+- Score out of $9$ on a very easy quiz
+- Number of cups of tea a family drinks in a day
+~plan Think about which values are most common for each variable, and which limits it has.
+>> Cinema: Q, because most people go $0$ or $1$ times and a few go often || A tail on the right. || A1
+~rule Shape of a distribution
+>> Easy quiz: R, because most scores are near the top, $9$ || A tail on the left. || A1
+>> Tea: P, because the values are spread evenly around a middle amount || No long tail. || A1
+~check No score in R is above $9$, which fits the limit of the quiz.
+= Cinema Q, quiz R, tea P
+?? True
+(b) [2] Order the three plots by their medians.
+~plan Each plot has $12$ dots. Find the middle of the 6th and 7th.
+>> Q: $1$, P: $4$, R: $8$ || Count in from the left in each plot. || M1
+~rule Median
+>> Q, P, R || Write them from the smallest to the largest. || A1
+~check The order agrees with the position of the tallest columns, $0$, about $4$, and $9$.
+= Q ($1$), P ($4$), R ($8$)
+?? med([1,2,2,3,3,4,4,5,5,6,6,7])==4 and med([0]*5+[1]*3+[2,2,4,7])==1 and med([3,5,7,7,8,8,8,9,9,9,9,9])==8
+(c) [2] Without a calculation, say for Q and R if the mean is greater or less than the median.
+~plan The tail pulls the mean.
+>> Q: the mean is greater, because the tail is on the right || Follow the tail of Q. || A1
+~rule Mean and shape
+>> R: the mean is less, because the tail is on the left || Follow the tail of R. || A1
+~check The means are about $1.5$ for Q and $7.58$ for R.
+= Q: greater; R: less
+?? mean([0]*5+[1]*3+[2,2,4,7])==1.5 and near(mean([3,5,7,7,8,8,8,9,9,9,9,9]),7.58)
+@@frq 3 | On-level | Two age groups at a gym
+The histograms show how many minutes people spend at a gym, for $60$ people under $30$ and $40$ people of $30$ or older.
+
+[[bars hist 5 10 25 35 20 5 | 0 20 40 60 80 100 120 | xl Time (min), under 30 | yl Percent | vals]]
+
+[[bars hist 10 30 35 15 10 0 | 0 20 40 60 80 100 120 | xl Time (min), 30 or older | yl Percent | vals]]
+
+(a) [2] How many people in each group stay for at least $80$ minutes?
+~plan Add the percents from $80$ minutes on and take them of the right group size.
+>> Under $30$: $25\%$ of $60 = 15$ || Use $20\% + 5\%$. || A1
+~rule Percent equation
+>> $30$ or older: $10\%$ of $40 = 4$ || Use $10\% + 0\%$. || A1
+~check The first group is larger and also has more long visits, so $15$ should be well above $4$.
+= $15$ and $4$ people
+?? 0.25*60==15 and 0.1*40==4
+(b) [2] In which interval is the median of each group?
+~plan Add the percents from the left until you pass $50\%$.
+>> Under $30$: $5 + 10 + 25 = 40$, then $75$, so $60$ to $<80$ minutes || The 50% point is in the fourth bar. || A1
+~rule Median
+>> $30$ or older: $10 + 30 = 40$, then $75$, so $40$ to $<60$ minutes || The 50% point is in the third bar. || A1
+~check In both groups the median is in the tallest bar.
+= $60$ to $<80$ minutes and $40$ to $<60$ minutes
+?? 5+10+25+35==75 and 10+30+35==75
+(c) [2] Compare the centers in context, and explain why percents make the comparison easier.
+~plan Use the intervals from (b) and a comparing word.
+>> People under $30$ typically stay longer than people of $30$ or older || Compare the centers. || A1
+~rule Comparing two dotplots
+>> The groups have different sizes, and percents put them on the same scale || Give the reason. || R1
+~rule Relative frequency histogram
+~check With counts, the bars of the smaller group would be lower only because it has fewer people.
+= The under $30$ group typically stays longer; the groups have $60$ and $40$ people
+?? True
+@@frq 4 | On-level | Rain on ten days
+The rain on ten days, in millimeters, was
+
+$0, \; 12, \; 0, \; 3, \; 5, \; 0, \; 48, \; 7, \; 2, \; 13$
+(a) [3] Find the mean and the median.
+~plan Add all ten values for the mean. Put them in order for the median.
+>> $\bar{x} = \dfrac{90}{10} = 9$ || Divide the total by $10$, days with $0$ included. || A1
+~rule Mean
+>> $0, 0, 0, 2, 3, 5, 7, 12, 13, 48$ || Order the values. || M1
+>> $\dfrac{3 + 5}{2} = 4$ || Take the middle of the 5th and 6th. || A1
+~rule Median
+~check Seven of the ten days had less rain than the mean.
+= Mean $9$ mm, median $4$ mm
+?? mean([0,12,0,3,5,0,48,7,2,13])==9 and med([0,12,0,3,5,0,48,7,2,13])==4
+(b) [2] A farmer wants to know how much water falls on the field in ten such days. Which measure helps, and how much water is it?
+~plan Ask which measure is linked with the total.
+>> The mean, because mean times number of days gives the total || Choose the measure. || R1
+~rule Mean
+>> $10 \times 9 = 90$ mm || Multiply. || A1
+~check The median would give $10 \times 4 = 40$ mm and miss the day with heavy rain.
+= The mean: $90$ mm
+?? 10*9==90
+(c) [1] A visitor asks how much rain falls on a typical day. Which measure do you give?
+~plan One day with $48$ mm is not typical.
+>> The median, $4$ mm || Use the measure that ignores the extreme day. || A1
+~rule Resistant measure
+~check The values $2$, $3$, $5$ and $7$ mm on four of the days are all close to $4$ mm.
+= The median, $4$ mm
+?? True
+@@frq 5 | On-level | Goals of two teams
+Two teams played $5$ games each.
+
+| Team R ¦ $1$ ¦ $3$ ¦ $3$ ¦ $3$ ¦ $5$
+| Team S ¦ $0$ ¦ $1$ ¦ $3$ ¦ $5$ ¦ $6$
+
+(a) [3] Find the sample standard deviation for Team R by hand, to $3$ significant figures.
+~plan Find the mean, square the distances from it, divide by $4$ and take the root.
+>> $\bar{x} = \dfrac{15}{5} = 3$ || Find the mean. || A1
+~rule Mean
+>> $s_x = \sqrt{\dfrac{(-2)^2 + 0 + 0 + 0 + 2^2}{5 - 1}}$ || Use the distances from $3$. || M1
+~rule Sample standard deviation | $n = 5$, $\bar{x} = 3$
+>> $= \sqrt{2} = 1.41 \; (1.41421\ldots)$ || Work it out. || A1
+~check The calculator shows $1.4142$ for $s_x$. The other value, $\sigma_x = 1.2649$, divides by $5$.
+= $1.41$ goals
+?? near(sd([1,3,3,3,5]),1.41421,1e-5) and near((8/5)**0.5,1.2649)
+(b) [2] Team S has a sample standard deviation of $2.55$ goals. Compare the teams in context.
+~plan Compare center and variability in words about goals.
+>> Both teams score $3$ goals on average || Compare the means. || A1
+>> The number of goals of Team S varies more from game to game || Compare the standard deviations. || A1
+~rule Sample standard deviation
+~check Three of the five results of Team R are exactly $3$, but only one of Team S.
+= Same mean, $3$; Team S varies more
+?? mean([0,1,3,5,6])==3 and near(sd([0,1,3,5,6]),2.55)
+(c) [2] In a sixth game, Team R scores $3$ goals. Does its standard deviation increase, decrease or stay the same? Explain.
+~plan The new value equals the mean, so it adds no distance, but there is one more value.
+>> The sum of the squared distances stays $8$ || The new distance is $0$. || M1
+~rule Sample standard deviation
+>> It decreases, because $8$ is now divided by $5$ in place of $4$ || Compare the two fractions. || R1
+~check $\sqrt{1.6} = 1.26$, which is less than $1.41$.
+= It decreases
+?? near(sd([1,3,3,3,5,3]),1.26)
+@@frq 6 | On-level | Two delivery apps
+The table shows the five-number summaries of delivery times for two apps, in minutes.
+
+| ¦ Smallest ¦ $Q_1$ ¦ Median ¦ $Q_3$ ¦ Largest
+| App E ¦ $12$ ¦ $20$ ¦ $26$ ¦ $32$ ¦ $45$
+| App F ¦ $18$ ¦ $23$ ¦ $25$ ¦ $27$ ¦ $36$
+
+(a) [3] Show that App E has no outliers and that App F has at least one.
+~plan Find the limits for each app and compare them with the smallest and largest values.
+>> App E: $20 - 18 = 2$ and $32 + 18 = 50$, and all times are inside || $1.5 \times 12 = 18$. || M1
+~rule 1.5 times IQR rule | $Q_1 = 20$, $Q_3 = 32$
+>> App F: $23 - 6 = 17$ and $27 + 6 = 33$ || $1.5 \times 4 = 6$. || M1
+~rule 1.5 times IQR rule | $Q_1 = 23$, $Q_3 = 27$
+>> $36 > 33$, so App F has an outlier || Compare the largest time. || A1
+~check The smallest time of App F, $18$, is above $17$, so there is none on the low side.
+= App E: limits $2$ and $50$, none outside; App F: $36 > 33$
+?? 1.5*(32-20)==18 and 1.5*(27-23)==6 and 27+6==33
+(b) [2] App F has only one outlier, and the next largest time is $31$ minutes. Draw both boxplots on one scale.
+~plan Use one scale from $10$ to $50$. The right whisker of App F stops at $31$.
+>> Whiskers of App F: $18$ and $31$, dot at $36$ || Do not join the outlier. || M1
+>> [[boxplot 8 48 4 | 12 20 26 32 45 | App E | 18 23 25 27 31 | App F | out 36 | xl Delivery time (min)]] || Draw both boxes above one scale. || A1
+~rule Boxplot
+~check The box of App E is $12$ minutes wide, three times the width of the other.
+= App E: whiskers $12$ and $45$; App F: whiskers $18$ and $31$, dot at $36$
+?? (32-20)/(27-23)==3
+(c) [2] Which app would you use if you must plan the time of your meal? Compare the two apps.
+~plan Planning needs regular times, so look at the variability as well as the center.
+>> The medians are almost equal, $26$ and $25$ minutes || Compare the centers. || A1
+>> App F, because its times vary much less: IQR $4$ compared with $12$ minutes || Compare the variability. || R1
+~rule Comparing two dotplots
+~check About three quarters of App F's deliveries take $27$ minutes or less.
+= App F: similar median, but much less variability
+?? 27-23==4 and 32-20==12
+@@frq 1,3 | Multistage | A report on noise
+A city measures the noise on $80$ streets and gives each street a label.
+
+| Label ¦ Quiet ¦ Normal ¦ Loud
+| Streets ¦ $20$ ¦ $36$ ¦ $24$
+
+(a) [2] Find the relative frequency of each label as a percent.
+~plan All three numbers are parts of the $80$ streets.
+>> $\dfrac{20}{80} = 25\%$ and $\dfrac{36}{80} = 45\%$ || Divide by the total. || M1
+~rule Relative frequency
+>> $\dfrac{24}{80} = 30\%$ || Find the last one. || A1
+~check $25\% + 45\% + 30\% = 100\%$.
+= $25\%$, $45\%$, $30\%$
+?? Rational(20,80)==Rational(1,4) and Rational(36,80)==Rational(45,100) and Rational(24,80)==Rational(3,10)
+(b) [2] The report shows a picture graph with a loudspeaker for each label. The loudspeaker for "Normal" is $1.8$ times as wide and $1.8$ times as tall as the one for "Quiet". Why is this misleading?
+~plan Compare the areas of the pictures with the numbers of streets.
+>> The number is $\dfrac{36}{20} = 1.8$ times as large || Compare the streets. || M1
+~rule Fair bar graph
+>> The area is $1.8^2 = 3.24$ times as large, so the difference looks too big || Compare the pictures. || R1
+~check A bar graph with bars of equal width avoids this, because only the height changes.
+= The area grows $3.24$ times, but the number only $1.8$ times
+?? near(1.8**2,3.24) and 36/20==1.8
+(c) [2] The histogram shows the noise in decibels. The label "Loud" begins at $70$ dB. Does the histogram agree with the table?
+
+[[bars hist 8 28 20 15 9 | 40 50 60 70 80 90 | xl Noise (dB) | yl Streets | vals]]
+~plan Add the bars from $70$ dB on.
+>> $15 + 9 = 24$ || Add the last two bars. || M1
+~rule Histogram
+>> Yes, the table also has $24$ loud streets || Compare. || A1
+~check The other bars add to $8 + 28 + 20 = 56$, the number of quiet and normal streets.
+= Yes, both show $24$ loud streets
+?? 15+9==24 and 8+28+20==56
+(d) [2] Which gives more information about the noise, the table or the histogram? Explain.
+~plan Think about what is lost when a number becomes a label.
+>> The histogram, because it uses the measured values || Name the display. || A1
+>> The table hides how the values are spread inside each label || Say what is lost. || R1
+~rule Histogram
+~check From the histogram you can make the table, but not the other way around.
+= The histogram, because the labels hide the spread of the values
+?? True
+@@frq 2,4,5 | Multistage | Learning new words
+Eight students learn new words with an app. The table shows how many of $20$ words they remember after a day.
+
+$9, \; 11, \; 12, \; 12, \; 13, \; 14, \; 15, \; 18$
+(a) [2] Draw a dotplot and describe the shape.
+~plan Put one dot for each student over a number line from $0$ to $20$.
+>> [[dotplot 0 20 2 | 9 11 12x2 13 14 15 18 | xl Words remembered]] || Draw the dots. || A1
+~rule Dot plot
+>> Roughly symmetric, with no clear outliers || Describe the shape. || A1
+~rule Shape of a distribution
+~check The ends are $4$ below and $5$ above $13$, almost the same distance.
+= Roughly symmetric, no clear outliers
+?? 13-9==4 and 18-13==5
+(b) [2] Find the mean and the median.
+~plan With eight values the median lies between the 4th and 5th.
+>> $\bar{x} = \dfrac{104}{8} = 13$ || Divide the total by $8$. || A1
+~rule Mean
+>> $\dfrac{12 + 13}{2} = 12.5$ || Take the middle of the 4th and 5th. || A1
+~rule Median
+~check They are close together, as they should be for a symmetric shape.
+= Mean $13$, median $12.5$
+?? mean([9,11,12,12,13,14,15,18])==13 and med([9,11,12,12,13,14,15,18])==12.5
+(c) [2] Find the sample standard deviation to $2$ decimal places and interpret it.
+~plan Use the calculator, then say what a typical distance means here.
+>> $s_x = 2.73 \; (2.72554\ldots)$ || Use CALC, 1VAR and read $s_x$. || A1
+~rule Statistics from the calculator
+>> The number of words typically varies by about $2.73$ from the mean of $13$ || Put it into context. || A1
+~rule Sample standard deviation
+~check By hand, the squared distances add to $52$, and $\sqrt{\dfrac{52}{7}}$ gives the same value.
+= $2.73$ words, a typical distance from the mean
+?? near(sd([9,11,12,12,13,14,15,18]),2.72554,1e-5) and 16+4+1+1+0+1+4+25==52
+(d) [3] The results are changed to percents of the $20$ words. Find the new mean, median and standard deviation, and say if the shape changes.
+~plan To change a number out of $20$ into a percent, multiply by $5$.
+>> Mean $13 \times 5 = 65$ and median $12.5 \times 5 = 62.5$ || Multiply the measures of center. || A1
+~rule Multiplying by a constant
+>> Standard deviation $2.72554\ldots \times 5 = 13.63 \; (13.6277\ldots)$ || Multiply the spread, with the unrounded value. || A1
+>> The shape does not change || All dots move in step with the scale. || A1
+~check $\dfrac{13}{20} = 65\%$ gives the mean directly.
+= Mean $65\%$, median $62.5\%$, standard deviation $13.63\%$; same shape
+?? near(sd([45,55,60,60,65,70,75,90]),13.6277,1e-5) and 13*5==65
+@@frq 3,4,6 | Multistage | Salaries in two offices
+The histogram shows the monthly salaries of $20$ people in Office 1, in thousand baht.
+
+[[bars hist 2 7 5 3 1 1 0 1 | 20 30 40 50 60 70 80 90 100 | xl Salary (thousand baht) | yl People | vals]]
+
+(a) [2] Describe the shape. Which is greater, the mean or the median?
+~plan Find the long tail, then use what a tail does to the mean.
+>> Skewed right, with a possible outlier from $90$ to under $100$ || Read the graph. || A1
+~rule Shape of a distribution
+>> The mean, because the high salaries pull it up || Follow the tail. || A1
+~rule Mean and shape
+~check With the middle of each interval as a guess, the mean is $46$, and the median is between $40$ and $50$ but near its low end.
+= Skewed right; the mean is greater
+?? 2+7+5+3+1+1+0+1==20 and (2*25+7*35+5*45+3*55+65+75+95)/20==46
+(b) [2] What percent of the people earn less than $40$ thousand baht?
+~plan $40$ is an edge of the histogram, so the first two bars give an exact answer.
+>> $\dfrac{2 + 7}{20}$ || Add the two bars and divide by $20$. || M1
+~rule Relative frequency
+>> $= 45\%$ || Change to a percent. || A1
+~check The next bar brings it to $70\%$, so the median is in that bar.
+= $45\%$
+?? Rational(9,20)==Rational(45,100) and Rational(14,20)==Rational(7,10)
+(c) [3] The exact values for Office 1 are $Q_1 = 33$, median $41$ and $Q_3 = 53$. The highest salary is $96$ and the next is $74$. Which of these two are outliers?
+~plan Find the upper limit and compare both salaries with it.
+>> $53 + 1.5(53 - 33)$ || Set up the limit. || M1
+~rule 1.5 times IQR rule | $Q_1 = 33$, $Q_3 = 53$
+>> $= 83$ || Work it out. || A1
+>> $96$ is an outlier, and $74$ is not || Compare. || A1
+~check $96$ is $43$ above the box, and the rule allows $30$.
+= Only $96$
+?? 53+1.5*20==83 and 96-53==43
+(d) [3] The boxplots show both offices. Compare the salaries.
+
+[[boxplot 20 100 10 | 24 33 41 53 74 | Office 1 | out 96 | 38 44 49 53 60 | Office 2 | xl Salary (thousand baht)]]
+~plan Compare center, variability and unusual values, each with a comparing word.
+>> The typical salary is greater in Office 2: median $49$ compared with $41$ thousand baht || Compare the centers. || A1
+~rule Comparing two dotplots
+>> Salaries vary more in Office 1: IQR $20$ compared with $9$ thousand baht || Compare the variability. || A1
+>> Office 1 has an outlier at $96$ thousand baht, and Office 2 has none || Compare unusual values. || A1
+~check The highest single salary is in Office 1, although its center is lower.
+= Office 2 has a greater median and less variability; only Office 1 has an outlier
+?? 53-33==20 and 53-44==9

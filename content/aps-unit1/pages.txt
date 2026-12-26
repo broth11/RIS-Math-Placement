@@ -1,0 +1,1110 @@
+@@page 1 | The statistical process | 1.1 | | Asking questions with data | C
+Name the four steps of the statistical process, and find the population, the sample and the variable in a study.
+@@mcq Key idea
+What is the right order of the statistical process?
+* Ask a question, collect data, analyze the data, make a conclusion :: Each step uses the step before it.
+- Collect data, ask a question, make a conclusion, analyze the data :: Without a question you do not know which data you need. ::: Started with the data.
+- Ask a question, make a conclusion, collect data, analyze the data :: The conclusion must come from the data. ::: Decided on the answer first.
+- Analyze the data, collect data, ask a question, make a conclusion :: There is nothing to analyze yet. ::: Mixed up the order of the middle steps.
+~plan Ask for each step what it needs before it can begin.
+>> [[flow Question | Collect data | Analyze data | Conclusion]] || Every arrow means "is needed for".
+>> Question, data, analysis, conclusion || Read the plan from the start.
+~rule Statistical process
+~check A conclusion needs an analysis, an analysis needs data, and data need a question.
+@@mcq Common mistake
+A city wants to know how many liters of water its homes use in a day. It measures $300$ homes. What is the population?
+* All homes in the city :: The question is about all of them.
+- The $300$ homes that were measured :: This is the sample. ::: Mixed up sample and population.
+- The number of liters used :: This is the variable. ::: Named what was measured.
+- All the people in the city :: The question is about homes. ::: Changed the individuals from homes to people.
+~plan Read the question that the city asked, not the way it got the data.
+>> "Its homes" means every home in the city || Find who the question is about.
+~rule Population and sample
+~check The conclusion will be a sentence that begins with "Homes in this city use...", so the city's homes are the population.
+@@mcq First step
+Which is a statistical question?
+* How long do students at this school sleep on a school night? :: The answers vary from student to student.
+- How many days are there in March? :: There is a single answer. ::: Chose a question about a number, but without variability.
+- How tall is the school building? :: One measurement answers it. ::: Chose a measurement of one thing.
+- Did Mai sleep for $8$ hours last night? :: This is about one person on one night. ::: Used the right topic but only one value.
+~plan Ask if you would need many data values that differ from each other.
+>> Different students sleep for different times || Look for variability in the answers.
+~rule Statistical question
+~check A dotplot of the answers would have many columns. For the days in March it would have one.
+@@mcq Conclusion
+A study asks $80$ of the $950$ members of a gym how often they visit. Of these, $60\%$ say "at least twice a week". Which sentence is a careful conclusion?
+* About $60\%$ of the members of this gym probably visit at least twice a week. :: It speaks about the population and says "about".
+- Exactly $60\%$ of the members of this gym visit at least twice a week. :: Another sample would give a slightly different percent. ::: Took the sample result as exact for everyone.
+- About $60\%$ of all people in the country visit a gym at least twice a week. :: Only members of one gym were asked. ::: Went far beyond the population.
+- $60$ members visit at least twice a week. :: $60\%$ of $80$ is $48$ people. ::: Read a percent as a count.
+~plan Decide who the result can speak for, and how certain it is.
+>> Population: the members of this gym || The sample was taken from them.
+>> "About" and "probably" || A sample gives an estimate.
+~rule Population and sample
+~check In the sample, $0.60 \times 80 = 48$ people gave this answer.
+?? 0.6*80==48
+@@mcq Exam style
+A farmer wants to know which of two foods helps chickens grow faster. Match the actions with the steps of the statistical process.
+
+I. Draw boxplots of the masses for each food.
+
+II. Weigh $40$ chickens after $6$ weeks on the two foods.
+
+III. Decide to use the second food.
+* I: analyze, II: collect, III: conclude :: Graphs belong to the analysis.
+- I: collect, II: analyze, III: conclude :: The graph is made from data that already exist. ::: Took drawing a graph as collecting data.
+- I: conclude, II: collect, III: analyze :: A decision comes at the end. ::: Swapped the last two steps.
+- I: analyze, II: conclude, III: collect :: Weighing gives the data. ::: Swapped collecting and concluding.
+~plan For each action, ask if it makes data, describes data or uses data for a decision.
+>> II makes data, I describes data, III uses them || Sort the three actions.
+~rule Statistical process
+~check In the order II, I, III, the actions follow each other in a natural way after the question.
+@@frq Basic | Lunch at school
+A school with $1200$ students wants to know how much money its students spend on lunch. It asks $75$ of them.
+(a) [2] Name the population and the sample.
+~plan The population comes from the question, and the sample is the part that gives data.
+>> Population: all $1200$ students of the school || The question is about "its students". || A1
+>> Sample: the $75$ students who were asked || They give the data. || A1
+~rule Population and sample
+~check The $75$ students belong to the $1200$, as a sample must belong to its population.
+= Population: all $1200$ students; sample: the $75$ asked
+?? 75<1200
+(b) [2] Name the variable and say if it is categorical or quantitative.
+~plan Ask what is written down for each student.
+>> The money spent on lunch || Name the variable. || A1
+>> Quantitative, because it is an amount of money || Decide on the type. || A1
+~rule Statistical question
+~check It makes sense to find a mean of these values, so they are quantitative.
+= Money spent on lunch; quantitative
+?? True
+@@frq On-level | Tired drivers
+A bus company worries that its drivers are tired. It asks, "How many hours do our drivers sleep before a workday?"
+(a) [2] Explain why this is a statistical question.
+~plan Think about the answers of different drivers on different days.
+>> The answer varies from driver to driver || Look for variability. || A1
+>> So data from many drivers are needed || Say what follows. || R1
+~rule Statistical question
+~check The question "How many drivers work here?" has one fixed answer and is not statistical.
+= The sleep times vary, so data are needed
+?? True
+(b) [3] Describe how the company could carry out the other three steps.
+~plan Go through collecting, analyzing and concluding, one sentence for each.
+>> Collect: choose drivers at random and ask how long they slept || Say who gives data and what is asked. || A1
+>> Analyze: draw a histogram and find the mean or the median || Describe the data. || A1
+>> Conclude: answer the question, for example "Our drivers typically sleep about $6$ hours" || Go back to the question. || A1
+~rule Statistical process
+~check The conclusion uses the same words as the question, hours of sleep before a workday.
+= Random sample of drivers; histogram and center; an answer to the question
+?? True
+(c) [1] Why might drivers not tell their manager the truth?
+~plan Imagine being a tired driver who is asked by the manager.
+>> They may fear trouble at work, so they may say that they slept longer || Give a reason and its effect. || R1
+~rule Response bias
+~check A form without names would reduce this fear.
+= They may fear trouble and report more sleep
+?? True
+@@frq On-level | Two questions about phones
+A student wants to study phone use at a school and writes two questions.
+
+- Question 1: "Do students use phones too much?"
+- Question 2: "How many minutes do Grade 11 students at our school use their phones on a school day?"
+
+(a) [2] Which question is better for a study? Give two reasons.
+~plan A good question says who is studied and what is measured.
+>> Question 2, because it says who is studied, Grade 11 students at the school || Check for the population. || R1
+>> It also says what is measured, the minutes on a school day || Check for the variable. || R1
+~rule Statistical question
+~check Two people could disagree about "too much" with the same data, so Question 1 has no clear answer.
+= Question 2: it names the population and a variable that can be measured
+?? True
+(b) [2] The student asks $30$ Grade 11 students and finds a mean of $142$ minutes. Write a conclusion.
+~plan Speak about the population, use "about" and name the variable with its unit.
+>> Grade 11 students at the school || Name the population. || A1
+>> Use their phones for about $142$ minutes on a school day on average || Give the estimate in context. || A1
+~rule Population and sample
+~check $142$ minutes is about $2$ hours and $22$ minutes, a reasonable time.
+= Grade 11 students at the school use their phones about $142$ minutes a day on average
+?? 2*60+22==142
+(c) [1] What new question could follow from this result?
+~plan The process can start again. Think of a comparison or a cause.
+>> For example: "Do Grade 7 students use their phones for less time than Grade 11 students?" || Name the groups and the variable. || A1
+~rule Statistical process
+~check The new question again names who is studied and what is measured.
+= For example, a comparison of two grades
+?? True
+@@frq Advanced | A report with a gap
+A sports magazine writes: "Runners now prefer morning runs. We asked $64$ people at a running event that started at $6$ a.m., and $75\%$ said that they prefer to run in the morning."
+(a) [2] Name the population that the headline speaks about, and the sample.
+~plan Compare who the first sentence is about with who was asked.
+>> Population: all runners || "Runners" has no limit in the first sentence. || A1
+>> Sample: the $64$ people at the event || They gave the data. || A1
+~rule Population and sample
+~check $75\%$ of the sample is $48$ people, and the magazine speaks for all runners on this basis.
+= Population: all runners; sample: $64$ people at the event
+?? 0.75*64==48
+(b) [2] In which step of the statistical process is the main problem? Explain.
+~plan Go through the four steps and ask where the result was pushed to one side.
+>> Collecting the data || Name the step. || A1
+>> People who come to an event at $6$ a.m. are more likely to enjoy morning runs than other runners || Say how the sample is special. || R1
+~rule Convenience sample
+~check A perfect analysis of these $64$ answers would still give a wrong picture of all runners.
+= Collecting data: the sample favors people who like mornings
+?? True
+(c) [2] The magazine repeats the survey at $20$ early events with $1280$ people. Does this solve the problem?
+~plan Ask if the method has changed or only the number of people.
+>> No || State the answer. || A1
+>> The larger sample is taken in the same way and still leaves out runners who do not like mornings || Explain why size does not help. || R1
+~rule Bias
+~check $1280 = 20 \times 64$: the same mistake is made twenty times.
+= No, the method is still biased
+?? 20*64==1280
+@@page 2 | Three ways to choose a sample | 1.2 | | Sampling | C
+Recognize convenience, voluntary response and simple random samples, and choose a simple random sample.
+@@mcq Key idea
+What makes a sample a simple random sample of $30$ students?
+* Every group of $30$ students has the same chance of being chosen. :: Chance alone picks the group.
+- The students were met without any plan. :: "Without a plan" is not the same as "by chance". ::: Used the everyday meaning of "random".
+- The students who wanted to take part were chosen. :: These people chose themselves. ::: Described a voluntary response sample.
+- The sample has the same number of boys and girls. :: A random sample may have more of one or the other. ::: Thought that random means balanced.
+~plan In statistics, "random" means that a chance process makes the choice, such as names in a hat.
+>> All groups of $30$ are equally likely || Think of drawing $30$ names from a well mixed box.
+~rule Simple random sample
+~check With names in a box, a group of $30$ friends is just as likely as any other group of $30$.
+@@mcq Common mistake
+A student stands at the library door and asks the first $25$ people who come out about their reading. The student calls this a random sample. What is it?
+* A convenience sample :: These are the people who are easy to reach.
+- A simple random sample, because the student does not know who will come out :: People who never use the library have no chance. ::: Took "not planned" as "random".
+- A voluntary response sample :: The student chose whom to ask. ::: Mixed up who makes the choice.
+- The whole population :: Many people are not there. ::: Took the people at one place as everyone.
+~plan Ask who decided that these $25$ people are in the sample, and if everyone had the same chance.
+>> The place and the time decided, not a chance process || Look at how people got into the sample.
+~rule Convenience sample
+~check People at a library probably read more than others, so the result would be too high.
+@@mcq First step
+You want a simple random sample of $20$ of the $640$ workers in a factory. What do you do first?
+* Give every worker a different number from $1$ to $640$ :: Then a generator can choose.
+- Walk through the factory and choose $20$ faces :: Your eyes are not a chance process. ::: Chose by hand.
+- Ask for $20$ volunteers :: The workers would choose themselves. ::: Used voluntary response.
+- Choose $20$ random numbers :: The numbers need a meaning first. ::: Skipped a step.
+~plan A generator can only choose numbers, so connect the workers with numbers.
+>> Number the list from $1$ to $640$ || Each worker gets one number.
+~rule Random numbers
+~check With only the numbers $1$ to $600$, forty workers would have no chance.
+?? 640-600==40
+@@mcq Conclusion
+A radio station asks, "Should the speed limit be lower? Call us!" Of $900$ callers, $82\%$ say no. What can you conclude?
+* The $82\%$ is probably higher than the percent among all listeners who think so. :: People who are angry are more likely to call.
+- About $82\%$ of all drivers are against a lower limit. :: The callers are not like all drivers. ::: Trusted a voluntary response sample.
+- The result is exact, because $900$ is a large number. :: Size does not repair a poor method. ::: Trusted the size of the sample.
+- Nobody wants a lower limit. :: $18\%$ of the callers do. ::: Read a large percent as everyone.
+~plan Ask who takes the time to call, and what they probably think.
+>> Drivers who feel strongly against the change call more often || Find the direction of the error.
+~rule Voluntary response sample
+~check $18\%$ of $900$ is $162$ callers in favor. Many others in favor may not have found it worth a call.
+?? near(0.18*900,162)
+@@mcq Exam style
+A theater has $400$ seats, numbered from $1$ to $400$. A generator gives these numbers:
+
+$317, \; 52, \; 488, \; 9, \; 52, \; 400, \; 126, \; 73$
+
+Which seats are the first five of a simple random sample?
+* $317, \; 52, \; 9, \; 400, \; 126$ :: $488$ is not a seat, and the second $52$ is a repeat.
+- $317, \; 52, \; 488, \; 9, \; 52$ :: One number is too large and one is repeated. ::: Took the first five numbers without a check.
+- $317, \; 52, \; 9, \; 126, \; 73$ :: $400$ is a seat too. ::: Left out the last number of the list.
+- $9, \; 52, \; 73, \; 126, \; 317$ :: Use the order in which the numbers appear. ::: Sorted the numbers and took the smallest.
+~plan Go through the list from left to right. Skip numbers with no seat and numbers that were already used.
+>> Keep $317$, $52$. Skip $488$. Keep $9$. Skip $52$. Keep $400$, $126$ || Stop after five seats.
+~rule Random numbers
+~check All five numbers are different and lie from $1$ to $400$.
+?? len({317,52,9,400,126})==5 and max(317,52,9,400,126)<=400
+@@frq Basic | Which kind of sample?
+Name the kind of sample in each case and give a reason.
+(a) [2] A hotel puts a card in every room: "Tell us what you think!" It uses the $90$ cards that come back.
+~plan Ask who decides that a guest is in the sample.
+>> Voluntary response sample || Name the kind. || A1
+>> The guests decide for themselves to answer || Give the reason. || R1
+~rule Voluntary response sample
+~check Guests with a very good or very bad stay are more likely to fill in a card.
+= Voluntary response: the guests choose to answer
+?? True
+(b) [2] A teacher writes the names of all $32$ students on equal pieces of paper, mixes them and draws $6$.
+~plan Ask if chance makes the choice and if all groups are equally likely.
+>> Simple random sample || Name the kind. || A1
+>> Every group of $6$ students has the same chance || Give the reason. || R1
+~rule Simple random sample
+~check The papers are equal and mixed, so no name is easier to draw.
+= Simple random sample: every group of $6$ is equally likely
+?? True
+@@frq On-level | Choosing trees
+A park has $850$ trees, numbered from $1$ to $850$. A worker wants to check a simple random sample of $40$ trees for a disease.
+(a) [3] Describe how to choose the sample with a random number generator.
+~plan Say which numbers are used, what happens with repeats and when to stop.
+>> Let the generator give whole numbers from $1$ to $850$ || The trees already have numbers. || A1
+>> Skip every number that was already chosen || One tree cannot be checked twice. || A1
+>> Stop when there are $40$ different numbers, and check these trees || Link the numbers with the trees. || A1
+~rule Random numbers
+~check The method reaches every tree, also those far from the path.
+= Random whole numbers from $1$ to $850$, no repeats, until $40$ trees are chosen
+?? 40<850
+(b) [2] A friend suggests checking the $40$ trees next to the entrance. Name this kind of sample, and explain why the result may be wrong.
+~plan Think about how trees at the entrance could be different.
+>> Convenience sample || Name the kind. || A1
+>> Many people touch the trees at the entrance, so they may be ill more often than other trees || Say how they may differ. || R1
+~rule Convenience sample
+~check The disease could also be carried in by visitors, which again affects the entrance most.
+= Convenience sample; trees at the entrance may differ from the rest
+?? True
+(c) [2] In the random sample, $6$ trees have the disease. Estimate the number of ill trees in the park, to the nearest whole number.
+~plan Use the share in the sample as an estimate for the whole park.
+>> $\dfrac{6}{40} = 0.15$ || Find the share in the sample. || M1
+~rule Relative frequency
+>> $0.15 \times 850 = 127.5 \approx 128$ || Take this share of all the trees. || A1
+~check $850$ is a little more than $21$ times $40$, and $21 \times 6 = 126$.
+= About $128$ trees
+?? 0.15*850==127.5 and 21*40==840
+@@frq On-level | Asking about homework
+A principal wants to know what the $900$ students of a school think about homework. Three plans are suggested.
+
+- Plan 1: Ask the $45$ students in the math club.
+- Plan 2: Post a question on the school's web page and use all answers.
+- Plan 3: Number the students from $1$ to $900$, and let a generator choose $45$.
+
+(a) [2] Name the kind of sample in Plan 1 and in Plan 2.
+~plan Find out who makes the choice in each plan.
+>> Plan 1: convenience sample || One group that is easy to reach. || A1
+~rule Convenience sample
+>> Plan 2: voluntary response sample || The students decide to answer. || A1
+~rule Voluntary response sample
+~check In neither plan does chance choose the students.
+= Plan 1: convenience; Plan 2: voluntary response
+?? True
+(b) [2] For Plan 1, say in which direction the result is probably wrong.
+~plan Think about how the math club feels about homework compared with other students.
+>> Members of a math club probably like homework more than other students || Compare the groups. || R1
+>> The result would show too much support for homework || Give the direction. || A1
+~rule Bias
+~check Not one of the $45$ is a student who avoids math.
+= It would overestimate the support for homework
+?? True
+(c) [2] Explain why Plan 3 is the best plan although it has only $45$ students.
+~plan Compare the way of choosing, not the number of answers.
+>> Every group of $45$ students has the same chance || Name the kind of sample. || R1
+>> So the sample tends to represent all $900$ students || Say why this matters. || R1
+~rule Simple random sample
+~check Even $500$ answers in Plan 2 would come only from students who wanted to give their opinion.
+= Chance chooses the students, so the sample tends to be like the whole school
+?? 45/900==0.05
+@@frq Advanced | Is it a simple random sample?
+A company has $300$ workers: $200$ in Building A and $100$ in Building B. The manager wants to ask $30$ of them.
+(a) [2] Plan 1: toss a coin. Heads: ask $30$ workers chosen at random from Building A. Tails: ask $30$ chosen at random from Building B. Is this a simple random sample of the workers? Explain.
+~plan Test the definition: can every group of $30$ workers be chosen?
+>> No || State the answer. || A1
+>> A group with workers from both buildings can never be chosen || Find groups with no chance. || R1
+~rule Simple random sample
+~check Chance is used twice in this plan, but the groups of $30$ are still not equally likely.
+= No, mixed groups are impossible
+?? True
+(b) [2] In Plan 1, does every worker have the same chance of being asked? Give both probabilities to $4$ decimal places.
+~plan Multiply the chance of the building by the chance inside the building.
+>> Building A: $\dfrac12 \times \dfrac{30}{200} = 0.0750$ || Heads, then chosen among $200$. || A1
+~rule Two independent events
+>> Building B: $\dfrac12 \times \dfrac{30}{100} = 0.1500$, so the chances are different || Tails, then chosen among $100$. || A1
+~check Workers in the smaller building have twice the chance, since the building is half as large.
+= No: $0.0750$ and $0.1500$
+?? 0.5*30/200==0.075 and 0.5*30/100==0.15
+(c) [2] Describe a correct method, and find each worker's chance in it.
+~plan Put all the workers in one list so that the building plays no role.
+>> Number all workers from $1$ to $300$ and let a generator choose $30$ different numbers || Use one list for both buildings. || A1
+~rule Random numbers
+>> $\dfrac{30}{300} = 0.1$ || Every worker has the same chance. || A1
+~check On average the sample then has $0.1 \times 200 = 20$ workers from A and $10$ from B.
+= One list from $1$ to $300$; chance $0.1$
+?? 30/300==0.1 and 0.1*200==20
+@@page 3 | Bias in surveys | 1.3 | | Sampling | C
+Find undercoverage, nonresponse and response bias in a survey, and say in which direction the result is pushed.
+@@mcq Key idea
+What does it mean that a survey method is biased?
+* It tends to give results that are too high, or too low, again and again. :: Bias pushes in one direction.
+- Its result differs a little from the truth. :: Every sample differs a little, also a good one. ::: Mixed up bias with normal variation.
+- The sample is too small. :: A small random sample is not biased. ::: Mixed up size and method.
+- The people who made it are dishonest. :: Bias can happen with the best intentions. ::: Used the everyday meaning of the word.
+~plan Imagine repeating the survey many times. Ask where the results would lie compared with the truth.
+>> Good method: results on both sides of the truth. Biased method: mostly on one side || Compare the two patterns.
+~rule Bias
+~check A scale that always shows $2$ kg too much gives a wrong mean however often you use it.
+@@mcq Common mistake
+A phone survey calls $1000$ people chosen at random from a list of all adults in a town. $620$ do not pick up. What is the main problem?
+* Nonresponse :: These people were chosen but gave no answer.
+- Undercoverage :: The list has all adults, so everyone could be chosen. ::: Mixed up "not chosen" and "did not answer".
+- Response bias :: This is about untrue answers. ::: Mixed up missing answers with false ones.
+- Voluntary response :: The callers chose the people at random. ::: Thought that not picking up makes it a voluntary sample.
+~plan Ask at which moment people were lost: before the choice, after the choice, or in the answer itself.
+>> Chosen, but no answer || People were lost after the choice.
+~rule Nonresponse bias
+~check People who work late are at home less, so their opinions would be missing.
+?? 1000-620==380
+@@mcq First step
+A survey uses a list of home phone numbers to choose people. You want to check for undercoverage. What do you ask first?
+* Who in the population is not on the list? :: These people cannot be chosen.
+- How many people did not answer? :: This is about nonresponse. ::: Checked for another kind of bias.
+- Was the question fair? :: This is about response bias. ::: Checked for another kind of bias.
+- How large was the sample? :: Size has nothing to do with undercoverage. ::: Looked at the number of people.
+~plan Undercoverage happens before anyone is called. Look at the list.
+>> People with only a mobile phone are missing || Compare the list with the population.
+~rule Undercoverage
+~check Young adults often have no home phone, so their age group would be missing most.
+@@mcq Conclusion
+Two groups of similar people get two versions of a question.
+
+- Version 1: "Should the city help poor families?" Yes: $78\%$.
+- Version 2: "Should the city spend more tax money on welfare?" Yes: $41\%$.
+
+What does this show?
+* The wording of a question can change the answers. :: This is a kind of response bias.
+- The people in the second group are less kind. :: The groups were similar. ::: Blamed the people, not the question.
+- One of the samples must have been too small. :: The groups are similar, and only the wording is different. ::: Looked for the reason in the size.
+- Many people did not answer. :: Nothing is said about missing answers. ::: Chose the wrong kind of bias.
+~plan The groups are alike. Look for what is different between the two versions.
+>> "Help poor families" sounds friendly, "tax money" sounds like a cost || Compare the words.
+~rule Response bias
+~check A neutral version would mention both the help and the cost.
+?? 78-41==37
+@@mcq Exam style
+A school wants to know how many of its students have ever cheated on a test. Teachers ask a random sample of students face to face. The result is $4\%$. What is most likely?
+* The true percent is higher, because students may not tell a teacher the truth. :: The way of asking pushes the answers down.
+- The true percent is lower, because students like to show off. :: Few would admit cheating to a teacher. ::: Chose the wrong direction.
+- The true percent is $4\%$, because the sample was random. :: A random sample does not make answers honest. ::: Thought that random choice removes every kind of bias.
+- The result is useless, because not all students were asked. :: A sample is fine in general. ::: Rejected sampling as a whole.
+~plan The choice of students was fair. Think about what happens when the question is asked.
+>> Admitting it to a teacher has risks, so some say "no" although it is not true || Find the direction of the error.
+~rule Response bias
+~check A form without names, put into a closed box, would probably give a higher percent.
+@@frq Basic | Sunday survey
+A town asks people about a new shopping center. Workers knock on doors on a Sunday morning, at addresses chosen at random from a list of all homes. At $45$ of the $150$ homes nobody opens.
+(a) [1] What percent of the chosen homes did not answer?
+~plan Compare the closed doors with all the chosen homes.
+>> $\dfrac{45}{150} = 30\%$ || Divide by the number of chosen homes. || A1
+~rule Relative frequency
+~check The other $105$ homes are $70\%$.
+= $30\%$
+?? Rational(45,150)==Rational(3,10) and 150-45==105
+(b) [2] Name the kind of bias this can cause, and explain.
+~plan The homes were chosen but gave no data. Ask who is not at home on a Sunday morning.
+>> Nonresponse bias || Name it. || A1
+>> People who go shopping or work on Sundays may think differently about a new shopping center || Say how they may differ. || R1
+~rule Nonresponse bias
+~check If the missing people had the same opinions as the others, there would be no bias.
+= Nonresponse bias: people who are out may have other opinions
+?? True
+@@frq On-level | Internet and age
+A company wants to know how adults in a province use banks. It sends an online form to a random sample of $2000$ people from its list of email addresses. It gets $480$ answers.
+(a) [2] Explain how undercoverage could happen here.
+~plan Ask who has no chance of getting the form.
+>> Adults who have no email address or are not on the list cannot be chosen || Find the missing group. || A1
+>> These are often older people, who may use bank offices more || Say how they may differ. || R1
+~rule Undercoverage
+~check The population is "adults in a province", much larger than the company's list.
+= Adults without email on the list cannot be chosen, and they may use banks differently
+?? True
+(b) [2] Find the percent who answered, and name the second kind of bias.
+~plan Divide the answers by the forms sent, then name the problem with the rest.
+>> $\dfrac{480}{2000} = 24\%$ || Find the share of answers. || A1
+~rule Relative frequency
+>> Nonresponse bias, because $76\%$ were chosen but did not answer || Name the bias. || A1
+~rule Nonresponse bias
+~check $2000 - 480 = 1520$ people did not answer, about three quarters.
+= $24\%$; nonresponse bias
+?? 480/2000==0.24 and 2000-480==1520
+(c) [2] In the answers, $88\%$ use online banking. Is the true percent for all adults in the province probably higher or lower? Explain.
+~plan Compare the people in the sample with those who are missing.
+>> Lower || Give the direction. || A1
+>> The sample has only people who use email, and they are more likely to bank online || Give the reason. || R1
+~rule Bias
+~check Adding people without internet to the sample could only bring the percent down.
+= Lower, because the sample has only people who are online
+?? True
+@@frq On-level | Asking the right way
+A dentist asks patients, "You do brush your teeth twice a day as you should, don't you?" Of $60$ patients, $57$ say yes.
+(a) [1] What percent say yes?
+~plan Divide the number of "yes" answers by all answers.
+>> $\dfrac{57}{60} = 95\%$ || Change to a percent. || A1
+~rule Relative frequency
+~check Only $3$ of $60$ patients said no, which is $5\%$.
+= $95\%$
+?? Rational(57,60)==Rational(95,100)
+(b) [3] Give two reasons for response bias, and say in which direction they push the result.
+~plan Look at the words of the question and at the person who asks it.
+>> The words "as you should" tell the patient which answer is expected || Look at the wording. || R1
+>> Patients may not want to disappoint the dentist || Look at who asks. || R1
+>> Both make the result too high || Give the direction. || A1
+~rule Response bias
+~check Nobody has a reason to say "no" when the truth is "yes", so the error goes one way only.
+= Leading words, and the dentist asks in person; the result is too high
+?? True
+(c) [2] Write a better question, and say how to ask it.
+~plan Use neutral words and leave the answer open. Remove the pressure.
+>> "How many times did you brush your teeth yesterday?" || Ask for a fact, in neutral words. || A1
+>> Use a form without names || Then nobody can be judged. || A1
+~rule Response bias
+~check The new question gives a number, and no answer looks better than another.
+= "How many times did you brush your teeth yesterday?" on a form without names
+?? True
+@@frq Advanced | How much can nonresponse matter?
+A city chooses $500$ homes at random and asks if they support a new road. $300$ homes answer, and $180$ of them say yes.
+(a) [2] Find the percent of "yes" among the homes that answered. What would the city conclude?
+~plan Use the answers only, then see on which side of one half they are.
+>> $\dfrac{180}{300} = 60\%$ || Divide by the homes that answered. || A1
+~rule Relative frequency
+>> A majority seems to support the road || Compare with $50\%$. || A1
+~check The $120$ "no" answers are $40\%$.
+= $60\%$; a majority seems to support it
+?? Rational(180,300)==Rational(6,10)
+(b) [2] Suppose only $25\%$ of the homes that did not answer support the road. Find the percent for all $500$ homes.
+~plan Turn both groups into numbers of homes, then join them.
+>> $180 + 0.25(200) = 230$ || Add the supporters who did not answer. || M1
+~rule Percent equation | $p = 25$, $w = 200$
+>> $\dfrac{230}{500} = 46\%$ || Divide by all the chosen homes. || A1
+~check The result must lie between $25\%$ and $60\%$, nearer to $60\%$ because that group is larger.
+= $46\%$
+?? 180+0.25*200==230 and 230/500==0.46
+(c) [2] What does this show about nonresponse? Suggest one way to reduce it.
+~plan Compare the two results with one half.
+>> The missing answers can turn a majority into a minority || Compare $60\%$ and $46\%$. || R1
+~rule Nonresponse bias
+>> Visit the homes again at other times of the day || Suggest a way to reach them. || A1
+~check Asking $300$ other homes in place of the missing ones would not help, because those too are homes where somebody answers.
+= It can change the conclusion; for example, go back at other times
+?? 0.6>0.5>0.46
+@@page 4 | Observational studies and experiments | 1.4 | | Studies | C
+Tell an experiment from an observational study, and explain how confounding can mislead.
+@@mcq Key idea
+What makes a study an experiment?
+* The researchers decide which treatment each person gets. :: They change something on purpose.
+- The researchers use numbers. :: Observational studies use numbers too. ::: Looked at the kind of data.
+- The study takes place in a laboratory. :: Experiments can happen in schools, farms and shops. ::: Looked at the place.
+- The sample is chosen at random. :: This is about who takes part, not about treatments. ::: Mixed up random sampling with giving treatments.
+~plan Ask what the researchers do to the people: only watch, or give them something?
+>> Treatment given on purpose: experiment || Look for the person who decides.
+~rule Experiment
+~check If the people themselves choose what they do, the study is only observational.
+@@mcq Common mistake
+A study compares people who drink green tea every day with people who do not. The tea drinkers have lower blood pressure. A reader says, "Green tea lowers blood pressure." What is the best answer?
+* Tea drinkers may also eat better or exercise more, so the tea need not be the reason. :: Other variables are mixed in.
+- That is right, because the groups were compared. :: Comparison alone is not enough. ::: Thought that any comparison shows a cause.
+- That is wrong, because tea cannot affect the body. :: The study does not show this either. ::: Went to the opposite claim without evidence.
+- The study should have used only tea drinkers. :: Then there would be nothing to compare. ::: Gave up the comparison.
+~plan The people chose for themselves whether to drink tea. Ask what else is different about people who do.
+>> Possible: healthier food, more exercise, less smoking || Name variables linked with both tea and blood pressure.
+~rule Confounding
+~check If tea drinkers and others had the same food and exercise, a difference would be more convincing.
+@@mcq First step
+You read, "Children who eat breakfast at home get better grades, a study of $4000$ children shows." What do you ask first?
+* Were the children told what to do, or did they already have this habit? :: This decides between an experiment and an observational study.
+- How many children did not like the food? :: This does not affect the claim. ::: Asked about a detail.
+- What is the mean age of the parents? :: This may matter later, but not first. ::: Began with one possible variable, not with the design.
+- Is $4000$ an even number? :: This does not matter. ::: Looked at the number, not at the method.
+~plan A claim about a cause depends on how the groups were made.
+>> Habit of the family: observational study || Nobody assigned the children to groups.
+~rule Observational study
+~check Families that eat together may also help with homework, which could explain the grades.
+@@mcq Conclusion
+In a city, the more fire trucks go to a fire, the greater the damage is. What is the best explanation?
+* Large fires need more trucks and also cause more damage. :: The size of the fire is behind both.
+- Fire trucks cause damage, so fewer should be sent. :: This takes a link as a cause. ::: Mixed up association and cause.
+- Damage calls more trucks after the fire. :: Trucks come during the fire, before the damage is known. ::: Turned the direction around.
+- The data must be wrong. :: The link is real. ::: Rejected true data because the simple explanation is false.
+~plan Look for a third variable that affects both the number of trucks and the damage.
+>> Size of the fire: more trucks and more damage || Name the variable.
+~rule Confounding
+~check Compare only fires of the same size: more trucks should then mean less damage.
+@@mcq Exam style
+Which study is an experiment?
+* A teacher uses a random generator to decide which students study with music and which in silence, then compares their scores. :: The teacher decides on the treatment.
+- A teacher asks students if they study with music, then compares their scores. :: The students chose for themselves. ::: Took a comparison of groups as an experiment.
+- A teacher looks at the scores of last year's students who had music lessons. :: These are data from the past. ::: Chose a study with past data.
+- A teacher watches how many students in the library wear headphones. :: Nothing is changed. ::: Took watching as an experiment.
+~plan Search each description for a treatment that someone gives.
+>> "Uses a random generator to decide which students..." || Only here does the researcher make the groups.
+~rule Experiment
+~check In the other three studies, you could remove the teacher and the students would behave in the same way.
+@@frq Basic | Plants and sleep
+Say for each study if it is an observational study or an experiment. Give a reason.
+(a) [2] A researcher asks $200$ adults if they have plants in the bedroom and how well they sleep.
+~plan Look for a treatment that the researcher gives.
+>> Observational study || Name the kind. || A1
+>> The adults decided for themselves to have plants, and the researcher only asks || Give the reason. || R1
+~rule Observational study
+~check Nothing in the bedrooms changes because of the study.
+= Observational study: nobody was given a treatment
+?? True
+(b) [2] A researcher puts plants in the bedrooms of $50$ of $100$ adults, chosen by chance, and compares how well all of them sleep.
+~plan Look for a treatment that the researcher gives.
+>> Experiment || Name the kind. || A1
+>> The researcher decides who gets plants || Give the reason. || R1
+~rule Experiment
+~check The other $50$ adults, without new plants, are the group for comparison.
+= Experiment: the researcher gives the plants
+?? 100-50==50
+@@frq On-level | Glasses and reading
+A study of $600$ adults finds that people who wear glasses read more books than people who do not. A writer claims, "Wearing glasses makes you read more."
+(a) [1] Is this an observational study or an experiment?
+~plan Ask if someone decided who wears glasses.
+>> Observational study || Nobody gave glasses to people as a treatment. || A1
+~rule Observational study
+~check People wear glasses because of their eyes, not because of the study.
+= Observational study
+?? True
+(b) [3] Name a confounding variable, and explain how it is linked with both glasses and reading.
+~plan Look for something that goes with glasses and that also affects reading.
+>> Age || Name the variable. || A1
+>> Older people need glasses more often || Link it with the groups. || R1
+>> Older people, for example after they stop working, may have more time to read || Link it with the result. || R1
+~rule Confounding
+~check Both links are needed. Eye color, for example, is not linked with reading, so it is no confounding variable.
+= Age: older people wear glasses more often and may have more time to read
+?? True
+(c) [2] How could the data be used in a fairer way, without a new study?
+~plan Make the groups alike in the confounding variable.
+>> Compare people of the same age group with and without glasses || Keep age the same. || A1
+>> If the difference disappears, age was the likely reason || Say what the result would mean. || R1
+~rule Confounding
+~check Within one age group, age cannot explain a difference any more.
+= Compare people with and without glasses within the same age group
+?? True
+@@frq On-level | Walking to school
+A school finds that students who walk to school have fewer sick days than students who come by car.
+
+| ¦ Students ¦ Mean number of sick days
+| Walk ¦ $120$ ¦ $2.1$
+| Car ¦ $260$ ¦ $3.8$
+
+(a) [2] Describe the association in context.
+~plan Use a comparing word and the two values.
+>> Students who walk have fewer sick days on average || Compare the groups. || A1
+>> $2.1$ compared with $3.8$ days || Support it with values. || A1
+~rule Comparing groups
+~check The group sizes do not matter here, because means are compared and not totals.
+= Walkers have fewer sick days on average: $2.1$ compared with $3.8$
+?? 2.1<3.8
+(b) [2] A newspaper writes, "Walk to school and stay healthy!" Explain why the data do not show this.
+~plan Who decided on the way to school? Then look for another difference between the groups.
+>> The students, or their parents, chose the way, so this is an observational study || Name the design. || R1
+>> A student who is often ill may be brought by car for this reason || Give another explanation. || R1
+~rule Confounding
+~check In this explanation the direction is even turned around: health decides on the way to school.
+= It is an observational study; for example, weak health may be the reason for the car
+?? True
+(c) [2] Why would an experiment be difficult here?
+~plan Imagine what the school would have to do.
+>> The school would have to decide who walks and who comes by car || Describe the treatment. || R1
+>> Many families could not accept this, because of distance or work || Give a practical problem. || R1
+~rule Experiment
+~check Some students live $20$ km away, so they could never be in the walking group.
+= The school would have to tell families how to travel, which is not practical
+?? True
+@@frq Advanced | Two hospitals
+Hospital H treats very serious cases. Hospital K does not. In one year, $30$ of $600$ patients died in Hospital H, and $6$ of $300$ in Hospital K.
+(a) [2] Find the percent of patients who died in each hospital.
+~plan The hospitals have different sizes, so use percents.
+>> Hospital H: $\dfrac{30}{600} = 5\%$ || Divide by the patients of Hospital H. || A1
+~rule Relative frequency
+>> Hospital K: $\dfrac{6}{300} = 2\%$ || Divide by the patients of Hospital K. || A1
+~check At the rate of K, Hospital H would have had $12$ deaths.
+= $5\%$ and $2\%$
+?? 30/600==0.05 and 6/300==0.02 and 0.02*600==12
+(b) [2] Explain why this does not show that Hospital K gives better care. Name the confounding variable.
+~plan Ask how the patients got into the two groups.
+>> The confounding variable is how serious the illness is || Name it. || A1
+>> Hospital H has more serious cases, and these patients are more likely to die in any hospital || Link it with the groups and the result. || R1
+~rule Confounding
+~check Patients were not sent to a hospital by chance. Their illness decided it.
+= The seriousness of the illness: Hospital H has more serious cases
+?? True
+(c) [3] The table splits the patients. Compare the hospitals again.
+
+| ¦ Serious cases ¦ Deaths ¦ Other cases ¦ Deaths
+| Hospital H ¦ $400$ ¦ $28$ ¦ $200$ ¦ $2$
+| Hospital K ¦ $50$ ¦ $4$ ¦ $250$ ¦ $2$
+
+Give rounded answers to $1$ decimal place.
+~plan Compare serious cases with serious cases, and other cases with other cases.
+>> Serious: H $\dfrac{28}{400} = 7.0\%$, K $\dfrac{4}{50} = 8.0\%$ || Compare the serious cases. || A1
+~rule Comparing groups
+>> Other: H $\dfrac{2}{200} = 1.0\%$, K $\dfrac{2}{250} = 0.8\%$ || Compare the other cases. || A1
+>> For equal cases the hospitals are almost alike, so the first comparison was misleading || Draw the conclusion. || R1
+~check The table adds up: $28 + 2 = 30$ and $4 + 2 = 6$ deaths, $400 + 200 = 600$ and $50 + 250 = 300$ patients.
+= Serious $7.0\%$ and $8.0\%$; other $1.0\%$ and $0.8\%$: almost alike
+?? 28/400==0.07 and 4/50==0.08 and 2/200==0.01 and 2/250==0.008 and 28+2==30 and 4+2==6
+@@page 5 | Designing a good experiment | 1.5 | 4 | Studies | C
+Design an experiment with comparison, random assignment, control and replication.
+@@mcq Key idea
+Why are people put into the groups of an experiment by chance?
+* So that the groups are about alike before the treatments begin :: Chance spreads all other differences evenly.
+- So that the sample represents the whole population :: This is the job of random sampling. ::: Mixed up random assignment and random sampling.
+- So that all groups get the same result :: The results should show if the treatment works. ::: Thought that equal results are the goal.
+- So that nobody can choose to leave :: People can always leave a study. ::: Took "random" as "forced".
+~plan If one group did better, you want only one possible reason. Ask what must be true at the start.
+>> Alike at the start, different treatment: a difference at the end points to the treatment || Follow the logic.
+~rule Random assignment
+~check If the stronger students chose the new method themselves, their strength would be a second reason.
+@@mcq Common mistake
+A baker tests a new flour. On Monday $10$ breads are made with the old flour in Oven 1, and on Tuesday $10$ breads with the new flour in Oven 2. What is the biggest problem?
+* The oven and the day changed together with the flour. :: Other things were not kept the same.
+- There is no comparison. :: Old and new flour are compared. ::: Missed the comparison group.
+- $10$ breads are not a whole number of dozens. :: This does not matter. ::: Looked at the number in place of the design.
+- The baker knows how to bake. :: The same baker makes all breads, which is good. ::: Took a variable that is kept the same as a problem.
+~plan List everything that differs between the two groups. Only the flour should be on the list.
+>> Flour, oven, day || Three things differ, so the reason for a better bread is unclear.
+~rule Control
+~check With both flours in the same oven on the same day, only the flour would be left as a reason.
+@@mcq First step
+$60$ volunteers will test two kinds of running shoes. How do you make two groups of $30$?
+* Number the volunteers from $1$ to $60$ and let a generator choose $30$ for the first shoe :: Chance makes the groups.
+- Let each volunteer choose a shoe :: Fast runners may prefer one of them. ::: Let the people choose.
+- Put the first $30$ to arrive in one group :: Early and late people may differ. ::: Used the order of arrival as if it were chance.
+- Put men in one group and women in the other :: Then the shoe and the sex would be mixed. ::: Made groups that differ from the start.
+~plan The groups should differ only by chance. Find the method in which nobody decides.
+>> $30$ random numbers for Shoe 1, the other $30$ for Shoe 2 || Use random assignment.
+~rule Random assignment
+~check Fast and slow runners would then be spread over both groups in about equal numbers.
+?? 60-30==30
+@@mcq Conclusion
+In an experiment, $2$ of $2$ people with a new drink stayed awake, and $1$ of $2$ without it. Why is this weak evidence?
+* Each group has only two people, so one unusual person decides the result. :: More people are needed.
+- There was no comparison group. :: The second pair had no drink. ::: Missed the comparison.
+- $100\%$ is not greater than $50\%$. :: It is, but it is based on very few people. ::: Rejected the numbers and not the design.
+- The result should have been the same in both groups. :: An experiment looks for a difference. ::: Expected equal results.
+~plan Compare the percents, then ask how many people are behind them.
+>> $\dfrac22$ and $\dfrac12$ differ by a single person || Look at the counts.
+~rule Replication
+~check With $100$ and $50$ of $100$ people awake, the same percents would be very convincing.
+?? 1/2==0.5
+@@mcq Exam style
+Researchers test a pill against headaches. One group gets the pill, and the other gets a sugar pill that looks the same. Why does the second group get a sugar pill and not nothing?
+* People may feel better just because they take a pill. :: Now this effect is the same in both groups.
+- Sugar is known to help against headaches. :: It is chosen because it has no real effect. ::: Took the fake pill as a treatment.
+- To make both groups the same size. :: The size does not depend on the pill. ::: Mixed it up with the number of people.
+- To hide the results from the public. :: The results are published later. ::: Mixed up hiding the kind of pill with hiding the result.
+~plan Everything except the real treatment should be the same. "Taking a pill" is part of what must be the same.
+>> Both groups take a pill, and only one kind has the medicine || Compare the groups.
+~rule Control group
+~check If both groups improve by the same amount, the medicine itself does not help.
+@@frq Basic | Two ways to learn words
+$40$ students will learn new words, some with cards and some with an app. A test at the end shows how many words they know.
+(a) [2] Describe how to assign the students to two equal groups at random.
+~plan Give each student a number and let chance decide.
+>> Number the students from $1$ to $40$ || Prepare the list. || A1
+>> A generator chooses $20$ different numbers for the cards, and the other $20$ students use the app || Let chance choose. || A1
+~rule Random assignment
+~check Each student ends up in exactly one of the groups, $20 + 20 = 40$.
+= Numbers $1$ to $40$; $20$ random numbers use cards, the rest use the app
+?? 20+20==40
+(b) [2] Name two things that should be the same for both groups.
+~plan Think about what else could change the test score.
+>> The words to learn || Name one variable. || A1
+>> The time for learning || Name another. || A1
+~rule Control
+~check If one group had twice as much time, a better score could come from the time.
+= For example, the same words and the same learning time
+?? True
+@@frq On-level | Music for plants
+A student wants to find out if music helps bean plants to grow. There are $24$ young plants of the same kind.
+(a) [4] Design an experiment. Use the four principles.
+~plan Go through comparison, random assignment, control and replication, and say what each one means for the plants.
+>> Comparison: one group with music, one without || Make two groups. || A1
+>> Random assignment: number the plants from $1$ to $24$ and let a generator choose $12$ for the music || Let chance decide. || A1
+>> Control: the same soil, water, light and temperature || Keep the rest the same. || A1
+>> Replication: $12$ plants in each group || Use many plants. || A1
+~rule Principles of a good experiment
+>> [[flow 24 plants | 12 | Music | 12 | No music | Compare heights]] || Draw the plan.
+~check The only difference left between the groups is the music.
+= $12$ plants with music and $12$ without, chosen at random, with the same soil, water and light; compare the heights
+?? 12+12==24
+(b) [2] The student puts the music group next to the window and the other group in a dark corner. Explain why this spoils the experiment.
+~plan Find what is now mixed with the music.
+>> The plants with music also get more light || Name the second difference. || R1
+>> So faster growth could come from the light and not from the music || Say why the result is unclear. || R1
+~rule Confounding
+~check Light is known to help plants, so this second reason is even the more likely one.
+= Light and music are mixed, so the reason for a difference is unclear
+?? True
+@@frq On-level | Better sleep
+$90$ adults with poor sleep test three ways to relax before bed: reading, a warm bath, and no change.
+(a) [2] What is the purpose of the group with no change?
+~plan Ask what would happen to sleep over the weeks without any treatment.
+>> It shows how sleep changes without a treatment || Name its role. || A1
+>> The other groups can be compared with it || Say what it is used for. || R1
+~rule Control group
+~check Sleep might get better in every group because the weather becomes cooler.
+= It is the control group, for comparison
+?? True
+(b) [2] Describe a random assignment into three equal groups.
+~plan Choose two groups by chance, and the rest is the third group.
+>> Number the adults from $1$ to $90$. The first $30$ different random numbers read || Choose the first group. || A1
+>> The next $30$ take a bath, and the other $30$ change nothing || Fill the other groups. || A1
+~rule Random assignment
+>> [[flow 90 adults | 30 | Reading | 30 | Warm bath | 30 | No change | Compare sleep]] || Draw the plan.
+~check The groups add up to $90$ adults.
+= Random numbers from $1$ to $90$: first $30$ read, next $30$ bath, other $30$ no change
+?? 30*3==90
+(c) [2] Someone suggests letting the adults choose the way they like best. What would go wrong?
+~plan Think about how people who choose a bath may differ from people who choose no change.
+>> The groups could be different from the start, for example in how much they want to sleep better || Name a difference. || R1
+>> Then a better result could come from this difference and not from the bath || Say what it does to the conclusion. || R1
+~rule Confounding
+~check People who choose "no change" may not believe that anything helps.
+= The groups would differ from the start, so the cause would be unclear
+?? True
+@@frq Advanced | Improve the design
+A company tests a new keyboard. All $16$ office workers type a text on the old keyboard in the morning. In the afternoon they type the same text on the new keyboard. The mean speed rises from $48$ to $55$ words a minute.
+(a) [2] Give two reasons for the higher speed that have nothing to do with the new keyboard.
+~plan Compare the two tests and list what else is different.
+>> The workers type the same text a second time, so they know it || Look at the text. || R1
+>> In the afternoon they may be more awake || Look at the time of day. || R1
+~rule Confounding
+~check Both reasons would also raise the speed if the keyboard stayed the same.
+= They already know the text, and the time of day is different
+?? True
+(b) [3] Keep the $16$ workers, and let each of them use both keyboards. Describe a better design.
+~plan Each worker can be compared with himself or herself. Use chance to decide the order, so that it does not favor one keyboard.
+>> Use chance: $8$ workers begin with the old keyboard and $8$ with the new one || Assign the order at random. || A1
+~rule Random assignment
+>> Use two different texts of the same difficulty, at the same time on two days || Keep the other things alike. || A1
+~rule Control
+>> Compare the two speeds of each worker || Say what is analyzed. || A1
+~check If practice helps, it now helps both keyboards equally, since each is second for half of the workers.
+= Random order for each worker, two similar texts, same time of day; compare the two speeds of each worker
+?? 8+8==16
+(c) [2] In the new design the mean gain is $1.5$ words a minute. Compare this with the first result, and explain the difference.
+~plan Find the first gain and ask what it contained.
+>> The first gain was $55 - 48 = 7$, much more than $1.5$ || Compare the two gains. || A1
+>> Most of the first gain probably came from practice and the time of day || Explain. || R1
+~rule Confounding
+~check $7 - 1.5 = 5.5$ words a minute were probably not due to the keyboard.
+= $7$ compared with $1.5$: most of the first gain was not due to the keyboard
+?? 55-48==7 and 7-1.5==5.5
+@@page 6 | What a study lets you conclude | 1.6 | 2,5 | Studies | C
+Decide if a study allows a conclusion about a population, about cause and effect, about both or about neither.
+@@mcq Key idea
+Which pair is right?
+* Random sample: speak about the population. Random assignment: speak about cause and effect. :: Each kind of chance has its own job.
+- Random sample: speak about cause and effect. Random assignment: speak about the population. :: The two jobs are swapped. ::: Swapped the two ideas.
+- Both allow a conclusion about the population. :: Random assignment says nothing about where the people came from. ::: Took all kinds of random choice as the same.
+- Both allow a conclusion about cause and effect. :: A random sample does not give treatments. ::: Took all kinds of random choice as the same.
+~plan Ask what each kind of chance makes similar: sample and population, or the groups with each other.
+>> Random sample: the sample is like the population || First job.
+~rule Generalizing
+>> Random assignment: the groups are like each other || Second job.
+~rule Cause and effect
+~check A study can have one of them, both or neither, so they must be checked one at a time.
+@@mcq Common mistake
+$120$ volunteers from one university are assigned at random to two diets. The group with the new diet loses significantly more weight. What is the right conclusion?
+* The new diet caused more weight loss for people like these volunteers. :: Random assignment allows the cause, but there was no random sample.
+- The new diet causes more weight loss for all adults. :: The volunteers may differ from other adults. ::: Spoke about a population without a random sample.
+- The new diet is only linked with weight loss. :: The groups were made by chance, so more can be said. ::: Treated an experiment as an observational study.
+- Nothing can be concluded, because the people were volunteers. :: The comparison of the two groups is still fair. ::: Threw away the whole result.
+~plan Check the two questions one at a time: how were the people chosen, and how were the groups made?
+>> Volunteers: no conclusion about all adults || No random sample.
+~rule Generalizing
+>> Groups by chance: conclusion about the cause || Random assignment.
+~rule Cause and effect
+~check The careful words "people like these volunteers" keep the claim inside what the study can show.
+@@mcq First step
+You read a report about a study and want to know if it shows cause and effect. What do you look for first?
+* Whether the treatments were assigned at random :: Only then are the groups alike at the start.
+- Whether the sample was chosen at random :: This matters for the population. ::: Checked the wrong kind of chance.
+- Whether the sample was large :: A large observational study is still observational. ::: Trusted the size.
+- Whether the result was in the newspaper :: This says nothing about the design. ::: Trusted the source, not the method.
+~plan "Cause" needs groups that differ only in the treatment. Look for the step that makes them so.
+>> Look for "assigned at random" || This is the sign of a good experiment.
+~rule Cause and effect
+~check A survey of a million people without random assignment still leaves confounding possible.
+@@mcq Conclusion
+A random sample of $1500$ adults in a country is asked about sleep and work. Adults who work at night sleep less. What can be concluded?
+* In this country, night work and less sleep are associated. :: The random sample allows a statement about all adults there.
+- In this country, night work causes people to sleep less. :: Nobody was assigned to night work. ::: Took an association as a cause.
+- Only these $1500$ adults show this link. :: A random sample speaks for the population. ::: Did not use the random sample.
+- Adults all over the world who work at night sleep less. :: The sample is from one country. ::: Went beyond the population.
+~plan Random sample: yes. Random assignment: no. Put the two answers together.
+>> Population: adults of this country. Claim: association only || Combine both limits.
+~rule Generalizing
+~check The words "are associated" say nothing about the reason, which could be age or the kind of work.
+@@mcq Exam style
+A farmer chooses $50$ of $800$ hens at random. Chance then decides which $25$ of them get a new food. The new food group lays significantly more eggs. What can the farmer conclude?
+* The new food causes more eggs for the farmer's $800$ hens. :: Both kinds of chance were used.
+- The new food is associated with more eggs, but only for the $50$ hens. :: Both parts can be made stronger. ::: Used neither kind of chance.
+- The new food causes more eggs, but only for the $50$ hens. :: The $50$ hens are a random sample. ::: Forgot the random sample.
+- The new food is associated with more eggs for all hens in the world. :: The hens come from one farm. ::: Spoke about the wrong population and missed the cause.
+~plan Look for chance in both places: in the choice of the hens and in the food.
+>> Random sample from $800$ hens: speak about all $800$ || First kind of chance.
+~rule Generalizing
+>> Random assignment of the food: speak about a cause || Second kind of chance.
+~rule Cause and effect
+~check Hens on another farm, with another kind of life, are not covered by the sample.
+?? 25*2==50
+@@frq Basic | Two studies about water
+Study 1: A random sample of $400$ students of a school is asked how much water they drink and how well they concentrate. Study 2: $60$ student volunteers are assigned at random to drink much or little water, and then do a test.
+(a) [2] Which study allows a conclusion about all students of the school? Why?
+~plan Look for the study in which chance chose the people.
+>> Study 1 || Name the study. || A1
+>> It uses a random sample of the students || Give the reason. || R1
+~rule Generalizing
+~check The volunteers in Study 2 may be more interested in health than others.
+= Study 1, because of the random sample
+?? True
+(b) [2] Which study can show that water improves concentration? Why?
+~plan Look for the study in which chance made the groups.
+>> Study 2 || Name the study. || A1
+>> The amount of water was assigned at random || Give the reason. || R1
+~rule Cause and effect
+~check In Study 1, students who drink more may also sleep more, and nobody can separate the two.
+= Study 2, because of the random assignment
+?? True
+@@frq On-level | Four designs
+Copy the table and write what each study can conclude.
+
+| ¦ Random assignment ¦ No random assignment
+| Random sample ¦ ¦
+| No random sample ¦ ¦
+
+(a) [4] Fill in the four cells.
+~plan The row decides about the population, and the column decides about the cause.
+>> Random sample and assignment: cause and effect, for the population || Both kinds of chance. || A1
+~rule Cause and effect
+>> Random sample, no assignment: association, for the population || Only the first kind. || A1
+~rule Generalizing
+>> No random sample, but assignment: cause and effect, for people like those in the study || Only the second kind. || A1
+>> Neither: association, for people like those in the study || No kind of chance. || A1
+
+| ¦ Random assignment ¦ No random assignment
+| Random sample ¦ cause, population ¦ association, population
+| No random sample ¦ cause, similar people ¦ association, similar people
+
+~check Moving down in the table changes only the group, and moving right changes only the kind of claim.
+= Top row: population; bottom row: similar people. Left column: cause; right column: association
+?? True
+(b) [2] Most medical experiments use volunteers. In which cell are they, and why are volunteers used?
+~plan Volunteers are not a random sample, but the treatment is assigned.
+>> Random assignment, no random sample || Name the cell. || A1
+>> It would not be right to make a random person take part in a test of a medicine || Give the reason. || R1
+~rule Generalizing
+~check The treatment can still be compared fairly, because chance makes the groups.
+= Bottom left cell; people cannot be forced to take part
+?? True
+@@frq On-level | Standing desks
+A company with $700$ workers chooses $80$ of them at random. By chance, $40$ get standing desks and $40$ keep their desks. After $3$ months, the group with standing desks has significantly less back pain.
+(a) [2] For which group of people can a conclusion be made? Explain.
+~plan Find where the $80$ workers came from and how they were chosen.
+>> All $700$ workers of the company || Name the population. || A1
+>> The $80$ workers were a random sample of them || Give the reason. || R1
+~rule Generalizing
+~check Workers of a building company, for example, were not in the list and are not covered.
+= All $700$ workers, because of the random sample
+?? True
+(b) [2] Can the company say that standing desks reduce back pain? Explain.
+~plan "Reduce" is a word of cause. Check how the desks were given out.
+>> Yes || State the answer. || A1
+>> The desks were assigned at random and the difference is significant || Give both reasons. || R1
+~rule Cause and effect
+~check Workers with strong back pain were spread over both groups by chance.
+= Yes: random assignment and a significant difference
+?? True
+(c) [2] How would the conclusion change if the workers had asked for the standing desks themselves?
+~plan Without chance, the groups could differ from the start.
+>> Only an association could be claimed || Weaken the claim. || A1
+>> Workers who ask for such a desk may also exercise more, which reduces back pain as well || Name a confounding variable. || R1
+~rule Confounding
+~check The sample would still be random, so the claim could still be about the company's workers.
+= Only an association, since the groups may differ in other ways
+?? True
+@@frq Advanced | Checking a headline
+"Chess makes children smarter, study shows." The study: $25$ children from a chess club and $25$ other children of one school took a logic test. The chess children scored higher by $9$ points on average.
+(a) [2] Was there a random sample? Was there random assignment? Use the text.
+~plan Look for words such as "chosen at random" in the description.
+>> No random sample: the children were from one club and one school || Check the choice of children. || A1
+~rule Convenience sample
+>> No random assignment: the children had joined the club themselves || Check the groups. || A1
+~rule Observational study
+~check The text never mentions chance at any point.
+= Neither
+?? True
+(b) [2] Rewrite the headline so that it is correct.
+~plan Use a word of association in place of "makes", and name the group.
+>> "Children in a chess club do better on a logic test" || Remove the claim of cause. || A1
+>> "At one school" || Limit the group. || A1
+~rule Generalizing
+~check The new headline would stay true even if clever children simply like chess more.
+= "At one school, children in a chess club do better on a logic test"
+?? True
+(c) [3] Design a study that could support the original headline for all $1100$ children of the school.
+~plan The headline claims a cause, for a population. So both kinds of chance are needed.
+>> Choose, for example, $100$ of the $1100$ children at random || Use a random sample. || A1
+~rule Generalizing
+>> Chance decides which $50$ of them get chess lessons for a year, and the others get other lessons || Use random assignment. || A1
+>> Compare the logic scores of the two groups after the year || Say what is compared. || A1
+~rule Cause and effect
+~check The other lessons take the same time, so the extra time with a teacher cannot be the reason.
+= Random sample of children, random assignment to chess or other lessons, then compare the scores
+?? 100-50==50
+@@page 7 | Statistical significance | 1.7 | 6 | Studies | C
+Use a simulation to decide if a result is statistically significant.
+@@mcq Key idea
+What does it mean that a result is statistically significant?
+* It would be unlikely to happen by chance alone. :: The usual limit is less than $5\%$.
+- It is very important for people. :: A tiny effect can be statistically significant. ::: Used the everyday meaning of "significant".
+- It is certain to be true. :: Unlikely results happen from time to time. ::: Took strong evidence as a proof.
+- It happened to more than half of the people. :: The number of people is not the point. ::: Mixed it up with a majority.
+~plan Two explanations are possible: chance or a real effect. The word is about the first one.
+>> Chance alone: less than $5\%$ || Then chance is a poor explanation.
+~rule Statistically significant
+~check Three heads in a row happen by chance $12.5\%$ of the time, so they are not significant.
+?? 0.5**3==0.125
+@@mcq Common mistake
+In an experiment, the group with a new medicine does better by $6$ points. A simulation shows that chance alone gives a difference of $6$ or more in $23\%$ of the trials. What is the right conclusion?
+* The result is not significant. Chance could easily explain it. :: $23\%$ is more than $5\%$.
+- The medicine works, because its group did better. :: Groups made by chance almost always differ a little. ::: Looked only at the difference.
+- The medicine works for $23\%$ of the people. :: The percent is about trials with chance alone. ::: Read the simulation as a success rate.
+- It is proved that the medicine does not work. :: The data do not give enough evidence, which is something else. ::: Took missing evidence as a proof of the opposite.
+~plan Compare the percent from the simulation with $5\%$.
+>> $23\% > 5\%$ || A difference like this is common even if the medicine does nothing.
+~rule Statistically significant
+~check Almost one trial in four gives such a difference without any medicine.
+@@mcq First step
+$20$ people try to taste the difference between two brands of cola, and $14$ are right. You want to know if they were just guessing. What do you simulate?
+* $20$ guesses with a $50\%$ chance each, many times :: This shows what guessing can give.
+- $20$ guesses with a $70\%$ chance each, many times :: $70\%$ is the result, not the guessing. ::: Used the observed percent as the chance.
+- $14$ guesses with a $50\%$ chance each, many times :: All $20$ people took part. ::: Used the number of right answers as the number of guesses.
+- One guess with a $50\%$ chance :: One trial says nothing about $20$ people. ::: Simulated only one person.
+~plan A simulation starts from "nothing but chance". Say what chance would do for one person, then for the group.
+>> One person: right with probability $0.5$ || Two brands, so guessing is like a coin.
+>> One trial: $20$ coin tosses. Then repeat || Count the heads each time.
+~rule Simulation
+~check On average the trials should give $10$ right answers, not $14$.
+?? 20*0.5==10 and 14/20==0.7
+@@mcq Conclusion
+A simulation of $200$ trials shows how often chance alone gives a result at least as large as the one in a study: $4$ trials. What do you conclude?
+* There is convincing evidence that the result is not due to chance alone. :: $4$ of $200$ is $2\%$.
+- There is no evidence, because $4$ is more than $0$. :: The limit is $5\%$, not $0\%$. ::: Asked for an impossible event.
+- The result is due to chance, because it happened $4$ times. :: It happened only rarely. ::: Took "possible" as "likely".
+- The study was wrong in $2\%$ of the cases. :: The percent is about the simulation. ::: Read the percent as an error rate of the study.
+~plan Turn the count into a percent of the trials, then compare with $5\%$.
+>> $\dfrac{4}{200} = 2\% < 5\%$ || The result is statistically significant.
+~rule Statistically significant
+~check The limit would be $10$ trials out of $200$, and $4$ is well below it.
+?? 4/200==0.02 and 0.05*200==10
+@@mcq Exam style
+A coin is tossed $10$ times. The graph shows the number of heads in $100$ simulated trials with a fair coin.
+
+[[bars 1 5 11 21 25 20 12 4 1 | 1 2 3 4 5 6 7 8 9 | xl Heads in 10 tosses | yl Trials | vals]]
+
+A coin gives $8$ heads in $10$ tosses. Is this convincing evidence that the coin is not fair?
+* No, because $8$ or more heads happened in $5\%$ of the trials, which is not less than $5\%$. :: $4 + 1 = 5$ of $100$.
+- Yes, because exactly $8$ heads happened in only $4\%$ of the trials. :: Count $9$ and more as well. ::: Counted only the exact result.
+- Yes, because $8$ is more than $5$. :: Chance often gives more than $5$ heads. ::: Compared only with the expected number.
+- No, because a fair coin always gives $5$ heads. :: Only $25$ of the $100$ trials gave $5$. ::: Expected the average every time.
+~plan Count the trials that are at least as extreme as the result, $8$ or more heads.
+>> $\dfrac{4 + 1}{100} = 5\%$ || Add the bars at $8$ and $9$.
+~rule Simulation
+>> $5\%$ is not less than $5\%$ || Compare with the limit.
+~rule Statistically significant
+~check With $9$ heads, only $1\%$ of the trials would be as extreme, and the answer would be yes.
+?? 1+5+11+21+25+20+12+4+1==100 and 4+1==5
+@@frq Basic | Rolling sixes
+A game player rolls a die $12$ times and gets $5$ sixes. In $500$ simulated trials with a fair die, $18$ trials gave $5$ or more sixes.
+(a) [1] Find the percent of the trials with $5$ or more sixes.
+~plan Divide the number of such trials by all the trials.
+>> $\dfrac{18}{500} = 3.6\%$ || Change to a percent. || A1
+~rule Relative frequency
+~check $1\%$ of $500$ is $5$ trials, and $18$ is between $3$ and $4$ times as many.
+= $3.6\%$
+?? 18/500==0.036
+(b) [2] Is the result statistically significant? Explain.
+~plan Compare with the limit of $5\%$.
+>> Yes, because $3.6\% < 5\%$ || Compare. || A1
+>> With a fair die, $5$ or more sixes in $12$ rolls would be unlikely || Say what this means. || R1
+~rule Statistically significant
+~check The expected number of sixes is only $12 \times \dfrac16 = 2$.
+= Yes, since $3.6\% < 5\%$
+?? 0.036<0.05 and Rational(12,6)==2
+@@frq On-level | Can they feel the difference?
+A sports shop says that players can feel the difference between two tennis rackets with closed eyes. In a test, $15$ of $20$ players are right.
+(a) [2] Describe one trial of a simulation of guessing, with a coin.
+~plan Say what one toss stands for and how many tosses are needed.
+>> Toss a coin for each player: heads means "right" || One toss is one guess. || A1
+>> Toss it $20$ times and count the heads || One trial is the whole group. || A1
+~rule Simulation
+~check A guess between two rackets is right half of the time, like heads on a fair coin.
+= $20$ tosses, heads means right; count the heads
+?? True
+(b) [2] The graph shows $200$ trials. Find the percent of trials with $15$ or more right answers.
+
+[[bars 1 3 8 14 24 32 36 31 25 14 8 3 1 | 4 5 6 7 8 9 10 11 12 13 14 15 16 | xl Right answers out of 20 | yl Trials | vals]]
+~plan Add the bars from $15$ on, then divide by the number of trials.
+>> $3 + 1 = 4$ || Add the bars at $15$ and $16$. || M1
+~rule Simulation
+>> $\dfrac{4}{200} = 2\%$ || Divide by $200$. || A1
+~check The other side of the graph has $1 + 3 = 4$ trials with $5$ or fewer, which fits its symmetry.
+= $2\%$
+?? 1+3+8+14+24+32+36+31+25+14+8+3+1==200 and 4/200==0.02
+(c) [2] Is there convincing evidence that the players can feel the difference?
+~plan Compare the percent with $5\%$ and answer in context.
+>> $2\% < 5\%$, so the result is statistically significant || Compare. || A1
+>> Yes, there is convincing evidence that the players do better than guessing || Answer in context. || A1
+~rule Statistically significant
+~check With $13$ right answers the percent would be $\dfrac{14 + 8 + 3 + 1}{200} = 13\%$, and the answer would be no.
+= Yes: $2\% < 5\%$
+?? (14+8+3+1)/200==0.13
+@@frq On-level | Reminders for patients
+A clinic wants to know if a text message helps patients to come on time. $60$ patients are assigned at random to two groups of $30$. With a message, $26$ come on time. Without it, $19$ do.
+(a) [2] Find the difference between the percents who come on time, to $1$ decimal place.
+~plan Find the percent for each group and subtract.
+>> $\dfrac{26}{30} - \dfrac{19}{30} = \dfrac{7}{30}$ || Subtract the two shares. || M1
+~rule Relative frequency
+>> $= 23.3\% \; (23.3333\ldots)$ || Change to a percent. || A1
+~check The percents are $86.7\%$ and $63.3\%$.
+= $23.3$ percentage points
+?? near(Rational(7,30)*100,23.3333,1e-5) and near(Rational(26,30),0.867) and near(Rational(19,30),0.633)
+(b) [2] In a simulation, the $60$ results are written on cards, mixed and dealt into two groups of $30$. What does this show?
+~plan When the cards are mixed, the message plays no role any more.
+>> The differences that chance alone can give || Say what is left. || A1
+>> As if the message had no effect on anyone || Say what is assumed. || R1
+~rule Simulation
+~check Dealing the cards copies the random assignment of the real experiment.
+= The differences that random assignment alone gives when the message has no effect
+?? 30+30==60
+(c) [2] In $1000$ trials, $36$ gave a difference of $23.3$ percentage points or more. What can the clinic conclude?
+~plan Compare with $5\%$, and remember how the groups were made.
+>> $\dfrac{36}{1000} = 3.6\% < 5\%$, so the difference is significant || Compare. || A1
+~rule Statistically significant
+>> The groups were made at random, so the message probably causes more patients to come on time || Use the design. || A1
+~rule Cause and effect
+~check The limit would be $50$ trials out of $1000$.
+= Significant: there is convincing evidence that the message helps
+?? 36/1000==0.036 and 0.05*1000==50
+@@frq Advanced | Same difference, different size
+A teacher compares two ways of teaching. In a small study with $10$ students in each group, the new way is better by $4$ points. In a large study with $100$ in each group, it is also better by $4$ points. In simulations with chance alone, a difference of $4$ or more happened in $17\%$ of the trials for the small study and in $0.6\%$ for the large one.
+(a) [2] Decide for each study if the result is significant.
+~plan Compare each percent with $5\%$.
+>> Small study: no, $17\% > 5\%$ || Compare the first percent. || A1
+>> Large study: yes, $0.6\% < 5\%$ || Compare the second percent. || A1
+~rule Statistically significant
+~check The limit lies between the two percents, so the answers must differ.
+= Small: not significant; large: significant
+?? 17>5>0.6
+(b) [2] Explain why the same difference can lead to two answers.
+~plan Think about how much a mean jumps around by chance in small and in large groups.
+>> In small groups one or two unusual students change the mean a lot, so chance gives large differences often || Think of $10$ students. || R1
+>> In large groups the chance differences are small, so $4$ points stand out || Think of $100$ students. || R1
+~rule Replication
+~check Moving one student's score by $40$ points changes the mean of $10$ students by $4$, but the mean of $100$ by only $0.4$.
+= Chance alone gives much larger differences in small groups
+?? 40/10==4 and 40/100==0.4
+(c) [3] The new way costs a school a lot of money, and $4$ points are little on a test out of $200$. What would you tell the principal? Use the words "significant" and "useful".
+~plan Separate two questions: is the effect real, and is it large enough to matter?
+>> The large study is significant, so there is convincing evidence of a real effect || Answer the first question. || A1
+~rule Statistically significant
+>> $4$ points of $200$ are only $2\%$ || Find the size of the effect. || M1
+>> The effect may be too small to be useful for so much money || Answer the second question. || R1
+~check With a very large study, even $0.1$ points could be significant, though nobody would notice it.
+= Significant, so probably real, but at $2\%$ of the test it may not be useful enough for the cost
+?? 4/200==0.02

@@ -229,7 +229,7 @@ Which sentence is the best comparison?
 @@mcq Exam style
 The dotplot shows the number of pull-ups that $18$ students did.
 
-[[dotplot 0 16 2 | 3 4x2 5x3 6x4 7x4 8x2 9 15 | xl Pull-ups]]
+[[dotplot 0 16 2 | 3 4x2 5x3 6x4 7x4 8x2 9 15 | xl Pull ups]]
 
 Which description is best?
 * Roughly symmetric around $6$ pull-ups, from $3$ to $9$, with one possible outlier at $15$ :: It covers all four parts.
@@ -357,7 +357,7 @@ How is a histogram different from a bar graph?
 @@mcq Common mistake
 The histogram shows the ages of the $30$ members of a choir. Each interval includes its left endpoint. In which bar is a person of exactly $30$?
 
-[[bars hist 4 9 8 6 3 | 10 20 30 40 50 60 | xl Age (years) | yl Members]]
+[[bars hist 4 9 8 6 3 | 10 20 30 40 50 60 | xl Age (years) | yl Members | vals]]
 * The bar from $30$ to $40$ :: The left endpoint belongs to the bar.
 - The bar from $20$ to $30$ :: This bar holds ages from $20$ to just under $30$. ::: Included the right endpoint.
 - Both bars that meet at $30$ :: Then one person would be counted twice. ::: Counted the value in both bars.
@@ -381,7 +381,7 @@ You want to compare the weekly exercise of $40$ office workers and $250$ student
 @@mcq Conclusion
 The histogram shows the time that $50$ people spent in a museum.
 
-[[bars hist 2 4 8 15 21 | 0 20 40 60 80 100 | xl Time (min) | yl People]]
+[[bars hist 2 4 8 15 21 | 0 20 40 60 80 100 | xl Time (min) | yl People | vals]]
 
 What can you conclude?
 * More than half of the people stayed for at least $60$ minutes. :: $15 + 21 = 36$ of $50$.
@@ -414,7 +414,7 @@ Which statement is right?
 @@frq Basic | Waiting for the elevator
 The histogram shows how long $40$ people waited for an elevator. Each interval includes its left endpoint.
 
-[[bars hist 14 12 7 4 2 1 | 0 20 40 60 80 100 120 | xl Waiting time (s) | yl People]]
+[[bars hist 14 12 7 4 2 1 | 0 20 40 60 80 100 120 | xl Waiting time (s) | yl People | vals]]
 
 (a) [2] How many people waited for less than $40$ seconds, and what percent is this?
 ~plan "Less than $40$" covers the first two bars.
@@ -440,7 +440,7 @@ The table shows the rain in $25$ towns in May, in millimeters.
 (a) [2] Draw a histogram.
 ~plan The intervals are equal, so the heights are the counts. The bars touch.
 >> Heights: $4$, $9$, $10$, $2$ || Take the heights from the table. || M1
->> [[bars hist 4 9 10 2 | 100 150 200 250 300 | xl Rain (mm) | yl Towns]] || Mark the ends of the intervals on the axis. || A1
+>> [[bars hist 4 9 10 2 | 100 150 200 250 300 | xl Rain (mm) | yl Towns | vals]] || Mark the ends of the intervals on the axis. || A1
 ~rule Histogram
 ~check $4 + 9 + 10 + 2 = 25$ towns.
 = Four touching bars of height $4$, $9$, $10$, $2$
@@ -463,9 +463,9 @@ The table shows the rain in $25$ towns in May, in millimeters.
 @@frq On-level | Two bus lines
 The histograms show the relative frequency of trip times for two bus lines, for $200$ trips on Line 1 and $80$ trips on Line 2.
 
-[[bars hist 10 40 35 10 5 0 | 20 25 30 35 40 45 50 | xl Trip time (min), Line 1 | yl Percent]]
+[[bars hist 10 40 35 10 5 0 | 20 25 30 35 40 45 50 | xl Trip time (min), Line 1 | yl Percent | vals]]
 
-[[bars hist 0 5 20 40 25 10 | 20 25 30 35 40 45 50 | xl Trip time (min), Line 2 | yl Percent]]
+[[bars hist 0 5 20 40 25 10 | 20 25 30 35 40 45 50 | xl Trip time (min), Line 2 | yl Percent | vals]]
 
 (a) [2] How many trips on each line took at least $40$ minutes?
 ~plan Add the percents from $40$ minutes on, then use the number of trips of that line.
@@ -494,9 +494,9 @@ The histograms show the relative frequency of trip times for two bus lines, for 
 @@frq Advanced | The same data, two histograms
 A teacher draws two histograms of the same $24$ test scores.
 
-[[bars hist 6 12 6 | 40 60 80 100 | xl Score, Graph 1 | yl Students]]
+[[bars hist 6 12 6 | 40 60 80 100 | xl Score, Graph 1 | yl Students | vals]]
 
-[[bars hist 5 1 2 10 1 5 | 40 50 60 70 80 90 100 | xl Score, Graph 2 | yl Students]]
+[[bars hist 5 1 2 10 1 5 | 40 50 60 70 80 90 100 | xl Score, Graph 2 | yl Students | vals]]
 
 (a) [2] Show that the two graphs can come from the same data.
 ~plan Each wide interval of Graph 1 is made of two intervals of Graph 2. Compare the counts.
@@ -690,3 +690,343 @@ Section A has $24$ students with a mean score of $71$. Section B has $16$ studen
 ~check Four of the five values are above the mean, because $1$ pulls it down.
 = Skewed left, for example $1, 8, 9, 9, 10$
 ?? near(mean([1,8,9,9,10]),7.4) and med([1,8,9,9,10])==9
+@@page 5 | Range, IQR and standard deviation | 2.5 | 3 | Variability | C
+Measure the variability of a distribution, and choose the measure that fits its shape.
+@@mcq Key idea
+Two machines fill bottles. For both, the mean volume is $500$ ml. The standard deviation is $2$ ml for Machine A and $9$ ml for Machine B. What does this say?
+* Volumes from Machine B are typically farther from $500$ ml. :: The standard deviation is a typical distance from the mean.
+- Machine B fills more on average. :: The means are equal. ::: Read a larger standard deviation as a larger center.
+- Machine A always fills between $498$ and $502$ ml. :: Some values lie farther away than one standard deviation. ::: Took the standard deviation as a limit.
+- Machine B is broken $9\%$ of the time. :: $9$ is in milliliters. ::: Read the standard deviation as a percent.
+~plan The centers agree, so compare the second number: a typical distance from the mean.
+>> [[density 470 530 10 | n 500 3 A | n 500 9 B | noticks | xl Volume]] || The curve for the greater standard deviation is wider and lower.
+>> $9 > 2$, so values from Machine B are typically farther from $500$ ml || Compare the typical distances.
+~rule Sample standard deviation
+~check A buyer who wants every bottle close to $500$ ml should choose Machine A.
+@@mcq Common mistake
+The ordered data are $3, \; 5, \; 6, \; 8, \; 9, \; 12, \; 14, \; 15, \; 40$. Find the interquartile range.
+* $9$ :: $Q_1 = 5.5$ and $Q_3 = 14.5$.
+- $37$ :: This is the distance between the largest and smallest values. ::: Found the range.
+- $14.5$ :: $Q_1$ must be subtracted. ::: Stopped after finding $Q_3$.
+- $9.5$ :: The median itself is left out of both halves. ::: Used the 3rd and 7th values with a wrong split.
+~plan The median is the 5th value. Leave it out, then find the middle of the four values on each side.
+>> $Q_1 = \dfrac{5 + 6}{2} = 5.5$ and $Q_3 = \dfrac{14 + 15}{2} = 14.5$ || Find the median of each half.
+~rule Median
+>> $14.5 - 5.5 = 9$ || Subtract the quartiles.
+~rule Interquartile range | $Q_1 = 5.5$, $Q_3 = 14.5$
+~check Two values are below $5.5$ and two above $14.5$, so five of the nine lie inside the middle part.
+?? five([3,5,6,8,9,12,14,15,40])==[3,5.5,9,14.5,40]
+@@mcq First step
+You have the salaries of $60$ people. The histogram is strongly skewed right. Which two measures do you choose to describe center and variability?
+* Median and IQR :: They are hardly affected by the few very high salaries.
+- Mean and standard deviation :: Both are pulled up by the long tail. ::: Used the pair for symmetric data.
+- Mean and IQR :: These two do not belong together. ::: Mixed a measure that is resistant with one that is not.
+- Median and range :: The range uses the most extreme values. ::: Chose a measure of variability that depends on the tail.
+~plan Look at the shape first. It decides which pair of measures gives a fair picture.
+>> Skewed right: use measures that resist extreme values || Match the pair with the shape.
+~rule Choosing summary measures
+~check If one salary were typed with an extra zero, the median and the IQR would hardly notice.
+@@mcq Conclusion
+A teacher adds $5$ points to every score in a class. What happens to the standard deviation?
+* It stays the same. :: All distances from the mean stay the same.
+- It increases by $5$. :: The mean increases by $5$, not the spread. ::: Moved the spread together with the center.
+- It is multiplied by $5$. :: Nothing was multiplied. ::: Mixed up adding and multiplying.
+- It becomes $0$. :: The students still have different scores. ::: Thought that equal changes make equal scores.
+~plan Imagine the dotplot. Adding a constant slides every dot by the same amount.
+>> The dots keep their distances from each other and from the mean || Compare the picture before and after.
+~rule Adding a constant
+~check Scores $60$ and $70$ become $65$ and $75$. They are still $10$ apart.
+?? (75-65)==(70-60)
+@@mcq Exam style
+Which set of values has the greatest standard deviation? No calculation is needed.
+* $1, \; 1, \; 1, \; 9, \; 9, \; 9$ :: Every value is $4$ away from the mean, $5$.
+- $1, \; 3, \; 5, \; 5, \; 7, \; 9$ :: Two values are at the mean. ::: Chose the set with the most different values.
+- $5, \; 5, \; 5, \; 5, \; 5, \; 5$ :: There is no spread at all. ::: Mixed up equal values with a large spread.
+- $4, \; 4, \; 5, \; 5, \; 6, \; 6$ :: All values are close to $5$. ::: Looked at the pattern, not at the distances.
+~plan All four sets have mean $5$. The standard deviation measures how far the values are from it.
+>> Distances for the first set: $4, 4, 4, 4, 4, 4$ || Find how far each value is from $5$.
+~rule Sample standard deviation
+~check The set $1, 3, 5, 5, 7, 9$ has the same range, $8$, but its distances are only $4, 2, 0, 0, 2, 4$.
+?? sd([1,1,1,9,9,9])>sd([1,3,5,5,7,9])>sd([4,4,5,5,6,6])>0 and mean([1,3,5,5,7,9])==5
+@@frq Basic | Drinking water
+Five students drink $9, \; 9, \; 12, \; 15, \; 15$ glasses of water in two days.
+(a) [1] Find the range.
+~plan Take the two ends of the ordered list.
+>> $15 - 9 = 6$ || Subtract the smallest from the largest value. || A1
+~rule Range
+~check All five values fit into a stretch of $6$ glasses on the number line.
+= $6$ glasses
+?? 15-9==6
+(b) [3] Find the sample standard deviation by hand.
+~plan Find the mean, the distances from it and their squares. Divide the sum by one less than the number of values.
+>> $\bar{x} = \dfrac{60}{5} = 12$ || Find the mean. || A1
+~rule Mean
+>> $\sqrt{\dfrac{(-3)^2 + (-3)^2 + 0^2 + 3^2 + 3^2}{5 - 1}}$ || Square the distances, add them and divide by $4$. || M1
+~rule Sample standard deviation | $n = 5$, $\bar{x} = 12$
+>> $= \sqrt{\dfrac{36}{4}} = 3$ || Take the square root. || A1
+~check Four of the five values are exactly $3$ from the mean, so a typical distance of $3$ makes sense.
+= $3$ glasses
+?? sd([9,9,12,15,15])==3
+@@frq On-level | Two buses to work
+Bo writes down the time of $6$ trips on each of two buses, in minutes.
+
+| Bus P ¦ $22$ ¦ $24$ ¦ $25$ ¦ $25$ ¦ $26$ ¦ $28$
+| Bus Q ¦ $15$ ¦ $19$ ¦ $24$ ¦ $27$ ¦ $30$ ¦ $35$
+
+(a) [3] Use your calculator to find the mean and the sample standard deviation for each bus, to $2$ decimal places where needed.
+~plan Enter each row as a list and read $\bar{x}$ and $s_x$. Do not read $\sigma_x$, which divides by $n$.
+>> Statistics menu, CALC, 1VAR || Run it once for each list. || M1
+~rule Statistics from the calculator
+>> Bus P: $\bar{x} = 25$, $s_x = 2.00$ || Read the values for Bus P. || A1
+>> Bus Q: $\bar{x} = 25$, $s_x = 7.29 \; (7.29383\ldots)$ || Read the values for Bus Q. || A1
+~check The rows give the same total, $150$, but Bus Q goes from $15$ to $35$, so its spread must be greater.
+= Bus P: $25$ and $2.00$; Bus Q: $25$ and $7.29$
+?? mean([22,24,25,25,26,28])==25 and sd([22,24,25,25,26,28])==2 and mean([15,19,24,27,30,35])==25 and near(sd([15,19,24,27,30,35]),7.29383,1e-6)
+(b) [2] Interpret the standard deviation for Bus Q in context.
+~plan Use the words "typically" and "from the mean", with units.
+>> The times on Bus Q are typically about $7.29$ minutes || Give the size with its unit. || A1
+>> Away from the mean time of $25$ minutes || Say what the distance is measured from. || A1
+~rule Sample standard deviation
+~check The distances from $25$ are $10, 6, 1, 2, 5, 10$, and $7.29$ is a typical size among them.
+= Trip times typically vary by about $7.29$ minutes from the mean of $25$ minutes
+?? [25-15,25-19,25-24,27-25,30-25,35-25]==[10,6,1,2,5,10]
+(c) [1] Bo must never be late. Which bus is better if Bo leaves $30$ minutes before work starts?
+~plan The means are equal, so the more regular bus is safer. Check with the data.
+>> Bus P, because all its trips took less than $30$ minutes || Bus Q once took $35$ minutes. || R1
+~rule Comparing two dotplots
+~check The longest trip on Bus P was $28$ minutes, $2$ minutes less than the time Bo has.
+= Bus P
+?? max([22,24,25,25,26,28])<30<35
+@@frq On-level | Playing time
+The playing times of $11$ songs, in tenths of a minute, are
+
+$31, \; 34, \; 35, \; 38, \; 40, \; 41, \; 43, \; 46, \; 48, \; 52, \; 55$
+(a) [2] Find $Q_1$, $Q_3$ and the interquartile range.
+~plan The median is the 6th value, $41$. Find the middle of the five values on each side.
+>> $Q_1 = 35$ and $Q_3 = 48$ || Take the 3rd value of each half. || M1
+~rule Median
+>> $\text{IQR} = 48 - 35 = 13$ || Subtract. || A1
+~rule Interquartile range | $Q_1 = 35$, $Q_3 = 48$
+~check From $35$ to $48$ there are seven of the eleven songs, a little more than half, with both ends counted.
+= $Q_1 = 35$, $Q_3 = 48$, $\text{IQR} = 13$
+?? five([31,34,35,38,40,41,43,46,48,52,55])==[31,35,41,48,55]
+(b) [1] Interpret the IQR in context.
+~plan The IQR is the width of one part of the data. Say which part.
+>> The middle half of the songs have playing times within $13$ tenths of a minute of each other || Name the part and the unit. || A1
+~rule Interquartile range
+~check All the songs together cover $24$ tenths, so the middle half covers a little more than half of the range.
+= The middle half of the playing times covers $13$ tenths of a minute
+?? 55-31==24
+(c) [2] The longest song is replaced by one of $120$ tenths. Without a calculator, say how the range, the IQR and the standard deviation change.
+~plan Ask which measures use the largest value.
+>> The IQR stays $13$, because the quartiles do not move || Check the resistant measure. || A1
+~rule Resistant measure
+>> The range rises to $120 - 31 = 89$, and the standard deviation also increases || These use the largest value. || A1
+~check The new song is still the largest value, so every other song keeps its place in the order.
+= IQR unchanged; range rises to $89$; standard deviation increases
+?? 120-31==89 and five([31,34,35,38,40,41,43,46,48,52,120])[3]==48 and sd([31,34,35,38,40,41,43,46,48,52,120])>sd([31,34,35,38,40,41,43,46,48,52,55])
+@@frq Advanced | What moves the standard deviation?
+Six values are $4, \; 4, \; 7, \; 7, \; 10, \; 10$. Their mean is $7$. Give rounded answers to $3$ significant figures.
+(a) [2] Find the sample standard deviation.
+~plan Four of the values are $3$ away from the mean and two are at the mean.
+>> $s_x = \sqrt{\dfrac{4 \times 3^2 + 2 \times 0^2}{6 - 1}} = \sqrt{7.2}$ || Add the squared distances and divide by $5$. || M1
+~rule Sample standard deviation | $n = 6$, $\bar{x} = 7$
+>> $= 2.68 \; (2.68328\ldots)$ || Take the square root. || A1
+~check No value is more than $3$ from the mean, so the result must be below about $3.3$.
+= $2.68$
+?? near(sd([4,4,7,7,10,10]),2.68328,1e-6)
+(b) [3] Two more values, both $7$, are added. Say without a calculation how the mean and the standard deviation change, then find the new standard deviation.
+~plan The new values are at the mean, so they add nothing to the squared distances.
+>> The mean stays $7$, and the standard deviation gets smaller || More values lie at the center. || R1
+>> $\sqrt{\dfrac{36}{8 - 1}}$ || The sum of the squares is still $36$, but $n$ is now $8$. || M1
+~rule Sample standard deviation | $n = 8$
+>> $= 2.27 \; (2.26778\ldots)$ || Work it out. || A1
+~check $2.27 < 2.68$, as expected.
+= Mean stays $7$; the standard deviation falls to $2.27$
+?? near(sd([4,4,7,7,10,10,7,7]),2.26778,1e-6)
+(c) [2] Choose two values to add to the six first values, so that the mean stays $7$ but the standard deviation becomes larger. Explain.
+~plan The two values must balance around $7$ and lie far from it.
+>> For example $0$ and $14$ || They have the mean $7$. || A1
+>> Both are $7$ away from the mean, farther than any other value, so the typical distance grows || Give the reason. || R1
+~rule Sample standard deviation
+~check The new sum of squares is $36 + 49 + 49 = 134$, and $\sqrt{\dfrac{134}{7}} = 4.38$.
+= For example $0$ and $14$, which balance around $7$ but are far from it
+?? near(sd([4,4,7,7,10,10,0,14]),4.38)
+@@page 6 | Five-number summaries, boxplots and outliers | 2.6 | 5 | Position and outliers | C
+Find a five-number summary, test for outliers, and draw and compare boxplots.
+@@mcq Key idea
+The boxplot shows the lengths of $80$ phone calls.
+
+[[boxplot 0 36 4 | 2 6 10 18 32 | Calls | xl Length (min)]]
+
+About how many of the calls were between $10$ and $18$ minutes long?
+* $20$ :: From the median to $Q_3$ there is about a quarter of the data.
+- $8$ :: This is the width of that part of the box. ::: Read a distance as a number of calls.
+- $40$ :: Half of the calls are in the whole box, from $6$ to $18$. ::: Used the whole box.
+- $25$ :: It is $25\%$, not $25$ calls. ::: Read the percent as a count.
+~plan The five numbers cut the data into four parts with the same number of calls.
+>> $\dfrac14 \times 80 = 20$ || Take a quarter of the calls.
+~rule Boxplot
+~check The part from $6$ to $10$ also holds about $20$ calls although it is only half as wide. The calls there lie closer together.
+?? Rational(1,4)*80==20
+@@mcq Common mistake
+A data set has $Q_1 = 30$ and $Q_3 = 42$. Which value is an outlier by the $1.5 \times \text{IQR}$ rule?
+* $62$ :: The upper limit is $42 + 18 = 60$.
+- $57$ :: This is below $60$. ::: Used $1.5 \times \text{IQR}$ from the median.
+- $14$ :: The lower limit is $30 - 18 = 12$. ::: Used only the IQR, not $1.5$ times the IQR.
+- $45$ :: Values just outside the box are not outliers. ::: Took everything above $Q_3$ as an outlier.
+~plan Find both limits first, then compare each value with them.
+>> $1.5 \times (42 - 30) = 18$ || Multiply the IQR by $1.5$.
+>> $30 - 18 = 12$ and $42 + 18 = 60$ || Go down from $Q_1$ and up from $Q_3$.
+~rule 1.5 times IQR rule | $Q_1 = 30$, $Q_3 = 42$
+~check $62$ is $20$ above $Q_3$, more than the $18$ that the rule allows.
+?? 1.5*(42-30)==18 and 62>60 and 14>12 and 57<60
+@@mcq First step
+You have $15$ values in the order in which they were measured. You want the five-number summary. What do you do first?
+* Put the values in order from smallest to largest :: Every quartile depends on the order.
+- Find the mean :: The mean is not one of the five numbers. ::: Used a different kind of summary.
+- Take the 8th value in the list :: This is the median only if the list is in order. ::: Skipped the ordering.
+- Divide the range by $4$ :: The quartiles split the values, not the distance. ::: Cut the scale into equal parts.
+~plan The five numbers are positions in the data, and positions make sense only in an ordered list.
+>> Order, then median, then the median of each half || Follow this list of steps.
+~rule Five-number summary
+~check In the list $9, 1, 5$ the middle number is $1$, but the median is $5$.
+?? med([9,1,5])==5
+@@mcq Conclusion
+The boxplots show the battery life of two phone models.
+
+[[boxplot 6 22 2 | 8 11 12 14 17 | Model X | 9 13 15 18 21 | Model Y | xl Battery life (hours)]]
+
+Which statement is supported?
+* At least half of the Model Y phones last longer than about three quarters of the Model X phones. :: The median of Y, $15$, is above $Q_3$ of X, $14$.
+- Every Model Y phone lasts longer than every Model X phone. :: The boxplots overlap. ::: Read a higher median as a rule for every phone.
+- Model X has greater variability. :: Its box and its range are narrower. ::: Compared the variability the wrong way around.
+- More phones of Model Y were tested. :: A boxplot does not show the number of values. ::: Took a longer box as more data.
+~plan Compare the median of one plot with a quartile of the other. Read both values from the scale.
+>> Median of Y: $15$ hours. $Q_3$ of X: $14$ hours || Read the two lines.
+~rule Boxplot
+~check The IQR is $3$ hours for Model X and $5$ hours for Model Y.
+?? 14-11==3 and 18-13==5 and 15>14
+@@mcq Exam style
+Which boxplot belongs to a distribution that is skewed left?
+
+[[boxplot 0 20 2 | 2 10 14 16 18 | P | 1 3 5 9 17 | Q | 2 7 10 13 18 | R]]
+* P :: The left whisker and the left part of the box are longer.
+- Q :: The long parts are on the right. ::: Named the skew after the side with most of the data.
+- R :: The two sides match. ::: Took a symmetric plot as skewed.
+- None, because a boxplot does not show the shape :: The lengths of the parts show the skew. ::: Thought that only a histogram shows the shape.
+~plan The data are thin where a part of the boxplot is long. For a left skew, the long parts are on the left.
+>> P: the parts are $8$, $4$, $2$, $2$ wide || Read the widths from left to right.
+~rule Shape of a distribution
+~check For Q the widths are $2$, $2$, $4$, $8$, the mirror image of P.
+?? [10-2,14-10,16-14,18-16]==[8,4,2,2] and [3-1,5-3,9-5,17-9]==[2,2,4,8]
+@@frq Basic | Typing test
+The number of words that $10$ students type in a minute, in order, is
+
+$38, \; 41, \; 44, \; 45, \; 47, \; 48, \; 50, \; 52, \; 55, \; 60$
+(a) [3] Find the five-number summary.
+~plan With ten values, the median is halfway between the 5th and 6th. Each half has five values.
+>> Smallest $38$, largest $60$, median $\dfrac{47 + 48}{2} = 47.5$ || Read the ends and find the middle. || A1
+~rule Median
+>> $Q_1 = 44$ || Let $Q_1$ be the lower quartile, the middle of the lower five values. || A1
+>> $Q_3 = 52$ || Let $Q_3$ be the upper quartile, the middle of the upper five values. || A1
+~rule Five-number summary
+~check The calculator gives the same numbers with CALC, 1VAR.
+= $38, \; 44, \; 47.5, \; 52, \; 60$
+?? five([38,41,44,45,47,48,50,52,55,60])==[38,44,47.5,52,60]
+(b) [2] Draw a boxplot. There are no outliers.
+~plan Put the five numbers above a scale that covers all of them.
+>> Box from $44$ to $52$, line at $47.5$, whiskers to $38$ and $60$ || Mark the five numbers. || M1
+>> [[boxplot 36 62 2 | 38 44 47.5 52 60 | Students | xl Words in a minute]] || Draw it above a number line with a title. || A1
+~rule Boxplot
+~check The box is $8$ words wide, the IQR.
+= Box $44$ to $52$ with a line at $47.5$, whiskers to $38$ and $60$
+?? 52-44==8
+@@frq On-level | Repair jobs
+A mechanic writes down how long $11$ repair jobs took, in hours.
+
+$3, \; 4, \; 4, \; 5, \; 6, \; 6, \; 7, \; 8, \; 8, \; 9, \; 20$
+(a) [2] Find the median and the quartiles.
+~plan The 6th value is the median. The quartiles are the 3rd value of each half.
+>> Median $6$ || Take the 6th value. || A1
+~rule Median
+>> $Q_1 = 4$ and $Q_3 = 8$ || Take the middle of the five values on each side. || A1
+~rule Five-number summary
+~check Counting in from both ends, $Q_1$ is the 3rd value and $Q_3$ is the 3rd from the end.
+= Median $6$, $Q_1 = 4$, $Q_3 = 8$
+?? five([3,4,4,5,6,6,7,8,8,9,20])==[3,4,6,8,20]
+(b) [2] Show that $20$ is an outlier.
+~plan Find the upper limit and compare it with $20$.
+>> $Q_3 + 1.5 \times \text{IQR} = 8 + 1.5(4) = 14$ || Work out the limit. || M1
+~rule 1.5 times IQR rule | $Q_3 = 8$, $\text{IQR} = 4$
+>> $20 > 14$, so $20$ is an outlier || Compare. || A1
+~check The next largest value, $9$, is well below the limit.
+= $20 > 14$, so it is an outlier
+?? 8+1.5*4==14 and 20>14 and 9<14
+(c) [2] Draw a boxplot that shows the outlier.
+~plan The whisker stops at the last value that is not an outlier, and the outlier gets its own dot.
+>> Right whisker to $9$, dot at $20$ || $9$ is the largest value up to the limit of $14$. || M1
+~rule Boxplot
+>> [[boxplot 0 22 2 | 3 4 6 8 9 | Jobs | out 20 | xl Time (hours)]] || Draw the box from $4$ to $8$ with a line at $6$. || A1
+~check The whisker must not go to $14$, because no job took $14$ hours.
+= Box $4$ to $8$, line at $6$, whiskers to $3$ and $9$, dot at $20$
+?? max([3,4,4,5,6,6,7,8,8,9])==9
+@@frq On-level | Eggs from two farms
+The boxplots show the mass of eggs from two farms, in grams.
+
+[[boxplot 40 80 5 | 52 55 58 61 63 | Farm A | 45 50 59 68 73 | Farm B | xl Mass (g)]]
+
+(a) [2] Compare the centers.
+~plan Read the line inside each box, then use a comparing word and the context.
+>> Farm A: $58$ g, Farm B: $59$ g || Read the medians. || M1
+~rule Boxplot
+>> The typical mass is slightly greater for Farm B || Compare in context. || A1
+~check The two lines are almost one above the other in the graph.
+= Farm B has a slightly greater median, $59$ g compared with $58$ g
+?? 59>58
+(b) [2] Compare the variability.
+~plan Compare the widths of the boxes, the IQRs.
+>> Farm A: $61 - 55 = 6$ g, Farm B: $68 - 50 = 18$ g || Find the IQRs. || M1
+~rule Interquartile range
+>> The masses vary much more for Farm B || Compare in context. || A1
+~check The ranges, $11$ g and $28$ g, point the same way.
+= Farm B varies more: IQR $18$ g compared with $6$ g
+?? 61-55==6 and 68-50==18 and 63-52==11 and 73-45==28
+(c) [2] A restaurant wants eggs of about the same size, near $58$ g. Which farm is better? Explain.
+~plan Both centers fit, so the variability decides.
+>> Farm A || Choose the farm with less variability. || A1
+>> The middle half of its eggs is between $55$ and $61$ g, but for Farm B between $50$ and $68$ g || Use values from the plots. || R1
+~rule Comparing two dotplots
+~check A quarter of the eggs from Farm B have a mass of $50$ g or less. None of the eggs from Farm A do.
+= Farm A, because its masses vary much less
+?? 52>50
+@@frq Advanced | A missing value
+Nine homes on a street use these amounts of electricity in a month, in units, in order:
+
+$120, \; 135, \; 140, \; 150, \; 155, \; 160, \; 170, \; 185, \; k$
+(a) [2] Find $Q_1$ and $Q_3$.
+~plan The median is the 5th value. Each quartile is halfway between two values, and neither uses $k$.
+>> $Q_1 = \dfrac{135 + 140}{2} = 137.5$ || Use the 2nd and 3rd values. || A1
+~rule Median
+>> $Q_3 = \dfrac{170 + 185}{2} = 177.5$ || Use the 7th and 8th values. || A1
+~rule Five-number summary
+~check The IQR is $40$ units, and it stays the same whatever $k$ is.
+= $Q_1 = 137.5$, $Q_3 = 177.5$
+?? five([120,135,140,150,155,160,170,185,240])==[120,137.5,155,177.5,240]
+(b) [3] Find the whole numbers $k$ for which the last home is an outlier.
+~plan An outlier on the high side must be greater than the upper limit.
+>> $177.5 + 1.5(177.5 - 137.5)$ || Set up the limit. || M1
+~rule 1.5 times IQR rule | $Q_1 = 137.5$, $Q_3 = 177.5$
+>> $= 237.5$ || Work out $177.5 + 60$. || A1
+>> $k \ge 238$ || Take the whole numbers above the limit. || A1
+~check $k = 237$ is not an outlier, since $237 < 237.5$.
+= $k \ge 238$
+?? 177.5+1.5*40==237.5
+(c) [2] The real value is $k = 310$. The home has a family of $9$ people, and all the others have $2$ to $4$. Should the value be deleted before finding the typical use? Explain.
+~plan An outlier may be correct. Ask if it belongs to the group that you want to describe, and use a measure that can handle it.
+>> No, the value is correct and the home belongs to the street || Do not delete a real value. || R1
+>> Use the median, $155$ units, which the outlier does not affect || Choose a resistant measure. || A1
+~rule Resistant measure
+~check The mean would be $\dfrac{1525}{9} = 169.4$ units, more than six of the nine homes use.
+= No, it is a real value; use the median, $155$ units
+?? near((120+135+140+150+155+160+170+185+310)/9,169.4) and 120+135+140+150+155+160+170+185+310==1525

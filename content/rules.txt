@@ -618,3 +618,27 @@ Choosing summary measures | symmetric with no outliers: mean and SD; skewed or w
 1.5 times IQR rule | outlier if below $Q_1 - 1.5\,\text{IQR}$ or above $Q_3 + 1.5\,\text{IQR}$ | It measures how far a value is from the middle half, in units of that half's width.
 Boxplot | box from $Q_1$ to $Q_3$, line at the median, whiskers to the last values that are not outliers | It draws the five-number summary, so each part holds about a quarter of the data.
 Pie chart angle | $\text{angle} = \text{relative frequency} \times 360^\circ$ | The full circle stands for $100\%$, so each group gets the same share of the angle.
+
+# Statistics: collecting data (AP Statistics, Unit 1)
+Statistical process | ask a question, collect data, analyze the data, make a conclusion | Each step depends on the one before it: a conclusion is only as good as the question and the data behind it.
+Population and sample | population: everyone the question is about; sample: the part that gives data | A whole population is often too large to ask, so a part of it must speak for all.
+Simple random sample | every group of $n$ members has the same chance of being chosen | Chance alone picks the sample, so no kind of person is favored.
+Random numbers | number every member, let a generator choose, skip repeats, stop at $n$ | Each number is equally likely, so each member is as well.
+Convenience sample | the people who are easiest to reach | Those people are often alike in some way that matters for the question.
+Voluntary response sample | people decide for themselves to answer | People with strong opinions answer more often, so they are counted too much.
+Bias | a method that tends to give results on one side of the truth | A larger sample taken in the same way repeats the same error.
+Undercoverage | some of the population cannot be chosen | A group that is left out may differ from the others, and its answers are missing.
+Nonresponse bias | chosen people cannot be reached or do not answer | Those who do not answer may differ from those who do.
+Response bias | something in the way of asking leads to untrue answers | Wording, an interviewer or a private topic can push answers in one direction.
+Observational study | the researcher measures or asks, and changes nothing | People choose their own groups, so the groups may differ in many ways.
+Experiment | the researcher decides who gets which treatment | Only then can everything except the treatment be kept alike.
+Confounding | another variable is linked with the groups and also affects the result | The effects of the two variables are mixed, and the data cannot separate them.
+Principles of a good experiment | comparison, random assignment, control, replication | Together they leave the treatment as the only likely reason for a large difference.
+Random assignment | chance decides which treatment each person gets | It spreads all other differences between people about evenly over the groups.
+Control | keep everything else the same for all groups | A variable that is the same for everyone cannot explain a difference between groups.
+Replication | give each treatment to enough people | In a small group one unusual person can change the result.
+Control group | a group that gets no treatment, the usual one or a fake one | It shows what would have happened without the new treatment.
+Generalizing | a random sample lets you speak about the population it came from | Chance choice makes the sample tend to look like the population.
+Cause and effect | random assignment and a significant difference allow a claim of cause | The groups were alike at the start, so the treatment is the best explanation.
+Simulation | repeat a chance model many times and see which results are common | It shows what can happen by chance alone.
+Statistically significant | a result that would happen by chance alone less than $5\%$ of the time | When chance is a poor explanation, there is convincing evidence of something else.
