@@ -33,6 +33,7 @@ The coefficient of $x$ in the product $(x + 5)(2x + k)$ is $3$. What is $k$?
 - $-2$ :: The $5$ is multiplied by $2x$, not by $x$. ::: Used $k + 5 = 3$ and missed the coefficient $2$.
 - $\dfrac{3}{5}$ :: That comes from the constant term. ::: Put $5k = 3$, but $5k$ is the term without $x$.
 ~plan Two of the four products contain $x$ to the first power. Only those matter.
+>> [[area 2x k | x 5 | 2x² kx ; 10x 5k]] || The middle boxes hold the terms in $x$.
 >> $x \cdot k + 5 \cdot 2x = (k + 10)x$ || Collect the two products that give an $x$-term.
 ~rule Distributive property | each term of $x + 5$ multiplies each term of $2x + k$
 >> $k + 10 = 3$, so $k = -7$ || Set the coefficient equal to $3$ and subtract $10$.
@@ -45,6 +46,7 @@ Which expression equals $(7 + 2x)(7 - 2x)$?
 - $49 - 2x^2$ :: Square the whole of $2x$. ::: Squared only the $x$. The $2$ is part of the term, so it is squared too.
 - $49 - 28x + 4x^2$ :: The signs in the two brackets are different. ::: Used the pattern for $(7 - 2x)^2$, where the middle terms do not cancel.
 ~plan The brackets hold the same two terms, once with plus and once with minus.
+>> [[area 7 −2x | 7 2x | 49 −14x ; 14x −4x²]] || The two middle boxes cancel.
 >> $(7 + 2x)(7 - 2x) = 7^2 - (2x)^2$ || Subtract the square of the second term from the square of the first.
 ~rule Difference of squares | $a = 7$, $b = 2x$
 >> $= 49 - 4x^2$ || Square $7$, $2$ and $x$.
@@ -72,6 +74,7 @@ For which value of $c$ can $2x^2 + 7x + c$ be factored with whole numbers?
 ~plan The middle number is fixed. For each $c$, ask if two whole numbers have the product $2c$ and the sum $7$.
 >> $c = 3$: product $2 \times 3 = 6$, sum $7$, so use $6$ and $1$ || Test the options until a pair works.
 ~rule Splitting the middle term | $a = 2$, $b = 7$, $c = 3$
+>> [[area x 3 | 2x 1 | 2x² 6x ; x 3]] || The middle boxes add to $7x$.
 >> $2x^2 + 6x + x + 3 = 2x(x + 3) + 1(x + 3)$ || Split $7x$ and factor each pair.
 >> $= (2x + 1)(x + 3)$ || Take out the common bracket.
 ~rule Factoring by grouping | the common bracket is $x + 3$
@@ -85,6 +88,7 @@ The area of a square is $4x^2 - 20x + 25$. Which expression is the length of its
 - $x - 5$ :: Take the square root of $4x^2$. ::: Lost the $4$. Squaring this gives only $x^2$ at the front.
 ~plan The first and last terms are squares. If the middle term fits, the whole trinomial is one bracket squared.
 >> $4x^2 = (2x)^2$ and $25 = 5^2$ || Write the first and last terms as squares.
+>> [[area 2x −5 | 2x −5 | 4x² −10x ; −10x 25]] || The two sides are the same.
 >> $2(2x)(5) = 20x$, so the area is $(2x - 5)^2$ || Test the middle term, and copy its minus sign.
 ~rule Square of a binomial | $a = 2x$, $b = 5$
 ~check For $x = 4$ the area is $64 - 80 + 25 = 9$, and the side is $3$.
@@ -98,6 +102,7 @@ Which expression can be factored by grouping its terms in pairs, in the order th
 ~plan Factor the first pair and the last pair of each expression. Grouping works only when the two brackets match.
 >> $x^3 + 3x^2 = x^2(x + 3)$ || Factor the first pair.
 >> $-5x - 15 = -5(x + 3)$ || Factor the last pair, with the minus sign outside.
+>> [[area x² −5 | x 3 | x³ −5x ; 3x² −15]]
 >> $(x + 3)(x^2 - 5)$ || Take out the bracket that both pairs share.
 ~rule Factoring by grouping | the common bracket is $x + 3$
 ~check At $x = -3$ the expression is $-27 + 27 + 15 - 15 = 0$, so $x + 3$ is a factor.
@@ -135,6 +140,7 @@ The points $A$, $B$, $C$ and $D$ are on a straight line in this order. $AB = 3x^
 Expand and simplify each answer.
 (a) [2] A rectangle has sides $5x - 2$ and $3x + 7$. Find its area.
 ~plan An area is a product of the two sides, and two brackets with two terms each give four products.
+>> [[area 5x −2 | 3x 7 | 15x² −6x ; 35x −14]] || Each box is one of the four products.
 >> $(5x - 2)(3x + 7) = 15x^2 + 35x - 6x - 14$ || Multiply each term of the first bracket by each term of the second. || M1
 ~rule Area of a rectangle | the sides are $5x - 2$ and $3x + 7$
 >> $= 15x^2 + 29x - 14$ || Combine the like terms $35x$ and $-6x$. || A1
@@ -146,6 +152,7 @@ Expand and simplify each answer.
 ~plan The volume is base area times height. The $2x$ and the $-1$ each multiply three terms.
 >> $V = (2x - 1)(x^2 + 5x + 6)$ || Let $V$ be the volume. Multiply the height by the base area. || M1
 ~rule Box volume | length times width is the base area, $x^2 + 5x + 6$
+>> [[area x² 5x 6 | 2x −1 | 2x³ 10x² 12x ; −x² −5x −6]] || Each box is one product.
 >> $= 2x^3 + 10x^2 + 12x - x^2 - 5x - 6$ || Multiply out: six products in all. || A1
 ~rule Distributive property | $2x$ and then $-1$ multiply the trinomial
 >> $= 2x^3 + 9x^2 + 7x - 6$ || Combine the like terms. || A1
@@ -155,6 +162,7 @@ Expand and simplify each answer.
 @@frq 4 | On-level | Use the patterns
 (a) [2] For all $x$, $(4x + p)^2 = 16x^2 + qx + 9$, and $p$ is positive. Find $p$ and $q$.
 ~plan The last term of a squared bracket is the square of its second term, so start there.
+>> [[area 4x p | 4x p | 16x² 4x·p ; 4x·p p²]] || The corner gives $p$. The two middle boxes give $q$.
 >> $p^2 = 9$, so $p = 3$ || Compare the constant terms. Keep the positive root. || A1
 >> $q = 2(4)(3) = 24$ || Compare the middle terms. || A1
 ~rule Square of a binomial | $a = 4x$, $b = 3$
@@ -191,6 +199,7 @@ Factor each expression.
 @@frq 6 | On-level | Both directions
 (a) [2] Factor $x^2 - 3x - 54$.
 ~plan The last number is negative, so the two numbers have opposite signs.
+>> [[area x 6 | x −9 | x² 6x ; −9x −54]] || The middle boxes add to $-3x$.
 >> $-9 \times 6 = -54$ and $-9 + 6 = -3$ || Find two numbers with product $-54$ and sum $-3$. || M1
 ~rule Factoring a trinomial | $p = -9$, $q = 6$
 >> $(x - 9)(x + 6)$ || Write one bracket for each number. || A1
@@ -199,6 +208,7 @@ Factor each expression.
 ?? expand((x-9)*(x+6))==x**2-3*x-54
 (b) [3] $x - 4$ is a factor of $x^2 + x + k$. Find the other factor and $k$.
 ~plan One of the two numbers is known, $-4$. The sum gives the second one, and then the product gives $k$.
+>> [[area x q | x −4 | x² x·q ; −4x −4q]] || Let $q$ be the number in the other factor. The middle boxes add to $x$.
 >> $-4 + q = 1$ || Let $q$ be the number in the other factor, $x + q$. The sum is the coefficient of $x$. || M1
 ~rule Factoring a trinomial | $p = -4$, and the sum is $1$
 >> $q = 5$, so the other factor is $x + 5$ || Add $4$ to both sides. || A1
@@ -214,6 +224,7 @@ Factor each expression.
 ~plan Each square has an area that is a perfect square, and one is taken from the other.
 >> $25y^2 - 36$ || Subtract the area of the small square from the area of the large one. || M1
 ~rule Square | $s = 5y$ and $s = 6$
+>> [[geo auto 280 150 | poly 0,0 15,0 15,9 0,9 | part 15,0 21,0 21,9 15,9 | dim 15,0 0,0 5y | dim 21,0 15,0 6 | dim 21,9 21,0 5y − 6 | seg 7.5,-2.55 7.5,-2.55 | seg 18,-2.55 18,-2.55 | seg 23.55,4.5 23.55,4.5]] || Cut off the top strip and turn it. The area is now one rectangle.
 >> $= (5y + 6)(5y - 6)$ || Factor with the pattern. || A1
 ~rule Difference of squares | $a = 5y$, $b = 6$
 ~check For $y = 2$ the area is $100 - 36 = 64$, and $16 \times 4 = 64$.
@@ -232,6 +243,7 @@ Factor each expression.
 ~plan The squared term is last and negative. Reorder the terms and take out $-1$, so that you can split the middle term as usual.
 >> $-(3x^2 + 11x - 4)$ || Write the terms in standard form and take out $-1$. || M1
 ~rule Standard form | $-3x^2 - 11x + 4$
+>> [[area x 4 | 3x −1 | 3x² 12x ; −x −4]] || Factor the bracket. Its middle boxes add to $11x$.
 >> $-(3x^2 + 12x - x - 4)$ || Split $11x$ with $12$ and $-1$: product $-12$, sum $11$. || M1
 ~rule Splitting the middle term | $a = 3$, $b = 11$, $c = -4$
 >> $= -\left[3x(x + 4) - 1(x + 4)\right] = -(3x - 1)(x + 4)$ || Factor each pair, then take out the common bracket. || A1
@@ -244,6 +256,7 @@ Factor each expression.
 (a) [3] Factor $6xy - 9x + 4y - 6$.
 ~plan Four terms with no factor common to all of them suggest pairs. Look for a pair that shares $x$.
 >> $(6xy - 9x) + (4y - 6)$ || Group the first two terms and the last two. || M1
+>> [[area 2y −3 | 3x 2 | 6xy −9x ; 4y −6]] || Each pair is one row.
 >> $= 3x(2y - 3) + 2(2y - 3)$ || Take the GCF out of each pair. || A1
 ~rule Greatest common factor | $3x$ for the first pair and $2$ for the second
 >> $= (2y - 3)(3x + 2)$ || Take out the common bracket. || A1
@@ -265,6 +278,7 @@ Factor completely.
 ?? expand(2*x*(x+7)**2)==2*x**3+28*x**2+98*x
 (b) [3] $x^3 - 2x^2 - 16x + 32$
 ~plan Four terms suggest grouping. After that, check every bracket again, because one may still factor.
+>> [[area x² −16 | x −2 | x³ −16x ; −2x² 32]]
 >> $x^2(x - 2) - 16(x - 2)$ || Factor each pair. Take out $-16$ so that the brackets match. || M1
 >> $= (x - 2)(x^2 - 16)$ || Take out the common bracket. || A1
 ~rule Factoring by grouping | the common bracket is $x - 2$
@@ -280,6 +294,7 @@ A garden is $(2x + 6)$ m by $(x + 4)$ m. A path of width $x$ m goes all around t
 
 (a) [2] Find expressions for the length and the width of the whole rectangle, garden and path together.
 ~plan The path is on both sides, so each measurement grows by $x$ twice.
+>> [[geo auto 290 210 | poly 0,0 14,0 14,10 0,10 | part 2,2 12,2 12,8 2,8 | name 7,5 garden | dim 2,0 0,0 x | dim 12,0 2,0 2x + 6 | dim 14,0 12,0 x | dim 14,2 14,0 x | dim 14,8 14,2 x + 4 | dim 14,10 14,8 x | seg 1,-1.943 1,-1.943 | seg 7,-1.943 7,-1.943 | seg 13,-1.943 13,-1.943 | seg 15.943,1 15.943,1 | seg 15.943,5 15.943,5 | seg 15.943,9 15.943,9]] || The path adds $x$ at both ends of each side.
 >> Length: $(2x + 6) + 2x = 4x + 6$ || Add the width of the path at both ends. || A1
 ~rule Like terms | $2x + 2x = 4x$
 >> Width: $(x + 4) + 2x = 3x + 4$ || Do the same for the other side. || A1

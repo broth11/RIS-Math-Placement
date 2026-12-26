@@ -8,6 +8,7 @@ Which system has the solution $(2, -1)$?
 >> $2 + (-1) = 1$ || Test $(2, -1)$ in $x + y = 1$.
 ~rule Solution of a system | $x = 2$, $y = -1$
 >> $2(2) - (-1) = 4 + 1 = 5$ || Test the same point in $2x - y = 5$.
+>> [[plot -2 6 -5 4 | grid | fn -1*x+1 | fd 2*x-5 | pt 2,-1 e (2, −1)]] || Both lines go through $(2, -1)$.
 ~check Adding the two equations gives $3x = 6$, so $x = 2$ is the only possible value.
 ?? solve([x+y-1,2*x-y-5],[x,y])=={x:2,y:-1}
 @@mcq 2 | Common mistake
@@ -20,6 +21,7 @@ A student solves $y = 2x - 3$ and $4x - 5y = 9$. Which line is correct after the
 >> $4x - 5(2x - 3) = 9$ || Replace $y$ with $2x - 3$, in a bracket.
 ~rule Substitution | $y$ and $2x - 3$ are equal
 >> $4x - 10x + 15 = 9$ || Expand the bracket.
+>> [[plot -3 5 -5 4 | grid | fn 2*x-3 | fd 0.8*x-1.8 | pt 1,-1 se (1, −1)]] || The graphs meet at the same point.
 ~rule Distributive property | $-5$ multiplies both $2x$ and $-3$
 ~check This gives $x = 1$ and $y = -1$, and $4(1) - 5(-1) = 9$.
 ?? solve([y-2*x+3,4*x-5*y-9],[x,y])=={x:1,y:-1}
@@ -33,6 +35,7 @@ Which step removes $y$ from $3x + 2y = 7$ and $5x - 6y = 21$ in one addition?
 >> $9x + 6y = 21$ || Multiply every term of the first equation by $3$.
 ~rule Scaling an equation | the multiplier is $3$
 >> $14x = 42$ || Add $5x - 6y = 21$, so that $6y$ and $-6y$ cancel.
+>> [[plot -2 7 -5 4 | grid | fn -1.5*x+3.5 | fd 0.833333*x-3.5 | pt 3,-1 e (3, −1)]] || The graphs meet at the same point.
 ~rule Adding equations | the left sides are added and the right sides are added
 ~check This gives $x = 3$ and $y = -1$, and $5(3) - 6(-1) = 21$.
 ?? solve([3*x+2*y-7,5*x-6*y-21],[x,y])=={x:3,y:-1}
@@ -46,6 +49,7 @@ For which value of $k$ do $y = 3x + k$ and $6x - 2y = 8$ have infinitely many so
 >> $-2y = -6x + 8$, so $y = 3x - 4$ || Subtract $6x$, then divide every term by $-2$.
 ~rule Slope-intercept form | $m = 3$, $b = -4$
 >> $k = -4$ || Match the intercepts, because the slopes are already equal.
+>> [[plot -3 5 -8 6 | grid | fn 3*x-4 | pt 0,-4 e (0, k)]] || With this $k$ both equations draw the same line.
 ~rule Number of solutions of a system | same slope and same intercept
 ~check The point $(0, -4)$ fits the second equation too: $6(0) - 2(-4) = 8$.
 ?? solve(6*x-2*y-8,y)[0].subs(x,0)==-4
@@ -127,12 +131,14 @@ Two angles, $x^\circ$ and $y^\circ$, make a right angle together. This gives the
 ~rule Like terms | $x + 3x = 4x$
 >> $x = 24$ || Divide both sides by $4$. || A1
 >> $y = 3(24) - 6 = 66$ || Put $x = 24$ into the second equation. || A1
+>> [[geo auto | seg 0,0 6,0 | seg 0,0 0,6 | seg 0,0 5.48,2.44 | ang 0,0 6,0 5.48,2.44 24° | ang 0,0 5.48,2.44 0,6 66°]] || The two parts make $90^\circ$.
 ~check The two angles make $24^\circ + 66^\circ = 90^\circ$.
 = $24^\circ$ and $66^\circ$
 ?? solve([x+y-90,y-3*x+6],[x,y])=={x:24,y:66}
 @@frq 3 | On-level | A line with missing coefficients
 (a) [4] The line $ax + by = 6$ passes through $(3, -2)$ and $(-3, 6)$. Use elimination to find $a$ and $b$.
 ~plan Each point makes the equation true, which gives two equations. This time $a$ and $b$ are the unknowns.
+>> [[plot -7 7 -5 8 | grid | fn -1.33333*x+2 | pt 3,-2 ne (3, −2) | pt -3,6 ne (−3, 6)]] || Each point gives one equation.
 >> $3a - 2b = 6$ and $-3a + 6b = 6$ || Substitute each point into $ax + by = 6$. || M1
 ~rule Point on a line | $(3, -2)$ and $(-3, 6)$
 >> $4b = 12$ || Add the equations, so that $3a$ and $-3a$ cancel. || M1
@@ -148,6 +154,7 @@ Two angles, $x^\circ$ and $y^\circ$, make a right angle together. This gives the
 >> $-4y = -3x + 8$, so $y = \dfrac{3}{4}x - 2$ || Get $y$ alone in the second equation. || M1
 ~rule Slope-intercept form | $m = \tfrac34$, $b = -2$
 >> $k = \dfrac{3}{4}$ || Use the same slope. The intercepts, $1$ and $-2$, are different. || A1
+>> [[plot -4 6 -5 6 | grid | fn 0.75*x+1 | fd 0.75*x-2]] || Parallel lines never meet, so there is no solution.
 ~rule Number of solutions of a system | same slope, different intercepts
 ~check The two lines are always $1 - (-2) = 3$ apart in height, so they never meet.
 = $k = \dfrac{3}{4}$
@@ -157,6 +164,7 @@ Two angles, $x^\circ$ and $y^\circ$, make a right angle together. This gives the
 >> $y = -3x + 2$ and $y = 3x - 2$ have slopes $-3$ and $3$, so there is one solution || Write both with $y$ alone and compare. || A1
 ~rule Number of solutions of a system | the slopes are different
 >> Consistent and independent || Use the names: there is a solution, and the lines are different. || A1
+>> [[plot -4 5 -6 5 | grid | fn -3*x+2 | fd 3*x-2]] || The lines cross once.
 ~rule Names for systems | one solution, two different lines
 ~check Adding the equations gives $6x = 4$, which has exactly one answer.
 = One solution; consistent and independent
@@ -194,6 +202,7 @@ The graph shows an inequality.
 
 (a) [3] Write the inequality.
 ~plan First find the equation of the boundary. Then the shading and the style of the line give the symbol.
+>> [[plot -4 8 -4 7 | grid | half -0.75,3 < | slope 0,3 4,0 | pt 0,3 ne (0, 3) | pt 4,0 ne (4, 0)]]
 >> Slope of the boundary: $\dfrac{0 - 3}{4 - 0} = -\dfrac{3}{4}$ || Use the two intercepts. || M1
 ~rule Slope | $(x_1, y_1) = (0, 3)$, $(x_2, y_2) = (4, 0)$
 >> The boundary is $y = -\dfrac{3}{4}x + 3$ || Use the $y$-intercept, $3$. || A1

@@ -116,6 +116,7 @@ A parabola has the vertex $(-3, 8)$ and passes through $(1, 0)$. What do you wri
 - $y = a(x - 3)^2 + 8$ :: $x - (-3) = x + 3$. ::: Used the wrong sign inside the bracket for a negative $h$.
 - $y = a(x - 1)^2 + 0$ :: $(1, 0)$ is not the vertex. ::: Used the other point as if it were the vertex.
 ~plan The vertex is given, so vertex form leaves only one unknown number.
+>> [[plot -9 4 -6 11 | grid | fn -0.5*(x+3)^2+8 | pt -3,8 n vertex (−3, 8) | pt 1,0 ne (1, 0) | tag -7,1 w stretch a]] || The vertex and one more point fix the parabola. Let $a$ be the stretch of the parabola.
 >> $y = a(x + 3)^2 + 8$ || Put the vertex into vertex form.
 ~rule Vertex form | $h = -3$ and $k = 8$
 >> $0 = a(1 + 3)^2 + 8$ || Substitute the point $(1, 0)$.
@@ -143,6 +144,7 @@ A student solves $-6 = a(4 - 1)^2 + 3$ and writes $-6 = 9a + 3$, so $a = -\dfrac
 - The $3$ should be multiplied by $a$ :: The $3$ is outside the square. ::: Multiplied the added constant by $a$, although it sits outside the bracket.
 - Nothing is wrong :: $9 \times \left(-\tfrac13\right) + 3 = 0$, not $-6$. ::: Did not substitute the student's value back.
 ~plan Check the arithmetic of each move from $-6 = 9a + 3$.
+>> [[plot -4 6 -9 6 | grid | fn -(x-1)^2+3 | pt 1,3 n (1, 3) | pt 4,-6 e (4, −6)]] || The vertex is above the point, so the graph opens down and $a$ is negative.
 >> $9a = -6 - 3 = -9$ || Subtract $3$ from both sides first.
 >> $a = -1$ || Divide both sides by $9$.
 ~skip rule: these are ordinary inverse steps with no named rule
@@ -354,6 +356,7 @@ How do you find the axis of symmetry of $y = 2x^2 - 16x + 3$?
 - $x = \dfrac{16}{2} = 8$ :: Divide by $2a = 4$, not by $a$. ::: Divided by $2$ alone, leaving out the $a$ in the bottom.
 - $x = 3$ :: $3$ is the $y$-intercept. ::: Read the constant term as the axis.
 ~plan The equation is in standard form, so use the formula for the axis and watch the sign of $b$.
+>> [[plot -1 9 -32 10 | fn 2*x^2-16*x+3 | vd 4 | tag 4,5 e x = −b/(2a)]] || The axis goes through the vertex and cuts the graph in half. Write $a$ for the number on $x^2$ and $b$ for the number on $x$.
 >> $x = -\dfrac{b}{2a}$ || Write the general axis.
 ~rule Axis of symmetry | $a = 2$ and $b = -16$
 >> $x = -\dfrac{-16}{2(2)} = \dfrac{16}{4} = 4$ || Substitute, keeping the sign of $b$.
@@ -488,6 +491,7 @@ What is the first step to write $y = 3x^2 - 12x + 5$ in vertex form?
 >> $y = 3(x^2 - 4x + 4 - 4) + 5$ || Halve $-4$, square it, and add and subtract $4$.
 ~rule Completing the square | $b = -4$
 >> $y = 3(x - 2)^2 - 12 + 5 = 3(x - 2)^2 - 7$ || Multiply $-4$ by $3$, then combine.
+>> [[plot -2 6 -9 9 | grid | fn 3*(x-2)^2-7 | pt 2,-7 e (2, −7)]] || The new form shows the vertex.
 ~check The vertex form says the value at $x = 2$ is $-7$, and the original agrees: $12 - 24 + 5$.
 ?? expand(3*(x-2)**2-7)==3*x**2-12*x+5
 @@mcq Common mistake
@@ -890,6 +894,7 @@ A student solves $y = x^2 - 4x + 6$ and $y = 3x - 4$, and gives the answer "$x =
 - The vertex :: The vertex is usually not a solution. ::: Added the turning point, which is not a meeting point in general.
 - Nothing is missing :: Two unknowns need two values for each solution. ::: Did not notice that a system has two unknowns.
 ~plan A solution of a system gives both unknowns.
+>> [[plot -2 8 -3 14 | grid | fn x^2-4*x+6 | fd 3*x-4 | pt 2,2 se (2, ?) | pt 5,11 se (5, ?)]] || A solution of the system is a point, so it needs a $y$-value.
 >> $y = 3(2) - 4 = 2$ || Substitute $x = 2$ into the line to find its height.
 ~rule Solution of a system | each solution is a point
 >> $y = 3(5) - 4 = 11$ || Substitute $x = 5$ into the line in the same way.

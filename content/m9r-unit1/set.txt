@@ -174,6 +174,7 @@ A pyramid has the volume $V = \dfrac{1}{3}Bh$, where $B$ is the area of its base
 A tap fills a $1.5$ liter bottle in $20$ seconds.
 (a) [2] How long does it take to fill a $60$ liter tank?
 ~plan The tap runs steadily, so liters and seconds stay in proportion.
+>> [[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 1.44,-0.18 1.44,0.18 | seg 1.44,1.02 1.44,1.38 | name 1.44,1.9 1.5 | name 1.44,-0.7 20 | seg 11.4,-0.18 11.4,0.18 | seg 11.4,1.02 11.4,1.38 | name 11.4,1.9 60 | name 11.4,-0.7 x | name -1.69,1.2 liters | name -1.69,0 seconds]] || Let $x$ be the time in seconds. The spacing is not to scale.
 >> $\dfrac{1.5 \text{ L}}{20 \text{ s}} = \dfrac{60 \text{ L}}{x \text{ s}}$ || Write a proportion with liters on top on both sides. || M1
 >> $1.5x = 1200$, so $x = 800$ s || Cross multiply, then divide by $1.5$. || A1
 ~rule Cross multiplication | $a = 1.5$, $b = 20$, $c = 60$, $d = x$

@@ -1464,6 +1464,10 @@ window.UNITS.r4={
          "p": "The border is the big rectangle minus the photo, and it widens each side twice."
         },
         {
+         "f": "[[geo auto 260 200 | poly 0,0 12,0 12,10 0,10 | part 2,2 10,2 10,8 2,8 | name 6,5 photo | dim 2,0 0,0 3 | dim 10,0 2,0 2x | dim 12,0 10,0 3 | dim 12,2 12,0 3 | dim 12,8 12,2 x + 5 | dim 12,10 12,8 3 | seg 1,-2.04 1,-2.04 | seg 6,-2.04 6,-2.04 | seg 11,-2.04 11,-2.04 | seg 14.04,1 14.04,1 | seg 14.04,5 14.04,5 | seg 14.04,9 14.04,9]]",
+         "c": "The border adds $3$ cm at both ends of each side."
+        },
+        {
          "w": "$(2x + 6)(x + 11)$ is the area of the photo with its border",
          "r": "Add $3$ cm at both ends of each side.",
          "m": "M1",
@@ -2018,6 +2022,10 @@ window.UNITS.r4={
          "p": "The square of the sum contains the squares wanted plus twice the product."
         },
         {
+         "f": "[[area a b | a b | a² ab ; ab b²]]",
+         "c": "Let $a$ and $b$ be the two numbers. The whole square has side $a + b$."
+        },
+        {
          "w": "$(a + b)^2 = a^2 + 2ab + b^2$",
          "r": "Let $a$ and $b$ be the two numbers.",
          "m": "M1",
@@ -2228,6 +2236,10 @@ window.UNITS.r4={
        "p": "A positive first term inside needs a negative factor outside."
       },
       {
+       "f": "[[area 2x² −5x 3 | −3x | −6x³ 15x² −9x]]",
+       "c": "Divide each box by the side $-3x$ to get the top."
+      },
+      {
        "w": "$-6x^3 \\div (-3x) = 2x^2$",
        "r": "Divide each term by $-3x$."
       },
@@ -2397,6 +2409,10 @@ window.UNITS.r4={
          "y": "A higher power would not fit into the term that has the lowest one."
         },
         {
+         "f": "[[area 2x² −5xy 1 | 8xy | 16x³y −40x²y² 8xy]]",
+         "c": "Divide each box by the side $8xy$."
+        },
+        {
          "w": "$8xy(2x^2 - 5xy + 1)$",
          "r": "Divide each term by $8xy$.",
          "m": "A1"
@@ -2429,6 +2445,10 @@ window.UNITS.r4={
          "w": "The common factor is the bracket $(x - 4)$",
          "r": "Spot it in both terms.",
          "m": "M1"
+        },
+        {
+         "f": "[[area x 7 | x−4 | x(x−4) 7(x−4)]]",
+         "c": "Both boxes have the same height, $x - 4$."
         },
         {
          "w": "$(x - 4)(x + 7)$",
@@ -2872,6 +2892,10 @@ window.UNITS.r4={
          "p": "The constant is negative, so the two numbers have different signs."
         },
         {
+         "f": "[[area x 6 | x −8 | x² 6x ; −8x −48]]",
+         "c": "The middle boxes add to $-2x$."
+        },
+        {
          "w": "$-8 \\times 6 = -48$ and $-8 + 6 = -2$",
          "r": "Give the minus sign to the larger one, since the sum is negative.",
          "m": "M1"
@@ -2915,6 +2939,10 @@ window.UNITS.r4={
           ]
          ],
          "y": "A higher power would not fit into the term that has the lowest one."
+        },
+        {
+         "f": "[[area x 6 | x 2 | x² 6x ; 2x 12]]",
+         "c": "Inside the bracket, the middle boxes add to $8x$."
         },
         {
          "w": "$2 \\times 6 = 12$ and $2 + 6 = 8$",
@@ -3243,6 +3271,10 @@ window.UNITS.r4={
        "p": "Expand the student's answer and see whether two terms or three come out."
       },
       {
+       "f": "[[area x 6 | x 6 | x² 6x ; 6x 36]]",
+       "c": "The square also has two middle boxes."
+      },
+      {
        "w": "$(x + 6)^2 = x^2 + 12x + 36$",
        "r": "Expand to test the answer.",
        "rules": [
@@ -3371,6 +3403,10 @@ window.UNITS.r4={
          "m": "M1"
         },
         {
+         "f": "[[area 7x −4 | 7x 4 | 49x² −28x ; 28x −16]]",
+         "c": "The two middle boxes cancel."
+        },
+        {
          "w": "$(7x + 4)(7x - 4)$",
          "r": "Factor the difference.",
          "m": "A1",
@@ -3401,6 +3437,10 @@ window.UNITS.r4={
          "w": "$(3x)^2$, $\\; 5^2$ and $2(3x)(5) = 30x$",
          "r": "Match all three terms with the pattern.",
          "m": "M1"
+        },
+        {
+         "f": "[[area 3x −5 | 3x −5 | 9x² −15x ; −15x 25]]",
+         "c": "The two middle boxes add to $-30x$."
         },
         {
          "w": "$(3x - 5)^2$",
@@ -3483,6 +3523,10 @@ window.UNITS.r4={
        "sol": [
         {
          "p": "The ends fix the two terms of the square, and either middle sign works."
+        },
+        {
+         "f": "[[area 2x 9 | 2x 9 | 4x² 18x ; 18x 81]]",
+         "c": "The middle boxes add to $36x$. With $-9$ on both sides they add to $-36x$."
         },
         {
          "w": "$(2x \\pm 9)^2$ has the middle term $\\pm 2(2x)(9)$",
@@ -4388,6 +4432,10 @@ window.UNITS.r4={
          "m": "M1"
         },
         {
+         "f": "[[area x² 2 | x 6 | x³ 2x ; 6x² 12]]",
+         "c": "Each pair is one row or column of the rectangle."
+        },
+        {
          "w": "$x^2(x + 6) + 2(x + 6)$",
          "r": "Take the common factor out of each pair.",
          "m": "M1"
@@ -4423,6 +4471,10 @@ window.UNITS.r4={
          "w": "$(5ab + 10a) + (2b + 4)$",
          "r": "Put the terms in pairs.",
          "m": "M1"
+        },
+        {
+         "f": "[[area 5a 2 | b 2 | 5ab 2b ; 10a 4]]",
+         "c": ""
         },
         {
          "w": "$5a(b + 2) + 2(b + 2)$",
@@ -4470,6 +4522,10 @@ window.UNITS.r4={
          "w": "$(2x^3 - 7x^2) + (-6x + 21)$",
          "r": "Put the terms in pairs, keeping the minus sign with $6x$.",
          "m": "M1"
+        },
+        {
+         "f": "[[area x² −3 | 2x −7 | 2x³ −6x ; −7x² 21]]",
+         "c": ""
         },
         {
          "w": "$x^2(2x - 7) - 3(2x - 7)$",
@@ -4577,6 +4633,10 @@ window.UNITS.r4={
          "m": "M1"
         },
         {
+         "f": "[[area y 5 | x −3 | xy 5x ; −3y −15]]",
+         "c": "The terms in one row share a factor."
+        },
+        {
          "w": "$x(y + 5) - 3(y + 5)$",
          "r": "Take out $x$, then $-3$.",
          "m": "M1"
@@ -4644,6 +4704,10 @@ window.UNITS.r4={
        "sol": [
         {
          "p": "Expand the proposed factors and match them with the given expression."
+        },
+        {
+         "f": "[[area x² k | x 2 | x³ kx ; 2x² 2k]]",
+         "c": "Each box is one product."
         },
         {
          "w": "$(x + 2)(x^2 + k) = x^3 + 2x^2 + kx + 2k$",
@@ -5071,6 +5135,10 @@ window.UNITS.r4={
           ]
          ],
          "y": "The product $pq = ac$ is what makes the two groups end with the same bracket."
+        },
+        {
+         "f": "[[area 2x 5 | 3x −4 | 6x² 15x ; −8x −20]]",
+         "c": "The middle boxes add to $7x$."
         },
         {
          "w": "$6x^2 + 15x - 8x - 20 = 3x(2x + 5) - 4(2x + 5)$",
@@ -6128,6 +6196,10 @@ window.UNITS.r4={
        "y": "A higher power would not fit into the term that has the lowest one."
       },
       {
+       "f": "[[area 3x² −4x 1 | 9x² | 27x⁴ −36x³ 9x²]]",
+       "c": "Divide each box by the side $9x^2$."
+      },
+      {
        "w": "$9x^2(3x^2 - 4x + 1)$",
        "r": "Divide each term by $9x^2$.",
        "m": "A1"
@@ -6199,6 +6271,10 @@ window.UNITS.r4={
      "sol": [
       {
        "p": "The constant is negative, so one number is positive and one negative."
+      },
+      {
+       "f": "[[area x 8 | x −4 | x² 8x ; −4x −32]]",
+       "c": "The middle boxes add to $4x$."
       },
       {
        "w": "$8 \\times (-4) = -32$ and $8 + (-4) = 4$",
@@ -6329,6 +6405,10 @@ window.UNITS.r4={
        "m": "M1"
       },
       {
+       "f": "[[area 4x 3 | 4x 3 | 16x² 12x ; 12x 9]]",
+       "c": "Both sides are the same, so this is a square."
+      },
+      {
        "w": "$(4x + 3)^2$",
        "r": "Write it as one square.",
        "m": "A1",
@@ -6436,6 +6516,10 @@ window.UNITS.r4={
        "w": "$(4x^3 + 8x^2) + (-3x - 6)$",
        "r": "Put the terms in pairs.",
        "m": "M1"
+      },
+      {
+       "f": "[[area x 2 | 4x² −3 | 4x³ 8x² ; −3x −6]]",
+       "c": "Each pair is one row."
       },
       {
        "w": "$4x^2(x + 2) - 3(x + 2)$",
@@ -6755,6 +6839,10 @@ window.UNITS.r4={
      "sol": [
       {
        "p": "Expand the square, then watch what the subtraction removes."
+      },
+      {
+       "f": "[[geo auto 210 210 | poly 0,0 6,0 6,6 0,6 | part 0,0 5,0 5,5 0,5 | dash 5,5 5,6 | dash 5,5 6,5 | name 2.5,2.5 n² | name 2.5,5.5 n | name 5.5,2.5 n | name 5.5,5.5 1 | side 5,0 0,0 n | side 6,0 5,0 1]]",
+       "c": "The larger square is $n^2$ with two strips and a corner added."
       },
       {
        "w": "$n^2 + 2n + 1 - n^2$",
@@ -7110,6 +7198,10 @@ window.UNITS.r4={
      "p": "Two of the four products contain $x$ to the first power. Only those matter."
     },
     {
+     "f": "[[area 2x k | x 5 | 2x² kx ; 10x 5k]]",
+     "c": "The middle boxes hold the terms in $x$."
+    },
+    {
      "w": "$x \\cdot k + 5 \\cdot 2x = (k + 10)x$",
      "r": "Collect the two products that give an $x$-term.",
      "rules": [
@@ -7168,6 +7260,10 @@ window.UNITS.r4={
    "sol": [
     {
      "p": "The brackets hold the same two terms, once with plus and once with minus."
+    },
+    {
+     "f": "[[area 7 −2x | 7 2x | 49 −14x ; 14x −4x²]]",
+     "c": "The two middle boxes cancel."
     },
     {
      "w": "$(7 + 2x)(7 - 2x) = 7^2 - (2x)^2$",
@@ -7310,6 +7406,10 @@ window.UNITS.r4={
      "y": "The product $pq = ac$ is what makes the two groups end with the same bracket."
     },
     {
+     "f": "[[area x 3 | 2x 1 | 2x² 6x ; x 3]]",
+     "c": "The middle boxes add to $7x$."
+    },
+    {
      "w": "$2x^2 + 6x + x + 3 = 2x(x + 3) + 1(x + 3)$",
      "r": "Split $7x$ and factor each pair."
     },
@@ -7375,6 +7475,10 @@ window.UNITS.r4={
      "r": "Write the first and last terms as squares."
     },
     {
+     "f": "[[area 2x −5 | 2x −5 | 4x² −10x ; −10x 25]]",
+     "c": "The two sides are the same."
+    },
+    {
      "w": "$2(2x)(5) = 20x$, so the area is $(2x - 5)^2$",
      "r": "Test the middle term, and copy its minus sign.",
      "rules": [
@@ -7437,6 +7541,10 @@ window.UNITS.r4={
     {
      "w": "$-5x - 15 = -5(x + 3)$",
      "r": "Factor the last pair, with the minus sign outside."
+    },
+    {
+     "f": "[[area x² −5 | x 3 | x³ −5x ; 3x² −15]]",
+     "c": ""
     },
     {
      "w": "$(x + 3)(x^2 - 5)$",
@@ -7611,6 +7719,10 @@ window.UNITS.r4={
        "p": "An area is a product of the two sides, and two brackets with two terms each give four products."
       },
       {
+       "f": "[[area 5x −2 | 3x 7 | 15x² −6x ; 35x −14]]",
+       "c": "Each box is one of the four products."
+      },
+      {
        "w": "$(5x - 2)(3x + 7) = 15x^2 + 35x - 6x - 14$",
        "r": "Multiply each term of the first bracket by each term of the second.",
        "m": "M1",
@@ -7664,6 +7776,10 @@ window.UNITS.r4={
        "y": "One layer of unit cubes covers the base, and the height counts the layers."
       },
       {
+       "f": "[[area x² 5x 6 | 2x −1 | 2x³ 10x² 12x ; −x² −5x −6]]",
+       "c": "Each box is one product."
+      },
+      {
        "w": "$= 2x^3 + 10x^2 + 12x - x^2 - 5x - 6$",
        "r": "Multiply out: six products in all.",
        "m": "A1",
@@ -7708,6 +7824,10 @@ window.UNITS.r4={
      "sol": [
       {
        "p": "The last term of a squared bracket is the square of its second term, so start there."
+      },
+      {
+       "f": "[[area 4x p | 4x p | 16x² 4x·p ; 4x·p p²]]",
+       "c": "The corner gives $p$. The two middle boxes give $q$."
       },
       {
        "w": "$p^2 = 9$, so $p = 3$",
@@ -7874,6 +7994,10 @@ window.UNITS.r4={
        "p": "The last number is negative, so the two numbers have opposite signs."
       },
       {
+       "f": "[[area x 6 | x −9 | x² 6x ; −9x −54]]",
+       "c": "The middle boxes add to $-3x$."
+      },
+      {
        "w": "$-9 \\times 6 = -54$ and $-9 + 6 = -3$",
        "r": "Find two numbers with product $-54$ and sum $-3$.",
        "m": "M1",
@@ -7904,6 +8028,10 @@ window.UNITS.r4={
      "sol": [
       {
        "p": "One of the two numbers is known, $-4$. The sum gives the second one, and then the product gives $k$."
+      },
+      {
+       "f": "[[area x q | x −4 | x² x·q ; −4x −4q]]",
+       "c": "Let $q$ be the number in the other factor. The middle boxes add to $x$."
       },
       {
        "w": "$-4 + q = 1$",
@@ -7968,6 +8096,10 @@ window.UNITS.r4={
         ]
        ],
        "y": "A square has four equal sides, and its inside fills with $s$ rows of $s$ unit squares."
+      },
+      {
+       "f": "[[geo auto 280 150 | poly 0,0 15,0 15,9 0,9 | part 15,0 21,0 21,9 15,9 | dim 15,0 0,0 5y | dim 21,0 15,0 6 | dim 21,9 21,0 5y − 6 | seg 7.5,-2.55 7.5,-2.55 | seg 18,-2.55 18,-2.55 | seg 23.55,4.5 23.55,4.5]]",
+       "c": "Cut off the top strip and turn it. The area is now one rectangle."
       },
       {
        "w": "$= (5y + 6)(5y - 6)$",
@@ -8056,6 +8188,10 @@ window.UNITS.r4={
        "y": "Adding in a different order does not change the value, and this order puts the leading term first."
       },
       {
+       "f": "[[area x 4 | 3x −1 | 3x² 12x ; −x −4]]",
+       "c": "Factor the bracket. Its middle boxes add to $11x$."
+      },
+      {
        "w": "$-(3x^2 + 12x - x - 4)$",
        "r": "Split $11x$ with $12$ and $-1$: product $-12$, sum $11$.",
        "m": "M1",
@@ -8116,6 +8252,10 @@ window.UNITS.r4={
        "w": "$(6xy - 9x) + (4y - 6)$",
        "r": "Group the first two terms and the last two.",
        "m": "M1"
+      },
+      {
+       "f": "[[area 2y −3 | 3x 2 | 6xy −9x ; 4y −6]]",
+       "c": "Each pair is one row."
       },
       {
        "w": "$= 3x(2y - 3) + 2(2y - 3)$",
@@ -8217,6 +8357,10 @@ window.UNITS.r4={
        "p": "Four terms suggest grouping. After that, check every bracket again, because one may still factor."
       },
       {
+       "f": "[[area x² −16 | x −2 | x³ −16x ; −2x² 32]]",
+       "c": ""
+      },
+      {
        "w": "$x^2(x - 2) - 16(x - 2)$",
        "r": "Factor each pair. Take out $-16$ so that the brackets match.",
        "m": "M1"
@@ -8274,6 +8418,10 @@ window.UNITS.r4={
      "sol": [
       {
        "p": "The path is on both sides, so each measurement grows by $x$ twice."
+      },
+      {
+       "f": "[[geo auto 290 210 | poly 0,0 14,0 14,10 0,10 | part 2,2 12,2 12,8 2,8 | name 7,5 garden | dim 2,0 0,0 x | dim 12,0 2,0 2x + 6 | dim 14,0 12,0 x | dim 14,2 14,0 x | dim 14,8 14,2 x + 4 | dim 14,10 14,8 x | seg 1,-1.943 1,-1.943 | seg 7,-1.943 7,-1.943 | seg 13,-1.943 13,-1.943 | seg 15.943,1 15.943,1 | seg 15.943,5 15.943,5 | seg 15.943,9 15.943,9]]",
+       "c": "The path adds $x$ at both ends of each side."
       },
       {
        "w": "Length: $(2x + 6) + 2x = 4x + 6$",

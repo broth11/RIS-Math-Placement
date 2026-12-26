@@ -554,6 +554,10 @@ window.UNITS.r6={
        "p": "The vertex is given, so vertex form leaves only one unknown number."
       },
       {
+       "f": "[[plot -9 4 -6 11 | grid | fn -0.5*(x+3)^2+8 | pt -3,8 n vertex (−3, 8) | pt 1,0 ne (1, 0) | tag -7,1 w stretch a]]",
+       "c": "The vertex and one more point fix the parabola. Let $a$ be the stretch of the parabola."
+      },
+      {
        "w": "$y = a(x + 3)^2 + 8$",
        "r": "Put the vertex into vertex form.",
        "rules": [
@@ -681,6 +685,10 @@ window.UNITS.r6={
      "sol": [
       {
        "p": "Check the arithmetic of each move from $-6 = 9a + 3$."
+      },
+      {
+       "f": "[[plot -4 6 -9 6 | grid | fn -(x-1)^2+3 | pt 1,3 n (1, 3) | pt 4,-6 e (4, −6)]]",
+       "c": "The vertex is above the point, so the graph opens down and $a$ is negative."
       },
       {
        "w": "$9a = -6 - 3 = -9$",
@@ -1618,6 +1626,10 @@ window.UNITS.r6={
        "p": "The equation is in standard form, so use the formula for the axis and watch the sign of $b$."
       },
       {
+       "f": "[[plot -1 9 -32 10 | fn 2*x^2-16*x+3 | vd 4 | tag 4,5 e x = −b/(2a)]]",
+       "c": "The axis goes through the vertex and cuts the graph in half. Write $a$ for the number on $x^2$ and $b$ for the number on $x$."
+      },
+      {
        "w": "$x = -\\dfrac{b}{2a}$",
        "r": "Write the general axis.",
        "rules": [
@@ -2247,6 +2259,10 @@ window.UNITS.r6={
       {
        "w": "$y = 3(x - 2)^2 - 12 + 5 = 3(x - 2)^2 - 7$",
        "r": "Multiply $-4$ by $3$, then combine."
+      },
+      {
+       "f": "[[plot -2 6 -9 9 | grid | fn 3*(x-2)^2-7 | pt 2,-7 e (2, −7)]]",
+       "c": "The new form shows the vertex."
       },
       {
        "k": "The vertex form says the value at $x = 2$ is $-7$, and the original agrees: $12 - 24 + 5$."
@@ -4093,6 +4109,10 @@ window.UNITS.r6={
        "p": "A solution of a system gives both unknowns."
       },
       {
+       "f": "[[plot -2 8 -3 14 | grid | fn x^2-4*x+6 | fd 3*x-4 | pt 2,2 se (2, ?) | pt 5,11 se (5, ?)]]",
+       "c": "A solution of the system is a point, so it needs a $y$-value."
+      },
+      {
        "w": "$y = 3(2) - 4 = 2$",
        "r": "Substitute $x = 2$ into the line to find its height.",
        "rules": [
@@ -4557,6 +4577,10 @@ window.UNITS.r6={
      "p": "The vertex gives the fixed numbers, and the other point gives a value to substitute."
     },
     {
+     "f": "[[plot 0 8 -3 13 | grid | fn 3*(x-4)^2-1 | pt 4,-1 s (4, −1) | pt 6,11 w (6, 11) | tag 2.4,6 w stretch a]]",
+     "c": "Let $a$ be the stretch of the parabola. It decides how steep the sides are."
+    },
+    {
      "w": "$y = a(x - 4)^2 - 1$",
      "r": "Put the vertex into vertex form.",
      "rules": [
@@ -4761,6 +4785,10 @@ window.UNITS.r6={
      "p": "Ask which form has a product that is $0$ for particular $x$-values."
     },
     {
+     "f": "[[plot -3 7 -6 6 | grid | noxt | noyt | fn 0.6*(x+1)*(x-5) | pt -1,0 ne (p, 0) | pt 5,0 nw (q, 0)]]",
+     "c": "The zeros are the $x$-intercepts."
+    },
+    {
      "w": "$a(x - p)(x - q) = 0$",
      "r": "Set the output to $0$.",
      "rules": [
@@ -4907,6 +4935,10 @@ window.UNITS.r6={
     {
      "w": "$t = 0$ is the start",
      "r": "Time is the input."
+    },
+    {
+     "f": "[[plot 0 6 0 30 | noxt | noyt | fn -4.9*x^2+18*x+8 ; 0 4.08 | pt 0,8 e (0, h(0)) | xl time t | yl height h]]",
+     "c": "The graph starts at the height $h(0)$."
     },
     {
      "w": "$h(0)$ is the height at that time",
@@ -6142,6 +6174,10 @@ window.UNITS.r6={
      "p": "Follow one point, the vertex. Move it, then write the equation again from its new place."
     },
     {
+     "f": "[[plot -7 6 -1 10 | grid | fd (x-2)^2+1 | fn (x+3)^2+1 | pt 2,1 e (2, 1) | pt -3,1 w (−3, 1)]]",
+     "c": "The dashed graph moves $5$ to the left."
+    },
+    {
      "w": "$(2, 1)$ moves to $(-3, 1)$",
      "r": "Take $5$ from the $x$-coordinate of the vertex.",
      "rules": [
@@ -6208,6 +6244,10 @@ window.UNITS.r6={
    "sol": [
     {
      "p": "The vertex is already in the equation. The other point gives values for $x$ and $y$, so only $a$ is left."
+    },
+    {
+     "f": "[[plot -5 4 -13 11 | grid | fn -2*(x+1)^2+8 | pt -1,8 n (−1, 8) | pt 2,-10 e (2, −10)]]",
+     "c": "The vertex is given. The other point gives $a$."
     },
     {
      "w": "$-10 = a(2 + 1)^2 + 8$",
@@ -6355,6 +6395,10 @@ window.UNITS.r6={
      "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
     },
     {
+     "f": "[[plot -6 2 -14 8 | grid | fn 3*x^2+12*x | vd -2 | pt -2,-12 e (−2, −12)]]",
+     "c": "The dashed line $x = -2$ cuts this graph in half."
+    },
+    {
      "k": "For $3x^2 + 12x - 1$ the inputs $0$ and $-4$ give the same height, $-1$, and $-2$ is halfway."
     }
    ],
@@ -6397,6 +6441,10 @@ window.UNITS.r6={
    "sol": [
     {
      "p": "Recognize the form first. Each form shows one feature directly."
+    },
+    {
+     "f": "[[plot -1 9 -11 8 | grid | fn (x-4)^2-9 | pt 4,-9 e (4, −9)]]",
+     "c": "The vertex is the lowest point."
     },
     {
      "w": "This is vertex form, with vertex $(4, -9)$",
@@ -6600,6 +6648,10 @@ window.UNITS.r6={
      "p": "Look for a height that the parabola never reaches. Setting the rules equal then confirms it."
     },
     {
+     "f": "[[plot -4 4 -1 10 | grid | fn x^2+3 | ha 2 | pt 0,3 e (0, 3)]]",
+     "c": "The dashed line $y = 2$ is below the whole graph."
+    },
+    {
      "w": "$x^2 + 3 = 2$",
      "r": "Set the two expressions for $y$ equal.",
      "rules": [
@@ -6753,6 +6805,10 @@ window.UNITS.r6={
        "p": "A greatest value and the $x$ where it happens are the two coordinates of the vertex. The other point then gives $a$."
       },
       {
+       "f": "[[plot -6 5 -5 9 | grid | fn -0.5*(x+1)^2+7 | pt -1,7 n (−1, 7) | pt 3,-1 e (3, −1) | tag -4.2,2 w stretch a]]",
+       "c": "The greatest value is at the vertex. Let $a$ be the stretch of the parabola."
+      },
+      {
        "w": "$y = a(x + 1)^2 + 7$",
        "r": "Put the vertex $(-1, 7)$ into vertex form.",
        "m": "M1",
@@ -6839,6 +6895,10 @@ window.UNITS.r6={
      "sol": [
       {
        "p": "The vertex is halfway between the $x$-intercepts. The equation $y = -0.5(x - 1)(x - 7)$ then gives its height."
+      },
+      {
+       "f": "[[plot -3 11 -8 7 | grid | fn -0.5*(x-1)*(x-7) | vd 4 | pt 1,0 nw 1 | pt 7,0 ne 7 | pt 4,4.5 ne (4, ?)]]",
+       "c": "The vertex is halfway between the $x$-intercepts."
       },
       {
        "w": "$x = \\dfrac{1 + 7}{2} = 4$",
@@ -6993,6 +7053,10 @@ window.UNITS.r6={
        "w": "$y = -3(x - 2)^2 + 12 - 5 = -3(x - 2)^2 + 7$",
        "r": "Multiply the $-4$ by $-3$ to take it out of the bracket.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -2 6 -8 9 | grid | fn -3*(x-2)^2+7 | pt 2,7 n (2, 7)]]",
+       "c": "The graph opens downward, so the vertex is the highest point."
       },
       {
        "w": "The greatest value is $7$",

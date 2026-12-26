@@ -579,6 +579,10 @@ window.UNITS.r2={
        "y": "The brackets name what goes into the rule."
       },
       {
+       "f": "[[plot 0 6 0 11 | fn x^2/3+5 ; 0 5 | guide 3,0 3,8 | guide 0,8 3,8 | pt 3,8 nw (3, 8)]]",
+       "c": "One function with this value. The input is on the $x$-axis and the output is on the $y$-axis."
+      },
+      {
        "w": "$x = 3$ and $y = 8$, so $(3, 8)$ is on the graph",
        "r": "Translate to a point, since $f(x)$ is another name for $y$."
       },
@@ -637,6 +641,10 @@ window.UNITS.r2={
       {
        "w": "$-2x = 8$, so $x = -4$",
        "r": "Subtract $7$, then divide by $-2$."
+      },
+      {
+       "f": "[[plot -7 4 -3 18 | grid | fn 7-2*x | ha 15 | pt -4,15 e (−4, 15)]]",
+       "c": "The graph of $g$ has height $15$ at $x = -4$."
       },
       {
        "k": "Put the answer back: seven minus twice $-4$ is $7 + 8$, which gives the output $15$."
@@ -754,6 +762,10 @@ window.UNITS.r2={
        "sol": [
         {
          "p": "This time the output, $13$, is given and the input is wanted."
+        },
+        {
+         "f": "[[plot -3 5 -12 20 | fn 6*x-5 | guide 3,0 3,13 | guide 0,13 3,13 | pt 3,13 nw (?, 13)]]",
+         "c": ""
         },
         {
          "w": "$6x - 5 = 13$",
@@ -1165,6 +1177,10 @@ window.UNITS.r2={
      "sol": [
       {
        "p": "The domain is a set of $x$-values, so think about which way $x$ changes on a graph."
+      },
+      {
+       "f": "[[plot -4 6 -2 7 | grid | seg -2,2 4,5 cc | guide -2,0 -2,2 | guide 4,0 4,5 | guide 0,2 -2,2 | guide 0,5 4,5 | seg -2,0 4,0 cc | seg 0,2 0,5 cc | tag 1.6,0 s domain | tag 0,3.6 e range]]",
+       "c": "The domain is the shadow on the $x$-axis. The range is the shadow on the $y$-axis."
       },
       {
        "w": "Domain: $x$-values",
@@ -1755,6 +1771,10 @@ window.UNITS.r2={
      "sol": [
       {
        "p": "A slope is a change up divided by a change across. Attach the units of this graph to each."
+      },
+      {
+       "f": "[[plot 0 5 0 75 | fn 6.5*x+35 | slope 2,48 3,54.5 | dots 2,48 3,54.5 | xl distance d (km) | yl cost C (baht)]]",
+       "c": "For example, a ride with this rate. Each extra kilometer adds $6.5$ baht."
       },
       {
        "w": "Slope $= \\dfrac{\\text{change in } C}{\\text{change in } d}$",
@@ -3268,6 +3288,10 @@ window.UNITS.r2={
        "p": "Think about what every line equation needs besides a point."
       },
       {
+       "f": "[[plot 0 8 0 8 | grid | noxt | noyt | fn x/2+2 | guide 2,3 6,3 | guide 6,3 6,5 | tag 4,3 s run | tag 6,4 e rise | pt 2,3 nw (x₁, y₁) | pt 6,5 nw (x₂, y₂) | tag 7.4,6.4 nw slope m]]",
+       "c": "Let $m$ be the slope. It is the rise over the run."
+      },
+      {
        "w": "Slope $= \\dfrac{y_2 - y_1}{x_2 - x_1}$",
        "r": "Use both points to find the slope.",
        "rules": [
@@ -4268,6 +4292,10 @@ window.UNITS.r2={
          "p": "A parallelogram has both pairs of opposite sides parallel, so compare slopes side by side."
         },
         {
+         "f": "[[plot -5 7 -5 5 | grid | poly -2,1 2,3 4,-1 0,-3 | slope -2,1 2,3 | slope 0,-3 4,-1 | pt -2,1 nw A | pt 2,3 n B | pt 4,-1 e C | pt 0,-3 s D]]",
+         "c": "$AB$ and $DC$ each go up $2$ for $4$ across."
+        },
+        {
          "w": "Slope of $AB = \\dfrac{3 - 1}{2 - (-2)} = \\dfrac{1}{2}$ and slope of $DC = \\dfrac{-1 - (-3)}{4 - 0} = \\dfrac{1}{2}$",
          "r": "Find the slopes of one pair of opposite sides.",
          "m": "M1",
@@ -4565,6 +4593,10 @@ window.UNITS.r2={
      "sol": [
       {
        "p": "$M$ is the mean of $A$ and $B$. Write that sentence for the $x$-coordinates only."
+      },
+      {
+       "f": "[[plot -3 7 0 9 | grid | seg -1,3 5,7 cc | pt -1,3 w A(−1, 3) | pt 2,5 se M(2, 5) | pt 5,7 ne B(x, ?)]]",
+       "c": "$M$ is halfway, so $B$ is as far past $M$ as $A$ is before it."
       },
       {
        "w": "$\\dfrac{-1 + x}{2} = 2$",
@@ -5670,6 +5702,10 @@ window.UNITS.r2={
      "p": "The domain is read along the $x$-axis, from the leftmost point of the graph to the rightmost."
     },
     {
+     "f": "[[plot -8 8 -6 6 | grid | seg -4,3 6,-2 oc | guide -4,3 -4,0 | guide 6,-2 6,0 | seg -4,0 6,0 oc]]",
+     "c": "The domain is the shadow of the graph on the $x$-axis."
+    },
+    {
      "w": "The graph goes from $x = -4$ to $x = 6$",
      "r": "Find the $x$-values at the two ends."
     },
@@ -6047,6 +6083,10 @@ window.UNITS.r2={
        "p": "For a function only the inputs need checking, so ignore that the outputs repeat."
       },
       {
+       "f": "[[map 2 3 4 | 9 | 2>9 3>9 4>9 | Input ; Output]]",
+       "c": "One arrow leaves each input."
+      },
+      {
        "w": "The inputs $2$, $3$ and $4$ are all different",
        "r": "Check the inputs only.",
        "m": "M1"
@@ -6077,6 +6117,10 @@ window.UNITS.r2={
      "sol": [
       {
        "p": "The input is a student. Ask whether one student could be given two different days."
+      },
+      {
+       "f": "[[map Ann Ben | Mon Thu | Ann>Mon Ann>Thu Ben>Thu | Student ; Day]]",
+       "c": "For example, two arrows leave Ann."
       },
       {
        "w": "A student may have clubs on Monday and on Thursday",
@@ -6210,6 +6254,10 @@ window.UNITS.r2={
        "w": "Domain: $(-\\infty, \\infty)$",
        "r": "Note that the graph continues to the left and the right.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -8 8 -6 6 | grid | fn 0.5*x^2-2*x-3 | ha -5 | pt 2,-5 se (2, −5)]]",
+       "c": "No part of the graph is below the dashed line."
       },
       {
        "w": "The lowest point is $(2, -5)$",
@@ -7278,6 +7326,10 @@ window.UNITS.r2={
      "p": "Something breaks the rule for a function here. Look down the $x$-values for the one that causes it."
     },
     {
+     "f": "[[map 1 2 4 | 3 5 8 | 1>5 2>3 2>8 4>5 | Input ; Output]]",
+     "c": "Two arrows leave the input $2$. One of them has to go."
+    },
+    {
      "w": "The input $2$ goes to $3$ and to $8$",
      "r": "Find the input that has two outputs.",
      "rules": [
@@ -7466,6 +7518,10 @@ window.UNITS.r2={
      "p": "A fraction is $0$ when its top is $0$. For slope, the top is the change in $y$."
     },
     {
+     "f": "[[plot -1 10 -5 3 | grid | fn 0*x-2 | pt 3,-2 n (3, −2) | pt 8,-2 n (8, −2) | tag 5.5,-2 s slope m]]",
+     "c": "Let $m$ be the slope. There is no rise between the points."
+    },
+    {
      "w": "$m = \\dfrac{-2 - (-2)}{8 - 3} = \\dfrac{0}{5} = 0$",
      "r": "Find the slope through $(3, -2)$ and $(8, -2)$.",
      "rules": [
@@ -7520,6 +7576,10 @@ window.UNITS.r2={
    "sol": [
     {
      "p": "You do not need to draw the lines. A point is on a line when it makes the equation true, so test both points."
+    },
+    {
+     "f": "[[plot -2 8 -6 3 | grid | fn 2*x/3-4 | pt 6,0 nw (6, 0) | pt 0,-4 e (0, −4)]]",
+     "c": "Both points have to fit the equation."
     },
     {
      "w": "$2(6) - 3(0) = 12$",
@@ -7588,6 +7648,10 @@ window.UNITS.r2={
    "sol": [
     {
      "p": "Parallel is about slope only, so find the slope of $p$ first and ignore the intercepts."
+    },
+    {
+     "f": "[[plot -3 6 -2 9 | grid | fn 2*x+1 | slope 0,1 3,7 | pt 0,1 nw (0, 1) | pt 3,7 nw (3, 7) | tag 1.2,3.6 nw slope m]]",
+     "c": "Let $m$ be the slope of $p$."
     },
     {
      "w": "$m = \\dfrac{7 - 1}{3 - 0} = 2$",
@@ -7804,6 +7868,10 @@ window.UNITS.r2={
        "p": "Decide what the input is, then ask if one input could ever have two different outputs."
       },
       {
+       "f": "[[map A B C | 2 4 | A>4 B>4 C>2 | Car ; Doors]]",
+       "c": "For example, one arrow leaves each car."
+      },
+      {
        "w": "The input is a car, and the output is its number of doors",
        "r": "Name the input and the output.",
        "m": "M1"
@@ -7850,6 +7918,10 @@ window.UNITS.r2={
        "p": "The number $40$ stands where the output is, so it is a depth. The time is what you are looking for."
       },
       {
+       "f": "[[plot 0 16 0 60 | fn 2.5*x+15 ; 0 16 | guide 10,0 10,40 | guide 0,40 10,40 | pt 10,40 nw (?, 40) | xl time t (min) | yl depth D (cm)]]",
+       "c": ""
+      },
+      {
        "w": "$15 + 2.5t = 40$, so $2.5t = 25$",
        "r": "Write the rule equal to $40$. Subtract $15$.",
        "m": "M1",
@@ -7880,6 +7952,10 @@ window.UNITS.r2={
      "sol": [
       {
        "p": "Each value is a depth at one time, so their difference tells how the depth changed between the two times."
+      },
+      {
+       "f": "[[plot 0 16 0 60 | fn 2.5*x+15 ; 0 16 | slope 8,35 12,45 | pt 8,35 nw (8, 35) | pt 12,45 nw (12, 45) | xl time t (min) | yl depth D (cm)]]",
+       "c": "$D(12) - D(8)$ is the height of the triangle."
       },
       {
        "w": "$D(12) - D(8) = 45 - 35 = 10$",
@@ -7928,6 +8004,10 @@ window.UNITS.r2={
        "p": "Look across for the domain and up for the range. The ends give the domain, but the greatest height is not at an end."
       },
       {
+       "f": "[[plot -6 5 -6 6 | grid | fn -0.5*(x+1)^2+4 ; -4 3 | guide -4,-0.5 -4,0 | guide 3,-4 3,0 | open -4,-0.5 | pt 3,-4 e (3, −4) | seg -4,0 3,0 oc]]",
+       "c": "The domain is the shadow on the $x$-axis."
+      },
+      {
        "w": "Domain: $(-4, 3]$",
        "r": "Read across from the open circle at $x = -4$ to the closed point at $x = 3$.",
        "m": "A1",
@@ -7939,6 +8019,10 @@ window.UNITS.r2={
         ]
        ],
        "y": "The domain is read along the horizontal axis and the range along the vertical one."
+      },
+      {
+       "f": "[[plot -6 5 -6 6 | grid | fn -0.5*(x+1)^2+4 ; -4 3 | guide 3,-4 0,-4 | guide -1,4 0,4 | open -4,-0.5 | pt 3,-4 e | pt -1,4 nw | seg 0,-4 0,4 cc]]",
+       "c": "The range is the shadow on the $y$-axis."
       },
       {
        "w": "The lowest height is $-4$ and the highest is $4$",
@@ -7988,6 +8072,10 @@ window.UNITS.r2={
      "sol": [
       {
        "p": "Two points are given, so compare the change in height with the change in distance."
+      },
+      {
+       "f": "[[plot 0 1000 0 280 | fn 0.15*x+110 | slope 200,140 800,230 | pt 200,140 nw | pt 800,230 nw | tag 420,175 nw slope m | xl distance x (m) | yl height y (m)]]",
+       "c": "Let $m$ be the slope. The two scales are different, so the trail looks steeper than it is."
       },
       {
        "w": "$m = \\dfrac{230 - 140}{800 - 200} = \\dfrac{90}{600} = 0.15$",
@@ -8053,6 +8141,10 @@ window.UNITS.r2={
        "y": "The size of the slope is the rise for each step across. The sign only says whether the line goes up or down."
       },
       {
+       "f": "[[plot 0 1000 0 280 | fn 0.15*x+110 | fd 0.12*x+80 | tag 700,215 nw A | tag 700,164 se B | xl distance x (m) | yl height y (m)]]",
+       "c": "Trail A climbs a little faster."
+      },
+      {
        "k": "Over $100$ m across, trail $A$ climbs $15$ m and trail $B$ climbs only $12$ m."
       }
      ],
@@ -8079,6 +8171,10 @@ window.UNITS.r2={
      "sol": [
       {
        "p": "Point-slope form needs one point and the slope. Count the slope from one marked point to the other."
+      },
+      {
+       "f": "[[plot -5 7 -3 7 | grid | fn -0.66667*x+3.33333 | slope -1,4 2,2 | pt -1,4 ne | pt 2,2 ne]]",
+       "c": ""
       },
       {
        "w": "Slope: $\\dfrac{2 - 4}{2 - (-1)} = -\\dfrac{2}{3}$",
@@ -8122,6 +8218,10 @@ window.UNITS.r2={
      "sol": [
       {
        "p": "The line meets the $x$-axis where the height is $0$."
+      },
+      {
+       "f": "[[plot -5 7 -3 7 | grid | fn -0.66667*x+3.33333 | pt -1,4 ne | pt 5,0 ne (?, 0)]]",
+       "c": ""
       },
       {
        "w": "$0 - 4 = -\\dfrac{2}{3}(x + 1)$",
@@ -8256,6 +8356,10 @@ window.UNITS.r2={
        "p": "An $x$-intercept is a point as well, so two points are known."
       },
       {
+       "f": "[[plot -4 9 -3 7 | grid | fn -0.5*x+3 | slope -2,4 6,0 | pt -2,4 ne | pt 6,0 ne | pt 0,3 sw (0, b) | tag 7.5,-0.8 ne slope m]]",
+       "c": "Let $m$ be the slope and $b$ the $y$-intercept."
+      },
+      {
        "w": "$m = \\dfrac{4 - 0}{-2 - 6} = -\\dfrac{1}{2}$",
        "r": "Use the points $(6, 0)$ and $(-2, 4)$.",
        "m": "M1",
@@ -8299,6 +8403,10 @@ window.UNITS.r2={
      "sol": [
       {
        "p": "The height is given and the $x$-value is missing, so put $-5$ in place of $y$ and solve."
+      },
+      {
+       "f": "[[plot -4 20 -8 7 | grid | fn -0.5*x+3 | guide 0,-5 16,-5 | guide 16,0 16,-5 | pt 16,-5 ne (c, −5) | pt 6,0 ne]]",
+       "c": ""
       },
       {
        "w": "$-5 = -\\dfrac{1}{2}c + 3$",
@@ -8373,6 +8481,10 @@ window.UNITS.r2={
        "y": "A quarter turn swaps the rise and the run and changes one sign, so $\\dfrac{p}{q}$ becomes $-\\dfrac{q}{p}$."
       },
       {
+       "f": "[[plot -5 8 -5 7 | grid | fn 0.4*x+1 | fd -2.5*x+4 | tag 5.5,3.3 nw p | tag 2.6,-3 e q]]",
+       "c": "The two lines meet at a right angle."
+      },
+      {
        "k": "The rise and run are swapped, $2$ over $5$ and $5$ over $2$, and one sign is different."
       }
      ],
@@ -8385,6 +8497,10 @@ window.UNITS.r2={
      "sol": [
       {
        "p": "Parallel to $q$ means that the slope is copied. The point then fixes the height."
+      },
+      {
+       "f": "[[plot -3 9 -6 8 | grid | fd -2.5*x+4 | fn -2.5*x+7 | pt 4,-3 ne (4, −3) | pt 0,7 ne (0, b) | tag 1.3,0.6 w q | tag 2.4,1.2 ne slope m]]",
+       "c": "Let $m$ be the slope and $b$ the $y$-intercept. The new line is parallel to the dashed line $q$."
       },
       {
        "w": "Slope of $q$: $-\\dfrac{5}{2}$, so $m = -\\dfrac{5}{2}$",
@@ -8563,6 +8679,10 @@ window.UNITS.r2={
      "sol": [
       {
        "p": "Put $y = 0$ and get the bars alone. The graph shows that there are two answers, one on each side of the vertex."
+      },
+      {
+       "f": "[[plot -7 3 -6 5 | grid | abs -2,-2,3 | pt -3.5,0 nw (?, 0) | pt -0.5,0 ne (?, 0)]]",
+       "c": "There is one $x$-intercept on each side of the vertex."
       },
       {
        "w": "$2|x + 2| = 3$, so $|x + 2| = \\dfrac{3}{2}$",

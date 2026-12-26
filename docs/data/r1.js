@@ -625,6 +625,10 @@ window.UNITS.r1={
        "y": "With the variable gone, no choice of it can change whether the statement is true."
       },
       {
+       "f": "[[plot -3 3 -6 14 | grid | fn 4*x+1 | fd 4*x+9 | tag 1.2,3 e 4x + 1 | tag -0.6,9 w 4x + 9]]",
+       "c": "The graphs of the two sides are parallel, so they are never equal."
+      },
+      {
        "k": "At $x = 0$ the sides are $1$ and $9$, and at $x = 5$ they are $21$ and $29$: always $8$ apart."
       },
       {
@@ -1449,6 +1453,10 @@ window.UNITS.r1={
          "p": "Describe the water twice with the capacity $C$: the amount before, and the amount after."
         },
         {
+         "f": "[[geo auto 330 120 | plain 0,0 12,0 12,1.2 0,1.2 | poly 0,0 8,0 8,1.2 0,1.2 | part 0,0 3,0 3,1.2 0,1.2 | name 1.5,0.6 1/4 | dim 3,1.2 8,1.2 45 L | dim 8,-0.1 0,-0.1 2/3 | dim 12,-1.6 0,-1.6 C | seg 5.5,2.56 5.5,2.56 | seg 4,-1.46 4,-1.46 | seg 6,-2.96 6,-2.96]]",
+         "c": "Let $C$ be the capacity. The $45$ liters are the gap between the two levels."
+        },
+        {
          "w": "$\\tfrac23 C$ liters at the start and $\\tfrac14 C$ liters at the end",
          "r": "Write both amounts in terms of the capacity.",
          "m": "M1"
@@ -1511,6 +1519,10 @@ window.UNITS.r1={
         },
         {
          "h": "Method 1: Subtract"
+        },
+        {
+         "f": "[[geo auto 330 120 | plain 0,0 12,0 12,1.2 0,1.2 | part 0,0 3,0 3,1.2 0,1.2 | name 1.5,0.6 1/4 | name 7.5,0.6 ? | dim 12,-0.1 0,-0.1 108 L | seg 6,-1.336 6,-1.336]]",
+         "c": ""
         },
         {
          "w": "$\\tfrac14(108) = 27$",
@@ -1901,6 +1913,10 @@ window.UNITS.r1={
          "p": "\"The same number\" means $F$ and $C$ have one value, so one letter can stand for both."
         },
         {
+         "f": "[[plot -70 40 -90 100 | fn 1.8*x+32 | fd x | pt -40,-40 se (x, x) | xl °C | yl °F | step 20 20]]",
+         "c": "Let $x$ be the shared reading. The dashed line is where the two readings are equal."
+        },
+        {
          "w": "$x = \\dfrac{9}{5}x + 32$",
          "r": "Write $x$ for the shared reading, in place of both $F$ and $C$.",
          "m": "M1",
@@ -2220,6 +2236,10 @@ window.UNITS.r1={
        "p": "Write the unit beside every number, and see whether the two fractions are built the same way round."
       },
       {
+       "f": "[[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 4.886,-0.18 4.886,0.18 | seg 4.886,1.02 4.886,1.38 | name 4.886,1.9 3 | name 4.886,-0.7 84 | seg 11.4,-0.18 11.4,0.18 | seg 11.4,1.02 11.4,1.38 | name 11.4,1.9 7 | name 11.4,-0.7 x | name -2.03,1.2 notebooks | name -2.03,0 baht]]",
+       "c": "Notebooks are on one line and baht on the other. Matching numbers are above each other."
+      },
+      {
        "w": "$\\dfrac{3 \\text{ notebooks}}{84 \\text{ baht}} = \\dfrac{7 \\text{ notebooks}}{x \\text{ baht}}$",
        "r": "Keep notebooks on top and baht on the bottom on both sides."
       },
@@ -2514,6 +2534,10 @@ window.UNITS.r1={
          "p": "The map gives a ratio. Turn the map distance into a real one first, then use the speed to get a time."
         },
         {
+         "f": "[[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 3.562,-0.18 3.562,0.18 | seg 3.562,1.02 3.562,1.38 | name 3.562,1.9 2 | name 3.562,-0.7 5 | seg 11.4,-0.18 11.4,0.18 | seg 11.4,1.02 11.4,1.38 | name 11.4,1.9 6.4 | name 11.4,-0.7 ? | name -1.86,1.2 map (cm) | name -1.86,0 km]]",
+         "c": ""
+        },
+        {
          "w": "$\\dfrac{2 \\text{ cm}}{5 \\text{ km}} = \\dfrac{6.4 \\text{ cm}}{x \\text{ km}}$",
          "r": "Set up a proportion with the units in the same order.",
          "m": "M1"
@@ -2605,6 +2629,10 @@ window.UNITS.r1={
        "p": "Think about how far apart neighboring odd numbers are, then add the three of them."
       },
       {
+       "f": "[[geo auto 320 170 | poly 0,0 5,0 5,1.2 0,1.2 | name 2.5,0.6 n | name -0.83,0.6 1st | poly 0,-1.75 5,-1.75 5,-0.55 0,-0.55 | name 2.5,-1.15 n | part 5,-1.75 6.2,-1.75 6.2,-0.55 5,-0.55 | name 5.6,-1.15 2 | name -0.83,-1.15 2nd | poly 0,-3.5 5,-3.5 5,-2.3 0,-2.3 | name 2.5,-2.9 n | part 5,-3.5 7.4,-3.5 7.4,-2.3 5,-2.3 | name 6.2,-2.9 4 | name -0.83,-2.9 3rd]]",
+       "c": "Odd numbers go up in twos."
+      },
+      {
        "w": "$n$, $n + 2$ and $n + 4$",
        "r": "Write each next odd number as $2$ more.",
        "rules": [
@@ -2663,6 +2691,10 @@ window.UNITS.r1={
      "sol": [
       {
        "p": "Write each person's number using $x$ first. \"Together\" then tells you how to join them."
+      },
+      {
+       "f": "[[geo auto 320 130 | poly 0,0 7,0 7,1.2 0,1.2 | name 3.5,0.6 x | name -0.83,0.6 Ann | poly 0,-1.75 4.4,-1.75 4.4,-0.55 0,-0.55 | name 2.2,-1.15 x − 12 | name -0.83,-1.15 Ben | dim 7,-1.75 4.4,-1.75 12 | seg 5.7,-3.045 5.7,-3.045]]",
+       "c": "Ben's bar is $12$ shorter."
       },
       {
        "w": "Ann: $x$. Ben: $x - 12$",
@@ -2978,6 +3010,10 @@ window.UNITS.r1={
        "sol": [
         {
          "p": "The new amounts differ by $300$ with Nina ahead, so Nina's equals Ploy's plus $300$."
+        },
+        {
+         "f": "[[geo auto 320 130 | poly 0,0 5,0 5,1.2 0,1.2 | name 2.5,0.6 p + 500 | part 5,0 7.6,0 7.6,1.2 5,1.2 | name 6.3,0.6 300 | name -0.99,0.6 Nina | poly 0,-1.75 5,-1.75 5,-0.55 0,-0.55 | name 2.5,-1.15 p + 500 | name -0.99,-1.15 Ploy]]",
+         "c": "Now Nina has $300$ baht more than Ploy."
         },
         {
          "w": "$2p - 600 = (p + 500) + 300$",
@@ -3645,6 +3681,10 @@ window.UNITS.r1={
      "sol": [
       {
        "p": "Try each kind of move on a statement you know is true, and see which one breaks it."
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −6 | seg 1,-0.15 1,0.15 | name 1,-0.65 −5 | seg 2,-0.15 2,0.15 | name 2,-0.65 −4 | seg 3,-0.15 3,0.15 | name 3,-0.65 −3 | seg 4,-0.15 4,0.15 | name 4,-0.65 −2 | seg 5,-0.15 5,0.15 | name 5,-0.65 −1 | seg 6,-0.15 6,0.15 | name 6,-0.65 0 | seg 7,-0.15 7,0.15 | name 7,-0.65 1 | seg 8,-0.15 8,0.15 | name 8,-0.65 2 | seg 9,-0.15 9,0.15 | name 9,-0.65 3 | seg 10,-0.15 10,0.15 | name 10,-0.65 4 | seg 11,-0.15 11,0.15 | name 11,-0.65 5 | seg 12,-0.15 12,0.15 | name 12,-0.65 6 | dot 8,0 | name 8,0.7 2 | dot 11,0 | name 11,0.7 5 | dot 4,0 | name 4,0.7 −2 | dot 1,0 | name 1,0.7 −5]]",
+       "c": "$5$ is to the right of $2$, but $-5$ is to the left of $-2$. Changing the signs swaps the order."
       },
       {
        "w": "$2 < 5$ is true",
@@ -4370,6 +4410,10 @@ window.UNITS.r1={
        "y": "A positive factor stretches the number line without turning it, so the order stays."
       },
       {
+       "f": "[[nl -6 6 1 | (-4,4)]]",
+       "c": ""
+      },
+      {
        "k": "At $x = 4$ the middle is exactly $9$, and at $x = -4$ it is exactly $-7$: the two ends."
       }
      ],
@@ -4873,6 +4917,10 @@ window.UNITS.r1={
       {
        "w": "$|x + 1| = 6$",
        "r": "Divide both sides by $3$."
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −9 | seg 0.75,-0.15 0.75,0.15 | name 0.75,-0.65 −8 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 −7 | seg 2.25,-0.15 2.25,0.15 | name 2.25,-0.65 −6 | seg 3,-0.15 3,0.15 | name 3,-0.65 −5 | seg 3.75,-0.15 3.75,0.15 | name 3.75,-0.65 −4 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 −3 | seg 5.25,-0.15 5.25,0.15 | name 5.25,-0.65 −2 | seg 6,-0.15 6,0.15 | name 6,-0.65 −1 | seg 6.75,-0.15 6.75,0.15 | name 6.75,-0.65 0 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 1 | seg 8.25,-0.15 8.25,0.15 | name 8.25,-0.65 2 | seg 9,-0.15 9,0.15 | name 9,-0.65 3 | seg 9.75,-0.15 9.75,0.15 | name 9.75,-0.65 4 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 5 | seg 11.25,-0.15 11.25,0.15 | name 11.25,-0.65 6 | seg 12,-0.15 12,0.15 | name 12,-0.65 7 | arr 6,0.75 10.5,0.75 | name 8.25,1.25 6 | dot 6,0 | dot 10.5,0 | dot 1.5,0 | arr 6,0.75 1.5,0.75 | name 3.75,1.25 6]]",
+       "c": "$x$ is $6$ away from $-1$, on either side."
       },
       {
        "w": "$x + 1 = 6$ or $x + 1 = -6$",
@@ -6654,6 +6702,10 @@ window.UNITS.r1={
        "p": "The tap runs steadily, so liters and seconds stay in proportion."
       },
       {
+       "f": "[[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 1.44,-0.18 1.44,0.18 | seg 1.44,1.02 1.44,1.38 | name 1.44,1.9 1.5 | name 1.44,-0.7 20 | seg 11.4,-0.18 11.4,0.18 | seg 11.4,1.02 11.4,1.38 | name 11.4,1.9 60 | name 11.4,-0.7 x | name -1.69,1.2 liters | name -1.69,0 seconds]]",
+       "c": "Let $x$ be the time in seconds. The spacing is not to scale."
+      },
+      {
        "w": "$\\dfrac{1.5 \\text{ L}}{20 \\text{ s}} = \\dfrac{60 \\text{ L}}{x \\text{ s}}$",
        "r": "Write a proportion with liters on top on both sides.",
        "m": "M1"
@@ -7888,6 +7940,10 @@ window.UNITS.r1={
      "p": "The two solutions are the same distance from $c$ on the number line, one on each side."
     },
     {
+     "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −3 | seg 1,-0.15 1,0.15 | name 1,-0.65 −2 | seg 2,-0.15 2,0.15 | name 2,-0.65 −1 | seg 3,-0.15 3,0.15 | name 3,-0.65 0 | seg 4,-0.15 4,0.15 | name 4,-0.65 1 | seg 5,-0.15 5,0.15 | name 5,-0.65 2 | seg 6,-0.15 6,0.15 | name 6,-0.65 3 | seg 7,-0.15 7,0.15 | name 7,-0.65 4 | seg 8,-0.15 8,0.15 | name 8,-0.65 5 | seg 9,-0.15 9,0.15 | name 9,-0.65 6 | seg 10,-0.15 10,0.15 | name 10,-0.65 7 | seg 11,-0.15 11,0.15 | name 11,-0.65 8 | seg 12,-0.15 12,0.15 | name 12,-0.65 9 | arr 6,0.75 10,0.75 | name 8,1.25 4 | dot 6,0 | name 6,-1.4 c | dot 10,0 | dot 2,0 | arr 6,0.75 2,0.75 | name 4,1.25 4]]",
+     "c": "$c$ is the same distance from both solutions."
+    },
+    {
      "w": "$c = \\dfrac{-1 + 7}{2} = 3$",
      "r": "Find the number halfway between the solutions.",
      "rules": [
@@ -7942,6 +7998,10 @@ window.UNITS.r1={
    "sol": [
     {
      "p": "Read $|x|$ as the distance from $0$. Then decide if the ends belong."
+    },
+    {
+     "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −6 | seg 1,-0.15 1,0.15 | name 1,-0.65 −5 | seg 2,-0.15 2,0.15 | name 2,-0.65 −4 | seg 3,-0.15 3,0.15 | name 3,-0.65 −3 | seg 4,-0.15 4,0.15 | name 4,-0.65 −2 | seg 5,-0.15 5,0.15 | name 5,-0.65 −1 | seg 6,-0.15 6,0.15 | name 6,-0.65 0 | seg 7,-0.15 7,0.15 | name 7,-0.65 1 | seg 8,-0.15 8,0.15 | name 8,-0.65 2 | seg 9,-0.15 9,0.15 | name 9,-0.65 3 | seg 10,-0.15 10,0.15 | name 10,-0.65 4 | seg 11,-0.15 11,0.15 | name 11,-0.65 5 | seg 12,-0.15 12,0.15 | name 12,-0.65 6 | arr 6,0.75 9,0.75 | name 7.5,1.25 3 | dot 6,0 | dot 9,0 | dot 3,0 | arr 6,0.75 3,0.75 | name 4.5,1.25 3]]",
+     "c": "The numbers closer than $3$ to zero are between the two ends."
     },
     {
      "w": "$-3 < x < 3$",
@@ -8262,6 +8322,10 @@ window.UNITS.r1={
        "p": "The cost is known and the number of shirts is not, so use the version with $n$ alone."
       },
       {
+       "f": "[[plot 0 70 0 7000 | fn 90*x+250 | guide 55,0 55,5200 | guide 0,5200 55,5200 | pt 55,5200 nw (?, 5200) | xl shirts n | yl cost C (baht)]]",
+       "c": ""
+      },
+      {
        "w": "$n = \\dfrac{5200 - 250}{90} = \\dfrac{4950}{90}$",
        "r": "Put in $C = 5200$.",
        "m": "M1"
@@ -8299,6 +8363,10 @@ window.UNITS.r1={
      "sol": [
       {
        "p": "The speed is steady, so distance and time grow in the same ratio."
+      },
+      {
+       "f": "[[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 2.533,-0.18 2.533,0.18 | seg 2.533,1.02 2.533,1.38 | name 2.533,1.9 20 | name 2.533,-0.7 150 | seg 11.4,-0.18 11.4,0.18 | seg 11.4,1.02 11.4,1.38 | name 11.4,1.9 90 | name 11.4,-0.7 x | name -1.69,1.2 seconds | name -1.69,0 meters]]",
+       "c": "Let $x$ be the distance in meters."
       },
       {
        "w": "$\\dfrac{150 \\text{ m}}{20 \\text{ s}} = \\dfrac{x \\text{ m}}{90 \\text{ s}}$",
@@ -8751,6 +8819,10 @@ window.UNITS.r1={
        "w": "$5|x - 4| = 15$, so $|x - 4| = 3$",
        "r": "Add $3$ to both sides, then divide by $5$.",
        "m": "M1"
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −1 | seg 1.2,-0.15 1.2,0.15 | name 1.2,-0.65 0 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 1 | seg 3.6,-0.15 3.6,0.15 | name 3.6,-0.65 2 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 3 | seg 6,-0.15 6,0.15 | name 6,-0.65 4 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 5 | seg 8.4,-0.15 8.4,0.15 | name 8.4,-0.65 6 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 7 | seg 10.8,-0.15 10.8,0.15 | name 10.8,-0.65 8 | seg 12,-0.15 12,0.15 | name 12,-0.65 9 | arr 6,0.75 9.6,0.75 | name 7.8,1.25 3 | dot 6,0 | dot 9.6,0 | dot 2.4,0 | arr 6,0.75 2.4,0.75 | name 4.2,1.25 3]]",
+       "c": "$x$ is $3$ away from $4$. The solution $1$ is on the left, so the other is on the right."
       },
       {
        "w": "$x - 4 = 3$, so $x = 7$",

@@ -76,6 +76,7 @@ The solutions of $|x - c| = 4$ are $x = -1$ and $x = 7$. What is $c$?
 - $8$ :: That is how far apart the solutions are. ::: Found $7 - (-1)$, which is twice the distance from the center.
 - $-3$ :: Look at the sign inside the bars. ::: Changed the sign as well, but $|x - c|$ already has the minus sign in it.
 ~plan The two solutions are the same distance from $c$ on the number line, one on each side.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −3 | seg 1,-0.15 1,0.15 | name 1,-0.65 −2 | seg 2,-0.15 2,0.15 | name 2,-0.65 −1 | seg 3,-0.15 3,0.15 | name 3,-0.65 0 | seg 4,-0.15 4,0.15 | name 4,-0.65 1 | seg 5,-0.15 5,0.15 | name 5,-0.65 2 | seg 6,-0.15 6,0.15 | name 6,-0.65 3 | seg 7,-0.15 7,0.15 | name 7,-0.65 4 | seg 8,-0.15 8,0.15 | name 8,-0.65 5 | seg 9,-0.15 9,0.15 | name 9,-0.65 6 | seg 10,-0.15 10,0.15 | name 10,-0.65 7 | seg 11,-0.15 11,0.15 | name 11,-0.65 8 | seg 12,-0.15 12,0.15 | name 12,-0.65 9 | arr 6,0.75 10,0.75 | name 8,1.25 4 | dot 6,0 | name 6,-1.4 c | dot 10,0 | dot 2,0 | arr 6,0.75 2,0.75 | name 4,1.25 4]] || $c$ is the same distance from both solutions.
 >> $c = \dfrac{-1 + 7}{2} = 3$ || Find the number halfway between the solutions.
 ~rule Midpoint on a number line | $p = -1$, $q = 7$
 ~check Both solutions are $4$ units from $3$: $-1$ on the left and $7$ on the right.
@@ -87,6 +88,7 @@ Which graph shows the solution of $|x| < 3$?
 - [[nl -6 6 | (-oo,3)]] :: Test $x = -5$ in the inequality. ::: This is $x < 3$. It forgets that numbers far to the left are also far from $0$.
 - [[nl -6 6 | [-3,3]]] :: Test $x = 3$ in the inequality. ::: The closed circles let in $-3$ and $3$, but $|3| < 3$ is false.
 ~plan Read $|x|$ as the distance from $0$. Then decide if the ends belong.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −6 | seg 1,-0.15 1,0.15 | name 1,-0.65 −5 | seg 2,-0.15 2,0.15 | name 2,-0.65 −4 | seg 3,-0.15 3,0.15 | name 3,-0.65 −3 | seg 4,-0.15 4,0.15 | name 4,-0.65 −2 | seg 5,-0.15 5,0.15 | name 5,-0.65 −1 | seg 6,-0.15 6,0.15 | name 6,-0.65 0 | seg 7,-0.15 7,0.15 | name 7,-0.65 1 | seg 8,-0.15 8,0.15 | name 8,-0.65 2 | seg 9,-0.15 9,0.15 | name 9,-0.65 3 | seg 10,-0.15 10,0.15 | name 10,-0.65 4 | seg 11,-0.15 11,0.15 | name 11,-0.65 5 | seg 12,-0.15 12,0.15 | name 12,-0.65 6 | arr 6,0.75 9,0.75 | name 7.5,1.25 3 | dot 6,0 | dot 9,0 | dot 3,0 | arr 6,0.75 3,0.75 | name 4.5,1.25 3]] || The numbers closer than $3$ to zero are between the two ends.
 >> $-3 < x < 3$ || Write the numbers less than $3$ units from $0$ as one AND statement.
 ~rule Absolute value inside a bound | $A = x$, $k = 3$
 >> Open circles at $-3$ and $3$ || Leave the ends out, because the symbol is $<$.
@@ -155,6 +157,7 @@ A shop prints team shirts. The cost of an order is $C = 250 + 90n$ baht, where $
 ?? R(340-250,90)==1
 (b) [2] An order costs $5200$ baht. How many shirts are in it?
 ~plan The cost is known and the number of shirts is not, so use the version with $n$ alone.
+>> [[plot 0 70 0 7000 | fn 90*x+250 | guide 55,0 55,5200 | guide 0,5200 55,5200 | pt 55,5200 nw (?, 5200) | xl shirts n | yl cost C (baht)]]
 >> $n = \dfrac{5200 - 250}{90} = \dfrac{4950}{90}$ || Put in $C = 5200$. || M1
 >> $n = 55$ || Divide $4950$ by $90$. || A1
 ~skip rule: this only puts a value into the formula from the question
@@ -166,6 +169,7 @@ A shop prints team shirts. The cost of an order is $C = 250 + 90n$ baht, where $
 A cyclist rides $150$ m in $20$ seconds at a steady speed.
 (a) [2] How far does the cyclist ride in $90$ seconds?
 ~plan The speed is steady, so distance and time grow in the same ratio.
+>> [[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 2.533,-0.18 2.533,0.18 | seg 2.533,1.02 2.533,1.38 | name 2.533,1.9 20 | name 2.533,-0.7 150 | seg 11.4,-0.18 11.4,0.18 | seg 11.4,1.02 11.4,1.38 | name 11.4,1.9 90 | name 11.4,-0.7 x | name -1.69,1.2 seconds | name -1.69,0 meters]] || Let $x$ be the distance in meters.
 >> $\dfrac{150 \text{ m}}{20 \text{ s}} = \dfrac{x \text{ m}}{90 \text{ s}}$ || Let $x$ be the distance. Write a proportion with meters on top on both sides. || M1
 >> $20x = 13\,500$, so $x = 675$ m || Cross multiply, then divide by $20$. || A1
 ~rule Cross multiplication | $a = 150$, $b = 20$, $c = x$, $d = 90$
@@ -267,6 +271,7 @@ One solution of $k|x - 4| - 3 = 12$ is $x = 1$.
 (b) [2] Find the other solution.
 ~plan Isolate the bars. They say how far $x$ is from $4$, and $1$ is only one of the two places at that distance.
 >> $5|x - 4| = 15$, so $|x - 4| = 3$ || Add $3$ to both sides, then divide by $5$. || M1
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −1 | seg 1.2,-0.15 1.2,0.15 | name 1.2,-0.65 0 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 1 | seg 3.6,-0.15 3.6,0.15 | name 3.6,-0.65 2 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 3 | seg 6,-0.15 6,0.15 | name 6,-0.65 4 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 5 | seg 8.4,-0.15 8.4,0.15 | name 8.4,-0.65 6 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 7 | seg 10.8,-0.15 10.8,0.15 | name 10.8,-0.65 8 | seg 12,-0.15 12,0.15 | name 12,-0.65 9 | arr 6,0.75 9.6,0.75 | name 7.8,1.25 3 | dot 6,0 | dot 9.6,0 | dot 2.4,0 | arr 6,0.75 2.4,0.75 | name 4.2,1.25 3]] || $x$ is $3$ away from $4$. The solution $1$ is on the left, so the other is on the right.
 >> $x - 4 = 3$, so $x = 7$ || Take the positive case. The negative case, $x - 4 = -3$, gives the known solution $1$. || A1
 ~rule Absolute value equation | $A = x - 4$, $k = 3$
 ~check $1$ and $7$ are both $3$ units from $4$.

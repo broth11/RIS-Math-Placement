@@ -5,6 +5,7 @@ The relation $\{(1, 5), (2, 3), (2, 8), (4, 5)\}$ is not a function. Which point
 - $(4, 5)$ :: The input $2$ still has two outputs. ::: Looked at the output $5$, which appears twice. Only a repeated input breaks the rule.
 - It cannot be made a function :: Look for the input that repeats. ::: One input causes the problem, so removing one of its two points is enough.
 ~plan Something breaks the rule for a function here. Look down the $x$-values for the one that causes it.
+>> [[map 1 2 4 | 3 5 8 | 1>5 2>3 2>8 4>5 | Input ; Output]] || Two arrows leave the input $2$. One of them has to go.
 >> The input $2$ goes to $3$ and to $8$ || Find the input that has two outputs.
 ~rule Function | the input $2$ has two outputs
 >> $\{(1, 5), (2, 3), (4, 5)\}$ || Remove one of the two points with $x = 2$.
@@ -42,6 +43,7 @@ Which pair of points lies on a line with slope $0$?
 - $(3, -3)$ and $(8, -8)$ :: Work out the rise. ::: The rise is $-5$ and the run is $5$, so the slope is $-1$.
 - $(0, 0)$ and $(5, 5)$ :: Passing through the origin does not make a slope zero. ::: This line rises $5$ for $5$ across, so its slope is $1$.
 ~plan A fraction is $0$ when its top is $0$. For slope, the top is the change in $y$.
+>> [[plot -1 10 -5 3 | grid | fn 0*x-2 | pt 3,-2 n (3, −2) | pt 8,-2 n (8, −2) | tag 5.5,-2 s slope m]] || Let $m$ be the slope. There is no rise between the points.
 >> $m = \dfrac{-2 - (-2)}{8 - 3} = \dfrac{0}{5} = 0$ || Find the slope through $(3, -2)$ and $(8, -2)$.
 ~rule Slope | the rise is $0$ and the run is $5$
 ~check Both points are at height $-2$, so the line through them is horizontal.
@@ -53,6 +55,7 @@ Which line has the intercepts $(6, 0)$ and $(0, -4)$?
 - $3x - 2y = 12$ :: Test $(6, 0)$. ::: The coefficients are swapped, so the intercepts are $(4, 0)$ and $(0, -6)$.
 - $6x - 4y = 0$ :: Test $(6, 0)$. ::: Used the intercepts as coefficients. This line goes through the origin.
 ~plan You do not need to draw the lines. A point is on a line when it makes the equation true, so test both points.
+>> [[plot -2 8 -6 3 | grid | fn 2*x/3-4 | pt 6,0 nw (6, 0) | pt 0,-4 e (0, −4)]] || Both points have to fit the equation.
 >> $2(6) - 3(0) = 12$ || Test $(6, 0)$ in $2x - 3y = 12$.
 ~rule Point on a line | $x = 6$, $y = 0$
 >> $2(0) - 3(-4) = 12$ || Test $(0, -4)$ in the same equation.
@@ -66,6 +69,7 @@ Line $p$ passes through $(0, 1)$ and $(3, 7)$. Which line is parallel to $p$?
 - $y = \dfrac{1}{2}x - 5$ :: Slope is rise over run. ::: Divided the run by the rise when finding the slope of $p$.
 - $y = 6x + 1$ :: The rise of $6$ happens over $3$ steps. ::: Used the rise, $6$, as the slope and forgot to divide by the run.
 ~plan Parallel is about slope only, so find the slope of $p$ first and ignore the intercepts.
+>> [[plot -3 6 -2 9 | grid | fn 2*x+1 | slope 0,1 3,7 | pt 0,1 nw (0, 1) | pt 3,7 nw (3, 7) | tag 1.2,3.6 nw slope m]] || Let $m$ be the slope of $p$.
 >> $m = \dfrac{7 - 1}{3 - 0} = 2$ || Find the slope of $p$.
 ~rule Slope | $(x_1, y_1) = (0, 1)$ and $(x_2, y_2) = (3, 7)$
 >> $y = 2x - 5$ also has slope $2$ || Look for the same slope.
@@ -116,6 +120,7 @@ Which equation has this graph?
 ?? True
 (b) [2] A relation pairs each car in a parking lot with its number of doors. Is it always a function? Explain.
 ~plan Decide what the input is, then ask if one input could ever have two different outputs.
+>> [[map A B C | 2 4 | A>4 B>4 C>2 | Car ; Doors]] || For example, one arrow leaves each car.
 >> The input is a car, and the output is its number of doors || Name the input and the output. || M1
 >> Each car has exactly one number of doors, so it is a function. || Give the reason and the conclusion. || R1
 ~rule Function | one car, one number of doors
@@ -126,6 +131,7 @@ Which equation has this graph?
 The depth of the water in a fish tank, in centimeters, after $t$ minutes is $D(t) = 15 + 2.5t$.
 (a) [2] Solve $D(t) = 40$ and explain what the answer means.
 ~plan The number $40$ stands where the output is, so it is a depth. The time is what you are looking for.
+>> [[plot 0 16 0 60 | fn 2.5*x+15 ; 0 16 | guide 10,0 10,40 | guide 0,40 10,40 | pt 10,40 nw (?, 40) | xl time t (min) | yl depth D (cm)]]
 >> $15 + 2.5t = 40$, so $2.5t = 25$ || Write the rule equal to $40$. Subtract $15$. || M1
 ~rule Function notation | the output is $40$ and the input is wanted
 >> $t = 10$. The water is $40$ cm deep after $10$ minutes. || Divide by $2.5$ and use the units. || A1
@@ -134,6 +140,7 @@ The depth of the water in a fish tank, in centimeters, after $t$ minutes is $D(t
 ?? near(15+2.5*10,40)
 (b) [2] Find $D(12) - D(8)$ and explain what it means.
 ~plan Each value is a depth at one time, so their difference tells how the depth changed between the two times.
+>> [[plot 0 16 0 60 | fn 2.5*x+15 ; 0 16 | slope 8,35 12,45 | pt 8,35 nw (8, 35) | pt 12,45 nw (12, 45) | xl time t (min) | yl depth D (cm)]] || $D(12) - D(8)$ is the height of the triangle.
 >> $D(12) - D(8) = 45 - 35 = 10$ || Put in $t = 12$ and $t = 8$, then subtract. || A1
 ~rule Function notation | $D(12) = 15 + 30$ and $D(8) = 15 + 20$
 >> The water rises $10$ cm from minute $8$ to minute $12$. || Say what the difference measures. || R1
@@ -146,8 +153,10 @@ The depth of the water in a fish tank, in centimeters, after $t$ minutes is $D(t
 [[plot -6 5 -6 6 | grid | fn -0.5*(x+1)^2+4 ; -4 3 | open -4,-0.5 | pt 3,-4 e (3, −4) | tag -1,4 n (−1, 4) | tag -4,-0.5 w (−4, −0.5)]]
 
 ~plan Look across for the domain and up for the range. The ends give the domain, but the greatest height is not at an end.
+>> [[plot -6 5 -6 6 | grid | fn -0.5*(x+1)^2+4 ; -4 3 | guide -4,-0.5 -4,0 | guide 3,-4 3,0 | open -4,-0.5 | pt 3,-4 e (3, −4) | seg -4,0 3,0 oc]] || The domain is the shadow on the $x$-axis.
 >> Domain: $(-4, 3]$ || Read across from the open circle at $x = -4$ to the closed point at $x = 3$. || A1
 ~rule Domain and range | the inputs run from $-4$ to $3$
+>> [[plot -6 5 -6 6 | grid | fn -0.5*(x+1)^2+4 ; -4 3 | guide 3,-4 0,-4 | guide -1,4 0,4 | open -4,-0.5 | pt 3,-4 e | pt -1,4 nw | seg 0,-4 0,4 cc]] || The range is the shadow on the $y$-axis.
 >> The lowest height is $-4$ and the highest is $4$ || Look for the lowest and highest points of the whole graph. || M1
 >> Range: $[-4, 4]$ || Include both heights, because the graph reaches each of them. || A1
 ~rule Interval notation | both $-4$ and $4$ are reached
@@ -159,6 +168,7 @@ The depth of the water in a fish tank, in centimeters, after $t$ minutes is $D(t
 The height of a trail, $y$ meters, depends on the distance walked across the map, $x$ meters. Trail $A$ is a line through $(200, 140)$ and $(800, 230)$. Trail $B$ is the line $3x - 25y = -2000$.
 (a) [2] Find the slope of trail $A$ and say what it means.
 ~plan Two points are given, so compare the change in height with the change in distance.
+>> [[plot 0 1000 0 280 | fn 0.15*x+110 | slope 200,140 800,230 | pt 200,140 nw | pt 800,230 nw | tag 420,175 nw slope m | xl distance x (m) | yl height y (m)]] || Let $m$ be the slope. The two scales are different, so the trail looks steeper than it is.
 >> $m = \dfrac{230 - 140}{800 - 200} = \dfrac{90}{600} = 0.15$ || Substitute the two points. || A1
 ~rule Slope | $(x_1, y_1) = (200, 140)$, $(x_2, y_2) = (800, 230)$
 >> The trail climbs $0.15$ m for each meter across. || Use the units: meters up for each meter across. || R1
@@ -171,6 +181,7 @@ The height of a trail, $y$ meters, depends on the distance walked across the map
 >> $y = \dfrac{3}{25}x + 80$, so the slope of $B$ is $0.12$ || Divide every term by $-25$. || A1
 ~rule Slope-intercept form | $m = \tfrac{3}{25} = 0.12$ and $b = 80$
 >> $0.15 > 0.12$, so trail $A$ is steeper || Compare the sizes of the slopes. || R1
+>> [[plot 0 1000 0 280 | fn 0.15*x+110 | fd 0.12*x+80 | tag 700,215 nw A | tag 700,164 se B | xl distance x (m) | yl height y (m)]] || Trail A climbs a little faster.
 ~rule Steepness of a line | $0.15$ and $0.12$
 ~check Over $100$ m across, trail $A$ climbs $15$ m and trail $B$ climbs only $12$ m.
 = Trail $A$
@@ -182,6 +193,7 @@ The graph shows a line with two marked points.
 
 (a) [2] Write the equation of the line in point-slope form.
 ~plan Point-slope form needs one point and the slope. Count the slope from one marked point to the other.
+>> [[plot -5 7 -3 7 | grid | fn -0.66667*x+3.33333 | slope -1,4 2,2 | pt -1,4 ne | pt 2,2 ne]]
 >> Slope: $\dfrac{2 - 4}{2 - (-1)} = -\dfrac{2}{3}$ || Go down $2$ and right $3$ from $(-1, 4)$ to $(2, 2)$. || M1
 ~rule Slope | $(x_1, y_1) = (-1, 4)$, $(x_2, y_2) = (2, 2)$
 >> $y - 4 = -\dfrac{2}{3}(x + 1)$ || Put the slope and the point $(-1, 4)$ into the form. || A1
@@ -192,6 +204,7 @@ The graph shows a line with two marked points.
 ?? 4-R(2,3)*(2+1)==2
 (b) [2] Find the $x$-intercept of the line.
 ~plan The line meets the $x$-axis where the height is $0$.
+>> [[plot -5 7 -3 7 | grid | fn -0.66667*x+3.33333 | pt -1,4 ne | pt 5,0 ne (?, 0)]]
 >> $0 - 4 = -\dfrac{2}{3}(x + 1)$ || Put $y = 0$ into the equation. || M1
 ~rule Intercepts | on the $x$-axis $y = 0$
 >> $x + 1 = 6$, so $x = 5$ || Multiply both sides by $-\tfrac32$, then subtract $1$. || A1
@@ -221,6 +234,7 @@ A line has the equation $4x - 5y = -20$.
 A line has the $x$-intercept $6$ and passes through $(-2, 4)$.
 (a) [3] Find its equation in slope-intercept form.
 ~plan An $x$-intercept is a point as well, so two points are known.
+>> [[plot -4 9 -3 7 | grid | fn -0.5*x+3 | slope -2,4 6,0 | pt -2,4 ne | pt 6,0 ne | pt 0,3 sw (0, b) | tag 7.5,-0.8 ne slope m]] || Let $m$ be the slope and $b$ the $y$-intercept.
 >> $m = \dfrac{4 - 0}{-2 - 6} = -\dfrac{1}{2}$ || Use the points $(6, 0)$ and $(-2, 4)$. || M1
 ~rule Slope | $(x_1, y_1) = (6, 0)$, $(x_2, y_2) = (-2, 4)$
 >> $0 = -\dfrac{1}{2}(6) + b$, so $b = 3$ || Put $(6, 0)$ into $y = mx + b$. || M1
@@ -231,6 +245,7 @@ A line has the $x$-intercept $6$ and passes through $(-2, 4)$.
 ?? -R(1,2)*(-2)+3==4 and -R(1,2)*6+3==0
 (b) [2] The point $(c, -5)$ is on this line. Find $c$.
 ~plan The height is given and the $x$-value is missing, so put $-5$ in place of $y$ and solve.
+>> [[plot -4 20 -8 7 | grid | fn -0.5*x+3 | guide 0,-5 16,-5 | guide 16,0 16,-5 | pt 16,-5 ne (c, −5) | pt 6,0 ne]]
 >> $-5 = -\dfrac{1}{2}c + 3$ || Substitute $x = c$ and $y = -5$. || M1
 ~rule Point on a line | $x = c$, $y = -5$
 >> $-8 = -\dfrac{1}{2}c$, so $c = 16$ || Subtract $3$, then multiply both sides by $-2$. || A1
@@ -244,12 +259,14 @@ Line $p$ is $y = \dfrac{2}{5}x + 1$, and line $q$ is $5x + 2y = 8$.
 >> $2y = -5x + 8$, so $y = -\dfrac{5}{2}x + 4$ || Subtract $5x$, then divide every term by $2$. || M1
 ~rule Slope-intercept form | the slope of $q$ is $-\tfrac52$
 >> $\dfrac{2}{5} \times \left(-\dfrac{5}{2}\right) = -1$, so $p \perp q$ || Multiply the slopes. || A1
+>> [[plot -5 8 -5 7 | grid | fn 0.4*x+1 | fd -2.5*x+4 | tag 5.5,3.3 nw p | tag 2.6,-3 e q]] || The two lines meet at a right angle.
 ~rule Perpendicular lines | $m_1 = \tfrac25$, $m_2 = -\tfrac52$
 ~check The rise and run are swapped, $2$ over $5$ and $5$ over $2$, and one sign is different.
 = The product of the slopes is $-1$ (AG)
 ?? R(2,5)*(-R(5,2))==-1
 (b) [3] Find the equation of the line parallel to $q$ through $(4, -3)$.
 ~plan Parallel to $q$ means that the slope is copied. The point then fixes the height.
+>> [[plot -3 9 -6 8 | grid | fd -2.5*x+4 | fn -2.5*x+7 | pt 4,-3 ne (4, −3) | pt 0,7 ne (0, b) | tag 1.3,0.6 w q | tag 2.4,1.2 ne slope m]] || Let $m$ be the slope and $b$ the $y$-intercept. The new line is parallel to the dashed line $q$.
 >> Slope of $q$: $-\dfrac{5}{2}$, so $m = -\dfrac{5}{2}$ || Use the same slope as $5x + 2y = 8$, which is $y = -\tfrac52x + 4$. || M1
 ~rule Parallel lines | $m_1 = m_2 = -\tfrac52$
 >> $-3 = -\dfrac{5}{2}(4) + b$ || Put $(4, -3)$ into $y = mx + b$. || M1
@@ -296,6 +313,7 @@ The graph of $y = a|x + 2| + 3$ passes through $(0, -1)$.
 ?? -2*Abs(0+2)+3==-1
 (b) [3] Find the $x$-intercepts of the graph of $y = -2|x + 2| + 3$.
 ~plan Put $y = 0$ and get the bars alone. The graph shows that there are two answers, one on each side of the vertex.
+>> [[plot -7 3 -6 5 | grid | abs -2,-2,3 | pt -3.5,0 nw (?, 0) | pt -0.5,0 ne (?, 0)]] || There is one $x$-intercept on each side of the vertex.
 >> $2|x + 2| = 3$, so $|x + 2| = \dfrac{3}{2}$ || Put $y = 0$, add $2|x + 2|$ to both sides, then divide by $2$. || M1
 >> $x + 2 = \dfrac{3}{2}$ gives $x = -\dfrac{1}{2}$ || Solve the positive case. || A1
 ~rule Absolute value equation | $A = x + 2$, $k = \tfrac32$

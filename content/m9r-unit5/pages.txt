@@ -20,6 +20,7 @@ A student writes $\sqrt{9 + 16} = 3 + 4 = 7$. What is wrong?
 - The answer should be $\sqrt{7}$ :: Add the numbers under the root first. ::: Added $3$ and $4$, then took a root again, which mixes two different methods.
 - Nothing is wrong :: $7^2 = 49$, but $9 + 16 = 25$. ::: Accepted splitting a root over a plus sign.
 ~plan The student took the root of each term. Compare that with doing the addition under the root first.
+>> [[geo auto 200 160 | poly 0,0 4,0 4,3 | rt 4,0 0,0 4,3 | side 4,0 0,0 4 | side 4,3 4,0 3 | side 0,0 4,3 √(9 + 16)]] || Going straight is shorter than walking along both legs, so the root is less than $3 + 4$.
 >> $\sqrt{9 + 16} = \sqrt{25}$ || Add under the root first.
 >> $= 5$, not $3 + 4 = 7$ || Take the root of the total.
 ~rule Product of roots | it splits a product $ab$, never a sum such as $9 + 16$
@@ -104,6 +105,7 @@ Simplify. All the variables are positive.
 
 [[geo auto 130 130 | poly 0,0 5,0 5,5 0,5 | name 2.5,2.5 108 cm²]]
 ~plan The area of a square gives its side by a square root. The perimeter is four of those sides.
+>> [[geo auto 150 150 | poly 0,0 5,0 5,5 0,5 | name 2.5,2.5 108 cm² | side 5,0 0,0 √108 | side 5,5 5,0 √108]] || The side is the square root of the area.
 >> Side $= \sqrt{108} = \sqrt{36 \times 3} = 6\sqrt{3}$ cm || Take the square root of the area. || M1
 ~rule Square | the area is $108$, so the side is $\sqrt{108}$
 >> Perimeter $= 4 \times 6\sqrt{3} = 24\sqrt{3}$ cm || Add the four equal sides. || A1
@@ -394,6 +396,7 @@ What is the first step to solve $3(x - 2)^2 = 48$?
 >> $(x - 2)^2 = 16$ || Divide both sides by $3$.
 >> $x - 2 = \pm 4$ || Take both square roots.
 ~rule Square roots of a number | the squared quantity is $x - 2$ and $a = 16$
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −4 | seg 1,-0.15 1,0.15 | name 1,-0.65 −3 | seg 2,-0.15 2,0.15 | name 2,-0.65 −2 | seg 3,-0.15 3,0.15 | name 3,-0.65 −1 | seg 4,-0.15 4,0.15 | name 4,-0.65 0 | seg 5,-0.15 5,0.15 | name 5,-0.65 1 | seg 6,-0.15 6,0.15 | name 6,-0.65 2 | seg 7,-0.15 7,0.15 | name 7,-0.65 3 | seg 8,-0.15 8,0.15 | name 8,-0.65 4 | seg 9,-0.15 9,0.15 | name 9,-0.65 5 | seg 10,-0.15 10,0.15 | name 10,-0.65 6 | seg 11,-0.15 11,0.15 | name 11,-0.65 7 | seg 12,-0.15 12,0.15 | name 12,-0.65 8 | arr 6,0.75 10,0.75 | name 8,1.25 4 | dot 6,0 | dot 10,0 | dot 2,0 | arr 6,0.75 2,0.75 | name 4,1.25 4]] || $x$ is $4$ away from $2$, on either side.
 >> $x = 6$ or $x = -2$ || Add $2$ in each case.
 ~check Both values give $3 \times 16 = 48$.
 ?? set(solve(3*(x-2)**2-48,x))=={6,-2}
@@ -513,6 +516,7 @@ A student solves $(x - 2)(x + 5) = 8$ by writing $x - 2 = 8$ or $x + 5 = 8$. Wha
 ~rule Distributive property | each term of one bracket takes both of the other
 >> $x^2 + 3x - 18 = 0$ || Subtract $8$ from both sides.
 >> $(x + 6)(x - 3) = 0$, so $x = -6$ or $x = 3$ || Factor, then set each factor to $0$.
+>> [[plot -9 6 -14 14 | grid | fn (x-2)*(x+5) | ha 8 | pt -6,8 e (−6, 8) | pt 3,8 w (3, 8)]] || The solutions are where the curve reaches the height $8$, not where it crosses the $x$-axis.
 ~rule Zero product property | $p = x + 6$ and $q = x - 3$
 ~check At $x = 3$ the product is $1 \times 8 = 8$, and at $x = -6$ it is $(-8)(-1) = 8$.
 ?? set(solve((x-2)*(x+5)-8,x))=={-6,3}
@@ -593,6 +597,7 @@ Solve each equation.
 
 [[geo auto 250 180 | poly 0,0 11,0 11,8 0,8 | part 1.5,1.5 9.5,1.5 9.5,6.5 1.5,6.5 | side 1.5,1.5 9.5,1.5 8 cm | side 9.5,1.5 9.5,6.5 5 cm | name 5.5,0.75 x | name 5.5,4 picture]]
 ~plan The frame adds its width at both ends, so both sides of the picture grow by $2x$.
+>> [[geo auto 260 200 | poly 0,0 11,0 11,8 0,8 | part 1.5,1.5 9.5,1.5 9.5,6.5 1.5,6.5 | name 5.5,4 picture | dim 1.5,0 0,0 x | dim 9.5,0 1.5,0 8 | dim 11,0 9.5,0 x | dim 11,1.5 11,0 x | dim 11,6.5 11,1.5 5 | dim 11,8 11,6.5 x | seg 0.75,-1.7 0.75,-1.7 | seg 5.5,-1.7 5.5,-1.7 | seg 10.25,-1.7 10.25,-1.7 | seg 12.7,0.75 12.7,0.75 | seg 12.7,4 12.7,4 | seg 12.7,7.25 12.7,7.25]] || The frame adds $x$ at both ends of each side.
 >> $(8 + 2x)(5 + 2x) = 88$ || Write the total area of picture and frame. || M1
 ~rule Area of a rectangle | $l = 8 + 2x$ and $w = 5 + 2x$
 >> $4x^2 + 26x + 40 = 88$, so $4x^2 + 26x - 48 = 0$ || Expand, then subtract $88$. || A1
@@ -860,6 +865,7 @@ Which method is quickest for $(x - 9)^2 = 20$?
 ~plan Look at the shape of the equation before picking a method.
 >> $x - 9 = \pm\sqrt{20}$ || Take both square roots.
 ~rule Square roots of a number | the squared quantity is $x - 9$ and $a = 20$
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 3 | seg 1,-0.15 1,0.15 | name 1,-0.65 4 | seg 2,-0.15 2,0.15 | name 2,-0.65 5 | seg 3,-0.15 3,0.15 | name 3,-0.65 6 | seg 4,-0.15 4,0.15 | name 4,-0.65 7 | seg 5,-0.15 5,0.15 | name 5,-0.65 8 | seg 6,-0.15 6,0.15 | name 6,-0.65 9 | seg 7,-0.15 7,0.15 | name 7,-0.65 10 | seg 8,-0.15 8,0.15 | name 8,-0.65 11 | seg 9,-0.15 9,0.15 | name 9,-0.65 12 | seg 10,-0.15 10,0.15 | name 10,-0.65 13 | seg 11,-0.15 11,0.15 | name 11,-0.65 14 | seg 12,-0.15 12,0.15 | name 12,-0.65 15 | arr 6,0.75 10.472,0.75 | name 8.236,1.25 2√5 | dot 6,0 | dot 10.472,0 | dot 1.528,0 | arr 6,0.75 1.528,0.75 | name 3.764,1.25 2√5]] || $x$ is $2\sqrt{5}$ away from $9$, on either side.
 >> $x = 9 \pm 2\sqrt{5}$ || Add $9$ and simplify the root.
 ~check Expanding first gives $x^2 - 18x + 61 = 0$, whose discriminant $80$ is not a square.
 ?? set(solve((x-9)**2-20,x))=={9+2*sqrt(5),9-2*sqrt(5)}
@@ -968,6 +974,7 @@ The height of a ball is $h(t) = -5t^2 + 18t + 2$ meters after $t$ seconds.
 ~plan The diagram gives the sides as $w$ and $w + 4$, so their product is the area.
 >> $w(w + 4) = 50$ || Write the area, with $w$ the width in meters as in the diagram. || M1
 ~rule Area of a rectangle | $l = w + 4$ and $w$ is the width
+>> [[area w 2 | w 2 | w² 2w ; 2w ?]] || Share $4w$ between two boxes. The missing corner is $2 \times 2$.
 >> $w^2 + 4w + 4 = 54$, so $(w + 2)^2 = 54$ || Add $4$ to both sides, since the coefficient of $w$ is even. || M1
 ~rule Completing the square | the $x$ is $w$ and $b = 4$
 >> $w = -2 \pm \sqrt{54} = -2 \pm 3\sqrt{6}$ || Take both roots, then subtract $2$. || A1

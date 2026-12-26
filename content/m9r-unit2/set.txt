@@ -31,6 +31,7 @@ What is the domain of this graph?
 - $[-2, 3)$ :: This is the range. ::: Read the heights, which give the range.
 - $(-4, 6)$ :: The closed circle shows that $6$ is included. ::: Left out $6$, although its circle is filled.
 ~plan The domain is read along the $x$-axis, from the leftmost point of the graph to the rightmost.
+>> [[plot -8 8 -6 6 | grid | seg -4,3 6,-2 oc | guide -4,3 -4,0 | guide 6,-2 6,0 | seg -4,0 6,0 oc]] || The domain is the shadow of the graph on the $x$-axis.
 >> The graph goes from $x = -4$ to $x = 6$ || Find the $x$-values at the two ends.
 >> $-4 < x \le 6$, or $(-4, 6]$ || Give the open circle $($ and the closed circle $]$.
 ~rule Interval notation | $-4$ left out and $6$ included
@@ -101,6 +102,7 @@ Which equation has a graph that opens downward with its vertex at $(0, 6)$?
 @@frq 1 | On-level | Two relations
 (a) [2] Is $\{(2, 9), (3, 9), (4, 9)\}$ a function? Explain.
 ~plan For a function only the inputs need checking, so ignore that the outputs repeat.
+>> [[map 2 3 4 | 9 | 2>9 3>9 4>9 | Input ; Output]] || One arrow leaves each input.
 >> The inputs $2$, $3$ and $4$ are all different || Check the inputs only. || M1
 >> It is a function || Conclude: each input has one output, even though the outputs are equal. || R1
 ~rule Function | three different inputs
@@ -109,6 +111,7 @@ Which equation has a graph that opens downward with its vertex at $(0, 6)$?
 ?? True
 (b) [2] A relation pairs each student in a class with the days of the week on which they have a club. Is it always a function? Explain.
 ~plan The input is a student. Ask whether one student could be given two different days.
+>> [[map Ann Ben | Mon Thu | Ann>Mon Ann>Thu Ben>Thu | Student ; Day]] || For example, two arrows leave Ann.
 >> A student may have clubs on Monday and on Thursday || Look for one input that can have two outputs. || M1
 >> It is not always a function || State that such a student would have two outputs. || R1
 ~rule Function | the input is the student
@@ -140,6 +143,7 @@ The battery level of a phone, in percent, after $t$ hours is $B(t) = 96 - 8t$.
 [[plot -8 8 -6 6 | grid | 0.5,-2,-3 | @ 2,-5]]
 ~plan The curve continues sideways for ever, so only its lowest point limits it.
 >> Domain: $(-\infty, \infty)$ || Note that the graph continues to the left and the right. || A1
+>> [[plot -8 8 -6 6 | grid | fn 0.5*x^2-2*x-3 | ha -5 | pt 2,-5 se (2, −5)]] || No part of the graph is below the dashed line.
 >> The lowest point is $(2, -5)$ || Look for the least $y$-value. || M1
 >> Range: $[-5, \infty)$ || Include $-5$, with no highest value. || A1
 ~rule Domain and range | the outputs start at $-5$

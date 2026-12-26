@@ -129,6 +129,7 @@ What does $f(3) = 8$ mean?
 ~plan Read the notation from the inside out: what is put in, and what comes out?
 >> $f(\text{input}) = \text{output}$ || Place the input inside the brackets.
 ~rule Function notation | $a = 3$, and the output is $8$
+>> [[plot 0 6 0 11 | fn x^2/3+5 ; 0 5 | guide 3,0 3,8 | guide 0,8 3,8 | pt 3,8 nw (3, 8)]] || One function with this value. The input is on the $x$-axis and the output is on the $y$-axis.
 >> $x = 3$ and $y = 8$, so $(3, 8)$ is on the graph || Translate to a point, since $f(x)$ is another name for $y$.
 ~check For $f(x) = 2x + 2$, putting in $3$ does give $8$, and $(3, 8)$ is on that line.
 @@mcq First step
@@ -141,6 +142,7 @@ Let $g(x) = 7 - 2x$. What do you do first to solve $g(x) = 15$?
 >> $7 - 2x = 15$ || Replace $g(x)$ by its expression and set it equal to $15$.
 ~rule Function notation | $g(x)$ is the output
 >> $-2x = 8$, so $x = -4$ || Subtract $7$, then divide by $-2$.
+>> [[plot -7 4 -3 18 | grid | fn 7-2*x | ha 15 | pt -4,15 e (−4, 15)]] || The graph of $g$ has height $15$ at $x = -4$.
 ~check Put the answer back: seven minus twice $-4$ is $7 + 8$, which gives the output $15$.
 ?? 7-2*(-4)==15
 @@mcq Common mistake
@@ -168,6 +170,7 @@ Let $f(x) = 6x - 5$.
 ?? 6*4-5==19 and 6*(-1)-5==-11
 (b) [2] Find $x$ if $f(x) = 13$.
 ~plan This time the output, $13$, is given and the input is wanted.
+>> [[plot -3 5 -12 20 | fn 6*x-5 | guide 3,0 3,13 | guide 0,13 3,13 | pt 3,13 nw (?, 13)]]
 >> $6x - 5 = 13$ || Set the expression for $f(x)$ equal to $13$. || M1
 ~rule Function notation | $f(x) = 13$
 >> $6x = 18$, so $x = 3$ || Add $5$, then divide by $6$. || A1
@@ -262,6 +265,7 @@ Which direction do you look along to find the domain of a graph?
 - Along the graph, from one end to the other :: The length of the graph does not matter. ::: Measured the length of the graph instead of the inputs it covers.
 - Only at the points where the graph crosses the axes :: These are the intercepts. ::: Read the intercepts only and ignored the rest of the graph.
 ~plan The domain is a set of $x$-values, so think about which way $x$ changes on a graph.
+>> [[plot -4 6 -2 7 | grid | seg -2,2 4,5 cc | guide -2,0 -2,2 | guide 4,0 4,5 | guide 0,2 -2,2 | guide 0,5 4,5 | seg -2,0 4,0 cc | seg 0,2 0,5 cc | tag 1.6,0 s domain | tag 0,3.6 e range]] || The domain is the shadow on the $x$-axis. The range is the shadow on the $y$-axis.
 >> Domain: $x$-values || Look at how far left and how far right the graph goes.
 ~rule Domain and range | domain first
 >> Range: $y$-values || Look at the lowest and highest points.
@@ -392,6 +396,7 @@ A line gives the cost, $C$ baht, of a taxi ride of $d$ km. Its slope is $6.5$. W
 - The ride is $6.5$ km long :: The slope is a rate, not a distance. ::: Read a rate as a length of ride.
 - One baht pays for $6.5$ km :: The rate is the other way around. ::: Turned the rate upside down.
 ~plan A slope is a change up divided by a change across. Attach the units of this graph to each.
+>> [[plot 0 5 0 75 | fn 6.5*x+35 | slope 2,48 3,54.5 | dots 2,48 3,54.5 | xl distance d (km) | yl cost C (baht)]] || For example, a ride with this rate. Each extra kilometer adds $6.5$ baht.
 >> Slope $= \dfrac{\text{change in } C}{\text{change in } d}$ || Divide the vertical change by the horizontal change.
 ~rule Slope | $C$ is on the vertical axis and $d$ on the horizontal one
 >> $6.5$ baht per km || Read the units: baht for each kilometer.
@@ -733,6 +738,7 @@ You know two points on a line. What do you find first?
 - The $x$-intercept :: It is not needed to write the equation. ::: Looked for a crossing point that the equation does not require.
 - The distance between the points :: Distance does not give the direction of the line. ::: Found a length, which says nothing about direction.
 ~plan Think about what every line equation needs besides a point.
+>> [[plot 0 8 0 8 | grid | noxt | noyt | fn x/2+2 | guide 2,3 6,3 | guide 6,3 6,5 | tag 4,3 s run | tag 6,4 e rise | pt 2,3 nw (x₁, y₁) | pt 6,5 nw (x₂, y₂) | tag 7.4,6.4 nw slope m]] || Let $m$ be the slope. It is the rise over the run.
 >> Slope $= \dfrac{y_2 - y_1}{x_2 - x_1}$ || Use both points to find the slope.
 ~rule Slope | the two known points
 >> $y - y_1 = m(x - x_1)$ || Then use that slope with either point.
@@ -954,6 +960,7 @@ The points are $A(-2, 1)$, $B(2, 3)$, $C(4, -1)$ and $D(0, -3)$.
 
 (a) [3] Show that $ABCD$ is a parallelogram.
 ~plan A parallelogram has both pairs of opposite sides parallel, so compare slopes side by side.
+>> [[plot -5 7 -5 5 | grid | poly -2,1 2,3 4,-1 0,-3 | slope -2,1 2,3 | slope 0,-3 4,-1 | pt -2,1 nw A | pt 2,3 n B | pt 4,-1 e C | pt 0,-3 s D]] || $AB$ and $DC$ each go up $2$ for $4$ across.
 >> Slope of $AB = \dfrac{3 - 1}{2 - (-2)} = \dfrac{1}{2}$ and slope of $DC = \dfrac{-1 - (-3)}{4 - 0} = \dfrac{1}{2}$ || Find the slopes of one pair of opposite sides. || M1
 ~rule Slope | the sides $AB$ and $DC$
 >> Slope of $BC = \dfrac{-1 - 3}{4 - 2} = -2$ and slope of $AD = \dfrac{-3 - 1}{0 - (-2)} = -2$ || Find the slopes of the other pair. || A1
@@ -1019,6 +1026,7 @@ $M(2, 5)$ is the midpoint of $AB$, and $A$ is $(-1, 3)$. Which equation finds th
 - $\dfrac{-1 + x}{2} = 5$ :: $5$ is the $y$-coordinate of $M$. ::: Set the mean of the $x$-values equal to a $y$-value.
 - $-1 + x = 2$ :: The sum must be divided by $2$. ::: Added the ends but did not halve.
 ~plan $M$ is the mean of $A$ and $B$. Write that sentence for the $x$-coordinates only.
+>> [[plot -3 7 0 9 | grid | seg -1,3 5,7 cc | pt -1,3 w A(−1, 3) | pt 2,5 se M(2, 5) | pt 5,7 ne B(x, ?)]] || $M$ is halfway, so $B$ is as far past $M$ as $A$ is before it.
 >> $\dfrac{-1 + x}{2} = 2$ || Let $x$ be the unknown coordinate of $B$ and write the mean of the two ends.
 ~rule Midpoint formula | $x_1 = -1$, $x_2 = x$, and the middle is $2$
 >> $-1 + x = 4$, so $x = 5$ || Multiply both sides by $2$, then add $1$.

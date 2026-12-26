@@ -17,6 +17,7 @@ The vertex is $(4, -1)$ and another point is $(6, 11)$. Which equation finds $a$
 - $11 = a(6 + 4)^2 - 1$ :: $h = 4$ gives $x - 4$. ::: Used the wrong sign in the bracket.
 - $11 = a(6 - 4) - 1$ :: The bracket must be squared. ::: Dropped the square on the bracket.
 ~plan The vertex gives the fixed numbers, and the other point gives a value to substitute.
+>> [[plot 0 8 -3 13 | grid | fn 3*(x-4)^2-1 | pt 4,-1 s (4, −1) | pt 6,11 w (6, 11) | tag 2.4,6 w stretch a]] || Let $a$ be the stretch of the parabola. It decides how steep the sides are.
 >> $y = a(x - 4)^2 - 1$ || Put the vertex into vertex form.
 ~rule Vertex form | $h = 4$ and $k = -1$
 >> $11 = a(6 - 4)^2 - 1$, so $a = 3$ || Substitute $(6, 11)$ and solve.
@@ -56,6 +57,7 @@ You need the zeros of a quadratic function without any more working. Which form 
 - $y = a(x - h)^2 + k$ :: This shows the vertex. ::: Chose the form that shows the turning point.
 - Any form, because they are equal :: They are equal, but each one shows something different. ::: Treated equal forms as showing the same things.
 ~plan Ask which form has a product that is $0$ for particular $x$-values.
+>> [[plot -3 7 -6 6 | grid | noxt | noyt | fn 0.6*(x+1)*(x-5) | pt -1,0 ne (p, 0) | pt 5,0 nw (q, 0)]] || The zeros are the $x$-intercepts.
 >> $a(x - p)(x - q) = 0$ || Set the output to $0$.
 ~rule Intercept form | $p$ and $q$ are the intercepts
 >> $x = p$ or $x = q$ || Set each factor equal to $0$.
@@ -84,6 +86,7 @@ For a ball with height $h(t)$, what does $h(0)$ give?
 - The speed of the ball :: $h$ gives a height, not a speed. ::: Took $h$ to be a speed.
 ~plan Read what goes into $h$ and what comes out.
 >> $t = 0$ is the start || Time is the input.
+>> [[plot 0 6 0 30 | noxt | noyt | fn -4.9*x^2+18*x+8 ; 0 4.08 | pt 0,8 e (0, h(0)) | xl time t | yl height h]] || The graph starts at the height $h(0)$.
 >> $h(0)$ is the height at that time || On a graph, it is where the curve meets the vertical axis.
 ~rule Function notation | $h(0)$ is the output when $t = 0$
 ~check For $h(t) = -5t^2 + 6t + 2$, only the constant $2$ is left at $t = 0$.

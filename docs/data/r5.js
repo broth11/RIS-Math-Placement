@@ -109,6 +109,10 @@ window.UNITS.r5={
        "p": "The student took the root of each term. Compare that with doing the addition under the root first."
       },
       {
+       "f": "[[geo auto 200 160 | poly 0,0 4,0 4,3 | rt 4,0 0,0 4,3 | side 4,0 0,0 4 | side 4,3 4,0 3 | side 0,0 4,3 √(9 + 16)]]",
+       "c": "Going straight is shorter than walking along both legs, so the root is less than $3 + 4$."
+      },
+      {
        "w": "$\\sqrt{9 + 16} = \\sqrt{25}$",
        "r": "Add under the root first."
       },
@@ -458,6 +462,10 @@ window.UNITS.r5={
        "sol": [
         {
          "p": "The area of a square gives its side by a square root. The perimeter is four of those sides."
+        },
+        {
+         "f": "[[geo auto 150 150 | poly 0,0 5,0 5,5 0,5 | name 2.5,2.5 108 cm² | side 5,0 0,0 √108 | side 5,5 5,0 √108]]",
+         "c": "The side is the square root of the area."
         },
         {
          "w": "Side $= \\sqrt{108} = \\sqrt{36 \\times 3} = 6\\sqrt{3}$ cm",
@@ -1744,6 +1752,10 @@ window.UNITS.r5={
        "y": "A negative number squared is positive, so both signs give back $a$."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −4 | seg 1,-0.15 1,0.15 | name 1,-0.65 −3 | seg 2,-0.15 2,0.15 | name 2,-0.65 −2 | seg 3,-0.15 3,0.15 | name 3,-0.65 −1 | seg 4,-0.15 4,0.15 | name 4,-0.65 0 | seg 5,-0.15 5,0.15 | name 5,-0.65 1 | seg 6,-0.15 6,0.15 | name 6,-0.65 2 | seg 7,-0.15 7,0.15 | name 7,-0.65 3 | seg 8,-0.15 8,0.15 | name 8,-0.65 4 | seg 9,-0.15 9,0.15 | name 9,-0.65 5 | seg 10,-0.15 10,0.15 | name 10,-0.65 6 | seg 11,-0.15 11,0.15 | name 11,-0.65 7 | seg 12,-0.15 12,0.15 | name 12,-0.65 8 | arr 6,0.75 10,0.75 | name 8,1.25 4 | dot 6,0 | dot 10,0 | dot 2,0 | arr 6,0.75 2,0.75 | name 4,1.25 4]]",
+       "c": "$x$ is $4$ away from $2$, on either side."
+      },
+      {
        "w": "$x = 6$ or $x = -2$",
        "r": "Add $2$ in each case."
       },
@@ -2282,6 +2294,10 @@ window.UNITS.r5={
        "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
       },
       {
+       "f": "[[plot -9 6 -14 14 | grid | fn (x-2)*(x+5) | ha 8 | pt -6,8 e (−6, 8) | pt 3,8 w (3, 8)]]",
+       "c": "The solutions are where the curve reaches the height $8$, not where it crosses the $x$-axis."
+      },
+      {
        "k": "At $x = 3$ the product is $1 \\times 8 = 8$, and at $x = -6$ it is $(-8)(-1) = 8$."
       }
      ],
@@ -2632,6 +2648,10 @@ window.UNITS.r5={
        "sol": [
         {
          "p": "The frame adds its width at both ends, so both sides of the picture grow by $2x$."
+        },
+        {
+         "f": "[[geo auto 260 200 | poly 0,0 11,0 11,8 0,8 | part 1.5,1.5 9.5,1.5 9.5,6.5 1.5,6.5 | name 5.5,4 picture | dim 1.5,0 0,0 x | dim 9.5,0 1.5,0 8 | dim 11,0 9.5,0 x | dim 11,1.5 11,0 x | dim 11,6.5 11,1.5 5 | dim 11,8 11,6.5 x | seg 0.75,-1.7 0.75,-1.7 | seg 5.5,-1.7 5.5,-1.7 | seg 10.25,-1.7 10.25,-1.7 | seg 12.7,0.75 12.7,0.75 | seg 12.7,4 12.7,4 | seg 12.7,7.25 12.7,7.25]]",
+         "c": "The frame adds $x$ at both ends of each side."
         },
         {
          "w": "$(8 + 2x)(5 + 2x) = 88$",
@@ -3901,6 +3921,10 @@ window.UNITS.r5={
        "y": "A negative number squared is positive, so both signs give back $a$."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 3 | seg 1,-0.15 1,0.15 | name 1,-0.65 4 | seg 2,-0.15 2,0.15 | name 2,-0.65 5 | seg 3,-0.15 3,0.15 | name 3,-0.65 6 | seg 4,-0.15 4,0.15 | name 4,-0.65 7 | seg 5,-0.15 5,0.15 | name 5,-0.65 8 | seg 6,-0.15 6,0.15 | name 6,-0.65 9 | seg 7,-0.15 7,0.15 | name 7,-0.65 10 | seg 8,-0.15 8,0.15 | name 8,-0.65 11 | seg 9,-0.15 9,0.15 | name 9,-0.65 12 | seg 10,-0.15 10,0.15 | name 10,-0.65 13 | seg 11,-0.15 11,0.15 | name 11,-0.65 14 | seg 12,-0.15 12,0.15 | name 12,-0.65 15 | arr 6,0.75 10.472,0.75 | name 8.236,1.25 2√5 | dot 6,0 | dot 10.472,0 | dot 1.528,0 | arr 6,0.75 1.528,0.75 | name 3.764,1.25 2√5]]",
+       "c": "$x$ is $2\\sqrt{5}$ away from $9$, on either side."
+      },
+      {
        "w": "$x = 9 \\pm 2\\sqrt{5}$",
        "r": "Add $9$ and simplify the root."
       },
@@ -4359,6 +4383,10 @@ window.UNITS.r5={
          "y": "The unit squares fit in $w$ rows of $l$ squares each."
         },
         {
+         "f": "[[area w 2 | w 2 | w² 2w ; 2w ?]]",
+         "c": "Share $4w$ between two boxes. The missing corner is $2 \\times 2$."
+        },
+        {
          "w": "$w^2 + 4w + 4 = 54$, so $(w + 2)^2 = 54$",
          "r": "Add $4$ to both sides, since the coefficient of $w$ is even.",
          "m": "M1",
@@ -4703,6 +4731,10 @@ window.UNITS.r5={
       ]
      ],
      "y": "A negative number squared is positive, so both signs give back $a$."
+    },
+    {
+     "f": "[[nl -5 5 1 | {-3} U {3}]]",
+     "c": "Two numbers have the square $9$."
     },
     {
      "k": "With $x^2 = 9$ the left side is $45 + 2$, which is the $47$ we need."
@@ -5215,6 +5247,10 @@ window.UNITS.r5={
        "y": "A negative number squared is positive, so both signs give back $a$."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −7 | seg 1,-0.15 1,0.15 | name 1,-0.65 −6 | seg 2,-0.15 2,0.15 | name 2,-0.65 −5 | seg 3,-0.15 3,0.15 | name 3,-0.65 −4 | seg 4,-0.15 4,0.15 | name 4,-0.65 −3 | seg 5,-0.15 5,0.15 | name 5,-0.65 −2 | seg 6,-0.15 6,0.15 | name 6,-0.65 −1 | seg 7,-0.15 7,0.15 | name 7,-0.65 0 | seg 8,-0.15 8,0.15 | name 8,-0.65 1 | seg 9,-0.15 9,0.15 | name 9,-0.65 2 | seg 10,-0.15 10,0.15 | name 10,-0.65 3 | seg 11,-0.15 11,0.15 | name 11,-0.65 4 | seg 12,-0.15 12,0.15 | name 12,-0.65 5 | arr 6,0.75 10.472,0.75 | name 8.236,1.25 2√5 | dot 6,0 | dot 10.472,0 | dot 1.528,0 | arr 6,0.75 1.528,0.75 | name 3.764,1.25 2√5]]",
+       "c": "$x$ is $2\\sqrt{5}$ away from $-1$, on either side."
+      },
+      {
        "w": "$x = -1 \\pm 2\\sqrt{5}$",
        "r": "Subtract $1$ from both sides.",
        "m": "A1"
@@ -5538,6 +5574,10 @@ window.UNITS.r5={
      "sol": [
       {
        "p": "The path adds its width to both ends of each side of the field."
+      },
+      {
+       "f": "[[geo auto 290 210 | poly 0,0 90,0 90,60 0,60 | part 8,8 82,8 82,52 8,52 | name 45,30 field | dim 8,0 0,0 x | dim 82,0 8,0 80 | dim 90,0 82,0 x | dim 90,8 90,0 x | dim 90,52 90,8 50 | dim 90,60 90,52 x | seg 4,-10.552 4,-10.552 | seg 45,-10.552 45,-10.552 | seg 86,-10.552 86,-10.552 | seg 100.552,4 100.552,4 | seg 100.552,30 100.552,30 | seg 100.552,56 100.552,56]]",
+       "c": "The path adds $x$ at both ends of each side."
       },
       {
        "w": "$(80 + 2x)(50 + 2x) = 4600$",
@@ -6234,6 +6274,10 @@ window.UNITS.r5={
      "p": "Follow the lines and look for the step where a square was removed. That step has two answers."
     },
     {
+     "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −4 | seg 0.857,-0.15 0.857,0.15 | name 0.857,-0.65 −3 | seg 1.714,-0.15 1.714,0.15 | name 1.714,-0.65 −2 | seg 2.571,-0.15 2.571,0.15 | name 2.571,-0.65 −1 | seg 3.429,-0.15 3.429,0.15 | name 3.429,-0.65 0 | seg 4.286,-0.15 4.286,0.15 | name 4.286,-0.65 1 | seg 5.143,-0.15 5.143,0.15 | name 5.143,-0.65 2 | seg 6,-0.15 6,0.15 | name 6,-0.65 3 | seg 6.857,-0.15 6.857,0.15 | name 6.857,-0.65 4 | seg 7.714,-0.15 7.714,0.15 | name 7.714,-0.65 5 | seg 8.571,-0.15 8.571,0.15 | name 8.571,-0.65 6 | seg 9.429,-0.15 9.429,0.15 | name 9.429,-0.65 7 | seg 10.286,-0.15 10.286,0.15 | name 10.286,-0.65 8 | seg 11.143,-0.15 11.143,0.15 | name 11.143,-0.65 9 | seg 12,-0.15 12,0.15 | name 12,-0.65 10 | arr 6,0.75 10.286,0.75 | name 8.143,1.25 5 | dot 6,0 | dot 10.286,0 | dot 1.714,0 | arr 6,0.75 1.714,0.75 | name 3.857,1.25 5]]",
+     "c": "$x$ is $5$ away from $3$, on either side."
+    },
+    {
      "w": "$x - 3 = 5$ or $x - 3 = -5$",
      "r": "Take both square roots of $25$.",
      "rules": [
@@ -6306,6 +6350,10 @@ window.UNITS.r5={
      "y": "A higher power would not fit into the term that has the lowest one."
     },
     {
+     "f": "[[plot -2 6 -8 8 | grid | fn 2*x^2-7*x | pt 0,0 ne (0, 0) | pt 3.5,0 nw (7/2, 0)]]",
+     "c": "The graph of $y = 2x^2 - 7x$ crosses the $x$-axis at the solutions."
+    },
+    {
      "w": "$x = 0$ or $2x - 7 = 0$, so $x = \\dfrac{7}{2}$",
      "r": "Set each factor equal to $0$.",
      "rules": [
@@ -6363,6 +6411,10 @@ window.UNITS.r5={
    "sol": [
     {
      "p": "Undo the work: expand the square, then bring the number on the right back to the left."
+    },
+    {
+     "f": "[[area x 5 | x 5 | x² 5x ; 5x 25]]",
+     "c": "The square $(x + 5)^2$ has four parts."
     },
     {
      "w": "$x^2 + 10x + 25 = 18$",
@@ -6762,6 +6814,10 @@ window.UNITS.r5={
        "y": "A negative number squared is positive, so both signs give back $a$.\nRaise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −1 | seg 1.2,-0.15 1.2,0.15 | name 1.2,-0.65 0 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 1 | seg 3.6,-0.15 3.6,0.15 | name 3.6,-0.65 2 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 3 | seg 6,-0.15 6,0.15 | name 6,-0.65 4 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 5 | seg 8.4,-0.15 8.4,0.15 | name 8.4,-0.65 6 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 7 | seg 10.8,-0.15 10.8,0.15 | name 10.8,-0.65 8 | seg 12,-0.15 12,0.15 | name 12,-0.65 9 | arr 6,0.75 10.157,0.75 | name 8.078,1.25 2√3 | dot 6,0 | dot 10.157,0 | dot 1.843,0 | arr 6,0.75 1.843,0.75 | name 3.922,1.25 2√3]]",
+       "c": "$x$ is $2\\sqrt3$ away from $4$, on either side."
+      },
+      {
        "w": "$x = 4 \\pm 2\\sqrt{3}$",
        "r": "Add $4$ to both sides.",
        "m": "A1"
@@ -6812,6 +6868,10 @@ window.UNITS.r5={
      "sol": [
       {
        "p": "Each solution comes from a factor that is $0$ there. Write the factors, then multiply them."
+      },
+      {
+       "f": "[[plot -9 5 -18 10 | grid | fn (x+6)*(x-2) | pt -6,0 ne (−6, 0) | pt 2,0 nw (2, 0)]]",
+       "c": "Each solution is an $x$-intercept and gives one factor."
       },
       {
        "w": "$(x + 6)(x - 2) = 0$",
@@ -6916,6 +6976,10 @@ window.UNITS.r5={
        "w": "$x^2 - 8x = 4$",
        "r": "Subtract $8x$ from both sides.",
        "m": "M1"
+      },
+      {
+       "f": "[[area x −4 | x −4 | x² −4x ; −4x ?]]",
+       "c": "Share $-8x$ between two boxes. The missing corner is $(-4) \\times (-4)$."
       },
       {
        "w": "$x^2 - 8x + 16 = 4 + 16$",
@@ -7168,6 +7232,10 @@ window.UNITS.r5={
        "p": "Move the $12$ away first. Then half of $-10$ tells you which square to build."
       },
       {
+       "f": "[[area x −5 | x −5 | x² −5x ; −5x ?]]",
+       "c": "Share $-10x$ between two boxes. The missing corner is $25$."
+      },
+      {
        "w": "$x^2 - 10x + 25 = -12 + 25$",
        "r": "Subtract $12$, then add $(-5)^2 = 25$ to both sides.",
        "m": "M1",
@@ -7211,6 +7279,10 @@ window.UNITS.r5={
      "sol": [
       {
        "p": "The number of solutions depends only on the discriminant, so write it with $b$ in it."
+      },
+      {
+       "f": "[[plot -8 8 -3 16 | grid | fn x^2-6.9282*x+12 | fd x^2+6.9282*x+12 | dots 3.4641,0 -3.4641,0]]",
+       "c": "With one solution, the graph only touches the $x$-axis. There is one such graph on each side."
       },
       {
        "w": "$b^2 - 4(1)(12) = 0$",

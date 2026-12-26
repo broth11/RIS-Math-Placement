@@ -141,6 +141,7 @@ Which equation has no solution?
 ~plan Look for the same $x$-term on both sides with different constants, since then the $x$-terms cancel.
 >> $4x + 1 - 4x = 4x + 9 - 4x$ || Subtract $4x$ from both sides.
 >> $1 = 9$ is false || No value of $x$ can make this true, so there is no solution.
+>> [[plot -3 3 -6 14 | grid | fn 4*x+1 | fd 4*x+9 | tag 1.2,3 e 4x + 1 | tag -0.6,9 w 4x + 9]] || The graphs of the two sides are parallel, so they are never equal.
 ~rule Variable cancels out | the statement $1 = 9$ is false
 ~check At $x = 0$ the sides are $1$ and $9$, and at $x = 5$ they are $21$ and $29$: always $8$ apart.
 !> Look for equal $x$-terms with different constants.
@@ -328,6 +329,7 @@ Solve each equation.
 A tank is $\tfrac23$ full. After $45$ liters are taken out, it is $\tfrac14$ full.
 (a) [2] Write an equation for the capacity of the tank, $C$ liters.
 ~plan Describe the water twice with the capacity $C$: the amount before, and the amount after.
+>> [[geo auto 330 120 | plain 0,0 12,0 12,1.2 0,1.2 | poly 0,0 8,0 8,1.2 0,1.2 | part 0,0 3,0 3,1.2 0,1.2 | name 1.5,0.6 1/4 | dim 3,1.2 8,1.2 45 L | dim 8,-0.1 0,-0.1 2/3 | dim 12,-1.6 0,-1.6 C | seg 5.5,2.56 5.5,2.56 | seg 4,-1.46 4,-1.46 | seg 6,-2.96 6,-2.96]] || Let $C$ be the capacity. The $45$ liters are the gap between the two levels.
 >> $\tfrac23 C$ liters at the start and $\tfrac14 C$ liters at the end || Write both amounts in terms of the capacity. || M1
 >> $\dfrac{2}{3}C - 45 = \dfrac{1}{4}C$ || Take the $45$ liters from the start amount to get the end amount. || A1
 ~check The drop, $\tfrac23 - \tfrac14 = \tfrac5{12}$ of the tank, should be the $45$ liters. The equation says $\tfrac5{12}C = 45$.
@@ -346,6 +348,7 @@ A tank is $\tfrac23$ full. After $45$ liters are taken out, it is $\tfrac14$ ful
 (c) [2] How many more liters are needed to fill the tank from $\tfrac14$ full?
 ~plan "Fill the tank" means reach the capacity, so compare what is in it at one quarter with the full amount.
 # Method 1: Subtract
+>> [[geo auto 330 120 | plain 0,0 12,0 12,1.2 0,1.2 | part 0,0 3,0 3,1.2 0,1.2 | name 1.5,0.6 1/4 | name 7.5,0.6 ? | dim 12,-0.1 0,-0.1 108 L | seg 6,-1.336 6,-1.336]]
 >> $\tfrac14(108) = 27$ || Find how much water is in the tank. || M1
 >> $108 - 27 = 81$ liters || Subtract from the capacity. || A1
 # Method 2: Use the missing fraction
@@ -443,6 +446,7 @@ The formula $C = \dfrac{5}{9}(F - 32)$ changes degrees Fahrenheit to degrees Cel
 ?? R(9,5)*35+32==95
 (c) [2] At which temperature are the two readings the same number?
 ~plan "The same number" means $F$ and $C$ have one value, so one letter can stand for both.
+>> [[plot -70 40 -90 100 | fn 1.8*x+32 | fd x | pt -40,-40 se (x, x) | xl °C | yl °F | step 20 20]] || Let $x$ be the shared reading. The dashed line is where the two readings are equal.
 >> $x = \dfrac{9}{5}x + 32$ || Write $x$ for the shared reading, in place of both $F$ and $C$. || M1
 ~rule Celsius to Fahrenheit | $F = x$ and $C = x$
 >> $-\dfrac{4}{5}x = 32$, so $x = -40$ || Subtract $\tfrac95 x$ from both sides, then multiply by $-\tfrac54$. || A1
@@ -513,6 +517,7 @@ $3$ notebooks cost $84$ baht. A student finds the cost, $x$, of $7$ notebooks wi
 - $3$ and $84$ have a common factor :: Simplifying is allowed, but it is not the problem. ::: Thought the first fraction had to be simplified before anything else.
 - Nothing is wrong :: This gives $x = 0.25$ baht for $7$ notebooks, which makes no sense. ::: Accepted a price of $0.25$ baht without asking whether it is sensible.
 ~plan Write the unit beside every number, and see whether the two fractions are built the same way round.
+>> [[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 4.886,-0.18 4.886,0.18 | seg 4.886,1.02 4.886,1.38 | name 4.886,1.9 3 | name 4.886,-0.7 84 | seg 11.4,-0.18 11.4,0.18 | seg 11.4,1.02 11.4,1.38 | name 11.4,1.9 7 | name 11.4,-0.7 x | name -2.03,1.2 notebooks | name -2.03,0 baht]] || Notebooks are on one line and baht on the other. Matching numbers are above each other.
 >> $\dfrac{3 \text{ notebooks}}{84 \text{ baht}} = \dfrac{7 \text{ notebooks}}{x \text{ baht}}$ || Keep notebooks on top and baht on the bottom on both sides.
 >> $3x = 84 \times 7 = 588$ || Cross multiply.
 ~rule Cross multiplication | $a = 3$, $b = 84$, $c = 7$, $d = x$
@@ -584,6 +589,7 @@ A sky train moves at $72$ km/h.
 ?? 850/20==42.5
 (c) [3] On a map, $2$ cm stands for $5$ km. Two stations are $6.4$ cm apart on the map. How many minutes does the train take to go between them without stopping?
 ~plan The map gives a ratio. Turn the map distance into a real one first, then use the speed to get a time.
+>> [[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 3.562,-0.18 3.562,0.18 | seg 3.562,1.02 3.562,1.38 | name 3.562,1.9 2 | name 3.562,-0.7 5 | seg 11.4,-0.18 11.4,0.18 | seg 11.4,1.02 11.4,1.38 | name 11.4,1.9 6.4 | name 11.4,-0.7 ? | name -1.86,1.2 map (cm) | name -1.86,0 km]]
 >> $\dfrac{2 \text{ cm}}{5 \text{ km}} = \dfrac{6.4 \text{ cm}}{x \text{ km}}$ || Set up a proportion with the units in the same order. || M1
 >> $2x = 32$, so $x = 16$ km || Cross multiply, then divide by $2$. || A1
 ~rule Cross multiplication | $a = 2$, $b = 5$, $c = 6.4$, $d = x$
@@ -602,6 +608,7 @@ Three consecutive odd numbers add to $111$. If the smallest is $n$, which equati
 - $n + (n + 1) + (n + 3) = 111$ :: $n + 1$ is even when $n$ is odd. ::: Mixed a step of $1$ with a step of $2$, so the middle number is even.
 - $3n = 111$ :: The three numbers are not equal. ::: Counted the same number three times.
 ~plan Think about how far apart neighboring odd numbers are, then add the three of them.
+>> [[geo auto 320 170 | poly 0,0 5,0 5,1.2 0,1.2 | name 2.5,0.6 n | name -0.83,0.6 1st | poly 0,-1.75 5,-1.75 5,-0.55 0,-0.55 | name 2.5,-1.15 n | part 5,-1.75 6.2,-1.75 6.2,-0.55 5,-0.55 | name 5.6,-1.15 2 | name -0.83,-1.15 2nd | poly 0,-3.5 5,-3.5 5,-2.3 0,-2.3 | name 2.5,-2.9 n | part 5,-3.5 7.4,-3.5 7.4,-2.3 5,-2.3 | name 6.2,-2.9 4 | name -0.83,-2.9 3rd]] || Odd numbers go up in twos.
 >> $n$, $n + 2$ and $n + 4$ || Write each next odd number as $2$ more.
 ~rule Consecutive numbers | the numbers are odd
 >> $n + (n + 2) + (n + 4) = 111$ || Add them and set the total equal to $111$.
@@ -615,6 +622,7 @@ Ann has $x$ stickers. Ben has $12$ fewer than Ann. Together they have $50$. Whic
 - $x - 12 = 50$ :: This gives only Ben's stickers. ::: Left Ann's own stickers out of the total.
 - $x + 12x = 50$ :: "$12$ fewer" is a subtraction, not a multiplication. ::: Read "fewer" as a multiplication.
 ~plan Write each person's number using $x$ first. "Together" then tells you how to join them.
+>> [[geo auto 320 130 | poly 0,0 7,0 7,1.2 0,1.2 | name 3.5,0.6 x | name -0.83,0.6 Ann | poly 0,-1.75 4.4,-1.75 4.4,-0.55 0,-0.55 | name 2.2,-1.15 x − 12 | name -0.83,-1.15 Ben | dim 7,-1.75 4.4,-1.75 12 | seg 5.7,-3.045 5.7,-3.045]] || Ben's bar is $12$ shorter.
 >> Ann: $x$. Ben: $x - 12$ || Start from Ann's number and subtract $12$ for Ben.
 >> $x + (x - 12) = 50$ || Add the two amounts to get the total.
 >> $2x = 62$, so $x = 31$ || Add $12$, then divide by $2$.
@@ -700,6 +708,7 @@ Nina has saved twice as much as Ploy. Then Nina spends $600$ baht and Ploy saves
 ?? 2*1400-600==2200 and 1400+500==1900
 (b) [3] Find how much each had at the start.
 ~plan The new amounts differ by $300$ with Nina ahead, so Nina's equals Ploy's plus $300$.
+>> [[geo auto 320 130 | poly 0,0 5,0 5,1.2 0,1.2 | name 2.5,0.6 p + 500 | part 5,0 7.6,0 7.6,1.2 5,1.2 | name 6.3,0.6 300 | name -0.99,0.6 Nina | poly 0,-1.75 5,-1.75 5,-0.55 0,-0.55 | name 2.5,-1.15 p + 500 | name -0.99,-1.15 Ploy]] || Now Nina has $300$ baht more than Ploy.
 >> $2p - 600 = (p + 500) + 300$ || Write Nina's amount as $300$ more than Ploy's. || M1
 >> $p = 1400$ || Combine $500 + 300 = 800$, subtract $p$ and add $600$. || A1
 >> Ploy $1400$ baht and Nina $2800$ baht || Double Ploy's amount to get Nina's. || A1
@@ -849,6 +858,7 @@ When do you reverse an inequality symbol?
 - Whenever there is a negative number in the inequality :: $2x < -6$ gives $x < -3$ with no change. ::: Looked for negative numbers anywhere, instead of at the operation being done.
 - When the variable is on the right side :: The position of the variable does not matter. ::: Linked the order of the two sides with which side holds the variable.
 ~plan Try each kind of move on a statement you know is true, and see which one breaks it.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −6 | seg 1,-0.15 1,0.15 | name 1,-0.65 −5 | seg 2,-0.15 2,0.15 | name 2,-0.65 −4 | seg 3,-0.15 3,0.15 | name 3,-0.65 −3 | seg 4,-0.15 4,0.15 | name 4,-0.65 −2 | seg 5,-0.15 5,0.15 | name 5,-0.65 −1 | seg 6,-0.15 6,0.15 | name 6,-0.65 0 | seg 7,-0.15 7,0.15 | name 7,-0.65 1 | seg 8,-0.15 8,0.15 | name 8,-0.65 2 | seg 9,-0.15 9,0.15 | name 9,-0.65 3 | seg 10,-0.15 10,0.15 | name 10,-0.65 4 | seg 11,-0.15 11,0.15 | name 11,-0.65 5 | seg 12,-0.15 12,0.15 | name 12,-0.65 6 | dot 8,0 | name 8,0.7 2 | dot 11,0 | name 11,0.7 5 | dot 4,0 | name 4,0.7 −2 | dot 1,0 | name 1,0.7 −5]] || $5$ is to the right of $2$, but $-5$ is to the left of $-2$. Changing the signs swaps the order.
 >> $2 < 5$ is true || Start with a true statement.
 >> $2 \times (-1) = -2$ and $5 \times (-1) = -5$ || Multiply both sides by $-1$.
 >> $-2 > -5$ || Compare the new numbers: the order is reversed, so the symbol must be too.
@@ -1000,6 +1010,7 @@ How do you begin to solve $-7 < 2x + 1 < 9$?
 ~rule Adding to both sides | subtract $1$ from all three parts
 >> $-8 < 2x < 8$ || Work out each part.
 >> $-4 < x < 4$ || Divide all three parts by $2$.
+>> [[nl -6 6 1 | (-4,4)]]
 ~rule Multiplying by a positive number | divide by $c = 2$
 ~check At $x = 4$ the middle is exactly $9$, and at $x = -4$ it is exactly $-7$: the two ends.
 ?? Intersection(solveset(2*x+1>-7,x,S.Reals),solveset(2*x+1<9,x,S.Reals))==Interval.open(-4,4)
@@ -1109,6 +1120,7 @@ What should you do first to solve $3|x + 1| - 4 = 14$?
 ~plan The two cases can only be written once the bars stand alone, so clear what is outside them first.
 >> $3|x + 1| = 18$ || Add $4$ to both sides.
 >> $|x + 1| = 6$ || Divide both sides by $3$.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −9 | seg 0.75,-0.15 0.75,0.15 | name 0.75,-0.65 −8 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 −7 | seg 2.25,-0.15 2.25,0.15 | name 2.25,-0.65 −6 | seg 3,-0.15 3,0.15 | name 3,-0.65 −5 | seg 3.75,-0.15 3.75,0.15 | name 3.75,-0.65 −4 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 −3 | seg 5.25,-0.15 5.25,0.15 | name 5.25,-0.65 −2 | seg 6,-0.15 6,0.15 | name 6,-0.65 −1 | seg 6.75,-0.15 6.75,0.15 | name 6.75,-0.65 0 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 1 | seg 8.25,-0.15 8.25,0.15 | name 8.25,-0.65 2 | seg 9,-0.15 9,0.15 | name 9,-0.65 3 | seg 9.75,-0.15 9.75,0.15 | name 9.75,-0.65 4 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 5 | seg 11.25,-0.15 11.25,0.15 | name 11.25,-0.65 6 | seg 12,-0.15 12,0.15 | name 12,-0.65 7 | arr 6,0.75 10.5,0.75 | name 8.25,1.25 6 | dot 6,0 | dot 10.5,0 | dot 1.5,0 | arr 6,0.75 1.5,0.75 | name 3.75,1.25 6]] || $x$ is $6$ away from $-1$, on either side.
 >> $x + 1 = 6$ or $x + 1 = -6$ || Split into two equations.
 ~rule Absolute value equation | $A = x + 1$ and $k = 6$
 >> $x = 5$ or $x = -7$ || Subtract $1$ in each.

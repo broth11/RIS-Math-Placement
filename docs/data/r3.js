@@ -52,6 +52,10 @@ window.UNITS.r3={
        "p": "Think about what a point must do to belong to both lines at once."
       },
       {
+       "f": "[[plot -2 7 -2 6 | grid | fn -1*x+5 | fd 1*x-1 | pt 3,2 e (3, 2)]]",
+       "c": "The solution is the point on both lines."
+      },
+      {
        "w": "$x + y = 5$ and $x - y = 1$: try $(3, 2)$",
        "r": "Test one pair in both equations."
       },
@@ -620,6 +624,10 @@ window.UNITS.r3={
        "r": "Solve, then go back to find $y$."
       },
       {
+       "f": "[[plot -2 6 -3 5 | grid | fn -3*x+7 | fd 2.5*x-4 | pt 2,1 e (2, 1)]]",
+       "c": "The graphs meet at the same point."
+      },
+      {
        "k": "The pair fits both: $3(2) + 1 = 7$ and $5(2) - 2(1) = 8$."
       }
      ],
@@ -688,6 +696,10 @@ window.UNITS.r3={
        "r": "Combine, solve, then use $y = x - 4$."
       },
       {
+       "f": "[[plot -2 6 -6 4 | grid | fn 1*x-4 | fd 0.666667*x-3.33333 | pt 2,-2 se (2, −2)]]",
+       "c": "The graphs meet at the same point."
+      },
+      {
        "k": "The values $x = 2$, $y = -2$ make the unsubstituted equation read $4 + 6 = 10$."
       }
      ],
@@ -726,6 +738,10 @@ window.UNITS.r3={
      "sol": [
       {
        "p": "Ask what a solution of a system looks like and what is still missing."
+      },
+      {
+       "f": "[[plot -2 12 -3 11 | grid | fn x-2 | fd 10-x | guide 6,0 6,4 | pt 6,4 e (6, ?)]]",
+       "c": "The solution is a point, so it needs a $y$-value as well."
       },
       {
        "w": "$y = 6 - 2 = 4$",
@@ -804,6 +820,10 @@ window.UNITS.r3={
          "m": "A1"
         },
         {
+         "f": "[[plot -2 7 -2 11 | grid | fn 3*x-2 | fd -1*x+10 | pt 3,7 e (3, 7)]]",
+         "c": "The graphs meet at the same point."
+        },
+        {
          "k": "The second equation was not used for $y$: $3 + 7 = 10$."
         }
        ],
@@ -847,6 +867,10 @@ window.UNITS.r3={
          "w": "$x = 2(3) + 1 = 7$, so $(7, 3)$",
          "r": "Write the $x$-coordinate first.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 11 -2 7 | grid | fn 0.5*x-0.5 | fd 0.75*x-2.25 | pt 7,3 se (7, 3)]]",
+         "c": "The graphs meet at the same point."
         },
         {
          "k": "In $3x - 4y = 9$: $21 - 12 = 9$."
@@ -909,6 +933,10 @@ window.UNITS.r3={
          "m": "A1"
         },
         {
+         "f": "[[plot -3 5 -2 9 | grid | fn 4*x+1 | fd -0.666667*x+5.66667 | pt 1,5 e (1, 5)]]",
+         "c": "The graphs meet at the same point."
+        },
+        {
          "k": "Put the pair into both originals: $4 - 5 = -1$ and $2 + 15 = 17$."
         }
        ],
@@ -957,6 +985,10 @@ window.UNITS.r3={
          "w": "$x = 3 - 4\\left(\\dfrac{3}{2}\\right) = -3$, so $\\left(-3, \\dfrac{3}{2}\\right)$",
          "r": "Substitute $y$ back.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -7 4 -2 6 | grid | fn -0.25*x+0.75 | fd 1.5*x+6 | pt -3,1.5 n (−3, 3/2)]]",
+         "c": "The graphs meet at the same point."
         },
         {
          "k": "The equation not solved for $x$ confirms the pair: its left side is $-9 - 3$, which is $-12$."
@@ -1227,6 +1259,10 @@ window.UNITS.r3={
        "y": "Adding equal amounts to equal amounts keeps the two sides balanced."
       },
       {
+       "f": "[[plot -2 7 -5 4 | grid | fn -0.4*x+0.2 | fd 0.75*x-3.25 | pt 3,-1 e (3, −1)]]",
+       "c": "The graphs meet at the same point."
+      },
+      {
        "k": "Both originals hold: $2(3) + 5(-1) = 1$ and $3(3) - 4(-1) = 13$."
       }
      ],
@@ -1335,6 +1371,10 @@ window.UNITS.r3={
          "m": "A1"
         },
         {
+         "f": "[[plot -11 3 -3 8 | grid | fn -0.285714*x+0.428571 | fd 0.666667*x+5.66667 | pt -5.5,2 n (−11/2, 2)]]",
+         "c": "The graphs meet at the same point."
+        },
+        {
          "k": "Doubling $\\dfrac{11}{2}$ gives $11$, and $11 + 3(2) = 17$, so the other equation holds."
         }
        ],
@@ -1370,6 +1410,10 @@ window.UNITS.r3={
          "w": "$5(4) + 2y = 16$, so $y = -2$",
          "r": "Substitute, subtract $20$, then divide by $2$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 8 -6 4 | grid | fn -2.5*x+8 | fd -1.5*x+4 | pt 4,-2 ne (4, −2)]]",
+         "c": "The graphs meet at the same point."
         },
         {
          "k": "The pair also gives $3(4) + 2(-2) = 8$."
@@ -1586,6 +1630,10 @@ window.UNITS.r3={
          "w": "$4 - 4y = -20$, so $y = 6$ and the solution is $(4, 6)$",
          "r": "Substitute $x = 4$ and solve.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 8 -2 10 | grid | fn -1.5*x+12 | fd 0.25*x+5 | pt 4,6 ne (4, 6)]]",
+         "c": "The graphs meet at the same point."
         },
         {
          "k": "In the fraction forms, $\\dfrac{4}{2} + \\dfrac{6}{3} = 4$ and $\\dfrac{4}{4} - 6 = -5$."
@@ -3757,6 +3805,10 @@ window.UNITS.r3={
          "p": "The meeting point has the vertical line's $x$, so only its height is unknown."
         },
         {
+         "f": "[[plot -8 8 -6 6 | grid | half -0.5,2 <= | halfx -3 > | pt -3,3.5 ne (−3, ?)]]",
+         "c": "The boundary $x = -3$ is dashed, so its points are not solutions."
+        },
+        {
          "w": "$y = -\\dfrac{1}{2}(-3) + 2 = \\dfrac{7}{2}$",
          "r": "Put $x = -3$ into the first boundary.",
          "m": "M1",
@@ -4066,6 +4118,10 @@ window.UNITS.r3={
      "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
     },
     {
+     "f": "[[plot -5 4 -2 7 | grid | fn -0.5*x+2.5 | fd -3*x+0 | pt -1,3 ne (−1, 3)]]",
+     "c": "The graphs meet at the same point."
+    },
+    {
      "k": "The pair $(-1, 3)$ satisfies $3x + y = 0$: $-3 + 3 = 0$."
     }
    ],
@@ -4128,6 +4184,10 @@ window.UNITS.r3={
     {
      "w": "$2x + 1 = 10$, so $x = \\dfrac{9}{2}$",
      "r": "Substitute back."
+    },
+    {
+     "f": "[[plot -2 8 -3 5 | grid | fn 0.4*x-0.8 | fd -2*x+10 | pt 4.5,1 e (9/2, 1)]]",
+     "c": "The graphs meet at the same point."
     },
     {
      "k": "With $x = \\dfrac92$ and $y = 1$, the other equation gives $9 - 5 = 4$."
@@ -4250,6 +4310,10 @@ window.UNITS.r3={
      "r": "Join the two pieces to make the whole rope."
     },
     {
+     "f": "[[geo auto 300 130 | poly 0,0 4.4,0 4.4,1.2 0,1.2 | name 2.2,0.6 y | part 4.4,0 6.2,0 6.2,1.2 4.4,1.2 | name 5.3,0.6 8 | name -0.51,0.6 x | poly 0,-1.75 4.4,-1.75 4.4,-0.55 0,-0.55 | name 2.2,-1.15 y | name -0.51,-1.15 y]]",
+     "c": "One piece is $8$ m longer."
+    },
+    {
      "w": "Difference: $x = y + 8$",
      "r": "Start with the shorter piece and add $8$."
     },
@@ -4320,6 +4384,10 @@ window.UNITS.r3={
       ]
      ],
      "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+    },
+    {
+     "f": "[[plot -8 8 -6 6 | grid | half 2,-1 > | pt 0,0 nw (0, 0)]]",
+     "c": "The test point is in the shaded part."
     },
     {
      "w": "$(0, 0)$ is shaded: $0 > -1$ is true",
@@ -5374,6 +5442,10 @@ window.UNITS.r3={
      "r": "Test the same point in $2x - y = 5$."
     },
     {
+     "f": "[[plot -2 6 -5 4 | grid | fn -1*x+1 | fd 2*x-5 | pt 2,-1 e (2, −1)]]",
+     "c": "Both lines go through $(2, -1)$."
+    },
+    {
      "k": "Adding the two equations gives $3x = 6$, so $x = 2$ is the only possible value."
     }
    ],
@@ -5440,6 +5512,10 @@ window.UNITS.r3={
       ]
      ],
      "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+    },
+    {
+     "f": "[[plot -3 5 -5 4 | grid | fn 2*x-3 | fd 0.8*x-1.8 | pt 1,-1 se (1, −1)]]",
+     "c": "The graphs meet at the same point."
     },
     {
      "k": "This gives $x = 1$ and $y = -1$, and $4(1) - 5(-1) = 9$."
@@ -5510,6 +5586,10 @@ window.UNITS.r3={
      "y": "Adding equal amounts to equal amounts keeps the two sides balanced."
     },
     {
+     "f": "[[plot -2 7 -5 4 | grid | fn -1.5*x+3.5 | fd 0.833333*x-3.5 | pt 3,-1 e (3, −1)]]",
+     "c": "The graphs meet at the same point."
+    },
+    {
      "k": "This gives $x = 3$ and $y = -1$, and $5(3) - 6(-1) = 21$."
     }
    ],
@@ -5576,6 +5656,10 @@ window.UNITS.r3={
       ]
      ],
      "y": "Each solution is a point that the two lines share."
+    },
+    {
+     "f": "[[plot -3 5 -8 6 | grid | fn 3*x-4 | pt 0,-4 e (0, k)]]",
+     "c": "With this $k$ both equations draw the same line."
     },
     {
      "k": "The point $(0, -4)$ fits the second equation too: $6(0) - 2(-4) = 8$."
@@ -5922,6 +6006,10 @@ window.UNITS.r3={
        "m": "A1"
       },
       {
+       "f": "[[geo auto | seg 0,0 6,0 | seg 0,0 0,6 | seg 0,0 5.48,2.44 | ang 0,0 6,0 5.48,2.44 24° | ang 0,0 5.48,2.44 0,6 66°]]",
+       "c": "The two parts make $90^\\circ$."
+      },
+      {
        "k": "The two angles make $24^\\circ + 66^\\circ = 90^\\circ$."
       }
      ],
@@ -5948,6 +6036,10 @@ window.UNITS.r3={
      "sol": [
       {
        "p": "Each point makes the equation true, which gives two equations. This time $a$ and $b$ are the unknowns."
+      },
+      {
+       "f": "[[plot -7 7 -5 8 | grid | fn -1.33333*x+2 | pt 3,-2 ne (3, −2) | pt -3,6 ne (−3, 6)]]",
+       "c": "Each point gives one equation."
       },
       {
        "w": "$3a - 2b = 6$ and $-3a + 6b = 6$",
@@ -6040,6 +6132,10 @@ window.UNITS.r3={
        "y": "Each solution is a point that the two lines share."
       },
       {
+       "f": "[[plot -4 6 -5 6 | grid | fn 0.75*x+1 | fd 0.75*x-2]]",
+       "c": "Parallel lines never meet, so there is no solution."
+      },
+      {
        "k": "The two lines are always $1 - (-2) = 3$ apart in height, so they never meet."
       }
      ],
@@ -6078,6 +6174,10 @@ window.UNITS.r3={
         ]
        ],
        "y": "Consistent asks whether the equations can be true together. Dependent asks whether the second one adds anything new."
+      },
+      {
+       "f": "[[plot -4 5 -6 5 | grid | fn -3*x+2 | fd 3*x-2]]",
+       "c": "The lines cross once."
       },
       {
        "k": "Adding the equations gives $6x = 4$, which has exactly one answer."
@@ -6218,6 +6318,10 @@ window.UNITS.r3={
      "sol": [
       {
        "p": "First find the equation of the boundary. Then the shading and the style of the line give the symbol."
+      },
+      {
+       "f": "[[plot -4 8 -4 7 | grid | half -0.75,3 < | slope 0,3 4,0 | pt 0,3 ne (0, 3) | pt 4,0 ne (4, 0)]]",
+       "c": ""
       },
       {
        "w": "Slope of the boundary: $\\dfrac{0 - 3}{4 - 0} = -\\dfrac{3}{4}$",

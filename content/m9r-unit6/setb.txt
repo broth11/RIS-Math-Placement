@@ -5,6 +5,7 @@ The graph of $y = (x - 2)^2 + 1$ is moved left $5$. What is the new equation?
 - $y = (x - 2)^2 - 4$ :: Which way does a change outside the bracket move the graph? ::: Took $5$ from the height, which moves the graph down.
 - $y = (x + 5)^2 + 1$ :: The graph did not start at $x = 0$. ::: Moved $y = x^2 + 1$ instead of the graph that was given.
 ~plan Follow one point, the vertex. Move it, then write the equation again from its new place.
+>> [[plot -7 6 -1 10 | grid | fd (x-2)^2+1 | fn (x+3)^2+1 | pt 2,1 e (2, 1) | pt -3,1 w (−3, 1)]] || The dashed graph moves $5$ to the left.
 >> $(2, 1)$ moves to $(-3, 1)$ || Take $5$ from the $x$-coordinate of the vertex.
 ~rule Translation rule | $a = -5$, $b = 0$
 >> $y = (x + 3)^2 + 1$ || Write the equation with the new vertex.
@@ -18,6 +19,7 @@ A parabola has the vertex $(-1, 8)$ and passes through $(2, -10)$. What is $a$ i
 - $-6$ :: Square the bracket before you divide. ::: Used $3$ in place of $3^2 = 9$.
 - $-\dfrac{2}{9}$ :: Subtract $8$ from $-10$ carefully. ::: Found $-10 + 8 = -2$ in place of $-10 - 8 = -18$.
 ~plan The vertex is already in the equation. The other point gives values for $x$ and $y$, so only $a$ is left.
+>> [[plot -5 4 -13 11 | grid | fn -2*(x+1)^2+8 | pt -1,8 n (−1, 8) | pt 2,-10 e (2, −10)]] || The vertex is given. The other point gives $a$.
 >> $-10 = a(2 + 1)^2 + 8$ || Substitute $x = 2$ and $y = -10$.
 ~rule Vertex form | $h = -1$, $k = 8$
 >> $-18 = 9a$, so $a = -2$ || Subtract $8$ from both sides, then divide by $9$.
@@ -46,6 +48,7 @@ Which parabola has the axis of symmetry $x = -2$?
 - $y = 3x^2 - 2$ :: What is $b$ here? ::: The $-2$ only moves the graph down. Without an $x$-term the axis is $x = 0$.
 ~plan All the options have $a = 3$. Use the formula backwards to find which $b$ is needed.
 >> $-\dfrac{b}{2(3)} = -2$, so $b = 12$ || Set the axis equal to $-2$ and multiply both sides by $-6$.
+>> [[plot -6 2 -14 8 | grid | fn 3*x^2+12*x | vd -2 | pt -2,-12 e (−2, −12)]] || The dashed line $x = -2$ cuts this graph in half.
 ~rule Axis of symmetry | $a = 3$, axis $x = -2$
 ~check For $3x^2 + 12x - 1$ the inputs $0$ and $-4$ give the same height, $-1$, and $-2$ is halfway.
 ?? -R(12,6)==-2
@@ -56,6 +59,7 @@ What can you read from $f(x) = (x - 4)^2 - 9$ without any more working?
 - The $y$-intercept is $-9$ :: Put $x = 0$ into the rule. ::: The $-9$ is the constant only in standard form. Here $f(0) = 7$.
 - The greatest value of $f$ is $-9$ :: Does this graph open upward or downward? ::: The vertex is right, but with $a = 1$ it is the lowest point.
 ~plan Recognize the form first. Each form shows one feature directly.
+>> [[plot -1 9 -11 8 | grid | fn (x-4)^2-9 | pt 4,-9 e (4, −9)]] || The vertex is the lowest point.
 >> This is vertex form, with vertex $(4, -9)$ || Compare with the general form.
 ~rule Vertex form | $a = 1$, $h = 4$, $k = -9$
 >> The graph opens upward, so $-9$ is the least value || Use the sign of $a$.
@@ -96,6 +100,7 @@ Which line does **not** meet the parabola $y = x^2 + 3$?
 - $y = 4x$ :: Set the two rules equal and factor. ::: This gives $(x - 1)(x - 3) = 0$, so they meet twice.
 - $y = x + 5$ :: Set the two rules equal and factor. ::: This gives $(x - 2)(x + 1) = 0$, so they meet twice.
 ~plan Look for a height that the parabola never reaches. Setting the rules equal then confirms it.
+>> [[plot -4 4 -1 10 | grid | fn x^2+3 | ha 2 | pt 0,3 e (0, 3)]] || The dashed line $y = 2$ is below the whole graph.
 >> $x^2 + 3 = 2$ || Set the two expressions for $y$ equal.
 ~rule Substitution | both are equal to $y$
 >> $x^2 = -1$ has no real solution || Subtract $3$ from both sides.
@@ -127,6 +132,7 @@ The graph of $y = x^2$ is reflected in the $x$-axis and stretched vertically by 
 @@frq 2 | On-level | Greatest value and a point
 (a) [3] The greatest value of a quadratic function is $7$, at $x = -1$. Its graph passes through $(3, -1)$. Find the equation in vertex form.
 ~plan A greatest value and the $x$ where it happens are the two coordinates of the vertex. The other point then gives $a$.
+>> [[plot -6 5 -5 9 | grid | fn -0.5*(x+1)^2+7 | pt -1,7 n (−1, 7) | pt 3,-1 e (3, −1) | tag -4.2,2 w stretch a]] || The greatest value is at the vertex. Let $a$ be the stretch of the parabola.
 >> $y = a(x + 1)^2 + 7$ || Put the vertex $(-1, 7)$ into vertex form. || M1
 ~rule Vertex form | $h = -1$, $k = 7$
 >> $-1 = a(3 + 1)^2 + 7$, so $16a = -8$ || Substitute $(3, -1)$, then subtract $7$. || M1
@@ -150,6 +156,7 @@ The graph shows a parabola with $x$-intercepts $1$ and $7$ and $y$-intercept $-3
 ?? -R(1,2)*(0-1)*(0-7)==-R(7,2)
 (b) [2] Find its vertex.
 ~plan The vertex is halfway between the $x$-intercepts. The equation $y = -0.5(x - 1)(x - 7)$ then gives its height.
+>> [[plot -3 11 -8 7 | grid | fn -0.5*(x-1)*(x-7) | vd 4 | pt 1,0 nw 1 | pt 7,0 ne 7 | pt 4,4.5 ne (4, ?)]] || The vertex is halfway between the $x$-intercepts.
 >> $x = \dfrac{1 + 7}{2} = 4$ || Take the mean of the intercepts. || M1
 ~rule Symmetry of a parabola | $p = 1$, $q = 7$
 >> $y = -0.5(3)(-3) = 4.5$, so the vertex is $(4, 4.5)$ || Substitute $x = 4$. || A1
@@ -178,6 +185,7 @@ The graph shows a parabola with $x$-intercepts $1$ and $7$ and $y$-intercept $-3
 >> $y = -3(x^2 - 4x + 4 - 4) - 5$ || Halve $-4$ and square it. Add and subtract $4$ inside the bracket. || M1
 ~rule Completing the square | $b = -4$
 >> $y = -3(x - 2)^2 + 12 - 5 = -3(x - 2)^2 + 7$ || Multiply the $-4$ by $-3$ to take it out of the bracket. || A1
+>> [[plot -2 6 -8 9 | grid | fn -3*(x-2)^2+7 | pt 2,7 n (2, 7)]] || The graph opens downward, so the vertex is the highest point.
 >> The greatest value is $7$ || Read the height of the vertex. The graph opens downward. || A1
 ~rule Vertex form | $a = -3$, $h = 2$, $k = 7$
 ~check In the first form, $x = 2$ gives $-12 + 24 - 5 = 7$.
