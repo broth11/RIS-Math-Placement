@@ -10,10 +10,10 @@
    "say": ["In equivalent ratios, both quantities are multiplied by the same factor.", "Four times two point five is ten. Therefore, n equals ten."]},
   {"scene": "check the ratios", "shows": ["\\dfrac{10}{15} = \\dfrac{2}{3}", "\\dfrac{4}{6} = \\dfrac{2}{3}"], "caption": "Both ratios simplify to $\\frac{2}{3}$.",
    "say": ["Let's substitute ten for n in the original proportion.", "Ten over fifteen simplifies to two thirds, and four over six simplifies to two thirds.", "This verifies that n equals ten is a solution. We call two thirds the constant of proportionality."]},
+  {"scene": "cross products", "shows": ["n \\cdot 6 = 15 \\cdot 4", "6n = 60", "\\dfrac{6n}{6} = \\dfrac{60}{6}", "n = 10"], "caption": "Set the cross products equal.",
+   "say": ["We also could have solved this proportion by setting the cross products equal to each other.", "The cross products are n times six, and fifteen times four,", "so six n is equal to sixty.", "Six is multiplying n, so we divide both sides by six, and we get n equals ten again."]},
   {"scene": "adding the same amount", "shows": ["6 + 9 = 15", "4 + 9 = 13", "\\dfrac{13}{15} \\ne \\dfrac{4}{6}"], "caption": "Adding $9$ changes the ratio.",
    "say": ["A common mistake is to add the same amount to both quantities.", "Six plus nine is fifteen, and four plus nine is thirteen.", "But thirteen over fifteen is not equal to four over six, so n equals thirteen is not a solution."]},
-  {"scene": "graph the ratios", "shows": ["y = \\dfrac{2}{3}x", "(6, 4), \\; (15, 10)", "(15, 13)"], "caption": "Equivalent ratios are on one line.",
-   "say": ["Let's graph each ratio as a point, with the denominator as x and the numerator as y.", "Equivalent ratios are on the same line through the origin.", "The point fifteen, ten is on the line, but the point fifteen, thirteen is not."]},
   {"scene": "takeaways",
    "say": ["So remember.", "Equivalent ratios have the same constant of proportionality.", "We multiply both quantities by the same factor.", "Adding the same amount to both quantities changes the ratio."]}
  ],

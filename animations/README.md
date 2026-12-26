@@ -23,6 +23,8 @@ The parts of each animation are stored apart, so that one can change without the
 |---|---|---|
 | `variables-both-sides` | Script | Draft, in review |
 | `one-and-two-step-equations` | Script | Silent draft, in review |
+| `equations-with-fractions` | Script | Silent draft, in review |
+| `proportions` | Script | Silent draft, in review |
 | `root-equations` | Script | Draft, in review |
 | `rational-equations` | Not yet | Silent, no takeaways yet |
 | `pentagon-area` | Not yet | Silent, no takeaways yet |

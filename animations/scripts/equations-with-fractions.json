@@ -1,0 +1,66 @@
+{
+ "title": "Equations with fractions",
+ "scenes": [
+  {
+   "scene": "the equation",
+   "lines": [
+    {"from": 0, "to": 2, "say": "Here we have an equation with fractions. The denominators are five and three."},
+    {"from": 2, "to": 4.4, "say": "The least common denominator is fifteen, so we can multiply both sides by fifteen to eliminate the fractions."}
+   ]
+  },
+  {
+   "scene": "multiply both sides",
+   "lines": [
+    {"from": 5, "to": 7.4, "say": "First, let's wrap each side in parentheses,"},
+    {"from": 7.4, "to": 9.8, "say": "and now we can multiply both sides by fifteen."}
+   ]
+  },
+  {
+   "scene": "distribute",
+   "lines": [
+    {"from": 10.8, "to": 13.6, "say": "The Distributive Property says that fifteen multiplies every term on the left-hand side."},
+    {"from": 13.6, "to": 16.6, "say": "Fifteen times x over five is three x,"},
+    {"from": 16.6, "to": 18.6, "say": "and fifteen times two is thirty."},
+    {"from": 18.6, "to": 22.6, "say": "A common mistake is to leave the two as it is, because it is not a fraction. Remember that we are multiplying the entire side by fifteen, and that affects each term."},
+    {"from": 22.6, "to": 25.4, "say": "On the right-hand side, fifteen times x over three cancels to become five x."}
+   ]
+  },
+  {
+   "scene": "subtract 3x",
+   "lines": [
+    {"from": 26.6, "to": 30, "say": "Now that we have no fractions, let's subtract three x from both sides of the equation,"},
+    {"from": 30, "to": 32.2, "say": "and thirty is equal to two x."}
+   ]
+  },
+  {
+   "scene": "divide by 2",
+   "lines": [
+    {"from": 33.2, "to": 34.8, "say": "Two is multiplying x, so we divide both sides by two,"},
+    {"from": 34.8, "to": 37, "say": "and we get x equals fifteen."}
+   ]
+  },
+  {
+   "scene": "graph both sides",
+   "lines": [
+    {"from": 38, "to": 39.2, "say": "Let's check with a graph of the original equation."},
+    {"from": 39.2, "to": 40.6, "say": "Here's the left-hand side,"},
+    {"from": 40.6, "to": 42.4, "say": "and here's the right-hand side."}
+   ]
+  },
+  {
+   "scene": "where they intersect",
+   "lines": [
+    {"from": 43, "to": 46.4, "say": "They intersect at x equals fifteen, where both sides are equal to five. This verifies that x equals fifteen is a solution."}
+   ]
+  },
+  {
+   "scene": "takeaways",
+   "lines": [
+    {"from": 47.6, "to": 49.3, "say": "So remember."},
+    {"from": 49.3, "to": 50.5, "say": "We find the least common denominator of all of the fractions."},
+    {"from": 50.5, "to": 51.7, "say": "Then we multiply every term on both sides by it,"},
+    {"from": 51.7, "to": 53.4, "say": "including the terms that are not fractions."}
+   ]
+  }
+ ]
+}

@@ -7,7 +7,7 @@
   {"scene": "multiply both sides", "shows": ["15\\left(\\dfrac{x}{5} + 2\\right) = 15\\left(\\dfrac{x}{3}\\right)"], "caption": "Multiply both sides by $15$.",
    "say": ["First, let's wrap each side in parentheses,", "and now we can multiply both sides by fifteen."]},
   {"scene": "distribute", "shows": ["15 \\cdot \\dfrac{x}{5} + 15 \\cdot 2 = 15 \\cdot \\dfrac{x}{3}", "3x + 30 = 5x"], "caption": "Multiply every term, even the integer.",
-   "say": ["The Distributive Property says that fifteen multiplies every term on the left-hand side.", "Fifteen times x over five is three x,", "and fifteen times two is thirty.", "A common mistake is to leave the two as it is, because it is not a fraction. It is still a term, so we multiply it by fifteen.", "On the right-hand side, fifteen times x over three is five x."]},
+   "say": ["The Distributive Property says that fifteen multiplies every term on the left-hand side.", "Fifteen times x over five is three x,", "and fifteen times two is thirty.", "A common mistake is to leave the two as it is, because it is not a fraction. Remember that we are multiplying the entire side by fifteen, and that affects each term.", "On the right-hand side, fifteen times x over three cancels to become five x."]},
   {"scene": "subtract 3x", "shows": ["-3x \\text{ below both sides}", "30 = 2x"], "caption": "Subtract $3x$ from both sides.",
    "say": ["Now that we have no fractions, let's subtract three x from both sides of the equation,", "and thirty is equal to two x."]},
   {"scene": "divide by 2", "shows": ["\\dfrac{30}{2} = \\dfrac{2x}{2}", "x = 15"], "caption": "Divide both sides by $2$.",

@@ -29,8 +29,9 @@ function playSkill(S) {
      noeq: true no equals sign. rel: another sign, such as \\approx. until: the time this line leaves (for a new stage).
      fresh: true  a new start, so nothing travels in from an earlier line. aside: true  a side note or a wrong try: it neither dims nor dims the lines above it.
      A second problem: give the first one negative rows (S.rows can be an object), with until, so that the graphed equation is row 0.
+     S.graph can be a list, one graph for each problem: then a graph names the row of its equation (row) and when it leaves (until).
      S.rows holds the baseline of each row, S.eq the x of the equals signs (eq on a line overrides it), S.size the type size. */
-  const SIDE = 34, D = .9, latest = new Map(), rows = [], G = S.graph;
+  const SIDE = 34, D = .9, latest = new Map(), rows = [], GS = [].concat(S.graph || []);
   const states = S.work.map(s => {
     const EQ = s.eq || S.eq || 300, y = S.rows[s.row], all = [], above = latest.get(s.row - 1);
     const look = r => { const [n, k] = r.split('.'); return latest.get(+n)?.find(o => o.k === k); };
@@ -61,7 +62,7 @@ function playSkill(S) {
     if (s.op === 'div') for (const o of all) o.rule = el('path', {stroke: 'var(--go)', 'stroke-width': 3});
     return out;
   });
-  states.forEach((s, i) => { s.off = states.slice(i + 1).find(n => n.row === s.row); s.done = s.aside ? undefined : states.find(n => n.row > s.row && !n.op && !n.aside); });
+  states.forEach((s, i) => { s.off = states.slice(i + 1).find(n => n.row === s.row); s.G = GS.find(g => g.at > (s.at || 0)) || (GS.length ? GS.at(-1) : S.check); s.done = s.aside ? undefined : states.find(n => n.row > s.row && !n.op && !n.aside); });
   // strike: a term cancelled or rejected. {at, row, k, no, part}. part: a \\htmlClass inside the term, such as a denominator.
   for (const k of S.strike || []) for (const s of states) if (s.row === k.row) for (const o of s.all) if (o.k === k.k) {
     const u = o.e.appendChild(document.createElement('u')); if (k.no) u.className = 'no';
@@ -70,17 +71,17 @@ function playSkill(S) {
   }
   const DIM = .5, C = S.check;
   function work(t) {
-    const g = G ? ease((t - G.at) / .9) : 0;
     for (const s of states) {
+      const G = s.G, g = G ? ease((t - G.at) / .9) : 0;   // the graph that ends this problem, or the check if there is no graph
       const dim = s.done ? mix(1, DIM, ease((t - s.done.at) / D)) : 1, gone = s.off ? t >= s.off.at : false, out = s.off ? ease((t - s.off.at) / D) : 0;
-      const first = G && s.row === 0, keep = G && (first || s.row === G.keep), bye = s.until ? 1 - ease((t - s.until) / .5) : 1;
+      const first = G && s.row === (G.row ?? 0), keep = G && (first || s.row === G.keep), bye = s.until ? 1 - ease((t - s.until) / .5) : 1;
       const left = (keep ? mix(dim, 1, g) : dim * (G ? 1 - ease((t - G.at) / .5) : 1)) * bye;
       const lift = G && s.row === G.keep ? (G.keepY - s.y) * g : first && G.goalY ? (G.goalY - s.y) * g : 0, c = C && G && s.row === G.keep ? ease((t - C.at) / .9) : 0;
       for (const o of s.all) {
         const u = s.at ? ease((t - s.at - (o.p.wait || (s.op && o.side === 'R' ? .6 : 0))) / (s.op ? .5 : D)) : ease(t / .5);
         const col = c && C.cols.find(q => q.k === o.k), side = c ? col ? (col.cx - o.x - o.w / 2) * c : 0 : 0;
         put(o.e, mix(o.sx ?? o.x, o.x, u) + side, mix(o.sy ?? o.y, o.y, u) + lift, (o.keep ? +(u > 0) : u) * (o.kept ? +!gone : 1 - out) * left * (c && !col ? 1 - c : 1));
-        if (first && o.side !== 'E') o.e.style.color = `color-mix(in srgb,var(--${o.side === 'L' ? 'a' : 'b'}) ${100 * g}%,var(--ink))`;
+        if (first && GS.length && o.side !== 'E') o.e.style.color = `color-mix(in srgb,var(--${o.side === 'L' ? 'a' : 'b'}) ${100 * g}%,var(--ink))`;
         for (const [at, e, w] of o.cut || []) { if (first) e.style.opacity = .9 * (1 - g); e.style.transform = `rotate(-${Math.max(12, 32 - w / 5)}deg) scaleX(${ease((t - at) / .4)})`; }
         if (o.rule) { o.rule.setAttribute('d', `M${o.line[0]} ${S.rows[s.row - 1] + 14}H${mix(o.line[0], o.line[1], u)}`); o.rule.style.opacity = u ? left : 0; }
       }
@@ -93,26 +94,28 @@ function playSkill(S) {
     return {...m, e: el('path', {d: `M${a} ${y}Q${(a + b) / 2} ${y - 10 - (b - a) * .24} ${b} ${y}`, fill: 'none', stroke: 'var(--go)', 'stroke-width': 3, 'stroke-linecap': 'round', pathLength: 1, 'stroke-dasharray': 1})};
   });
 
-  const graph = G ? makeGraph() : () => {}, figure = S.figure ? S.figure(geometry()) : () => {};
+  const graphs = GS.map(makeGraph), figure = S.figure ? S.figure(geometry()) : () => {};
   /* ---------- the graph, only at the end ----------
      goalY: where row 0 moves when the graph comes, if it does not already sit at the top.
+     ystep and xstep: the spacing of the grid and its numbers. xstep is 1 if left out.
      L and R: {f, from, gap, tag: [tex, x, y]}. gap: a vertical asymptote. points: [{at, x, L, R, across}]: both heights at x. Equal heights meet in one dot.
+     points can be left out, for lines that never meet. R.over: true draws the right side on top, for two sides that are the same line.
      across: true also carries the height over to the y-axis. */
-  function makeGraph() {
-  const [l, tp, w, h] = G.box || [50, 136, 500, 392], [x0, x1, y0, y1] = G.view, X = x => l + (x - x0) / (x1 - x0) * w, Y = y => tp + (y1 - y) / (y1 - y0) * h;
+  function makeGraph(G, n) {
+  const [l, tp, w, h] = G.box || [50, 136, 500, 392], [x0, x1, y0, y1] = G.view, X = x => l + (x - x0) / (x1 - x0) * w, Y = y => tp + (y1 - y) / (y1 - y0) * h, xs = G.xstep || 1;
   const all = el('g', {}), pic = el('g', {}, all), nums = [];
-  el('rect', {x: l, y: tp, width: w, height: h}, el('clipPath', {id: 'box'}));
-  for (let x = Math.ceil(x0); x <= x1; x++) { el('path', {d: `M${X(x)} ${tp}V${tp + h}`, stroke: 'var(--grid)', 'stroke-opacity': .3}, pic); if (x && x > x0 && x < x1 && !(G.skipX || []).includes(x)) nums.push([div('lab mut', String(x)), x, 'x']); }
+  el('rect', {x: l, y: tp, width: w, height: h}, el('clipPath', {id: 'box' + n}));
+  for (let x = Math.ceil(x0 / xs) * xs; x <= x1; x += xs) { el('path', {d: `M${X(x)} ${tp}V${tp + h}`, stroke: 'var(--grid)', 'stroke-opacity': .3}, pic); if (x && x > x0 && x < x1 && !(G.skipX || []).includes(x)) nums.push([div('lab mut', String(x)), x, 'x']); }
   for (let y = Math.ceil(y0 / G.ystep) * G.ystep; y <= y1; y += G.ystep) { el('path', {d: `M${l} ${Y(y)}H${l + w}`, stroke: 'var(--grid)', 'stroke-opacity': .3}, pic); if (y && y > y0 && y < y1 && !(G.skipY || []).includes(y)) nums.push([div('lab mut', String(y)), y, 'y']); }
   el('path', {d: `M${l} ${Y(0)}H${l + w}M${X(0)} ${tp}V${tp + h}`, stroke: 'var(--ink)', 'stroke-width': 2, fill: 'none'}, pic);
   for (const n of nums) { n[0].style.fontSize = '21px'; n.push(n[2] === 'x' ? X(n[1]) - n[0].offsetWidth / 2 : X(0) - n[0].offsetWidth - 8, n[2] === 'x' ? Y(0) + 9 : Y(n[1]) - n[0].offsetHeight / 2); }
-  const pts = G.points.map(p => ({...p, drop: el('path', {stroke: 'var(--ink)', 'stroke-width': 2.5, 'stroke-dasharray': '3 6'}, all), n: div('lab', String(p.x)), ...(p.across && {row: el('path', {stroke: 'var(--ink)', 'stroke-width': 2.5, 'stroke-dasharray': '3 6'}, all), m: div('lab', String(p.L))})}));
-  const curve = (c, col, dash) => ({...c, e: el('path', {fill: 'none', stroke: `var(--${col})`, 'stroke-width': 4.5, 'clip-path': 'url(#box)', ...(dash && {'stroke-dasharray': '14 7'})}, all), lab: div('lab ' + col, c.tag[0])});
-  const CR = curve(G.R, 'b', true), CL = curve(G.L, 'a');
+  const pts = (G.points || []).map(p => ({...p, drop: el('path', {stroke: 'var(--ink)', 'stroke-width': 2.5, 'stroke-dasharray': '3 6'}, all), n: div('lab', String(p.x)), ...(p.across && {row: el('path', {stroke: 'var(--ink)', 'stroke-width': 2.5, 'stroke-dasharray': '3 6'}, all), m: div('lab', String(p.L))})}));
+  const curve = (c, col, dash) => ({...c, e: el('path', {fill: 'none', stroke: `var(--${col})`, 'stroke-width': 4.5, 'clip-path': `url(#box${n})`, ...(dash && {'stroke-dasharray': '14 7'})}, all), lab: div('lab ' + col, c.tag[0])});
+  const CR = curve(G.R, 'b', true), CL = curve(G.L, 'a'); if (G.R.over) CL.e.after(CR.e);
   for (const p of pts) { p.dots = p.L === p.R ? [el('circle', {r: 9, fill: 'var(--ink)'}, all)] : [el('circle', {r: 8, fill: 'var(--a)'}, all), el('circle', {r: 8, fill: 'var(--b)'}, all)]; p.n.style.fontSize = '27px'; if (p.m) p.m.style.fontSize = '25px'; }
   if (G.gap !== undefined) el('path', {d: `M${X(G.gap)} ${tp}V${tp + h}`, stroke: 'var(--mut)', 'stroke-width': 2, 'stroke-dasharray': '6 6'}, pic);
   return t => {
-    const q = S.check ? 1 - ease((t - S.check.at) / .6) : 1, put = (e, x, y, o) => place(e, x, y, o * q); all.style.opacity = q;
+    const q = (S.check ? 1 - ease((t - S.check.at) / .6) : 1) * (G.until ? 1 - ease((t - G.until) / .5) : 1), put = (e, x, y, o) => place(e, x, y, o * q); all.style.opacity = q;
     const g = ease((t - G.at - .4) / .8); pic.style.opacity = g;
     for (const [e, v, axis, x, y] of nums) { const p = axis === 'x' && pts.find(p => p.x === v); put(e, x, y, g * (p ? 1 - ease((t - p.at - .6) / .4) : 1)); }
     for (const c of [CL, CR]) {
@@ -149,7 +152,8 @@ function playSkill(S) {
       at: (e, p, dx, dy, o) => { const [x, y] = pt(p); put(e, x - e.offsetWidth / 2 + dx, y - e.offsetHeight / 2 + dy, o); }};
   }
 
-  /* ---------- the check, after the graph ----------
+  /* ---------- the check, after the graph or in place of it ----------
+     Without a graph, give the check keep and keepY (and goalY), as for a graph.
      check: {at, size, cols: [{k, cx, lines: [[at, left, relation, right, y]], end: [at, tex, y]}]}. k is the answer that heads the column. */
   const lines = (S.check?.cols || []).flatMap(c => c.lines.map(([at, a, r, b, y]) => {
     const T = [a, r, b].map(s => { const e = div('tok', s, '<i></i>'); e.style.fontSize = (S.check.size || 31) + 'px'; return e; }), W = T.map(e => e.offsetWidth), x = c.cx - (W[0] + W[1] + W[2] + 20) / 2;
@@ -189,7 +193,7 @@ function playSkill(S) {
   });
   const endOf = i => S.beats[i + 1]?.at ?? END;
   function frame(t) {
-    work(t); graph(t); figure(t); check(t); if (K) take(t);
+    work(t); for (const g of graphs) g(t); figure(t); check(t); if (K) take(t);
     for (const m of arcs) { m.e.setAttribute('stroke-dashoffset', 1 - ease((t - m.at) / .6)); m.e.style.opacity = t > m.at ? 1 - ease((t - m.to) / .5) : 0; }
     const k = S.beats.findLastIndex(b => t >= b.at);
     const n = K && t >= END ? -2 : k;

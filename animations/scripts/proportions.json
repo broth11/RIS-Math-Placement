@@ -1,0 +1,60 @@
+{
+ "title": "Proportions",
+ "scenes": [
+  {
+   "scene": "the proportion",
+   "lines": [
+    {"from": 0, "to": 0.6, "say": "Here we have a proportion. n over fifteen is equal to four over six."},
+    {"from": 0.6, "to": 4, "say": "A proportion says that two ratios are equivalent, so we are looking for the value of n that makes these ratios equivalent."}
+   ]
+  },
+  {
+   "scene": "the factor",
+   "lines": [
+    {"from": 5, "to": 7.6, "say": "Let's compare the denominators. Fifteen divided by six is two point five,"},
+    {"from": 7.6, "to": 10, "say": "so six is multiplied by a factor of two point five."}
+   ]
+  },
+  {
+   "scene": "multiply the numerator",
+   "lines": [
+    {"from": 11, "to": 13.4, "say": "In equivalent ratios, both quantities are multiplied by the same factor."},
+    {"from": 13.4, "to": 17.4, "say": "Four times two point five is ten. Therefore, n equals ten."}
+   ]
+  },
+  {
+   "scene": "check the ratios",
+   "lines": [
+    {"from": 18.4, "to": 20.6, "say": "Let's substitute ten for n in the original proportion."},
+    {"from": 20.6, "to": 23.6, "say": "Ten over fifteen simplifies to two thirds, and four over six simplifies to two thirds."},
+    {"from": 23.6, "to": 27, "say": "This verifies that n equals ten is a solution. We call two thirds the constant of proportionality."}
+   ]
+  },
+  {
+   "scene": "cross products",
+   "lines": [
+    {"from": 28, "to": 30.4, "say": "We also could have solved this proportion by setting the cross products equal to each other."},
+    {"from": 30.4, "to": 33.4, "say": "The cross products are n times six, and fifteen times four,"},
+    {"from": 33.4, "to": 35.6, "say": "so six n is equal to sixty."},
+    {"from": 35.6, "to": 39.4, "say": "Six is multiplying n, so we divide both sides by six, and we get n equals ten again."}
+   ]
+  },
+  {
+   "scene": "adding the same amount",
+   "lines": [
+    {"from": 40.4, "to": 42.6, "say": "A common mistake is to add the same amount to both quantities."},
+    {"from": 42.6, "to": 46.4, "say": "Six plus nine is fifteen, and four plus nine is thirteen."},
+    {"from": 46.4, "to": 50, "say": "But thirteen over fifteen is not equal to four over six, so n equals thirteen is not a solution."}
+   ]
+  },
+  {
+   "scene": "takeaways",
+   "lines": [
+    {"from": 51, "to": 52.8, "say": "So remember."},
+    {"from": 52.8, "to": 53.9, "say": "Equivalent ratios have the same constant of proportionality."},
+    {"from": 53.9, "to": 55, "say": "We multiply both quantities by the same factor."},
+    {"from": 55, "to": 56.8, "say": "Adding the same amount to both quantities changes the ratio."}
+   ]
+  }
+ ]
+}

@@ -336,7 +336,7 @@ $$y = 3x + 6$$
 
 ## 5. Equations with fractions
 
-File: `equations-with-fractions.json`. 224 words, about 90 seconds. Example from: r1 page 3, Common mistake question
+File: `equations-with-fractions.json`. 230 words, about 90 seconds. Example from: r1 page 3, Common mistake question
 
 - **Key understanding:** Multiplying every term on both sides by the least common denominator eliminates the fractions.
 - **Common mistake:** Multiplying the fractions by 15 but not the integer term 2, which gives 3x + 2 = 5x and x = 1.
@@ -370,9 +370,9 @@ $$3x + 30 = 5x$$
 >
 > and fifteen times two is thirty.
 >
-> A common mistake is to leave the two as it is, because it is not a fraction. It is still a term, so we multiply it by fifteen.
+> A common mistake is to leave the two as it is, because it is not a fraction. Remember that we are multiplying the entire side by fifteen, and that affects each term.
 >
-> On the right-hand side, fifteen times x over three is five x.
+> On the right-hand side, fifteen times x over three cancels to become five x.
 
 **4. subtract 3x**, on screen: Subtract $3x$ from both sides.
 
@@ -430,7 +430,7 @@ $$x = 15$$
 
 ## 6. Proportions
 
-File: `proportions.json`. 234 words, about 95 seconds. Example from: g5 page 3, first written question
+File: `proportions.json`. 244 words, about 100 seconds. Example from: g5 page 3, first written question
 
 - **Key understanding:** Equivalent ratios have the same constant of proportionality, so both quantities are multiplied by the same factor.
 - **Common mistake:** Adding 9 to both quantities gives 13/15. The ratios are not equivalent, because 4/6 = 10/15.
@@ -474,7 +474,25 @@ $$\dfrac{4}{6} = \dfrac{2}{3}$$
 >
 > This verifies that n equals ten is a solution. We call two thirds the constant of proportionality.
 
-**5. adding the same amount**, on screen: Adding $9$ changes the ratio.
+**5. cross products**, on screen: Set the cross products equal.
+
+$$n \cdot 6 = 15 \cdot 4$$
+
+$$6n = 60$$
+
+$$\dfrac{6n}{6} = \dfrac{60}{6}$$
+
+$$n = 10$$
+
+> We also could have solved this proportion by setting the cross products equal to each other.
+>
+> The cross products are n times six, and fifteen times four,
+>
+> so six n is equal to sixty.
+>
+> Six is multiplying n, so we divide both sides by six, and we get n equals ten again.
+
+**6. adding the same amount**, on screen: Adding $9$ changes the ratio.
 
 $$6 + 9 = 15$$
 
@@ -487,20 +505,6 @@ $$\dfrac{13}{15} \ne \dfrac{4}{6}$$
 > Six plus nine is fifteen, and four plus nine is thirteen.
 >
 > But thirteen over fifteen is not equal to four over six, so n equals thirteen is not a solution.
-
-**6. graph the ratios**, on screen: Equivalent ratios are on one line.
-
-$$y = \dfrac{2}{3}x$$
-
-$$(6, 4), \; (15, 10)$$
-
-$$(15, 13)$$
-
-> Let's graph each ratio as a point, with the denominator as x and the numerator as y.
->
-> Equivalent ratios are on the same line through the origin.
->
-> The point fifteen, ten is on the line, but the point fifteen, thirteen is not.
 
 **7. takeaways**
 
