@@ -34,6 +34,7 @@ A cube has a volume of $216$ cm³. Its surface area is
 ~plan Undo the square, and remember that two numbers have the same square.
 >> $x = \pm\sqrt{144}$ || Take the square root of both sides. || M1
 ~rule Solving with even powers | $n = 2$, $k = 144$
+>> [[nl -14 14 2 | {-12} U {12}]] || Both numbers have the square $144$.
 >> $x = \pm12$ || Both a positive and a negative number work. || A1
 ~check Both $12^2$ and $(-12)^2$ equal $144$.
 = $x = \pm12$
@@ -167,6 +168,7 @@ Which set of side lengths gives a right triangle?
 - $6, 7, 9$ :: $36 + 49 = 85$, but $9^2 = 81$. ::: The sum of the smaller squares is a little too big here.
 - $5, 9, 11$ :: $25 + 81 = 106$, but $11^2 = 121$. ::: The two smaller squares fall short.
 ~plan Test each set by comparing the two shorter squares with the longest.
+>> [[geo auto 240 120 | poly 0,0 35,0 35,12 | side 35,0 0,0 35 | side 35,12 35,0 12 | side 0,0 35,12 37 | rt 35,0 0,0 35,12]] || The two shorter sides are the legs.
 >> $12^2 + 35^2 = 1369 = 37^2$ || Test the two shorter sides against the longest.
 ~rule Pythagorean converse | $a = 12$, $b = 35$, $c = 37$
 ~check The difference $1369 - 1225 = 144$ is $12^2$.

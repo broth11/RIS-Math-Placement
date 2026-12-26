@@ -86,6 +86,7 @@ A linear function has $f$ values $7$ at $x = 0$ and $13$ at $x = 3$. What is its
 - $3$ :: This is the change in $x$. ::: Gave the change in $x$ instead of the rate.
 - $7$ :: This is the starting value. ::: Gave the value at $x = 0$, not how fast it grows.
 ~plan Rate of change says how much $f$ grows for each step of $1$ in $x$.
+>> [[plot -1 5 -2 17 | grid | fn 2*x+7 | slope 0,7 3,13 | pt 0,7 nw (0, 7) | pt 3,13 nw (3, 13)]] || The rate of change is the rise divided by the run.
 >> $\dfrac{13 - 7}{3 - 0} = 2$ || Divide the change in $f$ by the change in $x$.
 ~rule Slope | the points $(0, 7)$ and $(3, 13)$
 ~check Three steps of $2$ from $7$ land on $13$.
@@ -107,6 +108,7 @@ To write a linear function from the table $x = 2, 3, 4$ and $y = 9, 13, 17$, wha
 - The $y$ value at $x = 2$ as the intercept :: $x = 2$ is not $0$. ::: Read a value at $x = 2$ as if it were at $x = 0$.
 - The average of the $x$ values :: It is not needed. ::: Averaged the inputs, which a linear rule never needs.
 ~plan A linear rule needs a slope and a starting value. Ask which one the table shows directly.
+>> [[plot -1 5 -2 19 | grid | fn 4*x+1 | slope 2,9 3,13 | pt 2,9 nw (2, 9) | pt 3,13 nw (3, 13)]] || One step across goes up $4$.
 >> $13 - 9 = 4$, so $m = 4$ || Find the slope from one step of $1$.
 ~rule Slope | rise $4$ over a step of $1$
 >> $9 = 4(2) + b$, so $b = 1$ || Then use one point to find the intercept.
@@ -137,6 +139,7 @@ The graph shows the water $w$ liters in a tank after $t$ minutes.
 
 (a) [2] Write $w$ as a function of $t$.
 ~plan Read the starting amount on the vertical axis, then find how fast the water level falls.
+>> [[plot 0 9 0 100 | fn -10*x+80 | slope 0,80 6,20 | pt 0,80 ne (0, 80) | pt 6,20 ne (6, 20) | xl time (min) | yl water (L)]]
 >> $\dfrac{20 - 80}{6 - 0} = -10$, start $80$ || Read two points and find the slope. || M1
 ~rule Slope | the points $(0, 80)$ and $(6, 20)$
 >> $w = 80 - 10t$ || Put the start value and the rate in. || A1
@@ -146,6 +149,7 @@ The graph shows the water $w$ liters in a tank after $t$ minutes.
 ?? 80-10*6==20
 (b) [2] When is the tank empty?
 ~plan An empty tank holds no water. Put that into the function and solve for the time.
+>> [[plot 0 9 0 100 | fn 80-10*x ; 0 8 | pt 8,0 ne (?, 0) | xl time (min) | yl water (L)]] || The tank is empty where the line meets the time axis.
 >> $0 = 80 - 10t$ || Set $w = 0$. || M1
 >> $t = 8$ minutes || Add $10t$ to both sides, then divide. || A1
 ~skip rule: this solves a two-step equation

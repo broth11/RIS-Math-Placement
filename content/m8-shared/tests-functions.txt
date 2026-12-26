@@ -46,6 +46,7 @@ Function $A$ is $y = 4x - 1$. Function $B$ is given by the table.
 ?? 2-1!=5-2
 (b) [2] Which function is greater when $x = 3$, and by how much?
 ~plan Work out each function at the same input, then compare.
+>> [[plot -1 5 -2 14 | grid | fn 4*x-1 | dots 0,1 1,2 2,5 3,10 | pt 3,11 nw A | tag 3,10 e B]] || Function A is the line. Function B is the separate points.
 >> $A$: $4(3) - 1 = 11$. $B$: $10$. || Find both values at $x = 3$. || M1
 >> $A$, by $1$ || Subtract. || A1
 ~skip rule: this reads and compares values
@@ -68,6 +69,7 @@ The side of a square is $s$ cm.
 (b) [2] Which is linear? Show how you know using $s = 1, 2, 3$.
 ~plan A linear function goes up by the same amount for each step of $1$ in $s$.
 >> $P = 4, 8, 12$ and $A = 1, 4, 9$ || Work out both for each side length. || M1
+>> [[plot 0 5 0 18 | fn 4*x ; 0 4.4 | fd x^2 ; 0 4.2 | dots 1,4 2,8 3,12 1,1 2,4 3,9 | tag 2,8 nw P | tag 3,9 se A | xl s]] || The points for $P$ are on a straight line. The points for $A$ are on a curve.
 >> Only $P$ is linear || $P$ goes up by $4$ each time, but $A$ does not go up by the same amount. || R1
 ~skip rule: this compares differences
 ~check The changes in $A$ are $3$ and then $5$.

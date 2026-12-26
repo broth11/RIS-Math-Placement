@@ -10,6 +10,7 @@
 A line passes through $\left(-\dfrac32, 1\right)$ and $\left(\dfrac12, -2\right)$.
 (a) [2] Find its slope.
 ~plan Slope is the change in $y$ divided by the change in $x$. Watch the two negatives.
+>> [[plot -4 4 -4 5 | grid | fn -1.5*x-1.25 | slope -1.5,1 0.5,-2 | pt -1.5,1 sw (−3/2, 1) | pt 0.5,-2 ne (1/2, −2)]]
 >> Slope $= \dfrac{-2 - 1}{\dfrac12 - \left(-\dfrac32\right)}$ || Substitute both points. || M1
 ~rule Slope | from $(-\tfrac32, 1)$ to $(\tfrac12, -2)$
 >> Slope $= -\dfrac32$ || The top is $-3$ and the bottom is $2$. || A1
@@ -30,6 +31,7 @@ A line passes through $\left(-\dfrac32, 1\right)$ and $\left(\dfrac12, -2\right)
 A line passes through $(-4, 5)$ and $(8, -4)$.
 (a) [3] Write its equation in slope-intercept form.
 ~plan Find the slope first. Then one point gives the intercept.
+>> [[plot -7 11 -6 8 | grid | fn -0.75*x+2 | slope -4,5 8,-4 | pt -4,5 ne (−4, 5) | pt 8,-4 ne (8, −4) | pt 0,2 ne (0, b)]] || Let $b$ be the $y$-intercept.
 >> Slope $= \dfrac{-4 - 5}{8 - (-4)} = -\dfrac34$ || Use the two points. || M1
 ~rule Slope | from $(-4, 5)$ to $(8, -4)$
 >> $5 = -\dfrac34 (-4) + b$ || Substitute one point into $y = mx + b$. || M1
@@ -57,6 +59,7 @@ Line $L$ is $3x + 4y = 8$.
 ?? R(-3,4)*R(4,3)==-1
 (b) [3] Find the equation of the line perpendicular to $L$ through $(6, -1)$.
 ~plan A slope from (a) and a point are ready for point-slope form.
+>> [[plot -3 10 -7 6 | grid | fn 2-0.75*x | fd 4/3*x-9 | pt 6,-1 se (6, −1) | tag -1,2.8 ne L]] || The dashed line goes through $(6, -1)$ and meets $L$ at a right angle.
 >> $y + 1 = \dfrac43 (x - 6)$ || Substitute into point-slope form. || M1
 ~rule Point-slope form | $x_1 = 6$, $y_1 = -1$
 >> $y + 1 = \dfrac43 x - 8$ || Multiply out the bracket. || M1
@@ -78,6 +81,7 @@ Line $M$ is parallel to $2x - 3y = 9$ and passes through $(-2, 4)$.
 ?? R(2,3)*3-3==-1
 (b) [2] Write the equation of $M$ in slope-intercept form.
 ~plan Use the slope from (a) with the point $M$ passes through.
+>> [[plot -10 7 -7 9 | grid | fn 2/3*x-3 | fd 2/3*x+16/3 | pt -2,4 nw (−2, 4)]] || The dashed line $M$ has the same slope and goes through $(-2, 4)$.
 >> $y - 4 = \dfrac23 (x + 2)$ || Use point-slope form. || M1
 ~rule Point-slope form | $x_1 = -2$, $y_1 = 4$
 >> $y = \dfrac23 x + \dfrac{16}{3}$ || Multiply out and add $4$. || A1
@@ -104,6 +108,7 @@ The line $kx + 3y = 12$ has a number $k$ that can change.
 ?? solve(k*x+3*n-12, n)==[4-k*x/3]
 (b) [2] Find $k$ so that the line is parallel to $y = 2x$.
 ~plan Parallel means equal slopes. The line $y = 2x$ has slope $2$.
+>> [[plot -5 5 -5 9 | grid | fn 2*x | fd 2*x+4 | pt 0,4 e (0, 4)]] || The dashed line always crosses the $y$-axis at $4$. Here it has turned until it is parallel.
 >> $-\dfrac k3 = 2$ || Set the two slopes equal. || M1
 ~rule Parallel lines | $m_1 = 2$
 >> $k = -6$ || Multiply by $-3$. || A1
@@ -112,6 +117,7 @@ The line $kx + 3y = 12$ has a number $k$ that can change.
 ?? -R(-6,3)==2
 (c) [2] Find $k$ so that the line is perpendicular to $y = 2x$.
 ~plan Perpendicular slopes are negative reciprocals, and the other slope is $2$.
+>> [[plot -5 5 -5 9 | grid | fn 2*x | fd 4-0.5*x | pt 0,4 ne (0, 4)]] || Now the dashed line has turned until it meets $y = 2x$ at a right angle.
 >> $-\dfrac k3 = -\dfrac12$ || The slopes must multiply to $-1$. || M1
 ~rule Perpendicular lines | $m_1 = 2$
 >> $k = \dfrac32$ || Multiply by $-3$. || A1

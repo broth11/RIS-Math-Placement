@@ -441,6 +441,10 @@ window.UNITS.f9={
        "y": "An even power removes the sign, so a positive and a negative number both give $k$."
       },
       {
+       "f": "[[nl -5 5 1 | {-3} U {3}]]",
+       "c": "Two numbers have the square $9$."
+      },
+      {
        "k": "Five times $9$ is $45$, whether $x$ is $3$ or $-3$."
       }
      ],
@@ -590,6 +594,10 @@ window.UNITS.f9={
           ]
          ],
          "y": "An even power removes the sign, so a positive and a negative number both give $k$."
+        },
+        {
+         "f": "[[nl -9 9 1 | {-7} U {7}]]",
+         "c": "Two numbers have the square $49$."
         },
         {
          "k": "Both $7 \\times 7$ and $(-7) \\times (-7)$ make $49$."
@@ -844,6 +852,10 @@ window.UNITS.f9={
      "sol": [
       {
        "p": "A perfect square here comes from $(x + 9)^2$ or $(x - 9)^2$, so expand both."
+      },
+      {
+       "f": "[[area x 9 | x 9 | x² 9x ; 9x 81]]",
+       "c": "The two middle boxes give $18x$. With $-9$ on both sides they give $-18x$."
       },
       {
        "w": "$b = \\pm 2\\sqrt{81}$",
@@ -1619,6 +1631,10 @@ window.UNITS.f9={
        "p": "At a shared point both equations give the same $y$."
       },
       {
+       "f": "[[plot -6 11 -10 80 | fn x^2 | fd 5*x+24 | pt -3,9 nw | pt 8,64 nw]]",
+       "c": "At a crossing the two $y$-values are equal, so set the two expressions equal."
+      },
+      {
        "w": "$x^2 - 5x - 24 = 0$",
        "r": "Set the expressions equal.",
        "rules": [
@@ -1669,6 +1685,10 @@ window.UNITS.f9={
      "sol": [
       {
        "p": "A system has two unknowns, so each answer needs both."
+      },
+      {
+       "f": "[[plot -6 11 -10 80 | fn x^2 | fd 5*x+24 | pt -3,9 nw (−3, ?) | pt 8,64 nw (8, ?)]]",
+       "c": "A solution of the system is a point, so it needs a $y$-value."
       },
       {
        "w": "$(-3)^2 = 9$ and $8^2 = 64$",
@@ -2010,6 +2030,10 @@ window.UNITS.f9={
      "y": "An even power removes the sign, so a positive and a negative number both give $k$."
     },
     {
+     "f": "[[nl -10 10 1 | {-9} U {9}]]",
+     "c": ""
+    },
+    {
      "k": "Multiplying $-9$ by itself gives $81$, so the negative root is genuine."
     }
    ],
@@ -2052,6 +2076,10 @@ window.UNITS.f9={
    "sol": [
     {
      "p": "Halve the coefficient of $x$, then square that half."
+    },
+    {
+     "f": "[[area x 7 | x 7 | x² 7x ; 7x ?]]",
+     "c": "Share $14x$ between two boxes. The corner is missing."
     },
     {
      "w": "$\\left(\\dfrac{14}{2}\\right)^2 = 7^2 = 49$",
@@ -2120,6 +2148,10 @@ window.UNITS.f9={
       ]
      ],
      "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
+    },
+    {
+     "f": "[[plot -5 3 -1 13 | grid | fn x^2+2*x+7 | pt -1,6 se]]",
+     "c": "The graph never reaches the $x$-axis, so there is no real solution."
     },
     {
      "k": "The function equals $(x + 1)^2 + 6$, which is never below $6$."
@@ -2271,6 +2303,10 @@ window.UNITS.f9={
        "m": "M1"
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −3 | seg 1,-0.15 1,0.15 | name 1,-0.65 −2 | seg 2,-0.15 2,0.15 | name 2,-0.65 −1 | seg 3,-0.15 3,0.15 | name 3,-0.65 0 | seg 4,-0.15 4,0.15 | name 4,-0.65 1 | seg 5,-0.15 5,0.15 | name 5,-0.65 2 | seg 6,-0.15 6,0.15 | name 6,-0.65 3 | seg 7,-0.15 7,0.15 | name 7,-0.65 4 | seg 8,-0.15 8,0.15 | name 8,-0.65 5 | seg 9,-0.15 9,0.15 | name 9,-0.65 6 | seg 10,-0.15 10,0.15 | name 10,-0.65 7 | seg 11,-0.15 11,0.15 | name 11,-0.65 8 | seg 12,-0.15 12,0.15 | name 12,-0.65 9 | arr 6,0.75 11,0.75 | name 8.5,1.25 5 | dot 6,0 | dot 11,0 | dot 1,0 | arr 6,0.75 1,0.75 | name 3.5,1.25 5]]",
+       "c": "$x$ is $5$ away from $3$, on either side."
+      },
+      {
        "w": "$x - 3 = \\pm 5$",
        "r": "Take both square roots.",
        "m": "M1",
@@ -2315,6 +2351,10 @@ window.UNITS.f9={
      "sol": [
       {
        "p": "The number on $x^2$ is already $1$, so add the square of half of $10$."
+      },
+      {
+       "f": "[[area x 5 | x 5 | x² 5x ; 5x ?]]",
+       "c": "Share $10x$ between two boxes. The missing corner is $5 \\times 5$."
       },
       {
        "w": "$x^2 + 10x + 25 = 11 + 25$",
@@ -2389,6 +2429,10 @@ window.UNITS.f9={
        "w": "$x = 2.69$ or $x = -0.19$",
        "r": "Work out both values.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -2 5 -6 8 | grid | fn 2*x^2-5*x-1 | pt -0.186,0 sw −0.19 | pt 2.686,0 se 2.69]]",
+       "c": "The graph crosses the $x$-axis at the two solutions."
       },
       {
        "k": "The two answers add to $2.5$, which is $5$ divided by $2$."
@@ -2482,6 +2526,10 @@ window.UNITS.f9={
        "p": "Ground level is $h = 0$, and a common factor makes the equation easy."
       },
       {
+       "f": "[[plot 0 4 0 25 | fn -5*x^2+10*x+15 ; 0 3 | pt 0,15 nw | pt 3,0 ne (?, 0) | xl t (s) | yl h (m)]]",
+       "c": ""
+      },
+      {
        "w": "$-5(t - 3)(t + 1) = 0$",
        "r": "Set $h = 0$ and factor.",
        "m": "M1",
@@ -2514,6 +2562,10 @@ window.UNITS.f9={
        "p": "The highest point is the vertex, found from the axis."
       },
       {
+       "f": "[[plot 0 4 0 25 | fn -5*x^2+10*x+15 ; 0 3 | va 1 | pt 1,20 ne (?, ?) | xl t (s) | yl h (m)]]",
+       "c": "The highest point is on the axis of symmetry."
+      },
+      {
        "w": "$t = -\\dfrac{10}{2(-5)} = 1$",
        "r": "Find the axis of symmetry.",
        "m": "M1",
@@ -2544,6 +2596,10 @@ window.UNITS.f9={
      "sol": [
       {
        "p": "Set the height to $10$ and tidy the equation before using the formula."
+      },
+      {
+       "f": "[[plot 0 4 0 25 | fn -5*x^2+10*x+15 ; 0 3 | ha 10 | pt 2.414,10 ne (?, 10) | xl t (s) | yl h (m)]]",
+       "c": "There is one crossing, because the ball starts above $10$ m."
       },
       {
        "w": "$t^2 - 2t - 1 = 0$, so $t = \\dfrac{2 \\pm \\sqrt{8}}{2}$",
@@ -2631,6 +2687,10 @@ window.UNITS.f9={
      "sol": [
       {
        "p": "Add the corner that makes the left side a square."
+      },
+      {
+       "f": "[[area x 3 | x 3 | x² 3x ; 3x ?]]",
+       "c": "Share $6x$ between two boxes. The missing corner is $3 \\times 3$."
       },
       {
        "w": "$x^2 + 6x + 9 = 49$",
@@ -2793,6 +2853,10 @@ window.UNITS.f9={
      "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
     },
     {
+     "f": "[[plot 0 10 -2 9 | grid | fn (x-5)^2 | pt 5,0 s (5, 0)]]",
+     "c": "The graph touches the $x$-axis at one point."
+    },
+    {
      "k": "Expanded, it is $x^2 - 10x + 25 = 0$, whose discriminant is $100 - 100 = 0$."
     }
    ],
@@ -2835,6 +2899,10 @@ window.UNITS.f9={
    "sol": [
     {
      "p": "Move the constant first, then add the same corner to both sides."
+    },
+    {
+     "f": "[[area x 4 | x 4 | x² 4x ; 4x ?]]",
+     "c": "Share $8x$ between two boxes. The missing corner is $4 \\times 4$."
     },
     {
      "w": "$x^2 + 8x + 16 = 5 + 16$",
@@ -3037,6 +3105,10 @@ window.UNITS.f9={
        "p": "Replace $h$ by $35$ and solve for the time."
       },
       {
+       "f": "[[plot 0 5 0 90 | fn 80-5*x^2 ; 0 4 | ha 35 | guide 3,0 3,35 | pt 3,35 ne (?, 35) | xl t (s) | yl h (m)]]",
+       "c": ""
+      },
+      {
        "w": "$80 - 5t^2 = 35$",
        "r": "Set the height equal to $35$.",
        "m": "M1"
@@ -3086,6 +3158,10 @@ window.UNITS.f9={
      "sol": [
       {
        "p": "Call the width $w$, write the area and complete the square."
+      },
+      {
+       "f": "[[area w 4 | w 4 | w² 4w ; 4w ?]]",
+       "c": "Share $8w$ between two boxes. The missing corner is $4 \\times 4$."
       },
       {
        "w": "$w^2 + 8w + 16 = 33 + 16$",
@@ -3290,6 +3366,10 @@ window.UNITS.f9={
        "p": "The greatest height is at the vertex, on the axis of symmetry."
       },
       {
+       "f": "[[plot 0 5 0 7 | fn -x^2+4*x+1 ; 0 4.236 | va 2 | pt 2,5 ne (2, ?) | xl x (m) | yl h (m)]]",
+       "c": ""
+      },
+      {
        "w": "$x = -\\dfrac{4}{2(-1)} = 2$",
        "r": "Find the axis of symmetry.",
        "m": "M1",
@@ -3322,6 +3402,10 @@ window.UNITS.f9={
        "p": "The water lands when the height is $0$, and only a positive distance counts."
       },
       {
+       "f": "[[plot 0 5 0 7 | fn -x^2+4*x+1 ; 0 4.236 | pt 0,1 nw | pt 4.236,0 n (?, 0) | xl x (m) | yl h (m)]]",
+       "c": ""
+      },
+      {
        "w": "$x = \\dfrac{-4 \\pm \\sqrt{16 + 4}}{-2}$",
        "r": "Set $h = 0$ and use the formula.",
        "m": "M1",
@@ -3352,6 +3436,10 @@ window.UNITS.f9={
      "sol": [
       {
        "p": "Set the height to $4$ and solve the resulting quadratic."
+      },
+      {
+       "f": "[[plot 0 5 0 7 | fn -x^2+4*x+1 ; 0 4.236 | ha 4 | pt 1,4 nw (?, 4) | pt 3,4 ne (?, 4) | xl x (m) | yl h (m)]]",
+       "c": ""
       },
       {
        "w": "$x^2 - 4x + 3 = 0$",
@@ -3399,6 +3487,10 @@ window.UNITS.f9={
      "sol": [
       {
        "p": "A path on all sides adds $x$ twice to each dimension."
+      },
+      {
+       "f": "[[geo auto 260 210 | poly 0,0 14,0 14,10 0,10 | part 2,2 12,2 12,8 2,8 | name 7,5 lawn | dim 2,0 0,0 x | dim 12,0 2,0 10 | dim 14,0 12,0 x | dim 14,2 14,0 x | dim 14,8 14,2 6 | dim 14,10 14,8 x | seg 1,-1.943 1,-1.943 | seg 7,-1.943 7,-1.943 | seg 13,-1.943 13,-1.943 | seg 15.943,1 15.943,1 | seg 15.943,5 15.943,5 | seg 15.943,9 15.943,9]]",
+       "c": "The path adds $x$ at both ends of each side."
       },
       {
        "w": "$(10 + 2x)(6 + 2x)$",

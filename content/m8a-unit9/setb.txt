@@ -20,6 +20,7 @@ Which equation has exactly one real solution?
 - $x^2 - 5 = 0$ :: It has $x = \pm\sqrt5$. ::: Moving the $5$ gives a positive target, which two numbers reach.
 ~plan One solution occurs when a square must equal $0$.
 >> $x - 5 = 0$ || Only zero has a square of zero.
+>> [[plot 0 10 -2 9 | grid | fn (x-5)^2 | pt 5,0 s (5, 0)]] || The graph touches the $x$-axis at one point.
 ~rule Zero product property | both factors are $x - 5$
 ~check Expanded, it is $x^2 - 10x + 25 = 0$, whose discriminant is $100 - 100 = 0$.
 ?? (5-5)**2==0
@@ -30,6 +31,7 @@ Completing the square turns $x^2 + 8x - 5 = 0$ into
 - $(x + 8)^2 = 69$ :: Halve $8$ first. ::: Used $8$ inside the bracket instead of its half.
 - $(x + 4)^2 = -11$ :: Move $-5$ across as $+5$. ::: Moved $-5$ across without changing its sign.
 ~plan Move the constant first, then add the same corner to both sides.
+>> [[area x 4 | x 4 | x² 4x ; 4x ?]] || Share $8x$ between two boxes. The missing corner is $4 \times 4$.
 >> $x^2 + 8x + 16 = 5 + 16$ || Move the constant and add $16$ to both sides.
 ~rule Completing the square | the number on $x$ is $8$, so the corner is $16$
 ~check Subtracting $21$ from $(x + 4)^2$ returns $x^2 + 8x - 5$.
@@ -77,6 +79,7 @@ A stone is dropped from $80$ m. Its height after $t$ seconds is $h = 80 - 5t^2$.
 
 (a) [3] When is the stone $35$ m above the ground?
 ~plan Replace $h$ by $35$ and solve for the time.
+>> [[plot 0 5 0 90 | fn 80-5*x^2 ; 0 4 | ha 35 | guide 3,0 3,35 | pt 3,35 ne (?, 35) | xl t (s) | yl h (m)]]
 >> $80 - 5t^2 = 35$ || Set the height equal to $35$. || M1
 >> $t^2 = 9$ || Subtract $80$, then divide by $-5$. || M1
 >> $t = 3$ s || Time cannot be negative. || A1
@@ -91,6 +94,7 @@ A rug is $8$ dm longer than it is wide. Its area is $33$ dm².
 
 (a) [3] Find the width by completing the square.
 ~plan Call the width $w$, write the area and complete the square.
+>> [[area w 4 | w 4 | w² 4w ; 4w ?]] || Share $8w$ between two boxes. The missing corner is $4 \times 4$.
 >> $w^2 + 8w + 16 = 33 + 16$ || Write $w(w + 8) = 33$ and add $16$ to both sides. || M1
 ~rule Area of a rectangle | the width is $w$ and the length is $w + 8$
 ~rule Completing the square | the number on $w$ is $8$
@@ -144,6 +148,7 @@ The height in meters of a jet of water, $x$ m from the nozzle, is $h = -x^2 + 4x
 
 (a) [2] Find the greatest height.
 ~plan The greatest height is at the vertex, on the axis of symmetry.
+>> [[plot 0 5 0 7 | fn -x^2+4*x+1 ; 0 4.236 | va 2 | pt 2,5 ne (2, ?) | xl x (m) | yl h (m)]]
 >> $x = -\dfrac{4}{2(-1)} = 2$ || Find the axis of symmetry. || M1
 ~rule Axis of symmetry | $a = -1$, $b = 4$
 >> $h = -4 + 8 + 1 = 5$ m || Put $x = 2$ into the function. || A1
@@ -152,6 +157,7 @@ The height in meters of a jet of water, $x$ m from the nozzle, is $h = -x^2 + 4x
 ?? -4+8+1==5
 (b) [2] How far away does the water land? Round to two decimal places.
 ~plan The water lands when the height is $0$, and only a positive distance counts.
+>> [[plot 0 5 0 7 | fn -x^2+4*x+1 ; 0 4.236 | pt 0,1 nw | pt 4.236,0 n (?, 0) | xl x (m) | yl h (m)]]
 >> $x = \dfrac{-4 \pm \sqrt{16 + 4}}{-2}$ || Set $h = 0$ and use the formula. || M1
 ~rule Quadratic formula | $a = -1$, $b = 4$, $c = 1$
 >> $x = 4.24$ m || Reject the negative value. || A1
@@ -160,6 +166,7 @@ The height in meters of a jet of water, $x$ m from the nozzle, is $h = -x^2 + 4x
 ?? near((2+sqrt(5)).evalf(),4.24,0.005)
 (c) [2] At what distances is the water $4$ m high?
 ~plan Set the height to $4$ and solve the resulting quadratic.
+>> [[plot 0 5 0 7 | fn -x^2+4*x+1 ; 0 4.236 | ha 4 | pt 1,4 nw (?, 4) | pt 3,4 ne (?, 4) | xl x (m) | yl h (m)]]
 >> $x^2 - 4x + 3 = 0$ || Set $h = 4$ and make one side zero. || M1
 >> $x = 1$ m and $x = 3$ m || Factor as $(x - 1)(x - 3)$. || A1
 ~rule Zero product property | $x - 1 = 0$ or $x - 3 = 0$
@@ -173,6 +180,7 @@ A lawn is $10$ m by $6$ m. A path $x$ m wide goes all around it. The lawn and pa
 
 (a) [2] Write an equation for $x$.
 ~plan A path on all sides adds $x$ twice to each dimension.
+>> [[geo auto 260 210 | poly 0,0 14,0 14,10 0,10 | part 2,2 12,2 12,8 2,8 | name 7,5 lawn | dim 2,0 0,0 x | dim 12,0 2,0 10 | dim 14,0 12,0 x | dim 14,2 14,0 x | dim 14,8 14,2 6 | dim 14,10 14,8 x | seg 1,-1.943 1,-1.943 | seg 7,-1.943 7,-1.943 | seg 13,-1.943 13,-1.943 | seg 15.943,1 15.943,1 | seg 15.943,5 15.943,5 | seg 15.943,9 15.943,9]] || The path adds $x$ at both ends of each side.
 >> $(10 + 2x)(6 + 2x)$ || The path adds $x$ on both sides of each length. || M1
 >> $(10 + 2x)(6 + 2x) = 140$ || Set the product equal to the total area. || A1
 ~rule Area of a rectangle | the outer rectangle is $10 + 2x$ by $6 + 2x$

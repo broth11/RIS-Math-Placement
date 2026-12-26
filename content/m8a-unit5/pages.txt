@@ -7,6 +7,7 @@ The domain of a function is the set of all
 - points on the graph :: The domain holds only the $x$-values. ::: Took the whole points rather than their $x$-values.
 - slopes :: A slope is not an input. ::: Mixed up an input with a slope.
 ~plan The two words name the two sides of a function: what goes in and what comes out.
+>> [[map 1 2 3 | 5 8 | 1>5 2>8 3>8 | Domain ; Range]]
 >> Domain $=$ inputs, range $=$ outputs || Recall the two words.
 ~rule Domain and range | the question asks for the domain
 ~check In $y = 2x$ the numbers you choose for $x$ make up the domain.
@@ -17,6 +18,7 @@ What is the range of $\{(-1, 4), (0, 4), (2, 7)\}$?
 - $\{4, 4, 7\}$ :: A set does not repeat values. ::: Kept a repeated value in a set.
 - $4 \le y \le 7$ :: Only two values occur. ::: Filled in values that never occur.
 ~plan The range is made of the second number in each pair.
+>> [[map -1 0 2 | 4 7 | -1>4 0>4 2>7 | Input ; Output]] || The output $4$ is listed once.
 >> Outputs: $4, 4, 7$ || Collect the $y$-values and remove repeats.
 ~rule Domain and range | the range is asked
 ~check Three pairs can give at most three outputs, and two of these are the same.
@@ -30,6 +32,7 @@ A segment runs from $(-2, 1)$ to $(3, 6)$. A student writes the domain as $1 \le
 - The domain is all real numbers :: The segment has ends. ::: Ignored that the segment stops at both ends.
 - Nothing is wrong :: The $x$-values of the endpoints are $-2$ and $3$. ::: Took the $y$-values for the $x$-values.
 ~plan Look along the $x$-axis: where does the segment start and where does it stop?
+>> [[plot -4 5 -1 8 | grid | seg -2,1 3,6 cc | guide -2,0 -2,1 | guide 3,0 3,6 | seg -2,0 3,0 cc]] || The domain is the shadow of the segment on the $x$-axis.
 >> Domain: $-2 \le x \le 3$ || Read the leftmost and rightmost points.
 ~rule Domain and range | a segment from $x = -2$ to $x = 3$
 ~check The ends $(-2, 1)$ and $(3, 6)$ have $x$-values $-2$ and $3$.
@@ -89,6 +92,7 @@ A discrete domain
 - has no values :: A domain holds the inputs. ::: Thought that gaps mean there is nothing there.
 - is always negative :: The type does not depend on sign. ::: Linked the type with the sign of the numbers.
 ~plan Recall the two kinds of domain and picture their graphs.
+>> [[plot 0 7 0 8 | dots 1,2 2,3 3,4 4,5 5,6 6,7]]
 >> Separate values, so the graph is dots || Recall the two types.
 ~rule Discrete or continuous | separate values
 ~check The number of pets in a home can be $0, 1$ or $2$, never $1.5$.
@@ -116,6 +120,7 @@ A student draws a line through the graph of the cost of $n$ movie tickets. What 
 @@frq Basic | Classify
 (a) [2] A rental costs $40x$ baht for $x$ bikes. Is the domain discrete or continuous? Explain.
 ~plan Decide what $x$ stands for, then ask whether fractions of it are possible.
+>> [[plot 0 6 0 240 | dots 0,0 1,40 2,80 3,120 4,160 5,200 | xl bikes | yl cost (baht)]] || There is no point between $1$ bike and $2$ bikes.
 >> $x$ counts bikes || Ask what $x$ measures. || M1
 >> Discrete || Bikes come in whole numbers. || A1
 ~rule Discrete or continuous | a count
@@ -124,6 +129,7 @@ A student draws a line through the graph of the cost of $n$ movie tickets. What 
 ?? 40*3==120
 (b) [2] A tap fills $7x$ liters after $x$ minutes. Is the domain discrete or continuous?
 ~plan The same question for time: can it take values between whole minutes?
+>> [[plot 0 6 0 40 | fn 7*x ; 0 5.5 | xl time (min) | yl water (L)]] || Every time along the axis has a point on the graph.
 >> $x$ measures time || Ask what $x$ measures. || M1
 >> Continuous || Time takes every value in an interval. || A1
 ~rule Discrete or continuous | a measurement
@@ -173,6 +179,7 @@ $f(4) = 9$ means
 - the input $9$ gives the output $4$ :: The input is inside the brackets. ::: Swapped the input with the output.
 - the slope is $\dfrac94$ :: One value does not give a slope. ::: Took one value for a slope.
 ~plan Read the notation from the inside: what goes in and what comes out.
+>> [[plot 0 8 0 13 | fn 2*x+1 | guide 4,0 4,9 | guide 0,9 4,9 | pt 4,9 nw (4, 9) | noxt | noyt]] || One function with this value: the input is on the $x$-axis and the output is on the $y$-axis.
 >> $(x, f(x)) = (4, 9)$ || Read input and output.
 ~rule Function notation | $a = 4$
 ~check For $f(x) = 2x + 1$, putting in $4$ does give $9$.
@@ -327,6 +334,7 @@ To find the $n$th term of $9, 17, 25, \ldots$, first find
 - the ratio $\dfrac{17}{9}$ :: The sequence adds, it does not multiply. ::: Looked for a ratio, which belongs to multiplying patterns.
 - the largest term :: There is no largest term. ::: Looked for a largest term in an endless list.
 ~plan The formula for the $n$th term needs a start and a step.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 1 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 9 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 17 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 25 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 33 | seg 12,-0.15 12,0.15 | name 12,-0.65 41 | arr 2.4,0.75 4.8,0.75 | name 3.6,1.25 +8 | arr 4.8,0.75 7.2,0.75 | name 6,1.25 +8 | dash 4.8,0 4.8,0.75 | arr 7.2,0.75 9.6,0.75 | name 8.4,1.25 +8 | dash 7.2,0 7.2,0.75 | arr 9.6,0.75 12,0.75 | name 10.8,1.25 +8 | dash 9.6,0 9.6,0.75 | dot 2.4,0 | dot 4.8,0 | dot 7.2,0]] || Every jump is the same size.
 >> $17 - 9 = 25 - 17 = 8$ || Subtract consecutive terms.
 ~rule Arithmetic sequence | $a_1 = 9$
 ~check Adding $8$ to $25$ continues the list with $33$.
@@ -346,6 +354,7 @@ For $5, 9, 13, \ldots$ a student writes $a_n = 4n + 5$. What is wrong?
 The sequence is $2, -5, -12, -19, \ldots$
 (a) [1] Find the common difference.
 ~plan The difference is any term minus the one before it.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −33 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 −26 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 −19 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 −12 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 −5 | seg 12,-0.15 12,0.15 | name 12,-0.65 2 | arr 12,0.75 9.6,0.75 | name 10.8,1.25 d | arr 9.6,0.75 7.2,0.75 | name 8.4,1.25 d | dash 9.6,0 9.6,0.75 | arr 7.2,0.75 4.8,0.75 | name 6,1.25 d | dash 7.2,0 7.2,0.75 | arr 4.8,0.75 2.4,0.75 | name 3.6,1.25 d | dash 4.8,0 4.8,0.75 | arr 2.4,0.75 0,0.75 | name 1.2,1.25 d | dash 2.4,0 2.4,0.75 | dot 12,0 | dot 9.6,0 | dot 7.2,0 | dot 4.8,0]] || Let $d$ be the common difference. The jumps go to the left, so it is negative.
 >> $d = -5 - 2 = -7$ || Let $d$ be the common difference, and subtract consecutive terms. || A1
 ~rule Arithmetic sequence | $d$ is the step
 ~check The next pair agrees: $-12 - (-5) = -7$.

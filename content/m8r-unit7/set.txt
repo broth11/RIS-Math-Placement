@@ -11,6 +11,7 @@ Which is closest to $\sqrt{70}$?
 ~plan Narrow it to two whole numbers, then square the choices and compare with $70$.
 >> $8^2 = 64$ and $9^2 = 81$, so it is between $8$ and $9$ || Find the nearby perfect squares.
 ~rule Meaning of an nth root | $64 < 70 < 81$
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 8 | seg 1.2,-0.15 1.2,0.15 | seg 2.4,-0.15 2.4,0.15 | seg 3.6,-0.15 3.6,0.15 | seg 4.8,-0.15 4.8,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 8.5 | seg 7.2,-0.15 7.2,0.15 | seg 8.4,-0.15 8.4,0.15 | seg 9.6,-0.15 9.6,0.15 | seg 10.8,-0.15 10.8,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 9 | dot 4.399,0 | name 4.399,0.7 √70]]
 >> $8.4^2 = 70.56$ is closest || Square the choices.
 ~skip rule: this compares the squares
 ~check The misses are $0.56$ for $8.4$ against $4.39$ for $8.1$.
@@ -26,6 +27,7 @@ Which number is a natural number?
 ~plan Simplify each number and look for a counting number.
 >> $\sqrt{49} = 7$ || Take the square root.
 ~rule Meaning of an nth root | $7^2 = 49$
+>> [[geo auto 330 170 | plain 0,0 10,0 10,5 0,5 | poly 0.35,0.35 6.75,0.35 6.75,4.05 0.35,4.05 | part 0.7,0.7 3.7,0.7 3.7,3.1 0.7,3.1 | plain 10.6,0 15,0 15,5 10.6,5 | name 5,4.5 rational | name 3.5,3.5 integer | name 2.2,2.6 natural | name 12.8,4.5 irrational | dot 1.85,1.5 | tag 1.85,1.5 e 7]]
 >> $7$ is natural || Match it to the counting numbers.
 ~rule Sets of numbers | $7$ is one of $1, 2, 3, \ldots$
 ~check You can count seven objects, but not $-3$ or $3.5$ of them.
@@ -44,6 +46,7 @@ Which number is a natural number?
 (b) [2] Write $\sqrt{45}$, $6.5$ and $\dfrac{27}{4}$ in order from least to greatest.
 ~plan Change all three numbers to decimals, then they are easy to compare.
 >> $\sqrt{45} \approx 6.71$ and $\dfrac{27}{4} = 6.75$ || Write each as a decimal. || M1
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 6.4 | seg 1.5,-0.15 1.5,0.15 | seg 3,-0.15 3,0.15 | name 3,-0.65 6.5 | seg 4.5,-0.15 4.5,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 6.6 | seg 7.5,-0.15 7.5,0.15 | seg 9,-0.15 9,0.15 | name 9,-0.65 6.7 | seg 10.5,-0.15 10.5,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 6.8 | dot 3,0 | name 3,0.7 6.5 | dot 9.246,0 | name 9.246,1.4 √45 | dot 10.5,0 | name 10.5,0.7 27/4]]
 >> $6.5, \sqrt{45}, \dfrac{27}{4}$ || Put them in order. || A1
 ~skip rule: these convert and sort
 ~check Squared, the three are $42.25$, $45$ and $45.5625$.
@@ -56,6 +59,7 @@ Which number is a natural number?
 ~plan Simplify the fraction before naming its sets.
 >> $-\dfrac{12}{4} = -3$ || Divide $12$ by $4$ and keep the minus sign. || M1
 ~skip rule: this is a division
+>> [[geo auto 330 170 | plain 0,0 10,0 10,5 0,5 | poly 0.35,0.35 6.75,0.35 6.75,4.05 0.35,4.05 | part 0.7,0.7 3.7,0.7 3.7,3.1 0.7,3.1 | plain 10.6,0 15,0 15,5 10.6,5 | name 5,4.5 rational | name 3.5,3.5 integer | name 2.2,2.6 natural | name 12.8,4.5 irrational | dot 4.95,1.9 | tag 4.95,1.9 e −3]] || An integer is also a rational number.
 >> Integer and rational || A negative whole number is not natural. || A1
 ~rule Sets of numbers | $-3$ is below $1$
 ~check $-3 = \dfrac{-3}{1}$, a ratio of integers.

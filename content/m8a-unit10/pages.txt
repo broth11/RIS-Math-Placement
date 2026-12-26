@@ -97,6 +97,7 @@ To solve $\sqrt{x - 5} = 4$,
 - add $5$ to the right side first :: The $-5$ is under the root. ::: The $-5$ is trapped under the root until both sides are squared.
 ~plan Squaring undoes a square root, and it must be done to both sides.
 >> $x - 5 = 16$ || Square both sides.
+>> [[plot 0 28 -1 6 | fn (x-5)^0.5 ; 5 27 | ha 4 | pt 21,4 nw (21, 4)]] || The graph of $y = \sqrt{x - 5}$ reaches $4$ at $x = 21$.
 ~rule Meaning of an nth root | $\sqrt{x - 5} = 4$ means $x - 5 = 4^2$
 ~check This gives $x = 21$, and the root of $16$ is indeed $4$.
 ?? sqrt(21-5)==4
@@ -215,6 +216,7 @@ The points are $A(1, 7)$, $B(4, 13)$ and $C(6, -5)$.
 
 (a) [3] Find the three side lengths exactly.
 ~plan Each side is the hypotenuse of a right triangle whose legs are the differences in $x$ and $y$.
+>> [[plot -9 17 -6 14 | poly 1,7 4,13 6,-5 | guide 1,7 4,7 | guide 4,7 4,13 | guide 1,7 1,-5 | guide 1,-5 6,-5 | tag 2.5,7 s 3 | tag 4,9 e 6 | tag 1,1 w 12 | tag 3.5,-5 s 5 | pt 1,7 w A | pt 4,13 e B | pt 6,-5 e C]] || Each side is the hypotenuse of a right triangle along the grid.
 >> $AB = \sqrt{9 + 36} = \sqrt{45}$ || Use the distance formula. || M1
 ~rule Distance formula | the differences are $3$ and $6$
 >> $AC = \sqrt{25 + 144} = 13$ || Do the same for $AC$. || A1

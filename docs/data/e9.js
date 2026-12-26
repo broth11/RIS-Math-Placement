@@ -190,6 +190,10 @@ window.UNITS.e9={
          "p": "Find $4$ on the horizontal axis and go up to the point."
         },
         {
+         "f": "[[plot 0 9 0 110 | dots 1,45 2,55 3,60 5,72 6,85 7,88 | guide 4,0 4,70 | guide 0,70 4,70 | pt 4,70 nw | xl hours studied | yl quiz score]]",
+         "c": ""
+        },
+        {
          "w": "$70$",
          "r": "Read the point above $4$.",
          "m": "A1"
@@ -251,6 +255,10 @@ window.UNITS.e9={
          "p": "Most points fall into two groups. Look for the one that belongs to neither."
         },
         {
+         "f": "[[plot -1 13 -3 27 | dots 2,8 3,9 3,10 4,9 10,22 11,23 11,21 | pt 5,24 n (5, 24)]]",
+         "c": ""
+        },
+        {
          "w": "$(5, 24)$",
          "r": "Find the point away from the pattern.",
          "m": "A1",
@@ -281,6 +289,10 @@ window.UNITS.e9={
        "sol": [
         {
          "p": "Look along the horizontal axis for points that bunch and for an empty stretch."
+        },
+        {
+         "f": "[[plot -1 13 -3 27 | dots 2,8 3,9 3,10 4,9 10,22 11,23 11,21 5,24 | fd 9+3*sqrt(2.89-(x-3)^2)/1.7 ; 1.3 4.7 | fd 9-3*sqrt(2.89-(x-3)^2)/1.7 ; 1.3 4.7 | fd 22+3.2*sqrt(1.96-(x-10.7)^2)/1.4 ; 9.3 12.1 | fd 22-3.2*sqrt(1.96-(x-10.7)^2)/1.4 ; 9.3 12.1 | tag 3,12 n cluster | tag 10.7,18.8 s cluster | tag 7.5,12 s gap]]",
+         "c": ""
         },
         {
          "w": "Two clusters, near $x = 3$ and $x = 11$",
@@ -637,6 +649,10 @@ window.UNITS.e9={
          "p": "Two points give the slope, and then either point gives the intercept."
         },
         {
+         "f": "[[plot 0 10 0 50 | fn -3*x+40 | dots 1,39 3,29.5 4,30 5,23 6,24 8,14.5 | slope 2,34 7,19 | pt 2,34 ne (2, 34) | pt 7,19 ne (7, 19)]]",
+         "c": ""
+        },
+        {
          "w": "Slope $= \\dfrac{19 - 34}{7 - 2} = -3$",
          "r": "Find the slope.",
          "m": "M1",
@@ -680,6 +696,10 @@ window.UNITS.e9={
        "sol": [
         {
          "p": "Use the equation just found."
+        },
+        {
+         "f": "[[plot 0 10 0 50 | fn -3*x+40 | guide 9,0 9,13 | guide 0,13 9,13 | pt 9,13 ne (9, ?)]]",
+         "c": ""
         },
         {
          "w": "$y = -3(9) + 40$",
@@ -884,6 +904,10 @@ window.UNITS.e9={
        "p": "A percent compares a part with its own group, here the instrument players."
       },
       {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 1.2,0 1.2,1.1 0,1.1 | part 1.2,0 2.4,0 2.4,1.1 1.2,1.1 | part 2.4,0 3.6,0 3.6,1.1 2.4,1.1 | part 3.6,0 4.8,0 4.8,1.1 3.6,1.1 | part 4.8,0 6,0 6,1.1 4.8,1.1 | part 6,0 7.2,0 7.2,1.1 6,1.1 | part 7.2,0 8.4,0 8.4,1.1 7.2,1.1 | plain 8.4,0 9.6,0 9.6,1.1 8.4,1.1 | plain 9.6,0 10.8,0 10.8,1.1 9.6,1.1 | plain 10.8,0 12,0 12,1.1 10.8,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 8.4,-0.25 8.4,1.35 | name 8.4,1.85 ? | name 8.4,-0.8 28 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 40]]",
+       "c": ""
+      },
+      {
        "w": "$\\dfrac{28}{40} = 70\\%$",
        "r": "Divide by the total of that group.",
        "rules": [
@@ -934,6 +958,10 @@ window.UNITS.e9={
      "sol": [
       {
        "p": "The groups have different sizes, so compare the fraction of each group."
+      },
+      {
+       "f": "[[bars 40 60 | boys girls | yl Percent who cycle | vals]]",
+       "c": "The groups have different sizes, so compare percents."
       },
       {
        "w": "$\\dfrac{20}{50} = 0.4$ and $\\dfrac{18}{30} = 0.6$",
@@ -1051,6 +1079,10 @@ window.UNITS.e9={
        "sol": [
         {
          "p": "The question is about girls only, so the girls are the whole."
+        },
+        {
+         "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 8.2,0 8.2,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 8.2,-0.25 8.2,1.35 | name 8.2,1.85 ? | name 8.2,-0.8 41 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 60]]",
+         "c": ""
         },
         {
          "w": "$\\dfrac{41}{60}$",
@@ -1404,6 +1436,10 @@ window.UNITS.e9={
          "p": "Both the width and the height have been doubled, and area multiplies them."
         },
         {
+         "f": "[[geo auto 220 200 | part 0,0 2,0 2,4 0,4 | name 1,2 A | poly 4,0 6,0 6,4 4,4 | name 5,2 A | poly 4,4 6,4 6,8 4,8 | name 5,6 A | poly 6,0 8,0 8,4 6,4 | name 7,2 A | poly 6,4 8,4 8,8 6,8 | name 7,6 A]]",
+         "c": "Four copies of picture A fill picture B."
+        },
+        {
          "w": "$2 \\times 2$",
          "r": "Multiply the two length factors.",
          "m": "M1",
@@ -1641,6 +1677,10 @@ window.UNITS.e9={
      "p": "Predicting means putting the value of $x$ into the equation."
     },
     {
+     "f": "[[plot 0 11 0 48 | fn 3*x+10 | guide 8,0 8,34 | guide 0,34 8,34 | pt 8,34 nw (8, ?)]]",
+     "c": ""
+    },
+    {
      "w": "$y = 3(8) + 10 = 34$",
      "r": "Put $x = 8$ into the equation.",
      "rules": [
@@ -1864,6 +1904,10 @@ window.UNITS.e9={
        "p": "Find the slope from the two marked points, then work out where the line starts."
       },
       {
+       "f": "[[plot 0 10 0 100 | step 2 20 | fn 5*x+40 | slope 2,50 6,70 | pt 2,50 nw (2, 50) | pt 6,70 nw (6, 70) | xl practice (h) | yl score]]",
+       "c": ""
+      },
+      {
        "w": "Slope $= \\dfrac{70 - 50}{6 - 2} = 5$",
        "r": "Find the slope from the two points.",
        "m": "M1",
@@ -1902,6 +1946,10 @@ window.UNITS.e9={
      "sol": [
       {
        "p": "Use the line with $9$ hours."
+      },
+      {
+       "f": "[[plot 0 11 0 110 | fn 5*x+40 | guide 9,0 9,85 | guide 0,85 9,85 | pt 9,85 nw (9, ?) | xl practice (h) | yl score]]",
+       "c": ""
       },
       {
        "w": "$y = 5(9) + 40 = 85$",
@@ -1999,6 +2047,10 @@ window.UNITS.e9={
      "sol": [
       {
        "p": "The group asked about is the girls, so divide by the number of girls."
+      },
+      {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 1.2,0 1.2,1.1 0,1.1 | part 1.2,0 2.4,0 2.4,1.1 1.2,1.1 | part 2.4,0 3.6,0 3.6,1.1 2.4,1.1 | part 3.6,0 4.8,0 4.8,1.1 3.6,1.1 | part 4.8,0 6,0 6,1.1 4.8,1.1 | part 6,0 7.2,0 7.2,1.1 6,1.1 | part 7.2,0 8.4,0 8.4,1.1 7.2,1.1 | plain 8.4,0 9.6,0 9.6,1.1 8.4,1.1 | plain 9.6,0 10.8,0 10.8,1.1 9.6,1.1 | plain 10.8,0 12,0 12,1.1 10.8,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 8.4,-0.25 8.4,1.35 | name 8.4,1.85 ? | name 8.4,-0.8 14 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 20]]",
+       "c": "The whole is all the girls, not the whole class."
       },
       {
        "w": "$\\dfrac{14}{20} = 0.7$",
@@ -2127,6 +2179,10 @@ window.UNITS.e9={
      "sol": [
       {
        "p": "Two points on the line give the slope, and then the intercept."
+      },
+      {
+       "f": "[[plot 0 7 0 28 | fn 3*x+5 ; 0 6 | slope 1,8 5,20 | pt 1,8 nw (1, 8) | pt 5,20 nw (5, 20) | xl weeks | yl height (cm)]]",
+       "c": ""
       },
       {
        "w": "Slope $= \\dfrac{20 - 8}{5 - 1} = 3$",
@@ -2436,6 +2492,10 @@ window.UNITS.e9={
      "p": "Now $y$ is given. Undo the adding, then the multiplying."
     },
     {
+     "f": "[[plot 0 16 0 34 | fn -2*x+30 | guide 9,0 9,12 | guide 0,12 9,12 | pt 9,12 ne (?, 12)]]",
+     "c": "Start at $12$ on the $y$-axis and go across to the line."
+    },
+    {
      "w": "$-2x + 30 = 12$",
      "r": "Set the line equal to $12$."
     },
@@ -2695,6 +2755,10 @@ window.UNITS.e9={
        "p": "The charge is given, so solve for the hours."
       },
       {
+       "f": "[[plot 0 13 0 110 | fn -8*x+96 ; 0 12 | guide 9.5,0 9.5,20 | guide 0,20 9.5,20 | pt 9.5,20 ne (?, 20) | xl hours of video | yl battery (%)]]",
+       "c": ""
+      },
+      {
        "w": "$-8x + 96 = 20$",
        "r": "Set the line equal to $20$.",
        "m": "M1"
@@ -2768,6 +2832,10 @@ window.UNITS.e9={
      "sol": [
       {
        "p": "Compare the choir percent for players with the choir percent for the others."
+      },
+      {
+       "f": "[[bars 70 25 | instrument no_instrument | yl Percent in the choir | vals]]",
+       "c": ""
       },
       {
        "w": "$\\dfrac{21}{30} = 70\\%$ and $\\dfrac{5}{20} = 25\\%$",
@@ -2894,6 +2962,10 @@ window.UNITS.e9={
        "p": "Both points are labelled, and one of them is on the vertical axis."
       },
       {
+       "f": "[[plot 0 10 0 200 | step 2 40 | fn 15*x+30 | slope 0,30 6,120 | pt 0,30 nw (0, 30) | pt 6,120 nw (6, 120) | xl weeks | yl savings (baht)]]",
+       "c": ""
+      },
+      {
        "w": "Slope $= \\dfrac{120 - 30}{6 - 0} = 15$",
        "r": "Find the slope from the two points.",
        "m": "M1",
@@ -2932,6 +3004,10 @@ window.UNITS.e9={
      "sol": [
       {
        "p": "Set the savings equal to $165$ and solve for the weeks."
+      },
+      {
+       "f": "[[plot 0 11 0 210 | fn 15*x+30 | guide 9,0 9,165 | guide 0,165 9,165 | pt 9,165 nw (?, 165) | xl weeks | yl savings (baht)]]",
+       "c": ""
       },
       {
        "w": "$15x + 30 = 165$",

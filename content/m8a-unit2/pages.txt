@@ -80,6 +80,7 @@ A student says the slope of $3y = -2x + 9$ is $-2$. What is wrong?
 - The slope is $\dfrac32$ :: This is the wrong way round. ::: Turned the slope upside down and changed its sign.
 - Nothing is wrong :: $y$ must have coefficient $1$. ::: Read the number beside $x$ before $y$ was alone.
 ~plan The slope can only be read once $y$ stands alone.
+>> [[plot -3 7 -3 6 | grid | fn -0.666667*x+3 | slope 0,3 3,1 | pt 0,3 ne (0, 3) | pt 3,1 ne (3, 1)]] || The line goes down $2$ for each $3$ across.
 >> $y = -\dfrac23 x + 3$ || Divide every term by $3$.
 ~rule Slope-intercept form | slope $-\tfrac23$ and intercept $3$
 ~check At $x = 3$ this gives $y = 1$, and $3(1) = -6 + 9$.

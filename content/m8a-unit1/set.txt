@@ -12,6 +12,7 @@ The solutions of an equation are shown on the number line. The equation is
 - $|x - 4| = 3$ :: Its solutions are $1$ and $7$. ::: Swapped the center and the distance.
 - $|x| = 7$ :: Its solutions are $-7$ and $7$. ::: Used the larger point as the distance from $0$.
 ~plan An equation $|x - c| = k$ has a center and a distance. Read both from the picture.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −4 | seg 0.857,-0.15 0.857,0.15 | name 0.857,-0.65 −3 | seg 1.714,-0.15 1.714,0.15 | name 1.714,-0.65 −2 | seg 2.571,-0.15 2.571,0.15 | name 2.571,-0.65 −1 | seg 3.429,-0.15 3.429,0.15 | name 3.429,-0.65 0 | seg 4.286,-0.15 4.286,0.15 | name 4.286,-0.65 1 | seg 5.143,-0.15 5.143,0.15 | name 5.143,-0.65 2 | seg 6,-0.15 6,0.15 | name 6,-0.65 3 | seg 6.857,-0.15 6.857,0.15 | name 6.857,-0.65 4 | seg 7.714,-0.15 7.714,0.15 | name 7.714,-0.65 5 | seg 8.571,-0.15 8.571,0.15 | name 8.571,-0.65 6 | seg 9.429,-0.15 9.429,0.15 | name 9.429,-0.65 7 | seg 10.286,-0.15 10.286,0.15 | name 10.286,-0.65 8 | seg 11.143,-0.15 11.143,0.15 | name 11.143,-0.65 9 | seg 12,-0.15 12,0.15 | name 12,-0.65 10 | arr 6,0.75 9.429,0.75 | name 7.714,1.25 4 | dot 6,0 | dot 9.429,0 | dot 2.571,0 | arr 6,0.75 2.571,0.75 | name 4.286,1.25 4]] || The middle of the two solutions is $4$ from each of them.
 >> $\dfrac{-1 + 7}{2} = 3$ || Find the center, halfway between the two marked points.
 ~rule Midpoint on a number line | $p = -1$, $q = 7$
 >> $|x - 3| = 4$ || Each point is $7 - 3 = 4$ from the center, so write that distance.
@@ -45,6 +46,7 @@ Which length is the longest?
 ?? R(3,4)*6-R(5,2)==2
 (b) [2] A tank holds $90$ liters and is leaking $2.5$ liters each hour. After how many hours are $62.5$ liters left?
 ~plan The tank starts full and loses the same amount each hour.
+>> [[geo auto 290 100 | part 0,0 2.8,0 2.8,1.2 0,1.2 | name 1.4,0.6 2.5h | poly 2.8,0 9,0 9,1.2 2.8,1.2 | name 5.9,0.6 62.5 | dim 0,1.2 9,1.2 90 liters | seg 4.5,2.288 4.5,2.288]] || The water that leaked and the water left make $90$ liters.
 >> $90 - 2.5h = 62.5$ || Let $h$ be the hours, and subtract the water lost from $90$. || M1
 >> $h = \dfrac{27.5}{2.5} = 11$ || Rearrange to $2.5h = 27.5$ and divide by $2.5$. || A1
 ~skip rule: these steps undo operations
@@ -107,6 +109,7 @@ Which length is the longest?
 (a) [2] Solve $2|x - 1| + 3 = 15$.
 ~plan Isolate the absolute value, then split it.
 >> $|x - 1| = 6$ || Subtract $3$, then divide by $2$. || M1
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −7 | seg 0.75,-0.15 0.75,0.15 | name 0.75,-0.65 −6 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 −5 | seg 2.25,-0.15 2.25,0.15 | name 2.25,-0.65 −4 | seg 3,-0.15 3,0.15 | name 3,-0.65 −3 | seg 3.75,-0.15 3.75,0.15 | name 3.75,-0.65 −2 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 −1 | seg 5.25,-0.15 5.25,0.15 | name 5.25,-0.65 0 | seg 6,-0.15 6,0.15 | name 6,-0.65 1 | seg 6.75,-0.15 6.75,0.15 | name 6.75,-0.65 2 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 3 | seg 8.25,-0.15 8.25,0.15 | name 8.25,-0.65 4 | seg 9,-0.15 9,0.15 | name 9,-0.65 5 | seg 9.75,-0.15 9.75,0.15 | name 9.75,-0.65 6 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 7 | seg 11.25,-0.15 11.25,0.15 | name 11.25,-0.65 8 | seg 12,-0.15 12,0.15 | name 12,-0.65 9 | arr 6,0.75 10.5,0.75 | name 8.25,1.25 6 | dot 6,0 | dot 10.5,0 | dot 1.5,0 | arr 6,0.75 1.5,0.75 | name 3.75,1.25 6]] || $x$ is $6$ away from $1$, on either side.
 >> $x = 7$ or $x = -5$ || Solve $x - 1 = 6$ and $x - 1 = -6$. || A1
 ~rule Absolute value equation | $A = x - 1$, $k = 6$
 ~check Both answers are $6$ units from $1$, and $2 \times 6 + 3 = 15$.
@@ -114,6 +117,7 @@ Which length is the longest?
 ?? 2*abs(7-1)+3==15 and 2*abs(-5-1)+3==15
 (b) [2] A metal rod should be $40$ mm long. It can differ by up to $0.3$ mm. Write an absolute value equation for the two limits and solve it.
 ~plan The limits are the lengths exactly $0.3$ mm away from $40$ mm.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 39.5 | seg 1.2,-0.15 1.2,0.15 | name 1.2,-0.65 39.6 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 39.7 | seg 3.6,-0.15 3.6,0.15 | name 3.6,-0.65 39.8 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 39.9 | seg 6,-0.15 6,0.15 | name 6,-0.65 40 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 40.1 | seg 8.4,-0.15 8.4,0.15 | name 8.4,-0.65 40.2 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 40.3 | seg 10.8,-0.15 10.8,0.15 | name 10.8,-0.65 40.4 | seg 12,-0.15 12,0.15 | name 12,-0.65 40.5 | arr 6,0.75 9.6,0.75 | name 7.8,1.25 0.3 | dot 6,0 | dot 9.6,0 | dot 2.4,0 | arr 6,0.75 2.4,0.75 | name 4.2,1.25 0.3]] || The two limits are the same distance from $40$ mm.
 >> $|x - 40| = 0.3$ || Let $x$ be the length in mm, and write its distance from $40$. || M1
 ~rule Distance on a number line | $c = 40$
 >> $39.7$ mm and $40.3$ mm || Solve $x - 40 = \pm 0.3$. || A1
@@ -172,6 +176,7 @@ Points $P$ and $Q$ are at $2$ and $10$ on a number line. Point $X$ is at $x$.
 (a) [3] Solve $|x - 2| = |x - 10|$.
 ~plan The equation says that $X$ is equally far from $P$ and from $Q$. Solve by cases or by distance.
 # Method 1: Two cases
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1,-0.15 1,0.15 | name 1,-0.65 1 | seg 2,-0.15 2,0.15 | name 2,-0.65 2 | seg 3,-0.15 3,0.15 | name 3,-0.65 3 | seg 4,-0.15 4,0.15 | name 4,-0.65 4 | seg 5,-0.15 5,0.15 | name 5,-0.65 5 | seg 6,-0.15 6,0.15 | name 6,-0.65 6 | seg 7,-0.15 7,0.15 | name 7,-0.65 7 | seg 8,-0.15 8,0.15 | name 8,-0.65 8 | seg 9,-0.15 9,0.15 | name 9,-0.65 9 | seg 10,-0.15 10,0.15 | name 10,-0.65 10 | seg 11,-0.15 11,0.15 | name 11,-0.65 11 | seg 12,-0.15 12,0.15 | name 12,-0.65 12 | arr 2,0.75 6,0.75 | name 4,1.25 same | arr 10,1.9 6,1.9 | name 8,2.4 same | dot 2,0 | name 2,-1.4 P | dot 6,0 | name 6,-1.4 X | dot 10,0 | name 10,-1.4 Q]] || $X$ has to be the same distance from $P$ and from $Q$.
 >> $x - 2 = x - 10$ or $x - 2 = -(x - 10)$ || The two insides are equal or opposite. || M1
 >> The first gives $-2 = -10$, which is impossible || Subtract $x$ from both sides. || M1
 >> $x = 6$ || The second gives $2x = 12$. || A1

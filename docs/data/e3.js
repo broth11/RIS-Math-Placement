@@ -101,6 +101,10 @@ window.UNITS.e3={
        "p": "Apply two tests: alternate means on opposite sides of the slanted line, and interior means between $r$ and $s$."
       },
       {
+       "f": "[[geo auto 250 190 | seg -4.5,1.6 4.5,1.6 | seg -4.5,-1.6 4.5,-1.6 | seg -2.107,-2.9 2.107,2.9 | para 3.3,1.6 4.5,1.6 | para 3.3,-1.6 4.5,-1.6 | ang 1.162,1.6 -4.5,1.6 -2.107,-2.9 ∠3 | ang -1.162,-1.6 4.5,-1.6 2.107,2.9 ∠6]]",
+       "c": ""
+      },
+      {
        "w": "Inside the parallel lines, on opposite sides",
        "r": "Use the meaning of alternate interior."
       },
@@ -194,6 +198,10 @@ window.UNITS.e3={
          "p": "Angles $1$ and $2$ sit side by side on line $r$. Angle $3$ is straight across the crossing from angle $2$."
         },
         {
+         "f": "[[geo auto 250 190 | seg -4.5,1.6 4.5,1.6 | seg -4.5,-1.6 4.5,-1.6 | seg -1.956,-2.9 1.956,2.9 | para 3.3,1.6 4.5,1.6 | para 3.3,-1.6 4.5,-1.6 | ang 1.079,1.6 4.5,1.6 1.956,2.9 56° | ang 1.079,1.6 -4.5,1.6 1.956,2.9 ∠1 | ang 1.079,1.6 -4.5,1.6 -1.956,-2.9 ∠3]]",
+         "c": "Mark the known angle. Angle $1$ makes a straight line with it and angle $3$ is vertically opposite."
+        },
+        {
          "w": "$\\angle 1 = 180 - 56 = 124^\\circ$",
          "r": "Angles $1$ and $2$ make a straight line.",
          "m": "A1",
@@ -234,6 +242,10 @@ window.UNITS.e3={
          "p": "Angle $6$ is at the lower crossing, in the same position as angle $2$."
         },
         {
+         "f": "[[geo auto 250 190 | seg -4.5,1.6 4.5,1.6 | seg -4.5,-1.6 4.5,-1.6 | seg -1.956,-2.9 1.956,2.9 | para 3.3,1.6 4.5,1.6 | para 3.3,-1.6 4.5,-1.6 | ang 1.079,1.6 4.5,1.6 1.956,2.9 56° | ang -1.079,-1.6 4.5,-1.6 1.956,2.9 ∠6]]",
+         "c": "The two angles are in matching positions."
+        },
+        {
          "w": "$\\angle 6 = 56^\\circ$, corresponding to $\\angle 2$",
          "r": "Carry angle $2$ down to the other crossing.",
          "m": "A1",
@@ -269,6 +281,10 @@ window.UNITS.e3={
        "sol": [
         {
          "p": "Name the pair first: angles $3$ and $6$ are alternate interior angles, so their expressions are equal."
+        },
+        {
+         "f": "[[geo auto 250 190 | seg -4.5,1.6 4.5,1.6 | seg -4.5,-1.6 4.5,-1.6 | seg -1.812,-2.9 1.812,2.9 | para 3.3,1.6 4.5,1.6 | para 3.3,-1.6 4.5,-1.6 | ang 1,1.6 -4.5,1.6 -1.812,-2.9 (2x + 10)° | ang -1,-1.6 4.5,-1.6 1.812,2.9 (3x − 14)°]]",
+         "c": "These are alternate interior angles, so they are equal."
         },
         {
          "w": "$2x + 10 = 3x - 14$",
@@ -318,6 +334,10 @@ window.UNITS.e3={
          "p": "Decide whether the pair is equal or adds to $180^\\circ$. Both angles are between the lines on the same side."
         },
         {
+         "f": "[[geo auto 250 190 | seg -4.5,1.6 4.5,1.6 | seg -4.5,-1.6 4.5,-1.6 | seg -1.172,-2.9 1.172,2.9 | para 3.3,1.6 4.5,1.6 | para 3.3,-1.6 4.5,-1.6 | ang 0.646,1.6 4.5,1.6 -1.172,-2.9 (8y)° | ang -0.646,-1.6 4.5,-1.6 1.172,2.9 (5y − 2)°]]",
+         "c": ""
+        },
+        {
          "w": "$\\angle 4$ and $\\angle 6$ are same-side interior angles, so they add to $180^\\circ$",
          "r": "Name the pair first.",
          "m": "R1",
@@ -358,6 +378,10 @@ window.UNITS.e3={
          "w": "$\\angle 4 = 112^\\circ$",
          "r": "Put $y = 14$ into $8y$.",
          "m": "M1"
+        },
+        {
+         "f": "[[geo auto 250 190 | seg -4.5,1.6 4.5,1.6 | seg -4.5,-1.6 4.5,-1.6 | seg -1.172,-2.9 1.172,2.9 | para 3.3,1.6 4.5,1.6 | para 3.3,-1.6 4.5,-1.6 | ang 0.646,1.6 4.5,1.6 -1.172,-2.9 112° | ang 0.646,1.6 -4.5,1.6 1.172,2.9 ∠1]]",
+         "c": "Angles $1$ and $4$ are vertically opposite."
         },
         {
          "w": "$\\angle 1 = 112^\\circ$",
@@ -1039,6 +1063,10 @@ window.UNITS.e3={
          "p": "Find what all six angles must add to, then take away the five you know."
         },
         {
+         "f": "[[geo auto 220 200 | poly 0,0 5,0 5,3 2.473,5.275 -0.991,3.275 -1.035,0.752 | dash 0,0 5,3 | dash 0,0 2.473,5.275 | dash 0,0 -0.991,3.275]]",
+         "c": "Lines from one corner cut the hexagon into $6 - 2 = 4$ triangles."
+        },
+        {
          "w": "Sum $= (6 - 2) \\cdot 180 = 720^\\circ$",
          "r": "Find the angle sum first.",
          "m": "M1",
@@ -1315,6 +1343,10 @@ window.UNITS.e3={
        "y": "A line through one corner, parallel to the opposite side, shows the three angles fitting together into a straight line."
       },
       {
+       "f": "[[geo auto 320 180 | poly 0,0 7,0 4.147,4.942 | ang 0,0 7,0 4.147,4.942 50° | ang 7,0 4.147,4.942 0,0 60° | ang 4.147,4.942 0,0 7,0 70° | poly 9.5,0 17.5,0 14.239,5.648 | ang 9.5,0 17.5,0 14.239,5.648 50° | ang 17.5,0 14.239,5.648 9.5,0 60° | ang 14.239,5.648 9.5,0 17.5,0 70°]]",
+       "c": "Turn the second triangle so that equal angles match."
+      },
+      {
        "w": "$180 - 60 - 70 = 50$, so both have $50^\\circ$, $60^\\circ$, $70^\\circ$",
        "r": "Complete the second and compare.",
        "rules": [
@@ -1428,6 +1460,10 @@ window.UNITS.e3={
          "w": "Third angle of $B$: $34^\\circ$",
          "r": "Do the same for $B$.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto 350 180 | poly 0,0 10,0 8.841,5.963 | ang 0,0 10,0 8.841,5.963 34° | ang 10,0 8.841,5.963 0,0 79° | ang 8.841,5.963 0,0 10,0 67° | poly 12.5,0 25.5,0 23.993,7.752 | ang 12.5,0 25.5,0 23.993,7.752 34° | ang 25.5,0 23.993,7.752 12.5,0 79° | ang 23.993,7.752 12.5,0 25.5,0 67° | name 5,-1.4 A | name 19,-1.4 B]]",
+         "c": "Turn triangle B so that equal angles match."
         },
         {
          "w": "Similar, because all angles match",
@@ -1557,6 +1593,10 @@ window.UNITS.e3={
          "w": "$AE = 40 + 80 = 120$ m",
          "r": "Find the base of the larger triangle.",
          "m": "M1"
+        },
+        {
+         "f": "[[geo auto 320 170 | poly 0,0 4,0 4,2.5 | rt 4,0 0,0 4,2.5 | side 4,0 0,0 40 m | side 4,2.5 4,0 25 m | tag 0,0 w A | poly 7,0 19,0 19,7.5 | rt 19,0 7,0 19,7.5 | side 19,0 7,0 120 m | side 19,7.5 19,0 ED | tag 7,0 w A]]",
+         "c": "Draw the two similar triangles separately."
         },
         {
          "w": "$\\dfrac{ED}{25} = \\dfrac{120}{40}$",
@@ -1746,6 +1786,10 @@ window.UNITS.e3={
      "p": "An octagon has $8$ sides, so count $8 - 2$ triangles."
     },
     {
+     "f": "[[geo auto 220 200 | poly -1.913,-4.619 1.913,-4.619 4.619,-1.913 4.619,1.913 1.913,4.619 -1.913,4.619 -4.619,1.913 -4.619,-1.913 | dash -1.913,-4.619 4.619,-1.913 | dash -1.913,-4.619 4.619,1.913 | dash -1.913,-4.619 1.913,4.619 | dash -1.913,-4.619 -1.913,4.619 | dash -1.913,-4.619 -4.619,1.913 | name 0,-5.4 n = 8 sides | name 0,5.4 angle sum S]]",
+     "c": "Lines from one corner make $8 - 2 = 6$ triangles. Let $n$ be the number of sides and $S$ the sum of the angles."
+    },
+    {
      "w": "$S = (n - 2) \\cdot 180^\\circ$",
      "r": "Let $S$ be the angle sum and $n$ the number of sides.",
      "rules": [
@@ -1816,6 +1860,10 @@ window.UNITS.e3={
       ]
      ],
      "y": "A line through one corner, parallel to the opposite side, shows the three angles fitting together into a straight line."
+    },
+    {
+     "f": "[[geo auto 240 170 | poly 0,0 8,0 6.531,5.481 | ang 0,0 8,0 6.531,5.481 40° | ang 8,0 6.531,5.481 0,0 75° | ang 6.531,5.481 0,0 8,0 65°]]",
+     "c": "Any triangle with two of these angles has all three."
     },
     {
      "w": "Its angles are $40^\\circ$, $65^\\circ$ and $75^\\circ$",
@@ -1890,6 +1938,10 @@ window.UNITS.e3={
      "sol": [
       {
        "p": "The two angles sit side by side on one straight line."
+      },
+      {
+       "f": "[[geo auto 250 190 | seg -4.5,1.6 4.5,1.6 | seg -4.5,-1.6 4.5,-1.6 | seg -0.777,-2.9 0.777,2.9 | para 3.3,1.6 4.5,1.6 | para 3.3,-1.6 4.5,-1.6 | ang -0.429,-1.6 4.5,-1.6 0.777,2.9 75° | ang -0.429,-1.6 -4.5,-1.6 0.777,2.9 ?]]",
+       "c": ""
       },
       {
        "w": "$180^\\circ - 75^\\circ = 105^\\circ$",
@@ -2001,6 +2053,10 @@ window.UNITS.e3={
      "sol": [
       {
        "p": "A hexagon has $6$ sides, which gives $4$ triangles' worth of angle."
+      },
+      {
+       "f": "[[geo auto 220 200 | poly 0,0 5,0 7.5,4 5,8 0,8.5 -2.5,4 | dash 0,0 7.5,4 | dash 0,0 5,8 | dash 0,0 0,8.5]]",
+       "c": "Lines from one corner cut the hexagon into $4$ triangles."
       },
       {
        "w": "$(6 - 2) \\cdot 180^\\circ$",
@@ -2411,6 +2467,10 @@ window.UNITS.e3={
      "y": "Each one makes a straight line with the same neighbor, so both are $180^\\circ$ minus that neighbor."
     },
     {
+     "f": "[[geo auto 250 190 | seg -4.5,1.6 4.5,1.6 | seg -4.5,-1.6 4.5,-1.6 | seg -1.056,-2.9 1.056,2.9 | para 3.3,1.6 4.5,1.6 | para 3.3,-1.6 4.5,-1.6 | ang 0.582,1.6 -4.5,1.6 1.056,2.9 110° | ang 0.582,1.6 4.5,1.6 -1.056,-2.9 ∠4 | ang -0.582,-1.6 -4.5,-1.6 1.056,2.9 ∠5 | ang -0.582,-1.6 4.5,-1.6 -1.056,-2.9 ∠8]]",
+     "c": "The four marked angles are the wide ones. The other four are narrow."
+    },
+    {
      "w": "$\\angle 5 = \\angle 1$",
      "r": "Angle $5$ sits where angle $1$ sits, at the lower crossing.",
      "rules": [
@@ -2600,6 +2660,10 @@ window.UNITS.e3={
      "p": "Count the matching pairs of angles, and remember that the right angle is one."
     },
     {
+     "f": "[[geo auto 320 180 | poly 0,0 6,0 6,4.201 | ang 0,0 6,0 6,4.201 35° | rt 6,0 6,4.201 0,0 | ang 6,4.201 0,0 6,0 55° | poly 8,0 17,0 17,6.302 | ang 8,0 17,0 17,6.302 35° | rt 17,0 17,6.302 8,0 | ang 17,6.302 8,0 17,0 55°]]",
+     "c": "The third angle has to be $55^\\circ$ in both."
+    },
+    {
      "w": "Both have angles $90^\\circ$, $35^\\circ$ and $55^\\circ$",
      "r": "Find the third angle of each triangle.",
      "rules": [
@@ -2684,6 +2748,10 @@ window.UNITS.e3={
      "sol": [
       {
        "p": "Look along the upper street: the two angles there make a straight line."
+      },
+      {
+       "f": "[[geo auto 250 190 | seg -4.5,1.6 4.5,1.6 | seg -4.5,-1.6 4.5,-1.6 | seg 1.056,-2.9 -1.056,2.9 | para 3.3,1.6 4.5,1.6 | para 3.3,-1.6 4.5,-1.6 | ang -0.582,1.6 4.5,1.6 1.056,-2.9 70° | ang -0.582,1.6 -4.5,1.6 1.056,-2.9 ?]]",
+       "c": ""
       },
       {
        "w": "$180^\\circ - 70^\\circ = 110^\\circ$",
@@ -2803,6 +2871,10 @@ window.UNITS.e3={
      "sol": [
       {
        "p": "A pentagon splits into $3$ triangles from one corner."
+      },
+      {
+       "f": "[[geo auto 220 200 | poly 0,0 6,0 6,4 3,5.732 0,4 | dash 0,0 6,4 | dash 0,0 3,5.732]]",
+       "c": "Lines from one corner cut the pentagon into $3$ triangles."
       },
       {
        "w": "$(5 - 2) \\cdot 180^\\circ$",

@@ -40,6 +40,7 @@ A population grows by $7\%$ each year. The growth factor is
 - $7$ :: That is a factor of seven. ::: Used the percent number itself as the multiplier.
 - $1.7$ :: $7\%$ is $0.07$, not $0.7$. ::: Wrote $7\%$ as $0.7$.
 ~plan The factor covers the whole old amount plus the increase.
+>> [[geo auto 320 100 | poly 0,0 10,0 10,1.1 0,1.1 | part 10,0 11.4,0 11.4,1.1 10,1.1 | name 5,0.55 100% | name 10.7,0.55 7%]] || The new amount is the old amount and $7\%$ more. The extra piece is not to scale.
 >> $1 + 0.07 = 1.07$ || Add the rate to $1$.
 ~rule Exponential growth | $r = 0.07$
 ~check A town of $200$ grows by $14$ to $214$, which is $200 \times 1.07$.
@@ -51,6 +52,7 @@ Which shows exponential decay?
 - $y = 200 - 0.8t$ :: This is linear. ::: Chose a falling line, which is not exponential decay.
 - $y = 8^t$ :: The base is greater than $1$. ::: Chose a base above $1$, which grows.
 ~plan Decay needs the variable in the exponent and a base between $0$ and $1$.
+>> [[plot -1 5 -0.5 6 | fn 4*0.8^x | fd 1.3*1.4^x | tag 4,1.64 s 0 < b < 1 | tag 3.4,4.2 w b > 1 | noxt | noyt]] || With a multiplier $b$ between $0$ and $1$, the graph falls.
 >> $0 < 0.8 < 1$ || Decay means the base is less than $1$.
 ~rule Exponential function | $b = 0.8$ in $y = ab^t$
 ~check The values $200$, $160$, $128$ get smaller each year.
@@ -142,6 +144,7 @@ What is the common ratio of $80, 40, 20, 10, \ldots$?
 An exponential function has $f(0) = 4$ and $f(1) = 12$.
 (a) [2] Write $f(x)$.
 ~plan The value at $0$ is the start, and dividing the next value by it gives the multiplier.
+>> [[plot -1 3 -3 42 | fn 4*3^x | pt 0,4 nw (0, a) | pt 1,12 nw (1, 12) | tag 1.1,8 e × b]] || Let $a$ be the value at $x = 0$ and $b$ the multiplier for each step to the right.
 >> $a = 4$ and $b = \dfrac{12}{4} = 3$ || In $f(x) = ab^x$, $a$ is the start and $b$ is the multiplier. || M1
 ~rule Exponential function | $a = f(0)$ and $b = \dfrac{f(1)}{f(0)}$
 >> $f(x) = 4 \cdot 3^x$ || Put them in $y = ab^x$. || A1
@@ -184,6 +187,7 @@ A phone worth $24\,000$ baht loses $15\%$ of its value each year.
 = $V = 24000(0.85)^t$
 (b) [2] Find the value after $2$ years.
 ~plan Two years have passed, so the multiplier is used twice.
+>> [[plot 0 9 0 27000 | fn 24000*0.85^x | guide 2,0 2,17340 | guide 0,17340 2,17340 | pt 2,17340 ne (2, ?) | xl years | yl value (baht)]]
 >> $24000 \times 0.85^2$ || Substitute $t = 2$. || M1
 >> $17\,340$ baht || Work out the value. || A1
 ~skip rule: substituting into the model needs no rule
@@ -219,6 +223,7 @@ Plan A: $1000$ baht, plus $300$ baht each month. Plan B: $1000$ baht, growing by
 = $A = 1000 + 300m$, $B = 1000(1.2)^m$
 (b) [2] Which is bigger after $3$ months, and by how much?
 ~plan Work out both plans at $m = 3$ and compare.
+>> [[plot 0 12 0 8000 | step 2 2000 | fn 1000+300*x | fd 1000*1.2^x | vd 3 | tag 9,3650 se A | tag 11,7400 w B | xl months | yl baht]] || At $3$ months, plan A (the solid line) is still higher.
 >> $A = 1900$ and $B = 1728$ || Substitute $m = 3$. || M1
 >> A, by $172$ baht || Subtract. || A1
 ~skip rule: substituting into the two functions needs no rule
@@ -227,6 +232,7 @@ Plan A: $1000$ baht, plus $300$ baht each month. Plan B: $1000$ baht, growing by
 ?? 1900-1000*R(6,5)**3==172
 (c) [2] Which is bigger after $10$ months? Explain why.
 ~plan Work out the same two functions much later, when repeated multiplying has had time to build up.
+>> [[plot 0 12 0 8000 | step 2 2000 | fn 1000+300*x | fd 1000*1.2^x | vd 10 | pt 10,4000 se A | pt 10,6192 nw B | xl months | yl baht]] || By $10$ months the curve has passed the line.
 >> $A = 4000$ and $B \approx 6192$ || Substitute $m = 10$. || M1
 >> B || Exponential growth eventually overtakes linear growth. || R1
 ~skip rule: a comparison of two values needs no rule

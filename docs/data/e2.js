@@ -49,6 +49,10 @@ window.UNITS.e2={
        "p": "Congruent comes down to one test: could you pick up one figure and lay it exactly on the other?"
       },
       {
+       "f": "[[geo auto 300 150 | poly 0,0 5,0 1.5,3 | tick 0,0 5,0 1 | tick 5,0 1.5,3 2 | tick 1.5,3 0,0 3 | poly 12,3.3 7,3.3 10.5,0.3 | tick 12,3.3 7,3.3 1 | tick 7,3.3 10.5,0.3 2 | tick 10.5,0.3 12,3.3 3]]",
+       "c": "The second triangle is the first one turned around. Every side has an equal partner."
+      },
+      {
        "w": "Same shape and same size",
        "r": "Recall the meaning of congruent.",
        "rules": [
@@ -99,6 +103,10 @@ window.UNITS.e2={
      "sol": [
       {
        "p": "The statement lists the vertices in matching order, so use the positions of $B$ and $C$."
+      },
+      {
+       "f": "[[geo auto 320 180 | poly 0,0 5,0 1.5,3 | tag 0,0 sw A | tag 5,0 e B | tag 1.5,3 n C | tick 5,0 1.5,3 1 | poly 8,0 13,0 9.5,3 | tag 8,0 sw P | tag 13,0 e Q | tag 9.5,3 n R | tick 13,0 9.5,3 1]]",
+       "c": "The marks show the matching sides."
       },
       {
        "w": "$B \\to Q$ and $C \\to R$",
@@ -338,6 +346,10 @@ window.UNITS.e2={
          "m": "M1"
         },
         {
+         "f": "[[geo auto 260 130 | poly 0,0 4,0 4,4 0,4 | side 4,0 0,0 9 cm | side 4,4 4,0 9 cm | poly 7,0 11,0 11,4 7,4 | side 11,0 7,0 9 cm | side 11,4 11,0 9 cm]]",
+         "c": ""
+        },
+        {
          "w": "Yes: all squares with side $9$ cm are the same shape and size",
          "r": "A square is fixed by its side length.",
          "m": "R1",
@@ -526,6 +538,10 @@ window.UNITS.e2={
        "p": "Ask what a slide can change: the position, the lengths or the angles?"
       },
       {
+       "f": "[[plot -6 7 -4 6 | grid | poly -5,-2 -2,-2 -4,2 | image 1,0 4,0 2,4 | tag -5,-2 sw A | tag -2,-2 se B | tag -4,2 n C | tag 1,0 sw A′ | tag 4,0 se B′ | tag 2,4 n C′]]",
+       "c": "Every point slides the same way, so the shape and size stay the same."
+      },
+      {
        "w": "Lengths and angles do not change",
        "r": "A translation is a rigid motion.",
        "rules": [
@@ -686,6 +702,10 @@ window.UNITS.e2={
        "sol": [
         {
          "p": "Two slides in a row make one slide. Add the moves across, then the moves up and down."
+        },
+        {
+         "f": "[[plot -6 5 -6 2 | grid | guide 0,0 3,-4 | guide 3,-4 -4,-3 | seg 0,0 -4,-3 | pt 0,0 ne start | pt 3,-4 se after slide 1 | pt -4,-3 nw after slide 2]]",
+         "c": "Follow one point. The dashed lines are the two slides and the solid line is the single slide."
         },
         {
          "w": "$3 - 7 = -4$ and $-4 + 1 = -3$",
@@ -1295,6 +1315,10 @@ window.UNITS.e2={
        "p": "A full turn is $360^\\circ$. Two turns in opposite directions meet if their sizes add to $360^\\circ$."
       },
       {
+       "f": "[[plot -5.5 5.5 -5.5 5.5 | grid | fn sqrt(16-x^2) ; -4 4 | fn -sqrt(16-x^2) ; -4 0 | fd -sqrt(6.25-x^2) ; 0 2.5 | pt 4,0 ne start | pt 0,-4 se end | tag -2.83,2.83 nw 270° | tag 1.77,-1.77 se 90°]]",
+       "c": "The short way is clockwise and the long way is counterclockwise. Both end at the same point."
+      },
+      {
        "w": "$360 - 90 = 270$",
        "r": "Compare with a full turn."
       },
@@ -1585,6 +1609,10 @@ window.UNITS.e2={
      "sol": [
       {
        "p": "A dilation multiplies distances from the origin. Think what that does to each coordinate."
+      },
+      {
+       "f": "[[plot -1 7 -1 5 | fd 0.6*x ; 0 6 | pt 2.5,1.5 nw (x, y) | pt 5,3 nw k times as far | noxt | noyt]]",
+       "c": "The image is on the same ray from the origin, $k$ times as far away."
       },
       {
        "w": "$(x, y) \\to (kx, ky)$",
@@ -1967,6 +1995,10 @@ window.UNITS.e2={
      "sol": [
       {
        "p": "Similar means the same shape. Ask what stays fixed when a shape changes size."
+      },
+      {
+       "f": "[[geo auto 340 190 | poly 0,0 6,0 2.446,4.236 | ang 0,0 6,0 2.446,4.236 60° | ang 6,0 2.446,4.236 0,0 50° | ang 2.446,4.236 0,0 6,0 70° | poly 8,0 17,0 11.668,6.354 | ang 8,0 17,0 11.668,6.354 60° | ang 17,0 11.668,6.354 8,0 50° | ang 11.668,6.354 8,0 17,0 70°]]",
+       "c": "The angles are equal. Each side of the large triangle is the same number of times longer."
       },
       {
        "w": "Equal angles and proportional sides",
@@ -2432,6 +2464,10 @@ window.UNITS.e2={
        "p": "The area ratio is the side ratio squared, so go backwards with a square root."
       },
       {
+       "f": "[[geo auto 320 180 | poly 0,0 5,0 2.962,3.53 | side 5,0 0,0 3 | poly 8.5,0 16.833,0 13.437,5.883 | side 16.833,0 8.5,0 5 | name 2.654,0.977 9 | name 12.923,1.761 25]]",
+       "c": "The sides are the square roots of the areas."
+      },
+      {
        "w": "$\\sqrt9 : \\sqrt{25} = 3 : 5$",
        "r": "Take square roots.",
        "rules": [
@@ -2495,6 +2531,10 @@ window.UNITS.e2={
        "sol": [
         {
          "p": "Area is not a length, so it takes the factor twice."
+        },
+        {
+         "f": "[[geo auto 260 170 | part 0,0 4,0 4,3 0,3 | poly 0,3 4,3 4,6 0,6 | poly 0,6 4,6 4,9 0,9 | poly 0,9 4,9 4,12 0,12 | poly 4,0 8,0 8,3 4,3 | poly 4,3 8,3 8,6 4,6 | poly 4,6 8,6 8,9 4,9 | poly 4,9 8,9 8,12 4,12 | poly 8,0 12,0 12,3 8,3 | poly 8,3 12,3 12,6 8,6 | poly 8,6 12,6 12,9 8,9 | poly 8,9 12,9 12,12 8,12 | poly 12,0 16,0 16,3 12,3 | poly 12,3 16,3 16,6 12,6 | poly 12,6 16,6 16,9 12,9 | poly 12,9 16,9 16,12 12,12]]",
+         "c": "Four rows of four small rectangles fill the large one."
         },
         {
          "w": "$12 \\times 4^2$",
@@ -2589,6 +2629,10 @@ window.UNITS.e2={
          "w": "Area ratio $\\dfrac{50}{200} = \\dfrac14$",
          "r": "Simplify the ratio of areas.",
          "m": "M1"
+        },
+        {
+         "f": "[[geo auto 260 150 | poly 0,0 5,0 5,3.5 0,3.5 | name 2.5,1.75 50 | poly 8,0 13,0 13,3.5 8,3.5 | name 10.5,1.75 50 | poly 8,3.5 13,3.5 13,7 8,7 | name 10.5,5.25 50 | poly 13,0 18,0 18,3.5 13,3.5 | name 15.5,1.75 50 | poly 13,3.5 18,3.5 18,7 13,7 | name 15.5,5.25 50]]",
+         "c": "Four small gardens fill the large one, two along each side."
         },
         {
          "w": "Side ratio $1 : 2$",
@@ -2934,6 +2978,10 @@ window.UNITS.e2={
      "p": "A factor of $\\tfrac12$ halves the distance from the origin, so halve both coordinates."
     },
     {
+     "f": "[[plot -1 8 -6 2 | grid | fd -2/3*x ; 0 6 | pt 6,-4 ne (6, −4) | pt 3,-2 sw image]]",
+     "c": "The image is halfway from the origin to the point."
+    },
+    {
      "w": "$\\left(\\dfrac12 \\cdot 6, \\dfrac12 \\cdot (-4)\\right) = (3, -2)$",
      "r": "Multiply each coordinate by the scale factor.",
      "rules": [
@@ -3048,6 +3096,10 @@ window.UNITS.e2={
    "sol": [
     {
      "p": "The sides are $3 : 4$, so the areas are $3^2 : 4^2$. The larger area must come out above $27$."
+    },
+    {
+     "f": "[[geo auto 300 160 | poly 0,0 6,0 2.4,3.6 | side 6,0 0,0 3 | name 2.8,1.2 27 cm² | poly 8,0 16,0 11.2,4.8 | side 16,0 8,0 4 | name 11.7,1.6 A]]",
+     "c": "Let $A$ be the larger area. The lengths are in the ratio $3 : 4$. The areas are in the ratio of the squares."
     },
     {
      "w": "$\\dfrac{27}{A} = \\left(\\dfrac34\\right)^2 = \\dfrac{9}{16}$",
@@ -4044,6 +4096,10 @@ window.UNITS.e2={
      "p": "A point stays put only if it already lies on the mirror."
     },
     {
+     "f": "[[plot -5 5 -3 5 | grid | seg 0,-3 0,5 | guide -3,2 3,2 | pt 3,2 ne (3, 2) | pt -3,2 nw (−3, 2) | pt 0,-1 e on the mirror line]]",
+     "c": "Points move across the mirror line. A point on the line stays where it is."
+    },
+    {
      "w": "$(x, y) \\to (-x, y)$",
      "r": "A point stays put only when $-x = x$.",
      "rules": [
@@ -4163,6 +4219,10 @@ window.UNITS.e2={
    "sol": [
     {
      "p": "Divide an image coordinate by the matching original one. Both pairs should give the same number."
+    },
+    {
+     "f": "[[plot -1 10 -1 14 | grid | fd 1.5*x ; 0 8 | pt 2,3 nw (2, 3) | pt 8,12 nw (8, 12) | tag 5,7.5 se × k]]",
+     "c": "Let $k$ be the scale factor. Both points are on one ray from the origin."
     },
     {
      "w": "$k = \\dfrac{8}{2} = \\dfrac{12}{3} = 4$",
@@ -4411,6 +4471,10 @@ window.UNITS.e2={
      "sol": [
       {
        "p": "Pick one corner and its image, and see how far it moved."
+      },
+      {
+       "f": "[[plot -8 8 -6 6 | grid | poly -5,2 -3,2 -5,5 | image 1,-1 3,-1 1,2 | guide -5,2 1,2 | guide 1,2 1,-1 | tag -5,2 sw A | tag 1,-1 sw A′ | tag -1.6,2 s across | tag 1,0.6 w down]]",
+       "c": "Follow $A$ to $A'$."
       },
       {
        "w": "$1 - (-5) = 6$ and $-1 - 2 = -3$",
@@ -4896,6 +4960,10 @@ window.UNITS.e2={
        "w": "Rotate $180^\\circ$ about the origin",
        "r": "The triangle is turned upside down.",
        "m": "M1"
+      },
+      {
+       "f": "[[plot -6 6 -4.5 4.5 | grid | poly 1,1 4,1 4,3 | poly -1,-1 -4,-1 -4,-3 | image 4,-1 1,-1 1,-3 | name 3,1.7 1 | name 2,-1.7 2 | tag -2.5,-1 n turned]]",
+       "c": "The rotation gives the triangle on the left. It still has to slide to the right."
       },
       {
        "w": "This gives $(-1, -1)$, $(-4, -1)$, $(-4, -3)$",

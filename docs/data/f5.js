@@ -49,6 +49,10 @@ window.UNITS.f5={
        "p": "The two words name the two sides of a function: what goes in and what comes out."
       },
       {
+       "f": "[[map 1 2 3 | 5 8 | 1>5 2>8 3>8 | Domain ; Range]]",
+       "c": ""
+      },
+      {
        "w": "Domain $=$ inputs, range $=$ outputs",
        "r": "Recall the two words.",
        "rules": [
@@ -101,6 +105,10 @@ window.UNITS.f5={
        "p": "The range is made of the second number in each pair."
       },
       {
+       "f": "[[map -1 0 2 | 4 7 | -1>4 0>4 2>7 | Input ; Output]]",
+       "c": "The output $4$ is listed once."
+      },
+      {
        "w": "Outputs: $4, 4, 7$",
        "r": "Collect the $y$-values and remove repeats.",
        "rules": [
@@ -151,6 +159,10 @@ window.UNITS.f5={
      "sol": [
       {
        "p": "Look along the $x$-axis: where does the segment start and where does it stop?"
+      },
+      {
+       "f": "[[plot -4 5 -1 8 | grid | seg -2,1 3,6 cc | guide -2,0 -2,1 | guide 3,0 3,6 | seg -2,0 3,0 cc]]",
+       "c": "The domain is the shadow of the segment on the $x$-axis."
       },
       {
        "w": "Domain: $-2 \\le x \\le 3$",
@@ -409,6 +421,10 @@ window.UNITS.f5={
        "p": "Recall the two kinds of domain and picture their graphs."
       },
       {
+       "f": "[[plot 0 7 0 8 | dots 1,2 2,3 3,4 4,5 5,6 6,7]]",
+       "c": ""
+      },
+      {
        "w": "Separate values, so the graph is dots",
        "r": "Recall the two types.",
        "rules": [
@@ -550,6 +566,10 @@ window.UNITS.f5={
          "p": "Decide what $x$ stands for, then ask whether fractions of it are possible."
         },
         {
+         "f": "[[plot 0 6 0 240 | dots 0,0 1,40 2,80 3,120 4,160 5,200 | xl bikes | yl cost (baht)]]",
+         "c": "There is no point between $1$ bike and $2$ bikes."
+        },
+        {
          "w": "$x$ counts bikes",
          "r": "Ask what $x$ measures.",
          "m": "M1"
@@ -580,6 +600,10 @@ window.UNITS.f5={
        "sol": [
         {
          "p": "The same question for time: can it take values between whole minutes?"
+        },
+        {
+         "f": "[[plot 0 6 0 40 | fn 7*x ; 0 5.5 | xl time (min) | yl water (L)]]",
+         "c": "Every time along the axis has a point on the graph."
         },
         {
          "w": "$x$ measures time",
@@ -802,6 +826,10 @@ window.UNITS.f5={
      "sol": [
       {
        "p": "Read the notation from the inside: what goes in and what comes out."
+      },
+      {
+       "f": "[[plot 0 8 0 13 | fn 2*x+1 | guide 4,0 4,9 | guide 0,9 4,9 | pt 4,9 nw (4, 9) | noxt | noyt]]",
+       "c": "One function with this value: the input is on the $x$-axis and the output is on the $y$-axis."
       },
       {
        "w": "$(x, f(x)) = (4, 9)$",
@@ -1220,6 +1248,10 @@ window.UNITS.f5={
        "p": "Rate of change says how much $f$ grows for each step of $1$ in $x$."
       },
       {
+       "f": "[[plot -1 5 -2 17 | grid | fn 2*x+7 | slope 0,7 3,13 | pt 0,7 nw (0, 7) | pt 3,13 nw (3, 13)]]",
+       "c": "The rate of change is the rise divided by the run."
+      },
+      {
        "w": "$\\dfrac{13 - 7}{3 - 0} = 2$",
        "r": "Divide the change in $f$ by the change in $x$.",
        "rules": [
@@ -1322,6 +1354,10 @@ window.UNITS.f5={
      "sol": [
       {
        "p": "A linear rule needs a slope and a starting value. Ask which one the table shows directly."
+      },
+      {
+       "f": "[[plot -1 5 -2 19 | grid | fn 4*x+1 | slope 2,9 3,13 | pt 2,9 nw (2, 9) | pt 3,13 nw (3, 13)]]",
+       "c": "One step across goes up $4$."
       },
       {
        "w": "$13 - 9 = 4$, so $m = 4$",
@@ -1428,6 +1464,10 @@ window.UNITS.f5={
          "p": "Read the starting amount on the vertical axis, then find how fast the water level falls."
         },
         {
+         "f": "[[plot 0 9 0 100 | fn -10*x+80 | slope 0,80 6,20 | pt 0,80 ne (0, 80) | pt 6,20 ne (6, 20) | xl time (min) | yl water (L)]]",
+         "c": ""
+        },
+        {
          "w": "$\\dfrac{20 - 80}{6 - 0} = -10$, start $80$",
          "r": "Read two points and find the slope.",
          "m": "M1",
@@ -1466,6 +1506,10 @@ window.UNITS.f5={
        "sol": [
         {
          "p": "An empty tank holds no water. Put that into the function and solve for the time."
+        },
+        {
+         "f": "[[plot 0 9 0 100 | fn 80-10*x ; 0 8 | pt 8,0 ne (?, 0) | xl time (min) | yl water (L)]]",
+         "c": "The tank is empty where the line meets the time axis."
         },
         {
          "w": "$0 = 80 - 10t$",
@@ -2076,6 +2120,10 @@ window.UNITS.f5={
        "p": "The formula for the $n$th term needs a start and a step."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 1 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 9 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 17 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 25 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 33 | seg 12,-0.15 12,0.15 | name 12,-0.65 41 | arr 2.4,0.75 4.8,0.75 | name 3.6,1.25 +8 | arr 4.8,0.75 7.2,0.75 | name 6,1.25 +8 | dash 4.8,0 4.8,0.75 | arr 7.2,0.75 9.6,0.75 | name 8.4,1.25 +8 | dash 7.2,0 7.2,0.75 | arr 9.6,0.75 12,0.75 | name 10.8,1.25 +8 | dash 9.6,0 9.6,0.75 | dot 2.4,0 | dot 4.8,0 | dot 7.2,0]]",
+       "c": "Every jump is the same size."
+      },
+      {
        "w": "$17 - 9 = 25 - 17 = 8$",
        "r": "Subtract consecutive terms.",
        "rules": [
@@ -2163,6 +2211,10 @@ window.UNITS.f5={
        "sol": [
         {
          "p": "The difference is any term minus the one before it."
+        },
+        {
+         "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −33 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 −26 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 −19 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 −12 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 −5 | seg 12,-0.15 12,0.15 | name 12,-0.65 2 | arr 12,0.75 9.6,0.75 | name 10.8,1.25 d | arr 9.6,0.75 7.2,0.75 | name 8.4,1.25 d | dash 9.6,0 9.6,0.75 | arr 7.2,0.75 4.8,0.75 | name 6,1.25 d | dash 7.2,0 7.2,0.75 | arr 4.8,0.75 2.4,0.75 | name 3.6,1.25 d | dash 4.8,0 4.8,0.75 | arr 2.4,0.75 0,0.75 | name 1.2,1.25 d | dash 2.4,0 2.4,0.75 | dot 12,0 | dot 9.6,0 | dot 7.2,0 | dot 4.8,0]]",
+         "c": "Let $d$ be the common difference. The jumps go to the left, so it is negative."
         },
         {
          "w": "$d = -5 - 2 = -7$",
@@ -2383,6 +2435,10 @@ window.UNITS.f5={
    "sol": [
     {
      "p": "Range is about heights, so look for the lowest and highest points."
+    },
+    {
+     "f": "[[plot -4 6 -3 6 | grid | seg -2,-1 4,5 cc | guide 0,-1 -2,-1 | guide 0,5 4,5 | seg 0,-1 0,5 cc]]",
+     "c": "The range is the shadow of the segment on the $y$-axis."
     },
     {
      "w": "Lowest point has $y = -1$, highest has $y = 5$",
@@ -2665,6 +2721,10 @@ window.UNITS.f5={
      "p": "Subtract neighbors in each list and look for one constant step."
     },
     {
+     "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −2 | seg 1,-0.15 1,0.15 | name 1,-0.65 −1 | seg 2,-0.15 2,0.15 | name 2,-0.65 0 | seg 3,-0.15 3,0.15 | name 3,-0.65 1 | seg 4,-0.15 4,0.15 | name 4,-0.65 2 | seg 5,-0.15 5,0.15 | name 5,-0.65 3 | seg 6,-0.15 6,0.15 | name 6,-0.65 4 | seg 7,-0.15 7,0.15 | name 7,-0.65 5 | seg 8,-0.15 8,0.15 | name 8,-0.65 6 | seg 9,-0.15 9,0.15 | name 9,-0.65 7 | seg 10,-0.15 10,0.15 | name 10,-0.65 8 | seg 11,-0.15 11,0.15 | name 11,-0.65 9 | seg 12,-0.15 12,0.15 | name 12,-0.65 10 | arr 12,0.75 9,0.75 | name 10.5,1.25 −3 | arr 9,0.75 6,0.75 | name 7.5,1.25 −3 | dash 9,0 9,0.75 | arr 6,0.75 3,0.75 | name 4.5,1.25 −3 | dash 6,0 6,0.75 | arr 3,0.75 0,0.75 | name 1.5,1.25 −3 | dash 3,0 3,0.75 | dot 12,0 | dot 9,0 | dot 6,0 | dot 3,0]]",
+     "c": "Every jump is the same size."
+    },
+    {
      "w": "$7 - 10 = 4 - 7 = 1 - 4 = -3$",
      "r": "An arithmetic sequence has a common difference.",
      "rules": [
@@ -2713,6 +2773,10 @@ window.UNITS.f5={
         ]
        ],
        "y": "The brackets name what goes into the rule."
+      },
+      {
+       "f": "[[map -3 0 2 | -5 1 5 | -3>-5 0>1 2>5 | Domain ; Range]]",
+       "c": ""
       },
       {
        "w": "range $-5, 1, 5$",
@@ -2818,6 +2882,10 @@ window.UNITS.f5={
      "sol": [
       {
        "p": "Time is measured, so think about values between whole minutes."
+      },
+      {
+       "f": "[[plot 0 6 0 14 | seg 0,0 4,12 cc | pt 4,12 nw (4, 12) | xl time (min) | yl water (L)]]",
+       "c": ""
       },
       {
        "w": "Continuous",
@@ -3030,6 +3098,10 @@ window.UNITS.f5={
        "p": "Work out each function at the same input, then compare."
       },
       {
+       "f": "[[plot -1 5 -2 14 | grid | fn 4*x-1 | dots 0,1 1,2 2,5 3,10 | pt 3,11 nw A | tag 3,10 e B]]",
+       "c": "Function A is the line. Function B is the separate points."
+      },
+      {
        "w": "$A$: $4(3) - 1 = 11$. $B$: $10$.",
        "r": "Find both values at $x = 3$.",
        "m": "M1"
@@ -3066,6 +3138,10 @@ window.UNITS.f5={
      "sol": [
       {
        "p": "Use the formula for the $n$th term with the first term and step."
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 1 | seg 2,-0.15 2,0.15 | name 2,-0.65 6 | seg 4,-0.15 4,0.15 | name 4,-0.65 11 | seg 6,-0.15 6,0.15 | name 6,-0.65 16 | seg 8,-0.15 8,0.15 | name 8,-0.65 21 | seg 10,-0.15 10,0.15 | name 10,-0.65 26 | seg 12,-0.15 12,0.15 | name 12,-0.65 31 | arr 2,0.75 4,0.75 | name 3,1.25 +d | arr 4,0.75 6,0.75 | name 5,1.25 +d | dash 4,0 4,0.75 | arr 6,0.75 8,0.75 | name 7,1.25 +d | dash 6,0 6,0.75 | arr 8,0.75 10,0.75 | name 9,1.25 +d | dash 8,0 8,0.75 | dot 2,0 | name 2,-1.4 a₁ | dot 4,0 | dot 6,0 | dot 8,0]]",
+       "c": "Let $a_1$ be the first term and $d$ be the common difference."
       },
       {
        "w": "$a_n = a_1 + (n - 1)d$ with $a_1 = 6$, $d = 5$",
@@ -3146,6 +3222,10 @@ window.UNITS.f5={
        "p": "Read the two ends of the segment: across for the domain, up for the range."
       },
       {
+       "f": "[[plot -3 6 -4 6 | grid | seg -2,5 4,-1 cc | seg -2,0 4,0 cc | seg 0,-1 0,5 cc | guide -2,0 -2,5 | guide 4,0 4,-1 | guide 0,5 -2,5 | guide 0,-1 4,-1]]",
+       "c": "The shadow on the $x$-axis is the domain. The shadow on the $y$-axis is the range."
+      },
+      {
        "w": "Domain $-2 \\le x \\le 4$",
        "r": "Read the $x$ values at the ends.",
        "m": "A1",
@@ -3176,6 +3256,10 @@ window.UNITS.f5={
      "sol": [
       {
        "p": "Two points on the segment give the slope, and one of them gives the constant."
+      },
+      {
+       "f": "[[plot -3 6 -4 6 | grid | seg -2,5 4,-1 cc | slope -2,5 4,-1 | pt -2,5 ne (−2, 5) | pt 4,-1 ne (4, −1)]]",
+       "c": ""
       },
       {
        "w": "$m = \\dfrac{-1 - 5}{4 - (-2)} = -1$",
@@ -3216,6 +3300,10 @@ window.UNITS.f5={
      "sol": [
       {
        "p": "Solve the equation, then compare the second value with the domain."
+      },
+      {
+       "f": "[[plot -3 6 -4 6 | grid | seg -2,5 4,-1 cc | pt 3,0 ne (3, 0) | vd 5]]",
+       "c": "The dashed line $x = 5$ misses the segment."
       },
       {
        "w": "$x = 3$",
@@ -3337,6 +3425,10 @@ window.UNITS.f5={
        "p": "Look at the change from row to row, then at the values $n$ can take."
       },
       {
+       "f": "[[plot 0 9 0 42 | dots 1,14 2,17 3,20 4,23 5,26 6,29 7,32 8,35 | xl row n | yl seats s]]",
+       "c": "The points are on a line, but there is nothing between them."
+      },
+      {
        "w": "Linear, because it goes up by $3$ each row",
        "r": "A constant change means linear.",
        "m": "A1",
@@ -3423,6 +3515,10 @@ window.UNITS.f5={
       ]
      ],
      "y": "The domain is read along the horizontal axis and the range along the vertical one."
+    },
+    {
+     "f": "[[map -2 -1 0 1 2 | 0 1 4 | -2>4 -1>1 0>0 1>1 2>4 | Input ; Output]]",
+     "c": ""
     },
     {
      "k": "The inputs $1$ and $2$ repeat results already listed."
@@ -3685,6 +3781,10 @@ window.UNITS.f5={
      "p": "From the first term to the sixth there are five steps."
     },
     {
+     "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −4 | seg 2,-0.15 2,0.15 | name 2,-0.65 0 | seg 4,-0.15 4,0.15 | name 4,-0.65 4 | seg 6,-0.15 6,0.15 | name 6,-0.65 8 | seg 8,-0.15 8,0.15 | name 8,-0.65 12 | seg 10,-0.15 10,0.15 | name 10,-0.65 16 | seg 12,-0.15 12,0.15 | name 12,-0.65 20 | arr 12,0.75 10,0.75 | name 11,1.25 −4 | arr 10,0.75 8,0.75 | name 9,1.25 −4 | dash 10,0 10,0.75 | arr 8,0.75 6,0.75 | name 7,1.25 −4 | dash 8,0 8,0.75 | arr 6,0.75 4,0.75 | name 5,1.25 −4 | dash 6,0 6,0.75 | arr 4,0.75 2,0.75 | name 3,1.25 −4 | dash 4,0 4,0.75 | dot 12,0 | name 12,-1.4 a₁]]",
+     "c": "The first term $a_1$ is already there, so the $6$th term is only $5$ jumps away."
+    },
+    {
      "w": "$a_6 = 20 + (6 - 1)(-4) = 0$",
      "r": "Add $d$ five times to $a_1$.",
      "rules": [
@@ -3738,6 +3838,10 @@ window.UNITS.f5={
        "w": "$-2, 1, 5$",
        "r": "Solve each equation.",
        "m": "A1"
+      },
+      {
+       "f": "[[map -2 1 5 | -8 1 13 | -2>-8 1>1 5>13 | Domain ; Range]]",
+       "c": ""
       },
       {
        "k": "Tripling $5$ and taking $2$ gives $13$."
@@ -3840,6 +3944,10 @@ window.UNITS.f5={
        "p": "Pens are counted, so look at what that does to the graph."
       },
       {
+       "f": "[[plot 0 7 0 90 | dots 0,0 1,15 2,30 3,45 4,60 5,75 | xl pens | yl cost (baht)]]",
+       "c": ""
+      },
+      {
        "w": "Discrete",
        "r": "Only whole pens can be bought.",
        "m": "A1"
@@ -3928,6 +4036,10 @@ window.UNITS.f5={
        "m": "A1"
       },
       {
+       "f": "[[plot -2 9 -6 14 | grid | fn 4*x-3 | fd -1*x+12 | pt 3,9 e (3, 9)]]",
+       "c": "The graphs meet at $x = 3$."
+      },
+      {
        "k": "Both rules give $9$ at $x = 3$."
       }
      ],
@@ -3954,6 +4066,10 @@ window.UNITS.f5={
      "sol": [
       {
        "p": "The weekly rise is the slope. One row of the table then gives the starting amount."
+      },
+      {
+       "f": "[[plot 0 4 0 650 | step 1 100 | fn 150*x+100 | slope 1,250 2,400 | pt 1,250 nw (1, 250) | pt 2,400 nw (2, 400) | xl weeks | yl savings (baht)]]",
+       "c": ""
       },
       {
        "w": "The savings rise $150$ each week, so $S = 150w$ plus a starting amount",
@@ -4063,6 +4179,10 @@ window.UNITS.f5={
        "m": "M1"
       },
       {
+       "f": "[[plot 0 5 0 18 | fn 4*x ; 0 4.4 | fd x^2 ; 0 4.2 | dots 1,4 2,8 3,12 1,1 2,4 3,9 | tag 2,8 nw P | tag 3,9 se A | xl s]]",
+       "c": "The points for $P$ are on a straight line. The points for $A$ are on a curve."
+      },
+      {
        "w": "Only $P$ is linear",
        "r": "$P$ goes up by $4$ each time, but $A$ does not go up by the same amount.",
        "m": "R1"
@@ -4094,6 +4214,10 @@ window.UNITS.f5={
      "sol": [
       {
        "p": "Count the steps between the two terms."
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 17 | seg 3,-0.15 3,0.15 | seg 6,-0.15 6,0.15 | seg 9,-0.15 9,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 41 | arr 0,0.75 3,0.75 | name 1.5,1.25 +d | arr 3,0.75 6,0.75 | name 4.5,1.25 +d | dash 3,0 3,0.75 | arr 6,0.75 9,0.75 | name 7.5,1.25 +d | dash 6,0 6,0.75 | arr 9,0.75 12,0.75 | name 10.5,1.25 +d | dash 9,0 9,0.75 | dot 0,0 | dot 12,0]]",
+       "c": "Let $d$ be the common difference. From the $3$rd term to the $7$th there are $4$ equal jumps."
       },
       {
        "w": "$41 - 17 = 4d$",
@@ -4214,6 +4338,10 @@ window.UNITS.f5={
        "p": "Set the rule equal to $4$."
       },
       {
+       "f": "[[plot -1 7 -2 12 | grid | seg 0,10 5,0 cc | guide 0,4 3,4 | guide 3,0 3,4 | pt 3,4 ne (?, 4)]]",
+       "c": ""
+      },
+      {
        "w": "$10 - 2x = 4$",
        "r": "Set the function equal to $4$.",
        "m": "M1"
@@ -4236,6 +4364,10 @@ window.UNITS.f5={
      "sol": [
       {
        "p": "Solve the inequality, then keep only the inputs the machine accepts."
+      },
+      {
+       "f": "[[plot -1 7 -2 12 | grid | seg 0,10 5,0 cc | ha 6 | pt 2,6 ne (2, 6) | pt 0,10 ne (0, 10)]]",
+       "c": "The part of the graph above the dashed line is on the left."
       },
       {
        "w": "$10 - 2x > 6$ gives $x < 2$",

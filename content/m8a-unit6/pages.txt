@@ -287,6 +287,7 @@ A quantity grows by $6\%$ each year. The growth factor is
 - $1.6$ :: $6\%$ is $0.06$. ::: Wrote $6\%$ as $0.6$.
 - $6$ :: That would multiply by six. ::: Used the percent itself as the multiplier.
 ~plan The new amount is all of the old amount plus $6\%$ of it.
+>> [[geo auto 320 100 | poly 0,0 10,0 10,1.1 0,1.1 | part 10,0 11.4,0 11.4,1.1 10,1.1 | name 5,0.55 1 | name 10.7,0.55 r | dim 0,1.1 11.4,1.1 b | seg 5.7,2.311 5.7,2.311]] || The rate $r$ is the extra $6\%$. The factor $b$ is the whole bar. The extra piece is not to scale.
 >> $b = 1 + r = 1.06$ || Call the growth factor $b$ and the rate $r$, then add the rate to $1$.
 ~rule Exponential growth | $r = 0.06$
 ~check On $100$ baht, a $6\%$ rise gives $106$ baht.
@@ -307,6 +308,7 @@ A student says a $10\%$ rise for two years is a $20\%$ rise. What is true?
 - It is $100\%$ :: $1.1^2$ is $1.21$. ::: Read the factor $1.21$ as doubling.
 - It is $11\%$ :: Both rises count. ::: Counted one rise of $10\%$ and only $1\%$ for the other.
 ~plan The second $10\%$ is taken on the new, larger amount, so multiply the factors.
+>> [[bars 100 110 121 | start year_1 year_2 | yl Amount | vals]] || The second rise is $10\%$ of a larger amount.
 >> $1.1 \times 1.1 = 1.21$ || Multiply the factors.
 ~rule Exponential growth | $r = 0.1$ for $t = 2$ years
 ~check Start with $100$: it becomes $110$ and then $121$.
@@ -327,6 +329,7 @@ The number of members is $M = 120(1.25)^t$ after $t$ years.
 ?? R(125,100)-1==R(1,4)
 (b) [1] Find $M$ after $2$ years.
 ~plan The time is given, so substitute it into the model.
+>> [[plot 0 6 0 500 | fn 120*1.25^x | guide 2,0 2,187.5 | guide 0,187.5 2,187.5 | pt 2,187.5 nw (2, ?) | pt 0,120 se (0, 120) | xl years | yl members]]
 >> $120(1.25)^2 = 187.5$, about $188$ || Put $t = 2$ into the model. || A1
 ~skip rule: substituting into the given model needs no rule
 ~check Grow one year at a time: $120$, then $150$, then $187.5$.
@@ -373,6 +376,7 @@ A car loses $15\%$ of its value each year. The decay factor is
 - $1.15$ :: That is growth. ::: Added the rate, which makes the value grow.
 - $-0.15$ :: A factor is positive. ::: Put a minus sign on the rate to show a loss.
 ~plan The factor describes what is left, not what is lost.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10.2,0 10.2,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0 | name 0,-0.8 0 | seg 10.2,-0.25 10.2,1.35 | name 9.665,1.85 b = ? | name 9.665,-0.8 new value | seg 12,-0.25 12,1.35 | name 12.535,1.85 1 | name 12.535,-0.8 old | name 11.1,0.55 r]] || The factor $b$ is the shaded part. The rate $r = 15\%$ is the part that is lost.
 >> $b = 1 - r = 0.85$ || Call the decay factor $b$ and the rate $r$, then subtract the rate from $1$.
 ~rule Exponential decay | $r = 0.15$
 ~check Something worth $100$ baht loses $15$ baht and is worth $85$ baht.
@@ -415,6 +419,7 @@ A phone's value is $V = 24000(0.8)^t$ baht.
 ?? 1-R(8,10)==R(1,5)
 (b) [1] Find the value after $2$ years.
 ~plan The model already gives the value, so only the number of years is needed.
+>> [[plot 0 10 0 26000 | fn 24000*0.8^x | guide 2,0 2,15360 | guide 0,15360 2,15360 | pt 2,15360 ne (2, ?) | xl years | yl value (baht)]]
 >> $24000(0.8)^2 = 15360$ || Put $t = 2$ into the model. || A1
 ~skip rule: substituting into the given model needs no rule
 ~check One year at a time: $19200$, then $15360$.

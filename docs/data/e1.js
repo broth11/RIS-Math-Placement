@@ -880,6 +880,10 @@ window.UNITS.e1={
          "m": "M1"
         },
         {
+         "f": "[[geo auto 150 140 | poly 0,0 4,0 4,4 0,4 | side 4,0 0,0 11.5 cm | side 4,4 4,0 11.5 cm | name 2,2 ?]]",
+         "c": "A square splits the $46$ cm into four equal sides."
+        },
+        {
          "w": "Area $= 11.5^2 = 132.25$ cm²",
          "r": "Square the side.",
          "m": "A1"
@@ -1931,6 +1935,10 @@ window.UNITS.e1={
        "p": "The bill has one fixed part and one part that grows with the minutes."
       },
       {
+       "f": "[[geo auto 290 100 | poly 0,0 4.3,0 4.3,1.2 0,1.2 | name 2.15,0.6 250 | part 4.3,0 9,0 9,1.2 4.3,1.2 | name 6.65,0.6 3m | dim 0,1.2 9,1.2 520 baht | seg 4.5,2.288 4.5,2.288]]",
+       "c": "The fixed cost and the cost of the calls make the whole bill."
+      },
+      {
        "w": "Cost of calls $= 3m$",
        "r": "Multiply the price of one minute by the number of minutes.",
        "m": "M1"
@@ -2028,6 +2036,10 @@ window.UNITS.e1={
      "sol": [
       {
        "p": "Turn each expression into a length before comparing."
+      },
+      {
+       "f": "[[geo auto 260 150 | poly 0,0 17,0 5.647,7.007 | side 17,0 0,0 17 cm | side 5.647,7.007 17,0 14 cm | side 0,0 5.647,7.007 9 cm]]",
+       "c": "Put $x = 9$ into each side."
       },
       {
        "w": "$9$, $17$ and $14$, so the longest side is $17$ cm",
@@ -2232,6 +2244,10 @@ window.UNITS.e1={
        "p": "One fact about quadrilaterals turns the four angles into an equation."
       },
       {
+       "f": "[[geo auto 240 180 | poly 0,0 7,0 6.3,4 1.9,3.3 | name 1,0.6 x° | name 5.9,0.7 (x + 20)° | name 5.4,3.2 100° | name 2.5,2.7 2x°]]",
+       "c": "Label the four angles. Not to scale."
+      },
+      {
        "w": "$x + 2x + (x + 20) + 100 = 360$",
        "r": "Set the sum of the angles equal to $360$.",
        "m": "M1",
@@ -2336,6 +2352,10 @@ window.UNITS.e1={
        "p": "Write each shop's charge in terms of the hours, then find when they match."
       },
       {
+       "f": "[[plot 0 12 0 750 | step 2 150 | fn 150+40*x | fd 60*x | pt 7.5,450 se (?, 450) | tag 3,270 nw A | tag 3,180 se B | xl hours h | yl cost (baht)]]",
+       "c": "Let $h$ be the hours. The costs are the same where the lines cross."
+      },
+      {
        "w": "$150 + 40h = 60h$",
        "r": "Let $h$ be the number of hours, and set the costs equal.",
        "m": "M1"
@@ -2382,6 +2402,10 @@ window.UNITS.e1={
      "sol": [
       {
        "p": "The money is fixed now, so solve each cost equation for the hours."
+      },
+      {
+       "f": "[[plot 0 12 0 750 | step 2 150 | fn 150+40*x | fd 60*x | ha 510 | pt 8.5,510 nw B | pt 9,510 se A | xl hours | yl cost (baht)]]",
+       "c": "Go across at $510$ baht. The line for shop A is met later."
       },
       {
        "w": "A: $150 + 40h = 510$ gives $h = 9$. B: $60h = 510$ gives $h = 8.5$.",
@@ -2788,6 +2812,10 @@ window.UNITS.e1={
        "h": "Method 1: Solve an equation"
       },
       {
+       "f": "[[plot 0 14 0 1400 | step 2 200 | fn 600+50*x | fd 1200-25*x | pt 8,1000 s (?, 1000) | tag 2,700 se Mia | tag 2,1150 ne Nate | xl weeks w | yl baht]]",
+       "c": "Let $w$ be the weeks. One line goes up and the other goes down. They meet when the amounts are equal."
+      },
+      {
        "w": "$600 + 50w = 1200 - 25w$",
        "r": "Let $w$ be the number of weeks, and set the amounts equal.",
        "m": "M1"
@@ -2989,6 +3017,10 @@ window.UNITS.e1={
      "sol": [
       {
        "p": "The perimeters match but the shapes differ, so work out each area."
+      },
+      {
+       "f": "[[geo auto 320 170 | poly 0,0 9,0 9,9 0,9 | side 9,0 0,0 9 cm | side 9,9 9,0 9 cm | poly 14,0 26,0 26,6 14,6 | side 26,0 14,0 12 cm | side 26,6 26,0 6 cm]]",
+       "c": "Put $x = 6$ into each side."
       },
       {
        "w": "Square: $(6 + 3)^2 = 81$ cm²",

@@ -7,6 +7,7 @@ A relation is a function when
 - the inputs are all different numbers from the outputs :: Inputs and outputs may be equal. ::: Thought inputs and outputs must be two separate sets of numbers.
 - its graph is a straight line :: Many functions are curves. ::: Confused a function with a linear function.
 ~plan Recall which side of a pairing is restricted: what goes in, or what comes out.
+>> [[map 1 2 3 | 4 5 | 1>4 2>4 3>5 | Input ; Output]] || One arrow leaves each input. Two inputs may share an output.
 >> Each input gives one output || Recall the definition of a function.
 ~rule Function | one input, one output
 ~check Test it on squaring: $2$ and $-2$ share the output $4$, and that is still a function.
@@ -60,6 +61,7 @@ The rule is "triple the input, then subtract $2$".
 >> $3(0) - 2 = -2$ and $3(2) - 2 = 4$ || Apply the rule to each input. || M1
 ~rule Function | each input gives one value of $3x - 2$
 >> $3(5) - 2 = 13$ || Do the same for $5$. || A1
+>> [[map 0 2 5 | -2 4 13 | 0>-2 2>4 5>13 | Input ; Output]]
 ~skip rule: the second step repeats the first
 ~check From input $2$ to $5$ is $3$ steps, and the output rises $9$, which is $3$ per step.
 = $-2, 4, 13$
@@ -76,6 +78,7 @@ The rule is "triple the input, then subtract $2$".
 @@frq Advanced | Is it always a function
 (a) [2] Is the relation from a student's age to their height a function? Explain.
 ~plan To show something is not a function, one input with two outputs is enough.
+>> [[map 13 14 | 150 158 163 | 13>150 13>158 14>163 | Age ; Height (cm)]] || For example, two arrows leave the age $13$.
 >> Two students aged $13$ can have different heights || Find one input with two outputs. || M1
 ~rule Function | age $13$ can give two heights
 >> Not a function || One input has more than one output. || R1
@@ -148,6 +151,7 @@ A function is increasing on an interval when
 - the graph is above the $x$-axis :: That is about sign, not change. ::: Described position above the axis, not change.
 - $x$ goes up :: $x$ always goes up from left to right. ::: Described the input, which increases on every graph.
 ~plan Increasing is about how $y$ changes while you move to the right.
+>> [[plot 0 8 0 8 | fn 1+0.12*x^2 ; 0 7 | pt 2,1.48 nw | pt 6,5.32 nw | noxt | noyt]] || Move to the right and the graph goes up.
 >> Increasing means rising to the right || Read the graph from left to right.
 ~rule Shape of a graph | increasing is the rising case
 ~check The line $y = x - 10$ is below the axis at $x = 0$, yet it is increasing.
@@ -190,6 +194,7 @@ The graph shows the temperature over $8$ hours.
 ?? 32>20
 (b) [2] Find the rate of change from $5$ to $8$ hours.
 ~plan Rate of change is the slope of that part, so use its two end points.
+>> [[plot 0 9 0 40 | seg 0,20 3,32 | seg 3,32 5,32 | seg 5,32 8,23 | slope 5,32 8,23 | pt 5,32 ne (5, 32) | pt 8,23 ne (8, 23) | xl time (hours) | yl temperature (°C)]]
 >> $\dfrac{23 - 32}{8 - 5}$ || Divide the change in temperature by the time. || M1
 ~rule Slope | points $(5, 32)$ and $(8, 23)$
 >> $-3$ degrees per hour || Work out the quotient. || A1

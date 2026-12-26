@@ -19,6 +19,7 @@ How many solutions does $\sqrt{x - 3} = -4$ have?
 - one, $x = -13$ :: The inside cannot be negative. ::: Putting $-13$ back leaves $-16$ under the root.
 - two :: A square root gives one value. ::: A square root stands for exactly one number.
 ~plan A root cannot equal a negative number, so no algebra is needed.
+>> [[plot 0 14 -6 5 | grid | fn (x-3)^0.5 ; 3 14 | ha -4]] || The graph never comes down to the dashed line $y = -4$.
 >> A square root is at least $0$ || The left side cannot be $-4$.
 ~rule Meaning of an nth root | the symbol means the root that is not negative
 ~check Squaring blindly gives $19$, and that value fails the original.
@@ -41,6 +42,7 @@ The graph shows $f(x) = \sqrt{x} - 2$.
 ?? sqrt(0)-2==-2
 (b) [2] Solve $\sqrt x - 2 = 3$.
 ~plan Get the root alone and then square.
+>> [[plot -1 30 -3 5 | fn x^0.5-2 ; 0 29 | ha 3 | guide 25,0 25,3 | pt 25,3 nw (?, 3)]]
 >> $\sqrt x = 5$ || Add $2$. || M1
 >> $x = 25$ || Square both sides. || A1
 ~skip rule: adding and then squaring
@@ -53,6 +55,7 @@ The graph shows $f(x) = \sqrt{x} - 2$.
 >> $3x - 2 = x + 8$ || Square both sides. || M1
 >> $x = 5$ || Solve the linear equation. || A1
 >> $\sqrt{13} = \sqrt{13}$ || Check that both insides are not negative. || R1
+>> [[plot 0 10 0 7 | grid | fn (3*x-2)^0.5 ; 0.667 10 | fd (x+8)^0.5 ; 0 10 | guide 5,0 5,3.606 | pt 5,3.606 nw]] || The two graphs meet at $x = 5$.
 ~rule Even root domain | both radicands equal $13$
 ~check The two insides are $15 - 2$ and $5 + 8$.
 = $x = 5$
@@ -73,6 +76,7 @@ The time $T$ seconds for one swing of a pendulum of length $L$ meters is about $
 
 (a) [2] Find $T$ when $L = 2.25$.
 ~plan Substitute the length and take the root before doubling.
+>> [[plot 0 10 0 7 | fn 2*x^0.5 ; 0 9 | guide 2.25,0 2.25,3 | guide 0,3 2.25,3 | pt 2.25,3 nw (2.25, ?) | xl length L (m) | yl time T (s)]]
 >> $T = 2\sqrt{2.25}$ || Substitute $L = 2.25$. || M1
 >> $3$ seconds || $\sqrt{2.25} = 1.5$. || A1
 ~skip rule: substituting into the given formula
@@ -81,6 +85,7 @@ The time $T$ seconds for one swing of a pendulum of length $L$ meters is about $
 ?? 2*sqrt(R(9,4))==3
 (b) [2] What length gives $T = 5$?
 ~plan Undo the doubling first, then square.
+>> [[plot 0 10 0 7 | fn 2*x^0.5 ; 0 9 | guide 6.25,0 6.25,5 | guide 0,5 6.25,5 | pt 6.25,5 nw (?, 5) | xl length L (m) | yl time T (s)]]
 >> $\sqrt L = 2.5$ || Divide by $2$. || M1
 >> $L = 6.25$ m || Square both sides. || A1
 ~rule Meaning of an nth root | $\sqrt L = 2.5$ means $L = 2.5^2$
@@ -102,6 +107,7 @@ A ramp rises $1.5$ m over a horizontal distance of $8$ m.
 
 (a) [2] Find the length of the ramp to the nearest tenth.
 ~plan The ramp is the hypotenuse above a horizontal leg and beside a vertical one.
+>> [[geo auto 260 110 | poly 0,0 8,0 8,1.5 | rt 8,0 0,0 8,1.5 | side 8,0 0,0 8 m | side 8,1.5 8,0 1.5 m | side 0,0 8,1.5 ramp]] || The ramp is the hypotenuse.
 >> $(\text{ramp})^2 = 8^2 + 1.5^2 = 66.25$ || Use the Pythagorean theorem. || M1
 ~rule Pythagorean theorem | the legs are $8$ m and $1.5$ m
 >> $\text{ramp} \approx 8.1$ m || Take the square root. || A1
@@ -110,6 +116,7 @@ A ramp rises $1.5$ m over a horizontal distance of $8$ m.
 ?? abs(sqrt(66.25)-8.1)<0.05
 (b) [2] A second ramp is $10$ m long and rises $1.5$ m. How far does it go horizontally?
 ~plan Now the hypotenuse is known, so subtract squares to find a leg. Let $x$ be the horizontal distance.
+>> [[geo auto 260 110 | poly 0,0 9.887,0 9.887,1.5 | rt 9.887,0 0,0 9.887,1.5 | side 9.887,0 0,0 x | side 9.887,1.5 9.887,0 1.5 m | side 0,0 9.887,1.5 10 m]] || Let $x$ be the horizontal distance. Now the hypotenuse is known.
 >> $x^2 = 10^2 - 1.5^2 = 97.75$ || Subtract the rise squared. || M1
 ~rule Pythagorean theorem | $x^2 + 1.5^2 = 10^2$
 >> $x \approx 9.9$ m || Take the square root. || A1

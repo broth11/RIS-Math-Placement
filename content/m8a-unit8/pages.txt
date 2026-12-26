@@ -67,6 +67,7 @@ Let $y = 2x^2$.
 ?? R(1,2)*16==8
 (b) [2] Find $y$ when $x = -6$.
 ~plan Use the value of $a$ from part (a) and keep the negative input in brackets.
+>> [[plot -8 8 -2 24 | fn x^2/2 | guide -6,0 -6,18 | pt -6,18 ne (−6, ?) | pt 4,8 se (4, 8)]]
 >> $y = \dfrac12 (-6)^2$ || Substitute, keeping the brackets. || M1
 >> $18$ || Work out the value. || A1
 ~skip rule: substitution into the equation just found
@@ -278,6 +279,7 @@ The vertex of $y = a(x - h)^2 + k$ is
 - $(k, h)$ :: The coordinates are swapped. ::: Gave the height first, although the $x$-coordinate comes first.
 - $(a, k)$ :: $a$ sets the shape only. ::: $a$ multiplies the square, so it shapes the curve but does not place it.
 ~plan Find the input that makes the bracket vanish. The height there is whatever remains.
+>> [[plot -1 7 -1 8 | fn 0.6*(x-3)^2+2 | guide 3,0 3,2 | guide 0,2 3,2 | pt 3,2 s (h, k) | noxt | noyt]] || The bracket is zero at $x = h$, and the height there is $k$.
 >> $(x - h)^2 = 0$ at $x = h$ || Find where the square is zero.
 ~rule Vertex form | at $x = h$ the equation leaves $y = k$
 ~check Try numbers: $y = (x - 2)^2 + 1$ equals $1$ at $x = 2$, and $2$ at both $x = 1$ and $x = 3$.
@@ -366,6 +368,7 @@ The axis of symmetry of $y = ax^2 + bx + c$ is
 - $x = -\dfrac{b}{a}$ :: Divide by $2a$. ::: Divided by $a$ alone, which gives the sum of the zeros instead of their midpoint.
 - $x = c$ :: $c$ is the $y$-intercept. ::: The constant only moves the curve up or down, so it cannot place the axis.
 ~plan The axis lies midway between the two roots given by the quadratic formula.
+>> [[plot -1 7 -2 8 | fn 0.8*(x-3)^2-1 | va 3 | tag 3,6.5 e x = −b/(2a) | noxt | noyt]] || The axis goes through the vertex and cuts the graph in half.
 >> $x = -\dfrac{b}{2a}$ || Recall the axis formula.
 ~rule Axis of symmetry | it is the part before $\pm$ in the quadratic formula
 ~check For $y = x^2 - 6x + 8$ the zeros are $2$ and $4$, and the formula gives their middle, $3$.
@@ -376,6 +379,7 @@ What is the $y$-intercept of $y = -3x^2 + 12x - 7$?
 - $7$ :: The sign stays with the term. ::: Lost the minus sign that belongs to the constant.
 - $-3$ :: That is $a$. ::: $-3$ multiplies $x^2$, which is $0$ on the $y$-axis.
 ~plan On the $y$-axis $x = 0$, so only the constant survives.
+>> [[plot -1 5 -10 7 | grid | fn -3*x^2+12*x-7 | pt 0,-7 se (0, −7)]] || The graph crosses the $y$-axis where $x = 0$.
 >> $y = -7$ when $x = 0$ || Substitute $x = 0$.
 ~rule Intercepts | on the $y$-axis $x = 0$
 ~check Just beside the axis the value is still close: at $x = 0.1$ it is $-5.83$.

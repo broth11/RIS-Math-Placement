@@ -695,6 +695,10 @@ window.UNITS.f2={
          "m": "M1"
         },
         {
+         "f": "[[plot -2 8 -2 8 | grid | fn 0.5*x+2 | slope 0,2 4,4 | pt 0,2 nw (0, 2) | pt 4,4 nw (4, 4)]]",
+         "c": "The rise is $2$ and the run is $4$."
+        },
+        {
          "w": "$\\dfrac{4 - 2}{4 - 0} = \\dfrac12$",
          "r": "Divide the rise by the run.",
          "m": "A1",
@@ -1244,6 +1248,10 @@ window.UNITS.f2={
      "sol": [
       {
        "p": "The slope can only be read once $y$ stands alone."
+      },
+      {
+       "f": "[[plot -3 7 -3 6 | grid | fn -0.666667*x+3 | slope 0,3 3,1 | pt 0,3 ne (0, 3) | pt 3,1 ne (3, 1)]]",
+       "c": "The line goes down $2$ for each $3$ across."
       },
       {
        "w": "$y = -\\dfrac23 x + 3$",
@@ -1844,6 +1852,10 @@ window.UNITS.f2={
      "sol": [
       {
        "p": "Each given number has its own place in $y = mx + b$."
+      },
+      {
+       "f": "[[plot -3 7 -9 5 | grid | fn 2*x-7 | slope 0,-7 2,-3 | pt 0,-7 nw (0, −7) | pt 2,-3 nw (2, −3)]]",
+       "c": "Start at $-7$ and go up $2$ for each $1$ across."
       },
       {
        "w": "$y = mx + b$ with $m = 2$, $b = -7$",
@@ -2847,6 +2859,10 @@ window.UNITS.f2={
        "p": "A right angle turns a rise into a run. Think of what that does to the fraction."
       },
       {
+       "f": "[[plot -5 5 -4 4 | grid | fn 2*x | fn -0.5*x | tag 1.5,3 e slope 2 | tag -3.4,1.7 n slope −½]]",
+       "c": "These lines meet at a right angle. Turning a line by $90^\\circ$ swaps rise and run and changes one sign."
+      },
+      {
        "w": "$m_1 m_2 = -1$",
        "r": "Let $m_1$ and $m_2$ be the two slopes.",
        "rules": [
@@ -3409,6 +3425,10 @@ window.UNITS.f2={
      "p": "Test a point by putting its $x$ value into the equation and comparing the result with its $y$ value."
     },
     {
+     "f": "[[plot -3 7 -6 8 | grid | line -2,5 | pt 0,5 ne (0, 5) | pt 4,-3 ne (4, −3)]]",
+     "c": "A point is on the line only if its coordinates fit the equation."
+    },
+    {
      "w": "$-2(4) + 5 = -3$",
      "r": "Substitute $x = 4$."
     },
@@ -3455,6 +3475,10 @@ window.UNITS.f2={
    "sol": [
     {
      "p": "Slope is the change in $y$ over the change in $x$, keeping the same order of points."
+    },
+    {
+     "f": "[[plot -6 9 -9 7 | grid | fn -2*x+1 | slope -2,5 4,-7 | pt -2,5 ne (−2, 5) | pt 4,-7 ne (4, −7)]]",
+     "c": "The line goes down $12$ while it goes across $6$."
     },
     {
      "w": "$m = \\dfrac{-7 - 5}{4 - (-2)} = -2$",
@@ -3513,6 +3537,10 @@ window.UNITS.f2={
      "p": "The terms are written in the opposite order from usual. Rearrange before reading."
     },
     {
+     "f": "[[plot -3 5 -5 7 | grid | fn -3*x+5 | slope 0,5 3,-4 | pt 0,5 ne (0, 5) | pt 3,-4 ne (3, −4)]]",
+     "c": "The line starts at $5$. It goes down $9$ over a run of $3$."
+    },
+    {
      "w": "$y = -3x + 5$",
      "r": "Write the $x$ term first.",
      "rules": [
@@ -3567,6 +3595,10 @@ window.UNITS.f2={
    "sol": [
     {
      "p": "The $x$-intercept has $y = 0$, which removes the $y$ term."
+    },
+    {
+     "f": "[[plot -2 7 -6 3 | grid | fn 0.8*x-4 | pt 5,0 nw x-intercept | pt 0,-4 e (0, −4)]]",
+     "c": "At the $x$-intercept, $y = 0$."
     },
     {
      "w": "$4x - 5(0) = 20$, so $x = 5$",
@@ -3673,6 +3705,10 @@ window.UNITS.f2={
      "p": "Place each coordinate with its own letter, then watch the negative one."
     },
     {
+     "f": "[[plot -6 3 -2 12 | grid | fn 3*x+11 | slope -2,5 -1,8 | pt -2,5 nw (−2, 5) | pt -1,8 nw (−1, 8)]]",
+     "c": "Start at the known point and climb with slope $3$."
+    },
+    {
      "w": "$y - 5 = 3(x - (-2))$",
      "r": "Substitute the point and the slope.",
      "rules": [
@@ -3727,6 +3763,10 @@ window.UNITS.f2={
    "sol": [
     {
      "p": "Rearrange each choice into $y = mx + b$ and look for the slope $4$."
+    },
+    {
+     "f": "[[plot -3 5 -9 7 | grid | fn 4*x-1 | fd 4*x-6]]",
+     "c": "The dashed line has the same steepness and a different intercept."
     },
     {
      "w": "$4x - y = 6$ gives $y = 4x - 6$",
@@ -3826,6 +3866,10 @@ window.UNITS.f2={
      "sol": [
       {
        "p": "Slope is the change in $y$ divided by the change in $x$. Watch the two negatives."
+      },
+      {
+       "f": "[[plot -4 4 -4 5 | grid | fn -1.5*x-1.25 | slope -1.5,1 0.5,-2 | pt -1.5,1 sw (−3/2, 1) | pt 0.5,-2 ne (1/2, −2)]]",
+       "c": ""
       },
       {
        "w": "Slope $= \\dfrac{-2 - 1}{\\dfrac12 - \\left(-\\dfrac32\\right)}$",
@@ -4005,6 +4049,10 @@ window.UNITS.f2={
        "m": "M1"
       },
       {
+       "f": "[[plot 0 30 0 48 | fn 40-1.6*x ; 0 25 | pt 0,40 ne (0, 40) | pt 25,0 ne (25, 0) | xl adults | yl children]]",
+       "c": "Each intercept is a group with only one kind of ticket."
+      },
+      {
        "w": "$25$ adults and no children, or $40$ children and no adults",
        "r": "Each intercept uses all the money on one kind of ticket.",
        "m": "A1"
@@ -4036,6 +4084,10 @@ window.UNITS.f2={
      "sol": [
       {
        "p": "Find the slope first. Then one point gives the intercept."
+      },
+      {
+       "f": "[[plot -7 11 -6 8 | grid | fn -0.75*x+2 | slope -4,5 8,-4 | pt -4,5 ne (−4, 5) | pt 8,-4 ne (8, −4) | pt 0,2 ne (0, b)]]",
+       "c": "Let $b$ be the $y$-intercept."
       },
       {
        "w": "Slope $= \\dfrac{-4 - 5}{8 - (-4)} = -\\dfrac34$",
@@ -4137,6 +4189,10 @@ window.UNITS.f2={
        "y": "The slope from $(x_1, y_1)$ to any point $(x, y)$ on the line is $\\dfrac{y - y_1}{x - x_1} = m$. Multiply across."
       },
       {
+       "f": "[[plot -2 9 -5 3 | grid | fn 0.5*x-3.5 | slope 5,-1 7,0 | pt 5,-1 nw (5, −1) | pt 7,0 nw (7, 0)]]",
+       "c": "Start at $(5, -1)$ and use the slope $\\f12$."
+      },
+      {
        "w": "$y + 1 = \\dfrac12 (x - 5)$",
        "r": "Substitute $m = \\dfrac12$ and the point.",
        "m": "A1"
@@ -4227,6 +4283,10 @@ window.UNITS.f2={
      "sol": [
       {
        "p": "A slope from (a) and a point are ready for point-slope form."
+      },
+      {
+       "f": "[[plot -3 10 -7 6 | grid | fn 2-0.75*x | fd 4/3*x-9 | pt 6,-1 se (6, −1) | tag -1,2.8 ne L]]",
+       "c": "The dashed line goes through $(6, -1)$ and meets $L$ at a right angle."
       },
       {
        "w": "$y + 1 = \\dfrac43 (x - 6)$",
@@ -4326,6 +4386,10 @@ window.UNITS.f2={
      "sol": [
       {
        "p": "Use the slope from (a) with the point $M$ passes through."
+      },
+      {
+       "f": "[[plot -10 7 -7 9 | grid | fn 2/3*x-3 | fd 2/3*x+16/3 | pt -2,4 nw (−2, 4)]]",
+       "c": "The dashed line $M$ has the same slope and goes through $(-2, 4)$."
       },
       {
        "w": "$y - 4 = \\dfrac23 (x + 2)$",
@@ -4439,6 +4503,10 @@ window.UNITS.f2={
        "p": "Parallel means equal slopes. The line $y = 2x$ has slope $2$."
       },
       {
+       "f": "[[plot -5 5 -5 9 | grid | fn 2*x | fd 2*x+4 | pt 0,4 e (0, 4)]]",
+       "c": "The dashed line always crosses the $y$-axis at $4$. Here it has turned until it is parallel."
+      },
+      {
        "w": "$-\\dfrac k3 = 2$",
        "r": "Set the two slopes equal.",
        "m": "M1",
@@ -4469,6 +4537,10 @@ window.UNITS.f2={
      "sol": [
       {
        "p": "Perpendicular slopes are negative reciprocals, and the other slope is $2$."
+      },
+      {
+       "f": "[[plot -5 5 -5 9 | grid | fn 2*x | fd 4-0.5*x | pt 0,4 ne (0, 4)]]",
+       "c": "Now the dashed line has turned until it meets $y = 2x$ at a right angle."
       },
       {
        "w": "$-\\dfrac k3 = -\\dfrac12$",
@@ -4537,6 +4609,10 @@ window.UNITS.f2={
    "sol": [
     {
      "p": "Read two things from the graph: where it crosses the $y$-axis, and whether it rises or falls."
+    },
+    {
+     "f": "[[plot -4 6 -4 6 | grid | fn -1*x+2 | slope 0,2 4,-2 | pt 0,2 ne (0, 2) | pt 4,-2 ne (4, −2)]]",
+     "c": ""
     },
     {
      "w": "slope $\\dfrac{0 - 2}{2 - 0} = -1$, $y$-intercept $2$",
@@ -4716,6 +4792,10 @@ window.UNITS.f2={
      "p": "The correct equation has to be true at both intercepts."
     },
     {
+     "f": "[[plot -3 9 -5 4 | grid | fn x/3-2 | pt 6,0 nw (6, 0) | pt 0,-2 se (0, −2)]]",
+     "c": ""
+    },
+    {
      "w": "$6 - 3(0) = 6$ and $0 - 3(-2) = 6$",
      "r": "Substitute both points."
     },
@@ -4762,6 +4842,10 @@ window.UNITS.f2={
    "sol": [
     {
      "p": "Find how much $y$ rises per step, and what it is at $x = 0$."
+    },
+    {
+     "f": "[[plot -2 4 -5 12 | grid | fn 5*x+3 | slope 0,3 1,8 | pt 0,3 nw (0, 3) | pt 1,8 nw (1, 8)]]",
+     "c": "The table gives these two points."
     },
     {
      "w": "$m = 8 - 3 = 5$, $b = 3$",
@@ -4820,6 +4904,10 @@ window.UNITS.f2={
      "p": "At the named point, both sides of the equation are zero."
     },
     {
+     "f": "[[plot -4 6 -9 5 | grid | line -2,-2 | pt 1,-4 ne (1, −4)]]",
+     "c": "This point makes both brackets zero."
+    },
+    {
      "w": "$x - 1 = 0$ and $y + 4 = 0$",
      "r": "Find the values that make each side zero.",
      "rules": [
@@ -4876,6 +4964,10 @@ window.UNITS.f2={
      "p": "Multiply each pair of slopes and look for $-1$."
     },
     {
+     "f": "[[plot -5 5 -4 4 | grid | fn 2/3*x | fd -1.5*x | tag 3,2 se slope ⅔ | tag -1.6,2.4 w slope −3/2]]",
+     "c": "The two lines meet at a right angle."
+    },
+    {
      "w": "$\\dfrac23 \\times \\left(-\\dfrac32\\right) = -1$",
      "r": "Multiply the slopes.",
      "rules": [
@@ -4911,6 +5003,10 @@ window.UNITS.f2={
      "sol": [
       {
        "p": "Each reading starts on one axis, goes to the line, then turns to the other axis."
+      },
+      {
+       "f": "[[plot -2 10 -3 5 | grid | line -0.5,3 | guide 4,0 4,1 | guide 0,1 4,1 | pt 4,1 ne | guide 0,-1 8,-1 | guide 8,0 8,-1 | pt 8,-1 s]]",
+       "c": "Go to the line first, then to the other axis."
       },
       {
        "w": "From $x = 4$ go up to the line: $y = 1$",
@@ -4975,6 +5071,10 @@ window.UNITS.f2={
        "p": "The slope is given, so the two columns of the table make one equation in $k$."
       },
       {
+       "f": "[[plot -1 11 -1 11 | grid | fn -0.666667*x+9.33333 | slope 2,8 8,4 | pt 2,8 ne (2, k) | pt 8,4 ne (8, 4)]]",
+       "c": "The line falls from $(2, k)$ to $(8, 4)$."
+      },
+      {
        "w": "$\\dfrac{4 - k}{8 - 2} = -\\dfrac23$",
        "r": "Set the slope between the two points equal to $-\\dfrac23$.",
        "m": "M1",
@@ -5005,6 +5105,10 @@ window.UNITS.f2={
      "sol": [
       {
        "p": "Move along the line from the known point at $x = 8$."
+      },
+      {
+       "f": "[[plot -1 17 -2 11 | grid | fn -0.666667*x+9.33333 | slope 8,4 14,0 | pt 8,4 ne (8, 4) | pt 14,0 ne (14, ?)]]",
+       "c": ""
       },
       {
        "w": "From $x = 8$ to $14$ is $6$ units, so $y$ changes by $-\\dfrac23 \\times 6 = -4$",
@@ -5085,6 +5189,10 @@ window.UNITS.f2={
        "p": "A candle that has burned away has height zero."
       },
       {
+       "f": "[[plot 0 18 0 28 | fn 24-1.5*x ; 0 16 | pt 0,24 ne (0, 24) | pt 16,0 ne (?, 0) | xl time (hours) | yl height (cm)]]",
+       "c": "The candle is gone when the height is $0$."
+      },
+      {
        "w": "$0 = 24 - 1.5t$",
        "r": "Set the height equal to $0$.",
        "m": "M1"
@@ -5121,6 +5229,10 @@ window.UNITS.f2={
      "sol": [
       {
        "p": "Read the two intercepts, form the line, then clear the fraction."
+      },
+      {
+       "f": "[[plot 0 14 0 10 | fn -0.666667*x+8 | slope 0,8 12,0 | pt 0,8 ne (0, 8) | pt 12,0 ne (12, 0) | xl pens x | yl notebooks y]]",
+       "c": "The line goes down $8$ over a run of $12$."
       },
       {
        "w": "$y = -\\dfrac23 x + 8$",
@@ -5160,6 +5272,10 @@ window.UNITS.f2={
        "p": "The number of pens is $x$, so put it into the equation and solve for $y$."
       },
       {
+       "f": "[[plot 0 14 0 10 | fn 8-2/3*x ; 0 12 | guide 3,0 3,6 | guide 0,6 3,6 | pt 3,6 ne (3, ?) | xl pens x | yl notebooks y]]",
+       "c": ""
+      },
+      {
        "w": "$2(3) + 3y = 24$",
        "r": "Substitute $x = 3$.",
        "m": "M1"
@@ -5196,6 +5312,10 @@ window.UNITS.f2={
      "sol": [
       {
        "p": "A constant rate means a straight line, so find its slope and then its starting value."
+      },
+      {
+       "f": "[[plot 0 13 0 75 | step 2 20 | fn -2.5*x+65 | slope 4,55 10,40 | pt 4,55 ne (4, 55) | pt 10,40 ne (10, 40) | pt 0,65 ne (0, b) | xl time (min) | yl volume (L)]]",
+       "c": "Let $b$ be the volume at the start."
       },
       {
        "w": "Slope $= \\dfrac{40 - 55}{10 - 4} = -\\dfrac52$",
@@ -5241,6 +5361,10 @@ window.UNITS.f2={
      "sol": [
       {
        "p": "Empty means the volume is zero."
+      },
+      {
+       "f": "[[plot 0 30 0 75 | step 5 20 | fn 65-2.5*x ; 0 26 | pt 26,0 ne (?, 0) | xl time (min) | yl volume (L)]]",
+       "c": ""
       },
       {
        "w": "$x = 26$ minutes",
@@ -5308,6 +5432,10 @@ window.UNITS.f2={
        "p": "Put the new distance into the equation from (a)."
       },
       {
+       "f": "[[plot 0 18 0 190 | step 2 50 | fn 45+7*x ; 8 18 | slope 8,101 15,150 | pt 8,101 nw (8, 101) | pt 15,150 nw (15, ?) | xl distance (km) | yl cost (baht)]]",
+       "c": "From $8$ km to $15$ km is $7$ more kilometers."
+      },
+      {
        "w": "$y - 101 = 7(15 - 8)$",
        "r": "Substitute $x = 15$.",
        "m": "M1"
@@ -5344,6 +5472,10 @@ window.UNITS.f2={
      "sol": [
       {
        "p": "Find the rise over run for every side, going round the shape."
+      },
+      {
+       "f": "[[plot -3 6 -1 6 | grid | poly 0,0 4,2 3,4 -1,2 | guide 0,0 4,0 | guide 4,0 4,2 | pt 0,0 sw A | pt 4,2 e B | pt 3,4 n C | pt -1,2 w D | tag 2,0 s 4 | tag 4,1 e 2]]",
+       "c": "The slope of $AB$ is its rise over its run."
       },
       {
        "w": "$AB = \\dfrac12$, $DC = \\dfrac12$",
@@ -5430,6 +5562,10 @@ window.UNITS.f2={
      "sol": [
       {
        "p": "The two readings are points $(h, T)$. Find the slope, then the value at height zero."
+      },
+      {
+       "f": "[[plot 0 2000 93 101 | step 500 1 | fn -0.00333333*x+100 | slope 300,99 1500,95 | pt 300,99 ne (300, 99) | pt 1500,95 ne (1500, 95) | xl height (m) | yl temperature (°C)]]",
+       "c": ""
       },
       {
        "w": "Slope $= \\dfrac{95 - 99}{1500 - 300} = -\\dfrac{1}{300}$",
@@ -5565,6 +5701,10 @@ window.UNITS.f2={
      "sol": [
       {
        "p": "The third point must continue with the same slope."
+      },
+      {
+       "f": "[[plot -1 9 -1 16 | grid | fn 2*x+0 | slope 4,8 7,14 | pt 4,8 nw (4, 8) | pt 7,14 nw (7, k)]]",
+       "c": ""
       },
       {
        "w": "From $x = 4$ to $7$ is $3$ units, so $y$ rises by $6$",

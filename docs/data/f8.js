@@ -292,6 +292,10 @@ window.UNITS.f8={
          "p": "Use the value of $a$ from part (a) and keep the negative input in brackets."
         },
         {
+         "f": "[[plot -8 8 -2 24 | fn x^2/2 | guide -6,0 -6,18 | pt -6,18 ne (−6, ?) | pt 4,8 se (4, 8)]]",
+         "c": ""
+        },
+        {
          "w": "$y = \\dfrac12 (-6)^2$",
          "r": "Substitute, keeping the brackets.",
          "m": "M1"
@@ -1237,6 +1241,10 @@ window.UNITS.f8={
        "p": "Find the input that makes the bracket vanish. The height there is whatever remains."
       },
       {
+       "f": "[[plot -1 7 -1 8 | fn 0.6*(x-3)^2+2 | guide 3,0 3,2 | guide 0,2 3,2 | pt 3,2 s (h, k) | noxt | noyt]]",
+       "c": "The bracket is zero at $x = h$, and the height there is $k$."
+      },
+      {
        "w": "$(x - h)^2 = 0$ at $x = h$",
        "r": "Find where the square is zero.",
        "rules": [
@@ -1647,6 +1655,10 @@ window.UNITS.f8={
        "p": "The axis lies midway between the two roots given by the quadratic formula."
       },
       {
+       "f": "[[plot -1 7 -2 8 | fn 0.8*(x-3)^2-1 | va 3 | tag 3,6.5 e x = −b/(2a) | noxt | noyt]]",
+       "c": "The axis goes through the vertex and cuts the graph in half."
+      },
+      {
        "w": "$x = -\\dfrac{b}{2a}$",
        "r": "Recall the axis formula.",
        "rules": [
@@ -1697,6 +1709,10 @@ window.UNITS.f8={
      "sol": [
       {
        "p": "On the $y$-axis $x = 0$, so only the constant survives."
+      },
+      {
+       "f": "[[plot -1 5 -10 7 | grid | fn -3*x^2+12*x-7 | pt 0,-7 se (0, −7)]]",
+       "c": "The graph crosses the $y$-axis where $x = 0$."
       },
       {
        "w": "$y = -7$ when $x = 0$",
@@ -2496,6 +2512,10 @@ window.UNITS.f8={
      "y": "Each point of the curve is as far from the focus as from the line $y = -p$, and squaring that condition gives this equation."
     },
     {
+     "f": "[[plot -8 8 -1 7 | fn x^2/12 | pt 0,3 e focus (0, p)]]",
+     "c": "The focus is inside the curve, $p$ units above the vertex."
+    },
+    {
      "w": "$p = 3$, focus $(0, 3)$",
      "r": "Divide by $4$."
     },
@@ -2542,6 +2562,10 @@ window.UNITS.f8={
    "sol": [
     {
      "p": "Here $a$ is the multiplier $2$ and $c$ is the constant $-7$. The $x^2$ part is smallest at $x = 0$."
+    },
+    {
+     "f": "[[plot -4 4 -9 8 | grid | fn 2*x^2-7 | pt 0,-7 se (0, c) | tag 1.6,3 e y = a·x² + c]]",
+     "c": "Let $a$ be the number on $x^2$ and $c$ the constant. The graph is $y = ax^2$ moved up or down by $c$."
     },
     {
      "w": "$y = ax^2 + c$ has vertex $(0, c)$",
@@ -2600,6 +2624,10 @@ window.UNITS.f8={
      "p": "Moving down takes the same amount off every output."
     },
     {
+     "f": "[[plot -5 5 -5 13 | grid | fd x^2+5 | fn x^2-3 | guide 0,5 0,-3 | pt 0,5 ne (0, 5) | pt 0,-3 se (0, −3)]]",
+     "c": "Every point moves down $8$."
+    },
+    {
      "w": "$y = x^2 + 5 - 8 = x^2 - 3$",
      "r": "Subtract $8$ from the output.",
      "rules": [
@@ -2654,6 +2682,10 @@ window.UNITS.f8={
    "sol": [
     {
      "p": "Only the coefficients of $x^2$ and $x$ place the axis."
+    },
+    {
+     "f": "[[plot -1 5 -13 5 | grid | fn 3*x^2-12*x+1 | va 2 | pt 2,-11 se]]",
+     "c": ""
     },
     {
      "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{-12}{2(3)} = 2$",
@@ -3185,6 +3217,10 @@ window.UNITS.f8={
        "p": "The water is highest on the axis of symmetry, so find the height at $x = 3$."
       },
       {
+       "f": "[[plot 0 7 0 6 | fn -0.5*x^2+3*x ; 0 6 | va 3 | pt 3,4.5 ne (3, ?) | xl x (m) | yl y (m)]]",
+       "c": "The highest point is on the axis of symmetry."
+      },
+      {
        "w": "$y = -0.5(3)^2 + 3(3)$",
        "r": "Put $x = 3$ into the equation.",
        "m": "M1",
@@ -3215,6 +3251,10 @@ window.UNITS.f8={
      "sol": [
       {
        "p": "Landing means height $0$, and factoring shows both places where that happens."
+      },
+      {
+       "f": "[[plot 0 7 0 6 | fn -0.5*x^2+3*x ; 0 6 | pt 0,0 ne nozzle | pt 6,0 ne (?, 0) | xl x (m) | yl y (m)]]",
+       "c": ""
       },
       {
        "w": "$-0.5x(x - 6) = 0$",
@@ -3743,6 +3783,10 @@ window.UNITS.f8={
        "p": "Read the width from the size of $a$ and the direction from its sign."
       },
       {
+       "f": "[[plot -4 4 -18 10 | fn -3*x^2 | fd x^2]]",
+       "c": "The dashed curve is $y = x^2$."
+      },
+      {
        "w": "Narrower and opening downward",
        "r": "$|a| = 3$ and $a < 0$.",
        "m": "A1",
@@ -3890,6 +3934,10 @@ window.UNITS.f8={
        "p": "The ball lands when $h = 0$. Keep only a time after the drop."
       },
       {
+       "f": "[[plot 0 4 0 50 | fn -5*x^2+45 ; 0 3 | pt 0,45 ne (0, 45) | pt 3,0 ne (?, 0) | xl t (s) | yl h (m)]]",
+       "c": ""
+      },
+      {
        "w": "$-5t^2 + 45 = 0$, so $t^2 = 9$",
        "r": "The height is zero on the ground.",
        "m": "M1"
@@ -3966,6 +4014,10 @@ window.UNITS.f8={
      "sol": [
       {
        "p": "A curve that opens downward has no output above its vertex."
+      },
+      {
+       "f": "[[plot -4 4 -6 6 | fn -x^2+4 | ha 4 | pt 0,4 ne (0, 4)]]",
+       "c": "No part of the graph is above the dashed line."
       },
       {
        "w": "$y \\le 4$",
@@ -4212,6 +4264,10 @@ window.UNITS.f8={
        "p": "The highest point is on the axis, halfway between the two feet of the arch."
       },
       {
+       "f": "[[plot -1 9 -1 4 | fn -x^2/8+x ; 0 8 | va 4 | pt 4,2 ne (4, ?) | xl x (m) | yl y (m)]]",
+       "c": "The highest point is halfway between $0$ and $8$."
+      },
+      {
        "w": "$x = 4$",
        "r": "The axis of symmetry is halfway between the zeros.",
        "m": "M1",
@@ -4242,6 +4298,10 @@ window.UNITS.f8={
      "sol": [
       {
        "p": "The boat fits where the arch is at least $1.5$ m high, so find where it is exactly that high."
+      },
+      {
+       "f": "[[plot -1 9 -1 4 | fn -x^2/8+x ; 0 8 | poly 2,0 6,0 6,1.5 2,1.5 | tag 4,0.75 n boat | pt 2,1.5 nw (?, 1.5) | pt 6,1.5 ne (?, 1.5) | xl x (m) | yl y (m)]]",
+       "c": "The top corners of the widest boat just touch the arch."
       },
       {
        "w": "$-\\dfrac18 x^2 + x = 1.5$, so $x^2 - 8x + 12 = 0$",

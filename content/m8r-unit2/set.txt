@@ -62,6 +62,7 @@ The point $(6, -4)$ is dilated by a scale factor of $\dfrac12$ about the origin.
 - $(5.5, -4.5)$ :: Multiply by the scale factor. Do not add or subtract it. ::: Took the factor away from each number.
 - $(3, -4)$ :: Both coordinates are multiplied. ::: Scaled only the first coordinate.
 ~plan A factor of $\tfrac12$ halves the distance from the origin, so halve both coordinates.
+>> [[plot -1 8 -6 2 | grid | fd -2/3*x ; 0 6 | pt 6,-4 ne (6, −4) | pt 3,-2 sw image]] || The image is halfway from the origin to the point.
 >> $\left(\dfrac12 \cdot 6, \dfrac12 \cdot (-4)\right) = (3, -2)$ || Multiply each coordinate by the scale factor.
 ~rule Dilation | the factor is $\dfrac12$
 ~check The point $(3, -2)$ is halfway from the origin to $(6, -4)$.
@@ -89,6 +90,7 @@ Two similar triangles have matching sides in the ratio $3 : 4$. The smaller has 
 - $64$ cm² :: $\left(\dfrac43\right)^3$ is for volumes. ::: Cubed the ratio.
 - $15.1875$ cm² :: The larger area must be greater than $27$ cm². ::: Turned the ratio upside down.
 ~plan The sides are $3 : 4$, so the areas are $3^2 : 4^2$. The larger area must come out above $27$.
+>> [[geo auto 300 160 | poly 0,0 6,0 2.4,3.6 | side 6,0 0,0 3 | name 2.8,1.2 27 cm² | poly 8,0 16,0 11.2,4.8 | side 16,0 8,0 4 | name 11.7,1.6 A]] || Let $A$ be the larger area. The lengths are in the ratio $3 : 4$. The areas are in the ratio of the squares.
 >> $\dfrac{27}{A} = \left(\dfrac34\right)^2 = \dfrac{9}{16}$ || Let $A$ be the larger area, and square the side ratio.
 ~rule Areas of similar figures | the sides are $3 : 4$
 >> $A = 27 \times \dfrac{16}{9} = 48$ cm² || Solve the proportion for $A$.

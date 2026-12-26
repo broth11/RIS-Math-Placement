@@ -164,6 +164,7 @@ What are the square roots of $49$?
 - $24.5$ :: A square root is not half. ::: Halved the number instead of finding its square root.
 - $49^2$ :: Squaring is the opposite operation. ::: Squared, which is the opposite of what a square root does.
 ~plan Ask which numbers give $49$ when multiplied by themselves. Think about signs.
+>> [[nl -8 8 2 | {-7} U {7}]] || Both numbers are $7$ from zero, so both have square $49$.
 >> $7^2 = 49$ and $(-7)^2 = 49$ || Look for numbers whose square is $49$.
 ~skip rule: this is the definition of a square root
 ~check A negative times a negative is positive, so both signs work.
@@ -346,6 +347,7 @@ To test if $9, 40, 41$ make a right triangle, what should you do first?
 - Square only the longest side :: Both sides of the equation are needed. ::: One square alone has nothing to be compared with.
 - Multiply $9$ and $40$ :: This is not the test. ::: A product of two sides is no part of the test.
 ~plan The test compares one side with the other two. Decide which side stands alone.
+>> [[geo auto 260 110 | poly 0,0 40,0 40,9 | side 40,0 0,0 40 | side 40,9 40,0 9 | side 0,0 40,9 41]] || The longest side has to be $c$. Is the angle opposite it a right angle?
 >> $c = 41$ || Choose the longest side as the hypotenuse.
 >> $81 + 1600 = 1681 = 41^2$ || Compare the squares.
 ~rule Pythagorean converse | $a = 9$, $b = 40$, $c = 41$

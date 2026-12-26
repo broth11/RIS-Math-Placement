@@ -72,6 +72,7 @@ A candle is $30$ cm tall and burns $4$ cm each hour.
 (b) [2] What inputs make sense in this story?
 ~plan Time cannot be negative, and the height cannot drop below zero.
 >> $h = 0$ gives $t = 7.5$ || The candle cannot be shorter than $0$. || M1
+>> [[plot 0 9 0 36 | fn 30-4*x ; 0 7.5 | pt 0,30 ne (0, 30) | pt 7.5,0 ne (7.5, 0) | xl time (hours) | yl height (cm)]] || The graph stops when the candle has burned away.
 >> $0 \le t \le 7.5$ || Time starts at $0$ and ends when the candle is gone. || A1
 ~skip rule: these find the two ends
 ~check Burning $4$ cm an hour for $7.5$ hours uses the whole $30$ cm.
@@ -113,6 +114,7 @@ Printer A prints $12$ pages each minute. Printer B is described by the table.
 ?? 10*3+10==40
 (b) [2] After how many minutes have they printed the same number of pages?
 ~plan The same number of pages means the two expressions are equal.
+>> [[plot 0 9 0 110 | fn 12*x | fd 10+10*x | pt 5,60 se (?, 60) | tag 2,24 se A | tag 2,30 nw B | xl time (min) | yl pages]]
 >> $12t = 10t + 10$ || Set the two equal. || M1
 >> $t = 5$ || Solve $2t = 10$. || A1
 ~skip rule: these equate and solve
@@ -143,6 +145,7 @@ A car park charges $20$ baht for any part of the first hour, then $20$ baht for 
 = Yes
 (b) [2] Find the fee for $2.5$ hours and for exactly $3$ hours.
 ~plan Find which step each time belongs to, taking care at the ends.
+>> [[plot 0 5 0 100 | seg 0,20 1,20 oc | seg 1,40 2,40 oc | seg 2,60 3,60 oc | seg 3,80 4,80 oc | guide 2.5,0 2.5,60 | pt 2.5,60 n 2.5 h | tag 3,60 e 3 h | xl time (hours) | yl fee (baht)]] || The filled end of a step belongs to it, so exactly $3$ hours is still on the third step.
 >> $2.5$ hours: $60$ baht || $2.5$ is in the third hour. || A1
 >> $3$ hours: $60$ baht || The end at $3$ is included on the third step. || A1
 ~skip rule: these read the graph

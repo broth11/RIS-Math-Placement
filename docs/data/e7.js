@@ -49,6 +49,10 @@ window.UNITS.e7={
        "p": "Ask which numbers give $49$ when multiplied by themselves. Think about signs."
       },
       {
+       "f": "[[nl -8 8 2 | {-7} U {7}]]",
+       "c": "Both numbers are $7$ from zero, so both have square $49$."
+      },
+      {
        "w": "$7^2 = 49$ and $(-7)^2 = 49$",
        "r": "Look for numbers whose square is $49$."
       },
@@ -614,6 +618,10 @@ window.UNITS.e7={
        "p": "Try to write each number as a whole number or a fraction. The one that cannot be is irrational."
       },
       {
+       "f": "[[geo auto 330 170 | plain 0,0 10,0 10,5 0,5 | poly 0.35,0.35 6.75,0.35 6.75,4.05 0.35,4.05 | part 0.7,0.7 3.7,0.7 3.7,3.1 0.7,3.1 | plain 10.6,0 15,0 15,5 10.6,5 | name 5,4.5 rational | name 3.5,3.5 integer | name 2.2,2.6 natural | name 12.8,4.5 irrational | dot 1.85,1.5 | tag 1.85,1.5 e 3 | dot 4.95,1.9 | tag 4.95,1.9 e −2 | dot 8.05,2.4 | tag 8.05,2.4 e ½ | dot 12.45,2.4 | tag 12.45,2.4 e √7]]",
+       "c": ""
+      },
+      {
        "w": "$\\sqrt7$ is not a whole number or fraction",
        "r": "Check for a perfect square.",
        "rules": [
@@ -785,6 +793,10 @@ window.UNITS.e7={
          "p": "First find the tenths whose squares surround $12$, then choose the nearer one."
         },
         {
+         "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 3.4 | seg 1.2,-0.15 1.2,0.15 | seg 2.4,-0.15 2.4,0.15 | seg 3.6,-0.15 3.6,0.15 | seg 4.8,-0.15 4.8,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 3.45 | seg 7.2,-0.15 7.2,0.15 | seg 8.4,-0.15 8.4,0.15 | seg 9.6,-0.15 9.6,0.15 | seg 10.8,-0.15 10.8,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 3.5 | dot 7.692,0 | name 7.692,0.7 √12]]",
+         "c": "$\\sqrt{12}$ is past the middle, so it is nearer to $3.5$."
+        },
+        {
          "w": "$3.4^2 = 11.56$ and $3.5^2 = 12.25$",
          "r": "Test tenths on both sides.",
          "m": "M1",
@@ -894,6 +906,10 @@ window.UNITS.e7={
        "sol": [
         {
          "p": "Compare $\\sqrt{10}$ with a root you know exactly."
+        },
+        {
+         "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 3 | seg 0.6,-0.15 0.6,0.15 | seg 1.2,-0.15 1.2,0.15 | seg 1.8,-0.15 1.8,0.15 | seg 2.4,-0.15 2.4,0.15 | seg 3,-0.15 3,0.15 | seg 3.6,-0.15 3.6,0.15 | seg 4.2,-0.15 4.2,0.15 | seg 4.8,-0.15 4.8,0.15 | seg 5.4,-0.15 5.4,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 4 | seg 6.6,-0.15 6.6,0.15 | seg 7.2,-0.15 7.2,0.15 | seg 7.8,-0.15 7.8,0.15 | seg 8.4,-0.15 8.4,0.15 | seg 9,-0.15 9,0.15 | seg 9.6,-0.15 9.6,0.15 | seg 10.2,-0.15 10.2,0.15 | seg 10.8,-0.15 10.8,0.15 | seg 11.4,-0.15 11.4,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 5 | arr 0.974,0.75 6.974,0.75 | name 3.974,1.25 +1 | dot 0.974,0 | name 0.974,-1.4 √10]]",
+         "c": "$\\sqrt{10}$ is a little more than $3$."
         },
         {
          "w": "$\\sqrt{10} > 3$",
@@ -1311,6 +1327,10 @@ window.UNITS.e7={
          "p": "The ladder stays $6$ m long, so the height and the base trade off."
         },
         {
+         "f": "[[geo auto 230 200 | seg -0.4,0 2.4,0 | seg 2,0 2,6.3 | bold 0.464,0 2,5.8 | dash 0,0 2,5.657 | side 2,5.8 2,0 5.8 m | tag 1.232,2.9 w 6 m | tag 1.232,0 s ? ]]",
+         "c": "The dashed ladder is the old position. The new one is steeper."
+        },
+        {
          "w": "Closer, because a smaller base gives a greater height",
          "r": "A smaller base leaves more of the $6^2$ for the height.",
          "m": "R1",
@@ -1437,6 +1457,10 @@ window.UNITS.e7={
      "sol": [
       {
        "p": "The test compares one side with the other two. Decide which side stands alone."
+      },
+      {
+       "f": "[[geo auto 260 110 | poly 0,0 40,0 40,9 | side 40,0 0,0 40 | side 40,9 40,0 9 | side 0,0 40,9 41]]",
+       "c": "The longest side has to be $c$. Is the angle opposite it a right angle?"
       },
       {
        "w": "$c = 41$",
@@ -1791,6 +1815,10 @@ window.UNITS.e7={
        "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
       },
       {
+       "f": "[[geo auto 330 170 | plain 0,0 10,0 10,5 0,5 | poly 0.35,0.35 6.75,0.35 6.75,4.05 0.35,4.05 | part 0.7,0.7 3.7,0.7 3.7,3.1 0.7,3.1 | plain 10.6,0 15,0 15,5 10.6,5 | name 5,4.5 rational | name 3.5,3.5 integer | name 2.2,2.6 natural | name 12.8,4.5 irrational | dot 4.95,1.9 | tag 4.95,1.9 e −4]]",
+       "c": "Each set is inside the next one. Place $-4$ in the smallest set that holds it."
+      },
+      {
        "w": "Integer, not natural",
        "r": "Place $-4$ in the smallest set that holds it.",
        "rules": [
@@ -1935,6 +1963,10 @@ window.UNITS.e7={
          "w": "$\\dfrac{18}{3} = 6$",
          "r": "Divide $18$ by $3$.",
          "m": "M1"
+        },
+        {
+         "f": "[[geo auto 330 170 | plain 0,0 10,0 10,5 0,5 | poly 0.35,0.35 6.75,0.35 6.75,4.05 0.35,4.05 | part 0.7,0.7 3.7,0.7 3.7,3.1 0.7,3.1 | plain 10.6,0 15,0 15,5 10.6,5 | name 5,4.5 rational | name 3.5,3.5 integer | name 2.2,2.6 natural | name 12.8,4.5 irrational | dot 1.85,1.5 | tag 1.85,1.5 e 6]]",
+         "c": "A natural number is also an integer and a rational number."
         },
         {
          "w": "Natural, integer and rational",
@@ -2277,6 +2309,10 @@ window.UNITS.e7={
      "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
     },
     {
+     "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 8 | seg 1.2,-0.15 1.2,0.15 | seg 2.4,-0.15 2.4,0.15 | seg 3.6,-0.15 3.6,0.15 | seg 4.8,-0.15 4.8,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 8.5 | seg 7.2,-0.15 7.2,0.15 | seg 8.4,-0.15 8.4,0.15 | seg 9.6,-0.15 9.6,0.15 | seg 10.8,-0.15 10.8,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 9 | dot 4.399,0 | name 4.399,0.7 √70]]",
+     "c": ""
+    },
+    {
      "w": "$8.4^2 = 70.56$ is closest",
      "r": "Square the choices."
     },
@@ -2457,6 +2493,10 @@ window.UNITS.e7={
      "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
     },
     {
+     "f": "[[geo auto 330 170 | plain 0,0 10,0 10,5 0,5 | poly 0.35,0.35 6.75,0.35 6.75,4.05 0.35,4.05 | part 0.7,0.7 3.7,0.7 3.7,3.1 0.7,3.1 | plain 10.6,0 15,0 15,5 10.6,5 | name 5,4.5 rational | name 3.5,3.5 integer | name 2.2,2.6 natural | name 12.8,4.5 irrational | dot 1.85,1.5 | tag 1.85,1.5 e 7]]",
+     "c": ""
+    },
+    {
      "w": "$7$ is natural",
      "r": "Match it to the counting numbers.",
      "rules": [
@@ -2505,6 +2545,10 @@ window.UNITS.e7={
         ]
        ],
        "y": "An even power removes the sign, so a positive and a negative number both give $k$."
+      },
+      {
+       "f": "[[nl -14 14 2 | {-12} U {12}]]",
+       "c": "Both numbers have the square $144$."
       },
       {
        "w": "$x = \\pm12$",
@@ -2607,6 +2651,10 @@ window.UNITS.e7={
        "w": "$\\sqrt{45} \\approx 6.71$ and $\\dfrac{27}{4} = 6.75$",
        "r": "Write each as a decimal.",
        "m": "M1"
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 6.4 | seg 1.5,-0.15 1.5,0.15 | seg 3,-0.15 3,0.15 | name 3,-0.65 6.5 | seg 4.5,-0.15 4.5,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 6.6 | seg 7.5,-0.15 7.5,0.15 | seg 9,-0.15 9,0.15 | name 9,-0.65 6.7 | seg 10.5,-0.15 10.5,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 6.8 | dot 3,0 | name 3,0.7 6.5 | dot 9.246,0 | name 9.246,1.4 √45 | dot 10.5,0 | name 10.5,0.7 27/4]]",
+       "c": ""
       },
       {
        "w": "$6.5, \\sqrt{45}, \\dfrac{27}{4}$",
@@ -2810,6 +2858,10 @@ window.UNITS.e7={
        "w": "$-\\dfrac{12}{4} = -3$",
        "r": "Divide $12$ by $4$ and keep the minus sign.",
        "m": "M1"
+      },
+      {
+       "f": "[[geo auto 330 170 | plain 0,0 10,0 10,5 0,5 | poly 0.35,0.35 6.75,0.35 6.75,4.05 0.35,4.05 | part 0.7,0.7 3.7,0.7 3.7,3.1 0.7,3.1 | plain 10.6,0 15,0 15,5 10.6,5 | name 5,4.5 rational | name 3.5,3.5 integer | name 2.2,2.6 natural | name 12.8,4.5 irrational | dot 4.95,1.9 | tag 4.95,1.9 e −3]]",
+       "c": "An integer is also a rational number."
       },
       {
        "w": "Integer and rational",
@@ -3271,6 +3323,10 @@ window.UNITS.e7={
      "p": "Test each set by comparing the two shorter squares with the longest."
     },
     {
+     "f": "[[geo auto 240 120 | poly 0,0 35,0 35,12 | side 35,0 0,0 35 | side 35,12 35,0 12 | side 0,0 35,12 37 | rt 35,0 0,0 35,12]]",
+     "c": "The two shorter sides are the legs."
+    },
+    {
      "w": "$12^2 + 35^2 = 1369 = 37^2$",
      "r": "Test the two shorter sides against the longest.",
      "rules": [
@@ -3445,6 +3501,10 @@ window.UNITS.e7={
         ]
        ],
        "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 11 | seg 0.4,-0.15 0.4,0.15 | seg 0.8,-0.15 0.8,0.15 | seg 1.2,-0.15 1.2,0.15 | seg 1.6,-0.15 1.6,0.15 | seg 2,-0.15 2,0.15 | seg 2.4,-0.15 2.4,0.15 | seg 2.8,-0.15 2.8,0.15 | seg 3.2,-0.15 3.2,0.15 | seg 3.6,-0.15 3.6,0.15 | seg 4,-0.15 4,0.15 | name 4,-0.65 12 | seg 4.4,-0.15 4.4,0.15 | seg 4.8,-0.15 4.8,0.15 | seg 5.2,-0.15 5.2,0.15 | seg 5.6,-0.15 5.6,0.15 | seg 6,-0.15 6,0.15 | seg 6.4,-0.15 6.4,0.15 | seg 6.8,-0.15 6.8,0.15 | seg 7.2,-0.15 7.2,0.15 | seg 7.6,-0.15 7.6,0.15 | seg 8,-0.15 8,0.15 | name 8,-0.65 13 | seg 8.4,-0.15 8.4,0.15 | seg 8.8,-0.15 8.8,0.15 | seg 9.2,-0.15 9.2,0.15 | seg 9.6,-0.15 9.6,0.15 | seg 10,-0.15 10,0.15 | seg 10.4,-0.15 10.4,0.15 | seg 10.8,-0.15 10.8,0.15 | seg 11.2,-0.15 11.2,0.15 | seg 11.6,-0.15 11.6,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 14 | dot 4.99,0 | name 4.99,0.7 √150]]",
+       "c": ""
       },
       {
        "w": "Between $12$ and $13$",
@@ -3675,6 +3735,10 @@ window.UNITS.e7={
         ]
        ],
        "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+      },
+      {
+       "f": "[[geo auto 330 170 | plain 0,0 10,0 10,5 0,5 | poly 0.35,0.35 6.75,0.35 6.75,4.05 0.35,4.05 | part 0.7,0.7 3.7,0.7 3.7,3.1 0.7,3.1 | plain 10.6,0 15,0 15,5 10.6,5 | name 5,4.5 rational | name 3.5,3.5 integer | name 2.2,2.6 natural | name 12.8,4.5 irrational | dot 1.85,1.5 | tag 1.85,1.5 e 9]]",
+       "c": "Every natural number is also an integer and a rational number."
       },
       {
        "w": "Natural, integer and rational",

@@ -14,6 +14,7 @@ The points in this table all lie on a line with slope $-\dfrac23$.
 
 (a) [2] Find $k$.
 ~plan The slope is given, so the two columns of the table make one equation in $k$.
+>> [[plot -1 11 -1 11 | grid | fn -0.666667*x+9.33333 | slope 2,8 8,4 | pt 2,8 ne (2, k) | pt 8,4 ne (8, 4)]] || The line falls from $(2, k)$ to $(8, 4)$.
 >> $\dfrac{4 - k}{8 - 2} = -\dfrac23$ || Set the slope between the two points equal to $-\dfrac23$. || M1
 ~rule Slope | the columns $(2, k)$ and $(8, 4)$
 >> $k = 8$ || Multiply by $6$ to get $4 - k = -4$. || A1
@@ -22,6 +23,7 @@ The points in this table all lie on a line with slope $-\dfrac23$.
 ?? R(4-8,6)==R(-2,3)
 (b) [2] Find the value of $y$ when $x = 14$.
 ~plan Move along the line from the known point at $x = 8$.
+>> [[plot -1 17 -2 11 | grid | fn -0.666667*x+9.33333 | slope 8,4 14,0 | pt 8,4 ne (8, 4) | pt 14,0 ne (14, ?)]]
 >> From $x = 8$ to $14$ is $6$ units, so $y$ changes by $-\dfrac23 \times 6 = -4$ || Multiply the slope by the change in $x$. || M1
 ~rule Slope | used to find a change in $y$
 >> $y = 0$ || Take $4$ away from $4$. || A1
@@ -34,6 +36,7 @@ The points in this table all lie on a line with slope $-\dfrac23$.
 A tank contains $55$ liters of water after $4$ minutes and $40$ liters after $10$ minutes. The water drains at a constant rate.
 (a) [3] Write an equation for the volume $y$ liters after $x$ minutes.
 ~plan A constant rate means a straight line, so find its slope and then its starting value.
+>> [[plot 0 13 0 75 | step 2 20 | fn -2.5*x+65 | slope 4,55 10,40 | pt 4,55 ne (4, 55) | pt 10,40 ne (10, 40) | pt 0,65 ne (0, b) | xl time (min) | yl volume (L)]] || Let $b$ be the volume at the start.
 >> Slope $= \dfrac{40 - 55}{10 - 4} = -\dfrac52$ || Find the change in volume each minute. || M1
 ~rule Slope | the points $(4, 55)$ and $(10, 40)$
 >> $55 = -\dfrac52 (4) + b$ || Substitute one point into $y = mx + b$, where $b$ is the starting volume. || M1
@@ -44,6 +47,7 @@ A tank contains $55$ liters of water after $4$ minutes and $40$ liters after $10
 ?? -R(5,2)*10+65==40
 (b) [1] When is the tank empty?
 ~plan Empty means the volume is zero.
+>> [[plot 0 30 0 75 | step 5 20 | fn 65-2.5*x ; 0 26 | pt 26,0 ne (?, 0) | xl time (min) | yl volume (L)]]
 >> $x = 26$ minutes || Solve $0 = -\dfrac52 x + 65$. || A1
 ~skip rule: this undoes two operations
 ~check Losing $2.5$ liters for $26$ minutes is $65$ liters.
@@ -57,6 +61,7 @@ A shape has corners $A(0, 0)$, $B(4, 2)$, $C(3, 4)$ and $D(-1, 2)$.
 
 (a) [2] Find the slopes of all four sides.
 ~plan Find the rise over run for every side, going round the shape.
+>> [[plot -3 6 -1 6 | grid | poly 0,0 4,2 3,4 -1,2 | guide 0,0 4,0 | guide 4,0 4,2 | pt 0,0 sw A | pt 4,2 e B | pt 3,4 n C | pt -1,2 w D | tag 2,0 s 4 | tag 4,1 e 2]] || The slope of $AB$ is its rise over its run.
 >> $AB = \dfrac12$, $DC = \dfrac12$ || Use the slope formula on one pair of opposite sides. || A1
 ~rule Slope | $AB$ rises $2$ over $4$, and so does $DC$
 >> $BC = -2$, $AD = -2$ || Do the same for the other pair. || A1
@@ -76,6 +81,7 @@ A shape has corners $A(0, 0)$, $B(4, 2)$, $C(3, 4)$ and $D(-1, 2)$.
 Water boils at $99^\circ$C at a height of $300$ m and at $95^\circ$C at $1500$ m. The boiling temperature $T$ falls at a constant rate as the height $h$ increases.
 (a) [2] Write an equation for $T$ in terms of $h$.
 ~plan The two readings are points $(h, T)$. Find the slope, then the value at height zero.
+>> [[plot 0 2000 93 101 | step 500 1 | fn -0.00333333*x+100 | slope 300,99 1500,95 | pt 300,99 ne (300, 99) | pt 1500,95 ne (1500, 95) | xl height (m) | yl temperature (°C)]]
 >> Slope $= \dfrac{95 - 99}{1500 - 300} = -\dfrac{1}{300}$ || Find the change in temperature per meter. || M1
 ~rule Slope | the points $(300, 99)$ and $(1500, 95)$
 >> $T = -\dfrac{h}{300} + 100$ || Substitute $(300, 99)$ to find the value $100$ at height $0$. || A1
@@ -111,6 +117,7 @@ The points $(1, 2)$, $(4, 8)$ and $(7, k)$ lie on one line.
 ?? R(6,3)==2
 (b) [2] Find $k$.
 ~plan The third point must continue with the same slope.
+>> [[plot -1 9 -1 16 | grid | fn 2*x+0 | slope 4,8 7,14 | pt 4,8 nw (4, 8) | pt 7,14 nw (7, k)]]
 >> From $x = 4$ to $7$ is $3$ units, so $y$ rises by $6$ || Multiply the slope by the change in $x$. || M1
 ~rule Slope | equal to $2$ all along the line
 >> $k = 14$ || Add $6$ to $8$. || A1

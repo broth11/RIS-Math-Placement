@@ -28,6 +28,7 @@ The system is $y = x + 1$ and $y = -2x + 7$.
 >> $7x - 6 = 15$, so $x = 3$ || Multiply out, collect like terms and solve. || M1
 >> $y = 2(3) - 3 = 3$ || Substitute $x = 3$ back into the first equation. || A1
 >> $(3, 3)$ || Write both values as a point. || A1
+>> [[plot -3 8 -5 9 | grid | fn 2*x-3 | fd -1.5*x+7.5 | pt 3,3 e (3, 3)]] || The graphs meet at the same point.
 ~skip rule: these substitute and solve
 ~check In the second equation, three $3$s and two $3$s make $15$.
 = $(3, 3)$
@@ -39,6 +40,7 @@ The system is $y = x + 1$ and $y = -2x + 7$.
 >> $x = 5$ || Divide both sides by $6$. || A1
 >> $2(5) + 3y = 16$ || Substitute $x = 5$ into the first equation. || M1
 >> $y = 2$ || Solve for $y$. || A1
+>> [[plot -1 10 -5 8 | grid | fn -0.666667*x+5.33333 | fd 1.33333*x-4.66667 | pt 5,2 e (5, 2)]] || The graphs meet at the same point.
 ~skip rule: these add the equations and substitute
 ~check The second equation agrees: $4(5) - 3(2) = 14$.
 = $(5, 2)$
@@ -47,6 +49,7 @@ The system is $y = x + 1$ and $y = -2x + 7$.
 (a) [2] How many solutions do $4x - 2y = 6$ and $y = 2x - 3$ have? Explain.
 ~plan Put both equations in the same form and compare them.
 >> $4x - 2y = 6$ gives $y = 2x - 3$ || Solve the first equation for $y$. || M1
+>> [[plot -3 6 -7 7 | grid | fn 2*x-3 | fd 2*x-3]] || The two equations draw the same line.
 >> Infinitely many || The two equations are the same line. || R1
 ~rule Solution of a system | every point of the line works in both
 ~skip rule: the first step rearranges
@@ -57,6 +60,7 @@ The system is $y = x + 1$ and $y = -2x + 7$.
 ~plan No solution needs parallel lines: the same slope and a different crossing on the $y$-axis.
 >> Keep the slope $2$ and change the constant || Parallel lines have equal slopes and different intercepts. || M1
 ~rule Parallel lines | both slopes stay $2$
+>> [[plot -4 6 -7 8 | grid | fn 2*x-3 | fd 2*x+1]] || Parallel lines never meet.
 >> For example, $y = 2x + 1$ || Any constant other than $-3$ works. || A1
 ~skip rule: the second step gives one choice
 ~check The two lines stay $4$ units apart at every value of $x$.
@@ -77,6 +81,7 @@ Two angles are supplementary, so they add to $180^\circ$. The larger angle is $2
 = $x + y = 180$, $y = 3x - 20$
 (b) [3] Find both angles.
 ~plan The letter $y$ is already on its own, so substitute for it.
+>> [[geo auto 240 130 | seg -4,0 4,0 | seg 0,0 1.928,2.298 | ang 0,0 4,0 1.928,2.298 x | ang 0,0 1.928,2.298 -4,0 3x − 20]] || The two angles make a straight line.
 >> $x + (3x - 20) = 180$ || Substitute the second equation into the first. || M1
 >> $x = 50$ || Solve $4x = 200$. || A1
 >> $y = 130$ || Substitute back into $y = 3x - 20$. || A1
@@ -99,6 +104,7 @@ Lin walks $4$ meters each second and starts $20$ meters ahead. Tom runs $6$ mete
 = $d = 4t + 20$, $d = 6t$
 (b) [2] When does Tom catch Lin?
 ~plan Tom catches Lin when both are the same distance from the start.
+>> [[plot 0 16 0 100 | seg 0,20 16,84 | seg 0,0 16,96 | pt 10,60 se (?, 60) | tag 3,32 nw Lin | tag 3,18 se Tom | xl time (s) | yl distance (m)]] || Tom catches Lin where the lines cross.
 >> $6t = 4t + 20$ || Set the two distances equal. || M1
 >> $t = 10$ seconds || Solve the equation. || A1
 ~rule Solution of a system | one time and one distance for both
@@ -108,6 +114,7 @@ Lin walks $4$ meters each second and starts $20$ meters ahead. Tom runs $6$ mete
 ?? 6*10==4*10+20
 (c) [2] If Lin ran at $6$ meters each second, would Tom ever catch Lin? Explain.
 ~plan Compare the two equations if the speeds were equal.
+>> [[plot 0 14 0 110 | seg 0,20 14,104 | seg 0,0 14,84 | tag 5,50 nw Lin | tag 7,42 se Tom | xl time (s) | yl distance (m)]] || With equal speeds, the gap stays at $20$ m.
 >> The lines $d = 6t + 20$ and $d = 6t$ are parallel || They have the same slope and different intercepts. || M1
 ~rule Parallel lines | both slopes are $6$
 >> No || Parallel lines never meet. || R1

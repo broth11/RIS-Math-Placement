@@ -137,6 +137,7 @@ Find the slope of the line through each pair of points.
 (a) [2] Find the slope of the line.
 ~plan Choose two points where the line passes exactly through grid corners.
 >> Points $(0, 2)$ and $(4, 4)$ || Read two points on grid corners. || M1
+>> [[plot -2 8 -2 8 | grid | fn 0.5*x+2 | slope 0,2 4,4 | pt 0,2 nw (0, 2) | pt 4,4 nw (4, 4)]] || The rise is $2$ and the run is $4$.
 >> $\dfrac{4 - 2}{4 - 0} = \dfrac12$ || Divide the rise by the run. || A1
 ~rule Slope | rise $2$ over run $4$
 ~check The line climbs gently, one up for every two across.
@@ -312,6 +313,7 @@ A line has slope $2$ and $y$-intercept $-7$. Which is its equation?
 - $y = 2x + 7$ :: The intercept is negative. ::: Lost the sign of the intercept.
 - $y = -2x - 7$ :: The slope is positive. ::: Gave the slope a sign it does not have.
 ~plan Each given number has its own place in $y = mx + b$.
+>> [[plot -3 7 -9 5 | grid | fn 2*x-7 | slope 0,-7 2,-3 | pt 0,-7 nw (0, −7) | pt 2,-3 nw (2, −3)]] || Start at $-7$ and go up $2$ for each $1$ across.
 >> $y = mx + b$ with $m = 2$, $b = -7$ || Substitute the values.
 ~rule Slope-intercept form | $m = 2$, $b = -7$
 ~check At $x = 0$ this gives $-7$, the required intercept.
@@ -469,6 +471,7 @@ Two lines are perpendicular when their slopes
 - add to $0$ :: This is a reflection, not a right angle. ::: Opposite slopes mirror each other without making a right angle.
 - multiply to $1$ :: The product must be negative. ::: Kept the sign positive, which cannot give a quarter turn.
 ~plan A right angle turns a rise into a run. Think of what that does to the fraction.
+>> [[plot -5 5 -4 4 | grid | fn 2*x | fn -0.5*x | tag 1.5,3 e slope 2 | tag -3.4,1.7 n slope −½]] || These lines meet at a right angle. Turning a line by $90^\circ$ swaps rise and run and changes one sign.
 >> $m_1 m_2 = -1$ || Let $m_1$ and $m_2$ be the two slopes.
 ~rule Perpendicular lines
 ~check Slopes $2$ and $-\tfrac12$ multiply to $-1$.

@@ -31,6 +31,7 @@ The inverse of $y = 3x + 6$ is
 >> $x = 3y + 6$ || Swap $x$ and $y$.
 ~rule Inverse points | inputs and outputs trade places
 >> $y = \dfrac{x - 6}{3} = \dfrac{x}{3} - 2$ || Subtract $6$, then divide by $3$.
+>> [[plot -7 9 -7 9 | grid | fn 3*x+6 | fn x/3-2 | fd x | pt 0,6 e (0, 6) | pt 6,0 s (6, 0)]] || The inverse is the reflection in the dashed line $y = x$.
 ~check The original sends $1$ to $9$, and $\dfrac93 - 2$ returns $1$.
 ?? 3*(R(9,3)-2)+6==9
 @@mcq 4 | Simplify
@@ -62,6 +63,7 @@ $(x^2 + 7x + 12) \div (x + 3)$ equals
 - $x - 4$ :: The signs of the factors are positive. ::: Both factors of $12$ here are positive.
 - $x^2 + 6x + 9$ :: Divide, do not subtract. ::: Took the divisor away instead of dividing by it.
 ~plan The top factors, and one factor should match the divisor.
+>> [[area x 4 | x 3 | x² 4x ; 3x 12]]
 >> $\dfrac{(x + 3)(x + 4)}{x + 3} = x + 4$ || Factor and cancel.
 ~rule Factoring a trinomial | $3 \cdot 4 = 12$ and $3 + 4 = 7$
 ~check At $x = 0$ the division is $12 \div 3$, which is $4$.
@@ -101,6 +103,7 @@ $y$ varies inversely with $x$, and $y = 8$ when $x = 3$.
 ?? R(24,3)==8
 (b) [1] Find $y$ when $x = 12$.
 ~plan Substitute into the equation just written.
+>> [[plot 0 15 0 15 | fn 24/x ; 1.6 15 | pt 3,8 ne (3, 8) | pt 12,2 ne (12, ?)]] || When $x$ is $4$ times as large, $y$ is $4$ times as small.
 >> $y = \dfrac{24}{12} = 2$ || Substitute $x = 12$. || A1
 ~skip rule: substitution
 ~check Four times the input gives a quarter of the output.
@@ -123,6 +126,7 @@ Let $f(x) = 5x - 10$.
 >> $x = 5y - 10$ || Swap $x$ and $y$. || M1
 ~rule Inverse points | the letters swap roles
 >> $f^{-1}(x) = \dfrac{x}{5} + 2$ || Add $10$, then divide by $5$. || A1
+>> [[plot -11 9 -11 9 | grid | fn 5*x-10 | fn x/5+2 | fd x]] || The inverse is the reflection in the dashed line $y = x$.
 ~check Because $f(3) = 5$, the inverse should send $5$ to $3$, and $1 + 2$ is $3$.
 = $\dfrac{x}{5} + 2$
 ?? simplify((x+10)/5-(x/5+2))==0
@@ -227,6 +231,7 @@ Pipe A fills a tank in $4$ hours. Pipe B fills it in $12$ hours.
 
 (a) [2] What fraction of the tank do both pipes fill in one hour?
 ~plan Work with rates: the part of the tank filled in one hour.
+>> [[geo auto 320 110 | part 0,0 1,0 1,1.4 0,1.4 | part 1,0 2,0 2,1.4 1,1.4 | part 2,0 3,0 3,1.4 2,1.4 | poly 3,0 4,0 4,1.4 3,1.4 | plain 4,0 5,0 5,1.4 4,1.4 | plain 5,0 6,0 6,1.4 5,1.4 | plain 6,0 7,0 7,1.4 6,1.4 | plain 7,0 8,0 8,1.4 7,1.4 | plain 8,0 9,0 9,1.4 8,1.4 | plain 9,0 10,0 10,1.4 9,1.4 | plain 10,0 11,0 11,1.4 10,1.4 | plain 11,0 12,0 12,1.4 11,1.4 | arr 1.5,-0.9 1.5,-0.1 | name 1.5,-1.5 A | arr 3.5,-0.9 3.5,-0.1 | name 3.5,-1.5 B]] || Cut the tank into $12$ parts. In one hour pipe A fills $3$ parts and pipe B fills $1$.
 >> $\dfrac14 + \dfrac1{12}$ || Add the two rates. || M1
 >> $\dfrac13$ of the tank || Write over $12$ and simplify. || A1
 ~rule Adding fractions | $\dfrac{3}{12} + \dfrac{1}{12} = \dfrac{4}{12}$

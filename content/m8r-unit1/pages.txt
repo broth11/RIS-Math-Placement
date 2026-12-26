@@ -65,6 +65,7 @@ A rectangle is $5$ cm longer than it is wide.
 (b) [2] A second rectangle has the same perimeter but is a square. Find its area.
 ~plan A square has four equal sides, so the perimeter gives the side.
 >> Side $= \dfrac{46}{4} = 11.5$ cm || Divide the perimeter by $4$. || M1
+>> [[geo auto 150 140 | poly 0,0 4,0 4,4 0,4 | side 4,0 0,0 11.5 cm | side 4,4 4,0 11.5 cm | name 2,2 ?]] || A square splits the $46$ cm into four equal sides.
 >> Area $= 11.5^2 = 132.25$ cm² || Square the side. || A1
 ~skip rule: these are the perimeter and area of a square
 ~check It is a little more than the rectangle's $9 \times 14 = 126$ cm².

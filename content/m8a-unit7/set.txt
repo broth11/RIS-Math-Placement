@@ -39,6 +39,7 @@ $(x + 6)(x - 6)$ equals
 - $x^2 - 12x - 36$ :: $-6x + 6x = 0$. ::: Gave both middle products a minus sign.
 - $x^2 - 12$ :: Multiply $6$ by $-6$. ::: Added the two sixes instead of multiplying.
 ~plan This is a sum times a difference of the same two terms, so the middle cancels.
+>> [[area x −6 | x 6 | x² −6x ; 6x −36]] || The two middle boxes cancel.
 >> $(x + 6)(x - 6) = x^2 - 36$ || Use the sum and difference pattern.
 ~rule Difference of squares | $a = x$, $b = 6$
 ~check At $x = 6$ the product is $0$, and so is $36 - 36$.
@@ -63,6 +64,7 @@ $12x^3 + 18x^2$ factored using the GCF is
 ~plan Find the largest number and the highest power that both terms contain.
 >> GCF of $12x^3$ and $18x^2$ is $6x^2$ || Take the largest number and the lowest power.
 ~rule Greatest common factor | the numbers are $12$ and $18$, the powers $x^3$ and $x^2$
+>> [[area 2x 3 | 6x² | 12x³ 18x²]]
 >> $6x^2(2x + 3)$ || Divide each term by $6x^2$.
 ~check The product $6x^2(2x + 3)$ has terms $12x^3$ and $18x^2$, as the question does.
 ?? expand(6*x**2*(2*x+3)-(12*x**3+18*x**2))==0
@@ -73,6 +75,7 @@ $x^2 + 9x + 20$ factors as
 - $(x + 1)(x + 20)$ :: $1 + 20 = 21$. ::: Chose factors of $20$ that add to $21$.
 - $(x - 4)(x - 5)$ :: The middle term would be $-9x$. ::: Used negative numbers, which reverse the middle term.
 ~plan Look for two numbers with the constant as product and the middle coefficient as sum.
+>> [[area x 5 | x 4 | x² 5x ; 4x 20]] || The middle boxes add to $9x$.
 >> $4 \cdot 5 = 20$ and $4 + 5 = 9$ || Find two numbers with product $20$ and sum $9$.
 ~rule Factoring a trinomial | $p = 4$, $q = 5$
 ~check Because $x + 4$ is a factor, putting in $-4$ must give zero: $16 - 36 + 20$.
@@ -84,6 +87,7 @@ $2x^2 + 7x + 3$ factors as
 - $(x + 7)(2x + 3)$ :: The constant would be $21$. ::: Used the middle coefficient as a number in a bracket.
 - $2(x + 1)(x + 3)$ :: That has $2x^2 + 8x + 6$. ::: Took out a $2$ that does not divide every term.
 ~plan The first terms must make $2x^2$ and the constants $3$. The middle term settles the order.
+>> [[area x 3 | 2x 1 | 2x² 6x ; x 3]] || The middle boxes add to $7x$.
 >> $(2x + 1)(x + 3) = 2x^2 + 7x + 3$ || Check by multiplying out.
 ~rule Distributive property | the middle term is $6x + x = 7x$
 ~check One factor vanishes at $-3$, and the original does as well, since $18 - 21 + 3 = 0$.
@@ -130,6 +134,7 @@ The expression is $4 - 3x^2 + 2x^3 - x$.
 @@frq 3 | On-level | Three terms by two
 (a) [3] Expand $(2x - 1)(x^2 + 3x - 5)$.
 ~plan Each of the two terms in the first bracket multiplies all three in the second.
+>> [[area x² 3x −5 | 2x −1 | 2x³ 6x² −10x ; −x² −3x 5]] || Each box is one product. Like terms are on the diagonals.
 >> $2x(x^2 + 3x - 5) - 1(x^2 + 3x - 5)$ || Multiply the trinomial by each term. || M1
 ~rule Distributive property | $2x$ and $-1$ each multiply $x^2 + 3x - 5$
 >> $2x^3 + 6x^2 - 10x - x^2 - 3x + 5$ || Expand both brackets. || A1
@@ -141,6 +146,7 @@ The expression is $4 - 3x^2 + 2x^3 - x$.
 @@frq 4 | On-level | Square a binomial
 (a) [2] Expand $(3x + 4)^2$.
 ~plan A squared bracket has a middle term, so use the three-term pattern.
+>> [[area 3x 4 | 3x 4 | 9x² 12x ; 12x 16]] || The middle term comes from two equal boxes.
 >> $(3x)^2 + 2(3x)(4) + 4^2$ || Use $(a + b)^2 = a^2 + 2ab + b^2$. || M1
 ~rule Square of a binomial | $a = 3x$, $b = 4$
 >> $9x^2 + 24x + 16$ || Work out each term. || A1
@@ -154,6 +160,7 @@ The expression is $4 - 3x^2 + 2x^3 - x$.
 ~rule Zero product property | the factors are $3x - 6$ and $x + 8$
 >> $x = 2$ || Solve the first equation. || A1
 >> $x = -8$ || Solve the second equation. || A1
+>> [[plot -10 5 -80 30 | grid | fn (3*x-6)*(x+8) | pt -8,0 ne (−8, 0) | pt 2,0 nw (2, 0)]] || The graph of $y = (3x - 6)(x + 8)$ crosses the $x$-axis at the solutions.
 ~check Put each root into its bracket: $3(2) - 6$ vanishes, and so does $-8 + 8$.
 = $x = 2$ or $x = -8$
 ?? (3*2-6)*(2+8)==0 and (3*(-8)-6)*(-8+8)==0
@@ -164,6 +171,7 @@ The expression is $4 - 3x^2 + 2x^3 - x$.
 >> $5x(x - 6) = 0$ || Factor out the GCF. || M1
 ~rule Greatest common factor | $5x$ divides $5x^2$ and $30x$
 >> $x = 0$ or $x = 6$ || Set each factor equal to zero. || A1
+>> [[plot -2 8 -55 25 | grid | fn 5*x^2-30*x | pt 0,0 ne | pt 6,0 nw (6, 0)]] || The graph of $y = 5x^2 - 30x$ crosses the $x$-axis twice, so there are two solutions.
 ~rule Zero product property | the factors are $5x$ and $x - 6$
 ~check At $x = 6$ both sides of the question are $180$.
 = $x = 0$ or $x = 6$
@@ -172,6 +180,7 @@ The expression is $4 - 3x^2 + 2x^3 - x$.
 (a) [3] Solve $x^2 - 3x = 40$.
 ~plan Move the $40$ across before factoring.
 >> $x^2 - 3x - 40 = 0$ || Make one side zero. || M1
+>> [[area x −8 | x 5 | x² −8x ; 5x −40]] || The middle boxes add to $-3x$.
 >> $(x - 8)(x + 5) = 0$ || Use two numbers with product $-40$ and sum $-3$. || M1
 ~rule Factoring a trinomial | the numbers are $-8$ and $5$
 >> $x = 8$ or $x = -5$ || Set each factor equal to zero. || A1
@@ -183,6 +192,7 @@ The expression is $4 - 3x^2 + 2x^3 - x$.
 (a) [3] Factor $5x^2 - 13x - 6$.
 ~plan The leading coefficient is not $1$, so use the product $ac$ and the sum $b$, then group.
 >> Product $5 \cdot (-6) = -30$, sum $-13$: use $-15$ and $2$ || Find two numbers with that product and sum. || M1
+>> [[area x −3 | 5x 2 | 5x² −15x ; 2x −6]] || Put $-15x$ and $2x$ in the middle boxes and read off the sides.
 >> $5x^2 - 15x + 2x - 6 = 5x(x - 3) + 2(x - 3)$ || Split the middle term and group. || M1
 ~rule Splitting the middle term | $ac = -30$ and $b = -13$
 >> $(x - 3)(5x + 2)$ || Factor out the common bracket. || A1
@@ -193,6 +203,7 @@ The expression is $4 - 3x^2 + 2x^3 - x$.
 @@frq 9 | On-level | A perfect square
 (a) [2] Factor $4x^2 - 20x + 25$.
 ~plan The first and last terms are squares, so test the middle against the square pattern.
+>> [[area 2x −5 | 2x −5 | 4x² −10x ; −10x 25]] || Both sides are the same, so this is a square.
 >> $(2x)^2 - 2(2x)(5) + 5^2$ || Check for the pattern $a^2 - 2ab + b^2$. || M1
 >> $(2x - 5)^2$ || Write as a square. || A1
 ~rule Square of a binomial | $a = 2x$, $b = 5$
@@ -244,6 +255,7 @@ The height in meters of a kicked ball after $t$ seconds is $h = -5t^2 + 20t$.
 ?? expand(-5*x*(x-4)-(-5*x**2+20*x))==0
 (b) [2] When does the ball land?
 ~plan The ball is on the ground when its height is zero.
+>> [[plot 0 5 0 25 | fn -5*x^2+20*x ; 0 4 | pt 0,0 ne kick | pt 4,0 ne (?, 0) | xl t (s) | yl h (m)]] || The ball is on the ground when $h = 0$.
 >> $-5t(t - 4) = 0$ || The height is zero on the ground. || M1
 ~rule Zero product property | $-5t = 0$ or $t - 4 = 0$
 >> $t = 4$ s, since $t = 0$ is the kick || Choose the later time. || A1
@@ -252,6 +264,7 @@ The height in meters of a kicked ball after $t$ seconds is $h = -5t^2 + 20t$.
 ?? -5*16+20*4==0
 (c) [2] When is the ball $15$ m high?
 ~plan Set the height equal to $15$, then rearrange so that one side is zero.
+>> [[plot 0 5 0 25 | fn -5*x^2+20*x ; 0 4 | ha 15 | pt 1,15 nw (?, 15) | pt 3,15 ne (?, 15) | xl t (s) | yl h (m)]] || The ball passes $15$ m on the way up and on the way down.
 >> $-5t^2 + 20t = 15$, so $t^2 - 4t + 3 = 0$ || Divide every term by $-5$ after moving $15$ across. || M1
 >> $(t - 1)(t - 3) = 0$, so $t = 1$ or $t = 3$ || Factor and solve. || A1
 ~rule Factoring a trinomial | the numbers are $-1$ and $-3$

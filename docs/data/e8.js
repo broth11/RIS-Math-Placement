@@ -1768,6 +1768,10 @@ window.UNITS.e8={
          "p": "Doubling the radius also changes the length of the straight part."
         },
         {
+         "f": "[[solid caps 6 18 | r 6 mm | l 18 mm]]",
+         "c": "The half spheres now take $6 + 6 = 12$ mm of the length, so the cylinder is only $6$ mm long."
+        },
+        {
          "w": "$\\pi (6)^2 (6) + \\dfrac43 \\pi (6)^3 = 216\\pi + 288\\pi$",
          "r": "Use radius $6$ and cylinder height $18 - 12 = 6$.",
          "m": "M1",

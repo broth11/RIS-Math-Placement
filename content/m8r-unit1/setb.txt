@@ -53,6 +53,7 @@ Mia has $600$ baht and saves $50$ baht each week. Nate has $1200$ baht and spend
 (a) [3] After how many weeks do they have the same amount?
 ~plan One saves and one spends, so the gap between them closes every week.
 # Method 1: Solve an equation
+>> [[plot 0 14 0 1400 | step 2 200 | fn 600+50*x | fd 1200-25*x | pt 8,1000 s (?, 1000) | tag 2,700 se Mia | tag 2,1150 ne Nate | xl weeks w | yl baht]] || Let $w$ be the weeks. One line goes up and the other goes down. They meet when the amounts are equal.
 >> $600 + 50w = 1200 - 25w$ || Let $w$ be the number of weeks, and set the amounts equal. || M1
 >> $75w = 600$ || Add $25w$ to both sides and subtract $600$. || M1
 >> $w = 8$ || Divide both sides by $75$. || A1
@@ -105,6 +106,7 @@ A square has sides of $(x + 3)$ cm. A rectangle is $2x$ cm long and $x$ cm wide.
 ?? 4*(6+3)==2*(12+6)
 (b) [3] Which shape has the greater area, and by how much?
 ~plan The perimeters match but the shapes differ, so work out each area.
+>> [[geo auto 320 170 | poly 0,0 9,0 9,9 0,9 | side 9,0 0,0 9 cm | side 9,9 9,0 9 cm | poly 14,0 26,0 26,6 14,6 | side 26,0 14,0 12 cm | side 26,6 26,0 6 cm]] || Put $x = 6$ into each side.
 >> Square: $(6 + 3)^2 = 81$ cm² || Multiply the side by itself. || M1
 >> Rectangle: $12 \times 6 = 72$ cm² || Multiply the length by the width. || M1
 >> The square, by $9$ cm² || Subtract the smaller area from the larger. || A1

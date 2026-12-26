@@ -6,6 +6,7 @@
 A phone plan costs $250$ baht a month plus $3$ baht for each minute of calls. One month the bill is $520$ baht.
 (a) [2] Write an equation for the number of minutes, $m$.
 ~plan The bill has one fixed part and one part that grows with the minutes.
+>> [[geo auto 290 100 | poly 0,0 4.3,0 4.3,1.2 0,1.2 | name 2.15,0.6 250 | part 4.3,0 9,0 9,1.2 4.3,1.2 | name 6.65,0.6 3m | dim 0,1.2 9,1.2 520 baht | seg 4.5,2.288 4.5,2.288]] || The fixed cost and the cost of the calls make the whole bill.
 >> Cost of calls $= 3m$ || Multiply the price of one minute by the number of minutes. || M1
 >> $250 + 3m = 520$ || Add the monthly fee and set the total equal to the bill. || A1
 ~skip rule: the equation comes from the story
@@ -35,6 +36,7 @@ The sides of a triangle are $x$ cm, $(2x - 1)$ cm and $(x + 5)$ cm. The perimete
 ?? 9+(2*9-1)+(9+5)==40
 (b) [1] Find the length of the longest side.
 ~plan Turn each expression into a length before comparing.
+>> [[geo auto 260 150 | poly 0,0 17,0 5.647,7.007 | side 17,0 0,0 17 cm | side 5.647,7.007 17,0 14 cm | side 0,0 5.647,7.007 9 cm]] || Put $x = 9$ into each side.
 >> $9$, $17$ and $14$, so the longest side is $17$ cm || Put $x = 9$ into each side. || A1
 ~skip rule: this substitutes into each side
 ~check Seventeen is less than $9 + 14$, so the triangle can be drawn.
@@ -90,6 +92,7 @@ The perimeter of a rectangle is $P = 2(l + w)$.
 A quadrilateral has angles $x^\circ$, $2x^\circ$, $(x + 20)^\circ$ and $100^\circ$.
 (a) [2] Find $x$. The angles of a quadrilateral add to $360^\circ$.
 ~plan One fact about quadrilaterals turns the four angles into an equation.
+>> [[geo auto 240 180 | poly 0,0 7,0 6.3,4 1.9,3.3 | name 1,0.6 x° | name 5.9,0.7 (x + 20)° | name 5.4,3.2 100° | name 2.5,2.7 2x°]] || Label the four angles. Not to scale.
 >> $x + 2x + (x + 20) + 100 = 360$ || Set the sum of the angles equal to $360$. || M1
 ~rule Angle sum of a quadrilateral | angles $x$, $2x$, $x + 20$ and $100$ degrees
 >> $4x = 240$, so $x = 60$ || Collect like terms, subtract $120$, then divide by $4$. || A1
@@ -116,6 +119,7 @@ A quadrilateral has angles $x^\circ$, $2x^\circ$, $(x + 20)^\circ$ and $100^\cir
 Shop A rents a bike for $150$ baht plus $40$ baht an hour. Shop B has no fixed fee and charges $60$ baht an hour.
 (a) [3] After how many hours do the two shops cost the same?
 ~plan Write each shop's charge in terms of the hours, then find when they match.
+>> [[plot 0 12 0 750 | step 2 150 | fn 150+40*x | fd 60*x | pt 7.5,450 se (?, 450) | tag 3,270 nw A | tag 3,180 se B | xl hours h | yl cost (baht)]] || Let $h$ be the hours. The costs are the same where the lines cross.
 >> $150 + 40h = 60h$ || Let $h$ be the number of hours, and set the costs equal. || M1
 >> $150 = 20h$ || Subtract $40h$ from both sides. || M1
 >> $h = 7.5$ || Divide both sides by $20$. || A1
@@ -132,6 +136,7 @@ Shop A rents a bike for $150$ baht plus $40$ baht an hour. Shop B has no fixed f
 ?? 300<350
 (c) [2] You have $510$ baht. Which shop lets you rent for longer, and for how long?
 ~plan The money is fixed now, so solve each cost equation for the hours.
+>> [[plot 0 12 0 750 | step 2 150 | fn 150+40*x | fd 60*x | ha 510 | pt 8.5,510 nw B | pt 9,510 se A | xl hours | yl cost (baht)]] || Go across at $510$ baht. The line for shop A is met later.
 >> A: $150 + 40h = 510$ gives $h = 9$. B: $60h = 510$ gives $h = 8.5$. || Set each cost equal to $510$ and solve. || M1
 >> Shop A, for $9$ hours || $9$ hours is longer than $8.5$ hours. || A1
 ~skip rule: these steps undo operations

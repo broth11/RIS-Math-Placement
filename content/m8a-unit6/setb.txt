@@ -33,6 +33,7 @@ Which function matches the table?
 - $y = 5x + 5$ :: This gives $15$ when $x = 2$. ::: Fitted a line to the first two columns.
 - $y = 10^x$ :: This gives $1$ when $x = 0$. ::: Used the second value as the base.
 ~plan The value at $x = 0$ is the start, and neighboring values give the multiplier.
+>> [[plot -1 4 -4 45 | fn 5*2^x | pt 0,5 nw (0, 5) | pt 1,10 nw (1, 10) | tag 0,5 se start a | tag 1.1,8.5 se × b]] || The table gives these two points. Let $a$ be the value at $x = 0$ and $b$ the multiplier for each step.
 >> $a = 5$ and $b = \dfrac{10}{5} = 2$ || Read the start $a$ and the multiplier $b$ in $y = ab^x$.
 ~rule Exponential function | $a = 5$, $b = 2$
 ~check The third column fits: $5 \cdot 2^2 = 20$.
@@ -44,6 +45,7 @@ A town's population follows $P = 4500(1.03)^t$. The yearly growth rate is
 - $30\%$ :: $0.03$ is $3\%$. ::: Read $0.03$ as $30$ percent.
 - $4500\%$ :: That is the starting population. ::: Gave the starting number as a rate.
 ~plan The factor is $1$ plus the rate, so look at what is above $1$.
+>> [[geo auto 320 100 | poly 0,0 10,0 10,1.1 0,1.1 | part 10,0 11.4,0 11.4,1.1 10,1.1 | name 5,0.55 1 | name 10.7,0.55 0.03]] || The part above $1$ is the growth. The extra piece is not to scale.
 >> $1.03 = 1 + 0.03$ || The rate is the part above $1$.
 ~rule Exponential growth | $1 + r = 1.03$
 ~check In the first year $4500$ people gain $135$, which is $3\%$.
@@ -55,6 +57,7 @@ $y = 900(0.94)^t$ shows a yearly
 - increase of $94\%$ :: The base is less than $1$. ::: Took a base below $1$ to mean growth.
 - decrease of $0.6\%$ :: $0.06$ is $6\%$. ::: Wrote $0.06$ as $0.6$ percent.
 ~plan A base below $1$ means a loss, and its distance from $1$ is the rate.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 11.28,0 11.28,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0 | name 0,-0.8 0% | seg 11.28,-0.25 11.28,1.35 | name 10.625,1.85 0.94 | name 10.625,-0.8 ? | seg 12,-0.25 12,1.35 | name 12.655,1.85 1 | name 12.655,-0.8 100%]] || The unshaded part is lost each year.
 >> $1 - 0.94 = 0.06$ || The rate is what is taken from $1$.
 ~rule Exponential decay | $1 - r = 0.94$
 ~check In one year $900$ falls to $846$, a loss of $54$, which is $6\%$.
@@ -79,6 +82,7 @@ A rectangle is $\sqrt{27}$ cm by $\sqrt{12}$ cm.
 ~plan Simplify the two sides first. They turn out to be like radicals.
 >> $2(3\sqrt3 + 2\sqrt3)$ || Simplify both radicals. || M1
 ~rule Product of roots | $27 = 9 \cdot 3$ and $12 = 4 \cdot 3$
+>> [[geo auto 230 140 | poly 0,0 5.196,0 5.196,3.464 0,3.464 | side 5.196,0 0,0 3√3 cm | side 5.196,3.464 5.196,0 2√3 cm]] || Write both sides with $\sqrt3$.
 >> $10\sqrt3$ cm || Add like radicals and double. || A1
 ~rule Like radicals | $p = 3$, $q = 2$
 ~check The sides are about $5.20$ and $3.46$ cm, giving about $17.3$ cm around.
@@ -177,6 +181,7 @@ A page has $600$ followers and grows by $50\%$ each month.
 = $F = 600(1.5)^m$
 (b) [2] After how many whole months is it more than $2000$?
 ~plan Only whole months count, so test values until the total passes $2000$.
+>> [[plot 0 5 0 3600 | fn 600*1.5^x ; 0 4.3 | ha 2000 | dots 0,600 1,900 2,1350 3,2025 4,3037.5 | pt 3,2025 nw (3, 2025) | xl months | yl followers]] || Look for the first whole month above the dashed line.
 >> $600(1.5)^3 = 2025$ || Test values of $m$. || M1
 >> $3$ months || $m = 2$ gives only $1350$. || A1
 ~skip rule: testing whole values needs no rule
@@ -194,6 +199,7 @@ A dose of $80$ mg of medicine in the body halves every $4$ hours.
 = $A = 80 (0.5)^p$
 (b) [2] How much is left after $16$ hours?
 ~plan Turn the hours into periods before substituting.
+>> [[bars 80 40 20 10 5 | 0_h 4_h 8_h 12_h 16_h | yl Medicine (mg) | vals]] || Each bar is half of the one before.
 >> $p = 16 \div 4 = 4$ || Count the periods. || M1
 >> $80 \times \dfrac{1}{16} = 5$ mg || Substitute $p = 4$. || A1
 ~skip rule: substituting into the model needs no rule
@@ -237,6 +243,7 @@ A car costs $600\,000$ baht. Its value falls by $10\%$ each year.
 ?? abs(600000*0.9**3-437400)<1e-6
 (c) [2] A second model says the value falls by $60\,000$ each year. Which model gives the higher value after $5$ years?
 ~plan Work out both models at $t = 5$ and compare.
+>> [[plot 0 9 0 660000 | step 1 100000 | fn 600000*0.9^x | fd 600000-60000*x | vd 5 | pt 5,354294 ne exponential | pt 5,300000 sw linear | xl years | yl value (baht)]] || The curve stays above the straight line after the first year.
 >> Exponential $\approx 354\,294$, linear $300\,000$ || Work out both at $t = 5$. || M1
 >> The exponential model || Its yearly fall gets smaller. || R1
 ~skip rule: substituting into two models needs no rule

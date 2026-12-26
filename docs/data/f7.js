@@ -773,6 +773,10 @@ window.UNITS.f7={
        "p": "Two brackets with two terms each make four products."
       },
       {
+       "f": "[[area a −8 | a −3 | a² −8a ; −3a 24]]",
+       "c": "Each box is one of the four products."
+      },
+      {
        "w": "$a \\cdot a + a(-8) + (-3)a + (-3)(-8)$",
        "r": "Write all four products.",
        "rules": [
@@ -1418,6 +1422,10 @@ window.UNITS.f7={
          "p": "The fraction changes nothing about the method. This is still a sum squared."
         },
         {
+         "f": "[[area ½x 6 | ½x 6 | ¼x² 3x ; 3x 36]]",
+         "c": "The two middle boxes are equal, which is why the pattern has a $2$."
+        },
+        {
          "w": "$\\dfrac14 x^2 + 2 \\cdot \\dfrac12 x \\cdot 6 + 36$",
          "r": "Use the square pattern.",
          "m": "M1",
@@ -1631,6 +1639,10 @@ window.UNITS.f7={
        "p": "Splitting into separate factors works only when one side is zero."
       },
       {
+       "f": "[[plot -4 6 -6 12 | grid | fn x^2-2*x-3 | ha 5 | pt 4,5 se (4, 5) | pt -2,5 sw (−2, 5)]]",
+       "c": "The solutions are where $y = (x - 3)(x + 1)$ reaches a height of $5$, not where it crosses the axis."
+      },
+      {
        "w": "$x^2 - 2x - 8 = 0$, then factor",
        "r": "Make one side zero first.",
        "rules": [
@@ -1682,6 +1694,10 @@ window.UNITS.f7={
          "m": "A1"
         },
         {
+         "f": "[[plot -11 8 -50 20 | grid | fn x^2+3*x-40 | pt -8,0 ne (−8, 0) | pt 5,0 nw (5, 0)]]",
+         "c": "The graph of $y = (x + 8)(x - 5)$ crosses the $x$-axis at the solutions."
+        },
+        {
          "k": "$w = -8$ makes the first bracket $0$, and $w = 5$ the second."
         }
        ],
@@ -1727,6 +1743,10 @@ window.UNITS.f7={
          "w": "$x = -\\dfrac72$",
          "r": "Solve the second.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -5 3.5 -50 20 | grid | fn (3*x-5)*(2*x+7) | pt -3.5,0 ne (−7/2, 0) | pt 1.6667,0 nw (5/3, 0)]]",
+         "c": "Each factor gives one place where the graph crosses the $x$-axis."
         },
         {
          "k": "Each root empties its own bracket: $3 \\cdot \\dfrac53 - 5 = 0$, then $2 \\cdot \\left(-\\dfrac72\\right) + 7 = 0$."
@@ -1918,6 +1938,10 @@ window.UNITS.f7={
        "p": "Both terms share a number, but only one has $p$, so only the number comes out."
       },
       {
+       "f": "[[area p −7 | 5 | 5p −35]]",
+       "c": "The common factor goes on the side."
+      },
+      {
        "w": "$5p - 35 = 5(p - 7)$",
        "r": "Divide each term by $5$.",
        "rules": [
@@ -2053,6 +2077,10 @@ window.UNITS.f7={
          "p": "Look for what the two terms share, in the numbers and in the letters."
         },
         {
+         "f": "[[area n 7 | 5n | 5n² 35n]]",
+         "c": "The common factor $5n$ goes on the side."
+        },
+        {
          "w": "GCF $5n$",
          "r": "Include the variable.",
          "m": "M1",
@@ -2114,6 +2142,10 @@ window.UNITS.f7={
           ]
          ],
          "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+        },
+        {
+         "f": "[[plot -2 9 -55 20 | grid | fn 4*x^2-28*x | pt 0,0 ne | pt 7,0 nw (7, 0)]]",
+         "c": "The graph of $y = 4x^2 - 28x$ has two $x$-intercepts, so there are two solutions."
         },
         {
          "k": "Both roots satisfy the original equation: $7$ gives $196$ on each side, and $0$ gives nothing on each side."
@@ -2450,6 +2482,10 @@ window.UNITS.f7={
          "m": "M1"
         },
         {
+         "f": "[[area t 8 | t −5 | t² 8t ; −5t −40]]",
+         "c": "Find two numbers with product $-40$ and sum $3$."
+        },
+        {
          "w": "$(t + 8)(t - 5) = 0$",
          "r": "Write the left side as a product.",
          "m": "M1",
@@ -2628,6 +2664,10 @@ window.UNITS.f7={
      "sol": [
       {
        "p": "When the leading coefficient is not $1$, it joins the constant in the product."
+      },
+      {
+       "f": "[[area 2x 1 | 3x −4 | 6x² 3x ; −8x −4]]",
+       "c": "The two middle boxes, $3x$ and $-8x$, add to $-5x$. Their numbers multiply to $-24$."
       },
       {
        "w": "$ac = 6(-4) = -24$",
@@ -2855,6 +2895,10 @@ window.UNITS.f7={
          "y": "A higher power would not fit into the term that has the lowest one."
         },
         {
+         "f": "[[area 3x −1 | x 2 | 3x² −x ; 6x −2]]",
+         "c": "The middle boxes add to $5x$."
+        },
+        {
          "w": "$2(3x - 1)(x + 2) = 0$",
          "r": "Factor the trinomial.",
          "m": "M1",
@@ -2921,6 +2965,10 @@ window.UNITS.f7={
           ]
          ],
          "y": "The product $pq = ac$ is what makes the two groups end with the same bracket."
+        },
+        {
+         "f": "[[area 4x −5 | 3x 1 | 12x² −15x ; 4x −5]]",
+         "c": "The middle boxes are the $-15x$ and the $4x$."
         },
         {
          "w": "$(3x + 1)(4x - 5) = 0$",
@@ -3619,6 +3667,10 @@ window.UNITS.f7={
      "p": "This is a sum times a difference of the same two terms, so the middle cancels."
     },
     {
+     "f": "[[area x −6 | x 6 | x² −6x ; 6x −36]]",
+     "c": "The two middle boxes cancel."
+    },
+    {
      "w": "$(x + 6)(x - 6) = x^2 - 36$",
      "r": "Use the sum and difference pattern.",
      "rules": [
@@ -3743,6 +3795,10 @@ window.UNITS.f7={
      "y": "A higher power would not fit into the term that has the lowest one."
     },
     {
+     "f": "[[area 2x 3 | 6x² | 12x³ 18x²]]",
+     "c": ""
+    },
+    {
      "w": "$6x^2(2x + 3)$",
      "r": "Divide each term by $6x^2$."
     },
@@ -3789,6 +3845,10 @@ window.UNITS.f7={
    "sol": [
     {
      "p": "Look for two numbers with the constant as product and the middle coefficient as sum."
+    },
+    {
+     "f": "[[area x 5 | x 4 | x² 5x ; 4x 20]]",
+     "c": "The middle boxes add to $9x$."
     },
     {
      "w": "$4 \\cdot 5 = 20$ and $4 + 5 = 9$",
@@ -3845,6 +3905,10 @@ window.UNITS.f7={
    "sol": [
     {
      "p": "The first terms must make $2x^2$ and the constants $3$. The middle term settles the order."
+    },
+    {
+     "f": "[[area x 3 | 2x 1 | 2x² 6x ; x 3]]",
+     "c": "The middle boxes add to $7x$."
     },
     {
      "w": "$(2x + 1)(x + 3) = 2x^2 + 7x + 3$",
@@ -4072,6 +4136,10 @@ window.UNITS.f7={
        "p": "Each of the two terms in the first bracket multiplies all three in the second."
       },
       {
+       "f": "[[area x² 3x −5 | 2x −1 | 2x³ 6x² −10x ; −x² −3x 5]]",
+       "c": "Each box is one product. Like terms are on the diagonals."
+      },
+      {
        "w": "$2x(x^2 + 3x - 5) - 1(x^2 + 3x - 5)$",
        "r": "Multiply the trinomial by each term.",
        "m": "M1",
@@ -4129,6 +4197,10 @@ window.UNITS.f7={
      "sol": [
       {
        "p": "A squared bracket has a middle term, so use the three-term pattern."
+      },
+      {
+       "f": "[[area 3x 4 | 3x 4 | 9x² 12x ; 12x 16]]",
+       "c": "The middle term comes from two equal boxes."
       },
       {
        "w": "$(3x)^2 + 2(3x)(4) + 4^2$",
@@ -4200,6 +4272,10 @@ window.UNITS.f7={
        "m": "A1"
       },
       {
+       "f": "[[plot -10 5 -80 30 | grid | fn (3*x-6)*(x+8) | pt -8,0 ne (−8, 0) | pt 2,0 nw (2, 0)]]",
+       "c": "The graph of $y = (3x - 6)(x + 8)$ crosses the $x$-axis at the solutions."
+      },
+      {
        "k": "Put each root into its bracket: $3(2) - 6$ vanishes, and so does $-8 + 8$."
       }
      ],
@@ -4259,6 +4335,10 @@ window.UNITS.f7={
        "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
       },
       {
+       "f": "[[plot -2 8 -55 25 | grid | fn 5*x^2-30*x | pt 0,0 ne | pt 6,0 nw (6, 0)]]",
+       "c": "The graph of $y = 5x^2 - 30x$ crosses the $x$-axis twice, so there are two solutions."
+      },
+      {
        "k": "At $x = 6$ both sides of the question are $180$."
       }
      ],
@@ -4290,6 +4370,10 @@ window.UNITS.f7={
        "w": "$x^2 - 3x - 40 = 0$",
        "r": "Make one side zero.",
        "m": "M1"
+      },
+      {
+       "f": "[[area x −8 | x 5 | x² −8x ; 5x −40]]",
+       "c": "The middle boxes add to $-3x$."
       },
       {
        "w": "$(x - 8)(x + 5) = 0$",
@@ -4351,6 +4435,10 @@ window.UNITS.f7={
        "m": "M1"
       },
       {
+       "f": "[[area x −3 | 5x 2 | 5x² −15x ; 2x −6]]",
+       "c": "Put $-15x$ and $2x$ in the middle boxes and read off the sides."
+      },
+      {
        "w": "$5x^2 - 15x + 2x - 6 = 5x(x - 3) + 2(x - 3)$",
        "r": "Split the middle term and group.",
        "m": "M1",
@@ -4403,6 +4491,10 @@ window.UNITS.f7={
      "sol": [
       {
        "p": "The first and last terms are squares, so test the middle against the square pattern."
+      },
+      {
+       "f": "[[area 2x −5 | 2x −5 | 4x² −10x ; −10x 25]]",
+       "c": "Both sides are the same, so this is a square."
       },
       {
        "w": "$(2x)^2 - 2(2x)(5) + 5^2$",
@@ -4595,6 +4687,10 @@ window.UNITS.f7={
        "p": "The ball is on the ground when its height is zero."
       },
       {
+       "f": "[[plot 0 5 0 25 | fn -5*x^2+20*x ; 0 4 | pt 0,0 ne kick | pt 4,0 ne (?, 0) | xl t (s) | yl h (m)]]",
+       "c": "The ball is on the ground when $h = 0$."
+      },
+      {
        "w": "$-5t(t - 4) = 0$",
        "r": "The height is zero on the ground.",
        "m": "M1",
@@ -4625,6 +4721,10 @@ window.UNITS.f7={
      "sol": [
       {
        "p": "Set the height equal to $15$, then rearrange so that one side is zero."
+      },
+      {
+       "f": "[[plot 0 5 0 25 | fn -5*x^2+20*x ; 0 4 | ha 15 | pt 1,15 nw (?, 15) | pt 3,15 ne (?, 15) | xl t (s) | yl h (m)]]",
+       "c": "The ball passes $15$ m on the way up and on the way down."
       },
       {
        "w": "$-5t^2 + 20t = 15$, so $t^2 - 4t + 3 = 0$",
@@ -4918,6 +5018,10 @@ window.UNITS.f7={
    "sol": [
     {
      "p": "Work backwards: each solution comes from a factor that is zero there."
+    },
+    {
+     "f": "[[plot -6 5 -14 8 | grid | fn x^2+x-12 | pt -4,0 ne (−4, 0) | pt 3,0 nw (3, 0) | noyt]]",
+     "c": "Each solution is an $x$-intercept and gives one factor."
     },
     {
      "w": "$x - 3 = 0$ and $x + 4 = 0$",
@@ -5299,6 +5403,10 @@ window.UNITS.f7={
        "p": "Multiply the three-term side by each of the two terms, and watch for terms that cancel."
       },
       {
+       "f": "[[area x² 2x 4 | x −2 | x³ 2x² 4x ; −2x² −4x −8]]",
+       "c": "The boxes on each diagonal cancel."
+      },
+      {
        "w": "$(x - 2)(x^2 + 2x + 4)$",
        "r": "Multiply the length by the width.",
        "m": "M1",
@@ -5358,6 +5466,10 @@ window.UNITS.f7={
        "p": "The area of a square is its side squared."
       },
       {
+       "f": "[[area 2x −7 | 2x −7 | 4x² −14x ; −14x 49]]",
+       "c": ""
+      },
+      {
        "w": "$(2x - 7)^2 = (2x)^2 - 2(2x)(7) + 7^2$",
        "r": "Use $(a - b)^2 = a^2 - 2ab + b^2$.",
        "m": "M1",
@@ -5407,6 +5519,10 @@ window.UNITS.f7={
        "w": "$-(x - 1)(x - 9) = 0$",
        "r": "The height is zero on the ground.",
        "m": "M1"
+      },
+      {
+       "f": "[[plot 0 10 0 18 | fn -x^2+10*x-9 ; 1 9 | pt 1,0 nw (1, 0) | pt 9,0 ne (9, 0) | tag 5,0 n width ? | xl x (m) | yl y (m)]]",
+       "c": "The width is the distance between the two feet."
       },
       {
        "w": "$x = 1$ or $x = 9$",
@@ -5540,6 +5656,10 @@ window.UNITS.f7={
        "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
       },
       {
+       "f": "[[geo auto 260 170 | poly 0,0 9,0 9,6 0,6 | side 9,0 0,0 9 m | side 9,6 9,0 6 m | name 4.5,3 54 m²]]",
+       "c": "Put $w = 6$ into both sides to check the area."
+      },
+      {
        "w": "$w = 6$ m, since a width cannot be $-9$",
        "r": "Reject the negative solution.",
        "m": "A1",
@@ -5584,6 +5704,10 @@ window.UNITS.f7={
        "w": "Product $4 \\cdot (-3) = -12$, sum $4$: use $6$ and $-2$",
        "r": "Find two numbers with that product and sum.",
        "m": "M1"
+      },
+      {
+       "f": "[[area 2x 3 | 2x −1 | 4x² 6x ; −2x −3]]",
+       "c": "The middle boxes add to $4x$."
       },
       {
        "w": "$(2x + 3)(2x - 1) = 0$",
@@ -5640,6 +5764,10 @@ window.UNITS.f7={
        "p": "A square's area is a perfect square, so factor it as one."
       },
       {
+       "f": "[[area 3x 2 | 3x 2 | 9x² 6x ; 6x 4]]",
+       "c": "The two sides are the same, so the shape is a square."
+      },
+      {
        "w": "$(3x)^2 + 2(3x)(2) + 2^2$",
        "r": "Check for the pattern $a^2 + 2ab + b^2$.",
        "m": "M1"
@@ -5684,6 +5812,10 @@ window.UNITS.f7={
      "sol": [
       {
        "p": "The frame lies on both sides of the photo, so each side of the square grows twice over."
+      },
+      {
+       "f": "[[geo auto 220 220 | poly 0,0 10,0 10,10 0,10 | part 2,2 8,2 8,8 2,8 | name 5,5 photo | dim 2,0 0,0 2 | dim 8,0 2,0 x | dim 10,0 8,0 2 | seg 1,-1.855 1,-1.855 | seg 5,-1.855 5,-1.855 | seg 9,-1.855 9,-1.855]]",
+       "c": "The full side is $2 + x + 2 = x + 4$."
       },
       {
        "w": "$(x + 4)^2$",
@@ -5843,6 +5975,10 @@ window.UNITS.f7={
        "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
       },
       {
+       "f": "[[plot 0 3 0 14 | fn -5*x^2+5*x+10 ; 0 2 | pt 0,10 sw (0, 10) | pt 2,0 ne (2, 0) | xl t (s) | yl h (m)]]",
+       "c": ""
+      },
+      {
        "w": "$t = 2$ s, since time cannot be $-1$",
        "r": "Reject the negative solution.",
        "m": "A1"
@@ -5860,6 +5996,10 @@ window.UNITS.f7={
      "sol": [
       {
        "p": "The board is at the starting height of $10$ m, so set the height equal to that."
+      },
+      {
+       "f": "[[plot 0 3 0 14 | fn -5*x^2+5*x+10 ; 0 2 | ha 10 | pt 0,10 sw board | pt 1,10 ne (?, 10) | xl t (s) | yl h (m)]]",
+       "c": "The diver comes back to the height of the board."
       },
       {
        "w": "$-5t^2 + 5t + 10 = 10$, so $-5t(t - 1) = 0$",

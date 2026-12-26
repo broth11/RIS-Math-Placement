@@ -240,6 +240,7 @@ Solving a system leads to $0 = 0$. What does this mean?
 - The solution is $(0, 0)$ :: The statement has no variables. ::: Read the zeros as coordinates.
 - One solution :: A single solution gives a value of $x$. ::: Took the loss of the letters to mean one answer.
 ~plan The variables have vanished. Ask whether what remains is true or false.
+>> [[plot -4 5 -3 7 | grid | fn x+2 | fd x+2 | pt 0,2 se | pt 2,4 se]] || For example, the two equations give the same line. Every point on it works.
 >> $0 = 0$ is always true || Nothing restricts the value of $x$.
 ~skip rule: this reads what is left after solving
 ~check The same happens with $y = x$ and $2y = 2x$, which draw one line.

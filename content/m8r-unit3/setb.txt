@@ -10,6 +10,7 @@ The two lines are parallel and $\angle 1 = 110^\circ$. Which other angles also m
 ~plan Find the angles equal to $\angle 1$ one link at a time: across its own crossing, then down to the other one.
 >> $\angle 4 = \angle 1$ || Angle $4$ is straight across the first crossing.
 ~rule Vertical angles | $\angle 1$ and $\angle 4$
+>> [[geo auto 250 190 | seg -4.5,1.6 4.5,1.6 | seg -4.5,-1.6 4.5,-1.6 | seg -1.056,-2.9 1.056,2.9 | para 3.3,1.6 4.5,1.6 | para 3.3,-1.6 4.5,-1.6 | ang 0.582,1.6 -4.5,1.6 1.056,2.9 110° | ang 0.582,1.6 4.5,1.6 -1.056,-2.9 ∠4 | ang -0.582,-1.6 -4.5,-1.6 1.056,2.9 ∠5 | ang -0.582,-1.6 4.5,-1.6 -1.056,-2.9 ∠8]] || The four marked angles are the wide ones. The other four are narrow.
 >> $\angle 5 = \angle 1$ || Angle $5$ sits where angle $1$ sits, at the lower crossing.
 ~rule Corresponding angles | $\angle 1$ and $\angle 5$
 >> $\angle 8 = \angle 5$ || Go across the lower crossing.
@@ -49,6 +50,7 @@ Two right triangles each have an angle of $35^\circ$. Which statement is true?
 - They are similar only if their sides are equal :: Similar triangles can have different sizes. ::: Asked for congruence before allowing similarity.
 - There is not enough information to tell :: Two pairs of equal angles are enough. ::: Overlooked the right angle as a second pair.
 ~plan Count the matching pairs of angles, and remember that the right angle is one.
+>> [[geo auto 320 180 | poly 0,0 6,0 6,4.201 | ang 0,0 6,0 6,4.201 35° | rt 6,0 6,4.201 0,0 | ang 6,4.201 0,0 6,0 55° | poly 8,0 17,0 17,6.302 | ang 8,0 17,0 17,6.302 35° | rt 17,0 17,6.302 8,0 | ang 17,6.302 8,0 17,0 55°]] || The third angle has to be $55^\circ$ in both.
 >> Both have angles $90^\circ$, $35^\circ$ and $55^\circ$ || Find the third angle of each triangle.
 ~rule Angle sum of a triangle | each has $90^\circ$ and $35^\circ$
 >> Equal angles give similar triangles || Say what equal angles tell you.
@@ -72,6 +74,7 @@ A straight road crosses two parallel streets. The two angles shown are on the sa
 ?? 70+110==180
 (b) [1] What angle does the road make with the upper street, on the other side of the road from the $x^\circ$ angle and between the two streets?
 ~plan Look along the upper street: the two angles there make a straight line.
+>> [[geo auto 250 190 | seg -4.5,1.6 4.5,1.6 | seg -4.5,-1.6 4.5,-1.6 | seg 1.056,-2.9 -1.056,2.9 | para 3.3,1.6 4.5,1.6 | para 3.3,-1.6 4.5,-1.6 | ang -0.582,1.6 4.5,1.6 1.056,-2.9 70° | ang -0.582,1.6 -4.5,1.6 1.056,-2.9 ?]]
 >> $180^\circ - 70^\circ = 110^\circ$ || Take $x^\circ$ from the straight line. || A1
 ~rule Angles on a straight line | next to the $x^\circ$ angle
 ~check It equals the $(x + 40)^\circ$ angle, its alternate interior partner.
@@ -107,6 +110,7 @@ A garden bed is a pentagon. Two of its angles are right angles and the other thr
 
 (a) [2] Find the sum of the interior angles of a pentagon.
 ~plan A pentagon splits into $3$ triangles from one corner.
+>> [[geo auto 220 200 | poly 0,0 6,0 6,4 3,5.732 0,4 | dash 0,0 6,4 | dash 0,0 3,5.732]] || Lines from one corner cut the pentagon into $3$ triangles.
 >> $(5 - 2) \cdot 180^\circ$ || Use $5$ sides. || M1
 ~rule Angle sum of a polygon | $5$ sides
 >> $540^\circ$ || Work out the product. || A1

@@ -19,6 +19,7 @@ A line of fit is $y = 3x + 10$. The value of $y$ it predicts when $x = 8$ is
 - $54$ :: Multiply before you add. ::: Added before multiplying.
 - $24$ :: Add the $10$. ::: Left off the constant term.
 ~plan Predicting means putting the value of $x$ into the equation.
+>> [[plot 0 11 0 48 | fn 3*x+10 | guide 8,0 8,34 | guide 0,34 8,34 | pt 8,34 nw (8, ?)]]
 >> $y = 3(8) + 10 = 34$ || Put $x = 8$ into the equation.
 ~rule Slope-intercept form | slope $3$, intercept $10$
 ~check Start at $10$ and take eight steps of $3$.
@@ -79,6 +80,7 @@ A line of fit for practice hours $x$ and score $y$ passes through $(2, 50)$ and 
 
 (a) [2] Write the equation of the line.
 ~plan Find the slope from the two marked points, then work out where the line starts.
+>> [[plot 0 10 0 100 | step 2 20 | fn 5*x+40 | slope 2,50 6,70 | pt 2,50 nw (2, 50) | pt 6,70 nw (6, 70) | xl practice (h) | yl score]]
 >> Slope $= \dfrac{70 - 50}{6 - 2} = 5$ || Find the slope from the two points. || M1
 ~rule Slope | points $(2, 50)$ and $(6, 70)$
 >> $y = 5x + 40$ || The $y$-intercept is $50 - 5(2) = 40$. || A1
@@ -88,6 +90,7 @@ A line of fit for practice hours $x$ and score $y$ passes through $(2, 50)$ and 
 ?? 5*2+40==50 and 5*6+40==70
 (b) [1] Predict the score after $9$ hours of practice.
 ~plan Use the line with $9$ hours.
+>> [[plot 0 11 0 110 | fn 5*x+40 | guide 9,0 9,85 | guide 0,85 9,85 | pt 9,85 nw (9, ?) | xl practice (h) | yl score]]
 >> $y = 5(9) + 40 = 85$ || Put $x = 9$ into the equation. || A1
 ~skip rule: this substitutes
 ~check It is three hours past $(6, 70)$, so $15$ points more.
@@ -120,6 +123,7 @@ A class was asked whether they have a pet. Some values are missing.
 ?? 20-12==8 and 26-12==14 and 14+6==20 and 26+14==40
 (b) [2] What percent of the girls have a pet?
 ~plan The group asked about is the girls, so divide by the number of girls.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 1.2,0 1.2,1.1 0,1.1 | part 1.2,0 2.4,0 2.4,1.1 1.2,1.1 | part 2.4,0 3.6,0 3.6,1.1 2.4,1.1 | part 3.6,0 4.8,0 4.8,1.1 3.6,1.1 | part 4.8,0 6,0 6,1.1 4.8,1.1 | part 6,0 7.2,0 7.2,1.1 6,1.1 | part 7.2,0 8.4,0 8.4,1.1 7.2,1.1 | plain 8.4,0 9.6,0 9.6,1.1 8.4,1.1 | plain 9.6,0 10.8,0 10.8,1.1 9.6,1.1 | plain 10.8,0 12,0 12,1.1 10.8,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 8.4,-0.25 8.4,1.35 | name 8.4,1.85 ? | name 8.4,-0.8 14 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 20]] || The whole is all the girls, not the whole class.
 >> $\dfrac{14}{20} = 0.7$ || Divide by the number of girls, not by the whole class. || M1
 ~rule Relative frequency | part $14$, group $20$
 >> $70\%$ || Write the fraction as a percent. || A1
@@ -156,6 +160,7 @@ A plant's height $y$ cm is measured after $x$ weeks. A line of fit passes throug
 
 (a) [2] Write the equation of the line.
 ~plan Two points on the line give the slope, and then the intercept.
+>> [[plot 0 7 0 28 | fn 3*x+5 ; 0 6 | slope 1,8 5,20 | pt 1,8 nw (1, 8) | pt 5,20 nw (5, 20) | xl weeks | yl height (cm)]]
 >> Slope $= \dfrac{20 - 8}{5 - 1} = 3$ || Find the slope from the two points. || M1
 ~rule Slope | points $(1, 8)$ and $(5, 20)$
 >> $y = 3x + 5$ || The $y$-intercept is $8 - 3(1) = 5$. || A1

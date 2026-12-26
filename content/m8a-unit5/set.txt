@@ -8,6 +8,7 @@ The graph of a function is shown. What is its range?
 - $-1 \le x \le 5$ :: The range uses $y$ values. ::: Used the $x$-values at one end of the inequality.
 - $y \ge -1$ :: The graph stops at $y = 5$. ::: Forgot that the graph stops at the top.
 ~plan Range is about heights, so look for the lowest and highest points.
+>> [[plot -4 6 -3 6 | grid | seg -2,-1 4,5 cc | guide 0,-1 -2,-1 | guide 0,5 4,5 | seg 0,-1 0,5 cc]] || The range is the shadow of the segment on the $y$-axis.
 >> Lowest point has $y = -1$, highest has $y = 5$ || Read the $y$ values at the ends of the segment.
 ~rule Domain and range | the range uses $y$
 ~check Every height between the two ends is reached once.
@@ -53,6 +54,7 @@ Which sequence is arithmetic?
 - $2, 4, 8, 16$ :: It doubles each time. ::: This list multiplies by $2$.
 - $1, 1, 2, 3$ :: The differences are $0, 1, 1$. ::: These differences are not all equal.
 ~plan Subtract neighbors in each list and look for one constant step.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −2 | seg 1,-0.15 1,0.15 | name 1,-0.65 −1 | seg 2,-0.15 2,0.15 | name 2,-0.65 0 | seg 3,-0.15 3,0.15 | name 3,-0.65 1 | seg 4,-0.15 4,0.15 | name 4,-0.65 2 | seg 5,-0.15 5,0.15 | name 5,-0.65 3 | seg 6,-0.15 6,0.15 | name 6,-0.65 4 | seg 7,-0.15 7,0.15 | name 7,-0.65 5 | seg 8,-0.15 8,0.15 | name 8,-0.65 6 | seg 9,-0.15 9,0.15 | name 9,-0.65 7 | seg 10,-0.15 10,0.15 | name 10,-0.65 8 | seg 11,-0.15 11,0.15 | name 11,-0.65 9 | seg 12,-0.15 12,0.15 | name 12,-0.65 10 | arr 12,0.75 9,0.75 | name 10.5,1.25 −3 | arr 9,0.75 6,0.75 | name 7.5,1.25 −3 | dash 9,0 9,0.75 | arr 6,0.75 3,0.75 | name 4.5,1.25 −3 | dash 6,0 6,0.75 | arr 3,0.75 0,0.75 | name 1.5,1.25 −3 | dash 3,0 3,0.75 | dot 12,0 | dot 9,0 | dot 6,0 | dot 3,0]] || Every jump is the same size.
 >> $7 - 10 = 4 - 7 = 1 - 4 = -3$ || An arithmetic sequence has a common difference.
 ~rule Arithmetic sequence | $d = -3$
 ~check Continuing the list gives $-2$ next.
@@ -63,6 +65,7 @@ The function $y = 2x + 1$ has domain $-3, 0, 2$.
 ~plan Put the three inputs into the rule.
 >> $2(-3) + 1 = -5$, $2(0) + 1 = 1$, $2(2) + 1 = 5$ || Put each input into the rule. || M1
 ~rule Function notation | the inputs $-3, 0, 2$
+>> [[map -3 0 2 | -5 1 5 | -3>-5 0>1 2>5 | Domain ; Range]]
 >> range $-5, 1, 5$ || List the outputs. || A1
 ~rule Domain and range | the outputs form the range
 ~check Larger inputs give larger outputs, as the slope is positive.
@@ -89,6 +92,7 @@ A tap fills a bucket at $3$ liters each minute, up to $12$ liters.
 ?? 3*4==12
 (b) [2] Is the domain discrete or continuous? Explain.
 ~plan Time is measured, so think about values between whole minutes.
+>> [[plot 0 6 0 14 | seg 0,0 4,12 cc | pt 4,12 nw (4, 12) | xl time (min) | yl water (L)]]
 >> Continuous || Time can take any value from $0$ to $4$. || A1
 >> The graph is a segment, not separate points || Fractions of a minute make sense. || R1
 ~rule Discrete or continuous | time is measured
@@ -138,6 +142,7 @@ A pattern uses $7$ tiles in step $1$, $10$ in step $2$ and $13$ in step $3$.
 An arithmetic sequence starts $6, 11, 16, 21, \ldots$
 (a) [2] Write a rule for the $n$th term.
 ~plan Use the formula for the $n$th term with the first term and step.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 1 | seg 2,-0.15 2,0.15 | name 2,-0.65 6 | seg 4,-0.15 4,0.15 | name 4,-0.65 11 | seg 6,-0.15 6,0.15 | name 6,-0.65 16 | seg 8,-0.15 8,0.15 | name 8,-0.65 21 | seg 10,-0.15 10,0.15 | name 10,-0.65 26 | seg 12,-0.15 12,0.15 | name 12,-0.65 31 | arr 2,0.75 4,0.75 | name 3,1.25 +d | arr 4,0.75 6,0.75 | name 5,1.25 +d | dash 4,0 4,0.75 | arr 6,0.75 8,0.75 | name 7,1.25 +d | dash 6,0 6,0.75 | arr 8,0.75 10,0.75 | name 9,1.25 +d | dash 8,0 8,0.75 | dot 2,0 | name 2,-1.4 a₁ | dot 4,0 | dot 6,0 | dot 8,0]] || Let $a_1$ be the first term and $d$ be the common difference.
 >> $a_n = a_1 + (n - 1)d$ with $a_1 = 6$, $d = 5$ || Use the arithmetic sequence formula. || M1
 ~rule Arithmetic sequence | $a_1 = 6$, $d = 5$
 >> $a_n = 5n + 1$ || Multiply out and collect $6 + 5(n - 1)$. || A1
@@ -160,6 +165,7 @@ The function $f$ is shown.
 
 (a) [2] Write the domain and range.
 ~plan Read the two ends of the segment: across for the domain, up for the range.
+>> [[plot -3 6 -4 6 | grid | seg -2,5 4,-1 cc | seg -2,0 4,0 cc | seg 0,-1 0,5 cc | guide -2,0 -2,5 | guide 4,0 4,-1 | guide 0,5 -2,5 | guide 0,-1 4,-1]] || The shadow on the $x$-axis is the domain. The shadow on the $y$-axis is the range.
 >> Domain $-2 \le x \le 4$ || Read the $x$ values at the ends. || A1
 ~rule Domain and range | across first
 >> Range $-1 \le y \le 5$ || Read the $y$ values at the ends. || A1
@@ -167,6 +173,7 @@ The function $f$ is shown.
 = $-2 \le x \le 4$, $-1 \le y \le 5$
 (b) [2] Write $f(x)$ in the form $mx + b$.
 ~plan Two points on the segment give the slope, and one of them gives the constant.
+>> [[plot -3 6 -4 6 | grid | seg -2,5 4,-1 cc | slope -2,5 4,-1 | pt -2,5 ne (−2, 5) | pt 4,-1 ne (4, −1)]]
 >> $m = \dfrac{-1 - 5}{4 - (-2)} = -1$ || Use the two ends. || M1
 ~rule Slope | from $(-2, 5)$ to $(4, -1)$
 >> $f(x) = -x + 3$ || Put $(-2, 5)$ into $y = -x + b$. || A1
@@ -176,6 +183,7 @@ The function $f$ is shown.
 ?? -(-2)+3==5 and -4+3==-1
 (c) [2] For which $x$ is $f(x) = 0$, and is $x = 5$ allowed?
 ~plan Solve the equation, then compare the second value with the domain.
+>> [[plot -3 6 -4 6 | grid | seg -2,5 4,-1 cc | pt 3,0 ne (3, 0) | vd 5]] || The dashed line $x = 5$ misses the segment.
 >> $x = 3$ || Solve $-x + 3 = 0$. || A1
 ~rule Intercepts | on the $x$-axis
 >> $x = 5$ is not in the domain || The segment stops at $x = 4$. || A1
@@ -204,6 +212,7 @@ A hall has $14$ seats in the first row and $3$ more seats in each row after that
 ?? 3*13+11==50
 (c) [2] Is the number of seats a linear function of the row number? Is the domain discrete?
 ~plan Look at the change from row to row, then at the values $n$ can take.
+>> [[plot 0 9 0 42 | dots 1,14 2,17 3,20 4,23 5,26 6,29 7,32 8,35 | xl row n | yl seats s]] || The points are on a line, but there is nothing between them.
 >> Linear, because it goes up by $3$ each row || A constant change means linear. || A1
 ~rule Linear function | the change is always $3$
 >> Discrete, because $n$ is a whole number || There is no row $1.5$. || A1

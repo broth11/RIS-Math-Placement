@@ -471,6 +471,10 @@ window.UNITS.f10={
        "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
       },
       {
+       "f": "[[plot 0 28 -1 6 | fn (x-5)^0.5 ; 5 27 | ha 4 | pt 21,4 nw (21, 4)]]",
+       "c": "The graph of $y = \\sqrt{x - 5}$ reaches $4$ at $x = 21$."
+      },
+      {
        "k": "This gives $x = 21$, and the root of $16$ is indeed $4$."
       }
      ],
@@ -1332,6 +1336,10 @@ window.UNITS.f10={
        "p": "The test compares one side with the other two. Decide which side stands alone."
       },
       {
+       "f": "[[geo auto 260 110 | poly 0,0 40,0 40,9 | side 40,0 0,0 40 | side 40,9 40,0 9 | side 0,0 40,9 41]]",
+       "c": "The longest side has to be $c$. Is the angle opposite it a right angle?"
+      },
+      {
        "w": "$c = 41$",
        "r": "Choose the longest side as the hypotenuse."
       },
@@ -1555,6 +1563,10 @@ window.UNITS.f10={
          "p": "Each side is the hypotenuse of a right triangle whose legs are the differences in $x$ and $y$."
         },
         {
+         "f": "[[plot -9 17 -6 14 | poly 1,7 4,13 6,-5 | guide 1,7 4,7 | guide 4,7 4,13 | guide 1,7 1,-5 | guide 1,-5 6,-5 | tag 2.5,7 s 3 | tag 4,9 e 6 | tag 1,1 w 12 | tag 3.5,-5 s 5 | pt 1,7 w A | pt 4,13 e B | pt 6,-5 e C]]",
+         "c": "Each side is the hypotenuse of a right triangle along the grid."
+        },
+        {
          "w": "$AB = \\sqrt{9 + 36} = \\sqrt{45}$",
          "r": "Use the distance formula.",
          "m": "M1",
@@ -1657,6 +1669,10 @@ window.UNITS.f10={
    "sol": [
     {
      "p": "Only the expression under the root limits the inputs."
+    },
+    {
+     "f": "[[plot -1 14 -1 6 | grid | fn (x-4)^0.5+1 ; 4 13 | pt 4,1 s (4, 1)]]",
+     "c": "The graph starts at $x = 4$ and goes to the right."
     },
     {
      "w": "$x - 4 \\ge 0$, so $x \\ge 4$",
@@ -1973,6 +1989,10 @@ window.UNITS.f10={
        "m": "A1"
       },
       {
+       "f": "[[plot -3 7 -3 6 | grid | fn (2*x+3)^0.5 ; -1.5 7 | fd x | pt 3,3 se (3, 3)]]",
+       "c": "The graphs of $y = \\sqrt{2x + 3}$ and $y = x$ meet only once."
+      },
+      {
        "k": "At the value kept, both sides equal $3$."
       }
      ],
@@ -1985,6 +2005,10 @@ window.UNITS.f10={
      "sol": [
       {
        "p": "Compare the signs of the two sides."
+      },
+      {
+       "f": "[[plot -1 9 -4 4 | grid | fn x^0.5 ; 0 9 | ha -2]]",
+       "c": "The graph of $y = \\sqrt x$ never goes below the $x$-axis."
       },
       {
        "w": "A square root is never negative",
@@ -2193,6 +2217,10 @@ window.UNITS.f10={
        "p": "Substitute the height, simplify under the root, then take the root."
       },
       {
+       "f": "[[plot 0 100 0 6 | fn (x/5)^0.5 ; 0 100 | guide 80,0 80,4 | guide 0,4 80,4 | pt 80,4 nw (80, ?) | xl height h (m) | yl time t (s)]]",
+       "c": ""
+      },
+      {
        "w": "$t = \\sqrt{\\dfrac{80}{5}} = \\sqrt{16}$",
        "r": "Substitute $h = 80$.",
        "m": "M1"
@@ -2215,6 +2243,10 @@ window.UNITS.f10={
      "sol": [
       {
        "p": "The time is known, so square both sides to free $h$."
+      },
+      {
+       "f": "[[plot 0 100 0 6 | fn (x/5)^0.5 ; 0 100 | guide 45,0 45,3 | guide 0,3 45,3 | pt 45,3 nw (?, 3) | xl height h (m) | yl time t (s)]]",
+       "c": ""
       },
       {
        "w": "$3 = \\sqrt{\\dfrac h5}$, so $9 = \\dfrac h5$",
@@ -2294,6 +2326,10 @@ window.UNITS.f10={
      "sol": [
       {
        "p": "The path cuts the square into two right triangles with legs of $12$ m."
+      },
+      {
+       "f": "[[geo auto 190 170 | poly 0,0 6,0 6,6 | dash 0,0 0,6 | dash 0,6 6,6 | rt 6,0 0,0 6,6 | side 6,0 0,0 12 m | side 6,6 6,0 12 m | side 0,0 6,6 path]]",
+       "c": "The path is the hypotenuse of a right triangle."
       },
       {
        "w": "$(\\text{path})^2 = 12^2 + 12^2 = 288$",
@@ -2484,6 +2520,10 @@ window.UNITS.f10={
      "p": "A root cannot equal a negative number, so no algebra is needed."
     },
     {
+     "f": "[[plot 0 14 -6 5 | grid | fn (x-3)^0.5 ; 3 14 | ha -4]]",
+     "c": "The graph never comes down to the dashed line $y = -4$."
+    },
+    {
      "w": "A square root is at least $0$",
      "r": "The left side cannot be $-4$.",
      "rules": [
@@ -2600,6 +2640,10 @@ window.UNITS.f10={
      "p": "Test each set by comparing the two shorter squares with the longest."
     },
     {
+     "f": "[[geo auto 240 120 | poly 0,0 35,0 35,12 | side 35,0 0,0 35 | side 35,12 35,0 12 | side 0,0 35,12 37 | rt 35,0 0,0 35,12]]",
+     "c": "The two shorter sides are the legs."
+    },
+    {
      "w": "$12^2 + 35^2 = 1369 = 37^2$",
      "r": "Test the two shorter sides against the longest.",
      "rules": [
@@ -2677,6 +2721,10 @@ window.UNITS.f10={
        "p": "Get the root alone and then square."
       },
       {
+       "f": "[[plot -1 30 -3 5 | fn x^0.5-2 ; 0 29 | ha 3 | guide 25,0 25,3 | pt 25,3 nw (?, 3)]]",
+       "c": ""
+      },
+      {
        "w": "$\\sqrt x = 5$",
        "r": "Add $2$.",
        "m": "M1"
@@ -2736,6 +2784,10 @@ window.UNITS.f10={
         ]
        ],
        "y": "No real number has a negative square or fourth power, so there is no real even root of a negative number."
+      },
+      {
+       "f": "[[plot 0 10 0 7 | grid | fn (3*x-2)^0.5 ; 0.667 10 | fd (x+8)^0.5 ; 0 10 | guide 5,0 5,3.606 | pt 5,3.606 nw]]",
+       "c": "The two graphs meet at $x = 5$."
       },
       {
        "k": "The two insides are $15 - 2$ and $5 + 8$."
@@ -2929,6 +2981,10 @@ window.UNITS.f10={
        "p": "Substitute the length and take the root before doubling."
       },
       {
+       "f": "[[plot 0 10 0 7 | fn 2*x^0.5 ; 0 9 | guide 2.25,0 2.25,3 | guide 0,3 2.25,3 | pt 2.25,3 nw (2.25, ?) | xl length L (m) | yl time T (s)]]",
+       "c": ""
+      },
+      {
        "w": "$T = 2\\sqrt{2.25}$",
        "r": "Substitute $L = 2.25$.",
        "m": "M1"
@@ -2951,6 +3007,10 @@ window.UNITS.f10={
      "sol": [
       {
        "p": "Undo the doubling first, then square."
+      },
+      {
+       "f": "[[plot 0 10 0 7 | fn 2*x^0.5 ; 0 9 | guide 6.25,0 6.25,5 | guide 0,5 6.25,5 | pt 6.25,5 nw (?, 5) | xl length L (m) | yl time T (s)]]",
+       "c": ""
       },
       {
        "w": "$\\sqrt L = 2.5$",
@@ -3032,6 +3092,10 @@ window.UNITS.f10={
        "p": "The ramp is the hypotenuse above a horizontal leg and beside a vertical one."
       },
       {
+       "f": "[[geo auto 260 110 | poly 0,0 8,0 8,1.5 | rt 8,0 0,0 8,1.5 | side 8,0 0,0 8 m | side 8,1.5 8,0 1.5 m | side 0,0 8,1.5 ramp]]",
+       "c": "The ramp is the hypotenuse."
+      },
+      {
        "w": "$(\\text{ramp})^2 = 8^2 + 1.5^2 = 66.25$",
        "r": "Use the Pythagorean theorem.",
        "m": "M1",
@@ -3062,6 +3126,10 @@ window.UNITS.f10={
      "sol": [
       {
        "p": "Now the hypotenuse is known, so subtract squares to find a leg. Let $x$ be the horizontal distance."
+      },
+      {
+       "f": "[[geo auto 260 110 | poly 0,0 9.887,0 9.887,1.5 | rt 9.887,0 0,0 9.887,1.5 | side 9.887,0 0,0 x | side 9.887,1.5 9.887,0 1.5 m | side 0,0 9.887,1.5 10 m]]",
+       "c": "Let $x$ be the horizontal distance. Now the hypotenuse is known."
       },
       {
        "w": "$x^2 = 10^2 - 1.5^2 = 97.75$",

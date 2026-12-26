@@ -230,6 +230,10 @@ window.UNITS.f3={
          "p": "Put the value in and ask whether the statement is true."
         },
         {
+         "f": "[[nl 8 18 1 | (13,oo)]]",
+         "c": "The circle at $13$ is open."
+        },
+        {
          "w": "$13 - 4 = 9$, which is not more than $9$",
          "r": "Put $13$ into the inequality.",
          "m": "A1",
@@ -465,6 +469,10 @@ window.UNITS.f3={
         ]
        ],
        "y": "Both sides move the same distance along the number line, so their order stays."
+      },
+      {
+       "f": "[[nl 1 6 1 | (2.75,oo)]]",
+       "c": "The solutions are to the right of $2\\f34$."
       },
       {
        "k": "A value such as $x = 3$ gives $2.25 > 2$, which is true."
@@ -883,6 +891,10 @@ window.UNITS.f3={
      "sol": [
       {
        "p": "Test the idea on two numbers whose order you know."
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −4 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 −3 | seg 3,-0.15 3,0.15 | name 3,-0.65 −2 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 −1 | seg 6,-0.15 6,0.15 | name 6,-0.65 0 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 1 | seg 9,-0.15 9,0.15 | name 9,-0.65 2 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 3 | seg 12,-0.15 12,0.15 | name 12,-0.65 4 | dot 9,0 | name 9,0.7 2 | dot 10.5,0 | name 10.5,0.7 3 | dot 3,0 | name 3,0.7 −2 | dot 1.5,0 | name 1.5,0.7 −3]]",
+       "c": "$3$ is to the right of $2$, but $-3$ is to the left of $-2$. Changing the signs swaps the order."
       },
       {
        "w": "$2 < 3$ but $-2 > -3$",
@@ -1372,6 +1384,10 @@ window.UNITS.f3={
        "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
       },
       {
+       "f": "[[nl -9 1 1 | (-oo,-4]]]",
+       "c": ""
+      },
+      {
        "k": "At $x = -4$ the left side is exactly $19$."
       }
      ],
@@ -1422,6 +1438,10 @@ window.UNITS.f3={
         ]
        ],
        "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "f": "[[nl -2 9 1 | (3,oo)]]",
+       "c": ""
       },
       {
        "k": "At $x = 4$ the original left side is $2$, below $4$."
@@ -2235,6 +2255,10 @@ window.UNITS.f3={
      "r": "Work out the difference."
     },
     {
+     "f": "[[nl -10 1 1 | (-oo,-5)]]",
+     "c": ""
+    },
+    {
      "k": "Picking $x = -10$ gives $-1$, which is less than $4$."
     }
    ],
@@ -2293,6 +2317,10 @@ window.UNITS.f3={
     {
      "w": "$x < -7$",
      "r": "Work out the quotient."
+    },
+    {
+     "f": "[[nl -13 0 1 | (-oo,-7)]]",
+     "c": ""
     },
     {
      "k": "The value $x = -8$ gives $40$, which is above $35$."
@@ -2361,6 +2389,10 @@ window.UNITS.f3={
       ]
      ],
      "y": "A positive factor stretches the number line without turning it, so the order stays."
+    },
+    {
+     "f": "[[nl -8 3 1 | (-3,oo)]]",
+     "c": ""
     },
     {
      "k": "With $x = 0$ the left side is $7$, greater than $1$."
@@ -2665,6 +2697,10 @@ window.UNITS.f3={
         ]
        ],
        "y": "A positive factor stretches the number line without turning it, so the order stays."
+      },
+      {
+       "f": "[[nl -2 8 1 | [2,oo)]]",
+       "c": ""
       },
       {
        "k": "At $x = 2$ both sides are $-1$."
@@ -3074,6 +3110,10 @@ window.UNITS.f3={
      "y": "Both sides move the same distance along the number line, so their order stays."
     },
     {
+     "f": "[[nl -2 9 1 | [4,oo)]]",
+     "c": ""
+    },
+    {
      "w": "$5 \\ge 4$",
      "r": "Check each number against $n \\ge 4$."
     },
@@ -3404,6 +3444,10 @@ window.UNITS.f3={
        "m": "A1"
       },
       {
+       "f": "[[nl 200 600 50 | [350,oo)]]",
+       "c": ""
+      },
+      {
        "k": "Saving exactly $350$ more gives the $600$ baht needed."
       }
      ],
@@ -3534,6 +3578,10 @@ window.UNITS.f3={
         ]
        ],
        "y": "A positive factor stretches the number line without turning it, so the order stays."
+      },
+      {
+       "f": "[[nl 0 13 1 | (0,9]]]",
+       "c": "The width must also be more than $0$."
       },
       {
        "k": "Width $9$ and length $15$ use all $48$ m."
@@ -3781,6 +3829,10 @@ window.UNITS.f3={
      "sol": [
       {
        "p": "Put in the number of cookies and solve for the brownies."
+      },
+      {
+       "f": "[[plot 0 50 0 30 | half -0.6,24 >= | guide 15,0 15,15 | guide 0,15 15,15 | pt 15,15 ne (15, ?) | xl cookies | yl brownies]]",
+       "c": "Go up from $15$ cookies to the edge of the region."
       },
       {
        "w": "$25y \\ge 600 - 15(15) = 375$",

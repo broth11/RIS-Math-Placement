@@ -45,6 +45,7 @@ A student graphs $x < -2$ by shading to the right of $-2$. What is wrong?
 ?? 14-4>9
 (b) [1] Is $13$ a solution?
 ~plan Put the value in and ask whether the statement is true.
+>> [[nl 8 18 1 | (13,oo)]] || The circle at $13$ is open.
 >> $13 - 4 = 9$, which is not more than $9$ || Put $13$ into the inequality. || A1
 ~rule Solution of an inequality | $n = 13$
 ~check The next whole number, $14$, gives $10$ and does work.
@@ -101,6 +102,7 @@ To solve $x - \dfrac{3}{4} > 2$,
 - reverse the sign :: Adding never reverses the sign. ::: Turned the sign although nothing negative multiplies or divides.
 ~plan Look at what is done to $x$ and do the opposite to both sides.
 >> $x > 2 + \dfrac34$ || Undo the subtraction.
+>> [[nl 1 6 1 | (2.75,oo)]] || The solutions are to the right of $2\f34$.
 ~rule Adding to both sides | add $\tfrac34$
 ~check A value such as $x = 3$ gives $2.25 > 2$, which is true.
 @@mcq Key idea
@@ -194,6 +196,7 @@ When do you reverse the inequality sign?
 - When dividing by a positive number :: Order is kept. ::: Reversed for a division that keeps the order.
 - When the answer is negative :: The sign of the answer does not matter. ::: Looked at the sign of the answer, not of the number used.
 ~plan Test the idea on two numbers whose order you know.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −4 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 −3 | seg 3,-0.15 3,0.15 | name 3,-0.65 −2 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 −1 | seg 6,-0.15 6,0.15 | name 6,-0.65 0 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 1 | seg 9,-0.15 9,0.15 | name 9,-0.65 2 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 3 | seg 12,-0.15 12,0.15 | name 12,-0.65 4 | dot 9,0 | name 9,0.7 2 | dot 10.5,0 | name 10.5,0.7 3 | dot 3,0 | name 3,0.7 −2 | dot 1.5,0 | name 1.5,0.7 −3]] || $3$ is to the right of $2$, but $-3$ is to the left of $-2$. Changing the signs swaps the order.
 >> $2 < 3$ but $-2 > -3$ || Test with two numbers.
 ~rule Multiplying by a negative number | $c = -1$
 ~check On a number line $-2$ lies to the right of $-3$.
@@ -303,6 +306,7 @@ To solve $7 - 3x \ge 19$,
 - reverse the sign first :: Reverse only when dividing by $-3$. ::: Turned the symbol before any negative multiplier was used.
 ~plan Clear the added number first, then deal with the coefficient of $x$.
 >> $-3x \ge 12$, so $x \le -4$ || Subtract $7$, then divide by $-3$.
+>> [[nl -9 1 1 | (-oo,-4]]]
 ~rule Multiplying by a negative number | dividing by $-3$
 ~check At $x = -4$ the left side is exactly $19$.
 ?? 7-3*(-4)>=19
@@ -314,6 +318,7 @@ A student expands $-2(x - 5) < 4$ as $-2x - 10 < 4$. What is wrong?
 - Nothing is wrong :: A negative times a negative is positive. ::: Missed the sign of the second product.
 ~plan Expanding multiplies both terms in the bracket by $-2$, signs included.
 >> $-2x + 10 < 4$, so $x > 3$ || Multiply out with signs, then solve.
+>> [[nl -2 9 1 | (3,oo)]]
 ~rule Distributive property | $-2$ multiplies $x$ and $-5$
 ~check At $x = 4$ the original left side is $2$, below $4$.
 ?? -2*(4-5)<4

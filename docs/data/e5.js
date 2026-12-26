@@ -1278,6 +1278,10 @@ window.UNITS.e5={
        "p": "The variables have vanished. Ask whether what remains is true or false."
       },
       {
+       "f": "[[plot -4 5 -3 7 | grid | fn x+2 | fd x+2 | pt 0,2 se | pt 2,4 se]]",
+       "c": "For example, the two equations give the same line. Every point on it works."
+      },
+      {
        "w": "$0 = 0$ is always true",
        "r": "Nothing restricts the value of $x$."
       },
@@ -1724,6 +1728,10 @@ window.UNITS.e5={
      "p": "Compare the slopes and then the intercepts."
     },
     {
+     "f": "[[plot -4 4 -5 7 | grid | fn 2*x+3 | fd 2*x-1 | tag 1,5 w 2x + 3 | tag 2,3 se 2x − 1]]",
+     "c": "Parallel lines never meet."
+    },
+    {
      "w": "Same slope $2$, different intercepts $3$ and $-1$",
      "r": "Parallel lines never meet.",
      "rules": [
@@ -1851,6 +1859,10 @@ window.UNITS.e5={
        "m": "A1"
       },
       {
+       "f": "[[plot -3 8 -5 9 | grid | fn 2*x-3 | fd -1.5*x+7.5 | pt 3,3 e (3, 3)]]",
+       "c": "The graphs meet at the same point."
+      },
+      {
        "k": "In the second equation, three $3$s and two $3$s make $15$."
       }
      ],
@@ -1899,6 +1911,10 @@ window.UNITS.e5={
        "m": "A1"
       },
       {
+       "f": "[[plot -1 10 -5 8 | grid | fn -0.666667*x+5.33333 | fd 1.33333*x-4.66667 | pt 5,2 e (5, 2)]]",
+       "c": "The graphs meet at the same point."
+      },
+      {
        "k": "The second equation agrees: $4(5) - 3(2) = 14$."
       }
      ],
@@ -1930,6 +1946,10 @@ window.UNITS.e5={
        "w": "$4x - 2y = 6$ gives $y = 2x - 3$",
        "r": "Solve the first equation for $y$.",
        "m": "M1"
+      },
+      {
+       "f": "[[plot -3 6 -7 7 | grid | fn 2*x-3 | fd 2*x-3]]",
+       "c": "The two equations draw the same line."
       },
       {
        "w": "Infinitely many",
@@ -1970,6 +1990,10 @@ window.UNITS.e5={
         ]
        ],
        "y": "Parallel lines rise by the same amount for each step across, so they never get closer or farther apart."
+      },
+      {
+       "f": "[[plot -4 6 -7 8 | grid | fn 2*x-3 | fd 2*x+1]]",
+       "c": "Parallel lines never meet."
       },
       {
        "w": "For example, $y = 2x + 1$",
@@ -2035,6 +2059,10 @@ window.UNITS.e5={
      "sol": [
       {
        "p": "The letter $y$ is already on its own, so substitute for it."
+      },
+      {
+       "f": "[[geo auto 240 130 | seg -4,0 4,0 | seg 0,0 1.928,2.298 | ang 0,0 4,0 1.928,2.298 x | ang 0,0 1.928,2.298 -4,0 3x − 20]]",
+       "c": "The two angles make a straight line."
       },
       {
        "w": "$x + (3x - 20) = 180$",
@@ -2113,6 +2141,10 @@ window.UNITS.e5={
        "p": "Tom catches Lin when both are the same distance from the start."
       },
       {
+       "f": "[[plot 0 16 0 100 | seg 0,20 16,84 | seg 0,0 16,96 | pt 10,60 se (?, 60) | tag 3,32 nw Lin | tag 3,18 se Tom | xl time (s) | yl distance (m)]]",
+       "c": "Tom catches Lin where the lines cross."
+      },
+      {
        "w": "$6t = 4t + 20$",
        "r": "Set the two distances equal.",
        "m": "M1"
@@ -2143,6 +2175,10 @@ window.UNITS.e5={
      "sol": [
       {
        "p": "Compare the two equations if the speeds were equal."
+      },
+      {
+       "f": "[[plot 0 14 0 110 | seg 0,20 14,104 | seg 0,0 14,84 | tag 5,50 nw Lin | tag 7,42 se Tom | xl time (s) | yl distance (m)]]",
+       "c": "With equal speeds, the gap stays at $20$ m."
       },
       {
        "w": "The lines $d = 6t + 20$ and $d = 6t$ are parallel",
@@ -2215,6 +2251,10 @@ window.UNITS.e5={
     {
      "w": "$3 = 2(1) + 1$ and $1 + 3 = 4$",
      "r": "Substitute $x = 1$ and $y = 3$."
+    },
+    {
+     "f": "[[plot -3 5 -3 8 | grid | fn 2*x+1 | fd -1*x+4 | pt 1,3 e (1, 3)]]",
+     "c": "The two lines meet at $(1, 3)$."
     },
     {
      "k": "Both statements are true, so $(1, 3)$ is on both lines."
@@ -2505,6 +2545,10 @@ window.UNITS.e5={
        "p": "Name the two numbers, then write one equation for each sentence."
       },
       {
+       "f": "[[geo auto 340 150 | poly 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 x | name -1.15,0.6 one | poly 0,-1.75 1.5,-1.75 1.5,-0.55 0,-0.55 | name 0.75,-1.15 x | poly 1.5,-1.75 3,-1.75 3,-0.55 1.5,-0.55 | name 2.25,-1.15 x | part 3,-1.75 4.5,-1.75 4.5,-0.55 3,-0.55 | name 3.75,-1.15 3 | name -1.15,-1.15 other]]",
+       "c": "The second number is two copies of the first, and $3$ more."
+      },
+      {
        "w": "$y = 2x + 3$",
        "r": "Let $x$ be the smaller number and $y$ the larger.",
        "m": "M1"
@@ -2602,6 +2646,10 @@ window.UNITS.e5={
        "p": "Compare the fixed fee and the price per minute of the two plans."
       },
       {
+       "f": "[[plot 0 60 0 550 | step 10 100 | fn 200+5*x | fd 150+5*x | tag 20,300 nw A | tag 30,300 se B | xl minutes | yl cost (baht)]]",
+       "c": "The lines are parallel, $50$ baht apart."
+      },
+      {
        "w": "Same slope $5$, different fixed fees",
        "r": "Compare the two expressions.",
        "m": "M1",
@@ -2632,6 +2680,10 @@ window.UNITS.e5={
      "sol": [
       {
        "p": "The new price per minute is unknown, but the two costs must agree at $25$ minutes."
+      },
+      {
+       "f": "[[plot 0 45 0 500 | step 5 100 | fn 200+5*x | fd 150+7*x | pt 25,325 se (25, 325) | tag 6,230 nw A | tag 10,220 se slope k | xl minutes | yl cost (baht)]]",
+       "c": "Let $k$ be the new price per minute. A steeper plan B can catch plan A."
       },
       {
        "w": "$150 + 25k = 200 + 5(25)$",
@@ -2702,6 +2754,10 @@ window.UNITS.e5={
      "sol": [
       {
        "p": "The area needs both sides, so solve the system first."
+      },
+      {
+       "f": "[[geo auto 260 130 | poly 0,0 17,0 17,6 0,6 | side 17,0 0,0 2w + 5 | side 17,6 17,0 w]]",
+       "c": "Write both sides with $w$."
       },
       {
        "w": "$2(2w + 5) + 2w = 46$",

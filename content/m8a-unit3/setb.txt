@@ -21,6 +21,7 @@ Which number is a solution of $n - 6 \ge -2$?
 ~plan Solve once, then compare each option with the answer.
 >> $n \ge 4$ || Add $6$ to both sides.
 ~rule Adding to both sides | add $6$
+>> [[nl -2 9 1 | [4,oo)]]
 >> $5 \ge 4$ || Check each number against $n \ge 4$.
 ~check Putting $5$ back gives $-1$, which is at least $-2$.
 ?? 5-6>=-2 and not 3-6>=-2
@@ -94,6 +95,7 @@ Ploy has $250$ baht and needs at least $600$ baht for a game.
 >> $a \ge 600 - 250$ || Subtract $250$ from both sides. || M1
 ~rule Adding to both sides | subtract $250$
 >> $a \ge 350$ baht || Work out the difference. || A1
+>> [[nl 200 600 50 | [350,oo)]]
 ~check Saving exactly $350$ more gives the $600$ baht needed.
 = $a \ge 350$
 ?? 600-250==350
@@ -125,6 +127,7 @@ A rectangular pen is $6$ m longer than it is wide. You have at most $48$ m of fe
 (b) [1] Find the greatest possible width.
 ~plan Solve the inequality and take its largest value.
 >> $w \le 9$, so $9$ m || Subtract $12$, then divide by $4$. || A1
+>> [[nl 0 13 1 | (0,9]]] || The width must also be more than $0$.
 ~rule Multiplying by a positive number | dividing by $4$
 ~check Width $9$ and length $15$ use all $48$ m.
 = $9$ m
@@ -188,6 +191,7 @@ A club sells $x$ cookies at $15$ baht and $y$ brownies at $25$ baht. It wants to
 [[plot 0 50 0 30 | grid | half -0.6,24 >= | pt 40,0 n (40, 0) | pt 0,24 ne (0, 24) | xl cookies | yl brownies]]
 
 ~plan Put in the number of cookies and solve for the brownies.
+>> [[plot 0 50 0 30 | half -0.6,24 >= | guide 15,0 15,15 | guide 0,15 15,15 | pt 15,15 ne (15, ?) | xl cookies | yl brownies]] || Go up from $15$ cookies to the edge of the region.
 >> $25y \ge 600 - 15(15) = 375$ || Put $x = 15$ into the inequality. || M1
 ~rule Adding to both sides | subtract $225$
 >> $y \ge 15$, so $15$ brownies || Divide both sides by $25$. || A1

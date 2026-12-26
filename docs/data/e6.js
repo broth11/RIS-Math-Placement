@@ -49,6 +49,10 @@ window.UNITS.e6={
        "p": "Recall which side of a pairing is restricted: what goes in, or what comes out."
       },
       {
+       "f": "[[map 1 2 3 | 4 5 | 1>4 2>4 3>5 | Input ; Output]]",
+       "c": "One arrow leaves each input. Two inputs may share an output."
+      },
+      {
        "w": "Each input gives one output",
        "r": "Recall the definition of a function.",
        "rules": [
@@ -273,6 +277,10 @@ window.UNITS.e6={
          "m": "A1"
         },
         {
+         "f": "[[map 0 2 5 | -2 4 13 | 0>-2 2>4 5>13 | Input ; Output]]",
+         "c": ""
+        },
+        {
          "k": "From input $2$ to $5$ is $3$ steps, and the output rises $9$, which is $3$ per step."
         }
        ],
@@ -327,6 +335,10 @@ window.UNITS.e6={
        "sol": [
         {
          "p": "To show something is not a function, one input with two outputs is enough."
+        },
+        {
+         "f": "[[map 13 14 | 150 158 163 | 13>150 13>158 14>163 | Age ; Height (cm)]]",
+         "c": "For example, two arrows leave the age $13$."
         },
         {
          "w": "Two students aged $13$ can have different heights",
@@ -439,6 +451,10 @@ window.UNITS.e6={
        "p": "Rate of change says how much $f$ grows for each step of $1$ in $x$."
       },
       {
+       "f": "[[plot -1 5 -2 17 | grid | fn 2*x+7 | slope 0,7 3,13 | pt 0,7 nw (0, 7) | pt 3,13 nw (3, 13)]]",
+       "c": "The rate of change is the rise divided by the run."
+      },
+      {
        "w": "$\\dfrac{13 - 7}{3 - 0} = 2$",
        "r": "Divide the change in $f$ by the change in $x$.",
        "rules": [
@@ -541,6 +557,10 @@ window.UNITS.e6={
      "sol": [
       {
        "p": "A linear rule needs a slope and a starting value. Ask which one the table shows directly."
+      },
+      {
+       "f": "[[plot -1 5 -2 19 | grid | fn 4*x+1 | slope 2,9 3,13 | pt 2,9 nw (2, 9) | pt 3,13 nw (3, 13)]]",
+       "c": "One step across goes up $4$."
       },
       {
        "w": "$13 - 9 = 4$, so $m = 4$",
@@ -647,6 +667,10 @@ window.UNITS.e6={
          "p": "Read the starting amount on the vertical axis, then find how fast the water level falls."
         },
         {
+         "f": "[[plot 0 9 0 100 | fn -10*x+80 | slope 0,80 6,20 | pt 0,80 ne (0, 80) | pt 6,20 ne (6, 20) | xl time (min) | yl water (L)]]",
+         "c": ""
+        },
+        {
          "w": "$\\dfrac{20 - 80}{6 - 0} = -10$, start $80$",
          "r": "Read two points and find the slope.",
          "m": "M1",
@@ -685,6 +709,10 @@ window.UNITS.e6={
        "sol": [
         {
          "p": "An empty tank holds no water. Put that into the function and solve for the time."
+        },
+        {
+         "f": "[[plot 0 9 0 100 | fn 80-10*x ; 0 8 | pt 8,0 ne (?, 0) | xl time (min) | yl water (L)]]",
+         "c": "The tank is empty where the line meets the time axis."
         },
         {
          "w": "$0 = 80 - 10t$",
@@ -1233,6 +1261,10 @@ window.UNITS.e6={
        "p": "Increasing is about how $y$ changes while you move to the right."
       },
       {
+       "f": "[[plot 0 8 0 8 | fn 1+0.12*x^2 ; 0 7 | pt 2,1.48 nw | pt 6,5.32 nw | noxt | noyt]]",
+       "c": "Move to the right and the graph goes up."
+      },
+      {
        "w": "Increasing means rising to the right",
        "r": "Read the graph from left to right.",
        "rules": [
@@ -1404,6 +1436,10 @@ window.UNITS.e6={
        "sol": [
         {
          "p": "Rate of change is the slope of that part, so use its two end points."
+        },
+        {
+         "f": "[[plot 0 9 0 40 | seg 0,20 3,32 | seg 3,32 5,32 | seg 5,32 8,23 | slope 5,32 8,23 | pt 5,32 ne (5, 32) | pt 8,23 ne (8, 23) | xl time (hours) | yl temperature (°C)]]",
+         "c": ""
         },
         {
          "w": "$\\dfrac{23 - 32}{8 - 5}$",
@@ -1833,6 +1869,10 @@ window.UNITS.e6={
        "p": "Compare the first numbers of the four pairs."
       },
       {
+       "f": "[[map 2 3 4 5 | 5 7 9 11 | 2>5 3>7 4>9 5>11 | Input ; Output]]",
+       "c": ""
+      },
+      {
        "w": "Each input has one output",
        "r": "Check that no input is repeated with a different output.",
        "m": "M1",
@@ -1881,6 +1921,10 @@ window.UNITS.e6={
        "w": "For example, $(2, 8)$",
        "r": "$2$ would then have outputs $5$ and $8$.",
        "m": "A1"
+      },
+      {
+       "f": "[[map 2 3 4 5 | 5 8 7 9 11 | 2>5 2>8 3>7 4>9 5>11 | Input ; Output]]",
+       "c": "Now two arrows leave $2$."
       },
       {
        "k": "A new input such as $(6, 13)$ would not break it, so the input must be an old one."
@@ -1951,6 +1995,10 @@ window.UNITS.e6={
        "p": "The volume is known, so solve for the time."
       },
       {
+       "f": "[[plot 0 11 0 220 | fn 40+15*x | guide 8,0 8,160 | guide 0,160 8,160 | pt 8,160 nw (?, 160) | xl time (min) | yl volume (L)]]",
+       "c": ""
+      },
+      {
        "w": "$160 = 15t + 40$",
        "r": "Set $V = 160$.",
        "m": "M1"
@@ -2011,6 +2059,10 @@ window.UNITS.e6={
      "sol": [
       {
        "p": "Work out each function at the same input, then compare."
+      },
+      {
+       "f": "[[plot -1 5 -2 14 | grid | fn 4*x-1 | dots 0,1 1,2 2,5 3,10 | pt 3,11 nw A | tag 3,10 e B]]",
+       "c": "Function A is the line. Function B is the separate points."
       },
       {
        "w": "$A$: $4(3) - 1 = 11$. $B$: $10$.",
@@ -2175,6 +2227,10 @@ window.UNITS.e6={
      "sol": [
       {
        "p": "Equal cost means the two expressions have the same value."
+      },
+      {
+       "f": "[[plot 0 16 0 2400 | step 2 400 | fn 500+100*x | fd 150*x | pt 10,1500 se (?, 1500) | tag 4,900 nw A | tag 4,600 se B | xl visits | yl cost (baht)]]",
+       "c": "The costs are equal where the lines cross."
       },
       {
        "w": "$100v + 500 = 150v$",
@@ -2704,6 +2760,10 @@ window.UNITS.e6={
        "m": "M1"
       },
       {
+       "f": "[[plot 0 9 0 36 | fn 30-4*x ; 0 7.5 | pt 0,30 ne (0, 30) | pt 7.5,0 ne (7.5, 0) | xl time (hours) | yl height (cm)]]",
+       "c": "The graph stops when the candle has burned away."
+      },
+      {
        "w": "$0 \\le t \\le 7.5$",
        "r": "Time starts at $0$ and ends when the candle is gone.",
        "m": "A1"
@@ -2764,6 +2824,10 @@ window.UNITS.e6={
        "w": "$P = 4, 8, 12$ and $A = 1, 4, 9$",
        "r": "Work out both for each side length.",
        "m": "M1"
+      },
+      {
+       "f": "[[plot 0 5 0 18 | fn 4*x ; 0 4.4 | fd x^2 ; 0 4.2 | dots 1,4 2,8 3,12 1,1 2,4 3,9 | tag 2,8 nw P | tag 3,9 se A | xl s]]",
+       "c": "The points for $P$ are on a straight line. The points for $A$ are on a curve."
       },
       {
        "w": "Only $P$ is linear",
@@ -2925,6 +2989,10 @@ window.UNITS.e6={
        "p": "The same number of pages means the two expressions are equal."
       },
       {
+       "f": "[[plot 0 9 0 110 | fn 12*x | fd 10+10*x | pt 5,60 se (?, 60) | tag 2,24 se A | tag 2,30 nw B | xl time (min) | yl pages]]",
+       "c": ""
+      },
+      {
        "w": "$12t = 10t + 10$",
        "r": "Set the two equal.",
        "m": "M1"
@@ -3034,6 +3102,10 @@ window.UNITS.e6={
      "sol": [
       {
        "p": "Find which step each time belongs to, taking care at the ends."
+      },
+      {
+       "f": "[[plot 0 5 0 100 | seg 0,20 1,20 oc | seg 1,40 2,40 oc | seg 2,60 3,60 oc | seg 3,80 4,80 oc | guide 2.5,0 2.5,60 | pt 2.5,60 n 2.5 h | tag 3,60 e 3 h | xl time (hours) | yl fee (baht)]]",
+       "c": "The filled end of a step belongs to it, so exactly $3$ hours is still on the third step."
       },
       {
        "w": "$2.5$ hours: $60$ baht",

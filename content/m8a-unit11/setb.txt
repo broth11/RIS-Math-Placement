@@ -101,6 +101,7 @@ The cost $y$ baht of rice varies directly with the mass $x$ kg. $5$ kg costs $17
 ?? R(175,5)==35
 (b) [1] Find the cost of $12$ kg.
 ~plan Substitute the mass into the equation.
+>> [[plot 0 15 0 600 | fn 35*x | guide 12,0 12,420 | guide 0,420 12,420 | pt 12,420 nw (12, ?) | xl rice (kg) | yl cost (baht)]]
 >> $y = 35 \cdot 12 = 420$ baht || Substitute $x = 12$. || A1
 ~skip rule: substitution
 ~check Ten kilograms cost $350$ baht, and two more cost $70$ baht.
@@ -133,6 +134,7 @@ Let $f(x) = x^2 + 3$ for $x \ge 0$.
 
 (a) [3] Find $f^{-1}(x)$ and state its domain.
 ~plan Swap $x$ and $y$, solve, and use the restriction to choose the root.
+>> [[plot -1 9 -1 9 | grid | fn x^2+3 ; 0 2.44 | fn (x-3)^0.5 ; 3 9 | fd x | pt 0,3 e (0, 3) | pt 3,0 ne (3, 0)]] || The inverse is the reflection in the dashed line $y = x$. It starts at $x = 3$.
 >> $x = y^2 + 3$ || Swap $x$ and $y$. || M1
 ~rule Inverse points | $(0, 3)$ on $f$ becomes $(3, 0)$
 >> $f^{-1}(x) = \sqrt{x - 3}$ || Subtract $3$ and take the positive square root, since $y \ge 0$. || A1
@@ -209,12 +211,14 @@ A town is $240$ km away. The travel time is $t$ hours at a speed of $s$ km/h.
 ~plan Time is distance divided by speed, and the distance is fixed.
 >> $t = \dfrac{240}{s}$ || Time is distance divided by speed. || M1
 ~rule Speed | rearranged, time is distance over speed
+>> [[plot 0 130 0 12 | fn 240/x ; 20 125 | guide 60,0 60,4 | guide 0,4 60,4 | pt 60,4 ne (60, ?) | xl speed s (km/h) | yl time t (h)]]
 >> $4$ hours || Put $s = 60$ into the equation. || A1
 ~check Four hours at $60$ km/h cover $240$ km.
 = $t = \dfrac{240}{s}$, $4$ hours
 ?? R(240,60)==4
 (b) [2] What speed gets there in $3$ hours?
 ~plan Put the wanted time in and solve for the speed.
+>> [[plot 0 130 0 12 | fn 240/x ; 20 125 | guide 80,0 80,3 | guide 0,3 80,3 | pt 80,3 ne (?, 3) | xl speed s (km/h) | yl time t (h)]]
 >> $3s = 240$ || Put $t = 3$ into the equation and multiply by $s$. || M1
 >> $80$ km/h || Divide both sides by $3$. || A1
 ~skip rule: solving a one step equation
@@ -244,6 +248,7 @@ Printer A prints a report in $10$ minutes. With printer B as well, it takes $6$ 
 ?? R(1,10)+R(1,15)==R(1,6)
 (b) [2] Find $b$.
 ~plan Subtract the rate of printer A from the joint rate to leave the rate of B.
+>> [[geo auto 320 110 | part 0,0 7.2,0 7.2,1.3 0,1.3 | poly 7.2,0 12,0 12,1.3 7.2,1.3 | name 3.6,0.65 A prints 6/10 | name 9.6,0.65 B prints the rest | dim 0,1.3 12,1.3 the report after 6 minutes | seg 6,2.575 6,2.575]] || In $6$ minutes printer A does $\f{6}{10}$ of the work.
 >> $\dfrac1b = \dfrac16 - \dfrac{1}{10} = \dfrac{1}{15}$ || Subtract over the denominator $30$. || M1
 ~rule Adding fractions | $\dfrac{5}{30} - \dfrac{3}{30} = \dfrac{2}{30}$
 >> $b = 15$ minutes || Take the reciprocal. || A1

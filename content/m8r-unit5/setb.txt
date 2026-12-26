@@ -29,6 +29,7 @@ The graph shows two lines.
 One number is $3$ more than twice another. Their sum is $27$.
 (a) [4] Find the two numbers using a system.
 ~plan Name the two numbers, then write one equation for each sentence.
+>> [[geo auto 340 150 | poly 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 x | name -1.15,0.6 one | poly 0,-1.75 1.5,-1.75 1.5,-0.55 0,-0.55 | name 0.75,-1.15 x | poly 1.5,-1.75 3,-1.75 3,-0.55 1.5,-0.55 | name 2.25,-1.15 x | part 3,-1.75 4.5,-1.75 4.5,-0.55 3,-0.55 | name 3.75,-1.15 3 | name -1.15,-1.15 other]] || The second number is two copies of the first, and $3$ more.
 >> $y = 2x + 3$ || Let $x$ be the smaller number and $y$ the larger. || M1
 >> $x + y = 27$ || Write the second sentence. || M1
 >> $x + 2x + 3 = 27$, so $x = 8$ || Substitute and solve. || A1
@@ -54,6 +55,7 @@ Three coffees and two cakes cost $255$ baht. Five coffees and two cakes cost $36
 Plan A costs $200 + 5x$ baht and plan B costs $150 + 5x$ baht for $x$ minutes.
 (a) [2] Do the two plans ever cost the same? Explain.
 ~plan Compare the fixed fee and the price per minute of the two plans.
+>> [[plot 0 60 0 550 | step 10 100 | fn 200+5*x | fd 150+5*x | tag 20,300 nw A | tag 30,300 se B | xl minutes | yl cost (baht)]] || The lines are parallel, $50$ baht apart.
 >> Same slope $5$, different fixed fees || Compare the two expressions. || M1
 ~rule Parallel lines | both slopes are $5$
 >> No || The lines are parallel, so plan B is always $50$ baht cheaper. || R1
@@ -63,6 +65,7 @@ Plan A costs $200 + 5x$ baht and plan B costs $150 + 5x$ baht for $x$ minutes.
 ?? 200-150==50
 (b) [2] Plan B changes its price per minute so that the plans cost the same after $25$ minutes. What is the new price per minute?
 ~plan The new price per minute is unknown, but the two costs must agree at $25$ minutes.
+>> [[plot 0 45 0 500 | step 5 100 | fn 200+5*x | fd 150+7*x | pt 25,325 se (25, 325) | tag 6,230 nw A | tag 10,220 se slope k | xl minutes | yl cost (baht)]] || Let $k$ be the new price per minute. A steeper plan B can catch plan A.
 >> $150 + 25k = 200 + 5(25)$ || Let $k$ be plan B's new price per minute. || M1
 >> $k = 7$ baht || Solve $25k = 175$. || A1
 ~skip rule: these set the costs equal and solve
@@ -84,6 +87,7 @@ The perimeter of a rectangle is $46$ cm. The length is $5$ cm more than twice th
 = $2l + 2w = 46$, $l = 2w + 5$
 (b) [3] Find the area of the rectangle.
 ~plan The area needs both sides, so solve the system first.
+>> [[geo auto 260 130 | poly 0,0 17,0 17,6 0,6 | side 17,0 0,0 2w + 5 | side 17,6 17,0 w]] || Write both sides with $w$.
 >> $2(2w + 5) + 2w = 46$ || Substitute the second equation into the first. || M1
 >> $w = 6$ and $l = 17$ || Solve $6w = 36$, then find $l$. || A1
 >> Area $= 17 \times 6 = 102$ cm² || Multiply length by width. || A1

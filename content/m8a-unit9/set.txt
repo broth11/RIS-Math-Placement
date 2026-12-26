@@ -21,6 +21,7 @@ The solutions of $x^2 = 81$ are
 - there are none :: $81$ is positive, so there are two. ::: Mixed up this equation with $x^2 = -81$.
 ~plan Two numbers, one positive and one negative, have the same square.
 >> $x = \pm\sqrt{81} = \pm 9$ || Take both square roots.
+>> [[nl -10 10 1 | {-9} U {9}]]
 ~rule Solving with even powers | $81$ is greater than $0$
 ~check Multiplying $-9$ by itself gives $81$, so the negative root is genuine.
 ?? 9**2==81 and (-9)**2==81
@@ -31,6 +32,7 @@ Which number must be added to $x^2 + 14x$ to make a perfect square trinomial?
 - $7$ :: Square the $7$. ::: Stopped after halving, before squaring.
 - $196$ :: Halve $14$ before you square. ::: Squared $14$ without halving it.
 ~plan Halve the coefficient of $x$, then square that half.
+>> [[area x 7 | x 7 | x² 7x ; 7x ?]] || Share $14x$ between two boxes. The corner is missing.
 >> $\left(\dfrac{14}{2}\right)^2 = 7^2 = 49$ || Halve $14$ and square the result.
 ~rule Completing the square | the number on $x$ is $14$
 ~check Expanding $(x + 7)^2$ gives back $x^2 + 14x + 49$.
@@ -43,6 +45,7 @@ How many real solutions does $x^2 + 2x + 7 = 0$ have?
 - three :: A quadratic has at most two. ::: A quadratic never has three roots.
 ~plan Find the sign of the discriminant. No solving is needed.
 >> $b^2 - 4ac = 2^2 - 4(1)(7) = -24$ || Substitute $a = 1$, $b = 2$ and $c = 7$.
+>> [[plot -5 3 -1 13 | grid | fn x^2+2*x+7 | pt -1,6 se]] || The graph never reaches the $x$-axis, so there is no real solution.
 ~rule Discriminant test | the value is negative
 ~check The function equals $(x + 1)^2 + 6$, which is never below $6$.
 ?? 4-28==-24
@@ -73,6 +76,7 @@ How many solutions does the system $y = x^2$ and $y = 2x - 1$ have?
 (a) [3] Solve $2(x - 3)^2 = 50$.
 ~plan Clear the $2$ so that the squared bracket stands alone.
 >> $(x - 3)^2 = 25$ || Divide both sides by $2$. || M1
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −3 | seg 1,-0.15 1,0.15 | name 1,-0.65 −2 | seg 2,-0.15 2,0.15 | name 2,-0.65 −1 | seg 3,-0.15 3,0.15 | name 3,-0.65 0 | seg 4,-0.15 4,0.15 | name 4,-0.65 1 | seg 5,-0.15 5,0.15 | name 5,-0.65 2 | seg 6,-0.15 6,0.15 | name 6,-0.65 3 | seg 7,-0.15 7,0.15 | name 7,-0.65 4 | seg 8,-0.15 8,0.15 | name 8,-0.65 5 | seg 9,-0.15 9,0.15 | name 9,-0.65 6 | seg 10,-0.15 10,0.15 | name 10,-0.65 7 | seg 11,-0.15 11,0.15 | name 11,-0.65 8 | seg 12,-0.15 12,0.15 | name 12,-0.65 9 | arr 6,0.75 11,0.75 | name 8.5,1.25 5 | dot 6,0 | dot 11,0 | dot 1,0 | arr 6,0.75 1,0.75 | name 3.5,1.25 5]] || $x$ is $5$ away from $3$, on either side.
 >> $x - 3 = \pm 5$ || Take both square roots. || M1
 ~rule Solving with even powers | the bracket is the squared quantity
 >> $x = 8$ or $x = -2$ || Add $3$. || A1
@@ -82,6 +86,7 @@ How many solutions does the system $y = x^2$ and $y = 2x - 1$ have?
 @@frq 3 | On-level | Make a square
 (a) [3] Solve $x^2 + 10x = 11$ by completing the square.
 ~plan The number on $x^2$ is already $1$, so add the square of half of $10$.
+>> [[area x 5 | x 5 | x² 5x ; 5x ?]] || Share $10x$ between two boxes. The missing corner is $5 \times 5$.
 >> $x^2 + 10x + 25 = 11 + 25$ || Add the square of half of $10$ to both sides. || M1
 ~rule Completing the square | the number on $x$ is $10$
 >> $(x + 5)^2 = 36$ || Write the left side as a square. || M1
@@ -96,6 +101,7 @@ How many solutions does the system $y = x^2$ and $y = 2x - 1$ have?
 ~rule Quadratic formula | $a = 2$, $b = -5$, $c = -1$
 >> $x = \dfrac{5 \pm \sqrt{33}}{4}$ || Simplify under the root. || A1
 >> $x = 2.69$ or $x = -0.19$ || Work out both values. || A1
+>> [[plot -2 5 -6 8 | grid | fn 2*x^2-5*x-1 | pt -0.186,0 sw −0.19 | pt 2.686,0 se 2.69]] || The graph crosses the $x$-axis at the two solutions.
 ~check The two answers add to $2.5$, which is $5$ divided by $2$.
 = $x = 2.69$ or $x = -0.19$
 ?? near(((5+sqrt(33))/4).evalf(),2.69) and near(((5-sqrt(33))/4).evalf(),-0.186)
@@ -118,6 +124,7 @@ The height in meters of a ball after $t$ seconds is $h = -5t^2 + 10t + 15$.
 
 (a) [2] When does the ball hit the ground?
 ~plan Ground level is $h = 0$, and a common factor makes the equation easy.
+>> [[plot 0 4 0 25 | fn -5*x^2+10*x+15 ; 0 3 | pt 0,15 nw | pt 3,0 ne (?, 0) | xl t (s) | yl h (m)]]
 >> $-5(t - 3)(t + 1) = 0$ || Set $h = 0$ and factor. || M1
 ~rule Zero product property | $t = 3$ or $t = -1$
 >> $t = 3$ s || Time cannot be negative. || A1
@@ -126,6 +133,7 @@ The height in meters of a ball after $t$ seconds is $h = -5t^2 + 10t + 15$.
 ?? -45+30+15==0
 (b) [2] Find the greatest height.
 ~plan The highest point is the vertex, found from the axis.
+>> [[plot 0 4 0 25 | fn -5*x^2+10*x+15 ; 0 3 | va 1 | pt 1,20 ne (?, ?) | xl t (s) | yl h (m)]] || The highest point is on the axis of symmetry.
 >> $t = -\dfrac{10}{2(-5)} = 1$ || Find the axis of symmetry. || M1
 ~rule Axis of symmetry | $a = -5$, $b = 10$
 >> $h = -5 + 10 + 15 = 20$ m || Put $t = 1$ into the function. || A1
@@ -134,6 +142,7 @@ The height in meters of a ball after $t$ seconds is $h = -5t^2 + 10t + 15$.
 ?? -5+10+15==20
 (c) [2] When is the ball $10$ m high? Round to two decimal places.
 ~plan Set the height to $10$ and tidy the equation before using the formula.
+>> [[plot 0 4 0 25 | fn -5*x^2+10*x+15 ; 0 3 | ha 10 | pt 2.414,10 ne (?, 10) | xl t (s) | yl h (m)]] || There is one crossing, because the ball starts above $10$ m.
 >> $t^2 - 2t - 1 = 0$, so $t = \dfrac{2 \pm \sqrt{8}}{2}$ || Set $h = 10$, divide by $-5$ and use the formula. || M1
 ~rule Quadratic formula | $a = 1$, $b = -2$, $c = -1$
 >> $t = 2.41$ s || Reject the negative value. || A1
@@ -156,6 +165,7 @@ A rectangular bed is $x$ m wide and $(x + 6)$ m long. Its area is $40$ m².
 ?? 4*10==40
 (b) [3] Solve the equation by completing the square.
 ~plan Add the corner that makes the left side a square.
+>> [[area x 3 | x 3 | x² 3x ; 3x ?]] || Share $6x$ between two boxes. The missing corner is $3 \times 3$.
 >> $x^2 + 6x + 9 = 49$ || Add $9$ to both sides. || M1
 ~rule Completing the square | the number on $x$ is $6$
 >> $x + 3 = \pm 7$ || Take both square roots. || M1

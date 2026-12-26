@@ -2936,6 +2936,10 @@ window.UNITS.f1={
      "p": "An equation $|x - c| = k$ has a center and a distance. Read both from the picture."
     },
     {
+     "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −4 | seg 0.857,-0.15 0.857,0.15 | name 0.857,-0.65 −3 | seg 1.714,-0.15 1.714,0.15 | name 1.714,-0.65 −2 | seg 2.571,-0.15 2.571,0.15 | name 2.571,-0.65 −1 | seg 3.429,-0.15 3.429,0.15 | name 3.429,-0.65 0 | seg 4.286,-0.15 4.286,0.15 | name 4.286,-0.65 1 | seg 5.143,-0.15 5.143,0.15 | name 5.143,-0.65 2 | seg 6,-0.15 6,0.15 | name 6,-0.65 3 | seg 6.857,-0.15 6.857,0.15 | name 6.857,-0.65 4 | seg 7.714,-0.15 7.714,0.15 | name 7.714,-0.65 5 | seg 8.571,-0.15 8.571,0.15 | name 8.571,-0.65 6 | seg 9.429,-0.15 9.429,0.15 | name 9.429,-0.65 7 | seg 10.286,-0.15 10.286,0.15 | name 10.286,-0.65 8 | seg 11.143,-0.15 11.143,0.15 | name 11.143,-0.65 9 | seg 12,-0.15 12,0.15 | name 12,-0.65 10 | arr 6,0.75 9.429,0.75 | name 7.714,1.25 4 | dot 6,0 | dot 9.429,0 | dot 2.571,0 | arr 6,0.75 2.571,0.75 | name 4.286,1.25 4]]",
+     "c": "The middle of the two solutions is $4$ from each of them."
+    },
+    {
      "w": "$\\dfrac{-1 + 7}{2} = 3$",
      "r": "Find the center, halfway between the two marked points.",
      "rules": [
@@ -3088,6 +3092,10 @@ window.UNITS.f1={
      "sol": [
       {
        "p": "The tank starts full and loses the same amount each hour."
+      },
+      {
+       "f": "[[geo auto 290 100 | part 0,0 2.8,0 2.8,1.2 0,1.2 | name 1.4,0.6 2.5h | poly 2.8,0 9,0 9,1.2 2.8,1.2 | name 5.9,0.6 62.5 | dim 0,1.2 9,1.2 90 liters | seg 4.5,2.288 4.5,2.288]]",
+       "c": "The water that leaked and the water left make $90$ liters."
       },
       {
        "w": "$90 - 2.5h = 62.5$",
@@ -3362,6 +3370,10 @@ window.UNITS.f1={
        "m": "M1"
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −7 | seg 0.75,-0.15 0.75,0.15 | name 0.75,-0.65 −6 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 −5 | seg 2.25,-0.15 2.25,0.15 | name 2.25,-0.65 −4 | seg 3,-0.15 3,0.15 | name 3,-0.65 −3 | seg 3.75,-0.15 3.75,0.15 | name 3.75,-0.65 −2 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 −1 | seg 5.25,-0.15 5.25,0.15 | name 5.25,-0.65 0 | seg 6,-0.15 6,0.15 | name 6,-0.65 1 | seg 6.75,-0.15 6.75,0.15 | name 6.75,-0.65 2 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 3 | seg 8.25,-0.15 8.25,0.15 | name 8.25,-0.65 4 | seg 9,-0.15 9,0.15 | name 9,-0.65 5 | seg 9.75,-0.15 9.75,0.15 | name 9.75,-0.65 6 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 7 | seg 11.25,-0.15 11.25,0.15 | name 11.25,-0.65 8 | seg 12,-0.15 12,0.15 | name 12,-0.65 9 | arr 6,0.75 10.5,0.75 | name 8.25,1.25 6 | dot 6,0 | dot 10.5,0 | dot 1.5,0 | arr 6,0.75 1.5,0.75 | name 3.75,1.25 6]]",
+       "c": "$x$ is $6$ away from $1$, on either side."
+      },
+      {
        "w": "$x = 7$ or $x = -5$",
        "r": "Solve $x - 1 = 6$ and $x - 1 = -6$.",
        "m": "A1",
@@ -3387,6 +3399,10 @@ window.UNITS.f1={
      "sol": [
       {
        "p": "The limits are the lengths exactly $0.3$ mm away from $40$ mm."
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 39.5 | seg 1.2,-0.15 1.2,0.15 | name 1.2,-0.65 39.6 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 39.7 | seg 3.6,-0.15 3.6,0.15 | name 3.6,-0.65 39.8 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 39.9 | seg 6,-0.15 6,0.15 | name 6,-0.65 40 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 40.1 | seg 8.4,-0.15 8.4,0.15 | name 8.4,-0.65 40.2 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 40.3 | seg 10.8,-0.15 10.8,0.15 | name 10.8,-0.65 40.4 | seg 12,-0.15 12,0.15 | name 12,-0.65 40.5 | arr 6,0.75 9.6,0.75 | name 7.8,1.25 0.3 | dot 6,0 | dot 9.6,0 | dot 2.4,0 | arr 6,0.75 2.4,0.75 | name 4.2,1.25 0.3]]",
+       "c": "The two limits are the same distance from $40$ mm."
       },
       {
        "w": "$|x - 40| = 0.3$",
@@ -3625,6 +3641,10 @@ window.UNITS.f1={
       },
       {
        "h": "Method 1: Two cases"
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1,-0.15 1,0.15 | name 1,-0.65 1 | seg 2,-0.15 2,0.15 | name 2,-0.65 2 | seg 3,-0.15 3,0.15 | name 3,-0.65 3 | seg 4,-0.15 4,0.15 | name 4,-0.65 4 | seg 5,-0.15 5,0.15 | name 5,-0.65 5 | seg 6,-0.15 6,0.15 | name 6,-0.65 6 | seg 7,-0.15 7,0.15 | name 7,-0.65 7 | seg 8,-0.15 8,0.15 | name 8,-0.65 8 | seg 9,-0.15 9,0.15 | name 9,-0.65 9 | seg 10,-0.15 10,0.15 | name 10,-0.65 10 | seg 11,-0.15 11,0.15 | name 11,-0.65 11 | seg 12,-0.15 12,0.15 | name 12,-0.65 12 | arr 2,0.75 6,0.75 | name 4,1.25 same | arr 10,1.9 6,1.9 | name 8,2.4 same | dot 2,0 | name 2,-1.4 P | dot 6,0 | name 6,-1.4 X | dot 10,0 | name 10,-1.4 Q]]",
+       "c": "$X$ has to be the same distance from $P$ and from $Q$."
       },
       {
        "w": "$x - 2 = x - 10$ or $x - 2 = -(x - 10)$",
@@ -4135,6 +4155,10 @@ window.UNITS.f1={
        "p": "The perimeter is the sum of the three sides, which gives one equation."
       },
       {
+       "f": "[[geo auto 230 140 | poly 0,0 9,0 4.5,3.97 | side 9,0 0,0 x | tag 6.75,1.98 ne (x + 3)/2 | tag 2.25,1.98 nw 2x/3]]",
+       "c": "The three sides add to $21$ cm."
+      },
+      {
        "w": "$x + \\dfrac{x + 3}{2} + \\dfrac{2x}{3} = 21$",
        "r": "Add the sides and set the sum equal to the perimeter.",
        "m": "M1"
@@ -4351,6 +4375,10 @@ window.UNITS.f1={
      "sol": [
       {
        "p": "The two values are equally far from a center, so find the center and the distance."
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.714,-0.15 1.714,0.15 | name 1.714,-0.65 1 | seg 3.429,-0.15 3.429,0.15 | name 3.429,-0.65 2 | seg 5.143,-0.15 5.143,0.15 | name 5.143,-0.65 3 | seg 6.857,-0.15 6.857,0.15 | name 6.857,-0.65 4 | seg 8.571,-0.15 8.571,0.15 | name 8.571,-0.65 5 | seg 10.286,-0.15 10.286,0.15 | name 10.286,-0.65 6 | seg 12,-0.15 12,0.15 | name 12,-0.65 7 | arr 6,0.75 10.286,0.75 | name 8.143,1.25 2.5 | dot 6,0 | dot 10.286,0 | dot 1.714,0 | arr 6,0.75 1.714,0.75 | name 3.857,1.25 2.5 | name 6,-1.4 temperature t]]",
+       "c": "Let $t$ be the temperature. The middle of the two values is the same distance from both."
       },
       {
        "w": "$\\dfrac{1 + 6}{2} = 3.5$",
@@ -4633,6 +4661,10 @@ window.UNITS.f1={
      "sol": [
       {
        "p": "The limits are where the distance from $20$ is $1.5$."
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 17 | seg 1,-0.15 1,0.15 | seg 2,-0.15 2,0.15 | name 2,-0.65 18 | seg 3,-0.15 3,0.15 | seg 4,-0.15 4,0.15 | name 4,-0.65 19 | seg 5,-0.15 5,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 20 | seg 7,-0.15 7,0.15 | seg 8,-0.15 8,0.15 | name 8,-0.65 21 | seg 9,-0.15 9,0.15 | seg 10,-0.15 10,0.15 | name 10,-0.65 22 | seg 11,-0.15 11,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 23 | arr 6,0.75 9,0.75 | name 7.5,1.25 1.5 | dot 6,0 | dot 9,0 | dot 3,0 | arr 6,0.75 3,0.75 | name 4.5,1.25 1.5]]",
+       "c": ""
       },
       {
        "w": "$C - 20 = 1.5$ or $C - 20 = -1.5$",

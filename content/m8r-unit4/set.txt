@@ -24,6 +24,7 @@ The line below passes through two marked points.
 
 (a) [2] Find its slope.
 ~plan Read the two marked points from the graph, then divide the rise by the run.
+>> [[plot -1 7 -1 9 | grid | fn 2*x-1 | slope 1,1 4,7 | pt 1,1 nw (1, 1) | pt 4,7 nw (4, 7)]]
 >> Slope $= \dfrac{7 - 1}{4 - 1}$ || Divide the change in $y$ by the change in $x$. || M1
 ~rule Slope | the points $(1, 1)$ and $(4, 7)$
 >> Slope $= 2$ || Work out the value. || A1
@@ -33,6 +34,7 @@ The line below passes through two marked points.
 ?? R(6,3)==2
 (b) [2] A line through $(2, 3)$ and $(6, k)$ has the same slope. Find $k$.
 ~plan The words "same slope" turn into an equation for $k$.
+>> [[plot -1 9 -2 14 | grid | fn 2*x-1 | slope 2,3 6,11 | pt 2,3 nw (2, 3) | pt 6,11 nw (6, k)]] || The run is $4$. The rise is $k - 3$.
 >> $\dfrac{k - 3}{6 - 2} = 2$ || Set the slope between the points equal to $2$. || M1
 ~rule Slope | the points $(2, 3)$ and $(6, k)$
 >> $k = 11$ || Multiply by $4$ and add $3$. || A1
@@ -53,6 +55,7 @@ The area $y$ m² that paint covers is proportional to the volume $x$ liters. $12
 ?? R(96,12)==8
 (b) [2] How much paint covers $200$ m²?
 ~plan This time the area is known and the volume is wanted.
+>> [[plot 0 32 0 240 | fn 8*x | guide 25,0 25,200 | guide 0,200 25,200 | pt 25,200 nw (?, 200) | xl paint (L) | yl area (m²)]] || Go across from $200$ to the line, then down.
 >> $200 = 8x$ || Substitute $y = 200$. || M1
 >> $x = 25$ liters || Divide both sides by $8$. || A1
 ~skip rule: these substitute and solve
@@ -65,6 +68,7 @@ The area $y$ m² that paint covers is proportional to the volume $x$ liters. $12
 A line passes through $(3, 1)$ and $(7, 9)$.
 (a) [3] Write its equation in slope-intercept form.
 ~plan Get the slope from the two points first, then use one point to find the intercept.
+>> [[plot -1 9 -6 11 | grid | fn 2*x-5 | slope 3,1 7,9 | pt 3,1 nw (3, 1) | pt 7,9 nw (7, 9) | tag 5,5.5 nw slope m | pt 0,-5 e (0, b)]] || Let $m$ be the slope and $b$ the $y$-intercept.
 >> $m = \dfrac{9 - 1}{7 - 3} = 2$ || Let $m$ be the slope. || M1
 ~rule Slope | the points $(3, 1)$ and $(7, 9)$
 >> $1 = 2(3) + b$ || Let $b$ be the $y$-intercept, and put in the point $(3, 1)$. || M1
@@ -93,6 +97,7 @@ Line $L$ is $y = 3x - 4$.
 ?? 3*R(-1,3)==-1
 (b) [3] Find the equation of the line perpendicular to $L$ through $(6, 2)$.
 ~plan A point and a slope are exactly what the point-slope form takes.
+>> [[plot -3 9 -5 7 | grid | fn 3*x-4 | fd 4-x/3 | pt 6,2 ne (6, 2) | tag 3,5 e L]] || The dashed line goes through $(6, 2)$ and meets $L$ at a right angle.
 >> $y - 2 = -\dfrac13 (x - 6)$ || Substitute the slope and the point. || M1
 ~rule Point-slope form | the point is $(6, 2)$
 >> $y - 2 = -\dfrac13 x + 2$ || Multiply out the bracket. || M1
@@ -147,6 +152,7 @@ Line $L$ has equation $2x + y = 10$.
 ?? 2*5+0==10 and 0+10==10
 (b) [2] Find the area of the triangle that $L$ makes with the axes.
 ~plan The two intercepts are the base and the height of a right triangle.
+>> [[plot -2 8 -2 12 | grid | line -2,10 | poly 0,0 5,0 0,10 | tag 2.5,0 s 5 | tag 0,5 w 10]] || The axes give a right angle, so the intercepts are the base and the height.
 >> $\dfrac12 \times 5 \times 10$ || Use half of base times height. || M1
 ~rule Area of a triangle | base $5$ and height $10$
 >> $25$ square units || Work out the value. || A1
@@ -158,6 +164,7 @@ Line $L$ has equation $2x + y = 10$.
 ~plan First find the slope of $L$ by writing it with $y$ on its own.
 >> $L$ is $y = -2x + 10$, so the new slope is $\dfrac12$ || Rearrange $L$ and take the negative reciprocal. || M1
 ~rule Perpendicular lines | $-2 \times \dfrac12 = -1$
+>> [[plot -4 9 -3 12 | grid | line -2,10 | fd x/2 | pt 0,0 nw | tag 1,8 e L]] || The dashed line goes through $(0, 0)$.
 >> $y = \dfrac12 x$ || The line passes through the origin, so nothing is added. || A1
 ~skip rule: the last step writes the equation
 ~check The point $(4, 2)$ lies on the new line and on $L$ as well.

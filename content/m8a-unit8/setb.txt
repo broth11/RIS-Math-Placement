@@ -87,6 +87,7 @@ The graph of $y = ax^2$ passes through $(2, -12)$.
 ?? -3*4==-12
 (b) [1] Describe the shape compared with $y = x^2$.
 ~plan Read the width from the size of $a$ and the direction from its sign.
+>> [[plot -4 4 -18 10 | fn -3*x^2 | fd x^2]] || The dashed curve is $y = x^2$.
 >> Narrower and opening downward || $|a| = 3$ and $a < 0$. || A1
 ~rule Stretching a graph | the size is $3 > 1$
 ~rule Which way a parabola opens | the sign is negative, since $-3 < 0$
@@ -127,6 +128,7 @@ A ball is dropped from a tower. Its height in meters after $t$ seconds is $h = -
 ?? -5*0+45==45
 (b) [2] When does it hit the ground?
 ~plan The ball lands when $h = 0$. Keep only a time after the drop.
+>> [[plot 0 4 0 50 | fn -5*x^2+45 ; 0 3 | pt 0,45 ne (0, 45) | pt 3,0 ne (?, 0) | xl t (s) | yl h (m)]]
 >> $-5t^2 + 45 = 0$, so $t^2 = 9$ || The height is zero on the ground. || M1
 >> $t = 3$ s || Time cannot be negative. || A1
 ~rule Solving with even powers | $t = \pm 3$, and only $3$ fits
@@ -148,6 +150,7 @@ The graph is $y = x^2$ reflected and moved.
 ?? -2**2+4==0
 (b) [1] Give the range.
 ~plan A curve that opens downward has no output above its vertex.
+>> [[plot -4 4 -6 6 | fn -x^2+4 | ha 4 | pt 0,4 ne (0, 4)]] || No part of the graph is above the dashed line.
 >> $y \le 4$ || The vertex is the highest point. || A1
 ~rule Vertex of a parabola | it opens downward, so $(0, 4)$ is the top
 ~check Taking a square away from $4$ can only lower it.
@@ -209,6 +212,7 @@ The arch of a bridge is $y = -\dfrac18 x^2 + x$, where $x$ and $y$ are in meters
 ?? -R(64,8)+8==0
 (b) [2] Find the greatest height of the arch.
 ~plan The highest point is on the axis, halfway between the two feet of the arch.
+>> [[plot -1 9 -1 4 | fn -x^2/8+x ; 0 8 | va 4 | pt 4,2 ne (4, ?) | xl x (m) | yl y (m)]] || The highest point is halfway between $0$ and $8$.
 >> $x = 4$ || The axis of symmetry is halfway between the zeros. || M1
 ~rule Symmetry of a parabola | $\dfrac{0 + 8}{2} = 4$
 >> $y = -2 + 4 = 2$ m || Put $x = 4$ into the equation. || A1
@@ -217,6 +221,7 @@ The arch of a bridge is $y = -\dfrac18 x^2 + x$, where $x$ and $y$ are in meters
 ?? -R(16,8)+4==2
 (c) [2] A flat boat stands $1.5$ m above the water. What is the widest it can be to pass through?
 ~plan The boat fits where the arch is at least $1.5$ m high, so find where it is exactly that high.
+>> [[plot -1 9 -1 4 | fn -x^2/8+x ; 0 8 | poly 2,0 6,0 6,1.5 2,1.5 | tag 4,0.75 n boat | pt 2,1.5 nw (?, 1.5) | pt 6,1.5 ne (?, 1.5) | xl x (m) | yl y (m)]] || The top corners of the widest boat just touch the arch.
 >> $-\dfrac18 x^2 + x = 1.5$, so $x^2 - 8x + 12 = 0$ || Set the height equal to $1.5$ and multiply by $-8$. || M1
 >> $x = 2$ and $x = 6$, so just under $4$ m || Factor and subtract the positions. || A1
 ~rule Factoring a trinomial | $(x - 2)(x - 6) = 0$

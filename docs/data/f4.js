@@ -1354,6 +1354,10 @@ window.UNITS.f4={
        "p": "The variables have vanished. Ask whether what remains is true or false."
       },
       {
+       "f": "[[plot -4 5 -3 7 | grid | fn x+2 | fd x+2 | pt 0,2 se | pt 2,4 se]]",
+       "c": "For example, the two equations give the same line. Every point on it works."
+      },
+      {
        "w": "$0 = 0$ is always true",
        "r": "Nothing restricts the value of $x$."
       },
@@ -2230,6 +2234,10 @@ window.UNITS.f4={
      "p": "Compare the slopes and then the intercepts."
     },
     {
+     "f": "[[plot -4 4 -5 7 | grid | fn 2*x+3 | fd 2*x-1 | tag 1,5 w 2x + 3 | tag 2,3 se 2x − 1]]",
+     "c": "Parallel lines never meet."
+    },
+    {
      "w": "Same slope $2$, different intercepts $3$ and $-1$",
      "r": "Parallel lines never meet.",
      "rules": [
@@ -2284,6 +2292,10 @@ window.UNITS.f4={
    "sol": [
     {
      "p": "Each option must pass both tests, so try them in turn."
+    },
+    {
+     "f": "[[plot -3 6 -3 7 | grid | half 1,0 > | half 0,4 <= | pt 1,3 n (1, 3)]]",
+     "c": "A solution has to be in both regions."
     },
     {
      "w": "$3 > 1$ is true and $3 \\le 4$ is true",
@@ -2437,6 +2449,10 @@ window.UNITS.f4={
        "m": "A1"
       },
       {
+       "f": "[[plot -2 13 -5 8 | grid | fn 0.5*x-1 | fd 0.75*x-3 | pt 8,3 nw (8, 3)]]",
+       "c": "The graphs meet at the same point."
+      },
+      {
        "k": "The second equation also gives $6 - 3 = 3$."
       }
      ],
@@ -2509,6 +2525,10 @@ window.UNITS.f4={
        "m": "A1"
       },
       {
+       "f": "[[plot -1 11 -5 9 | grid | fn -1.5*x+12 | fd 1*x-3 | pt 6,3 e (6, 3)]]",
+       "c": "The graphs meet at the same point."
+      },
+      {
        "k": "Put back, $\\tfrac62 + \\tfrac33 = 3 + 1$."
       }
      ],
@@ -2535,6 +2555,10 @@ window.UNITS.f4={
      "sol": [
       {
        "p": "No solution means parallel lines: equal slopes with different intercepts."
+      },
+      {
+       "f": "[[plot -4 4 -6 9 | grid | fn 3*x+1 | fd 3*x+3]]",
+       "c": "There is no solution when the lines are parallel."
       },
       {
        "w": "$y = -\\dfrac k2 x + 3$",
@@ -2575,6 +2599,10 @@ window.UNITS.f4={
      "sol": [
       {
        "p": "The value of $x$ is known, so the second equation gives $y$ first."
+      },
+      {
+       "f": "[[plot -3 5 -3 9 | grid | fn 3*x+1 | fd 1*x+3 | pt 1,4 se (1, 4)]]",
+       "c": "The solution is on both lines, so find $y$ from the line that is known."
       },
       {
        "w": "$y = 3(1) + 1 = 4$",
@@ -2738,6 +2766,10 @@ window.UNITS.f4={
        "p": "Use the two corners on the axis as the base and the top corner for the height."
       },
       {
+       "f": "[[plot -1 7 -1 5 | grid | line 1,0 | line -1,6 | poly 0,0 6,0 3,3 | guide 3,0 3,3 | pt 3,3 n (3, 3) | tag 3,0 s 6 | tag 3,1.3 e 3]]",
+       "c": "The base is on the $x$-axis. The height goes up to the corner."
+      },
+      {
        "w": "Corners $(0, 0)$ and $(6, 0)$ on the $x$-axis",
        "r": "Set $y = 0$ in each equation.",
        "m": "M1",
@@ -2838,6 +2870,10 @@ window.UNITS.f4={
        "p": "Test the order in both inequalities."
       },
       {
+       "f": "[[plot 0 12 0 8 | half -0.5,5 <= | half -1,6 >= | pt 4,3 ne (4, 3) | xl drinks | yl sandwiches]]",
+       "c": "The darkest part fits both rules. $(4, 3)$ is on its edge."
+      },
+      {
        "w": "$20(4) + 40(3) = 200 \\le 200$ and $4 + 3 = 7 \\ge 6$",
        "r": "Check both inequalities.",
        "m": "M1",
@@ -2868,6 +2904,10 @@ window.UNITS.f4={
      "sol": [
       {
        "p": "\"All the money\" and \"exactly $6$ items\" turn both statements into equations."
+      },
+      {
+       "f": "[[plot 0 12 0 8 | fn 5-0.5*x ; 0 10 | fd 6-x ; 0 6 | pt 2,4 ne | xl drinks | yl sandwiches]]",
+       "c": "The point is where the two edges meet."
       },
       {
        "w": "$20x + 40y = 200$ and $x + y = 6$",
@@ -2945,6 +2985,10 @@ window.UNITS.f4={
     {
      "w": "$3 = 2(1) + 1$ and $1 + 3 = 4$",
      "r": "Substitute $x = 1$ and $y = 3$."
+    },
+    {
+     "f": "[[plot -3 5 -3 8 | grid | fn 2*x+1 | fd -1*x+4 | pt 1,3 e (1, 3)]]",
+     "c": "The two lines meet at $(1, 3)$."
     },
     {
      "k": "Both statements are true, so $(1, 3)$ is on both lines."
@@ -3204,6 +3248,10 @@ window.UNITS.f4={
        "p": "Equal charges mean the two expressions for $y$ are equal."
       },
       {
+       "f": "[[plot 0 6 0 14 | fn 2*x+3 ; 0 5.3 | fn 0.5*x+6 | guide 2,0 2,7 | pt 2,7 nw (?, 7) | tag 4,11 nw A | tag 5,8.5 se B | xl items x | yl cost y (baht)]]",
+       "c": ""
+      },
+      {
        "w": "$2x + 3 = \\dfrac12 x + 6$",
        "r": "Set the two costs equal.",
        "m": "M1",
@@ -3234,6 +3282,10 @@ window.UNITS.f4={
      "sol": [
       {
        "p": "Work out each cost at five items and subtract."
+      },
+      {
+       "f": "[[plot 0 6.5 0 15 | fn 2*x+3 ; 0 5.8 | fn 0.5*x+6 | guide 5,0 5,13 | pt 5,13 nw A | pt 5,8.5 se B | xl items x | yl cost y (baht)]]",
+       "c": "The gap between the points is the saving."
       },
       {
        "w": "A: $13$ baht, B: $8.5$ baht",
@@ -3310,6 +3362,10 @@ window.UNITS.f4={
        "m": "A1"
       },
       {
+       "f": "[[plot -2 7 -5 9 | grid | fn 1.5*x-1.5 | fd -3*x+12 | pt 3,3 e (3, 3)]]",
+       "c": "The graphs meet at the same point."
+      },
+      {
        "k": "Both $3 = \\tfrac23 (3) + 1$ and $9 + 3 = 12$ hold."
       }
      ],
@@ -3382,6 +3438,10 @@ window.UNITS.f4={
        "m": "A1"
       },
       {
+       "f": "[[plot -1 9 -5 12 | grid | fn -2.5*x+15.5 | fd 1.5*x-4.5 | pt 5,3 e (5, 3)]]",
+       "c": "The graphs meet at the same point."
+      },
+      {
        "k": "The first equation reads $2.5 + 0.6 = 3.1$."
       }
      ],
@@ -3448,6 +3508,10 @@ window.UNITS.f4={
      "sol": [
       {
        "p": "Compare the slope and intercept of $r$ with those of $p$."
+      },
+      {
+       "f": "[[plot -5 6 -7 9 | grid | fn 1.5*x-2 | fd 1.5*x+4]]",
+       "c": "The dashed line $r$ is parallel to $p$."
       },
       {
        "w": "$r$ is $y = 1.5x + 4$",
@@ -3544,6 +3608,10 @@ window.UNITS.f4={
        "p": "Test three of each in both inequalities."
       },
       {
+       "f": "[[plot 0 11 0 8 | half -1,5 >= | half -0.6666667,6 <= | pt 3,3 ne (3, 3) | xl boys | yl girls]]",
+       "c": "The darkest part fits both rules."
+      },
+      {
        "w": "$3 + 3 = 6 \\ge 5$ and $120 + 180 = 300 \\le 360$",
        "r": "Check both inequalities.",
        "m": "M1",
@@ -3627,6 +3695,10 @@ window.UNITS.f4={
        "p": "Take the side on the $y$-axis as the base. The height then goes sideways."
       },
       {
+       "f": "[[plot -1 10 -1 11 | grid | line 2,0 | line -1,9 | poly 0,0 3,6 0,9 | guide 0,6 3,6 | pt 3,6 e (3, 6) | tag 0,4 w 9 | tag 1.5,6 s 3]]",
+       "c": "The base is on the $y$-axis. The height goes across to the corner."
+      },
+      {
        "w": "Corners $(0, 0)$ and $(0, 9)$ on the $y$-axis",
        "r": "Put $x = 0$ in each equation.",
        "m": "M1",
@@ -3685,6 +3757,10 @@ window.UNITS.f4={
      "sol": [
       {
        "p": "Find each speed over the ground. The river adds going down and takes away coming back."
+      },
+      {
+       "f": "[[geo auto 300 130 | arr 0,2 5,2 | arr 5,2 6,2 | name 2.5,2.45 x | name 5.5,2.45 y | name -1.1,2 down | arr 0,0 5,0 | arr 5,-0.5 4,-0.5 | name 2.5,0.45 x | name 4.5,-1 y | name -1.1,0 up]]",
+       "c": "Going down, the river helps the boat. Coming back, the river pushes against it."
       },
       {
        "w": "$x + y = 12$",

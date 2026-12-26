@@ -474,6 +474,7 @@ A capsule is a cylinder with a half sphere on each end. Its total length is $18$
 ?? near(144*pi,452.39)
 (b) [2] The radius is doubled and the total length stays $18$ mm. Find the new volume to the nearest tenth.
 ~plan Doubling the radius also changes the length of the straight part.
+>> [[solid caps 6 18 | r 6 mm | l 18 mm]] || The half spheres now take $6 + 6 = 12$ mm of the length, so the cylinder is only $6$ mm long.
 >> $\pi (6)^2 (6) + \dfrac43 \pi (6)^3 = 216\pi + 288\pi$ || Use radius $6$ and cylinder height $18 - 12 = 6$. || M1
 ~rule Cylinder volume | $r = 6$, $h = 6$
 ~rule Sphere volume | $r = 6$

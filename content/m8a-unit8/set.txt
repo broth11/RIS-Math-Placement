@@ -20,6 +20,7 @@ The focus of $y = \dfrac{1}{12}x^2$ is
 ~plan Call the height of the focus $p$. The number under $x^2$ is four times $p$.
 >> $y = \dfrac{1}{4p}x^2$, so $4p = 12$ || Compare with the standard form.
 ~rule Focus of a parabola | $\dfrac{1}{4p} = \dfrac{1}{12}$
+>> [[plot -8 8 -1 7 | fn x^2/12 | pt 0,3 e focus (0, p)]] || The focus is inside the curve, $p$ units above the vertex.
 >> $p = 3$, focus $(0, 3)$ || Divide by $4$.
 ~check At $x = 6$ the curve is at height $3$, level with the focus and twice $3$ from the axis.
 ?? R(12,4)==3
@@ -30,6 +31,7 @@ The vertex of $y = 2x^2 - 7$ is
 - $(2, -7)$ :: The $2$ changes the width, not the vertex. ::: The $2$ stretches the curve but leaves the vertex on the $y$-axis.
 - $(-7, 0)$ :: The constant moves the graph up or down. ::: Wrote the height as an $x$-coordinate.
 ~plan Here $a$ is the multiplier $2$ and $c$ is the constant $-7$. The $x^2$ part is smallest at $x = 0$.
+>> [[plot -4 4 -9 8 | grid | fn 2*x^2-7 | pt 0,-7 se (0, c) | tag 1.6,3 e y = a·x² + c]] || Let $a$ be the number on $x^2$ and $c$ the constant. The graph is $y = ax^2$ moved up or down by $c$.
 >> $y = ax^2 + c$ has vertex $(0, c)$ || Read $c = -7$.
 ~rule Shifting a graph | the $-7$ moves $y = 2x^2$ down $7$
 ~check At $x = \pm 1$ the height is $-5$, above $-7$ on both sides.
@@ -41,6 +43,7 @@ The graph of $y = x^2 + 5$ is moved down $8$ units. The new equation is
 - $y = (x - 8)^2 + 5$ :: That moves the graph sideways. ::: Put the $8$ inside a bracket, which slides the graph to the right.
 - $y = -8x^2 + 5$ :: That changes the shape. ::: Multiplied by the size of the shift, which stretches and flips the graph.
 ~plan Moving down takes the same amount off every output.
+>> [[plot -5 5 -5 13 | grid | fd x^2+5 | fn x^2-3 | guide 0,5 0,-3 | pt 0,5 ne (0, 5) | pt 0,-3 se (0, −3)]] || Every point moves down $8$.
 >> $y = x^2 + 5 - 8 = x^2 - 3$ || Subtract $8$ from the output.
 ~rule Shifting a graph | $f(x) - 8$ is $8$ lower than $f(x)$
 ~check The vertex goes from height $5$ to height $-3$, a drop of $8$.
@@ -52,6 +55,7 @@ The axis of symmetry of $y = 3x^2 - 12x + 1$ is
 - $x = 4$ :: Divide by $2a = 6$. ::: Divided $12$ by $a$ only.
 - $x = 1$ :: That is the constant term. ::: Read the constant, which only raises or lowers the curve.
 ~plan Only the coefficients of $x^2$ and $x$ place the axis.
+>> [[plot -1 5 -13 5 | grid | fn 3*x^2-12*x+1 | va 2 | pt 2,-11 se]]
 >> $x = -\dfrac{b}{2a} = -\dfrac{-12}{2(3)} = 2$ || Substitute $a = 3$ and $b = -12$.
 ~rule Axis of symmetry | $a = 3$, $b = -12$
 ~check The inputs $0$ and $4$ both give $1$, and $2$ is halfway between them.
@@ -169,6 +173,7 @@ The height $y$ m of water from a fountain, $x$ m from the nozzle, is $y = -0.5x^
 ?? -3/(2*(-0.5))==3
 (b) [2] Find the greatest height of the water.
 ~plan The water is highest on the axis of symmetry, so find the height at $x = 3$.
+>> [[plot 0 7 0 6 | fn -0.5*x^2+3*x ; 0 6 | va 3 | pt 3,4.5 ne (3, ?) | xl x (m) | yl y (m)]] || The highest point is on the axis of symmetry.
 >> $y = -0.5(3)^2 + 3(3)$ || Put $x = 3$ into the equation. || M1
 ~rule Vertex of a parabola | it opens downward, so the vertex is the top
 >> $4.5$ m || Work out the value. || A1
@@ -177,6 +182,7 @@ The height $y$ m of water from a fountain, $x$ m from the nozzle, is $y = -0.5x^
 ?? -R(1,2)*9+9==R(9,2)
 (c) [2] How far from the nozzle does the water land?
 ~plan Landing means height $0$, and factoring shows both places where that happens.
+>> [[plot 0 7 0 6 | fn -0.5*x^2+3*x ; 0 6 | pt 0,0 ne nozzle | pt 6,0 ne (?, 0) | xl x (m) | yl y (m)]]
 >> $-0.5x(x - 6) = 0$ || The height is zero at the ground. Factor. || M1
 ~rule Zero product property | $x = 0$ or $x - 6 = 0$
 >> $6$ m || The other root, $x = 0$, is the nozzle. || A1

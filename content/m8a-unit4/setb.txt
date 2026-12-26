@@ -24,6 +24,7 @@ Shop A charges $y = 2x + 3$ baht and shop B charges $y = \dfrac12 x + 6$ baht fo
 
 (a) [2] For how many items do the shops charge the same?
 ~plan Equal charges mean the two expressions for $y$ are equal.
+>> [[plot 0 6 0 14 | fn 2*x+3 ; 0 5.3 | fn 0.5*x+6 | guide 2,0 2,7 | pt 2,7 nw (?, 7) | tag 4,11 nw A | tag 5,8.5 se B | xl items x | yl cost y (baht)]]
 >> $2x + 3 = \dfrac12 x + 6$ || Set the two costs equal. || M1
 ~rule Substitution | both expressions equal the cost $y$
 >> $x = 2$ || Solve $\dfrac32 x = 3$. || A1
@@ -32,6 +33,7 @@ Shop A charges $y = 2x + 3$ baht and shop B charges $y = \dfrac12 x + 6$ baht fo
 ?? 2*2+3==R(1,2)*2+6
 (b) [2] Which shop is cheaper for $5$ items, and by how much?
 ~plan Work out each cost at five items and subtract.
+>> [[plot 0 6.5 0 15 | fn 2*x+3 ; 0 5.8 | fn 0.5*x+6 | guide 5,0 5,13 | pt 5,13 nw A | pt 5,8.5 se B | xl items x | yl cost y (baht)]] || The gap between the points is the saving.
 >> A: $13$ baht, B: $8.5$ baht || Substitute $x = 5$. || M1
 >> Shop B, by $4.5$ baht || Subtract. || A1
 ~skip rule: this substitutes into each cost
@@ -47,6 +49,7 @@ Shop A charges $y = 2x + 3$ baht and shop B charges $y = \dfrac12 x + 6$ baht fo
 ~rule Distributive property | $3$ multiplies $\tfrac23 y$ and $1$
 >> $y = 3$ || Solve the equation. || A1
 >> $(3, 3)$ || Substitute $y = 3$ to find $x$. || A1
+>> [[plot -2 7 -5 9 | grid | fn 1.5*x-1.5 | fd -3*x+12 | pt 3,3 e (3, 3)]] || The graphs meet at the same point.
 ~check Both $3 = \tfrac23 (3) + 1$ and $9 + 3 = 12$ hold.
 = $(3, 3)$
 ?? R(2,3)*3+1==3 and 3*3+3==12
@@ -60,6 +63,7 @@ Shop A charges $y = 2x + 3$ baht and shop B charges $y = \dfrac12 x + 6$ baht fo
 >> $8x = 40$, so $x = 5$ || Add the two new equations. || A1
 ~rule Adding equations | $2y$ and $-2y$ cancel
 >> $(5, 3)$ || Substitute $x = 5$ to find $y$. || A1
+>> [[plot -1 9 -5 12 | grid | fn -2.5*x+15.5 | fd 1.5*x-4.5 | pt 5,3 e (5, 3)]] || The graphs meet at the same point.
 ~check The first equation reads $2.5 + 0.6 = 3.1$.
 = $(5, 3)$
 ?? abs(0.5*5+0.2*3-3.1)<1e-9 and 1.5*5-3==4.5
@@ -76,6 +80,7 @@ Line $p$ is $6x - 4y = 8$ and line $q$ is $y = 1.5x - 2$.
 ?? expand(6*x-4*(R(3,2)*x-2))==8
 (b) [2] A third line $r$ has slope $1.5$ and passes through $(0, 4)$. How many solutions do $p$ and $r$ have together?
 ~plan Compare the slope and intercept of $r$ with those of $p$.
+>> [[plot -5 6 -7 9 | grid | fn 1.5*x-2 | fd 1.5*x+4]] || The dashed line $r$ is parallel to $p$.
 >> $r$ is $y = 1.5x + 4$ || Use the slope and intercept. || M1
 ~rule Slope-intercept form | slope $1.5$ and intercept $4$
 >> none || It is parallel to $p$. || A1
@@ -95,6 +100,7 @@ A club needs at least $5$ helpers. A boy helper takes $40$ baht and a girl helpe
 = $x + y \ge 5$, $40x + 60y \le 360$
 (b) [2] Is $(3, 3)$ a solution? Explain.
 ~plan Test three of each in both inequalities.
+>> [[plot 0 11 0 8 | half -1,5 >= | half -0.6666667,6 <= | pt 3,3 ne (3, 3) | xl boys | yl girls]] || The darkest part fits both rules.
 >> $3 + 3 = 6 \ge 5$ and $120 + 180 = 300 \le 360$ || Check both inequalities. || M1
 ~rule System of inequalities | $x = 3$ and $y = 3$
 >> Yes || Both are true. || R1
@@ -117,6 +123,7 @@ The lines $y = 2x$, $x + y = 9$ and the $y$-axis make a triangle.
 ?? 3+6==9
 (b) [3] Find the area of the triangle.
 ~plan Take the side on the $y$-axis as the base. The height then goes sideways.
+>> [[plot -1 10 -1 11 | grid | line 2,0 | line -1,9 | poly 0,0 3,6 0,9 | guide 0,6 3,6 | pt 3,6 e (3, 6) | tag 0,4 w 9 | tag 1.5,6 s 3]] || The base is on the $y$-axis. The height goes across to the corner.
 >> Corners $(0, 0)$ and $(0, 9)$ on the $y$-axis || Put $x = 0$ in each equation. || M1
 ~rule Intercepts | on the $y$-axis
 >> Base $9$ and height $3$ || The height is the distance from the $y$-axis to $(3, 6)$. || A1
@@ -129,6 +136,7 @@ The lines $y = 2x$, $x + y = 9$ and the $y$-axis make a triangle.
 A boat travels $24$ km down a river in $2$ hours and returns in $3$ hours. Let $x$ be the speed of the boat in still water and $y$ the speed of the river, in km/h.
 (a) [2] Write a system.
 ~plan Find each speed over the ground. The river adds going down and takes away coming back.
+>> [[geo auto 300 130 | arr 0,2 5,2 | arr 5,2 6,2 | name 2.5,2.45 x | name 5.5,2.45 y | name -1.1,2 down | arr 0,0 5,0 | arr 5,-0.5 4,-0.5 | name 2.5,0.45 x | name 4.5,-1 y | name -1.1,0 up]] || Going down, the river helps the boat. Coming back, the river pushes against it.
 >> $x + y = 12$ || Down the river, $24 \div 2 = 12$ km/h. || A1
 ~rule Speed | $24$ km in $2$ hours
 >> $x - y = 8$ || Up the river, $24 \div 3 = 8$ km/h. || A1

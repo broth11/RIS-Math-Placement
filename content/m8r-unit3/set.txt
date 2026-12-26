@@ -33,6 +33,7 @@ The sum of the interior angles of an octagon is
 - $360^\circ$ :: That is the sum of the exterior angles. ::: Gave the total of the outside turns.
 - $135^\circ$ :: That is one angle of a regular octagon. ::: Found one corner instead of all eight.
 ~plan An octagon has $8$ sides, so count $8 - 2$ triangles.
+>> [[geo auto 220 200 | poly -1.913,-4.619 1.913,-4.619 4.619,-1.913 4.619,1.913 1.913,4.619 -1.913,4.619 -4.619,1.913 -4.619,-1.913 | dash -1.913,-4.619 4.619,-1.913 | dash -1.913,-4.619 4.619,1.913 | dash -1.913,-4.619 1.913,4.619 | dash -1.913,-4.619 -1.913,4.619 | dash -1.913,-4.619 -4.619,1.913 | name 0,-5.4 n = 8 sides | name 0,5.4 angle sum S]] || Lines from one corner make $8 - 2 = 6$ triangles. Let $n$ be the number of sides and $S$ the sum of the angles.
 >> $S = (n - 2) \cdot 180^\circ$ || Let $S$ be the angle sum and $n$ the number of sides.
 ~rule Angle sum of a polygon | the sum for any number of sides
 >> $S = (8 - 2) \cdot 180^\circ = 1080^\circ$ || Put in $n = 8$.
@@ -48,6 +49,7 @@ A triangle has angles of $40^\circ$ and $75^\circ$. A triangle with which two an
 ~plan Write out all three angles of the first triangle. A similar triangle needs the same three.
 >> $180^\circ - 40^\circ - 75^\circ = 65^\circ$ || Find the third angle of the first triangle.
 ~rule Angle sum of a triangle | first triangle
+>> [[geo auto 240 170 | poly 0,0 8,0 6.531,5.481 | ang 0,0 8,0 6.531,5.481 40° | ang 8,0 6.531,5.481 0,0 75° | ang 6.531,5.481 0,0 8,0 65°]] || Any triangle with two of these angles has all three.
 >> Its angles are $40^\circ$, $65^\circ$ and $75^\circ$ || Look for two of these in an option.
 ~rule Angle-angle similarity | any two of the three will do
 ~check The pair $75^\circ$ and $65^\circ$ leaves $40^\circ$, so all three agree.
@@ -69,6 +71,7 @@ The two lines are parallel.
 ?? 3*20+15==75 and 5*20-25==75
 (b) [1] Find the other angle that makes a straight line with the lower marked angle.
 ~plan The two angles sit side by side on one straight line.
+>> [[geo auto 250 190 | seg -4.5,1.6 4.5,1.6 | seg -4.5,-1.6 4.5,-1.6 | seg -0.777,-2.9 0.777,2.9 | para 3.3,1.6 4.5,1.6 | para 3.3,-1.6 4.5,-1.6 | ang -0.429,-1.6 4.5,-1.6 0.777,2.9 75° | ang -0.429,-1.6 -4.5,-1.6 0.777,2.9 ?]]
 >> $180^\circ - 75^\circ = 105^\circ$ || Take $75^\circ$ from the straight line. || A1
 ~rule Angles on a straight line | next to $75^\circ$
 ~check One angle is acute and its neighbor obtuse, as in the picture.
@@ -103,6 +106,7 @@ Five angles of a hexagon measure $100^\circ$, $105^\circ$, $125^\circ$, $130^\ci
 
 (a) [2] Find the sum of the interior angles of a hexagon.
 ~plan A hexagon has $6$ sides, which gives $4$ triangles' worth of angle.
+>> [[geo auto 220 200 | poly 0,0 5,0 7.5,4 5,8 0,8.5 -2.5,4 | dash 0,0 7.5,4 | dash 0,0 5,8 | dash 0,0 0,8.5]] || Lines from one corner cut the hexagon into $4$ triangles.
 >> $(6 - 2) \cdot 180^\circ$ || Use $6$ sides. || M1
 ~rule Angle sum of a polygon | $6$ sides
 >> $720^\circ$ || Work out the product. || A1

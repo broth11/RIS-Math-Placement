@@ -843,6 +843,10 @@ window.UNITS.f11={
        "p": "An inverse reverses the direction: what came out goes back in."
       },
       {
+       "f": "[[plot -2 8 -2 8 | grid | fn 2*x+1 | fn (x-1)/2 | fd x | guide 2,5 5,2 | pt 2,5 nw (a, b) | pt 5,2 se (b, a) | noxt | noyt]]",
+       "c": "Swapping the coordinates reflects the graph in the line $y = x$."
+      },
+      {
        "w": "$(a, b) \\to (b, a)$",
        "r": "Swap the coordinates.",
        "rules": [
@@ -893,6 +897,10 @@ window.UNITS.f11={
      "sol": [
       {
        "p": "Ask which operation cancels adding $5$."
+      },
+      {
+       "f": "[[plot -7 8 -7 8 | grid | fn x+5 | fn x-5 | fd x | pt 0,5 nw (0, 5) | pt 5,0 se (5, 0)]]",
+       "c": "The inverse is the reflection in the dashed line $y = x$."
       },
       {
        "w": "$y = x + 5 \\Rightarrow x = y - 5$",
@@ -1000,6 +1008,10 @@ window.UNITS.f11={
           ]
          ],
          "y": "Each function undoes the other, so doing both brings back the starting number."
+        },
+        {
+         "f": "[[plot -7 8 -7 8 | grid | fn 3*x | fn x/3 | fd x | pt 2,6 nw (2, 6) | pt 6,2 se (6, 2)]]",
+         "c": "The inverse is the reflection in the dashed line $y = x$."
         },
         {
          "k": "Sending $7$ through $f$ gives $21$, and the inverse brings it back to $7$."
@@ -2061,6 +2073,10 @@ window.UNITS.f11={
          "p": "Factor the dividend and look for the divisor among the factors."
         },
         {
+         "f": "[[area x 4 | x 3 | x² 4x ; 3x 12]]",
+         "c": "The area is $x^2 + 7x + 12$ and one side is $x + 3$. Read off the other side."
+        },
+        {
          "w": "$(x + 3)(x + 4)$",
          "r": "Factor the dividend.",
          "m": "M1",
@@ -2840,6 +2856,10 @@ window.UNITS.f11={
          "p": "Add the fractions of the tank that each pipe fills in an hour. Let $t$ be the joint time in hours."
         },
         {
+         "f": "[[geo auto 330 110 | part 0,0 0.7,0 0.7,1.3 0,1.3 | part 0.7,0 1.4,0 1.4,1.3 0.7,1.3 | poly 1.4,0 2.1,0 2.1,1.3 1.4,1.3 | plain 2.1,0 2.8,0 2.8,1.3 2.1,1.3 | plain 2.8,0 3.5,0 3.5,1.3 2.8,1.3 | plain 3.5,0 4.2,0 4.2,1.3 3.5,1.3 | plain 4.2,0 4.9,0 4.9,1.3 4.2,1.3 | plain 4.9,0 5.6,0 5.6,1.3 4.9,1.3 | plain 5.6,0 6.3,0 6.3,1.3 5.6,1.3 | plain 6.3,0 7,0 7,1.3 6.3,1.3 | plain 7,0 7.7,0 7.7,1.3 7,1.3 | plain 7.7,0 8.4,0 8.4,1.3 7.7,1.3 | plain 8.4,0 9.1,0 9.1,1.3 8.4,1.3 | plain 9.1,0 9.8,0 9.8,1.3 9.1,1.3 | plain 9.8,0 10.5,0 10.5,1.3 9.8,1.3 | plain 10.5,0 11.2,0 11.2,1.3 10.5,1.3 | plain 11.2,0 11.9,0 11.9,1.3 11.2,1.3 | plain 11.9,0 12.6,0 12.6,1.3 11.9,1.3 | arr 0.7,-0.9 0.7,-0.1 | name 0.7,-1.4 first | arr 1.75,-0.9 1.75,-0.1 | name 2.7,-1.4 second | dim 0,1.3 12.6,1.3 full after t hours | seg 6.3,2.753 6.3,2.753]]",
+         "c": "Let $t$ be the time to fill the tank. Cut the tank into $18$ parts. In one hour the first pipe fills $2$ parts and the second fills $1$."
+        },
+        {
          "w": "$\\dfrac19 + \\dfrac{1}{18} = \\dfrac1t$",
          "r": "Add the rates.",
          "m": "M1"
@@ -3081,6 +3101,10 @@ window.UNITS.f11={
      "r": "Subtract $6$, then divide by $3$."
     },
     {
+     "f": "[[plot -7 9 -7 9 | grid | fn 3*x+6 | fn x/3-2 | fd x | pt 0,6 e (0, 6) | pt 6,0 s (6, 0)]]",
+     "c": "The inverse is the reflection in the dashed line $y = x$."
+    },
+    {
      "k": "The original sends $1$ to $9$, and $\\dfrac93 - 2$ returns $1$."
     }
    ],
@@ -3235,6 +3259,10 @@ window.UNITS.f11={
    "sol": [
     {
      "p": "The top factors, and one factor should match the divisor."
+    },
+    {
+     "f": "[[area x 4 | x 3 | x² 4x ; 3x 12]]",
+     "c": ""
     },
     {
      "w": "$\\dfrac{(x + 3)(x + 4)}{x + 3} = x + 4$",
@@ -3422,6 +3450,10 @@ window.UNITS.f11={
        "p": "Substitute into the equation just written."
       },
       {
+       "f": "[[plot 0 15 0 15 | fn 24/x ; 1.6 15 | pt 3,8 ne (3, 8) | pt 12,2 ne (12, ?)]]",
+       "c": "When $x$ is $4$ times as large, $y$ is $4$ times as small."
+      },
+      {
        "w": "$y = \\dfrac{24}{12} = 2$",
        "r": "Substitute $x = 12$.",
        "m": "A1"
@@ -3522,6 +3554,10 @@ window.UNITS.f11={
        "w": "$f^{-1}(x) = \\dfrac{x}{5} + 2$",
        "r": "Add $10$, then divide by $5$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -11 9 -11 9 | grid | fn 5*x-10 | fn x/5+2 | fd x]]",
+       "c": "The inverse is the reflection in the dashed line $y = x$."
       },
       {
        "k": "Because $f(3) = 5$, the inverse should send $5$ to $3$, and $1 + 2$ is $3$."
@@ -4000,6 +4036,10 @@ window.UNITS.f11={
      "sol": [
       {
        "p": "Work with rates: the part of the tank filled in one hour."
+      },
+      {
+       "f": "[[geo auto 320 110 | part 0,0 1,0 1,1.4 0,1.4 | part 1,0 2,0 2,1.4 1,1.4 | part 2,0 3,0 3,1.4 2,1.4 | poly 3,0 4,0 4,1.4 3,1.4 | plain 4,0 5,0 5,1.4 4,1.4 | plain 5,0 6,0 6,1.4 5,1.4 | plain 6,0 7,0 7,1.4 6,1.4 | plain 7,0 8,0 8,1.4 7,1.4 | plain 8,0 9,0 9,1.4 8,1.4 | plain 9,0 10,0 10,1.4 9,1.4 | plain 10,0 11,0 11,1.4 10,1.4 | plain 11,0 12,0 12,1.4 11,1.4 | arr 1.5,-0.9 1.5,-0.1 | name 1.5,-1.5 A | arr 3.5,-0.9 3.5,-0.1 | name 3.5,-1.5 B]]",
+       "c": "Cut the tank into $12$ parts. In one hour pipe A fills $3$ parts and pipe B fills $1$."
       },
       {
        "w": "$\\dfrac14 + \\dfrac1{12}$",
@@ -4600,6 +4640,10 @@ window.UNITS.f11={
        "p": "Substitute the mass into the equation."
       },
       {
+       "f": "[[plot 0 15 0 600 | fn 35*x | guide 12,0 12,420 | guide 0,420 12,420 | pt 12,420 nw (12, ?) | xl rice (kg) | yl cost (baht)]]",
+       "c": ""
+      },
+      {
        "w": "$y = 35 \\cdot 12 = 420$ baht",
        "r": "Substitute $x = 12$.",
        "m": "A1"
@@ -4704,6 +4748,10 @@ window.UNITS.f11={
      "sol": [
       {
        "p": "Swap $x$ and $y$, solve, and use the restriction to choose the root."
+      },
+      {
+       "f": "[[plot -1 9 -1 9 | grid | fn x^2+3 ; 0 2.44 | fn (x-3)^0.5 ; 3 9 | fd x | pt 0,3 e (0, 3) | pt 3,0 ne (3, 0)]]",
+       "c": "The inverse is the reflection in the dashed line $y = x$. It starts at $x = 3$."
       },
       {
        "w": "$x = y^2 + 3$",
@@ -5065,6 +5113,10 @@ window.UNITS.f11={
        "y": "Speed is the distance covered in one unit of time."
       },
       {
+       "f": "[[plot 0 130 0 12 | fn 240/x ; 20 125 | guide 60,0 60,4 | guide 0,4 60,4 | pt 60,4 ne (60, ?) | xl speed s (km/h) | yl time t (h)]]",
+       "c": ""
+      },
+      {
        "w": "$4$ hours",
        "r": "Put $s = 60$ into the equation.",
        "m": "A1"
@@ -5082,6 +5134,10 @@ window.UNITS.f11={
      "sol": [
       {
        "p": "Put the wanted time in and solve for the speed."
+      },
+      {
+       "f": "[[plot 0 130 0 12 | fn 240/x ; 20 125 | guide 80,0 80,3 | guide 0,3 80,3 | pt 80,3 ne (?, 3) | xl speed s (km/h) | yl time t (h)]]",
+       "c": ""
       },
       {
        "w": "$3s = 240$",
@@ -5177,6 +5233,10 @@ window.UNITS.f11={
      "sol": [
       {
        "p": "Subtract the rate of printer A from the joint rate to leave the rate of B."
+      },
+      {
+       "f": "[[geo auto 320 110 | part 0,0 7.2,0 7.2,1.3 0,1.3 | poly 7.2,0 12,0 12,1.3 7.2,1.3 | name 3.6,0.65 A prints 6/10 | name 9.6,0.65 B prints the rest | dim 0,1.3 12,1.3 the report after 6 minutes | seg 6,2.575 6,2.575]]",
+       "c": "In $6$ minutes printer A does $\\f{6}{10}$ of the work."
       },
       {
        "w": "$\\dfrac1b = \\dfrac16 - \\dfrac{1}{10} = \\dfrac{1}{15}$",

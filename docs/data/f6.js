@@ -49,6 +49,10 @@ window.UNITS.f6={
        "p": "Ask which numbers give $49$ when multiplied by themselves. Think about signs."
       },
       {
+       "f": "[[nl -8 8 2 | {-7} U {7}]]",
+       "c": "Both numbers are $7$ from zero, so both have square $49$."
+      },
+      {
        "w": "$7^2 = 49$ and $(-7)^2 = 49$",
        "r": "Look for numbers whose square is $49$."
       },
@@ -2285,6 +2289,10 @@ window.UNITS.f6={
        "p": "The new amount is all of the old amount plus $6\\%$ of it."
       },
       {
+       "f": "[[geo auto 320 100 | poly 0,0 10,0 10,1.1 0,1.1 | part 10,0 11.4,0 11.4,1.1 10,1.1 | name 5,0.55 1 | name 10.7,0.55 r | dim 0,1.1 11.4,1.1 b | seg 5.7,2.311 5.7,2.311]]",
+       "c": "The rate $r$ is the extra $6\\%$. The factor $b$ is the whole bar. The extra piece is not to scale."
+      },
+      {
        "w": "$b = 1 + r = 1.06$",
        "r": "Call the growth factor $b$ and the rate $r$, then add the rate to $1$.",
        "rules": [
@@ -2389,6 +2397,10 @@ window.UNITS.f6={
        "p": "The second $10\\%$ is taken on the new, larger amount, so multiply the factors."
       },
       {
+       "f": "[[bars 100 110 121 | start year_1 year_2 | yl Amount | vals]]",
+       "c": "The second rise is $10\\%$ of a larger amount."
+      },
+      {
        "w": "$1.1 \\times 1.1 = 1.21$",
        "r": "Multiply the factors.",
        "rules": [
@@ -2460,6 +2472,10 @@ window.UNITS.f6={
        "sol": [
         {
          "p": "The time is given, so substitute it into the model."
+        },
+        {
+         "f": "[[plot 0 6 0 500 | fn 120*1.25^x | guide 2,0 2,187.5 | guide 0,187.5 2,187.5 | pt 2,187.5 nw (2, ?) | pt 0,120 se (0, 120) | xl years | yl members]]",
+         "c": ""
         },
         {
          "w": "$120(1.25)^2 = 187.5$, about $188$",
@@ -2655,6 +2671,10 @@ window.UNITS.f6={
        "p": "The factor describes what is left, not what is lost."
       },
       {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10.2,0 10.2,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0 | name 0,-0.8 0 | seg 10.2,-0.25 10.2,1.35 | name 9.665,1.85 b = ? | name 9.665,-0.8 new value | seg 12,-0.25 12,1.35 | name 12.535,1.85 1 | name 12.535,-0.8 old | name 11.1,0.55 r]]",
+       "c": "The factor $b$ is the shaded part. The rate $r = 15\\%$ is the part that is lost."
+      },
+      {
        "w": "$b = 1 - r = 0.85$",
        "r": "Call the decay factor $b$ and the rate $r$, then subtract the rate from $1$.",
        "rules": [
@@ -2838,6 +2858,10 @@ window.UNITS.f6={
        "sol": [
         {
          "p": "The model already gives the value, so only the number of years is needed."
+        },
+        {
+         "f": "[[plot 0 10 0 26000 | fn 24000*0.8^x | guide 2,0 2,15360 | guide 0,15360 2,15360 | pt 2,15360 ne (2, ?) | xl years | yl value (baht)]]",
+         "c": ""
         },
         {
          "w": "$24000(0.8)^2 = 15360$",
@@ -3672,6 +3696,10 @@ window.UNITS.f6={
      "p": "The factor covers the whole old amount plus the increase."
     },
     {
+     "f": "[[geo auto 320 100 | poly 0,0 10,0 10,1.1 0,1.1 | part 10,0 11.4,0 11.4,1.1 10,1.1 | name 5,0.55 100% | name 10.7,0.55 7%]]",
+     "c": "The new amount is the old amount and $7\\%$ more. The extra piece is not to scale."
+    },
+    {
      "w": "$1 + 0.07 = 1.07$",
      "r": "Add the rate to $1$.",
      "rules": [
@@ -3726,6 +3754,10 @@ window.UNITS.f6={
    "sol": [
     {
      "p": "Decay needs the variable in the exponent and a base between $0$ and $1$."
+    },
+    {
+     "f": "[[plot -1 5 -0.5 6 | fn 4*0.8^x | fd 1.3*1.4^x | tag 4,1.64 s 0 < b < 1 | tag 3.4,4.2 w b > 1 | noxt | noyt]]",
+     "c": "With a multiplier $b$ between $0$ and $1$, the graph falls."
     },
     {
      "w": "$0 < 0.8 < 1$",
@@ -4165,6 +4197,10 @@ window.UNITS.f6={
        "p": "The value at $0$ is the start, and dividing the next value by it gives the multiplier."
       },
       {
+       "f": "[[plot -1 3 -3 42 | fn 4*3^x | pt 0,4 nw (0, a) | pt 1,12 nw (1, 12) | tag 1.1,8 e × b]]",
+       "c": "Let $a$ be the value at $x = 0$ and $b$ the multiplier for each step to the right."
+      },
+      {
        "w": "$a = 4$ and $b = \\dfrac{12}{4} = 3$",
        "r": "In $f(x) = ab^x$, $a$ is the start and $b$ is the multiplier.",
        "m": "M1",
@@ -4337,6 +4373,10 @@ window.UNITS.f6={
        "p": "Two years have passed, so the multiplier is used twice."
       },
       {
+       "f": "[[plot 0 9 0 27000 | fn 24000*0.85^x | guide 2,0 2,17340 | guide 0,17340 2,17340 | pt 2,17340 ne (2, ?) | xl years | yl value (baht)]]",
+       "c": ""
+      },
+      {
        "w": "$24000 \\times 0.85^2$",
        "r": "Substitute $t = 2$.",
        "m": "M1"
@@ -4485,6 +4525,10 @@ window.UNITS.f6={
        "p": "Work out both plans at $m = 3$ and compare."
       },
       {
+       "f": "[[plot 0 12 0 8000 | step 2 2000 | fn 1000+300*x | fd 1000*1.2^x | vd 3 | tag 9,3650 se A | tag 11,7400 w B | xl months | yl baht]]",
+       "c": "At $3$ months, plan A (the solid line) is still higher."
+      },
+      {
        "w": "$A = 1900$ and $B = 1728$",
        "r": "Substitute $m = 3$.",
        "m": "M1"
@@ -4507,6 +4551,10 @@ window.UNITS.f6={
      "sol": [
       {
        "p": "Work out the same two functions much later, when repeated multiplying has had time to build up."
+      },
+      {
+       "f": "[[plot 0 12 0 8000 | step 2 2000 | fn 1000+300*x | fd 1000*1.2^x | vd 10 | pt 10,4000 se A | pt 10,6192 nw B | xl months | yl baht]]",
+       "c": "By $10$ months the curve has passed the line."
       },
       {
        "w": "$A = 4000$ and $B \\approx 6192$",
@@ -4880,6 +4928,10 @@ window.UNITS.f6={
      "p": "The value at $x = 0$ is the start, and neighboring values give the multiplier."
     },
     {
+     "f": "[[plot -1 4 -4 45 | fn 5*2^x | pt 0,5 nw (0, 5) | pt 1,10 nw (1, 10) | tag 0,5 se start a | tag 1.1,8.5 se × b]]",
+     "c": "The table gives these two points. Let $a$ be the value at $x = 0$ and $b$ the multiplier for each step."
+    },
+    {
      "w": "$a = 5$ and $b = \\dfrac{10}{5} = 2$",
      "r": "Read the start $a$ and the multiplier $b$ in $y = ab^x$.",
      "rules": [
@@ -4936,6 +4988,10 @@ window.UNITS.f6={
      "p": "The factor is $1$ plus the rate, so look at what is above $1$."
     },
     {
+     "f": "[[geo auto 320 100 | poly 0,0 10,0 10,1.1 0,1.1 | part 10,0 11.4,0 11.4,1.1 10,1.1 | name 5,0.55 1 | name 10.7,0.55 0.03]]",
+     "c": "The part above $1$ is the growth. The extra piece is not to scale."
+    },
+    {
      "w": "$1.03 = 1 + 0.03$",
      "r": "The rate is the part above $1$.",
      "rules": [
@@ -4990,6 +5046,10 @@ window.UNITS.f6={
    "sol": [
     {
      "p": "A base below $1$ means a loss, and its distance from $1$ is the rate."
+    },
+    {
+     "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 11.28,0 11.28,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0 | name 0,-0.8 0% | seg 11.28,-0.25 11.28,1.35 | name 10.625,1.85 0.94 | name 10.625,-0.8 ? | seg 12,-0.25 12,1.35 | name 12.655,1.85 1 | name 12.655,-0.8 100%]]",
+     "c": "The unshaded part is lost each year."
     },
     {
      "w": "$1 - 0.94 = 0.06$",
@@ -5096,6 +5156,10 @@ window.UNITS.f6={
         ]
        ],
        "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+      },
+      {
+       "f": "[[geo auto 230 140 | poly 0,0 5.196,0 5.196,3.464 0,3.464 | side 5.196,0 0,0 3√3 cm | side 5.196,3.464 5.196,0 2√3 cm]]",
+       "c": "Write both sides with $\\sqrt3$."
       },
       {
        "w": "$10\\sqrt3$ cm",
@@ -5531,6 +5595,10 @@ window.UNITS.f6={
        "p": "Only whole months count, so test values until the total passes $2000$."
       },
       {
+       "f": "[[plot 0 5 0 3600 | fn 600*1.5^x ; 0 4.3 | ha 2000 | dots 0,600 1,900 2,1350 3,2025 4,3037.5 | pt 3,2025 nw (3, 2025) | xl months | yl followers]]",
+       "c": "Look for the first whole month above the dashed line."
+      },
+      {
        "w": "$600(1.5)^3 = 2025$",
        "r": "Test values of $m$.",
        "m": "M1"
@@ -5599,6 +5667,10 @@ window.UNITS.f6={
      "sol": [
       {
        "p": "Turn the hours into periods before substituting."
+      },
+      {
+       "f": "[[bars 80 40 20 10 5 | 0_h 4_h 8_h 12_h 16_h | yl Medicine (mg) | vals]]",
+       "c": "Each bar is half of the one before."
       },
       {
        "w": "$p = 16 \\div 4 = 4$",
@@ -5771,6 +5843,10 @@ window.UNITS.f6={
      "sol": [
       {
        "p": "Work out both models at $t = 5$ and compare."
+      },
+      {
+       "f": "[[plot 0 9 0 660000 | step 1 100000 | fn 600000*0.9^x | fd 600000-60000*x | vd 5 | pt 5,354294 ne exponential | pt 5,300000 sw linear | xl years | yl value (baht)]]",
+       "c": "The curve stays above the straight line after the first year."
       },
       {
        "w": "Exponential $\\approx 354\\,294$, linear $300\\,000$",

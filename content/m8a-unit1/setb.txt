@@ -45,6 +45,7 @@ A rod is exactly $50$ cm long. Which measurement is the least accurate?
 The sides of a triangle are $x$ cm, $\dfrac{x + 3}{2}$ cm and $\dfrac{2x}{3}$ cm. The perimeter is $21$ cm.
 (a) [3] Find $x$.
 ~plan The perimeter is the sum of the three sides, which gives one equation.
+>> [[geo auto 230 140 | poly 0,0 9,0 4.5,3.97 | side 9,0 0,0 x | tag 6.75,1.98 ne (x + 3)/2 | tag 2.25,1.98 nw 2x/3]] || The three sides add to $21$ cm.
 >> $x + \dfrac{x + 3}{2} + \dfrac{2x}{3} = 21$ || Add the sides and set the sum equal to the perimeter. || M1
 >> $6x + 3(x + 3) + 4x = 126$ || Multiply every term by $6$. || M1
 ~rule Distributive property | $6$ multiplies each of the four terms
@@ -99,6 +100,7 @@ The surface area of a cylinder is $S = 2\pi r^2 + 2\pi r h$.
 The temperature in a fridge goes from a low of $1^\circ$C to a high of $6^\circ$C.
 (a) [2] Write an absolute value equation whose solutions are $1$ and $6$.
 ~plan The two values are equally far from a center, so find the center and the distance.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.714,-0.15 1.714,0.15 | name 1.714,-0.65 1 | seg 3.429,-0.15 3.429,0.15 | name 3.429,-0.65 2 | seg 5.143,-0.15 5.143,0.15 | name 5.143,-0.65 3 | seg 6.857,-0.15 6.857,0.15 | name 6.857,-0.65 4 | seg 8.571,-0.15 8.571,0.15 | name 8.571,-0.65 5 | seg 10.286,-0.15 10.286,0.15 | name 10.286,-0.65 6 | seg 12,-0.15 12,0.15 | name 12,-0.65 7 | arr 6,0.75 10.286,0.75 | name 8.143,1.25 2.5 | dot 6,0 | dot 10.286,0 | dot 1.714,0 | arr 6,0.75 1.714,0.75 | name 3.857,1.25 2.5 | name 6,-1.4 temperature t]] || Let $t$ be the temperature. The middle of the two values is the same distance from both.
 >> $\dfrac{1 + 6}{2} = 3.5$ || Find the center. Each limit is $2.5$ from it. || M1
 ~rule Midpoint on a number line | $p = 1$, $q = 6$
 >> $|t - 3.5| = 2.5$ || Let $t$ be the temperature, and write its distance from the center. || A1
@@ -166,6 +168,7 @@ Half of a number, plus $4$, is equal to one third of the same number, plus $7$.
 A medicine must be kept at a temperature $C$ with $|C - 20| = 1.5$ at its two limits, where $C$ is in degrees Celsius. The temperature in Fahrenheit is $F = \dfrac95 C + 32$.
 (a) [2] Find the two limits in Celsius.
 ~plan The limits are where the distance from $20$ is $1.5$.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 17 | seg 1,-0.15 1,0.15 | seg 2,-0.15 2,0.15 | name 2,-0.65 18 | seg 3,-0.15 3,0.15 | seg 4,-0.15 4,0.15 | name 4,-0.65 19 | seg 5,-0.15 5,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 20 | seg 7,-0.15 7,0.15 | seg 8,-0.15 8,0.15 | name 8,-0.65 21 | seg 9,-0.15 9,0.15 | seg 10,-0.15 10,0.15 | name 10,-0.65 22 | seg 11,-0.15 11,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 23 | arr 6,0.75 9,0.75 | name 7.5,1.25 1.5 | dot 6,0 | dot 9,0 | dot 3,0 | arr 6,0.75 3,0.75 | name 4.5,1.25 1.5]]
 >> $C - 20 = 1.5$ or $C - 20 = -1.5$ || Write the two cases. || M1
 ~rule Absolute value equation | $A = C - 20$, $k = 1.5$
 >> $C = 21.5$ or $C = 18.5$ || Add $20$. || A1

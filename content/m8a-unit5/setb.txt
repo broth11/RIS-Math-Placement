@@ -6,6 +6,7 @@ The function $y = x^2$ takes only the inputs $-2, -1, 0, 1, 2$. Its range is
 - $-2, -1, 0, 1, 2$ :: That is the domain. ::: Listed the inputs.
 ~plan Square each of the five inputs and list every result once.
 >> $(-2)^2 = 4$, $(-1)^2 = 1$, $0^2 = 0$ || Square each input, and write each value once.
+>> [[map -2 -1 0 1 2 | 0 1 4 | -2>4 -1>1 0>0 1>1 2>4 | Input ; Output]]
 ~rule Domain and range | the range holds the outputs
 ~check The inputs $1$ and $2$ repeat results already listed.
 ?? (-2)**2==4
@@ -54,6 +55,7 @@ An arithmetic sequence has first term $20$ and common difference $-4$. The $6$th
 - $44$ :: The difference is negative. ::: Used a positive difference.
 - $4$ :: That is the $5$th term. ::: Gave the fifth term.
 ~plan From the first term to the sixth there are five steps.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −4 | seg 2,-0.15 2,0.15 | name 2,-0.65 0 | seg 4,-0.15 4,0.15 | name 4,-0.65 4 | seg 6,-0.15 6,0.15 | name 6,-0.65 8 | seg 8,-0.15 8,0.15 | name 8,-0.65 12 | seg 10,-0.15 10,0.15 | name 10,-0.65 16 | seg 12,-0.15 12,0.15 | name 12,-0.65 20 | arr 12,0.75 10,0.75 | name 11,1.25 −4 | arr 10,0.75 8,0.75 | name 9,1.25 −4 | dash 10,0 10,0.75 | arr 8,0.75 6,0.75 | name 7,1.25 −4 | dash 8,0 8,0.75 | arr 6,0.75 4,0.75 | name 5,1.25 −4 | dash 6,0 6,0.75 | arr 4,0.75 2,0.75 | name 3,1.25 −4 | dash 4,0 4,0.75 | dot 12,0 | name 12,-1.4 a₁]] || The first term $a_1$ is already there, so the $6$th term is only $5$ jumps away.
 >> $a_6 = 20 + (6 - 1)(-4) = 0$ || Add $d$ five times to $a_1$.
 ~rule Arithmetic sequence | $a_1 = 20$, $d = -4$
 ~check Listing them: $20, 16, 12, 8, 4, 0$.
@@ -65,6 +67,7 @@ The function $y = 3x - 2$ has range $-8, 1, 13$.
 >> Solve $3x - 2 = -8$, $1$ and $13$ || Set the rule equal to each output. || M1
 ~rule Domain and range | work from the range back to the domain
 >> $-2, 1, 5$ || Solve each equation. || A1
+>> [[map -2 1 5 | -8 1 13 | -2>-8 1>1 5>13 | Domain ; Range]]
 ~check Tripling $5$ and taking $2$ gives $13$.
 = $-2, 1, 5$
 ?? 3*-2-2==-8 and 3*5-2==13
@@ -89,6 +92,7 @@ Each pen costs $15$ baht and you have $80$ baht.
 ?? 15*5<=80<15*6
 (b) [2] Is the domain discrete or continuous? Explain.
 ~plan Pens are counted, so look at what that does to the graph.
+>> [[plot 0 7 0 90 | dots 0,0 1,15 2,30 3,45 4,60 5,75 | xl pens | yl cost (baht)]]
 >> Discrete || Only whole pens can be bought. || A1
 >> The graph is six separate points || There is no $2.5$ pens. || R1
 ~rule Discrete or continuous | a count
@@ -108,6 +112,7 @@ $p(x) = 4x - 3$ and $q(x) = -x + 12$.
 ~plan Equal outputs mean the two rules are equal.
 >> $4x - 3 = -x + 12$ || Set the rules equal. || M1
 >> $x = 3$ || Add $x$, add $3$, divide by $5$. || A1
+>> [[plot -2 9 -6 14 | grid | fn 4*x-3 | fd -1*x+12 | pt 3,9 e (3, 9)]] || The graphs meet at $x = 3$.
 ~skip rule: these steps undo operations
 ~check Both rules give $9$ at $x = 3$.
 = $x = 3$
@@ -116,6 +121,7 @@ $p(x) = 4x - 3$ and $q(x) = -x + 12$.
 A table shows savings of $250$, $400$ and $550$ baht after $1$, $2$ and $3$ weeks.
 (a) [2] Write a function for the savings $S$ after $w$ weeks.
 ~plan The weekly rise is the slope. One row of the table then gives the starting amount.
+>> [[plot 0 4 0 650 | step 1 100 | fn 150*x+100 | slope 1,250 2,400 | pt 1,250 nw (1, 250) | pt 2,400 nw (2, 400) | xl weeks | yl savings (baht)]]
 >> The savings rise $150$ each week, so $S = 150w$ plus a starting amount || Find the rate of change. || M1
 ~rule Linear function | equal weeks, equal rises
 >> $S = 150w + 100$ || Use $250 = 150(1) + 100$. || A1
@@ -135,6 +141,7 @@ A table shows savings of $250$, $400$ and $550$ baht after $1$, $2$ and $3$ week
 An arithmetic sequence has $a_3 = 17$ and $a_7 = 41$.
 (a) [2] Find the common difference.
 ~plan Count the steps between the two terms.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 17 | seg 3,-0.15 3,0.15 | seg 6,-0.15 6,0.15 | seg 9,-0.15 9,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 41 | arr 0,0.75 3,0.75 | name 1.5,1.25 +d | arr 3,0.75 6,0.75 | name 4.5,1.25 +d | dash 3,0 3,0.75 | arr 6,0.75 9,0.75 | name 7.5,1.25 +d | dash 6,0 6,0.75 | arr 9,0.75 12,0.75 | name 10.5,1.25 +d | dash 9,0 9,0.75 | dot 0,0 | dot 12,0]] || Let $d$ be the common difference. From the $3$rd term to the $7$th there are $4$ equal jumps.
 >> $41 - 17 = 4d$ || There are four steps from the $3$rd term to the $7$th. || M1
 ~rule Arithmetic sequence | $d$ is the common step
 >> $d = 6$ || Divide by $4$. || A1
@@ -165,6 +172,7 @@ A machine has the rule $f(x) = 10 - 2x$ with domain $0 \le x \le 5$.
 ?? 10-2*5==0
 (b) [2] Solve $f(x) = 4$.
 ~plan Set the rule equal to $4$.
+>> [[plot -1 7 -2 12 | grid | seg 0,10 5,0 cc | guide 0,4 3,4 | guide 3,0 3,4 | pt 3,4 ne (?, 4)]]
 >> $10 - 2x = 4$ || Set the function equal to $4$. || M1
 >> $x = 3$ || Solve the equation. || A1
 ~skip rule: these steps undo operations
@@ -173,6 +181,7 @@ A machine has the rule $f(x) = 10 - 2x$ with domain $0 \le x \le 5$.
 ?? 10-2*3==4
 (c) [2] For which $x$ is $f(x) > 6$?
 ~plan Solve the inequality, then keep only the inputs the machine accepts.
+>> [[plot -1 7 -2 12 | grid | seg 0,10 5,0 cc | ha 6 | pt 2,6 ne (2, 6) | pt 0,10 ne (0, 10)]] || The part of the graph above the dashed line is on the left.
 >> $10 - 2x > 6$ gives $x < 2$ || Subtract $10$, then divide by $-2$ and turn the sign. || M1
 ~rule Multiplying by a negative number | dividing by $-2$
 >> $0 \le x < 2$ || Keep the domain. || A1

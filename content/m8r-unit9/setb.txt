@@ -20,6 +20,7 @@ A line of fit is $y = -2x + 30$. For which $x$ does it predict $y = 12$?
 - $21$ :: Divide by $-2$, not by $-1$. ::: Dropped the $2$ and kept only the sign change.
 - $-9$ :: A negative divided by a negative is positive. ::: Lost a minus sign when dividing.
 ~plan Now $y$ is given. Undo the adding, then the multiplying.
+>> [[plot 0 16 0 34 | fn -2*x+30 | guide 9,0 9,12 | guide 0,12 9,12 | pt 9,12 ne (?, 12)]] || Start at $12$ on the $y$-axis and go across to the line.
 >> $-2x + 30 = 12$ || Set the line equal to $12$.
 >> $-2x = -18$, so $x = 9$ || Subtract $30$, then divide by $-2$.
 ~skip rule: these solve the equation
@@ -88,6 +89,7 @@ A line of fit for the hours $x$ of video watched and the battery charge $y$ perc
 ?? -8*0+96==96
 (b) [2] After how many hours does the line predict a charge of $20\%$?
 ~plan The charge is given, so solve for the hours.
+>> [[plot 0 13 0 110 | fn -8*x+96 ; 0 12 | guide 9.5,0 9.5,20 | guide 0,20 9.5,20 | pt 9.5,20 ne (?, 20) | xl hours of video | yl battery (%)]]
 >> $-8x + 96 = 20$ || Set the line equal to $20$. || M1
 >> $x = 9.5$ hours || Subtract $96$, then divide by $-8$. || A1
 ~skip rule: these solve the equation
@@ -107,6 +109,7 @@ In a group of $50$ students, $30$ play an instrument. Of those, $21$ sing in a c
 ?? 30-21==9 and 20-5==15 and 21+5==26 and 9+15==24
 (b) [2] Is singing in a choir associated with playing an instrument? Explain.
 ~plan Compare the choir percent for players with the choir percent for the others.
+>> [[bars 70 25 | instrument no_instrument | yl Percent in the choir | vals]]
 >> $\dfrac{21}{30} = 70\%$ and $\dfrac{5}{20} = 25\%$ || Compare the percent in choir for each group. || M1
 ~rule Relative frequency | group totals $30$ and $20$
 >> Yes, students who play are much more likely to sing in a choir || State the association. || R1
@@ -142,6 +145,7 @@ Noor's savings $y$ baht after $x$ weeks are shown with a line of fit.
 
 (a) [2] Use the two labeled points to write the equation of the line.
 ~plan Both points are labelled, and one of them is on the vertical axis.
+>> [[plot 0 10 0 200 | step 2 40 | fn 15*x+30 | slope 0,30 6,120 | pt 0,30 nw (0, 30) | pt 6,120 nw (6, 120) | xl weeks | yl savings (baht)]]
 >> Slope $= \dfrac{120 - 30}{6 - 0} = 15$ || Find the slope from the two points. || M1
 ~rule Slope | points $(0, 30)$ and $(6, 120)$
 >> $y = 15x + 30$ || The $y$-intercept is $30$. || A1
@@ -151,6 +155,7 @@ Noor's savings $y$ baht after $x$ weeks are shown with a line of fit.
 ?? 15*6+30==120
 (b) [2] After how many weeks does the line predict savings of $165$ baht?
 ~plan Set the savings equal to $165$ and solve for the weeks.
+>> [[plot 0 11 0 210 | fn 15*x+30 | guide 9,0 9,165 | guide 0,165 9,165 | pt 9,165 nw (?, 165) | xl weeks | yl savings (baht)]]
 >> $15x + 30 = 165$ || Set the line equal to $165$. || M1
 >> $x = 9$ || Subtract $30$, then divide by $15$. || A1
 ~skip rule: these solve the equation

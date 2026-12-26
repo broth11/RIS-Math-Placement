@@ -30,6 +30,7 @@ A square tile has an area of $150$ cm².
 ~plan Trap $150$ between the squares of two whole numbers next to each other.
 >> $12^2 = 144$ and $13^2 = 169$ || Find the perfect squares around $150$. || M1
 ~rule Meaning of an nth root | $144 < 150 < 169$
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 11 | seg 0.4,-0.15 0.4,0.15 | seg 0.8,-0.15 0.8,0.15 | seg 1.2,-0.15 1.2,0.15 | seg 1.6,-0.15 1.6,0.15 | seg 2,-0.15 2,0.15 | seg 2.4,-0.15 2.4,0.15 | seg 2.8,-0.15 2.8,0.15 | seg 3.2,-0.15 3.2,0.15 | seg 3.6,-0.15 3.6,0.15 | seg 4,-0.15 4,0.15 | name 4,-0.65 12 | seg 4.4,-0.15 4.4,0.15 | seg 4.8,-0.15 4.8,0.15 | seg 5.2,-0.15 5.2,0.15 | seg 5.6,-0.15 5.6,0.15 | seg 6,-0.15 6,0.15 | seg 6.4,-0.15 6.4,0.15 | seg 6.8,-0.15 6.8,0.15 | seg 7.2,-0.15 7.2,0.15 | seg 7.6,-0.15 7.6,0.15 | seg 8,-0.15 8,0.15 | name 8,-0.65 13 | seg 8.4,-0.15 8.4,0.15 | seg 8.8,-0.15 8.8,0.15 | seg 9.2,-0.15 9.2,0.15 | seg 9.6,-0.15 9.6,0.15 | seg 10,-0.15 10,0.15 | seg 10.4,-0.15 10.4,0.15 | seg 10.8,-0.15 10.8,0.15 | seg 11.2,-0.15 11.2,0.15 | seg 11.6,-0.15 11.6,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 14 | dot 4.99,0 | name 4.99,0.7 √150]]
 >> Between $12$ and $13$ || $144 < 150 < 169$. || A1
 ~skip rule: the second step states the interval
 ~check Since $150$ is close to $144$, the side is only a little over $12$ cm.
@@ -51,6 +52,7 @@ A square tile has an area of $150$ cm².
 ~plan Find the side first, then name the sets that contain it.
 >> $\sqrt{81} = 9$ || Take the square root of the area. || M1
 ~rule Meaning of an nth root | $9^2 = 81$
+>> [[geo auto 330 170 | plain 0,0 10,0 10,5 0,5 | poly 0.35,0.35 6.75,0.35 6.75,4.05 0.35,4.05 | part 0.7,0.7 3.7,0.7 3.7,3.1 0.7,3.1 | plain 10.6,0 15,0 15,5 10.6,5 | name 5,4.5 rational | name 3.5,3.5 integer | name 2.2,2.6 natural | name 12.8,4.5 irrational | dot 1.85,1.5 | tag 1.85,1.5 e 9]] || Every natural number is also an integer and a rational number.
 >> Natural, integer and rational || A counting number is also in the larger sets. || A1
 ~rule Sets of numbers | $9$ is natural
 ~check A $9$ by $9$ square covers $81$ cm².
