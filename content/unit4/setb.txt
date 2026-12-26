@@ -6,6 +6,7 @@ Which value **is** in the domain of $f(x) = \sqrt{x - 7}$?
 - $-7$ :: $-14$ is negative. ::: Changed the sign of the boundary.
 ~plan The quantity under a square root must not be negative.
 >> $x - 7 \ge 0$ gives $x \ge 7$ || Solve the condition for the inside.
+>> [[plot 0 17 -1 5 | grid | fn (x-7)^0.5 ; 7 17 | pt 7,0 nw (7, 0)]] || The graph starts at $x = 7$ and goes to the right.
 ~rule Even root domain | $x - 7 \ge 0$
 ~check Only the chosen value satisfies the inequality.
 ?? 7-7==0
@@ -28,6 +29,7 @@ What is the domain of $y = \sqrt[3]{x - 2}$?
 - $x \ge 0$ :: The inside is $x - 2$, and it may be negative. ::: Looked at $x$ alone.
 ~plan Ask whether an odd root can be taken of a negative number.
 >> $\sqrt[3]{-8} = -2$, so no input is excluded || Test a negative inside.
+>> [[plot -10 12 -4 4 | grid | fn cbrt(x-2) | pt 2,0 se (2, 0) | pt -6,-2 s (−6, −2)]] || The graph goes on for ever on both sides.
 ~rule Cube root graph | every real input
 ~check At $x = -6$ the value is the cube root of $-8$.
 ?? -2*-2*-2==-8
@@ -39,6 +41,7 @@ The graph of $y = \sqrt{x}$ is moved $6$ units to the right. Which equation resu
 - $y = \sqrt{x} + 6$ :: That moves it up. ::: Changed the output.
 ~plan A move along the horizontal axis changes the input.
 >> Replace $x$ by $x - 6$ || Apply the change inside the root.
+>> [[plot -1 15 -1 5 | grid | fd x^0.5 ; 0 15 | fn (x-6)^0.5 ; 6 15 | pt 0,0 se (0, 0) | pt 6,0 se (6, 0)]] || The dashed graph moves $6$ to the right.
 ~rule Shifting a graph | $h = 6$
 ~check The new starting point is $(6, 0)$.
 ?? sqrt(6-6)==0
@@ -50,6 +53,7 @@ Which function has the horizontal asymptote $y = -2$?
 - $y = 3^{-2x}$ :: Its asymptote is $y = 0$. ::: Took the exponent's coefficient as the level.
 ~plan Look for the number added outside the power.
 >> $3^x \to 0$, so $3^x - 2 \to -2$ || See what the output approaches.
+>> [[plot -5 3 -4 8 | grid | fn 3^x-2 | ha -2 | pt 0,-1 e (0, −1)]]
 ~rule Exponential asymptote | $k = -2$
 ~check At $x = -6$ the value is just above $-2$.
 ?? 3**-6-2>-2
@@ -61,6 +65,7 @@ $h(x) = \begin{cases} x - 1 & x < 4 \\ 2x & x \ge 4 \end{cases}$. Which values o
 - No value :: $x = 4$ lies in the second interval. ::: Left the boundary out.
 ~plan Solve each rule, then test the answer against its interval.
 >> $x - 1 = 8$ gives $9$, rejected; $2x = 8$ gives $4$, kept || Check each root.
+>> [[plot -1 7 -3 13 | grid | fn x-1 ; -1 4 | open 4,3 | fn 2*x ; 4 6.4 | ha 8 | pt 4,8 nw (4, 8)]] || The dashed line $y = 8$ meets only the second piece.
 ~rule Piecewise function | the interval decides which root counts
 ~check Substituting $4$ into the second rule gives $8$.
 ?? 2*4==8
@@ -71,6 +76,7 @@ Which pair of functions gives $(g \circ f)(x) = (x + 2)^3$?
 - $f(x) = x + 2$ and $g(x) = 3x$ :: That gives $3x + 6$. ::: Read the exponent as a multiplier.
 - $f(x) = 3$ and $g(x) = x + 2$ :: That gives the constant $5$. ::: Used the exponent as a function.
 ~plan Ask which operation is done to $x$ first.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 f | poly 3.5,0 6.3,0 6.3,1.2 3.5,1.2 | name 4.9,0.6 x + 2 | arr 6.4,0.6 8.1,0.6 | name 7.25,1.25 g | part 8.2,0 12.26,0 12.26,1.2 8.2,1.2 | name 10.23,0.6 (x + 2)³]] || The inside function acts first.
 >> Add $2$, then cube, so $f$ adds and $g$ cubes || Read the order.
 ~rule Composite function | $g(f(x))$
 ~check At $x = 1$: $f(1) = 3$ and $g(3) = 27$.
@@ -82,6 +88,7 @@ The point $(2, -5)$ lies on the graph of $f$. Which point lies on the graph of $
 - $(-2, -5)$ :: That changes a sign. ::: Reflected in the vertical axis.
 - $(-2, 5)$ :: Both signs are changed. ::: Rotated the point.
 ~plan An inverse exchanges inputs and outputs.
+>> [[plot -7 6 -7 6 | grid | fd x | guide 2,-5 -5,2 | pt 2,-5 e (2, −5) | pt -5,2 n (−5, 2)]] || Swapping the coordinates reflects the point in the line $y = x$.
 >> $(2, -5)$ becomes $(-5, 2)$ || Swap the two numbers.
 ~rule Inverse points | $(2, -5)$ on $f$
 ~check The two points are mirror images in the line $y = x$.
@@ -93,6 +100,7 @@ A regression line is found from data with $x$ between $5$ and $20$. For which $x
 - $x = 12$ :: That is inside the data. ::: Thought the middle is uncertain.
 - $x = 19$ :: That is still inside the range. ::: Took any value near the edge as outside.
 ~plan Compare each value with the range of the data.
+>> [[geo auto 330 90 | arr 0,0 13,0 | seg 0,-0.15 0,0.15 | name 0,-0.75 0 | seg 2,-0.15 2,0.15 | name 2,-0.75 10 | seg 4,-0.15 4,0.15 | name 4,-0.75 20 | seg 6,-0.15 6,0.15 | name 6,-0.75 30 | seg 8,-0.15 8,0.15 | name 8,-0.75 40 | seg 10,-0.15 10,0.15 | name 10,-0.75 50 | seg 12,-0.15 12,0.15 | name 12,-0.75 60 | part 1,0.25 4,0.25 4,1.05 1,1.05 | name 2.5,0.65 data | dot 12,0 | name 12,0.7 60]] || The farther from the data, the less reliable the prediction.
 >> $60 > 20$, so it is an extrapolation || Find which value lies outside.
 ~rule Interpolation and extrapolation | data from $5$ to $20$
 ~check The other three values all lie between $5$ and $20$.
@@ -103,6 +111,7 @@ The residuals of a linear fit are positive, then negative, then positive again a
 - Remove the negative residuals :: Data should not be deleted to improve a fit. ::: Deleted awkward data.
 - Nothing, since some are positive :: A pattern matters, not only the signs. ::: Thought mixed signs mean a good fit.
 ~plan A random scatter of residuals is good; a pattern is not.
+>> [[plot 0 9 0 10 | noxt | noyt | dots 1,4.4 2,2.7 3,1.8 4,1.5 5,1.8 6,2.9 7,4.7 8,7.2 | fd 0.42*x+1.5]] || An example. The points are above the line, then below it, then above it again.
 >> A curved pattern suggests a curved model || Read the pattern.
 ~rule Residual | signs in a run
 ~check A well chosen model leaves residuals with no clear shape.
@@ -180,6 +189,7 @@ The graph shows $y = a\sqrt{x - h} + k$.
 ?? -2*sqrt(1+3)+5==1
 (b) [1] State the range.
 ~plan The curve starts at its highest point.
+>> [[plot -5 8 -4 7 | fn 5-2*(x+3)^0.5 ; -3 8 | step 1 2 | ha 5 | pt -3,5 n (−3, 5)]] || The graph starts at the dashed line and goes down.
 >> $y \le 5$ || The root term is subtracted. || A1
 ~rule Domain and range | maximum at the start
 ~check Every later point is lower than $(-3, 5)$.
@@ -187,6 +197,7 @@ The graph shows $y = a\sqrt{x - h} + k$.
 ?? -2*sqrt(0)+5==5
 (c) [2] Find the $x$-intercept.
 ~plan Set the height to zero and isolate the root.
+>> [[plot -5 8 -4 7 | fn 5-2*(x+3)^0.5 ; -3 8 | step 1 2 | pt -3,5 nw (−3, 5) | pt 3.25,0 ne (?, 0)]]
 >> $\sqrt{x + 3} = \dfrac52$ || Subtract $5$ and divide by $-2$. || M1
 ~rule Solution of an equation | the height is $0$
 >> $x = \dfrac{13}{4}$ || Square and subtract $3$. || A1
@@ -227,6 +238,7 @@ Let $g(x) = \dfrac12\sqrt{4 - x} - 1$.
 The graph of $f(x) = a \cdot b^x + c$, with $b > 0$, has the horizontal asymptote $y = -4$ and passes through $(1, 2)$ and $(3, 50)$.
 (a) [1] Write down the value of $c$.
 ~plan The asymptote gives the added constant.
+>> [[plot -3 4 -10 60 | grid | fn 2*3^x-4 | ha -4 | pt 1,2 e (1, 2) | pt 3,50 w (3, 50)]] || The curve gets close to the dashed line $y = -4$.
 >> $c = -4$ || Match the asymptote. || A1
 ~rule Exponential asymptote | $k = -4$
 ~check Far to the left the powers vanish and only $-4$ remains.
@@ -306,6 +318,7 @@ The graph of $f$ is shown.
 [[plot -6 9 -3 5 | seg -4,-1 0,3 co | seg 0,1 4,-1 cc | seg 4,2 7,2 oc | pt -4,-1 sw (−4, −1) | tag 0,3 nw (0, 3) | pt 0,1 sw (0, 1) | pt 4,-1 se (4, −1) | tag 4,2 nw (4, 2) | pt 7,2 ne (7, 2)]]
 (a) [3] Write $f$ as a piecewise function.
 ~plan Find each line from two of its points and note which end is filled.
+>> [[plot -6 9 -3 5 | seg -4,-1 0,3 co | seg 0,1 4,-1 cc | seg 4,2 7,2 oc | slope -4,-1 0,3 | slope 0,1 4,-1 | pt -4,-1 sw (−4, −1) | tag 0,3 nw (0, 3) | pt 0,1 sw (0, 1) | pt 4,-1 se (4, −1) | tag 4,2 nw (4, 2) | pt 7,2 ne (7, 2)]]
 >> $x + 3$ for $-4 \le x < 0$ || Slope $1$, meeting the axis at $3$. || A1
 ~rule Slope-intercept form | $m = 1$, $b = 3$
 >> $1 - \dfrac12x$ for $0 \le x \le 4$ || The line falls $2$ over $4$. || A1
@@ -330,6 +343,7 @@ The function $g$ has no jump at $x = 2$.
 $$g(x) = \begin{cases} x^2 + k & x < 2 \\ 3x - 1 & x \ge 2 \end{cases}$$
 (a) [2] Find $k$.
 ~plan Both rules must give the same height at the boundary.
+>> [[plot -3 5 -2 13 | grid | fn x^2+1 ; -3 2 | fn 3*x-1 ; 2 4.6 | pt 2,5 se (2, 5)]] || The two pieces have to meet at $x = 2$.
 >> $4 + k = 5$ || Put $x = 2$ into each rule. || M1
 ~rule Piecewise function | the values agree at $x = 2$
 >> $k = 1$ || Subtract $4$. || A1
@@ -338,6 +352,7 @@ $$g(x) = \begin{cases} x^2 + k & x < 2 \\ 3x - 1 & x \ge 2 \end{cases}$$
 ?? 4+1==3*2-1
 (b) [4] Solve $g(x) = 10$.
 ~plan Solve each rule and keep only roots that lie in its interval.
+>> [[plot -4 5 -2 13 | grid | fn x^2+1 ; -3.4 2 | fn 3*x-1 ; 2 4.6 | dots 2,5 | ha 10 | pt -3,10 ne (?, 10) | pt 3.667,10 se (?, 10)]] || The dashed line $y = 10$ meets each piece once.
 >> $x^2 + 1 = 10$ gives $x = \pm 3$ || Solve the curved piece. || M1
 ~rule Square roots of a number | $x^2 = 9$
 >> $x = -3$, since $3$ is not less than $2$ || Reject the root outside the interval. || A1
@@ -364,6 +379,7 @@ The function $f$ is given by a table, and $g(x) = 2x - 1$.
 | $f(x)$ ¦ $4$ ¦ $1$ ¦ $5$ ¦ $2$ ¦ $3$
 (a) [2] Find $(f \circ g)(2)$ and $(g \circ f)(2)$.
 ~plan Read the order from right to left.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 2 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 f | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]] || For $(f \circ g)(2)$, first $g$, then $f$. For $(g \circ f)(2)$ the order is the other way round.
 >> $f(g(2)) = f(3) = 5$ || Use the rule, then the table. || A1
 ~rule Composite function | $g$ acts first
 >> $g(f(2)) = g(1) = 1$ || Use the table, then the rule. || A1
@@ -402,6 +418,7 @@ The table gives a function $f$.
 ?? 3==3
 (b) [2] A function $g$ has $g(1) = 4$, $g(2) = 9$ and $g(3) = 4$. Explain why $g$ has no inverse function.
 ~plan An inverse needs each output to come from one input.
+>> [[map 1 2 3 | 4 9 | 1>4 2>9 3>4 | Input ; Output]] || Two arrows arrive at $4$, so there is no single way back.
 >> Output $4$ comes from both $1$ and $3$ || Find the repeated output. || M1
 ~rule Horizontal line test | one output twice
 >> So $g^{-1}(4)$ would have two values, which a function cannot || State the failure. || R1
@@ -427,6 +444,7 @@ Let $g(x) = (x + 5)^2 - 1$ for $x \ge -5$.
 >> $y + 5 = \sqrt{x + 1}$ || Add $1$ and take the positive root. || A1
 ~rule Square roots of a number | $y + 5 \ge 0$
 >> $g^{-1}(x) = \sqrt{x + 1} - 5$ || Subtract $5$. || A1
+>> [[plot -7 7 -7 7 | grid | fn (x+5)^2-1 ; -5 -2.17 | fn (x+1)^0.5-5 ; -1 7 | fd x | pt -5,-1 w (−5, −1) | pt -1,-5 s (−1, −5)]] || The inverse is the reflection in the dashed line $y = x$.
 ~check The pair $(-2, 8)$ on $g$ turns into $(8, -2)$.
 = $g^{-1}(x) = \sqrt{x + 1} - 5$
 ?? sqrt(8+1)-5==-2 and (-2+5)**2-1==8
@@ -617,6 +635,7 @@ The graph of $f(x) = |x - 2| - 3$ is shown. On which interval is $f$ increasing?
 - $x > -3$ :: An interval of increase is read along the $x$-axis. ::: Used the height of the vertex.
 - $x < 2$ :: Read the graph from left to right. ::: Read the graph from right to left.
 ~plan Increasing means going up as $x$ moves to the right.
+>> [[plot -4 8 -5 5 | grid | abs 1,2,-3 | vd 2 | pt 2,-3 s (2, −3)]] || To the right of the dashed line the graph goes up.
 >> The graph turns at $x = 2$ and then rises || Find the turning point.
 ~rule Increasing and decreasing | the vertex is at $x = 2$
 ~check $f(3) = -2$ and $f(6) = 1$, so it is going up.

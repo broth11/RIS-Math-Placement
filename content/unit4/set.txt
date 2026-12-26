@@ -5,6 +5,7 @@ A function is defined by $f(x) = \dfrac{12}{x - 5}$. Which value is **not** in i
 - $-5$ :: The denominator is $-10$ there. ::: Changed the sign of the excluded value.
 - $12$ :: That gives $\dfrac{12}{7}$. ::: Took the numerator as the problem value.
 ~plan A fraction fails only when its bottom is zero.
+>> [[plot -4 14 -14 14 | grid | fn 12/(x-5) ; -4 4.15 | fn 12/(x-5) ; 5.85 14 | vd 5]] || The graph has no point at $x = 5$.
 >> $x - 5 = 0$ gives $x = 5$ || Find what makes the denominator vanish.
 ~rule Domain and range | the input $5$ has no output
 ~check Any other number, such as $6$, gives an ordinary value.
@@ -38,6 +39,7 @@ The graph of $y = x^2$ is changed to $y = (x + 4)^2$. How has it moved?
 - $4$ units up :: The number is inside the bracket, so it changes $x$. ::: Treated an inside change as an outside one.
 - $4$ units down :: The height of the vertex stays $0$. ::: Moved the graph vertically.
 ~plan A number added to the input moves the graph sideways.
+>> [[plot -8 4 -1 9 | grid | fd x^2 | fn (x+4)^2 | guide 0,0 -4,0 | pt 0,0 se (0, 0) | pt -4,0 s (h, 0)]] || Let $h$ be the $x$-coordinate of the new vertex. The dashed graph moves to the left.
 >> $x + 4 = x - (-4)$, so $h = -4$ || Match the general form.
 ~rule Shifting a graph | $h = -4$
 ~check The point $(-4, 0)$ lies on the new curve.
@@ -49,6 +51,7 @@ Which line is a horizontal asymptote of $y = 5 \cdot 2^x + 6$?
 - $y = 11$ :: That is the value at $x = 0$. ::: Read the $y$-intercept.
 - $x = 6$ :: A horizontal line has the form $y =$ a number. ::: Named a vertical line.
 ~plan Ask what the output settles toward.
+>> [[plot -5 2 -2 20 | grid | fn 5*2^x+6 | ha 6 | pt 0,11 w (0, 11)]] || To the left the curve gets closer and closer to the dashed line.
 >> $5 \cdot 2^x \to 0$ as $x$ decreases || Watch the power term.
 ~rule Exponential asymptote | $k = 6$
 ~check At $x = -8$ the value is about $6.02$.
@@ -61,6 +64,7 @@ For $h(x) = \begin{cases} 3x & x < 1 \\ x + 4 & x \ge 1 \end{cases}$, what is $h
 - Undefined :: $x = 1$ lies in the second domain. ::: Thought the boundary belongs to neither.
 ~plan Look at which condition the number satisfies.
 >> $1 \ge 1$, so $h(1) = 1 + 4 = 5$ || Use the second rule.
+>> [[plot -2 4 -5 9 | grid | fn 3*x ; -1.6 1 | open 1,3 | fn x+4 ; 1 4 | pt 1,5 nw (1, 5)]] || At $x = 1$ only the second piece has a filled point.
 ~rule Piecewise function | the sign $\ge$ includes the boundary
 ~check The first rule would need a number smaller than $1$.
 ?? 1+4==5
@@ -71,6 +75,7 @@ $f(x) = x - 6$ and $g(x) = x^2$. Which is $(g \circ f)(x)$?
 - $x^2 (x - 6)$ :: That is a product. ::: Multiplied the functions.
 - $x^2 + x - 6$ :: That is a sum. ::: Added the functions.
 ~plan The function written nearest to $x$ acts first.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 f | poly 3.5,0 6.3,0 6.3,1.2 3.5,1.2 | name 4.9,0.6 x − 6 | arr 6.4,0.6 8.1,0.6 | name 7.25,1.25 g | part 8.2,0 12.26,0 12.26,1.2 8.2,1.2 | name 10.23,0.6 (x − 6)²]] || The inside function acts first.
 >> $g(f(x)) = (x - 6)^2$ || Put $f(x)$ into $g$.
 ~rule Composite function | $g(f(x))$
 ~check Trying the number $7$ gives $1$ after subtracting, and squaring keeps it $1$.
@@ -82,6 +87,7 @@ A function $f$ has $f(3) = 8$ and $f(8) = -2$. What is $f^{-1}(8)$?
 - $\dfrac18$ :: The small $-1$ is not an exponent. ::: Took a reciprocal.
 - $-8$ :: An inverse does not change the sign. ::: Negated the value.
 ~plan An inverse reads the function backwards.
+>> [[geo auto 280 110 | poly 0,0 1.6,0 1.6,1.2 0,1.2 | poly 6,0 7.6,0 7.6,1.2 6,1.2 | name 0.8,0.6 3 | name 6.8,0.6 8 | arr 1.8,0.9 5.8,0.9 | arr 5.8,0.3 1.8,0.3 | name 3.8,1.5 f | name 3.8,-0.4 f⁻¹]] || The inverse goes back.
 >> $f(3) = 8$, so $f^{-1}(8) = 3$ || Swap input and output.
 ~rule Inverse points | $(3, 8)$
 ~check Applying $f$ to the answer gives back $8$.
@@ -93,6 +99,7 @@ A regression line has $r = -0.96$. What does this show?
 - The slope of the line is $-0.96$ :: $r$ measures fit, not slope. ::: Confused $r$ with the slope.
 - $96\%$ of the points lie below the line :: $r$ does not count points. ::: Read $r$ as a percentage of points.
 ~plan The sign gives the direction and the size gives the strength.
+>> [[plot 0 9 0 10 | noxt | noyt | dots 1,8.8 2,7.9 2.6,7.2 3.4,6.7 4.2,5.6 5,5 5.8,3.9 6.6,3.3 7.4,2.3 | fd 9.8-1*x]] || An example. The points fall and stay close to a line.
 >> Near $-1$: strong and decreasing || Read the sign and the size.
 ~rule Correlation coefficient | $r = -0.96$
 ~check A value near $0$ would mean almost no linear pattern.
@@ -112,6 +119,7 @@ The graph of $y = f(x)$ is shown.
 [[plot -2 9 -6 14 | fn x^2-6x+5 ; 0 7 | pt 0,5 ne (0, 5) | pt 3,-4 s (3, −4) | pt 7,12 nw (7, 12) | step 1 2]]
 (a) [2] State the domain and the range of $f$.
 ~plan Read across the graph for the inputs and up it for the outputs.
+>> [[plot -2 9 -6 14 | fn x^2-6*x+5 ; 0 7 | step 1 2 | seg 0,0 7,0 cc | guide 7,0 7,12 | guide 3,-4 0,-4 | guide 7,12 0,12 | pt 0,5 ne (0, 5) | pt 3,-4 s (3, −4) | pt 7,12 nw (7, 12)]] || The shadow on the $x$-axis is the domain. The heights go from $-4$ to $12$.
 >> Domain $0 \le x \le 7$ || Use the two ends of the curve. || A1
 ~rule Domain and range | ends at $x = 0$ and $x = 7$
 >> Range $-4 \le y \le 12$ || Use the lowest and highest points. || A1
@@ -129,6 +137,7 @@ The graph of $y = f(x)$ is shown.
 ?? 1-6+5==0 and 25-30+5==0
 (c) [1] Solve $f(x) = 5$.
 ~plan Draw an imaginary horizontal line at height five.
+>> [[plot -2 9 -6 14 | fn x^2-6*x+5 ; 0 7 | step 1 2 | ha 5 | pt 0,5 ne (?, 5) | pt 6,5 se (?, 5)]] || The dashed line is $y = 5$.
 >> $x = 0$ or $x = 6$ || Solve $x^2 - 6x = 0$. || A1
 ~rule Zero product property | $x(x - 6) = 0$
 ~check The point $(0, 5)$ is marked on the graph, and its mirror is $(6, 5)$.
@@ -157,6 +166,7 @@ Let $f(x) = x^2 + 3x$ and $g(x) = 5x + 8$.
 >> $(x - 4)(x + 2) = 0$ || Factor the difference. || M1
 ~rule Factoring a trinomial | product $-8$, sum $-2$
 >> $x = 4$ or $x = -2$ || Solve each factor. || A1
+>> [[plot -6 7 -5 32 | grid | fn x^2+3*x | fd 5*x+8 | pt 4,28 w (4, 28) | pt -2,-2 se (−2, −2)]] || The graphs of $f$ and $g$ meet twice.
 ~check At $x = 4$ both functions equal $28$.
 = $x = 4$ or $x = -2$
 ?? 16+12==5*4+8 and 4-6==5*(-2)+8
@@ -362,6 +372,7 @@ Let $f(x) = 3x - 2$ and $g(x) = x^2 + 1$.
 ?? expand(3*(x**2+1)-2)==3*x**2+1
 (b) [2] Find $(g \circ f)(2)$.
 ~plan Work from the inside out with the number.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 2 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 f | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 g | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]] || First $f$, then $g$.
 >> $f(2) = 4$ || Evaluate the inner function. || M1
 ~rule Function notation | input $2$
 >> $g(4) = 17$ || Put that into the outer function. || A1
@@ -414,6 +425,7 @@ Let $f(x) = \sqrt{x - 3} + 4$.
 >> $(x - 4)^2 = y - 3$ || Subtract $4$ and square. || A1
 ~rule Squaring both sides | $\sqrt{y - 3} = x - 4$
 >> $f^{-1}(x) = (x - 4)^2 + 3$ || Add $3$. || A1
+>> [[plot -1 11 -1 11 | grid | fn (x-3)^0.5+4 ; 3 11 | fn (x-4)^2+3 ; 4 6.83 | fd x | pt 3,4 w (3, 4) | pt 4,3 s (4, 3)]] || The inverse is the reflection in the dashed line $y = x$.
 ~check The input $7$ goes to $6$ and the inverse sends $6$ home to $7$.
 = $f^{-1}(x) = (x - 4)^2 + 3$
 ?? (sqrt(7-3)+4-4)**2+3==7
@@ -538,6 +550,7 @@ Let $f(x) = 2x + 3$ and $g(x) = x^2 - 4x$.
 >> $x = 2y + 3$ || Swap the variables. || M1
 ~rule Finding an inverse | $y = f(x)$
 >> $f^{-1}(x) = \dfrac{x - 3}{2}$ || Make $y$ the subject. || A1
+>> [[plot -7 8 -7 8 | grid | fn 2*x+3 | fn (x-3)/2 | fd x | pt 0,3 w (0, 3) | pt 3,0 s (3, 0)]] || The inverse is the reflection in the dashed line $y = x$.
 ~check Doubling and adding three takes $5$ to $13$, and the new rule takes $13$ back.
 = $f^{-1}(x) = \dfrac{x - 3}{2}$
 ?? (2*5+3-3)/2==5
@@ -601,6 +614,7 @@ The graph of $f$ is shown. For which values of $x$ is $f(x)$ positive?
 - $0 < y < 4$ :: The question asks for values of $x$. ::: Gave outputs instead of inputs.
 - $x < -1$ or $x > 3$ :: Look at the sign of the height there. ::: Gave where the function is negative.
 ~plan Positive means the graph is above the $x$-axis.
+>> [[plot -4 6 -6 6 | grid | fn -(x-1)^2+4 | seg -1,0 3,0 oo | pt 1,4 n (1, 4) | tag -1,0 nw −1 | tag 3,0 ne 3 | tag 1,1.6 n +]] || The part above the axis is between the open circles.
 >> Above the axis for $-1 < x < 3$ || Read between the intercepts.
 ~rule Zeros of a function | the zeros are $-1$ and $3$
 ~check A test value inside, $0$, gives height $3$, while $4$ lies outside and gives $-5$.
@@ -613,6 +627,7 @@ $g(x) = (x - 5)^2$ for $x \le 5$. What is $g^{-1}(x)$?
 - $\dfrac{1}{(x - 5)^2}$ :: An inverse function is not a reciprocal. ::: Read $-1$ as a power.
 ~plan Solve for the input, and let the domain of $g$ choose the root.
 >> $x = (y - 5)^2$, so $y - 5 = -\sqrt{x}$ || Swap and take the root that keeps $y \le 5$.
+>> [[plot -1 11 -1 11 | grid | fn (x-5)^2 ; 1.7 5 | fn 5-x^0.5 ; 0 11 | fd x | pt 5,0 s (5, 0) | pt 0,5 w (0, 5)]] || The inverse is the reflection in the dashed line. It goes down from $5$, so the root has a minus sign.
 ~rule Inverse domain and range | the range of $g^{-1}$ is $y \le 5$
 ~check Follow one point through: $g$ sends $3$ to $4$, and the inverse sends $4$ back to $3$.
 ?? (3-5)**2==4 and 5-sqrt(4)==3
@@ -646,6 +661,7 @@ $15000$ baht is invested at $4\%$ per year, compounded quarterly.
 ?? near(15000*1.01**12-15000,1900)
 (c) [2] After how many years is the value $20000$ baht? Give one decimal place.
 ~plan The unknown is in the exponent, so use the calculator graph.
+>> [[plot 0 10 10000 24000 | fn 15000*1.01^(4*x) | ha 20000 | guide 7.23,10000 7.23,20000 | pt 7.23,20000 nw (?, 20000) | xl years | yl value (baht)]] || The time is where the curve reaches the dashed line.
 >> Graph $y = 15000(1.01)^{4x}$ and $y = 20000$ || Enter both sides. || M1
 ~rule Intersections | the value equals $20000$
 >> $x = 7.2$ years || G-Solv, ISCT and round. || A1

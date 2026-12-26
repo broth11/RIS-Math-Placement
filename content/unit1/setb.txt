@@ -42,6 +42,7 @@ The graphs of $y = 2x - 4$ and $y = 5 - x$ are shown. What is the solution of $2
 ~plan Each side of the equation is one of the lines. The sides are equal where the lines meet.
 >> The lines meet at $(3, 2)$ || Read the point from the graph.
 ~rule Intersections | $2x - 4 = 5 - x$
+>> [[plot -1 7 -5 7 | grid | line 2,-4 | line -1,5 | guide 3,0 3,2 | pt 3,2 e (3, 2)]] || Go down from the crossing to the $x$-axis.
 >> $x = 3$ || The solution is the $x$-value. The $2$ is the value of both sides.
 ~check With algebra: add $x$ and $4$ to get $3x = 9$.
 ?? 2*3-4==5-3
@@ -65,6 +66,7 @@ Which inequality has the solution $x < -4$?
 - $3x - 1 > -13$ :: Which way does the sign point after you add $1$? ::: Found the right boundary, but the direction is $x > -4$.
 ~plan All four have the same boundary, $-4$. So only the direction matters.
 >> $-2x > 8$ becomes $x < -4$ || Divide both sides by $-2$ and flip the sign.
+>> [[nl -8 2 1 | (-oo,-4)]]
 ~rule Multiplying by a negative number | dividing by $-2$
 ~check Test $x = -5$: $-2 \times (-5) = 10 > 8$. It fails in each of the other three.
 ?? 10>8 and not (-10>-8) and not (10<8) and not (-16>-13)
@@ -104,6 +106,7 @@ The graph shows the two solutions of an equation. Which equation is it?
 - $|x + 3| = 8$ :: How far is each point from the middle? ::: Used the distance between the two points instead of the distance from the middle.
 - $|x + 4| = 3$ :: Which number is the middle and which is the distance? ::: Swapped the middle and the distance.
 ~plan An absolute value equation gives two points at the same distance from a middle. Find the middle first.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −9 | seg 1,-0.15 1,0.15 | name 1,-0.65 −8 | seg 2,-0.15 2,0.15 | name 2,-0.65 −7 | seg 3,-0.15 3,0.15 | name 3,-0.65 −6 | seg 4,-0.15 4,0.15 | name 4,-0.65 −5 | seg 5,-0.15 5,0.15 | name 5,-0.65 −4 | seg 6,-0.15 6,0.15 | name 6,-0.65 −3 | seg 7,-0.15 7,0.15 | name 7,-0.65 −2 | seg 8,-0.15 8,0.15 | name 8,-0.65 −1 | seg 9,-0.15 9,0.15 | name 9,-0.65 0 | seg 10,-0.15 10,0.15 | name 10,-0.65 1 | seg 11,-0.15 11,0.15 | name 11,-0.65 2 | seg 12,-0.15 12,0.15 | name 12,-0.65 3 | arr 6,0.75 10,0.75 | name 8,1.25 4 | dot 6,0 | dot 10,0 | dot 2,0 | arr 6,0.75 2,0.75 | name 4,1.25 4]] || The middle is the same distance from both solutions.
 >> $\dfrac{-7 + 1}{2} = -3$ || Find the middle of the two points.
 ~rule Midpoint on a number line | ends $-7$ and $1$
 >> $1 - (-3) = 4$ || Find the distance from the middle to one point.
@@ -118,6 +121,7 @@ Which equation has no solution?
 - $|x - 4| = 0$ :: Which number is at distance $0$ from $4$? ::: A distance can be $0$. The solution is $x = 4$.
 - $|2x| = 9$ :: Must a solution be a whole number? ::: The solutions are $4.5$ and $-4.5$.
 ~plan Get each absolute value alone. Then ask whether a distance can have that value.
+>> [[plot -9 4 -4 8 | grid | abs 1,-3,0 | ha -2]] || A distance is never negative. The V does not reach the dashed line $y = -2$.
 >> $|x + 3| = 5 - 7 = -2$ || Subtract $7$ from both sides of the first option.
 >> There is no solution || A distance cannot be $-2$.
 ~rule Absolute value is never negative | $|x + 3| \ge 0$
@@ -130,6 +134,7 @@ For which values of $k$ is every real number a solution of $|x + 1| \ge k$?
 - $k \ge 0$ :: Try $k = 5$ with $x = 0$. ::: Reversed the direction. For $k = 5$ the number $0$ fails, because $1 \ge 5$ is false.
 - No value of $k$ :: Can a distance be less than $-3$? ::: Forgot that an absolute value is always greater than any negative number.
 ~plan Think about the smallest value the left side can have. The inequality must hold even there.
+>> [[plot -7 5 -3 7 | grid | abs 1,-1,0 | pt -1,0 s (−1, 0) | ha -1 | tag 3.4,-1 s y = k]] || The V stays on or above every dashed line $y = k$ with $k \le 0$.
 >> The smallest value of $|x + 1|$ is $0$, at $x = -1$ || A distance is never negative.
 ~rule Absolute value is never negative | $|x + 1| \ge 0$
 >> $0 \ge k$, so $k \le 0$ || If the smallest value works, all the others work too.
@@ -139,6 +144,7 @@ For which values of $k$ is every real number a solution of $|x + 1| \ge k$?
 A water tank is $\dfrac{5}{6}$ full. A gardener uses $\dfrac{1}{4}$ of the water in it. Then rain adds $\dfrac{1}{8}$ of a full tank.
 (a) [3] What fraction of the tank is full now?
 ~plan The gardener uses a part of the water, not a part of the tank. So multiply first, then add the rain.
+>> [[geo auto 340 90 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 0.5,0 0.5,1.1 0,1.1 | part 0.5,0 1,0 1,1.1 0.5,1.1 | part 1,0 1.5,0 1.5,1.1 1,1.1 | part 1.5,0 2,0 2,1.1 1.5,1.1 | part 2,0 2.5,0 2.5,1.1 2,1.1 | part 2.5,0 3,0 3,1.1 2.5,1.1 | part 3,0 3.5,0 3.5,1.1 3,1.1 | part 3.5,0 4,0 4,1.1 3.5,1.1 | part 4,0 4.5,0 4.5,1.1 4,1.1 | part 4.5,0 5,0 5,1.1 4.5,1.1 | part 5,0 5.5,0 5.5,1.1 5,1.1 | part 5.5,0 6,0 6,1.1 5.5,1.1 | part 6,0 6.5,0 6.5,1.1 6,1.1 | part 6.5,0 7,0 7,1.1 6.5,1.1 | part 7,0 7.5,0 7.5,1.1 7,1.1 | plain 7.5,0 8,0 8,1.1 7.5,1.1 | plain 8,0 8.5,0 8.5,1.1 8,1.1 | plain 8.5,0 9,0 9,1.1 8.5,1.1 | plain 9,0 9.5,0 9.5,1.1 9,1.1 | plain 9.5,0 10,0 10,1.1 9.5,1.1 | plain 10,0 10.5,0 10.5,1.1 10,1.1 | plain 10.5,0 11,0 11,1.1 10.5,1.1 | plain 11,0 11.5,0 11.5,1.1 11,1.1 | plain 11.5,0 12,0 12,1.1 11.5,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0 | seg 7.5,-0.25 7.5,1.35 | name 6.79,1.85 after watering | seg 10,-0.25 10,1.35 | name 10.71,1.85 5/6 | seg 12,-0.25 12,1.35 | name 12,1.85 full]] || The gardener takes one quarter of the $\dfrac56$.
 >> $\dfrac{5}{6} \times \dfrac{3}{4}$ || One quarter is used, so three quarters of the water is left. || M1
 ~rule Multiplying fractions | $\tfrac56 \times \tfrac34$
 >> $= \dfrac{5}{8}$ || Cancel the common factor $3$ in $\tfrac{15}{24}$. || A1
@@ -156,6 +162,7 @@ A rectangle is $\sqrt{75}$ cm long and $\sqrt{12}$ cm wide.
 ~plan The two roots look different, but both hide a multiple of the same root. Simplify before you add.
 >> $\sqrt{75} = 5\sqrt{3}$ and $\sqrt{12} = 2\sqrt{3}$ || Split off the square factors $25$ and $4$. || M1
 ~rule Product of roots | $75 = 25 \times 3$ and $12 = 4 \times 3$
+>> [[geo auto 230 120 | poly 0,0 8.66,0 8.66,3.464 0,3.464 | side 8.66,0 0,0 5√3 | side 8.66,3.464 8.66,0 2√3 | side 0,3.464 8.66,3.464 5√3 | side 0,0 0,3.464 2√3]] || Now all the sides are multiples of $\sqrt3$.
 >> $5\sqrt{3} + 2\sqrt{3} = 7\sqrt{3}$ || Add the like terms. || A1
 ~rule Like radicals | both have $\sqrt3$
 >> $2 \times 7\sqrt{3} = 14\sqrt{3}$ cm || Double the sum of the length and the width. || A1
@@ -201,6 +208,7 @@ The rectangle and the square have the same perimeter. All lengths are in centime
 A hiker walks from a village to a lake at $4$ km/h and comes back on the same path at $6$ km/h. The whole walk takes $2\tfrac12$ hours.
 (a) [4] Find the distance from the village to the lake.
 ~plan Time is distance divided by speed. The two times add to the total, so the distance appears in two fractions.
+>> [[geo auto 320 110 | dot 0,0 | dot 10,0 | seg 0,0 10,0 | tag 0,0 w village | tag 10,0 e lake | arr 0.5,1.15 9.5,1.15 | name 5,1.75 4 km/h | arr 9.5,-0.9 0.5,-0.9 | name 5,-1.6 6 km/h | name 5,0.45 x km]] || Let $x$ be the distance. It is the same both ways.
 >> $\dfrac{x}{4} + \dfrac{x}{6} = \dfrac{5}{2}$ || Let $x$ be the distance in km. Add the time there and the time back. || M1
 ~rule Speed | time is distance divided by speed
 >> $3x + 2x = 30$ || Multiply every term by $12$. || M1
@@ -214,6 +222,7 @@ A hiker walks from a village to a lake at $4$ km/h and comes back on the same pa
 At midnight the temperature is $0$ °C. After $t$ hours it is $-4t$ °C.
 (a) [2] For which values of $t$ is the temperature below $-18$ °C?
 ~plan Write "below" as an inequality. Then only one step is needed, but look at the sign of the number you divide by.
+>> [[plot 0 8 -30 5 | fn -4*x ; 0 7.4 | guide 4.5,0 4.5,-18 | guide 0,-18 4.5,-18 | pt 4.5,-18 ne (?, −18) | xl time t (h) | yl °C]]
 >> $-4t < -18$ || Below means less than. || M1
 ~rule Words for inequalities | below means $<$
 >> $t > 4.5$ || Divide both sides by $-4$ and flip the sign. || A1
@@ -228,6 +237,7 @@ At midnight the temperature is $0$ °C. After $t$ hours it is $-4t$ °C.
 ~rule Distributive property | $2$ multiplies $3x$ and $-1$
 >> $-2 > -5$ || Subtract $6x$ from both sides. || A1
 >> This is always true, so every real number is a solution || No value of $x$ can change it. || R1
+>> [[plot -3 4 -14 14 | grid | fn 6*x-2 | fd 6*x-5 | tag 1.4,6 w 6x − 2 | tag 1.8,5.8 e 6x − 5]] || The solid line is above the dashed line everywhere.
 ~rule Variable cancels out | the statement left is $-2 > -5$
 ~check Try $x = 0$: $-2 > -5$. Try $x = 100$: $598 > 595$. The left side is always $3$ more.
 = All real numbers
@@ -263,6 +273,7 @@ A set has all the numbers that are greater than $-2$ and at most $5$.
 ~rule Multiplying by a negative number | multiplying by $-1$
 >> $x \ge 4$ || Divide by $3$. The sign stays, because $3$ is positive. || A1
 ~rule Multiplying by a positive number | dividing by $3$
+>> [[geo auto 330 110 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.7 0 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.7 1 | seg 3,-0.15 3,0.15 | name 3,-0.7 2 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.7 3 | seg 6,-0.15 6,0.15 | name 6,-0.7 4 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.7 5 | seg 9,-0.15 9,0.15 | name 9,-0.7 6 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.7 7 | seg 12,-0.15 12,0.15 | name 12,-0.7 8 | dot 6,1.6 | arr 6,1.6 11.6,1.6 | tag 11.6,1.6 e x ≥ 4 | arr 5.8,0.8 0.4,0.8 | circ 6,0.8 0.15 | tag 0.4,0.8 w x < 4]] || The two rays share no point. The number $4$ is only in the upper one.
 >> There is no solution || No number is less than $4$ and also at least $4$. || R1
 ~rule Compound inequality | AND takes only the overlap
 ~check The only number to worry about is $4$: $5 - 4 = 1$, and $1 > 1$ is false.

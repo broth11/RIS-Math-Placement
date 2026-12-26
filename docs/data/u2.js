@@ -1267,6 +1267,10 @@ window.UNITS.u2={
          "p": "The frame is what is left when the photo is cut out of the larger outer rectangle."
         },
         {
+         "f": "[[geo auto 270 200 | poly 0,0 17,0 17,13 0,13 | part 3,3 14,3 14,10 3,10 | name 8.5,6.5 photo | dim 3,0 0,0 2 | dim 14,0 3,0 x + 6 | dim 17,0 14,0 2 | dim 17,3 17,0 2 | dim 17,10 17,3 x + 2 | dim 17,13 17,10 2 | seg 1.5,-2.55 1.5,-2.55 | seg 8.5,-2.55 8.5,-2.55 | seg 15.5,-2.55 15.5,-2.55 | seg 19.55,1.5 19.55,1.5 | seg 19.55,6.5 19.55,6.5 | seg 19.55,11.5 19.55,11.5]]",
+         "c": "The frame adds $2$ cm at both ends of each side."
+        },
+        {
          "w": "Outer length $x + 6 + 4 = x + 10$, outer width $x + 2 + 4 = x + 6$",
          "r": "The frame adds $2$ cm at both ends of each side.",
          "m": "M1"
@@ -1548,6 +1552,10 @@ window.UNITS.u2={
        "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end.\nTwo numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
       },
       {
+       "f": "[[plot -4 7 -4 11 | grid | fn (x-1)*(x-2) | ha 6 | pt -1,6 w (−1, 6) | pt 4,6 e (4, 6)]]",
+       "c": "The solutions are where the curve reaches the height $6$."
+      },
+      {
        "k": "At $x = -1$ the original factors are $-2$ and $-3$: the product is $6$, yet neither equals $6$."
       }
      ],
@@ -1614,6 +1622,10 @@ window.UNITS.u2={
         ]
        ],
        "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "f": "[[plot -3 12 -24 20 | grid | fn x^2-9*x | pt 0,0 ne (0, 0) | pt 9,0 nw (9, 0)]]",
+       "c": "The graph of $y = x^2 - 9x$ crosses the $x$-axis twice, so $x = 0$ must not be lost."
       },
       {
        "k": "The value $0$ satisfies $x^2 = 9x$ but would be impossible after dividing by $x$."
@@ -2208,6 +2220,10 @@ window.UNITS.u2={
        "r": "The constant is the product, and the coefficient of $x$ is the sum."
       },
       {
+       "f": "[[area x 4 | x −6 | x² 4x ; −6x −24]]",
+       "c": "The middle boxes add to $-2x$."
+      },
+      {
        "w": "$-6$ and $4$, so $(x - 6)(x + 4)$",
        "r": "Check: $-6 \\times 4 = -24$ and $-6 + 4 = -2$."
       },
@@ -2676,6 +2692,10 @@ window.UNITS.u2={
          "p": "The width from (a) fixes both sides, so only the distance around remains."
         },
         {
+         "f": "[[geo auto 230 140 | poly 0,0 12,0 12,7 0,7 | side 12,0 0,0 7 + 5 = 12 m | side 12,7 12,0 7 m]]",
+         "c": ""
+        },
+        {
          "w": "$2(7 + 12) = 38$ m",
          "r": "The length is $7 + 5 = 12$ m.",
          "m": "A1",
@@ -2932,6 +2952,10 @@ window.UNITS.u2={
         ]
        ],
        "y": "The product $pq = ac$ is what makes the two groups end with the same bracket."
+      },
+      {
+       "f": "[[area x −4 | 3x 2 | 3x² −12x ; 2x −8]]",
+       "c": "The two numbers split the middle term into two boxes."
       },
       {
        "w": "$3x^2 - 12x + 2x - 8 = 3x(x - 4) + 2(x - 4) = (x - 4)(3x + 2)$",
@@ -3436,6 +3460,10 @@ window.UNITS.u2={
          "m": "M1"
         },
         {
+         "f": "[[area 2x 1 | 3x −2 | 6x² 3x ; −4x −2]]",
+         "c": "Factor the bracket. Its middle boxes add to $-x$."
+        },
+        {
          "w": "$2\\big(6x^2 + 3x - 4x - 2\\big) = 2\\big(3x(2x + 1) - 2(2x + 1)\\big)$",
          "r": "Split $-x$ into $3x - 4x$, then factor each pair.",
          "m": "A1",
@@ -3474,6 +3502,10 @@ window.UNITS.u2={
        "sol": [
         {
          "p": "Positive integer terms leave very few possibilities, so list the bracket pairs and expand them."
+        },
+        {
+         "f": "[[area 2x 1 | x 5 | 2x² x ; 10x 5]]",
+         "c": "One way to fill the corners. The middle boxes give $k = 11$."
         },
         {
          "w": "$(2x + 1)(x + 5)$ or $(2x + 5)(x + 1)$",
@@ -4116,6 +4148,10 @@ window.UNITS.u2={
          "p": "The shaded area is one square minus another. That sentence is already the equation."
         },
         {
+         "f": "[[geo auto 230 200 | poly 0,0 9,0 9,4 4,4 4,9 0,9 | dash 4,9 9,9 | dash 9,9 9,4 | side 9,0 0,0 x | side 0,0 0,9 x | side 9,9 9,4 5 cm | side 4,9 9,9 5 cm | name 6.5,6.5 25 cm² | name 3,2.2 56 cm²]]",
+         "c": "The whole square is the remaining part and the piece that was cut."
+        },
+        {
          "w": "$x^2 - 5^2 = 56$",
          "r": "Subtract the area of the small square from the area of the large one.",
          "m": "M1",
@@ -4713,6 +4749,10 @@ window.UNITS.u2={
           ]
          ],
          "y": "A higher power would not fit into the term that has the lowest one."
+        },
+        {
+         "f": "[[area x 3 | x 3 | x² 3x ; 3x 9]]",
+         "c": "Both sides are the same, so this is a square."
         },
         {
          "w": "$9 = 3^2$ and $2(x)(3) = 6x$",
@@ -5495,6 +5535,10 @@ window.UNITS.u2={
          "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
+         "f": "[[nl -12 12 2 | {-10} U {10}]]",
+         "c": "Two numbers have the square $100$."
+        },
+        {
          "k": "Each side is $2$ when $x = 10$, and each is $-2$ when $x = -10$."
         }
        ],
@@ -5543,6 +5587,10 @@ window.UNITS.u2={
           ]
          ],
          "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+        },
+        {
+         "f": "[[area x 9 | x −3 | x² 9x ; −3x −27]]",
+         "c": "The middle boxes add to $6x$."
         },
         {
          "w": "$(x + 9)(x - 3) = 0$",
@@ -13211,6 +13259,10 @@ window.UNITS.u2={
        "y": "A higher power would not fit into the term that has the lowest one."
       },
       {
+       "f": "[[area x 2 | x −3 | x² 2x ; −3x −6]]",
+       "c": "The middle boxes add to $-x$."
+      },
+      {
        "w": "Product $-6$ and sum $-1$: $\\; -3$ and $2$",
        "r": "Find the pair for the trinomial.",
        "m": "M1"
@@ -14046,6 +14098,10 @@ window.UNITS.u2={
      "sol": [
       {
        "p": "Picture the path adding its width twice to each side of the garden."
+      },
+      {
+       "f": "[[geo auto 280 210 | poly 0,0 12,0 12,10 0,10 | part 2,2 10,2 10,8 2,8 | name 6,5 garden | dim 2,0 0,0 x | dim 10,0 2,0 8 | dim 12,0 10,0 x | dim 12,2 12,0 x | dim 12,8 12,2 6 | dim 12,10 12,8 x | seg 1,-1.943 1,-1.943 | seg 6,-1.943 6,-1.943 | seg 11,-1.943 11,-1.943 | seg 13.943,1 13.943,1 | seg 13.943,5 13.943,5 | seg 13.943,9 13.943,9]]",
+       "c": "The path adds $x$ at both ends of each side."
       },
       {
        "w": "Length $8 + x + x$, width $6 + x + x$",
@@ -15074,6 +15130,10 @@ window.UNITS.u2={
      "r": "Subtract $4$ from both sides."
     },
     {
+     "f": "[[area x −3 | x −3 | x² −3x ; −3x 9]]",
+     "c": "Share $-6x$ between two boxes. The missing corner is $9$."
+    },
+    {
      "w": "$x^2 - 6x + 9 = 5$, so $(x - 3)^2 = 5$",
      "r": "Add $9$ to both sides.",
      "rules": [
@@ -15274,6 +15334,10 @@ window.UNITS.u2={
       ]
      ],
      "y": "Opposite numbers have the same square, so squaring can let in answers that the first equation rejects. Check them."
+    },
+    {
+     "f": "[[plot -6 9 -5 7 | grid | fn (x+5)^0.5 ; -5 9 | fd x-1 | pt 4,3 se (4, 3)]]",
+     "c": "The two graphs meet only at $x = 4$. At $x = -1$ the line is below the axis."
     },
     {
      "k": "$x = 4$ gives $\\sqrt9 = 3$ and $4 - 1 = 3$, so it is a real solution."
@@ -15623,6 +15687,10 @@ window.UNITS.u2={
        "y": "A triangle is half of a rectangle with the same base and height."
       },
       {
+       "f": "[[area 2x 1 | 3x −1 | 6x² 3x ; −2x −1]]",
+       "c": "Half of the base is $2x + 1$. Each box is one product."
+      },
+      {
        "w": "$6x^2 - 2x + 3x - 1$",
        "r": "Multiply each term by each term.",
        "m": "A1",
@@ -15667,6 +15735,10 @@ window.UNITS.u2={
      "sol": [
       {
        "p": "Write both quantities in terms of $s$. Do not divide by $s$: bring everything to one side and factor."
+      },
+      {
+       "f": "[[geo auto 150 140 | poly 0,0 5,0 5,5 0,5 | side 5,0 0,0 s | side 5,5 5,0 s | side 0,5 5,5 s | side 0,0 0,5 s | name 2.5,2.5 s²]]",
+       "c": "The area is $s^2$ and the four sides add to $4s$."
       },
       {
        "w": "$s^2 = 4s$, so $s^2 - 4s = 0$",
@@ -15798,6 +15870,10 @@ window.UNITS.u2={
        "y": "The unit squares fit in $w$ rows of $l$ squares each."
       },
       {
+       "f": "[[area 2x 1 | x 3 | 2x² x ; 6x 3]]",
+       "c": "The four boxes add to $42$."
+      },
+      {
        "w": "$2x^2 + 7x - 39 = 0$",
        "r": "Expand to $2x^2 + 7x + 3$, then subtract $42$.",
        "m": "A1",
@@ -15876,6 +15952,10 @@ window.UNITS.u2={
         ]
        ],
        "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
+      },
+      {
+       "f": "[[area 3x 5 | 3x 5 | 9x² 15x ; 15x 25]]",
+       "c": "Both sides are the same, so this is a square."
       },
       {
        "w": "$(3x + 5)^2$, so the side is $3x + 5$",
@@ -15987,6 +16067,10 @@ window.UNITS.u2={
        "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
       },
       {
+       "f": "[[plot -5 4 -30 40 | grid | fn 3*x*(x+3)*(x-2) | pt -3,0 nw (−3, 0) | pt 0,0 ne (0, 0) | pt 2,0 se (2, 0)]]",
+       "c": "The graph of $y = 3x^3 + 3x^2 - 18x$ crosses the $x$-axis three times."
+      },
+      {
        "k": "At $x = 2$ both sides are $36$. At $x = -3$ both are $-54$, and at $0$ both are $0$."
       }
      ],
@@ -16065,6 +16149,10 @@ window.UNITS.u2={
         ]
        ],
        "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "f": "[[geo auto 330 130 | poly 0,0 6,0 6,3 0,3 | poly 10,0 22,0 22,6 10,6 | side 6,0 0,0 6 | side 0,0 0,3 3 | side 22,0 10,0 12 | side 22,6 22,0 6]]",
+       "c": "Check: every side of the large rectangle is $2$ times as long."
       },
       {
        "k": "The rectangles are $3$ by $6$ and $6$ by $12$. The large one is twice as large."
@@ -16744,6 +16832,10 @@ window.UNITS.u2={
        "p": "Push the four grass pieces together. They make one rectangle, and each path takes $x$ from one side."
       },
       {
+       "f": "[[geo auto 270 200 | poly 0,0 17.5,0 17.5,11.5 0,11.5 | part 17.5,0 20,0 20,11.5 17.5,11.5 | part 0,11.5 20,11.5 20,14 0,14 | name 8.75,5.75 grass | dim 17.5,0 0,0 20 − x | dim 20,0 17.5,0 x | dim 20,11.5 20,0 14 − x | dim 20,14 20,11.5 x | seg 8.75,-2.72 8.75,-2.72 | seg 18.75,-2.72 18.75,-2.72 | seg 22.72,5.75 22.72,5.75 | seg 22.72,12.75 22.72,12.75]]",
+       "c": "Slide both paths to the edges. The grass is then one rectangle."
+      },
+      {
        "w": "$20 - x$ by $14 - x$",
        "r": "The upright path makes the length $x$ shorter. The other path makes the width $x$ shorter.",
        "m": "M1"
@@ -16917,6 +17009,10 @@ window.UNITS.u2={
        "p": "The product is ready. A product is $0$ only when one of its factors is $0$."
       },
       {
+       "f": "[[plot 0 16 -30 45 | fn -x^2+16*x-28 ; 0 16 | xl price x (dollars) | yl profit P (dollars) | pt 2,0 se (?, 0) | pt 14,0 sw (?, 0)]]",
+       "c": "The profit is zero where the graph crosses the axis."
+      },
+      {
        "w": "$-(x - 2)(x - 14) = 0$",
        "r": "Set the profit equal to $0$.",
        "m": "M1"
@@ -16978,6 +17074,10 @@ window.UNITS.u2={
         ]
        ],
        "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
+      },
+      {
+       "f": "[[plot 0 16 -30 45 | fn -x^2+16*x-28 ; 0 16 | xl price x (dollars) | yl profit P (dollars) | vd 8 | pt 8,36 ne (8, 36)]]",
+       "c": "The greatest profit is at the vertex, halfway between the zeros."
       },
       {
        "k": "The price $8$ is halfway between $2$ and $14$, where the profit is zero."
@@ -17162,6 +17262,10 @@ window.UNITS.u2={
      "sol": [
       {
        "p": "The sign of the discriminant decides. This time $b$ is squared, so both signs of $b$ matter."
+      },
+      {
+       "f": "[[plot -10 12 -8 32 | grid | fn x^2-10*x+25 | fd x^2-8*x+25 | tag 6.5,14 e b = −8 | tag 1.6,8 w b = −10]]",
+       "c": "At $b = -10$ the graph touches the $x$-axis. With $b = -8$ it no longer reaches it."
       },
       {
        "w": "$b^2 - 4(1)(25) < 0$, so $b^2 < 100$",

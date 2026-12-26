@@ -10,6 +10,7 @@ Which equation fits the table?
 - $y = -6x + 5$ :: The drop of $6$ happens over $3$ steps of $x$. ::: Took the change in $y$ as the slope.
 - $y = -\dfrac12x + 5$ :: Slope is change in $y$ over change in $x$. ::: Turned the slope upside down.
 ~plan The value at $x = 0$ is in the table, and equal jumps reveal the slope.
+>> [[plot -2 6 -6 8 | grid | fn -2*x+5 | slope 0,5 3,-1 | pt 0,5 ne | pt 3,-1 ne]] || The table gives these two points.
 >> Slope $= \dfrac{-1 - 5}{3 - 0} = -2$ || Divide the change in $y$ by the change in $x$.
 ~rule Slope | use the first two columns
 >> $y = -2x + 5$ || Use the value at $x = 0$ as the intercept.
@@ -22,6 +23,7 @@ A line has $x$-intercept $6$ and $y$-intercept $-4$. Which is its equation in st
 - $2x + 3y = 12$ :: At $x = 0$ this gives $y = 4$, not $-4$. ::: Lost the sign of the $y$-intercept.
 - $6x - 4y = 12$ :: At $y = 0$ this gives $x = 2$. ::: Used the intercepts themselves as coefficients.
 ~plan Test each intercept in turn: a correct line must pass through both.
+>> [[plot -2 8 -6 3 | grid | fn 2*x/3-4 | pt 6,0 nw (6, 0) | pt 0,-4 e (0, −4)]] || Both points have to fit the equation.
 >> $2(6) - 3(0) = 12$ and $2(0) - 3(-4) = 12$ || Substitute the two points.
 ~rule Point on a line | the points $(6, 0)$ and $(0, -4)$
 ~check The slope between them is $\tfrac{4}{6} = \tfrac23$, the slope of $2x - 3y = 12$.
@@ -32,6 +34,7 @@ The points $A(1, 2)$, $B(4, 8)$ and $C(3, -3)$ are given. Line $AB$ and a line t
 - the same line :: The slopes differ. ::: Confused a shared plane with a shared line.
 - crossing at $45^\circ$ :: The product of slopes is $-1$. ::: Judged the angle by the look of the numbers.
 ~plan Find the slope of $AB$ and compare it with the given slope.
+>> [[plot -4 9 -6 11 | grid | fn 2*x | fd -0.5*x-1.5 | slope 1,2 4,8 | pt 1,2 nw A | pt 4,8 nw B | pt 3,-3 ne C]]
 >> Slope of $AB = \dfrac{8 - 2}{4 - 1} = 2$ || Use points $A$ and $B$.
 ~rule Slope | $(1, 2)$ and $(4, 8)$
 >> $2 \times \left(-\dfrac12\right) = -1$ || Multiply the slopes.
@@ -45,6 +48,7 @@ You want to solve $y = 3x - 2$ and $2x + 5y = 7$. What is the best first step?
 - Replace $x$ in the first equation with $7$ :: The $7$ is not the value of $x$. ::: Took a constant as a solution.
 ~plan One equation hands you $y$, so substitute it.
 >> $2x + 5(3x - 2) = 7$ || Substitute for $y$.
+>> [[plot -3 5 -3 5 | grid | fn 3*x-2 | fd -0.4*x+1.4 | pt 1,1 e (1, 1)]] || The graphs meet at the same point.
 ~rule Substitution | $y = 3x - 2$
 ~check Solving gives $17x = 17$, so $x = 1$ and $y = 1$.
 @@mcq 6 | Definition
@@ -54,6 +58,7 @@ Which graph does $y = -|x - 4| + 3$ describe?
 - A V that opens downward with vertex $(-4, 3)$ :: The bars are zero at $x = 4$. ::: Changed the sign of the horizontal shift.
 - A V that opens downward with vertex $(3, 4)$ :: The number inside gives the first coordinate. ::: Swapped the coordinates.
 ~plan Compare with $a|x - h| + k$ one number at a time.
+>> [[plot -2 10 -5 5 | grid | noxt | noyt | abs -1,4,3 | pt 4,3 n (h, k) | tag 6.6,0.8 ne a < 0]] || Let $h$ and $k$ be the coordinates of the vertex and $a$ the number in front of the bars.
 >> $a = -1$, $h = 4$, $k = 3$ || Match each number.
 ~rule Absolute value graph | vertex $(h, k)$
 ~check At $x = 4$ the value is $3$ and at $x = 6$ it is $1$, lower.
@@ -76,6 +81,7 @@ Which is the vertex form of $y = x^2 + 8x + 1$?
 - $(x + 8)^2 - 63$ :: Take half of $8$ first. ::: Did not halve the coefficient.
 - $(x - 4)^2 - 15$ :: The sign inside follows the sign of $8x$. ::: Used the wrong sign inside the bracket.
 ~plan Build the square from half the coefficient of $x$, then repair the constant.
+>> [[area x 4 | x 4 | x² 4x ; 4x ?]] || Share $8x$ between two boxes. The missing corner is $16$.
 >> $x^2 + 8x + 16 - 16 + 1$ || Add and subtract $16$.
 ~rule Completing the square | $b = 8$
 ~check At $x = 0$ the value is $16 - 15 = 1$.
@@ -86,6 +92,7 @@ The graph of $y = -x^2 + 4x$ is crossed by the line $y = 5$. How many points do 
 - Two :: The curve never reaches $5$. ::: Assumed a parabola and a line always cross.
 - Four :: A parabola and line share at most two points. ::: Counted more points than possible.
 ~plan Find the top of the parabola and compare it with the line's height.
+>> [[plot -2 6 -4 7 | grid | fn -x^2+4*x | ha 5 | pt 2,4 s (2, 4)]] || The dashed line is above the vertex.
 >> Vertex at $x = 2$, $y = 4$ || Use the axis of symmetry.
 ~rule Vertex of a parabola | $a = -1 < 0$
 ~check The equation $x^2 - 4x + 5 = 0$ has discriminant $-4$.
@@ -96,6 +103,7 @@ The solution set of a quadratic inequality is $x < 2$ or $x > 7$. Which inequali
 - $(x + 2)(x + 7) > 0$ :: Its zeros are $-2$ and $-7$. ::: Changed the signs of the zeros.
 - $(x - 2)(x - 7) \ge 0$ :: The ends $2$ and $7$ are not included. ::: Used a sign that includes the ends.
 ~plan Turn the ends into factors and check which side and which symbol are needed.
+>> [[plot -1 10 -8 9 | grid | fn (x-2)*(x-7) | pt 2,0 ne 2 | pt 7,0 nw 7 | tag 0.2,3 e + | tag 8.8,3 w +]] || The graph of $y = (x - 2)(x - 7)$ is above the axis outside the zeros.
 >> $(x - 2)(x - 7) > 0$ || Keep the zeros $2$ and $7$ out.
 ~rule Sign of a quadratic | positive outside the roots when $a > 0$
 ~check At $x = 0$ the product is $14 > 0$, and $0$ lies in the set.
@@ -106,6 +114,7 @@ A line $y = mx - 9$ touches the parabola $y = x^2$. What equation in $m$ do you 
 - $m - 9 = 0$ :: The slope does not have to equal the constant. ::: Matched two unrelated numbers.
 - $m^2 - 9 = 0$ :: The discriminant has $4ac$. ::: Left out the factor $4$.
 ~plan Equate the line and the curve, then apply the one-root condition.
+>> [[plot -6 6 -11 14 | grid | fn x^2 | fd 6*x-9 | pt 0,-9 e (0, −9) | pt 3,9 w (3, 9)]] || One such line. It goes through $(0, -9)$ and touches the curve.
 >> $x^2 - mx + 9 = 0$ || Rearrange the meeting equation.
 ~rule Substitution | $y = mx - 9$
 >> $(-m)^2 - 36 = 0$ || Set the discriminant to zero.
@@ -115,6 +124,7 @@ A line $y = mx - 9$ touches the parabola $y = x^2$. What equation in $m$ do you 
 A line has slope $-3$ and passes through $(4, -2)$ and $(1, q)$.
 (a) [2] Find $q$.
 ~plan Slope connects the two points, leaving one unknown.
+>> [[plot -2 7 -6 12 | grid | fn -3*x+10 | slope 1,7 4,-2 | pt 1,7 ne (1, q) | pt 4,-2 ne (4, −2)]]
 >> $\dfrac{q - (-2)}{1 - 4} = -3$ || Write the slope between the points. || M1
 ~rule Slope | points $(4, -2)$ and $(1, q)$
 >> $q + 2 = 9$, so $q = 7$ || Multiply both sides by $-3$. || A1
@@ -135,6 +145,7 @@ The line shown crosses the axes at $(-3, 0)$ and $(0, 6)$.
 [[plot -6 4 -2 9 | line 2,6 | pt -3,0 nw (−3, 0) | pt 0,6 se (0, 6)]]
 (a) [2] Write its equation in slope-intercept form.
 ~plan The $y$-intercept is shown, and the two points give the slope.
+>> [[plot -6 4 -2 9 | grid | line 2,6 | slope -3,0 0,6 | pt -3,0 nw (−3, 0) | pt 0,6 nw (0, 6)]]
 >> Slope $= \dfrac{6 - 0}{0 - (-3)} = 2$ || Divide rise by run. || M1
 ~rule Slope | $(-3, 0)$ and $(0, 6)$
 >> $y = 2x + 6$ || Add the intercept. || A1
@@ -171,6 +182,7 @@ Two lines are shown. One passes through $(0, 1)$ and $(2, 5)$. The other passes 
 [[plot -1 8 -2 9 | line 2,1 | line -1,7 | pt 0,1 nw (0, 1) | pt 2,5 nw (2, 5) | pt 0,7 ne (0, 7) | pt 7,0 ne (7, 0)]]
 (a) [4] Write the equations of the lines and solve the system.
 ~plan Each line has a $y$-intercept in the picture, so only the slopes must be computed.
+>> [[plot -1 8 -2 9 | grid | line 2,1 | line -1,7 | slope 0,1 2,5 | slope 4,3 7,0 | pt 0,1 nw (0, 1) | pt 2,5 n (2, 5) | pt 0,7 ne (0, 7) | pt 7,0 ne (7, 0)]] || The first line goes up $4$ for $2$ across. The second goes down $3$ for $3$ across.
 >> $y = 2x + 1$ || Use the slope $\dfrac{5 - 1}{2 - 0}$ and the intercept. || M1
 ~rule Slope-intercept form | $m = 2$, $b = 1$
 >> $y = -x + 7$ || Use the slope $\dfrac{0 - 7}{7 - 0}$. || A1
@@ -186,6 +198,7 @@ Two lines are shown. One passes through $(0, 1)$ and $(2, 5)$. The other passes 
 Plan A costs $200$ baht a month plus $3$ baht a minute. Plan B costs $320$ baht a month plus $1.5$ baht a minute.
 (a) [3] Find the number of minutes at which the plans cost the same, and that cost.
 ~plan Write each cost as a line in the minutes and find where they are equal.
+>> [[plot 0 140 0 700 | fn 3*x+200 | fd 1.5*x+320 | pt 80,440 se (?, ?) | tag 120,560 w A | tag 120,500 se B | xl minutes n | yl cost (baht)]] || The plans cost the same where the lines cross.
 >> $200 + 3n = 320 + 1.5n$ || Let $n$ be the number of minutes, and set the two costs equal. || M1
 ~rule Solution of a system | equal cost for equal minutes
 >> $1.5n = 120$, so $n = 80$ || Subtract $1.5n$ and $200$ from both sides, then divide. || A1
@@ -195,6 +208,7 @@ Plan A costs $200$ baht a month plus $3$ baht a minute. Plan B costs $320$ baht 
 ?? 200+3*80==320+1.5*80==440
 (b) [2] Ken wants to use plan A and spend no more than $500$ baht. Write an inequality and find the most whole minutes he can use.
 ~plan The fixed charge takes part of the budget and the minutes take the rest.
+>> [[plot 0 140 0 700 | fn 3*x+200 | ha 500 | guide 100,0 100,500 | pt 100,500 nw (?, 500) | xl minutes n | yl cost (baht)]] || The cost is at most $500$ up to the crossing.
 >> $200 + 3n \le 500$ || Compare the plan A cost with $500$. || M1
 ~rule Words for inequalities | no more than: $\le$
 >> $n \le 100$, so $100$ minutes || Subtract $200$ and divide by $3$. || A1
@@ -233,6 +247,7 @@ The graph of an absolute value function $y = f(x)$ is shown. It has vertex $(-1,
 ~rule Absolute value equation | $A = x + 1$
 >> $x + 1 = -(2x - 4)$, so $x = 1$ || Solve the negative case. || A1
 ~rule Distributive property | the minus sign reaches both terms
+>> [[plot -5 8 -7 9 | grid | abs 1,-1,0 | fd 2*x-4 | pt 5,6 e (5, 6)]] || The V and the line meet only once.
 >> $x = 5$: $|6| = 6$ || Test the first value. || M1
 ~rule Extraneous solution | test in the first equation
 >> $x = 1$: $|2| = 2$ but $2(1) - 4 = -2$, so only $x = 5$ || Test the second value. || R1
@@ -254,6 +269,7 @@ A quadratic function is $f(x) = -(x - 4)^2 + 9$.
 >> $(x - 4)^2 = 9$, so $x = 1$ or $x = 7$ || Solve $f(x) = 0$. || M1
 ~rule Square roots of a number | $x - 4 = \pm 3$
 >> $f(x) = -(x - 1)(x - 7)$ || Keep the leading coefficient $-1$. || A1
+>> [[plot -1 9 -9 11 | grid | fn -(x-4)^2+9 | pt 4,9 n (4, 9) | pt 1,0 nw (1, 0) | pt 7,0 ne (7, 0)]] || Each form shows different points of the same graph.
 ~rule Intercept form | $a = -1$, $p = 1$, $q = 7$
 ~check At $x = 4$ the new form gives $-(3)(-3) = 9$.
 = $-(x - 1)(x - 7)$
@@ -269,6 +285,7 @@ A quadratic function is $f(x) = -(x - 4)^2 + 9$.
 The graph of $f(x) = a(x - 3)^2 + 8$ passes through $(1, -4)$.
 (a) [2] Find $a$.
 ~plan The vertex is built in, so the other point fixes the stretch.
+>> [[plot -2 8 -14 11 | grid | fn -3*(x-3)^2+8 | pt 3,8 n (3, 8) | pt 1,-4 w (1, −4)]]
 >> $-4 = a(1 - 3)^2 + 8$ || Substitute the point. || M1
 ~rule Vertex form | $h = 3$, $k = 8$
 >> $a = -3$ || Solve $4a = -12$. || A1
@@ -277,6 +294,7 @@ The graph of $f(x) = a(x - 3)^2 + 8$ passes through $(1, -4)$.
 ?? -3*4+8==-4
 (b) [2] Find the value of $f(4)$.
 ~plan With $a$ known, only substitution is left.
+>> [[plot -2 8 -14 11 | grid | fn -3*(x-3)^2+8 | pt 3,8 n (3, 8) | pt 4,5 e (4, ?)]]
 >> $f(4) = -3(1)^2 + 8$ || Substitute $x = 4$. || M1
 ~rule Function notation | $f(4)$ is the value at $4$
 >> $5$ || Add. || A1
@@ -346,6 +364,7 @@ The height in meters of a ball at horizontal distance $x$ m is $h(x) = -x^2 + 6x
 ~rule Discriminant test | $b = -k$, $c = k + 8$
 >> $k^2 - 4k - 32 < 0$ || Require it to be negative. || A1
 ~rule Discriminant test | no real solutions
+>> [[plot -7 11 -42 30 | fn x^2-4*x-32 | pt -4,0 ne −4 | pt 8,0 nw 8 | xl k | yl discriminant]] || The discriminant is a quadratic in $k$. It is negative between $-4$ and $8$.
 >> $(k - 8)(k + 4) < 0$ || Find two numbers with product $-32$ and sum $-4$. || M1
 ~rule Factoring a trinomial | product $-32$, sum $-4$
 >> $-4 < k < 8$ || Keep the region between the zeros. || A1
@@ -355,6 +374,7 @@ The height in meters of a ball at horizontal distance $x$ m is $h(x) = -x^2 + 6x
 @@frq 14 | On-level | Tangents from a point
 (a) [4] Two lines through $(0, -4)$ are tangent to $y = x^2$. Find their equations.
 ~plan Both lines start at the same height, and a tangent makes the combined equation have one root.
+>> [[plot -5 5 -7 10 | grid | fn x^2 | fd 4*x-4 | fd -4*x-4 | pt 0,-4 e (0, −4) | tag 1.5,1 se slope m]] || Let $m$ be the slope of a tangent. There is one tangent on each side.
 >> $x^2 - mx + 4 = 0$ || Let $m$ be the slope, so the line is $y = mx - 4$; equate it with the curve. || M1
 ~rule Substitution | $y = mx - 4$
 >> $m^2 - 16 = 0$ || Set the discriminant to zero. || M1
@@ -372,11 +392,13 @@ The lines $2x + y = 7$ and $x - y = 2$ meet at point $P$.
 >> $3x = 9$, so $x = 3$ || Add the equations. || M1
 ~rule Adding equations | $+y$ and $-y$ cancel
 >> $y = 1$, so $P(3, 1)$ || Put $x$ back into the second equation. || A1
+>> [[plot -2 7 -3 5 | grid | fn -2*x+7 | fd 1*x-2 | pt 3,1 e (3, 1)]] || The graphs meet at the same point.
 ~check The first equation gives $6 + 1 = 7$.
 = $P(3, 1)$
 ?? solve([2*x+y-7,x-y-2],[x,y])=={x:3,y:1}
 (b) [2] Find the equation of the line through $P$ parallel to $y = \dfrac12x + 6$.
 ~plan Parallel lines share their slope, so only the intercept changes.
+>> [[plot -5 8 -4 9 | grid | fd 0.5*x+6 | fn 0.5*x-0.5 | pt 3,1 se P]] || The new line goes through $P$ and is parallel to the dashed line.
 >> $y - 1 = \dfrac12(x - 3)$ || Use the slope through $P$. || M1
 ~rule Parallel lines | $m = \tfrac12$
 >> $y = \dfrac12x - \dfrac12$ || Simplify the constants. || A1
@@ -401,6 +423,7 @@ Let $f(x) = -x^2 + 10x - 21$.
 >> $-(x^2 - 10x) - 21$ || Factor $-1$ from the terms in $x$. || M1
 ~rule Distributive property | $-1$
 >> $f(x) = -(x - 5)^2 + 4$ || Complete the square and collect. || A1
+>> [[plot 0 10 -9 7 | grid | fn -(x-5)^2+4 | pt 5,4 n (5, 4)]] || The vertex is the highest point.
 >> Range $f(x) \le 4$ || The square is subtracted, so $4$ is the top. || A1
 ~rule A square is never negative | $u = x - 5$
 ~check $f(5) = 4$, and $f(3) = 0$ is lower.
@@ -413,6 +436,7 @@ Let $f(x) = -x^2 + 10x - 21$.
 >> $x^2 - 8x + (21 + c) = 0$ || Rearrange with a positive $x^2$. || A1
 >> $64 - 4(21 + c) < 0$ || Require no real roots. || M1
 ~rule Discriminant test | $b = -8$
+>> [[plot -1 10 -10 14 | grid | fn -(x-5)^2+4 | fd 2*x-5 | fd 2*x | pt 4,3 se (4, 3) | tag 1.2,2.6 w c = 0 | tag 8.4,11.4 e c = −5]] || The line with $c = -5$ is the tangent. A larger $c$ moves the line up, away from the curve.
 >> $c > -5$, or $(-5, \infty)$ || Solve $-20 - 4c < 0$. || A1
 ~rule Multiplying by a negative number | dividing by $-4$
 ~check With $c = -5$ the line touches the curve at $x = 4$.
@@ -475,6 +499,7 @@ How many solutions does the system $x + 2y = 5$ and $2x + 4y = 7$ have?
 - Two :: Two straight lines cannot cross twice. ::: Counted the equations as solutions.
 ~plan Compare the two lines after making the left sides match.
 >> $2x + 4y = 10$ and $2x + 4y = 7$ || Double the first equation.
+>> [[plot -3 7 -3 5 | grid | fn -0.5*x+2.5 | fd -0.5*x+1.75]] || The lines are parallel.
 ~rule Number of solutions of a system | the same slope, different intercepts
 ~check Subtracting the two equations gives $3 = 0$, which is false.
 ?? solve([x+2*y-5,2*x+4*y-7],[x,y])==[]

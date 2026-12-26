@@ -1458,6 +1458,10 @@ window.UNITS.u1={
          "p": "The areas are given, but the question asks about sides. Go back from each area to its side before comparing."
         },
         {
+         "f": "[[geo auto 300 170 | poly 0,0 7,0 7,7 0,7 | poly 9,0 13,0 13,4 9,4 | name 3.5,3.5 98 cm² | name 11,2 32 cm² | side 7,0 0,0 √98 | side 13,0 9,0 √32]]",
+         "c": "Each side is the square root of the area."
+        },
+        {
          "w": "$\\text{side} = \\sqrt{\\text{area}}$, so the sides are $\\sqrt{98}$ cm and $\\sqrt{32}$ cm",
          "r": "Undo the square in the area formula.",
          "m": "M1",
@@ -4448,6 +4452,10 @@ window.UNITS.u1={
        "r": "Start with a true statement to test on."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −6 | seg 1,-0.15 1,0.15 | name 1,-0.65 −5 | seg 2,-0.15 2,0.15 | name 2,-0.65 −4 | seg 3,-0.15 3,0.15 | name 3,-0.65 −3 | seg 4,-0.15 4,0.15 | name 4,-0.65 −2 | seg 5,-0.15 5,0.15 | name 5,-0.65 −1 | seg 6,-0.15 6,0.15 | name 6,-0.65 0 | seg 7,-0.15 7,0.15 | name 7,-0.65 1 | seg 8,-0.15 8,0.15 | name 8,-0.65 2 | seg 9,-0.15 9,0.15 | name 9,-0.65 3 | seg 10,-0.15 10,0.15 | name 10,-0.65 4 | seg 11,-0.15 11,0.15 | name 11,-0.65 5 | seg 12,-0.15 12,0.15 | name 12,-0.65 6 | dot 10,0 | name 10,0.7 4 | dot 12,0 | name 12,0.7 6 | dot 4,0 | name 4,0.7 4 ÷ (−2) | dot 3,0 | name 3,1.5 6 ÷ (−2)]]",
+       "c": "$6$ is to the right of $4$. After dividing by $-2$ it is on the left."
+      },
+      {
        "w": "$\\frac{4}{-2} = -2$ and $\\frac{6}{-2} = -3$",
        "r": "Divide both sides by $-2$."
       },
@@ -5363,6 +5371,10 @@ window.UNITS.u1={
        "r": "Add the mass of $n$ boxes to the mass of the worker."
       },
       {
+       "f": "[[geo auto 330 110 | poly 0,0 7.6,0 7.6,1.2 0,1.2 | name 3.8,0.6 60n | part 7.6,0 9.2,0 9.2,1.2 7.6,1.2 | name 8.4,0.6 80 | dim 0,1.2 10.4,1.2 at most 900 kg | seg 10.4,-0.2 10.4,1.4 | seg 5.2,2.313 5.2,2.313]]",
+       "c": "The boxes and the worker together cannot pass the limit."
+      },
+      {
        "w": "$60n + 80 \\le 900$",
        "r": "Put the limit on the total.",
        "rules": [
@@ -5902,6 +5914,10 @@ window.UNITS.u1={
      "sol": [
       {
        "p": "Two details decide an interval: is the end filled in, and which way does the shading run?"
+      },
+      {
+       "f": "[[nl -4 6 | [-2,oo)]]",
+       "c": "The filled circle means that $-2$ is included."
       },
       {
        "w": "$x \\ge -2$",
@@ -12810,6 +12826,10 @@ window.UNITS.u1={
        "p": "Read the two circles: one end is kept and the other is not."
       },
       {
+       "f": "[[nl -5 7 | [-3,4)]]",
+       "c": "Filled means included. Open means not included."
+      },
+      {
        "w": "$-3 \\le x < 4$",
        "r": "Turn each circle into a sign.",
        "m": "A1",
@@ -14338,6 +14358,10 @@ window.UNITS.u1={
      "y": "At a meeting point both graphs have the same height for the same input."
     },
     {
+     "f": "[[plot -1 7 -5 7 | grid | line 2,-4 | line -1,5 | guide 3,0 3,2 | pt 3,2 e (3, 2)]]",
+     "c": "Go down from the crossing to the $x$-axis."
+    },
+    {
      "w": "$x = 3$",
      "r": "The solution is the $x$-value. The $2$ is the value of both sides."
     },
@@ -14456,6 +14480,10 @@ window.UNITS.u1={
       ]
      ],
      "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
+    },
+    {
+     "f": "[[nl -8 2 1 | (-oo,-4)]]",
+     "c": ""
     },
     {
      "k": "Test $x = -5$: $-2 \\times (-5) = 10 > 8$. It fails in each of the other three."
@@ -14632,6 +14660,10 @@ window.UNITS.u1={
      "p": "An absolute value equation gives two points at the same distance from a middle. Find the middle first."
     },
     {
+     "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −9 | seg 1,-0.15 1,0.15 | name 1,-0.65 −8 | seg 2,-0.15 2,0.15 | name 2,-0.65 −7 | seg 3,-0.15 3,0.15 | name 3,-0.65 −6 | seg 4,-0.15 4,0.15 | name 4,-0.65 −5 | seg 5,-0.15 5,0.15 | name 5,-0.65 −4 | seg 6,-0.15 6,0.15 | name 6,-0.65 −3 | seg 7,-0.15 7,0.15 | name 7,-0.65 −2 | seg 8,-0.15 8,0.15 | name 8,-0.65 −1 | seg 9,-0.15 9,0.15 | name 9,-0.65 0 | seg 10,-0.15 10,0.15 | name 10,-0.65 1 | seg 11,-0.15 11,0.15 | name 11,-0.65 2 | seg 12,-0.15 12,0.15 | name 12,-0.65 3 | arr 6,0.75 10,0.75 | name 8,1.25 4 | dot 6,0 | dot 10,0 | dot 2,0 | arr 6,0.75 2,0.75 | name 4,1.25 4]]",
+     "c": "The middle is the same distance from both solutions."
+    },
+    {
      "w": "$\\dfrac{-7 + 1}{2} = -3$",
      "r": "Find the middle of the two points.",
      "rules": [
@@ -14704,6 +14736,10 @@ window.UNITS.u1={
      "p": "Get each absolute value alone. Then ask whether a distance can have that value."
     },
     {
+     "f": "[[plot -9 4 -4 8 | grid | abs 1,-3,0 | ha -2]]",
+     "c": "A distance is never negative. The V does not reach the dashed line $y = -2$."
+    },
+    {
      "w": "$|x + 3| = 5 - 7 = -2$",
      "r": "Subtract $7$ from both sides of the first option."
     },
@@ -14762,6 +14798,10 @@ window.UNITS.u1={
    "sol": [
     {
      "p": "Think about the smallest value the left side can have. The inequality must hold even there."
+    },
+    {
+     "f": "[[plot -7 5 -3 7 | grid | abs 1,-1,0 | pt -1,0 s (−1, 0) | ha -1 | tag 3.4,-1 s y = k]]",
+     "c": "The V stays on or above every dashed line $y = k$ with $k \\le 0$."
     },
     {
      "w": "The smallest value of $|x + 1|$ is $0$, at $x = -1$",
@@ -14922,6 +14962,10 @@ window.UNITS.u1={
        "p": "The gardener uses a part of the water, not a part of the tank. So multiply first, then add the rain."
       },
       {
+       "f": "[[geo auto 340 90 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 0.5,0 0.5,1.1 0,1.1 | part 0.5,0 1,0 1,1.1 0.5,1.1 | part 1,0 1.5,0 1.5,1.1 1,1.1 | part 1.5,0 2,0 2,1.1 1.5,1.1 | part 2,0 2.5,0 2.5,1.1 2,1.1 | part 2.5,0 3,0 3,1.1 2.5,1.1 | part 3,0 3.5,0 3.5,1.1 3,1.1 | part 3.5,0 4,0 4,1.1 3.5,1.1 | part 4,0 4.5,0 4.5,1.1 4,1.1 | part 4.5,0 5,0 5,1.1 4.5,1.1 | part 5,0 5.5,0 5.5,1.1 5,1.1 | part 5.5,0 6,0 6,1.1 5.5,1.1 | part 6,0 6.5,0 6.5,1.1 6,1.1 | part 6.5,0 7,0 7,1.1 6.5,1.1 | part 7,0 7.5,0 7.5,1.1 7,1.1 | plain 7.5,0 8,0 8,1.1 7.5,1.1 | plain 8,0 8.5,0 8.5,1.1 8,1.1 | plain 8.5,0 9,0 9,1.1 8.5,1.1 | plain 9,0 9.5,0 9.5,1.1 9,1.1 | plain 9.5,0 10,0 10,1.1 9.5,1.1 | plain 10,0 10.5,0 10.5,1.1 10,1.1 | plain 10.5,0 11,0 11,1.1 10.5,1.1 | plain 11,0 11.5,0 11.5,1.1 11,1.1 | plain 11.5,0 12,0 12,1.1 11.5,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0 | seg 7.5,-0.25 7.5,1.35 | name 6.79,1.85 after watering | seg 10,-0.25 10,1.35 | name 10.71,1.85 5/6 | seg 12,-0.25 12,1.35 | name 12,1.85 full]]",
+       "c": "The gardener takes one quarter of the $\\dfrac56$."
+      },
+      {
        "w": "$\\dfrac{5}{6} \\times \\dfrac{3}{4}$",
        "r": "One quarter is used, so three quarters of the water is left.",
        "m": "M1",
@@ -14992,6 +15036,10 @@ window.UNITS.u1={
         ]
        ],
        "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+      },
+      {
+       "f": "[[geo auto 230 120 | poly 0,0 8.66,0 8.66,3.464 0,3.464 | side 8.66,0 0,0 5√3 | side 8.66,3.464 8.66,0 2√3 | side 0,3.464 8.66,3.464 5√3 | side 0,0 0,3.464 2√3]]",
+       "c": "Now all the sides are multiples of $\\sqrt3$."
       },
       {
        "w": "$5\\sqrt{3} + 2\\sqrt{3} = 7\\sqrt{3}$",
@@ -15189,6 +15237,10 @@ window.UNITS.u1={
        "p": "Time is distance divided by speed. The two times add to the total, so the distance appears in two fractions."
       },
       {
+       "f": "[[geo auto 320 110 | dot 0,0 | dot 10,0 | seg 0,0 10,0 | tag 0,0 w village | tag 10,0 e lake | arr 0.5,1.15 9.5,1.15 | name 5,1.75 4 km/h | arr 9.5,-0.9 0.5,-0.9 | name 5,-1.6 6 km/h | name 5,0.45 x km]]",
+       "c": "Let $x$ be the distance. It is the same both ways."
+      },
+      {
        "w": "$\\dfrac{x}{4} + \\dfrac{x}{6} = \\dfrac{5}{2}$",
        "r": "Let $x$ be the distance in km. Add the time there and the time back.",
        "m": "M1",
@@ -15251,6 +15303,10 @@ window.UNITS.u1={
      "sol": [
       {
        "p": "Write \"below\" as an inequality. Then only one step is needed, but look at the sign of the number you divide by."
+      },
+      {
+       "f": "[[plot 0 8 -30 5 | fn -4*x ; 0 7.4 | guide 4.5,0 4.5,-18 | guide 0,-18 4.5,-18 | pt 4.5,-18 ne (?, −18) | xl time t (h) | yl °C]]",
+       "c": ""
       },
       {
        "w": "$-4t < -18$",
@@ -15336,6 +15392,10 @@ window.UNITS.u1={
         ]
        ],
        "y": "With the variable gone, no choice of it can change whether the statement is true."
+      },
+      {
+       "f": "[[plot -3 4 -14 14 | grid | fn 6*x-2 | fd 6*x-5 | tag 1.4,6 w 6x − 2 | tag 1.8,5.8 e 6x − 5]]",
+       "c": "The solid line is above the dashed line everywhere."
       },
       {
        "k": "Try $x = 0$: $-2 > -5$. Try $x = 100$: $598 > 595$. The left side is always $3$ more."
@@ -15516,6 +15576,10 @@ window.UNITS.u1={
         ]
        ],
        "y": "A positive factor stretches the number line without turning it, so the order stays."
+      },
+      {
+       "f": "[[geo auto 330 110 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.7 0 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.7 1 | seg 3,-0.15 3,0.15 | name 3,-0.7 2 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.7 3 | seg 6,-0.15 6,0.15 | name 6,-0.7 4 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.7 5 | seg 9,-0.15 9,0.15 | name 9,-0.7 6 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.7 7 | seg 12,-0.15 12,0.15 | name 12,-0.7 8 | dot 6,1.6 | arr 6,1.6 11.6,1.6 | tag 11.6,1.6 e x ≥ 4 | arr 5.8,0.8 0.4,0.8 | circ 6,0.8 0.15 | tag 0.4,0.8 w x < 4]]",
+       "c": "The two rays share no point. The number $4$ is only in the upper one."
       },
       {
        "w": "There is no solution",

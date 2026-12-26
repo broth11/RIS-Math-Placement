@@ -297,6 +297,7 @@ A photo is $x + 6$ cm long and $x + 2$ cm wide. A frame $2$ cm wide goes all the
 
 (a) [3] Write the area of the frame only, in simplest form.
 ~plan The frame is what is left when the photo is cut out of the larger outer rectangle.
+>> [[geo auto 270 200 | poly 0,0 17,0 17,13 0,13 | part 3,3 14,3 14,10 3,10 | name 8.5,6.5 photo | dim 3,0 0,0 2 | dim 14,0 3,0 x + 6 | dim 17,0 14,0 2 | dim 17,3 17,0 2 | dim 17,10 17,3 x + 2 | dim 17,13 17,10 2 | seg 1.5,-2.55 1.5,-2.55 | seg 8.5,-2.55 8.5,-2.55 | seg 15.5,-2.55 15.5,-2.55 | seg 19.55,1.5 19.55,1.5 | seg 19.55,6.5 19.55,6.5 | seg 19.55,11.5 19.55,11.5]] || The frame adds $2$ cm at both ends of each side.
 >> Outer length $x + 6 + 4 = x + 10$, outer width $x + 2 + 4 = x + 6$ || The frame adds $2$ cm at both ends of each side. || M1
 >> $(x + 10)(x + 6) - (x + 6)(x + 2) = (x^2 + 16x + 60) - (x^2 + 8x + 12)$ || Subtract the area of the photo from the outer area, then expand. || M1
 ~rule Area of a rectangle | one for the outer edge and one for the photo
@@ -367,6 +368,7 @@ Why can you not solve $(x - 1)(x - 2) = 6$ by setting each factor equal to $6$?
 ~rule Distributive property | four products from the two brackets
 >> $x^2 - 3x - 4 = 0$ || Subtract $6$ from both sides to make one side zero.
 >> $(x - 4)(x + 1) = 0$, so $x = 4$ or $x = -1$ || Now each factor can be set equal to $0$.
+>> [[plot -4 7 -4 11 | grid | fn (x-1)*(x-2) | ha 6 | pt -1,6 w (−1, 6) | pt 4,6 e (4, 6)]] || The solutions are where the curve reaches the height $6$.
 ~rule Factoring a trinomial | $p = -4$, $q = 1$
 ~rule Zero product property | $p = x - 4$, $q = x + 1$
 ~check At $x = -1$ the original factors are $-2$ and $-3$: the product is $6$, yet neither equals $6$.
@@ -381,6 +383,7 @@ What should you do first to solve $x^2 = 9x$?
 >> $x(x - 9) = 0$ || Take out the common factor $x$.
 ~rule Greatest common factor | both terms contain $x$
 >> $x = 0$ or $x = 9$ || Dividing by $x$ at the start would lose $x = 0$.
+>> [[plot -3 12 -24 20 | grid | fn x^2-9*x | pt 0,0 ne (0, 0) | pt 9,0 nw (9, 0)]] || The graph of $y = x^2 - 9x$ crosses the $x$-axis twice, so $x = 0$ must not be lost.
 ~rule Zero product property | $p = x$, $q = x - 9$
 ~check The value $0$ satisfies $x^2 = 9x$ but would be impossible after dividing by $x$.
 @@mcq Common mistake
@@ -514,6 +517,7 @@ To factor $x^2 - 2x - 24$, which pair of numbers should you find?
 >> $(x + p)(x + q) = x^2 + (p + q)x + pq$ || Let $p$ and $q$ be the two numbers in the brackets. Compare with $x^2 - 2x - 24$.
 ~rule Factoring a trinomial | read from right to left
 >> $pq = -24$ and $p + q = -2$ || The constant is the product, and the coefficient of $x$ is the sum.
+>> [[area x 4 | x −6 | x² 4x ; −6x −24]] || The middle boxes add to $-2x$.
 >> $-6$ and $4$, so $(x - 6)(x + 4)$ || Check: $-6 \times 4 = -24$ and $-6 + 4 = -2$.
 ~check Multiplying out $(x - 6)(x + 4)$ returns $x^2 - 2x - 24$, matching all three terms.
 @@mcq Common mistake
@@ -612,6 +616,7 @@ A rectangle is $5$ m longer than it is wide, and its area is $84$ m².
 = $w = 7$, since a width cannot be negative
 (b) [1] Find the perimeter.
 ~plan The width from (a) fixes both sides, so only the distance around remains.
+>> [[geo auto 230 140 | poly 0,0 12,0 12,7 0,7 | side 12,0 0,0 7 + 5 = 12 m | side 12,7 12,0 7 m]]
 >> $2(7 + 12) = 38$ m || The length is $7 + 5 = 12$ m. || A1
 ~rule Perimeter of a rectangle | $l = 12$, $w = 7$
 ~check Walking the four sides one at a time, $7 + 12 + 7 + 12 = 38$.
@@ -671,6 +676,7 @@ To factor $3x^2 - 10x - 8$ by splitting the middle term, which two numbers do yo
 >> $ac = 3 \times (-8) = -24$ and $b = -10$ || The two numbers multiply to $ac$ and add to $b$.
 >> $-12$ and $2$ || Check: $-12 \times 2 = -24$ and $-12 + 2 = -10$.
 ~rule Splitting the middle term | $p = -12$, $q = 2$
+>> [[area x −4 | 3x 2 | 3x² −12x ; 2x −8]] || The two numbers split the middle term into two boxes.
 >> $3x^2 - 12x + 2x - 8 = 3x(x - 4) + 2(x - 4) = (x - 4)(3x + 2)$ || Split the middle term, then group.
 ~rule Factoring by grouping | the shared bracket is $x - 4$
 ~check Expanding $(x - 4)(3x + 2)$ gives $3x^2 - 10x - 8$ again.
@@ -768,6 +774,7 @@ You factor by grouping and get $x(x + 4) + 3(x - 4)$. What does this tell you?
 >> $2(6x^2 - x - 2)$ || Take out the GCF, $2$, first. The numbers become smaller. || M1
 ~rule Greatest common factor | $2$ divides $12$, $2$ and $4$
 >> $ac = 6 \times (-2) = -12$, $b = -1$: $\; 3$ and $-4$ || Find two numbers that multiply to $ac$ and add to $b$. || M1
+>> [[area 2x 1 | 3x −2 | 6x² 3x ; −4x −2]] || Factor the bracket. Its middle boxes add to $-x$.
 >> $2\big(6x^2 + 3x - 4x - 2\big) = 2\big(3x(2x + 1) - 2(2x + 1)\big)$ || Split $-x$ into $3x - 4x$, then factor each pair. || A1
 ~rule Splitting the middle term | $p = 3$, $q = -4$
 >> $2(2x + 1)(3x - 2)$ || Take out the common bracket. Keep the $2$ in front. || A1
@@ -776,6 +783,7 @@ You factor by grouping and get $x(x + 4) + 3(x - 4)$. What does this tell you?
 = $2(2x + 1)(3x - 2)$
 (b) [2] Find an integer $k$ for which $2x^2 + kx + 5$ factors into two binomials with positive integer terms.
 ~plan Positive integer terms leave very few possibilities, so list the bracket pairs and expand them.
+>> [[area 2x 1 | x 5 | 2x² x ; 10x 5]] || One way to fill the corners. The middle boxes give $k = 11$.
 >> $(2x + 1)(x + 5)$ or $(2x + 5)(x + 1)$ || The first terms must be $2x$ and $x$. The last terms must be $1$ and $5$, in either order. || M1
 >> $k = 10 + 1 = 11$ or $k = 2 + 5 = 7$ || Expand each one and read the coefficient of $x$. || A1
 ~rule Distributive property | four products in each case
@@ -928,6 +936,7 @@ Factor each expression.
 
 [[geo auto 220 180 | poly 0,0 9,0 9,4 4,4 4,9 0,9 | dash 4,9 9,9 | dash 9,9 9,4 | side 9,0 0,0 x | side 0,0 0,9 x | side 9,9 9,4 5 cm | side 4,9 9,9 5 cm | name 3,2.2 56 cm²]]
 ~plan The shaded area is one square minus another. That sentence is already the equation.
+>> [[geo auto 230 200 | poly 0,0 9,0 9,4 4,4 4,9 0,9 | dash 4,9 9,9 | dash 9,9 9,4 | side 9,0 0,0 x | side 0,0 0,9 x | side 9,9 9,4 5 cm | side 4,9 9,9 5 cm | name 6.5,6.5 25 cm² | name 3,2.2 56 cm²]] || The whole square is the remaining part and the piece that was cut.
 >> $x^2 - 5^2 = 56$ || Subtract the area of the small square from the area of the large one. || M1
 ~rule Square | side $x$, then side $5$
 # Method 1: Factor
@@ -1054,6 +1063,7 @@ How many real solutions does $x^4 - 3x^2 - 4 = 0$ have?
 ~plan Take out what all terms share, then test the three terms left for a square.
 >> $2x(x^2 + 6x + 9)$ || Take out the GCF, $2x$. || M1
 ~rule Greatest common factor | $2$ with $x$
+>> [[area x 3 | x 3 | x² 3x ; 3x 9]] || Both sides are the same, so this is a square.
 >> $9 = 3^2$ and $2(x)(3) = 6x$ || Check that the bracket is a perfect square trinomial. || M1
 >> $2x(x + 3)^2$ || Write the squared bracket. || A1
 ~rule Square of a binomial | $a = x$, $b = 3$
@@ -1211,6 +1221,7 @@ You solve a proportion and get $x = 1$ and $x = 5$, but one denominator is $x - 
 >> $x^2 - 100 = (x - 10)(x + 10) = 0$ || Make one side zero and factor. You can also take both square roots. || A1
 ~rule Difference of squares | $a = x$, $b = 10$
 >> $x = 10$ or $x = -10$ || Set each factor equal to zero. Both are allowed. || A1
+>> [[nl -12 12 2 | {-10} U {10}]] || Two numbers have the square $100$.
 ~rule Zero product property | $p = x - 10$, $q = x + 10$
 ~check Each side is $2$ when $x = 10$, and each is $-2$ when $x = -10$.
 = $x = \pm 10$
@@ -1221,6 +1232,7 @@ You solve a proportion and get $x = 1$ and $x = 5$, but one denominator is $x - 
 ~rule Cross multiplication | $a = x - 1$, $b = 4$, $c = 5$, $d = x + 7$
 >> $x^2 + 6x - 7 = 20$, so $x^2 + 6x - 27 = 0$ || Expand, then subtract $20$ from both sides. || A1
 ~rule Distributive property | four products
+>> [[area x 9 | x −3 | x² 9x ; −3x −27]] || The middle boxes add to $6x$.
 >> $(x + 9)(x - 3) = 0$ || Two numbers with product $-27$ and sum $6$ are $9$ and $-3$. || M1
 ~rule Factoring a trinomial | $p = 9$, $q = -3$
 >> $x = -9$ or $x = 3$ || Set each factor equal to zero. Both are allowed. || A1

@@ -223,6 +223,7 @@ Here is the graph of a set.
 [[nl -5 7 | [-3,4)]]
 (a) [2] Write the set as an inequality and as an interval.
 ~plan Read the two circles: one end is kept and the other is not.
+>> [[nl -5 7 | [-3,4)]] || Filled means included. Open means not included.
 >> $-3 \le x < 4$ || Turn each circle into a sign. || A1
 ~rule Circles on a number line | closed at $-3$, open at $4$
 >> $[-3, 4)$ || Turn each circle into a bracket. || A1

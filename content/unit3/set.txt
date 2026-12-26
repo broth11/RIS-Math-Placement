@@ -5,6 +5,7 @@ A line passes through $(0, -3)$ and rises $2$ units for every $5$ units to the r
 - $y = \dfrac25x + 3$ :: The line crosses the $y$-axis below the origin. ::: Lost the sign of the intercept.
 - $y = -3x + \dfrac25$ :: The slope multiplies $x$. ::: Exchanged the slope and the intercept.
 ~plan The two facts in words are the slope and the starting height of the line.
+>> [[plot -3 8 -5 3 | grid | fn 0.4*x-3 | slope 0,-3 5,-1 | pt 0,-3 se | pt 5,-1 nw]]
 >> $y = \dfrac25x + (-3)$ || Put rise over run in front of $x$.
 ~rule Slope-intercept form | $m = \tfrac25$, $b = -3$
 ~check Moving $5$ right from $(0, -3)$ reaches $(5, -1)$, which is $2$ higher.
@@ -30,6 +31,7 @@ Line $p$ is $y = \dfrac34x + 1$ and line $q$ is $4x + 3y = 9$. How are they rela
 >> $y = -\dfrac43x + 3$ || Solve the second equation for $y$.
 ~rule Slope-intercept form | $m = -\tfrac43$
 >> $\dfrac34 \times \left(-\dfrac43\right) = -1$ || Multiply the slopes.
+>> [[plot -5 7 -5 7 | grid | fn 0.75*x+1 | fd -4*x/3+3 | tag 4.4,4.2 nw p | tag 4.4,-2.8 e q]] || The lines meet at a right angle.
 ~rule Perpendicular lines | $m_1 = \tfrac34$, $m_2 = -\tfrac43$
 ~check A right triangle with legs $3$ and $4$ turned a quarter swaps rise and run.
 @@mcq 4 | First step
@@ -40,6 +42,7 @@ You want to solve $5x + 2y = 7$ and $3x - 2y = 9$ without graphing. What is the 
 - Multiply the first equation by $3$ :: The $y$-terms already match. ::: Scaled an equation that needs no scaling.
 ~plan Look for a variable with coefficients that are already opposites.
 >> $8x = 16$ || Add the equations.
+>> [[plot -2 6 -6 4 | grid | fn -2.5*x+3.5 | fd 1.5*x-4.5 | pt 2,-1.5 e (2, −3/2)]] || The graphs meet at the same point.
 ~rule Adding equations | $+2y$ and $-2y$ cancel
 ~check Then $x = 2$ and $y = -1.5$ satisfy both equations.
 @@mcq 6 | Definition
@@ -49,6 +52,7 @@ The graph of $y = |x|$ is moved $5$ units left and $2$ units down. Which is its 
 - $y = |x + 2| - 5$ :: The horizontal move goes inside the bars. ::: Put each move in the wrong place.
 - $y = |x + 5| + 2$ :: Down subtracts from the output. ::: Moved the graph up instead of down.
 ~plan Sideways moves change the input; up and down moves change the output.
+>> [[plot -10 5 -4 7 | grid | abs 1,-5,-2 | fd (x^2)^0.5 | pt 0,0 se (0, 0) | pt -5,-2 s (−5, −2) | guide 0,0 -5,0 | guide -5,0 -5,-2]] || The vertex moves $5$ left and $2$ down.
 >> $y = |x - (-5)| + (-2)$ || Write each move in the general form.
 ~rule Absolute value graph | $h = -5$, $k = -2$
 ~check The vertex $(-5, -2)$ gives $|-5 + 5| - 2 = -2$.
@@ -72,6 +76,7 @@ What is the axis of symmetry of $y = 3x^2 + 18x - 1$?
 - $x = -9$ :: Both $2$ and $a$ divide $b$. ::: Left out the $a$ in the denominator.
 ~plan Only the first two coefficients decide the axis.
 >> $x = -\dfrac{18}{2(3)} = -3$ || Substitute into the formula.
+>> [[plot -8 2 -32 12 | grid | fn 3*x^2+18*x-1 | vd -3 | pt -3,-28 e (−3, −28)]]
 ~rule Axis of symmetry | $a = 3$, $b = 18$
 ~check The values at $x = -2$ and $x = -4$ are both $-25$.
 @@mcq 11 | Key idea
@@ -82,6 +87,7 @@ The parabola $y = x^2 + 2$ and the line $y = 2x + 1$ are drawn. How many points 
 - Three :: A quadratic has at most two roots. ::: Counted more points than the equation allows.
 ~plan Set the right sides equal and count the roots of the equation.
 >> $x^2 + 2 = 2x + 1$, so $(x - 1)^2 = 0$ || Collect on one side and factor.
+>> [[plot -4 5 -3 9 | grid | fn x^2+2 | fd 2*x+1 | pt 1,3 e (1, 3)]] || The line touches the parabola at one point.
 ~rule Discriminant test | $b^2 - 4ac = 4 - 4 = 0$
 ~check At $x = 1$ both give $3$, and elsewhere the parabola is above the line.
 @@mcq 12 | Conclusion
@@ -91,6 +97,7 @@ Which inequality has the solution set $-4 < x < 1$?
 - $(x - 4)(x + 1) < 0$ :: Its roots are $4$ and $-1$. ::: Changed the signs of the roots.
 - $x + 4 < 0 < x - 1$ :: No number satisfies both. ::: Wrote a pair of conditions that cannot both hold.
 ~plan Turn the two ends into factors and ask where their product is negative.
+>> [[plot -7 4 -8 8 | grid | fn (x+4)*(x-1) | pt -4,0 ne −4 | pt 1,0 nw 1 | tag -1.5,-3 n −]] || The graph of $y = (x + 4)(x - 1)$ is below the axis between the zeros.
 >> $(x + 4)(x - 1) < 0$ || Use the roots $-4$ and $1$.
 ~rule Sign of a quadratic | negative between the roots when $a > 0$
 ~check The value at $x = 0$ is $-4$, negative, and $0$ is inside the interval.
@@ -102,12 +109,14 @@ To find the value of $c$ that makes $y = x + c$ a tangent to $y = x^2 - 3x$, wha
 - Set the slope $1$ equal to $-3$ :: These slopes describe different things. ::: Compared coefficients that are not related.
 ~plan A tangent is a meeting that happens once, so start from the meeting equation.
 >> $x^2 - 4x - c = 0$ || Combine the two expressions.
+>> [[plot -3 7 -6 8 | grid | fn x^2-3*x | fd x-4 | pt 2,-2 se (2, −2)]] || At the right $c$ the line touches the parabola once, so this equation has one root.
 ~rule Substitution | $y = x + c$
 ~check With $c = -4$ this becomes $(x - 2)^2 = 0$, one point.
 @@frq 1 | On-level | Two points
 A line passes through $(-3, 11)$ and $(5, -5)$.
 (a) [2] Find the slope.
 ~plan Compare the change in height with the change in $x$.
+>> [[plot -6 8 -8 15 | grid | fn -2*x+5 | slope -3,11 5,-5 | pt -3,11 ne | pt 5,-5 ne]] || The line goes down $16$ while it goes across $8$.
 >> Slope $= \dfrac{-5 - 11}{5 - (-3)}$ || Substitute the two points. || M1
 ~rule Slope | $(x_1, y_1) = (-3, 11)$, $(x_2, y_2) = (5, -5)$
 >> $\dfrac{-16}{8} = -2$ || Divide the change in $y$ by the change in $x$. || A1
@@ -146,6 +155,7 @@ A line has equation $4x + 3y = 24$.
 ~plan Flip and negate the slope, then anchor the line at the point.
 >> The given slope is $\dfrac23$ || Read it from the equation. || A1
 ~rule Slope-intercept form | $m = \tfrac23$
+>> [[plot -9 7 -9 9 | grid | fd 2*x/3-5 | fn -1.5*x-3 | pt -4,3 ne (−4, 3)]] || The new line meets the dashed line at a right angle.
 >> The perpendicular slope is $-\dfrac32$ || Flip the fraction and change its sign. || M1
 ~rule Perpendicular lines | $\tfrac23 \times \left(-\tfrac32\right) = -1$
 >> $y - 3 = -\dfrac32(x + 4)$ || Use the point $(-4, 3)$. || M1
@@ -164,6 +174,7 @@ A line has equation $4x + 3y = 24$.
 >> $5(2) + 2y = 4$ || Substitute $x = 2$ into the first equation. || M1
 ~rule Substitution | $x = 2$
 >> $y = -3$ || Subtract $10$ and divide by $2$. || A1
+>> [[plot -2 6 -7 4 | grid | fn -2.5*x+2 | fd 0.75*x-4.5 | pt 2,-3 e (2, −3)]] || The graphs meet at the same point.
 ~check Putting both values into $3x - 4y$ returns $6 + 12 = 18$.
 = $x = 2$, $y = -3$
 ?? solve([5*x+2*y-4,3*x-4*y-18],[x,y])=={x:2,y:-3}
@@ -217,6 +228,7 @@ Let $f(x) = 2|x - 3| - 4$.
 ~rule Absolute value equation | $A = 3x - 6$
 >> $3x - 6 = -(x + 2)$, so $x = 1$ || Solve the negative case. || M1
 ~rule Distributive property | the minus sign reaches both terms
+>> [[plot -3 7 -2 10 | grid | abs 3,2,0 | fd x+2 | pt 4,6 e (4, 6) | pt 1,3 w (1, 3)]] || The graphs of the two sides meet twice.
 >> $x = 4$: $|6| = 6$, and $x = 1$: $|-3| = 3$ || Substitute both values. || A1
 ~rule Extraneous solution | test each in the first equation
 >> Both are solutions || State the result. || A1
@@ -227,6 +239,7 @@ Let $f(x) = 2|x - 3| - 4$.
 Let $f(x) = 2x^2 + 12x + 11$.
 (a) [3] Write $f(x)$ in the form $a(x - h)^2 + k$.
 ~plan Factor the leading coefficient out of the two terms in $x$ first.
+>> [[area x 3 | x 3 | x² 3x ; 3x ?]] || Inside the bracket, share $6x$ between two boxes. The missing corner is $9$.
 >> $2(x^2 + 6x) + 11$ || Factor $2$ from the terms in $x$. || M1
 ~rule Distributive property | $2$ is common to $2x^2$ and $12x$
 >> $2[(x + 3)^2 - 9] + 11$ || Complete the square inside. || M1
@@ -237,6 +250,7 @@ Let $f(x) = 2x^2 + 12x + 11$.
 ?? expand(2*(x+3)**2-7)==2*x**2+12*x+11
 (b) [1] Write down the range of $f$.
 ~plan The sign of the leading coefficient says which way the graph opens.
+>> [[plot -7 1 -9 9 | grid | fn 2*(x+3)^2-7 | ha -7 | pt -3,-7 se (−3, −7)]] || No part of the graph is below the dashed line.
 >> $f(x) \ge -7$ || The vertex is the lowest point. || A1
 ~rule Vertex of a parabola | $a = 2 > 0$
 ~check Both $f(0) = 11$ and $f(-6) = 11$ are above $-7$.
@@ -253,6 +267,7 @@ Let $f(x) = 2x^2 + 12x + 11$.
 The graph of $f(x) = a(x + 2)(x - 5)$ passes through $(3, -20)$.
 (a) [2] Find $a$.
 ~plan One known point gives one equation for the one unknown.
+>> [[plot -4 7 -28 14 | grid | fn 2*(x+2)*(x-5) | pt -2,0 ne (−2, 0) | pt 5,0 nw (5, 0) | pt 3,-20 e (3, −20)]]
 >> $-20 = a(3 + 2)(3 - 5)$ || Substitute the point. || M1
 ~rule Intercept form | $p = -2$, $q = 5$
 >> $-20 = -10a$, so $a = 2$ || Divide both sides by $-10$. || A1
@@ -330,6 +345,7 @@ Consider $y = x^2 - 6x + 5$ and $y = 2x - 7$.
 >> $(k - 2)(k - 6) = 0$ || Find two numbers with product $12$ and sum $-8$. || A1
 ~rule Zero product property | one factor must be zero
 >> $k = 2$ or $k = 6$ || Set each factor to zero. || A1
+>> [[plot -7 3 -3 10 | grid | fn (x+1)^2 | fd (x+3)^2 | tag 1.4,6 e k = 2 | tag -5.6,7 w k = 6]] || For both values the graph only touches the $x$-axis.
 ~check Both values work: $k = 2$ gives $(x + 1)^2 = 0$ and $k = 6$ gives $(x + 3)^2 = 0$.
 = $k = 2$ or $k = 6$
 ?? discriminant(x**2+2*x+1,x)==0 and discriminant(x**2+6*x+9,x)==0
@@ -342,6 +358,7 @@ Consider $y = x^2 - 6x + 5$ and $y = 2x - 7$.
 ~rule Discriminant test | $a = 1$, $b = -4$
 >> $c = 3$ || Solve $4c - 12 = 0$. || A1
 >> $(x - 2)^2 = 0$, point $(2, 9)$ || Find the point of contact. || A1
+>> [[plot -4 7 -2 18 | grid | fn x^2-x+7 | fd 3*x+3 | pt 2,9 e (2, 9)]] || The line touches the parabola at $(2, 9)$.
 ~check At $x = 2$ the curve and the line are both $9$.
 = $c = 3$, point $(2, 9)$
 ?? discriminant(x**2-4*x+4,x)==0 and 4-2+7==9==3*2+3
@@ -385,6 +402,7 @@ Let $f(x) = x^2 - 8x + 19$.
 >> $(x - 4)^2 - 16 + 19$ || Halve $-8$ and square it. || M1
 ~rule Completing the square | $b = -8$
 >> $f(x) = (x - 4)^2 + 3$ || Collect the constants. || A1
+>> [[plot -1 9 -1 13 | grid | fn (x-4)^2+3 | pt 4,3 s (4, 3)]] || The vertex is the lowest point.
 >> Range $f(x) \ge 3$ || The square is at least zero. || A1
 ~rule A square is never negative | $u = x - 4$
 ~check The value $f(4) = 3$ is the smallest, and $f(3) = f(5) = 4$.
@@ -397,6 +415,7 @@ Let $f(x) = x^2 - 8x + 19$.
 >> $x^2 - 6x + (19 - c) = 0$ || Bring every term to one side. || A1
 >> $36 - 4(19 - c) > 0$ || Require two different roots. || M1
 ~rule Discriminant test | $a = 1$, $b = -6$
+>> [[plot -1 9 -4 15 | grid | fn (x-4)^2+3 | fd 10-2*x | fd 14-2*x | pt 3,4 sw (3, 4) | tag 1,8.2 w c = 10 | tag 6.4,1.4 e c = 14]] || The line with $c = 10$ is the tangent. A larger $c$ moves the line up, so it cuts the curve twice.
 >> $c > 10$, or $(10, \infty)$ || Solve $4c - 40 > 0$. || A1
 ~rule Interval notation | $10$ itself gives a tangent
 ~check With $c = 11$ the equation $x^2 - 6x + 8 = 0$ has roots $2$ and $4$.
@@ -456,6 +475,7 @@ The system $3x - 2y = 6$ and $9x - 6y = k$ has infinitely many solutions. What i
 - Any number except $18$ :: Those systems have parallel lines. ::: Gave the values that leave no solution.
 ~plan The two equations must be the same line, so find the multiplier.
 >> $3(3x - 2y) = 3(6)$, so $9x - 6y = 18$ || Multiply the first equation by $3$.
+>> [[plot -3 6 -6 6 | grid | fn 1.5*x-3 | pt 0,-3 e (0, −3) | pt 2,0 se (2, 0)]] || With this $k$ both equations draw the same line.
 ~rule Number of solutions of a system | the same line
 ~check Both lines cross the $y$-axis at $-3$.
 ?? 3*6==18
@@ -466,6 +486,7 @@ Which point is **not** on the graph of $y = (x + 2)(x - 4)$?
 - $(0, -8)$ :: Substitute $x = 0$. ::: Did not check the $y$-intercept.
 - $(4, 0)$ :: Which bracket is zero here? ::: Read the intercept with the wrong sign.
 ~plan Put each $x$-value into the equation.
+>> [[plot -4 6 -11 9 | grid | fn (x+2)*(x-4) | pt -2,0 ne | pt 4,0 nw | pt 2,-8 e (2, −8)]]
 >> $(2 + 2)(2 - 4) = -8$, not $0$ || Test the point.
 ~rule Intercept form | $p = -2$, $q = 4$
 ~check The intercepts are $-2$ and $4$, so $2$ is not one.

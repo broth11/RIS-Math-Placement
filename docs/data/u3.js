@@ -51,6 +51,10 @@ window.UNITS.u3={
        "p": "Both numbers in slope-intercept form are given, so place each one in its position."
       },
       {
+       "f": "[[plot -3 6 -4 10 | grid | fn -2*x+7 | pt 0,7 e (0, b) | slope 1,5 2,3 | tag 3.4,1.4 e slope m]]",
+       "c": "Let $m$ be the slope and $b$ the $y$-intercept."
+      },
+      {
        "w": "$y = mx + b$",
        "r": "Write the form that uses a slope and a $y$-intercept."
       },
@@ -105,6 +109,10 @@ window.UNITS.u3={
      "sol": [
       {
        "p": "The line is described by one point and a slope, which is exactly what point-slope form holds."
+      },
+      {
+       "f": "[[plot -7 4 -6 14 | grid | fn 5*x+19 | slope -3,4 -2,9 | pt -3,4 nw (−3, 4)]]",
+       "c": "Start at $(-3, 4)$ and go up $5$ for each $1$ across."
       },
       {
        "w": "$y - 4 = 5(x - (-3))$",
@@ -163,6 +171,10 @@ window.UNITS.u3={
        "p": "Every form of a line needs its slope, and two points give it."
       },
       {
+       "f": "[[plot -1 9 -3 16 | grid | fn 3*x-5 | slope 2,1 6,13 | pt 2,1 nw (2, 1) | pt 6,13 nw (6, 13) | tag 3.4,6 nw slope m]]",
+       "c": "Let $m$ be the slope. It is the rise over the run."
+      },
+      {
        "w": "$m = \\dfrac{13 - 1}{6 - 2}$",
        "r": "Divide the change in $y$ by the change in $x$.",
        "rules": [
@@ -200,6 +212,10 @@ window.UNITS.u3={
          "p": "The point given lies on the $y$-axis, so it supplies $b$ directly."
         },
         {
+         "f": "[[plot -3 10 -5 6 | grid | fn 0.75*x-2 | slope 0,-2 4,1 | pt 0,-2 e | pt 4,1 nw]]",
+         "c": "Start at $-2$. Go up $3$ for each $4$ across."
+        },
+        {
          "w": "$y = \\dfrac34x - 2$",
          "r": "Insert the slope and the $y$-intercept.",
          "m": "A1",
@@ -225,6 +241,10 @@ window.UNITS.u3={
        "sol": [
         {
          "p": "The equation is known, so the $x$-value only has to be put into it."
+        },
+        {
+         "f": "[[plot -3 10 -5 6 | grid | fn 0.75*x-2 | guide 8,0 8,4 | guide 0,4 8,4 | pt 8,4 nw (8, ?)]]",
+         "c": ""
         },
         {
          "w": "$y = \\dfrac34(8) - 2$",
@@ -267,6 +287,10 @@ window.UNITS.u3={
        "sol": [
         {
          "p": "Two points are given and no slope, so find the slope and then use either point."
+        },
+        {
+         "f": "[[plot -5 7 -5 12 | grid | fn -2*x+5 | slope -2,9 4,-3 | pt -2,9 ne | pt 4,-3 ne | tag 0.6,4.2 ne slope m]]",
+         "c": "Let $m$ be the slope. The line goes down $12$ while it goes across $6$."
         },
         {
          "w": "$m = \\dfrac{-3 - 9}{4 - (-2)}$",
@@ -357,6 +381,10 @@ window.UNITS.u3={
        "sol": [
         {
          "p": "A constant burning rate means a straight line, and the two measurements are two points on it."
+        },
+        {
+         "f": "[[plot -1 16 -2 24 | fn -1.5*x+21 ; 0 14 | slope 2,18 6,12 | pt 2,18 ne | pt 6,12 ne | xl t (h) | yl h (cm) | step 2 4]]",
+         "c": "The candle loses $6$ cm in $4$ hours."
         },
         {
          "w": "Slope $= \\dfrac{12 - 18}{6 - 2} = -1.5$",
@@ -571,6 +599,10 @@ window.UNITS.u3={
      "sol": [
       {
        "p": "Every point of the $x$-axis has $y = 0$, which removes one term at once."
+      },
+      {
+       "f": "[[plot -2 8 -2 6 | grid | fn -0.8*x+4 | pt 5,0 ne (?, 0) | pt 0,4 ne (0, 4)]]",
+       "c": "On the $x$-axis every point has $y = 0$."
       },
       {
        "w": "$4x + 5(0) = 20$",
@@ -858,6 +890,10 @@ window.UNITS.u3={
          "y": "A balance stays level when the same weight is added to or taken from both sides."
         },
         {
+         "f": "[[plot 0 90 0 135 | fn -1.5*x+120 ; 0 80 | slope 20,90 40,60 | pt 20,90 ne | pt 40,60 ne | xl large x | yl small y]]",
+         "c": "$20$ more large smoothies mean $30$ fewer small ones."
+        },
+        {
          "w": "$y = 120 - 1.5x$",
          "r": "Divide every term by $4$.",
          "m": "A1",
@@ -967,6 +1003,10 @@ window.UNITS.u3={
        "p": "Perpendicular slopes multiply to $-1$, so look for the partner of $\\tfrac25$."
       },
       {
+       "f": "[[plot -7 7 -6 6 | grid | fn 0.4*x | fd -2.5*x | guide 0,0 5,0 | guide 5,0 5,2 | guide 0,0 0,5 | guide 0,5 -2,5 | tag 2.6,0 s 5 | tag 5,1 e 2 | tag 0,2.6 e 5 | tag -1,5 n 2]]",
+       "c": "Turning the triangle by $90^\\circ$ swaps rise and run and changes one sign."
+      },
+      {
        "w": "$\\dfrac25 \\times \\left(-\\dfrac52\\right) = -1$",
        "r": "Test the flipped and negated fraction.",
        "rules": [
@@ -1047,6 +1087,10 @@ window.UNITS.u3={
        "y": "Parallel lines rise by the same amount for each step across, so they never get closer or farther apart."
       },
       {
+       "f": "[[plot -3 4 -9 7 | grid | fn 4*x-1 | fd 4*x-5]]",
+       "c": "The lines are parallel."
+      },
+      {
        "k": "At $x = 0$ the lines are $4$ units apart, and at $x = 1$ they still are."
       }
      ],
@@ -1124,6 +1168,10 @@ window.UNITS.u3={
          "p": "Parallel means the slope is already known; only the intercept is missing."
         },
         {
+         "f": "[[plot -4 6 -6 14 | grid | fd -3*x+2 | fn -3*x+11 | pt 2,5 ne (2, 5)]]",
+         "c": "The new line goes through $(2, 5)$ and has the same slope as the dashed line."
+        },
+        {
          "w": "$y - 5 = -3(x - 2)$",
          "r": "Use the point with the same slope.",
          "m": "M1",
@@ -1184,6 +1232,10 @@ window.UNITS.u3={
          "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
         },
         {
+         "f": "[[plot -4 13 -7 8 | grid | fd -2.5*x+3 | fn 0.4*x-3 | pt 10,1 nw (10, 1)]]",
+         "c": "The new line goes through $(10, 1)$ and meets the dashed line at a right angle."
+        },
+        {
          "w": "Perpendicular slope $\\dfrac25$",
          "r": "Flip the fraction and change its sign.",
          "m": "A1",
@@ -1232,6 +1284,10 @@ window.UNITS.u3={
        "sol": [
         {
          "p": "Two sides are at right angles exactly when their slopes multiply to $-1$."
+        },
+        {
+         "f": "[[plot -3 7 -4 6 | grid | seg -1,2 3,4 cc | seg 3,4 5,0 cc | slope -1,2 3,4 | slope 3,4 5,0 | pt -1,2 nw A | pt 3,4 n B | pt 5,0 se C]]",
+         "c": ""
         },
         {
          "w": "Slope of $AB = \\dfrac{4 - 2}{3 - (-1)} = \\dfrac12$",
@@ -1285,6 +1341,10 @@ window.UNITS.u3={
        "sol": [
         {
          "p": "In a rectangle $AD$ matches $BC$, so repeat the move from $B$ to $C$ starting at $A$."
+        },
+        {
+         "f": "[[plot -3 7 -4 6 | grid | seg -1,2 3,4 cc | seg 3,4 5,0 cc | seg 5,0 1,-2 cc | seg 1,-2 -1,2 cc | slope 3,4 5,0 | slope -1,2 1,-2 | pt -1,2 nw A | pt 3,4 n B | pt 5,0 se C | pt 1,-2 s D]]",
+         "c": "The move from $A$ to $D$ is the same as the move from $B$ to $C$."
         },
         {
          "w": "From $B$ to $C$: $2$ right and $4$ down",
@@ -1469,6 +1529,10 @@ window.UNITS.u3={
        "r": "Collect terms and back-substitute."
       },
       {
+       "f": "[[plot -2 6 -2 6 | grid | fn 0.333333*x+1.33333 | fd -0.4*x+2.8 | pt 2,2 e (2, 2)]]",
+       "c": "The graphs meet at the same point."
+      },
+      {
        "k": "The pair $(2, 2)$ gives $4 + 10 = 14$."
       }
      ],
@@ -1525,6 +1589,10 @@ window.UNITS.u3={
        "r": "Combine like terms."
       },
       {
+       "f": "[[plot -2 7 -3 5 | grid | fn -1.5*x+5.5 | fd 0.5*x-0.5 | pt 3,1 e (3, 1)]]",
+       "c": "The graphs meet at the same point."
+      },
+      {
        "k": "The solution $x = 3$, $y = 1$ fits both equations."
       }
      ],
@@ -1579,6 +1647,10 @@ window.UNITS.u3={
         ]
        ],
        "y": "Each solution is a point that the two lines share."
+      },
+      {
+       "f": "[[plot -3 4 -6 12 | grid | fn 4*x+3 | pt 0,3 e (0, 3)]]",
+       "c": "Both equations draw this one line."
       },
       {
        "k": "With $c = 6$, halving $2y = 8x + 6$ gives $y = 4x + 3$."
@@ -1688,6 +1760,10 @@ window.UNITS.u3={
          "m": "A1"
         },
         {
+         "f": "[[plot -2 9 -6 4 | grid | fn -0.5*x+0.5 | fd 3*x-17 | pt 5,-2 e (5, −2)]]",
+         "c": "The graphs meet at the same point."
+        },
+        {
          "k": "The second equation gives $15 - (-2) = 17$."
         }
        ],
@@ -1756,6 +1832,10 @@ window.UNITS.u3={
          "m": "A1"
         },
         {
+         "f": "[[plot -2 8 -7 4 | grid | fn -1.33333*x+1.66667 | fd 1.2*x-7.2 | pt 3.5,-3 e (3.5, −3)]]",
+         "c": "The graphs meet at the same point."
+        },
+        {
          "k": "In the untouched second equation, $21 + 15 = 36$."
         }
        ],
@@ -1794,6 +1874,10 @@ window.UNITS.u3={
           ]
          ],
          "y": "Multiply both sides by $bd$ and each denominator cancels."
+        },
+        {
+         "f": "[[plot -4 7 -6 7 | grid | fn -4*x/3+5/3 | fd -4*x/3+1.5]]",
+         "c": "With this $k$ the lines are parallel and very close together, so they never meet."
         },
         {
          "k": "With $k = 6$ the left side doubles exactly, but $9$ is not twice $5$."
@@ -1968,6 +2052,10 @@ window.UNITS.u3={
        "p": "A solution of two cost equations is where they give one value, so test what each gym costs there."
       },
       {
+       "f": "[[plot 0 12 0 100 | fn 3*x+40 | fd 8*x+10 | guide 6,0 6,58 | pt 6,58 se (6, ?) | tag 10.5,71 s A | tag 10,90 w B | xl visits | yl cost (dollars)]]",
+       "c": "The two costs are equal where the lines cross."
+      },
+      {
        "w": "$40 + 3(6) = 58$ and $10 + 8(6) = 58$",
        "r": "Find each cost at $6$ visits.",
        "rules": [
@@ -2032,6 +2120,10 @@ window.UNITS.u3={
        "sol": [
         {
          "p": "The terms in $y$ are opposites, so adding the equations removes them."
+        },
+        {
+         "f": "[[geo auto 300 130 | poly 0,0 4.5,0 4.5,1.2 0,1.2 | name 2.25,0.6 y | part 4.5,0 7.3,0 7.3,1.2 4.5,1.2 | name 5.9,0.6 11 | name -0.51,0.6 x | poly 0,-1.75 4.5,-1.75 4.5,-0.55 0,-0.55 | name 2.25,-1.15 y | name -0.51,-1.15 y]]",
+         "c": "The larger number is $11$ more. Together the two bars are $47$."
         },
         {
          "w": "$2x = 58$, so $x = 29$",
@@ -2144,6 +2236,10 @@ window.UNITS.u3={
        "sol": [
         {
          "p": "The current adds to the boat's speed one way and takes away from it the other way."
+        },
+        {
+         "f": "[[geo auto 320 130 | name -1.6,0 down | arr 0,0 6,0 | name 3,0.5 b | arr 6,0 7.5,0 | name 6.9,0.5 c | name -1.6,-2 up | arr 0,-2 6,-2 | name 3,-1.5 b | arr 6,-2.6 4.5,-2.6 | name 5.25,-3.2 c]]",
+         "c": "Let $b$ be the speed of the boat and $c$ the speed of the current. Going down, the current helps. Going up, it works against the boat."
         },
         {
          "w": "Let $b$ be the boat's speed and $c$ the current's speed, in km/h: $2(b + c) = 48$",
@@ -2324,6 +2420,10 @@ window.UNITS.u3={
        "p": "The expression has the shape $a|x - h| + k$, which shows the turning point directly."
       },
       {
+       "f": "[[plot -1 9 -1 9 | noxt | noyt | grid | abs 2,4,1 | guide 4,0 4,1 | guide 0,1 4,1 | pt 4,1 se (h, k)]]",
+       "c": "Let $h$ and $k$ be the coordinates of the vertex. The bracket is zero at $x = h$, and the height there is $k$."
+      },
+      {
        "w": "$h = 4$, $k = 1$",
        "r": "Match the expression with the general form.",
        "rules": [
@@ -2374,6 +2474,10 @@ window.UNITS.u3={
      "sol": [
       {
        "p": "Read the sign in front for the direction, and the two numbers for the turning point."
+      },
+      {
+       "f": "[[plot -9 4 -8 3 | grid | abs -1,-3,-2 | pt -3,-2 n (−3, −2) | tag -0.4,-3.4 ne a < 0]]",
+       "c": "Let $a$ be the number in front of the bars. A negative $a$ turns the V over."
       },
       {
        "w": "$a = -1 < 0$, so it opens downward",
@@ -2450,6 +2554,10 @@ window.UNITS.u3={
         ]
        ],
        "y": "The bars are smallest, $0$, when $x = h$, and there $y = k$."
+      },
+      {
+       "f": "[[plot -5 7 -5 3 | abs 0.5,1,-3 | slope 1,-3 3,-2 | pt 1,-3 s (1, −3) | pt 3,-2 nw (3, −2)]]",
+       "c": "From the vertex the graph goes up $1$ for $2$ across."
       },
       {
        "w": "Stretch factor $= \\dfrac{-2 - (-3)}{3 - 1} = \\dfrac12$",
@@ -2705,6 +2813,10 @@ window.UNITS.u3={
          "p": "The width is the distance between the two points of the roof at that height."
         },
         {
+         "f": "[[plot -1 13 -1 7 | seg 0,2 6,5 cc | seg 6,5 12,2 cc | xl x (m) | yl y (m) | step 2 1 | ha 3 | pt 2,3 nw (?, 3) | pt 10,3 ne (?, 3)]]",
+         "c": "The width is the distance between the two points at height $3$."
+        },
+        {
          "w": "$3 = -\\dfrac12|x - 6| + 5$",
          "r": "Put $y = 3$.",
          "m": "M1",
@@ -2852,6 +2964,10 @@ window.UNITS.u3={
        "p": "Splitting into cases can create false answers, so test each one in the first equation."
       },
       {
+       "f": "[[plot -7 7 -6 8 | grid | abs 1,4,0 | fd 2*x+1 | pt 1,3 e (1, 3)]]",
+       "c": "The V and the dashed line meet only once."
+      },
+      {
        "w": "$x = -5$: $\\; |-9| = 9$ but $2(-5) + 1 = -9$",
        "r": "Test the first value.",
        "rules": [
@@ -2908,6 +3024,10 @@ window.UNITS.u3={
        "p": "Each side of an equation can be drawn as its own function."
       },
       {
+       "f": "[[plot -5 12 -3 19 | grid | abs 2,1.5,0 | fd x+6 | pt -1,5 w (−1, 5) | pt 9,15 e (9, 15) | tag 4.6,7 e f | tag -3.6,2.6 s g]]",
+       "c": "Let $f$ and $g$ be the two sides. The solutions are the $x$-values where the two graphs meet."
+      },
+      {
        "w": "$f(x) = |2x - 3|$, $g(x) = x + 6$",
        "r": "Name each side.",
        "rules": [
@@ -2939,6 +3059,10 @@ window.UNITS.u3={
        "sol": [
         {
          "p": "A distance of $5$ from $3$ can be reached in two directions."
+        },
+        {
+         "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −4 | seg 0.857,-0.15 0.857,0.15 | name 0.857,-0.65 −3 | seg 1.714,-0.15 1.714,0.15 | name 1.714,-0.65 −2 | seg 2.571,-0.15 2.571,0.15 | name 2.571,-0.65 −1 | seg 3.429,-0.15 3.429,0.15 | name 3.429,-0.65 0 | seg 4.286,-0.15 4.286,0.15 | name 4.286,-0.65 1 | seg 5.143,-0.15 5.143,0.15 | name 5.143,-0.65 2 | seg 6,-0.15 6,0.15 | name 6,-0.65 3 | seg 6.857,-0.15 6.857,0.15 | name 6.857,-0.65 4 | seg 7.714,-0.15 7.714,0.15 | name 7.714,-0.65 5 | seg 8.571,-0.15 8.571,0.15 | name 8.571,-0.65 6 | seg 9.429,-0.15 9.429,0.15 | name 9.429,-0.65 7 | seg 10.286,-0.15 10.286,0.15 | name 10.286,-0.65 8 | seg 11.143,-0.15 11.143,0.15 | name 11.143,-0.65 9 | seg 12,-0.15 12,0.15 | name 12,-0.65 10 | arr 6,0.75 10.286,0.75 | name 8.143,1.25 5 | dot 6,0 | dot 10.286,0 | dot 1.714,0 | arr 6,0.75 1.714,0.75 | name 3.857,1.25 5]]",
+         "c": "$x$ is $5$ away from $3$, on either side."
         },
         {
          "w": "$x - 3 = 5$ or $x - 3 = -5$",
@@ -3007,6 +3131,10 @@ window.UNITS.u3={
           ]
          ],
          "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+        },
+        {
+         "f": "[[plot -7 5 -2 10 | grid | abs 2,-2,0 | fd x+5 | pt 1,6 e (1, 6) | pt -3,2 w (−3, 2)]]",
+         "c": "The graphs of the two sides meet twice."
         },
         {
          "w": "$x = 1$: $|6| = 6$",
@@ -3174,6 +3302,10 @@ window.UNITS.u3={
        "p": "An $x$-intercept makes $y$ zero, so ask which form becomes zero by inspection."
       },
       {
+       "f": "[[plot -3 7 -6 6 | grid | noxt | noyt | fn 0.6*(x+1)*(x-5) | pt -1,0 ne (p, 0) | pt 5,0 nw (q, 0)]]",
+       "c": "Each bracket is zero at one $x$-intercept."
+      },
+      {
        "w": "$a(x - p)(x - q) = 0$ when $x = p$ or $x = q$",
        "r": "Set the factored expression to zero.",
        "rules": [
@@ -3238,6 +3370,10 @@ window.UNITS.u3={
        "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
       },
       {
+       "f": "[[plot -8 2 -7 7 | grid | fn 2*(x+3)^2-5 | pt -3,-5 s (−3, −5)]]",
+       "c": ""
+      },
+      {
        "k": "At $x = -4$ and $x = -2$ the value is $-3$, above $-5$ on both sides."
       }
      ],
@@ -3290,6 +3426,10 @@ window.UNITS.u3={
        "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
       },
       {
+       "f": "[[plot -2 10 -15 10 | grid | fn x^2-8*x+3 | vd 4 | pt 4,-13 e (4, −13)]]",
+       "c": "The axis goes through the vertex."
+      },
+      {
        "k": "The values at $x = 0$ and $x = 8$ are both $3$, so the middle is $4$."
       }
      ],
@@ -3309,6 +3449,10 @@ window.UNITS.u3={
        "sol": [
         {
          "p": "Halve the coefficient of $x$ to build the square, then repair the constant."
+        },
+        {
+         "f": "[[area x −3 | x −3 | x² −3x ; −3x ?]]",
+         "c": "Share $-6x$ between two boxes. The missing corner is $9$."
         },
         {
          "w": "$f(x) = x^2 - 6x + 9 - 9 + 2$",
@@ -3379,6 +3523,10 @@ window.UNITS.u3={
          "y": "The product $pq = ac$ is what makes the two groups end with the same bracket."
         },
         {
+         "f": "[[area x 4 | 2x −3 | 2x² 8x ; −3x −12]]",
+         "c": "The middle boxes add to $5x$."
+        },
+        {
          "w": "$(2x - 3)(x + 4)$",
          "r": "Factor each pair and take out the common bracket.",
          "m": "A1",
@@ -3444,6 +3592,10 @@ window.UNITS.u3={
        "sol": [
         {
          "p": "The axis lies halfway between the two roots."
+        },
+        {
+         "f": "[[plot -6 4 -18 12 | grid | fn 2*x^2+5*x-12 | vd -1.25 | pt -4,0 ne (−4, 0) | pt 1.5,0 nw (3/2, 0)]]",
+         "c": "The axis is halfway between the roots."
         },
         {
          "w": "$x = \\dfrac{\\frac32 + (-4)}{2} = -\\dfrac54$",
@@ -3655,6 +3807,10 @@ window.UNITS.u3={
      "sol": [
       {
        "p": "Find the input that makes the squared bracket zero."
+      },
+      {
+       "f": "[[plot -7 6 -7 5 | grid | fn -(x+2)^2+3 | fd -(x-2)^2+3 | pt -2,3 n (−2, 3)]]",
+       "c": "The dashed graph is the student's. The solid one is correct."
       },
       {
        "w": "$x + 2 = 0$ gives $x = -2$, and then $y = 3$",
@@ -4070,6 +4226,10 @@ window.UNITS.u3={
        "p": "Two intercepts fix the factors, and the third point fixes the stretch."
       },
       {
+       "f": "[[plot -1 9 -10 28 | grid | fn 2*(x-2)*(x-6) | pt 2,0 sw (2, 0) | pt 6,0 se (6, 0) | pt 0,24 e (0, 24) | tag 7.2,14 w stretch a]]",
+       "c": "The intercepts give the brackets. The third point gives the stretch. Let $a$ be the stretch."
+      },
+      {
        "w": "$24 = a(0 - 2)(0 - 6)$, so $a = 2$",
        "r": "Substitute the point and solve.",
        "rules": [
@@ -4120,6 +4280,10 @@ window.UNITS.u3={
      "sol": [
       {
        "p": "Start with vertex form, then let the second point decide the stretch."
+      },
+      {
+       "f": "[[plot -3 5 -6 10 | grid | fn 2*(x-1)^2-4 | pt 1,-4 s (1, −4) | pt 3,4 e (3, 4) | tag 3.6,8 e stretch a]]",
+       "c": "Let $a$ be the stretch. The point $(3, 4)$ decides it."
       },
       {
        "w": "$4 = a(3 - 1)^2 - 4$, so $a = 2$",
@@ -4174,6 +4338,10 @@ window.UNITS.u3={
        "p": "The number added after a square in vertex form is a height of the turning point."
       },
       {
+       "f": "[[plot 0 5 0 28 | fn -5*(x-2)^2+23 ; 0 4.14 | guide 2,0 2,23 | guide 0,23 2,23 | pt 2,23 ne (2, 23) | xl time t (s) | yl height h (m)]]",
+       "c": "The vertex is the highest point."
+      },
+      {
        "w": "$h(2) = -5(0) + 23 = 23$",
        "r": "Evaluate at the vertex.",
        "rules": [
@@ -4205,6 +4373,10 @@ window.UNITS.u3={
        "sol": [
         {
          "p": "The only unknown is the coefficient, and one point gives one equation."
+        },
+        {
+         "f": "[[plot -1 9 -21 16 | grid | fn 2*(x-1)*(x-7) | pt 1,0 ne (1, 0) | pt 7,0 nw (7, 0) | pt 3,-16 w (3, −16)]]",
+         "c": ""
         },
         {
          "w": "$-16 = a(3 - 1)(3 - 7)$",
@@ -4247,6 +4419,10 @@ window.UNITS.u3={
        "sol": [
         {
          "p": "The vertex gives two facts: where the axis is, and the height there."
+        },
+        {
+         "f": "[[plot -5 3 -7 8 | grid | fn 2*x^2+4*x-3 | pt -1,-5 s (−1, −5) | pt 0,-3 e (0, c) | vd -1]]",
+         "c": "The axis of symmetry goes through the vertex. The graph crosses the $y$-axis at $c$."
         },
         {
          "w": "$-1 = -\\dfrac{4}{2a}$",
@@ -4454,6 +4630,10 @@ window.UNITS.u3={
        "p": "Decide what each coordinate of the point on the screen measures."
       },
       {
+       "f": "[[plot 0 5 0 25 | fn -5*x^2+20*x+1 ; 0 4.05 | guide 2,0 2,21 | guide 0,21 2,21 | pt 2,21 ne (2, 21) | xl time t (s) | yl height h (m)]]",
+       "c": "The time is read on the horizontal axis and the height on the vertical axis."
+      },
+      {
        "w": "The maximum is at $(2, 21)$, so the height is $21$ m after $2$ s",
        "r": "Take the second coordinate as the height.",
        "rules": [
@@ -4504,6 +4684,10 @@ window.UNITS.u3={
      "sol": [
       {
        "p": "An intercept on the $x$-axis is where the function equals zero."
+      },
+      {
+       "f": "[[plot -3 6 -6 6 | grid | fn (x+1)*(x-4)*0.7 | pt -1,0 ne ROOT | pt 4,0 nw ROOT]]",
+       "c": "ROOT finds the points where a graph crosses the $x$-axis."
       },
       {
        "w": "Use ROOT",
@@ -4568,6 +4752,10 @@ window.UNITS.u3={
         ]
        ],
        "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
+      },
+      {
+       "f": "[[plot -5 8 -14 10 | grid | fn x^2-3*x-10 | pt -2,0 ne (−2, 0) | pt 5,0 nw (5, 0)]]",
+       "c": "The roots of this graph are the solutions."
       },
       {
        "k": "At $x = 5$ and $x = -2$ the new expression is $0$."
@@ -4905,6 +5093,10 @@ window.UNITS.u3={
        "y": "At a meeting point both graphs have the same height for the same input."
       },
       {
+       "f": "[[plot 0 5 0 24 | fn -5*x^2+20*x ; 0 4 | ha 15 | guide 1,0 1,15 | guide 3,0 3,15 | pt 1,15 nw (1, 15) | pt 3,15 ne (3, 15) | xl time t (s) | yl height h (m)]]",
+       "c": "The rocket is above the dashed line between the two times."
+      },
+      {
        "w": "Higher than $15$ m for $1 < t < 3$",
        "r": "The parabola opens downward, so it is above the line between the crossings.",
        "rules": [
@@ -4957,6 +5149,10 @@ window.UNITS.u3={
        "p": "Setting the two expressions equal gives a quadratic equation, so count its possible roots."
       },
       {
+       "f": "[[plot -4 5 -4 9 | grid | fn x^2 | fd x+2 | fd 2*x-1 | fd x-3 | tag -3.2,-1.4 se two | tag 4.1,7.8 nw one | tag 2,-1.3 se none]]",
+       "c": "Three dashed lines: one meets the curve twice, one touches it and one misses it."
+      },
+      {
        "w": "Parabola $=$ line is a quadratic equation, such as $x^2 = 2x + 3$",
        "r": "Set the parabola equal to the line.",
        "rules": [
@@ -5007,6 +5203,10 @@ window.UNITS.u3={
      "sol": [
       {
        "p": "At a meeting point the two heights are equal, so set the expressions equal."
+      },
+      {
+       "f": "[[plot -5 5 -2 10 | grid | fn x^2 | fd 8-x^2 | pt -2,4 w (−2, 4) | pt 2,4 e (2, 4)]]",
+       "c": "The two parabolas meet twice."
       },
       {
        "w": "$x^2 = 8 - x^2$, so $x^2 = 4$ and $x = \\pm 2$",
@@ -5415,6 +5615,10 @@ window.UNITS.u3={
        "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
       },
       {
+       "f": "[[plot -6 6 -11 14 | grid | fn x^2-9 | pt -3,0 ne −3 | pt 3,0 nw 3 | tag -4.8,5 e + | tag 4.8,5 w + | tag 0.6,-4 e −]]",
+       "c": "The graph of $y = x^2 - 9$ is above the axis outside the roots."
+      },
+      {
        "w": "Positive outside the roots",
        "r": "The parabola opens upward.",
        "rules": [
@@ -5465,6 +5669,10 @@ window.UNITS.u3={
      "sol": [
       {
        "p": "Ask what values $x^2$ can take before solving anything."
+      },
+      {
+       "f": "[[plot -4 4 -2 12 | grid | fn x^2+4 | pt 0,4 e (0, 4)]]",
+       "c": "The graph of $y = x^2 + 4$ is never below the $x$-axis."
       },
       {
        "w": "$x^2 + 4 \\ge 4 > 0$",
@@ -5661,6 +5869,10 @@ window.UNITS.u3={
          "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
         },
         {
+         "f": "[[plot -4 5 -8 8 | grid | fn -2*x^2+3*x+5 | pt -1,0 nw −1 | pt 2.5,0 ne 5/2]]",
+         "c": "The graph of $y = -2x^2 + 3x + 5$ is above the axis between the zeros."
+        },
+        {
          "w": "$(2x - 5)(x + 1) \\le 0$, zeros $-1$ and $\\dfrac52$",
          "r": "Factor and find the zeros.",
          "m": "A1",
@@ -5712,6 +5924,10 @@ window.UNITS.u3={
           ]
          ],
          "y": "The unit squares fit in $w$ rows of $l$ squares each."
+        },
+        {
+         "f": "[[plot -12 8 -55 40 | grid | fn x^2+4*x-45 | pt -9,0 ne −9 | pt 5,0 nw 5]]",
+         "c": "The graph of $y = x^2 + 4x - 45$ is below the axis between the roots."
         },
         {
          "w": "$(x + 9)(x - 5) < 0$, so $-9 < x < 5$",
@@ -5792,6 +6008,10 @@ window.UNITS.u3={
        "p": "Count roots without solving: the discriminant does that."
       },
       {
+       "f": "[[plot -2 5 -2 12 | grid | fn 4*x^2-12*x+9 | dots 1.5,0]]",
+       "c": "The graph touches the $x$-axis once."
+      },
+      {
        "w": "$(-12)^2 - 4(4)(9) = 144 - 144 = 0$",
        "r": "Compute the discriminant.",
        "rules": [
@@ -5856,6 +6076,10 @@ window.UNITS.u3={
        "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
       },
       {
+       "f": "[[plot -8 2 -6 10 | grid | fd (x+3)^2 | fn (x+3)^2-4 | tag -1.4,8 w k = 9 | tag -4.4,-3 w k = 5]]",
+       "c": "With $k = 9$ the graph touches the axis. A smaller $k$ moves it down, so it crosses twice."
+      },
+      {
        "k": "With $k = 8$ the roots are $-2$ and $-4$."
       }
      ],
@@ -5908,6 +6132,10 @@ window.UNITS.u3={
        "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
       },
       {
+       "f": "[[plot -4 7 -9 9 | grid | fn x^2-3*x-5 | dots -1.193,0 4.193,0]]",
+       "c": "The discriminant is positive, and the graph crosses the $x$-axis twice."
+      },
+      {
        "k": "A positive value agrees with the graph crossing the axis on both sides of zero."
       }
      ],
@@ -5940,6 +6168,10 @@ window.UNITS.u3={
           ]
          ],
          "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
+        },
+        {
+         "f": "[[plot -4 4 -2 16 | grid | fn 3*x^2+2*x+5]]",
+         "c": "The graph of $y = 3x^2 + 2x + 5$ never reaches the $x$-axis."
         },
         {
          "w": "No real solutions, because $-56 < 0$",
@@ -6008,6 +6240,10 @@ window.UNITS.u3={
           ]
          ],
          "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
+        },
+        {
+         "f": "[[plot -1 4 -4 7 | grid | fn -6*x+3 | pt 0.5,0 ne (1/2, 0)]]",
+         "c": "With $k = 0$ the equation is only $-6x + 3 = 0$. A line crosses the axis once, so $0$ is left out."
         },
         {
          "w": "$k < 3$ and $k \\ne 0$",
@@ -6148,6 +6384,10 @@ window.UNITS.u3={
        "p": "Touching means meeting once, so think about how many roots are allowed."
       },
       {
+       "f": "[[plot -4 5 -3 9 | grid | fn x^2 | fd 2*x-1 | pt 1,1 e (1, 1)]]",
+       "c": "For example, this line touches the parabola at one point."
+      },
+      {
        "w": "One meeting point means one root",
        "r": "Link the picture to the equation.",
        "rules": [
@@ -6224,6 +6464,10 @@ window.UNITS.u3={
        "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
       },
       {
+       "f": "[[plot -4 6 -6 12 | grid | fn x^2 | fd 4*x-4 | pt 2,4 e (2, 4)]]",
+       "c": "The line touches the parabola at one point."
+      },
+      {
        "k": "Then $x^2 - 4x + 4 = (x - 2)^2$, one root."
       }
      ],
@@ -6286,6 +6530,10 @@ window.UNITS.u3={
         ]
        ],
        "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
+      },
+      {
+       "f": "[[plot -4 4 -3 8 | grid | fn x^2+1 | fd 2*x | fd -2*x | pt 1,2 e (1, 2) | pt -1,2 w (−1, 2)]]",
+       "c": "There is one tangent through the origin on each side."
       },
       {
        "k": "With $m = 2$ the equation is $(x - 1)^2 = 0$."
@@ -6402,6 +6650,10 @@ window.UNITS.u3={
          "w": "$(x + 3)^2 = 0$, so $x = -3$ and $y = 8$",
          "r": "Find the point.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -9 4 -3 20 | grid | fn x^2+2*x+5 | fd -4*x-4 | pt -3,8 w (−3, 8)]]",
+         "c": "The line touches the parabola at $(-3, 8)$."
         },
         {
          "k": "The curve at $x = -3$ is $9 - 6 + 5 = 8$, the same as the line $12 - 4$."
@@ -6565,6 +6817,10 @@ window.UNITS.u3={
      "p": "The two facts in words are the slope and the starting height of the line."
     },
     {
+     "f": "[[plot -3 8 -5 3 | grid | fn 0.4*x-3 | slope 0,-3 5,-1 | pt 0,-3 se | pt 5,-1 nw]]",
+     "c": ""
+    },
+    {
      "w": "$y = \\dfrac25x + (-3)$",
      "r": "Put rise over run in front of $x$.",
      "rules": [
@@ -6713,6 +6969,10 @@ window.UNITS.u3={
      "y": "A quarter turn swaps the rise and the run and changes one sign, so $\\dfrac{p}{q}$ becomes $-\\dfrac{q}{p}$."
     },
     {
+     "f": "[[plot -5 7 -5 7 | grid | fn 0.75*x+1 | fd -4*x/3+3 | tag 4.4,4.2 nw p | tag 4.4,-2.8 e q]]",
+     "c": "The lines meet at a right angle."
+    },
+    {
      "k": "A right triangle with legs $3$ and $4$ turned a quarter swaps rise and run."
     }
    ],
@@ -6769,6 +7029,10 @@ window.UNITS.u3={
      "y": "Adding equal amounts to equal amounts keeps the two sides balanced."
     },
     {
+     "f": "[[plot -2 6 -6 4 | grid | fn -2.5*x+3.5 | fd 1.5*x-4.5 | pt 2,-1.5 e (2, −3/2)]]",
+     "c": "The graphs meet at the same point."
+    },
+    {
      "k": "Then $x = 2$ and $y = -1.5$ satisfy both equations."
     }
    ],
@@ -6811,6 +7075,10 @@ window.UNITS.u3={
    "sol": [
     {
      "p": "Sideways moves change the input; up and down moves change the output."
+    },
+    {
+     "f": "[[plot -10 5 -4 7 | grid | abs 1,-5,-2 | fd (x^2)^0.5 | pt 0,0 se (0, 0) | pt -5,-2 s (−5, −2) | guide 0,0 -5,0 | guide -5,0 -5,-2]]",
+     "c": "The vertex moves $5$ left and $2$ down."
     },
     {
      "w": "$y = |x - (-5)| + (-2)$",
@@ -6942,6 +7210,10 @@ window.UNITS.u3={
      "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
     },
     {
+     "f": "[[plot -8 2 -32 12 | grid | fn 3*x^2+18*x-1 | vd -3 | pt -3,-28 e (−3, −28)]]",
+     "c": ""
+    },
+    {
      "k": "The values at $x = -2$ and $x = -4$ are both $-25$."
     }
    ],
@@ -6998,6 +7270,10 @@ window.UNITS.u3={
      "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
     },
     {
+     "f": "[[plot -4 5 -3 9 | grid | fn x^2+2 | fd 2*x+1 | pt 1,3 e (1, 3)]]",
+     "c": "The line touches the parabola at one point."
+    },
+    {
      "k": "At $x = 1$ both give $3$, and elsewhere the parabola is above the line."
     }
    ],
@@ -7040,6 +7316,10 @@ window.UNITS.u3={
    "sol": [
     {
      "p": "Turn the two ends into factors and ask where their product is negative."
+    },
+    {
+     "f": "[[plot -7 4 -8 8 | grid | fn (x+4)*(x-1) | pt -4,0 ne −4 | pt 1,0 nw 1 | tag -1.5,-3 n −]]",
+     "c": "The graph of $y = (x + 4)(x - 1)$ is below the axis between the zeros."
     },
     {
      "w": "$(x + 4)(x - 1) < 0$",
@@ -7110,6 +7390,10 @@ window.UNITS.u3={
      "y": "Equal things have the same value, so swapping them changes nothing."
     },
     {
+     "f": "[[plot -3 7 -6 8 | grid | fn x^2-3*x | fd x-4 | pt 2,-2 se (2, −2)]]",
+     "c": "At the right $c$ the line touches the parabola once, so this equation has one root."
+    },
+    {
      "k": "With $c = -4$ this becomes $(x - 2)^2 = 0$, one point."
     }
    ],
@@ -7166,6 +7450,10 @@ window.UNITS.u3={
      "y": "Each solution is a point that the two lines share."
     },
     {
+     "f": "[[plot -3 6 -6 6 | grid | fn 1.5*x-3 | pt 0,-3 e (0, −3) | pt 2,0 se (2, 0)]]",
+     "c": "With this $k$ both equations draw the same line."
+    },
+    {
      "k": "Both lines cross the $y$-axis at $-3$."
     }
    ],
@@ -7210,6 +7498,10 @@ window.UNITS.u3={
      "p": "Put each $x$-value into the equation."
     },
     {
+     "f": "[[plot -4 6 -11 9 | grid | fn (x+2)*(x-4) | pt -2,0 ne | pt 4,0 nw | pt 2,-8 e (2, −8)]]",
+     "c": ""
+    },
+    {
      "w": "$(2 + 2)(2 - 4) = -8$, not $0$",
      "r": "Test the point.",
      "rules": [
@@ -7245,6 +7537,10 @@ window.UNITS.u3={
      "sol": [
       {
        "p": "Compare the change in height with the change in $x$."
+      },
+      {
+       "f": "[[plot -6 8 -8 15 | grid | fn -2*x+5 | slope -3,11 5,-5 | pt -3,11 ne | pt 5,-5 ne]]",
+       "c": "The line goes down $16$ while it goes across $8$."
       },
       {
        "w": "Slope $= \\dfrac{-5 - 11}{5 - (-3)}$",
@@ -7424,6 +7720,10 @@ window.UNITS.u3={
        "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
       },
       {
+       "f": "[[plot -9 7 -9 9 | grid | fd 2*x/3-5 | fn -1.5*x-3 | pt -4,3 ne (−4, 3)]]",
+       "c": "The new line meets the dashed line at a right angle."
+      },
+      {
        "w": "The perpendicular slope is $-\\dfrac32$",
        "r": "Flip the fraction and change its sign.",
        "m": "M1",
@@ -7525,6 +7825,10 @@ window.UNITS.u3={
        "w": "$y = -3$",
        "r": "Subtract $10$ and divide by $2$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -2 6 -7 4 | grid | fn -2.5*x+2 | fd 0.75*x-4.5 | pt 2,-3 e (2, −3)]]",
+       "c": "The graphs meet at the same point."
       },
       {
        "k": "Putting both values into $3x - 4y$ returns $6 + 12 = 18$."
@@ -7780,6 +8084,10 @@ window.UNITS.u3={
        "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
+       "f": "[[plot -3 7 -2 10 | grid | abs 3,2,0 | fd x+2 | pt 4,6 e (4, 6) | pt 1,3 w (1, 3)]]",
+       "c": "The graphs of the two sides meet twice."
+      },
+      {
        "w": "$x = 4$: $|6| = 6$, and $x = 1$: $|-3| = 3$",
        "r": "Substitute both values.",
        "m": "A1",
@@ -7826,6 +8134,10 @@ window.UNITS.u3={
        "p": "Factor the leading coefficient out of the two terms in $x$ first."
       },
       {
+       "f": "[[area x 3 | x 3 | x² 3x ; 3x ?]]",
+       "c": "Inside the bracket, share $6x$ between two boxes. The missing corner is $9$."
+      },
+      {
        "w": "$2(x^2 + 6x) + 11$",
        "r": "Factor $2$ from the terms in $x$.",
        "m": "M1",
@@ -7869,6 +8181,10 @@ window.UNITS.u3={
      "sol": [
       {
        "p": "The sign of the leading coefficient says which way the graph opens."
+      },
+      {
+       "f": "[[plot -7 1 -9 9 | grid | fn 2*(x+3)^2-7 | ha -7 | pt -3,-7 se (−3, −7)]]",
+       "c": "No part of the graph is below the dashed line."
       },
       {
        "w": "$f(x) \\ge -7$",
@@ -7937,6 +8253,10 @@ window.UNITS.u3={
      "sol": [
       {
        "p": "One known point gives one equation for the one unknown."
+      },
+      {
+       "f": "[[plot -4 7 -28 14 | grid | fn 2*(x+2)*(x-5) | pt -2,0 ne (−2, 0) | pt 5,0 nw (5, 0) | pt 3,-20 e (3, −20)]]",
+       "c": ""
       },
       {
        "w": "$-20 = a(3 + 2)(3 - 5)$",
@@ -8307,6 +8627,10 @@ window.UNITS.u3={
        "m": "A1"
       },
       {
+       "f": "[[plot -7 3 -3 10 | grid | fn (x+1)^2 | fd (x+3)^2 | tag 1.4,6 e k = 2 | tag -5.6,7 w k = 6]]",
+       "c": "For both values the graph only touches the $x$-axis."
+      },
+      {
        "k": "Both values work: $k = 2$ gives $(x + 1)^2 = 0$ and $k = 6$ gives $(x + 3)^2 = 0$."
       }
      ],
@@ -8369,6 +8693,10 @@ window.UNITS.u3={
        "w": "$(x - 2)^2 = 0$, point $(2, 9)$",
        "r": "Find the point of contact.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -4 7 -2 18 | grid | fn x^2-x+7 | fd 3*x+3 | pt 2,9 e (2, 9)]]",
+       "c": "The line touches the parabola at $(2, 9)$."
       },
       {
        "k": "At $x = 2$ the curve and the line are both $9$."
@@ -8654,6 +8982,10 @@ window.UNITS.u3={
        "m": "A1"
       },
       {
+       "f": "[[plot -1 9 -1 13 | grid | fn (x-4)^2+3 | pt 4,3 s (4, 3)]]",
+       "c": "The vertex is the lowest point."
+      },
+      {
        "w": "Range $f(x) \\ge 3$",
        "r": "The square is at least zero.",
        "m": "A1",
@@ -8710,6 +9042,10 @@ window.UNITS.u3={
         ]
        ],
        "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
+      },
+      {
+       "f": "[[plot -1 9 -4 15 | grid | fn (x-4)^2+3 | fd 10-2*x | fd 14-2*x | pt 3,4 sw (3, 4) | tag 1,8.2 w c = 10 | tag 6.4,1.4 e c = 14]]",
+       "c": "The line with $c = 10$ is the tangent. A larger $c$ moves the line up, so it cuts the curve twice."
       },
       {
        "w": "$c > 10$, or $(10, \\infty)$",
@@ -8985,6 +9321,10 @@ window.UNITS.u3={
      "p": "The value at $x = 0$ is in the table, and equal jumps reveal the slope."
     },
     {
+     "f": "[[plot -2 6 -6 8 | grid | fn -2*x+5 | slope 0,5 3,-1 | pt 0,5 ne | pt 3,-1 ne]]",
+     "c": "The table gives these two points."
+    },
+    {
      "w": "Slope $= \\dfrac{-1 - 5}{3 - 0} = -2$",
      "r": "Divide the change in $y$ by the change in $x$.",
      "rules": [
@@ -9053,6 +9393,10 @@ window.UNITS.u3={
      "p": "Test each intercept in turn: a correct line must pass through both."
     },
     {
+     "f": "[[plot -2 8 -6 3 | grid | fn 2*x/3-4 | pt 6,0 nw (6, 0) | pt 0,-4 e (0, −4)]]",
+     "c": "Both points have to fit the equation."
+    },
+    {
      "w": "$2(6) - 3(0) = 12$ and $2(0) - 3(-4) = 12$",
      "r": "Substitute the two points.",
      "rules": [
@@ -9107,6 +9451,10 @@ window.UNITS.u3={
    "sol": [
     {
      "p": "Find the slope of $AB$ and compare it with the given slope."
+    },
+    {
+     "f": "[[plot -4 9 -6 11 | grid | fn 2*x | fd -0.5*x-1.5 | slope 1,2 4,8 | pt 1,2 nw A | pt 4,8 nw B | pt 3,-3 ne C]]",
+     "c": ""
     },
     {
      "w": "Slope of $AB = \\dfrac{8 - 2}{4 - 1} = 2$",
@@ -9189,6 +9537,10 @@ window.UNITS.u3={
      "y": "Equal things have the same value, so swapping them changes nothing."
     },
     {
+     "f": "[[plot -3 5 -3 5 | grid | fn 3*x-2 | fd -0.4*x+1.4 | pt 1,1 e (1, 1)]]",
+     "c": "The graphs meet at the same point."
+    },
+    {
      "k": "Solving gives $17x = 17$, so $x = 1$ and $y = 1$."
     }
    ],
@@ -9231,6 +9583,10 @@ window.UNITS.u3={
    "sol": [
     {
      "p": "Compare with $a|x - h| + k$ one number at a time."
+    },
+    {
+     "f": "[[plot -2 10 -5 5 | grid | noxt | noyt | abs -1,4,3 | pt 4,3 n (h, k) | tag 6.6,0.8 ne a < 0]]",
+     "c": "Let $h$ and $k$ be the coordinates of the vertex and $a$ the number in front of the bars."
     },
     {
      "w": "$a = -1$, $h = 4$, $k = 3$",
@@ -9350,6 +9706,10 @@ window.UNITS.u3={
      "p": "Build the square from half the coefficient of $x$, then repair the constant."
     },
     {
+     "f": "[[area x 4 | x 4 | x² 4x ; 4x ?]]",
+     "c": "Share $8x$ between two boxes. The missing corner is $16$."
+    },
+    {
      "w": "$x^2 + 8x + 16 - 16 + 1$",
      "r": "Add and subtract $16$.",
      "rules": [
@@ -9404,6 +9764,10 @@ window.UNITS.u3={
    "sol": [
     {
      "p": "Find the top of the parabola and compare it with the line's height."
+    },
+    {
+     "f": "[[plot -2 6 -4 7 | grid | fn -x^2+4*x | ha 5 | pt 2,4 s (2, 4)]]",
+     "c": "The dashed line is above the vertex."
     },
     {
      "w": "Vertex at $x = 2$, $y = 4$",
@@ -9462,6 +9826,10 @@ window.UNITS.u3={
      "p": "Turn the ends into factors and check which side and which symbol are needed."
     },
     {
+     "f": "[[plot -1 10 -8 9 | grid | fn (x-2)*(x-7) | pt 2,0 ne 2 | pt 7,0 nw 7 | tag 0.2,3 e + | tag 8.8,3 w +]]",
+     "c": "The graph of $y = (x - 2)(x - 7)$ is above the axis outside the zeros."
+    },
+    {
      "w": "$(x - 2)(x - 7) > 0$",
      "r": "Keep the zeros $2$ and $7$ out.",
      "rules": [
@@ -9516,6 +9884,10 @@ window.UNITS.u3={
    "sol": [
     {
      "p": "Equate the line and the curve, then apply the one-root condition."
+    },
+    {
+     "f": "[[plot -6 6 -11 14 | grid | fn x^2 | fd 6*x-9 | pt 0,-9 e (0, −9) | pt 3,9 w (3, 9)]]",
+     "c": "One such line. It goes through $(0, -9)$ and touches the curve."
     },
     {
      "w": "$x^2 - mx + 9 = 0$",
@@ -9596,6 +9968,10 @@ window.UNITS.u3={
       ]
      ],
      "y": "Each solution is a point that the two lines share."
+    },
+    {
+     "f": "[[plot -3 7 -3 5 | grid | fn -0.5*x+2.5 | fd -0.5*x+1.75]]",
+     "c": "The lines are parallel."
     },
     {
      "k": "Subtracting the two equations gives $3 = 0$, which is false."
@@ -9679,6 +10055,10 @@ window.UNITS.u3={
        "p": "Slope connects the two points, leaving one unknown."
       },
       {
+       "f": "[[plot -2 7 -6 12 | grid | fn -3*x+10 | slope 1,7 4,-2 | pt 1,7 ne (1, q) | pt 4,-2 ne (4, −2)]]",
+       "c": ""
+      },
+      {
        "w": "$\\dfrac{q - (-2)}{1 - 4} = -3$",
        "r": "Write the slope between the points.",
        "m": "M1",
@@ -9755,6 +10135,10 @@ window.UNITS.u3={
      "sol": [
       {
        "p": "The $y$-intercept is shown, and the two points give the slope."
+      },
+      {
+       "f": "[[plot -6 4 -2 9 | grid | line 2,6 | slope -3,0 0,6 | pt -3,0 nw (−3, 0) | pt 0,6 nw (0, 6)]]",
+       "c": ""
       },
       {
        "w": "Slope $= \\dfrac{6 - 0}{0 - (-3)} = 2$",
@@ -9920,6 +10304,10 @@ window.UNITS.u3={
        "p": "Each line has a $y$-intercept in the picture, so only the slopes must be computed."
       },
       {
+       "f": "[[plot -1 8 -2 9 | grid | line 2,1 | line -1,7 | slope 0,1 2,5 | slope 4,3 7,0 | pt 0,1 nw (0, 1) | pt 2,5 n (2, 5) | pt 0,7 ne (0, 7) | pt 7,0 ne (7, 0)]]",
+       "c": "The first line goes up $4$ for $2$ across. The second goes down $3$ for $3$ across."
+      },
+      {
        "w": "$y = 2x + 1$",
        "r": "Use the slope $\\dfrac{5 - 1}{2 - 0}$ and the intercept.",
        "m": "M1",
@@ -9993,6 +10381,10 @@ window.UNITS.u3={
        "p": "Write each cost as a line in the minutes and find where they are equal."
       },
       {
+       "f": "[[plot 0 140 0 700 | fn 3*x+200 | fd 1.5*x+320 | pt 80,440 se (?, ?) | tag 120,560 w A | tag 120,500 se B | xl minutes n | yl cost (baht)]]",
+       "c": "The plans cost the same where the lines cross."
+      },
+      {
        "w": "$200 + 3n = 320 + 1.5n$",
        "r": "Let $n$ be the number of minutes, and set the two costs equal.",
        "m": "M1",
@@ -10028,6 +10420,10 @@ window.UNITS.u3={
      "sol": [
       {
        "p": "The fixed charge takes part of the budget and the minutes take the rest."
+      },
+      {
+       "f": "[[plot 0 140 0 700 | fn 3*x+200 | ha 500 | guide 100,0 100,500 | pt 100,500 nw (?, 500) | xl minutes n | yl cost (baht)]]",
+       "c": "The cost is at most $500$ up to the crossing."
       },
       {
        "w": "$200 + 3n \\le 500$",
@@ -10213,6 +10609,10 @@ window.UNITS.u3={
        "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
+       "f": "[[plot -5 8 -7 9 | grid | abs 1,-1,0 | fd 2*x-4 | pt 5,6 e (5, 6)]]",
+       "c": "The V and the line meet only once."
+      },
+      {
        "w": "$x = 5$: $|6| = 6$",
        "r": "Test the first value.",
        "m": "M1",
@@ -10317,6 +10717,10 @@ window.UNITS.u3={
        "y": "Each factor is $0$ at one of these values, so the whole product is $0$ there."
       },
       {
+       "f": "[[plot -1 9 -9 11 | grid | fn -(x-4)^2+9 | pt 4,9 n (4, 9) | pt 1,0 nw (1, 0) | pt 7,0 ne (7, 0)]]",
+       "c": "Each form shows different points of the same graph."
+      },
+      {
        "k": "At $x = 4$ the new form gives $-(3)(-3) = 9$."
       }
      ],
@@ -10372,6 +10776,10 @@ window.UNITS.u3={
        "p": "The vertex is built in, so the other point fixes the stretch."
       },
       {
+       "f": "[[plot -2 8 -14 11 | grid | fn -3*(x-3)^2+8 | pt 3,8 n (3, 8) | pt 1,-4 w (1, −4)]]",
+       "c": ""
+      },
+      {
        "w": "$-4 = a(1 - 3)^2 + 8$",
        "r": "Substitute the point.",
        "m": "M1",
@@ -10402,6 +10810,10 @@ window.UNITS.u3={
      "sol": [
       {
        "p": "With $a$ known, only substitution is left."
+      },
+      {
+       "f": "[[plot -2 8 -14 11 | grid | fn -3*(x-3)^2+8 | pt 3,8 n (3, 8) | pt 4,5 e (4, ?)]]",
+       "c": ""
       },
       {
        "w": "$f(4) = -3(1)^2 + 8$",
@@ -10738,6 +11150,10 @@ window.UNITS.u3={
        "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
       },
       {
+       "f": "[[plot -7 11 -42 30 | fn x^2-4*x-32 | pt -4,0 ne −4 | pt 8,0 nw 8 | xl k | yl discriminant]]",
+       "c": "The discriminant is a quadratic in $k$. It is negative between $-4$ and $8$."
+      },
+      {
        "w": "$(k - 8)(k + 4) < 0$",
        "r": "Find two numbers with product $-32$ and sum $-4$.",
        "m": "M1",
@@ -10782,6 +11198,10 @@ window.UNITS.u3={
      "sol": [
       {
        "p": "Both lines start at the same height, and a tangent makes the combined equation have one root."
+      },
+      {
+       "f": "[[plot -5 5 -7 10 | grid | fn x^2 | fd 4*x-4 | fd -4*x-4 | pt 0,-4 e (0, −4) | tag 1.5,1 se slope m]]",
+       "c": "Let $m$ be the slope of a tangent. There is one tangent on each side."
       },
       {
        "w": "$x^2 - mx + 4 = 0$",
@@ -10965,6 +11385,10 @@ window.UNITS.u3={
        "m": "A1"
       },
       {
+       "f": "[[plot -2 7 -3 5 | grid | fn -2*x+7 | fd 1*x-2 | pt 3,1 e (3, 1)]]",
+       "c": "The graphs meet at the same point."
+      },
+      {
        "k": "The first equation gives $6 + 1 = 7$."
       }
      ],
@@ -10977,6 +11401,10 @@ window.UNITS.u3={
      "sol": [
       {
        "p": "Parallel lines share their slope, so only the intercept changes."
+      },
+      {
+       "f": "[[plot -5 8 -4 9 | grid | fd 0.5*x+6 | fn 0.5*x-0.5 | pt 3,1 se P]]",
+       "c": "The new line goes through $P$ and is parallel to the dashed line."
       },
       {
        "w": "$y - 1 = \\dfrac12(x - 3)$",
@@ -11098,6 +11526,10 @@ window.UNITS.u3={
        "m": "A1"
       },
       {
+       "f": "[[plot 0 10 -9 7 | grid | fn -(x-5)^2+4 | pt 5,4 n (5, 4)]]",
+       "c": "The vertex is the highest point."
+      },
+      {
        "w": "Range $f(x) \\le 4$",
        "r": "The square is subtracted, so $4$ is the top.",
        "m": "A1",
@@ -11154,6 +11586,10 @@ window.UNITS.u3={
         ]
        ],
        "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
+      },
+      {
+       "f": "[[plot -1 10 -10 14 | grid | fn -(x-5)^2+4 | fd 2*x-5 | fd 2*x | pt 4,3 se (4, 3) | tag 1.2,2.6 w c = 0 | tag 8.4,11.4 e c = −5]]",
+       "c": "The line with $c = -5$ is the tangent. A larger $c$ moves the line up, away from the curve."
       },
       {
        "w": "$c > -5$, or $(-5, \\infty)$",

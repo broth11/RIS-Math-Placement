@@ -320,6 +320,7 @@ A square has an area of $98$ cm². A smaller square has an area of $32$ cm².
 
 (a) [3] Find the exact difference between their side lengths.
 ~plan The areas are given, but the question asks about sides. Go back from each area to its side before comparing.
+>> [[geo auto 300 170 | poly 0,0 7,0 7,7 0,7 | poly 9,0 13,0 13,4 9,4 | name 3.5,3.5 98 cm² | name 11,2 32 cm² | side 7,0 0,0 √98 | side 13,0 9,0 √32]] || Each side is the square root of the area.
 >> $\text{side} = \sqrt{\text{area}}$, so the sides are $\sqrt{98}$ cm and $\sqrt{32}$ cm || Undo the square in the area formula. || M1
 ~rule Square | $A$ is the area and $s$ the side: $A = 98$, then $A = 32$
 >> $\sqrt{49 \times 2} = 7\sqrt{2}$ and $\sqrt{16 \times 2} = 4\sqrt{2}$ || Simplify each side length. || A1
@@ -1016,6 +1017,7 @@ Which step makes the inequality sign flip?
 - Adding $-2$ to both sides :: This is the same as subtracting 2. Only multiplying or dividing by a negative flips the sign. ::: Reacted to seeing a negative number, although it is only being added.
 ~plan The order of two numbers reverses only when both are multiplied or divided by something negative. Look at what each option uses.
 >> $4 < 6$ || Start with a true statement to test on.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −6 | seg 1,-0.15 1,0.15 | name 1,-0.65 −5 | seg 2,-0.15 2,0.15 | name 2,-0.65 −4 | seg 3,-0.15 3,0.15 | name 3,-0.65 −3 | seg 4,-0.15 4,0.15 | name 4,-0.65 −2 | seg 5,-0.15 5,0.15 | name 5,-0.65 −1 | seg 6,-0.15 6,0.15 | name 6,-0.65 0 | seg 7,-0.15 7,0.15 | name 7,-0.65 1 | seg 8,-0.15 8,0.15 | name 8,-0.65 2 | seg 9,-0.15 9,0.15 | name 9,-0.65 3 | seg 10,-0.15 10,0.15 | name 10,-0.65 4 | seg 11,-0.15 11,0.15 | name 11,-0.65 5 | seg 12,-0.15 12,0.15 | name 12,-0.65 6 | dot 10,0 | name 10,0.7 4 | dot 12,0 | name 12,0.7 6 | dot 4,0 | name 4,0.7 4 ÷ (−2) | dot 3,0 | name 3,1.5 6 ÷ (−2)]] || $6$ is to the right of $4$. After dividing by $-2$ it is on the left.
 >> $\frac{4}{-2} = -2$ and $\frac{6}{-2} = -3$ || Divide both sides by $-2$.
 >> $-2 > -3$ || Compare the results. The order has turned round.
 ~rule Multiplying by a negative number | $a = 4$, $b = 6$, $c = -2$
@@ -1216,6 +1218,7 @@ A lift can carry **at most** 900 kg. It holds $n$ boxes of 60 kg and a worker of
 - $140n \le 900$ :: There is only one worker, so the 80 is not multiplied by $n$. ::: Gave every box its own worker.
 ~plan Find the total mass in the lift first, then turn the words "at most" into a sign.
 >> $60n + 80$ || Add the mass of $n$ boxes to the mass of the worker.
+>> [[geo auto 330 110 | poly 0,0 7.6,0 7.6,1.2 0,1.2 | name 3.8,0.6 60n | part 7.6,0 9.2,0 9.2,1.2 7.6,1.2 | name 8.4,0.6 80 | dim 0,1.2 10.4,1.2 at most 900 kg | seg 10.4,-0.2 10.4,1.4 | seg 5.2,2.313 5.2,2.313]] || The boxes and the worker together cannot pass the limit.
 >> $60n + 80 \le 900$ || Put the limit on the total.
 ~rule Words for inequalities | "at most $900$" means $\le 900$
 >> $60n \le 820$, so $n \le 13\frac{2}{3}$ || Subtract $80$, then divide by $60$. The lift can take $13$ boxes.
@@ -1346,6 +1349,7 @@ Which interval matches this graph?
 - $[-2, \infty]$ :: Infinity is not a number, so it can't be included. ::: Put a square bracket on infinity, which is never reached.
 - $(\infty, -2]$ :: Intervals are written from left to right on the number line, with the smaller end first. ::: Wrote the two ends from right to left.
 ~plan Two details decide an interval: is the end filled in, and which way does the shading run?
+>> [[nl -4 6 | [-2,oo)]] || The filled circle means that $-2$ is included.
 >> $x \ge -2$ || Read the circle and the direction of the shading.
 ~rule Circles on a number line | a closed circle means $\ge$ here
 >> $[-2, \infty)$ || Write the smaller end first.

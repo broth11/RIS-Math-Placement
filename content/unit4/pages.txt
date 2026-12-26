@@ -7,6 +7,7 @@ Which set of ordered pairs is **not** a function?
 - $\{(0, 1), (1, 2), (2, 3)\}$ :: Each input appears once. ::: Looked for a pattern instead of repeated inputs.
 - $\{(5, 2), (6, 1), (7, 2)\}$ :: The inputs $5$, $6$ and $7$ are all different. ::: Judged by the outputs rather than the inputs.
 ~plan A function sends each input to one output, so hunt for an input that repeats.
+>> [[map 1 2 3 | 4 5 7 | 1>4 2>5 2>7 3>4 | Input ; Output]] || Two arrows leave the input $2$. Only the pairs with the input $2$ matter here.
 >> Input $2$ pairs with $5$ and with $7$ || Compare the first coordinates.
 ~rule Function | the input $2$ has two outputs
 ~check Plotting those two points puts them on one vertical line.
@@ -18,6 +19,7 @@ What is the domain of $f(x) = \sqrt{x - 5}$?
 - All real numbers :: Negative radicands have no real square root. ::: Ignored the restriction of the root.
 ~plan An even root limits the inputs, so require the inside to be zero or more.
 >> $x - 5 \ge 0$, so $x \ge 5$ || Solve the condition on the radicand.
+>> [[plot 0 15 -1 5 | grid | fn (x-5)^0.5 ; 5 15 | pt 5,0 nw (5, 0)]] || The graph starts at $x = 5$ and goes to the right.
 ~rule Even root domain | the radicand is $x - 5$
 ~check $x = 5$ gives $0$, but $x = 4$ would need $\sqrt{-1}$.
 ?? sqrt(5-5)==0
@@ -28,6 +30,7 @@ What is the $y$-intercept of $f(x) = x^2 - 4x - 12$?
 - $(6, 0)$ :: That is an $x$-intercept. ::: Found a root instead.
 - $(0, 6)$ :: Put $x = 0$ into the whole expression. ::: Used a root as the height.
 ~plan The $y$-axis is where the input is zero.
+>> [[plot -5 9 -18 14 | grid | fn x^2-4*x-12 | pt 0,-12 e (0, ?)]] || On the $y$-axis every point has $x = 0$.
 >> $f(0) = -12$ || Substitute $x = 0$.
 ~rule Intercepts | on the $y$-axis $x = 0$
 ~check The factored form $(x - 6)(x + 2)$ at $0$ also gives $-12$.
@@ -42,6 +45,7 @@ The graph of $f$ is shown. On which interval is $f$ both negative and decreasing
 - $x < 2$ :: Check where the curve is below the axis. ::: Gave where $f$ is decreasing and ignored negative.
 - $-9 < x < 0$ :: An interval for this is a set of $x$-values. ::: Read the interval from the $y$-axis.
 ~plan Find the $x$-values for each property, then keep the overlap.
+>> [[plot -3 7 -10 7 | grid | fn x^2-4*x-5 | vd 2 | pt -1,0 ne −1 | pt 5,0 nw 5 | pt 2,-9 s (2, −9)]] || To the left of the dashed line the graph goes down. Below the axis $f$ is negative.
 >> Negative for $-1 < x < 5$; decreasing for $x < 2$ || Read below the axis, then the falling side.
 ~rule Increasing and decreasing | the turning point is at $x = 2$
 >> $-1 < x < 2$ || Keep the $x$-values that are in both.
@@ -61,6 +65,7 @@ A relation is $\{(-2, 3), (0, 1), (1, 3), (4, -5)\}$.
 ?? len({-2,0,1,4})==4 and len({3,1,3,-5})==3
 (b) [1] Is this relation a function? Explain.
 ~plan Check whether any input appears twice.
+>> [[map -2 0 1 4 | -5 1 3 | -2>3 0>1 1>3 4>-5 | Input ; Output]] || One arrow leaves each input.
 >> Yes, each input has exactly one output || State the reason. || R1
 ~rule Function | no first coordinate repeats
 ~check The inputs $-2, 0, 1, 4$ are all different.
@@ -121,6 +126,7 @@ If $f(x) = x^2 - 3x$, what is $f(-2)$?
 - $-10$ :: Both terms come out positive. ::: Made both terms negative.
 ~plan Put the input in brackets so that its sign travels with it.
 >> $f(-2) = (-2)^2 - 3(-2)$ || Replace $x$ by $(-2)$.
+>> [[plot -4 6 -4 12 | grid | fn x^2-3*x | pt -2,10 e (−2, 10)]]
 ~rule Function notation | the input is $-2$
 ~check Factoring, $f(x) = x(x - 3)$ gives $(-2)(-5) = 10$.
 ?? (-2)**2-3*(-2)==10
@@ -164,6 +170,7 @@ Let $f(x) = 7 - 2x$.
 ?? 7-2*3==1
 (b) [2] Solve $f(x) = 11$.
 ~plan Now the output is known and the input is wanted.
+>> [[plot -5 6 -4 15 | fn 7-2*x | guide -2,0 -2,11 | guide 0,11 -2,11 | pt -2,11 ne (?, 11) | grid]]
 >> $7 - 2x = 11$ || Set the rule equal to $11$. || M1
 ~rule Solution of an equation | the input that makes the output $11$
 >> $x = -2$ || Subtract $7$ and divide by $-2$. || A1
@@ -188,6 +195,7 @@ Let $f(x) = 2x^2 + x - 4$ and $g(x) = 3x + 8$.
 >> $(x - 3)(x + 2) = 0$ || Find two numbers with product $-6$ and sum $-1$. || A1
 ~rule Factoring a trinomial | product $-6$, sum $-1$
 >> $x = 3$ or $x = -2$ || Set each factor to zero. || A1
+>> [[plot -5 6 -7 22 | grid | fn 2*x^2+x-4 | fd 3*x+8 | pt 3,17 w (3, 17) | pt -2,2 w (−2, 2)]] || $(f - g)(x) = 0$ where the graphs of $f$ and $g$ meet.
 ~rule Zero product property | the two factors
 ~check Both functions agree at each of the two solutions: $17$ at one and $2$ at the other.
 = $x = 3$ or $x = -2$
@@ -201,6 +209,7 @@ The graph of $f$ is shown. The table gives values of $g$.
 | $g(x)$ ¦ $3$ ¦ $-1$ ¦ $6$
 (a) [2] Find $(f + g)(2)$.
 ~plan Read $f$ from the graph and $g$ from the table, at the same input.
+>> [[plot -3 6 -3 7 | seg -2,0 2,4 cc | seg 2,4 5,1 cc | guide 2,0 2,4 | guide 0,4 2,4 | pt 2,4 n (2, ?)]]
 >> $f(2) = 4$ and $g(2) = -1$ || Read both values. || M1
 ~rule Function notation | input $2$
 >> $(f + g)(2) = 3$ || Add them. || A1
@@ -210,6 +219,7 @@ The graph of $f$ is shown. The table gives values of $g$.
 ?? 4+(-1)==3
 (b) [2] Find $(g - f)(4)$.
 ~plan The second segment of the graph gives $f(4)$.
+>> [[plot -3 6 -3 7 | seg -2,0 2,4 cc | seg 2,4 5,1 cc | slope 2,4 5,1 | guide 4,0 4,2 | pt 4,2 w (4, ?)]]
 >> Slope of the second segment is $-1$, so $f(4) = 2$ || Find the point of $f$ at $x = 4$. || M1
 ~rule Slope | from $(2, 4)$ to $(5, 1)$
 >> $(g - f)(4) = 6 - 2 = 4$ || Subtract. || A1
@@ -227,6 +237,7 @@ Where does the graph of $y = \sqrt{x + 3} - 2$ start?
 - $(-2, -3)$ :: The first coordinate comes from inside the root. ::: Swapped the two coordinates.
 ~plan A square root graph begins where its radicand is zero.
 >> $x = -3$, $y = -2$ || Set the radicand to zero.
+>> [[plot -5 8 -4 3 | grid | fn (x+3)^0.5-2 ; -3 8 | pt -3,-2 s (−3, −2)]]
 ~rule Square root graph | $h = -3$, $k = -2$
 ~check At $x = -3$ the value is $\sqrt{0} - 2 = -2$.
 ?? sqrt(0)-2==-2
@@ -238,6 +249,7 @@ What is the domain of $y = \sqrt[3]{x}$?
 - $x \le 0$ :: Positive inputs work as well. ::: Kept only one half.
 ~plan Ask whether a negative number can be cubed.
 >> $\sqrt[3]{-8} = -2$ || Test a negative input.
+>> [[plot -10 10 -4 4 | grid | fn cbrt(x) | pt -8,-2 s (−8, −2) | pt 8,2 n (8, 2)]] || The graph goes on for ever on both sides.
 ~rule Meaning of an nth root | $(-2)^3 = -8$
 ~check The graph extends to the left and right without stopping.
 ?? (-2)**3==-8
@@ -288,6 +300,7 @@ Let $f(x) = \sqrt{3x + 12} - 5$.
 ?? 3*-4+12==0
 (b) [1] State the range.
 ~plan The root is smallest at its start and grows from there.
+>> [[plot -6 16 -7 4 | grid | fn (3*x+12)^0.5-5 ; -4 16 | pt -4,-5 s (−4, −5) | ha -5]] || The graph starts at the dashed line and goes up.
 >> $f(x) \ge -5$ || The square root is at least $0$. || A1
 ~rule Square root graph | the lowest value is $-5$
 ~check $f(-4) = -5$ and $f(8) = 1$ is higher.
@@ -295,6 +308,7 @@ Let $f(x) = \sqrt{3x + 12} - 5$.
 ?? sqrt(3*8+12)-5==1
 (c) [2] Find the $x$-intercept.
 ~plan Set the function to zero and isolate the root before squaring.
+>> [[plot -6 16 -7 4 | grid | fn (3*x+12)^0.5-5 ; -4 16 | pt -4,-5 s (−4, −5) | pt 4.333,0 nw (?, 0)]]
 >> $\sqrt{3x + 12} = 5$, so $3x + 12 = 25$ || Add $5$ and square both sides. || M1
 ~rule Squaring both sides | both sides are positive
 >> $x = \dfrac{13}{3}$ || Subtract $12$ and divide by $3$. || A1
@@ -332,6 +346,7 @@ The graph of $y = f(x - 3) + 2$ is the graph of $y = f(x)$ moved how?
 - Right $2$ and up $3$ :: The numbers belong to different directions. ::: Swapped the two shifts.
 ~plan Look separately at what is inside $f$ and what is outside.
 >> Inside $x - 3$: right $3$; outside $+2$: up $2$ || Read each change.
+>> [[plot -5 8 -2 9 | grid | fd x^2/2 | fn (x-3)^2/2+2 | guide 0,0 3,0 | guide 3,0 3,2 | tag 1.5,0 s 3 | tag 3,1 e 2]] || An example with $f(x) = \dfrac12x^2$. The dashed graph moves right $3$ and up $2$.
 ~rule Shifting a graph | $h = 3$, $k = 2$
 ~check The point where $x - 3 = 0$, $x = 3$, now plays the old part of $x = 0$.
 ?? (3-3)==0
@@ -343,6 +358,7 @@ Which describes the graph of $y = f(2x)$?
 - Moved right by $2$ :: A factor multiplies, it does not add. ::: Confused multiplying with shifting.
 ~plan Find which $x$ now produces each old output.
 >> $f(2x)$ at $x = 1$ uses the old input $2$ || Compare inputs.
+>> [[plot -1 8 -1 6 | grid | seg 0,0 2,4 cc | seg 2,4 6,0 cc | seg 0,0 1,4 cc | seg 1,4 3,0 cc | tag 4.2,2.2 e y = f(x) | tag 1,4 n y = f(2x) | guide 1,4 2,4]] || An example. Each point is now half as far from the $y$-axis.
 ~rule Transformations | $b = 2$
 ~check If $(4, 7)$ is on $f$, then $(2, 7)$ is on $f(2x)$.
 @@mcq Conclusion
@@ -352,6 +368,7 @@ The point $(4, 1)$ lies on $y = f(x)$. Which point lies on $y = -2f(x) + 5$?
 - $(-8, 5)$ :: The changes are outside, so $x$ stays. ::: Applied the outside changes to $x$.
 - $(4, 7)$ :: The factor is $-2$, not $2$. ::: Ignored the reflection.
 ~plan Changes outside $f$ act only on the output.
+>> [[plot -1 8 -4 5 | grid | pt 4,1 e (4, 1) | pt 4,-2 e (4, −2) | pt 4,3 e (4, ?) | guide 4,1 4,-2]] || First $\times (-2)$: from $1$ to $-2$. Then $+ 5$: up to the new point.
 >> $-2(1) + 5 = 3$ || Apply the factor, then the shift.
 ~rule Transformations | $a = -2$, $k = 5$
 ~check The new graph reflects, stretches, then lifts, so height $1$ becomes $-2$, then $3$.
@@ -375,6 +392,7 @@ The point $(4, 1)$ lies on $y = f(x)$. Which point lies on $y = -2f(x) + 5$?
 >> Moved $6$ units left || Read the inside: $x + 6 = x - (-6)$. || A1
 ~rule Shifting a graph | $h = -6$
 >> Moved $3$ units up || Read the outside. || A1
+>> [[plot -13 7 -4 8 | grid | fd (x^2)^0.5 | abs -0.5,-6,3 | pt -6,3 n (−6, 3) | pt 0,0 se (0, 0)]] || The dashed V of $y = |x|$ is turned over, made flatter and moved.
 ~rule Shifting a graph | $k = 3$
 ~check The vertex moves from $(0, 0)$ to $(-6, 3)$.
 = Reflect, compress by $\dfrac12$, left $6$, up $3$
@@ -386,6 +404,7 @@ The graph of $y = \sqrt{x}$ is stretched horizontally by a factor of $4$, reflec
 >> Stretched and reflected: $y = -\sqrt{\dfrac{x}{4}}$ || Divide the input by $4$ and negate. || M1
 ~rule Transformations | $b = \tfrac14$, $a = -1$
 >> $g(x) = -\sqrt{\dfrac{x + 1}{4}} + 6$ || Replace $x$ by $x + 1$ and add $6$. || A1
+>> [[plot -3 40 -1 8 | grid | fd x^0.5 ; 0 40 | fn 6-((x+1)/4)^0.5 ; -1 40 | pt -1,6 n (−1, 6)]] || The dashed graph is $y = \sqrt x$ and the solid graph is $y = g(x)$.
 ~rule Shifting a graph | $h = -1$, $k = 6$
 ~check At $x = -1$ the value is $6$, the new starting point.
 = $g(x) = -\sqrt{\dfrac{x + 1}{4}} + 6$
@@ -427,6 +446,7 @@ An exponential graph passes through $(0, 3)$ and $(1, 12)$. Which function is it
 - $y = 3 + 9x$ :: That is a line, not an exponential. ::: Added the difference each step.
 - $y = 3 \cdot 9^x$ :: $12 \div 3 = 4$. ::: Subtracted instead of dividing to find the factor.
 ~plan The point at $x = 0$ gives the start, and the ratio of the two values gives the base.
+>> [[plot -2 3 -2 18 | grid | fn 3*4^x | pt 0,3 nw (0, 3) | pt 1,12 w (1, 12) | tag 0.9,6 e × b]] || Let $b$ be the multiplier for one step to the right.
 >> $b = \dfrac{12}{3} = 4$ || Divide the next value by the first.
 ~rule Exponential function | $a = 3$
 ~check Putting $x = 1$ into the function returns $12$.
@@ -438,6 +458,7 @@ Which function shows exponential decay?
 - $y = 7 - 0.6x$ :: This falls by the same amount, so it is linear. ::: Mistook a falling line for decay.
 - $y = 7(1.6)^x$ :: A base above $1$ grows. ::: Thought any decimal means decay.
 ~plan Decay depends only on the number that is raised to the power.
+>> [[plot -3 6 -1 6 | grid | fn 2*0.6^x | fd 2*1.3^x | tag 3,1 n base 0.6 | tag 2.6,5 w base > 1]] || A base between $0$ and $1$ makes the graph fall.
 >> Base $0.6$ satisfies $0 < 0.6 < 1$ || Inspect the base.
 ~rule Exponential decay | $1 - r = 0.6$
 ~check The values $7$, $4.2$, $2.52$ get smaller.
@@ -445,6 +466,7 @@ Which function shows exponential decay?
 @@frq Basic | Two points
 (a) [3] The graph of $y = ab^x$ passes through $(0, 5)$ and $(3, 40)$. Find $a$ and $b$.
 ~plan The point on the $y$-axis gives $a$ straight away.
+>> [[plot -2 4 -5 50 | grid | fn 5*2^x | pt 0,5 nw (0, 5) | pt 3,40 w (3, 40)]] || From $x = 0$ to $x = 3$ there are three equal multiplications by $b$.
 >> $5 = ab^0$, so $a = 5$ || Use $(0, 5)$. || A1
 ~rule Zero exponent | $b^0 = 1$
 >> $40 = 5b^3$, so $b^3 = 8$ || Use $(3, 40)$ and divide by $5$. || M1
@@ -458,6 +480,7 @@ Which function shows exponential decay?
 ~plan Dividing the two equations removes $a$ and leaves the base.
 >> $18 = ab^2$ and $486 = ab^5$ || Write an equation for each point. || M1
 ~rule Exponential function | two points give two equations
+>> [[plot -1 6 -50 600 | grid | fn 2*3^x | pt 2,18 n (2, 18) | pt 5,486 w (5, 486)]] || From $x = 2$ to $x = 5$ there are three equal multiplications by $b$.
 >> $b^3 = \dfrac{486}{18} = 27$, so $b = 3$ || Divide the second by the first. || A1
 ~rule Quotient rule | $b^5 \div b^2 = b^3$
 >> $a = \dfrac{18}{9} = 2$ || Substitute $b = 3$ into the first equation. || A1
@@ -468,6 +491,7 @@ Which function shows exponential decay?
 The function $f(x) = a \cdot b^x + c$, with $b > 0$, has the horizontal asymptote $y = -3$. Its graph passes through $(0, 1)$ and $(2, 33)$.
 (a) [1] State the value of $c$.
 ~plan The asymptote is the level the powers never let go of.
+>> [[plot -4 3 -6 40 | grid | fn 4*3^x-3 | ha -3 | pt 0,1 nw (0, 1) | pt 2,33 w (2, 33)]] || The curve gets close to the dashed line $y = -3$.
 >> $c = -3$ || Match the asymptote. || A1
 ~rule Exponential asymptote | $k = -3$
 ~check As $x$ becomes very negative, $a \cdot b^x$ shrinks toward $0$.
@@ -494,6 +518,7 @@ What is the horizontal asymptote of $y = 2 \cdot 3^x - 4$?
 - $y = 2$ :: The $2$ is a stretch factor. ::: Took the coefficient as the level.
 - $y = -2$ :: That is the value at $x = 0$. ::: Read the $y$-intercept as the asymptote.
 ~plan Find what happens to the power when $x$ is very negative.
+>> [[plot -5 3 -6 10 | grid | fn 2*3^x-4 | ha -4 | pt 0,-2 e (0, −2)]] || To the left the curve gets closer and closer to the dashed line.
 >> $2 \cdot 3^x \to 0$ as $x$ decreases, so $y \to -4$ || Watch the power term.
 ~rule Exponential asymptote | $k = -4$
 ~check At $x = -5$, $y$ is about $-3.99$.
@@ -506,6 +531,7 @@ What is the range of $y = 5 - 2^x$?
 - All real numbers :: The graph never goes above $5$. ::: Ignored the restriction of the power.
 ~plan The power is always positive, so decide what subtracting it does.
 >> $2^x > 0$ gives $5 - 2^x < 5$ || Subtract from $5$.
+>> [[plot -5 4 -5 7 | grid | fn 5-2^x | ha 5 | pt 0,4 sw (0, 4)]] || The whole graph is below the dashed line $y = 5$.
 ~rule Exponential asymptote | $k = 5$
 ~check At $x = -10$ the value is just below $5$, and at $x = 10$ it is far below.
 ?? 5-2**-10<5
@@ -517,6 +543,7 @@ What is the $y$-intercept of $y = 3 \cdot 2^x + 1$?
 - $(0, 1)$ :: The power is $1$, not $0$. ::: Took $2^0$ to be $0$.
 ~plan Put zero in the exponent and remember what that power equals.
 >> $y = 3 \cdot 2^0 + 1 = 4$ || Substitute $x = 0$.
+>> [[plot -4 3 -2 14 | grid | fn 3*2^x+1 | ha 1 | pt 0,4 e (0, 4)]]
 ~rule Zero exponent | $2^0 = 1$
 ~check The next point $x = 1$ gives $7$, and the change from $4$ is $3$.
 ?? 3*2**0+1==4
@@ -584,6 +611,7 @@ A town's population falls by $6\%$ each year. By what number is it multiplied ea
 - $0.06$ :: That is the part lost, not what remains. ::: Used the rate as the multiplier.
 - $6$ :: The multiplier for a fall is below $1$. ::: Treated the percentage as a factor.
 ~plan After one year, ask how much of the whole is left.
+>> [[geo auto 330 80 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 11.28,0 11.28,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | seg 11.28,-0.25 11.28,1.35 | name 10.94,1.85 ? | seg 12,-0.25 12,1.35 | name 12.34,1.85 100%]] || The unshaded $6\%$ is lost. The rest stays.
 >> $1 - 0.06 = 0.94$ || Subtract the rate from one.
 ~rule Exponential decay | $r = 0.06$
 ~check $100$ people become $94$, a loss of $6$.
@@ -595,6 +623,7 @@ A substance has a half-life of $8$ days and starts at $80$ g. Which formula give
 - $A = 80(8)^{t/2}$ :: The base for halving is $\tfrac12$. ::: Put the half-life in the base.
 - $A = 80 - \dfrac{t}{8}$ :: A half-life halves, it does not subtract. ::: Built a linear model.
 ~plan Count how many half-lives fit into $t$ days.
+>> [[plot 0 34 0 90 | fn 80*0.5^(x/8) | dots 0,80 8,40 16,20 24,10 | guide 8,0 8,40 | guide 16,0 16,20 | guide 24,0 24,10 | tag 8,40 ne 40 | tag 16,20 ne 20 | tag 24,10 ne 10 | xl t (days) | yl amount (g) | step 8 20]] || Every $8$ days the amount is halved.
 >> Number of halvings $= \dfrac{t}{8}$ || Divide the time by the half-life.
 ~rule Half-life | $a = 80$, $h = 8$
 ~check After $8$ days this gives $40$ g.
@@ -606,6 +635,7 @@ You want the time for $500(1.07)^t$ to reach $1000$ on the calculator. What shou
 - $y = 1.07^x$ and $y = 1000$ :: The $500$ must be included. ::: Dropped the starting amount.
 - $y = 500x(1.07)$ :: The time is in the exponent. ::: Treated the exponent as a factor.
 ~plan An equation with the unknown in the exponent is easy to solve from a graph.
+>> [[plot 0 16 0 1400 | fn 500*1.07^x | ha 1000 | guide 10.245,0 10.245,1000 | pt 10.245,1000 nw (?, 1000) | xl t | yl value]] || The time is where the curve reaches the dashed line.
 >> Graph both sides and use G-Solv, ISCT || Read the $x$-value where they cross.
 ~rule Intersections | $f(x) = 500(1.07)^x$, $g(x) = 1000$
 ~check At $x = 10$ the first is about $984$, so the crossing is just past $10$.
@@ -616,6 +646,7 @@ Mai puts $8000$ baht in an account that grows by $3\%$ each year.
 ~plan A fixed percentage added each year gives a repeated multiplication.
 >> $B = 8000(1.03)^t$ || Use start and multiplier. || M1
 ~rule Exponential growth | $a = 8000$, $r = 0.03$
+>> [[plot 0 8 0 12000 | fn 8000*1.03^x | guide 5,0 5,9274 | guide 0,9274 5,9274 | pt 5,9274 nw (5, ?) | xl years t | yl balance B (baht)]]
 >> $B = 8000(1.03)^5 = 9274.19$ || Substitute $t = 5$. || A1
 ~check Five years of $240$ baht would be $9200$; compound growth gives a little more.
 = $B = 8000(1.03)^t$; about $9274$ baht
@@ -796,6 +827,7 @@ Which function has this graph?
 - $f(x) = \begin{cases} -x & -3 \le x \le 0 \\ \dfrac12x + 1 & 0 < x \le 4 \end{cases}$ :: The filled dot at $x = 0$ is on the right piece. ::: Gave the boundary to the wrong piece.
 - $f(x) = \begin{cases} -x & -3 \le x < 0 \\ 2x + 1 & 0 \le x \le 4 \end{cases}$ :: At $x = 4$ that gives $9$, not $3$. ::: Turned the slope of the right piece upside down.
 ~plan Treat each segment separately: its slope, its intercept and its ends.
+>> [[plot -4 5 -2 6 | seg -3,3 0,0 co | seg 0,1 4,3 cc | slope 0,1 4,3 | slope -3,3 0,0 | pt -3,3 nw (−3, 3) | pt 4,3 ne (4, 3)]]
 >> Left: slope $-1$ through $(0, 0)$; right: slope $\dfrac12$ from $(0, 1)$ || Find each line.
 ~rule Slope-intercept form | $b = 0$ and $b = 1$
 ~check At $x = -3$ the first rule gives $3$, and at $x = 4$ the second gives $3$.
@@ -807,6 +839,7 @@ For $f(x) = \begin{cases} x + 4 & x < 1 \\ x^2 & x \ge 1 \end{cases}$, which sta
 - $f(1) = 5$ :: The first rule does not include $1$. ::: Used the rule that excludes the input.
 - $f(1)$ has two values :: A function gives one value. ::: Used both rules at the same input.
 ~plan Evaluate both rules at the boundary, then see which one owns it.
+>> [[plot -4 4 -1 10 | grid | fn x+4 ; -4 1 | open 1,5 | fn x^2 ; 1 3.1 | pt 1,1 se (1, 1) | tag 1,5 nw (1, 5)]] || The open circle shows where the first piece stops. The filled point belongs to the second piece.
 >> $1 + 4 = 5$ and $1^2 = 1$ || Compare the two heights.
 ~rule Piecewise function | $x = 1$ belongs to $x \ge 1$
 ~check Just left of $1$, such as $0.9$, the value is $4.9$.
@@ -840,6 +873,7 @@ The graph shows a function $f$ with three pieces.
 [[plot -4 6 -4 5 | seg -3,0 0,3 cc | fn 3-x^2 ; 0 2 | seg 2,-1 5,-1 cc | pt -3,0 nw (−3, 0) | pt 0,3 nw (0, 3) | pt 2,-1 sw (2, −1)]]
 (a) [5] Write $f(x)$ as a piecewise function. The middle piece is part of $y = 3 - x^2$.
 ~plan Find the rule of each straight piece, then give every rule its part of the domain.
+>> [[plot -4 6 -4 5 | seg -3,0 0,3 cc | fn 3-x^2 ; 0 2 | seg 2,-1 5,-1 cc | slope -3,0 0,3 | guide 2,-4 2,5 | pt -3,0 nw (−3, 0) | pt 0,3 ne (0, 3) | pt 2,-1 sw (2, −1)]] || The $y$-axis and the dashed line $x = 2$ separate the three pieces.
 >> First piece: slope $\dfrac{3 - 0}{0 - (-3)} = 1$, so $x + 3$ for $-3 \le x < 0$ || Use the two points. || M1
 ~rule Slope | $(-3, 0)$ and $(0, 3)$
 >> Second piece: $3 - x^2$ for $0 \le x \le 2$ || Use the given curve. || A1
@@ -869,6 +903,7 @@ For $f(x) = \begin{cases} 2x & x < 3 \\ x - 1 & x \ge 3 \end{cases}$, what is $f
 - Both $6$ and $2$ :: A function gives one value. ::: Applied both rules.
 ~plan Check which inequality the input satisfies before substituting.
 >> $3 \ge 3$, so $f(3) = 3 - 1 = 2$ || Pick the second piece.
+>> [[plot -2 6 -4 7 | grid | fn 2*x ; -2 3 | open 3,6 | fn x-1 ; 3 6 | pt 3,2 se (3, 2)]] || At $x = 3$ only the second piece has a filled point.
 ~rule Piecewise function | $x \ge 3$ contains $3$
 ~check Just below $3$ the other rule gives about $6$, a jump down to $2$.
 ?? 3-1==2
@@ -879,6 +914,7 @@ For $f(x) = \begin{cases} x^2 & x < 0 \\ x - 1 & x \ge 0 \end{cases}$, which are
 - $x = 5$ only :: The first piece also reaches $4$. ::: Solved only one piece.
 - $x = \pm 2$ and $x = 5$ :: Only the negative root lies in $x < 0$. ::: Forgot to test each root against its domain.
 ~plan Solve each rule, then keep a solution only if it lies in that rule's domain.
+>> [[plot -4 7 -2 7 | grid | fn x^2 ; -2.6 0 | fn x-1 ; 0 7 | dots 0,-1 | ha 4 | pt -2,4 ne (−2, 4) | pt 5,4 se (5, 4) | open 0,0]] || The dashed line $y = 4$ meets each piece once.
 >> $x^2 = 4$ with $x < 0$ gives $x = -2$; $x - 1 = 4$ with $x \ge 0$ gives $x = 5$ || Solve both pieces.
 ~rule Piecewise function | test each answer against its domain
 ~check The two solutions sit on different pieces and both reach the height $4$.
@@ -891,12 +927,14 @@ For $g(x) = \begin{cases} 5 - x & x < 2 \\ 2x - 1 & x \ge 2 \end{cases}$, how ma
 - One, $x = 1$ :: $1$ is not at least $2$. ::: Accepted the other rejected answer.
 ~plan Solve both rules and then ask whether each result is allowed.
 >> $x = 4$ from $5 - x = 1$, rejected; $x = 1$ from $2x - 1 = 1$, rejected || Test each against its domain.
+>> [[plot -3 6 -1 9 | grid | fn 5-x ; -3 2 | fn 2*x-1 ; 2 5 | ha 1 | pt 2,3 s (2, 3)]] || The whole graph is above the dashed line $y = 1$.
 ~rule Extraneous solution | an answer outside its piece is rejected
 ~check The lowest value of $g$ is above $1$: the first piece stays above $3$ and the second starts at $3$.
 ?? 5-2==3 and 2*2-1==3
 @@frq Basic | Three inputs
 (a) [3] For $f(x) = \begin{cases} x + 5 & x < -1 \\ x^2 & -1 \le x \le 3 \\ 2x & x > 3 \end{cases}$, find $f(-3)$, $f(0)$ and $f(6)$.
 ~plan Place each input in its interval before substituting.
+>> [[plot -5 8 -2 14 | grid | fn x+5 ; -5 -1 | open -1,4 | fn x^2 ; -1 3 | dots -1,1 3,9 | fn 2*x ; 3 7 | open 3,6 | pt -3,2 nw (−3, ?) | pt 0,0 se (0, ?) | pt 6,12 e (6, ?)]] || Each input is on a different piece.
 >> $f(-3) = -3 + 5 = 2$ || $-3$ is less than $-1$. || A1
 ~rule Piecewise function | first piece
 >> $f(0) = 0^2 = 0$ || $0$ lies between $-1$ and $3$. || A1
@@ -914,6 +952,7 @@ For $g(x) = \begin{cases} 5 - x & x < 2 \\ 2x - 1 & x \ge 2 \end{cases}$, how ma
 ~rule Solution of an equation | $x = 1$
 >> $\sqrt{x + 6} = 3$, so $x = 3$ || Square both sides in the third piece. || M1
 ~rule Squaring both sides | $\sqrt{x + 6} = 3$
+>> [[plot -4 9 -2 8 | grid | fn x^2-1 ; -3 0 | open 0,-1 | seg 0,1 3,7 cc | fn (x+6)^0.5 ; 3 9 | open 3,3 | ha 3 | pt -2,3 ne (−2, 3) | pt 1,3 se (1, 3)]] || The dashed line $y = 3$ meets the graph at $x = -2$ and $x = 1$. At $x = 3$ the last piece has only an open circle.
 >> $x = 3$ is not in $x > 3$, so reject it || Test against the domain. || R1
 ~rule Extraneous solution | outside the third piece
 >> $x = -2$ or $x = 1$ || State the solutions. || A1
@@ -924,6 +963,7 @@ For $g(x) = \begin{cases} 5 - x & x < 2 \\ 2x - 1 & x \ge 2 \end{cases}$, how ma
 Let $f(x) = \begin{cases} 5 - x & x < 2 \\ x^2 - 5x + 4 & x \ge 2 \end{cases}$.
 (a) [4] Show that $f(x) = 0$ has exactly one solution, $x = 4$.
 ~plan Solve both rules for zero and reject any root that is outside its interval.
+>> [[plot -4 7 -4 9 | grid | fn 5-x ; -4 2 | open 2,3 | fn x^2-5*x+4 ; 2 6 | pt 2,-2 sw (2, −2) | pt 4,0 nw (4, 0)]] || The graph reaches the $x$-axis only once.
 >> $5 - x = 0$ gives $x = 5$, which is not less than $2$ || Test the first piece and reject its root. || M1A1
 ~rule Piecewise function | $x < 2$ rejects $5$
 >> $x^2 - 5x + 4 = (x - 1)(x - 4) = 0$ || Factor the second rule. || M1
@@ -936,6 +976,7 @@ Let $f(x) = \begin{cases} 5 - x & x < 2 \\ x^2 - 5x + 4 & x \ge 2 \end{cases}$.
 ?? 16-20+4==0
 (b) [3] Solve $f(x) = 4$.
 ~plan Again take the two rules in turn.
+>> [[plot -4 7 -4 9 | grid | fn 5-x ; -4 2 | open 2,3 | fn x^2-5*x+4 ; 2 6 | pt 2,-2 sw (2, −2) | ha 4 | pt 1,4 w (?, 4) | pt 5,4 e (?, 4)]] || The dashed line $y = 4$ meets each piece once.
 >> $5 - x = 4$ gives $x = 1$, which fits $x < 2$ || Solve the first piece. || M1
 ~rule Solution of an equation | $x = 1$
 >> $x^2 - 5x = 0$ gives $x = 0$ or $x = 5$ || Solve the second piece. || A1
@@ -961,6 +1002,7 @@ If $f(x) = x + 3$ and $g(x) = x^2$, what is $(f \circ g)(2)$?
 - $20$ :: The functions are not multiplied. ::: Multiplied $f(2)$ by $g(2)$.
 - $9$ :: That adds the two outputs. ::: Added the two functions.
 ~plan The circle means the right-hand function goes first.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 2 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 f | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]] || The inside function acts first.
 >> $g(2) = 4$, then $f(4) = 7$ || Work from the inside out.
 ~rule Composite function | $f(g(x))$
 ~check The formula $f(g(x)) = x^2 + 3$ gives $7$ at $x = 2$.
@@ -972,6 +1014,7 @@ If $f(x) = 2x$ and $g(x) = x - 5$, what is $(g \circ f)(x)$?
 - $2x^2 - 10x$ :: Composition is not multiplication. ::: Multiplied the two rules.
 - $3x - 5$ :: Composition puts one rule into the other. ::: Added the two rules.
 ~plan Identify which rule is inside the other.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 f | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 2x | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 g | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]] || The inside function acts first.
 >> $g(f(x)) = g(2x) = 2x - 5$ || Replace the $x$ in $g$.
 ~rule Composite function | $f$ is inside
 ~check At $x = 4$, $f = 8$ and $g(8) = 3 = 2(4) - 5$.
@@ -989,6 +1032,7 @@ What is $f(g(2))$?
 - $3$ :: That is $g(2)$ alone. ::: Stopped after the inner function.
 - $6$ :: The values are not multiplied. ::: Multiplied the two outputs.
 ~plan Read the table twice, inside first.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 2 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 f | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]] || The output of $g$ is the input of $f$.
 >> $g(2) = 3$, then $f(3) = 2$ || Follow the output into $f$.
 ~rule Composite function | the inner output is $3$
 ~check The reversed order $g(f(2)) = g(1) = 2$ happens to give the same here.
@@ -996,6 +1040,7 @@ What is $f(g(2))$?
 @@frq Basic | Both orders
 (a) [2] For $f(x) = 2x - 1$ and $g(x) = x^2 + 3$, find $f(g(2))$.
 ~plan The inner function acts first.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 2 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 f | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]] || First $g$, then $f$.
 >> $g(2) = 7$ || Evaluate the inside. || M1
 ~rule Composite function | $g$ is inside
 >> $f(7) = 13$ || Put the result into $f$. || A1
@@ -1004,6 +1049,7 @@ What is $f(g(2))$?
 ?? 2*(2**2+3)-1==13
 (b) [2] Find $g(f(2))$.
 ~plan Swap the order: now $f$ acts first.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 2 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 f | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 g | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]] || First $f$, then $g$.
 >> $f(2) = 3$ || Evaluate the inside. || M1
 ~rule Composite function | $f$ is inside
 >> $g(3) = 12$ || Put the result into $g$. || A1
@@ -1013,6 +1059,7 @@ What is $f(g(2))$?
 @@frq On-level | A rule inside a rule
 (a) [2] For $f(x) = x^2 - x$ and $g(x) = x + 3$, find $(f \circ g)(x)$ in expanded form.
 ~plan Replace every $x$ in $f$ by the whole of $g(x)$.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 6.3,0 6.3,1.2 3.5,1.2 | name 4.9,0.6 x + 3 | arr 6.4,0.6 8.1,0.6 | name 7.25,1.25 f | part 8.2,0 16.46,0 16.46,1.2 8.2,1.2 | name 12.33,0.6 (x + 3)² − (x + 3)]] || First $g$, then $f$.
 >> $(x + 3)^2 - (x + 3)$ || Substitute $g(x)$ into $f$. || M1
 ~rule Composite function | $f(g(x))$
 >> $x^2 + 5x + 6$ || Expand and collect. || A1
@@ -1032,6 +1079,7 @@ What is $f(g(2))$?
 Let $f(x) = \sqrt{x}$ and $g(x) = 10 - 2x$.
 (a) [2] Find the domain of $(f \circ g)(x)$.
 ~plan The output of $g$ becomes a radicand, so it may not be negative.
+>> [[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 7.14,0 7.14,1.2 3.5,1.2 | name 5.32,0.6 10 − 2x | arr 7.24,0.6 8.94,0.6 | name 8.09,1.25 f | part 9.04,0 13.94,0 13.94,1.2 9.04,1.2 | name 11.49,0.6 √(10 − 2x)]] || The number in the middle goes under the root, so it cannot be negative.
 >> $10 - 2x \ge 0$ || Require the inner output to be at least $0$. || M1
 ~rule Even root domain | radicand $g(x)$
 >> $x \le 5$ || Subtract $10$ and divide by $-2$. || A1
@@ -1056,6 +1104,7 @@ If $f(3) = 7$, what is $f^{-1}(7)$?
 - $7$ :: That is what went into the inverse. ::: Repeated the input of the inverse.
 - $-7$ :: The inverse does not change signs. ::: Read the $-1$ as a negative.
 ~plan An inverse reverses the arrow from input to output.
+>> [[geo auto 280 110 | poly 0,0 1.6,0 1.6,1.2 0,1.2 | poly 6,0 7.6,0 7.6,1.2 6,1.2 | name 0.8,0.6 3 | name 6.8,0.6 7 | arr 1.8,0.9 5.8,0.9 | arr 5.8,0.3 1.8,0.3 | name 3.8,1.5 f | name 3.8,-0.4 f⁻¹]] || The inverse goes back.
 >> $f(3) = 7$ means $f^{-1}(7) = 3$ || Swap the pair.
 ~rule Inverse points | the point $(3, 7)$ becomes $(7, 3)$
 ~check Applying $f$ to $3$ returns $7$, so the pair is consistent.
@@ -1066,6 +1115,7 @@ The function $f$ has domain $0 \le x \le 4$ and range $1 \le y \le 9$. What is t
 - $-4 \le x \le 0$ :: The inverse does not change signs. ::: Negated the numbers.
 - $\dfrac19 \le x \le 1$ :: Nothing is reciprocated. ::: Took reciprocals of the ends.
 ~plan Swapping inputs and outputs swaps the two sets.
+>> [[geo auto 300 120 | poly 0,0 3,0 3,1.4 0,1.4 | poly 7,0 10,0 10,1.4 7,1.4 | name 1.5,0.7 0 to 4 | name 8.5,0.7 1 to 9 | arr 3.2,1 6.8,1 | arr 6.8,0.4 3.2,0.4 | name 5,1.6 f | name 5,-0.3 f⁻¹]] || What comes out of $f$ goes into $f^{-1}$.
 >> Domain of $f^{-1}$ $=$ range of $f$ $= 1 \le x \le 9$ || Swap the sets.
 ~rule Inverse domain and range | range of $f$ is $1$ to $9$
 ~check A point such as $(0, 1)$ on $f$ gives $(1, 0)$ on $f^{-1}$, and $1$ is in the new domain.
@@ -1116,6 +1166,7 @@ The graph of $f$ is the segment shown.
 ?? 2*(-2)+1==-3 and 2*4+1==9
 (b) [2] Find $f^{-1}(3)$.
 ~plan Find the input of $f$ whose output is $3$.
+>> [[plot -4 6 -5 11 | seg -2,-3 4,9 cc | step 2 2 | guide 0,3 1,3 | guide 1,0 1,3 | pt 1,3 nw (?, 3) | pt -2,-3 se (−2, −3) | pt 4,9 nw (4, 9)]] || $f^{-1}(3)$ is the input with the output $3$.
 >> The line has slope $2$ and passes through $(0, 1)$ || Find the rule of the segment. || M1
 ~rule Slope | $(-2, -3)$ and $(4, 9)$
 >> $2x + 1 = 3$, so $f^{-1}(3) = 1$ || Solve for the input. || A1
@@ -1160,6 +1211,7 @@ What is the inverse of $f(x) = 3x - 6$?
 - $f^{-1}(x) = \dfrac{1}{3x - 6}$ :: That is the reciprocal. ::: Read $f^{-1}$ as $1/f$.
 ~plan An inverse reverses each operation in the opposite order.
 >> $x = 3y - 6$, so $y = \dfrac{x + 6}{3}$ || Swap and solve.
+>> [[plot -7 8 -7 8 | grid | fn 3*x-6 | fn x/3+2 | fd x | pt 0,-6 e (0, −6) | pt -6,0 n (−6, 0)]] || The inverse is the reflection in the dashed line $y = x$.
 ~rule Finding an inverse | $f(x) = 3x - 6$
 ~check $f(4) = 6$ and the inverse sends $6$ back to $4$.
 ?? (4*3-6+6)/3==4
@@ -1171,6 +1223,7 @@ $f(x) = x^2 + 2$ for $x \ge 0$. What is $f^{-1}(x)$?
 - $\dfrac{1}{x^2 + 2}$ :: The $-1$ is not a power. ::: Wrote a reciprocal.
 ~plan Solve for the old input and choose the root that matches its domain.
 >> $x = y^2 + 2$, so $y = \sqrt{x - 2}$ || Swap and solve for $y$.
+>> [[plot -1 9 -1 9 | grid | fn x^2+2 ; 0 2.64 | fn (x-2)^0.5 ; 2 9 | fd x | pt 0,2 e (0, 2) | pt 2,0 ne (2, 0)]] || The inverse is the reflection in the dashed line $y = x$.
 ~rule Finding an inverse | $y \ge 0$
 ~check The function sends $3$ to $11$, and the inverse brings $11$ back to $3$.
 ?? sqrt(3**2+2-2)==3
@@ -1181,6 +1234,7 @@ Which is true of the inverse of $f(x) = (x - 1)^2$ for all real $x$?
 - It is $\dfrac{1}{(x - 1)^2}$ :: That is the reciprocal. ::: Read the inverse as a reciprocal.
 - It does not exist at all :: The relation exists; it is only not a function. ::: Confused a relation with a function.
 ~plan Check whether two inputs share one output.
+>> [[plot -3 5 -1 7 | grid | fn (x-1)^2 | ha 1 | pt 0,1 w (0, 1) | pt 2,1 e (2, 1)]] || Two inputs give the output $1$, so there is no single way back.
 >> $f(0) = f(2) = 1$ || Test a symmetric pair.
 ~rule Horizontal line test | the line $y = 1$ meets the graph twice
 ~check Restricting to $x \ge 1$ leaves only one of those inputs.
@@ -1195,6 +1249,7 @@ $f(x) = (x + 3)^2 - 1$. Which restriction on the domain makes $f^{-1}$ a functio
 ~plan An inverse needs each output to come from one input, so split the parabola at its turning point.
 >> The vertex is $(-3, -1)$ || Read the vertex form.
 ~rule Vertex form | $h = -3$, $k = -1$
+>> [[plot -8 3 -3 8 | grid | fn (x+3)^2-1 ; -3 0 | fd (x+3)^2-1 ; -6 -3 | pt -3,-1 s (−3, −1)]] || Keep only one side of the vertex. Now each output comes from one input.
 >> $x \ge -3$ keeps one side || Take the values from the vertex onward.
 ~rule Horizontal line test | no height is met twice on one side
 ~check With $x \ge -3$, only $x = -2$ gives $0$; the other solution $-4$ is left out.
@@ -1206,6 +1261,7 @@ $f(x) = (x + 3)^2 - 1$. Which restriction on the domain makes $f^{-1}$ a functio
 >> $x = \dfrac{y - 5}{4}$ || Swap $x$ and $y$. || M1
 ~rule Finding an inverse | $y = f(x)$
 >> $f^{-1}(x) = 4x + 5$ || Multiply by $4$ and add $5$. || A1
+>> [[plot -8 10 -8 10 | grid | fn (x-5)/4 | fn 4*x+5 | fd x | pt 5,0 s (5, 0) | pt 0,5 w (0, 5)]] || The inverse is the reflection in the dashed line $y = x$.
 ~check $f(13) = 2$ and $4(2) + 5 = 13$.
 = $f^{-1}(x) = 4x + 5$
 ?? 4*((13-5)/4)+5==13
@@ -1225,6 +1281,7 @@ $f(x) = (x + 3)^2 - 1$. Which restriction on the domain makes $f^{-1}$ a functio
 ~rule Squaring both sides | $\sqrt{y + 4} = x - 1$
 >> $f^{-1}(x) = (x - 1)^2 - 4$ || Subtract $4$. || A1
 >> Domain $x \ge 1$, the range of $f$ || Use the outputs of $f$. || A1
+>> [[plot -6 8 -6 8 | grid | fn (x+4)^0.5+1 ; -4 8 | fn (x-1)^2-4 ; 1 4.46 | fd x | pt -4,1 n (−4, 1) | pt 1,-4 s (1, −4)]] || The inverse is the reflection in the dashed line $y = x$. It starts at $x = 1$.
 ~rule Inverse domain and range | range of $f$ is $y \ge 1$
 ~check Sending $5$ through $f$ gives $4$, and the inverse brings $4$ back to $5$.
 = $f^{-1}(x) = (x - 1)^2 - 4$, for $x \ge 1$
@@ -1267,6 +1324,7 @@ A data set has correlation coefficient $r = -0.93$. What does that mean?
 - A strong positive relationship :: The negative sign means $y$ tends to fall. ::: Ignored the sign.
 - $93\%$ of the points lie on a line :: It does not count points. ::: Read $r$ as a share of points.
 ~plan Separate the sign of $r$ from its size.
+>> [[plot 0 9 0 10 | noxt | noyt | dots 1,8.6 2,8.1 2.6,6.9 3.4,7 4.2,5.4 5,5.3 5.8,3.8 6.6,3.6 7.4,2.1 | fd 9.8-1.02*x]] || An example. The points fall and stay close to a line.
 >> Negative and close to $1$ in size || Read both features.
 ~rule Correlation coefficient | $|r| = 0.93$
 ~check Falling points close to a line would give such a value.
@@ -1277,6 +1335,7 @@ A line fits data for ages $5$ to $12$. Why is a prediction at age $40$ unreliabl
 - The calculator cannot compute it :: It computes it easily. ::: Blamed the tool.
 - $40$ is not a whole multiple of $5$ :: That has no effect. ::: Looked for an arithmetic pattern.
 ~plan Compare the input with the range of the data.
+>> [[plot 0 45 0 340 | dots 5,108 6,115 7,121 8,127 9,133 10,139 11,144 12,151 | fn 6*x+78 ; 5 12 | fd 6*x+78 ; 12 43 | guide 40,0 40,318 | pt 40,318 nw (40, 318) | xl age | yl height (cm)]] || An example with heights. Far from the data the line gives $318$ cm, which is not possible.
 >> $40$ is far beyond $12$: extrapolation || Locate the input.
 ~rule Interpolation and extrapolation | the data covers $5$ to $12$
 ~check A height model for children would give impossible values for adults.
@@ -1380,6 +1439,7 @@ Points rise to a peak and then fall in a smooth curve. Which regression fits bes
 - Exponential :: An exponential never turns back. ::: Chose a model that only grows or decays.
 - None can fit :: A quadratic has exactly this shape. ::: Gave up although a model matches.
 ~plan Match the shape of the data with the shape of a model.
+>> [[plot 0 9 0 10 | noxt | noyt | dots 1,2.6 2,5.1 3,7.2 4,8.1 5,8.4 6,7.4 7,5.6 8,2.7 | fd 8.4-0.48*(x-4.6)^2]] || An example. The curve has one turning point.
 >> One turning point suggests a quadratic model || Compare the shapes.
 ~rule Vertex of a parabola | one turn
 ~check A parabola opening downward has one highest point.
@@ -1413,6 +1473,7 @@ A video of a throw was tracked. The height $h$ m at time $t$ s is shown.
 ~plan Data that rise and fall call for a quadratic regression.
 >> Run STAT, CALC, REG, X², on the two lists || Choose quadratic regression. || M1
 ~rule Vertex of a parabola | one peak in the data
+>> [[plot 0 3 0 10 | fn -4.93*x^2+12.2*x+1.22 ; 0 2.57 | xl t (s) | yl h (m)]] || The model is a parabola that opens downward.
 >> $h = -4.93t^2 + 12.2t + 1.22$ || Round the coefficients. || A1
 ~check At $t = 1$ the model gives $8.49$, near the measured $8.6$.
 = $h = -4.93t^2 + 12.2t + 1.22$
@@ -1466,6 +1527,7 @@ The temperature $y$ of a mug above room temperature, $t$ minutes after it is fil
 ?? near(89.6*0.86**4,49.0)
 (b) [2] When is the mug $10$ degrees above room temperature?
 ~plan Find where the model meets the value $10$.
+>> [[plot 0 20 0 100 | fn 89.6*0.86^x | ha 10 | guide 14.54,0 14.54,10 | pt 14.54,10 ne (?, 10) | xl t (min) | yl y (°C)]] || The time is where the curve reaches the dashed line.
 >> Graph the model and $y = 10$, then G-Solv, ISCT || Find the crossing. || M1
 ~rule Intersections | model equals $10$
 >> $t = 14.5$ minutes || Read the point. || A1

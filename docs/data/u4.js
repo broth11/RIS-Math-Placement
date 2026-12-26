@@ -51,6 +51,10 @@ window.UNITS.u4={
        "p": "A function sends each input to one output, so hunt for an input that repeats."
       },
       {
+       "f": "[[map 1 2 3 | 4 5 7 | 1>4 2>5 2>7 3>4 | Input ; Output]]",
+       "c": "Two arrows leave the input $2$. Only the pairs with the input $2$ matter here."
+      },
+      {
        "w": "Input $2$ pairs with $5$ and with $7$",
        "r": "Compare the first coordinates.",
        "rules": [
@@ -115,6 +119,10 @@ window.UNITS.u4={
        "y": "No real number has a negative square or fourth power, so there is no real even root of a negative number."
       },
       {
+       "f": "[[plot 0 15 -1 5 | grid | fn (x-5)^0.5 ; 5 15 | pt 5,0 nw (5, 0)]]",
+       "c": "The graph starts at $x = 5$ and goes to the right."
+      },
+      {
        "k": "$x = 5$ gives $0$, but $x = 4$ would need $\\sqrt{-1}$."
       }
      ],
@@ -153,6 +161,10 @@ window.UNITS.u4={
      "sol": [
       {
        "p": "The $y$-axis is where the input is zero."
+      },
+      {
+       "f": "[[plot -5 9 -18 14 | grid | fn x^2-4*x-12 | pt 0,-12 e (0, ?)]]",
+       "c": "On the $y$-axis every point has $x = 0$."
       },
       {
        "w": "$f(0) = -12$",
@@ -205,6 +217,10 @@ window.UNITS.u4={
      "sol": [
       {
        "p": "Find the $x$-values for each property, then keep the overlap."
+      },
+      {
+       "f": "[[plot -3 7 -10 7 | grid | fn x^2-4*x-5 | vd 2 | pt -1,0 ne −1 | pt 5,0 nw 5 | pt 2,-9 s (2, −9)]]",
+       "c": "To the left of the dashed line the graph goes down. Below the axis $f$ is negative."
       },
       {
        "w": "Negative for $-1 < x < 5$; decreasing for $x < 2$",
@@ -282,6 +298,10 @@ window.UNITS.u4={
        "sol": [
         {
          "p": "Check whether any input appears twice."
+        },
+        {
+         "f": "[[map -2 0 1 4 | -5 1 3 | -2>3 0>1 1>3 4>-5 | Input ; Output]]",
+         "c": "One arrow leaves each input."
         },
         {
          "w": "Yes, each input has exactly one output",
@@ -570,6 +590,10 @@ window.UNITS.u4={
        "y": "The brackets name what goes into the rule."
       },
       {
+       "f": "[[plot -4 6 -4 12 | grid | fn x^2-3*x | pt -2,10 e (−2, 10)]]",
+       "c": ""
+      },
+      {
        "k": "Factoring, $f(x) = x(x - 3)$ gives $(-2)(-5) = 10$."
       }
      ],
@@ -726,6 +750,10 @@ window.UNITS.u4={
          "p": "Now the output is known and the input is wanted."
         },
         {
+         "f": "[[plot -5 6 -4 15 | fn 7-2*x | guide -2,0 -2,11 | guide 0,11 -2,11 | pt -2,11 ne (?, 11) | grid]]",
+         "c": ""
+        },
+        {
          "w": "$7 - 2x = 11$",
          "r": "Set the rule equal to $11$.",
          "m": "M1",
@@ -847,6 +875,10 @@ window.UNITS.u4={
          "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
+         "f": "[[plot -5 6 -7 22 | grid | fn 2*x^2+x-4 | fd 3*x+8 | pt 3,17 w (3, 17) | pt -2,2 w (−2, 2)]]",
+         "c": "$(f - g)(x) = 0$ where the graphs of $f$ and $g$ meet."
+        },
+        {
          "k": "Both functions agree at each of the two solutions: $17$ at one and $2$ at the other."
         }
        ],
@@ -869,6 +901,10 @@ window.UNITS.u4={
        "sol": [
         {
          "p": "Read $f$ from the graph and $g$ from the table, at the same input."
+        },
+        {
+         "f": "[[plot -3 6 -3 7 | seg -2,0 2,4 cc | seg 2,4 5,1 cc | guide 2,0 2,4 | guide 0,4 2,4 | pt 2,4 n (2, ?)]]",
+         "c": ""
         },
         {
          "w": "$f(2) = 4$ and $g(2) = -1$",
@@ -909,6 +945,10 @@ window.UNITS.u4={
        "sol": [
         {
          "p": "The second segment of the graph gives $f(4)$."
+        },
+        {
+         "f": "[[plot -3 6 -3 7 | seg -2,0 2,4 cc | seg 2,4 5,1 cc | slope 2,4 5,1 | guide 4,0 4,2 | pt 4,2 w (4, ?)]]",
+         "c": ""
         },
         {
          "w": "Slope of the second segment is $-1$, so $f(4) = 2$",
@@ -1008,6 +1048,10 @@ window.UNITS.u4={
        "y": "The root is smallest, $0$, when $x = h$, and there the value of $y$ is $k$."
       },
       {
+       "f": "[[plot -5 8 -4 3 | grid | fn (x+3)^0.5-2 ; -3 8 | pt -3,-2 s (−3, −2)]]",
+       "c": ""
+      },
+      {
        "k": "At $x = -3$ the value is $\\sqrt{0} - 2 = -2$."
       }
      ],
@@ -1058,6 +1102,10 @@ window.UNITS.u4={
         ]
        ],
        "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+      },
+      {
+       "f": "[[plot -10 10 -4 4 | grid | fn cbrt(x) | pt -8,-2 s (−8, −2) | pt 8,2 n (8, 2)]]",
+       "c": "The graph goes on for ever on both sides."
       },
       {
        "k": "The graph extends to the left and right without stopping."
@@ -1263,6 +1311,10 @@ window.UNITS.u4={
          "p": "The root is smallest at its start and grows from there."
         },
         {
+         "f": "[[plot -6 16 -7 4 | grid | fn (3*x+12)^0.5-5 ; -4 16 | pt -4,-5 s (−4, −5) | ha -5]]",
+         "c": "The graph starts at the dashed line and goes up."
+        },
+        {
          "w": "$f(x) \\ge -5$",
          "r": "The square root is at least $0$.",
          "m": "A1",
@@ -1288,6 +1340,10 @@ window.UNITS.u4={
        "sol": [
         {
          "p": "Set the function to zero and isolate the root before squaring."
+        },
+        {
+         "f": "[[plot -6 16 -7 4 | grid | fn (3*x+12)^0.5-5 ; -4 16 | pt -4,-5 s (−4, −5) | pt 4.333,0 nw (?, 0)]]",
+         "c": ""
         },
         {
          "w": "$\\sqrt{3x + 12} = 5$, so $3x + 12 = 25$",
@@ -1474,6 +1530,10 @@ window.UNITS.u4={
        "y": "Adding outside changes each output; taking from $x$ makes the same output happen later."
       },
       {
+       "f": "[[plot -5 8 -2 9 | grid | fd x^2/2 | fn (x-3)^2/2+2 | guide 0,0 3,0 | guide 3,0 3,2 | tag 1.5,0 s 3 | tag 3,1 e 2]]",
+       "c": "An example with $f(x) = \\dfrac12x^2$. The dashed graph moves right $3$ and up $2$."
+      },
+      {
        "k": "The point where $x - 3 = 0$, $x = 3$, now plays the old part of $x = 0$."
       }
      ],
@@ -1526,6 +1586,10 @@ window.UNITS.u4={
        "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
       },
       {
+       "f": "[[plot -1 8 -1 6 | grid | seg 0,0 2,4 cc | seg 2,4 6,0 cc | seg 0,0 1,4 cc | seg 1,4 3,0 cc | tag 4.2,2.2 e y = f(x) | tag 1,4 n y = f(2x) | guide 1,4 2,4]]",
+       "c": "An example. Each point is now half as far from the $y$-axis."
+      },
+      {
        "k": "If $(4, 7)$ is on $f$, then $(2, 7)$ is on $f(2x)$."
       }
      ],
@@ -1564,6 +1628,10 @@ window.UNITS.u4={
      "sol": [
       {
        "p": "Changes outside $f$ act only on the output."
+      },
+      {
+       "f": "[[plot -1 8 -4 5 | grid | pt 4,1 e (4, 1) | pt 4,-2 e (4, −2) | pt 4,3 e (4, ?) | guide 4,1 4,-2]]",
+       "c": "First $\\times (-2)$: from $1$ to $-2$. Then $+ 5$: up to the new point."
       },
       {
        "w": "$-2(1) + 5 = 3$",
@@ -1692,6 +1760,10 @@ window.UNITS.u4={
          "y": "Adding outside changes each output; taking from $x$ makes the same output happen later."
         },
         {
+         "f": "[[plot -13 7 -4 8 | grid | fd (x^2)^0.5 | abs -0.5,-6,3 | pt -6,3 n (−6, 3) | pt 0,0 se (0, 0)]]",
+         "c": "The dashed V of $y = |x|$ is turned over, made flatter and moved."
+        },
+        {
          "k": "The vertex moves from $(0, 0)$ to $(-6, 3)$."
         }
        ],
@@ -1740,6 +1812,10 @@ window.UNITS.u4={
           ]
          ],
          "y": "Adding outside changes each output; taking from $x$ makes the same output happen later."
+        },
+        {
+         "f": "[[plot -3 40 -1 8 | grid | fd x^0.5 ; 0 40 | fn 6-((x+1)/4)^0.5 ; -1 40 | pt -1,6 n (−1, 6)]]",
+         "c": "The dashed graph is $y = \\sqrt x$ and the solid graph is $y = g(x)$."
         },
         {
          "k": "At $x = -1$ the value is $6$, the new starting point."
@@ -1925,6 +2001,10 @@ window.UNITS.u4={
        "p": "The point at $x = 0$ gives the start, and the ratio of the two values gives the base."
       },
       {
+       "f": "[[plot -2 3 -2 18 | grid | fn 3*4^x | pt 0,3 nw (0, 3) | pt 1,12 w (1, 12) | tag 0.9,6 e × b]]",
+       "c": "Let $b$ be the multiplier for one step to the right."
+      },
+      {
        "w": "$b = \\dfrac{12}{3} = 4$",
        "r": "Divide the next value by the first.",
        "rules": [
@@ -1977,6 +2057,10 @@ window.UNITS.u4={
        "p": "Decay depends only on the number that is raised to the power."
       },
       {
+       "f": "[[plot -3 6 -1 6 | grid | fn 2*0.6^x | fd 2*1.3^x | tag 3,1 n base 0.6 | tag 2.6,5 w base > 1]]",
+       "c": "A base between $0$ and $1$ makes the graph fall."
+      },
+      {
        "w": "Base $0.6$ satisfies $0 < 0.6 < 1$",
        "r": "Inspect the base.",
        "rules": [
@@ -2008,6 +2092,10 @@ window.UNITS.u4={
        "sol": [
         {
          "p": "The point on the $y$-axis gives $a$ straight away."
+        },
+        {
+         "f": "[[plot -2 4 -5 50 | grid | fn 5*2^x | pt 0,5 nw (0, 5) | pt 3,40 w (3, 40)]]",
+         "c": "From $x = 0$ to $x = 3$ there are three equal multiplications by $b$."
         },
         {
          "w": "$5 = ab^0$, so $a = 5$",
@@ -2078,6 +2166,10 @@ window.UNITS.u4={
          "y": "Each step of $1$ in $x$ multiplies $y$ by $b$ once more, and $b^0 = 1$ leaves $a$ at the start."
         },
         {
+         "f": "[[plot -1 6 -50 600 | grid | fn 2*3^x | pt 2,18 n (2, 18) | pt 5,486 w (5, 486)]]",
+         "c": "From $x = 2$ to $x = 5$ there are three equal multiplications by $b$."
+        },
+        {
          "w": "$b^3 = \\dfrac{486}{18} = 27$, so $b = 3$",
          "r": "Divide the second by the first.",
          "m": "A1",
@@ -2118,6 +2210,10 @@ window.UNITS.u4={
        "sol": [
         {
          "p": "The asymptote is the level the powers never let go of."
+        },
+        {
+         "f": "[[plot -4 3 -6 40 | grid | fn 4*3^x-3 | ha -3 | pt 0,1 nw (0, 1) | pt 2,33 w (2, 33)]]",
+         "c": "The curve gets close to the dashed line $y = -3$."
         },
         {
          "w": "$c = -3$",
@@ -2250,6 +2346,10 @@ window.UNITS.u4={
        "p": "Find what happens to the power when $x$ is very negative."
       },
       {
+       "f": "[[plot -5 3 -6 10 | grid | fn 2*3^x-4 | ha -4 | pt 0,-2 e (0, −2)]]",
+       "c": "To the left the curve gets closer and closer to the dashed line."
+      },
+      {
        "w": "$2 \\cdot 3^x \\to 0$ as $x$ decreases, so $y \\to -4$",
        "r": "Watch the power term.",
        "rules": [
@@ -2314,6 +2414,10 @@ window.UNITS.u4={
        "y": "The power $b^x$ gets as close to $0$ as you like but never reaches it, so $y$ gets close to $k$."
       },
       {
+       "f": "[[plot -5 4 -5 7 | grid | fn 5-2^x | ha 5 | pt 0,4 sw (0, 4)]]",
+       "c": "The whole graph is below the dashed line $y = 5$."
+      },
+      {
        "k": "At $x = -10$ the value is just below $5$, and at $x = 10$ it is far below."
       }
      ],
@@ -2364,6 +2468,10 @@ window.UNITS.u4={
         ]
        ],
        "y": "$\\dfrac{a^3}{a^3}$ is $1$, and the quotient rule writes it as $a^{3-3} = a^0$."
+      },
+      {
+       "f": "[[plot -4 3 -2 14 | grid | fn 3*2^x+1 | ha 1 | pt 0,4 e (0, 4)]]",
+       "c": ""
       },
       {
        "k": "The next point $x = 1$ gives $7$, and the change from $4$ is $3$."
@@ -2679,6 +2787,10 @@ window.UNITS.u4={
        "p": "After one year, ask how much of the whole is left."
       },
       {
+       "f": "[[geo auto 330 80 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 11.28,0 11.28,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | seg 11.28,-0.25 11.28,1.35 | name 10.94,1.85 ? | seg 12,-0.25 12,1.35 | name 12.34,1.85 100%]]",
+       "c": "The unshaded $6\\%$ is lost. The rest stays."
+      },
+      {
        "w": "$1 - 0.06 = 0.94$",
        "r": "Subtract the rate from one.",
        "rules": [
@@ -2729,6 +2841,10 @@ window.UNITS.u4={
      "sol": [
       {
        "p": "Count how many half-lives fit into $t$ days."
+      },
+      {
+       "f": "[[plot 0 34 0 90 | fn 80*0.5^(x/8) | dots 0,80 8,40 16,20 24,10 | guide 8,0 8,40 | guide 16,0 16,20 | guide 24,0 24,10 | tag 8,40 ne 40 | tag 16,20 ne 20 | tag 24,10 ne 10 | xl t (days) | yl amount (g) | step 8 20]]",
+       "c": "Every $8$ days the amount is halved."
       },
       {
        "w": "Number of halvings $= \\dfrac{t}{8}$",
@@ -2783,6 +2899,10 @@ window.UNITS.u4={
        "p": "An equation with the unknown in the exponent is easy to solve from a graph."
       },
       {
+       "f": "[[plot 0 16 0 1400 | fn 500*1.07^x | ha 1000 | guide 10.245,0 10.245,1000 | pt 10.245,1000 nw (?, 1000) | xl t | yl value]]",
+       "c": "The time is where the curve reaches the dashed line."
+      },
+      {
        "w": "Graph both sides and use G-Solv, ISCT",
        "r": "Read the $x$-value where they cross.",
        "rules": [
@@ -2827,6 +2947,10 @@ window.UNITS.u4={
           ]
          ],
          "y": "Keeping $100\\%$ and adding the rate multiplies the amount by $1 + r$ in every period."
+        },
+        {
+         "f": "[[plot 0 8 0 12000 | fn 8000*1.03^x | guide 5,0 5,9274 | guide 0,9274 5,9274 | pt 5,9274 nw (5, ?) | xl years t | yl balance B (baht)]]",
+         "c": ""
         },
         {
          "w": "$B = 8000(1.03)^5 = 9274.19$",
@@ -3606,6 +3730,10 @@ window.UNITS.u4={
        "p": "Treat each segment separately: its slope, its intercept and its ends."
       },
       {
+       "f": "[[plot -4 5 -2 6 | seg -3,3 0,0 co | seg 0,1 4,3 cc | slope 0,1 4,3 | slope -3,3 0,0 | pt -3,3 nw (−3, 3) | pt 4,3 ne (4, 3)]]",
+       "c": ""
+      },
+      {
        "w": "Left: slope $-1$ through $(0, 0)$; right: slope $\\dfrac12$ from $(0, 1)$",
        "r": "Find each line.",
        "rules": [
@@ -3656,6 +3784,10 @@ window.UNITS.u4={
      "sol": [
       {
        "p": "Evaluate both rules at the boundary, then see which one owns it."
+      },
+      {
+       "f": "[[plot -4 4 -1 10 | grid | fn x+4 ; -4 1 | open 1,5 | fn x^2 ; 1 3.1 | pt 1,1 se (1, 1) | tag 1,5 nw (1, 5)]]",
+       "c": "The open circle shows where the first piece stops. The filled point belongs to the second piece."
       },
       {
        "w": "$1 + 4 = 5$ and $1^2 = 1$",
@@ -3804,6 +3936,10 @@ window.UNITS.u4={
        "sol": [
         {
          "p": "Find the rule of each straight piece, then give every rule its part of the domain."
+        },
+        {
+         "f": "[[plot -4 6 -4 5 | seg -3,0 0,3 cc | fn 3-x^2 ; 0 2 | seg 2,-1 5,-1 cc | slope -3,0 0,3 | guide 2,-4 2,5 | pt -3,0 nw (−3, 0) | pt 0,3 ne (0, 3) | pt 2,-1 sw (2, −1)]]",
+         "c": "The $y$-axis and the dashed line $x = 2$ separate the three pieces."
         },
         {
          "w": "First piece: slope $\\dfrac{3 - 0}{0 - (-3)} = 1$, so $x + 3$ for $-3 \\le x < 0$",
@@ -3962,6 +4098,10 @@ window.UNITS.u4={
        "y": "Each rule only describes the function on its own part, so the input decides which rule applies."
       },
       {
+       "f": "[[plot -2 6 -4 7 | grid | fn 2*x ; -2 3 | open 3,6 | fn x-1 ; 3 6 | pt 3,2 se (3, 2)]]",
+       "c": "At $x = 3$ only the second piece has a filled point."
+      },
+      {
        "k": "Just below $3$ the other rule gives about $6$, a jump down to $2$."
       }
      ],
@@ -4000,6 +4140,10 @@ window.UNITS.u4={
      "sol": [
       {
        "p": "Solve each rule, then keep a solution only if it lies in that rule's domain."
+      },
+      {
+       "f": "[[plot -4 7 -2 7 | grid | fn x^2 ; -2.6 0 | fn x-1 ; 0 7 | dots 0,-1 | ha 4 | pt -2,4 ne (−2, 4) | pt 5,4 se (5, 4) | open 0,0]]",
+       "c": "The dashed line $y = 4$ meets each piece once."
       },
       {
        "w": "$x^2 = 4$ with $x < 0$ gives $x = -2$; $x - 1 = 4$ with $x \\ge 0$ gives $x = 5$",
@@ -4066,6 +4210,10 @@ window.UNITS.u4={
        "y": "Splitting into cases drops a condition, so a case can produce a number that does not fit the first equation."
       },
       {
+       "f": "[[plot -3 6 -1 9 | grid | fn 5-x ; -3 2 | fn 2*x-1 ; 2 5 | ha 1 | pt 2,3 s (2, 3)]]",
+       "c": "The whole graph is above the dashed line $y = 1$."
+      },
+      {
        "k": "The lowest value of $g$ is above $1$: the first piece stays above $3$ and the second starts at $3$."
       }
      ],
@@ -4085,6 +4233,10 @@ window.UNITS.u4={
        "sol": [
         {
          "p": "Place each input in its interval before substituting."
+        },
+        {
+         "f": "[[plot -5 8 -2 14 | grid | fn x+5 ; -5 -1 | open -1,4 | fn x^2 ; -1 3 | dots -1,1 3,9 | fn 2*x ; 3 7 | open 3,6 | pt -3,2 nw (−3, ?) | pt 0,0 se (0, ?) | pt 6,12 e (6, ?)]]",
+         "c": "Each input is on a different piece."
         },
         {
          "w": "$f(-3) = -3 + 5 = 2$",
@@ -4181,6 +4333,10 @@ window.UNITS.u4={
          "y": "Opposite numbers have the same square, so squaring can let in answers that the first equation rejects. Check them."
         },
         {
+         "f": "[[plot -4 9 -2 8 | grid | fn x^2-1 ; -3 0 | open 0,-1 | seg 0,1 3,7 cc | fn (x+6)^0.5 ; 3 9 | open 3,3 | ha 3 | pt -2,3 ne (−2, 3) | pt 1,3 se (1, 3)]]",
+         "c": "The dashed line $y = 3$ meets the graph at $x = -2$ and $x = 1$. At $x = 3$ the last piece has only an open circle."
+        },
+        {
          "w": "$x = 3$ is not in $x > 3$, so reject it",
          "r": "Test against the domain.",
          "m": "R1",
@@ -4221,6 +4377,10 @@ window.UNITS.u4={
        "sol": [
         {
          "p": "Solve both rules for zero and reject any root that is outside its interval."
+        },
+        {
+         "f": "[[plot -4 7 -4 9 | grid | fn 5-x ; -4 2 | open 2,3 | fn x^2-5*x+4 ; 2 6 | pt 2,-2 sw (2, −2) | pt 4,0 nw (4, 0)]]",
+         "c": "The graph reaches the $x$-axis only once."
         },
         {
          "w": "$5 - x = 0$ gives $x = 5$, which is not less than $2$",
@@ -4279,6 +4439,10 @@ window.UNITS.u4={
        "sol": [
         {
          "p": "Again take the two rules in turn."
+        },
+        {
+         "f": "[[plot -4 7 -4 9 | grid | fn 5-x ; -4 2 | open 2,3 | fn x^2-5*x+4 ; 2 6 | pt 2,-2 sw (2, −2) | ha 4 | pt 1,4 w (?, 4) | pt 5,4 e (?, 4)]]",
+         "c": "The dashed line $y = 4$ meets each piece once."
         },
         {
          "w": "$5 - x = 4$ gives $x = 1$, which fits $x < 2$",
@@ -4403,6 +4567,10 @@ window.UNITS.u4={
        "p": "The circle means the right-hand function goes first."
       },
       {
+       "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 2 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 f | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]]",
+       "c": "The inside function acts first."
+      },
+      {
        "w": "$g(2) = 4$, then $f(4) = 7$",
        "r": "Work from the inside out.",
        "rules": [
@@ -4453,6 +4621,10 @@ window.UNITS.u4={
      "sol": [
       {
        "p": "Identify which rule is inside the other."
+      },
+      {
+       "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 f | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 2x | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 g | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]]",
+       "c": "The inside function acts first."
       },
       {
        "w": "$g(f(x)) = g(2x) = 2x - 5$",
@@ -4507,6 +4679,10 @@ window.UNITS.u4={
        "p": "Read the table twice, inside first."
       },
       {
+       "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 2 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 f | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]]",
+       "c": "The output of $g$ is the input of $f$."
+      },
+      {
        "w": "$g(2) = 3$, then $f(3) = 2$",
        "r": "Follow the output into $f$.",
        "rules": [
@@ -4540,6 +4716,10 @@ window.UNITS.u4={
          "p": "The inner function acts first."
         },
         {
+         "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 2 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 f | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]]",
+         "c": "First $g$, then $f$."
+        },
+        {
          "w": "$g(2) = 7$",
          "r": "Evaluate the inside.",
          "m": "M1",
@@ -4570,6 +4750,10 @@ window.UNITS.u4={
        "sol": [
         {
          "p": "Swap the order: now $f$ acts first."
+        },
+        {
+         "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 2 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 f | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 g | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]]",
+         "c": "First $f$, then $g$."
         },
         {
          "w": "$f(2) = 3$",
@@ -4612,6 +4796,10 @@ window.UNITS.u4={
        "sol": [
         {
          "p": "Replace every $x$ in $f$ by the whole of $g(x)$."
+        },
+        {
+         "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 6.3,0 6.3,1.2 3.5,1.2 | name 4.9,0.6 x + 3 | arr 6.4,0.6 8.1,0.6 | name 7.25,1.25 f | part 8.2,0 16.46,0 16.46,1.2 8.2,1.2 | name 12.33,0.6 (x + 3)² − (x + 3)]]",
+         "c": "First $g$, then $f$."
         },
         {
          "w": "$(x + 3)^2 - (x + 3)$",
@@ -4694,6 +4882,10 @@ window.UNITS.u4={
        "sol": [
         {
          "p": "The output of $g$ becomes a radicand, so it may not be negative."
+        },
+        {
+         "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 7.14,0 7.14,1.2 3.5,1.2 | name 5.32,0.6 10 − 2x | arr 7.24,0.6 8.94,0.6 | name 8.09,1.25 f | part 9.04,0 13.94,0 13.94,1.2 9.04,1.2 | name 11.49,0.6 √(10 − 2x)]]",
+         "c": "The number in the middle goes under the root, so it cannot be negative."
         },
         {
          "w": "$10 - 2x \\ge 0$",
@@ -4813,6 +5005,10 @@ window.UNITS.u4={
        "p": "An inverse reverses the arrow from input to output."
       },
       {
+       "f": "[[geo auto 280 110 | poly 0,0 1.6,0 1.6,1.2 0,1.2 | poly 6,0 7.6,0 7.6,1.2 6,1.2 | name 0.8,0.6 3 | name 6.8,0.6 7 | arr 1.8,0.9 5.8,0.9 | arr 5.8,0.3 1.8,0.3 | name 3.8,1.5 f | name 3.8,-0.4 f⁻¹]]",
+       "c": "The inverse goes back."
+      },
+      {
        "w": "$f(3) = 7$ means $f^{-1}(7) = 3$",
        "r": "Swap the pair.",
        "rules": [
@@ -4863,6 +5059,10 @@ window.UNITS.u4={
      "sol": [
       {
        "p": "Swapping inputs and outputs swaps the two sets."
+      },
+      {
+       "f": "[[geo auto 300 120 | poly 0,0 3,0 3,1.4 0,1.4 | poly 7,0 10,0 10,1.4 7,1.4 | name 1.5,0.7 0 to 4 | name 8.5,0.7 1 to 9 | arr 3.2,1 6.8,1 | arr 6.8,0.4 3.2,0.4 | name 5,1.6 f | name 5,-0.3 f⁻¹]]",
+       "c": "What comes out of $f$ goes into $f^{-1}$."
       },
       {
        "w": "Domain of $f^{-1}$ $=$ range of $f$ $= 1 \\le x \\le 9$",
@@ -5071,6 +5271,10 @@ window.UNITS.u4={
          "p": "Find the input of $f$ whose output is $3$."
         },
         {
+         "f": "[[plot -4 6 -5 11 | seg -2,-3 4,9 cc | step 2 2 | guide 0,3 1,3 | guide 1,0 1,3 | pt 1,3 nw (?, 3) | pt -2,-3 se (−2, −3) | pt 4,9 nw (4, 9)]]",
+         "c": "$f^{-1}(3)$ is the input with the output $3$."
+        },
+        {
          "w": "The line has slope $2$ and passes through $(0, 1)$",
          "r": "Find the rule of the segment.",
          "m": "M1",
@@ -5270,6 +5474,10 @@ window.UNITS.u4={
        "y": "The swap says that input and output have changed places, and solving for $y$ gives the rule for the new output."
       },
       {
+       "f": "[[plot -7 8 -7 8 | grid | fn 3*x-6 | fn x/3+2 | fd x | pt 0,-6 e (0, −6) | pt -6,0 n (−6, 0)]]",
+       "c": "The inverse is the reflection in the dashed line $y = x$."
+      },
+      {
        "k": "$f(4) = 6$ and the inverse sends $6$ back to $4$."
       }
      ],
@@ -5322,6 +5530,10 @@ window.UNITS.u4={
        "y": "The swap says that input and output have changed places, and solving for $y$ gives the rule for the new output."
       },
       {
+       "f": "[[plot -1 9 -1 9 | grid | fn x^2+2 ; 0 2.64 | fn (x-2)^0.5 ; 2 9 | fd x | pt 0,2 e (0, 2) | pt 2,0 ne (2, 0)]]",
+       "c": "The inverse is the reflection in the dashed line $y = x$."
+      },
+      {
        "k": "The function sends $3$ to $11$, and the inverse brings $11$ back to $3$."
       }
      ],
@@ -5360,6 +5572,10 @@ window.UNITS.u4={
      "sol": [
       {
        "p": "Check whether two inputs share one output."
+      },
+      {
+       "f": "[[plot -3 5 -1 7 | grid | fn (x-1)^2 | ha 1 | pt 0,1 w (0, 1) | pt 2,1 e (2, 1)]]",
+       "c": "Two inputs give the output $1$, so there is no single way back."
       },
       {
        "w": "$f(0) = f(2) = 1$",
@@ -5426,6 +5642,10 @@ window.UNITS.u4={
        "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
       },
       {
+       "f": "[[plot -8 3 -3 8 | grid | fn (x+3)^2-1 ; -3 0 | fd (x+3)^2-1 ; -6 -3 | pt -3,-1 s (−3, −1)]]",
+       "c": "Keep only one side of the vertex. Now each output comes from one input."
+      },
+      {
        "w": "$x \\ge -3$ keeps one side",
        "r": "Take the values from the vertex onward.",
        "rules": [
@@ -5475,6 +5695,10 @@ window.UNITS.u4={
          "w": "$f^{-1}(x) = 4x + 5$",
          "r": "Multiply by $4$ and add $5$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -8 10 -8 10 | grid | fn (x-5)/4 | fn 4*x+5 | fd x | pt 5,0 s (5, 0) | pt 0,5 w (0, 5)]]",
+         "c": "The inverse is the reflection in the dashed line $y = x$."
         },
         {
          "k": "$f(13) = 2$ and $4(2) + 5 = 13$."
@@ -5570,6 +5794,10 @@ window.UNITS.u4={
           ]
          ],
          "y": "The inverse runs backwards, so the old outputs are the new inputs."
+        },
+        {
+         "f": "[[plot -6 8 -6 8 | grid | fn (x+4)^0.5+1 ; -4 8 | fn (x-1)^2-4 ; 1 4.46 | fd x | pt -4,1 n (−4, 1) | pt 1,-4 s (1, −4)]]",
+         "c": "The inverse is the reflection in the dashed line $y = x$. It starts at $x = 1$."
         },
         {
          "k": "Sending $5$ through $f$ gives $4$, and the inverse brings $4$ back to $5$."
@@ -5758,6 +5986,10 @@ window.UNITS.u4={
        "p": "Separate the sign of $r$ from its size."
       },
       {
+       "f": "[[plot 0 9 0 10 | noxt | noyt | dots 1,8.6 2,8.1 2.6,6.9 3.4,7 4.2,5.4 5,5.3 5.8,3.8 6.6,3.6 7.4,2.1 | fd 9.8-1.02*x]]",
+       "c": "An example. The points fall and stay close to a line."
+      },
+      {
        "w": "Negative and close to $1$ in size",
        "r": "Read both features.",
        "rules": [
@@ -5808,6 +6040,10 @@ window.UNITS.u4={
      "sol": [
       {
        "p": "Compare the input with the range of the data."
+      },
+      {
+       "f": "[[plot 0 45 0 340 | dots 5,108 6,115 7,121 8,127 9,133 10,139 11,144 12,151 | fn 6*x+78 ; 5 12 | fd 6*x+78 ; 12 43 | guide 40,0 40,318 | pt 40,318 nw (40, 318) | xl age | yl height (cm)]]",
+       "c": "An example with heights. Far from the data the line gives $318$ cm, which is not possible."
       },
       {
        "w": "$40$ is far beyond $12$: extrapolation",
@@ -6236,6 +6472,10 @@ window.UNITS.u4={
        "p": "Match the shape of the data with the shape of a model."
       },
       {
+       "f": "[[plot 0 9 0 10 | noxt | noyt | dots 1,2.6 2,5.1 3,7.2 4,8.1 5,8.4 6,7.4 7,5.6 8,2.7 | fd 8.4-0.48*(x-4.6)^2]]",
+       "c": "An example. The curve has one turning point."
+      },
+      {
        "w": "One turning point suggests a quadratic model",
        "r": "Compare the shapes.",
        "rules": [
@@ -6384,6 +6624,10 @@ window.UNITS.u4={
           ]
          ],
          "y": "A parabola turns only once, and it turns at its vertex."
+        },
+        {
+         "f": "[[plot 0 3 0 10 | fn -4.93*x^2+12.2*x+1.22 ; 0 2.57 | xl t (s) | yl h (m)]]",
+         "c": "The model is a parabola that opens downward."
         },
         {
          "w": "$h = -4.93t^2 + 12.2t + 1.22$",
@@ -6570,6 +6814,10 @@ window.UNITS.u4={
          "p": "Find where the model meets the value $10$."
         },
         {
+         "f": "[[plot 0 20 0 100 | fn 89.6*0.86^x | ha 10 | guide 14.54,0 14.54,10 | pt 14.54,10 ne (?, 10) | xl t (min) | yl y (°C)]]",
+         "c": "The time is where the curve reaches the dashed line."
+        },
+        {
          "w": "Graph the model and $y = 10$, then G-Solv, ISCT",
          "r": "Find the crossing.",
          "m": "M1",
@@ -6680,6 +6928,10 @@ window.UNITS.u4={
    "sol": [
     {
      "p": "A fraction fails only when its bottom is zero."
+    },
+    {
+     "f": "[[plot -4 14 -14 14 | grid | fn 12/(x-5) ; -4 4.15 | fn 12/(x-5) ; 5.85 14 | vd 5]]",
+     "c": "The graph has no point at $x = 5$."
     },
     {
      "w": "$x - 5 = 0$ gives $x = 5$",
@@ -6850,6 +7102,10 @@ window.UNITS.u4={
      "p": "A number added to the input moves the graph sideways."
     },
     {
+     "f": "[[plot -8 4 -1 9 | grid | fd x^2 | fn (x+4)^2 | guide 0,0 -4,0 | pt 0,0 se (0, 0) | pt -4,0 s (h, 0)]]",
+     "c": "Let $h$ be the $x$-coordinate of the new vertex. The dashed graph moves to the left."
+    },
+    {
      "w": "$x + 4 = x - (-4)$, so $h = -4$",
      "r": "Match the general form.",
      "rules": [
@@ -6904,6 +7160,10 @@ window.UNITS.u4={
    "sol": [
     {
      "p": "Ask what the output settles toward."
+    },
+    {
+     "f": "[[plot -5 2 -2 20 | grid | fn 5*2^x+6 | ha 6 | pt 0,11 w (0, 11)]]",
+     "c": "To the left the curve gets closer and closer to the dashed line."
     },
     {
      "w": "$5 \\cdot 2^x \\to 0$ as $x$ decreases",
@@ -6974,6 +7234,10 @@ window.UNITS.u4={
      "y": "Each rule only describes the function on its own part, so the input decides which rule applies."
     },
     {
+     "f": "[[plot -2 4 -5 9 | grid | fn 3*x ; -1.6 1 | open 1,3 | fn x+4 ; 1 4 | pt 1,5 nw (1, 5)]]",
+     "c": "At $x = 1$ only the second piece has a filled point."
+    },
+    {
      "k": "The first rule would need a number smaller than $1$."
     }
    ],
@@ -7016,6 +7280,10 @@ window.UNITS.u4={
    "sol": [
     {
      "p": "The function written nearest to $x$ acts first."
+    },
+    {
+     "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 f | poly 3.5,0 6.3,0 6.3,1.2 3.5,1.2 | name 4.9,0.6 x − 6 | arr 6.4,0.6 8.1,0.6 | name 7.25,1.25 g | part 8.2,0 12.26,0 12.26,1.2 8.2,1.2 | name 10.23,0.6 (x − 6)²]]",
+     "c": "The inside function acts first."
     },
     {
      "w": "$g(f(x)) = (x - 6)^2$",
@@ -7074,6 +7342,10 @@ window.UNITS.u4={
      "p": "An inverse reads the function backwards."
     },
     {
+     "f": "[[geo auto 280 110 | poly 0,0 1.6,0 1.6,1.2 0,1.2 | poly 6,0 7.6,0 7.6,1.2 6,1.2 | name 0.8,0.6 3 | name 6.8,0.6 8 | arr 1.8,0.9 5.8,0.9 | arr 5.8,0.3 1.8,0.3 | name 3.8,1.5 f | name 3.8,-0.4 f⁻¹]]",
+     "c": "The inverse goes back."
+    },
+    {
      "w": "$f(3) = 8$, so $f^{-1}(8) = 3$",
      "r": "Swap input and output.",
      "rules": [
@@ -7128,6 +7400,10 @@ window.UNITS.u4={
    "sol": [
     {
      "p": "The sign gives the direction and the size gives the strength."
+    },
+    {
+     "f": "[[plot 0 9 0 10 | noxt | noyt | dots 1,8.8 2,7.9 2.6,7.2 3.4,6.7 4.2,5.6 5,5 5.8,3.9 6.6,3.3 7.4,2.3 | fd 9.8-1*x]]",
+     "c": "An example. The points fall and stay close to a line."
     },
     {
      "w": "Near $-1$: strong and decreasing",
@@ -7242,6 +7518,10 @@ window.UNITS.u4={
      "p": "Positive means the graph is above the $x$-axis."
     },
     {
+     "f": "[[plot -4 6 -6 6 | grid | fn -(x-1)^2+4 | seg -1,0 3,0 oo | pt 1,4 n (1, 4) | tag -1,0 nw −1 | tag 3,0 ne 3 | tag 1,1.6 n +]]",
+     "c": "The part above the axis is between the open circles."
+    },
+    {
      "w": "Above the axis for $-1 < x < 3$",
      "r": "Read between the intercepts.",
      "rules": [
@@ -7308,6 +7588,10 @@ window.UNITS.u4={
       ]
      ],
      "y": "The inverse runs backwards, so the old outputs are the new inputs."
+    },
+    {
+     "f": "[[plot -1 11 -1 11 | grid | fn (x-5)^2 ; 1.7 5 | fn 5-x^0.5 ; 0 11 | fd x | pt 5,0 s (5, 0) | pt 0,5 w (0, 5)]]",
+     "c": "The inverse is the reflection in the dashed line. It goes down from $5$, so the root has a minus sign."
     },
     {
      "k": "Follow one point through: $g$ sends $3$ to $4$, and the inverse sends $4$ back to $3$."
@@ -7391,6 +7675,10 @@ window.UNITS.u4={
        "p": "Read across the graph for the inputs and up it for the outputs."
       },
       {
+       "f": "[[plot -2 9 -6 14 | fn x^2-6*x+5 ; 0 7 | step 1 2 | seg 0,0 7,0 cc | guide 7,0 7,12 | guide 3,-4 0,-4 | guide 7,12 0,12 | pt 0,5 ne (0, 5) | pt 3,-4 s (3, −4) | pt 7,12 nw (7, 12)]]",
+       "c": "The shadow on the $x$-axis is the domain. The heights go from $-4$ to $12$."
+      },
+      {
        "w": "Domain $0 \\le x \\le 7$",
        "r": "Use the two ends of the curve.",
        "m": "A1",
@@ -7461,6 +7749,10 @@ window.UNITS.u4={
      "sol": [
       {
        "p": "Draw an imaginary horizontal line at height five."
+      },
+      {
+       "f": "[[plot -2 9 -6 14 | fn x^2-6*x+5 ; 0 7 | step 1 2 | ha 5 | pt 0,5 ne (?, 5) | pt 6,5 se (?, 5)]]",
+       "c": "The dashed line is $y = 5$."
       },
       {
        "w": "$x = 0$ or $x = 6$",
@@ -7587,6 +7879,10 @@ window.UNITS.u4={
        "w": "$x = 4$ or $x = -2$",
        "r": "Solve each factor.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -6 7 -5 32 | grid | fn x^2+3*x | fd 5*x+8 | pt 4,28 w (4, 28) | pt -2,-2 se (−2, −2)]]",
+       "c": "The graphs of $f$ and $g$ meet twice."
       },
       {
        "k": "At $x = 4$ both functions equal $28$."
@@ -8502,6 +8798,10 @@ window.UNITS.u4={
        "p": "Work from the inside out with the number."
       },
       {
+       "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 2 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 f | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 g | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]]",
+       "c": "First $f$, then $g$."
+      },
+      {
        "w": "$f(2) = 4$",
        "r": "Evaluate the inner function.",
        "m": "M1",
@@ -8730,6 +9030,10 @@ window.UNITS.u4={
        "w": "$f^{-1}(x) = (x - 4)^2 + 3$",
        "r": "Add $3$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -1 11 -1 11 | grid | fn (x-3)^0.5+4 ; 3 11 | fn (x-4)^2+3 ; 4 6.83 | fd x | pt 3,4 w (3, 4) | pt 4,3 s (4, 3)]]",
+       "c": "The inverse is the reflection in the dashed line $y = x$."
       },
       {
        "k": "The input $7$ goes to $6$ and the inverse sends $6$ home to $7$."
@@ -9144,6 +9448,10 @@ window.UNITS.u4={
        "p": "The unknown is in the exponent, so use the calculator graph."
       },
       {
+       "f": "[[plot 0 10 10000 24000 | fn 15000*1.01^(4*x) | ha 20000 | guide 7.23,10000 7.23,20000 | pt 7.23,20000 nw (?, 20000) | xl years | yl value (baht)]]",
+       "c": "The time is where the curve reaches the dashed line."
+      },
+      {
        "w": "Graph $y = 15000(1.01)^{4x}$ and $y = 20000$",
        "r": "Enter both sides.",
        "m": "M1",
@@ -9342,6 +9650,10 @@ window.UNITS.u4={
        "w": "$f^{-1}(x) = \\dfrac{x - 3}{2}$",
        "r": "Make $y$ the subject.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -7 8 -7 8 | grid | fn 2*x+3 | fn (x-3)/2 | fd x | pt 0,3 w (0, 3) | pt 3,0 s (3, 0)]]",
+       "c": "The inverse is the reflection in the dashed line $y = x$."
       },
       {
        "k": "Doubling and adding three takes $5$ to $13$, and the new rule takes $13$ back."
@@ -9640,6 +9952,10 @@ window.UNITS.u4={
      "y": "No real number has a negative square or fourth power, so there is no real even root of a negative number."
     },
     {
+     "f": "[[plot 0 17 -1 5 | grid | fn (x-7)^0.5 ; 7 17 | pt 7,0 nw (7, 0)]]",
+     "c": "The graph starts at $x = 7$ and goes to the right."
+    },
+    {
      "k": "Only the chosen value satisfies the inequality."
     }
    ],
@@ -9752,6 +10068,10 @@ window.UNITS.u4={
      "y": "The root is $0$ when $x = h$. Every number has a cube root, so the curve runs on in both directions from that point."
     },
     {
+     "f": "[[plot -10 12 -4 4 | grid | fn cbrt(x-2) | pt 2,0 se (2, 0) | pt -6,-2 s (−6, −2)]]",
+     "c": "The graph goes on for ever on both sides."
+    },
+    {
      "k": "At $x = -6$ the value is the cube root of $-8$."
     }
    ],
@@ -9806,6 +10126,10 @@ window.UNITS.u4={
       ]
      ],
      "y": "Adding outside changes each output; taking from $x$ makes the same output happen later."
+    },
+    {
+     "f": "[[plot -1 15 -1 5 | grid | fd x^0.5 ; 0 15 | fn (x-6)^0.5 ; 6 15 | pt 0,0 se (0, 0) | pt 6,0 se (6, 0)]]",
+     "c": "The dashed graph moves $6$ to the right."
     },
     {
      "k": "The new starting point is $(6, 0)$."
@@ -9864,6 +10188,10 @@ window.UNITS.u4={
      "y": "The power $b^x$ gets as close to $0$ as you like but never reaches it, so $y$ gets close to $k$."
     },
     {
+     "f": "[[plot -5 3 -4 8 | grid | fn 3^x-2 | ha -2 | pt 0,-1 e (0, −1)]]",
+     "c": ""
+    },
+    {
      "k": "At $x = -6$ the value is just above $-2$."
     }
    ],
@@ -9920,6 +10248,10 @@ window.UNITS.u4={
      "y": "Each rule only describes the function on its own part, so the input decides which rule applies."
     },
     {
+     "f": "[[plot -1 7 -3 13 | grid | fn x-1 ; -1 4 | open 4,3 | fn 2*x ; 4 6.4 | ha 8 | pt 4,8 nw (4, 8)]]",
+     "c": "The dashed line $y = 8$ meets only the second piece."
+    },
+    {
      "k": "Substituting $4$ into the second rule gives $8$."
     }
    ],
@@ -9962,6 +10294,10 @@ window.UNITS.u4={
    "sol": [
     {
      "p": "Ask which operation is done to $x$ first."
+    },
+    {
+     "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 x | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 f | poly 3.5,0 6.3,0 6.3,1.2 3.5,1.2 | name 4.9,0.6 x + 2 | arr 6.4,0.6 8.1,0.6 | name 7.25,1.25 g | part 8.2,0 12.26,0 12.26,1.2 8.2,1.2 | name 10.23,0.6 (x + 2)³]]",
+     "c": "The inside function acts first."
     },
     {
      "w": "Add $2$, then cube, so $f$ adds and $g$ cubes",
@@ -10020,6 +10356,10 @@ window.UNITS.u4={
      "p": "An inverse exchanges inputs and outputs."
     },
     {
+     "f": "[[plot -7 6 -7 6 | grid | fd x | guide 2,-5 -5,2 | pt 2,-5 e (2, −5) | pt -5,2 n (−5, 2)]]",
+     "c": "Swapping the coordinates reflects the point in the line $y = x$."
+    },
+    {
      "w": "$(2, -5)$ becomes $(-5, 2)$",
      "r": "Swap the two numbers.",
      "rules": [
@@ -10074,6 +10414,10 @@ window.UNITS.u4={
    "sol": [
     {
      "p": "Compare each value with the range of the data."
+    },
+    {
+     "f": "[[geo auto 330 90 | arr 0,0 13,0 | seg 0,-0.15 0,0.15 | name 0,-0.75 0 | seg 2,-0.15 2,0.15 | name 2,-0.75 10 | seg 4,-0.15 4,0.15 | name 4,-0.75 20 | seg 6,-0.15 6,0.15 | name 6,-0.75 30 | seg 8,-0.15 8,0.15 | name 8,-0.75 40 | seg 10,-0.15 10,0.15 | name 10,-0.75 50 | seg 12,-0.15 12,0.15 | name 12,-0.75 60 | part 1,0.25 4,0.25 4,1.05 1,1.05 | name 2.5,0.65 data | dot 12,0 | name 12,0.7 60]]",
+     "c": "The farther from the data, the less reliable the prediction."
     },
     {
      "w": "$60 > 20$, so it is an extrapolation",
@@ -10132,6 +10476,10 @@ window.UNITS.u4={
      "p": "A random scatter of residuals is good; a pattern is not."
     },
     {
+     "f": "[[plot 0 9 0 10 | noxt | noyt | dots 1,4.4 2,2.7 3,1.8 4,1.5 5,1.8 6,2.9 7,4.7 8,7.2 | fd 0.42*x+1.5]]",
+     "c": "An example. The points are above the line, then below it, then above it again."
+    },
+    {
      "w": "A curved pattern suggests a curved model",
      "r": "Read the pattern.",
      "rules": [
@@ -10186,6 +10534,10 @@ window.UNITS.u4={
    "sol": [
     {
      "p": "Increasing means going up as $x$ moves to the right."
+    },
+    {
+     "f": "[[plot -4 8 -5 5 | grid | abs 1,2,-3 | vd 2 | pt 2,-3 s (2, −3)]]",
+     "c": "To the right of the dashed line the graph goes up."
     },
     {
      "w": "The graph turns at $x = 2$ and then rises",
@@ -10642,6 +10994,10 @@ window.UNITS.u4={
        "p": "The curve starts at its highest point."
       },
       {
+       "f": "[[plot -5 8 -4 7 | fn 5-2*(x+3)^0.5 ; -3 8 | step 1 2 | ha 5 | pt -3,5 n (−3, 5)]]",
+       "c": "The graph starts at the dashed line and goes down."
+      },
+      {
        "w": "$y \\le 5$",
        "r": "The root term is subtracted.",
        "m": "A1",
@@ -10667,6 +11023,10 @@ window.UNITS.u4={
      "sol": [
       {
        "p": "Set the height to zero and isolate the root."
+      },
+      {
+       "f": "[[plot -5 8 -4 7 | fn 5-2*(x+3)^0.5 ; -3 8 | step 1 2 | pt -3,5 nw (−3, 5) | pt 3.25,0 ne (?, 0)]]",
+       "c": ""
       },
       {
        "w": "$\\sqrt{x + 3} = \\dfrac52$",
@@ -10851,6 +11211,10 @@ window.UNITS.u4={
      "sol": [
       {
        "p": "The asymptote gives the added constant."
+      },
+      {
+       "f": "[[plot -3 4 -10 60 | grid | fn 2*3^x-4 | ha -4 | pt 1,2 e (1, 2) | pt 3,50 w (3, 50)]]",
+       "c": "The curve gets close to the dashed line $y = -4$."
       },
       {
        "w": "$c = -4$",
@@ -11196,6 +11560,10 @@ window.UNITS.u4={
        "p": "Find each line from two of its points and note which end is filled."
       },
       {
+       "f": "[[plot -6 9 -3 5 | seg -4,-1 0,3 co | seg 0,1 4,-1 cc | seg 4,2 7,2 oc | slope -4,-1 0,3 | slope 0,1 4,-1 | pt -4,-1 sw (−4, −1) | tag 0,3 nw (0, 3) | pt 0,1 sw (0, 1) | pt 4,-1 se (4, −1) | tag 4,2 nw (4, 2) | pt 7,2 ne (7, 2)]]",
+       "c": ""
+      },
+      {
        "w": "$x + 3$ for $-4 \\le x < 0$",
        "r": "Slope $1$, meeting the axis at $3$.",
        "m": "A1",
@@ -11303,6 +11671,10 @@ window.UNITS.u4={
        "p": "Both rules must give the same height at the boundary."
       },
       {
+       "f": "[[plot -3 5 -2 13 | grid | fn x^2+1 ; -3 2 | fn 3*x-1 ; 2 4.6 | pt 2,5 se (2, 5)]]",
+       "c": "The two pieces have to meet at $x = 2$."
+      },
+      {
        "w": "$4 + k = 5$",
        "r": "Put $x = 2$ into each rule.",
        "m": "M1",
@@ -11333,6 +11705,10 @@ window.UNITS.u4={
      "sol": [
       {
        "p": "Solve each rule and keep only roots that lie in its interval."
+      },
+      {
+       "f": "[[plot -4 5 -2 13 | grid | fn x^2+1 ; -3.4 2 | fn 3*x-1 ; 2 4.6 | dots 2,5 | ha 10 | pt -3,10 ne (?, 10) | pt 3.667,10 se (?, 10)]]",
+       "c": "The dashed line $y = 10$ meets each piece once."
       },
       {
        "w": "$x^2 + 1 = 10$ gives $x = \\pm 3$",
@@ -11445,6 +11821,10 @@ window.UNITS.u4={
      "sol": [
       {
        "p": "Read the order from right to left."
+      },
+      {
+       "f": "[[geo auto 330 90 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 2 | arr 1.7,0.6 3.4,0.6 | name 2.55,1.25 g | poly 3.5,0 5.1,0 5.1,1.2 3.5,1.2 | name 4.3,0.6 ? | arr 5.2,0.6 6.9,0.6 | name 6.05,1.25 f | part 7,0 8.6,0 8.6,1.2 7,1.2 | name 7.8,0.6 ?]]",
+       "c": "For $(f \\circ g)(2)$, first $g$, then $f$. For $(g \\circ f)(2)$ the order is the other way round."
       },
       {
        "w": "$f(g(2)) = f(3) = 5$",
@@ -11600,6 +11980,10 @@ window.UNITS.u4={
        "p": "An inverse needs each output to come from one input."
       },
       {
+       "f": "[[map 1 2 3 | 4 9 | 1>4 2>9 3>4 | Input ; Output]]",
+       "c": "Two arrows arrive at $4$, so there is no single way back."
+      },
+      {
        "w": "Output $4$ comes from both $1$ and $3$",
        "r": "Find the repeated output.",
        "m": "M1",
@@ -11723,6 +12107,10 @@ window.UNITS.u4={
        "w": "$g^{-1}(x) = \\sqrt{x + 1} - 5$",
        "r": "Subtract $5$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -7 7 -7 7 | grid | fn (x+5)^2-1 ; -5 -2.17 | fn (x+1)^0.5-5 ; -1 7 | fd x | pt -5,-1 w (−5, −1) | pt -1,-5 s (−1, −5)]]",
+       "c": "The inverse is the reflection in the dashed line $y = x$."
       },
       {
        "k": "The pair $(-2, 8)$ on $g$ turns into $(8, -2)$."
