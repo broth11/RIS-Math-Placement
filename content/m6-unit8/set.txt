@@ -119,6 +119,7 @@ A block is a cube with edge $6$ cm. A square pyramid with base edge $6$ cm and s
 ?? 6**3==216
 (b) [3] Find the area of the outside of the whole solid, including the bottom.
 ~plan The top of the cube and the pyramid base are hidden.
+>> [[geo auto | poly 0,0 6,0 6,6 0,6 | plain 0,6 6,6 3,10 | dash 3,10 3,6 | rt 3,6 6,6 3,10 | side 6,0 0,0 6 cm | side 6,6 6,0 6 cm | name 4.1,7 4 cm]] || The view facing one side: a square face with a triangular face above it. All four sides look like this, and the bottom adds one more square.
 >> $5 \times 36 = 180$ || Five cube faces still show. || M1
 >> $4 \times \dfrac12 \times 6 \times 4 = 48$ || Four triangles on top. || M1
 >> $228$ cm² || Add the visible parts. || A1

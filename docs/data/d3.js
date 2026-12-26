@@ -1226,6 +1226,10 @@ window.UNITS.d3={
        "p": "Multiply six by each term."
       },
       {
+       "f": "[[area x 5 | 6 | 6x 30]]",
+       "c": "Six rows, each $x + 5$ long. The two areas make the whole rectangle."
+      },
+      {
        "w": "$6 \\cdot x + 6 \\cdot 5 = 6x + 30$",
        "r": "Spread the six across.",
        "rules": [
@@ -1236,10 +1240,6 @@ window.UNITS.d3={
         ]
        ],
        "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
-      },
-      {
-       "f": "[[area x 5 | 6 | 6x 30]]",
-       "c": "The two areas make the whole rectangle."
       },
       {
        "k": "At $x = 1$ both forms give thirty six."

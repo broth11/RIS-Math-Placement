@@ -888,6 +888,10 @@ window.UNITS.d6={
        "p": "Find all points six from zero."
       },
       {
+       "f": "[[geo auto | arr 0,0 14.6,0 | arr 0,0 -0.6,0 | seg 0,-0.2 0,0.2 | name 0,-0.85 −7 | seg 1,-0.2 1,0.2 | name 1,-0.85 −6 | seg 2,-0.2 2,0.2 | name 2,-0.85 −5 | seg 3,-0.2 3,0.2 | name 3,-0.85 −4 | seg 4,-0.2 4,0.2 | name 4,-0.85 −3 | seg 5,-0.2 5,0.2 | name 5,-0.85 −2 | seg 6,-0.2 6,0.2 | name 6,-0.85 −1 | seg 7,-0.2 7,0.2 | name 7,-0.85 0 | seg 8,-0.2 8,0.2 | name 8,-0.85 1 | seg 9,-0.2 9,0.2 | name 9,-0.85 2 | seg 10,-0.2 10,0.2 | name 10,-0.85 3 | seg 11,-0.2 11,0.2 | name 11,-0.85 4 | seg 12,-0.2 12,0.2 | name 12,-0.85 5 | seg 13,-0.2 13,0.2 | name 13,-0.85 6 | seg 14,-0.2 14,0.2 | name 14,-0.85 7 | dot 1,0 | name 1,0.9 −6 | dot 13,0 | name 13,0.9 6]]",
+       "c": "The two points are the same distance out."
+      },
+      {
        "w": "$x = 6$ or $x = -6$",
        "r": "One on each side.",
        "rules": [
@@ -898,10 +902,6 @@ window.UNITS.d6={
         ]
        ],
        "y": "A distance is never negative, so $-6$ and $6$ both give $6$."
-      },
-      {
-       "f": "[[geo auto | arr 0,0 14.6,0 | arr 0,0 -0.6,0 | seg 0,-0.2 0,0.2 | name 0,-0.85 −7 | seg 1,-0.2 1,0.2 | name 1,-0.85 −6 | seg 2,-0.2 2,0.2 | name 2,-0.85 −5 | seg 3,-0.2 3,0.2 | name 3,-0.85 −4 | seg 4,-0.2 4,0.2 | name 4,-0.85 −3 | seg 5,-0.2 5,0.2 | name 5,-0.85 −2 | seg 6,-0.2 6,0.2 | name 6,-0.85 −1 | seg 7,-0.2 7,0.2 | name 7,-0.85 0 | seg 8,-0.2 8,0.2 | name 8,-0.85 1 | seg 9,-0.2 9,0.2 | name 9,-0.85 2 | seg 10,-0.2 10,0.2 | name 10,-0.85 3 | seg 11,-0.2 11,0.2 | name 11,-0.85 4 | seg 12,-0.2 12,0.2 | name 12,-0.85 5 | seg 13,-0.2 13,0.2 | name 13,-0.85 6 | seg 14,-0.2 14,0.2 | name 14,-0.85 7 | dot 1,0 | name 1,0.9 −6 | dot 13,0 | name 13,0.9 6]]",
-       "c": "The two points are the same distance out."
       },
       {
        "k": "Both give a distance of six."
@@ -1167,6 +1167,10 @@ window.UNITS.d6={
        "p": "Read the two signs."
       },
       {
+       "f": "[[plot -6 6 -6 6 | grid | pt -3,5 n (−3, 5)]]",
+       "c": "The point $(-3, 5)$ is left of the $y$-axis and above the $x$-axis."
+      },
+      {
        "w": "$(-,+)$ is quadrant II",
        "r": "Match the signs.",
        "rules": [
@@ -1177,10 +1181,6 @@ window.UNITS.d6={
         ]
        ],
        "y": "The signs of the two coordinates say which side of each axis the point is on."
-      },
-      {
-       "f": "[[plot -6 6 -6 6 | grid | pt -3,5 n (−3, 5)]]",
-       "c": "The point $(-3, 5)$ is left of the $y$-axis and above the $x$-axis."
       },
       {
        "k": "Three left and five up from the origin."
@@ -1378,6 +1378,10 @@ window.UNITS.d6={
          "p": "East is positive $x$ and south is negative $y$."
         },
         {
+         "f": "[[plot -6 6 -6 6 | grid | arr 0,0 4,0 | arr 4,0 4,-2 | pt 0,0 nw school | pt 4,-2 se library]]",
+         "c": "Four blocks right for east, then two down for south."
+        },
+        {
          "w": "$x = 4$ and $y = -2$",
          "r": "East is positive, south is negative.",
          "m": "M1"
@@ -1410,6 +1414,10 @@ window.UNITS.d6={
          "p": "West changes only the $x$-value."
         },
         {
+         "f": "[[plot -6 6 -6 6 | grid | arr 4,-2 1,-2 | pt 0,0 nw school | pt 4,-2 se library | pt 1,-2 s gym]]",
+         "c": "West is to the left, along the same row."
+        },
+        {
          "w": "$x = 4 - 3 = 1$",
          "r": "Move three to the left.",
          "m": "M1"
@@ -1426,10 +1434,6 @@ window.UNITS.d6={
           ]
          ],
          "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
-        },
-        {
-         "f": "[[plot -6 6 -6 6 | grid | pt 0,0 n school | pt 4,-2 s library | pt 1,-2 s gym]]",
-         "c": "School, library and gym on the grid."
         },
         {
          "k": "It stays two blocks south, so only the first value changed."
@@ -1457,6 +1461,10 @@ window.UNITS.d6={
          "p": "Let $S$ be the missing corner, with the $x$-value of $P$ and the $y$-value of $R$."
         },
         {
+         "f": "[[plot -6 6 -6 6 | grid | seg -2,3 3,3 cc | seg 3,3 3,-1 cc | guide 3,-1 -2,-1 | guide -2,-1 -2,3 | open -2,-1 | tag -2,3 nw P | tag 3,3 ne Q | tag 3,-1 se R | tag -2,-1 sw S]]",
+         "c": "$S$ is straight below $P$ and straight across from $R$."
+        },
+        {
          "w": "$x = -2$ and $y = -1$",
          "r": "Line up with the other corners.",
          "m": "M1"
@@ -1473,10 +1481,6 @@ window.UNITS.d6={
           ]
          ],
          "y": "The signs of the two coordinates say which side of each axis the point is on."
-        },
-        {
-         "f": "[[plot -6 6 -6 6 | grid | poly -2,3 3,3 3,-1 -2,-1 | pt -2,3 n P | pt 3,3 n Q | pt 3,-1 s R | pt -2,-1 s S]]",
-         "c": "The completed rectangle."
         },
         {
          "k": "The sides are level or upright, as a rectangle needs."
@@ -1669,6 +1673,10 @@ window.UNITS.d6={
        "p": "Count from one to the other along the upright line."
       },
       {
+       "f": "[[plot -6 6 -6 6 | grid | poly -2,5 -2,-3 | pt -2,5 n (−2, 5) | pt -2,-3 s (−2, −3)]]",
+       "c": "The upright segment between the two points."
+      },
+      {
        "w": "$5$ units above and $3$ below make $8$",
        "r": "Cross the $x$-axis.",
        "rules": [
@@ -1679,10 +1687,6 @@ window.UNITS.d6={
         ]
        ],
        "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
-      },
-      {
-       "f": "[[plot -6 6 -6 6 | grid | poly -2,5 -2,-3 | pt -2,5 n (−2, 5) | pt -2,-3 s (−2, −3)]]",
-       "c": "The upright segment between the two points."
       },
       {
        "k": "Five steps down to the axis and three more."
@@ -1776,6 +1780,10 @@ window.UNITS.d6={
          "p": "Change one sign at a time."
         },
         {
+         "f": "[[plot -5 5 -4 4 | grid | arr -3,-2 -3,1.8 | arr -3,2 2.8,2 | pt -3,-2 sw M | pt -3,2 nw 1st | pt 3,2 ne 2nd]]",
+         "c": "Up across the $x$-axis first, then right across the $y$-axis."
+        },
+        {
          "w": "$(-3, 2)$ after the $x$-axis",
          "r": "Flip $y$.",
          "m": "M1"
@@ -1806,6 +1814,10 @@ window.UNITS.d6={
        "sol": [
         {
          "p": "The distance is the size of $y$."
+        },
+        {
+         "f": "[[plot -5 5 -4 4 | grid | guide -3,-2 -3,0 | pt -3,-2 sw M | name -2.6,-1.2 2]]",
+         "c": "Measure straight up to the axis."
         },
         {
          "w": "$2$ units",
@@ -1846,6 +1858,10 @@ window.UNITS.d6={
          "p": "Find the width and the height."
         },
         {
+         "f": "[[plot -6 6 -3 5 | grid | poly -4,-1 2,-1 2,3 -4,3 | name -1,-1.7 6 | name 2.4,1.3 4]]",
+         "c": "Both sides cross an axis, so add the distances on each side of zero."
+        },
+        {
          "w": "Width $4 + 2 = 6$",
          "r": "Across the $y$-axis.",
          "m": "M1"
@@ -1881,6 +1897,10 @@ window.UNITS.d6={
        "sol": [
         {
          "p": "Flip each $x$-value."
+        },
+        {
+         "f": "[[plot -6 6 -3 5 | grid | poly -4,-1 2,-1 2,3 -4,3 | image 4,-1 -2,-1 -2,3 4,3]]",
+         "c": "The dashed rectangle is the reflection. The two overlap."
         },
         {
          "w": "$(4, -1)$ and $(-2, -1)$",
@@ -2409,6 +2429,10 @@ window.UNITS.d6={
        "p": "Match the $x$-value of $A$ with the $y$-value of $C$."
       },
       {
+       "f": "[[plot -5 5 -5 5 | grid | seg -3,2 1,2 cc | seg 1,2 1,-2 cc | guide 1,-2 -3,-2 | guide -3,-2 -3,2 | open -3,-2 | tag -3,2 nw A | tag 1,2 ne B | tag 1,-2 se C | tag -3,-2 sw D]]",
+       "c": "$D$ is straight below $A$ and straight across from $C$."
+      },
+      {
        "w": "$x = -3$ and $y = -2$",
        "r": "Line up the corner.",
        "m": "M1"
@@ -2425,10 +2449,6 @@ window.UNITS.d6={
         ]
        ],
        "y": "The signs of the two coordinates say which side of each axis the point is on."
-      },
-      {
-       "f": "[[plot -5 5 -5 5 | grid | poly -3,2 1,2 1,-2 -3,-2 | pt -3,2 n A | pt 1,2 n B | pt 1,-2 s C | pt -3,-2 s D]]",
-       "c": "The square drawn."
       },
       {
        "k": "All four sides are the same length."
@@ -3161,6 +3181,10 @@ window.UNITS.d6={
        "p": "Go four each way."
       },
       {
+       "f": "[[geo auto | arr 0,0 14.6,0 | arr 0,0 -0.6,0 | seg 0,-0.2 0,0.2 | name 0,-0.85 −6 | seg 1.4,-0.2 1.4,0.2 | name 1.4,-0.85 −5 | seg 2.8,-0.2 2.8,0.2 | name 2.8,-0.85 −4 | seg 4.2,-0.2 4.2,0.2 | name 4.2,-0.85 −3 | seg 5.6,-0.2 5.6,0.2 | name 5.6,-0.85 −2 | seg 7,-0.2 7,0.2 | name 7,-0.85 −1 | seg 8.4,-0.2 8.4,0.2 | name 8.4,-0.85 0 | seg 9.8,-0.2 9.8,0.2 | name 9.8,-0.85 1 | seg 11.2,-0.2 11.2,0.2 | name 11.2,-0.85 2 | seg 12.6,-0.2 12.6,0.2 | name 12.6,-0.85 3 | seg 14,-0.2 14,0.2 | name 14,-0.85 4 | dot 1.4,0 | name 1.4,0.9 −5 | dot 7,0 | name 7,0.9 −1 | dot 12.6,0 | name 12.6,0.9 3]]",
+       "c": "Mark $-1$, then count four steps each way."
+      },
+      {
        "w": "$-1 + 4 = 3$",
        "r": "Move right.",
        "m": "M1"
@@ -3177,10 +3201,6 @@ window.UNITS.d6={
         ]
        ],
        "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
-      },
-      {
-       "f": "[[geo auto | arr 0,0 14.6,0 | arr 0,0 -0.6,0 | seg 0,-0.2 0,0.2 | name 0,-0.85 −6 | seg 1.4,-0.2 1.4,0.2 | name 1.4,-0.85 −5 | seg 2.8,-0.2 2.8,0.2 | name 2.8,-0.85 −4 | seg 4.2,-0.2 4.2,0.2 | name 4.2,-0.85 −3 | seg 5.6,-0.2 5.6,0.2 | name 5.6,-0.85 −2 | seg 7,-0.2 7,0.2 | name 7,-0.85 −1 | seg 8.4,-0.2 8.4,0.2 | name 8.4,-0.85 0 | seg 9.8,-0.2 9.8,0.2 | name 9.8,-0.85 1 | seg 11.2,-0.2 11.2,0.2 | name 11.2,-0.85 2 | seg 12.6,-0.2 12.6,0.2 | name 12.6,-0.85 3 | seg 14,-0.2 14,0.2 | name 14,-0.85 4 | dot 1.4,0 | name 1.4,0.9 −5 | dot 7,0 | name 7,0.9 −1 | dot 12.6,0 | name 12.6,0.9 3]]",
-       "c": "Four steps either side of $-1$."
       },
       {
        "k": "Both answers are four steps away."
@@ -3312,6 +3332,10 @@ window.UNITS.d6={
        "p": "Change one sign each time."
       },
       {
+       "f": "[[plot -5 5 -4 4 | grid | arr 2,-3 2,2.8 | arr 2,3 -1.8,3 | pt 2,-3 se T | pt 2,3 ne 1st | pt -2,3 nw 2nd]]",
+       "c": "Up across the $x$-axis first, then left across the $y$-axis."
+      },
+      {
        "w": "$(2, 3)$",
        "r": "Flip $y$ first.",
        "m": "M1"
@@ -3342,6 +3366,10 @@ window.UNITS.d6={
      "sol": [
       {
        "p": "The two points differ in $y$ only."
+      },
+      {
+       "f": "[[plot -5 5 -4 4 | grid | guide 2,-3 2,3 | pt 2,-3 se T | pt 2,3 ne (2, 3) | name 2.4,1.3 3 | name 2.4,-1.7 3]]",
+       "c": "Three units on each side of the axis."
       },
       {
        "w": "$6$ units",

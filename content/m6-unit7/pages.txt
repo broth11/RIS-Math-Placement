@@ -62,9 +62,9 @@ Noor has some savings. A gift of $35$ dollars brings the total to $92$ dollars.
 ?? 57+35==92
 (b) [2] Solve your equation.
 ~plan Take the gift away from the total.
+>> [[geo auto | plain 0,0 8,0 8,1.4 0,1.4 | poly 8,0 12,0 12,1.4 8,1.4 | name 4.0,0.7 s | name 10.0,0.7 35 | seg 0,1.85 12,1.85 | seg 0,1.65 0,2.05 | seg 12,1.65 12,2.05 | name 6,2.55 92]] || The bar shows the two parts of the total.
 >> $s = 92 - 35$ || Remove $35$ from each side. || M1
 >> $s = 57$ dollars || This is what Noor had before. || A1
->> [[geo auto | plain 0,0 8,0 8,1.4 0,1.4 | poly 8,0 12,0 12,1.4 8,1.4 | name 4.0,0.7 s | name 10.0,0.7 35 | seg 0,1.85 12,1.85 | seg 0,1.65 0,2.05 | seg 12,1.65 12,2.05 | name 6,2.55 92]] || The bar shows the two parts of the total.
 ~rule Balancing an equation | subtract $35$
 ~check Fifty seven and thirty five do make ninety two.
 = $57$ dollars
@@ -73,9 +73,9 @@ Noor has some savings. A gift of $35$ dollars brings the total to $92$ dollars.
 A rope is $L$ metres long. After $3.75$ m is cut off, $8.4$ m remains.
 (a) [2] Write an equation and find $L$.
 ~plan Cutting off means subtracting from the starting length.
+>> [[geo auto | plain 0,0 8,0 8,1.4 0,1.4 | poly 8,0 12,0 12,1.4 8,1.4 | name 4.0,0.7 8.4 | name 10.0,0.7 3.75 | seg 0,1.85 12,1.85 | seg 0,1.65 0,2.05 | seg 12,1.65 12,2.05 | name 6,2.55 L]] || The whole rope is the two pieces joined.
 >> $L - 3.75 = 8.4$ || Starting length, take the piece, gives what is left. || M1
 >> $L = 8.4 + 3.75 = 12.15$ || Add the piece back on. || A1
->> [[geo auto | plain 0,0 8,0 8,1.4 0,1.4 | poly 8,0 12,0 12,1.4 8,1.4 | name 4.0,0.7 8.4 | name 10.0,0.7 3.75 | seg 0,1.85 12,1.85 | seg 0,1.65 0,2.05 | seg 12,1.65 12,2.05 | name 6,2.55 L]] || The whole rope is the two pieces joined.
 ~rule Balancing an equation | add $3.75$
 ~check $12.15 - 3.75$ leaves $8.4$.
 = $12.15$ m
@@ -145,9 +145,9 @@ Solve each equation.
 A ribbon is cut into $6$ equal pieces, each $1.4$ m long.
 (a) [2] Write an equation for the full length $r$ and solve it.
 ~plan The whole length shared into six parts gives one piece.
+>> [[geo auto | plain 0,0 2.2,0 2.2,1.4 0,1.4 | plain 2.2,0 4.4,0 4.4,1.4 2.2,1.4 | plain 4.4,0 6.6,0 6.6,1.4 4.4,1.4 | plain 6.6,0 8.8,0 8.8,1.4 6.6,1.4 | plain 8.8,0 11,0 11,1.4 8.8,1.4 | plain 11,0 13.2,0 13.2,1.4 11,1.4 | name 1.1,0.7 1.4 | name 3.3,0.7 1.4 | name 5.5,0.7 1.4 | name 7.7,0.7 1.4 | name 9.9,0.7 1.4 | name 12.1,0.7 1.4 | seg 0,1.85 13.2,1.85 | seg 0,1.65 0,2.05 | seg 13.2,1.65 13.2,2.05 | name 6.6,2.55 r]] || Six equal pieces make the ribbon.
 >> $\dfrac{r}{6} = 1.4$ || Let $r$ be the full length, shared six ways. || M1
 >> $r = 8.4$ m || Multiply both sides by $6$. || A1
->> [[geo auto | plain 0,0 2.2,0 2.2,1.4 0,1.4 | plain 2.2,0 4.4,0 4.4,1.4 2.2,1.4 | plain 4.4,0 6.6,0 6.6,1.4 4.4,1.4 | plain 6.6,0 8.8,0 8.8,1.4 6.6,1.4 | plain 8.8,0 11,0 11,1.4 8.8,1.4 | plain 11,0 13.2,0 13.2,1.4 11,1.4 | name 1.1,0.7 1.4 | name 3.3,0.7 1.4 | name 5.5,0.7 1.4 | name 7.7,0.7 1.4 | name 9.9,0.7 1.4 | name 12.1,0.7 1.4 | seg 0,1.85 13.2,1.85 | seg 0,1.65 0,2.05 | seg 13.2,1.65 13.2,2.05 | name 6.6,2.55 r]] || Six equal pieces make the ribbon.
 ~rule Multiplying both sides | multiply by $6$
 ~check Six pieces of $1.4$ m add to $8.4$ m.
 = $8.4$ m
@@ -172,9 +172,9 @@ A school sells tickets at $4.50$ dollars each. On Friday the sales total $351$ d
 ?? abs(4.5*78-351)<1e-9
 (b) [2] Friday's sales are one third of the week's sales, $w$ dollars. Find $w$.
 ~plan A third of the week is Friday's amount.
+>> [[geo auto | plain 0,0 3,0 3,1.4 0,1.4 | plain 3,0 6,0 6,1.4 3,1.4 | plain 6,0 9,0 9,1.4 6,1.4 | name 1.5,0.7 351 | name 4.5,0.7 351 | name 7.5,0.7 351 | seg 0,1.85 9,1.85 | seg 0,1.65 0,2.05 | seg 9,1.65 9,2.05 | name 4.5,2.55 w]] || The week is three equal blocks.
 >> $\dfrac{w}{3} = 351$ || Call $w$ the week's sales. || M1
 >> $w = 1053$ dollars || Multiply both sides by $3$. || A1
->> [[geo auto | plain 0,0 3,0 3,1.4 0,1.4 | plain 3,0 6,0 6,1.4 3,1.4 | plain 6,0 9,0 9,1.4 6,1.4 | name 1.5,0.7 351 | name 4.5,0.7 351 | name 7.5,0.7 351 | seg 0,1.85 9,1.85 | seg 0,1.65 0,2.05 | seg 9,1.65 9,2.05 | name 4.5,2.55 w]] || The week is three equal blocks.
 ~rule Multiplying both sides | multiply by $3$
 ~check $1053 \div 3$ brings back $351$.
 = $1053$ dollars
@@ -245,9 +245,9 @@ A cyclist rides $14$ km each hour.
 ?? 14*1==14
 (b) [2] How far has the cyclist gone after $3.5$ hours?
 ~plan Substitute the time.
+>> [[geo auto | seg 0,2 12,2 | seg 0,0 12,0 | name -2,2 hours | name -2,0 km | seg 0,1.75 0,2.25 | seg 0,-0.25 0,0.25 | name 0,2.9 0 | name 0,-0.9 0 | seg 3,1.75 3,2.25 | seg 3,-0.25 3,0.25 | name 3,2.9 1 | name 3,-0.9 14 | seg 6,1.75 6,2.25 | seg 6,-0.25 6,0.25 | name 6,2.9 2 | name 6,-0.9 28 | seg 9,1.75 9,2.25 | seg 9,-0.25 9,0.25 | name 9,2.9 3 | name 9,-0.9 42 | seg 12,1.75 12,2.25 | seg 12,-0.25 12,0.25 | name 12,2.9 4 | name 12,-0.9 56]] || Halfway from $3$ to $4$ hours is halfway from $42$ to $56$ km.
 >> $d = 14 \times 3.5$ || Use $t = 3.5$. || M1
 >> $d = 49$ km || Three fourteens and half of fourteen. || A1
->> [[geo auto | seg 0,2 12,2 | seg 0,0 12,0 | name -2,2 hours | name -2,0 km | seg 0,1.75 0,2.25 | seg 0,-0.25 0,0.25 | name 0,2.9 0 | name 0,-0.9 0 | seg 3,1.75 3,2.25 | seg 3,-0.25 3,0.25 | name 3,2.9 1 | name 3,-0.9 14 | seg 6,1.75 6,2.25 | seg 6,-0.25 6,0.25 | name 6,2.9 2 | name 6,-0.9 28 | seg 9,1.75 9,2.25 | seg 9,-0.25 9,0.25 | name 9,2.9 3 | name 9,-0.9 42 | seg 12,1.75 12,2.25 | seg 12,-0.25 12,0.25 | name 12,2.9 4 | name 12,-0.9 56]] || Halfway from $3$ to $4$ hours is halfway from $42$ to $56$ km.
 ~rule Evaluating an expression | $t = 3.5$
 ~check $49$ sits between $42$ and $56$.
 = $49$ km

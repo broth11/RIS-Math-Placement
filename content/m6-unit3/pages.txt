@@ -277,8 +277,8 @@ Which is equal to $6(x + 5)$?
 - $x + 30$ :: The $x$ is multiplied too. ::: Missed the first term.
 - $11x$ :: There is no $x$ on the five. ::: Added the numbers.
 ~plan Multiply six by each term.
+>> [[area x 5 | 6 | 6x 30]] || Six rows, each $x + 5$ long. The two areas make the whole rectangle.
 >> $6 \cdot x + 6 \cdot 5 = 6x + 30$ || Spread the six across.
->> [[area x 5 | 6 | 6x 30]] || The two areas make the whole rectangle.
 ~rule Distributive property | $6(x + 5)$
 ~check At $x = 1$ both forms give thirty six.
 ?? 6*(1+5)==6*1+30

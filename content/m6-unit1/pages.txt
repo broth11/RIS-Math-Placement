@@ -366,8 +366,8 @@ What is the greatest common factor of $24$ and $36$?
 - $72$ :: That is a multiple, not a factor. ::: Found the least common multiple.
 - $4$ :: A larger factor also works. ::: Used only the twos.
 ~plan Multiply the primes they share.
+>> [[geo auto | circ -1.4,0 2.6 | circ 1.4,0 2.6 | name -2.7,0 2 | name 0,0 2, 2, 3 | name 2.7,0 3 | name -2.6,3.1 24 | name 2.6,3.1 36]] || Put the primes of each number in a circle. The overlap holds the primes both numbers have.
 >> $2^2 \times 3 = 12$ || Take the shared primes.
->> [[geo auto | circ -1.4,0 2.6 | circ 1.4,0 2.6 | name -2.7,0 2 | name 0,0 2, 2, 3 | name 2.7,0 3 | name -2.6,3.1 24 | name 2.6,3.1 36]] || The overlap holds the primes both numbers have.
 ~rule Common factors | $24$ and $36$
 ~check Both splits, $24 = 12 \times 2$ and $36 = 12 \times 3$, leave factors with nothing in common.
 ?? __import__("math").gcd(24,36)==12

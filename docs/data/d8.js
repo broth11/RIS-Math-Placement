@@ -563,6 +563,10 @@ window.UNITS.d8={
          "p": "Work out three different rectangles and double the sum."
         },
         {
+         "f": "[[geo auto | plain 0,0 8,0 8,3 0,3 | name 4,1.5 24 | plain 0,3 8,3 8,8 0,8 | name 4,5.5 40 | plain 0,8 8,8 8,11 0,11 | name 4,9.5 24 | plain 0,11 8,11 8,16 0,16 | name 4,13.5 40 | plain -3,3 0,3 0,8 -3,8 | name -1.5,5.5 15 | plain 8,3 11,3 11,8 8,8 | name 9.5,5.5 15]]",
+         "c": "The net shows all six rectangles and their areas."
+        },
+        {
          "w": "$40 + 24 + 15 = 79$",
          "r": "Areas of the top, front and side.",
          "m": "M1"
@@ -584,10 +588,6 @@ window.UNITS.d8={
           ]
          ],
          "y": "A net lays every face out flat, each one once."
-        },
-        {
-         "f": "[[geo auto | plain 0,0 8,0 8,3 0,3 | name 4,1.5 24 | plain 0,3 8,3 8,8 0,8 | name 4,5.5 40 | plain 0,8 8,8 8,11 0,11 | name 4,9.5 24 | plain 0,11 8,11 8,16 0,16 | name 4,13.5 40 | plain -3,3 0,3 0,8 -3,8 | name -1.5,5.5 15 | plain 8,3 11,3 11,8 8,8 | name 9.5,5.5 15]]",
-         "c": "The net shows all six rectangles and their areas."
         },
         {
          "k": "Adding the six numbers on the net also gives $158$."
@@ -615,6 +615,10 @@ window.UNITS.d8={
          "p": "The two short sides are the base and height."
         },
         {
+         "f": "[[geo auto | poly 0,0 4,0 0,3 | rt 0,0 4,0 0,3 | side 4,0 0,0 4 cm | side 0,0 0,3 3 cm | side 0,3 4,0 5 cm]]",
+         "c": "One end of the prism. The right angle is between the $3$ cm and $4$ cm sides."
+        },
+        {
          "w": "$\\dfrac12 \\times 3 \\times 4 = 6$ cm²",
          "r": "Half of a $3$ by $4$ rectangle.",
          "m": "A1",
@@ -626,10 +630,6 @@ window.UNITS.d8={
           ]
          ],
          "y": "A triangle is half of a rectangle with the same base and height."
-        },
-        {
-         "f": "[[geo auto | poly 0,0 4,0 0,3 | rt 4,0 0,0 0,3 | side 0,0 4,0 4 | side 0,3 0,0 3 | side 4,0 0,3 5]]",
-         "c": "One end of the prism."
         },
         {
          "k": "Two of these triangles make a $12$ cm² rectangle."
@@ -644,6 +644,10 @@ window.UNITS.d8={
        "sol": [
         {
          "p": "There are two triangles and three rectangles."
+        },
+        {
+         "f": "[[geo auto 330 200 | poly 0,0 12,0 12,10 0,10 | seg 3,0 3,10 | seg 7,0 7,10 | side 3,0 0,0 3 | side 7,0 3,0 4 | side 12,0 7,0 5 | side 12,10 12,0 10 cm]]",
+         "c": "Unfold the three rectangles. Together they make one rectangle, $12$ cm by $10$ cm."
         },
         {
          "w": "$(3 + 4 + 5) \\times 10 = 120$",
@@ -687,6 +691,10 @@ window.UNITS.d8={
        "sol": [
         {
          "p": "Count the base once and each wall, but not the top."
+        },
+        {
+         "f": "[[geo auto 330 260 | poly 0,0 30,0 30,20 0,20 | plain 0,20 30,20 30,30 0,30 | plain 0,0 30,0 30,-10 0,-10 | plain 0,0 0,20 -10,20 -10,0 | plain 30,0 30,20 40,20 40,0 | name 15,9 30 × 20 | name 15,24 30 × 10 | name 15,-6 30 × 10 | name -5,9 20 × 10 | name 35,9 20 × 10]]",
+         "c": "Unfold the box. The shaded base appears once, and there is no lid."
         },
         {
          "w": "$30 \\times 20 + 2(30 \\times 10) + 2(20 \\times 10)$",
@@ -960,6 +968,10 @@ window.UNITS.d8={
          "p": "Four triangles plus the square."
         },
         {
+         "f": "[[geo auto | poly 0,0 10,0 10,10 0,10 | plain 0,0 10,0 5.0,-13 | plain 10,0 10,10 23,5.0 | plain 0,10 10,10 5.0,23 | plain 0,0 0,10 -13,5.0 | dash 5.0,0 5.0,-13 | name 5.0,5.0 10×10 | name 6.2,-5.85 13]]",
+         "c": "The net: one square and four equal triangles."
+        },
+        {
          "w": "$4 \\times 65 + 10 \\times 10$",
          "r": "The faces and the base.",
          "m": "M1"
@@ -976,10 +988,6 @@ window.UNITS.d8={
           ]
          ],
          "y": "The faces of a pyramid are its base and one triangle on every side."
-        },
-        {
-         "f": "[[geo auto | poly 0,0 10,0 10,10 0,10 | plain 0,0 10,0 5.0,-13 | plain 10,0 10,10 23,5.0 | plain 0,10 10,10 5.0,23 | plain 0,0 0,10 -13,5.0 | dash 5.0,0 5.0,-13 | name 5.0,5.0 10×10 | name 6.2,-5.85 13]]",
-         "c": "The net: one square and four equal triangles."
         },
         {
          "k": "Ten times thirteen doubled is $260$, plus the $100$ base."
@@ -1074,6 +1082,10 @@ window.UNITS.d8={
        "sol": [
         {
          "p": "Only the four triangles use fabric."
+        },
+        {
+         "f": "[[geo auto | poly 0,0 2.4,0 1.2,2 | dash 1.2,2 1.2,0 | rt 1.2,0 2.4,0 1.2,2 | side 2.4,0 0,0 2.4 m | name 1.42,0.7 2 m]]",
+         "c": "One of the four equal faces. The slant height is the height of this triangle."
         },
         {
          "w": "$4 \\times \\dfrac12 \\times 2.4 \\times 2$",
@@ -2041,6 +2053,10 @@ window.UNITS.d8={
        "p": "The top of the cube and the pyramid base are hidden."
       },
       {
+       "f": "[[geo auto | poly 0,0 6,0 6,6 0,6 | plain 0,6 6,6 3,10 | dash 3,10 3,6 | rt 3,6 6,6 3,10 | side 6,0 0,0 6 cm | side 6,6 6,0 6 cm | name 4.1,7 4 cm]]",
+       "c": "The view facing one side: a square face with a triangular face above it. All four sides look like this, and the bottom adds one more square."
+      },
+      {
        "w": "$5 \\times 36 = 180$",
        "r": "Five cube faces still show.",
        "m": "M1"
@@ -2366,6 +2382,10 @@ window.UNITS.d8={
        "p": "Take the bottom from the full surface."
       },
       {
+       "f": "[[solid box 12 5 2 | w 12 cm | d 5 cm | h 2 cm]]",
+       "c": "Sketch the block. Its faces come in pairs: $12 \\times 5$, $12 \\times 2$ and $5 \\times 2$."
+      },
+      {
        "w": "$2(60 + 24 + 10) = 188$",
        "r": "The whole surface first.",
        "m": "M1"
@@ -2418,6 +2438,10 @@ window.UNITS.d8={
        "p": "Add the square and the four triangles of the net."
       },
       {
+       "f": "[[geo auto | poly 0,0 7,0 7,7 0,7 | plain 0,0 7,0 3.5,-6 | plain 7,0 7,7 13,3.5 | plain 0,7 7,7 3.5,13 | plain 0,0 0,7 -6,3.5 | dash 3.5,0 3.5,-6 | name 3.5,3.5 7×7 | name 4.7,-2.7 6]]",
+       "c": "One square and four equal triangles."
+      },
+      {
        "w": "$7 \\times 7 = 49$",
        "r": "The middle square.",
        "m": "M1"
@@ -2439,10 +2463,6 @@ window.UNITS.d8={
         ]
        ],
        "y": "The faces of a pyramid are its base and one triangle on every side."
-      },
-      {
-       "f": "[[geo auto | poly 0,0 7,0 7,7 0,7 | plain 0,0 7,0 3.5,-6 | plain 7,0 7,7 13,3.5 | plain 0,7 7,7 3.5,13 | plain 0,0 0,7 -6,3.5 | dash 3.5,0 3.5,-6 | name 3.5,3.5 7×7 | name 4.7,-2.7 6]]",
-       "c": "The triangle height is the slant height."
       },
       {
        "k": "Each flap is $21$, and $49 + 4 \\times 21$ is $133$."
@@ -2518,6 +2538,10 @@ window.UNITS.d8={
      "sol": [
       {
        "p": "A square end has four sides."
+      },
+      {
+       "f": "[[solid box 8 3 3 | w 8 cm | d 3 cm | h 3 cm]]",
+       "c": "The two ends are squares. Four rectangles join them."
       },
       {
        "w": "$6$ faces",

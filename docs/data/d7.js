@@ -287,6 +287,10 @@ window.UNITS.d7={
          "p": "Take the gift away from the total."
         },
         {
+         "f": "[[geo auto | plain 0,0 8,0 8,1.4 0,1.4 | poly 8,0 12,0 12,1.4 8,1.4 | name 4.0,0.7 s | name 10.0,0.7 35 | seg 0,1.85 12,1.85 | seg 0,1.65 0,2.05 | seg 12,1.65 12,2.05 | name 6,2.55 92]]",
+         "c": "The bar shows the two parts of the total."
+        },
+        {
          "w": "$s = 92 - 35$",
          "r": "Remove $35$ from each side.",
          "m": "M1"
@@ -303,10 +307,6 @@ window.UNITS.d7={
           ]
          ],
          "y": "A balance stays level when the same weight is added to or taken from both sides."
-        },
-        {
-         "f": "[[geo auto | plain 0,0 8,0 8,1.4 0,1.4 | poly 8,0 12,0 12,1.4 8,1.4 | name 4.0,0.7 s | name 10.0,0.7 35 | seg 0,1.85 12,1.85 | seg 0,1.65 0,2.05 | seg 12,1.65 12,2.05 | name 6,2.55 92]]",
-         "c": "The bar shows the two parts of the total."
         },
         {
          "k": "Fifty seven and thirty five do make ninety two."
@@ -333,6 +333,10 @@ window.UNITS.d7={
          "p": "Cutting off means subtracting from the starting length."
         },
         {
+         "f": "[[geo auto | plain 0,0 8,0 8,1.4 0,1.4 | poly 8,0 12,0 12,1.4 8,1.4 | name 4.0,0.7 8.4 | name 10.0,0.7 3.75 | seg 0,1.85 12,1.85 | seg 0,1.65 0,2.05 | seg 12,1.65 12,2.05 | name 6,2.55 L]]",
+         "c": "The whole rope is the two pieces joined."
+        },
+        {
          "w": "$L - 3.75 = 8.4$",
          "r": "Starting length, take the piece, gives what is left.",
          "m": "M1"
@@ -349,10 +353,6 @@ window.UNITS.d7={
           ]
          ],
          "y": "A balance stays level when the same weight is added to or taken from both sides."
-        },
-        {
-         "f": "[[geo auto | plain 0,0 8,0 8,1.4 0,1.4 | poly 8,0 12,0 12,1.4 8,1.4 | name 4.0,0.7 8.4 | name 10.0,0.7 3.75 | seg 0,1.85 12,1.85 | seg 0,1.65 0,2.05 | seg 12,1.65 12,2.05 | name 6,2.55 L]]",
-         "c": "The whole rope is the two pieces joined."
         },
         {
          "k": "$12.15 - 3.75$ leaves $8.4$."
@@ -655,6 +655,10 @@ window.UNITS.d7={
          "p": "The whole length shared into six parts gives one piece."
         },
         {
+         "f": "[[geo auto | plain 0,0 2.2,0 2.2,1.4 0,1.4 | plain 2.2,0 4.4,0 4.4,1.4 2.2,1.4 | plain 4.4,0 6.6,0 6.6,1.4 4.4,1.4 | plain 6.6,0 8.8,0 8.8,1.4 6.6,1.4 | plain 8.8,0 11,0 11,1.4 8.8,1.4 | plain 11,0 13.2,0 13.2,1.4 11,1.4 | name 1.1,0.7 1.4 | name 3.3,0.7 1.4 | name 5.5,0.7 1.4 | name 7.7,0.7 1.4 | name 9.9,0.7 1.4 | name 12.1,0.7 1.4 | seg 0,1.85 13.2,1.85 | seg 0,1.65 0,2.05 | seg 13.2,1.65 13.2,2.05 | name 6.6,2.55 r]]",
+         "c": "Six equal pieces make the ribbon."
+        },
+        {
          "w": "$\\dfrac{r}{6} = 1.4$",
          "r": "Let $r$ be the full length, shared six ways.",
          "m": "M1"
@@ -671,10 +675,6 @@ window.UNITS.d7={
           ]
          ],
          "y": "Equal amounts stay equal when both are scaled in the same way."
-        },
-        {
-         "f": "[[geo auto | plain 0,0 2.2,0 2.2,1.4 0,1.4 | plain 2.2,0 4.4,0 4.4,1.4 2.2,1.4 | plain 4.4,0 6.6,0 6.6,1.4 4.4,1.4 | plain 6.6,0 8.8,0 8.8,1.4 6.6,1.4 | plain 8.8,0 11,0 11,1.4 8.8,1.4 | plain 11,0 13.2,0 13.2,1.4 11,1.4 | name 1.1,0.7 1.4 | name 3.3,0.7 1.4 | name 5.5,0.7 1.4 | name 7.7,0.7 1.4 | name 9.9,0.7 1.4 | name 12.1,0.7 1.4 | seg 0,1.85 13.2,1.85 | seg 0,1.65 0,2.05 | seg 13.2,1.65 13.2,2.05 | name 6.6,2.55 r]]",
-         "c": "Six equal pieces make the ribbon."
         },
         {
          "k": "Six pieces of $1.4$ m add to $8.4$ m."
@@ -761,6 +761,10 @@ window.UNITS.d7={
          "p": "A third of the week is Friday's amount."
         },
         {
+         "f": "[[geo auto | plain 0,0 3,0 3,1.4 0,1.4 | plain 3,0 6,0 6,1.4 3,1.4 | plain 6,0 9,0 9,1.4 6,1.4 | name 1.5,0.7 351 | name 4.5,0.7 351 | name 7.5,0.7 351 | seg 0,1.85 9,1.85 | seg 0,1.65 0,2.05 | seg 9,1.65 9,2.05 | name 4.5,2.55 w]]",
+         "c": "The week is three equal blocks."
+        },
+        {
          "w": "$\\dfrac{w}{3} = 351$",
          "r": "Call $w$ the week's sales.",
          "m": "M1"
@@ -777,10 +781,6 @@ window.UNITS.d7={
           ]
          ],
          "y": "Equal amounts stay equal when both are scaled in the same way."
-        },
-        {
-         "f": "[[geo auto | plain 0,0 3,0 3,1.4 0,1.4 | plain 3,0 6,0 6,1.4 3,1.4 | plain 6,0 9,0 9,1.4 6,1.4 | name 1.5,0.7 351 | name 4.5,0.7 351 | name 7.5,0.7 351 | seg 0,1.85 9,1.85 | seg 0,1.65 0,2.05 | seg 9,1.65 9,2.05 | name 4.5,2.55 w]]",
-         "c": "The week is three equal blocks."
         },
         {
          "k": "$1053 \\div 3$ brings back $351$."
@@ -1073,6 +1073,10 @@ window.UNITS.d7={
          "p": "Substitute the time."
         },
         {
+         "f": "[[geo auto | seg 0,2 12,2 | seg 0,0 12,0 | name -2,2 hours | name -2,0 km | seg 0,1.75 0,2.25 | seg 0,-0.25 0,0.25 | name 0,2.9 0 | name 0,-0.9 0 | seg 3,1.75 3,2.25 | seg 3,-0.25 3,0.25 | name 3,2.9 1 | name 3,-0.9 14 | seg 6,1.75 6,2.25 | seg 6,-0.25 6,0.25 | name 6,2.9 2 | name 6,-0.9 28 | seg 9,1.75 9,2.25 | seg 9,-0.25 9,0.25 | name 9,2.9 3 | name 9,-0.9 42 | seg 12,1.75 12,2.25 | seg 12,-0.25 12,0.25 | name 12,2.9 4 | name 12,-0.9 56]]",
+         "c": "Halfway from $3$ to $4$ hours is halfway from $42$ to $56$ km."
+        },
+        {
          "w": "$d = 14 \\times 3.5$",
          "r": "Use $t = 3.5$.",
          "m": "M1"
@@ -1089,10 +1093,6 @@ window.UNITS.d7={
           ]
          ],
          "y": "The expression is a set of instructions, and the values say what to apply them to."
-        },
-        {
-         "f": "[[geo auto | seg 0,2 12,2 | seg 0,0 12,0 | name -2,2 hours | name -2,0 km | seg 0,1.75 0,2.25 | seg 0,-0.25 0,0.25 | name 0,2.9 0 | name 0,-0.9 0 | seg 3,1.75 3,2.25 | seg 3,-0.25 3,0.25 | name 3,2.9 1 | name 3,-0.9 14 | seg 6,1.75 6,2.25 | seg 6,-0.25 6,0.25 | name 6,2.9 2 | name 6,-0.9 28 | seg 9,1.75 9,2.25 | seg 9,-0.25 9,0.25 | name 9,2.9 3 | name 9,-0.9 42 | seg 12,1.75 12,2.25 | seg 12,-0.25 12,0.25 | name 12,2.9 4 | name 12,-0.9 56]]",
-         "c": "Halfway from $3$ to $4$ hours is halfway from $42$ to $56$ km."
         },
         {
          "k": "$49$ sits between $42$ and $56$."

@@ -61,6 +61,7 @@ An $11$ by $7$ rectangle has a $3$ by $3$ square cut from one corner. What area 
 A glass pane is a parallelogram with area $1.8$ m² and base $1.5$ m.
 (a) [2] What is its height?
 ~plan The area is base times height, so work backwards.
+>> [[geo auto | poly 0,0 1.5,0 2,1.2 0.5,1.2 | dash 0.5,1.2 0.5,0 | rt 0.5,0 1.5,0 0.5,1.2 | side 1.5,0 0,0 1.5 m | name 0.6,0.55 h]] || The height $h$ meets the base at a right angle. It is not the slanted side.
 >> $1.8 \div 1.5$ || Undo the product. || M1
 >> $1.2$ m || Carry out the division. || A1
 ~rule Area of a parallelogram | $1.8 = 1.5h$
@@ -69,6 +70,7 @@ A glass pane is a parallelogram with area $1.8$ m² and base $1.5$ m.
 ?? abs(1.8/1.5-1.2)<1e-9
 (b) [2] The slanted sides are $1.3$ m. How much frame goes round the pane?
 ~plan Add the four sides.
+>> [[geo auto | poly 0,0 1.5,0 2,1.2 0.5,1.2 | side 1.5,0 0,0 1.5 m | side 2,1.2 1.5,0 1.3 m | side 0.5,1.2 2,1.2 1.5 m | side 0,0 0.5,1.2 1.3 m]] || The frame follows the four sides, so the height is not used.
 >> $2 \times 1.5 + 2 \times 1.3$ || Two of each side. || M1
 >> $5.6$ m || Work it out. || A1
 ~rule Perimeter of a rectangle | $2(1.5 + 1.3)$
@@ -118,15 +120,16 @@ A window is a trapezoid with parallel sides $40$ cm and $70$ cm, $50$ cm apart.
 A square has two opposite corners at $(2,3)$ and $(7,8)$.
 (a) [2] Give the other two corners.
 ~plan Take one coordinate from each known corner.
+>> [[plot -1 9 -1 10 | grid | seg 2,3 7,8 cc | guide 2,3 7,3 | guide 7,3 7,8 | guide 7,8 2,8 | guide 2,8 2,3 | open 7,3 2,8 | tag 2,3 sw (2, 3) | tag 7,8 ne (7, 8)]] || Join the two known corners. That is a diagonal, so the other corners are across and above.
 >> $(7, 3)$ || Across from the first corner. || A1
 >> $(2, 8)$ || Above the first corner. || A1
->> [[plot -1 9 -1 10 | grid | poly 2,3 7,3 7,8 2,8]] || The square drawn on a grid.
 ~rule Side length on a grid | both sides are $5$
 ~check All four sides measure five units.
 = $(7,3)$ and $(2,8)$
 ?? (7-2)==(8-3)==5
 (b) [1] Find its area.
 ~plan Square the side.
+>> [[plot -1 9 -1 10 | grid | poly 2,3 7,3 7,8 2,8 | name 4.5,2.3 5 | name 7.4,5.3 5]] || The finished square, with its side lengths.
 >> $25$ || $5 \times 5 = 25$. || A1
 ~rule Area of a rectangle | $5 \times 5$
 ~check Five rows of five squares fill it.
@@ -180,10 +183,10 @@ A kite is two triangles that share a $10$ cm base, with heights $9$ cm and $4$ c
 A room has corners $(0,0)$, $(6,0)$, $(6,4)$, $(3,4)$, $(3,6)$ and $(0,6)$. One unit is one meter.
 (a) [3] What is the floor area?
 ~plan Split the room into two rectangles.
+>> [[plot -1 8 -1 8 | grid | poly 0,0 6,0 6,4 3,4 3,6 0,6 | seg 0,4 3,4 | name 3,1.8 6 × 4 | name 1.5,4.8 3 × 2]] || Cut along $y = 4$. The upper part goes from $4$ up to $6$, so it is $2$ m high.
 >> $6 \times 4 = 24$ || The lower part. || M1
 >> $3 \times 2 = 6$ || The upper part. || M1
 >> $30$ m² || Add the parts. || A1
->> [[plot -1 8 -1 8 | grid | poly 0,0 6,0 6,4 3,4 3,6 0,6]] || The cut along $y = 4$ makes two rectangles.
 ~rule Composite area | $24 + 6$
 ~check A $6$ by $6$ square less a $3$ by $2$ corner is $30$.
 = $30$ m²

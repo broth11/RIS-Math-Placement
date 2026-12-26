@@ -1820,6 +1820,10 @@ window.UNITS.d5={
          "p": "Work out the discount and take it away."
         },
         {
+         "f": "[[geo auto | seg 0,2 12,2 | seg 0,0 12,0 | name -2,2 dollars | name -2,0 percent | seg 0,1.75 0,2.25 | seg 0,-0.25 0,0.25 | name 0,2.9 0 | name 0,-0.9 0% | seg 3,1.75 3,2.25 | seg 3,-0.25 3,0.25 | name 3,2.9 20 | name 3,-0.9 25% | seg 6,1.75 6,2.25 | seg 6,-0.25 6,0.25 | name 6,2.9 40 | name 6,-0.9 50% | seg 9,1.75 9,2.25 | seg 9,-0.25 9,0.25 | name 9,2.9 60 | name 9,-0.9 75% | seg 12,1.75 12,2.25 | seg 12,-0.25 12,0.25 | name 12,2.9 80 | name 12,-0.9 100%]]",
+         "c": "Split the price into quarters. Each tick is $25\\%$, or $20$ dollars."
+        },
+        {
          "w": "$0.25 \\times 80 = 20$ dollars",
          "r": "Discount.",
          "m": "M1"
@@ -1836,10 +1840,6 @@ window.UNITS.d5={
           ]
          ],
          "y": "Taking $p\\%$ of a number means taking that fraction of it."
-        },
-        {
-         "f": "[[geo auto | seg 0,2 12,2 | seg 0,0 12,0 | name -2,2 dollars | name -2,0 percent | seg 0,1.75 0,2.25 | seg 0,-0.25 0,0.25 | name 0,2.9 0 | name 0,-0.9 0% | seg 3,1.75 3,2.25 | seg 3,-0.25 3,0.25 | name 3,2.9 20 | name 3,-0.9 25% | seg 6,1.75 6,2.25 | seg 6,-0.25 6,0.25 | name 6,2.9 40 | name 6,-0.9 50% | seg 9,1.75 9,2.25 | seg 9,-0.25 9,0.25 | name 9,2.9 60 | name 9,-0.9 75% | seg 12,1.75 12,2.25 | seg 12,-0.25 12,0.25 | name 12,2.9 80 | name 12,-0.9 100%]]",
-         "c": "Each tick is a quarter of the price."
         },
         {
          "k": "Three quarters of eighty is sixty."

@@ -49,6 +49,10 @@ window.UNITS.d2={
        "p": "Write both fractions in twelfths."
       },
       {
+       "f": "[[geo auto | poly 0,-0 3,-0 3,1.4 0,1.4 | poly 3,-0 6,-0 6,1.4 3,1.4 | poly 6,-0 9,-0 9,1.4 6,1.4 | plain 9,-0 12,-0 12,1.4 9,1.4 | name 13.6,0.7 3/4 | poly 0,-2.2 2,-2.2 2,-0.8 0,-0.8 | plain 2,-2.2 4,-2.2 4,-0.8 2,-0.8 | plain 4,-2.2 6,-2.2 6,-0.8 4,-0.8 | plain 6,-2.2 8,-2.2 8,-0.8 6,-0.8 | plain 8,-2.2 10,-2.2 10,-0.8 8,-0.8 | plain 10,-2.2 12,-2.2 12,-0.8 10,-0.8 | name 13.6,-1.5 1/6 | poly 0,-4.4 1,-4.4 1,-3 0,-3 | poly 1,-4.4 2,-4.4 2,-3 1,-3 | poly 2,-4.4 3,-4.4 3,-3 2,-3 | poly 3,-4.4 4,-4.4 4,-3 3,-3 | poly 4,-4.4 5,-4.4 5,-3 4,-3 | poly 5,-4.4 6,-4.4 6,-3 5,-3 | poly 6,-4.4 7,-4.4 7,-3 6,-3 | poly 7,-4.4 8,-4.4 8,-3 7,-3 | poly 8,-4.4 9,-4.4 9,-3 8,-3 | poly 9,-4.4 10,-4.4 10,-3 9,-3 | poly 10,-4.4 11,-4.4 11,-3 10,-3 | plain 11,-4.4 12,-4.4 12,-3 11,-3 | name 13.6,-3.7 11/12]]",
+       "c": "The same bar cut into twelfths shows three quarters as $9$ pieces and one sixth as $2$ pieces."
+      },
+      {
        "w": "$\\dfrac{9}{12} + \\dfrac{2}{12} = \\dfrac{11}{12}$",
        "r": "Both pieces are now twelfths.",
        "rules": [
@@ -59,10 +63,6 @@ window.UNITS.d2={
         ]
        ],
        "y": "Only pieces of the same size can be counted together."
-      },
-      {
-       "f": "[[geo auto | poly 0,-0 3,-0 3,1.4 0,1.4 | poly 3,-0 6,-0 6,1.4 3,1.4 | poly 6,-0 9,-0 9,1.4 6,1.4 | plain 9,-0 12,-0 12,1.4 9,1.4 | name 13.6,0.7 3/4 | poly 0,-2.2 2,-2.2 2,-0.8 0,-0.8 | plain 2,-2.2 4,-2.2 4,-0.8 2,-0.8 | plain 4,-2.2 6,-2.2 6,-0.8 4,-0.8 | plain 6,-2.2 8,-2.2 8,-0.8 6,-0.8 | plain 8,-2.2 10,-2.2 10,-0.8 8,-0.8 | plain 10,-2.2 12,-2.2 12,-0.8 10,-0.8 | name 13.6,-1.5 1/6 | poly 0,-4.4 1,-4.4 1,-3 0,-3 | poly 1,-4.4 2,-4.4 2,-3 1,-3 | poly 2,-4.4 3,-4.4 3,-3 2,-3 | poly 3,-4.4 4,-4.4 4,-3 3,-3 | poly 4,-4.4 5,-4.4 5,-3 4,-3 | poly 5,-4.4 6,-4.4 6,-3 5,-3 | poly 6,-4.4 7,-4.4 7,-3 6,-3 | poly 7,-4.4 8,-4.4 8,-3 7,-3 | poly 8,-4.4 9,-4.4 9,-3 8,-3 | poly 9,-4.4 10,-4.4 10,-3 9,-3 | poly 10,-4.4 11,-4.4 11,-3 10,-3 | plain 11,-4.4 12,-4.4 12,-3 11,-3 | name 13.6,-3.7 11/12]]",
-       "c": "The three bars show three quarters, one sixth and the total."
       },
       {
        "k": "The total is just under $1$, as three quarters and a little more should be."
@@ -852,6 +852,10 @@ window.UNITS.d2={
        "p": "Multiply by the reciprocal of the divisor."
       },
       {
+       "f": "[[geo auto | poly 0,-0 3,-0 3,1.4 0,1.4 | poly 3,-0 6,-0 6,1.4 3,1.4 | poly 6,-0 9,-0 9,1.4 6,1.4 | plain 9,-0 12,-0 12,1.4 9,1.4 | name 13.6,0.7 3/4 | poly 0,-2.2 1.5,-2.2 1.5,-0.8 0,-0.8 | poly 1.5,-2.2 3,-2.2 3,-0.8 1.5,-0.8 | poly 3,-2.2 4.5,-2.2 4.5,-0.8 3,-0.8 | poly 4.5,-2.2 6,-2.2 6,-0.8 4.5,-0.8 | poly 6,-2.2 7.5,-2.2 7.5,-0.8 6,-0.8 | poly 7.5,-2.2 9,-2.2 9,-0.8 7.5,-0.8 | plain 9,-2.2 10.5,-2.2 10.5,-0.8 9,-0.8 | plain 10.5,-2.2 12,-2.2 12,-0.8 10.5,-0.8 | name 13.6,-1.5 6/8]]",
+       "c": "Cut the bar into eighths, then count how many fill three quarters."
+      },
+      {
        "w": "$\\dfrac34 \\times 8 = 6$",
        "r": "Turn the divisor over.",
        "rules": [
@@ -862,10 +866,6 @@ window.UNITS.d2={
         ]
        ],
        "y": "Dividing by $\\dfrac cd$ asks how many of them fit, which is the same as multiplying by $\\dfrac dc$."
-      },
-      {
-       "f": "[[geo auto | poly 0,-0 3,-0 3,1.4 0,1.4 | poly 3,-0 6,-0 6,1.4 3,1.4 | poly 6,-0 9,-0 9,1.4 6,1.4 | plain 9,-0 12,-0 12,1.4 9,1.4 | name 13.6,0.7 3/4 | poly 0,-2.2 1.5,-2.2 1.5,-0.8 0,-0.8 | poly 1.5,-2.2 3,-2.2 3,-0.8 1.5,-0.8 | poly 3,-2.2 4.5,-2.2 4.5,-0.8 3,-0.8 | poly 4.5,-2.2 6,-2.2 6,-0.8 4.5,-0.8 | poly 6,-2.2 7.5,-2.2 7.5,-0.8 6,-0.8 | poly 7.5,-2.2 9,-2.2 9,-0.8 7.5,-0.8 | plain 9,-2.2 10.5,-2.2 10.5,-0.8 9,-0.8 | plain 10.5,-2.2 12,-2.2 12,-0.8 10.5,-0.8 | name 13.6,-1.5 6/8]]",
-       "c": "Each small step is one eighth."
       },
       {
        "k": "Six pieces of an eighth give back three quarters."

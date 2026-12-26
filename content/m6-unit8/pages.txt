@@ -133,10 +133,10 @@ Find the surface area of the box.
 [[solid box 8 5 3 | w 8 cm | d 5 cm | h 3 cm]]
 (a) [3] Give your answer in cm².
 ~plan Work out three different rectangles and double the sum.
+>> [[geo auto | plain 0,0 8,0 8,3 0,3 | name 4,1.5 24 | plain 0,3 8,3 8,8 0,8 | name 4,5.5 40 | plain 0,8 8,8 8,11 0,11 | name 4,9.5 24 | plain 0,11 8,11 8,16 0,16 | name 4,13.5 40 | plain -3,3 0,3 0,8 -3,8 | name -1.5,5.5 15 | plain 8,3 11,3 11,8 8,8 | name 9.5,5.5 15]] || The net shows all six rectangles and their areas.
 >> $40 + 24 + 15 = 79$ || Areas of the top, front and side. || M1
 >> $2 \times 79 = 158$ || Each face has a partner. || M1
 >> $158$ cm² || State the units. || A1
->> [[geo auto | plain 0,0 8,0 8,3 0,3 | name 4,1.5 24 | plain 0,3 8,3 8,8 0,8 | name 4,5.5 40 | plain 0,8 8,8 8,11 0,11 | name 4,9.5 24 | plain 0,11 8,11 8,16 0,16 | name 4,13.5 40 | plain -3,3 0,3 0,8 -3,8 | name -1.5,5.5 15 | plain 8,3 11,3 11,8 8,8 | name 9.5,5.5 15]] || The net shows all six rectangles and their areas.
 ~rule Surface area of a prism | pairs of faces
 ~check Adding the six numbers on the net also gives $158$.
 = $158$ cm²
@@ -146,14 +146,15 @@ Find the surface area of the box.
 A prism is $10$ cm long. Its ends are right triangles with sides $3$ cm, $4$ cm and $5$ cm, with the right angle between the $3$ cm and $4$ cm sides.
 (a) [1] Find the area of one triangular end.
 ~plan The two short sides are the base and height.
+>> [[geo auto | poly 0,0 4,0 0,3 | rt 0,0 4,0 0,3 | side 4,0 0,0 4 cm | side 0,0 0,3 3 cm | side 0,3 4,0 5 cm]] || One end of the prism. The right angle is between the $3$ cm and $4$ cm sides.
 >> $\dfrac12 \times 3 \times 4 = 6$ cm² || Half of a $3$ by $4$ rectangle. || A1
->> [[geo auto | poly 0,0 4,0 0,3 | rt 4,0 0,0 0,3 | side 0,0 4,0 4 | side 0,3 0,0 3 | side 4,0 0,3 5]] || One end of the prism.
 ~rule Area of a triangle | $b = 4$, $h = 3$
 ~check Two of these triangles make a $12$ cm² rectangle.
 = $6$ cm²
 ?? 3*4/2==6
 (b) [2] Find the total surface area.
 ~plan There are two triangles and three rectangles.
+>> [[geo auto 330 200 | poly 0,0 12,0 12,10 0,10 | seg 3,0 3,10 | seg 7,0 7,10 | side 3,0 0,0 3 | side 7,0 3,0 4 | side 12,0 7,0 5 | side 12,10 12,0 10 cm]] || Unfold the three rectangles. Together they make one rectangle, $12$ cm by $10$ cm.
 >> $(3 + 4 + 5) \times 10 = 120$ || Each rectangle is $10$ cm long and as wide as one side. || M1
 >> $120 + 2 \times 6 = 132$ cm² || Add both ends. || A1
 ~rule Surface area of a prism | ends plus sides
@@ -165,6 +166,7 @@ A prism is $10$ cm long. Its ends are right triangles with sides $3$ cm, $4$ cm 
 An open box with no lid is $30$ cm long, $20$ cm wide and $10$ cm high.
 (a) [2] Find the area of cardboard needed.
 ~plan Count the base once and each wall, but not the top.
+>> [[geo auto 330 260 | poly 0,0 30,0 30,20 0,20 | plain 0,20 30,20 30,30 0,30 | plain 0,0 30,0 30,-10 0,-10 | plain 0,0 0,20 -10,20 -10,0 | plain 30,0 30,20 40,20 40,0 | name 15,9 30 × 20 | name 15,24 30 × 10 | name 15,-6 30 × 10 | name -5,9 20 × 10 | name 35,9 20 × 10]] || Unfold the box. The shaded base appears once, and there is no lid.
 >> $30 \times 20 + 2(30 \times 10) + 2(20 \times 10)$ || One base and two pairs of walls. || M1
 >> $600 + 600 + 400 = 1600$ cm² || Total the parts. || A1
 ~rule Surface area of a prism | without the top
@@ -229,9 +231,9 @@ A square pyramid has base edge $10$ m and slant height $13$ m.
 ?? 10*13/2==65
 (b) [2] Find the total surface area.
 ~plan Four triangles plus the square.
+>> [[geo auto | poly 0,0 10,0 10,10 0,10 | plain 0,0 10,0 5.0,-13 | plain 10,0 10,10 23,5.0 | plain 0,10 10,10 5.0,23 | plain 0,0 0,10 -13,5.0 | dash 5.0,0 5.0,-13 | name 5.0,5.0 10×10 | name 6.2,-5.85 13]] || The net: one square and four equal triangles.
 >> $4 \times 65 + 10 \times 10$ || The faces and the base. || M1
 >> $260 + 100 = 360$ m² || Add them. || A1
->> [[geo auto | poly 0,0 10,0 10,10 0,10 | plain 0,0 10,0 5.0,-13 | plain 10,0 10,10 23,5.0 | plain 0,10 10,10 5.0,23 | plain 0,0 0,10 -13,5.0 | dash 5.0,0 5.0,-13 | name 5.0,5.0 10×10 | name 6.2,-5.85 13]] || The net: one square and four equal triangles.
 ~rule Surface area of a pyramid | $b = 10$
 ~check Ten times thirteen doubled is $260$, plus the $100$ base.
 = $360$ m²
@@ -260,6 +262,7 @@ A square pyramid has base edge $5$ cm and slant height $9$ cm.
 A tent is a square pyramid with no floor. The base edge is $2.4$ m and the slant height is $2$ m.
 (a) [2] Find the area of fabric needed.
 ~plan Only the four triangles use fabric.
+>> [[geo auto | poly 0,0 2.4,0 1.2,2 | dash 1.2,2 1.2,0 | rt 1.2,0 2.4,0 1.2,2 | side 2.4,0 0,0 2.4 m | name 1.42,0.7 2 m]] || One of the four equal faces. The slant height is the height of this triangle.
 >> $4 \times \dfrac12 \times 2.4 \times 2$ || No floor, so no square. || M1
 >> $9.6$ m² || Each face is $2.4$ m². || A1
 ~rule Surface area of a pyramid | triangles only

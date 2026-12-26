@@ -1284,6 +1284,10 @@ window.UNITS.d4={
        "p": "Find the two side lengths."
       },
       {
+       "f": "[[plot -1 9 -1 7 | grid | poly 1,2 7,2 7,5 1,5 | name 4,1.4 6 | name 7.4,3.3 3]]",
+       "c": "Plot the corners and join them. Then read the two side lengths."
+      },
+      {
        "w": "$7 - 1 = 6$ and $5 - 2 = 3$, so $6 \\times 3 = 18$",
        "r": "Lengths, then product.",
        "rules": [
@@ -1294,10 +1298,6 @@ window.UNITS.d4={
         ]
        ],
        "y": "Only one coordinate changes along the side, so their gap is its length."
-      },
-      {
-       "f": "[[plot -1 9 -1 7 | grid | poly 1,2 7,2 7,5 1,5]]",
-       "c": "The rectangle on the grid."
       },
       {
        "k": "The grid shows three rows of six unit squares."
@@ -1341,6 +1341,10 @@ window.UNITS.d4={
        "p": "Find one side, then take four of them."
       },
       {
+       "f": "[[plot -1 10 -1 8 | grid | poly 3,1 8,1 8,6 3,6 | name 5.5,0.4 5 | name 8.4,3.3 5]]",
+       "c": "Plot the corners and join them. All four sides are $5$ long."
+      },
+      {
        "w": "$8 - 3 = 5$, so $4 \\times 5 = 20$",
        "r": "All sides are equal.",
        "rules": [
@@ -1375,6 +1379,10 @@ window.UNITS.d4={
          "p": "Subtract the coordinate that changes."
         },
         {
+         "f": "[[plot -1 11 -1 6 | grid | poly 2,1 9,1 9,4 2,4 | pt 2,1 sw A | pt 9,1 se B | pt 9,4 ne C | pt 2,4 nw D]]",
+         "c": "$AB$ lies along a row, so only $x$ changes. $BC$ lies along a column, so only $y$ changes."
+        },
+        {
          "w": "$AB = 9 - 2 = 7$",
          "r": "Only $x$ changes.",
          "m": "A1"
@@ -1407,6 +1415,10 @@ window.UNITS.d4={
          "p": "Multiply the sides."
         },
         {
+         "f": "[[plot -1 11 -1 6 | grid | poly 2,1 9,1 9,4 2,4 | pt 2,1 sw A | pt 9,1 se B | pt 9,4 ne C | pt 2,4 nw D | name 5.5,0.4 7 | name 9.4,2.3 3]]",
+         "c": "Write the two lengths on the sides."
+        },
+        {
          "w": "$21$",
          "r": "$7 \\times 3 = 21$.",
          "m": "A1",
@@ -1418,10 +1430,6 @@ window.UNITS.d4={
           ]
          ],
          "y": "The unit squares fit in $w$ rows of $l$ squares each."
-        },
-        {
-         "f": "[[plot -1 11 -1 6 | grid | poly 2,1 9,1 9,4 2,4 | pt 2,1 s A(2, 1) | pt 9,1 s B(9, 1) | pt 9,4 n C(9, 4) | pt 2,4 n D(2, 4)]]",
-         "c": "The rectangle drawn."
         },
         {
          "k": "Three rows of seven squares give twenty one."
@@ -1447,6 +1455,10 @@ window.UNITS.d4={
        "sol": [
         {
          "p": "Subtract the two $x$ values."
+        },
+        {
+         "f": "[[plot -1 9 -1 8 | grid | poly 1,1 7,1 4,6 | pt 1,1 s (1, 1) | pt 7,1 s (7, 1) | pt 4,6 n (4, 6)]]",
+         "c": "The flat side joins the two points with $y = 1$."
         },
         {
          "w": "$7 - 1 = 6$",
@@ -1476,6 +1488,10 @@ window.UNITS.d4={
          "p": "The flat side is the base and the rise to the top is the height."
         },
         {
+         "f": "[[plot -1 9 -1 8 | grid | poly 1,1 7,1 4,6 | guide 4,6 4,1 | name 4.4,2.8 5 | name 4,0.3 6]]",
+         "c": "Drop the height from the top corner straight down to the base."
+        },
+        {
          "w": "$6 - 1 = 5$",
          "r": "The top is five units above the base.",
          "m": "M1"
@@ -1497,10 +1513,6 @@ window.UNITS.d4={
           ]
          ],
          "y": "A triangle is half of a rectangle with the same base and height."
-        },
-        {
-         "f": "[[plot -1 9 -1 8 | grid | poly 1,1 7,1 4,6 | pt 1,1 s (1, 1) | pt 7,1 s (7, 1) | pt 4,6 n (4, 6)]]",
-         "c": "The height meets the base at right angles."
         },
         {
          "k": "A $6$ by $5$ box holds thirty, and the triangle is half."
@@ -2515,6 +2527,10 @@ window.UNITS.d4={
        "p": "Find the two sides from the coordinates."
       },
       {
+       "f": "[[plot -1 12 -1 7 | grid | poly 2,2 10,2 10,5 2,5 | name 6,1.4 8 | name 10.4,3.3 3]]",
+       "c": "Plot the corners, join them, and write the lengths on the sides."
+      },
+      {
        "w": "$10 - 2 = 8$ and $5 - 2 = 3$",
        "r": "Subtract coordinates.",
        "m": "M1"
@@ -2558,10 +2574,6 @@ window.UNITS.d4={
         ]
        ],
        "y": "The unit squares fit in $w$ rows of $l$ squares each."
-      },
-      {
-       "f": "[[plot -1 12 -1 7 | grid | poly 2,2 10,2 10,5 2,5]]",
-       "c": "The rectangle on the grid."
       },
       {
        "k": "Three rows of eight make twenty four squares."
@@ -2750,6 +2762,10 @@ window.UNITS.d4={
        "p": "Split it into a rectangle and a triangle."
       },
       {
+       "f": "[[plot -1 11 -1 10 | grid | poly 1,1 9,1 9,4 5,8 1,4 | seg 1,4 9,4 | guide 5,8 5,4 | name 5.4,5.4 4 | name 7,3.3 8 | name 8.6,2.3 3]]",
+       "c": "Cut along $y = 4$. The base of the triangle is the top of the rectangle, and its height goes from $4$ up to $8$."
+      },
+      {
        "w": "Rectangle $8 \\times 3 = 24$",
        "r": "Below the line $y = 4$.",
        "m": "M1"
@@ -2771,10 +2787,6 @@ window.UNITS.d4={
         ]
        ],
        "y": "Parts that do not overlap cover the shape once each."
-      },
-      {
-       "f": "[[plot -1 11 -1 10 | grid | poly 1,1 9,1 9,4 5,8 1,4]]",
-       "c": "The dashed idea is the line $y = 4$ between the parts."
       },
       {
        "k": "A box $8$ by $7$ holds $56$ and two top corners of $8$ are missing."
@@ -3121,6 +3133,10 @@ window.UNITS.d4={
        "p": "The area is base times height, so work backwards."
       },
       {
+       "f": "[[geo auto | poly 0,0 1.5,0 2,1.2 0.5,1.2 | dash 0.5,1.2 0.5,0 | rt 0.5,0 1.5,0 0.5,1.2 | side 1.5,0 0,0 1.5 m | name 0.6,0.55 h]]",
+       "c": "The height $h$ meets the base at a right angle. It is not the slanted side."
+      },
+      {
        "w": "$1.8 \\div 1.5$",
        "r": "Undo the product.",
        "m": "M1"
@@ -3151,6 +3167,10 @@ window.UNITS.d4={
      "sol": [
       {
        "p": "Add the four sides."
+      },
+      {
+       "f": "[[geo auto | poly 0,0 1.5,0 2,1.2 0.5,1.2 | side 1.5,0 0,0 1.5 m | side 2,1.2 1.5,0 1.3 m | side 0.5,1.2 2,1.2 1.5 m | side 0,0 0.5,1.2 1.3 m]]",
+       "c": "The frame follows the four sides, so the height is not used."
       },
       {
        "w": "$2 \\times 1.5 + 2 \\times 1.3$",
@@ -3351,6 +3371,10 @@ window.UNITS.d4={
        "p": "Take one coordinate from each known corner."
       },
       {
+       "f": "[[plot -1 9 -1 10 | grid | seg 2,3 7,8 cc | guide 2,3 7,3 | guide 7,3 7,8 | guide 7,8 2,8 | guide 2,8 2,3 | open 7,3 2,8 | tag 2,3 sw (2, 3) | tag 7,8 ne (7, 8)]]",
+       "c": "Join the two known corners. That is a diagonal, so the other corners are across and above."
+      },
+      {
        "w": "$(7, 3)$",
        "r": "Across from the first corner.",
        "m": "A1"
@@ -3369,10 +3393,6 @@ window.UNITS.d4={
        "y": "Only one coordinate changes along the side, so their gap is its length."
       },
       {
-       "f": "[[plot -1 9 -1 10 | grid | poly 2,3 7,3 7,8 2,8]]",
-       "c": "The square drawn on a grid."
-      },
-      {
        "k": "All four sides measure five units."
       }
      ],
@@ -3385,6 +3405,10 @@ window.UNITS.d4={
      "sol": [
       {
        "p": "Square the side."
+      },
+      {
+       "f": "[[plot -1 9 -1 10 | grid | poly 2,3 7,3 7,8 2,8 | name 4.5,2.3 5 | name 7.4,5.3 5]]",
+       "c": "The finished square, with its side lengths."
       },
       {
        "w": "$25$",
@@ -3591,6 +3615,10 @@ window.UNITS.d4={
        "p": "Split the room into two rectangles."
       },
       {
+       "f": "[[plot -1 8 -1 8 | grid | poly 0,0 6,0 6,4 3,4 3,6 0,6 | seg 0,4 3,4 | name 3,1.8 6 × 4 | name 1.5,4.8 3 × 2]]",
+       "c": "Cut along $y = 4$. The upper part goes from $4$ up to $6$, so it is $2$ m high."
+      },
+      {
        "w": "$6 \\times 4 = 24$",
        "r": "The lower part.",
        "m": "M1"
@@ -3612,10 +3640,6 @@ window.UNITS.d4={
         ]
        ],
        "y": "Parts that do not overlap cover the shape once each."
-      },
-      {
-       "f": "[[plot -1 8 -1 8 | grid | poly 0,0 6,0 6,4 3,4 3,6 0,6]]",
-       "c": "The cut along $y = 4$ makes two rectangles."
       },
       {
        "k": "A $6$ by $6$ square less a $3$ by $2$ corner is $30$."

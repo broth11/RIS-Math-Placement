@@ -57,6 +57,7 @@ A prism has a seven-sided base.
 A block is $12$ cm long, $5$ cm wide and $2$ cm high.
 (a) [3] All faces except the bottom are painted. Find the painted area.
 ~plan Take the bottom from the full surface.
+>> [[solid box 12 5 2 | w 12 cm | d 5 cm | h 2 cm]] || Sketch the block. Its faces come in pairs: $12 \times 5$, $12 \times 2$ and $5 \times 2$.
 >> $2(60 + 24 + 10) = 188$ || The whole surface first. || M1
 >> $188 - 60$ || Remove the bottom face. || M1
 >> $128$ cm² || What gets paint. || A1
@@ -69,10 +70,10 @@ A block is $12$ cm long, $5$ cm wide and $2$ cm high.
 The net of a square pyramid has a square of side $7$ cm with a triangle of height $6$ cm on each side.
 (a) [3] Find the surface area.
 ~plan Add the square and the four triangles of the net.
+>> [[geo auto | poly 0,0 7,0 7,7 0,7 | plain 0,0 7,0 3.5,-6 | plain 7,0 7,7 13,3.5 | plain 0,7 7,7 3.5,13 | plain 0,0 0,7 -6,3.5 | dash 3.5,0 3.5,-6 | name 3.5,3.5 7×7 | name 4.7,-2.7 6]] || One square and four equal triangles.
 >> $7 \times 7 = 49$ || The middle square. || M1
 >> $4 \times \dfrac12 \times 7 \times 6 = 84$ || The four flaps. || M1
 >> $133$ cm² || Total area of the net. || A1
->> [[geo auto | poly 0,0 7,0 7,7 0,7 | plain 0,0 7,0 3.5,-6 | plain 7,0 7,7 13,3.5 | plain 0,7 7,7 3.5,13 | plain 0,0 0,7 -6,3.5 | dash 3.5,0 3.5,-6 | name 3.5,3.5 7×7 | name 4.7,-2.7 6]] || The triangle height is the slant height.
 ~rule Surface area of a pyramid | $b = 7$, $s = 6$
 ~check Each flap is $21$, and $49 + 4 \times 21$ is $133$.
 = $133$ cm²
@@ -92,6 +93,7 @@ A cereal box is $\dfrac14$ m long, $\dfrac15$ m wide and $\dfrac{3}{10}$ m tall.
 A prism has square ends of side $3$ cm and is $8$ cm long.
 (a) [2] State its numbers of faces and edges.
 ~plan A square end has four sides.
+>> [[solid box 8 3 3 | w 8 cm | d 3 cm | h 3 cm]] || The two ends are squares. Four rectangles join them.
 >> $6$ faces || Two squares and four rectangles. || A1
 >> $12$ edges || Four per end and four joining. || A1
 ~rule Counting a prism | $n = 4$

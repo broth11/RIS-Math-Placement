@@ -1556,6 +1556,10 @@ window.UNITS.d1={
        "p": "Multiply the primes they share."
       },
       {
+       "f": "[[geo auto | circ -1.4,0 2.6 | circ 1.4,0 2.6 | name -2.7,0 2 | name 0,0 2, 2, 3 | name 2.7,0 3 | name -2.6,3.1 24 | name 2.6,3.1 36]]",
+       "c": "Put the primes of each number in a circle. The overlap holds the primes both numbers have."
+      },
+      {
        "w": "$2^2 \\times 3 = 12$",
        "r": "Take the shared primes.",
        "rules": [
@@ -1566,10 +1570,6 @@ window.UNITS.d1={
         ]
        ],
        "y": "Taking every prime the numbers share builds the largest shared divisor."
-      },
-      {
-       "f": "[[geo auto | circ -1.4,0 2.6 | circ 1.4,0 2.6 | name -2.7,0 2 | name 0,0 2, 2, 3 | name 2.7,0 3 | name -2.6,3.1 24 | name 2.6,3.1 36]]",
-       "c": "The overlap holds the primes both numbers have."
       },
       {
        "k": "Both splits, $24 = 12 \\times 2$ and $36 = 12 \\times 3$, leave factors with nothing in common."

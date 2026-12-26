@@ -103,9 +103,9 @@ One diver is at $-14$ m and another at $-9$ m.
 A square has corners $A(-3, 2)$, $B(1, 2)$ and $C(1, -2)$.
 (a) [2] Find the fourth corner $D$.
 ~plan Match the $x$-value of $A$ with the $y$-value of $C$.
+>> [[plot -5 5 -5 5 | grid | seg -3,2 1,2 cc | seg 1,2 1,-2 cc | guide 1,-2 -3,-2 | guide -3,-2 -3,2 | open -3,-2 | tag -3,2 nw A | tag 1,2 ne B | tag 1,-2 se C | tag -3,-2 sw D]] || $D$ is straight below $A$ and straight across from $C$.
 >> $x = -3$ and $y = -2$ || Line up the corner. || M1
 >> $D(-3, -2)$ || State it. || A1
->> [[plot -5 5 -5 5 | grid | poly -3,2 1,2 1,-2 -3,-2 | pt -3,2 n A | pt 1,2 n B | pt 1,-2 s C | pt -3,-2 s D]] || The square drawn.
 ~rule Quadrants | $(-,-)$
 ~check All four sides are the same length.
 = $(-3, -2)$

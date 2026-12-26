@@ -118,6 +118,7 @@ The side of a ramp is a trapezoid with parallel edges $1.2$ m and $3.6$ m, $2$ m
 A rectangle has corners $(2,2)$, $(10,2)$, $(10,5)$ and $(2,5)$.
 (a) [2] Find its perimeter.
 ~plan Find the two sides from the coordinates.
+>> [[plot -1 12 -1 7 | grid | poly 2,2 10,2 10,5 2,5 | name 6,1.4 8 | name 10.4,3.3 3]] || Plot the corners, join them, and write the lengths on the sides.
 >> $10 - 2 = 8$ and $5 - 2 = 3$ || Subtract coordinates. || M1
 >> $22$ || $2 \times 8 + 2 \times 3 = 22$. || A1
 ~rule Side length on a grid | $8$ and $3$
@@ -127,7 +128,6 @@ A rectangle has corners $(2,2)$, $(10,2)$, $(10,5)$ and $(2,5)$.
 (b) [1] Find its area.
 ~plan Multiply the sides.
 >> $24$ || $8 \times 3 = 24$. || A1
->> [[plot -1 12 -1 7 | grid | poly 2,2 10,2 10,5 2,5]] || The rectangle on the grid.
 ~rule Area of a rectangle | $8 \times 3$
 ~check Three rows of eight make twenty four squares.
 = $24$
@@ -176,10 +176,10 @@ A parallelogram has area $72$ cm² and base $12$ cm.
 A field has corners $(1,1)$, $(9,1)$, $(9,4)$, $(5,8)$ and $(1,4)$.
 (a) [3] Find its area in square units.
 ~plan Split it into a rectangle and a triangle.
+>> [[plot -1 11 -1 10 | grid | poly 1,1 9,1 9,4 5,8 1,4 | seg 1,4 9,4 | guide 5,8 5,4 | name 5.4,5.4 4 | name 7,3.3 8 | name 8.6,2.3 3]] || Cut along $y = 4$. The base of the triangle is the top of the rectangle, and its height goes from $4$ up to $8$.
 >> Rectangle $8 \times 3 = 24$ || Below the line $y = 4$. || M1
 >> Triangle $\dfrac12 \times 8 \times 4 = 16$ || Above the line. || M1
 >> $40$ || Add the two parts. || A1
->> [[plot -1 11 -1 10 | grid | poly 1,1 9,1 9,4 5,8 1,4]] || The dashed idea is the line $y = 4$ between the parts.
 ~rule Composite area | $24 + 16$
 ~check A box $8$ by $7$ holds $56$ and two top corners of $8$ are missing.
 = $40$

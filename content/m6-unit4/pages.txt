@@ -310,8 +310,8 @@ What is the area of the rectangle with corners $(1, 2)$, $(7, 2)$, $(7, 5)$ and 
 - $9$ :: That is half. ::: Halved.
 - $24$ :: Check each side. ::: Miscounted a side.
 ~plan Find the two side lengths.
+>> [[plot -1 9 -1 7 | grid | poly 1,2 7,2 7,5 1,5 | name 4,1.4 6 | name 7.4,3.3 3]] || Plot the corners and join them. Then read the two side lengths.
 >> $7 - 1 = 6$ and $5 - 2 = 3$, so $6 \times 3 = 18$ || Lengths, then product.
->> [[plot -1 9 -1 7 | grid | poly 1,2 7,2 7,5 1,5]] || The rectangle on the grid.
 ~rule Side length on a grid | $6$ across and $3$ up
 ~check The grid shows three rows of six unit squares.
 ?? (7-1)*(5-2)==18
@@ -323,6 +323,7 @@ What is the perimeter of the square with corners $(3, 1)$, $(8, 1)$, $(8, 6)$ an
 - $10$ :: Count all four sides. ::: Used two sides.
 - $36$ :: Subtract before adding. ::: Added coordinates.
 ~plan Find one side, then take four of them.
+>> [[plot -1 10 -1 8 | grid | poly 3,1 8,1 8,6 3,6 | name 5.5,0.4 5 | name 8.4,3.3 5]] || Plot the corners and join them. All four sides are $5$ long.
 >> $8 - 3 = 5$, so $4 \times 5 = 20$ || All sides are equal.
 ~rule Side length on a grid | $5$ units
 ~check Five across and five up repeat twice.
@@ -332,6 +333,7 @@ What is the perimeter of the square with corners $(3, 1)$, $(8, 1)$, $(8, 6)$ an
 A rectangle has corners $A(2, 1)$, $B(9, 1)$, $C(9, 4)$ and $D(2, 4)$.
 (a) [2] Find the lengths of $AB$ and $BC$.
 ~plan Subtract the coordinate that changes.
+>> [[plot -1 11 -1 6 | grid | poly 2,1 9,1 9,4 2,4 | pt 2,1 sw A | pt 9,1 se B | pt 9,4 ne C | pt 2,4 nw D]] || $AB$ lies along a row, so only $x$ changes. $BC$ lies along a column, so only $y$ changes.
 >> $AB = 9 - 2 = 7$ || Only $x$ changes. || A1
 >> $BC = 4 - 1 = 3$ || Only $y$ changes. || A1
 ~rule Side length on a grid | $A$ to $B$, then $B$ to $C$
@@ -340,8 +342,8 @@ A rectangle has corners $A(2, 1)$, $B(9, 1)$, $C(9, 4)$ and $D(2, 4)$.
 ?? 9-2==7 and 4-1==3
 (b) [1] Find the area.
 ~plan Multiply the sides.
+>> [[plot -1 11 -1 6 | grid | poly 2,1 9,1 9,4 2,4 | pt 2,1 sw A | pt 9,1 se B | pt 9,4 ne C | pt 2,4 nw D | name 5.5,0.4 7 | name 9.4,2.3 3]] || Write the two lengths on the sides.
 >> $21$ || $7 \times 3 = 21$. || A1
->> [[plot -1 11 -1 6 | grid | poly 2,1 9,1 9,4 2,4 | pt 2,1 s A(2, 1) | pt 9,1 s B(9, 1) | pt 9,4 n C(9, 4) | pt 2,4 n D(2, 4)]] || The rectangle drawn.
 ~rule Area of a rectangle | $7 \times 3$
 ~check Three rows of seven squares give twenty one.
 = $21$
@@ -351,6 +353,7 @@ A rectangle has corners $A(2, 1)$, $B(9, 1)$, $C(9, 4)$ and $D(2, 4)$.
 A triangle has corners $(1, 1)$, $(7, 1)$ and $(4, 6)$.
 (a) [1] How long is the flat side?
 ~plan Subtract the two $x$ values.
+>> [[plot -1 9 -1 8 | grid | poly 1,1 7,1 4,6 | pt 1,1 s (1, 1) | pt 7,1 s (7, 1) | pt 4,6 n (4, 6)]] || The flat side joins the two points with $y = 1$.
 >> $7 - 1 = 6$ || The side lies along one row. || A1
 ~rule Side length on a grid | the two points with $y = 1$
 ~check Six steps across join them.
@@ -358,10 +361,10 @@ A triangle has corners $(1, 1)$, $(7, 1)$ and $(4, 6)$.
 ?? 7-1==6
 (b) [3] Find the area of the triangle.
 ~plan The flat side is the base and the rise to the top is the height.
+>> [[plot -1 9 -1 8 | grid | poly 1,1 7,1 4,6 | guide 4,6 4,1 | name 4.4,2.8 5 | name 4,0.3 6]] || Drop the height from the top corner straight down to the base.
 >> $6 - 1 = 5$ || The top is five units above the base. || M1
 >> $\dfrac12 \times 6 \times 5$ || Half base times height. || M1
 >> $15$ || Work it out. || A1
->> [[plot -1 9 -1 8 | grid | poly 1,1 7,1 4,6 | pt 1,1 s (1, 1) | pt 7,1 s (7, 1) | pt 4,6 n (4, 6)]] || The height meets the base at right angles.
 ~rule Area of a triangle | $b = 6$, $h = 5$
 ~check A $6$ by $5$ box holds thirty, and the triangle is half.
 = $15$

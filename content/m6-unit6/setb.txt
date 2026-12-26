@@ -96,9 +96,9 @@ Three points are shown.
 A number is $4$ units from $-1$ on a number line.
 (a) [2] Find both possible numbers.
 ~plan Go four each way.
+>> [[geo auto | arr 0,0 14.6,0 | arr 0,0 -0.6,0 | seg 0,-0.2 0,0.2 | name 0,-0.85 −6 | seg 1.4,-0.2 1.4,0.2 | name 1.4,-0.85 −5 | seg 2.8,-0.2 2.8,0.2 | name 2.8,-0.85 −4 | seg 4.2,-0.2 4.2,0.2 | name 4.2,-0.85 −3 | seg 5.6,-0.2 5.6,0.2 | name 5.6,-0.85 −2 | seg 7,-0.2 7,0.2 | name 7,-0.85 −1 | seg 8.4,-0.2 8.4,0.2 | name 8.4,-0.85 0 | seg 9.8,-0.2 9.8,0.2 | name 9.8,-0.85 1 | seg 11.2,-0.2 11.2,0.2 | name 11.2,-0.85 2 | seg 12.6,-0.2 12.6,0.2 | name 12.6,-0.85 3 | seg 14,-0.2 14,0.2 | name 14,-0.85 4 | dot 1.4,0 | name 1.4,0.9 −5 | dot 7,0 | name 7,0.9 −1 | dot 12.6,0 | name 12.6,0.9 3]] || Mark $-1$, then count four steps each way.
 >> $-1 + 4 = 3$ || Move right. || M1
 >> $3$ and $-5$ || Move left as well. || A1
->> [[geo auto | arr 0,0 14.6,0 | arr 0,0 -0.6,0 | seg 0,-0.2 0,0.2 | name 0,-0.85 −6 | seg 1.4,-0.2 1.4,0.2 | name 1.4,-0.85 −5 | seg 2.8,-0.2 2.8,0.2 | name 2.8,-0.85 −4 | seg 4.2,-0.2 4.2,0.2 | name 4.2,-0.85 −3 | seg 5.6,-0.2 5.6,0.2 | name 5.6,-0.85 −2 | seg 7,-0.2 7,0.2 | name 7,-0.85 −1 | seg 8.4,-0.2 8.4,0.2 | name 8.4,-0.85 0 | seg 9.8,-0.2 9.8,0.2 | name 9.8,-0.85 1 | seg 11.2,-0.2 11.2,0.2 | name 11.2,-0.85 2 | seg 12.6,-0.2 12.6,0.2 | name 12.6,-0.85 3 | seg 14,-0.2 14,0.2 | name 14,-0.85 4 | dot 1.4,0 | name 1.4,0.9 −5 | dot 7,0 | name 7,0.9 −1 | dot 12.6,0 | name 12.6,0.9 3]] || Four steps either side of $-1$.
 ~rule Distance on a number line | two directions
 ~check Both answers are four steps away.
 = $3$ and $-5$
@@ -132,6 +132,7 @@ A point $(a, b)$ has $a < 0$ and $b > 0$.
 Point $T$ is at $(2, -3)$.
 (a) [2] Reflect $T$ in the $x$-axis and then in the $y$-axis.
 ~plan Change one sign each time.
+>> [[plot -5 5 -4 4 | grid | arr 2,-3 2,2.8 | arr 2,3 -1.8,3 | pt 2,-3 se T | pt 2,3 ne 1st | pt -2,3 nw 2nd]] || Up across the $x$-axis first, then left across the $y$-axis.
 >> $(2, 3)$ || Flip $y$ first. || M1
 >> $(-2, 3)$ || Then flip $x$. || A1
 ~rule Reflecting a point | both axes
@@ -140,6 +141,7 @@ Point $T$ is at $(2, -3)$.
 ?? (-2, -(-3))==(-2,3)
 (b) [1] How far is $T$ from its reflection in the $x$-axis?
 ~plan The two points differ in $y$ only.
+>> [[plot -5 5 -4 4 | grid | guide 2,-3 2,3 | pt 2,-3 se T | pt 2,3 ne (2, 3) | name 2.4,1.3 3 | name 2.4,-1.7 3]] || Three units on each side of the axis.
 >> $6$ units || $3 + 3 = 6$. || A1
 ~rule Distance on a number line | $|3 - (-3)|$
 ~check Three to the axis and three more.

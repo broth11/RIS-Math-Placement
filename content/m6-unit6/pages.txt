@@ -205,8 +205,8 @@ Which numbers satisfy $|x| = 6$?
 - $-6$ only :: There is one on each side. ::: Forgot the positive.
 - $0$ and $6$ :: Zero is no distance from zero. ::: Added zero.
 ~plan Find all points six from zero.
->> $x = 6$ or $x = -6$ || One on each side.
 >> [[geo auto | arr 0,0 14.6,0 | arr 0,0 -0.6,0 | seg 0,-0.2 0,0.2 | name 0,-0.85 −7 | seg 1,-0.2 1,0.2 | name 1,-0.85 −6 | seg 2,-0.2 2,0.2 | name 2,-0.85 −5 | seg 3,-0.2 3,0.2 | name 3,-0.85 −4 | seg 4,-0.2 4,0.2 | name 4,-0.85 −3 | seg 5,-0.2 5,0.2 | name 5,-0.85 −2 | seg 6,-0.2 6,0.2 | name 6,-0.85 −1 | seg 7,-0.2 7,0.2 | name 7,-0.85 0 | seg 8,-0.2 8,0.2 | name 8,-0.85 1 | seg 9,-0.2 9,0.2 | name 9,-0.85 2 | seg 10,-0.2 10,0.2 | name 10,-0.85 3 | seg 11,-0.2 11,0.2 | name 11,-0.85 4 | seg 12,-0.2 12,0.2 | name 12,-0.85 5 | seg 13,-0.2 13,0.2 | name 13,-0.85 6 | seg 14,-0.2 14,0.2 | name 14,-0.85 7 | dot 1,0 | name 1,0.9 −6 | dot 13,0 | name 13,0.9 6]] || The two points are the same distance out.
+>> $x = 6$ or $x = -6$ || One on each side.
 ~rule Absolute value | two points
 ~check Both give a distance of six.
 ?? abs(6)==abs(-6)==6
@@ -270,8 +270,8 @@ In which quadrant is $(-3, 5)$?
 - III :: The $y$-value is positive. ::: Gave both signs as negative.
 - IV :: That is right and down. ::: Swapped the signs.
 ~plan Read the two signs.
->> $(-,+)$ is quadrant II || Match the signs.
 >> [[plot -6 6 -6 6 | grid | pt -3,5 n (−3, 5)]] || The point $(-3, 5)$ is left of the $y$-axis and above the $x$-axis.
+>> $(-,+)$ is quadrant II || Match the signs.
 ~rule Quadrants | $(-,+)$
 ~check Three left and five up from the origin.
 ?? -3<0<5
@@ -325,6 +325,7 @@ Points $B$ and $C$ are shown.
 The school is at $(0, 0)$. The library is $4$ blocks east and $2$ blocks south.
 (a) [2] What are the library's coordinates?
 ~plan East is positive $x$ and south is negative $y$.
+>> [[plot -6 6 -6 6 | grid | arr 0,0 4,0 | arr 4,0 4,-2 | pt 0,0 nw school | pt 4,-2 se library]] || Four blocks right for east, then two down for south.
 >> $x = 4$ and $y = -2$ || East is positive, south is negative. || M1
 >> $(4, -2)$ || State the point. || A1
 ~rule Quadrants | IV
@@ -333,9 +334,9 @@ The school is at $(0, 0)$. The library is $4$ blocks east and $2$ blocks south.
 ?? 4>0>-2
 (b) [2] The gym is $3$ blocks west of the library. Where is it?
 ~plan West changes only the $x$-value.
+>> [[plot -6 6 -6 6 | grid | arr 4,-2 1,-2 | pt 0,0 nw school | pt 4,-2 se library | pt 1,-2 s gym]] || West is to the left, along the same row.
 >> $x = 4 - 3 = 1$ || Move three to the left. || M1
 >> $(1, -2)$ || The $y$-value stays. || A1
->> [[plot -6 6 -6 6 | grid | pt 0,0 n school | pt 4,-2 s library | pt 1,-2 s gym]] || School, library and gym on the grid.
 ~rule Distance on a number line | three units left
 ~check It stays two blocks south, so only the first value changed.
 = $(1, -2)$
@@ -345,9 +346,9 @@ The school is at $(0, 0)$. The library is $4$ blocks east and $2$ blocks south.
 Three corners of a rectangle are $P(-2, 3)$, $Q(3, 3)$ and $R(3, -1)$.
 (a) [2] Find the fourth corner.
 ~plan Let $S$ be the missing corner, with the $x$-value of $P$ and the $y$-value of $R$.
+>> [[plot -6 6 -6 6 | grid | seg -2,3 3,3 cc | seg 3,3 3,-1 cc | guide 3,-1 -2,-1 | guide -2,-1 -2,3 | open -2,-1 | tag -2,3 nw P | tag 3,3 ne Q | tag 3,-1 se R | tag -2,-1 sw S]] || $S$ is straight below $P$ and straight across from $R$.
 >> $x = -2$ and $y = -1$ || Line up with the other corners. || M1
 >> $S(-2, -1)$ || State the point. || A1
->> [[plot -6 6 -6 6 | grid | poly -2,3 3,3 3,-1 -2,-1 | pt -2,3 n P | pt 3,3 n Q | pt 3,-1 s R | pt -2,-1 s S]] || The completed rectangle.
 ~rule Quadrants | $(-,-)$
 ~check The sides are level or upright, as a rectangle needs.
 = $(-2, -1)$
@@ -390,8 +391,8 @@ How far apart are $(-2, 5)$ and $(-2, -3)$?
 - $-8$ :: A distance is positive. ::: Kept a sign.
 - $4$ :: Only the $y$-values differ. ::: Used the $x$-value.
 ~plan Count from one to the other along the upright line.
->> $5$ units above and $3$ below make $8$ || Cross the $x$-axis.
 >> [[plot -6 6 -6 6 | grid | poly -2,5 -2,-3 | pt -2,5 n (−2, 5) | pt -2,-3 s (−2, −3)]] || The upright segment between the two points.
+>> $5$ units above and $3$ below make $8$ || Cross the $x$-axis.
 ~rule Distance on a number line | $|5 - (-3)|$
 ~check Five steps down to the axis and three more.
 ?? 5-(-3)==8
@@ -417,6 +418,7 @@ Answer each.
 Point $M$ is at $(-3, -2)$.
 (a) [2] Reflect $M$ in the $x$-axis, then in the $y$-axis.
 ~plan Change one sign at a time.
+>> [[plot -5 5 -4 4 | grid | arr -3,-2 -3,1.8 | arr -3,2 2.8,2 | pt -3,-2 sw M | pt -3,2 nw 1st | pt 3,2 ne 2nd]] || Up across the $x$-axis first, then right across the $y$-axis.
 >> $(-3, 2)$ after the $x$-axis || Flip $y$. || M1
 >> $(3, 2)$ || Then flip $x$. || A1
 ~rule Reflecting a point | both axes
@@ -425,6 +427,7 @@ Point $M$ is at $(-3, -2)$.
 ?? (-(-3), -(-2))==(3,2)
 (b) [1] How far is $M$ from the $x$-axis?
 ~plan The distance is the size of $y$.
+>> [[plot -5 5 -4 4 | grid | guide -3,-2 -3,0 | pt -3,-2 sw M | name -2.6,-1.2 2]] || Measure straight up to the axis.
 >> $2$ units || $|-2| = 2$. || A1
 ~rule Absolute value | $|-2|$
 ~check Two steps up reaches the axis.
@@ -435,6 +438,7 @@ Point $M$ is at $(-3, -2)$.
 A rectangle has corners $(-4, -1)$, $(2, -1)$, $(2, 3)$ and $(-4, 3)$.
 (a) [3] Find its perimeter.
 ~plan Find the width and the height.
+>> [[plot -6 6 -3 5 | grid | poly -4,-1 2,-1 2,3 -4,3 | name -1,-1.7 6 | name 2.4,1.3 4]] || Both sides cross an axis, so add the distances on each side of zero.
 >> Width $4 + 2 = 6$ || Across the $y$-axis. || M1
 >> Height $3 + 1 = 4$ || Across the $x$-axis. || M1
 >> $20$ || $2 \times 6 + 2 \times 4 = 20$. || A1
@@ -444,6 +448,7 @@ A rectangle has corners $(-4, -1)$, $(2, -1)$, $(2, 3)$ and $(-4, 3)$.
 ?? 2*(6+4)==20
 (b) [2] Reflect it in the $y$-axis. Give the new corners.
 ~plan Flip each $x$-value.
+>> [[plot -6 6 -3 5 | grid | poly -4,-1 2,-1 2,3 -4,3 | image 4,-1 -2,-1 -2,3 4,3]] || The dashed rectangle is the reflection. The two overlap.
 >> $(4, -1)$ and $(-2, -1)$ || The lower corners. || M1
 >> $(-2, 3)$ and $(4, 3)$ || The upper corners. || A1
 ~rule Reflecting a point | $y$-axis
