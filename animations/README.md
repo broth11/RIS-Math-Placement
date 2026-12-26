@@ -22,6 +22,7 @@ The parts of each animation are stored apart, so that one can change without the
 | Skill | Script and voices | Status |
 |---|---|---|
 | `variables-both-sides` | Script | Draft, in review |
+| `one-and-two-step-equations` | Script | Silent draft, in review |
 | `root-equations` | Script | Draft, in review |
 | `rational-equations` | Not yet | Silent, no takeaways yet |
 | `pentagon-area` | Not yet | Silent, no takeaways yet |

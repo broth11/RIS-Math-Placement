@@ -1,0 +1,86 @@
+{
+ "title": "One- and two-step equations",
+ "scenes": [
+  {
+   "scene": "one-step equation",
+   "lines": [
+    {"from": 0, "to": 0.5, "say": "Here we have a one-step equation. x minus nine is equal to negative two."},
+    {"from": 0.5, "to": 2.4, "say": "We want to isolate x, so we use the inverse operation, and we apply it to both sides."}
+   ]
+  },
+  {
+   "scene": "the wrong operation",
+   "lines": [
+    {"from": 3, "to": 5.4, "say": "A common mistake is to subtract nine from both sides."},
+    {"from": 5.4, "to": 7.6, "say": "That gives x minus eighteen on the left, so x is not isolated."}
+   ]
+  },
+  {
+   "scene": "add 9",
+   "lines": [
+    {"from": 8.6, "to": 9.6, "say": "The inverse of subtracting nine is adding nine."},
+    {"from": 9.6, "to": 12, "say": "Let's add nine to both sides of the equation."},
+    {"from": 12, "to": 14.4, "say": "On the left, we have x, and on the right, negative two plus nine is seven."}
+   ]
+  },
+  {
+   "scene": "check x = 7",
+   "lines": [
+    {"from": 15.6, "to": 17, "say": "Let's check our answer by substituting seven in for x in the original equation."},
+    {"from": 17, "to": 19, "say": "Seven minus nine is negative two. This verifies that x equals seven is a solution."}
+   ]
+  },
+  {
+   "scene": "two-step equation",
+   "lines": [
+    {"from": 20.2, "to": 21.9, "say": "Now we have a two-step equation."},
+    {"from": 21.9, "to": 24.8, "say": "x is multiplied by four, and then nine is subtracted."},
+    {"from": 24.8, "to": 27.2, "say": "We undo these operations in the reverse order, so we start with the subtraction since that is the last operation to have happened to the x."}
+   ]
+  },
+  {
+   "scene": "add 9 again",
+   "lines": [
+    {"from": 28, "to": 30.6, "say": "We add nine to both sides of the equation,"},
+    {"from": 30.6, "to": 32.5, "say": "giving us the equation: four x is equal to twenty."}
+   ]
+  },
+  {
+   "scene": "divide by 4",
+   "lines": [
+    {"from": 33.6, "to": 35, "say": "Four is multiplying x, so we divide both sides by four,"},
+    {"from": 35, "to": 37.2, "say": "and we get x equals five."}
+   ]
+  },
+  {
+   "scene": "graph both sides",
+   "lines": [
+    {"from": 38.4, "to": 39.6, "say": "Let's check with a graph of the original equation."},
+    {"from": 39.6, "to": 41, "say": "Here's the left-hand side,"},
+    {"from": 41, "to": 42.7, "say": "and here's the right-hand side."}
+   ]
+  },
+  {
+   "scene": "where they intersect",
+   "lines": [
+    {"from": 43.2, "to": 45.7, "say": "They intersect at x equals five, where both sides are equal to eleven."},
+    {"from": 45.7, "to": 46.4, "say": "Therefore, x equals five is a solution."}
+   ]
+  },
+  {
+   "scene": "check with algebra",
+   "lines": [
+    {"from": 46.8, "to": 51.6, "say": "We could have also checked our answer algebraically by substituting five for x in the original equation."}
+   ]
+  },
+  {
+   "scene": "takeaways",
+   "lines": [
+    {"from": 53, "to": 54.9, "say": "So remember."},
+    {"from": 54.9, "to": 56, "say": "We use inverse operations to isolate the variable."},
+    {"from": 56, "to": 57.1, "say": "We apply each operation to both sides of the equation,"},
+    {"from": 57.1, "to": 59, "say": "and we undo the operations in the reverse order."}
+   ]
+  }
+ ]
+}

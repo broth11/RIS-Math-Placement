@@ -4,7 +4,7 @@ Written by `animations/tools/drafts.js`. Edit the `.json` files, not this page.
 
 ## 1. One- and two-step equations
 
-File: `one-and-two-step-equations.json`. 242 words, about 95 seconds. Example from: e1 page 1, Common mistake question, and a new two-step equation
+File: `one-and-two-step-equations.json`. 279 words, about 110 seconds. Example from: e1 page 1, Common mistake question, and a new two-step equation
 
 - **Key understanding:** Inverse operations, applied to both sides, isolate the variable and keep the equation balanced.
 - **Common mistake:** Subtracting 9 from both sides of x - 9 = -2 gives x - 18 = -11, which does not isolate x. The inverse operation is adding 9.
@@ -36,15 +36,19 @@ $$+9 \text{ below both sides}$$
 
 $$x = 7$$
 
-> The inverse of subtracting nine is adding nine. Let's add nine to both sides of the equation.
+> The inverse of subtracting nine is adding nine.
+>
+> Let's add nine to both sides of the equation.
 >
 > On the left, we have x, and on the right, negative two plus nine is seven.
 
 **4. check x = 7**, on screen: Substitute $7$ for $x$.
 
-$$7 - 9 = -2$$
+$$(7) - 9 = -2$$
 
-> Let's substitute seven for x in the original equation.
+$$-2 = -2$$
+
+> Let's check our answer by substituting seven in for x in the original equation.
 >
 > Seven minus nine is negative two. This verifies that x equals seven is a solution.
 
@@ -52,9 +56,13 @@ $$7 - 9 = -2$$
 
 $$4x - 9 = 11$$
 
-> Now we have a two-step equation. x is multiplied by four, and then nine is subtracted.
+$$x \to 4x \to 4x - 9 \text{ and back}$$
+
+> Now we have a two-step equation.
 >
-> We undo these operations in the reverse order, so we start with the subtraction.
+> x is multiplied by four, and then nine is subtracted.
+>
+> We undo these operations in the reverse order, so we start with the subtraction since that is the last operation to have happened to the x.
 
 **6. add 9 again**, on screen: Add $9$ to both sides.
 
@@ -62,9 +70,9 @@ $$+9 \text{ below both sides}$$
 
 $$4x = 20$$
 
-> Let's add nine to both sides of the equation,
+> We add nine to both sides of the equation,
 >
-> and four x is equal to twenty.
+> giving us the equation: four x is equal to twenty.
 
 **7. divide by 4**, on screen: Divide both sides by $4$.
 
@@ -92,9 +100,19 @@ $$y = 11$$
 
 $$x = 5$$
 
-> They intersect at x equals five, where both sides are equal to eleven. Therefore, x equals five is a solution.
+> They intersect at x equals five, where both sides are equal to eleven.
+>
+> Therefore, x equals five is a solution.
 
-**10. takeaways**
+**10. check with algebra**, on screen: Substitute $5$ for $x$.
+
+$$4(5) - 9 = 11$$
+
+$$11 = 11$$
+
+> We could have also checked our answer algebraically by substituting five for x in the original equation.
+
+**11. takeaways**
 
 > So remember.
 >

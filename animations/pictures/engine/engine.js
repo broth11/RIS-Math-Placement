@@ -27,6 +27,8 @@ function playSkill(S) {
      op: true   a line written below the equation, such as -2x on both sides, with a rule drawn under it.
      op: "div"  a fraction bar under each side, with the divisor below it.
      noeq: true no equals sign. rel: another sign, such as \\approx. until: the time this line leaves (for a new stage).
+     fresh: true  a new start, so nothing travels in from an earlier line. aside: true  a side note or a wrong try: it neither dims nor dims the lines above it.
+     A second problem: give the first one negative rows (S.rows can be an object), with until, so that the graphed equation is row 0.
      S.rows holds the baseline of each row, S.eq the x of the equals signs (eq on a line overrides it), S.size the type size. */
   const SIDE = 34, D = .9, latest = new Map(), rows = [], G = S.graph;
   const states = S.work.map(s => {
@@ -46,7 +48,7 @@ function playSkill(S) {
       if (o.p.right) o.x = all[i - 1].x + all[i - 1].w;
     });
     if (!s.op && !s.noeq) { const e = div('tok', s.rel || '=', '<i></i>'); if (S.size) e.style.fontSize = S.size + 'px'; all.push({k: '=', t: s.rel || '=', side: 'E', p: {}, e, w: e.offsetWidth, h: e.offsetHeight, up: e.querySelector('i').offsetTop, x: EQ - e.offsetWidth / 2, y: y - e.querySelector('i').offsetTop}); }
-    const before = latest.get(s.row), last = before || (rows.length ? latest.get(rows.at(-1)) : null);
+    const before = s.fresh ? null : latest.get(s.row), last = s.fresh ? null : before || (rows.length ? latest.get(rows.at(-1)) : null);
     for (const o of all) {
       if (s.op) continue;
       const src = (o.p.from ? o.p.from.map(look) : [last?.find(q => q.k === o.k)]).filter(Boolean);
@@ -59,7 +61,7 @@ function playSkill(S) {
     if (s.op === 'div') for (const o of all) o.rule = el('path', {stroke: 'var(--go)', 'stroke-width': 3});
     return out;
   });
-  states.forEach((s, i) => { s.off = states.slice(i + 1).find(n => n.row === s.row); s.done = states.find(n => n.row > s.row && !n.op); });
+  states.forEach((s, i) => { s.off = states.slice(i + 1).find(n => n.row === s.row); s.done = s.aside ? undefined : states.find(n => n.row > s.row && !n.op && !n.aside); });
   // strike: a term cancelled or rejected. {at, row, k, no, part}. part: a \\htmlClass inside the term, such as a denominator.
   for (const k of S.strike || []) for (const s of states) if (s.row === k.row) for (const o of s.all) if (o.k === k.k) {
     const u = o.e.appendChild(document.createElement('u')); if (k.no) u.className = 'no';
@@ -73,13 +75,13 @@ function playSkill(S) {
       const dim = s.done ? mix(1, DIM, ease((t - s.done.at) / D)) : 1, gone = s.off ? t >= s.off.at : false, out = s.off ? ease((t - s.off.at) / D) : 0;
       const first = G && s.row === 0, keep = G && (first || s.row === G.keep), bye = s.until ? 1 - ease((t - s.until) / .5) : 1;
       const left = (keep ? mix(dim, 1, g) : dim * (G ? 1 - ease((t - G.at) / .5) : 1)) * bye;
-      const lift = G && s.row === G.keep ? (G.keepY - s.y) * g : 0, c = C && G && s.row === G.keep ? ease((t - C.at) / .9) : 0;
+      const lift = G && s.row === G.keep ? (G.keepY - s.y) * g : first && G.goalY ? (G.goalY - s.y) * g : 0, c = C && G && s.row === G.keep ? ease((t - C.at) / .9) : 0;
       for (const o of s.all) {
         const u = s.at ? ease((t - s.at - (o.p.wait || (s.op && o.side === 'R' ? .6 : 0))) / (s.op ? .5 : D)) : ease(t / .5);
         const col = c && C.cols.find(q => q.k === o.k), side = c ? col ? (col.cx - o.x - o.w / 2) * c : 0 : 0;
         put(o.e, mix(o.sx ?? o.x, o.x, u) + side, mix(o.sy ?? o.y, o.y, u) + lift, (o.keep ? +(u > 0) : u) * (o.kept ? +!gone : 1 - out) * left * (c && !col ? 1 - c : 1));
         if (first && o.side !== 'E') o.e.style.color = `color-mix(in srgb,var(--${o.side === 'L' ? 'a' : 'b'}) ${100 * g}%,var(--ink))`;
-        for (const [at, e, w] of o.cut || []) e.style.transform = `rotate(-${Math.max(12, 32 - w / 5)}deg) scaleX(${ease((t - at) / .4)})`;
+        for (const [at, e, w] of o.cut || []) { if (first) e.style.opacity = .9 * (1 - g); e.style.transform = `rotate(-${Math.max(12, 32 - w / 5)}deg) scaleX(${ease((t - at) / .4)})`; }
         if (o.rule) { o.rule.setAttribute('d', `M${o.line[0]} ${S.rows[s.row - 1] + 14}H${mix(o.line[0], o.line[1], u)}`); o.rule.style.opacity = u ? left : 0; }
       }
       if (s.rule) { const u = ease((t - s.at - 1.3) / .6); s.rule.setAttribute('d', `M${s.ext[0]} ${s.y + 15}H${mix(s.ext[0], s.ext[1], u)}`); s.rule.style.opacity = u ? left : 0; }
@@ -93,6 +95,7 @@ function playSkill(S) {
 
   const graph = G ? makeGraph() : () => {}, figure = S.figure ? S.figure(geometry()) : () => {};
   /* ---------- the graph, only at the end ----------
+     goalY: where row 0 moves when the graph comes, if it does not already sit at the top.
      L and R: {f, from, gap, tag: [tex, x, y]}. gap: a vertical asymptote. points: [{at, x, L, R, across}]: both heights at x. Equal heights meet in one dot.
      across: true also carries the height over to the y-axis. */
   function makeGraph() {
