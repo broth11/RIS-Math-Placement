@@ -16,6 +16,7 @@ A worker earns $84$ dollars in $7$ hours. What is the pay per hour?
 - $77$ dollars :: A rate is a quotient. ::: Subtracted.
 - $14$ dollars :: Divide by seven hours. ::: Divided by six.
 ~plan Divide pay by hours.
+>> [[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 1.714,-0.18 1.714,0.18 | seg 1.714,1.02 1.714,1.38 | name 1.714,1.9 ? | name 1.714,-0.7 1 | seg 3.429,-0.18 3.429,0.18 | seg 3.429,1.02 3.429,1.38 | name 3.429,-0.7 2 | seg 5.143,-0.18 5.143,0.18 | seg 5.143,1.02 5.143,1.38 | name 5.143,-0.7 3 | seg 6.857,-0.18 6.857,0.18 | seg 6.857,1.02 6.857,1.38 | name 6.857,-0.7 4 | seg 8.571,-0.18 8.571,0.18 | seg 8.571,1.02 8.571,1.38 | name 8.571,-0.7 5 | seg 10.286,-0.18 10.286,0.18 | seg 10.286,1.02 10.286,1.38 | name 10.286,-0.7 6 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 84 | name 12,-0.7 7 | name -1.69,1.2 dollars | name -1.69,0 hours]] || Split the pay into $7$ equal parts.
 >> $84 \div 7 = 12$ || Pay for one hour.
 ~rule Unit rate | dollars per hour
 ~check Seven hours at twelve gives eighty four.
@@ -49,6 +50,7 @@ What is $40\%$ of $65$?
 - $2600$ :: Use the decimal. ::: Did not divide by one hundred.
 - $162.5$ :: Of means multiply. ::: Divided.
 ~plan Multiply by the decimal.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 1.2,0 1.2,1.1 0,1.1 | part 1.2,0 2.4,0 2.4,1.1 1.2,1.1 | part 2.4,0 3.6,0 3.6,1.1 2.4,1.1 | part 3.6,0 4.8,0 4.8,1.1 3.6,1.1 | plain 4.8,0 6,0 6,1.1 4.8,1.1 | plain 6,0 7.2,0 7.2,1.1 6,1.1 | plain 7.2,0 8.4,0 8.4,1.1 7.2,1.1 | plain 8.4,0 9.6,0 9.6,1.1 8.4,1.1 | plain 9.6,0 10.8,0 10.8,1.1 9.6,1.1 | plain 10.8,0 12,0 12,1.1 10.8,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 4.8,-0.25 4.8,1.35 | name 4.8,1.85 40% | name 4.8,-0.8 ? | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 65]]
 >> $0.4 \times 65 = 26$ || Percent of a number.
 ~rule Percent equation | $40\%$ of $65$
 ~check Ten percent is six and a half, four of them make twenty six.
@@ -125,6 +127,7 @@ Red and yellow paint are mixed in the ratio $3 : 4$.
 Jo scored $34$ out of $40$.
 (a) [2] What percent did Jo score?
 ~plan Divide the score by the total.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10.2,0 10.2,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 10.2,-0.25 10.2,1.35 | name 10.2,1.85 ? | name 10.2,-0.8 34 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 40]] || The whole bar is $40$ marks and $34$ of it is shaded.
 >> $34 \div 40 = 0.85$ || Part over whole. || M1
 >> $85\%$ || As a percent. || A1
 ~rule Percent equation | $a = 34$, $w = 40$
@@ -151,6 +154,7 @@ A meal costs $45$ dollars and the tip is $16\%$.
 ?? abs(0.16*45-7.2)<1e-9
 (b) [1] What is the total bill?
 ~plan Add the tip to the price.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10.345,0 10.345,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 10.345,-0.25 10.345,1.35 | name 10.345,1.85 100% | name 10.345,-0.8 45 | seg 12,-0.25 12,1.35 | name 12,1.85 116% | name 12,-0.8 ?]] || The tip is added on to the end of the bar.
 >> $52.20$ dollars || $45 + 7.20 = 52.20$. || A1
 ~rule Adding decimals | $45.00 + 7.20$
 ~check The bill is one hundred and sixteen percent of the meal.
@@ -186,6 +190,7 @@ A recipe uses $150$ g of flour for $6$ pancakes.
 ?? 150/6==25
 (b) [3] How much flour is needed for $20$ pancakes, and how many pancakes from $1$ kg?
 ~plan Scale the unit rate, then divide the kilogram by it.
+>> [[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 1.8,-0.18 1.8,0.18 | seg 1.8,1.02 1.8,1.38 | name 1.8,1.9 150 | name 1.8,-0.7 6 | seg 6,-0.18 6,0.18 | seg 6,1.02 6,1.38 | name 6,1.9 ? | name 6,-0.7 20 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 1000 | name 12,-0.7 ? | name -2.03,1.2 flour (g) | name -2.03,0 pancakes]] || Flour and pancakes grow at the same rate, $25$ g for each pancake.
 >> $20 \times 25 = 500$ g || Flour for twenty. || M1
 >> $1000 \div 25 = 40$ || Divide the kilogram by the rate. || M1
 >> $500$ g and $40$ pancakes || State both. || A1
@@ -205,6 +210,7 @@ A class has $30$ students and $60\%$ of them are girls.
 ?? 0.6*30==18
 (b) [3] One third of the girls play tennis. What percent of the class is that?
 ~plan Count them, then compare with the whole class.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 2.4,0 2.4,1.1 0,1.1 | plain 2.4,0 4.8,0 4.8,1.1 2.4,1.1 | plain 4.8,0 7.2,0 7.2,1.1 4.8,1.1 | plain 7.2,0 9.6,0 9.6,1.1 7.2,1.1 | plain 9.6,0 12,0 12,1.1 9.6,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 2.4,-0.25 2.4,1.35 | name 2.4,1.85 ? | name 2.4,-0.8 6 | seg 7.2,-0.25 7.2,1.35 | name 7.2,1.85 60% | name 7.2,-0.8 18 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 30]] || The girls fill $3$ of the $5$ parts. The girls who play tennis fill $1$.
 >> $18 \div 3 = 6$ || Girls playing tennis. || M1
 >> $6 \div 30 = 0.2$ || Part of the whole class. || M1
 >> $20\%$ || Write as a percent. || A1

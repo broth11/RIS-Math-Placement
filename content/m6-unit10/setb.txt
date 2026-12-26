@@ -36,6 +36,7 @@ A distribution has a long tail toward small values. How is it described?
 - Uniform :: A tail is not flat. ::: Ignored the tail.
 - Symmetric :: One tail is longer. ::: Ignored the difference.
 ~plan Name the direction of the tail.
+>> [[bars hist 1 1 3 6 9 | 0 10 20 30 40 50 | xl Value | yl Frequency | hl 1,2]] || The tail is the long low part, here on the left.
 >> Small values are on the left || So the skew is left.
 ~rule Shape of a distribution | tail direction
 ~check Symmetric shapes have two matching tails.
@@ -49,6 +50,7 @@ About what percent of the data lies between $16$ and $30$?
 - $75\%$ :: It stops at the upper quartile. ::: Counted to the end.
 - $14\%$ :: That is the width, not a share. ::: Gave the width.
 ~plan See which parts of the plot lie between the two numbers.
+>> [[geo auto 340 120 | seg 0,0 12,0 | part 4.8,1.4 9,1.4 9,2.6 4.8,2.6 | seg 2.4,2 4.8,2 | seg 9,2 11.1,2 | bold 6.3,1.4 6.3,2.6 | seg 2.4,1.7 2.4,2.3 | seg 11.1,1.7 11.1,2.3 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 5 | seg 3,-0.15 3,0.15 | name 3,-0.65 10 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 15 | seg 6,-0.15 6,0.15 | name 6,-0.65 20 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 25 | seg 9,-0.15 9,0.15 | name 9,-0.65 30 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 35 | seg 12,-0.15 12,0.15 | name 12,-0.65 40 | name 4.8,3.1 Q1 | name 9,3.1 Q3 | arr 6.9,0.95 4.8,0.95 | arr 6.9,0.95 9,0.95 | name 6.9,0.45 middle half]] || The box runs from $16$ to $30$.
 >> The box holds the middle $50\%$ || $16$ and $30$ are the quartiles.
 ~rule Five-number summary | box holds half
 ~check One quarter lies below $16$ and one above $30$.
@@ -70,6 +72,7 @@ The data is shown.
 [[bars hist 3 9 6 2 | 140 150 160 170 180 | xl Height (cm) | yl Students]]
 (a) [2] What percent are at least $160$ cm?
 ~plan Add the right bars over the total.
+>> [[bars hist 3 9 6 2 | 140 150 160 170 180 | xl Height (cm) | yl Students | hl 3,4 | vals]] || At least $160$ cm means the last two bars.
 >> $6 + 2 = 8$ out of $20$ || Bars from $160$. || M1
 >> $40\%$ || Change $\dfrac{8}{20}$ into a percent. || A1
 ~rule Histogram | percent upward
@@ -128,6 +131,7 @@ Race times in seconds are $12, 13, 14, 14, 15, 17, 24$.
 (a) [3] Find the five-number summary.
 ~plan Order, median, then quartiles.
 >> Median $14$ || Fourth of seven. || M1
+>> [[geo auto 310 100 | plain 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 12 | part 1.5,0 3,0 3,1.2 1.5,1.2 | name 2.25,0.6 13 | plain 3,0 4.5,0 4.5,1.2 3,1.2 | name 3.75,0.6 14 | part 4.5,0 6,0 6,1.2 4.5,1.2 | name 5.25,0.6 14 | plain 6,0 7.5,0 7.5,1.2 6,1.2 | name 6.75,0.6 15 | part 7.5,0 9,0 9,1.2 7.5,1.2 | name 8.25,0.6 17 | plain 9,0 10.5,0 10.5,1.2 9,1.2 | name 9.75,0.6 24 | arr 2.25,-1.1 2.25,-0.1 | name 2.25,-1.65 Q1 | arr 5.25,-1.1 5.25,-0.1 | name 5.25,-1.65 median | arr 8.25,-1.1 8.25,-0.1 | name 8.25,-1.65 Q3]] || The median splits the data. Let $Q_1$ and $Q_3$ be the lower and upper quartiles, the middles of the two halves.
 >> $Q_1 = 13$, $Q_3 = 17$ || Let $Q_1$ and $Q_3$ be the middles of each half. || M1
 >> $12, 13, 14, 17, 24$ || The five values. || A1
 ~rule Five-number summary | seven values
@@ -136,6 +140,7 @@ Race times in seconds are $12, 13, 14, 14, 15, 17, 24$.
 ?? sorted([12,13,14,14,15,17,24])[3]==14
 (b) [1] Which way is the data skewed?
 ~plan Compare the two tails.
+>> [[geo auto 340 120 | seg 0,0 12,0 | poly 2.25,1.4 5.25,1.4 5.25,2.6 2.25,2.6 | seg 1.5,2 2.25,2 | seg 5.25,2 10.5,2 | bold 3,1.4 3,2.6 | seg 1.5,1.7 1.5,2.3 | seg 10.5,1.7 10.5,2.3 | seg 0,-0.15 0,0.15 | name 0,-0.65 10 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 12 | seg 3,-0.15 3,0.15 | name 3,-0.65 14 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 16 | seg 6,-0.15 6,0.15 | name 6,-0.65 18 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 20 | seg 9,-0.15 9,0.15 | name 9,-0.65 22 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 24 | seg 12,-0.15 12,0.15 | name 12,-0.65 26]] || The right side is much longer than the left.
 >> Right, since $24$ stretches far above || Longer upper tail. || A1
 ~rule Shape of a distribution | from values
 ~check The upper whisker is $7$ long and the lower only $1$.

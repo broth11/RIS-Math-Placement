@@ -162,6 +162,7 @@ A baker makes $b$ trays of $12$ muffins and eats $3$ of them.
 Sam has $4$ bags. Each holds $x$ red marbles and $6$ blue marbles.
 (a) [2] Write the total number with brackets and without.
 ~plan Multiply the contents of one bag by four.
+>> [[geo auto 320 90 | poly 0,0 2.7,0 2.7,1.2 0,1.2 | name 1.35,0.6 x + 6 | poly 3,0 5.7,0 5.7,1.2 3,1.2 | name 4.35,0.6 x + 6 | poly 6,0 8.7,0 8.7,1.2 6,1.2 | name 7.35,0.6 x + 6 | poly 9,0 11.7,0 11.7,1.2 9,1.2 | name 10.35,0.6 x + 6]] || Four equal bags, each with $x + 6$ marbles.
 >> $4(x + 6)$ || Four equal bags. || A1
 >> $4x + 24$ || Multiply into the brackets. || A1
 ~rule Distributive property | $4(x + 6)$

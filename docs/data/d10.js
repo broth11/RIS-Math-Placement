@@ -421,6 +421,10 @@ window.UNITS.d10={
        "p": "Find the interval, then read its height."
       },
       {
+       "f": "[[bars hist 3 7 5 2 | 0 10 20 30 40 | xl Minutes | yl Students | hl 2 | vals]]",
+       "c": "Read the height of the bar from $10$ to $20$."
+      },
+      {
        "w": "$7$ students",
        "r": "The top of the second bar.",
        "rules": [
@@ -585,6 +589,10 @@ window.UNITS.d10={
          "p": "Add the bars below $10$."
         },
         {
+         "f": "[[bars hist 4 6 9 5 | 0 5 10 15 20 | xl Books | yl People | hl 1,2 | vals]]",
+         "c": "Fewer than $10$ means the first two bars."
+        },
+        {
          "w": "$4 + 6 = 10$",
          "r": "The first two bars.",
          "m": "A1",
@@ -689,6 +697,10 @@ window.UNITS.d10={
        "sol": [
         {
          "p": "Find the total, then the share below $60$."
+        },
+        {
+         "f": "[[bars hist 6 9 4 1 | 40 50 60 70 80 | xl Height (mm) | yl Seedlings | hl 1,2 | vals]]",
+         "c": "The two bars below $60$ mm are the ones to add."
         },
         {
          "w": "$6 + 9 = 15$ out of $20$",
@@ -895,6 +907,10 @@ window.UNITS.d10={
      "sol": [
       {
        "p": "Think about which centre the tail does not drag."
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.2,-0.15 1.2,0.15 | name 1.2,-0.65 2 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 4 | seg 3.6,-0.15 3.6,0.15 | name 3.6,-0.65 6 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 8 | seg 6,-0.15 6,0.15 | name 6,-0.65 10 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 12 | seg 8.4,-0.15 8.4,0.15 | name 8.4,-0.65 14 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 16 | seg 10.8,-0.15 10.8,0.15 | name 10.8,-0.65 18 | seg 12,-0.15 12,0.15 | name 12,-0.65 20 | dot 0.6,0 | dot 1.2,0 | dot 1.8,0 | dot 3,0 | dot 11.4,0 | dot 1.8,0 | name 1.8,0.7 median | dot 3.6,0 | name 3.6,1.4 mean]]",
+       "c": "A long tail pulls the mean. The median stays with most of the data."
       },
       {
        "w": "The median depends on order, not size",
@@ -1217,6 +1233,10 @@ window.UNITS.d10={
        "p": "The box runs from the lower to the upper quartile."
       },
       {
+       "f": "[[geo auto 340 120 | seg 0,0 12,0 | part 3.6,1.4 8,1.4 8,2.6 3.6,2.6 | seg 1.6,2 3.6,2 | seg 8,2 10.8,2 | bold 5.6,1.4 5.6,2.6 | seg 1.6,1.7 1.6,2.3 | seg 10.8,1.7 10.8,2.3 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 2,-0.15 2,0.15 | name 2,-0.65 5 | seg 4,-0.15 4,0.15 | name 4,-0.65 10 | seg 6,-0.15 6,0.15 | name 6,-0.65 15 | seg 8,-0.15 8,0.15 | name 8,-0.65 20 | seg 10,-0.15 10,0.15 | name 10,-0.65 25 | seg 12,-0.15 12,0.15 | name 12,-0.65 30 | name 3.6,3.1 Q1 | name 8,3.1 Q3 | arr 5.8,0.95 3.6,0.95 | arr 5.8,0.95 8,0.95 | name 5.8,0.45 IQR]]",
+       "c": "The interquartile range is the length of the box."
+      },
+      {
        "w": "$20 - 9 = 11$",
        "r": "The width of the box.",
        "rules": [
@@ -1269,6 +1289,10 @@ window.UNITS.d10={
        "p": "Each part of a box plot holds about a quarter of the data."
       },
       {
+       "f": "[[geo auto 340 120 | seg 0,0 12,0 | poly 3.6,1.4 8,1.4 8,2.6 3.6,2.6 | seg 1.6,2 3.6,2 | seg 8,2 10.8,2 | bold 5.6,1.4 5.6,2.6 | seg 1.6,1.7 1.6,2.3 | seg 10.8,1.7 10.8,2.3 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 2,-0.15 2,0.15 | name 2,-0.65 5 | seg 4,-0.15 4,0.15 | name 4,-0.65 10 | seg 6,-0.15 6,0.15 | name 6,-0.65 15 | seg 8,-0.15 8,0.15 | name 8,-0.65 20 | seg 10,-0.15 10,0.15 | name 10,-0.65 25 | seg 12,-0.15 12,0.15 | name 12,-0.65 30 | name 2.6,3.1 1/4 | name 4.6,3.1 1/4 | name 6.8,3.1 1/4 | name 9.4,3.1 1/4]]",
+       "c": "The five values cut the data into four quarters."
+      },
+      {
        "w": "The right whisker holds about $\\dfrac14$",
        "r": "Values above the upper quartile.",
        "rules": [
@@ -1302,6 +1326,10 @@ window.UNITS.d10={
          "p": "Largest minus smallest."
         },
         {
+         "f": "[[geo auto 340 120 | seg 0,0 12,0 | poly 4.5,1.4 8.4,1.4 8.4,2.6 4.5,2.6 | seg 2.4,2 4.5,2 | seg 8.4,2 10.5,2 | bold 6.6,1.4 6.6,2.6 | seg 2.4,1.7 2.4,2.3 | seg 10.5,1.7 10.5,2.3 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 5 | seg 3,-0.15 3,0.15 | name 3,-0.65 10 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 15 | seg 6,-0.15 6,0.15 | name 6,-0.65 20 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 25 | seg 9,-0.15 9,0.15 | name 9,-0.65 30 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 35 | seg 12,-0.15 12,0.15 | name 12,-0.65 40 | arr 6.45,0.95 2.4,0.95 | arr 6.45,0.95 10.5,0.95 | name 6.45,0.45 range]]",
+         "c": "The range is the whole length, from end to end."
+        },
+        {
          "w": "$35 - 8 = 27$",
          "r": "The ends of the whiskers.",
          "m": "A1",
@@ -1327,6 +1355,10 @@ window.UNITS.d10={
        "sol": [
         {
          "p": "Read the ends of the box."
+        },
+        {
+         "f": "[[geo auto 340 120 | seg 0,0 12,0 | part 4.5,1.4 8.4,1.4 8.4,2.6 4.5,2.6 | seg 2.4,2 4.5,2 | seg 8.4,2 10.5,2 | bold 6.6,1.4 6.6,2.6 | seg 2.4,1.7 2.4,2.3 | seg 10.5,1.7 10.5,2.3 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 5 | seg 3,-0.15 3,0.15 | name 3,-0.65 10 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 15 | seg 6,-0.15 6,0.15 | name 6,-0.65 20 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 25 | seg 9,-0.15 9,0.15 | name 9,-0.65 30 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 35 | seg 12,-0.15 12,0.15 | name 12,-0.65 40 | name 4.5,3.1 Q1 | name 8.4,3.1 Q3 | arr 6.45,0.95 4.5,0.95 | arr 6.45,0.95 8.4,0.95 | name 6.45,0.45 IQR]]",
+         "c": "The quartiles are the two ends of the box."
         },
         {
          "w": "$Q_1 = 15$, $Q_3 = 28$",
@@ -1443,6 +1475,10 @@ window.UNITS.d10={
          "w": "Medians $18$ and $19$, so B is higher",
          "r": "The lines in the boxes.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto 340 120 | seg 0,0 12,0 | part 4.8,1.4 7.543,1.4 7.543,2.6 4.8,2.6 | seg 3.429,2 4.8,2 | seg 7.543,2 10.286,2 | bold 6.171,1.4 6.171,2.6 | seg 3.429,1.7 3.429,2.3 | seg 10.286,1.7 10.286,2.3 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.714,-0.15 1.714,0.15 | name 1.714,-0.65 5 | seg 3.429,-0.15 3.429,0.15 | name 3.429,-0.65 10 | seg 5.143,-0.15 5.143,0.15 | name 5.143,-0.65 15 | seg 6.857,-0.15 6.857,0.15 | name 6.857,-0.65 20 | seg 8.571,-0.15 8.571,0.15 | name 8.571,-0.65 25 | seg 10.286,-0.15 10.286,0.15 | name 10.286,-0.65 30 | seg 12,-0.15 12,0.15 | name 12,-0.65 35 | arr 6.171,0.95 4.8,0.95 | arr 6.171,0.95 7.543,0.95 | name 6.171,0.45 8 | name -1.2,2 A | name -1.2,5.5 B | part 5.829,4.9 7.2,4.9 7.2,6.1 5.829,6.1 | seg 4.114,5.5 5.829,5.5 | seg 7.2,5.5 8.229,5.5 | bold 6.514,4.9 6.514,6.1 | name 6.514,4.3 4]]",
+         "c": "The length of each box is the interquartile range."
         },
         {
          "w": "IQRs $22 - 14 = 8$ and $21 - 17 = 4$, so A is wider",
@@ -1590,6 +1626,10 @@ window.UNITS.d10={
      "p": "Add every bar to the left of $20$."
     },
     {
+     "f": "[[bars hist 5 8 4 3 | 0 10 20 30 40 | xl Minutes | yl People | hl 1,2 | vals]]",
+     "c": "Less than $20$ minutes means the first two bars."
+    },
+    {
      "w": "$5 + 8 = 13$",
      "r": "Two bars lie below $20$.",
      "rules": [
@@ -1702,6 +1742,10 @@ window.UNITS.d10={
      "p": "Subtract the left end from the right end."
     },
     {
+     "f": "[[geo auto 340 120 | seg 0,0 12,0 | poly 4.8,1.4 8.4,1.4 8.4,2.6 4.8,2.6 | seg 2.88,2 4.8,2 | seg 8.4,2 11.04,2 | bold 6.48,1.4 6.48,2.6 | seg 2.88,1.7 2.88,2.3 | seg 11.04,1.7 11.04,2.3 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.2,-0.15 1.2,0.15 | name 1.2,-0.65 5 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 10 | seg 3.6,-0.15 3.6,0.15 | name 3.6,-0.65 15 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 20 | seg 6,-0.15 6,0.15 | name 6,-0.65 25 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 30 | seg 8.4,-0.15 8.4,0.15 | name 8.4,-0.65 35 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 40 | seg 10.8,-0.15 10.8,0.15 | name 10.8,-0.65 45 | seg 12,-0.15 12,0.15 | name 12,-0.65 50 | arr 6.96,0.95 2.88,0.95 | arr 6.96,0.95 11.04,0.95 | name 6.96,0.45 range]]",
+     "c": "The range is the whole length, from end to end."
+    },
+    {
      "w": "$46 - 12 = 34$",
      "r": "Whisker tip to whisker tip.",
      "rules": [
@@ -1795,6 +1839,10 @@ window.UNITS.d10={
        "m": "M1"
       },
       {
+       "f": "[[bars hist 2 6 7 5 | 0 2 4 6 8 | xl Distance (km) | yl Walkers | hl 3,4 | vals]]",
+       "c": "Four kilometers or more means the last two bars."
+      },
+      {
        "w": "$\\dfrac{12}{20} = \\dfrac35$",
        "r": "Bars from $4$ upward.",
        "m": "A1",
@@ -1885,6 +1933,10 @@ window.UNITS.d10={
        "w": "Median $\\dfrac{9 + 11}{2} = 10$",
        "r": "Middle pair.",
        "m": "M1"
+      },
+      {
+       "f": "[[geo auto 340 100 | plain 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 3 | part 1.5,0 3,0 3,1.2 1.5,1.2 | name 2.25,0.6 5 | part 3,0 4.5,0 4.5,1.2 3,1.2 | name 3.75,0.6 6 | part 4.5,0 6,0 6,1.2 4.5,1.2 | name 5.25,0.6 9 | part 6,0 7.5,0 7.5,1.2 6,1.2 | name 6.75,0.6 11 | part 7.5,0 9,0 9,1.2 7.5,1.2 | name 8.25,0.6 14 | part 9,0 10.5,0 10.5,1.2 9,1.2 | name 9.75,0.6 18 | plain 10.5,0 12,0 12,1.2 10.5,1.2 | name 11.25,0.6 20 | arr 3,-1.1 3,-0.1 | name 3,-1.65 Q1 | arr 6,-1.1 6,-0.1 | name 6,-1.65 median | arr 9,-1.1 9,-0.1 | name 9,-1.65 Q3]]",
+       "c": "The median splits the data into two halves of four. Let $Q_1$ and $Q_3$ be the lower and upper quartiles, the middles of the halves."
       },
       {
        "w": "$Q_1 = 5.5$, $Q_3 = 16$",
@@ -2224,6 +2276,10 @@ window.UNITS.d10={
      "p": "Name the direction of the tail."
     },
     {
+     "f": "[[bars hist 1 1 3 6 9 | 0 10 20 30 40 50 | xl Value | yl Frequency | hl 1,2]]",
+     "c": "The tail is the long low part, here on the left."
+    },
+    {
      "w": "Small values are on the left",
      "r": "So the skew is left.",
      "rules": [
@@ -2278,6 +2334,10 @@ window.UNITS.d10={
    "sol": [
     {
      "p": "See which parts of the plot lie between the two numbers."
+    },
+    {
+     "f": "[[geo auto 340 120 | seg 0,0 12,0 | part 4.8,1.4 9,1.4 9,2.6 4.8,2.6 | seg 2.4,2 4.8,2 | seg 9,2 11.1,2 | bold 6.3,1.4 6.3,2.6 | seg 2.4,1.7 2.4,2.3 | seg 11.1,1.7 11.1,2.3 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 5 | seg 3,-0.15 3,0.15 | name 3,-0.65 10 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 15 | seg 6,-0.15 6,0.15 | name 6,-0.65 20 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 25 | seg 9,-0.15 9,0.15 | name 9,-0.65 30 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 35 | seg 12,-0.15 12,0.15 | name 12,-0.65 40 | name 4.8,3.1 Q1 | name 9,3.1 Q3 | arr 6.9,0.95 4.8,0.95 | arr 6.9,0.95 9,0.95 | name 6.9,0.45 middle half]]",
+     "c": "The box runs from $16$ to $30$."
     },
     {
      "w": "The box holds the middle $50\\%$",
@@ -2366,6 +2426,10 @@ window.UNITS.d10={
      "sol": [
       {
        "p": "Add the right bars over the total."
+      },
+      {
+       "f": "[[bars hist 3 9 6 2 | 140 150 160 170 180 | xl Height (cm) | yl Students | hl 3,4 | vals]]",
+       "c": "At least $160$ cm means the last two bars."
       },
       {
        "w": "$6 + 2 = 8$ out of $20$",
@@ -2595,6 +2659,10 @@ window.UNITS.d10={
        "m": "M1"
       },
       {
+       "f": "[[geo auto 310 100 | plain 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 12 | part 1.5,0 3,0 3,1.2 1.5,1.2 | name 2.25,0.6 13 | plain 3,0 4.5,0 4.5,1.2 3,1.2 | name 3.75,0.6 14 | part 4.5,0 6,0 6,1.2 4.5,1.2 | name 5.25,0.6 14 | plain 6,0 7.5,0 7.5,1.2 6,1.2 | name 6.75,0.6 15 | part 7.5,0 9,0 9,1.2 7.5,1.2 | name 8.25,0.6 17 | plain 9,0 10.5,0 10.5,1.2 9,1.2 | name 9.75,0.6 24 | arr 2.25,-1.1 2.25,-0.1 | name 2.25,-1.65 Q1 | arr 5.25,-1.1 5.25,-0.1 | name 5.25,-1.65 median | arr 8.25,-1.1 8.25,-0.1 | name 8.25,-1.65 Q3]]",
+       "c": "The median splits the data. Let $Q_1$ and $Q_3$ be the lower and upper quartiles, the middles of the two halves."
+      },
+      {
        "w": "$Q_1 = 13$, $Q_3 = 17$",
        "r": "Let $Q_1$ and $Q_3$ be the middles of each half.",
        "m": "M1"
@@ -2625,6 +2693,10 @@ window.UNITS.d10={
      "sol": [
       {
        "p": "Compare the two tails."
+      },
+      {
+       "f": "[[geo auto 340 120 | seg 0,0 12,0 | poly 2.25,1.4 5.25,1.4 5.25,2.6 2.25,2.6 | seg 1.5,2 2.25,2 | seg 5.25,2 10.5,2 | bold 3,1.4 3,2.6 | seg 1.5,1.7 1.5,2.3 | seg 10.5,1.7 10.5,2.3 | seg 0,-0.15 0,0.15 | name 0,-0.65 10 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 12 | seg 3,-0.15 3,0.15 | name 3,-0.65 14 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 16 | seg 6,-0.15 6,0.15 | name 6,-0.65 18 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 20 | seg 9,-0.15 9,0.15 | name 9,-0.65 22 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 24 | seg 12,-0.15 12,0.15 | name 12,-0.65 26]]",
+       "c": "The right side is much longer than the left."
       },
       {
        "w": "Right, since $24$ stretches far above",

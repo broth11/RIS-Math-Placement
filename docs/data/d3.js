@@ -755,6 +755,10 @@ window.UNITS.d3={
          "p": "Add the two amounts, combine like terms, then substitute."
         },
         {
+         "f": "[[geo auto 280 110 | part 0,0 2.4,0 2.4,1.2 0,1.2 | name 1.2,0.6 s | name -0.99,0.6 Lena | poly 0,-1.75 2.4,-1.75 2.4,-0.55 0,-0.55 | name 1.2,-1.15 s | poly 2.4,-1.75 4.8,-1.75 4.8,-0.55 2.4,-0.55 | name 3.6,-1.15 s | poly 4.8,-1.75 6.3,-1.75 6.3,-0.55 4.8,-0.55 | name 5.55,-1.15 s − 8 | name -0.99,-1.15 Omar | plain 6.3,-1.75 7.2,-1.75 7.2,-0.55 6.3,-0.55 | name 6.75,-1.15 8]]",
+         "c": "Omar has three lots of $s$ with $8$ taken off. The total is all the shaded parts."
+        },
+        {
          "w": "$s + 3s - 8$",
          "r": "Add Lena and Omar.",
          "m": "M1"
@@ -1542,6 +1546,10 @@ window.UNITS.d3={
          "p": "Multiply width by length."
         },
         {
+         "f": "[[area 2x 3 | 5 | 10x 15]]",
+         "c": "Split the length into $2x$ and $3$. The two areas add to the total."
+        },
+        {
          "w": "$5(2x + 3)$",
          "r": "Area of a rectangle.",
          "m": "M1"
@@ -1828,6 +1836,10 @@ window.UNITS.d3={
        "sol": [
         {
          "p": "Factor out the width."
+        },
+        {
+         "f": "[[area ? ? | 7 | 21x 35]]",
+         "c": "Split the rectangle so that each part has width $7$. Each length is its area divided by $7$."
         },
         {
          "w": "$21x + 35 = 7(3x + 5)$",
@@ -2718,6 +2730,10 @@ window.UNITS.d3={
        "p": "Multiply the contents of one bag by four."
       },
       {
+       "f": "[[geo auto 320 90 | poly 0,0 2.7,0 2.7,1.2 0,1.2 | name 1.35,0.6 x + 6 | poly 3,0 5.7,0 5.7,1.2 3,1.2 | name 4.35,0.6 x + 6 | poly 6,0 8.7,0 8.7,1.2 6,1.2 | name 7.35,0.6 x + 6 | poly 9,0 11.7,0 11.7,1.2 9,1.2 | name 10.35,0.6 x + 6]]",
+       "c": "Four equal bags, each with $x + 6$ marbles."
+      },
+      {
        "w": "$4(x + 6)$",
        "r": "Four equal bags.",
        "m": "A1"
@@ -3040,6 +3056,10 @@ window.UNITS.d3={
    "sol": [
     {
      "p": "Multiply each term by six."
+    },
+    {
+     "f": "[[area 3g 2 | 6 | 18g 12]]",
+     "c": "The number outside multiplies both parts."
     },
     {
      "w": "$18g + 12$",

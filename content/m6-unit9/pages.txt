@@ -91,6 +91,7 @@ What is the mean of $12, 15, 9, 20$?
 - $56$ :: The total still needs sharing. ::: Gave the sum.
 - $11$ :: That is largest minus smallest. ::: Found the range.
 ~plan Add the values and divide by how many there are.
+>> [[geo auto 330 150 | seg -.4,0 12.4,0 | dash 5.538,0 5.538,3.9 | name 5.538,4.4 mean 14 | seg 0,-0.15 0,0.15 | seg 0.923,-0.15 0.923,0.15 | name 0.923,-0.65 9 | seg 1.846,-0.15 1.846,0.15 | seg 2.769,-0.15 2.769,0.15 | seg 3.692,-0.15 3.692,0.15 | name 3.692,-0.65 12 | seg 4.615,-0.15 4.615,0.15 | seg 5.538,-0.15 5.538,0.15 | seg 6.462,-0.15 6.462,0.15 | name 6.462,-0.65 15 | seg 7.385,-0.15 7.385,0.15 | seg 8.308,-0.15 8.308,0.15 | seg 9.231,-0.15 9.231,0.15 | seg 10.154,-0.15 10.154,0.15 | seg 11.077,-0.15 11.077,0.15 | name 11.077,-0.65 20 | seg 12,-0.15 12,0.15 | dot 0.923,0.75 | seg 0.923,0.75 5.538,0.75| tag 0.923,0.75 w 5 | dot 3.692,1.6 | seg 3.692,1.6 5.538,1.6| tag 3.692,1.6 w 2 | dot 6.462,2.45 | seg 6.462,2.45 5.538,2.45| tag 6.462,2.45 e 1 | dot 11.077,3.3 | seg 11.077,3.3 5.538,3.3| tag 11.077,3.3 e 6]] || The mean is the balance point. The distances below it, $5 + 2$, match the distances above it, $1 + 6$.
 >> $\dfrac{12 + 15 + 9 + 20}{4} = 14$ || Four values share $56$.
 ~rule Mean | four values
 ~check Four lots of $14$ make $56$.
@@ -142,6 +143,7 @@ The table shows pages read each day.
 ?? sum([14,22,18,30,26])/5==22
 (b) [1] On which days were more pages read than the mean?
 ~plan Compare each day with the mean.
+>> [[bars 14 22 18 30 26 | M T W Th F | yl Pages | hl 4,5 | vals]] || The mean is $22$. Look for bars that are taller than $22$.
 >> Thursday and Friday || Only $30$ and $26$ pass $22$. || A1
 ~rule Mean | compare with $22$
 ~check Tuesday equals the mean, so it is not above.
@@ -158,6 +160,7 @@ Rui has a mean of $16$ points on $4$ quizzes.
 ?? 4*16==64
 (b) [2] What score on a fifth quiz raises the mean to $17$?
 ~plan Find the new total needed.
+>> [[geo auto 340 100 | poly 0,0 8,0 8,1.2 0,1.2 | name 4,0.6 64 | name -2.27,0.6 four quizzes | poly 0,-1.75 8,-1.75 8,-0.55 0,-0.55 | name 4,-1.15 64 | part 8,-1.75 10.6,-1.75 10.6,-0.55 8,-0.55 | name 9.3,-1.15 ? | name -2.27,-1.15 five quizzes]] || Five scores with mean $17$ add to $85$. The last score fills the gap.
 >> $5 \times 17 = 85$ || Total for five quizzes. || M1
 >> $85 - 64 = 21$ points || The extra that is needed. || A1
 ~rule Mean | five quizzes
@@ -173,6 +176,7 @@ What is the median of $8, 3, 11, 6, 9$?
 - $7.4$ :: That shares out the total. ::: Found the mean.
 - $6$ :: Check which value is in the middle. ::: Took the second value.
 ~plan Put the values in order, then take the middle.
+>> [[geo auto 260 100 | plain 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 3 | plain 1.5,0 3,0 3,1.2 1.5,1.2 | name 2.25,0.6 6 | part 3,0 4.5,0 4.5,1.2 3,1.2 | name 3.75,0.6 8 | plain 4.5,0 6,0 6,1.2 4.5,1.2 | name 5.25,0.6 9 | plain 6,0 7.5,0 7.5,1.2 6,1.2 | name 6.75,0.6 11 | arr 3.75,-1.1 3.75,-0.1 | name 3.75,-1.65 median]] || In order, two values are on each side of the middle one.
 >> $3, 6, 8, 9, 11$ || The third of five is the middle.
 ~rule Median | five values
 ~check Two values lie below $8$ and two above.
@@ -184,6 +188,7 @@ What is the median of $4, 7, 10, 15, 16, 20$?
 - $15$ :: Both middle values count here too. ::: Used the upper middle.
 - $12$ :: That shares all six values. ::: Found the mean.
 ~plan With an even number of values, average the middle pair.
+>> [[geo auto 290 100 | plain 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 4 | plain 1.5,0 3,0 3,1.2 1.5,1.2 | name 2.25,0.6 7 | part 3,0 4.5,0 4.5,1.2 3,1.2 | name 3.75,0.6 10 | part 4.5,0 6,0 6,1.2 4.5,1.2 | name 5.25,0.6 15 | plain 6,0 7.5,0 7.5,1.2 6,1.2 | name 6.75,0.6 16 | plain 7.5,0 9,0 9,1.2 7.5,1.2 | name 8.25,0.6 20 | arr 4.5,-1.1 4.5,-0.1 | name 4.5,-1.65 halfway]] || Six values have two in the middle.
 >> $\dfrac{10 + 15}{2} = 12.5$ || Halfway between the third and fourth.
 ~rule Median | six values
 ~check Three values lie below $12.5$ and three above.
@@ -203,6 +208,7 @@ What is the mode of $5, 2, 9, 2, 7, 2, 9$?
 Use the data $12, 9, 15, 12, 18, 11, 12$.
 (a) [1] Find the median.
 ~plan Order the list and take the middle.
+>> [[geo auto 310 100 | plain 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 9 | plain 1.5,0 3,0 3,1.2 1.5,1.2 | name 2.25,0.6 11 | plain 3,0 4.5,0 4.5,1.2 3,1.2 | name 3.75,0.6 12 | part 4.5,0 6,0 6,1.2 4.5,1.2 | name 5.25,0.6 12 | plain 6,0 7.5,0 7.5,1.2 6,1.2 | name 6.75,0.6 12 | plain 7.5,0 9,0 9,1.2 7.5,1.2 | name 8.25,0.6 15 | plain 9,0 10.5,0 10.5,1.2 9,1.2 | name 9.75,0.6 18 | arr 5.25,-1.1 5.25,-0.1 | name 5.25,-1.65 median]] || Write the values in order and find the middle one.
 >> $9, 11, 12, 12, 12, 15, 18$, so the median is $12$ || The fourth of seven. || A1
 ~rule Median | seven values
 ~check Three values are on each side of the fourth.
@@ -220,6 +226,7 @@ Six bags cost $14, 22, 16, 48, 18$ and $16$ dollars.
 (a) [2] Find the median price.
 ~plan Order first; the count is even.
 >> $14, 16, 16, 18, 22, 48$ || Put the prices in order. || M1
+>> [[geo auto 290 100 | plain 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 14 | plain 1.5,0 3,0 3,1.2 1.5,1.2 | name 2.25,0.6 16 | part 3,0 4.5,0 4.5,1.2 3,1.2 | name 3.75,0.6 16 | part 4.5,0 6,0 6,1.2 4.5,1.2 | name 5.25,0.6 18 | plain 6,0 7.5,0 7.5,1.2 6,1.2 | name 6.75,0.6 22 | plain 7.5,0 9,0 9,1.2 7.5,1.2 | name 8.25,0.6 48 | arr 4.5,-1.1 4.5,-0.1 | name 4.5,-1.65 halfway]] || Three values are on each side of the middle.
 >> $\dfrac{16 + 18}{2} = 17$ dollars || Average the middle pair. || A1
 ~rule Median | six prices
 ~check Three prices are under $17$ and three over.
@@ -245,6 +252,7 @@ A worker's tips over six days are $20, 22, 25, 23, 21$ and $90$ dollars.
 ?? (201/6==33.5) and (22+23)/2==22.5
 (b) [1] Which better describes a usual day? Explain.
 ~plan Think about the effect of the $90$.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 20 | seg 1.714,-0.15 1.714,0.15 | name 1.714,-0.65 30 | seg 3.429,-0.15 3.429,0.15 | name 3.429,-0.65 40 | seg 5.143,-0.15 5.143,0.15 | name 5.143,-0.65 50 | seg 6.857,-0.15 6.857,0.15 | name 6.857,-0.65 60 | seg 8.571,-0.15 8.571,0.15 | name 8.571,-0.65 70 | seg 10.286,-0.15 10.286,0.15 | name 10.286,-0.65 80 | seg 12,-0.15 12,0.15 | name 12,-0.65 90 | dot 0,0 | dot 0.171,0 | dot 0.343,0 | dot 0.514,0 | dot 0.857,0 | dot 12,0 | dot 0.429,0 | name 0.429,0.8 median | dot 2.314,0 | name 2.314,0.8 mean]] || Five values are close together. The $90$ pulls the mean away from them.
 >> The median, since the $90$ pulls the mean up || One unusual value moves the mean. || R1
 ~rule Outlier | the $90$
 ~check Without the $90$ the mean is $22.2$, close to the median.
@@ -259,6 +267,7 @@ What is the range of $15, 8, 23, 11, 19$?
 - $31$ :: A range is a difference. ::: Added the extremes.
 - $4$ :: The list is not in order yet. ::: Used first and last.
 ~plan Subtract the smallest value from the largest.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 5 | seg 3,-0.15 3,0.15 | name 3,-0.65 10 | seg 6,-0.15 6,0.15 | name 6,-0.65 15 | seg 9,-0.15 9,0.15 | name 9,-0.65 20 | seg 12,-0.15 12,0.15 | name 12,-0.65 25 | arr 1.8,0.75 10.8,0.75 | name 6.3,1.25 range | dot 1.8,0 | name 1.8,-0.65 8 | dot 3.6,0 | dot 6,0 | dot 8.4,0 | dot 10.8,0 | name 10.8,-0.65 23]] || The range is the distance from the smallest to the largest value.
 >> $23 - 8 = 15$ || Largest less smallest.
 ~rule Range | $23$ and $8$
 ~check Starting at $8$ and adding $15$ reaches $23$.
@@ -270,6 +279,7 @@ A data set has $Q_1 = 12$ and $Q_3 = 27$. What is the interquartile range?
 - $27$ :: Take away $Q_1$. ::: Gave $Q_3$.
 - $19.5$ :: That is halfway between them. ::: Averaged.
 ~plan Take the lower quartile from the upper one.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 10 | seg 3,-0.15 3,0.15 | name 3,-0.65 15 | seg 6,-0.15 6,0.15 | name 6,-0.65 20 | seg 9,-0.15 9,0.15 | name 9,-0.65 25 | seg 12,-0.15 12,0.15 | name 12,-0.65 30 | arr 1.2,0.75 10.2,0.75 | name 5.7,1.25 IQR | dot 1.2,0 | name 1.2,-1.4 Q1 | dot 10.2,0 | name 10.2,-1.4 Q3]] || The interquartile range is the distance between the quartiles.
 >> $27 - 12 = 15$ || The middle half covers this width.
 ~rule Interquartile range | $Q_3 = 27$, $Q_1 = 12$
 ~check Twelve plus fifteen returns twenty seven.
@@ -281,6 +291,7 @@ Which value is an outlier in $31, 34, 33, 35, 32, 68$?
 - $35$ :: It is close to the rest. ::: Chose the top of the group.
 - $33$ :: It is in the middle. ::: Chose a centre value.
 ~plan Look for a value far from the cluster.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 30 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 35 | seg 3,-0.15 3,0.15 | name 3,-0.65 40 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 45 | seg 6,-0.15 6,0.15 | name 6,-0.65 50 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 55 | seg 9,-0.15 9,0.15 | name 9,-0.65 60 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 65 | seg 12,-0.15 12,0.15 | name 12,-0.65 70 | dot 0.3,0 | dot 0.6,0 | dot 0.9,0 | dot 1.2,0 | dot 1.5,0 | dot 11.4,0 | name 11.4,0.7 68]] || One value is far from the rest.
 >> $68$ is over $30$ above the next value || The others lie between $31$ and $35$.
 ~rule Outlier | $68$
 ~check Removing $68$ leaves a group only $4$ wide.
@@ -296,6 +307,7 @@ Use the ordered data $6, 9, 13, 14, 18, 21, 25$.
 ?? 25-6==19
 (b) [2] Find the interquartile range.
 ~plan Split at the median and find the middle of each half.
+>> [[geo auto 310 100 | plain 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 6 | part 1.5,0 3,0 3,1.2 1.5,1.2 | name 2.25,0.6 9 | plain 3,0 4.5,0 4.5,1.2 3,1.2 | name 3.75,0.6 13 | part 4.5,0 6,0 6,1.2 4.5,1.2 | name 5.25,0.6 14 | plain 6,0 7.5,0 7.5,1.2 6,1.2 | name 6.75,0.6 18 | part 7.5,0 9,0 9,1.2 7.5,1.2 | name 8.25,0.6 21 | plain 9,0 10.5,0 10.5,1.2 9,1.2 | name 9.75,0.6 25 | arr 2.25,-1.1 2.25,-0.1 | name 2.25,-1.65 Q1 | arr 5.25,-1.1 5.25,-0.1 | name 5.25,-1.65 median | arr 8.25,-1.1 8.25,-0.1 | name 8.25,-1.65 Q3]] || The median splits the data. Let $Q_1$ and $Q_3$ be the lower and upper quartiles, the middles of the two halves.
 >> $Q_1 = 9$ and $Q_3 = 21$ || Middles of $6, 9, 13$ and $18, 21, 25$. || M1
 >> $21 - 9 = 12$ || Upper less lower quartile. || A1
 ~rule Interquartile range | quartiles $9$, $21$
@@ -307,6 +319,7 @@ The minutes eight students spent are $44, 50, 39, 47, 53, 41, 56$ and $45$.
 (a) [2] Find the median and the quartiles.
 ~plan Order the data and split it into halves.
 >> $39, 41, 44, 45, 47, 50, 53, 56$, median $46$ || Halfway between $45$ and $47$. || M1
+>> [[geo auto 340 100 | plain 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 39 | part 1.5,0 3,0 3,1.2 1.5,1.2 | name 2.25,0.6 41 | part 3,0 4.5,0 4.5,1.2 3,1.2 | name 3.75,0.6 44 | part 4.5,0 6,0 6,1.2 4.5,1.2 | name 5.25,0.6 45 | part 6,0 7.5,0 7.5,1.2 6,1.2 | name 6.75,0.6 47 | part 7.5,0 9,0 9,1.2 7.5,1.2 | name 8.25,0.6 50 | part 9,0 10.5,0 10.5,1.2 9,1.2 | name 9.75,0.6 53 | plain 10.5,0 12,0 12,1.2 10.5,1.2 | name 11.25,0.6 56 | arr 3,-1.1 3,-0.1 | name 3,-1.65 Q1 | arr 6,-1.1 6,-0.1 | name 6,-1.65 median | arr 9,-1.1 9,-0.1 | name 9,-1.65 Q3]] || The median splits the data into two halves of four. Let $Q_1$ and $Q_3$ be the lower and upper quartiles, the middles of the halves.
 >> $Q_1 = 42.5$, $Q_3 = 51.5$ || Let $Q_1$ and $Q_3$ be the middles of each group of four. || A1
 ~rule Median | then quartiles
 ~check The four values below $46$ have middle pair $41$ and $44$.
@@ -323,6 +336,7 @@ The minutes eight students spent are $44, 50, 39, 47, 53, 41, 56$ and $45$.
 The highest temperatures on seven days are $18, 19, 21, 22, 23, 24$ and $41$ degrees.
 (a) [2] Find the range with and without the value $41$.
 ~plan Do the subtraction twice.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 15 | seg 2,-0.15 2,0.15 | name 2,-0.65 20 | seg 4,-0.15 4,0.15 | name 4,-0.65 25 | seg 6,-0.15 6,0.15 | name 6,-0.65 30 | seg 8,-0.15 8,0.15 | name 8,-0.65 35 | seg 10,-0.15 10,0.15 | name 10,-0.65 40 | seg 12,-0.15 12,0.15 | name 12,-0.65 45 | dot 1.2,0 | dot 1.6,0 | dot 2.4,0 | dot 2.8,0 | dot 3.2,0 | dot 3.6,0 | dot 10.4,0 | name 10.4,0.7 41]] || One value is far to the right of the others.
 >> $41 - 18 = 23$ || Range with every day. || A1
 >> $24 - 18 = 6$ || Range without the unusual day. || A1
 ~rule Range | with and without
@@ -331,6 +345,7 @@ The highest temperatures on seven days are $18, 19, 21, 22, 23, 24$ and $41$ deg
 ?? 41-18==23 and 24-18==6
 (b) [2] Find the interquartile range of all seven values and say why it is less affected.
 ~plan Quartiles ignore the ends.
+>> [[geo auto 310 100 | plain 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 18 | part 1.5,0 3,0 3,1.2 1.5,1.2 | name 2.25,0.6 19 | plain 3,0 4.5,0 4.5,1.2 3,1.2 | name 3.75,0.6 21 | part 4.5,0 6,0 6,1.2 4.5,1.2 | name 5.25,0.6 22 | plain 6,0 7.5,0 7.5,1.2 6,1.2 | name 6.75,0.6 23 | part 7.5,0 9,0 9,1.2 7.5,1.2 | name 8.25,0.6 24 | plain 9,0 10.5,0 10.5,1.2 9,1.2 | name 9.75,0.6 41 | arr 2.25,-1.1 2.25,-0.1 | name 2.25,-1.65 Q1 | arr 5.25,-1.1 5.25,-0.1 | name 5.25,-1.65 median | arr 8.25,-1.1 8.25,-0.1 | name 8.25,-1.65 Q3]] || Let $Q_1$ and $Q_3$ be the lower and upper quartiles. They come from inside the list, so $41$ does not touch them.
 >> $Q_3 - Q_1 = 24 - 19 = 5$ || Quartiles of the seven values. || M1
 >> It uses the middle half, so one extreme value barely matters || The $41$ lies outside the box. || R1
 ~rule Interquartile range | ignores extremes
@@ -346,6 +361,7 @@ What is the mean absolute deviation of $4, 6, 8, 10$?
 - $6$ :: That is the range. ::: Found the range.
 - $8$ :: Divide the total distance by $4$. ::: Gave the total distance.
 ~plan Find the mean, then average the distances from it.
+>> [[geo auto 330 150 | seg -.4,0 12.4,0 | dash 6,0 6,3.9 | name 6,4.4 mean 7 | seg 0,-0.15 0,0.15 | name 0,-0.65 3 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 4 | seg 3,-0.15 3,0.15 | name 3,-0.65 5 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 6 | seg 6,-0.15 6,0.15 | name 6,-0.65 7 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 8 | seg 9,-0.15 9,0.15 | name 9,-0.65 9 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 10 | seg 12,-0.15 12,0.15 | name 12,-0.65 11 | dot 1.5,0.75 | seg 1.5,0.75 6,0.75 | tag 1.5,0.75 w 3 | dot 4.5,1.6 | seg 4.5,1.6 6,1.6 | tag 4.5,1.6 w 1 | dot 7.5,2.45 | seg 7.5,2.45 6,2.45 | tag 7.5,2.45 e 1 | dot 10.5,3.3 | seg 10.5,3.3 6,3.3 | tag 10.5,3.3 e 3]] || The mean is $7$. Each line is the distance of a value from the mean.
 >> $\dfrac{3 + 1 + 1 + 3}{4} = 2$ || The mean is $7$.
 ~rule Mean absolute deviation | mean $7$
 ~check Two of the values are $1$ away and two are $3$ away.
@@ -368,6 +384,7 @@ The mean of a data set is $20$. How far is the value $14$ from the mean?
 - $34$ :: A distance is a difference. ::: Added.
 - $14$ :: That is the value itself. ::: Gave the value.
 ~plan A distance is the size of the difference.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 12 | seg 1.2,-0.15 1.2,0.15 | name 1.2,-0.65 13 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 14 | seg 3.6,-0.15 3.6,0.15 | name 3.6,-0.65 15 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 16 | seg 6,-0.15 6,0.15 | name 6,-0.65 17 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 18 | seg 8.4,-0.15 8.4,0.15 | name 8.4,-0.65 19 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 20 | seg 10.8,-0.15 10.8,0.15 | name 10.8,-0.65 21 | seg 12,-0.15 12,0.15 | name 12,-0.65 22 | arr 9.6,0.75 2.4,0.75 | name 6,1.25 ? | dot 2.4,0 | dot 9.6,0 | name 9.6,-1.4 mean]] || Count the steps from the mean to the value.
 >> $|14 - 20| = 6$ || Count from $14$ up to $20$.
 ~rule Mean absolute deviation | one distance
 ~check Six more than $14$ is the mean.
@@ -383,6 +400,7 @@ Use the data $10, 12, 14, 16, 18$.
 ?? sum([10,12,14,16,18])/5==14
 (b) [2] Find the mean absolute deviation.
 ~plan Average the distances from $14$.
+>> [[geo auto 330 150 | seg -.4,0 12.4,0 | dash 6,0 6,4.75 | name 6,5.25 mean 14 | seg 0,-0.15 0,0.15 | name 0,-0.65 9 | seg 1.2,-0.15 1.2,0.15 | name 1.2,-0.65 10 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 11 | seg 3.6,-0.15 3.6,0.15 | name 3.6,-0.65 12 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 13 | seg 6,-0.15 6,0.15 | name 6,-0.65 14 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 15 | seg 8.4,-0.15 8.4,0.15 | name 8.4,-0.65 16 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 17 | seg 10.8,-0.15 10.8,0.15 | name 10.8,-0.65 18 | seg 12,-0.15 12,0.15 | name 12,-0.65 19 | dot 1.2,0.75 | seg 1.2,0.75 6,0.75 | tag 1.2,0.75 w 4 | dot 3.6,1.6 | seg 3.6,1.6 6,1.6 | tag 3.6,1.6 w 2 | dot 6,2.45 | tag 6,2.45 e 0 | dot 8.4,3.3 | seg 8.4,3.3 6,3.3 | tag 8.4,3.3 e 2 | dot 10.8,4.15 | seg 10.8,4.15 6,4.15 | tag 10.8,4.15 e 4]] || Each line is the distance of a value from the mean.
 >> $4, 2, 0, 2, 4$ || Distance of each value. || M1
 >> $12 \div 5 = 2.4$ || Average those distances. || A1
 ~rule Mean absolute deviation | five distances
@@ -400,6 +418,7 @@ Five plants have heights $21, 25, 22, 28$ and $24$ cm.
 ?? sum([21,25,22,28,24])/5==24
 (b) [2] Find the mean absolute deviation.
 ~plan Take each distance, then average.
+>> [[geo auto 330 150 | seg -.4,0 12.4,0 | dash 5.333,0 5.333,4.75 | name 5.333,5.25 mean 24 | seg 0,-0.15 0,0.15 | name 0,-0.65 20 | seg 1.333,-0.15 1.333,0.15 | name 1.333,-0.65 21 | seg 2.667,-0.15 2.667,0.15 | name 2.667,-0.65 22 | seg 4,-0.15 4,0.15 | name 4,-0.65 23 | seg 5.333,-0.15 5.333,0.15 | name 5.333,-0.65 24 | seg 6.667,-0.15 6.667,0.15 | name 6.667,-0.65 25 | seg 8,-0.15 8,0.15 | name 8,-0.65 26 | seg 9.333,-0.15 9.333,0.15 | name 9.333,-0.65 27 | seg 10.667,-0.15 10.667,0.15 | name 10.667,-0.65 28 | seg 12,-0.15 12,0.15 | name 12,-0.65 29 | dot 1.333,0.75 | seg 1.333,0.75 5.333,0.75 | tag 1.333,0.75 w 3 | dot 6.667,1.6 | seg 6.667,1.6 5.333,1.6 | tag 6.667,1.6 e 1 | dot 2.667,2.45 | seg 2.667,2.45 5.333,2.45 | tag 2.667,2.45 w 2 | dot 10.667,3.3 | seg 10.667,3.3 5.333,3.3 | tag 10.667,3.3 e 4 | dot 5.333,4.15 | tag 5.333,4.15 e 0]] || Each line is the distance of a height from the mean.
 >> $3, 1, 2, 4, 0$ || Distances from $24$. || M1
 >> $10 \div 5 = 2$ cm || Mean distance. || A1
 ~rule Mean absolute deviation | heights
@@ -419,6 +438,7 @@ Waiting times in minutes for two buses are: A: $5, 6, 7, 6$. B: $2, 10, 3, 9$.
 (b) [3] Find both mean absolute deviations and say which bus is more reliable.
 ~plan Spread decides reliability.
 >> A: $\dfrac{1+0+1+0}{4} = 0.5$ || Distances from $6$ for A. || M1
+>> [[geo auto 330 150 | seg -.4,0 12.4,0 | dash 6,0 6,3.9 | name 6,4.4 mean 6 | seg 0,-0.15 0,0.15 | name 0,-0.65 1 | seg 1.2,-0.15 1.2,0.15 | name 1.2,-0.65 2 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 3 | seg 3.6,-0.15 3.6,0.15 | name 3.6,-0.65 4 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 5 | seg 6,-0.15 6,0.15 | name 6,-0.65 6 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 7 | seg 8.4,-0.15 8.4,0.15 | name 8.4,-0.65 8 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 9 | seg 10.8,-0.15 10.8,0.15 | name 10.8,-0.65 10 | seg 12,-0.15 12,0.15 | name 12,-0.65 11 | dot 1.2,0.75 | seg 1.2,0.75 6,0.75 | tag 1.2,0.75 w 4 | dot 10.8,1.6 | seg 10.8,1.6 6,1.6 | tag 10.8,1.6 e 4 | dot 2.4,2.45 | seg 2.4,2.45 6,2.45 | tag 2.4,2.45 w 3 | dot 9.6,3.3 | seg 9.6,3.3 6,3.3 | tag 9.6,3.3 e 3]] || The waits for bus B are far from the mean of $6$ minutes.
 >> B: $\dfrac{4+4+3+3}{4} = 3.5$ || Distances from $6$ for B. || M1
 >> A, since its waits stay closer to the mean || Smaller deviation. || R1
 ~rule Mean absolute deviation | compare

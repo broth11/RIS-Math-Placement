@@ -101,6 +101,10 @@ window.UNITS.d8={
        "p": "Count in groups so none is missed."
       },
       {
+       "f": "[[solid box 6 4 3]]",
+       "c": "Four edges on the top, four on the bottom and four upright ones."
+      },
+      {
        "w": "$4 + 4 + 4 = 12$",
        "r": "Top, bottom and upright edges.",
        "rules": [
@@ -151,6 +155,10 @@ window.UNITS.d8={
      "sol": [
       {
        "p": "Add the corners of the base to any apex or second base."
+      },
+      {
+       "f": "[[solid pyr 6 6]]",
+       "c": "A square pyramid has four corners on the base and one at the top."
       },
       {
        "w": "$4 + 1 = 5$",
@@ -351,6 +359,10 @@ window.UNITS.d8={
          "p": "Use the number of sides just found."
         },
         {
+         "f": "[[geo auto 170 190 | dash 4,0 2,1.212 | seg 4,5 2,6.212 | seg 4,0 4,5 | dash 2,1.212 -2,1.212 | seg 2,6.212 -2,6.212 | dash 2,1.212 2,6.212 | dash -2,1.212 -4,0 | seg -2,6.212 -4,5 | dash -2,1.212 -2,6.212 | seg -4,0 -2,-1.212 | seg -4,5 -2,3.788 | seg -4,0 -4,5 | seg -2,-1.212 2,-1.212 | seg -2,3.788 2,3.788 | seg -2,-1.212 -2,3.788 | seg 2,-1.212 4,0 | seg 2,3.788 4,5 | seg 2,-1.212 2,3.788]]",
+         "c": "A prism with a six-sided base. Count two ends and one rectangle for each side of the base."
+        },
+        {
          "w": "$6 + 2 = 8$ faces",
          "r": "Six rectangles and two hexagons.",
          "m": "A1"
@@ -426,6 +438,10 @@ window.UNITS.d8={
        "p": "All six faces of a cube match."
       },
       {
+       "f": "[[geo auto 230 260 | part 0,0 4,0 4,4 0,4 | poly 0,4 4,4 4,8 0,8 | poly 0,-4 4,-4 4,0 0,0 | poly -4,0 0,0 0,4 -4,4 | poly 4,0 8,0 8,4 4,4 | poly 0,8 4,8 4,12 0,12 | side 4,-4 0,-4 4 cm | side 4,0 4,-4 4 cm | side -4,0 -4,4 4 cm]]",
+       "c": "Unfold the cube. The net is six equal squares."
+      },
+      {
        "w": "$6 \\times 4 \\times 4 = 96$ cm²",
        "r": "Six equal square faces.",
        "rules": [
@@ -478,6 +494,10 @@ window.UNITS.d8={
        "p": "Find the three different faces, then double."
       },
       {
+       "f": "[[geo auto 280 230 | part 0,0 5,0 5,3 0,3 | name 2.5,1.5 15 | poly 0,3 5,3 5,5 0,5 | name 2.5,4 10 | poly 0,-2 5,-2 5,0 0,0 | name 2.5,-1 10 | poly -2,0 0,0 0,3 -2,3 | name -1,1.5 6 | poly 5,0 7,0 7,3 5,3 | name 6,1.5 6 | poly 0,5 5,5 5,8 0,8 | name 2.5,6.5 15 | side 5,-2 0,-2 5 cm | side 5,0 5,-2 2 cm | side -2,0 -2,3 3 cm]]",
+       "c": "Unfold the box. Opposite faces are equal, so each area appears twice."
+      },
+      {
        "w": "$2(15 + 10 + 6) = 62$ cm²",
        "r": "Top, front and side, each twice.",
        "rules": [
@@ -528,6 +548,10 @@ window.UNITS.d8={
      "sol": [
       {
        "p": "Pair up the two longest edges."
+      },
+      {
+       "f": "[[solid box 10 4 3 | w 10 cm | d 4 cm | h 3 cm]]",
+       "c": "The top and bottom use the two longest edges."
       },
       {
        "w": "$10 \\times 4 = 40$ cm²",
@@ -804,6 +828,10 @@ window.UNITS.d8={
        "p": "Add the square to four triangles."
       },
       {
+       "f": "[[geo auto 220 220 | part 0,0 6,0 6,6 0,6 | poly 0,0 6,0 3,-5 | poly 6,0 6,6 11,3 | poly 6,6 0,6 3,11 | poly 0,6 0,0 -5,3 | dash 6,3 11,3 | rt 6,3 6,6 11,3 | side 11,3 6,3 5 cm | side 6,6 0,6 6 cm]]",
+       "c": "Unfold the pyramid into one square and four equal triangles."
+      },
+      {
        "w": "$36 + 4 \\times \\dfrac12 \\times 6 \\times 5 = 96$ cm²",
        "r": "Base plus four faces.",
        "rules": [
@@ -856,6 +884,10 @@ window.UNITS.d8={
        "p": "A face is a triangle with the slant height as its height."
       },
       {
+       "f": "[[geo auto 220 230 | poly 0,0 8,0 4,10 | side 8,0 0,0 8 cm | dash 4,0 4,10 | rt 4,0 8,0 4,10 | side 4,10 4,0 10 cm]]",
+       "c": "The slant height is the height of the triangular face."
+      },
+      {
        "w": "$\\dfrac12 \\times 8 \\times 10 = 40$ cm²",
        "r": "Halve base times height.",
        "rules": [
@@ -906,6 +938,10 @@ window.UNITS.d8={
      "sol": [
       {
        "p": "Start at the base and look at each of its edges."
+      },
+      {
+       "f": "[[geo auto 220 220 | part 0,0 4,0 4,4 0,4 | poly 0,0 4,0 2,-5 | poly 4,0 4,4 9,2 | poly 4,4 0,4 2,9 | poly 0,4 0,0 -5,2 | dash 4,2 9,2 | rt 4,2 4,4 9,2]]",
+       "c": "The net of a square pyramid."
       },
       {
        "w": "One square and four triangles",
@@ -1012,6 +1048,10 @@ window.UNITS.d8={
        "sol": [
         {
          "p": "Leave the base out."
+        },
+        {
+         "f": "[[geo auto 220 220 | plain 0,0 5,0 5,5 0,5 | poly 0,0 5,0 2.5,-9 | poly 5,0 5,5 14,2.5 | poly 5,5 0,5 2.5,14 | poly 0,5 0,0 -9,2.5 | dash 5,2.5 14,2.5 | rt 5,2.5 5,5 14,2.5 | tag 14,2.5 e 9 cm | side 5,5 0,5 5 cm]]",
+         "c": "The lateral area is the four shaded triangles only."
         },
         {
          "w": "$4 \\times \\dfrac12 \\times 5 \\times 9$",
@@ -1247,6 +1287,10 @@ window.UNITS.d8={
        "p": "Change the mixed number to a fraction, then multiply."
       },
       {
+       "f": "[[solid box 4 3 2.5 | w 4 cm | d 3 cm | h 2.5 cm]]",
+       "c": ""
+      },
+      {
        "w": "$\\dfrac52 \\times 4 \\times 3 = 30$ cm³",
        "r": "Five halves of the $12$ cm² end.",
        "rules": [
@@ -1297,6 +1341,10 @@ window.UNITS.d8={
      "sol": [
       {
        "p": "Count how many small cubes fit along each edge."
+      },
+      {
+       "f": "[[geo auto 230 130 | poly 0,0 2,0 2,2 0,2 | poly 0,2 2,2 2,4 0,4 | poly 2,0 4,0 4,2 2,2 | poly 2,2 4,2 4,4 2,4 | poly 4,0 6,0 6,2 4,2 | poly 4,2 6,2 6,4 4,4 | poly 6,0 8,0 8,2 6,2 | poly 6,2 8,2 8,4 6,4 | side 8,0 0,0 2 cm: 4 cubes | side 8,4 8,0 1 cm: 2 cubes]]",
+       "c": "The front of the box. It is also $2$ cubes deep."
       },
       {
        "w": "$4 \\times 2 \\times 2 = 16$",
@@ -1374,6 +1422,10 @@ window.UNITS.d8={
          "p": "Multiply the three edges."
         },
         {
+         "f": "[[solid box 60 30 40 | w 60 cm | d 30 cm | h 40 cm]]",
+         "c": ""
+        },
+        {
          "w": "$60 \\times 30 \\times 40$",
          "r": "Edges in the same units.",
          "m": "M1"
@@ -1441,6 +1493,10 @@ window.UNITS.d8={
        "sol": [
         {
          "p": "Multiply, writing the mixed number as a fraction."
+        },
+        {
+         "f": "[[solid box 1.5 0.75 2 | w 1 1/2 m | d 3/4 m | h 2 m]]",
+         "c": ""
         },
         {
          "w": "$\\dfrac32 \\times \\dfrac34 \\times 2$",
@@ -1542,6 +1598,10 @@ window.UNITS.d8={
      "p": "Count each end and then the joining edges."
     },
     {
+     "f": "[[geo auto 190 150 | seg 0,0 4,0 1.6,3 0,0 | seg 4,0 9,2 | seg 1.6,3 6.6,5 | seg 9,2 6.6,5 | dash 0,0 5,2 | dash 5,2 9,2 | dash 5,2 6.6,5]]",
+     "c": "Three edges on each end and three joining them."
+    },
+    {
      "w": "$3 + 3 + 3 = 9$",
      "r": "Two triangles and three joins.",
      "rules": [
@@ -1596,6 +1656,10 @@ window.UNITS.d8={
    "sol": [
     {
      "p": "Sort the faces into ends and sides."
+    },
+    {
+     "f": "[[geo auto 280 230 | part 0,0 6,0 6,2 0,2 | name 3,1 12 | poly 0,2 6,2 6,4 0,4 | name 3,3 12 | poly 0,-2 6,-2 6,0 0,0 | name 3,-1 12 | poly -2,0 0,0 0,2 -2,2 | name -1,1 4 | poly 6,0 8,0 8,2 6,2 | name 7,1 4 | poly 0,4 6,4 6,6 0,6 | name 3,5 12 | side 6,-2 0,-2 6 cm | side 6,0 6,-2 2 cm | side -2,0 -2,2 2 cm]]",
+     "c": "Unfold the box. Four faces are $6$ by $2$ and two are $2$ by $2$."
     },
     {
      "w": "$2 \\times 4 + 4 \\times 12 = 56$ cm²",
@@ -1654,6 +1718,10 @@ window.UNITS.d8={
      "p": "Square first, then four triangles."
     },
     {
+     "f": "[[geo auto 220 220 | part 0,0 4,0 4,4 0,4 | poly 0,0 4,0 2,-7 | poly 4,0 4,4 11,2 | poly 4,4 0,4 2,11 | poly 0,4 0,0 -7,2 | dash 4,2 11,2 | rt 4,2 4,4 11,2 | tag 11,2 e 7 cm | side 4,4 0,4 4 cm]]",
+     "c": "One square and four equal triangles."
+    },
+    {
      "w": "$16 + 4 \\times 14 = 72$ cm²",
      "r": "Each face is half of $4$ times $7$.",
      "rules": [
@@ -1710,6 +1778,10 @@ window.UNITS.d8={
      "p": "Multiply the base area by the height."
     },
     {
+     "f": "[[solid box 8 3 1 | w 8 cm | d 3 cm | h 1/2 cm | cap Not to scale]]",
+     "c": ""
+    },
+    {
      "w": "$24 \\times \\dfrac12 = 12$ cm³",
      "r": "Base $24$, height one half.",
      "rules": [
@@ -1745,6 +1817,10 @@ window.UNITS.d8={
      "sol": [
       {
        "p": "Use the number of sides of the base."
+      },
+      {
+       "f": "[[geo auto 190 180 | dash 4,0 2.828,0.99 | seg 4,0 0,6 | dash 2.828,0.99 0,1.4 | dash 2.828,0.99 0,6 | dash 0,1.4 -2.828,0.99 | dash 0,1.4 0,6 | dash -2.828,0.99 -4,0 | dash -2.828,0.99 0,6 | seg -4,0 -2.828,-0.99 | seg -4,0 0,6 | seg -2.828,-0.99 0,-1.4 | seg -2.828,-0.99 0,6 | seg 0,-1.4 2.828,-0.99 | seg 0,-1.4 0,6 | seg 2.828,-0.99 4,0 | seg 2.828,-0.99 0,6]]",
+       "c": "One base, and one triangle on each of its $8$ sides."
       },
       {
        "w": "$8 + 1 = 9$ faces",
@@ -1791,6 +1867,10 @@ window.UNITS.d8={
      "sol": [
       {
        "p": "Three different faces, each twice."
+      },
+      {
+       "f": "[[geo auto 280 230 | part 0,0 9,0 9,6 0,6 | name 4.5,3 54 | poly 0,6 9,6 9,10 0,10 | name 4.5,8 36 | poly 0,-4 9,-4 9,0 0,0 | name 4.5,-2 36 | poly -4,0 0,0 0,6 -4,6 | name -2,3 24 | poly 9,0 13,0 13,6 9,6 | name 11,3 24 | poly 0,10 9,10 9,16 0,16 | name 4.5,13 54 | side 9,-4 0,-4 9 cm | side 9,0 9,-4 4 cm | side -4,0 -4,6 6 cm]]",
+       "c": "Unfold the box. Opposite faces are equal."
       },
       {
        "w": "$54 + 36 + 24 = 114$",
@@ -1844,6 +1924,10 @@ window.UNITS.d8={
        "p": "Base and four triangles."
       },
       {
+       "f": "[[geo auto 220 220 | part 0,0 8,0 8,8 0,8 | poly 0,0 8,0 4,-5 | poly 8,0 8,8 13,4 | poly 8,8 0,8 4,13 | poly 0,8 0,0 -5,4 | dash 8,4 13,4 | rt 8,4 8,8 13,4 | side 13,4 8,4 5 cm | side 8,8 0,8 8 cm | name 4,4 8 × 8]]",
+       "c": "Unfold the pyramid into one square and four equal triangles."
+      },
+      {
        "w": "$8 \\times 8 = 64$",
        "r": "The square base.",
        "m": "M1"
@@ -1893,6 +1977,10 @@ window.UNITS.d8={
      "sol": [
       {
        "p": "Multiply the three edges."
+      },
+      {
+       "f": "[[solid box 1.2 0.5 0.4 | w 1.2 m | d 0.5 m | h 0.4 m]]",
+       "c": ""
       },
       {
        "w": "$1.2 \\times 0.5 \\times 0.4$",
@@ -1971,6 +2059,10 @@ window.UNITS.d8={
      "sol": [
       {
        "p": "Six equal faces."
+      },
+      {
+       "f": "[[geo auto 230 260 | part 0,0 5,0 5,5 0,5 | name 2.5,2.5 25 | poly 0,5 5,5 5,10 0,10 | name 2.5,7.5 25 | poly 0,-5 5,-5 5,0 0,0 | name 2.5,-2.5 25 | poly -5,0 0,0 0,5 -5,5 | name -2.5,2.5 25 | poly 5,0 10,0 10,5 5,5 | name 7.5,2.5 25 | poly 0,10 5,10 5,15 0,15 | name 2.5,12.5 25 | side 5,-5 0,-5 5 cm | side 5,0 5,-5 5 cm | side -5,0 -5,5 5 cm]]",
+       "c": "Unfold the cube into six equal squares."
       },
       {
        "w": "$6 \\times 25$",
@@ -2186,6 +2278,10 @@ window.UNITS.d8={
      "p": "Find one face, then its side."
     },
     {
+     "f": "[[geo auto 230 260 | part 0,0 3,0 3,3 0,3 | name 1.5,1.5 ? | poly 0,3 3,3 3,6 0,6 | name 1.5,4.5 ? | poly 0,-3 3,-3 3,0 0,0 | name 1.5,-1.5 ? | poly -3,0 0,0 0,3 -3,3 | name -1.5,1.5 ? | poly 3,0 6,0 6,3 3,3 | name 4.5,1.5 ? | poly 0,6 3,6 3,9 0,9 | name 1.5,7.5 ? | side 3,-3 0,-3 s | side 3,0 3,-3 s | side -3,0 -3,3 s]]",
+     "c": "The six squares of the net share $54$ cm² equally. The edge is $s$."
+    },
+    {
      "w": "$54 \\div 6 = 9$ and $3 \\times 3 = 9$",
      "r": "The side of a square of area $9$ is $3$.",
      "rules": [
@@ -2242,6 +2338,10 @@ window.UNITS.d8={
      "p": "Find one triangle and multiply by four."
     },
     {
+     "f": "[[geo auto 220 220 | plain 0,0 10,0 10,10 0,10 | poly 0,0 10,0 5,-6 | poly 10,0 10,10 16,5 | poly 10,10 0,10 5,16 | poly 0,10 0,0 -6,5 | dash 10,5 16,5 | rt 10,5 10,10 16,5 | side 16,5 10,5 6 cm | side 10,10 0,10 10 cm]]",
+     "c": "Only the four shaded triangles count."
+    },
+    {
      "w": "$4 \\times 30 = 120$ cm²",
      "r": "Each is half of $10$ times $6$.",
      "rules": [
@@ -2296,6 +2396,10 @@ window.UNITS.d8={
    "sol": [
     {
      "p": "Divide the volume by the base area."
+    },
+    {
+     "f": "[[solid box 6 5 3 | w 6 cm | d 5 cm | h h]]",
+     "c": ""
     },
     {
      "w": "$90 \\div 30 = 3$ cm",
@@ -2493,6 +2597,10 @@ window.UNITS.d8={
        "p": "Multiply the three fractions."
       },
       {
+       "f": "[[solid box 0.25 0.2 0.3 | w 1/4 m | d 1/5 m | h 3/10 m]]",
+       "c": ""
+      },
+      {
        "w": "$\\dfrac14 \\times \\dfrac15 \\times \\dfrac{3}{10}$",
        "r": "Edges multiplied together.",
        "m": "M1"
@@ -2623,6 +2731,10 @@ window.UNITS.d8={
        "p": "Work out both products."
       },
       {
+       "f": "[[solid box 4 4 4 | w 4 cm | d 4 cm | h 4 cm | box 8 4 2 | w 8 cm | d 4 cm | h 2 cm]]",
+       "c": "Box P is on the left and Box Q on the right."
+      },
+      {
        "w": "$4 \\times 4 \\times 4 = 64$",
        "r": "Box P.",
        "m": "M1"
@@ -2658,6 +2770,10 @@ window.UNITS.d8={
        "w": "P: $6 \\times 16 = 96$",
        "r": "Six equal squares.",
        "m": "M1"
+      },
+      {
+       "f": "[[geo auto 280 230 | part 0,0 8,0 8,4 0,4 | name 4,2 32 | poly 0,4 8,4 8,6 0,6 | name 4,5 16 | poly 0,-2 8,-2 8,0 0,0 | name 4,-1 16 | poly -2,0 0,0 0,4 -2,4 | name -1,2 8 | poly 8,0 10,0 10,4 8,4 | name 9,2 8 | poly 0,6 8,6 8,10 0,10 | name 4,8 32 | side 8,-2 0,-2 8 cm | side 8,0 8,-2 2 cm | side -2,0 -2,4 4 cm]]",
+       "c": "The net of Box Q has three pairs of equal faces."
       },
       {
        "w": "Q: $2(32 + 16 + 8) = 112$",

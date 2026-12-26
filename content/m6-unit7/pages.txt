@@ -7,6 +7,7 @@ A jar holds $x$ marbles. After $14$ more are put in, it holds $41$. Which equati
 - $x + 41 = 14$ :: $41$ is the total, so it stands alone. ::: Swapped the total and the change.
 - $14x = 41$ :: Adding more is not multiplying. ::: Multiplied instead of adding.
 ~plan Follow the story in order: start, change, finish.
+>> [[geo auto 280 90 | part 0,0 5,0 5,1.2 0,1.2 | name 2.5,0.6 x | poly 5,0 9,0 9,1.2 5,1.2 | name 7,0.6 14 | dim 0,1.2 9,1.2 41 | seg 4.5,2.409 4.5,2.409]] || The two parts together make $41$.
 >> $x + 14 = 41$ || The marbles at the start and the ones added make the total.
 ~rule Writing an expression | more means $+$
 ~check If $x = 27$, then $27 + 14$ is $41$.
@@ -18,6 +19,7 @@ Solve $n - 27 = 35$.
 - $52$ :: Carry the ten when adding. ::: Added with a place value slip.
 - $27$ :: That is the number being taken away. ::: Picked a number from the equation.
 ~plan A subtraction is undone by adding.
+>> [[geo auto 280 90 | poly 0,0 4,0 4,1.2 0,1.2 | name 2,0.6 27 | part 4,0 9,0 9,1.2 4,1.2 | name 6.5,0.6 35 | dim 0,1.2 9,1.2 n | seg 4.5,2.409 4.5,2.409]] || Taking $27$ from $n$ leaves $35$, so $n$ is the whole bar.
 >> $n = 35 + 27 = 62$ || Add $27$ to both sides to leave $n$ alone.
 ~rule Balancing an equation | add $27$
 ~check Putting it back, $62 - 27$ gives $35$.
@@ -97,6 +99,7 @@ Solve $8a = 96$.
 - $104$ :: Adding does not undo multiplying. ::: Added $8$.
 - $768$ :: That multiplies by $8$ again. ::: Multiplied instead of dividing.
 ~plan The unknown is multiplied, so divide.
+>> [[geo auto 290 90 | part 0,0 1.3,0 1.3,1.2 0,1.2 | name 0.65,0.6 a | poly 1.3,0 2.6,0 2.6,1.2 1.3,1.2 | name 1.95,0.6 a | poly 2.6,0 3.9,0 3.9,1.2 2.6,1.2 | name 3.25,0.6 a | poly 3.9,0 5.2,0 5.2,1.2 3.9,1.2 | name 4.55,0.6 a | poly 5.2,0 6.5,0 6.5,1.2 5.2,1.2 | name 5.85,0.6 a | poly 6.5,0 7.8,0 7.8,1.2 6.5,1.2 | name 7.15,0.6 a | poly 7.8,0 9.1,0 9.1,1.2 7.8,1.2 | name 8.45,0.6 a | poly 9.1,0 10.4,0 10.4,1.2 9.1,1.2 | name 9.75,0.6 a | dim 0,1.2 10.4,1.2 96 | seg 5.2,2.419 5.2,2.419]] || Eight equal parts make $96$.
 >> $a = 96 \div 8 = 12$ || Share both sides into $8$ equal parts.
 ~rule Multiplying both sides | divide by $8$
 ~check Eight lots of twelve come to $96$.
@@ -119,6 +122,7 @@ Four friends split a bill equally. Each pays $13$ dollars. Which equation gives 
 - $b + 4 = 13$ :: Splitting is division. ::: Added the number of friends.
 - $\dfrac{4}{b} = 13$ :: The bill is what gets divided. ::: Reversed the quotient.
 ~plan Splitting equally means dividing the total.
+>> [[geo auto 280 90 | part 0,0 2.2,0 2.2,1.2 0,1.2 | name 1.1,0.6 13 | poly 2.2,0 4.4,0 4.4,1.2 2.2,1.2 | name 3.3,0.6 13 | poly 4.4,0 6.6,0 6.6,1.2 4.4,1.2 | name 5.5,0.6 13 | poly 6.6,0 8.8,0 8.8,1.2 6.6,1.2 | name 7.7,0.6 13 | dim 0,1.2 8.8,1.2 b | seg 4.4,2.409 4.4,2.409]] || Four equal shares make the bill.
 >> $\dfrac{b}{4} = 13$ || The total $b$ is shared among $4$ people.
 ~rule Writing an expression | split means $\div$
 ~check A bill of $52$ split four ways is $13$ each.
@@ -281,6 +285,7 @@ A lift can carry at most $8$ people. Which inequality describes the number of pe
 - $p \ge 8$ :: That would mean $8$ or more. ::: Reversed the sign.
 - $p > 8$ :: The lift cannot carry more than $8$. ::: Reversed and left out the endpoint.
 ~plan Decide the side of the limit, then whether the limit counts.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.2,-0.15 1.2,0.15 | name 1.2,-0.65 1 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 2 | seg 3.6,-0.15 3.6,0.15 | name 3.6,-0.65 3 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 4 | seg 6,-0.15 6,0.15 | name 6,-0.65 5 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 6 | seg 8.4,-0.15 8.4,0.15 | name 8.4,-0.65 7 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 8 | seg 10.8,-0.15 10.8,0.15 | name 10.8,-0.65 9 | seg 12,-0.15 12,0.15 | name 12,-0.65 10 | dot 0,0 | dot 1.2,0 | dot 2.4,0 | dot 3.6,0 | dot 4.8,0 | dot 6,0 | dot 7.2,0 | dot 8.4,0 | dot 9.6,0]] || The lift may hold $8$ people or fewer.
 >> $p \le 8$ || At most includes $8$ and everything below.
 ~rule Inequality words | at most means $\le$
 ~check Seven fits and nine does not.
@@ -305,6 +310,7 @@ Which value is a solution of $y < 4$?
 - $4.1$ :: That is just above $4$. ::: Looked for a nearby number.
 - $7$ :: $7$ is greater than $4$. ::: Reversed the sign.
 ~plan Put each value in and ask whether the statement is true.
+>> [[nl 0 6 1 | (-oo,4)]] || The open circle shows that $4$ itself is not a solution.
 >> $3.9 < 4$ is true || Only this value lies below $4$.
 ~rule Solution of an inequality | $y = 3.9$
 ~check On a number line $3.9$ is left of $4$.
@@ -369,6 +375,7 @@ Solve $a + 9 > 16$.
 - $a \ge 7$ :: The sign stays strict. ::: Changed the sign type.
 ~plan Undo the addition and keep the sign.
 >> $a > 16 - 9 = 7$ || Take $9$ from both sides.
+>> [[nl 0 14 1 | (7,oo)]] || The circle is open because $7$ is not a solution.
 ~rule Adding to both sides | subtract $9$
 ~check Eight works, since $17$ is more than $16$.
 ?? 8+9>16
@@ -380,6 +387,7 @@ Solve $6m \le 42$.
 - $m \le 252$ :: Divide rather than multiply. ::: Multiplied by $6$.
 ~plan The unknown is multiplied by a positive number, so divide.
 >> $m \le 42 \div 6 = 7$ || Share both sides by $6$.
+>> [[nl 0 14 1 | (-oo,7]]] || The circle is filled because $7$ is a solution.
 ~rule Multiplying by a positive number | divide by $6$
 ~check At $m = 7$ the two sides are equal, which is allowed.
 ?? 6*7<=42 and not 6*8<=42
@@ -403,6 +411,7 @@ Solve each inequality.
 ~plan Undo the subtraction.
 >> $z \ge 9 + 4$ || Add $4$ to both sides. || M1
 >> $z \ge 13$ || Keep the same sign. || A1
+>> [[nl 8 18 1 | [13,oo)]]
 ~rule Adding to both sides | add $4$
 ~check Thirteen minus four is exactly nine, which counts.
 = $z \ge 13$
@@ -411,6 +420,7 @@ Solve each inequality.
 ~plan Undo the division.
 >> $r < 3 \times 5$ || Multiply both sides by $5$. || M1
 >> $r < 15$ || The sign keeps its direction. || A1
+>> [[nl 0 20 5 | (-oo,15)]]
 ~rule Multiplying by a positive number | multiply by $5$
 ~check Ten gives $2$, which is under $3$.
 = $r < 15$
@@ -445,6 +455,7 @@ Notebooks cost $3$ dollars each. Kiran has $20$ dollars.
 ?? 3*6<=20 and not 3*7<=20
 (b) [1] What is the greatest number of notebooks Kiran can buy?
 ~plan Only whole notebooks can be bought.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 1 | seg 3,-0.15 3,0.15 | name 3,-0.65 2 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 3 | seg 6,-0.15 6,0.15 | name 6,-0.65 4 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 5 | seg 9,-0.15 9,0.15 | name 9,-0.65 6 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 7 | seg 12,-0.15 12,0.15 | name 12,-0.65 8 | arr 0,0.75 10,0.75 | name 5,1.25 can afford | dot 1.5,0 | dot 3,0 | dot 4.5,0 | dot 6,0 | dot 7.5,0 | dot 9,0]] || Only whole numbers of notebooks count, so stop at the last dot.
 >> $6$ notebooks || Round down, since a seventh costs too much. || A1
 ~rule Rounding to suit the context | round down
 ~check Seven would cost $21$, which is too much.

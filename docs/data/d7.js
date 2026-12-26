@@ -49,6 +49,10 @@ window.UNITS.d7={
        "p": "Follow the story in order: start, change, finish."
       },
       {
+       "f": "[[geo auto 280 90 | part 0,0 5,0 5,1.2 0,1.2 | name 2.5,0.6 x | poly 5,0 9,0 9,1.2 5,1.2 | name 7,0.6 14 | dim 0,1.2 9,1.2 41 | seg 4.5,2.409 4.5,2.409]]",
+       "c": "The two parts together make $41$."
+      },
+      {
        "w": "$x + 14 = 41$",
        "r": "The marbles at the start and the ones added make the total.",
        "rules": [
@@ -99,6 +103,10 @@ window.UNITS.d7={
      "sol": [
       {
        "p": "A subtraction is undone by adding."
+      },
+      {
+       "f": "[[geo auto 280 90 | poly 0,0 4,0 4,1.2 0,1.2 | name 2,0.6 27 | part 4,0 9,0 9,1.2 4,1.2 | name 6.5,0.6 35 | dim 0,1.2 9,1.2 n | seg 4.5,2.409 4.5,2.409]]",
+       "c": "Taking $27$ from $n$ leaves $35$, so $n$ is the whole bar."
       },
       {
        "w": "$n = 35 + 27 = 62$",
@@ -444,6 +452,10 @@ window.UNITS.d7={
        "p": "The unknown is multiplied, so divide."
       },
       {
+       "f": "[[geo auto 290 90 | part 0,0 1.3,0 1.3,1.2 0,1.2 | name 0.65,0.6 a | poly 1.3,0 2.6,0 2.6,1.2 1.3,1.2 | name 1.95,0.6 a | poly 2.6,0 3.9,0 3.9,1.2 2.6,1.2 | name 3.25,0.6 a | poly 3.9,0 5.2,0 5.2,1.2 3.9,1.2 | name 4.55,0.6 a | poly 5.2,0 6.5,0 6.5,1.2 5.2,1.2 | name 5.85,0.6 a | poly 6.5,0 7.8,0 7.8,1.2 6.5,1.2 | name 7.15,0.6 a | poly 7.8,0 9.1,0 9.1,1.2 7.8,1.2 | name 8.45,0.6 a | poly 9.1,0 10.4,0 10.4,1.2 9.1,1.2 | name 9.75,0.6 a | dim 0,1.2 10.4,1.2 96 | seg 5.2,2.419 5.2,2.419]]",
+       "c": "Eight equal parts make $96$."
+      },
+      {
        "w": "$a = 96 \\div 8 = 12$",
        "r": "Share both sides into $8$ equal parts.",
        "rules": [
@@ -546,6 +558,10 @@ window.UNITS.d7={
      "sol": [
       {
        "p": "Splitting equally means dividing the total."
+      },
+      {
+       "f": "[[geo auto 280 90 | part 0,0 2.2,0 2.2,1.2 0,1.2 | name 1.1,0.6 13 | poly 2.2,0 4.4,0 4.4,1.2 2.2,1.2 | name 3.3,0.6 13 | poly 4.4,0 6.6,0 6.6,1.2 4.4,1.2 | name 5.5,0.6 13 | poly 6.6,0 8.8,0 8.8,1.2 6.6,1.2 | name 7.7,0.6 13 | dim 0,1.2 8.8,1.2 b | seg 4.4,2.409 4.4,2.409]]",
+       "c": "Four equal shares make the bill."
       },
       {
        "w": "$\\dfrac{b}{4} = 13$",
@@ -1226,6 +1242,10 @@ window.UNITS.d7={
        "p": "Decide the side of the limit, then whether the limit counts."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.2,-0.15 1.2,0.15 | name 1.2,-0.65 1 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 2 | seg 3.6,-0.15 3.6,0.15 | name 3.6,-0.65 3 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 4 | seg 6,-0.15 6,0.15 | name 6,-0.65 5 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 6 | seg 8.4,-0.15 8.4,0.15 | name 8.4,-0.65 7 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 8 | seg 10.8,-0.15 10.8,0.15 | name 10.8,-0.65 9 | seg 12,-0.15 12,0.15 | name 12,-0.65 10 | dot 0,0 | dot 1.2,0 | dot 2.4,0 | dot 3.6,0 | dot 4.8,0 | dot 6,0 | dot 7.2,0 | dot 8.4,0 | dot 9.6,0]]",
+       "c": "The lift may hold $8$ people or fewer."
+      },
+      {
        "w": "$p \\le 8$",
        "r": "At most includes $8$ and everything below.",
        "rules": [
@@ -1328,6 +1348,10 @@ window.UNITS.d7={
      "sol": [
       {
        "p": "Put each value in and ask whether the statement is true."
+      },
+      {
+       "f": "[[nl 0 6 1 | (-oo,4)]]",
+       "c": "The open circle shows that $4$ itself is not a solution."
       },
       {
        "w": "$3.9 < 4$ is true",
@@ -1610,6 +1634,10 @@ window.UNITS.d7={
        "y": "Both sides move the same distance along the number line, so their order stays."
       },
       {
+       "f": "[[nl 0 14 1 | (7,oo)]]",
+       "c": "The circle is open because $7$ is not a solution."
+      },
+      {
        "k": "Eight works, since $17$ is more than $16$."
       }
      ],
@@ -1660,6 +1688,10 @@ window.UNITS.d7={
         ]
        ],
        "y": "A positive factor stretches the number line without turning it, so the order stays."
+      },
+      {
+       "f": "[[nl 0 14 1 | (-oo,7]]]",
+       "c": "The circle is filled because $7$ is a solution."
       },
       {
        "k": "At $m = 7$ the two sides are equal, which is allowed."
@@ -1757,6 +1789,10 @@ window.UNITS.d7={
          "y": "Both sides move the same distance along the number line, so their order stays."
         },
         {
+         "f": "[[nl 8 18 1 | [13,oo)]]",
+         "c": ""
+        },
+        {
          "k": "Thirteen minus four is exactly nine, which counts."
         }
        ],
@@ -1787,6 +1823,10 @@ window.UNITS.d7={
           ]
          ],
          "y": "A positive factor stretches the number line without turning it, so the order stays."
+        },
+        {
+         "f": "[[nl 0 20 5 | (-oo,15)]]",
+         "c": ""
         },
         {
          "k": "Ten gives $2$, which is under $3$."
@@ -1917,6 +1957,10 @@ window.UNITS.d7={
        "sol": [
         {
          "p": "Only whole notebooks can be bought."
+        },
+        {
+         "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 1 | seg 3,-0.15 3,0.15 | name 3,-0.65 2 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 3 | seg 6,-0.15 6,0.15 | name 6,-0.65 4 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 5 | seg 9,-0.15 9,0.15 | name 9,-0.65 6 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 7 | seg 12,-0.15 12,0.15 | name 12,-0.65 8 | arr 0,0.75 10,0.75 | name 5,1.25 can afford | dot 1.5,0 | dot 3,0 | dot 4.5,0 | dot 6,0 | dot 7.5,0 | dot 9,0]]",
+         "c": "Only whole numbers of notebooks count, so stop at the last dot."
         },
         {
          "w": "$6$ notebooks",
@@ -2217,6 +2261,10 @@ window.UNITS.d7={
      "y": "A positive factor stretches the number line without turning it, so the order stays."
     },
     {
+     "f": "[[nl 18 30 2 | [24,oo)]]",
+     "c": "The circle is filled because $24$ is a solution."
+    },
+    {
      "k": "At $24$ the quotient is exactly $6$."
     }
    ],
@@ -2240,6 +2288,10 @@ window.UNITS.d7={
      "sol": [
       {
        "p": "Getting off takes riders away."
+      },
+      {
+       "f": "[[geo auto 290 90 | poly 0,0 4.4,0 4.4,1.2 0,1.2 | name 2.2,0.6 17 get off | part 4.4,0 9.4,0 9.4,1.2 4.4,1.2 | name 6.9,0.6 26 stay on | dim 0,1.2 9.4,1.2 r | seg 4.7,2.409 4.7,2.409]]",
+       "c": "The riders at the start are the whole bar."
       },
       {
        "w": "$r - 17 = 26$",
@@ -2539,6 +2591,10 @@ window.UNITS.d7={
        "p": "Test the boundary."
       },
       {
+       "f": "[[nl 3 10 1 | (-oo,6.5)]]",
+       "c": "The open circle is at $6.5$."
+      },
+      {
        "w": "No, since $10 < 10$ is false",
        "r": "Equal is not less.",
        "m": "R1",
@@ -2580,6 +2636,10 @@ window.UNITS.d7={
        "p": "The coins and the extras total $63$."
       },
       {
+       "f": "[[geo auto 280 90 | part 0,0 6,0 6,1.2 0,1.2 | name 3,0.6 x | poly 6,0 9,0 9,1.2 6,1.2 | name 7.5,0.6 18 | dim 0,1.2 9,1.2 63 | seg 4.5,2.409 4.5,2.409]]",
+       "c": ""
+      },
+      {
        "w": "$x + 18 = 63$",
        "r": "Write the story as an equation.",
        "m": "M1"
@@ -2610,6 +2670,10 @@ window.UNITS.d7={
      "sol": [
       {
        "p": "Five lots of Jar B make Jar A."
+      },
+      {
+       "f": "[[geo auto 280 110 | poly 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 y | poly 1.6,0 3.2,0 3.2,1.2 1.6,1.2 | name 2.4,0.6 y | poly 3.2,0 4.8,0 4.8,1.2 3.2,1.2 | name 4,0.6 y | poly 4.8,0 6.4,0 6.4,1.2 4.8,1.2 | name 5.6,0.6 y | poly 6.4,0 8,0 8,1.2 6.4,1.2 | name 7.2,0.6 y | name -1.15,0.6 Jar A | part 0,-1.75 1.6,-1.75 1.6,-0.55 0,-0.55 | name 0.8,-1.15 y | name -1.15,-1.15 Jar B]]",
+       "c": "Jar A holds five times as many as Jar B, and it has $45$ coins."
       },
       {
        "w": "$5y = 45$",
@@ -2694,6 +2758,10 @@ window.UNITS.d7={
        "w": "$r \\le 7.5$",
        "r": "Divide both sides by $2$.",
        "m": "A1"
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.333,-0.15 1.333,0.15 | name 1.333,-0.65 1 | seg 2.667,-0.15 2.667,0.15 | name 2.667,-0.65 2 | seg 4,-0.15 4,0.15 | name 4,-0.65 3 | seg 5.333,-0.15 5.333,0.15 | name 5.333,-0.65 4 | seg 6.667,-0.15 6.667,0.15 | name 6.667,-0.65 5 | seg 8,-0.15 8,0.15 | name 8,-0.65 6 | seg 9.333,-0.15 9.333,0.15 | name 9.333,-0.65 7 | seg 10.667,-0.15 10.667,0.15 | name 10.667,-0.65 8 | seg 12,-0.15 12,0.15 | name 12,-0.65 9 | dot 0,0 | dot 1.333,0 | dot 2.667,0 | dot 4,0 | dot 5.333,0 | dot 6.667,0 | dot 8,0 | dot 9.333,0 | dot 10,0 | name 10,0.7 7.5]]",
+       "c": "Only whole numbers of rides count, so stop at the last dot before $7.5$."
       },
       {
        "w": "$7$ rides",
@@ -3021,6 +3089,10 @@ window.UNITS.d7={
        "p": "Longer means adding."
       },
       {
+       "f": "[[geo auto 280 90 | part 0,0 6,0 6,1.2 0,1.2 | name 3,0.6 z | poly 6,0 8.6,0 8.6,1.2 6,1.2 | name 7.3,0.6 2.6 | dim 0,1.2 8.6,1.2 9.1 | seg 4.3,2.409 4.3,2.409]]",
+       "c": "The old length and the extra length make the new length."
+      },
+      {
        "w": "$z + 2.6 = 9.1$",
        "r": "Let $z$ be the old length.",
        "m": "A1",
@@ -3318,6 +3390,10 @@ window.UNITS.d7={
        "p": "Pick the largest integer not above the limit."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 1 | seg 3,-0.15 3,0.15 | name 3,-0.65 2 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 3 | seg 6,-0.15 6,0.15 | name 6,-0.65 4 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 5 | seg 9,-0.15 9,0.15 | name 9,-0.65 6 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 7 | seg 12,-0.15 12,0.15 | name 12,-0.65 8 | dot 0,0 | dot 1.5,0 | dot 3,0 | dot 4.5,0 | dot 6,0 | dot 7.5,0 | dot 9,0 | dot 9.75,0 | name 9.75,0.7 6.5]]",
+       "c": "The solutions stop at $6.5$. The last whole number is $6$."
+      },
+      {
        "w": "$6$",
        "r": "Seven would pass $6.5$.",
        "m": "A1",
@@ -3357,6 +3433,10 @@ window.UNITS.d7={
      "sol": [
       {
        "p": "Add back what was used."
+      },
+      {
+       "f": "[[geo auto 290 90 | poly 0,0 3.5,0 3.5,1.2 0,1.2 | name 1.75,0.6 35 used | part 3.5,0 9.5,0 9.5,1.2 3.5,1.2 | name 6.5,0.6 85 left | dim 0,1.2 9.5,1.2 t | seg 4.75,2.409 4.75,2.409]]",
+       "c": ""
       },
       {
        "w": "$t - 35 = 85$",
@@ -3473,6 +3553,10 @@ window.UNITS.d7={
        "w": "$h \\ge 8\\dfrac{1}{3}$",
        "r": "Divide both sides by $12$.",
        "m": "A1"
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 6 | seg 2,-0.15 2,0.15 | name 2,-0.65 7 | seg 4,-0.15 4,0.15 | name 4,-0.65 8 | seg 6,-0.15 6,0.15 | name 6,-0.65 9 | seg 8,-0.15 8,0.15 | name 8,-0.65 10 | seg 10,-0.15 10,0.15 | name 10,-0.65 11 | seg 12,-0.15 12,0.15 | name 12,-0.65 12 | dot 4.667,0 | name 4.667,0.7 8 1/3 | dot 6,0 | dot 8,0 | dot 10,0 | dot 12,0]]",
+       "c": "The first whole number that is large enough is $9$."
       },
       {
        "w": "$9$ sheets",

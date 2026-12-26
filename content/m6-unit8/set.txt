@@ -5,6 +5,7 @@ How many edges does a triangular prism have?
 - $5$ :: That is the number of faces. ::: Counted faces.
 - $12$ :: That fits a rectangular prism. ::: Used a four-sided base.
 ~plan Count each end and then the joining edges.
+>> [[geo auto 190 150 | seg 0,0 4,0 1.6,3 0,0 | seg 4,0 9,2 | seg 1.6,3 6.6,5 | seg 9,2 6.6,5 | dash 0,0 5,2 | dash 5,2 9,2 | dash 5,2 6.6,5]] || Three edges on each end and three joining them.
 >> $3 + 3 + 3 = 9$ || Two triangles and three joins.
 ~rule Counting a prism | $n = 3$
 ~check Three times the three sides is $9$.
@@ -16,6 +17,7 @@ A box is $6$ cm by $2$ cm by $2$ cm. What is its surface area?
 - $28$ cm² :: Every face has a partner. ::: Halved the total.
 - $52$ cm² :: Both square ends are needed. ::: Missed an end.
 ~plan Sort the faces into ends and sides.
+>> [[geo auto 280 230 | part 0,0 6,0 6,2 0,2 | name 3,1 12 | poly 0,2 6,2 6,4 0,4 | name 3,3 12 | poly 0,-2 6,-2 6,0 0,0 | name 3,-1 12 | poly -2,0 0,0 0,2 -2,2 | name -1,1 4 | poly 6,0 8,0 8,2 6,2 | name 7,1 4 | poly 0,4 6,4 6,6 0,6 | name 3,5 12 | side 6,-2 0,-2 6 cm | side 6,0 6,-2 2 cm | side -2,0 -2,2 2 cm]] || Unfold the box. Four faces are $6$ by $2$ and two are $2$ by $2$.
 >> $2 \times 4 + 4 \times 12 = 56$ cm² || Two squares and four rectangles.
 ~rule Surface area of a prism | ends and sides
 ~check Half the total is $28 = 12 + 12 + 4$.
@@ -27,6 +29,7 @@ A square pyramid has base edge $4$ cm and slant height $7$ cm. What is its surfa
 - $128$ cm² :: A triangle is half of base times height. ::: Forgot the half.
 - $30$ cm² :: Four faces are needed. ::: Counted one face.
 ~plan Square first, then four triangles.
+>> [[geo auto 220 220 | part 0,0 4,0 4,4 0,4 | poly 0,0 4,0 2,-7 | poly 4,0 4,4 11,2 | poly 4,4 0,4 2,11 | poly 0,4 0,0 -7,2 | dash 4,2 11,2 | rt 4,2 4,4 11,2 | tag 11,2 e 7 cm | side 4,4 0,4 4 cm]] || One square and four equal triangles.
 >> $16 + 4 \times 14 = 72$ cm² || Each face is half of $4$ times $7$.
 ~rule Surface area of a pyramid | $b = 4$, $s = 7$
 ~check The faces total $56$ and the base adds $16$.
@@ -38,6 +41,7 @@ A box is $8$ cm by $3$ cm by $\dfrac12$ cm. What is its volume?
 - $48$ cm³ :: Multiplying by $\dfrac12$ halves. ::: Divided by the fraction.
 - $11\dfrac12$ cm³ :: Multiply the edges. ::: Added.
 ~plan Multiply the base area by the height.
+>> [[solid box 8 3 1 | w 8 cm | d 3 cm | h 1/2 cm | cap Not to scale]]
 >> $24 \times \dfrac12 = 12$ cm³ || Base $24$, height one half.
 ~rule Prism volume | $B = 24$
 ~check Two of these stacked make a $1$ cm high box of $24$.
@@ -46,6 +50,7 @@ A box is $8$ cm by $3$ cm by $\dfrac12$ cm. What is its volume?
 A pyramid has an eight-sided base.
 (a) [2] State its numbers of faces and edges.
 ~plan Use the number of sides of the base.
+>> [[geo auto 190 180 | dash 4,0 2.828,0.99 | seg 4,0 0,6 | dash 2.828,0.99 0,1.4 | dash 2.828,0.99 0,6 | dash 0,1.4 -2.828,0.99 | dash 0,1.4 0,6 | dash -2.828,0.99 -4,0 | dash -2.828,0.99 0,6 | seg -4,0 -2.828,-0.99 | seg -4,0 0,6 | seg -2.828,-0.99 0,-1.4 | seg -2.828,-0.99 0,6 | seg 0,-1.4 2.828,-0.99 | seg 0,-1.4 0,6 | seg 2.828,-0.99 4,0 | seg 2.828,-0.99 0,6]] || One base, and one triangle on each of its $8$ sides.
 >> $8 + 1 = 9$ faces || Eight triangles and the base. || A1
 >> $2 \times 8 = 16$ edges || Eight round the base and eight slanting. || A1
 ~rule Counting a pyramid | $n = 8$
@@ -58,6 +63,7 @@ Find the area of paper needed to cover the box exactly.
 [[solid box 9 6 4 | w 9 cm | d 6 cm | h 4 cm]]
 (a) [3] Give your answer in cm².
 ~plan Three different faces, each twice.
+>> [[geo auto 280 230 | part 0,0 9,0 9,6 0,6 | name 4.5,3 54 | poly 0,6 9,6 9,10 0,10 | name 4.5,8 36 | poly 0,-4 9,-4 9,0 0,0 | name 4.5,-2 36 | poly -4,0 0,0 0,6 -4,6 | name -2,3 24 | poly 9,0 13,0 13,6 9,6 | name 11,3 24 | poly 0,10 9,10 9,16 0,16 | name 4.5,13 54 | side 9,-4 0,-4 9 cm | side 9,0 9,-4 4 cm | side -4,0 -4,6 6 cm]] || Unfold the box. Opposite faces are equal.
 >> $54 + 36 + 24 = 114$ || Top, front and side. || M1
 >> $2 \times 114 = 228$ || Opposite faces match. || M1
 >> $228$ cm² || Include the unit. || A1
@@ -71,6 +77,7 @@ A square pyramid has base edge $8$ cm and slant height $5$ cm.
 [[solid pyr 8 3 | w 8 cm | s 5 cm]]
 (a) [3] Find its surface area.
 ~plan Base and four triangles.
+>> [[geo auto 220 220 | part 0,0 8,0 8,8 0,8 | poly 0,0 8,0 4,-5 | poly 8,0 8,8 13,4 | poly 8,8 0,8 4,13 | poly 0,8 0,0 -5,4 | dash 8,4 13,4 | rt 8,4 8,8 13,4 | side 13,4 8,4 5 cm | side 8,8 0,8 8 cm | name 4,4 8 × 8]] || Unfold the pyramid into one square and four equal triangles.
 >> $8 \times 8 = 64$ || The square base. || M1
 >> $4 \times \dfrac12 \times 8 \times 5 = 80$ || The four faces. || M1
 >> $144$ cm² || Add the two parts. || A1
@@ -82,6 +89,7 @@ A square pyramid has base edge $8$ cm and slant height $5$ cm.
 A planter is $1.2$ m long, $0.5$ m wide and $0.4$ m deep.
 (a) [2] Find the volume of soil that fills it.
 ~plan Multiply the three edges.
+>> [[solid box 1.2 0.5 0.4 | w 1.2 m | d 0.5 m | h 0.4 m]]
 >> $1.2 \times 0.5 \times 0.4$ || Length, width, depth. || M1
 >> $0.24$ m³ || Half of $1.2$ is $0.6$, then times $0.4$. || A1
 ~rule Prism volume | $B = 0.6$
@@ -100,6 +108,7 @@ A solid has $6$ square faces with edges of $5$ cm.
 ?? 6*4/2==12
 (b) [2] Find its surface area.
 ~plan Six equal faces.
+>> [[geo auto 230 260 | part 0,0 5,0 5,5 0,5 | name 2.5,2.5 25 | poly 0,5 5,5 5,10 0,10 | name 2.5,7.5 25 | poly 0,-5 5,-5 5,0 0,0 | name 2.5,-2.5 25 | poly -5,0 0,0 0,5 -5,5 | name -2.5,2.5 25 | poly 5,0 10,0 10,5 5,5 | name 7.5,2.5 25 | poly 0,10 5,10 5,15 0,15 | name 2.5,12.5 25 | side 5,-5 0,-5 5 cm | side 5,0 5,-5 5 cm | side -5,0 -5,5 5 cm]] || Unfold the cube into six equal squares.
 >> $6 \times 25$ || Area of one face is $25$. || M1
 >> $150$ cm² || Total for all faces. || A1
 ~rule Surface area of a prism | six squares

@@ -416,6 +416,10 @@ window.UNITS.d9={
        "p": "Add the values and divide by how many there are."
       },
       {
+       "f": "[[geo auto 330 150 | seg -.4,0 12.4,0 | dash 5.538,0 5.538,3.9 | name 5.538,4.4 mean 14 | seg 0,-0.15 0,0.15 | seg 0.923,-0.15 0.923,0.15 | name 0.923,-0.65 9 | seg 1.846,-0.15 1.846,0.15 | seg 2.769,-0.15 2.769,0.15 | seg 3.692,-0.15 3.692,0.15 | name 3.692,-0.65 12 | seg 4.615,-0.15 4.615,0.15 | seg 5.538,-0.15 5.538,0.15 | seg 6.462,-0.15 6.462,0.15 | name 6.462,-0.65 15 | seg 7.385,-0.15 7.385,0.15 | seg 8.308,-0.15 8.308,0.15 | seg 9.231,-0.15 9.231,0.15 | seg 10.154,-0.15 10.154,0.15 | seg 11.077,-0.15 11.077,0.15 | name 11.077,-0.65 20 | seg 12,-0.15 12,0.15 | dot 0.923,0.75 | seg 0.923,0.75 5.538,0.75| tag 0.923,0.75 w 5 | dot 3.692,1.6 | seg 3.692,1.6 5.538,1.6| tag 3.692,1.6 w 2 | dot 6.462,2.45 | seg 6.462,2.45 5.538,2.45| tag 6.462,2.45 e 1 | dot 11.077,3.3 | seg 11.077,3.3 5.538,3.3| tag 11.077,3.3 e 6]]",
+       "c": "The mean is the balance point. The distances below it, $5 + 2$, match the distances above it, $1 + 6$."
+      },
+      {
        "w": "$\\dfrac{12 + 15 + 9 + 20}{4} = 14$",
        "r": "Four values share $56$.",
        "rules": [
@@ -627,6 +631,10 @@ window.UNITS.d9={
          "p": "Compare each day with the mean."
         },
         {
+         "f": "[[bars 14 22 18 30 26 | M T W Th F | yl Pages | hl 4,5 | vals]]",
+         "c": "The mean is $22$. Look for bars that are taller than $22$."
+        },
+        {
          "w": "Thursday and Friday",
          "r": "Only $30$ and $26$ pass $22$.",
          "m": "A1",
@@ -689,6 +697,10 @@ window.UNITS.d9={
        "sol": [
         {
          "p": "Find the new total needed."
+        },
+        {
+         "f": "[[geo auto 340 100 | poly 0,0 8,0 8,1.2 0,1.2 | name 4,0.6 64 | name -2.27,0.6 four quizzes | poly 0,-1.75 8,-1.75 8,-0.55 0,-0.55 | name 4,-1.15 64 | part 8,-1.75 10.6,-1.75 10.6,-0.55 8,-0.55 | name 9.3,-1.15 ? | name -2.27,-1.15 five quizzes]]",
+         "c": "Five scores with mean $17$ add to $85$. The last score fills the gap."
         },
         {
          "w": "$5 \\times 17 = 85$",
@@ -766,6 +778,10 @@ window.UNITS.d9={
        "p": "Put the values in order, then take the middle."
       },
       {
+       "f": "[[geo auto 260 100 | plain 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 3 | plain 1.5,0 3,0 3,1.2 1.5,1.2 | name 2.25,0.6 6 | part 3,0 4.5,0 4.5,1.2 3,1.2 | name 3.75,0.6 8 | plain 4.5,0 6,0 6,1.2 4.5,1.2 | name 5.25,0.6 9 | plain 6,0 7.5,0 7.5,1.2 6,1.2 | name 6.75,0.6 11 | arr 3.75,-1.1 3.75,-0.1 | name 3.75,-1.65 median]]",
+       "c": "In order, two values are on each side of the middle one."
+      },
+      {
        "w": "$3, 6, 8, 9, 11$",
        "r": "The third of five is the middle.",
        "rules": [
@@ -816,6 +832,10 @@ window.UNITS.d9={
      "sol": [
       {
        "p": "With an even number of values, average the middle pair."
+      },
+      {
+       "f": "[[geo auto 290 100 | plain 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 4 | plain 1.5,0 3,0 3,1.2 1.5,1.2 | name 2.25,0.6 7 | part 3,0 4.5,0 4.5,1.2 3,1.2 | name 3.75,0.6 10 | part 4.5,0 6,0 6,1.2 4.5,1.2 | name 5.25,0.6 15 | plain 6,0 7.5,0 7.5,1.2 6,1.2 | name 6.75,0.6 16 | plain 7.5,0 9,0 9,1.2 7.5,1.2 | name 8.25,0.6 20 | arr 4.5,-1.1 4.5,-0.1 | name 4.5,-1.65 halfway]]",
+       "c": "Six values have two in the middle."
       },
       {
        "w": "$\\dfrac{10 + 15}{2} = 12.5$",
@@ -903,6 +923,10 @@ window.UNITS.d9={
          "p": "Order the list and take the middle."
         },
         {
+         "f": "[[geo auto 310 100 | plain 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 9 | plain 1.5,0 3,0 3,1.2 1.5,1.2 | name 2.25,0.6 11 | plain 3,0 4.5,0 4.5,1.2 3,1.2 | name 3.75,0.6 12 | part 4.5,0 6,0 6,1.2 4.5,1.2 | name 5.25,0.6 12 | plain 6,0 7.5,0 7.5,1.2 6,1.2 | name 6.75,0.6 12 | plain 7.5,0 9,0 9,1.2 7.5,1.2 | name 8.25,0.6 15 | plain 9,0 10.5,0 10.5,1.2 9,1.2 | name 9.75,0.6 18 | arr 5.25,-1.1 5.25,-0.1 | name 5.25,-1.65 median]]",
+         "c": "Write the values in order and find the middle one."
+        },
+        {
          "w": "$9, 11, 12, 12, 12, 15, 18$, so the median is $12$",
          "r": "The fourth of seven.",
          "m": "A1",
@@ -970,6 +994,10 @@ window.UNITS.d9={
          "w": "$14, 16, 16, 18, 22, 48$",
          "r": "Put the prices in order.",
          "m": "M1"
+        },
+        {
+         "f": "[[geo auto 290 100 | plain 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 14 | plain 1.5,0 3,0 3,1.2 1.5,1.2 | name 2.25,0.6 16 | part 3,0 4.5,0 4.5,1.2 3,1.2 | name 3.75,0.6 16 | part 4.5,0 6,0 6,1.2 4.5,1.2 | name 5.25,0.6 18 | plain 6,0 7.5,0 7.5,1.2 6,1.2 | name 6.75,0.6 22 | plain 7.5,0 9,0 9,1.2 7.5,1.2 | name 8.25,0.6 48 | arr 4.5,-1.1 4.5,-0.1 | name 4.5,-1.65 halfway]]",
+         "c": "Three values are on each side of the middle."
         },
         {
          "w": "$\\dfrac{16 + 18}{2} = 17$ dollars",
@@ -1073,6 +1101,10 @@ window.UNITS.d9={
          "p": "Think about the effect of the $90$."
         },
         {
+         "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 20 | seg 1.714,-0.15 1.714,0.15 | name 1.714,-0.65 30 | seg 3.429,-0.15 3.429,0.15 | name 3.429,-0.65 40 | seg 5.143,-0.15 5.143,0.15 | name 5.143,-0.65 50 | seg 6.857,-0.15 6.857,0.15 | name 6.857,-0.65 60 | seg 8.571,-0.15 8.571,0.15 | name 8.571,-0.65 70 | seg 10.286,-0.15 10.286,0.15 | name 10.286,-0.65 80 | seg 12,-0.15 12,0.15 | name 12,-0.65 90 | dot 0,0 | dot 0.171,0 | dot 0.343,0 | dot 0.514,0 | dot 0.857,0 | dot 12,0 | dot 0.429,0 | name 0.429,0.8 median | dot 2.314,0 | name 2.314,0.8 mean]]",
+         "c": "Five values are close together. The $90$ pulls the mean away from them."
+        },
+        {
          "w": "The median, since the $90$ pulls the mean up",
          "r": "One unusual value moves the mean.",
          "m": "R1",
@@ -1143,6 +1175,10 @@ window.UNITS.d9={
        "p": "Subtract the smallest value from the largest."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 5 | seg 3,-0.15 3,0.15 | name 3,-0.65 10 | seg 6,-0.15 6,0.15 | name 6,-0.65 15 | seg 9,-0.15 9,0.15 | name 9,-0.65 20 | seg 12,-0.15 12,0.15 | name 12,-0.65 25 | arr 1.8,0.75 10.8,0.75 | name 6.3,1.25 range | dot 1.8,0 | name 1.8,-0.65 8 | dot 3.6,0 | dot 6,0 | dot 8.4,0 | dot 10.8,0 | name 10.8,-0.65 23]]",
+       "c": "The range is the distance from the smallest to the largest value."
+      },
+      {
        "w": "$23 - 8 = 15$",
        "r": "Largest less smallest.",
        "rules": [
@@ -1195,6 +1231,10 @@ window.UNITS.d9={
        "p": "Take the lower quartile from the upper one."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 10 | seg 3,-0.15 3,0.15 | name 3,-0.65 15 | seg 6,-0.15 6,0.15 | name 6,-0.65 20 | seg 9,-0.15 9,0.15 | name 9,-0.65 25 | seg 12,-0.15 12,0.15 | name 12,-0.65 30 | arr 1.2,0.75 10.2,0.75 | name 5.7,1.25 IQR | dot 1.2,0 | name 1.2,-1.4 Q1 | dot 10.2,0 | name 10.2,-1.4 Q3]]",
+       "c": "The interquartile range is the distance between the quartiles."
+      },
+      {
        "w": "$27 - 12 = 15$",
        "r": "The middle half covers this width.",
        "rules": [
@@ -1245,6 +1285,10 @@ window.UNITS.d9={
      "sol": [
       {
        "p": "Look for a value far from the cluster."
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 30 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 35 | seg 3,-0.15 3,0.15 | name 3,-0.65 40 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 45 | seg 6,-0.15 6,0.15 | name 6,-0.65 50 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 55 | seg 9,-0.15 9,0.15 | name 9,-0.65 60 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 65 | seg 12,-0.15 12,0.15 | name 12,-0.65 70 | dot 0.3,0 | dot 0.6,0 | dot 0.9,0 | dot 1.2,0 | dot 1.5,0 | dot 11.4,0 | name 11.4,0.7 68]]",
+       "c": "One value is far from the rest."
       },
       {
        "w": "$68$ is over $30$ above the next value",
@@ -1307,6 +1351,10 @@ window.UNITS.d9={
          "p": "Split at the median and find the middle of each half."
         },
         {
+         "f": "[[geo auto 310 100 | plain 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 6 | part 1.5,0 3,0 3,1.2 1.5,1.2 | name 2.25,0.6 9 | plain 3,0 4.5,0 4.5,1.2 3,1.2 | name 3.75,0.6 13 | part 4.5,0 6,0 6,1.2 4.5,1.2 | name 5.25,0.6 14 | plain 6,0 7.5,0 7.5,1.2 6,1.2 | name 6.75,0.6 18 | part 7.5,0 9,0 9,1.2 7.5,1.2 | name 8.25,0.6 21 | plain 9,0 10.5,0 10.5,1.2 9,1.2 | name 9.75,0.6 25 | arr 2.25,-1.1 2.25,-0.1 | name 2.25,-1.65 Q1 | arr 5.25,-1.1 5.25,-0.1 | name 5.25,-1.65 median | arr 8.25,-1.1 8.25,-0.1 | name 8.25,-1.65 Q3]]",
+         "c": "The median splits the data. Let $Q_1$ and $Q_3$ be the lower and upper quartiles, the middles of the two halves."
+        },
+        {
          "w": "$Q_1 = 9$ and $Q_3 = 21$",
          "r": "Middles of $6, 9, 13$ and $18, 21, 25$.",
          "m": "M1"
@@ -1352,6 +1400,10 @@ window.UNITS.d9={
          "w": "$39, 41, 44, 45, 47, 50, 53, 56$, median $46$",
          "r": "Halfway between $45$ and $47$.",
          "m": "M1"
+        },
+        {
+         "f": "[[geo auto 340 100 | plain 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 39 | part 1.5,0 3,0 3,1.2 1.5,1.2 | name 2.25,0.6 41 | part 3,0 4.5,0 4.5,1.2 3,1.2 | name 3.75,0.6 44 | part 4.5,0 6,0 6,1.2 4.5,1.2 | name 5.25,0.6 45 | part 6,0 7.5,0 7.5,1.2 6,1.2 | name 6.75,0.6 47 | part 7.5,0 9,0 9,1.2 7.5,1.2 | name 8.25,0.6 50 | part 9,0 10.5,0 10.5,1.2 9,1.2 | name 9.75,0.6 53 | plain 10.5,0 12,0 12,1.2 10.5,1.2 | name 11.25,0.6 56 | arr 3,-1.1 3,-0.1 | name 3,-1.65 Q1 | arr 6,-1.1 6,-0.1 | name 6,-1.65 median | arr 9,-1.1 9,-0.1 | name 9,-1.65 Q3]]",
+         "c": "The median splits the data into two halves of four. Let $Q_1$ and $Q_3$ be the lower and upper quartiles, the middles of the halves."
         },
         {
          "w": "$Q_1 = 42.5$, $Q_3 = 51.5$",
@@ -1418,6 +1470,10 @@ window.UNITS.d9={
          "p": "Do the subtraction twice."
         },
         {
+         "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 15 | seg 2,-0.15 2,0.15 | name 2,-0.65 20 | seg 4,-0.15 4,0.15 | name 4,-0.65 25 | seg 6,-0.15 6,0.15 | name 6,-0.65 30 | seg 8,-0.15 8,0.15 | name 8,-0.65 35 | seg 10,-0.15 10,0.15 | name 10,-0.65 40 | seg 12,-0.15 12,0.15 | name 12,-0.65 45 | dot 1.2,0 | dot 1.6,0 | dot 2.4,0 | dot 2.8,0 | dot 3.2,0 | dot 3.6,0 | dot 10.4,0 | name 10.4,0.7 41]]",
+         "c": "One value is far to the right of the others."
+        },
+        {
          "w": "$41 - 18 = 23$",
          "r": "Range with every day.",
          "m": "A1"
@@ -1448,6 +1504,10 @@ window.UNITS.d9={
        "sol": [
         {
          "p": "Quartiles ignore the ends."
+        },
+        {
+         "f": "[[geo auto 310 100 | plain 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 18 | part 1.5,0 3,0 3,1.2 1.5,1.2 | name 2.25,0.6 19 | plain 3,0 4.5,0 4.5,1.2 3,1.2 | name 3.75,0.6 21 | part 4.5,0 6,0 6,1.2 4.5,1.2 | name 5.25,0.6 22 | plain 6,0 7.5,0 7.5,1.2 6,1.2 | name 6.75,0.6 23 | part 7.5,0 9,0 9,1.2 7.5,1.2 | name 8.25,0.6 24 | plain 9,0 10.5,0 10.5,1.2 9,1.2 | name 9.75,0.6 41 | arr 2.25,-1.1 2.25,-0.1 | name 2.25,-1.65 Q1 | arr 5.25,-1.1 5.25,-0.1 | name 5.25,-1.65 median | arr 8.25,-1.1 8.25,-0.1 | name 8.25,-1.65 Q3]]",
+         "c": "Let $Q_1$ and $Q_3$ be the lower and upper quartiles. They come from inside the list, so $41$ does not touch them."
         },
         {
          "w": "$Q_3 - Q_1 = 24 - 19 = 5$",
@@ -1523,6 +1583,10 @@ window.UNITS.d9={
      "sol": [
       {
        "p": "Find the mean, then average the distances from it."
+      },
+      {
+       "f": "[[geo auto 330 150 | seg -.4,0 12.4,0 | dash 6,0 6,3.9 | name 6,4.4 mean 7 | seg 0,-0.15 0,0.15 | name 0,-0.65 3 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 4 | seg 3,-0.15 3,0.15 | name 3,-0.65 5 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 6 | seg 6,-0.15 6,0.15 | name 6,-0.65 7 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 8 | seg 9,-0.15 9,0.15 | name 9,-0.65 9 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 10 | seg 12,-0.15 12,0.15 | name 12,-0.65 11 | dot 1.5,0.75 | seg 1.5,0.75 6,0.75 | tag 1.5,0.75 w 3 | dot 4.5,1.6 | seg 4.5,1.6 6,1.6 | tag 4.5,1.6 w 1 | dot 7.5,2.45 | seg 7.5,2.45 6,2.45 | tag 7.5,2.45 e 1 | dot 10.5,3.3 | seg 10.5,3.3 6,3.3 | tag 10.5,3.3 e 3]]",
+       "c": "The mean is $7$. Each line is the distance of a value from the mean."
       },
       {
        "w": "$\\dfrac{3 + 1 + 1 + 3}{4} = 2$",
@@ -1629,6 +1693,10 @@ window.UNITS.d9={
        "p": "A distance is the size of the difference."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 12 | seg 1.2,-0.15 1.2,0.15 | name 1.2,-0.65 13 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 14 | seg 3.6,-0.15 3.6,0.15 | name 3.6,-0.65 15 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 16 | seg 6,-0.15 6,0.15 | name 6,-0.65 17 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 18 | seg 8.4,-0.15 8.4,0.15 | name 8.4,-0.65 19 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 20 | seg 10.8,-0.15 10.8,0.15 | name 10.8,-0.65 21 | seg 12,-0.15 12,0.15 | name 12,-0.65 22 | arr 9.6,0.75 2.4,0.75 | name 6,1.25 ? | dot 2.4,0 | dot 9.6,0 | name 9.6,-1.4 mean]]",
+       "c": "Count the steps from the mean to the value."
+      },
+      {
        "w": "$|14 - 20| = 6$",
        "r": "Count from $14$ up to $20$.",
        "rules": [
@@ -1687,6 +1755,10 @@ window.UNITS.d9={
        "sol": [
         {
          "p": "Average the distances from $14$."
+        },
+        {
+         "f": "[[geo auto 330 150 | seg -.4,0 12.4,0 | dash 6,0 6,4.75 | name 6,5.25 mean 14 | seg 0,-0.15 0,0.15 | name 0,-0.65 9 | seg 1.2,-0.15 1.2,0.15 | name 1.2,-0.65 10 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 11 | seg 3.6,-0.15 3.6,0.15 | name 3.6,-0.65 12 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 13 | seg 6,-0.15 6,0.15 | name 6,-0.65 14 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 15 | seg 8.4,-0.15 8.4,0.15 | name 8.4,-0.65 16 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 17 | seg 10.8,-0.15 10.8,0.15 | name 10.8,-0.65 18 | seg 12,-0.15 12,0.15 | name 12,-0.65 19 | dot 1.2,0.75 | seg 1.2,0.75 6,0.75 | tag 1.2,0.75 w 4 | dot 3.6,1.6 | seg 3.6,1.6 6,1.6 | tag 3.6,1.6 w 2 | dot 6,2.45 | tag 6,2.45 e 0 | dot 8.4,3.3 | seg 8.4,3.3 6,3.3 | tag 8.4,3.3 e 2 | dot 10.8,4.15 | seg 10.8,4.15 6,4.15 | tag 10.8,4.15 e 4]]",
+         "c": "Each line is the distance of a value from the mean."
         },
         {
          "w": "$4, 2, 0, 2, 4$",
@@ -1756,6 +1828,10 @@ window.UNITS.d9={
        "sol": [
         {
          "p": "Take each distance, then average."
+        },
+        {
+         "f": "[[geo auto 330 150 | seg -.4,0 12.4,0 | dash 5.333,0 5.333,4.75 | name 5.333,5.25 mean 24 | seg 0,-0.15 0,0.15 | name 0,-0.65 20 | seg 1.333,-0.15 1.333,0.15 | name 1.333,-0.65 21 | seg 2.667,-0.15 2.667,0.15 | name 2.667,-0.65 22 | seg 4,-0.15 4,0.15 | name 4,-0.65 23 | seg 5.333,-0.15 5.333,0.15 | name 5.333,-0.65 24 | seg 6.667,-0.15 6.667,0.15 | name 6.667,-0.65 25 | seg 8,-0.15 8,0.15 | name 8,-0.65 26 | seg 9.333,-0.15 9.333,0.15 | name 9.333,-0.65 27 | seg 10.667,-0.15 10.667,0.15 | name 10.667,-0.65 28 | seg 12,-0.15 12,0.15 | name 12,-0.65 29 | dot 1.333,0.75 | seg 1.333,0.75 5.333,0.75 | tag 1.333,0.75 w 3 | dot 6.667,1.6 | seg 6.667,1.6 5.333,1.6 | tag 6.667,1.6 e 1 | dot 2.667,2.45 | seg 2.667,2.45 5.333,2.45 | tag 2.667,2.45 w 2 | dot 10.667,3.3 | seg 10.667,3.3 5.333,3.3 | tag 10.667,3.3 e 4 | dot 5.333,4.15 | tag 5.333,4.15 e 0]]",
+         "c": "Each line is the distance of a height from the mean."
         },
         {
          "w": "$3, 1, 2, 4, 0$",
@@ -1835,6 +1911,10 @@ window.UNITS.d9={
          "w": "A: $\\dfrac{1+0+1+0}{4} = 0.5$",
          "r": "Distances from $6$ for A.",
          "m": "M1"
+        },
+        {
+         "f": "[[geo auto 330 150 | seg -.4,0 12.4,0 | dash 6,0 6,3.9 | name 6,4.4 mean 6 | seg 0,-0.15 0,0.15 | name 0,-0.65 1 | seg 1.2,-0.15 1.2,0.15 | name 1.2,-0.65 2 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 3 | seg 3.6,-0.15 3.6,0.15 | name 3.6,-0.65 4 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 5 | seg 6,-0.15 6,0.15 | name 6,-0.65 6 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 7 | seg 8.4,-0.15 8.4,0.15 | name 8.4,-0.65 8 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 9 | seg 10.8,-0.15 10.8,0.15 | name 10.8,-0.65 10 | seg 12,-0.15 12,0.15 | name 12,-0.65 11 | dot 1.2,0.75 | seg 1.2,0.75 6,0.75 | tag 1.2,0.75 w 4 | dot 10.8,1.6 | seg 10.8,1.6 6,1.6 | tag 10.8,1.6 e 4 | dot 2.4,2.45 | seg 2.4,2.45 6,2.45 | tag 2.4,2.45 w 3 | dot 9.6,3.3 | seg 9.6,3.3 6,3.3 | tag 9.6,3.3 e 3]]",
+         "c": "The waits for bus B are far from the mean of $6$ minutes."
         },
         {
          "w": "B: $\\dfrac{4+4+3+3}{4} = 3.5$",
@@ -2393,6 +2473,10 @@ window.UNITS.d9={
      "p": "Order the values, then average the middle two."
     },
     {
+     "f": "[[geo auto 220 100 | plain 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 17 | part 1.5,0 3,0 3,1.2 1.5,1.2 | name 2.25,0.6 21 | part 3,0 4.5,0 4.5,1.2 3,1.2 | name 3.75,0.6 25 | plain 4.5,0 6,0 6,1.2 4.5,1.2 | name 5.25,0.6 30 | arr 3,-1.1 3,-0.1 | name 3,-1.65 halfway]]",
+     "c": "Four values have two in the middle."
+    },
+    {
      "w": "$17, 21, 25, 30$, so $\\dfrac{21 + 25}{2} = 23$",
      "r": "Even number of values.",
      "rules": [
@@ -2449,6 +2533,10 @@ window.UNITS.d9={
      "p": "Subtract the smaller quartile from the larger."
     },
     {
+     "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 30 | seg 2,-0.15 2,0.15 | name 2,-0.65 35 | seg 4,-0.15 4,0.15 | name 4,-0.65 40 | seg 6,-0.15 6,0.15 | name 6,-0.65 45 | seg 8,-0.15 8,0.15 | name 8,-0.65 50 | seg 10,-0.15 10,0.15 | name 10,-0.65 55 | seg 12,-0.15 12,0.15 | name 12,-0.65 60 | arr 2,0.75 8.8,0.75 | name 5.4,1.25 IQR | dot 2,0 | name 2,-1.4 Q1 | dot 8.8,0 | name 8.8,-1.4 Q3]]",
+     "c": "The interquartile range is the distance between the quartiles."
+    },
+    {
      "w": "$52 - 35 = 17$",
      "r": "Width of the middle half.",
      "rules": [
@@ -2503,6 +2591,10 @@ window.UNITS.d9={
    "sol": [
     {
      "p": "Find the mean, then average the gaps to it."
+    },
+    {
+     "f": "[[geo auto 330 150 | seg -.4,0 12.4,0 | dash 6,0 6,3.9 | name 6,4.4 mean 7 | seg 0,-0.15 0,0.15 | name 0,-0.65 4 | seg 2,-0.15 2,0.15 | name 2,-0.65 5 | seg 4,-0.15 4,0.15 | name 4,-0.65 6 | seg 6,-0.15 6,0.15 | name 6,-0.65 7 | seg 8,-0.15 8,0.15 | name 8,-0.65 8 | seg 10,-0.15 10,0.15 | name 10,-0.65 9 | seg 12,-0.15 12,0.15 | name 12,-0.65 10 | dot 2,0.75 | seg 2,0.75 6,0.75 | tag 2,0.75 w 2 | dot 6,1.6 | tag 6,1.6 e 0 | dot 6,2.45 | tag 6,2.45 e 0 | dot 10,3.3 | seg 10,3.3 6,3.3 | tag 10,3.3 e 2]]",
+     "c": "The mean is $7$. Each line is the distance of a value from the mean."
     },
     {
      "w": "$\\dfrac{2 + 2 + 0 + 0}{4} = 1$",
@@ -2695,6 +2787,10 @@ window.UNITS.d9={
        "m": "M1"
       },
       {
+       "f": "[[geo auto 310 100 | plain 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 28 | plain 1.5,0 3,0 3,1.2 1.5,1.2 | name 2.25,0.6 28 | plain 3,0 4.5,0 4.5,1.2 3,1.2 | name 3.75,0.6 28 | part 4.5,0 6,0 6,1.2 4.5,1.2 | name 5.25,0.6 31 | plain 6,0 7.5,0 7.5,1.2 6,1.2 | name 6.75,0.6 33 | plain 7.5,0 9,0 9,1.2 7.5,1.2 | name 8.25,0.6 35 | plain 9,0 10.5,0 10.5,1.2 9,1.2 | name 9.75,0.6 40 | arr 5.25,-1.1 5.25,-0.1 | name 5.25,-1.65 median]]",
+       "c": "Three values are on each side of the middle one."
+      },
+      {
        "w": "Median $31$",
        "r": "The fourth of seven.",
        "m": "A1"
@@ -2746,6 +2842,10 @@ window.UNITS.d9={
        "m": "A1"
       },
       {
+       "f": "[[geo auto 340 100 | plain 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 5 | part 1.5,0 3,0 3,1.2 1.5,1.2 | name 2.25,0.6 8 | part 3,0 4.5,0 4.5,1.2 3,1.2 | name 3.75,0.6 10 | part 4.5,0 6,0 6,1.2 4.5,1.2 | name 5.25,0.6 12 | part 6,0 7.5,0 7.5,1.2 6,1.2 | name 6.75,0.6 17 | part 7.5,0 9,0 9,1.2 7.5,1.2 | name 8.25,0.6 19 | part 9,0 10.5,0 10.5,1.2 9,1.2 | name 9.75,0.6 24 | plain 10.5,0 12,0 12,1.2 10.5,1.2 | name 11.25,0.6 30 | arr 3,-1.1 3,-0.1 | name 3,-1.65 Q1 | arr 6,-1.1 6,-0.1 | name 6,-1.65 median | arr 9,-1.1 9,-0.1 | name 9,-1.65 Q3]]",
+       "c": "The median splits the data into two halves of four. Let $Q_1$ and $Q_3$ be the lower and upper quartiles, the middles of the halves."
+      },
+      {
        "w": "$Q_1 = 9$, $Q_3 = 21.5$",
        "r": "Middles of each half.",
        "m": "M1"
@@ -2795,6 +2895,10 @@ window.UNITS.d9={
        "w": "Mean $= 144 \\div 4 = 36$",
        "r": "Share the total.",
        "m": "M1"
+      },
+      {
+       "f": "[[geo auto 330 150 | seg -.4,0 12.4,0 | dash 6,0 6,3.9 | name 6,4.4 mean 36 | seg 0,-0.15 0,0.15 | seg 0.857,-0.15 0.857,0.15 | name 0.857,-0.65 30 | seg 1.714,-0.15 1.714,0.15 | seg 2.571,-0.15 2.571,0.15 | seg 3.429,-0.15 3.429,0.15 | seg 4.286,-0.15 4.286,0.15 | name 4.286,-0.65 34 | seg 5.143,-0.15 5.143,0.15 | seg 6,-0.15 6,0.15 | seg 6.857,-0.15 6.857,0.15 | seg 7.714,-0.15 7.714,0.15 | name 7.714,-0.65 38 | seg 8.571,-0.15 8.571,0.15 | seg 9.429,-0.15 9.429,0.15 | seg 10.286,-0.15 10.286,0.15 | seg 11.143,-0.15 11.143,0.15 | name 11.143,-0.65 42 | seg 12,-0.15 12,0.15 | dot 0.857,0.75 | seg 0.857,0.75 6,0.75 | tag 0.857,0.75 w 6 | dot 4.286,1.6 | seg 4.286,1.6 6,1.6 | tag 4.286,1.6 w 2 | dot 7.714,2.45 | seg 7.714,2.45 6,2.45 | tag 7.714,2.45 e 2 | dot 11.143,3.3 | seg 11.143,3.3 6,3.3 | tag 11.143,3.3 e 6]]",
+       "c": "Each line is the distance of a value from the mean."
       },
       {
        "w": "Distances $6, 2, 2, 6$",
@@ -2924,6 +3028,10 @@ window.UNITS.d9={
      "sol": [
       {
        "p": "Look at the unusual month."
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 2 | seg 1.2,-0.15 1.2,0.15 | name 1.2,-0.65 4 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 6 | seg 3.6,-0.15 3.6,0.15 | name 3.6,-0.65 8 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 10 | seg 6,-0.15 6,0.15 | name 6,-0.65 12 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 14 | seg 8.4,-0.15 8.4,0.15 | name 8.4,-0.65 16 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 18 | seg 10.8,-0.15 10.8,0.15 | name 10.8,-0.65 20 | seg 12,-0.15 12,0.15 | name 12,-0.65 22 | dot 1.2,0 | dot 1.8,0 | dot 2.4,0 | name 2.4,0.7 median | dot 4.2,0 | name 4.2,0.7 mean | dot 11.4,0]]",
+       "c": "The value $21$ pulls the mean away from the other values."
       },
       {
        "w": "The median, because $21$ raises the mean",
@@ -3236,6 +3344,10 @@ window.UNITS.d9={
      "p": "The largest is the smallest plus the range."
     },
     {
+     "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −6 | seg 1.333,-0.15 1.333,0.15 | name 1.333,-0.65 −4 | seg 2.667,-0.15 2.667,0.15 | name 2.667,-0.65 −2 | seg 4,-0.15 4,0.15 | name 4,-0.65 0 | seg 5.333,-0.15 5.333,0.15 | name 5.333,-0.65 2 | seg 6.667,-0.15 6.667,0.15 | name 6.667,-0.65 4 | seg 8,-0.15 8,0.15 | name 8,-0.65 6 | seg 9.333,-0.15 9.333,0.15 | name 9.333,-0.65 8 | seg 10.667,-0.15 10.667,0.15 | name 10.667,-0.65 10 | seg 12,-0.15 12,0.15 | name 12,-0.65 12 | arr 1.333,0.75 11.333,0.75 | name 6.333,1.25 15 | dot 1.333,0 | dot 11.333,0 | name 11.333,-1.4 ?]]",
+     "c": "Go $15$ to the right from the smallest value."
+    },
+    {
      "w": "$-4 + 15 = 11$",
      "r": "Step up from the bottom.",
      "rules": [
@@ -3483,6 +3595,10 @@ window.UNITS.d9={
        "m": "M1"
       },
       {
+       "f": "[[geo auto 290 100 | plain 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 11 | plain 1.5,0 3,0 3,1.2 1.5,1.2 | name 2.25,0.6 12 | part 3,0 4.5,0 4.5,1.2 3,1.2 | name 3.75,0.6 12 | part 4.5,0 6,0 6,1.2 4.5,1.2 | name 5.25,0.6 13 | plain 6,0 7.5,0 7.5,1.2 6,1.2 | name 6.75,0.6 15 | plain 7.5,0 9,0 9,1.2 7.5,1.2 | name 8.25,0.6 18 | arr 4.5,-1.1 4.5,-0.1 | name 4.5,-1.65 halfway]]",
+       "c": "Six values have two in the middle."
+      },
+      {
        "w": "Median $12.5$",
        "r": "Halfway between $12$ and $13$.",
        "m": "A1"
@@ -3583,6 +3699,10 @@ window.UNITS.d9={
        "w": "Mean $= 24 \\div 4 = 6$",
        "r": "Share the total.",
        "m": "M1"
+      },
+      {
+       "f": "[[geo auto 330 150 | seg -.4,0 12.4,0 | dash 6.667,0 6.667,3.9 | name 6.667,4.4 mean 6 | seg 0,-0.15 0,0.15 | name 0,-0.65 1 | seg 1.333,-0.15 1.333,0.15 | name 1.333,-0.65 2 | seg 2.667,-0.15 2.667,0.15 | name 2.667,-0.65 3 | seg 4,-0.15 4,0.15 | name 4,-0.65 4 | seg 5.333,-0.15 5.333,0.15 | name 5.333,-0.65 5 | seg 6.667,-0.15 6.667,0.15 | name 6.667,-0.65 6 | seg 8,-0.15 8,0.15 | name 8,-0.65 7 | seg 9.333,-0.15 9.333,0.15 | name 9.333,-0.65 8 | seg 10.667,-0.15 10.667,0.15 | name 10.667,-0.65 9 | seg 12,-0.15 12,0.15 | name 12,-0.65 10 | dot 1.333,0.75 | seg 1.333,0.75 6.667,0.75 | tag 1.333,0.75 w 4 | dot 4,1.6 | seg 4,1.6 6.667,1.6 | tag 4,1.6 w 2 | dot 10.667,2.45 | seg 10.667,2.45 6.667,2.45 | tag 10.667,2.45 e 3 | dot 10.667,3.3 | seg 10.667,3.3 6.667,3.3 | tag 10.667,3.3 e 3]]",
+       "c": "Each line is the distance of a value from the mean."
       },
       {
        "w": "Distances $4, 2, 3, 3$",
@@ -3714,6 +3834,10 @@ window.UNITS.d9={
        "m": "M1"
       },
       {
+       "f": "[[geo auto 330 150 | seg -.4,0 12.4,0 | dash 6,0 6,3.05 | name 6,3.55 mean 8 | seg 0,-0.15 0,0.15 | seg 0.857,-0.15 0.857,0.15 | name 0.857,-0.65 2 | seg 1.714,-0.15 1.714,0.15 | seg 2.571,-0.15 2.571,0.15 | seg 3.429,-0.15 3.429,0.15 | seg 4.286,-0.15 4.286,0.15 | seg 5.143,-0.15 5.143,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 8 | seg 6.857,-0.15 6.857,0.15 | seg 7.714,-0.15 7.714,0.15 | seg 8.571,-0.15 8.571,0.15 | seg 9.429,-0.15 9.429,0.15 | seg 10.286,-0.15 10.286,0.15 | seg 11.143,-0.15 11.143,0.15 | name 11.143,-0.65 14 | seg 12,-0.15 12,0.15 | dot 0.857,0.75 | seg 0.857,0.75 6,0.75 | tag 0.857,0.75 w 6 | dot 6,1.6 | tag 6,1.6 e 0 | dot 11.143,2.45 | seg 11.143,2.45 6,2.45 | tag 11.143,2.45 e 6]]",
+       "c": "Group Y has two values far from the mean of $8$."
+      },
+      {
        "w": "Y: $\\dfrac{6+0+6}{3} = 4$",
        "r": "Distances from $8$.",
        "m": "M1"
@@ -3761,6 +3885,10 @@ window.UNITS.d9={
        "p": "Use halves of the ordered list."
       },
       {
+       "f": "[[geo auto 310 100 | plain 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 6 | part 1.5,0 3,0 3,1.2 1.5,1.2 | name 2.25,0.6 8 | plain 3,0 4.5,0 4.5,1.2 3,1.2 | name 3.75,0.6 9 | part 4.5,0 6,0 6,1.2 4.5,1.2 | name 5.25,0.6 11 | plain 6,0 7.5,0 7.5,1.2 6,1.2 | name 6.75,0.6 12 | part 7.5,0 9,0 9,1.2 7.5,1.2 | name 8.25,0.6 14 | plain 9,0 10.5,0 10.5,1.2 9,1.2 | name 9.75,0.6 30 | arr 2.25,-1.1 2.25,-0.1 | name 2.25,-1.65 Q1 | arr 5.25,-1.1 5.25,-0.1 | name 5.25,-1.65 median | arr 8.25,-1.1 8.25,-0.1 | name 8.25,-1.65 Q3]]",
+       "c": "The median splits the data. Let $Q_1$ and $Q_3$ be the lower and upper quartiles, the middles of the two halves."
+      },
+      {
        "w": "Median $11$",
        "r": "The fourth of seven.",
        "m": "A1"
@@ -3796,6 +3924,10 @@ window.UNITS.d9={
        "w": "The median",
        "r": "The $30$ cm plant raises the mean.",
        "m": "A1"
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 5 | seg 0.462,-0.15 0.462,0.15 | seg 0.923,-0.15 0.923,0.15 | seg 1.385,-0.15 1.385,0.15 | seg 1.846,-0.15 1.846,0.15 | seg 2.308,-0.15 2.308,0.15 | name 2.308,-0.65 10 | seg 2.769,-0.15 2.769,0.15 | seg 3.231,-0.15 3.231,0.15 | seg 3.692,-0.15 3.692,0.15 | seg 4.154,-0.15 4.154,0.15 | seg 4.615,-0.15 4.615,0.15 | name 4.615,-0.65 15 | seg 5.077,-0.15 5.077,0.15 | seg 5.538,-0.15 5.538,0.15 | seg 6,-0.15 6,0.15 | seg 6.462,-0.15 6.462,0.15 | seg 6.923,-0.15 6.923,0.15 | name 6.923,-0.65 20 | seg 7.385,-0.15 7.385,0.15 | seg 7.846,-0.15 7.846,0.15 | seg 8.308,-0.15 8.308,0.15 | seg 8.769,-0.15 8.769,0.15 | seg 9.231,-0.15 9.231,0.15 | name 9.231,-0.65 25 | seg 9.692,-0.15 9.692,0.15 | seg 10.154,-0.15 10.154,0.15 | seg 10.615,-0.15 10.615,0.15 | seg 11.077,-0.15 11.077,0.15 | seg 11.538,-0.15 11.538,0.15 | name 11.538,-0.65 30 | seg 12,-0.15 12,0.15 | dot 0.462,0 | dot 1.385,0 | dot 1.846,0 | dot 3.231,0 | dot 4.154,0 | dot 11.538,0 | dot 2.769,0 | name 2.769,1.3 median | dot 3.626,0 | name 3.626,0.7 mean]]",
+       "c": "The value $30$ pulls the mean to the right of the median."
       },
       {
        "w": "Mean $= 90 \\div 7$, above $12$",

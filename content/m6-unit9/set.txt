@@ -27,6 +27,7 @@ What is the median of $21, 17, 30, 25$?
 - $23.5$ :: Order before choosing the middle. ::: Used unordered middles.
 - $21$ :: Both middle values count. ::: Used one middle.
 ~plan Order the values, then average the middle two.
+>> [[geo auto 220 100 | plain 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 17 | part 1.5,0 3,0 3,1.2 1.5,1.2 | name 2.25,0.6 21 | part 3,0 4.5,0 4.5,1.2 3,1.2 | name 3.75,0.6 25 | plain 4.5,0 6,0 6,1.2 4.5,1.2 | name 5.25,0.6 30 | arr 3,-1.1 3,-0.1 | name 3,-1.65 halfway]] || Four values have two in the middle.
 >> $17, 21, 25, 30$, so $\dfrac{21 + 25}{2} = 23$ || Even number of values.
 ~rule Median | four values
 ~check Two values are below $23$ and two above.
@@ -38,6 +39,7 @@ The lower quartile is $35$ and the upper quartile is $52$. What is the IQR?
 - $43.5$ :: That is halfway. ::: Averaged.
 - $52$ :: Take away the lower one. ::: Gave $Q_3$.
 ~plan Subtract the smaller quartile from the larger.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 30 | seg 2,-0.15 2,0.15 | name 2,-0.65 35 | seg 4,-0.15 4,0.15 | name 4,-0.65 40 | seg 6,-0.15 6,0.15 | name 6,-0.65 45 | seg 8,-0.15 8,0.15 | name 8,-0.65 50 | seg 10,-0.15 10,0.15 | name 10,-0.65 55 | seg 12,-0.15 12,0.15 | name 12,-0.65 60 | arr 2,0.75 8.8,0.75 | name 5.4,1.25 IQR | dot 2,0 | name 2,-1.4 Q1 | dot 8.8,0 | name 8.8,-1.4 Q3]] || The interquartile range is the distance between the quartiles.
 >> $52 - 35 = 17$ || Width of the middle half.
 ~rule Interquartile range | $52$ and $35$
 ~check Adding $17$ to $35$ gives $52$.
@@ -49,6 +51,7 @@ What is the mean absolute deviation of $5, 9, 7, 7$?
 - $0$ :: Distances ignore sign. ::: Used signed differences.
 - $7$ :: That is the mean. ::: Gave the mean.
 ~plan Find the mean, then average the gaps to it.
+>> [[geo auto 330 150 | seg -.4,0 12.4,0 | dash 6,0 6,3.9 | name 6,4.4 mean 7 | seg 0,-0.15 0,0.15 | name 0,-0.65 4 | seg 2,-0.15 2,0.15 | name 2,-0.65 5 | seg 4,-0.15 4,0.15 | name 4,-0.65 6 | seg 6,-0.15 6,0.15 | name 6,-0.65 7 | seg 8,-0.15 8,0.15 | name 8,-0.65 8 | seg 10,-0.15 10,0.15 | name 10,-0.65 9 | seg 12,-0.15 12,0.15 | name 12,-0.65 10 | dot 2,0.75 | seg 2,0.75 6,0.75 | tag 2,0.75 w 2 | dot 6,1.6 | tag 6,1.6 e 0 | dot 6,2.45 | tag 6,2.45 e 0 | dot 10,3.3 | seg 10,3.3 6,3.3 | tag 10,3.3 e 2]] || The mean is $7$. Each line is the distance of a value from the mean.
 >> $\dfrac{2 + 2 + 0 + 0}{4} = 1$ || The mean is $7$.
 ~rule Mean absolute deviation | mean $7$
 ~check Two values sit on the mean and two are $2$ away.
@@ -91,6 +94,7 @@ Times in minutes are $33, 28, 35, 28, 40, 31, 28$.
 (a) [3] Find the median and mode.
 ~plan Order the data first.
 >> $28, 28, 28, 31, 33, 35, 40$ || Put the times in order. || M1
+>> [[geo auto 310 100 | plain 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 28 | plain 1.5,0 3,0 3,1.2 1.5,1.2 | name 2.25,0.6 28 | plain 3,0 4.5,0 4.5,1.2 3,1.2 | name 3.75,0.6 28 | part 4.5,0 6,0 6,1.2 4.5,1.2 | name 5.25,0.6 31 | plain 6,0 7.5,0 7.5,1.2 6,1.2 | name 6.75,0.6 33 | plain 7.5,0 9,0 9,1.2 7.5,1.2 | name 8.25,0.6 35 | plain 9,0 10.5,0 10.5,1.2 9,1.2 | name 9.75,0.6 40 | arr 5.25,-1.1 5.25,-0.1 | name 5.25,-1.65 median]] || Three values are on each side of the middle one.
 >> Median $31$ || The fourth of seven. || A1
 >> Mode $28$ || It appears three times. || A1
 ~rule Median | and mode
@@ -102,6 +106,7 @@ Use $5, 8, 10, 12, 17, 19, 24, 30$.
 (a) [3] Find the range and the IQR.
 ~plan Split the ordered data into halves.
 >> $30 - 5 = 25$ || Range first. || A1
+>> [[geo auto 340 100 | plain 0,0 1.5,0 1.5,1.2 0,1.2 | name 0.75,0.6 5 | part 1.5,0 3,0 3,1.2 1.5,1.2 | name 2.25,0.6 8 | part 3,0 4.5,0 4.5,1.2 3,1.2 | name 3.75,0.6 10 | part 4.5,0 6,0 6,1.2 4.5,1.2 | name 5.25,0.6 12 | part 6,0 7.5,0 7.5,1.2 6,1.2 | name 6.75,0.6 17 | part 7.5,0 9,0 9,1.2 7.5,1.2 | name 8.25,0.6 19 | part 9,0 10.5,0 10.5,1.2 9,1.2 | name 9.75,0.6 24 | plain 10.5,0 12,0 12,1.2 10.5,1.2 | name 11.25,0.6 30 | arr 3,-1.1 3,-0.1 | name 3,-1.65 Q1 | arr 6,-1.1 6,-0.1 | name 6,-1.65 median | arr 9,-1.1 9,-0.1 | name 9,-1.65 Q3]] || The median splits the data into two halves of four. Let $Q_1$ and $Q_3$ be the lower and upper quartiles, the middles of the halves.
 >> $Q_1 = 9$, $Q_3 = 21.5$ || Middles of each half. || M1
 >> $21.5 - 9 = 12.5$ || Upper less lower. || A1
 ~rule Interquartile range | halves of four
@@ -113,6 +118,7 @@ Use $30, 34, 38, 42$.
 (a) [3] Find the mean absolute deviation.
 ~plan Mean first, then distances.
 >> Mean $= 144 \div 4 = 36$ || Share the total. || M1
+>> [[geo auto 330 150 | seg -.4,0 12.4,0 | dash 6,0 6,3.9 | name 6,4.4 mean 36 | seg 0,-0.15 0,0.15 | seg 0.857,-0.15 0.857,0.15 | name 0.857,-0.65 30 | seg 1.714,-0.15 1.714,0.15 | seg 2.571,-0.15 2.571,0.15 | seg 3.429,-0.15 3.429,0.15 | seg 4.286,-0.15 4.286,0.15 | name 4.286,-0.65 34 | seg 5.143,-0.15 5.143,0.15 | seg 6,-0.15 6,0.15 | seg 6.857,-0.15 6.857,0.15 | seg 7.714,-0.15 7.714,0.15 | name 7.714,-0.65 38 | seg 8.571,-0.15 8.571,0.15 | seg 9.429,-0.15 9.429,0.15 | seg 10.286,-0.15 10.286,0.15 | seg 11.143,-0.15 11.143,0.15 | name 11.143,-0.65 42 | seg 12,-0.15 12,0.15 | dot 0.857,0.75 | seg 0.857,0.75 6,0.75 | tag 0.857,0.75 w 6 | dot 4.286,1.6 | seg 4.286,1.6 6,1.6 | tag 4.286,1.6 w 2 | dot 7.714,2.45 | seg 7.714,2.45 6,2.45 | tag 7.714,2.45 e 2 | dot 11.143,3.3 | seg 11.143,3.3 6,3.3 | tag 11.143,3.3 e 6]] || Each line is the distance of a value from the mean.
 >> Distances $6, 2, 2, 6$ || Gaps from $36$. || M1
 >> $16 \div 4 = 4$ || Average gap. || A1
 ~rule Mean absolute deviation | four values
@@ -144,6 +150,7 @@ Monthly rainfall in cm for five months was $4, 9, 5, 6, 21$.
 ?? sum([4,9,5,6,21])/5==9
 (b) [1] Which is more typical? Explain.
 ~plan Look at the unusual month.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 2 | seg 1.2,-0.15 1.2,0.15 | name 1.2,-0.65 4 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 6 | seg 3.6,-0.15 3.6,0.15 | name 3.6,-0.65 8 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 10 | seg 6,-0.15 6,0.15 | name 6,-0.65 12 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 14 | seg 8.4,-0.15 8.4,0.15 | name 8.4,-0.65 16 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 18 | seg 10.8,-0.15 10.8,0.15 | name 10.8,-0.65 20 | seg 12,-0.15 12,0.15 | name 12,-0.65 22 | dot 1.2,0 | dot 1.8,0 | dot 2.4,0 | name 2.4,0.7 median | dot 4.2,0 | name 4.2,0.7 mean | dot 11.4,0]] || The value $21$ pulls the mean away from the other values.
 >> The median, because $21$ raises the mean || One wet month pulls the mean. || R1
 ~rule Outlier | the wet month
 ~check Removing $21$ drops the mean to $6$.

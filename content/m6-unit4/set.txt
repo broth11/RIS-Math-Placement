@@ -5,6 +5,7 @@ A parallelogram has base $12$ in and height $8$ in. What is its area?
 - $40$ in² :: That is a perimeter. ::: Added twice.
 - $20$ in² :: Multiply. ::: Added.
 ~plan Multiply base by height.
+>> [[geo auto 220 150 | poly 0,0 12,0 15,8 3,8 | dash 3,0 3,8 | rt 3,0 12,0 3,8 | side 12,0 0,0 12 in | side 3,8 3,0 8 in]]
 >> $12 \times 8 = 96$ || Base times height.
 ~rule Area of a parallelogram | $12 \times 8$
 ~check Ten eights and two eights are ninety six.
@@ -30,6 +31,7 @@ A trapezoid has parallel sides $8$ m and $12$ m and height $5$ m. What is its ar
 - $480$ m² :: Add the bases. ::: Multiplied all.
 - $25$ m² :: Both bases count. ::: Used one base.
 ~plan Average the bases.
+>> [[geo auto 220 150 | poly 0,0 12,0 9.6,5 1.6,5 | side 12,0 0,0 12 m | side 1.6,5 9.6,5 8 m | dash 1.6,0 1.6,5 | rt 1.6,0 12,0 1.6,5 | side 1.6,5 1.6,0 5 m]]
 >> $\dfrac12 \times 5 \times (8 + 12) = 50$ || Sum first.
 ~rule Area of a trapezoid | $8$ and $12$
 ~check The average side is $10$ m, times $5$.
@@ -41,6 +43,7 @@ How long is the segment from $(4, 2)$ to $(11, 2)$?
 - $9$ :: Use the changing coordinate. ::: Mixed up coordinates.
 - $0$ :: The $x$ values differ. ::: Looked at $y$.
 ~plan Subtract the $x$ values.
+>> [[plot 0 12 0 5 | grid | seg 4,2 11,2 cc | pt 4,2 n (4, 2) | pt 11,2 n (11, 2)]] || Both heights are $2$, so the segment is horizontal. Count along the grid.
 >> $11 - 4 = 7$ || Same $y$, different $x$.
 ~rule Side length on a grid | flat side
 ~check Seven steps go from four to eleven.
@@ -55,6 +58,7 @@ A square of side $7$ m has a triangle with base $7$ m and height $4$ m on top. W
 - $49$ m² :: Add the triangle. ::: Used the square only.
 - $56$ m² :: Each part has its own area. ::: Mixed up the parts.
 ~plan Add both areas.
+>> [[geo auto 170 200 | poly 0,0 7,0 7,7 0,7 | part 0,7 7,7 3.5,11 | dash 3.5,7 3.5,11 | rt 3.5,7 7,7 3.5,11 | name 3.5,3.5 7 × 7 | name 4.5,8.2 4 m | side 7,0 0,0 7 m]] || Split the shape into a square and a triangle.
 >> $49 + 14 = 63$ || Square plus triangle.
 ~rule Composite area | two parts
 ~check The roof adds fourteen to the square.
@@ -83,6 +87,7 @@ A solar panel is a parallelogram with base $1.6$ m and height $2.5$ m.
 A triangular banner has base $80$ cm and height $45$ cm.
 (a) [2] What is its area?
 ~plan Half base times height.
+>> [[geo auto 200 150 | poly 0,0 80,0 28,45 | side 80,0 0,0 80 cm | dash 28,0 28,45 | rt 28,0 80,0 28,45 | side 28,45 28,0 45 cm]]
 >> $\dfrac12 \times 80 \times 45$ || Put in the values. || M1
 >> $1800$ cm² || Halve $80$ first. || A1
 ~rule Area of a triangle | $80$ and $45$
@@ -100,6 +105,7 @@ A triangular banner has base $80$ cm and height $45$ cm.
 The side of a ramp is a trapezoid with parallel edges $1.2$ m and $3.6$ m, $2$ m apart.
 (a) [2] What is its area?
 ~plan Sum of parallel edges, halved, times the gap.
+>> [[geo auto 220 150 | poly 0,0 3.6,0 2.16,2 0.96,2 | side 3.6,0 0,0 3.6 m | side 0.96,2 2.16,2 1.2 m | dash 0.96,0 0.96,2 | rt 0.96,0 3.6,0 0.96,2 | side 0.96,2 0.96,0 2 m]] || The parallel edges are the bases.
 >> $\dfrac12 \times 2 \times 4.8$ || Add the parallel edges. || M1
 >> $4.8$ m² || Work it out. || A1
 ~rule Area of a trapezoid | $h = 2$
@@ -156,6 +162,7 @@ A wall panel is a $14$ m by $9$ m rectangle with a triangular window of base $6$
 A parallelogram has area $72$ cm² and base $12$ cm.
 (a) [2] What is its height?
 ~plan With area and base known, one division gives the height.
+>> [[geo auto 220 150 | poly 0,0 12,0 15,6 3,6 | dash 3,0 3,6 | rt 3,0 12,0 3,6 | side 12,0 0,0 12 cm | side 3,6 3,0 h | name 9,3 72 cm²]] || The height of the parallelogram is $h$.
 >> $72 \div 12$ || Undo the product. || M1
 >> $6$ cm || Carry out the division. || A1
 ~rule Area of a parallelogram | $72 = 12h$

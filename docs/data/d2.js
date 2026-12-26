@@ -342,6 +342,10 @@ window.UNITS.d2={
          "p": "Add the two stretches, then take the total from the goal."
         },
         {
+         "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 1 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 2 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 3 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 4 | seg 12,-0.15 12,0.15 | name 12,-0.65 5 | arr 0,0.75 3.36,0.75 | name 1.68,1.25 1 2/5 | arr 3.36,1.9 8.88,1.9 | name 6.12,2.4 2 3/10 | dash 3.36,0.75 3.36,1.9 | arr 8.88,3.05 12,3.05 | name 10.44,3.55 ? | dash 8.88,1.9 8.88,3.05]]",
+         "c": "Put the two walks end to end from $0$. The last arrow is the distance left."
+        },
+        {
          "w": "$1\\dfrac{4}{10} + 2\\dfrac{3}{10}$",
          "r": "Write both in tenths.",
          "m": "M1"
@@ -456,6 +460,10 @@ window.UNITS.d2={
        "p": "Multiply the tops and the bottoms."
       },
       {
+       "f": "[[geo auto 150 150 | part 0,4.8 2,4.8 2,6 0,6 | part 0,3.6 2,3.6 2,4.8 0,4.8 | part 0,2.4 2,2.4 2,3.6 0,3.6 | poly 0,1.2 2,1.2 2,2.4 0,2.4 | poly 0,0 2,0 2,1.2 0,1.2 | part 2,4.8 4,4.8 4,6 2,6 | part 2,3.6 4,3.6 4,4.8 2,4.8 | part 2,2.4 4,2.4 4,3.6 2,3.6 | poly 2,1.2 4,1.2 4,2.4 2,2.4 | poly 2,0 4,0 4,1.2 2,1.2 | poly 4,4.8 6,4.8 6,6 4,6 | poly 4,3.6 6,3.6 6,4.8 4,4.8 | poly 4,2.4 6,2.4 6,3.6 4,3.6 | plain 4,1.2 6,1.2 6,2.4 4,2.4 | plain 4,0 6,0 6,1.2 4,1.2 | dim 0,6 4,6 2/3 | dim 0,2.4 0,6 3/5 | seg 2,7.813 2,7.813 | seg -1.813,4.2 -1.813,4.2]]",
+       "c": "Cut a square into $3$ columns and $5$ rows. The part shaded both ways is $6$ of the $15$ pieces."
+      },
+      {
        "w": "$\\dfrac{2 \\times 3}{3 \\times 5} = \\dfrac{6}{15} = \\dfrac25$",
        "r": "Then divide top and bottom by $3$.",
        "rules": [
@@ -559,6 +567,10 @@ window.UNITS.d2={
      "sol": [
       {
        "p": "Change both to improper fractions first."
+      },
+      {
+       "f": "[[geo auto 230 130 | poly 0,0 8,0 8,4 0,4 | part 8,0 10,0 10,4 8,4 | part 0,-1 8,-1 8,0 0,0 | poly 8,-1 10,-1 10,0 8,0 | side 8,4 10,4 1/2 | side 0,4 8,4 2 | side 0,0 0,4 1 | side 0,-1 0,0 1/5]]",
+       "c": "A rectangle $2\\frac12$ by $1\\frac15$. Its area is a little more than $2\\frac12$, so expect an answer near $3$."
       },
       {
        "w": "$\\dfrac52 \\times \\dfrac65 = \\dfrac{30}{10} = 3$",
@@ -701,6 +713,10 @@ window.UNITS.d2={
          "p": "Take three quarters of the area."
         },
         {
+         "f": "[[geo auto 240 150 | part 0,0 2.25,0 2.25,5 0,5 | part 2.25,0 4.5,0 4.5,5 2.25,5 | part 4.5,0 6.75,0 6.75,5 4.5,5 | plain 6.75,0 9,0 9,5 6.75,5 | side 9,5 9,0 2 2/3 m | dim 0,5 6.75,5 herbs | seg 3.375,6.587 3.375,6.587]]",
+         "c": "Cut the garden into $4$ equal strips. Herbs fill $3$ of them."
+        },
+        {
          "w": "$\\dfrac34 \\times 12$",
          "r": "Multiply by the fraction.",
          "m": "M1"
@@ -743,6 +759,10 @@ window.UNITS.d2={
          "p": "Take two thirds of three quarters."
         },
         {
+         "f": "[[geo auto 190 150 | part 0,4 1.5,4 1.5,6 0,6 | part 0,2 1.5,2 1.5,4 0,4 | poly 0,0 1.5,0 1.5,2 0,2 | part 1.5,4 3,4 3,6 1.5,6 | part 1.5,2 3,2 3,4 1.5,4 | poly 1.5,0 3,0 3,2 1.5,2 | part 3,4 4.5,4 4.5,6 3,6 | part 3,2 4.5,2 4.5,4 3,4 | poly 3,0 4.5,0 4.5,2 3,2 | poly 4.5,4 6,4 6,6 4.5,6 | poly 4.5,2 6,2 6,4 4.5,4 | plain 4.5,0 6,0 6,2 4.5,2 | dim 0,6 4.5,6 like reading 3/4 | dim 0,2 0,6 fiction 2/3 | seg 2.25,7.813 2.25,7.813 | seg -1.813,4 -1.813,4]]",
+         "c": "The square is the whole class. The part shaded both ways is $6$ of the $12$ pieces."
+        },
+        {
          "w": "$\\dfrac23 \\times \\dfrac34$",
          "r": "Set up the product.",
          "m": "M1"
@@ -773,6 +793,10 @@ window.UNITS.d2={
        "sol": [
         {
          "p": "Find the readers, then remove the fiction fans."
+        },
+        {
+         "f": "[[geo auto 340 150 | part 0,0 3,0 3,1.2 0,1.2 | name 1.5,0.6 8 | part 3,0 6,0 6,1.2 3,1.2 | name 4.5,0.6 8 | poly 6,0 9,0 9,1.2 6,1.2 | name 7.5,0.6 8 | poly 9,0 12,0 12,1.2 9,1.2 | name 10.5,0.6 8 | dim 0,1.2 9,1.2 like reading | dim 6,0 0,0 fiction best | seg 4.5,2.4 4.5,2.4 | seg 3,-1.2 3,-1.2]]",
+         "c": "Each quarter of the class is $8$ students. Fiction fans fill $\\frac23$ of the reading part."
         },
         {
          "w": "$24$ readers and $16$ fiction fans",
@@ -908,6 +932,10 @@ window.UNITS.d2={
        "p": "Ask how many two thirds fit into four."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1,-0.15 1,0.15 | seg 2,-0.15 2,0.15 | seg 3,-0.15 3,0.15 | name 3,-0.65 1 | seg 4,-0.15 4,0.15 | seg 5,-0.15 5,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 2 | seg 7,-0.15 7,0.15 | seg 8,-0.15 8,0.15 | seg 9,-0.15 9,0.15 | name 9,-0.65 3 | seg 10,-0.15 10,0.15 | seg 11,-0.15 11,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 4 | arr 0,0.75 2,0.75 | name 1,1.25 1 | arr 2,0.75 4,0.75 | name 3,1.25 2 | dash 2,0 2,0.75 | arr 4,0.75 6,0.75 | name 5,1.25 3 | dash 4,0 4,0.75 | arr 6,0.75 8,0.75 | name 7,1.25 4 | dash 6,0 6,0.75 | arr 8,0.75 10,0.75 | name 9,1.25 5 | dash 8,0 8,0.75 | arr 10,0.75 12,0.75 | name 11,1.25 6 | dash 10,0 10,0.75]]",
+       "c": "Each jump is one serving of $\\frac23$ cup. Count the jumps that fit in $4$ cups."
+      },
+      {
        "w": "$4 \\times \\dfrac32 = 6$",
        "r": "Multiply by the reciprocal.",
        "rules": [
@@ -1025,6 +1053,10 @@ window.UNITS.d2={
          "p": "Ask how many three quarters fit into six."
         },
         {
+         "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.5,-0.15 1.5,0.15 | seg 3,-0.15 3,0.15 | seg 4.5,-0.15 4.5,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 3 | seg 7.5,-0.15 7.5,0.15 | seg 9,-0.15 9,0.15 | seg 10.5,-0.15 10.5,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 6 | arr 0,0.75 1.5,0.75 | name 0.75,1.25 1 | arr 1.5,0.75 3,0.75 | name 2.25,1.25 2 | dash 1.5,0 1.5,0.75 | arr 3,0.75 4.5,0.75 | name 3.75,1.25 3 | dash 3,0 3,0.75 | arr 4.5,0.75 6,0.75 | name 5.25,1.25 4 | dash 4.5,0 4.5,0.75 | arr 6,0.75 7.5,0.75 | name 6.75,1.25 5 | dash 6,0 6,0.75 | arr 7.5,0.75 9,0.75 | name 8.25,1.25 6 | dash 7.5,0 7.5,0.75 | arr 9,0.75 10.5,0.75 | name 9.75,1.25 7 | dash 9,0 9,0.75 | arr 10.5,0.75 12,0.75 | name 11.25,1.25 8 | dash 10.5,0 10.5,0.75]]",
+         "c": "Dividing by $\\frac34$ asks how many lengths of $\\frac34$ fit in $6$."
+        },
+        {
          "w": "$6 \\times \\dfrac43$",
          "r": "Flip the divisor.",
          "m": "M1"
@@ -1099,6 +1131,10 @@ window.UNITS.d2={
          "p": "Divide the length by four."
         },
         {
+         "f": "[[geo auto 300 80 | part 0,0 3,0 3,1.2 0,1.2 | name 1.5,0.6 ? | poly 3,0 6,0 6,1.2 3,1.2 | name 4.5,0.6 ? | poly 6,0 9,0 9,1.2 6,1.2 | name 7.5,0.6 ? | poly 9,0 12,0 12,1.2 9,1.2 | name 10.5,0.6 ? | dim 0,1.2 12,1.2 7 1/2 m | seg 6,2.56 6,2.56]]",
+         "c": "Four equal pieces make the whole rope."
+        },
+        {
          "w": "$\\dfrac{15}{2} \\times \\dfrac14$",
          "r": "Dividing by $4$ is taking a quarter.",
          "m": "M1"
@@ -1139,6 +1175,10 @@ window.UNITS.d2={
        "sol": [
         {
          "p": "Divide the paint by the amount of wall it covers."
+        },
+        {
+         "f": "[[geo auto 300 90 | part 0,0 2.4,0 2.4,1.2 0,1.2 | name 1.2,0.6 1/4 | part 2.4,0 4.8,0 4.8,1.2 2.4,1.2 | name 3.6,0.6 1/4 | part 4.8,0 7.2,0 7.2,1.2 4.8,1.2 | name 6,0.6 1/4 | poly 7.2,0 9.6,0 9.6,1.2 7.2,1.2 | name 8.4,0.6 1/4 | name -0.99,0.6 wall | dim 0,1.2 7.2,1.2 2/5 tin | dim 9.6,0 0,0 ? | seg 3.6,2.409 3.6,2.409 | seg 4.8,-1.209 4.8,-1.209]]",
+         "c": "Three quarters of the wall takes $\\frac25$ of a tin. The question asks for all four quarters."
         },
         {
          "w": "$\\dfrac25 \\div \\dfrac34$",
@@ -2451,6 +2491,10 @@ window.UNITS.d2={
        "p": "Divide by six."
       },
       {
+       "f": "[[geo auto 170 170 | circ 0,0 1 | part 0,0 0,1 -0.105,0.995 -0.208,0.978 -0.309,0.951 -0.407,0.914 -0.5,0.866 -0.588,0.809 -0.669,0.743 -0.743,0.669 -0.809,0.588 -0.866,0.5 -0.914,0.407 -0.951,0.309 -0.978,0.208 -0.995,0.105 -1,0 -0.995,-0.105 -0.978,-0.208 -0.951,-0.309 -0.914,-0.407 -0.866,-0.5 -0.809,-0.588 -0.743,-0.669 -0.669,-0.743 -0.588,-0.809 -0.5,-0.866 -0.407,-0.914 -0.309,-0.951 -0.208,-0.978 -0.105,-0.995 0,-1 0.105,-0.995 0.208,-0.978 0.309,-0.951 0.407,-0.914 0.5,-0.866 0.588,-0.809 0.669,-0.743 0.743,-0.669 0.809,-0.588 0.866,-0.5 0.914,-0.407 0.951,-0.309 0.978,-0.208 0.995,-0.105 1,0 | seg 0,0 1,0 | seg 0,0 0.707,0.707 | seg 0,0 0,1 | seg 0,0 -0.707,0.707 | seg 0,0 -1,0 | seg 0,0 -0.707,-0.707 | seg 0,0 0,-1 | seg 0,0 0.707,-0.707]]",
+       "c": "The shaded part is $\\frac34$ of a pizza. Cut it into $6$ equal slices."
+      },
+      {
        "w": "$\\dfrac34 \\times \\dfrac16$",
        "r": "Dividing by $6$ is taking a sixth.",
        "m": "M1"
@@ -2674,6 +2718,10 @@ window.UNITS.d2={
      "sol": [
       {
        "p": "Take two fifths of five eighths."
+      },
+      {
+       "f": "[[geo auto 220 160 | part 0,4.8 0.75,4.8 0.75,6 0,6 | part 0,3.6 0.75,3.6 0.75,4.8 0,4.8 | poly 0,2.4 0.75,2.4 0.75,3.6 0,3.6 | poly 0,1.2 0.75,1.2 0.75,2.4 0,2.4 | poly 0,0 0.75,0 0.75,1.2 0,1.2 | part 0.75,4.8 1.5,4.8 1.5,6 0.75,6 | part 0.75,3.6 1.5,3.6 1.5,4.8 0.75,4.8 | poly 0.75,2.4 1.5,2.4 1.5,3.6 0.75,3.6 | poly 0.75,1.2 1.5,1.2 1.5,2.4 0.75,2.4 | poly 0.75,0 1.5,0 1.5,1.2 0.75,1.2 | part 1.5,4.8 2.25,4.8 2.25,6 1.5,6 | part 1.5,3.6 2.25,3.6 2.25,4.8 1.5,4.8 | poly 1.5,2.4 2.25,2.4 2.25,3.6 1.5,3.6 | poly 1.5,1.2 2.25,1.2 2.25,2.4 1.5,2.4 | poly 1.5,0 2.25,0 2.25,1.2 1.5,1.2 | part 2.25,4.8 3,4.8 3,6 2.25,6 | part 2.25,3.6 3,3.6 3,4.8 2.25,4.8 | poly 2.25,2.4 3,2.4 3,3.6 2.25,3.6 | poly 2.25,1.2 3,1.2 3,2.4 2.25,2.4 | poly 2.25,0 3,0 3,1.2 2.25,1.2 | part 3,4.8 3.75,4.8 3.75,6 3,6 | part 3,3.6 3.75,3.6 3.75,4.8 3,4.8 | poly 3,2.4 3.75,2.4 3.75,3.6 3,3.6 | poly 3,1.2 3.75,1.2 3.75,2.4 3,2.4 | poly 3,0 3.75,0 3.75,1.2 3,1.2 | poly 3.75,4.8 4.5,4.8 4.5,6 3.75,6 | poly 3.75,3.6 4.5,3.6 4.5,4.8 3.75,4.8 | plain 3.75,2.4 4.5,2.4 4.5,3.6 3.75,3.6 | plain 3.75,1.2 4.5,1.2 4.5,2.4 3.75,2.4 | plain 3.75,0 4.5,0 4.5,1.2 3.75,1.2 | poly 4.5,4.8 5.25,4.8 5.25,6 4.5,6 | poly 4.5,3.6 5.25,3.6 5.25,4.8 4.5,4.8 | plain 4.5,2.4 5.25,2.4 5.25,3.6 4.5,3.6 | plain 4.5,1.2 5.25,1.2 5.25,2.4 4.5,2.4 | plain 4.5,0 5.25,0 5.25,1.2 4.5,1.2 | poly 5.25,4.8 6,4.8 6,6 5.25,6 | poly 5.25,3.6 6,3.6 6,4.8 5.25,4.8 | plain 5.25,2.4 6,2.4 6,3.6 5.25,3.6 | plain 5.25,1.2 6,1.2 6,2.4 5.25,2.4 | plain 5.25,0 6,0 6,1.2 5.25,1.2 | dim 0,6 3.75,6 planted 5/8 | dim 0,3.6 0,6 corn 2/5 | seg 1.875,7.7 1.875,7.7 | seg -1.7,4.8 -1.7,4.8]]",
+       "c": "The square is the whole field. The part shaded both ways is $10$ of the $40$ pieces."
       },
       {
        "w": "$\\dfrac25 \\times \\dfrac58$",
@@ -2920,6 +2968,10 @@ window.UNITS.d2={
      "p": "Find one fifth, then three."
     },
     {
+     "f": "[[geo auto 300 90 | part 0,0 2.4,0 2.4,1.2 0,1.2 | name 1.2,0.6 9 | part 2.4,0 4.8,0 4.8,1.2 2.4,1.2 | name 3.6,0.6 9 | part 4.8,0 7.2,0 7.2,1.2 4.8,1.2 | name 6,0.6 9 | poly 7.2,0 9.6,0 9.6,1.2 7.2,1.2 | name 8.4,0.6 9 | poly 9.6,0 12,0 12,1.2 9.6,1.2 | name 10.8,0.6 9 | dim 0,1.2 12,1.2 45 | dim 7.2,0 0,0 ? | seg 6,2.56 6,2.56 | seg 3.6,-1.36 3.6,-1.36]]",
+     "c": "Cut $45$ into $5$ equal parts and take $3$ of them."
+    },
+    {
      "w": "$\\dfrac35 \\times 45 = 27$",
      "r": "Multiply.",
      "rules": [
@@ -2974,6 +3026,10 @@ window.UNITS.d2={
    "sol": [
     {
      "p": "Divide the total by one length."
+    },
+    {
+     "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.5,-0.15 1.5,0.15 | seg 3,-0.15 3,0.15 | seg 4.5,-0.15 4.5,0.15 | seg 6,-0.15 6,0.15 | seg 7.5,-0.15 7.5,0.15 | seg 9,-0.15 9,0.15 | seg 10.5,-0.15 10.5,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 3 | arr 0,0.75 1.5,0.75 | name 0.75,1.25 1 | arr 1.5,0.75 3,0.75 | name 2.25,1.25 2 | dash 1.5,0 1.5,0.75 | arr 3,0.75 4.5,0.75 | name 3.75,1.25 3 | dash 3,0 3,0.75 | arr 4.5,0.75 6,0.75 | name 5.25,1.25 4 | dash 4.5,0 4.5,0.75 | arr 6,0.75 7.5,0.75 | name 6.75,1.25 5 | dash 6,0 6,0.75 | arr 7.5,0.75 9,0.75 | name 8.25,1.25 6 | dash 7.5,0 7.5,0.75 | arr 9,0.75 10.5,0.75 | name 9.75,1.25 7 | dash 9,0 9,0.75 | arr 10.5,0.75 12,0.75 | name 11.25,1.25 8 | dash 10.5,0 10.5,0.75]]",
+     "c": "Each jump is $\\frac38$ m. Count the jumps that fit in $3$ m."
     },
     {
      "w": "$3 \\times \\dfrac83 = 8$",
@@ -3236,6 +3292,10 @@ window.UNITS.d2={
      "sol": [
       {
        "p": "Find the part left, then change hours to minutes."
+      },
+      {
+       "f": "[[geo auto 300 90 | part 0,0 2.4,0 2.4,1.2 0,1.2 | part 2.4,0 4.8,0 4.8,1.2 2.4,1.2 | part 4.8,0 7.2,0 7.2,1.2 4.8,1.2 | poly 7.2,0 9.6,0 9.6,1.2 7.2,1.2 | name -0.99,0.6 film | dim 0,1.2 7.2,1.2 watched | dim 7.2,1.2 9.6,1.2 ? | dim 9.6,0 0,0 2 2/5 hours | seg 3.6,2.409 3.6,2.409 | seg 8.4,2.409 8.4,2.409 | seg 4.8,-1.209 4.8,-1.209]]",
+       "c": "One quarter of the film is left."
       },
       {
        "w": "$\\dfrac35$ hour",

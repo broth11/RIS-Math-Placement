@@ -153,6 +153,10 @@ window.UNITS.d6={
        "p": "Flip to the other side of zero."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −8 | seg 0.75,-0.15 0.75,0.15 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 −6 | seg 2.25,-0.15 2.25,0.15 | seg 3,-0.15 3,0.15 | name 3,-0.65 −4 | seg 3.75,-0.15 3.75,0.15 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 −2 | seg 5.25,-0.15 5.25,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 0 | seg 6.75,-0.15 6.75,0.15 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 2 | seg 8.25,-0.15 8.25,0.15 | seg 9,-0.15 9,0.15 | name 9,-0.65 4 | seg 9.75,-0.15 9.75,0.15 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 6 | seg 11.25,-0.15 11.25,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 8 | dot 0.75,0 | name 0.75,0.7 −7 | dot 6,0 | name 6,0.7 0 | dot 11.25,0 | name 11.25,0.7 ?]]",
+       "c": "Opposite numbers are the same distance from zero, on different sides."
+      },
+      {
        "w": "$7$",
        "r": "Seven steps the other way.",
        "rules": [
@@ -355,6 +359,10 @@ window.UNITS.d6={
          "p": "Count the steps between them on a number line."
         },
         {
+         "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −11 | seg 1.091,-0.15 1.091,0.15 | name 1.091,-0.65 −10 | seg 2.182,-0.15 2.182,0.15 | name 2.182,-0.65 −9 | seg 3.273,-0.15 3.273,0.15 | name 3.273,-0.65 −8 | seg 4.364,-0.15 4.364,0.15 | name 4.364,-0.65 −7 | seg 5.455,-0.15 5.455,0.15 | name 5.455,-0.65 −6 | seg 6.545,-0.15 6.545,0.15 | name 6.545,-0.65 −5 | seg 7.636,-0.15 7.636,0.15 | name 7.636,-0.65 −4 | seg 8.727,-0.15 8.727,0.15 | name 8.727,-0.65 −3 | seg 9.818,-0.15 9.818,0.15 | name 9.818,-0.65 −2 | seg 10.909,-0.15 10.909,0.15 | name 10.909,-0.65 −1 | seg 12,-0.15 12,0.15 | name 12,-0.65 0 | arr 0,0.75 5.455,0.75 | name 2.727,1.25 ? | dot 0,0 | dot 5.455,0]]",
+         "c": "Count the steps from Moscow at $-11$ up to Oslo at $-6$."
+        },
+        {
          "w": "From $-11$ up to $-6$ is $5$ steps",
          "r": "Count the gap.",
          "m": "M1"
@@ -484,6 +492,10 @@ window.UNITS.d6={
        "p": "Compare the sizes, then remember that negatives reverse."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −1 | seg 1,-0.15 1,0.15 | seg 2,-0.15 2,0.15 | seg 3,-0.15 3,0.15 | seg 4,-0.15 4,0.15 | seg 5,-0.15 5,0.15 | seg 6,-0.15 6,0.15 | seg 7,-0.15 7,0.15 | seg 8,-0.15 8,0.15 | seg 9,-0.15 9,0.15 | seg 10,-0.15 10,0.15 | seg 11,-0.15 11,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 0 | dot 4,0 | name 4,0.7 −2/3 | dot 3,0 | name 3,1.4 −3/4]]",
+       "c": "Mark twelfths. The number farther right is greater."
+      },
+      {
        "w": "$\\dfrac23 = \\dfrac8{12}$ and $\\dfrac34 = \\dfrac9{12}$, so $-\\dfrac8{12}$ is greater",
        "r": "Write both in twelfths.",
        "rules": [
@@ -569,6 +581,10 @@ window.UNITS.d6={
          "p": "The one further left is less."
         },
         {
+         "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −3.3 | seg 2,-0.15 2,0.15 | seg 4,-0.15 4,0.15 | name 4,-0.65 −3.2 | seg 6,-0.15 6,0.15 | seg 8,-0.15 8,0.15 | name 8,-0.65 −3.1 | seg 10,-0.15 10,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 −3.0 | dot 4,0 | name 4,0.7 −3.2 | dot 6,0 | name 6,0.7 −3.15]]",
+         "c": "The number farther left is less."
+        },
+        {
          "w": "$-3.2$",
          "r": "It is $0.05$ further from zero on the left.",
          "m": "A1",
@@ -636,6 +652,10 @@ window.UNITS.d6={
          "w": "$-\\dfrac54 = -1.25$",
          "r": "Convert the fraction.",
          "m": "M1"
+        },
+        {
+         "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −1.5 | seg 1.5,-0.15 1.5,0.15 | seg 3,-0.15 3,0.15 | name 3,-0.65 −1 | seg 4.5,-0.15 4.5,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 −0.5 | seg 7.5,-0.15 7.5,0.15 | seg 9,-0.15 9,0.15 | name 9,-0.65 0 | seg 10.5,-0.15 10.5,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 0.5 | dot 1.5,0 | name 1.5,0.7 −5/4 | dot 1.8,0 | name 1.8,1.4 −1.2 | dot 3,0 | name 3,0.7 −1 | dot 12,0 | name 12,0.7 1/2]]",
+         "c": "Mark each number. Then read from left to right."
         },
         {
          "w": "$-1.25 < -1.2 < -1 < 0.5$",
@@ -782,6 +802,10 @@ window.UNITS.d6={
      "sol": [
       {
        "p": "Find how far $-13$ is from zero."
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −14 | seg 0.75,-0.15 0.75,0.15 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 −12 | seg 2.25,-0.15 2.25,0.15 | seg 3,-0.15 3,0.15 | name 3,-0.65 −10 | seg 3.75,-0.15 3.75,0.15 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 −8 | seg 5.25,-0.15 5.25,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 −6 | seg 6.75,-0.15 6.75,0.15 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 −4 | seg 8.25,-0.15 8.25,0.15 | seg 9,-0.15 9,0.15 | name 9,-0.65 −2 | seg 9.75,-0.15 9.75,0.15 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 0 | seg 11.25,-0.15 11.25,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 2 | arr 0.75,0.75 10.5,0.75 | name 5.625,1.25 13 | dot 0.75,0]]",
+       "c": "Absolute value is the distance from zero."
       },
       {
        "w": "$|-13| = 13$",
@@ -989,6 +1013,10 @@ window.UNITS.d6={
          "p": "A debt is a negative balance; compare the sizes."
         },
         {
+         "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | seg 0.923,-0.15 0.923,0.15 | seg 1.846,-0.15 1.846,0.15 | seg 2.769,-0.15 2.769,0.15 | seg 3.692,-0.15 3.692,0.15 | seg 4.615,-0.15 4.615,0.15 | seg 5.538,-0.15 5.538,0.15 | seg 6.462,-0.15 6.462,0.15 | seg 7.385,-0.15 7.385,0.15 | seg 8.308,-0.15 8.308,0.15 | name 8.308,-0.65 0 | seg 9.231,-0.15 9.231,0.15 | seg 10.154,-0.15 10.154,0.15 | seg 11.077,-0.15 11.077,0.15 | seg 12,-0.15 12,0.15 | dot 0.923,0 | name 0.923,0.7 −40 | dot 3.692,0 | name 3.692,0.7 −25 | dot 11.077,0 | name 11.077,0.7 15]]",
+         "c": "The debt farthest from zero is the largest."
+        },
+        {
          "w": "$|-25| = 25$ and $|-40| = 40$",
          "r": "Sizes of the debts.",
          "m": "M1"
@@ -1056,6 +1084,10 @@ window.UNITS.d6={
        "sol": [
         {
          "p": "Compare absolute values."
+        },
+        {
+         "f": "[[geo auto 170 220 | seg -4,0 4,0 | tag 4,0 e 0 | dot 1,6 | tag 1,6 e bird 60 m | dot -1,-7.5 | tag -1,-7.5 e submarine −75 m | arr 1,0 1,5.7 | arr -1,0 -1,-7.2 | name -3,0.8 sea level]]",
+         "c": "Compare the two distances from sea level."
         },
         {
          "w": "$|-75| = 75$ and $|60| = 60$",
@@ -1273,6 +1305,10 @@ window.UNITS.d6={
      "sol": [
       {
        "p": "Points on the $y$-axis have no sideways move."
+      },
+      {
+       "f": "[[plot -7 7 -7 7 | grid | pt 0,-6 e (0, −6)]]",
+       "c": "A point on the $y$-axis has not moved left or right."
       },
       {
        "w": "$x = 0$ gives $(0, -6)$",
@@ -1569,6 +1605,10 @@ window.UNITS.d6={
        "p": "Keep $x$ and flip the sign of $y$."
       },
       {
+       "f": "[[plot -8 8 -8 8 | grid | pt 2,-7 e (2, −7) | pt 2,7 e image | guide 2,-7 2,7]]",
+       "c": "The $x$-axis is the mirror. The image is the same distance above it."
+      },
+      {
        "w": "$(2, -7) \\to (2, 7)$",
        "r": "Across the horizontal axis.",
        "rules": [
@@ -1619,6 +1659,10 @@ window.UNITS.d6={
      "sol": [
       {
        "p": "Keep $y$ and flip the sign of $x$."
+      },
+      {
+       "f": "[[plot -8 8 -8 8 | grid | pt -4,1 n (−4, 1) | pt 4,1 n image | guide -4,1 4,1]]",
+       "c": "The $y$-axis is the mirror. The image is the same distance to the right."
       },
       {
        "w": "$(-4, 1) \\to (4, 1)$",
@@ -1710,6 +1754,10 @@ window.UNITS.d6={
          "p": "A mirror on the $y$-axis turns $x$ into $-x$."
         },
         {
+         "f": "[[plot -8 8 -8 8 | grid | pt 6,2 n (6, 2) | pt -6,2 n image | guide 6,2 -6,2]]",
+         "c": "The $y$-axis is the mirror."
+        },
+        {
          "w": "$(-6, 2)$",
          "r": "Keep $y$.",
          "m": "A1",
@@ -1735,6 +1783,10 @@ window.UNITS.d6={
        "sol": [
         {
          "p": "The points are level, so count across."
+        },
+        {
+         "f": "[[plot -7 5 -1 6 | grid | seg -5,4 3,4 cc | tag -2.5,4 n 5 | tag 1.5,4 n 3 | pt -5,4 w | pt 3,4 e]]",
+         "c": "The segment crosses the $y$-axis, so add the distances on each side."
         },
         {
          "w": "$5 + 3$",
@@ -2026,6 +2078,10 @@ window.UNITS.d6={
      "p": "Place the numbers on a number line."
     },
     {
+     "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −2 | seg 0.6,-0.15 0.6,0.15 | seg 1.2,-0.15 1.2,0.15 | seg 1.8,-0.15 1.8,0.15 | seg 2.4,-0.15 2.4,0.15 | seg 3,-0.15 3,0.15 | seg 3.6,-0.15 3.6,0.15 | seg 4.2,-0.15 4.2,0.15 | seg 4.8,-0.15 4.8,0.15 | seg 5.4,-0.15 5.4,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 −1 | seg 6.6,-0.15 6.6,0.15 | seg 7.2,-0.15 7.2,0.15 | seg 7.8,-0.15 7.8,0.15 | seg 8.4,-0.15 8.4,0.15 | seg 9,-0.15 9,0.15 | seg 9.6,-0.15 9.6,0.15 | seg 10.2,-0.15 10.2,0.15 | seg 10.8,-0.15 10.8,0.15 | seg 11.4,-0.15 11.4,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 0 | dot 3.6,0 | name 3.6,0.7 −1.4 | dot 4.2,0 | name 4.2,1.3 −1.3]]",
+     "c": "The number farther left is less."
+    },
+    {
      "w": "$-1.4$ is left of $-1.3$",
      "r": "Compare positions.",
      "rules": [
@@ -2138,6 +2194,10 @@ window.UNITS.d6={
      "p": "Positive across and negative up points to one corner."
     },
     {
+     "f": "[[plot -7 7 -7 7 | grid | pt 5,-2 s (5, −2) | name 4,5 I | name -4,5 II | name -4,-5 III | name 4,-5 IV]]",
+     "c": ""
+    },
+    {
      "w": "$(+,-)$ is IV",
      "r": "Match the signs.",
      "rules": [
@@ -2192,6 +2252,10 @@ window.UNITS.d6={
    "sol": [
     {
      "p": "Flip $y$ only."
+    },
+    {
+     "f": "[[plot -8 8 -8 8 | grid | pt -7,-4 e (−7, −4) | pt -7,4 e image | guide -7,-4 -7,4]]",
+     "c": "The $x$-axis is the mirror."
     },
     {
      "w": "$(-7, 4)$",
@@ -2258,6 +2322,10 @@ window.UNITS.d6={
        "p": "Count from $-8$ up to $3$ through zero."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −9 | seg 0.923,-0.15 0.923,0.15 | name 0.923,-0.65 −8 | seg 1.846,-0.15 1.846,0.15 | name 1.846,-0.65 −7 | seg 2.769,-0.15 2.769,0.15 | name 2.769,-0.65 −6 | seg 3.692,-0.15 3.692,0.15 | name 3.692,-0.65 −5 | seg 4.615,-0.15 4.615,0.15 | name 4.615,-0.65 −4 | seg 5.538,-0.15 5.538,0.15 | name 5.538,-0.65 −3 | seg 6.462,-0.15 6.462,0.15 | name 6.462,-0.65 −2 | seg 7.385,-0.15 7.385,0.15 | name 7.385,-0.65 −1 | seg 8.308,-0.15 8.308,0.15 | name 8.308,-0.65 0 | seg 9.231,-0.15 9.231,0.15 | name 9.231,-0.65 1 | seg 10.154,-0.15 10.154,0.15 | name 10.154,-0.65 2 | seg 11.077,-0.15 11.077,0.15 | name 11.077,-0.65 3 | seg 12,-0.15 12,0.15 | name 12,-0.65 4 | arr 0.923,0.75 8.308,0.75 | name 4.615,1.25 8 | arr 8.308,1.9 11.077,1.9 | name 9.692,2.4 3 | dash 8.308,0.75 8.308,1.9 | dot 0.923,0 | dot 11.077,0]]",
+       "c": "Go from midnight up to zero, then from zero up to noon."
+      },
+      {
        "w": "$8 + 3$",
        "r": "To zero, then up.",
        "m": "M1"
@@ -2309,6 +2377,10 @@ window.UNITS.d6={
        "m": "M1"
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −0.8 | seg 1,-0.15 1,0.15 | seg 2,-0.15 2,0.15 | name 2,-0.65 −0.6 | seg 3,-0.15 3,0.15 | seg 4,-0.15 4,0.15 | name 4,-0.65 −0.4 | seg 5,-0.15 5,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 −0.2 | seg 7,-0.15 7,0.15 | seg 8,-0.15 8,0.15 | name 8,-0.65 0 | seg 9,-0.15 9,0.15 | seg 10,-0.15 10,0.15 | name 10,-0.65 0.2 | seg 11,-0.15 11,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 0.4 | dot 1,0 | name 1,2.1 −0.7 | dot 1.333,0 | name 1.333,1.4 −2/3 | dot 2,0 | name 2,0.7 −0.6 | dot 10.5,0 | name 10.5,0.7 1/4]]",
+       "c": "Mark each number. Then read from left to right."
+      },
+      {
        "w": "$-0.7 < -0.667 < -0.6 < 0.25$",
        "r": "Compare.",
        "m": "M1"
@@ -2353,6 +2425,10 @@ window.UNITS.d6={
      "sol": [
       {
        "p": "Compare distances from zero."
+      },
+      {
+       "f": "[[geo auto 170 170 | seg -4,0 4,0 | tag 4,0 e 0 | dot -1.5,-14 | tag -1.5,-14 e −14 m | dot 1,-9 | tag 1,-9 e −9 m | arr -1.5,0 -1.5,-13.6 | arr 1,0 1,-8.6 | name -2.6,1 surface]]",
+       "c": "Compare the two distances from the surface."
       },
       {
        "w": "$|-14| = 14$ and $|-9| = 9$",
@@ -2506,6 +2582,10 @@ window.UNITS.d6={
        "p": "Count upward through zero."
       },
       {
+       "f": "[[plot -6 7 -7 7 | grid | seg 4,-6 4,5 cc | tag 4,2.5 e 5 | tag 4,-3 e 6 | pt 4,-6 w P | pt 4,5 w Q]]",
+       "c": "The segment crosses the $x$-axis, so add the distances on each side."
+      },
+      {
        "w": "$6 + 5$",
        "r": "To the axis, then up.",
        "m": "M1"
@@ -2611,6 +2691,10 @@ window.UNITS.d6={
        "p": "Find sizes, then count from the lowest to the highest."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −50 | seg 1.333,-0.15 1.333,0.15 | name 1.333,-0.65 −40 | seg 2.667,-0.15 2.667,0.15 | name 2.667,-0.65 −30 | seg 4,-0.15 4,0.15 | name 4,-0.65 −20 | seg 5.333,-0.15 5.333,0.15 | name 5.333,-0.65 −10 | seg 6.667,-0.15 6.667,0.15 | name 6.667,-0.65 0 | seg 8,-0.15 8,0.15 | name 8,-0.65 10 | seg 9.333,-0.15 9.333,0.15 | name 9.333,-0.65 20 | seg 10.667,-0.15 10.667,0.15 | name 10.667,-0.65 30 | seg 12,-0.15 12,0.15 | name 12,-0.65 40 | arr 0.667,0.75 6.667,0.75 | name 3.667,1.25 ? | arr 6.667,1.9 10.667,1.9 | name 8.667,2.4 ? | dash 6.667,0.75 6.667,1.9 | dot 0.667,0 | dot 4,0 | dot 10.667,0]]",
+       "c": "Zero is between $-45$ and $30$, so add the two distances."
+      },
+      {
        "w": "$-45$, since $45$ is the largest size",
        "r": "Compare distances from zero.",
        "m": "M1"
@@ -2663,6 +2747,10 @@ window.UNITS.d6={
        "p": "One pair is upright and the other level."
       },
       {
+       "f": "[[plot -7 7 -7 7 | grid | pt -3,4 n fountain | pt -3,-2 s bench | pt 5,4 n gate | guide -3,4 -3,-2 | guide -3,4 5,4 | tag -3,2 w 4 | tag -3,-1 w 2 | tag -1.5,4 s 3 | tag 2.5,4 s 5]]",
+       "c": "Both paths cross an axis, so each length has two parts."
+      },
+      {
        "w": "Bench: $4 + 2 = 6$",
        "r": "Count down through zero.",
        "m": "M1"
@@ -2698,6 +2786,10 @@ window.UNITS.d6={
      "sol": [
       {
        "p": "The mirror image in the $y$-axis has the opposite first value."
+      },
+      {
+       "f": "[[plot -7 7 -1 7 | grid | pt -3,4 n fountain | pt 3,4 n statue | guide -3,4 3,4]]",
+       "c": "The $y$-axis is the mirror."
       },
       {
        "w": "$x$ becomes $3$",
@@ -2768,6 +2860,10 @@ window.UNITS.d6={
      "p": "Change the sign."
     },
     {
+     "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | seg 2,-0.15 2,0.15 | seg 4,-0.15 4,0.15 | seg 6,-0.15 6,0.15 | seg 8,-0.15 8,0.15 | seg 10,-0.15 10,0.15 | seg 12,-0.15 12,0.15 | dot 0,0 | name 0,0.7 ? | dot 6,0 | name 6,0.7 0 | dot 12,0 | name 12,0.7 15]]",
+     "c": "Opposite numbers are the same distance from zero, on different sides."
+    },
+    {
      "w": "$-15$",
      "r": "Same size.",
      "rules": [
@@ -2822,6 +2918,10 @@ window.UNITS.d6={
    "sol": [
     {
      "p": "Look for a value in the gap."
+    },
+    {
+     "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −5 | seg 2,-0.15 2,0.15 | seg 4,-0.15 4,0.15 | name 4,-0.65 −4 | seg 6,-0.15 6,0.15 | seg 8,-0.15 8,0.15 | name 8,-0.65 −3 | seg 10,-0.15 10,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 −2 | dot 6,0 | name 6,0.7 ?]]",
+     "c": ""
     },
     {
      "w": "$-4 < -3.5 < -3$",
@@ -2936,6 +3036,10 @@ window.UNITS.d6={
      "p": "Make $y$ zero and $x$ negative."
     },
     {
+     "f": "[[plot -7 7 -7 7 | grid | pt -5,0 n (−5, 0)]]",
+     "c": "Left of the origin, and not up or down."
+    },
+    {
      "w": "$(-5, 0)$",
      "r": "Left of zero.",
      "rules": [
@@ -2990,6 +3094,10 @@ window.UNITS.d6={
    "sol": [
     {
      "p": "Count across."
+    },
+    {
+     "f": "[[plot -8 5 -4 3 | grid | seg -6,-1 3,-1 cc | pt -6,-1 s | pt 3,-1 s | tag -3,-1 s 6 | tag 1.5,-1 s 3]]",
+     "c": "The segment crosses the $y$-axis, so add the distances on each side."
     },
     {
      "w": "$6 + 3 = 9$",
@@ -3258,6 +3366,10 @@ window.UNITS.d6={
        "p": "Read the signs."
       },
       {
+       "f": "[[plot -5 5 -5 5 | grid | pt -2,3 n a point (a, b) | name 3,3 I | name -4,1 II | name -3,-3 III | name 3,-3 IV]]",
+       "c": "A negative $x$-coordinate goes left. A positive $y$-coordinate goes up."
+      },
+      {
        "w": "Quadrant II",
        "r": "Signs $(-,+)$.",
        "m": "A1"
@@ -3450,6 +3562,10 @@ window.UNITS.d6={
        "m": "M1"
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | seg 0.632,-0.15 0.632,0.15 | name 0.632,-0.65 −12 | seg 1.263,-0.15 1.263,0.15 | seg 1.895,-0.15 1.895,0.15 | seg 2.526,-0.15 2.526,0.15 | seg 3.158,-0.15 3.158,0.15 | seg 3.789,-0.15 3.789,0.15 | name 3.789,-0.65 −7 | seg 4.421,-0.15 4.421,0.15 | seg 5.053,-0.15 5.053,0.15 | seg 5.684,-0.15 5.684,0.15 | seg 6.316,-0.15 6.316,0.15 | seg 6.947,-0.15 6.947,0.15 | seg 7.579,-0.15 7.579,0.15 | seg 8.211,-0.15 8.211,0.15 | name 8.211,-0.65 0 | seg 8.842,-0.15 8.842,0.15 | seg 9.474,-0.15 9.474,0.15 | name 9.474,-0.65 2 | seg 10.105,-0.15 10.105,0.15 | seg 10.737,-0.15 10.737,0.15 | seg 11.368,-0.15 11.368,0.15 | name 11.368,-0.65 5 | seg 12,-0.15 12,0.15 | arr 0.632,0.75 8.211,0.75 | name 4.421,1.25 12 | arr 8.211,1.9 11.368,1.9 | name 9.789,2.4 5 | dash 8.211,0.75 8.211,1.9 | dot 0.632,0 | dot 3.789,0 | dot 9.474,0 | dot 11.368,0]]",
+       "c": "Add the distances on the two sides of zero."
+      },
+      {
        "w": "$12 + 5$",
        "r": "To zero and on.",
        "m": "M1"
@@ -3495,6 +3611,10 @@ window.UNITS.d6={
      "sol": [
       {
        "p": "Count across and down through zero."
+      },
+      {
+       "f": "[[plot -3 7 -6 3 | grid | poly -1,1 5,1 -1,-4 | tag -0.5,1 n 1 | tag 2.5,1 n 5 | tag -1,0.5 w 1 | tag -1,-2 w 4]]",
+       "c": "Each side crosses an axis, so each length has two parts."
       },
       {
        "w": "Level side $1 + 5 = 6$",

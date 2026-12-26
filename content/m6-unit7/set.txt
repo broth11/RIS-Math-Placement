@@ -50,6 +50,7 @@ Solve $\dfrac{u}{4} \ge 6$.
 - $u \ge 10$ :: The bar means divide. ::: Added.
 ~plan Undo the division by multiplying.
 >> $u \ge 6 \times 4 = 24$ || Scale both sides by $4$.
+>> [[nl 18 30 2 | [24,oo)]] || The circle is filled because $24$ is a solution.
 ~rule Multiplying by a positive number | multiply by $4$
 ~check At $24$ the quotient is exactly $6$.
 ?? 24/4>=6 and not 23/4>=6
@@ -57,6 +58,7 @@ Solve $\dfrac{u}{4} \ge 6$.
 A bus has some riders. After $17$ get off, $26$ are still on board.
 (a) [1] Write an equation with $r$ for the riders at the start.
 ~plan Getting off takes riders away.
+>> [[geo auto 290 90 | poly 0,0 4.4,0 4.4,1.2 0,1.2 | name 2.2,0.6 17 get off | part 4.4,0 9.4,0 9.4,1.2 4.4,1.2 | name 6.9,0.6 26 stay on | dim 0,1.2 9.4,1.2 r | seg 4.7,2.409 4.7,2.409]] || The riders at the start are the whole bar.
 >> $r - 17 = 26$ || Let $r$ be the number at the start. || A1
 ~rule Writing an expression | off means $-$
 ~check The only unknown is the starting number.
@@ -126,6 +128,7 @@ Use the inequality $f + 3.5 < 10$.
 ?? 6+3.5<10 and not 6.5+3.5<10
 (b) [1] Is $6.5$ a solution? Explain.
 ~plan Test the boundary.
+>> [[nl 3 10 1 | (-oo,6.5)]] || The open circle is at $6.5$.
 >> No, since $10 < 10$ is false || Equal is not less. || R1
 ~rule Solution of an inequality | $f = 6.5$
 ~check The boundary would give exactly $10$.
@@ -135,6 +138,7 @@ Use the inequality $f + 3.5 < 10$.
 Jar A has $x$ coins. Adding $18$ coins makes $63$.
 (a) [2] Find $x$.
 ~plan The coins and the extras total $63$.
+>> [[geo auto 280 90 | part 0,0 6,0 6,1.2 0,1.2 | name 3,0.6 x | poly 6,0 9,0 9,1.2 6,1.2 | name 7.5,0.6 18 | dim 0,1.2 9,1.2 63 | seg 4.5,2.409 4.5,2.409]]
 >> $x + 18 = 63$ || Write the story as an equation. || M1
 >> $x = 45$ || Take $18$ from both sides. || A1
 ~rule Balancing an equation | subtract $18$
@@ -143,6 +147,7 @@ Jar A has $x$ coins. Adding $18$ coins makes $63$.
 ?? 45+18==63
 (b) [2] Jar A has $5$ times as many coins as Jar B. Find the number in Jar B, $y$.
 ~plan Five lots of Jar B make Jar A.
+>> [[geo auto 280 110 | poly 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 y | poly 1.6,0 3.2,0 3.2,1.2 1.6,1.2 | name 2.4,0.6 y | poly 3.2,0 4.8,0 4.8,1.2 3.2,1.2 | name 4,0.6 y | poly 4.8,0 6.4,0 6.4,1.2 4.8,1.2 | name 5.6,0.6 y | poly 6.4,0 8,0 8,1.2 6.4,1.2 | name 7.2,0.6 y | name -1.15,0.6 Jar A | part 0,-1.75 1.6,-1.75 1.6,-0.55 0,-0.55 | name 0.8,-1.15 y | name -1.15,-1.15 Jar B]] || Jar A holds five times as many as Jar B, and it has $45$ coins.
 >> $5y = 45$ || Let $y$ be the coins in Jar B. || M1
 >> $y = 9$ || Divide both sides by $5$. || A1
 ~rule Multiplying both sides | divide by $5$
@@ -162,6 +167,7 @@ At a fair, each ride costs $2$ dollars.
 ~plan The cost cannot be more than the money.
 >> $2r \le 15$ || Cost stays within the money. || M1
 >> $r \le 7.5$ || Divide both sides by $2$. || A1
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.333,-0.15 1.333,0.15 | name 1.333,-0.65 1 | seg 2.667,-0.15 2.667,0.15 | name 2.667,-0.65 2 | seg 4,-0.15 4,0.15 | name 4,-0.65 3 | seg 5.333,-0.15 5.333,0.15 | name 5.333,-0.65 4 | seg 6.667,-0.15 6.667,0.15 | name 6.667,-0.65 5 | seg 8,-0.15 8,0.15 | name 8,-0.65 6 | seg 9.333,-0.15 9.333,0.15 | name 9.333,-0.65 7 | seg 10.667,-0.15 10.667,0.15 | name 10.667,-0.65 8 | seg 12,-0.15 12,0.15 | name 12,-0.65 9 | dot 0,0 | dot 1.333,0 | dot 2.667,0 | dot 4,0 | dot 5.333,0 | dot 6.667,0 | dot 8,0 | dot 9.333,0 | dot 10,0 | name 10,0.7 7.5]] || Only whole numbers of rides count, so stop at the last dot before $7.5$.
 >> $7$ rides || Only whole rides are sold. || A1
 ~rule Multiplying by a positive number | divide by $2$
 ~check Seven rides cost $14$ and eight cost $16$.

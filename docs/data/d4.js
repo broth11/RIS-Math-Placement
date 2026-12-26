@@ -101,6 +101,10 @@ window.UNITS.d4={
        "p": "Undo the multiplication."
       },
       {
+       "f": "[[geo auto 220 150 | poly 0,0 8,0 10.5,7 2.5,7 | dash 2.5,0 2.5,7 | rt 2.5,0 8,0 2.5,7 | side 8,0 0,0 8 m | side 2.5,7 2.5,0 h | name 6.6,3.5 56 m²]]",
+       "c": "Label the base and the area. The height $h$ is at a right angle to the base."
+      },
+      {
        "w": "$56 \\div 8 = 7$ m",
        "r": "Divide the area by the base.",
        "rules": [
@@ -153,6 +157,10 @@ window.UNITS.d4={
        "p": "Compare the two area calculations."
       },
       {
+       "f": "[[geo auto 260 130 | poly 0,0 6,0 8,5 2,5 | part 0,0 2,0 2,5 | dash 6,0 8,0 8,5 | dash 2,0 2,5 | arr 2.6,2.5 5.4,2.5 | rt 2,0 6,0 2,5 | side 6,0 0,0 6 | side 8,5 8,0 5]]",
+       "c": "Cut the triangle off one end and slide it to the other end. The parallelogram becomes a $6$ by $5$ rectangle."
+      },
+      {
        "w": "Both areas are $6 \\times 5 = 30$",
        "r": "Base times height in each.",
        "rules": [
@@ -186,6 +194,10 @@ window.UNITS.d4={
          "p": "Multiply base by height."
         },
         {
+         "f": "[[geo auto 220 150 | poly 0,0 11,0 14,7 3,7 | dash 3,0 3,7 | rt 3,0 11,0 3,7 | side 11,0 0,0 11 ft | side 3,7 3,0 7 ft]]",
+         "c": ""
+        },
+        {
          "w": "$11 \\times 7$",
          "r": "Put in both lengths.",
          "m": "M1"
@@ -216,6 +228,10 @@ window.UNITS.d4={
        "sol": [
         {
          "p": "Same method with a decimal."
+        },
+        {
+         "f": "[[geo auto 150 170 | poly 0,0 2.5,0 4,6 1.5,6 | dash 1.5,0 1.5,6 | rt 1.5,0 2.5,0 1.5,6 | side 2.5,0 0,0 2.5 m | side 1.5,6 1.5,0 6 m]]",
+         "c": ""
         },
         {
          "w": "$2.5 \\times 6$",
@@ -361,6 +377,10 @@ window.UNITS.d4={
          "p": "Add all four sides."
         },
         {
+         "f": "[[geo auto 220 130 | plain 0,0 9,0 12,4 3,4 | bold 0,0 9,0 12,4 3,4 0,0 | side 9,0 0,0 9 m | side 12,4 9,0 5 m | side 3,4 12,4 9 m | side 0,0 3,4 5 m]]",
+         "c": "The edging follows the four outside edges. The height is not an edge."
+        },
+        {
          "w": "$2 \\times 9 + 2 \\times 5$",
          "r": "Two bases and two slanted sides.",
          "m": "M1"
@@ -490,6 +510,10 @@ window.UNITS.d4={
        "p": "One leg is the base and the other is the height."
       },
       {
+       "f": "[[geo auto 200 150 | poly 0,0 8,0 0,5 | side 8,0 0,0 8 in | rt 0,0 8,0 0,5 | side 0,0 0,5 5 in]]",
+       "c": "The legs meet at the right angle, so one is the base and the other is the height."
+      },
+      {
        "w": "$\\dfrac12 \\times 8 \\times 5 = 20$ in²",
        "r": "Use the legs.",
        "rules": [
@@ -542,6 +566,10 @@ window.UNITS.d4={
        "p": "Double the area, then divide by the height."
       },
       {
+       "f": "[[geo auto 200 150 | poly 0,0 10,0 3.5,6 | side 10,0 0,0 b | dash 3.5,0 3.5,6 | rt 3.5,0 10,0 3.5,6 | side 3.5,6 3.5,0 6 cm | name 5.8,1.7 30 cm²]]",
+       "c": "Label the height and the area. The base $b$ is not known."
+      },
+      {
        "w": "$2 \\times 30 = 60$ and $60 \\div 6 = 10$ cm",
        "r": "Undo the half, then the product.",
        "rules": [
@@ -575,6 +603,10 @@ window.UNITS.d4={
          "p": "Both lengths are given at right angles, so take half their product."
         },
         {
+         "f": "[[geo auto 200 150 | poly 0,0 14,0 4.9,9 | side 14,0 0,0 14 in | dash 4.9,0 4.9,9 | rt 4.9,0 14,0 4.9,9 | side 4.9,9 4.9,0 9 in]]",
+         "c": ""
+        },
+        {
          "w": "$\\dfrac12 \\times 14 \\times 9$",
          "r": "Put in both lengths.",
          "m": "M1"
@@ -605,6 +637,10 @@ window.UNITS.d4={
        "sol": [
         {
          "p": "The legs are base and height."
+        },
+        {
+         "f": "[[geo auto 200 150 | poly 0,0 12,0 0,7 | side 12,0 0,0 12 m | rt 0,0 12,0 0,7 | side 0,0 0,7 7 m]]",
+         "c": "The legs are the base and the height."
         },
         {
          "w": "$\\dfrac12 \\times 7 \\times 12$",
@@ -721,6 +757,10 @@ window.UNITS.d4={
        "sol": [
         {
          "p": "Double the area, then divide by the base."
+        },
+        {
+         "f": "[[geo auto 190 170 | poly 0,0 12,0 4.2,14 | side 12,0 0,0 12 cm | dash 4.2,0 4.2,14 | rt 4.2,0 12,0 4.2,14 | side 4.2,14 4.2,0 h | name 7,3.2 84 cm²]]",
+         "c": "The height of the triangle is $h$."
         },
         {
          "w": "$168 \\div 12$",
@@ -884,6 +924,10 @@ window.UNITS.d4={
        "p": "Match the area expression."
       },
       {
+       "f": "[[geo auto 220 150 | poly 0,0 9,0 6.6,3 1.6,3 | side 9,0 0,0 9 | side 1.6,3 6.6,3 5 | dash 1.6,0 1.6,3 | rt 1.6,0 9,0 1.6,3 | side 1.6,3 1.6,0 3]]",
+       "c": "The parallel sides are the two bases. The height joins them at a right angle."
+      },
+      {
        "w": "The bases are summed, then halved and multiplied by $3$",
        "r": "Read the pieces.",
        "rules": [
@@ -936,6 +980,10 @@ window.UNITS.d4={
        "p": "Double the area, then divide by the sum of the bases."
       },
       {
+       "f": "[[geo auto 220 150 | poly 0,0 11,0 6.8,6 2.8,6 | side 11,0 0,0 11 cm | side 2.8,6 6.8,6 4 cm | dash 2.8,0 2.8,6 | rt 2.8,0 11,0 2.8,6 | side 2.8,6 2.8,0 h | name 6.7,3 45 cm²]]",
+       "c": "Label the bases and the area. The height $h$ is not known."
+      },
+      {
        "w": "$90 \\div 15 = 6$ cm",
        "r": "Undo the half and the sum.",
        "rules": [
@@ -969,6 +1017,10 @@ window.UNITS.d4={
          "p": "Half the sum of the bases times height."
         },
         {
+         "f": "[[geo auto 220 150 | poly 0,0 13,0 9.4,5 2.4,5 | side 13,0 0,0 13 cm | side 2.4,5 9.4,5 7 cm | dash 2.4,0 2.4,5 | rt 2.4,0 13,0 2.4,5 | side 2.4,5 2.4,0 5 cm]]",
+         "c": ""
+        },
+        {
          "w": "$\\dfrac12 \\times 5 \\times 20$",
          "r": "Add the bases first.",
          "m": "M1"
@@ -999,6 +1051,10 @@ window.UNITS.d4={
        "sol": [
         {
          "p": "Same method with decimals."
+        },
+        {
+         "f": "[[geo auto 180 150 | poly 0,0 6.5,0 4.1,4 1.6,4 | side 6.5,0 0,0 6.5 m | side 1.6,4 4.1,4 2.5 m | dash 1.6,0 1.6,4 | rt 1.6,0 6.5,0 1.6,4 | side 1.6,4 1.6,0 4 m]]",
+         "c": ""
         },
         {
          "w": "$\\dfrac12 \\times 4 \\times 9$",
@@ -1229,6 +1285,10 @@ window.UNITS.d4={
      "sol": [
       {
        "p": "Find the coordinate that changes."
+      },
+      {
+       "f": "[[plot 0 6 0 10 | grid | seg 2,3 2,9 cc | pt 2,3 e (2, 3) | pt 2,9 e (2, 9)]]",
+       "c": "Both points are above $2$ on the $x$-axis, so the segment is vertical. Count up the grid."
       },
       {
        "w": "$9 - 3 = 6$",
@@ -1662,6 +1722,10 @@ window.UNITS.d4={
        "p": "Take the missing corner from the full rectangle."
       },
       {
+       "f": "[[geo auto 210 150 | poly 0,0 10,0 10,3 6,3 6,6 0,6 | dash 6,6 10,6 10,3 | side 10,0 0,0 10 m | side 0,0 0,6 6 m | name 8,5.2 4 × 3 | name 8,4.2 missing]]",
+       "c": "Complete the rectangle with dashed lines. Then take away the missing corner."
+      },
+      {
        "w": "$10 \\times 6 - 4 \\times 3 = 48$ m²",
        "r": "Whole less the gap.",
        "rules": [
@@ -1712,6 +1776,10 @@ window.UNITS.d4={
      "sol": [
       {
        "p": "Add the square and the triangle."
+      },
+      {
+       "f": "[[geo auto 170 200 | poly 0,0 6,0 6,6 0,6 | part 0,6 6,6 3,10 | dash 3,6 3,10 | rt 3,6 6,6 3,10 | name 3,3 6 × 6 | name 4,7.1 4 ft | side 6,0 0,0 6 ft]]",
+       "c": "Split the shape into a square and a triangle."
       },
       {
        "w": "$6 \\times 6 + \\dfrac12 \\times 6 \\times 4 = 48$",
@@ -1797,6 +1865,10 @@ window.UNITS.d4={
        "sol": [
         {
          "p": "Work out each shape on its own."
+        },
+        {
+         "f": "[[geo auto 190 200 | poly 0,0 9,0 9,4 0,4 | part 0,4 9,4 4,10 | dash 4,4 4,10 | rt 4,4 9,4 4,10 | name 4.5,2 9 × 4 | name 4.9,6 6 m | side 9,0 0,0 9 m]]",
+         "c": "The triangle has the same base as the rectangle, $9$ m."
         },
         {
          "w": "Rectangle $9 \\times 4 = 36$ m²",
@@ -1942,6 +2014,10 @@ window.UNITS.d4={
          "p": "Add the rectangle and the triangle."
         },
         {
+         "f": "[[geo auto 190 190 | poly 0,0 10,0 10,6 0,6 | part 0,6 10,6 5,10 | dash 5,6 5,10 | rt 5,6 10,6 5,10 | name 5,3 10 × 6 | name 6,7.3 4 m | side 10,0 0,0 10 m]]",
+         "c": "Split the lawn into a rectangle and a triangle."
+        },
+        {
          "w": "$10 \\times 6 = 60$",
          "r": "Rectangle part.",
          "m": "M1"
@@ -2044,6 +2120,10 @@ window.UNITS.d4={
    "sol": [
     {
      "p": "Multiply base by height."
+    },
+    {
+     "f": "[[geo auto 220 150 | poly 0,0 12,0 15,8 3,8 | dash 3,0 3,8 | rt 3,0 12,0 3,8 | side 12,0 0,0 12 in | side 3,8 3,0 8 in]]",
+     "c": ""
     },
     {
      "w": "$12 \\times 8 = 96$",
@@ -2158,6 +2238,10 @@ window.UNITS.d4={
      "p": "Average the bases."
     },
     {
+     "f": "[[geo auto 220 150 | poly 0,0 12,0 9.6,5 1.6,5 | side 12,0 0,0 12 m | side 1.6,5 9.6,5 8 m | dash 1.6,0 1.6,5 | rt 1.6,0 12,0 1.6,5 | side 1.6,5 1.6,0 5 m]]",
+     "c": ""
+    },
+    {
      "w": "$\\dfrac12 \\times 5 \\times (8 + 12) = 50$",
      "r": "Sum first.",
      "rules": [
@@ -2214,6 +2298,10 @@ window.UNITS.d4={
      "p": "Subtract the $x$ values."
     },
     {
+     "f": "[[plot 0 12 0 5 | grid | seg 4,2 11,2 cc | pt 4,2 n (4, 2) | pt 11,2 n (11, 2)]]",
+     "c": "Both heights are $2$, so the segment is horizontal. Count along the grid."
+    },
+    {
      "w": "$11 - 4 = 7$",
      "r": "Same $y$, different $x$.",
      "rules": [
@@ -2268,6 +2356,10 @@ window.UNITS.d4={
    "sol": [
     {
      "p": "Add both areas."
+    },
+    {
+     "f": "[[geo auto 170 200 | poly 0,0 7,0 7,7 0,7 | part 0,7 7,7 3.5,11 | dash 3.5,7 3.5,11 | rt 3.5,7 7,7 3.5,11 | name 3.5,3.5 7 × 7 | name 4.5,8.2 4 m | side 7,0 0,0 7 m]]",
+     "c": "Split the shape into a square and a triangle."
     },
     {
      "w": "$49 + 14 = 63$",
@@ -2380,6 +2472,10 @@ window.UNITS.d4={
        "p": "Half base times height."
       },
       {
+       "f": "[[geo auto 200 150 | poly 0,0 80,0 28,45 | side 80,0 0,0 80 cm | dash 28,0 28,45 | rt 28,0 80,0 28,45 | side 28,45 28,0 45 cm]]",
+       "c": ""
+      },
+      {
        "w": "$\\dfrac12 \\times 80 \\times 45$",
        "r": "Put in the values.",
        "m": "M1"
@@ -2451,6 +2547,10 @@ window.UNITS.d4={
      "sol": [
       {
        "p": "Sum of parallel edges, halved, times the gap."
+      },
+      {
+       "f": "[[geo auto 220 150 | poly 0,0 3.6,0 2.16,2 0.96,2 | side 3.6,0 0,0 3.6 m | side 0.96,2 2.16,2 1.2 m | dash 0.96,0 0.96,2 | rt 0.96,0 3.6,0 0.96,2 | side 0.96,2 0.96,0 2 m]]",
+       "c": "The parallel edges are the bases."
       },
       {
        "w": "$\\dfrac12 \\times 2 \\times 4.8$",
@@ -2677,6 +2777,10 @@ window.UNITS.d4={
        "p": "With area and base known, one division gives the height."
       },
       {
+       "f": "[[geo auto 220 150 | poly 0,0 12,0 15,6 3,6 | dash 3,0 3,6 | rt 3,0 12,0 3,6 | side 12,0 0,0 12 cm | side 3,6 3,0 h | name 9,3 72 cm²]]",
+       "c": "The height of the parallelogram is $h$."
+      },
+      {
        "w": "$72 \\div 12$",
        "r": "Undo the product.",
        "m": "M1"
@@ -2871,6 +2975,10 @@ window.UNITS.d4={
      "p": "Divide the area by the height."
     },
     {
+     "f": "[[geo auto 220 150 | poly 0,0 12,0 15,7 3,7 | dash 3,0 3,7 | rt 3,0 12,0 3,7 | side 12,0 0,0 b | side 3,7 3,0 7 m | name 9,3.5 84 m²]]",
+     "c": "Label the height and the area. The base $b$ is not known."
+    },
+    {
      "w": "$84 \\div 7 = 12$",
      "r": "Undo the product.",
      "rules": [
@@ -2925,6 +3033,10 @@ window.UNITS.d4={
    "sol": [
     {
      "p": "Work out each area."
+    },
+    {
+     "f": "[[geo auto 200 150 | poly 0,0 8,0 2.8,6 | side 8,0 0,0 8 | dash 2.8,0 2.8,6 | rt 2.8,0 8,0 2.8,6 | side 2.8,6 2.8,0 6]]",
+     "c": "Half of an $8$ by $6$ rectangle."
     },
     {
      "w": "$\\dfrac12 \\times 8 \\times 6 = 24$",
@@ -2983,6 +3095,10 @@ window.UNITS.d4={
      "p": "Double, then divide by the sum."
     },
     {
+     "f": "[[geo auto 220 150 | poly 0,0 15,0 9,6 4,6 | side 15,0 0,0 15 cm | side 4,6 9,6 5 cm | dash 4,0 4,6 | rt 4,0 15,0 4,6 | side 4,6 4,0 h | name 7.7,3 60 cm²]]",
+     "c": "Label the bases and the area. The height $h$ is not known."
+    },
+    {
      "w": "$120 \\div 20 = 6$",
      "r": "Undo the two steps.",
      "rules": [
@@ -3039,6 +3155,10 @@ window.UNITS.d4={
      "p": "Subtract the $y$ values."
     },
     {
+     "f": "[[plot 0 8 0 10 | grid | seg 6,1 6,9 cc | pt 6,1 w (6, 1) | pt 6,9 w (6, 9)]]",
+     "c": "Both points are above $6$ on the $x$-axis, so count up the grid."
+    },
+    {
      "w": "$9 - 1 = 8$",
      "r": "Same $x$, different $y$.",
      "rules": [
@@ -3093,6 +3213,10 @@ window.UNITS.d4={
    "sol": [
     {
      "p": "Subtract the square from the rectangle."
+    },
+    {
+     "f": "[[geo auto 210 150 | poly 0,0 11,0 11,4 8,4 8,7 0,7 | dash 8,7 11,7 11,4 | side 11,0 0,0 11 in | side 0,0 0,7 7 in | name 9.5,5.5 3 × 3]]",
+     "c": "Complete the rectangle with dashed lines. Then take away the missing corner."
     },
     {
      "w": "$77 - 9 = 68$",
@@ -3292,6 +3416,10 @@ window.UNITS.d4={
        "p": "Sum the sides, halve, multiply."
       },
       {
+       "f": "[[geo auto 190 160 | poly 0,0 70,0 52,50 12,50 | side 70,0 0,0 70 cm | side 12,50 52,50 40 cm | dash 12,0 12,50 | rt 12,0 70,0 12,50 | side 12,50 12,0 50 cm]]",
+       "c": "The parallel sides are the bases."
+      },
+      {
        "w": "$\\dfrac12 \\times 50 \\times 110$",
        "r": "Add the parallel sides.",
        "m": "M1"
@@ -3322,6 +3450,10 @@ window.UNITS.d4={
      "sol": [
       {
        "p": "Subtract the two areas."
+      },
+      {
+       "f": "[[geo auto 190 160 | part 0,0 70,0 70,50 0,50 | poly 0,0 70,0 52,50 12,50 | side 70,0 0,0 70 cm | side 70,50 70,0 50 cm]]",
+       "c": "The rectangle fits around the window. The difference is the two corner triangles."
       },
       {
        "w": "$3500 - 2750$",
@@ -3452,6 +3584,10 @@ window.UNITS.d4={
        "p": "Add the top bar and the stem."
       },
       {
+       "f": "[[geo auto 190 160 | poly 4,0 8,0 8,7 4,7 | part 0,7 12,7 12,10 0,10 | name 6,3.5 4 × 7 | name 6,8.5 12 × 3]]",
+       "c": "Split the T into the bar and the stem."
+      },
+      {
        "w": "$12 \\times 3 + 4 \\times 7$",
        "r": "Two rectangles.",
        "m": "M1"
@@ -3482,6 +3618,10 @@ window.UNITS.d4={
      "sol": [
       {
        "p": "Add every outside edge."
+      },
+      {
+       "f": "[[geo auto 190 160 | poly 4,0 8,0 8,7 12,7 12,10 0,10 0,7 4,7 | side 8,0 4,0 4 | side 8,7 8,0 7 | side 12,7 8,7 4 | side 12,10 12,7 3 | side 0,10 12,10 12 | side 0,7 0,10 3 | side 4,7 0,7 4 | side 4,0 4,7 7]]",
+       "c": "Label every edge. The bar sticks out $(12 - 4) \\div 2 = 4$ cm on each side."
       },
       {
        "w": "$4 + 7 + 4 + 3 + 12 + 3 + 4 + 7$",

@@ -17,6 +17,7 @@ What is $\dfrac35$ of $45$?
 - $9$ :: That is one fifth. ::: Stopped early.
 - $135$ :: A fraction of an amount is smaller. ::: Forgot to divide.
 ~plan Find one fifth, then three.
+>> [[geo auto 300 90 | part 0,0 2.4,0 2.4,1.2 0,1.2 | name 1.2,0.6 9 | part 2.4,0 4.8,0 4.8,1.2 2.4,1.2 | name 3.6,0.6 9 | part 4.8,0 7.2,0 7.2,1.2 4.8,1.2 | name 6,0.6 9 | poly 7.2,0 9.6,0 9.6,1.2 7.2,1.2 | name 8.4,0.6 9 | poly 9.6,0 12,0 12,1.2 9.6,1.2 | name 10.8,0.6 9 | dim 0,1.2 12,1.2 45 | dim 7.2,0 0,0 ? | seg 6,2.56 6,2.56 | seg 3.6,-1.36 3.6,-1.36]] || Cut $45$ into $5$ equal parts and take $3$ of them.
 >> $\dfrac35 \times 45 = 27$ || Multiply.
 ~rule Multiplying fractions | $\dfrac35 \cdot 45$
 ~check Twenty seven is a bit more than half of forty five.
@@ -28,6 +29,7 @@ How many lengths of $\dfrac38$ m can be cut from $3$ m?
 - $9$ :: Use the reciprocal carefully. ::: Multiplied by the top only.
 - $\dfrac18$ :: Check the order. ::: Divided the other way.
 ~plan Divide the total by one length.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.5,-0.15 1.5,0.15 | seg 3,-0.15 3,0.15 | seg 4.5,-0.15 4.5,0.15 | seg 6,-0.15 6,0.15 | seg 7.5,-0.15 7.5,0.15 | seg 9,-0.15 9,0.15 | seg 10.5,-0.15 10.5,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 3 | arr 0,0.75 1.5,0.75 | name 0.75,1.25 1 | arr 1.5,0.75 3,0.75 | name 2.25,1.25 2 | dash 1.5,0 1.5,0.75 | arr 3,0.75 4.5,0.75 | name 3.75,1.25 3 | dash 3,0 3,0.75 | arr 4.5,0.75 6,0.75 | name 5.25,1.25 4 | dash 4.5,0 4.5,0.75 | arr 6,0.75 7.5,0.75 | name 6.75,1.25 5 | dash 6,0 6,0.75 | arr 7.5,0.75 9,0.75 | name 8.25,1.25 6 | dash 7.5,0 7.5,0.75 | arr 9,0.75 10.5,0.75 | name 9.75,1.25 7 | dash 9,0 9,0.75 | arr 10.5,0.75 12,0.75 | name 11.25,1.25 8 | dash 10.5,0 10.5,0.75]] || Each jump is $\frac38$ m. Count the jumps that fit in $3$ m.
 >> $3 \times \dfrac83 = 8$ || Multiply by the reciprocal.
 ~rule Dividing fractions | $3 \div \dfrac38$
 ~check Eight lengths of three eighths make three meters.
@@ -87,6 +89,7 @@ A film lasts $2\dfrac25$ hours. Sam has watched $\dfrac34$ of it.
 ?? abs(3/4*12/5-9/5)<1e-9
 (b) [2] How many minutes remain?
 ~plan Find the part left, then change hours to minutes.
+>> [[geo auto 300 90 | part 0,0 2.4,0 2.4,1.2 0,1.2 | part 2.4,0 4.8,0 4.8,1.2 2.4,1.2 | part 4.8,0 7.2,0 7.2,1.2 4.8,1.2 | poly 7.2,0 9.6,0 9.6,1.2 7.2,1.2 | name -0.99,0.6 film | dim 0,1.2 7.2,1.2 watched | dim 7.2,1.2 9.6,1.2 ? | dim 9.6,0 0,0 2 2/5 hours | seg 3.6,2.409 3.6,2.409 | seg 8.4,2.409 8.4,2.409 | seg 4.8,-1.209 4.8,-1.209]] || One quarter of the film is left.
 >> $\dfrac35$ hour || The rest is one quarter of the film. || M1
 >> $36$ minutes || Multiply by $60$. || A1
 ~rule Conversion factor | $\dfrac35 \times 60$

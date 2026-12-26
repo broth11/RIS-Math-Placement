@@ -32,6 +32,7 @@ What is the opposite of $-7$?
 - $0$ :: That is where the two balance. ::: Gave the middle.
 - $\dfrac{1}{7}$ :: That is a reciprocal. ::: Confused the two ideas.
 ~plan Flip to the other side of zero.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −8 | seg 0.75,-0.15 0.75,0.15 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 −6 | seg 2.25,-0.15 2.25,0.15 | seg 3,-0.15 3,0.15 | name 3,-0.65 −4 | seg 3.75,-0.15 3.75,0.15 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 −2 | seg 5.25,-0.15 5.25,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 0 | seg 6.75,-0.15 6.75,0.15 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 2 | seg 8.25,-0.15 8.25,0.15 | seg 9,-0.15 9,0.15 | name 9,-0.65 4 | seg 9.75,-0.15 9.75,0.15 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 6 | seg 11.25,-0.15 11.25,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 8 | dot 0.75,0 | name 0.75,0.7 −7 | dot 6,0 | name 6,0.7 0 | dot 11.25,0 | name 11.25,0.7 ?]] || Opposite numbers are the same distance from zero, on different sides.
 >> $7$ || Seven steps the other way.
 ~rule Opposite numbers | $-7$ and $7$
 ~check Both are seven steps from zero.
@@ -86,6 +87,7 @@ Temperatures in degrees are shown.
 ?? sorted([-6,18,14,-11,-3],reverse=True)==[18,14,-3,-6,-11]
 (b) [2] How much warmer is Oslo than Moscow?
 ~plan Count the steps between them on a number line.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −11 | seg 1.091,-0.15 1.091,0.15 | name 1.091,-0.65 −10 | seg 2.182,-0.15 2.182,0.15 | name 2.182,-0.65 −9 | seg 3.273,-0.15 3.273,0.15 | name 3.273,-0.65 −8 | seg 4.364,-0.15 4.364,0.15 | name 4.364,-0.65 −7 | seg 5.455,-0.15 5.455,0.15 | name 5.455,-0.65 −6 | seg 6.545,-0.15 6.545,0.15 | name 6.545,-0.65 −5 | seg 7.636,-0.15 7.636,0.15 | name 7.636,-0.65 −4 | seg 8.727,-0.15 8.727,0.15 | name 8.727,-0.65 −3 | seg 9.818,-0.15 9.818,0.15 | name 9.818,-0.65 −2 | seg 10.909,-0.15 10.909,0.15 | name 10.909,-0.65 −1 | seg 12,-0.15 12,0.15 | name 12,-0.65 0 | arr 0,0.75 5.455,0.75 | name 2.727,1.25 ? | dot 0,0 | dot 5.455,0]] || Count the steps from Moscow at $-11$ up to Oslo at $-6$.
 >> From $-11$ up to $-6$ is $5$ steps || Count the gap. || M1
 >> $5$ degrees || State the difference. || A1
 ~rule Distance on a number line | between $-11$ and $-6$
@@ -115,6 +117,7 @@ Which is true?
 - $-\dfrac23 = -\dfrac34$ :: They are different amounts. ::: Matched them.
 - $-\dfrac34 > 0$ :: A negative number is below zero. ::: Ignored the sign.
 ~plan Compare the sizes, then remember that negatives reverse.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −1 | seg 1,-0.15 1,0.15 | seg 2,-0.15 2,0.15 | seg 3,-0.15 3,0.15 | seg 4,-0.15 4,0.15 | seg 5,-0.15 5,0.15 | seg 6,-0.15 6,0.15 | seg 7,-0.15 7,0.15 | seg 8,-0.15 8,0.15 | seg 9,-0.15 9,0.15 | seg 10,-0.15 10,0.15 | seg 11,-0.15 11,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 0 | dot 4,0 | name 4,0.7 −2/3 | dot 3,0 | name 3,1.4 −3/4]] || Mark twelfths. The number farther right is greater.
 >> $\dfrac23 = \dfrac8{12}$ and $\dfrac34 = \dfrac9{12}$, so $-\dfrac8{12}$ is greater || Write both in twelfths.
 ~rule Order on a number line | nearer zero is greater for negatives
 ~check Minus eight twelfths is one twelfth to the right.
@@ -134,6 +137,7 @@ What is the opposite of $-2\dfrac15$?
 Answer each question.
 (a) [1] Which is less, $-3.2$ or $-3.15$?
 ~plan The one further left is less.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −3.3 | seg 2,-0.15 2,0.15 | seg 4,-0.15 4,0.15 | name 4,-0.65 −3.2 | seg 6,-0.15 6,0.15 | seg 8,-0.15 8,0.15 | name 8,-0.65 −3.1 | seg 10,-0.15 10,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 −3.0 | dot 4,0 | name 4,0.7 −3.2 | dot 6,0 | name 6,0.7 −3.15]] || The number farther left is less.
 >> $-3.2$ || It is $0.05$ further from zero on the left. || A1
 ~rule Order on a number line | further left is less
 ~check Compare $3.20$ with $3.15$ and reverse.
@@ -151,6 +155,7 @@ Order $-1.2$, $-\dfrac54$, $-1$ and $\dfrac12$.
 (a) [3] List them from least to greatest.
 ~plan Write each as a decimal.
 >> $-\dfrac54 = -1.25$ || Convert the fraction. || M1
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −1.5 | seg 1.5,-0.15 1.5,0.15 | seg 3,-0.15 3,0.15 | name 3,-0.65 −1 | seg 4.5,-0.15 4.5,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 −0.5 | seg 7.5,-0.15 7.5,0.15 | seg 9,-0.15 9,0.15 | name 9,-0.65 0 | seg 10.5,-0.15 10.5,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 0.5 | dot 1.5,0 | name 1.5,0.7 −5/4 | dot 1.8,0 | name 1.8,1.4 −1.2 | dot 3,0 | name 3,0.7 −1 | dot 12,0 | name 12,0.7 1/2]] || Mark each number. Then read from left to right.
 >> $-1.25 < -1.2 < -1 < 0.5$ || Compare on a number line. || M1
 >> $-\dfrac54, -1.2, -1, \dfrac12$ || Answer with the original forms. || A1
 ~rule Order on a number line | decimals side by side
@@ -183,6 +188,7 @@ What is $|-13|$?
 - $0$ :: That is zero's distance. ::: Misread the bars.
 - $\dfrac1{13}$ :: The bars do not flip a number. ::: Used a reciprocal.
 ~plan Find how far $-13$ is from zero.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −14 | seg 0.75,-0.15 0.75,0.15 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 −12 | seg 2.25,-0.15 2.25,0.15 | seg 3,-0.15 3,0.15 | name 3,-0.65 −10 | seg 3.75,-0.15 3.75,0.15 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 −8 | seg 5.25,-0.15 5.25,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 −6 | seg 6.75,-0.15 6.75,0.15 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 −4 | seg 8.25,-0.15 8.25,0.15 | seg 9,-0.15 9,0.15 | name 9,-0.65 −2 | seg 9.75,-0.15 9.75,0.15 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 0 | seg 11.25,-0.15 11.25,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 2 | arr 0.75,0.75 10.5,0.75 | name 5.625,1.25 13 | dot 0.75,0]] || Absolute value is the distance from zero.
 >> $|-13| = 13$ || Count the steps from zero.
 ~rule Absolute value | $|-13|$
 ~check Thirteen itself has the same distance.
@@ -230,6 +236,7 @@ Find each value.
 Three account balances are $-25$, $-40$ and $15$ dollars.
 (a) [2] Which account owes the most money?
 ~plan A debt is a negative balance; compare the sizes.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | seg 0.923,-0.15 0.923,0.15 | seg 1.846,-0.15 1.846,0.15 | seg 2.769,-0.15 2.769,0.15 | seg 3.692,-0.15 3.692,0.15 | seg 4.615,-0.15 4.615,0.15 | seg 5.538,-0.15 5.538,0.15 | seg 6.462,-0.15 6.462,0.15 | seg 7.385,-0.15 7.385,0.15 | seg 8.308,-0.15 8.308,0.15 | name 8.308,-0.65 0 | seg 9.231,-0.15 9.231,0.15 | seg 10.154,-0.15 10.154,0.15 | seg 11.077,-0.15 11.077,0.15 | seg 12,-0.15 12,0.15 | dot 0.923,0 | name 0.923,0.7 −40 | dot 3.692,0 | name 3.692,0.7 −25 | dot 11.077,0 | name 11.077,0.7 15]] || The debt farthest from zero is the largest.
 >> $|-25| = 25$ and $|-40| = 40$ || Sizes of the debts. || M1
 >> The $-40$ account || The bigger debt. || A1
 ~rule Absolute value | sizes of the debts
@@ -247,6 +254,7 @@ Three account balances are $-25$, $-40$ and $15$ dollars.
 A submarine is at $-75$ m and a bird is $60$ m above sea level.
 (a) [2] Which is farther from sea level?
 ~plan Compare absolute values.
+>> [[geo auto 170 220 | seg -4,0 4,0 | tag 4,0 e 0 | dot 1,6 | tag 1,6 e bird 60 m | dot -1,-7.5 | tag -1,-7.5 e submarine −75 m | arr 1,0 1,5.7 | arr -1,0 -1,-7.2 | name -3,0.8 sea level]] || Compare the two distances from sea level.
 >> $|-75| = 75$ and $|60| = 60$ || Distances from zero. || M1
 >> The submarine || $75$ is more than $60$. || A1
 ~rule Absolute value | heights as distances
@@ -296,6 +304,7 @@ Which point is on the $y$-axis?
 - $(6, 6)$ :: Neither value is zero. ::: Picked a diagonal point.
 - $(1, -6)$ :: Its $x$-value is not zero. ::: Looked at $y$ only.
 ~plan Points on the $y$-axis have no sideways move.
+>> [[plot -7 7 -7 7 | grid | pt 0,-6 e (0, −6)]] || A point on the $y$-axis has not moved left or right.
 >> $x = 0$ gives $(0, -6)$ || Look for a zero first coordinate.
 ~rule Quadrants | on an axis
 ~check Six down, none across.
@@ -369,6 +378,7 @@ Reflect $(2, -7)$ in the $x$-axis. What is the image?
 - $(-2, 7)$ :: Change one coordinate only. ::: Changed both.
 - $(-7, 2)$ :: The values do not swap. ::: Swapped.
 ~plan Keep $x$ and flip the sign of $y$.
+>> [[plot -8 8 -8 8 | grid | pt 2,-7 e (2, −7) | pt 2,7 e image | guide 2,-7 2,7]] || The $x$-axis is the mirror. The image is the same distance above it.
 >> $(2, -7) \to (2, 7)$ || Across the horizontal axis.
 ~rule Reflecting a point | $x$-axis
 ~check The two points are the same distance above and below.
@@ -380,6 +390,7 @@ Reflect $(-4, 1)$ in the $y$-axis. What is the image?
 - $(4, -1)$ :: Change one coordinate only. ::: Changed both.
 - $(1, -4)$ :: The values do not swap. ::: Swapped.
 ~plan Keep $y$ and flip the sign of $x$.
+>> [[plot -8 8 -8 8 | grid | pt -4,1 n (−4, 1) | pt 4,1 n image | guide -4,1 4,1]] || The $y$-axis is the mirror. The image is the same distance to the right.
 >> $(-4, 1) \to (4, 1)$ || Across the upright axis.
 ~rule Reflecting a point | $y$-axis
 ~check Both points are four from the axis.
@@ -400,6 +411,7 @@ How far apart are $(-2, 5)$ and $(-2, -3)$?
 Answer each.
 (a) [1] Reflect $(6, 2)$ in the $y$-axis.
 ~plan A mirror on the $y$-axis turns $x$ into $-x$.
+>> [[plot -8 8 -8 8 | grid | pt 6,2 n (6, 2) | pt -6,2 n image | guide 6,2 -6,2]] || The $y$-axis is the mirror.
 >> $(-6, 2)$ || Keep $y$. || A1
 ~rule Reflecting a point | $y$-axis
 ~check It is six units on the other side.
@@ -407,6 +419,7 @@ Answer each.
 ?? -6==-6
 (b) [2] Find the distance between $(-5, 4)$ and $(3, 4)$.
 ~plan The points are level, so count across.
+>> [[plot -7 5 -1 6 | grid | seg -5,4 3,4 cc | tag -2.5,4 n 5 | tag 1.5,4 n 3 | pt -5,4 w | pt 3,4 e]] || The segment crosses the $y$-axis, so add the distances on each side.
 >> $5 + 3$ || From $-5$ to $0$, then to $3$. || M1
 >> $8$ units || Add the two parts. || A1
 ~rule Distance on a number line | $|3 - (-5)|$

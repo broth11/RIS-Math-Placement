@@ -5,6 +5,7 @@ A parallelogram has area $84$ m² and height $7$ m. What is its base?
 - $77$ m :: Subtracting is not the inverse of multiplying. ::: Subtracted.
 - $588$ m :: Divide, do not multiply. ::: Multiplied.
 ~plan Divide the area by the height.
+>> [[geo auto 220 150 | poly 0,0 12,0 15,7 3,7 | dash 3,0 3,7 | rt 3,0 12,0 3,7 | side 12,0 0,0 b | side 3,7 3,0 7 m | name 9,3.5 84 m²]] || Label the height and the area. The base $b$ is not known.
 >> $84 \div 7 = 12$ || Undo the product.
 ~rule Area of a parallelogram | $84 = 7b$
 ~check Seven twelves make eighty four.
@@ -16,6 +17,7 @@ Which triangle has an area of $24$ square units?
 - Base $12$, height $2$ :: That area is $12$. ::: Used a product.
 - Base $24$, height $4$ :: That area is $48$. ::: Halved the wrong way.
 ~plan Work out each area.
+>> [[geo auto 200 150 | poly 0,0 8,0 2.8,6 | side 8,0 0,0 8 | dash 2.8,0 2.8,6 | rt 2.8,0 8,0 2.8,6 | side 2.8,6 2.8,0 6]] || Half of an $8$ by $6$ rectangle.
 >> $\dfrac12 \times 8 \times 6 = 24$ || Test the pair.
 ~rule Area of a triangle | $b = 8$, $h = 6$
 ~check A rectangle $8$ by $6$ holds $48$, double the triangle.
@@ -27,6 +29,7 @@ A trapezoid has area $60$ cm² and parallel sides $5$ cm and $15$ cm. What is it
 - $40$ cm :: Divide by the sum. ::: Subtracted.
 - $12$ cm :: Add both sides. ::: Used one side.
 ~plan Double, then divide by the sum.
+>> [[geo auto 220 150 | poly 0,0 15,0 9,6 4,6 | side 15,0 0,0 15 cm | side 4,6 9,6 5 cm | dash 4,0 4,6 | rt 4,0 15,0 4,6 | side 4,6 4,0 h | name 7.7,3 60 cm²]] || Label the bases and the area. The height $h$ is not known.
 >> $120 \div 20 = 6$ || Undo the two steps.
 ~rule Area of a trapezoid | $60 = \dfrac12 h \times 20$
 ~check Average side $10$ times $6$ is sixty.
@@ -38,6 +41,7 @@ How far is it from $(6, 1)$ to $(6, 9)$?
 - $0$ :: The $y$ values differ. ::: Looked at $x$.
 - $5$ :: Use the changing numbers. ::: Subtracted across coordinates.
 ~plan Subtract the $y$ values.
+>> [[plot 0 8 0 10 | grid | seg 6,1 6,9 cc | pt 6,1 w (6, 1) | pt 6,9 w (6, 9)]] || Both points are above $6$ on the $x$-axis, so count up the grid.
 >> $9 - 1 = 8$ || Same $x$, different $y$.
 ~rule Side length on a grid | upright side
 ~check Eight steps take you from one to nine.
@@ -52,6 +56,7 @@ An $11$ by $7$ rectangle has a $3$ by $3$ square cut from one corner. What area 
 - $86$ in² :: Take the square away. ::: Added.
 - $65$ in² :: The square has area $9$. ::: Took the perimeter.
 ~plan Subtract the square from the rectangle.
+>> [[geo auto 210 150 | poly 0,0 11,0 11,4 8,4 8,7 0,7 | dash 8,7 11,7 11,4 | side 11,0 0,0 11 in | side 0,0 0,7 7 in | name 9.5,5.5 3 × 3]] || Complete the rectangle with dashed lines. Then take away the missing corner.
 >> $77 - 9 = 68$ || Whole less cut.
 ~rule Composite area | $11 \times 7 - 3 \times 3$
 ~check Adding back $9$ returns $77$.
@@ -101,6 +106,7 @@ A triangular plot has base $25$ m and height $18$ m.
 A window is a trapezoid with parallel sides $40$ cm and $70$ cm, $50$ cm apart.
 (a) [2] What is its area?
 ~plan Sum the sides, halve, multiply.
+>> [[geo auto 190 160 | poly 0,0 70,0 52,50 12,50 | side 70,0 0,0 70 cm | side 12,50 52,50 40 cm | dash 12,0 12,50 | rt 12,0 70,0 12,50 | side 12,50 12,0 50 cm]] || The parallel sides are the bases.
 >> $\dfrac12 \times 50 \times 110$ || Add the parallel sides. || M1
 >> $2750$ cm² || Multiply. || A1
 ~rule Area of a trapezoid | $h = 50$
@@ -109,6 +115,7 @@ A window is a trapezoid with parallel sides $40$ cm and $70$ cm, $50$ cm apart.
 ?? (40+70)*50/2==2750
 (b) [2] How much less is that than a $70$ cm by $50$ cm rectangle?
 ~plan Subtract the two areas.
+>> [[geo auto 190 160 | part 0,0 70,0 70,50 0,50 | poly 0,0 70,0 52,50 12,50 | side 70,0 0,0 70 cm | side 70,50 70,0 50 cm]] || The rectangle fits around the window. The difference is the two corner triangles.
 >> $3500 - 2750$ || Rectangle less trapezoid. || M1
 >> $750$ cm² || Work it out. || A1
 ~rule Composite area | $70 \times 50 - 2750$
@@ -142,6 +149,7 @@ The letter T is made of two rectangles.
 
 (a) [2] Find its area.
 ~plan Add the top bar and the stem.
+>> [[geo auto 190 160 | poly 4,0 8,0 8,7 4,7 | part 0,7 12,7 12,10 0,10 | name 6,3.5 4 × 7 | name 6,8.5 12 × 3]] || Split the T into the bar and the stem.
 >> $12 \times 3 + 4 \times 7$ || Two rectangles. || M1
 >> $64$ cm² || Work it out. || A1
 ~rule Composite area | $36 + 28$
@@ -150,6 +158,7 @@ The letter T is made of two rectangles.
 ?? 12*3+4*7==64==120-56
 (b) [2] Find its perimeter.
 ~plan Add every outside edge.
+>> [[geo auto 190 160 | poly 4,0 8,0 8,7 12,7 12,10 0,10 0,7 4,7 | side 8,0 4,0 4 | side 8,7 8,0 7 | side 12,7 8,7 4 | side 12,10 12,7 3 | side 0,10 12,10 12 | side 0,7 0,10 3 | side 4,7 0,7 4 | side 4,0 4,7 7]] || Label every edge. The bar sticks out $(12 - 4) \div 2 = 4$ cm on each side.
 >> $4 + 7 + 4 + 3 + 12 + 3 + 4 + 7$ || Walk round the edge. || M1
 >> $44$ cm || Add them. || A1
 ~rule Perimeter of a composite shape | outside edges only

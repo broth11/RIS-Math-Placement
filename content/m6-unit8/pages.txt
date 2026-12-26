@@ -20,6 +20,7 @@ How many edges does a rectangular prism have?
 - $8$ :: That is the number of corners. ::: Counted vertices.
 - $4$ :: Only the upright edges were counted. ::: Stopped early.
 ~plan Count in groups so none is missed.
+>> [[solid box 6 4 3]] || Four edges on the top, four on the bottom and four upright ones.
 >> $4 + 4 + 4 = 12$ || Top, bottom and upright edges.
 ~rule Counting a prism | $n = 4$
 ~check Three times the four sides of the base is $12$.
@@ -31,6 +32,7 @@ Which solid has exactly $5$ vertices?
 - A cube :: It has $8$ vertices. ::: Picked a familiar solid.
 - A triangular pyramid :: It has $4$ vertices. ::: Forgot which base it has.
 ~plan Add the corners of the base to any apex or second base.
+>> [[solid pyr 6 6]] || A square pyramid has four corners on the base and one at the top.
 >> $4 + 1 = 5$ || A square base and one point on top.
 ~rule Counting a pyramid | $n = 4$
 ~check The other choices have $6$, $8$ and $4$ corners.
@@ -84,6 +86,7 @@ A prism has $18$ edges.
 ?? 3*6==18
 (b) [2] How many faces and vertices does it have?
 ~plan Use the number of sides just found.
+>> [[geo auto 170 190 | dash 4,0 2,1.212 | seg 4,5 2,6.212 | seg 4,0 4,5 | dash 2,1.212 -2,1.212 | seg 2,6.212 -2,6.212 | dash 2,1.212 2,6.212 | dash -2,1.212 -4,0 | seg -2,6.212 -4,5 | dash -2,1.212 -2,6.212 | seg -4,0 -2,-1.212 | seg -4,5 -2,3.788 | seg -4,0 -4,5 | seg -2,-1.212 2,-1.212 | seg -2,3.788 2,3.788 | seg -2,-1.212 -2,3.788 | seg 2,-1.212 4,0 | seg 2,3.788 4,5 | seg 2,-1.212 2,3.788]] || A prism with a six-sided base. Count two ends and one rectangle for each side of the base.
 >> $6 + 2 = 8$ faces || Six rectangles and two hexagons. || A1
 >> $2 \times 6 = 12$ vertices || Six corners on each base. || A1
 ~rule Counting a prism | $n = 6$
@@ -99,6 +102,7 @@ A cube has edges of $4$ cm. What is its surface area?
 - $16$ cm² :: That is one face only. ::: Stopped at one face.
 - $24$ cm² :: A square's area is side times side. ::: Multiplied $6$ by $4$.
 ~plan All six faces of a cube match.
+>> [[geo auto 230 260 | part 0,0 4,0 4,4 0,4 | poly 0,4 4,4 4,8 0,8 | poly 0,-4 4,-4 4,0 0,0 | poly -4,0 0,0 0,4 -4,4 | poly 4,0 8,0 8,4 4,4 | poly 0,8 4,8 4,12 0,12 | side 4,-4 0,-4 4 cm | side 4,0 4,-4 4 cm | side -4,0 -4,4 4 cm]] || Unfold the cube. The net is six equal squares.
 >> $6 \times 4 \times 4 = 96$ cm² || Six equal square faces.
 ~rule Surface area of a prism | six squares
 ~check Three pairs of $16$ cm² faces give $96$.
@@ -112,6 +116,7 @@ What is the surface area of this box?
 - $30$ cm² :: That is the space inside. ::: Found the volume.
 - $40$ cm² :: The top and bottom are still missing. ::: Left out a pair.
 ~plan Find the three different faces, then double.
+>> [[geo auto 280 230 | part 0,0 5,0 5,3 0,3 | name 2.5,1.5 15 | poly 0,3 5,3 5,5 0,5 | name 2.5,4 10 | poly 0,-2 5,-2 5,0 0,0 | name 2.5,-1 10 | poly -2,0 0,0 0,3 -2,3 | name -1,1.5 6 | poly 5,0 7,0 7,3 5,3 | name 6,1.5 6 | poly 0,5 5,5 5,8 0,8 | name 2.5,6.5 15 | side 5,-2 0,-2 5 cm | side 5,0 5,-2 2 cm | side -2,0 -2,3 3 cm]] || Unfold the box. Opposite faces are equal, so each area appears twice.
 >> $2(15 + 10 + 6) = 62$ cm² || Top, front and side, each twice.
 ~rule Surface area of a prism | three pairs
 ~check The four walls give $32$ and the two lids $30$, making $62$.
@@ -123,6 +128,7 @@ A box measures $10$ cm by $4$ cm by $3$ cm. What is the area of its largest face
 - $30$ cm² :: A longer pair of edges exists. ::: Skipped a pair.
 - $120$ cm² :: That is the space inside. ::: Found the volume.
 ~plan Pair up the two longest edges.
+>> [[solid box 10 4 3 | w 10 cm | d 4 cm | h 3 cm]] || The top and bottom use the two longest edges.
 >> $10 \times 4 = 40$ cm² || These edges are longer than $3$ cm.
 ~rule Area of a rectangle | $10$ by $4$
 ~check The other faces are $30$ and $12$, both smaller.
@@ -192,6 +198,7 @@ A square pyramid has base edge $6$ cm and slant height $5$ cm. What is its surfa
 - $156$ cm² :: A triangle is half of base times height. ::: Forgot the half.
 - $51$ cm² :: There are four triangles. ::: Counted one triangle.
 ~plan Add the square to four triangles.
+>> [[geo auto 220 220 | part 0,0 6,0 6,6 0,6 | poly 0,0 6,0 3,-5 | poly 6,0 6,6 11,3 | poly 6,6 0,6 3,11 | poly 0,6 0,0 -5,3 | dash 6,3 11,3 | rt 6,3 6,6 11,3 | side 11,3 6,3 5 cm | side 6,6 0,6 6 cm]] || Unfold the pyramid into one square and four equal triangles.
 >> $36 + 4 \times \dfrac12 \times 6 \times 5 = 96$ cm² || Base plus four faces.
 ~rule Surface area of a pyramid | $b = 6$, $s = 5$
 ~check The net is a $36$ square with four $15$ triangles.
@@ -203,6 +210,7 @@ One triangular face of a pyramid has base $8$ cm and slant height $10$ cm. What 
 - $18$ cm² :: Area uses a product. ::: Added.
 - $32$ cm² :: That is the distance round the base square. ::: Used four edges.
 ~plan A face is a triangle with the slant height as its height.
+>> [[geo auto 220 230 | poly 0,0 8,0 4,10 | side 8,0 0,0 8 cm | dash 4,0 4,10 | rt 4,0 8,0 4,10 | side 4,10 4,0 10 cm]] || The slant height is the height of the triangular face.
 >> $\dfrac12 \times 8 \times 10 = 40$ cm² || Halve base times height.
 ~rule Area of a triangle | $b = 8$, $h = 10$
 ~check Two faces like this make an $80$ cm² rectangle.
@@ -214,6 +222,7 @@ Which faces make up a square pyramid?
 - One square and three triangles :: A square has four sides. ::: Missed a side.
 - Five triangles :: The base is a square. ::: Treated the base as a triangle.
 ~plan Start at the base and look at each of its edges.
+>> [[geo auto 220 220 | part 0,0 4,0 4,4 0,4 | poly 0,0 4,0 2,-5 | poly 4,0 4,4 9,2 | poly 4,4 0,4 2,9 | poly 0,4 0,0 -5,2 | dash 4,2 9,2 | rt 4,2 4,4 9,2]] || The net of a square pyramid.
 >> One square and four triangles || Each edge of the square carries one triangle.
 ~rule Counting a pyramid | $n = 4$
 ~check That makes five faces, matching four sides plus the base.
@@ -244,6 +253,7 @@ A square pyramid has base edge $5$ cm and slant height $9$ cm.
 [[solid pyr 5 8.646 | w 5 cm | s 9 cm]]
 (a) [2] Find the lateral area, the area of the four triangles only.
 ~plan Leave the base out.
+>> [[geo auto 220 220 | plain 0,0 5,0 5,5 0,5 | poly 0,0 5,0 2.5,-9 | poly 5,0 5,5 14,2.5 | poly 5,5 0,5 2.5,14 | poly 0,5 0,0 -9,2.5 | dash 5,2.5 14,2.5 | rt 5,2.5 5,5 14,2.5 | tag 14,2.5 e 9 cm | side 5,5 0,5 5 cm]] || The lateral area is the four shaded triangles only.
 >> $4 \times \dfrac12 \times 5 \times 9$ || Four matching faces. || M1
 >> $90$ cm² || Work out the product. || A1
 ~rule Surface area of a pyramid | triangles only
@@ -299,6 +309,7 @@ A box measures $2\dfrac12$ cm by $4$ cm by $3$ cm. What is its volume?
 - $9\dfrac12$ cm³ :: Multiply the edges. ::: Added.
 - $36$ cm³ :: The first edge is less than $3$ cm. ::: Rounded up.
 ~plan Change the mixed number to a fraction, then multiply.
+>> [[solid box 4 3 2.5 | w 4 cm | d 3 cm | h 2.5 cm]]
 >> $\dfrac52 \times 4 \times 3 = 30$ cm³ || Five halves of the $12$ cm² end.
 ~rule Prism volume | edge $\dfrac52$
 ~check It lies between $24$ and $36$, the volumes for $2$ cm and $3$ cm.
@@ -310,6 +321,7 @@ How many cubes with edge $\dfrac12$ cm fill a box $2$ cm by $1$ cm by $1$ cm?
 - $8$ :: Check the long edge again. ::: Treated it as a $1$ cm cube.
 - $2$ :: That is the volume in cm³. ::: Gave the volume.
 ~plan Count how many small cubes fit along each edge.
+>> [[geo auto 230 130 | poly 0,0 2,0 2,2 0,2 | poly 0,2 2,2 2,4 0,4 | poly 2,0 4,0 4,2 2,2 | poly 2,2 4,2 4,4 2,4 | poly 4,0 6,0 6,2 4,2 | poly 4,2 6,2 6,4 4,4 | poly 6,0 8,0 8,2 6,2 | poly 6,2 8,2 8,4 6,4 | side 8,0 0,0 2 cm: 4 cubes | side 8,4 8,0 1 cm: 2 cubes]] || The front of the box. It is also $2$ cubes deep.
 >> $4 \times 2 \times 2 = 16$ || Two small cubes to each centimetre.
 ~rule Dividing fractions | $2 \div \dfrac12$
 ~check Each small cube is $\dfrac18$ cm³ and sixteen make $2$ cm³.
@@ -330,6 +342,7 @@ A container is $7$ cm long, $2.5$ cm wide and $4$ cm high.
 An aquarium is $60$ cm long, $30$ cm wide and $40$ cm high.
 (a) [2] Find its volume in cm³.
 ~plan Multiply the three edges.
+>> [[solid box 60 30 40 | w 60 cm | d 30 cm | h 40 cm]]
 >> $60 \times 30 \times 40$ || Edges in the same units. || M1
 >> $72\,000$ cm³ || Six by three by four, with three zeros. || A1
 ~rule Prism volume | $B = 1800$, $h = 40$
@@ -347,6 +360,7 @@ An aquarium is $60$ cm long, $30$ cm wide and $40$ cm high.
 A case is $1\dfrac12$ m long, $\dfrac34$ m wide and $2$ m high.
 (a) [2] Find its volume.
 ~plan Multiply, writing the mixed number as a fraction.
+>> [[solid box 1.5 0.75 2 | w 1 1/2 m | d 3/4 m | h 2 m]]
 >> $\dfrac32 \times \dfrac34 \times 2$ || Length, width, height. || M1
 >> $\dfrac94$ m³ || Multiply the tops and bottoms. || A1
 ~rule Multiplying fractions | $\dfrac32$, $\dfrac34$

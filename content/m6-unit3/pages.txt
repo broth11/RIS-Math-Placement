@@ -173,6 +173,7 @@ Lena has $s$ stickers. Omar has $8$ fewer than three times as many as Lena.
 ?? 3*10-8==22
 (b) [3] Write and use an expression for the total when Lena has $15$.
 ~plan Add the two amounts, combine like terms, then substitute.
+>> [[geo auto 280 110 | part 0,0 2.4,0 2.4,1.2 0,1.2 | name 1.2,0.6 s | name -0.99,0.6 Lena | poly 0,-1.75 2.4,-1.75 2.4,-0.55 0,-0.55 | name 1.2,-1.15 s | poly 2.4,-1.75 4.8,-1.75 4.8,-0.55 2.4,-0.55 | name 3.6,-1.15 s | poly 4.8,-1.75 6.3,-1.75 6.3,-0.55 4.8,-0.55 | name 5.55,-1.15 s − 8 | name -0.99,-1.15 Omar | plain 6.3,-1.75 7.2,-1.75 7.2,-0.55 6.3,-0.55 | name 6.75,-1.15 8]] || Omar has three lots of $s$ with $8$ taken off. The total is all the shaded parts.
 >> $s + 3s - 8$ || Add Lena and Omar. || M1
 >> $4s - 8$ || Combine the $s$ terms. || A1
 >> $52$ stickers || Put fifteen in place of $s$. || A1
@@ -357,6 +358,7 @@ A rectangle is $5$ cm wide and $(2x + 3)$ cm long.
 ?? 4*1+16==20
 (b) [2] Write its area without brackets.
 ~plan Multiply width by length.
+>> [[area 2x 3 | 5 | 10x 15]] || Split the length into $2x$ and $3$. The two areas add to the total.
 >> $5(2x + 3)$ || Area of a rectangle. || M1
 >> $10x + 15$ cm² || Multiply into the brackets. || A1
 ~rule Distributive property | $5(2x + 3)$
@@ -423,6 +425,7 @@ A rectangle has area $21x + 35$ and width $7$.
 
 (a) [2] Write an expression for its length.
 ~plan Factor out the width.
+>> [[area ? ? | 7 | 21x 35]] || Split the rectangle so that each part has width $7$. Each length is its area divided by $7$.
 >> $21x + 35 = 7(3x + 5)$ || Seven divides both terms. || M1
 >> $3x + 5$ || The other factor is the length. || A1
 ~rule Common factors | $21$ and $35$

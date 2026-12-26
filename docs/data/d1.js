@@ -683,6 +683,10 @@ window.UNITS.d1={
          "p": "Lengthen the side first."
         },
         {
+         "f": "[[geo auto 170 170 | plain 0,0 15,0 15,15 0,15 | poly 0,0 12,0 12,12 0,12 | side 15,12 15,0 12 m | side 15,15 15,12 3 m | side 12,0 0,0 12 m | side 15,0 12,0 3 m]]",
+         "c": "The old patio is shaded. The new square is $3$ m longer both ways."
+        },
+        {
          "w": "$12 + 3 = 15$",
          "r": "The new side.",
          "m": "M1"
@@ -1764,6 +1768,10 @@ window.UNITS.d1={
        "sol": [
         {
          "p": "The answer is a common multiple of both."
+        },
+        {
+         "f": "[[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 2,1.02 2,1.38 | name 2,1.9 12 | seg 4,1.02 4,1.38 | name 4,1.9 24 | seg 6,-0.18 6,0.18 | seg 6,1.02 6,1.38 | name 6,1.9 36 | seg 3,-0.18 3,0.18 | name 3,-0.7 18 | seg 6,-0.18 6,0.18 | seg 6,1.02 6,1.38 | name 6,-0.7 36 | name -2.37,1.2 first bell | name -2.37,0 second bell]]",
+         "c": "Mark every ring in minutes after noon. The next time that is on both lines is the answer."
         },
         {
          "w": "$18, 36$",

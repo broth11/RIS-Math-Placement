@@ -133,6 +133,7 @@ How many students took from $10$ up to $20$ minutes?
 - $10$ :: That is the width of an interval. ::: Read the axis instead.
 - $5$ :: That is the next interval. ::: Read one bar late.
 ~plan Find the interval, then read its height.
+>> [[bars hist 3 7 5 2 | 0 10 20 30 40 | xl Minutes | yl Students | hl 2 | vals]] || Read the height of the bar from $10$ to $20$.
 >> $7$ students || The top of the second bar.
 ~rule Histogram | second bar
 ~check The bar is the tallest on the graph.
@@ -176,6 +177,7 @@ The histogram shows the number of books read by a group.
 ?? max([4,6,9,5])==9
 (b) [1] How many people read fewer than $10$ books?
 ~plan Add the bars below $10$.
+>> [[bars hist 4 6 9 5 | 0 5 10 15 20 | xl Books | yl People | hl 1,2 | vals]] || Fewer than $10$ means the first two bars.
 >> $4 + 6 = 10$ || The first two bars. || A1
 ~rule Histogram | add below $10$
 ~check Out of $24$ people, $14$ are in the other bars.
@@ -204,6 +206,7 @@ The histogram shows the heights of some seedlings in mm.
 [[bars hist 6 9 4 1 | 40 50 60 70 80 | xl Height (mm) | yl Seedlings]]
 (a) [2] What percent of the seedlings are shorter than $60$ mm?
 ~plan Find the total, then the share below $60$.
+>> [[bars hist 6 9 4 1 | 40 50 60 70 80 | xl Height (mm) | yl Seedlings | hl 1,2 | vals]] || The two bars below $60$ mm are the ones to add.
 >> $6 + 9 = 15$ out of $20$ || First two bars over all bars. || M1
 >> $\dfrac{15}{20} = 75\%$ || Change to hundredths. || A1
 ~rule Histogram | share below $60$
@@ -252,6 +255,7 @@ Which measure of centre is usually best for a skewed data set?
 - Range :: The range measures spread. ::: Chose a spread.
 - Mode only :: The mode can sit at the edge. ::: Chose the mode.
 ~plan Think about which centre the tail does not drag.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.2,-0.15 1.2,0.15 | name 1.2,-0.65 2 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 4 | seg 3.6,-0.15 3.6,0.15 | name 3.6,-0.65 6 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 8 | seg 6,-0.15 6,0.15 | name 6,-0.65 10 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 12 | seg 8.4,-0.15 8.4,0.15 | name 8.4,-0.65 14 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 16 | seg 10.8,-0.15 10.8,0.15 | name 10.8,-0.65 18 | seg 12,-0.15 12,0.15 | name 12,-0.65 20 | dot 0.6,0 | dot 1.2,0 | dot 1.8,0 | dot 3,0 | dot 11.4,0 | dot 1.8,0 | name 1.8,0.7 median | dot 3.6,0 | name 3.6,1.4 mean]] || A long tail pulls the mean. The median stays with most of the data.
 >> The median depends on order, not size || Extreme values hardly move it.
 ~rule Median | skewed data
 ~check The mean moves toward the tail and the median stays nearer the bulk.
@@ -336,6 +340,7 @@ What is the interquartile range?
 - $14$ :: That is the median. ::: Read the middle line.
 - $29$ :: Subtract the quartiles. ::: Added them.
 ~plan The box runs from the lower to the upper quartile.
+>> [[geo auto 340 120 | seg 0,0 12,0 | part 3.6,1.4 8,1.4 8,2.6 3.6,2.6 | seg 1.6,2 3.6,2 | seg 8,2 10.8,2 | bold 5.6,1.4 5.6,2.6 | seg 1.6,1.7 1.6,2.3 | seg 10.8,1.7 10.8,2.3 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 2,-0.15 2,0.15 | name 2,-0.65 5 | seg 4,-0.15 4,0.15 | name 4,-0.65 10 | seg 6,-0.15 6,0.15 | name 6,-0.65 15 | seg 8,-0.15 8,0.15 | name 8,-0.65 20 | seg 10,-0.15 10,0.15 | name 10,-0.65 25 | seg 12,-0.15 12,0.15 | name 12,-0.65 30 | name 3.6,3.1 Q1 | name 8,3.1 Q3 | arr 5.8,0.95 3.6,0.95 | arr 5.8,0.95 8,0.95 | name 5.8,0.45 IQR]] || The interquartile range is the length of the box.
 >> $20 - 9 = 11$ || The width of the box.
 ~rule Interquartile range | box width
 ~check The box stretches $11$ units on the scale.
@@ -349,6 +354,7 @@ About what fraction of the data is greater than $20$?
 - $\dfrac34$ :: That is the share below $20$. ::: Flipped the share.
 - $\dfrac13$ :: A box plot cuts into quarters. ::: Split into thirds.
 ~plan Each part of a box plot holds about a quarter of the data.
+>> [[geo auto 340 120 | seg 0,0 12,0 | poly 3.6,1.4 8,1.4 8,2.6 3.6,2.6 | seg 1.6,2 3.6,2 | seg 8,2 10.8,2 | bold 5.6,1.4 5.6,2.6 | seg 1.6,1.7 1.6,2.3 | seg 10.8,1.7 10.8,2.3 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 2,-0.15 2,0.15 | name 2,-0.65 5 | seg 4,-0.15 4,0.15 | name 4,-0.65 10 | seg 6,-0.15 6,0.15 | name 6,-0.65 15 | seg 8,-0.15 8,0.15 | name 8,-0.65 20 | seg 10,-0.15 10,0.15 | name 10,-0.65 25 | seg 12,-0.15 12,0.15 | name 12,-0.65 30 | name 2.6,3.1 1/4 | name 4.6,3.1 1/4 | name 6.8,3.1 1/4 | name 9.4,3.1 1/4]] || The five values cut the data into four quarters.
 >> The right whisker holds about $\dfrac14$ || Values above the upper quartile.
 ~rule Five-number summary | quarters
 ~check The other three parts hold the remaining three quarters.
@@ -359,6 +365,7 @@ The box plot shows test times.
 [[boxplot 0 40 5 | 8 15 22 28 35 | xl Seconds]]
 (a) [1] Find the range.
 ~plan Largest minus smallest.
+>> [[geo auto 340 120 | seg 0,0 12,0 | poly 4.5,1.4 8.4,1.4 8.4,2.6 4.5,2.6 | seg 2.4,2 4.5,2 | seg 8.4,2 10.5,2 | bold 6.6,1.4 6.6,2.6 | seg 2.4,1.7 2.4,2.3 | seg 10.5,1.7 10.5,2.3 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 5 | seg 3,-0.15 3,0.15 | name 3,-0.65 10 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 15 | seg 6,-0.15 6,0.15 | name 6,-0.65 20 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 25 | seg 9,-0.15 9,0.15 | name 9,-0.65 30 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 35 | seg 12,-0.15 12,0.15 | name 12,-0.65 40 | arr 6.45,0.95 2.4,0.95 | arr 6.45,0.95 10.5,0.95 | name 6.45,0.45 range]] || The range is the whole length, from end to end.
 >> $35 - 8 = 27$ || The ends of the whiskers. || A1
 ~rule Range | whisker ends
 ~check Eight plus $27$ is $35$.
@@ -366,6 +373,7 @@ The box plot shows test times.
 ?? 35-8==27
 (b) [2] State the lower and upper quartiles and the interquartile range.
 ~plan Read the ends of the box.
+>> [[geo auto 340 120 | seg 0,0 12,0 | part 4.5,1.4 8.4,1.4 8.4,2.6 4.5,2.6 | seg 2.4,2 4.5,2 | seg 8.4,2 10.5,2 | bold 6.6,1.4 6.6,2.6 | seg 2.4,1.7 2.4,2.3 | seg 10.5,1.7 10.5,2.3 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 5 | seg 3,-0.15 3,0.15 | name 3,-0.65 10 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 15 | seg 6,-0.15 6,0.15 | name 6,-0.65 20 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 25 | seg 9,-0.15 9,0.15 | name 9,-0.65 30 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 35 | seg 12,-0.15 12,0.15 | name 12,-0.65 40 | name 4.5,3.1 Q1 | name 8.4,3.1 Q3 | arr 6.45,0.95 4.5,0.95 | arr 6.45,0.95 8.4,0.95 | name 6.45,0.45 IQR]] || The quartiles are the two ends of the box.
 >> $Q_1 = 15$, $Q_3 = 28$ || Let $Q_1$ and $Q_3$ be the box ends. || A1
 >> $28 - 15 = 13$ || Subtract them. || A1
 ~rule Interquartile range | box ends
@@ -398,6 +406,7 @@ The box plots show scores for two classes.
 (a) [2] Compare the medians and the interquartile ranges.
 ~plan Read each plot, then compare.
 >> Medians $18$ and $19$, so B is higher || The lines in the boxes. || A1
+>> [[geo auto 340 120 | seg 0,0 12,0 | part 4.8,1.4 7.543,1.4 7.543,2.6 4.8,2.6 | seg 3.429,2 4.8,2 | seg 7.543,2 10.286,2 | bold 6.171,1.4 6.171,2.6 | seg 3.429,1.7 3.429,2.3 | seg 10.286,1.7 10.286,2.3 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.714,-0.15 1.714,0.15 | name 1.714,-0.65 5 | seg 3.429,-0.15 3.429,0.15 | name 3.429,-0.65 10 | seg 5.143,-0.15 5.143,0.15 | name 5.143,-0.65 15 | seg 6.857,-0.15 6.857,0.15 | name 6.857,-0.65 20 | seg 8.571,-0.15 8.571,0.15 | name 8.571,-0.65 25 | seg 10.286,-0.15 10.286,0.15 | name 10.286,-0.65 30 | seg 12,-0.15 12,0.15 | name 12,-0.65 35 | arr 6.171,0.95 4.8,0.95 | arr 6.171,0.95 7.543,0.95 | name 6.171,0.45 8 | name -1.2,2 A | name -1.2,5.5 B | part 5.829,4.9 7.2,4.9 7.2,6.1 5.829,6.1 | seg 4.114,5.5 5.829,5.5 | seg 7.2,5.5 8.229,5.5 | bold 6.514,4.9 6.514,6.1 | name 6.514,4.3 4]] || The length of each box is the interquartile range.
 >> IQRs $22 - 14 = 8$ and $21 - 17 = 4$, so A is wider || The widths of the boxes. || A1
 ~rule Interquartile range | two classes
 ~check B's box is half the width of A's.

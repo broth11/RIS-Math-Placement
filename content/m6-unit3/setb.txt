@@ -49,6 +49,7 @@ Which is equal to $6(3g + 2)$?
 - $9g + 8$ :: The six multiplies. ::: Added.
 - $30g$ :: Unlike terms stay apart. ::: Combined them.
 ~plan Multiply each term by six.
+>> [[area 3g 2 | 6 | 18g 12]] || The number outside multiplies both parts.
 >> $18g + 12$ || Spread the six.
 ~rule Distributive property | $6(3g + 2)$
 ~check At $g = 1$ both equal thirty.

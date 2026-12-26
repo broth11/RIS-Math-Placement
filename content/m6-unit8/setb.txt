@@ -16,6 +16,7 @@ A cube has a surface area of $54$ cm². How long is an edge?
 - $6$ cm :: A $6$ cm cube has area $216$. ::: Used the face count.
 - $13.5$ cm :: There are six faces. ::: Divided by $4$.
 ~plan Find one face, then its side.
+>> [[geo auto 230 260 | part 0,0 3,0 3,3 0,3 | name 1.5,1.5 ? | poly 0,3 3,3 3,6 0,6 | name 1.5,4.5 ? | poly 0,-3 3,-3 3,0 0,0 | name 1.5,-1.5 ? | poly -3,0 0,0 0,3 -3,3 | name -1.5,1.5 ? | poly 3,0 6,0 6,3 3,3 | name 4.5,1.5 ? | poly 0,6 3,6 3,9 0,9 | name 1.5,7.5 ? | side 3,-3 0,-3 s | side 3,0 3,-3 s | side -3,0 -3,3 s]] || The six squares of the net share $54$ cm² equally. The edge is $s$.
 >> $54 \div 6 = 9$ and $3 \times 3 = 9$ || The side of a square of area $9$ is $3$.
 ~rule Surface area of a prism | six squares
 ~check Six squares of side $3$ cover $54$.
@@ -27,6 +28,7 @@ A square pyramid has base edge $10$ cm and slant height $6$ cm. What is the area
 - $240$ cm² :: A triangle is half of base times height. ::: Forgot the half.
 - $30$ cm² :: There are four faces. ::: Gave one face.
 ~plan Find one triangle and multiply by four.
+>> [[geo auto 220 220 | plain 0,0 10,0 10,10 0,10 | poly 0,0 10,0 5,-6 | poly 10,0 10,10 16,5 | poly 10,10 0,10 5,16 | poly 0,10 0,0 -6,5 | dash 10,5 16,5 | rt 10,5 10,10 16,5 | side 16,5 10,5 6 cm | side 10,10 0,10 10 cm]] || Only the four shaded triangles count.
 >> $4 \times 30 = 120$ cm² || Each is half of $10$ times $6$.
 ~rule Surface area of a pyramid | triangles only
 ~check The base distance $40$ times half of $6$ is $120$.
@@ -38,6 +40,7 @@ A box has volume $90$ cm³ and a base $6$ cm by $5$ cm. What is its height?
 - $79$ cm :: Volume is a product. ::: Subtracted.
 - $18$ cm :: That divides by the width only. ::: Divided by $5$.
 ~plan Divide the volume by the base area.
+>> [[solid box 6 5 3 | w 6 cm | d 5 cm | h h]]
 >> $90 \div 30 = 3$ cm || The base holds $30$ cubes per layer.
 ~rule Prism volume | $B = 30$
 ~check Three layers of $30$ make $90$.
@@ -82,6 +85,7 @@ The net of a square pyramid has a square of side $7$ cm with a triangle of heigh
 A cereal box is $\dfrac14$ m long, $\dfrac15$ m wide and $\dfrac{3}{10}$ m tall.
 (a) [2] Find its volume in m³.
 ~plan Multiply the three fractions.
+>> [[solid box 0.25 0.2 0.3 | w 1/4 m | d 1/5 m | h 3/10 m]]
 >> $\dfrac14 \times \dfrac15 \times \dfrac{3}{10}$ || Edges multiplied together. || M1
 >> $\dfrac{3}{200}$ m³ || Tops give $3$, bottoms $200$. || A1
 ~rule Multiplying fractions | three edges
@@ -112,6 +116,7 @@ A prism has square ends of side $3$ cm and is $8$ cm long.
 Box P is a $4$ cm cube. Box Q is $8$ cm by $4$ cm by $2$ cm.
 (a) [2] Show that the two boxes have the same volume.
 ~plan Work out both products.
+>> [[solid box 4 4 4 | w 4 cm | d 4 cm | h 4 cm | box 8 4 2 | w 8 cm | d 4 cm | h 2 cm]] || Box P is on the left and Box Q on the right.
 >> $4 \times 4 \times 4 = 64$ || Box P. || M1
 >> $8 \times 4 \times 2 = 64$ so they match || Box Q. || R1
 ~rule Prism volume | two boxes
@@ -121,6 +126,7 @@ Box P is a $4$ cm cube. Box Q is $8$ cm by $4$ cm by $2$ cm.
 (b) [3] Which box uses less card, and by how much?
 ~plan Compare the two surface areas.
 >> P: $6 \times 16 = 96$ || Six equal squares. || M1
+>> [[geo auto 280 230 | part 0,0 8,0 8,4 0,4 | name 4,2 32 | poly 0,4 8,4 8,6 0,6 | name 4,5 16 | poly 0,-2 8,-2 8,0 0,0 | name 4,-1 16 | poly -2,0 0,0 0,4 -2,4 | name -1,2 8 | poly 8,0 10,0 10,4 8,4 | name 9,2 8 | poly 0,6 8,6 8,10 0,10 | name 4,8 32 | side 8,-2 0,-2 8 cm | side 8,0 8,-2 2 cm | side -2,0 -2,4 4 cm]] || The net of Box Q has three pairs of equal faces.
 >> Q: $2(32 + 16 + 8) = 112$ || Three pairs. || M1
 >> P by $16$ cm² || Subtract $96$ from $112$. || A1
 ~rule Surface area of a prism | compare

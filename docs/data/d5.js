@@ -218,6 +218,10 @@ window.UNITS.d5={
          "p": "Add to find the class size."
         },
         {
+         "f": "[[geo auto 260 110 | part 0,0 1.5,0 1.5,1.2 0,1.2 | part 1.5,0 3,0 3,1.2 1.5,1.2 | part 3,0 4.5,0 4.5,1.2 3,1.2 | name -1.15,0.6 girls | poly 0,-1.75 1.5,-1.75 1.5,-0.55 0,-0.55 | poly 1.5,-1.75 3,-1.75 3,-0.55 1.5,-0.55 | poly 3,-1.75 4.5,-1.75 4.5,-0.55 3,-0.55 | poly 4.5,-1.75 6,-1.75 6,-0.55 4.5,-0.55 | name -1.15,-1.15 boys]]",
+         "c": "Each box is $4$ students. Count the boxes for the whole class."
+        },
+        {
          "w": "$3 : 7$",
          "r": "$12 : 28$ divided by four.",
          "m": "A1",
@@ -366,6 +370,10 @@ window.UNITS.d5={
          "p": "Count the parts in the whole."
         },
         {
+         "f": "[[geo auto 320 110 | poly 0,0 1.3,0 1.3,1.2 0,1.2 | poly 1.3,0 2.6,0 2.6,1.2 1.3,1.2 | poly 2.6,0 3.9,0 3.9,1.2 2.6,1.2 | poly 3.9,0 5.2,0 5.2,1.2 3.9,1.2 | poly 5.2,0 6.5,0 6.5,1.2 5.2,1.2 | poly 6.5,0 7.8,0 7.8,1.2 6.5,1.2 | poly 7.8,0 9.1,0 9.1,1.2 7.8,1.2 | name -2.11,0.6 water | part 0,-1.75 1.3,-1.75 1.3,-0.55 0,-0.55 | part 1.3,-1.75 2.6,-1.75 2.6,-0.55 1.3,-0.55 | name -2.11,-1.15 concentrate]]",
+         "c": "All $9$ boxes together hold $45$ cups. Find one box first."
+        },
+        {
          "w": "$7 + 2 = 9$ parts and $45 \\div 9 = 5$",
          "r": "One part in cups.",
          "m": "M1"
@@ -443,6 +451,10 @@ window.UNITS.d5={
        "p": "Divide the distance by the time."
       },
       {
+       "f": "[[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 4.8,-0.18 4.8,0.18 | seg 4.8,1.02 4.8,1.38 | name 4.8,1.9 ? | name 4.8,-0.7 1 | seg 9.6,-0.18 9.6,0.18 | seg 9.6,1.02 9.6,1.38 | name 9.6,-0.7 2 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 150 | name 12,-0.7 2.5 | name -1.35,1.2 km | name -1.35,0 hours]]",
+       "c": "The unit rate is the distance above $1$ hour."
+      },
+      {
        "w": "$150 \\div 2.5 = 60$",
        "r": "Distance for one hour.",
        "rules": [
@@ -493,6 +505,10 @@ window.UNITS.d5={
      "sol": [
       {
        "p": "Share the cost among the apples."
+      },
+      {
+       "f": "[[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 2,-0.18 2,0.18 | seg 2,1.02 2,1.38 | name 2,1.9 ? | name 2,-0.7 1 | seg 4,-0.18 4,0.18 | seg 4,1.02 4,1.38 | name 4,-0.7 2 | seg 6,-0.18 6,0.18 | seg 6,1.02 6,1.38 | name 6,-0.7 3 | seg 8,-0.18 8,0.18 | seg 8,1.02 8,1.38 | name 8,-0.7 4 | seg 10,-0.18 10,0.18 | seg 10,1.02 10,1.38 | name 10,-0.7 5 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 4.50 | name 12,-0.7 6 | name -1.69,1.2 dollars | name -1.69,0 apples]]",
+       "c": "Split the price into $6$ equal parts."
       },
       {
        "w": "$4.50 \\div 6 = 0.75$",
@@ -733,6 +749,10 @@ window.UNITS.d5={
          "p": "Divide volume by time."
         },
         {
+         "f": "[[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 8,-0.18 8,0.18 | seg 8,1.02 8,1.38 | name 8,1.9 ? | name 8,-0.7 1 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 18 | name 12,-0.7 1.5 | name -1.69,1.2 liters | name -1.69,0 minutes]]",
+         "c": "The rate is the amount above $1$ minute."
+        },
+        {
          "w": "$18 \\div 1.5$",
          "r": "Set up the quotient.",
          "m": "M1"
@@ -894,6 +914,10 @@ window.UNITS.d5={
        "p": "Find the factor linking the two numbers."
       },
       {
+       "f": "[[plot -0.5 6 -2 22 | grid | fn 4*x ; 0 5.3 | dots 1,4 2,8 3,12]]",
+       "c": "The pairs lie on a line through the origin. It goes up $4$ for each step across."
+      },
+      {
        "w": "$5 \\times 4 = 20$",
        "r": "Each pair follows the same factor.",
        "rules": [
@@ -1009,6 +1033,10 @@ window.UNITS.d5={
        "sol": [
         {
          "p": "Check whether the second is three times the first."
+        },
+        {
+         "f": "[[plot -0.5 6 -1 16 | grid | fn 3*x ; 0 5.2 | dots 1,3 2,6 3,9 | pt 5,14 e (5, 14)]]",
+         "c": "Pairs in the same ratio lie on one line through the origin."
         },
         {
          "w": "No",
@@ -1508,6 +1536,10 @@ window.UNITS.d5={
          "m": "M1"
         },
         {
+         "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 5.4,0 5.4,1.1 0,1.1 | poly 5.4,0 9,0 9,1.1 5.4,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 2.7,-0.8 walk | name 7.2,-0.8 bus | name 10.5,-0.8 car | seg 5.4,-0.25 5.4,1.35 | name 5.4,1.85 45% | seg 9,-0.25 9,1.35 | name 9,1.85 75% | seg 12,-0.25 12,1.35 | name 12,1.85 100%]]",
+         "c": "The bar is the whole school. Walking and the bus fill $75\\%$ of it."
+        },
+        {
          "w": "$25\\%$",
          "r": "$100 - 45 - 30 = 25$.",
          "m": "A1",
@@ -1607,6 +1639,10 @@ window.UNITS.d5={
        "p": "Change the percent to a decimal and multiply."
       },
       {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 1.2,0 1.2,1.1 0,1.1 | part 1.2,0 2.4,0 2.4,1.1 1.2,1.1 | part 2.4,0 3.6,0 3.6,1.1 2.4,1.1 | plain 3.6,0 4.8,0 4.8,1.1 3.6,1.1 | plain 4.8,0 6,0 6,1.1 4.8,1.1 | plain 6,0 7.2,0 7.2,1.1 6,1.1 | plain 7.2,0 8.4,0 8.4,1.1 7.2,1.1 | plain 8.4,0 9.6,0 9.6,1.1 8.4,1.1 | plain 9.6,0 10.8,0 10.8,1.1 9.6,1.1 | plain 10.8,0 12,0 12,1.1 10.8,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 3.6,-0.25 3.6,1.35 | name 3.6,1.85 30% | name 3.6,-0.8 ? | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 90]]",
+       "c": "The whole bar is $90$. Ten percent is $9$, so expect an answer near $30$."
+      },
+      {
        "w": "$0.3 \\times 90 = 27$",
        "r": "Of means multiply.",
        "rules": [
@@ -1657,6 +1693,10 @@ window.UNITS.d5={
      "sol": [
       {
        "p": "Divide the part by the whole."
+      },
+      {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 3,0 3,1.1 0,1.1 | plain 3,0 6,0 6,1.1 3,1.1 | plain 6,0 9,0 9,1.1 6,1.1 | plain 9,0 12,0 12,1.1 9,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 3,-0.25 3,1.35 | name 3,1.85 ? | name 3,-0.8 12 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 48]]",
+       "c": "Twelve is one of the four equal parts of $48$."
       },
       {
        "w": "$12 \\div 48 = 0.25 = 25\\%$",
@@ -1712,6 +1752,10 @@ window.UNITS.d5={
        "p": "Divide the part by the decimal percent."
       },
       {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 2.4,0 2.4,1.1 0,1.1 | plain 2.4,0 4.8,0 4.8,1.1 2.4,1.1 | plain 4.8,0 7.2,0 7.2,1.1 4.8,1.1 | plain 7.2,0 9.6,0 9.6,1.1 7.2,1.1 | plain 9.6,0 12,0 12,1.1 9.6,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 2.4,-0.25 2.4,1.35 | name 2.4,1.85 20% | name 2.4,-0.8 15 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 ?]]",
+       "c": "One fifth of the bar is $15$. The question asks for the whole bar."
+      },
+      {
        "w": "$15 \\div 0.2 = 75$",
        "r": "Undo the multiplication.",
        "rules": [
@@ -1746,6 +1790,10 @@ window.UNITS.d5={
          "p": "Multiply by the decimal."
         },
         {
+         "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 7.8,0 7.8,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 7.8,-0.25 7.8,1.35 | name 7.8,1.85 65% | name 7.8,-0.8 ? | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 140]]",
+         "c": "The whole bar is $140$. The answer is a little more than half of it."
+        },
+        {
          "w": "$0.65 \\times 140$",
          "r": "Percent as a decimal.",
          "m": "M1"
@@ -1776,6 +1824,10 @@ window.UNITS.d5={
        "sol": [
         {
          "p": "Divide part by whole."
+        },
+        {
+         "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 3,0 3,1.1 0,1.1 | part 3,0 6,0 6,1.1 3,1.1 | part 6,0 9,0 9,1.1 6,1.1 | plain 9,0 12,0 12,1.1 9,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 9,-0.25 9,1.35 | name 9,1.85 ? | name 9,-0.8 18 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 24]]",
+         "c": "The whole bar is $24$ and $18$ of it is shaded."
         },
         {
          "w": "$18 \\div 24 = 0.75$",
@@ -1897,6 +1949,10 @@ window.UNITS.d5={
        "sol": [
         {
          "p": "Divide the scored shots by all shots."
+        },
+        {
+         "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 3,0 3,1.1 0,1.1 | part 3,0 6,0 6,1.1 3,1.1 | part 6,0 9,0 9,1.1 6,1.1 | plain 9,0 12,0 12,1.1 9,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 9,-0.25 9,1.35 | name 9,1.85 ? | name 9,-0.8 21 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 28]]",
+         "c": "The whole bar is all $28$ shots."
         },
         {
          "w": "$21 \\div 28 = 0.75$",
@@ -2058,6 +2114,10 @@ window.UNITS.d5={
      "sol": [
       {
        "p": "Divide by minutes per hour."
+      },
+      {
+       "f": "[[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 8,-0.18 8,0.18 | seg 8,1.02 8,1.38 | name 8,1.9 60 | name 8,-0.7 1 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 90 | name 12,-0.7 ? | name -1.69,1.2 minutes | name -1.69,0 hours]]",
+       "c": ""
       },
       {
        "w": "$90 \\div 60 = 1.5$",
@@ -2454,6 +2514,10 @@ window.UNITS.d5={
      "p": "Divide pay by hours."
     },
     {
+     "f": "[[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 1.714,-0.18 1.714,0.18 | seg 1.714,1.02 1.714,1.38 | name 1.714,1.9 ? | name 1.714,-0.7 1 | seg 3.429,-0.18 3.429,0.18 | seg 3.429,1.02 3.429,1.38 | name 3.429,-0.7 2 | seg 5.143,-0.18 5.143,0.18 | seg 5.143,1.02 5.143,1.38 | name 5.143,-0.7 3 | seg 6.857,-0.18 6.857,0.18 | seg 6.857,1.02 6.857,1.38 | name 6.857,-0.7 4 | seg 8.571,-0.18 8.571,0.18 | seg 8.571,1.02 8.571,1.38 | name 8.571,-0.7 5 | seg 10.286,-0.18 10.286,0.18 | seg 10.286,1.02 10.286,1.38 | name 10.286,-0.7 6 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 84 | name 12,-0.7 7 | name -1.69,1.2 dollars | name -1.69,0 hours]]",
+     "c": "Split the pay into $7$ equal parts."
+    },
+    {
      "w": "$84 \\div 7 = 12$",
      "r": "Pay for one hour.",
      "rules": [
@@ -2620,6 +2684,10 @@ window.UNITS.d5={
    "sol": [
     {
      "p": "Multiply by the decimal."
+    },
+    {
+     "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 1.2,0 1.2,1.1 0,1.1 | part 1.2,0 2.4,0 2.4,1.1 1.2,1.1 | part 2.4,0 3.6,0 3.6,1.1 2.4,1.1 | part 3.6,0 4.8,0 4.8,1.1 3.6,1.1 | plain 4.8,0 6,0 6,1.1 4.8,1.1 | plain 6,0 7.2,0 7.2,1.1 6,1.1 | plain 7.2,0 8.4,0 8.4,1.1 7.2,1.1 | plain 8.4,0 9.6,0 9.6,1.1 8.4,1.1 | plain 9.6,0 10.8,0 10.8,1.1 9.6,1.1 | plain 10.8,0 12,0 12,1.1 10.8,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 4.8,-0.25 4.8,1.35 | name 4.8,1.85 40% | name 4.8,-0.8 ? | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 65]]",
+     "c": ""
     },
     {
      "w": "$0.4 \\times 65 = 26$",
@@ -2948,6 +3016,10 @@ window.UNITS.d5={
        "p": "Divide the score by the total."
       },
       {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10.2,0 10.2,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 10.2,-0.25 10.2,1.35 | name 10.2,1.85 ? | name 10.2,-0.8 34 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 40]]",
+       "c": "The whole bar is $40$ marks and $34$ of it is shaded."
+      },
+      {
        "w": "$34 \\div 40 = 0.85$",
        "r": "Part over whole.",
        "m": "M1"
@@ -3052,6 +3124,10 @@ window.UNITS.d5={
      "sol": [
       {
        "p": "Add the tip to the price."
+      },
+      {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10.345,0 10.345,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 10.345,-0.25 10.345,1.35 | name 10.345,1.85 100% | name 10.345,-0.8 45 | seg 12,-0.25 12,1.35 | name 12,1.85 116% | name 12,-0.8 ?]]",
+       "c": "The tip is added on to the end of the bar."
       },
       {
        "w": "$52.20$ dollars",
@@ -3201,6 +3277,10 @@ window.UNITS.d5={
        "p": "Scale the unit rate, then divide the kilogram by it."
       },
       {
+       "f": "[[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 1.8,-0.18 1.8,0.18 | seg 1.8,1.02 1.8,1.38 | name 1.8,1.9 150 | name 1.8,-0.7 6 | seg 6,-0.18 6,0.18 | seg 6,1.02 6,1.38 | name 6,1.9 ? | name 6,-0.7 20 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 1000 | name 12,-0.7 ? | name -2.03,1.2 flour (g) | name -2.03,0 pancakes]]",
+       "c": "Flour and pancakes grow at the same rate, $25$ g for each pancake."
+      },
+      {
        "w": "$20 \\times 25 = 500$ g",
        "r": "Flour for twenty.",
        "m": "M1"
@@ -3283,6 +3363,10 @@ window.UNITS.d5={
      "sol": [
       {
        "p": "Count them, then compare with the whole class."
+      },
+      {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 2.4,0 2.4,1.1 0,1.1 | plain 2.4,0 4.8,0 4.8,1.1 2.4,1.1 | plain 4.8,0 7.2,0 7.2,1.1 4.8,1.1 | plain 7.2,0 9.6,0 9.6,1.1 7.2,1.1 | plain 9.6,0 12,0 12,1.1 9.6,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 2.4,-0.25 2.4,1.35 | name 2.4,1.85 ? | name 2.4,-0.8 6 | seg 7.2,-0.25 7.2,1.35 | name 7.2,1.85 60% | name 7.2,-0.8 18 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 30]]",
+       "c": "The girls fill $3$ of the $5$ parts. The girls who play tennis fill $1$."
       },
       {
        "w": "$18 \\div 3 = 6$",
@@ -3414,6 +3498,10 @@ window.UNITS.d5={
      "p": "Divide the cost by the number."
     },
     {
+     "f": "[[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 2.4,-0.18 2.4,0.18 | seg 2.4,1.02 2.4,1.38 | name 2.4,1.9 ? | name 2.4,-0.7 1 | seg 4.8,-0.18 4.8,0.18 | seg 4.8,1.02 4.8,1.38 | name 4.8,-0.7 2 | seg 7.2,-0.18 7.2,0.18 | seg 7.2,1.02 7.2,1.38 | name 7.2,-0.7 3 | seg 9.6,-0.18 9.6,0.18 | seg 9.6,1.02 9.6,1.38 | name 9.6,-0.7 4 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 6.25 | name 12,-0.7 5 | name -1.69,1.2 dollars | name -1.69,0 pens]]",
+     "c": "Split the price into $5$ equal parts."
+    },
+    {
      "w": "$6.25 \\div 5 = 1.25$",
      "r": "Price of one.",
      "rules": [
@@ -3468,6 +3556,10 @@ window.UNITS.d5={
    "sol": [
     {
      "p": "Multiply the first number by five."
+    },
+    {
+     "f": "[[plot -0.5 5 -2 25 | grid | step 1 5 | fn 5*x ; 0 4.8 | dots 1,5 2,10]]",
+     "c": "The points lie on a line through the origin. It goes up $5$ for each step across."
     },
     {
      "w": "$4 \\times 5 = 20$",
@@ -3581,6 +3673,10 @@ window.UNITS.d5={
    "sol": [
     {
      "p": "Divide the part by the decimal."
+    },
+    {
+     "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 1.2,0 1.2,1.1 0,1.1 | part 1.2,0 2.4,0 2.4,1.1 1.2,1.1 | part 2.4,0 3.6,0 3.6,1.1 2.4,1.1 | part 3.6,0 4.8,0 4.8,1.1 3.6,1.1 | part 4.8,0 6,0 6,1.1 4.8,1.1 | part 6,0 7.2,0 7.2,1.1 6,1.1 | plain 7.2,0 8.4,0 8.4,1.1 7.2,1.1 | plain 8.4,0 9.6,0 9.6,1.1 8.4,1.1 | plain 9.6,0 10.8,0 10.8,1.1 9.6,1.1 | plain 10.8,0 12,0 12,1.1 10.8,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 7.2,-0.25 7.2,1.35 | name 7.2,1.85 60% | name 7.2,-0.8 18 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 ?]]",
+     "c": "Six of the ten parts make $18$. The question asks for all ten."
     },
     {
      "w": "$18 \\div 0.6 = 30$",
@@ -3747,6 +3843,10 @@ window.UNITS.d5={
      "sol": [
       {
        "p": "Divide distance by time."
+      },
+      {
+       "f": "[[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 3.429,-0.18 3.429,0.18 | seg 3.429,1.02 3.429,1.38 | name 3.429,1.9 ? | name 3.429,-0.7 1 | seg 6.857,-0.18 6.857,0.18 | seg 6.857,1.02 6.857,1.38 | name 6.857,-0.7 2 | seg 10.286,-0.18 10.286,0.18 | seg 10.286,1.02 10.286,1.38 | name 10.286,-0.7 3 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 315 | name 12,-0.7 3.5 | name -1.35,1.2 km | name -1.35,0 hours]]",
+       "c": ""
       },
       {
        "w": "$315 \\div 3.5$",
@@ -4011,6 +4111,10 @@ window.UNITS.d5={
        "p": "Subtract the saving."
       },
       {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 7.8,0 7.8,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 7.8,-0.25 7.8,1.35 | name 7.8,1.85 65% | name 7.8,-0.8 ? | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 24]]",
+       "c": "Taking off $35\\%$ leaves $65\\%$ of the price."
+      },
+      {
        "w": "$15.60$ dollars",
        "r": "$24 - 8.40 = 15.60$.",
        "m": "A1",
@@ -4239,6 +4343,10 @@ window.UNITS.d5={
      "sol": [
       {
        "p": "Share thirty in five equal parts."
+      },
+      {
+       "f": "[[geo auto 270 110 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 6 | part 1.6,0 3.2,0 3.2,1.2 1.6,1.2 | name 2.4,0.6 6 | name -1.95,0.6 vegetables | poly 0,-1.75 1.6,-1.75 1.6,-0.55 0,-0.55 | name 0.8,-1.15 6 | poly 1.6,-1.75 3.2,-1.75 3.2,-0.55 1.6,-0.55 | name 2.4,-1.15 6 | poly 3.2,-1.75 4.8,-1.75 4.8,-0.55 3.2,-0.55 | name 4,-1.15 6 | name -1.95,-1.15 grass]]",
+       "c": "The $30$ m² is shared between $5$ equal boxes."
       },
       {
        "w": "$30 \\div 5 = 6$ m² per part",
