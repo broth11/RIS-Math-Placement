@@ -53,6 +53,7 @@ For $f(x) = 5 - 2x$, the difference quotient is
 - $-2h$ :: The $h$ cancels. ::: Did not divide.
 - $5 - 2x$ :: That is the function. ::: Gave $f(x)$.
 ~plan Subtract before dividing.
+>> [[plot -1 5 -5 7 | line -2,5 | guide 1,3 3,3 | guide 3,3 3,-1 | dots 1,3 3,-1 | tag 2,3 n h | tag 3,1 e −2h | step 1 2]] || On a line the slope is the same between any two points.
 >> $\dfrac{-2h}{h} = -2$ || Cancel the common factor.
 ~rule Difference quotient
 ~check A falling line has a negative quotient.
@@ -154,6 +155,7 @@ Let $f(x) = 3x^2 - x$.
 (b) [2] Find the average rate of change from $x = 2$ to $x = 2.5$.
 ~plan Put the values into the simplified form.
 >> $h = 0.5$ and $x = 2$ || Identify the values. || A1
+>> [[plot -1 3.4 -3 24 | fn 3*x^2-x | seg 2,10 2.5,16.25 -- | guide 2,10 2.5,10 | guide 2.5,10 2.5,16.25 | pt 2,10 nw (2, 10) | pt 2.5,16.25 nw (2.5, 16.25) | tag 2.25,10 s h | step 1 4]] || The two inputs are $h = 0.5$ apart.
 >> $6(2) + 3(0.5) - 1 = 12.5$ || Work out the value. || A1
 ~rule Average rate of change
 ~check Directly, $(16.25 - 10)$ divided by $0.5$ is also $12.5$.
@@ -225,6 +227,7 @@ Let $z = 3 + 3i$ and $w = 1 + i$.
 ~plan Use the dot product.
 >> $\vec z = \langle 3, 3\rangle$ and $\vec w = \langle 1, 1\rangle$ with dot product $6$ || Multiply matching parts. || M1
 ~rule Dot product
+>> [[geo auto 230 230 | arr -4.05,0 4.05,0 | arr 0,-4.05 0,4.05 | tag 4.05,0 e Re | tag 0,4.05 n Im | arr 0,0 3,3 | dot 3,3 | tag 3,3 ne z | arr 0,0 1,1 | dot 1,1 | tag 1,1 se w]] || Both arrows point the same way.
 >> $\cos\theta = \dfrac{6}{\sqrt{18}\sqrt2} = 1$, where $\theta$ is the angle || Divide by the lengths. || A1
 >> $\theta = 0^\circ$, so they are parallel || State the result. || A1
 ~check One is three times the other.

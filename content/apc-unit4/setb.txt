@@ -18,6 +18,7 @@ What is the angle between $\langle 4, 0\rangle$ and $\langle 3, 3\rangle$?
 - $30^\circ$ :: The second arrow has equal parts. ::: Misread the direction.
 - $60^\circ$ :: Equal components give a half right angle. ::: Used the wrong special angle.
 ~plan Use the dot product and the two lengths.
+>> [[geo auto 230 190 | arr -0.8,0 5,0 | arr 0,-0.8 0,3.8 | tag 5,0 e x | tag 0,3.8 n y | arr 0,0 4,0 | arr 0,0 3,3 | ang 0,0 4,0 3,3 θ | tag 3,3 ne ⟨3, 3⟩ | tag 3.4,0 s ⟨4, 0⟩]] || Let $\theta$ be the angle between the arrows.
 >> $\cos\theta = \dfrac{12}{4\cdot 3\sqrt2} = \dfrac{\sqrt2}{2}$, where $\theta$ is the angle || Divide by the lengths.
 ~rule Dot product
 ~check The second arrow lies on the line $y = x$.
@@ -131,6 +132,7 @@ The current in a circuit is $I = \dfrac{V}{Z}$, where $V = 26$ and $Z = 3 + 2i$.
 ?? expand((6-4*I)*(3+2*I))==26
 (b) [2] Find $|I|$.
 ~plan Length of the answer.
+>> [[geo auto 230 230 | arr -8.1,0 8.1,0 | arr 0,-8.1 0,8.1 | tag 8.1,0 e Re | tag 0,8.1 n Im | arr 0,0 6,-4 | dot 6,-4 | tag 6,-4 se I | dash 6,0 6,-4 | tag 3,0 n 6 | tag 6,-2 e 4]] || The modulus is the hypotenuse.
 >> $\sqrt{36 + 16}$ || Square the parts. || M1
 ~skip rule: finding the length of a complex number
 >> $= 2\sqrt{13}$ || Collect the like terms. || A1
@@ -153,6 +155,7 @@ Let $f(x) = x^3 - x$.
 ~plan Set $h$ to zero and solve.
 >> The limit is $3x^2 - 1$ || Let $h$ vanish. || A1
 ~skip rule: letting h tend to zero in the simplified form
+>> [[plot -2 2 -2 2 | fn x^3-x | seg -1.1,0.385 -0.05,0.385 -- | seg 0.05,-0.385 1.1,-0.385 -- | dots -0.577,0.385 0.577,-0.385 | step 1 1]] || The curve is flat at the two turning points.
 >> $x = \pm\dfrac{1}{\sqrt3}$ || Solve $3x^2 - 1 = 0$. || A1
 ~check Both roots have the same size.
 = $3x^2 - 1$; $x = \pm\dfrac{1}{\sqrt3}$
@@ -182,6 +185,7 @@ From point $O$, a surveyor measures $OA = 150$ m and $OB = 210$ m with $\angle A
 ?? abs(N(asin(210*sin(64*pi/180)/197.4394)*180/pi)-72.98)<0.05
 (c) [3] Taking $O$ as the origin and $OB$ along the positive $x$-axis, find the vector $\overrightarrow{BA}$.
 ~plan Write each point as a vector and subtract.
+>> [[geo auto 300 180 | arr -20,0 245,0 | arr 0,-20 0,160 | tag 245,0 e x | tag 0,160 n y | seg 0,0 65.8,134.8 | arr 210,0 65.8,134.8 | ang 0,0 210,0 65.8,134.8 64° | side 0,0 65.8,134.8 150 | tag 0,0 sw O | tag 210,0 s B | tag 65.8,134.8 n A]] || The vector goes from $B$ to $A$, so it points left and up.
 >> $\vec B = \langle 210, 0\rangle$ and $\vec A = \langle 150\cos 64^\circ, 150\sin 64^\circ\rangle$ || Resolve the lengths. || M1
 ~rule Vector components
 >> $\vec A - \vec B = \langle 65.76 - 210, 134.82\rangle$ || Subtract the parts. || M1
@@ -222,6 +226,7 @@ Let $g(x) = \dfrac{3}{x^2 + 3x}$.
 Let $z = 1 + \sqrt3\,i$.
 (a) [3] Write $z$ in polar form.
 ~plan Find the length and the angle.
+>> [[geo auto 230 200 | arr -2.252,0 2.302,0 | arr 0,-2.252 0,2.302 | tag 2.302,0 e x | tag 0,2.302 n y | poly 0,0 1,0 1,1.732 | rt 1,0 0,0 1,1.732 | dot 1,1.732 | tag 0.5,0 s 1 | tag 1,0.866 e √3 | tag 0.5,0.866 nw r]] || Let $r$ be the modulus. It is the hypotenuse.
 >> $r = 2$ || Modulus. || A1
 >> $\theta = \dfrac\pi3$, where $\theta$ is the argument || Quadrant I. || A1
 >> $z = 2\left(\cos\dfrac\pi3 + i\sin\dfrac\pi3\right)$ || Assemble. || A1
@@ -241,6 +246,7 @@ Let $z = 1 + \sqrt3\,i$.
 ?? simplify((1+sqrt(3)*I)/I-(sqrt(3)-I))==0
 (c) [2] Show that $z$ and $\dfrac{z}{i}$ are perpendicular as vectors.
 ~plan Test with the dot product.
+>> [[geo auto 230 230 | arr -2.338,0 2.338,0 | arr 0,-2.338 0,2.338 | tag 2.338,0 e Re | tag 0,2.338 n Im | arr 0,0 1,1.732 | dot 1,1.732 | tag 1,1.732 ne z | arr 0,0 1.732,-1 | dot 1.732,-1 | tag 1.732,-1 se z/i]] || Dividing by $i$ turns the arrow a quarter turn clockwise.
 >> $\langle 1, \sqrt3\rangle\cdot\langle\sqrt3, -1\rangle = \sqrt3 - \sqrt3 = 0$ || Multiply matching parts. || M1
 ~rule Dot product
 >> So they are perpendicular || State the result. || R1

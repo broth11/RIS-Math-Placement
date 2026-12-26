@@ -46,6 +46,7 @@ In triangle $ABC$, $A = 30^\circ$, $a = 5$ and $b = 8$. How many triangles fit?
 - $0$ :: A sine of $0.8$ is possible. ::: Thought no angle exists.
 - $3$ :: A sine has at most two angles in a triangle. ::: Counted an extra angle.
 ~plan Find $\sin B$ and test both angles with that sine.
+>> [[geo auto 300 150 | poly 0,0 9.93,0 6.93,4 | seg 6.93,4 3.93,0 | ang 0,0 9.93,0 6.93,4 30° | side 0,0 6.93,4 8 | side 6.93,4 9.93,0 5 | tag 5.5,2 e 5 | tag 0,0 sw A | tag 3.93,0 s B | tag 9.93,0 se B | tag 6.93,4 n C]] || The side of $5$ can swing to two places on the base.
 >> $\sin B = \dfrac{8\sin 30^\circ}{5} = 0.8$, so $B \approx 53^\circ$ or $127^\circ$ || Both leave room for angle $C$.
 ~rule Ambiguous case
 ~check Adding $30^\circ$ to $127^\circ$ stays under $180^\circ$.
@@ -100,6 +101,7 @@ Points $A$ and $B$ are $200$ m apart on a straight bank. The angles to a tree $C
 ?? abs(N(200*sin(68*pi/180)/sin(pi/3))-214.1)<0.05
 (b) [2] Find the width of the river, the distance from $C$ to the line $AB$.
 ~plan Drop a height from the tree to the bank.
+>> [[geo auto 230 210 | poly 0,0 200,0 131.8,168.7 | dash 131.8,0 131.8,168.7 | rt 131.8,0 200,0 131.8,168.7 | side 0,0 131.8,168.7 214 m | ang 0,0 200,0 131.8,168.7 52° | tag 131.8,75 e ? | tag 0,0 sw A | tag 200,0 se B | tag 131.8,168.7 n C]] || The width is the side opposite $52^\circ$ in the left right triangle.
 >> Width $= AC\sin 52^\circ$ || Use the right triangle below $C$. || M1
 ~rule Sine ratio
 >> $\approx 169$ m || Evaluate with the unrounded length. || A1
@@ -156,6 +158,7 @@ In triangle $ABC$, $A = 35^\circ$, $b = AC = 10$ and $a = BC = 7$.
 ?? abs(N(7*sin((180-35-55.0242676)*pi/180)/sin(35*pi/180))-12.204)<0.002 and abs(N(7*sin((180-35-124.9757324)*pi/180)/sin(35*pi/180))-4.179)<0.002
 (c) [2] For which length $a = BC$ would there be exactly one right triangle?
 ~plan The single case is when $BC$ just reaches the line $AB$.
+>> [[geo auto 250 170 | poly 0,0 8.19,0 8.19,5.74 | rt 8.19,0 0,0 8.19,5.74 | side 0,0 8.19,5.74 10 | side 8.19,5.74 8.19,0 a | ang 0,0 8.19,0 8.19,5.74 35° | tag 0,0 sw A | tag 8.19,0 se B | tag 8.19,5.74 n C]] || The shortest side that reaches the base meets it at a right angle.
 >> $a = 10\sin 35^\circ$ || The height from $C$ to the line. || M1
 ~rule Sine ratio
 >> $\approx 5.74$ || Work out the value. || A1
@@ -171,6 +174,7 @@ What is the magnitude of $\langle -6, 8\rangle$?
 - $14$ :: The components are not added. ::: Added their sizes.
 - $100$ :: A square root is still needed. ::: Forgot the root.
 ~plan Magnitude is the length of the arrow.
+>> [[geo auto 230 200 | arr -10.4,0 10.45,0 | arr 0,-10.4 0,10.45 | tag 10.45,0 e x | tag 0,10.45 n y | poly 0,0 -6,0 -6,8 | rt -6,0 0,0 -6,8 | dot -6,8 | tag -3,0 s 6 | tag -6,4 w 8 | tag -3,4 ne ?]] || The magnitude is the hypotenuse.
 >> $\sqrt{(-6)^2 + 8^2} = 10$ || Square, add and take the root.
 ~rule Vector magnitude
 ~check Six, eight and ten form a right triangle.
@@ -183,6 +187,7 @@ What is $2\langle 3, -1\rangle + \langle -5, 4\rangle$?
 - $\langle 11, -6\rangle$ :: The second vector is added, not subtracted. ::: Subtracted.
 ~plan Multiply each component by the scalar before adding.
 >> $\langle 6, -2\rangle + \langle -5, 4\rangle = \langle 1, 2\rangle$ || Add matching components.
+>> [[plot -2 8 -4 4 | grid | arr 0,0 6,-2 | arr 6,-2 1,2 | arr 0,0 1,2 | tag 3,-1 s 2⟨3, −1⟩ | tag 3.6,0.1 ne ⟨−5, 4⟩ | tag 1,2 nw ⟨1, 2⟩]] || Place the second arrow at the tip of the first. The sum goes from the start to the end.
 ~rule Vector addition
 ~check The first components give $6 - 5$ and the second $-2 + 4$.
 ?? (2*3-5, 2*(-1)+4)==(1,2)
@@ -206,6 +211,7 @@ What is the unit vector in the direction of $\langle 3, -4\rangle$?
 - $\langle 1, -1\rangle$ :: That does not have length one. ::: Kept only the signs.
 - $\left\langle \dfrac{3}{25}, -\dfrac{4}{25}\right\rangle$ :: Divide by $5$, not its square. ::: Forgot the root.
 ~plan A unit vector has length one in the same direction.
+>> [[plot -2 6 -5 1 | grid | arr 0,0 3,-4 | arr 0,0 0.6,-0.8 | tag -0.1,-1.3 w length 1 | tag 1.9,-2.4 ne length 5]] || Divide by the length $5$ to get an arrow of length $1$ in the same direction.
 >> $\dfrac15\langle 3, -4\rangle$ || Divide by the magnitude.
 ~rule Unit vector
 ~check The squares of $\tfrac35$ and $\tfrac45$ add to one.
@@ -217,6 +223,7 @@ Which statement about $\vec u = \langle 2, 5\rangle$ and $\vec v = \langle -5, 2
 - The angle between them is $45^\circ$ :: A zero dot product means $90^\circ$. ::: Guessed the angle.
 - Their sum is $\vec 0$ :: The sum is $\langle -3, 7\rangle$. ::: Took them for opposites.
 ~plan Test the angle with the dot product.
+>> [[plot -7 5 -2 7 | grid | arr 0,0 2,5 | arr 0,0 -5,2 | tag 2,5 ne u | tag -5,2 nw v | tag -0.3,1 w ?]] || Check the angle between the two arrows.
 >> $2(-5) + 5(2) = 0$ || Multiply matching parts and add.
 ~rule Dot product
 ~check The slopes $\tfrac52$ and $-\tfrac25$ multiply to $-1$.
@@ -225,6 +232,7 @@ Which statement about $\vec u = \langle 2, 5\rangle$ and $\vec v = \langle -5, 2
 Let $\vec u = \langle 5, -12\rangle$ and $\vec v = \langle -3, 4\rangle$.
 (a) [2] Find $|\vec u|$ and $|\vec v|$.
 ~plan Each length comes from its two components.
+>> [[geo auto 230 200 | arr -15.6,0 15.65,0 | arr 0,-15.6 0,15.65 | tag 15.65,0 e x | tag 0,15.65 n y | poly 0,0 5,0 5,-12 | rt 5,0 0,0 5,-12 | dot 5,-12 | tag 2.5,0 n 5 | tag 5,-6 e −12 | tag 2.5,-6 sw ?]] || The components are the legs of a right triangle.
 >> $|\vec u| = \sqrt{25 + 144} = 13$ || Square and add the parts of the first. || A1
 >> $|\vec v| = \sqrt{9 + 16} = 5$ || Do the same for the second. || A1
 ~rule Vector magnitude
@@ -235,6 +243,7 @@ Let $\vec u = \langle 5, -12\rangle$ and $\vec v = \langle -3, 4\rangle$.
 ~plan Double the second vector before adding.
 >> $\vec u + 2\vec v = \langle -1, -4\rangle$ || Add matching parts. || A1
 ~rule Vector addition
+>> [[plot -8 7 -14 2 | grid | arr 0,0 5,-12 | arr 5,-12 -1,-4 | arr 0,0 -1,-4 | tag 2.8,-6 ne u | tag 1.6,-7.4 sw 2v | tag -1,-4 w u + 2v | step 1 2]] || The sum goes from the start of the first arrow to the tip of the second.
 >> $\sqrt{1 + 16} = \sqrt{17}$ || Find its length. || A1
 ~check Five minus six gives the first part.
 = $\langle -1, -4\rangle$, $\sqrt{17}$
@@ -255,6 +264,7 @@ Two ropes pull a post: $12$ N due east and $9$ N due north.
 ?? sqrt(144+81)==15
 (b) [2] Find the direction of the resultant, measured anticlockwise from east.
 ~plan The components give a tangent.
+>> [[geo auto 220 170 | poly 0,0 12,0 12,9 | rt 12,0 0,0 12,9 | side 12,0 0,0 12 N | side 12,9 12,0 9 N | side 0,0 12,9 15 N | ang 0,0 12,0 12,9 θ]] || Let $\theta$ be the angle from east.
 >> $\tan\theta = \dfrac{9}{12}$, where $\theta$ is the angle from east || Opposite over adjacent. || M1
 ~rule Tangent ratio
 >> $\theta \approx 36.9^\circ$ || Use inverse tangent. || A1
@@ -473,6 +483,7 @@ What is the conjugate of $3 - 2i$?
 - $-3 - 2i$ :: That changes the wrong part. ::: Negated the real part.
 - $2 - 3i$ :: The parts are not swapped. ::: Swapped the parts.
 ~plan The conjugate reflects the number in the real axis.
+>> [[geo auto 230 230 | arr -4.05,0 4.05,0 | arr 0,-4.05 0,4.05 | tag 4.05,0 e Re | tag 0,4.05 n Im | arr 0,0 3,-2 | dot 3,-2 | tag 3,-2 se 3 − 2i | arr 0,0 3,2 | dot 3,2 | tag 3,2 ne ?]] || The conjugate is the mirror image in the real axis.
 >> $\overline{3 - 2i} = 3 + 2i$ || Flip the sign of the imaginary part.
 ~rule Complex conjugate
 ~check Their sum, six, is real.
@@ -552,6 +563,7 @@ Let $z = \dfrac{7 - i}{1 + 2i}$.
 ?? expand((1-3*I)*(1+2*I))==7-I
 (b) [2] Show that $|z| = \dfrac{|7 - i|}{|1 + 2i|}$.
 ~plan Compute each side separately.
+>> [[geo auto 230 230 | arr -4.05,0 4.05,0 | arr 0,-4.05 0,4.05 | tag 4.05,0 e Re | tag 0,4.05 n Im | arr 0,0 1,-3 | dot 1,-3 | tag 1,-3 e 1 − 3i | dash 1,0 1,-3 | tag 0.5,0 n 1 | tag 1,-1.5 e 3 | tag 0.75,-2.4 w ?]] || The modulus is the hypotenuse.
 >> $|z| = \sqrt{10}$ || Length of the answer. || M1
 ~skip rule: finding lengths of complex numbers
 >> $\dfrac{\sqrt{50}}{\sqrt5} = \sqrt{10}$ || Lengths of the two parts. || R1
@@ -581,6 +593,7 @@ Let $z = \dfrac{7 - i}{1 + 2i}$.
 Let $z_1 = 4\left(\cos\dfrac{5\pi}{6} + i\sin\dfrac{5\pi}{6}\right)$ and $z_2 = 2\left(\cos\dfrac{\pi}{3} + i\sin\dfrac\pi3\right)$.
 (a) [2] Find $\dfrac{z_1}{z_2}$ in polar form.
 ~plan Divide lengths and subtract angles.
+>> [[geo auto 230 230 | arr -4.676,0 4.676,0 | arr 0,-4.676 0,4.676 | tag 4.676,0 e Re | tag 0,4.676 n Im | arr 0,0 -3.464,2 | dot -3.464,2 | tag -3.464,2 nw z₁ | arr 0,0 1,1.732 | dot 1,1.732 | tag 1,1.732 ne z₂]] || The lengths are $4$ and $2$. The angles are $\dfrac{5\pi}{6}$ and $\dfrac{\pi}{3}$.
 >> $\dfrac42\left(\cos\left(\dfrac{5\pi}{6} - \dfrac\pi3\right) + i\sin\left(\dfrac{5\pi}{6} - \dfrac\pi3\right)\right)$ || Set up the division. || M1
 ~rule Dividing in polar form
 >> $2\left(\cos\dfrac\pi2 + i\sin\dfrac\pi2\right)$ || Simplify the angle. || A1
@@ -614,6 +627,7 @@ For $f(x) = x^2$, the difference quotient simplifies to
 - $2x$ :: The $h$ does not vanish while $h \ne 0$. ::: Let $h$ be zero too early.
 - $2x + h^2$ :: Divide every term by $h$. ::: Divided one term only.
 ~plan Expand first, then cancel one factor of $h$.
+>> [[plot -1 4 -1 11 | fn x^2 | seg 1,1 3,9 -- | guide 1,1 3,1 | guide 3,1 3,9 | pt 1,1 nw (x, x²) | pt 3,9 nw (x + h, (x + h)²) | tag 2,1 s h | step 1 2]] || The difference quotient is the slope of the line through the two points.
 >> $\dfrac{2xh + h^2}{h} = 2x + h$ || Cancel the common factor.
 ~rule Difference quotient
 ~check With $x = 1$ and $h = 1$ the slope between $(1,1)$ and $(2,4)$ is three.
@@ -625,6 +639,7 @@ For $f(x) = 3x - 5$, what is the difference quotient?
 - $3x - 5$ :: That is the function. ::: Gave $f(x)$.
 - $3 - \dfrac{10}{h}$ :: The $-5$ terms cancel. ::: Added the constants.
 ~plan Watch the signs when subtracting $f(x)$.
+>> [[plot -1 5 -7 9 | line 3,-5 | guide 1,-2 3,-2 | guide 3,-2 3,4 | dots 1,-2 3,4 | tag 2,-2 s h | tag 3,1 e 3h | step 1 2]] || On a line the slope is the same between any two points.
 >> $\dfrac{3x + 3h - 5 - 3x + 5}{h} = 3$ || Expand and cancel.
 ~rule Difference quotient
 ~check The answer is the gradient of the line.
@@ -695,6 +710,7 @@ Let $f(x) = 2x^2 - 5x + 1$.
 ~plan Let the small change vanish.
 >> $4(3) - 5 = 7$ || Set $h$ to zero in the simplified form. || A1
 ~skip rule: letting h tend to zero
+>> [[plot -1 5 -6 16 | fn 2*x^2-5*x+1 | dash 7,-17 | pt 3,4 se (3, 4) | step 1 2]] || As $h$ gets small, the line through the two points turns into the dashed line at $x = 3$.
 >> It is the rate of change of $f$ at $x = 3$ || State the meaning. || R1
 ~check From $x = 3$ to $x = 3.001$ the average rate is close to seven.
 = $7$
@@ -713,6 +729,7 @@ Let $f(x) = \dfrac{5}{x + 2}$.
 ?? simplify((5/(x+h+2)-5/(x+2))/h+5/((x+2)*(x+h+2)))==0
 (b) [2] Why is the quotient negative for $x > -2$ and small $h > 0$?
 ~plan Think about the signs of the factors.
+>> [[plot -3 7 -1 8 | fn 5/(x+2) ; -1.375 7 | vd -2 | seg 0,2.5 3,1 -- | guide 0,1 0,2.5 | guide 0,1 3,1 | dots 0,2.5 3,1 | tag 1.5,1 s h]] || The curve falls, so the line between any two points of this branch falls.
 >> Both factors in the denominator are positive || The inputs are above $-2$. || M1
 >> So the quotient is negative, and $f$ is decreasing || Link to the graph. || R1
 ~rule Increasing and decreasing
@@ -735,6 +752,7 @@ Let $f(x) = \sqrt{x}$.
 (b) [3] Estimate the slope of $f$ at $x = 4$ using $h = 0.01$, then give the exact limit.
 ~plan Use the simplified form in both cases.
 >> $\dfrac{1}{\sqrt{4.01} + 2} \approx 0.2498$ || Evaluate with the small change. || A1
+>> [[plot -1 9 -1 4 | fn sqrt(x) ; 0 9 | dash 0.25,1 | pt 4,2 se (4, 2)]] || The dashed line shows the slope of the curve at $x = 4$.
 >> As $h \to 0$ it tends to $\dfrac{1}{2 + 2}$ || Let the change vanish. || M1
 ~skip rule: letting h tend to zero in the simplified form
 >> $= \dfrac14$ || Collect the like terms. || A1

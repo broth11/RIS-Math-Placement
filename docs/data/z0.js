@@ -109,6 +109,10 @@ window.UNITS.z0={
        "r": "Round the first two options. Their third decimals are $5$ and $9$."
       },
       {
+       "f": "[[nl 3.26 3.28 0.005 | [3.265,3.275)]]",
+       "c": "Every number in this interval rounds to $3.27$."
+      },
+      {
        "w": "$3.2749 \\to 3.27$ and $3.2751 \\to 3.28$",
        "r": "Round the other two. Their third decimals are $4$ and $5$.",
        "rules": [
@@ -249,6 +253,10 @@ window.UNITS.z0={
           ]
          ],
          "y": "Every value nearer to $r$ than to the next step rounds to $r$, and a halfway value rounds up."
+        },
+        {
+         "f": "[[nl 2.399 2.401 0.0005 | [2.3995,2.4005)]]",
+         "c": "Every length in this interval rounds to $2.400$."
         },
         {
          "k": "$2.3995$ has a fourth decimal of $5$, so it rounds up to $2.400$."
@@ -1565,6 +1573,10 @@ window.UNITS.z0={
          "p": "The value only grows, so find where it reaches $2000$ and then move to the next whole year."
         },
         {
+         "f": "[[plot -2 20 -200 2800 | fn 1200*1.035^x ; 0 20 | guide 0,2000 14.84,2000 | guide 14.84,0 14.84,2000 | pt 14.84,2000 nw (?, 2000) | xl t (years) | yl V (baht) | step 5 400]]",
+         "c": "Go across from $2000$ to the curve, then down."
+        },
+        {
          "w": "$1200(1.035)^t = 2000$",
          "r": "Set the value equal to the target.",
          "m": "M1"
@@ -2625,6 +2637,10 @@ window.UNITS.z0={
        "p": "Compare the screen with the value you know for $30$ degrees."
       },
       {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.866,0.5 | pt 0.866,0.5 ne 30° | dash 0.866,0.5 0.866,0 | seg 0,0 0.154,-0.988 | pt 0.154,-0.988 se 30 radians | dash 0.154,-0.988 0.154,0]]",
+       "c": "An angle of $30$ radians is almost five full turns, so it ends in another place."
+      },
+      {
        "w": "$\\sin 30^\\circ = 0.5$, but the screen shows $-0.988$, so it read $30$ as radians.",
        "r": "Test the mode with a known value.",
        "rules": [
@@ -2753,6 +2769,10 @@ window.UNITS.z0={
           ]
          ],
          "y": "The calculator reads the same number as a different angle in each mode: $\\sin 30$ is $\\sin$ of $30$ radians or of $30^\\circ$."
+        },
+        {
+         "f": "[[plot -0.6 13 -1 10 | fn 5+3*cos(0.523599*x) ; 0 12.6 | guide 2.5,0 2.5,5.776 | guide 0,5.776 2.5,5.776 | pt 2.5,5.776 ne (2.5, 5.776) | xl t (hours) | yl h (m) | step 1 2]]",
+         "c": "The point agrees with the graph of the depth."
         },
         {
          "n": "In Desmos, open the graph settings and choose Radians before you evaluate."
@@ -2971,6 +2991,10 @@ window.UNITS.z0={
      "sol": [
       {
        "p": "Find the smallest output and compare it with the top of the window."
+      },
+      {
+       "f": "[[plot -15 15 -15 85 | fn 50+0.2*x^2 | poly -10,-10 10,-10 10,10 -10,10 | pt 0,50 se (0, 50) | step 5 10]]",
+       "c": "The box is the window. The whole graph is above it."
       },
       {
        "w": "$0.2x^2 \\ge 0$, so $y \\ge 50$.",
@@ -3252,6 +3276,10 @@ window.UNITS.z0={
        "p": "A solution is an input that makes the two sides equal."
       },
       {
+       "f": "[[plot -4 3 -2 8 | fn e^x | fd 5-x^2 | dots -2.211,0.11 1.241,3.46 | guide -2.211,0 -2.211,0.11 | guide 1.241,0 1.241,3.46 | step 1 1]]",
+       "c": "Solid: $y = e^x$. Dashed: $y = 5 - x^2$. Read the $x$-values below the meeting points."
+      },
+      {
        "w": "The graphs meet where $e^x = 5 - x^2$, so read the $x$-values there.",
        "r": "Connect equal heights with the equation.",
        "rules": [
@@ -3403,6 +3431,10 @@ window.UNITS.z0={
          "m": "M1"
         },
         {
+         "f": "[[plot -1 16 -1 7 | fn 6*x*e^(-0.4*x) ; 0 15 | ha 4 | guide 0.991,0 0.991,4 | guide 5.074,0 5.074,4 | pt 0.991,4 nw ? | pt 5.074,4 ne ? | step 5 2 | xl t | yl C]]",
+         "c": "The curve meets the height $4$ twice."
+        },
+        {
          "w": "$t \\approx 0.991$",
          "r": "Find the first intersection with G-Solv, ISCT.",
          "m": "A1"
@@ -3508,6 +3540,10 @@ window.UNITS.z0={
      "sol": [
       {
        "p": "A value of a function is an output."
+      },
+      {
+       "f": "[[plot -1 6 -3 24 | fn 18.6-3*(x-2.25)^2 | guide 0,18.6 2.25,18.6 | guide 2.25,0 2.25,18.6 | pt 2.25,18.6 n (2.25, 18.6) | step 1 4]]",
+       "c": "One example. The maximum value is a height."
       },
       {
        "w": "The maximum value is $f(2.25) = 18.6$.",
@@ -3629,6 +3665,10 @@ window.UNITS.z0={
          "w": "Graph $y = 2x(9 - x^2)$ for $0 < x < 3$.",
          "r": "Enter the area function.",
          "m": "M1"
+        },
+        {
+         "f": "[[plot -0.4 3.6 -3 25 | fn 2*x*(9-x^2) ; 0 3 | guide 1.732,0 1.732,20.785 | pt 1.732,20.785 n maximum | xl x | yl A | step 1 5]]",
+         "c": "The highest point gives both answers."
         },
         {
          "w": "Greatest area $20.785$ at $x = 1.732$",
@@ -3883,6 +3923,10 @@ window.UNITS.z0={
          "y": "The solver reads each box as one coefficient, so a term on the wrong side changes the equation."
         },
         {
+         "f": "[[plot -3 5 -14 14 | fn 2*x^3-5*x^2-8*x+6 | dots -1.5,0 0.586,0 3.414,0 | step 1 4]]",
+         "c": "The graph crosses the $x$-axis three times, so look for three solutions."
+        },
+        {
          "w": "$x = -1.50$",
          "r": "Enter $2$, $-5$, $-8$, $6$ in the degree $3$ solver.",
          "m": "A1"
@@ -4026,6 +4070,10 @@ window.UNITS.z0={
        "p": "A reader needs the equation that was solved and the result."
       },
       {
+       "f": "[[plot -4 2 -1 6 | fn x^2*e^x | ha 3 | guide 1.033,0 1.033,3 | pt 1.033,3 nw (?, 3)]]",
+       "c": "The graph of $y = x^2e^x$ meets the height $3$ once."
+      },
+      {
        "w": "$x^2e^x = 3$, so $x \\approx 1.033$",
        "r": "State the equation, then the value.",
        "rules": [
@@ -4142,6 +4190,10 @@ window.UNITS.z0={
          "p": "Use the intersection command, then report both coordinates."
         },
         {
+         "f": "[[plot -1 6 -1 12 | fn 2^x | line -1,10 | guide 2.84,0 2.84,7.16 | guide 0,7.16 2.84,7.16 | dots 2.84,7.16 | tag 3.3,7.9 e P(?, ?) | step 1 2]]",
+         "c": "Read both coordinates of the point."
+        },
+        {
          "w": "$x \\approx 2.840$",
          "r": "Use G-Solv, ISCT.",
          "m": "A1"
@@ -4198,6 +4250,10 @@ window.UNITS.z0={
           ]
          ],
          "y": "Keeping $100\\%$ and adding the rate multiplies the amount by $1 + r$ in every period."
+        },
+        {
+         "f": "[[plot -1 11 -60 900 | fn 300*1.105^x ; 0 11 | ha 600 | guide 6.942,0 6.942,600 | pt 6.942,600 nw (?, 600) | pt 0,300 se (0, 300) | xl t (years) | yl people | step 1 100]]",
+         "c": "Look for the time when the curve reaches the height $600$."
         },
         {
          "w": "The graphs of $y = 300(1.105)^t$ and $y = 600$ meet at $t = 6.942\\ldots$",
@@ -4464,6 +4520,10 @@ window.UNITS.z0={
          "m": "M1"
         },
         {
+         "f": "[[nl 6.3 6.5 0.05 | [6.35,6.45)]]",
+         "c": "Every mass in this interval rounds to $6.4$."
+        },
+        {
          "w": "$6.35 \\le m < 6.45$",
          "r": "Include the lower boundary only.",
          "m": "A1",
@@ -4619,6 +4679,10 @@ window.UNITS.z0={
        "p": "The set starts at $4$ and has no upper end."
       },
       {
+       "f": "[[nl -1 9 1 | [4,oo)]]",
+       "c": "The end at $4$ is included, and there is no right end."
+      },
+      {
        "w": "$[4, \\infty)$",
        "r": "Include $4$ and leave infinity open.",
        "rules": [
@@ -4652,6 +4716,10 @@ window.UNITS.z0={
          "p": "There is no lower end, so only one inequality is needed."
         },
         {
+         "f": "[[nl -2 6 1 | (-oo,2.5)]]",
+         "c": "The open circle shows that $2.5$ is left out."
+        },
+        {
          "w": "$x < 2.5$",
          "r": "Read the upper end, which is excluded.",
          "m": "A1",
@@ -4679,6 +4747,10 @@ window.UNITS.z0={
          "p": "One end is included and the other is not."
         },
         {
+         "f": "[[nl -3 8 1 | [-1,6)]]",
+         "c": "Closed circle: included. Open circle: left out."
+        },
+        {
          "w": "$[-1, 6)$",
          "r": "Square at $-1$, round at $6$.",
          "m": "A1",
@@ -4704,6 +4776,10 @@ window.UNITS.z0={
        "sol": [
         {
          "p": "The bracket at $2$ faces outward, which excludes $2$."
+        },
+        {
+         "f": "[[nl 0 7 1 | (2,5] ]]",
+         "c": "The reversed bracket at $2$ is an open circle."
         },
         {
          "w": "$2 < x \\le 5$",
@@ -4741,6 +4817,10 @@ window.UNITS.z0={
        "sol": [
         {
          "p": "Compare the order of the numbers and the bracket beside each."
+        },
+        {
+         "f": "[[nl 0 7 1 | (2,5] ]]",
+         "c": "Read the ends from left to right."
         },
         {
          "w": "$(2, 5]$",
@@ -4945,6 +5025,10 @@ window.UNITS.z0={
          "p": "Removing one number splits the line into two rays."
         },
         {
+         "f": "[[nl -2 8 1 | (-oo,3) U (3,oo)]]",
+         "c": "One number is missing, so there are two pieces."
+        },
+        {
          "w": "$(-\\infty, 3) \\cup (3, \\infty)$",
          "r": "Join the parts on each side of $3$.",
          "m": "A1",
@@ -4985,6 +5069,10 @@ window.UNITS.z0={
          "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
         },
         {
+         "f": "[[nl -7 4 1 | (-oo,-4) U (-4,1) U (1,oo)]]",
+         "c": "Two numbers are missing, so there are three pieces."
+        },
+        {
          "w": "$(-\\infty, -4) \\cup (-4, 1) \\cup (1, \\infty)$",
          "r": "Cut the line at both values.",
          "m": "A1"
@@ -5014,6 +5102,10 @@ window.UNITS.z0={
          "p": "Keep the numbers that are in both sets."
         },
         {
+         "f": "[[nl -6 10 1 | A: (-4,3] | B: [0,8) | both: [0,3] ]]",
+         "c": "The last line shows where the two sets overlap."
+        },
+        {
          "w": "$[0, 3]$",
          "r": "Take the overlap.",
          "m": "A1",
@@ -5039,6 +5131,10 @@ window.UNITS.z0={
        "sol": [
         {
          "p": "Keep every number that is in at least one set."
+        },
+        {
+         "f": "[[nl -6 10 1 | A: (-4,3] | B: [0,8) | either: (-4,8)]]",
+         "c": "The last line shows everything that is in at least one set."
         },
         {
          "w": "$(-4, 8)$",
@@ -5071,6 +5167,10 @@ window.UNITS.z0={
          "w": "$B$ begins at $0$ and includes $0$.",
          "r": "Find where the removal starts.",
          "m": "M1"
+        },
+        {
+         "f": "[[nl -6 10 1 | A: (-4,3] | B: [0,8) | only A: (-4,0)]]",
+         "c": "The last line shows the part of $A$ that is outside $B$."
         },
         {
          "w": "$(-4, 0)$",
@@ -5198,6 +5298,10 @@ window.UNITS.z0={
        "p": "The square is never negative, so it sets the lowest value."
       },
       {
+       "f": "[[plot -2 6 -7 6 | fn (x-2)^2-5 | pt 2,-5 s (2, −5)]]",
+       "c": "The range is read up and down. The lowest height is at the vertex."
+      },
+      {
        "w": "$(x - 2)^2 \\ge 0$, so $f(x) \\ge -5$.",
        "r": "Find the least value.",
        "rules": [
@@ -5261,6 +5365,10 @@ window.UNITS.z0={
        "sol": [
         {
          "p": "A square root starts at $0$ and grows."
+        },
+        {
+         "f": "[[plot -1 13 -1 6 | fn sqrt(2*x-7)+1 ; 3.5 13 | pt 3.5,1 w (3.5, 1)]]",
+         "c": "The graph starts at its lowest point."
         },
         {
          "w": "$[1, \\infty)$",
@@ -5415,6 +5523,10 @@ window.UNITS.z0={
        "p": "Negative means below the $x$-axis."
       },
       {
+       "f": "[[plot -4 7 -7 6 | fd (x+1)*(x-4) | fn (x+1)*(x-4) ; -1 4 | open -1,0 4,0 | step 1 2]]",
+       "c": "The solid part is below the $x$-axis."
+      },
+      {
        "w": "The graph is below the axis for $-1 < x < 4$.",
        "r": "Read the part under the axis.",
        "rules": [
@@ -5465,6 +5577,10 @@ window.UNITS.z0={
      "sol": [
       {
        "p": "Read from left to right and give the $x$ values where the graph rises."
+      },
+      {
+       "f": "[[plot -6 7 -7 8 | fd -4+54*(x^3/3-x^2/2-6*x+13.5)/125 | fn -4+54*(x^3/3-x^2/2-6*x+13.5)/125 ; -6 -2 | fn -4+54*(x^3/3-x^2/2-6*x+13.5)/125 ; 3 7 | pt -2,5 n (−2, 5) | pt 3,-4 s (3, −4) | step 2 2]]",
+       "c": "The solid parts go up from left to right."
       },
       {
        "w": "It rises up to $x = -2$, falls to $x = 3$, then rises.",

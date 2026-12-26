@@ -319,8 +319,8 @@ window.UNITS.p2={
          "y": "Reaching term $n$ from term $1$ takes $n - 1$ equal steps."
         },
         {
-         "f": "[[plot -1 6 -6 70 | dots 1,5 2,9 3,13 4,17 | open 1,64 2,48 3,36 4,27 | xl term number | yl term | step 1 10]]",
-         "c": "Solid points: the first sequence lies on a line. Open points: the second one curves."
+         "f": "[[plot -1 6 -6 70 | dots 1,5 2,9 3,13 4,17 | open 1,64 2,48 3,36 4,27 | tag 3,13 se + d | tag 3,36 ne × r | xl term number | yl term | step 1 10]]",
+         "c": "Let $d$ be the common difference and let $r$ be the common ratio. Solid points: the first sequence lies on a line. Open points: the second one curves."
         },
         {
          "w": "Second: ratios $\\dfrac{48}{64} = \\dfrac{36}{48} = \\dfrac34$, so it is geometric with $r = \\dfrac34$.",
@@ -824,8 +824,8 @@ window.UNITS.p2={
        "p": "The value at $0$ is the coefficient, and the ratio over two steps gives the square of the base."
       },
       {
-       "f": "[[plot -1.5 3 -5 60 | fn 5*3^x | pt 0,5 nw (0, 5) | pt 2,45 nw (2, 45) | pt 1,15 se (1, ?) | step 1 10]]",
-       "c": "From $x = 0$ to $x = 2$ the value is multiplied by $b$ twice."
+       "f": "[[plot -1.5 3 -5 60 | fn 5*3^x | pt 0,5 nw (0, 5) | pt 2,45 nw (2, 45) | pt 1,15 se (1, 5b) | step 1 10]]",
+       "c": "Let $b$ be the factor for each step. From $x = 0$ to $x = 2$ the value is multiplied by $b$ twice."
       },
       {
        "w": "$b^2 = \\dfrac{45}{5} = 9$, so $b = 3$",
@@ -1629,8 +1629,8 @@ window.UNITS.p2={
        "y": "Its rate of change is a multiple of $b^x$ that keeps rising when $a > 0$, and a negative $a$ turns the graph over."
       },
       {
-       "f": "[[plot -2 4 -2 14 | fn 2*(1/3)^x | pt 0,2 ne (0, 2) | step 1 2]]",
-       "c": "The graph of $y = 2\\left(\\dfrac13\\right)^x$ falls and bends upward."
+       "f": "[[plot -2 4 -2 14 | fn 2*(1/3)^x | pt 0,2 ne (0, 2) | tag 2,6 n a = 2, b = ⅓ | step 1 2]]",
+       "c": "Let $a$ be the value at $0$ and let $b$ be the factor. The graph of $y = 2\\left(\\dfrac13\\right)^x$ falls and bends upward."
       },
       {
        "k": "The values $2, \\dfrac23, \\dfrac29$ drop by smaller amounts."

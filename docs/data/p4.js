@@ -220,6 +220,10 @@ window.UNITS.p4={
        "p": "Find $\\sin B$ and test both angles with that sine."
       },
       {
+       "f": "[[geo auto 300 150 | poly 0,0 9.93,0 6.93,4 | seg 6.93,4 3.93,0 | ang 0,0 9.93,0 6.93,4 30° | side 0,0 6.93,4 8 | side 6.93,4 9.93,0 5 | tag 5.5,2 e 5 | tag 0,0 sw A | tag 3.93,0 s B | tag 9.93,0 se B | tag 6.93,4 n C]]",
+       "c": "The side of $5$ can swing to two places on the base."
+      },
+      {
        "w": "$\\sin B = \\dfrac{8\\sin 30^\\circ}{5} = 0.8$, so $B \\approx 53^\\circ$ or $127^\\circ$",
        "r": "Both leave room for angle $C$.",
        "rules": [
@@ -419,6 +423,10 @@ window.UNITS.p4={
        "sol": [
         {
          "p": "Drop a height from the tree to the bank."
+        },
+        {
+         "f": "[[geo auto 230 210 | poly 0,0 200,0 131.8,168.7 | dash 131.8,0 131.8,168.7 | rt 131.8,0 200,0 131.8,168.7 | side 0,0 131.8,168.7 214 m | ang 0,0 200,0 131.8,168.7 52° | tag 131.8,75 e ? | tag 0,0 sw A | tag 200,0 se B | tag 131.8,168.7 n C]]",
+         "c": "The width is the side opposite $52^\\circ$ in the left right triangle."
         },
         {
          "w": "Width $= AC\\sin 52^\\circ$",
@@ -637,6 +645,10 @@ window.UNITS.p4={
          "p": "The single case is when $BC$ just reaches the line $AB$."
         },
         {
+         "f": "[[geo auto 250 170 | poly 0,0 8.19,0 8.19,5.74 | rt 8.19,0 0,0 8.19,5.74 | side 0,0 8.19,5.74 10 | side 8.19,5.74 8.19,0 a | ang 0,0 8.19,0 8.19,5.74 35° | tag 0,0 sw A | tag 8.19,0 se B | tag 8.19,5.74 n C]]",
+         "c": "The shortest side that reaches the base meets it at a right angle."
+        },
+        {
          "w": "$a = 10\\sin 35^\\circ$",
          "r": "The height from $C$ to the line.",
          "m": "M1",
@@ -712,6 +724,10 @@ window.UNITS.p4={
        "p": "Magnitude is the length of the arrow."
       },
       {
+       "f": "[[geo auto 230 200 | arr -10.4,0 10.45,0 | arr 0,-10.4 0,10.45 | tag 10.45,0 e x | tag 0,10.45 n y | poly 0,0 -6,0 -6,8 | rt -6,0 0,0 -6,8 | dot -6,8 | tag -3,0 s 6 | tag -6,4 w 8 | tag -3,4 ne ?]]",
+       "c": "The magnitude is the hypotenuse."
+      },
+      {
        "w": "$\\sqrt{(-6)^2 + 8^2} = 10$",
        "r": "Square, add and take the root.",
        "rules": [
@@ -774,6 +790,10 @@ window.UNITS.p4={
         ]
        ],
        "y": "Following one arrow and then the other adds the steps in each direction."
+      },
+      {
+       "f": "[[plot -2 8 -4 4 | grid | arr 0,0 6,-2 | arr 6,-2 1,2 | arr 0,0 1,2 | tag 3,-1 s 2⟨3, −1⟩ | tag 3.6,0.1 ne ⟨−5, 4⟩ | tag 1,2 nw ⟨1, 2⟩]]",
+       "c": "Place the second arrow at the tip of the first. The sum goes from the start to the end."
       },
       {
        "k": "The first components give $6 - 5$ and the second $-2 + 4$."
@@ -873,6 +893,10 @@ window.UNITS.p4={
        "p": "A unit vector has length one in the same direction."
       },
       {
+       "f": "[[plot -2 6 -5 1 | grid | arr 0,0 3,-4 | arr 0,0 0.6,-0.8 | tag -0.1,-1.3 w length 1 | tag 1.9,-2.4 ne length 5]]",
+       "c": "Divide by the length $5$ to get an arrow of length $1$ in the same direction."
+      },
+      {
        "w": "$\\dfrac15\\langle 3, -4\\rangle$",
        "r": "Divide by the magnitude.",
        "rules": [
@@ -925,6 +949,10 @@ window.UNITS.p4={
        "p": "Test the angle with the dot product."
       },
       {
+       "f": "[[plot -7 5 -2 7 | grid | arr 0,0 2,5 | arr 0,0 -5,2 | tag 2,5 ne u | tag -5,2 nw v | tag -0.3,1 w ?]]",
+       "c": "Check the angle between the two arrows."
+      },
+      {
        "w": "$2(-5) + 5(2) = 0$",
        "r": "Multiply matching parts and add.",
        "rules": [
@@ -956,6 +984,10 @@ window.UNITS.p4={
        "sol": [
         {
          "p": "Each length comes from its two components."
+        },
+        {
+         "f": "[[geo auto 230 200 | arr -15.6,0 15.65,0 | arr 0,-15.6 0,15.65 | tag 15.65,0 e x | tag 0,15.65 n y | poly 0,0 5,0 5,-12 | rt 5,0 0,0 5,-12 | dot 5,-12 | tag 2.5,0 n 5 | tag 5,-6 e −12 | tag 2.5,-6 sw ?]]",
+         "c": "The components are the legs of a right triangle."
         },
         {
          "w": "$|\\vec u| = \\sqrt{25 + 144} = 13$",
@@ -1001,6 +1033,10 @@ window.UNITS.p4={
           ]
          ],
          "y": "Following one arrow and then the other adds the steps in each direction."
+        },
+        {
+         "f": "[[plot -8 7 -14 2 | grid | arr 0,0 5,-12 | arr 5,-12 -1,-4 | arr 0,0 -1,-4 | tag 2.8,-6 ne u | tag 1.6,-7.4 sw 2v | tag -1,-4 w u + 2v | step 1 2]]",
+         "c": "The sum goes from the start of the first arrow to the tip of the second."
         },
         {
          "w": "$\\sqrt{1 + 16} = \\sqrt{17}$",
@@ -1070,6 +1106,10 @@ window.UNITS.p4={
        "sol": [
         {
          "p": "The components give a tangent."
+        },
+        {
+         "f": "[[geo auto 220 170 | poly 0,0 12,0 12,9 | rt 12,0 0,0 12,9 | side 12,0 0,0 12 N | side 12,9 12,0 9 N | side 0,0 12,9 15 N | ang 0,0 12,0 12,9 θ]]",
+         "c": "Let $\\theta$ be the angle from east."
         },
         {
          "w": "$\\tan\\theta = \\dfrac{9}{12}$, where $\\theta$ is the angle from east",
@@ -2011,6 +2051,10 @@ window.UNITS.p4={
        "p": "The conjugate reflects the number in the real axis."
       },
       {
+       "f": "[[geo auto 230 230 | arr -4.05,0 4.05,0 | arr 0,-4.05 0,4.05 | tag 4.05,0 e Re | tag 0,4.05 n Im | arr 0,0 3,-2 | dot 3,-2 | tag 3,-2 se 3 − 2i | arr 0,0 3,2 | dot 3,2 | tag 3,2 ne ?]]",
+       "c": "The conjugate is the mirror image in the real axis."
+      },
+      {
        "w": "$\\overline{3 - 2i} = 3 + 2i$",
        "r": "Flip the sign of the imaginary part.",
        "rules": [
@@ -2360,6 +2404,10 @@ window.UNITS.p4={
          "p": "Compute each side separately."
         },
         {
+         "f": "[[geo auto 230 230 | arr -4.05,0 4.05,0 | arr 0,-4.05 0,4.05 | tag 4.05,0 e Re | tag 0,4.05 n Im | arr 0,0 1,-3 | dot 1,-3 | tag 1,-3 e 1 − 3i | dash 1,0 1,-3 | tag 0.5,0 n 1 | tag 1,-1.5 e 3 | tag 0.75,-2.4 w ?]]",
+         "c": "The modulus is the hypotenuse."
+        },
+        {
          "w": "$|z| = \\sqrt{10}$",
          "r": "Length of the answer.",
          "m": "M1"
@@ -2476,6 +2524,10 @@ window.UNITS.p4={
        "sol": [
         {
          "p": "Divide lengths and subtract angles."
+        },
+        {
+         "f": "[[geo auto 230 230 | arr -4.676,0 4.676,0 | arr 0,-4.676 0,4.676 | tag 4.676,0 e Re | tag 0,4.676 n Im | arr 0,0 -3.464,2 | dot -3.464,2 | tag -3.464,2 nw z₁ | arr 0,0 1,1.732 | dot 1,1.732 | tag 1,1.732 ne z₂]]",
+         "c": "The lengths are $4$ and $2$. The angles are $\\dfrac{5\\pi}{6}$ and $\\dfrac{\\pi}{3}$."
         },
         {
          "w": "$\\dfrac42\\left(\\cos\\left(\\dfrac{5\\pi}{6} - \\dfrac\\pi3\\right) + i\\sin\\left(\\dfrac{5\\pi}{6} - \\dfrac\\pi3\\right)\\right)$",
@@ -2630,6 +2682,10 @@ window.UNITS.p4={
        "p": "Expand first, then cancel one factor of $h$."
       },
       {
+       "f": "[[plot -1 4 -1 11 | fn x^2 | seg 1,1 3,9 -- | guide 1,1 3,1 | guide 3,1 3,9 | pt 1,1 nw (x, x²) | pt 3,9 nw (x + h, (x + h)²) | tag 2,1 s h | step 1 2]]",
+       "c": "The difference quotient is the slope of the line through the two points."
+      },
+      {
        "w": "$\\dfrac{2xh + h^2}{h} = 2x + h$",
        "r": "Cancel the common factor.",
        "rules": [
@@ -2680,6 +2736,10 @@ window.UNITS.p4={
      "sol": [
       {
        "p": "Watch the signs when subtracting $f(x)$."
+      },
+      {
+       "f": "[[plot -1 5 -7 9 | line 3,-5 | guide 1,-2 3,-2 | guide 3,-2 3,4 | dots 1,-2 3,4 | tag 2,-2 s h | tag 3,1 e 3h | step 1 2]]",
+       "c": "On a line the slope is the same between any two points."
       },
       {
        "w": "$\\dfrac{3x + 3h - 5 - 3x + 5}{h} = 3$",
@@ -2992,6 +3052,10 @@ window.UNITS.p4={
          "m": "A1"
         },
         {
+         "f": "[[plot -1 5 -6 16 | fn 2*x^2-5*x+1 | dash 7,-17 | pt 3,4 se (3, 4) | step 1 2]]",
+         "c": "As $h$ gets small, the line through the two points turns into the dashed line at $x = 3$."
+        },
+        {
          "w": "It is the rate of change of $f$ at $x = 3$",
          "r": "State the meaning.",
          "m": "R1"
@@ -3061,6 +3125,10 @@ window.UNITS.p4={
        "sol": [
         {
          "p": "Think about the signs of the factors."
+        },
+        {
+         "f": "[[plot -3 7 -1 8 | fn 5/(x+2) ; -1.375 7 | vd -2 | seg 0,2.5 3,1 -- | guide 0,1 0,2.5 | guide 0,1 3,1 | dots 0,2.5 3,1 | tag 1.5,1 s h]]",
+         "c": "The curve falls, so the line between any two points of this branch falls."
         },
         {
          "w": "Both factors in the denominator are positive",
@@ -3158,6 +3226,10 @@ window.UNITS.p4={
          "w": "$\\dfrac{1}{\\sqrt{4.01} + 2} \\approx 0.2498$",
          "r": "Evaluate with the small change.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 9 -1 4 | fn sqrt(x) ; 0 9 | dash 0.25,1 | pt 4,2 se (4, 2)]]",
+         "c": "The dashed line shows the slope of the curve at $x = 4$."
         },
         {
          "w": "As $h \\to 0$ it tends to $\\dfrac{1}{2 + 2}$",
@@ -3451,6 +3523,10 @@ window.UNITS.p4={
    "sol": [
     {
      "p": "Subtract before dividing."
+    },
+    {
+     "f": "[[plot -1 5 -5 7 | line -2,5 | guide 1,3 3,3 | guide 3,3 3,-1 | dots 1,3 3,-1 | tag 2,3 n h | tag 3,1 e −2h | step 1 2]]",
+     "c": "On a line the slope is the same between any two points."
     },
     {
      "w": "$\\dfrac{-2h}{h} = -2$",
@@ -3883,6 +3959,10 @@ window.UNITS.p4={
        "m": "A1"
       },
       {
+       "f": "[[plot -1 3.4 -3 24 | fn 3*x^2-x | seg 2,10 2.5,16.25 -- | guide 2,10 2.5,10 | guide 2.5,10 2.5,16.25 | pt 2,10 nw (2, 10) | pt 2.5,16.25 nw (2.5, 16.25) | tag 2.25,10 s h | step 1 4]]",
+       "c": "The two inputs are $h = 0.5$ apart."
+      },
+      {
        "w": "$6(2) + 3(0.5) - 1 = 12.5$",
        "r": "Work out the value.",
        "m": "A1",
@@ -4189,6 +4269,10 @@ window.UNITS.p4={
        "y": "It measures how far the two arrows point the same way, so $0$ means they are perpendicular."
       },
       {
+       "f": "[[geo auto 230 230 | arr -4.05,0 4.05,0 | arr 0,-4.05 0,4.05 | tag 4.05,0 e Re | tag 0,4.05 n Im | arr 0,0 3,3 | dot 3,3 | tag 3,3 ne z | arr 0,0 1,1 | dot 1,1 | tag 1,1 se w]]",
+       "c": "Both arrows point the same way."
+      },
+      {
        "w": "$\\cos\\theta = \\dfrac{6}{\\sqrt{18}\\sqrt2} = 1$, where $\\theta$ is the angle",
        "r": "Divide by the lengths.",
        "m": "A1"
@@ -4345,6 +4429,10 @@ window.UNITS.p4={
    "sol": [
     {
      "p": "Use the dot product and the two lengths."
+    },
+    {
+     "f": "[[geo auto 230 190 | arr -0.8,0 5,0 | arr 0,-0.8 0,3.8 | tag 5,0 e x | tag 0,3.8 n y | arr 0,0 4,0 | arr 0,0 3,3 | ang 0,0 4,0 3,3 θ | tag 3,3 ne ⟨3, 3⟩ | tag 3.4,0 s ⟨4, 0⟩]]",
+     "c": "Let $\\theta$ be the angle between the arrows."
     },
     {
      "w": "$\\cos\\theta = \\dfrac{12}{4\\cdot 3\\sqrt2} = \\dfrac{\\sqrt2}{2}$, where $\\theta$ is the angle",
@@ -4860,6 +4948,10 @@ window.UNITS.p4={
        "p": "Length of the answer."
       },
       {
+       "f": "[[geo auto 230 230 | arr -8.1,0 8.1,0 | arr 0,-8.1 0,8.1 | tag 8.1,0 e Re | tag 0,8.1 n Im | arr 0,0 6,-4 | dot 6,-4 | tag 6,-4 se I | dash 6,0 6,-4 | tag 3,0 n 6 | tag 6,-2 e 4]]",
+       "c": "The modulus is the hypotenuse."
+      },
+      {
        "w": "$\\sqrt{36 + 16}$",
        "r": "Square the parts.",
        "m": "M1"
@@ -4943,6 +5035,10 @@ window.UNITS.p4={
        "w": "The limit is $3x^2 - 1$",
        "r": "Let $h$ vanish.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -2 2 -2 2 | fn x^3-x | seg -1.1,0.385 -0.05,0.385 -- | seg 0.05,-0.385 1.1,-0.385 -- | dots -0.577,0.385 0.577,-0.385 | step 1 1]]",
+       "c": "The curve is flat at the two turning points."
       },
       {
        "w": "$x = \\pm\\dfrac{1}{\\sqrt3}$",
@@ -5058,6 +5154,10 @@ window.UNITS.p4={
      "sol": [
       {
        "p": "Write each point as a vector and subtract."
+      },
+      {
+       "f": "[[geo auto 300 180 | arr -20,0 245,0 | arr 0,-20 0,160 | tag 245,0 e x | tag 0,160 n y | seg 0,0 65.8,134.8 | arr 210,0 65.8,134.8 | ang 0,0 210,0 65.8,134.8 64° | side 0,0 65.8,134.8 150 | tag 0,0 sw O | tag 210,0 s B | tag 65.8,134.8 n A]]",
+       "c": "The vector goes from $B$ to $A$, so it points left and up."
       },
       {
        "w": "$\\vec B = \\langle 210, 0\\rangle$ and $\\vec A = \\langle 150\\cos 64^\\circ, 150\\sin 64^\\circ\\rangle$",
@@ -5241,6 +5341,10 @@ window.UNITS.p4={
        "p": "Find the length and the angle."
       },
       {
+       "f": "[[geo auto 230 200 | arr -2.252,0 2.302,0 | arr 0,-2.252 0,2.302 | tag 2.302,0 e x | tag 0,2.302 n y | poly 0,0 1,0 1,1.732 | rt 1,0 0,0 1,1.732 | dot 1,1.732 | tag 0.5,0 s 1 | tag 1,0.866 e √3 | tag 0.5,0.866 nw r]]",
+       "c": "Let $r$ be the modulus. It is the hypotenuse."
+      },
+      {
        "w": "$r = 2$",
        "r": "Modulus.",
        "m": "A1"
@@ -5321,6 +5425,10 @@ window.UNITS.p4={
      "sol": [
       {
        "p": "Test with the dot product."
+      },
+      {
+       "f": "[[geo auto 230 230 | arr -2.338,0 2.338,0 | arr 0,-2.338 0,2.338 | tag 2.338,0 e Re | tag 0,2.338 n Im | arr 0,0 1,1.732 | dot 1,1.732 | tag 1,1.732 ne z | arr 0,0 1.732,-1 | dot 1.732,-1 | tag 1.732,-1 se z/i]]",
+       "c": "Dividing by $i$ turns the arrow a quarter turn clockwise."
       },
       {
        "w": "$\\langle 1, \\sqrt3\\rangle\\cdot\\langle\\sqrt3, -1\\rangle = \\sqrt3 - \\sqrt3 = 0$",

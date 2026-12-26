@@ -49,6 +49,10 @@ window.UNITS.p3={
        "p": "Move by whole periods back to a known input."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 0.667,-0.15 0.667,0.15 | seg 1.333,-0.15 1.333,0.15 | name 1.333,-0.65 2 | seg 2,-0.15 2,0.15 | seg 2.667,-0.15 2.667,0.15 | name 2.667,-0.65 4 | seg 3.333,-0.15 3.333,0.15 | seg 4,-0.15 4,0.15 | name 4,-0.65 6 | seg 4.667,-0.15 4.667,0.15 | seg 5.333,-0.15 5.333,0.15 | name 5.333,-0.65 8 | seg 6,-0.15 6,0.15 | seg 6.667,-0.15 6.667,0.15 | name 6.667,-0.65 10 | seg 7.333,-0.15 7.333,0.15 | seg 8,-0.15 8,0.15 | name 8,-0.65 12 | seg 8.667,-0.15 8.667,0.15 | seg 9.333,-0.15 9.333,0.15 | name 9.333,-0.65 14 | seg 10,-0.15 10,0.15 | seg 10.667,-0.15 10.667,0.15 | name 10.667,-0.65 16 | seg 11.333,-0.15 11.333,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 18 | arr 11.333,0.75 8,0.75 | name 9.667,1.25 −5 | arr 8,1.9 4.667,1.9 | name 6.333,2.4 −5 | dash 8,0.75 8,1.9 | arr 4.667,3.05 1.333,3.05 | name 3,3.55 −5 | dash 4.667,1.9 4.667,3.05 | dot 11.333,0 | dot 1.333,0]]",
+       "c": "Step back by whole periods until the input is known."
+      },
+      {
        "w": "$17 - 3(5) = 2$, so $f(17) = f(2) = 7$",
        "r": "Remove three full periods.",
        "rules": [
@@ -99,6 +103,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "The period is the shortest time after which the motion repeats."
+      },
+      {
+       "f": "[[plot -5 90 -4 46 | fn 21-18*cos(0.15708*x) ; 0 85 | dots 20,39 60,39 | arr 20,42 60,42 | arr 60,42 20,42 | tag 40,42 n one turn | xl t (s) | yl height | step 10 10]]",
+       "c": "One example of the height. One period is the time from one top to the next."
       },
       {
        "w": "One turn takes $40$ seconds",
@@ -153,6 +161,10 @@ window.UNITS.p3={
        "p": "Find the horizontal distance between matching points of the pattern."
       },
       {
+       "f": "[[plot -1 13 -3 3 | seg 0,0 1,2 -- | seg 1,2 3,-2 -- | seg 3,-2 5,2 -- | seg 5,2 7,-2 -- | seg 7,-2 9,2 -- | seg 9,2 11,-2 -- | seg 11,-2 12,0 -- | dots 1,2 5,2 9,2 | arr 1,2.4 5,2.4 | arr 5,2.4 1,2.4 | tag 3,2.4 n ? | step 2 1]]",
+       "c": "Measure from one top to the next."
+      },
+      {
        "w": "Tops at $x = 1, 5, 9$ are $4$ apart",
        "r": "Compare two matching points.",
        "rules": [
@@ -203,6 +215,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "Maxima repeat once per period."
+      },
+      {
+       "f": "[[plot -1 13 -1.6 2 | fn cos(1.0472*(x-2)) ; 0 12.5 | pt 2,1 n 2 | pt 8,1 n ? | arr 2.6,1 7.4,1 | tag 5,1 n 6 | step 1 1]]",
+       "c": "One example. The next maximum is one period later."
       },
       {
        "w": "$2 + 6 = 8$",
@@ -290,6 +306,10 @@ window.UNITS.p3={
          "p": "Remove whole periods until the input is between $0$ and $3$."
         },
         {
+         "f": "[[plot -0.6 15 -3 4 | dots 0,1 1,3 2,0 3,-2 4,1 5,3 6,0 7,-2 8,1 9,3 10,0 11,-2 12,1 13,3 14,0 | open 9,3 14,0 | vd 4 | vd 8 | vd 12 | step 1 1]]",
+         "c": "The four values repeat in every block. The open points are $f(9)$ and $f(14)$."
+        },
+        {
          "w": "$f(9) = f(1) = 3$",
          "r": "Subtract two periods.",
          "m": "A1"
@@ -320,6 +340,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Add whole periods to reach the known inputs."
+        },
+        {
+         "f": "[[plot -8.6 4.6 -3 4 | dots -8,1 -7,3 -6,0 -5,-2 -4,1 -3,3 -2,0 -1,-2 0,1 1,3 2,0 3,-2 | open -3,3 -6,0 | vd -4 | vd -8 | step 1 1]]",
+         "c": "The same block repeats to the left. The open points are $f(-3)$ and $f(-6)$."
         },
         {
          "w": "$f(-3) = f(1) = 3$",
@@ -586,6 +610,10 @@ window.UNITS.p3={
          "p": "Find where one cycle peaks, then add periods."
         },
         {
+         "f": "[[plot -1 25 -1 6 | fn 2*x-x^2/4 ; 0 8 | fn 2*(x-8)-(x-8)^2/4 ; 8 16 | fn 2*(x-16)-(x-16)^2/4 ; 16 24 | ha 4 | step 4 1]]",
+         "c": "The same arch repeats every $8$. Find the top of the first arch."
+        },
+        {
          "w": "On one cycle the maximum of $2x - x^2/4$ is at $x = 4$",
          "r": "Use the vertex.",
          "m": "M1",
@@ -683,6 +711,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "On the unit circle the coordinates are cosine and sine."
+      },
+      {
+       "f": "[[geo auto 230 200 | arr -5.2,0 5.25,0 | arr 0,-5.2 0,5.25 | tag 5.25,0 e x | tag 0,5.25 n y | poly 0,0 -3,0 -3,4 | rt -3,0 0,0 -3,4 | dot -3,4 | tag -1.5,0 s −⅗ | tag -3,2 w ⅘ | tag -1.5,2 ne 1]]",
+       "c": "The coordinates give the two legs."
       },
       {
        "w": "$\\tan\\theta = \\dfrac{y}{x} = -\\dfrac43$",
@@ -789,6 +821,10 @@ window.UNITS.p3={
        "p": "Compare the angle with the quarter turns."
       },
       {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.707,-0.707 | pt 0.707,-0.707 se 7π/4 | seg 0,0 0,-1 | pt 0,-1 se 3π/2]]",
+       "c": "The angle is between $\\dfrac{3\\pi}{2}$ and a full turn."
+      },
+      {
        "w": "$\\dfrac{3\\pi}{2} < \\dfrac{7\\pi}{4} < 2\\pi$",
        "r": "Place the angle between quarter turns.",
        "rules": [
@@ -841,6 +877,10 @@ window.UNITS.p3={
        "p": "Radians measure arc length in radii."
       },
       {
+       "f": "[[geo auto 220 200 | poly 0,0 5,0 4.989,0.333 4.956,0.665 4.9,0.993 4.823,1.318 4.725,1.636 4.605,1.947 4.465,2.25 4.306,2.542 4.127,2.823 3.929,3.092 3.715,3.347 3.484,3.587 3.237,3.811 2.976,4.018 2.702,4.207 2.415,4.378 2.118,4.529 1.812,4.66 1.497,4.771 1.176,4.86 0.85,4.927 0.52,4.973 0.187,4.996 -0.146,4.998 -0.479,4.977 -0.809,4.934 -1.136,4.869 -1.458,4.783 -1.773,4.675 -2.081,4.546 -2.379,4.398 -2.667,4.23 -2.943,4.042 -3.205,3.837 -3.454,3.615 -3.687,3.377 | side 5,0 0,0 5 cm | tag 1.812,4.66 ne 12 cm | ang 0,0 5,0 -3.687,3.377 θ]]",
+       "c": "Let $\\theta$ be the central angle. The arc is $2.4$ times as long as the radius."
+      },
+      {
        "w": "$\\theta = \\dfrac{12}{5} = 2.4$",
        "r": "Divide the arc by the radius.",
        "rules": [
@@ -891,6 +931,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "Coterminal angles differ by whole turns."
+      },
+      {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.5,-0.866 | pt 0.5,-0.866 se −π/3 | dash 0.5,-0.866 0.5,0]]",
+       "c": "One more full turn ends at the same point."
       },
       {
        "w": "$-\\dfrac{\\pi}{3} + 2\\pi = \\dfrac{5\\pi}{3}$",
@@ -1021,6 +1065,10 @@ window.UNITS.p3={
          "y": "A full turn has arc length $2\\pi r$, which is $2\\pi$ radii."
         },
         {
+         "f": "[[geo auto 230 230 | circ 0,0 6 | arr -8,0 8.05,0 | arr 0,-8 0,8.05 | tag 8.05,0 e x | tag 0,8.05 n y | seg 0,0 6,0 | seg 0,0 0,6 | dot 6,0 | dot 0,6 | tag 6,0 ne 6 | tag 4.24,4.24 ne arc 3π | tag 0,6 nw ?]]",
+         "c": "A quarter turn starts on the $x$-axis and ends on the $y$-axis."
+        },
+        {
          "w": "$(0, 6)$",
          "r": "Read the coordinates at a quarter turn.",
          "m": "A1"
@@ -1038,6 +1086,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "That position is a half turn."
+        },
+        {
+         "f": "[[geo auto 230 230 | circ 0,0 6 | arr -8,0 8.05,0 | arr 0,-8 0,8.05 | tag 8.05,0 e x | tag 0,8.05 n y | dot 6,0 | dot -6,0 | tag 4.1,0 n (6, 0) | tag -6,0 nw (−6, 0) | tag 0,6 ne half turn]]",
+         "c": "From $(6, 0)$ to $(-6, 0)$ is half of the circle."
         },
         {
          "w": "$\\theta = \\pi$",
@@ -1083,6 +1135,10 @@ window.UNITS.p3={
           ]
          ],
          "y": "Scaling the unit circle by $r$ scales both coordinates."
+        },
+        {
+         "f": "[[geo auto 230 230 | circ 0,0 6 | arr -8,0 8.05,0 | arr 0,-8 0,8.05 | tag 8.05,0 e x | tag 0,8.05 n y | seg 0,0 0,-6 | dot 0,-6 | tag 0,-6 se (0, −6)]]",
+         "c": "The lowest point is three quarter turns from the start."
         },
         {
          "w": "$\\theta = \\dfrac{3\\pi}{2}$",
@@ -1342,6 +1398,10 @@ window.UNITS.p3={
        "p": "Find the reference angle and the quadrant."
       },
       {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.5,0.866 | pt -0.5,0.866 nw 2π/3 | dash -0.5,0.866 -0.5,0 | ang 0,0 -0.5,0.866 -1,0 π/3]]",
+       "c": "The cosine is the $x$-coordinate, which is negative here."
+      },
+      {
        "w": "$\\cos\\dfrac{2\\pi}{3} = -\\cos\\dfrac\\pi3 = -\\dfrac12$",
        "r": "Apply the sign for quadrant II.",
        "rules": [
@@ -1392,6 +1452,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "Quadrant III has negative sine."
+      },
+      {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.707,-0.707 | pt -0.707,-0.707 sw 5π/4 | dash -0.707,-0.707 -0.707,0 | ang 0,0 -1,0 -0.707,-0.707 π/4]]",
+       "c": "The sine is the height, which is negative here."
       },
       {
        "w": "$\\sin\\dfrac{5\\pi}{4} = -\\sin\\dfrac\\pi4$",
@@ -1446,6 +1510,10 @@ window.UNITS.p3={
        "p": "The reference angle is the gap to the nearest part of the $x$-axis."
       },
       {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.866,-0.5 | pt 0.866,-0.5 se 11π/6 | dash 0.866,-0.5 0.866,0 | ang 0,0 0.866,-0.5 1,0 ?]]",
+       "c": "The reference angle is measured to the $x$-axis."
+      },
+      {
        "w": "$2\\pi - \\dfrac{11\\pi}{6} = \\dfrac\\pi6$, and quadrant IV",
        "r": "Measure to the axis.",
        "rules": [
@@ -1498,6 +1566,10 @@ window.UNITS.p3={
        "p": "Positive cosine with negative sine means quadrant IV."
       },
       {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.866,0.5 | pt 0.866,0.5 ne π/6 | dash 0.866,0.5 0.866,0 | seg 0,0 0.866,-0.5 | pt 0.866,-0.5 se ? | dash 0.866,-0.5 0.866,0]]",
+       "c": "Two points have this $x$-coordinate. Only the lower one has a negative height."
+      },
+      {
        "w": "Reference $\\dfrac\\pi6$ in quadrant IV gives $\\dfrac{11\\pi}{6}$",
        "r": "Combine the two facts.",
        "rules": [
@@ -1548,6 +1620,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "Tangent has period $\\pi$."
+      },
+      {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.5,-0.866 | pt -0.5,-0.866 sw 4π/3 | dash -0.5,-0.866 -0.5,0 | ang 0,0 -1,0 -0.5,-0.866 π/3]]",
+       "c": "Both coordinates are negative, so the tangent is positive."
       },
       {
        "w": "$\\tan\\dfrac{4\\pi}{3} = \\tan\\dfrac\\pi3 = \\sqrt3$",
@@ -1784,6 +1860,10 @@ window.UNITS.p3={
          "y": "The outputs repeat in the same order after every $p$ units."
         },
         {
+         "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.5,0.866 | pt 0.5,0.866 ne π/3 | dash 0.5,0.866 0.5,0]]",
+         "c": "After three full turns the point is at $\\dfrac{\\pi}{3}$."
+        },
+        {
          "w": "$\\dfrac12$",
          "r": "Work out the value.",
          "m": "A1"
@@ -1816,6 +1896,10 @@ window.UNITS.p3={
          "y": "A full turn has arc length $2\\pi r$, which is $2\\pi$ radii."
         },
         {
+         "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.707,0.707 | pt -0.707,0.707 nw 3π/4 | dash -0.707,0.707 -0.707,0 | ang 0,0 -0.707,0.707 -1,0 π/4]]",
+         "c": "The height is positive."
+        },
+        {
          "w": "$\\dfrac{\\sqrt2}{2}$",
          "r": "Quadrant II, sine positive.",
          "m": "A1"
@@ -1838,6 +1922,10 @@ window.UNITS.p3={
          "w": "$\\dfrac{29\\pi}{6} - 4\\pi = \\dfrac{5\\pi}{6}$",
          "r": "Subtract two turns.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.866,0.5 | pt -0.866,0.5 nw 5π/6 | dash -0.866,0.5 -0.866,0 | ang 0,0 -0.866,0.5 -1,0 π/6]]",
+         "c": "The sine is the height of this point."
         },
         {
          "w": "$\\sin\\dfrac{5\\pi}{6} = \\dfrac12$",
@@ -2025,6 +2113,10 @@ window.UNITS.p3={
        "p": "Sine is the $y$-coordinate on the unit circle."
       },
       {
+       "f": "[[plot -0.5 13.2 -1.5 1.5 | fn sin(x) ; 0 12.5664 | ha 1 | ha -1 | vd 6.2832 | pix 2 | step 1 1]]",
+       "c": "The wave stays between the dashed lines and then repeats."
+      },
+      {
        "w": "$-1 \\le \\sin x \\le 1$ and one turn is $2\\pi$",
        "r": "Read both from the circle.",
        "rules": [
@@ -2075,6 +2167,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "Picture the $x$-coordinate as the angle turns."
+      },
+      {
+       "f": "[[plot -0.5 6.8 -1.5 1.5 | fn cos(x) ; 3.141592653589793 6.2832 | fd cos(x) ; 0 6.2832 | dots 3.1416,-1 6.2832,1 | pix 2 | step 1 1]]",
+       "c": "The solid part goes up from left to right."
       },
       {
        "w": "$\\cos x$ goes from $-1$ to $1$ on $(\\pi, 2\\pi)$",
@@ -2129,6 +2225,10 @@ window.UNITS.p3={
        "p": "Sine and cosine differ in where a cycle starts."
       },
       {
+       "f": "[[plot -0.5 6.8 -1.5 1.5 | fn cos(x) ; 0 6.2832 | pt 0,1 ne start | pix 2 | step 1 1]]",
+       "c": "Look at the height where $x = 0$."
+      },
+      {
        "w": "At $x = 0$ the height is $1$, so it is $y = \\cos x$",
        "r": "Read the starting point.",
        "rules": [
@@ -2181,6 +2281,10 @@ window.UNITS.p3={
        "p": "Look at which way the curve bends."
       },
       {
+       "f": "[[plot -0.5 6.8 -1.5 1.5 | fn sin(x) ; 0 3.141592653589793 | fd sin(x) ; 0 6.2832 | dots 0,0 3.1416,0 | pix 2 | step 1 1]]",
+       "c": "The solid part bends downward."
+      },
+      {
        "w": "The hump from $0$ to $\\pi$ curves downward",
        "r": "Identify the upper arch.",
        "rules": [
@@ -2231,6 +2335,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "Count the crossings of a horizontal line."
+      },
+      {
+       "f": "[[plot -0.5 13.2 -1.5 1.5 | fn sin(x) ; 0 12.5664 | ha -0.3333 | dots 3.4814,-0.3333 5.9433,-0.3333 9.7646,-0.3333 12.2265,-0.3333 | pix 2 | step 1 1]]",
+       "c": "Count where the wave meets the dashed line."
       },
       {
        "w": "Two solutions in $(\\pi, 2\\pi)$ and two in $(3\\pi, 4\\pi)$",
@@ -2358,6 +2466,10 @@ window.UNITS.p3={
          "y": "The interval says for which inputs it happens, and the graph changes direction only at a turning point."
         },
         {
+         "f": "[[plot -0.5 6.8 -1.5 1.5 | fn sin(x) ; 0 1.5707963267948966 | fd sin(x) ; 0 6.2832 | dots 0,0 1.5708,1 | pix 2 | step 1 1]]",
+         "c": "The solid part is above the axis and still rising."
+        },
+        {
          "w": "Above and rising on $\\left(0, \\dfrac\\pi2\\right)$",
          "r": "It peaks at $\\tfrac\\pi2$.",
          "m": "A1"
@@ -2375,6 +2487,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Use the key values at the ends."
+        },
+        {
+         "f": "[[plot -0.5 6.8 -1.5 1.5 | fn sin(x) ; 0 6.2832 | seg 0,0 1.5708,1 -- | seg 1.5708,1 3.1416,0 -- | dots 0,0 1.5708,1 3.1416,0 | pix 2 | step 1 1]]",
+         "c": "Each rate is the slope of one of the straight lines."
         },
         {
          "w": "$\\dfrac{1 - 0}{\\pi/2} = \\dfrac2\\pi$",
@@ -2407,6 +2523,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Watch how the slope changes across the interval."
+        },
+        {
+         "f": "[[plot -0.5 6.8 -1.5 1.5 | fn sin(x) ; 3.141592653589793 6.2832 | fd sin(x) ; 0 6.2832 | pix 2 | step 1 1]]",
+         "c": "The solid part bends upward."
         },
         {
          "w": "The slope goes from negative to positive, so it increases",
@@ -2451,6 +2571,10 @@ window.UNITS.p3={
          "p": "Compare the points for $x$ and $-x$."
         },
         {
+         "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.766,0.643 | pt 0.766,0.643 ne x | dash 0.766,0.643 0.766,0 | seg 0,0 0.766,-0.643 | pt 0.766,-0.643 se −x | dash 0.766,-0.643 0.766,0]]",
+         "c": "The two points are mirror images in the $x$-axis."
+        },
+        {
          "w": "The point for $-x$ is the reflection in the $x$-axis",
          "r": "Turning the other way mirrors the point.",
          "m": "M1"
@@ -2483,6 +2607,10 @@ window.UNITS.p3={
          "p": "Use evenness and periodicity."
         },
         {
+         "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.362,0.932 | pt 0.362,0.932 ne 1.2 | dash 0.362,0.932 0.362,0 | seg 0,0 0.362,-0.932 | pt 0.362,-0.932 se −1.2 | dash 0.362,-0.932 0.362,0]]",
+         "c": "Both points have the same $x$-coordinate."
+        },
+        {
          "w": "$\\cos(-1.2) \\approx 0.362$",
          "r": "Cosine is even.",
          "m": "A1"
@@ -2513,6 +2641,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Cosine is zero at odd multiples of $\\dfrac\\pi2$."
+        },
+        {
+         "f": "[[plot -6.8 6.8 -1.5 1.5 | fn cos(x) ; -6.2832 6.2832 | dots -4.7124,0 -1.5708,0 1.5708,0 4.7124,0 | pix 2 | step 1 1]]",
+         "c": "The wave crosses the $x$-axis four times."
         },
         {
          "w": "$\\pm\\dfrac\\pi2$",
@@ -2579,6 +2711,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Solve the equation numerically."
+        },
+        {
+         "f": "[[plot -0.5 4 -1.5 1.5 | fn sin(x) ; 0 3.141592653589793 | fd 2*x/3.14159-1 ; 0 3.1416 | pt 2.505,0.595 w (?, ?) | pix 2 | step 1 1]]",
+         "c": "The dashed line is $y = g(x)$. It meets the wave once."
         },
         {
          "w": "Solve $\\sin x = \\dfrac{2x}{\\pi} - 1$ by graphing",
@@ -2677,6 +2813,10 @@ window.UNITS.p3={
        "p": "Amplitude is the distance from the midline to a peak."
       },
       {
+       "f": "[[plot -0.5 6.8 -2 8 | fn 3-4*sin(2*x) ; 0 6.2832 | ha 3 | seg 2.3562,3 2.3562,7 -- | tag 2.45,5.2 e 4 | pix 2 | step 1 1]]",
+       "c": "The amplitude is the distance from the midline to a top."
+      },
+      {
        "w": "$|-4| = 4$",
        "r": "Take the absolute value of the coefficient.",
        "rules": [
@@ -2741,6 +2881,10 @@ window.UNITS.p3={
        "y": "Each constant stretches or slides the basic wave in one way."
       },
       {
+       "f": "[[plot -1 19.8 -1.5 1.5 | fn cos(x/3) ; 0 18.8496 | dots 0,1 18.8496,1 | pix 1 | step 1 1]]",
+       "c": "One full wave takes $6\\pi$."
+      },
+      {
        "k": "At $x = 6\\pi$ the argument is exactly $2\\pi$."
       }
      ],
@@ -2779,6 +2923,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "The midline is halfway between the extremes."
+      },
+      {
+       "f": "[[plot -0.5 6.8 -1 13 | fn 7+4*sin(x) ; 0 6.2832 | ha 11 | ha 3 | ha 7 | tag 5.6,7 n midline ? | pix 2 | step 1 2]]",
+       "c": "One example. The midline is halfway between the top and the bottom."
       },
       {
        "w": "$\\dfrac{11 + 3}{2} = 7$",
@@ -2831,6 +2979,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "Period is the length per cycle."
+      },
+      {
+       "f": "[[plot -0.2 3.5 -1.5 1.5 | fn sin(10*x) ; 0 3.1416 | arr 0.157,1.2 0.785,1.2 | arr 0.785,1.2 0.157,1.2 | tag 0.47,1.2 n ? | pix 2 | step 1 1]]",
+       "c": "Five full waves fit between $0$ and $\\pi$."
       },
       {
        "w": "$\\dfrac{\\pi}{5}$ units per cycle",
@@ -2960,6 +3112,10 @@ window.UNITS.p3={
          "p": "Add and subtract the amplitude from the midline."
         },
         {
+         "f": "[[plot -0.5 6.8 -6 3 | fn 3*cos(4*x)-2 ; 0 6.2832 | ha -2 | ha 1 | ha -5 | pix 2 | step 1 1]]",
+         "c": "The top and the bottom are $3$ from the midline."
+        },
+        {
          "w": "Maximum $-2 + 3 = 1$",
          "r": "Above the middle.",
          "m": "A1"
@@ -3000,6 +3156,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Measure from the marked maximum points and the lowest points."
+        },
+        {
+         "f": "[[plot -0.5 6.8 -1.5 6.5 | fn 2+3*cos(2*x) ; 0 6.2832 | ha 2 | dots 0,5 3.1416,5 | arr 0,5.6 3.1416,5.6 | arr 3.1416,5.6 0,5.6 | tag 1.5708,5.6 n period | seg 4.7124,2 4.7124,-1 -- | tag 4.75,0.5 e amplitude | pix 2 | step 1 1]]",
+         "c": "The midline is halfway between the top and the bottom."
         },
         {
          "w": "Period $\\pi$",
@@ -3071,6 +3231,10 @@ window.UNITS.p3={
          "p": "Crossings happen a quarter period after a peak."
         },
         {
+         "f": "[[plot -0.5 6.8 -1.5 6 | fn 2+3*cos(2*x) ; 0 6.2832 | ha 2 | pt 0.7854,2 ne ? | pt 2.3562,2 se ? | pix 2 | step 1 1]]",
+         "c": "Look for the first two places where the wave meets the midline."
+        },
+        {
          "w": "$x = \\dfrac\\pi4$",
          "r": "One quarter of $\\pi$ from the start.",
          "m": "A1"
@@ -3113,6 +3277,10 @@ window.UNITS.p3={
          "p": "Use the largest and smallest values with the period."
         },
         {
+         "f": "[[plot -0.6 9 -1 18 | dots 0,10 2,16 4,10 6,4 | fd 10+6*sin(0.7854*x) ; 0 8.6 | ha 10 | step 1 2]]",
+         "c": "The points fit one full wave. The midline is halfway between $4$ and $16$."
+        },
+        {
          "w": "Midline $y = 10$",
          "r": "Average of $16$ and $4$.",
          "m": "A1"
@@ -3148,6 +3316,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Reduce each input by whole periods."
+        },
+        {
+         "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.333,-0.15 1.333,0.15 | name 1.333,-0.65 2 | seg 2.667,-0.15 2.667,0.15 | name 2.667,-0.65 4 | seg 4,-0.15 4,0.15 | name 4,-0.65 6 | seg 5.333,-0.15 5.333,0.15 | name 5.333,-0.65 8 | seg 6.667,-0.15 6.667,0.15 | name 6.667,-0.65 10 | seg 8,-0.15 8,0.15 | name 8,-0.65 12 | seg 9.333,-0.15 9.333,0.15 | name 9.333,-0.65 14 | seg 10.667,-0.15 10.667,0.15 | name 10.667,-0.65 16 | seg 12,-0.15 12,0.15 | name 12,-0.65 18 | arr 12,0.75 6.667,0.75 | name 9.333,1.25 −8 | arr 6.667,1.9 1.333,1.9 | name 4,2.4 −8 | dash 6.667,0.75 6.667,1.9 | dot 12,0 | dot 1.333,0]]",
+         "c": "Step back by whole periods until the input is in the table."
         },
         {
          "w": "$g(12) = g(4) = 10$",
@@ -3274,6 +3446,10 @@ window.UNITS.p3={
          "m": "A1"
         },
         {
+         "f": "[[plot -0.5 6.8 -3 3 | fn 2*sin(x) ; 0 6.2832 | fd 2*cos(x) ; 0 6.2832 | dots 0.7854,1.4142 3.927,-1.4142 | pix 2 | step 1 1]]",
+         "c": "Solid: $p$. Dashed: $q$. They meet twice."
+        },
+        {
          "k": "At $\\tfrac\\pi4$ both heights equal $\\sqrt2$."
         }
        ],
@@ -3286,6 +3462,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Graph the sum and read its highest point."
+        },
+        {
+         "f": "[[plot -0.5 6.8 -3.5 3.5 | fn 2*sin(x)+2*cos(x) ; 0 6.2832 | fd 2*sin(x) ; 0 6.2832 | fd 2*cos(x) ; 0 6.2832 | pt 0.7854,2.828 n maximum | pix 2 | step 1 1]]",
+         "c": "Solid: $s$. The dashed waves are $p$ and $q$."
         },
         {
          "w": "Maximum $s \\approx 2.83$",
@@ -3372,6 +3552,10 @@ window.UNITS.p3={
        "y": "Each constant stretches or slides the basic wave in one way."
       },
       {
+       "f": "[[plot -0.5 6.8 -1.5 1.5 | fn sin(x-1.0472) ; 0 6.2832 | fd sin(x) ; 0 6.2832 | dots 0,0 1.0472,0 | arr 0.1,0 0.95,0 | pix 3 | step 1 1]]",
+       "c": "Dashed: $y = \\sin x$. The whole wave moves to the right."
+      },
+      {
        "k": "The curve now crosses going up at a later input."
       }
      ],
@@ -3424,6 +3608,10 @@ window.UNITS.p3={
        "y": "Each constant stretches or slides the basic wave in one way."
       },
       {
+       "f": "[[plot -0.5 6.8 -1.5 1.5 | fn cos(2*x-3.14159) ; 0 6.2832 | fd cos(2*x) ; 0 6.2832 | arr 0.1,1.2 1.47,1.2 | dots 0,1 1.5708,1 | pix 2 | step 1 1]]",
+       "c": "Dashed: $y = \\cos 2x$. The top moves from $0$ to $\\dfrac{\\pi}{2}$."
+      },
+      {
        "k": "At $x = \\tfrac\\pi2$ the inside is zero, so a cosine peak sits there."
       }
      ],
@@ -3462,6 +3650,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "Read what happens to the output."
+      },
+      {
+       "f": "[[plot -0.5 6.8 -1.5 7 | fn 5-sin(x) ; 0 6.2832 | fd sin(x) ; 0 6.2832 | ha 5 | pix 2 | step 1 1]]",
+       "c": "Dashed: $y = \\sin x$. The solid wave is upside down and higher."
       },
       {
        "w": "The minus flips in the $x$-axis, then $+5$ raises it",
@@ -3528,6 +3720,10 @@ window.UNITS.p3={
        "y": "Each constant stretches or slides the basic wave in one way."
       },
       {
+       "f": "[[plot -0.8 13.4 -2 4 | fn 2*sin(x/2)+1 ; 0 12.5664 | ha 1 | tag 10,2.5 n b = ½ | pix 1 | step 1 1]]",
+       "c": "Let $b$ be the multiplier of $x$. One full wave takes $4\\pi$, and it goes $2$ above and below $y = 1$."
+      },
+      {
        "k": "The graph has highest value three and lowest minus one."
       }
      ],
@@ -3566,6 +3762,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "Find how far the maximum travelled."
+      },
+      {
+       "f": "[[plot -0.5 6.8 -4 5 | fn 3*sin(x-0.7854) ; 0 6.2832 | fd 3*sin(x) ; 0 6.2832 | arr 1.5708,3.5 2.3562,3.5 | tag 1.96,3.5 n ? | dots 1.5708,3 2.3562,3 | pix 4 | step 2 1]]",
+       "c": "Dashed: $y = 3\\sin x$. Measure how far the top moves."
       },
       {
        "w": "$\\dfrac{3\\pi}{4} - \\dfrac\\pi2 = \\dfrac\\pi4$",
@@ -3624,6 +3824,10 @@ window.UNITS.p3={
          "y": "Each constant stretches or slides the basic wave in one way."
         },
         {
+         "f": "[[plot -0.5 6.8 -7 2 | fn 2*sin(x+3.14159)-4 ; 0 6.2832 | fd sin(x) ; 0 6.2832 | ha -4 | pix 2 | step 1 1]]",
+         "c": "Dashed: $y = \\sin x$. Solid: $y = f(x)$."
+        },
+        {
          "k": "The highest value is $-2$ and the lowest is $-6$."
         }
        ],
@@ -3678,6 +3882,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Read the extremes and the gap between them."
+        },
+        {
+         "f": "[[plot -0.5 6.8 -2 4.5 | fn 1+2*cos(x-1.5708) ; 0 6.2832 | dots 1.5708,3 4.7124,-1 | ha 1 | seg 1.5708,1 1.5708,3 -- | tag 1.5708,1 s amplitude | arr 1.5708,3.5 4.7124,3.5 | tag 3.14,3.5 n half a period | pix 2 | step 1 1]]",
+         "c": "From a maximum to the next minimum is half a period."
         },
         {
          "w": "Amplitude $2$",
@@ -3878,6 +4086,10 @@ window.UNITS.p3={
          "m": "A1"
         },
         {
+         "f": "[[plot -0.5 6.8 -3 5 | fn 1-3*cos(2*x+1.5708) ; 0 6.2832 | ha 1 | pt 0.7854,4 n (?, 4) | pix 2 | step 1 1]]",
+         "c": "The first top to the right of $0$."
+        },
+        {
          "k": "Substituting $\\tfrac\\pi4$ returns $4$."
         }
        ],
@@ -3900,6 +4112,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Each constant comes from one feature."
+        },
+        {
+         "f": "[[plot -1 14 -2 24 | fn 13+7*sin(0.5236*x) ; 0 13 | ha 20 | ha 6 | ha 13 | seg 3,13 3,20 -- | tag 3.1,16.5 e a | tag 11.5,13 n y = d | step 1 2]]",
+         "c": "The midline is halfway between the minimum and the maximum."
         },
         {
          "w": "$a = \\dfrac{20 - 6}{2} = 7$",
@@ -3939,6 +4155,10 @@ window.UNITS.p3={
          "p": "The midline is reached when the sine is zero."
         },
         {
+         "f": "[[plot -1 26 -2 24 | fn 13+7*sin(0.5236*x) ; 0 24 | ha 13 | dots 0,13 6,13 12,13 18,13 24,13 | tag 21,21 n x = 6k | step 3 4]]",
+         "c": "Let $k$ be a whole number. $h(x) = 13$ is the midline. The wave meets it every half period."
+        },
+        {
          "w": "$\\sin\\left(\\dfrac{\\pi x}{6}\\right) = 0$ gives $x = 6k$ for a whole number $k$",
          "r": "Zeros of sine are multiples of $\\pi$.",
          "m": "M1",
@@ -3969,6 +4189,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Find where the curve crosses $16.5$."
+        },
+        {
+         "f": "[[plot -1 13 -2 24 | fn 13+7*sin(0.5236*x) ; 1 5 | fd 13+7*sin(0.5236*x) ; 0 12 | ha 16.5 | open 1,16.5 5,16.5 | step 1 4]]",
+         "c": "The solid part is above $16.5$."
         },
         {
          "w": "$\\sin\\left(\\dfrac{\\pi x}{6}\\right) > \\dfrac12$",
@@ -4051,6 +4275,10 @@ window.UNITS.p3={
        "p": "Amplitude is half of the spread."
       },
       {
+       "f": "[[plot -1 13 -4 38 | fn 24-7*cos(0.5236*x) ; 0 12 | ha 31 | ha 17 | ha 24 | seg 6,24 6,31 -- | tag 6.1,27.5 e ? | xl months | yl temperature (°C) | step 2 5]]",
+       "c": "The amplitude is half of the distance from the lowest to the highest."
+      },
+      {
        "w": "$\\dfrac{31 - 17}{2} = 7$",
        "r": "Halve the difference of the extremes.",
        "rules": [
@@ -4113,6 +4341,10 @@ window.UNITS.p3={
         ]
        ],
        "y": "Each constant stretches or slides the basic wave in one way."
+      },
+      {
+       "f": "[[plot -1 27 -1.6 2 | fn cos(0.50671*x) ; 0 26 | dots 0,1 12.4,1 24.8,1 | arr 0,1.3 12.4,1.3 | tag 6.2,1.3 n 12.4 h | xl t (hours) | step 4 1]]",
+       "c": "One example. The tops are $12.4$ hours apart."
       },
       {
        "k": "At $t = 12.4$ the angle is a full turn."
@@ -4212,6 +4444,10 @@ window.UNITS.p3={
        "p": "The period comes from the coefficient of $t$."
       },
       {
+       "f": "[[plot -0.4 4.6 -2 21 | fn 12+5*cos(3.14159*x) ; 0 4.4 | ha 12 | dots 0,17 2,17 4,17 | arr 0,18 2,18 | tag 1,18 n ? | xl t (s) | yl y | step 1 4]]",
+       "c": "One full bounce goes from one top to the next."
+      },
+      {
        "w": "$\\dfrac{2\\pi}{\\pi} = 2$",
        "r": "Divide a full turn by it.",
        "rules": [
@@ -4262,6 +4498,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "A sine peaks a quarter period after it starts."
+      },
+      {
+       "f": "[[plot -20 380 -2 18 | fn 12+2.5*sin(0.0172142*(x-80)) ; 0 365 | ha 12 | dots 80,12 | pt 171.25,14.5 n maximum | xl day t | yl hours D | step 40 2]]",
+       "c": "The wave starts at the midline on day $80$. The top is a quarter period later."
       },
       {
        "w": "$80 + \\dfrac{365}{4} \\approx 171$",
@@ -4395,6 +4635,10 @@ window.UNITS.p3={
          "p": "The warmest month sets the shift of a cosine."
         },
         {
+         "f": "[[plot -0.6 13 -2 27 | dots 1,5 4,14 7,23 10,14 | fd 14+9*cos(0.5236*(x-7)) ; 0 13 | ha 14 | xl month m | yl T (°C) | step 1 4]]",
+         "c": "The points fit one wave. The top is at $m = 7$."
+        },
+        {
          "w": "$a = \\dfrac{23 - 5}{2} = 9$ and $d = \\dfrac{23 + 5}{2} = 14$",
          "r": "Half the spread and the average.",
          "m": "A1"
@@ -4456,6 +4700,10 @@ window.UNITS.p3={
          "p": "Solve for when the cosine is at least one half."
         },
         {
+         "f": "[[plot -0.6 13 -2 27 | fd 14+9*cos(0.5236*(x-7)) ; 0 13 | fn 14+9*cos(0.5236*(x-7)) ; 5 9 | ha 18.5 | dots 5,18.5 9,18.5 | xl month m | yl T (°C) | step 1 4]]",
+         "c": "The solid part is at least $18.5$."
+        },
+        {
          "w": "$\\cos\\left(\\dfrac{\\pi}{6}(m - 7)\\right) \\ge \\dfrac12$ gives $-2 \\le m - 7 \\le 2$",
          "r": "The cosine stays above one half within $\\tfrac\\pi3$ of its peak.",
          "m": "M1",
@@ -4496,6 +4744,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Look for the value that repeats at the middle."
+        },
+        {
+         "f": "[[plot -0.6 13 -1 12 | dots 0,7 2,9.6 4,9.6 6,7 8,4.4 10,4.4 12,7 | ha 7 | xl t (hours) | yl d (m) | step 1 2]]",
+         "c": "The points go above and below the dashed line and then return to it."
         },
         {
          "w": "Midline $d = 7$",
@@ -4552,6 +4804,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Find where the model is at or above $8.5$."
+        },
+        {
+         "f": "[[plot -0.6 13 -1 12 | fd 7+3*sin(0.5236*x) ; 0 12 | fn 7+3*sin(0.5236*x) ; 1 5 | ha 8.5 | dots 1,8.5 5,8.5 | xl t (hours) | yl d (m) | step 1 2]]",
+         "c": "The solid part is at least $8.5$ m."
         },
         {
          "w": "$\\sin\\left(\\dfrac{\\pi t}{6}\\right) \\ge \\dfrac12$",
@@ -4633,6 +4889,10 @@ window.UNITS.p3={
          "m": "M1"
         },
         {
+         "f": "[[plot -0.2 3.3 -10 10 | fn 8*cos(2.0944*x) ; 0 3 | seg 0,8 0.75,0 -- | seg 0.75,0 1.5,-8 -- | dots 0,8 0.75,0 1.5,-8 | xl t (s) | yl x (cm) | step 0.5 2]]",
+         "c": "The two straight pieces have the same slope."
+        },
+        {
          "w": "Rates $\\dfrac{-8}{0.75} = -\\dfrac{32}{3}$ on both intervals",
          "r": "Equal changes over equal times.",
          "m": "A1"
@@ -4663,6 +4923,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Both $x = 4$ and $x = -4$ are $4$ cm from rest."
+        },
+        {
+         "f": "[[plot -0.2 3.3 -10 10 | fn 8*cos(2.0944*x) ; 0 3 | ha 4 | ha -4 | dots 0.5,4 1,-4 2,-4 2.5,4 | xl t (s) | yl x (cm) | step 0.5 2]]",
+         "c": "The bob is $4$ cm from rest on either side, so use both dashed lines."
         },
         {
          "w": "$\\cos\\left(\\dfrac{2\\pi t}{3}\\right) = \\pm\\dfrac12$",
@@ -4745,6 +5009,10 @@ window.UNITS.p3={
        "p": "Tangent is a ratio, so look for a zero denominator."
       },
       {
+       "f": "[[plot -0.5 6.8 -5 5 | fn tan(x) ; -0.5 1.37 | fn tan(x) ; 1.772 4.512 | fn tan(x) ; 4.913 6.8 | vd 1.571 | vd 4.712 | fd cos(x) ; 0 6.2832 | pix 2 | step 1 1]]",
+       "c": "The dashed wave is $\\cos x$. Where it is zero, the tangent has an asymptote."
+      },
+      {
        "w": "$\\cos x = 0$ at $x = \\dfrac\\pi2 + k\\pi$",
        "r": "Find where the denominator vanishes.",
        "rules": [
@@ -4809,6 +5077,10 @@ window.UNITS.p3={
        "y": "$\\tan = \\dfrac{\\sin}{\\cos}$ and $\\cos x = 0$ at those inputs."
       },
       {
+       "f": "[[plot -3.4 9.8 -5 5 | fn tan(x/2) ; -2.746 2.746 | fn tan(x/2) ; 3.538 9.029 | vd -3.142 | vd 3.142 | vd 9.425 | arr -3.1416,4 3.1416,4 | arr 3.1416,4 -3.1416,4 | tag 0.8,4 n period | pix 1 | step 1 1]]",
+       "c": "The branches repeat every $2\\pi$."
+      },
+      {
        "k": "Adding $2\\pi$ to the input changes the angle by exactly one half turn."
       }
      ],
@@ -4847,6 +5119,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "Look at the rate of change on each side of zero."
+      },
+      {
+       "f": "[[plot -1.9 1.9 -5 5 | fn tan(x) ; -1.9 -1.768 | fn tan(x) ; -1.373 1.373 | fn tan(x) ; 1.768 1.9 | vd -1.571 | vd 1.571 | dots 0,0 | pix 4 | step 1 1]]",
+       "c": "One branch always rises. The bending changes at the middle."
       },
       {
        "w": "The slope shrinks up to $0$, then grows",
@@ -4913,6 +5189,10 @@ window.UNITS.p3={
        "y": "$\\tan = \\dfrac{\\sin}{\\cos}$ and $\\cos x = 0$ at those inputs."
       },
       {
+       "f": "[[plot -1 4 -5 5 | fn tan(x-0.785398) ; -1 -0.983 | fn tan(x-0.785398) ; -0.588 2.159 | fn tan(x-0.785398) ; 2.554 4 | vd -0.785 | vd 2.356 | pt 0.7854,0 se π/4 | pix 4 | step 1 1]]",
+       "c": "The branch crosses the $x$-axis once in this interval."
+      },
+      {
        "k": "The value at $\\tfrac\\pi4$ is tan of nothing."
       }
      ],
@@ -4965,6 +5245,10 @@ window.UNITS.p3={
        "y": "$\\tan = \\dfrac{\\sin}{\\cos}$ and $\\cos x = 0$ at those inputs."
       },
       {
+       "f": "[[plot -1 4 -5 5 | fn tan(2*x) ; -1 -0.885 | fn tan(2*x) ; -0.685 0.685 | fn tan(2*x) ; 0.885 2.256 | fn tan(2*x) ; 2.456 3.827 | vd -0.785 | vd 0.785 | vd 2.356 | vd 3.927 | pix 4 | step 1 1]]",
+       "c": "The asymptotes are $\\dfrac{\\pi}{2}$ apart."
+      },
+      {
        "k": "Consecutive asymptotes are $\\tfrac\\pi2$ apart."
       }
      ],
@@ -4984,6 +5268,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Stretching vertically moves no zeros or asymptotes."
+        },
+        {
+         "f": "[[plot -3.4 3.4 -6 6 | fn 2*tan(x) ; -3.4 -1.894 | fn 2*tan(x) ; -1.248 1.248 | fn 2*tan(x) ; 1.894 3.4 | vd -1.571 | vd 1.571 | dots 0,0 | pix 2 | step 1 2]]",
+         "c": "The branches repeat every $\\pi$."
         },
         {
          "w": "Period $\\pi$",
@@ -5129,6 +5417,10 @@ window.UNITS.p3={
          "p": "Tangent climbs between each pair of asymptotes."
         },
         {
+         "f": "[[plot -0.3 6.6 -5 6 | fn tan(x-1.047198)+1 ; -0.3 2.418 | fn tan(x-1.047198)+1 ; 2.784 5.559 | fn tan(x-1.047198)+1 ; 5.925 6.6 | vd 2.618 | vd 5.76 | pix 6 | step 2 1]]",
+         "c": "The middle branch lies between the two asymptotes."
+        },
+        {
          "w": "Yes, one full branch of tangent lies there",
          "r": "Between neighbouring asymptotes.",
          "m": "M1"
@@ -5260,6 +5552,10 @@ window.UNITS.p3={
          "m": "A1"
         },
         {
+         "f": "[[plot -0.3 1.4 -10 16 | fn 5*tan(3*x)+2 ; -0.3 0.409 | fn 5*tan(3*x)+2 ; 0.655 1.456 | vd 0.524 | vd 1.571 | pt 0,2 nw (0, 2) | pt 0.2618,7 nw (π/12, 7) | pix 6 | step 1 4]]",
+         "c": "The two given points are on the branch around $x = 0$."
+        },
+        {
          "w": "$a\\tan\\dfrac\\pi4 + 2 = 7$, so $a = 5$",
          "r": "Use the second point.",
          "m": "A1",
@@ -5317,6 +5613,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Isolate the tangent, then use the period."
+        },
+        {
+         "f": "[[plot -0.2 2.3 -10 16 | fn 5*tan(3*x)+2 ; -0.2 0.409 | fn 5*tan(3*x)+2 ; 0.656 1.456 | fn 5*tan(3*x)+2 ; 1.703 2.503 | vd 0.524 | vd 1.571 | vd 2.618 | ha 10.66 | dots 0.349,10.66 1.396,10.66 | tag 0.8,-9 n 3x = π/3 + kπ | pix 6 | step 1 4]]",
+         "c": "Let $k$ be a whole number. The dashed line at $2 + 5\\sqrt3$ meets two branches in this interval."
         },
         {
          "w": "$\\tan(3x) = \\sqrt3$",
@@ -5399,6 +5699,10 @@ window.UNITS.p3={
        "p": "Find the angle in the range with this sine."
       },
       {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.866,-0.5 | pt 0.866,-0.5 se ? | dash 0.866,-0.5 0.866,0]]",
+       "c": "The height is $-\\dfrac12$. Arcsin gives an angle in the right half."
+      },
+      {
        "w": "$\\sin\\left(-\\dfrac\\pi6\\right) = -\\dfrac12$",
        "r": "Read the unit circle.",
        "rules": [
@@ -5451,6 +5755,10 @@ window.UNITS.p3={
        "p": "Find the angle in $[0, \\pi]$ with the same cosine."
       },
       {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.707,-0.707 | pt -0.707,-0.707 sw 5π/4 | dash -0.707,-0.707 -0.707,0 | seg 0,0 -0.707,0.707 | pt -0.707,0.707 nw ? | dash -0.707,0.707 -0.707,0]]",
+       "c": "Both angles have the same cosine. Arccos gives the one in the top half."
+      },
+      {
        "w": "$\\cos\\dfrac{5\\pi}{4} = -\\dfrac{\\sqrt2}{2} = \\cos\\dfrac{3\\pi}{4}$",
        "r": "Match the cosine value.",
        "rules": [
@@ -5501,6 +5809,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "The restricted piece must give each output once."
+      },
+      {
+       "f": "[[plot -3.4 3.4 -1.5 1.5 | fn sin(x) ; -1.5707963267948966 1.5707963267948966 | fd sin(x) ; -3.1416 3.1416 | dots -1.5708,-1 1.5708,1 | pix 2 | step 1 1]]",
+       "c": "The solid part takes every height from $-1$ to $1$ once."
       },
       {
        "w": "On $\\left[-\\dfrac\\pi2, \\dfrac\\pi2\\right]$ sine increases through every value in $[-1, 1]$",
@@ -5567,6 +5879,10 @@ window.UNITS.p3={
        "y": "Sine and cosine never give a value outside that interval."
       },
       {
+       "f": "[[plot -1.5 1.5 -0.5 3.8 | fn acos(2*x) ; -0.5 0.5 | dots -0.5,3.1416 0.5,0 | step 0.5 1]]",
+       "c": "The graph exists only from $-\\dfrac12$ to $\\dfrac12$."
+      },
+      {
        "k": "At $x = \\tfrac12$ the input is one, the largest allowed."
       }
      ],
@@ -5607,6 +5923,10 @@ window.UNITS.p3={
        "p": "Draw a triangle for the angle."
       },
       {
+       "f": "[[geo auto 220 170 | poly 0,0 4,0 4,3 | rt 4,0 0,0 4,3 | side 4,0 0,0 4 | side 4,3 4,0 3 | side 0,0 4,3 ? | ang 0,0 4,0 4,3 θ]]",
+       "c": "Let $\\theta$ be the angle with $\\tan\\theta = \\dfrac34$."
+      },
+      {
        "w": "The hypotenuse is $5$, so $\\sin = \\dfrac35$",
        "r": "Build the right triangle.",
        "rules": [
@@ -5645,6 +5965,10 @@ window.UNITS.p3={
          "m": "A1"
         },
         {
+         "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.5,0.866 | pt 0.5,0.866 ne π/3 | dash 0.5,0.866 0.5,0 | seg 0,0 -0.5,0.866 | pt -0.5,0.866 nw ? | dash -0.5,0.866 -0.5,0]]",
+         "c": "Arccos gives the angle in the top half with the $x$-coordinate $-\\dfrac12$."
+        },
+        {
          "w": "$\\dfrac{2\\pi}{3}$",
          "r": "Cosine is $-\\tfrac12$ in quadrant II.",
          "m": "A1"
@@ -5675,6 +5999,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Invert the restricted tangent."
+        },
+        {
+         "f": "[[plot -7 7 -2.5 2.5 | fn atan(x) | ha 1.5708 | ha -1.5708 | tag 5,1.57 n y = π/2 | tag -5,-1.57 s y = −π/2 | step 1 1]]",
+         "c": "The graph of $y = \\arctan x$ stays between the two dashed lines."
         },
         {
          "w": "Domain all real numbers",
@@ -5719,6 +6047,10 @@ window.UNITS.p3={
          "p": "The angle is in quadrant IV, where cosine is positive."
         },
         {
+         "f": "[[geo auto 230 200 | arr -15.6,0 15.65,0 | arr 0,-15.6 0,15.65 | tag 15.65,0 e x | tag 0,15.65 n y | poly 0,0 12,0 12,-5 | rt 12,0 0,0 12,-5 | dot 12,-5 | tag 6,0 n ? | tag 12,-2.5 e −5/13 | tag 6,-2.5 sw 1]]",
+         "c": "The angle is in the right half, so the cosine is positive."
+        },
+        {
          "w": "$\\cos^2 = 1 - \\dfrac{25}{169} = \\dfrac{144}{169}$",
          "r": "Use the unit circle.",
          "m": "M1",
@@ -5751,6 +6083,10 @@ window.UNITS.p3={
          "p": "Find the angle in the range with the same sine."
         },
         {
+         "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.809,0.588 | pt -0.809,0.588 nw 4π/5 | dash -0.809,0.588 -0.809,0 | seg 0,0 0.809,0.588 | pt 0.809,0.588 ne ? | dash 0.809,0.588 0.809,0]]",
+         "c": "Both angles have the same height. Arcsin gives the one in the right half."
+        },
+        {
          "w": "$\\sin\\dfrac{4\\pi}{5} = \\sin\\dfrac\\pi5$",
          "r": "Reflect in the $y$-axis.",
          "m": "M1"
@@ -5781,6 +6117,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Draw a right triangle with adjacent side $x$ and hypotenuse $1$."
+        },
+        {
+         "f": "[[geo auto 220 170 | poly 0,0 3,0 3,4 | rt 3,0 0,0 3,4 | side 3,0 0,0 x | side 3,4 3,0 ? | side 0,0 3,4 1 | ang 0,0 3,0 3,4 θ]]",
+         "c": "Let $\\theta = \\arccos x$, so the adjacent side is $x$ and the hypotenuse is $1$."
         },
         {
          "w": "The opposite side is $\\sqrt{1 - x^2}$",
@@ -5826,6 +6166,10 @@ window.UNITS.p3={
          "p": "Arccosine gives one angle and symmetry gives the other."
         },
         {
+         "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.3,0.954 | pt 0.3,0.954 ne θ₁ | dash 0.3,0.954 0.3,0 | seg 0,0 0.3,-0.954 | pt 0.3,-0.954 se θ₂ | dash 0.3,-0.954 0.3,0]]",
+         "c": "Two points have the $x$-coordinate $0.3$."
+        },
+        {
          "w": "$\\theta_1 = \\arccos 0.3 \\approx 1.266$",
          "r": "The calculator value.",
          "m": "A1"
@@ -5858,6 +6202,10 @@ window.UNITS.p3={
          "p": "The angle comes from the tangent ratio."
         },
         {
+         "f": "[[geo auto 300 80 | poly 0,0 9,0 9,1.5 | rt 9,0 0,0 9,1.5 | side 9,0 0,0 9 m | side 9,1.5 9,0 1.5 m | ang 0,0 9,0 9,1.5 θ]]",
+         "c": "Let $\\theta$ be the angle of elevation."
+        },
+        {
          "w": "$\\tan\\theta = \\dfrac{1.5}{9}$, where $\\theta$ is the angle of elevation",
          "r": "Opposite over adjacent.",
          "m": "M1",
@@ -5888,6 +6236,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Look at the outputs of cosine."
+        },
+        {
+         "f": "[[plot -0.5 6.8 -1.5 2 | fn cos(x) ; 0 6.2832 | ha 1.4 | tag 5,1.4 n 1.4 | pix 2 | step 1 1]]",
+         "c": "The wave never reaches the dashed line."
         },
         {
          "w": "Cosine only takes values in $[-1, 1]$",
@@ -6077,6 +6429,10 @@ window.UNITS.p3={
        "p": "Sine is positive in two quadrants, then repeats."
       },
       {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.866,0.5 | pt 0.866,0.5 ne π/6 | dash 0.866,0.5 0.866,0 | seg 0,0 -0.866,0.5 | pt -0.866,0.5 nw ? | dash -0.866,0.5 -0.866,0]]",
+       "c": "Two points have the height $\\dfrac12$."
+      },
+      {
        "w": "$\\dfrac\\pi6$ and $\\pi - \\dfrac\\pi6$, each plus $2\\pi k$",
        "r": "Take both angles and add whole turns.",
        "rules": [
@@ -6127,6 +6483,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "Set each factor to zero."
+      },
+      {
+       "f": "[[plot -0.5 6.8 -1.5 1.5 | fn sin(x) ; 0 6.2832 | ha 1 | dots 0,0 1.5708,1 3.1416,0 | pix 2 | step 1 1]]",
+       "c": "Look for the heights $0$ and $1$. The interval leaves out $2\\pi$."
       },
       {
        "w": "$\\sin x = 0$ gives $0, \\pi$ and $\\sin x = 1$ gives $\\dfrac\\pi2$",
@@ -6233,6 +6593,10 @@ window.UNITS.p3={
        "p": "Cosine is the horizontal coordinate."
       },
       {
+       "f": "[[plot -0.5 6.8 -1.5 1.5 | fn cos(x) ; 1.5707963267948966 4.71238898038469 | fd cos(x) ; 0 6.2832 | open 1.5708,0 4.7124,0 | pix 2 | step 1 1]]",
+       "c": "The solid part is below the $x$-axis."
+      },
+      {
        "w": "$x < 0$ between $\\dfrac\\pi2$ and $\\dfrac{3\\pi}{2}$",
        "r": "Picture the left side of the circle.",
        "rules": [
@@ -6285,6 +6649,10 @@ window.UNITS.p3={
        "p": "Isolate the sine first."
       },
       {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.5,-0.866 | pt -0.5,-0.866 sw 4π/3 | dash -0.5,-0.866 -0.5,0 | seg 0,0 0.5,-0.866 | pt 0.5,-0.866 se 5π/3 | dash 0.5,-0.866 0.5,0]]",
+       "c": "Two points have the height $-\\dfrac{\\sqrt3}{2}$."
+      },
+      {
        "w": "$\\sin x = -\\dfrac{\\sqrt3}{2}$ gives $\\dfrac{4\\pi}{3}$ and $\\dfrac{5\\pi}{3}$",
        "r": "Solve, then add.",
        "rules": [
@@ -6323,6 +6691,10 @@ window.UNITS.p3={
          "m": "M1"
         },
         {
+         "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.707,0.707 | pt -0.707,0.707 nw ? | dash -0.707,0.707 -0.707,0 | seg 0,0 -0.707,-0.707 | pt -0.707,-0.707 sw ? | dash -0.707,-0.707 -0.707,0 | ang 0,0 -0.707,0.707 -1,0 π/4]]",
+         "c": "Two points have the $x$-coordinate $-\\dfrac{\\sqrt2}{2}$."
+        },
+        {
          "w": "$x = \\dfrac{3\\pi}{4}, \\dfrac{5\\pi}{4}$",
          "r": "Cosine is negative in quadrants II and III.",
          "m": "A1",
@@ -6353,6 +6725,10 @@ window.UNITS.p3={
          "w": "$\\tan x = -1$",
          "r": "Subtract one.",
          "m": "M1"
+        },
+        {
+         "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.707,0.707 | pt -0.707,0.707 nw ? | dash -0.707,0.707 -0.707,0 | seg 0,0 0.707,-0.707 | pt 0.707,-0.707 se ? | dash 0.707,-0.707 0.707,0 | ang 0,0 -0.707,0.707 -1,0 π/4]]",
+         "c": "The coordinates are equal in size and opposite in sign."
         },
         {
          "w": "$x = \\dfrac{3\\pi}{4}, \\dfrac{7\\pi}{4}$",
@@ -6410,6 +6786,10 @@ window.UNITS.p3={
          "m": "A1"
         },
         {
+         "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.866,0.5 | pt 0.866,0.5 ne ? | dash 0.866,0.5 0.866,0 | seg 0,0 -0.866,0.5 | pt -0.866,0.5 nw ? | dash -0.866,0.5 -0.866,0 | seg 0,0 0,-1 | pt 0,-1 se ?]]",
+         "c": "Two points have the height $\\dfrac12$ and one has the height $-1$."
+        },
+        {
          "w": "$x = \\dfrac\\pi6, \\dfrac{5\\pi}{6}, \\dfrac{3\\pi}{2}$",
          "r": "Solve each case.",
          "m": "A1"
@@ -6450,6 +6830,10 @@ window.UNITS.p3={
          "w": "The period of $\\cos 2x$ is $\\pi$, matching the $\\pi k$",
          "r": "Check the spacing.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -3.4 6.8 -1.5 1.5 | fn cos(2*x) ; -3.141592653589793 6.2832 | ha 0.5 | dots -2.618,0.5 -0.524,0.5 0.524,0.5 2.618,0.5 3.665,0.5 5.76,0.5 | tag 3.5,1.05 n x = ±π/6 + kπ | pix 2 | step 1 1]]",
+         "c": "Let $k$ be a whole number. The solutions come in pairs that repeat every $\\pi$."
         },
         {
          "k": "A sample value $x = \\tfrac{7\\pi}{6}$ gives $\\cos\\tfrac{7\\pi}{3} = \\tfrac12$."
@@ -6586,6 +6970,10 @@ window.UNITS.p3={
          "m": "A1"
         },
         {
+         "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.5,0.866 | pt 0.5,0.866 ne ? | dash 0.5,0.866 0.5,0 | seg 0,0 0.5,-0.866 | pt 0.5,-0.866 se ? | dash 0.5,-0.866 0.5,0]]",
+         "c": "Two points have the $x$-coordinate $\\dfrac12$."
+        },
+        {
          "w": "$x = \\dfrac\\pi3, \\dfrac{5\\pi}{3}$",
          "r": "Cosine cannot equal $-2$.",
          "m": "A1"
@@ -6623,6 +7011,10 @@ window.UNITS.p3={
          "m": "A1"
         },
         {
+         "f": "[[plot -0.5 6.8 -1.5 1.5 | fn sin(x)*cos(x) ; 0 6.2832 | fd cos(x) ; 0 6.2832 | dots 1.5708,0 4.7124,0 | pix 2 | step 1 1]]",
+         "c": "Solid: $y = \\sin x\\cos x$. Dashed: $y = \\cos x$. They meet twice."
+        },
+        {
          "k": "The angle $\\tfrac{3\\pi}{2}$ makes both sides zero."
         }
        ],
@@ -6640,6 +7032,10 @@ window.UNITS.p3={
          "w": "$\\tan x = \\pm\\sqrt3$",
          "r": "Both signs are possible.",
          "m": "M1"
+        },
+        {
+         "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.5,0.866 | pt 0.5,0.866 ne ? | dash 0.5,0.866 0.5,0 | seg 0,0 -0.5,0.866 | pt -0.5,0.866 nw ? | dash -0.5,0.866 -0.5,0 | seg 0,0 -0.5,-0.866 | pt -0.5,-0.866 sw ? | dash -0.5,-0.866 -0.5,0 | seg 0,0 0.5,-0.866 | pt 0.5,-0.866 se ? | dash 0.5,-0.866 0.5,0]]",
+         "c": "Each quadrant has one angle with the reference angle $\\dfrac{\\pi}{3}$."
         },
         {
          "w": "$x = \\dfrac\\pi3, \\dfrac{2\\pi}{3}, \\dfrac{4\\pi}{3}, \\dfrac{5\\pi}{3}$",
@@ -6717,6 +7113,10 @@ window.UNITS.p3={
        "p": "Secant is one over cosine."
       },
       {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.5,0.866 | pt 0.5,0.866 ne π/3 | dash 0.5,0.866 0.5,0]]",
+       "c": "The cosine is the $x$-coordinate, $\\dfrac12$."
+      },
+      {
        "w": "$\\dfrac{1}{1/2} = 2$",
        "r": "Take the reciprocal.",
        "rules": [
@@ -6767,6 +7167,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "A reciprocal fails where the original is zero."
+      },
+      {
+       "f": "[[plot -0.5 6.8 -5 5 | fn 1/sin(x) ; -0.5 -0.204 | fn 1/sin(x) ; 0.204 2.937 | fn 1/sin(x) ; 3.346 6.079 | fn 1/sin(x) ; 6.488 6.8 | vd 0 | vd 3.142 | vd 6.283 | fd sin(x) ; 0 6.2832 | pix 2 | step 1 1]]",
+       "c": "The dashed wave is $\\sin x$. Where it is zero, $\\csc x$ has an asymptote."
       },
       {
        "w": "$\\sin x = 0$ at $x = k\\pi$",
@@ -6831,6 +7235,10 @@ window.UNITS.p3={
         ]
        ],
        "y": "They are undefined exactly where the function below is $0$."
+      },
+      {
+       "f": "[[plot -0.5 6.8 -5 5 | fn 1/cos(x) ; -0.5 1.366 | fn 1/cos(x) ; 1.775 4.508 | fn 1/cos(x) ; 4.917 6.8 | vd 1.571 | vd 4.712 | fd cos(x) ; 0 6.2832 | pix 2 | step 1 1]]",
+       "c": "The dashed wave is $\\cos x$. No branch enters the band between $-1$ and $1$."
       },
       {
        "k": "At $x = \\pi$ secant equals negative one."
@@ -6925,6 +7333,10 @@ window.UNITS.p3={
        "p": "Count the zeros of cosine."
       },
       {
+       "f": "[[plot -0.5 6.8 -5 5 | fn 1/cos(x) ; -0.5 1.366 | fn 1/cos(x) ; 1.775 4.508 | fn 1/cos(x) ; 4.917 6.8 | vd 1.571 | vd 4.712 | fd cos(x) ; 0 6.2832 | pix 2 | step 1 1]]",
+       "c": "The dashed wave is $\\cos x$. Count its zeros."
+      },
+      {
        "w": "$\\cos x = 0$ at $\\dfrac\\pi2, \\dfrac{3\\pi}{2}$",
        "r": "List the zeros.",
        "rules": [
@@ -6961,6 +7373,10 @@ window.UNITS.p3={
          "w": "$\\csc\\dfrac\\pi6 = 2$",
          "r": "Reciprocal of one half.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.707,0.707 | pt -0.707,0.707 nw 3π/4 | dash -0.707,0.707 -0.707,0 | ang 0,0 -0.707,0.707 -1,0 π/4]]",
+         "c": "The $x$-coordinate of $\\dfrac{3\\pi}{4}$ is negative, so its secant is negative."
         },
         {
          "w": "$\\sec\\dfrac{3\\pi}{4} = -\\sqrt2$",
@@ -7050,6 +7466,10 @@ window.UNITS.p3={
          "y": "They are undefined exactly where the function below is $0$."
         },
         {
+         "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.5,0.866 | pt -0.5,0.866 nw ? | dash -0.5,0.866 -0.5,0 | seg 0,0 -0.5,-0.866 | pt -0.5,-0.866 sw ? | dash -0.5,-0.866 -0.5,0]]",
+         "c": "Two points have the $x$-coordinate $-\\dfrac12$."
+        },
+        {
          "w": "$x = \\dfrac{2\\pi}{3}, \\dfrac{4\\pi}{3}$",
          "r": "Cosine is negative in quadrants II and III.",
          "m": "A1"
@@ -7072,6 +7492,10 @@ window.UNITS.p3={
          "w": "$\\sin x = \\dfrac{\\sqrt2}{2}$",
          "r": "Invert both sides.",
          "m": "M1"
+        },
+        {
+         "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.707,0.707 | pt 0.707,0.707 ne ? | dash 0.707,0.707 0.707,0 | seg 0,0 -0.707,0.707 | pt -0.707,0.707 nw ? | dash -0.707,0.707 -0.707,0]]",
+         "c": "Two points have the height $\\dfrac{\\sqrt2}{2}$."
         },
         {
          "w": "$x = \\dfrac\\pi4, \\dfrac{3\\pi}{4}$",
@@ -7099,6 +7523,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Ask what cosine would have to equal."
+        },
+        {
+         "f": "[[plot -0.5 6.8 -5 5 | fn 1/cos(x) ; -0.5 1.366 | fn 1/cos(x) ; 1.775 4.508 | fn 1/cos(x) ; 4.917 6.8 | vd 1.571 | vd 4.712 | ha 0.5 | pix 2 | step 1 1]]",
+         "c": "The dashed line at $\\dfrac12$ is in the empty band."
         },
         {
          "w": "It would need $\\cos x = 2$",
@@ -7227,6 +7655,10 @@ window.UNITS.p3={
          "m": "M1"
         },
         {
+         "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.866,0.5 | pt 0.866,0.5 ne ? | dash 0.866,0.5 0.866,0 | seg 0,0 -0.866,-0.5 | pt -0.866,-0.5 sw ? | dash -0.866,-0.5 -0.866,0]]",
+         "c": "Points half a turn apart have the same tangent."
+        },
+        {
          "w": "$x = \\dfrac\\pi6, \\dfrac{7\\pi}{6}$",
          "r": "The period of tangent is $\\pi$.",
          "m": "A1",
@@ -7270,6 +7702,10 @@ window.UNITS.p3={
          "w": "$\\cos x = \\dfrac12$ or $\\cos x = -1$",
          "r": "Invert each value.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.5,0.866 | pt 0.5,0.866 ne ? | dash 0.5,0.866 0.5,0 | seg 0,0 -1,0 | pt -1,0 nw ? | seg 0,0 0.5,-0.866 | pt 0.5,-0.866 se ? | dash 0.5,-0.866 0.5,0]]",
+         "c": "Two points have the $x$-coordinate $\\dfrac12$ and one has $-1$."
         },
         {
          "w": "$x = \\dfrac\\pi3, \\pi, \\dfrac{5\\pi}{3}$",
@@ -7364,6 +7800,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "Rearrange the Pythagorean identity."
+      },
+      {
+       "f": "[[geo auto 220 170 | poly 0,0 4,0 4,3 | rt 4,0 0,0 4,3 | side 4,0 0,0 cos x | side 4,3 4,0 sin x | side 0,0 4,3 1 | ang 0,0 4,0 4,3 x]]",
+       "c": "The Pythagorean theorem links the two legs."
       },
       {
        "w": "$1 - \\sin^2 x = \\cos^2 x$",
@@ -7470,6 +7910,10 @@ window.UNITS.p3={
        "p": "Split the angle into angles you know exactly."
       },
       {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.707,0.707 | pt 0.707,0.707 ne 45° | seg 0,0 0.259,0.966 | pt 0.259,0.966 ne 75°]]",
+       "c": "From $45^\\circ$ another $30^\\circ$ reaches $75^\\circ$."
+      },
+      {
        "w": "$75^\\circ = 45^\\circ + 30^\\circ$",
        "r": "Choose special angles.",
        "rules": [
@@ -7520,6 +7964,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "Find cosine first."
+      },
+      {
+       "f": "[[geo auto 220 170 | poly 0,0 4,0 4,3 | rt 4,0 0,0 4,3 | side 4,0 0,0 ? | side 4,3 4,0 3 | side 0,0 4,3 5 | ang 0,0 4,0 4,3 θ]]",
+       "c": "The missing leg gives the cosine."
       },
       {
        "w": "$2\\sin\\theta\\cos\\theta = \\dfrac{24}{25}$",
@@ -7642,6 +8090,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Choose the form that uses only cosine."
+        },
+        {
+         "f": "[[geo auto 140 190 | poly 0,0 1,0 1,2.828 | rt 1,0 0,0 1,2.828 | side 1,0 0,0 1 | side 0,0 1,2.828 3 | ang 0,0 1,0 1,2.828 θ]]",
+         "c": "The adjacent side is one third of the hypotenuse."
         },
         {
          "w": "$\\cos 2\\theta = 2\\cos^2\\theta - 1$",
@@ -7920,6 +8372,10 @@ window.UNITS.p3={
          "m": "A1"
         },
         {
+         "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.866,0.5 | pt 0.866,0.5 ne ? | dash 0.866,0.5 0.866,0 | seg 0,0 -0.866,0.5 | pt -0.866,0.5 nw ? | dash -0.866,0.5 -0.866,0 | seg 0,0 0,-1 | pt 0,-1 se ?]]",
+         "c": "Two points have the height $\\dfrac12$ and one has the height $-1$."
+        },
+        {
          "w": "$x = \\dfrac\\pi6, \\dfrac{5\\pi}{6}, \\dfrac{3\\pi}{2}$",
          "r": "Solve both cases.",
          "m": "A1"
@@ -7969,6 +8425,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "A single sine wave is largest when its input is a quarter turn."
+        },
+        {
+         "f": "[[plot -0.5 6.8 -2 2 | fn sin(x)+cos(x) ; 0 6.2832 | ha 1.4142 | pt 0.7854,1.4142 n (?, ?) | pix 2 | step 1 1]]",
+         "c": "The graph of $y = \\sin x + \\cos x$ is a sine wave moved to the left."
         },
         {
          "w": "Maximum $\\sqrt2$",
@@ -8046,6 +8506,10 @@ window.UNITS.p3={
        "p": "Multiply the unit circle values by $r$."
       },
       {
+       "f": "[[plot -6.133 6.133 -4.6 4.6 | seg 0,0 -2,3.464 -- | pt -2,3.464 nw (4, 2π/3) | guide -2,0 -2,3.464 | guide 0,3.464 -2,3.464]]",
+       "c": "Turn to the angle, then go out $4$. Read the $x$ and the $y$."
+      },
+      {
        "w": "$\\left(4\\cos\\dfrac{2\\pi}{3}, 4\\sin\\dfrac{2\\pi}{3}\\right)$",
        "r": "Scale by the radius.",
        "rules": [
@@ -8096,6 +8560,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "A negative radius points the opposite way."
+      },
+      {
+       "f": "[[plot -4.8 4.8 -3.6 3.6 | seg 0,0 2.121,2.121 -- | pt 2.121,2.121 ne (3, π/4) | seg 0,0 -2.121,-2.121 -- | pt -2.121,-2.121 sw π/4 + π]]",
+       "c": "Turn to the opposite ray, then go backward $3$."
       },
       {
        "w": "$\\left(-3, \\dfrac\\pi4 + \\pi\\right)$",
@@ -8207,6 +8675,10 @@ window.UNITS.p3={
        "p": "Use the distance from the origin."
       },
       {
+       "f": "[[geo auto 230 200 | arr -15.6,0 15.65,0 | arr 0,-15.6 0,15.65 | tag 15.65,0 e x | tag 0,15.65 n y | poly 0,0 5,0 5,-12 | rt 5,0 0,0 5,-12 | dot 5,-12 | tag 2.5,0 n 5 | tag 5,-6 e −12 | tag 2.5,-6 sw r]]",
+       "c": "The distance from the origin is the hypotenuse."
+      },
+      {
        "w": "$\\sqrt{5^2 + (-12)^2} = 13$",
        "r": "Apply the distance formula.",
        "rules": [
@@ -8259,6 +8731,10 @@ window.UNITS.p3={
        "p": "Find the modulus and the argument."
       },
       {
+       "f": "[[geo auto 230 230 | arr -1.35,0 1.35,0 | arr 0,-1.35 0,1.35 | tag 1.35,0 e Re | tag 0,1.35 n Im | arr 0,0 1,1 | dot 1,1 | tag 1,1 ne 1 + i | dash 1,0 1,1 | ang 0,0 1,0 1,1 θ | tag 0.5,0.5 nw r]]",
+       "c": "Let $r$ be the modulus and let $\\theta$ be the argument."
+      },
+      {
        "w": "$r = \\sqrt2$ and $\\theta = \\dfrac\\pi4$",
        "r": "Read the point $(1, 1)$.",
        "rules": [
@@ -8290,6 +8766,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Multiply the radius by the cosine and sine."
+        },
+        {
+         "f": "[[plot -6.667 6.667 -5 5 | seg 0,0 5.196,-3 -- | pt 5.196,-3 s (6, −π/6) | guide 5.196,0 5.196,-3 | guide 0,-3 5.196,-3]]",
+         "c": "Turn $\\dfrac{\\pi}{6}$ clockwise, then go out $6$."
         },
         {
          "w": "$x = 6\\cos\\left(-\\dfrac\\pi6\\right) = 3\\sqrt3$",
@@ -8335,6 +8815,10 @@ window.UNITS.p3={
           ]
          ],
          "y": "The two differences are the legs of a right triangle, and the distance is its hypotenuse."
+        },
+        {
+         "f": "[[geo auto 230 200 | arr -5.2,0 5.25,0 | arr 0,-5.2 0,5.25 | tag 5.25,0 e x | tag 0,5.25 n y | poly 0,0 -4,0 -4,-4 | rt -4,0 0,0 -4,-4 | dot -4,-4 | tag -2,0 n 4 | tag -4,-2 w 4 | tag -2,-2 se r | ang 0,0 -4,0 -4,-4 π/4]]",
+         "c": "The point is in quadrant III."
         },
         {
          "w": "Reference angle $\\dfrac\\pi4$ in quadrant III",
@@ -8458,6 +8942,10 @@ window.UNITS.p3={
          "p": "Use the conversion relations."
         },
         {
+         "f": "[[plot -6.667 6.667 -5 5 | polar 4 ; 0 6.283 | line 1.732,0 | dots 2,3.464]]",
+         "c": "The circle is $r = 4$. The line is $\\theta = \\dfrac{\\pi}{3}$."
+        },
+        {
          "w": "$x^2 + y^2 = 16$",
          "r": "Square the radius.",
          "m": "A1"
@@ -8521,6 +9009,10 @@ window.UNITS.p3={
          "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
         },
         {
+         "f": "[[plot -6.667 6.667 -5 5 | polar 6*cos(x) ; 0 3.142 | pt 3,0 s (3, 0)]]",
+         "c": "The circle passes through the pole. Its center is on the $x$-axis."
+        },
+        {
          "k": "The point at $\\theta = 0$ is $(6, 0)$, on the circle."
         }
        ],
@@ -8533,6 +9025,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "Replace $x$ with $r\\cos\\theta$."
+        },
+        {
+         "f": "[[plot -5.333 5.333 -4 4 | seg 0,0 2,2.75 -- | pt 2,2.75 nw (r, θ) | vd 2 | guide 2,0 2,2.75 | tag 1,0 s 2]]",
+         "c": "Every point of the line has the horizontal distance $2$."
         },
         {
          "w": "$r\\cos\\theta = 2$",
@@ -8582,6 +9078,10 @@ window.UNITS.p3={
          "m": "M1"
         },
         {
+         "f": "[[geo auto 230 230 | arr -4.676,0 4.676,0 | arr 0,-4.676 0,4.676 | tag 4.676,0 e Re | tag 0,4.676 n Im | arr 0,0 -2,3.464 | dot -2,3.464 | tag -2,3.464 nw z | dash -2,0 -2,3.464 | tag -2,1.7 w 2√3 | tag -1,0 s 2 | ang 0,0 -2,3.464 -2,0 π/3]]",
+         "c": "The point is in quadrant II, so subtract the reference angle from $\\pi$."
+        },
+        {
          "w": "$\\theta = \\dfrac{2\\pi}{3}$",
          "r": "Quadrant II with reference $\\tfrac\\pi3$.",
          "m": "A1"
@@ -8619,6 +9119,10 @@ window.UNITS.p3={
          "m": "A1"
         },
         {
+         "f": "[[geo auto 230 230 | arr -4.676,0 4.676,0 | arr 0,-4.676 0,4.676 | tag 4.676,0 e Re | tag 0,4.676 n Im | arr 0,0 -2,3.464 | dot -2,3.464 | tag -2,3.464 nw z | arr 0,0 2,-3.464 | dot 2,-3.464 | tag 2,-3.464 se −z]]",
+         "c": "$-z$ is half a turn from $z$."
+        },
+        {
          "w": "Argument $\\dfrac{2\\pi}{3} + \\pi = \\dfrac{5\\pi}{3}$",
          "r": "A half turn.",
          "m": "A1",
@@ -8649,6 +9153,10 @@ window.UNITS.p3={
          "w": "The angle between the rays is $\\dfrac\\pi2$",
          "r": "Subtract the angles.",
          "m": "M1"
+        },
+        {
+         "f": "[[plot -6.133 6.133 -4.6 4.6 | seg 0,0 -2,3.464 -- | pt -2,3.464 nw (4, 2π/3) | seg 0,0 3.464,2 -- | pt 3.464,2 e (4, π/6) | seg -2,3.464 3.464,2 -- | tag 0.8,2.8 n ?]]",
+         "c": "The two rays have length $4$ and meet at a right angle."
         },
         {
          "w": "The distance is $\\sqrt{4^2 + 4^2} = 4\\sqrt2$",
@@ -8738,6 +9246,10 @@ window.UNITS.p3={
        "y": "The distance from the pole repeats as the angle turns."
       },
       {
+       "f": "[[plot -3.2 3.2 -2.4 2.4 | polar 2*cos(3*x) ; 0 3.142]]",
+       "c": "The graph is traced once between $0$ and $\\pi$."
+      },
+      {
        "k": "The petals each have length two."
       }
      ],
@@ -8788,6 +9300,10 @@ window.UNITS.p3={
         ]
        ],
        "y": "The distance from the pole repeats as the angle turns."
+      },
+      {
+       "f": "[[plot -6.667 6.667 -5 5 | polar 3+3*cos(x) ; 0 6.283 | pt 6,0 se (6, 0)]]",
+       "c": "$r = 3 + 3\\cos\\theta$ has a point at the pole."
       },
       {
        "k": "At $\\theta = \\pi$ the radius falls to zero."
@@ -8842,6 +9358,10 @@ window.UNITS.p3={
        "y": "The distance from the pole repeats as the angle turns."
       },
       {
+       "f": "[[plot -4.8 4.8 -3.6 3.6 | polar 1+2*sin(x) ; 0 6.283 | pt 1,0 se r = 1 | pt 0,3 ne r = 3 | pt -1,0 sw r = 1]]",
+       "c": "The points from the table show the shape. The inner loop is where $r$ is negative."
+      },
+      {
        "k": "The negative value shows an inner loop."
       }
      ],
@@ -8894,6 +9414,10 @@ window.UNITS.p3={
        "y": "The distance from the pole repeats as the angle turns."
       },
       {
+       "f": "[[plot -6.667 6.667 -5 5 | polar 4 ; 0 6.283]]",
+       "c": "A circle with its center at the pole."
+      },
+      {
        "k": "In rectangular form it reads as a sum of two squares."
       }
      ],
@@ -8944,6 +9468,10 @@ window.UNITS.p3={
         ]
        ],
        "y": "The distance from the pole repeats as the angle turns."
+      },
+      {
+       "f": "[[plot -6.667 6.667 -5 5 | polar 2-2*sin(x) ; 0 6.283 | dots 0,0]]",
+       "c": "The curve comes in to the pole along the upward direction."
       },
       {
        "k": "The radius at $\\tfrac\\pi2$ vanishes."
@@ -9527,6 +10055,10 @@ window.UNITS.p3={
        "p": "Find the sign of $r$ and the trend of $r$."
       },
       {
+       "f": "[[plot -6.667 6.667 -5 5 | polar 2+4*cos(x) ; 0 6.283 | pt 2,3.464 ne θ = π/3 | seg 0,0 2,3.464 --]]",
+       "c": "As the ray turns past $\\dfrac{\\pi}{3}$, the point comes closer to the pole."
+      },
+      {
        "w": "$r\\left(\\dfrac\\pi3\\right) = 4$, and $\\cos\\theta$ is decreasing",
        "r": "Check both.",
        "rules": [
@@ -9631,6 +10163,10 @@ window.UNITS.p3={
        "p": "Change in $r$ over change in $\\theta$."
       },
       {
+       "f": "[[plot -4.8 4.8 -3.6 3.6 | polar 1+2*sin(x) ; 0 1.571 | pt 1,0 se r = 1 | pt 0,3 ne r = 3 | polard 1+2*sin(x) ; 1.5708 6.2832]]",
+       "c": "The solid part goes from $\\theta = 0$ to $\\theta = \\dfrac{\\pi}{2}$."
+      },
+      {
        "w": "$\\dfrac{3 - 1}{\\pi/2} = \\dfrac4\\pi$",
        "r": "Divide the changes.",
        "rules": [
@@ -9667,6 +10203,10 @@ window.UNITS.p3={
          "w": "$r(0) = 3$ and $r\\left(\\dfrac\\pi2\\right) = 5$",
          "r": "Compute the radii.",
          "m": "M1"
+        },
+        {
+         "f": "[[plot -7.467 7.467 -5.6 5.6 | polar 3+2*sin(x) ; 0 1.571 | pt 3,0 se r = 3 | pt 0,5 ne r = 5 | polard 3+2*sin(x) ; 1.5708 6.2832]]",
+         "c": "The solid part goes from $\\theta = 0$ to $\\theta = \\dfrac{\\pi}{2}$."
         },
         {
          "w": "$\\dfrac{2}{\\pi/2} = \\dfrac4\\pi$",
@@ -9730,6 +10270,10 @@ window.UNITS.p3={
          "p": "Solve for the zero first."
         },
         {
+         "f": "[[plot -0.3 3.6 -2 4 | fn 1+2*cos(x) ; 0 3.1416 | dots 2.0944,0 | xl θ | yl r | pix 3 | step 1 1]]",
+         "c": "This graph shows $r$ against $\\theta$. Find where it crosses the axis."
+        },
+        {
          "w": "$r = 0$ at $\\theta = \\dfrac{2\\pi}{3}$",
          "r": "Cosine equals $-\\tfrac12$.",
          "m": "M1",
@@ -9770,6 +10314,10 @@ window.UNITS.p3={
          "w": "$r$ decreases on the whole interval",
          "r": "Cosine falls on $(0, \\pi)$.",
          "m": "M1"
+        },
+        {
+         "f": "[[plot -3.6 3.6 -2.7 2.7 | polar 1+2*cos(x) ; 2.094 3.142 | pt 3,0 se start | polard 1+2*cos(x) ; 0 2.0944]]",
+         "c": "Dashed: $r > 0$, moving in. Solid: $r < 0$, moving out on the opposite side."
         },
         {
          "w": "Away only where $r < 0$: $\\left(\\dfrac{2\\pi}{3}, \\pi\\right)$",
@@ -9841,6 +10389,10 @@ window.UNITS.p3={
          "p": "$r$ is always positive, so distance equals $r$."
         },
         {
+         "f": "[[plot -10.667 10.667 -8 8 | polar 4-3*sin(x) ; 0 6.283 | pt 0,1 ne r = 1 | pt 0,-7 se r = 7]]",
+         "c": "The curve is closest at the top and farthest at the bottom."
+        },
+        {
          "w": "Smallest $r = 1$ at $\\theta = \\dfrac\\pi2$",
          "r": "Sine is one.",
          "m": "A1"
@@ -9876,6 +10428,10 @@ window.UNITS.p3={
        "sol": [
         {
          "p": "The distance rises where sine falls."
+        },
+        {
+         "f": "[[plot -10.667 10.667 -8 8 | polar 4-3*sin(x) ; 1.571 4.712 | pt 0,1 ne θ = π/2 | pt 0,-7 se θ = 3π/2 | polard 4-3*sin(x) ; 4.7124 7.854]]",
+         "c": "On the solid part the curve moves away from the pole."
         },
         {
          "w": "$r$ increases where $\\sin\\theta$ decreases",
@@ -9920,6 +10476,10 @@ window.UNITS.p3={
          "p": "The radius grows steadily with the angle."
         },
         {
+         "f": "[[plot -9.333 9.333 -7 7 | polar x/2 ; 0 12.566 | pt 3.142,0 se π | pt 6.283,0 se 2π]]",
+         "c": "Two turns of the spiral. The labels show the distance after each turn."
+        },
+        {
          "w": "The distance $\\dfrac{\\theta}{2}$ always increases",
          "r": "Positive and increasing.",
          "m": "A1"
@@ -9957,6 +10517,10 @@ window.UNITS.p3={
          "m": "M1"
         },
         {
+         "f": "[[plot -0.2 1.9 -3 3 | fn 2*cos(2*x) ; 0 1.5708 | dots 0.7854,0 | xl θ | yl r | pix 4 | step 1 1]]",
+         "c": "This graph shows $r$ against $\\theta$. The distance is the size of $r$."
+        },
+        {
          "w": "$q$ decreases from $2$ to $-2$ on the interval",
          "r": "Cosine falls on $(0, \\pi)$.",
          "m": "A1"
@@ -9992,6 +10556,10 @@ window.UNITS.p3={
          "w": "Graph $y = \\dfrac x2$ and $y = 2\\cos 2x$",
          "r": "Set up the intersection.",
          "m": "M1"
+        },
+        {
+         "f": "[[plot -0.2 1.9 -3 3 | fn x/2 | fd 2*cos(2*x) ; 0 1.8 | pt 0.698,0.349 ne (?, ?) | xl θ | yl r | step 0.5 1]]",
+         "c": "Solid: $p$. Dashed: $q$. They meet once here."
         },
         {
          "w": "$\\theta \\approx 0.698$, $r \\approx 0.349$",
@@ -10061,6 +10629,10 @@ window.UNITS.p3={
      "p": "Look for an input that differs from $3$ by whole periods."
     },
     {
+     "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 0.429,-0.15 0.429,0.15 | seg 0.857,-0.15 0.857,0.15 | seg 1.286,-0.15 1.286,0.15 | seg 1.714,-0.15 1.714,0.15 | name 1.714,-0.65 4 | seg 2.143,-0.15 2.143,0.15 | seg 2.571,-0.15 2.571,0.15 | seg 3,-0.15 3,0.15 | seg 3.429,-0.15 3.429,0.15 | name 3.429,-0.65 8 | seg 3.857,-0.15 3.857,0.15 | seg 4.286,-0.15 4.286,0.15 | seg 4.714,-0.15 4.714,0.15 | seg 5.143,-0.15 5.143,0.15 | name 5.143,-0.65 12 | seg 5.571,-0.15 5.571,0.15 | seg 6,-0.15 6,0.15 | seg 6.429,-0.15 6.429,0.15 | seg 6.857,-0.15 6.857,0.15 | name 6.857,-0.65 16 | seg 7.286,-0.15 7.286,0.15 | seg 7.714,-0.15 7.714,0.15 | seg 8.143,-0.15 8.143,0.15 | seg 8.571,-0.15 8.571,0.15 | name 8.571,-0.65 20 | seg 9,-0.15 9,0.15 | seg 9.429,-0.15 9.429,0.15 | seg 9.857,-0.15 9.857,0.15 | seg 10.286,-0.15 10.286,0.15 | name 10.286,-0.65 24 | seg 10.714,-0.15 10.714,0.15 | seg 11.143,-0.15 11.143,0.15 | seg 11.571,-0.15 11.571,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 28 | arr 1.286,0.75 4.286,0.75 | name 2.786,1.25 +7 | arr 4.286,1.9 7.286,1.9 | name 5.786,2.4 +7 | dash 4.286,0.75 4.286,1.9 | arr 7.286,3.05 10.286,3.05 | name 8.786,3.55 +7 | dash 7.286,1.9 7.286,3.05 | dot 1.286,0 | dot 10.286,0]]",
+     "c": "Whole periods lead from $3$ to $24$."
+    },
+    {
      "w": "$24 - 3 = 21 = 3 \\cdot 7$",
      "r": "Count the periods.",
      "rules": [
@@ -10115,6 +10687,10 @@ window.UNITS.p3={
    "sol": [
     {
      "p": "Radians count radii along the arc."
+    },
+    {
+     "f": "[[geo auto 220 200 | poly 0,0 6,0 5.986,0.416 5.942,0.831 5.87,1.241 5.77,1.645 5.642,2.042 5.487,2.428 5.305,2.803 5.098,3.164 4.866,3.511 4.61,3.84 4.333,4.15 4.034,4.441 3.717,4.71 3.381,4.957 3.029,5.179 2.662,5.377 2.282,5.549 1.892,5.694 1.492,5.811 1.085,5.901 0.673,5.962 0.258,5.994 -0.159,5.998 -0.574,5.972 -0.987,5.918 -1.396,5.835 -1.797,5.725 -2.19,5.586 -2.572,5.421 -2.942,5.229 -3.298,5.012 -3.638,4.771 -3.96,4.507 -4.263,4.222 -4.546,3.916 -4.807,3.591 | side 6,0 0,0 ? | tag 1.892,5.694 ne 15 cm | ang 0,0 6,0 -4.807,3.591 2.5]]",
+     "c": "The arc is $2.5$ times as long as the radius."
     },
     {
      "w": "Radius $= \\dfrac{15}{2.5} = 6$",
@@ -10173,6 +10749,10 @@ window.UNITS.p3={
      "p": "Find the reference angle and the quadrant."
     },
     {
+     "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.866,-0.5 | pt -0.866,-0.5 sw 7π/6 | dash -0.866,-0.5 -0.866,0 | ang 0,0 -1,0 -0.866,-0.5 π/6]]",
+     "c": "The $x$-coordinate is negative."
+    },
+    {
      "w": "$\\cos\\dfrac{7\\pi}{6} = -\\cos\\dfrac\\pi6$",
      "r": "Quadrant III changes the sign.",
      "rules": [
@@ -10229,6 +10809,10 @@ window.UNITS.p3={
      "p": "Test sign and direction separately."
     },
     {
+     "f": "[[plot -0.5 6.8 -1.5 1.5 | fn cos(x) ; 3.141592653589793 4.71238898038469 | fd cos(x) ; 0 6.2832 | dots 3.1416,-1 4.7124,0 | pix 2 | step 1 1]]",
+     "c": "The solid part is below the axis and goes up."
+    },
+    {
      "w": "After $\\pi$ cosine climbs but stays below zero until $\\dfrac{3\\pi}{2}$",
      "r": "Combine both conditions.",
      "rules": [
@@ -10283,6 +10867,10 @@ window.UNITS.p3={
    "sol": [
     {
      "p": "The amplitude is the size of the coefficient."
+    },
+    {
+     "f": "[[plot -1 11.5 -1 8 | fn 4-2.5*cos(0.62832*x) ; 0 11 | ha 4 | dots 0,1.5 10,1.5 | pt 5,6.5 n maximum | step 1 1]]",
+     "c": "The wave starts at a minimum, because the cosine is turned upside down."
     },
     {
      "w": "$4 + 2.5 = 6.5$ and $\\dfrac{2\\pi}{\\pi/5} = 10$",
@@ -10351,6 +10939,10 @@ window.UNITS.p3={
       ]
      ],
      "y": "Each constant stretches or slides the basic wave in one way."
+    },
+    {
+     "f": "[[plot -0.5 6.8 -1.5 1.5 | fn -cos(x-0.5236) ; 0 6.2832 | fd cos(x) ; 0 6.2832 | pix 6 | step 2 1]]",
+     "c": "Dashed: $y = \\cos x$. Solid: the shifted and reflected wave."
     },
     {
      "k": "At $x = \\tfrac\\pi6$ the value is $-1$."
@@ -10470,6 +11062,10 @@ window.UNITS.p3={
      "y": "$\\tan = \\dfrac{\\sin}{\\cos}$ and $\\cos x = 0$ at those inputs."
     },
     {
+     "f": "[[plot -4 10 -12 12 | fn 4*tan(0.5235988*x) ; -4 -3.616 | fn 4*tan(0.5235988*x) ; -2.384 2.384 | fn 4*tan(0.5235988*x) ; 3.616 8.384 | fn 4*tan(0.5235988*x) ; 9.616 10 | vd -3 | vd 3 | vd 9 | arr -3,10 3,10 | arr 3,10 -3,10 | tag 1.2,10 n period | step 1 4]]",
+     "c": "The branches repeat every $6$."
+    },
+    {
      "k": "Inputs six apart differ by one half turn."
     }
    ],
@@ -10512,6 +11108,10 @@ window.UNITS.p3={
    "sol": [
     {
      "p": "Arccosine answers lie between $0$ and $\\pi$."
+    },
+    {
+     "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.866,0.5 | pt -0.866,0.5 nw ? | dash -0.866,0.5 -0.866,0 | ang 0,0 -0.866,0.5 -1,0 π/6]]",
+     "c": "Arccos gives the angle in the top half."
     },
     {
      "w": "$\\cos\\dfrac{5\\pi}{6} = -\\dfrac{\\sqrt3}{2}$",
@@ -10582,6 +11182,10 @@ window.UNITS.p3={
      "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
     },
     {
+     "f": "[[plot -0.5 6.8 -1.5 1.5 | fn cos(x) ; 0 6.2832 | ha 0.5 | dots 1.0472,0.5 1.5708,0 4.7124,0 5.236,0.5 | pix 2 | step 1 1]]",
+     "c": "$\\cos x = 0$ twice and $\\cos x = \\dfrac12$ twice."
+    },
+    {
      "k": "The four answers are $\\tfrac\\pi3, \\tfrac\\pi2, \\tfrac{3\\pi}{2}, \\tfrac{5\\pi}{3}$."
     }
    ],
@@ -10624,6 +11228,10 @@ window.UNITS.p3={
    "sol": [
     {
      "p": "Cosecant is one over sine."
+    },
+    {
+     "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.5,-0.866 | pt -0.5,-0.866 sw 4π/3 | dash -0.5,-0.866 -0.5,0 | ang 0,0 -1,0 -0.5,-0.866 π/3]]",
+     "c": "The sine is the height, which is negative."
     },
     {
      "w": "$\\dfrac{1}{-\\sqrt3/2} = -\\dfrac{2}{\\sqrt3}$",
@@ -10738,6 +11346,10 @@ window.UNITS.p3={
      "p": "Find the direction and distance."
     },
     {
+     "f": "[[plot -8 8 -6 6 | seg 0,0 0,-5 -- | pt 0,-5 se (0, −5)]]",
+     "c": "The ray points straight down."
+    },
+    {
      "w": "The distance is $5$ and the direction is downward",
      "r": "Read the axis.",
      "rules": [
@@ -10806,6 +11418,10 @@ window.UNITS.p3={
      "y": "The distance from the pole repeats as the angle turns."
     },
     {
+     "f": "[[plot -7.467 7.467 -5.6 5.6 | polar 5*cos(2*x) ; 0 6.283]]",
+     "c": "Each quarter turn starts a new petal."
+    },
+    {
      "k": "Each petal has length five."
     }
    ],
@@ -10850,6 +11466,10 @@ window.UNITS.p3={
      "p": "Check the sign of $r$ and its trend together."
     },
     {
+     "f": "[[plot -3.2 3.2 -2.4 2.4 | polar 3*cos(x) ; 1.571 3.142 | polard 3*cos(x) ; 0 1.5708]]",
+     "c": "The solid part starts at the pole and moves away from it. Here $r$ is negative."
+    },
+    {
      "w": "$r$ goes from $0$ to $-3$",
      "r": "Compute the ends.",
      "rules": [
@@ -10885,6 +11505,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "Remove whole periods."
+      },
+      {
+       "f": "[[plot -1 28 -2 7 | dots 0,2 1,6 2,3 3,-1 4,0 5,2 6,6 7,3 8,-1 9,0 10,2 11,6 12,3 13,-1 14,0 15,2 16,6 17,3 18,-1 19,0 20,2 21,6 22,3 23,-1 24,0 25,2 26,6 27,3 | open 13,-1 27,3 | vd 5 | vd 10 | vd 15 | vd 20 | vd 25 | step 5 1]]",
+       "c": "The five values repeat in every block. The open points are $f(13)$ and $f(27)$."
       },
       {
        "w": "$f(13) = f(3) = -1$",
@@ -10978,6 +11602,10 @@ window.UNITS.p3={
        "p": "Multiply the unit circle values by ten."
       },
       {
+       "f": "[[geo auto 230 230 | circ 0,0 10 | arr -13,0 13.05,0 | arr 0,-13 0,13.05 | tag 13.05,0 e x | tag 0,13.05 n y | poly 0,0 -8.66,5 -8.66,0 | rt -8.66,0 -8.66,5 0,0 | dot -8.66,5 | tag -8.66,5 nw (x, y) | tag -4.33,2.5 ne 10 | tag -3.6,0.95 w π/6]]",
+       "c": "The $x$-coordinate is negative and the $y$-coordinate is positive."
+      },
+      {
        "w": "$x = 10\\cos\\dfrac{5\\pi}{6} = -5\\sqrt3$",
        "r": "Horizontal coordinate.",
        "m": "A1"
@@ -11056,6 +11684,10 @@ window.UNITS.p3={
        "p": "Use the unit circle relation and the quadrant."
       },
       {
+       "f": "[[geo auto 300 300 | arr -31.2,0 31.25,0 | arr 0,-31.2 0,31.25 | tag 31.25,0 e x | tag 0,31.25 n y | poly 0,0 -7,0 -7,-24 | rt -7,0 0,0 -7,-24 | dot -7,-24 | tag -3.5,0 n 7 | tag -7,-12 w ? | tag -5.2,-20 e 25]]",
+       "c": "Both coordinates are negative in quadrant III."
+      },
+      {
        "w": "$\\sin^2\\theta = 1 - \\dfrac{49}{625} = \\dfrac{576}{625}$",
        "r": "Rearrange the relation.",
        "m": "M1",
@@ -11091,6 +11723,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "A half turn reverses the point."
+      },
+      {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.28,-0.96 | pt -0.28,-0.96 sw θ | dash -0.28,-0.96 -0.28,0 | seg 0,0 0.28,0.96 | pt 0.28,0.96 ne θ + π | dash 0.28,0.96 0.28,0]]",
+       "c": "Half a turn changes the sign of the height."
       },
       {
        "w": "$\\sin(\\theta + \\pi) = -\\sin\\theta$",
@@ -11139,6 +11775,10 @@ window.UNITS.p3={
        "p": "Find where the wave falls in one period, then repeat."
       },
       {
+       "f": "[[plot -0.5 13.2 -1.5 1.5 | fn sin(x) ; 1.5707963267948966 4.71238898038469 | fd sin(x) ; 0 12.5664 | fn sin(x) ; 7.854 10.9956 | dots 1.5708,1 4.7124,-1 7.854,1 10.9956,-1 | pix 2 | step 1 1]]",
+       "c": "The solid parts go down from left to right."
+      },
+      {
        "w": "Falls on $\\left(\\dfrac\\pi2, \\dfrac{3\\pi}{2}\\right)$",
        "r": "First period.",
        "m": "M1"
@@ -11174,6 +11814,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "Look for the bowl shaped half."
+      },
+      {
+       "f": "[[plot -0.5 6.8 -1.5 1.5 | fn sin(x) ; 3.141592653589793 6.2832 | fd sin(x) ; 0 6.2832 | pix 2 | step 1 1]]",
+       "c": "The solid part bends upward."
       },
       {
        "w": "Concave up where the curve is below the axis",
@@ -11222,6 +11866,10 @@ window.UNITS.p3={
        "p": "Read the extremes and the period from the graph."
       },
       {
+       "f": "[[plot -0.5 6.8 -3 5 | fn 3*sin(2*x)+1 ; 0 6.2832 | ha 4 | ha -2 | ha 1 | seg 0.7854,1 0.7854,4 -- | tag 0.85,2.5 e a | tag 5.3,1 n y = d | pix 2 | step 1 1]]",
+       "c": "The midline is halfway between the top and the bottom."
+      },
+      {
        "w": "$a = \\dfrac{4 - (-2)}{2} = 3$",
        "r": "Half the spread.",
        "m": "A1"
@@ -11257,6 +11905,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "The maximum is reached once per cycle."
+      },
+      {
+       "f": "[[plot -0.5 6.8 -3 5 | fn 3*sin(2*x)+1 ; 0 6.2832 | ha 4 | dots 0.7854,4 3.927,4 | pix 2 | step 1 1]]",
+       "c": "$y = 4$ is the top of the wave."
       },
       {
        "w": "$x = \\dfrac\\pi4$",
@@ -11342,6 +11994,10 @@ window.UNITS.p3={
        "p": "Add and subtract the amplitude from the midline."
       },
       {
+       "f": "[[plot -0.5 6.8 -6 4 | fn 4*cos(3*x-1.5708)-1 ; 0 6.2832 | ha -1 | ha 3 | ha -5 | pix 2 | step 1 1]]",
+       "c": "The top and the bottom are $4$ from the midline."
+      },
+      {
        "w": "Lowest $-1 - 4 = -5$ and highest $-1 + 4 = 3$",
        "r": "Go one amplitude each way from the midline.",
        "m": "A1"
@@ -11420,6 +12076,10 @@ window.UNITS.p3={
        "p": "Solve where the sine equals a fixed value."
       },
       {
+       "f": "[[plot -20 380 -2 18 | fn 12.2+2.8*sin(0.0172142*(x-81)) ; 0 365 | ha 14 | pt 121.6,14 nw ? | pt 222.9,14 ne ? | xl day t | yl hours D | step 40 2]]",
+       "c": "The wave meets the height $14$ twice."
+      },
+      {
        "w": "$\\sin\\left(\\dfrac{2\\pi}{365}(t - 81)\\right) = \\dfrac{1.8}{2.8}$",
        "r": "Isolate the sine.",
        "m": "M1"
@@ -11489,6 +12149,10 @@ window.UNITS.p3={
        "m": "A1"
       },
       {
+       "f": "[[plot -0.5 6.8 -6 6 | fn 2*tan(x+0.785398) ; -0.5 0.461 | fn 2*tan(x+0.785398) ; 1.11 3.602 | fn 2*tan(x+0.785398) ; 4.252 6.8 | vd 0.785 | vd 3.927 | tag 2.4,4 n x = π/4 + kπ | pix 4 | step 2 2]]",
+       "c": "Let $k$ be a whole number. The asymptotes are $\\pi$ apart."
+      },
+      {
        "k": "The two are a half turn apart."
       }
      ],
@@ -11526,6 +12190,10 @@ window.UNITS.p3={
        "y": "Each value recurs after a full turn, and sine and cosine reach it twice per turn."
       },
       {
+       "f": "[[plot -0.5 6.8 -6 6 | fn 2*tan(x+0.785398) ; -0.5 0.461 | fn 2*tan(x+0.785398) ; 1.11 3.602 | fn 2*tan(x+0.785398) ; 4.252 6.8 | vd 0.785 | vd 3.927 | ha 2 | dots 0,2 3.1416,2 6.2832,2 | pix 4 | step 2 2]]",
+       "c": "The dashed line meets three branches."
+      },
+      {
        "k": "Each value gives a tangent of one."
       }
      ],
@@ -11559,6 +12227,10 @@ window.UNITS.p3={
        "m": "A1"
       },
       {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.5,-0.866 | pt 0.5,-0.866 se ? | dash 0.5,-0.866 0.5,0]]",
+       "c": "Arctan gives an angle in the right half. The coordinates have opposite signs."
+      },
+      {
        "w": "$-\\dfrac\\pi3$",
        "r": "Tangent is $-\\sqrt3$.",
        "m": "A1"
@@ -11589,6 +12261,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "Draw a right triangle for the angle."
+      },
+      {
+       "f": "[[geo auto 220 170 | poly 0,0 21,0 21,20 | rt 21,0 0,0 21,20 | side 21,0 0,0 21 | side 21,20 21,0 20 | side 0,0 21,20 ? | ang 0,0 21,0 21,20 θ]]",
+       "c": "Let $\\theta$ be the angle with $\\tan\\theta = \\dfrac{20}{21}$."
       },
       {
        "w": "Hypotenuse $\\sqrt{400 + 441} = 29$",
@@ -11653,6 +12329,10 @@ window.UNITS.p3={
        "w": "$\\sin x = \\dfrac12$ or $1$",
        "r": "Each factor.",
        "m": "A1"
+      },
+      {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.866,0.5 | pt 0.866,0.5 ne ? | dash 0.866,0.5 0.866,0 | seg 0,0 -0.866,0.5 | pt -0.866,0.5 nw ? | dash -0.866,0.5 -0.866,0 | seg 0,0 0,1 | pt 0,1 ne ?]]",
+       "c": "Two points have the height $\\dfrac12$ and one has the height $1$."
       },
       {
        "w": "$x = \\dfrac\\pi6, \\dfrac{5\\pi}{6}, \\dfrac\\pi2$",
@@ -11733,6 +12413,10 @@ window.UNITS.p3={
        "y": "They are undefined exactly where the function below is $0$."
       },
       {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.5,0.866 | pt 0.5,0.866 ne ? | dash 0.5,0.866 0.5,0 | seg 0,0 0.5,-0.866 | pt 0.5,-0.866 se ? | dash 0.5,-0.866 0.5,0]]",
+       "c": "Two points have the $x$-coordinate $\\dfrac12$."
+      },
+      {
        "w": "$x = \\dfrac\\pi3, \\dfrac{5\\pi}{3}$",
        "r": "Solve the linear equation for the unknown.",
        "m": "A1"
@@ -11755,6 +12439,10 @@ window.UNITS.p3={
        "w": "Domain: all $x \\ne k\\pi$, where $k$ is a whole number",
        "r": "Zeros of sine.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -0.5 6.8 -10 10 | fn 3/sin(x) ; -0.5 -0.307 | fn 3/sin(x) ; 0.307 2.835 | fn 3/sin(x) ; 3.448 5.977 | fn 3/sin(x) ; 6.59 6.8 | vd 0 | vd 3.142 | vd 6.283 | fd 3*sin(x) ; 0 6.2832 | tag 4.7,6 n x = kπ | pix 2 | step 1 2]]",
+       "c": "The dashed wave is $3\\sin x$. No branch enters the band between $-3$ and $3$."
       },
       {
        "w": "The range of $\\csc x$ is $y \\le -1$ or $y \\ge 1$",
@@ -12073,6 +12761,10 @@ window.UNITS.p3={
        "p": "The distance is the size of $r$."
       },
       {
+       "f": "[[plot -8.8 8.8 -6.6 6.6 | polar 2+4*sin(x) ; 0 6.283 | pt 0,6 ne ? | pt 0,2 se inner loop]]",
+       "c": "The farthest point is at the top."
+      },
+      {
        "w": "The largest sine is $1$, at $\\theta = \\dfrac\\pi2$",
        "r": "Find where $r$ is biggest.",
        "m": "A1"
@@ -12108,6 +12800,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "Divide the change in radius by the change in angle."
+      },
+      {
+       "f": "[[plot -8.8 8.8 -6.6 6.6 | polar 2+4*sin(x) ; 0 1.571 | pt 2,0 se r = 2 | pt 0,6 ne r = 6 | polard 2+4*sin(x) ; 1.5708 6.2832]]",
+       "c": "The solid part goes from $\\theta = 0$ to $\\theta = \\dfrac{\\pi}{2}$."
       },
       {
        "w": "$r(0) = 2$ and $r\\left(\\dfrac\\pi2\\right) = 6$",
@@ -12225,6 +12921,10 @@ window.UNITS.p3={
        "p": "Solve for the cosine and read the unit circle."
       },
       {
+       "f": "[[plot -0.6 9 -0.6 5 | fd 2.5-1.5*cos(0.785398*x) ; 0 8 | fn 2.5-1.5*cos(0.785398*x) ; 2.6667 5.3333 | ha 3.25 | dots 2.6667,3.25 5.3333,3.25 | xl t (s) | yl h (m) | step 1 1]]",
+       "c": "The solid part is at least $3.25$ m high."
+      },
+      {
        "w": "$-1.5\\cos\\left(\\dfrac{\\pi t}{4}\\right) \\ge 0.75$",
        "r": "Move the terms to isolate the unknown.",
        "m": "M1"
@@ -12276,6 +12976,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "Use the unit circle relation and the double angle."
+      },
+      {
+       "f": "[[geo auto 220 170 | poly 0,0 4,0 4,3 | rt 4,0 0,0 4,3 | side 4,0 0,0 ? | side 4,3 4,0 x | side 0,0 4,3 1 | ang 0,0 4,0 4,3 θ]]",
+       "c": "The hypotenuse is $1$, so the opposite side is $x$."
       },
       {
        "w": "$\\cos\\theta = \\sqrt{1 - x^2}$",
@@ -12341,6 +13045,10 @@ window.UNITS.p3={
        "m": "A1"
       },
       {
+       "f": "[[plot -0.5 6.8 -1.5 1.5 | fn sin(2*x) ; 0 6.2832 | fd sin(x) ; 0 6.2832 | dots 0,0 1.0472,0.866 3.1416,0 5.236,-0.866 | pix 2 | step 1 1]]",
+       "c": "Solid: $y = \\sin 2\\theta$. Dashed: $y = \\sin\\theta$. The last meeting point, $2\\pi$, is not in the interval."
+      },
+      {
        "k": "All four give equal sides."
       }
      ],
@@ -12371,6 +13079,10 @@ window.UNITS.p3={
         ]
        ],
        "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 1,0 | pt 1,0 ne ? | seg 0,0 -0.5,0.866 | pt -0.5,0.866 nw ? | dash -0.5,0.866 -0.5,0 | seg 0,0 -0.5,-0.866 | pt -0.5,-0.866 sw ? | dash -0.5,-0.866 -0.5,0]]",
+       "c": "One point has the $x$-coordinate $1$ and two have $-\\dfrac12$."
       },
       {
        "w": "$\\theta = 0, \\dfrac{2\\pi}{3}, \\dfrac{4\\pi}{3}$",
@@ -12571,6 +13283,10 @@ window.UNITS.p3={
      "p": "List inputs a period apart."
     },
     {
+     "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 0.387,-0.15 0.387,0.15 | seg 0.774,-0.15 0.774,0.15 | seg 1.161,-0.15 1.161,0.15 | seg 1.548,-0.15 1.548,0.15 | seg 1.935,-0.15 1.935,0.15 | name 1.935,-0.65 5 | seg 2.323,-0.15 2.323,0.15 | seg 2.71,-0.15 2.71,0.15 | seg 3.097,-0.15 3.097,0.15 | seg 3.484,-0.15 3.484,0.15 | seg 3.871,-0.15 3.871,0.15 | name 3.871,-0.65 10 | seg 4.258,-0.15 4.258,0.15 | seg 4.645,-0.15 4.645,0.15 | seg 5.032,-0.15 5.032,0.15 | seg 5.419,-0.15 5.419,0.15 | seg 5.806,-0.15 5.806,0.15 | name 5.806,-0.65 15 | seg 6.194,-0.15 6.194,0.15 | seg 6.581,-0.15 6.581,0.15 | seg 6.968,-0.15 6.968,0.15 | seg 7.355,-0.15 7.355,0.15 | seg 7.742,-0.15 7.742,0.15 | name 7.742,-0.65 20 | seg 8.129,-0.15 8.129,0.15 | seg 8.516,-0.15 8.516,0.15 | seg 8.903,-0.15 8.903,0.15 | seg 9.29,-0.15 9.29,0.15 | seg 9.677,-0.15 9.677,0.15 | name 9.677,-0.65 25 | seg 10.065,-0.15 10.065,0.15 | seg 10.452,-0.15 10.452,0.15 | seg 10.839,-0.15 10.839,0.15 | seg 11.226,-0.15 11.226,0.15 | seg 11.613,-0.15 11.613,0.15 | name 11.613,-0.65 30 | seg 12,-0.15 12,0.15 | arr 0.774,0.75 4.258,0.75 | name 2.516,1.25 +9 | arr 4.258,1.9 7.742,1.9 | name 6,2.4 +9 | dash 4.258,0.75 4.258,1.9 | arr 7.742,3.05 11.226,3.05 | name 9.484,3.55 +9 | dash 7.742,1.9 7.742,3.05 | dot 0.774,0 | dot 4.258,0 | dot 7.742,0 | dot 11.226,0]]",
+     "c": "Every value of $5$ is one period after the last."
+    },
+    {
      "w": "$2, 11, 20, 29$ are all at most $30$",
      "r": "Add nine repeatedly.",
      "rules": [
@@ -12625,6 +13341,10 @@ window.UNITS.p3={
    "sol": [
     {
      "p": "Divide $y$ by the distance."
+    },
+    {
+     "f": "[[geo auto 230 200 | arr -15.6,0 15.65,0 | arr 0,-15.6 0,15.65 | tag 15.65,0 e x | tag 0,15.65 n y | poly 0,0 5,0 5,-12 | rt 5,0 0,0 5,-12 | dot 5,-12 | tag 2.5,0 n 5 | tag 5,-6 e −12 | tag 2.5,-6 sw r]]",
+     "c": "Let $r$ be the distance from the origin."
     },
     {
      "w": "$r = 13$ so $\\sin\\theta = -\\dfrac{12}{13}$",
@@ -12683,6 +13403,10 @@ window.UNITS.p3={
      "p": "Turn clockwise and find the quadrant."
     },
     {
+     "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.5,-0.866 | pt -0.5,-0.866 sw −2π/3 | dash -0.5,-0.866 -0.5,0 | ang 0,0 -1,0 -0.5,-0.866 π/3]]",
+     "c": "Turn clockwise. The height is negative."
+    },
+    {
      "w": "$\\sin\\left(-\\dfrac{2\\pi}{3}\\right) = -\\sin\\dfrac{2\\pi}{3} = -\\dfrac{\\sqrt3}{2}$",
      "r": "Use that sine is odd.",
      "rules": [
@@ -12739,6 +13463,10 @@ window.UNITS.p3={
      "p": "Follow the last quarter of the wave."
     },
     {
+     "f": "[[plot -0.5 6.8 -1.5 1.5 | fn sin(x) ; 4.71238898038469 6.2832 | fd sin(x) ; 0 6.2832 | dots 4.7124,-1 6.2832,0 | pix 2 | step 1 1]]",
+     "c": "The solid part is below the axis and goes up."
+    },
+    {
      "w": "From $-1$ to $0$",
      "r": "Compare the ends.",
      "rules": [
@@ -12793,6 +13521,10 @@ window.UNITS.p3={
    "sol": [
     {
      "p": "Find the four constants from the two points."
+    },
+    {
+     "f": "[[plot -1 10 -5 11 | fn 3+6*cos(0.785398*x) ; 0 9 | ha 3 | pt 0,9 ne (0, 9) | pt 4,-3 s (4, −3) | step 1 2]]",
+     "c": "From a maximum to the next minimum is half a period."
     },
     {
      "w": "Amplitude $6$, midline $3$, period $8$, so the inside coefficient is $\\dfrac\\pi4$",
@@ -12863,6 +13595,10 @@ window.UNITS.p3={
      "y": "Each constant stretches or slides the basic wave in one way."
     },
     {
+     "f": "[[plot -1.6 4.2 -3 3 | fn 2*sin(3*x+3.14159) ; -1.0472 3.141592653589793 | fd 2*sin(3*x) ; -1.0472 3.1416 | dots 0,0 -1.0472,0 | arr -0.1,0 -0.95,0 | pix 3 | step 1 1]]",
+     "c": "Dashed: $y = 2\\sin 3x$. Its start moves to the left."
+    },
+    {
      "k": "At $x = -\\tfrac\\pi3$ the inside is zero."
     }
    ],
@@ -12905,6 +13641,10 @@ window.UNITS.p3={
    "sol": [
     {
      "p": "A sine peaks a quarter period in."
+    },
+    {
+     "f": "[[plot -0.8 13 -0.5 4 | fn 2.4+0.8*sin(0.5236*x) ; 0 12 | ha 2.4 | pt 3,3.2 n first maximum | xl t (hours) | yl h | step 1 1]]",
+     "c": "The wave starts at the midline and rises for a quarter of a period."
     },
     {
      "w": "$\\dfrac{12}{4} = 3$",
@@ -12975,6 +13715,10 @@ window.UNITS.p3={
      "y": "$\\tan = \\dfrac{\\sin}{\\cos}$ and $\\cos x = 0$ at those inputs."
     },
     {
+     "f": "[[plot -0.5 6.8 -5 5 | fn tan(x-1.570796) ; -0.5 -0.201 | fn tan(x-1.570796) ; 0.201 2.941 | fn tan(x-1.570796) ; 3.342 6.082 | fn tan(x-1.570796) ; 6.484 6.8 | vd 0 | vd 3.142 | vd 6.283 | pix 2 | step 1 1]]",
+     "c": "The tangent moved $\\dfrac{\\pi}{2}$ to the right."
+    },
+    {
      "k": "The next asymptote is at $x = \\pi$."
     }
    ],
@@ -13017,6 +13761,10 @@ window.UNITS.p3={
    "sol": [
     {
      "p": "Find the sine value, then invert."
+    },
+    {
+     "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.866,-0.5 | pt -0.866,-0.5 sw 7π/6 | dash -0.866,-0.5 -0.866,0 | seg 0,0 0.866,-0.5 | pt 0.866,-0.5 se ? | dash 0.866,-0.5 0.866,0]]",
+     "c": "Both angles have the same height. Arcsin gives the one in the right half."
     },
     {
      "w": "$\\sin\\dfrac{7\\pi}{6} = -\\dfrac12$",
@@ -13075,6 +13823,10 @@ window.UNITS.p3={
      "p": "Find where the horizontal coordinate vanishes."
     },
     {
+     "f": "[[plot -0.5 13.2 -1.5 1.5 | fn cos(x) ; 0 12.5664 | dots 1.5708,0 4.7124,0 7.854,0 10.9956,0 | pix 2 | step 1 1]]",
+     "c": "The zeros are $\\pi$ apart."
+    },
+    {
      "w": "At $\\dfrac\\pi2$ and every $\\pi$ after",
      "r": "Read the unit circle.",
      "rules": [
@@ -13129,6 +13881,10 @@ window.UNITS.p3={
    "sol": [
     {
      "p": "Invert the tangent."
+    },
+    {
+     "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.707,0.707 | pt -0.707,0.707 nw 3π/4 | dash -0.707,0.707 -0.707,0 | ang 0,0 -0.707,0.707 -1,0 π/4]]",
+     "c": "The coordinates are equal in size and opposite in sign."
     },
     {
      "w": "$\\dfrac{1}{-1} = -1$",
@@ -13187,6 +13943,10 @@ window.UNITS.p3={
      "p": "Expand with the difference identity."
     },
     {
+     "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.819,0.574 | pt 0.819,0.574 ne x | dash 0.819,0.574 0.819,0 | seg 0,0 -0.819,0.574 | pt -0.819,0.574 nw π − x | dash -0.819,0.574 -0.819,0]]",
+     "c": "The two points have the same height."
+    },
+    {
      "w": "$\\sin\\pi\\cos x - \\cos\\pi\\sin x = \\sin x$",
      "r": "Apply the values at $\\pi$.",
      "rules": [
@@ -13241,6 +14001,10 @@ window.UNITS.p3={
    "sol": [
     {
      "p": "Find $r$, then the quadrant of the angle."
+    },
+    {
+     "f": "[[geo auto 230 200 | arr -4.503,0 4.553,0 | arr 0,-4.503 0,4.553 | tag 4.553,0 e x | tag 0,4.553 n y | poly 0,0 2,0 2,-3.464 | rt 2,0 0,0 2,-3.464 | dot 2,-3.464 | tag 1,0 n 2 | tag 2,-1.732 e −2√3 | tag 1,-1.732 sw r]]",
+     "c": "The point is in quadrant IV."
     },
     {
      "w": "$r = 4$, $\\tan\\theta = -\\sqrt3$ in quadrant IV",
@@ -13311,6 +14075,10 @@ window.UNITS.p3={
      "y": "The distance from the pole repeats as the angle turns."
     },
     {
+     "f": "[[plot -5.867 5.867 -4.4 4.4 | polar 1+3*cos(x) ; 0 6.283]]",
+     "c": "One example, with the constant $1$ and the coefficient $3$. Where $r$ is negative, the curve makes the inner loop."
+    },
+    {
      "k": "The radius at $\\tfrac{3\\pi}{2}$ is negative."
     }
    ],
@@ -13355,6 +14123,10 @@ window.UNITS.p3={
      "p": "Check the sign of $r$ and its trend."
     },
     {
+     "f": "[[plot -9.333 9.333 -7 7 | polar 5+2*cos(x) ; 0 3.142 | pt 7,0 se r = 7 | pt -3,0 sw r = 3]]",
+     "c": "The curve comes closer to the pole all the way."
+    },
+    {
      "w": "$r$ is positive and falls from $7$ to $3$",
      "r": "Compute the ends.",
      "rules": [
@@ -13392,6 +14164,10 @@ window.UNITS.p3={
        "p": "Reduce by whole periods."
       },
       {
+       "f": "[[plot -7 21 -2 10 | dots -6,4 -5,9 -4,9 -3,2 -2,-1 -1,0 0,4 1,9 2,9 3,2 4,-1 5,0 6,4 7,9 8,9 9,2 10,-1 11,0 12,4 13,9 14,9 15,2 16,-1 17,0 18,4 19,9 20,9 | open 20,9 -5,9 | vd -6 | vd 6 | vd 12 | vd 18 | step 6 2]]",
+       "c": "The six values repeat in every block. The open points are $p(20)$ and $p(-5)$."
+      },
+      {
        "w": "$p(20) = p(2) = 9$",
        "r": "Subtract three periods.",
        "m": "A1"
@@ -13422,6 +14198,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "Count in one period, then repeat."
+      },
+      {
+       "f": "[[plot -1 19 -2 11 | dots 0,4 1,9 2,9 3,2 4,-1 5,0 6,4 7,9 8,9 9,2 10,-1 11,0 12,4 13,9 14,9 15,2 16,-1 17,0 18,4 | ha 9 | step 1 2]]",
+       "c": "Count the points at the height $9$."
       },
       {
        "w": "In $[0, 6)$: $x = 1, 2$",
@@ -13475,6 +14255,10 @@ window.UNITS.p3={
        "p": "Multiply the angle by the radius."
       },
       {
+       "f": "[[geo auto 220 200 | poly 0,0 0.35,0 0.347,0.048 0.337,0.096 0.32,0.142 0.297,0.185 0.269,0.224 0.235,0.259 0.197,0.289 0.155,0.314 0.11,0.332 0.063,0.344 0.015,0.35 -0.034,0.348 -0.081,0.34 -0.128,0.326 -0.172,0.305 -0.212,0.278 -0.249,0.246 -0.28,0.209 -0.307,0.169 -0.327,0.125 -0.341,0.078 -0.349,0.03 -0.35,-0.018 -0.344,-0.067 -0.331,-0.114 -0.312,-0.158 -0.287,-0.2 -0.257,-0.238 -0.221,-0.271 -0.182,-0.299 -0.138,-0.321 -0.093,-0.338 -0.045,-0.347 0.003,-0.35 0.052,-0.346 0.099,-0.336 | tag -0.28,0.209 nw ? | tag 0.2,0 n 0.35 m | name -0.12,0.08 5 rad]]",
+       "c": "The arc is $5$ times as long as the radius."
+      },
+      {
        "w": "Arc length $= 0.35 \\times 5$",
        "r": "Radians count radii.",
        "m": "M1"
@@ -13510,6 +14294,10 @@ window.UNITS.p3={
        "w": "$5 \\times \\dfrac{180}{\\pi} \\approx 286.5^\\circ$",
        "r": "Convert to degrees.",
        "m": "A1"
+      },
+      {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.284,-0.959 | pt 0.284,-0.959 se 286.5° | dash 0.284,-0.959 0.284,0]]",
+       "c": "The point ends below the $x$-axis on the right."
       },
       {
        "w": "Between $270^\\circ$ and $360^\\circ$",
@@ -13558,6 +14346,10 @@ window.UNITS.p3={
        "p": "Use the reference angle of each."
       },
       {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.5,-0.866 | pt 0.5,-0.866 se 5π/3 | dash 0.5,-0.866 0.5,0 | seg 0,0 -0.866,0.5 | pt -0.866,0.5 nw 5π/6 | dash -0.866,0.5 -0.866,0]]",
+       "c": "The sine is a height. The tangent is the height divided by the $x$-coordinate."
+      },
+      {
        "w": "$\\sin\\dfrac{5\\pi}{3} = -\\dfrac{\\sqrt3}{2}$",
        "r": "Quadrant IV.",
        "m": "A1"
@@ -13588,6 +14380,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "Cosine is negative on the left side of the circle."
+      },
+      {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.707,0.707 | pt -0.707,0.707 nw ? | dash -0.707,0.707 -0.707,0 | seg 0,0 -0.707,-0.707 | pt -0.707,-0.707 sw ? | dash -0.707,-0.707 -0.707,0]]",
+       "c": "Two points have this $x$-coordinate."
       },
       {
        "w": "$\\theta = \\dfrac{3\\pi}{4}, \\dfrac{5\\pi}{4}$",
@@ -13646,6 +14442,10 @@ window.UNITS.p3={
        "m": "A1"
       },
       {
+       "f": "[[plot -0.5 6.8 -1.5 1.5 | fn cos(x) ; 0 6.2832 | seg 0,1 3.1416,-1 -- | dots 0,1 3.1416,-1 | pix 2 | step 1 1]]",
+       "c": "The rate is the slope of the straight line."
+      },
+      {
        "w": "$\\dfrac{-1 - 1}{\\pi - 0} = -\\dfrac2\\pi$",
        "r": "Divide the change in output by the change in input.",
        "m": "A1",
@@ -13671,6 +14471,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "Concavity changes where the curve crosses the midline."
+      },
+      {
+       "f": "[[plot -0.5 6.8 -1.5 1.5 | fn cos(x) ; 1.5707963267948966 4.71238898038469 | fd cos(x) ; 0 6.2832 | dots 1.5708,0 4.7124,0 | pix 2 | step 1 1]]",
+       "c": "The solid part bends upward. The dashed parts bend downward."
       },
       {
        "w": "Concave down on $\\left(0, \\dfrac\\pi2\\right)$ and $\\left(\\dfrac{3\\pi}{2}, 2\\pi\\right)$",
@@ -13764,6 +14568,10 @@ window.UNITS.p3={
        "w": "Maximum $5$",
        "r": "Midline plus amplitude.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -0.02 0.44 -8 7 | fn 6*sin(31.4159*x)-1 ; 0 0.4 | ha -1 | pt 0.05,5 n (?, 5) | step 0.1 2]]",
+       "c": "The first top is a quarter of a period after $0$."
       },
       {
        "w": "$10\\pi x = \\dfrac\\pi2$, so $x = \\dfrac1{20}$",
@@ -13931,6 +14739,10 @@ window.UNITS.p3={
        "p": "Solve for where the sine equals one half."
       },
       {
+       "f": "[[plot -0.1 1.7 -10 135 | fn 100+20*sin(7.85398*x) ; 0 1.6 | ha 110 | pt 0.0667,110 nw ? | pt 0.3333,110 ne ? | xl t (s) | yl P (mmHg) | step 0.4 20]]",
+       "c": "The wave meets the height $110$ on the way up and on the way down."
+      },
+      {
        "w": "$\\sin\\left(\\dfrac{5\\pi}{2}t\\right) = \\dfrac12$",
        "r": "Isolate.",
        "m": "M1"
@@ -13980,6 +14792,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "Work out where the inside is an odd multiple of a quarter turn."
+      },
+      {
+       "f": "[[plot -6.6 6.6 -10 10 | fn 3*tan(x/2)-1 ; -6.6 -3.676 | fn 3*tan(x/2)-1 ; -2.495 2.607 | fn 3*tan(x/2)-1 ; 3.788 6.6 | vd -3.142 | vd 3.142 | pix 1 | step 1 2]]",
+       "c": "The branches repeat every $2\\pi$."
       },
       {
        "w": "Period $2\\pi$",
@@ -14083,6 +14899,10 @@ window.UNITS.p3={
        "y": "Each function is restricted to a piece where it takes every value only once."
       },
       {
+       "f": "[[plot -1.6 1.6 -2 6 | fn 2*acos(x)-1.0472 ; -1 1 | pt -1,5.236 ne (−1, 5π/3) | pt 1,-1.0472 s (1, −π/3) | step 0.5 1]]",
+       "c": "The graph starts and ends at these two points."
+      },
+      {
        "k": "At $x = 1$ the value is negative $\\tfrac\\pi3$."
       }
      ],
@@ -14151,6 +14971,10 @@ window.UNITS.p3={
        "w": "$\\sin x \\ge \\dfrac12$",
        "r": "Move the terms to isolate the unknown.",
        "m": "M1"
+      },
+      {
+       "f": "[[plot -0.5 6.8 -1.5 1.5 | fn sin(x) ; 0.5235987755982988 2.6179938779914944 | fd sin(x) ; 0 6.2832 | ha 0.5 | dots 0.5236,0.5 2.618,0.5 | pix 6 | step 2 1]]",
+       "c": "The solid part is on or above the height $\\dfrac12$."
       },
       {
        "w": "Boundaries $\\dfrac\\pi6, \\dfrac{5\\pi}{6}$",
@@ -14231,6 +15055,10 @@ window.UNITS.p3={
        "p": "Asymptotes from cosine, intercepts where secant is one."
       },
       {
+       "f": "[[plot -0.5 6.8 -6 5 | fn 1/cos(x)-1 ; -0.5 1.403 | fn 1/cos(x)-1 ; 1.775 4.508 | fn 1/cos(x)-1 ; 4.88 6.8 | vd 1.571 | vd 4.712 | dots 0,0 6.2832,0 | pix 2 | step 1 1]]",
+       "c": "The graph touches the $x$-axis at both ends of the interval."
+      },
+      {
        "w": "Asymptotes $x = \\dfrac\\pi2, \\dfrac{3\\pi}{2}$",
        "r": "Zeros of cosine.",
        "m": "A1"
@@ -14271,6 +15099,10 @@ window.UNITS.p3={
        "w": "$\\cos x = \\dfrac12$",
        "r": "Reciprocal.",
        "m": "A1"
+      },
+      {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.5,0.866 | pt 0.5,0.866 ne ? | dash 0.5,0.866 0.5,0 | seg 0,0 0.5,-0.866 | pt 0.5,-0.866 se ? | dash 0.5,-0.866 0.5,0]]",
+       "c": "Two points have the $x$-coordinate $\\dfrac12$."
       },
       {
        "w": "$x = \\dfrac\\pi3, \\dfrac{5\\pi}{3}$",
@@ -14351,6 +15183,10 @@ window.UNITS.p3={
        "p": "Use the identity relating tangent and secant."
       },
       {
+       "f": "[[geo auto 140 190 | poly 0,0 1,0 1,2 | rt 1,0 0,0 1,2 | side 1,0 0,0 1 | side 1,2 1,0 2 | ang 0,0 1,0 1,2 θ]]",
+       "c": "The opposite side is twice the adjacent side."
+      },
+      {
        "w": "$\\sec^2\\theta = 1 + \\tan^2\\theta$",
        "r": "Relate secant to tangent.",
        "m": "M1"
@@ -14397,6 +15233,10 @@ window.UNITS.p3={
        "p": "Convert, then flip the radius."
       },
       {
+       "f": "[[plot -11.467 11.467 -8.6 8.6 | seg 0,0 -6.928,-4 -- | pt -6.928,-4 sw (8, 7π/6) | guide -6.928,0 -6.928,-4 | guide 0,-4 -6.928,-4]]",
+       "c": "Turn to the angle, then go out $8$. Both coordinates are negative."
+      },
+      {
        "w": "$x = 8\\cos\\dfrac{7\\pi}{6} = -4\\sqrt3$",
        "r": "Find the horizontal coordinate.",
        "m": "A1"
@@ -14432,6 +15272,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "It is a line through the pole."
+      },
+      {
+       "f": "[[plot -5.333 5.333 -4 4 | seg 0,0 -2.546,2.546 -- | pt -2.546,2.546 nw 3π/4 | line -1,0]]",
+       "c": "Every point of the line $y = -x$ is on the direction $\\dfrac{3\\pi}{4}$ or its opposite."
       },
       {
        "w": "$\\tan\\theta = -1$",
@@ -14567,6 +15411,10 @@ window.UNITS.p3={
        "p": "Compare how far each extreme value of $r$ sits from the pole."
       },
       {
+       "f": "[[plot -7.467 7.467 -5.6 5.6 | polar 2-5*cos(x) ; 0 3.142 | pt -3,0 nw r = −3 | pt -7,0 n r = 7]]",
+       "c": "The two end points are on the same side of the pole."
+      },
+      {
        "w": "$r = -3$ at $\\theta = 0$ and $r = 7$ at $\\theta = \\pi$",
        "r": "Evaluate the ends.",
        "m": "M1"
@@ -14692,6 +15540,10 @@ window.UNITS.p3={
        "m": "A1"
       },
       {
+       "f": "[[plot -0.3 5 -10 95 | fn 50+30*cos(1.5708*x) ; 0 4.8 | seg 0,80 1,50 -- | pt 0,80 ne (0, 80) | pt 1,50 ne (1, 50) | xl t (s) | yl H (cm) | step 1 20]]",
+       "c": "The rate is the slope of the straight line."
+      },
+      {
        "w": "$-30$ cm per second",
        "r": "Change over change.",
        "m": "A1",
@@ -14717,6 +15569,10 @@ window.UNITS.p3={
      "sol": [
       {
        "p": "Isolate the cosine."
+      },
+      {
+       "f": "[[plot -0.3 5 -10 95 | fn 50+30*cos(1.5708*x) ; 0 4 | ha 65 | pt 0.6667,65 ne ? | pt 3.3333,65 nw ? | xl t (s) | yl H (cm) | step 1 20]]",
+       "c": "The marker passes $65$ cm twice in one period."
       },
       {
        "w": "$\\cos\\left(\\dfrac{\\pi t}{2}\\right) = \\dfrac12$",
@@ -14815,6 +15671,10 @@ window.UNITS.p3={
        "w": "$\\sin 2x = \\dfrac12$",
        "r": "Move the terms to isolate the unknown.",
        "m": "M1"
+      },
+      {
+       "f": "[[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.866,0.5 | pt 0.866,0.5 ne 2x | dash 0.866,0.5 0.866,0 | seg 0,0 -0.866,0.5 | pt -0.866,0.5 nw 2x | dash -0.866,0.5 -0.866,0]]",
+       "c": "The double angle $2x$ has the sine $\\dfrac12$ at two points."
       },
       {
        "w": "$2x = \\dfrac\\pi6, \\dfrac{5\\pi}{6}$",

@@ -5,6 +5,7 @@ A function $g$ has period $7$ and $g(3) = -4$. Which value must also equal $-4$?
 - $g(-3)$ :: Reflection is not repetition. ::: Changed the sign of the input.
 - $g(21)$ :: That reduces to $g(0)$. ::: Used a multiple of the period as the input.
 ~plan Look for an input that differs from $3$ by whole periods.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 0.429,-0.15 0.429,0.15 | seg 0.857,-0.15 0.857,0.15 | seg 1.286,-0.15 1.286,0.15 | seg 1.714,-0.15 1.714,0.15 | name 1.714,-0.65 4 | seg 2.143,-0.15 2.143,0.15 | seg 2.571,-0.15 2.571,0.15 | seg 3,-0.15 3,0.15 | seg 3.429,-0.15 3.429,0.15 | name 3.429,-0.65 8 | seg 3.857,-0.15 3.857,0.15 | seg 4.286,-0.15 4.286,0.15 | seg 4.714,-0.15 4.714,0.15 | seg 5.143,-0.15 5.143,0.15 | name 5.143,-0.65 12 | seg 5.571,-0.15 5.571,0.15 | seg 6,-0.15 6,0.15 | seg 6.429,-0.15 6.429,0.15 | seg 6.857,-0.15 6.857,0.15 | name 6.857,-0.65 16 | seg 7.286,-0.15 7.286,0.15 | seg 7.714,-0.15 7.714,0.15 | seg 8.143,-0.15 8.143,0.15 | seg 8.571,-0.15 8.571,0.15 | name 8.571,-0.65 20 | seg 9,-0.15 9,0.15 | seg 9.429,-0.15 9.429,0.15 | seg 9.857,-0.15 9.857,0.15 | seg 10.286,-0.15 10.286,0.15 | name 10.286,-0.65 24 | seg 10.714,-0.15 10.714,0.15 | seg 11.143,-0.15 11.143,0.15 | seg 11.571,-0.15 11.571,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 28 | arr 1.286,0.75 4.286,0.75 | name 2.786,1.25 +7 | arr 4.286,1.9 7.286,1.9 | name 5.786,2.4 +7 | dash 4.286,0.75 4.286,1.9 | arr 7.286,3.05 10.286,3.05 | name 8.786,3.55 +7 | dash 7.286,1.9 7.286,3.05 | dot 1.286,0 | dot 10.286,0]] || Whole periods lead from $3$ to $24$.
 >> $24 - 3 = 21 = 3 \cdot 7$ || Count the periods.
 ~rule Periodic function
 ~check Twenty-four less three periods lands on three.
@@ -16,6 +17,7 @@ An arc of length $15$ cm on a circle subtends a central angle of $2.5$ radians. 
 - $12.5$ cm :: That subtracts. ::: Took a difference.
 - $\dfrac16$ cm :: The fraction is upside down. ::: Divided the angle by the arc.
 ~plan Radians count radii along the arc.
+>> [[geo auto 220 200 | poly 0,0 6,0 5.986,0.416 5.942,0.831 5.87,1.241 5.77,1.645 5.642,2.042 5.487,2.428 5.305,2.803 5.098,3.164 4.866,3.511 4.61,3.84 4.333,4.15 4.034,4.441 3.717,4.71 3.381,4.957 3.029,5.179 2.662,5.377 2.282,5.549 1.892,5.694 1.492,5.811 1.085,5.901 0.673,5.962 0.258,5.994 -0.159,5.998 -0.574,5.972 -0.987,5.918 -1.396,5.835 -1.797,5.725 -2.19,5.586 -2.572,5.421 -2.942,5.229 -3.298,5.012 -3.638,4.771 -3.96,4.507 -4.263,4.222 -4.546,3.916 -4.807,3.591 | side 6,0 0,0 ? | tag 1.892,5.694 ne 15 cm | ang 0,0 6,0 -4.807,3.591 2.5]] || The arc is $2.5$ times as long as the radius.
 >> Radius $= \dfrac{15}{2.5} = 6$ || Divide the length by the angle.
 ~rule Radian measure
 ~check Two and a half radii make fifteen.
@@ -27,6 +29,7 @@ What is $\cos\dfrac{7\pi}{6}$?
 - $-\dfrac12$ :: That is the sine. ::: Read the other coordinate.
 - $\dfrac12$ :: Both the value and sign differ. ::: Used the sine and lost the sign.
 ~plan Find the reference angle and the quadrant.
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.866,-0.5 | pt -0.866,-0.5 sw 7π/6 | dash -0.866,-0.5 -0.866,0 | ang 0,0 -1,0 -0.866,-0.5 π/6]] || The $x$-coordinate is negative.
 >> $\cos\dfrac{7\pi}{6} = -\cos\dfrac\pi6$ || Quadrant III changes the sign.
 ~rule Reference angle
 ~check The point lies left of and below the origin.
@@ -38,6 +41,7 @@ Which interval shows $y = \cos x$ both negative and increasing?
 - $\left(\dfrac{3\pi}{2}, 2\pi\right)$ :: It is positive there. ::: Chose increasing but positive.
 - $\left(0, \dfrac\pi2\right)$ :: It is positive and falling. ::: Took the first quarter.
 ~plan Test sign and direction separately.
+>> [[plot -0.5 6.8 -1.5 1.5 | fn cos(x) ; 3.141592653589793 4.71238898038469 | fd cos(x) ; 0 6.2832 | dots 3.1416,-1 4.7124,0 | pix 2 | step 1 1]] || The solid part is below the axis and goes up.
 >> After $\pi$ cosine climbs but stays below zero until $\dfrac{3\pi}{2}$ || Combine both conditions.
 ~rule Increasing and decreasing
 ~check At $\tfrac{5\pi}{4}$ the value is about $-0.71$.
@@ -49,6 +53,7 @@ For $y = -2.5\cos\left(\dfrac{\pi x}{5}\right) + 4$, what are the maximum value 
 - $6.5$ and $5$ :: The period is $\dfrac{2\pi}{\pi/5}$. ::: Took the denominator as the period.
 - $4$ and $\dfrac\pi5$ :: Those are the midline and coefficient. ::: Read constants directly.
 ~plan The amplitude is the size of the coefficient.
+>> [[plot -1 11.5 -1 8 | fn 4-2.5*cos(0.62832*x) ; 0 11 | ha 4 | dots 0,1.5 10,1.5 | pt 5,6.5 n maximum | step 1 1]] || The wave starts at a minimum, because the cosine is turned upside down.
 >> $4 + 2.5 = 6.5$ and $\dfrac{2\pi}{\pi/5} = 10$ || Read each feature.
 ~rule Sinusoidal form
 ~check At $x = 5$ the cosine is $-1$ and the value is $6.5$.
@@ -61,6 +66,7 @@ Which equation is $y = \cos x$ shifted $\dfrac\pi6$ to the right and reflected i
 - $y = -\cos x - \dfrac\pi6$ :: That moves down. ::: Shifted the output.
 ~plan Apply the shift inside and the reflection outside.
 >> $y = -\cos\left(x - \dfrac\pi6\right)$ || Combine both changes.
+>> [[plot -0.5 6.8 -1.5 1.5 | fn -cos(x-0.5236) ; 0 6.2832 | fd cos(x) ; 0 6.2832 | pix 6 | step 2 1]] || Dashed: $y = \cos x$. Solid: the shifted and reflected wave.
 ~rule Sinusoidal form
 ~check At $x = \tfrac\pi6$ the value is $-1$.
 ?? -cos(pi/6-pi/6)==-1
@@ -85,6 +91,7 @@ What is the period of $y = 4\tan\left(\dfrac{\pi x}{6}\right)$?
 - $3$ :: Half the true value. ::: Halved the period.
 ~plan Tangent has base period $\pi$.
 >> $\dfrac{\pi}{\pi/6} = 6$ || Divide $\pi$ by the coefficient.
+>> [[plot -4 10 -12 12 | fn 4*tan(0.5235988*x) ; -4 -3.616 | fn 4*tan(0.5235988*x) ; -2.384 2.384 | fn 4*tan(0.5235988*x) ; 3.616 8.384 | fn 4*tan(0.5235988*x) ; 9.616 10 | vd -3 | vd 3 | vd 9 | arr -3,10 3,10 | arr 3,10 -3,10 | tag 1.2,10 n period | step 1 4]] || The branches repeat every $6$.
 ~rule Tangent function
 ~check Inputs six apart differ by one half turn.
 ?? simplify(pi/(pi/6))==6
@@ -95,6 +102,7 @@ What is $\arccos\left(-\dfrac{\sqrt3}{2}\right)$?
 - $\dfrac{7\pi}{6}$ :: It exceeds $\pi$. ::: Chose quadrant III.
 - $\dfrac\pi6$ :: That cosine is positive. ::: Ignored the sign.
 ~plan Arccosine answers lie between $0$ and $\pi$.
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.866,0.5 | pt -0.866,0.5 nw ? | dash -0.866,0.5 -0.866,0 | ang 0,0 -0.866,0.5 -1,0 π/6]] || Arccos gives the angle in the top half.
 >> $\cos\dfrac{5\pi}{6} = -\dfrac{\sqrt3}{2}$ || Find the matching angle.
 ~rule Inverse trig ranges
 ~check The angle is past a quarter turn, where cosine is negative.
@@ -107,6 +115,7 @@ How many solutions does $2\cos^2 x = \cos x$ have on $[0, 2\pi)$?
 - $1$ :: Factoring gives two equations. ::: Solved one only.
 ~plan Factor instead of dividing.
 >> $\cos x(2\cos x - 1) = 0$ || Factor out the cosine.
+>> [[plot -0.5 6.8 -1.5 1.5 | fn cos(x) ; 0 6.2832 | ha 0.5 | dots 1.0472,0.5 1.5708,0 4.7124,0 5.236,0.5 | pix 2 | step 1 1]] || $\cos x = 0$ twice and $\cos x = \dfrac12$ twice.
 ~rule Zero product property
 ~check The four answers are $\tfrac\pi3, \tfrac\pi2, \tfrac{3\pi}{2}, \tfrac{5\pi}{3}$.
 ?? all(simplify(2*cos(t)**2-cos(t))==0 for t in [pi/3, pi/2, 3*pi/2, 5*pi/3])
@@ -117,6 +126,7 @@ What is $\csc\dfrac{4\pi}{3}$?
 - $\dfrac{2\sqrt3}{3}$ :: Sine is negative there. ::: Lost the sign.
 - $-\dfrac{\sqrt3}{2}$ :: That is the sine. ::: Did not take the reciprocal.
 ~plan Cosecant is one over sine.
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.5,-0.866 | pt -0.5,-0.866 sw 4π/3 | dash -0.5,-0.866 -0.5,0 | ang 0,0 -1,0 -0.5,-0.866 π/3]] || The sine is the height, which is negative.
 >> $\dfrac{1}{-\sqrt3/2} = -\dfrac{2}{\sqrt3}$ || Take the reciprocal.
 ~rule Reciprocal trig functions
 ~check Its size exceeds one, as cosecant must.
@@ -139,6 +149,7 @@ Which polar coordinates name the rectangular point $(0, -5)$?
 - $\left(-5, \dfrac{3\pi}{2}\right)$ :: A negative radius flips it up. ::: Added a needless sign.
 - $(5, \pi)$ :: That points left. ::: Took the horizontal ray.
 ~plan Find the direction and distance.
+>> [[plot -8 8 -6 6 | seg 0,0 0,-5 -- | pt 0,-5 se (0, −5)]] || The ray points straight down.
 >> The distance is $5$ and the direction is downward || Read the axis.
 ~rule Polar conversion
 ~check The angle of three quarter turns points down.
@@ -151,6 +162,7 @@ Which is the graph of $r = 5\cos 2\theta$?
 - A circle of radius $5$ :: The radius changes. ::: Ignored the angle.
 ~plan Read $n$ and decide odd or even.
 >> $n = 2$ is even, so $4$ petals || Count them.
+>> [[plot -7.467 7.467 -5.6 5.6 | polar 5*cos(2*x) ; 0 6.283]] || Each quarter turn starts a new petal.
 ~rule Polar graph shapes
 ~check Each petal has length five.
 ?? 2*2==4
@@ -161,6 +173,7 @@ For $r = 3\cos\theta$ on $\left(\dfrac\pi2, \pi\right)$, the distance from the p
 - constant :: The radius changes. ::: Ignored the trend.
 - zero :: It is zero only at $\dfrac\pi2$. ::: Used one point.
 ~plan Check the sign of $r$ and its trend together.
+>> [[plot -3.2 3.2 -2.4 2.4 | polar 3*cos(x) ; 1.571 3.142 | polard 3*cos(x) ; 0 1.5708]] || The solid part starts at the pole and moves away from it. Here $r$ is negative.
 >> $r$ goes from $0$ to $-3$ || Compute the ends.
 ~rule Distance from the pole
 ~check At $\tfrac{3\pi}{4}$ the size is about $2.1$.
@@ -169,6 +182,7 @@ For $r = 3\cos\theta$ on $\left(\dfrac\pi2, \pi\right)$, the distance from the p
 The function $f$ has period $5$, with $f(0) = 2$, $f(1) = 6$, $f(2) = 3$, $f(3) = -1$, $f(4) = 0$.
 (a) [2] Find $f(13)$ and $f(27)$.
 ~plan Remove whole periods.
+>> [[plot -1 28 -2 7 | dots 0,2 1,6 2,3 3,-1 4,0 5,2 6,6 7,3 8,-1 9,0 10,2 11,6 12,3 13,-1 14,0 15,2 16,6 17,3 18,-1 19,0 20,2 21,6 22,3 23,-1 24,0 25,2 26,6 27,3 | open 13,-1 27,3 | vd 5 | vd 10 | vd 15 | vd 20 | vd 25 | step 5 1]] || The five values repeat in every block. The open points are $f(13)$ and $f(27)$.
 >> $f(13) = f(3) = -1$ || Subtract two periods. || A1
 >> $f(27) = f(2) = 3$ || Subtract five periods. || A1
 ~rule Periodic function
@@ -189,6 +203,7 @@ The function $f$ has period $5$, with $f(0) = 2$, $f(1) = 6$, $f(2) = 3$, $f(3) 
 A point is on a circle of radius $10$ at angle $\theta = \dfrac{5\pi}{6}$.
 (a) [2] Find its coordinates.
 ~plan Multiply the unit circle values by ten.
+>> [[geo auto 230 230 | circ 0,0 10 | arr -13,0 13.05,0 | arr 0,-13 0,13.05 | tag 13.05,0 e x | tag 0,13.05 n y | poly 0,0 -8.66,5 -8.66,0 | rt -8.66,0 -8.66,5 0,0 | dot -8.66,5 | tag -8.66,5 nw (x, y) | tag -4.33,2.5 ne 10 | tag -3.6,0.95 w π/6]] || The $x$-coordinate is negative and the $y$-coordinate is positive.
 >> $x = 10\cos\dfrac{5\pi}{6} = -5\sqrt3$ || Horizontal coordinate. || A1
 >> $y = 10\sin\dfrac{5\pi}{6} = 5$ || Vertical coordinate. || A1
 ~rule Point on a circle of radius r
@@ -207,6 +222,7 @@ A point is on a circle of radius $10$ at angle $\theta = \dfrac{5\pi}{6}$.
 Angle $\theta$ is in quadrant III with $\cos\theta = -\dfrac{7}{25}$.
 (a) [3] Find $\sin\theta$ and $\tan\theta$.
 ~plan Use the unit circle relation and the quadrant.
+>> [[geo auto 300 300 | arr -31.2,0 31.25,0 | arr 0,-31.2 0,31.25 | tag 31.25,0 e x | tag 0,31.25 n y | poly 0,0 -7,0 -7,-24 | rt -7,0 0,0 -7,-24 | dot -7,-24 | tag -3.5,0 n 7 | tag -7,-12 w ? | tag -5.2,-20 e 25]] || Both coordinates are negative in quadrant III.
 >> $\sin^2\theta = 1 - \dfrac{49}{625} = \dfrac{576}{625}$ || Rearrange the relation. || M1
 ~rule Pythagorean identity
 >> $\sin\theta = -\dfrac{24}{25}$ || Sine is negative in quadrant III. || A1
@@ -216,6 +232,7 @@ Angle $\theta$ is in quadrant III with $\cos\theta = -\dfrac{7}{25}$.
 ?? Rational(7,25)**2+Rational(24,25)**2==1
 (b) [2] Evaluate $\sin(\theta + \pi)$.
 ~plan A half turn reverses the point.
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.28,-0.96 | pt -0.28,-0.96 sw θ | dash -0.28,-0.96 -0.28,0 | seg 0,0 0.28,0.96 | pt 0.28,0.96 ne θ + π | dash 0.28,0.96 0.28,0]] || Half a turn changes the sign of the height.
 >> $\sin(\theta + \pi) = -\sin\theta$ || A half turn changes the sign of sine. || A1
 >> $= \dfrac{24}{25}$ || Put in the value of $\sin\theta$. || A1
 ~rule Reference angle
@@ -226,6 +243,7 @@ Angle $\theta$ is in quadrant III with $\cos\theta = -\dfrac{7}{25}$.
 Let $y = \sin x$ for $0 \le x \le 4\pi$.
 (a) [3] List every interval on which $y$ is decreasing.
 ~plan Find where the wave falls in one period, then repeat.
+>> [[plot -0.5 13.2 -1.5 1.5 | fn sin(x) ; 1.5707963267948966 4.71238898038469 | fd sin(x) ; 0 12.5664 | fn sin(x) ; 7.854 10.9956 | dots 1.5708,1 4.7124,-1 7.854,1 10.9956,-1 | pix 2 | step 1 1]] || The solid parts go down from left to right.
 >> Falls on $\left(\dfrac\pi2, \dfrac{3\pi}{2}\right)$ || First period. || M1
 >> Add $2\pi$ to both ends || Sine repeats after a full turn. || A1
 >> Also $\left(\dfrac{5\pi}{2}, \dfrac{7\pi}{2}\right)$ || Write the second interval. || A1
@@ -235,6 +253,7 @@ Let $y = \sin x$ for $0 \le x \le 4\pi$.
 ?? sin(pi)<sin(pi/2) and sin(3*pi)<sin(5*pi/2)
 (b) [2] On $[0, 2\pi]$, where is it concave up?
 ~plan Look for the bowl shaped half.
+>> [[plot -0.5 6.8 -1.5 1.5 | fn sin(x) ; 3.141592653589793 6.2832 | fd sin(x) ; 0 6.2832 | pix 2 | step 1 1]] || The solid part bends upward.
 >> Concave up where the curve is below the axis || The bowl shape is the lower half of the wave. || A1
 >> $(\pi, 2\pi)$ || Write that interval. || A1
 ~rule Concavity
@@ -248,6 +267,7 @@ The graph of $y = a\sin(bx) + d$ with $a, b > 0$ is shown.
 
 (a) [3] Find $a$, $b$ and $d$.
 ~plan Read the extremes and the period from the graph.
+>> [[plot -0.5 6.8 -3 5 | fn 3*sin(2*x)+1 ; 0 6.2832 | ha 4 | ha -2 | ha 1 | seg 0.7854,1 0.7854,4 -- | tag 0.85,2.5 e a | tag 5.3,1 n y = d | pix 2 | step 1 1]] || The midline is halfway between the top and the bottom.
 >> $a = \dfrac{4 - (-2)}{2} = 3$ || Half the spread. || A1
 >> $d = \dfrac{4 + (-2)}{2} = 1$ || Average. || A1
 >> Period $\pi$ so $b = 2$ || One cycle spans $\pi$. || A1
@@ -257,6 +277,7 @@ The graph of $y = a\sin(bx) + d$ with $a, b > 0$ is shown.
 ?? 3*sin(2*pi/4)+1==4 and 3*sin(2*3*pi/4)+1==-2
 (b) [2] Solve $y = 4$ for $0 \le x \le 2\pi$.
 ~plan The maximum is reached once per cycle.
+>> [[plot -0.5 6.8 -3 5 | fn 3*sin(2*x)+1 ; 0 6.2832 | ha 4 | dots 0.7854,4 3.927,4 | pix 2 | step 1 1]] || $y = 4$ is the top of the wave.
 >> $x = \dfrac\pi4$ || A quarter period after the start. || A1
 >> $x = \dfrac{5\pi}{4}$ || Add one period. || A1
 ~rule Half period
@@ -276,6 +297,7 @@ Let $g(x) = 4\cos\left(3x - \dfrac\pi2\right) - 1$.
 ?? simplify(3*(x-pi/6)-(3*x-pi/2))==0
 (b) [2] Find the range.
 ~plan Add and subtract the amplitude from the midline.
+>> [[plot -0.5 6.8 -6 4 | fn 4*cos(3*x-1.5708)-1 ; 0 6.2832 | ha -1 | ha 3 | ha -5 | pix 2 | step 1 1]] || The top and the bottom are $4$ from the midline.
 >> Lowest $-1 - 4 = -5$ and highest $-1 + 4 = 3$ || Go one amplitude each way from the midline. || A1
 >> $[-5, 3]$ || Write the range. || A1
 ~rule Amplitude and midline
@@ -294,6 +316,7 @@ The hours of daylight $D$ on day $t$ of a year are $D(t) = 2.8\sin\left(\dfrac{2
 ?? Rational(122,10)+Rational(28,10)==15 and Rational(122,10)-Rational(28,10)==Rational(94,10)
 (b) [3] Using a calculator, find the days on which $D = 14$.
 ~plan Solve where the sine equals a fixed value.
+>> [[plot -20 380 -2 18 | fn 12.2+2.8*sin(0.0172142*(x-81)) ; 0 365 | ha 14 | pt 121.6,14 nw ? | pt 222.9,14 ne ? | xl day t | yl hours D | step 40 2]] || The wave meets the height $14$ twice.
 >> $\sin\left(\dfrac{2\pi}{365}(t - 81)\right) = \dfrac{1.8}{2.8}$ || Isolate the sine. || M1
 >> $t \approx 121.6$ || First solution. || A1
 >> $t \approx 222.9$ || Second solution by symmetry. || A1
@@ -308,6 +331,7 @@ Let $y = 2\tan\left(x + \dfrac\pi4\right)$.
 >> $x + \dfrac\pi4 = \dfrac\pi2 + k\pi$ || Write the condition. || M1
 ~rule Tangent function
 >> $x = \dfrac\pi4, \dfrac{5\pi}{4}$ || List them. || A1
+>> [[plot -0.5 6.8 -6 6 | fn 2*tan(x+0.785398) ; -0.5 0.461 | fn 2*tan(x+0.785398) ; 1.11 3.602 | fn 2*tan(x+0.785398) ; 4.252 6.8 | vd 0.785 | vd 3.927 | tag 2.4,4 n x = π/4 + kπ | pix 4 | step 2 2]] || Let $k$ be a whole number. The asymptotes are $\pi$ apart.
 ~check The two are a half turn apart.
 = $\dfrac\pi4$, $\dfrac{5\pi}{4}$
 ?? simplify(cos(pi/4+pi/4))==0 and simplify(cos(5*pi/4+pi/4))==0
@@ -316,6 +340,7 @@ Let $y = 2\tan\left(x + \dfrac\pi4\right)$.
 >> $\tan\left(x + \dfrac\pi4\right) = 1$ || Divide by two. || M1
 >> $x + \dfrac\pi4 = \dfrac\pi4 + k\pi$ for whole numbers $k$ || Tangent is one at these angles. || A1
 >> $x = 0, \pi, 2\pi$ || Keep the values in the interval. || A1
+>> [[plot -0.5 6.8 -6 6 | fn 2*tan(x+0.785398) ; -0.5 0.461 | fn 2*tan(x+0.785398) ; 1.11 3.602 | fn 2*tan(x+0.785398) ; 4.252 6.8 | vd 0.785 | vd 3.927 | ha 2 | dots 0,2 3.1416,2 6.2832,2 | pix 4 | step 2 2]] || The dashed line meets three branches.
 ~rule General solutions
 ~check Each value gives a tangent of one.
 = $0, \pi, 2\pi$
@@ -324,6 +349,7 @@ Let $y = 2\tan\left(x + \dfrac\pi4\right)$.
 (a) [3] Find the exact values of $\arcsin 1$, $\arctan(-\sqrt3)$ and $\arccos 0$.
 ~plan Each answer must lie in the range of its inverse.
 >> $\dfrac\pi2$ || Sine equals one there. || A1
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.5,-0.866 | pt 0.5,-0.866 se ? | dash 0.5,-0.866 0.5,0]] || Arctan gives an angle in the right half. The coordinates have opposite signs.
 >> $-\dfrac\pi3$ || Tangent is $-\sqrt3$. || A1
 >> $\dfrac\pi2$ || Cosine is zero there. || A1
 ~rule Inverse trig ranges
@@ -332,6 +358,7 @@ Let $y = 2\tan\left(x + \dfrac\pi4\right)$.
 ?? asin(1)==pi/2 and atan(-sqrt(3))==-pi/3 and acos(0)==pi/2
 (b) [2] Find $\cos\left(\arctan\dfrac{20}{21}\right)$.
 ~plan Draw a right triangle for the angle.
+>> [[geo auto 220 170 | poly 0,0 21,0 21,20 | rt 21,0 0,0 21,20 | side 21,0 0,0 21 | side 21,20 21,0 20 | side 0,0 21,20 ? | ang 0,0 21,0 21,20 θ]] || Let $\theta$ be the angle with $\tan\theta = \dfrac{20}{21}$.
 >> Hypotenuse $\sqrt{400 + 441} = 29$ || Apply Pythagoras. || M1
 ~rule Pythagorean theorem
 >> $\dfrac{21}{29}$ || Adjacent over hypotenuse. || A1
@@ -344,6 +371,7 @@ Let $y = 2\tan\left(x + \dfrac\pi4\right)$.
 >> $(2\sin x - 1)(\sin x - 1) = 0$ || Factorise. || M1
 ~rule Zero product property
 >> $\sin x = \dfrac12$ or $1$ || Each factor. || A1
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.866,0.5 | pt 0.866,0.5 ne ? | dash 0.866,0.5 0.866,0 | seg 0,0 -0.866,0.5 | pt -0.866,0.5 nw ? | dash -0.866,0.5 -0.866,0 | seg 0,0 0,1 | pt 0,1 ne ?]] || Two points have the height $\dfrac12$ and one has the height $1$.
 >> $x = \dfrac\pi6, \dfrac{5\pi}{6}, \dfrac\pi2$ || Solve the linear equation for the unknown. || A1
 ~check All three satisfy the equation.
 = $\dfrac\pi6$, $\dfrac\pi2$, $\dfrac{5\pi}{6}$
@@ -361,6 +389,7 @@ Let $y = 2\tan\left(x + \dfrac\pi4\right)$.
 ~plan Convert to a cosine equation.
 >> $\cos x = \dfrac12$ || Reciprocal. || M1
 ~rule Reciprocal trig functions
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.5,0.866 | pt 0.5,0.866 ne ? | dash 0.5,0.866 0.5,0 | seg 0,0 0.5,-0.866 | pt 0.5,-0.866 se ? | dash 0.5,-0.866 0.5,0]] || Two points have the $x$-coordinate $\dfrac12$.
 >> $x = \dfrac\pi3, \dfrac{5\pi}{3}$ || Solve the linear equation for the unknown. || A1
 ~check The cosine of each is one half.
 = $\dfrac\pi3$, $\dfrac{5\pi}{3}$
@@ -368,6 +397,7 @@ Let $y = 2\tan\left(x + \dfrac\pi4\right)$.
 (b) [3] State the domain and range of $y = 3\csc x$.
 ~plan Undefined where sine vanishes, values from flipping sine.
 >> Domain: all $x \ne k\pi$, where $k$ is a whole number || Zeros of sine. || A1
+>> [[plot -0.5 6.8 -10 10 | fn 3/sin(x) ; -0.5 -0.307 | fn 3/sin(x) ; 0.307 2.835 | fn 3/sin(x) ; 3.448 5.977 | fn 3/sin(x) ; 6.59 6.8 | vd 0 | vd 3.142 | vd 6.283 | fd 3*sin(x) ; 0 6.2832 | tag 4.7,6 n x = kπ | pix 2 | step 1 2]] || The dashed wave is $3\sin x$. No branch enters the band between $-3$ and $3$.
 >> The range of $\csc x$ is $y \le -1$ or $y \ge 1$ || Start from the basic function. || A1
 >> Range: $y \le -3$ or $y \ge 3$ || Stretch by three. || A1
 ~rule Reciprocal trig functions
@@ -438,6 +468,7 @@ Let $r = 3 + 2\cos\theta$.
 Let $r = 2 + 4\sin\theta$ for $0 \le \theta \le 2\pi$.
 (a) [3] Find the maximum distance from the pole and where it occurs.
 ~plan The distance is the size of $r$.
+>> [[plot -8.8 8.8 -6.6 6.6 | polar 2+4*sin(x) ; 0 6.283 | pt 0,6 ne ? | pt 0,2 se inner loop]] || The farthest point is at the top.
 >> The largest sine is $1$, at $\theta = \dfrac\pi2$ || Find where $r$ is biggest. || A1
 >> Maximum $r = 6$ || Put that angle in. || A1
 >> Minimum value $r = -2$ only has size $2$ || Compare sizes. || R1
@@ -447,6 +478,7 @@ Let $r = 2 + 4\sin\theta$ for $0 \le \theta \le 2\pi$.
 ?? 2+4*sin(pi/2)==6 and 2+4*sin(3*pi/2)==-2
 (b) [2] Find the average rate of change of $r$ on $\left[0, \dfrac\pi2\right]$.
 ~plan Divide the change in radius by the change in angle.
+>> [[plot -8.8 8.8 -6.6 6.6 | polar 2+4*sin(x) ; 0 1.571 | pt 2,0 se r = 2 | pt 0,6 ne r = 6 | polard 2+4*sin(x) ; 1.5708 6.2832]] || The solid part goes from $\theta = 0$ to $\theta = \dfrac{\pi}{2}$.
 >> $r(0) = 2$ and $r\left(\dfrac\pi2\right) = 6$ || Find both radii. || A1
 >> $\dfrac{6 - 2}{\pi/2} = \dfrac8\pi$ || Divide the change by the change in angle. || A1
 ~rule Average rate of change | $p = 0$, $q = \tfrac\pi2$
@@ -474,6 +506,7 @@ A small flag is fixed to the end of a rotating arm. Its height above the ground,
 ?? simplify(Rational(3,2)*sin(pi*x/4-pi/2)+Rational(5,2)-Rational(5,2)+Rational(3,2)*cos(pi*x/4))==0
 (c) [3] Find the times in the first $8$ seconds at which the flag is at least $3.25$ m high.
 ~plan Solve for the cosine and read the unit circle.
+>> [[plot -0.6 9 -0.6 5 | fd 2.5-1.5*cos(0.785398*x) ; 0 8 | fn 2.5-1.5*cos(0.785398*x) ; 2.6667 5.3333 | ha 3.25 | dots 2.6667,3.25 5.3333,3.25 | xl t (s) | yl h (m) | step 1 1]] || The solid part is at least $3.25$ m high.
 >> $-1.5\cos\left(\dfrac{\pi t}{4}\right) \ge 0.75$ || Move the terms to isolate the unknown. || M1
 >> $\cos\left(\dfrac{\pi t}{4}\right) \le -\dfrac12$ || Divide by a negative number. || A1
 >> $\dfrac83 \le t \le \dfrac{16}{3}$ || Scale the angle interval. || A1
@@ -485,6 +518,7 @@ A small flag is fixed to the end of a rotating arm. Its height above the ground,
 Let $\theta$ be an angle with $\sin\theta = x$, where $0 < \theta < \dfrac\pi2$.
 (a) [2] Express $\cos\theta$ and $\sin 2\theta$ in terms of $x$.
 ~plan Use the unit circle relation and the double angle.
+>> [[geo auto 220 170 | poly 0,0 4,0 4,3 | rt 4,0 0,0 4,3 | side 4,0 0,0 ? | side 4,3 4,0 x | side 0,0 4,3 1 | ang 0,0 4,0 4,3 θ]] || The hypotenuse is $1$, so the opposite side is $x$.
 >> $\cos\theta = \sqrt{1 - x^2}$ || The positive root in quadrant I. || A1
 ~rule Pythagorean identity
 >> $\sin 2\theta = 2x\sqrt{1 - x^2}$ || Double angle. || A1
@@ -498,6 +532,7 @@ Let $\theta$ be an angle with $\sin\theta = x$, where $0 < \theta < \dfrac\pi2$.
 ~rule Double angle identities
 >> $\sin\theta(2\cos\theta - 1) = 0$ || Factor the top and the bottom. || A1
 >> $\theta = 0, \dfrac\pi3, \pi, \dfrac{5\pi}{3}$ || Solve each factor. || A1
+>> [[plot -0.5 6.8 -1.5 1.5 | fn sin(2*x) ; 0 6.2832 | fd sin(x) ; 0 6.2832 | dots 0,0 1.0472,0.866 3.1416,0 5.236,-0.866 | pix 2 | step 1 1]] || Solid: $y = \sin 2\theta$. Dashed: $y = \sin\theta$. The last meeting point, $2\pi$, is not in the interval.
 ~check All four give equal sides.
 = $0, \tfrac\pi3, \pi, \tfrac{5\pi}{3}$
 ?? all(simplify(sin(2*t)-sin(t))==0 for t in [0, pi/3, pi, 5*pi/3])
@@ -506,6 +541,7 @@ Let $\theta$ be an angle with $\sin\theta = x$, where $0 < \theta < \dfrac\pi2$.
 >> $2\cos^2\theta - \cos\theta - 1 = 0$ || Put the values in and evaluate. || M1
 >> $(2\cos\theta + 1)(\cos\theta - 1) = 0$ || Factorise. || A1
 ~rule Zero product property
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 1,0 | pt 1,0 ne ? | seg 0,0 -0.5,0.866 | pt -0.5,0.866 nw ? | dash -0.5,0.866 -0.5,0 | seg 0,0 -0.5,-0.866 | pt -0.5,-0.866 sw ? | dash -0.5,-0.866 -0.5,0]] || One point has the $x$-coordinate $1$ and two have $-\dfrac12$.
 >> $\theta = 0, \dfrac{2\pi}{3}, \dfrac{4\pi}{3}$ || Solve the linear equation for the unknown. || A1
 ~check Each value matches both sides.
 = $0, \tfrac{2\pi}{3}, \tfrac{4\pi}{3}$

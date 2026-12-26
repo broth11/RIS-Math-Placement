@@ -5,6 +5,7 @@ A function has period $9$. It takes the value $5$ at $x = 2$ and nowhere else in
 - $5$ :: $38$ is past the interval. ::: Counted one extra.
 - $1$ :: It repeats every period. ::: Ignored periodicity.
 ~plan List inputs a period apart.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 0.387,-0.15 0.387,0.15 | seg 0.774,-0.15 0.774,0.15 | seg 1.161,-0.15 1.161,0.15 | seg 1.548,-0.15 1.548,0.15 | seg 1.935,-0.15 1.935,0.15 | name 1.935,-0.65 5 | seg 2.323,-0.15 2.323,0.15 | seg 2.71,-0.15 2.71,0.15 | seg 3.097,-0.15 3.097,0.15 | seg 3.484,-0.15 3.484,0.15 | seg 3.871,-0.15 3.871,0.15 | name 3.871,-0.65 10 | seg 4.258,-0.15 4.258,0.15 | seg 4.645,-0.15 4.645,0.15 | seg 5.032,-0.15 5.032,0.15 | seg 5.419,-0.15 5.419,0.15 | seg 5.806,-0.15 5.806,0.15 | name 5.806,-0.65 15 | seg 6.194,-0.15 6.194,0.15 | seg 6.581,-0.15 6.581,0.15 | seg 6.968,-0.15 6.968,0.15 | seg 7.355,-0.15 7.355,0.15 | seg 7.742,-0.15 7.742,0.15 | name 7.742,-0.65 20 | seg 8.129,-0.15 8.129,0.15 | seg 8.516,-0.15 8.516,0.15 | seg 8.903,-0.15 8.903,0.15 | seg 9.29,-0.15 9.29,0.15 | seg 9.677,-0.15 9.677,0.15 | name 9.677,-0.65 25 | seg 10.065,-0.15 10.065,0.15 | seg 10.452,-0.15 10.452,0.15 | seg 10.839,-0.15 10.839,0.15 | seg 11.226,-0.15 11.226,0.15 | seg 11.613,-0.15 11.613,0.15 | name 11.613,-0.65 30 | seg 12,-0.15 12,0.15 | arr 0.774,0.75 4.258,0.75 | name 2.516,1.25 +9 | arr 4.258,1.9 7.742,1.9 | name 6,2.4 +9 | dash 4.258,0.75 4.258,1.9 | arr 7.742,3.05 11.226,3.05 | name 9.484,3.55 +9 | dash 7.742,1.9 7.742,3.05 | dot 0.774,0 | dot 4.258,0 | dot 7.742,0 | dot 11.226,0]] || Every value of $5$ is one period after the last.
 >> $2, 11, 20, 29$ are all at most $30$ || Add nine repeatedly.
 ~rule Periodic function
 ~check The next would be thirty-eight, which is too large.
@@ -16,6 +17,7 @@ The terminal side of $\theta$ passes through $(5, -12)$. What is $\sin\theta$?
 - $-\dfrac{12}{5}$ :: That is tangent. ::: Divided the coordinates.
 - $\dfrac{12}{13}$ :: The point is below the axis. ::: Dropped the sign.
 ~plan Divide $y$ by the distance.
+>> [[geo auto 230 200 | arr -15.6,0 15.65,0 | arr 0,-15.6 0,15.65 | tag 15.65,0 e x | tag 0,15.65 n y | poly 0,0 5,0 5,-12 | rt 5,0 0,0 5,-12 | dot 5,-12 | tag 2.5,0 n 5 | tag 5,-6 e −12 | tag 2.5,-6 sw r]] || Let $r$ be the distance from the origin.
 >> $r = 13$ so $\sin\theta = -\dfrac{12}{13}$ || Use the distance.
 ~rule Point on a circle of radius r
 ~check A point below the axis has negative sine.
@@ -27,6 +29,7 @@ What is $\sin\left(-\dfrac{2\pi}{3}\right)$?
 - $-\dfrac12$ :: That is the cosine. ::: Took the other coordinate.
 - $\dfrac12$ :: Sine is negative there. ::: Used the wrong coordinate and sign.
 ~plan Turn clockwise and find the quadrant.
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.5,-0.866 | pt -0.5,-0.866 sw −2π/3 | dash -0.5,-0.866 -0.5,0 | ang 0,0 -1,0 -0.5,-0.866 π/3]] || Turn clockwise. The height is negative.
 >> $\sin\left(-\dfrac{2\pi}{3}\right) = -\sin\dfrac{2\pi}{3} = -\dfrac{\sqrt3}{2}$ || Use that sine is odd.
 ~rule Odd function
 ~check The point is in quadrant III.
@@ -38,6 +41,7 @@ Which statement is true about $y = \sin x$ on $\left(\dfrac{3\pi}{2}, 2\pi\right
 - It is positive and increasing :: The graph is below the axis. ::: Misread the sign.
 - It is positive and decreasing :: Both features differ. ::: Chose the second quarter.
 ~plan Follow the last quarter of the wave.
+>> [[plot -0.5 6.8 -1.5 1.5 | fn sin(x) ; 4.71238898038469 6.2832 | fd sin(x) ; 0 6.2832 | dots 4.7124,-1 6.2832,0 | pix 2 | step 1 1]] || The solid part is below the axis and goes up.
 >> From $-1$ to $0$ || Compare the ends.
 ~rule Increasing and decreasing
 ~check The middle value near $\tfrac{7\pi}{4}$ is about $-0.71$.
@@ -49,6 +53,7 @@ A sinusoid has a maximum of $9$ at $x = 0$ and a minimum of $-3$ at $x = 4$. Whi
 - $y = 12\cos\left(\dfrac{\pi x}{4}\right) - 3$ :: The amplitude is half the range. ::: Used the range.
 - $y = 6\sin\left(\dfrac{\pi x}{4}\right) + 3$ :: That starts on the midline. ::: Ignored where it starts.
 ~plan Find the four constants from the two points.
+>> [[plot -1 10 -5 11 | fn 3+6*cos(0.785398*x) ; 0 9 | ha 3 | pt 0,9 ne (0, 9) | pt 4,-3 s (4, −3) | step 1 2]] || From a maximum to the next minimum is half a period.
 >> Amplitude $6$, midline $3$, period $8$, so the inside coefficient is $\dfrac\pi4$ || Read each feature.
 ~rule Amplitude and midline
 ~check At $x = 4$ it equals $-3$.
@@ -61,6 +66,7 @@ What is the phase shift of $y = 2\sin(3x + \pi)$?
 - $3\pi$ to the left :: Divide by three. ::: Multiplied instead.
 ~plan Write the inside as $3(x - c)$.
 >> $3x + \pi = 3\left(x + \dfrac\pi3\right)$ || Factor out three.
+>> [[plot -1.6 4.2 -3 3 | fn 2*sin(3*x+3.14159) ; -1.0472 3.141592653589793 | fd 2*sin(3*x) ; -1.0472 3.1416 | dots 0,0 -1.0472,0 | arr -0.1,0 -0.95,0 | pix 3 | step 1 1]] || Dashed: $y = 2\sin 3x$. Its start moves to the left.
 ~rule Sinusoidal form
 ~check At $x = -\tfrac\pi3$ the inside is zero.
 ?? simplify(3*(-pi/3)+pi)==0
@@ -71,6 +77,7 @@ The height of a tidal marker is $h = 0.8\sin\left(\dfrac{\pi t}{6}\right) + 2.4$
 - $t = 12$ :: That is a full period. ::: Used the whole period.
 - $t = 0.8$ :: That is the amplitude. ::: Read the coefficient.
 ~plan A sine peaks a quarter period in.
+>> [[plot -0.8 13 -0.5 4 | fn 2.4+0.8*sin(0.5236*x) ; 0 12 | ha 2.4 | pt 3,3.2 n first maximum | xl t (hours) | yl h | step 1 1]] || The wave starts at the midline and rises for a quarter of a period.
 >> $\dfrac{12}{4} = 3$ || Take a quarter of the period.
 ~rule Half period
 ~check The value there is three point two.
@@ -83,6 +90,7 @@ Which equation has vertical asymptotes at $x = 0$ and every $\pi$ after?
 - $y = \tan 2x$ :: Asymptotes are at $\dfrac\pi4$. ::: Changed the period.
 ~plan Find where the inside hits an asymptote angle.
 >> $x - \dfrac\pi2 = -\dfrac\pi2$ at $x = 0$ || Solve the condition.
+>> [[plot -0.5 6.8 -5 5 | fn tan(x-1.570796) ; -0.5 -0.201 | fn tan(x-1.570796) ; 0.201 2.941 | fn tan(x-1.570796) ; 3.342 6.082 | fn tan(x-1.570796) ; 6.484 6.8 | vd 0 | vd 3.142 | vd 6.283 | pix 2 | step 1 1]] || The tangent moved $\dfrac{\pi}{2}$ to the right.
 ~rule Tangent function
 ~check The next asymptote is at $x = \pi$.
 ?? simplify(cos(0-pi/2))==0 and simplify(cos(pi-pi/2))==0
@@ -93,6 +101,7 @@ What is $\arcsin\left(\sin\dfrac{7\pi}{6}\right)$?
 - $\dfrac\pi6$ :: The sine there is positive. ::: Lost the sign.
 - $\dfrac{5\pi}{6}$ :: It is outside the range. ::: Used a supplementary angle.
 ~plan Find the sine value, then invert.
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.866,-0.5 | pt -0.866,-0.5 sw 7π/6 | dash -0.866,-0.5 -0.866,0 | seg 0,0 0.866,-0.5 | pt 0.866,-0.5 se ? | dash 0.866,-0.5 0.866,0]] || Both angles have the same height. Arcsin gives the one in the right half.
 >> $\sin\dfrac{7\pi}{6} = -\dfrac12$ || Work from the inside out.
 ~rule Inverse trig ranges
 ~check The answer lies in quadrant IV.
@@ -104,6 +113,7 @@ Which is the general solution of $\cos x = 0$?
 - $x = \pi k$ :: There cosine is $\pm1$. ::: Took zeros of sine.
 - $x = \dfrac\pi4 + \pi k$ :: Cosine is $\pm\tfrac{\sqrt2}{2}$ there. ::: Used the wrong angle.
 ~plan Find where the horizontal coordinate vanishes.
+>> [[plot -0.5 13.2 -1.5 1.5 | fn cos(x) ; 0 12.5664 | dots 1.5708,0 4.7124,0 7.854,0 10.9956,0 | pix 2 | step 1 1]] || The zeros are $\pi$ apart.
 >> At $\dfrac\pi2$ and every $\pi$ after || Read the unit circle.
 ~rule General solutions
 ~check The angle $\tfrac{3\pi}{2}$ is included.
@@ -115,6 +125,7 @@ What is $\cot\dfrac{3\pi}{4}$?
 - $-\sqrt2$ :: That is the secant. ::: Used the wrong reciprocal.
 - $0$ :: That would need $\cos = 0$. ::: Took a zero of cosine.
 ~plan Invert the tangent.
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.707,0.707 | pt -0.707,0.707 nw 3π/4 | dash -0.707,0.707 -0.707,0 | ang 0,0 -0.707,0.707 -1,0 π/4]] || The coordinates are equal in size and opposite in sign.
 >> $\dfrac{1}{-1} = -1$ || Take the reciprocal.
 ~rule Reciprocal trig functions
 ~check Cosine and sine are equal and opposite there.
@@ -126,6 +137,7 @@ Which equals $\sin(\pi - x)$ for all $x$?
 - $\cos x$ :: That is for $\tfrac\pi2 - x$. ::: Mixed up the angle.
 - $-\cos x$ :: That is for $\cos(\pi - x)$. ::: Confused the functions.
 ~plan Expand with the difference identity.
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.819,0.574 | pt 0.819,0.574 ne x | dash 0.819,0.574 0.819,0 | seg 0,0 -0.819,0.574 | pt -0.819,0.574 nw π − x | dash -0.819,0.574 -0.819,0]] || The two points have the same height.
 >> $\sin\pi\cos x - \cos\pi\sin x = \sin x$ || Apply the values at $\pi$.
 ~rule Sum and difference identities
 ~check At $x = \tfrac\pi6$ both equal one half.
@@ -137,6 +149,7 @@ What is $(2, -2\sqrt3)$ in polar form with $r > 0$, $0 \le \theta < 2\pi$?
 - $\left(4, \dfrac{2\pi}{3}\right)$ :: That is quadrant II. ::: Reversed both signs.
 - $\left(2\sqrt2, \dfrac{5\pi}{3}\right)$ :: The distance is $\sqrt{4 + 12}$. ::: Added wrongly.
 ~plan Find $r$, then the quadrant of the angle.
+>> [[geo auto 230 200 | arr -4.503,0 4.553,0 | arr 0,-4.503 0,4.553 | tag 4.553,0 e x | tag 0,4.553 n y | poly 0,0 2,0 2,-3.464 | rt 2,0 0,0 2,-3.464 | dot 2,-3.464 | tag 1,0 n 2 | tag 2,-1.732 e −2√3 | tag 1,-1.732 sw r]] || The point is in quadrant IV.
 >> $r = 4$, $\tan\theta = -\sqrt3$ in quadrant IV || Read the signs.
 ~rule Polar conversion
 ~check Converting back gives the point.
@@ -149,6 +162,7 @@ Which graph has an inner loop?
 - $r = 3\sin\theta$ :: That is a circle. ::: Missed the constant.
 ~plan An inner loop needs a change of sign in $r$.
 >> $1 - 3 < 0$ || Check the smallest radius.
+>> [[plot -5.867 5.867 -4.4 4.4 | polar 1+3*cos(x) ; 0 6.283]] || One example, with the constant $1$ and the coefficient $3$. Where $r$ is negative, the curve makes the inner loop.
 ~rule Polar graph shapes
 ~check The radius at $\tfrac{3\pi}{2}$ is negative.
 ?? 1+3*sin(3*pi/2)==-2
@@ -159,6 +173,7 @@ On $(0, \pi)$, $r = 5 + 2\cos\theta$. The distance from the pole is
 - constant :: It changes. ::: Ignored the variation.
 - decreasing then increasing :: Cosine falls throughout. ::: Assumed a turn.
 ~plan Check the sign of $r$ and its trend.
+>> [[plot -9.333 9.333 -7 7 | polar 5+2*cos(x) ; 0 3.142 | pt 7,0 se r = 7 | pt -3,0 sw r = 3]] || The curve comes closer to the pole all the way.
 >> $r$ is positive and falls from $7$ to $3$ || Compute the ends.
 ~rule Distance from the pole
 ~check At $\tfrac\pi2$ the radius is five.
@@ -167,6 +182,7 @@ On $(0, \pi)$, $r = 5 + 2\cos\theta$. The distance from the pole is
 A periodic function $p$ with period $6$ has $p(0) = 4$, $p(1) = 9$, $p(2) = 9$, $p(3) = 2$, $p(4) = -1$, $p(5) = 0$.
 (a) [2] Find $p(20)$ and $p(-5)$.
 ~plan Reduce by whole periods.
+>> [[plot -7 21 -2 10 | dots -6,4 -5,9 -4,9 -3,2 -2,-1 -1,0 0,4 1,9 2,9 3,2 4,-1 5,0 6,4 7,9 8,9 9,2 10,-1 11,0 12,4 13,9 14,9 15,2 16,-1 17,0 18,4 19,9 20,9 | open 20,9 -5,9 | vd -6 | vd 6 | vd 12 | vd 18 | step 6 2]] || The six values repeat in every block. The open points are $p(20)$ and $p(-5)$.
 >> $p(20) = p(2) = 9$ || Subtract three periods. || A1
 >> $p(-5) = p(1) = 9$ || Add one period. || A1
 ~rule Periodic function
@@ -175,6 +191,7 @@ A periodic function $p$ with period $6$ has $p(0) = 4$, $p(1) = 9$, $p(2) = 9$, 
 ?? 20%6==2 and (-5)%6==1
 (b) [3] How many solutions does $p(x) = 9$ have for whole numbers $x$ with $0 \le x \le 18$?
 ~plan Count in one period, then repeat.
+>> [[plot -1 19 -2 11 | dots 0,4 1,9 2,9 3,2 4,-1 5,0 6,4 7,9 8,9 9,2 10,-1 11,0 12,4 13,9 14,9 15,2 16,-1 17,0 18,4 | ha 9 | step 1 2]] || Count the points at the height $9$.
 >> In $[0, 6)$: $x = 1, 2$ || Read the table. || M1
 >> Then $7, 8$ and $13, 14$ || Add the period. || A1
 >> Six solutions || $x = 18$ gives $p(0) = 4$. || A1
@@ -186,6 +203,7 @@ A periodic function $p$ with period $6$ has $p(0) = 4$, $p(1) = 9$, $p(2) = 9$, 
 A wheel of radius $0.35$ m turns through $5$ radians.
 (a) [2] Find the distance travelled by a point on the rim.
 ~plan Multiply the angle by the radius.
+>> [[geo auto 220 200 | poly 0,0 0.35,0 0.347,0.048 0.337,0.096 0.32,0.142 0.297,0.185 0.269,0.224 0.235,0.259 0.197,0.289 0.155,0.314 0.11,0.332 0.063,0.344 0.015,0.35 -0.034,0.348 -0.081,0.34 -0.128,0.326 -0.172,0.305 -0.212,0.278 -0.249,0.246 -0.28,0.209 -0.307,0.169 -0.327,0.125 -0.341,0.078 -0.349,0.03 -0.35,-0.018 -0.344,-0.067 -0.331,-0.114 -0.312,-0.158 -0.287,-0.2 -0.257,-0.238 -0.221,-0.271 -0.182,-0.299 -0.138,-0.321 -0.093,-0.338 -0.045,-0.347 0.003,-0.35 0.052,-0.346 0.099,-0.336 | tag -0.28,0.209 nw ? | tag 0.2,0 n 0.35 m | name -0.12,0.08 5 rad]] || The arc is $5$ times as long as the radius.
 >> Arc length $= 0.35 \times 5$ || Radians count radii. || M1
 >> $= 1.75$ m || Multiply. || A1
 ~rule Radian measure
@@ -195,6 +213,7 @@ A wheel of radius $0.35$ m turns through $5$ radians.
 (b) [3] Through how many degrees has the wheel turned, and in which quadrant is the point that started at angle $0$?
 ~plan Convert with the half turn relation.
 >> $5 \times \dfrac{180}{\pi} \approx 286.5^\circ$ || Convert to degrees. || A1
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.284,-0.959 | pt 0.284,-0.959 se 286.5° | dash 0.284,-0.959 0.284,0]] || The point ends below the $x$-axis on the right.
 >> Between $270^\circ$ and $360^\circ$ || Compare with quarter turns. || M1
 >> Quadrant IV || State the answer. || A1
 ~rule Radian measure
@@ -204,6 +223,7 @@ A wheel of radius $0.35$ m turns through $5$ radians.
 @@frq 3 | On-level | Values from a triangle
 (a) [2] Find $\sin\dfrac{5\pi}{3}$ and $\tan\dfrac{5\pi}{6}$.
 ~plan Use the reference angle of each.
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.5,-0.866 | pt 0.5,-0.866 se 5π/3 | dash 0.5,-0.866 0.5,0 | seg 0,0 -0.866,0.5 | pt -0.866,0.5 nw 5π/6 | dash -0.866,0.5 -0.866,0]] || The sine is a height. The tangent is the height divided by the $x$-coordinate.
 >> $\sin\dfrac{5\pi}{3} = -\dfrac{\sqrt3}{2}$ || Quadrant IV. || A1
 >> $\tan\dfrac{5\pi}{6} = -\dfrac{\sqrt3}{3}$ || Quadrant II. || A1
 ~rule Reference angle
@@ -212,6 +232,7 @@ A wheel of radius $0.35$ m turns through $5$ radians.
 ?? sin(5*pi/3)==-sqrt(3)/2 and simplify(tan(5*pi/6)+sqrt(3)/3)==0
 (b) [3] Find all $\theta$ in $[0, 2\pi)$ with $\cos\theta = -\dfrac{\sqrt2}{2}$, and their sines.
 ~plan Cosine is negative on the left side of the circle.
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.707,0.707 | pt -0.707,0.707 nw ? | dash -0.707,0.707 -0.707,0 | seg 0,0 -0.707,-0.707 | pt -0.707,-0.707 sw ? | dash -0.707,-0.707 -0.707,0]] || Two points have this $x$-coordinate.
 >> $\theta = \dfrac{3\pi}{4}, \dfrac{5\pi}{4}$ || Two angles. || M1
 >> At $\dfrac{3\pi}{4}$ the sine is $\dfrac{\sqrt2}{2}$ || Read the height of the upper point. || A1
 >> At $\dfrac{5\pi}{4}$ the sine is $-\dfrac{\sqrt2}{2}$ || Read the height of the lower point. || A1
@@ -224,6 +245,7 @@ Let $y = \cos x$ on $[0, 2\pi]$.
 (a) [2] Find the average rate of change on $[0, \pi]$.
 ~plan Use the two end values.
 >> $\cos 0 = 1$ and $\cos\pi = -1$ || Find both end values. || A1
+>> [[plot -0.5 6.8 -1.5 1.5 | fn cos(x) ; 0 6.2832 | seg 0,1 3.1416,-1 -- | dots 0,1 3.1416,-1 | pix 2 | step 1 1]] || The rate is the slope of the straight line.
 >> $\dfrac{-1 - 1}{\pi - 0} = -\dfrac2\pi$ || Divide the change in output by the change in input. || A1
 ~rule Average rate of change | $p = 0$, $q = \pi$
 ~check The graph falls two units over $\pi$.
@@ -231,6 +253,7 @@ Let $y = \cos x$ on $[0, 2\pi]$.
 ?? simplify((-1-1)/pi+2/pi)==0
 (b) [3] State where the graph is concave up, concave down, and give the inflection points.
 ~plan Concavity changes where the curve crosses the midline.
+>> [[plot -0.5 6.8 -1.5 1.5 | fn cos(x) ; 1.5707963267948966 4.71238898038469 | fd cos(x) ; 0 6.2832 | dots 1.5708,0 4.7124,0 | pix 2 | step 1 1]] || The solid part bends upward. The dashed parts bend downward.
 >> Concave down on $\left(0, \dfrac\pi2\right)$ and $\left(\dfrac{3\pi}{2}, 2\pi\right)$ || Around the peaks. || A1
 >> Concave up on $\left(\dfrac\pi2, \dfrac{3\pi}{2}\right)$ || Around the trough. || A1
 >> Inflections at $x = \dfrac\pi2, \dfrac{3\pi}{2}$ || Where it changes. || A1
@@ -252,6 +275,7 @@ Let $f(x) = 6\sin(10\pi x) - 1$.
 (b) [2] Find the maximum and the first $x > 0$ where it occurs.
 ~plan The sine must equal one.
 >> Maximum $5$ || Midline plus amplitude. || A1
+>> [[plot -0.02 0.44 -8 7 | fn 6*sin(31.4159*x)-1 ; 0 0.4 | ha -1 | pt 0.05,5 n (?, 5) | step 0.1 2]] || The first top is a quarter of a period after $0$.
 >> $10\pi x = \dfrac\pi2$, so $x = \dfrac1{20}$ || Solve the linear equation for the unknown. || A1
 ~rule Amplitude and midline
 ~check One twentieth is a quarter of the period.
@@ -291,6 +315,7 @@ A person's blood pressure in mmHg is modelled by $P(t) = 20\sin\left(\dfrac{5\pi
 ?? simplify(2*pi/(5*pi/2)-Rational(4,5))==0
 (b) [3] Using a calculator, find the first two times when $P(t) = 110$.
 ~plan Solve for where the sine equals one half.
+>> [[plot -0.1 1.7 -10 135 | fn 100+20*sin(7.85398*x) ; 0 1.6 | ha 110 | pt 0.0667,110 nw ? | pt 0.3333,110 ne ? | xl t (s) | yl P (mmHg) | step 0.4 20]] || The wave meets the height $110$ on the way up and on the way down.
 >> $\sin\left(\dfrac{5\pi}{2}t\right) = \dfrac12$ || Isolate. || M1
 >> $t = \dfrac1{15} \approx 0.067$ || First angle $\tfrac\pi6$. || A1
 >> $t = \dfrac13 \approx 0.333$ || Second angle $\tfrac{5\pi}{6}$. || A1
@@ -302,6 +327,7 @@ A person's blood pressure in mmHg is modelled by $P(t) = 20\sin\left(\dfrac{5\pi
 Let $y = 3\tan\left(\dfrac x2\right) - 1$.
 (a) [2] Find the period and the asymptotes on $(-2\pi, 2\pi)$.
 ~plan Work out where the inside is an odd multiple of a quarter turn.
+>> [[plot -6.6 6.6 -10 10 | fn 3*tan(x/2)-1 ; -6.6 -3.676 | fn 3*tan(x/2)-1 ; -2.495 2.607 | fn 3*tan(x/2)-1 ; 3.788 6.6 | vd -3.142 | vd 3.142 | pix 1 | step 1 2]] || The branches repeat every $2\pi$.
 >> Period $2\pi$ || $\pi$ over $\tfrac12$. || A1
 >> Asymptotes $x = -\pi, \pi$ || Solve $\tfrac x2 = \pm\tfrac\pi2$. || A1
 ~rule Tangent function
@@ -323,6 +349,7 @@ Let $f(x) = 2\arccos x - \dfrac\pi3$.
 ~plan The domain follows arccosine and the range is stretched and shifted.
 >> Domain $[-1, 1]$ || Same as arccosine. || A1
 >> Range $\left[-\dfrac\pi3, \dfrac{5\pi}{3}\right]$ || Double and subtract. || A1
+>> [[plot -1.6 1.6 -2 6 | fn 2*acos(x)-1.0472 ; -1 1 | pt -1,5.236 ne (−1, 5π/3) | pt 1,-1.0472 s (1, −π/3) | step 0.5 1]] || The graph starts and ends at these two points.
 ~rule Inverse trig ranges
 ~check At $x = 1$ the value is negative $\tfrac\pi3$.
 = $[-1, 1]$; $\left[-\tfrac\pi3, \tfrac{5\pi}{3}\right]$
@@ -340,6 +367,7 @@ Let $f(x) = 2\arccos x - \dfrac\pi3$.
 (a) [3] Solve $2\sin x - 1 \ge 0$ on $[0, 2\pi]$.
 ~plan Isolate the sine and find the boundary angles.
 >> $\sin x \ge \dfrac12$ || Move the terms to isolate the unknown. || M1
+>> [[plot -0.5 6.8 -1.5 1.5 | fn sin(x) ; 0.5235987755982988 2.6179938779914944 | fd sin(x) ; 0 6.2832 | ha 0.5 | dots 0.5236,0.5 2.618,0.5 | pix 6 | step 2 1]] || The solid part is on or above the height $\dfrac12$.
 >> Boundaries $\dfrac\pi6, \dfrac{5\pi}{6}$ || Solve equality. || A1
 >> $\left[\dfrac\pi6, \dfrac{5\pi}{6}\right]$ || The top part of the circle. || A1
 ~rule General solutions
@@ -358,6 +386,7 @@ Let $f(x) = 2\arccos x - \dfrac\pi3$.
 Let $y = \sec x - 1$.
 (a) [2] State the asymptotes on $[0, 2\pi]$ and the $x$-intercepts.
 ~plan Asymptotes from cosine, intercepts where secant is one.
+>> [[plot -0.5 6.8 -6 5 | fn 1/cos(x)-1 ; -0.5 1.403 | fn 1/cos(x)-1 ; 1.775 4.508 | fn 1/cos(x)-1 ; 4.88 6.8 | vd 1.571 | vd 4.712 | dots 0,0 6.2832,0 | pix 2 | step 1 1]] || The graph touches the $x$-axis at both ends of the interval.
 >> Asymptotes $x = \dfrac\pi2, \dfrac{3\pi}{2}$ || Zeros of cosine. || A1
 >> Intercepts $x = 0, 2\pi$ || $\sec x = 1$. || A1
 ~rule Reciprocal trig functions
@@ -368,6 +397,7 @@ Let $y = \sec x - 1$.
 ~plan Turn it into a cosine equation.
 >> $\sec x = 2$ || Add one. || M1
 >> $\cos x = \dfrac12$ || Reciprocal. || A1
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.5,0.866 | pt 0.5,0.866 ne ? | dash 0.5,0.866 0.5,0 | seg 0,0 0.5,-0.866 | pt 0.5,-0.866 se ? | dash 0.5,-0.866 0.5,0]] || Two points have the $x$-coordinate $\dfrac12$.
 >> $x = \dfrac\pi3, \dfrac{5\pi}{3}$ || Solve the linear equation for the unknown. || A1
 ~rule Reciprocal trig functions
 ~check Both angles give secant two.
@@ -385,6 +415,7 @@ Let $y = \sec x - 1$.
 ?? abs(N(sin(5*pi/12)-(sqrt(6)+sqrt(2))/4))<1e-12
 (b) [2] If $\tan\theta = 2$, find $\sec^2\theta$.
 ~plan Use the identity relating tangent and secant.
+>> [[geo auto 140 190 | poly 0,0 1,0 1,2 | rt 1,0 0,0 1,2 | side 1,0 0,0 1 | side 1,2 1,0 2 | ang 0,0 1,0 1,2 θ]] || The opposite side is twice the adjacent side.
 >> $\sec^2\theta = 1 + \tan^2\theta$ || Relate secant to tangent. || M1
 >> $= 5$ || Put in the value. || A1
 ~rule Pythagorean identity
@@ -394,6 +425,7 @@ Let $y = \sec x - 1$.
 @@frq 13 | On-level | Two names
 (a) [3] Convert $\left(8, \dfrac{7\pi}{6}\right)$ to rectangular form, then give a name with a negative radius.
 ~plan Convert, then flip the radius.
+>> [[plot -11.467 11.467 -8.6 8.6 | seg 0,0 -6.928,-4 -- | pt -6.928,-4 sw (8, 7π/6) | guide -6.928,0 -6.928,-4 | guide 0,-4 -6.928,-4]] || Turn to the angle, then go out $8$. Both coordinates are negative.
 >> $x = 8\cos\dfrac{7\pi}{6} = -4\sqrt3$ || Find the horizontal coordinate. || A1
 >> $y = 8\sin\dfrac{7\pi}{6} = -4$ || Find the vertical coordinate. || A1
 >> $\left(-8, \dfrac\pi6\right)$ || Subtract $\pi$ and flip the sign. || A1
@@ -403,6 +435,7 @@ Let $y = \sec x - 1$.
 ?? simplify(8*cos(7*pi/6)+4*sqrt(3))==0 and 8*sin(7*pi/6)==-4 and simplify(-8*cos(pi/6)-8*cos(7*pi/6))==0
 (b) [2] Write $y = -x$ in polar form.
 ~plan It is a line through the pole.
+>> [[plot -5.333 5.333 -4 4 | seg 0,0 -2.546,2.546 -- | pt -2.546,2.546 nw 3π/4 | line -1,0]] || Every point of the line $y = -x$ is on the direction $\dfrac{3\pi}{4}$ or its opposite.
 >> $\tan\theta = -1$ || Divide by $x$. || M1
 >> $\theta = \dfrac{3\pi}{4}$ || Any $r$ is allowed. || A1
 ~rule Polar conversion
@@ -433,6 +466,7 @@ Let $r = 6\cos 3\theta$.
 Let $r = 2 - 5\cos\theta$ for $0 \le \theta \le \pi$.
 (a) [3] Find the maximum distance from the pole and where it occurs.
 ~plan Compare how far each extreme value of $r$ sits from the pole.
+>> [[plot -7.467 7.467 -5.6 5.6 | polar 2-5*cos(x) ; 0 3.142 | pt -3,0 nw r = −3 | pt -7,0 n r = 7]] || The two end points are on the same side of the pole.
 >> $r = -3$ at $\theta = 0$ and $r = 7$ at $\theta = \pi$ || Evaluate the ends. || M1
 >> The sizes are $3$ and $7$ || Take the size of each value of $r$. || A1
 >> Maximum distance $7$ at $\theta = \pi$ || Choose the larger. || A1
@@ -462,6 +496,7 @@ A marker on a rope rises and falls. Its height in cm is $H(t) = 30\cos\left(\dfr
 (b) [2] Find the average rate of change of $H$ on $[0, 1]$.
 ~plan Use the values at both ends.
 >> $H(0) = 80$, $H(1) = 50$ || Work out the value. || A1
+>> [[plot -0.3 5 -10 95 | fn 50+30*cos(1.5708*x) ; 0 4.8 | seg 0,80 1,50 -- | pt 0,80 ne (0, 80) | pt 1,50 ne (1, 50) | xl t (s) | yl H (cm) | step 1 20]] || The rate is the slope of the straight line.
 >> $-30$ cm per second || Change over change. || A1
 ~rule Average rate of change | $p = 0$, $q = 1$
 ~check The marker falls thirty centimetres in one second.
@@ -469,6 +504,7 @@ A marker on a rope rises and falls. Its height in cm is $H(t) = 30\cos\left(\dfr
 ?? 30*cos(pi/2)+50-80==-30
 (c) [3] Solve $H(t) = 65$ for $0 \le t \le 4$.
 ~plan Isolate the cosine.
+>> [[plot -0.3 5 -10 95 | fn 50+30*cos(1.5708*x) ; 0 4 | ha 65 | pt 0.6667,65 ne ? | pt 3.3333,65 nw ? | xl t (s) | yl H (cm) | step 1 20]] || The marker passes $65$ cm twice in one period.
 >> $\cos\left(\dfrac{\pi t}{2}\right) = \dfrac12$ || Move the terms to isolate the unknown. || M1
 >> $\dfrac{\pi t}{2} = \dfrac\pi3, \dfrac{5\pi}{3}$ || Read the circle. || A1
 >> $t = \dfrac23, \dfrac{10}{3}$ || Scale. || A1
@@ -489,6 +525,7 @@ A marker on a rope rises and falls. Its height in cm is $H(t) = 30\cos\left(\dfr
 (b) [3] Solve $\tan x + \cot x = 4$ on $[0, \pi]$.
 ~plan Use the simpler form.
 >> $\sin 2x = \dfrac12$ || Move the terms to isolate the unknown. || M1
+>> [[geo auto 250 250 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.866,0.5 | pt 0.866,0.5 ne 2x | dash 0.866,0.5 0.866,0 | seg 0,0 -0.866,0.5 | pt -0.866,0.5 nw 2x | dash -0.866,0.5 -0.866,0]] || The double angle $2x$ has the sine $\dfrac12$ at two points.
 >> $2x = \dfrac\pi6, \dfrac{5\pi}{6}$ || Within one turn. || A1
 >> $x = \dfrac\pi{12}, \dfrac{5\pi}{12}$ || Halve. || A1
 ~rule General solutions
