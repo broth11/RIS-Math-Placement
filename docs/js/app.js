@@ -330,7 +330,7 @@ const partText = t => blocks(t).map(b => isFig(b) ? `<div class="infig">${html(b
 // A habit to use before starting, named under the question. Not shown in a timed test. '%% name' in content/ sets it.
 const HINTS = {
   sketch: ['Sketch it first', '<path class="lt" d="M12 2.5v9M17.5 2.5v5M2.5 6.5h17M6.5 12h5"/><path d="M6.5 2v20M2 17.5h9"/><path class="on" d="m12 22 1-4.3 6.6-6.6a2.05 2.05 0 0 1 2.9 2.9l-6.6 6.6z"/>'],
-  unknown: ['Name the unknown', '<path d="m3 6 8 12M11 6 3 18M15 9.5h7M15 14.5h7"/>'],
+  unknown: ['Name the unknown', '<path d="M12.3 2.8H20A1.2 1.2 0 0 1 21.2 4v7.7L11.9 21a1.6 1.6 0 0 1-2.3 0L3 14.4a1.6 1.6 0 0 1 0-2.3z"/><circle cx="16.8" cy="7.2" r="1.3"/>'],
   units: ['Check the units', '<path d="M2 7.5h20v9H2zM6 7.5v4M10 7.5v5.5M14 7.5v4M18 7.5v5.5"/>'],
   estimate: ['Estimate first', '<path d="M3 9.5c3-4 6-4 9-1.5s6 2.5 9-1.5M3 17c3-4 6-4 9-1.5s6 2.5 9-1.5"/>'],
   test: ['Test your answers', '<path d="M20 12a8 8 0 1 1-4-6.9M8.5 11.5l3.5 3.5 9-10"/>'],
