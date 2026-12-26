@@ -38,6 +38,7 @@ What is the slope of the line through $(-1, 4)$ and $(3, -4)$?
 - $-\dfrac12$ :: Rise goes on top. ::: Turned the fraction over.
 - $0$ :: Only a flat line has slope $0$. ::: Added the $y$-values.
 ~plan Subtract the coordinates in the same order.
+>> [[plot -4 6 -6 6 | grid | line -2,2 | guide -1,4 3,4 | guide 3,4 3,-4 | pt -1,4 ne (−1, 4) | pt 3,-4 ne (3, −4) | tag 1,4 s 4 | tag 3,0 e −8 | tag 0,2 e slope m]] || Let $m$ be the slope. Go across $4$ and down $8$.
 >> $m = \dfrac{-4 - 4}{3 - (-1)} = \dfrac{-8}{4} = -2$ || Substitute both points.
 ~rule Slope | $(-1, 4)$ and $(3, -4)$
 ~check Four steps to the right at $-2$ each takes $4$ down to $-4$.
@@ -98,6 +99,7 @@ A smoothie uses $250$ mL of milk for every $2$ bananas.
 
 (a) [2] How much milk is needed for $7$ bananas?
 ~plan Keep milk over bananas on both sides.
+>> [[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 3.429,-0.18 3.429,0.18 | seg 3.429,1.02 3.429,1.38 | name 3.429,1.9 250 | name 3.429,-0.7 2 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 v | name 12,-0.7 7 | name -2.03,1.2 milk (mL) | name -2.03,0 bananas]]
 >> $\dfrac{250}{2} = \dfrac{v}{7}$ || Write the proportion with $v$ for the milk. || M1
 >> $v = 875$ mL || Multiply both sides by $7$. || A1
 ~rule Multiplying both sides | $c = 7$
@@ -119,6 +121,7 @@ The graph shows the height of a plant.
 
 (a) [2] Find the slope and say what it means.
 ~plan Use the two marked points.
+>> [[plot -0.5 6 -1 11 | step 1 2 | line 1.5,2 | guide 0,2 4,2 | guide 4,2 4,8 | tag 2,2 s 4 weeks | tag 4,5 e 6 cm | dots 0,2 4,8 | xl Time (weeks) | yl Height (cm)]] || Four weeks across, six centimeters up.
 >> $\dfrac{8 - 2}{4 - 0} = 1.5$ || Divide the change in height by the change in time. || M1
 ~rule Slope | $(0, 2)$ and $(4, 8)$
 >> The plant grows $1.5$ cm each week || Attach units. || A1
@@ -165,6 +168,7 @@ A bakery machine makes $96$ rolls in $40$ minutes at a steady rate.
 ?? 96/40==2.4
 (b) [3] Write and solve a proportion for the minutes $t$ needed to make $300$ rolls.
 ~plan Put rolls over minutes on both sides.
+>> [[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 3.84,-0.18 3.84,0.18 | seg 3.84,1.02 3.84,1.38 | name 3.84,1.9 96 | name 3.84,-0.7 40 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 300 | name 12,-0.7 t | name -1.69,1.2 rolls | name -1.69,0 minutes]]
 >> $\dfrac{96}{40} = \dfrac{300}{t}$ || Write the proportion. || M1
 >> $96t = 12\,000$ || Cross multiply. || M1
 ~rule Cross multiplication | $a = 96$, $b = 40$, $c = 300$, $d = t$
@@ -185,6 +189,7 @@ A tank starts empty. It holds $21$ liters after $3$ minutes and $49$ liters afte
 
 (a) [2] Find the slope of the graph of volume against time.
 ~plan The slope is the change in volume over the change in time.
+>> [[plot -0.5 9 -5 62 | step 1 10 | fn 7*x ; 0 8.5 | guide 3,21 7,21 | guide 7,21 7,49 | tag 5,21 s 4 | tag 7,35 e 28 | pt 3,21 nw (3, 21) | pt 7,49 nw (7, 49) | xl time (min) | yl volume (L)]] || Four minutes across, $28$ liters up.
 >> $\dfrac{49 - 21}{7 - 3}$ || Use the two readings as points. || M1
 ~rule Slope | $(3, 21)$ and $(7, 49)$
 >> $7$ liters per minute || Reduce the fraction. || A1

@@ -5,6 +5,7 @@ Which sentence matches $x \ge -4$?
 - A number is at most $-4$. :: That is $x \le -4$. ::: Confused "at least" with "at most".
 - A number is more than $-4$. :: That leaves out $-4$. ::: Forgot the bar under the sign.
 ~plan The bar under the sign says the endpoint counts.
+>> [[nl -8 2 1 | [-4,oo)]] || The solutions start at $-4$ and go right.
 >> "At least $-4$" || Read $\ge$ as "greater than or equal to".
 ~rule Words for inequalities | at least
 ~check Both $-4$ and $0$ satisfy the sentence.
@@ -27,6 +28,7 @@ When solving an inequality, when does the sign turn round?
 - When the answer is negative :: The answer does not decide. ::: Looked at the answer instead of the multiplier.
 - When there is a subtraction :: Subtracting keeps the order. ::: Treated subtraction as division.
 ~plan Think about which operation reverses the order of numbers.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | seg 1,-0.15 1,0.15 | seg 2,-0.15 2,0.15 | seg 3,-0.15 3,0.15 | seg 4,-0.15 4,0.15 | seg 5,-0.15 5,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 0 | seg 7,-0.15 7,0.15 | seg 8,-0.15 8,0.15 | seg 9,-0.15 9,0.15 | seg 10,-0.15 10,0.15 | seg 11,-0.15 11,0.15 | seg 12,-0.15 12,0.15 | dot 8,0 | name 8,0.7 2 | dot 11,0 | name 11,0.7 5 | dot 4,0 | name 4,0.7 −2 | dot 1,0 | name 1,0.7 −5]] || $2 < 5$, but after multiplying by $-1$ the order is turned round: $-2 > -5$.
 >> Multiplying or dividing by a negative || Recall the rule.
 ~rule Multiplying by a negative number | $c < 0$
 ~check $2 < 3$, yet $-2 > -3$.
@@ -41,6 +43,7 @@ What is the solution of $4(x - 3) < 8$?
 >> $x - 3 < 2$ || Divide both sides by $4$.
 ~rule Multiplying by a positive number | divide by $4$
 >> $x < 5$ || Add $3$ to both sides.
+>> [[nl 0 10 1 | (-oo,5)]]
 ~check Zero is in the solution set and turns the left side into $-12$.
 ?? 4*(0-3)<8
 @@frq 1 | On-level | Speed limit
@@ -66,6 +69,7 @@ A tank is $18.5^\circ$C. It must stay below $25^\circ$C.
 
 (a) [3] Write and solve an inequality for the rise $r$.
 ~plan The current temperature plus the rise stays below the limit.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 15 | seg 1,-0.15 1,0.15 | name 1,-0.65 16 | seg 2,-0.15 2,0.15 | name 2,-0.65 17 | seg 3,-0.15 3,0.15 | name 3,-0.65 18 | seg 4,-0.15 4,0.15 | name 4,-0.65 19 | seg 5,-0.15 5,0.15 | name 5,-0.65 20 | seg 6,-0.15 6,0.15 | name 6,-0.65 21 | seg 7,-0.15 7,0.15 | name 7,-0.65 22 | seg 8,-0.15 8,0.15 | name 8,-0.65 23 | seg 9,-0.15 9,0.15 | name 9,-0.65 24 | seg 10,-0.15 10,0.15 | name 10,-0.65 25 | seg 11,-0.15 11,0.15 | name 11,-0.65 26 | seg 12,-0.15 12,0.15 | name 12,-0.65 27 | arr 3.5,0.75 10,0.75 | name 6.75,1.25 r | dot 3.5,0 | dot 10,0]] || The rise must stop before $25$.
 >> $18.5 + r < 25$ || Write the sum against the limit. || M1
 >> $r < 25 - 18.5$ || Subtract $18.5$ from both sides. || M1
 ~rule Adding to both sides | subtract $18.5$
@@ -88,6 +92,7 @@ Pencils come in boxes of $8$. A class needs at least $130$ pencils.
 >> $8b \ge 130$ || Write the supply against the need. || M1
 >> $b \ge 16.25$ || Divide both sides by $8$. || M1
 ~rule Multiplying by a positive number | divide by $8$
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 13 | seg 2,-0.15 2,0.15 | name 2,-0.65 14 | seg 4,-0.15 4,0.15 | name 4,-0.65 15 | seg 6,-0.15 6,0.15 | name 6,-0.65 16 | seg 8,-0.15 8,0.15 | name 8,-0.65 17 | seg 10,-0.15 10,0.15 | name 10,-0.65 18 | seg 12,-0.15 12,0.15 | name 12,-0.65 19 | dot 6.5,0 | name 6.5,0.7 16.25 | dot 8,0 | dot 10,0 | dot 12,0]] || The first whole number that is large enough is $17$.
 >> $17$ boxes || Round up to a whole box. || A1
 ~check Sixteen boxes give $128$, two short.
 = $17$
@@ -153,6 +158,7 @@ A skate rental costs $\$6$ each visit. Buying skates costs $\$84$ and then $\$2$
 
 (a) [3] For how many visits is buying cheaper than renting?
 ~plan Write each cost for $v$ visits and ask when buying is less.
+>> [[plot -1 32 -10 170 | step 5 20 | fn 6*x ; 0 27 | fn 84+2*x ; 0 31 | pt 21,126 se (21, 126) | tag 27,162 w rent | tag 7,98 n buy | xl visits | yl cost (dollars)]] || Buying is cheaper where its line is below the line for renting.
 >> $84 + 2v < 6v$ || Set the buying cost below the renting cost. || M1
 >> $84 < 4v$ || Subtract $2v$ from both sides. || M1
 ~rule Adding to both sides | subtract $2v$

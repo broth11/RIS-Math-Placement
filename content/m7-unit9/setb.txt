@@ -5,6 +5,7 @@ A box has volume $180$ cm³ and a $9$ cm by $4$ cm base. How tall is it?
 - $20$ cm :: Divide by both base edges. ::: Divided by $9$ only.
 - $167$ cm :: Divide, do not subtract. ::: Subtracted.
 ~plan Divide the volume by the base area.
+>> [[solid box 9 4 5 | w 9 cm | d 4 cm | h h]] || Label the base. The height $h$ is not known.
 >> $180 \div (9 \times 4) = 5$ cm || Divide by $36$.
 ~rule Box volume | $V = 180$
 ~check Filling a $9$ by $4$ base to a height of $5$ gives $180$.
@@ -33,6 +34,7 @@ A square pyramid has base side $6$ m and lateral area $84$ m². What is its slan
 - $3.5$ m :: A triangle uses half the base. ::: Forgot the half.
 - $21$ m :: That is one triangle's area. ::: Stopped early.
 ~plan Find one triangle, then undo half of $6$ times the height.
+>> [[geo auto 170 180 | poly 0,0 6,0 3,7 | side 6,0 0,0 6 m | dash 3,0 3,7 | rt 3,0 6,0 3,7 | side 3,7 3,0 ? | name 4,2 21 m²]] || One of the four triangles has a quarter of the area.
 >> $84 \div 4 = 21$ and $21 \div 3 = 7$ m || Divide twice.
 ~rule Surface area of a pyramid | lateral faces
 ~check With slant $7$, the four triangles total $84$ m².
@@ -44,6 +46,7 @@ A pyramid has volume $50$ cm³ and base area $25$ cm². What is its height?
 - $12$ cm :: Undo the third, not a sixth. ::: Doubled.
 - $75$ cm :: Divide by the base area. ::: Added.
 ~plan Undo the third, then the base.
+>> [[solid pyr 5 6 | h h | cap base area 25 cm²]] || Three pyramids like this fill a prism with the same base and height $h$.
 >> $50 \times 3 \div 25 = 6$ cm || Multiply by $3$ and divide.
 ~rule Pyramid volume | $V = 50$
 ~check A prism of the same size would hold $150$, three times $50$.
@@ -58,6 +61,7 @@ The curved side of a cylinder has area $188.4$ cm², and the radius is $3$ cm. F
 - $62.8$ cm :: Divide by the circumference. ::: Divided by $3$ only.
 - $5$ cm :: Check the circumference. ::: Used the diameter twice.
 ~plan The side is circumference times height.
+>> [[geo auto 260 130 | part 0,0 18.84,0 18.84,10 0,10 | side 18.84,0 0,0 2π × 3 | side 0,0 0,10 h | name 9.4,5 188.4 cm²]] || Unroll the curved side into a rectangle. Its height is $h$.
 >> $188.4 \div (2 \times 3.14 \times 3) = 10$ cm || Divide by the circumference.
 ~rule Circumference | $r = 3$
 ~check A side of height $10$ unrolls to exactly $188.4$ cm².
@@ -69,6 +73,7 @@ A chocolate box is a triangular prism. Its end is a triangle with base $4$ cm an
 
 (a) [2] Find its volume.
 ~plan The triangle is the base of the prism.
+>> [[geo auto 170 150 | poly 0,0 4,0 0,3.5 | side 4,0 0,0 4 cm | side 0,0 0,3.5 3.5 cm | rt 0,0 4,0 0,3.5]] || The end of the box is the base of the prism.
 >> $\dfrac12 \times 4 \times 3.5 \times 20$ || End area times length. || M1
 >> $140$ cm³ || Work it out. || A1
 ~rule Prism volume | $B = 7$, $h = 20$
@@ -90,6 +95,7 @@ A tray is $30$ cm long, $20$ cm wide and $10$ cm tall, and has no lid.
 
 (a) [3] Find the area of card used.
 ~plan There is one bottom and two pairs of sides.
+>> [[geo auto 280 230 | part 0,0 30,0 30,20 0,20 | name 15,10 600 | poly 0,20 30,20 30,30 0,30 | name 15,25 300 | poly 0,-10 30,-10 30,0 0,0 | name 15,-5 300 | poly -10,0 0,0 0,20 -10,20 | name -5,10 200 | poly 30,0 40,0 40,20 30,20 | name 35,10 200 | side 30,-10 0,-10 30 cm | side 30,0 30,-10 10 cm | side -10,0 -10,20 20 cm]] || The net has a bottom and four sides, with no lid.
 >> $30 \times 20 = 600$ || Area of the bottom. || M1
 >> $2 \times (30 \times 10) + 2 \times (20 \times 10) = 1000$ || Area of the four sides. || M1
 >> $1600$ cm² || Add them. || A1
@@ -104,6 +110,7 @@ A square pyramid candle has base side $10$ cm and total surface area $220$ cm².
 
 (a) [2] Find the area of the four triangular faces.
 ~plan Remove the base from the total.
+>> [[geo auto 220 220 | part 0,0 10,0 10,10 0,10 | poly 0,0 10,0 5,-6 | poly 10,0 10,10 16,5 | poly 10,10 0,10 5,16 | poly 0,10 0,0 -6,5 | dash 10,5 16,5 | rt 10,5 10,10 16,5 | side 16,5 10,5 ? | side 10,10 0,10 10 cm]] || The total area is the square and the four triangles.
 >> $220 - 100$ || Subtract the base. || M1
 >> $120$ cm² || Work it out. || A1
 ~rule Surface area of a pyramid | total less base
@@ -113,6 +120,7 @@ A square pyramid candle has base side $10$ cm and total surface area $220$ cm².
 (b) [2] Find the slant height.
 ~plan Share between four triangles, then undo half of the base.
 >> $120 \div 4 = 30$ || One triangle. || M1
+>> [[geo auto 200 150 | poly 0,0 10,0 5,6 | side 10,0 0,0 10 cm | dash 5,0 5,6 | rt 5,0 10,0 5,6 | side 5,6 5,0 ? | name 6.5,1.6 30 cm²]] || One of the four triangles. Its height is the slant height.
 >> $30 \div 5 = 6$ cm || Divide by half of $10$. || A1
 ~rule Area of a triangle | $30 = \dfrac12 \times 10 \times$ height
 ~check Half of $10$ times $6$ is $30$.
@@ -139,6 +147,7 @@ Can A has radius $3$ cm and height $8$ cm. Can B has radius $4$ cm and height $4
 
 (a) [3] Which uses more metal, and how much more?
 ~plan Find both total surface areas.
+>> [[geo auto 300 220 | part 0,0 18.85,0 18.85,8 0,8 | circ 5.655,-3 3 | circ 5.655,11 3 | side 0,0 0,8 8 cm | side 18.85,0 10.367,0 2π × 3 | dot 5.655,-3 | seg 5.655,-3 8.655,-3 | tag 8.655,-3 e 3 cm]] || Unfold can A. Can B unfolds in the same way.
 >> $2 \times 3.14 \times 3 \times (3 + 8) = 207.24$ || Surface of can A. || M1
 >> $2 \times 3.14 \times 4 \times (4 + 4) = 200.96$ || Surface of can B. || M1
 >> Can A, by $6.28$ cm² || Compare them. || A1
@@ -161,6 +170,7 @@ An aquarium is a glass box with no lid, $50$ cm by $20$ cm by $30$ cm.
 ?? 50*20*30/1000==30
 (b) [3] Find the area of glass.
 ~plan Count one base and four sides.
+>> [[geo auto 280 230 | part 0,0 50,0 50,20 0,20 | name 25,10 1000 | poly 0,20 50,20 50,50 0,50 | name 25,35 1500 | poly 0,-30 50,-30 50,0 0,0 | name 25,-15 1500 | poly -30,0 0,0 0,20 -30,20 | name -15,10 600 | poly 50,0 80,0 80,20 50,20 | name 65,10 600 | side 50,-30 0,-30 50 cm | side 50,0 50,-30 30 cm | side -30,0 -30,20 20 cm]] || The net has a bottom and four sides, with no lid.
 >> $50 \times 20 = 1000$ || The base. || M1
 >> $2 \times (50 \times 30) + 2 \times (20 \times 30) = 4200$ || The four sides. || M1
 >> $5200$ cm² || Add them. || A1
@@ -183,6 +193,7 @@ A square pyramid has base side $6$ cm, height $4$ cm and slant height $5$ cm.
 ?? 36*4/3==48
 (b) [3] Find its surface area.
 ~plan Use the slant height on each triangle.
+>> [[geo auto 220 220 | part 0,0 6,0 6,6 0,6 | poly 0,0 6,0 3,-5 | poly 6,0 6,6 11,3 | poly 6,6 0,6 3,11 | poly 0,6 0,0 -5,3 | dash 6,3 11,3 | rt 6,3 6,6 11,3 | side 11,3 6,3 5 cm | side 6,6 0,6 6 cm]] || Unfold the pyramid into one square and four equal triangles.
 >> $36$ || The base area. || M1
 >> $4 \times \dfrac12 \times 6 \times 5 = 60$ || The four sides. || M1
 >> $96$ cm² || Add them. || A1

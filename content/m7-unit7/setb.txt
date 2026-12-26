@@ -5,6 +5,7 @@ Two vertical angles add to $140^\circ$. How big is each?
 - $40^\circ$ :: That takes $140$ from $180$. ::: Used the supplement.
 - $20^\circ$ :: That takes $140$ from $160$. ::: Guessed a difference.
 ~plan Vertical angles have the same size.
+>> [[geo auto 220 170 | arr 0,0 2.819,1.026 | arr 0,0 0,3 | arr 0,0 -2.819,-1.026 | arr 0,0 0,-3 | dot 0,0 | ang 0,0 2.819,1.026 0,3 ? | ang 0,0 -2.819,-1.026 0,-3 ?]] || Vertical angles are equal, so share the total in two.
 >> $140 \div 2 = 70$ || Share the sum.
 ~rule Vertical angles | two equal angles
 ~check Two equal angles of $70$ rebuild the stated total.
@@ -16,6 +17,7 @@ Which angle has no complement?
 - $45^\circ$ :: Its complement is also $45^\circ$. ::: Thought the two cannot be equal.
 - $1^\circ$ :: Its complement is $89^\circ$. ::: Took a tiny angle as having none.
 ~plan A complement must be positive.
+>> [[geo auto 220 170 | arr 0,0 3,0 | arr 0,0 0,3 | arr 0,0 -0.261,2.989 | dot 0,0 | ang 0,0 3,0 -0.261,2.989 95° | rt 0,0 3,0 0,3]] || An angle of $95^\circ$ is already past the right angle.
 >> $90 - 95$ is negative || Test each angle against $90$.
 ~rule Complementary angles | the sum must be $90$
 ~check No positive angle added to $95$ gives $90$.
@@ -27,6 +29,7 @@ A triangle has two angles of $35^\circ$. Which name fits?
 - Obtuse scalene :: Two equal angles give two equal sides. ::: Missed the equal angles.
 - Right isosceles :: The third angle is not $90^\circ$. ::: Assumed a right angle.
 ~plan Find the third angle first.
+>> [[geo auto 230 120 | poly 0,0 8,0 4,2.8 | ang 0,0 8,0 4,2.8 35° | ang 8,0 4,2.8 0,0 35° | ang 4,2.8 0,0 8,0 ?]]
 >> $180 - 35 - 35 = 110$ || Then name it.
 ~rule Triangle names | $35$, $35$, $110$
 ~check Two equal angles mean two equal sides.
@@ -38,6 +41,7 @@ A quadrilateral has angles $72^\circ$, $72^\circ$, $108^\circ$ and $x^\circ$. Wh
 - $18$ :: The total is $360$, not $270$. ::: Used the wrong total.
 - $252$ :: That is the sum of the known angles. ::: Stopped before subtracting.
 ~plan The total of the four is $360$.
+>> [[geo auto 220 150 | poly 0,0 7,0 6,3.08 1,3.08 | ang 0,0 7,0 1,3.08 72° | ang 7,0 6,3.08 0,0 72° | ang 6,3.08 1,3.08 7,0 108° | ang 1,3.08 0,0 6,3.08 x°]] || The four angles add to $360^\circ$.
 >> $x = 360 - 252 = 108$ || Subtract the known total.
 ~rule Angle sum of a quadrilateral | $72, 72, 108, x$
 ~check The angles form two matching pairs.
@@ -49,6 +53,7 @@ On a plan, $4$ cm stands for $10$ m. What does $14$ cm stand for?
 - $56$ m :: Divide before multiplying. ::: Multiplied $14$ by $4$.
 - $5.6$ m :: The real length grows. ::: Flipped the scale.
 ~plan Find what one centimeter stands for.
+>> [[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 3.429,-0.18 3.429,0.18 | seg 3.429,1.02 3.429,1.38 | name 3.429,1.9 4 | name 3.429,-0.7 10 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 14 | name 12,-0.7 ? | name -2.03,1.2 plan (cm) | name -2.03,0 real (m)]]
 >> $10 \div 4 = 2.5$, and $14 \times 2.5 = 35$ || Scale up.
 ~rule Scale | $4$ cm to $10$ m
 ~check $14$ is three and a half times $4$, and $35$ is three and a half times $10$.
@@ -79,6 +84,7 @@ The supplement of an angle is $3$ times its complement.
 
 (a) [3] Find the angle.
 ~plan Let $a$ be the angle and write both partners.
+>> [[geo auto 220 170 | arr 0,0 3,0 | arr 0,0 2.121,2.121 | arr 0,0 0,3 | arr 0,0 -3,0 | dot 0,0 | ang 0,0 3,0 2.121,2.121 a | rt 0,0 3,0 0,3 | name 0.7,1.9 90 − a | name -1.5,1.2 90°]] || Let $a$ be the angle. Its complement reaches the right angle and its supplement reaches the straight line.
 >> $180 - a = 3(90 - a)$ || Write the equation. || M1
 >> $180 - a = 270 - 3a$ || Expand the bracket. || M1
 >> $a = 45$ || Solve $2a = 90$. || A1
@@ -141,6 +147,7 @@ A photo measures $9$ cm by $6$ cm and is enlarged with a scale factor of $5$.
 
 (a) [2] Find the perimeter of the enlarged photo.
 ~plan Every length is multiplied by $5$.
+>> [[geo auto 240 160 | poly 0,0 9,0 9,6 0,6 | side 9,0 0,0 9 cm | side 9,6 9,0 6 cm | poly 22,0 49,0 49,18 22,18 | side 49,0 22,0 9 × 5 | side 49,18 49,0 6 × 5 | name 35,9 Not to scale]]
 >> $45$ cm by $30$ cm || Enlarge both sides. || M1
 >> $150$ cm || Find the perimeter. || A1
 ~rule Perimeter of a rectangle | $l = 45$, $w = 30$
@@ -171,6 +178,7 @@ Two lines cross. A pair of vertical angles is $(2x + 10)^\circ$ and $(3x - 15)^\
 ?? 2*25+10==3*25-15
 (b) [1] Find the other angle at the crossing.
 ~plan It sits on a straight line with the marked one.
+>> [[geo auto 220 170 | arr 0,0 2.819,1.026 | arr 0,0 0.521,2.954 | arr 0,0 -2.819,-1.026 | arr 0,0 -0.521,-2.954 | dot 0,0 | ang 0,0 2.819,1.026 0.521,2.954 60° | ang 0,0 -2.819,-1.026 -0.521,-2.954 60° | ang 0,0 0.521,2.954 -2.819,-1.026 ?]] || The angle marked ? makes a straight line with a $60^\circ$ angle.
 >> $120^\circ$ || Take $60$ from $180$. || A1
 ~rule Angles on a straight line | $60$ and the unknown
 ~check The marked $60$ and its neighbour $120$ fill the line.
@@ -190,6 +198,7 @@ Three towns form a triangle on a map with a scale of $1 : 25\,000$. Two of the a
 
 (a) [1] Find the third angle.
 ~plan The map keeps the angles.
+>> [[geo auto 220 170 | poly 0,0 7,0 5.53,5.53 | ang 0,0 7,0 5.53,5.53 45° | ang 7,0 5.53,5.53 0,0 75° | ang 5.53,5.53 0,0 7,0 ?]]
 >> $180 - 45 - 75 = 60^\circ$ || Subtract. || A1
 ~rule Angle sum of a triangle | $45$, $75$, $x$
 ~check The three map angles $45$, $75$ and $60$ fill a triangle.

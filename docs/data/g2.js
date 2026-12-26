@@ -304,6 +304,10 @@ window.UNITS.g2={
          "p": "Compare two decimals digit by digit."
         },
         {
+         "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0.80 | seg 2.4,-0.15 2.4,0.15 | seg 4.8,-0.15 4.8,0.15 | seg 7.2,-0.15 7.2,0.15 | seg 9.6,-0.15 9.6,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 0.85 | dot 4.8,0 | name 4.8,0.7 0.82 | dot 8,0 | name 8,0.7 5/6]]",
+         "c": "Zoom in between $0.80$ and $0.85$."
+        },
+        {
          "w": "$0.833\\ldots$ and $0.820$",
          "r": "Write both to the same number of places.",
          "m": "M1"
@@ -453,6 +457,10 @@ window.UNITS.g2={
        "p": "The signs differ, so take the smaller size from the larger one."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −5 | seg 1,-0.15 1,0.15 | seg 2,-0.15 2,0.15 | name 2,-0.65 −4 | seg 3,-0.15 3,0.15 | seg 4,-0.15 4,0.15 | name 4,-0.65 −3 | seg 5,-0.15 5,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 −2 | seg 7,-0.15 7,0.15 | seg 8,-0.15 8,0.15 | name 8,-0.65 −1 | seg 9,-0.15 9,0.15 | seg 10,-0.15 10,0.15 | name 10,-0.65 0 | seg 11,-0.15 11,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 1 | arr 10,0.75 0.8,0.75 | name 5.4,1.25 −4.6 | arr 0.8,1.9 4.6,1.9 | name 2.7,2.4 +1.9 | dash 0.8,0.75 0.8,1.9]]",
+       "c": "Go left $4.6$, then come back $1.9$."
+      },
+      {
        "w": "$4.6 - 1.9 = 2.7$, so the sum is $-2.7$",
        "r": "Subtract the sizes and keep the sign of $-4.6$.",
        "rules": [
@@ -503,6 +511,10 @@ window.UNITS.g2={
      "sol": [
       {
        "p": "Use a common denominator, then add as two negative numbers."
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −1 | seg 1.5,-0.15 1.5,0.15 | seg 3,-0.15 3,0.15 | seg 4.5,-0.15 4.5,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 −1/2 | seg 7.5,-0.15 7.5,0.15 | seg 9,-0.15 9,0.15 | seg 10.5,-0.15 10.5,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 0 | arr 12,0.75 7.5,0.75 | name 9.75,1.25 −3/8 | arr 7.5,1.9 4.5,1.9 | name 6,2.4 −2/8 | dash 7.5,0.75 7.5,1.9]]",
+       "c": "Mark eighths. Both arrows go left."
       },
       {
        "w": "$-\\dfrac38 + \\left(-\\dfrac28\\right) = -\\dfrac58$",
@@ -557,6 +569,10 @@ window.UNITS.g2={
        "p": "Try numbers that fit the description and see what sign appears."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | seg 1.333,-0.15 1.333,0.15 | seg 2.667,-0.15 2.667,0.15 | seg 4,-0.15 4,0.15 | seg 5.333,-0.15 5.333,0.15 | seg 6.667,-0.15 6.667,0.15 | seg 8,-0.15 8,0.15 | name 8,-0.65 0 | seg 9.333,-0.15 9.333,0.15 | seg 10.667,-0.15 10.667,0.15 | seg 12,-0.15 12,0.15 | arr 8,0.75 10.667,0.75 | name 9.333,1.25 a | arr 10.667,1.9 4,1.9 | name 7.333,2.4 b | dash 10.667,0.75 10.667,1.9]]",
+       "c": "The arrow for $b$ is longer, so it goes past zero."
+      },
+      {
        "w": "$a = 2,\\; b = -5$ gives $a + b = -3$",
        "r": "Choose an example with $|b| > a$.",
        "rules": [
@@ -602,6 +618,10 @@ window.UNITS.g2={
           ]
          ],
          "y": "Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole."
+        },
+        {
+         "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −1 | seg 1,-0.15 1,0.15 | seg 2,-0.15 2,0.15 | seg 3,-0.15 3,0.15 | seg 4,-0.15 4,0.15 | seg 5,-0.15 5,0.15 | seg 6,-0.15 6,0.15 | seg 7,-0.15 7,0.15 | seg 8,-0.15 8,0.15 | seg 9,-0.15 9,0.15 | seg 10,-0.15 10,0.15 | seg 11,-0.15 11,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 0 | arr 12,0.75 2,0.75 | name 7,1.25 −10/12 | arr 2,1.9 5,1.9 | name 3.5,2.4 +3/12 | dash 2,0.75 2,1.9]]",
+         "c": "Mark twelfths. Go left $10$, then come back $3$."
         },
         {
          "w": "$-\\dfrac{7}{12}$",
@@ -752,6 +772,10 @@ window.UNITS.g2={
          "m": "M1"
         },
         {
+         "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 empty | seg 1,-0.15 1,0.15 | seg 2,-0.15 2,0.15 | seg 3,-0.15 3,0.15 | seg 4,-0.15 4,0.15 | seg 5,-0.15 5,0.15 | seg 6,-0.15 6,0.15 | seg 7,-0.15 7,0.15 | seg 8,-0.15 8,0.15 | seg 9,-0.15 9,0.15 | seg 10,-0.15 10,0.15 | seg 11,-0.15 11,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 full | arr 0,0.75 9,0.75 | name 4.5,1.25 9/12 | arr 9,1.9 1,1.9 | name 5,2.4 −8/12 | dash 9,0.75 9,1.9 | arr 1,3.05 7,3.05 | name 4,3.55 +6/12 | dash 1,1.9 1,3.05]]",
+         "c": "Mark the tank in twelfths and follow the changes."
+        },
+        {
          "w": "$\\dfrac{9}{12} - \\dfrac{8}{12} + \\dfrac{6}{12}$",
          "r": "Change each fraction into twelfths.",
          "m": "M1",
@@ -869,6 +893,10 @@ window.UNITS.g2={
        "p": "Write both in tenths, then see which part is larger."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | seg 1.2,-0.15 1.2,0.15 | seg 2.4,-0.15 2.4,0.15 | seg 3.6,-0.15 3.6,0.15 | seg 4.8,-0.15 4.8,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 0 | seg 7.2,-0.15 7.2,0.15 | seg 8.4,-0.15 8.4,0.15 | seg 9.6,-0.15 9.6,0.15 | seg 10.8,-0.15 10.8,0.15 | seg 12,-0.15 12,0.15 | arr 6,0.75 10.8,0.75 | name 8.4,1.25 4/10 | arr 10.8,1.9 2.4,1.9 | name 6.6,2.4 −7/10 | dash 10.8,0.75 10.8,1.9]]",
+       "c": "Mark tenths. The second arrow goes past zero."
+      },
+      {
        "w": "$\\dfrac{4}{10} - \\dfrac{7}{10} = -\\dfrac{3}{10}$",
        "r": "Subtract the numerators over tenths.",
        "rules": [
@@ -975,6 +1003,10 @@ window.UNITS.g2={
      "sol": [
       {
        "p": "Change to addition of the opposite and line up the decimal points."
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −1.5 | seg 1.714,-0.15 1.714,0.15 | name 1.714,-0.65 −1 | seg 3.429,-0.15 3.429,0.15 | name 3.429,-0.65 −0.5 | seg 5.143,-0.15 5.143,0.15 | name 5.143,-0.65 0 | seg 6.857,-0.15 6.857,0.15 | name 6.857,-0.65 0.5 | seg 8.571,-0.15 8.571,0.15 | name 8.571,-0.65 1 | seg 10.286,-0.15 10.286,0.15 | name 10.286,-0.65 1.5 | seg 12,-0.15 12,0.15 | name 12,-0.65 2 | arr 5.143,0.75 1.029,0.75 | name 3.086,1.25 −1.2 | arr 1.029,1.9 11.486,1.9 | name 6.257,2.4 +3.05 | dash 1.029,0.75 1.029,1.9]]",
+       "c": "Subtracting a negative number goes to the right."
       },
       {
        "w": "$-1.20 + 3.05 = 1.85$",
@@ -1090,6 +1122,10 @@ window.UNITS.g2={
        "sol": [
         {
          "p": "Write the mixed number in eighths so that every amount uses the same unit."
+        },
+        {
+         "f": "[[geo auto 300 90 | poly 0,0 3.25,0 3.25,1.2 0,1.2 | name 1.625,0.6 5/8 | poly 3.25,0 5.85,0 5.85,1.2 3.25,1.2 | name 4.55,0.6 4/8 | part 5.85,0 11.7,0 11.7,1.2 5.85,1.2 | name 8.775,0.6 ? | dim 0,1.2 11.7,1.2 18/8 liters | seg 5.85,2.526 5.85,2.526]]",
+         "c": "The bar is all the paint. Take off the door and the window frame."
         },
         {
          "w": "$\\dfrac{18}{8} - \\dfrac{5}{8} - \\dfrac{4}{8}$",
@@ -1444,6 +1480,10 @@ window.UNITS.g2={
          "p": "Change the mixed numbers to improper fractions before multiplying."
         },
         {
+         "f": "[[geo auto 230 130 | poly 0,0 8,0 8,4 0,4 | part 8,0 10,0 10,4 8,4 | part 0,-1 8,-1 8,0 0,0 | poly 8,-1 10,-1 10,0 8,0 | side 8,4 10,4 1/2 | side 0,4 8,4 2 | side 0,0 0,4 1 | side 0,-1 0,0 1/5]]",
+         "c": "The size of the product is the area of this rectangle, about $3$. One factor is negative, so the product is negative."
+        },
+        {
          "w": "$-\\dfrac52 \\times \\dfrac65$",
          "r": "Write each as an improper fraction.",
          "m": "M1"
@@ -1752,6 +1792,10 @@ window.UNITS.g2={
      "p": "Put both over twelve and compare the sizes."
     },
     {
+     "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | seg 0.857,-0.15 0.857,0.15 | seg 1.714,-0.15 1.714,0.15 | seg 2.571,-0.15 2.571,0.15 | seg 3.429,-0.15 3.429,0.15 | seg 4.286,-0.15 4.286,0.15 | seg 5.143,-0.15 5.143,0.15 | seg 6,-0.15 6,0.15 | seg 6.857,-0.15 6.857,0.15 | seg 7.714,-0.15 7.714,0.15 | name 7.714,-0.65 0 | seg 8.571,-0.15 8.571,0.15 | seg 9.429,-0.15 9.429,0.15 | seg 10.286,-0.15 10.286,0.15 | seg 11.143,-0.15 11.143,0.15 | seg 12,-0.15 12,0.15 | arr 7.714,0.75 11.143,0.75 | name 9.429,1.25 4/12 | arr 11.143,1.9 3.429,1.9 | name 7.286,2.4 −9/12 | dash 11.143,0.75 11.143,1.9]]",
+     "c": "Mark twelfths. The second arrow goes past zero."
+    },
+    {
      "w": "$\\dfrac{4}{12} + \\left(-\\dfrac{9}{12}\\right) = -\\dfrac{5}{12}$",
      "r": "Change to twelfths and combine.",
      "rules": [
@@ -1806,6 +1850,10 @@ window.UNITS.g2={
    "sol": [
     {
      "p": "Moving right means adding the distance."
+    },
+    {
+     "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −9 | seg 2,-0.15 2,0.15 | name 2,-0.65 −8 | seg 4,-0.15 4,0.15 | name 4,-0.65 −7 | seg 6,-0.15 6,0.15 | name 6,-0.65 −6 | seg 8,-0.15 8,0.15 | name 8,-0.65 −5 | seg 10,-0.15 10,0.15 | name 10,-0.65 −4 | seg 12,-0.15 12,0.15 | name 12,-0.65 −3 | arr 5.6,0.75 10.6,0.75 | name 8.1,1.25 2.5 | dot 5.6,0 | name 5.6,-1.4 −6.2 | dot 10.6,0 | name 10.6,-1.4 x]]",
+     "c": "$x$ is greater, so it is on the right."
     },
     {
      "w": "$x = -6.2 + 2.5 = -3.7$",
@@ -1925,6 +1973,10 @@ window.UNITS.g2={
         ]
        ],
        "y": "Moving one full block lines up the endless tails, so subtracting removes them."
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 1.58 | seg 1.2,-0.15 1.2,0.15 | seg 2.4,-0.15 2.4,0.15 | seg 3.6,-0.15 3.6,0.15 | seg 4.8,-0.15 4.8,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 1.63 | seg 7.2,-0.15 7.2,0.15 | seg 8.4,-0.15 8.4,0.15 | seg 9.6,-0.15 9.6,0.15 | seg 10.8,-0.15 10.8,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 1.68 | dot 2.4,0 | name 2.4,0.7 1.6 | dot 5.4,0 | name 5.4,0.7 13/8 | dot 10.4,0 | name 10.4,0.7 1 2/3]]",
+       "c": "Zoom in to see the order."
       },
       {
        "w": "$1.6,\\; \\dfrac{13}{8},\\; 1\\dfrac23$",
@@ -2496,6 +2548,10 @@ window.UNITS.g2={
      "p": "Go from $-2\\dfrac35$ up to zero, then one more."
     },
     {
+     "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −3 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 −2 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 −1 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 0 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 1 | seg 12,-0.15 12,0.15 | name 12,-0.65 2 | arr 0.96,0.75 9.6,0.75 | name 5.28,1.25 ? | dot 0.96,0 | name 0.96,-1.4 −2 3/5 | dot 9.6,0]]",
+     "c": "The jump goes from $-2\\frac35$ up to $1$."
+    },
+    {
      "w": "$1 - \\left(-2\\dfrac35\\right) = 3\\dfrac35$",
      "r": "Subtract the start from the target.",
      "rules": [
@@ -2550,6 +2606,10 @@ window.UNITS.g2={
    "sol": [
     {
      "p": "A difference is the warmer value minus the colder one."
+    },
+    {
+     "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −13 | seg 1.714,-0.15 1.714,0.15 | name 1.714,-0.65 −12 | seg 3.429,-0.15 3.429,0.15 | name 3.429,-0.65 −11 | seg 5.143,-0.15 5.143,0.15 | name 5.143,-0.65 −10 | seg 6.857,-0.15 6.857,0.15 | name 6.857,-0.65 −9 | seg 8.571,-0.15 8.571,0.15 | name 8.571,-0.65 −8 | seg 10.286,-0.15 10.286,0.15 | name 10.286,-0.65 −7 | seg 12,-0.15 12,0.15 | name 12,-0.65 −6 | arr 1.714,0.75 9.429,0.75 | name 5.571,1.25 ? | dot 1.714,0 | dot 9.429,0]]",
+     "c": "Count from the colder city up to the warmer one."
     },
     {
      "w": "$-7.5 - (-12) = 4.5$",
@@ -2729,6 +2789,10 @@ window.UNITS.g2={
      "sol": [
       {
        "p": "Warming adds and cooling adds a negative amount."
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −4 | seg 2,-0.15 2,0.15 | name 2,-0.65 −3 | seg 4,-0.15 4,0.15 | name 4,-0.65 −2 | seg 6,-0.15 6,0.15 | name 6,-0.65 −1 | seg 8,-0.15 8,0.15 | name 8,-0.65 0 | seg 10,-0.15 10,0.15 | name 10,-0.65 1 | seg 12,-0.15 12,0.15 | name 12,-0.65 2 | arr 0.5,0.75 10.9,0.75 | name 5.7,1.25 +5.2 | arr 10.9,1.9 5.7,1.9 | name 8.3,2.4 −2.6 | dash 10.9,0.75 10.9,1.9 | dot 0.5,0]]",
+       "c": "Warming goes right and cooling goes left."
       },
       {
        "w": "$-3.75 + 5.2 + (-2.6)$",
@@ -2982,6 +3046,10 @@ window.UNITS.g2={
        "p": "Six equal rises added to the starting position."
       },
       {
+       "f": "[[geo auto 190 190 | seg 0,-6.4 0,0.4 | dash -1.5,0 1.5,0 | tag -1.5,0 w surface 0 | dot 0,-6 | tag 0,-6 e −84.6 m | dot 0,-2.936 | tag 0,-2.936 e ? | arr -0.7,-6 -0.7,-2.936 | tag -0.7,-4.468 w 6 × 7.2]]",
+       "c": "Rising moves the submarine toward the surface."
+      },
+      {
        "w": "$-84.6 + 6 \\times 7.2$",
        "r": "Add six rises to the start.",
        "m": "M1"
@@ -3081,6 +3149,10 @@ window.UNITS.g2={
      "sol": [
       {
        "p": "Dividing by four is taking a quarter."
+      },
+      {
+       "f": "[[geo auto 190 150 | part 0,4.5 1,4.5 1,6 0,6 | poly 0,3 1,3 1,4.5 0,4.5 | poly 0,1.5 1,1.5 1,3 0,3 | poly 0,0 1,0 1,1.5 0,1.5 | part 1,4.5 2,4.5 2,6 1,6 | poly 1,3 2,3 2,4.5 1,4.5 | poly 1,1.5 2,1.5 2,3 1,3 | poly 1,0 2,0 2,1.5 1,1.5 | part 2,4.5 3,4.5 3,6 2,6 | poly 2,3 3,3 3,4.5 2,4.5 | poly 2,1.5 3,1.5 3,3 2,3 | poly 2,0 3,0 3,1.5 2,1.5 | part 3,4.5 4,4.5 4,6 3,6 | poly 3,3 4,3 4,4.5 3,4.5 | poly 3,1.5 4,1.5 4,3 3,3 | poly 3,0 4,0 4,1.5 3,1.5 | part 4,4.5 5,4.5 5,6 4,6 | poly 4,3 5,3 5,4.5 4,4.5 | poly 4,1.5 5,1.5 5,3 4,3 | poly 4,0 5,0 5,1.5 4,1.5 | poly 5,4.5 6,4.5 6,6 5,6 | plain 5,3 6,3 6,4.5 5,4.5 | plain 5,1.5 6,1.5 6,3 5,3 | plain 5,0 6,0 6,1.5 5,1.5 | dim 0,6 5,6 5/6 of the cake | dim 0,4.5 0,6 one share | seg 2.5,7.813 2.5,7.813 | seg -1.813,5.25 -1.813,5.25]]",
+       "c": "Cut the $\\frac56$ into $4$ equal rows. Each share is $5$ of the $24$ pieces."
       },
       {
        "w": "$\\dfrac56 \\div 4$",

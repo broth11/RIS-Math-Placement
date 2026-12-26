@@ -49,6 +49,10 @@ window.UNITS.g4={
        "p": "Decide whether $7$ is allowed, then which side of $7$ is allowed."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 2 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 3 | seg 3,-0.15 3,0.15 | name 3,-0.65 4 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 5 | seg 6,-0.15 6,0.15 | name 6,-0.65 6 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 7 | seg 9,-0.15 9,0.15 | name 9,-0.65 8 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 9 | seg 12,-0.15 12,0.15 | name 12,-0.65 10 | arr 7.5,0.75 0,0.75 | name 3.75,1.25 n | dot 7.5,0]]",
+       "c": "No more than $7$ means $7$ or anything to its left."
+      },
+      {
        "w": "$n \\le 7$",
        "r": "Choose the symbol for \"at most\".",
        "rules": [
@@ -163,6 +167,10 @@ window.UNITS.g4={
         ]
        ],
        "y": "Substituting the value shows at once whether the statement holds."
+      },
+      {
+       "f": "[[nl 0 7 1 | (-oo,4)]]",
+       "c": "All the solutions are less than $4$, so $3$ works."
       },
       {
        "k": "The boundary is $x = 4$, and $3$ is below it."
@@ -436,6 +444,10 @@ window.UNITS.g4={
        "y": "Both sides move the same distance along the number line, so their order stays."
       },
       {
+       "f": "[[nl -8 2 1 | (-5,oo)]]",
+       "c": "The circle is open because $-5$ is not a solution."
+      },
+      {
        "k": "A value such as $0$ gives $9 > 4$."
       }
      ],
@@ -486,6 +498,10 @@ window.UNITS.g4={
         ]
        ],
        "y": "Both sides move the same distance along the number line, so their order stays."
+      },
+      {
+       "f": "[[nl -10 0 1 | (-oo,-5]]]",
+       "c": "The circle is filled because $-5$ is a solution."
       },
       {
        "k": "The boundary $m = -5$ makes $-12 \\le -12$."
@@ -542,6 +558,10 @@ window.UNITS.g4={
       {
        "w": "$y > -1$",
        "r": "Rewrite with $y$ first."
+      },
+      {
+       "f": "[[nl -5 5 1 | (-1,oo)]]",
+       "c": ""
       },
       {
        "k": "At $y = 0$, $-3 < -2$ is true."
@@ -729,6 +749,10 @@ window.UNITS.g4={
          "p": "Use the solution and remember that $11$ itself is not allowed."
         },
         {
+         "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 4 | seg 1.2,-0.15 1.2,0.15 | name 1.2,-0.65 5 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 6 | seg 3.6,-0.15 3.6,0.15 | name 3.6,-0.65 7 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 8 | seg 6,-0.15 6,0.15 | name 6,-0.65 9 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 10 | seg 8.4,-0.15 8.4,0.15 | name 8.4,-0.65 11 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 12 | seg 10.8,-0.15 10.8,0.15 | name 10.8,-0.65 13 | seg 12,-0.15 12,0.15 | name 12,-0.65 14 | dot 0,0 | dot 1.2,0 | dot 2.4,0 | dot 3.6,0 | dot 4.8,0 | dot 6,0 | dot 7.2,0]]",
+         "c": "The integers less than $11$ start at $10$ and go left."
+        },
+        {
          "w": "$x < 11$, so start at $10$",
          "r": "Find the largest allowed integer.",
          "m": "M1"
@@ -810,6 +834,10 @@ window.UNITS.g4={
        "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
       },
       {
+       "f": "[[nl -8 2 1 | (-5,oo)]]",
+       "c": "The sign turned round, so the solutions are on the right."
+      },
+      {
        "k": "A test value: $x = 0$ gives $0 < 20$."
       }
      ],
@@ -860,6 +888,10 @@ window.UNITS.g4={
         ]
        ],
        "y": "A positive factor stretches the number line without turning it, so the order stays."
+      },
+      {
+       "f": "[[nl -22 -12 1 | [-18,oo)]]",
+       "c": ""
       },
       {
        "k": "Zero is a solution, since $0 \\ge -6$."
@@ -914,6 +946,10 @@ window.UNITS.g4={
        "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
       },
       {
+       "f": "[[nl -20 -10 1 | (-oo,-15)]]",
+       "c": ""
+      },
+      {
        "k": "$-18$ is to the left of $-15$."
       }
      ],
@@ -953,6 +989,10 @@ window.UNITS.g4={
          "m": "A1"
         },
         {
+         "f": "[[nl -10 0 1 | (-7,oo)]]",
+         "c": ""
+        },
+        {
          "k": "A larger value such as $0$ gives $0 > -42$."
         }
        ],
@@ -983,6 +1023,10 @@ window.UNITS.g4={
          "w": "$a \\ge -15$",
          "r": "Work out the product.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -20 -10 1 | [-15,oo)]]",
+         "c": ""
         },
         {
          "k": "The test value $a = 0$ makes $0 \\le 3$ true."
@@ -1078,6 +1122,10 @@ window.UNITS.g4={
          "w": "$x = 0$ gives $0 \\ge 12$, which is false",
          "r": "Test a value that Lee allows.",
          "m": "M1"
+        },
+        {
+         "f": "[[nl -8 2 1 | (-oo,-4]]]",
+         "c": "The solutions are on the left of $-4$. Zero is not one of them."
         },
         {
          "w": "$x \\le -4$",
@@ -1213,6 +1261,10 @@ window.UNITS.g4={
        "y": "A positive factor stretches the number line without turning it, so the order stays."
       },
       {
+       "f": "[[nl 0 10 1 | (5,oo)]]",
+       "c": ""
+      },
+      {
        "k": "Trying six in the original gives fourteen, which is indeed more than eleven."
       }
      ],
@@ -1277,6 +1329,10 @@ window.UNITS.g4={
        "y": "Both sides move the same distance along the number line, so their order stays."
       },
       {
+       "f": "[[nl -8 2 1 | [-4,oo)]]",
+       "c": ""
+      },
+      {
        "k": "Zero lies above $-4$, and it makes the left side $-2$, within the limit of $6$."
       }
      ],
@@ -1339,6 +1395,10 @@ window.UNITS.g4={
         ]
        ],
        "y": "A positive factor stretches the number line without turning it, so the order stays."
+      },
+      {
+       "f": "[[nl -2 8 1 | (-oo,4)]]",
+       "c": ""
       },
       {
        "k": "With nothing for $x$ the sides are $2$ and $10$, so the statement is true there."
@@ -1479,6 +1539,10 @@ window.UNITS.g4={
        "sol": [
         {
          "p": "Think about what $n$ counts."
+        },
+        {
+         "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 12 | seg 2,-0.15 2,0.15 | name 2,-0.65 13 | seg 4,-0.15 4,0.15 | name 4,-0.65 14 | seg 6,-0.15 6,0.15 | name 6,-0.65 15 | seg 8,-0.15 8,0.15 | name 8,-0.65 16 | seg 10,-0.15 10,0.15 | name 10,-0.65 17 | seg 12,-0.15 12,0.15 | name 12,-0.65 18 | dot 4.98,0 | name 4.98,0.7 14.49 | dot 6,0 | dot 8,0 | dot 10,0 | dot 12,0]]",
+         "c": "The first whole number that is large enough is $15$."
         },
         {
          "w": "$15$ days, because $14$ days are not enough",
@@ -1695,6 +1759,10 @@ window.UNITS.g4={
      "y": "Both sides move the same distance along the number line, so their order stays."
     },
     {
+     "f": "[[nl 0 8 1 | (-oo,4.7)]]",
+     "c": ""
+    },
+    {
      "k": "Zero is below $4.7$ and $-3.2 < 1.5$."
     }
    ],
@@ -1751,6 +1819,10 @@ window.UNITS.g4={
      "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
     },
     {
+     "f": "[[nl -16 -6 1 | (-oo,-12)]]",
+     "c": "The sign turned round, so the solutions are on the left."
+    },
+    {
      "k": "Dividing $-18$ by $-6$ gives $3$, which beats $2$."
     }
    ],
@@ -1805,6 +1877,10 @@ window.UNITS.g4={
       ]
      ],
      "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
+    },
+    {
+     "f": "[[nl -10 0 1 | (-oo,-4]]]",
+     "c": ""
     },
     {
      "k": "Testing $-5$: $7 - 2(-5) = 17 \\ge 15$."
@@ -1900,6 +1976,10 @@ window.UNITS.g4={
      "sol": [
       {
        "p": "The water already there plus the added water must not pass the limit."
+      },
+      {
+       "f": "[[geo auto 290 90 | poly 0,0 4.2,0 4.2,1.2 0,1.2 | name 2.1,0.6 21.75 | part 4.2,0 10.6,0 10.6,1.2 4.2,1.2 | name 7.4,0.6 g | dim 0,1.2 10.6,1.2 at most 55.5 | seg 5.3,2.443 5.3,2.443]]",
+       "c": "The water already there and the water added must fit in the barrel."
       },
       {
        "w": "$21.75 + g \\le 55.5$",
@@ -2333,6 +2413,10 @@ window.UNITS.g4={
      "p": "The bar under the sign says the endpoint counts."
     },
     {
+     "f": "[[nl -8 2 1 | [-4,oo)]]",
+     "c": "The solutions start at $-4$ and go right."
+    },
+    {
      "w": "\"At least $-4$\"",
      "r": "Read $\\ge$ as \"greater than or equal to\".",
      "rules": [
@@ -2445,6 +2529,10 @@ window.UNITS.g4={
      "p": "Think about which operation reverses the order of numbers."
     },
     {
+     "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | seg 1,-0.15 1,0.15 | seg 2,-0.15 2,0.15 | seg 3,-0.15 3,0.15 | seg 4,-0.15 4,0.15 | seg 5,-0.15 5,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 0 | seg 7,-0.15 7,0.15 | seg 8,-0.15 8,0.15 | seg 9,-0.15 9,0.15 | seg 10,-0.15 10,0.15 | seg 11,-0.15 11,0.15 | seg 12,-0.15 12,0.15 | dot 8,0 | name 8,0.7 2 | dot 11,0 | name 11,0.7 5 | dot 4,0 | name 4,0.7 −2 | dot 1,0 | name 1,0.7 −5]]",
+     "c": "$2 < 5$, but after multiplying by $-1$ the order is turned round: $-2 > -5$."
+    },
+    {
      "w": "Multiplying or dividing by a negative",
      "r": "Recall the rule.",
      "rules": [
@@ -2515,6 +2603,10 @@ window.UNITS.g4={
     {
      "w": "$x < 5$",
      "r": "Add $3$ to both sides."
+    },
+    {
+     "f": "[[nl 0 10 1 | (-oo,5)]]",
+     "c": ""
     },
     {
      "k": "Zero is in the solution set and turns the left side into $-12$."
@@ -2612,6 +2704,10 @@ window.UNITS.g4={
        "p": "The current temperature plus the rise stays below the limit."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 15 | seg 1,-0.15 1,0.15 | name 1,-0.65 16 | seg 2,-0.15 2,0.15 | name 2,-0.65 17 | seg 3,-0.15 3,0.15 | name 3,-0.65 18 | seg 4,-0.15 4,0.15 | name 4,-0.65 19 | seg 5,-0.15 5,0.15 | name 5,-0.65 20 | seg 6,-0.15 6,0.15 | name 6,-0.65 21 | seg 7,-0.15 7,0.15 | name 7,-0.65 22 | seg 8,-0.15 8,0.15 | name 8,-0.65 23 | seg 9,-0.15 9,0.15 | name 9,-0.65 24 | seg 10,-0.15 10,0.15 | name 10,-0.65 25 | seg 11,-0.15 11,0.15 | name 11,-0.65 26 | seg 12,-0.15 12,0.15 | name 12,-0.65 27 | arr 3.5,0.75 10,0.75 | name 6.75,1.25 r | dot 3.5,0 | dot 10,0]]",
+       "c": "The rise must stop before $25$."
+      },
+      {
        "w": "$18.5 + r < 25$",
        "r": "Write the sum against the limit.",
        "m": "M1"
@@ -2698,6 +2794,10 @@ window.UNITS.g4={
         ]
        ],
        "y": "A positive factor stretches the number line without turning it, so the order stays."
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 13 | seg 2,-0.15 2,0.15 | name 2,-0.65 14 | seg 4,-0.15 4,0.15 | name 4,-0.65 15 | seg 6,-0.15 6,0.15 | name 6,-0.65 16 | seg 8,-0.15 8,0.15 | name 8,-0.65 17 | seg 10,-0.15 10,0.15 | name 10,-0.65 18 | seg 12,-0.15 12,0.15 | name 12,-0.65 19 | dot 6.5,0 | name 6.5,0.7 16.25 | dot 8,0 | dot 10,0 | dot 12,0]]",
+       "c": "The first whole number that is large enough is $17$."
       },
       {
        "w": "$17$ boxes",
@@ -2929,6 +3029,10 @@ window.UNITS.g4={
      "sol": [
       {
        "p": "Write each cost for $v$ visits and ask when buying is less."
+      },
+      {
+       "f": "[[plot -1 32 -10 170 | step 5 20 | fn 6*x ; 0 27 | fn 84+2*x ; 0 31 | pt 21,126 se (21, 126) | tag 27,162 w rent | tag 7,98 n buy | xl visits | yl cost (dollars)]]",
+       "c": "Buying is cheaper where its line is below the line for renting."
       },
       {
        "w": "$84 + 2v < 6v$",

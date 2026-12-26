@@ -297,6 +297,10 @@ window.UNITS.g6={
          "p": "Subtract the two percents."
         },
         {
+         "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 73 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 74 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 75 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 76 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 77 | seg 12,-0.15 12,0.15 | name 12,-0.65 78 | dot 2.4,0 | name 2.4,0.7 B | dot 7.2,0 | name 7.2,0.7 A | dot 8.4,0 | name 8.4,0.7 C]]",
+         "c": "All three tanks as percents."
+        },
+        {
          "w": "$76.5 - 74 = 2.5$",
          "r": "Take the lowest from the highest.",
          "m": "A1"
@@ -329,6 +333,10 @@ window.UNITS.g6={
          "w": "$1 - \\dfrac38 = \\dfrac58$",
          "r": "Find the rest after the walkers.",
          "m": "M1"
+        },
+        {
+         "f": "[[geo auto 320 110 | plain 0,0 4.5,0 4.5,2 0,2 | poly 4.5,0 7.5,0 7.5,2 4.5,2 | part 7.5,0 12,0 12,2 7.5,2 | name 2.25,1 walk 3/8 | name 6,1 bus | name 9.75,1 car | dim 4.5,2 12,2 the rest 5/8 | dim 12,0 7.5,0 60% of the rest | seg 8.25,3.275 8.25,3.275 | seg 9.75,-1.275 9.75,-1.275]]",
+         "c": "Split the rest of the school, not the whole school."
         },
         {
          "w": "$\\dfrac58 \\times 0.6 = 0.375$",
@@ -440,6 +448,10 @@ window.UNITS.g6={
        "p": "Decide which number is the part and which is the whole."
       },
       {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 1.2,0 1.2,1.1 0,1.1 | part 1.2,0 2.4,0 2.4,1.1 1.2,1.1 | part 2.4,0 3.6,0 3.6,1.1 2.4,1.1 | part 3.6,0 4.8,0 4.8,1.1 3.6,1.1 | plain 4.8,0 6,0 6,1.1 4.8,1.1 | plain 6,0 7.2,0 7.2,1.1 6,1.1 | plain 7.2,0 8.4,0 8.4,1.1 7.2,1.1 | plain 8.4,0 9.6,0 9.6,1.1 8.4,1.1 | plain 9.6,0 10.8,0 10.8,1.1 9.6,1.1 | plain 10.8,0 12,0 12,1.1 10.8,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 4.8,-0.25 4.8,1.35 | name 4.8,1.85 p% | name 4.8,-0.8 18 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 45]]",
+       "c": "The part is above $p\\%$ and the whole is above $100\\%$."
+      },
+      {
        "w": "$\\dfrac{18}{45} = \\dfrac{p}{100}$",
        "r": "Part over whole equals percent over $100$.",
        "rules": [
@@ -490,6 +502,10 @@ window.UNITS.g6={
      "sol": [
       {
        "p": "The unknown is the part."
+      },
+      {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 1.8,0 1.8,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 1.8,-0.25 1.8,1.35 | name 1.8,1.85 15% | name 1.8,-0.8 a | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 60]]",
+       "c": "The part $a$ is a little more than one tenth of $60$."
       },
       {
        "w": "$\\dfrac{a}{60} = \\dfrac{15}{100}$, so $a = 9$",
@@ -545,6 +561,10 @@ window.UNITS.g6={
        "p": "The whole $w$ is the unknown."
       },
       {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 1.2,0 1.2,1.1 0,1.1 | part 1.2,0 2.4,0 2.4,1.1 1.2,1.1 | part 2.4,0 3.6,0 3.6,1.1 2.4,1.1 | plain 3.6,0 4.8,0 4.8,1.1 3.6,1.1 | plain 4.8,0 6,0 6,1.1 4.8,1.1 | plain 6,0 7.2,0 7.2,1.1 6,1.1 | plain 7.2,0 8.4,0 8.4,1.1 7.2,1.1 | plain 8.4,0 9.6,0 9.6,1.1 8.4,1.1 | plain 9.6,0 10.8,0 10.8,1.1 9.6,1.1 | plain 10.8,0 12,0 12,1.1 10.8,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 3.6,-0.25 3.6,1.35 | name 3.6,1.85 30% | name 3.6,-0.8 24 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 w]]",
+       "c": "Three of the ten parts make $24$. The whole is $w$."
+      },
+      {
        "w": "$\\dfrac{24}{w} = \\dfrac{30}{100}$, so $w = 80$",
        "r": "Solve for the whole $w$.",
        "rules": [
@@ -579,6 +599,10 @@ window.UNITS.g6={
          "p": "The part is $45$ and the whole is $180$."
         },
         {
+         "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 3,0 3,1.1 0,1.1 | plain 3,0 6,0 6,1.1 3,1.1 | plain 6,0 9,0 9,1.1 6,1.1 | plain 9,0 12,0 12,1.1 9,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 3,-0.25 3,1.35 | name 3,1.85 p% | name 3,-0.8 45 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 180]]",
+         "c": "Let $p$ be the percent."
+        },
+        {
          "w": "$\\dfrac{45}{180} = \\dfrac{p}{100}$",
          "r": "Write the proportion.",
          "m": "M1",
@@ -609,6 +633,10 @@ window.UNITS.g6={
        "sol": [
         {
          "p": "More than $100\\%$ gives more than the whole."
+        },
+        {
+         "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10,0 10,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 10,-0.25 10,1.35 | name 9.985,1.85 100% | name 9.985,-0.8 35 | seg 12,-0.25 12,1.35 | name 12.015,1.85 120% | name 12.015,-0.8 a]]",
+         "c": "The answer $a$ is more than the whole, $35$."
         },
         {
          "w": "$\\dfrac{a}{35} = \\dfrac{120}{100}$",
@@ -652,6 +680,10 @@ window.UNITS.g6={
        "sol": [
         {
          "p": "Use the number who chose it as the part."
+        },
+        {
+         "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 4.2,0 4.2,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 4.2,-0.25 4.2,1.35 | name 4.2,1.85 p% | name 4.2,-0.8 84 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 240]]",
+         "c": "Let $p$ be the percent."
         },
         {
          "w": "$\\dfrac{84}{240} = \\dfrac{p}{100}$",
@@ -732,6 +764,10 @@ window.UNITS.g6={
          "w": "$100\\% - 35\\% = 65\\%$",
          "r": "Find the share that remains.",
          "m": "M1"
+        },
+        {
+         "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 7.8,0 7.8,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 7.8,-0.25 7.8,1.35 | name 7.8,1.85 65% | name 7.8,-0.8 52 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 w]]",
+         "c": "The $\\$52$ is the $65\\%$ that is left. The whole savings are $w$."
         },
         {
          "w": "$\\dfrac{52}{w} = \\dfrac{65}{100}$",
@@ -940,6 +976,10 @@ window.UNITS.g6={
        "p": "Divide both sides by the number next to $w$."
       },
       {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 1.2,0 1.2,1.1 0,1.1 | part 1.2,0 2.4,0 2.4,1.1 1.2,1.1 | part 2.4,0 3.6,0 3.6,1.1 2.4,1.1 | part 3.6,0 4.8,0 4.8,1.1 3.6,1.1 | part 4.8,0 6,0 6,1.1 4.8,1.1 | part 6,0 7.2,0 7.2,1.1 6,1.1 | plain 7.2,0 8.4,0 8.4,1.1 7.2,1.1 | plain 8.4,0 9.6,0 9.6,1.1 8.4,1.1 | plain 9.6,0 10.8,0 10.8,1.1 9.6,1.1 | plain 10.8,0 12,0 12,1.1 10.8,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 7.2,-0.25 7.2,1.35 | name 7.2,1.85 60% | name 7.2,-0.8 18 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 w]]",
+       "c": "Six of the ten parts make $18$. The whole is $w$."
+      },
+      {
        "w": "$w = 18 \\div 0.6 = 30$",
        "r": "Divide by $0.6$.",
        "rules": [
@@ -1006,6 +1046,10 @@ window.UNITS.g6={
          "p": "The unknown is the whole."
         },
         {
+         "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 5.4,0 5.4,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 5.4,-0.25 5.4,1.35 | name 5.4,1.85 45% | name 5.4,-0.8 36 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 w]]",
+         "c": ""
+        },
+        {
          "w": "$36 = 0.45w$",
          "r": "Write the equation.",
          "m": "M1",
@@ -1046,6 +1090,10 @@ window.UNITS.g6={
        "sol": [
         {
          "p": "The pass mark is the part."
+        },
+        {
+         "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 1.2,0 1.2,1.1 0,1.1 | part 1.2,0 2.4,0 2.4,1.1 1.2,1.1 | part 2.4,0 3.6,0 3.6,1.1 2.4,1.1 | part 3.6,0 4.8,0 4.8,1.1 3.6,1.1 | part 4.8,0 6,0 6,1.1 4.8,1.1 | part 6,0 7.2,0 7.2,1.1 6,1.1 | part 7.2,0 8.4,0 8.4,1.1 7.2,1.1 | plain 8.4,0 9.6,0 9.6,1.1 8.4,1.1 | plain 9.6,0 10.8,0 10.8,1.1 9.6,1.1 | plain 10.8,0 12,0 12,1.1 10.8,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 8.4,-0.25 8.4,1.35 | name 8.4,1.85 70% | name 8.4,-0.8 ? | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 60]]",
+         "c": ""
         },
         {
          "w": "$0.7 \\times 60$",
@@ -1154,6 +1202,10 @@ window.UNITS.g6={
          "p": "Compare the answer with the whole club."
         },
         {
+         "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 1.44,0 1.44,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 1.44,-0.25 1.44,1.35 | name 1.44,1.85 ? | name 1.44,-0.8 18 | seg 7.2,-0.25 7.2,1.35 | name 7.2,1.85 60% | name 7.2,-0.8 90 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 150]]",
+         "c": "The chess players are a part of the students, who are a part of the club."
+        },
+        {
          "w": "$\\dfrac{18}{150} = 0.12$",
          "r": "Divide by all members.",
          "m": "M1"
@@ -1231,6 +1283,10 @@ window.UNITS.g6={
        "p": "Find the change and divide by the old price."
       },
       {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10.435,0 10.435,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 10.435,-0.25 10.435,1.35 | name 10.412,1.85 100% | name 10.412,-0.8 40 | seg 12,-0.25 12,1.35 | name 12.022,1.85 ? | name 12.022,-0.8 46]]",
+       "c": "The increase is compared with the original $40$."
+      },
+      {
        "w": "$\\dfrac{46 - 40}{40} = 0.15$",
        "r": "Put in the change over the original.",
        "rules": [
@@ -1281,6 +1337,10 @@ window.UNITS.g6={
      "sol": [
       {
        "p": "The change is compared with where it started."
+      },
+      {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10.08,0 10.08,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 10.08,-0.25 10.08,1.35 | name 10.08,1.85 ? | name 10.08,-0.8 420 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 500]]",
+       "c": "The decrease is compared with the original $500$."
       },
       {
        "w": "$\\dfrac{500 - 420}{500} = 0.16$",
@@ -1335,6 +1395,10 @@ window.UNITS.g6={
        "p": "The new price is the old price plus $20\\%$ of it."
       },
       {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10,0 10,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 10,-0.25 10,1.35 | name 9.985,1.85 100% | name 9.985,-0.8 70 | seg 12,-0.25 12,1.35 | name 12.015,1.85 120% | name 12.015,-0.8 ?]]",
+       "c": "The new price is the whole bar, $20\\%$ longer than the original."
+      },
+      {
        "w": "$70 + 0.2 \\times 70 = 84$",
        "r": "Add the increase.",
        "rules": [
@@ -1368,6 +1432,10 @@ window.UNITS.g6={
          "p": "Use the change over the starting number."
         },
         {
+         "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 9.6,0 9.6,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 9.6,-0.25 9.6,1.35 | name 9.6,1.85 100% | name 9.6,-0.8 24 | seg 12,-0.25 12,1.35 | name 12,1.85 ? | name 12,-0.8 30]]",
+         "c": ""
+        },
+        {
          "w": "$\\dfrac{30 - 24}{24}$",
          "r": "Set up the fraction.",
          "m": "M1",
@@ -1398,6 +1466,10 @@ window.UNITS.g6={
        "sol": [
         {
          "p": "A drop is a decrease, measured against $80$."
+        },
+        {
+         "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10.2,0 10.2,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 10.2,-0.25 10.2,1.35 | name 10.2,1.85 ? | name 10.2,-0.8 68 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 80]]",
+         "c": ""
         },
         {
          "w": "$\\dfrac{80 - 68}{80}$",
@@ -1516,6 +1588,10 @@ window.UNITS.g6={
          "p": "The second percent is taken from the new price."
         },
         {
+         "f": "[[bars 200 220 198 | start after_rise after_fall | yl Price | vals]]",
+         "c": "The fall is $10\\%$ of a taller bar, so it is bigger than the rise."
+        },
+        {
          "w": "$200 \\times 1.10 = 220$",
          "r": "Apply the rise.",
          "m": "M1"
@@ -1625,6 +1701,10 @@ window.UNITS.g6={
        "p": "Find the discount and subtract it."
       },
       {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 9.6,0 9.6,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 9.6,-0.25 9.6,1.35 | name 9.6,1.85 80% | name 9.6,-0.8 ? | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 45]]",
+       "c": "Taking off $20\\%$ leaves $80\\%$."
+      },
+      {
        "w": "$45 - 0.2 \\times 45 = 36$",
        "r": "Subtract $20\\%$ of the price.",
        "rules": [
@@ -1675,6 +1755,10 @@ window.UNITS.g6={
      "sol": [
       {
        "p": "Markup is added to what the shop paid."
+      },
+      {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 8,0 8,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 8,-0.25 8,1.35 | name 8,1.85 100% | name 8,-0.8 24 | seg 12,-0.25 12,1.35 | name 12,1.85 150% | name 12,-0.8 ?]]",
+       "c": "The markup is added to the cost."
       },
       {
        "w": "$24 + 0.5 \\times 24 = 36$",
@@ -1728,6 +1812,10 @@ window.UNITS.g6={
      "sol": [
       {
        "p": "Let $P$ be the original price. The sale price is $85\\%$ of it."
+      },
+      {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10.2,0 10.2,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 10.2,-0.25 10.2,1.35 | name 10.19,1.85 85% | name 10.19,-0.8 51 | seg 12,-0.25 12,1.35 | name 12.01,1.85 100% | name 12.01,-0.8 P]]",
+       "c": "The sale price is $85\\%$ of the original price $P$."
       },
       {
        "w": "$51 = 0.85P$, so $P = 60$",
@@ -1838,6 +1926,10 @@ window.UNITS.g6={
          "p": "Find the price under each offer and compare."
         },
         {
+         "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 9.6,0 9.6,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 9.6,-0.25 9.6,1.35 | name 9.6,1.85 80% | name 9.6,-0.8 ? | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 55]]",
+         "c": "Taking off $20\\%$ leaves $80\\%$ of the price."
+        },
+        {
          "w": "$55 \\times 0.8 = 44$",
          "r": "Find the price with the percent offer.",
          "m": "M1",
@@ -1910,6 +2002,10 @@ window.UNITS.g6={
        "sol": [
         {
          "p": "Do the changes in order, each on the latest price."
+        },
+        {
+         "f": "[[bars 40 64 48 | cost marked_up sale | yl Price | vals]]",
+         "c": "The discount is taken from the marked-up price, not from the cost."
         },
         {
          "w": "$40 \\times 1.6 = 64$",
@@ -2021,6 +2117,10 @@ window.UNITS.g6={
        "p": "Work out the tax and add it to the price."
       },
       {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 11.111,0 11.111,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 11.111,-0.25 11.111,1.35 | name 10.541,1.85 100% | name 10.541,-0.8 30 | seg 12,-0.25 12,1.35 | name 12.571,1.85 108% | name 12.571,-0.8 ?]]",
+       "c": "The tax is added to the price."
+      },
+      {
        "w": "$30 + 0.08 \\times 30 = 32.40$",
        "r": "Add $8\\%$ of $30$.",
        "rules": [
@@ -2124,6 +2224,10 @@ window.UNITS.g6={
      "sol": [
       {
        "p": "Let $P$ be the price before tax. The total is $105\\%$ of it."
+      },
+      {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 11.429,0 11.429,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 11.429,-0.25 11.429,1.35 | name 10.699,1.85 100% | name 10.699,-0.8 P | seg 12,-0.25 12,1.35 | name 12.729,1.85 105% | name 12.729,-0.8 84]]",
+       "c": "The total is $105\\%$ of the price $P$."
       },
       {
        "w": "$84 = 1.05P$, so $P = 80$",
@@ -2299,6 +2403,10 @@ window.UNITS.g6={
          "p": "Discount first, then tax the new price."
         },
         {
+         "f": "[[bars 90 72 79.2 | price sale with_tax | yl Dollars | vals]]",
+         "c": "The tax is added to the sale price."
+        },
+        {
          "w": "$90 \\times 0.8 = 72$",
          "r": "Apply the discount.",
          "m": "M1"
@@ -2398,6 +2506,10 @@ window.UNITS.g6={
      "sol": [
       {
        "p": "Find the size of the miss and compare with the true value."
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 30 | seg 4,-0.15 4,0.15 | name 4,-0.65 40 | seg 8,-0.15 8,0.15 | name 8,-0.65 50 | seg 12,-0.15 12,0.15 | name 12,-0.65 60 | arr 4,0.75 8,0.75 | name 6,1.25 error 10 | dot 4,0 | name 4,-1.4 actual | dot 8,0 | name 8,-1.4 estimate]]",
+       "c": "Compare the error with the actual value, $40$."
       },
       {
        "w": "$\\dfrac{|50 - 40|}{40} = 0.25$",
@@ -2643,6 +2755,10 @@ window.UNITS.g6={
          "p": "Take $2\\%$ of the target off."
         },
         {
+         "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | seg 1.2,-0.15 1.2,0.15 | seg 2.4,-0.15 2.4,0.15 | seg 3.6,-0.15 3.6,0.15 | seg 4.8,-0.15 4.8,0.15 | seg 6,-0.15 6,0.15 | seg 7.2,-0.15 7.2,0.15 | seg 8.4,-0.15 8.4,0.15 | seg 9.6,-0.15 9.6,0.15 | seg 10.8,-0.15 10.8,0.15 | seg 12,-0.15 12,0.15 | dot 1.2,0 | name 1.2,0.7 ? | dot 6,0 | name 6,0.7 80 | dot 10.8,0 | name 10.8,0.7 81.6]]",
+         "c": "A part passes if it is at most $1.6$ mm from $80$ mm."
+        },
+        {
          "w": "$0.02 \\times 80 = 1.6$",
          "r": "Find the largest allowed miss.",
          "m": "M1"
@@ -2715,6 +2831,10 @@ window.UNITS.g6={
        "sol": [
         {
          "p": "A high estimate is the same miss above."
+        },
+        {
+         "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 220 | seg 2,-0.15 2,0.15 | name 2,-0.65 230 | seg 4,-0.15 4,0.15 | name 4,-0.65 240 | seg 6,-0.15 6,0.15 | name 6,-0.65 250 | seg 8,-0.15 8,0.15 | name 8,-0.65 260 | seg 10,-0.15 10,0.15 | name 10,-0.65 270 | seg 12,-0.15 12,0.15 | name 12,-0.65 280 | arr 2,0.75 10,0.75 | name 6,1.25 ? | dot 2,0 | dot 6,0 | name 6,-1.4 actual | dot 10,0]]",
+         "c": "The two estimates are the same distance from the actual number, one on each side."
         },
         {
          "w": "$250 + 20 = 270$",
@@ -2953,6 +3073,10 @@ window.UNITS.g6={
        "sol": [
         {
          "p": "The balance is the deposit plus the interest."
+        },
+        {
+         "f": "[[plot -0.5 6 -80 1050 | step 1 200 | fn 800+24*x ; 0 5 | dash 0,800 | pt 0,800 ne | pt 5,920 n (5, 920) | tag 5,860 e interest | xl years | yl balance]]",
+         "c": "The balance starts at $\\$800$ and grows by the same amount each year."
         },
         {
          "w": "$800 + 120 = 920$",
@@ -3216,6 +3340,10 @@ window.UNITS.g6={
      "p": "Put the part over the whole."
     },
     {
+     "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 3,0 3,1.1 0,1.1 | plain 3,0 6,0 6,1.1 3,1.1 | plain 6,0 9,0 9,1.1 6,1.1 | plain 9,0 12,0 12,1.1 9,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 3,-0.25 3,1.35 | name 3,1.85 ? | name 3,-0.8 12 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 48]]",
+     "c": ""
+    },
+    {
      "w": "$\\dfrac{12}{48} = \\dfrac{25}{100}$",
      "r": "Write the share out of $100$.",
      "rules": [
@@ -3271,6 +3399,10 @@ window.UNITS.g6={
    "sol": [
     {
      "p": "Change the percent to a decimal and multiply."
+    },
+    {
+     "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 4.2,0 4.2,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 4.2,-0.25 4.2,1.35 | name 4.2,1.85 35% | name 4.2,-0.8 ? | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 140]]",
+     "c": ""
     },
     {
      "w": "$0.35 \\times 140 = 49$",
@@ -3329,6 +3461,10 @@ window.UNITS.g6={
      "p": "Change over original."
     },
     {
+     "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10.08,0 10.08,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 10.08,-0.25 10.08,1.35 | name 10.08,1.85 ? | name 10.08,-0.8 21 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 25]]",
+     "c": "The decrease is compared with the original price."
+    },
+    {
      "w": "$\\dfrac{25 - 21}{25} = 0.16$",
      "r": "Subtract and divide by $25$.",
      "rules": [
@@ -3385,6 +3521,10 @@ window.UNITS.g6={
      "p": "The buyer pays $75\\%$."
     },
     {
+     "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 9,0 9,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 9,-0.25 9,1.35 | name 9,1.85 75% | name 9,-0.8 ? | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 84]]",
+     "c": "Taking off $25\\%$ leaves $75\\%$."
+    },
+    {
      "w": "$84 \\times 0.75 = 63$",
      "r": "Multiply.",
      "rules": [
@@ -3439,6 +3579,10 @@ window.UNITS.g6={
    "sol": [
     {
      "p": "Add the tax to the price."
+    },
+    {
+     "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 11.215,0 11.215,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 11.215,-0.25 11.215,1.35 | name 10.592,1.85 100% | name 10.592,-0.8 50 | seg 12,-0.25 12,1.35 | name 12.622,1.85 107% | name 12.622,-0.8 ?]]",
+     "c": "The tax is added to the price."
     },
     {
      "w": "$50 + 0.07 \\times 50 = 53.50$",
@@ -3700,6 +3844,10 @@ window.UNITS.g6={
        "p": "Find the number for $80\\%$ and subtract."
       },
       {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 6.84,0 6.84,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 6.84,-0.25 6.84,1.35 | name 6.84,1.85 57% | name 6.84,-0.8 171 | seg 9.6,-0.25 9.6,1.35 | name 9.6,1.85 80% | name 9.6,-0.8 ? | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 300]]",
+       "c": "The seats still to sell are between the two marks."
+      },
+      {
        "w": "$0.8 \\times 300 = 240$",
        "r": "Find $80\\%$ of the seats.",
        "m": "M1"
@@ -3779,6 +3927,10 @@ window.UNITS.g6={
        "p": "The whole is unknown."
       },
       {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 6.24,0 6.24,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 6.24,-0.25 6.24,1.35 | name 6.24,1.85 52% | name 6.24,-0.8 117 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 w]]",
+       "c": "The $117$ sold muffins are $52\\%$ of the batch $w$."
+      },
+      {
        "w": "$117 = 0.52w$",
        "r": "Write the equation with $w$ made.",
        "m": "M1"
@@ -3823,6 +3975,10 @@ window.UNITS.g6={
      "sol": [
       {
        "p": "Divide the growth by the starting height."
+      },
+      {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10,0 10,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 10,-0.25 10,1.35 | name 10,1.85 100% | name 10,-0.8 45 | seg 12,-0.25 12,1.35 | name 12,1.85 ? | name 12,-0.8 54]]",
+       "c": "The growth is compared with the original height."
       },
       {
        "w": "$\\dfrac{54 - 45}{45}$",
@@ -3903,6 +4059,10 @@ window.UNITS.g6={
        "p": "Add the markup to the cost."
       },
       {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 6.667,0 6.667,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 6.667,-0.25 6.667,1.35 | name 6.667,1.85 100% | name 6.667,-0.8 35 | seg 12,-0.25 12,1.35 | name 12,1.85 180% | name 12,-0.8 ?]]",
+       "c": "The markup is added to the cost."
+      },
+      {
        "w": "$35 \\times 0.8 = 28$",
        "r": "Find the markup.",
        "m": "M1",
@@ -3979,6 +4139,10 @@ window.UNITS.g6={
      "sol": [
       {
        "p": "Find each extra amount and add."
+      },
+      {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10,0 10,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 10,-0.25 10,1.35 | name 9.655,1.85 100% | name 9.655,-0.8 72 | seg 10.5,-0.25 10.5,1.35 | seg 12,-0.25 12,1.35 | name 12,1.85 120% | name 12,-0.8 ?]]",
+       "c": "Tax and tip together add $20\\%$ to the price of the food."
       },
       {
        "w": "$0.05 \\times 72 = 3.60$",
@@ -4225,6 +4389,10 @@ window.UNITS.g6={
      "sol": [
       {
        "p": "Add $15\\%$ of $80$."
+      },
+      {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10.435,0 10.435,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 10.435,-0.25 10.435,1.35 | name 10.202,1.85 100% | name 10.202,-0.8 80 | seg 12,-0.25 12,1.35 | name 12.232,1.85 115% | name 12.232,-0.8 ?]]",
+       "c": ""
       },
       {
        "w": "$0.15 \\times 80 = 12$",
@@ -4564,6 +4732,10 @@ window.UNITS.g6={
      "p": "The unknown is the whole $w$."
     },
     {
+     "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 1.2,0 1.2,1.1 0,1.1 | part 1.2,0 2.4,0 2.4,1.1 1.2,1.1 | part 2.4,0 3.6,0 3.6,1.1 2.4,1.1 | part 3.6,0 4.8,0 4.8,1.1 3.6,1.1 | part 4.8,0 6,0 6,1.1 4.8,1.1 | part 6,0 7.2,0 7.2,1.1 6,1.1 | part 7.2,0 8.4,0 8.4,1.1 7.2,1.1 | part 8.4,0 9.6,0 9.6,1.1 8.4,1.1 | part 9.6,0 10.8,0 10.8,1.1 9.6,1.1 | plain 10.8,0 12,0 12,1.1 10.8,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 10.8,-0.25 10.8,1.35 | name 10.49,1.85 90% | name 10.49,-0.8 27 | seg 12,-0.25 12,1.35 | name 12.31,1.85 100% | name 12.31,-0.8 w]]",
+     "c": "Nine of the ten parts make $27$. Let $w$ be the whole."
+    },
+    {
      "w": "$27 = 0.9w$, so $w = 30$",
      "r": "Divide by $0.9$.",
      "rules": [
@@ -4676,6 +4848,10 @@ window.UNITS.g6={
      "p": "Discount divided by the original price."
     },
     {
+     "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 9.84,0 9.84,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 9.84,-0.25 9.84,1.35 | name 9.84,1.85 ? | name 9.84,-0.8 41 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 50]]",
+     "c": "The discount is the unshaded part."
+    },
+    {
      "w": "$\\dfrac{50 - 41}{50} = 0.18$",
      "r": "Divide the saving by $50$.",
      "rules": [
@@ -4730,6 +4906,10 @@ window.UNITS.g6={
    "sol": [
     {
      "p": "Find the tip in dollars first."
+    },
+    {
+     "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10.435,0 10.435,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 10.435,-0.25 10.435,1.35 | name 10.097,1.85 100% | name 10.097,-0.8 50 | seg 12,-0.25 12,1.35 | name 12.337,1.85 ? | name 12.337,-0.8 57.50]]",
+     "c": "The tip is the part added after $100\\%$."
     },
     {
      "w": "$\\dfrac{57.50 - 50}{50} = 0.15$",
@@ -4959,6 +5139,10 @@ window.UNITS.g6={
        "p": "Use the number with glasses as the part."
       },
       {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 1.5,0 1.5,1.1 0,1.1 | part 1.5,0 3,0 3,1.1 1.5,1.1 | part 3,0 4.5,0 4.5,1.1 3,1.1 | plain 4.5,0 6,0 6,1.1 4.5,1.1 | plain 6,0 7.5,0 7.5,1.1 6,1.1 | plain 7.5,0 9,0 9,1.1 7.5,1.1 | plain 9,0 10.5,0 10.5,1.1 9,1.1 | plain 10.5,0 12,0 12,1.1 10.5,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 4.5,-0.25 4.5,1.35 | name 4.5,1.85 p% | name 4.5,-0.8 12 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 32]]",
+       "c": "Let $p$ be the percent."
+      },
+      {
        "w": "$\\dfrac{12}{32} = \\dfrac{p}{100}$",
        "r": "Write the proportion.",
        "m": "M1",
@@ -5061,6 +5245,10 @@ window.UNITS.g6={
        "p": "Find the passing time and compare with $90$."
       },
       {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 1.2,0 1.2,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 1.2,-0.25 1.2,1.35 | name 1.2,1.85 ? | name 1.2,-0.8 9 | seg 4.8,-0.25 4.8,1.35 | name 4.8,1.85 40% | name 4.8,-0.8 36 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 90]]",
+       "c": "Passing is a part of the drills, which are a part of the whole practice."
+      },
+      {
        "w": "$0.25 \\times 36 = 9$ minutes",
        "r": "Take a quarter of the drills.",
        "m": "M1"
@@ -5105,6 +5293,10 @@ window.UNITS.g6={
      "sol": [
       {
        "p": "Subtract $6\\%$ of $1250$."
+      },
+      {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 11.28,0 11.28,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 11.28,-0.25 11.28,1.35 | name 10.73,1.85 94% | name 10.73,-0.8 ? | seg 12,-0.25 12,1.35 | name 12.55,1.85 100% | name 12.55,-0.8 1250]]",
+       "c": "Shrinking by $6\\%$ leaves $94\\%$."
       },
       {
        "w": "$0.06 \\times 1250 = 75$",
@@ -5217,6 +5409,10 @@ window.UNITS.g6={
        "p": "Compare the saving with $60$."
       },
       {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 6.72,0 6.72,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 6.72,-0.25 6.72,1.35 | name 6.72,1.85 ? | name 6.72,-0.8 33.60 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 60]]",
+       "c": "The single discount is the unshaded part of the bar."
+      },
+      {
        "w": "$\\dfrac{60 - 33.60}{60}$",
        "r": "Divide the saving by the original.",
        "m": "M1",
@@ -5262,6 +5458,10 @@ window.UNITS.g6={
      "sol": [
       {
        "p": "Let $P$ be the price before tax. The bill is $108\\%$ of it."
+      },
+      {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 11.111,0 11.111,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 11.111,-0.25 11.111,1.35 | name 10.436,1.85 100% | name 10.436,-0.8 P | seg 12,-0.25 12,1.35 | name 12.676,1.85 108% | name 12.676,-0.8 64.80]]",
+       "c": "The bill is $108\\%$ of the price $P$ before tax."
       },
       {
        "w": "$64.80 = 1.08P$",
@@ -5614,6 +5814,10 @@ window.UNITS.g6={
      "sol": [
       {
        "p": "Add the markup to the cost."
+      },
+      {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 8.571,0 8.571,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 8.571,-0.25 8.571,1.35 | name 8.571,1.85 100% | name 8.571,-0.8 300 | seg 12,-0.25 12,1.35 | name 12,1.85 140% | name 12,-0.8 ?]]",
+       "c": ""
       },
       {
        "w": "$300 \\times 1.4$",

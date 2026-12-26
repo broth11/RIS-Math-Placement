@@ -101,6 +101,10 @@ window.UNITS.g5={
        "p": "\"Pages per day\" means pages divided by days."
       },
       {
+       "f": "[[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 2,-0.18 2,0.18 | seg 2,1.02 2,1.38 | name 2,1.9 ? | name 2,-0.7 1 | seg 4,-0.18 4,0.18 | seg 4,1.02 4,1.38 | name 4,-0.7 2 | seg 6,-0.18 6,0.18 | seg 6,1.02 6,1.38 | name 6,-0.7 3 | seg 8,-0.18 8,0.18 | seg 8,1.02 8,1.38 | name 8,-0.7 4 | seg 10,-0.18 10,0.18 | seg 10,1.02 10,1.38 | name 10,-0.7 5 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 132 | name 12,-0.7 6 | name -1.35,1.2 pages | name -1.35,0 days]]",
+       "c": "Split the pages into $6$ equal parts."
+      },
+      {
        "w": "$132 \\div 6 = 22$",
        "r": "Share the pages over the days.",
        "rules": [
@@ -332,6 +336,10 @@ window.UNITS.g5={
          "p": "A speed is distance divided by time, even when both are fractions."
         },
         {
+         "f": "[[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 1.5,-0.18 1.5,0.18 | seg 1.5,1.02 1.5,1.38 | name 1.5,1.9 3/4 | name 1.5,-0.7 1/8 | seg 3,-0.18 3,0.18 | seg 3,1.02 3,1.38 | seg 4.5,-0.18 4.5,0.18 | seg 4.5,1.02 4.5,1.38 | seg 6,-0.18 6,0.18 | seg 6,1.02 6,1.38 | seg 7.5,-0.18 7.5,0.18 | seg 7.5,1.02 7.5,1.38 | seg 9,-0.18 9,0.18 | seg 9,1.02 9,1.38 | seg 10.5,-0.18 10.5,0.18 | seg 10.5,1.02 10.5,1.38 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 ? | name 12,-0.7 1 | name -1.35,1.2 miles | name -1.35,0 hours]]",
+         "c": "One hour is $8$ lots of $\\frac18$ hour."
+        },
+        {
          "w": "$\\dfrac34 \\div \\dfrac18$",
          "r": "Divide the distance by the time.",
          "m": "M1",
@@ -375,6 +383,10 @@ window.UNITS.g5={
        "sol": [
         {
          "p": "Find the time in hours, then change to minutes."
+        },
+        {
+         "f": "[[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 4,-0.18 4,0.18 | seg 4,1.02 4,1.38 | name 4,1.9 2 | name 4,-0.7 ? | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 6 | name 12,-0.7 60 | name -1.69,1.2 miles | name -1.69,0 minutes]]",
+         "c": ""
         },
         {
          "w": "$2 \\div 6 = \\dfrac13$ hour",
@@ -446,6 +458,10 @@ window.UNITS.g5={
        "p": "Work out $y \\div x$ for every pair and see whether it stays the same."
       },
       {
+       "f": "[[plot -0.5 8 -2 24 | grid | step 1 4 | fn 3.5*x ; 0 6.6 | dots 2,7 4,14 6,21]]",
+       "c": "The points lie on a line through the origin."
+      },
+      {
        "w": "$7 \\div 2 = 14 \\div 4 = 21 \\div 6 = 3.5$",
        "r": "Divide in each pair.",
        "rules": [
@@ -496,6 +512,10 @@ window.UNITS.g5={
      "sol": [
       {
        "p": "Recall what a proportional graph looks like: straight, and through one special point."
+      },
+      {
+       "f": "[[plot -1 6 -1 9 | noxt | noyt | fn 1.5*x ; 0 5 | fd 0.8*x+3 ; 0 5 | tag 5,7.5 s proportional | tag 1.3,4.6 n not proportional]]",
+       "c": "Both lines are straight. Only one of them starts at $(0, 0)$."
       },
       {
        "w": "Straight and through $(0, 0)$",
@@ -652,6 +672,10 @@ window.UNITS.g5={
          "p": "Find the cost for each kilometer in every column."
         },
         {
+         "f": "[[plot -0.5 6 -1 11 | grid | step 1 2 | fn 1.5*x+2 ; 0 5.6 | pt 0,2 nw 2 | xl distance (km) | yl cost (dollars)]]",
+         "c": "The graph is a line, but it starts at $2$ and not at the origin."
+        },
+        {
          "w": "$3.50,\\; 2.50,\\; 2.00$ per km",
          "r": "Divide each cost by its distance.",
          "m": "M1"
@@ -726,6 +750,10 @@ window.UNITS.g5={
          "p": "Keep blue over yellow on both sides."
         },
         {
+         "f": "[[geo auto 290 110 | part 0,0 1.6,0 1.6,1.2 0,1.2 | name 0.8,0.6 4 | part 1.6,0 3.2,0 3.2,1.2 1.6,1.2 | name 2.4,0.6 4 | part 3.2,0 4.8,0 4.8,1.2 3.2,1.2 | name 4,0.6 4 | name -1.31,0.6 blue | poly 0,-1.75 1.6,-1.75 1.6,-0.55 0,-0.55 | name 0.8,-1.15 4 | poly 1.6,-1.75 3.2,-1.75 3.2,-0.55 1.6,-0.55 | name 2.4,-1.15 4 | poly 3.2,-1.75 4.8,-1.75 4.8,-0.55 3.2,-0.55 | name 4,-1.15 4 | poly 4.8,-1.75 6.4,-1.75 6.4,-0.55 4.8,-0.55 | name 5.6,-1.15 4 | poly 6.4,-1.75 8,-1.75 8,-0.55 6.4,-0.55 | name 7.2,-1.15 4 | name -1.31,-1.15 yellow]]",
+         "c": "Three blue boxes hold $12$ liters, so each box holds $4$."
+        },
+        {
          "w": "$\\dfrac35 = \\dfrac{12}{y}$",
          "r": "Write the two ratios.",
          "m": "M1"
@@ -761,6 +789,10 @@ window.UNITS.g5={
        "sol": [
         {
          "p": "The whole batch has $3 + 5$ equal parts."
+        },
+        {
+         "f": "[[geo auto 290 110 | part 0,0 1.6,0 1.6,1.2 0,1.2 | part 1.6,0 3.2,0 3.2,1.2 1.6,1.2 | part 3.2,0 4.8,0 4.8,1.2 3.2,1.2 | name -1.31,0.6 blue | poly 0,-1.75 1.6,-1.75 1.6,-0.55 0,-0.55 | poly 1.6,-1.75 3.2,-1.75 3.2,-0.55 1.6,-0.55 | poly 3.2,-1.75 4.8,-1.75 4.8,-0.55 3.2,-0.55 | poly 4.8,-1.75 6.4,-1.75 6.4,-0.55 4.8,-0.55 | poly 6.4,-1.75 8,-1.75 8,-0.55 6.4,-0.55 | name -1.31,-1.15 yellow]]",
+         "c": "Blue is $3$ of the $8$ equal parts. The $32$ liters fill all $8$."
         },
         {
          "w": "$\\dfrac{3}{8} \\times 32$",
@@ -1047,6 +1079,10 @@ window.UNITS.g5={
          "p": "Put liters over kilometers on both sides."
         },
         {
+         "f": "[[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 4.32,-0.18 4.32,0.18 | seg 4.32,1.02 4.32,1.38 | name 4.32,1.9 9 | name 4.32,-0.7 126 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 f | name 12,-0.7 350 | name -1.86,1.2 fuel (L) | name -1.86,0 km]]",
+         "c": "Both lines grow at the same rate."
+        },
+        {
          "w": "$\\dfrac{9}{126} = \\dfrac{f}{350}$",
          "r": "Write the proportion.",
          "m": "M1"
@@ -1124,6 +1160,10 @@ window.UNITS.g5={
        "sol": [
         {
          "p": "Bus riders are $w + 85$, so one unknown is enough."
+        },
+        {
+         "f": "[[geo auto 290 120 | part 0,0 1.4,0 1.4,1.2 0,1.2 | part 1.4,0 2.8,0 2.8,1.2 1.4,1.2 | name -0.99,0.6 walk | poly 0,-1.75 1.4,-1.75 1.4,-0.55 0,-0.55 | poly 1.4,-1.75 2.8,-1.75 2.8,-0.55 1.4,-0.55 | poly 2.8,-1.75 4.2,-1.75 4.2,-0.55 2.8,-0.55 | poly 4.2,-1.75 5.6,-1.75 5.6,-0.55 4.2,-0.55 | poly 5.6,-1.75 7,-1.75 7,-0.55 5.6,-0.55 | poly 7,-1.75 8.4,-1.75 8.4,-0.55 7,-0.55 | poly 8.4,-1.75 9.8,-1.75 9.8,-0.55 8.4,-0.55 | name -0.99,-1.15 bus | arr 6.3,0.6 9.8,0.6 | arr 6.3,0.6 2.8,0.6 | name 6.3,1.1 85 more]]",
+         "c": "The bus has $5$ more boxes than walking, and those boxes hold $85$ students."
         },
         {
          "w": "$\\dfrac{w}{w + 85} = \\dfrac27$",
@@ -1240,6 +1280,10 @@ window.UNITS.g5={
        "p": "Divide the change in $y$ by the change in $x$."
       },
       {
+       "f": "[[plot -1 9 -1 13 | grid | line 2,-1 | guide 2,3 6,3 | guide 6,3 6,11 | pt 2,3 nw (2, 3) | pt 6,11 nw (6, 11) | tag 4,3 s 4 | tag 6,7 e 8 | tag 4,7 nw slope m]]",
+       "c": "Let $m$ be the slope. From one point to the other, go across $4$ and up $8$."
+      },
+      {
        "w": "$m = \\dfrac{11 - 3}{6 - 2} = 2$",
        "r": "Put the two points into the formula.",
        "rules": [
@@ -1290,6 +1334,10 @@ window.UNITS.g5={
      "sol": [
       {
        "p": "Read two clear points and compare the changes."
+      },
+      {
+       "f": "[[plot -1 6 -3 4 | grid | line -0.5,1 | guide 0,1 4,1 | guide 4,1 4,-1 | tag 2,1 n 4 | name 4.4,0.4 −2 | dots 0,1 4,-1]]",
+       "c": "Go across $4$ and down $2$."
       },
       {
        "w": "$\\text{slope} = \\dfrac{-1 - 1}{4 - 0} = -\\dfrac12$",
@@ -1344,6 +1392,10 @@ window.UNITS.g5={
        "p": "Read the fraction as rise over run."
       },
       {
+       "f": "[[plot -1 6 -1 5 | grid | line 0.75,0 | guide 0,0 4,0 | guide 4,0 4,3 | tag 2,0 n run 4 | tag 4,1.5 e rise 3]]",
+       "c": ""
+      },
+      {
        "w": "Rise $3$, run $4$, upward",
        "r": "The sign is positive.",
        "rules": [
@@ -1377,6 +1429,10 @@ window.UNITS.g5={
          "p": "Change in $y$ over change in $x$."
         },
         {
+         "f": "[[plot -1 8 -1 14 | grid | line 2.5,-0.5 | guide 1,2 5,2 | guide 5,2 5,12 | pt 1,2 nw (1, 2) | pt 5,12 nw (5, 12) | tag 3,2 s 4 | tag 5,7 e 10]]",
+         "c": ""
+        },
+        {
          "w": "$\\dfrac{12 - 2}{5 - 1}$",
          "r": "Substitute both points.",
          "m": "M1",
@@ -1407,6 +1463,10 @@ window.UNITS.g5={
        "sol": [
         {
          "p": "Take care with the negative coordinate."
+        },
+        {
+         "f": "[[plot -4 7 -1 7 | grid | line -0.5,4 | guide -2,5 4,5 | guide 4,5 4,2 | pt -2,5 ne (−2, 5) | pt 4,2 ne (4, 2) | tag 1,5 s 6 | tag 4,3.5 e −3]]",
+         "c": "The second point is lower, so the rise is negative."
         },
         {
          "w": "$\\dfrac{2 - 5}{4 - (-2)}$",
@@ -1449,6 +1509,10 @@ window.UNITS.g5={
        "sol": [
         {
          "p": "Use the origin and the marked point."
+        },
+        {
+         "f": "[[plot -0.5 4 -5 45 | step 1 10 | line 17,0 | guide 0,0 1,0 | guide 1,0 1,17 | tag 1,8.5 e 17 | tag 0.5,0 n 1 | pt 2,34 nw (2, 34) | xl Time (h) | yl Distance (km)]]",
+         "c": "For each hour across, the line goes up the same amount."
         },
         {
          "w": "$\\dfrac{34 - 0}{2 - 0} = 17$",
@@ -1517,6 +1581,10 @@ window.UNITS.g5={
          "p": "Steepness is rise divided by run, so compare the two slopes."
         },
         {
+         "f": "[[geo auto 280 90 | poly 0,0 12,0 12,0.9 | side 12,0 0,0 12 m | side 12,0.9 12,0 0.9 m | name 3.5,1.2 A | poly 15,0 22.5,0 22.5,0.6 | side 22.5,0 15,0 7.5 m | side 22.5,0.6 22.5,0 0.6 m | name 17.5,1.2 B]]",
+         "c": "The slope is the rise over the horizontal run."
+        },
+        {
          "w": "$\\dfrac{0.9}{12} = 0.075$",
          "r": "Find the slope of A.",
          "m": "M1",
@@ -1552,6 +1620,10 @@ window.UNITS.g5={
        "sol": [
         {
          "p": "At the limit, rise over run equals $\\dfrac{1}{12}$."
+        },
+        {
+         "f": "[[geo auto 240 90 | poly 0,0 12,0 12,1 | side 12,0 0,0 9 m | side 12,1 12,0 r | name 5,1.7 slope 1/12 at most]]",
+         "c": ""
         },
         {
          "w": "$\\dfrac{r}{9} = \\dfrac{1}{12}$",
@@ -1630,6 +1702,10 @@ window.UNITS.g5={
      "sol": [
       {
        "p": "Look for $y$ equal to a number times $x$, with nothing added."
+      },
+      {
+       "f": "[[plot -4 4 -6 6 | grid | step 1 2 | fn -4*x]]",
+       "c": "Direct variation is a line through the origin."
       },
       {
        "w": "$y = -4x$",
@@ -1862,6 +1938,10 @@ window.UNITS.g5={
          "p": "Set $d$ equal to $9$ and solve."
         },
         {
+         "f": "[[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 8,-0.18 8,0.18 | seg 8,1.02 8,1.38 | name 8,1.9 6 | name 8,-0.7 250 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 9 | name 12,-0.7 ? | name -2.54,1.2 stretch (cm) | name -2.54,0 mass (g)]]",
+         "c": ""
+        },
+        {
          "w": "$9 = 0.024m$",
          "r": "Substitute the stretch.",
          "m": "M1"
@@ -1902,6 +1982,10 @@ window.UNITS.g5={
        "sol": [
         {
          "p": "One point is enough, because the line also goes through $(0, 0)$."
+        },
+        {
+         "f": "[[plot -7 6 -12 17 | grid | step 1 5 | fn -2.5*x | pt 4,-10 ne (4, −10) | pt -6,15 ne (−6, ?) | tag 2,-5 w slope k]]",
+         "c": "Let $k$ be the constant of variation, which is the slope. One point fixes the line, because it also goes through $(0, 0)$."
         },
         {
          "w": "$k = \\dfrac{-10}{4} = -2.5$",
@@ -2176,6 +2260,10 @@ window.UNITS.g5={
      "p": "Subtract the coordinates in the same order."
     },
     {
+     "f": "[[plot -4 6 -6 6 | grid | line -2,2 | guide -1,4 3,4 | guide 3,4 3,-4 | pt -1,4 ne (−1, 4) | pt 3,-4 ne (3, −4) | tag 1,4 s 4 | tag 3,0 e −8 | tag 0,2 e slope m]]",
+     "c": "Let $m$ be the slope. Go across $4$ and down $8$."
+    },
+    {
      "w": "$m = \\dfrac{-4 - 4}{3 - (-1)} = \\dfrac{-8}{4} = -2$",
      "r": "Substitute both points.",
      "rules": [
@@ -2418,6 +2506,10 @@ window.UNITS.g5={
        "p": "Keep milk over bananas on both sides."
       },
       {
+       "f": "[[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 3.429,-0.18 3.429,0.18 | seg 3.429,1.02 3.429,1.38 | name 3.429,1.9 250 | name 3.429,-0.7 2 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 v | name 12,-0.7 7 | name -2.03,1.2 milk (mL) | name -2.03,0 bananas]]",
+       "c": ""
+      },
+      {
        "w": "$\\dfrac{250}{2} = \\dfrac{v}{7}$",
        "r": "Write the proportion with $v$ for the milk.",
        "m": "M1"
@@ -2486,6 +2578,10 @@ window.UNITS.g5={
      "sol": [
       {
        "p": "Use the two marked points."
+      },
+      {
+       "f": "[[plot -0.5 6 -1 11 | step 1 2 | line 1.5,2 | guide 0,2 4,2 | guide 4,2 4,8 | tag 2,2 s 4 weeks | tag 4,5 e 6 cm | dots 0,2 4,8 | xl Time (weeks) | yl Height (cm)]]",
+       "c": "Four weeks across, six centimeters up."
       },
       {
        "w": "$\\dfrac{8 - 2}{4 - 0} = 1.5$",
@@ -2668,6 +2764,10 @@ window.UNITS.g5={
        "p": "Put rolls over minutes on both sides."
       },
       {
+       "f": "[[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 3.84,-0.18 3.84,0.18 | seg 3.84,1.02 3.84,1.38 | name 3.84,1.9 96 | name 3.84,-0.7 40 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 300 | name 12,-0.7 t | name -1.69,1.2 rolls | name -1.69,0 minutes]]",
+       "c": ""
+      },
+      {
        "w": "$\\dfrac{96}{40} = \\dfrac{300}{t}$",
        "r": "Write the proportion.",
        "m": "M1"
@@ -2743,6 +2843,10 @@ window.UNITS.g5={
      "sol": [
       {
        "p": "The slope is the change in volume over the change in time."
+      },
+      {
+       "f": "[[plot -0.5 9 -5 62 | step 1 10 | fn 7*x ; 0 8.5 | guide 3,21 7,21 | guide 7,21 7,49 | tag 5,21 s 4 | tag 7,35 e 28 | pt 3,21 nw (3, 21) | pt 7,49 nw (7, 49) | xl time (min) | yl volume (L)]]",
+       "c": "Four minutes across, $28$ liters up."
       },
       {
        "w": "$\\dfrac{49 - 21}{7 - 3}$",
@@ -3047,6 +3151,10 @@ window.UNITS.g5={
      "p": "Let $r$ be the run, and set rise over run equal to the slope."
     },
     {
+     "f": "[[geo auto 230 150 | poly 0,0 20,0 20,12 | side 20,0 0,0 r | side 20,12 20,0 12 | rt 20,0 0,0 20,12 | name 7,7.6 slope 3/5]]",
+     "c": ""
+    },
+    {
      "w": "$\\dfrac{12}{r} = \\dfrac35$, so $r = 20$",
      "r": "Solve for the run $r$.",
      "rules": [
@@ -3210,6 +3318,10 @@ window.UNITS.g5={
        "p": "Compare the quotient of the coordinates at each point."
       },
       {
+       "f": "[[plot -0.5 10 -2 26 | grid | step 1 5 | fn 2.5*x ; 0 9.6 | dots 2,5 6,15 | pt 8,21 nw (8, 21)]]",
+       "c": "The line through the origin and the first two points misses the third."
+      },
+      {
        "w": "$\\dfrac52 = 2.5,\\; \\dfrac{15}{6} = 2.5,\\; \\dfrac{21}{8} = 2.625$",
        "r": "Divide $y$ by $x$ at each point.",
        "m": "M1"
@@ -3288,6 +3400,10 @@ window.UNITS.g5={
        "p": "Keep protein over yogurt on both sides."
       },
       {
+       "f": "[[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 5,-0.18 5,0.18 | seg 5,1.02 5,1.38 | name 5,1.9 9 | name 5,-0.7 250 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 x | name 12,-0.7 600 | name -2.37,1.2 protein (g) | name -2.37,0 yogurt (g)]]",
+       "c": ""
+      },
+      {
        "w": "$\\dfrac{9}{250} = \\dfrac{x}{600}$",
        "r": "Write the proportion with $x$ for the protein.",
        "m": "M1"
@@ -3356,6 +3472,10 @@ window.UNITS.g5={
      "sol": [
       {
        "p": "A drop is a negative rise."
+      },
+      {
+       "f": "[[geo auto 260 120 | poly 0,0 180,0 0,45 | side 0,0 0,45 45 m | side 180,0 0,0 180 m | rt 0,0 180,0 0,45]]",
+       "c": "The run goes down from left to right, so the rise is negative."
       },
       {
        "w": "$\\dfrac{-45}{180}$",
@@ -3622,6 +3742,10 @@ window.UNITS.g5={
      "sol": [
       {
        "p": "Divide the change in size by the change in time."
+      },
+      {
+       "f": "[[plot -1 17 -15 235 | step 2 50 | fn 14*x ; 0 16 | guide 6,84 14,84 | guide 14,84 14,196 | tag 10,84 s 8 | tag 14,140 e 112 | pt 6,84 nw (6, 84) | pt 14,196 nw (14, 196) | xl time (s) | yl size (MB)]]",
+       "c": "Eight seconds across, $112$ MB up."
       },
       {
        "w": "$\\dfrac{196 - 84}{14 - 6}$",

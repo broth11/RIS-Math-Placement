@@ -101,6 +101,10 @@ window.UNITS.g7={
        "p": "Adjacent is about position, not size."
       },
       {
+       "f": "[[geo auto 220 170 | arr 0,0 3,0 | arr 0,0 2.298,1.928 | arr 0,0 -0.261,2.989 | dot 0,0 | ang 0,0 3,0 2.298,1.928 A | ang 0,0 2.298,1.928 -0.261,2.989 B]]",
+       "c": "Angles $A$ and $B$ share the corner and the middle ray."
+      },
+      {
        "w": "Common vertex and side, no overlap",
        "r": "Read the definition.",
        "rules": [
@@ -358,6 +362,10 @@ window.UNITS.g7={
          "p": "Each unmarked angle sits next to a marked one."
         },
         {
+         "f": "[[geo auto 220 170 | arr 0,0 2.598,1.5 | arr 0,0 -0.105,2.998 | arr 0,0 -2.598,-1.5 | arr 0,0 0.105,-2.998 | dot 0,0 | ang 0,0 2.598,1.5 -0.105,2.998 62° | ang 0,0 -2.598,-1.5 0.105,-2.998 62° | ang 0,0 -0.105,2.998 -2.598,-1.5 ? | ang 0,0 0.105,-2.998 2.598,1.5 ?]]",
+         "c": "Write in the angles that are known. Each other angle makes a straight line with one of them."
+        },
+        {
          "w": "$180 - 62 = 118$",
          "r": "Take $62$ from a straight angle.",
          "m": "M1"
@@ -435,6 +443,10 @@ window.UNITS.g7={
        "p": "Complementary angles add to $90^\\circ$."
       },
       {
+       "f": "[[geo auto 220 170 | arr 0,0 3,0 | arr 0,0 2.396,1.805 | arr 0,0 0,3 | dot 0,0 | ang 0,0 3,0 2.396,1.805 37° | ang 0,0 2.396,1.805 0,3 ? | rt 0,0 3,0 0,3]]",
+       "c": "Complementary angles fit together to make a right angle."
+      },
+      {
        "w": "$90 - 37 = 53$",
        "r": "Subtract from a right angle.",
        "rules": [
@@ -485,6 +497,10 @@ window.UNITS.g7={
      "sol": [
       {
        "p": "Supplementary angles add to $180^\\circ$."
+      },
+      {
+       "f": "[[geo auto 220 170 | arr 0,0 3,0 | arr 0,0 2.396,1.805 | arr 0,0 -3,0 | dot 0,0 | ang 0,0 3,0 2.396,1.805 37° | ang 0,0 2.396,1.805 -3,0 ?]]",
+       "c": "Supplementary angles fit together to make a straight line."
       },
       {
        "w": "$180 - 37 = 143$",
@@ -573,6 +589,10 @@ window.UNITS.g7={
          "p": "Add them."
         },
         {
+         "f": "[[geo auto 220 170 | arr 0,0 3,0 | arr 0,0 0.977,2.837 | arr 0,0 -3,0 | dot 0,0 | ang 0,0 3,0 0.977,2.837 71° | ang 0,0 0.977,2.837 -3,0 109°]]",
+         "c": "The two angles make a straight line."
+        },
+        {
          "w": "$71 + 109 = 180$, so supplementary",
          "r": "Name the pair from the sum.",
          "m": "A1",
@@ -598,6 +618,10 @@ window.UNITS.g7={
        "sol": [
         {
          "p": "Let $c$ be the complement, so the angle is $5c$."
+        },
+        {
+         "f": "[[geo auto 220 170 | arr 0,0 3,0 | arr 0,0 0.776,2.898 | arr 0,0 0,3 | dot 0,0 | ang 0,0 3,0 0.776,2.898 5c | ang 0,0 0.776,2.898 0,3 c | rt 0,0 3,0 0,3]]",
+         "c": "Let $c$ be the complement. The angle is $5c$, and together they make a right angle."
         },
         {
          "w": "$c + 5c = 90$",
@@ -641,6 +665,10 @@ window.UNITS.g7={
        "sol": [
         {
          "p": "The ratio gives $5$ equal parts that fill $90^\\circ$."
+        },
+        {
+         "f": "[[geo auto 220 170 | arr 0,0 3,0 | arr 0,0 2.427,1.763 | arr 0,0 0,3 | dot 0,0 | ang 0,0 3,0 2.427,1.763 2k | ang 0,0 2.427,1.763 0,3 3k | rt 0,0 3,0 0,3]]",
+         "c": "Let $k$ be one part of the ratio."
         },
         {
          "w": "$2k + 3k = 90$",
@@ -716,6 +744,10 @@ window.UNITS.g7={
        "sol": [
         {
          "p": "Let $a$ be the angle; its supplement is $180 - a$."
+        },
+        {
+         "f": "[[geo auto 220 170 | arr 0,0 3,0 | arr 0,0 1.928,2.298 | arr 0,0 -3,0 | dot 0,0 | ang 0,0 3,0 1.928,2.298 a | ang 0,0 1.928,2.298 -3,0 2a + 30]]",
+         "c": "Let $a$ be the angle. The angle and its supplement make a straight line."
         },
         {
          "w": "$180 - a = 2a + 30$",
@@ -884,6 +916,10 @@ window.UNITS.g7={
        "p": "Count the equal sides."
       },
       {
+       "f": "[[geo auto 210 130 | poly 0,0 8,0 4,3 | side 8,0 0,0 8 cm | side 4,3 8,0 5 cm | side 0,0 4,3 5 cm | tick 0,0 4,3 1 | tick 8,0 4,3 1]]",
+       "c": "The marks show the two equal sides."
+      },
+      {
        "w": "Two equal sides, so isosceles",
        "r": "Name the triangle.",
        "rules": [
@@ -934,6 +970,10 @@ window.UNITS.g7={
      "sol": [
       {
        "p": "Look at the largest angle and whether any two match."
+      },
+      {
+       "f": "[[geo auto 210 130 | poly 0,0 8.24,0 0,3 | rt 0,0 8.24,0 0,3 | ang 8.24,0 0,3 0,0 20° | ang 0,3 0,0 8.24,0 70°]]",
+       "c": ""
       },
       {
        "w": "Largest is $90$ and all differ",
@@ -1036,6 +1076,10 @@ window.UNITS.g7={
        "sol": [
         {
          "p": "Add the angles and set the total to $180$."
+        },
+        {
+         "f": "[[geo auto 240 170 | poly 0,0 7,0 2.28,3.95 | ang 7,0 2.28,3.95 0,0 a | ang 0,0 7,0 2.28,3.95 a+20 | ang 2.28,3.95 0,0 7,0 a+40]]",
+         "c": "Write the angles in a triangle. They must add to $180^\\circ$."
         },
         {
          "w": "$3a + 60 = 180$",
@@ -1223,6 +1267,10 @@ window.UNITS.g7={
        "p": "Split the shape into triangles."
       },
       {
+       "f": "[[geo auto 210 150 | poly 0,0 6,0 7,3.6 1,4.2 | dash 0,0 7,3.6 | name 4.6,1.1 180° | name 2.5,2.7 180°]]",
+       "c": "A diagonal cuts any quadrilateral into two triangles."
+      },
+      {
        "w": "$2 \\times 180 = 360$",
        "r": "Count the two triangles.",
        "rules": [
@@ -1273,6 +1321,10 @@ window.UNITS.g7={
      "sol": [
       {
        "p": "Test both the angle and side conditions."
+      },
+      {
+       "f": "[[geo auto 140 140 | poly 0,0 4,0 4,4 0,4 | rt 0,0 4,0 0,4 | rt 4,0 4,4 0,0 | rt 4,4 0,4 4,0 | rt 0,4 0,0 4,4 | tick 0,0 4,0 1 | tick 4,0 4,4 1 | tick 4,4 0,4 1 | tick 0,4 0,0 1]]",
+       "c": ""
       },
       {
        "w": "Square",
@@ -1508,6 +1560,10 @@ window.UNITS.g7={
          "p": "All four add to $360$."
         },
         {
+         "f": "[[geo auto 240 180 | poly 0,0 7,0 5,3.46 1.6,5.6 | name 1.3,0.9 k | name 5.7,0.6 2k | name 4.2,3 3k − 10 | name 2.2,4.3 k + 20]]",
+         "c": "Label the four angles. They must add to $360^\\circ$. Not to scale."
+        },
+        {
          "w": "$7k + 10 = 360$",
          "r": "Combine like terms.",
          "m": "M1"
@@ -1622,6 +1678,10 @@ window.UNITS.g7={
        "p": "Each centimeter is worth $5$ km."
       },
       {
+       "f": "[[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 1.714,-0.18 1.714,0.18 | seg 1.714,1.02 1.714,1.38 | name 1.714,1.9 1 | name 1.714,-0.7 5 | seg 3.429,-0.18 3.429,0.18 | seg 3.429,1.02 3.429,1.38 | seg 5.143,-0.18 5.143,0.18 | seg 5.143,1.02 5.143,1.38 | seg 6.857,-0.18 6.857,0.18 | seg 6.857,1.02 6.857,1.38 | seg 8.571,-0.18 8.571,0.18 | seg 8.571,1.02 8.571,1.38 | seg 10.286,-0.18 10.286,0.18 | seg 10.286,1.02 10.286,1.38 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 7 | name 12,-0.7 ? | name -2.03,1.2 map (cm) | name -2.03,0 real (km)]]",
+       "c": ""
+      },
+      {
        "w": "$7 \\times 5 = 35$",
        "r": "Multiply.",
        "rules": [
@@ -1727,6 +1787,10 @@ window.UNITS.g7={
        "p": "Area uses two lengths."
       },
       {
+       "f": "[[geo auto 190 150 | poly -3,0 -1,0 -1,2 -3,2 | part 0,0 2,0 2,2 0,2 | poly 0,2 2,2 2,4 0,4 | poly 0,4 2,4 2,6 0,6 | poly 2,0 4,0 4,2 2,2 | poly 2,2 4,2 4,4 2,4 | poly 2,4 4,4 4,6 2,6 | poly 4,0 6,0 6,2 4,2 | poly 4,2 6,2 6,4 4,4 | poly 4,4 6,4 6,6 4,6]]",
+       "c": "Three rows of three small squares fill the enlarged square."
+      },
+      {
        "w": "$3 \\times 3 = 9$",
        "r": "Multiply the two length factors.",
        "rules": [
@@ -1790,6 +1854,10 @@ window.UNITS.g7={
        "sol": [
         {
          "p": "Multiply the real sides."
+        },
+        {
+         "f": "[[geo auto 210 150 | poly 0,0 9,0 9,6 0,6 | side 9,0 0,0 9 m | side 9,6 9,0 6 m]]",
+         "c": "The real room."
         },
         {
          "w": "$9 \\times 6 = 54$ m²",
@@ -1861,6 +1929,10 @@ window.UNITS.g7={
          "p": "Divide the real distance by $3$."
         },
         {
+         "f": "[[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 2,-0.18 2,0.18 | seg 2,1.02 2,1.38 | name 2,1.9 1 | name 2,-0.7 3 | seg 7,-0.18 7,0.18 | seg 7,1.02 7,1.38 | name 7,1.9 ? | name 7,-0.7 10.5 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 6 | name 12,-0.7 18 | name -2.03,1.2 map (cm) | name -2.03,0 real (km)]]",
+         "c": ""
+        },
+        {
          "w": "$10.5 \\div 3$",
          "r": "Change kilometers into centimeters.",
          "m": "M1"
@@ -1907,6 +1979,10 @@ window.UNITS.g7={
          "w": "$8 \\times 1.5 = 12$ m and $5 \\times 1.5 = 7.5$ m",
          "r": "Convert both sides.",
          "m": "M1"
+        },
+        {
+         "f": "[[geo auto 220 150 | poly 0,0 12,0 12,7.5 0,7.5 | side 12,0 0,0 12 m | side 12,7.5 12,0 7.5 m | side 0,7.5 12,7.5 12 m | side 0,0 0,7.5 7.5 m]]",
+         "c": "The real garden. The fence goes around all four sides."
         },
         {
          "w": "$2(12 + 7.5) = 39$ m",
@@ -2064,6 +2140,10 @@ window.UNITS.g7={
      "p": "Supplementary angles add to $180^\\circ$."
     },
     {
+     "f": "[[geo auto 220 170 | arr 0,0 3,0 | arr 0,0 -1.763,2.427 | arr 0,0 -3,0 | dot 0,0 | ang 0,0 3,0 -1.763,2.427 126° | ang 0,0 -1.763,2.427 -3,0 ?]]",
+     "c": "Supplementary angles make a straight line."
+    },
+    {
      "w": "$180 - 126 = 54$",
      "r": "Subtract.",
      "rules": [
@@ -2120,6 +2200,10 @@ window.UNITS.g7={
      "p": "A right angle is one of the three."
     },
     {
+     "f": "[[geo auto 220 130 | poly 0,0 7,0 7,3.57 | rt 7,0 0,0 7,3.57 | ang 0,0 7,0 7,3.57 27° | ang 7,3.57 0,0 7,0 ?]]",
+     "c": "The three angles add to $180^\\circ$."
+    },
+    {
      "w": "$180 - 90 - 27 = 63$",
      "r": "Take both known angles from $180$.",
      "rules": [
@@ -2174,6 +2258,10 @@ window.UNITS.g7={
    "sol": [
     {
      "p": "Take the three from the four-angle total."
+    },
+    {
+     "f": "[[geo auto 230 140 | poly 0,0 6,0 7.09,3 1.09,3 | ang 0,0 6,0 1.09,3 70° | ang 6,0 7.09,3 0,0 110° | ang 7.09,3 1.09,3 6,0 ? | ang 1.09,3 0,0 7.09,3 110°]]",
+     "c": "The four angles add to $360^\\circ$."
     },
     {
      "w": "$360 - 110 - 70 - 110 = 70$",
@@ -2335,6 +2423,10 @@ window.UNITS.g7={
        "p": "Complementary angles add to $90$."
       },
       {
+       "f": "[[geo auto 220 170 | arr 0,0 3,0 | arr 0,0 2.364,1.847 | arr 0,0 0,3 | dot 0,0 | ang 0,0 3,0 2.364,1.847 x+12 | ang 0,0 2.364,1.847 0,3 2x | rt 0,0 3,0 0,3]]",
+       "c": "Complementary angles make a right angle."
+      },
+      {
        "w": "$(x + 12) + 2x = 90$",
        "r": "Set up the equation.",
        "m": "M1"
@@ -2403,6 +2495,10 @@ window.UNITS.g7={
      "sol": [
       {
        "p": "The angles of a triangle add to $180$."
+      },
+      {
+       "f": "[[geo auto 240 180 | poly 0,0 7,0 2.28,3.95 | ang 7,0 2.28,3.95 0,0 2x | ang 0,0 7,0 2.28,3.95 3x | ang 2.28,3.95 0,0 7,0 80°]]",
+       "c": "The three angles add to $180^\\circ$."
       },
       {
        "w": "$2x + 3x + 80 = 180$",
@@ -2559,6 +2655,10 @@ window.UNITS.g7={
      "sol": [
       {
        "p": "Multiply by the meters for one centimeter."
+      },
+      {
+       "f": "[[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 1,-0.18 1,0.18 | seg 1,1.02 1,1.38 | name 1,1.9 1 | name 1,-0.7 0.8 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 12 | name 12,-0.7 ? | name -2.03,1.2 plan (cm) | name -2.03,0 real (m)]]",
+       "c": ""
       },
       {
        "w": "$12 \\times 0.8$",
@@ -2778,6 +2878,10 @@ window.UNITS.g7={
        "p": "Multiply by $2$."
       },
       {
+       "f": "[[geo auto 210 160 | poly 0,0 16,0 0,12 | rt 0,0 16,0 0,12 | side 16,0 0,0 ? | side 0,0 0,12 ?]]",
+       "c": "Every centimeter on the drawing is $2$ m in the park."
+      },
+      {
        "w": "$6 \\times 2 = 12$ m",
        "r": "Convert the shorter side.",
        "m": "M1"
@@ -2878,6 +2982,10 @@ window.UNITS.g7={
      "p": "Vertical angles have the same size."
     },
     {
+     "f": "[[geo auto 220 170 | arr 0,0 2.819,1.026 | arr 0,0 0,3 | arr 0,0 -2.819,-1.026 | arr 0,0 0,-3 | dot 0,0 | ang 0,0 2.819,1.026 0,3 ? | ang 0,0 -2.819,-1.026 0,-3 ?]]",
+     "c": "Vertical angles are equal, so share the total in two."
+    },
+    {
      "w": "$140 \\div 2 = 70$",
      "r": "Share the sum.",
      "rules": [
@@ -2932,6 +3040,10 @@ window.UNITS.g7={
    "sol": [
     {
      "p": "A complement must be positive."
+    },
+    {
+     "f": "[[geo auto 220 170 | arr 0,0 3,0 | arr 0,0 0,3 | arr 0,0 -0.261,2.989 | dot 0,0 | ang 0,0 3,0 -0.261,2.989 95° | rt 0,0 3,0 0,3]]",
+     "c": "An angle of $95^\\circ$ is already past the right angle."
     },
     {
      "w": "$90 - 95$ is negative",
@@ -2990,6 +3102,10 @@ window.UNITS.g7={
      "p": "Find the third angle first."
     },
     {
+     "f": "[[geo auto 230 120 | poly 0,0 8,0 4,2.8 | ang 0,0 8,0 4,2.8 35° | ang 8,0 4,2.8 0,0 35° | ang 4,2.8 0,0 8,0 ?]]",
+     "c": ""
+    },
+    {
      "w": "$180 - 35 - 35 = 110$",
      "r": "Then name it.",
      "rules": [
@@ -3046,6 +3162,10 @@ window.UNITS.g7={
      "p": "The total of the four is $360$."
     },
     {
+     "f": "[[geo auto 220 150 | poly 0,0 7,0 6,3.08 1,3.08 | ang 0,0 7,0 1,3.08 72° | ang 7,0 6,3.08 0,0 72° | ang 6,3.08 1,3.08 7,0 108° | ang 1,3.08 0,0 6,3.08 x°]]",
+     "c": "The four angles add to $360^\\circ$."
+    },
+    {
      "w": "$x = 360 - 252 = 108$",
      "r": "Subtract the known total.",
      "rules": [
@@ -3100,6 +3220,10 @@ window.UNITS.g7={
    "sol": [
     {
      "p": "Find what one centimeter stands for."
+    },
+    {
+     "f": "[[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 3.429,-0.18 3.429,0.18 | seg 3.429,1.02 3.429,1.38 | name 3.429,1.9 4 | name 3.429,-0.7 10 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 14 | name 12,-0.7 ? | name -2.03,1.2 plan (cm) | name -2.03,0 real (m)]]",
+     "c": ""
     },
     {
      "w": "$10 \\div 4 = 2.5$, and $14 \\times 2.5 = 35$",
@@ -3211,6 +3335,10 @@ window.UNITS.g7={
      "sol": [
       {
        "p": "Let $a$ be the angle and write both partners."
+      },
+      {
+       "f": "[[geo auto 220 170 | arr 0,0 3,0 | arr 0,0 2.121,2.121 | arr 0,0 0,3 | arr 0,0 -3,0 | dot 0,0 | ang 0,0 3,0 2.121,2.121 a | rt 0,0 3,0 0,3 | name 0.7,1.9 90 − a | name -1.5,1.2 90°]]",
+       "c": "Let $a$ be the angle. Its complement reaches the right angle and its supplement reaches the straight line."
       },
       {
        "w": "$180 - a = 3(90 - a)$",
@@ -3448,6 +3576,10 @@ window.UNITS.g7={
        "p": "Every length is multiplied by $5$."
       },
       {
+       "f": "[[geo auto 240 160 | poly 0,0 9,0 9,6 0,6 | side 9,0 0,0 9 cm | side 9,6 9,0 6 cm | poly 22,0 49,0 49,18 22,18 | side 49,0 22,0 9 × 5 | side 49,18 49,0 6 × 5 | name 35,9 Not to scale]]",
+       "c": ""
+      },
+      {
        "w": "$45$ cm by $30$ cm",
        "r": "Enlarge both sides.",
        "m": "M1"
@@ -3563,6 +3695,10 @@ window.UNITS.g7={
        "p": "It sits on a straight line with the marked one."
       },
       {
+       "f": "[[geo auto 220 170 | arr 0,0 2.819,1.026 | arr 0,0 0.521,2.954 | arr 0,0 -2.819,-1.026 | arr 0,0 -0.521,-2.954 | dot 0,0 | ang 0,0 2.819,1.026 0.521,2.954 60° | ang 0,0 -2.819,-1.026 -0.521,-2.954 60° | ang 0,0 0.521,2.954 -2.819,-1.026 ?]]",
+       "c": "The angle marked ? makes a straight line with a $60^\\circ$ angle."
+      },
+      {
        "w": "$120^\\circ$",
        "r": "Take $60$ from $180$.",
        "m": "A1",
@@ -3637,6 +3773,10 @@ window.UNITS.g7={
      "sol": [
       {
        "p": "The map keeps the angles."
+      },
+      {
+       "f": "[[geo auto 220 170 | poly 0,0 7,0 5.53,5.53 | ang 0,0 7,0 5.53,5.53 45° | ang 7,0 5.53,5.53 0,0 75° | ang 5.53,5.53 0,0 7,0 ?]]",
+       "c": ""
       },
       {
        "w": "$180 - 45 - 75 = 60^\\circ$",

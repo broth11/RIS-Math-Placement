@@ -64,6 +64,7 @@ Tank A is $\dfrac{19}{25}$ full, tank B is $74\%$ full and tank C is $0.765$ ful
 ?? 0.765>R(19,25)>0.74
 (b) [1] How many percentage points are between the fullest and the emptiest?
 ~plan Subtract the two percents.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 73 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 74 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 75 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 76 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 77 | seg 12,-0.15 12,0.15 | name 12,-0.65 78 | dot 2.4,0 | name 2.4,0.7 B | dot 7.2,0 | name 7.2,0.7 A | dot 8.4,0 | name 8.4,0.7 C]] || All three tanks as percents.
 >> $76.5 - 74 = 2.5$ || Take the lowest from the highest. || A1
 ~skip rule: this is one difference
 ~check Adding $2.5$ to $74$ gives $76.5$.
@@ -75,6 +76,7 @@ In a school, $\dfrac38$ of the students walk. Of the rest, $40\%$ take the bus a
 (a) [3] What percent of all students come by car?
 ~plan Work out the part that does not walk, then take $60\%$ of it.
 >> $1 - \dfrac38 = \dfrac58$ || Find the rest after the walkers. || M1
+>> [[geo auto 320 110 | plain 0,0 4.5,0 4.5,2 0,2 | poly 4.5,0 7.5,0 7.5,2 4.5,2 | part 7.5,0 12,0 12,2 7.5,2 | name 2.25,1 walk 3/8 | name 6,1 bus | name 9.75,1 car | dim 4.5,2 12,2 the rest 5/8 | dim 12,0 7.5,0 60% of the rest | seg 8.25,3.275 8.25,3.275 | seg 9.75,-1.275 9.75,-1.275]] || Split the rest of the school, not the whole school.
 >> $\dfrac58 \times 0.6 = 0.375$ || Take $60\%$ of the rest, since $40\%$ use the bus. || M1
 ~rule Percent equation | $p = 60$, $w = \dfrac58$
 >> $37.5\%$ || Change the decimal to a percent. || A1
@@ -98,6 +100,7 @@ Which proportion answers "$18$ is what percent of $45$?"
 - $\dfrac{p}{45} = \dfrac{18}{100}$ :: The percent sits over $100$. ::: Treated $18$ as the percent.
 - $\dfrac{18}{100} = \dfrac{p}{45}$ :: $100$ goes with the percent. ::: Paired $18$ with $100$.
 ~plan Decide which number is the part and which is the whole.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 1.2,0 1.2,1.1 0,1.1 | part 1.2,0 2.4,0 2.4,1.1 1.2,1.1 | part 2.4,0 3.6,0 3.6,1.1 2.4,1.1 | part 3.6,0 4.8,0 4.8,1.1 3.6,1.1 | plain 4.8,0 6,0 6,1.1 4.8,1.1 | plain 6,0 7.2,0 7.2,1.1 6,1.1 | plain 7.2,0 8.4,0 8.4,1.1 7.2,1.1 | plain 8.4,0 9.6,0 9.6,1.1 8.4,1.1 | plain 9.6,0 10.8,0 10.8,1.1 9.6,1.1 | plain 10.8,0 12,0 12,1.1 10.8,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 4.8,-0.25 4.8,1.35 | name 4.8,1.85 p% | name 4.8,-0.8 18 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 45]] || The part is above $p\%$ and the whole is above $100\%$.
 >> $\dfrac{18}{45} = \dfrac{p}{100}$ || Part over whole equals percent over $100$.
 ~rule Percent proportion | $a = 18$, $w = 45$
 ~check It gives $p = 40$, and $40\%$ of $45$ is $18$.
@@ -109,6 +112,7 @@ What is $15\%$ of $60$?
 - $900$ :: Divide by $100$ at the end. ::: Forgot the hundred.
 - $25$ :: That is $15$ as a percent of $60$. ::: Swapped the question.
 ~plan The unknown is the part.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 1.8,0 1.8,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 1.8,-0.25 1.8,1.35 | name 1.8,1.85 15% | name 1.8,-0.8 a | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 60]] || The part $a$ is a little more than one tenth of $60$.
 >> $\dfrac{a}{60} = \dfrac{15}{100}$, so $a = 9$ || Solve for the part $a$.
 ~rule Percent proportion | $p = 15$, $w = 60$
 ~check $10\%$ is $6$ and $5\%$ is $3$.
@@ -121,6 +125,7 @@ $24$ is $30\%$ of what number?
 - $54$ :: A percent cannot be added to a number. ::: Added $30$ to $24$.
 - $72$ :: $24$ is $30\%$, so the whole is more than three times as big. ::: Multiplied by $3$.
 ~plan The whole $w$ is the unknown.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 1.2,0 1.2,1.1 0,1.1 | part 1.2,0 2.4,0 2.4,1.1 1.2,1.1 | part 2.4,0 3.6,0 3.6,1.1 2.4,1.1 | plain 3.6,0 4.8,0 4.8,1.1 3.6,1.1 | plain 4.8,0 6,0 6,1.1 4.8,1.1 | plain 6,0 7.2,0 7.2,1.1 6,1.1 | plain 7.2,0 8.4,0 8.4,1.1 7.2,1.1 | plain 8.4,0 9.6,0 9.6,1.1 8.4,1.1 | plain 9.6,0 10.8,0 10.8,1.1 9.6,1.1 | plain 10.8,0 12,0 12,1.1 10.8,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 3.6,-0.25 3.6,1.35 | name 3.6,1.85 30% | name 3.6,-0.8 24 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 w]] || Three of the ten parts make $24$. The whole is $w$.
 >> $\dfrac{24}{w} = \dfrac{30}{100}$, so $w = 80$ || Solve for the whole $w$.
 ~rule Percent proportion | $a = 24$, $p = 30$
 ~check Three tenths of $80$ makes $24$, the number we started with.
@@ -129,6 +134,7 @@ $24$ is $30\%$ of what number?
 %% estimate
 (a) [2] $45$ is what percent of $180$?
 ~plan The part is $45$ and the whole is $180$.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 3,0 3,1.1 0,1.1 | plain 3,0 6,0 6,1.1 3,1.1 | plain 6,0 9,0 9,1.1 6,1.1 | plain 9,0 12,0 12,1.1 9,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 3,-0.25 3,1.35 | name 3,1.85 p% | name 3,-0.8 45 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 180]] || Let $p$ be the percent.
 >> $\dfrac{45}{180} = \dfrac{p}{100}$ || Write the proportion. || M1
 ~rule Percent proportion | $a = 45$, $w = 180$
 >> $p = 25$, so $25\%$ || Multiply both sides by $100$. || A1
@@ -137,6 +143,7 @@ $24$ is $30\%$ of what number?
 ?? R(45,180)==R(25,100)
 (b) [2] What is $120\%$ of $35$?
 ~plan More than $100\%$ gives more than the whole.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10,0 10,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 10,-0.25 10,1.35 | name 9.985,1.85 100% | name 9.985,-0.8 35 | seg 12,-0.25 12,1.35 | name 12.015,1.85 120% | name 12.015,-0.8 a]] || The answer $a$ is more than the whole, $35$.
 >> $\dfrac{a}{35} = \dfrac{120}{100}$ || Write the proportion for the part $a$. || M1
 ~rule Percent proportion | $p = 120$, $w = 35$
 >> $a = 42$ || Multiply by $35$. || A1
@@ -149,6 +156,7 @@ In a survey of $240$ people, $84$ chose swimming.
 
 (a) [2] What percent chose swimming?
 ~plan Use the number who chose it as the part.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 4.2,0 4.2,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 4.2,-0.25 4.2,1.35 | name 4.2,1.85 p% | name 4.2,-0.8 84 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 240]] || Let $p$ be the percent.
 >> $\dfrac{84}{240} = \dfrac{p}{100}$ || Write the proportion. || M1
 ~rule Percent proportion | $a = 84$, $w = 240$
 >> $p = 35$, so $35\%$ || Solve for $p$. || A1
@@ -170,6 +178,7 @@ After spending $35\%$ of her savings, Lin has $\$52$ left.
 (a) [3] Find her savings before she spent any money.
 ~plan What is left is $65\%$ of the start.
 >> $100\% - 35\% = 65\%$ || Find the share that remains. || M1
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 7.8,0 7.8,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 7.8,-0.25 7.8,1.35 | name 7.8,1.85 65% | name 7.8,-0.8 52 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 w]] || The $\$52$ is the $65\%$ that is left. The whole savings are $w$.
 >> $\dfrac{52}{w} = \dfrac{65}{100}$ || Write the proportion for the whole $w$. || M1
 ~rule Percent proportion | $a = 52$, $p = 65$
 >> $w = 80$ || Cross multiply and divide. || A1
@@ -216,6 +225,7 @@ $18 = 0.6w$. What is $w$?
 - $17.4$ :: Divide to undo the multiplication. ::: Subtracted $0.6$.
 - $3$ :: Divide by $0.6$, not by $6$. ::: Dropped the decimal point.
 ~plan Divide both sides by the number next to $w$.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 1.2,0 1.2,1.1 0,1.1 | part 1.2,0 2.4,0 2.4,1.1 1.2,1.1 | part 2.4,0 3.6,0 3.6,1.1 2.4,1.1 | part 3.6,0 4.8,0 4.8,1.1 3.6,1.1 | part 4.8,0 6,0 6,1.1 4.8,1.1 | part 6,0 7.2,0 7.2,1.1 6,1.1 | plain 7.2,0 8.4,0 8.4,1.1 7.2,1.1 | plain 8.4,0 9.6,0 9.6,1.1 8.4,1.1 | plain 9.6,0 10.8,0 10.8,1.1 9.6,1.1 | plain 10.8,0 12,0 12,1.1 10.8,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 7.2,-0.25 7.2,1.35 | name 7.2,1.85 60% | name 7.2,-0.8 18 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 w]] || Six of the ten parts make $18$. The whole is $w$.
 >> $w = 18 \div 0.6 = 30$ || Divide by $0.6$.
 ~rule Multiplying both sides | divide by $0.6$
 ~check Putting $30$ back into the left side returns $18$.
@@ -232,6 +242,7 @@ $18 = 0.6w$. What is $w$?
 ?? 16==0.25*64
 (b) [2] $36$ is $45\%$ of what number?
 ~plan The unknown is the whole.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 5.4,0 5.4,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 5.4,-0.25 5.4,1.35 | name 5.4,1.85 45% | name 5.4,-0.8 36 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 w]]
 >> $36 = 0.45w$ || Write the equation. || M1
 ~rule Percent equation | $a = 36$, $p = 45$
 >> $w = 80$ || Divide by $0.45$. || A1
@@ -243,6 +254,7 @@ A test has $60$ marks, and Ravi needs $70\%$ to pass.
 
 (a) [2] How many marks does he need?
 ~plan The pass mark is the part.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 1.2,0 1.2,1.1 0,1.1 | part 1.2,0 2.4,0 2.4,1.1 1.2,1.1 | part 2.4,0 3.6,0 3.6,1.1 2.4,1.1 | part 3.6,0 4.8,0 4.8,1.1 3.6,1.1 | part 4.8,0 6,0 6,1.1 4.8,1.1 | part 6,0 7.2,0 7.2,1.1 6,1.1 | part 7.2,0 8.4,0 8.4,1.1 7.2,1.1 | plain 8.4,0 9.6,0 9.6,1.1 8.4,1.1 | plain 9.6,0 10.8,0 10.8,1.1 9.6,1.1 | plain 10.8,0 12,0 12,1.1 10.8,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 8.4,-0.25 8.4,1.35 | name 8.4,1.85 70% | name 8.4,-0.8 ? | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 60]]
 >> $0.7 \times 60$ || Take $70\%$ of the total. || M1
 ~rule Percent equation | $p = 70$, $w = 60$
 >> $42$ marks || Multiply. || A1
@@ -270,6 +282,7 @@ In a club of $150$ members, $60\%$ are students. Of the students, $20\%$ play ch
 ?? 0.2*0.6*150==18
 (b) [2] What percent of all members are students who play chess?
 ~plan Compare the answer with the whole club.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 1.44,0 1.44,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 1.44,-0.25 1.44,1.35 | name 1.44,1.85 ? | name 1.44,-0.8 18 | seg 7.2,-0.25 7.2,1.35 | name 7.2,1.85 60% | name 7.2,-0.8 90 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 150]] || The chess players are a part of the students, who are a part of the club.
 >> $\dfrac{18}{150} = 0.12$ || Divide by all members. || M1
 >> $12\%$ || Change to a percent. || A1
 ~rule Percent equation | $a = 18$, $w = 150$
@@ -285,6 +298,7 @@ A price rises from $\$40$ to $\$46$. What is the percent increase?
 - $6\%$ :: The change is dollars, not percent. ::: Used the change as the percent.
 - $115\%$ :: That is the new price as a percent of the old. ::: Forgot to take the change.
 ~plan Find the change and divide by the old price.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10.435,0 10.435,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 10.435,-0.25 10.435,1.35 | name 10.412,1.85 100% | name 10.412,-0.8 40 | seg 12,-0.25 12,1.35 | name 12.022,1.85 ? | name 12.022,-0.8 46]] || The increase is compared with the original $40$.
 >> $\dfrac{46 - 40}{40} = 0.15$ || Put in the change over the original.
 ~rule Percent of change | change $6$, original $40$
 ~check The increase of $6$ dollars matches fifteen hundredths of $40$.
@@ -296,6 +310,7 @@ A tree lost leaves and the count fell from $500$ to $420$. What is the percent d
 - $80\%$ :: $80$ is the number of leaves lost. ::: Used the change as the percent.
 - $84\%$ :: That is what remains. ::: Gave the percent left.
 ~plan The change is compared with where it started.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10.08,0 10.08,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 10.08,-0.25 10.08,1.35 | name 10.08,1.85 ? | name 10.08,-0.8 420 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 500]] || The decrease is compared with the original $500$.
 >> $\dfrac{500 - 420}{500} = 0.16$ || Subtract, then divide by the original.
 ~rule Percent of change | change $80$, original $500$
 ~check $500$ less $16\%$ of it is $420$.
@@ -307,6 +322,7 @@ A $\$70$ jacket goes up by $20\%$. What is the new price?
 - $\$56$ :: An increase makes the price larger. ::: Took $20\%$ off.
 - $\$14$ :: That is only the increase. ::: Stopped before adding.
 ~plan The new price is the old price plus $20\%$ of it.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10,0 10,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 10,-0.25 10,1.35 | name 9.985,1.85 100% | name 9.985,-0.8 70 | seg 12,-0.25 12,1.35 | name 12.015,1.85 120% | name 12.015,-0.8 ?]] || The new price is the whole bar, $20\%$ longer than the original.
 >> $70 + 0.2 \times 70 = 84$ || Add the increase.
 ~rule Percent equation | $p = 20$, $w = 70$
 ~check $14$ more on $70$ is a fifth more.
@@ -314,6 +330,7 @@ A $\$70$ jacket goes up by $20\%$. What is the new price?
 @@frq Basic | Two changes
 (a) [2] A class grows from $24$ to $30$ students. Find the percent increase.
 ~plan Use the change over the starting number.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 9.6,0 9.6,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 9.6,-0.25 9.6,1.35 | name 9.6,1.85 100% | name 9.6,-0.8 24 | seg 12,-0.25 12,1.35 | name 12,1.85 ? | name 12,-0.8 30]]
 >> $\dfrac{30 - 24}{24}$ || Set up the fraction. || M1
 ~rule Percent of change | change $6$, original $24$
 >> $25\%$ || Change $0.25$ to a percent. || A1
@@ -322,6 +339,7 @@ A $\$70$ jacket goes up by $20\%$. What is the new price?
 ?? (30-24)/24==0.25
 (b) [2] A tank level drops from $80$ cm to $68$ cm. Find the percent decrease.
 ~plan A drop is a decrease, measured against $80$.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10.2,0 10.2,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 10.2,-0.25 10.2,1.35 | name 10.2,1.85 ? | name 10.2,-0.8 68 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 80]]
 >> $\dfrac{80 - 68}{80}$ || Set up the fraction. || M1
 ~rule Percent of change | change $12$, original $80$
 >> $15\%$ || Change $0.15$ to a percent. || A1
@@ -352,6 +370,7 @@ A price of $\$200$ rises by $10\%$ and then falls by $10\%$.
 
 (a) [2] Find the final price.
 ~plan The second percent is taken from the new price.
+>> [[bars 200 220 198 | start after_rise after_fall | yl Price | vals]] || The fall is $10\%$ of a taller bar, so it is bigger than the rise.
 >> $200 \times 1.10 = 220$ || Apply the rise. || M1
 >> $220 \times 0.90 = 198$ || Apply the fall. || A1
 ~rule Percent equation | $p = 10$, taken from each new price
@@ -375,6 +394,7 @@ A $\$45$ bag has a $20\%$ discount. What is the sale price?
 - $\$9$ :: That is the discount. ::: Stopped before subtracting.
 - $\$54$ :: A discount lowers the price. ::: Added the discount.
 ~plan Find the discount and subtract it.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 9.6,0 9.6,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 9.6,-0.25 9.6,1.35 | name 9.6,1.85 80% | name 9.6,-0.8 ? | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 45]] || Taking off $20\%$ leaves $80\%$.
 >> $45 - 0.2 \times 45 = 36$ || Subtract $20\%$ of the price.
 ~rule Discount | rate $20\%$, original $45$
 ~check $36$ is $80\%$ of $45$.
@@ -386,6 +406,7 @@ A shop buys a lamp for $\$24$ and marks it up by $50\%$. What is the selling pri
 - $\$12$ :: That is the markup alone. ::: Stopped early.
 - $\$48$ :: That is a markup of $100\%$. ::: Doubled the cost.
 ~plan Markup is added to what the shop paid.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 8,0 8,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 8,-0.25 8,1.35 | name 8,1.85 100% | name 8,-0.8 24 | seg 12,-0.25 12,1.35 | name 12,1.85 150% | name 12,-0.8 ?]] || The markup is added to the cost.
 >> $24 + 0.5 \times 24 = 36$ || Add $50\%$ of the cost.
 ~rule Markup | rate $50\%$, cost $24$
 ~check $36$ is one and a half lots of $24$.
@@ -398,6 +419,7 @@ A sale price is $\$51$ after a $15\%$ discount. What was the original price?
 - $\$66$ :: Subtracting dollars is not a percent. ::: Added $15$ dollars.
 - $\$43.35$ :: The original price is larger than the sale price. ::: Took another $15\%$ off.
 ~plan Let $P$ be the original price. The sale price is $85\%$ of it.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10.2,0 10.2,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 10.2,-0.25 10.2,1.35 | name 10.19,1.85 85% | name 10.19,-0.8 51 | seg 12,-0.25 12,1.35 | name 12.01,1.85 100% | name 12.01,-0.8 P]] || The sale price is $85\%$ of the original price $P$.
 >> $51 = 0.85P$, so $P = 60$ || Solve for the original price $P$.
 ~rule Discount | rate $15\%$, sale price $51$
 ~check Discounting the answer by $\$9$ brings it down to the sale price.
@@ -425,6 +447,7 @@ A $\$55$ game can be bought with $20\%$ off or with $\$9$ off.
 
 (a) [2] Which offer gives the lower price, and by how much?
 ~plan Find the price under each offer and compare.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 9.6,0 9.6,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 9.6,-0.25 9.6,1.35 | name 9.6,1.85 80% | name 9.6,-0.8 ? | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 55]] || Taking off $20\%$ leaves $80\%$ of the price.
 >> $55 \times 0.8 = 44$ || Find the price with the percent offer. || M1
 ~rule Discount | rate $20\%$, original $55$
 >> $20\%$ off, by $\$2$ || Compare with $55 - 9 = 46$. || A1
@@ -444,6 +467,7 @@ A shop buys a jacket for $\$40$, marks it up by $60\%$ and later discounts that 
 
 (a) [2] Find the final price.
 ~plan Do the changes in order, each on the latest price.
+>> [[bars 40 64 48 | cost marked_up sale | yl Price | vals]] || The discount is taken from the marked-up price, not from the cost.
 >> $40 \times 1.6 = 64$ || Apply the markup. || M1
 >> $64 \times 0.75 = 48$ || Apply the discount. || A1
 ~rule Discount | rate $25\%$, original $64$
@@ -467,6 +491,7 @@ A $\$30$ book has $8\%$ tax. What is the total?
 - $\$2.40$ :: That is the tax alone. ::: Stopped early.
 - $\$27.60$ :: Tax adds to the price. ::: Subtracted it.
 ~plan Work out the tax and add it to the price.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 11.111,0 11.111,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 11.111,-0.25 11.111,1.35 | name 10.541,1.85 100% | name 10.541,-0.8 30 | seg 12,-0.25 12,1.35 | name 12.571,1.85 108% | name 12.571,-0.8 ?]] || The tax is added to the price.
 >> $30 + 0.08 \times 30 = 32.40$ || Add $8\%$ of $30$.
 ~rule Percent equation | $p = 8$, $w = 30$
 ~check Each percent of $30$ is thirty cents, and eight of them come to $\$2.40$.
@@ -490,6 +515,7 @@ The total with $5\%$ tax is $\$84$. What was the price before tax?
 - $\$88.20$ :: The price before tax is smaller. ::: Added another $5\%$.
 - $\$79$ :: A percent is not the same as dollars. ::: Subtracted $5$.
 ~plan Let $P$ be the price before tax. The total is $105\%$ of it.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 11.429,0 11.429,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 11.429,-0.25 11.429,1.35 | name 10.699,1.85 100% | name 10.699,-0.8 P | seg 12,-0.25 12,1.35 | name 12.729,1.85 105% | name 12.729,-0.8 84]] || The total is $105\%$ of the price $P$.
 >> $84 = 1.05P$, so $P = 80$ || Solve for the price $P$.
 ~rule Percent equation | $p = 105$, $a = 84$
 ~check Adding the tax of $\$4$ to the answer rebuilds the total.
@@ -535,6 +561,7 @@ A $\$90$ camera has a $20\%$ discount, then $10\%$ tax is added to the sale pric
 
 (a) [2] Find the total paid.
 ~plan Discount first, then tax the new price.
+>> [[bars 90 72 79.2 | price sale with_tax | yl Dollars | vals]] || The tax is added to the sale price.
 >> $90 \times 0.8 = 72$ || Apply the discount. || M1
 >> $72 \times 1.1 = 79.20$ || Add the tax. || A1
 ~rule Discount | rate $20\%$, original $90$
@@ -558,6 +585,7 @@ You estimate $50$ pages and the real number is $40$. What is the percent error?
 - $10\%$ :: $10$ is the number of pages off. ::: Used the difference as the percent.
 - $80\%$ :: That compares actual with estimate. ::: Gave a ratio, not an error.
 ~plan Find the size of the miss and compare with the true value.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 30 | seg 4,-0.15 4,0.15 | name 4,-0.65 40 | seg 8,-0.15 8,0.15 | name 8,-0.65 50 | seg 12,-0.15 12,0.15 | name 12,-0.65 60 | arr 4,0.75 8,0.75 | name 6,1.25 error 10 | dot 4,0 | name 4,-1.4 actual | dot 8,0 | name 8,-1.4 estimate]] || Compare the error with the actual value, $40$.
 >> $\dfrac{|50 - 40|}{40} = 0.25$ || Put in the estimate and actual.
 ~rule Percent error | estimate $50$, actual $40$
 ~check Since $25\%$ is one quarter, the miss of $10$ fits the true value of $40$.
@@ -614,6 +642,7 @@ A part should be $80$ mm long. It passes if its percent error is at most $2\%$.
 ?? (81.2-80)/80<0.02
 (b) [2] What is the shortest length that passes?
 ~plan Take $2\%$ of the target off.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | seg 1.2,-0.15 1.2,0.15 | seg 2.4,-0.15 2.4,0.15 | seg 3.6,-0.15 3.6,0.15 | seg 4.8,-0.15 4.8,0.15 | seg 6,-0.15 6,0.15 | seg 7.2,-0.15 7.2,0.15 | seg 8.4,-0.15 8.4,0.15 | seg 9.6,-0.15 9.6,0.15 | seg 10.8,-0.15 10.8,0.15 | seg 12,-0.15 12,0.15 | dot 1.2,0 | name 1.2,0.7 ? | dot 6,0 | name 6,0.7 80 | dot 10.8,0 | name 10.8,0.7 81.6]] || A part passes if it is at most $1.6$ mm from $80$ mm.
 >> $0.02 \times 80 = 1.6$ || Find the largest allowed miss. || M1
 >> $78.4$ mm || Subtract from $80$. || A1
 ~rule Percent equation | $p = 2$, $w = 80$
@@ -633,6 +662,7 @@ The actual number of seats is $250$. An estimate had a percent error of $8\%$ an
 ?? abs(230-250)/250==0.08
 (b) [2] Another estimate was $8\%$ too high. How far apart are the two estimates?
 ~plan A high estimate is the same miss above.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 220 | seg 2,-0.15 2,0.15 | name 2,-0.65 230 | seg 4,-0.15 4,0.15 | name 4,-0.65 240 | seg 6,-0.15 6,0.15 | name 6,-0.65 250 | seg 8,-0.15 8,0.15 | name 8,-0.65 260 | seg 10,-0.15 10,0.15 | name 10,-0.65 270 | seg 12,-0.15 12,0.15 | name 12,-0.65 280 | arr 2,0.75 10,0.75 | name 6,1.25 ? | dot 2,0 | dot 6,0 | name 6,-1.4 actual | dot 10,0]] || The two estimates are the same distance from the actual number, one on each side.
 >> $250 + 20 = 270$ || Find the high estimate. || M1
 >> $40$ seats || Subtract the low one. || A1
 ~skip rule: this is one sum and one difference
@@ -685,6 +715,7 @@ $\$300$ earns $\$27$ simple interest in $2$ years. What is the yearly rate?
 ?? abs(800*0.03*5-120)<1e-9
 (b) [1] Find the balance after the $5$ years.
 ~plan The balance is the deposit plus the interest.
+>> [[plot -0.5 6 -80 1050 | step 1 200 | fn 800+24*x ; 0 5 | dash 0,800 | pt 0,800 ne | pt 5,920 n (5, 920) | tag 5,860 e interest | xl years | yl balance]] || The balance starts at $\$800$ and grows by the same amount each year.
 >> $800 + 120 = 920$ || Add. || A1
 ~skip rule: this step is plain arithmetic
 ~check The balance is above the deposit, as it should be.

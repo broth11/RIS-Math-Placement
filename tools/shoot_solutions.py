@@ -18,7 +18,7 @@ LOOK = r"""async () => {
   const wait = () => new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
   document.querySelectorAll('.sc details').forEach(d => { d.open = true; });
   if (document.querySelector('.work .katex-error')) bad.push('maths that does not typeset');
-  if (/\$|~(plan|rule|why|check)/.test([...document.querySelectorAll('.sc')].map(e => e.innerText).join(' ').replace(/\$\d/g, ''))) bad.push('raw text shows');
+  if (/\$|~(plan|rule|why|check)/.test([...document.querySelectorAll('.sc')].map(e => e.innerText).join(' ').replace(/\$\s*\d/g, ''))) bad.push('raw text shows');
   if (document.documentElement.scrollWidth > innerWidth) bad.push('the page scrolls sideways');
   document.querySelectorAll('.sc .rule,.sc .lab,.sc .txt,.sc .r,.sc details,.sc .phead,.sc .ans').forEach(e => { if (e.clientWidth && e.scrollWidth > e.clientWidth + 2) bad.push('too wide: ' + e.innerText.slice(0, 50).replace(/\s+/g, ' ')); });
   const top = () => (ph ? document.querySelector('.shell>.bar') : document.querySelector('.acts')).getBoundingClientRect().bottom;

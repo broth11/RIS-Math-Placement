@@ -5,6 +5,7 @@ Four divers are at these depths: $-12$ m, $-4$ m, $-21$ m and $-9$ m. Which dive
 - The diver at $-9$ m :: One diver is nearer to $0$. ::: Did not compare all four depths.
 - The diver at $-12$ m :: One diver is nearer to $0$. ::: Read the list and stopped early.
 ~plan The surface is $0$, so look for the depth with the smallest distance from zero.
+>> [[geo auto 170 200 | seg 0,-6.4 0,0.4 | dash -1.5,0 1.5,0 | tag -1.5,0 w surface 0 | dot 0,-1.143 | tag 0,-1.143 e −4 m | dot 0,-2.571 | tag 0,-2.571 e −9 m | dot 0,-3.429 | tag 0,-3.429 e −12 m | dot 0,-6 | tag 0,-6 e −21 m]] || The smallest absolute value is nearest the surface.
 >> $|-4| < |-9| < |-12| < |-21|$ || Compare the distances from $0$.
 ~rule Absolute value | the four depths
 ~check As integers, $-4$ is also the greatest of the four.
@@ -27,6 +28,7 @@ What number goes in the box: $7 - \square = 12$?
 - $19$ :: $7 - 19 = -12$. ::: Added the two numbers shown.
 - $-19$ :: $7 - (-19) = 26$. ::: Added the sizes and attached a negative sign.
 ~plan The result is bigger than the start, so the number taken away must be negative.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −1 | seg 0.857,-0.15 0.857,0.15 | name 0.857,-0.65 0 | seg 1.714,-0.15 1.714,0.15 | name 1.714,-0.65 1 | seg 2.571,-0.15 2.571,0.15 | name 2.571,-0.65 2 | seg 3.429,-0.15 3.429,0.15 | name 3.429,-0.65 3 | seg 4.286,-0.15 4.286,0.15 | name 4.286,-0.65 4 | seg 5.143,-0.15 5.143,0.15 | name 5.143,-0.65 5 | seg 6,-0.15 6,0.15 | name 6,-0.65 6 | seg 6.857,-0.15 6.857,0.15 | name 6.857,-0.65 7 | seg 7.714,-0.15 7.714,0.15 | name 7.714,-0.65 8 | seg 8.571,-0.15 8.571,0.15 | name 8.571,-0.65 9 | seg 9.429,-0.15 9.429,0.15 | name 9.429,-0.65 10 | seg 10.286,-0.15 10.286,0.15 | name 10.286,-0.65 11 | seg 11.143,-0.15 11.143,0.15 | name 11.143,-0.65 12 | seg 12,-0.15 12,0.15 | name 12,-0.65 13 | arr 6.857,0.75 11.143,0.75 | name 9,1.25 +5 | dot 6.857,0 | dot 11.143,0]] || To get from $7$ to $12$ you go up. Subtracting a negative number does that.
 >> $7 - (-5) = 7 + 5 = 12$ || Test a negative number in the box.
 ~rule Subtracting a number | $a = 7$, $b = -5$
 ~check The gap from $12$ back to $7$ is $5$.
@@ -47,6 +49,7 @@ In golf the lowest score wins. Four players score $3$, $-5$, $0$ and $-2$.
 
 (a) [2] List the scores from the winner to the last place.
 ~plan Winning means lowest, so order from least to greatest.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −6 | seg 1.2,-0.15 1.2,0.15 | name 1.2,-0.65 −5 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 −4 | seg 3.6,-0.15 3.6,0.15 | name 3.6,-0.65 −3 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 −2 | seg 6,-0.15 6,0.15 | name 6,-0.65 −1 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 0 | seg 8.4,-0.15 8.4,0.15 | name 8.4,-0.65 1 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 2 | seg 10.8,-0.15 10.8,0.15 | name 10.8,-0.65 3 | seg 12,-0.15 12,0.15 | name 12,-0.65 4 | dot 1.2,0 | dot 4.8,0 | dot 7.2,0 | dot 10.8,0]] || The winner is farthest to the left.
 >> $-5 < -2 < 0 < 3$ || Compare the four integers. || M1
 >> $-5,\; -2,\; 0,\; 3$ || Write them with the winner first. || A1
 ~skip rule: this orders four integers
@@ -65,6 +68,7 @@ An elevator starts at floor $-2$. It goes up $9$ floors, down $12$ floors and th
 
 (a) [2] On which floor does it end?
 ~plan Up is positive and down is negative, so add the moves to the starting floor.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −6 | seg 0.857,-0.15 0.857,0.15 | name 0.857,-0.65 −5 | seg 1.714,-0.15 1.714,0.15 | name 1.714,-0.65 −4 | seg 2.571,-0.15 2.571,0.15 | name 2.571,-0.65 −3 | seg 3.429,-0.15 3.429,0.15 | name 3.429,-0.65 −2 | seg 4.286,-0.15 4.286,0.15 | name 4.286,-0.65 −1 | seg 5.143,-0.15 5.143,0.15 | name 5.143,-0.65 0 | seg 6,-0.15 6,0.15 | name 6,-0.65 1 | seg 6.857,-0.15 6.857,0.15 | name 6.857,-0.65 2 | seg 7.714,-0.15 7.714,0.15 | name 7.714,-0.65 3 | seg 8.571,-0.15 8.571,0.15 | name 8.571,-0.65 4 | seg 9.429,-0.15 9.429,0.15 | name 9.429,-0.65 5 | seg 10.286,-0.15 10.286,0.15 | name 10.286,-0.65 6 | seg 11.143,-0.15 11.143,0.15 | name 11.143,-0.65 7 | seg 12,-0.15 12,0.15 | name 12,-0.65 8 | arr 3.429,0.75 11.143,0.75 | name 7.286,1.25 +9 | arr 11.143,1.9 0.857,1.9 | name 6,2.4 −12 | dash 11.143,0.75 11.143,1.9 | arr 0.857,3.05 3.429,3.05 | name 2.143,3.55 +3 | dash 0.857,1.9 0.857,3.05 | dot 3.429,0]] || Each move starts where the last one ended.
 >> $-2 + 9 + (-12) + 3$ || Write each move as an integer. || M1
 ~rule Adding with different signs | work from left to right
 >> Floor $-2$ || Add in order: $7$, then $-5$, then $-2$. || A1
@@ -84,6 +88,7 @@ A scholar was born in the year $-63$ and another in the year $-4$. Treat the yea
 
 (a) [2] How many years apart were they born?
 ~plan The gap is the later year minus the earlier year.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −70 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 −60 | seg 3,-0.15 3,0.15 | name 3,-0.65 −50 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 −40 | seg 6,-0.15 6,0.15 | name 6,-0.65 −30 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 −20 | seg 9,-0.15 9,0.15 | name 9,-0.65 −10 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 0 | seg 12,-0.15 12,0.15 | name 12,-0.65 10 | arr 1.05,0.75 9.9,0.75 | name 5.475,1.25 ? | dot 1.05,0 | name 1.05,-1.4 −63 | dot 9.9,0 | name 9.9,-1.4 −4]] || The gap is the later year minus the earlier year.
 >> $-4 - (-63)$ || Subtract the earlier year from the later one. || M1
 >> $59$ years || Add $63$ to $-4$. || A1
 ~rule Subtracting a number | $a = -4$, $b = -63$
@@ -160,6 +165,7 @@ Food at $-18^\circ$C is taken out of a freezer and warms by $3^\circ$C every $10
 ?? -18+4*3==-6
 (b) [3] How many minutes does it take to reach $3^\circ$C?
 ~plan Find the total rise needed, then turn it into periods and periods into minutes.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −18 | seg 1.714,-0.15 1.714,0.15 | name 1.714,-0.65 −15 | seg 3.429,-0.15 3.429,0.15 | name 3.429,-0.65 −12 | seg 5.143,-0.15 5.143,0.15 | name 5.143,-0.65 −9 | seg 6.857,-0.15 6.857,0.15 | name 6.857,-0.65 −6 | seg 8.571,-0.15 8.571,0.15 | name 8.571,-0.65 −3 | seg 10.286,-0.15 10.286,0.15 | name 10.286,-0.65 0 | seg 12,-0.15 12,0.15 | name 12,-0.65 3 | arr 0,0.75 1.714,0.75 | name 0.857,1.25 +3 | arr 1.714,0.75 3.429,0.75 | name 2.571,1.25 +3 | dash 1.714,0 1.714,0.75 | arr 3.429,0.75 5.143,0.75 | name 4.286,1.25 +3 | dash 3.429,0 3.429,0.75 | arr 5.143,0.75 6.857,0.75 | name 6,1.25 +3 | dash 5.143,0 5.143,0.75 | arr 6.857,0.75 8.571,0.75 | name 7.714,1.25 +3 | dash 6.857,0 6.857,0.75 | arr 8.571,0.75 10.286,0.75 | name 9.429,1.25 +3 | dash 8.571,0 8.571,0.75 | arr 10.286,0.75 12,0.75 | name 11.143,1.25 +3 | dash 10.286,0 10.286,0.75]] || Each jump is one period of $10$ minutes.
 >> $3 - (-18) = 21$ || Find the total rise needed. || M1
 ~rule Change | new $3$, old $-18$
 >> $21 \div 3 = 7$ periods || Divide by the rise in one period. || M1

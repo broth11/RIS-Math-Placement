@@ -22,6 +22,7 @@ What is the perimeter of a semicircle with diameter $22$ cm?
 - $69.08$ cm :: Only half the circle is there. ::: Used the whole circle.
 - $45.54$ cm :: Add the whole diameter. ::: Added half the diameter.
 ~plan Arc plus diameter.
+>> [[geo auto 220 150 | poly 3,0 2.963,0.469 2.853,0.927 2.673,1.362 2.427,1.763 2.121,2.121 1.763,2.427 1.362,2.673 0.927,2.853 0.469,2.963 0,3 -0.469,2.963 -0.927,2.853 -1.362,2.673 -1.763,2.427 -2.121,2.121 -2.427,1.763 -2.673,1.362 -2.853,0.927 -2.963,0.469 -3,0 | bold 3,0 2.963,0.469 2.853,0.927 2.673,1.362 2.427,1.763 2.121,2.121 1.763,2.427 1.362,2.673 0.927,2.853 0.469,2.963 0,3 -0.469,2.963 -0.927,2.853 -1.362,2.673 -1.763,2.427 -2.121,2.121 -2.427,1.763 -2.673,1.362 -2.853,0.927 -2.963,0.469 -3,0 -3,0 3,0 | side 3,0 -3,0 22 cm | tag 0,3 n half of π × 22]] || The perimeter goes along the curve and back along the diameter.
 >> $\dfrac12 \times 3.14 \times 22 + 22 = 56.54$ cm || Add the two edges.
 ~rule Perimeter of a composite shape | arc plus diameter
 ~check The result is about two and a half diameters.
@@ -50,6 +51,7 @@ A rectangle $11$ m by $8$ m has a semicircle of diameter $8$ m cut out of one en
 - $113.12$ m² :: The semicircle is removed. ::: Added instead.
 - $37.76$ m² :: Only half a circle is cut. ::: Removed a whole circle.
 ~plan Take half a circle of radius $4$ away.
+>> [[geo auto 240 160 | poly 0,0 11,0 11,0 10.374,0.049 9.764,0.196 9.184,0.436 8.649,0.764 8.172,1.172 7.764,1.649 7.436,2.184 7.196,2.764 7.049,3.374 7,4 7.049,4.626 7.196,5.236 7.436,5.816 7.764,6.351 8.172,6.828 8.649,7.236 9.184,7.564 9.764,7.804 10.374,7.951 11,8 0,8 | dash 11,0 11,8 | dot 11,4 | dash 7,4 11,4 | tag 9,4 n 4 m | side 11,0 0,0 11 m | side 0,0 0,8 8 m]] || Take the semicircle away from the full rectangle. Its radius is half of $8$ m.
 >> $11 \times 8 - \dfrac12 \times 3.14 \times 4^2 = 62.88$ m² || Subtract.
 ~rule Composite area | rectangle minus semicircle
 ~check The cut is less than a third of the rectangle.
@@ -82,6 +84,7 @@ A doorway is a rectangle $1$ m wide and $2$ m tall with a semicircle on top.
 
 (a) [3] A frame goes all round the doorway, including the floor edge. How long is it?
 ~plan The top of the rectangle is inside, so it does not count.
+>> [[geo auto 180 230 | poly 0,0 2,0 2,4 1.988,4.156 1.951,4.309 1.891,4.454 1.809,4.588 1.707,4.707 1.588,4.809 1.454,4.891 1.309,4.951 1.156,4.988 1,5 0.844,4.988 0.691,4.951 0.546,4.891 0.412,4.809 0.293,4.707 0.191,4.588 0.109,4.454 0.049,4.309 0.012,4.156 0,4 | bold 0,0 2,0 2,4 1.988,4.156 1.951,4.309 1.891,4.454 1.809,4.588 1.707,4.707 1.588,4.809 1.454,4.891 1.309,4.951 1.156,4.988 1,5 0.844,4.988 0.691,4.951 0.546,4.891 0.412,4.809 0.293,4.707 0.191,4.588 0.109,4.454 0.049,4.309 0.012,4.156 0,4 0,0 | dash 0,4 2,4 | side 2,0 0,0 1 m | side 2,4 2,0 2 m | side 0,0 0,4 2 m | tag 1,5 n half circle]] || Follow the frame. The dashed line is not part of it.
 >> $2 + 2 + 1$ || Add the straight edges. || M1
 >> $\dfrac12 \times 3.14 \times 1 = 1.57$ || Find the arc. || M1
 >> $6.57$ m || Add them. || A1
@@ -104,6 +107,7 @@ A sprinkler waters a circle of radius $12$ m.
 ?? abs(3.14*144-452.16)<1e-9
 (b) [2] The lawn has area $600$ m². About what percent of it is watered?
 ~plan Divide the watered area by the whole.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 9.043,0 9.043,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 9.043,-0.25 9.043,1.35 | name 9.043,1.85 ? | name 9.043,-0.8 452.16 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 600]]
 >> $452.16 \div 600 = 0.7536$ || Divide part by whole. || M1
 >> About $75\%$ || Change to a percent. || A1
 ~skip rule: this is part over whole
@@ -117,6 +121,7 @@ A court is a $14$ m by $9$ m rectangle with a semicircle on each $9$ m end.
 
 (a) [3] Find the total area.
 ~plan The two semicircles make one circle of diameter $9$.
+>> [[geo auto 290 150 | poly 4.5,0 18.5,0 18.5,9 4.5,9 | part 18.5,0 18.5,0 19.204,0.055 19.891,0.22 20.543,0.49 21.145,0.859 21.682,1.318 22.141,1.855 22.51,2.457 22.78,3.109 22.945,3.796 23,4.5 22.945,5.204 22.78,5.891 22.51,6.543 22.141,7.145 21.682,7.682 21.145,8.141 20.543,8.51 19.891,8.78 19.204,8.945 18.5,9 | part 4.5,9 3.796,8.945 3.109,8.78 2.457,8.51 1.855,8.141 1.318,7.682 0.859,7.145 0.49,6.543 0.22,5.891 0.055,5.204 0,4.5 0.055,3.796 0.22,3.109 0.49,2.457 0.859,1.855 1.318,1.318 1.855,0.859 2.457,0.49 3.109,0.22 3.796,0.055 4.5,0 | name 11.5,4.5 14 × 9 | side 18.5,4.5 23,4.5 4.5 m | seg 18.5,4.5 23,4.5]] || The two semicircles make one circle of radius $4.5$ m.
 >> $14 \times 9 = 126$ || Rectangle area. || M1
 >> $3.14 \times 4.5^2 = 63.585$ || Area of the full circle. || M1
 >> $189.585$ m² || Add the parts. || A1
@@ -139,6 +144,7 @@ A circle has circumference $31.4$ cm.
 ?? abs(31.4/3.14-10)<1e-9
 (b) [2] Find its area.
 ~plan Use the radius from part (a).
+>> [[geo auto 160 160 | circ 0,0 3 | dot 0,0 | seg 0,0 3,0 | side 0,0 3,0 5 cm]] || Use the radius that was just found.
 >> $3.14 \times 5^2$ || Square the radius. || M1
 >> $78.5$ cm² || Work it out. || A1
 ~rule Area of a circle | $r = 5$
@@ -152,6 +158,7 @@ A garden is a $12$ m by $6$ m rectangle with a semicircular flower bed joined to
 
 (a) [3] Find the total area.
 ~plan Add a rectangle and half a circle of radius $3$.
+>> [[geo auto 270 140 | poly 0,0 12,0 12,6 0,6 | part 12,0 12,0 12.469,0.037 12.927,0.147 13.362,0.327 13.763,0.573 14.121,0.879 14.427,1.237 14.673,1.638 14.853,2.073 14.963,2.531 15,3 14.963,3.469 14.853,3.927 14.673,4.362 14.427,4.763 14.121,5.121 13.763,5.427 13.362,5.673 12.927,5.853 12.469,5.963 12,6 | name 6,3 12 × 6 | seg 12,3 15,3 | side 12,3 15,3 3 m]] || Split the shape. The radius is half of $6$ m.
 >> $12 \times 6 = 72$ || Rectangle area. || M1
 >> $\dfrac12 \times 3.14 \times 3^2 = 14.13$ || Semicircle area. || M1
 >> $86.13$ m² || Add them. || A1

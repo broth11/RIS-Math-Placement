@@ -7,6 +7,7 @@ Which inequality says "a number $n$ is no more than $7$"?
 - $n \ge 7$ :: "No more than" sets a ceiling. ::: Read "more than" and ignored "no".
 - $n > 7$ :: That is the values that are more than $7$. ::: Reversed the meaning.
 ~plan Decide whether $7$ is allowed, then which side of $7$ is allowed.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 2 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 3 | seg 3,-0.15 3,0.15 | name 3,-0.65 4 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 5 | seg 6,-0.15 6,0.15 | name 6,-0.65 6 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 7 | seg 9,-0.15 9,0.15 | name 9,-0.65 8 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 9 | seg 12,-0.15 12,0.15 | name 12,-0.65 10 | arr 7.5,0.75 0,0.75 | name 3.75,1.25 n | dot 7.5,0]] || No more than $7$ means $7$ or anything to its left.
 >> $n \le 7$ || Choose the symbol for "at most".
 ~rule Words for inequalities | "no more than" means at most
 ~check The value $7$ passes and $8$ fails.
@@ -33,6 +34,7 @@ Which value is a solution of $2x + 3 < 11$?
 - $x = 7$ :: That gives $17$. ::: Solved $x + 3 < 11$.
 ~plan Substitute each value and see which makes the statement true.
 >> $2(3) + 3 = 9 < 11$ || Test $x = 3$.
+>> [[nl 0 7 1 | (-oo,4)]] || All the solutions are less than $4$, so $3$ works.
 ~rule Solution of an inequality
 ~check The boundary is $x = 4$, and $3$ is below it.
 ?? 2*3+3<11
@@ -96,6 +98,7 @@ What is the solution of $x + 9 > 4$?
 - $x > 5$ :: $4 - 9$ is negative. ::: Subtracted in the wrong order.
 ~plan $9$ has been added to $x$, so take $9$ from both sides.
 >> $x > 4 - 9 = -5$ || Subtract $9$ from both sides.
+>> [[nl -8 2 1 | (-5,oo)]] || The circle is open because $-5$ is not a solution.
 ~rule Adding to both sides | subtract $9$
 ~check A value such as $0$ gives $9 > 4$.
 ?? 0+9>4
@@ -107,6 +110,7 @@ What is the solution of $m - 7 \le -12$?
 - $m \le 5$ :: $-12 + 7$ is negative. ::: Lost the sign of the sum.
 ~plan Undo the subtraction by adding $7$ to both sides.
 >> $m \le -12 + 7 = -5$ || Add $7$ to both sides.
+>> [[nl -10 0 1 | (-oo,-5]]] || The circle is filled because $-5$ is a solution.
 ~rule Adding to both sides | add $7$
 ~check The boundary $m = -5$ makes $-12 \le -12$.
 ?? -5-7<=-12
@@ -120,6 +124,7 @@ Which is the same as $-3 < y - 2$?
 >> $-1 < y$ || Add $2$ to both sides.
 ~rule Adding to both sides | add $2$
 >> $y > -1$ || Rewrite with $y$ first.
+>> [[nl -5 5 1 | (-1,oo)]]
 ~check At $y = 0$, $-3 < -2$ is true.
 ?? -3<0-2
 @@frq Basic | Solve and graph
@@ -170,6 +175,7 @@ The solution of $x + b < 4$ is $x < 11$.
 ?? 4-(-7)==11
 (b) [2] List the three largest integer solutions of $x + b < 4$.
 ~plan Use the solution and remember that $11$ itself is not allowed.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 4 | seg 1.2,-0.15 1.2,0.15 | name 1.2,-0.65 5 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 6 | seg 3.6,-0.15 3.6,0.15 | name 3.6,-0.65 7 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 8 | seg 6,-0.15 6,0.15 | name 6,-0.65 9 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 10 | seg 8.4,-0.15 8.4,0.15 | name 8.4,-0.65 11 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 12 | seg 10.8,-0.15 10.8,0.15 | name 10.8,-0.65 13 | seg 12,-0.15 12,0.15 | name 12,-0.65 14 | dot 0,0 | dot 1.2,0 | dot 2.4,0 | dot 3.6,0 | dot 4.8,0 | dot 6,0 | dot 7.2,0]] || The integers less than $11$ start at $10$ and go left.
 >> $x < 11$, so start at $10$ || Find the largest allowed integer. || M1
 >> $10, 9, 8$ || Count down. || A1
 ~skip rule: this reads the solution
@@ -186,6 +192,7 @@ What is the solution of $-4x < 20$?
 - $x > 24$ :: $-4$ multiplies $x$. ::: Added $4$ to $20$.
 ~plan The coefficient is negative, so divide and reverse.
 >> $x > \dfrac{20}{-4} = -5$ || Divide both sides by $-4$ and turn the sign round.
+>> [[nl -8 2 1 | (-5,oo)]] || The sign turned round, so the solutions are on the right.
 ~rule Multiplying by a negative number | $c = -4$
 ~check A test value: $x = 0$ gives $0 < 20$.
 ?? -4*0<20
@@ -197,6 +204,7 @@ What is the solution of $\dfrac{k}{3} \ge -6$?
 - $k \ge 18$ :: $3 \times (-6)$ is negative. ::: Lost the sign.
 ~plan $k$ is divided by $3$, so multiply both sides by $3$.
 >> $k \ge -6 \times 3 = -18$ || Multiply both sides by $3$.
+>> [[nl -22 -12 1 | [-18,oo)]]
 ~rule Multiplying by a positive number | $c = 3$
 ~check Zero is a solution, since $0 \ge -6$.
 ?? 0/3>=-6
@@ -208,6 +216,7 @@ Which value is a solution of $-\dfrac{n}{3} > 5$?
 - $n = -12$ :: That gives $4$. ::: Forgot to reverse the direction.
 ~plan Solve first, then pick the value that fits.
 >> $n < -15$ || Multiply both sides by $-3$ and turn the sign round.
+>> [[nl -20 -10 1 | (-oo,-15)]]
 ~rule Multiplying by a negative number | $c = -3$
 ~check $-18$ is to the left of $-15$.
 ?? -(-18)/3>5
@@ -217,6 +226,7 @@ Which value is a solution of $-\dfrac{n}{3} > 5$?
 >> $y > \dfrac{-42}{6}$ || Divide both sides by $6$. || M1
 ~rule Multiplying by a positive number | divide by $6$
 >> $y > -7$ || Work out the quotient. || A1
+>> [[nl -10 0 1 | (-7,oo)]]
 ~check A larger value such as $0$ gives $0 > -42$.
 = $y > -7$
 ?? 6*0>-42
@@ -225,6 +235,7 @@ Which value is a solution of $-\dfrac{n}{3} > 5$?
 >> $a \ge 3 \times (-5)$ || Multiply both sides by $-5$ and turn the sign. || M1
 ~rule Multiplying by a negative number | $c = -5$
 >> $a \ge -15$ || Work out the product. || A1
+>> [[nl -20 -10 1 | [-15,oo)]]
 ~check The test value $a = 0$ makes $0 \le 3$ true.
 = $a \ge -15$
 ?? 0/(-5)<=3
@@ -253,6 +264,7 @@ Lee solves $-3x \ge 12$ and writes $x \ge -4$.
 (a) [2] Find Lee's mistake and give the correct solution.
 ~plan Test a number from Lee's answer in the original inequality.
 >> $x = 0$ gives $0 \ge 12$, which is false || Test a value that Lee allows. || M1
+>> [[nl -8 2 1 | (-oo,-4]]] || The solutions are on the left of $-4$. Zero is not one of them.
 >> $x \le -4$ || Divide by $-3$ and reverse the sign. || A1
 ~rule Multiplying by a negative number | $c = -3$
 ~check A value such as $-10$ gives $30 \ge 12$.
@@ -279,6 +291,7 @@ What is the solution of $3x - 4 > 11$?
 >> $3x > 15$ || Add $4$ to both sides.
 ~rule Adding to both sides | add $4$
 >> $x > 5$ || Divide both sides by $3$.
+>> [[nl 0 10 1 | (5,oo)]]
 ~rule Multiplying by a positive number | divide by $3$
 ~check Trying six in the original gives fourteen, which is indeed more than eleven.
 ?? 3*6-4>11
@@ -292,6 +305,7 @@ What is the solution of $-2(x + 1) \le 6$?
 >> $x + 1 \ge -3$ || Divide both sides by $-2$ and turn the sign.
 ~rule Multiplying by a negative number | $c = -2$
 >> $x \ge -4$ || Subtract $1$ from both sides.
+>> [[nl -8 2 1 | [-4,oo)]]
 ~rule Adding to both sides | subtract $1$
 ~check Zero lies above $-4$, and it makes the left side $-2$, within the limit of $6$.
 ?? -2*(0+1)<=6
@@ -305,6 +319,7 @@ What is the solution of $5x + 2 < 3x + 10$?
 >> $2x < 8$ || Subtract $3x$ and $2$ from both sides.
 ~rule Adding to both sides | subtract $3x$ and $2$
 >> $x < 4$ || Divide both sides by $2$.
+>> [[nl -2 8 1 | (-oo,4)]]
 ~rule Multiplying by a positive number | divide by $2$
 ~check With nothing for $x$ the sides are $2$ and $10$, so the statement is true there.
 ?? 5*0+2<3*0+10
@@ -341,6 +356,7 @@ To finish a challenge you must read at least $900$ pages. You have read $248$ pa
 ?? 248+45*15>=900 and 248+45*14<900
 (b) [1] What is the smallest whole number of days? Explain.
 ~plan Think about what $n$ counts.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 12 | seg 2,-0.15 2,0.15 | name 2,-0.65 13 | seg 4,-0.15 4,0.15 | name 4,-0.65 14 | seg 6,-0.15 6,0.15 | name 6,-0.65 15 | seg 8,-0.15 8,0.15 | name 8,-0.65 16 | seg 10,-0.15 10,0.15 | name 10,-0.65 17 | seg 12,-0.15 12,0.15 | name 12,-0.65 18 | dot 4.98,0 | name 4.98,0.7 14.49 | dot 6,0 | dot 8,0 | dot 10,0 | dot 12,0]] || The first whole number that is large enough is $15$.
 >> $15$ days, because $14$ days are not enough || Round up to a whole day. || A1
 ~skip rule: this step is plain arithmetic
 ~check After $15$ days the total is $923$ pages.

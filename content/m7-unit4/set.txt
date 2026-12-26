@@ -17,6 +17,7 @@ What is the solution of $n - 3.2 < 1.5$?
 - $n < 1.7$ :: Line up the places when adding. ::: Took $1.5 + 0.2$.
 ~plan Add $3.2$ to undo the subtraction.
 >> $n < 1.5 + 3.2 = 4.7$ || Add $3.2$ to both sides.
+>> [[nl 0 8 1 | (-oo,4.7)]]
 ~rule Adding to both sides | add $3.2$
 ~check Zero is below $4.7$ and $-3.2 < 1.5$.
 ?? 0-3.2<1.5
@@ -28,6 +29,7 @@ What is the solution of $\dfrac{m}{-6} > 2$?
 - $m > 12$ :: Both changes are wrong. ::: Ignored the negative multiplier completely.
 ~plan Undo a division by $-6$ with multiplication, watching the sign.
 >> $m < 2 \times (-6) = -12$ || Multiply both sides by $-6$ and turn the sign.
+>> [[nl -16 -6 1 | (-oo,-12)]] || The sign turned round, so the solutions are on the left.
 ~rule Multiplying by a negative number | $c = -6$
 ~check Dividing $-18$ by $-6$ gives $3$, which beats $2$.
 ?? -18/(-6)>2
@@ -39,6 +41,7 @@ Which number is a solution of $7 - 2x \ge 15$?
 - $x = 0$ :: That gives $7$. ::: Guessed without testing.
 ~plan Solve the inequality, then look for a value inside the solution.
 >> $x \le -4$ || Subtract $7$, divide by $-2$ and turn the sign.
+>> [[nl -10 0 1 | (-oo,-4]]]
 ~rule Multiplying by a negative number | $c = -2$
 ~check Testing $-5$: $7 - 2(-5) = 17 \ge 15$.
 ?? 7-2*-5>=15
@@ -67,6 +70,7 @@ A rain barrel holds at most $55.5$ liters. It already has $21.75$ liters in it.
 
 (a) [3] Write and solve an inequality for the liters $g$ that can be added.
 ~plan The water already there plus the added water must not pass the limit.
+>> [[geo auto 290 90 | poly 0,0 4.2,0 4.2,1.2 0,1.2 | name 2.1,0.6 21.75 | part 4.2,0 10.6,0 10.6,1.2 4.2,1.2 | name 7.4,0.6 g | dim 0,1.2 10.6,1.2 at most 55.5 | seg 5.3,2.443 5.3,2.443]] || The water already there and the water added must fit in the barrel.
 >> $21.75 + g \le 55.5$ || Write the total against the capacity. || M1
 >> $g \le 55.5 - 21.75$ || Subtract $21.75$ from both sides. || M1
 ~rule Adding to both sides | subtract $21.75$

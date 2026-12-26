@@ -16,6 +16,7 @@ $12$ is what percent of $48$?
 - $12\%$ :: The number itself is not the percent. ::: Read the part as the percent.
 - $36\%$ :: Divide, do not subtract. ::: Subtracted $12$ from $48$.
 ~plan Put the part over the whole.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 3,0 3,1.1 0,1.1 | plain 3,0 6,0 6,1.1 3,1.1 | plain 6,0 9,0 9,1.1 6,1.1 | plain 9,0 12,0 12,1.1 9,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 3,-0.25 3,1.35 | name 3,1.85 ? | name 3,-0.8 12 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 48]]
 >> $\dfrac{12}{48} = \dfrac{25}{100}$ || Write the share out of $100$.
 ~rule Percent proportion | $a = 12$, $w = 48$
 ~check Four lots of $12$ make $48$.
@@ -28,6 +29,7 @@ What is $35\%$ of $140$?
 - $105$ :: That takes $35$ away. ::: Subtracted.
 - $490$ :: Check the place of the point. ::: Multiplied by $3.5$.
 ~plan Change the percent to a decimal and multiply.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 4.2,0 4.2,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 4.2,-0.25 4.2,1.35 | name 4.2,1.85 35% | name 4.2,-0.8 ? | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 140]]
 >> $0.35 \times 140 = 49$ || Multiply.
 ~rule Percent equation | $p = 35$, $w = 140$
 ~check Built from tenths: three lots of $14$ and half of one more.
@@ -39,6 +41,7 @@ A price falls from $\$25$ to $\$21$. What is the percent decrease?
 - $4\%$ :: $4$ dollars is not $4$ percent. ::: Used the change.
 - $84\%$ :: That is what is left. ::: Gave the remaining share.
 ~plan Change over original.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10.08,0 10.08,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 10.08,-0.25 10.08,1.35 | name 10.08,1.85 ? | name 10.08,-0.8 21 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 25]] || The decrease is compared with the original price.
 >> $\dfrac{25 - 21}{25} = 0.16$ || Subtract and divide by $25$.
 ~rule Percent of change | change $4$, original $25$
 ~check Four dollars out of twenty-five is sixteen out of a hundred.
@@ -50,6 +53,7 @@ An item is $\$84$ with $25\%$ off. What is the sale price?
 - $\$21$ :: That is the discount. ::: Stopped early.
 - $\$105$ :: A discount reduces the price. ::: Added the discount.
 ~plan The buyer pays $75\%$.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 9,0 9,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 9,-0.25 9,1.35 | name 9,1.85 75% | name 9,-0.8 ? | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 84]] || Taking off $25\%$ leaves $75\%$.
 >> $84 \times 0.75 = 63$ || Multiply.
 ~rule Discount | rate $25\%$, original $84$
 ~check A quarter of $84$ is $21$, and $84 - 21 = 63$.
@@ -61,6 +65,7 @@ A $\$50$ game has $7\%$ tax. What is the total?
 - $\$3.50$ :: That is only the tax. ::: Stopped early.
 - $\$46.50$ :: Tax increases the total. ::: Subtracted.
 ~plan Add the tax to the price.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 11.215,0 11.215,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 11.215,-0.25 11.215,1.35 | name 10.592,1.85 100% | name 10.592,-0.8 50 | seg 12,-0.25 12,1.35 | name 12.622,1.85 107% | name 12.622,-0.8 ?]] || The tax is added to the price.
 >> $50 + 0.07 \times 50 = 53.50$ || Find the tax and add it.
 ~rule Percent equation | $p = 7$, $w = 50$
 ~check Using a single multiplier, $1.07$, lands on the same total.
@@ -119,6 +124,7 @@ A hall has $300$ seats and $171$ of them are sold.
 ?? 171/300==0.57
 (b) [2] How many more must be sold to reach $80\%$?
 ~plan Find the number for $80\%$ and subtract.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 6.84,0 6.84,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 6.84,-0.25 6.84,1.35 | name 6.84,1.85 57% | name 6.84,-0.8 171 | seg 9.6,-0.25 9.6,1.35 | name 9.6,1.85 80% | name 9.6,-0.8 ? | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 300]] || The seats still to sell are between the two marks.
 >> $0.8 \times 300 = 240$ || Find $80\%$ of the seats. || M1
 >> $69$ seats || Subtract those already sold. || A1
 ~rule Percent equation | $p = 80$, $w = 300$
@@ -139,6 +145,7 @@ A baker made $225$ muffins and sold $64\%$ of them.
 ?? abs(0.64*225-144)<1e-9
 (b) [2] The next day $117$ sold, which was $52\%$ of that day's batch. How many were made?
 ~plan The whole is unknown.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 6.24,0 6.24,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 6.24,-0.25 6.24,1.35 | name 6.24,1.85 52% | name 6.24,-0.8 117 | seg 12,-0.25 12,1.35 | name 12,1.85 100% | name 12,-0.8 w]] || The $117$ sold muffins are $52\%$ of the batch $w$.
 >> $117 = 0.52w$ || Write the equation with $w$ made. || M1
 >> $w = 225$ || Divide by $0.52$. || A1
 ~rule Percent equation | $a = 117$, $p = 52$
@@ -150,6 +157,7 @@ A plant grows from $45$ cm to $54$ cm.
 
 (a) [2] Find the percent increase.
 ~plan Divide the growth by the starting height.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10,0 10,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 10,-0.25 10,1.35 | name 10,1.85 100% | name 10,-0.8 45 | seg 12,-0.25 12,1.35 | name 12,1.85 ? | name 12,-0.8 54]] || The growth is compared with the original height.
 >> $\dfrac{54 - 45}{45}$ || Set up the change over the original. || M1
 ~rule Percent of change | change $9$, original $45$
 >> $20\%$ || Change $0.2$ to a percent. || A1
@@ -169,6 +177,7 @@ A shop buys a pair of shoes for $\$35$ and marks it up by $80\%$.
 
 (a) [2] Find the selling price.
 ~plan Add the markup to the cost.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 6.667,0 6.667,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 6.667,-0.25 6.667,1.35 | name 6.667,1.85 100% | name 6.667,-0.8 35 | seg 12,-0.25 12,1.35 | name 12,1.85 180% | name 12,-0.8 ?]] || The markup is added to the cost.
 >> $35 \times 0.8 = 28$ || Find the markup. || M1
 ~rule Markup | rate $80\%$, cost $35$
 >> $\$63$ || Add it to $35$. || A1
@@ -188,6 +197,7 @@ A dinner costs $\$72$. Tax is $5\%$ and the tip is $15\%$, both worked out on th
 
 (a) [3] Find the total paid.
 ~plan Find each extra amount and add.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10,0 10,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 10,-0.25 10,1.35 | name 9.655,1.85 100% | name 9.655,-0.8 72 | seg 10.5,-0.25 10.5,1.35 | seg 12,-0.25 12,1.35 | name 12,1.85 120% | name 12,-0.8 ?]] || Tax and tip together add $20\%$ to the price of the food.
 >> $0.05 \times 72 = 3.60$ || Find the tax. || M1
 >> $0.15 \times 72 = 10.80$ || Find the tip. || M1
 ~rule Percent equation | $w = 72$ each time
@@ -253,6 +263,7 @@ Last year a club had $80$ members and $65\%$ of them were girls.
 ?? abs(0.65*80-52)<1e-9
 (b) [2] This year membership is $15\%$ higher. How many members are there?
 ~plan Add $15\%$ of $80$.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 10.435,0 10.435,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0% | name 0,-0.8 0 | seg 10.435,-0.25 10.435,1.35 | name 10.202,1.85 100% | name 10.202,-0.8 80 | seg 12,-0.25 12,1.35 | name 12.232,1.85 115% | name 12.232,-0.8 ?]]
 >> $0.15 \times 80 = 12$ || Find the increase. || M1
 >> $92$ members || Add it to $80$. || A1
 ~rule Percent equation | $p = 15$, $w = 80$

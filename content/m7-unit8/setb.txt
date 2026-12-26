@@ -8,6 +8,7 @@ A circular plate has circumference $94.2$ cm. What is its radius?
 - $47.1$ cm :: Divide by $\pi$ too. ::: Only halved.
 - $295.788$ cm :: A radius is shorter than the edge. ::: Multiplied by $\pi$.
 ~plan Undo $\pi$, then halve.
+>> [[geo auto 160 160 | circ 0,0 3 | dot 0,0 | seg 0,0 3,0 | side 0,0 3,0 r | dash -3,0 0,0 | name 0,1.6 C = 94.2 cm]] || The diameter is twice the radius $r$.
 >> $94.2 \div 3.14 = 30$ and $30 \div 2 = 15$ || Divide twice.
 ~rule Circumference | $C = 94.2$
 ~check A radius of $15$ sends the plate's edge back to $94.2$ cm.
@@ -22,6 +23,7 @@ Find the perimeter of a quarter circle with radius $10$ cm.
 - $25.7$ cm :: There are two radii. ::: Added one radius.
 - $82.8$ cm :: Only a quarter of the circle is there. ::: Used the whole circle.
 ~plan Curve plus two radii.
+>> [[geo auto 190 180 | poly 0,0 4,0 3.951,0.626 3.804,1.236 3.564,1.816 3.236,2.351 2.828,2.828 2.351,3.236 1.816,3.564 1.236,3.804 0.626,3.951 0,4 | bold 0,0 4,0 3.951,0.626 3.804,1.236 3.564,1.816 3.236,2.351 2.828,2.828 2.351,3.236 1.816,3.564 1.236,3.804 0.626,3.951 0,4 0,0 | side 4,0 0,0 10 cm | side 0,0 0,4 10 cm | tag 2.83,2.83 ne one quarter of the circle]] || The perimeter has one curve and two straight sides.
 >> $\dfrac14 \times 62.8 + 20 = 35.7$ cm || Add the edges.
 ~rule Perimeter of a composite shape | arc plus two radii
 ~check It is a little over three radii.
@@ -36,6 +38,7 @@ A semicircular table top has diameter $12$ m. What is its area?
 - $226.08$ m² :: The radius is $6$, not $12$. ::: Used the diameter as radius.
 - $18.84$ m² :: That is the curved edge. ::: Found a length.
 ~plan Halve the diameter, then halve the circle.
+>> [[geo auto 170 170 | circ 0,0 3 | part 3,0 2.963,0.469 2.853,0.927 2.673,1.362 2.427,1.763 2.121,2.121 1.763,2.427 1.362,2.673 0.927,2.853 0.469,2.963 0,3 -0.469,2.963 -0.927,2.853 -1.362,2.673 -1.763,2.427 -2.121,2.121 -2.427,1.763 -2.673,1.362 -2.853,0.927 -2.963,0.469 -3,0 | seg 0,0 3,0 | side 0,0 3,0 6 m]] || The table is half of a full circle of radius $6$ m.
 >> $\dfrac12 \times 3.14 \times 6^2 = 56.52$ m² || Work it out.
 ~rule Area of a circle | half of $r = 6$
 ~check A $12$ by $6$ rectangle of area $72$ holds it.
@@ -50,6 +53,7 @@ A ring is a circle of radius $5$ cm with a circle of radius $3$ cm cut from the 
 - $106.76$ cm² :: The hole is removed. ::: Added the areas.
 - $78.5$ cm² :: That is the whole disc. ::: Ignored the hole.
 ~plan Big area minus small area.
+>> [[geo auto 180 180 | part 5,0 4.938,0.782 4.755,1.545 4.455,2.27 4.045,2.939 3.536,3.536 2.939,4.045 2.27,4.455 1.545,4.755 0.782,4.938 0,5 -0.782,4.938 -1.545,4.755 -2.27,4.455 -2.939,4.045 -3.536,3.536 -4.045,2.939 -4.455,2.27 -4.755,1.545 -4.938,0.782 -5,0 -4.938,-0.782 -4.755,-1.545 -4.455,-2.27 -4.045,-2.939 -3.536,-3.536 -2.939,-4.045 -2.27,-4.455 -1.545,-4.755 -0.782,-4.938 0,-5 0.782,-4.938 1.545,-4.755 2.27,-4.455 2.939,-4.045 3.536,-3.536 4.045,-2.939 4.455,-2.27 4.755,-1.545 4.938,-0.782 5,0 3,0 2.963,-0.469 2.853,-0.927 2.673,-1.362 2.427,-1.763 2.121,-2.121 1.763,-2.427 1.362,-2.673 0.927,-2.853 0.469,-2.963 0,-3 -0.469,-2.963 -0.927,-2.853 -1.362,-2.673 -1.763,-2.427 -2.121,-2.121 -2.427,-1.763 -2.673,-1.362 -2.853,-0.927 -2.963,-0.469 -3,0 -2.963,0.469 -2.853,0.927 -2.673,1.362 -2.427,1.763 -2.121,2.121 -1.763,2.427 -1.362,2.673 -0.927,2.853 -0.469,2.963 0,3 0.469,2.963 0.927,2.853 1.362,2.673 1.763,2.427 2.121,2.121 2.427,1.763 2.673,1.362 2.853,0.927 2.963,0.469 3,0 | circ 0,0 5 | circ 0,0 3 | dot 0,0 | seg 0,0 3,0 | side 0,0 3,0 3 cm | seg 0,0 0,5 | tag 0,4 w 5 cm]] || The ring is the large circle without the small one.
 >> $3.14 \times 25 - 3.14 \times 9 = 50.24$ cm² || Subtract the hole.
 ~rule Composite area | outer circle minus inner circle
 ~check $3.14 \times 16 = 50.24$ as well.
@@ -67,6 +71,7 @@ A measuring wheel travels $31.4$ m in $20$ full turns.
 ?? abs(31.4/20-1.57)<1e-9
 (b) [2] Find the diameter of the wheel.
 ~plan One turn is one circumference.
+>> [[geo auto 160 160 | circ 0,0 3 | dot 0,0 | seg -3,0 3,0 | side 3,0 -3,0 d | tag 0,3 n 1.57 m around]] || One turn is one circumference. Let $d$ be the diameter.
 >> $d = 1.57 \div 3.14$ || Divide by $\pi$. || M1
 >> $0.5$ m || Work it out. || A1
 ~rule Circumference | $C = 1.57$
@@ -114,6 +119,7 @@ The floor of a room has the L shape shown.
 
 (a) [3] Find the floor area.
 ~plan Split the shape into two rectangles.
+>> [[geo auto 190 180 | poly 0,0 9,0 9,5 0,5 | part 0,5 4,5 4,9 0,9 | name 4.5,2.5 9 × 5 | name 2,7 4 × 4]] || Cut the L into two rectangles.
 >> $9 \times 5 = 45$ || Bottom rectangle. || M1
 >> $4 \times 4 = 16$ || Top rectangle. || M1
 >> $61$ m² || Add them. || A1
@@ -164,6 +170,7 @@ A window is a rectangle $1.2$ m wide and $1.5$ m tall with a semicircle on top.
 
 (a) [3] Find the area of glass.
 ~plan Add the rectangle and half a circle of radius $0.6$.
+>> [[geo auto 170 220 | poly 0,0 2.4,0 2.4,3 0,3 | part 2.4,3 2.385,3.188 2.341,3.371 2.269,3.545 2.171,3.705 2.049,3.849 1.905,3.971 1.745,4.069 1.571,4.141 1.388,4.185 1.2,4.2 1.012,4.185 0.829,4.141 0.655,4.069 0.495,3.971 0.351,3.849 0.229,3.705 0.131,3.545 0.059,3.371 0.015,3.188 0,3 | name 1.2,1.5 1.2 × 1.5 | seg 1.2,3 2.4,3 | tag 1.8,3 n 0.6 m]] || Split the window. The radius is half of $1.2$ m.
 >> $1.2 \times 1.5 = 1.8$ || Rectangle part. || M1
 >> $\dfrac12 \times 3.14 \times 0.6^2 = 0.5652$ || Semicircle part. || M1
 >> $2.3652$ m² || Add them. || A1

@@ -58,6 +58,7 @@ A rectangle has length $3w + 1$ and width $w$.
 
 (a) [2] Write and simplify an expression for its perimeter.
 ~plan The perimeter goes round all four sides, two of each kind.
+>> [[geo auto 230 150 | poly 0,0 7,0 7,3 0,3 | side 7,0 0,0 3w + 1 | side 7,3 7,0 w | side 0,3 7,3 3w + 1 | side 0,0 0,3 w]] || Label all four sides and go once around.
 >> $2(3w + 1) + 2w$ || Add two lengths and two widths. || M1
 ~rule Perimeter of a rectangle | $l = 3w + 1$
 >> $8w + 2$ || Expand and combine the $w$ terms. || A1
@@ -338,6 +339,7 @@ Maya saves $\dfrac{2}{5}$ of her money, which is $\$34$.
 
 (a) [2] Write and solve an equation for her total money $m$.
 ~plan Two fifths of the unknown total equals the amount saved.
+>> [[geo auto 290 100 | part 0,0 2.2,0 2.2,1.2 0,1.2 | name 1.1,0.6 17 | part 2.2,0 4.4,0 4.4,1.2 2.2,1.2 | name 3.3,0.6 17 | poly 4.4,0 6.6,0 6.6,1.2 4.4,1.2 | poly 6.6,0 8.8,0 8.8,1.2 6.6,1.2 | poly 8.8,0 11,0 11,1.2 8.8,1.2 | dim 0,1.2 4.4,1.2 34 | dim 11,0 0,0 m | seg 2.2,2.49 2.2,2.49 | seg 5.5,-1.29 5.5,-1.29]] || Two of the five equal parts make $34$.
 >> $\dfrac25 m = 34$ || Write the sentence as an equation. || M1
 >> $m = 85$ || Multiply both sides by $\dfrac52$. || A1
 ~rule Reciprocal | of $\dfrac25$
@@ -432,6 +434,7 @@ A taxi charges $\$4.50$ to start and $\$1.80$ for each kilometer. A ride costs $
 
 (a) [3] Write and solve an equation for the distance $d$ in kilometers.
 ~plan The total is the start fee plus the rate times the distance.
+>> [[geo auto 290 90 | poly 0,0 3,0 3,1.2 0,1.2 | name 1.5,0.6 4.50 | part 3,0 10.5,0 10.5,1.2 3,1.2 | name 6.75,0.6 1.80 × d | dim 0,1.2 10.5,1.2 18.90 | seg 5.25,2.431 5.25,2.431]] || The fare is the starting charge and the charge for distance.
 >> $4.50 + 1.80d = 18.90$ || Write the cost as an equation. || M1
 >> $1.80d = 14.40$ || Subtract the start fee. || M1
 ~rule Balancing an equation | subtract $4.50$
@@ -487,6 +490,7 @@ Sam buys $4$ equal tickets and pays a $\$3$ booking fee. The total is $\$47$. Wh
 - $3p + 4 = 47$ :: Four tickets cost $4p$. ::: Swapped the number of tickets with the fee.
 - $4p - 3 = 47$ :: A fee is added. ::: Subtracted the fee.
 ~plan Ask which cost repeats and which happens only once.
+>> [[geo auto 290 90 | part 0,0 2.4,0 2.4,1.2 0,1.2 | name 1.2,0.6 p | poly 2.4,0 4.8,0 4.8,1.2 2.4,1.2 | name 3.6,0.6 p | poly 4.8,0 7.2,0 7.2,1.2 4.8,1.2 | name 6,0.6 p | poly 7.2,0 9.6,0 9.6,1.2 7.2,1.2 | name 8.4,0.6 p | poly 9.6,0 10.8,0 10.8,1.2 9.6,1.2 | name 10.2,0.6 3 | dim 0,1.2 10.8,1.2 47 | seg 5.4,2.466 5.4,2.466]] || Four equal prices and the fee make the total.
 >> $4p + 3 = 47$ || Add the once-only fee to the four tickets.
 ~skip rule: this models the story
 ~check At $\$11$ a ticket the total is $44 + 3 = 47$.
@@ -505,6 +509,7 @@ In the equation $25 - 1.5w = 10$, a tank starts with $25$ liters. What can $w$ s
 @@frq Basic | Consecutive steps
 (a) [3] Three friends share a bill equally, and each adds a $\$2$ tip. Each pays $\$13$. Write and solve an equation for the bill $b$.
 ~plan Each person pays a third of the bill plus a tip.
+>> [[geo auto 290 90 | part 0,0 5.5,0 5.5,1.2 0,1.2 | name 2.75,0.6 b ÷ 3 | poly 5.5,0 7.1,0 7.1,1.2 5.5,1.2 | name 6.3,0.6 2 | name -1.95,0.6 one friend | dim 0,1.2 7.1,1.2 13 | seg 3.55,2.409 3.55,2.409]] || Each payment is one third of the bill and the tip.
 >> $\dfrac{b}{3} + 2 = 13$ || Write one person's payment. || M1
 >> $\dfrac{b}{3} = 11$ || Subtract the tip. || M1
 ~rule Balancing an equation | subtract $2$
@@ -526,6 +531,7 @@ The length of a rectangle is $5$ cm more than its width. The perimeter is $58$ c
 
 (a) [3] Find the width.
 ~plan Name the width $w$, write the length from it, and use the perimeter.
+>> [[geo auto 230 150 | poly 0,0 7,0 7,4 0,4 | side 7,0 0,0 w + 5 | side 7,4 7,0 w | side 0,4 7,4 w + 5 | side 0,0 0,4 w | name 3.5,2 perimeter 58]] || Label all four sides and go once around.
 >> $2w + 2(w + 5) = 58$ || Let $w$ be the width and add all four sides. || M1
 ~rule Perimeter of a rectangle | $l = w + 5$
 >> $4w + 10 = 58$ || Expand and combine. || M1
@@ -536,6 +542,7 @@ The length of a rectangle is $5$ cm more than its width. The perimeter is $58$ c
 ?? 2*12+2*17==58
 (b) [2] Find the area.
 ~plan Use the two side lengths found.
+>> [[geo auto 230 170 | poly 0,0 17,0 17,12 0,12 | side 17,0 0,0 17 cm | side 17,12 17,0 12 cm]] || Write the lengths that were found on the rectangle.
 >> $12 \times 17$ || Multiply width by length. || M1
 ~rule Area of a rectangle | $w = 12$, $l = 17$
 >> $204$ cm² || Work out the product. || A1

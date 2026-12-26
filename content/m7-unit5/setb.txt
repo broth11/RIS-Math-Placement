@@ -39,6 +39,7 @@ A line has slope $\dfrac35$. Between two points it rises $12$ units. How far doe
 - $14$ :: Keep the ratio by multiplying. ::: Added $2$ to $12$.
 - $60$ :: That is $12 \times 5$, which still needs dividing by $3$. ::: Stopped early.
 ~plan Let $r$ be the run, and set rise over run equal to the slope.
+>> [[geo auto 230 150 | poly 0,0 20,0 20,12 | side 20,0 0,0 r | side 20,12 20,0 12 | rt 20,0 0,0 20,12 | name 7,7.6 slope 3/5]]
 >> $\dfrac{12}{r} = \dfrac35$, so $r = 20$ || Solve for the run $r$.
 ~rule Slope | rise $12$ over run $r$
 ~check $20$ is four lots of $5$, and $12$ is four lots of $3$.
@@ -78,6 +79,7 @@ The points $(2, 5)$, $(6, 15)$ and $(8, 21)$ are plotted.
 
 (a) [2] Do the three points come from a proportional relationship? Explain.
 ~plan Compare the quotient of the coordinates at each point.
+>> [[plot -0.5 10 -2 26 | grid | step 1 5 | fn 2.5*x ; 0 9.6 | dots 2,5 6,15 | pt 8,21 nw (8, 21)]] || The line through the origin and the first two points misses the third.
 >> $\dfrac52 = 2.5,\; \dfrac{15}{6} = 2.5,\; \dfrac{21}{8} = 2.625$ || Divide $y$ by $x$ at each point. || M1
 >> No, since the third quotient differs || State why. || R1
 ~rule Proportional relationship | one constant $k$ is needed
@@ -97,6 +99,7 @@ A $250$ g serving of yogurt has $9$ g of protein.
 
 (a) [2] How much protein is in $600$ g?
 ~plan Keep protein over yogurt on both sides.
+>> [[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 5,-0.18 5,0.18 | seg 5,1.02 5,1.38 | name 5,1.9 9 | name 5,-0.7 250 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 x | name 12,-0.7 600 | name -2.37,1.2 protein (g) | name -2.37,0 yogurt (g)]]
 >> $\dfrac{9}{250} = \dfrac{x}{600}$ || Write the proportion with $x$ for the protein. || M1
 >> $x = 21.6$ g || Multiply both sides by $600$. || A1
 ~rule Multiplying both sides | $c = 600$
@@ -116,6 +119,7 @@ A ski run drops $45$ m over a horizontal distance of $180$ m, at a steady angle.
 
 (a) [2] Find the slope, going downhill from left to right.
 ~plan A drop is a negative rise.
+>> [[geo auto 260 120 | poly 0,0 180,0 0,45 | side 0,0 0,45 45 m | side 180,0 0,0 180 m | rt 0,0 180,0 0,45]] || The run goes down from left to right, so the rise is negative.
 >> $\dfrac{-45}{180}$ || Put the change in height over the horizontal change. || M1
 ~rule Slope | rise $-45$ over run $180$
 >> $-0.25$ || Reduce the fraction. || A1
@@ -183,6 +187,7 @@ A download has $84$ MB after $6$ seconds and $196$ MB after $14$ seconds. It beg
 
 (a) [2] Find the slope of the graph of size against time.
 ~plan Divide the change in size by the change in time.
+>> [[plot -1 17 -15 235 | step 2 50 | fn 14*x ; 0 16 | guide 6,84 14,84 | guide 14,84 14,196 | tag 10,84 s 8 | tag 14,140 e 112 | pt 6,84 nw (6, 84) | pt 14,196 nw (14, 196) | xl time (s) | yl size (MB)]] || Eight seconds across, $112$ MB up.
 >> $\dfrac{196 - 84}{14 - 6}$ || Treat the readings as points. || M1
 ~rule Slope | $(6, 84)$ and $(14, 196)$
 >> $14$ MB per second || Reduce the fraction. || A1

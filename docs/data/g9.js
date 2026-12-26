@@ -101,6 +101,10 @@ window.UNITS.g9={
        "p": "Find the area of the triangle first, then multiply by the length."
       },
       {
+       "f": "[[geo auto 200 150 | poly 0,0 6,0 0,4 | side 6,0 0,0 6 m | rt 0,0 6,0 0,4 | side 0,0 0,4 4 m]]",
+       "c": "Look at the end first. It is a right triangle, and the volume is its area times the length."
+      },
+      {
        "w": "$\\dfrac12 \\times 6 \\times 4 \\times 10 = 120$ m³",
        "r": "Multiply the end area by the length.",
        "rules": [
@@ -151,6 +155,10 @@ window.UNITS.g9={
      "sol": [
       {
        "p": "Volume is base area times height, so divide."
+      },
+      {
+       "f": "[[solid box 5 5 6 | h h | cap base area 25 cm²]]",
+       "c": "The volume is the base area times the height $h$."
       },
       {
        "w": "$150 \\div 25 = 6$ cm",
@@ -247,6 +255,10 @@ window.UNITS.g9={
          "p": "The front triangle is the base of the prism."
         },
         {
+         "f": "[[geo auto 170 140 | poly 0,0 2,0 0,1.5 | side 2,0 0,0 2 m | side 0,0 0,1.5 1.5 m | rt 0,0 2,0 0,1.5]]",
+         "c": "The front of the tent is the base of the prism."
+        },
+        {
          "w": "$\\dfrac12 \\times 2 \\times 1.5 \\times 3$",
          "r": "Area of the triangle times the length.",
          "m": "M1"
@@ -311,6 +323,10 @@ window.UNITS.g9={
        "sol": [
         {
          "p": "Count how many cubes fit along each edge, using whole cubes only."
+        },
+        {
+         "f": "[[geo auto 230 180 | plain 0,0 12,0 12,9 0,9 | poly 0,0 2,0 2,2 0,2 | poly 0,2 2,2 2,4 0,4 | poly 0,4 2,4 2,6 0,6 | poly 0,6 2,6 2,8 0,8 | poly 2,0 4,0 4,2 2,2 | poly 2,2 4,2 4,4 2,4 | poly 2,4 4,4 4,6 2,6 | poly 2,6 4,6 4,8 2,8 | poly 4,0 6,0 6,2 4,2 | poly 4,2 6,2 6,4 4,4 | poly 4,4 6,4 6,6 4,6 | poly 4,6 6,6 6,8 4,8 | poly 6,0 8,0 8,2 6,2 | poly 6,2 8,2 8,4 6,4 | poly 6,4 8,4 8,6 6,6 | poly 6,6 8,6 8,8 6,8 | poly 8,0 10,0 10,2 8,2 | poly 8,2 10,2 10,4 8,4 | poly 8,4 10,4 10,6 8,6 | poly 8,6 10,6 10,8 8,8 | poly 10,0 12,0 12,2 10,2 | poly 10,2 12,2 12,4 10,4 | poly 10,4 12,4 12,6 10,6 | poly 10,6 12,6 12,8 10,8 | side 12,0 0,0 12 cm | side 12,9 12,0 9 cm]]",
+         "c": "The box from above. A strip $1$ cm wide is left over."
         },
         {
          "w": "$12 \\div 2 = 6$ and $8 \\div 2 = 4$",
@@ -411,6 +427,10 @@ window.UNITS.g9={
        "p": "There are three pairs of equal faces."
       },
       {
+       "f": "[[geo auto 280 230 | part 0,0 4,0 4,3 0,3 | name 2,1.5 12 | poly 0,3 4,3 4,5 0,5 | name 2,4 8 | poly 0,-2 4,-2 4,0 0,0 | name 2,-1 8 | poly -2,0 0,0 0,3 -2,3 | name -1,1.5 6 | poly 4,0 6,0 6,3 4,3 | name 5,1.5 6 | poly 0,5 4,5 4,8 0,8 | name 2,6.5 12 | side 4,-2 0,-2 4 cm | side 4,0 4,-2 2 cm | side -2,0 -2,3 3 cm]]",
+       "c": "Unfold the box. Opposite faces are equal."
+      },
+      {
        "w": "$2 \\times (4 \\times 3 + 4 \\times 2 + 3 \\times 2) = 52$ cm²",
        "r": "Double the three different faces.",
        "rules": [
@@ -461,6 +481,10 @@ window.UNITS.g9={
      "sol": [
       {
        "p": "All six faces are squares of the same size."
+      },
+      {
+       "f": "[[geo auto 230 260 | part 0,0 7,0 7,7 0,7 | name 3.5,3.5 49 | poly 0,7 7,7 7,14 0,14 | name 3.5,10.5 49 | poly 0,-7 7,-7 7,0 0,0 | name 3.5,-3.5 49 | poly -7,0 0,0 0,7 -7,7 | name -3.5,3.5 49 | poly 7,0 14,0 14,7 7,7 | name 10.5,3.5 49 | poly 0,14 7,14 7,21 0,21 | name 3.5,17.5 49 | side 7,-7 0,-7 7 cm | side 7,0 7,-7 7 cm | side -7,0 -7,7 7 cm]]",
+       "c": "Unfold the cube into six equal squares."
       },
       {
        "w": "$6 \\times 7^2 = 294$ cm²",
@@ -515,6 +539,10 @@ window.UNITS.g9={
        "p": "Add two triangles and three rectangles."
       },
       {
+       "f": "[[geo auto 240 250 | poly 0,0 4,0 4,10 0,10 | part 4,0 7,0 7,10 4,10 | poly 7,0 12,0 12,10 7,10 | poly 4,10 7,10 4,14 | poly 4,0 7,0 4,-4 | rt 4,10 7,10 4,14 | rt 4,0 7,0 4,-4 | side 4,0 0,0 4 cm | side 12,0 7,0 5 cm | side 0,0 0,10 10 cm | side 4,14 7,10 5 cm | name 2,5 4 × 10 | name 5.5,5 3 × 10 | name 9.5,5 5 × 10]]",
+       "c": "Unfold the prism into two triangles and three rectangles."
+      },
+      {
        "w": "$2 \\times 6 + (3 + 4 + 5) \\times 10 = 132$ cm²",
        "r": "Add ends and sides.",
        "rules": [
@@ -546,6 +574,10 @@ window.UNITS.g9={
        "sol": [
         {
          "p": "Find one face of each kind, then double."
+        },
+        {
+         "f": "[[geo auto 280 230 | part 0,0 10,0 10,6 0,6 | name 5,3 60 | poly 0,6 10,6 10,11 0,11 | name 5,8.5 50 | poly 0,-5 10,-5 10,0 0,0 | name 5,-2.5 50 | poly -5,0 0,0 0,6 -5,6 | name -2.5,3 30 | poly 10,0 15,0 15,6 10,6 | name 12.5,3 30 | poly 0,11 10,11 10,17 0,17 | name 5,14 60 | side 10,-5 0,-5 10 cm | side 10,0 10,-5 5 cm | side -5,0 -5,6 6 cm]]",
+         "c": "Unfold the box. Opposite faces are equal."
         },
         {
          "w": "$10 \\times 6 + 10 \\times 5 + 6 \\times 5 = 140$",
@@ -593,6 +625,10 @@ window.UNITS.g9={
        "sol": [
         {
          "p": "Add four walls and a ceiling, then take away the door."
+        },
+        {
+         "f": "[[geo auto 280 230 | part 0,0 5,0 5,4 0,4 | name 2.5,2 ceiling 5 × 4 | poly 0,4 5,4 5,7 0,7 | name 2.5,5.5 5 × 3 | poly 0,-3 5,-3 5,0 0,0 | name 2.5,-1.5 5 × 3 | poly -3,0 0,0 0,4 -3,4 | name -1.5,2 4 × 3 | poly 5,0 8,0 8,4 5,4 | name 6.5,2 4 × 3 | side 5,-3 0,-3 5 m | side 5,0 5,-3 3 m | side -3,0 -3,4 4 m]]",
+         "c": "The ceiling and the four walls. The floor is left out."
         },
         {
          "w": "$2 \\times (5 + 4) \\times 3 = 54$",
@@ -659,6 +695,10 @@ window.UNITS.g9={
        "sol": [
         {
          "p": "Two triangles and three rectangles make the faces."
+        },
+        {
+         "f": "[[geo auto 300 220 | poly 0,0 12,0 12,7 0,7 | part 12,0 21,0 21,7 12,7 | poly 21,0 36,0 36,7 21,7 | poly 12,7 21,7 12,19 | poly 12,0 21,0 12,-12 | rt 12,7 21,7 12,19 | rt 12,0 21,0 12,-12 | side 12,0 0,0 12 cm | side 36,0 21,0 15 cm | side 0,0 0,7 7 cm | side 12,19 21,7 15 cm | name 6,3.5 12 × 7 | name 16.5,3.5 9 × 7 | name 28.5,3.5 15 × 7]]",
+         "c": "Unfold the prism into two triangles and three rectangles."
         },
         {
          "w": "$2 \\times \\dfrac12 \\times 9 \\times 12 = 108$",
@@ -767,6 +807,10 @@ window.UNITS.g9={
        "p": "Add the square base and four triangles."
       },
       {
+       "f": "[[geo auto 220 220 | part 0,0 6,0 6,6 0,6 | poly 0,0 6,0 3,-5 | poly 6,0 6,6 11,3 | poly 6,6 0,6 3,11 | poly 0,6 0,0 -5,3 | dash 6,3 11,3 | rt 6,3 6,6 11,3 | side 11,3 6,3 5 cm | side 6,6 0,6 6 cm]]",
+       "c": "Unfold the pyramid into one square and four equal triangles."
+      },
+      {
        "w": "$6^2 + 4 \\times \\dfrac12 \\times 6 \\times 5 = 96$ cm²",
        "r": "Add the faces.",
        "rules": [
@@ -817,6 +861,10 @@ window.UNITS.g9={
      "sol": [
       {
        "p": "Lateral means the sides only."
+      },
+      {
+       "f": "[[geo auto 220 220 | plain 0,0 10,0 10,10 0,10 | poly 0,0 10,0 5,-8 | poly 10,0 10,10 18,5 | poly 10,10 0,10 5,18 | poly 0,10 0,0 -8,5 | dash 10,5 18,5 | rt 10,5 10,10 18,5 | side 18,5 10,5 8 m | side 10,10 0,10 10 m]]",
+       "c": "Only the four shaded triangles count."
       },
       {
        "w": "$4 \\times \\dfrac12 \\times 10 \\times 8 = 160$ m²",
@@ -871,6 +919,10 @@ window.UNITS.g9={
        "p": "One triangle stands on each side of the base."
       },
       {
+       "f": "[[geo auto 190 170 | dash 4,0 2,1.212 | seg 4,0 0,5.5 | dash 2,1.212 -2,1.212 | dash 2,1.212 0,5.5 | dash -2,1.212 -4,0 | dash -2,1.212 0,5.5 | seg -4,0 -2,-1.212 | seg -4,0 0,5.5 | seg -2,-1.212 2,-1.212 | seg -2,-1.212 0,5.5 | seg 2,-1.212 4,0 | seg 2,-1.212 0,5.5]]",
+       "c": "Each side of the hexagon is the base of one triangle."
+      },
+      {
        "w": "A hexagon has $6$ sides, so $6$ triangles",
        "r": "Count the sides.",
        "rules": [
@@ -902,6 +954,10 @@ window.UNITS.g9={
        "sol": [
         {
          "p": "Find the base, then the four triangles."
+        },
+        {
+         "f": "[[geo auto 220 220 | part 0,0 8,0 8,8 0,8 | poly 0,0 8,0 4,-9 | poly 8,0 8,8 17,4 | poly 8,8 0,8 4,17 | poly 0,8 0,0 -9,4 | dash 8,4 17,4 | rt 8,4 8,8 17,4 | tag 17,4 e 9 cm | side 8,8 0,8 8 cm]]",
+         "c": "Unfold the pyramid into one square and four equal triangles."
         },
         {
          "w": "$8^2 = 64$",
@@ -949,6 +1005,10 @@ window.UNITS.g9={
        "sol": [
         {
          "p": "Only the four triangles are covered."
+        },
+        {
+         "f": "[[geo auto 220 220 | plain 0,0 4,0 4,4 0,4 | poly 0,0 4,0 2,-3.5 | poly 4,0 4,4 7.5,2 | poly 4,4 0,4 2,7.5 | poly 0,4 0,0 -3.5,2 | dash 4,2 7.5,2 | rt 4,2 4,4 7.5,2 | tag 7.5,2 e 3.5 m | side 4,4 0,4 4 m]]",
+         "c": "The roof is the four shaded triangles only."
         },
         {
          "w": "$4 \\times \\dfrac12 \\times 4 \\times 3.5$",
@@ -1012,6 +1072,10 @@ window.UNITS.g9={
          "p": "Take the base away from the total."
         },
         {
+         "f": "[[geo auto 220 220 | part 0,0 6,0 6,6 0,6 | poly 0,0 6,0 3,-9 | poly 6,0 6,6 15,3 | poly 6,6 0,6 3,15 | poly 0,6 0,0 -9,3 | dash 6,3 15,3 | rt 6,3 6,6 15,3 | tag 15,3 e ? | side 6,6 0,6 6 cm]]",
+         "c": "The total area is the square and the four triangles."
+        },
+        {
          "w": "$144 - 36$",
          "r": "Subtract the base area.",
          "m": "M1"
@@ -1047,6 +1111,10 @@ window.UNITS.g9={
          "w": "$108 \\div 4 = 27$",
          "r": "Area of one triangle.",
          "m": "M1"
+        },
+        {
+         "f": "[[geo auto 170 200 | poly 0,0 6,0 3,9 | side 6,0 0,0 6 cm | dash 3,0 3,9 | rt 3,0 6,0 3,9 | side 3,9 3,0 ? | name 3.9,2 27 cm²]]",
+         "c": "One of the four triangles. Its height is the slant height."
         },
         {
          "w": "$27 \\div 3 = 9$ cm",
@@ -1225,6 +1293,10 @@ window.UNITS.g9={
        "p": "A pyramid is a third of its prism."
       },
       {
+       "f": "[[solid box 5 5 6 | cap 240 cm³ | pyr 5 6 | cap ?]]",
+       "c": "The pyramid fits inside the prism and fills one third of it."
+      },
+      {
        "w": "$240 \\div 3 = 80$ cm³",
        "r": "Divide by $3$.",
        "rules": [
@@ -1330,6 +1402,10 @@ window.UNITS.g9={
        "sol": [
         {
          "p": "The sand keeps its volume, now as a box."
+        },
+        {
+         "f": "[[solid box 8 5 1.5 | w 40 cm | d 25 cm | h ?]]",
+         "c": "The sand keeps its volume. Only the shape changes."
         },
         {
          "w": "$40 \\times 25 = 1000$",
@@ -1473,6 +1549,10 @@ window.UNITS.g9={
        "p": "Add two circles and the curved side."
       },
       {
+       "f": "[[geo auto 300 220 | part 0,0 18.85,0 18.85,5 0,5 | circ 5.655,-3 3 | circ 5.655,8 3 | side 0,0 0,5 5 cm | side 18.85,0 10.367,0 2π × 3 | dot 5.655,-3 | seg 5.655,-3 8.655,-3 | tag 8.655,-3 e 3 cm]]",
+       "c": "Unfold the cylinder. The width of the rectangle is the circumference."
+      },
+      {
        "w": "$2 \\times 3.14 \\times 9 + 2 \\times 3.14 \\times 3 \\times 5 = 150.72$ cm²",
        "r": "Add the parts.",
        "rules": [
@@ -1523,6 +1603,10 @@ window.UNITS.g9={
      "sol": [
       {
        "p": "The label unrolls into a rectangle."
+      },
+      {
+       "f": "[[geo auto 260 130 | part 0,0 25.1,0 25.1,10 0,10 | side 25.1,0 0,0 2π × 4 | side 0,0 0,10 10 cm]]",
+       "c": "Unroll the label. Its width is the circumference of the can."
       },
       {
        "w": "$2 \\times 3.14 \\times 4 \\times 10 = 251.2$ cm²",
@@ -1577,6 +1661,10 @@ window.UNITS.g9={
        "p": "Halve the diameter first."
       },
       {
+       "f": "[[geo auto 300 220 | part 0,0 31.416,0 31.416,4 0,4 | circ 9.425,-5 5 | circ 9.425,9 5 | side 0,0 0,4 4 m | side 31.416,0 17.279,0 π × 10 | dot 9.425,-5 | seg 9.425,-5 14.425,-5 | tag 14.425,-5 e 5 m]]",
+       "c": "Unfold the cylinder. The radius is half of $10$ m."
+      },
+      {
        "w": "$2 \\times 3.14 \\times 25 + 3.14 \\times 10 \\times 4 = 282.6$ m²",
        "r": "Ends plus side.",
        "rules": [
@@ -1608,6 +1696,10 @@ window.UNITS.g9={
        "sol": [
         {
          "p": "Find the ends and the side separately."
+        },
+        {
+         "f": "[[geo auto 300 220 | part 0,0 12.566,0 12.566,7 0,7 | circ 3.77,-2 2 | circ 3.77,9 2 | side 0,0 0,7 7 m | side 12.566,0 6.912,0 2π × 2 | dot 3.77,-2 | seg 3.77,-2 5.77,-2 | tag 5.77,-2 e 2 m]]",
+         "c": "Unfold the cylinder. The width of the rectangle is the circumference."
         },
         {
          "w": "$2 \\times 3.14 \\times 4 = 25.12$",
@@ -1657,6 +1749,10 @@ window.UNITS.g9={
          "p": "There is only one circle, the bottom."
         },
         {
+         "f": "[[geo auto 300 220 | part 0,0 125.664,0 125.664,50 0,50 | circ 37.699,-20 20 | side 0,0 0,50 50 cm | side 125.664,0 69.115,0 π × 40 | dot 37.699,-20 | seg 37.699,-20 57.699,-20 | tag 57.699,-20 e 20 cm]]",
+         "c": "Unfold the drum. There is one circle, because the top is open."
+        },
+        {
          "w": "$3.14 \\times 20^2 = 1256$",
          "r": "Area of the bottom.",
          "m": "M1"
@@ -1702,6 +1798,10 @@ window.UNITS.g9={
        "sol": [
         {
          "p": "One turn lays down the curved side."
+        },
+        {
+         "f": "[[geo auto 230 150 | part 0,0 1.5,0 1.5,1.884 0,1.884 | side 1.5,0 0,0 1.5 m | side 1.5,1.884 1.5,0 π × 0.6]]",
+         "c": "One turn covers a rectangle as long as the circumference."
         },
         {
          "w": "$3.14 \\times 0.6 \\times 1.5$",
@@ -1851,6 +1951,10 @@ window.UNITS.g9={
      "p": "Double one face of each size."
     },
     {
+     "f": "[[geo auto 280 230 | part 0,0 5,0 5,2 0,2 | name 2.5,1 10 | poly 0,2 5,2 5,5 0,5 | name 2.5,3.5 15 | poly 0,-3 5,-3 5,0 0,0 | name 2.5,-1.5 15 | poly -3,0 0,0 0,2 -3,2 | name -1.5,1 6 | poly 5,0 8,0 8,2 5,2 | name 6.5,1 6 | poly 0,5 5,5 5,7 0,7 | name 2.5,6 10 | side 5,-3 0,-3 5 m | side 5,0 5,-3 3 m | side -3,0 -3,2 2 m]]",
+     "c": "Unfold the box. Opposite faces are equal."
+    },
+    {
      "w": "$2 \\times (5 \\times 2 + 5 \\times 3 + 2 \\times 3) = 62$ m²",
      "r": "Add the three pairs.",
      "rules": [
@@ -1905,6 +2009,10 @@ window.UNITS.g9={
    "sol": [
     {
      "p": "Base plus four triangles."
+    },
+    {
+     "f": "[[geo auto 220 220 | part 0,0 4,0 4,4 0,4 | poly 0,0 4,0 2,-7 | poly 4,0 4,4 11,2 | poly 4,4 0,4 2,11 | poly 0,4 0,0 -7,2 | dash 4,2 11,2 | rt 4,2 4,4 11,2 | tag 11,2 e 7 cm | side 4,4 0,4 4 cm]]",
+     "c": "Unfold the pyramid into one square and four equal triangles."
     },
     {
      "w": "$4^2 + 4 \\times \\dfrac12 \\times 4 \\times 7 = 72$ cm²",
@@ -2019,6 +2127,10 @@ window.UNITS.g9={
      "p": "Two circles plus the side."
     },
     {
+     "f": "[[geo auto 300 220 | part 0,0 31.416,0 31.416,2 0,2 | circ 9.425,-5 5 | circ 9.425,7 5 | side 0,0 0,2 2 cm | side 31.416,0 17.279,0 2π × 5 | dot 9.425,-5 | seg 9.425,-5 14.425,-5 | tag 14.425,-5 e 5 cm]]",
+     "c": "Unfold the cylinder. The width of the rectangle is the circumference."
+    },
+    {
      "w": "$2 \\times 3.14 \\times 25 + 2 \\times 3.14 \\times 5 \\times 2 = 219.8$ cm²",
      "r": "Add the parts.",
      "rules": [
@@ -2126,6 +2238,10 @@ window.UNITS.g9={
        "p": "Add the three different faces, then double."
       },
       {
+       "f": "[[geo auto 230 260 | part 0,0 20,0 20,8 0,8 | name 10,4 160 | poly 0,8 20,8 20,38 0,38 | name 10,23 600 | poly 0,-30 20,-30 20,0 0,0 | name 10,-15 600 | poly -30,0 0,0 0,8 -30,8 | name -15,4 240 | poly 20,0 50,0 50,8 20,8 | name 35,4 240 | poly 0,38 20,38 20,46 0,46 | name 10,42 160 | side 20,-30 0,-30 20 cm | side 20,0 20,-30 30 cm | side -30,0 -30,8 8 cm]]",
+       "c": "Unfold the box. Opposite faces are equal."
+      },
+      {
        "w": "$20 \\times 8 + 20 \\times 30 + 8 \\times 30 = 1000$",
        "r": "One of each face.",
        "m": "M1"
@@ -2175,6 +2291,10 @@ window.UNITS.g9={
      "sol": [
       {
        "p": "Only the triangles use fabric."
+      },
+      {
+       "f": "[[geo auto 220 220 | plain 0,0 3,0 3,3 0,3 | poly 0,0 3,0 1.5,-2.5 | poly 3,0 3,3 5.5,1.5 | poly 3,3 0,3 1.5,5.5 | poly 0,3 0,0 -2.5,1.5 | dash 3,1.5 5.5,1.5 | rt 3,1.5 3,3 5.5,1.5 | side 5.5,1.5 3,1.5 2.5 m | side 3,3 0,3 3 m]]",
+       "c": "The fabric is the four shaded triangles only."
       },
       {
        "w": "$4 \\times \\dfrac12 \\times 3 \\times 2.5$",
@@ -2320,6 +2440,10 @@ window.UNITS.g9={
        "p": "Add the two lids and the curved side."
       },
       {
+       "f": "[[geo auto 300 220 | part 0,0 25.133,0 25.133,12 0,12 | circ 7.54,-4 4 | circ 7.54,16 4 | side 0,0 0,12 12 cm | side 25.133,0 13.823,0 2π × 4 | dot 7.54,-4 | seg 7.54,-4 11.54,-4 | tag 11.54,-4 e 4 cm]]",
+       "c": "Unfold the cylinder. The width of the rectangle is the circumference."
+      },
+      {
        "w": "$2 \\times 3.14 \\times 16 = 100.48$",
        "r": "Area of the lids.",
        "m": "M1"
@@ -2401,6 +2525,10 @@ window.UNITS.g9={
      "sol": [
       {
        "p": "Add the three different faces and double."
+      },
+      {
+       "f": "[[geo auto 280 230 | part 0,0 10,0 10,4 0,4 | name 5,2 40 | poly 0,4 10,4 10,10 0,10 | name 5,7 60 | poly 0,-6 10,-6 10,0 0,0 | name 5,-3 60 | poly -6,0 0,0 0,4 -6,4 | name -3,2 24 | poly 10,0 16,0 16,4 10,4 | name 13,2 24 | poly 0,10 10,10 10,14 0,14 | name 5,12 40 | side 10,-6 0,-6 10 cm | side 10,0 10,-6 6 cm | side -6,0 -6,4 4 cm]]",
+       "c": "Unfold the box. Opposite faces are equal."
       },
       {
        "w": "$40 + 60 + 24 = 124$",
@@ -2487,6 +2615,10 @@ window.UNITS.g9={
        "p": "Use the slant height for the triangles."
       },
       {
+       "f": "[[geo auto 220 220 | part 0,0 10,0 10,10 0,10 | poly 0,0 10,0 5,-13 | poly 10,0 10,10 23,5 | poly 10,10 0,10 5,23 | poly 0,10 0,0 -13,5 | dash 10,5 23,5 | rt 10,5 10,10 23,5 | tag 23,5 e 13 cm | side 10,10 0,10 10 cm]]",
+       "c": "Unfold the pyramid into one square and four equal triangles."
+      },
+      {
        "w": "$10^2 = 100$",
        "r": "Area of the base.",
        "m": "M1"
@@ -2558,6 +2690,10 @@ window.UNITS.g9={
    "sol": [
     {
      "p": "Divide the volume by the base area."
+    },
+    {
+     "f": "[[solid box 9 4 5 | w 9 cm | d 4 cm | h h]]",
+     "c": "Label the base. The height $h$ is not known."
     },
     {
      "w": "$180 \\div (9 \\times 4) = 5$ cm",
@@ -2672,6 +2808,10 @@ window.UNITS.g9={
      "p": "Find one triangle, then undo half of $6$ times the height."
     },
     {
+     "f": "[[geo auto 170 180 | poly 0,0 6,0 3,7 | side 6,0 0,0 6 m | dash 3,0 3,7 | rt 3,0 6,0 3,7 | side 3,7 3,0 ? | name 4,2 21 m²]]",
+     "c": "One of the four triangles has a quarter of the area."
+    },
+    {
      "w": "$84 \\div 4 = 21$ and $21 \\div 3 = 7$ m",
      "r": "Divide twice.",
      "rules": [
@@ -2726,6 +2866,10 @@ window.UNITS.g9={
    "sol": [
     {
      "p": "Undo the third, then the base."
+    },
+    {
+     "f": "[[solid pyr 5 6 | h h | cap base area 25 cm²]]",
+     "c": "Three pyramids like this fill a prism with the same base and height $h$."
     },
     {
      "w": "$50 \\times 3 \\div 25 = 6$ cm",
@@ -2784,6 +2928,10 @@ window.UNITS.g9={
      "p": "The side is circumference times height."
     },
     {
+     "f": "[[geo auto 260 130 | part 0,0 18.84,0 18.84,10 0,10 | side 18.84,0 0,0 2π × 3 | side 0,0 0,10 h | name 9.4,5 188.4 cm²]]",
+     "c": "Unroll the curved side into a rectangle. Its height is $h$."
+    },
+    {
      "w": "$188.4 \\div (2 \\times 3.14 \\times 3) = 10$ cm",
      "r": "Divide by the circumference.",
      "rules": [
@@ -2819,6 +2967,10 @@ window.UNITS.g9={
      "sol": [
       {
        "p": "The triangle is the base of the prism."
+      },
+      {
+       "f": "[[geo auto 170 150 | poly 0,0 4,0 0,3.5 | side 4,0 0,0 4 cm | side 0,0 0,3.5 3.5 cm | rt 0,0 4,0 0,3.5]]",
+       "c": "The end of the box is the base of the prism."
       },
       {
        "w": "$\\dfrac12 \\times 4 \\times 3.5 \\times 20$",
@@ -2891,6 +3043,10 @@ window.UNITS.g9={
        "p": "There is one bottom and two pairs of sides."
       },
       {
+       "f": "[[geo auto 280 230 | part 0,0 30,0 30,20 0,20 | name 15,10 600 | poly 0,20 30,20 30,30 0,30 | name 15,25 300 | poly 0,-10 30,-10 30,0 0,0 | name 15,-5 300 | poly -10,0 0,0 0,20 -10,20 | name -5,10 200 | poly 30,0 40,0 40,20 30,20 | name 35,10 200 | side 30,-10 0,-10 30 cm | side 30,0 30,-10 10 cm | side -10,0 -10,20 20 cm]]",
+       "c": "The net has a bottom and four sides, with no lid."
+      },
+      {
        "w": "$30 \\times 20 = 600$",
        "r": "Area of the bottom.",
        "m": "M1"
@@ -2942,6 +3098,10 @@ window.UNITS.g9={
        "p": "Remove the base from the total."
       },
       {
+       "f": "[[geo auto 220 220 | part 0,0 10,0 10,10 0,10 | poly 0,0 10,0 5,-6 | poly 10,0 10,10 16,5 | poly 10,10 0,10 5,16 | poly 0,10 0,0 -6,5 | dash 10,5 16,5 | rt 10,5 10,10 16,5 | side 16,5 10,5 ? | side 10,10 0,10 10 cm]]",
+       "c": "The total area is the square and the four triangles."
+      },
+      {
        "w": "$220 - 100$",
        "r": "Subtract the base.",
        "m": "M1"
@@ -2977,6 +3137,10 @@ window.UNITS.g9={
        "w": "$120 \\div 4 = 30$",
        "r": "One triangle.",
        "m": "M1"
+      },
+      {
+       "f": "[[geo auto 200 150 | poly 0,0 10,0 5,6 | side 10,0 0,0 10 cm | dash 5,0 5,6 | rt 5,0 10,0 5,6 | side 5,6 5,0 ? | name 6.5,1.6 30 cm²]]",
+       "c": "One of the four triangles. Its height is the slant height."
       },
       {
        "w": "$30 \\div 5 = 6$ cm",
@@ -3071,6 +3235,10 @@ window.UNITS.g9={
        "p": "Find both total surface areas."
       },
       {
+       "f": "[[geo auto 300 220 | part 0,0 18.85,0 18.85,8 0,8 | circ 5.655,-3 3 | circ 5.655,11 3 | side 0,0 0,8 8 cm | side 18.85,0 10.367,0 2π × 3 | dot 5.655,-3 | seg 5.655,-3 8.655,-3 | tag 8.655,-3 e 3 cm]]",
+       "c": "Unfold can A. Can B unfolds in the same way."
+      },
+      {
        "w": "$2 \\times 3.14 \\times 3 \\times (3 + 8) = 207.24$",
        "r": "Surface of can A.",
        "m": "M1"
@@ -3152,6 +3320,10 @@ window.UNITS.g9={
      "sol": [
       {
        "p": "Count one base and four sides."
+      },
+      {
+       "f": "[[geo auto 280 230 | part 0,0 50,0 50,20 0,20 | name 25,10 1000 | poly 0,20 50,20 50,50 0,50 | name 25,35 1500 | poly 0,-30 50,-30 50,0 0,0 | name 25,-15 1500 | poly -30,0 0,0 0,20 -30,20 | name -15,10 600 | poly 50,0 80,0 80,20 50,20 | name 65,10 600 | side 50,-30 0,-30 50 cm | side 50,0 50,-30 30 cm | side -30,0 -30,20 20 cm]]",
+       "c": "The net has a bottom and four sides, with no lid."
       },
       {
        "w": "$50 \\times 20 = 1000$",
@@ -3236,6 +3408,10 @@ window.UNITS.g9={
      "sol": [
       {
        "p": "Use the slant height on each triangle."
+      },
+      {
+       "f": "[[geo auto 220 220 | part 0,0 6,0 6,6 0,6 | poly 0,0 6,0 3,-5 | poly 6,0 6,6 11,3 | poly 6,6 0,6 3,11 | poly 0,6 0,0 -5,3 | dash 6,3 11,3 | rt 6,3 6,6 11,3 | side 11,3 6,3 5 cm | side 6,6 0,6 6 cm]]",
+       "c": "Unfold the pyramid into one square and four equal triangles."
       },
       {
        "w": "$36$",

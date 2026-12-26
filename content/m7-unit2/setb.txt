@@ -16,6 +16,7 @@ What number must be added to $-2\dfrac35$ to give $1$?
 - $-3\dfrac35$ :: A positive number is needed. ::: Gave the wrong sign.
 - $2\dfrac35$ :: That gives $0$. ::: Found the opposite only.
 ~plan Go from $-2\dfrac35$ up to zero, then one more.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −3 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 −2 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 −1 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 0 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 1 | seg 12,-0.15 12,0.15 | name 12,-0.65 2 | arr 0.96,0.75 9.6,0.75 | name 5.28,1.25 ? | dot 0.96,0 | name 0.96,-1.4 −2 3/5 | dot 9.6,0]] || The jump goes from $-2\frac35$ up to $1$.
 >> $1 - \left(-2\dfrac35\right) = 3\dfrac35$ || Subtract the start from the target.
 ~rule Subtracting a number | $a = 1$, $b = -2\dfrac35$
 ~check In decimals, going $3.6$ up from $-2.6$ arrives at one.
@@ -27,6 +28,7 @@ One city is at $-7.5^\circ$C and another at $-12^\circ$C. Which expression gives
 - $-7.5 - 12$ :: The second temperature is negative. ::: Dropped a negative sign.
 - $-7.5 + (-12)$ :: That is a total. ::: Added instead of finding a difference.
 ~plan A difference is the warmer value minus the colder one.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −13 | seg 1.714,-0.15 1.714,0.15 | name 1.714,-0.65 −12 | seg 3.429,-0.15 3.429,0.15 | name 3.429,-0.65 −11 | seg 5.143,-0.15 5.143,0.15 | name 5.143,-0.65 −10 | seg 6.857,-0.15 6.857,0.15 | name 6.857,-0.65 −9 | seg 8.571,-0.15 8.571,0.15 | name 8.571,-0.65 −8 | seg 10.286,-0.15 10.286,0.15 | name 10.286,-0.65 −7 | seg 12,-0.15 12,0.15 | name 12,-0.65 −6 | arr 1.714,0.75 9.429,0.75 | name 5.571,1.25 ? | dot 1.714,0 | dot 9.429,0]] || Count from the colder city up to the warmer one.
 >> $-7.5 - (-12) = 4.5$ || Subtract the colder temperature from the warmer.
 ~rule Subtracting a number | $a = -7.5$, $b = -12$
 ~check The colder city plus the gap equals the warmer reading.
@@ -67,6 +69,7 @@ A liquid is at $-3.75^\circ$C. It warms by $5.2^\circ$C and then cools by $2.6^\
 
 (a) [3] Find its temperature now.
 ~plan Warming adds and cooling adds a negative amount.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −4 | seg 2,-0.15 2,0.15 | name 2,-0.65 −3 | seg 4,-0.15 4,0.15 | name 4,-0.65 −2 | seg 6,-0.15 6,0.15 | name 6,-0.65 −1 | seg 8,-0.15 8,0.15 | name 8,-0.65 0 | seg 10,-0.15 10,0.15 | name 10,-0.65 1 | seg 12,-0.15 12,0.15 | name 12,-0.65 2 | arr 0.5,0.75 10.9,0.75 | name 5.7,1.25 +5.2 | arr 10.9,1.9 5.7,1.9 | name 8.3,2.4 −2.6 | dash 10.9,0.75 10.9,1.9 | dot 0.5,0]] || Warming goes right and cooling goes left.
 >> $-3.75 + 5.2 + (-2.6)$ || Write the changes as a signed sum. || M1
 >> $1.45 + (-2.6)$ || Add the warming first. || M1
 ~rule Adding with different signs | sizes $5.2$ and $3.75$
@@ -127,6 +130,7 @@ A submarine is at $-84.6$ m. It rises $7.2$ m each minute for $6$ minutes.
 
 (a) [2] Find its depth after the drill.
 ~plan Six equal rises added to the starting position.
+>> [[geo auto 190 190 | seg 0,-6.4 0,0.4 | dash -1.5,0 1.5,0 | tag -1.5,0 w surface 0 | dot 0,-6 | tag 0,-6 e −84.6 m | dot 0,-2.936 | tag 0,-2.936 e ? | arr -0.7,-6 -0.7,-2.936 | tag -0.7,-4.468 w 6 × 7.2]] || Rising moves the submarine toward the surface.
 >> $-84.6 + 6 \times 7.2$ || Add six rises to the start. || M1
 >> $-41.4$ m || Work out $43.2$ and combine. || A1
 ~rule Adding with different signs | sizes $84.6$ and $43.2$
@@ -149,6 +153,7 @@ $\dfrac{5}{6}$ of a cake is shared equally among $4$ friends.
 
 (a) [2] What fraction of the whole cake does each get?
 ~plan Dividing by four is taking a quarter.
+>> [[geo auto 190 150 | part 0,4.5 1,4.5 1,6 0,6 | poly 0,3 1,3 1,4.5 0,4.5 | poly 0,1.5 1,1.5 1,3 0,3 | poly 0,0 1,0 1,1.5 0,1.5 | part 1,4.5 2,4.5 2,6 1,6 | poly 1,3 2,3 2,4.5 1,4.5 | poly 1,1.5 2,1.5 2,3 1,3 | poly 1,0 2,0 2,1.5 1,1.5 | part 2,4.5 3,4.5 3,6 2,6 | poly 2,3 3,3 3,4.5 2,4.5 | poly 2,1.5 3,1.5 3,3 2,3 | poly 2,0 3,0 3,1.5 2,1.5 | part 3,4.5 4,4.5 4,6 3,6 | poly 3,3 4,3 4,4.5 3,4.5 | poly 3,1.5 4,1.5 4,3 3,3 | poly 3,0 4,0 4,1.5 3,1.5 | part 4,4.5 5,4.5 5,6 4,6 | poly 4,3 5,3 5,4.5 4,4.5 | poly 4,1.5 5,1.5 5,3 4,3 | poly 4,0 5,0 5,1.5 4,1.5 | poly 5,4.5 6,4.5 6,6 5,6 | plain 5,3 6,3 6,4.5 5,4.5 | plain 5,1.5 6,1.5 6,3 5,3 | plain 5,0 6,0 6,1.5 5,1.5 | dim 0,6 5,6 5/6 of the cake | dim 0,4.5 0,6 one share | seg 2.5,7.813 2.5,7.813 | seg -1.813,5.25 -1.813,5.25]] || Cut the $\frac56$ into $4$ equal rows. Each share is $5$ of the $24$ pieces.
 >> $\dfrac56 \div 4$ || Divide the shared part by the number of friends. || M1
 ~rule Dividing fractions | $4 = \dfrac41$
 >> $\dfrac{5}{24}$ || Multiply by $\dfrac14$. || A1

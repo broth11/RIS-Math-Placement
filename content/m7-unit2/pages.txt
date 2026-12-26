@@ -62,6 +62,7 @@ What is $\dfrac{5}{11}$ as a decimal?
 = $0.8\overline{3}$
 (b) [2] One plant is $\dfrac56$ m tall and another is $0.82$ m tall. Which is taller?
 ~plan Compare two decimals digit by digit.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0.80 | seg 2.4,-0.15 2.4,0.15 | seg 4.8,-0.15 4.8,0.15 | seg 7.2,-0.15 7.2,0.15 | seg 9.6,-0.15 9.6,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 0.85 | dot 4.8,0 | name 4.8,0.7 0.82 | dot 8,0 | name 8,0.7 5/6]] || Zoom in between $0.80$ and $0.85$.
 >> $0.833\ldots$ and $0.820$ || Write both to the same number of places. || M1
 >> The $\dfrac56$ m plant is taller || Compare the hundredths digits. || A1
 ~skip rule: this compares place values
@@ -96,6 +97,7 @@ What is $-4.6 + 1.9$?
 - $2.7$ :: The larger size is negative. ::: Dropped the sign.
 - $6.5$ :: The answer must be below $1.9$. ::: Added the sizes and lost the sign.
 ~plan The signs differ, so take the smaller size from the larger one.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −5 | seg 1,-0.15 1,0.15 | seg 2,-0.15 2,0.15 | name 2,-0.65 −4 | seg 3,-0.15 3,0.15 | seg 4,-0.15 4,0.15 | name 4,-0.65 −3 | seg 5,-0.15 5,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 −2 | seg 7,-0.15 7,0.15 | seg 8,-0.15 8,0.15 | name 8,-0.65 −1 | seg 9,-0.15 9,0.15 | seg 10,-0.15 10,0.15 | name 10,-0.65 0 | seg 11,-0.15 11,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 1 | arr 10,0.75 0.8,0.75 | name 5.4,1.25 −4.6 | arr 0.8,1.9 4.6,1.9 | name 2.7,2.4 +1.9 | dash 0.8,0.75 0.8,1.9]] || Go left $4.6$, then come back $1.9$.
 >> $4.6 - 1.9 = 2.7$, so the sum is $-2.7$ || Subtract the sizes and keep the sign of $-4.6$.
 ~rule Adding with different signs | sizes $4.6$ and $1.9$
 ~check Taking the $1.9$ away again from $-2.7$ returns the starting value $-4.6$.
@@ -107,6 +109,7 @@ What is $-\dfrac{3}{8} + \left(-\dfrac14\right)$?
 - $-\dfrac18$ :: The signs match, so the sizes add. ::: Subtracted the sizes.
 - $\dfrac58$ :: A sum of two negatives is negative. ::: Lost the sign.
 ~plan Use a common denominator, then add as two negative numbers.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −1 | seg 1.5,-0.15 1.5,0.15 | seg 3,-0.15 3,0.15 | seg 4.5,-0.15 4.5,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 −1/2 | seg 7.5,-0.15 7.5,0.15 | seg 9,-0.15 9,0.15 | seg 10.5,-0.15 10.5,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 0 | arr 12,0.75 7.5,0.75 | name 9.75,1.25 −3/8 | arr 7.5,1.9 4.5,1.9 | name 6,2.4 −2/8 | dash 7.5,0.75 7.5,1.9]] || Mark eighths. Both arrows go left.
 >> $-\dfrac38 + \left(-\dfrac28\right) = -\dfrac58$ || Write both fractions in eighths and add the sizes.
 ~rule Adding fractions | $c = 8$
 ~check On a ruler marked in eighths, three marks and two more make five.
@@ -118,6 +121,7 @@ If $a$ is positive, $b$ is negative and $|b| > a$, then $a + b$ is
 - zero :: That needs equal sizes. ::: Treated any two opposite signs as cancelling.
 - impossible to tell :: The sizes are compared in the question. ::: Did not use the information about the sizes.
 ~plan Try numbers that fit the description and see what sign appears.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | seg 1.333,-0.15 1.333,0.15 | seg 2.667,-0.15 2.667,0.15 | seg 4,-0.15 4,0.15 | seg 5.333,-0.15 5.333,0.15 | seg 6.667,-0.15 6.667,0.15 | seg 8,-0.15 8,0.15 | name 8,-0.65 0 | seg 9.333,-0.15 9.333,0.15 | seg 10.667,-0.15 10.667,0.15 | seg 12,-0.15 12,0.15 | arr 8,0.75 10.667,0.75 | name 9.333,1.25 a | arr 10.667,1.9 4,1.9 | name 7.333,2.4 b | dash 10.667,0.75 10.667,1.9]] || The arrow for $b$ is longer, so it goes past zero.
 >> $a = 2,\; b = -5$ gives $a + b = -3$ || Choose an example with $|b| > a$.
 ~rule Adding with different signs | the larger size is $|b|$
 ~check Another example, $1 + (-9) = -8$, agrees.
@@ -128,6 +132,7 @@ If $a$ is positive, $b$ is negative and $|b| > a$, then $a + b$ is
 ~plan Twelfths hold both sixths and quarters.
 >> $-\dfrac{10}{12} + \dfrac{3}{12}$ || Write both fractions with denominator $12$. || M1
 ~rule Equivalent fractions | $k = 2$ and $k = 3$
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −1 | seg 1,-0.15 1,0.15 | seg 2,-0.15 2,0.15 | seg 3,-0.15 3,0.15 | seg 4,-0.15 4,0.15 | seg 5,-0.15 5,0.15 | seg 6,-0.15 6,0.15 | seg 7,-0.15 7,0.15 | seg 8,-0.15 8,0.15 | seg 9,-0.15 9,0.15 | seg 10,-0.15 10,0.15 | seg 11,-0.15 11,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 0 | arr 12,0.75 2,0.75 | name 7,1.25 −10/12 | arr 2,1.9 5,1.9 | name 3.5,2.4 +3/12 | dash 2,0.75 2,1.9]] || Mark twelfths. Go left $10$, then come back $3$.
 >> $-\dfrac{7}{12}$ || Subtract the sizes and keep the negative sign. || A1
 ~rule Adding with different signs | sizes $\dfrac{10}{12}$ and $\dfrac{3}{12}$
 ~check $-\dfrac{7}{12}$ is between $-1$ and $0$, as it should be.
@@ -165,6 +170,7 @@ A tank is $\dfrac34$ full. Then $\dfrac{2}{3}$ of a tank is pumped out and $\dfr
 (a) [3] What fraction of the tank is full now?
 ~plan Pumping out is negative and pumping in is positive. Twelfths fit all three fractions.
 >> $\dfrac34 + \left(-\dfrac23\right) + \dfrac12$ || Write the three amounts as one sum. || M1
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 empty | seg 1,-0.15 1,0.15 | seg 2,-0.15 2,0.15 | seg 3,-0.15 3,0.15 | seg 4,-0.15 4,0.15 | seg 5,-0.15 5,0.15 | seg 6,-0.15 6,0.15 | seg 7,-0.15 7,0.15 | seg 8,-0.15 8,0.15 | seg 9,-0.15 9,0.15 | seg 10,-0.15 10,0.15 | seg 11,-0.15 11,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 full | arr 0,0.75 9,0.75 | name 4.5,1.25 9/12 | arr 9,1.9 1,1.9 | name 5,2.4 −8/12 | dash 9,0.75 9,1.9 | arr 1,3.05 7,3.05 | name 4,3.55 +6/12 | dash 1,1.9 1,3.05]] || Mark the tank in twelfths and follow the changes.
 >> $\dfrac{9}{12} - \dfrac{8}{12} + \dfrac{6}{12}$ || Change each fraction into twelfths. || M1
 ~rule Equivalent fractions | $k = 3, 4, 6$
 >> $\dfrac{7}{12}$ || Combine the numerators. || A1
@@ -189,6 +195,7 @@ What is $\dfrac25 - \dfrac{7}{10}$?
 - $-\dfrac{5}{5}$ :: Denominators are not subtracted. ::: Subtracted tops and bottoms separately.
 - $\dfrac{11}{10}$ :: This is a subtraction. ::: Added the fractions.
 ~plan Write both in tenths, then see which part is larger.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | seg 1.2,-0.15 1.2,0.15 | seg 2.4,-0.15 2.4,0.15 | seg 3.6,-0.15 3.6,0.15 | seg 4.8,-0.15 4.8,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 0 | seg 7.2,-0.15 7.2,0.15 | seg 8.4,-0.15 8.4,0.15 | seg 9.6,-0.15 9.6,0.15 | seg 10.8,-0.15 10.8,0.15 | seg 12,-0.15 12,0.15 | arr 6,0.75 10.8,0.75 | name 8.4,1.25 4/10 | arr 10.8,1.9 2.4,1.9 | name 6.6,2.4 −7/10 | dash 10.8,0.75 10.8,1.9]] || Mark tenths. The second arrow goes past zero.
 >> $\dfrac{4}{10} - \dfrac{7}{10} = -\dfrac{3}{10}$ || Subtract the numerators over tenths.
 ~rule Adding fractions | $c = 10$
 ~check In tenths this is three short plus seven forward, leaving four tenths.
@@ -212,6 +219,7 @@ What is $-1.2 - (-3.05)$?
 - $-1.85$ :: The positive size is larger. ::: Kept the sign of the first number.
 - $2.93$ :: Line up the decimal points. ::: Lined up the last digits instead.
 ~plan Change to addition of the opposite and line up the decimal points.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −1.5 | seg 1.714,-0.15 1.714,0.15 | name 1.714,-0.65 −1 | seg 3.429,-0.15 3.429,0.15 | name 3.429,-0.65 −0.5 | seg 5.143,-0.15 5.143,0.15 | name 5.143,-0.65 0 | seg 6.857,-0.15 6.857,0.15 | name 6.857,-0.65 0.5 | seg 8.571,-0.15 8.571,0.15 | name 8.571,-0.65 1 | seg 10.286,-0.15 10.286,0.15 | name 10.286,-0.65 1.5 | seg 12,-0.15 12,0.15 | name 12,-0.65 2 | arr 5.143,0.75 1.029,0.75 | name 3.086,1.25 −1.2 | arr 1.029,1.9 11.486,1.9 | name 6.257,2.4 +3.05 | dash 1.029,0.75 1.029,1.9]] || Subtracting a negative number goes to the right.
 >> $-1.20 + 3.05 = 1.85$ || Add the opposite of $-3.05$.
 ~rule Subtracting a number | $a = -1.2$, $b = -3.05$
 ~check Putting $-3.05$ back onto $1.85$ lands on the starting number.
@@ -239,6 +247,7 @@ A tin holds $2\dfrac14$ liters of paint. $\dfrac{5}{8}$ liter is used on a door 
 
 (a) [3] How much paint is left?
 ~plan Write the mixed number in eighths so that every amount uses the same unit.
+>> [[geo auto 300 90 | poly 0,0 3.25,0 3.25,1.2 0,1.2 | name 1.625,0.6 5/8 | poly 3.25,0 5.85,0 5.85,1.2 3.25,1.2 | name 4.55,0.6 4/8 | part 5.85,0 11.7,0 11.7,1.2 5.85,1.2 | name 8.775,0.6 ? | dim 0,1.2 11.7,1.2 18/8 liters | seg 5.85,2.526 5.85,2.526]] || The bar is all the paint. Take off the door and the window frame.
 >> $\dfrac{18}{8} - \dfrac{5}{8} - \dfrac{4}{8}$ || Change all three amounts into eighths. || M1
 ~rule Equivalent fractions | $2\dfrac14 = \dfrac94 = \dfrac{18}{8}$
 >> $\dfrac{9}{8}$ || Subtract the numerators. || M1
@@ -318,6 +327,7 @@ Which is equal to $\dfrac25 \div \left(-\dfrac{3}{7}\right)$?
 %% estimate
 (a) [2] $-2\dfrac12 \times 1\dfrac15$
 ~plan Change the mixed numbers to improper fractions before multiplying.
+>> [[geo auto 230 130 | poly 0,0 8,0 8,4 0,4 | part 8,0 10,0 10,4 8,4 | part 0,-1 8,-1 8,0 0,0 | poly 8,-1 10,-1 10,0 8,0 | side 8,4 10,4 1/2 | side 0,4 8,4 2 | side 0,0 0,4 1 | side 0,-1 0,0 1/5]] || The size of the product is the area of this rectangle, about $3$. One factor is negative, so the product is negative.
 >> $-\dfrac52 \times \dfrac65$ || Write each as an improper fraction. || M1
 >> $-3$ || Cancel the $5$ and the $2$. || A1
 ~rule Multiplying fractions | after cancelling

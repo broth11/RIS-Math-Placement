@@ -110,6 +110,7 @@ There are $36a + 24$ chairs set out in $12$ equal rows.
 
 (a) [2] Write the number of chairs in each row.
 ~plan Equal rows mean that $12$ is a factor of the total.
+>> [[area ? ? | 12 | 36a 24]] || Twelve rows make one side of the rectangle. The other side is the number in a row.
 >> $36a + 24 = 12(3a + 2)$ || Factor out $12$. || M1
 ~rule Greatest common factor | of $36$ and $24$
 >> $3a + 2$ || Read the bracket. || A1
@@ -129,6 +130,7 @@ The temperature falls $6.5^\circ$C to reach $-2^\circ$C.
 
 (a) [3] Write and solve an equation for the starting temperature $t$.
 ~plan The start minus the fall equals the end.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −4 | seg 1.2,-0.15 1.2,0.15 | name 1.2,-0.65 −3 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 −2 | seg 3.6,-0.15 3.6,0.15 | name 3.6,-0.65 −1 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 0 | seg 6,-0.15 6,0.15 | name 6,-0.65 1 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 2 | seg 8.4,-0.15 8.4,0.15 | name 8.4,-0.65 3 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 4 | seg 10.8,-0.15 10.8,0.15 | name 10.8,-0.65 5 | seg 12,-0.15 12,0.15 | name 12,-0.65 6 | arr 10.2,0.75 2.4,0.75 | name 6.3,1.25 −6.5 | dot 10.2,0 | name 10.2,-1.4 t | dot 2.4,0]] || The fall starts at $t$ and ends at $-2$.
 >> $t - 6.5 = -2$ || Write the change as an equation. || M1
 >> $t = -2 + 6.5$ || Add $6.5$ to both sides. || M1
 ~rule Balancing an equation | add $6.5$
@@ -147,6 +149,7 @@ A club charges a $\$25$ joining fee and $\$3.50$ for each movie. Lee has paid $\
 
 (a) [3] Write and solve an equation for the number of movies $n$.
 ~plan Separate the one-off fee from the repeating charge.
+>> [[geo auto 290 90 | poly 0,0 4,0 4,1.2 0,1.2 | name 2,0.6 25 | part 4,0 10.5,0 10.5,1.2 4,1.2 | name 7.25,0.6 3.50 × n | dim 0,1.2 10.5,1.2 67 | seg 5.25,2.431 5.25,2.431]]
 >> $25 + 3.5n = 67$ || Write the total as an equation. || M1
 >> $3.5n = 42$ || Subtract the joining fee. || M1
 ~rule Balancing an equation | subtract $25$

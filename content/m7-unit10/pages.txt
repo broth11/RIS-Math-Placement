@@ -7,6 +7,7 @@ A menu has $3$ soups and $4$ sandwiches. How many different lunches of one soup 
 - $9$ :: There are $4$ sandwiches, not $3$. ::: Squared the soups.
 - $16$ :: There are $3$ soups, not $4$. ::: Squared the sandwiches.
 ~plan One choice of each, so multiply.
+>> [[geo auto 250 130 | name 0.8,0.5 A | name 2.4,0.5 B | name 4,0.5 C | name 5.6,0.5 D | name -1.4,-0.5 soup 1 | plain 0,-1 1.6,-1 1.6,0 0,0 | plain 1.6,-1 3.2,-1 3.2,0 1.6,0 | plain 3.2,-1 4.8,-1 4.8,0 3.2,0 | plain 4.8,-1 6.4,-1 6.4,0 4.8,0 | name -1.4,-1.5 soup 2 | plain 0,-2 1.6,-2 1.6,-1 0,-1 | plain 1.6,-2 3.2,-2 3.2,-1 1.6,-1 | plain 3.2,-2 4.8,-2 4.8,-1 3.2,-1 | plain 4.8,-2 6.4,-2 6.4,-1 4.8,-1 | name -1.4,-2.5 soup 3 | plain 0,-3 1.6,-3 1.6,-2 0,-2 | plain 1.6,-3 3.2,-3 3.2,-2 1.6,-2 | plain 3.2,-3 4.8,-3 4.8,-2 3.2,-2 | plain 4.8,-3 6.4,-3 6.4,-2 4.8,-2]] || Each box is one lunch: a soup with a sandwich A, B, C or D.
 >> $3 \times 4 = 12$ || Multiply the two numbers of choices.
 ~rule Multiplication principle | $3$ then $4$
 ~check A table with $3$ rows and $4$ columns has $12$ cells.
@@ -18,6 +19,7 @@ Two coins are flipped and a number cube is rolled. How many outcomes are there?
 - $12$ :: There are two coins. ::: Counted one coin.
 - $36$ :: A coin has only two sides. ::: Treated each coin like a cube.
 ~plan Count each object's results and multiply.
+>> [[geo auto 260 140 | name 0.7,0.5 1 | name 2.1,0.5 2 | name 3.5,0.5 3 | name 4.9,0.5 4 | name 6.3,0.5 5 | name 7.7,0.5 6 | name -0.7,-0.5 HH | plain 0,-1 1.4,-1 1.4,0 0,0 | plain 1.4,-1 2.8,-1 2.8,0 1.4,0 | plain 2.8,-1 4.2,-1 4.2,0 2.8,0 | plain 4.2,-1 5.6,-1 5.6,0 4.2,0 | plain 5.6,-1 7,-1 7,0 5.6,0 | plain 7,-1 8.4,-1 8.4,0 7,0 | name -0.7,-1.5 HT | plain 0,-2 1.4,-2 1.4,-1 0,-1 | plain 1.4,-2 2.8,-2 2.8,-1 1.4,-1 | plain 2.8,-2 4.2,-2 4.2,-1 2.8,-1 | plain 4.2,-2 5.6,-2 5.6,-1 4.2,-1 | plain 5.6,-2 7,-2 7,-1 5.6,-1 | plain 7,-2 8.4,-2 8.4,-1 7,-1 | name -0.7,-2.5 TH | plain 0,-3 1.4,-3 1.4,-2 0,-2 | plain 1.4,-3 2.8,-3 2.8,-2 1.4,-2 | plain 2.8,-3 4.2,-3 4.2,-2 2.8,-2 | plain 4.2,-3 5.6,-3 5.6,-2 4.2,-2 | plain 5.6,-3 7,-3 7,-2 5.6,-2 | plain 7,-3 8.4,-3 8.4,-2 7,-2 | name -0.7,-3.5 TT | plain 0,-4 1.4,-4 1.4,-3 0,-3 | plain 1.4,-4 2.8,-4 2.8,-3 1.4,-3 | plain 2.8,-4 4.2,-4 4.2,-3 2.8,-3 | plain 4.2,-4 5.6,-4 5.6,-3 4.2,-3 | plain 5.6,-4 7,-4 7,-3 5.6,-3 | plain 7,-4 8.4,-4 8.4,-3 7,-3]] || Two coins give four rows. The number cube gives six columns.
 >> $2 \times 2 \times 6 = 24$ || Multiply the three counts.
 ~rule Multiplication principle | $2$, $2$, $6$
 ~check Four coin results, each with six rolls.
@@ -45,6 +47,7 @@ A code is one letter from A to E followed by one digit from $0$ to $9$.
 ?? 5*10==50
 (b) [1] How many of the codes end in $7$?
 ~plan The digit is fixed and the letter is free.
+>> [[geo auto 310 150 | name 0.55,0.5 0 | name 1.65,0.5 1 | name 2.75,0.5 2 | name 3.85,0.5 3 | name 4.95,0.5 4 | name 6.05,0.5 5 | name 7.15,0.5 6 | name 8.25,0.5 7 | name 9.35,0.5 8 | name 10.45,0.5 9 | name -0.7,-0.5 A | plain 0,-1 1.1,-1 1.1,0 0,0 | plain 1.1,-1 2.2,-1 2.2,0 1.1,0 | plain 2.2,-1 3.3,-1 3.3,0 2.2,0 | plain 3.3,-1 4.4,-1 4.4,0 3.3,0 | plain 4.4,-1 5.5,-1 5.5,0 4.4,0 | plain 5.5,-1 6.6,-1 6.6,0 5.5,0 | plain 6.6,-1 7.7,-1 7.7,0 6.6,0 | part 7.7,-1 8.8,-1 8.8,0 7.7,0 | plain 8.8,-1 9.9,-1 9.9,0 8.8,0 | plain 9.9,-1 11,-1 11,0 9.9,0 | name -0.7,-1.5 B | plain 0,-2 1.1,-2 1.1,-1 0,-1 | plain 1.1,-2 2.2,-2 2.2,-1 1.1,-1 | plain 2.2,-2 3.3,-2 3.3,-1 2.2,-1 | plain 3.3,-2 4.4,-2 4.4,-1 3.3,-1 | plain 4.4,-2 5.5,-2 5.5,-1 4.4,-1 | plain 5.5,-2 6.6,-2 6.6,-1 5.5,-1 | plain 6.6,-2 7.7,-2 7.7,-1 6.6,-1 | part 7.7,-2 8.8,-2 8.8,-1 7.7,-1 | plain 8.8,-2 9.9,-2 9.9,-1 8.8,-1 | plain 9.9,-2 11,-2 11,-1 9.9,-1 | name -0.7,-2.5 C | plain 0,-3 1.1,-3 1.1,-2 0,-2 | plain 1.1,-3 2.2,-3 2.2,-2 1.1,-2 | plain 2.2,-3 3.3,-3 3.3,-2 2.2,-2 | plain 3.3,-3 4.4,-3 4.4,-2 3.3,-2 | plain 4.4,-3 5.5,-3 5.5,-2 4.4,-2 | plain 5.5,-3 6.6,-3 6.6,-2 5.5,-2 | plain 6.6,-3 7.7,-3 7.7,-2 6.6,-2 | part 7.7,-3 8.8,-3 8.8,-2 7.7,-2 | plain 8.8,-3 9.9,-3 9.9,-2 8.8,-2 | plain 9.9,-3 11,-3 11,-2 9.9,-2 | name -0.7,-3.5 D | plain 0,-4 1.1,-4 1.1,-3 0,-3 | plain 1.1,-4 2.2,-4 2.2,-3 1.1,-3 | plain 2.2,-4 3.3,-4 3.3,-3 2.2,-3 | plain 3.3,-4 4.4,-4 4.4,-3 3.3,-3 | plain 4.4,-4 5.5,-4 5.5,-3 4.4,-3 | plain 5.5,-4 6.6,-4 6.6,-3 5.5,-3 | plain 6.6,-4 7.7,-4 7.7,-3 6.6,-3 | part 7.7,-4 8.8,-4 8.8,-3 7.7,-3 | plain 8.8,-4 9.9,-4 9.9,-3 8.8,-3 | plain 9.9,-4 11,-4 11,-3 9.9,-3 | name -0.7,-4.5 E | plain 0,-5 1.1,-5 1.1,-4 0,-4 | plain 1.1,-5 2.2,-5 2.2,-4 1.1,-4 | plain 2.2,-5 3.3,-5 3.3,-4 2.2,-4 | plain 3.3,-5 4.4,-5 4.4,-4 3.3,-4 | plain 4.4,-5 5.5,-5 5.5,-4 4.4,-4 | plain 5.5,-5 6.6,-5 6.6,-4 5.5,-4 | plain 6.6,-5 7.7,-5 7.7,-4 6.6,-4 | part 7.7,-5 8.8,-5 8.8,-4 7.7,-4 | plain 8.8,-5 9.9,-5 9.9,-4 8.8,-4 | plain 9.9,-5 11,-5 11,-4 9.9,-4]] || Each box is one code. The codes that end in $7$ make one column.
 >> $5$ codes || One for each letter. || A1
 ~skip rule: this is a direct count
 ~check A7, B7, C7, D7 and E7.
@@ -81,6 +84,7 @@ A password is two digits, each from $0$ to $9$.
 (b) [3] How many have two different digits? What fraction of all passwords repeat a digit?
 ~plan The second place then has one choice fewer.
 >> $10 \times 9 = 90$ || Nine choices remain for the second digit. || M1
+>> [[geo auto 250 260 | name 0.5,0.5 0 | name 1.5,0.5 1 | name 2.5,0.5 2 | name 3.5,0.5 3 | name 4.5,0.5 4 | name 5.5,0.5 5 | name 6.5,0.5 6 | name 7.5,0.5 7 | name 8.5,0.5 8 | name 9.5,0.5 9 | name -0.7,-0.5 0 | part 0,-1 1,-1 1,0 0,0 | plain 1,-1 2,-1 2,0 1,0 | plain 2,-1 3,-1 3,0 2,0 | plain 3,-1 4,-1 4,0 3,0 | plain 4,-1 5,-1 5,0 4,0 | plain 5,-1 6,-1 6,0 5,0 | plain 6,-1 7,-1 7,0 6,0 | plain 7,-1 8,-1 8,0 7,0 | plain 8,-1 9,-1 9,0 8,0 | plain 9,-1 10,-1 10,0 9,0 | name -0.7,-1.5 1 | plain 0,-2 1,-2 1,-1 0,-1 | part 1,-2 2,-2 2,-1 1,-1 | plain 2,-2 3,-2 3,-1 2,-1 | plain 3,-2 4,-2 4,-1 3,-1 | plain 4,-2 5,-2 5,-1 4,-1 | plain 5,-2 6,-2 6,-1 5,-1 | plain 6,-2 7,-2 7,-1 6,-1 | plain 7,-2 8,-2 8,-1 7,-1 | plain 8,-2 9,-2 9,-1 8,-1 | plain 9,-2 10,-2 10,-1 9,-1 | name -0.7,-2.5 2 | plain 0,-3 1,-3 1,-2 0,-2 | plain 1,-3 2,-3 2,-2 1,-2 | part 2,-3 3,-3 3,-2 2,-2 | plain 3,-3 4,-3 4,-2 3,-2 | plain 4,-3 5,-3 5,-2 4,-2 | plain 5,-3 6,-3 6,-2 5,-2 | plain 6,-3 7,-3 7,-2 6,-2 | plain 7,-3 8,-3 8,-2 7,-2 | plain 8,-3 9,-3 9,-2 8,-2 | plain 9,-3 10,-3 10,-2 9,-2 | name -0.7,-3.5 3 | plain 0,-4 1,-4 1,-3 0,-3 | plain 1,-4 2,-4 2,-3 1,-3 | plain 2,-4 3,-4 3,-3 2,-3 | part 3,-4 4,-4 4,-3 3,-3 | plain 4,-4 5,-4 5,-3 4,-3 | plain 5,-4 6,-4 6,-3 5,-3 | plain 6,-4 7,-4 7,-3 6,-3 | plain 7,-4 8,-4 8,-3 7,-3 | plain 8,-4 9,-4 9,-3 8,-3 | plain 9,-4 10,-4 10,-3 9,-3 | name -0.7,-4.5 4 | plain 0,-5 1,-5 1,-4 0,-4 | plain 1,-5 2,-5 2,-4 1,-4 | plain 2,-5 3,-5 3,-4 2,-4 | plain 3,-5 4,-5 4,-4 3,-4 | part 4,-5 5,-5 5,-4 4,-4 | plain 5,-5 6,-5 6,-4 5,-4 | plain 6,-5 7,-5 7,-4 6,-4 | plain 7,-5 8,-5 8,-4 7,-4 | plain 8,-5 9,-5 9,-4 8,-4 | plain 9,-5 10,-5 10,-4 9,-4 | name -0.7,-5.5 5 | plain 0,-6 1,-6 1,-5 0,-5 | plain 1,-6 2,-6 2,-5 1,-5 | plain 2,-6 3,-6 3,-5 2,-5 | plain 3,-6 4,-6 4,-5 3,-5 | plain 4,-6 5,-6 5,-5 4,-5 | part 5,-6 6,-6 6,-5 5,-5 | plain 6,-6 7,-6 7,-5 6,-5 | plain 7,-6 8,-6 8,-5 7,-5 | plain 8,-6 9,-6 9,-5 8,-5 | plain 9,-6 10,-6 10,-5 9,-5 | name -0.7,-6.5 6 | plain 0,-7 1,-7 1,-6 0,-6 | plain 1,-7 2,-7 2,-6 1,-6 | plain 2,-7 3,-7 3,-6 2,-6 | plain 3,-7 4,-7 4,-6 3,-6 | plain 4,-7 5,-7 5,-6 4,-6 | plain 5,-7 6,-7 6,-6 5,-6 | part 6,-7 7,-7 7,-6 6,-6 | plain 7,-7 8,-7 8,-6 7,-6 | plain 8,-7 9,-7 9,-6 8,-6 | plain 9,-7 10,-7 10,-6 9,-6 | name -0.7,-7.5 7 | plain 0,-8 1,-8 1,-7 0,-7 | plain 1,-8 2,-8 2,-7 1,-7 | plain 2,-8 3,-8 3,-7 2,-7 | plain 3,-8 4,-8 4,-7 3,-7 | plain 4,-8 5,-8 5,-7 4,-7 | plain 5,-8 6,-8 6,-7 5,-7 | plain 6,-8 7,-8 7,-7 6,-7 | part 7,-8 8,-8 8,-7 7,-7 | plain 8,-8 9,-8 9,-7 8,-7 | plain 9,-8 10,-8 10,-7 9,-7 | name -0.7,-8.5 8 | plain 0,-9 1,-9 1,-8 0,-8 | plain 1,-9 2,-9 2,-8 1,-8 | plain 2,-9 3,-9 3,-8 2,-8 | plain 3,-9 4,-9 4,-8 3,-8 | plain 4,-9 5,-9 5,-8 4,-8 | plain 5,-9 6,-9 6,-8 5,-8 | plain 6,-9 7,-9 7,-8 6,-8 | plain 7,-9 8,-9 8,-8 7,-8 | part 8,-9 9,-9 9,-8 8,-8 | plain 9,-9 10,-9 10,-8 9,-8 | name -0.7,-9.5 9 | plain 0,-10 1,-10 1,-9 0,-9 | plain 1,-10 2,-10 2,-9 1,-9 | plain 2,-10 3,-10 3,-9 2,-9 | plain 3,-10 4,-10 4,-9 3,-9 | plain 4,-10 5,-10 5,-9 4,-9 | plain 5,-10 6,-10 6,-9 5,-9 | plain 6,-10 7,-10 7,-9 6,-9 | plain 7,-10 8,-10 8,-9 7,-9 | plain 8,-10 9,-10 9,-9 8,-9 | part 9,-10 10,-10 10,-9 9,-9]] || Each box is one password. The repeated digits are on the diagonal.
 >> $100 - 90 = 10$ || Passwords with a repeat. || M1
 >> $\dfrac{10}{100} = \dfrac1{10}$ || Write as a fraction. || A1
 ~rule Counting the opposite | all less no repeat
@@ -124,6 +128,7 @@ The probability of rain tomorrow is $0.35$. What is the probability of no rain?
 - $0.75$ :: Subtract $0.35$ from $1$ with care. ::: Slipped in the subtraction.
 - $1.35$ :: A probability cannot exceed $1$. ::: Added $0.35$ to $1$.
 ~plan Subtract from $1$.
+>> [[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 4.2,0 4.2,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0 | seg 4.2,-0.25 4.2,1.35 | name 4.2,1.85 0.35 | seg 12,-0.25 12,1.35 | name 12,1.85 1 | name 2.1,-0.8 rain | name 8.1,-0.8 no rain]] || The two parts fill the whole bar, which is $1$.
 >> $1 - 0.35 = 0.65$ || Use the complement.
 ~rule Complement rule | $0.35$
 ~check $0.35 + 0.65 = 1$.
@@ -167,6 +172,7 @@ Twenty cards are numbered $1$ to $20$. One is drawn at random.
 A bag has $4$ white counters and some black ones. The probability of white is $\dfrac14$.
 (a) [2] How many black counters are there?
 ~plan The white counters are one quarter of all.
+>> [[geo auto 270 80 | part 0,0 2.2,0 2.2,1.2 0,1.2 | name 1.1,0.6 4 | poly 2.2,0 4.4,0 4.4,1.2 2.2,1.2 | name 3.3,0.6 4 | poly 4.4,0 6.6,0 6.6,1.2 4.4,1.2 | name 5.5,0.6 4 | poly 6.6,0 8.8,0 8.8,1.2 6.6,1.2 | name 7.7,0.6 4]] || White is one quarter of the bag. All four quarters are the same size.
 >> $4 \times 4 = 16$ counters in all || Four is a quarter of the total. || M1
 >> $12$ black || Take away the white ones. || A1
 ~rule Probability | white is $\dfrac14$
@@ -212,6 +218,7 @@ A fair coin is flipped many times. What happens to the fraction of heads as the 
 - It moves toward $1$ :: Heads has no advantage. ::: Thought heads piles up.
 - It can never change :: New flips change the fraction. ::: Thought the first flips fix it.
 ~plan Think about long runs.
+>> [[plot -4 105 0 1.08 | step 20 0.25 | dash 0,0.5 | seg 1,1 2,0.5 | seg 2,0.5 4,0.75 | seg 4,0.75 8,0.38 | seg 8,0.38 14,0.62 | seg 14,0.62 22,0.45 | seg 22,0.45 34,0.55 | seg 34,0.55 50,0.48 | seg 50,0.48 72,0.51 | seg 72,0.51 100,0.5 | xl flips | yl fraction of heads]] || One possible run of flips. The jumps get smaller as the number of flips grows.
 >> The fraction settles near $\dfrac12$ || Compare a short run with a very long one.
 ~rule Experimental probability | many trials
 ~check A run of $10$ heads matters less in $1000$ flips.
@@ -285,6 +292,7 @@ A coin is flipped and the spinner is spun. What is the probability of heads and 
 - $\dfrac16$ :: Multiply the fractions separately. ::: Added the denominators.
 - $\dfrac14$ :: The coin also has to land heads. ::: Used the spinner alone.
 ~plan The two objects do not affect each other.
+>> [[geo auto 240 100 | name 0.8,0.5 1 | name 2.4,0.5 2 | name 4,0.5 3 | name 5.6,0.5 4 | name -0.7,-0.5 H | plain 0,-1 1.6,-1 1.6,0 0,0 | plain 1.6,-1 3.2,-1 3.2,0 1.6,0 | part 3.2,-1 4.8,-1 4.8,0 3.2,0 | plain 4.8,-1 6.4,-1 6.4,0 4.8,0 | name -0.7,-1.5 T | plain 0,-2 1.6,-2 1.6,-1 0,-1 | plain 1.6,-2 3.2,-2 3.2,-1 1.6,-1 | plain 3.2,-2 4.8,-2 4.8,-1 3.2,-1 | plain 4.8,-2 6.4,-2 6.4,-1 4.8,-1]] || All eight outcomes are equally likely.
 >> $\dfrac12 \times \dfrac14 = \dfrac18$ || Multiply.
 ~rule Two independent events | coin and spinner
 ~check One cell of $2 \times 4 = 8$ outcomes.
@@ -299,6 +307,7 @@ A counter is picked from the bag, put back, and a second is picked. What is the 
 - $\dfrac{6}{5}$ :: Probabilities do not add here. ::: Added $\dfrac35$ and $\dfrac35$.
 - $\dfrac35$ :: Both picks must be red. ::: Used one pick.
 ~plan The bag is the same for both picks.
+>> [[tree R 3/5 > R 3/5, B 2/5 | B 2/5 > R 3/5, B 2/5]] || The counter goes back, so the second branches are the same as the first.
 >> $\dfrac35 \times \dfrac35 = \dfrac{9}{25}$ || Multiply.
 ~rule Two independent events | $\dfrac35$ twice
 ~check The square of $\dfrac35$ is smaller than $\dfrac35$.
@@ -310,6 +319,7 @@ Two counters are picked from the same bag without putting the first back. What i
 - $\dfrac{9}{20}$ :: One red is already gone. ::: Forgot to remove a red.
 - $\dfrac12$ :: Multiply the two chances. ::: Used only the second pick.
 ~plan The first pick changes what is left.
+>> [[tree R 3/5 > R 2/4, B 2/4 | B 2/5 > R 3/4, B 1/4]] || One counter is missing for the second pick, so the second branches change.
 >> $\dfrac35 \times \dfrac24 = \dfrac{3}{10}$ || Multiply using the new counts.
 ~rule Dependent events | second pick from $4$
 ~check One red fewer makes a second red less likely.
@@ -321,6 +331,7 @@ The spinner has $5$ equal parts, and it is spun twice.
 
 (a) [2] What is the probability of R both times?
 ~plan Spins do not affect each other.
+>> [[geo auto 230 160 | name 0.7,0.5 R | name 2.1,0.5 B | name 3.5,0.5 G | name 4.9,0.5 Y | name 6.3,0.5 W | name -0.7,-0.5 R | part 0,-1 1.4,-1 1.4,0 0,0 | plain 1.4,-1 2.8,-1 2.8,0 1.4,0 | plain 2.8,-1 4.2,-1 4.2,0 2.8,0 | plain 4.2,-1 5.6,-1 5.6,0 4.2,0 | plain 5.6,-1 7,-1 7,0 5.6,0 | name -0.7,-1.5 B | plain 0,-2 1.4,-2 1.4,-1 0,-1 | plain 1.4,-2 2.8,-2 2.8,-1 1.4,-1 | plain 2.8,-2 4.2,-2 4.2,-1 2.8,-1 | plain 4.2,-2 5.6,-2 5.6,-1 4.2,-1 | plain 5.6,-2 7,-2 7,-1 5.6,-1 | name -0.7,-2.5 G | plain 0,-3 1.4,-3 1.4,-2 0,-2 | plain 1.4,-3 2.8,-3 2.8,-2 1.4,-2 | plain 2.8,-3 4.2,-3 4.2,-2 2.8,-2 | plain 4.2,-3 5.6,-3 5.6,-2 4.2,-2 | plain 5.6,-3 7,-3 7,-2 5.6,-2 | name -0.7,-3.5 Y | plain 0,-4 1.4,-4 1.4,-3 0,-3 | plain 1.4,-4 2.8,-4 2.8,-3 1.4,-3 | plain 2.8,-4 4.2,-4 4.2,-3 2.8,-3 | plain 4.2,-4 5.6,-4 5.6,-3 4.2,-3 | plain 5.6,-4 7,-4 7,-3 5.6,-3 | name -0.7,-4.5 W | plain 0,-5 1.4,-5 1.4,-4 0,-4 | plain 1.4,-5 2.8,-5 2.8,-4 1.4,-4 | plain 2.8,-5 4.2,-5 4.2,-4 2.8,-4 | plain 4.2,-5 5.6,-5 5.6,-4 4.2,-4 | plain 5.6,-5 7,-5 7,-4 5.6,-4]] || All $25$ pairs are equally likely.
 >> $\dfrac15 \times \dfrac15$ || Multiply the chances. || M1
 >> $\dfrac{1}{25}$ || Work it out. || A1
 ~rule Two independent events | two spins
@@ -334,6 +345,7 @@ The bag has $5$ green (G) and $3$ yellow (Y) counters. Two are picked without re
 
 (a) [2] What is the probability both are green?
 ~plan The second pick comes from $7$ counters.
+>> [[tree G 5/8 > G 4/7, Y 3/7 | Y 3/8 > G 5/7, Y 2/7]] || One counter is missing for the second pick. Follow the top path.
 >> $\dfrac58 \times \dfrac47$ || Use the changed bag. || M1
 >> $\dfrac{5}{14}$ || Simplify twenty fifty-sixths. || A1
 ~rule Dependent events | green then green
@@ -352,6 +364,7 @@ The bag has $5$ green (G) and $3$ yellow (Y) counters. Two are picked without re
 A player wins each game with probability $0.6$, and the games are independent. Two games are played.
 (a) [2] What is the probability of winning both, and of losing both?
 ~plan Losing has probability $0.4$.
+>> [[tree W 0.6 > W 0.6, L 0.4 | L 0.4 > W 0.6, L 0.4]] || W is a win and L is a loss. Multiply along each path.
 >> $0.6 \times 0.6 = 0.36$ || Both wins. || M1
 >> $0.4 \times 0.4 = 0.16$ || Both losses. || A1
 ~rule Two independent events | two games
@@ -455,6 +468,7 @@ What is the mean absolute deviation of $4$, $6$, $8$, $10$?
 - $8$ :: Divide the total distance by $4$. ::: Added the distances.
 - $6$ :: That is the range. ::: Used the largest minus smallest.
 ~plan Find the mean, then average the distances from it.
+>> [[geo auto 330 150 | seg -.4,0 12.4,0 | dash 6,0 6,3.9 | name 6,4.4 mean 7 | seg 0,-0.15 0,0.15 | name 0,-0.65 3 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 4 | seg 3,-0.15 3,0.15 | name 3,-0.65 5 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 6 | seg 6,-0.15 6,0.15 | name 6,-0.65 7 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 8 | seg 9,-0.15 9,0.15 | name 9,-0.65 9 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 10 | seg 12,-0.15 12,0.15 | name 12,-0.65 11 | dot 1.5,0.75 | seg 1.5,0.75 6,0.75 | tag 1.5,0.75 w 3 | dot 4.5,1.6 | seg 4.5,1.6 6,1.6 | tag 4.5,1.6 w 1 | dot 7.5,2.45 | seg 7.5,2.45 6,2.45 | tag 7.5,2.45 e 1 | dot 10.5,3.3 | seg 10.5,3.3 6,3.3 | tag 10.5,3.3 e 3]] || Each line is the distance of a value from the mean, $7$.
 >> Mean $7$, then $\dfrac{3 + 1 + 1 + 3}{4} = 2$ || Average the distances.
 ~rule Mean absolute deviation | four values
 ~check No value is more than $3$ from the mean.
@@ -466,6 +480,7 @@ Class A has mean score $70$ and class B has mean $85$. Both have mean absolute d
 - $17$ :: Divide the difference, not one mean. ::: Divided $85$ by $5$.
 - $\dfrac13$ :: Divide the difference by the deviation. ::: Flipped the fraction.
 ~plan Find the gap, then divide by the deviation.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 65 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 70 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 75 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 80 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 85 | seg 12,-0.15 12,0.15 | name 12,-0.65 90 | arr 2.4,0.75 4.8,0.75 | name 3.6,1.25 5 | arr 4.8,1.9 7.2,1.9 | name 6,2.4 5 | arr 7.2,3.05 9.6,3.05 | name 8.4,3.55 5 | dot 2.4,0 | name 2.4,-1.4 A | dot 9.6,0 | name 9.6,-1.4 B]] || Count how many deviations of $5$ fit between the means.
 >> $\dfrac{85 - 70}{5} = 3$ || Divide the gap by the spread.
 ~rule Mean absolute deviation | used as a unit
 ~check Three spreads of $5$ make $15$.
@@ -477,6 +492,7 @@ Which measure of center is changed least by one very large value?
 - The range :: The range is a spread and changes a lot. ::: Chose a spread.
 - The total :: The total grows with every value. ::: Chose a sum.
 ~plan Think about what one extreme value changes.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.2,-0.15 1.2,0.15 | name 1.2,-0.65 2 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 4 | seg 3.6,-0.15 3.6,0.15 | name 3.6,-0.65 6 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 8 | seg 6,-0.15 6,0.15 | name 6,-0.65 10 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 12 | seg 8.4,-0.15 8.4,0.15 | name 8.4,-0.65 14 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 16 | seg 10.8,-0.15 10.8,0.15 | name 10.8,-0.65 18 | seg 12,-0.15 12,0.15 | name 12,-0.65 20 | dot 0.6,0 | dot 1.2,0 | dot 1.8,0 | dot 3,0 | dot 11.4,0 | dot 1.8,0 | name 1.8,0.7 median | dot 3.6,0 | name 3.6,1.4 mean]] || The large value pulls the mean. The median stays with most of the data.
 >> The median barely moves || Compare the measures.
 ~rule Mean | pulled by extremes
 ~check Adding $100$ to $1, 2, 3$ moves the median by little.
@@ -485,6 +501,7 @@ Which measure of center is changed least by one very large value?
 Plant heights in cm were $12$, $14$, $15$, $17$, $17$.
 (a) [2] Find the mean height.
 ~plan Add the heights and divide by the number of plants.
+>> [[geo auto 330 150 | seg -.4,0 12.4,0 | dash 6.857,0 6.857,4.75 | name 6.857,5.25 mean 15 | seg 0,-0.15 0,0.15 | name 0,-0.65 11 | seg 1.714,-0.15 1.714,0.15 | name 1.714,-0.65 12 | seg 3.429,-0.15 3.429,0.15 | name 3.429,-0.65 13 | seg 5.143,-0.15 5.143,0.15 | name 5.143,-0.65 14 | seg 6.857,-0.15 6.857,0.15 | name 6.857,-0.65 15 | seg 8.571,-0.15 8.571,0.15 | name 8.571,-0.65 16 | seg 10.286,-0.15 10.286,0.15 | name 10.286,-0.65 17 | seg 12,-0.15 12,0.15 | name 12,-0.65 18 | dot 1.714,0.75 | seg 1.714,0.75 6.857,0.75 | tag 1.714,0.75 w 3 | dot 5.143,1.6 | seg 5.143,1.6 6.857,1.6 | tag 5.143,1.6 w 1 | dot 6.857,2.45 | tag 6.857,2.45 e 0 | dot 10.286,3.3 | seg 10.286,3.3 6.857,3.3 | tag 10.286,3.3 e 2 | dot 10.286,4.15 | seg 10.286,4.15 6.857,4.15 | tag 10.286,4.15 e 2]] || The mean is the balance point. The distances below it add to $4$, and so do the distances above it.
 >> $12 + 14 + 15 + 17 + 17 = 75$ || Total height. || M1
 >> $75 \div 5 = 15$ cm || Divide by the count. || A1
 ~rule Mean | five plants
@@ -504,6 +521,7 @@ Team A times in seconds were $22$, $24$, $25$, $27$, $27$. Team B times were $28
 ?? sum(abs(x-25) for x in [22,24,25,27,27])/5==1.6
 (b) [2] Is the difference between the teams large compared with the spread?
 ~plan Divide the gap by the deviation.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 20 | seg 0.8,-0.15 0.8,0.15 | seg 1.6,-0.15 1.6,0.15 | seg 2.4,-0.15 2.4,0.15 | seg 3.2,-0.15 3.2,0.15 | seg 4,-0.15 4,0.15 | name 4,-0.65 25 | seg 4.8,-0.15 4.8,0.15 | seg 5.6,-0.15 5.6,0.15 | seg 6.4,-0.15 6.4,0.15 | seg 7.2,-0.15 7.2,0.15 | seg 8,-0.15 8,0.15 | name 8,-0.65 30 | seg 8.8,-0.15 8.8,0.15 | seg 9.6,-0.15 9.6,0.15 | seg 10.4,-0.15 10.4,0.15 | seg 11.2,-0.15 11.2,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 35 | dot 1.6,0 | dot 3.2,0 | dot 4,0 | dot 5.6,0 | dot 6.4,0 | dot 8,0 | dot 8.8,0 | dot 10.4,0 | dot 4,0 | name 4,0.9 A | dot 8.8,0 | name 8.8,0.9 B]] || The means are marked A and B. The times of the two teams do not overlap.
 >> $(31 - 25) \div 1.6 = 3.75$ || Gap over spread. || M1
 >> Yes, the gap is almost $4$ deviations || Interpret. || A1
 ~rule Mean absolute deviation | used as a unit
@@ -522,6 +540,7 @@ Group X scored $6$, $7$, $7$, $8$, $12$ and group Y scored $7$, $8$, $8$, $8$, $
 ?? sum([6,7,7,8,12])==40 and sum([7,8,8,8,9])==40
 (b) [3] Which group is more spread out? Use the mean absolute deviation.
 ~plan Average the distances from $8$.
+>> [[geo auto 330 150 | seg -.4,0 12.4,0 | dash 4.5,0 4.5,4.75 | name 4.5,5.25 mean 8 | seg 0,-0.15 0,0.15 | name 0,-0.65 5 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 6 | seg 3,-0.15 3,0.15 | name 3,-0.65 7 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 8 | seg 6,-0.15 6,0.15 | name 6,-0.65 9 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 10 | seg 9,-0.15 9,0.15 | name 9,-0.65 11 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 12 | seg 12,-0.15 12,0.15 | name 12,-0.65 13 | dot 1.5,0.75 | seg 1.5,0.75 4.5,0.75 | tag 1.5,0.75 w 2 | dot 3,1.6 | seg 3,1.6 4.5,1.6 | tag 3,1.6 w 1 | dot 3,2.45 | seg 3,2.45 4.5,2.45 | tag 3,2.45 w 1 | dot 4.5,3.3 | tag 4.5,3.3 e 0 | dot 10.5,4.15 | seg 10.5,4.15 4.5,4.15 | tag 10.5,4.15 e 4]] || Group X has one value far from the mean of $8$.
 >> X: $\dfrac{2 + 1 + 1 + 0 + 4}{5} = 1.6$ || Group X deviation. || M1
 >> Y: $\dfrac{1 + 0 + 0 + 0 + 1}{5} = 0.4$ || Group Y deviation. || M1
 >> Group X is much more spread out || Compare the two. || A1

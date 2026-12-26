@@ -16,6 +16,7 @@ The probability of picking a red bead is $\dfrac38$. There are $24$ beads. How m
 - $8$ :: Use both parts of the fraction. ::: Divided $24$ by $3$.
 - $15$ :: That is the number that are not red. ::: Took the complement.
 ~plan Take three eighths of the total.
+>> [[geo auto 290 80 | part 0,0 1.3,0 1.3,1.2 0,1.2 | name 0.65,0.6 3 | part 1.3,0 2.6,0 2.6,1.2 1.3,1.2 | name 1.95,0.6 3 | part 2.6,0 3.9,0 3.9,1.2 2.6,1.2 | name 3.25,0.6 3 | poly 3.9,0 5.2,0 5.2,1.2 3.9,1.2 | name 4.55,0.6 3 | poly 5.2,0 6.5,0 6.5,1.2 5.2,1.2 | name 5.85,0.6 3 | poly 6.5,0 7.8,0 7.8,1.2 6.5,1.2 | name 7.15,0.6 3 | poly 7.8,0 9.1,0 9.1,1.2 7.8,1.2 | name 8.45,0.6 3 | poly 9.1,0 10.4,0 10.4,1.2 9.1,1.2 | name 9.75,0.6 3]] || Cut $24$ beads into $8$ equal groups. Three groups are red.
 >> $\dfrac38 \times 24 = 9$ || Multiply.
 ~rule Probability | $\dfrac38$ of $24$
 ~check $\dfrac{9}{24}$ reduces to $\dfrac38$.
@@ -121,6 +122,7 @@ A thumbtack is tossed $150$ times. It lands point up with experimental probabili
 Two lamps each work with probability $0.9$, independently.
 (a) [2] What is the probability both work?
 ~plan Multiply the two chances.
+>> [[tree W 0.9 > W 0.9, N 0.1 | N 0.1 > W 0.9, N 0.1]] || W means a lamp works and N means it does not. Multiply along each path.
 >> $0.9 \times 0.9$ || Set up. || M1
 >> $0.81$ || Work it out. || A1
 ~rule Two independent events | two lamps
@@ -166,6 +168,7 @@ Brand A lasted $40$, $42$, $44$, $46$, $48$ hours. Brand B lasted $47$, $49$, $5
 ?? sum(abs(x-44) for x in [40,42,44,46,48])/5==2.4
 (b) [1] The difference in means is about how many deviations?
 ~plan See how many deviations fit in the gap.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 38 | seg 0.667,-0.15 0.667,0.15 | seg 1.333,-0.15 1.333,0.15 | name 1.333,-0.65 40 | seg 2,-0.15 2,0.15 | seg 2.667,-0.15 2.667,0.15 | name 2.667,-0.65 42 | seg 3.333,-0.15 3.333,0.15 | seg 4,-0.15 4,0.15 | name 4,-0.65 44 | seg 4.667,-0.15 4.667,0.15 | seg 5.333,-0.15 5.333,0.15 | name 5.333,-0.65 46 | seg 6,-0.15 6,0.15 | seg 6.667,-0.15 6.667,0.15 | name 6.667,-0.65 48 | seg 7.333,-0.15 7.333,0.15 | seg 8,-0.15 8,0.15 | name 8,-0.65 50 | seg 8.667,-0.15 8.667,0.15 | seg 9.333,-0.15 9.333,0.15 | name 9.333,-0.65 52 | seg 10,-0.15 10,0.15 | seg 10.667,-0.15 10.667,0.15 | name 10.667,-0.65 54 | seg 11.333,-0.15 11.333,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 56 | arr 4,0.75 8.667,0.75 | name 6.333,1.25 7 | dot 4,0 | name 4,-1.4 A | dot 8.667,0 | name 8.667,-1.4 B]] || The arrow joins the means of the two brands.
 >> $7 \div 2.4 \approx 2.9$ || Gap over spread. || A1
 ~rule Mean absolute deviation | used as a unit
 ~check Three deviations are $7.2$, just over $7$.
@@ -183,6 +186,7 @@ A code is a letter A to D followed by a digit $1$ to $5$.
 ?? 4*5==20
 (b) [2] A code is picked at random. What is the probability it starts with A?
 ~plan Count the codes that start with A.
+>> [[geo auto 240 140 | name 0.7,0.5 1 | name 2.1,0.5 2 | name 3.5,0.5 3 | name 4.9,0.5 4 | name 6.3,0.5 5 | name -0.7,-0.5 A | part 0,-1 1.4,-1 1.4,0 0,0 | part 1.4,-1 2.8,-1 2.8,0 1.4,0 | part 2.8,-1 4.2,-1 4.2,0 2.8,0 | part 4.2,-1 5.6,-1 5.6,0 4.2,0 | part 5.6,-1 7,-1 7,0 5.6,0 | name -0.7,-1.5 B | plain 0,-2 1.4,-2 1.4,-1 0,-1 | plain 1.4,-2 2.8,-2 2.8,-1 1.4,-1 | plain 2.8,-2 4.2,-2 4.2,-1 2.8,-1 | plain 4.2,-2 5.6,-2 5.6,-1 4.2,-1 | plain 5.6,-2 7,-2 7,-1 5.6,-1 | name -0.7,-2.5 C | plain 0,-3 1.4,-3 1.4,-2 0,-2 | plain 1.4,-3 2.8,-3 2.8,-2 1.4,-2 | plain 2.8,-3 4.2,-3 4.2,-2 2.8,-2 | plain 4.2,-3 5.6,-3 5.6,-2 4.2,-2 | plain 5.6,-3 7,-3 7,-2 5.6,-2 | name -0.7,-3.5 D | plain 0,-4 1.4,-4 1.4,-3 0,-3 | plain 1.4,-4 2.8,-4 2.8,-3 1.4,-3 | plain 2.8,-4 4.2,-4 4.2,-3 2.8,-3 | plain 4.2,-4 5.6,-4 5.6,-3 4.2,-3 | plain 5.6,-4 7,-4 7,-3 5.6,-3]] || Each box is one code. The codes that start with A make one row.
 >> $5$ of $20$ start with A || Count them. || M1
 >> $\dfrac14$ || Simplify five twentieths. || A1
 ~rule Probability | $5$ of $20$
@@ -201,6 +205,7 @@ A player makes a free throw with experimental probability $0.7$.
 ?? abs(0.7*40-28)<1e-9
 (b) [2] What is the chance of making two in a row?
 ~plan Treat the two throws as independent.
+>> [[tree M 0.7 > M 0.7, N 0.3 | N 0.3 > M 0.7, N 0.3]] || M means the throw is made and N means it is not.
 >> $0.7 \times 0.7$ || Multiply. || M1
 >> $0.49$ || Work it out. || A1
 ~rule Two independent events | two throws

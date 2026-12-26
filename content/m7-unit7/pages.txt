@@ -21,6 +21,7 @@ Which description fits **adjacent** angles?
 - They add to $90^\circ$ :: That describes complementary angles. ::: Chose a sum instead of a position.
 - They have equal size :: Neighbouring angles may differ. ::: Thought position forces equality.
 ~plan Adjacent is about position, not size.
+>> [[geo auto 220 170 | arr 0,0 3,0 | arr 0,0 2.298,1.928 | arr 0,0 -0.261,2.989 | dot 0,0 | ang 0,0 3,0 2.298,1.928 A | ang 0,0 2.298,1.928 -0.261,2.989 B]] || Angles $A$ and $B$ share the corner and the middle ray.
 >> Common vertex and side, no overlap || Read the definition.
 ~rule Adjacent angles | two angles side by side
 ~check The two halves of a slice of pizza cut again are side by side.
@@ -98,6 +99,7 @@ Two lines cross. Two vertical angles are marked.
 ?? 3*18+8==5*18-28
 (b) [2] Find the other two angles at the crossing.
 ~plan Each unmarked angle sits next to a marked one.
+>> [[geo auto 220 170 | arr 0,0 2.598,1.5 | arr 0,0 -0.105,2.998 | arr 0,0 -2.598,-1.5 | arr 0,0 0.105,-2.998 | dot 0,0 | ang 0,0 2.598,1.5 -0.105,2.998 62° | ang 0,0 -2.598,-1.5 0.105,-2.998 62° | ang 0,0 -0.105,2.998 -2.598,-1.5 ? | ang 0,0 0.105,-2.998 2.598,1.5 ?]] || Write in the angles that are known. Each other angle makes a straight line with one of them.
 >> $180 - 62 = 118$ || Take $62$ from a straight angle. || M1
 >> Both are $118^\circ$ || They are vertical to each other. || A1
 ~rule Angles on a straight line | $62^\circ$ and $118^\circ$
@@ -113,6 +115,7 @@ What is the complement of a $37^\circ$ angle?
 - $63^\circ$ :: Subtract carefully from $90$. ::: Slipped in the subtraction.
 - $37^\circ$ :: A complement need not be equal. ::: Copied the angle.
 ~plan Complementary angles add to $90^\circ$.
+>> [[geo auto 220 170 | arr 0,0 3,0 | arr 0,0 2.396,1.805 | arr 0,0 0,3 | dot 0,0 | ang 0,0 3,0 2.396,1.805 37° | ang 0,0 2.396,1.805 0,3 ? | rt 0,0 3,0 0,3]] || Complementary angles fit together to make a right angle.
 >> $90 - 37 = 53$ || Subtract from a right angle.
 ~rule Complementary angles | $37^\circ$ and $53^\circ$
 ~check Together they make a square corner.
@@ -124,6 +127,7 @@ What is the supplement of a $37^\circ$ angle?
 - $323^\circ$ :: That is what is left of a full turn. ::: Used $360^\circ$.
 - $153^\circ$ :: Check the tens. ::: Slipped in the subtraction.
 ~plan Supplementary angles add to $180^\circ$.
+>> [[geo auto 220 170 | arr 0,0 3,0 | arr 0,0 2.396,1.805 | arr 0,0 -3,0 | dot 0,0 | ang 0,0 3,0 2.396,1.805 37° | ang 0,0 2.396,1.805 -3,0 ?]] || Supplementary angles fit together to make a straight line.
 >> $180 - 37 = 143$ || Subtract from a straight angle.
 ~rule Supplementary angles | $37^\circ$ and $143^\circ$
 ~check Adding $37$ back gives a straight line.
@@ -143,6 +147,7 @@ Which pair of angles is complementary?
 %% unknown
 (a) [1] Are $71^\circ$ and $109^\circ$ complementary, supplementary or neither?
 ~plan Add them.
+>> [[geo auto 220 170 | arr 0,0 3,0 | arr 0,0 0.977,2.837 | arr 0,0 -3,0 | dot 0,0 | ang 0,0 3,0 0.977,2.837 71° | ang 0,0 0.977,2.837 -3,0 109°]] || The two angles make a straight line.
 >> $71 + 109 = 180$, so supplementary || Name the pair from the sum. || A1
 ~rule Supplementary angles | $71^\circ$ and $109^\circ$
 ~check A straight line could be split into these two parts.
@@ -150,6 +155,7 @@ Which pair of angles is complementary?
 ?? 71+109==180
 (b) [2] An angle is $5$ times its complement. Find the angle.
 ~plan Let $c$ be the complement, so the angle is $5c$.
+>> [[geo auto 220 170 | arr 0,0 3,0 | arr 0,0 0.776,2.898 | arr 0,0 0,3 | dot 0,0 | ang 0,0 3,0 0.776,2.898 5c | ang 0,0 0.776,2.898 0,3 c | rt 0,0 3,0 0,3]] || Let $c$ be the complement. The angle is $5c$, and together they make a right angle.
 >> $c + 5c = 90$ || Add the pair. || M1
 >> $c = 15$, so the angle is $75^\circ$ || Solve and multiply by $5$. || A1
 ~rule Complementary angles | $c^\circ$ and $5c^\circ$
@@ -162,6 +168,7 @@ Two complementary angles are in the ratio $2 : 3$.
 
 (a) [3] Find both angles.
 ~plan The ratio gives $5$ equal parts that fill $90^\circ$.
+>> [[geo auto 220 170 | arr 0,0 3,0 | arr 0,0 2.427,1.763 | arr 0,0 0,3 | dot 0,0 | ang 0,0 3,0 2.427,1.763 2k | ang 0,0 2.427,1.763 0,3 3k | rt 0,0 3,0 0,3]] || Let $k$ be one part of the ratio.
 >> $2k + 3k = 90$ || Write the angles with $k$ for one part. || M1
 >> $k = 18$ || Divide by $5$. || M1
 >> $36^\circ$ and $54^\circ$ || Multiply each ratio number by $18$. || A1
@@ -182,6 +189,7 @@ The supplement of an angle is $30^\circ$ more than twice the angle.
 
 (a) [3] Find the angle.
 ~plan Let $a$ be the angle; its supplement is $180 - a$.
+>> [[geo auto 220 170 | arr 0,0 3,0 | arr 0,0 1.928,2.298 | arr 0,0 -3,0 | dot 0,0 | ang 0,0 3,0 1.928,2.298 a | ang 0,0 1.928,2.298 -3,0 2a + 30]] || Let $a$ be the angle. The angle and its supplement make a straight line.
 >> $180 - a = 2a + 30$ || Write the sentence as an equation. || M1
 >> $150 = 3a$ || Collect like terms. || M1
 >> $a = 50$ || Divide by $3$. || A1
@@ -220,6 +228,7 @@ A triangle has sides $5$ cm, $5$ cm and $8$ cm. How is it named by its sides?
 - Scalene :: A scalene triangle has no equal sides. ::: Ignored the pair of equal sides.
 - Right :: That name is about angles, and this has no right angle. ::: Named by angles instead.
 ~plan Count the equal sides.
+>> [[geo auto 210 130 | poly 0,0 8,0 4,3 | side 8,0 0,0 8 cm | side 4,3 8,0 5 cm | side 0,0 4,3 5 cm | tick 0,0 4,3 1 | tick 8,0 4,3 1]] || The marks show the two equal sides.
 >> Two equal sides, so isosceles || Name the triangle.
 ~rule Triangle names | sides $5$, $5$, $8$
 ~check The check $5 + 5 > 8$ shows the triangle closes.
@@ -231,6 +240,7 @@ A triangle has angles $20^\circ$, $70^\circ$ and $90^\circ$. Which description f
 - Right isosceles :: Equal sides need equal angles. ::: Assumed two equal angles.
 - Obtuse scalene :: No angle is more than $90^\circ$. ::: Took $90^\circ$ as obtuse.
 ~plan Look at the largest angle and whether any two match.
+>> [[geo auto 210 130 | poly 0,0 8.24,0 0,3 | rt 0,0 8.24,0 0,3 | ang 8.24,0 0,3 0,0 20° | ang 0,3 0,0 8.24,0 70°]]
 >> Largest is $90$ and all differ || Name it.
 ~rule Triangle names | angles $20$, $70$, $90$
 ~check Different angles mean different side lengths.
@@ -260,6 +270,7 @@ A triangle has angles $a^\circ$, $(a + 20)^\circ$ and $(a + 40)^\circ$.
 
 (a) [3] Find the three angles.
 ~plan Add the angles and set the total to $180$.
+>> [[geo auto 240 170 | poly 0,0 7,0 2.28,3.95 | ang 7,0 2.28,3.95 0,0 a | ang 0,0 7,0 2.28,3.95 a+20 | ang 2.28,3.95 0,0 7,0 a+40]] || Write the angles in a triangle. They must add to $180^\circ$.
 >> $3a + 60 = 180$ || Combine the three angles. || M1
 >> $a = 40$ || Subtract $60$ and divide by $3$. || M1
 >> $40^\circ, 60^\circ, 80^\circ$ || Add the steps back. || A1
@@ -305,6 +316,7 @@ What is the sum of the angles of any quadrilateral?
 - $90^\circ$ :: That is one right angle. ::: Took one angle for the total.
 - $540^\circ$ :: That is a pentagon. ::: Added one triangle too many.
 ~plan Split the shape into triangles.
+>> [[geo auto 210 150 | poly 0,0 6,0 7,3.6 1,4.2 | dash 0,0 7,3.6 | name 4.6,1.1 180° | name 2.5,2.7 180°]] || A diagonal cuts any quadrilateral into two triangles.
 >> $2 \times 180 = 360$ || Count the two triangles.
 ~rule Angle sum of a quadrilateral | any four-sided shape
 ~check A rectangle has four right angles, and $4 \times 90 = 360$.
@@ -316,6 +328,7 @@ Which quadrilateral has four right angles and four equal sides?
 - Rhombus :: A rhombus need not have right angles. ::: Checked only the sides.
 - Trapezoid :: It has only one pair of parallel sides. ::: Picked an unrelated shape.
 ~plan Test both the angle and side conditions.
+>> [[geo auto 140 140 | poly 0,0 4,0 4,4 0,4 | rt 0,0 4,0 0,4 | rt 4,0 4,4 0,0 | rt 4,4 0,4 4,0 | rt 0,4 0,0 4,4 | tick 0,0 4,0 1 | tick 4,0 4,4 1 | tick 4,4 0,4 1 | tick 0,4 0,0 1]]
 >> Square || It is the only one with both.
 ~rule Quadrilateral names | four right angles and four equal sides
 ~check A square is also a rectangle and a rhombus.
@@ -378,6 +391,7 @@ A quadrilateral has angles $k$, $2k$, $3k - 10$ and $k + 20$ degrees.
 
 (a) [3] Find the four angles.
 ~plan All four add to $360$.
+>> [[geo auto 240 180 | poly 0,0 7,0 5,3.46 1.6,5.6 | name 1.3,0.9 k | name 5.7,0.6 2k | name 4.2,3 3k − 10 | name 2.2,4.3 k + 20]] || Label the four angles. They must add to $360^\circ$. Not to scale.
 >> $7k + 10 = 360$ || Combine like terms. || M1
 >> $k = 50$ || Subtract $10$ and divide by $7$. || M1
 >> $50^\circ, 100^\circ, 140^\circ, 70^\circ$ || Put $k$ back. || A1
@@ -402,6 +416,7 @@ On a map, $1$ cm stands for $5$ km. Two places are $7$ cm apart on the map. How 
 - $12$ km :: A scale multiplies. ::: Added the two numbers.
 - $7$ km :: The scale changes the number. ::: Ignored the scale.
 ~plan Each centimeter is worth $5$ km.
+>> [[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 1.714,-0.18 1.714,0.18 | seg 1.714,1.02 1.714,1.38 | name 1.714,1.9 1 | name 1.714,-0.7 5 | seg 3.429,-0.18 3.429,0.18 | seg 3.429,1.02 3.429,1.38 | seg 5.143,-0.18 5.143,0.18 | seg 5.143,1.02 5.143,1.38 | seg 6.857,-0.18 6.857,0.18 | seg 6.857,1.02 6.857,1.38 | seg 8.571,-0.18 8.571,0.18 | seg 8.571,1.02 8.571,1.38 | seg 10.286,-0.18 10.286,0.18 | seg 10.286,1.02 10.286,1.38 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 7 | name 12,-0.7 ? | name -2.03,1.2 map (cm) | name -2.03,0 real (km)]]
 >> $7 \times 5 = 35$ || Multiply.
 ~rule Scale | $1$ cm to $5$ km
 ~check Halfway, $3.5$ cm stands for $17.5$ km.
@@ -425,6 +440,7 @@ A drawing is enlarged so that every length is $3$ times as long. How many times 
 - $6$ :: The two factors multiply. ::: Added $3$ and $3$.
 - $27$ :: That is for volume. ::: Used the cube.
 ~plan Area uses two lengths.
+>> [[geo auto 190 150 | poly -3,0 -1,0 -1,2 -3,2 | part 0,0 2,0 2,2 0,2 | poly 0,2 2,2 2,4 0,4 | poly 0,4 2,4 2,6 0,6 | poly 2,0 4,0 4,2 2,2 | poly 2,2 4,2 4,4 2,4 | poly 2,4 4,4 4,6 2,6 | poly 4,0 6,0 6,2 4,2 | poly 4,2 6,2 6,4 4,4 | poly 4,4 6,4 6,6 4,6]] || Three rows of three small squares fill the enlarged square.
 >> $3 \times 3 = 9$ || Multiply the two length factors.
 ~rule Scale | length factor $3$, so area factor $3^2$
 ~check A $1 \times 1$ square becomes $3 \times 3$, holding nine unit squares.
@@ -444,6 +460,7 @@ The plan of a room uses $1$ cm to $2$ m.
 ?? 4.5*2==9 and 3*2==6
 (b) [1] Find the real floor area.
 ~plan Multiply the real sides.
+>> [[geo auto 210 150 | poly 0,0 9,0 9,6 0,6 | side 9,0 0,0 9 m | side 9,6 9,0 6 m]] || The real room.
 >> $9 \times 6 = 54$ m² || Find the area. || A1
 ~rule Area of a rectangle | $l = 9$, $w = 6$
 ~check The drawing area $13.5$ cm² times $4$ gives $54$.
@@ -462,6 +479,7 @@ Two towns that are $18$ km apart are $6$ cm apart on a map.
 ?? 18/6==3
 (b) [2] A third town is $10.5$ km away. How far apart are they on the map?
 ~plan Divide the real distance by $3$.
+>> [[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 2,-0.18 2,0.18 | seg 2,1.02 2,1.38 | name 2,1.9 1 | name 2,-0.7 3 | seg 7,-0.18 7,0.18 | seg 7,1.02 7,1.38 | name 7,1.9 ? | name 7,-0.7 10.5 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 6 | name 12,-0.7 18 | name -2.03,1.2 map (cm) | name -2.03,0 real (km)]]
 >> $10.5 \div 3$ || Change kilometers into centimeters. || M1
 >> $3.5$ cm || Work it out. || A1
 ~rule Scale | $1$ cm to $3$ km
@@ -475,6 +493,7 @@ A rectangular garden is drawn $8$ cm by $5$ cm using $1$ cm to $1.5$ m.
 (a) [3] Fencing costs $\$7$ per meter. Find the cost of fencing the whole garden.
 ~plan Find the real sides, then the perimeter, then the cost.
 >> $8 \times 1.5 = 12$ m and $5 \times 1.5 = 7.5$ m || Convert both sides. || M1
+>> [[geo auto 220 150 | poly 0,0 12,0 12,7.5 0,7.5 | side 12,0 0,0 12 m | side 12,7.5 12,0 7.5 m | side 0,7.5 12,7.5 12 m | side 0,0 0,7.5 7.5 m]] || The real garden. The fence goes around all four sides.
 >> $2(12 + 7.5) = 39$ m || Find the perimeter. || M1
 ~rule Perimeter of a rectangle | $l = 12$, $w = 7.5$
 >> $39 \times 7 = \$273$ || Multiply by the price. || A1

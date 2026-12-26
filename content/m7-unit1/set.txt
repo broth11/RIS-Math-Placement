@@ -5,6 +5,7 @@ Which number has an absolute value of $15$ and is less than $0$?
 - $-\dfrac{1}{15}$ :: Its absolute value is $\dfrac{1}{15}$. ::: Read absolute value as reciprocal.
 - $0$ :: Its absolute value is $0$. ::: Picked the boundary and not a negative number.
 ~plan Two conditions: a distance of $15$ from zero, and a position on the negative side.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | seg 1,-0.15 1,0.15 | name 1,-0.65 −15 | seg 2,-0.15 2,0.15 | seg 3,-0.15 3,0.15 | seg 4,-0.15 4,0.15 | seg 5,-0.15 5,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 0 | seg 7,-0.15 7,0.15 | seg 8,-0.15 8,0.15 | seg 9,-0.15 9,0.15 | seg 10,-0.15 10,0.15 | seg 11,-0.15 11,0.15 | name 11,-0.65 15 | seg 12,-0.15 12,0.15 | arr 6,0.75 1,0.75 | name 3.5,1.25 15 | dot 1,0]] || Two numbers are $15$ from zero. The one less than $0$ is on the left.
 >> $|-15| = 15$ and $-15 < 0$ || Test the negative number at that distance.
 ~rule Absolute value | $a = -15$
 ~check No other number meets both conditions, since only $15$ and $-15$ are $15$ from zero.
@@ -16,6 +17,7 @@ What is $-16 + 9$?
 - $7$ :: The larger size is negative. ::: Lost the sign of the larger number.
 - $25$ :: The sum must be below $9$. ::: Added the sizes and made them positive.
 ~plan One number is negative and one positive, and the negative one is larger in size.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | seg 0.667,-0.15 0.667,0.15 | name 0.667,-0.65 −16 | seg 1.333,-0.15 1.333,0.15 | seg 2,-0.15 2,0.15 | seg 2.667,-0.15 2.667,0.15 | seg 3.333,-0.15 3.333,0.15 | seg 4,-0.15 4,0.15 | seg 4.667,-0.15 4.667,0.15 | seg 5.333,-0.15 5.333,0.15 | seg 6,-0.15 6,0.15 | seg 6.667,-0.15 6.667,0.15 | name 6.667,-0.65 −7 | seg 7.333,-0.15 7.333,0.15 | seg 8,-0.15 8,0.15 | seg 8.667,-0.15 8.667,0.15 | seg 9.333,-0.15 9.333,0.15 | seg 10,-0.15 10,0.15 | seg 10.667,-0.15 10.667,0.15 | seg 11.333,-0.15 11.333,0.15 | name 11.333,-0.65 0 | seg 12,-0.15 12,0.15 | arr 11.333,0.75 0.667,0.75 | name 6,1.25 −16 | arr 0.667,1.9 6.667,1.9 | name 3.667,2.4 +9 | dash 0.667,0.75 0.667,1.9]] || Go left $16$, then right $9$.
 >> $16 - 9 = 7$, so the sum is $-7$ || Subtract the sizes and keep the sign of $-16$.
 ~rule Adding with different signs | sizes $16$ and $9$
 ~check Adding $16$ to $-7$ gives back $9$.
@@ -27,6 +29,7 @@ What is $-13 - (-8)$?
 - $5$ :: The first number is larger in size. ::: Subtracted $-13$ from $-8$.
 - $21$ :: The first number stays negative. ::: Made both numbers positive and added.
 ~plan Change the subtraction into adding the opposite, then use the rule for different signs.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | seg 0.8,-0.15 0.8,0.15 | name 0.8,-0.65 −13 | seg 1.6,-0.15 1.6,0.15 | seg 2.4,-0.15 2.4,0.15 | seg 3.2,-0.15 3.2,0.15 | seg 4,-0.15 4,0.15 | seg 4.8,-0.15 4.8,0.15 | seg 5.6,-0.15 5.6,0.15 | seg 6.4,-0.15 6.4,0.15 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 −5 | seg 8,-0.15 8,0.15 | seg 8.8,-0.15 8.8,0.15 | seg 9.6,-0.15 9.6,0.15 | seg 10.4,-0.15 10.4,0.15 | seg 11.2,-0.15 11.2,0.15 | name 11.2,-0.65 0 | seg 12,-0.15 12,0.15 | arr 11.2,0.75 0.8,0.75 | name 6,1.25 −13 | arr 0.8,1.9 7.2,1.9 | name 4,2.4 +8 | dash 0.8,0.75 0.8,1.9]] || Subtracting $-8$ is the same as moving $8$ to the right.
 >> $-13 + 8 = -5$ || Add the opposite of $-8$.
 ~rule Subtracting a number | $a = -13$, $b = -8$
 ~check Counting up from $-13$ by $8$ lands on $-5$.
@@ -47,6 +50,7 @@ The elevations of four places are: a lake $-35$ m, a hill $28$ m, a cave $-41$ m
 
 (a) [2] Order the places from lowest to highest.
 ~plan Lower means further left on a number line, so the larger negative size comes first.
+>> [[geo auto 190 190 | seg 0,-6.4 0,4.498 | dash -1.5,0 1.5,0 | tag -1.5,0 w sea level | dot 0,4.098 | tag 0,4.098 e hill 28 m | dot 0,0.878 | tag 0,0.878 e village 6 m | dot 0,-5.122 | tag 0,-5.122 e lake −35 m | dot 0,-6 | tag 0,-6 e cave −41 m]] || Read the scale from the bottom up.
 >> $-41 < -35 < 6 < 28$ || Compare the negative elevations first. || M1
 >> Cave, lake, village, hill || Name the places in that order. || A1
 ~skip rule: this orders four integers
@@ -84,6 +88,7 @@ A lift in a mine is at $-174$ m, measured from ground level. It rises to $-48$ m
 
 (a) [2] How far did it rise?
 ~plan The change is the new position minus the old one.
+>> [[geo auto 190 190 | seg 0,-6.4 0,0.4 | dash -1.5,0 1.5,0 | tag -1.5,0 w ground 0 | dot 0,-1.655 | tag 0,-1.655 e −48 m | dot 0,-6 | tag 0,-6 e −174 m | arr -0.7,-6 -0.7,-1.655 | tag -0.7,-3.828 w rise ?]] || The rise is the end minus the start.
 >> $-48 - (-174)$ || Subtract the starting position from the new one. || M1
 ~rule Change | new $-48$, old $-174$
 >> $126$ m || Add $174$ to $-48$. || A1
@@ -92,6 +97,7 @@ A lift in a mine is at $-174$ m, measured from ground level. It rises to $-48$ m
 ?? -48-(-174)==126
 (b) [2] It then goes down $96$ m. Find its new position.
 ~plan Going down is taken away from the current position.
+>> [[geo auto 190 190 | seg 0,-6.4 0,0.4 | dash -1.5,0 1.5,0 | tag -1.5,0 w ground 0 | dot 0,-2 | tag 0,-2 e −48 m | dot 0,-6 | tag 0,-6 e ? | arr -0.7,-2 -0.7,-6 | tag -0.7,-4 w −96]] || Going down is a negative change.
 >> $-48 - 96$ || Take the descent from the position. || M1
 >> $-144$ m || Add the two negative amounts. || A1
 ~rule Subtracting a number | $a = -48$, $b = 96$
@@ -123,6 +129,7 @@ The noon temperatures, in $^\circ$C, on five days are $-7,\; 3,\; -2,\; -9,\; 5$
 
 (a) [2] Find the range.
 ~plan Pick the greatest and least values first, then find the gap.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −10 | seg 0.75,-0.15 0.75,0.15 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 −8 | seg 2.25,-0.15 2.25,0.15 | seg 3,-0.15 3,0.15 | name 3,-0.65 −6 | seg 3.75,-0.15 3.75,0.15 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 −4 | seg 5.25,-0.15 5.25,0.15 | seg 6,-0.15 6,0.15 | name 6,-0.65 −2 | seg 6.75,-0.15 6.75,0.15 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 0 | seg 8.25,-0.15 8.25,0.15 | seg 9,-0.15 9,0.15 | name 9,-0.65 2 | seg 9.75,-0.15 9.75,0.15 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 4 | seg 11.25,-0.15 11.25,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 6 | arr 0.75,0.75 11.25,0.75 | name 6,1.25 range | dot 2.25,0 | dot 9.75,0 | dot 6,0 | dot 0.75,0 | dot 11.25,0]] || The range is the distance from the lowest to the highest.
 >> $5 - (-9)$ || Subtract the lowest from the highest. || M1
 ~rule Subtracting a number | $a = 5$, $b = -9$
 >> $14^\circ$C || Add $9$ to $5$. || A1

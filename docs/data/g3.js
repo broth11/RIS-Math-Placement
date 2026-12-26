@@ -252,6 +252,10 @@ window.UNITS.g3={
          "p": "The perimeter goes round all four sides, two of each kind."
         },
         {
+         "f": "[[geo auto 230 150 | poly 0,0 7,0 7,3 0,3 | side 7,0 0,0 3w + 1 | side 7,3 7,0 w | side 0,3 7,3 3w + 1 | side 0,0 0,3 w]]",
+         "c": "Label all four sides and go once around."
+        },
+        {
          "w": "$2(3w + 1) + 2w$",
          "r": "Add two lengths and two widths.",
          "m": "M1",
@@ -1465,6 +1469,10 @@ window.UNITS.g3={
          "p": "Two fifths of the unknown total equals the amount saved."
         },
         {
+         "f": "[[geo auto 290 100 | part 0,0 2.2,0 2.2,1.2 0,1.2 | name 1.1,0.6 17 | part 2.2,0 4.4,0 4.4,1.2 2.2,1.2 | name 3.3,0.6 17 | poly 4.4,0 6.6,0 6.6,1.2 4.4,1.2 | poly 6.6,0 8.8,0 8.8,1.2 6.6,1.2 | poly 8.8,0 11,0 11,1.2 8.8,1.2 | dim 0,1.2 4.4,1.2 34 | dim 11,0 0,0 m | seg 2.2,2.49 2.2,2.49 | seg 5.5,-1.29 5.5,-1.29]]",
+         "c": "Two of the five equal parts make $34$."
+        },
+        {
          "w": "$\\dfrac25 m = 34$",
          "r": "Write the sentence as an equation.",
          "m": "M1"
@@ -1875,6 +1883,10 @@ window.UNITS.g3={
          "p": "The total is the start fee plus the rate times the distance."
         },
         {
+         "f": "[[geo auto 290 90 | poly 0,0 3,0 3,1.2 0,1.2 | name 1.5,0.6 4.50 | part 3,0 10.5,0 10.5,1.2 3,1.2 | name 6.75,0.6 1.80 × d | dim 0,1.2 10.5,1.2 18.90 | seg 5.25,2.431 5.25,2.431]]",
+         "c": "The fare is the starting charge and the charge for distance."
+        },
+        {
          "w": "$4.50 + 1.80d = 18.90$",
          "r": "Write the cost as an equation.",
          "m": "M1"
@@ -2092,6 +2104,10 @@ window.UNITS.g3={
        "p": "Ask which cost repeats and which happens only once."
       },
       {
+       "f": "[[geo auto 290 90 | part 0,0 2.4,0 2.4,1.2 0,1.2 | name 1.2,0.6 p | poly 2.4,0 4.8,0 4.8,1.2 2.4,1.2 | name 3.6,0.6 p | poly 4.8,0 7.2,0 7.2,1.2 4.8,1.2 | name 6,0.6 p | poly 7.2,0 9.6,0 9.6,1.2 7.2,1.2 | name 8.4,0.6 p | poly 9.6,0 10.8,0 10.8,1.2 9.6,1.2 | name 10.2,0.6 3 | dim 0,1.2 10.8,1.2 47 | seg 5.4,2.466 5.4,2.466]]",
+       "c": "Four equal prices and the fee make the total."
+      },
+      {
        "w": "$4p + 3 = 47$",
        "r": "Add the once-only fee to the four tickets."
       },
@@ -2161,6 +2177,10 @@ window.UNITS.g3={
          "p": "Each person pays a third of the bill plus a tip."
         },
         {
+         "f": "[[geo auto 290 90 | part 0,0 5.5,0 5.5,1.2 0,1.2 | name 2.75,0.6 b ÷ 3 | poly 5.5,0 7.1,0 7.1,1.2 5.5,1.2 | name 6.3,0.6 2 | name -1.95,0.6 one friend | dim 0,1.2 7.1,1.2 13 | seg 3.55,2.409 3.55,2.409]]",
+         "c": "Each payment is one third of the bill and the tip."
+        },
+        {
          "w": "$\\dfrac{b}{3} + 2 = 13$",
          "r": "Write one person's payment.",
          "m": "M1"
@@ -2227,6 +2247,10 @@ window.UNITS.g3={
          "p": "Name the width $w$, write the length from it, and use the perimeter."
         },
         {
+         "f": "[[geo auto 230 150 | poly 0,0 7,0 7,4 0,4 | side 7,0 0,0 w + 5 | side 7,4 7,0 w | side 0,4 7,4 w + 5 | side 0,0 0,4 w | name 3.5,2 perimeter 58]]",
+         "c": "Label all four sides and go once around."
+        },
+        {
          "w": "$2w + 2(w + 5) = 58$",
          "r": "Let $w$ be the width and add all four sides.",
          "m": "M1",
@@ -2270,6 +2294,10 @@ window.UNITS.g3={
        "sol": [
         {
          "p": "Use the two side lengths found."
+        },
+        {
+         "f": "[[geo auto 230 170 | poly 0,0 17,0 17,12 0,12 | side 17,0 0,0 17 cm | side 17,12 17,0 12 cm]]",
+         "c": "Write the lengths that were found on the rectangle."
         },
         {
          "w": "$12 \\times 17$",
@@ -2899,6 +2927,10 @@ window.UNITS.g3={
        "p": "Equal rows mean that $12$ is a factor of the total."
       },
       {
+       "f": "[[area ? ? | 12 | 36a 24]]",
+       "c": "Twelve rows make one side of the rectangle. The other side is the number in a row."
+      },
+      {
        "w": "$36a + 24 = 12(3a + 2)$",
        "r": "Factor out $12$.",
        "m": "M1",
@@ -2977,6 +3009,10 @@ window.UNITS.g3={
        "p": "The start minus the fall equals the end."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −4 | seg 1.2,-0.15 1.2,0.15 | name 1.2,-0.65 −3 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 −2 | seg 3.6,-0.15 3.6,0.15 | name 3.6,-0.65 −1 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 0 | seg 6,-0.15 6,0.15 | name 6,-0.65 1 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 2 | seg 8.4,-0.15 8.4,0.15 | name 8.4,-0.65 3 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 4 | seg 10.8,-0.15 10.8,0.15 | name 10.8,-0.65 5 | seg 12,-0.15 12,0.15 | name 12,-0.65 6 | arr 10.2,0.75 2.4,0.75 | name 6.3,1.25 −6.5 | dot 10.2,0 | name 10.2,-1.4 t | dot 2.4,0]]",
+       "c": "The fall starts at $t$ and ends at $-2$."
+      },
+      {
        "w": "$t - 6.5 = -2$",
        "r": "Write the change as an equation.",
        "m": "M1"
@@ -3045,6 +3081,10 @@ window.UNITS.g3={
      "sol": [
       {
        "p": "Separate the one-off fee from the repeating charge."
+      },
+      {
+       "f": "[[geo auto 290 90 | poly 0,0 4,0 4,1.2 0,1.2 | name 2,0.6 25 | part 4,0 10.5,0 10.5,1.2 4,1.2 | name 7.25,0.6 3.50 × n | dim 0,1.2 10.5,1.2 67 | seg 5.25,2.431 5.25,2.431]]",
+       "c": ""
       },
       {
        "w": "$25 + 3.5n = 67$",
@@ -3982,6 +4022,10 @@ window.UNITS.g3={
        "p": "What is left is $\\dfrac58$ of the tank."
       },
       {
+       "f": "[[geo auto 300 100 | poly 0,0 4.2,0 4.2,1.2 0,1.2 | name 2.1,0.6 3/8 used | part 4.2,0 11.2,0 11.2,1.2 4.2,1.2 | name 7.7,0.6 5/8 left: 45 | dim 0,1.2 11.2,1.2 c | seg 5.6,2.469 5.6,2.469]]",
+       "c": "If $\\frac38$ is used, $\\frac58$ is left."
+      },
+      {
        "w": "$\\dfrac58 c = 45$",
        "r": "Write the remaining share as an equation.",
        "m": "M1"
@@ -4050,6 +4094,10 @@ window.UNITS.g3={
      "sol": [
       {
        "p": "The discount comes off first, then the rest is shared."
+      },
+      {
+       "f": "[[geo auto 300 90 | part 0,0 2.3,0 2.3,1.2 0,1.2 | name 1.15,0.6 14.50 | part 2.3,0 4.6,0 4.6,1.2 2.3,1.2 | name 3.45,0.6 14.50 | part 4.6,0 6.9,0 6.9,1.2 4.6,1.2 | name 5.75,0.6 14.50 | part 6.9,0 9.2,0 9.2,1.2 6.9,1.2 | name 8.05,0.6 14.50 | poly 9.2,0 10.4,0 10.4,1.2 9.2,1.2 | name 9.8,0.6 6 | dim 0,1.2 10.4,1.2 b | seg 5.2,2.409 5.2,2.409]]",
+       "c": "The four payments and the discount make the whole bill."
       },
       {
        "w": "$\\dfrac{b - 6}{4} = 14.5$",
@@ -4129,6 +4177,10 @@ window.UNITS.g3={
      "sol": [
       {
        "p": "Name the second shelf $n$ and write the first shelf from it."
+      },
+      {
+       "f": "[[geo auto 290 110 | part 0,0 3.5,0 3.5,1.2 0,1.2 | name 1.75,0.6 n | name -1.31,0.6 second | poly 0,-1.75 3.5,-1.75 3.5,-0.55 0,-0.55 | name 1.75,-1.15 n | poly 3.5,-1.75 5.9,-1.75 5.9,-0.55 3.5,-0.55 | name 4.7,-1.15 n − 12 | name -1.31,-1.15 first]]",
+       "c": "Both shelves together hold $60$ books."
       },
       {
        "w": "$n + (2n - 12) = 60$",
@@ -4321,6 +4373,10 @@ window.UNITS.g3={
      "sol": [
       {
        "p": "Savings plus weekly amounts reach the price."
+      },
+      {
+       "f": "[[geo auto 290 90 | poly 0,0 2.4,0 2.4,1.2 0,1.2 | name 1.2,0.6 36 | part 2.4,0 11,0 11,1.2 2.4,1.2 | name 6.7,0.6 12 × w | dim 0,1.2 11,1.2 180 | seg 5.5,2.49 5.5,2.49]]",
+       "c": ""
       },
       {
        "w": "$36 + 12w = 180$",

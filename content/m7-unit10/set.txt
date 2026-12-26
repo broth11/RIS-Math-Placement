@@ -5,6 +5,7 @@ A sandwich uses one of $2$ breads and one of $5$ fillings. How many sandwiches a
 - $25$ :: There are only two breads. ::: Squared the fillings.
 - $32$ :: Multiply, do not raise a power. ::: Computed $2^5$.
 ~plan Multiply the counts.
+>> [[geo auto 270 100 | name 0.8,0.5 A | name 2.4,0.5 B | name 4,0.5 C | name 5.6,0.5 D | name 7.2,0.5 E | name -1.4,-0.5 bread 1 | plain 0,-1 1.6,-1 1.6,0 0,0 | plain 1.6,-1 3.2,-1 3.2,0 1.6,0 | plain 3.2,-1 4.8,-1 4.8,0 3.2,0 | plain 4.8,-1 6.4,-1 6.4,0 4.8,0 | plain 6.4,-1 8,-1 8,0 6.4,0 | name -1.4,-1.5 bread 2 | plain 0,-2 1.6,-2 1.6,-1 0,-1 | plain 1.6,-2 3.2,-2 3.2,-1 1.6,-1 | plain 3.2,-2 4.8,-2 4.8,-1 3.2,-1 | plain 4.8,-2 6.4,-2 6.4,-1 4.8,-1 | plain 6.4,-2 8,-2 8,-1 6.4,-1]] || Each box is one sandwich.
 >> $2 \times 5 = 10$ || Multiply.
 ~rule Multiplication principle | $2$ then $5$
 ~check Each bread gives five sandwiches.
@@ -41,6 +42,7 @@ The spinner with $3$ equal parts is spun twice. What is the probability of A bot
 - $\dfrac13$ :: Two spins make it rarer. ::: Used one spin.
 - $\dfrac16$ :: The spins are separate. ::: Added the denominators.
 ~plan Multiply the two chances.
+>> [[geo auto 190 130 | name 0.8,0.5 A | name 2.4,0.5 B | name 4,0.5 C | name -0.7,-0.5 A | part 0,-1 1.6,-1 1.6,0 0,0 | plain 1.6,-1 3.2,-1 3.2,0 1.6,0 | plain 3.2,-1 4.8,-1 4.8,0 3.2,0 | name -0.7,-1.5 B | plain 0,-2 1.6,-2 1.6,-1 0,-1 | plain 1.6,-2 3.2,-2 3.2,-1 1.6,-1 | plain 3.2,-2 4.8,-2 4.8,-1 3.2,-1 | name -0.7,-2.5 C | plain 0,-3 1.6,-3 1.6,-2 0,-2 | plain 1.6,-3 3.2,-3 3.2,-2 1.6,-2 | plain 3.2,-3 4.8,-3 4.8,-2 3.2,-2]] || All nine pairs are equally likely.
 >> $\dfrac13 \times \dfrac13 = \dfrac19$ || Multiply.
 ~rule Two independent events | two spins
 ~check One of nine pairs is A, A.
@@ -63,6 +65,7 @@ Find the mean absolute deviation of $2$, $4$, $9$, $9$.
 - $7$ :: That is the range. ::: Used the range.
 - $12$ :: Divide by $4$. ::: Added the distances.
 ~plan Mean first, then the average distance.
+>> [[geo auto 330 150 | seg -.4,0 12.4,0 | dash 6.667,0 6.667,3.9 | name 6.667,4.4 mean 6 | seg 0,-0.15 0,0.15 | name 0,-0.65 1 | seg 1.333,-0.15 1.333,0.15 | name 1.333,-0.65 2 | seg 2.667,-0.15 2.667,0.15 | name 2.667,-0.65 3 | seg 4,-0.15 4,0.15 | name 4,-0.65 4 | seg 5.333,-0.15 5.333,0.15 | name 5.333,-0.65 5 | seg 6.667,-0.15 6.667,0.15 | name 6.667,-0.65 6 | seg 8,-0.15 8,0.15 | name 8,-0.65 7 | seg 9.333,-0.15 9.333,0.15 | name 9.333,-0.65 8 | seg 10.667,-0.15 10.667,0.15 | name 10.667,-0.65 9 | seg 12,-0.15 12,0.15 | name 12,-0.65 10 | dot 1.333,0.75 | seg 1.333,0.75 6.667,0.75 | tag 1.333,0.75 w 4 | dot 4,1.6 | seg 4,1.6 6.667,1.6 | tag 4,1.6 w 2 | dot 10.667,2.45 | seg 10.667,2.45 6.667,2.45 | tag 10.667,2.45 e 3 | dot 10.667,3.3 | seg 10.667,3.3 6.667,3.3 | tag 10.667,3.3 e 3]] || Each line is the distance of a value from the mean, $6$.
 >> $\dfrac{4 + 2 + 3 + 3}{4} = 3$ || Average the distances from $6$.
 ~rule Mean absolute deviation | four values
 ~check The distances are all near $3$.
@@ -127,6 +130,7 @@ The bag has $4$ red (R) and $6$ yellow (Y) counters. Two are picked without repl
 
 (a) [3] What is the probability both are yellow?
 ~plan The second pick comes from $9$ counters.
+>> [[tree Y 6/10 > Y 5/9, R 4/9 | R 4/10 > Y 6/9, R 3/9]] || One counter is missing for the second pick. Follow the top path.
 >> $\dfrac{6}{10}$ || First yellow. || M1
 >> $\dfrac59$ || Second yellow after one is gone. || M1
 >> $\dfrac13$ || Multiply and simplify. || A1
@@ -165,6 +169,7 @@ Route A times in minutes were $12$, $13$, $14$, $15$, $16$. Route B times were $
 ?? sum(abs(x-14) for x in [12,13,14,15,16])/5==1.2
 (b) [1] The difference of the means is how many deviations?
 ~plan Measure the gap in units of one deviation.
+>> [[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 11 | seg 1,-0.15 1,0.15 | name 1,-0.65 12 | seg 2,-0.15 2,0.15 | name 2,-0.65 13 | seg 3,-0.15 3,0.15 | name 3,-0.65 14 | seg 4,-0.15 4,0.15 | name 4,-0.65 15 | seg 5,-0.15 5,0.15 | name 5,-0.65 16 | seg 6,-0.15 6,0.15 | name 6,-0.65 17 | seg 7,-0.15 7,0.15 | name 7,-0.65 18 | seg 8,-0.15 8,0.15 | name 8,-0.65 19 | seg 9,-0.15 9,0.15 | name 9,-0.65 20 | seg 10,-0.15 10,0.15 | name 10,-0.65 21 | seg 11,-0.15 11,0.15 | name 11,-0.65 22 | seg 12,-0.15 12,0.15 | name 12,-0.65 23 | arr 3,0.75 9,0.75 | name 6,1.25 6 | dot 1,0 | dot 2,0 | dot 3,0 | dot 4,0 | dot 5,0 | dot 7,0 | dot 8,0 | dot 9,0 | dot 10,0 | dot 11,0 | dot 3,0 | name 3,-1.4 A | dot 9,0 | name 9,-1.4 B]] || The arrow joins the means of the two routes.
 >> $6 \div 1.2 = 5$ || Gap over spread. || A1
 ~rule Mean absolute deviation | used as a unit
 ~check Five lots of $1.2$ make $6$.
@@ -205,6 +210,7 @@ A gardener planted $50$ seeds and $45$ sprouted.
 ?? 45/50==0.9
 (b) [2] Two seeds are planted. Use your answer to estimate the chance that both sprout.
 ~plan Seeds grow separately from each other.
+>> [[tree S 0.9 > S 0.9, N 0.1 | N 0.1 > S 0.9, N 0.1]] || S means the seed sprouts and N means it does not.
 >> $0.9 \times 0.9$ || Multiply the chances. || M1
 >> $0.81$ || Work it out. || A1
 ~rule Two independent events | two seeds

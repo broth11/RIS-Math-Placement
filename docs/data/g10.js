@@ -49,6 +49,10 @@ window.UNITS.g10={
        "p": "One choice of each, so multiply."
       },
       {
+       "f": "[[geo auto 250 130 | name 0.8,0.5 A | name 2.4,0.5 B | name 4,0.5 C | name 5.6,0.5 D | name -1.4,-0.5 soup 1 | plain 0,-1 1.6,-1 1.6,0 0,0 | plain 1.6,-1 3.2,-1 3.2,0 1.6,0 | plain 3.2,-1 4.8,-1 4.8,0 3.2,0 | plain 4.8,-1 6.4,-1 6.4,0 4.8,0 | name -1.4,-1.5 soup 2 | plain 0,-2 1.6,-2 1.6,-1 0,-1 | plain 1.6,-2 3.2,-2 3.2,-1 1.6,-1 | plain 3.2,-2 4.8,-2 4.8,-1 3.2,-1 | plain 4.8,-2 6.4,-2 6.4,-1 4.8,-1 | name -1.4,-2.5 soup 3 | plain 0,-3 1.6,-3 1.6,-2 0,-2 | plain 1.6,-3 3.2,-3 3.2,-2 1.6,-2 | plain 3.2,-3 4.8,-3 4.8,-2 3.2,-2 | plain 4.8,-3 6.4,-3 6.4,-2 4.8,-2]]",
+       "c": "Each box is one lunch: a soup with a sandwich A, B, C or D."
+      },
+      {
        "w": "$3 \\times 4 = 12$",
        "r": "Multiply the two numbers of choices.",
        "rules": [
@@ -99,6 +103,10 @@ window.UNITS.g10={
      "sol": [
       {
        "p": "Count each object's results and multiply."
+      },
+      {
+       "f": "[[geo auto 260 140 | name 0.7,0.5 1 | name 2.1,0.5 2 | name 3.5,0.5 3 | name 4.9,0.5 4 | name 6.3,0.5 5 | name 7.7,0.5 6 | name -0.7,-0.5 HH | plain 0,-1 1.4,-1 1.4,0 0,0 | plain 1.4,-1 2.8,-1 2.8,0 1.4,0 | plain 2.8,-1 4.2,-1 4.2,0 2.8,0 | plain 4.2,-1 5.6,-1 5.6,0 4.2,0 | plain 5.6,-1 7,-1 7,0 5.6,0 | plain 7,-1 8.4,-1 8.4,0 7,0 | name -0.7,-1.5 HT | plain 0,-2 1.4,-2 1.4,-1 0,-1 | plain 1.4,-2 2.8,-2 2.8,-1 1.4,-1 | plain 2.8,-2 4.2,-2 4.2,-1 2.8,-1 | plain 4.2,-2 5.6,-2 5.6,-1 4.2,-1 | plain 5.6,-2 7,-2 7,-1 5.6,-1 | plain 7,-2 8.4,-2 8.4,-1 7,-1 | name -0.7,-2.5 TH | plain 0,-3 1.4,-3 1.4,-2 0,-2 | plain 1.4,-3 2.8,-3 2.8,-2 1.4,-2 | plain 2.8,-3 4.2,-3 4.2,-2 2.8,-2 | plain 4.2,-3 5.6,-3 5.6,-2 4.2,-2 | plain 5.6,-3 7,-3 7,-2 5.6,-2 | plain 7,-3 8.4,-3 8.4,-2 7,-2 | name -0.7,-3.5 TT | plain 0,-4 1.4,-4 1.4,-3 0,-3 | plain 1.4,-4 2.8,-4 2.8,-3 1.4,-3 | plain 2.8,-4 4.2,-4 4.2,-3 2.8,-3 | plain 4.2,-4 5.6,-4 5.6,-3 4.2,-3 | plain 5.6,-4 7,-4 7,-3 5.6,-3 | plain 7,-4 8.4,-4 8.4,-3 7,-3]]",
+       "c": "Two coins give four rows. The number cube gives six columns."
       },
       {
        "w": "$2 \\times 2 \\times 6 = 24$",
@@ -216,6 +224,10 @@ window.UNITS.g10={
        "sol": [
         {
          "p": "The digit is fixed and the letter is free."
+        },
+        {
+         "f": "[[geo auto 310 150 | name 0.55,0.5 0 | name 1.65,0.5 1 | name 2.75,0.5 2 | name 3.85,0.5 3 | name 4.95,0.5 4 | name 6.05,0.5 5 | name 7.15,0.5 6 | name 8.25,0.5 7 | name 9.35,0.5 8 | name 10.45,0.5 9 | name -0.7,-0.5 A | plain 0,-1 1.1,-1 1.1,0 0,0 | plain 1.1,-1 2.2,-1 2.2,0 1.1,0 | plain 2.2,-1 3.3,-1 3.3,0 2.2,0 | plain 3.3,-1 4.4,-1 4.4,0 3.3,0 | plain 4.4,-1 5.5,-1 5.5,0 4.4,0 | plain 5.5,-1 6.6,-1 6.6,0 5.5,0 | plain 6.6,-1 7.7,-1 7.7,0 6.6,0 | part 7.7,-1 8.8,-1 8.8,0 7.7,0 | plain 8.8,-1 9.9,-1 9.9,0 8.8,0 | plain 9.9,-1 11,-1 11,0 9.9,0 | name -0.7,-1.5 B | plain 0,-2 1.1,-2 1.1,-1 0,-1 | plain 1.1,-2 2.2,-2 2.2,-1 1.1,-1 | plain 2.2,-2 3.3,-2 3.3,-1 2.2,-1 | plain 3.3,-2 4.4,-2 4.4,-1 3.3,-1 | plain 4.4,-2 5.5,-2 5.5,-1 4.4,-1 | plain 5.5,-2 6.6,-2 6.6,-1 5.5,-1 | plain 6.6,-2 7.7,-2 7.7,-1 6.6,-1 | part 7.7,-2 8.8,-2 8.8,-1 7.7,-1 | plain 8.8,-2 9.9,-2 9.9,-1 8.8,-1 | plain 9.9,-2 11,-2 11,-1 9.9,-1 | name -0.7,-2.5 C | plain 0,-3 1.1,-3 1.1,-2 0,-2 | plain 1.1,-3 2.2,-3 2.2,-2 1.1,-2 | plain 2.2,-3 3.3,-3 3.3,-2 2.2,-2 | plain 3.3,-3 4.4,-3 4.4,-2 3.3,-2 | plain 4.4,-3 5.5,-3 5.5,-2 4.4,-2 | plain 5.5,-3 6.6,-3 6.6,-2 5.5,-2 | plain 6.6,-3 7.7,-3 7.7,-2 6.6,-2 | part 7.7,-3 8.8,-3 8.8,-2 7.7,-2 | plain 8.8,-3 9.9,-3 9.9,-2 8.8,-2 | plain 9.9,-3 11,-3 11,-2 9.9,-2 | name -0.7,-3.5 D | plain 0,-4 1.1,-4 1.1,-3 0,-3 | plain 1.1,-4 2.2,-4 2.2,-3 1.1,-3 | plain 2.2,-4 3.3,-4 3.3,-3 2.2,-3 | plain 3.3,-4 4.4,-4 4.4,-3 3.3,-3 | plain 4.4,-4 5.5,-4 5.5,-3 4.4,-3 | plain 5.5,-4 6.6,-4 6.6,-3 5.5,-3 | plain 6.6,-4 7.7,-4 7.7,-3 6.6,-3 | part 7.7,-4 8.8,-4 8.8,-3 7.7,-3 | plain 8.8,-4 9.9,-4 9.9,-3 8.8,-3 | plain 9.9,-4 11,-4 11,-3 9.9,-3 | name -0.7,-4.5 E | plain 0,-5 1.1,-5 1.1,-4 0,-4 | plain 1.1,-5 2.2,-5 2.2,-4 1.1,-4 | plain 2.2,-5 3.3,-5 3.3,-4 2.2,-4 | plain 3.3,-5 4.4,-5 4.4,-4 3.3,-4 | plain 4.4,-5 5.5,-5 5.5,-4 4.4,-4 | plain 5.5,-5 6.6,-5 6.6,-4 5.5,-4 | plain 6.6,-5 7.7,-5 7.7,-4 6.6,-4 | part 7.7,-5 8.8,-5 8.8,-4 7.7,-4 | plain 8.8,-5 9.9,-5 9.9,-4 8.8,-4 | plain 9.9,-5 11,-5 11,-4 9.9,-4]]",
+         "c": "Each box is one code. The codes that end in $7$ make one column."
         },
         {
          "w": "$5$ codes",
@@ -348,6 +360,10 @@ window.UNITS.g10={
          "w": "$10 \\times 9 = 90$",
          "r": "Nine choices remain for the second digit.",
          "m": "M1"
+        },
+        {
+         "f": "[[geo auto 250 260 | name 0.5,0.5 0 | name 1.5,0.5 1 | name 2.5,0.5 2 | name 3.5,0.5 3 | name 4.5,0.5 4 | name 5.5,0.5 5 | name 6.5,0.5 6 | name 7.5,0.5 7 | name 8.5,0.5 8 | name 9.5,0.5 9 | name -0.7,-0.5 0 | part 0,-1 1,-1 1,0 0,0 | plain 1,-1 2,-1 2,0 1,0 | plain 2,-1 3,-1 3,0 2,0 | plain 3,-1 4,-1 4,0 3,0 | plain 4,-1 5,-1 5,0 4,0 | plain 5,-1 6,-1 6,0 5,0 | plain 6,-1 7,-1 7,0 6,0 | plain 7,-1 8,-1 8,0 7,0 | plain 8,-1 9,-1 9,0 8,0 | plain 9,-1 10,-1 10,0 9,0 | name -0.7,-1.5 1 | plain 0,-2 1,-2 1,-1 0,-1 | part 1,-2 2,-2 2,-1 1,-1 | plain 2,-2 3,-2 3,-1 2,-1 | plain 3,-2 4,-2 4,-1 3,-1 | plain 4,-2 5,-2 5,-1 4,-1 | plain 5,-2 6,-2 6,-1 5,-1 | plain 6,-2 7,-2 7,-1 6,-1 | plain 7,-2 8,-2 8,-1 7,-1 | plain 8,-2 9,-2 9,-1 8,-1 | plain 9,-2 10,-2 10,-1 9,-1 | name -0.7,-2.5 2 | plain 0,-3 1,-3 1,-2 0,-2 | plain 1,-3 2,-3 2,-2 1,-2 | part 2,-3 3,-3 3,-2 2,-2 | plain 3,-3 4,-3 4,-2 3,-2 | plain 4,-3 5,-3 5,-2 4,-2 | plain 5,-3 6,-3 6,-2 5,-2 | plain 6,-3 7,-3 7,-2 6,-2 | plain 7,-3 8,-3 8,-2 7,-2 | plain 8,-3 9,-3 9,-2 8,-2 | plain 9,-3 10,-3 10,-2 9,-2 | name -0.7,-3.5 3 | plain 0,-4 1,-4 1,-3 0,-3 | plain 1,-4 2,-4 2,-3 1,-3 | plain 2,-4 3,-4 3,-3 2,-3 | part 3,-4 4,-4 4,-3 3,-3 | plain 4,-4 5,-4 5,-3 4,-3 | plain 5,-4 6,-4 6,-3 5,-3 | plain 6,-4 7,-4 7,-3 6,-3 | plain 7,-4 8,-4 8,-3 7,-3 | plain 8,-4 9,-4 9,-3 8,-3 | plain 9,-4 10,-4 10,-3 9,-3 | name -0.7,-4.5 4 | plain 0,-5 1,-5 1,-4 0,-4 | plain 1,-5 2,-5 2,-4 1,-4 | plain 2,-5 3,-5 3,-4 2,-4 | plain 3,-5 4,-5 4,-4 3,-4 | part 4,-5 5,-5 5,-4 4,-4 | plain 5,-5 6,-5 6,-4 5,-4 | plain 6,-5 7,-5 7,-4 6,-4 | plain 7,-5 8,-5 8,-4 7,-4 | plain 8,-5 9,-5 9,-4 8,-4 | plain 9,-5 10,-5 10,-4 9,-4 | name -0.7,-5.5 5 | plain 0,-6 1,-6 1,-5 0,-5 | plain 1,-6 2,-6 2,-5 1,-5 | plain 2,-6 3,-6 3,-5 2,-5 | plain 3,-6 4,-6 4,-5 3,-5 | plain 4,-6 5,-6 5,-5 4,-5 | part 5,-6 6,-6 6,-5 5,-5 | plain 6,-6 7,-6 7,-5 6,-5 | plain 7,-6 8,-6 8,-5 7,-5 | plain 8,-6 9,-6 9,-5 8,-5 | plain 9,-6 10,-6 10,-5 9,-5 | name -0.7,-6.5 6 | plain 0,-7 1,-7 1,-6 0,-6 | plain 1,-7 2,-7 2,-6 1,-6 | plain 2,-7 3,-7 3,-6 2,-6 | plain 3,-7 4,-7 4,-6 3,-6 | plain 4,-7 5,-7 5,-6 4,-6 | plain 5,-7 6,-7 6,-6 5,-6 | part 6,-7 7,-7 7,-6 6,-6 | plain 7,-7 8,-7 8,-6 7,-6 | plain 8,-7 9,-7 9,-6 8,-6 | plain 9,-7 10,-7 10,-6 9,-6 | name -0.7,-7.5 7 | plain 0,-8 1,-8 1,-7 0,-7 | plain 1,-8 2,-8 2,-7 1,-7 | plain 2,-8 3,-8 3,-7 2,-7 | plain 3,-8 4,-8 4,-7 3,-7 | plain 4,-8 5,-8 5,-7 4,-7 | plain 5,-8 6,-8 6,-7 5,-7 | plain 6,-8 7,-8 7,-7 6,-7 | part 7,-8 8,-8 8,-7 7,-7 | plain 8,-8 9,-8 9,-7 8,-7 | plain 9,-8 10,-8 10,-7 9,-7 | name -0.7,-8.5 8 | plain 0,-9 1,-9 1,-8 0,-8 | plain 1,-9 2,-9 2,-8 1,-8 | plain 2,-9 3,-9 3,-8 2,-8 | plain 3,-9 4,-9 4,-8 3,-8 | plain 4,-9 5,-9 5,-8 4,-8 | plain 5,-9 6,-9 6,-8 5,-8 | plain 6,-9 7,-9 7,-8 6,-8 | plain 7,-9 8,-9 8,-8 7,-8 | part 8,-9 9,-9 9,-8 8,-8 | plain 9,-9 10,-9 10,-8 9,-8 | name -0.7,-9.5 9 | plain 0,-10 1,-10 1,-9 0,-9 | plain 1,-10 2,-10 2,-9 1,-9 | plain 2,-10 3,-10 3,-9 2,-9 | plain 3,-10 4,-10 4,-9 3,-9 | plain 4,-10 5,-10 5,-9 4,-9 | plain 5,-10 6,-10 6,-9 5,-9 | plain 6,-10 7,-10 7,-9 6,-9 | plain 7,-10 8,-10 8,-9 7,-9 | plain 8,-10 9,-10 9,-9 8,-9 | part 9,-10 10,-10 10,-9 9,-9]]",
+         "c": "Each box is one password. The repeated digits are on the diagonal."
         },
         {
          "w": "$100 - 90 = 10$",
@@ -531,6 +547,10 @@ window.UNITS.g10={
        "p": "Subtract from $1$."
       },
       {
+       "f": "[[geo auto 330 100 | plain 0,0 12,0 12,1.1 0,1.1 | part 0,0 4.2,0 4.2,1.1 0,1.1 | seg 0,-0.25 0,1.35 | name 0,1.85 0 | seg 4.2,-0.25 4.2,1.35 | name 4.2,1.85 0.35 | seg 12,-0.25 12,1.35 | name 12,1.85 1 | name 2.1,-0.8 rain | name 8.1,-0.8 no rain]]",
+       "c": "The two parts fill the whole bar, which is $1$."
+      },
+      {
        "w": "$1 - 0.35 = 0.65$",
        "r": "Use the complement.",
        "rules": [
@@ -705,6 +725,10 @@ window.UNITS.g10={
        "sol": [
         {
          "p": "The white counters are one quarter of all."
+        },
+        {
+         "f": "[[geo auto 270 80 | part 0,0 2.2,0 2.2,1.2 0,1.2 | name 1.1,0.6 4 | poly 2.2,0 4.4,0 4.4,1.2 2.2,1.2 | name 3.3,0.6 4 | poly 4.4,0 6.6,0 6.6,1.2 4.4,1.2 | name 5.5,0.6 4 | poly 6.6,0 8.8,0 8.8,1.2 6.6,1.2 | name 7.7,0.6 4]]",
+         "c": "White is one quarter of the bag. All four quarters are the same size."
         },
         {
          "w": "$4 \\times 4 = 16$ counters in all",
@@ -918,6 +942,10 @@ window.UNITS.g10={
      "sol": [
       {
        "p": "Think about long runs."
+      },
+      {
+       "f": "[[plot -4 105 0 1.08 | step 20 0.25 | dash 0,0.5 | seg 1,1 2,0.5 | seg 2,0.5 4,0.75 | seg 4,0.75 8,0.38 | seg 8,0.38 14,0.62 | seg 14,0.62 22,0.45 | seg 22,0.45 34,0.55 | seg 34,0.55 50,0.48 | seg 50,0.48 72,0.51 | seg 72,0.51 100,0.5 | xl flips | yl fraction of heads]]",
+       "c": "One possible run of flips. The jumps get smaller as the number of flips grows."
       },
       {
        "w": "The fraction settles near $\\dfrac12$",
@@ -1189,6 +1217,10 @@ window.UNITS.g10={
        "p": "The two objects do not affect each other."
       },
       {
+       "f": "[[geo auto 240 100 | name 0.8,0.5 1 | name 2.4,0.5 2 | name 4,0.5 3 | name 5.6,0.5 4 | name -0.7,-0.5 H | plain 0,-1 1.6,-1 1.6,0 0,0 | plain 1.6,-1 3.2,-1 3.2,0 1.6,0 | part 3.2,-1 4.8,-1 4.8,0 3.2,0 | plain 4.8,-1 6.4,-1 6.4,0 4.8,0 | name -0.7,-1.5 T | plain 0,-2 1.6,-2 1.6,-1 0,-1 | plain 1.6,-2 3.2,-2 3.2,-1 1.6,-1 | plain 3.2,-2 4.8,-2 4.8,-1 3.2,-1 | plain 4.8,-2 6.4,-2 6.4,-1 4.8,-1]]",
+       "c": "All eight outcomes are equally likely."
+      },
+      {
        "w": "$\\dfrac12 \\times \\dfrac14 = \\dfrac18$",
        "r": "Multiply.",
        "rules": [
@@ -1239,6 +1271,10 @@ window.UNITS.g10={
      "sol": [
       {
        "p": "The bag is the same for both picks."
+      },
+      {
+       "f": "[[tree R 3/5 > R 3/5, B 2/5 | B 2/5 > R 3/5, B 2/5]]",
+       "c": "The counter goes back, so the second branches are the same as the first."
       },
       {
        "w": "$\\dfrac35 \\times \\dfrac35 = \\dfrac{9}{25}$",
@@ -1293,6 +1329,10 @@ window.UNITS.g10={
        "p": "The first pick changes what is left."
       },
       {
+       "f": "[[tree R 3/5 > R 2/4, B 2/4 | B 2/5 > R 3/4, B 1/4]]",
+       "c": "One counter is missing for the second pick, so the second branches change."
+      },
+      {
        "w": "$\\dfrac35 \\times \\dfrac24 = \\dfrac{3}{10}$",
        "r": "Multiply using the new counts.",
        "rules": [
@@ -1324,6 +1364,10 @@ window.UNITS.g10={
        "sol": [
         {
          "p": "Spins do not affect each other."
+        },
+        {
+         "f": "[[geo auto 230 160 | name 0.7,0.5 R | name 2.1,0.5 B | name 3.5,0.5 G | name 4.9,0.5 Y | name 6.3,0.5 W | name -0.7,-0.5 R | part 0,-1 1.4,-1 1.4,0 0,0 | plain 1.4,-1 2.8,-1 2.8,0 1.4,0 | plain 2.8,-1 4.2,-1 4.2,0 2.8,0 | plain 4.2,-1 5.6,-1 5.6,0 4.2,0 | plain 5.6,-1 7,-1 7,0 5.6,0 | name -0.7,-1.5 B | plain 0,-2 1.4,-2 1.4,-1 0,-1 | plain 1.4,-2 2.8,-2 2.8,-1 1.4,-1 | plain 2.8,-2 4.2,-2 4.2,-1 2.8,-1 | plain 4.2,-2 5.6,-2 5.6,-1 4.2,-1 | plain 5.6,-2 7,-2 7,-1 5.6,-1 | name -0.7,-2.5 G | plain 0,-3 1.4,-3 1.4,-2 0,-2 | plain 1.4,-3 2.8,-3 2.8,-2 1.4,-2 | plain 2.8,-3 4.2,-3 4.2,-2 2.8,-2 | plain 4.2,-3 5.6,-3 5.6,-2 4.2,-2 | plain 5.6,-3 7,-3 7,-2 5.6,-2 | name -0.7,-3.5 Y | plain 0,-4 1.4,-4 1.4,-3 0,-3 | plain 1.4,-4 2.8,-4 2.8,-3 1.4,-3 | plain 2.8,-4 4.2,-4 4.2,-3 2.8,-3 | plain 4.2,-4 5.6,-4 5.6,-3 4.2,-3 | plain 5.6,-4 7,-4 7,-3 5.6,-3 | name -0.7,-4.5 W | plain 0,-5 1.4,-5 1.4,-4 0,-4 | plain 1.4,-5 2.8,-5 2.8,-4 1.4,-4 | plain 2.8,-5 4.2,-5 4.2,-4 2.8,-4 | plain 4.2,-5 5.6,-5 5.6,-4 4.2,-4 | plain 5.6,-5 7,-5 7,-4 5.6,-4]]",
+         "c": "All $25$ pairs are equally likely."
         },
         {
          "w": "$\\dfrac15 \\times \\dfrac15$",
@@ -1366,6 +1410,10 @@ window.UNITS.g10={
        "sol": [
         {
          "p": "The second pick comes from $7$ counters."
+        },
+        {
+         "f": "[[tree G 5/8 > G 4/7, Y 3/7 | Y 3/8 > G 5/7, Y 2/7]]",
+         "c": "One counter is missing for the second pick. Follow the top path."
         },
         {
          "w": "$\\dfrac58 \\times \\dfrac47$",
@@ -1440,6 +1488,10 @@ window.UNITS.g10={
        "sol": [
         {
          "p": "Losing has probability $0.4$."
+        },
+        {
+         "f": "[[tree W 0.6 > W 0.6, L 0.4 | L 0.4 > W 0.6, L 0.4]]",
+         "c": "W is a win and L is a loss. Multiply along each path."
         },
         {
          "w": "$0.6 \\times 0.6 = 0.36$",
@@ -1892,6 +1944,10 @@ window.UNITS.g10={
        "p": "Find the mean, then average the distances from it."
       },
       {
+       "f": "[[geo auto 330 150 | seg -.4,0 12.4,0 | dash 6,0 6,3.9 | name 6,4.4 mean 7 | seg 0,-0.15 0,0.15 | name 0,-0.65 3 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 4 | seg 3,-0.15 3,0.15 | name 3,-0.65 5 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 6 | seg 6,-0.15 6,0.15 | name 6,-0.65 7 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 8 | seg 9,-0.15 9,0.15 | name 9,-0.65 9 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 10 | seg 12,-0.15 12,0.15 | name 12,-0.65 11 | dot 1.5,0.75 | seg 1.5,0.75 6,0.75 | tag 1.5,0.75 w 3 | dot 4.5,1.6 | seg 4.5,1.6 6,1.6 | tag 4.5,1.6 w 1 | dot 7.5,2.45 | seg 7.5,2.45 6,2.45 | tag 7.5,2.45 e 1 | dot 10.5,3.3 | seg 10.5,3.3 6,3.3 | tag 10.5,3.3 e 3]]",
+       "c": "Each line is the distance of a value from the mean, $7$."
+      },
+      {
        "w": "Mean $7$, then $\\dfrac{3 + 1 + 1 + 3}{4} = 2$",
        "r": "Average the distances.",
        "rules": [
@@ -1942,6 +1998,10 @@ window.UNITS.g10={
      "sol": [
       {
        "p": "Find the gap, then divide by the deviation."
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 65 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 70 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 75 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 80 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 85 | seg 12,-0.15 12,0.15 | name 12,-0.65 90 | arr 2.4,0.75 4.8,0.75 | name 3.6,1.25 5 | arr 4.8,1.9 7.2,1.9 | name 6,2.4 5 | arr 7.2,3.05 9.6,3.05 | name 8.4,3.55 5 | dot 2.4,0 | name 2.4,-1.4 A | dot 9.6,0 | name 9.6,-1.4 B]]",
+       "c": "Count how many deviations of $5$ fit between the means."
       },
       {
        "w": "$\\dfrac{85 - 70}{5} = 3$",
@@ -1996,6 +2056,10 @@ window.UNITS.g10={
        "p": "Think about what one extreme value changes."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 0 | seg 1.2,-0.15 1.2,0.15 | name 1.2,-0.65 2 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 4 | seg 3.6,-0.15 3.6,0.15 | name 3.6,-0.65 6 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 8 | seg 6,-0.15 6,0.15 | name 6,-0.65 10 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 12 | seg 8.4,-0.15 8.4,0.15 | name 8.4,-0.65 14 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 16 | seg 10.8,-0.15 10.8,0.15 | name 10.8,-0.65 18 | seg 12,-0.15 12,0.15 | name 12,-0.65 20 | dot 0.6,0 | dot 1.2,0 | dot 1.8,0 | dot 3,0 | dot 11.4,0 | dot 1.8,0 | name 1.8,0.7 median | dot 3.6,0 | name 3.6,1.4 mean]]",
+       "c": "The large value pulls the mean. The median stays with most of the data."
+      },
+      {
        "w": "The median barely moves",
        "r": "Compare the measures.",
        "rules": [
@@ -2027,6 +2091,10 @@ window.UNITS.g10={
        "sol": [
         {
          "p": "Add the heights and divide by the number of plants."
+        },
+        {
+         "f": "[[geo auto 330 150 | seg -.4,0 12.4,0 | dash 6.857,0 6.857,4.75 | name 6.857,5.25 mean 15 | seg 0,-0.15 0,0.15 | name 0,-0.65 11 | seg 1.714,-0.15 1.714,0.15 | name 1.714,-0.65 12 | seg 3.429,-0.15 3.429,0.15 | name 3.429,-0.65 13 | seg 5.143,-0.15 5.143,0.15 | name 5.143,-0.65 14 | seg 6.857,-0.15 6.857,0.15 | name 6.857,-0.65 15 | seg 8.571,-0.15 8.571,0.15 | name 8.571,-0.65 16 | seg 10.286,-0.15 10.286,0.15 | name 10.286,-0.65 17 | seg 12,-0.15 12,0.15 | name 12,-0.65 18 | dot 1.714,0.75 | seg 1.714,0.75 6.857,0.75 | tag 1.714,0.75 w 3 | dot 5.143,1.6 | seg 5.143,1.6 6.857,1.6 | tag 5.143,1.6 w 1 | dot 6.857,2.45 | tag 6.857,2.45 e 0 | dot 10.286,3.3 | seg 10.286,3.3 6.857,3.3 | tag 10.286,3.3 e 2 | dot 10.286,4.15 | seg 10.286,4.15 6.857,4.15 | tag 10.286,4.15 e 2]]",
+         "c": "The mean is the balance point. The distances below it add to $4$, and so do the distances above it."
         },
         {
          "w": "$12 + 14 + 15 + 17 + 17 = 75$",
@@ -2108,6 +2176,10 @@ window.UNITS.g10={
          "p": "Divide the gap by the deviation."
         },
         {
+         "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 20 | seg 0.8,-0.15 0.8,0.15 | seg 1.6,-0.15 1.6,0.15 | seg 2.4,-0.15 2.4,0.15 | seg 3.2,-0.15 3.2,0.15 | seg 4,-0.15 4,0.15 | name 4,-0.65 25 | seg 4.8,-0.15 4.8,0.15 | seg 5.6,-0.15 5.6,0.15 | seg 6.4,-0.15 6.4,0.15 | seg 7.2,-0.15 7.2,0.15 | seg 8,-0.15 8,0.15 | name 8,-0.65 30 | seg 8.8,-0.15 8.8,0.15 | seg 9.6,-0.15 9.6,0.15 | seg 10.4,-0.15 10.4,0.15 | seg 11.2,-0.15 11.2,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 35 | dot 1.6,0 | dot 3.2,0 | dot 4,0 | dot 5.6,0 | dot 6.4,0 | dot 8,0 | dot 8.8,0 | dot 10.4,0 | dot 4,0 | name 4,0.9 A | dot 8.8,0 | name 8.8,0.9 B]]",
+         "c": "The means are marked A and B. The times of the two teams do not overlap."
+        },
+        {
          "w": "$(31 - 25) \\div 1.6 = 3.75$",
          "r": "Gap over spread.",
          "m": "M1"
@@ -2182,6 +2254,10 @@ window.UNITS.g10={
          "p": "Average the distances from $8$."
         },
         {
+         "f": "[[geo auto 330 150 | seg -.4,0 12.4,0 | dash 4.5,0 4.5,4.75 | name 4.5,5.25 mean 8 | seg 0,-0.15 0,0.15 | name 0,-0.65 5 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 6 | seg 3,-0.15 3,0.15 | name 3,-0.65 7 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 8 | seg 6,-0.15 6,0.15 | name 6,-0.65 9 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 10 | seg 9,-0.15 9,0.15 | name 9,-0.65 11 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 12 | seg 12,-0.15 12,0.15 | name 12,-0.65 13 | dot 1.5,0.75 | seg 1.5,0.75 4.5,0.75 | tag 1.5,0.75 w 2 | dot 3,1.6 | seg 3,1.6 4.5,1.6 | tag 3,1.6 w 1 | dot 3,2.45 | seg 3,2.45 4.5,2.45 | tag 3,2.45 w 1 | dot 4.5,3.3 | tag 4.5,3.3 e 0 | dot 10.5,4.15 | seg 10.5,4.15 4.5,4.15 | tag 10.5,4.15 e 4]]",
+         "c": "Group X has one value far from the mean of $8$."
+        },
+        {
          "w": "X: $\\dfrac{2 + 1 + 1 + 0 + 4}{5} = 1.6$",
          "r": "Group X deviation.",
          "m": "M1"
@@ -2252,6 +2328,10 @@ window.UNITS.g10={
    "sol": [
     {
      "p": "Multiply the counts."
+    },
+    {
+     "f": "[[geo auto 270 100 | name 0.8,0.5 A | name 2.4,0.5 B | name 4,0.5 C | name 5.6,0.5 D | name 7.2,0.5 E | name -1.4,-0.5 bread 1 | plain 0,-1 1.6,-1 1.6,0 0,0 | plain 1.6,-1 3.2,-1 3.2,0 1.6,0 | plain 3.2,-1 4.8,-1 4.8,0 3.2,0 | plain 4.8,-1 6.4,-1 6.4,0 4.8,0 | plain 6.4,-1 8,-1 8,0 6.4,0 | name -1.4,-1.5 bread 2 | plain 0,-2 1.6,-2 1.6,-1 0,-1 | plain 1.6,-2 3.2,-2 3.2,-1 1.6,-1 | plain 3.2,-2 4.8,-2 4.8,-1 3.2,-1 | plain 4.8,-2 6.4,-2 6.4,-1 4.8,-1 | plain 6.4,-2 8,-2 8,-1 6.4,-1]]",
+     "c": "Each box is one sandwich."
     },
     {
      "w": "$2 \\times 5 = 10$",
@@ -2422,6 +2502,10 @@ window.UNITS.g10={
      "p": "Multiply the two chances."
     },
     {
+     "f": "[[geo auto 190 130 | name 0.8,0.5 A | name 2.4,0.5 B | name 4,0.5 C | name -0.7,-0.5 A | part 0,-1 1.6,-1 1.6,0 0,0 | plain 1.6,-1 3.2,-1 3.2,0 1.6,0 | plain 3.2,-1 4.8,-1 4.8,0 3.2,0 | name -0.7,-1.5 B | plain 0,-2 1.6,-2 1.6,-1 0,-1 | plain 1.6,-2 3.2,-2 3.2,-1 1.6,-1 | plain 3.2,-2 4.8,-2 4.8,-1 3.2,-1 | name -0.7,-2.5 C | plain 0,-3 1.6,-3 1.6,-2 0,-2 | plain 1.6,-3 3.2,-3 3.2,-2 1.6,-2 | plain 3.2,-3 4.8,-3 4.8,-2 3.2,-2]]",
+     "c": "All nine pairs are equally likely."
+    },
+    {
      "w": "$\\dfrac13 \\times \\dfrac13 = \\dfrac19$",
      "r": "Multiply.",
      "rules": [
@@ -2532,6 +2616,10 @@ window.UNITS.g10={
    "sol": [
     {
      "p": "Mean first, then the average distance."
+    },
+    {
+     "f": "[[geo auto 330 150 | seg -.4,0 12.4,0 | dash 6.667,0 6.667,3.9 | name 6.667,4.4 mean 6 | seg 0,-0.15 0,0.15 | name 0,-0.65 1 | seg 1.333,-0.15 1.333,0.15 | name 1.333,-0.65 2 | seg 2.667,-0.15 2.667,0.15 | name 2.667,-0.65 3 | seg 4,-0.15 4,0.15 | name 4,-0.65 4 | seg 5.333,-0.15 5.333,0.15 | name 5.333,-0.65 5 | seg 6.667,-0.15 6.667,0.15 | name 6.667,-0.65 6 | seg 8,-0.15 8,0.15 | name 8,-0.65 7 | seg 9.333,-0.15 9.333,0.15 | name 9.333,-0.65 8 | seg 10.667,-0.15 10.667,0.15 | name 10.667,-0.65 9 | seg 12,-0.15 12,0.15 | name 12,-0.65 10 | dot 1.333,0.75 | seg 1.333,0.75 6.667,0.75 | tag 1.333,0.75 w 4 | dot 4,1.6 | seg 4,1.6 6.667,1.6 | tag 4,1.6 w 2 | dot 10.667,2.45 | seg 10.667,2.45 6.667,2.45 | tag 10.667,2.45 e 3 | dot 10.667,3.3 | seg 10.667,3.3 6.667,3.3 | tag 10.667,3.3 e 3]]",
+     "c": "Each line is the distance of a value from the mean, $6$."
     },
     {
      "w": "$\\dfrac{4 + 2 + 3 + 3}{4} = 3$",
@@ -2800,6 +2888,10 @@ window.UNITS.g10={
        "p": "The second pick comes from $9$ counters."
       },
       {
+       "f": "[[tree Y 6/10 > Y 5/9, R 4/9 | R 4/10 > Y 6/9, R 3/9]]",
+       "c": "One counter is missing for the second pick. Follow the top path."
+      },
+      {
        "w": "$\\dfrac{6}{10}$",
        "r": "First yellow.",
        "m": "M1"
@@ -2966,6 +3058,10 @@ window.UNITS.g10={
        "p": "Measure the gap in units of one deviation."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 11 | seg 1,-0.15 1,0.15 | name 1,-0.65 12 | seg 2,-0.15 2,0.15 | name 2,-0.65 13 | seg 3,-0.15 3,0.15 | name 3,-0.65 14 | seg 4,-0.15 4,0.15 | name 4,-0.65 15 | seg 5,-0.15 5,0.15 | name 5,-0.65 16 | seg 6,-0.15 6,0.15 | name 6,-0.65 17 | seg 7,-0.15 7,0.15 | name 7,-0.65 18 | seg 8,-0.15 8,0.15 | name 8,-0.65 19 | seg 9,-0.15 9,0.15 | name 9,-0.65 20 | seg 10,-0.15 10,0.15 | name 10,-0.65 21 | seg 11,-0.15 11,0.15 | name 11,-0.65 22 | seg 12,-0.15 12,0.15 | name 12,-0.65 23 | arr 3,0.75 9,0.75 | name 6,1.25 6 | dot 1,0 | dot 2,0 | dot 3,0 | dot 4,0 | dot 5,0 | dot 7,0 | dot 8,0 | dot 9,0 | dot 10,0 | dot 11,0 | dot 3,0 | name 3,-1.4 A | dot 9,0 | name 9,-1.4 B]]",
+       "c": "The arrow joins the means of the two routes."
+      },
+      {
        "w": "$6 \\div 1.2 = 5$",
        "r": "Gap over spread.",
        "m": "A1",
@@ -3118,6 +3214,10 @@ window.UNITS.g10={
        "p": "Seeds grow separately from each other."
       },
       {
+       "f": "[[tree S 0.9 > S 0.9, N 0.1 | N 0.1 > S 0.9, N 0.1]]",
+       "c": "S means the seed sprouts and N means it does not."
+      },
+      {
        "w": "$0.9 \\times 0.9$",
        "r": "Multiply the chances.",
        "m": "M1"
@@ -3240,6 +3340,10 @@ window.UNITS.g10={
    "sol": [
     {
      "p": "Take three eighths of the total."
+    },
+    {
+     "f": "[[geo auto 290 80 | part 0,0 1.3,0 1.3,1.2 0,1.2 | name 0.65,0.6 3 | part 1.3,0 2.6,0 2.6,1.2 1.3,1.2 | name 1.95,0.6 3 | part 2.6,0 3.9,0 3.9,1.2 2.6,1.2 | name 3.25,0.6 3 | poly 3.9,0 5.2,0 5.2,1.2 3.9,1.2 | name 4.55,0.6 3 | poly 5.2,0 6.5,0 6.5,1.2 5.2,1.2 | name 5.85,0.6 3 | poly 6.5,0 7.8,0 7.8,1.2 6.5,1.2 | name 7.15,0.6 3 | poly 7.8,0 9.1,0 9.1,1.2 7.8,1.2 | name 8.45,0.6 3 | poly 9.1,0 10.4,0 10.4,1.2 9.1,1.2 | name 9.75,0.6 3]]",
+     "c": "Cut $24$ beads into $8$ equal groups. Three groups are red."
     },
     {
      "w": "$\\dfrac38 \\times 24 = 9$",
@@ -3732,6 +3836,10 @@ window.UNITS.g10={
        "p": "Multiply the two chances."
       },
       {
+       "f": "[[tree W 0.9 > W 0.9, N 0.1 | N 0.1 > W 0.9, N 0.1]]",
+       "c": "W means a lamp works and N means it does not. Multiply along each path."
+      },
+      {
        "w": "$0.9 \\times 0.9$",
        "r": "Set up.",
        "m": "M1"
@@ -3925,6 +4033,10 @@ window.UNITS.g10={
        "p": "See how many deviations fit in the gap."
       },
       {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 38 | seg 0.667,-0.15 0.667,0.15 | seg 1.333,-0.15 1.333,0.15 | name 1.333,-0.65 40 | seg 2,-0.15 2,0.15 | seg 2.667,-0.15 2.667,0.15 | name 2.667,-0.65 42 | seg 3.333,-0.15 3.333,0.15 | seg 4,-0.15 4,0.15 | name 4,-0.65 44 | seg 4.667,-0.15 4.667,0.15 | seg 5.333,-0.15 5.333,0.15 | name 5.333,-0.65 46 | seg 6,-0.15 6,0.15 | seg 6.667,-0.15 6.667,0.15 | name 6.667,-0.65 48 | seg 7.333,-0.15 7.333,0.15 | seg 8,-0.15 8,0.15 | name 8,-0.65 50 | seg 8.667,-0.15 8.667,0.15 | seg 9.333,-0.15 9.333,0.15 | name 9.333,-0.65 52 | seg 10,-0.15 10,0.15 | seg 10.667,-0.15 10.667,0.15 | name 10.667,-0.65 54 | seg 11.333,-0.15 11.333,0.15 | seg 12,-0.15 12,0.15 | name 12,-0.65 56 | arr 4,0.75 8.667,0.75 | name 6.333,1.25 7 | dot 4,0 | name 4,-1.4 A | dot 8.667,0 | name 8.667,-1.4 B]]",
+       "c": "The arrow joins the means of the two brands."
+      },
+      {
        "w": "$7 \\div 2.4 \\approx 2.9$",
        "r": "Gap over spread.",
        "m": "A1",
@@ -3996,6 +4108,10 @@ window.UNITS.g10={
      "sol": [
       {
        "p": "Count the codes that start with A."
+      },
+      {
+       "f": "[[geo auto 240 140 | name 0.7,0.5 1 | name 2.1,0.5 2 | name 3.5,0.5 3 | name 4.9,0.5 4 | name 6.3,0.5 5 | name -0.7,-0.5 A | part 0,-1 1.4,-1 1.4,0 0,0 | part 1.4,-1 2.8,-1 2.8,0 1.4,0 | part 2.8,-1 4.2,-1 4.2,0 2.8,0 | part 4.2,-1 5.6,-1 5.6,0 4.2,0 | part 5.6,-1 7,-1 7,0 5.6,0 | name -0.7,-1.5 B | plain 0,-2 1.4,-2 1.4,-1 0,-1 | plain 1.4,-2 2.8,-2 2.8,-1 1.4,-1 | plain 2.8,-2 4.2,-2 4.2,-1 2.8,-1 | plain 4.2,-2 5.6,-2 5.6,-1 4.2,-1 | plain 5.6,-2 7,-2 7,-1 5.6,-1 | name -0.7,-2.5 C | plain 0,-3 1.4,-3 1.4,-2 0,-2 | plain 1.4,-3 2.8,-3 2.8,-2 1.4,-2 | plain 2.8,-3 4.2,-3 4.2,-2 2.8,-2 | plain 4.2,-3 5.6,-3 5.6,-2 4.2,-2 | plain 5.6,-3 7,-3 7,-2 5.6,-2 | name -0.7,-3.5 D | plain 0,-4 1.4,-4 1.4,-3 0,-3 | plain 1.4,-4 2.8,-4 2.8,-3 1.4,-3 | plain 2.8,-4 4.2,-4 4.2,-3 2.8,-3 | plain 4.2,-4 5.6,-4 5.6,-3 4.2,-3 | plain 5.6,-4 7,-4 7,-3 5.6,-3]]",
+       "c": "Each box is one code. The codes that start with A make one row."
       },
       {
        "w": "$5$ of $20$ start with A",
@@ -4075,6 +4191,10 @@ window.UNITS.g10={
      "sol": [
       {
        "p": "Treat the two throws as independent."
+      },
+      {
+       "f": "[[tree M 0.7 > M 0.7, N 0.3 | N 0.3 > M 0.7, N 0.3]]",
+       "c": "M means the throw is made and N means it is not."
       },
       {
        "w": "$0.7 \\times 0.7$",

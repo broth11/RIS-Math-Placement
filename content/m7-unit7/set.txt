@@ -19,6 +19,7 @@ What is the supplement of a $126^\circ$ angle?
 - $234^\circ$ :: That is what remains of a full turn. ::: Used $360$.
 - $126^\circ$ :: A supplement need not be equal. ::: Copied the angle.
 ~plan Supplementary angles add to $180^\circ$.
+>> [[geo auto 220 170 | arr 0,0 3,0 | arr 0,0 -1.763,2.427 | arr 0,0 -3,0 | dot 0,0 | ang 0,0 3,0 -1.763,2.427 126° | ang 0,0 -1.763,2.427 -3,0 ?]] || Supplementary angles make a straight line.
 >> $180 - 126 = 54$ || Subtract.
 ~rule Supplementary angles | $126^\circ$ and $54^\circ$
 ~check Together they make a straight line.
@@ -30,6 +31,7 @@ A right triangle has one angle of $27^\circ$. What is the third angle?
 - $73^\circ$ :: Check the subtraction. ::: Slipped.
 - $117^\circ$ :: That adds $90$ and $27$. ::: Added without subtracting.
 ~plan A right angle is one of the three.
+>> [[geo auto 220 130 | poly 0,0 7,0 7,3.57 | rt 7,0 0,0 7,3.57 | ang 0,0 7,0 7,3.57 27° | ang 7,3.57 0,0 7,0 ?]] || The three angles add to $180^\circ$.
 >> $180 - 90 - 27 = 63$ || Take both known angles from $180$.
 ~rule Angle sum of a triangle | $90$, $27$, $x$
 ~check With the right angle and $27$, a third angle of $63$ completes the triangle.
@@ -41,6 +43,7 @@ Three angles of a quadrilateral are $110^\circ$, $70^\circ$ and $110^\circ$. Wha
 - $90^\circ$ :: Not every quadrilateral has a right angle. ::: Assumed a rectangle.
 - $250^\circ$ :: Subtract from $360$. ::: Took $360 - 110$.
 ~plan Take the three from the four-angle total.
+>> [[geo auto 230 140 | poly 0,0 6,0 7.09,3 1.09,3 | ang 0,0 6,0 1.09,3 70° | ang 6,0 7.09,3 0,0 110° | ang 7.09,3 1.09,3 6,0 ? | ang 1.09,3 0,0 7.09,3 110°]] || The four angles add to $360^\circ$.
 >> $360 - 110 - 70 - 110 = 70$ || Subtract.
 ~rule Angle sum of a quadrilateral | $110, 70, 110, x$
 ~check The angles come in two equal pairs.
@@ -82,6 +85,7 @@ The angles $(x + 12)^\circ$ and $(2x)^\circ$ are complementary.
 
 (a) [2] Find $x$.
 ~plan Complementary angles add to $90$.
+>> [[geo auto 220 170 | arr 0,0 3,0 | arr 0,0 2.364,1.847 | arr 0,0 0,3 | dot 0,0 | ang 0,0 3,0 2.364,1.847 x+12 | ang 0,0 2.364,1.847 0,3 2x | rt 0,0 3,0 0,3]] || Complementary angles make a right angle.
 >> $(x + 12) + 2x = 90$ || Set up the equation. || M1
 >> $x = 26$ || Solve $3x = 78$. || A1
 ~rule Complementary angles | $(x+12)$ and $2x$
@@ -101,6 +105,7 @@ A triangle has angles $(2x)^\circ$, $(3x)^\circ$ and $80^\circ$.
 
 (a) [2] Find $x$.
 ~plan The angles of a triangle add to $180$.
+>> [[geo auto 240 180 | poly 0,0 7,0 2.28,3.95 | ang 7,0 2.28,3.95 0,0 2x | ang 0,0 7,0 2.28,3.95 3x | ang 2.28,3.95 0,0 7,0 80°]] || The three angles add to $180^\circ$.
 >> $2x + 3x + 80 = 180$ || Write the sum. || M1
 >> $x = 20$ || Solve $5x = 100$. || A1
 ~rule Angle sum of a triangle | $2x$, $3x$, $80$
@@ -141,6 +146,7 @@ A blueprint uses $1$ cm to $0.8$ m.
 
 (a) [2] A wall is $12$ cm long on the blueprint. Find its real length.
 ~plan Multiply by the meters for one centimeter.
+>> [[geo auto 340 110 | arr 0,0 12.7,0 | arr 0,1.2 12.7,1.2 | seg 0,-0.18 0,0.18 | seg 0,1.02 0,1.38 | name 0,1.9 0 | name 0,-0.7 0 | seg 1,-0.18 1,0.18 | seg 1,1.02 1,1.38 | name 1,1.9 1 | name 1,-0.7 0.8 | seg 12,-0.18 12,0.18 | seg 12,1.02 12,1.38 | name 12,1.9 12 | name 12,-0.7 ? | name -2.03,1.2 plan (cm) | name -2.03,0 real (m)]]
 >> $12 \times 0.8$ || Set up the product. || M1
 ~rule Scale | $1$ cm to $0.8$ m
 >> $9.6$ m || Work it out. || A1
@@ -198,6 +204,7 @@ A drawing of a triangular park has angles $90^\circ$ and $55^\circ$. The two sid
 ?? 180-90-55==35
 (b) [2] Find the real lengths of the two sides at the right angle.
 ~plan Multiply by $2$.
+>> [[geo auto 210 160 | poly 0,0 16,0 0,12 | rt 0,0 16,0 0,12 | side 16,0 0,0 ? | side 0,0 0,12 ?]] || Every centimeter on the drawing is $2$ m in the park.
 >> $6 \times 2 = 12$ m || Convert the shorter side. || M1
 >> $12$ m and $16$ m || Convert the longer side. || A1
 ~rule Scale | $1$ cm to $2$ m

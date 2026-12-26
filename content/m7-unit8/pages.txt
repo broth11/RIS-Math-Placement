@@ -38,6 +38,7 @@ The circumference of a circle is $50.24$ cm. What is its diameter?
 - $25.12$ cm :: Divide by $\pi$, not by $2$. ::: Divided by two.
 - $157.75$ cm :: The diameter is shorter than the circumference. ::: Multiplied by $\pi$.
 ~plan Undo the multiplication by $\pi$.
+>> [[geo auto 160 160 | circ 0,0 3 | dot 0,0 | seg -3,0 3,0 | side 3,0 -3,0 d | name 0,1.6 C = 50.24 cm]] || The diameter $d$ goes through the center.
 >> $50.24 \div 3.14 = 16$ cm || Divide by $3.14$.
 ~rule Circumference | $C = 50.24$
 ~check $3.14 \times 16$ gives $50.24$.
@@ -71,6 +72,7 @@ A round garden bed has circumference $37.68$ m.
 (a) [2] Find its radius.
 ~plan Work backwards: divide by $2\pi$.
 >> $37.68 \div 3.14 = 12$ || Find the diameter first. || M1
+>> [[geo auto 160 160 | circ 0,0 3 | dot 0,0 | seg 0,0 3,0 | side 0,0 3,0 ? | dash -3,0 0,0 | name 0,-1.5 diameter 12 m]] || The radius is half of the diameter.
 >> $12 \div 2 = 6$ m || Halve the diameter. || A1
 ~rule Circumference | $C = 37.68$
 ~check Running the formula forwards with $r = 6$ rebuilds the $37.68$ m edge.
@@ -118,6 +120,7 @@ Find the perimeter of this semicircle of diameter $12$ cm.
 - $37.68$ cm :: That is the whole circle. ::: Used a full circle.
 - $49.68$ cm :: Only half the circle is there. ::: Added the diameter to a full circle.
 ~plan The outline is half a circle and one straight edge.
+>> [[geo auto 220 150 | poly 3,0 2.963,0.469 2.853,0.927 2.673,1.362 2.427,1.763 2.121,2.121 1.763,2.427 1.362,2.673 0.927,2.853 0.469,2.963 0,3 -0.469,2.963 -0.927,2.853 -1.362,2.673 -1.763,2.427 -2.121,2.121 -2.427,1.763 -2.673,1.362 -2.853,0.927 -2.963,0.469 -3,0 | bold 3,0 2.963,0.469 2.853,0.927 2.673,1.362 2.427,1.763 2.121,2.121 1.763,2.427 1.362,2.673 0.927,2.853 0.469,2.963 0,3 -0.469,2.963 -0.927,2.853 -1.362,2.673 -1.763,2.427 -2.121,2.121 -2.427,1.763 -2.673,1.362 -2.853,0.927 -2.963,0.469 -3,0 -3,0 3,0 | side 3,0 -3,0 12 cm | tag 0,3 n half of π × 12]] || The perimeter goes along the curve and back along the diameter.
 >> $\dfrac12 \times 3.14 \times 12 + 12 = 30.84$ cm || Add the arc and the diameter.
 ~rule Perimeter of a composite shape | arc plus diameter
 ~check The curve alone is a bit more than $1.5$ diameters.
@@ -132,6 +135,7 @@ A quarter circle has radius $8$ m. What is its perimeter?
 - $20.56$ m :: There are two straight edges. ::: Added one radius only.
 - $66.24$ m :: Only a quarter of the circle is there. ::: Used the whole circle.
 ~plan A quarter circle has one curve and two radii.
+>> [[geo auto 190 180 | poly 0,0 4,0 3.951,0.626 3.804,1.236 3.564,1.816 3.236,2.351 2.828,2.828 2.351,3.236 1.816,3.564 1.236,3.804 0.626,3.951 0,4 | bold 0,0 4,0 3.951,0.626 3.804,1.236 3.564,1.816 3.236,2.351 2.828,2.828 2.351,3.236 1.816,3.564 1.236,3.804 0.626,3.951 0,4 0,0 | side 4,0 0,0 8 m | side 0,0 0,4 8 m | tag 2.83,2.83 ne one quarter of the circle]] || The perimeter has one curve and two straight sides.
 >> $\dfrac14 \times 2 \times 3.14 \times 8 + 16 = 28.56$ m || Add the three edges.
 ~rule Perimeter of a composite shape | arc plus two radii
 ~check The curve is about $12.6$, more than one radius and less than two.
@@ -146,6 +150,7 @@ A shape is a rectangle $9$ cm by $4$ cm with a semicircle on one short end. Whic
 - $34.56$ cm :: Only half a circle sticks out. ::: Used a whole circle.
 - $26$ cm :: That is the rectangle alone. ::: Ignored the curve.
 ~plan Trace the outside only.
+>> [[geo auto 280 140 | poly 0,0 9,0 9,0 9.313,0.025 9.618,0.098 9.908,0.218 10.176,0.382 10.414,0.586 10.618,0.824 10.782,1.092 10.902,1.382 10.975,1.687 11,2 10.975,2.313 10.902,2.618 10.782,2.908 10.618,3.176 10.414,3.414 10.176,3.618 9.908,3.782 9.618,3.902 9.313,3.975 9,4 0,4 | bold 0,0 9,0 9,0 9.313,0.025 9.618,0.098 9.908,0.218 10.176,0.382 10.414,0.586 10.618,0.824 10.782,1.092 10.902,1.382 10.975,1.687 11,2 10.975,2.313 10.902,2.618 10.782,2.908 10.618,3.176 10.414,3.414 10.176,3.618 9.908,3.782 9.618,3.902 9.313,3.975 9,4 0,4 0,0 | dash 9,0 9,4 | side 9,0 0,0 9 cm | side 0,4 9,4 9 cm | side 0,0 0,4 4 cm | tag 11,2 e half circle]] || Follow the outside. The dashed line is inside the shape, so it does not count.
 >> $9 + 9 + 4 + \dfrac12 \times 3.14 \times 4 = 28.28$ cm || Add the outside edges.
 ~rule Perimeter of a composite shape | dashed edge left out
 ~check The curve of $6.28$ replaces the $4$ cm side.
@@ -165,6 +170,7 @@ A window is a semicircle of diameter $1.2$ m.
 ?? abs(0.5*3.14*1.2-1.884)<1e-9
 (b) [1] How much trim goes round the whole window?
 ~plan Add the straight bottom.
+>> [[geo auto 220 150 | poly 3,0 2.963,0.469 2.853,0.927 2.673,1.362 2.427,1.763 2.121,2.121 1.763,2.427 1.362,2.673 0.927,2.853 0.469,2.963 0,3 -0.469,2.963 -0.927,2.853 -1.362,2.673 -1.763,2.427 -2.121,2.121 -2.427,1.763 -2.673,1.362 -2.853,0.927 -2.963,0.469 -3,0 | bold 3,0 2.963,0.469 2.853,0.927 2.673,1.362 2.427,1.763 2.121,2.121 1.763,2.427 1.362,2.673 0.927,2.853 0.469,2.963 0,3 -0.469,2.963 -0.927,2.853 -1.362,2.673 -1.763,2.427 -2.121,2.121 -2.427,1.763 -2.673,1.362 -2.853,0.927 -2.963,0.469 -3,0 -3,0 3,0 | side 3,0 -3,0 1.2 m | tag 0,3 n 1.884 m]] || The trim follows the curve and the straight side.
 >> $1.884 + 1.2 = 3.084$ m || Add the diameter. || A1
 ~rule Perimeter of a composite shape | arc plus diameter
 ~check The trim is about two and a half diameters.
@@ -177,6 +183,7 @@ A track has two straight sides of $90$ m and a semicircle of diameter $40$ m at 
 
 (a) [2] Find the length of one lap.
 ~plan The two semicircles together make one full circle.
+>> [[geo auto 300 130 | bold 2,0 11,0 11,0 11.313,0.025 11.618,0.098 11.908,0.218 12.176,0.382 12.414,0.586 12.618,0.824 12.782,1.092 12.902,1.382 12.975,1.687 13,2 12.975,2.313 12.902,2.618 12.782,2.908 12.618,3.176 12.414,3.414 12.176,3.618 11.908,3.782 11.618,3.902 11.313,3.975 11,4 2,4 2,4 1.687,3.975 1.382,3.902 1.092,3.782 0.824,3.618 0.586,3.414 0.382,3.176 0.218,2.908 0.098,2.618 0.025,2.313 0,2 0.025,1.687 0.098,1.382 0.218,1.092 0.382,0.824 0.586,0.586 0.824,0.382 1.092,0.218 1.382,0.098 1.687,0.025 2,0 | dash 2,0 2,4 | dash 11,0 11,4 | side 11,0 2,0 90 m | side 2,4 11,4 90 m | name 6.5,2 two half circles make one circle]] || The lap is two straight sides and one whole circle of diameter $40$ m.
 >> $2 \times 90 + 3.14 \times 40$ || Add the straights to the circle. || M1
 >> $305.6$ m || Work it out. || A1
 ~rule Perimeter of a composite shape | two straights and one circle
@@ -198,6 +205,7 @@ A rectangle $14$ cm by $8$ cm has a semicircle of diameter $8$ cm cut from one s
 
 (a) [3] Find the perimeter of the shape that is left.
 ~plan The cut adds a curve and takes away one straight side.
+>> [[geo auto 240 160 | poly 0,0 14,0 14,0 13.374,0.049 12.764,0.196 12.184,0.436 11.649,0.764 11.172,1.172 10.764,1.649 10.436,2.184 10.196,2.764 10.049,3.374 10,4 10.049,4.626 10.196,5.236 10.436,5.816 10.764,6.351 11.172,6.828 11.649,7.236 12.184,7.564 12.764,7.804 13.374,7.951 14,8 0,8 | bold 0,0 14,0 14,0 13.374,0.049 12.764,0.196 12.184,0.436 11.649,0.764 11.172,1.172 10.764,1.649 10.436,2.184 10.196,2.764 10.049,3.374 10,4 10.049,4.626 10.196,5.236 10.436,5.816 10.764,6.351 11.172,6.828 11.649,7.236 12.184,7.564 12.764,7.804 13.374,7.951 14,8 0,8 0,0 | dash 14,0 14,8 | side 14,0 0,0 14 cm | side 0,8 14,8 14 cm | side 0,0 0,8 8 cm | name 7.5,4 curve]] || Follow the edge. The curve replaces the missing short side.
 >> $14 + 14 + 8$ || Add the three straight edges. || M1
 >> $\dfrac12 \times 3.14 \times 8 = 12.56$ || Find the curved edge. || M1
 >> $36 + 12.56 = 48.56$ cm || Add them. || A1
@@ -239,6 +247,7 @@ The diameter of a circle is $18$ m. Find its area.
 - $56.52$ m² :: That is the circumference. ::: Used the perimeter formula.
 - $127.17$ m² :: That is half a circle. ::: Took a semicircle.
 ~plan Halve the diameter to get the radius.
+>> [[geo auto 160 160 | circ 0,0 3 | dot 0,0 | seg 0,0 3,0 | side 0,0 3,0 9 m | dash -3,0 0,0]] || The area formula needs the radius, which is half of $18$ m.
 >> $3.14 \times 9^2 = 254.34$ m² || Square $9$ and multiply.
 ~rule Area of a circle | $r = 9$
 ~check The circle fits inside a square of area $324$ m².
@@ -253,6 +262,7 @@ A semicircle has radius $10$ cm. What is its area?
 - $31.4$ cm² :: That is a length. ::: Found the curved edge.
 - $78.5$ cm² :: That is a quarter circle. ::: Halved twice.
 ~plan Find the circle, then halve it.
+>> [[geo auto 170 170 | circ 0,0 3 | part 3,0 2.963,0.469 2.853,0.927 2.673,1.362 2.427,1.763 2.121,2.121 1.763,2.427 1.362,2.673 0.927,2.853 0.469,2.963 0,3 -0.469,2.963 -0.927,2.853 -1.362,2.673 -1.763,2.427 -2.121,2.121 -2.427,1.763 -2.673,1.362 -2.853,0.927 -2.963,0.469 -3,0 | seg 0,0 3,0 | side 0,0 3,0 10 cm]] || The shape is half of a full circle.
 >> $\dfrac12 \times 3.14 \times 100 = 157$ cm² || Halve the circle's area.
 ~rule Area of a circle | half of $r = 10$
 ~check A $20 \times 10$ rectangle round it has area $200$.
@@ -284,6 +294,7 @@ Offer A is a single $16$ inch pizza. Offer B is two $10$ inch pizzas. The number
 
 (a) [3] Which offer gives more pizza?
 ~plan Compare areas, not diameters.
+>> [[geo auto 330 170 | circ 0,0 8 | dot 0,0 | side 0,0 8,0 8 in | circ 15,0 5 | dot 15,0 | side 15,0 20,0 5 in | circ 26,0 5 | dot 26,0 | side 26,0 31,0 5 in]] || Change the diameters to radii before using the area formula.
 >> $3.14 \times 8^2 = 200.96$ || Area of the large pizza. || M1
 >> $2 \times 3.14 \times 5^2 = 157$ || Area of the two small ones. || M1
 >> Offer A, the single $16$ inch pizza || Choose the larger area. || A1
@@ -331,6 +342,7 @@ A shape is a rectangle $8$ m by $6$ m with a semicircle on one $6$ m end. What i
 - $48$ m² :: The curved part counts too. ::: Left the semicircle out.
 - $104.52$ m² :: The radius is $3$, not $6$. ::: Used the diameter as radius.
 ~plan Add a rectangle and a half circle of radius $3$.
+>> [[geo auto 260 150 | poly 0,0 8,0 8,6 0,6 | part 8,0 8,0 8.469,0.037 8.927,0.147 9.362,0.327 9.763,0.573 10.121,0.879 10.427,1.237 10.673,1.638 10.853,2.073 10.963,2.531 11,3 10.963,3.469 10.853,3.927 10.673,4.362 10.427,4.763 10.121,5.121 9.763,5.427 9.362,5.673 8.927,5.853 8.469,5.963 8,6 | side 8,0 0,0 8 m | side 0,0 0,6 6 m | dot 8,3 | seg 8,3 11,3 | side 8,3 11,3 3 m]] || Split the shape. The radius of the semicircle is half of $6$ m.
 >> $8 \times 6 + \dfrac12 \times 3.14 \times 3^2 = 62.13$ m² || Add the two areas.
 ~rule Composite area | rectangle plus semicircle
 ~check The half circle is smaller than the $6 \times 3$ box around it.
@@ -345,6 +357,7 @@ A circle of diameter $10$ cm is cut out of a square of side $10$ cm. What area i
 - $68.6$ cm² :: Subtract an area, not a length. ::: Took away the circumference.
 - $178.5$ cm² :: The circle is removed, not added. ::: Added the two areas.
 ~plan Subtract the circle from the square.
+>> [[geo auto 170 170 | part 0,0 6,0 6,6 0,6 | circ 3,3 3 | dot 3,3 | seg 3,3 6,3 | side 3,3 6,3 5 cm | side 6,0 0,0 10 cm]] || The corners are what is left when the circle is cut out. The radius is half of $10$ cm.
 >> $100 - 3.14 \times 5^2 = 21.5$ cm² || Take the hole from the square.
 ~rule Composite area | square minus circle
 ~check The corners are a small part of the square.
@@ -359,6 +372,7 @@ A $9$ cm by $7$ cm rectangle has a $4$ cm by $3$ cm corner removed. What is the 
 - $75$ cm² :: The corner is removed. ::: Added the corner.
 - $12$ cm² :: That is the removed piece. ::: Found the wrong part.
 ~plan Big rectangle minus the corner.
+>> [[geo auto 210 170 | poly 0,0 9,0 9,4 5,4 5,7 0,7 | dash 5,7 9,7 9,4 | side 9,0 0,0 9 cm | side 0,0 0,7 7 cm | name 7,5.5 4 × 3]] || Complete the rectangle with dashed lines. Then take away the missing corner.
 >> $9 \times 7 - 4 \times 3 = 51$ cm² || Subtract the corner.
 ~rule Composite area | rectangle minus corner
 ~check Cutting it into two rectangles also gives $51$.
@@ -370,6 +384,7 @@ A shape is a $6$ m by $4$ m rectangle with a triangle of height $2$ m on top.
 
 (a) [3] Find the total area.
 ~plan Add the rectangle and the triangle.
+>> [[geo auto 190 190 | poly 0,0 6,0 6,4 0,4 | part 0,4 6,4 3,6 | dash 3,4 3,6 | name 3,2 6 × 4 | name 3.9,4.7 2 m | side 6,0 0,0 6 m]] || Split the shape. The base of the triangle is the $6$ m side.
 >> $6 \times 4 = 24$ || Rectangle area. || M1
 >> $\dfrac12 \times 6 \times 2 = 6$ || Triangle area. || M1
 >> $30$ m² || Add them. || A1
@@ -406,6 +421,7 @@ A round pool of radius $4$ m has a path $1$ m wide around it.
 
 (a) [3] Find the area of the path.
 ~plan The path is a big circle minus the pool.
+>> [[geo auto 190 190 | circ 0,0 5 | circ 0,0 4 | dot 0,0 | seg 0,0 5,0 | side 0,0 5,0 5 m | seg 0,0 0,4 | side 0,0 0,4 4 m]] || The outer radius is $4 + 1$. The path is the big circle without the pool.
 >> $3.14 \times 5^2 = 78.5$ || Outer circle, radius $5$. || M1
 >> $3.14 \times 4^2 = 50.24$ || Pool circle. || M1
 >> $28.26$ m² || Subtract the pool. || A1
