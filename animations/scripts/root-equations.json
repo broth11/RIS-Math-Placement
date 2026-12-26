@@ -1,0 +1,103 @@
+{
+ "title": "Root equations",
+ "scenes": [
+  {
+   "scene": "the equation",
+   "lines": [
+    {"from": 0, "to": 2.9, "say": "Here we have a radical equation. The square root of x plus two is equal to x."}
+   ]
+  },
+  {
+   "scene": "wrap both sides",
+   "lines": [
+    {"from": 2.95, "to": 5.7, "say": "To undo a square root, we square both sides. So first, let's wrap each side in parentheses,"}
+   ]
+  },
+  {
+   "scene": "square",
+   "lines": [
+    {"from": 5.8, "to": 7.2, "say": "and now we can square."},
+    {"from": 8.8, "to": 10.2, "say": "On the left, the square undoes the square root, and leaves x plus two."},
+    {"from": 10.2, "to": 12.1, "say": "On the right, we get x squared."}
+   ]
+  },
+  {
+   "scene": "make one side zero",
+   "lines": [
+    {"from": 12.2, "to": 12.7, "say": "Now we have a quadratic, so we want to set one side equal to zero."},
+    {"from": 12.7, "to": 15.1, "say": "We can subtract x, and subtract two, from both sides."},
+    {"from": 15.1, "to": 17, "say": "The left side cancels to zero,"},
+    {"from": 17, "to": 19.7, "say": "and the right side is x squared minus x minus two."}
+   ]
+  },
+  {
+   "scene": "factor",
+   "lines": [
+    {"from": 19.4, "to": 19.95, "say": "Now we can factor. We are looking for two numbers that multiply to be negative two, and add to be negative one."},
+    {"from": 19.95, "to": 22, "say": "Those happen to be negative two and positive one."}
+   ]
+  },
+  {
+   "scene": "possible solutions",
+   "lines": [
+    {"from": 24.38, "to": 26.5, "say": "The Zero Product Property says that one of these factors must be zero, so x could equal two, or x could equal negative one."},
+    {"from": 26.5, "to": 27.9, "say": "Now that we have our two possible solutions, we should check that they're true solutions, and not extraneous."}
+   ]
+  },
+  {
+   "scene": "graph both sides",
+   "lines": [
+    {"from": 28, "to": 29.2, "say": "Let's graph the original equation."},
+    {"from": 29.2, "to": 30.6, "say": "Here's the left-hand side,"},
+    {"from": 30.6, "to": 32.3, "say": "and here's the right-hand side."}
+   ]
+  },
+  {
+   "scene": "check x = 2",
+   "lines": [
+    {"from": 32.4, "to": 34, "say": "The sides meet at x equals two. This verifies that x equals two is a solution."}
+   ]
+  },
+  {
+   "scene": "check x = -1",
+   "lines": [
+    {"from": 36, "to": 38, "say": "But at x equals negative one, the two functions representing the left-hand and right-hand sides do not meet."}
+   ]
+  },
+  {
+   "scene": "check with algebra",
+   "lines": [
+    {"from": 40, "to": 41.55, "say": "Let's check with algebra as well."},
+    {"from": 41.55, "to": 42.3, "say": "We'll substitute two for x."},
+    {"from": 43.4, "to": 44.1, "say": "The square root of four"},
+    {"from": 44.8, "to": 45.4, "say": "is two,"},
+    {"from": 45.6, "to": 46.4, "say": "so x equals two is a solution."}
+   ]
+  },
+  {
+   "scene": "substitute -1",
+   "lines": [
+    {"from": 47, "to": 48.1, "say": "Now we'll substitute negative one."},
+    {"from": 50, "to": 50.7, "say": "Negative one plus two is one,"},
+    {"from": 52.1, "to": 52.9, "say": "and the square root of one is positive one, not negative one."},
+    {"from": 53.4, "to": 54.2, "say": "Therefore, x equals negative one is not a solution. We call x equals negative one an extraneous solution."}
+   ]
+  },
+  {
+   "scene": "reject",
+   "lines": [
+    {"from": 55.2, "to": 56.5, "say": "It appeared when we squared both sides."},
+    {"from": 56.5, "to": 57, "say": "Our only solution is x equals two."}
+   ]
+  },
+  {
+   "scene": "takeaways",
+   "lines": [
+    {"from": 60, "to": 61.9, "say": "So remember."},
+    {"from": 61.9, "to": 63, "say": "We square both sides to undo a square root."},
+    {"from": 63, "to": 64.1, "say": "But squaring can create extraneous solutions,"},
+    {"from": 64.1, "to": 66, "say": "so always check your solutions in the original equation."}
+   ]
+  }
+ ]
+}

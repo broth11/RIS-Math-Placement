@@ -1,0 +1,68 @@
+{
+ "title": "Variables on both sides",
+ "scenes": [
+  {
+   "scene": "the equation",
+   "lines": [
+    {"from": 0, "to": 0.5, "say": "We want to solve for x, and notice that x is on both sides of the equation."}
+   ]
+  },
+  {
+   "scene": "distribute",
+   "lines": [
+    {"from": 2.8, "to": 3.9, "say": "First, we distribute the five."},
+    {"from": 3.9, "to": 5.8, "say": "Five times x is five x, and five times negative two is negative ten."}
+   ]
+  },
+  {
+   "scene": "choose a move",
+   "lines": [
+    {"from": 8, "to": 8.5, "say": "We'd like all of the x terms on one side. So what could we subtract from both sides?"}
+   ]
+  },
+  {
+   "scene": "subtract 2x",
+   "lines": [
+    {"from": 10.6, "to": 12.8, "say": "Let's subtract two x from both sides of the equation."},
+    {"from": 12.8, "to": 14.9, "say": "On the right, the two x cancels, and on the left, we have three x."}
+   ]
+  },
+  {
+   "scene": "add 10",
+   "lines": [
+    {"from": 17.2, "to": 19.4, "say": "Next, we add ten to both sides,"},
+    {"from": 19.4, "to": 21.4, "say": "and three x is equal to twenty-one."}
+   ]
+  },
+  {
+   "scene": "divide by 3",
+   "lines": [
+    {"from": 23.6, "to": 25, "say": "Three is multiplying x, so we divide both sides by three,"},
+    {"from": 25, "to": 27, "say": "and we get x equals seven."}
+   ]
+  },
+  {
+   "scene": "graph both sides",
+   "lines": [
+    {"from": 29.2, "to": 30.4, "say": "Let's check with a graph of the original equation."},
+    {"from": 30.4, "to": 31.8, "say": "Here's the left-hand side,"},
+    {"from": 31.8, "to": 33.4, "say": "and here's the right-hand side."}
+   ]
+  },
+  {
+   "scene": "where they intersect",
+   "lines": [
+    {"from": 34, "to": 36.8, "say": "They intersect at x equals seven, where both sides are equal to twenty-five."}
+   ]
+  },
+  {
+   "scene": "takeaways",
+   "lines": [
+    {"from": 39, "to": 40.9, "say": "So remember."},
+    {"from": 40.9, "to": 42, "say": "We distribute to every term in the parentheses."},
+    {"from": 42, "to": 43.1, "say": "Then we collect the variable terms on one side,"},
+    {"from": 43.1, "to": 45, "say": "and use inverse operations to isolate the variable."}
+   ]
+  }
+ ]
+}
