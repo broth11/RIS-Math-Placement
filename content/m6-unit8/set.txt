@@ -107,6 +107,7 @@ A solid has $6$ square faces with edges of $5$ cm.
 = $150$ cm²
 ?? 6*25==150
 @@frq 3,4 | Multistage | A block and a point
+%% sketch
 A block is a cube with edge $6$ cm. A square pyramid with base edge $6$ cm and slant height $4$ cm sits on top of it.
 (a) [2] Find the volume of the cube.
 ~plan A cube multiplies one edge three times.

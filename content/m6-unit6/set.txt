@@ -99,6 +99,7 @@ One diver is at $-14$ m and another at $-9$ m.
 = $-9$
 ?? -9>-14
 @@frq 4 | On-level | A square
+%% sketch
 A square has corners $A(-3, 2)$, $B(1, 2)$ and $C(1, -2)$.
 (a) [2] Find the fourth corner $D$.
 ~plan Match the $x$-value of $A$ with the $y$-value of $C$.

@@ -10,6 +10,7 @@ Which equation has the solution $x = 18$?
 ~check Adding $7$ to $11$ gives $18$.
 ?? 18-7==11
 @@mcq 2 | Story
+%% unknown
 A number divided by $7$ is $6$. What is the number?
 * $42$ :: Multiply $6$ by $7$.
 - $13$ :: Divided means a quotient. ::: Added.

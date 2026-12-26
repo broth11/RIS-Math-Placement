@@ -1681,6 +1681,7 @@ window.UNITS.d5={
      "type": "mcq",
      "kind": "Find the whole",
      "stem": "$15$ is $20\\%$ of what number?",
+     "hint": "estimate",
      "opts": [
       {
        "t": "$300$",
@@ -1734,6 +1735,7 @@ window.UNITS.d5={
      "level": "Basic",
      "title": "Two percent questions",
      "stem": "Answer each.",
+     "hint": "estimate",
      "parts": [
       {
        "label": "a",
@@ -1886,6 +1888,7 @@ window.UNITS.d5={
      "level": "Advanced",
      "title": "Shooting",
      "stem": "A player scores $21$ of $28$ shots.",
+     "hint": "estimate",
      "parts": [
       {
        "label": "a",
@@ -2280,6 +2283,7 @@ window.UNITS.d5={
      "level": "Advanced",
      "title": "A cyclist",
      "stem": "A cyclist rides at $18$ km per hour.",
+     "hint": "units",
      "parts": [
       {
        "label": "a",
@@ -3007,6 +3011,7 @@ window.UNITS.d5={
    "level": "On-level",
    "title": "A meal",
    "stem": "A meal costs $45$ dollars and the tip is $16\\%$.",
+   "hint": "estimate",
    "parts": [
     {
      "label": "a",
@@ -3153,6 +3158,7 @@ window.UNITS.d5={
    "level": "Multistage",
    "title": "Pancakes",
    "stem": "A recipe uses $150$ g of flour for $6$ pancakes.",
+   "hint": "units",
    "parts": [
     {
      "label": "a",
@@ -3546,6 +3552,7 @@ window.UNITS.d5={
    "type": "mcq",
    "kind": "Find the whole",
    "stem": "$18$ is $60\\%$ of what number?",
+   "hint": "estimate",
    "opts": [
     {
      "t": "$78$",
@@ -3961,6 +3968,7 @@ window.UNITS.d5={
    "level": "On-level",
    "title": "A book sale",
    "stem": "A book costs $24$ dollars and is $35\\%$ off.",
+   "hint": "estimate",
    "parts": [
     {
      "label": "a",

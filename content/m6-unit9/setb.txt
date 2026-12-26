@@ -77,6 +77,7 @@ Ben asks, "How far did I walk today?"
 = A class question
 ?? True
 @@frq 2 | On-level | A missing score
+%% unknown
 A mean of $25$ is needed from four scores. Three are $22, 27$ and $24$.
 (a) [2] Find the fourth score.
 ~plan Work from the needed total.

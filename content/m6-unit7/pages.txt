@@ -160,6 +160,7 @@ A ribbon is cut into $6$ equal pieces, each $1.4$ m long.
 = $12$
 ?? abs(8.4/0.7-12)<1e-9
 @@frq Advanced | Two ticket sales
+%% unknown
 A school sells tickets at $4.50$ dollars each. On Friday the sales total $351$ dollars.
 (a) [2] How many tickets were sold on Friday?
 ~plan The price times the number of tickets is the total.

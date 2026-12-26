@@ -321,6 +321,7 @@ Points $B$ and $C$ are shown.
 = II and IV
 ?? True
 @@frq On-level | A map
+%% sketch
 The school is at $(0, 0)$. The library is $4$ blocks east and $2$ blocks south.
 (a) [2] What are the library's coordinates?
 ~plan East is positive $x$ and south is negative $y$.
@@ -340,6 +341,7 @@ The school is at $(0, 0)$. The library is $4$ blocks east and $2$ blocks south.
 = $(1, -2)$
 ?? 4-3==1
 @@frq Advanced | A rectangle
+%% sketch
 Three corners of a rectangle are $P(-2, 3)$, $Q(3, 3)$ and $R(3, -1)$.
 (a) [2] Find the fourth corner.
 ~plan Let $S$ be the missing corner, with the $x$-value of $P$ and the $y$-value of $R$.
@@ -411,6 +413,7 @@ Answer each.
 = $8$
 ?? 3-(-5)==8
 @@frq On-level | Two reflections
+%% sketch
 Point $M$ is at $(-3, -2)$.
 (a) [2] Reflect $M$ in the $x$-axis, then in the $y$-axis.
 ~plan Change one sign at a time.
@@ -428,6 +431,7 @@ Point $M$ is at $(-3, -2)$.
 = $2$
 ?? abs(-2)==2
 @@frq Advanced | A rectangle on the plane
+%% sketch
 A rectangle has corners $(-4, -1)$, $(2, -1)$, $(2, 3)$ and $(-4, 3)$.
 (a) [3] Find its perimeter.
 ~plan Find the width and the height.

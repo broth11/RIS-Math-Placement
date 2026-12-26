@@ -718,6 +718,7 @@ window.UNITS.d7={
      "level": "Advanced",
      "title": "Two ticket sales",
      "stem": "A school sells tickets at $4.50$ dollars each. On Friday the sales total $351$ dollars.",
+     "hint": "unknown",
      "parts": [
       {
        "label": "a",
@@ -2784,6 +2785,7 @@ window.UNITS.d7={
    "type": "mcq",
    "kind": "Story",
    "stem": "A number divided by $7$ is $6$. What is the number?",
+   "hint": "unknown",
    "opts": [
     {
      "t": "$13$",

@@ -604,6 +604,7 @@ window.UNITS.d8={
      "level": "On-level",
      "title": "A triangular prism",
      "stem": "A prism is $10$ cm long. Its ends are right triangles with sides $3$ cm, $4$ cm and $5$ cm, with the right angle between the $3$ cm and $4$ cm sides.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -677,6 +678,7 @@ window.UNITS.d8={
      "level": "Advanced",
      "title": "An open box",
      "stem": "An open box with no lid is $30$ cm long, $20$ cm wide and $10$ cm high.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -1063,6 +1065,7 @@ window.UNITS.d8={
      "level": "Advanced",
      "title": "A tent",
      "stem": "A tent is a square pyramid with no floor. The base edge is $2.4$ m and the slant height is $2$ m.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -1995,6 +1998,7 @@ window.UNITS.d8={
    "level": "Multistage",
    "title": "A block and a point",
    "stem": "A block is a cube with edge $6$ cm. A square pyramid with base edge $6$ cm and slant height $4$ cm sits on top of it.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -2351,6 +2355,7 @@ window.UNITS.d8={
    "level": "On-level",
    "title": "Painting a block",
    "stem": "A block is $12$ cm long, $5$ cm wide and $2$ cm high.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -2402,6 +2407,7 @@ window.UNITS.d8={
    "level": "On-level",
    "title": "A pyramid from its net",
    "stem": "The net of a square pyramid has a square of side $7$ cm with a triangle of height $6$ cm on each side.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -2503,6 +2509,7 @@ window.UNITS.d8={
    "level": "Multistage",
    "title": "A prism with square ends",
    "stem": "A prism has square ends of side $3$ cm and is $8$ cm long.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",

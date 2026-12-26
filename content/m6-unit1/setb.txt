@@ -1,4 +1,5 @@
 @@mcq 1 | Quotient
+%% estimate
 A sum of $1512$ is shared equally by $24$. What is each share?
 * $63$ :: $24 \times 63 = 1512$.
 - $53$ :: Multiply back to test. ::: Picked too small a digit.
@@ -127,6 +128,7 @@ Work with the number $75$.
 = $3 \times 5^2$
 ?? 3*5**2==75
 @@frq 5 | On-level | Lights
+%% units
 One light flashes every $9$ seconds and another every $15$ seconds. They flash together now.
 (a) [2] After how long do they flash together again?
 ~plan Find the least common multiple.

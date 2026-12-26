@@ -53,6 +53,7 @@ A prism has a seven-sided base.
 = $9$ faces, $14$ vertices
 ?? 9+14-21==2
 @@frq 2 | On-level | Painting a block
+%% sketch
 A block is $12$ cm long, $5$ cm wide and $2$ cm high.
 (a) [3] All faces except the bottom are painted. Find the painted area.
 ~plan Take the bottom from the full surface.
@@ -64,6 +65,7 @@ A block is $12$ cm long, $5$ cm wide and $2$ cm high.
 = $128$ cm²
 ?? 188-60==128
 @@frq 3 | On-level | A pyramid from its net
+%% sketch
 The net of a square pyramid has a square of side $7$ cm with a triangle of height $6$ cm on each side.
 (a) [3] Find the surface area.
 ~plan Add the square and the four triangles of the net.
@@ -86,6 +88,7 @@ A cereal box is $\dfrac14$ m long, $\dfrac15$ m wide and $\dfrac{3}{10}$ m tall.
 = $\dfrac{3}{200}$ m³
 ?? abs(0.25*0.2*0.3-3/200)<1e-12
 @@frq 1,2 | Multistage | A prism with square ends
+%% sketch
 A prism has square ends of side $3$ cm and is $8$ cm long.
 (a) [2] State its numbers of faces and edges.
 ~plan A square end has four sides.

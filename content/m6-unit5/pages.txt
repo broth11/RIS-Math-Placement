@@ -392,6 +392,7 @@ $12$ is what percent of $48$?
 ~check A quarter of forty eight is twelve.
 ?? 12/48==0.25
 @@mcq Find the whole
+%% estimate
 $15$ is $20\%$ of what number?
 * $75$ :: $15 \div 0.2$.
 - $3$ :: The whole is larger than the part. ::: Took twenty percent of fifteen.
@@ -403,6 +404,7 @@ $15$ is $20\%$ of what number?
 ~check Twenty percent of seventy five is fifteen.
 ?? 15/0.2==75
 @@frq Basic | Two percent questions
+%% estimate
 Answer each.
 (a) [2] Find $65\%$ of $140$.
 ~plan Multiply by the decimal.
@@ -440,6 +442,7 @@ A jacket costs $80$ dollars and is on sale for $25\%$ off.
 = $64.80$ dollars
 ?? abs(60*1.08-64.8)<1e-9
 @@frq Advanced | Shooting
+%% estimate
 A player scores $21$ of $28$ shots.
 (a) [2] What percent is that?
 ~plan Divide the scored shots by all shots.
@@ -529,6 +532,7 @@ Use $1$ in $= 2.54$ cm.
 = $100$ in
 ?? abs(254/2.54-100)<1e-9
 @@frq Advanced | A cyclist
+%% units
 A cyclist rides at $18$ km per hour.
 (a) [3] What is that in meters per minute?
 ~plan Change kilometers to meters and hours to minutes.

@@ -1367,6 +1367,7 @@ window.UNITS.d6={
      "level": "On-level",
      "title": "A map",
      "stem": "The school is at $(0, 0)$. The library is $4$ blocks east and $2$ blocks south.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -1445,6 +1446,7 @@ window.UNITS.d6={
      "level": "Advanced",
      "title": "A rectangle",
      "stem": "Three corners of a rectangle are $P(-2, 3)$, $Q(3, 3)$ and $R(3, -1)$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -1763,6 +1765,7 @@ window.UNITS.d6={
      "level": "On-level",
      "title": "Two reflections",
      "stem": "Point $M$ is at $(-3, -2)$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -1832,6 +1835,7 @@ window.UNITS.d6={
      "level": "Advanced",
      "title": "A rectangle on the plane",
      "stem": "A rectangle has corners $(-4, -1)$, $(2, -1)$, $(2, 3)$ and $(-4, 3)$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -2394,6 +2398,7 @@ window.UNITS.d6={
    "level": "On-level",
    "title": "A square",
    "stem": "A square has corners $A(-3, 2)$, $B(1, 2)$ and $C(1, -2)$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -3145,6 +3150,7 @@ window.UNITS.d6={
    "level": "On-level",
    "title": "Units from a number",
    "stem": "A number is $4$ units from $-1$ on a number line.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -3295,6 +3301,7 @@ window.UNITS.d6={
    "level": "On-level",
    "title": "A point reflected",
    "stem": "Point $T$ is at $(2, -3)$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",

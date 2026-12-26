@@ -197,6 +197,8 @@ details>div{padding:2px 0 4px}
 .txt p{margin:0 0 .8em}
 .fgw{margin:12px 0}
 .q .fg{margin:0 auto;max-width:min(100%,calc(var(--w,420px)*1.25))}
+.hint{margin:1.1em 0}.hint span{display:inline-flex;align-items:center;gap:9px;padding:7px 14px 7px 11px;border-radius:10px;background:var(--accent-soft);color:var(--accent);font:600 15px/1.4 var(--ui)}
+.hint svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.hint .lt{stroke-width:1.2;opacity:.55}.hint .on{fill:currentColor;stroke-width:1}
 .xfig{margin-top:1.4em;padding-top:.9em;border-top:1px solid var(--line)}
 .xfig .for{font:700 13px/1.4 var(--ui);color:var(--muted);margin:0}.xfig.on .for{color:var(--accent)}
 .infig{display:none}

@@ -216,7 +216,18 @@ def split(path):
 def text(lines):
     return "\n".join(lines).strip()
 
+# The habit named under a question. The label and icon of each are in docs/js/app.js.
+HINTS = {"sketch", "unknown", "units", "estimate", "test"}
+def hint(body, qid):
+    """Take the '%% name' line out of a question. A question has at most one."""
+    found = [l[2:].strip() for l in body if l.startswith("%%")]
+    if len(found) > 1: err(qid, "more than one %% hint")
+    for h in found:
+        if h not in HINTS: err(qid, f"unknown hint {h!r}")
+    return {"hint": found[0]} if found else {}, [l for l in body if not l.startswith("%%")]
+
 def mcq(kind, body, qid):
+    more, body = hint(body, qid)
     stem, opts, sol = [], [], []
     for l in body:
         if re.match(r"[*-] .*::", l):
@@ -234,11 +245,12 @@ def mcq(kind, body, qid):
     if len({o["t"] for o in opts}) != len(opts): err(qid, "repeated option")
     if not sol: err(qid, "no solution")
     random.Random(qid).shuffle(opts)      # same order on every build
-    return {"id": qid, "type": "mcq", "kind": kind, "stem": text(stem), "opts": opts, "sol": sol, "marks": 1}
+    return {"id": qid, "type": "mcq", "kind": kind, "stem": text(stem), **more, "opts": opts, "sol": sol, "marks": 1}
 
 def frq(head, body, qid):
+    more, body = hint(body, qid)
     bits = [b.strip() for b in head.split("|")]
-    q = {"id": qid, "type": "frq", "level": bits[0], "title": bits[1], "stem": "", "parts": []}
+    q = {"id": qid, "type": "frq", "level": bits[0], "title": bits[1], "stem": "", **more, "parts": []}
     stem = []
     for l in body:
         m = re.match(r"\((\w?)\) \[(\d+)\] ?(.*)", l)

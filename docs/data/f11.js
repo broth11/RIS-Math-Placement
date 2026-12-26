@@ -2719,6 +2719,7 @@ window.UNITS.f11={
      "level": "Basic",
      "title": "Cross multiply",
      "stem": "",
+     "hint": "test",
      "parts": [
       {
        "label": "a",

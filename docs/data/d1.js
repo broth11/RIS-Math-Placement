@@ -19,6 +19,7 @@ window.UNITS.d1={
      "type": "mcq",
      "kind": "Product",
      "stem": "What is $47 \\times 26$?",
+     "hint": "estimate",
      "opts": [
       {
        "t": "$1222$",
@@ -1868,6 +1869,7 @@ window.UNITS.d1={
    "type": "mcq",
    "kind": "Product",
    "stem": "What is $38 \\times 45$?",
+   "hint": "estimate",
    "opts": [
     {
      "t": "$342$",
@@ -2678,6 +2680,7 @@ window.UNITS.d1={
    "type": "mcq",
    "kind": "Quotient",
    "stem": "A sum of $1512$ is shared equally by $24$. What is each share?",
+   "hint": "estimate",
    "opts": [
     {
      "t": "$72$",
@@ -3267,6 +3270,7 @@ window.UNITS.d1={
    "level": "On-level",
    "title": "Lights",
    "stem": "One light flashes every $9$ seconds and another every $15$ seconds. They flash together now.",
+   "hint": "units",
    "parts": [
     {
      "label": "a",

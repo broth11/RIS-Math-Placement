@@ -139,6 +139,7 @@ Jo scored $34$ out of $40$.
 = $0.85$
 ?? 85/100==0.85
 @@frq 5 | On-level | A meal
+%% estimate
 A meal costs $45$ dollars and the tip is $16\%$.
 (a) [2] What is the tip?
 ~plan Take sixteen percent of the price.
@@ -173,6 +174,7 @@ A rope is $3.2$ m long. Use $1$ m $= 100$ cm.
 = $8$
 ?? 320//40==8
 @@frq 1,2 | Multistage | Pancakes
+%% units
 A recipe uses $150$ g of flour for $6$ pancakes.
 (a) [2] How much flour is used for one pancake?
 ~plan Divide the flour by the pancakes.

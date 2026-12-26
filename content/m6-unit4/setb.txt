@@ -57,6 +57,7 @@ An $11$ by $7$ rectangle has a $3$ by $3$ square cut from one corner. What area 
 ~check Adding back $9$ returns $77$.
 ?? 11*7-9==68
 @@frq 1 | On-level | A glass pane
+%% sketch
 A glass pane is a parallelogram with area $1.8$ m² and base $1.5$ m.
 (a) [2] What is its height?
 ~plan The area is base times height, so work backwards.
@@ -113,6 +114,7 @@ A window is a trapezoid with parallel sides $40$ cm and $70$ cm, $50$ cm apart.
 = $750$ cm²
 ?? 70*50-2750==750==30*50/2
 @@frq 4 | On-level | A square
+%% sketch
 A square has two opposite corners at $(2,3)$ and $(7,8)$.
 (a) [2] Give the other two corners.
 ~plan Take one coordinate from each known corner.
@@ -174,6 +176,7 @@ A kite is two triangles that share a $10$ cm base, with heights $9$ cm and $4$ c
 = $6.5$ cm
 ?? 65/10==6.5
 @@frq 4,5 | Multistage | A room
+%% sketch
 A room has corners $(0,0)$, $(6,0)$, $(6,4)$, $(3,4)$, $(3,6)$ and $(0,6)$. One unit is one meter.
 (a) [3] What is the floor area?
 ~plan Split the room into two rectangles.

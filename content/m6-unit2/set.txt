@@ -21,6 +21,7 @@ What is $\dfrac49 \times \dfrac38$?
 ~check Cancelling four with eight and three with nine leaves one over six.
 ?? abs(4/9*3/8-1/6)<1e-9
 @@mcq 3 | Quotient
+%% estimate
 What is $2\dfrac13 \div 1\dfrac16$?
 * $2$ :: $\dfrac73 \times \dfrac67$.
 - $\dfrac{49}{18}$ :: Flip the second number. ::: Multiplied.
@@ -43,6 +44,7 @@ What is $7.04 - 3.6$?
 ~check Adding $3.44$ to $3.6$ returns $7.04$.
 ?? abs(7.04-3.6-3.44)<1e-9
 @@mcq 5 | Divide decimals
+%% estimate
 What is $6.3 \div 0.09$?
 * $70$ :: $630 \div 9$.
 - $7$ :: Scale by $100$. ::: Scaled by $10$ only.
@@ -125,6 +127,7 @@ Notebooks cost $1.85$ dollars each and a pen costs $2.70$ dollars.
 = $11.75$ dollars
 ?? abs(20-8.25-11.75)<1e-9
 @@frq 5 | On-level | Wire
+%% estimate
 A wire is $12.6$ m long.
 (a) [2] How many pieces of $0.45$ m can be cut from it?
 ~plan Divide length by piece length.

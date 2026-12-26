@@ -1,6 +1,7 @@
 @@page 1 | Multiplying and dividing whole numbers | Whole number operations | | Numbers and factors | NC
 Work with larger numbers by place value.
 @@mcq Product
+%% estimate
 What is $47 \times 26$?
 * $1222$ :: $47 \times 20 = 940$ and $47 \times 6 = 282$, total $1222$.
 - $376$ :: The $2$ stands for twenty. ::: Multiplied by $2$ and $6$ only.

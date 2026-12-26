@@ -33,6 +33,7 @@ How many lengths of $\dfrac38$ m can be cut from $3$ m?
 ~check Eight lengths of three eighths make three meters.
 ?? abs(3/(3/8)-8)<1e-9
 @@mcq 4 | Product of decimals
+%% estimate
 What is $0.7 \times 0.09$?
 * $0.063$ :: $7 \times 9 = 63$ with three places.
 - $0.63$ :: Count every place. ::: Lost a place.
@@ -44,6 +45,7 @@ What is $0.7 \times 0.09$?
 ~check Seven tenths of nine hundredths is just under nine hundredths.
 ?? abs(0.7*0.09-0.063)<1e-12
 @@mcq 5 | Divide to check
+%% estimate
 A quotient is $4.56 \div 1.2$. What is it?
 * $3.8$ :: $45.6 \div 12$.
 - $38$ :: Scale both numbers. ::: Scaled one number.
@@ -73,6 +75,7 @@ One hike is $3\dfrac23$ km and another is $2\dfrac14$ km.
 = $1\dfrac5{12}$ km
 ?? abs(3+2/3-2.25-(1+5/12))<1e-9
 @@frq 2 | On-level | A film
+%% units
 A film lasts $2\dfrac25$ hours. Sam has watched $\dfrac34$ of it.
 (a) [2] How long has Sam watched?
 ~plan Take three quarters of the length.
@@ -161,6 +164,7 @@ A cook has $4\dfrac12$ cups of stock and adds $1\dfrac34$ cups.
 = $10$
 ?? abs(6.25/(5/8)-10)<1e-9
 @@frq 4,5 | Multistage | Fertilizer
+%% estimate
 A plot is $8.4$ m by $2.5$ m.
 
 [[geo auto | poly 0,0 10,0 10,3 0,3 | side 0,0 10,0 8.4 m | side 10,0 10,3 2.5 m]]

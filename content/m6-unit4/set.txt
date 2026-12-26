@@ -114,6 +114,7 @@ The side of a ramp is a trapezoid with parallel edges $1.2$ m and $3.6$ m, $2$ m
 = $9.6$ m²
 ?? abs(2*4.8-9.6)<1e-9
 @@frq 4 | On-level | A rectangle on a grid
+%% sketch
 A rectangle has corners $(2,2)$, $(10,2)$, $(10,5)$ and $(2,5)$.
 (a) [2] Find its perimeter.
 ~plan Find the two sides from the coordinates.
@@ -171,6 +172,7 @@ A parallelogram has area $72$ cm² and base $12$ cm.
 = $12$ cm, twice as tall
 ?? 2*72/12==12==2*6
 @@frq 4,5 | Multistage | A field on a grid
+%% sketch
 A field has corners $(1,1)$, $(9,1)$, $(9,4)$, $(5,8)$ and $(1,4)$.
 (a) [3] Find its area in square units.
 ~plan Split it into a rectangle and a triangle.

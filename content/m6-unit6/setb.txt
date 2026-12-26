@@ -92,6 +92,7 @@ Three points are shown.
 = $2.5, 0.5, -1.5$
 ?? (-(-2.5), -(-0.5), -1.5)==(2.5,0.5,-1.5)
 @@frq 3 | On-level | Units from a number
+%% sketch
 A number is $4$ units from $-1$ on a number line.
 (a) [2] Find both possible numbers.
 ~plan Go four each way.
@@ -127,6 +128,7 @@ A point $(a, b)$ has $a < 0$ and $b > 0$.
 = III
 ?? True
 @@frq 5 | On-level | A point reflected
+%% sketch
 Point $T$ is at $(2, -3)$.
 (a) [2] Reflect $T$ in the $x$-axis and then in the $y$-axis.
 ~plan Change one sign each time.

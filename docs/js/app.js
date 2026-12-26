@@ -327,6 +327,15 @@ function partFigures(q) {
     `<div class="xfig" data-pi="${k}"><p class="for">For part (${p.label})${k < q.parts.length - 1 ? ' onwards' : ''}</p>${html(f)}</div>`)).join('');
 }
 const partText = t => blocks(t).map(b => isFig(b) ? `<div class="infig">${html(b)}</div>` : html(b)).join('');
+// A habit to use before starting, named under the question. Not shown in a timed test. '%% name' in content/ sets it.
+const HINTS = {
+  sketch: ['Sketch it first', '<path class="lt" d="M12 2.5v9M17.5 2.5v5M2.5 6.5h17M6.5 12h5"/><path d="M6.5 2v20M2 17.5h9"/><path class="on" d="m12 22 1-4.3 6.6-6.6a2.05 2.05 0 0 1 2.9 2.9l-6.6 6.6z"/>'],
+  unknown: ['Name the unknown', '<path d="m3 6 8 12M11 6 3 18M15 9.5h7M15 14.5h7"/>'],
+  units: ['Check the units', '<path d="M2 7.5h20v9H2zM6 7.5v4M10 7.5v5.5M14 7.5v4M18 7.5v5.5"/>'],
+  estimate: ['Estimate first', '<path d="M3 9.5c3-4 6-4 9-1.5s6 2.5 9-1.5M3 17c3-4 6-4 9-1.5s6 2.5 9-1.5"/>'],
+  test: ['Test your answers', '<path d="M20 12a8 8 0 1 1-4-6.9M8.5 11.5l3.5 3.5 9-10"/>'],
+};
+const hintLabel = h => h ? `<p class="hint"><span><svg viewBox="0 0 24 24" aria-hidden="true">${HINTS[h][1]}</svg>${HINTS[h][0]}</span></p>` : '';
 function show(i) {
   S.i = i; S.fig = -1; S.keep = null;
   const q = S.qs[i], mc = q.type === 'mcq', mk = S.mode === 'mark', t = S.mode === 'test';
@@ -335,7 +344,7 @@ function show(i) {
   const title = mc ? `Question ${i + 1}` : `${i + 1}. ${q.title}`, marks = `${q.marks} mark${q.marks > 1 ? 's' : ''}`;
   const row = (k, name, ask, sol) => `<section class="row" data-pi="${k}" aria-label="${name}">${ask}${t ? '' : `<div class="sc">${sol}</div>`}</section>`;
   w.innerHTML = `<section class="q" tabindex="0" aria-label="Question"><h1>${inline(title)}${S.qs[0].pages && !t ? infoButton('Skills in this question') : ''}</h1>
-   ${S.qs[0].pages && !t ? infoLinks(q.pages) : ''}<div class="txt">${html(q.stem)}${partFigures(q)}</div></section>
+   ${S.qs[0].pages && !t ? infoLinks(q.pages) : ''}<div class="txt">${html(q.stem)}${S.mode === 'practice' ? hintLabel(q.hint) : ''}${partFigures(q)}</div></section>
   <section class="ws" tabindex="0" aria-label="${mc ? 'Options' : 'Parts'}${t ? '' : ' and solution'}">
    <div class="acts"><span class="tag">${mc ? q.kind : q.level}</span>${q.calc == null ? '' : `<span class="muted">${q.calc ? 'Calculator allowed' : 'No calculator'}</span>`}<span class="muted">${q.calc == null ? '' : '· '}${mc ? marks : `${q.parts.length} part${q.parts.length > 1 ? 's' : ''} · ${marks}`}${t && !mc ? '. Work on paper. You will mark it at the end.' : ''}</span><span class="sp"></span>${t || mc ? '' : `<span class="info key"><button id="key" aria-expanded="false" aria-controls="keytext" aria-label="What the mark letters mean">i</button><span id="keytext" hidden>The letters beside a step show what it earns.<span><b>M</b> method</span><span><b>A</b> answer</span><span><b>R</b> reason</span><span><b>AG</b> answer given in the question</span></span></span>`}${t || mk ? '' : '<button class="primary" id="sol" aria-expanded="false">Show solution</button>'}</div>
    ${mc ? row(0, 'Options', `<div class="ask"><div class="opts" role="group" aria-label="Options">${q.opts.map((o, k) => `<button class="opt" data-k="${k}" aria-pressed="false"><span class="l">${'ABCD'[k]}</span><span class="txt">${html(o.t)}</span></button>`).join('')}</div><div aria-live="polite" id="fb"></div></div>`,

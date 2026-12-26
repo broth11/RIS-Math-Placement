@@ -530,6 +530,7 @@ window.UNITS.d2={
      "type": "mcq",
      "kind": "Mixed numbers",
      "stem": "What is $2\\dfrac12 \\times 1\\dfrac15$?",
+     "hint": "estimate",
      "opts": [
       {
        "t": "$2\\dfrac1{10}$",
@@ -657,6 +658,7 @@ window.UNITS.d2={
      "level": "On-level",
      "title": "A garden",
      "stem": "A rectangular garden is $4\\dfrac12$ m long and $2\\dfrac23$ m wide.\n\n[[geo auto | poly 0,0 9,0 9,5 0,5 | side 0,0 9,0 4 1/2 m | side 9,0 9,5 2 2/3 m]]",
+     "hint": "estimate",
      "parts": [
       {
        "label": "a",
@@ -1270,6 +1272,7 @@ window.UNITS.d2={
      "type": "mcq",
      "kind": "Product",
      "stem": "What is $0.4 \\times 0.06$?",
+     "hint": "estimate",
      "opts": [
       {
        "t": "$0.24$",
@@ -1527,6 +1530,7 @@ window.UNITS.d2={
      "level": "Advanced",
      "title": "Tiling a floor",
      "stem": "A rectangular floor is $6.5$ m by $4.2$ m.\n\n[[geo auto | poly 0,0 9,0 9,6 0,6 | side 0,0 9,0 6.5 m | side 9,0 9,6 4.2 m]]",
+     "hint": "estimate",
      "parts": [
       {
        "label": "a",
@@ -1616,6 +1620,7 @@ window.UNITS.d2={
      "type": "mcq",
      "kind": "By a decimal",
      "stem": "What is $8.4 \\div 0.6$?",
+     "hint": "estimate",
      "opts": [
       {
        "t": "$140$",
@@ -1773,6 +1778,7 @@ window.UNITS.d2={
      "level": "Basic",
      "title": "Divide",
      "stem": "Work out each quotient.",
+     "hint": "estimate",
      "parts": [
       {
        "label": "a",
@@ -1921,6 +1927,7 @@ window.UNITS.d2={
      "level": "Advanced",
      "title": "A road trip",
      "stem": "A car travels $217.5$ km on $14.5$ liters of fuel.",
+     "hint": "estimate",
      "parts": [
       {
        "label": "a",
@@ -2117,6 +2124,7 @@ window.UNITS.d2={
    "type": "mcq",
    "kind": "Quotient",
    "stem": "What is $2\\dfrac13 \\div 1\\dfrac16$?",
+   "hint": "estimate",
    "opts": [
     {
      "t": "$\\dfrac12$",
@@ -2229,6 +2237,7 @@ window.UNITS.d2={
    "type": "mcq",
    "kind": "Divide decimals",
    "stem": "What is $6.3 \\div 0.09$?",
+   "hint": "estimate",
    "opts": [
     {
      "t": "$700$",
@@ -2578,6 +2587,7 @@ window.UNITS.d2={
    "level": "On-level",
    "title": "Wire",
    "stem": "A wire is $12.6$ m long.",
+   "hint": "estimate",
    "parts": [
     {
      "label": "a",
@@ -2992,6 +3002,7 @@ window.UNITS.d2={
    "type": "mcq",
    "kind": "Product of decimals",
    "stem": "What is $0.7 \\times 0.09$?",
+   "hint": "estimate",
    "opts": [
     {
      "t": "$0.063$",
@@ -3048,6 +3059,7 @@ window.UNITS.d2={
    "type": "mcq",
    "kind": "Divide to check",
    "stem": "A quotient is $4.56 \\div 1.2$. What is it?",
+   "hint": "estimate",
    "opts": [
     {
      "t": "$3.8$",
@@ -3183,6 +3195,7 @@ window.UNITS.d2={
    "level": "On-level",
    "title": "A film",
    "stem": "A film lasts $2\\dfrac25$ hours. Sam has watched $\\dfrac34$ of it.",
+   "hint": "units",
    "parts": [
     {
      "label": "a",
@@ -3564,6 +3577,7 @@ window.UNITS.d2={
    "level": "Multistage",
    "title": "Fertilizer",
    "stem": "A plot is $8.4$ m by $2.5$ m.\n\n[[geo auto | poly 0,0 10,0 10,3 0,3 | side 0,0 10,0 8.4 m | side 10,0 10,3 2.5 m]]",
+   "hint": "estimate",
    "parts": [
     {
      "label": "a",

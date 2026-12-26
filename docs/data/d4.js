@@ -1253,6 +1253,7 @@ window.UNITS.d4={
      "type": "mcq",
      "kind": "Rectangle area",
      "stem": "What is the area of the rectangle with corners $(1, 2)$, $(7, 2)$, $(7, 5)$ and $(1, 5)$?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$9$",
@@ -1309,6 +1310,7 @@ window.UNITS.d4={
      "type": "mcq",
      "kind": "Perimeter",
      "stem": "What is the perimeter of the square with corners $(3, 1)$, $(8, 1)$, $(8, 6)$ and $(3, 6)$?",
+     "hint": "sketch",
      "opts": [
       {
        "t": "$36$",
@@ -1362,6 +1364,7 @@ window.UNITS.d4={
      "level": "Basic",
      "title": "A rectangle",
      "stem": "A rectangle has corners $A(2, 1)$, $B(9, 1)$, $C(9, 4)$ and $D(2, 4)$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -1435,6 +1438,7 @@ window.UNITS.d4={
      "level": "On-level",
      "title": "A triangle",
      "stem": "A triangle has corners $(1, 1)$, $(7, 1)$ and $(4, 6)$.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -1513,6 +1517,7 @@ window.UNITS.d4={
      "level": "Advanced",
      "title": "A garden plan",
      "stem": "A garden has corners $(0,0)$, $(8,0)$, $(8,3)$, $(5,3)$, $(5,7)$ and $(0,7)$. One unit is one meter.",
+     "hint": "sketch",
      "parts": [
       {
        "label": "a",
@@ -2495,6 +2500,7 @@ window.UNITS.d4={
    "level": "On-level",
    "title": "A rectangle on a grid",
    "stem": "A rectangle has corners $(2,2)$, $(10,2)$, $(10,5)$ and $(2,5)$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -2729,6 +2735,7 @@ window.UNITS.d4={
    "level": "Multistage",
    "title": "A field on a grid",
    "stem": "A field has corners $(1,1)$, $(9,1)$, $(9,4)$, $(5,8)$ and $(1,4)$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -3099,6 +3106,7 @@ window.UNITS.d4={
    "level": "On-level",
    "title": "A glass pane",
    "stem": "A glass pane is a parallelogram with area $1.8$ m² and base $1.5$ m.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -3328,6 +3336,7 @@ window.UNITS.d4={
    "level": "On-level",
    "title": "A square",
    "stem": "A square has two opposite corners at $(2,3)$ and $(7,8)$.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",
@@ -3567,6 +3576,7 @@ window.UNITS.d4={
    "level": "Multistage",
    "title": "A room",
    "stem": "A room has corners $(0,0)$, $(6,0)$, $(6,4)$, $(3,4)$, $(3,6)$ and $(0,6)$. One unit is one meter.",
+   "hint": "sketch",
    "parts": [
     {
      "label": "a",

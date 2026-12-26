@@ -3421,6 +3421,7 @@ window.UNITS.d9={
    "level": "On-level",
    "title": "A missing score",
    "stem": "A mean of $25$ is needed from four scores. Three are $22, 27$ and $24$.",
+   "hint": "unknown",
    "parts": [
     {
      "label": "a",

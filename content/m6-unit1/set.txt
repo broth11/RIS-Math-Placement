@@ -1,4 +1,5 @@
 @@mcq 1 | Product
+%% estimate
 What is $38 \times 45$?
 * $1710$ :: $38 \times 40 = 1520$ and $38 \times 5 = 190$.
 - $342$ :: The $4$ stands for forty. ::: Used digits only.

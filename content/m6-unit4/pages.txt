@@ -303,6 +303,7 @@ How long is the segment from $(2, 3)$ to $(2, 9)$?
 ~check Counting up from $3$ reaches $9$ after six steps.
 ?? 9-3==6
 @@mcq Rectangle area
+%% sketch
 What is the area of the rectangle with corners $(1, 2)$, $(7, 2)$, $(7, 5)$ and $(1, 5)$?
 * $18$ :: Sides $6$ and $3$.
 - $35$ :: Subtract the coordinates first. ::: Multiplied coordinates.
@@ -315,6 +316,7 @@ What is the area of the rectangle with corners $(1, 2)$, $(7, 2)$, $(7, 5)$ and 
 ~check The grid shows three rows of six unit squares.
 ?? (7-1)*(5-2)==18
 @@mcq Perimeter
+%% sketch
 What is the perimeter of the square with corners $(3, 1)$, $(8, 1)$, $(8, 6)$ and $(3, 6)$?
 * $20$ :: Four sides of length $5$.
 - $25$ :: That is the area. ::: Found the area.
@@ -326,6 +328,7 @@ What is the perimeter of the square with corners $(3, 1)$, $(8, 1)$, $(8, 6)$ an
 ~check Five across and five up repeat twice.
 ?? 4*(8-3)==20
 @@frq Basic | A rectangle
+%% sketch
 A rectangle has corners $A(2, 1)$, $B(9, 1)$, $C(9, 4)$ and $D(2, 4)$.
 (a) [2] Find the lengths of $AB$ and $BC$.
 ~plan Subtract the coordinate that changes.
@@ -344,6 +347,7 @@ A rectangle has corners $A(2, 1)$, $B(9, 1)$, $C(9, 4)$ and $D(2, 4)$.
 = $21$
 ?? 7*3==21
 @@frq On-level | A triangle
+%% sketch
 A triangle has corners $(1, 1)$, $(7, 1)$ and $(4, 6)$.
 (a) [1] How long is the flat side?
 ~plan Subtract the two $x$ values.
@@ -363,6 +367,7 @@ A triangle has corners $(1, 1)$, $(7, 1)$ and $(4, 6)$.
 = $15$
 ?? 6*5/2==15
 @@frq Advanced | A garden plan
+%% sketch
 A garden has corners $(0,0)$, $(8,0)$, $(8,3)$, $(5,3)$, $(5,7)$ and $(0,7)$. One unit is one meter.
 (a) [2] What is its perimeter?
 ~plan Find each side length and add them.

@@ -142,6 +142,7 @@ Find the surface area of the box.
 = $158$ cm²
 ?? 2*(40+24+15)==158
 @@frq On-level | A triangular prism
+%% sketch
 A prism is $10$ cm long. Its ends are right triangles with sides $3$ cm, $4$ cm and $5$ cm, with the right angle between the $3$ cm and $4$ cm sides.
 (a) [1] Find the area of one triangular end.
 ~plan The two short sides are the base and height.
@@ -160,6 +161,7 @@ A prism is $10$ cm long. Its ends are right triangles with sides $3$ cm, $4$ cm 
 = $132$ cm²
 ?? 30+40+50+6+6==132
 @@frq Advanced | An open box
+%% sketch
 An open box with no lid is $30$ cm long, $20$ cm wide and $10$ cm high.
 (a) [2] Find the area of cardboard needed.
 ~plan Count the base once and each wall, but not the top.
@@ -254,6 +256,7 @@ A square pyramid has base edge $5$ cm and slant height $9$ cm.
 = $115$ cm²
 ?? 90+25==115
 @@frq Advanced | A tent
+%% sketch
 A tent is a square pyramid with no floor. The base edge is $2.4$ m and the slant height is $2$ m.
 (a) [2] Find the area of fabric needed.
 ~plan Only the four triangles use fabric.
