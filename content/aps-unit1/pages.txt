@@ -497,15 +497,15 @@ A study compares people who drink green tea every day with people who do not. Th
 ~rule Confounding
 ~check If tea drinkers and others had the same food and exercise, a difference would be more convincing.
 @@mcq First step
-You read, "Children who eat breakfast at home get better grades, a study of $4000$ children shows." What do you ask first?
-* Were the children told what to do, or did they already have this habit? :: This decides between an experiment and an observational study.
-- How many children did not like the food? :: This does not affect the claim. ::: Asked about a detail.
+You read, "Children who have a garden at home are less often ill, a study of $2600$ children shows." What do you ask first?
+* Did the researchers decide who gets a garden, or did the families already have one? :: This decides between an experiment and an observational study.
+- How many children did not like the garden? :: This does not affect the claim. ::: Asked about a detail.
 - What is the mean age of the parents? :: This may matter later, but not first. ::: Began with one possible variable, not with the design.
-- Is $4000$ an even number? :: This does not matter. ::: Looked at the number, not at the method.
+- Is $2600$ an even number? :: This does not matter. ::: Looked at the number, not at the method.
 ~plan A claim about a cause depends on how the groups were made.
->> Habit of the family: observational study || Nobody assigned the children to groups.
+>> Families had the garden before: observational study || Nobody assigned the children to groups.
 ~rule Observational study
-~check Families that eat together may also help with homework, which could explain the grades.
+~check Families with a garden may also live in cleaner air, which could explain the better health.
 @@mcq Conclusion
 In a city, the more fire trucks go to a fire, the greater the damage is. What is the best explanation?
 * Large fires need more trucks and also cause more damage. :: The size of the fire is behind both.

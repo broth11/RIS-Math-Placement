@@ -2135,7 +2135,7 @@ window.UNITS.s1={
      "id": "s1-p4-m3",
      "type": "mcq",
      "kind": "First step",
-     "stem": "You read, \"Children who eat breakfast at home get better grades, a study of $4000$ children shows.\" What do you ask first?",
+     "stem": "You read, \"Children who have a garden at home are less often ill, a study of $2600$ children shows.\" What do you ask first?",
      "opts": [
       {
        "t": "What is the mean age of the parents?",
@@ -2144,18 +2144,18 @@ window.UNITS.s1={
        "y": "Began with one possible variable, not with the design."
       },
       {
-       "t": "Were the children told what to do, or did they already have this habit?",
+       "t": "Did the researchers decide who gets a garden, or did the families already have one?",
        "fb": "This decides between an experiment and an observational study.",
        "ok": true
       },
       {
-       "t": "Is $4000$ an even number?",
+       "t": "Is $2600$ an even number?",
        "fb": "This does not matter.",
        "ok": false,
        "y": "Looked at the number, not at the method."
       },
       {
-       "t": "How many children did not like the food?",
+       "t": "How many children did not like the garden?",
        "fb": "This does not affect the claim.",
        "ok": false,
        "y": "Asked about a detail."
@@ -2166,7 +2166,7 @@ window.UNITS.s1={
        "p": "A claim about a cause depends on how the groups were made."
       },
       {
-       "w": "Habit of the family: observational study",
+       "w": "Families had the garden before: observational study",
        "r": "Nobody assigned the children to groups.",
        "rules": [
         [
@@ -2178,7 +2178,7 @@ window.UNITS.s1={
        "y": "People choose their own groups, so the groups may differ in many ways."
       },
       {
-       "k": "Families that eat together may also help with homework, which could explain the grades."
+       "k": "Families with a garden may also live in cleaner air, which could explain the better health."
       }
      ],
      "marks": 1

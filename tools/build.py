@@ -83,6 +83,7 @@ UNITS = {
     "s4": ("aps-unit4", 4, "Exploring Data for Two Variables"),
     "s1": ("aps-unit1", 1, "Collecting Data"),
     "s2": ("aps-unit2", 2, "Visualizing Data for One Variable"),
+    "s5": ("aps-unit5", 5, "Understanding Probability"),
     "s6": ("aps-unit6", 6, "Analyzing Random Variables"),
     "s3": ("aps-unit3", 3, "Analyzing Data for One Variable"),
 }

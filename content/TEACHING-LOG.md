@@ -108,3 +108,4 @@ Rule: no question may rely on another. Every question stem on the site was read,
 | 2026-12-26 | AP Statistics Unit 4, skill pages and both tests (folder aps-unit4) | 97 | As for Unit 6. |
 | 2026-12-26 | AP Statistics Unit 2, skill pages and both tests (folder aps-unit2) | 84 | As for Unit 6. |
 | 2026-12-26 | AP Statistics Unit 1, skill pages and both tests (folder aps-unit1) | 97 | As for Unit 6. |
+| 2026-12-26 | AP Statistics Unit 5, skill pages and both tests (folder aps-unit5) | 110 | As for Unit 6. Venn and tree diagrams now set their numbers in the KaTeX fonts, in every unit. |

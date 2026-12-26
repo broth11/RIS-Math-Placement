@@ -1,0 +1,1315 @@
+@@page 1 | Probability as a long-run proportion | 5.1 | | What probability means | C
+Interpret a probability as a long-run proportion, and estimate one from many trials.
+@@mcq Key idea
+The probability of rain on a day in October is $0.4$ in a town. What does this mean?
+* Over many, many October days, about $40\%$ have rain. :: Probability speaks about the long run.
+- It rains on exactly $4$ of the next $10$ October days. :: Short runs can differ. ::: Took the long run for a promise about $10$ days.
+- It rains for $40\%$ of each day. :: The event is "rain on a day". ::: Read the probability as a part of the day.
+- It will not rain tomorrow, because $0.4$ is less than $0.5$. :: Rain is still possible. ::: Turned a probability into a yes or no.
+~plan Think of a very large number of October days and not of one day.
+>> Proportion of days with rain: close to $0.4$ || Say what settles down in the long run.
+~rule Long-run proportion
+~check In $1000$ such days you would expect about $400$ days with rain, but hardly ever exactly $400$.
+?? 0.4*1000==400
+@@mcq Common mistake
+A fair coin has landed on heads $6$ times in a row. What is the probability of tails on the next toss?
+* $0.5$ :: The coin has no memory.
+- More than $0.5$, because tails is due :: Earlier results do not change the coin. ::: Expected the coin to balance the results soon.
+- Less than $0.5$, because heads is on a streak :: The streak has no effect on the next toss. ::: Thought that a streak continues.
+- $0$, because this coin always lands on heads :: The question says that the coin is fair. ::: Ignored that the coin is fair.
+~plan Ask what could tell the coin about its earlier results.
+>> Each toss is independent of the ones before || The probability stays the same.
+~rule Law of large numbers
+~check In the long run the $6$ extra heads do not disappear. After $10\,000$ tosses they are just a tiny part.
+@@mcq First step
+You want to estimate the probability that a paper cup lands on its side when it is dropped. What do you do?
+* Drop it many times and count how often it lands on its side :: The proportion in many trials is a good estimate.
+- Use $\dfrac13$, because it can land on its side, its top or its bottom :: The three results are not equally likely. ::: Took three outcomes as equally likely.
+- Drop it once :: One trial gives only yes or no. ::: Used a single trial.
+- Ask people what they think :: Opinions are not results. ::: Asked for guesses in place of data.
+~plan The shape of a cup gives no equally likely outcomes, so counting outcomes does not work. Use data.
+>> $\dfrac{\text{times on its side}}{\text{all drops}}$ || Find the proportion in many drops.
+~rule Estimate from trials
+~check For a fair die, both methods work: count the $6$ faces, or roll many times.
+@@mcq Conclusion
+[[scatter 0 500 100 0.3 0.8 0.1 | dots 10,0.7 20,0.55 40,0.63 60,0.6 100,0.55 150,0.58 200,0.56 250,0.57 300,0.565 350,0.56 400,0.562 450,0.56 500,0.561 | xl Number of tosses | yl Proportion landing up]]
+
+A thumbtack is tossed $500$ times. The graph shows the proportion of "point up" after some of the tosses. What is the best estimate of the probability of "point up"?
+* About $0.56$ :: The proportion settles near this value.
+- $0.7$ :: This is the result after only $10$ tosses. ::: Used the first value.
+- $0.5$ :: Two outcomes need not be equally likely. ::: Assumed that two outcomes have equal chances.
+- $0.6$, the middle of the highest and lowest points :: Early points jump and should not count as much. ::: Averaged the extremes.
+~plan Look at the right side of the graph, where many tosses are behind each point.
+>> After $300$ tosses, all points are close to $0.56$ || Read the level where the points settle.
+~rule Law of large numbers
+~check The last value, $0.561$, is based on all $500$ tosses, so it is the most reliable single point.
+@@mcq Exam style
+A website shows an advertisement $20\,000$ times. People click on it $340$ times. About how many clicks do you expect in the next $50\,000$ times?
+* $850$ :: The estimated probability is $0.017$.
+- $340$ :: The number of clicks grows with the number of times. ::: Kept the count and not the proportion.
+- $8500$ :: Check the decimal places of $0.017$. ::: Used $0.17$ as the probability.
+- $30\,340$ :: The extra times are not all clicks. ::: Added the difference of the two totals.
+~plan Estimate the probability first, then use it for the new number of trials.
+>> $\dfrac{340}{20\,000} = 0.017$ || Find the proportion of clicks.
+~rule Estimate from trials
+>> $0.017 \times 50\,000 = 850$ || Multiply by the new number.
+~check $50\,000$ is $2.5$ times $20\,000$, and $2.5 \times 340 = 850$.
+?? 340/20000==0.017 and near(0.017*50000,850)
+@@frq Basic | Basket of balls
+A machine throws a ball at a basket. It scores in $184$ of $250$ throws.
+(a) [1] Estimate the probability that it scores.
+~plan Use the proportion in the $250$ throws.
+>> $\dfrac{184}{250} = 0.736$ || Divide the scores by the throws. || A1
+~rule Estimate from trials
+~check It misses $66$ times, and $\dfrac{66}{250} = 0.264$.
+= $0.736$
+?? 184/250==0.736 and 66/250==0.264
+(b) [2] Interpret this value in context.
+~plan Say what happens in the long run, and what the number is a proportion of.
+>> Over many, many throws || Say that it is about the long run. || A1
+>> The machine scores in about $73.6\%$ of them || Give the proportion in context. || A1
+~rule Long-run proportion
+~check The sentence does not say anything certain about the next single throw.
+= Over many, many throws, the machine scores about $73.6\%$ of the time
+?? True
+@@frq On-level | Two students, one coin
+Pim tosses a coin $20$ times and gets $13$ heads. Oat tosses the same coin $2000$ times and gets $1012$ heads.
+(a) [2] Find the proportion of heads for each of them.
+~plan Divide the heads by the number of tosses.
+>> Pim: $\dfrac{13}{20} = 0.65$ || Use Pim's results. || A1
+~rule Estimate from trials
+>> Oat: $\dfrac{1012}{2000} = 0.506$ || Use Oat's results. || A1
+~check Half of the tosses would be $10$ and $1000$ heads.
+= $0.65$ and $0.506$
+?? 13/20==0.65 and 1012/2000==0.506
+(b) [2] Pim says that the coin is not fair. Use Oat's result to reply.
+~plan Compare how many tosses are behind each proportion.
+>> Oat's proportion is close to $0.5$ and comes from many more tosses || Compare the evidence. || R1
+>> With only $20$ tosses, a proportion such as $0.65$ can happen by chance with a fair coin || Explain Pim's result. || R1
+~rule Law of large numbers
+~check $13$ heads are only $3$ more than the $10$ that you expect.
+= Many tosses give about $0.5$; $20$ tosses can easily give $0.65$
+?? 13-10==3
+(c) [2] Oat has $12$ heads more than $1000$. Pim has $3$ more than $10$. Why is Oat's result still closer to a fair coin?
+~plan Compare differences with the number of tosses.
+>> $\dfrac{12}{2000} = 0.006$ and $\dfrac{3}{20} = 0.15$ || Change the differences to proportions. || A1
+>> The proportion counts, not the number of extra heads || Say what gets closer to $0.5$. || R1
+~rule Law of large numbers
+~check These are the distances from $0.5$: $0.506 - 0.5$ and $0.65 - 0.5$.
+= As proportions, the differences are $0.006$ and $0.15$
+?? near(12/2000,0.006) and near(3/20,0.15)
+@@frq On-level | A claim about seeds
+A packet says, "$90\%$ of these seeds grow." A gardener plants $400$ seeds, and $332$ grow.
+(a) [2] Estimate the probability that a seed grows, and compare it with the claim.
+~plan Find the proportion for the $400$ seeds.
+>> $\dfrac{332}{400} = 0.83$ || Divide the top by the bottom. || A1
+~rule Estimate from trials
+>> It is less than $0.90$ || Compare. || A1
+~check $90\%$ of $400$ would be $360$ seeds, $28$ more than the gardener got.
+= $0.83$, less than $0.90$
+?? 332/400==0.83 and 0.9*400==360 and 360-332==28
+(b) [2] In $500$ simulated trials with $400$ seeds and a probability of $0.90$, no trial had $332$ or fewer. What does this suggest?
+~plan The simulation shows what would happen if the claim were true.
+>> If the claim were true, such a low result would hardly ever happen || Read the simulation. || R1
+~rule Simulation
+>> So there is convincing evidence that fewer than $90\%$ of the seeds grow for this gardener || Conclude. || A1
+~rule Statistically significant
+~check $0$ of $500$ trials is less than $5\%$.
+= Convincing evidence that the probability is lower than $0.90$ here
+?? bcdf(400,0.9,332)<0.0001
+(c) [1] Give another reason for the low number, apart from bad seeds.
+~plan Think about what a seed needs.
+>> The soil may have been too dry || Name another condition. || R1
+~rule Confounding
+~check The company may have tested the seeds with perfect water and warmth.
+= For example, the soil was too dry
+?? True
+@@frq Advanced | What the law does not say
+A spinner has a probability of $0.25$ for red. After $80$ spins, red has come $28$ times.
+(a) [2] Find the proportion of red so far, and the number of reds that you expect in $80$ spins.
+~plan Compare the real count with the count that the probability gives.
+>> $\dfrac{28}{80} = 0.35$ || Find the proportion. || A1
+~rule Estimate from trials
+>> $0.25 \times 80 = 20$ || Find the expected number. || A1
+~check There are $8$ reds more than expected.
+= $0.35$; $20$ reds expected
+?? 28/80==0.35 and 0.25*80==20
+(b) [3] The spinner is spun $920$ more times, and red comes $230$ times, exactly as expected. Find the new proportion of red for all $1000$ spins. What happened to the $8$ extra reds?
+~plan Add up all the reds and all the spins.
+>> $\dfrac{28 + 230}{1000} = 0.258$ || Find the proportion for all spins. || A1
+~rule Estimate from trials
+>> The $8$ extra reds are still there: $258$ and not $250$ || Compare the counts. || A1
+>> Among $1000$ spins they change the proportion by only $0.008$ || Compare the proportions. || R1
+~rule Law of large numbers
+~check $\dfrac{8}{80} = 0.1$ at first, and $\dfrac{8}{1000} = 0.008$ now.
+= $0.258$; the extra reds stay but matter less and less
+?? (28+230)/1000==0.258 and 0.25*920==230 and 8/80==0.1
+(c) [2] A player says, "Red came too often, so now I bet against red." Is this a good idea?
+~plan Ask what the first $80$ spins do to the next spin.
+>> No, the probability of red is still $0.25$ on each spin || State the probability. || A1
+>> The proportion gets closer to $0.25$ because of many new spins, not because red comes less often || Explain. || R1
+~rule Law of large numbers
+~check In part (b), red came at its usual rate of $\dfrac{230}{920} = 0.25$, and the proportion still fell.
+= No, the spins do not make up for earlier results
+?? 230/920==0.25
+@@page 2 | Sample spaces and basic rules | 5.2 | 1 | Rules | C
+List a sample space, find probabilities of equally likely outcomes, and use the complement rule and the addition rule for mutually exclusive events.
+@@mcq Key idea
+Two events are mutually exclusive. What does this mean?
+* They cannot happen at the same time. :: They have no outcome in common.
+- One of them must happen. :: There can be other outcomes. ::: Mixed it up with events that cover everything.
+- One does not affect the other. :: This describes independent events. ::: Mixed it up with independence.
+- They have the same probability. :: Their probabilities can differ. ::: Read "exclusive" as "equal".
+~plan "Exclusive" means that one excludes the other.
+>> If one happens, the other cannot || Say it in plain words.
+~rule Addition of exclusive events
+~check On one roll of a die, "$2$" and "odd" are mutually exclusive, and "$4$" belongs to neither.
+@@mcq Common mistake
+Two fair coins are tossed. What is the probability of one head and one tail?
+* $\dfrac12$ :: Two of the four outcomes, HT and TH.
+- $\dfrac13$ :: The three results are not equally likely. ::: Used "two heads", "two tails" and "one of each" as equally likely.
+- $\dfrac14$ :: Both orders count. ::: Counted HT but not TH.
+- $1$ :: Both coins can show the same side. ::: Expected the coins to differ.
+~plan Write the result of each coin, first and second, so that all outcomes are equally likely.
+>> HH, HT, TH, TT || List the sample space.
+>> $\dfrac24 = \dfrac12$ || Count the outcomes with one head.
+~rule Equally likely outcomes
+~check The other outcomes, HH and TT, have the other half.
+?? Rational(2,4)==Rational(1,2)
+@@mcq First step
+A box has red, blue, green and white pens. $P(\text{red}) = 0.2$, $P(\text{blue}) = 0.35$ and $P(\text{green}) = 0.3$. What is the fastest way to find the probability that a pen is not white?
+* Add the three given probabilities :: "Not white" means red, blue or green.
+- Subtract the three probabilities from $1$ :: This gives $P(\text{white})$. ::: Found the opposite event.
+- Multiply the three probabilities :: One pen cannot have three colors. ::: Used the rule for "and".
+- Find how many pens there are :: The probabilities are enough. ::: Looked for counts that are not needed.
+~plan Turn "not white" into the colors that remain. One pen has one color, so these events do not overlap.
+>> $0.2 + 0.35 + 0.3 = 0.85$ || Add the probabilities.
+~rule Addition of exclusive events
+~check $P(\text{white}) = 1 - 0.85 = 0.15$, so all four add to $1$.
+?? near(0.2+0.35+0.3,0.85)
+@@mcq Conclusion
+A student finds $P(A) = 0.7$ and $P(B) = 0.5$ for two events of the same experiment. What must be true?
+* $A$ and $B$ can happen together. :: The sum is more than $1$.
+- $A$ and $B$ are mutually exclusive. :: Then $P(A \text{ or } B)$ would be $1.2$. ::: Added without checking the total.
+- There is a mistake, because the sum is $1.2$. :: Events that overlap may have such a sum. ::: Expected all probabilities to add to $1$.
+- $P(A \text{ or } B) = 1.2$. :: No probability is greater than $1$. ::: Used the rule without the condition.
+~plan Suppose the events had no overlap, and see what follows.
+>> $0.7 + 0.5 = 1.2 > 1$ || Without an overlap this would be a probability.
+~rule Addition of exclusive events
+>> This is impossible, so they overlap || Draw the conclusion.
+~check The overlap must be at least $0.2$, since $1.2 - 1 = 0.2$.
+?? near(0.7+0.5-1,0.2)
+@@mcq Exam style
+Two fair dice are rolled. What is the probability that the sum is $9$ or more?
+* $\dfrac{5}{18}$ :: $10$ of the $36$ outcomes.
+- $\dfrac16$ :: Include the sum $9$. ::: Used "more than $9$".
+- $\dfrac{4}{11}$ :: The $11$ sums are not equally likely. ::: Counted the sums $9, 10, 11, 12$ among $11$ possible sums.
+- $\dfrac19$ :: This is only the sum $9$. ::: Found the probability of exactly $9$.
+~plan There are $6 \times 6 = 36$ equally likely pairs. Count the pairs for each sum from $9$ to $12$.
+>> $4 + 3 + 2 + 1 = 10$ || Sum $9$: $4$ pairs, $10$: $3$, $11$: $2$, $12$: $1$.
+>> $\dfrac{10}{36} = \dfrac{5}{18}$ || Divide by all the pairs.
+~rule Equally likely outcomes
+~check The sums $2$ to $5$ also have $1 + 2 + 3 + 4 = 10$ pairs, because the sums are symmetric around $7$.
+?? sum(1 for a in range(1,7) for b in range(1,7) if a+b>=9)==10 and Rational(10,36)==Rational(5,18)
+@@frq Basic | Tickets in a box
+A box has $25$ tickets with the numbers $1$ to $25$. One ticket is drawn.
+(a) [2] Find the probability that the number is a multiple of $4$.
+~plan List the multiples of $4$ up to $25$ and divide by all tickets.
+>> $4, 8, 12, 16, 20, 24$: $6$ tickets || List the outcomes that count. || M1
+>> $\dfrac{6}{25} = 0.24$ || Divide by $25$. || A1
+~rule Equally likely outcomes
+~check Every fourth number is a multiple of $4$, so a value close to $0.25$ is right.
+= $0.24$
+?? len([k for k in range(1,26) if k%4==0])==6 and 6/25==0.24
+(b) [1] Find the probability that it is not a multiple of $4$.
+~plan This is the opposite of the event in part (a).
+>> $1 - 0.24 = 0.76$ || Subtract from $1$. || A1
+~rule Complement rule
+~check $19$ tickets are left, and $\dfrac{19}{25} = 0.76$.
+= $0.76$
+?? 19/25==0.76
+@@frq On-level | Color of a car
+The table shows the probability of each color for a car that passes a school.
+
+| Color ¦ White ¦ Black ¦ Gray ¦ Red ¦ Other
+| Probability ¦ $0.34$ ¦ $0.22$ ¦ $0.19$ ¦ $k$ ¦ $0.15$
+
+(a) [2] Find $k$.
+~plan Every car has exactly one of these colors, so the five probabilities add to $1$.
+>> $0.34 + 0.22 + 0.19 + k + 0.15 = 1$ || Set the sum equal to $1$. || M1
+~rule Probability distribution
+>> $k = 0.10$ || Subtract $0.90$ from $1$. || A1
+~check All five values lie between $0$ and $1$, as probabilities must.
+= $k = 0.10$
+?? near(1-0.34-0.22-0.19-0.15,0.10)
+(b) [2] Find the probability that a car is black or red.
+~plan One car cannot have both colors, so simply add.
+>> $0.22 + 0.10$ || Add the two probabilities. || M1
+~rule Addition of exclusive events
+>> $= 0.32$ || Work it out. || A1
+~check The other three colors have $0.34 + 0.19 + 0.15 = 0.68$.
+= $0.32$
+?? near(0.22+0.10,0.32) and near(0.34+0.19+0.15,0.68)
+(c) [1] $400$ cars pass. How many of them do you expect to be gray?
+~plan Take the long-run proportion of $400$.
+>> $0.19 \times 400 = 76$ || Multiply. || A1
+~rule Long-run proportion
+~check One fifth of $400$ is $80$, a little more.
+= $76$ cars
+?? 0.19*400==76
+@@frq On-level | Two spinners
+Spinner 1 has the equal parts $1$, $2$, $3$. Spinner 2 has the equal parts $1$, $2$, $3$, $4$. Both are spun and the two numbers are added.
+(a) [2] Show all the sums in a table.
+~plan Use one row for each number of Spinner 1 and one column for each number of Spinner 2.
+
+>> $3 \times 4 = 12$ outcomes, all equally likely || Count the cells first. || M1
+
+| $+$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$
+| $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$
+| $2$ ¦ $3$ ¦ $4$ ¦ $5$ ¦ $6$
+| $3$ ¦ $4$ ¦ $5$ ¦ $6$ ¦ $7$
+
+>> The sums go from $2$ to $7$ || Fill in the cells. || A1
+~skip rule: only additions
+~check Each step to the right or down makes the sum $1$ greater.
+= A table with $12$ sums from $2$ to $7$
+?? sorted({a+b for a in (1,2,3) for b in (1,2,3,4)})==[2,3,4,5,6,7]
+(b) [2] Find the probability that the sum is $5$.
+~plan Count the cells with $5$ among the $12$.
+>> $3$ cells: $1 + 4$, $2 + 3$, $3 + 2$ || Count the outcomes. || M1
+>> $\dfrac{3}{12} = 0.25$ || Divide the top by the bottom. || A1
+~rule Equally likely outcomes
+~check The three cells lie on a diagonal of the table.
+= $0.25$
+?? sum(1 for a in (1,2,3) for b in (1,2,3,4) if a+b==5)==3
+(c) [2] Find the probability that the sum is at least $3$.
+~plan Only one outcome is left out, so use the opposite event.
+>> $1 - P(\text{sum is } 2) = 1 - \dfrac{1}{12}$ || Only $1 + 1$ gives $2$. || M1
+~rule Complement rule
+>> $= \dfrac{11}{12}$ || Subtract. || A1
+~check Counting directly gives $11$ of the $12$ cells.
+= $\dfrac{11}{12}$
+?? sum(1 for a in (1,2,3) for b in (1,2,3,4) if a+b>=3)==11
+@@frq Advanced | An unfair die
+A die is made so that each even number is twice as likely as each odd number.
+(a) [3] Find the probability of each number.
+~plan Use one letter for the smallest probability and write the others with it. The total must be $1$.
+>> Odd: $p$, even: $2p$ || Let $p$ be the probability of each odd number. || M1
+>> $3p + 3(2p) = 1$, so $9p = 1$ || There are three odd and three even numbers. || M1
+~rule Probability distribution
+>> $p = \dfrac19$, so each odd number has $\dfrac19$ and each even number $\dfrac29$ || Solve for $p$. || A1
+~check $3 \times \dfrac19 + 3 \times \dfrac29 = \dfrac39 + \dfrac69$, which is the whole.
+= Odd numbers $\dfrac19$, even numbers $\dfrac29$
+?? 3*Rational(1,9)+3*Rational(2,9)==1
+(b) [2] Find the probability of a number greater than $3$.
+~plan The numbers are $4$, $5$ and $6$. They are not equally likely, so add their probabilities.
+>> $\dfrac29 + \dfrac19 + \dfrac29$ || Use the values from (a). || M1
+~rule Addition of exclusive events
+>> $= \dfrac59$ || Add. || A1
+~check For a fair die it would be $\dfrac12$. Two of the three numbers are even here, so a larger value makes sense.
+= $\dfrac59$
+?? Rational(2,9)+Rational(1,9)+Rational(2,9)==Rational(5,9)
+(c) [2] In a game you win with an even number. Your friend wins with a number of $4$ or less. Who has the better chance?
+~plan Find both probabilities with the values for this die.
+>> You: $3 \times \dfrac29 = \dfrac69$ || Add the three even numbers. || A1
+~rule Addition of exclusive events
+>> Friend: $\dfrac19 + \dfrac29 + \dfrac19 + \dfrac29 = \dfrac69$, so the chances are equal || Add $1$, $2$, $3$ and $4$. || A1
+~check With a fair die, the friend would be ahead with $\dfrac46$ to $\dfrac36$.
+= Equal chances, $\dfrac23$ each
+?? 3*Rational(2,9)==Rational(6,9) and 2*Rational(1,9)+2*Rational(2,9)==Rational(6,9)
+@@page 3 | Venn diagrams and the general addition rule | 5.3 | 2 | Rules | C
+Use a Venn diagram, a two-way table and the general addition rule for events that overlap.
+@@mcq Key idea
+Why does the general addition rule subtract $P(A \text{ and } B)$?
+* The overlap is counted twice when $P(A)$ and $P(B)$ are added. :: Once in each circle.
+- The overlap does not belong to "$A$ or $B$". :: It does belong; it must be counted once. ::: Read "or" as "one but not both".
+- The answer must be smaller than $P(A)$. :: $P(A \text{ or } B)$ is never smaller than $P(A)$. ::: Mixed up "or" and "and".
+- The overlap is always $0$. :: Then nothing would need to be subtracted. ::: Mixed it up with mutually exclusive events.
+~plan Shade the first circle, then the second. Look at the part that is shaded two times.
+>> $P(A) + P(B)$ counts the middle part two times || The overlap is part of both circles.
+~rule General addition rule
+>> [[venn $A$ $B$ | once | twice | once | none]] || Each word says how often a region is counted in the sum.
+~check With $10$ people in each circle and $4$ in both, there are $16$ different people, not $20$.
+?? 10+10-4==16
+@@mcq Common mistake
+In a class of $30$ students, $18$ play a sport, $12$ play an instrument and $7$ do both. How many play a sport only?
+* $11$ :: Take the $7$ who do both away from the $18$.
+- $18$ :: Some of these also play an instrument. ::: Used the whole circle.
+- $6$ :: Those who do both must be subtracted, not all $12$. ::: Subtracted the whole second group.
+- $5$ :: These play an instrument only. ::: Found the other region.
+~plan Put the overlap into the diagram first. Then work outward.
+>> $18 - 7 = 11$ || Remove the overlap from the sport circle.
+~rule Regions of a Venn diagram
+>> [[venn Sport Music | 11 | 7 | 5 | 7]] || Fill in the other regions in the same way.
+~check The regions add to $11 + 7 + 5 + 7 = 30$ students.
+?? 18-7==11 and 12-7==5 and 30-11-7-5==7
+@@mcq First step
+$P(A) = 0.55$, $P(B) = 0.3$ and $P(A \text{ or } B) = 0.7$. How do you find $P(A \text{ and } B)$?
+* Put the three values into the general addition rule and solve :: Only one value is unknown.
+- Multiply $0.55$ by $0.3$ :: This needs independent events. ::: Assumed independence.
+- Subtract $0.3$ from $0.55$ :: This has no meaning for the overlap. ::: Subtracted one circle from the other.
+- Subtract $0.7$ from $1$ :: This gives the region outside both circles. ::: Found "neither".
+~plan Look for one equation that contains all three given values and the unknown one.
+>> $0.7 = 0.55 + 0.3 - P(A \text{ and } B)$ || Write the rule with the given values.
+~rule General addition rule
+>> $P(A \text{ and } B) = 0.85 - 0.7 = 0.15$ || Solve for the overlap.
+~check The regions are $0.4$, $0.15$, $0.15$ and $0.3$, which add to $1$.
+?? near(0.55+0.3-0.7,0.15) and near(0.4+0.15+0.15+0.3,1)
+@@mcq Conclusion
+[[venn Tea Coffee | 0.25 | 0 | 0.6 | 0.15]]
+
+The diagram shows the probability that a guest orders tea or coffee at breakfast. What can you say?
+* "Tea" and "coffee" are mutually exclusive for these guests. :: Nobody orders both.
+- $60\%$ of the guests do not order tea. :: It is $0.6 + 0.15 = 75\%$. ::: Forgot those who order neither.
+- Every guest orders tea or coffee. :: $15\%$ order neither. ::: Missed the region outside.
+- A guest who orders tea is likely to order coffee too. :: The overlap is empty. ::: Read two circles as "both".
+~plan Read the four regions one at a time, beginning with the overlap.
+>> $P(\text{tea and coffee}) = 0$ || Read the overlap.
+~rule Addition of exclusive events
+~check $P(\text{tea or coffee}) = 0.25 + 0.6 = 0.85$, and $1 - 0.85 = 0.15$ order neither.
+?? near(0.25+0.6+0.15,1)
+@@mcq Exam style
+The table shows $80$ films in a list.
+
+| ¦ Long ¦ Short ¦ Total
+| Comedy ¦ $9$ ¦ $23$ ¦ $32$
+| Drama ¦ $27$ ¦ $21$ ¦ $48$
+| Total ¦ $36$ ¦ $44$ ¦ $80$
+
+One film is chosen at random. What is the probability that it is long or a comedy?
+* $0.7375$ :: $59$ of the $80$ films.
+- $0.85$ :: Nine films are counted twice. ::: Added the two totals without subtracting the overlap.
+- $0.1125$ :: These films are long comedies. ::: Found "and" in place of "or".
+- $0.45$ :: These are all the long films. ::: Used only one of the two events.
+~plan "Or" includes long films, comedies and long comedies, each film once.
+>> $\dfrac{36}{80} + \dfrac{32}{80} - \dfrac{9}{80} = \dfrac{59}{80} = 0.7375$ || Add the totals and subtract the overlap.
+~rule General addition rule
+~check The only films left out are short dramas, and $1 - \dfrac{21}{80} = \dfrac{59}{80}$.
+?? 59/80==0.7375 and 36+32-9==59 and 80-21==59 and 68/80==0.85 and 9/80==0.1125
+@@frq Basic | Two languages
+In a group of $50$ travelers, $32$ speak English, $21$ speak Chinese and $11$ speak both.
+(a) [3] Draw a Venn diagram.
+~plan Begin with those who speak both languages, and work outward.
+>> English only: $32 - 11 = 21$, Chinese only: $21 - 11 = 10$ || Remove the overlap from each circle. || M1
+~rule Regions of a Venn diagram
+>> Neither: $50 - (21 + 11 + 10) = 8$ || Subtract the three regions from the total. || A1
+>> [[venn English Chinese | 21 | 11 | 10 | 8]] || Write each number into its region. || A1
+~check All four regions together have $50$ travelers, and the English circle has $21 + 11 = 32$.
+= Regions $21$, $11$, $10$ and $8$
+?? 32-11==21 and 21-11==10 and 50-42==8
+(b) [2] One traveler is chosen at random. Find the probability that this person speaks at least one of the two languages.
+~plan "At least one" means everything inside the circles.
+>> $\dfrac{21 + 11 + 10}{50} = \dfrac{42}{50}$ || Add the three regions. || M1
+~rule Equally likely outcomes
+>> $= 0.84$ || Divide the top by the bottom. || A1
+~check By the opposite event: $1 - \dfrac{8}{50} = 0.84$.
+= $0.84$
+?? 42/50==0.84
+@@frq On-level | Streaming services
+In a city, $58\%$ of the homes have Service A, $37\%$ have Service B and $22\%$ have both.
+(a) [2] Find the probability that a home chosen at random has at least one of them.
+~plan The events overlap, so use the general rule.
+>> $0.58 + 0.37 - 0.22$ || Put the values into the rule. || M1
+~rule General addition rule | $0.58$, $0.37$ and $0.22$
+>> $= 0.73$ || Work it out. || A1
+>> [[venn $A$ $B$ | 0.36 | 0.22 | 0.15 | 0.27]] || The diagram shows the four regions.
+~check The three regions inside the circles add to $0.36 + 0.22 + 0.15 = 0.73$.
+= $0.73$
+?? near(0.58+0.37-0.22,0.73) and near(0.36+0.22+0.15,0.73)
+(b) [2] Find the probability that a home has exactly one of the two services.
+~plan "Exactly one" leaves out the overlap.
+>> $(0.58 - 0.22) + (0.37 - 0.22)$ || Add the two outer parts of the circles. || M1
+~rule Regions of a Venn diagram
+>> $= 0.36 + 0.15 = 0.51$ || Work it out. || A1
+~check From part (a): $0.73 - 0.22 = 0.51$.
+= $0.51$
+?? near(0.36+0.15,0.51)
+(c) [1] Are "has A" and "has B" mutually exclusive? Explain.
+~plan Look at the overlap.
+>> No, because $P(A \text{ and } B) = 0.22$ is not $0$ || Use the given value. || R1
+~rule Addition of exclusive events
+~check If they were, the answer to (a) would be $0.95$.
+= No, $22\%$ of the homes have both
+?? near(0.58+0.37,0.95)
+@@frq On-level | Bags at an airport
+An airport checks $200$ bags.
+
+| ¦ Too heavy ¦ Not too heavy ¦ Total
+| Late ¦ $6$ ¦ $18$ ¦ $24$
+| On time ¦ $34$ ¦ $142$ ¦ $176$
+| Total ¦ $40$ ¦ $160$ ¦ $200$
+
+One bag is chosen at random.
+(a) [2] Find the probability that it is late or too heavy.
+~plan Use the two totals and take away the bags that are in both.
+>> $\dfrac{24 + 40 - 6}{200} = \dfrac{58}{200}$ || Count each bag once. || M1
+~rule General addition rule
+>> $= 0.29$ || Divide the top by the bottom. || A1
+~check The bags with no problem are $142$ of $200$, which is $0.71$.
+= $0.29$
+?? 58/200==0.29 and 142/200==0.71
+(b) [2] Draw a Venn diagram with "Late" and "Heavy".
+~plan Each cell of the table is one region of the diagram.
+>> Both: $6$, late only: $18$, heavy only: $34$, neither: $142$ || Match cells and regions. || M1
+~rule Regions of a Venn diagram
+>> [[venn Late Heavy | 18 | 6 | 34 | 142]] || Write in the numbers. || A1
+~check The circles have $18 + 6 = 24$ and $6 + 34 = 40$ bags, the totals of the table.
+= Regions $18$, $6$, $34$ and $142$
+?? 18+6==24 and 6+34==40 and 18+6+34+142==200
+(c) [1] What does the table show more easily than the diagram?
+~plan Compare what you can read without any calculation.
+>> The totals for each event, such as $176$ bags on time || Name something from the margins. || R1
+~rule Two-way table totals
+~check In the diagram you would have to add $34 + 142$ to find the bags on time.
+= The totals, for example $176$ on time
+?? 34+142==176
+@@frq Advanced | Limits for the overlap
+For a visitor to a park, $P(\text{map}) = 0.6$ and $P(\text{hat}) = 0.7$, where the events are "carries a map" and "wears a hat".
+(a) [2] Explain why the events cannot be mutually exclusive.
+~plan Suppose that they are, and look at the sum.
+>> Without an overlap, $P(\text{map or hat}) = 0.6 + 0.7 = 1.3$ || Use the rule for events with no overlap. || M1
+~rule Addition of exclusive events
+>> A probability cannot be greater than $1$ || Find the contradiction. || R1
+~check Of $10$ visitors, $6$ have maps and $7$ have hats, so some must have both.
+= The sum would be $1.3$, more than $1$
+?? near(0.6+0.7,1.3)
+(b) [3] Find the smallest and the largest possible value of $P(\text{map and hat})$.
+~plan The overlap is smallest when the circles cover everything, and largest when the smaller one lies inside the larger one.
+>> $0.6 + 0.7 - P(\text{map and hat}) \le 1$ || "Map or hat" is at most $1$. || M1
+~rule General addition rule
+>> Smallest: $0.3$ || Solve for the overlap. || A1
+>> Largest: $0.6$ || All visitors with a map also wear a hat. || A1
+~check With the overlap $0.6$, "map or hat" is $0.6 + 0.7 - 0.6 = 0.7$, just the hats.
+= From $0.3$ to $0.6$
+?? near(0.6+0.7-1,0.3)
+(c) [2] In fact $15\%$ of the visitors have neither. Find $P(\text{map and hat})$.
+~plan "Neither" is the opposite of "map or hat".
+>> $P(\text{map or hat}) = 1 - 0.15 = 0.85$ || Use the opposite event. || M1
+~rule Complement rule
+>> $0.6 + 0.7 - 0.85 = 0.45$ || Solve the rule for the overlap. || A1
+~rule General addition rule
+~check $0.45$ lies between the limits $0.3$ and $0.6$.
+= $0.45$
+?? near(1.3-0.85,0.45)
+@@page 4 | Conditional probability | 5.4 | | Conditions | C
+Find conditional probabilities from a table, a Venn diagram or the rule.
+@@mcq Key idea
+What does $P(\text{late} \mid \text{rain})$ mean for a bus?
+* The probability that the bus is late if it rains :: The condition comes after the bar.
+- The probability that it rains if the bus is late :: The two events are swapped. ::: Read the bar in the wrong direction.
+- The probability that it rains and the bus is late :: This is a joint probability. ::: Read the bar as "and".
+- The probability that the bus is late, divided by the probability of rain :: The bar is not a division sign. ::: Read the bar as a fraction.
+~plan Read the bar as "given that". What stands after it is already known.
+>> Known: rain. Wanted: late || Look only at days with rain.
+~rule Conditional probability rule
+~check If it rains on $50$ days and the bus is late on $20$ of them, the value is $\dfrac{20}{50} = 0.4$.
+?? 20/50==0.4
+@@mcq Common mistake
+A box has $12$ chocolates: $5$ with nuts and $7$ without. Of the $5$ with nuts, $2$ are dark. Of the $7$ without, $4$ are dark. A chocolate is dark. What is the probability that it has nuts?
+* $\dfrac13$ :: $2$ of the $6$ dark ones.
+- $\dfrac25$ :: This is the probability of dark if it has nuts. ::: Turned the condition around.
+- $\dfrac16$ :: This is the probability of dark and nuts. ::: Divided by all $12$ chocolates.
+- $\dfrac{5}{12}$ :: The new information was not used. ::: Ignored that the chocolate is dark.
+~plan It is known that the chocolate is dark. Count only the dark ones.
+>> Dark: $2 + 4 = 6$ || Find the size of the new group.
+>> $\dfrac26 = \dfrac13$ || Count those with nuts among them.
+~rule Conditional probability rule
+~check The other $4$ dark ones have no nuts, and $\dfrac46$ and $\dfrac26$ make the whole.
+?? Rational(2,6)==Rational(1,3)
+@@mcq First step
+$P(A) = 0.5$, $P(B) = 0.4$ and $P(A \text{ and } B) = 0.1$. You need $P(A \mid B)$. What goes into the denominator?
+* $P(B) = 0.4$ :: $B$ is the condition.
+- $P(A) = 0.5$ :: This would give $P(B \mid A)$. ::: Divided by the probability of the wrong event.
+- $P(A \text{ or } B) = 0.8$ :: Only $B$ is known to have happened. ::: Used both circles as the new whole.
+- $1$ :: The whole has become smaller. ::: Used the whole sample space.
+~plan The event after the bar becomes the new whole.
+>> $P(A \mid B) = \dfrac{0.1}{0.4} = 0.25$ || Divide the overlap by $P(B)$.
+~rule Conditional probability rule | overlap $0.1$, $P(B) = 0.4$
+~check A quarter of the circle for $B$ lies inside $A$.
+?? 0.1/0.4==0.25 and 0.1/0.5==0.2
+@@mcq Conclusion
+For a test, $P(\text{pass} \mid \text{went to class}) = 0.9$ and $P(\text{pass} \mid \text{did not go}) = 0.5$. What is the best conclusion?
+* Students who went to class were more likely to pass. :: $0.9$ is greater than $0.5$.
+- $90\%$ of the students who passed went to class. :: This turns the condition around. ::: Read $P(\text{pass} \mid \text{class})$ as $P(\text{class} \mid \text{pass})$.
+- $90\%$ of all students passed. :: This is true only for those who went to class. ::: Left out the condition.
+- Going to class causes students to pass. :: The students chose for themselves. ::: Took an association as a cause.
+~plan Say each value in words, starting with "Of the students who...".
+>> Of those who went, $90\%$ passed. Of those who did not, $50\%$ passed || Compare two groups.
+~rule Conditional relative frequency
+~check With $20$ who went and $80$ who did not, $18$ and $40$ passed. Then only $\dfrac{18}{58}$ of those who passed went to class.
+?? 0.9*20==18 and 0.5*80==40
+@@mcq Exam style
+[[venn Gym Pool | 48 | 24 | 16 | 32]]
+
+The diagram shows how many of $120$ hotel guests used the gym and the pool. A guest used the pool. What is the probability that this guest also used the gym?
+* $0.6$ :: $24$ of the $40$ pool guests.
+- $0.333$ :: This is the probability of the pool for a guest who used the gym. ::: Divided by the $72$ gym guests.
+- $0.2$ :: This is the probability of both for any guest. ::: Divided by all $120$ guests.
+- $1.5$ :: A probability cannot be more than $1$. ::: Divided by the $16$ guests who used only the pool.
+~plan Take the whole circle "Pool" as the new total.
+>> $24 + 16 = 40$ || Count all the pool guests.
+~rule Regions of a Venn diagram
+>> $\dfrac{24}{40} = 0.6$ || Count the gym guests among them.
+~rule Conditional probability rule
+~check More of the pool circle lies inside the gym circle than outside, so a value above $0.5$ is right.
+?? 24/40==0.6 and near(24/72,0.333) and 24/120==0.2 and 48+24+16+32==120
+@@frq Basic | Books in a store
+A store has these $90$ books.
+
+| ¦ New ¦ Used ¦ Total
+| Fiction ¦ $30$ ¦ $24$ ¦ $54$
+| Other ¦ $15$ ¦ $21$ ¦ $36$
+| Total ¦ $45$ ¦ $45$ ¦ $90$
+
+A book is chosen at random. Give rounded answers to $3$ decimal places.
+(a) [1] Find $P(\text{fiction})$.
+~plan No condition is given, so use all $90$ books.
+>> $\dfrac{54}{90} = 0.6$ || Divide the row total by the grand total. || A1
+~rule Equally likely outcomes
+~check $36$ books are not fiction, and $\dfrac{36}{90} = 0.4$.
+= $0.6$
+?? 54/90==0.6
+(b) [2] Find $P(\text{fiction} \mid \text{used})$.
+~plan The book is known to be used, so only the "Used" column counts.
+>> $\dfrac{24}{45}$ || Use the total of the column. || M1
+~rule Conditional probability rule
+>> $= 0.533 \; (0.53333\ldots)$ || Divide and round. || A1
+~check Half of $45$ is $22.5$, so $24$ books are a little more than half.
+= $0.533$
+?? near(24/45,0.53333,1e-4)
+(c) [2] Find $P(\text{used} \mid \text{fiction})$.
+~plan Now the row "Fiction" is the new whole.
+>> $\dfrac{24}{54}$ || Use the total of the row. || M1
+~rule Conditional probability rule
+>> $= 0.444 \; (0.44444\ldots)$ || Divide and round. || A1
+~check The same $24$ books are divided by a larger group than in (b), so the value is smaller.
+= $0.444$
+?? near(24/54,0.44444,1e-4)
+@@frq On-level | Umbrellas
+On a day in the rainy season, the probability of rain is $0.6$. The probability that it rains and Nok has an umbrella is $0.45$. The probability that Nok has an umbrella is $0.5$.
+(a) [2] Find the probability that Nok has an umbrella on a day with rain.
+~plan "On a day with rain" is the condition, so divide by $P(\text{rain})$.
+>> $\dfrac{0.45}{0.6}$ || Divide the joint probability by the probability of the condition. || M1
+~rule Conditional probability rule | both $0.45$, rain $0.6$
+>> $= 0.75$ || Work it out. || A1
+~check $0.75$ of $0.6$ is $0.45$ again.
+= $0.75$
+?? near(0.45/0.6,0.75)
+(b) [2] Nok has an umbrella today. Find the probability that it rains.
+~plan Now the umbrella is known, so the denominator changes.
+>> $\dfrac{0.45}{0.5}$ || Divide by $P(\text{umbrella})$. || M1
+~rule Conditional probability rule | both $0.45$, umbrella $0.5$
+>> $= 0.9$ || Work it out. || A1
+~check Nok has an umbrella without rain on only $0.5 - 0.45 = 0.05$ of the days.
+= $0.9$
+?? near(0.45/0.5,0.9)
+(c) [2] Find the probability that it rains and Nok has no umbrella.
+~plan Split the rainy days into those with and those without an umbrella.
+>> $0.6 - 0.45$ || Take the days with an umbrella away. || M1
+~rule Regions of a Venn diagram
+>> $= 0.15$ || Work it out. || A1
+>> [[venn Rain Umbrella | 0.15 | 0.45 | 0.05 | 0.35]] || The value is the part of "Rain" outside the overlap.
+~check Without an umbrella on rainy days: $0.25 \times 0.6 = 0.15$.
+= $0.15$
+?? near(0.6-0.45,0.15) and near(0.25*0.6,0.15) and near(0.15+0.45+0.05+0.35,1)
+@@frq On-level | Who won the prize?
+A shop gives $150$ customers a card. The table shows who won something.
+
+| ¦ Won ¦ Did not win ¦ Total
+| Member ¦ $21$ ¦ $49$ ¦ $70$
+| Not a member ¦ $8$ ¦ $72$ ¦ $80$
+
+(a) [2] Find the probability that a member won.
+~plan "A member" is the condition.
+>> $\dfrac{21}{70}$ || Use the row for members. || M1
+~rule Conditional probability rule
+>> $= 0.3$ || Divide the top by the bottom. || A1
+~check $0.7$ of the members did not win, and $\dfrac{49}{70} = 0.7$.
+= $0.3$
+?? 21/70==0.3
+(b) [2] A customer won. Find the probability that this person is a member, to $3$ significant figures.
+~plan "Won" is now the condition. The total of its column is not in the table, so find it first.
+>> $21 + 8 = 29$ || Add the column. || M1
+~rule Two-way table totals
+>> $\dfrac{21}{29} = 0.724 \; (0.724137\ldots)$ || Divide the members who won by all who won. || A1
+~rule Conditional probability rule
+~check Members are less than half of the customers but about three quarters of those who won.
+= $0.724$
+?? near(21/29,0.724137,1e-5)
+(c) [2] Were members more likely to win than other customers? Use probabilities.
+~plan Compare the same event under two conditions.
+>> $P(\text{won} \mid \text{not a member}) = \dfrac{8}{80} = 0.1$ || Find the second probability. || M1
+~rule Conditional probability rule
+>> Yes, $0.3$ is $3$ times $0.1$ || Compare. || A1
+~check At the rate of the others, only $7$ of the $70$ members would have won.
+= Yes: $0.3$ compared with $0.1$
+?? 8/80==0.1 and 0.1*70==7
+@@frq Advanced | From two conditions
+For the workers of a company, $P(\text{car}) = 0.4$, $P(\text{lives far} \mid \text{car}) = 0.7$ and $P(\text{car} \mid \text{lives far}) = 0.8$.
+(a) [2] Find $P(\text{car and lives far})$.
+~plan One condition comes with the probability of its event. Use this pair.
+>> $0.4 \times 0.7$ || Take $70\%$ of the workers with a car. || M1
+~rule General multiplication rule
+>> $= 0.28$ || Multiply. || A1
+~check Of $100$ workers, $40$ have a car, and $28$ of these live far away.
+= $0.28$
+?? near(0.4*0.7,0.28)
+(b) [2] Find $P(\text{lives far})$.
+~plan Use the other condition with the joint probability from (a).
+>> $0.8 = \dfrac{0.28}{P(\text{lives far})}$ || Write the rule for the second condition. || M1
+~rule Conditional probability rule
+>> $P(\text{lives far}) = \dfrac{0.28}{0.8} = 0.35$ || Solve for $P(\text{lives far})$. || A1
+~check $80\%$ of $35$ workers is $28$ workers.
+= $0.35$
+?? near(0.28/0.8,0.35)
+(c) [3] Find the probability that a worker without a car lives far away, to $4$ decimal places.
+~plan Find how many live far without a car, then divide by those without a car.
+>> $0.35 - 0.28 = 0.07$ || Take away the workers with a car. || M1
+~rule Regions of a Venn diagram
+>> $\dfrac{0.07}{1 - 0.4}$ || The condition is "no car". || M1
+~rule Conditional probability rule
+>> $= 0.1167 \; (0.116666\ldots)$ || Divide and round. || A1
+~check Workers without a car live far away much less often than workers with a car, $0.1167$ to $0.7$.
+= $0.1167$
+?? near(0.07/0.6,0.116666,1e-5)
+@@page 5 | Independent events | 5.5 | 4 | Conditions | C
+Decide if two events are independent, and use the multiplication rule for independent events.
+@@mcq Key idea
+Events $A$ and $B$ are independent. Which statement is true?
+* $P(A \mid B) = P(A)$ :: Knowing $B$ does not change the chance of $A$.
+- $P(A \text{ and } B) = 0$ :: This describes mutually exclusive events. ::: Mixed up two different ideas.
+- $P(A) = P(B)$ :: Independent events can have different probabilities. ::: Read "independent" as "equal".
+- $P(A \text{ or } B) = P(A) + P(B)$ :: This also describes mutually exclusive events. ::: Used the rule for events with no overlap.
+~plan "Independent" means that one event gives no information about the other. Say this with a condition.
+>> The chance of $A$ is the same with and without $B$ || Compare the two chances.
+~rule Test for independence
+~check Two coins: the second lands on heads with probability $0.5$, whatever the first one shows.
+@@mcq Common mistake
+$P(A) = 0.3$, $P(B) = 0.6$, and the events are mutually exclusive. Are they independent?
+* No. If $B$ happens, $A$ cannot happen, so $P(A \mid B) = 0$. :: Knowing $B$ changes the chance of $A$ from $0.3$ to $0$.
+- Yes, because they have nothing in common. :: This is why they are not independent. ::: Read "nothing in common" as "no effect".
+- Yes, because $0.3 + 0.6$ is less than $1$. :: The sum does not decide this. ::: Used a test that does not exist.
+- It cannot be decided without the joint probability. :: The joint probability is $0$. ::: Did not use the meaning of mutually exclusive.
+~plan Use the information: they never happen together. Ask what you know about $A$ once $B$ has happened.
+>> $P(A \mid B) = 0$, but $P(A) = 0.3$ || Compare the two values.
+~rule Test for independence
+~check For independent events the overlap would be $0.3 \times 0.6 = 0.18$, not $0$.
+?? near(0.3*0.6,0.18)
+@@mcq First step
+$P(\text{plays chess}) = 0.2$, $P(\text{wears glasses}) = 0.35$ and $P(\text{both}) = 0.07$. How do you test if the events are independent?
+* Compare $0.2 \times 0.35$ with $0.07$ :: For independent events they are equal.
+- Compare $0.2 + 0.35$ with $0.07$ :: Adding is for "or". ::: Used the wrong operation.
+- Check if $0.07$ is $0$ :: This tests for mutually exclusive events. ::: Used the test for another property.
+- Compare $0.2$ with $0.35$ :: The two probabilities need not be equal. ::: Read "independent" as "equal".
+~plan Independent events have a special product. See if the given joint probability fits.
+>> $0.2 \times 0.35 = 0.07$ || The product is equal to $P(\text{both})$, so the events are independent.
+~rule Multiplication of independent events
+~check $\dfrac{0.07}{0.35} = 0.2$: chess players are as common among people with glasses as among all.
+?? near(0.2*0.35,0.07) and near(0.07/0.35,0.2)
+@@mcq Conclusion
+In a school, $P(\text{takes the bus}) = 0.4$ and $P(\text{takes the bus} \mid \text{Grade 6}) = 0.7$. What do you conclude?
+* "Takes the bus" and "Grade 6" are not independent. :: The grade changes the probability.
+- They are independent, because both probabilities are less than $1$. :: All probabilities are at most $1$. ::: Used a fact that is always true.
+- $70\%$ of the students on the bus are in Grade 6. :: This turns the condition around. ::: Swapped the event and the condition.
+- $28\%$ of the students are in Grade 6 and take the bus. :: $P(\text{Grade 6})$ is needed for this. ::: Multiplied two numbers that do not belong together.
+~plan Compare the probability with and without the condition.
+>> $0.7 \ne 0.4$ || Knowing the grade changes the chance.
+~rule Test for independence
+~check If the events were independent, $40\%$ of the Grade 6 students would take the bus.
+@@mcq Exam style
+A machine makes screws. Each screw is faulty with probability $0.02$, independently of the others. What is the probability that a box of $30$ screws has no faulty one, to $4$ decimal places?
+* $0.5455$ :: $0.98^{30}$.
+- $0.4000$ :: $30 \times 0.02 = 0.6$ is the expected number of faulty screws. ::: Subtracted the expected number from $1$.
+- $0.9800$ :: This is for one screw. ::: Used only one screw.
+- $0.4545$ :: This is the probability of at least one faulty screw. ::: Found the opposite event.
+~plan All $30$ screws must be good. Multiply the probability of a good screw $30$ times.
+>> $1 - 0.02 = 0.98$ || Find the probability of a good screw.
+~rule Complement rule
+>> $0.98^{30} = 0.5455 \; (0.545484\ldots)$ || Multiply for $30$ independent screws.
+~rule Multiplication of independent events
+~check The expected number of faulty screws is only $0.6$, so a box without any should be quite common.
+?? near(0.98**30,0.545484,1e-5) and near(1-0.98**30,0.4545)
+@@frq Basic | Two alarms
+Kai sets two alarms. Each one works with probability $0.95$, independently of the other.
+(a) [2] Find the probability that both alarms work.
+~plan "Both" means the first and the second. They are independent, so multiply.
+>> $0.95 \times 0.95$ || Multiply the two probabilities. || M1
+~rule Multiplication of independent events
+>> $= 0.9025$ || Work it out. || A1
+~check The value is smaller than $0.95$, because two things must go right.
+= $0.9025$
+?? near(0.95**2,0.9025)
+(b) [2] Find the probability that at least one alarm works.
+~plan The opposite is that both fail.
+>> $1 - 0.05 \times 0.05$ || Each alarm fails with probability $0.05$. || M1
+~rule At least one
+>> $= 0.9975$ || Work it out. || A1
+~check Both work, or exactly one works: $0.9025 + 2(0.95)(0.05) = 0.9975$.
+= $0.9975$
+?? abs(1-0.05**2-0.9975)<1e-9 and abs(0.9025+2*0.95*0.05-0.9975)<1e-9
+@@frq On-level | Is it independent?
+The table shows $200$ people in a gym.
+
+| ¦ Under $40$ ¦ $40$ or older ¦ Total
+| Uses the sauna ¦ $42$ ¦ $28$ ¦ $70$
+| Does not ¦ $78$ ¦ $52$ ¦ $130$
+| Total ¦ $120$ ¦ $80$ ¦ $200$
+
+(a) [3] Test if "uses the sauna" and "under $40$" are independent.
+~plan Compare the chance of using the sauna for everyone with the chance for people under $40$.
+>> $P(\text{sauna}) = \dfrac{70}{200} = 0.35$ || Use all $200$ people. || A1
+~rule Equally likely outcomes
+>> $P(\text{sauna} \mid \text{under } 40) = \dfrac{42}{120} = 0.35$ || Use only those under $40$. || A1
+~rule Conditional probability rule
+>> The values are equal, so the events are independent || Compare. || A1
+~rule Test for independence
+~check For people of $40$ or older it is also $\dfrac{28}{80} = 0.35$.
+= Independent, since both values are $0.35$
+?? 70/200==0.35 and 42/120==0.35 and 28/80==0.35
+(b) [2] Check your answer with the multiplication rule.
+~plan Compare the product of the two probabilities with the joint probability from the table.
+>> $0.35 \times \dfrac{120}{200} = 0.21$ || Multiply $P(\text{sauna})$ by $P(\text{under } 40)$. || M1
+~rule Multiplication of independent events
+>> $\dfrac{42}{200} = 0.21$, the same value || Read the joint probability. || A1
+~check Both ways use the same four numbers, $42$, $70$, $120$ and $200$.
+= $0.21 = 0.21$, so they are independent
+?? near(0.35*120/200,0.21) and 42/200==0.21
+(c) [1] What would a segmented bar graph of these data look like?
+~plan Use the percents for the two age groups.
+>> Both bars would be cut at $35\%$ || Equal percents give equal bars. || A1
+>> [[segbar Sauna No_sauna | Under_40 35 65 | 40_or_older 35 65 | xl Percent]] || The bars show no association.
+~rule Association of categories
+~check Independent events and "no association" describe the same situation.
+= Two bars with the same split, $35\%$ and $65\%$
+?? True
+@@frq On-level | Three penalty shots
+A handball player scores a penalty shot with probability $0.8$. The shots are independent.
+(a) [2] Find the probability that the player scores three times in a row.
+~plan Three independent scores: multiply three times.
+>> $0.8^3$ || Multiply the probabilities. || M1
+~rule Multiplication of independent events
+>> $= 0.512$ || Work it out. || A1
+~check Each shot keeps $80\%$ of the cases: $0.8$, $0.64$, $0.512$.
+= $0.512$
+?? near(0.8**3,0.512)
+(b) [2] Find the probability of at least one miss in three shots.
+~plan "At least one miss" is the opposite of "no miss".
+>> $1 - 0.512$ || Use part (a). || M1
+~rule At least one
+>> $= 0.488$ || Subtract. || A1
+~check A miss is not likely in one shot, but almost as likely as not in three.
+= $0.488$
+?? near(1-0.512,0.488)
+(c) [2] The player missed the first two shots. A fan says, "The third shot will surely go in." Is this right? What did you assume?
+~plan Go back to the word "independent".
+>> No, the probability is still $0.8$ || State the probability. || A1
+>> The shots are independent, so earlier misses do not change it. In real life a player may get nervous || Name the assumption. || R1
+~rule Test for independence
+~check Even at $0.8$, one shot in five misses.
+= No, it is $0.8$; the shots are assumed to be independent
+?? True
+@@frq Advanced | Backup systems
+A computer center has pumps that work independently. Each pump fails on a given day with probability $0.1$.
+(a) [2] The center needs at least one working pump. It has $2$ pumps. Find the probability that the center has no problem on a given day.
+~plan There is a problem only if both pumps fail.
+>> $1 - 0.1^2$ || Subtract the chance that both fail. || M1
+~rule At least one
+>> $= 0.99$ || Work it out. || A1
+~check With one pump it would be only $0.9$.
+= $0.99$
+?? near(1-0.1**2,0.99)
+(b) [3] How many pumps are needed so that this probability is at least $0.9999$?
+~plan Each new pump multiplies the chance of a problem by $0.1$.
+>> $1 - 0.1^n \ge 0.9999$ || Let $n$ be the number of pumps. || M1
+~rule At least one
+>> $0.1^n \le 0.0001$ || Isolate the power. || M1
+>> $n = 4$ || $0.1^4 = 0.0001$. || A1
+~check Three pumps give $0.999$, which is not enough.
+= $4$ pumps
+?? near(1-0.1**4,0.9999) and near(1-0.1**3,0.999)
+(c) [2] In a storm the power fails, and all pumps stop together. What does this do to the calculation?
+~plan Look for the assumption that the storm breaks.
+>> The pumps are then not independent, because one cause stops all of them || Name the assumption. || R1
+>> So the real chance of a problem is greater than $0.0001$ || Say what follows. || A1
+~rule Multiplication of independent events
+~check If a storm comes on $1$ day in $1000$, this alone gives a chance of $0.001$, ten times $0.0001$.
+= Independence fails, and the real risk is greater
+?? near(0.001/0.0001,10)
+@@page 6 | Tree diagrams and the general multiplication rule | 5.6 | 4 5 | Conditions | C
+Use a tree diagram and the general multiplication rule for events that happen in steps, and find a conditional probability from the tree.
+@@mcq Key idea
+In a tree diagram, what kind of probability is written on a second branch?
+* A conditional probability, given the first branch :: It says what happens after the first step.
+- The probability of the whole path :: This stands at the end of the path. ::: Mixed up a branch and a path.
+- The probability of the second event without any condition :: It can differ from branch to branch. ::: Used the same value for all branches.
+- The probability of the first event :: This stands on the first branch. ::: Mixed up the two steps.
+~plan Follow one path. When you reach the second branch, the first step has already happened.
+>> The second branch after $A$ is $P(B \mid A)$ || It already knows that $A$ happened.
+~rule General multiplication rule
+>> [[tree $A$ 0.7 > $B$ 0.2, not_$B$ 0.8 | not_$A$ 0.3 > $B$ 0.6, not_$B$ 0.4]] || An example. Here $P(B \mid A) = 0.2$, but $P(B \mid \text{not } A) = 0.6$.
+~check The branches that start at one point always add to $1$.
+@@mcq Common mistake
+A box has $6$ blue and $4$ red markers. Two markers are taken without putting the first one back. What is the probability that both are blue?
+* $\dfrac{6}{10} \times \dfrac{5}{9}$ :: One blue marker is gone.
+- $\dfrac{6}{10} \times \dfrac{6}{10}$ :: This is correct if the first marker goes back. ::: Did not change the second fraction.
+- $\dfrac{6}{10} + \dfrac{5}{9}$ :: This is more than $1$. ::: Added along the path.
+- $\dfrac{6}{10} \times \dfrac{5}{10}$ :: Only $9$ markers are left. ::: Changed the top of the fraction but not the bottom.
+~plan The second marker comes from a box that has changed. Say what is left in it.
+>> First blue: $\dfrac{6}{10}$, then $5$ blue among $9$: $\dfrac59$ || Find both probabilities.
+>> $\dfrac{6}{10} \times \dfrac59 = \dfrac13$ || Multiply along the path.
+~rule General multiplication rule
+~check By counting pairs: $\dfrac{6 \times 5}{10 \times 9} = \dfrac{30}{90}$.
+?? Rational(6,10)*Rational(5,9)==Rational(1,3)
+@@mcq First step
+$70\%$ of the flights of an airline leave in the morning. Of these, $10\%$ are late. Of the other flights, $25\%$ are late. You want the probability that a flight is late. What do you do?
+* Find both paths that end in "late" and add them :: A late flight belongs to one of two groups.
+- Add $10\%$ and $25\%$ :: These are percents of different groups. ::: Added conditional probabilities.
+- Find the mean of $10\%$ and $25\%$ :: The groups do not have the same size. ::: Gave both groups the same weight.
+- Multiply $10\%$ by $25\%$ :: One flight cannot be in both groups. ::: Multiplied across two paths.
+~plan Split the late flights by the time they leave.
+>> [[tree Morning 0.7 > Late 0.1, On_time 0.9 | Later 0.3 > Late 0.25, On_time 0.75 | ends 0.07 0.63 0.075 0.225]] || Draw the tree and multiply along each path.
+>> $0.07 + 0.075 = 0.145$ || Add the two paths to "late".
+~rule Paths of a tree diagram
+~check The result lies between $10\%$ and $25\%$, nearer to $10\%$, because more flights leave in the morning.
+?? near(0.7*0.1+0.3*0.25,0.145) and near(0.07+0.63+0.075+0.225,1)
+@@mcq Conclusion
+A disease affects $1\%$ of a population. A test is positive for $95\%$ of the people with the disease and for $5\%$ of those without it. A person tests positive. Which statement is right?
+* It is more likely that the person does not have the disease. :: Most positive results come from the large healthy group.
+- The probability of the disease is $95\%$. :: This is $P(\text{positive} \mid \text{disease})$. ::: Turned the condition around.
+- The probability of the disease is $1\%$. :: The positive result makes it greater. ::: Ignored the test.
+- The person has the disease for sure. :: The test makes mistakes. ::: Took the test as perfect.
+~plan Imagine $10\,000$ people and count the positive results in each group.
+>> With the disease: $0.95 \times 100 = 95$ || $1\%$ of the people have it.
+>> Without it: $0.05 \times 9900 = 495$ || The other $9900$ people are healthy.
+>> $\dfrac{95}{95 + 495} \approx 0.16$ || Find the share with the disease.
+~rule Conditional probability rule
+~check The test still helps: the chance rose from $1\%$ to about $16\%$.
+?? 0.05*9900==495 and near(95/590,0.16,0.01)
+@@mcq Exam style
+[[tree Bus 0.6 > Late 0.2, On_time 0.8 | Walk 0.4 > Late 0.05, On_time 0.95]]
+
+The tree shows how Ana goes to school. She is late today. What is the probability that she took the bus, to $3$ significant figures?
+* $0.857$ :: $0.12$ of $0.14$.
+- $0.120$ :: This is the probability of the bus and being late. ::: Did not divide by $P(\text{late})$.
+- $0.200$ :: This is the probability of being late if she takes the bus. ::: Turned the condition around.
+- $0.800$ :: The two groups do not have the same size. ::: Compared $0.2$ with $0.25$ and left out how often she takes the bus.
+~plan "She is late" is the condition. Find both ways to be late, then the share of the bus.
+>> $0.6 \times 0.2 = 0.12$ and $0.4 \times 0.05 = 0.02$ || Multiply along the two paths to "late".
+~rule Paths of a tree diagram
+>> $\dfrac{0.12}{0.12 + 0.02} = 0.857 \; (0.857142\ldots)$ || Divide by the total for "late".
+~rule Conditional probability rule
+~check Of $100$ days she is late on $14$, and $12$ of these are bus days.
+?? near(0.12/0.14,0.857142,1e-5) and near(0.2/0.25,0.8)
+@@frq Basic | Practice and a concert
+The probability that Mei practices today is $0.8$. If she practices, she plays a piece without a mistake with probability $0.6$. If not, this probability is $0.3$.
+(a) [2] Draw a tree diagram.
+~plan First step: does she practice? Second step: does she play without a mistake?
+>> No practice: $1 - 0.8 = 0.2$. Mistake: $0.4$ and $0.7$ || Each pair of branches adds to $1$. || M1
+~rule Complement rule
+>> [[tree Practice 0.8 > No_mistake 0.6, Mistake 0.4 | No_practice 0.2 > No_mistake 0.3, Mistake 0.7]] || Write the probabilities on the branches. || A1
+~check The three pairs are $0.8 + 0.2$, $0.6 + 0.4$ and $0.3 + 0.7$.
+= A tree with $0.8, 0.2$, then $0.6, 0.4$ and $0.3, 0.7$
+?? near(0.8+0.2,1) and near(0.6+0.4,1)
+(b) [2] Find the probability that she plays without a mistake.
+~plan Two paths end in "no mistake".
+>> $0.8 \times 0.6 + 0.2 \times 0.3$ || Multiply along each path. || M1
+~rule Paths of a tree diagram
+>> $= 0.48 + 0.06 = 0.54$ || Add the paths. || A1
+~check The two paths with a mistake have $0.32 + 0.14 = 0.46$, the rest.
+= $0.54$
+?? near(0.8*0.6+0.2*0.3,0.54) and near(0.32+0.14,0.46)
+@@frq On-level | Two winners
+A club has $9$ girls and $6$ boys. Two different members are chosen at random for a trip.
+(a) [2] Find the probability that both are girls. Give the answer to $4$ decimal places.
+~plan After one girl is chosen, $8$ girls are left among $14$ members.
+>> $\dfrac{9}{15} \times \dfrac{8}{14}$ || Change both numbers in the second fraction. || M1
+~rule General multiplication rule
+>> $= 0.3429 \; (0.342857\ldots)$ || Multiply and round. || A1
+~check If the first girl could be chosen again, it would be $0.6^2 = 0.36$, a little more.
+= $0.3429$
+?? near(9/15*8/14,0.342857,1e-5)
+(b) [3] Find the probability that one girl and one boy are chosen, to $4$ decimal places.
+~plan The girl can be first or second, so two paths count.
+>> $\dfrac{9}{15} \times \dfrac{6}{14}$ and $\dfrac{6}{15} \times \dfrac{9}{14}$ || Write both paths. || M1
+~rule Paths of a tree diagram
+>> $\dfrac{54}{210} + \dfrac{54}{210}$ || Both paths have the same value. || M1
+>> $= 0.5143 \; (0.514285\ldots)$ || Add and round. || A1
+~check Two boys: $\dfrac{6}{15} \times \dfrac{5}{14} = 0.1429$, and $0.3429 + 0.5143 + 0.1429 \approx 1$.
+= $0.5143$
+?? near(108/210,0.514285,1e-5) and near(30/210,0.1429)
+@@frq On-level | Spam filter
+Of the emails that a company gets, $35\%$ are spam. The word "prize" is in $24\%$ of the spam emails and in $2\%$ of the others.
+(a) [2] Find the probability that an email has the word "prize".
+~plan The word can come from spam or from other emails.
+>> $0.35 \times 0.24 + 0.65 \times 0.02$ || Add the two paths. || M1
+~rule Paths of a tree diagram
+>> $= 0.084 + 0.013 = 0.097$ || Work it out. || A1
+>> [[tree Spam 0.35 > Prize 0.24, No_prize 0.76 | Other 0.65 > Prize 0.02, No_prize 0.98 | ends 0.084 0.266 0.013 0.637]] || The first and the third path end in "prize".
+~check Of $1000$ emails, $84$ spam and $13$ other emails have the word.
+= $0.097$
+?? near(0.35*0.24+0.65*0.02,0.097) and near(0.35*0.76,0.266) and near(0.65*0.98,0.637)
+(b) [2] An email has the word "prize". Find the probability that it is spam, to $3$ significant figures.
+~plan The word is known, so part (a) is the denominator.
+>> $\dfrac{0.084}{0.097}$ || Divide the spam path by the total. || M1
+~rule Conditional probability rule
+>> $= 0.866 \; (0.865979\ldots)$ || Divide and round. || A1
+~check Without the word, the chance of spam was $0.35$. The word is strong evidence.
+= $0.866$
+?? near(0.084/0.097,0.865979,1e-5)
+(c) [2] The company deletes every email with the word "prize". What is lost, and how often?
+~plan Look at the path for emails that are not spam.
+>> Emails that are not spam: $0.013$ of all emails || Read the path "other, prize". || A1
+>> This is about $13$ real emails in every $1000$, so deleting them all is risky || Say what it means. || R1
+~rule Long-run proportion
+~check $1 - 0.866 = 0.134$ of the deleted emails are real ones.
+= About $1.3\%$ of all emails are real ones that get deleted
+?? near(0.65*0.02,0.013)
+@@frq Advanced | Until the first success
+A key ring has $5$ keys that look the same. Exactly one opens the door. Sam tries the keys one after another and never tries a key twice.
+(a) [2] Find the probability that the door opens on the second try.
+~plan The first key must be wrong, and the second must be the right one of the $4$ that are left.
+>> $\dfrac45 \times \dfrac14$ || Multiply along the path. || M1
+~rule General multiplication rule
+>> $= \dfrac15 = 0.2$ || Cancel the $4$. || A1
+~check The right key is in any place of the order with the same chance, one in five.
+= $0.2$
+?? Rational(4,5)*Rational(1,4)==Rational(1,5)
+(b) [3] Show that the fourth try has the same probability.
+~plan Three wrong keys come first. Each time one key fewer is left.
+>> $\dfrac45 \times \dfrac34 \times \dfrac23 \times \dfrac12$ || Write the path: wrong, wrong, wrong, right. || M1
+~rule General multiplication rule
+>> $= \dfrac{4 \times 3 \times 2 \times 1}{5 \times 4 \times 3 \times 2}$ || Multiply the fractions. || M1
+>> $= \dfrac15$ || The numbers $4$, $3$ and $2$ cancel. || A1
+~check All five tries have $\dfrac15$, and $5 \times \dfrac15 = 1$.
+= $\dfrac15$, as in part (a)
+?? Rational(4,5)*Rational(3,4)*Rational(2,3)*Rational(1,2)==Rational(1,5)
+(c) [2] Kit does not remember which keys were tried and picks any of the $5$ each time. Find the probability that Kit opens the door on the second try. Compare it with Sam.
+~plan Now each try is independent of the one before.
+>> $\dfrac45 \times \dfrac15 = 0.16$ || Multiply. The chance does not change. || A1
+~rule Multiplication of independent events
+>> It is less than Sam's $0.2$, because Kit may pick the same wrong key again || Compare. || R1
+~check Kit's chance for each try stays at $\dfrac15$, while Sam's grows from $\dfrac15$ to $\dfrac14$.
+= $0.16$, less than $0.2$
+?? near(4/5*1/5,0.16)
+@@page 7 | Permutations | 5.7 | | Counting | C
+Use the multiplication principle, factorials and permutations to count arrangements, and use the counts to find probabilities.
+@@mcq Key idea
+When do you count with permutations?
+* When different things are chosen and their order matters :: For example first, second and third place.
+- When different things are chosen and their order does not matter :: This is a combination. ::: Mixed up the two ideas.
+- When the same thing can be chosen again :: Then every place has the same number of choices. ::: Did not see that a permutation uses each thing once.
+- When all things are chosen, but never when only some are :: You can arrange just some of them. ::: Used only the special case $n!$.
+~plan Ask what happens if two of the chosen things change places.
+>> A new order is a new result || Then the order matters.
+~rule Order matters or not
+~check $2$ of the letters A, B, C in order: AB, BA, AC, CA, BC, CB, which are ${}_{3}P_{2} = 6$.
+?? perm(3,2)==6
+@@mcq Common mistake
+A code has $4$ digits from $0$ to $9$, and digits may repeat. How many codes are there?
+* $10\,000$ :: $10$ choices in each place.
+- $5040$ :: This is the number of codes without a repeated digit. ::: Used ${}_{10}P_{4}$ although digits may repeat.
+- $40$ :: The choices must be multiplied. ::: Used $10 \times 4$.
+- $6561$ :: There are ten digits, since $0$ counts too. ::: Used $9$ choices for each place.
+~plan Go through the places. Ask how many choices each one has.
+>> $10 \times 10 \times 10 \times 10 = 10\,000$ || A used digit can be used again.
+~rule Multiplication principle
+~check The codes are $0000$ to $9999$, which are $10\,000$ numbers.
+?? 10**4==10000 and perm(10,4)==5040 and 9**4==6561
+@@mcq First step
+$12$ runners are in a race. In how many ways can gold, silver and bronze be given? How do you begin?
+* $12$ choices for gold, then $11$ for silver :: The winner of gold cannot win silver too.
+- $12$ choices for each medal :: One runner cannot get two medals. ::: Let the choices repeat.
+- $3$ choices for each runner :: Most runners get no medal. ::: Mixed up places and people.
+- $12!$ :: Only three places are filled. ::: Arranged all the runners.
+~plan Fill the places one at a time and count what is left.
+>> $12 \times 11 \times 10 = 1320$ || One runner fewer for each medal.
+~rule Permutations formula | $n = 12$, $r = 3$
+~check $\dfrac{12!}{9!}$ gives the same, since all factors from $9$ down cancel.
+?? perm(12,3)==1320
+@@mcq Conclusion
+A password of $6$ different letters from $26$ can be made in ${}_{26}P_{6} = 165\,765\,600$ ways. A computer tries $1$ million of them each second. What can you conclude?
+* The password can be found in less than $3$ minutes. :: $165.8$ seconds are enough for all of them.
+- The password is safe for many years. :: The computer is too fast. ::: Judged only by the size of the number.
+- The computer needs exactly $165.8$ seconds. :: It may find the password earlier. ::: Took the longest time for the only time.
+- The password is found at once. :: It can take over two minutes. ::: Ignored the time for each try.
+~plan Change the number of passwords to a time.
+>> $\dfrac{165\,765\,600}{1\,000\,000} \approx 165.8 \text{ seconds}$ || Divide by the tries for each second.
+~rule Permutations formula
+~check $3$ minutes are $180$ seconds, enough for $180$ million tries.
+?? perm(26,6)==165765600 and near(165.7656,165.8)
+@@mcq Exam style
+Six friends sit in a row at random. What is the probability that Ann sits in the first seat and Ben in the last one, to $4$ decimal places?
+* $0.0333$ :: $24$ of the $720$ orders.
+- $0.0014$ :: This is one exact order of all six. ::: Did not arrange the other four friends.
+- $0.0278$ :: After Ann has a seat, only $5$ people are left. ::: Used $\dfrac16 \times \dfrac16$.
+- $0.3333$ :: One in three is too often for two exact seats. ::: Added $\dfrac16$ and $\dfrac16$.
+~plan Count all orders, then the orders with Ann and Ben in their seats.
+>> All: $6! = 720$ || Arrange six people.
+~rule Factorial
+>> With both seats fixed: $4! = 24$ || Arrange the other four.
+>> $\dfrac{24}{720} = 0.0333 \; (0.033333\ldots)$ || Divide by the number of all outcomes.
+~rule Equally likely outcomes
+~check Step by step: $\dfrac16 \times \dfrac15 = \dfrac{1}{30}$.
+?? near(24/720,0.033333,1e-4) and near(1/720,0.0014,0.02) and near(1/36,0.0278)
+@@frq Basic | Menu and row
+(a) [1] A lunch menu has $4$ soups, $6$ main dishes and $3$ desserts. How many different lunches with one of each are there?
+~plan Three choices, one after another.
+>> $4 \times 6 \times 3 = 72$ || Multiply the numbers of choices. || A1
+~rule Multiplication principle
+~check With one soup there are $6 \times 3 = 18$ lunches, and four soups give $4 \times 18$.
+= $72$ lunches
+?? 4*6*3==72
+(b) [2] In how many orders can $7$ books stand on a shelf?
+~plan All the books are used, and the order matters.
+>> $7! = 7 \times 6 \times 5 \times 4 \times 3 \times 2 \times 1$ || One book fewer for each place. || M1
+~rule Factorial
+>> $= 5040$ || Multiply, or use $x!$ on the calculator. || A1
+~check Six books have $720$ orders. The seventh can go into $7$ places in each of them.
+= $5040$ orders
+?? factorial(7)==5040
+(c) [2] Only $3$ of the $7$ books fit on the shelf. How many orders are possible now?
+~plan Fill three places from seven books.
+>> ${}_{7}P_{3} = 7 \times 6 \times 5$ || Stop after three factors. || M1
+~rule Permutations formula | $n = 7$, $r = 3$
+>> $= 210$ || Multiply. || A1
+~check The $4$ books that are left out have $4! = 24$ orders, so divide the $5040$ orders from (b) by $24$.
+= $210$ orders
+?? perm(7,3)==210 and 5040/24==210
+@@frq On-level | Club leaders
+A club with $15$ members chooses a president, a secretary and a treasurer. No one can have two jobs.
+(a) [2] In how many ways can this be done?
+~plan The three jobs are different, so the order of the choice matters.
+>> ${}_{15}P_{3} = 15 \times 14 \times 13$ || Choose the president, the secretary, then the treasurer. || M1
+~rule Permutations formula | $n = 15$, $r = 3$
+>> $= 2730$ || Multiply. || A1
+~check If two people swap jobs, the result is new. So orders must be counted.
+= $2730$ ways
+?? perm(15,3)==2730
+(b) [2] Dao must be one of the three. In how many ways can the jobs be given?
+~plan First give Dao a job, then fill the other two.
+>> $3 \times (14 \times 13)$ || Dao has $3$ possible jobs. || M1
+~rule Multiplication principle
+>> $= 546$ || Multiply. || A1
+~check Without Dao there are ${}_{14}P_{3} = 2184$ ways, and $2184 + 546 = 2730$.
+= $546$ ways
+?? 3*14*13==546 and perm(14,3)==2184 and 2184+546==2730
+(c) [2] The jobs are given at random. Find the probability that Dao gets one.
+~plan Divide the ways with Dao by all ways.
+>> $\dfrac{546}{2730}$ || Use parts (a) and (b). || M1
+~rule Equally likely outcomes
+>> $= 0.2$ || Divide the top by the bottom. || A1
+~check $3$ of the $15$ members get a job, and $\dfrac{3}{15} = 0.2$.
+= $0.2$
+?? 546/2730==0.2
+@@frq On-level | License plates
+In a town, a license plate has $2$ letters and then $3$ digits. There are $26$ letters and $10$ digits. Give rounded answers to $3$ significant figures.
+(a) [2] How many plates are possible if letters and digits may repeat?
+~plan Count the choices for each of the five places.
+>> $26 \times 26 \times 10 \times 10 \times 10$ || Nothing is used up. || M1
+~rule Multiplication principle
+>> $= 676\,000$ || Multiply. This value is exact. || A1
+~check Each of the $26^2 = 676$ pairs of letters goes with $1000$ numbers.
+= $676\,000$ plates
+?? 26**2*10**3==676000
+(b) [2] How many plates have no repeated letter and no repeated digit?
+~plan Now each letter and each digit can be used only once.
+>> ${}_{26}P_{2} \times {}_{10}P_{3} = 650 \times 720$ || Arrange letters and digits separately. || M1
+~rule Permutations formula
+>> $= 468\,000$ || Multiply. || A1
+~check $650 = 26 \times 25$ and $720 = 10 \times 9 \times 8$.
+= $468\,000$ plates
+?? perm(26,2)*perm(10,3)==468000
+(c) [2] Find the probability that a random plate has something repeated.
+~plan This is the opposite of "nothing repeated".
+>> $1 - \dfrac{468\,000}{676\,000}$ || Use parts (a) and (b). || M1
+~rule Counting the opposite
+>> $= 0.308 \; (0.307692\ldots)$ || Subtract and round. || A1
+~check $676\,000 - 468\,000 = 208\,000$ plates have a repeat, a little less than a third.
+= $0.308$
+?? near(1-468000/676000,0.307692,1e-5)
+@@frq Advanced | Birthdays in a small group
+Think of a year with $365$ equally likely birthdays.
+(a) [2] For $5$ people, how many lists of birthdays are possible, and how many have $5$ different days? Write both with powers or permutations.
+~plan A list gives one day to each person, in order.
+>> All lists: $365^5$ || Days may repeat. || A1
+~rule Multiplication principle
+>> All days different: ${}_{365}P_{5}$ || Each day can be used once. || A1
+~rule Permutations formula
+~check The second number is $365 \times 364 \times 363 \times 362 \times 361$, a little less than the first.
+= $365^5$ and ${}_{365}P_{5}$
+?? perm(365,5)==365*364*363*362*361
+(b) [3] Find the probability that at least two of the $5$ people share a birthday, to $4$ decimal places.
+~plan Use the opposite: all days different.
+>> $1 - \dfrac{{}_{365}P_{5}}{365^5}$ || Subtract from $1$. || M1
+~rule Counting the opposite
+>> $= 1 - 0.97286\ldots$ || Divide the top by the bottom. || M1
+>> $= 0.0271 \; (0.027135\ldots)$ || Subtract and round. || A1
+~check There are $10$ pairs of people, and each pair shares a day with probability $\dfrac{1}{365}$. This gives about $\dfrac{10}{365} \approx 0.027$.
+= $0.0271$
+?? near(1-perm(365,5)/365**5,0.027135,1e-4) and near(10/365,0.027,0.02)
+(c) [2] For $23$ people this probability is $0.5073$. What does this mean, and why does it surprise many people?
+~plan Interpret the value as a long-run proportion, and count the pairs.
+>> In about half of many, many groups of $23$ people, at least two share a birthday || Interpret in context. || A1
+~rule Long-run proportion
+>> People think of their own birthday, but any of the $253$ pairs can match || Explain the surprise. || R1
+~check The number of pairs is $\dfrac{23 \times 22}{2} = 253$.
+= About half of such groups have a shared birthday, because there are $253$ pairs
+?? near(1-perm(365,23)/365**23,0.5073) and 23*22/2==253
+@@page 8 | Combinations | 5.8 | 7 | Counting | C
+Count groups in which the order does not matter, and use combinations to find probabilities.
+@@mcq Key idea
+Why is ${}_{n}C_{r}$ equal to ${}_{n}P_{r}$ divided by $r!$?
+* Each group of $r$ things appears in $r!$ different orders. :: The permutation counts all of them.
+- There are $r!$ groups. :: $r!$ is the number of orders of one group. ::: Mixed up groups and orders.
+- The things that are not chosen must be removed. :: ${}_{n}P_{r}$ already leaves them out. ::: Explained the factor $(n - r)!$.
+- Combinations are used for smaller numbers. :: The size of the numbers plays no role. ::: Did not give a reason.
+~plan Take one group, for example A, B, C, and list the orders in which it is counted.
+>> ABC, ACB, BAC, BCA, CAB, CBA: $3! = 6$ orders for one group || One group is counted six times.
+~rule Combinations formula
+~check From $4$ letters choose $3$: ${}_{4}P_{3} = 24$ orders, and $\dfrac{24}{6} = 4$ groups, one for each letter left out.
+?? perm(4,3)==24 and binomial(4,3)==4
+@@mcq Common mistake
+$10$ people meet, and each one shakes hands with every other person once. How many handshakes are there?
+* $45$ :: Each pair shakes hands once.
+- $90$ :: Each handshake is counted twice. ::: Used ${}_{10}P_{2}$, as if the order mattered.
+- $100$ :: Nobody shakes their own hand. ::: Used $10 \times 10$.
+- $20$ :: There are far more pairs than this. ::: Used $10 \times 2$.
+~plan A handshake is a group of two people. "A with B" and "B with A" are the same.
+>> ${}_{10}C_{2} = \dfrac{10 \times 9}{2} = 45$ || Divide by $2!$ orders.
+~rule Combinations formula | $n = 10$, $r = 2$
+~check The first person shakes $9$ hands, the next $8$ new ones, and so on: $9 + 8 + \cdots + 1 = 45$.
+?? binomial(10,2)==45 and sum(range(1,10))==45
+@@mcq First step
+A teacher chooses $4$ of $20$ students to help at an event. All helpers do the same work. What do you decide first?
+* The order does not matter, so use ${}_{20}C_{4}$ :: A group of helpers has no first or last.
+- The order matters, so use ${}_{20}P_{4}$ :: All helpers do the same work. ::: Did not check if a swap changes the result.
+- Every student can be chosen again, so use $20^4$ :: One student helps only once. ::: Let the choices repeat.
+- All students are arranged, so use $20!$ :: Only $4$ of them are chosen. ::: Used the number of orders of the class.
+~plan Swap two helpers. If nothing changes, the order does not matter.
+>> ${}_{20}C_{4} = 4845$ || Count the groups.
+~rule Order matters or not
+~check As a permutation it would be $4845 \times 4! = 116\,280$, each group $24$ times.
+?? binomial(20,4)==4845 and perm(20,4)==116280
+@@mcq Conclusion
+In a class, ${}_{25}C_{3} = 2300$ and ${}_{25}C_{22} = 2300$. Why are the two numbers equal?
+* If you choose $3$ students to go, you also choose $22$ who stay. :: Each group of $3$ belongs to one group of $22$.
+- $25$ is an odd number. :: It works for every $n$. ::: Looked at a property that does not matter.
+- Every value of ${}_{25}C_{r}$ is $2300$. :: ${}_{25}C_{2} = 300$. ::: Thought that $r$ has no effect.
+- It is a coincidence. :: There is a reason for it. ::: Did not look for the link between the two groups.
+~plan Think of what is left after the choice.
+>> $3$ who go and $22$ who stay: one choice gives both groups || Match the groups in pairs.
+~rule Combinations formula
+~check In the formula, $\dfrac{25!}{3!\,22!}$ and $\dfrac{25!}{22!\,3!}$ have the same factors.
+?? binomial(25,3)==2300 and binomial(25,22)==2300 and binomial(25,2)==300
+@@mcq Exam style
+A group has $8$ Grade 11 students and $6$ Grade 12 students. A team of $4$ is chosen at random. What is the probability that it has $2$ students from each grade, to $4$ decimal places?
+* $0.4196$ :: $420$ of the $1001$ teams.
+- $0.0430$ :: The two counts must be multiplied, since both choices are made. ::: Added $28$ and $15$.
+- $0.0175$ :: All teams must be counted without order too. ::: Divided by ${}_{14}P_{4}$.
+- $0.5000$ :: Other splits, such as $3$ and $1$, are possible. ::: Guessed that "half and half" has probability one half.
+~plan Choose $2$ of the $8$, and $2$ of the $6$. Compare with all teams of $4$ from $14$.
+>> ${}_{8}C_{2} \times {}_{6}C_{2} = 28 \times 15 = 420$ || Every pair goes with every other pair.
+~rule Multiplication principle
+>> ${}_{14}C_{4} = 1001$ || Count all the teams.
+~rule Combinations formula
+>> $\dfrac{420}{1001} = 0.4196 \; (0.419580\ldots)$ || Divide by the number of all outcomes.
+~check The other splits have $70 + 336 + 160 + 15 = 581$ teams, and $420 + 581 = 1001$.
+?? near(420/1001,0.419580,1e-5) and binomial(8,4)+binomial(8,3)*6+8*binomial(6,3)+binomial(6,4)==581 and near(43/1001,0.0430) and near(420/perm(14,4),0.0175)
+@@frq Basic | Choosing toppings
+A pizza shop has $9$ toppings.
+(a) [2] How many pizzas with $3$ different toppings are possible?
+~plan The order in which toppings go on the pizza does not matter.
+>> ${}_{9}C_{3} = \dfrac{9 \times 8 \times 7}{3 \times 2 \times 1}$ || Divide the arrangements by $3!$. || M1
+~rule Combinations formula | $n = 9$, $r = 3$
+>> $= 84$ || Work it out. || A1
+~check Each topping is on $28$ pizzas, and $\dfrac{9 \times 28}{3}$ is $84$ again.
+= $84$ pizzas
+?? binomial(9,3)==84 and perm(9,3)/6==84
+(b) [2] How many of them have mushrooms, one of the $9$ toppings?
+~plan The mushrooms are fixed, so only two toppings are left to choose.
+>> ${}_{8}C_{2} = \dfrac{8 \times 7}{2}$ || Choose $2$ of the other $8$. || M1
+~rule Combinations formula | $n = 8$, $r = 2$
+>> $= 28$ || Work it out. || A1
+~check Each pizza uses $3$ of $9$ toppings, so a third of them has mushrooms, and $\dfrac{84}{3} = 28$.
+= $28$ pizzas
+?? binomial(8,2)==28
+@@frq On-level | Quality control
+A box has $20$ light bulbs, and $4$ of them do not work. A worker takes $3$ bulbs at random. Give rounded answers to $4$ decimal places.
+(a) [1] How many groups of $3$ bulbs are possible?
+~plan The bulbs are taken as a group.
+>> ${}_{20}C_{3} = 1140$ || Choose $3$ of $20$. || A1
+~rule Combinations formula
+~check Taken in order there are $20 \times 19 \times 18 = 6840$ ways, $6$ for each group.
+= $1140$ groups
+?? binomial(20,3)==1140 and 20*19*18==6840
+(b) [2] Find the probability that all three work.
+~plan Choose all three from the $16$ good bulbs.
+>> $\dfrac{{}_{16}C_{3}}{{}_{20}C_{3}} = \dfrac{560}{1140}$ || Count the groups with only good bulbs. || M1
+~rule Equally likely outcomes
+>> $= 0.4912 \; (0.491228\ldots)$ || Divide and round. || A1
+~check Step by step: $\dfrac{16}{20} \times \dfrac{15}{19} \times \dfrac{14}{18} \approx 0.4912$.
+= $0.4912$
+?? near(560/1140,0.491228,1e-5) and near(16*15*14/(20*19*18),0.4912) and binomial(16,3)==560
+(c) [2] Find the probability that at least one does not work.
+~plan It is the opposite of "all three work".
+>> $1 - 0.49122\ldots$ || Use the unrounded value from (b). || M1
+~rule At least one
+>> $= 0.5088 \; (0.508771\ldots)$ || Subtract and round. || A1
+~check $\dfrac{1140 - 560}{1140} = \dfrac{580}{1140}$ gives the same.
+= $0.5088$
+?? near(580/1140,0.508771,1e-5)
+@@frq On-level | Order or no order?
+A music teacher has $11$ songs.
+(a) [2] How many ways are there to choose $4$ songs for students to listen to at home, in any order?
+~plan A list to listen to in any order is a group.
+>> ${}_{11}C_{4} = \dfrac{11 \times 10 \times 9 \times 8}{4 \times 3 \times 2 \times 1}$ || Count combinations, since the order does not matter. || M1
+~rule Combinations formula | $n = 11$, $r = 4$
+>> $= 330$ || Work it out. || A1
+~check Each group of $4$ songs leaves out $7$, and ${}_{11}C_{7}$ is $330$ too.
+= $330$ ways
+?? binomial(11,4)==330
+(b) [2] How many ways are there to choose $4$ songs and play them in a concert, one after another?
+~plan A concert has a first and a last song.
+>> ${}_{11}P_{4}$ || The order matters now. || M1
+~rule Permutations formula | $n = 11$, $r = 4$
+>> $= 7920$ || Work it out. || A1
+~check Each group from (a) can be played in $4! = 24$ orders, and $330 \times 24 = 7920$.
+= $7920$ ways
+?? perm(11,4)==7920 and 330*24==7920
+(c) [2] Two of the $11$ songs are by the same composer. How many groups of $4$ do not have both of them?
+~plan Count the groups with both, and take them away.
+>> With both: ${}_{9}C_{2} = 36$ || Choose the other two songs from $9$. || M1
+>> $330 - 36 = 294$ || Subtract from all the groups. || A1
+~rule Counting the opposite
+~check With none: ${}_{9}C_{4} = 126$. With exactly one: $2 \times {}_{9}C_{3} = 168$. Together $294$.
+= $294$ groups
+?? 330-binomial(9,2)==294 and binomial(9,4)+2*binomial(9,3)==294
+@@frq Advanced | A draw with five numbers
+In a school draw you choose $5$ different numbers from $1$ to $30$. Then $5$ numbers are drawn at random.
+(a) [2] Find the number of possible draws and the probability that all your numbers are drawn. Give the probability in the form $a \times 10^k$ with $3$ significant figures, where $1 \le a < 10$ and $k$ is a whole number.
+~plan The order of the numbers does not matter, and only one group wins.
+>> ${}_{30}C_{5} = 142\,506$ || Count the groups of $5$. || A1
+~rule Combinations formula | $n = 30$, $r = 5$
+>> $\dfrac{1}{142\,506} = 7.02 \times 10^{-6}$ || One group out of all. || A1
+~rule Equally likely outcomes
+~check With one ticket a day, a win comes about once in $390$ years.
+= $142\,506$ draws; $7.02 \times 10^{-6}$
+?? binomial(30,5)==142506 and near(1/142506,7.02e-6) and near(142506/365,390)
+(b) [3] Find the probability that exactly $3$ of your numbers are drawn, to $3$ significant figures.
+~plan Three numbers come from your $5$, and two from the other $25$.
+>> ${}_{5}C_{3} \times {}_{25}C_{2} = 10 \times 300$ || Choose from both groups. || M1
+~rule Multiplication principle
+>> $\dfrac{3000}{142\,506}$ || Divide by all the draws. || M1
+~rule Equally likely outcomes
+>> $= 0.0211 \; (0.021051\ldots)$ || Divide and round. || A1
+~check This is about $1$ draw in $50$, much more often than all five.
+= $0.0211$
+?? binomial(5,3)*binomial(25,2)==3000 and near(3000/142506,0.021051,1e-4)
+(c) [2] A friend says, "The numbers $1, 2, 3, 4, 5$ never win, so my mixed numbers are better." Reply.
+~plan Compare one exact group with another exact group.
+>> Each group of $5$ numbers has the same probability, $\dfrac{1}{142\,506}$ || Compare the groups. || A1
+>> A mixed result seems more common only because there are many more mixed groups || Explain the feeling. || R1
+~rule Equally likely outcomes
+~check Only $26$ groups have five numbers in a row, from $1$ to $5$ up to $26$ to $30$.
+= Both choices have the same chance
+?? 30-5+1==26

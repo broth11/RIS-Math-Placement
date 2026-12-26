@@ -1,0 +1,422 @@
+@@mcq 1 | Common mistake
+A weather app says that the probability of rain tomorrow is $0.8$. It does not rain. What follows?
+* Nothing certain, since no rain has a probability of $0.2$. :: One day cannot show if the app is right.
+- The app was wrong. :: The app did not say that it would rain for sure. ::: Read $0.8$ as "yes".
+- It will rain on the day after. :: Days do not make up for each other. ::: Expected the results to balance soon.
+- The probability of rain was really $0$. :: The result of one trial is not the probability. ::: Turned one result into a probability.
+~plan Think of many days for which the app says $0.8$.
+>> On about $20\%$ of such days there is no rain || Use the long run.
+~rule Long-run proportion
+~check To test the app, collect many days with "$0.8$" and see if it rains on about $80\%$ of them.
+?? near(1-0.8,0.2)
+@@mcq 2 | Exam style
+A bag has $5$ red, $8$ yellow and $7$ green sweets. One is taken at random. What is the probability that it is red or green?
+* $0.6$ :: $12$ of the $20$ sweets.
+- $0.4$ :: This is the probability of yellow. ::: Found the opposite event.
+- $0.0875$ :: One sweet cannot be red and green. ::: Multiplied the two probabilities.
+- $0.67$ :: Outcomes of different colors do not have the same probability. ::: Used two of three colors.
+~plan A sweet has one color only, so add the two groups.
+>> $\dfrac{5}{20} + \dfrac{7}{20} = \dfrac{12}{20} = 0.6$ || Add the probabilities for red and green.
+~rule Addition of exclusive events
+~check Yellow has $\dfrac{8}{20} = 0.4$, and $1 - 0.4 = 0.6$.
+?? near(12/20,0.6) and near(5/20*7/20,0.0875)
+@@mcq 3 | First step
+In a survey, $46\%$ of the people like tea, $39\%$ like juice and $28\%$ like neither. What do you find first to get the percent who like both?
+* The percent who like at least one: $100\% - 28\%$ :: Then the addition rule has one unknown.
+- The product $46\% \times 39\%$ :: This works only for independent events. ::: Assumed independence.
+- The sum $46\% + 39\% + 28\%$ :: The overlap makes this more than $100\%$. ::: Added groups that overlap.
+- The difference $46\% - 39\%$ :: This tells nothing about the overlap. ::: Subtracted the two groups.
+~plan "Neither" is the region outside both circles. Go from there to the inside.
+>> $P(\text{tea or juice}) = 1 - 0.28 = 0.72$ || Use the opposite of "neither".
+~rule Complement rule
+>> $0.46 + 0.39 - 0.72 = 0.13$ || Find the overlap.
+~rule General addition rule
+~check The regions are $0.33$, $0.13$, $0.26$ and $0.28$. Together they make $1$.
+?? near(0.46+0.39-0.72,0.13) and near(0.33+0.13+0.26+0.28,1)
+@@mcq 4 | Common mistake
+Of $60$ students, $24$ take art. Of these, $15$ also take drama. In total, $20$ students take drama. What is $P(\text{art} \mid \text{drama})$?
+* $0.75$ :: $15$ of the $20$ drama students.
+- $0.625$ :: This is $P(\text{drama} \mid \text{art})$. ::: Divided by the $24$ art students.
+- $0.25$ :: This is the probability of both. ::: Divided by all $60$ students.
+- $0.4$ :: This is $P(\text{art})$. ::: Ignored the condition.
+~plan "Drama" comes after the bar, so the $20$ drama students are the new whole.
+>> $\dfrac{15}{20} = 0.75$ || Divide those who take both by the drama students.
+~rule Conditional probability rule
+~check $5$ drama students do not take art, one quarter of them.
+?? 15/20==0.75 and 15/24==0.625 and 15/60==0.25 and 24/60==0.4
+@@mcq 5 | Conclusion
+$P(A) = 0.5$, $P(B) = 0.3$ and $P(A \text{ and } B) = 0.12$. What is true?
+* $A$ and $B$ are not independent and not mutually exclusive. :: $0.12$ is neither $0.15$ nor $0$.
+- $A$ and $B$ are independent. :: The product is $0.15$. ::: Did not compare with the product.
+- $A$ and $B$ are mutually exclusive. :: Then the joint probability would be $0$. ::: Took a small overlap for no overlap.
+- $A$ and $B$ are independent and mutually exclusive. :: Events with positive probabilities cannot be both. ::: Mixed up the two ideas.
+~plan Test the two properties one after the other with the joint probability.
+>> $0.5 \times 0.3 = 0.15 \ne 0.12$ || Not independent.
+~rule Multiplication of independent events
+>> $0.12 \ne 0$ || Not mutually exclusive.
+~rule Addition of exclusive events
+~check $P(A \mid B) = \dfrac{0.12}{0.3} = 0.4$, which is not $P(A) = 0.5$.
+?? near(0.5*0.3,0.15) and near(0.12/0.3,0.4)
+@@mcq 6 | Exam style
+A drawer has $7$ black and $5$ white socks. Two socks are taken at random without putting the first one back. What is the probability that they have different colors, to $4$ decimal places?
+* $0.5303$ :: Both orders count, and the first sock is gone.
+- $0.2652$ :: The white sock can also come first. ::: Used only one of the two paths.
+- $0.4861$ :: The first sock does not go back. ::: Used $12$ socks for both steps.
+- $0.4697$ :: These socks have the same color. ::: Found the opposite event.
+~plan Two paths give different colors: black then white, and white then black.
+>> $\dfrac{7}{12} \times \dfrac{5}{11} + \dfrac{5}{12} \times \dfrac{7}{11}$ || Multiply along each path and add.
+~rule Paths of a tree diagram
+>> $= \dfrac{70}{132} = 0.5303 \; (0.530303\ldots)$ || Work it out.
+~check With groups: ${}_{12}C_{2} = 66$ pairs, and $7 \times 5 = 35$ of them have two colors. $\dfrac{35}{66}$ is the same.
+?? near(70/132,0.530303,1e-5) and near(35/132,0.2652) and near(70/144,0.4861) and near(62/132,0.4697)
+@@mcq 7 | Exam style
+How many three-digit numbers can be made from the digits $1, 2, 3, 4, 5, 6$ if no digit is used twice?
+* $120$ :: $6 \times 5 \times 4$.
+- $216$ :: Here digits would be used again. ::: Used $6^3$.
+- $20$ :: The order of the digits matters. ::: Used ${}_{6}C_{3}$.
+- $18$ :: Multiply the choices. ::: Used $6 \times 3$.
+~plan Fill the three places one after another. A used digit is gone.
+>> ${}_{6}P_{3} = 6 \times 5 \times 4 = 120$ || One choice fewer for each place.
+~rule Permutations formula | $n = 6$, $r = 3$
+~check Each of the $6$ digits is first in $5 \times 4 = 20$ numbers.
+?? perm(6,3)==120 and 6**3==216 and binomial(6,3)==20
+@@mcq 8 | Key idea
+Which question asks for a combination?
+* How many ways are there to choose $5$ of $18$ players to clean the hall? :: All five do the same work.
+- How many ways can $18$ players choose a captain and a goalkeeper? :: The two jobs are different. ::: Did not see that a swap changes the result.
+- How many $5$-letter codes are there? :: The order of the letters matters. ::: Took a code as a group.
+- How many ways can $5$ people stand in a line? :: This is $5!$, an arrangement. ::: Mixed up lines and groups.
+~plan In each case, swap two of the chosen things and see if the result is new.
+>> Two cleaners swap: still the same group || Only here the order does not matter.
+~rule Order matters or not
+~check The number of groups is ${}_{18}C_{5} = 8568$.
+?? binomial(18,5)==8568
+@@frq 1 | On-level | Will the egg break?
+Students drop wrapped eggs from a balcony. The table shows the total numbers after several days.
+
+| Eggs dropped ¦ $20$ ¦ $50$ ¦ $100$ ¦ $200$ ¦ $400$
+| Eggs broken ¦ $9$ ¦ $16$ ¦ $37$ ¦ $68$ ¦ $140$
+
+(a) [2] Find the proportion of broken eggs after $20$, $100$ and $400$ drops.
+~plan Each column counts all drops so far. Divide within the column.
+>> $\dfrac{9}{20} = 0.45$ and $\dfrac{37}{100} = 0.37$ || Find the first two proportions. || A1
+~rule Estimate from trials
+>> $\dfrac{140}{400} = 0.35$ || Find the last one. || A1
+~check The other columns give $0.32$ and $0.34$, so the values settle down.
+= $0.45$, $0.37$ and $0.35$
+?? 9/20==0.45 and 37/100==0.37 and 140/400==0.35 and 16/50==0.32 and 68/200==0.34
+(b) [2] Give the best estimate of the probability that an egg breaks. Explain your choice.
+~plan Choose the value with the most trials behind it.
+>> $0.35$ || Use all $400$ drops. || A1
+>> With more trials, the proportion is usually closer to the probability || Give the reason. || R1
+~rule Law of large numbers
+~check The changes get smaller: from $0.34$ to $0.35$ in the last $200$ drops.
+= $0.35$, because it is based on $400$ drops
+?? True
+(c) [1] How many of the next $60$ eggs do you expect to break?
+~plan Use the estimate from part (b) for the new number of drops.
+>> $0.35 \times 60 = 21$ || Take $35\%$ of the $60$ eggs. || A1
+~rule Long-run proportion
+~check $60$ is $15\%$ of $400$, and $15\%$ of $140$ is $21$.
+= About $21$ eggs
+?? near(0.35*60,21) and near(0.15*140,21)
+@@frq 2 | On-level | Two bags of balls
+Bag 1 has balls with the numbers $2$, $3$, $5$. Bag 2 has balls with $1$, $4$, $6$, $8$. One ball is taken from each bag.
+(a) [2] List all the outcomes in a table with the product of the two numbers.
+~plan Use one row for each ball of Bag 1 and one column for each ball of Bag 2.
+
+>> $3 \times 4 = 12$ outcomes || Each ball of Bag 1 goes with each ball of Bag 2. || M1
+~rule Multiplication principle
+
+| $\times$ ¦ $1$ ¦ $4$ ¦ $6$ ¦ $8$
+| $2$ ¦ $2$ ¦ $8$ ¦ $12$ ¦ $16$
+| $3$ ¦ $3$ ¦ $12$ ¦ $18$ ¦ $24$
+| $5$ ¦ $5$ ¦ $20$ ¦ $30$ ¦ $40$
+
+>> The $12$ products are in the table || Multiply row by column. || A1
+~check The number $12$ is there twice, from $2 \times 6$ and $3 \times 4$.
+= A table with $12$ equally likely outcomes
+?? sorted(a*b for a in (2,3,5) for b in (1,4,6,8))==[2,3,5,8,12,12,16,18,20,24,30,40]
+(b) [2] Find the probability that the product is greater than $15$.
+~plan Count the cells above $15$ in the table.
+>> $16, 18, 20, 24, 30, 40$: $6$ outcomes || Count them row by row. || M1
+>> $\dfrac{6}{12} = 0.5$ || Divide by all the cells. || A1
+~rule Equally likely outcomes
+~check The other $6$ products are $2, 3, 5, 8, 12, 12$.
+= $0.5$
+?? sum(1 for a in (2,3,5) for b in (1,4,6,8) if a*b>15)==6
+(c) [2] Are "the product is odd" and "the product is greater than $15$" mutually exclusive? Explain.
+~plan Find the odd products and see if one of them is large.
+>> Odd products: $3$ and $5$ || Both numbers must be odd. || A1
+>> Both are less than $15$, so the events cannot happen together. Yes || Compare the lists. || R1
+~rule Addition of exclusive events
+~check So $P(\text{odd or greater than } 15) = \dfrac{2}{12} + \dfrac{6}{12} = \dfrac{8}{12}$, with nothing to subtract.
+= Yes, no product is both odd and greater than $15$
+?? [a*b for a in (2,3,5) for b in (1,4,6,8) if a*b%2==1]==[3,5]
+@@frq 3 | On-level | Hotel guests
+A hotel asks $160$ guests which rooms they used. $96$ used the restaurant, $72$ used the garden and $44$ used both.
+(a) [3] Draw a Venn diagram.
+~plan Write the guests who used both in the middle, then find the other regions.
+>> Restaurant only: $96 - 44 = 52$, garden only: $72 - 44 = 28$ || Take the overlap away from each circle. || M1
+~rule Regions of a Venn diagram
+>> Neither: $160 - (52 + 44 + 28) = 36$ || Subtract from all guests. || A1
+>> [[venn Restaurant Garden | 52 | 44 | 28 | 36]] || Fill in the four regions. || A1
+~check The garden circle has $44 + 28 = 72$ guests, as given.
+= Regions $52$, $44$, $28$ and $36$
+?? 96-44==52 and 72-44==28 and 160-124==36
+(b) [2] Find the probability that a guest used the restaurant or the garden. Use the general addition rule.
+~plan Add the two totals and take the overlap away once.
+>> $\dfrac{96}{160} + \dfrac{72}{160} - \dfrac{44}{160}$ || Put the values into the rule. || M1
+~rule General addition rule
+>> $= \dfrac{124}{160} = 0.775$ || Work it out. || A1
+~check From the diagram: $36$ guests used neither, and $1 - \dfrac{36}{160} = 0.775$.
+= $0.775$
+?? 124/160==0.775
+(c) [1] Find the probability that a guest used the garden but not the restaurant.
+~plan This is one region of the diagram.
+>> $\dfrac{28}{160} = 0.175$ || Read "garden only". || A1
+~rule Equally likely outcomes
+~check It is also the difference between "restaurant or garden", $0.775$, and "restaurant", $0.6$.
+= $0.175$
+?? 28/160==0.175 and near(0.775-0.6,0.175)
+@@frq 4 | On-level | Bikes and helmets
+A police officer watches $125$ people on bikes.
+
+| ¦ Helmet ¦ No helmet ¦ Total
+| Adult ¦ $36$ ¦ $44$ ¦ $80$
+| Child ¦ $27$ ¦ $18$ ¦ $45$
+| Total ¦ $63$ ¦ $62$ ¦ $125$
+
+(a) [1] Find the probability that a person on a bike has a helmet.
+~plan There is no condition, so use the whole table.
+>> $\dfrac{63}{125} = 0.504$ || Divide the column total by all people. || A1
+~rule Equally likely outcomes
+~check Almost the same number have no helmet, so a value near one half is right.
+= $0.504$
+?? 63/125==0.504
+(b) [2] Find $P(\text{helmet} \mid \text{adult})$ and $P(\text{helmet} \mid \text{child})$.
+~plan Each row is a new whole.
+>> $\dfrac{36}{80} = 0.45$ || Use the row for adults. || A1
+~rule Conditional probability rule
+>> $\dfrac{27}{45} = 0.6$ || Use the row for children. || A1
+~check The answer to (a), $0.504$, lies between the two values.
+= $0.45$ and $0.6$
+?? 36/80==0.45 and 27/45==0.6
+(c) [2] A person has a helmet. Find the probability that this person is a child, to $3$ significant figures.
+~plan Now the column "Helmet" is the whole.
+>> $\dfrac{27}{63}$ || Divide the children by all people with a helmet. || M1
+~rule Conditional probability rule
+>> $= 0.429 \; (0.428571\ldots)$ || Work it out and round. || A1
+~check Children are more likely to have a helmet, but there are more adults, so less than half is possible.
+= $0.429$
+?? near(27/63,0.428571,1e-5)
+@@frq 5 | Advanced | Lights on the way
+Ploy passes two traffic lights that are not linked. The first is green with probability $0.45$, the second with probability $0.6$.
+(a) [2] Find the probability that both are green.
+~plan The lights are not linked, so take them as independent.
+>> $0.45 \times 0.6$ || Multiply the two probabilities. || M1
+~rule Multiplication of independent events
+>> $= 0.27$ || Work it out. || A1
+~check It is less than each of the two probabilities, as it must be.
+= $0.27$
+?? near(0.45*0.6,0.27)
+(b) [3] Find the probability that exactly one is green.
+~plan There are two ways: only the first is green, or only the second.
+>> $0.45 \times 0.4 = 0.18$ || First green, second not. || M1
+~rule Multiplication of independent events
+>> $0.55 \times 0.6 = 0.33$ || First not green, second green. || M1
+>> $0.18 + 0.33 = 0.51$ || Add, since both ways cannot happen together. || A1
+~rule Addition of exclusive events
+~check None green: $0.55 \times 0.4 = 0.22$. Then $0.27 + 0.51 + 0.22 = 1$.
+= $0.51$
+?? near(0.45*0.4+0.55*0.6,0.51) and near(0.27+0.51+0.22,1)
+(c) [2] The city links the lights. Ploy now finds both green on $108$ of $300$ days, and each light is green as often as before. Are the lights still independent?
+~plan Compare the new proportion with the product from part (a).
+>> $\dfrac{108}{300} = 0.36$ || Estimate the new joint probability. || A1
+~rule Estimate from trials
+>> It is much more than $0.27$ over many days, so the lights are no longer independent || Compare and conclude. || A1
+~rule Test for independence
+~check The second light is now green on $\dfrac{0.36}{0.45} = 0.8$ of the days when the first is green, not $0.6$.
+= No: $0.36$ is much more than $0.27$
+?? 108/300==0.36 and near(0.36/0.45,0.8)
+@@frq 6 | On-level | Two factories
+Factory A makes $65\%$ of the phones of a company, and Factory B makes the rest. $4\%$ of the phones from A and $10\%$ of those from B have a scratch.
+(a) [2] Find the probability that a phone comes from B and has a scratch.
+~plan Follow the path "B, scratch".
+>> $0.35 \times 0.10$ || $35\%$ of the phones come from B. || M1
+~rule General multiplication rule
+>> $= 0.035$ || Work it out. || A1
+~check Of $1000$ phones, $350$ come from B, and $35$ of these have a scratch.
+= $0.035$
+?? near(0.35*0.1,0.035)
+(b) [2] Find the probability that a phone has a scratch.
+~plan Add the path through A.
+>> $0.65 \times 0.04 + 0.035$ || Both paths end in "scratch". || M1
+~rule Paths of a tree diagram
+>> $= 0.026 + 0.035 = 0.061$ || Add. || A1
+>> [[tree A 0.65 > Scratch 0.04, None 0.96 | B 0.35 > Scratch 0.1, None 0.9 | ends 0.026 0.624 0.035 0.315]] || The first and the third path count.
+~check $0.061$ lies between $4\%$ and $10\%$.
+= $0.061$
+?? near(0.65*0.04+0.035,0.061) and near(0.026+0.624+0.035+0.315,1)
+(c) [2] A phone has a scratch. Find the probability that it comes from B, to $4$ decimal places.
+~plan The scratch is known, so divide by the answer to (b).
+>> $\dfrac{0.035}{0.061}$ || Put the path through B on top. || M1
+~rule Conditional probability rule
+>> $= 0.5738 \; (0.573770\ldots)$ || Work it out and round. || A1
+~check B makes only $35\%$ of the phones but more than half of the scratched ones, because its rate is higher.
+= $0.5738$
+?? near(0.035/0.061,0.573770,1e-5)
+@@frq 7 | On-level | Photo in a row
+$8$ students, $3$ from Grade 9 and $5$ from Grade 10, stand in a row for a photo.
+(a) [1] In how many orders can they stand?
+~plan All eight are used, and the order matters.
+>> $8! = 40\,320$ || Arrange eight people. || A1
+~rule Factorial
+~check It is $8$ times the number for seven people, $5040$.
+= $40\,320$ orders
+?? factorial(8)==40320 and 8*5040==40320
+(b) [3] In how many orders do the $3$ Grade 9 students stand first, before all the others?
+~plan Arrange the two groups one after the other.
+>> Grade 9: $3! = 6$ || Fill the first three places. || M1
+~rule Factorial
+>> Grade 10: $5! = 120$ || Fill the other five places. || M1
+>> $6 \times 120 = 720$ || Each order of one group goes with each order of the other. || A1
+~rule Multiplication principle
+~check Place by place: $3 \times 2 \times 1 \times 5 \times 4 \times 3 \times 2 \times 1$.
+= $720$ orders
+?? factorial(3)*factorial(5)==720
+(c) [2] They stand in a random order. Find the probability of the event in (b), to $4$ decimal places.
+~plan Divide the orders that count by all orders.
+>> $\dfrac{720}{40\,320}$ || Use parts (a) and (b). || M1
+~rule Equally likely outcomes
+>> $= 0.0179 \; (0.017857\ldots)$ || Work it out and round. || A1
+~check The three places of Grade 9 are one of ${}_{8}C_{3} = 56$ groups of places, and $\dfrac{1}{56}$ is the same.
+= $0.0179$
+?? near(720/40320,0.017857,1e-4) and binomial(8,3)==56
+@@frq 8 | On-level | Movie night
+A shelf has $10$ comedies and $6$ action films. Jin takes $4$ films at random.
+(a) [1] How many groups of $4$ films are there?
+~plan The films are taken together, so the order does not matter.
+>> ${}_{16}C_{4} = 1820$ || Choose $4$ of the $16$ films. || A1
+~rule Combinations formula
+~check In order there would be $43\,680$ ways, and each group has $24$ orders.
+= $1820$ groups
+?? binomial(16,4)==1820 and perm(16,4)==43680
+(b) [2] Find the probability that all $4$ are comedies, to $4$ decimal places.
+~plan All four come from the $10$ comedies.
+>> $\dfrac{{}_{10}C_{4}}{{}_{16}C_{4}} = \dfrac{210}{1820}$ || Count the groups with comedies only. || M1
+~rule Equally likely outcomes
+>> $= 0.1154 \; (0.115384\ldots)$ || Work it out and round. || A1
+~check Film by film: $\dfrac{10}{16} \times \dfrac{9}{15} \times \dfrac{8}{14} \times \dfrac{7}{13}$ has the same value.
+= $0.1154$
+?? near(210/1820,0.115384,1e-5) and near(10*9*8*7/(16*15*14*13),0.115384,1e-5)
+(c) [3] Find the probability of $3$ comedies and $1$ action film, to $4$ decimal places.
+~plan Choose from both groups, then multiply.
+>> ${}_{10}C_{3} \times {}_{6}C_{1} = 120 \times 6$ || Every group of comedies goes with every action film. || M1
+~rule Multiplication principle
+>> $\dfrac{720}{1820}$ || Divide by all the groups. || M1
+>> $= 0.3956 \; (0.395604\ldots)$ || Work it out and round. || A1
+~check The most likely mix should be close to $4 \times \dfrac{10}{16} = 2.5$ comedies, and $3$ is close.
+= $0.3956$
+?? near(720/1820,0.395604,1e-5) and binomial(10,3)==120
+@@frq 1,4,5 | Multistage | The new drink
+A café gives $240$ guests a free cup of a new drink and asks if they like it.
+
+| ¦ Likes it ¦ Does not like it ¦ Total
+| Student ¦ $81$ ¦ $27$ ¦ $108$
+| Teacher ¦ $75$ ¦ $57$ ¦ $132$
+| Total ¦ $156$ ¦ $84$ ¦ $240$
+
+(a) [1] Estimate the probability that a guest likes the drink.
+~plan Use the proportion for all the guests.
+>> $\dfrac{156}{240} = 0.65$ || Divide those who like it by all guests. || A1
+~rule Estimate from trials
+~check $\dfrac{84}{240} = 0.35$ is the rest.
+= $0.65$
+?? 156/240==0.65 and 84/240==0.35
+(b) [2] Find the probability that a student likes it. Compare it with (a).
+~plan Use only the row for students.
+>> $\dfrac{81}{108} = 0.75$ || Divide within the row. || A1
+~rule Conditional probability rule
+>> It is greater than $0.65$ || Compare. || A1
+~check Three of four students like it, since $3 \times 27 = 81$.
+= $0.75$, more than $0.65$
+?? 81/108==0.75
+(c) [2] Are "student" and "likes it" independent for these guests? Explain.
+~plan Use the two values from (a) and (b).
+>> $P(\text{likes it} \mid \text{student}) \ne P(\text{likes it})$ || Compare $0.75$ with $0.65$. || M1
+~rule Test for independence
+>> They are not independent. Students like the drink more often || Conclude in context. || A1
+~check For independent events, $0.65 \times 108 \approx 70$ students would like it, not $81$.
+= Not independent
+?? near(0.65*108,70,0.01)
+(d) [2] Two of the $240$ guests are chosen at random for a prize, one after the other. Find the probability that both like the drink, to $4$ decimal places.
+~plan The second guest is chosen from those who are left.
+>> $\dfrac{156}{240} \times \dfrac{155}{239}$ || One guest fewer in both numbers. || M1
+~rule General multiplication rule
+>> $= 0.4215 \; (0.421548\ldots)$ || Multiply and round. || A1
+~check Since the group is large, $0.65^2 = 0.4225$ is almost the same.
+= $0.4215$
+?? near(156*155/(240*239),0.421548,1e-5) and abs(0.65**2-0.4225)<1e-9
+@@frq 2,3,6 | Multistage | Festival tickets
+$1200$ people buy tickets for a festival. $45\%$ come on Saturday, $60\%$ come on Sunday and every person comes on at least one of the days.
+(a) [2] Find the probability that a person comes on both days.
+~plan Everyone comes on at least one day, so "Saturday or Sunday" has probability $1$.
+>> $1 = 0.45 + 0.60 - P(\text{both})$ || Put the values into the rule. || M1
+~rule General addition rule
+>> $P(\text{both}) = 0.05$ || Solve for the overlap. || A1
+~check The sum $1.05$ is $0.05$ too large, because some people are counted twice.
+= $0.05$
+?? near(0.45+0.6-1,0.05)
+(b) [2] Draw a Venn diagram with numbers of people.
+~plan Find $5\%$ of $1200$ for the middle, then fill the rest.
+>> Both: $60$, Saturday only: $540 - 60 = 480$, Sunday only: $720 - 60 = 660$ || Take the overlap away from $540$ and $720$. || M1
+~rule Regions of a Venn diagram
+>> [[venn Saturday Sunday | 480 | 60 | 660 | 0]] || Nobody is outside. || A1
+~check $480 + 60 + 660$ makes $1200$ people.
+= Regions $480$, $60$, $660$ and $0$
+?? 0.45*1200==540 and 0.6*1200==720 and 480+60+660==1200
+(c) [2] $30\%$ of those who come on both days camp, and $8\%$ of the others camp. How many people camp?
+~plan Split the $1200$ people into the two groups.
+>> $0.30 \times 60 = 18$ and $0.08 \times 1140 = 91.2$ || Find the campers in each group. || M1
+~rule General multiplication rule
+>> $18 + 91.2 = 109.2$, so about $109$ people || Add the two groups. || A1
+~check $109.2$ is $9.1\%$ of $1200$, close to $8\%$, because the second group is much larger.
+= About $109$ people
+?? near(0.3*60+0.08*1140,109.2,1e-6) and near(109.2/1200,0.091)
+(d) [2] A person camps. Find the probability that this person comes on both days, to $3$ significant figures.
+~plan The campers are now the whole. Use the values of (c) without rounding.
+>> $\dfrac{18}{109.2}$ || Put the campers of the first group on top. || M1
+~rule Conditional probability rule
+>> $= 0.165 \; (0.164835\ldots)$ || Work it out and round. || A1
+~check Without the condition it was $0.05$, so camping makes "both days" more likely.
+= $0.165$
+?? near(18/109.2,0.164835,1e-5)
+@@frq 7,8 | Multistage | School council
+A council has $12$ members, $7$ from high school and $5$ from middle school.
+(a) [2] In how many ways can they choose a leader and a helper? One person cannot have both jobs.
+~plan The two jobs differ, so the order of the choice matters.
+>> ${}_{12}P_{2} = 12 \times 11$ || First the leader, then the helper. || M1
+~rule Permutations formula | $n = 12$, $r = 2$
+>> $= 132$ || Multiply the two numbers. || A1
+~check There are $66$ pairs of members, and each pair can share the jobs in $2$ ways.
+= $132$ ways
+?? perm(12,2)==132 and binomial(12,2)==66
+(b) [2] In how many ways can they choose a group of $4$ to plan a party?
+~plan All four have the same task, so count groups.
+>> ${}_{12}C_{4} = \dfrac{12 \times 11 \times 10 \times 9}{4 \times 3 \times 2 \times 1}$ || Divide by the orders of the group. || M1
+~rule Combinations formula | $n = 12$, $r = 4$
+>> $= 495$ || Work it out. || A1
+~check In order there are $11\,880$ ways, which is $24 \times 495$.
+= $495$ ways
+?? binomial(12,4)==495 and 24*495==11880
+(c) [3] The group of $4$ is chosen at random. Find the probability that it has at least one member from middle school, to $4$ decimal places.
+~plan Only one case is left out: all four come from high school.
+>> ${}_{7}C_{4} = 35$ || Count the groups with high school members only. || M1
+~rule Combinations formula
+>> $1 - \dfrac{35}{495}$ || Subtract from $1$. || M1
+~rule At least one
+>> $= 0.9293 \; (0.929292\ldots)$ || Work it out and round. || A1
+~check Member by member: $\dfrac{7}{12} \times \dfrac{6}{11} \times \dfrac{5}{10} \times \dfrac49 \approx 0.0707$ for "none".
+= $0.9293$
+?? near(1-35/495,0.929292,1e-5) and near(7*6*5*4/(12*11*10*9),0.0707)

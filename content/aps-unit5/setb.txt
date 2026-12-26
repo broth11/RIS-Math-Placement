@@ -1,0 +1,423 @@
+@@mcq 1 | Exam style
+A game wins with probability $0.3$. You simulate it many times. Which statement is most likely to be true?
+* After $5000$ games, the proportion of wins is close to $0.3$. :: The proportion settles in the long run.
+- After $10$ games, there are exactly $3$ wins. :: Short runs can differ a lot. ::: Took the long run for a promise about $10$ games.
+- After $4$ losses in a row, the next game wins with a probability above $0.3$. :: The game does not remember. ::: Expected a win to be due.
+- After $5000$ games, there are exactly $1500$ wins. :: The count hardly ever fits exactly. ::: Took "close to" for "equal to".
+~plan Look for a statement about a proportion in many trials.
+>> The proportion gets closer to $0.3$ || More trials make it more stable.
+~rule Law of large numbers
+~check $1480$ wins in $5000$ games would give $0.296$, close to $0.3$ but not exact.
+?? near(1480/5000,0.296)
+@@mcq 2 | First step
+Two fair dice are rolled. You want the probability that the two numbers are different. What is the fastest way?
+* Find the probability of equal numbers and subtract it from $1$ :: Only $6$ outcomes to count.
+- List all $30$ outcomes with different numbers :: It works, but it takes long. ::: Did not use the opposite event.
+- Use $\dfrac12$, because they are equal or different :: Two cases need not be equally likely. ::: Took two outcomes as equally likely.
+- Multiply $\dfrac56$ by $\dfrac56$ :: This is "no six" with two dice. ::: Used a product that answers another question.
+~plan Compare the sizes of the event and its opposite. Count the smaller one.
+>> $P(\text{equal}) = \dfrac{6}{36} = \dfrac16$ || Count $1$ and $1$, $2$ and $2$, up to $6$ and $6$.
+~rule Equally likely outcomes
+>> $1 - \dfrac16 = \dfrac56$ || Take the opposite event.
+~rule Complement rule
+~check Whatever the first die shows, $5$ of $6$ numbers on the second die are different.
+?? sum(1 for a in range(1,7) for b in range(1,7) if a!=b)==30
+@@mcq 3 | Exam style
+[[venn Swim Run | 0.31 | 0.24 | 0.27 | 0.18]]
+
+The diagram shows the probabilities for a member of a sports club. What is the probability that a member swims or runs?
+* $0.82$ :: All three regions inside the circles.
+- $0.58$ :: Members who do both belong to "or" as well. ::: Left out the overlap.
+- $1.06$ :: The overlap was counted twice. ::: Added $0.55$ and $0.51$ without subtracting.
+- $0.24$ :: This is "swims and runs". ::: Mixed up "or" and "and".
+~plan Add the regions that lie in at least one circle.
+>> $0.31 + 0.24 + 0.27 = 0.82$ || Each region counts once.
+~rule Regions of a Venn diagram
+~check The rule gives the same: $0.55 + 0.51 - 0.24 = 0.82$.
+?? near(0.31+0.24+0.27,0.82) and near(0.55+0.51-0.24,0.82) and near(0.31+0.24+0.27+0.18,1)
+@@mcq 4 | Conclusion
+Of the people who buy a ticket online, $30\%$ are under $20$. Of the people under $20$ who buy a ticket, $85\%$ buy it online. Which statement is right?
+* $P(\text{online} \mid \text{under } 20) = 0.85$ :: The age group is the condition.
+- $P(\text{under } 20 \mid \text{online}) = 0.85$ :: This one is $0.30$. ::: Swapped the event and the condition.
+- $P(\text{online and under } 20) = 0.85$ :: The $85\%$ are counted within one age group. ::: Read a conditional probability as a joint one.
+- $30\%$ of the people under $20$ buy online. :: It is $85\%$. ::: Read the first sentence in the wrong direction.
+~plan After "of the people..." comes the condition.
+>> "Of the people under $20$": the condition is "under $20$" || Write it after the bar.
+~rule Conditional probability rule
+~check With $300$ online buyers, $90$ are under $20$. These $90$ are $85\%$ of about $106$ young buyers, so both percents can be true.
+?? 0.3*300==90 and near(90/0.85,106,0.01)
+@@mcq 5 | Common mistake
+A basket has $4$ apples and $6$ pears. Two pieces are taken one after the other. In which case are "first is an apple" and "second is an apple" independent?
+* The first piece goes back before the second is taken. :: The basket is the same for both.
+- The first piece does not go back. :: Then $3$ or $4$ apples are left. ::: Did not see that the basket changes.
+- In both cases :: Without putting it back, the first piece changes the chance. ::: Thought that random always means independent.
+- In neither case :: If it goes back, nothing changes. ::: Thought that two draws always affect each other.
+~plan Ask if the first piece changes the basket for the second one.
+>> With putting back: $\dfrac{4}{10}$ both times || Same chance, so independent.
+~rule Test for independence
+~check Without putting back, the second chance is $\dfrac39$ after an apple and $\dfrac49$ after a pear.
+@@mcq 6 | Key idea
+[[tree Sunny 0.6 > Picnic 0.7, None 0.3 | Cloudy 0.4 > Picnic 0.2, None 0.8]]
+
+What does the number $0.2$ in the tree tell you?
+* If it is cloudy, the probability of a picnic is $0.2$. :: It stands behind "cloudy".
+- The probability of a cloudy day with a picnic is $0.2$. :: That is $0.4 \times 0.2 = 0.08$. ::: Took a branch for a whole path.
+- The probability of a picnic is $0.2$. :: Both paths to "picnic" are needed for that. ::: Left out the condition.
+- If there is a picnic, the probability of clouds is $0.2$. :: The condition comes first in the tree. ::: Read the tree from right to left.
+~plan Find the start of the branch. It shows what has already happened.
+>> $P(\text{picnic} \mid \text{cloudy}) = 0.2$ || The branch starts at "cloudy".
+~rule General multiplication rule
+~check The probability of a picnic on any day is $0.42 + 0.08 = 0.5$, a different number.
+?? near(0.6*0.7+0.4*0.2,0.5)
+@@mcq 7 | Common mistake
+A museum has $9$ paintings and hangs $4$ of them in a row. How many ways are there?
+* $3024$ :: $9 \times 8 \times 7 \times 6$.
+- $126$ :: Different orders in the row count as different ways. ::: Used ${}_{9}C_{4}$.
+- $6561$ :: One painting cannot hang in two places. ::: Used $9^4$.
+- $24$ :: This is the number of orders of $4$ chosen paintings. ::: Did not choose the paintings.
+~plan A row has a first and a last place, so the order matters. A painting is used once.
+>> ${}_{9}P_{4} = 9 \times 8 \times 7 \times 6 = 3024$ || Four factors for four places.
+~rule Permutations formula | $n = 9$, $r = 4$
+~check Choose the paintings in $126$ ways, then order them in $24$ ways: $126 \times 24 = 3024$.
+?? perm(9,4)==3024 and binomial(9,4)==126 and 126*24==3024
+@@mcq 8 | Exam style
+A box has $5$ new and $7$ old batteries. Three are taken at random. What is the probability that exactly two are new, to $3$ significant figures?
+* $0.318$ :: $70$ of the $220$ groups.
+- $0.0455$ :: The old battery must be chosen too. ::: Used only ${}_{5}C_{2} = 10$ on top.
+- $0.0530$ :: Top and bottom must both be without order. ::: Divided by ${}_{12}P_{3}$.
+- $0.106$ :: The old battery can come first, second or third. ::: Used only one of three orders.
+~plan Choose two of the $5$ new ones and one of the $7$ old ones.
+>> ${}_{5}C_{2} \times {}_{7}C_{1} = 10 \times 7 = 70$ || Count the groups with two new ones.
+~rule Combinations formula
+>> $\dfrac{70}{{}_{12}C_{3}} = \dfrac{70}{220} = 0.318 \; (0.318181\ldots)$ || Divide by all groups of three.
+~rule Equally likely outcomes
+~check One order has $\dfrac{5}{12} \times \dfrac{4}{11} \times \dfrac{7}{10} = 0.106$, and three orders give $0.318$.
+?? near(70/220,0.318181,1e-5) and near(10/220,0.0455) and near(70/1320,0.0530) and near(140/1320,0.106)
+@@frq 1 | On-level | Buttons that fall
+A button can land with its flat side up or down. In a class, each student drops one button $25$ times. The graph shows the proportion of "flat side up" for all drops together.
+
+[[scatter 0 600 100 0.2 0.7 0.1 | dots 25,0.56 50,0.48 75,0.44 100,0.46 150,0.4 200,0.427 250,0.42 300,0.41 350,0.417 400,0.413 450,0.42 500,0.414 550,0.416 600,0.415 | xl Number of drops | yl Proportion flat side up]]
+
+(a) [2] Describe how the proportion changes.
+~plan Compare the left part of the graph with the right part.
+>> At first the proportion jumps, from $0.56$ down to $0.40$ || Describe the first drops. || A1
+>> After about $300$ drops it stays close to $0.41$ or $0.42$ || Describe the later drops. || A1
+~rule Law of large numbers
+~check One new drop changes a proportion of $25$ drops a lot, but hardly changes one of $600$.
+= It jumps at first and then settles near $0.415$
+?? True
+(b) [1] After $600$ drops, $249$ had the flat side up. Estimate the probability.
+~plan Use all the drops.
+>> $\dfrac{249}{600} = 0.415$ || Divide by the number of drops. || A1
+~rule Estimate from trials
+~check This is the height of the last point.
+= $0.415$
+?? 249/600==0.415
+(c) [2] Nan's own $25$ drops gave $0.56$. Nan says, "Our class made a mistake." Reply.
+~plan Think about how much a proportion can change in $25$ drops.
+>> $0.56$ is $14$ of $25$ drops, and about $10$ were expected || Compare the counts. || A1
+>> A difference of about $4$ in such a small number of drops can happen by chance || Reply to Nan. || R1
+~rule Long-run proportion
+~check $0.415 \times 25 = 10.375$.
+= No mistake is needed; $25$ drops vary a lot
+?? 14/25==0.56 and near(0.415*25,10.375)
+@@frq 2 | On-level | Days until delivery
+The table shows the probability for the number of days until a package comes.
+
+| Days ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$ or more
+| Probability ¦ $0.12$ ¦ $0.33$ ¦ $0.28$ ¦ $0.16$ ¦ $h$
+
+(a) [1] Find $h$.
+~plan All the probabilities together make $1$.
+>> $h = 1 - (0.12 + 0.33 + 0.28 + 0.16) = 0.11$ || Subtract the known values from $1$. || A1
+~rule Probability distribution
+~check $0.89 + 0.11$ is $1$.
+= $h = 0.11$
+?? near(1-0.89,0.11)
+(b) [2] Find the probability that a package comes within $3$ days.
+~plan "Within $3$ days" means $1$, $2$ or $3$ days.
+>> $0.12 + 0.33 + 0.28$ || Add the first three values. || M1
+~rule Addition of exclusive events
+>> $= 0.73$ || Work it out. || A1
+~check The other packages need $4$ days or more: $0.16 + 0.11 = 0.27$.
+= $0.73$
+?? near(0.12+0.33+0.28,0.73) and near(0.27+0.73,1)
+(c) [2] The company sends $2500$ packages. How many do you expect to need $4$ days or more?
+~plan Find the probability first, then use the long run.
+>> $0.16 + 0.11 = 0.27$ || Add the last two values. || M1
+~rule Addition of exclusive events
+>> $0.27 \times 2500 = 675$ || Take this proportion of the packages. || A1
+~rule Long-run proportion
+~check A quarter of $2500$ is $625$, and $27\%$ is a little more.
+= $675$ packages
+?? near(0.27*2500,675)
+@@frq 3 | On-level | Two problems with a car
+For used cars at a dealer, $P(\text{scratch}) = 0.42$, $P(\text{worn tires}) = 0.25$ and $P(\text{scratch or worn tires}) = 0.52$.
+(a) [2] Find the probability that a car has both problems.
+~plan Three of the four numbers in the addition rule are known.
+>> $0.52 = 0.42 + 0.25 - P(\text{both})$ || Put the values into the rule. || M1
+~rule General addition rule
+>> $P(\text{both}) = 0.15$ || Solve for the overlap. || A1
+~check It is less than both $0.42$ and $0.25$, as an overlap must be.
+= $0.15$
+?? near(0.42+0.25-0.52,0.15)
+(b) [2] Draw a Venn diagram.
+~plan Fill the overlap from (a), then the two sides, then the outside.
+>> Scratch only: $0.27$, tires only: $0.10$, neither: $0.48$ || Subtract $0.15$ from each event, and $0.52$ from $1$. || M1
+~rule Regions of a Venn diagram
+>> [[venn Scratch Tires | 0.27 | 0.15 | 0.1 | 0.48]] || Write in the probabilities. || A1
+~check $0.27 + 0.15 + 0.10 + 0.48$ is $1$.
+= Regions $0.27$, $0.15$, $0.10$ and $0.48$
+?? near(0.27+0.15+0.10+0.48,1) and near(0.42-0.15,0.27) and near(0.25-0.15,0.1)
+(c) [2] A buyer accepts at most one of the two problems. Find the probability that a car is fine for this buyer.
+~plan "At most one" leaves out only the overlap.
+>> $1 - 0.15$ || Take the opposite of "both". || M1
+~rule Complement rule
+>> $= 0.85$ || Work it out. || A1
+~check Adding the other three regions gives $0.27 + 0.10 + 0.48 = 0.85$.
+= $0.85$
+?? near(0.27+0.10+0.48,0.85)
+@@frq 4 | On-level | Subjects and homework
+A school asks $180$ students which homework they do first.
+
+| ¦ Math ¦ English ¦ Science ¦ Total
+| Grade 8 ¦ $42$ ¦ $30$ ¦ $12$ ¦ $84$
+| Grade 9 ¦ $33$ ¦ $27$ ¦ $36$ ¦ $96$
+| Total ¦ $75$ ¦ $57$ ¦ $48$ ¦ $180$
+
+(a) [2] Find $P(\text{Math} \mid \text{Grade 8})$ and say what it means.
+~plan Grade 8 is the condition, so use its row.
+>> $\dfrac{42}{84} = 0.5$ || Divide by the row total. || A1
+~rule Conditional probability rule
+>> Half of the Grade 8 students do Math first || Say it in context. || A1
+~check The other two values of the row, $30$ and $12$, also add to $42$.
+= $0.5$: half of the Grade 8 students do Math first
+?? 42/84==0.5
+(b) [2] Find $P(\text{Grade 9} \mid \text{Science})$.
+~plan Science is the condition now, so use its column.
+>> $\dfrac{36}{48}$ || Divide by the column total. || M1
+~rule Conditional probability rule
+>> $= 0.75$ || Work it out. || A1
+~check The other $12$ of the $48$ students are in Grade 8.
+= $0.75$
+?? 36/48==0.75
+(c) [2] A student does not do Math first. Find the probability that this student is in Grade 9, to $3$ significant figures.
+~plan The new whole is English and Science together.
+>> $\dfrac{27 + 36}{57 + 48} = \dfrac{63}{105}$ || Add the two columns. || M1
+~rule Conditional probability rule
+>> $= 0.600$ || Work it out. The value is exact. || A1
+~check In Grade 8 there are $30 + 12 = 42$ such students, and $\dfrac{42}{105} = 0.4$.
+= $0.600$
+?? 63/105==0.6 and 42/105==0.4
+@@frq 5 | Advanced | A chain of steps
+A robot does a job in steps. Each step works with probability $0.97$, independently of the others.
+(a) [2] A job has $10$ steps. Find the probability that all of them work, to $4$ decimal places.
+~plan All steps must work, one after another.
+>> $0.97^{10}$ || Multiply ten equal probabilities. || M1
+~rule Multiplication of independent events
+>> $= 0.7374 \; (0.737424\ldots)$ || Work it out and round. || A1
+~check The expected number of failed steps is $0.3$, so most jobs should be fine.
+= $0.7374$
+?? near(0.97**10,0.737424,1e-5)
+(b) [3] What is the greatest number of steps for which the job works with a probability of at least $0.5$?
+~plan Each step makes the probability smaller. Find where it falls below one half.
+>> $0.97^n \ge 0.5$ || Let $n$ be the number of steps. || M1
+~rule Multiplication of independent events
+>> $0.97^{22} = 0.5117$ and $0.97^{23} = 0.4963$ || Try values on the calculator. || M1
+>> $n = 22$ || Take the last value that is at least $0.5$. || A1
+~check With logarithms, $\dfrac{\ln 0.5}{\ln 0.97} \approx 22.8$, and $22$ is the whole number below.
+= $22$ steps
+?? near(0.97**22,0.5117) and near(0.97**23,0.4963)
+(c) [2] Engineers find that a failed step often makes the next step fail too. Is the answer in (a) then still right? Explain.
+~plan Ask which rule part (a) needs.
+>> The steps are not independent, so multiplying $0.97$ ten times is not right || Name the condition that fails. || R1
+~rule Test for independence
+>> A conditional probability is needed for each step: the chance that it works if the steps before it worked || Say what to use. || A1
+~rule General multiplication rule
+~check In the extreme case all steps work or fail together, and the job works with probability $0.97$.
+= No, the steps are not independent
+?? True
+@@frq 6 | On-level | Two doctors
+A clinic has two doctors. $55\%$ of the patients see Dr. Lin, the others see Dr. Suda. $12\%$ of Dr. Lin's patients and $20\%$ of Dr. Suda's patients come back within a week.
+(a) [2] Draw a tree diagram.
+~plan First branch: the doctor. Second branch: does the patient come back?
+>> Dr. Suda: $0.45$. Not back: $0.88$ and $0.80$ || Each pair of branches makes $1$. || M1
+~rule Complement rule
+>> [[tree Lin 0.55 > Back 0.12, Not_back 0.88 | Suda 0.45 > Back 0.2, Not_back 0.8]] || Write the values on the branches. || A1
+~check The second branches differ, so "doctor" and "back" are not independent.
+= A tree with $0.55, 0.45$, then $0.12, 0.88$ and $0.20, 0.80$
+?? near(1-0.55,0.45) and near(1-0.12,0.88)
+(b) [2] Find the probability that a patient comes back within a week.
+~plan Two paths end in "back".
+>> $0.55 \times 0.12 + 0.45 \times 0.20$ || Multiply along the paths and add. || M1
+~rule Paths of a tree diagram
+>> $= 0.066 + 0.09 = 0.156$ || Work it out. || A1
+~check The mean of $12\%$ and $20\%$ is $16\%$. The result is a bit less, since Dr. Lin has more patients.
+= $0.156$
+?? near(0.55*0.12+0.45*0.2,0.156)
+(c) [2] A patient comes back. Find the probability that this patient saw Dr. Lin, to $3$ significant figures.
+~plan "Back" is known. Take the share of Dr. Lin's path.
+>> $\dfrac{0.066}{0.156}$ || Divide the path by the answer to (b). || M1
+~rule Conditional probability rule
+>> $= 0.423 \; (0.423076\ldots)$ || Work it out and round. || A1
+~check It is lower than $0.55$, because Dr. Lin's patients come back less often.
+= $0.423$
+?? near(0.066/0.156,0.423076,1e-5)
+@@frq 7 | On-level | Lockers and codes
+A locker has a code of $3$ different letters from the $8$ letters A to H.
+(a) [2] How many codes are there?
+~plan The letters are different and their order matters.
+>> ${}_{8}P_{3} = 8 \times 7 \times 6$ || One letter fewer for each place. || M1
+~rule Permutations formula | $n = 8$, $r = 3$
+>> $= 336$ || Multiply the three numbers. || A1
+~check If letters could repeat, there would be $8^3 = 512$ codes, which is more.
+= $336$ codes
+?? perm(8,3)==336 and 8**3==512
+(b) [2] How many of the codes begin with A or B?
+~plan Fill the first place with one of two letters, then the others.
+>> $2 \times 7 \times 6$ || Seven letters are left for the second place. || M1
+~rule Multiplication principle
+>> $= 84$ || Multiply. || A1
+~check Two of the $8$ letters are allowed in the first place, and $\dfrac28$ of $336$ is $84$.
+= $84$ codes
+?? 2*7*6==84 and 336/4==84
+(c) [2] You know that the code uses A, C and H, but not the order. You try three different codes. Find the probability that you open the locker.
+~plan Count the orders of three known letters.
+>> $3! = 6$ possible codes || Arrange A, C and H. || M1
+~rule Factorial
+>> $\dfrac36 = 0.5$ || You try three of the six. || A1
+~rule Equally likely outcomes
+~check The six codes are ACH, AHC, CAH, CHA, HAC and HCA.
+= $0.5$
+?? factorial(3)==6
+@@frq 8 | On-level | Team for a quiz
+$9$ students want to take part in a quiz, $4$ boys and $5$ girls. A team of $3$ is chosen at random.
+(a) [1] How many teams are possible?
+~plan A team is a group without an order.
+>> ${}_{9}C_{3} = 84$ || Choose $3$ of the $9$ students. || A1
+~rule Combinations formula
+~check $\dfrac{9 \times 8 \times 7}{3!} = \dfrac{504}{6}$.
+= $84$ teams
+?? binomial(9,3)==84
+(b) [2] Find the probability that the team has only girls, to $4$ decimal places.
+~plan All three must come from the $5$ girls.
+>> $\dfrac{{}_{5}C_{3}}{84} = \dfrac{10}{84}$ || Count the teams with girls only. || M1
+~rule Equally likely outcomes
+>> $= 0.1190 \; (0.119047\ldots)$ || Work it out and round. || A1
+~check Student by student: $\dfrac59 \times \dfrac48 \times \dfrac37 = \dfrac{60}{504}$, the same value.
+= $0.1190$
+?? near(10/84,0.119047,1e-5) and near(60/504,0.119047,1e-5)
+(c) [3] Find the probability that the team has more boys than girls, to $4$ decimal places.
+~plan This means $2$ boys and $1$ girl, or $3$ boys.
+>> ${}_{4}C_{2} \times 5 + {}_{4}C_{3} = 30 + 4 = 34$ || Count the teams of both kinds and add. || M1
+~rule Combinations formula
+>> $\dfrac{34}{84}$ || Divide by all the teams. || M1
+~rule Equally likely outcomes
+>> $= 0.4048 \; (0.404761\ldots)$ || Work it out and round. || A1
+~check Teams with more girls: ${}_{5}C_{2} \times 4 + 10 = 50$, and $34 + 50 = 84$.
+= $0.4048$
+?? near(34/84,0.404761,1e-5) and binomial(5,2)*4+10==50 and 34+50==84
+@@frq 1,2,5 | Multistage | A wheel at the fair
+A wheel has $20$ equal parts: $1$ gold, $4$ silver and $15$ white. The spins are independent.
+(a) [2] Find the probability of gold or silver in one spin.
+~plan The parts are equal, so count them.
+>> $\dfrac{1}{20} + \dfrac{4}{20}$ || One part cannot be gold and silver. || M1
+~rule Addition of exclusive events
+>> $= \dfrac{5}{20} = 0.25$ || Add the parts. || A1
+~check White has $\dfrac{15}{20} = 0.75$, the rest.
+= $0.25$
+?? 5/20==0.25
+(b) [2] Find the probability that three spins in a row are all white, to $4$ decimal places.
+~plan "All" with independent spins: multiply.
+>> $0.75^3$ || Use the probability of white three times. || M1
+~rule Multiplication of independent events
+>> $= 0.4219 \; (0.421875)$ || Work it out and round. || A1
+~check As a fraction it is $\dfrac{27}{64}$, a little less than one half.
+= $0.4219$
+?? near(0.75**3,0.421875,1e-6)
+(c) [2] Find the probability of at least one gold or silver in three spins, to $4$ decimal places.
+~plan The opposite is "all white".
+>> $1 - 0.421875$ || Use the unrounded value from (b). || M1
+~rule At least one
+>> $= 0.5781 \; (0.578125)$ || Subtract and round. || A1
+~check Exactly one such spin has probability $3 \times 0.25 \times 0.75^2 \approx 0.4219$, and more than one adds $0.15625$.
+= $0.5781$
+?? near(1-0.75**3,0.578125,1e-6) and near(3*0.25*0.75**2,0.4219) and near(3*0.25**2*0.75+0.25**3,0.15625)
+(d) [2] In one evening the wheel is spun $480$ times, and gold comes $39$ times. The expected number is $24$. In a simulation of a fair wheel, $39$ or more gold results came in $2$ of $1000$ trials. What do you conclude?
+~plan See how often a fair wheel gives such a result.
+>> $\dfrac{2}{1000} = 0.002$, far below $5\%$ || Find the proportion of trials. || A1
+~rule Simulation
+>> There is convincing evidence that gold comes more often than $\dfrac{1}{20}$ of the time on this wheel || Conclude in context. || A1
+~rule Statistically significant
+~check $\dfrac{39}{480} \approx 0.081$, compared with $0.05$.
+= Convincing evidence that the wheel gives gold too often
+?? near(1-bcdf(480,0.05,38),0.0026,0.6) and near(39/480,0.081,0.01) and 480*0.05==24
+@@frq 3,4,6 | Multistage | Glasses and screens
+In a town, $62\%$ of the people work with a computer. $45\%$ of these people wear glasses. Of the people who do not work with a computer, $30\%$ wear glasses.
+(a) [2] Find the probability that a person works with a computer and wears glasses.
+~plan Take $45\%$ of the first group.
+>> $0.62 \times 0.45$ || Multiply along the path. || M1
+~rule General multiplication rule
+>> $= 0.279$ || Work it out. || A1
+~check A bit less than half of $0.62$, so a value a bit below $0.31$ fits.
+= $0.279$
+?? near(0.62*0.45,0.279)
+(b) [2] Find the probability that a person wears glasses.
+~plan Add the people with glasses from the second group.
+>> $0.279 + 0.38 \times 0.30$ || The second group has $38\%$ of the people. || M1
+~rule Paths of a tree diagram
+>> $= 0.279 + 0.114 = 0.393$ || Add the two paths. || A1
+~check The value is between $30\%$ and $45\%$.
+= $0.393$
+?? near(0.279+0.38*0.3,0.393)
+(c) [2] Show the four regions in a Venn diagram.
+~plan Use the joint probability from (a) for the overlap.
+>> Computer only: $0.341$, glasses only: $0.114$, neither: $0.266$ || Use $0.62 - 0.279$, part (b) and $0.38 - 0.114$. || M1
+~rule Regions of a Venn diagram
+>> [[venn Computer Glasses | 0.341 | 0.279 | 0.114 | 0.266]] || Write in the probabilities. || A1
+~check The glasses circle has $0.279 + 0.114$, the answer to (b).
+= Regions $0.341$, $0.279$, $0.114$ and $0.266$
+?? near(0.62-0.279,0.341) and near(0.38-0.114,0.266) and near(0.341+0.279+0.114+0.266,1)
+(d) [2] A person wears glasses. Find the probability that this person works with a computer, to $3$ significant figures.
+~plan The glasses circle is the new whole.
+>> $\dfrac{0.279}{0.393}$ || Divide the overlap by the circle. || M1
+~rule Conditional probability rule
+>> $= 0.710 \; (0.709923\ldots)$ || Work it out and round. || A1
+~check It is higher than $0.62$, because glasses are more common in the first group.
+= $0.710$
+?? near(0.279/0.393,0.709923,1e-5)
+@@frq 7,8 | Multistage | A music show
+$14$ songs are ready for a school show, $9$ in English and $5$ in Thai.
+(a) [2] The show has a first, a second and a third song. In how many ways can these three be chosen from the $14$?
+~plan The places are different, so the order matters.
+>> ${}_{14}P_{3} = 14 \times 13 \times 12$ || Fill three places. || M1
+~rule Permutations formula | $n = 14$, $r = 3$
+>> $= 2184$ || Multiply the three numbers. || A1
+~check As groups there are $364$, and each group has $6$ orders.
+= $2184$ ways
+?? perm(14,3)==2184 and binomial(14,3)==364
+(b) [2] The teacher chooses $3$ songs for a recording, in no special order. In how many ways can $2$ English songs and $1$ Thai song be chosen?
+~plan Choose from each language, then multiply.
+>> ${}_{9}C_{2} \times {}_{5}C_{1} = 36 \times 5$ || Each English pair goes with each Thai song. || M1
+~rule Combinations formula
+>> $= 180$ || Work it out. || A1
+~check This is less than all $364$ groups, and more than a third of them, since most songs are in English.
+= $180$ ways
+?? binomial(9,2)*5==180
+(c) [2] The $3$ songs are chosen at random. Find the probability of $2$ English songs and $1$ Thai song, to $4$ decimal places.
+~plan Divide the groups from (b) by all groups of three.
+>> $\dfrac{180}{364}$ || All groups: ${}_{14}C_{3} = 364$. || M1
+~rule Equally likely outcomes
+>> $= 0.4945 \; (0.494505\ldots)$ || Work it out and round. || A1
+~check With orders: $3 \times \dfrac{9}{14} \times \dfrac{8}{13} \times \dfrac{5}{12}$ has the same value.
+= $0.4945$
+?? near(180/364,0.494505,1e-5) and near(3*9*8*5/(14*13*12),0.494505,1e-5)
+(d) [2] Find the probability that the $3$ songs are not all in the same language, to $4$ decimal places.
+~plan The opposite has two cases: all English or all Thai.
+>> $\dfrac{{}_{9}C_{3} + {}_{5}C_{3}}{364} = \dfrac{84 + 10}{364} = \dfrac{94}{364}$ || Count the groups with one language. || M1
+~rule Addition of exclusive events
+>> $1 - \dfrac{94}{364} = 0.7418 \; (0.741758\ldots)$ || Take the opposite and round. || A1
+~rule Counting the opposite
+~check Two English and one Thai: $180$. One English and two Thai: $90$. Together $\dfrac{270}{364}$.
+= $0.7418$
+?? near(270/364,0.741758,1e-5) and 9*binomial(5,2)==90 and 84+10+270==364

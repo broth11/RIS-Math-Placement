@@ -517,9 +517,10 @@ function areaModel(src) {
 // "T C | 16 | 11 | 15 | 8": names, left only, both, right only, neither
 function venn(src) {
   const [names, a, b, c, d] = src.split('|').map(s => s.trim()), [A, B] = names.split(' ').map(n => n.replace(/_/g, ' '));
-  return svg(360, 210, `Venn diagram. ${A} only: ${a}. ${A} and ${B}: ${b}. ${B} only: ${c}. Neither: ${d}.`,
+  const out = n => Math.min(30, Math.max(0, wide(n) * .6 - 22));      // a long name moves out, away from its circle
+  return stat(360, 210, `Venn diagram. ${A} only: ${a}. ${A} and ${B}: ${b}. ${B} only: ${c}. Neither: ${d}.`,
     `<rect class="fg-r" x="2" y="2" width="356" height="206" rx="6"/><circle class="fg-o" cx="140" cy="108" r="72"/><circle class="fg-o" cx="220" cy="108" r="72"/>
-     ${txt(82, 40, A, 'fg-v')}${txt(278, 40, B, 'fg-v')}${txt(108, 114, a, 'fg-n')}${txt(180, 114, b, 'fg-n')}${txt(252, 114, c, 'fg-n')}${txt(334, 194, d, 'fg-n')}`);
+     ${txt(82 - out(A), 40, A, 'fg-v')}${txt(278 + out(B), 40, B, 'fg-v')}${txt(108, 114, a, 'fg-n')}${txt(180, 114, b, 'fg-n')}${txt(252, 114, c, 'fg-n')}${txt(Math.min(334, 350 - wide(d) * .6), 194, d, 'fg-n')}`);
 }
 // "B 5/9 > B 4/8, G 4/8 | G 4/9 > B 5/8, G 3/8"
 function tree(src) {
@@ -532,14 +533,14 @@ function tree(src) {
   k = 0;
   // The probability sits above the middle of its branch.
   const arm = (x, y, X2, y2, p) => `<path class="fg-ax" d="M${x} ${y}L${X2} ${y2}"/>${txt((x + X2) / 2, (y + y2) / 2 + (y2 <= y ? -8 : 18), p, 'fg-l')}`;
-  const name = s => isTex(s) ? s : s.replace(/_/g, ' '), room = L => Math.max(18, ...L.map(s => s.length > 1 ? wide(name(s)) * 1.12 : 0));
+  const name = s => s.split(/(\$[^$]+\$)/).map((b, i) => i % 2 ? b : b.replace(/_/g, ' ')).join(''), room = L => Math.max(18, ...L.map(s => s.length > 1 ? wide(name(s)) * 1.12 : 0));
   const w1 = room(T.map(t => t[0][0])), w2 = room(T.flatMap(t => t[1].map(l => l[0]))), x1 = f1(154 + w1), x2 = f1(x1 + 130), right = x2 + 7 + w2;
   T.forEach(([[n, p], L], i) => {
     const y = Y(mids[i]);
     g += arm(10, H / 2, 140, y, p) + txt(146 + w1 / 2, y + 5, name(n), 'fg-n');
     L.forEach(([m, q]) => { g += arm(x1, y, x2, Y(k), q) + txt(x2 + 7 + w2 / 2, Y(k) + 5, name(m), 'fg-n') + (ends ? txt(right + 16, Y(k) + 5, name(ends[k]), 'fg-l', 'start') : ''); k++; say.push(`${name(n)} (${p}) then ${name(m)} (${q})`); });
   });
-  return svg(f1(right + 18 + (ends ? Math.max(...ends.map(wide)) + 12 : 0)), H, `Tree diagram: ${say.join('; ')}.`, g);
+  return stat(f1(right + 18 + (ends ? Math.max(...ends.map(wide)) + 12 : 0)), H, `Tree diagram: ${say.join('; ')}.`, g);
 }
 // "mean sd | low high", where oo means no limit
 function normal(src) {

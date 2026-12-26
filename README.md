@@ -12,7 +12,7 @@ Practice for students preparing for an RIS math placement test. Students pick th
 | IB MAA HL | Math 10 Accelerated (Units 1 to 6) | Practice only |
 | IB MAI HL | The skills in Math 10 Accelerated Units 1 to 4 and 6 that its placement test or the course itself uses, including all the probability distributions, and Inverse of a rational function from Math 10 Regular | Practice only |
 | AP Calculus AB or BC | AP Precalculus Units 1 to 3 (polynomial and rational functions, 17 skills; exponential and logarithmic functions, 15 skills; trigonometric and polar functions, 15 skills) and 5 more placement-test skills (laws of sines and cosines, vectors, partial fractions, complex division, difference quotient) | Practice only: 5 multiple choice and 4 written questions a skill |
-| AP Statistics | Statistics & Data Science, the course that follows Math Medic's Intro to Statistics Units 1 to 6 (39 skills when complete; every question is original) | Practice only: 5 multiple choice and 4 written questions a skill |
+| AP Statistics | Statistics & Data Science, the course that follows Math Medic's Intro to Statistics Units 1 to 6 (39 skills; every question is original) | Practice only: 5 multiple choice and 4 written questions a skill |
 
 Which units each class sees is set in `COURSES` at the top of `docs/js/app.js`.
 
