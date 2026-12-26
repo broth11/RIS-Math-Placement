@@ -1,0 +1,24 @@
+{
+ "plan": 5, "title": "Equations with fractions", "source": "r1 page 3, Common mistake question",
+ "mistake": "Multiplying the fractions by 15 but not the integer term 2, which gives 3x + 2 = 5x and x = 1.",
+ "scenes": [
+  {"scene": "the equation", "shows": ["\\dfrac{x}{5} + 2 = \\dfrac{x}{3}"], "caption": "Find the least common denominator.",
+   "say": ["Here we have an equation with fractions. The denominators are five and three.", "The least common denominator is fifteen, so we can multiply both sides by fifteen to eliminate the fractions."]},
+  {"scene": "multiply both sides", "shows": ["15\\left(\\dfrac{x}{5} + 2\\right) = 15\\left(\\dfrac{x}{3}\\right)"], "caption": "Multiply both sides by $15$.",
+   "say": ["First, let's wrap each side in parentheses,", "and now we can multiply both sides by fifteen."]},
+  {"scene": "distribute", "shows": ["15 \\cdot \\dfrac{x}{5} + 15 \\cdot 2 = 15 \\cdot \\dfrac{x}{3}", "3x + 30 = 5x"], "caption": "Multiply every term, even the integer.",
+   "say": ["The Distributive Property says that fifteen multiplies every term on the left-hand side.", "Fifteen times x over five is three x,", "and fifteen times two is thirty.", "A common mistake is to leave the two as it is, because it is not a fraction. It is still a term, so we multiply it by fifteen.", "On the right-hand side, fifteen times x over three is five x."]},
+  {"scene": "subtract 3x", "shows": ["-3x \\text{ below both sides}", "30 = 2x"], "caption": "Subtract $3x$ from both sides.",
+   "say": ["Now that we have no fractions, let's subtract three x from both sides of the equation,", "and thirty is equal to two x."]},
+  {"scene": "divide by 2", "shows": ["\\dfrac{30}{2} = \\dfrac{2x}{2}", "x = 15"], "caption": "Divide both sides by $2$.",
+   "say": ["Two is multiplying x, so we divide both sides by two,", "and we get x equals fifteen."]},
+  {"scene": "graph both sides", "shows": ["y = \\dfrac{x}{5} + 2", "y = \\dfrac{x}{3}"], "caption": "Graph the left-hand and right-hand sides.",
+   "say": ["Let's check with a graph of the original equation.", "Here's the left-hand side,", "and here's the right-hand side."]},
+  {"scene": "where they intersect", "shows": ["x = 15"], "caption": "The two sides are equal at $x = 15$.",
+   "say": ["They intersect at x equals fifteen, where both sides are equal to five. This verifies that x equals fifteen is a solution."]},
+  {"scene": "takeaways",
+   "say": ["So remember.", "We find the least common denominator of all of the fractions.", "Then we multiply every term on both sides by it,", "including the terms that are not fractions."]}
+ ],
+ "takeaways": ["Find the least common denominator (LCD).", "Multiply every term on both sides by the LCD.", "Include the terms that are not fractions."],
+ "check": "x = 15: 15/5 + 2 = 5 and 15/3 = 5. The mistake gives x = 1: 1/5 + 2 is not 1/3"
+}

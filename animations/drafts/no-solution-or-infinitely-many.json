@@ -1,0 +1,26 @@
+{
+ "plan": 4, "title": "Equations with no solution or infinitely many", "source": "new example",
+ "mistake": "Interpreting 0 = 5 or 0 = 0 as x = 0. The variable is gone, so the statement itself is true or false.",
+ "scenes": [
+  {"scene": "first equation", "shows": ["3(x + 2) = 3x + 11"], "caption": "Solve for $x$.",
+   "say": ["We want to solve for x, and notice that x is on both sides of the equation."]},
+  {"scene": "distribute", "shows": ["3x + 6 = 3x + 11"], "caption": "Distribute the $3$.",
+   "say": ["First, we distribute the three. Three times x is three x, and three times two is six."]},
+  {"scene": "subtract 3x and 6", "shows": ["-3x \\text{ below both sides}", "6 = 11", "-6 \\text{ below both sides}", "0 = 5"], "caption": "Subtract $3x$, then $6$, from both sides.",
+   "say": ["Let's subtract three x from both sides of the equation. The x terms cancel on both sides,", "and we have six equals eleven.", "If we also subtract six from both sides, we have zero equals five."]},
+  {"scene": "a false statement", "shows": ["0 = 5", "\\text{no solution}"], "caption": "A false statement: no solution.",
+   "say": ["This does not mean that x equals zero. There is no x left in the equation.", "Zero equals five is a false statement for every value of x. Therefore, the equation has no solution."]},
+  {"scene": "graph the first equation", "shows": ["y = 3(x + 2)", "y = 3x + 11"], "caption": "Parallel lines never intersect.",
+   "say": ["Let's graph the two sides of the original equation.", "Here's the left-hand side,", "and here's the right-hand side.", "The lines are parallel, so they never intersect. This verifies that there is no solution."]},
+  {"scene": "second equation", "shows": ["3(x + 2) = 3x + 6", "3x + 6 = 3x + 6"], "caption": "Change the constant to $6$.",
+   "say": ["Now let's change the eleven to a six, and distribute the three again.", "The left-hand side and the right-hand side are identical."]},
+  {"scene": "a true statement", "shows": ["-3x \\text{ below both sides}", "6 = 6", "-6 \\text{ below both sides}", "0 = 0"], "caption": "Always true: infinitely many solutions.",
+   "say": ["When we subtract three x, and subtract six, from both sides, we have zero equals zero.", "This is a true statement for every value of x. Therefore, the equation has infinitely many solutions.", "We call this equation an identity."]},
+  {"scene": "graph the second equation", "shows": ["y = 3(x + 2)", "y = 3x + 6"], "caption": "Both sides are the same line.",
+   "say": ["On the graph, the two sides are the same line, so they are equal at every value of x."]},
+  {"scene": "takeaways",
+   "say": ["So remember.", "When the variable cancels, we look at the statement that is left.", "A false statement means that there is no solution,", "and a statement that is always true means that there are infinitely many solutions."]}
+ ],
+ "takeaways": ["Variable cancels: is the statement true?", "False statement: no solution.", "Always true: infinitely many solutions."],
+ "check": "3(x + 2) = 3x + 6 for every x, so it never equals 3x + 11 and always equals 3x + 6. At x = 0: 6 and 11, not equal"
+}
