@@ -8,7 +8,7 @@ The parts of each animation are stored apart, so that one can change without the
 | `drafts/<skill>.json` | Scripts written before their picture exists. Read them in [drafts/README.md](drafts/README.md). |
 | `scripts/<skill>.json` | The spoken words, line by line. `from` and `to` are the seconds of the animation that play while a line is spoken. |
 | `pictures/<skill>/script.js` | The animation itself: equations, graphs, captions, takeaways and their times. `pictures/engine/` draws all of them. |
-| `voices/<voice tool>/<voice>/<skill>.mp3` | A recording of the script. The `.json` beside it gives the second at which each line starts. |
+| `voices/<voice tool>/<voice>/<skill>.mp3` | An approved recording of the script. Drafts are kept outside this repository, because Git keeps every version of a file for good. The `.json` beside it gives the second at which each line starts. |
 
 **To record with a new voice tool,** add a folder beside `voices/kokoro/`. It needs only the files in `scripts/`. Save one mp3 and one timing file for each voice and skill. The scripts and pictures stay as they are, because a picture waits until its line has been spoken.
 
@@ -20,8 +20,8 @@ The parts of each animation are stored apart, so that one can change without the
 
 | Skill | Script and voices | Status |
 |---|---|---|
-| `variables-both-sides` | Yes | Draft, in review |
-| `root-equations` | Yes | Draft, in review |
+| `variables-both-sides` | Script | Draft, in review |
+| `root-equations` | Script | Draft, in review |
 | `rational-equations` | Not yet | Silent, no takeaways yet |
 | `pentagon-area` | Not yet | Silent, no takeaways yet |
 | `polar-rose` | Not yet | Silent, no takeaways yet |
