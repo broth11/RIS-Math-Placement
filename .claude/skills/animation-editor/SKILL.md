@@ -30,8 +30,10 @@ Line ids are `s<scene>l<line>`, counted from 1. Keys of `caps`: `c<n>` caption, 
 
 **animate**: build the silent animation of a script. Do `save` first if there are edits. Then follow `/mnt/project-files/animations/skill-kit/README.md` and `/mnt/project-files/animations/editor/README.md`: write `script.js`, `meta.json` and the narration file from the draft, build, look at frames of every scene in both themes, run `prep.py` without a sound folder, and update the editor artifact in patch mode. Add the skill to `SKILLS` in `/mnt/project-files/animations/store.py`, run it and push. Only solving equations, 2D area and polar graphs have an approved picture style: for anything else, stop and say so.
 
-**edit**: work in the edits of a draft that has an animation, as "Working his edits in" of the editor's README says. If the draft has voices, record the changed lines too.
+**edit**: work in the edits of a draft that has an animation, as "Working his edits in" of the editor's README says. If the draft has a voice, record the changed lines too, with Michael only. An older Heart recording is dropped until Michael is approved again.
 
-**record**: record Michael and Heart for a draft whose animation the teacher has edited. Follow `/mnt/project-files/animations/narration/README.md`, compare the sound with the script, then update the editor. Recordings stay out of this repository until the teacher approves them.
+**record**: record Michael, and only Michael, for a draft whose animation the teacher has edited. Work in open edits first. Follow `/mnt/project-files/animations/narration/README.md`, compare the sound with the script, then update the editor. Recordings stay out of this repository until the teacher approves them.
 
-If `/mnt/project-files/animations` is missing, `animate`, `edit` and `record` cannot run: set `failed` and say so.
+**heart**: record Heart for a draft whose Michael recording is approved. First check that `edits/<draft>-r<rev>` has the status `ok`. If not, set `failed` and say that Michael needs approval first. Record the same script with Heart, run `prep.py` with `VOICES=michael,heart` and the same `REV`, so that the approval stays, and update the editor. Then add Michael to that skill in `APPROVED` in `store.py`, run it with the sound folder and push. Heart goes into the repository only when the teacher says that Heart is approved.
+
+If `/mnt/project-files/animations` is missing, `animate`, `edit`, `record` and `heart` cannot run: set `failed` and say so.
