@@ -1050,22 +1050,22 @@ $P$ is $(-3, 8)$ and $Q$ is $(5, 2)$.
 %% sketch
 (a) [3] Find the distance from $(-2, -1)$ to $(4, 2)$. Give an exact answer and a value to $3$ significant figures.
 ~plan Find the two legs from the coordinates, then keep the root exact before rounding.
+>> [[plot -4 7 -3 4 | grid | seg -2,-1 4,2 cc | slope -2,-1 4,2]] || Draw the right triangle. The distance is its hypotenuse, and the legs are $6$ and $3$.
 >> Distance $= \sqrt{(4 - (-2))^2 + (2 - (-1))^2} = \sqrt{6^2 + 3^2}$ || Put the two points in. || M1
 ~rule Distance formula | from $(-2, -1)$ to $(4, 2)$
 >> Distance $= \sqrt{45} = \sqrt{9 \times 5} = 3\sqrt{5}$ || Take out the square factor, $9$. || A1
 ~rule Product of roots | $a = 9$ and $b = 5$
 >> Distance $= 6.71 \; (6.7082\ldots)$ || Work out the decimal and round to $3$ figures. || A1
->> [[plot -4 7 -3 4 | grid | seg -2,-1 4,2 cc | slope -2,-1 4,2]]
 ~check The answer must lie between the longer leg, $6$, and the two legs together, $9$.
 = $3\sqrt{5} \approx 6.71$
 ?? sqrt(45)==3*sqrt(5) and near(sqrt(45),6.71)
 (b) [3] $M(3, -2)$ is the midpoint of $CD$. $C$ is $(7, 1)$. Find $D$.
 ~plan The midpoint is known and one end is missing, so write a mean for each coordinate and solve.
+>> [[plot -4 10 -7 3 | grid | seg 3,-2 7,1 cc | guide 3,-2 -1,-5 -o | tag 3,-2 se M(3, −2) | tag 7,1 nw C(7, 1) | tag -1,-5 w D(x, y)]] || $D$ is as far from $M$ as $C$ is, on the other side.
 >> $\dfrac{7 + x}{2} = 3$ and $\dfrac{1 + y}{2} = -2$ || Let $D$ be $(x, y)$ and write one equation for each coordinate. || M1
 ~rule Midpoint formula | $C(7, 1)$ and the middle $(3, -2)$
 >> $7 + x = 6$, so $x = -1$ || Multiply by $2$, then subtract $7$. || A1
 >> $1 + y = -4$, so $y = -5$ and $D$ is $(-1, -5)$ || Multiply by $2$, then subtract $1$. || A1
->> [[plot -4 10 -7 3 | grid | seg -1,-5 7,1 cc | pt 3,-2 se M(3, −2) | tag 7,1 ne C(7, 1) | tag -1,-5 sw D(−1, −5)]]
 ~check From $C$ to $M$ is $4$ left and $3$ down. The same step again reaches $(-1, -5)$.
 = $(-1, -5)$
 ?? R(7-1,2)==3 and R(1-5,2)==-2

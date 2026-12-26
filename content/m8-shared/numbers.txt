@@ -310,7 +310,7 @@ A rectangle is $24$ cm long and $10$ cm wide.
 
 (a) [2] Find the length of its diagonal.
 ~plan The diagonal cuts the rectangle into two right triangles, with the sides as legs.
->> [[geo auto | poly 0,0 24,0 24,10 0,10 | side 24,0 0,0 24 cm | side 24,10 24,0 10 cm | dash 0,0 24,10 | side 0,0 24,10 d]]
+>> [[geo auto | plain 0,0 24,0 24,10 0,10 | poly 0,0 24,0 24,10 | rt 24,0 0,0 24,10 | side 24,0 0,0 24 cm | side 24,10 24,0 10 cm | side 0,0 24,10 d]] || Use the shaded triangle. Its right angle is at the corner, so $d$ is the hypotenuse.
 >> $d^2 = 24^2 + 10^2 = 676$ || Let $d$ be the length of the diagonal, the hypotenuse of a right triangle. || M1
 ~rule Pythagorean theorem | $a = 24$, $b = 10$
 >> $d = 26$ cm || Take the square root. || A1

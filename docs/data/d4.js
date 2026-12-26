@@ -1528,6 +1528,10 @@ window.UNITS.d4={
          "p": "Find each side length and add them."
         },
         {
+         "f": "[[plot -1 10 -1 9 | grid | poly 0,0 8,0 8,3 5,3 5,7 0,7 | name 4,0.3 8 | name 7.6,1.3 3 | name 6.5,3.3 3 | name 5.4,4.8 4 | name 2.5,7.3 5 | name 0.4,3.3 7]]",
+         "c": "Plot the corners in order, join them, and write each length on its side."
+        },
+        {
          "w": "$8 + 3 + 3 + 4 + 5 + 7$",
          "r": "Subtract coordinates for each side.",
          "m": "M1"
@@ -1560,6 +1564,10 @@ window.UNITS.d4={
          "p": "Cut it into two rectangles."
         },
         {
+         "f": "[[plot -1 10 -1 9 | grid | poly 0,0 8,0 8,3 5,3 5,7 0,7 | seg 0,3 5,3 | name 4,1.3 8 × 3 | name 2.5,4.8 5 × 4]]",
+         "c": "Cut along $y = 3$, where the shape gets narrower. The top part goes from $3$ up to $7$, so it is $4$ m high."
+        },
+        {
          "w": "Bottom part $8 \\times 3 = 24$",
          "r": "The wide lower rectangle.",
          "m": "M1"
@@ -1581,10 +1589,6 @@ window.UNITS.d4={
           ]
          ],
          "y": "Parts that do not overlap cover the shape once each."
-        },
-        {
-         "f": "[[plot -1 10 -1 9 | grid | poly 0,0 8,0 8,3 5,3 5,7 0,7]]",
-         "c": "A cut along $y = 3$ gives the two rectangles."
         },
         {
          "k": "A full $8 \\times 7$ box, $56$, less the missing $3 \\times 4$ gives $44$."

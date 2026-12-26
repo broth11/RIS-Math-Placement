@@ -1204,8 +1204,8 @@ window.UNITS.e7={
          "p": "The diagonal cuts the rectangle into two right triangles, with the sides as legs."
         },
         {
-         "f": "[[geo auto | poly 0,0 24,0 24,10 0,10 | side 24,0 0,0 24 cm | side 24,10 24,0 10 cm | dash 0,0 24,10 | side 0,0 24,10 d]]",
-         "c": ""
+         "f": "[[geo auto | plain 0,0 24,0 24,10 0,10 | poly 0,0 24,0 24,10 | rt 24,0 0,0 24,10 | side 24,0 0,0 24 cm | side 24,10 24,0 10 cm | side 0,0 24,10 d]]",
+         "c": "Use the shaded triangle. Its right angle is at the corner, so $d$ is the hypotenuse."
         },
         {
          "w": "$d^2 = 24^2 + 10^2 = 676$",

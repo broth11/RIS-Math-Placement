@@ -4693,6 +4693,10 @@ window.UNITS.r2={
          "p": "Find the two legs from the coordinates, then keep the root exact before rounding."
         },
         {
+         "f": "[[plot -4 7 -3 4 | grid | seg -2,-1 4,2 cc | slope -2,-1 4,2]]",
+         "c": "Draw the right triangle. The distance is its hypotenuse, and the legs are $6$ and $3$."
+        },
+        {
          "w": "Distance $= \\sqrt{(4 - (-2))^2 + (2 - (-1))^2} = \\sqrt{6^2 + 3^2}$",
          "r": "Put the two points in.",
          "m": "M1",
@@ -4724,10 +4728,6 @@ window.UNITS.r2={
          "m": "A1"
         },
         {
-         "f": "[[plot -4 7 -3 4 | grid | seg -2,-1 4,2 cc | slope -2,-1 4,2]]",
-         "c": ""
-        },
-        {
          "k": "The answer must lie between the longer leg, $6$, and the two legs together, $9$."
         }
        ],
@@ -4740,6 +4740,10 @@ window.UNITS.r2={
        "sol": [
         {
          "p": "The midpoint is known and one end is missing, so write a mean for each coordinate and solve."
+        },
+        {
+         "f": "[[plot -4 10 -7 3 | grid | seg 3,-2 7,1 cc | guide 3,-2 -1,-5 -o | tag 3,-2 se M(3, −2) | tag 7,1 nw C(7, 1) | tag -1,-5 w D(x, y)]]",
+         "c": "$D$ is as far from $M$ as $C$ is, on the other side."
         },
         {
          "w": "$\\dfrac{7 + x}{2} = 3$ and $\\dfrac{1 + y}{2} = -2$",
@@ -4763,10 +4767,6 @@ window.UNITS.r2={
          "w": "$1 + y = -4$, so $y = -5$ and $D$ is $(-1, -5)$",
          "r": "Multiply by $2$, then subtract $1$.",
          "m": "A1"
-        },
-        {
-         "f": "[[plot -4 10 -7 3 | grid | seg -1,-5 7,1 cc | pt 3,-2 se M(3, −2) | tag 7,1 ne C(7, 1) | tag -1,-5 sw D(−1, −5)]]",
-         "c": ""
         },
         {
          "k": "From $C$ to $M$ is $4$ left and $3$ down. The same step again reaches $(-1, -5)$."

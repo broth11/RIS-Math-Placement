@@ -15,7 +15,7 @@ Include a supporting diagram wherever it helps, in the question and in the solut
 1. **Show the step that a picture explains.** Good places are the right triangle inside a solid, the intercepts on a graph, the shaded area under a normal curve, the overlap of two inequalities, or two similar shapes side by side.
 2. **Add what was found.** Do not repeat the question's diagram unless something new is marked on it.
 3. **For "sketch" or "draw" questions, always show the finished drawing,** with the features that earn marks labeled.
-4. **Put it where it is used.** It goes beside the step it supports, or last if it confirms the answer.
+4. **Put it where it is used.** It goes just before the first step that reads from it, or last only if it confirms the answer. Draw each addition (a cut line, a right triangle, a diagonal, a length just found) at the step that uses it, so a two-stage solution may have two diagrams. Say in the caption what was added and why.
 5. **Give it a caption only if the caption says something the steps do not.**
 
 ## Accuracy

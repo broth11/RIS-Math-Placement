@@ -1064,8 +1064,8 @@ window.UNITS.f10={
          "p": "The diagonal cuts the rectangle into two right triangles, with the sides as legs."
         },
         {
-         "f": "[[geo auto | poly 0,0 24,0 24,10 0,10 | side 24,0 0,0 24 cm | side 24,10 24,0 10 cm | dash 0,0 24,10 | side 0,0 24,10 d]]",
-         "c": ""
+         "f": "[[geo auto | plain 0,0 24,0 24,10 0,10 | poly 0,0 24,0 24,10 | rt 24,0 0,0 24,10 | side 24,0 0,0 24 cm | side 24,10 24,0 10 cm | side 0,0 24,10 d]]",
+         "c": "Use the shaded triangle. Its right angle is at the corner, so $d$ is the hypotenuse."
         },
         {
          "w": "$d^2 = 24^2 + 10^2 = 676$",
@@ -1134,8 +1134,8 @@ window.UNITS.f10={
          "p": "Work in two right triangles. Let $d$ be the diagonal of the base and $D$ be the long diagonal of the box."
         },
         {
-         "f": "[[geo auto | poly 0,0 3.606,0 3.606,6 | rt 3.606,0 0,0 3.606,6 | side 3.606,0 0,0 d = √13 cm | side 3.606,6 3.606,0 6 cm | side 0,0 3.606,6 D]]",
-         "c": "The base diagonal d makes a right angle with the 6 cm edge, and D is the hypotenuse."
+         "f": "[[solid box 5 4 7 | w 2 cm | d 3 cm | h 6 cm | bd d]]",
+         "c": "First triangle: draw $d$ across the base. Its legs are the $2$ cm and $3$ cm edges."
         },
         {
          "w": "Base diagonal $d^2 = 2^2 + 3^2 = 13$",
@@ -1149,6 +1149,10 @@ window.UNITS.f10={
           ]
          ],
          "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
+        },
+        {
+         "f": "[[geo auto | poly 0,0 3.606,0 3.606,6 | rt 3.606,0 0,0 3.606,6 | side 3.606,0 0,0 d = √13 cm | side 3.606,6 3.606,0 6 cm | side 0,0 3.606,6 D]]",
+         "c": "Second triangle: $d$ makes a right angle with the $6$ cm edge, and $D$ is the hypotenuse."
         },
         {
          "w": "$D^2 = 13 + 6^2 = 49$",
