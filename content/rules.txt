@@ -21,6 +21,19 @@ Standard form of a line | $Ax + By = C$ | Both variables sit on one side, so put
 Vertical and horizontal lines | $x = c$ is vertical, and $y = c$ is horizontal | On $x = c$ every point has the same $x$-value and any height. On $y = c$ the height never changes.
 Absolute value graph | $y = a|x - h| + k$ has vertex $(h, k)$ | The bars are smallest, $0$, when $x = h$, and there $y = k$.
 Points on a circle | a point is on a circle when its distance from the center equals the radius | A circle is made of all the points at one fixed distance from its center.
+Equation of a circle | $(x - h)^2 + (y - k)^2 = r^2$ has center $(h, k)$ and radius $r$ | It says that the distance from $(x, y)$ to the center is $r$, with both sides squared.
+Tangent and radius | a tangent to a circle is perpendicular to the radius at the point of contact | The radius to that point is the shortest path from the center to the line, and the shortest path meets a line at a right angle.
+Two tangents from a point | the two tangents from a point outside a circle have equal lengths | The two right triangles share a hypotenuse and have equal radii, so they are congruent.
+Perpendicular bisector | the line through the midpoint of $AB$ at a right angle to $AB$; its points are the points equally far from $A$ and $B$ | Folding along this line puts $A$ on $B$, so every point of the fold is as far from one as from the other.
+Distance from a point to a line | the length of the perpendicular segment from the point to the line | Any other path to the line is the hypotenuse of a right triangle with this segment as a leg, so it is longer.
+Parallelogram properties | opposite sides are equal and parallel, opposite angles are equal, and the diagonals bisect each other | One diagonal cuts it into two congruent triangles.
+Diagonals of a quadrilateral | bisect each other: parallelogram; also equal: rectangle; also perpendicular: rhombus; all three: square | Each extra property makes the four small triangles more alike.
+Area from perpendicular diagonals | $A = \dfrac12 d_1 d_2$ for a rhombus or a kite | The shape fills half of the rectangle that has sides $d_1$ and $d_2$.
+Distance in three dimensions | $d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}$ | It is the Pythagorean theorem used twice: first across the floor, then up.
+Midpoint in three dimensions | $M = \left(\dfrac{x_1 + x_2}{2}, \dfrac{y_1 + y_2}{2}, \dfrac{z_1 + z_2}{2}\right)$ | The middle is halfway in each of the three directions.
+Cone surface area | $S = \pi r^2 + \pi r l$, where $l$ is the slant height | The curved part opens into a sector with radius $l$ and arc $2\pi r$, and its area is $\pi r l$.
+Sphere surface area | $S = 4\pi r^2$ | It is the same as the area of four circles with the radius of the sphere.
+Angle between a line and a plane | the angle between the line and its projection (its shadow straight below) on the plane | Of all the angles between the line and lines of the plane, this one is the smallest.
 Parallelogram test | if both pairs of opposite sides are parallel, the shape is a parallelogram | This is what the word parallelogram means: a four-sided shape whose opposite sides run the same way.
 Rectangle test | a parallelogram with one right angle is a rectangle | Opposite angles of a parallelogram are equal and neighbors add to $180^\circ$, so all four become $90^\circ$.
 Points on one line | equal slopes through a shared point put all the points on one line | Leaving the shared point with the same steepness, both pieces follow the same path.

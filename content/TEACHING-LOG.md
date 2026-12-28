@@ -120,3 +120,4 @@ Rule: no question may rely on another. Every question stem on the site was read,
 | 2026-12-28 | Math 9 Accelerated Unit 5, Univariate Statistics (new unit) | 116 | Plan, named rules and a second check in every solution; shares questions with Math 9 Regular Unit 8, with new box plot, comparison and multistage questions |
 | 2026-12-28 | Math 9 Accelerated Unit 6, Probability (new unit) | 138 | Plan, named rules and a second check in every solution; shares questions with Math 9 Regular Unit 9 and Math 10 Regular Unit 8, with new three-set Venn and repeated trials questions |
 | 2026-12-28 | Math 9 Accelerated Unit 7, Triangle Trigonometry (new unit) | 160 | Plan, named rules and a second check in every solution; new pages on the altitude to the hypotenuse and on regular polygons, and three new rules |
+| 2026-12-28 | Unit 8 Geometry and 3D Trigonometry (Math 9 Accelerated) | 161 | 14 skills and Tests A and B; graphs drawn with equal scales so circles are round |

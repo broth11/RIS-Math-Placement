@@ -1,0 +1,394 @@
+@@take 1 | m9r-unit2 b: m7
+@@take 2 | m9r-unit2 b: m6
+@@mcq 3 | Conclusion
+Which point is on the perpendicular bisector of the segment from $(2, 0)$ to $(10, 0)$?
+
+[[plot -2 14 -6 6 | grid | seg 2,0 10,0 cc]]
+* $(6, -3)$ :: It is $5$ from each end.
+- $(8, 0)$ :: It is $6$ from one end and $2$ from the other. ::: Used the length of the segment.
+- $(4, 3)$ :: $4$ is half of the length, not the middle. ::: Halved the length only.
+- $(2, 6)$ :: It is straight above one end. ::: Swapped the coordinates.
+~plan The segment is horizontal, so its perpendicular bisector is a vertical line through the middle.
+>> The middle of $2$ and $10$ is $6$ || So the line is $x = 6$.
+~rule Perpendicular bisector | the line $x = 6$
+>> $(6, -3)$ has $x = 6$ || Points below the segment count too.
+~check $\sqrt{4^2 + 3^2} = 5$ to both ends.
+?? 16+9==25
+@@mcq 4 | Conclusion
+How far apart are the parallel lines $y = -x$ and $y = -x + 6$?
+
+[[plot -6 10 -4 8 | grid | line -1,0 | line -1,6]]
+* $3\sqrt2$ :: Go from $(0, 0)$ at a right angle to $(3, 3)$.
+- $6$ :: This is the vertical gap. ::: Subtracted the intercepts.
+- $3$ :: This is only the step to the right. ::: Measured in one direction.
+- $6\sqrt2$ :: This is the length between the intercepts of the second line. ::: Measured along a line.
+~plan Start at the origin and go perpendicular to the lines until you reach the second one.
+>> The perpendicular through $(0, 0)$ is $y = x$ || Slope $1$ goes with slope $-1$.
+~rule Perpendicular lines | $1 \times (-1) = -1$
+>> $x = -x + 6$ gives $(3, 3)$ || Where it meets the second line.
+>> $\sqrt{3^2 + 3^2} = 3\sqrt2$ || Measure from the origin.
+~rule Distance formula | $(0, 0)$ and $(3, 3)$
+~check $3\sqrt2 \approx 4.24$ is shorter than the vertical gap of $6$.
+?? near(3*sqrt(2),4.243)
+@@mcq 5 | Key idea
+What is the equation of this circle?
+
+[[plot -7 9 -8 4 | grid | fn -2+sqrt(9-(x-1)^2) ; -2 4 | fn -2-sqrt(9-(x-1)^2) ; -2 4 | pt 1,-2 ne center]]
+* $(x - 1)^2 + (y + 2)^2 = 9$ :: Center $(1, -2)$ and radius $3$.
+- $(x + 1)^2 + (y - 2)^2 = 9$ :: This circle has the center $(-1, 2)$. ::: Copied the signs of the center.
+- $(x - 1)^2 + (y + 2)^2 = 3$ :: The right side is $r^2$. ::: Did not square the radius.
+- $(x - 1)^2 + (y + 2)^2 = 36$ :: $6$ is the diameter. ::: Used the diameter.
+~plan Read the center, then count the squares from it to the circle.
+>> center $(1, -2)$, radius $3$ || From $(1, -2)$ to $(4, -2)$.
+>> $(x - 1)^2 + (y - (-2))^2 = 3^2$ || Put them in the general form.
+~rule Equation of a circle | $h = 1$, $k = -2$, $r = 3$
+~check The top of the circle is $(1, 1)$: $0 + 3^2 = 9$.
+?? (1+2)**2==9
+@@mcq 6 | First step
+$PA$ and $PB$ are tangents from $P$ to a circle. $PA = 4x - 5$ and $PB = 2x + 9$. What is the length of $PA$?
+
+[[geo auto 280 190 | circ 0,0 3 | seg 1.268,2.719 7.099,0 | seg 1.268,-2.719 7.099,0 | dot 1.268,2.719 | dot 1.268,-2.719 | dot 7.099,0 | tag 1.268,2.719 n A | tag 1.268,-2.719 s B | tag 7.099,0 e P | name 5.6,1.9 4x − 5 | name 5.6,-1.9 2x + 9]]
+* $23$ :: $x = 7$, and $4 \times 7 - 5 = 23$.
+- $7$ :: This is $x$, not the length. ::: Stopped one step early.
+- $46$ :: This is $PA + PB$. ::: Added the two tangents.
+- $14$ :: This is $2x$. ::: Did not finish the solution.
+~plan The two tangents from one point have equal lengths. Write this as an equation.
+>> $4x - 5 = 2x + 9$, so $x = 7$ || $2x = 14$.
+~rule Two tangents from a point | $PA = PB$
+>> $PA = 4(7) - 5 = 23$ || Put $x$ back in.
+~check $PB = 2(7) + 9 = 23$ as well.
+?? 4*7-5==23 and 2*7+9==23
+@@take 7 | m8r-unit3 b: m1
+@@take 8 | m8r-unit3 b: m4
+@@mcq 9 | First step
+In a parallelogram, one angle is four times as large as the angle next to it. What are the angles?
+* $36^\circ$ and $144^\circ$ :: They are in the ratio $1 : 4$ and make $180^\circ$.
+- $45^\circ$ and $180^\circ$ :: An angle of $180^\circ$ is a straight line. ::: Divided $180^\circ$ by $4$.
+- $72^\circ$ and $288^\circ$ :: These two make $360^\circ$, not $180^\circ$. ::: Used the sum of all four angles.
+- $18^\circ$ and $72^\circ$ :: These two make $90^\circ$. ::: Used complementary angles.
+~plan Neighboring angles of a parallelogram are between parallel sides, so they are supplementary.
+>> $x + 4x = 180$ || Let $x$ be the smaller angle in degrees.
+~rule Same-side interior angles | $x$ and $4x$
+>> $x = 36$, so the angles are $36^\circ$ and $144^\circ$ || $180 \div 5 = 36$.
+~check All four angles: $2(36 + 144) = 360$.
+?? 36+144==180 and 4*36==144
+@@take 10 | m8r-unit3 b: m3
+@@mcq 11 | Conclusion
+A circle fits exactly inside a square with side $10$ cm. What is the area between them?
+
+[[geo auto 180 180 | poly 0,0 10,0 10,10 0,10 | circ 5,5 5 | side 10,0 0,0 10 cm]]
+* $21.5$ cm² :: $100 - 25\pi$.
+- $78.5$ cm² :: This is the circle itself. ::: Forgot to subtract.
+- $68.6$ cm² :: This subtracts the circumference from the area. ::: Used $2\pi r$ in place of $\pi r^2$.
+- $214$ cm² :: This uses a radius of $10$. ::: Took the diameter as the radius.
+~plan Take the circle away from the square. The diameter is the side of the square.
+>> square $100$, circle $\pi(5^2) \approx 78.5$ || The radius is $5$.
+~rule Area of a circle | $r = 5$
+>> $100 - 78.5 = 21.5$ || The four corners.
+~check The four corners are a little more than a fifth of the square, which looks right.
+?? near(100-25*pi,21.46)
+@@mcq 12 | Key idea
+What is the midpoint of $(-3, 4, 1)$ and $(5, 0, 7)$?
+* $(1, 2, 4)$ :: The means are $\dfrac22$, $\dfrac42$ and $\dfrac82$.
+- $(4, -2, 3)$ :: These are half of the changes. ::: Subtracted in place of adding.
+- $(2, 4, 8)$ :: These are the sums. ::: Did not halve.
+- $(4, 2, 4)$ :: $-3 + 5$ is $2$, not $8$. ::: Lost the negative sign.
+~plan Add the coordinates in each direction and halve.
+>> $\left(\dfrac{-3 + 5}{2}, \dfrac{4 + 0}{2}, \dfrac{1 + 7}{2}\right)$ || One mean for each coordinate.
+~rule Midpoint in three dimensions | $(-3, 4, 1)$ and $(5, 0, 7)$
+>> $(1, 2, 4)$ || Work out each one.
+~check From the first point to the middle is $(+4, -2, +3)$, and the same step again leads to $(5, 0, 7)$.
+?? -3+8==5 and 4-4==0 and 1+6==7
+@@take 13 | m8r-unit8 b: m4
+@@take 14 | m10r-unit4 b: m7
+@@take 1 | m9r-unit2 b: f9
+@@frq 2 | On-level | Build a rhombus
+$ABCD$ is a parallelogram with $A(-4, 1)$, $B(2, 3)$ and $D(-2, 7)$.
+
+[[plot -8 8 -1 11 | grid | seg -4,1 2,3 cc | seg -4,1 -2,7 cc | tag -4,1 sw A | tag 2,3 se B | tag -2,7 nw D]]
+(a) [2] Find the coordinates of $C$.
+~plan $DC$ is the same step as $AB$.
+>> From $A$ to $B$: right $6$ and up $2$ || Subtract the coordinates. || M1
+~rule Parallelogram properties | $DC$ is equal and parallel to $AB$
+>> $C(-2 + 6, 7 + 2) = C(4, 9)$ || Take this step from $D$. || A1
+>> [[plot -8 8 -1 11 | grid | poly -4,1 2,3 4,9 -2,7 | tag -4,1 sw A | tag 2,3 se B | tag 4,9 ne C | tag -2,7 nw D]]
+~check $AC$ and $BD$ have the same midpoint, $(0, 5)$.
+= $C(4, 9)$
+?? (-4+4)/2==(2-2)/2 and (1+9)/2==(3+7)/2
+(b) [3] Show that $ABCD$ is a rhombus but not a square.
+~plan Compare two neighboring sides, first their lengths and then their slopes.
+>> $AB = \sqrt{36 + 4}$ and $AD = \sqrt{4 + 36}$, both $\sqrt{40}$ || Equal neighboring sides. || M1
+~rule Distance formula | $AB$ and $AD$
+>> A parallelogram with equal neighboring sides is a rhombus || All four sides are $\sqrt{40}$. || A1
+~rule Quadrilateral names | rhombus
+>> slopes $\dfrac13$ and $3$, with the product $1$, not $-1$ || So there is no right angle. || A1
+~rule Perpendicular lines | $AB$ and $AD$
+~check The diagonals are different: $AC^2 = 64 + 64 = 128$ and $BD^2 = 16 + 16 = 32$.
+= $AB = AD$, but $AB$ and $AD$ are not perpendicular (AG)
+?? 64+64==128 and 16+16==32
+@@frq 3 | On-level | A new fire station
+On a map in kilometers, two villages are at $A(-2, -1)$ and $B(4, 7)$. A fire station has to be equally far from both.
+
+[[plot -6 10 -3 9 | grid | pt -2,-1 sw A | pt 4,7 ne B]]
+(a) [3] Find the equation of the line on which the station has to be.
+~plan All points equally far from $A$ and $B$ are on the perpendicular bisector of $AB$.
+>> midpoint $(1, 3)$ || Take the means. || A1
+~rule Midpoint formula | $(-2, -1)$ and $(4, 7)$
+>> slope of $AB$: $\dfrac86 = \dfrac43$, so the slope is $-\dfrac34$ || Opposite reciprocal. || M1
+~rule Perpendicular bisector | through $(1, 3)$, slope $-\dfrac34$
+>> $y - 3 = -\dfrac34(x - 1)$ || Put in the midpoint. || A1
+~rule Point-slope form | $(1, 3)$, slope $-\dfrac34$
+~check $(5, 0)$ is on the line. It is $\sqrt{50}$ from $A$ and $\sqrt{50}$ from $B$.
+= $y - 3 = -\dfrac34(x - 1)$
+?? 3-R(3,4)*4==0 and 49+1==1+49
+(b) [3] The station is built on a road along the $y$-axis. Find its position and its distance from each village.
+~plan On the $y$-axis $x = 0$. Put this in the equation from (a).
+>> $y - 3 = -\dfrac34(0 - 1)$, so the station is at $(0, 3.75)$ || $3 + 0.75$. || A1
+~rule Intercepts | $x = 0$ on the $y$-axis
+>> $\sqrt{(0 + 2)^2 + (3.75 + 1)^2}$ || From $A$ to the station. || M1
+~rule Distance formula | $(-2, -1)$ and $(0, 3.75)$
+>> $5.15$ km || $\sqrt{26.5625}$. || A1
+>> [[plot -6 10 -3 9 | grid | line -0.75,3.75 | seg -2,-1 0,3.75 | seg 4,7 0,3.75 | pt -2,-1 sw A | pt 4,7 ne B | pt 0,3.75 w station]]
+~check From $B$: $\sqrt{4^2 + 3.25^2} = \sqrt{26.5625}$ too.
+= $(0, 3.75)$, $5.15$ km
+?? 4+4.75**2==26.5625 and 16+3.25**2==26.5625
+@@frq 4 | On-level | The nearest point
+$P$ is $(5, 6)$ and the line $L$ is $y = -\dfrac12 x + 1$.
+
+[[plot -5 11 -3 9 | grid | line -0.5,1 | pt 5,6 ne P | name -2.3,2.8 L]]
+(a) [2] Find the equation of the line through $P$ perpendicular to $L$.
+~plan Take the opposite reciprocal of the slope of $L$, and then use $P$.
+>> slope $2$ || The slope of $L$ is $-\dfrac12$. || M1
+~rule Perpendicular lines | $-\dfrac12 \times 2 = -1$
+>> $y - 6 = 2(x - 5)$, or $y = 2x - 4$ || Put in $P$. || A1
+~rule Point-slope form | $(5, 6)$, slope $2$
+~check $2 \times 5 - 4 = 6$, the height of $P$.
+= $y = 2x - 4$
+?? 2*5-4==6
+(b) [3] Find the distance from $P$ to $L$ in simplest radical form.
+~plan Find where the two lines meet, then measure from $P$.
+>> $2x - 4 = -\dfrac12 x + 1$, so $x = 2$ and $y = 0$ || $2.5x = 5$. || M1
+~rule Intersections | $L$ and the perpendicular
+>> $\sqrt{(5 - 2)^2 + (6 - 0)^2} = \sqrt{45}$ || From $P$ to $(2, 0)$. || M1
+~rule Distance from a point to a line | the path ends at $(2, 0)$
+>> $3\sqrt5$ || $45 = 9 \times 5$. || A1
+>> [[plot -5 11 -3 9 | grid | line -0.5,1 | seg 5,6 2,0 cc | pt 5,6 ne P | pt 2,0 sw (2, 0)]]
+~check The point $(0, 1)$ of $L$ is $\sqrt{25 + 25} = \sqrt{50}$ away, a little farther.
+= $3\sqrt5$
+?? 25+25>45 and -R(1,2)*2+1==0
+@@frq 5 | On-level | Center and one point
+A circle has the center $(-2, 5)$ and goes through $(2, 8)$.
+
+[[plot -12 8 -2 13 | grid | pt -2,5 sw center | pt 2,8 ne]]
+(a) [3] Find the equation of the circle.
+~plan The radius is the distance between the two points.
+>> $4^2 + 3^2$ || The square of the radius: right $4$ and up $3$. || M1
+~rule Distance formula | $(-2, 5)$ and $(2, 8)$
+>> $25$ || $16 + 9$. || A1
+>> $(x + 2)^2 + (y - 5)^2 = 25$ || Put in the center. || A1
+~rule Equation of a circle | $h = -2$, $k = 5$, $r^2 = 25$
+>> [[plot -12 8 -2 13 | grid | fn 5+sqrt(25-(x+2)^2) ; -7 3 | fn 5-sqrt(25-(x+2)^2) ; -7 3 | seg -2,5 2,8 | pt -2,5 sw center | pt 2,8 ne]]
+~check $(3, 5)$ is $5$ to the right of the center, and it fits the equation.
+= $(x + 2)^2 + (y - 5)^2 = 25$
+?? 16+9==25
+(b) [2] Find where the circle meets the $y$-axis. Give exact values.
+~plan On the $y$-axis $x = 0$. Solve for $y$.
+>> $4 + (y - 5)^2 = 25$, so $(y - 5)^2 = 21$ || Put $x = 0$. || M1
+~rule Intercepts | $x = 0$ on the $y$-axis
+>> $\left(0, 5 + \sqrt{21}\right)$ and $\left(0, 5 - \sqrt{21}\right)$ || Both square roots count. || A1
+~check The values are about $9.58$ and $0.42$, and the graph shows the same.
+= $\left(0, 5 \pm \sqrt{21}\right)$
+?? near(5+sqrt(21),9.583) and near(5-sqrt(21),0.417,0.01)
+@@frq 6 | On-level | A round pond
+A round pond has a radius of $9$ m. A person stands at $P$, $6$ m from the nearest point of the edge.
+
+[[geo auto 300 230 | circ 0,0 9 | seg 0,0 5.4,7.2 | seg 5.4,7.2 15,0 | seg 0,0 15,0 | dot 0,0 | dot 15,0 | dot 5.4,7.2 | tag 0,0 w O | tag 15,0 e P | tag 5.4,7.2 ne T | side 0,0 5.4,7.2 9 | tag 12,0 s 6]]
+(a) [3] $PT$ is a line of sight that just touches the edge of the pond. Find its length.
+~plan Find $OP$ first. Then use the right triangle with the radius $OT$.
+>> $OP = 9 + 6 = 15$ m || The radius and the distance to the edge. || A1
+>> $PT = \sqrt{15^2 - 9^2}$ || The angle at $T$ is $90^\circ$. || M1
+~rule Tangent and radius | $OT \perp PT$
+>> $12$ m || $\sqrt{144}$. || A1
+~rule Pythagorean theorem | hypotenuse $15$, leg $9$
+~check $9$, $12$, $15$ is three times $3$, $4$, $5$.
+= $12$ m
+?? 225-81==144
+(b) [3] Find the angle between the two lines of sight that touch the pond.
+~plan $OP$ cuts this angle in half. Find the half in the right triangle.
+>> $\sin(OPT) = \dfrac{9}{15}$ || Opposite over hypotenuse. || M1
+~rule Sine ratio | opposite $9$, hypotenuse $15$
+>> $OPT \approx 36.87^\circ$ || Inverse sine. || A1
+>> $73.7^\circ$ || Double it, because the figure is symmetrical. || A1
+~check With the tangent ratio the half is $\tan^{-1}\left(\dfrac{9}{12}\right) \approx 36.87^\circ$ as well.
+= $73.7^\circ$
+?? near(2*deg(asin(R(9,15))),73.74) and near(deg(atan(R(9,12))),36.87)
+@@take 7 | m8r-unit3 b: f1
+@@take 8 | m8r-unit3 b: f4
+@@frq 9 | On-level | Angles and diagonals
+$WXYZ$ is a parallelogram and its diagonals cross at $O$. The angles at $W$ and $Y$ are $(5x - 20)^\circ$ and $(2x + 40)^\circ$.
+
+[[geo auto 280 190 | poly 0,0 9,0 10.042,5.909 1.042,5.909 | seg 0,0 10.042,5.909 | seg 9,0 1.042,5.909 | name 0.2,-0.7 W | tag 9,0 se X | tag 10.042,5.909 ne Y | tag 1.042,5.909 nw Z | tag 5.021,2.955 s O]]
+(a) [3] Find $x$ and the angles at $W$ and $X$.
+~plan $W$ and $Y$ are opposite angles. $W$ and $X$ are neighbors.
+>> $5x - 20 = 2x + 40$ || Opposite angles are equal. || M1
+~rule Parallelogram properties | $W = Y$
+>> $x = 20$ || $3x = 60$. || A1
+>> $W = 80^\circ$ and $X = 180^\circ - 80^\circ = 100^\circ$ || Neighbors are supplementary. || A1
+~rule Same-side interior angles | $W$ and $X$
+~check The angle at $Y$ is $2 \times 20 + 40 = 80$ degrees, the same as at $W$.
+= $x = 20$, $W = 80^\circ$, $X = 100^\circ$
+?? 5*20-20==80 and 2*20+40==80
+(b) [2] $WO = 2a + 1$ and $WY = 5a - 4$, in centimeters. Find $WY$.
+~plan $O$ is the midpoint of the diagonal $WY$.
+>> $5a - 4 = 2(2a + 1)$, so $a = 6$ || The whole is twice the half. || M1
+~rule Parallelogram properties | the diagonals bisect each other
+>> $WY = 26$ cm || $5 \times 6 - 4$. || A1
+~check $WO = 2 \times 6 + 1 = 13$, half of $26$.
+= $26$ cm
+?? 5*6-4==26 and 2*13==26
+@@take 10 | m8r-unit3 b: f3
+@@frq 11 | On-level | A triangular sign
+A sign is an isosceles triangle with sides of $17$ cm, $17$ cm and $16$ cm.
+
+[[geo auto 200 210 | poly 0,0 16,0 8,15 | side 16,0 0,0 16 cm | side 16,0 8,15 17 cm | side 8,15 0,0 17 cm]]
+(a) [3] Find the area of the sign.
+~plan Draw the height from the top. It cuts the base in half.
+>> $\sqrt{17^2 - 8^2}$ || Half of the base is $8$ cm. || M1
+~rule Isosceles triangle altitude | $16 \div 2 = 8$
+>> $15$ cm || $\sqrt{225}$. || A1
+~rule Pythagorean theorem | hypotenuse $17$, leg $8$
+>> $\dfrac12 \times 16 \times 15 = 120$ cm² || Half of base times height. || A1
+~rule Area of a triangle | base $16$, height $15$
+>> [[geo auto 200 210 | poly 0,0 16,0 8,15 | dash 8,0 8,15 | rt 8,0 16,0 8,15 | side 8,0 0,0 8 | side 16,0 8,0 8 | side 16,0 8,15 17 | tag 8,6 w 15]]
+~check The rectangle around the sign has $16 \times 15 = 240$ cm², twice as much.
+= $120$ cm²
+?? 289-64==225 and 16*15/2==120
+(b) [2] A larger sign is similar and has a perimeter of $75$ cm. Find its area.
+~plan Compare the perimeters to find the scale factor. Areas grow with its square.
+>> $75 \div (17 + 17 + 16) = 1.5$ || The scale factor. || M1
+~rule Similar figures | perimeters are in the ratio of the sides
+>> $120 \times 1.5^2 = 270$ cm² || Square the factor for the area. || A1
+~rule Areas of similar figures | $1.5^2 = 2.25$
+~check The larger sign has the base $24$ and the height $22.5$, and $\dfrac12 \times 24 \times 22.5 = 270$.
+= $270$ cm²
+?? 75/50==1.5 and 24*22.5/2==270
+@@frq 12 | On-level | A drone
+A drone starts at the origin and flies in a straight line to $D(60, -20, 30)$. The units are meters, and the $z$-axis goes up.
+(a) [2] Find the distance that it flies.
+~plan The start is the origin, so the changes are the coordinates of $D$.
+>> $\sqrt{60^2 + (-20)^2 + 30^2}$ || Square each one. || M1
+~rule Distance in three dimensions | $(0, 0, 0)$ and $(60, -20, 30)$
+>> $\sqrt{4900} = 70$ m || $3600 + 400 + 900$. || A1
+~check It is ten times the distance to $(6, -2, 3)$, which is $\sqrt{49} = 7$.
+= $70$ m
+?? 36+4+9==49
+(b) [2] It flies on in the same direction to $F$, so that $D$ is the midpoint of the whole path. Find $F$.
+~plan From $D$ to $F$ is the same step as from the origin to $D$.
+>> $F = (2 \times 60, 2 \times (-20), 2 \times 30)$ || Double each coordinate. || M1
+~rule Midpoint in three dimensions | $D$ is halfway from the origin to $F$
+>> $(120, -40, 60)$ || Work out each one. || A1
+~check The middle of $0$ and $120$ is $60$, of $0$ and $-40$ is $-20$, and of $0$ and $60$ is $30$.
+= $(120, -40, 60)$
+?? 120/2==60
+(c) [2] A bird is at $B(40, 0, 20)$. Is it closer to the origin or to $D$?
+~plan Compare the squares of the two distances. No square roots are needed.
+>> to the origin: $1600 + 0 + 400 = 2000$ || The square of the distance. || M1
+~rule Distance in three dimensions | $B$ with the origin, and $B$ with $D$
+>> to $D$: $20^2 + 20^2 + 10^2 = 900$, so it is closer to $D$ || $900 < 2000$. || A1
+~check The distances are about $44.7$ m and exactly $30$ m.
+= Closer to $D$
+?? 400+400+100==900 and near(sqrt(2000),44.72)
+@@frq 13 | On-level | A wooden post
+A wooden post is a cylinder with a hemisphere on top. The radius is $3$ cm, and the cylinder is $8$ cm high.
+
+[[solid cyl 3 8 | r 3 cm | h 8 cm | hemi 3 | r 3 cm]]
+(a) [2] Find the volume of the post to one decimal place.
+~plan Add the two volumes. Keep $\pi$ until the end.
+>> $\pi(3^2)(8) + \dfrac23\pi(3^3) = 72\pi + 18\pi$ || Cylinder and hemisphere. || M1
+~rule Composite solid | a cylinder and a hemisphere
+>> $90\pi \approx 282.7$ cm³ || Round at the end. || A1
+~check The post is $11$ cm high, and a full cylinder of this height has $99\pi$ cm³, a little more.
+= $282.7$ cm³
+?? near(90*pi,282.74)
+(b) [4] The whole outside is painted, also the bottom. Find the painted area to one decimal place.
+~plan List what you can touch: the bottom circle, the side and the dome.
+>> bottom: $\pi(3^2) = 9\pi$ || One circle only. || M1
+~rule Area of a circle | $r = 3$
+>> side: $2\pi(3)(8) = 48\pi$ || Circumference times height. || M1
+~rule Cylinder surface area | the curved part only
+>> dome: $2\pi(3^2) = 18\pi$ || Half of a sphere. || M1
+~rule Sphere surface area | $r = 3$, one half
+>> $75\pi \approx 235.6$ cm² || Add the three parts. || A1
+~check A closed cylinder has $66\pi$. The dome is $9\pi$ larger than a flat top, and $66\pi + 9\pi = 75\pi$.
+= $235.6$ cm²
+?? near(75*pi,235.62) and 9+48+9+9==75
+@@take 14 | m10r-unit4 b: f6
+@@take 1,2,3 | m9r-unit2 b: f11
+@@frq 4,5,6 | Multistage | Does the line touch the circle?
+A circle has the equation $x^2 + y^2 - 10x - 6y + 14 = 0$. The line $L$ is $y = 2x + 3$.
+
+[[plot -9 15 -5 13 | step 2 2 | grid | fn 3+sqrt(20-(x-5)^2) ; 0.52787 9.47213 | fn 3-sqrt(20-(x-5)^2) ; 0.52787 9.47213 | line 2,3 | name 4.9,11.4 L]]
+(a) [3] Show that the center is $(5, 3)$ and find the exact radius.
+~plan Complete the square for $x$ and for $y$.
+>> $(x^2 - 10x) + (y^2 - 6y) = -14$ || Group the terms. || M1
+>> $(x - 5)^2 + (y - 3)^2 = -14 + 25 + 9 = 20$ || Add $25$ and $9$ to both sides. || A1
+~rule Completing the square | halves of $-10$ and $-6$ are $-5$ and $-3$
+>> center $(5, 3)$, radius $\sqrt{20} = 2\sqrt5$ || Compare with the general form. || A1
+~rule Equation of a circle | $h = 5$, $k = 3$, $r^2 = 20$
+~check $(7, 7)$ fits the first equation: $49 + 49 - 70 - 42 + 14 = 0$, and $4 + 16 = 20$.
+= Radius $2\sqrt5$
+?? 49+49-70-42+14==0
+(b) [4] Find the distance from the center to $L$.
+~plan Go from the center at a right angle to $L$, and find where you meet it.
+>> $y - 3 = -\dfrac12(x - 5)$ || The slope is the opposite reciprocal of $2$. || M1
+~rule Perpendicular lines | $2 \times \left(-\dfrac12\right) = -1$
+>> $2x + 3 - 3 = -\dfrac12(x - 5)$ || Put in $y = 2x + 3$. || M1
+>> $x = 1$ and $y = 5$ || $2.5x = 2.5$. || A1
+>> $\sqrt{(5 - 1)^2 + (3 - 5)^2} = \sqrt{20}$ || From $(5, 3)$ to $(1, 5)$. || A1
+~rule Distance from a point to a line | the path ends at $(1, 5)$
+>> [[plot -9 15 -5 13 | step 2 2 | grid | fn 3+sqrt(20-(x-5)^2) ; 0.52787 9.47213 | fn 3-sqrt(20-(x-5)^2) ; 0.52787 9.47213 | line 2,3 | seg 5,3 1,5 cc | tag 5,3 e (5, 3) | tag 1,5 nw (1, 5)]]
+~check $(1, 5)$ is on $L$, because $2 \times 1 + 3 = 5$.
+= $\sqrt{20}$, or $2\sqrt5$
+?? 2*1+3==5 and 16+4==20
+(c) [2] What does this tell you about $L$ and the circle?
+~plan Compare the distance with the radius.
+>> The distance is equal to the radius || Both are $2\sqrt5$. || M1
+>> So $L$ is a tangent, and it touches the circle at $(1, 5)$ || Every other point of $L$ is farther away. || A1
+~rule Tangent and radius | the radius to $(1, 5)$ is perpendicular to $L$
+~check The point $(1, 5)$ is on the circle: $1 + 25 - 10 - 30 + 14 = 0$.
+= $L$ is a tangent at $(1, 5)$
+?? 1+25-10-30+14==0
+@@frq 12,13,14 | Multistage | A glass pyramid
+A glass pyramid stands on a square base. The corners of the base are $O(0, 0, 0)$, $A(16, 0, 0)$, $B(16, 16, 0)$ and $C(0, 16, 0)$. The top $V$ is $15$ m above the center of the base. The units are meters.
+
+[[geo auto 300 230 | seg 0,0 16,0 | seg 16,0 23.2,5.6 | dash 0,0 7.2,5.6 | dash 7.2,5.6 23.2,5.6 | seg 0,0 11.6,17.8 | seg 16,0 11.6,17.8 | seg 23.2,5.6 11.6,17.8 | dash 7.2,5.6 11.6,17.8 | dash 11.6,2.8 11.6,17.8 | tag 0,0 sw O | tag 16,0 s A | tag 23.2,5.6 e B | tag 7.2,5.6 w C | tag 11.6,17.8 n V]]
+(a) [3] Write the coordinates of $V$ and find the length of the edge $OV$.
+~plan Find the center of the base first. $V$ is straight above it.
+>> The center is $(8, 8, 0)$, so $V$ is $(8, 8, 15)$ || Halfway from $O$ to $B$, then $15$ up. || A1
+~rule Midpoint in three dimensions | $O(0, 0, 0)$ and $B(16, 16, 0)$
+>> $OV = \sqrt{8^2 + 8^2 + 15^2} = \sqrt{353}$ || The changes are the coordinates of $V$. || M1
+~rule Distance in three dimensions | $(0, 0, 0)$ and $(8, 8, 15)$
+>> $18.8$ m || Round to one decimal place. || A1
+~check The edge is longer than the height of $15$ m, as it must be.
+= $V(8, 8, 15)$, $18.8$ m
+?? near(sqrt(353),18.788)
+(b) [3] Find the angle between a triangular face and the base.
+~plan Use the center of the base, the midpoint of $OA$ and the top $V$.
+>> [[geo auto 200 230 | poly 0,0 8,0 8,15 | rt 8,0 0,0 8,15 | side 8,0 0,0 8 | side 8,15 8,0 15 | ang 0,0 8,0 8,15 θ | tag 8,15 n V]] || Let $\theta$ be the angle.
+>> From the midpoint of $OA$ to the center is $8$ m || Half of the side. || M1
+>> $\tan\theta = \dfrac{15}{8}$ || Opposite over adjacent. || M1
+~rule Tangent ratio | opposite $15$, adjacent $8$
+>> $61.9^\circ$ || Inverse tangent. || A1
+~check A slant edge makes $\tan^{-1}\left(\dfrac{15}{8\sqrt2}\right) \approx 53.0^\circ$, a little less steep than a face.
+= $61.9^\circ$
+?? near(deg(atan(R(15,8))),61.93) and near(deg(atan(15/(8*sqrt(2)))),52.98)
+(c) [3] The four faces are made of glass. Find the area of the glass.
+~plan Each face is a triangle with a base of $16$ m. Its height is the slant height.
+>> slant height: $\sqrt{8^2 + 15^2} = 17$ m || From the triangle in (b). || M1
+~rule Pythagorean theorem | legs $8$ and $15$
+>> $4 \times \dfrac12 \times 16 \times 17$ || Four equal triangles, without the base. || M1
+~rule Surface area of a pyramid | the four faces only
+>> $544$ m² || $32 \times 17$. || A1
+~check Four times the triangle area must be more than the base area, $256$ m², and it is.
+= $544$ m²
+?? 64+225==289 and 32*17==544

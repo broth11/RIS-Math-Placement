@@ -1,0 +1,368 @@
+@@take 1 | m9r-unit2 a: m7
+@@take 2 | m9r-unit2 a: m6
+@@mcq 3 | Conclusion
+Which line is the perpendicular bisector of the segment from $(-1, 2)$ to $(3, 8)$?
+* $y - 5 = -\dfrac23(x - 1)$ :: The midpoint is $(1, 5)$ and the slopes are $\dfrac32$ and $-\dfrac23$.
+- $y - 5 = \dfrac32(x - 1)$ :: This is the segment's own line. ::: Kept the slope.
+- $y - 2 = -\dfrac23(x + 1)$ :: This line goes through one end of the segment. ::: Used an end in place of the midpoint.
+- $y - 3 = -\dfrac23(x - 2)$ :: $(2, 3)$ is half of the changes, not the midpoint. ::: Subtracted before halving.
+~plan Find the midpoint and the slope of the segment. Then turn the slope into the perpendicular one.
+>> midpoint $\left(\dfrac{-1 + 3}{2}, \dfrac{2 + 8}{2}\right) = (1, 5)$ || Take the means.
+~rule Midpoint formula | $(-1, 2)$ and $(3, 8)$
+>> slope $\dfrac{8 - 2}{3 + 1} = \dfrac32$, so the line has the slope $-\dfrac23$ || Opposite reciprocal.
+~rule Perpendicular bisector | through $(1, 5)$, slope $-\dfrac23$
+~check The point $(4, 3)$ is on the line, and it is $\sqrt{26}$ from each end.
+?? 5-R(2,3)*3==3 and 25+1==1+25
+@@mcq 4 | Key idea
+What is the distance from the point $(3, -2)$ to the line $y = 4$?
+
+[[plot -6 10 -5 7 | grid | line 0,4 | pt 3,-2 e]]
+* $6$ :: Go straight up from $-2$ to $4$.
+- $2$ :: From $-2$ to $4$ is more than $2$. ::: Lost the negative sign.
+- $3$ :: This is the distance to the $y$-axis. ::: Used the $x$-coordinate.
+- $1$ :: This compares $3$ with $4$, an $x$ with a $y$. ::: Subtracted the wrong coordinate.
+~plan The line is horizontal, so the shortest path to it is vertical.
+>> The nearest point is $(3, 4)$ || Straight above the point.
+~rule Distance from a point to a line | the path is vertical
+>> $4 - (-2) = 6$ || Compare the $y$-coordinates.
+~check Count the squares on the grid between the point and the line: there are $6$.
+?? 4+2==6
+@@mcq 5 | Key idea
+A circle has the center $(-5, 2)$ and the radius $6$. What is its equation?
+* $(x + 5)^2 + (y - 2)^2 = 36$ :: The brackets are $0$ at the center, and $6^2 = 36$.
+- $(x - 5)^2 + (y + 2)^2 = 36$ :: This circle has the center $(5, -2)$. ::: Did not change the signs.
+- $(x + 5)^2 + (y - 2)^2 = 6$ :: The right side is the square of the radius. ::: Did not square the radius.
+- $(x + 5)^2 + (y - 2)^2 = 12$ :: This is $2 \times 6$. ::: Doubled the radius in place of squaring it.
+~plan Put $h = -5$, $k = 2$ and $r = 6$ in the general form.
+>> $(x - (-5))^2 + (y - 2)^2 = 6^2$ || Take care with the negative number.
+~rule Equation of a circle | $h = -5$, $k = 2$, $r = 6$
+>> $(x + 5)^2 + (y - 2)^2 = 36$ || Subtracting $-5$ is adding $5$.
+~check The point $(1, 2)$ is $6$ to the right of the center, and $6^2 + 0^2 = 36$.
+?? (1+5)**2+0==36
+@@mcq 6 | Conclusion
+$PT$ is a tangent to a circle with center $O$ and radius $20$ cm. $OP = 29$ cm. How long is $PT$?
+
+[[geo auto 300 230 | circ 0,0 20 | seg 0,0 13.793,14.483 | seg 13.793,14.483 29,0 | seg 29,0 0,0 | dot 0,0 | dot 13.793,14.483 | dot 29,0 | tag 0,0 w O | tag 13.793,14.483 ne T | tag 29,0 e P | side 0,0 13.793,14.483 20 | side 29,0 0,0 29]]
+* $21$ cm :: $29^2 - 20^2 = 441$.
+- $9$ cm :: Lengths do not subtract directly in a right triangle. ::: Subtracted the lengths.
+- $35.2$ cm :: This is longer than $OP$, the hypotenuse. ::: Added the squares.
+- $29$ cm :: A leg is shorter than the hypotenuse. ::: Took $PT$ and $OP$ as equal.
+~plan The radius to $T$ makes a right angle with the tangent. So $OP$ is the hypotenuse.
+>> angle $OTP = 90^\circ$ || $OT$ is a radius to the point of contact.
+~rule Tangent and radius | $OT \perp PT$
+>> $PT = \sqrt{29^2 - 20^2} = \sqrt{441} = 21$ || $PT$ is a leg.
+~rule Pythagorean theorem | hypotenuse $29$, leg $20$
+~check The sides $20$, $21$ and $29$ fit the theorem: $400 + 441 = 841$.
+?? 400+441==29**2
+@@take 7 | m8r-unit3 a: m1
+@@take 8 | m8r-unit3 a: m4
+@@mcq 9 | Conclusion
+The diagonals of a quadrilateral are equal and bisect each other. They cross at an angle of $70^\circ$. What is the quadrilateral?
+* A rectangle that is not a square :: Equal diagonals that bisect each other make a rectangle.
+- A square :: Its diagonals cross at $90^\circ$. ::: Did not use the angle.
+- A rhombus that is not a square :: Its diagonals have different lengths. ::: Mixed up equal and perpendicular.
+- A kite that is not a rhombus :: Its diagonals do not bisect each other. ::: Used the wrong property.
+~plan Use the three facts one after the other.
+>> They bisect each other, so it is a parallelogram || The first fact.
+>> They are also equal, so it is a rectangle || The second fact.
+~rule Diagonals of a quadrilateral | bisect each other, equal, not perpendicular
+>> $70^\circ \ne 90^\circ$, so it is not a square || The third fact.
+~check A long, thin rectangle has diagonals that cross at a small angle, so $70^\circ$ is possible.
+@@take 10 | m8r-unit3 a: m3
+@@mcq 11 | First step
+A trapezoid has an area of $45$ cm². Its parallel sides are $7$ cm and $11$ cm. What is its height?
+
+[[geo auto 260 150 | poly 0,0 11,0 9,5 2,5 | dash 2,0 2,5 | rt 2,0 11,0 2,5 | side 11,0 0,0 11 cm | side 9,5 2,5 7 cm | tag 2,2.5 e ?]]
+* $5$ cm :: $\dfrac12(7 + 11) \times 5 = 45$.
+- $2.5$ cm :: This leaves out the factor $\dfrac12$. ::: Divided by the sum of the sides.
+- $4.1$ cm :: This is $45 \div 11$, for a parallelogram. ::: Used one side only.
+- $10$ cm :: This gives an area of $90$ cm². ::: Doubled one time too many.
+~plan Put the numbers in the area formula, then solve for the height.
+>> $\dfrac12(7 + 11) \times \text{height} = 45$ || The height is the unknown.
+~rule Area of a trapezoid | $b_1 = 7$, $b_2 = 11$
+>> $9 \times \text{height} = 45$, so the height is $5$ || Divide both sides by $9$.
+~check A rectangle with the mean width, $9$ cm, and the height $5$ cm has the same area, $45$ cm².
+?? 9*5==45
+@@mcq 12 | Key idea
+How far is the point $(2, 3, 6)$ from the origin?
+* $7$ :: $\sqrt{4 + 9 + 36} = \sqrt{49}$.
+- $11$ :: This is the way along three edges. ::: Added the coordinates.
+- $\sqrt{13}$ :: This is the distance on the floor only. ::: Left out the height.
+- $49$ :: This is the square of the distance. ::: Did not take the square root.
+~plan The changes from the origin are the coordinates themselves.
+>> $\sqrt{2^2 + 3^2 + 6^2}$ || Square each coordinate and add.
+~rule Distance in three dimensions | $(0, 0, 0)$ and $(2, 3, 6)$
+>> $\sqrt{49} = 7$ || Take the root at the end.
+~check The distance is a little more than the height, $6$, which makes sense for a steep line.
+?? 4+9+36==49
+@@take 13 | m8r-unit8 a: m4
+@@mcq 14 | Conclusion
+A square pyramid has a base side of $10$ cm and a height of $5$ cm. The top is above the center. What angle does a triangular face make with the base?
+
+[[solid pyr 10 5 | w 10 cm | h 5 cm]]
+* $45^\circ$ :: The two legs are $5$ and $5$.
+- $26.6^\circ$ :: This uses the whole side, $10$. ::: Did not go to the center.
+- $35.3^\circ$ :: This is the angle of a slant edge. ::: Used half of the diagonal.
+- $63.4^\circ$ :: This turns the ratio over. ::: Divided the base by the height.
+~plan Look at the triangle from the center to the middle of a side, and up to the top.
+>> From the center to the middle of a side: $5$ cm || Half of the base side.
+>> $\tan\theta = \dfrac55 = 1$, so $\theta = 45^\circ$ || Let $\theta$ be the angle of the face.
+~rule Tangent ratio | opposite $5$, adjacent $5$
+~check The two legs are equal, so this right triangle is half of a square, with angles of $45^\circ$.
+?? near(deg(atan(R(5,5*1))),45) and near(deg(atan(5/(5*sqrt(2)))),35.26)
+@@take 1 | m9r-unit2 a: f9
+@@frq 2 | On-level | Four points on a grid
+$K(-3, 0)$, $L(1, -2)$, $M(3, 2)$ and $N(-1, 4)$ are the corners of a quadrilateral.
+
+[[plot -8 8 -5 7 | grid | poly -3,0 1,-2 3,2 -1,4 | tag -3,0 nw K | tag 1,-2 s L | tag 3,2 e M | tag -1,4 n N]]
+(a) [3] Use slopes to show that $KLMN$ is a rectangle.
+~plan Find the slopes of all four sides. Look for parallel and perpendicular ones.
+>> $KL$: $-\dfrac24 = -\dfrac12$, $NM$: $-\dfrac24 = -\dfrac12$ || One pair of parallel sides. || M1
+~rule Slope | $KL$ and $NM$
+>> $LM$: $\dfrac42 = 2$, $KN$: $\dfrac42 = 2$ || The other pair. || A1
+~rule Parallelogram test | both pairs of opposite sides are parallel
+>> $-\dfrac12 \times 2 = -1$, so the angles are right angles || A parallelogram with a right angle is a rectangle. || A1
+~rule Perpendicular lines | $KL$ and $LM$
+~check The diagonals are equal: $KM^2 = 36 + 4 = 40$ and $LN^2 = 4 + 36 = 40$.
+= Slopes $-\dfrac12$, $2$, $-\dfrac12$, $2$ (AG)
+?? 36+4==4+36
+(b) [2] Is $KLMN$ also a square?
+~plan A square is a rectangle with equal neighboring sides.
+>> $KL = \sqrt{4^2 + 2^2}$ and $LM = \sqrt{2^2 + 4^2}$ || Find two neighboring sides. || M1
+~rule Distance formula | $KL$ and $LM$
+>> Yes, because both are $\sqrt{20}$ || The sides are equal. || A1
+~check The diagonals have the slopes $\dfrac13$ and $-3$, so they are perpendicular too.
+= Yes, $KL = LM = \sqrt{20}$
+?? R(2,6)*(-3)==-1
+@@frq 3 | On-level | Points equally far away
+$A$ is $(0, 1)$ and $B$ is $(8, 5)$.
+
+[[plot -4 12 -2 10 | grid | seg 0,1 8,5 cc | tag 0,1 w A | tag 8,5 e B]]
+(a) [3] Find the equation of the perpendicular bisector of $AB$.
+~plan Find the midpoint for a point of the line and the slope of $AB$ for its direction.
+>> midpoint $(4, 3)$ || Take the means of the coordinates. || A1
+~rule Midpoint formula | $(0, 1)$ and $(8, 5)$
+>> slope of $AB$: $\dfrac48 = \dfrac12$, so the slope is $-2$ || Opposite reciprocal. || M1
+~rule Perpendicular lines | $\dfrac12 \times (-2) = -1$
+>> $y - 3 = -2(x - 4)$, or $y = -2x + 11$ || Put in the midpoint. || A1
+~rule Point-slope form | $(4, 3)$, slope $-2$
+>> [[plot -4 12 -2 10 | grid | seg 0,1 8,5 cc | line -2,11 | tag 0,1 w A | tag 8,5 e B | pt 4,3 e]]
+~check $(5, 1)$ is on the line. Its squared distances to $A$ and $B$ are both $25$.
+= $y = -2x + 11$
+?? -10+11==1 and 25+0==9+16
+(b) [2] $C$ is $(3, k)$, and it is equally far from $A$ and $B$. Find $k$.
+~plan All points that are equally far from $A$ and $B$ are on the line from (a).
+>> $k = -2(3) + 11$ || Put $x = 3$ in the equation. || M1
+~rule Perpendicular bisector | $C$ is on the line
+>> $k = 5$ || Work it out. || A1
+~check Measure both distances from $C(3, 5)$: $\sqrt{9 + 16} = 5$ and $\sqrt{25 + 0} = 5$.
+= $k = 5$
+?? 9+16==25
+@@frq 4 | On-level | From a point to a line
+$P$ is $(9, 2)$ and the line $L$ is $y = 3x - 5$.
+
+[[plot -6 14 -4 11 | grid | line 3,-5 | pt 9,2 e P | name 5.2,9 L]]
+(a) [3] Find the point of $L$ that is nearest to $P$.
+~plan Go from $P$ at a right angle to $L$, and find where you arrive.
+>> $y - 2 = -\dfrac13(x - 9)$ || The slope is the opposite reciprocal of $3$. || M1
+~rule Perpendicular lines | $3 \times \left(-\dfrac13\right) = -1$
+>> $3x - 5 = -\dfrac13 x + 5$ || Set the two values of $y$ equal. || M1
+~rule Intersections | $L$ and the perpendicular
+>> $x = 3$ and $y = 4$, so the point is $(3, 4)$ || $\dfrac{10}{3}x = 10$. || A1
+~check $3 \times 3 - 5 = 4$, so the point is on $L$.
+= $(3, 4)$
+?? 9-5==4 and -1+5==4
+(b) [2] Find the distance from $P$ to $L$ in simplest radical form.
+~plan Measure from $P$ to the point in (a).
+>> $\sqrt{(9 - 3)^2 + (2 - 4)^2} = \sqrt{40}$ || $36 + 4$. || M1
+~rule Distance from a point to a line | the path ends at $(3, 4)$
+>> $2\sqrt{10}$ || $40 = 4 \times 10$. || A1
+>> [[plot -6 14 -4 11 | grid | line 3,-5 | seg 9,2 3,4 cc | pt 9,2 e P | pt 3,4 nw (3, 4)]]
+~check Another point of $L$, $(4, 7)$, is $\sqrt{25 + 25} = \sqrt{50}$ away, which is farther.
+= $2\sqrt{10}$
+?? 25+25>40
+@@frq 5 | On-level | A hidden circle
+A circle has the equation $x^2 + y^2 - 2x + 10y + 10 = 0$.
+(a) [3] Find the center and the radius.
+~plan Group the terms with $x$ and the terms with $y$. Then complete both squares.
+>> $(x^2 - 2x) + (y^2 + 10y) = -10$ || Move the $10$ to the right. || M1
+>> $(x - 1)^2 + (y + 5)^2 = -10 + 1 + 25 = 16$ || Add $1$ and $25$ to both sides. || M1
+~rule Completing the square | halves of $-2$ and $10$ are $-1$ and $5$
+>> center $(1, -5)$, radius $4$ || Compare with the general form. || A1
+~rule Equation of a circle | $h = 1$, $k = -5$, $r^2 = 16$
+~check The point $(5, -5)$ is $4$ from the center and fits: $25 + 25 - 10 - 50 + 10 = 0$.
+= Center $(1, -5)$, radius $4$
+?? 25+25-10-50+10==0
+(b) [2] Is the point $(4, -2)$ inside, on or outside the circle?
+~plan Compare its distance from the center with the radius.
+>> $(4 - 1)^2 + (-2 + 5)^2 = 18$ || The square of the distance. || M1
+~rule Distance formula | $(1, -5)$ and $(4, -2)$
+>> $18 > 16$, so it is outside || Farther than the radius. || A1
+~check $\sqrt{18} \approx 4.24$, only a little more than $4$.
+= Outside
+?? 9+9==18
+@@frq 6 | On-level | Tangent at a point
+A circle has the center $C(-1, 3)$ and goes through $T(1, 7)$.
+
+[[plot -10 10 -4 11 | grid | fn 3+sqrt(20-(x+1)^2) ; -5.47213 3.47213 | fn 3-sqrt(20-(x+1)^2) ; -5.47213 3.47213 | seg -1,3 1,7 cc | tag -1,3 sw C | tag 1,7 ne T]]
+(a) [2] Find the equation of the circle.
+~plan You have the center, so find the square of the radius $CT$.
+>> $CT^2 = 2^2 + 4^2 = 20$ || From $C$ to $T$: right $2$ and up $4$. || M1
+~rule Distance formula | $(-1, 3)$ and $(1, 7)$
+>> $(x + 1)^2 + (y - 3)^2 = 20$ || Put in the center. || A1
+~rule Equation of a circle | $h = -1$, $k = 3$, $r^2 = 20$
+~check The opposite point $(-3, -1)$ also fits: $4 + 16 = 20$.
+= $(x + 1)^2 + (y - 3)^2 = 20$
+?? 4+16==20
+(b) [3] Find the equation of the tangent at $T$.
+~plan The tangent goes through $T$ at a right angle to the radius.
+>> slope of $CT$: $\dfrac42 = 2$ || Rise over run. || M1
+~rule Slope | $C$ and $T$
+>> slope of the tangent: $-\dfrac12$ || Opposite reciprocal. || A1
+~rule Tangent and radius | $2 \times \left(-\dfrac12\right) = -1$
+>> $y - 7 = -\dfrac12(x - 1)$ || Put in $T$. || A1
+~rule Point-slope form | $(1, 7)$, slope $-\dfrac12$
+>> [[plot -10 10 -4 11 | grid | fn 3+sqrt(20-(x+1)^2) ; -5.47213 3.47213 | fn 3-sqrt(20-(x+1)^2) ; -5.47213 3.47213 | line -0.5,7.5 | seg -1,3 1,7 cc | tag -1,3 sw C | tag 1,7 ne T]]
+~check The point $(3, 6)$ of the tangent has the squared distance $16 + 9 = 25$ from $C$, so it is outside the circle.
+= $y - 7 = -\dfrac12(x - 1)$
+?? 7-R(1,2)*2==6 and 16+9>20
+@@take 7 | m8r-unit3 a: f1
+@@take 8 | m8r-unit2 a: f7
+@@frq 9 | On-level | Inside a rhombus
+$ABCD$ is a rhombus. Its diagonals cross at $E$. The angle $DAB$ is $70^\circ$.
+
+[[geo auto 280 210 | poly 0,0 8.192,-5.736 16.383,0 8.192,5.736 | seg 0,0 16.383,0 | seg 8.192,-5.736 8.192,5.736 | arc 0,0 8.192,-5.736 8.192,5.736 | tag 0,0 w A | tag 8.192,-5.736 s B | tag 16.383,0 e C | tag 8.192,5.736 n D | tag 8.8,0.4 ne E]]
+(a) [3] Find the angles $EAB$ and $ABE$.
+~plan The diagonals of a rhombus are lines of symmetry, and they are perpendicular.
+>> $EAB = 70^\circ \div 2 = 35^\circ$ || $AC$ cuts the angle at $A$ in half. || A1
+~rule Congruent figures | triangles $EAB$ and $EAD$
+>> $AEB = 90^\circ$ || The diagonals cross at a right angle. || M1
+~rule Diagonals of a quadrilateral | perpendicular in a rhombus
+>> $ABE = 180^\circ - 90^\circ - 35^\circ = 55^\circ$ || Third angle of the triangle. || A1
+~rule Angle sum of a triangle | $90^\circ$ and $35^\circ$
+~check The whole angle at $B$ is $110^\circ$, and $70^\circ + 110^\circ = 180^\circ$.
+= $35^\circ$ and $55^\circ$
+?? 70+2*55==180
+(b) [2] $AE = 3x + 1$ and $AC = 8x - 10$, in centimeters. Find $x$.
+~plan $E$ is the midpoint of $AC$, so $AC$ is twice $AE$.
+>> $8x - 10 = 2(3x + 1)$ || Write the equation. || M1
+~rule Parallelogram properties | the diagonals bisect each other
+>> $x = 6$ || $2x = 12$. || A1
+~check With $x = 6$, half of the diagonal is $19$ and the whole diagonal is $38$.
+= $x = 6$
+?? 3*6+1==19 and 8*6-10==38
+@@take 10 | m8r-unit3 a: f3
+@@frq 11 | On-level | A window
+A window is a rectangle $1.2$ m wide and $1.5$ m high, with a half circle on top.
+
+[[geo auto 200 260 | plain 1.200,1.500 1.197,1.563 1.187,1.625 1.171,1.685 1.148,1.744 1.120,1.800 1.085,1.853 1.046,1.901 1.001,1.946 0.953,1.985 0.900,2.020 0.844,2.048 0.785,2.071 0.725,2.087 0.663,2.097 0.600,2.100 0.537,2.097 0.475,2.087 0.415,2.071 0.356,2.048 0.300,2.020 0.247,1.985 0.199,1.946 0.154,1.901 0.115,1.853 0.080,1.800 0.052,1.744 0.029,1.685 0.013,1.625 0.003,1.563 0.000,1.500 0,0 1.2,0 | dash 0,1.5 1.2,1.5 | side 1.2,0 0,0 1.2 m | side 0,1.5 0,0 1.5 m]]
+(a) [3] Find the area of the window.
+~plan Add the rectangle and the half circle. The width is the diameter.
+>> rectangle: $1.2 \times 1.5 = 1.8$ m² || Width times height. || A1
+~rule Area of a rectangle | $1.2$ by $1.5$
+>> half circle: $\dfrac12 \pi (0.6)^2 \approx 0.565$ m² || The radius is half of $1.2$. || M1
+~rule Area of a circle | $r = 0.6$, one half
+>> $2.37$ m² || Add, then round to $3$ significant figures. || A1
+~check A rectangle around the whole window, $1.2 \times 2.1 = 2.52$ m², is a little larger.
+= $2.37$ m²
+?? near(1.8+0.18*pi,2.3655)
+(b) [2] Find the length of the frame around the outside.
+~plan The frame has three straight sides and a half circle. The dashed line is not part of it.
+>> $1.5 + 1.2 + 1.5 + \dfrac12 \times 2\pi(0.6)$ || Three sides and the arc. || M1
+~rule Circumference | $r = 0.6$, one half
+>> $6.08$ m || $4.2 + 1.885$, to $3$ significant figures. || A1
+~check The arc, about $1.9$ m, is longer than the width of $1.2$ m that it covers.
+= $6.08$ m
+?? near(4.2+0.6*pi,6.085)
+@@frq 12 | On-level | Two points in space
+$P$ is $(2, -1, 4)$ and $Q$ is $(6, 3, -3)$.
+(a) [2] Find the distance $PQ$.
+~plan Find the change in each coordinate. Watch the negative numbers.
+>> $\sqrt{4^2 + 4^2 + (-7)^2}$ || $6 - 2$, $3 + 1$, $-3 - 4$. || M1
+~rule Distance in three dimensions | $(2, -1, 4)$ and $(6, 3, -3)$
+>> $\sqrt{81} = 9$ || $16 + 16 + 49$. || A1
+~check $9$ is more than the largest change, $7$, and less than the sum of the changes, $15$.
+= $9$
+?? 16+16+49==81
+(b) [2] Find the midpoint of $PQ$.
+~plan Take the mean in each of the three directions.
+>> $\left(\dfrac{2 + 6}{2}, \dfrac{-1 + 3}{2}, \dfrac{4 - 3}{2}\right)$ || Add and halve. || M1
+~rule Midpoint in three dimensions | $(2, -1, 4)$ and $(6, 3, -3)$
+>> $(4, 1, 0.5)$ || Work out each one. || A1
+~check From $P$ the step is $(2, 2, -3.5)$, half of $(4, 4, -7)$.
+= $(4, 1, 0.5)$
+?? 2+2==4 and 4-3.5==0.5
+(c) [2] $R$ is $(6, 3, 4)$. Show that the angle $PRQ$ is a right angle.
+~plan Find the squares of $PR$ and $RQ$, and compare with $PQ^2$.
+>> $PR^2 = 16 + 16 + 0 = 32$ and $RQ^2 = 0 + 0 + 49 = 49$ || $R$ is straight above $Q$. || M1
+~rule Distance in three dimensions | $PR$ and $RQ$, squared
+>> $32 + 49 = 81 = PQ^2$ || So the angle at $R$ is $90^\circ$. || A1
+~rule Pythagorean converse | $PR^2 + RQ^2 = PQ^2$
+~check $PR$ is horizontal and $RQ$ is vertical, so they have to be perpendicular.
+= $PR^2 + RQ^2 = PQ^2$ (AG)
+?? 32+49==81
+@@take 13 | m8r-unit8 a: f5
+@@take 14 | m10r-unit4 a: f6
+@@take 1,2,3 | m9r-unit2 a: f11
+@@frq 5,6,11 | Multistage | Two tangents from one point
+A circle with center $C$ has the equation $(x + 3)^2 + (y - 2)^2 = 36$. $P$ is $(5, 8)$. The tangents from $P$ touch the circle at $S$ and $T$.
+
+[[geo auto 290 270 | circ -3,2 6 | seg -3,2 -3,8 | seg -3,8 5,8 | seg -3,2 2.76,0.32 | seg 2.76,0.32 5,8 | dot -3,2 | dot 5,8 | dot -3,8 | dot 2.76,0.32 | tag -3,2 w C | tag 5,8 ne P | tag -3,8 n S | tag 2.76,0.32 se T]]
+(a) [3] Write the center and the radius, and find $CP$.
+~plan Read the equation first, then measure from $C$ to $P$.
+>> center $(-3, 2)$ and radius $6$ || Compare with the general form. || A1
+~rule Equation of a circle | $h = -3$, $k = 2$, $r^2 = 36$
+>> $CP = \sqrt{8^2 + 6^2}$ || From $(-3, 2)$ to $(5, 8)$. || M1
+~rule Distance formula | $(-3, 2)$ and $(5, 8)$
+>> $10$ || $64 + 36 = 100$. || A1
+~check $CP$ is more than the radius, so $P$ is outside the circle and has two tangents.
+= $(-3, 2)$, radius $6$, $CP = 10$
+?? 64+36==100
+(b) [2] Find the length of $PT$.
+~plan The angle at $T$ is a right angle, and $CP$ is the hypotenuse.
+>> $PT = \sqrt{10^2 - 6^2}$ || The radius is one leg. || M1
+~rule Tangent and radius | $CT \perp PT$
+>> $8$ || $\sqrt{64}$. || A1
+~check The upper tangent goes from $(-3, 8)$ to $(5, 8)$, and its length is also $8$.
+= $8$
+?? 5+3==8
+(c) [2] Find the area of the quadrilateral $PSCT$.
+~plan The line $CP$ cuts it into two congruent right triangles.
+>> $2 \times \dfrac12 \times 6 \times 8$ || Each triangle has the legs $6$ and $8$. || M1
+~rule Area of a triangle | base $8$, height $6$
+>> $48$ square units || $6 \times 8$. || A1
+~check It is a kite with diagonals $CP = 10$ and $ST = 9.6$, and $\dfrac12 \times 10 \times 9.6 = 48$.
+= $48$ square units
+?? 10*9.6/2==48 and near((5.76**2+7.68**2)**0.5,9.6)
+@@frq 12,13,14 | Multistage | A container
+A container is a cuboid. One corner is at $O(0, 0, 0)$ and the opposite corner is at $G(9, 12, 8)$. The units are decimeters.
+
+[[geo auto 300 250 | poly 0,0 9,0 9,8 0,8 | seg 9,0 14.4,4.2 | seg 14.4,4.2 14.4,12.2 | seg 9,8 14.4,12.2 | seg 0,8 5.4,12.2 | seg 5.4,12.2 14.4,12.2 | dash 0,0 5.4,4.2 | dash 5.4,4.2 14.4,4.2 | dash 5.4,4.2 5.4,12.2 | bold 0,0 14.4,12.2 | side 9,0 0,0 9 | side 14.4,4.2 9,0 12 | side 0,8 0,0 8 | tag 0,0 sw O | tag 14.4,12.2 ne G]]
+(a) [2] Find the length of $OG$.
+~plan The changes from $O$ are the three edges.
+>> $\sqrt{9^2 + 12^2 + 8^2}$ || Square the edges and add. || M1
+~rule Distance in three dimensions | $(0, 0, 0)$ and $(9, 12, 8)$
+>> $\sqrt{289} = 17$ dm || $81 + 144 + 64$. || A1
+~check The diagonal of the floor is $15$, and $15$, $8$, $17$ is a right triangle.
+= $17$ dm
+?? 225+64==289
+(b) [3] Find the angle between $OG$ and the floor.
+~plan The shadow of $OG$ on the floor is the diagonal of the floor.
+>> floor diagonal: $\sqrt{9^2 + 12^2} = 15$ || From $O$ to the corner below $G$. || M1
+~rule Pythagorean theorem | legs $9$ and $12$
+>> [[geo auto 240 170 | poly 0,0 15,0 15,8 | rt 15,0 0,0 15,8 | side 15,0 0,0 15 | side 15,8 15,0 8 | side 0,0 15,8 17 | ang 0,0 15,0 15,8 θ | tag 0,0 sw O | tag 15,8 ne G]] || Let $\theta$ be the angle.
+>> $\tan\theta = \dfrac{8}{15}$ || Opposite over adjacent. || M1
+~rule Angle between a line and a plane | the line $OG$ and the floor
+>> $28.1^\circ$ || Inverse tangent. || A1
+~check With the sine: $\sin^{-1}\left(\dfrac{8}{17}\right) \approx 28.1^\circ$.
+= $28.1^\circ$
+?? near(deg(atan(R(8,15))),28.07) and near(deg(asin(R(8,17))),28.07)
+(c) [3] The container has no lid. Find the area of the material in square meters.
+~plan Add the floor and the four sides. Then change the unit.
+>> floor: $9 \times 12 = 108$ dm² || There is no top. || M1
+~rule Surface area of a prism | without one base
+>> sides: $2(9 \times 8) + 2(12 \times 8) = 336$ dm² || Two pairs of equal sides. || M1
+>> $444$ dm² $= 4.44$ m² || $1$ m² $= 100$ dm². || A1
+~check The perimeter of the floor times the height is $42 \times 8 = 336$ too.
+= $4.44$ m²
+?? 42*8+108==444
