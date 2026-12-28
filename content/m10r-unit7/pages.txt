@@ -1,0 +1,730 @@
+@@page 1 | Degrees and radians | 7.01 | | Angles and circles | C
+Change angles between degrees and radians, and work with turns.
+@@take m10a-unit6 4: m1 m2 m3 m4 f1
+@@frq On-level | Turns and decimals
+(a) [2] A wheel turns through $2.5$ full turns. Write the angle in radians, in terms of $\pi$.
+~plan One full turn is $2\pi$ radians, so scale it by the number of turns.
+>> $2.5 \times 2\pi$ || Multiply the number of turns by the angle in one turn. || M1
+~rule Degrees and radians | one turn $= 360^\circ = 2\pi$ rad
+>> $5\pi$ || Keep $\pi$ in the answer. || A1
+~check In degrees the wheel turns $900^\circ$, and $900^\circ \times \dfrac{\pi}{180^\circ} = 5\pi$.
+= $5\pi$
+?? 900*pi/180==5*pi
+(b) [2] Write $2.4$ radians in degrees.
+~plan There is no $\pi$ in the angle. The conversion factor is still the same.
+>> $2.4 \times \dfrac{180^\circ}{\pi}$ || Multiply by the number of degrees in one radian. || M1
+~rule Degrees and radians | $1 \text{ rad} = \dfrac{180^\circ}{\pi}$
+>> $138^\circ \; (137.50\ldots)$ || Round to three significant figures. || A1
+~check One radian is about $57^\circ$, and $2.4 \times 57 \approx 137$.
+= $138^\circ$
+?? near(2.4*180/pi,137.5099,0.0001)
+@@frq Advanced | Radians in a triangle
+The angles of a triangle, in radians, are $x$, $2x$ and $\dfrac{\pi}{10}$.
+(a) [3] Find $x$ in terms of $\pi$.
+~plan The angle sum of a triangle is $180^\circ$, which is $\pi$ in radians.
+>> $x + 2x + \dfrac{\pi}{10} = \pi$ || Write the angle sum in radians. || M1
+~rule Angle sum of a triangle | $x + 2x + \dfrac{\pi}{10} = 180^\circ = \pi$ rad
+>> $3x = \dfrac{9\pi}{10}$ || Subtract $\dfrac{\pi}{10}$ from both sides. || M1
+>> $x = \dfrac{3\pi}{10}$ || Divide both sides by $3$. || A1
+~check The angles are $\dfrac{3\pi}{10}$, $\dfrac{6\pi}{10}$ and $\dfrac{\pi}{10}$, and the tenths add to $10$.
+= $x = \dfrac{3\pi}{10}$
+?? 3*pi/10+6*pi/10+pi/10==pi
+(b) [2] Write the largest angle in degrees.
+~plan The largest angle is $2x$. Put $180^\circ$ in place of $\pi$.
+>> $2x = \dfrac{3\pi}{5} = \dfrac{3 \times 180^\circ}{5}$ || Double $x$ and replace $\pi$. || M1
+~rule Degrees and radians | $\dfrac{3\pi}{5}$
+>> $108^\circ$ || Work it out. || A1
+~check The others are $54^\circ$ and $18^\circ$, and $108 + 54 + 18 = 180$.
+= $108^\circ$
+?? 108+54+18==180
+(c) [2] An angle of $\dfrac{17\pi}{4}$ is drawn from the positive $x$-axis. Which angle between $0$ and $2\pi$ ends in the same place?
+~plan Full turns do not change where the angle ends, so take them away.
+>> $\dfrac{17\pi}{4} - 2(2\pi) = \dfrac{17\pi}{4} - \dfrac{16\pi}{4}$ || Subtract two full turns, written in quarters. || M1
+~rule Degrees and radians | one turn $= 2\pi = \dfrac{8\pi}{4}$
+>> $\dfrac{\pi}{4}$ || This lies between $0$ and $2\pi$. || A1
+~check In degrees, $765^\circ - 720^\circ = 45^\circ$.
+= $\dfrac{\pi}{4}$
+?? 17*pi/4-4*pi==pi/4
+@@page 2 | Arc length and sector area | 7.02 | 1 | Angles and circles | C
+Find arc lengths, sector areas and perimeters, and work back to the radius or the angle.
+@@take m10a-unit6 5: m1 m2 m3 m4 f1 f2 f3
+@@page 3 | The unit circle and exact values | 7.03 | | Angles and circles | NC
+Use the unit circle, reference angles and signs to find exact values.
+@@take m10a-unit6 3: m1 m2 m3 m4 f1 f2 f3
+@@page 4 | Amplitude, period and midline | 7.04 | | Sine and cosine graphs | NC
+Read the amplitude, period, midline, maximum and minimum from an equation or a graph.
+@@take apc-unit3 5: m1 m3
+@@mcq Definition
+What is the period of $y = 3\cos 4x$, with $x$ in degrees?
+* $90^\circ$ :: Four waves fit into $360^\circ$.
+- $1440^\circ$ :: A larger number in front of $x$ makes the wave shorter. ::: Multiplied by $4$ in place of dividing.
+- $360^\circ$ :: That is the period of $y = \cos x$. ::: Left out the $4$.
+- $120^\circ$ :: The $3$ changes the height, not the period. ::: Divided by the amplitude.
+~plan The number in front of $x$ says how many waves fit into $360^\circ$.
+>> period $= \dfrac{360^\circ}{4} = 90^\circ$ || Divide one full turn by the number of waves.
+~rule Period of sine and cosine | $b = 4$
+>> [[plot 0 380 -4 4 | fn 3cos(0.0698132x) ; 0 360 | dots 0,3 90,3 180,3 270,3 360,3 | step 90 1]] || The tops of the waves are $90^\circ$ apart.
+~check $4 \times 90^\circ = 360^\circ$, which is one full turn inside the cosine.
+?? 360/4==90
+@@mcq Common mistake
+What is the maximum value of $y = 2 - 5\sin x$?
+* $7$ :: It happens when $\sin x = -1$.
+- $-3$ :: That is the minimum, when $\sin x = 1$. ::: Put $\sin x = 1$ without looking at the minus sign.
+- $5$ :: That is the amplitude. ::: Gave the amplitude and left out the midline.
+- $2$ :: That is the height of the midline. ::: Gave the midline.
+~plan The sine is between $-1$ and $1$. Choose the end that makes $y$ largest.
+>> $\sin x = -1$ gives $y = 2 - 5(-1) = 7$ || Subtracting a negative number adds.
+~rule Amplitude and midline | midline $y = 2$, amplitude $5$
+>> [[plot 0 380 -4 8 | fn 2-5sin(0.0174533x) ; 0 360 | ha 2 | pt 270,7 n (270°, 7) | step 90 2]] || The wave goes down first and reaches its top at $270^\circ$.
+~check Midline plus amplitude is $2 + 5 = 7$.
+?? 2-5*(-1)==7
+@@frq Basic | Read an equation
+Let $y = 5\sin 3x - 1$, with $x$ in degrees.
+(a) [3] Write down the amplitude, the period and the equation of the midline.
+~plan Match the equation with $y = a\sin bx + d$. Each number controls one feature.
+>> amplitude $= |a| = 5$ || Read the number in front of the sine. || A1
+~rule Sinusoidal form | $a = 5$, $b = 3$, $d = -1$
+>> period $= \dfrac{360^\circ}{3} = 120^\circ$ || Divide $360^\circ$ by the number in front of $x$. || A1
+~rule Period of sine and cosine | $b = 3$
+>> midline $y = -1$ || Read the number added at the end. || A1
+~check Three periods of $120^\circ$ fill $360^\circ$, as the $3$ in the equation says.
+= Amplitude $5$, period $120^\circ$, midline $y = -1$
+?? 360/3==120
+(b) [2] Find the maximum and minimum values of $y$.
+~plan The wave goes one amplitude above and one amplitude below the midline.
+>> maximum $= -1 + 5 = 4$ || Add the amplitude to the midline. || A1
+~rule Amplitude and midline | $-1 \pm 5$
+>> minimum $= -1 - 5 = -6$ || Subtract the amplitude. || A1
+>> [[plot 0 380 -7 5 | fn 5sin(0.0523599x)-1 ; 0 360 | ha -1 | dots 30,4 90,-6 | step 90 1]] || The wave stays between $-6$ and $4$, with the midline halfway.
+~check Halfway between $4$ and $-6$ is $-1$, the midline.
+= Maximum $4$, minimum $-6$
+?? (4+(-6))/2==-1
+@@frq On-level | Read a graph
+The graph shows a wave for $0^\circ \leq x \leq 360^\circ$.
+
+[[plot 0 380 -3 7 | fn 4cos(0.0349066x)+2 ; 0 360 | dots 0,6 90,-2 180,6 270,-2 360,6 | step 90 1]]
+
+(a) [3] Find the midline and the amplitude.
+~plan Read the highest and lowest values. The midline is halfway between them.
+>> maximum $6$, minimum $-2$ || Read the heights of the marked points. || A1
+>> midline $y = \dfrac{6 + (-2)}{2} = 2$ || Find the average of the two values. || A1
+~rule Amplitude and midline | $\max = 6$, $\min = -2$
+>> amplitude $= \dfrac{6 - (-2)}{2} = 4$ || Take half of the gap. || A1
+~check From the midline, $2 + 4 = 6$ and $2 - 4 = -2$, the two heights read from the graph.
+= Midline $y = 2$, amplitude $4$
+?? (6+(-2))/2==2 and (6-(-2))/2==4
+(b) [2] Find the period, and the number of full waves between $0^\circ$ and $360^\circ$.
+~plan Measure from one maximum to the next.
+>> period $= 180^\circ - 0^\circ = 180^\circ$ || The first two maximums are at $x = 0^\circ$ and $x = 180^\circ$. || A1
+~rule Half period | maximum at $0^\circ$, minimum at $90^\circ$
+>> $360^\circ \div 180^\circ = 2$ waves || Divide the whole interval by the period. || A1
+~check The wave has two low points, one in each full wave.
+= Period $180^\circ$, $2$ waves
+?? 360/180==2
+@@frq Advanced | Where are the maximums?
+Let $y = 10 - 6\cos 5x$ for $0^\circ \leq x \leq 360^\circ$.
+(a) [3] Find the amplitude, the period and the range.
+~plan The amplitude is a distance, so it is positive even though $a = -6$.
+>> amplitude $= |-6| = 6$ || Take the size of the number in front of the cosine. || A1
+~rule Sinusoidal form | $a = -6$, $b = 5$, $d = 10$
+>> period $= \dfrac{360^\circ}{5} = 72^\circ$ || Divide by the number in front of $x$. || A1
+~rule Period of sine and cosine | $b = 5$
+>> $4 \leq y \leq 16$ || Go $6$ below and $6$ above the midline $y = 10$. || A1
+~check The range is $12$ units tall, twice the amplitude.
+= Amplitude $6$, period $72^\circ$, range $4 \leq y \leq 16$
+?? 360/5==72 and 10-6==4 and 10+6==16
+(b) [3] Find the first value of $x$ where $y$ is a maximum, and the number of maximums.
+~plan Because of the minus sign, the wave starts at its lowest point. The first maximum comes half a period later.
+>> At $x = 0^\circ$, $y = 10 - 6 = 4$, the minimum || Put $x = 0^\circ$ in the equation. || M1
+>> first maximum at $x = \dfrac{72^\circ}{2} = 36^\circ$ || Go forward by half a period. || A1
+~rule Half period | period $72^\circ$
+>> $5$ maximums || There is one in each of the $5$ waves. || A1
+>> [[plot 0 380 0 18 | fn 10-6cos(0.0872665x) ; 0 360 | ha 10 | dots 36,16 108,16 180,16 252,16 324,16 | step 72 2]]
+~check $5 \times 36^\circ = 180^\circ$ and $\cos 180^\circ = -1$, so $y = 10 + 6 = 16$.
+= $x = 36^\circ$; $5$ maximums
+?? 10-6*cos(rad(180))==16
+@@page 5 | Sketch sine and cosine graphs | 7.05 | 4 | Sine and cosine graphs | NC
+Sketch a sine or cosine graph from its equation by marking the five key points of a wave.
+@@mcq Key idea
+Where is the minimum of $y = \cos x$ for $0^\circ \leq x \leq 360^\circ$?
+* $(180^\circ, -1)$ :: Half a turn takes the point to the left end of the unit circle.
+- $(270^\circ, -1)$ :: That is the minimum of $y = \sin x$. ::: Used the sine graph.
+- $(90^\circ, 0)$ :: The graph crosses the axis there. ::: Chose a zero in place of a minimum.
+- $(360^\circ, -1)$ :: At $360^\circ$ the cosine is back to $1$. ::: Took the end of the wave as its lowest point.
+~plan Cosine is the $x$-coordinate on the unit circle. It is smallest at the point on the far left.
+>> The leftmost point is at $180^\circ$ || Half a turn from the start.
+~rule Unit circle | $\theta = 180^\circ$
+>> [[geo auto 260 260 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -1.000,0.000 | pt -1.000,0.000 w P]] || $P$ is $1$ to the left of the center.
+>> $\cos 180^\circ = -1$ || Read the $x$-coordinate.
+~check The cosine graph falls from $1$ at $0^\circ$ to $-1$, then climbs back to $1$ at $360^\circ$, so its low point is in the middle.
+?? cos(rad(180))==-1
+@@mcq First step
+You want to sketch $y = 3\sin 2x + 1$. How far apart are the five key points of one wave?
+* $45^\circ$ :: The period is $180^\circ$, and a wave has four equal parts.
+- $90^\circ$ :: That is for a period of $360^\circ$. ::: Left out the $2$ in front of $x$.
+- $180^\circ$ :: That is the whole period. ::: Did not divide the wave into quarters.
+- $36^\circ$ :: Five points make four gaps. ::: Divided the period by $5$.
+~plan Find the period first. The key points cut one wave into four equal parts.
+>> period $= \dfrac{360^\circ}{2} = 180^\circ$ || Divide by the number in front of $x$.
+~rule Period of sine and cosine | $b = 2$
+>> $180^\circ \div 4 = 45^\circ$ || Divide the wave into quarters.
+>> [[plot -10 200 -3 5 | fn 3sin(0.0349066x)+1 ; 0 180 | ha 1 | dots 0,1 45,4 90,1 135,-2 180,1 | step 45 1]] || The points are middle, top, middle, bottom, middle.
+~check Counting on in steps of $45^\circ$ from $0^\circ$, the fifth point lands on $180^\circ$.
+?? 360/2/4==45
+@@mcq Common mistake
+Where does the graph of $y = -2\cos x$ start, at $x = 0^\circ$?
+* At its minimum, $(0^\circ, -2)$ :: $\cos 0^\circ = 1$, and the minus sign turns the wave over.
+- At its maximum, $(0^\circ, 2)$ :: This is $y = 2\cos x$. ::: Left out the minus sign.
+- At the midline, $(0^\circ, 0)$ :: Sine starts at the midline, cosine does not. ::: Used $\sin 0^\circ = 0$.
+- At $(0^\circ, -1)$ :: The factor $2$ also changes the height. ::: Used the sign and left out the $2$.
+~plan Put $x = 0^\circ$ in the equation.
+>> $y = -2\cos 0^\circ = -2(1) = -2$ || Cosine starts at $1$.
+~rule Reflection in the x-axis | $f(x) = 2\cos x$
+>> [[plot 0 380 -3 3 | fd 2cos(0.0174533x) ; 0 360 | fn -2cos(0.0174533x) ; 0 360 | pt 0,-2 e start | step 90 1]] || The dashed curve is $y = 2\cos x$. The solid curve is its mirror image.
+~check The lowest value the wave can reach is $-2$, so it does start at a minimum.
+?? -2*cos(0)==-2
+@@mcq Conclusion
+Which equation matches the graph?
+
+[[plot 0 380 -2 4 | fn 2sin(0.0174533x)+1 ; 0 360 | dots 0,1 90,3 180,1 270,-1 360,1 | step 90 1]]
+
+* $y = 2\sin x + 1$ :: It starts on the midline $y = 1$ and goes up by $2$.
+- $y = 2\cos x + 1$ :: That graph starts at its maximum, $(0^\circ, 3)$. ::: Mixed up the starting points of sine and cosine.
+- $y = 3\sin x$ :: Its midline is $y = 0$. ::: Took the maximum for the amplitude.
+- $y = \sin 2x + 1$ :: That graph has two waves in $360^\circ$ and height $1$. ::: Put the amplitude in front of $x$.
+~plan Look at the start, the midline and the height, in that order.
+>> starts at the middle and rises: sine || Sine starts at its midline.
+>> midline $y = \dfrac{3 + (-1)}{2} = 1$, amplitude $\dfrac{3 - (-1)}{2} = 2$ || Use the highest and lowest values.
+~rule Amplitude and midline | $\max = 3$, $\min = -1$
+~check At $x = 90^\circ$ the equation gives $2(1) + 1 = 3$, the top point on the graph.
+?? 2*sin(rad(90))+1==3
+@@frq Basic | A taller sine wave
+(a) [2] Copy and complete the values of $y = 3\sin x$.
+| $x$ ¦ $0^\circ$ ¦ $90^\circ$ ¦ $180^\circ$ ¦ $270^\circ$ ¦ $360^\circ$
+| $y$ ¦  ¦  ¦  ¦  ¦ 
+~plan These are the five key angles. Find each sine, then multiply by $3$.
+>> $\sin x = 0, 1, 0, -1, 0$ || Read the $y$-coordinates from the unit circle. || M1
+~rule Unit circle | $\theta = 0^\circ, 90^\circ, 180^\circ, 270^\circ, 360^\circ$
+>> $y = 0, 3, 0, -3, 0$ || Multiply each value by $3$. || A1
+~check The highest and lowest values are $3$ and $-3$, which fits an amplitude of $3$.
+= $0, 3, 0, -3, 0$
+?? [3*sin(rad(v)) for v in (0,90,180,270,360)]==[0,3,0,-3,0]
+(b) [2] Sketch $y = 3\sin x$ for $0^\circ \leq x \leq 360^\circ$.
+~plan Plot the five points from part (a) and join them with a smooth curve.
+>> [[plot 0 380 -4 4 | dots 0,0 90,3 180,0 270,-3 360,0 | step 90 1]] || Mark the five key points. || M1
+~rule Sinusoidal form | $a = 3$, $b = 1$, $c = 0$, $d = 0$
+>> [[plot 0 380 -4 4 | fn 3sin(0.0174533x) ; 0 360 | dots 0,0 90,3 180,0 270,-3 360,0 | step 90 1]] || Join them with a curve that is rounded at the top and bottom. || A1
+~check One full wave fits in $360^\circ$, because nothing multiplies $x$.
+= One wave through $(0^\circ, 0)$, $(90^\circ, 3)$, $(180^\circ, 0)$, $(270^\circ, -3)$, $(360^\circ, 0)$
+?? 3*sin(rad(270))==-3
+@@frq On-level | A cosine graph with two waves
+Let $y = 2\cos 2x - 1$ for $0^\circ \leq x \leq 360^\circ$.
+(a) [3] Write down the amplitude, the period and the equation of the midline.
+~plan Compare with $y = a\cos bx + d$.
+>> amplitude $2$ and midline $y = -1$ || Read $a$ and $d$. || A1A1
+~rule Sinusoidal form | $a = 2$, $b = 2$, $d = -1$
+>> period $= \dfrac{360^\circ}{2} = 180^\circ$ || Divide by the number in front of $x$. || A1
+~rule Period of sine and cosine | $b = 2$
+~check The graph should show two waves up to $360^\circ$, since $2 \times 180^\circ = 360^\circ$.
+= Amplitude $2$, period $180^\circ$, midline $y = -1$
+?? 360/2==180
+(b) [3] Sketch the graph.
+~plan Draw the midline first, then mark points a quarter of a period apart, which is $45^\circ$.
+>> [[plot 0 380 -4 2 | ha -1 | dots 0,1 45,-1 90,-3 135,-1 180,1 | step 45 1]] || Cosine starts at the top: $-1 + 2 = 1$. Then go to the middle, bottom, middle, top. || M1A1
+~rule Half period | top at $0^\circ$, bottom at $90^\circ$
+>> [[plot 0 380 -4 2 | ha -1 | fn 2cos(0.0349066x)-1 ; 0 360 | dots 0,1 90,-3 180,1 270,-3 360,1 | step 90 1]] || Join the points and repeat the wave up to $360^\circ$. || A1
+~check At $x = 270^\circ$ the equation gives $2\cos 540^\circ - 1 = -2 - 1 = -3$, a low point as drawn.
+= Two waves between $y = -3$ and $y = 1$, with maximums at $0^\circ$, $180^\circ$ and $360^\circ$
+?? 2*cos(rad(540))-1==-3
+@@frq Advanced | A long wave that starts by falling
+Let $y = 4 - 3\sin\dfrac{x}{2}$ for $0^\circ \leq x \leq 720^\circ$.
+(a) [3] Find the period, the maximum value and the minimum value.
+~plan Here $b = \dfrac12$. A number smaller than $1$ makes the wave longer.
+>> period $= 360^\circ \div \dfrac12 = 720^\circ$ || Divide by one half, which doubles it. || A1
+~rule Period of sine and cosine | $b = \dfrac12$
+>> maximum $4 + 3 = 7$, minimum $4 - 3 = 1$ || Go one amplitude each way from the midline $y = 4$. || A1A1
+~rule Amplitude and midline | midline $y = 4$, amplitude $3$
+~check The interval is one period long, so exactly one wave should be drawn.
+= Period $720^\circ$, maximum $7$, minimum $1$
+?? 360/R(1,2)==720 and 4+3==7 and 4-3==1
+(b) [3] Sketch the graph and label the maximum and the minimum.
+~plan A sine wave starts at the midline. The minus sign makes it go down first.
+>> quarter period $= 180^\circ$ || Divide $720^\circ$ by $4$ to place the key points. || M1
+>> [[plot 0 760 0 8 | ha 4 | fn 4-3sin(0.0087266x) ; 0 720 | pt 180,1 s (180°, 1) | pt 540,7 n (540°, 7) | dots 0,4 360,4 720,4 | step 180 1]] || Middle, bottom, middle, top, middle. || A1A1
+~rule Reflection in the x-axis | the wave $3\sin\dfrac x2$ is turned over
+~check At $x = 180^\circ$: $4 - 3\sin 90^\circ = 1$, the minimum.
+= One wave from $(0^\circ, 4)$, with minimum $(180^\circ, 1)$ and maximum $(540^\circ, 7)$
+?? 4-3*sin(rad(90))==1 and 4-3*sin(rad(270))==7
+(c) [2] For which values of $x$ in the interval is $y = 4$?
+~plan $y = 4$ is the midline, so look for the points where the wave crosses it.
+>> $4 - 3\sin\dfrac x2 = 4$ gives $\sin\dfrac x2 = 0$ || Put $y = 4$ and simplify. || M1
+>> $x = 0^\circ, 360^\circ, 720^\circ$ || The inside, $\dfrac x2$, is $0^\circ$, $180^\circ$ or $360^\circ$. || A1
+~rule Unit circle | $\sin\theta = 0$ at $0^\circ$, $180^\circ$, $360^\circ$
+~check The sketch meets the dashed midline at its start, in the middle and at its end.
+= $x = 0^\circ, 360^\circ, 720^\circ$
+?? all(sin(rad(v)/2)==0 for v in (0,360,720))
+@@page 6 | Write equations of waves | 7.06 | 4 | Sine and cosine graphs | NC
+Write a sine or cosine equation from a graph or from its highest and lowest points.
+@@take m10a-unit6 7: m4
+@@mcq First step
+A wave has a maximum at $(0^\circ, 9)$, and its next minimum is at $(60^\circ, 1)$. What is its period?
+* $120^\circ$ :: From a maximum to the next minimum is half of a wave.
+- $60^\circ$ :: This is only half of the period. ::: Took maximum to minimum as a whole wave.
+- $240^\circ$ :: The distance has to be doubled once. ::: Took maximum to minimum as a quarter of a wave.
+- $6^\circ$ :: That is $360 \div 60$, which is not a length on the $x$-axis. ::: Divided $360^\circ$ by the distance.
+~plan Decide what part of a wave you can see between the two points.
+>> half period $= 60^\circ - 0^\circ = 60^\circ$ || A wave goes from its top to its bottom in half of a period.
+~rule Half period | maximum at $0^\circ$, minimum at $60^\circ$
+>> period $= 2 \times 60^\circ = 120^\circ$ || Double it.
+>> [[plot -5 130 0 10 | fn 5+4cos(0.0523599x) ; 0 120 | dots 0,9 60,1 120,9 | step 30 1]] || The next maximum is at $120^\circ$.
+~check The points $0^\circ$, $60^\circ$, $120^\circ$ are top, bottom, top, which is one whole wave.
+?? 2*60==120
+@@mcq Common mistake
+A wave has period $72^\circ$. What is $b$ in $y = \sin bx$?
+* $5$ :: Five waves of $72^\circ$ fill $360^\circ$.
+- $72$ :: $b$ counts waves, it is not the period. ::: Used the period as $b$.
+- $\dfrac15$ :: That would give a period of $1800^\circ$. ::: Divided the wrong way round.
+- $288$ :: Divide, do not subtract. ::: Subtracted the period from $360$.
+~plan The period is $360^\circ$ divided by $b$, so $b$ is $360^\circ$ divided by the period.
+>> $72^\circ = \dfrac{360^\circ}{b}$ || Put the period in the formula.
+~rule Period of sine and cosine | period $= 72^\circ$
+>> $b = \dfrac{360^\circ}{72^\circ} = 5$ || Swap $b$ and the period.
+~check The wave repeats often, so $b$ should be greater than $1$.
+?? 360/72==5
+@@mcq Conclusion
+Which equation has the same graph as $y = \cos x$?
+* $y = \sin(x + 90^\circ)$ :: The sine graph moved $90^\circ$ to the left starts at its maximum.
+- $y = \sin(x - 90^\circ)$ :: At $x = 0^\circ$ this gives $-1$. ::: Moved the graph to the right.
+- $y = -\sin x$ :: At $x = 0^\circ$ this gives $0$. ::: Turned the graph over in place of moving it.
+- $y = \sin(90^\circ x)$ :: This changes the period. ::: Multiplied by $90$ in place of adding.
+~plan Cosine starts at its top. Find how far the sine graph has to move for its top to be at $0^\circ$.
+>> The first top of $y = \sin x$ is at $90^\circ$ || $\sin 90^\circ = 1$.
+~rule Unit circle | $\theta = 90^\circ$
+>> Move the graph $90^\circ$ left: $y = \sin(x + 90^\circ)$ || A move to the left adds inside the bracket.
+~rule Sinusoidal form | $c = -90^\circ$
+>> [[plot -100 380 -2 2 | fd sin(0.0174533x) ; -90 360 | fn cos(0.0174533x) ; -90 360 | dots 90,1 0,1 | step 90 1]] || The dashed curve is sine and the solid curve is cosine. The marked tops are $90^\circ$ apart.
+~check At $x = 0^\circ$: $\sin 90^\circ = 1 = \cos 0^\circ$. At $x = 90^\circ$: $\sin 180^\circ = 0 = \cos 90^\circ$.
+?? all(sin(rad(v+90))==cos(rad(v)) for v in (0,90,180,60))
+@@frq Basic | A sine wave from its graph
+The graph shows $y = a\sin bx + d$.
+
+[[plot 0 380 -3 7 | fn 4sin(0.0349066x)+2 ; 0 360 | dots 0,2 45,6 135,-2 180,2 | step 45 1]]
+
+(a) [2] Find $a$ and $d$.
+~plan Use the highest and lowest values for the midline and the amplitude.
+>> $d = \dfrac{6 + (-2)}{2} = 2$ || The midline is halfway between the maximum and the minimum. || A1
+~rule Highest and lowest values | $\max = 6$, $\min = -2$
+>> $a = \dfrac{6 - (-2)}{2} = 4$ || The wave rises first, so $a$ is positive. || A1
+~check The graph starts at height $2$, and a sine wave starts on its midline.
+= $a = 4$, $d = 2$
+?? (6+(-2))/2==2 and (6-(-2))/2==4
+(b) [2] Find $b$ and write the equation.
+~plan Read the period from the graph, then divide $360^\circ$ by it.
+>> period $= 180^\circ$, so $b = \dfrac{360^\circ}{180^\circ} = 2$ || One full wave ends at the point $(180^\circ, 2)$. || M1
+~rule Period of sine and cosine | period $180^\circ$
+>> $y = 4\sin 2x + 2$ || Put the three numbers together. || A1
+~check At $x = 135^\circ$: $4\sin 270^\circ + 2 = -2$, as marked on the graph.
+= $y = 4\sin 2x + 2$
+?? 4*sin(rad(270))+2==-2
+@@frq On-level | A wave that starts at the bottom
+A wave has a minimum at $(0^\circ, 2)$, and the next maximum is at $(45^\circ, 8)$.
+
+[[plot 0 100 0 9 | fn 5-3cos(0.0698132x) ; 0 90 | pt 0,2 e (0°, 2) | pt 45,8 n (45°, 8) | step 15 1]]
+
+(a) [4] Write an equation in the form $y = a\cos bx + d$.
+~plan A cosine wave starts at its top. This one starts at its bottom, so $a$ is negative.
+>> $d = \dfrac{8 + 2}{2} = 5$ || Find the midline. || A1
+~rule Highest and lowest values | $\max = 8$, $\min = 2$
+>> $|a| = \dfrac{8 - 2}{2} = 3$, so $a = -3$ || The wave starts at the minimum. || A1
+>> period $= 2 \times 45^\circ = 90^\circ$, so $b = \dfrac{360^\circ}{90^\circ} = 4$ || Minimum to maximum is half of a wave. || M1
+~rule Half period | from $0^\circ$ to $45^\circ$
+>> $y = -3\cos 4x + 5$ || Write the equation. || A1
+~check $x = 0^\circ$ gives $-3 + 5 = 2$, and $x = 45^\circ$ gives $-3\cos 180^\circ + 5 = 8$.
+= $y = -3\cos 4x + 5$
+?? -3*cos(0)+5==2 and -3*cos(rad(180))+5==8
+(b) [2] Find the exact value of $y$ when $x = 15^\circ$.
+~plan Work out the angle $4x$ first, because it is an exact-value angle.
+>> $y = -3\cos 60^\circ + 5$ || $4 \times 15^\circ = 60^\circ$. || M1
+>> $y = -3\left(\dfrac12\right) + 5 = 3.5$ || Use $\cos 60^\circ = \dfrac12$. || A1
+~rule Unit circle | $\theta = 60^\circ$
+~check The point $(15^\circ, 3.5)$ is between the minimum $2$ and the midline $5$, a third of the way to $45^\circ$.
+= $3.5$
+?? -3*cos(rad(60))+5==R(7,2)
+@@frq Advanced | One graph, two equations
+The graph shows a wave with a maximum at $(40^\circ, 5)$ and its next minimum at $(100^\circ, -1)$.
+
+[[plot 0 200 -2 6 | fn 3cos(0.0523599(x-40))+2 ; 0 190 | pt 40,5 n (40°, 5) | pt 100,-1 s (100°, −1) | step 20 1]]
+
+(a) [3] Find the amplitude, the midline and the value of $b$.
+~plan The two given points are half of a wave apart.
+>> amplitude $= \dfrac{5 - (-1)}{2} = 3$, midline $y = \dfrac{5 + (-1)}{2} = 2$ || Use the highest and lowest values. || A1A1
+~rule Highest and lowest values | $\max = 5$, $\min = -1$
+>> period $= 2(100^\circ - 40^\circ) = 120^\circ$, so $b = 3$ || Double the half period, then divide $360^\circ$ by it. || A1
+~rule Period of sine and cosine | period $120^\circ$
+~check The next maximum should be at $40^\circ + 120^\circ = 160^\circ$, and the graph shows a top there.
+= Amplitude $3$, midline $y = 2$, $b = 3$
+?? 360/(2*(100-40))==3
+(b) [2] Write the equation in the form $y = a\cos(b(x - c)) + d$.
+~plan A cosine wave starts at a maximum. Let $c$ be the shift that puts this start at the first top.
+>> $c = 40^\circ$ || Move the start of the cosine wave to its first top. || M1
+~rule Sinusoidal form | $a = 3$, $b = 3$, $c = 40^\circ$, $d = 2$
+>> $y = 3\cos(3(x - 40^\circ)) + 2$ || Subtract the shift inside the bracket. || A1
+~check $x = 100^\circ$ gives $3\cos 180^\circ + 2 = -1$, the minimum.
+= $y = 3\cos(3(x - 40^\circ)) + 2$
+?? 3*cos(rad(180))+2==-1
+(c) [2] Write the equation using sine, and explain why both equations are correct.
+~plan A sine wave starts on the midline, going up. That happens a quarter of a period before the maximum.
+>> $40^\circ - \dfrac{120^\circ}{4} = 10^\circ$ || Go back a quarter of a wave from the top. || M1
+>> [[plot 0 200 -2 6 | ha 2 | fn 3cos(0.0523599(x-40))+2 ; 0 190 | pt 10,2 nw 10° | pt 40,5 n 40° | step 20 1]] || The wave crosses the midline, going up, at $10^\circ$.
+>> $y = 3\sin(3(x - 10^\circ)) + 2$ || The two equations describe one curve, measured from different starting points. || A1
+~rule Sinusoidal form | $a = 3$, $b = 3$, $c = 10^\circ$, $d = 2$
+~check At $x = 40^\circ$ the sine form gives $3\sin 90^\circ + 2 = 5$, the same maximum.
+= $y = 3\sin(3(x - 10^\circ)) + 2$; both start one wave at a different point of the same curve
+?? 3*sin(rad(90))+2==5
+@@page 7 | Models with sine and cosine | 7.07 | 6 | Sine and cosine graphs | C
+Use sine and cosine models for things that repeat, and build a model from data.
+@@take m10a-unit6 9: m1 m3
+@@take apc-unit3 7: m1
+@@mcq First step
+The height of a point on a turning wheel repeats every $20$ seconds. What is $b$ in $h = a\cos(bt)^\circ + d$, with $t$ in seconds?
+* $18$ :: The angle grows by $18^\circ$ each second and reaches $360^\circ$ after $20$ s.
+- $20$ :: That is the period. ::: Used the period as $b$.
+- $\dfrac{1}{20}$ :: That is the number of turns each second. ::: Left out the $360^\circ$.
+- $7200$ :: Divide $360$ by the period. ::: Multiplied by the period.
+~plan One full wave is $360^\circ$. Find how many degrees pass in one second.
+>> $b = \dfrac{360}{20} = 18$ || Divide one turn by the time for one turn.
+~rule Period of sine and cosine | period $20$ s
+~check After $20$ s the angle is $18 \times 20 = 360$ degrees, one whole turn.
+?? 360/20==18
+@@frq Basic | A carousel horse
+A wooden horse on a carousel moves up and down. Its height is $h = 120 + 20\sin(30t)^\circ$ cm, where $t$ is the time in seconds.
+(a) [2] Write down the greatest and least heights.
+~plan The sine is between $-1$ and $1$, so the height moves $20$ cm each way from $120$ cm.
+>> greatest $= 120 + 20 = 140$ cm || Use $\sin = 1$. || A1
+~rule Amplitude and midline | midline $120$, amplitude $20$
+>> least $= 120 - 20 = 100$ cm || Use $\sin = -1$. || A1
+~check The average of $140$ and $100$ is $120$, the number added in the model.
+= $140$ cm and $100$ cm
+?? 120+20==140 and 120-20==100
+(b) [2] Find the period.
+~plan Each second adds $30^\circ$ to the angle. Find when it reaches a full turn.
+>> period $= \dfrac{360}{30}$ || Divide $360^\circ$ by the number in front of $t$. || M1
+~rule Period of sine and cosine | $b = 30$
+>> $12$ seconds || Keep the unit of $t$. || A1
+~check $30^\circ$ a second for $12$ seconds is $360^\circ$, one whole wave.
+= $12$ seconds
+?? 360/30==12
+(c) [2] Find the height after $5$ seconds.
+~plan Put the time in the model and work out the angle first.
+>> $h = 120 + 20\sin 150^\circ$ || $30 \times 5 = 150$. || M1
+>> $h = 120 + 20(0.5) = 130$ cm || $\sin 150^\circ = \sin 30^\circ = 0.5$. || A1
+~rule Reference angle | $150^\circ$ has reference angle $30^\circ$
+>> [[plot 0 13 80 145 | fn 120+20sin(0.5235988x) ; 0 12 | ha 120 | pt 5,130 ne (5, 130) | xl t | yl h | step 1 10]] || The horse is on its way down and is still above the midline.
+~check The value is between the least height $100$ cm and the greatest height $140$ cm.
+= $130$ cm
+?? 120+20*sin(rad(150))==130
+@@frq On-level | Hours of daylight
+In a city, the number of hours of daylight in month $m$ is modelled by $H = 12 + 3.5\sin(30(m - 3))^\circ$, where $m = 1$ is January.
+(a) [2] Find the greatest number of hours of daylight and the month when it happens.
+~plan $H$ is greatest when the sine is $1$, which needs an angle of $90^\circ$.
+>> $12 + 3.5 = 15.5$ hours || Add the amplitude to the midline. || A1
+~rule Amplitude and midline | midline $12$, amplitude $3.5$
+>> $30(m - 3) = 90$, so $m = 6$, June || Solve for the month. || A1
+~check The wave starts at month $3$, and a quarter of a $12$-month period later is month $6$.
+= $15.5$ hours, in June
+?? 12+3.5*sin(rad(30*(6-3)))==15.5
+(b) [2] Find the number of hours in October.
+~plan October is month $10$.
+>> $H = 12 + 3.5\sin(210^\circ)$ || $30(10 - 3) = 210$. || M1
+>> $H = 10.25 \approx 10.3$ hours || Use degree mode. || A1
+~rule Radian and degree mode | degree mode
+~check October is after the September midline, so fewer than $12$ hours makes sense.
+= $10.3$ hours
+?? near(12+3.5*sin(rad(210)),10.25)
+(c) [3] Use a graph to find for how many months of the year there are more than $14$ hours of daylight.
+~plan Draw the model and the line $H = 14$. Find where they meet, then subtract.
+>> [[plot 0 13 0 17 | fn 12+3.5sin(0.5235988(x-3)) ; 0 12 | ha 14 | pt 4.16,14 nw 4.16 | pt 7.84,14 ne 7.84 | xl m | yl H | step 1 2]] || Use the intersection tool on your calculator. || M1
+~rule Solution of a system | meeting points of $H = 12 + 3.5\sin(30(m - 3))^\circ$ and $H = 14$
+>> $m = 4.162\ldots$ and $m = 7.837\ldots$ || The curve is above the line between these values. || A1
+>> $7.837\ldots - 4.162\ldots = 3.68$ months || Subtract the unrounded values. || A1
+~check The two times are the same distance from June: $6 - 4.16 = 1.84$ and $7.84 - 6 = 1.84$.
+= $3.68$ months
+?? near((180-2*asin(R(2)/R(7,2))*180/pi)/30,3.6766,0.001)
+@@frq Advanced | A bicycle pedal
+A cyclist pedals steadily. The table shows the height, $h$ cm, of one pedal above the ground at time $t$ seconds.
+| $t$ ¦ $0$ ¦ $0.25$ ¦ $0.5$ ¦ $0.75$ ¦ $1$
+| $h$ ¦ $47$ ¦ $30$ ¦ $13$ ¦ $30$ ¦ $47$
+(a) [3] Find the amplitude, the midline and the period.
+~plan The table shows one full turn, from the top back to the top.
+>> amplitude $= \dfrac{47 - 13}{2} = 17$ || Take half of the gap between the greatest and least heights. || A1
+~rule Highest and lowest values | $\max = 47$, $\min = 13$
+>> midline $h = \dfrac{47 + 13}{2} = 30$ || Find the average. || A1
+>> period $= 1$ second || The height is $47$ again after $1$ second. || A1
+~check The table gives $30$ cm at $0.25$ s and $0.75$ s, on the midline as a wave should be.
+= Amplitude $17$ cm, midline $h = 30$, period $1$ s
+?? (47-13)/2==17 and (47+13)/2==30
+(b) [2] Write a model for $h$ in terms of $t$, with angles in degrees.
+~plan The pedal starts at its highest point, so use cosine with a positive amplitude.
+>> $b = \dfrac{360}{1} = 360$ || Find the degrees turned in one second. || M1
+~rule Period of sine and cosine | period $1$ s
+>> $h = 30 + 17\cos(360t)^\circ$ || Put the values together. || A1
+~rule Sinusoidal form | $a = 17$, $b = 360$, $c = 0$, $d = 30$
+~check $t = 0.5$ gives $30 + 17\cos 180^\circ = 13$, as in the table.
+= $h = 30 + 17\cos(360t)^\circ$
+?? 30+17*cos(rad(180))==13
+(c) [3] For how long in each turn is the pedal lower than $20$ cm?
+~plan Find the two times when the height is $20$ cm. The pedal is lower between them.
+>> [[plot 0 1.1 0 55 | fn 30+17cos(6.2831853x) ; 0 1 | ha 20 | pt 0.35,20 w 0.350 | pt 0.65,20 e 0.650 | xl t | yl h | step 0.25 10]] || Draw the model and the line $h = 20$. || M1
+~rule Solution of a system | meeting points of $h = 30 + 17\cos(360t)^\circ$ and $h = 20$
+>> $t = 0.3500\ldots$ and $t = 0.6499\ldots$ || Read the two meeting points. || A1
+>> $0.6499\ldots - 0.3500\ldots = 0.300$ seconds || Subtract the times. || A1
+~check The two times add to $1$, because the wave is symmetric about the lowest point at $0.5$ s.
+= $0.300$ s
+?? near(1-2*acos(-R(10,17))/(2*pi),0.29983,0.001)
+@@page 8 | Solve equations with sine, cosine and tangent | 7.08 | 3 | Equations and identities | C
+Find every solution of a trigonometric equation on an interval, exactly or with a calculator.
+@@mcq Key idea
+What are the solutions of $\tan x = 1$ for $0^\circ \leq x \leq 360^\circ$?
+* $45^\circ$ and $225^\circ$ :: Tangent is positive in quadrants I and III.
+- $45^\circ$ only :: There is a second solution half a turn later. ::: Kept only the first solution.
+- $45^\circ$ and $135^\circ$ :: Tangent is negative in quadrant II. ::: Used the pattern for sine.
+- $45^\circ$ and $315^\circ$ :: Tangent is negative in quadrant IV. ::: Used the pattern for cosine.
+~plan Find the reference angle. Then find the quadrants where tangent is positive.
+>> reference angle $45^\circ$ || $\tan 45^\circ = 1$.
+~rule Signs by quadrant | tangent is positive in I and III
+>> [[geo auto 260 260 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.707,0.707 | pt 0.707,0.707 ne 45° | dash 0.707,0.707 0.707,0 | seg 0,0 -0.707,-0.707 | pt -0.707,-0.707 sw 225° | dash -0.707,-0.707 -0.707,0]] || Both radii lie on the line with slope $1$.
+>> $x = 45^\circ$ or $x = 180^\circ + 45^\circ = 225^\circ$ || Quadrants I and III.
+~check Tangent repeats every $180^\circ$, and $225 - 45 = 180$.
+?? tan(rad(45))==1 and tan(rad(225))==1
+@@mcq First step
+What is the first step to solve $3\cos x + 1 = 0$?
+* Write $\cos x = -\dfrac13$ :: Get the cosine alone before using its inverse.
+- Find $\cos^{-1}(0)$ :: The left side is not just $\cos x$. ::: Used the inverse before isolating the cosine.
+- Write $\cos 3x = -1$ :: $3\cos x$ is not the same as $\cos 3x$. ::: Moved the $3$ inside the cosine.
+- Write $\cos x = \dfrac13$ :: Subtracting $1$ leaves $-1$ on the right. ::: Lost the minus sign.
+~plan Treat $\cos x$ as one unknown and solve the linear equation for it.
+>> $3\cos x = -1$ || Subtract $1$ from both sides.
+~rule Balancing an equation | subtract $1$
+>> $\cos x = -\dfrac13$ || Divide both sides by $3$.
+~check $3\left(-\dfrac13\right) + 1 = 0$, as the equation says.
+?? 3*(-R(1,3))+1==0
+@@mcq Common mistake
+A calculator gives $\sin^{-1}(0.3) = 17.5^\circ$. What is the other solution of $\sin x = 0.3$ for $0^\circ \leq x \leq 360^\circ$?
+* $162.5^\circ$ :: $180^\circ - 17.5^\circ$ has the same height on the circle.
+- $197.5^\circ$ :: Sine is negative in quadrant III. ::: Added $180^\circ$, the rule for tangent.
+- $342.5^\circ$ :: Sine is negative in quadrant IV. ::: Subtracted from $360^\circ$, the rule for cosine.
+- There is no other solution :: Sine is positive in two quadrants. ::: Trusted the calculator to give every solution.
+~plan The calculator shows one angle only. Look for the other point of the circle at the same height.
+>> [[geo auto 260 260 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.954,0.301 | pt 0.954,0.301 ne 17.5° | dash 0.954,0.301 0.954,0 | seg 0,0 -0.954,0.301 | pt -0.954,0.301 nw 162.5° | dash -0.954,0.301 -0.954,0]] || The two points have the same $y$-coordinate, $0.3$.
+>> $180^\circ - 17.5^\circ = 162.5^\circ$ || Reflect in the $y$-axis.
+~rule Supplementary sine and cosine | $\theta = 17.5^\circ$
+~check $\sin 162.5^\circ = 0.301$, which rounds to $0.3$.
+?? near(sin(rad(162.5)),0.3007,0.001)
+@@mcq Conclusion
+How many solutions does $5\cos x = 7$ have for $0^\circ \leq x \leq 360^\circ$?
+* $0$ :: The cosine cannot be greater than $1$.
+- $1$ :: There is no angle with cosine $1.4$. ::: Expected every equation to have a solution.
+- $2$ :: This is true for values between $-1$ and $1$. ::: Counted quadrants without checking the size.
+- $4$ :: The equation has no angle that works. ::: Counted one for each quadrant.
+~plan Isolate the cosine and compare it with the values that a cosine can take.
+>> $\cos x = \dfrac75 = 1.4$ || Divide both sides by $5$.
+>> $-1 \leq \cos x \leq 1$, so there is no solution || $1.4$ is outside this range.
+~rule Unit circle | $x$-coordinates go from $-1$ to $1$
+>> [[plot 0 380 -2 2 | fn cos(0.0174533x) ; 0 360 | ha 1.4 | step 90 1]] || The line $y = 1.4$ is above the whole graph.
+~check The greatest value of $5\cos x$ is $5$, which is less than $7$.
+?? R(7,5)>1
+@@frq Basic | Exact solutions
+Solve for $0^\circ \leq x \leq 360^\circ$. Give exact answers.
+(a) [3] $\sqrt2\cos x - 1 = 0$
+~plan Isolate the cosine, then use a special angle.
+>> $\cos x = \dfrac{1}{\sqrt2} = \dfrac{\sqrt2}{2}$ || Add $1$ and divide by $\sqrt2$. || M1
+>> [[geo auto 260 260 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 0.707,0.707 | pt 0.707,0.707 ne 45° | dash 0.707,0.707 0.707,0 | seg 0,0 0.707,-0.707 | pt 0.707,-0.707 se 315° | dash 0.707,-0.707 0.707,0]] || Cosine is the $x$-coordinate, which is positive on the right side.
+>> $x = 45^\circ$ or $x = 360^\circ - 45^\circ = 315^\circ$ || Quadrants I and IV. || A1A1
+~rule Signs by quadrant | cosine is positive in I and IV
+~check The two angles are mirror images in the $x$-axis, so they share a cosine.
+= $x = 45^\circ, 315^\circ$
+?? all(simplify(sqrt(2)*cos(rad(v))-1)==0 for v in (45,315))
+(b) [3] $\tan x = -\sqrt3$
+~plan Find the reference angle without the minus sign. Then use the sign to choose quadrants.
+>> reference angle $60^\circ$ || $\tan 60^\circ = \sqrt3$. || M1
+~rule Reference angle | $60^\circ$
+>> $x = 180^\circ - 60^\circ = 120^\circ$ or $x = 360^\circ - 60^\circ = 300^\circ$ || Tangent is negative in quadrants II and IV. || A1A1
+~rule Signs by quadrant | tangent is negative in II and IV
+>> [[geo auto 260 260 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.500,0.866 | pt -0.500,0.866 nw 120° | dash -0.500,0.866 -0.500,0 | seg 0,0 0.500,-0.866 | pt 0.500,-0.866 se 300° | dash 0.500,-0.866 0.500,0]] || The two radii make one straight line.
+~check The solutions are $180^\circ$ apart, which is the period of tangent.
+= $x = 120^\circ, 300^\circ$
+?? all(tan(rad(v))==-sqrt(3) for v in (120,300))
+@@frq On-level | Calculator solutions
+Solve for $0^\circ \leq x \leq 360^\circ$.
+(a) [3] $5\sin x - 2 = 1$. Give answers correct to one decimal place.
+~plan Isolate the sine, use the inverse, then find the second angle.
+>> $\sin x = \dfrac35 = 0.6$ || Add $2$ and divide by $5$. || M1
+>> $x = \sin^{-1}(0.6) = 36.9^\circ \; (36.869\ldots)$ || Use degree mode. || A1
+~rule Inverse trigonometric ratio | $k = 0.6$
+>> $x = 180^\circ - 36.869\ldots^\circ = 143.1^\circ$ || Sine is also positive in quadrant II. || A1
+~rule Supplementary sine and cosine | $\theta = 36.869\ldots^\circ$
+>> [[plot 0 380 -1.5 1.5 | fn sin(0.0174533x) ; 0 360 | ha 0.6 | pt 36.87,0.6 nw 36.9° | pt 143.13,0.6 ne 143.1° | step 90 1]] || The line $y = 0.6$ meets the graph twice.
+~check The two solutions are the same distance from $90^\circ$: $90 - 36.9 = 143.1 - 90 = 53.1$.
+= $x = 36.9^\circ, 143.1^\circ$
+?? near(asin(R(3,5))*180/pi,36.8699,0.0001)
+(b) [4] $2\cos 2x = 1$. Give exact answers.
+~plan As $x$ goes up to $360^\circ$, the angle $2x$ goes up to $720^\circ$. Find every value of $2x$ first.
+>> $\cos 2x = \dfrac12$ with $0^\circ \leq 2x \leq 720^\circ$ || Divide by $2$ and double the interval. || M1
+>> $2x = 60^\circ, 300^\circ, 420^\circ, 660^\circ$ || Find two solutions in the first turn, then add $360^\circ$ to each. || M1A1
+~rule Signs by quadrant | cosine is positive in I and IV
+>> $x = 30^\circ, 150^\circ, 210^\circ, 330^\circ$ || Divide every value by $2$ at the end. || A1
+>> [[plot 0 380 -1.5 1.5 | fn cos(0.0349066x) ; 0 360 | ha 0.5 | pt 30,0.5 ne 30° | pt 150,0.5 nw 150° | pt 210,0.5 ne 210° | pt 330,0.5 nw 330° | step 90 1]] || The graph of $y = \cos 2x$ has two waves, and the line $y = 0.5$ meets each wave twice.
+~check Try the third one, in the second wave: $\cos 420^\circ = \cos 60^\circ = \dfrac12$.
+= $x = 30^\circ, 150^\circ, 210^\circ, 330^\circ$
+?? all(cos(rad(2*v))==R(1,2) for v in (30,150,210,330))
+@@frq Advanced | Quadratics in sine and cosine
+Solve for $0^\circ \leq x \leq 360^\circ$.
+(a) [4] $2\cos^2 x - \cos x - 1 = 0$
+~plan This has the shape $2u^2 - u - 1 = 0$. Factor it in the same way.
+>> $(2\cos x + 1)(\cos x - 1) = 0$ || Let $u = \cos x$, factor, then put $\cos x$ back. || M1
+~rule Zero product property | one of the two factors is $0$
+>> $\cos x = -\dfrac12$ or $\cos x = 1$ || Set each factor equal to zero. || A1
+>> $x = 120^\circ, 240^\circ$ from the first and $x = 0^\circ, 360^\circ$ from the second || Cosine is negative in quadrants II and III. || A1A1
+~rule Signs by quadrant | cosine is negative in II and III
+>> [[plot 0 380 -1.5 1.5 | fn cos(0.0174533x) ; 0 360 | ha -0.5 | dots 0,1 120,-0.5 240,-0.5 360,1 | step 60 1]]
+~check Test the obtuse root $120^\circ$: $2\left(\dfrac14\right) + \dfrac12 - 1 = 0$.
+= $x = 0^\circ, 120^\circ, 240^\circ, 360^\circ$
+?? all(2*cos(rad(v))**2-cos(rad(v))-1==0 for v in (0,120,240,360))
+(b) [5] $2\cos^2 x + 3\sin x = 3$
+~plan The equation has both sine and cosine. Change $\cos^2 x$ so that only sine is left.
+>> $2(1 - \sin^2 x) + 3\sin x = 3$ || Replace $\cos^2 x$. || M1
+~rule Pythagorean identity | $\cos^2 x = 1 - \sin^2 x$
+>> $2\sin^2 x - 3\sin x + 1 = 0$ || Expand and move everything to one side. || A1
+>> $(2\sin x - 1)(\sin x - 1) = 0$ || Factor the quadratic in $\sin x$. || M1
+~rule Zero product property | one of the two factors is $0$
+>> $\sin x = \dfrac12$ gives $x = 30^\circ, 150^\circ$ || Quadrants I and II. || A1
+>> $\sin x = 1$ gives $x = 90^\circ$ || The top of the unit circle. || A1
+~check Put $30^\circ$ into the original equation: $2\left(\dfrac34\right) + \dfrac32 = 3$.
+= $x = 30^\circ, 90^\circ, 150^\circ$
+?? all(2*cos(rad(v))**2+3*sin(rad(v))==3 for v in (30,90,150))
+@@page 9 | The Pythagorean identity and reciprocal ratios | 7.09 | 3 | Equations and identities | NC
+Use the Pythagorean identity, tangent and the reciprocal ratios to find values and simplify.
+@@mcq Key idea
+Which expression equals $1 - \cos^2\theta$?
+* $\sin^2\theta$ :: The squares of sine and cosine add to $1$.
+- $\sin\theta$ :: The sine has to be squared too. ::: Lost the square.
+- $-\sin^2\theta$ :: The identity has a plus sign, so subtracting gives a positive square. ::: Changed the sign.
+- $(1 - \cos\theta)^2$ :: Squaring a difference gives a middle term. ::: Squared each term separately.
+~plan Start from the identity that links the two squares, and rearrange it.
+>> $\sin^2\theta + \cos^2\theta = 1$ || This is true for every angle.
+~rule Pythagorean identity | the point $(\cos\theta, \sin\theta)$ is $1$ from the origin
+>> $\sin^2\theta = 1 - \cos^2\theta$ || Subtract $\cos^2\theta$ from both sides.
+>> [[geo auto | poly 0,0 8,0 8,6 | rt 8,0 0,0 8,6 | side 8,0 0,0 cos θ | side 8,6 8,0 sin θ | side 0,0 8,6 1 | ang 0,0 8,0 8,6 θ]] || In this triangle the hypotenuse is $1$.
+~check For $\theta = 90^\circ$ both sides are $1$, and for $\theta = 0^\circ$ both are $0$.
+?? all(1-cos(rad(v))**2==sin(rad(v))**2 for v in (0,30,90))
+@@mcq Definition
+What is the value of $\sec 60^\circ$?
+* $2$ :: $\sec 60^\circ = \dfrac{1}{\cos 60^\circ}$.
+- $\dfrac12$ :: That is $\cos 60^\circ$ itself. ::: Forgot to take the reciprocal.
+- $\dfrac{2\sqrt3}{3}$ :: That is $\csc 60^\circ$. ::: Paired secant with sine.
+- $-2$ :: The cosine of $60^\circ$ is positive. ::: Took a reciprocal for a negative.
+~plan Secant goes with cosine, not with sine.
+>> $\sec 60^\circ = \dfrac{1}{\cos 60^\circ}$ || Write the definition.
+~rule Reciprocal trigonometric functions | $\theta = 60^\circ$
+>> $\dfrac{1}{1/2} = 2$ || Dividing by one half doubles.
+~check $2 \times \cos 60^\circ = 1$, as a number times its reciprocal should be.
+?? 1/cos(rad(60))==2
+@@mcq Common mistake
+$\theta$ is acute and $\sin\theta = 0.6$. What is $\cos\theta$?
+* $0.8$ :: $0.36 + 0.64 = 1$.
+- $0.4$ :: The squares add to $1$, not the ratios. ::: Used $\sin\theta + \cos\theta = 1$.
+- $0.64$ :: This is $\cos^2\theta$. ::: Forgot the square root.
+- $-0.8$ :: The cosine of an acute angle is positive. ::: Chose the wrong sign for the quadrant.
+~plan You know one of the two squares. Find the other, then take the square root.
+>> $\cos^2\theta = 1 - 0.6^2 = 0.64$ || Substitute the sine.
+~rule Pythagorean identity | $\sin\theta = 0.6$
+>> $\cos\theta = 0.8$ || Choose the positive root because $\theta$ is acute.
+~rule Signs by quadrant | quadrant I
+~check These are the sides of a $3, 4, 5$ triangle, each divided by $5$.
+?? sqrt(1-R(36,100))==R(8,10)
+@@mcq Conclusion
+Which is the simplest form of $\tan\theta\cos\theta$, where $\cos\theta \neq 0$?
+* $\sin\theta$ :: The cosines divide out.
+- $1$ :: Tangent and cosine are not reciprocals. ::: Treated $\tan\theta$ as $\dfrac{1}{\cos\theta}$.
+- $\cos^2\theta$ :: Tangent has the sine on top. ::: Replaced tangent by cosine.
+- $\cot\theta$ :: Cotangent is $\dfrac{\cos\theta}{\sin\theta}$. ::: Turned the fraction over.
+~plan Write everything in terms of sine and cosine.
+>> $\dfrac{\sin\theta}{\cos\theta} \times \cos\theta$ || Replace the tangent.
+~rule Quotient identity | $\tan\theta$
+>> $\sin\theta$ || Divide out the common factor $\cos\theta$.
+~check Try half a right angle: $1 \times \dfrac{\sqrt2}{2} = \sin 45^\circ$.
+?? simplify(tan(x)*cos(x)-sin(x))==0
+@@frq Basic | From one ratio to the others
+$\theta$ is acute and $\cos\theta = \dfrac{5}{13}$.
+(a) [2] Find $\sin\theta$.
+~plan Use the identity to find the square of the sine, then choose the sign.
+>> $\sin^2\theta = 1 - \dfrac{25}{169} = \dfrac{144}{169}$ || Substitute the cosine. || M1
+~rule Pythagorean identity | $\cos\theta = \dfrac{5}{13}$
+>> $\sin\theta = \dfrac{12}{13}$ || The angle is acute, so take the positive root. || A1
+>> [[geo auto | poly 0,0 5,0 5,12 | rt 5,0 0,0 5,12 | side 5,0 0,0 5 | side 5,12 5,0 12 | side 0,0 5,12 13 | ang 0,0 5,0 5,12 θ]]
+~check A right triangle with sides $5$, $12$ and $13$ has these ratios, since $25 + 144 = 169$.
+= $\sin\theta = \dfrac{12}{13}$
+?? sqrt(1-R(25,169))==R(12,13)
+(b) [2] Find $\tan\theta$ and $\csc\theta$.
+~plan Both come from the sine and the cosine.
+>> $\tan\theta = \dfrac{12/13}{5/13} = \dfrac{12}{5}$ || Divide the sine by the cosine. || A1
+~rule Quotient identity | $\sin\theta = \dfrac{12}{13}$, $\cos\theta = \dfrac{5}{13}$
+>> $\csc\theta = \dfrac{1}{\sin\theta} = \dfrac{13}{12}$ || Turn the sine over. || A1
+~rule Reciprocal trigonometric functions | $\sin\theta = \dfrac{12}{13}$
+~check In the triangle, opposite over adjacent is $12$ over $5$.
+= $\tan\theta = \dfrac{12}{5}$, $\csc\theta = \dfrac{13}{12}$
+?? R(12,13)/R(5,13)==R(12,5)
+@@frq On-level | Simplify expressions
+Simplify each expression. Assume that no denominator is zero.
+(a) [2] $\dfrac{1 - \sin^2\theta}{\cos\theta}$
+~plan The top looks like part of the Pythagorean identity.
+>> $\dfrac{\cos^2\theta}{\cos\theta}$ || Replace $1 - \sin^2\theta$. || M1
+~rule Pythagorean identity | $1 - \sin^2\theta = \cos^2\theta$
+>> $\cos\theta$ || Divide out one factor of $\cos\theta$. || A1
+~check Test the simplified form at $60^\circ$: $\left(1 - \dfrac34\right) \div \dfrac12 = \dfrac12 = \cos 60^\circ$.
+= $\cos\theta$
+?? simplify((1-sin(x)**2)/cos(x)-cos(x))==0
+(b) [3] $\cot\theta\sec\theta$
+~plan Change both factors to sine and cosine before you multiply.
+>> $\dfrac{\cos\theta}{\sin\theta} \times \dfrac{1}{\cos\theta}$ || Use the definitions. || M1A1
+~rule Reciprocal trig functions | $\cot\theta$ and $\sec\theta$
+>> $\dfrac{1}{\sin\theta} = \csc\theta$ || Divide out $\cos\theta$. || A1
+~check At $45^\circ$ cotangent is $1$ and secant is $\sqrt2$, so the product is $1 \times \sqrt2 = \sqrt2 = \csc 45^\circ$.
+= $\csc\theta$
+?? simplify(cos(x)/sin(x)/cos(x)-1/sin(x))==0
+(c) [3] Show that $(1 + \tan^2\theta)\cos^2\theta = 1$.
+~plan Work on the left side only, and multiply out the bracket.
+>> $\cos^2\theta + \tan^2\theta\cos^2\theta$ || Expand the left side. || M1
+~rule Distributive property | $\cos^2\theta$ times each term
+>> $\cos^2\theta + \dfrac{\sin^2\theta}{\cos^2\theta} \times \cos^2\theta = \cos^2\theta + \sin^2\theta$ || Replace $\tan^2\theta$ and simplify. || M1
+~rule Quotient identity | $\tan^2\theta = \dfrac{\sin^2\theta}{\cos^2\theta}$
+>> $= 1$, as required || Add the two squares. || A1
+~rule Pythagorean identity | $\cos^2\theta + \sin^2\theta = 1$
+~check For $\theta = 45^\circ$ the left side is $(1 + 1) \times \dfrac12 = 1$.
+= Shown
+?? simplify((1+tan(x)**2)*cos(x)**2-1)==0
+@@frq Advanced | A sign and a proof
+(a) [4] $\sin\theta = -\dfrac14$ and $180^\circ < \theta < 270^\circ$. Find the exact values of $\cos\theta$ and $\tan\theta$.
+~plan The identity gives the size of the cosine. The quadrant gives its sign.
+>> $\cos^2\theta = 1 - \dfrac{1}{16} = \dfrac{15}{16}$ || Substitute the sine. || M1
+~rule Pythagorean identity | $\sin\theta = -\dfrac14$
+>> $\cos\theta = -\dfrac{\sqrt{15}}{4}$ || Cosine is negative in quadrant III. || A1
+~rule Signs by quadrant | quadrant III
+>> [[geo auto 260 260 | circ 0,0 1 | arr -1.35,0 1.4,0 | arr 0,-1.35 0,1.4 | tag 1.4,0 e x | tag 0,1.4 n y | seg 0,0 -0.968,-0.250 | pt -0.968,-0.250 sw P | dash -0.968,-0.250 -0.968,0]] || $P$ is below the $x$-axis and to the left of the $y$-axis.
+>> $\tan\theta = \dfrac{-1/4}{-\sqrt{15}/4} = \dfrac{1}{\sqrt{15}} = \dfrac{\sqrt{15}}{15}$ || Divide the sine by the cosine. || M1A1
+~rule Quotient identity | $\sin\theta = -\dfrac14$, $\cos\theta = -\dfrac{\sqrt{15}}{4}$
+~check Tangent is positive in quadrant III, and this answer is positive.
+= $\cos\theta = -\dfrac{\sqrt{15}}{4}$, $\tan\theta = \dfrac{\sqrt{15}}{15}$
+?? R(1,16)+R(15,16)==1 and simplify((-R(1,4))/(-sqrt(15)/4)-sqrt(15)/15)==0
+(b) [4] Show that $\tan\theta + \cot\theta = \sec\theta\csc\theta$.
+~plan Write the left side with sine and cosine, then add the two fractions.
+>> $\dfrac{\sin\theta}{\cos\theta} + \dfrac{\cos\theta}{\sin\theta}$ || Replace both ratios. || M1
+~rule Quotient identity | $\tan\theta$ and $\cot\theta$
+>> $\dfrac{\sin^2\theta + \cos^2\theta}{\sin\theta\cos\theta}$ || Use the common denominator $\sin\theta\cos\theta$. || M1
+>> $\dfrac{1}{\sin\theta\cos\theta}$ || The top is $1$. || A1
+~rule Pythagorean identity | the numerator
+>> $\dfrac{1}{\cos\theta} \times \dfrac{1}{\sin\theta} = \sec\theta\csc\theta$, as required || Split the fraction. || A1
+~rule Reciprocal trigonometric functions | $\sec\theta$ and $\csc\theta$
+~check Tangent and cotangent are both $1$ at $45^\circ$, so the left side is $2$. On the right, $\sqrt2 \times \sqrt2 = 2$.
+= Shown
+?? simplify(tan(x)+1/tan(x)-1/(sin(x)*cos(x)))==0
