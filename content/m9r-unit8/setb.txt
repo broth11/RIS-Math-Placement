@@ -1,0 +1,410 @@
+@@mcq 1 | Definition
+Which variable is quantitative and discrete?
+* The number of messages sent in a day :: It is counted: $0, 1, 2, \ldots$
+- The length of a message in seconds :: This is measured, so it is continuous. ::: Mixed up counted and measured.
+- The app used to send a message :: This is a category, so it is qualitative. ::: Mixed up numbers and labels.
+- The mass of a phone :: This is measured, so it is continuous. ::: Mixed up counted and measured.
+~plan "Quantitative" needs an amount. "Discrete" needs separate values.
+>> A number of messages is counted || There is no value between $4$ and $5$ messages.
+~rule Discrete or continuous | $0, 1, 2, 3, \ldots$ only
+~check A length or a mass can be a value such as $4.37$, but a number of messages cannot.
+?? True
+@@mcq 2 | First step
+The mean mass of $4$ boxes is $11$ kg. A fifth box with mass $16$ kg is added. How do you start to find the new mean?
+* Find the total mass of the four boxes, $4 \times 11$ :: The new mean needs the new total.
+- Find $\dfrac{11 + 16}{2}$ :: The four boxes together weigh more than one box. ::: Averaged the mean and the new value.
+- Find $\dfrac{11 + 16}{5}$ :: $11$ is the mean of the four boxes, not their total. ::: Used the mean as the total.
+- Find $16 - 11$ :: The difference is useful later, but it does not give a total. ::: Compared the values only.
+~plan The mean is total divided by number. Find each part again.
+>> $4 \times 11 = 44$ kg || Total for four boxes.
+~rule Mean | total $= 11 \times 4$
+>> $\dfrac{44 + 16}{5} = 12$ kg || Add the new box and divide by $5$.
+~check The new box is heavier than the old mean, so the mean goes up, from $11$ to $12$.
+?? R(44+16,5)==12
+@@take 3 | aps-unit2 b: m4
+@@mcq 4 | Conclusion
+Two brands of lamp have the same mean life, $900$ hours. The standard deviations are $15$ hours for brand F and $80$ hours for brand G. A hotel wants to change all its lamps at the same time. Which brand is better?
+* Brand F, because its lamps last nearly the same time :: A small standard deviation means the lives are close to $900$ hours.
+- Brand G, because its standard deviation is larger :: A larger value means that some lamps stop much earlier. ::: Thought that larger is better.
+- Brand G, because its lamps last longer :: The mean life is the same. ::: Mixed up center and spread.
+- Both are equal, because the means are equal :: The spread is very different. ::: Looked only at the mean.
+~plan The means are equal, so the spread decides.
+>> $15 < 80$ || The lives of brand F are closer to $900$ hours.
+~rule Standard deviation | a typical distance from $900$ hours
+~check With brand G, many lamps would stop near $820$ hours, far from the planned time.
+?? 900-80==820
+@@mcq 5 | Common mistake
+Find the lower quartile, $Q_1$, of $5, \; 7, \; 8, \; 10, \; 13, \; 15, \; 16, \; 20$.
+* $7.5$ :: The lower half is $5, 7, 8, 10$, and its median is halfway between $7$ and $8$.
+- $7$ :: The lower half has four values, so use two of them. ::: Took the second value.
+- $11.5$ :: This is the median of all eight values. ::: Gave the median.
+- $8$ :: Use both middle values of the lower half. ::: Took the third value.
+~plan Split the ordered list in two halves. Find the median of the lower half.
+>> lower half: $5, 7, 8, 10$ || Four of the eight values.
+~rule Median | halfway between the second and third values
+>> $Q_1 = \dfrac{7 + 8}{2} = 7.5$ || Average the two middle values.
+~check Two of the eight values, a quarter, are below $7.5$.
+?? R(7+8,2)==R(15,2)
+@@take 6 | aps-unit2 b: m6
+@@take 7 | aps-unit3 b: m2
+@@take 8 | aps-unit2 b: m3
+@@mcq 9 | Key idea
+In a frequency table, the frequencies are $4, \; 9, \; 11, \; 6$ for the values $1, \; 2, \; 3, \; 4$. How many values are in the data set?
+* $30$ :: Add the frequencies.
+- $4$ :: This is the number of different values. ::: Counted the columns.
+- $10$ :: This is the sum of the different values. ::: Added the wrong row.
+- $79$ :: This is the total of all the values. ::: Found $\sum fx$ in place of $\sum f$.
+~plan The frequency tells how often each value appears.
+>> $4 + 9 + 11 + 6 = 30$ || Add the counts.
+~rule Frequency table | each value and its count
+~check Written out, the list would have four $1$s, nine $2$s, eleven $3$s and six $4$s.
+?? 4+9+11+6==30 and 4+18+33+24==79
+@@mcq 10 | Common mistake
+A student estimates the mean of grouped data and uses the upper end of each interval in place of the middle. How does this change the answer?
+* It is too large. :: Every value used is greater than the middle of its interval.
+- It is too small. :: That happens with the lower ends. ::: Reversed the effect.
+- It is the same. :: Every product in the total changes. ::: Thought that the choice has no effect.
+- It is exact. :: The exact values are still not known. ::: Thought that the ends are real data.
+~plan Compare the upper end of an interval with its middle.
+>> For $10 \leq x < 20$ the student uses $20$ in place of $15$ || $20$ is $5$ too large.
+~rule Mid-interval value | $\dfrac{10 + 20}{2} = 15$
+~check If every interval has width $10$, the estimate is $5$ too large.
+?? 20-15==5
+@@mcq 11 | Conclusion
+The cumulative frequencies for five intervals are $6, \; 19, \; 40, \; 52, \; 60$. Which interval contains the median?
+* The third :: The $30$th and $31$st values are after the first $19$ and among the first $40$.
+- The second :: Only $19$ values are in the first two intervals. ::: Used half of $40$.
+- The fourth :: The first $40$ values come before it. ::: Counted from the top.
+- The fifth :: It holds only the last $8$ values. ::: Chose the total.
+~plan The last number is the total. Find where half of it is reached.
+>> total $60$, half $= 30$ || The last cumulative frequency is the number of values.
+~rule Cumulative frequency | running total
+>> $19 < 30 \leq 40$ || The third interval.
+~check The third interval holds $40 - 19 = 21$ values, the $20$th to the $40$th.
+?? 19<30<=40
+@@frq 1 | On-level | Messages
+The column graph shows the number of messages that $20$ students sent in one hour.
+
+[[bars 3 6 5 4 2 | 0 1 2 3 4 | xl Messages | yl Students | vals]]
+(a) [2] Find the mode, and the number of students who sent fewer than $2$ messages.
+~plan The mode is the value with the tallest column. "Fewer than $2$" means $0$ or $1$.
+>> mode $= 1$ message || The column of height $6$. || A1
+~rule Mode | value under the tallest column
+>> $3 + 6 = 9$ students || Add the first two columns. || A1
+~check The other students are $5 + 4 + 2 = 11$, and $9 + 11 = 20$.
+= Mode $1$; $9$ students
+?? 3+6==9 and 5+4+2==11
+(b) [1] What percent of the students sent exactly $3$ messages?
+~plan Divide the height of the column for $3$ by the total.
+>> $\dfrac{4}{20} = 20\%$ || $4$ of the $20$ students. || A1
+~rule Relative frequency | part $4$, total $20$
+~check $20\%$ is one fifth, and $20 \div 5 = 4$.
+= $20\%$
+?? R(4,20)==R(1,5)
+(c) [2] The teacher also asks how many minutes each student was online. Is this variable discrete or continuous? Which graph shows it best?
+~plan Decide if the time is counted or measured.
+>> Continuous || Time is measured. || A1
+~rule Discrete or continuous | measured, so continuous
+>> A histogram, with touching bars || Group the times in intervals. || A1
+~check Even if students write whole minutes, the real time can be any value.
+= Continuous; a histogram
+?? True
+@@frq 2 | On-level | Two unknown numbers
+Five numbers in order are $3, \; a, \; 9, \; 12, \; b$. Their range is $13$ and their mean is $9$.
+(a) [1] Write down the median.
+~plan The numbers are in order already.
+>> $9$ || The third of five numbers. || A1
+~rule Median | two numbers on each side
+~check $3$ and $a$ are below it, and $12$ and $b$ are above it.
+= $9$
+?? True
+(b) [1] Find $b$.
+~plan The range uses the smallest and the largest number.
+>> $b - 3 = 13$, so $b = 16$ || Add $3$ to both sides. || A1
+~rule Range | largest $b$, smallest $3$
+~check $16$ is greater than $12$, so the order is right.
+= $b = 16$
+?? 16-3==13
+(c) [2] Find $a$.
+~plan Use the mean to get the total of all five numbers.
+>> $3 + a + 9 + 12 + 16 = 5 \times 9 = 45$ || The total in two ways. || M1
+~rule Mean | total $= 9 \times 5$
+>> $a + 40 = 45$, so $a = 5$ || Subtract $40$. || A1
+~check $5$ is between $3$ and $9$, as the order needs.
+= $a = 5$
+?? 3+5+9+12+16==45
+@@take 3 | aps-unit2 b: f4
+@@frq 4 | On-level | Standard deviation by hand
+Six students read these numbers of pages in a break: $2, \; 4, \; 9, \; 9, \; 14, \; 16$.
+(a) [1] Show that the mean is $9$.
+~plan Add the values and divide by $6$.
+>> $\bar{x} = \dfrac{54}{6} = 9$ || The sum is $54$. || A1
+~rule Mean | sum $54$, $6$ values
+~check The distances below the mean, $7 + 5$, equal the distances above it, $5 + 7$.
+= $\bar{x} = 9$
+?? 2+4+9+9+14+16==54
+(b) [3] Find the standard deviation with a table. Give your answer to $3$ significant figures.
+~plan Find each distance from $9$, square it, then average the squares and take the root.
+>> $x - \bar{x}$: $-7, -5, 0, 0, 5, 7$ || Subtract the mean from each value. || M1
+>> squares: $49, 25, 0, 0, 25, 49$, with sum $148$ || Square each distance and add. || M1
+>> $\sigma = \sqrt{\dfrac{148}{6}} = 4.97$ || Divide by $6$, then take the square root. || A1
+~rule Standard deviation | sum of squares $148$, $n = 6$
+~check The distances are $0$, $5$ or $7$, so a typical distance near $5$ makes sense.
+= $\sigma = 4.97$
+?? near(sqrt(R(148,6)),4.9666,0.001)
+(c) [1] Another group has the same mean and $\sigma = 1.2$. What does this say?
+~plan Compare the two standard deviations.
+>> The students in that group read more similar numbers of pages || Their values are closer to $9$. || R1
+~rule Standard deviation | a smaller value means less spread
+~check $1.2$ is about a quarter of $4.97$.
+= Their numbers of pages are closer together
+?? 1.2<4.97
+@@frq 5 | On-level | Test for an outlier
+The numbers of visitors to a small museum on $12$ days, in order, are
+$$8, \; 9, \; 11, \; 12, \; 12, \; 13, \; 15, \; 16, \; 17, \; 19, \; 20, \; 34$$
+(a) [3] Find the median, the quartiles and the interquartile range.
+~plan Split the $12$ values in two halves of six.
+>> median $= \dfrac{13 + 15}{2} = 14$ || The sixth and seventh values. || A1
+~rule Median | $12$ values
+>> $Q_1 = \dfrac{11 + 12}{2} = 11.5$ and $Q_3 = \dfrac{17 + 19}{2} = 18$ || Medians of the halves. || A1
+>> IQR $= 18 - 11.5 = 6.5$ || Subtract. || A1
+~rule Interquartile range | $Q_1 = 11.5$, $Q_3 = 18$
+~check Three values are below $11.5$, three are above $18$, and six are between.
+= Median $14$, $Q_1 = 11.5$, $Q_3 = 18$, IQR $6.5$
+?? R(13+15,2)==14 and R(17+19,2)==18 and 18-R(23,2)==R(13,2)
+(b) [2] Is $34$ an outlier? Show your test.
+~plan Compare $34$ with the upper limit.
+>> $18 + 1.5(6.5) = 27.75$ || Upper limit. || M1
+~rule 1.5 times IQR rule | $Q_3 = 18$, IQR $= 6.5$
+>> $34 > 27.75$, so yes || It is above the limit. || A1
+~check The next largest value, $20$, is below the limit, so $34$ is the only outlier on the right.
+= Yes: $34 > 27.75$
+?? 18+R(3,2)*R(13,2)==R(111,4)
+@@take 6 | aps-unit2 b: f6
+@@frq 7 | On-level | Rent
+The monthly rents of some offices have mean $18$, median $16$, standard deviation $5$ and interquartile range $7$, all in thousand baht. Next year every rent goes up by $10\%$.
+(a) [2] Find the new mean and the new median.
+~plan An increase of $10\%$ multiplies every rent by $1.1$.
+>> mean $18 \times 1.1 = 19.8$ || Multiply the center. || A1
+~rule Percent increase | $10\%$ more is a factor $1.1$
+>> median $16 \times 1.1 = 17.6$ || Use the same factor. || A1
+~rule Multiplying by a constant | the constant is $1.1$
+~check $10\%$ of $18$ is $1.8$, and $18 + 1.8 = 19.8$.
+= Mean $19.8$, median $17.6$ (thousand baht)
+?? 18*R(11,10)==R(198,10) and 16*R(11,10)==R(176,10)
+(b) [2] Find the new standard deviation and the new interquartile range.
+~plan Multiplying also stretches the gaps between the rents.
+>> standard deviation $5 \times 1.1 = 5.5$ || Multiply the spread. || A1
+~rule Multiplying by a constant | spread times $1.1$
+>> interquartile range $7 \times 1.1 = 7.7$ || Multiply again. || A1
+~check Expensive offices go up by more baht than cheap ones, so the spread must grow.
+= Standard deviation $5.5$, IQR $7.7$ (thousand baht)
+?? 5*R(11,10)==R(55,10) and 7*R(11,10)==R(77,10)
+(c) [2] In place of $10\%$, every rent goes up by $2$ thousand baht. Which of the four measures change, and what are they now?
+~plan Adding the same number moves every rent by the same distance.
+>> mean $20$ and median $18$ || Add $2$ to the center. || A1
+~rule Adding a constant | add $2$
+>> The standard deviation $5$ and the interquartile range $7$ do not change || The gaps stay the same. || A1
+~check Two rents of $10$ and $15$ become $12$ and $17$, still $5$ apart.
+= Mean $20$ and median $18$ change; the other two stay $5$ and $7$
+?? 18+2==20 and 17-12==5
+@@take 8 | aps-unit2 b: f3
+@@frq 9 | On-level | Late trains
+A station writes down how many trains are late each day for $30$ days.
+| Late trains ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$
+| Days ¦ $7$ ¦ $10$ ¦ $8$ ¦ $4$ ¦ $1$
+(a) [2] Find the mean number of late trains in a day.
+~plan Find the total number of late trains, then share it among $30$ days.
+>> $0(7) + 1(10) + 2(8) + 3(4) + 4(1) = 42$ || Multiply down and add. || M1
+~rule Mean from a frequency table | $\sum fx = 42$, $\sum f = 30$
+>> $\dfrac{42}{30} = 1.4$ || Divide the total by the number of values. || A1
+~check Most days have $0$, $1$ or $2$ late trains, so $1.4$ makes sense.
+= $1.4$
+?? 10+16+12+4==42 and R(42,30)==R(14,10)
+(b) [1] Find the standard deviation $\sigma$ with a calculator.
+~plan Use the days as the frequency list.
+>> $\sigma = 1.08$ || Read $\sigma_x$, with $n = 30$. || A1
+~rule Statistics from the calculator | data in List 1, frequency in List 2
+~check The values go from $0$ to $4$, so a typical distance of about $1$ from the mean is reasonable.
+= $1.08$
+?? near(sqrt(R(10+32+36+16,30)-R(14,10)**2),1.0832,0.001)
+(c) [2] Find the median.
+~plan Find the $15$th and $16$th days by counting along the frequencies.
+>> $7$ days have $0$, and $7 + 10 = 17$ days have $0$ or $1$ || Running total. || M1
+~rule Median | $15$th and $16$th of $30$ values
+>> Both middle values are $1$, so the median is $1$ || $8$th to $17$th values. || A1
+~check $13$ days have more than $1$ late train, which is less than half of $30$.
+= $1$
+?? 7<15 and 16<=17 and 8+4+1==13
+@@frq 10 | On-level | Heights of trees
+The histogram shows the heights of $50$ young trees.
+
+[[bars hist 5 12 18 10 5 | 0 8 16 24 32 40 | xl Height (cm) | yl Trees | vals]]
+(a) [3] Estimate the mean height.
+~plan Each bar has a middle value and a frequency. Use them as in a frequency table.
+>> $4, 12, 20, 28, 36$ || Mid-interval values. || A1
+~rule Mid-interval value | $\dfrac{0 + 8}{2} = 4$
+>> $4(5) + 12(12) + 20(18) + 28(10) + 36(5) = 984$ || Multiply and add. || M1
+~rule Mean from a frequency table | $\sum fx = 984$, $\sum f = 50$
+>> $\dfrac{984}{50} = 19.7$ cm || Divide and round. || A1
+~check The histogram is roughly symmetric around the $16$ to $24$ bar, and $19.7$ is inside it.
+= $19.7$ cm
+?? 20+144+360+280+180==984 and near(R(984,50),19.68)
+(b) [1] In which interval is the median?
+~plan Count the trees from the left until you pass $25$.
+>> $5 + 12 = 17$ and $17 + 18 = 35$, so $16$ to $24$ cm || The $25$th and $26$th trees are there. || A1
+~rule Median | $25$th and $26$th of $50$ values
+~check $15$ trees are taller than $24$ cm, less than half.
+= $16$ to $24$ cm
+?? 17<25 and 26<=35
+(c) [2] Could the tallest tree be $33$ cm? Could the mean be exactly $19.7$ cm? Explain.
+~plan Think about what the histogram tells you, and what it hides.
+>> Yes: the last bar has heights from $32$ to $40$ cm, and $33$ is in it || The exact values are hidden. || R1
+~rule Histogram | gives a count for each interval, not the single values
+>> Possibly, but it is not certain, because $19.7$ is only an estimate || It uses middle values. || R1
+~rule Mid-interval value | stands for heights that are not known
+~check If every tree were at the lower end of its interval, the mean would be $4$ cm less.
+= Yes, both are possible, because the exact heights are not known
+?? 32<=33<40
+@@frq 11 | On-level | Points in a game
+The table shows the points of $100$ players.
+| Points ¦ $0 \leq p < 20$ ¦ $20 \leq p < 40$ ¦ $40 \leq p < 60$ ¦ $60 \leq p < 80$ ¦ $80 \leq p < 100$
+| Players ¦ $10$ ¦ $25$ ¦ $35$ ¦ $20$ ¦ $10$
+(a) [3] Make a cumulative frequency table and draw the graph.
+~plan Add the frequencies one after another and plot each total at the upper end.
+>> $10, 35, 70, 90, 100$ || Running totals. || A1
+~rule Cumulative frequency | upper ends $20, 40, 60, 80, 100$
+>> $(20, 10)$, $(40, 35)$, $(60, 70)$, $(80, 90)$, $(100, 100)$, from $(0, 0)$ || Pair the totals with the upper ends. || M1
+>> [[plot 0 105 0 110 | seg 0,0 20,10 nn | seg 20,10 40,35 nn | seg 40,35 60,70 nn | seg 60,70 80,90 nn | seg 80,90 100,100 nn | dots 0,0 20,10 40,35 60,70 80,90 100,100 | step 20 10 | xl Points | yl Players]] || Join the points. || A1
+~check The last total is $100$, the number of players.
+= Totals $10, 35, 70, 90, 100$, plotted at $20, 40, 60, 80, 100$
+?? 10+25==35 and 35+35==70 and 70+20==90
+(b) [2] Use the graph to estimate the median and the upper quartile, $Q_3$.
+~plan Read across at $50$ and at $75$ players.
+>> median $\approx 49$ points || At $50$ players. || A1
+~rule Quartiles from a cumulative frequency graph | $n = 100$: read at $50$ and $75$
+>> $Q_3 \approx 65$ points || At $75$ players. || A1
+~check $70$ players have fewer than $60$ points, so $Q_3$ must be a little more than $60$.
+= Median about $49$, $Q_3$ about $65$
+?? near(40+R(15,35)*20,48.571) and 60+R(5,20)*20==65
+(c) [2] The best $15\%$ of the players go to the next round. Estimate the points they need.
+~plan If $15\%$ are above, $85\%$ are below.
+>> Read the graph at $85$ players || $85\%$ of $100$ is $85$. || M1
+~rule Percent as a decimal | $85\% = 0.85$
+>> About $75$ points || Go across from $85$ and down. || A1
+~check $90$ players have fewer than $80$ points, so the limit must be below $80$.
+= About $75$ points
+?? 60+R(15,20)*20==75
+@@frq 2,3,4 | Multistage | Seven parcels
+Seven parcels have masses, in kilograms, of $3, \; 5, \; 5, \; 6, \; 8, \; 9, \; m$. The mean is $8$ kg.
+(a) [2] Find $m$.
+~plan Find the total mass from the mean.
+>> $7 \times 8 = 56$ || Total of the seven parcels. || M1
+~rule Mean | total $= 8 \times 7$
+>> $m = 56 - 36 = 20$ || The six known masses add to $36$. || A1
+~check $20$ is much more than $8$, because five of the six other masses are not more than $8$.
+= $m = 20$
+?? 56-(3+5+5+6+8+9)==20
+(b) [2] Find the median and the mode.
+~plan The masses are in order, with $20$ at the end.
+>> median $= 6$ kg || The fourth of seven. || A1
+~rule Median | three values on each side
+>> mode $= 5$ kg || It appears twice. || A1
+~rule Mode | most frequent value
+~check Both are less than the mean, as the outlier on the right suggests.
+= Median $6$ kg, mode $5$ kg
+?? True
+(c) [2] The parcel of $m$ kg is sent and removed from the list. Find the new mean and the new median.
+~plan Now there are six values with a smaller total.
+>> mean $= \dfrac{36}{6} = 6$ kg || The total is $36$. || A1
+~rule Mean | sum $36$, $6$ values
+>> median $= \dfrac{5 + 6}{2} = 5.5$ kg || Third and fourth values. || A1
+~rule Median | halfway between $5$ and $6$
+~check The mean fell by $2$ kg but the median by only $0.5$ kg, because the median is resistant.
+= Mean $6$ kg, median $5.5$ kg
+?? 36/6==6
+(d) [2] Without a calculation, does the standard deviation go up or down when the parcel is removed? Then find $\sigma$ for the six parcels.
+~plan The removed value is far from the mean.
+>> It goes down, because the value farthest from the mean is gone || The rest are closer together. || R1
+~rule Standard deviation | typical distance from the mean
+>> $\sigma = \sqrt{\dfrac{9 + 1 + 1 + 0 + 4 + 9}{6}} = 2$ kg || Squared distances from $6$. || A1
+~check The calculator shows $\sigma_x = 2$ for the list $3, 5, 5, 6, 8, 9$.
+= It goes down; $\sigma = 2$ kg
+?? sqrt(R(9+1+1+0+4+9,6))==2
+@@frq 5,6,7 | Multistage | Marks on a language test
+The box plot shows the marks of $80$ students on a test out of $50$.
+
+[[boxplot 0 50 5 | 8 20 26 32 46 | Marks]]
+(a) [2] Write down the median and find the interquartile range.
+~plan Read the line in the box and the ends of the box.
+>> median $= 26$ || Line inside the box. || A1
+~rule Boxplot | $Q_1 = 20$, median $26$, $Q_3 = 32$
+>> IQR $= 32 - 20 = 12$ || Width of the box. || A1
+~rule Interquartile range | $Q_3 - Q_1$
+~check The median is in the middle of the box, $6$ marks from each end.
+= Median $26$, IQR $12$
+?? 32-20==12 and 26-20==32-26
+(b) [2] About how many students have a mark of more than $32$?
+~plan $32$ is the upper quartile, so a quarter of the students are above it.
+>> $25\%$ of $80$ || Above $Q_3$. || M1
+~rule Boxplot | each part holds about a quarter
+>> about $20$ students || Multiply by $0.25$. || A1
+~check The other three quarters are about $60$ students, and $60 + 20 = 80$.
+= About $20$ students
+?? 80/4==20
+(c) [2] Show that the largest mark is not an outlier.
+~plan Compare it with the upper limit.
+>> $32 + 1.5(12) = 50$ || Upper limit. || M1
+~rule 1.5 times IQR rule | $Q_3 = 32$, IQR $= 12$
+>> $46 < 50$, so $46$ is not an outlier || It is inside the limit. || A1
+~check The smallest mark is not an outlier either, because the lower limit is $20 - 18 = 2$.
+= $46 < 50$, so it is not an outlier
+?? 32+18==50 and 20-18==2
+(d) [2] The marks are doubled to make them out of $100$. Draw the new box plot and give the new interquartile range.
+~plan Every one of the five numbers is multiplied by $2$.
+>> [[boxplot 0 100 10 | 16 40 52 64 92 | New marks]] || Double each of the five numbers. || A1
+~rule Multiplying by a constant | the constant is $2$
+>> IQR $= 64 - 40 = 24$ || Twice the old one. || A1
+~check $2 \times 12 = 24$ gives the same result.
+= Five numbers $16, 40, 52, 64, 92$; IQR $24$
+?? 2*12==24 and 2*46==92
+@@frq 9,10,11 | Multistage | Water used by homes
+A town records the water used in one week by $100$ homes.
+| Water (m³) ¦ $0 \leq w < 2$ ¦ $2 \leq w < 4$ ¦ $4 \leq w < 6$ ¦ $6 \leq w < 8$ ¦ $8 \leq w < 10$
+| Homes ¦ $12$ ¦ $30$ ¦ $k$ ¦ $16$ ¦ $6$
+(a) [1] Find $k$.
+~plan The frequencies add to the number of homes.
+>> $k = 100 - (12 + 30 + 16 + 6) = 36$ || Subtract the known frequencies. || A1
+~rule Frequency table | the total is $100$
+~check $12 + 30 + 36 + 16 + 6 = 100$.
+= $k = 36$
+?? 100-(12+30+16+6)==36
+(b) [3] Estimate the mean and the standard deviation $\sigma$.
+~plan Put the mid-interval values and the frequencies in two lists.
+>> $1, 3, 5, 7, 9$ with $12, 30, 36, 16, 6$ || Set the frequency to the second list. || M1
+~rule Mid-interval value | $\dfrac{0 + 2}{2} = 1$
+>> $\bar{x} = 4.48$ m³ || The total is $448$ m³. || A1
+~rule Statistics from the calculator | $\bar{x}$ and $\sigma_x$
+>> $\sigma = 2.11$ m³ || Round to $3$ significant figures. || A1
+~check By hand, $12 + 90 + 180 + 112 + 54 = 448$, and $448 \div 100 = 4.48$.
+= Mean $4.48$ m³, $\sigma = 2.11$ m³
+?? 12+90+180+112+54==448 and near(sqrt(R(12+270+900+784+486,100)-R(448,100)**2),2.1094,0.0005)
+(c) [3] Find the cumulative frequencies and estimate the median from a graph.
+~plan Keep a running total, plot it at the upper ends, and read across at $50$.
+>> $12, 42, 78, 94, 100$ || Running totals. || A1
+~rule Cumulative frequency | upper ends $2, 4, 6, 8, 10$
+>> [[plot 0 10.5 0 110 | seg 0,0 2,12 nn | seg 2,12 4,42 nn | seg 4,42 6,78 nn | seg 6,78 8,94 nn | seg 8,94 10,100 nn | dots 0,0 2,12 4,42 6,78 8,94 10,100 | arr 0,50 4.44,50 | arr 4.44,50 4.44,0 | step 1 10 | xl Water (m³) | yl Homes]] || Go across from $50$ homes. || M1
+>> median $\approx 4.4$ m³ || Read the value below. || A1
+~rule Quartiles from a cumulative frequency graph | $n = 100$: median at $50$
+~check The median is close to the mean, $4.48$, so the shape is nearly symmetric.
+= Totals $12, 42, 78, 94, 100$; median about $4.4$ m³
+?? 12+30==42 and 42+36==78 and 78+16==94 and near(4+R(8,36)*2,4.444)
+(d) [2] Homes that use $8$ m³ or more pay extra. What percent of the homes pay extra? Is a home with $8$ m³ far from the mean?
+~plan Count the last interval, then measure the distance in standard deviations.
+>> $6$ of $100$ homes, $6\%$ || $100 - 94 = 6$. || A1
+~rule Relative frequency | part $6$, total $100$
+>> Yes: $8 - 4.48 = 3.52$ m³, more than one and a half standard deviations || Compare with $\sigma$. || R1
+~rule Standard deviation | typical distance from the mean
+~check Only a few homes are that far to the right, which agrees with $6\%$.
+= $6\%$; yes, it is more than $1.5$ standard deviations above the mean
+?? near(R(352,100)/2.1094,1.6687,0.001)

@@ -1,0 +1,397 @@
+@@mcq 1 | Definition
+Which of these gives qualitative data?
+* The color of each car in a car park :: A color is a category, not a number that counts or measures.
+- The number of doors on each car :: This is counted, so it is quantitative and discrete. ::: Mixed up counts and categories.
+- The mass of each car :: This is measured, so it is quantitative and continuous. ::: Mixed up measurements and categories.
+- The age of each car in years :: Age is a measurement of time. ::: Thought that whole numbers are labels.
+~plan Look for the variable whose answers are words, not amounts.
+>> "Red", "white" and "blue" are categories || They cannot be added.
+~rule Types of data | qualitative: categories
+~check The other three answers are amounts, so a mean makes sense for them.
+?? True
+@@mcq 2 | First step
+The mean of five numbers is $12$. Four of them are $9, \; 10, \; 14, \; 15$. What do you find first to get the fifth number?
+* $5 \times 12 = 60$ :: The total of all five numbers comes from the mean.
+- $\dfrac{9 + 10 + 14 + 15}{4}$ :: The mean of four numbers does not use the $12$. ::: Averaged only the known numbers.
+- $12 - 9 = 3$ :: One difference does not give the missing number. ::: Compared the mean with one value.
+- $4 \times 12 = 48$ :: The mean is for five numbers. ::: Used the number of known values.
+~plan Turn the mean into a total. Then take away what you know.
+>> $5 \times 12 = 60$ || Number of values times the mean.
+~rule Mean | total $= 12 \times 5$
+>> $60 - 48 = 12$ || The fifth number is $12$.
+~check $9 + 10 + 14 + 15 + 12 = 60$, and $60 \div 5 = 12$.
+?? 5*12-(9+10+14+15)==12
+@@take 3 | aps-unit2 a: m4
+@@take 4 | aps-unit2 b: m5
+@@take 5 | aps-unit2 a: m6
+@@mcq 6 | Conclusion
+The box plots show the marks of two classes.
+
+[[boxplot 0 50 10 | 8 20 26 38 48 | Class P | 14 24 30 34 42 | Class Q | xl Marks]]
+Which class is more consistent?
+* Class Q, because its box and its range are narrower :: A smaller spread means more similar marks.
+- Class P, because it has the highest mark :: One high mark does not show consistency. ::: Looked only at the largest value.
+- Class P, because its box is wider :: A wide box means more spread. ::: Reversed the meaning of the width.
+- They are equally consistent :: The interquartile ranges are $18$ and $10$. ::: Did not compare the widths.
+~plan Consistent means a small spread. Compare the IQR and the range.
+>> P: IQR $= 38 - 20 = 18$; Q: IQR $= 34 - 24 = 10$ || Subtract the quartiles.
+~rule Interquartile range | $Q_3 - Q_1$ for each class
+~check The ranges agree: $40$ for P and $28$ for Q.
+?? 38-20==18 and 34-24==10 and 48-8==40 and 42-14==28
+@@take 7 | aps-unit3 a: m2
+@@take 8 | aps-unit2 a: m3
+@@mcq 9 | Common mistake
+| Rooms ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$
+| Homes ¦ $6$ ¦ $10$ ¦ $3$ ¦ $1$
+A student says that the mean number of rooms is $\dfrac{2 + 3 + 4 + 5}{4} = 3.5$. What is the mean?
+* $2.95$ :: There are $59$ rooms in $20$ homes.
+- $3.5$ :: This does not use the number of homes. ::: Averaged the values only.
+- $5$ :: This is the mean of the frequencies. ::: Averaged the second row.
+- $14.75$ :: Divide by $20$ homes, not by $4$ columns. ::: Divided the total by the number of columns.
+~plan Find all the rooms, then share them among all the homes.
+>> $2(6) + 3(10) + 4(3) + 5(1) = 59$ || Multiply down and add.
+~rule Mean from a frequency table | $\sum fx = 59$, $\sum f = 20$
+>> $\dfrac{59}{20} = 2.95$ || Divide the total by the number of values.
+~check Most homes have $2$ or $3$ rooms, so a mean just below $3$ makes sense.
+?? 12+30+12+5==59 and R(59,20)==R(295,100)
+@@mcq 10 | Key idea
+Which number stands for the values in the interval $12 \leq x < 20$ when you estimate a mean?
+* $16$ :: It is halfway between $12$ and $20$.
+- $8$ :: This is the width of the interval. ::: Subtracted the ends.
+- $20$ :: This is the upper end, used for cumulative frequency. ::: Mixed up two methods.
+- $4$ :: This is half of the width. ::: Forgot to add it to the lower end.
+~plan Find the middle of the interval.
+>> $\dfrac{12 + 20}{2} = 16$ || Average the two ends.
+~rule Mid-interval value | ends $12$ and $20$
+~check $16$ is $4$ more than $12$ and $4$ less than $20$.
+?? R(12+20,2)==16
+@@mcq 11 | Definition
+A cumulative frequency graph for $200$ people is drawn. At which height do you read the upper quartile?
+* $150$ :: Three quarters of $200$ people are below the upper quartile.
+- $75$ :: The scale shows people, not percents. ::: Read $75\%$ as $75$ people.
+- $50$ :: This height gives the lower quartile. ::: Mixed up the quartiles.
+- $100$ :: This height gives the median. ::: Used half of the total.
+~plan The upper quartile has three quarters of the data below it.
+>> $\dfrac34 \times 200 = 150$ || Find three quarters of the total.
+~rule Quartiles from a cumulative frequency graph | $n = 200$
+~check A quarter of the people, $50$, are above it, and $150 + 50 = 200$.
+?? R(3,4)*200==150
+@@frq 1 | On-level | A bakery
+A bakery writes down three things about each order: the number of loaves, the mass of the parcel, and how the customer pays.
+(a) [3] State the type of each variable: qualitative, discrete or continuous.
+~plan Ask first if it is a number that counts or measures. Then ask which of the two.
+>> number of loaves: discrete || It is counted. || A1
+~rule Discrete or continuous | counted: discrete; measured: continuous
+>> mass: continuous || It is measured. || A1
+>> way of paying: qualitative || "Cash" or "card" is a category. || A1
+~rule Types of data | categories
+~check You can find a mean number of loaves and a mean mass, but not a mean way of paying.
+= Discrete; continuous; qualitative
+?? True
+(b) [2] The numbers of loaves in $12$ orders are $1, 2, 1, 3, 1, 2, 2, 1, 4, 1, 2, 3$. Draw a column graph.
+~plan Count how often each number appears before you draw.
+>> frequencies $5, 4, 2, 1$ for $1, 2, 3, 4$ loaves || Their total is $12$. || M1
+~rule Frequency table | each value and its count
+>> [[bars 5 4 2 1 | 1 2 3 4 | xl Loaves | yl Orders]] || Gaps between the columns show discrete data. || A1
+~check The tallest column is at $1$, the most common number in the list.
+= Columns of height $5, 4, 2, 1$
+?? [[1,2,1,3,1,2,2,1,4,1,2,3].count(k) for k in (1,2,3,4)]==[5,4,2,1]
+@@take 2 | aps-unit2 a: f4
+@@frq 3 | On-level | Delivery fees
+An online shop charges these fees, in baht, for nine orders: $40, \; 35, \; 40, \; 45, \; 40, \; 30, \; 35, \; 40, \; 235$.
+(a) [2] Find the mean and the median.
+~plan Add all the fees for the mean. Order them for the median.
+>> mean $= \dfrac{540}{9} = 60$ baht || The sum is $540$. || A1
+~rule Mean | sum $540$, $9$ values
+>> $30, 35, 35, 40, 40, 40, 40, 45, 235$: median $40$ baht || The fifth value. || A1
+~rule Median | four values on each side
+~check Eight of the nine fees are below the mean, which shows the pull of $235$.
+= Mean $60$ baht, median $40$ baht
+?? 40*4+35*2+45+30+235==540 and 540/9==60
+(b) [2] The $235$ baht was for sending an order to another country. It is removed. Find the new mean and median.
+~plan Take $235$ away from the total and count the values again.
+>> mean $= \dfrac{305}{8} = 38.125 \approx 38.1$ baht || $540 - 235 = 305$, for $8$ orders. || A1
+~rule Mean | sum $305$, $8$ values
+>> median $= 40$ baht || The fourth and fifth values are both $40$. || A1
+~rule Median | halfway between two equal values
+~check Without the outlier the mean is close to the median.
+= Mean $38.1$ baht, median $40$ baht
+?? near(R(305,8),38.125)
+(c) [1] Which measure is better for a typical fee when all nine orders are used? Why?
+~plan Look at which number moved in (b).
+>> The median, because the outlier does not change it || The mean moved from $60$ to $38.1$. || R1
+~rule Resistant measure | the median stayed at $40$
+~check No fee in the list is close to $60$, but four fees are exactly $40$.
+= The median, because it is not affected by the outlier
+?? True
+@@frq 4 | On-level | Two runners
+Two runners train for a race. Their times for the same distance on six days, in minutes, are shown.
+| Dao ¦ $20$ ¦ $22$ ¦ $25$ ¦ $25$ ¦ $28$ ¦ $30$
+| Ken ¦ $24$ ¦ $25$ ¦ $25$ ¦ $25$ ¦ $25$ ¦ $26$
+(a) [2] Find the mean for each runner.
+~plan Add each row and divide by $6$.
+>> Dao: $\dfrac{150}{6} = 25$ minutes || The sum is $150$. || A1
+~rule Mean | $6$ values each
+>> Ken: $\dfrac{150}{6} = 25$ minutes || The sum is also $150$. || A1
+~check Both lists are balanced around $25$.
+= $25$ minutes for both
+?? 20+22+25+25+28+30==150 and 24+25*4+26==150
+(b) [3] Use a calculator to find the standard deviation $\sigma$ for each runner. What do the two values tell you?
+~plan Read $\sigma_x$ for each list, then say what the difference means for the runners.
+>> Dao: $\sigma = 3.37$ minutes || Round to $3$ significant figures. || A1
+~rule Statistics from the calculator | read $\sigma_x$
+>> Ken: $\sigma = 0.577$ minutes || The values are very close together. || A1
+>> Ken's times are more consistent, although the mean times are equal || A smaller $\sigma$ means times closer to $25$. || R1
+~rule Standard deviation | typical distance from $25$ minutes
+~check The ranges are $10$ minutes for Dao and $2$ minutes for Ken, which agree.
+= Dao $3.37$, Ken $0.577$: Ken is more consistent
+?? near(sqrt(R(25+9+9+25,6)),3.3665) and near(sqrt(R(2,6)),0.57735,0.001)
+@@take 5 | aps-unit2 a: f6
+@@frq 6 | On-level | Queues at two shops
+The box plots show the time that customers wait in two shops.
+
+[[boxplot 0 20 2 | 2 5 9 12 18 | Shop A | 4 6 7 9 13 | Shop B | xl Time (min)]]
+(a) [2] Find the interquartile range for each shop.
+~plan Read the two ends of each box.
+>> Shop A: $12 - 5 = 7$ minutes || $Q_1 = 5$ and $Q_3 = 12$. || A1
+~rule Interquartile range | width of the box
+>> Shop B: $9 - 6 = 3$ minutes || $Q_1 = 6$ and $Q_3 = 9$. || A1
+~check The box for A looks more than twice as wide as the box for B.
+= $7$ minutes and $3$ minutes
+?? 12-5==7 and 9-6==3
+(b) [1] About what percent of the customers in Shop A wait more than $12$ minutes?
+~plan $12$ is the upper quartile of Shop A.
+>> About $25\%$ || A quarter of the data is above $Q_3$. || A1
+~rule Boxplot | each part holds about a quarter
+~check The other three parts, up to $12$ minutes, hold about $75\%$.
+= About $25\%$
+?? 100-75==25
+(c) [2] Compare the two shops. Use one measure of center and one of spread.
+~plan Write one sentence about the medians and one about the spread, in context.
+>> Shop B usually has shorter waits: median $7$ minutes against $9$ || Compare the centers. || A1
+~rule Median | line inside the box
+>> The waits in Shop B vary less: IQR $3$ against $7$ minutes || Compare the spread. || A1
+~check The longest wait is also shorter in Shop B, $13$ minutes against $18$.
+= Shop B has a smaller median and a smaller IQR: shorter and more similar waits
+?? 7<9 and 3<7
+@@frq 7 | On-level | A correction to the data
+The heights of the plants in an experiment have mean $32$ cm, median $30$ cm, range $24$ cm and standard deviation $6$ cm. The ruler was placed wrongly, so $2$ cm must be added to every height.
+(a) [2] Find the corrected mean and median.
+~plan Every plant is $2$ cm taller than written, so the center moves by $2$ cm.
+>> mean $34$ cm || $32 + 2$ || A1
+~rule Adding a constant | add $2$ to each measure of center
+>> median $32$ cm || $30 + 2$ || A1
+~check The mean is still $2$ cm greater than the median.
+= Mean $34$ cm, median $32$ cm
+?? 32+2==34 and 30+2==32
+(b) [1] Find the corrected range and standard deviation.
+~plan Ask if the gaps between the heights change.
+>> range $24$ cm and standard deviation $6$ cm || They stay the same. || A1
+~rule Adding a constant | no effect on the spread
+~check The tallest and the shortest plant both gain $2$ cm, so their difference is still $24$ cm.
+= Range $24$ cm, standard deviation $6$ cm
+?? True
+(c) [2] The corrected heights are changed to millimeters. Find the new mean and standard deviation.
+~plan One centimeter is $10$ mm, so every value is multiplied by $10$.
+>> mean $34 \times 10 = 340$ mm || Multiply the center. || A1
+~rule Multiplying by a constant | the constant is $10$
+>> standard deviation $6 \times 10 = 60$ mm || Multiply the spread as well. || A1
+~check These are the same lengths in a smaller unit, so the numbers must be larger.
+= Mean $340$ mm, standard deviation $60$ mm
+?? 34*10==340 and 6*10==60
+@@take 8 | aps-unit2 a: f3
+@@frq 9 | On-level | Eggs in a nest
+The table shows the number of eggs in $24$ nests.
+| Eggs ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$
+| Nests ¦ $2$ ¦ $6$ ¦ $9$ ¦ $5$ ¦ $2$
+(a) [2] Find the mean number of eggs. Round to $3$ significant figures.
+~plan Find the total number of eggs, then divide by the number of nests.
+>> $1(2) + 2(6) + 3(9) + 4(5) + 5(2) = 71$ || Multiply down and add. || M1
+~rule Mean from a frequency table | $\sum fx = 71$, $\sum f = 24$
+>> $\dfrac{71}{24} = 2.96$ || Divide the total by the number of values. || A1
+~check The table is almost symmetric around $3$, so a mean near $3$ makes sense.
+= $2.96$ eggs
+?? 2+12+27+20+10==71 and near(R(71,24),2.9583)
+(b) [2] Find the median and the mode.
+~plan The median is between the $12$th and $13$th nests.
+>> $2 + 6 = 8$ and $8 + 9 = 17$, so the median is $3$ || The $9$th to $17$th nests have $3$ eggs. || A1
+~rule Median | $12$th and $13$th of $24$ values
+>> mode $= 3$ || The largest frequency is $9$. || A1
+~rule Mode | value with frequency $9$
+~check The mean, the median and the mode are all close to $3$.
+= Median $3$, mode $3$
+?? 8<12 and 13<=17
+(c) [1] What percent of the nests have fewer than $3$ eggs?
+~plan Count the nests with $1$ or $2$ eggs.
+>> $\dfrac{2 + 6}{24} = 33.3\%$ || Divide by all the nests. || A1
+~rule Relative frequency | part $8$, total $24$
+~check $8$ is a third of $24$.
+= $33.3\%$
+?? R(8,24)==R(1,3)
+@@frq 10 | On-level | Speeds on a road
+The speeds of $50$ cars are measured.
+| Speed (km/h) ¦ $40 \leq v < 50$ ¦ $50 \leq v < 60$ ¦ $60 \leq v < 70$ ¦ $70 \leq v < 80$ ¦ $80 \leq v < 90$
+| Cars ¦ $4$ ¦ $10$ ¦ $16$ ¦ $14$ ¦ $6$
+(a) [3] Estimate the mean speed.
+~plan Use the middle of each interval with its frequency.
+>> $45, 55, 65, 75, 85$ || Mid-interval values. || A1
+~rule Mid-interval value | $\dfrac{40 + 50}{2} = 45$
+>> $45(4) + 55(10) + 65(16)$ $+ \; 75(14) + 85(6) = 3330$ || Multiply by the frequencies and add. || M1
+~rule Mean from a frequency table | $\sum fx = 3330$, $\sum f = 50$
+>> $\dfrac{3330}{50} = 66.6$ km/h || Divide by the number of cars. || A1
+~check $66.6$ is in the interval with the most cars.
+= $66.6$ km/h
+?? 180+550+1040+1050+510==3330 and R(3330,50)==R(666,10)
+(b) [1] Use a calculator to estimate the standard deviation $\sigma$.
+~plan Keep the same two lists and read $\sigma_x$.
+>> $\sigma = 11.2$ km/h || Set the frequency to List 2. || A1
+~rule Statistics from the calculator | mid-interval values with frequencies
+~check Most speeds are within about $11$ km/h of the mean, from $55$ to $78$.
+= $11.2$ km/h
+?? near(sqrt(R(45**2*4+55**2*10+65**2*16+75**2*14+85**2*6,50)-R(666,10)**2),11.2,0.001)
+(c) [1] Why are these answers estimates?
+~plan Think about what the table does not tell you.
+>> The exact speeds are not known, only the intervals || The middle values are used in their place. || R1
+~rule Mid-interval value | stands for all the values in the interval
+~check The four cars in the first interval could have any speeds from $40$ to $50$.
+= Because the exact speeds are not known
+?? True
+@@frq 11 | On-level | Time to finish a puzzle
+The graph shows the times of $60$ people who finished a puzzle.
+
+[[plot 0 53 0 66 | seg 0,0 10,6 nn | seg 10,6 20,24 nn | seg 20,24 30,48 nn | seg 30,48 40,57 nn | seg 40,57 50,60 nn | dots 0,0 10,6 20,24 30,48 40,57 50,60 | step 5 6 | xl Time (min) | yl People]]
+(a) [2] How many people needed more than $30$ minutes?
+~plan Read the number up to $30$ minutes, then subtract from the total.
+>> $48$ people needed $30$ minutes or less || Go up from $30$, then across. || M1
+~rule Cumulative frequency | number of people up to a time
+>> $60 - 48 = 12$ || Subtract from the total. || A1
+~check The two last pieces add $9$ and $3$ people, and $9 + 3 = 12$.
+= $12$ people
+?? 60-48==12 and (57-48)+(60-57)==12
+(b) [3] Estimate the median, the quartiles $Q_1$ and $Q_3$, and the interquartile range.
+~plan Read across at a quarter, a half and three quarters of the $60$ people.
+>> [[plot 0 53 0 66 | seg 0,0 10,6 nn | seg 10,6 20,24 nn | seg 20,24 30,48 nn | seg 30,48 40,57 nn | seg 40,57 50,60 nn | arr 0,15 15,15 | arr 15,15 15,0 | arr 0,30 22.5,30 | arr 22.5,30 22.5,0 | arr 0,45 28.75,45 | arr 28.75,45 28.75,0 | step 5 6 | xl Time (min) | yl People]]
+>> median $\approx 22.5$ minutes || At $30$ people. || A1
+~rule Quartiles from a cumulative frequency graph | $n = 60$
+>> $Q_1 \approx 15$ and $Q_3 \approx 29$ minutes || At $15$ and $45$ people. || M1
+>> IQR $\approx 14$ minutes || Subtract the quartiles. || A1
+~rule Interquartile range | $Q_1 = 15$, $Q_3 = 29$
+~check The graph is steepest between $20$ and $30$ minutes, and the median is there.
+= Median about $22.5$ minutes, $Q_1$ about $15$, $Q_3$ about $29$, IQR about $14$ minutes
+?? near(20+R(6,24)*10,22.5) and near(10+R(9,18)*10,15) and near(20+R(21,24)*10,28.75)
+@@frq 2,3,4 | Multistage | Ice cream sales
+A small stall writes down how many ice creams it sells on eight days:
+$$24, \; 30, \; 27, \; 30, \; 25, \; 29, \; 33, \; 90$$
+(a) [2] Find the mean and the median.
+~plan Add for the mean, and put the values in order for the median.
+>> mean $= \dfrac{288}{8} = 36$ || Add the values and divide. || A1
+~rule Mean | sum $288$, $8$ values
+>> $24, 25, 27, 29, 30, 30, 33, 90$: median $\dfrac{29 + 30}{2} = 29.5$ || Two values in the middle. || A1
+~rule Median | fourth and fifth values
+~check Seven of the eight values are below the mean, because of the $90$.
+= Mean $36$, median $29.5$
+?? 24+30+27+30+25+29+33+90==288 and R(29+30,2)==R(59,2)
+(b) [1] On the day with $90$ sales there was a festival. Which measure describes a normal day better?
+~plan Compare both numbers with the seven other days.
+>> The median, $29.5$ || The outlier makes the mean too large. || R1
+~rule Resistant measure | the outlier is $90$
+~check The seven normal days are from $24$ to $33$, and $36$ is outside that range.
+= The median
+?? 36>33
+(c) [2] The festival day is removed. Find the new mean, and the standard deviation $\sigma$ of the seven other days, to $3$ significant figures.
+~plan The total goes down by $90$ and there are $7$ days left.
+>> mean $= \dfrac{198}{7} = 28.3$ || $288 - 90 = 198$. || A1
+~rule Mean | sum $198$, $7$ values
+>> $\sigma = 2.91$ || Enter the seven values and read $\sigma_x$. || A1
+~rule Statistics from the calculator | read $\sigma_x$
+~check With the festival day $\sigma$ is about $20.6$, so one value made the spread seven times as large.
+= Mean $28.3$, $\sigma = 2.91$
+?? near(R(198,7),28.286) and near(sqrt(R(24**2+30**2*2+27**2+25**2+29**2+33**2,7)-R(198,7)**2),2.9137,0.001)
+(d) [2] On a ninth day the mean of the seven normal days and this new day is $29$. How many ice creams were sold on the new day?
+~plan The new mean is for $8$ days. Find the new total.
+>> $8 \times 29 = 232$ || Total for the eight days. || M1
+~rule Mean | total $= 29 \times 8$
+>> $232 - 198 = 34$ || Take away the total of the seven days. || A1
+~check $34$ is above the old mean, so it raises the mean, as it should.
+= $34$
+?? 8*29-198==34
+@@frq 5,6,7 | Multistage | Temperatures in an office
+The temperature in an office is measured on $11$ days, in degrees Celsius. In order, the values are
+$$18, \; 20, \; 21, \; 21, \; 22, \; 23, \; 23, \; 24, \; 25, \; 26, \; 34$$
+(a) [3] Find the median, the quartiles and the interquartile range.
+~plan There are $11$ values, so the $6$th is the median. Each half then has five values.
+>> median $= 23$ || The sixth value. || A1
+~rule Median | five values on each side
+>> $Q_1 = 21$ and $Q_3 = 25$ || The middle of each half. || A1
+>> IQR $= 25 - 21 = 4$ || Subtract. || A1
+~rule Interquartile range | $Q_1 = 21$, $Q_3 = 25$
+~check Two values are below the first $21$ and two are above $25$ in the list.
+= Median $23$, $Q_1 = 21$, $Q_3 = 25$, IQR $4$
+?? 25-21==4
+(b) [2] Show that $34$ is an outlier.
+~plan Find the upper limit for values that are not outliers.
+>> $25 + 1.5(4) = 31$ || Upper limit. || M1
+~rule 1.5 times IQR rule | $Q_3 = 25$, IQR $= 4$
+>> $34 > 31$, so $34$ is an outlier || Compare. || A1
+~check The lower limit is $21 - 6 = 15$, so no value is an outlier on the left.
+= $34 > 31$, so it is an outlier
+?? 25+6==31 and 21-6==15
+(c) [2] Draw a box plot.
+~plan The right whisker ends at the largest value that is not an outlier.
+>> The whiskers end at $18$ and $26$ || $26$ is the largest value below the limit $31$. || M1
+~rule Boxplot | box $21$ to $25$, line at $23$
+>> [[boxplot 16 36 2 | 18 21 23 25 26 | Office | out 34 | xl Temperature (degrees C)]] || Show $34$ as a separate point. || A1
+~check Every one of the $11$ values lies on the plot between $18$ and $26$, or at the point $34$.
+= Box $21$ to $25$ with a line at $23$, whiskers to $18$ and $26$, point at $34$
+?? True
+(d) [3] The temperatures are changed to Fahrenheit with $F = 1.8C + 32$. Find the median and the interquartile range in Fahrenheit. Is $34^\circ$C still an outlier?
+~plan The median uses the whole formula. The IQR is a gap, so only the $1.8$ matters.
+>> median $= 1.8(23) + 32 = 73.4$ || Change the value. || A1
+~rule Linear change of data | multiply by $1.8$, then add $32$
+>> IQR $= 1.8(4) = 7.2$ || The $32$ does not change a gap. || A1
+~rule Multiplying by a constant | spread times $1.8$
+>> Yes: every value and the limit change in the same way || $34$ is still above the limit. || R1
+~check $34^\circ$C is $93.2^\circ$F, and the limit is $77 + 1.5(7.2) = 87.8^\circ$F.
+= Median $73.4^\circ$F, IQR $7.2^\circ$F; yes, still an outlier
+?? near(R(18,10)*34+32,93.2) and near(R(18,10)*25+32+R(108,10),87.8)
+@@frq 8,10,11 | Multistage | Journeys to work
+The table shows the journey times of $80$ workers.
+| Time (min) ¦ $0 \leq t < 15$ ¦ $15 \leq t < 30$ ¦ $30 \leq t < 45$ ¦ $45 \leq t < 60$ ¦ $60 \leq t < 75$
+| Workers ¦ $16$ ¦ $28$ ¦ $20$ ¦ $12$ ¦ $4$
+(a) [2] Draw a histogram and name the shape.
+~plan The intervals have equal widths, so each bar height is the frequency.
+>> [[bars hist 16 28 20 12 4 | 0 15 30 45 60 75 | xl Time (min) | yl Workers | vals]] || Bars touch, because time is continuous. || A1
+~rule Histogram | equal intervals of $15$ minutes
+>> Skewed right || The tail is on the side of the long times. || A1
+~rule Shape of a distribution | named for the long tail
+~check The frequencies rise quickly to $28$ and then fall slowly: $20, 12, 4$.
+= Bars of height $16, 28, 20, 12, 4$; skewed right
+?? 16+28+20+12+4==80
+(b) [3] Estimate the mean journey time.
+~plan Use the middle of each interval.
+>> $7.5, 22.5, 37.5, 52.5, 67.5$ || Mid-interval values. || A1
+~rule Mid-interval value | $\dfrac{0 + 15}{2} = 7.5$
+>> $7.5(16) + 22.5(28) + 37.5(20) + 52.5(12) + 67.5(4) = 2400$ || Multiply and add. || M1
+~rule Mean from a frequency table | $\sum fx = 2400$, $\sum f = 80$
+>> $\dfrac{2400}{80} = 30$ minutes || Divide the total by the number of values. || A1
+~check $30$ minutes is near the middle of the taller bars.
+= $30$ minutes
+?? R(15,2)*(16+3*28+5*20+7*12+9*4)==2400
+(c) [3] Draw a cumulative frequency graph.
+~plan Find the running totals and plot them at the upper ends.
+>> $16, 44, 64, 76, 80$ || Add each frequency to the total so far. || M1
+~rule Cumulative frequency | upper ends $15, 30, 45, 60, 75$
+>> $(0, 0)$, $(15, 16)$, $(30, 44)$, $(45, 64)$, $(60, 76)$, $(75, 80)$ || Pair each total with its upper end. || A1
+>> [[plot 0 80 0 88 | seg 0,0 15,16 nn | seg 15,16 30,44 nn | seg 30,44 45,64 nn | seg 45,64 60,76 nn | seg 60,76 75,80 nn | dots 0,0 15,16 30,44 45,64 60,76 75,80 | step 15 8 | xl Time (min) | yl Workers]] || Join the points. || A1
+~check The last point is at $80$ workers, the total.
+= Points $(15, 16)$, $(30, 44)$, $(45, 64)$, $(60, 76)$, $(75, 80)$, joined from $(0, 0)$
+?? 16+28==44 and 44+20==64 and 64+12==76
+(d) [2] Estimate the median. Explain why it is less than the mean.
+~plan Read the graph at half of $80$ workers, and use the shape from (a).
+>> median $\approx 28$ minutes || Go across from $40$ workers and down. || A1
+~rule Quartiles from a cumulative frequency graph | $n = 80$: median at $40$
+>> The long times in the right tail pull the mean up || The shape is skewed right. || R1
+~rule Mean and shape | mean above the median
+~check $44$ workers need less than $30$ minutes, just over half, so the median is just below $30$.
+= About $28$ minutes; the tail of long journeys raises the mean
+?? near(15+R(24,28)*15,27.857)

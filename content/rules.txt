@@ -671,3 +671,11 @@ Size of a union | $n(A \cup B) = n(A) + n(B) - n(A \cap B)$ | Adding the two siz
 Number set symbols | $\mathbb{N} = \{0, 1, 2, \ldots\}$, $\mathbb{Z}$ integers, $\mathbb{Z}^+$ positive integers, $\mathbb{Q}$ rational, $\mathbb{Q}'$ irrational, $\mathbb{R}$ real | Each set was made by adding new numbers to the last one, and the letters are short names for them.
 Set-builder notation | $\{x \in S \mid \text{condition}\}$: the members of $S$ that make the condition true | The first part says which numbers are allowed, and the part after the line chooses from them.
 Three-set Venn diagram | fill the middle first, then each pair minus the middle, then each set minus what it already has | Each person belongs in exactly one region, and the middle is the only region that every number includes.
+
+Types of data | qualitative: categories or labels; quantitative: counts or measurements | Only counts and measurements can be added and averaged, so the type decides which graphs and measures make sense.
+Frequency table | each value, or interval, with the number of times it appears | It shortens a long list, and the frequencies add to the number of values.
+Standard deviation | $\sigma = \sqrt{\dfrac{\sum (x - \bar{x})^2}{n}}$ | Square the distances from the mean, average them, and take the root to return to the units of the data.
+Mean from a frequency table | $\bar{x} = \dfrac{\sum fx}{\sum f}$ | A value $x$ that appears $f$ times adds $f \times x$ to the total, and the frequencies count all the values.
+Mid-interval value | $\dfrac{\text{lower end} + \text{upper end}}{2}$ | The values in a group are not known, and the middle is the fairest number to stand for all of them.
+Cumulative frequency | the running total of the frequencies, plotted at the upper end of each interval | At the upper end you are sure that every value in the interval has been counted.
+Quartiles from a cumulative frequency graph | read across at $\dfrac{n}{4}$, $\dfrac{n}{2}$ and $\dfrac{3n}{4}$, then down | The vertical axis counts the values in order, so these heights mark a quarter, a half and three quarters of them.

@@ -1,0 +1,820 @@
+@@page 1 | Types of data and column graphs | 7.33 | | Describing data | C
+Sort variables by type and use a column graph for discrete data.
+@@take m10a-unit3 8: m1 m4
+@@mcq Common mistake
+A student says, "A phone number is quantitative data, because it is made of digits." What is wrong?
+* A phone number is a label. It does not count or measure anything. :: Adding or averaging phone numbers has no meaning, so the data are qualitative.
+- Nothing is wrong. All numbers are quantitative data. :: Ask if the number counts or measures something. ::: Decided from the digits only.
+- A phone number is continuous. :: Continuous data come from measuring. ::: Mixed up two types.
+- A phone number is too long to be data. :: The length does not matter. ::: Used a reason that is not a rule.
+~plan Ask what the number tells you. Quantitative data count or measure something.
+>> The mean of two phone numbers has no meaning || Test it with a calculation.
+~rule Types of data | a label, not a count or a measurement
+~check House numbers and ID numbers are labels in the same way.
+?? True
+@@mcq First step
+You ask $40$ families how many bicycles they own. The answers are $0$, $1$, $2$, $3$ and $4$. Which display fits these data?
+* A column graph with gaps between the columns :: The number of bicycles is discrete, so the columns stand apart.
+- A histogram with bars that touch :: Touching bars show continuous data in intervals. ::: Mixed up the two graphs.
+- A scatter plot :: A scatter plot needs two quantities for each family. ::: Chose a graph for two variables.
+- A cumulative frequency graph :: That is most useful for grouped, continuous data. ::: Chose a display for continuous data.
+~plan Decide first if the data are discrete or continuous.
+>> A number of bicycles is counted, so it is discrete || No value between $1$ and $2$ is possible.
+~rule Discrete or continuous | $0, 1, 2, 3, 4$ only
+>> [[bars 7 14 11 5 3 | 0 1 2 3 4 | xl Bicycles | yl Families]] || Each column stands for one value.
+~check All $40$ families are in this example: $7 + 14 + 11 + 5 + 3 = 40$.
+?? 7+14+11+5+3==40
+@@take m10a-unit3 8: f1
+@@frq On-level | Pets
+A class records the number of pets in $25$ homes.
+
+[[bars 6 9 5 3 2 | 0 1 2 3 4 | xl Pets | yl Homes | vals]]
+(a) [1] Write down the mode.
+~plan The mode belongs to the tallest column.
+>> $1$ pet || Read the value under the column, not its height. || A1
+~rule Mode | the column with frequency $9$
+~check No other column is as tall as $9$.
+= $1$ pet
+?? max(6,9,5,3,2)==9
+(b) [2] How many homes have at least $2$ pets?
+~plan "At least $2$" means $2$, $3$ or $4$.
+>> $5 + 3 + 2$ || Add the three columns on the right. || M1
+~rule Relative frequency | first find the part, then the total
+>> $10$ homes || Work out the sum. || A1
+~check The other homes are $6 + 9 = 15$, and $25 - 15 = 10$.
+= $10$
+?? 5+3+2==10 and 25-6-9==10
+(c) [2] What percent of the homes have no pets?
+~plan Divide the number of homes with $0$ pets by all the homes.
+>> $\dfrac{6}{25}$ || $6$ of the $25$ homes. || M1
+~rule Relative frequency | part $6$, total $25$
+>> $24\%$ || Multiply by $100$. || A1
+~check With $100$ homes in place of $25$, all counts are four times as large: $6 \times 4 = 24$.
+= $24\%$
+?? R(6,25)==R(24,100)
+@@frq Advanced | Planning a survey
+A student asks $20$ people two questions: "How many cups of water did you drink today?" and "How long did you sleep last night?" The answers to the first question are
+$$3, \; 5, \; 4, \; 4, \; 6, \; 2, \; 5, \; 4, \; 3, \; 4, \; 7, \; 5, \; 4, \; 3, \; 6, \; 5, \; 4, \; 2, \; 5, \; 4$$
+(a) [3] Make a frequency table for the first question and draw a column graph.
+~plan Go through the list once with tally marks. Then check the total.
+>> frequencies $2, 3, 7, 5, 2, 1$ for $2, 3, 4, 5, 6, 7$ cups || Count each value. || A1
+~rule Frequency table | each value with the number of times it appears
+>> $2 + 3 + 7 + 5 + 2 + 1 = 20$ || The total must be the number of people. || A1
+>> [[bars 2 3 7 5 2 1 | 2 3 4 5 6 7 | xl Cups of water | yl People]] || Leave gaps, because the data are discrete. || A1
+~check The most common answer in the list is $4$, and the column for $4$ is the tallest.
+= Frequencies $2, 3, 7, 5, 2, 1$ for $2$ to $7$ cups
+?? [[3,5,4,4,6,2,5,4,3,4,7,5,4,3,6,5,4,2,5,4].count(k) for k in range(2,8)]==[2,3,7,5,2,1]
+(b) [2] Which type of data does the second question give? Which graph would you use for it?
+~plan Time is measured, not counted.
+>> Quantitative and continuous || Any value in an interval is possible. || A1
+~rule Discrete or continuous | time takes every value in an interval
+>> A histogram || Group the times in equal intervals, with bars that touch. || A1
+~check Two people can sleep $7.4$ h and $7.45$ h, so there is no list of separate values.
+= Continuous; a histogram
+?? True
+(c) [1] Write a third question that gives qualitative data.
+~plan The answer must be a category, not a count or a measurement.
+>> For example, "What is your favorite drink?" || Any question answered with a word or label. || A1
+~rule Types of data | the answers are categories
+~check The answers cannot be added or averaged.
+= For example, "What is your favorite drink?"
+?? True
+@@page 2 | Mean, median, mode and missing values | 7.01, 7.02, 7.24, 7.25 | | Center | C
+Find the measures of center and the range, and use them to find a missing value.
+@@take aps-unit2 4: m2 m3
+@@mcq Key idea
+There are $15$ values in order. Which one is the median?
+* The $8$th value :: There are $7$ values on each side of it.
+- The $7$th value :: Then there are $6$ values below and $8$ above. ::: Divided $15$ by $2$ and rounded down.
+- $7.5$ :: This is not a position of a value. ::: Used $\dfrac{n}{2}$ for a small list.
+- The mean of the $7$th and $8$th values :: This is for an even number of values. ::: Used the rule for even $n$.
+~plan The median has as many values below it as above it.
+>> $\dfrac{15 + 1}{2} = 8$ || Find the middle position.
+~rule Median | $n = 15$
+~check Positions $1$ to $7$ are below and $9$ to $15$ are above: $7$ on each side.
+?? (15+1)/2==8
+@@mcq Conclusion
+The values $4, \; 6, \; k, \; 11$ are in order. Their median is $7$. What is $k$?
+* $8$ :: The median is halfway between $6$ and $k$.
+- $7$ :: The median of four values need not be one of them. ::: Used the median as the missing value.
+- $1$ :: Double the median and then subtract $6$. ::: Subtracted $6$ from $7$.
+- $9$ :: That makes the median $7.5$. ::: Used the middle of the whole range.
+~plan With four values, the median is the mean of the two in the middle.
+>> $\dfrac{6 + k}{2} = 7$ || Write the median with the unknown.
+~rule Median | halfway between $6$ and $k$
+>> $6 + k = 14$, so $k = 8$ || Multiply by $2$, then subtract $6$.
+~check $4, 6, 8, 11$ is in order, and halfway between $6$ and $8$ is $7$.
+?? R(6+8,2)==7
+@@take aps-unit2 4: f1
+@@frq On-level | A missing score
+Six students take a quiz. Five of the scores are $13, \; 17, \; 9, \; 15, \; 16$. The mean of all six scores is $13$.
+(a) [2] Find the sixth score.
+~plan The mean and the number of students give the total of all six scores.
+>> $6 \times 13 = 78$ || Find the total. || M1
+~rule Mean | total $= 13 \times 6$
+>> $78 - (13 + 17 + 9 + 15 + 16) = 78 - 70 = 8$ || Take away the scores you know. || A1
+~check The five known scores have mean $14$, so the sixth must be low to bring the mean down to $13$.
+= $8$
+?? 78-(13+17+9+15+16)==8
+(b) [2] Find the median and the range of the six scores.
+~plan Put the scores in order first.
+>> $8, 9, 13, 15, 16, 17$: median $\dfrac{13 + 15}{2} = 14$ || Six values, so use the two in the middle. || A1
+~rule Median | third and fourth values
+>> range $= 17 - 8 = 9$ || Largest minus smallest. || A1
+~rule Range | $17$ and $8$
+~check Three scores are below $14$ and three are above.
+= Median $14$, range $9$
+?? R(13+15,2)==14 and 17-8==9
+@@take aps-unit2 4: f4
+@@page 3 | Outliers and the best measure of center | 7.03, 7.04, 7.05, 7.16 | 2 | Center | C
+See an outlier, say what it does to the mean, median and mode, and choose the best measure.
+@@take aps-unit2 4: m1 m4 m5
+@@mcq First step
+You want the most useful single number for the size of T-shirt to order for a team. Which measure do you use?
+* The mode :: The most common size fits the most people.
+- The mean :: The mean may be a size that does not exist. ::: Used the mean for every question.
+- The median :: The middle size is not always the most common one. ::: Chose the middle in place of the most common.
+- The range :: The range measures spread, not a typical value. ::: Mixed up spread and center.
+~plan Think about what the number is for. Here you need the size that most people wear.
+>> The most common size is the mode || Shirts come only in fixed sizes.
+~rule Mode | the size that appears most often
+~check For sizes S, M, M, M, L, XL the mode is M, a real size that fits three people.
+?? True
+@@frq Basic | One long phone call
+The lengths of eight phone calls, in minutes, are $4, \; 6, \; 3, \; 5, \; 6, \; 4, \; 6, \; 46$.
+(a) [1] Which value is an outlier?
+~plan Look for a value far from all the others.
+>> $46$ || The other calls are from $3$ to $6$ minutes. || A1
+~rule Outlier | far from the rest of the data
+~check The gap from $6$ to $46$ is $40$, much more than the $3$ minutes between the other values.
+= $46$
+?? 46-6==40
+(b) [3] Find the mean and the median.
+~plan Add for the mean. Put the values in order for the median.
+>> mean $= \dfrac{80}{8} = 10$ minutes || The sum is $80$. || A1
+~rule Mean | sum $80$, $8$ values
+>> $3, 4, 4, 5, 6, 6, 6, 46$ || Write the values in order. || M1
+>> median $= \dfrac{5 + 6}{2} = 5.5$ minutes || Take the fourth and fifth values. || A1
+~rule Median | halfway between $5$ and $6$
+~check Seven of the eight calls are shorter than the mean, which shows how far one value pulled it.
+= Mean $10$ minutes, median $5.5$ minutes
+?? 4+6+3+5+6+4+6+46==80 and R(5+6,2)==R(11,2)
+(c) [1] Which one describes a typical call better?
+~plan Compare both numbers with the list.
+>> The median, because the outlier makes the mean too large || Only one call is longer than $10$ minutes. || R1
+~rule Resistant measure | the median hardly changes with an outlier
+~check Most calls are between $3$ and $6$ minutes, and $5.5$ is in that range.
+= The median, $5.5$ minutes
+?? 3<5.5<6
+@@take aps-unit2 4: f2
+@@frq Advanced | Three numbers in an advertisement
+The monthly pay of the $9$ workers in a small company, in thousand baht, is
+$$18, \; 18, \; 18, \; 21, \; 24, \; 26, \; 27, \; 30, \; 142$$
+(a) [3] Find the mean, the median and the mode.
+~plan The list is in order. Find each measure from its meaning.
+>> mean $= \dfrac{324}{9} = 36$ || Add the values and divide by $9$. || A1
+~rule Mean | sum $324$, $9$ values
+>> median $= 24$ || The fifth of nine values. || A1
+~rule Median | four values on each side
+>> mode $= 18$ || It appears three times. || A1
+~rule Mode | most frequent value
+~check The order mode, median, mean is usual for data with a long tail on the right.
+= Mean $36$, median $24$, mode $18$ (thousand baht)
+?? 18*3+21+24+26+27+30+142==324 and 324/9==36
+(b) [2] The company writes, "Our average pay is $36$ thousand baht." Is this true? Is it fair?
+~plan Compare $36$ with the pay of each worker.
+>> It is true, because the mean is $36$ || The word "average" can mean the mean. || A1
+>> It is not fair: eight of the nine workers earn less than $36$ || One very high value pulls the mean up. || R1
+~rule Mean and shape | the mean moves toward the outlier $142$
+~check Without the outlier the mean is $\dfrac{182}{8} = 22.75$, close to the median.
+= True, but not fair, because eight of the nine workers earn less
+?? R(324-142,8)==R(91,4)
+(c) [2] The highest pay changes from $142$ to $160$. Which of the three measures change? Find their new values.
+~plan Only the largest value moves. Ask what each measure uses.
+>> The median and the mode stay $24$ and $18$ || The order and the most common value do not change. || A1
+~rule Resistant measure | only the largest value moves
+>> The mean becomes $36 + \dfrac{18}{9} = 38$ || The total goes up by $18$. || A1
+~check The new total is $342$, and $342 \div 9 = 38$.
+= Only the mean, to $38$ thousand baht
+?? (324+18)/9==38
+@@page 4 | Range and standard deviation | 7.06, 7.07, 7.14, 7.26 | 2 | Spread | C
+Find the standard deviation with a table or a calculator, and use it to compare how spread out data are.
+@@take aps-unit2 5: m1 m5
+@@mcq Definition
+What does the standard deviation measure?
+* A typical distance of the values from the mean :: A small value means that the data are close to the mean.
+- The difference between the largest and smallest values :: That is the range. ::: Mixed up standard deviation and range.
+- The middle value of the data :: That is the median. ::: Mixed up spread and center.
+- The width of the middle half of the data :: That is the interquartile range. ::: Mixed up standard deviation and IQR.
+~plan Match each description with its name.
+>> range: largest minus smallest; IQR: middle half; standard deviation: distance from the mean || Compare the three measures of spread.
+~rule Standard deviation | uses $x - \bar{x}$ for every value
+~check If all the values are equal, every distance from the mean is $0$, and so is the standard deviation.
+?? True
+@@mcq Common mistake
+A calculator shows $\bar{x} = 24.5$, $\sigma_x = 3.2$, $s_x = 3.4$ and $n = 9$ for a data set. All $9$ values that matter are in the list. What is the standard deviation of this data set?
+* $3.2$ :: $\sigma_x$ is for a complete set of data.
+- $3.4$ :: $s_x$ is for a sample that stands for a larger group. ::: Read the wrong line of the screen.
+- $24.5$ :: This is the mean. ::: Read the first line of the screen.
+- $9$ :: This is the number of values. ::: Read $n$.
+~plan The list holds the whole data set, so use the symbol $\sigma_x$.
+>> $\sigma_x = 3.2$ || Find the line with $\sigma$ on the screen.
+~rule Standard deviation | $\sigma$ divides by $n$, the number of values
+~check $\sigma_x$ is always a little smaller than $s_x$, and $3.2 < 3.4$.
+?? 3.2<3.4
+@@frq Basic | Standard deviation with a table
+The number of books on five shelves is $4, \; 6, \; 8, \; 10, \; 12$.
+(a) [1] Find the mean.
+~plan Add the values and divide by how many there are.
+>> $\bar{x} = \dfrac{40}{5} = 8$ || The sum is $40$. || A1
+~rule Mean | sum $40$, $5$ values
+~check The values are the same distance apart, so the mean is the middle one.
+= $8$
+?? 4+6+8+10+12==40
+(b) [3] Copy and complete the table, then find the standard deviation to $3$ significant figures.
+| $x$ ¦ $4$ ¦ $6$ ¦ $8$ ¦ $10$ ¦ $12$
+| $x - \bar{x}$ ¦ $-4$ ¦ ? ¦ ? ¦ ? ¦ ?
+| $(x - \bar{x})^2$ ¦ $16$ ¦ ? ¦ ? ¦ ? ¦ ?
+~plan Work across the table row by row. Then find the mean of the last row and take the square root.
+>> $x - \bar{x}$: $-4, -2, 0, 2, 4$ || Subtract $8$ from each value. || A1
+>> $(x - \bar{x})^2$: $16, 4, 0, 4, 16$, with sum $40$ || Squares are never negative. || M1
+>> $\sigma = \sqrt{\dfrac{40}{5}} = \sqrt8 = 2.83$ || Divide by the number of values, then take the root. || A1
+~rule Standard deviation | sum of squares $40$, $n = 5$
+~check The distances from the mean are $4, 2, 0, 2, 4$, and $2.83$ is a typical size for them.
+= $\sigma = 2.83$
+?? near(sqrt(R(40,5)),2.828,0.001)
+@@frq On-level | Two machines
+Two machines cut pieces of rope. Five pieces from each machine have these lengths, in centimeters.
+| Machine A ¦ $52$ ¦ $55$ ¦ $55$ ¦ $58$ ¦ $60$
+| Machine B ¦ $31$ ¦ $46$ ¦ $55$ ¦ $62$ ¦ $86$
+(a) [3] Use a calculator to find the mean and the standard deviation $\sigma$ for each machine. Round to $3$ significant figures.
+~plan Enter each row as its own list and read $\bar{x}$ and $\sigma_x$.
+>> Machine A: $\bar{x} = 56$, $\sigma = 2.76$ || Use the one-variable statistics screen. || A1
+~rule Statistics from the calculator | $\bar{x}$ and $\sigma_x$ for each list
+>> Machine B: $\bar{x} = 56$ || The sum is $280$ for both. || A1
+>> Machine B: $\sigma = 18.2$ || Read the line with $\sigma$. || A1
+~check The ranges are $8$ cm and $55$ cm, so machine B must have the larger standard deviation.
+= A: mean $56$, $\sigma = 2.76$. B: mean $56$, $\sigma = 18.2$
+?? near(sqrt(R(16+1+1+4+16,5)),2.7568) and near(sqrt(R(25**2+10**2+1+36+900,5)),18.232)
+(b) [2] The pieces should all be about $56$ cm long. Which machine is better? Explain with the numbers.
+~plan The means are equal, so compare the spread.
+>> Machine A || Its pieces are close to $56$ cm. || A1
+~rule Standard deviation | a smaller $\sigma$ means values closer to the mean
+>> Both means are $56$ cm, but $2.76$ is much less than $18.2$ || Say what both numbers show. || R1
+~check The worst piece from A misses by $4$ cm, and the worst from B by $30$ cm.
+= Machine A, because its standard deviation is much smaller
+?? 60-56==4 and 86-56==30
+@@frq Advanced | Moving the values
+Four values are $5, \; 5, \; 9, \; 9$.
+(a) [2] Find the standard deviation without a calculator.
+~plan Find the mean first. All four distances are the same here.
+>> $\bar{x} = 7$, and every value is $2$ away from it || The sum is $28$. || M1
+>> $\sigma = \sqrt{\dfrac{4 + 4 + 4 + 4}{4}} = 2$ || Every squared distance is $4$. || A1
+~rule Standard deviation | sum of squares $16$, $n = 4$
+~check When all the distances are equal, the standard deviation is that distance.
+= $2$
+?? sqrt(R(16,4))==2
+(b) [2] Two more values, $7$ and $7$, are added. Without a calculation, say what happens to the mean and to the standard deviation.
+~plan The new values are equal to the mean.
+>> The mean stays $7$ || Values equal to the mean do not move it. || A1
+~rule Mean | $(28 + 14) \div 6 = 7$
+>> The standard deviation gets smaller || The new values are at a distance $0$ from the mean. || R1
+~rule Standard deviation | two more squared distances, both $0$
+~check With all six values, $\sigma = \sqrt{\dfrac{16}{6}} = 1.63$, which is less than $2$.
+= The mean stays $7$; the standard deviation gets smaller
+?? near(sqrt(R(16,6)),1.633,0.001)
+(c) [2] Find four values with mean $7$ and standard deviation $5$.
+~plan Copy the idea of (a): put every value at the distance $5$ from the mean.
+>> $7 - 5 = 2$ and $7 + 5 = 12$ || Go $5$ each way from the mean. || M1
+~rule Standard deviation | all distances equal to $5$
+>> $2, 2, 12, 12$ || Use each number twice to keep the mean at $7$. || A1
+~check The mean is $\dfrac{28}{4} = 7$, and $\sigma = \sqrt{\dfrac{4 \times 25}{4}} = 5$.
+= $2, 2, 12, 12$
+?? 2+2+12+12==28 and sqrt(25)==5
+@@page 5 | Quartiles, IQR and the outlier rule | 7.11, 7.12, 7.23, 7.27 | 2 | Spread | C
+Find quartiles and the interquartile range, and test for outliers.
+@@take aps-unit2 5: m2
+@@take aps-unit2 6: m2 m3
+@@take aps-unit2 5: f3=Basic
+@@take aps-unit2 6: f2 f4
+@@page 6 | Box plots | 7.10, 7.13, 7.36, 7.37 | 5 | Spread | C
+Draw box plots and compare two groups on one scale.
+@@take aps-unit2 6: m1 m4 m5
+@@mcq Common mistake
+A box plot has a short left whisker and a long right whisker. A student says, "There are more values in the right whisker." What is wrong?
+* Each whisker holds about a quarter of the data. A long whisker means the values are more spread out. :: Length shows spread, not the number of values.
+- Nothing is wrong. :: The length does not count values. ::: Read length as a number of values.
+- The right whisker holds fewer values. :: Both whiskers hold about the same number. ::: Reversed the wrong idea.
+- The whiskers hold no data. :: The lowest and highest quarters are there. ::: Counted only the values in the box.
+~plan Think about how the five numbers split the data.
+>> Each of the four parts holds about $25\%$ of the data || Look at the two whiskers and the two parts of the box.
+~rule Boxplot | $Q_1$, the median and $Q_3$ cut the data into quarters
+>> [[boxplot 0 30 5 | 2 5 9 14 28 | xl Example]]
+~check In the example, a quarter of the data is between $2$ and $5$ and a quarter is between $14$ and $28$.
+?? True
+@@take aps-unit2 6: f1 f3
+@@frq Advanced | Two routes to school
+Mali records the time for the trip to school, in minutes, on $8$ days for each of two routes.
+| Route 1 ¦ $14$ ¦ $15$ ¦ $17$ ¦ $18$ ¦ $18$ ¦ $19$ ¦ $20$ ¦ $23$
+| Route 2 ¦ $9$ ¦ $11$ ¦ $13$ ¦ $15$ ¦ $17$ ¦ $21$ ¦ $25$ ¦ $31$
+(a) [3] Find the five-number summary for each route.
+~plan The values are in order. Split each list in two halves of four values.
+>> Route 1: $14, \; 16, \; 18, \; 19.5, \; 23$ || $Q_1$ is halfway between $15$ and $17$. || A1
+~rule Five-number summary | smallest, $Q_1$, median, $Q_3$, largest
+>> Route 2: median $\dfrac{15 + 17}{2} = 16$, $Q_1 = 12$, $Q_3 = 23$ || Do the same for the second list. || M1
+>> Route 2: $9, \; 12, \; 16, \; 23, \; 31$ || Write the five numbers in order. || A1
+~check Each quarter of each list holds two values.
+= Route 1: $14, 16, 18, 19.5, 23$. Route 2: $9, 12, 16, 23, 31$
+?? R(15+17,2)==16 and R(19+20,2)==R(39,2) and R(11+13,2)==12 and R(21+25,2)==23
+(b) [2] Draw both box plots on one scale.
+~plan Choose a scale that fits the smallest and the largest of all the values.
+>> A scale from $5$ to $35$ fits both || The values go from $9$ to $31$. || M1
+~rule Boxplot | one box for each route, with no outliers
+>> [[boxplot 5 35 5 | 14 16 18 19.5 23 | Route 1 | 9 12 16 23 31 | Route 2 | xl Time (min)]] || Draw one plot above the other. || A1
+~check For Route 2, $Q_3 + 1.5(11) = 39.5$ is more than $31$, so no point is drawn as an outlier.
+= Box plots of the two summaries on one scale
+?? 23+R(33,2)>31
+(c) [3] School starts in $22$ minutes. Which route should Mali take today, and why? Which route is usually faster?
+~plan Compare the medians for "usually", and the parts above $22$ minutes for being on time.
+>> Route 2 is usually faster: its median is $16$, and Route 1 has $18$ || Compare the centers. || A1
+~rule Median | half of the trips are shorter
+>> Take Route 1: more than three quarters of its trips take less than $22$ minutes || $Q_3 = 19.5 < 22$. || A1
+>> More than a quarter of the trips on Route 2 take more than $22$ minutes || $Q_3 = 23 > 22$. || R1
+~check From the lists, $7$ of $8$ trips on Route 1 and $6$ of $8$ on Route 2 take less than $22$ minutes.
+= Route 2 is usually faster, but Route 1 is safer today because its times vary less
+?? len([t for t in (14,15,17,18,18,19,20,23) if t<22])==7 and len([t for t in (9,11,13,15,17,21,25,31) if t<22])==6
+@@page 7 | Adding to or multiplying every value | 7.08, 7.09, 7.29 | 2, 4 | Spread | C
+Say how the center and the spread change when every value is changed in the same way.
+@@take aps-unit3 2: m1 m2
+@@mcq Key idea
+Every price in a shop is cut in half. What happens to the mean and the standard deviation of the prices?
+* Both are cut in half. :: The prices and the gaps between them are all halved.
+- The mean is halved and the standard deviation stays the same. :: The gaps between the prices get smaller too. ::: Used the rule for adding a number.
+- Both stay the same. :: The values are now smaller. ::: Thought that a change to every value has no effect.
+- The mean stays the same and the standard deviation is halved. :: The center moves with the values. ::: Swapped the two measures.
+~plan Try it with two prices, such as $100$ and $300$.
+>> $100, 300 \to 50, 150$: mean $200 \to 100$ and gap $200 \to 100$ || Halve each price.
+~rule Multiplying by a constant | the constant is $\dfrac12$
+~check The standard deviation of $100, 300$ is $100$, and of $50, 150$ it is $50$.
+?? R(50+150,2)==100
+@@mcq Conclusion
+A teacher doubles every quiz score and then adds $10$. The range was $12$. What is the new range?
+* $24$ :: Doubling changes the gap between scores; adding does not.
+- $34$ :: The $10$ is added to both ends, so it cancels. ::: Added $10$ to the range.
+- $12$ :: Doubling makes the gap twice as big. ::: Used only the rule for adding.
+- $22$ :: The $10$ does not change the range, but the doubling does. ::: Added $10$ and did not double.
+~plan Follow the smallest and the largest score.
+>> $2 \times 12 = 24$ || Double the gap.
+~rule Multiplying by a constant | the range is multiplied by $2$
+>> $24$ stays $24$ || Both ends move up by $10$.
+~rule Adding a constant | the range does not change
+~check Take scores from $3$ to $15$. They become $16$ and $40$, and $40 - 16 = 24$.
+?? (2*15+10)-(2*3+10)==24
+@@take aps-unit3 2: f1 f3=On-level
+@@frq Advanced | Going back to the old values
+A factory changes every worker's daily pay from $x$ to $1.2x + 50$ baht. The new pay has mean $650$ baht, median $626$ baht and standard deviation $72$ baht.
+(a) [2] Find the mean of the old pay.
+~plan The mean changes in the same way as each value. Work backward.
+>> $1.2\bar{x} + 50 = 650$ || The mean follows the same rule as the values. || M1
+~rule Linear change of data | multiply by $1.2$, then add $50$
+>> $\bar{x} = \dfrac{600}{1.2} = 500$ baht || Subtract $50$, then divide by $1.2$. || A1
+~check Going forward, $1.2(500) + 50 = 650$.
+= $500$ baht
+?? R(12,10)*500+50==650
+(b) [2] Find the median and the standard deviation of the old pay.
+~plan The median uses both steps in reverse. The standard deviation uses only the multiplying.
+>> median: $\dfrac{626 - 50}{1.2} = 480$ baht || Subtract, then divide. || A1
+~rule Adding a constant | moves the median, not the standard deviation
+>> $\sigma = \dfrac{72}{1.2} = 60$ baht || Adding $50$ did not change the spread. || A1
+~rule Multiplying by a constant | the standard deviation was multiplied by $1.2$
+~check Go forward again: $1.2(480) + 50 = 626$ and $1.2(60) = 72$.
+= Median $480$ baht, standard deviation $60$ baht
+?? R(626-50)/R(12,10)==480 and R(72)/R(12,10)==60
+(c) [2] Two workers earned $90$ baht different amounts before the change. What is the difference now?
+~plan A difference between two values is a gap, like the range.
+>> $1.2 \times 90$ || The $50$ baht is added to both, so it cancels. || M1
+~rule Multiplying by a constant | every gap is multiplied by $1.2$
+>> $108$ baht || Multiply. || A1
+~check Take $400$ and $490$: they become $530$ and $638$, and $638 - 530 = 108$.
+= $108$ baht
+?? R(12,10)*490+50-(R(12,10)*400+50)==108
+@@page 8 | Histograms and shape | 7.15, 7.34 | 2 | Grouped data | C
+Read and draw histograms, name the shape and say what it does to the mean.
+@@take aps-unit2 3: m1 m2 m4
+@@mcq Key idea
+The histogram shows the ages of the visitors to a museum on one day. How do the mean and the median compare?
+
+[[bars hist 14 11 7 4 2 1 | 0 10 20 30 40 50 60 | xl Age (years) | yl Visitors]]
+* The mean is greater than the median. :: The long tail on the right pulls the mean up.
+- The mean is less than the median. :: That happens when the long tail is on the left. ::: Looked at the tall bars, not at the tail.
+- They are equal. :: They are about equal only when the shape is symmetric. ::: Did not use the shape.
+- You cannot tell from a graph. :: The shape shows which one is greater. ::: Thought that exact values are needed.
+~plan Find the side with the long tail.
+>> The tail is on the right, so the shape is skewed right || The few large values are there.
+~rule Mean and shape | skewed right: mean greater than median
+~check The median is in the $10$ to $20$ interval, and a few ages of $40$ to $60$ add a lot to the total.
+?? 14<R(39,2)<=14+11
+@@take aps-unit2 3: f1 f2=On-level f4
+@@page 9 | Frequency tables | 7.17, 7.18, 7.21, 7.22, 7.30 | 2, 4 | Grouped data | C
+Find the mean, median, mode and standard deviation from a frequency table.
+@@mcq First step
+The table shows the number of goals in $20$ matches. How do you start to find the mean?
+| Goals ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$
+| Matches ¦ $5$ ¦ $8$ ¦ $4$ ¦ $3$
+* Multiply each number of goals by its frequency :: This gives the total number of goals.
+- Add $0 + 1 + 2 + 3$ and divide by $4$ :: This ignores how often each value happened. ::: Averaged the values only.
+- Add the frequencies and divide by $4$ :: This gives the mean number of matches in a column. ::: Averaged the frequencies.
+- Divide each frequency by its number of goals :: You cannot divide by $0$ goals, and this gives no total. ::: Divided in place of multiplying.
+~plan The mean needs the total number of goals in all $20$ matches.
+>> $0(5) + 1(8) + 2(4) + 3(3) = 25$ || Each product is the goals from one column.
+~rule Mean from a frequency table | $\sum fx = 25$, $\sum f = 20$
+>> $\dfrac{25}{20} = 1.25$ || Divide by the number of matches.
+~check The mean is between $0$ and $3$, and near the most common value, $1$.
+?? 8+8+9==25 and R(25,20)==R(5,4)
+@@mcq Common mistake
+The table shows the number of people in $30$ cars. A student says that the median is $3$, "because $3$ is the middle number of the row". What is the median?
+| People ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$
+| Cars ¦ $17$ ¦ $6$ ¦ $4$ ¦ $2$ ¦ $1$
+* $1$ :: The $15$th and $16$th cars both have $1$ person.
+- $3$ :: The cars are not shared equally between the columns. ::: Used the middle column.
+- $4$ :: This is a frequency. ::: Read the second row.
+- $15.5$ :: This is the position of the median, not its value. ::: Gave the position.
+~plan Find the middle position among the $30$ cars, then count along the frequencies.
+>> The middle is between the $15$th and $16$th cars || There are $30$ cars.
+~rule Median | halfway between the two middle values
+>> The first $17$ cars all have $1$ person || So both middle cars have $1$ person.
+~check More than half of the cars, $17$ of $30$, are in the first column.
+?? 17+6+4+2+1==30 and 17>=16
+@@mcq Key idea
+How do you enter this table in the statistics menu of a calculator?
+| Price (baht) ¦ $20$ ¦ $25$ ¦ $30$
+| Number sold ¦ $42$ ¦ $35$ ¦ $18$
+* Prices in List 1, numbers sold in List 2, and set the frequency to List 2 :: The calculator then uses each price as often as it was sold.
+- Prices in List 1, numbers sold in List 2, and leave the frequency at $1$ :: Then each price counts only once. ::: Forgot the frequency setting.
+- All six numbers in List 1 :: Prices and numbers sold are different things. ::: Mixed the two rows.
+- Numbers sold in List 1 and prices in List 2 as the frequency :: This finds the mean number sold. ::: Swapped the two lists.
+~plan Decide which row holds the data values and which row counts them.
+>> data: price; frequency: number sold || The mean should be a price.
+~rule Statistics from the calculator | set the frequency to the list with the counts
+~check The screen should show $n = 42 + 35 + 18 = 95$, not $n = 3$.
+?? 42+35+18==95
+@@mcq Conclusion
+In a frequency table, the number of children in a family has mean $1.8$. What does this mean?
+* All the children, shared equally among the families, would give $1.8$ for each family. :: The mean does not have to be a possible value.
+- There is a mistake, because no family has $1.8$ children. :: A mean can be a decimal even when the data are whole numbers. ::: Thought the mean must be a data value.
+- Most families have $1.8$ children. :: The most common value is the mode. ::: Mixed up mean and mode.
+- Half of the families have fewer than $1.8$ children. :: The middle of the data is the median. ::: Mixed up mean and median.
+~plan Use the meaning of the mean: equal shares.
+>> $10$ families with mean $1.8$ have $18$ children altogether || Multiply the mean by the number of families.
+~rule Mean | $\dfrac{18}{10} = 1.8$
+~check For example, eight families with $2$ children and two with $1$ child have $18$ children.
+?? 8*2+2*1==18
+@@frq Basic | Letters in a mailbox
+The table shows the number of letters that arrive on $25$ days.
+| Letters ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$
+| Days ¦ $3$ ¦ $7$ ¦ $9$ ¦ $4$ ¦ $2$
+(a) [1] Write down the mode.
+~plan Look for the largest frequency.
+>> $3$ letters || Its frequency, $9$, is the largest. || A1
+~rule Mode | the value, not the frequency
+~check $9$ is a number of days, so it is not the answer.
+= $3$ letters
+?? max(3,7,9,4,2)==9
+(b) [2] Find the median.
+~plan There are $25$ days, so find the middle day and count along.
+>> The median is the $13$th value || $\dfrac{25 + 1}{2} = 13$. || M1
+~rule Median | $12$ values on each side
+>> $3 + 7 = 10$ and $10 + 9 = 19$, so the median is $3$ letters || The $11$th to $19$th values are all $3$. || A1
+~check Only $10$ days have fewer than $3$ letters and only $6$ days have more.
+= $3$ letters
+?? 3+7<13<=3+7+9
+(c) [2] Find the mean.
+~plan Find the total number of letters, then divide by the number of days.
+>> $1(3) + 2(7) + 3(9) + 4(4) + 5(2) = 70$ || Multiply down each column and add. || M1
+~rule Mean from a frequency table | $\sum fx = 70$, $\sum f = 25$
+>> $\dfrac{70}{25} = 2.8$ letters || Divide the total by the number of values. || A1
+~check $2.8$ is close to the median $3$.
+= $2.8$ letters
+?? 3+14+27+16+10==70 and R(70,25)==R(28,10)
+@@frq On-level | Bus passengers with bags
+A driver counts the bags that each of $40$ passengers carries.
+| Bags ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$
+| Passengers ¦ $4$ ¦ $9$ ¦ $12$ ¦ $8$ ¦ $5$ ¦ $2$
+(a) [3] Use a calculator to find the mean, the median and the standard deviation $\sigma$. Round to $3$ significant figures.
+~plan Put the bags in List 1 and the passengers in List 2, and use List 2 as the frequency.
+>> $\bar{x} = 2.175 \approx 2.18$ || Check that the screen shows $n = 40$. || A1
+~rule Statistics from the calculator | data in List 1, frequency in List 2
+>> median $= 2$ || Read Med on the same screen. || A1
+>> $\sigma = 1.32$ || Read $\sigma_x$, not $s_x$. || A1
+~check By hand, the total is $0 + 9 + 24 + 24 + 20 + 10 = 87$ bags, and $87 \div 40 = 2.175$.
+= Mean $2.18$, median $2$, $\sigma = 1.32$
+?? 9+24+24+20+10==87 and R(87,40)==R(2175,1000) and near(sqrt(R(9+48+72+80+50,40)-R(87,40)**2),1.32075,0.001)
+(b) [2] What percent of the passengers carry more bags than the mean?
+~plan More than $2.18$ bags means $3$ or more.
+>> $8 + 5 + 2 = 15$ passengers || Add the last three frequencies. || M1
+~rule Relative frequency | part $15$, total $40$
+>> $\dfrac{15}{40} = 37.5\%$ || Divide by all the passengers. || A1
+~check The other $25$ passengers are $62.5\%$, and $37.5 + 62.5 = 100$.
+= $37.5\%$
+?? R(15,40)==R(375,1000)
+@@frq Advanced | An unknown frequency
+The table shows the number of phone calls that $n$ people made in a day.
+| Calls ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$
+| People ¦ $6$ ¦ $k$ ¦ $8$ ¦ $5$ ¦ $3$
+(a) [2] Write the total number of people and the total number of calls in terms of $k$.
+~plan Add the frequencies for the people. Multiply each value by its frequency for the calls.
+>> people: $6 + k + 8 + 5 + 3 = k + 22$ || Add the second row. || A1
+>> calls: $6 + 2k + 24 + 20 + 15 = 2k + 65$ || Multiply down each column and add. || A1
+~rule Mean from a frequency table | $\sum f = k + 22$ and $\sum fx = 2k + 65$
+~check If $k = 0$ there are $22$ people and $65$ calls, the totals of the other four columns.
+= $k + 22$ people and $2k + 65$ calls
+?? 6+8+5+3==22 and 6+24+20+15==65
+(b) [3] The mean is $2.6$ calls. Find $k$.
+~plan Use the two totals from (a) in the formula for the mean.
+>> $\dfrac{2k + 65}{k + 22} = 2.6$ || Total calls divided by total people. || M1
+~rule Mean from a frequency table | mean $2.6$
+>> $2k + 65 = 2.6k + 57.2$ || Multiply both sides by $k + 22$. || M1
+>> $7.8 = 0.6k$, so $k = 13$ || Collect like terms. || A1
+~check With $k = 13$ there are $35$ people and $91$ calls, and $91 \div 35 = 2.6$.
+= $k = 13$
+?? R(2*13+65,13+22)==R(26,10)
+(c) [2] Find the median number of calls.
+~plan Use $k = 13$ and find the middle of the people.
+>> There are $35$ people, so the median is the $18$th value || $\dfrac{35 + 1}{2} = 18$. || M1
+~rule Median | $17$ values on each side
+>> $6 + 13 = 19$, so the $18$th value is $2$ calls || The $7$th to $19$th values are $2$. || A1
+~check $16$ people made more than $2$ calls, which is less than half of $35$.
+= $2$ calls
+?? 6<18<=19 and 8+5+3==16
+@@page 10 | Grouped data | 7.19, 7.28, 7.31, 7.35 | 8, 9 | Grouped data | C
+Estimate the mean and the standard deviation from grouped data with mid-interval values.
+@@mcq Key idea
+Why is the mean of grouped data only an estimate?
+* The exact values are not known, so the middle of each interval is used for them. :: The real values can be anywhere in the interval.
+- The calculator rounds the answer. :: Even an unrounded answer is only an estimate here. ::: Thought about rounding.
+- The frequencies are estimates. :: The frequencies are exact counts. ::: Mixed up values and frequencies.
+- The groups have different frequencies. :: That does not make the mean inexact. ::: Used a reason that is not relevant.
+~plan Think about what is lost when values are put in groups.
+>> "$10 \leq x < 20$, frequency $6$" does not tell the six values || Only the interval is known.
+~rule Mid-interval value | $\dfrac{10 + 20}{2} = 15$ stands for each of the six values
+~check If the six values are all near $10$, or all near $20$, the real mean is different from the estimate.
+?? R(10+20,2)==15
+@@mcq First step
+The times for a task are grouped as $30 \leq t < 40$, $40 \leq t < 50$ and $50 \leq t < 60$ minutes. Which numbers do you enter in List 1 to estimate the mean?
+* $35, 45, 55$ :: Use the middle of each interval.
+- $30, 40, 50$ :: These are the lower ends, so the mean comes out too small. ::: Used the lower ends.
+- $40, 50, 60$ :: These are the upper ends, so the mean comes out too large. ::: Used the upper ends.
+- $10, 10, 10$ :: These are the widths. ::: Used the width of each interval.
+~plan One number must stand for all the values in an interval.
+>> $\dfrac{30 + 40}{2} = 35$, then $45$ and $55$ || Average the two ends.
+~rule Mid-interval value | ends $30$ and $40$
+~check $35$ is $5$ away from both ends of its interval.
+?? R(30+40,2)==35
+@@mcq Common mistake
+| Mass (kg) ¦ $0 \leq m < 4$ ¦ $4 \leq m < 8$ ¦ $8 \leq m < 12$
+| Parcels ¦ $5$ ¦ $9$ ¦ $6$
+A student writes: mean $= \dfrac{2(5) + 6(9) + 10(6)}{3} = 41.3$ kg. What is the mistake?
+* The total should be divided by $20$ parcels, not by $3$ intervals. :: The mean is about $6.2$ kg.
+- The mid-interval values are wrong. :: $2$, $6$ and $10$ are correct. ::: Looked for the mistake in the wrong place.
+- The products should be subtracted. :: The products give the total mass, so add them. ::: Did not see the products as a total.
+- There is no mistake. :: No parcel is heavier than $12$ kg, so $41.3$ is impossible. ::: Did not test if the answer makes sense.
+~plan Ask how many parcels share the total mass.
+>> $5 + 9 + 6 = 20$ parcels || Add the frequencies.
+~rule Mean from a frequency table | $\sum fx = 124$, $\sum f = 20$
+>> $\dfrac{124}{20} = 6.2$ kg || Divide by the number of parcels.
+~check $6.2$ kg is inside the middle interval, where most of the parcels are.
+?? 10+54+60==124 and R(124,20)==R(62,10)
+@@mcq Conclusion
+Grouped data for $50$ people have frequencies $8, \; 13, \; 17, \; 12$ in the intervals $0$ to $5$, $5$ to $10$, $10$ to $15$ and $15$ to $20$. Which interval contains the median?
+* $10$ to $15$ :: The $25$th and $26$th values are there.
+- $5$ to $10$ :: Only $21$ values are below $10$. ::: Took the interval in the middle of the scale.
+- $0$ to $5$ :: Only $8$ values are there. ::: Started with the smallest interval.
+- $15$ to $20$ :: The first $38$ values are below $15$. ::: Counted from the wrong end.
+~plan Add the frequencies until you pass the middle position.
+>> $8 + 13 = 21$ and $21 + 17 = 38$ || Running totals.
+~rule Median | the $25$th and $26$th of $50$ values
+>> $21 < 25$ and $26 \leq 38$ || Both middle values are in the third interval.
+~check The third interval also has the largest frequency, which is common for the median interval.
+?? 8+13==21 and 21<25 and 26<=21+17
+@@frq Basic | Waiting for a table
+The table shows the time that $50$ guests waited for a table at a restaurant.
+| Time (min) ¦ $0 \leq t < 10$ ¦ $10 \leq t < 20$ ¦ $20 \leq t < 30$ ¦ $30 \leq t < 40$ ¦ $40 \leq t < 50$
+| Guests ¦ $6$ ¦ $14$ ¦ $18$ ¦ $8$ ¦ $4$
+(a) [1] Write down the modal class.
+~plan The modal class is the interval with the largest frequency.
+>> $20 \leq t < 30$ || Its frequency is $18$. || A1
+~rule Mode | for grouped data, give the interval
+~check No other interval has more than $14$ guests.
+= $20 \leq t < 30$
+?? max(6,14,18,8,4)==18
+(b) [3] Estimate the mean waiting time.
+~plan Use the middle of each interval as the time for all its guests.
+>> mid-interval values $5, 15, 25, 35, 45$ || Average the ends of each interval. || A1
+~rule Mid-interval value | first interval: $\dfrac{0 + 10}{2} = 5$
+>> $5(6) + 15(14) + 25(18) + 35(8) + 45(4) = 1150$ || Multiply by the frequencies and add. || M1
+~rule Mean from a frequency table | $\sum fx = 1150$, $\sum f = 50$
+>> $\dfrac{1150}{50} = 23$ minutes || Divide by the number of guests. || A1
+~check $23$ is in the interval with the most guests, near the middle of the data.
+= $23$ minutes
+?? 30+210+450+280+180==1150 and 1150/50==23
+@@frq On-level | Masses of mangoes
+A farmer weighs $50$ mangoes.
+
+[[bars hist 4 10 16 14 6 | 200 250 300 350 400 450 | xl Mass (g) | yl Mangoes | vals]]
+(a) [2] Write down the mid-interval values, and the frequency for each.
+~plan Read the ends of each bar on the axis, and its height.
+>> $225, 275, 325, 375, 425$ || Halfway between the ends. || A1
+~rule Mid-interval value | first bar: $\dfrac{200 + 250}{2}$
+>> frequencies $4, 10, 16, 14, 6$ || Read the heights. || A1
+~rule Histogram | bar height is the number of mangoes
+~check The frequencies add to $50$, the number of mangoes.
+= $225, 275, 325, 375, 425$ with frequencies $4, 10, 16, 14, 6$
+?? 4+10+16+14+6==50
+(b) [2] Use a calculator to estimate the mean and the standard deviation $\sigma$, to $3$ significant figures.
+~plan Enter the two lists and use the second one as the frequency.
+>> $\bar{x} = 333$ g || Read $\bar{x}$. || A1
+~rule Statistics from the calculator | List 1: mid-interval values, List 2: frequencies
+>> $\sigma = 56.0$ g || Read $\sigma_x$. || A1
+~check The histogram is roughly symmetric around the $300$ to $350$ interval, and $333$ is inside it.
+= Mean $333$ g, $\sigma = 56.0$ g
+?? 225*4+275*10+325*16+375*14+425*6==16650 and 16650/50==333 and near(sqrt(R(225**2*4+275**2*10+325**2*16+375**2*14+425**2*6,50)-333**2),56,0.001)
+(c) [2] A shop buys mangoes only if they weigh at least $350$ g. What percent of these mangoes can be sold to the shop?
+~plan Add the bars from $350$ g on.
+>> $14 + 6 = 20$ mangoes || The last two bars. || M1
+~rule Relative frequency | part $20$, total $50$
+>> $\dfrac{20}{50} = 40\%$ || Divide by the total. || A1
+~check $30$ mangoes are lighter than $350$ g, which is $60\%$.
+= $40\%$
+?? 20/50==0.4
+@@frq Advanced | A target for the mean
+The table shows the distances that $30$ people swam in a week. One frequency is not known.
+| Distance (km) ¦ $0 \leq d < 2$ ¦ $2 \leq d < 4$ ¦ $4 \leq d < 6$ ¦ $6 \leq d < 8$
+| People ¦ $5$ ¦ $a$ ¦ $b$ ¦ $4$
+(a) [1] Show that $a + b = 21$.
+~plan The four frequencies add to the number of people.
+>> $5 + a + b + 4 = 30$, so $a + b = 21$ || Subtract $9$ from both sides. || A1
+~rule Balancing an equation | the same change on both sides
+~check The four groups together have $5 + 21 + 4 = 30$ people.
+= $a + b = 21$
+?? 30-9==21
+(b) [4] An estimate of the mean is $3.8$ km. Find $a$ and $b$.
+~plan The mean gives a second equation. Use mid-interval values.
+>> $1(5) + 3a + 5b + 7(4) = 3.8 \times 30 = 114$ || Total distance, written in two ways. || M1
+~rule Mean from a frequency table | mean $3.8$, $\sum f = 30$
+>> $3a + 5b = 81$ || Subtract $33$. || A1
+>> $3a + 5(21 - a) = 81$ || Put $b = 21 - a$ in the equation. || M1
+~rule Substitution | $b = 21 - a$
+>> $a = 12$ and $b = 9$ || $105 - 2a = 81$. || A1
+~check $5 + 36 + 45 + 28 = 114$, and $114 \div 30 = 3.8$.
+= $a = 12$, $b = 9$
+?? 5+3*12+5*9+28==114 and R(114,30)==R(38,10)
+(c) [2] In fact every person swam a distance close to the lower end of the interval. Is the real mean greater or less than $3.8$ km? Explain.
+~plan Compare the real values with the mid-interval values.
+>> Less than $3.8$ km || State the answer. || A1
+>> The real distances are smaller than the middle values used in the estimate || So the real total is smaller. || R1
+~rule Mid-interval value | assumes that the values are spread evenly in the interval
+~check If everyone were exactly at the lower end, the mean would be $1$ km less, $2.8$ km.
+= Less, because the real values are below the middle of each interval
+?? R(0*5+2*12+4*9+6*4,30)==R(28,10)
+@@page 11 | Cumulative frequency | 7.20, 7.32, 7.38, 7.41 | 5, 10 | Grouped data | C
+Make a cumulative frequency table and graph, and read the median, the quartiles and other values from it.
+@@mcq Definition
+In a table of the ages of club members, the cumulative frequency for $20 \leq a < 30$ is $34$. What does it mean?
+* $34$ members are younger than $30$. :: Cumulative frequency counts everyone up to the end of the interval.
+- $34$ members are from $20$ to $30$ years old. :: That is the frequency of the interval. ::: Mixed up frequency and cumulative frequency.
+- $34$ members are older than $20$. :: The count starts from the youngest member. ::: Counted from the other end.
+- $34\%$ of the members are younger than $30$. :: It is a number of members, not a percent. ::: Read a count as a percent.
+~plan Cumulative means "added up so far".
+>> It is the sum of all the frequencies up to age $30$ || Add this interval and all the ones before it.
+~rule Cumulative frequency | running total up to the upper end, $30$
+~check If the first two intervals hold $21$ members, the interval itself holds $34 - 21 = 13$.
+?? 34-21==13
+@@mcq First step
+A cumulative frequency graph shows the masses of $60$ parcels. How do you find the median mass?
+* Go across from $30$ on the vertical axis to the graph, then down :: Half of $60$ parcels is $30$.
+- Go up from $30$ on the horizontal axis to the graph, then across :: The horizontal axis shows mass. ::: Started on the wrong axis.
+- Find the middle of the horizontal axis :: The middle of the scale is not the middle of the parcels. ::: Used the middle of the axis.
+- Go across from $60$ on the vertical axis :: That gives the greatest mass. ::: Used the total.
+~plan The median has half of the parcels below it.
+>> $\dfrac{60}{2} = 30$ || Find half of the total.
+~rule Quartiles from a cumulative frequency graph | $n = 60$: median at $30$
+>> Read the mass where the graph has height $30$ || From the vertical axis to the horizontal axis.
+~check The lower quartile is read in the same way at $15$ and the upper quartile at $45$.
+?? 60/2==30 and 60/4==15 and 3*60/4==45
+@@mcq Common mistake
+The table shows how long $24$ batteries lasted. A student plots the first point at $(15, 5)$. Where should it be?
+| Life (h) ¦ $10 \leq x < 20$ ¦ $20 \leq x < 30$ ¦ $30 \leq x < 40$
+| Batteries ¦ $5$ ¦ $11$ ¦ $8$
+* $(20, 5)$ :: All $5$ batteries are certain to be counted only at the end of the interval.
+- $(15, 5)$ :: The middle is for the mean, not for this graph. ::: Used the mid-interval value.
+- $(10, 5)$ :: At $10$ hours no battery has been counted. ::: Used the lower end.
+- $(5, 20)$ :: The horizontal axis shows the time. ::: Swapped the coordinates.
+~plan Ask at which time you are sure that all $5$ batteries are included.
+>> Fewer than $20$ hours: $5$ batteries || Use the upper end of the interval.
+~rule Cumulative frequency | plot the running total at the upper end
+~check The next point is $(30, 16)$, because $5 + 11 = 16$ batteries lasted less than $30$ hours.
+?? 5+11==16 and 5+11+8==24
+@@mcq Conclusion
+The graph shows the test scores of $80$ students. About how many scored more than $60$?
+
+[[plot 0 105 0 88 | seg 0,0 20,6 nn | seg 20,6 40,22 nn | seg 40,22 60,56 nn | seg 60,56 80,74 nn | seg 80,74 100,80 nn | dots 0,0 20,6 40,22 60,56 80,74 100,80 | grid | step 20 8 | xl Score | yl Students]]
+* $24$ :: The graph shows $56$ students with $60$ or less, and $80 - 56 = 24$.
+- $56$ :: This is the number up to $60$. ::: Gave the number below, not above.
+- $80$ :: This is the number of all the students. ::: Read the top of the graph.
+- $18$ :: This is the number between $60$ and $80$. ::: Stopped at the next point.
+~plan The graph counts students up to a score. Subtract from the total for "more than".
+>> up to $60$: $56$ students || Read the height at $60$.
+~rule Cumulative frequency | total $80$
+>> $80 - 56 = 24$ || Subtract from the total.
+~check $24$ is $18$ students from $60$ to $80$ and $6$ from $80$ to $100$.
+?? 80-56==24 and (74-56)+(80-74)==24
+@@frq Basic | Time on homework
+The table shows the time that $40$ students spent on homework.
+| Time (min) ¦ $0 \leq t < 20$ ¦ $20 \leq t < 40$ ¦ $40 \leq t < 60$ ¦ $60 \leq t < 80$ ¦ $80 \leq t < 100$
+| Students ¦ $4$ ¦ $10$ ¦ $14$ ¦ $8$ ¦ $4$
+(a) [2] Make a cumulative frequency table.
+~plan Keep a running total, and write it with the upper end of each interval.
+>> $4$, then $4 + 10 = 14$ || Add each new frequency to the total so far. || M1
+~rule Cumulative frequency | upper ends $20, 40, 60, 80, 100$
+>> $4, 14, 28, 36, 40$ || The last number is the number of students. || A1
+~check The last total is $40$, which agrees with the question.
+= $4, 14, 28, 36, 40$ for less than $20, 40, 60, 80, 100$ minutes
+?? 4+10==14 and 14+14==28 and 28+8==36 and 36+4==40
+(b) [2] Draw a cumulative frequency graph.
+~plan Plot each total at the upper end of its interval, and start at $0$.
+>> $(0, 0)$, $(20, 4)$, $(40, 14)$, $(60, 28)$, $(80, 36)$, $(100, 40)$ || Nobody has a time less than $0$. || A1
+~rule Cumulative frequency | running total at the upper end
+>> [[plot 0 105 0 44 | seg 0,0 20,4 nn | seg 20,4 40,14 nn | seg 40,14 60,28 nn | seg 60,28 80,36 nn | seg 80,36 100,40 nn | dots 0,0 20,4 40,14 60,28 80,36 100,40 | step 20 4 | xl Time (min) | yl Students]] || Join the points. A smooth curve is also correct. || A1
+~check The graph never goes down, because a running total cannot fall.
+= Points $(0, 0)$ to $(100, 40)$, joined
+?? True
+(c) [1] How many students spent at least $60$ minutes?
+~plan The graph gives the number with less than $60$ minutes.
+>> $40 - 28 = 12$ || Subtract from the total. || A1
+~rule Cumulative frequency | $28$ students below $60$ minutes
+~check The last two frequencies are $8 + 4 = 12$.
+= $12$ students
+?? 40-28==12 and 8+4==12
+@@frq On-level | Lengths of fish
+The graph shows the lengths of $120$ fish.
+
+[[plot 0 53 0 132 | seg 10,0 20,18 nn | seg 20,18 30,66 nn | seg 30,66 40,102 nn | seg 40,102 50,120 nn | dots 10,0 20,18 30,66 40,102 50,120 | step 5 12 | xl Length (cm) | yl Fish]]
+(a) [1] How many fish are shorter than $20$ cm?
+~plan Go up from $20$ on the length axis, then across.
+>> $18$ || Read the height of the point. || A1
+~rule Cumulative frequency | number below $20$ cm
+~check The vertical scale goes up in steps of $12$, and $18$ is halfway between $12$ and $24$.
+= $18$ fish
+?? (12+24)/2==18
+(b) [3] Estimate the median, the quartiles $Q_1$ and $Q_3$, and the interquartile range.
+~plan Find a quarter, a half and three quarters of $120$. Read across and down.
+>> [[plot 0 53 0 132 | seg 10,0 20,18 nn | seg 20,18 30,66 nn | seg 30,66 40,102 nn | seg 40,102 50,120 nn | arr 0,60 28.75,60 | arr 28.75,60 28.75,0 | arr 0,30 22.5,30 | arr 22.5,30 22.5,0 | arr 0,90 36.67,90 | arr 36.67,90 36.67,0 | step 5 12 | xl Length (cm) | yl Fish]] || Read at $30$, $60$ and $90$ fish.
+>> median $\approx 29$ cm || At $60$ fish. || A1
+~rule Quartiles from a cumulative frequency graph | $n = 120$: read at $30$, $60$ and $90$
+>> $Q_1 \approx 22.5$ cm and $Q_3 \approx 36.5$ cm || At $30$ and $90$ fish. || M1
+>> IQR $\approx 36.5 - 22.5 = 14$ cm || Subtract. || A1
+~rule Interquartile range | $Q_1 = 22.5$, $Q_3 = 36.5$
+~check The median is between the two quartiles, and half of the fish are between $22.5$ and $36.5$ cm.
+= Median about $29$ cm, $Q_1$ about $22.5$ cm, $Q_3$ about $36.5$ cm, IQR about $14$ cm
+?? near(20+R(12,48)*10,22.5) and near(20+R(42,48)*10,28.75) and near(30+R(24,36)*10,36.667)
+(c) [2] The longest $10\%$ of the fish are sold to a restaurant. Estimate the shortest length that is sold.
+~plan If $10\%$ are longer, then $90\%$ are shorter.
+>> $0.9 \times 120 = 108$ || Read the graph at $108$ fish. || M1
+~rule Percent as a decimal | $90\% = 0.9$
+>> About $43$ cm || Go across from $108$ and down. || A1
+~check $12$ fish are longer, and $108 + 12 = 120$.
+= About $43$ cm
+?? near(40+R(6,18)*10,43.33)
+@@frq Advanced | From the graph back to the table
+The cumulative frequencies for the ages of $80$ people at a concert are shown.
+| Age less than ¦ $20$ ¦ $30$ ¦ $40$ ¦ $50$ ¦ $60$
+| Cumulative frequency ¦ $12$ ¦ $40$ ¦ $62$ ¦ $74$ ¦ $80$
+Nobody is younger than $10$.
+(a) [2] Find the frequency of each interval: $10$ to $20$, $20$ to $30$, $30$ to $40$, $40$ to $50$ and $50$ to $60$.
+~plan Undo the running total: subtract each number from the next one.
+>> $12$, then $40 - 12 = 28$ || The first number stays as it is. || M1
+~rule Cumulative frequency | running total, so differences give the frequencies
+>> $12, 28, 22, 12, 6$ || Do the same for the rest. || A1
+~check $12 + 28 + 22 + 12 + 6 = 80$ people.
+= $12, 28, 22, 12, 6$
+?? 40-12==28 and 62-40==22 and 74-62==12 and 80-74==6 and 12+28+22+12+6==80
+(b) [3] Estimate the mean age.
+~plan Use mid-interval values with the frequencies from (a).
+>> $15, 25, 35, 45, 55$ || Middle of each interval. || A1
+~rule Mid-interval value | $\dfrac{10 + 20}{2} = 15$
+>> $15(12) + 25(28) + 35(22) + 45(12) + 55(6) = 2520$ || Multiply and add. || M1
+~rule Mean from a frequency table | $\sum fx = 2520$, $\sum f = 80$
+>> $\dfrac{2520}{80} = 31.5$ years || Divide by $80$. || A1
+~check More than half of the people are from $20$ to $40$, so a mean near $30$ makes sense.
+= $31.5$ years
+?? 180+700+770+540+330==2520 and R(2520,80)==R(63,2)
+(c) [3] Write down the median. Is the mean greater or less than the median, and what does this say about the shape?
+~plan The median is where the cumulative frequency is half of $80$.
+>> median $= 30$ years || The cumulative frequency is $40$ at age $30$. || A1
+~rule Quartiles from a cumulative frequency graph | $n = 80$: median at $40$
+>> The mean, $31.5$, is greater || Compare the two. || A1
+>> The distribution is skewed right || There is a tail of older people. || R1
+~rule Mean and shape | mean greater than median: tail on the right
+~check The frequencies $12, 28, 22, 12, 6$ have their peak on the left and fall slowly to the right.
+= Median $30$; the mean is greater, so the shape is skewed right
+?? 31.5>30
