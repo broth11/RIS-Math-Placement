@@ -1,0 +1,118 @@
+@@take 1 | m9r-unit9 b: m1
+@@take 2 | m10r-unit8 b: m2
+@@take 3 | m9r-unit9 b: m2
+@@take 4 | m10r-unit8 b: m4
+@@take 5 | m9r-unit9 b: m3
+@@take 6 | m9r-unit9 b: m4
+@@take 7 | m9r-unit9 b: m5
+@@take 8 | m9r-unit9 b: m6
+@@mcq 9 | Common mistake
+A player hits a target with probability $\dfrac12$ in each throw, independently. A student says "in four throws, the probability of at least one hit is $4 \times \dfrac12 = 2$". What is the probability?
+* $\dfrac{15}{16}$ :: $1 - \left(\dfrac12\right)^4$.
+- $\dfrac{1}{16}$ :: This is no hit at all. ::: Forgot to subtract from $1$.
+- $\dfrac14$ :: This is $4 \times \left(\dfrac12\right)^4$, exactly one hit. ::: Counted only one hit.
+- $\dfrac12$ :: More throws give a better chance than one throw. ::: Used one throw.
+~plan A probability cannot be $2$. Use the opposite of "at least one hit".
+>> no hit: $\left(\dfrac12\right)^4 = \dfrac{1}{16}$ || Four misses in a row.
+~rule Multiplication of independent events | $\dfrac12$ four times
+>> $1 - \dfrac{1}{16} = \dfrac{15}{16}$ || At least one hit.
+~rule Complement rule | $P(\text{no hit}) = \dfrac{1}{16}$
+~check Of the $16$ lists of hits and misses, only one has no hit.
+?? 1-R(1,2)**4==R(15,16)
+@@take 10 | m9r-unit9 b: m7
+@@take 11 | m9r-unit9 b: m8
+@@take 12 | m9r-unit9 b: m9
+@@take 1 | m9r-unit9 b: f1
+@@take 2 | m10r-unit8 b: f2
+@@take 3 | m9r-unit9 b: f2
+@@frq 4 | On-level | Three sets of numbers
+$U = \{1, 2, 3, \ldots, 20\}$. $A$ is the set of even numbers in $U$, $B$ is the set of multiples of $3$ in $U$ and $C$ is the set of factors of $20$.
+(a) [4] Draw a Venn diagram that shows **how many** numbers are in each region.
+~plan List the three sets. Then sort the numbers from the center outward.
+>> $B = \{3, 6, 9, 12, 15, 18\}$ and $C = \{1, 2, 4, 5, 10, 20\}$ || $A$ has the ten even numbers. || A1
+>> $A \cap B = \{6, 12, 18\}$, $A \cap C = \{2, 4, 10, 20\}$, $B \cap C = \emptyset$ || No number is in $B$ and $C$, so the center is empty too. || M1
+~rule Union and intersection | the numbers that are in two lists
+>> only $A$: $8, 14, 16$; only $B$: $3, 9, 15$; only $C$: $1, 5$ || Use what is left in each set. || A1
+>> [[venn A B C | 3 | 3 | 2 | 3 | 4 | 0 | 0 | 5]] || Write the numbers of members. || A1
+~check $3 + 3 + 2 + 3 + 4 + 0 + 0 + 5 = 20$. The five numbers outside are $7, 11, 13, 17, 19$.
+= Only $A$ $3$, only $B$ $3$, only $C$ $2$; pairs $3$, $4$, $0$; all three $0$; none $5$
+?? 3+3+2+3+4+5==20
+(b) [1] List $A \cap (B \cup C)'$.
+~plan These numbers are in $A$, but not in $B$ and not in $C$.
+>> $\{8, 14, 16\}$ || The region "only $A$". || A1
+~rule Regions of a Venn diagram | in $A$, outside $B$ and $C$
+~check $8$ is even, but it is not a multiple of $3$ and not a factor of $20$. The same is true for $14$ and $16$.
+= $\{8, 14, 16\}$
+?? 20%8!=0 and 20%14!=0 and 20%16!=0
+(c) [2] A number is chosen at random from $U$. Find the probability that it is in exactly one of the three sets.
+~plan Add the three outer regions of the circles.
+>> $\dfrac{3 + 3 + 2}{20}$ || Only $A$, only $B$ or only $C$. || M1
+~rule Probability | $8$ of $20$ numbers
+>> $0.4$ || Write the fraction as a decimal. || A1
+~check Two sets: $7$ numbers. None: $5$ numbers. $8 + 7 + 5 = 20$.
+= $0.4$
+?? R(8,20)==R(2,5)
+@@take 5 | m9r-unit9 b: f3
+@@take 6 | m9r-unit9 b: f4
+@@take 7 | m9r-unit9 b: f5
+@@take 8 | m9r-unit9 b: f6
+@@frq 9 | On-level | Printing pages
+A printer prints a page without an error with probability $0.9$, independently of the other pages.
+(a) [2] Find the probability that three pages in a row have no error.
+~plan The same success must happen three times.
+>> $0.9^3$ || Multiply for the three pages. || M1
+~rule Multiplication of independent events | $0.9$ three times
+>> $0.729$ || Work out the power. || A1
+~check $0.9 \times 0.9 = 0.81$ and $0.81 \times 0.9 = 0.729$.
+= $0.729$
+?? near(0.9**3,0.729)
+(b) [2] Find the probability that exactly two of three pages have no error.
+~plan The page with the error can be the first, the second or the third.
+>> $3 \times 0.9^2 \times 0.1$ || Two good pages and one with an error, in $3$ orders. || M1
+~rule Multiplication of independent events | $0.9$, $0.9$ and $0.1$
+>> $0.243$ || Multiply. || A1
+~check Together with (a) this is $0.972$, which leaves only $0.028$ for two or three errors.
+= $0.243$
+?? near(3*0.81*0.1,0.243)
+(c) [2] Find the smallest number of pages for which an error somewhere is more likely than not.
+~plan "More likely than not" means more than $0.5$. So "no error at all" must be less than $0.5$.
+>> $0.9^6 = 0.531$ and $0.9^7 = 0.478$ || Try one more page each time. || M1
+~rule Complement rule | $P(\text{no error}) = 0.9^n$ for $n$ pages
+>> $7$ pages || The first number with less than $0.5$. || A1
+~check With $7$ pages, at least one error has probability $1 - 0.478 = 0.522$.
+= $7$ pages
+?? 0.9**6>0.5 and 0.9**7<0.5
+@@take 10 | m9r-unit9 b: f7
+@@take 11 | m9r-unit9 b: f8
+@@take 12 | m9r-unit9 b: f9
+@@take 4,7 | m9r-unit9 b: f10
+@@take 6,10,12 | m9r-unit9 b: f12
+@@frq 9,11,12 | Multistage | Two shots
+A player scores with probability $p$ in each shot, independently. The player takes two shots. The probability of at least one goal is $0.84$.
+(a) [3] Show that $p = 0.6$.
+~plan "At least one goal" is the opposite of "two misses". Write two misses with $p$.
+>> $1 - (1 - p)^2 = 0.84$ || A miss has probability $1 - p$. || M1
+~rule Complement rule | $P(\text{two misses}) = (1 - p)^2$
+>> $(1 - p)^2 = 0.16$, so $1 - p = 0.4$ || Take the positive square root. || M1
+>> $p = 0.6$ || Subtract from $1$. || A1
+~check Two misses: $0.4 \times 0.4 = 0.16$, and $1 - 0.16 = 0.84$.
+= $p = 0.6$
+?? near(1-0.4**2,0.84)
+(b) [2] Find the probability of exactly one goal.
+~plan The goal can be the first or the second shot.
+>> $2 \times 0.6 \times 0.4$ || Two orders. || M1
+~rule Multiplication of independent events | $0.6$ and $0.4$
+>> $0.48$ || Multiply. || A1
+>> [[tree Goal 0.6 > Goal 0.6, Miss 0.4 | Miss 0.4 > Goal 0.6, Miss 0.4]] || The two middle paths have exactly one goal.
+~check With two goals ($0.36$) this makes $0.84$, the given probability.
+= $0.48$
+?? near(0.36+0.48,0.84)
+(c) [3] The player scored at least once. Find the probability that both shots were goals.
+~plan "At least once" is now known, so it is the condition.
+>> $P(\text{both} \mid \text{at least one}) = \dfrac{P(\text{both})}{P(\text{at least one})}$ || If both are goals, at least one is a goal. || M1
+~rule Conditional probability | condition: at least one goal
+>> $\dfrac{0.36}{0.84}$ || $0.6^2 = 0.36$. || A1
+>> $\dfrac37 \approx 0.429$ || Divide top and bottom by $0.12$. || A1
+~check Exactly one goal, given at least one, has $\dfrac{0.48}{0.84} = \dfrac47$, and $\dfrac37 + \dfrac47 = 1$.
+= $\dfrac37$, about $0.429$
+?? R(36,84)==R(3,7) and near(R(3,7),0.429)

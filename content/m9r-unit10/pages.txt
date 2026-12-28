@@ -20,7 +20,7 @@ $\sin 25^\circ$ is equal to
 ~plan Think of a right triangle with an angle of $25^\circ$. Find its other acute angle.
 >> $90^\circ - 25^\circ = 65^\circ$ || The other acute angle.
 >> $\sin 25^\circ = \cos 65^\circ$ || The side opposite $25^\circ$ is the side next to $65^\circ$.
-~rule Sine and cosine of complementary angles | $\theta = 25^\circ$
+~rule Complementary sine and cosine | $\theta = 25^\circ$
 ~check In degree mode, $\sin 25$ and $\cos 65$ both show $0.4226$ on the screen.
 ?? near(sin(rad(25)),0.4226) and near(cos(rad(65)),0.4226)
 @@mcq First step
@@ -31,7 +31,7 @@ Solve $\sin(x + 10^\circ) = \cos 50^\circ$, where $x$ is acute. What do you writ
 - $\sin x + \sin 10^\circ = \cos 50^\circ$ :: The sine of a sum is not the sum of the sines. ::: Split the sine.
 ~plan A sine is equal to a cosine. This happens when the two angles are the acute angles of one right triangle.
 >> $(x + 10) + 50 = 90$ || The angles add to $90^\circ$.
-~rule Sine and cosine of complementary angles | the angles are $x + 10$ and $50$
+~rule Complementary sine and cosine | the angles are $x + 10$ and $50$
 >> $x = 30$ || Subtract $60$ from both sides.
 ~check $\sin 40^\circ = 0.643$ and $\cos 50^\circ = 0.643$.
 ?? near(sin(rad(40)),0.643) and near(cos(rad(50)),0.643)
@@ -52,7 +52,7 @@ In triangle $ABC$ the right angle is at $C$. $AC = 12$, $BC = 9$ and $AB = 15$.
 (b) [2] Explain why $\sin A = \cos B$ in every right triangle with the right angle at $C$.
 ~plan Say which side the two ratios share.
 >> The side opposite $A$ is $BC$, and $BC$ is also the side next to $B$ || One side has two names. || R1
-~rule Sine and cosine of complementary angles | $B = 90^\circ - A$
+~rule Complementary sine and cosine | $B = 90^\circ - A$
 >> The hypotenuse is the same, so both ratios are $\dfrac{BC}{AB}$ || Compare the two fractions. || R1
 ~check Here $\dfrac{BC}{AB} = \dfrac{9}{15}$ for both angles.
 = Both are $\dfrac{BC}{AB}$
@@ -60,7 +60,7 @@ In triangle $ABC$ the right angle is at $C$. $AC = 12$, $BC = 9$ and $AB = 15$.
 (c) [2] Another acute angle has $\sin 37^\circ = \cos y^\circ$. Find $y$.
 ~plan The sine of an angle is the cosine of the angle that completes $90^\circ$.
 >> $37 + y = 90$ || The two angles add to $90^\circ$. || M1
-~rule Sine and cosine of complementary angles | $\theta = 37^\circ$
+~rule Complementary sine and cosine | $\theta = 37^\circ$
 >> $y = 53$ || Subtract $37$. || A1
 ~check The calculator gives $\sin 37^\circ = 0.602$ and $\cos 53^\circ = 0.602$.
 = $y = 53$

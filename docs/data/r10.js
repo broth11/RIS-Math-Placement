@@ -1206,12 +1206,12 @@ window.UNITS.r10={
        "r": "The side opposite $25^\\circ$ is the side next to $65^\\circ$.",
        "rules": [
         [
-         "Sine and cosine of complementary angles",
-         "$\\sin\\theta = \\cos(90^\\circ - \\theta)$",
+         "Complementary sine and cosine",
+         "$\\sin(90^\\circ - \\theta) = \\cos\\theta$ and $\\cos(90^\\circ - \\theta) = \\sin\\theta$",
          "$\\theta = 25^\\circ$"
         ]
        ],
-       "y": "The two acute angles of a right triangle add to $90^\\circ$. The side opposite one of them is the side next to the other."
+       "y": "The side opposite one acute angle of a right triangle is the side adjacent to the other. So the sine of one angle and the cosine of the other are the same fraction."
       },
       {
        "k": "In degree mode, $\\sin 25$ and $\\cos 65$ both show $0.4226$ on the screen."
@@ -1258,12 +1258,12 @@ window.UNITS.r10={
        "r": "The angles add to $90^\\circ$.",
        "rules": [
         [
-         "Sine and cosine of complementary angles",
-         "$\\sin\\theta = \\cos(90^\\circ - \\theta)$",
+         "Complementary sine and cosine",
+         "$\\sin(90^\\circ - \\theta) = \\cos\\theta$ and $\\cos(90^\\circ - \\theta) = \\sin\\theta$",
          "the angles are $x + 10$ and $50$"
         ]
        ],
-       "y": "The two acute angles of a right triangle add to $90^\\circ$. The side opposite one of them is the side next to the other."
+       "y": "The side opposite one acute angle of a right triangle is the side adjacent to the other. So the sine of one angle and the cosine of the other are the same fraction."
       },
       {
        "w": "$x = 30$",
@@ -1430,12 +1430,12 @@ window.UNITS.r10={
          "m": "R1",
          "rules": [
           [
-           "Sine and cosine of complementary angles",
-           "$\\sin\\theta = \\cos(90^\\circ - \\theta)$",
+           "Complementary sine and cosine",
+           "$\\sin(90^\\circ - \\theta) = \\cos\\theta$ and $\\cos(90^\\circ - \\theta) = \\sin\\theta$",
            "$B = 90^\\circ - A$"
           ]
          ],
-         "y": "The two acute angles of a right triangle add to $90^\\circ$. The side opposite one of them is the side next to the other."
+         "y": "The side opposite one acute angle of a right triangle is the side adjacent to the other. So the sine of one angle and the cosine of the other are the same fraction."
         },
         {
          "w": "The hypotenuse is the same, so both ratios are $\\dfrac{BC}{AB}$",
@@ -1462,12 +1462,12 @@ window.UNITS.r10={
          "m": "M1",
          "rules": [
           [
-           "Sine and cosine of complementary angles",
-           "$\\sin\\theta = \\cos(90^\\circ - \\theta)$",
+           "Complementary sine and cosine",
+           "$\\sin(90^\\circ - \\theta) = \\cos\\theta$ and $\\cos(90^\\circ - \\theta) = \\sin\\theta$",
            "$\\theta = 37^\\circ$"
           ]
          ],
-         "y": "The two acute angles of a right triangle add to $90^\\circ$. The side opposite one of them is the side next to the other."
+         "y": "The side opposite one acute angle of a right triangle is the side adjacent to the other. So the sine of one angle and the cosine of the other are the same fraction."
         },
         {
          "w": "$y = 53$",
@@ -4132,12 +4132,12 @@ window.UNITS.r10={
      "r": "Same leg, same hypotenuse.",
      "rules": [
       [
-       "Sine and cosine of complementary angles",
-       "$\\sin\\theta = \\cos(90^\\circ - \\theta)$",
+       "Complementary sine and cosine",
+       "$\\sin(90^\\circ - \\theta) = \\cos\\theta$ and $\\cos(90^\\circ - \\theta) = \\sin\\theta$",
        "$\\theta = Q$"
       ]
      ],
-     "y": "The two acute angles of a right triangle add to $90^\\circ$. The side opposite one of them is the side next to the other."
+     "y": "The side opposite one acute angle of a right triangle is the side adjacent to the other. So the sine of one angle and the cosine of the other are the same fraction."
     },
     {
      "k": "$P = \\cos^{-1}(0.28) = 73.7^\\circ$ and $Q = 16.3^\\circ$, and $\\sin 16.3^\\circ = 0.28$."
@@ -4721,12 +4721,12 @@ window.UNITS.r10={
        "m": "A1",
        "rules": [
         [
-         "Sine and cosine of complementary angles",
-         "$\\sin\\theta = \\cos(90^\\circ - \\theta)$",
+         "Complementary sine and cosine",
+         "$\\sin(90^\\circ - \\theta) = \\cos\\theta$ and $\\cos(90^\\circ - \\theta) = \\sin\\theta$",
          "$\\sin\\theta = \\dfrac{20}{29}$"
         ]
        ],
-       "y": "The two acute angles of a right triangle add to $90^\\circ$. The side opposite one of them is the side next to the other."
+       "y": "The side opposite one acute angle of a right triangle is the side adjacent to the other. So the sine of one angle and the cosine of the other are the same fraction."
       },
       {
        "w": "$\\tan(90^\\circ - \\theta) = \\dfrac{21}{20}$",
@@ -5378,12 +5378,12 @@ window.UNITS.r10={
        "m": "A1",
        "rules": [
         [
-         "Sine and cosine of complementary angles",
-         "$\\sin\\theta = \\cos(90^\\circ - \\theta)$",
+         "Complementary sine and cosine",
+         "$\\sin(90^\\circ - \\theta) = \\cos\\theta$ and $\\cos(90^\\circ - \\theta) = \\sin\\theta$",
          "$\\theta = A$"
         ]
        ],
-       "y": "The two acute angles of a right triangle add to $90^\\circ$. The side opposite one of them is the side next to the other."
+       "y": "The side opposite one acute angle of a right triangle is the side adjacent to the other. So the sine of one angle and the cosine of the other are the same fraction."
       },
       {
        "k": "$\\sin 60^\\circ$ and $\\cos 30^\\circ$ are both $\\dfrac{\\sqrt3}{2}$."
@@ -6282,12 +6282,12 @@ window.UNITS.r10={
        "m": "M1",
        "rules": [
         [
-         "Sine and cosine of complementary angles",
-         "$\\sin\\theta = \\cos(90^\\circ - \\theta)$",
+         "Complementary sine and cosine",
+         "$\\sin(90^\\circ - \\theta) = \\cos\\theta$ and $\\cos(90^\\circ - \\theta) = \\sin\\theta$",
          "the angles are $2x$ and $34^\\circ$"
         ]
        ],
-       "y": "The two acute angles of a right triangle add to $90^\\circ$. The side opposite one of them is the side next to the other."
+       "y": "The side opposite one acute angle of a right triangle is the side adjacent to the other. So the sine of one angle and the cosine of the other are the same fraction."
       },
       {
        "w": "$x = 28^\\circ$",
@@ -6344,12 +6344,12 @@ window.UNITS.r10={
        "m": "A1",
        "rules": [
         [
-         "Sine and cosine of complementary angles",
-         "$\\sin\\theta = \\cos(90^\\circ - \\theta)$",
+         "Complementary sine and cosine",
+         "$\\sin(90^\\circ - \\theta) = \\cos\\theta$ and $\\cos(90^\\circ - \\theta) = \\sin\\theta$",
          "$B = 90^\\circ - A$"
         ]
        ],
-       "y": "The two acute angles of a right triangle add to $90^\\circ$. The side opposite one of them is the side next to the other."
+       "y": "The side opposite one acute angle of a right triangle is the side adjacent to the other. So the sine of one angle and the cosine of the other are the same fraction."
       },
       {
        "k": "$B$ is the larger angle, so its cosine, $\\dfrac{8}{17}$, is the smaller of the two."

@@ -1,0 +1,259 @@
+@@page 1 | Sets and set notation | 6.04, 6.05 | | Sets | NC
+Read and write sets with the symbols for member, subset, union, intersection and complement.
+@@take m9r-unit9 1: m1 m2 m3 m4 f1 f2 f3
+
+@@page 2 | Number sets | 6.06 | 1 | Sets | NC
+Place numbers in the natural, integer, rational, irrational and real numbers.
+@@take m10r-unit8 2: m1 m2 m3 m4 f1 f2 f3
+
+@@page 3 | Venn diagrams with two sets | 6.07, 6.10 | 1 | Sets | C
+Name, shade and count the regions of a Venn diagram, and use them to find probabilities.
+@@take m10r-unit8 4: m1 m2 m3
+@@take m10r-unit8 5: m4 f1
+@@take m10r-unit8 4: f2
+@@frq Advanced | Members of a chess club
+A school asks $50$ students if they play chess ($A$) and if they play an instrument ($B$). The Venn diagram shows the results.
+
+[[venn A B | 3x | x+2 | 2x | 12]]
+(a) [2] Find $x$.
+~plan Every student is in exactly one of the four regions.
+>> $3x + (x + 2) + 2x + 12 = 50$ || Add the four regions. || M1
+~rule Regions of a Venn diagram | total $50$
+>> $6x = 36$, so $x = 6$ || Subtract $14$ and divide by $6$. || A1
+~check The regions are $18$, $8$, $12$ and $12$, with sum $50$.
+= $x = 6$
+?? 18+8+12+12==50
+(b) [2] Find $n(A' \cup B')$.
+~plan "Not in $A$ or not in $B$" leaves out only the students who are in both.
+>> $A' \cup B' = (A \cap B)'$ || Only the overlap is missing. || M1
+~rule De Morgan's laws | $A$ and $B$
+>> $50 - 8 = 42$ || Take the overlap from the total. || A1
+>> [[venn A B | shade 10 01 00]] || The shaded part is $A' \cup B'$.
+~check The other three regions give $18 + 12 + 12 = 42$.
+= $42$
+?? 18+12+12==42
+(c) [3] New students join. All of them play chess and an instrument. How many must join so that $P(A \cap B) = \dfrac14$?
+~plan New students change the overlap and the total by the same number.
+>> $\dfrac{8 + m}{50 + m} = \dfrac14$ || Let $m$ be the number of new students. || M1
+~rule Probability | $8 + m$ of $50 + m$ students
+>> $32 + 4m = 50 + m$ || Cross multiply. || M1
+>> $m = 6$ || $3m = 18$. || A1
+~check With $6$ more there are $14$ of $56$ students in the overlap, and $\dfrac{14}{56} = \dfrac14$.
+= $6$ students
+?? R(14,56)==R(1,4)
+
+@@page 4 | Venn diagrams with three sets | 6.08, 6.10 | 3 | Sets | C
+Fill in a Venn diagram with three sets from the center outward, and read counts and probabilities from it.
+@@take m10r-unit8 4: m4
+@@take m10r-unit8 5: m3
+@@mcq First step
+You know $n(P)$, $n(Q)$, $n(R)$, the sizes of the three overlaps in pairs, and the number in all three sets. In which order do you fill in the diagram?
+* All three, then the pairs, then the single sets :: Each step takes away numbers that are already in the diagram.
+- The single sets, then the pairs, then all three :: $n(P)$ counts four regions, so it cannot go in one region. ::: Wrote the total of a set in one region.
+- The pairs, then all three, then the single sets :: The size of a pair includes the members of all three. ::: Did not take away the center.
+- The part outside, then the single sets, then the rest :: The outside is found last, from the total. ::: Started with the unknown part.
+~plan Ask which given number belongs to exactly one region.
+>> "All three" is one region, the center || It can be written at once.
+>> A pair is two regions: the center and one more || Subtract the center.
+~rule Regions of a Venn diagram | three sets make $8$ regions with the outside
+>> A set is four regions || Subtract the three that you know.
+~check Working in this order, every step has only one unknown region.
+@@mcq Common mistake
+The diagram shows which of three snacks some students bought. How many bought **at least two** kinds?
+
+[[venn Nuts Fruit Chips | 12 | 9 | 7 | 6 | 4 | 5 | 3 | 4]]
+* $18$ :: Add the three pairs and the center: $6 + 4 + 5 + 3$.
+- $15$ :: This is exactly two kinds. ::: Left out the students who bought all three.
+- $3$ :: This is all three kinds. ::: Took "at least two" as "all".
+- $28$ :: This is exactly one kind. ::: Added the outer parts of the circles.
+~plan "At least two" means two or three. Find all the regions that are inside two or more circles.
+>> $6 + 4 + 5 = 15$ || Exactly two kinds.
+>> $15 + 3 = 18$ || Add the center.
+~rule Regions of a Venn diagram | regions in two or three circles
+~check There are $50$ students: $28$ with one kind, $18$ with two or more and $4$ with none.
+?? 12+9+7==28 and 28+18+4==50
+@@frq Basic | Three apps
+$40$ people are asked which of three apps, $A$, $B$ and $C$, they use.
+
+[[venn A B C | 9 | 6 | 8 | 5 | 3 | 4 | 2 | 3]]
+(a) [1] How many people use app $A$?
+~plan Add every region inside the circle $A$.
+>> $9 + 5 + 3 + 2 = 19$ || Four regions. || A1
+~rule Regions of a Venn diagram | the circle $A$ has four regions
+~check The people who do not use $A$ are $6 + 8 + 4 + 3 = 21$, and $19 + 21 = 40$.
+= $19$ people
+?? 9+5+3+2==19 and 6+8+4+3==21
+(b) [2] One person is chosen at random. Find the probability that this person uses at least two of the apps.
+~plan Use the regions that are in two or three circles.
+>> $5 + 3 + 4 + 2 = 14$ || The three pairs and the center. || M1
+~rule Probability | $14$ of $40$ people
+>> $\dfrac{14}{40} = 0.35$ || Divide by all the people. || A1
+~check One app or none: $9 + 6 + 8 + 3 = 26$, and $14 + 26 = 40$.
+= $0.35$
+?? R(14,40)==R(35,100)
+(c) [2] Find $P(A' \cap B)$.
+~plan Take the part of $B$ that is outside $A$.
+>> $6 + 4 = 10$ || $B$ only, and $B$ with $C$. || M1
+~rule Regions of a Venn diagram | in $B$ but not in $A$
+>> $\dfrac{10}{40} = 0.25$ || Divide by $40$. || A1
+~check $n(B) = 17$ and $n(A \cap B) = 7$, and $17 - 7 = 10$.
+= $0.25$
+?? 6+5+4+2==17 and R(10,40)==R(1,4)
+@@take m10r-unit8 5: f2 f3
+
+@@page 5 | Two-way tables | 6.01, 6.02 | | Sets | C
+Complete a two-way table and use it to find probabilities, also of a complement.
+@@take m9r-unit9 3: m1 m2 m3 m4 f1 f2 f3
+
+@@page 6 | Sample spaces and expected number | 6.03, 6.11, 6.18 | | Chance | C
+List outcomes in a table or a grid, find probabilities, and find how often you expect an event.
+@@take m9r-unit9 4: m1 m2 m3 m4 f1 f2 f3
+
+@@page 7 | The addition rule and mutually exclusive events | 6.09, 6.13 | 3 6 | Chance | C
+Find the probability of $A$ or $B$, and decide if two events can happen together.
+@@take m9r-unit9 5: m1 m2 m3 m4 f1 f2 f3
+
+@@page 8 | Independent events | 6.14 | 6 | More than one event | C
+Multiply probabilities of independent events, and test if two events are independent.
+@@take m9r-unit9 6: m1 m2 m3 m4 f1 f2 f3
+
+@@page 9 | Repeated independent trials | N6.19 | 8 | More than one event | C
+Find the probability of exactly one, at least one or all successes when the same trial is repeated.
+@@mcq Key idea
+A fair die is rolled three times. Which expression is the probability of **exactly one** six?
+* $3 \times \dfrac16 \times \left(\dfrac56\right)^2$ :: The six can be on the first, second or third roll.
+- $\dfrac16 \times \left(\dfrac56\right)^2$ :: This is a six on one fixed roll, for example the first. ::: Counted one order only.
+- $3 \times \dfrac16$ :: This does not say that the other two rolls are not sixes. ::: Left out the other rolls.
+- $1 - \left(\dfrac56\right)^3$ :: This is at least one six. ::: Used the complement of "none".
+~plan Find the probability of one order. Then count the orders.
+>> six, not, not: $\dfrac16 \times \dfrac56 \times \dfrac56$ || One order.
+~rule Multiplication of independent events | three rolls
+>> There are $3$ places for the six, so multiply by $3$ || Each order has the same probability.
+~check The value is $0.347$. "No six" has $0.579$, and the two together are still less than $1$.
+?? near(3*(1/6)*(5/6)**2,0.347) and near((5/6)**3,0.579)
+@@mcq First step
+A bus is late with probability $0.1$ each day, independently. You want the probability that it is late **at least once** in $5$ days. What do you find first?
+* $0.9^5$, the probability that it is never late :: "At least once" is the opposite of "never".
+- $0.1^5$, the probability that it is always late :: The opposite of "at least once" is "never", not "always". ::: Chose the wrong complement.
+- $5 \times 0.1$ :: This would give $1$ for $10$ days, but the bus can be on time for $10$ days. ::: Added the probabilities.
+- $0.1 \times 0.9^4$ :: This is "late on the first day only". ::: Found one order.
+~plan "At least once" is $1$, $2$, $3$, $4$ or $5$ times. Its opposite is only one case.
+>> never late: $0.9^5 = 0.590$ || On time on every day.
+~rule Multiplication of independent events | five days
+>> at least once: $1 - 0.590 = 0.410$ || Use the complement.
+~rule Complement rule | $P(\text{never}) = 0.590$
+~check $0.410$ is more than $0.1$ and less than $5 \times 0.1 = 0.5$.
+?? near(1-0.9**5,0.410,0.002)
+@@mcq Common mistake
+A team wins each game with probability $0.4$, independently. It plays two games. A student says "the probability of exactly one win is $0.4 \times 0.6 = 0.24$". What is the probability?
+
+[[tree Win 0.4 > Win 0.4, Lose 0.6 | Lose 0.6 > Win 0.4, Lose 0.6]]
+* $0.48$ :: The win can be in the first or in the second game.
+- $0.24$ :: This is one of the two paths. ::: Counted one order only.
+- $0.16$ :: This is two wins. ::: Followed the wrong path.
+- $0.64$ :: This is at least one win. ::: Added the path with two wins.
+~plan Find every path in the tree with one win and one loss.
+>> win, lose: $0.4 \times 0.6 = 0.24$ || The first path.
+~rule Multiplication of independent events | $0.4$ and $0.6$
+>> lose, win: $0.6 \times 0.4 = 0.24$ || The second path.
+>> $0.24 + 0.24 = 0.48$ || Add the two paths.
+~check Two wins, one win and no win: $0.16 + 0.48 + 0.36 = 1$.
+?? near(0.16+0.48+0.36,1)
+@@mcq Conclusion
+A fair coin is tossed. Lek says "two heads in two tosses is as likely as one head in two tosses, because each toss is fair". What is true?
+* One head is twice as likely as two heads :: $0.5$ against $0.25$.
+- They are equally likely :: One head has two orders, and two heads has one. ::: Did not count the orders.
+- Two heads is more likely :: It needs success on both tosses. ::: Compared the numbers of heads.
+- You cannot compare them without tossing the coin :: The probabilities follow from the sample space. ::: Mixed up experimental and theoretical probability.
+~plan Write down the four outcomes and count.
+>> HH, HT, TH, TT || Heads (H) or tails (T) on each toss.
+~rule Equally likely outcomes | four outcomes
+>> one head: $\dfrac24$, two heads: $\dfrac14$ || HT and TH have one head.
+~check With no head $\left(\dfrac14\right)$ the three probabilities add to $1$.
+?? R(2,4)==2*R(1,4)
+@@frq Basic | Spinning a wheel twice
+A wheel stops on blue with probability $0.3$. It is spun twice.
+(a) [2] Find the probability of blue both times.
+~plan The two spins do not affect each other, so multiply.
+>> $0.3 \times 0.3$ || Blue, then blue again. || M1
+~rule Multiplication of independent events | $0.3$ and $0.3$
+>> $0.09$ || Multiply. || A1
+~check It is less likely than one blue: $0.09 < 0.3$.
+= $0.09$
+?? near(0.3*0.3,0.09)
+(b) [3] Find the probability of blue exactly once.
+~plan Blue can be first or second. Draw a tree and add the two paths.
+>> [[tree Blue 0.3 > Blue 0.3, Not 0.7 | Not 0.7 > Blue 0.3, Not 0.7]] || The second branches are the same as the first ones.
+>> $0.3 \times 0.7 = 0.21$ || Blue, then not blue. || M1
+~rule Multiplication of independent events | $0.3$ and $0.7$
+>> $0.7 \times 0.3 = 0.21$ || Not blue, then blue. || M1
+>> $0.21 + 0.21 = 0.42$ || Add the two paths. || A1
+~check The last path, not blue twice, is $0.49$, and $0.09 + 0.42 + 0.49 = 1$.
+= $0.42$
+?? near(0.09+0.42+0.49,1)
+@@frq On-level | Three days of weather
+On each day of a dry season the probability of rain is $0.2$, independently of the other days.
+(a) [2] Find the probability of rain on exactly one of the next three days.
+~plan The rainy day can be the first, the second or the third. All three orders have the same probability.
+>> $3 \times 0.2 \times 0.8^2$ || One rainy day and two dry days, in $3$ orders. || M1
+~rule Multiplication of independent events | $0.2$, $0.8$ and $0.8$
+>> $0.384$ || Multiply. || A1
+~check One order has probability $0.128$, and $0.128 + 0.128 + 0.128 = 0.384$.
+= $0.384$
+?? near(3*0.2*0.64,0.384)
+(b) [2] Find the probability of rain on at least one of the three days.
+~plan The opposite is three dry days, which is one product.
+>> $1 - 0.8^3$ || Three dry days have $0.8^3 = 0.512$. || M1
+~rule Complement rule | $P(\text{no rain}) = 0.512$
+>> $0.488$ || Subtract. || A1
+~check It must be more than the answer to (a), because it includes two and three rainy days.
+= $0.488$
+?? near(1-0.8**3,0.488)
+(c) [2] Find the probability of rain on at least two of the three days.
+~plan Take "exactly one" away from "at least one".
+>> $0.488 - 0.384$ || Use (a) and (b). || M1
+~rule Complement rule | what is left is two or three rainy days
+>> $0.104$ || Subtract. || A1
+~check Directly: $3 \times 0.2^2 \times 0.8 + 0.2^3 = 0.096 + 0.008$.
+= $0.104$
+?? near(3*0.04*0.8+0.008,0.104)
+@@frq Advanced | Best of three
+Mina beats her brother in a game with probability $0.6$, independently of other games.
+(a) [3] They play until one of them has won two games. Find the probability that Mina wins the match.
+~plan Mina needs two wins before two losses. List the orders in which this can happen.
+>> win, win: $0.6 \times 0.6 = 0.36$ || The match ends after two games. || A1
+~rule Multiplication of independent events | $0.6$ and $0.6$
+>> win, lose, win and lose, win, win: $2 \times 0.6^2 \times 0.4 = 0.288$ || The last game must be a win. || M1
+>> $0.36 + 0.288 = 0.648$ || Add the three orders. || A1
+~check Her brother wins with $0.4^2 + 2 \times 0.4^2 \times 0.6 = 0.352$, and $0.648 + 0.352 = 1$.
+= $0.648$
+?? near(0.36+0.288,0.648) and near(0.16+2*0.16*0.6,0.352)
+(b) [2] Find the probability that the match needs three games.
+~plan A third game is needed when each player has won one of the first two.
+>> $2 \times 0.6 \times 0.4$ || Win and lose in two orders. || M1
+~rule Multiplication of independent events | $0.6$ and $0.4$
+>> $0.48$ || Multiply. || A1
+~check Two games are enough with $0.6^2 + 0.4^2 = 0.52$, and $0.48 + 0.52 = 1$.
+= $0.48$
+?? near(0.36+0.16+0.48,1)
+(c) [3] Her brother wants to win at least one of the next $n$ games with a probability of more than $0.9$. Find the smallest $n$.
+~plan "At least one win" is the opposite of "Mina wins all of them". Try values of $n$.
+>> $1 - 0.6^n > 0.9$, so $0.6^n < 0.1$ || Mina wins $n$ games in a row with $0.6^n$. || M1
+~rule Complement rule | $P(\text{no win}) = 0.6^n$
+>> $0.6^4 = 0.130$ and $0.6^5 = 0.078$ || Go up one game at a time. || M1
+>> $n = 5$ || The first value below $0.1$. || A1
+~check With $5$ games the probability is $1 - 0.078 = 0.922$, and with $4$ it is only $0.870$.
+= $n = 5$
+?? 0.6**4>0.1 and 0.6**5<0.1
+
+@@page 10 | Dependent events and tree diagrams | 6.12, 6.15 | 8 | More than one event | C
+Draw a tree diagram, multiply along the paths and add the paths that you need.
+@@take m9r-unit9 7: m1 m2 m3 m4 f1 f2 f3
+
+@@page 11 | Conditional probability | 6.16 | 5 10 | More than one event | C
+Find the probability of an event when you know that another event has happened.
+@@take m9r-unit9 8: m1 m2 m3 m4 f1 f2 f3
+
+@@page 12 | Probability with algebra | 6.17 | 7 8 10 11 | More than one event | C
+Write an equation from the probability rules and solve it.
+@@take m9r-unit9 9: m1 m2 m3 m4 f1 f2 f3

@@ -1,0 +1,117 @@
+@@take 1 | m9r-unit9 a: m1
+@@take 2 | m10r-unit8 a: m2
+@@take 3 | m10r-unit8 a: m4
+@@take 4 | m9r-unit9 a: m2
+@@take 5 | m9r-unit9 a: m3
+@@take 6 | m9r-unit9 a: m4
+@@take 7 | m9r-unit9 a: m5
+@@take 8 | m9r-unit9 a: m6
+@@mcq 9 | Key idea
+A fair coin is tossed three times. What is the probability of exactly two heads?
+* $\dfrac38$ :: HHT, HTH and THH, out of eight outcomes.
+- $\dfrac18$ :: This is one of the three orders. ::: Counted one order only.
+- $\dfrac14$ :: This is two heads in two tosses. ::: Left out the third toss.
+- $\dfrac12$ :: This is two **or three** heads. ::: Included three heads.
+~plan There are $2 \times 2 \times 2 = 8$ equally likely outcomes. List those with two heads (H) and one tail (T).
+>> HHT, HTH, THH || The tail is third, second or first.
+>> $3 \times \dfrac18 = \dfrac38$ || Each outcome has probability $\dfrac18$.
+~rule Multiplication of independent events | $\dfrac12 \times \dfrac12 \times \dfrac12$
+~check For $3$, $2$, $1$ and $0$ heads the numbers of outcomes are $1$, $3$, $3$, $1$, with sum $8$.
+?? 1+3+3+1==8
+@@take 10 | m9r-unit9 a: m7
+@@take 11 | m9r-unit9 a: m8
+@@take 12 | m9r-unit9 a: m9
+@@take 1 | m9r-unit9 a: f1
+@@take 2 | m10r-unit8 a: f2
+@@take 3 | m9r-unit9 a: f2
+@@frq 4 | On-level | Activities at a camp
+$70$ people at a camp choose activities. $38$ go hiking ($H$), $35$ go swimming ($S$) and $26$ go cooking ($C$). $17$ go hiking and swimming, $12$ go hiking and cooking, $10$ go swimming and cooking, and $6$ do all three.
+(a) [4] Draw a Venn diagram with the number of people in each region.
+~plan Start in the center and work outward, so that nobody is counted twice.
+>> all three: $6$ || This number belongs to one region. || A1
+~rule Regions of a Venn diagram | three sets
+>> exactly two: $17 - 6 = 11$, $12 - 6 = 6$, $10 - 6 = 4$ || Take the center from each pair. || M1
+>> only one: $38 - 23 = 15$, $35 - 21 = 14$, $26 - 16 = 10$ || Take the regions that you know from each set. || A1
+>> [[venn H S C | 15 | 14 | 10 | 11 | 6 | 4 | 6 | 4]] || Write the numbers in the diagram. || A1
+~check The hiking circle has $15 + 11 + 6 + 6 = 38$ people.
+= Only $H$ $15$, only $S$ $14$, only $C$ $10$; pairs $11$, $6$, $4$; all three $6$; none $4$
+?? 15+11+6+6==38 and 14+11+4+6==35 and 10+6+4+6==26
+(b) [1] How many people choose none of the three?
+~plan Add all seven regions and compare with the total.
+>> $70 - (15 + 14 + 10 + 11 + 6 + 4 + 6) = 4$ || $66$ people choose at least one. || A1
+~rule Regions of a Venn diagram | the outside is what is left
+~check $66 + 4 = 70$.
+= $4$ people
+?? 70-(15+14+10+11+6+4+6)==4
+(c) [2] One person is chosen at random. Find the probability that this person does exactly two activities.
+~plan Use the three regions for pairs, without the center.
+>> $\dfrac{11 + 6 + 4}{70}$ || Exactly two means not all three. || M1
+~rule Probability | $21$ of $70$ people
+>> $0.3$ || Write the fraction as a decimal. || A1
+~check $30\%$ of $70$ is $21$.
+= $0.3$
+?? R(21,70)==R(3,10)
+@@take 5 | m9r-unit9 a: f3
+@@take 6 | m9r-unit9 a: f4
+@@take 7 | m9r-unit9 a: f5
+@@take 8 | m9r-unit9 a: f6
+@@frq 9 | On-level | A free drink
+A machine gives a free drink with probability $0.3$ each time you use it, independently. Lin uses it three times.
+(a) [2] Find the probability that Lin gets no free drink.
+~plan "No free drink" must happen three times in a row.
+>> $0.7^3$ || No free drink has probability $1 - 0.3 = 0.7$. || M1
+~rule Multiplication of independent events | $0.7$ three times
+>> $0.343$ || Multiply. || A1
+~check $0.7 \times 0.7 = 0.49$ and $0.49 \times 0.7 = 0.343$.
+= $0.343$
+?? near(0.7**3,0.343)
+(b) [2] Find the probability of exactly one free drink.
+~plan The free drink can come the first, second or third time.
+>> $3 \times 0.3 \times 0.7^2$ || Three orders with the same probability. || M1
+~rule Multiplication of independent events | $0.3$, $0.7$ and $0.7$
+>> $0.441$ || Multiply. || A1
+~check One order has probability $0.147$, and three of them make $0.441$.
+= $0.441$
+?? near(3*0.3*0.49,0.441)
+(c) [2] Find the probability of at least two free drinks.
+~plan The only other cases are none and exactly one. Both are known.
+>> $1 - 0.343 - 0.441$ || Take away the cases that you do not want. || M1
+~rule Complement rule | none $0.343$, one $0.441$
+>> $0.216$ || Subtract. || A1
+~check Directly: two drinks $3 \times 0.09 \times 0.7 = 0.189$ and three drinks $0.027$, with sum $0.216$.
+= $0.216$
+?? near(3*0.09*0.7+0.027,0.216)
+@@take 10 | m9r-unit9 a: f7
+@@take 11 | m9r-unit9 a: f8
+@@take 12 | m9r-unit9 a: f9
+@@take 5,8,10,11 | m9r-unit9 a: f11
+@@take 6,7,12 | m9r-unit9 a: f12
+@@frq 4,9,11 | Multistage | An outdoor club
+The Venn diagram shows how many of the $60$ members of a club like kayaking ($K$), biking ($B$) and climbing ($C$).
+
+[[venn K B C | 10 | 14 | 8 | 6 | 4 | 5 | 3 | 10]]
+(a) [2] A member likes kayaking. Find the probability that this member also likes biking.
+~plan The condition is "likes kayaking", so only the circle $K$ matters.
+>> $n(K) = 10 + 6 + 4 + 3 = 23$ || All the regions in $K$. || M1
+~rule Conditional probability | condition: in $K$
+>> $P(B \mid K) = \dfrac{6 + 3}{23} = \dfrac{9}{23}$ || Of these, $9$ are also in $B$. || A1
+~check It is about $0.391$, and $10 + 4 = 14$ members of $K$ do not like biking: $9 + 14 = 23$.
+= $\dfrac{9}{23}$, about $0.391$
+?? near(R(9,23),0.391)
+(b) [2] Are "likes kayaking" and "likes biking" independent? Give a reason.
+~plan Compare the answer to (a) with the probability of biking for all the members.
+>> $P(B) = \dfrac{14 + 6 + 5 + 3}{60} = \dfrac{28}{60} = 0.467$ || All the regions in $B$. || M1
+~rule Test for independence | compare $P(B \mid K)$ with $P(B)$
+>> $0.391 \ne 0.467$, so they are not independent || Knowing about kayaking changes the probability. || R1
+~check With products: $\dfrac{23}{60} \times \dfrac{28}{60} = 0.179$, but $P(K \cap B) = \dfrac{9}{60} = 0.15$.
+= Not independent
+?? near(R(23,60)*R(28,60),0.179) and near(R(28,60),0.467)
+(c) [3] On each of three days, one member is chosen at random to lead a trip. The same member can be chosen again. Find the probability that a member who likes climbing is chosen exactly once.
+~plan This is the same trial three times. Find the probability for one day first.
+>> $P(C) = \dfrac{8 + 4 + 5 + 3}{60} = \dfrac13$ || $20$ of $60$ members. || A1
+>> $3 \times \dfrac13 \times \left(\dfrac23\right)^2$ || The day can be the first, second or third. || M1
+~rule Multiplication of independent events | $\dfrac13$, $\dfrac23$ and $\dfrac23$
+>> $\dfrac49$ || Multiply. || A1
+~check No climber has $\dfrac{8}{27}$, exactly one $\dfrac{12}{27}$, two $\dfrac{6}{27}$ and three $\dfrac{1}{27}$: the sum is $1$.
+= $\dfrac49$, about $0.444$
+?? 8+12+6+1==27 and R(12,27)==R(4,9)

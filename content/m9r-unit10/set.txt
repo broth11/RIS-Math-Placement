@@ -23,7 +23,7 @@ In a right triangle with acute angles $P$ and $Q$, $\cos P = 0.28$. Which value 
 >> $P + Q = 90^\circ$ || They are the two acute angles.
 ~rule Acute angles of a right triangle | $P$ and $Q$
 >> $\sin Q = \cos P = 0.28$ || Same leg, same hypotenuse.
-~rule Sine and cosine of complementary angles | $\theta = Q$
+~rule Complementary sine and cosine | $\theta = Q$
 ~check $P = \cos^{-1}(0.28) = 73.7^\circ$ and $Q = 16.3^\circ$, and $\sin 16.3^\circ = 0.28$.
 ?? near(sin(acos(0.28)-pi/2)*-1,0.28)
 @@mcq 4 | First step
@@ -87,7 +87,7 @@ In a right triangle, $\theta$ is an acute angle with $\tan\theta = \dfrac{20}{21
 (b) [2] Without a calculator, write $\cos(90^\circ - \theta)$ and $\tan(90^\circ - \theta)$.
 ~plan $90^\circ - \theta$ is the other acute angle. For it, the two legs change places.
 >> $\cos(90^\circ - \theta) = \sin\theta = \dfrac{20}{29}$ || The leg $20$ is next to the other angle. || A1
-~rule Sine and cosine of complementary angles | $\sin\theta = \dfrac{20}{29}$
+~rule Complementary sine and cosine | $\sin\theta = \dfrac{20}{29}$
 >> $\tan(90^\circ - \theta) = \dfrac{21}{20}$ || Now $21$ is opposite and $20$ is adjacent. || A1
 ~rule Tangent ratio | opposite $21$, adjacent $20$
 ~check $\theta = 43.6^\circ$ and the other angle is $46.4^\circ$, a little more than $45^\circ$, so its tangent is a little more than $1$.
@@ -159,7 +159,7 @@ In trapezoid $ABCD$, $AB$ is parallel to $DC$. $DC = 6$ cm, $AD = 8$ cm, angle $
 (d) [1] Write $\sin A - \cos(90^\circ - A)$ without working out any ratio.
 ~plan Look at the two ratios. Their angles add to $90^\circ$.
 >> $\sin A = \cos(90^\circ - A)$, so the difference is $0$ || The two ratios are equal. || A1
-~rule Sine and cosine of complementary angles | $\theta = A$
+~rule Complementary sine and cosine | $\theta = A$
 ~check $\sin 60^\circ$ and $\cos 30^\circ$ are both $\dfrac{\sqrt3}{2}$.
 = $0$
 ?? near(sin(rad(60)),0.866) and near(cos(rad(30)),0.866)

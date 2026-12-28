@@ -55,7 +55,7 @@ A sail is an isosceles triangle. Its two equal sides are $6.5$ m and its base is
 (a) [2] Find the acute angle $x$ if $\cos(2x) = \sin 34^\circ$, where $2x$ is measured in degrees.
 ~plan A cosine is equal to a sine, so the two angles add to $90^\circ$.
 >> $2x + 34 = 90$ || Add the two angles. || M1
-~rule Sine and cosine of complementary angles | the angles are $2x$ and $34^\circ$
+~rule Complementary sine and cosine | the angles are $2x$ and $34^\circ$
 >> $x = 28^\circ$ || Subtract $34$ and divide by $2$. || A1
 ~check Put $x = 28^\circ$ back: $\cos 56^\circ = 0.559 = \sin 34^\circ$.
 = $x = 28^\circ$
@@ -68,7 +68,7 @@ A sail is an isosceles triangle. Its two equal sides are $6.5$ m and its base is
 >> $\cos A = \dfrac{15}{17}$ || Adjacent over hypotenuse. || A1
 ~rule Cosine ratio | adjacent $15$, hypotenuse $17$
 >> $\cos B = \sin A = \dfrac{8}{17}$ || No new working is needed. || A1
-~rule Sine and cosine of complementary angles | $B = 90^\circ - A$
+~rule Complementary sine and cosine | $B = 90^\circ - A$
 ~check $B$ is the larger angle, so its cosine, $\dfrac{8}{17}$, is the smaller of the two.
 = $\cos A = \dfrac{15}{17}$, $\cos B = \dfrac{8}{17}$
 ?? 17**2-64==225
