@@ -1,0 +1,211 @@
+@@mcq 1 | Common mistake
+$A = \{1, 4, 9, 16\}$ and $B$ is the set of even numbers from $2$ to $10$. What is $A \cap B$?
+* $\{4\}$ :: $4$ is the only number in both sets.
+- $\{4, 16\}$ :: $16$ is even, but $B$ stops at $10$. ::: Forgot the limit on $B$.
+- $\{1, 2, 4, 6, 8, 9, 10, 16\}$ :: This is $A \cup B$. ::: Found the union.
+- $4$ :: An intersection is a set, so it needs braces. ::: Wrote a member in place of a set.
+~plan List $B$ first, then compare the two lists.
+>> $B = \{2, 4, 6, 8, 10\}$ || Use both conditions: even, and from $2$ to $10$.
+>> $A \cap B = \{4\}$ || Only $4$ is in both lists.
+~rule Union and intersection | $A \cap B$
+~check $16$ is in $A$ but not in $B$, and $2$ is in $B$ but not in $A$.
+?? {1,4,9,16}&{2,4,6,8,10}=={4}
+@@mcq 2 | Key idea
+Which number is in $\mathbb{Q}$ but not in $\mathbb{Z}$?
+* $-2.5$ :: It equals $-\dfrac52$, and it is not a whole number.
+- $-6$ :: This is an integer. ::: Forgot that integers can be negative.
+- $\sqrt{11}$ :: This is irrational. ::: Took a root for a fraction.
+- $\dfrac{12}{4}$ :: This equals $3$, an integer. ::: Looked at the form and did not simplify.
+~plan Look for a number that can be written as a fraction, but does not simplify to an integer.
+>> $-2.5 = \dfrac{-5}{2}$ || It is a fraction of integers in lowest terms.
+~rule Number set symbols | $\mathbb{Q}$ and $\mathbb{Z}$
+~check $-2.5$ lies between $-3$ and $-2$ on the number line, so it is not an integer.
+?? R(-5,2)==-R(25,10) and R(12,4)==3
+@@mcq 3 | Definition
+Which interval is $\{x \in \mathbb{R} \mid x \leq 4\}$?
+* $(-\infty, 4]$ :: Everything to the left of $4$, with $4$ included.
+- $(-\infty, 4)$ :: The sign $\leq$ includes $4$. ::: Left out the end.
+- $[4, \infty)$ :: This is $x \geq 4$. ::: Reversed the direction.
+- $[-\infty, 4]$ :: Infinity is not a number that can be included. ::: Used a square bracket at infinity.
+~plan Find the direction first, then the bracket at $4$.
+>> to the left of $4$, with $4$: $(-\infty, 4]$ || $\leq$ gives a square bracket.
+~rule Interval notation | ends $-\infty$ and $4$
+>> [[nl -3 7 | (-oo,4]]]
+~check $0$ makes the condition true and lies in the interval.
+?? 0<=4
+@@mcq 4 | First step
+Which set is shaded?
+
+[[venn A B | shade 01]]
+
+* $A' \cap B$ :: In $B$ and not in $A$.
+- $B$ :: The overlap belongs to $B$ and is not shaded. ::: Took part of the circle for all of it.
+- $A'$ :: The outside is in $A'$ and is not shaded. ::: Used only one of the two conditions.
+- $A \cap B'$ :: This is the part in $A$ only. ::: Swapped the sets.
+~plan Describe a point in the region with respect to both circles.
+>> not in $A$, but in $B$: $A' \cap B$ || Join the two facts with "and".
+~rule Union and intersection | $A' \cap B$
+~check The point is inside the right circle and outside the left circle.
+?? True
+@@mcq 5 | Conclusion
+The diagram shows how many of a group of friends like three kinds of film. How many like **exactly one** kind?
+
+[[venn Action Comedy Horror | 8 | 6 | 3 | 4 | 2 | 1 | 5 | 1]]
+
+* $17$ :: $8 + 6 + 3$, the three "only" regions.
+- $7$ :: These friends like exactly two kinds. ::: Added the overlaps of two.
+- $29$ :: These friends like at least one kind. ::: Added every region inside the circles.
+- $30$ :: This is everyone in the group. ::: Added every number in the diagram.
+~plan Find the regions that lie in one circle only.
+>> $8 + 6 + 3 = 17$ || Add the three outer regions.
+~rule Regions of a Venn diagram | exactly one set
+~check The other friends are $4 + 2 + 1 + 5 + 1 = 13$, and $17 + 13 = 30$.
+?? 8+6+3==17 and 17+13==30
+@@take 6 | aps-unit5 a: m1
+@@take 7 | aps-unit5 a: m2
+@@take 8 | aps-unit5 a: m3
+@@take 9 | aps-unit5 a: m4
+@@take 10 | aps-unit5 a: m5
+@@take 11 | aps-unit5 a: m6
+@@take 12 | m10a-unit3 a: m8
+@@take 13 | m10a-unit3 a: m9
+@@frq 1 | On-level | Two kinds of multiples
+$U = \{x \in \mathbb{Z} \mid 10 \leq x \leq 24\}$. $A$ is the set of multiples of $4$ in $U$ and $B$ is the set of multiples of $3$ in $U$.
+(a) [2] List $A$ and $B$.
+~plan Find the first multiple that is at least $10$, then count on.
+>> $A = \{12, 16, 20, 24\}$ || Count in fours. || A1
+~rule Set-builder notation | condition $10 \leq x \leq 24$
+>> $B = \{12, 15, 18, 21, 24\}$ || Count in threes. || A1
+~check $24$ is in both lists, since $24 = 4 \times 6 = 3 \times 8$.
+= $A = \{12, 16, 20, 24\}$, $B = \{12, 15, 18, 21, 24\}$
+?? [v for v in range(10,25) if v%4==0]==[12,16,20,24] and [v for v in range(10,25) if v%3==0]==[12,15,18,21,24]
+(b) [2] List $A \cap B$ and find $n(A \cup B)$.
+~plan Compare the lists, then use the sizes.
+>> $A \cap B = \{12, 24\}$ || These are multiples of both. || A1
+~rule Union and intersection | $A \cap B$
+>> $n(A \cup B) = 4 + 5 - 2 = 7$ || Take the overlap away once. || A1
+~rule Size of a union | $n(A) = 4$, $n(B) = 5$, $n(A \cap B) = 2$
+~check The numbers in both sets are the multiples of $12$.
+= $\{12, 24\}$; $7$
+?? 4+5-2==7
+(c) [2] Find $n(A')$.
+~plan Count $U$ first. Both ends are included.
+>> $n(U) = 24 - 10 + 1 = 15$ || Add $1$ because both ends count. || M1
+>> $15 - 4 = 11$ || Take away the members of $A$. || A1
+~rule Complement of a set | $n(U) = 15$, $n(A) = 4$
+~check About a quarter of the numbers are multiples of $4$, so about three quarters should be left.
+= $11$
+?? len(range(10,25))-4==11
+@@frq 2 | On-level | Smallest set, and reasons
+In this question $\mathbb{N}$ includes $0$.
+(a) [3] For each of $\sqrt{36}$, $-1.2$ and $\sqrt3$, write the smallest of $\mathbb{N}$, $\mathbb{Z}$, $\mathbb{Q}$, $\mathbb{R}$ that contains it.
+~plan Simplify, then try the sets from the smallest to the largest.
+>> $\sqrt{36} = 6 \in \mathbb{N}$ || $36$ is a square number. || A1
+~rule Number set symbols | try $\mathbb{N}$ first
+>> $-1.2 = -\dfrac65 \in \mathbb{Q}$ || It is a fraction, not an integer. || A1
+~rule Rational number | $-\dfrac65$
+>> $\sqrt3 \in \mathbb{R}$ || It is irrational. || A1
+>> [[nest ℝ ℚ ℤ ℕ | √3 | −1.2 |  | 6]]
+~check Each number sits in a different ring of the diagram.
+= $\mathbb{N}$, $\mathbb{Q}$, $\mathbb{R}$
+?? sqrt(36)==6 and not sqrt(3).is_rational
+(b) [2] Is every integer a rational number? Give a reason.
+~plan Use the definition of a rational number.
+>> Any integer $k$ can be written as $\dfrac{k}{1}$ || Let $k$ be an integer. || M1
+~rule Rational number | $\dfrac{k}{1}$
+>> Yes || It is one integer divided by another that is not $0$. || A1
+~check For example, $-8 = \dfrac{-8}{1}$.
+= Yes, since $k = \dfrac{k}{1}$
+?? True
+@@frq 3 | On-level | Intervals that overlap
+$A = (-2, 5]$ and $B = [3, 8)$.
+(a) [2] Write $A$ in set-builder notation.
+~plan Turn the brackets into signs.
+>> $-2 < x$ and $x \leq 5$ || The round bracket leaves $-2$ out. The square bracket keeps $5$. || M1
+>> $\{x \in \mathbb{R} \mid -2 < x \leq 5\}$ || Name the kind of number, then the condition. || A1
+~rule Set-builder notation | $S = \mathbb{R}$
+~check $5$ is included in both ways of writing the set.
+= $\{x \in \mathbb{R} \mid -2 < x \leq 5\}$
+?? True
+(b) [3] Find $A \cap B$ and $A \cup B$ in interval notation.
+~plan Draw both intervals on the same scale.
+>> [[nl -4 10 | A: (-2,5] | B: [3,8)]] || Look for the shared part and for the whole covered part. || M1
+>> $A \cap B = [3, 5]$ || $3$ and $5$ are both in the two sets. || A1
+~rule Union and intersection | shared part
+>> $A \cup B = (-2, 8)$ || The union runs from the lowest end to the highest. || A1
+~check $A \cap B$ is shorter than each interval, and $A \cup B$ is longer than each.
+= $[3, 5]$ and $(-2, 8)$
+?? True
+(c) [1] How many integers are in $A \cap B$?
+~plan Count from $3$ to $5$, with both ends.
+>> $3, 4, 5$, so $3$ integers || Both brackets are square. || A1
+~rule Interval notation | $[3, 5]$
+~check Last minus first, plus one: $5 - 3 + 1 = 3$.
+= $3$
+?? len([3,4,5])==3
+@@frq 4 | On-level | Describe and shade
+(a) [2] The diagram shows two sets $A$ and $B$. Write the shaded set in set notation in two ways.
+
+[[venn A B | shade 00]]
+
+~plan The shaded points are outside both circles.
+>> $A' \cap B'$ || Not in $A$ and not in $B$. || A1
+~rule Complement of a set | $A'$ and $B'$
+>> $(A \cup B)'$ || Everything outside the union. || A1
+~check No part of either circle is shaded, so both forms fit.
+= $A' \cap B'$ and $(A \cup B)'$
+?? True
+(b) [2] Shade $A \cup B'$ on a Venn diagram.
+~plan Find $B'$ first, then add the rest of $A$.
+>> $B'$ is the outside and the part in $A$ only || Everything not in $B$. || M1
+~rule Complement of a set | $B'$
+>> [[venn A B | shade 10 11 00]] || Add the overlap, which is in $A$. Only the part in $B$ only stays white. || A1
+~check A point in $B$ only is not in $A$ and not in $B'$, so it must stay white.
+= Everything except the part in $B$ only
+?? True
+@@take 5 | m10a-unit3 a: f4
+@@take 6 | aps-unit5 a: f1
+@@take 7 | aps-unit5 a: f2
+@@take 8 | aps-unit5 a: f3
+@@take 9 | aps-unit5 a: f4
+@@take 10 | m10a-unit3 a: f6
+@@take 11 | aps-unit5 a: f6
+@@take 12 | m10a-unit3 a: f10
+@@take 13 | m10a-unit3 a: f11
+@@frq 1,4,5 | Multistage | A library survey
+$U$ is a group of $50$ students. $F$ is the set of students who read fiction and $G$ is the set who read graphic novels. $n(F) = 26$, $n(G) = 21$ and $n((F \cup G)') = 9$.
+(a) [2] Find $n(F \cap G)$.
+~plan Find the size of the union first.
+>> $n(F \cup G) = 50 - 9 = 41$ || Take away the students in neither set. || M1
+~rule Complement of a set | $n(U) = 50$
+>> $n(F \cap G) = 26 + 21 - 41 = 6$ || The sum is $6$ too many. || A1
+~rule Size of a union | $n(F) = 26$, $n(G) = 21$, $n(F \cup G) = 41$
+~check The overlap is smaller than both sets, as it must be.
+= $6$
+?? 26+21-41==6
+(b) [2] Draw a Venn diagram with the number of students in each region.
+~plan Write the overlap first. Subtract it from each set.
+>> $F$ only: $26 - 6 = 20$, $G$ only: $21 - 6 = 15$ || Take away the shared students. || M1
+~rule Regions of a Venn diagram | overlap $6$
+>> [[venn F G | 20 | 6 | 15 | 9]] || Write $9$ outside. || A1
+~check The regions make up the group of students: $20 + 6 + 15 + 9 = 50$.
+= Regions $20$, $6$, $15$ and $9$
+?? 20+6+15+9==50
+(c) [2] Find $n(F' \cup G)$.
+~plan Everything counts except the students in $F$ and not in $G$.
+>> $6 + 15 + 9$ || Leave out the region with $20$. || M1
+~rule Union and intersection | $F' \cup G$
+>> $30$ || Add. || A1
+~check The quick way gives the same count: $50 - 20 = 30$.
+= $30$
+?? 6+15+9==30
+(d) [2] Describe the set $F' \cap G$ in words, and write its size.
+~plan Read "$\cap$" as "and", and the mark as "not".
+>> Students who read graphic novels but not fiction || Put both conditions together. || A1
+~rule Union and intersection | $F' \cap G$
+>> $15$ || Read the region of $G$ only. || A1
+~check $n(G) = 21$, and the $6$ students who read both are not in this set: $21 - 6 = 15$.
+= Those who read graphic novels but not fiction; $15$
+?? 21-6==15
+@@take 5,9,10 | m10a-unit3 a: f13
+@@take 11,12 | m10a-unit3 a: f15

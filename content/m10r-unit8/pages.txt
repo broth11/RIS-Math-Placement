@@ -1,0 +1,665 @@
+@@page 1 | Sets and set notation | 8.01 | | Sets | NC
+List the members of sets, unions, intersections and complements, and use the symbols correctly.
+@@mcq Key idea
+$A = \{2, 5, 9\}$. Which statement is true?
+* $5 \in A$ :: $5$ is one of the members of $A$.
+- $5 \subseteq A$ :: $\subseteq$ links two sets, and $5$ is a number. ::: Used the subset sign for a member.
+- $\{5\} \in A$ :: $\{5\}$ is a set. It is a subset of $A$, not a member. ::: Used the member sign for a subset.
+- $3 \in A$ :: $3$ is how many members $A$ has. ::: Mixed up the size of the set with its members.
+~plan Decide if the left side is a single object or a set. Then choose the matching sign.
+>> $5$ is a member of $\{2, 5, 9\}$ || Read the list.
+~rule Element and subset | $x = 5$
+>> $5 \in A$ || Use the sign for "is a member of".
+~check The subset version needs braces on the left: $\{5\} \subseteq A$.
+?? 5 in (2,5,9) and 3 not in (2,5,9)
+@@mcq Common mistake
+$A = \{1, 3, 5, 7\}$ and $B = \{3, 4, 5\}$. What is $n(A \cup B)$?
+* $5$ :: The union is $\{1, 3, 4, 5, 7\}$.
+- $7$ :: $3$ and $5$ are in both sets and are listed once. ::: Added $4$ and $3$ and counted the overlap twice.
+- $2$ :: That is $n(A \cap B)$. ::: Found the intersection.
+- $20$ :: $n$ counts the members, it does not add them. ::: Added the members together.
+~plan The union has everything that is in $A$ or in $B$. Write each member once, then count.
+>> $A \cup B = \{1, 3, 4, 5, 7\}$ || List $A$, then add what is new in $B$.
+~rule Union and intersection | $A \cup B$
+>> $n(A \cup B) = 5$ || Count the members.
+>> [[venn A B | 1, 7 | 3, 5 | 4 | ]] || The three regions hold every member once.
+~check $4 + 3 - 2 = 5$, because the two shared members were counted twice.
+?? len({1,3,5,7}|{3,4,5})==5
+@@mcq Definition
+$U$ is the set of all students in a school, and $G$ is the set of students who wear glasses. What is $G'$?
+* The students who do not wear glasses :: The complement is everything in $U$ outside $G$.
+- The students who wear glasses and are in $U$ :: This is $G$ itself. ::: Read the mark as "also in $U$".
+- Everyone in the world who does not wear glasses :: Only members of $U$ count. ::: Forgot the universal set.
+- The empty set :: This happens only if every student wears glasses. ::: Took the complement for "nothing".
+~plan The mark $'$ means "not in the set". The universal set says who we are talking about.
+>> $G'$: in $U$ and not in $G$ || Use both parts of the meaning.
+~rule Complement of a set | $A = G$
+~check Together $G$ and $G'$ contain every student in the school, and nobody is in both.
+?? True
+@@mcq Conclusion
+Which statement is true for every pair of sets $A$ and $B$?
+* $(A \cap B) \subseteq A$ :: Anything in both sets is in $A$.
+- $(A \cup B) \subseteq A$ :: $B$ can have members that are not in $A$. ::: Swapped union and intersection.
+- $A \cap B = \emptyset$ :: This is true only when the sets share nothing. ::: Thought that two sets are always separate.
+- $n(A \cup B) = n(A) + n(B)$ :: The overlap is counted twice. ::: Added without looking at the overlap.
+~plan Test each statement with the meaning of the symbols.
+>> A member of $A \cap B$ is in $A$ and in $B$ || Use the meaning of the intersection.
+~rule Union and intersection | $A \cap B$
+>> So it is in $A$, which gives $(A \cap B) \subseteq A$ || This is what a subset means.
+~rule Element and subset | $B$ is replaced by $A \cap B$
+~check Try $A = \{1, 2\}$ and $B = \{2, 3\}$: the intersection $\{2\}$ is a subset of $A$, and the other three statements fail.
+?? ({1,2}&{2,3})<={1,2} and not ({1,2}|{2,3})<={1,2}
+@@frq Basic | Multiples and odd numbers
+$U = \{x \in \mathbb{Z} \mid 1 \leq x \leq 15\}$. $A$ is the set of multiples of $3$ in $U$ and $B$ is the set of odd numbers in $U$.
+(a) [2] List the members of $A$ and of $B$.
+~plan Go through the numbers from $1$ to $15$ and test each condition.
+>> $A = \{3, 6, 9, 12, 15\}$ || Count in threes. || A1
+~rule Set-builder notation | $S = \mathbb{Z}$, condition $1 \leq x \leq 15$
+>> $B = \{1, 3, 5, 7, 9, 11, 13, 15\}$ || Count in twos from $1$. || A1
+~check $15 \div 3 = 5$, so $A$ should have $5$ members.
+= $A = \{3, 6, 9, 12, 15\}$, $B = \{1, 3, 5, 7, 9, 11, 13, 15\}$
+?? len([v for v in range(1,16) if v%3==0])==5 and len([v for v in range(1,16) if v%2])==8
+(b) [1] List $A \cap B$.
+~plan Look for numbers that are in both lists.
+>> $A \cap B = \{3, 9, 15\}$ || These are the odd multiples of $3$. || A1
+~rule Union and intersection | $A \cap B$
+~check The numbers left in $A$ are $6$ and $12$, and both are even.
+= $\{3, 9, 15\}$
+?? {3,6,9,12,15}&set(range(1,16,2))=={3,9,15}
+(c) [2] Find $n(A \cup B)$.
+~plan Add the sizes, then correct for the members that were counted twice.
+>> $5 + 8 - 3$ || Use the sizes of $A$, $B$ and $A \cap B$. || M1
+~rule Size of a union | $n(A) = 5$, $n(B) = 8$, $n(A \cap B) = 3$
+>> $10$ || Work it out. || A1
+>> [[venn A B | 6, 12 | 3, 9, 15 | others | 5 more]] || The region "others" has the $5$ numbers $1, 5, 7, 11, 13$.
+~check The union is $\{1, 3, 5, 6, 7, 9, 11, 12, 13, 15\}$, which has $10$ members.
+= $10$
+?? len({3,6,9,12,15}|set(range(1,16,2)))==10
+@@frq On-level | Primes and factors
+$U = \{x \in \mathbb{Z}^+ \mid x < 20\}$. $P$ is the set of prime numbers in $U$ and $F$ is the set of factors of $18$.
+(a) [3] List $P$, $F$ and $P \cap F$.
+~plan List both sets first. The intersection comes from comparing the lists.
+>> $P = \{2, 3, 5, 7, 11, 13, 17, 19\}$ || Remember that $1$ is not prime. || A1
+>> $F = \{1, 2, 3, 6, 9, 18\}$ || Find the pairs $1 \times 18$, $2 \times 9$, $3 \times 6$. || A1
+>> $P \cap F = \{2, 3\}$ || These are in both lists. || A1
+~rule Union and intersection | $P \cap F$
+~check $18 = 2 \times 3^2$, so its prime factors are $2$ and $3$.
+= $P \cap F = \{2, 3\}$
+?? {2,3,5,7,11,13,17,19}&{1,2,3,6,9,18}=={2,3}
+(b) [2] List $P' \cap F$ and describe it in words.
+~plan Keep the members of $F$ that are not prime.
+>> $P' \cap F = \{1, 6, 9, 18\}$ || Take $2$ and $3$ out of $F$. || A1
+~rule Complement of a set | $A = P$
+>> The factors of $18$ that are not prime || Put "not in $P$" and "in $F$" into words. || A1
+~check The two parts of $F$ add up: $n(P' \cap F) + n(P \cap F) = 4 + 2 = 6 = n(F)$.
+= $\{1, 6, 9, 18\}$, the factors of $18$ that are not prime
+?? {1,2,3,6,9,18}-{2,3,5,7,11,13,17,19}=={1,6,9,18}
+(c) [2] Find $n((P \cup F)')$.
+~plan Count the union, then take it from the size of $U$.
+>> $n(P \cup F) = 8 + 6 - 2 = 12$ || Take the overlap away once. || M1
+~rule Size of a union | $n(P) = 8$, $n(F) = 6$, $n(P \cap F) = 2$
+>> $19 - 12 = 7$ || $U$ has $19$ members. || A1
+~rule Complement of a set | $n(U) = 19$
+~check The numbers in neither set are $4, 8, 10, 12, 14, 15, 16$, seven of them.
+= $7$
+?? len(set(range(1,20))-{2,3,5,7,11,13,17,19}-{1,2,3,6,9,18})==7
+@@frq Advanced | Sizes without lists
+$A$ and $B$ are subsets of $U$, with $n(U) = 40$, $n(A) = 23$, $n(B) = 18$ and $n(A \cap B) = 7$.
+(a) [2] Find $n(A \cup B)$.
+~plan There are no lists, so use the sizes.
+>> $23 + 18 - 7$ || Substitute the three sizes. || M1
+~rule Size of a union | $n(A) = 23$, $n(B) = 18$, $n(A \cap B) = 7$
+>> $34$ || Work it out. || A1
+~check The regions are $16$, $7$ and $11$, and $16 + 7 + 11 = 34$.
+= $34$
+?? 23+18-7==34
+(b) [2] Find $n(A' \cap B')$.
+~plan "Not in $A$ and not in $B$" is everything outside the union.
+>> $40 - 34$ || Take the union away from $U$. || M1
+~rule Complement of a set | $n(U) = 40$
+>> $6$ || Work it out. || A1
+>> [[venn A B | 16 | 7 | 11 | 6]]
+~check All four regions add to $16 + 7 + 11 + 6 = 40$.
+= $6$
+?? 40-34==6
+(c) [3] $C$ and $D$ are two other subsets of the same $U$, with $n(C) = 25$ and $n(D) = 22$. Find the least and the greatest possible values of $n(C \cap D)$.
+~plan The overlap is large when one set sits inside the other. It is small when the union fills all of $U$.
+>> greatest: $D \subseteq C$, so $n(C \cap D) = 22$ || The overlap cannot be larger than the smaller set. || A1
+~rule Element and subset | $D$ inside $C$
+>> least: $n(C \cup D) = 40$, so $25 + 22 - n(C \cap D) = 40$ || The union cannot have more than $40$ members. || M1
+~rule Size of a union | $n(C) = 25$, $n(D) = 22$
+>> $n(C \cap D) = 7$ || Solve for the overlap. || A1
+~check With an overlap of $6$ the union would need $41$ members, which is too many.
+= Least $7$, greatest $22$
+?? 25+22-40==7
+@@page 2 | Number sets | 8.02 | 1 | Sets | NC
+Name the sets of natural, integer, rational, irrational and real numbers, and decide where a number belongs. In this unit $\mathbb{N}$ includes $0$.
+@@mcq Definition
+Which symbol stands for the set of irrational numbers?
+* $\mathbb{Q}'$ :: These are the real numbers that are not rational.
+- $\mathbb{Q}$ :: This is the set of rational numbers. ::: Left out the complement mark.
+- $\mathbb{Z}'$ :: This also contains fractions such as $\dfrac12$. ::: Took "not a whole number" for "irrational".
+- $\mathbb{R}$ :: This has the rational numbers in it too. ::: Named the set that contains them.
+~plan "Irrational" means "real, but not rational". Look for the complement of the rational numbers.
+>> $\mathbb{Q}'$, the complement of $\mathbb{Q}$ in $\mathbb{R}$ || The mark means "not in".
+~rule Number set symbols | $\mathbb{Q}'$
+~check $\sqrt2$ is in $\mathbb{R}$ and not in $\mathbb{Q}$, so it is in this set, as it should be.
+?? True
+@@mcq First step
+Which of these numbers is rational?
+* $\sqrt{49}$ :: It is equal to $7$.
+- $\sqrt7$ :: $7$ is not a square number. ::: Thought that every root of a whole number is rational.
+- $\pi$ :: Its decimal never ends and never repeats. ::: Used $\dfrac{22}{7}$ as an exact value.
+- $1 + \sqrt2$ :: Adding $1$ does not remove the root. ::: Looked only at the whole number.
+~plan Simplify each number first. A root sign does not always mean "irrational".
+>> $\sqrt{49} = 7 = \dfrac71$ || $49$ is a square number.
+~rule Rational number | $p = 7$, $q = 1$
+~check $7 \times 7 = 49$, and $\sqrt7$ is between $2$ and $3$ with no exact fraction.
+?? sqrt(49)==7 and not sqrt(7).is_rational
+@@mcq Common mistake
+What is $\mathbb{Z}^+ \cup \mathbb{Z}^-$, where $\mathbb{Z}^-$ is the set of negative integers?
+* All integers except $0$ :: $0$ is not positive and not negative.
+- $\mathbb{Z}$ :: One integer is missing. ::: Forgot that $0$ has no sign.
+- $\mathbb{N}$ :: There are negative numbers in the union. ::: Looked only at the positive part.
+- $\emptyset$ :: That is the intersection of the two sets. ::: Swapped union and intersection.
+~plan Think of the number line. Which integers are in neither set?
+>> $\{\ldots, -2, -1\} \cup \{1, 2, \ldots\}$ || Join the two lists.
+~rule Union and intersection | $\mathbb{Z}^+ \cup \mathbb{Z}^-$
+>> $0$ is missing || It lies between the two lists.
+~rule Number set symbols | $\mathbb{Z}^+$ starts at $1$
+~check $0 \in \mathbb{Z}$, but $0$ is in neither part, so the union cannot be all of $\mathbb{Z}$.
+?? True
+@@mcq Conclusion
+Which is the smallest of these sets that contains $-4$?
+* $\mathbb{Z}$ :: $-4$ is an integer.
+- $\mathbb{N}$ :: Natural numbers are not negative. ::: Ignored the minus sign.
+- $\mathbb{Q}$ :: This contains $-4$, but $\mathbb{Z}$ is smaller. ::: Chose a set that is true but too big.
+- $\mathbb{R}$ :: This contains every number on the number line. ::: Chose the biggest set.
+~plan Start with the smallest set and move out until the number fits.
+>> $-4 \notin \mathbb{N}$, but $-4 \in \mathbb{Z}$ || Negative whole numbers first appear in the integers.
+~rule Number set symbols | $\mathbb{N}$, then $\mathbb{Z}$
+>> [[nest ℝ ℚ ℤ ℕ |  |  | −4 | ]] || Each set is inside the next one.
+~check $-4 = \dfrac{-4}{1}$ is also rational and real, so those two are true but not smallest.
+?? True
+@@frq Basic | Place the numbers
+The numbers are $-7$, $2.6$, $\sqrt{10}$, $8$, $0$ and $-\dfrac34$.
+(a) [3] Place each number in a diagram that shows $\mathbb{N}$, $\mathbb{Z}$, $\mathbb{Q}$ and $\mathbb{R}$ inside one another.
+~plan For each number, ask in order: is it natural, an integer, rational, or none of these?
+>> $\mathbb{N}$: $0$ and $8$; next, $\mathbb{Z}$: $-7$ || $0$ counts as natural here. || A1
+~rule Number set symbols | from the smallest set to the largest
+>> $\mathbb{Q}$: $2.6 = \dfrac{26}{10}$ and $-\dfrac34$ || Both can be written as fractions. || A1
+~rule Rational number | $p$ and $q$ are integers
+>> $\mathbb{R}$ only: $\sqrt{10}$ || $10$ is not a square number. || A1
+>> [[nest ℝ ℚ ℤ ℕ | √10 | 2.6, −¾ | −7 | 0, 8]]
+~check There are six numbers in the list and six in the diagram.
+= $\mathbb{N}$: $0, 8$; $\mathbb{Z}$: $-7$; $\mathbb{Q}$: $2.6, -\dfrac34$; $\mathbb{R}$: $\sqrt{10}$
+?? R(26,10)==R(13,5) and not sqrt(10).is_rational
+(b) [1] Which of the numbers are integers?
+~plan The integers include everything in the inner set too.
+>> $-7$, $0$ and $8$ || Take both inner rings of the diagram. || A1
+~rule Number set symbols | $\mathbb{N} \subseteq \mathbb{Z}$
+~check None of the three has a fraction part.
+= $-7, 0, 8$
+?? True
+@@frq On-level | True or false?
+State whether each statement is true or false, and give a reason.
+(a) [2] $0.333\ldots \in \mathbb{Q}$
+~plan Try to write the repeating decimal as a fraction.
+>> $0.333\ldots = \dfrac13$ || Recognize the decimal. || M1
+~rule Rational number | $p = 1$, $q = 3$
+>> True || It is a fraction of two integers. || A1
+~check $1 \div 3$ on a calculator gives $0.333\ldots$, with a decimal that repeats.
+= True, it is equal to $\dfrac13$
+?? R(1,3).is_rational
+(b) [2] $\sqrt{\dfrac49} \in \mathbb{Q}'$
+~plan Simplify the root before you decide.
+>> $\sqrt{\dfrac49} = \dfrac23$ || Take the root of the top and of the bottom. || M1
+~rule Rational number | $p = 2$, $q = 3$
+>> False || The number is rational, so it is not in the complement. || A1
+~check $\dfrac23 \times \dfrac23 = \dfrac49$, so the root is exact.
+= False, it is equal to $\dfrac23$
+?? sqrt(R(4,9))==R(2,3)
+(c) [2] $\mathbb{Z} \cap \mathbb{Q} = \mathbb{Z}$
+~plan Ask which numbers are integers and rational at the same time.
+>> Every integer $k$ is $\dfrac{k}{1}$, so every integer is rational || Let $k$ be any integer. || M1
+~rule Rational number | $p = k$, $q = 1$
+>> True || The numbers in both sets are exactly the integers. || A1
+~rule Union and intersection | $\mathbb{Z} \cap \mathbb{Q}$
+~check $\dfrac12$ is in $\mathbb{Q}$ but not in $\mathbb{Z}$, so it is not in the intersection, as the statement says.
+= True, every integer is also rational
+?? True
+(d) [2] Every real number is in $\mathbb{Q}$ or in $\mathbb{Z}$.
+~plan One counterexample is enough to show that a statement is false.
+>> $\sqrt3$ is real, but it is not rational and not an integer || Give a counterexample. || M1
+>> False || The irrational numbers are left out. || A1
+~rule Number set symbols | $\mathbb{Q}'$ is not empty
+~check $\mathbb{Z}$ is already inside $\mathbb{Q}$, so the statement would mean that every real number is rational.
+= False, for example $\sqrt3$
+?? not sqrt(3).is_rational
+@@frq Advanced | Reasons and proofs
+(a) [3] Show that $0.272727\ldots$ is rational.
+~plan Multiply by a power of $10$ that moves the decimal by one full repeat, then subtract.
+>> Let $x = 0.272727\ldots$ Then $100x = 27.272727\ldots$ || Two digits repeat, so multiply by $100$. || M1
+>> $99x = 27$ || Subtract. The repeating parts cancel. || M1
+>> $x = \dfrac{27}{99} = \dfrac{3}{11}$, which is rational || Divide and simplify. || A1
+~rule Rational number | $p = 3$, $q = 11$
+~check Divide to go back to the decimal: $3 \div 11 = 0.2727\ldots$
+= $\dfrac{3}{11}$, as required
+?? R(27,99)==R(3,11)
+(b) [2] Give two irrational numbers whose sum is rational.
+~plan Choose numbers whose root parts cancel.
+>> $\sqrt5$ and $3 - \sqrt5$ || Use a root and its negative. || M1
+>> $\sqrt5 + (3 - \sqrt5) = 3$ || The sum is an integer, so it is rational. || A1
+~rule Rational number | $p = 3$, $q = 1$
+~check Both numbers have decimals that never repeat: $2.236\ldots$ and $0.763\ldots$, and these add to $3$.
+= For example $\sqrt5$ and $3 - \sqrt5$
+?? simplify(sqrt(5)+(3-sqrt(5)))==3
+(c) [2] Write down $\mathbb{Q} \cup \mathbb{Q}'$ and $\mathbb{Q} \cap \mathbb{Q}'$.
+~plan A real number is rational or it is not. It cannot be both.
+>> $\mathbb{Q} \cup \mathbb{Q}' = \mathbb{R}$ || Every real number is in one of the two. || A1
+~rule Complement of a set | $A = \mathbb{Q}$, $U = \mathbb{R}$
+>> $\mathbb{Q} \cap \mathbb{Q}' = \emptyset$ || No number is in both. || A1
+~check The same is true for any set and its complement: together they make $U$, with no overlap.
+= $\mathbb{R}$ and $\emptyset$
+?? True
+@@page 3 | Set-builder and interval notation | 8.03 | 1 2 | Sets | NC
+Change between set-builder notation, interval notation and number lines.
+@@mcq Key idea
+Which interval is $\{x \in \mathbb{R} \mid -2 \leq x < 5\}$?
+* $[-2, 5)$ :: $-2$ is included and $5$ is not.
+- $(-2, 5]$ :: The brackets are the wrong way round. ::: Swapped "included" and "not included".
+- $[-2, 5]$ :: The sign at $5$ is $<$, so $5$ is left out. ::: Included both ends.
+- $\{-2, 5\}$ :: Braces list single members, here only two numbers. ::: Used braces for an interval.
+~plan Look at each end by itself. The line under $\leq$ means that the end is included.
+>> $-2 \leq x$ gives $[-2$ and $x < 5$ gives $5)$ || A square bracket keeps the end value.
+~rule Interval notation | ends $-2$ and $5$
+>> [[nl -4 7 | [-2,5)]] || A filled dot goes with the square bracket.
+~check Test the ends: $-2$ makes the condition true, and $5$ does not.
+?? -2<=-2<5 and not 5<5
+@@mcq First step
+Which set does the number line show?
+
+[[nl -2 8 | (3,oo)]]
+
+* $\{x \in \mathbb{R} \mid x > 3\}$ :: The open dot leaves $3$ out.
+- $\{x \in \mathbb{R} \mid x \geq 3\}$ :: This would need a filled dot at $3$. ::: Read an open dot as included.
+- $\{x \in \mathbb{Z} \mid x > 3\}$ :: The line is solid, so it has fractions too. ::: Used integers for a solid line.
+- $\{x \in \mathbb{R} \mid x < 3\}$ :: The line goes to the right, to greater numbers. ::: Reversed the direction.
+~plan Read three things: the dot, the direction, and if the line is solid.
+>> open dot at $3$, solid line to the right || Every real number greater than $3$.
+~rule Set-builder notation | $S = \mathbb{R}$, condition $x > 3$
+~check $3.5$ is on the line and makes $x > 3$ true. $3$ itself is not in the set.
+?? 3.5>3
+@@mcq Common mistake
+Which list is $\{x \in \mathbb{Z} \mid -2 < x \leq 3\}$?
+* $\{-1, 0, 1, 2, 3\}$ :: $-2$ is left out and $3$ is included.
+- $\{-2, -1, 0, 1, 2, 3\}$ :: The sign at $-2$ is $<$. ::: Included the open end.
+- $\{-1, 0, 1, 2\}$ :: The sign at $3$ is $\leq$. ::: Left out the closed end.
+- $\{1, 2, 3\}$ :: $\mathbb{Z}$ has $0$ and the negative integers. ::: Used only positive integers.
+~plan $\mathbb{Z}$ means that you can list the members. Check both ends with care.
+>> The first integer greater than $-2$ is $-1$ || $-2 < x$ leaves out $-2$.
+>> The last one is $3$ || $x \leq 3$ keeps $3$.
+~rule Set-builder notation | $S = \mathbb{Z}$
+~check There are $3 - (-2) = 5$ integers when one end is left out.
+?? len([v for v in range(-10,10) if -2<v<=3])==5
+@@mcq Conclusion
+What is $[1, 6] \cap (4, 9)$?
+* $(4, 6]$ :: Both intervals contain these numbers.
+- $[1, 9)$ :: That is the union. ::: Joined the intervals.
+- $[4, 6]$ :: $4$ is not in the second interval. ::: Changed the bracket at $4$.
+- $(4, 9)$ :: Numbers above $6$ are not in the first interval. ::: Wrote the second interval.
+~plan Draw the two intervals above each other and look for the part they share.
+>> The shared part starts at $4$ and stops at $6$ || Take the larger left end and the smaller right end.
+~rule Union and intersection | $[1, 6] \cap (4, 9)$
+>> [[nl 0 10 | P: [1,6] | Q: (4,9) | both: (4,6]]] || $P$ and $Q$ are the two given intervals.
+>> $(4, 6]$ || $4$ is missing from the second interval. $6$ is in both.
+~check $5$ is in both intervals, $4$ is only in the first, and $7$ is only in the second.
+?? True
+@@frq Basic | Change the notation
+(a) [1] Write $(-4, 1]$ in set-builder notation.
+~plan Turn each bracket into an inequality sign.
+>> $\{x \in \mathbb{R} \mid -4 < x \leq 1\}$ || Round bracket: $<$. Square bracket: $\leq$. || A1
+~rule Interval notation | ends $-4$ and $1$
+~check $1$ belongs to both versions, and $-4$ belongs to neither.
+= $\{x \in \mathbb{R} \mid -4 < x \leq 1\}$
+?? True
+(b) [1] Write $\{x \in \mathbb{R} \mid x \leq 2\}$ in interval notation.
+~plan There is no lower end, so the interval starts at $-\infty$.
+>> $(-\infty, 2]$ || Infinity always takes a round bracket. || A1
+~rule Interval notation | one end is $-\infty$
+~check $-100$ makes $x \leq 2$ true and lies in this interval.
+= $(-\infty, 2]$
+?? -100<=2
+(c) [2] Show $\{x \in \mathbb{R} \mid -1 \leq x < 3.5\}$ on a number line.
+~plan Mark the two ends with the correct dots, then join them.
+>> filled dot at $-1$, open dot at $3.5$ || $\leq$ includes the end and $<$ does not. || A1
+~rule Graphing an inequality | ends $-1$ and $3.5$
+>> [[nl -3 6 | [-1,3.5)]] || Draw a solid line between the dots. || A1
+~check $0$ is in the set and is covered by the line. $4$ is not.
+= A line from a filled dot at $-1$ to an open dot at $3.5$
+?? -1<=0<3.5
+@@frq On-level | Two intervals
+$A = \{x \in \mathbb{R} \mid -3 \leq x < 4\}$ and $B = \{x \in \mathbb{R} \mid 1 < x \leq 7\}$.
+(a) [2] Show $A$ and $B$ on number lines, one above the other.
+~plan Use the same scale for both, so that you can compare them.
+>> Filled dots at $-3$ and $7$, open dots at $4$ and $1$ || $\leq$ includes the end and $<$ does not. || A1
+~rule Graphing an inequality | ends $-3$, $4$ and $1$, $7$
+>> [[nl -4 8 | A: [-3,4) | B: (1,7]]] || Join each pair of dots. || A1
+~check $2$ is in both sets, and both lines cover it.
+= $A$ from $-3$ (filled) to $4$ (open); $B$ from $1$ (open) to $7$ (filled)
+?? True
+(b) [2] Write $A \cap B$ in interval notation.
+~plan Look for the part where the two lines are above each other.
+>> between $1$ and $4$ || This part belongs to both sets. || M1
+~rule Union and intersection | $A \cap B$
+>> $(1, 4)$ || $1$ is not in $B$ and $4$ is not in $A$. || A1
+~check Test the ends: each of them is in only one of the sets, so both brackets are round.
+= $(1, 4)$
+?? True
+(c) [2] Write $A \cup B$ in interval notation, and state how many integers are in $A \cap B$.
+~plan The union is everything covered by at least one line.
+>> $A \cup B = [-3, 7]$ || There is no gap, because the lines overlap. || A1
+~rule Union and intersection | $A \cup B$
+>> $2$ and $3$, so $2$ integers || Both ends of $(1, 4)$ are left out. || A1
+~check $4$ is not in $A$, but it is in $B$, so it is in the union.
+= $[-3, 7]$; $2$ integers
+?? len([v for v in range(-9,9) if 1<v<4])==2
+@@frq Advanced | Work back from a condition
+(a) [2] Find how many members $\{x \in \mathbb{Z} \mid x^2 < 20\}$ has.
+~plan Find the largest integer that works. Then remember the negative ones and $0$.
+>> $4^2 = 16 < 20$ and $5^2 = 25 > 20$ || Test integers near $\sqrt{20}$. || M1
+~rule Set-builder notation | $S = \mathbb{Z}$, condition $x^2 < 20$
+>> $\{-4, -3, \ldots, 3, 4\}$ has $9$ members || Count four negative, zero, and four positive. || A1
+~check $\sqrt{20} = 4.47\ldots$, so the integers go from $-4$ to $4$.
+= $9$
+?? len([v for v in range(-9,9) if v*v<20])==9
+(b) [2] $U = \mathbb{R}$ and $M = [-1, 5)$. Write $M'$ in interval notation.
+~plan The complement is everything outside $M$, so it has two pieces.
+>> [[nl -4 8 | M: [-1,5) | M′: (-oo,-1) U [5,oo)]] || Each end changes from filled to open, or from open to filled. || M1
+~rule Complement of a set | $A = M$, $U = \mathbb{R}$
+>> $(-\infty, -1) \cup [5, \infty)$ || $5$ is not in $M$, so it is in $M'$. || A1
+~check $-1$ is in $M$ only and $5$ is in $M'$ only. Every number is in exactly one of them.
+= $(-\infty, -1) \cup [5, \infty)$
+?? True
+(c) [3] Find all integers $k$ for which $[k, k + 3] \subseteq (-2, 6]$.
+~plan The interval has length $3$. Both of its ends have to lie in $(-2, 6]$.
+>> $k > -2$ || The left end must be to the right of $-2$. || M1
+~rule Element and subset | $[k, k + 3]$ inside $(-2, 6]$
+>> $k + 3 \leq 6$, so $k \leq 3$ || The right end may be equal to $6$. || M1
+>> $k = -1, 0, 1, 2, 3$ || List the integers with $-2 < k \leq 3$. || A1
+~check $k = 3$ gives $[3, 6]$, which fits. $k = -2$ gives $[-2, 1]$, and $-2$ is not allowed.
+= $k = -1, 0, 1, 2, 3$
+?? [k for k in range(-9,9) if k>-2 and k+3<=6]==[-1,0,1,2,3]
+@@page 4 | Regions of a Venn diagram | 8.04 | 1 | Venn diagrams | NC
+Match shaded regions with set notation, for two sets and for three.
+@@mcq Key idea
+Which set is shaded?
+
+[[venn A B | shade 10]]
+
+* $A \cap B'$ :: In $A$ and not in $B$.
+- $A$ :: The overlap is part of $A$ too, and it is not shaded. ::: Forgot that $A$ is the whole circle.
+- $A' \cap B$ :: This is the other side, in $B$ only. ::: Swapped the two sets.
+- $A \cup B'$ :: This would shade everything except the part in $B$ only. ::: Used "or" for "and".
+~plan Say in words what is true for a point in the shaded part.
+>> in $A$, and not in $B$ || Check the point against each circle.
+~rule Union and intersection | "and" is $\cap$
+>> $A \cap B'$ || "Not in $B$" is $B'$.
+~rule Complement of a set | $B'$
+~check The point is inside the left circle and outside the right one, and only this answer says both.
+?? True
+@@mcq Conclusion
+Which set is shaded?
+
+[[venn A B | shade 10 01 00]]
+
+* $(A \cap B)'$ :: Everything is shaded except the overlap.
+- $(A \cup B)'$ :: This is only the part outside both circles. ::: Used the union in place of the intersection.
+- $A \cup B$ :: The outside is shaded too, and the overlap is not. ::: Did not look at the region outside.
+- $A' \cap B'$ :: This is the same as $(A \cup B)'$. ::: Thought that the mark goes onto each set with the same sign.
+~plan When most of the diagram is shaded, describe the part that is **not** shaded.
+>> not shaded: $A \cap B$ || Only the overlap is white.
+~rule Union and intersection | $A \cap B$
+>> shaded: $(A \cap B)'$ || The complement is all the rest.
+~rule Complement of a set | $A$ is replaced by $A \cap B$
+~check A point in $A$ only is not in the overlap, so it should be shaded, and it is.
+?? True
+@@mcq Common mistake
+Which part of the diagram is **not** in $A' \cup B$?
+
+[[venn A B | p | q | r | s]]
+
+* $p$ :: These points are in $A$ and not in $B$.
+- $q$ :: These points are in $B$, which is enough. ::: Thought that a point must be in both sets.
+- $r$ :: These points are in $B$ and in $A'$. ::: Used "exactly one" for "or".
+- $s$ :: These points are in $A'$, which is enough. ::: Looked only inside the circles.
+~plan A union needs only one of the conditions. Shade $A'$, then shade $B$, and see what is left.
+>> $A'$ is $r$ and $s$; $B$ is $q$ and $r$ || Take each set by itself.
+~rule Complement of a set | $A'$ is outside the left circle
+>> [[venn A B | p | q | r | s | shade 11 01 00]] || The union has $q$, $r$ and $s$. Only $p$ is left.
+~rule Union and intersection | $A' \cup B$
+~check A point of $p$ is in $A$, so not in $A'$. It is not in $B$ either.
+?? True
+@@mcq First step
+The diagram has three sets. Which set is shaded?
+
+[[venn P Q R | shade 110 111]]
+
+* $P \cap Q$ :: All of the overlap of $P$ and $Q$ is shaded, with and without $R$.
+- $P \cap Q \cap R$ :: This is only the small part in the middle. ::: Took only the center.
+- $P \cap Q \cap R'$ :: This leaves out the middle. ::: Left out the part inside $R$.
+- $P \cup Q$ :: This is both of the upper circles. ::: Used "or" for "and".
+~plan Check two points: one in the middle, and one in $P$ and $Q$ only.
+>> Both points are in $P$ and in $Q$ || One is in $R$ and one is not, so $R$ does not matter.
+~rule Union and intersection | $P \cap Q$
+~check $P \cap Q$ is made of two regions, and exactly two regions are shaded.
+?? True
+@@frq Basic | Shade the region
+Copy the Venn diagram for each part and shade the set.
+
+[[venn A B]]
+
+(a) [1] $A'$
+~plan $A'$ is everything outside circle $A$.
+>> [[venn A B | shade 01 00]] || Shade the outside and the part in $B$ only. || A1
+~rule Complement of a set | $A'$
+~check No part of the circle $A$ is shaded, and nothing outside it is white.
+= Everything outside circle $A$
+?? True
+(b) [1] $A \cup B$
+~plan "In $A$ or in $B$ or in both" takes in both circles.
+>> [[venn A B | shade 10 11 01]] || Shade both circles completely. || A1
+~rule Union and intersection | $A \cup B$
+~check Three of the four regions are shaded, all except the outside.
+= Both circles
+?? True
+(c) [2] $A \cap B$ when $B \subseteq A$. Draw a new diagram for this part.
+~plan If every member of $B$ is in $A$, circle $B$ lies inside circle $A$.
+>> [[venn A B | inside]] || Draw $B$ inside $A$. || M1
+~rule Element and subset | $B \subseteq A$
+>> [[venn A B | inside | shade 11]] || The part in both circles is all of $B$. || A1
+~check Here $A \cap B = B$, because everything in $B$ is already in $A$.
+= Circle $B$ inside circle $A$, with all of $B$ shaded
+?? True
+@@frq On-level | Read the members
+The Venn diagram shows the members of $U = \{1, 2, \ldots, 12\}$. The numbers in neither set are not shown.
+
+[[venn A B | 2, 10 | 5, 8 | 3, 7, 9 | ]]
+
+(a) [2] List $A$ and $B'$.
+~plan $A$ is a whole circle. $B'$ is everything outside the other circle.
+>> $A = \{2, 5, 8, 10\}$ || Include the overlap. || A1
+~rule Regions of a Venn diagram | $A$ only and the overlap
+>> $B' = \{1, 2, 4, 6, 10, 11, 12\}$ || Take $3, 5, 7, 8, 9$ out of $U$. || A1
+~rule Complement of a set | $B'$
+~check Every number is in $B$ or outside it: $n(B) + n(B') = 5 + 7 = 12$.
+= $A = \{2, 5, 8, 10\}$, $B' = \{1, 2, 4, 6, 10, 11, 12\}$
+?? sorted(set(range(1,13))-{3,5,7,8,9})==[1,2,4,6,10,11,12]
+(b) [2] List $(A \cup B)'$ and write this set in a second way.
+~plan Find the numbers that do not appear in the diagram.
+>> $\{1, 4, 6, 11, 12\}$ || These are in neither circle. || A1
+~rule Complement of a set | $A$ is replaced by $A \cup B$
+>> $A' \cap B'$ || "Neither" means not in $A$ and not in $B$. || A1
+~check The diagram shows $7$ numbers, and $12 - 7 = 5$.
+= $\{1, 4, 6, 11, 12\}$, which is $A' \cap B'$
+?? sorted(set(range(1,13))-{2,10,5,8,3,7,9})==[1,4,6,11,12]
+(c) [2] Find $n(A' \cup B)$.
+~plan It is quicker to find the part that is left out: in $A$ and not in $B$.
+>> left out: $\{2, 10\}$ || These are in $A$ only. || M1
+>> $12 - 2 = 10$ || Every other number is in $A'$ or in $B$. || A1
+~rule Complement of a set | $n(U) = 12$
+~check Counting by regions: $2$ in the overlap, $3$ in $B$ only and $5$ outside make $10$.
+= $10$
+?? 2+3+5==10
+@@frq Advanced | Three circles
+(a) [2] On a Venn diagram with sets $P$, $Q$ and $R$, shade $(P \cup Q) \cap R$.
+
+[[venn P Q R]]
+
+~plan Do the bracket first. Then keep only the part that lies in $R$.
+>> $P \cup Q$ is both upper circles || Find the bracket. || M1
+~rule Union and intersection | "or" first, then "and"
+>> [[venn P Q R | shade 101 011 111]] || Keep only what is inside $R$. || A1
+~check A point in $R$ only is not in $P \cup Q$, so that part stays white.
+= The parts of $R$ that lie in $P$ or $Q$
+?? True
+(b) [2] Describe the shaded region in words and in set notation.
+
+[[venn P Q R | shade 001]]
+
+~plan Check a point in the region against each of the three circles.
+>> In $R$, but not in $P$ and not in $Q$ || Go through the circles one by one. || A1
+>> $P' \cap Q' \cap R$ || Each "not" becomes a complement. || A1
+~rule Complement of a set | $P'$ and $Q'$
+~check $(P \cup Q)' \cap R$ says the same thing, since "outside both" is outside the union.
+= In $R$ only: $P' \cap Q' \cap R$
+?? True
+(c) [3] Show with diagrams that $(P \cap Q)' = P' \cup Q'$ for two sets.
+~plan Shade each side on its own diagram, then compare.
+>> [[venn P Q | shade 10 01 00]] || Left side: everything except the overlap. || A1
+~rule Complement of a set | $A$ is replaced by $P \cap Q$
+>> $P'$ covers the outside and $Q$ only; $Q'$ covers the outside and $P$ only || Take the right side in two steps. || M1
+~rule Union and intersection | $P' \cup Q'$
+>> Together they cover everything except the overlap, the same region || So the two sets are equal. || A1
+~check With $U = \{1, 2, 3, 4\}$, $P = \{1, 2\}$ and $Q = \{2, 3\}$, both sides are $\{1, 3, 4\}$.
+= Both sides are everything except the overlap
+?? {1,2,3,4}-({1,2}&{2,3})==({1,2,3,4}-{1,2})|({1,2,3,4}-{2,3})
+@@page 5 | Solve problems with Venn diagrams | 8.05 | 4 | Venn diagrams | C
+Fill a Venn diagram from counts, with two sets and with three, and find an unknown number.
+@@take aps-unit5 3: m2
+@@take m10a-unit3 4: m3
+@@mcq Key idea
+In a group, $11$ people like both parks and museums, and $4$ of them also like zoos. How many like parks and museums but **not** zoos?
+* $7$ :: Take away the $4$ who like all three.
+- $11$ :: This also counts the people who like all three. ::: Read "both" as "only these two".
+- $15$ :: The $4$ are already part of the $11$. ::: Added in place of subtracting.
+- $4$ :: These people like all three. ::: Took the number in the middle.
+~plan "Both" does not say anything about the third place. The $11$ people fill two regions.
+>> $11 - 4 = 7$ || Take the middle region away from the overlap of the two sets.
+~rule Three-set Venn diagram | pair $11$, middle $4$
+>> [[venn Parks Museums Zoos |  |  |  | 7 |  |  | 4 | ]] || The two regions together have the $11$ people.
+~check $7 + 4 = 11$, all the people who like both parks and museums.
+?? 11-4==7
+@@mcq Conclusion
+$30$ students were asked about two games. $18$ play the first, $14$ play the second and $5$ play neither. How many play both?
+* $7$ :: $25$ students play at least one game, and $18 + 14 - 25 = 7$.
+- $2$ :: This is $18 + 14 - 30$. ::: Forgot the $5$ students who play neither.
+- $4$ :: This is $18 - 14$. ::: Subtracted the two groups.
+- $12$ :: This is $30 - 18$. ::: Found the students who do not play the first game.
+~plan Take away the students outside both sets first. Then compare the sum with what is left.
+>> $30 - 5 = 25$ play at least one || These fill the two circles.
+~rule Complement of a set | $n(U) = 30$
+>> $18 + 14 - 25 = 7$ || The sum is too large by the number who were counted twice.
+~rule Size of a union | $n(A) = 18$, $n(B) = 14$, $n(A \cup B) = 25$
+>> [[venn First Second | 11 | 7 | 7 | 5]]
+~check All four regions make the whole class: $11 + 7 + 7 + 5 = 30$.
+?? 18+14-25==7 and 11+7+7+5==30
+@@take m10a-unit3 4: f1
+@@frq On-level | After-school clubs
+A school asks $80$ students about sport ($S$), music ($M$) and drama ($D$). $45$ do sport, $32$ do music and $28$ do drama. $15$ do sport and music, $12$ do sport and drama, $10$ do music and drama, and $5$ do all three.
+(a) [4] Draw a Venn diagram with the number of students in each region.
+~plan Start in the middle and work outward. The larger numbers include the smaller ones.
+>> middle $5$ || These students do all three. || A1
+~rule Three-set Venn diagram | middle $5$
+>> $15 - 5 = 10$, $12 - 5 = 7$, $10 - 5 = 5$ || Take the middle away from each pair. || A1
+>> $S$ only: $45 - 10 - 7 - 5 = 23$. $M$ only: $32 - 10 - 5 - 5 = 12$. $D$ only: $28 - 7 - 5 - 5 = 11$ || Take what is already there away from each set. || M1A1
+>> [[venn S M D | 23 | 12 | 11 | 10 | 7 | 5 | 5 | 7]] || The number outside is found in part (b).
+~check The circle for sport has $23 + 10 + 7 + 5 = 45$ students, as given.
+= $S$ only $23$, $M$ only $12$, $D$ only $11$; pairs $10$, $7$, $5$; all three $5$
+?? 45-10-7-5==23 and 32-10-5-5==12 and 28-7-5-5==11
+(b) [2] How many students do none of the three?
+~plan Add every region inside the circles, then subtract from $80$.
+>> $23 + 12 + 11 + 10 + 7 + 5 + 5 = 73$ || Each student is counted once. || M1
+~rule Regions of a Venn diagram | seven regions
+>> $80 - 73 = 7$ || The rest are outside all of the circles. || A1
+~rule Complement of a set | $n(U) = 80$
+~check $45 + 32 + 28 - 15 - 12 - 10 + 5 = 73$, the same total.
+= $7$
+?? 80-(45+32+28-15-12-10+5)==7
+(c) [2] How many students do exactly two of the three?
+~plan Use the three regions where exactly two circles overlap. Leave out the middle.
+>> $10 + 7 + 5$ || Add the three regions. || M1
+~rule Regions of a Venn diagram | exactly two sets
+>> $22$ || Work it out. || A1
+~check $15 + 12 + 10 = 37$ counts the middle three times, and $37 - 3 \times 5 = 22$.
+= $22$
+?? 37-15==22
+@@frq Advanced | An unknown in the middle
+At a market, $60$ people are asked what they bought. $33$ bought fruit ($F$), $29$ bought rice ($R$) and $24$ bought tea ($T$). $12$ bought fruit and rice, $10$ bought fruit and tea, and $9$ bought rice and tea. $2$ people bought none of these. Let $x$ be the number who bought all three.
+(a) [3] Show that the number who bought only fruit is $11 + x$, and write the number for only rice and only tea in the same way.
+~plan Write the pair regions with $x$ first. Then subtract everything already in each circle.
+>> pairs: $12 - x$, $10 - x$, $9 - x$ || Take the middle away from each pair. || M1
+~rule Three-set Venn diagram | middle $x$
+>> only fruit: $33 - (12 - x) - (10 - x) - x = 11 + x$ || Subtract three regions from $33$. || A1
+>> only rice: $8 + x$, only tea: $5 + x$ || $29 - (12 - x) - (9 - x) - x$ and $24 - (10 - x) - (9 - x) - x$. || A1
+>> [[venn F R T | 11 + x | 8 + x | 5 + x | 12 − x | 10 − x | 9 − x | x | 2]]
+~check The fruit circle adds to $(11 + x) + (12 - x) + (10 - x) + x = 33$.
+= $11 + x$, as required; $8 + x$ and $5 + x$
+?? expand(33-(12-x)-(10-x)-x-(11+x))==0 and expand(29-(12-x)-(9-x)-x-(8+x))==0 and expand(24-(10-x)-(9-x)-x-(5+x))==0
+(b) [3] Find $x$.
+~plan All the regions, with the $2$ people outside, add to $60$.
+>> $(11 + x) + (8 + x) + (5 + x) + (12 - x) + (10 - x) + (9 - x) + x + 2 = 60$ || Add all eight regions. || M1
+~rule Regions of a Venn diagram | total $60$
+>> $57 + x = 60$ || Simplify. The $x$-terms leave one $x$. || A1
+>> $x = 3$ || Subtract $57$. || A1
+~check The regions become $14, 11, 8, 9, 7, 6, 3$ and $2$, which add to $60$.
+= $x = 3$
+?? 14+11+8+9+7+6+3+2==60
+(c) [2] One of these people is chosen at random. Find the probability that this person bought exactly one of the three things.
+~plan Add the three "only" regions and divide by the total.
+>> $14 + 11 + 8 = 33$ || Put $x = 3$ into the three expressions. || M1
+>> $\dfrac{33}{60} = \dfrac{11}{20} = 0.55$ || Divide by all the people. || A1
+~rule Probability | $n(A) = 33$, $n(\text{total}) = 60$
+~check The others are $22$ with exactly two, $3$ with all and $2$ with none: $33 + 22 + 3 + 2 = 60$.
+= $\dfrac{11}{20}$
+?? R(33,60)==R(11,20) and 33+22+3+2==60
+@@page 6 | Experimental probability and expected number | 8.06 | | Probability | C
+Estimate a probability from results, and use it to predict how many times something happens.
+@@take aps-unit5 1: m1 m2 m3 m5 f1 f2 f4
+@@page 7 | Sample spaces and theoretical probability | 8.07 | 6 | Probability | C
+List or table all the outcomes, and find probabilities from equally likely outcomes.
+@@take aps-unit5 2: m2 m3 m5 f1 f3 f4
+@@page 8 | The addition rule and mutually exclusive events | 8.08 | 5 7 | Probability | C
+Find the probability of one event or another, with and without an overlap.
+@@take aps-unit5 2: m1
+@@take aps-unit5 3: m1 m3 m5 f1 f2 f4
+@@page 9 | Conditional probability | 8.09 | 5 | Conditions | C
+Find the probability of one event when you know that another has happened, from a table, a Venn diagram or the rule.
+@@take aps-unit5 4: m1 m2 m3 m5 f1 f3 f4
+@@page 10 | Independent events | 8.10 | 9 | Conditions | C
+Multiply probabilities of independent events, and test if two events are independent.
+@@take aps-unit5 5: m1 m3 m4 f1 f2 f4
+@@take m10a-unit3 6: m2
+@@page 11 | Dependent events and tree diagrams | 8.11 | 9 10 | Conditions | C
+Use tree diagrams for two-stage problems, with and without replacement.
+@@take aps-unit5 6: m1 m2 m3 m5 f1 f2 f3=Advanced
+@@page 12 | The binomial distribution | 8.12 | 10 | Distributions | C
+Decide when a binomial distribution fits, and find its probabilities and expected value with a calculator.
+@@take m10a-unit3 9: m1 m4
+@@take m10a-unit3 10: m3 m4 f1
+@@take aps-unit6 4: f2
+@@take m10a-unit3 10: f3
+@@page 13 | The normal distribution | 8.13 | | Distributions | C
+Find probabilities, percentages and boundary values for data that follow a normal distribution.
+@@take m10a-unit3 11: m1 m4 f1 f2
+@@take m10a-unit3 12: m1 m2 f2=Advanced

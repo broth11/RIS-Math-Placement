@@ -23,7 +23,7 @@ def letters(t):
     """The single letters that the maths of a text uses as names."""
     out = set()
     for m in re.findall(r"\$([^$]*)\$", t):
-        m = re.sub(r"\\(text|mathrm|operatorname)\{[^}]*\}", " ", m)
+        m = re.sub(r"\\(text|mathrm|operatorname|mathbb)\{[^}]*\}", " ", m)
         m = re.sub(r"\\begin\{array\}\{[^}]*\}|\\(begin|end)\{[^}]*\}", " ", m)     # column letters of a table are not names
         m = re.sub(r"\\\\\[[0-9.]+(pt|em|ex)\]", " ", m)     # nor is the unit of a row gap
         m = re.sub(r"\\[A-Za-z]+", " ", m)

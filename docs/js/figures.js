@@ -514,13 +514,61 @@ function areaModel(src) {
   const L = Math.max(...B.map(wide)) + 16;
   return svg(L + 262, y + 34, `Rectangle split into parts: ${A.join(' and ')} across, ${B.join(' and ')} down${c ? `, with areas ${C.flat().filter(s => s !== '~').join(', ')}` : ''}.`, g, -L, -26);
 }
-// "T C | 16 | 11 | 15 | 8": names, left only, both, right only, neither
+// The boundary of one region of overlapping circles. The code has a 1 for each circle the region is inside, such as 101.
+function region(C, code) {
+  const at = (c, t) => [c.x + c.r * Math.cos(t), c.y + c.r * Math.sin(t)], inside = (p, c) => Math.hypot(p[0] - c.x, p[1] - c.y) < c.r, P = [];
+  C.forEach((c, i) => {
+    const cuts = C.flatMap((o, j) => {
+      const d = Math.hypot(o.x - c.x, o.y - c.y);
+      if (j === i || d >= c.r + o.r || d <= Math.abs(c.r - o.r)) return [];
+      const m = Math.atan2(o.y - c.y, o.x - c.x), w = Math.acos((c.r ** 2 + d ** 2 - o.r ** 2) / (2 * c.r * d));
+      return [m - w, m + w].map(t => (t + 4 * Math.PI) % (2 * Math.PI));
+    }).sort((p, q) => p - q);
+    if (!cuts.length) cuts.push(0, Math.PI);
+    cuts.forEach((s, k) => {
+      const e = k + 1 < cuts.length ? cuts[k + 1] : cuts[0] + 2 * Math.PI, mid = at(c, (s + e) / 2);
+      if (C.every((o, j) => j === i || inside(mid, o) === (code[j] === '1'))) P.push({a: at(c, s), b: at(c, e), r: c.r, big: e - s > Math.PI ? 1 : 0});
+    });
+  });
+  const near = (p, q) => Math.hypot(p[0] - q[0], p[1] - q[1]) < .5, xy = p => p.map(f1).join(' ');
+  let d = '';
+  while (P.length) {
+    const first = P.shift(); let end = first.b;
+    d += `M${xy(first.a)}A${first.r} ${first.r} 0 ${first.big} 1 ${xy(first.b)}`;
+    for (let k; (k = P.findIndex(p => near(p.a, end) || near(p.b, end))) >= 0;) {
+      const [p] = P.splice(k, 1), on = near(p.a, end); end = on ? p.b : p.a;
+      d += `A${p.r} ${p.r} 0 ${p.big} ${on ? 1 : 0} ${xy(end)}`;
+    }
+    d += 'Z';
+  }
+  return d;
+}
+// "T C | 16 | 11 | 15 | 8": names, left only, both, right only, neither. "inside" draws the second set in the first, "apart" draws no overlap.
+// "M S A | M only | S only | A only | M and S | M and A | S and A | all three | none": three sets
+// "shade 10 11" shades regions: one digit for each set, 1 for inside and 0 for outside
 function venn(src) {
-  const [names, a, b, c, d] = src.split('|').map(s => s.trim()), [A, B] = names.split(' ').map(n => n.replace(/_/g, ' '));
+  const all = src.split('|').map(s => s.trim()), N = all[0].split(' ').map(n => n.replace(/_/g, ' ')), [A, B, D] = N;
+  const shade = all.find(r => r.startsWith('shade '))?.slice(6).split(/\s+/) || [], how = all.find(r => r === 'inside' || r === 'apart'), V = all.slice(1).filter(r => !r.startsWith('shade ') && r !== how);
   const out = n => Math.min(30, Math.max(0, wide(n) * .6 - 22));      // a long name moves out, away from its circle
-  return stat(360, 210, `Venn diagram. ${A} only: ${a}. ${A} and ${B}: ${b}. ${B} only: ${c}. Neither: ${d}.`,
-    `<rect class="fg-r" x="2" y="2" width="356" height="206" rx="6"/><circle class="fg-o" cx="140" cy="108" r="72"/><circle class="fg-o" cx="220" cy="108" r="72"/>
-     ${txt(82 - out(A), 40, A, 'fg-v')}${txt(278 + out(B), 40, B, 'fg-v')}${txt(108, 114, a, 'fg-n')}${txt(180, 114, b, 'fg-n')}${txt(252, 114, c, 'fg-n')}${txt(Math.min(334, 350 - wide(d) * .6), 194, d, 'fg-n')}`);
+  const c = (x, y, r) => ({x, y, r}), H = D ? 268 : 210;
+  const [C, names, spots] = D ? [[c(138, 100, 74), c(222, 100, 74), c(180, 172, 74)], [[72 - out(A), 38], [288 + out(B), 38], [264 + out(D), 232]], [[102, 92], [258, 92], [180, 220], [180, 72], [130, 150], [230, 150], [180, 128]]]
+    : how === 'inside' ? [[c(180, 108, 92), c(206, 122, 46)], [[96 - out(A), 40], [206, 106]], [[122, 114], [206, 134]]]
+    : how === 'apart' ? [[c(104, 108, 66), c(256, 108, 66)], [[46, 40], [314, 40]], [[104, 114], [180, 114], [256, 114]]]
+    : [[c(140, 108, 72), c(220, 108, 72)], [[82 - out(A), 40], [278 + out(B), 40]], [[108, 114], [180, 114], [252, 114]]];
+  const where = D ? [`${A} only`, `${B} only`, `${D} only`, `${A} and ${B} only`, `${A} and ${D} only`, `${B} and ${D} only`, 'All three'] : how === 'inside' ? [`${A} only`, `${B}, inside ${A}`] : [`${A} only`, `${A} and ${B}`, `${B} only`];
+  const last = V[spots.length] || '', none = '0'.repeat(C.length), frame = 'M2 2H358V' + (H - 2) + 'H2Z';
+  const fill = shade.map(s => `<path class="fg-h" fill-rule="evenodd" d="${s === none ? frame + region(C, none) : region(C, s)}"/>`).join('');
+  const said = where.map((w, i) => V[i] ? `${w}: ${V[i]}. ` : '').join('') + (last ? `Neither: ${last}.` : '');
+  return stat(360, H, `Venn diagram of ${N.join(', ')}. ${said}${shade.length ? ` Shaded: ${shade.map(s => N.map((n, i) => (s[i] === '1' ? 'in ' : 'not in ') + n).join(' and ')).join('; ')}.` : ''}`,
+    `${fill}<rect class="fg-r" x="2" y="2" width="356" height="${H - 4}" rx="6"/>${C.map(o => `<circle class="${shade.length ? 'fg-k' : 'fg-o'}" cx="${o.x}" cy="${o.y}" r="${o.r}"/>`).join('')}
+     ${names.map((p, i) => txt(p[0], p[1], N[i], 'fg-v')).join('')}${spots.map((p, i) => V[i] ? txt(p[0], p[1], V[i], 'fg-n') : '').join('')}${last ? txt(Math.min(334, 350 - wide(last) * .6), H - 16, last, 'fg-n') : ''}`);
+}
+// "R Q Z N | π √5 | ½ | −2 | 3": sets inside one another, largest first, then what is in each ring
+function nest(src) {
+  const [names, ...V] = src.split('|').map(s => s.trim()), N = names.split(/\s+/), H = 70 + N.length * 42;
+  let g = '';
+  N.forEach((n, i) => { const x = 2 + i * 16, y = 2 + i * 42, w = 396 - i * 32, h = H - 4 - i * 52; g += `<rect class="fg-o" x="${x}" y="${y}" width="${w}" height="${h}" rx="10"/>${txt(x + 22, y + 27, n, 'fg-v')}${V[i] ? txt(x + 44 + (w - 44) / 2, y + 27, V[i], 'fg-n') : ''}`; });
+  return stat(400, H, `Sets inside one another: ${N.map((n, i) => `${n}${V[i] ? ` with ${V[i]}` : ''}`).join('; then ')}.`, g);
 }
 // "B 5/9 > B 4/8, G 4/8 | G 4/9 > B 5/8, G 3/8"
 function tree(src) {
@@ -720,7 +768,7 @@ function scatter(src) {
   const L = (yl ? far + 18 : far);
   return stat(W + L + 14, H + (xl ? 48 : 26) + 10, `${rows.includes('zero') ? 'Residual plot' : 'Scatterplot'}${yl ? ` of ${yl}` : ''}${xl ? ` against ${xl}` : ''}, with points ${say.map(s => `(${s})`).join(', ')}.`, g, -L, -10);
 }
-const KINDS = {plot, geo, solid, venn, tree, normal, bars, boxplot, map: mapping, area: areaModel, dotplot, segbar, gbars, pie, flow, binom, density, scatter};
+const KINDS = {plot, geo, solid, venn, nest, tree, normal, bars, boxplot, map: mapping, area: areaModel, dotplot, segbar, gbars, pie, flow, binom, density, scatter};
 window.FIGURES = Object.keys(KINDS).join('|');
 window.figure = (kind, src) => KINDS[kind](src);
 

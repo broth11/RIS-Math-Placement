@@ -663,3 +663,11 @@ Combinations formula | ${}_{n}C_{r} = \dfrac{{}_{n}P_{r}}{r!} = \dfrac{n!}{r!\,(
 Supplementary sine and cosine | $\sin(180^\circ - \theta) = \sin\theta$ and $\cos(180^\circ - \theta) = -\cos\theta$ | On the unit circle the points at $\theta$ and $180^\circ - \theta$ are mirror images in the $y$-axis. They have the same height, and their distances across have opposite signs.
 Complementary sine and cosine | $\sin(90^\circ - \theta) = \cos\theta$ and $\cos(90^\circ - \theta) = \sin\theta$ | The side opposite one acute angle of a right triangle is the side adjacent to the other. So the sine of one angle and the cosine of the other are the same fraction.
 Negative angles | $\sin(-\theta) = -\sin\theta$ and $\cos(-\theta) = \cos\theta$ | A negative angle turns clockwise, so it ends at the mirror image in the $x$-axis. The height changes sign and the distance across stays the same.
+
+# Math 10 Regular Unit 8: sets
+Element and subset | $x \in A$: $x$ is one of the members of $A$; $B \subseteq A$: every member of $B$ is also in $A$ | A member is a single object and a subset is a set, so the two signs link different things.
+Complement of a set | $A'$ is everything in $U$ that is not in $A$, so $n(A') = n(U) - n(A)$ | Each member of $U$ is either in $A$ or not in $A$, so the two groups fill $U$.
+Size of a union | $n(A \cup B) = n(A) + n(B) - n(A \cap B)$ | Adding the two sizes counts the overlap twice, so take it away once.
+Number set symbols | $\mathbb{N} = \{0, 1, 2, \ldots\}$, $\mathbb{Z}$ integers, $\mathbb{Z}^+$ positive integers, $\mathbb{Q}$ rational, $\mathbb{Q}'$ irrational, $\mathbb{R}$ real | Each set was made by adding new numbers to the last one, and the letters are short names for them.
+Set-builder notation | $\{x \in S \mid \text{condition}\}$: the members of $S$ that make the condition true | The first part says which numbers are allowed, and the part after the line chooses from them.
+Three-set Venn diagram | fill the middle first, then each pair minus the middle, then each set minus what it already has | Each person belongs in exactly one region, and the middle is the only region that every number includes.

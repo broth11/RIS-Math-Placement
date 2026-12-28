@@ -105,6 +105,9 @@ Directions are `n ne e se s sw w nw`.
 | `[[boxplot 0 20 2 \| 3 5 8 12 18 \| xl Time (min)]]` | A box plot: the scale and tick step, then the five values |
 | `[[normal 150 12 \| 160 oo \| in 20.2%]]` | A normal curve with a shaded interval. `lab a b` labels values, `xl` titles the axis. |
 | `[[venn A B \| 16 \| 11 \| 15 \| 8]]` | First only, both, second only, neither |
+| `[[venn A B \| shade 10 11]]` | Shades regions: a digit for each set, `1` inside and `0` outside. `inside` puts the second set in the first, `apart` leaves no overlap. |
+| `[[venn M S A \| 9 \| 7 \| 5 \| 4 \| 3 \| 2 \| 6 \| 4]]` | Three sets: only M, only S, only A, M and S, M and A, S and A, all three, none |
+| `[[nest R Q Z N \| √5 \| ½ \| −2 \| 3]]` | Sets inside one another, largest first, with what is in each ring |
 | `[[tree B 5/9 > B 4/8, G 4/8 \| G 4/9 > B 5/8, G 3/8]]` | A tree with two stages |
 | `[[map 1 2 3 \| 4 5 \| 1>4 2>5 3>5 \| Input ; Output]]` | A mapping diagram |
 | `[[area x 4 \| x 4 \| x² 4x ; 4x 16]]` | An area model for multiplying or factoring |

@@ -1,0 +1,249 @@
+@@mcq 1 | Definition
+Which is a subset of $\{2, 4, 6, 8\}$?
+* $\{2, 8\}$ :: Both members are in the set.
+- $\{2, 3\}$ :: $3$ is not in the set. ::: Checked only the first member.
+- $6$ :: This is a member, not a set. ::: Mixed up members and subsets.
+- $\{2, 4, 6, 8, 10\}$ :: This set is larger. It contains the given set. ::: Reversed the relation.
+~plan Every member of a subset has to be in the bigger set. Test each option.
+>> $2 \in \{2, 4, 6, 8\}$ and $8 \in \{2, 4, 6, 8\}$ || Check every member.
+~rule Element and subset | $B = \{2, 8\}$
+~check $\{2, 8\}$ has $2$ members, fewer than the $4$ in the given set.
+?? {2,8}<={2,4,6,8} and not {2,3}<={2,4,6,8}
+@@mcq 2 | Conclusion
+What is $\mathbb{Q} \cup \mathbb{Z}$?
+* $\mathbb{Q}$ :: Every integer is already rational.
+- $\mathbb{Z}$ :: This is the intersection. ::: Swapped union and intersection.
+- $\mathbb{R}$ :: Irrational numbers such as $\pi$ are in neither set. ::: Thought that the two sets give every number.
+- $\emptyset$ :: Both sets have many members. ::: Thought that the sets have nothing in common.
+~plan See if one set is inside the other. Then the union is the larger set.
+>> $\mathbb{Z} \subseteq \mathbb{Q}$ || Every integer can be written over $1$.
+~rule Element and subset | $B = \mathbb{Z}$, $A = \mathbb{Q}$
+>> $\mathbb{Q} \cup \mathbb{Z} = \mathbb{Q}$ || The integers add nothing new.
+~rule Union and intersection | $\mathbb{Q} \cup \mathbb{Z}$
+~check $\dfrac12$ is in the union, so it cannot be $\mathbb{Z}$. $\sqrt2$ is not, so it cannot be $\mathbb{R}$.
+?? not sqrt(2).is_rational
+@@mcq 3 | Common mistake
+How many members does $\{x \in \mathbb{Z} \mid -4 \leq x < 1\}$ have?
+* $5$ :: $-4, -3, -2, -1, 0$.
+- $6$ :: $1$ is not in the set. ::: Counted both ends.
+- $4$ :: $0$ is an integer between the ends. ::: Forgot $0$.
+- Infinitely many :: That is true for real numbers, but these are integers. ::: Read $\mathbb{Z}$ as $\mathbb{R}$.
+~plan List the integers from the left end and stop before the right end.
+>> $\{-4, -3, -2, -1, 0\}$ || $-4$ is included and $1$ is not.
+~rule Set-builder notation | $S = \mathbb{Z}$
+>> $5$ members || Count the list.
+~check $1 - (-4) = 5$, the count when exactly one end is included.
+?? len([v for v in range(-9,9) if -4<=v<1])==5
+@@mcq 4 | Key idea
+Which set is shaded?
+
+[[venn P Q R | shade 101]]
+
+* $P \cap R \cap Q'$ :: In $P$ and in $R$, but not in $Q$.
+- $P \cap R$ :: The middle is part of $P \cap R$, and it is not shaded. ::: Forgot the third set.
+- $P \cap Q \cap R$ :: This is only the middle. ::: Chose the region next to it.
+- $(P \cup R) \cap Q'$ :: This would also shade $P$ only and $R$ only. ::: Used "or" for "and".
+~plan Test one point of the region against each circle.
+>> in $P$: yes. In $Q$: no. In $R$: yes || Go through the circles in order.
+~rule Union and intersection | three conditions joined by "and"
+>> $P \cap R \cap Q'$ || "No" becomes a complement.
+~rule Complement of a set | $Q'$
+~check The region touches the middle but does not contain it, so $Q'$ has to be part of the answer.
+?? True
+@@mcq 5 | First step
+In a class of $35$ students, $20$ have a brother, $17$ have a sister and $8$ have both. How many have neither?
+* $6$ :: $20 + 17 - 8 = 29$ have at least one, and $35 - 29 = 6$.
+- $27$ :: This is $35 - 8$. ::: Took away only the overlap.
+- $29$ :: These students have at least one. ::: Stopped one step early.
+- $0$ :: $20 + 17$ is more than $35$, but some students are counted twice. ::: Did not correct for the overlap.
+~plan Find how many are inside the circles, then subtract from the class.
+>> $20 + 17 - 8 = 29$ || Count the shared students once.
+~rule Size of a union | $n(A) = 20$, $n(B) = 17$, $n(A \cap B) = 8$
+>> $35 - 29 = 6$ || The rest are outside.
+~rule Complement of a set | $n(U) = 35$
+>> [[venn Brother Sister | 12 | 8 | 9 | 6]]
+~check The regions give everyone in the class: $12 + 8 + 9 + 6 = 35$.
+?? 35-(20+17-8)==6
+@@take 6 | aps-unit5 b: m1
+@@take 7 | aps-unit5 b: m2
+@@take 8 | aps-unit5 b: m3
+@@take 9 | aps-unit5 b: m4
+@@take 10 | aps-unit5 b: m5
+@@take 11 | aps-unit5 b: m6
+@@take 12 | m10a-unit3 b: m8
+@@take 13 | m10a-unit3 b: m9
+@@frq 1 | On-level | Squares and factors
+$U = \{x \in \mathbb{Z}^+ \mid x \leq 16\}$. $S$ is the set of square numbers in $U$ and $F$ is the set of factors of $16$.
+(a) [2] List $S$ and $F$.
+~plan Square the integers from $1$. For the factors, look for pairs with product $16$.
+>> $S = \{1, 4, 9, 16\}$ || $1^2, 2^2, 3^2, 4^2$. || A1
+>> $F = \{1, 2, 4, 8, 16\}$ || $1 \times 16$, $2 \times 8$, $4 \times 4$. || A1
+~rule Set-builder notation | condition $x \leq 16$
+~check $5^2 = 25$ is already too large for $U$.
+= $S = \{1, 4, 9, 16\}$, $F = \{1, 2, 4, 8, 16\}$
+?? [v for v in range(1,17) if 16%v==0]==[1,2,4,8,16]
+(b) [2] List $S \cap F$ and $S \cup F$.
+~plan Take the shared members for one set, and all the members for the other.
+>> $S \cap F = \{1, 4, 16\}$ || These are in both lists. || A1
+~rule Union and intersection | $S \cap F$ and $S \cup F$
+>> $S \cup F = \{1, 2, 4, 8, 9, 16\}$ || Write each member once. || A1
+~check $4 + 5 - 3 = 6$ members in the union.
+= $\{1, 4, 16\}$ and $\{1, 2, 4, 8, 9, 16\}$
+?? {1,4,9,16}|{1,2,4,8,16}=={1,2,4,8,9,16}
+(c) [2] List $S \cap F'$, and find $n(S' \cap F')$.
+~plan For the second set, count the members of $U$ outside the union.
+>> $S \cap F' = \{9\}$ || $9$ is a square but not a factor of $16$. || A1
+~rule Complement of a set | $F'$
+>> $n(S' \cap F') = 16 - 6 = 10$ || Neither set means outside the union. || A1
+>> [[venn S F | 9 | 1, 4, 16 | 2, 8 | 10 more]]
+~check With the $10$ outside, the regions fill $U$: $1 + 3 + 2 + 10 = 16 = n(U)$.
+= $\{9\}$; $10$
+?? 16-6==10
+@@frq 2 | On-level | Statements about numbers
+Decide if each statement is true or false. Give a reason or a counterexample. In this question $\mathbb{N}$ includes $0$.
+(a) [2] The difference of two natural numbers is always a natural number.
+~plan Try a small number minus a larger one.
+>> $3 - 5 = -2$ || Choose a counterexample. || M1
+>> False, since $-2 \notin \mathbb{N}$ || Natural numbers are not negative. || A1
+~rule Number set symbols | $\mathbb{N}$
+~check $-2$ is an integer, so the difference is always in $\mathbb{Z}$.
+= False, for example $3 - 5 = -2$
+?? 3-5==-2
+(b) [2] $1.25 \in \mathbb{Q}$
+~plan A decimal that ends can be written as a fraction.
+>> $1.25 = \dfrac{5}{4}$ || Write it over $100$ and simplify. || M1
+~rule Rational number | $\dfrac54$
+>> True || It is an integer divided by an integer. || A1
+~check Going back to a decimal, $5 \div 4 = 1.25$.
+= True, it equals $\dfrac54$
+?? R(125,100)==R(5,4)
+(c) [2] The product of two irrational numbers is always irrational.
+~plan Multiply a root by itself, or by a multiple of itself.
+>> $\sqrt2 \times \sqrt8 = \sqrt{16} = 4$ || Use two irrational numbers with a square product. || M1
+>> False || $4$ is rational. || A1
+~rule Rational number | $\dfrac41$
+~check $\sqrt2 \approx 1.414$ and $\sqrt8 \approx 2.828$, and their product is close to $4$.
+= False, for example $\sqrt2 \times \sqrt8 = 4$
+?? sqrt(2)*sqrt(8)==4
+@@frq 3 | On-level | An interval and its complement
+$U = \mathbb{R}$ and $K = \{x \in \mathbb{R} \mid -4 \leq x < 2\}$.
+(a) [2] Write $K$ in interval notation and show it on a number line.
+~plan Match each sign with a bracket and with a dot.
+>> $K = [-4, 2)$ || $\leq$ gives a square bracket. || A1
+~rule Interval notation | ends $-4$ and $2$
+>> [[nl -7 5 | [-4,2)]] || Filled dot at $-4$, open dot at $2$. || A1
+~check $-4$ is in $K$ and has the filled dot.
+= $[-4, 2)$
+?? True
+(b) [2] Write $K'$ in interval notation.
+~plan Take the two parts of the line that $K$ does not cover.
+>> [[nl -7 5 | K′: (-oo,-4) U [2,oo)]] || Each dot changes its kind. || M1
+>> $(-\infty, -4) \cup [2, \infty)$ || $2$ is not in $K$, so it is in $K'$. || A1
+~rule Complement of a set | $A = K$, $U = \mathbb{R}$
+~check $K$ and $K'$ together cover the whole line, with no number in both.
+= $(-\infty, -4) \cup [2, \infty)$
+?? True
+(c) [2] $L = (0, 6)$. Find $K \cap L$ and list its integers.
+~plan The shared part starts at the larger left end and stops at the smaller right end.
+>> $K \cap L = (0, 2)$ || From $0$ to $2$, with neither end. || A1
+~rule Union and intersection | $K \cap L$
+>> The only integer is $1$ || $0$ is not in $L$ and $2$ is not in $K$. || A1
+~check $1$ is between $-4$ and $2$, and between $0$ and $6$.
+= $(0, 2)$; the integer $1$
+?? [v for v in range(-9,9) if -4<=v<2 and 0<v<6]==[1]
+@@frq 4 | On-level | Members in regions
+The diagram shows all the members of $U$.
+
+[[venn A B | 2, 6 | 5, 9 | 1, 4, 7 | 8]]
+
+(a) [2] List $B$ and $A'$.
+~plan $B$ has two regions. $A'$ has the regions outside the left circle.
+>> $B = \{1, 4, 5, 7, 9\}$ || Take the overlap and the part in $B$ only. || A1
+~rule Regions of a Venn diagram | two regions of $B$
+>> $A' = \{1, 4, 7, 8\}$ || Take the part in $B$ only and the outside. || A1
+~rule Complement of a set | $A'$
+~check $A$ and its complement share out all the members: $n(A) + n(A') = 4 + 4 = 8 = n(U)$.
+= $B = \{1, 4, 5, 7, 9\}$, $A' = \{1, 4, 7, 8\}$
+?? 4+4==8
+(b) [2] List $A \cup B'$.
+~plan Take $A$, then add anything outside $B$ that is new.
+>> $A = \{2, 5, 6, 9\}$ and $B' = \{2, 6, 8\}$ || List each set. || M1
+~rule Union and intersection | $A \cup B'$
+>> $\{2, 5, 6, 8, 9\}$ || Join the lists. || A1
+~check The members left out, $1$, $4$ and $7$, are exactly those in $B$ only.
+= $\{2, 5, 6, 8, 9\}$
+?? {2,5,6,9}|{2,6,8}=={2,5,6,8,9}
+(c) [1] Write the set $\{1, 4, 7\}$ in set notation, using $A$ and $B$.
+~plan Find the region where these members are.
+>> $A' \cap B$ || Not in $A$, and in $B$. || A1
+~rule Union and intersection | $A' \cap B$
+~check $5$ is in $B$ too, but it is also in $A$, so it is left out as it should be.
+= $A' \cap B$
+?? True
+@@frq 5 | On-level | Two places to visit
+$100$ tourists are asked about two places. $52$ visited the temple ($T$), $40$ visited the museum ($M$) and $23$ visited neither.
+(a) [3] Draw a Venn diagram with the number in each region.
+~plan Find the overlap from the total inside the circles.
+>> $100 - 23 = 77$ visited at least one || Take away "neither". || M1
+~rule Complement of a set | $n(U) = 100$
+>> $52 + 40 - 77 = 15$ visited both || The sum counts them twice. || A1
+~rule Size of a union | $n(T) = 52$, $n(M) = 40$, $n(T \cup M) = 77$
+>> [[venn T M | 37 | 15 | 25 | 23]] || $52 - 15 = 37$ and $40 - 15 = 25$. || A1
+~check Adding the regions gives all the tourists: $37 + 15 + 25 + 23 = 100$.
+= Regions $37$, $15$, $25$ and $23$
+?? 37+15+25+23==100 and 52+40-77==15
+(b) [2] One tourist is chosen at random. Find the probability that this tourist visited exactly one of the places.
+~plan Use the two regions outside the overlap.
+>> $37 + 25 = 62$ || Add the two "only" regions. || M1
+>> $\dfrac{62}{100} = 0.62$ || Divide by everyone who was asked. || A1
+~rule Probability | $n(A) = 62$, $n(\text{total}) = 100$
+~check The other tourists are $15 + 23 = 38$, and $0.62 + 0.38 = 1$.
+= $0.62$
+?? R(62,100)==R(31,50)
+@@take 6 | aps-unit5 b: f1
+@@take 7 | aps-unit5 b: f2
+@@take 8 | aps-unit5 b: f3
+@@take 9 | aps-unit5 b: f4
+@@take 10 | m10a-unit3 b: f6
+@@take 11 | aps-unit5 b: f6
+@@take 12 | m10a-unit3 b: f10
+@@take 13 | m10a-unit3 b: f11
+@@frq 4,5,8 | Multistage | Three news sources
+$200$ adults are asked where they get their news. The Venn diagram shows how many use television ($T$), radio ($R$) and the internet ($I$).
+
+[[venn T R I | 38 | 12 | 56 | 14 | 30 | 8 | 18 | 24]]
+
+(a) [2] Find $n(T)$ and $n(T \cap I)$.
+~plan A whole circle has four regions, and the overlap of two circles has two.
+>> $n(T) = 38 + 14 + 30 + 18 = 100$ || Add the four regions in circle $T$. || A1
+~rule Regions of a Venn diagram | the regions inside $T$
+>> $n(T \cap I) = 30 + 18 = 48$ || Include the middle. || A1
+~check The regions outside $T$ are $12 + 56 + 8 + 24 = 100$, the other half of the adults.
+= $100$ and $48$
+?? 38+14+30+18==100 and 30+18==48 and 12+56+8+24==100
+(b) [2] Find the probability that an adult chosen at random uses the internet or the radio.
+~plan Find the adults who use neither of these two, then take the complement.
+>> not in $I$ and not in $R$: $38 + 24 = 62$ || These use only television or nothing. || M1
+>> $1 - \dfrac{62}{200} = 0.69$ || Take the complement. || A1
+~rule Complement rule | $P(\text{not } A) = \dfrac{62}{200}$
+~check Adding the regions directly gives $12 + 56 + 14 + 30 + 8 + 18 = 138$, and $\dfrac{138}{200} = 0.69$.
+= $0.69$
+?? R(138,200)==R(69,100)
+(c) [2] Describe the group of $14$ adults in words and in set notation.
+~plan Find the circles that this region is in, and the one it is not in.
+>> They use television and radio, but not the internet || Check the three circles. || A1
+>> $T \cap R \cap I'$ || Write "not" as a complement. || A1
+~rule Union and intersection | three conditions joined by "and"
+~check With the $18$ in the middle, $n(T \cap R) = 32$, so the $14$ are only a part of $T \cap R$.
+= Television and radio but not the internet: $T \cap R \cap I'$
+?? 14+18==32
+(d) [2] Are "uses the radio" and "uses television" mutually exclusive for this group? Give a reason.
+~plan Mutually exclusive events cannot happen together. Look at the overlap.
+>> $n(T \cap R) = 14 + 18 = 32$ || Some adults use both. || M1
+>> No, because the overlap is not empty || $P(T \cap R) = 0.16$, not $0$. || A1
+~rule Mutually exclusive events | $P(T \cap R) = \dfrac{32}{200}$
+~check The two circles share a region with people in it, which cannot happen for mutually exclusive events.
+= No, $32$ adults use both
+?? R(32,200)==R(4,25)
+@@take 5,9,10 | m10a-unit3 b: f13
+@@take 11,12 | m10a-unit3 b: f15
