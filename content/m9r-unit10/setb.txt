@@ -1,0 +1,197 @@
+@@mcq 1 | Conclusion
+Which triangle has a right angle?
+* Sides $1.5$, $2$ and $2.5$ :: $2.25 + 4 = 6.25 = 2.5^2$.
+- Sides $5$, $6$ and $8$ :: $25 + 36 = 61$, but $8^2 = 64$. ::: Accepted squares that are only close.
+- Sides $4$, $5$ and $9$ :: $4 + 5 = 9$, so this is not even a triangle. ::: Added the lengths, not the squares.
+- Sides $10$, $10$ and $10$ :: All the angles are $60^\circ$. ::: Mixed up equal sides and a right angle.
+~plan Square the sides. Compare the largest square with the sum of the other two.
+>> $1.5^2 + 2^2 = 2.25 + 4 = 6.25$ || Add the two smaller squares.
+>> $2.5^2 = 6.25$ || The same value, so there is a right angle.
+~rule Pythagorean converse | $c = 2.5$
+~check Doubling every side gives $3$, $4$, $5$, a well-known right triangle.
+?? 1.5**2+4==2.5**2
+@@take 2 | m10r-unit4 b: m9
+@@take 3 | m10r-unit4 b: m1
+@@mcq 4 | Common mistake
+A line has slope $\dfrac13$. A student says "the angle with the $x$-axis is $30^\circ$, because $\dfrac13$ of $90^\circ$ is $30^\circ$". What is the angle?
+* About $18.4^\circ$ :: $\tan^{-1}\left(\dfrac13\right) = 18.4^\circ$.
+- $30^\circ$ :: $\tan 30^\circ = 0.577$, not $0.333$. ::: Used a proportion for the angle.
+- About $19.5^\circ$ :: This is $\sin^{-1}\left(\dfrac13\right)$. ::: Took the run as the hypotenuse.
+- About $71.6^\circ$ :: This is the angle with the $y$-axis. ::: Swapped the rise and the run.
+~plan The slope is the tangent of the angle, not a part of $90^\circ$.
+>> $\tan\theta = \dfrac13$ || Rise $1$ for a run of $3$.
+~rule Slope and angle of a line | $m = \dfrac13$
+>> $\theta = 18.4^\circ$ || Undo the tangent.
+~rule Inverse trigonometric ratio | $k = \dfrac13$
+~check For $\tan 30^\circ$ the slope is $0.577$, so a slope of $0.333$ needs an angle smaller than $30^\circ$.
+?? near(deg(atan(R(1,3))),18.4) and near(deg(asin(R(1,3))),19.5)
+@@take 5,6 | m10r-unit4 b: m2 m3
+@@take 7 | m10r-unit4 b: m4
+@@take 8 | m10r-unit4 b: m6
+@@frq 1 | On-level | An isosceles sail
+A sail is an isosceles triangle. Its two equal sides are $6.5$ m and its base is $5$ m.
+
+[[geo auto | poly -2.5,0 2.5,0 0,6 | side 2.5,0 -2.5,0 5 m | side 0,6 2.5,0 6.5 m]]
+(a) [3] Find the height of the sail.
+~plan The height cuts the isosceles triangle into two equal right triangles.
+>> [[geo auto | poly -2.5,0 2.5,0 0,6 | dash 0,6 0,0 | rt 0,0 2.5,0 0,6 | side 2.5,0 0,0 2.5 | side 0,6 2.5,0 6.5 | tag 0,2.6 w h]] || Let $h$ be the height.
+>> $5 \div 2 = 2.5$ || Half of the base. || A1
+>> $h = \sqrt{6.5^2 - 2.5^2}$ || $6.5$ is the hypotenuse. || M1
+~rule Pythagorean theorem | hypotenuse $6.5$, one leg $2.5$
+>> $h = \sqrt{36} = 6$ m || Subtract, then take the root. || A1
+~check $2.5$, $6$ and $6.5$ are half of $5$, $12$ and $13$.
+= $6$ m
+?? 6.5**2-2.5**2==36
+(b) [2] Find the area of the sail.
+~plan Use the whole base and the height from (a).
+>> $\dfrac12 \times 5 \times 6$ || The full base is $5$ m. || M1
+~rule Area of a triangle | $b = 5$, $h = 6$
+>> $15$ m$^2$ || Multiply. || A1
+~check Each half has area $\dfrac12 \times 2.5 \times 6 = 7.5$, and two halves make $15$.
+= $15$ m$^2$
+?? 5*6/2==15
+@@take 2 | m10r-unit4 b: f9
+@@frq 3 | On-level | Equal ratios
+(a) [2] Find the acute angle $x$ if $\cos(2x) = \sin 34^\circ$, where $2x$ is measured in degrees.
+~plan A cosine is equal to a sine, so the two angles add to $90^\circ$.
+>> $2x + 34 = 90$ || Add the two angles. || M1
+~rule Sine and cosine of complementary angles | the angles are $2x$ and $34^\circ$
+>> $x = 28^\circ$ || Subtract $34$ and divide by $2$. || A1
+~check Put $x = 28^\circ$ back: $\cos 56^\circ = 0.559 = \sin 34^\circ$.
+= $x = 28^\circ$
+?? near(cos(rad(56)),0.559) and near(sin(rad(34)),0.559)
+(b) [3] In a right triangle, $\sin A = \dfrac{8}{17}$. Find $\cos A$, and write down $\cos B$, where $B$ is the other acute angle.
+~plan Sine gives the opposite side and the hypotenuse. Find the third side first.
+>> $\sqrt{17^2 - 8^2} = \sqrt{225} = 15$ || The side next to $A$. || M1
+~rule Pythagorean theorem | hypotenuse $17$, one leg $8$
+>> [[geo auto | poly 0,0 15,0 15,8 | rt 15,0 0,0 15,8 | side 15,0 0,0 15 | side 15,8 15,0 8 | side 0,0 15,8 17 | tag 0,0 w A | tag 15,8 ne B]]
+>> $\cos A = \dfrac{15}{17}$ || Adjacent over hypotenuse. || A1
+~rule Cosine ratio | adjacent $15$, hypotenuse $17$
+>> $\cos B = \sin A = \dfrac{8}{17}$ || No new working is needed. || A1
+~rule Sine and cosine of complementary angles | $B = 90^\circ - A$
+~check $B$ is the larger angle, so its cosine, $\dfrac{8}{17}$, is the smaller of the two.
+= $\cos A = \dfrac{15}{17}$, $\cos B = \dfrac{8}{17}$
+?? 17**2-64==225
+@@frq 4 | On-level | Two flight paths
+Two drones start at the point $(0, 0)$ and fly in straight lines. The height is $y$ meters when the distance across the ground is $x$ meters. Drone $P$ goes through $(50, 20)$. Drone $Q$ flies at an angle of $35^\circ$ to the ground.
+(a) [2] Find the angle between the path of drone $P$ and the ground.
+~plan Find how much $P$ rises for its distance across. This slope is a tangent.
+>> $\tan\theta = \dfrac{20}{50} = 0.4$ || The path starts at $(0, 0)$. || M1
+~rule Slope and angle of a line | rise $20$, run $50$
+>> $\theta = 21.8^\circ$ || Take the inverse tangent. || A1
+~rule Inverse trigonometric ratio | $k = 0.4$
+~check It is less than $45^\circ$, because the rise is less than the run.
+= $21.8^\circ$
+?? near(deg(atan(0.4)),21.8)
+(b) [2] Write an equation for the path of drone $Q$.
+~plan The path starts at the origin, so only a slope is needed.
+>> $m = \tan 35^\circ = 0.700$ || Turn the angle into a slope. || M1
+~rule Slope and angle of a line | $\theta = 35^\circ$
+>> $y = 0.700x$ || The intercept is $0$. || A1
+~check At $x = 50$ this gives $35$ m, higher than drone $P$ at $20$ m, and $35^\circ > 21.8^\circ$.
+= $y = 0.700x$
+?? near(tan(rad(35)),0.700,0.002)
+(c) [2] Both drones are $80$ m across from the start. How much higher is $Q$?
+~plan Find both heights at $x = 80$ and subtract.
+>> $P$: $0.4 \times 80 = 32$ m, $Q$: $80\tan 35^\circ = 56.0$ m || Use the two slopes. || M1
+~rule Evaluating an expression | $x = 80$
+>> $56.0 - 32 = 24.0$ m || Subtract the heights. || A1
+>> [[plot -5 90 -5 70 | line 0.4,0 | line 0.7,0 | step 20 10 | seg 80,32 80,56 | pt 80,32 se P | pt 80,56 nw Q]] || The gap at $80$ m.
+~check The slopes differ by $0.3$, and $0.3 \times 80 = 24$.
+= $24.0$ m
+?? near(80*tan(rad(35))-32,24.0)
+@@take 5 | m10r-unit4 b: f1
+@@take 6 | m10r-unit4 b: f2
+@@frq 7 | On-level | A balloon over a road
+A balloon is $120$ m above a straight, level road. From the balloon, the angle of depression of a truck on the road is $33^\circ$.
+
+[[geo auto 300 190 | seg 0,0 200,0 | seg 0,120 184.8,0 | dash 0,120 0,0 | dash 0,120 150,120 | rt 0,0 184.8,0 0,120 | ang 0,120 150,120 184.8,0 33° | side 0,120 0,0 120 m | dot 184.8,0 | tag 184.8,0 s truck | tag 0,120 n balloon]]
+(a) [1] Write down the angle of elevation of the balloon from the truck.
+~plan The horizontal line at the balloon and the road are parallel.
+>> $33^\circ$ || The two angles are equal between parallel lines. || A1
+~rule Alternate angles | the horizontal line at the balloon and the road
+~check The third angle of the triangle is $57^\circ$, and $57^\circ + 33^\circ = 90^\circ$ at the balloon.
+= $33^\circ$
+?? 90-57==33
+(b) [2] How far is the truck from the point on the road under the balloon?
+~plan The height is opposite the angle at the truck. The distance is next to it.
+>> [[geo auto 260 180 | poly 0,0 184.8,0 0,120 | rt 0,0 184.8,0 0,120 | side 0,120 0,0 120 m | side 184.8,0 0,0 d | ang 184.8,0 0,0 0,120 33°]] || Let $d$ be the distance along the road.
+>> $\tan 33^\circ = \dfrac{120}{d}$ || Use the angle at the truck. || M1
+~rule Tangent ratio | opposite $120$, adjacent $d$
+>> $d = \dfrac{120}{\tan 33^\circ} = 185$ m || Swap $d$ and the tangent. || A1
+~check $33^\circ$ is less than $45^\circ$, so the distance must be more than the height, and $185 > 120$.
+= $185$ m
+?? near(120/tan(rad(33)),184.8)
+(c) [2] The truck moves toward the balloon and the angle of depression becomes $50^\circ$. How far did it move?
+~plan Find the new distance with the same height, then subtract.
+>> $\dfrac{120}{\tan 50^\circ} = 100.7$ m || The new distance. || M1
+~rule Tangent ratio | opposite $120$, $\theta = 50^\circ$
+>> $184.8 - 100.7 = 84.1$ m || Use the unrounded first distance. || A1
+~check A larger angle means that the truck is nearer, so the new distance is smaller.
+= $84.1$ m
+?? near(120/tan(rad(33))-120/tan(rad(50)),84.1)
+@@take 8 | m10r-unit4 b: f3
+@@take 1,5,6 | m10r-unit4 b: f7
+@@frq 2,3,8 | Multistage | A tile made of two triangles
+Two right triangles share the side $BD$. In triangle $ABD$ the right angle is at $A$ and $AB = AD = 6$ cm. In triangle $BCD$ the right angle is at $D$ and angle $C = 30^\circ$.
+
+[[geo auto 320 180 | poly 0,0 4.243,4.243 0,8.485 -14.697,0 | seg 0,0 0,8.485 | rt 0,0 -14.697,0 0,8.485 | rt 4.243,4.243 0,0 0,8.485 | side 4.243,4.243 0,0 6 cm | side 0,8.485 4.243,4.243 6 cm | ang -14.697,0 0,0 0,8.485 30° | tag 4.243,4.243 e A | tag 0,8.485 n B | tag -14.697,0 w C | tag 0,0 s D]]
+(a) [2] Find $BD$ in exact form.
+~plan Triangle $ABD$ has two equal legs, so its sides are special.
+>> $BD = 6 \times \sqrt2$ || $BD$ is the hypotenuse. || M1
+~rule 45-45-90 triangle | leg $6$
+>> $BD = 6\sqrt2$ cm || Leave the radical. || A1
+~check The square with side $6$ has this diagonal, and as a decimal $BD = 8.49$, longer than $6$.
+= $6\sqrt2$ cm
+?? 36+36==36*2
+(b) [3] Find $BC$ and $CD$ in exact form.
+~plan $BD$ is also a side of the second triangle. It faces the $30^\circ$ angle, so it is the shortest side.
+>> $BD = 6\sqrt2$ is the shortest side || It faces $30^\circ$. || M1
+~rule 30-60-90 triangle | shortest side $6\sqrt2$
+>> $BC = 2 \times 6\sqrt2 = 12\sqrt2$ cm || The hypotenuse is twice the shortest side. || A1
+>> $CD = 6\sqrt2 \times \sqrt3 = 6\sqrt6$ cm || The side that faces $60^\circ$. || A1
+~check $(6\sqrt2)^2 + (6\sqrt6)^2 = 72 + 216 = 288$, and $(12\sqrt2)^2 = 288$.
+= $BC = 12\sqrt2$ cm, $CD = 6\sqrt6$ cm
+?? 72+216==288
+(c) [3] Find the area of the whole tile in exact form.
+~plan Add the areas of the two right triangles. Their legs are now known.
+>> $\dfrac12 \times 6 \times 6 = 18$ || Triangle $ABD$. || A1
+~rule Area of a triangle | $b = 6$, $h = 6$
+>> $\dfrac12 \times 6\sqrt2 \times 6\sqrt6 = 18\sqrt{12} = 36\sqrt3$ || Triangle $BCD$. || M1
+>> $18 + 36\sqrt3$ cm$^2$ || Add the two parts. || A1
+~check As decimals, $\dfrac12 \times 8.49 \times 14.7 = 62.4$ and $36\sqrt3 = 62.4$.
+= $18 + 36\sqrt3$ cm$^2$
+?? near(0.5*6*sqrt(2)*6*sqrt(6),62.35)
+@@frq 4,6,7 | Multistage | A cable car
+A cable car goes in a straight line from $A$ to $B$. $B$ is $640$ m across from $A$ and $300$ m higher.
+
+[[geo auto 320 190 | poly 0,0 640,0 640,300 | rt 640,0 0,0 640,300 | side 640,0 0,0 640 m | side 640,300 640,0 300 m | tag 0,0 w A | tag 640,300 ne B]]
+(a) [2] Find the slope of the cable and its angle with the horizontal.
+~plan Slope is rise over run, and it is the tangent of the angle.
+>> $m = \dfrac{300}{640} = 0.469$ || Rise $300$, run $640$. || A1
+~rule Slope and angle of a line | $m = \dfrac{300}{640}$
+>> $\theta = 25.1^\circ$ || Take the inverse tangent of the unrounded slope. || A1
+~rule Inverse trigonometric ratio | $k = \dfrac{300}{640}$
+~check $\tan 25^\circ = 0.466$, very near the slope.
+= Slope $0.469$, angle $25.1^\circ$
+?? near(R(300,640),0.469,0.002) and near(deg(atan(R(300,640))),25.1)
+(b) [3] The car moves at $6$ m per second along the cable. How long does the trip take, to the nearest second?
+~plan Time needs the length of the cable, which is the hypotenuse.
+>> $\sqrt{640^2 + 300^2}$ || Use both legs. || M1
+~rule Pythagorean theorem | legs $640$ and $300$
+>> $706.8\ldots$ m || Take the square root. || A1
+>> $706.8 \div 6 = 118$ seconds || Distance divided by speed. || A1
+~check $118 \times 6 = 708$, close to the length of the cable.
+= $118$ seconds
+?? near(sqrt(640**2+300**2)/6,117.8,0.003)
+(c) [3] A viewer stands on level ground $C$, at the height of $A$, on the far side of $B$. The angle of elevation of $B$ from $C$ is $40^\circ$. Find the angle $ABC$ and the distance $AC$.
+~plan The vertical line through $B$ makes two right triangles with the same height.
+>> [[geo auto 340 140 | poly 0,0 997.5,0 640,300 | dash 640,300 640,0 | rt 640,0 0,0 640,300 | side 640,300 640,0 300 | ang 0,0 997.5,0 640,300 25.1° | ang 997.5,0 640,300 0,0 40° | tag 0,0 w A | tag 640,300 n B | tag 997.5,0 e C]] || The height belongs to both triangles.
+>> $\angle ABC = 180^\circ - 25.1^\circ - 40^\circ = 114.9^\circ$ || The angles of the large triangle. || A1
+~rule Angle sum of a triangle | two of them are $25.1^\circ$ and $40^\circ$
+>> $\dfrac{300}{\tan 40^\circ} = 357.5\ldots$ m || The base of the second triangle. || M1
+~rule Tangent ratio | opposite $300$, $\theta = 40^\circ$
+>> $AC = 640 + 357.5\ldots = 998$ m || Add the two bases. || A1
+~check The steeper side has the shorter base: $40^\circ > 25.1^\circ$ and $358 < 640$.
+= $114.9^\circ$ and $998$ m
+?? near(640+300/tan(rad(40)),997.5)

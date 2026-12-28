@@ -189,6 +189,9 @@ Sine ratio | $\sin\theta = \dfrac{\text{opposite}}{\text{hypotenuse}}$ | Right t
 Cosine ratio | $\cos\theta = \dfrac{\text{adjacent}}{\text{hypotenuse}}$ | Enlarging a right triangle stretches the adjacent side and the hypotenuse by the same factor, so their quotient does not change.
 Tangent ratio | $\tan\theta = \dfrac{\text{opposite}}{\text{adjacent}}$ | Tangent measures the steepness of a line at angle $\theta$: rise over run. Every right triangle with that angle has the same steepness.
 Inverse trigonometric ratio | if $\sin\theta = k$, then $\theta = \sin^{-1}k$, and the same for $\cos$ and $\tan$ | The inverse runs the ratio backwards: it takes the ratio of the sides and gives the acute angle that has it.
+Sine and cosine of complementary angles | $\sin\theta = \cos(90^\circ - \theta)$ | The two acute angles of a right triangle add to $90^\circ$. The side opposite one of them is the side next to the other.
+Slope and angle of a line | $m = \tan\theta$, where $\theta$ is the angle with the $x$-axis | Slope is rise over run. In the triangle under the line, that is opposite over adjacent.
+Acute angles of a right triangle | they add to $90^\circ$ | The three angles add to $180^\circ$, and the right angle takes $90^\circ$ of it.
 Pythagorean theorem | $a^2 + b^2 = c^2$, where $c$ is the hypotenuse | The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$.
 Perimeter of a rectangle | $P = 2(l + w)$ | Going once round the rectangle passes two lengths and two widths.
 Angle sum of a quadrilateral | $A + B + C + D = 360^\circ$ | One diagonal cuts the shape into two triangles, and each holds $180^\circ$.

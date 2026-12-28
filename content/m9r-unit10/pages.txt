@@ -1,0 +1,281 @@
+@@page 1 | The Pythagorean theorem | 9.03 | | Right triangles | C
+Find a side of a right triangle from the other two, and test if a triangle has a right angle.
+@@take m8r-unit7 3: m1 m2 m3
+@@take m8r-unit7 4: m1
+@@take m8r-unit7 3: f1 f2 f3
+
+@@page 2 | Special right triangles and exact values | 9.04 | 1 | Right triangles | NC
+Use the sides of $45^\circ$-$45^\circ$-$90^\circ$ and $30^\circ$-$60^\circ$-$90^\circ$ triangles to write exact lengths and ratios.
+@@take m10r-unit4 9: m1 m2 m3 m4 f1 f2 f3
+
+@@page 3 | Sine, cosine and tangent | 9.02 | 1 | Ratios | NC
+Write the three ratios of an acute angle, and connect the sine of an angle with the cosine of the other acute angle.
+@@take m10r-unit4 1: m2 m3
+@@mcq Key idea
+$\sin 25^\circ$ is equal to
+* $\cos 65^\circ$ :: $25^\circ$ and $65^\circ$ add to $90^\circ$.
+- $\cos 25^\circ$ :: These are different sides of the same triangle. ::: Kept the same angle.
+- $\sin 65^\circ$ :: The sine grows when the angle grows, so these differ. ::: Changed the angle but not the ratio.
+- $\cos 155^\circ$ :: The two angles must add to $90^\circ$, not to $180^\circ$. ::: Used $180^\circ$ in place of $90^\circ$.
+~plan Think of a right triangle with an angle of $25^\circ$. Find its other acute angle.
+>> $90^\circ - 25^\circ = 65^\circ$ || The other acute angle.
+>> $\sin 25^\circ = \cos 65^\circ$ || The side opposite $25^\circ$ is the side next to $65^\circ$.
+~rule Sine and cosine of complementary angles | $\theta = 25^\circ$
+~check In degree mode, $\sin 25$ and $\cos 65$ both show $0.4226$ on the screen.
+?? near(sin(rad(25)),0.4226) and near(cos(rad(65)),0.4226)
+@@mcq First step
+Solve $\sin(x + 10^\circ) = \cos 50^\circ$, where $x$ is acute. What do you write first?
+* $x + 10 + 50 = 90$ :: The two angles add to $90^\circ$.
+- $x + 10 = 50$ :: That is for $\sin$ and $\sin$ of the same angle. ::: Treated sine and cosine as equal.
+- $x + 10 + 50 = 180$ :: The third angle of the triangle is already $90^\circ$. ::: Used all three angles without the right angle.
+- $\sin x + \sin 10^\circ = \cos 50^\circ$ :: The sine of a sum is not the sum of the sines. ::: Split the sine.
+~plan A sine is equal to a cosine. This happens when the two angles are the acute angles of one right triangle.
+>> $(x + 10) + 50 = 90$ || The angles add to $90^\circ$.
+~rule Sine and cosine of complementary angles | the angles are $x + 10$ and $50$
+>> $x = 30$ || Subtract $60$ from both sides.
+~check $\sin 40^\circ = 0.643$ and $\cos 50^\circ = 0.643$.
+?? near(sin(rad(40)),0.643) and near(cos(rad(50)),0.643)
+@@take m10r-unit4 1: f1
+@@frq On-level | Two angles, one triangle
+In triangle $ABC$ the right angle is at $C$. $AC = 12$, $BC = 9$ and $AB = 15$.
+
+[[geo auto | poly 0,0 12,0 12,9 | rt 12,0 0,0 12,9 | side 12,0 0,0 12 | side 12,9 12,0 9 | side 0,0 12,9 15 | tag 0,0 w A | tag 12,9 ne B | tag 12,0 se C]]
+(a) [2] Write $\sin A$ and $\cos B$ as fractions in lowest terms.
+~plan Name the sides again for each angle. The side opposite $A$ is next to $B$.
+>> $\sin A = \dfrac{9}{15} = \dfrac35$ || $BC$ is opposite $A$. || A1
+~rule Sine ratio | opposite $9$, hypotenuse $15$
+>> $\cos B = \dfrac{9}{15} = \dfrac35$ || $BC$ is next to $B$. || A1
+~rule Cosine ratio | adjacent $9$, hypotenuse $15$
+~check Both ratios use the same two sides, so they must be equal.
+= $\sin A = \cos B = \dfrac35$
+?? R(9,15)==R(3,5)
+(b) [2] Explain why $\sin A = \cos B$ in every right triangle with the right angle at $C$.
+~plan Say which side the two ratios share.
+>> The side opposite $A$ is $BC$, and $BC$ is also the side next to $B$ || One side has two names. || R1
+~rule Sine and cosine of complementary angles | $B = 90^\circ - A$
+>> The hypotenuse is the same, so both ratios are $\dfrac{BC}{AB}$ || Compare the two fractions. || R1
+~check Here $\dfrac{BC}{AB} = \dfrac{9}{15}$ for both angles.
+= Both are $\dfrac{BC}{AB}$
+?? R(9,15)==R(3,5)
+(c) [2] Another acute angle has $\sin 37^\circ = \cos y^\circ$. Find $y$.
+~plan The sine of an angle is the cosine of the angle that completes $90^\circ$.
+>> $37 + y = 90$ || The two angles add to $90^\circ$. || M1
+~rule Sine and cosine of complementary angles | $\theta = 37^\circ$
+>> $y = 53$ || Subtract $37$. || A1
+~check The calculator gives $\sin 37^\circ = 0.602$ and $\cos 53^\circ = 0.602$.
+= $y = 53$
+?? near(sin(rad(37)),0.602) and near(cos(rad(53)),0.602)
+@@take m10r-unit4 1: f3
+
+@@page 4 | Slope and the angle of a line | 9.01 | 3 | Ratios | C
+Use the tangent to go between the slope of a line and the angle it makes with the $x$-axis.
+@@mcq Key idea
+A line goes up to the right and makes an angle of $\theta$ with the $x$-axis. Its slope is
+
+[[geo auto 260 170 | seg -2,0 11,0 | seg 0,0 10,6 | dash 10,0 10,6 | rt 10,0 0,0 10,6 | ang 0,0 10,0 10,6 θ | tag 5,0 s run | tag 10,3 e rise]]
+* $\tan\theta$ :: Rise over run is opposite over adjacent.
+- $\sin\theta$ :: This uses the length along the line. ::: Divided the rise by the length of the line.
+- $\cos\theta$ :: This does not use the rise at all. ::: Divided the run by the length of the line.
+- $\theta$ :: An angle in degrees is not a slope. ::: Mixed up the angle and the slope.
+~plan Look at the right triangle under the line. Match "rise" and "run" with the sides of the triangle.
+>> slope $= \dfrac{\text{rise}}{\text{run}} = \dfrac{\text{opposite}}{\text{adjacent}} = \tan\theta$ || The rise is opposite $\theta$.
+~rule Slope and angle of a line | rise is opposite, run is adjacent
+~check For $\theta = 45^\circ$ the rise equals the run, so the slope is $1$, and $\tan 45^\circ = 1$.
+?? near(tan(rad(45)),1)
+@@mcq First step
+A line has slope $\dfrac34$. How do you find its angle with the $x$-axis?
+* $\tan^{-1}\left(\dfrac34\right)$ :: The slope is the tangent, so undo the tangent.
+- $\tan\left(\dfrac34\right)$ :: This treats the slope as an angle. ::: Used tangent in the wrong direction.
+- $\sin^{-1}\left(\dfrac34\right)$ :: $4$ is the run, not the length along the line. ::: Took the run as the hypotenuse.
+- $\dfrac34 \times 90^\circ$ :: The angle does not grow in proportion to the slope. ::: Used a proportion.
+~plan You know the slope, which is the tangent of the angle. You want the angle.
+>> $\tan\theta = \dfrac34$ || Write the slope as a tangent.
+~rule Slope and angle of a line | $m = \dfrac34$
+>> $\theta = \tan^{-1}\left(\dfrac34\right) = 36.9^\circ$ || Undo the tangent.
+~rule Inverse trigonometric ratio | $k = \dfrac34$
+~check The slope is less than $1$, so the angle must be less than $45^\circ$.
+?? near(deg(atan(0.75)),36.9)
+@@mcq Common mistake
+Line $K$ makes an angle of $30^\circ$ with the $x$-axis and line $L$ makes $60^\circ$. A student says "line $L$ is twice as steep, so its slope is twice as large". What is true?
+* The slope of $L$ is three times the slope of $K$ :: $\sqrt3 \div \dfrac{1}{\sqrt3} = 3$.
+- The slope of $L$ is twice the slope of $K$ :: Doubling the angle does not double the tangent. ::: Used a proportion.
+- The slopes are equal :: Different angles give different slopes. ::: Ignored the angles.
+- The slope of $L$ is $30$ more than the slope of $K$ :: That is the difference between the angles in degrees. ::: Mixed up angle and slope.
+~plan Find both slopes with the exact values, then compare them.
+>> slope of $K$: $\tan 30^\circ = \dfrac{1}{\sqrt3}$ || Slope is the tangent of the angle.
+~rule Slope and angle of a line | $\theta = 30^\circ$
+>> slope of $L$: $\tan 60^\circ = \sqrt3$ || Do the same with $60^\circ$.
+>> $\sqrt3 \div \dfrac{1}{\sqrt3} = \sqrt3 \times \sqrt3 = 3$ || Divide the slopes.
+~check As decimals the slopes are $0.577$ and $1.732$, and $3 \times 0.577 = 1.73$.
+?? near(tan(rad(60))/tan(rad(30)),3)
+@@mcq Conclusion
+A line through the origin makes an angle of $45^\circ$ with the positive $x$-axis and goes up to the right. What is its equation?
+* $y = x$ :: The slope is $\tan 45^\circ = 1$.
+- $y = 45x$ :: $45$ is the angle, not the slope. ::: Used the angle as the slope.
+- $y = \dfrac{\sqrt2}{2}x$ :: This is $\sin 45^\circ$. ::: Used sine in place of tangent.
+- $y = x + 45$ :: This does not go through the origin. ::: Put the angle in as the intercept.
+~plan The slope comes from the tangent and the intercept is $0$.
+>> $m = \tan 45^\circ = 1$ || Turn the angle into a slope.
+~rule Slope and angle of a line | $\theta = 45^\circ$
+>> $y = 1x + 0$, or $y = x$ || The line goes through the origin.
+~check The point $(3, 3)$ is on the line, and it is as far up as it is across.
+?? near(tan(rad(45)),1)
+@@frq Basic | From slope to angle and back
+(a) [2] Find the angle between the line $y = 2x$ and the $x$-axis.
+~plan The slope is the number in front of $x$. The angle is the inverse tangent of it.
+>> $\tan\theta = 2$ || The slope is $2$. || M1
+~rule Slope and angle of a line | $m = 2$
+>> $\theta = \tan^{-1}(2) = 63.4^\circ$ || Undo the tangent. || A1
+~rule Inverse trigonometric ratio | $k = 2$
+>> [[plot -1 5 -1 7 | grid | line 2,0 | seg 0,0 3,0 | seg 3,0 3,6 | pt 3,6 e (3, 6)]] || Across $3$ and up $6$: the line is steep.
+~check The slope is more than $1$, so the angle is more than $45^\circ$.
+= $63.4^\circ$
+?? near(deg(atan(2)),63.4)
+(b) [2] A line makes an angle of $20^\circ$ with the $x$-axis and goes up to the right. Find its slope.
+~plan Now the angle is known, so use the tangent directly.
+>> $m = \tan 20^\circ$ || Slope is the tangent of the angle. || M1
+~rule Slope and angle of a line | $\theta = 20^\circ$
+>> $m = 0.364$ || Use degree mode. || A1
+~check The inverse gives back the angle: $\tan^{-1}(0.364) = 20.0^\circ$.
+= $0.364$
+?? near(tan(rad(20)),0.364,0.002)
+@@frq On-level | A line through two points
+A line goes through $A(1, 2)$ and $B(6, 5)$.
+
+[[plot -1 8 -1 7 | grid | line 0.6,1.4 | pt 1,2 nw A | pt 6,5 nw B]]
+(a) [2] Find the slope of the line.
+~plan Compare how far you go up with how far you go across between the points.
+>> slope $= \dfrac{5 - 2}{6 - 1}$ || Up $3$ and across $5$. || M1
+~rule Slope | $(1, 2)$ and $(6, 5)$
+>> $= \dfrac35 = 0.6$ || Subtract, then divide. || A1
+~check Starting at $A$, five steps of $0.6$ go up $3$, from $2$ to $5$.
+= $0.6$
+?? R(3,5)==R(6,10)
+(b) [2] Find the angle that the line makes with the $x$-axis.
+~plan The slope is the tangent of the angle.
+>> $\tan\theta = 0.6$ || Use the slope from (a). || M1
+~rule Slope and angle of a line | $m = 0.6$
+>> $\theta = 31.0^\circ$ || Take the inverse tangent. || A1
+~rule Inverse trigonometric ratio | $k = 0.6$
+>> [[plot -1 8 -1 7 | grid | line 0.6,1.4 | seg 1,2 6,2 | seg 6,2 6,5 | pt 1,2 nw A | pt 6,5 nw B | tag 3.5,2 s 5 | tag 6,3.5 e 3]] || The angle at $A$ in this triangle is the angle of the line.
+~check $\tan 31^\circ = 0.601$, close to the slope.
+= $31.0^\circ$
+?? near(deg(atan(0.6)),31.0,0.002)
+(c) [2] A steeper line goes through $A$ and makes an angle of $60^\circ$ with the $x$-axis. Find its slope in exact form, and say how high it is when $x = 6$.
+~plan The exact tangent of $60^\circ$ comes from the $30^\circ$-$60^\circ$-$90^\circ$ triangle. Then go across $5$ from $A$.
+>> $m = \tan 60^\circ = \sqrt3$ || Use the exact value. || A1
+~rule Slope and angle of a line | $\theta = 60^\circ$
+>> $y = 2 + 5\sqrt3 \approx 10.7$ || Start at $2$ and go up $5$ times the slope. || A1
+~check The rise is $10.7 - 2 = 8.7$, and $8.7 \div 5 = 1.74$, close to $\sqrt3$.
+= Slope $\sqrt3$, height $2 + 5\sqrt3 \approx 10.7$
+?? near(2+5*sqrt(3),10.66)
+@@frq Advanced | A road sign
+A road sign says "$12\%$". This means that the road goes up $12$ m for every $100$ m across.
+
+[[geo auto 320 110 | poly 0,0 100,0 100,18 | rt 100,0 0,0 100,18 | side 100,0 0,0 100 m | side 100,18 100,0 12 m | tag 50,-14 s Not to scale]]
+(a) [2] Find the angle of the road with the horizontal.
+~plan "Up $12$ for $100$ across" is a slope.
+>> $\tan\theta = \dfrac{12}{100}$ || Rise over run. || M1
+~rule Slope and angle of a line | $m = 0.12$
+>> $\theta = 6.84^\circ$ || Take the inverse tangent. || A1
+~rule Inverse trigonometric ratio | $k = 0.12$
+~check The slope is small, so a small angle makes sense: $\tan 6.84^\circ = 0.120$.
+= $6.84^\circ$
+?? near(deg(atan(0.12)),6.84)
+(b) [3] A cyclist rides $1.5$ km along this road. How many meters higher is the cyclist at the end?
+~plan The $1.5$ km are along the road. This is the hypotenuse, not the run.
+>> $1.5$ km $= 1500$ m || Work in meters. || M1
+>> [[geo auto 320 130 | poly 0,0 100,0 100,30 | rt 100,0 0,0 100,30 | side 0,0 100,30 1500 m | side 100,30 100,0 h | ang 0,0 100,0 100,30 6.84°]] || Let $h$ be the height gained. The angle is drawn larger.
+>> $\sin 6.84\ldots^\circ = \dfrac{h}{1500}$ || The height is opposite the angle. || M1
+~rule Sine ratio | opposite $h$, hypotenuse $1500$
+>> $h = 179$ m || Multiply by $1500$. || A1
+~check For $1500$ m across, the rise would be $0.12 \times 1500 = 180$ m. Along the road it is a little less.
+= $179$ m
+?? near(1500*sin(atan(0.12)),178.7,0.002)
+(c) [2] Is a $100\%$ road vertical? Explain.
+~plan Turn $100\%$ into a rise and a run.
+>> $100\%$ means up $100$ m for $100$ m across, so $\tan\theta = 1$ || The rise equals the run. || M1
+~rule Slope and angle of a line | $m = 1$
+>> $\theta = 45^\circ$, so the road is not vertical || A vertical road has a run of $0$. || A1
+~check The triangle has two equal legs, so both acute angles are $45^\circ$.
+= No, the angle is $45^\circ$
+?? near(deg(atan(1)),45)
+
+@@page 5 | Missing sides | 9.05 | 3 | Sides and angles | C
+Choose sine, cosine or tangent from the sides you know and want, then find a side.
+@@take m10r-unit4 2: m1 m2 m3
+@@mcq Conclusion
+In a right triangle one angle is $50^\circ$ and the hypotenuse is $20$ cm. A student finds that the side next to the angle is $26.1$ cm. How do you know that this is wrong?
+
+[[geo auto | poly 0,0 12.86,0 12.86,15.32 | rt 12.86,0 0,0 12.86,15.32 | side 12.86,0 0,0 x | side 0,0 12.86,15.32 20 cm | ang 0,0 12.86,0 12.86,15.32 50°]]
+* A leg cannot be longer than the hypotenuse :: $26.1 > 20$, so no triangle fits.
+- The answer must be a whole number :: Most lengths from trigonometry are not whole numbers. ::: Expected a "nice" answer.
+- The side must be $10$ cm :: That is true only for an angle of $60^\circ$. ::: Used a special triangle.
+- The side must be longer than the other leg :: The angle is more than $45^\circ$, so the side next to it is the shorter leg. ::: Compared the legs the wrong way round.
+~plan Compare the answer with the longest side of a right triangle.
+>> $26.1 > 20$ || The hypotenuse is always the longest side.
+>> $x = 20\cos 50^\circ = 12.9$ cm || The correct side.
+~rule Cosine ratio | adjacent $x$, hypotenuse $20$
+~check $12.9 < 20$. The student multiplied by $\dfrac{1}{\cos 40^\circ}$, a number greater than $1$.
+?? near(20*cos(rad(50)),12.86) and near(20/cos(rad(40)),26.1)
+@@take m10r-unit4 2: f1 f2 f3
+
+@@page 6 | Missing angles | 9.06 | 5 | Sides and angles | C
+Use an inverse ratio to find an angle, and find all the sides and angles of a right triangle.
+@@take m10r-unit4 3: m1 m2 m3
+@@mcq First step
+You know both legs of a right triangle, $6$ and $11$. You want all the other sides and angles. Which plan works?
+* Hypotenuse with the Pythagorean theorem, one angle with $\tan^{-1}$, the other from $90^\circ$ :: Each step uses values that you have.
+- All three angles from $180^\circ \div 3$ :: The angles are equal only in an equilateral triangle. ::: Assumed equal angles.
+- One angle with $\sin^{-1}\left(\dfrac{6}{11}\right)$ :: $11$ is a leg, not the hypotenuse. ::: Took the longer leg as the hypotenuse.
+- Hypotenuse from $6 + 11$ :: The straight path is shorter than the two legs together. ::: Added the legs.
+~plan List what is missing: the hypotenuse and two acute angles. Choose a rule for each.
+>> $\sqrt{6^2 + 11^2} = \sqrt{157} = 12.5$ || Both legs are known.
+~rule Pythagorean theorem | $a = 6$, $b = 11$
+>> $\tan^{-1}\left(\dfrac{6}{11}\right) = 28.6^\circ$ || The angle that faces the leg of length $6$.
+~rule Inverse trigonometric ratio | $k = \dfrac{6}{11}$
+>> $90^\circ - 28.6^\circ = 61.4^\circ$ || The last angle.
+~rule Acute angles of a right triangle | one of them is $28.6^\circ$
+~check The longer leg, $11$, faces the larger angle, $61.4^\circ$.
+?? near(sqrt(157),12.53) and near(deg(atan(R(6,11))),28.6)
+@@take m10r-unit4 3: f1 f2 f3
+
+@@page 7 | Elevation and depression | 9.07 | 5,6 | Applications | C
+Draw the triangle in a real situation, mark the angle from the horizontal and solve.
+@@take m10r-unit4 5: m1 m2 m3
+@@mcq Conclusion
+You walk toward a tower on level ground. What happens to the angle of elevation of its top?
+
+[[geo auto 280 170 | seg 0,0 20,0 | bold 20,0 20,10 | seg 0,0 20,10 | dash 12,0 20,10 | tag 0,0 s far | tag 12,0 s near]]
+* It gets larger :: The height stays the same and the distance gets smaller, so the tangent grows.
+- It gets smaller :: The top looks higher when you are closer. ::: Reversed the change.
+- It stays the same :: Only the height of the tower stays the same. ::: Mixed up the height and the angle.
+- It doubles when the distance is halved :: The tangent doubles, not the angle. ::: Used a proportion for the angle.
+~plan Write the tangent of the angle with the height and the distance. See which number changes.
+>> $\tan\theta = \dfrac{\text{height}}{\text{distance}}$ || The height does not change.
+~rule Tangent ratio | opposite: height, adjacent: distance
+>> A smaller distance gives a larger $\tan\theta$ and a larger $\theta$ || Divide by a smaller number.
+~check For a height of $10$ m, the angle is $26.6^\circ$ from $20$ m away and $51.3^\circ$ from $8$ m away.
+?? near(deg(atan(0.5)),26.6) and near(deg(atan(1.25)),51.3)
+@@take m10r-unit4 5: f1 f2 f3
+
+@@page 8 | Two or more right triangles | 9.07 | 7 | Applications | C
+Split a figure into right triangles, find a side that they share, and use it in the next triangle.
+@@take m10r-unit4 6: m1 m2
+@@take m10r-unit4 4: m1
+@@mcq Conclusion
+Two right triangles share the height $h$. In one, $h = 8\tan 50^\circ$. The other has $h$ opposite an angle of $35^\circ$. How do you find its base $b$?
+
+[[geo auto 300 180 | poly 0,0 21.62,0 8,9.534 | dash 8,9.534 8,0 | rt 8,0 21.62,0 8,9.534 | side 8,0 0,0 8 | side 21.62,0 8,0 b | tag 8,4 e h | ang 0,0 21.62,0 8,9.534 50° | ang 21.62,0 8,9.534 0,0 35°]]
+* $b = \dfrac{8\tan 50^\circ}{\tan 35^\circ}$ :: $\tan 35^\circ = \dfrac hb$, so $b = \dfrac{h}{\tan 35^\circ}$.
+- $b = 8\tan 50^\circ \times \tan 35^\circ$ :: This multiplies by the tangent, but $b$ is at the bottom of the ratio. ::: Solved for the unknown in the wrong way.
+- $b = \dfrac{8\tan 50^\circ}{\sin 35^\circ}$ :: This is the sloping side. ::: Used sine, so found the hypotenuse.
+- $b = 8$ :: The two bases are equal only if the angles are equal. ::: Assumed that the height cuts the base in half.
+~plan Use the height, which belongs to both triangles, as the bridge.
+>> $\tan 35^\circ = \dfrac{h}{b}$ || In the second triangle $h$ is opposite and $b$ is adjacent.
+~rule Tangent ratio | opposite $h$, adjacent $b$
+>> $b = \dfrac{h}{\tan 35^\circ} = \dfrac{8\tan 50^\circ}{\tan 35^\circ} = 13.6$ || Put in the exact form of $h$.
+~check The smaller angle needs the longer base, and $13.6 > 8$.
+?? near(8*tan(rad(50))/tan(rad(35)),13.6)
+@@take m10r-unit4 4: f1
+@@take m10r-unit4 6: f1=On-level f3

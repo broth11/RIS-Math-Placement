@@ -116,3 +116,4 @@ Rule: no question may rely on another. Every question stem on the site was read,
 | 2026-12-28 | Math 9 Regular Unit 7 (for Math 10 Regular): calculator graphs, regression, piecewise functions | 93 | Many questions shared with Math 9 Accelerated and AP Statistics units through `@@take` |
 | 2026-12-28 | Math 9 Regular Unit 8 (for Math 10 Regular): univariate statistics | 126 | New rules for frequency tables, mid-interval values, cumulative frequency and the standard deviation $\sigma$; sample standard deviation stays in the AP Statistics units |
 | 2026-12-28 | Math 9 Regular Unit 9, Probability (new unit) | 105 | Plan, named rules and a second check in every solution; many questions shared with the Math 10 Regular and AP Statistics units |
+| 2026-12-28 | Math 9 Regular Unit 10, Right Angle Trigonometry (new unit) | 94 | Plan, named rules and a second check in every solution; two new rules (sine and cosine of complementary angles, slope and angle of a line) |

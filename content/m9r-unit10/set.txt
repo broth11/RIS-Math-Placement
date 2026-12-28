@@ -1,0 +1,196 @@
+@@mcq 1 | Common mistake
+A right triangle has a hypotenuse of $10$ cm and one leg of $4$ cm. What is the other leg?
+
+[[geo auto | poly 0,0 9.165,0 9.165,4 | rt 9.165,0 0,0 9.165,4 | side 9.165,0 0,0 x | side 9.165,4 9.165,0 4 cm | side 0,0 9.165,4 10 cm]]
+* $\sqrt{84}$ cm :: $10^2 - 4^2 = 84$.
+- $\sqrt{116}$ cm :: This is longer than the hypotenuse. ::: Added the squares in place of subtracting.
+- $6$ cm :: The squares are subtracted, not the lengths. ::: Subtracted before squaring.
+- $84$ cm :: Take the square root at the end. ::: Stopped at the square.
+~plan The hypotenuse is known, so subtract the squares.
+>> $x^2 + 4^2 = 10^2$ || The longest side stands alone.
+~rule Pythagorean theorem | $c = 10$, one leg $4$
+>> $x = \sqrt{100 - 16} = \sqrt{84}$ || Subtract $16$ and take the root.
+~check $\sqrt{84} \approx 9.17$, which is shorter than $10$.
+?? 100-16==84 and near(sqrt(84),9.17)
+@@take 2 | m10r-unit4 a: m9
+@@mcq 3 | Key idea
+In a right triangle with acute angles $P$ and $Q$, $\cos P = 0.28$. Which value do you also know at once?
+* $\sin Q = 0.28$ :: The side next to $P$ is opposite $Q$.
+- $\sin P = 0.28$ :: The sine and cosine of $P$ use different legs. ::: Kept the same angle.
+- $\cos Q = 0.28$ :: Then $P$ and $Q$ would be equal. ::: Changed the angle but not the ratio.
+- $\tan Q = 0.28$ :: The tangent does not use the hypotenuse. ::: Mixed up the ratios.
+~plan The leg next to $P$ has another name when you look from $Q$.
+>> $P + Q = 90^\circ$ || They are the two acute angles.
+~rule Acute angles of a right triangle | $P$ and $Q$
+>> $\sin Q = \cos P = 0.28$ || Same leg, same hypotenuse.
+~rule Sine and cosine of complementary angles | $\theta = Q$
+~check $P = \cos^{-1}(0.28) = 73.7^\circ$ and $Q = 16.3^\circ$, and $\sin 16.3^\circ = 0.28$.
+?? near(sin(acos(0.28)-pi/2)*-1,0.28)
+@@mcq 4 | First step
+A line makes an angle of $25^\circ$ with the $x$-axis and goes up to the right. It crosses the $y$-axis at $3$. What is its equation?
+* $y = (\tan 25^\circ)x + 3$ :: The slope is the tangent of the angle.
+- $y = 25x + 3$ :: An angle in degrees is not a slope. ::: Used the angle as the slope.
+- $y = (\sin 25^\circ)x + 3$ :: Slope is rise over run, not rise over length. ::: Chose the wrong ratio.
+- $y = (\tan^{-1} 25)x + 3$ :: The inverse tangent goes from a slope to an angle. ::: Used the inverse the wrong way.
+~plan You need a slope and an intercept. The intercept is given.
+>> $m = \tan 25^\circ$ || Turn the angle into a slope.
+~rule Slope and angle of a line | $\theta = 25^\circ$
+>> $y = (\tan 25^\circ)x + 3$ || Put in the slope and the intercept.
+~rule Slope-intercept form | $b = 3$
+~check $\tan 25^\circ = 0.466$, a slope less than $1$ for an angle less than $45^\circ$.
+?? near(tan(rad(25)),0.466,0.002)
+@@take 5,6 | m10r-unit4 a: m2 m3
+@@take 7 | m10r-unit4 a: m4
+@@take 8 | m10r-unit4 a: m6
+@@frq 1 | On-level | A shortcut through a field
+Nok walks $90$ m along one side of a rectangular field and then $56$ m along the next side. Pim walks straight across the field to the same corner.
+
+[[geo auto | poly 0,0 90,0 90,56 0,56 | dash 0,0 90,56 | side 90,0 0,0 90 m | side 90,56 90,0 56 m]]
+(a) [2] How far does Pim walk?
+~plan The two sides of the field and the diagonal make a right triangle.
+>> $\sqrt{90^2 + 56^2}$ || The diagonal is the hypotenuse. || M1
+~rule Pythagorean theorem | legs $90$ and $56$
+>> $\sqrt{11236} = 106$ m || Take the square root. || A1
+~check $106$ is longer than $90$ and shorter than $90 + 56 = 146$.
+= $106$ m
+?? 90**2+56**2==106**2
+(b) [1] How much shorter is Pim's walk?
+~plan Compare the two paths.
+>> $(90 + 56) - 106 = 40$ m || Nok walks $146$ m. || A1
+~skip rule: a comparison of two lengths
+~check $106 + 40 = 146$.
+= $40$ m
+?? 90+56-106==40
+(c) [2] A triangular flower bed has sides $20$ m, $48$ m and $53$ m. Does it have a right angle? Give a reason.
+~plan Test the longest side against the other two.
+>> $20^2 + 48^2 = 2704$ and $53^2 = 2809$ || Square all three sides. || M1
+~rule Pythagorean converse | $c = 53$
+>> The two values are different, so there is no right angle || Compare. || A1
+~check A right triangle with legs $20$ and $48$ has a hypotenuse of $\sqrt{2704} = 52$, not $53$.
+= No, because $2704 \neq 2809$
+?? 20**2+48**2==52**2
+@@take 2 | m10r-unit4 a: f9
+@@frq 3 | On-level | One ratio gives the others
+In a right triangle, $\theta$ is an acute angle with $\tan\theta = \dfrac{20}{21}$.
+(a) [3] Find $\sin\theta$ and $\cos\theta$ as fractions.
+~plan Draw a triangle with opposite side $20$ and adjacent side $21$. The third side gives the other ratios.
+>> [[geo auto | poly 0,0 21,0 21,20 | rt 21,0 0,0 21,20 | side 21,0 0,0 21 | side 21,20 21,0 20 | side 0,0 21,20 29 | ang 0,0 21,0 21,20 θ]] || Tangent gives the two legs.
+>> $\sqrt{20^2 + 21^2} = \sqrt{841} = 29$ || Find the hypotenuse. || M1
+~rule Pythagorean theorem | legs $20$ and $21$
+>> $\sin\theta = \dfrac{20}{29}$ || Opposite over hypotenuse. || A1
+~rule Sine ratio | opposite $20$, hypotenuse $29$
+>> $\cos\theta = \dfrac{21}{29}$ || Adjacent over hypotenuse. || A1
+~rule Cosine ratio | adjacent $21$, hypotenuse $29$
+~check Dividing gives back the tangent: $\dfrac{20}{29} \div \dfrac{21}{29} = \dfrac{20}{21}$.
+= $\sin\theta = \dfrac{20}{29}$, $\cos\theta = \dfrac{21}{29}$
+?? 20**2+21**2==29**2
+(b) [2] Without a calculator, write $\cos(90^\circ - \theta)$ and $\tan(90^\circ - \theta)$.
+~plan $90^\circ - \theta$ is the other acute angle. For it, the two legs change places.
+>> $\cos(90^\circ - \theta) = \sin\theta = \dfrac{20}{29}$ || The leg $20$ is next to the other angle. || A1
+~rule Sine and cosine of complementary angles | $\sin\theta = \dfrac{20}{29}$
+>> $\tan(90^\circ - \theta) = \dfrac{21}{20}$ || Now $21$ is opposite and $20$ is adjacent. || A1
+~rule Tangent ratio | opposite $21$, adjacent $20$
+~check $\theta = 43.6^\circ$ and the other angle is $46.4^\circ$, a little more than $45^\circ$, so its tangent is a little more than $1$.
+= $\dfrac{20}{29}$ and $\dfrac{21}{20}$
+?? near(tan(pi/2-atan(R(20,21))),1.05)
+@@frq 4 | On-level | A ramp on a graph
+The straight line $y = \dfrac{1}{4}x + 1$ shows the side view of a ramp. $x$ and $y$ are in meters.
+
+[[plot -1 9 -1 5 | grid | line 0.25,1 | xl x | yl y]]
+(a) [2] Find the angle between the ramp and the horizontal.
+~plan Read the slope from the equation. It is the tangent of the angle.
+>> $\tan\theta = \dfrac14$ || The number in front of $x$. || M1
+~rule Slope and angle of a line | $m = \dfrac14$
+>> $\theta = 14.0^\circ$ || Take the inverse tangent. || A1
+~rule Inverse trigonometric ratio | $k = 0.25$
+~check $\tan 14^\circ = 0.249$, almost exactly $\dfrac14$.
+= $14.0^\circ$
+?? near(deg(atan(0.25)),14.04)
+(b) [2] Another ramp starts at the same point and makes an angle of $10^\circ$ with the horizontal. Write its equation.
+~plan The new slope is the tangent of $10^\circ$. The start is still at height $1$.
+>> $m = \tan 10^\circ = 0.176$ || Use degree mode. || M1
+~rule Slope and angle of a line | $\theta = 10^\circ$
+>> $y = 0.176x + 1$ || Keep the intercept. || A1
+~rule Slope-intercept form | $m = 0.176$, $b = 1$
+~check A smaller angle gives a smaller slope, and $0.176 < 0.25$.
+= $y = 0.176x + 1$
+?? near(tan(rad(10)),0.176,0.003)
+(c) [1] How high is the new ramp when $x = 8$?
+~plan Put $x = 8$ in the new equation.
+>> $y = 0.176 \times 8 + 1 = 2.41$ m || Multiply first, then add $1$. || A1
+~rule Evaluating an expression | $x = 8$
+~check The first ramp is at $\dfrac14 \times 8 + 1 = 3$ m there, and the new one is lower.
+= $2.41$ m
+?? near(8*tan(rad(10))+1,2.41)
+@@take 5 | m10r-unit4 a: f1
+@@take 6 | m10r-unit4 a: f2
+@@take 7 | m10r-unit4 b: f4
+@@take 8 | m10r-unit4 a: f3
+@@take 1,5,6 | m10r-unit4 a: f7
+@@frq 2,3,8 | Multistage | A trapezoid with exact sides
+In trapezoid $ABCD$, $AB$ is parallel to $DC$. $DC = 6$ cm, $AD = 8$ cm, angle $A = 60^\circ$ and angle $B = 45^\circ$.
+
+[[geo auto 320 180 | poly 0,0 16.93,0 10,6.93 4,6.93 | dash 4,6.93 4,0 | dash 10,6.93 10,0 | rt 4,0 0,0 4,6.93 | rt 10,0 16.93,0 10,6.93 | side 4,6.93 10,6.93 6 cm | side 0,0 4,6.93 8 cm | ang 0,0 16.93,0 4,6.93 60° | ang 16.93,0 10,6.93 0,0 45° | tag 0,0 w A | tag 16.93,0 e B | tag 10,6.93 ne C | tag 4,6.93 nw D]]
+(a) [2] Show that the height of the trapezoid is $4\sqrt3$ cm.
+~plan The left triangle has a $60^\circ$ angle and a hypotenuse of $8$. Use its exact sides.
+>> The sides are $4$, $4\sqrt3$ and $8$ || The hypotenuse is twice the shortest side. || M1
+~rule 30-60-90 triangle | $2k = 8$, so $k = 4$
+>> The height faces $60^\circ$, so it is $4\sqrt3$ || The longer leg. || A1
+~check $4^2 + (4\sqrt3)^2 = 16 + 48 = 64 = 8^2$.
+= $4\sqrt3$ cm
+?? 16+48==64
+(b) [3] Find $AB$ in exact form.
+~plan $AB$ has three parts: under the left triangle, under $DC$ and under the right triangle.
+>> left part: $4$ cm || The shorter leg of the first triangle. || A1
+>> right part: $4\sqrt3$ cm || The angle is $45^\circ$, so its two legs are equal. || M1
+~rule 45-45-90 triangle | leg $4\sqrt3$
+>> $AB = 4 + 6 + 4\sqrt3 = 10 + 4\sqrt3$ || Add the three parts. || A1
+~check As a decimal, $10 + 4\sqrt3 = 16.9$ cm, longer than $DC = 6$ cm, as in the diagram.
+= $10 + 4\sqrt3$ cm
+?? near(10+4*sqrt(3),16.93)
+(c) [2] Find $BC$ in simplest radical form.
+~plan $BC$ is the hypotenuse of the triangle with two equal legs.
+>> $BC = 4\sqrt3 \times \sqrt2$ || Multiply a leg by $\sqrt2$. || M1
+~rule 45-45-90 triangle | leg $4\sqrt3$
+>> $BC = 4\sqrt6$ || Multiply the radicals. || A1
+~check $BC^2 = 16 \times 6 = 96$ and the two legs give $48 + 48 = 96$.
+= $4\sqrt6$ cm
+?? 16*6==48+48
+(d) [1] Write $\sin A - \cos(90^\circ - A)$ without working out any ratio.
+~plan Look at the two ratios. Their angles add to $90^\circ$.
+>> $\sin A = \cos(90^\circ - A)$, so the difference is $0$ || The two ratios are equal. || A1
+~rule Sine and cosine of complementary angles | $\theta = A$
+~check $\sin 60^\circ$ and $\cos 30^\circ$ are both $\dfrac{\sqrt3}{2}$.
+= $0$
+?? near(sin(rad(60)),0.866) and near(cos(rad(30)),0.866)
+@@frq 4,6,7 | Multistage | A hill path
+A straight path goes up a hill. On a map with a grid in meters, the foot of the path is at $F(0, 0)$ and the top is at $T(240, 70)$, where the second number is the height.
+
+[[geo auto 320 140 | poly 0,0 240,0 240,70 | rt 240,0 0,0 240,70 | tag 0,0 w F | tag 240,70 ne T | side 240,0 0,0 240 m | side 240,70 240,0 70 m]]
+(a) [2] Find the angle of elevation of $T$ from $F$.
+~plan The slope of the path is the tangent of the angle.
+>> $\tan\theta = \dfrac{70}{240}$ || Rise over run. || M1
+~rule Slope and angle of a line | $m = \dfrac{70}{240}$
+>> $\theta = 16.3^\circ$ || Take the inverse tangent. || A1
+~rule Inverse trigonometric ratio | $k = \dfrac{7}{24}$
+~check The path is much longer across than up, so the angle is small.
+= $16.3^\circ$
+?? near(deg(atan(R(7,24))),16.26,0.004)
+(b) [2] Find the length of the path.
+~plan Both legs are exact, so do not use the rounded angle.
+>> $\sqrt{240^2 + 70^2}$ || The path is the hypotenuse. || M1
+~rule Pythagorean theorem | legs $240$ and $70$
+>> $250$ m || Take the square root of $62500$. || A1
+~check With the angle, $\dfrac{70}{\sin 16.26^\circ} = 250$.
+= $250$ m
+?? 240**2+70**2==250**2
+(c) [3] From $T$, the angle of depression of a hut on the other side of the hill is $22^\circ$. The hut is at the same height as $F$. How far is the hut from $F$, in a straight line?
+~plan The height of $70$ m belongs to a second right triangle. Find its base and add.
+>> [[geo auto 340 130 | poly 0,0 413.3,0 240,70 | dash 240,70 240,0 | dash 240,70 400,70 | rt 240,0 0,0 240,70 | ang 240,70 400,70 413.3,0 22° | side 413.3,0 240,0 b | tag 0,0 w F | tag 240,70 n T | tag 413.3,0 s hut]] || The angle of depression is measured from the horizontal.
+>> $\tan 22^\circ = \dfrac{70}{b}$ || Let $b$ be the base of the second triangle. || M1
+~rule Tangent ratio | opposite $70$, adjacent $b$
+>> $b = \dfrac{70}{\tan 22^\circ} = 173.2\ldots$ m || Swap $b$ and $\tan 22^\circ$. || A1
+>> $240 + 173.2\ldots = 413$ m || Add the two bases. || A1
+~check The second side is steeper than the first, so its base is shorter: $173 < 240$.
+= $413$ m
+?? near(240+70/tan(rad(22)),413.3)
