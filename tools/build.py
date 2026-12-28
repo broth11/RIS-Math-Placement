@@ -22,6 +22,7 @@ UNITS = {
     "r6": ("m9r-unit6", 6, "Quadratic Functions"),
     "r7": ("m9r-unit7", 7, "Calculator Graphs, Regression and Piecewise Functions"),
     "r8": ("m9r-unit8", 8, "Univariate Statistics"),
+    "r9": ("m9r-unit9", 9, "Probability"),
     # Math 8 Regular (e) and Math 8 Accelerated (f): practice for students entering Math 9.
     "e1": ("m8r-unit1", 1, "Equations"),
     "e2": ("m8r-unit2", 2, "Transformations"),

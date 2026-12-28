@@ -1,0 +1,142 @@
+@@take 1 | m10r-unit8 b: m1
+@@take 2 | m10r-unit8 b: m5
+@@mcq 3 | Conclusion
+The table shows how $64$ workers eat lunch.
+| ¦ Brings food ¦ Buys food ¦ Total
+| Office ¦ $14$ ¦ $26$ ¦ $40$
+| Shop ¦ $15$ ¦ $9$ ¦ $24$
+| Total ¦ $29$ ¦ $35$ ¦ $64$
+What does the fraction $\dfrac{9}{64}$ show?
+* The probability that a random worker is from the shop and buys food :: $9$ workers are in both groups, out of all $64$.
+- The probability that a shop worker buys food :: That is $\dfrac{9}{24}$. ::: Used the whole table for one row.
+- The probability that a worker who buys food is from the shop :: That is $\dfrac{9}{35}$. ::: Used the whole table for one column.
+- The probability that a worker is from the shop or buys food :: That needs three cells, $\dfrac{50}{64}$. ::: Mixed up "and" and "or".
+~plan The bottom number tells which group you choose from. The top number tells which cells you count.
+>> $64$ is every worker || So the choice is from the whole table.
+>> $9$ is the cell "shop" and "buys food" || One cell means "and".
+~rule Probability | $9$ of $64$ workers
+~check The four cells $14 + 26 + 15 + 9$ add to $64$.
+?? 14+26+15+9==64 and 24+35-9==50
+@@take 4 | aps-unit5 b: m2
+@@take 5 | aps-unit5 b: m3
+@@take 6 | aps-unit5 b: m5
+@@take 7 | aps-unit5 b: m6
+@@take 8 | aps-unit5 b: m4
+@@mcq 9 | Common mistake
+A bag has red and blue counters. $P(\text{red}) = 3 \times P(\text{blue})$. A student says $P(\text{blue}) = \dfrac13$. What is $P(\text{blue})$?
+* $\dfrac14$ :: If $P(\text{blue}) = b$, then $3b + b = 1$.
+- $\dfrac13$ :: Then $P(\text{red}) = 1$, and the total is more than $1$. ::: Compared red with blue only.
+- $\dfrac34$ :: This is $P(\text{red})$. ::: Found the other color.
+- $\dfrac12$ :: Then the two colors would be equally likely. ::: Thought that two colors always share equally.
+~plan Let $b$ be $P(\text{blue})$. Write the other probability with $b$ too.
+>> $3b + b = 1$ || A counter is red or blue.
+~rule Probabilities add to one | red $3b$, blue $b$
+>> $b = \dfrac14$ || Divide by $4$.
+~check $\dfrac34$ is three times $\dfrac14$, and together they make $1$.
+?? 3*R(1,4)+R(1,4)==1
+@@take 1 | m10r-unit8 b: f1
+@@take 2 | m10r-unit8 b: f5
+@@frq 3 | On-level | Rain and the bus
+For $60$ days, Tan writes down if it rains and if the bus is late.
+| ¦ Late ¦ On time ¦ Total
+| Rain ¦ $15$ ¦ $9$ ¦ ?
+| No rain ¦ ? ¦ $30$ ¦ ?
+| Total ¦ ? ¦ ? ¦ $60$
+(a) [3] Complete the table.
+~plan Start with the row or column that has only one gap.
+>> Rain total: $15 + 9 = 24$, on time total: $9 + 30 = 39$ || Add across and down. || A1
+~rule Two-way table totals | rain row and "on time" column
+>> No rain total: $60 - 24 = 36$, so the missing cell is $36 - 30 = 6$ || Use the total of $60$ days. || A1
+>> Late total: $15 + 6 = 21$ || Add down. || A1
+~check The last row and the last column both add to $60$ days: $21 + 39$ and $24 + 36$.
+= Rain: $15, 9, 24$. No rain: $6, 30, 36$. Total: $21, 39, 60$
+?? 21+39==60 and 24+36==60
+(b) [2] A day is chosen at random. Find $P(\text{rain} \cap \text{late})$ and $P(\text{late}')$.
+~plan One is a single cell. The other is a column total.
+>> $\dfrac{15}{60} = 0.25$ || Cell "rain" and "late". || A1
+~rule Probability | $15$ of $60$ days
+>> $\dfrac{39}{60} = 0.65$ || "Not late" is the "on time" column. || A1
+~rule Complement rule | $1 - \dfrac{21}{60}$
+~check $P(\text{late}) = \dfrac{21}{60} = 0.35$, and $1 - 0.35 = 0.65$.
+= $0.25$ and $0.65$
+?? R(15,60)==R(1,4) and R(39,60)==R(65,100)
+(c) [2] Find $P(\text{rain} \cup \text{late})$.
+~plan Take the days with rain, late or both, and count each day once.
+>> $15 + 9 + 6 = 30$ || Three cells. || M1
+~rule Size of a union | $24 + 21 - 15 = 30$
+>> $\dfrac{30}{60} = 0.5$ || Divide by all days. || A1
+~check The other half is the $30$ days with no rain and the bus on time.
+= $0.5$
+?? 24+21-15==30
+@@take 4 | aps-unit5 b: f2
+@@take 5 | aps-unit5 b: f3
+@@take 6 | m10r-unit8 b: f10
+@@take 7 | aps-unit5 b: f6
+@@take 8 | aps-unit5 b: f4
+@@frq 9 | On-level | A Venn diagram with letters
+The Venn diagram shows the probabilities for two events $A$ and $B$.
+
+[[venn A B | 2k | 0.15 | k | 0.25]]
+(a) [2] Find $k$.
+~plan The four regions cover everything that can happen.
+>> $2k + 0.15 + k + 0.25 = 1$ || Add the four regions. || M1
+~rule Probabilities add to one | four regions
+>> $3k = 0.6$, so $k = 0.2$ || Subtract $0.4$ and divide by $3$. || A1
+~check With $k = 0.2$ the regions are $0.4$, $0.15$, $0.2$ and $0.25$, which add to $1$.
+= $k = 0.2$
+?? near(0.4+0.15+0.2+0.25,1)
+(b) [2] Find $P(A)$ and $P(B)$.
+~plan Each circle has two regions.
+>> $P(A) = 0.4 + 0.15 = 0.55$ || Add the overlap to the left part. || A1
+~rule Regions of a Venn diagram | the circle $A$ is $2k$ and the overlap
+>> $P(B) = 0.2 + 0.15 = 0.35$ || Add the overlap to the right part. || A1
+~check $0.55 + 0.35 - 0.15 = 0.75$, and outside both is $0.25$.
+= $P(A) = 0.55$, $P(B) = 0.35$
+?? near(0.55+0.35-0.15,0.75)
+(c) [2] Are $A$ and $B$ independent? Show your reason.
+~plan Compare the overlap with the product of the two probabilities.
+>> $0.55 \times 0.35 = 0.1925$ || Multiply. || M1
+~rule Test for independence | $P(A) = 0.55$, $P(B) = 0.35$
+>> $0.1925 \neq 0.15$, so they are not independent || Compare with the overlap. || A1
+~check $P(A \mid B) = \dfrac{0.15}{0.35} = 0.43$, which is different from $P(A) = 0.55$.
+= No: $0.55 \times 0.35 = 0.1925$, but $P(A \cap B) = 0.15$
+?? near(0.55*0.35,0.1925,0.0001)
+@@take 2,5 | m10r-unit8 b: f14
+@@take 3,6,8 | m10r-unit8 b: f15
+@@frq 4,7,9 | Multistage | A box of chocolates
+A box has $12$ chocolates. $5$ are dark and the rest are milk chocolates. Lin takes one at random, eats it, and then takes another one.
+(a) [3] Draw a tree diagram with all the probabilities.
+~plan After the first chocolate there are $11$ left. Its type decides how many of each are left.
+>> first: dark $\dfrac{5}{12}$, milk $\dfrac{7}{12}$ || $12 - 5 = 7$ milk chocolates. || A1
+~rule Dependent events | the first chocolate is not put back
+>> after dark: $\dfrac{4}{11}$ and $\dfrac{7}{11}$; after milk: $\dfrac{5}{11}$ and $\dfrac{6}{11}$ || Take one away from the type that was eaten. || A1
+>> [[tree Dark 5/12 > Dark 4/11, Milk 7/11 | Milk 7/12 > Dark 5/11, Milk 6/11]] || Draw two pairs of second branches. || A1
+~check Each pair of branches adds to $1$: $\dfrac{4}{11} + \dfrac{7}{11} = 1$ and $\dfrac{5}{11} + \dfrac{6}{11} = 1$.
+= A tree with $\dfrac{5}{12}, \dfrac{7}{12}$, then $\dfrac{4}{11}, \dfrac{7}{11}$ and $\dfrac{5}{11}, \dfrac{6}{11}$
+?? R(4,11)+R(7,11)==1 and R(5,11)+R(6,11)==1
+(b) [2] Find the probability that both are dark.
+~plan Follow one path of the tree.
+>> $\dfrac{5}{12} \times \dfrac{4}{11}$ || Multiply along the path. || M1
+~rule General multiplication rule | dark, then dark again
+>> $\dfrac{20}{132} = \dfrac{5}{33}$ || Write the fraction in simplest form. || A1
+~check As a decimal it is $0.152$, less than $\dfrac{5}{12} = 0.417$, as expected for two conditions.
+= $\dfrac{5}{33}$, about $0.152$
+?? R(5,12)*R(4,11)==R(5,33)
+(c) [2] Find the probability that at least one is milk.
+~plan "At least one milk" is the opposite of "both dark".
+>> $1 - \dfrac{5}{33}$ || Use (b). || M1
+~rule Complement rule | $P(\text{both dark}) = \dfrac{5}{33}$
+>> $\dfrac{28}{33}$ || Subtract. || A1
+~check The other three paths give $\dfrac{35 + 35 + 42}{132} = \dfrac{112}{132} = \dfrac{28}{33}$.
+= $\dfrac{28}{33}$, about $0.848$
+?? R(35+35+42,132)==R(28,33)
+(d) [3] Another box has $n$ chocolates, and $3$ of them are dark. Two are taken in the same way. The probability that both are dark is $\dfrac{1}{15}$. Find $n$.
+~plan Write the same product with $n$. This gives a quadratic equation.
+>> $\dfrac3n \times \dfrac{2}{n - 1} = \dfrac{1}{15}$ || Three dark, then two dark. || M1
+~rule General multiplication rule | $n$ chocolates, then $n - 1$
+>> $n(n - 1) = 90$, so $n^2 - n - 90 = 0$ || Cross multiply. || M1
+~rule Zero product property | $(n - 10)(n + 9) = 0$
+>> $n = 10$ || The other solution, $-9$, cannot be a number of chocolates. || A1
+~check With $n = 10$: $\dfrac{3}{10} \times \dfrac29 = \dfrac{6}{90} = \dfrac{1}{15}$.
+= $n = 10$
+?? R(3,10)*R(2,9)==R(1,15)

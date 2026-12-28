@@ -1,0 +1,362 @@
+@@page 1 | Sets and set notation | 8.09, 8.10, 8.12 | | Sets | NC
+List the members of sets, and use the symbols for "in", "and", "or" and "not".
+@@take m10r-unit8 1: m1 m2 m3 m4 f1 f2 f3
+@@page 2 | Venn diagrams | 8.05, 8.06, 8.07 | 1 | Sets | C
+Read, shade and fill in Venn diagrams with two and three sets, and use them to solve problems.
+@@take m10r-unit8 4: m1 m3
+@@take m10r-unit8 5: m1 m4 f1
+@@take m10r-unit8 4: f2
+@@take m10r-unit8 5: f2=Advanced
+@@page 3 | Two-way tables | 8.01, 8.02, 8.03, 8.04 | | Sets | C
+Complete a two-way table and read "and", "or" and "not" probabilities from it.
+@@mcq First step
+A two-way table shows which of $60$ people have a car and which have a bike. $25$ have a car, $32$ have a bike and $9$ have both. How do you find the number with a car but no bike?
+* $25 - 9$ :: Take the people with both away from all the people with a car.
+- $60 - 25$ :: This gives the people with no car. ::: Used the total of the wrong group.
+- $25 + 9$ :: The $9$ people are already among the $25$. ::: Added in place of subtracting.
+- $32 - 25$ :: These two totals do not make one row. ::: Subtracted two row or column totals.
+~plan Look at the row for "car". Its two cells must add to $25$.
+>> $25 - 9 = 16$ || The row total minus the cell you know.
+~rule Two-way table totals | $9 + 16 = 25$
+~check $9$ people with both and $16$ with only a car make $25$ with a car.
+?? 9+16==25
+@@mcq Key idea
+The table shows $100$ students.
+| ¦ Walks ¦ Does not walk ¦ Total
+| Grade 9 ¦ $18$ ¦ $32$ ¦ $50$
+| Grade 10 ¦ $22$ ¦ $28$ ¦ $50$
+| Total ¦ $40$ ¦ $60$ ¦ $100$
+One student is chosen at random. What is $P(\text{Grade 9} \cap \text{walks})$?
+* $0.18$ :: $18$ of the $100$ students are in both groups.
+- $0.36$ :: This divides by the $50$ students in Grade 9. ::: Used a row total in place of the whole table.
+- $0.45$ :: This divides by the $40$ students who walk. ::: Used a column total in place of the whole table.
+- $0.90$ :: This adds two totals. The word "and" needs one cell. ::: Added the two groups.
+~plan "And" means both things at once. Find the cell where the row and the column meet.
+>> $\dfrac{18}{100} = 0.18$ || Divide the cell by all the students.
+~rule Probability | $18$ of $100$ students
+~check The four inside cells give $0.18 + 0.32 + 0.22 + 0.28 = 1$.
+?? R(18+32+22+28,100)==1
+@@mcq Common mistake
+In a group of $50$ people, $20$ play chess, $15$ play cards and $6$ play both. A student says, "$35$ people play chess or cards." What is the correct number?
+* $29$ :: The $6$ people who play both were counted two times.
+- $35$ :: This counts the people with both games twice. ::: Added the two groups only.
+- $41$ :: Subtract the overlap once; do not add it. ::: Added the overlap again.
+- $23$ :: Subtract the overlap only once. ::: Subtracted the overlap twice.
+~plan "Or" includes the people who play both, but each person counts once.
+>> $20 + 15 - 6 = 29$ || Take the overlap away once.
+~rule Size of a union | $20 + 15 - 6$
+~check Only chess $14$, only cards $9$ and both $6$: $14 + 9 + 6 = 29$.
+?? 14+9+6==29
+@@mcq Conclusion
+A two-way table shows $P(\text{glasses}) = 0.35$ for a class. What is $P(\text{glasses}')$?
+* $0.65$ :: Everyone else does not wear glasses.
+- $0.35$ :: This is the probability of the event itself. ::: Ignored the symbol for "not".
+- $-0.35$ :: A probability cannot be negative. ::: Changed the sign for "not".
+- It cannot be found without the table :: The two probabilities add to $1$. ::: Did not use the complement.
+~plan The mark after the event means "not".
+>> $1 - 0.35 = 0.65$ || The two events cover the whole class.
+~rule Complement rule | $P(A) = 0.35$
+~check In a class of $20$, $7$ wear glasses and $13$ do not, and $\dfrac{13}{20} = 0.65$.
+?? 1-R(35,100)==R(13,20)
+@@frq Basic | Breakfast
+A school asks $80$ students if they had breakfast and if they came by bus.
+| ¦ Breakfast ¦ No breakfast ¦ Total
+| Bus ¦ $30$ ¦ ? ¦ $44$
+| No bus ¦ ? ¦ $10$ ¦ ?
+| Total ¦ ? ¦ ? ¦ $80$
+(a) [3] Complete the table.
+~plan Look for a row or a column with only one missing number.
+>> Bus row: $44 - 30 = 14$ || The two cells add to $44$. || A1
+~rule Two-way table totals | row total $44$
+>> No bus: total $80 - 44 = 36$, so the missing cell is $36 - 10 = 26$ || Use the last column first. || A1
+>> Column totals: $30 + 26 = 56$ and $14 + 10 = 24$ || Add down each column. || A1
+~check The column totals add to $56 + 24 = 80$.
+= Bus: $30, 14, 44$. No bus: $26, 10, 36$. Total: $56, 24, 80$
+?? 30+14==44 and 26+10==36 and 56+24==80
+(b) [2] One student is chosen at random. Find the probability that the student had breakfast.
+~plan Use the total of the breakfast column.
+>> $\dfrac{56}{80}$ || $56$ of the $80$ students. || M1
+~rule Probability | $56$ of $80$ equally likely students
+>> $\dfrac{7}{10} = 0.7$ || Write the fraction in simplest form. || A1
+~check The probability of no breakfast is $\dfrac{24}{80} = 0.3$, and $0.7 + 0.3 = 1$.
+= $0.7$
+?? R(56,80)==R(7,10) and R(24,80)==R(3,10)
+@@frq On-level | A pet survey
+In a group of $90$ people, $38$ have a dog ($D$), $27$ have a cat ($C$) and $12$ have both.
+(a) [3] Show this in a two-way table.
+~plan Put in the numbers you know: two totals, the overlap and the total for everyone.
+>> Dog row: $12$ with a cat and $38 - 12 = 26$ without || The row total is $38$. || A1
+~rule Two-way table totals | $12 + 26 = 38$
+>> No dog, cat: $27 - 12 = 15$ || The column total is $27$. || A1
+>> Neither: $90 - 38 - 15 = 37$ || Everyone else. || A1
+>> Dog: $12$, $26$, total $38$. No dog: $15$, $37$, total $52$ || Write the columns "cat", "no cat" and the total.
+~check The four cells add to $12 + 26 + 15 + 37 = 90$.
+= Dog: $12$ (cat), $26$ (no cat). No dog: $15$ (cat), $37$ (no cat)
+?? 12+26+15+37==90
+(b) [2] A person is chosen at random. Find $P(D \cup C)$.
+~plan "Or" includes three of the four cells.
+>> $12 + 26 + 15 = 53$ || Dog, cat, or both. || M1
+~rule Size of a union | $38 + 27 - 12 = 53$
+>> $\dfrac{53}{90} = 0.589$ || Divide by everyone. || A1
+~check The other cell gives $\dfrac{37}{90} = 0.411$, and $0.589 + 0.411 = 1$.
+= $\dfrac{53}{90}$, about $0.589$
+?? 38+27-12==53 and near(R(53,90),0.5889)
+(c) [2] Find $P(D' \cap C)$ and say in words what it means.
+~plan Read the mark first: $D'$ means "no dog".
+>> $\dfrac{15}{90} = \dfrac16$ || The cell "no dog" and "cat". || A1
+~rule Complement of a set | $D'$: people without a dog
+>> The probability that a person has a cat but no dog || Say both parts. || A1
+~check Of the $27$ people with a cat, $12$ also have a dog, and $27 - 12 = 15$.
+= $\dfrac16$: a person has a cat but no dog
+?? R(15,90)==R(1,6)
+@@frq Advanced | An unknown in a table
+A cinema records $120$ tickets. Some cells are written with $x$.
+| ¦ Child ¦ Adult ¦ Total
+| Afternoon ¦ $2x$ ¦ $x + 6$ ¦ ?
+| Evening ¦ $15$ ¦ $3x - 9$ ¦ ?
+| Total ¦ ? ¦ ? ¦ $120$
+(a) [3] Find $x$.
+~plan The four inside cells add to all the tickets.
+>> $2x + (x + 6) + 15 + (3x - 9) = 120$ || Add the four cells. || M1
+~rule Two-way table totals | total $120$
+>> $6x + 12 = 120$ || Collect like terms. || M1
+>> $x = 18$ || Subtract $12$, then divide by $6$. || A1
+~check The cells are $36, 24, 15, 45$, and they add to $120$.
+= $x = 18$
+?? 36+24+15+45==120 and 6*18+12==120
+(b) [2] A ticket is chosen at random. Find the probability that it is for an adult or for the evening.
+~plan Use every cell in the adult column or in the evening row.
+>> $24 + 45 + 15 = 84$ || The adult-evening cell counts once. || M1
+~rule Size of a union | adults $69$, evening $60$, both $45$
+>> $\dfrac{84}{120} = 0.7$ || Divide by all tickets. || A1
+~check Only the child-afternoon cell is left out: $\dfrac{36}{120} = 0.3$, and $1 - 0.3 = 0.7$.
+= $0.7$
+?? 69+60-45==84 and R(84,120)==R(7,10)
+(c) [2] Next week the cinema expects $400$ tickets. How many of them should be for children, if the pattern is the same?
+~plan Find the proportion of child tickets, then use it for $400$.
+>> $P(\text{child}) = \dfrac{36 + 15}{120} = 0.425$ || Child column. || M1
+~rule Expected number | $n = 400$, $p = 0.425$
+>> $400 \times 0.425 = 170$ || Multiply. || A1
+~check $400$ is $\dfrac{10}{3}$ of $120$, and $\dfrac{10}{3} \times 51 = 170$.
+= $170$ tickets
+?? R(51,120)*400==170
+@@page 4 | Sample spaces | 8.13, 8.14, 8.15, 8.43 | | Chance | C
+List all the outcomes in a list, a table or a tree, and find probabilities when they are equally likely.
+@@take aps-unit5 2: m2 m5
+@@mcq Key idea
+A coin is tossed and a fair die is rolled. How many outcomes are in the sample space?
+* $12$ :: Each of the $2$ sides of the coin goes with each of the $6$ numbers.
+- $8$ :: Multiply the numbers of choices; do not add them. ::: Added $2$ and $6$.
+- $36$ :: That is for two dice. ::: Used the sample space of two dice.
+- $6$ :: This counts the die only. ::: Left out the coin.
+~plan Make a list in an order: first all outcomes with heads, then all with tails.
+>> heads with $1, 2, 3, 4, 5, 6$ and tails with $1, 2, 3, 4, 5, 6$ || Two rows with six outcomes each.
+~rule Multiplication principle | $2 \times 6 = 12$
+~check The list has two rows of six, which is $12$ outcomes.
+?? 2*6==12
+@@mcq Conclusion
+A fair die is rolled $90$ times. How many times do you expect a number greater than $4$?
+* $30$ :: The probability is $\dfrac26$, and $\dfrac26 \times 90 = 30$.
+- $45$ :: Three numbers would give half. Only $5$ and $6$ are greater than $4$. ::: Included $4$.
+- $15$ :: This is for one number only. ::: Used $\dfrac16$.
+- $60$ :: This is for the numbers $1$ to $4$. ::: Found the opposite event.
+~plan Find the probability for one roll, then multiply by the number of rolls.
+>> $P(5 \text{ or } 6) = \dfrac26 = \dfrac13$ || Two of six equally likely numbers.
+~rule Equally likely outcomes | $2$ of $6$
+>> $90 \times \dfrac13 = 30$ || Multiply by the number of rolls.
+~rule Expected number | $n = 90$, $p = \dfrac13$
+~check Each number is expected $15$ times, and two numbers give $15 + 15 = 30$.
+?? 90*R(2,6)==30
+@@take aps-unit5 2: f1 f3 f4
+@@page 5 | The addition rule and mutually exclusive events | 8.08, 8.16, 8.17 | 2 4 | Chance | C
+Find the probability of "A or B", with and without an overlap.
+@@take aps-unit5 2: m1 m4
+@@take aps-unit5 3: m1 m3 f1 f2 f4
+@@page 6 | Independent events | 8.18, 8.19 | 4 | More than one event | C
+Multiply probabilities of independent events, and test if two events are independent.
+@@take aps-unit5 5: m1 m3
+@@mcq First step
+A bag has $3$ green and $5$ white balls. A ball is taken, put back, and then a second ball is taken. What is the probability that both are green?
+* $\dfrac38 \times \dfrac38$ :: The bag is the same for the second ball.
+- $\dfrac38 \times \dfrac27$ :: This is right only when the first ball stays out. ::: Did not put the ball back.
+- $\dfrac38 + \dfrac38$ :: Multiply along a path. ::: Added for "and".
+- $\dfrac{3}{8} \times \dfrac{3}{5}$ :: The denominator is all the balls, not the white ones. ::: Divided by the other color.
+~plan "Put back" means the first ball does not change the second probability.
+>> First green: $\dfrac38$; second green: $\dfrac38$ || Three of eight balls each time.
+~rule Multiplication of independent events | $P(A) = P(B) = \dfrac38$
+~check The product is $\dfrac{9}{64}$, about $0.14$, which is less than $\dfrac38$, as it must be for two conditions.
+?? R(3,8)**2==R(9,64)
+@@mcq Common mistake
+Two events are independent, with $P(A) = 0.4$ and $P(B) = 0.5$. A student writes $P(A \cup B) = 0.9$. What is the correct value?
+* $0.7$ :: Subtract $P(A \cap B) = 0.4 \times 0.5 = 0.2$.
+- $0.9$ :: Independent events can happen together, so there is an overlap. ::: Mixed up independent and mutually exclusive.
+- $0.2$ :: This is $P(A \cap B)$. ::: Found "and" in place of "or".
+- $0.1$ :: This is the difference of the probabilities. ::: Subtracted $P(A)$ from $P(B)$.
+~plan Find the overlap first, because it must be subtracted.
+>> $P(A \cap B) = 0.4 \times 0.5 = 0.2$ || The events are independent.
+~rule Multiplication of independent events | $0.4 \times 0.5$
+>> $0.4 + 0.5 - 0.2 = 0.7$ || Use the addition rule.
+~rule General addition rule | overlap $0.2$
+~check Neither happens with probability $0.6 \times 0.5 = 0.3$, and $1 - 0.3 = 0.7$.
+?? R(4,10)+R(5,10)-R(2,10)==1-R(6,10)*R(5,10)
+@@take aps-unit5 5: f1 f3 f4
+@@page 7 | Dependent events and tree diagrams | 8.14, 8.20, 8.21 | 6 | More than one event | C
+Use a tree diagram when the first result changes the second probability.
+@@take aps-unit5 6: m1 m2 m3
+@@mcq Conclusion
+Two cards are taken from a pile without putting the first one back. The tree shows the colors.
+
+[[tree Red 3/10 > Red 2/9, Blue 7/9 | Blue 7/10 > Red 3/9, Blue 6/9]]
+What is the probability that the cards have the same color?
+* $\dfrac{8}{15}$ :: Add the paths red-red and blue-blue.
+- $\dfrac{1}{15}$ :: This is only the path red-red. ::: Used one path.
+- $\dfrac{7}{15}$ :: This is for two different colors. ::: Added the wrong paths.
+- $\dfrac12$ :: Same and different colors are not equally likely here. ::: Guessed from two possibilities.
+~plan Two paths give the same color. Multiply along each path, then add.
+>> red-red: $\dfrac{3}{10} \times \dfrac29 = \dfrac{6}{90}$ || Multiply along the path.
+~rule Paths of a tree diagram | multiply along, then add
+>> blue-blue: $\dfrac{7}{10} \times \dfrac69 = \dfrac{42}{90}$ || Do the same for the other path.
+>> $\dfrac{6}{90} + \dfrac{42}{90} = \dfrac{48}{90} = \dfrac{8}{15}$ || Add the two paths.
+~check The two other paths give $\dfrac{21}{90} + \dfrac{21}{90} = \dfrac{7}{15}$, and $\dfrac{8}{15} + \dfrac{7}{15} = 1$.
+?? R(6,90)+R(42,90)==R(8,15) and R(42,90)==R(7,15)
+@@take aps-unit5 6: f1 f2 f4
+@@page 8 | Conditional probability | 8.22, 8.23, 8.24 | 3 7 | More than one event | C
+Find the probability of an event when you already know that another one has happened.
+@@take aps-unit5 4: m1 m2 m3 m5 f1 f3 f4
+@@page 9 | Probability with algebra | 8.25 | 5 6 8 | More than one event | C
+Write and solve equations to find unknown probabilities and numbers of outcomes.
+@@mcq First step
+The probabilities of the four results of a game are $x$, $2x$, $0.1$ and $0.3$. Which equation gives $x$?
+* $x + 2x + 0.1 + 0.3 = 1$ :: The probabilities of all the results add to $1$.
+- $x + 2x = 0.1 + 0.3$ :: Nothing says that these two sums are equal. ::: Made two parts equal.
+- $x \times 2x \times 0.1 \times 0.3 = 1$ :: Add the results of one game; do not multiply. ::: Multiplied in place of adding.
+- $x + 2x + 0.1 + 0.3 = 4$ :: The total is $1$, not the number of results. ::: Used the number of results.
+~plan Exactly one of the results must happen.
+>> $3x + 0.4 = 1$ || Add all four.
+~rule Probabilities add to one | four results
+>> $x = 0.2$ || Subtract $0.4$, then divide by $3$.
+~check The probabilities are $0.2, 0.4, 0.1, 0.3$, and they add to $1$.
+?? near(0.2+0.4+0.1+0.3,1)
+@@mcq Key idea
+$A$ and $B$ are mutually exclusive, with $P(A) = 0.35$ and $P(A \cup B) = 0.8$. What is $P(B)$?
+* $0.45$ :: There is no overlap, so $P(B)$ is the difference.
+- $0.28$ :: Multiplying gives $P(A \cap B)$ for independent events. ::: Multiplied the two numbers.
+- $1.15$ :: A probability cannot be more than $1$. ::: Added in place of subtracting.
+- $0.2$ :: This is $P$ of neither event. ::: Subtracted from $1$.
+~plan For mutually exclusive events the overlap is $0$.
+>> $0.8 = 0.35 + P(B)$ || Put the values in the rule.
+~rule Addition of exclusive events | $P(A \cap B) = 0$
+>> $P(B) = 0.45$ || Subtract $0.35$.
+~check $0.35 + 0.45 = 0.8$, which is less than $1$.
+?? R(35,100)+R(45,100)==R(8,10)
+@@mcq Common mistake
+$A$ and $B$ are independent, with $P(A) = 0.6$ and $P(A \cap B) = 0.15$. A student says $P(B) = 0.6 - 0.15 = 0.45$. What is $P(B)$?
+* $0.25$ :: For independent events, divide $P(A \cap B)$ by $P(A)$.
+- $0.45$ :: This is the probability that $A$ happens without $B$. ::: Subtracted in place of dividing.
+- $0.09$ :: Multiply only when you look for "and". ::: Multiplied the two numbers.
+- $4$ :: A probability cannot be more than $1$. ::: Divided in the wrong order.
+~plan Write the rule with the unknown before you calculate.
+>> $0.6 \times P(B) = 0.15$ || The events are independent.
+~rule Multiplication of independent events | $P(A) = 0.6$
+>> $P(B) = \dfrac{0.15}{0.6} = 0.25$ || Divide both sides by $0.6$.
+~check Going back, $60\%$ of $0.25$ is $0.15$, the given probability of both.
+?? R(15,100)/R(6,10)==R(1,4)
+@@mcq Conclusion
+A bag has $n$ balls, and $6$ of them are red. The probability of a red ball is $\dfrac{2}{7}$. What is $n$?
+* $21$ :: $\dfrac{6}{21} = \dfrac27$.
+- $15$ :: This is the number of balls that are not red. ::: Found the other color.
+- $7$ :: Then the probability would be $\dfrac67$. ::: Used the denominator as the number of balls.
+- $42$ :: Then the probability would be $\dfrac17$. ::: Multiplied $6$ and $7$ only.
+~plan Write the probability as a fraction with $n$.
+>> $\dfrac6n = \dfrac27$ || Red balls out of all the balls.
+~rule Probability | $6$ of $n$ equally likely balls
+>> $2n = 42$, so $n = 21$ || Cross multiply.
+~rule Cross multiplication | $6 \times 7 = 2n$
+~check $\dfrac{6}{21}$ simplifies to $\dfrac27$ when you divide by $3$.
+?? R(6,21)==R(2,7)
+@@frq Basic | A colored wheel
+A wheel can stop on red, blue, green or yellow. The probabilities are shown.
+| Color ¦ Red ¦ Blue ¦ Green ¦ Yellow
+| Probability ¦ $k$ ¦ $0.25$ ¦ $2k$ ¦ $0.15$
+(a) [2] Find $k$.
+~plan The wheel must stop on one of the colors, so the probabilities add to $1$.
+>> $k + 0.25 + 2k + 0.15 = 1$ || Add all four. || M1
+~rule Probabilities add to one | four colors
+>> $3k = 0.6$, so $k = 0.2$ || Subtract $0.4$ and divide by $3$. || A1
+~check The table becomes $0.2, 0.25, 0.4, 0.15$, with sum $1$.
+= $k = 0.2$
+?? near(0.2+0.25+0.4+0.15,1)
+(b) [1] Find the probability that the wheel stops on blue or green.
+~plan The wheel cannot stop on two colors at once.
+>> $0.25 + 0.4 = 0.65$ || Green is $2k = 0.4$. || A1
+~rule Addition of exclusive events | blue $0.25$, green $0.4$
+~check Red or yellow has probability $0.35$, and $0.65 + 0.35 = 1$.
+= $0.65$
+?? near(0.25+0.4,0.65)
+(c) [2] The wheel is spun $60$ times. How many times do you expect yellow?
+~plan Multiply the number of spins by the probability of yellow.
+>> $60 \times 0.15$ || Use $P(\text{yellow}) = 0.15$. || M1
+~rule Expected number | $n = 60$, $p = 0.15$
+>> $9$ times || Multiply. || A1
+~check $10\%$ of $60$ is $6$ and $5\%$ is $3$, and $6 + 3 = 9$.
+= $9$ times
+?? 60*R(15,100)==9
+@@frq On-level | Unknown overlap
+For two events, $P(A) = 0.5$, $P(B) = p$ and $P(A \cup B) = 0.8$.
+(a) [2] Find $p$ if $A$ and $B$ are mutually exclusive.
+~plan Mutually exclusive means that there is no overlap.
+>> $0.8 = 0.5 + p$ || $P(A \cap B) = 0$. || M1
+~rule Addition of exclusive events | no overlap
+>> $p = 0.3$ || Subtract $0.5$. || A1
+~check Two separate circles with $0.5$ and $0.3$ cover $0.8$ together.
+= $p = 0.3$
+?? R(8,10)-R(5,10)==R(3,10)
+(b) [3] Find $p$ if $A$ and $B$ are independent.
+~plan Now there is an overlap. Write it with $p$.
+>> $P(A \cap B) = 0.5p$ || Multiply for independent events. || M1
+~rule Multiplication of independent events | $P(A) = 0.5$, $P(B) = p$
+>> $0.8 = 0.5 + p - 0.5p$ || Put it in the addition rule. || M1
+~rule General addition rule | overlap $0.5p$
+>> $0.3 = 0.5p$, so $p = 0.6$ || Collect like terms. || A1
+>> [[venn A B | 0.2 | 0.3 | 0.3 | 0.2]] || The four regions for $p = 0.6$.
+~check With $p = 0.6$ the overlap is $0.3$, and $0.5 + 0.6 - 0.3 = 0.8$.
+= $p = 0.6$
+?? R(5,10)+R(6,10)-R(3,10)==R(8,10)
+(c) [2] For $p = 0.6$ from part (b), find $P(A \mid B)$. Explain the result.
+~plan Think about what independence says before you calculate.
+>> $P(A \mid B) = \dfrac{0.3}{0.6} = 0.5$ || Overlap divided by $P(B)$. || A1
+~rule Conditional probability rule | $P(A \cap B) = 0.3$, $P(B) = 0.6$
+>> It is equal to $P(A)$, because $B$ does not change the probability of $A$ || This is the meaning of independent. || R1
+~check $P(A) = 0.5$ is given in the question.
+= $0.5$, the same as $P(A)$, because the events are independent
+?? R(3,10)/R(6,10)==R(1,2)
+@@frq Advanced | How many blue pens?
+A box has $4$ black pens and $n$ blue pens. Two pens are taken without putting the first one back.
+(a) [2] Write the probability that both pens are black, in terms of $n$.
+~plan There are $n + 4$ pens at first, and one pen less for the second.
+>> $\dfrac{4}{n + 4} \times \dfrac{3}{n + 3}$ || One black pen is gone. || M1
+~rule General multiplication rule | first black, then black again
+>> $\dfrac{12}{(n + 4)(n + 3)}$ || Multiply. || A1
+~check For $n = 0$ all pens are black, and the formula gives $\dfrac{12}{12} = 1$.
+= $\dfrac{12}{(n + 4)(n + 3)}$
+?? R(12,4*3)==1
+(b) [4] This probability is $\dfrac{1}{6}$. Find $n$.
+~plan Set the two equal. This gives a quadratic equation.
+>> $(n + 4)(n + 3) = 72$ || Cross multiply. || M1
+~rule Cross multiplication | $12 \times 6 = 72$
+>> $n^2 + 7n - 60 = 0$ || Expand and subtract $72$. || A1
+>> $(n + 12)(n - 5) = 0$ || Find two numbers with product $-60$ and sum $7$. || M1
+~rule Zero product property | $n = -12$ or $n = 5$
+>> $n = 5$ || A number of pens cannot be negative. || A1
+~check With $n = 5$: $\dfrac49 \times \dfrac38 = \dfrac{12}{72} = \dfrac16$.
+= $n = 5$
+?? R(4,9)*R(3,8)==R(1,6) and solve(x**2+7*x-60)==[-12,5]
+(c) [2] Use $n = 5$. Find the probability that the pens have different colors.
+~plan There are two orders: black then blue, or blue then black.
+>> [[tree Black 4/9 > Black 3/8, Blue 5/8 | Blue 5/9 > Black 4/8, Blue 4/8]] || The second fractions depend on the first pen.
+>> $\dfrac49 \times \dfrac58 + \dfrac59 \times \dfrac48$ || Add the two paths. || M1
+~rule Paths of a tree diagram | multiply along, add between
+>> $\dfrac{40}{72} = \dfrac59$ || Write the fraction in simplest form. || A1
+~check The same-color paths give $\dfrac{12 + 20}{72} = \dfrac49$, and $\dfrac49 + \dfrac59 = 1$.
+= $\dfrac59$
+?? R(4,9)*R(5,8)+R(5,9)*R(4,8)==R(5,9)

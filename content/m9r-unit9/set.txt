@@ -1,0 +1,161 @@
+@@take 1 | m10r-unit8 a: m1
+@@take 2 | m10r-unit8 a: m5
+@@mcq 3 | Common mistake
+The table shows $75$ books.
+| ¦ English ¦ Thai ¦ Total
+| Novel ¦ $18$ ¦ $27$ ¦ $45$
+| Other ¦ $12$ ¦ $18$ ¦ $30$
+| Total ¦ $30$ ¦ $45$ ¦ $75$
+One book is chosen at random. What is $P(\text{novel} \cup \text{English})$?
+* $\dfrac{57}{75}$ :: Add the three cells that are a novel, in English or both.
+- $\dfrac{75}{75}$ :: The $18$ English novels are counted twice here. ::: Added the two totals.
+- $\dfrac{18}{75}$ :: This is "novel and English". ::: Found the overlap only.
+- $\dfrac{39}{75}$ :: The English novels belong to "or" as well. ::: Left out the overlap.
+~plan "Or" means at least one of the two. Count every book once.
+>> $45 + 30 - 18 = 57$ || Take the overlap away once.
+~rule Size of a union | $n(\text{novel}) = 45$, $n(\text{English}) = 30$
+>> $\dfrac{57}{75}$ || Divide by all the books.
+~check The only books left out are the $18$ other books in Thai, and $75 - 18 = 57$.
+?? 45+30-18==57 and 75-18==57
+@@take 4 | aps-unit5 a: m2
+@@take 5 | aps-unit5 a: m3
+@@take 6 | aps-unit5 a: m5
+@@take 7 | aps-unit5 a: m6
+@@take 8 | aps-unit5 a: m4
+@@mcq 9 | First step
+The probability of rain on Monday is $p$. The probability of rain on Tuesday is also $p$, independently. The probability of rain on both days is $0.49$. Which equation do you solve?
+* $p^2 = 0.49$ :: Multiply the two equal probabilities.
+- $2p = 0.49$ :: Adding is not the rule for "both". ::: Added in place of multiplying.
+- $p + p - p^2 = 0.49$ :: This is for rain on at least one day. ::: Used the rule for "or".
+- $1 - p = 0.49$ :: This is for no rain on Monday. ::: Used the complement.
+~plan "Both" with independent events means multiply.
+>> $p \times p = 0.49$ || The probability is $p$ on each day.
+~rule Multiplication of independent events | $P(A) = P(B) = p$
+>> $p = 0.7$ || Take the positive square root.
+~check Rain on both days should be less likely than on one day, and $0.49 < 0.7$.
+?? R(7,10)**2==R(49,100)
+@@take 1 | m10r-unit8 a: f1
+@@take 2 | aps-unit5 a: f3
+@@frq 3 | On-level | Theater tickets
+A theater sells $200$ tickets. Of these, $120$ are for the evening. $70$ of the evening tickets and $35$ of the afternoon tickets are for students.
+(a) [3] Make a two-way table with totals.
+~plan Write what you know in the table, then use the totals to fill in the rest.
+>> Evening: $70$ student, $120 - 70 = 50$ other || The row total is $120$. || A1
+~rule Two-way table totals | $70 + 50 = 120$
+>> Afternoon: total $200 - 120 = 80$, with $35$ student and $80 - 35 = 45$ other || Use the total for all tickets. || M1
+>> Totals: $105$ student and $95$ other || Add down the columns. || A1
+~check $105 + 95 = 200$, all the tickets.
+= Evening $70, 50, 120$; afternoon $35, 45, 80$; total $105, 95, 200$
+?? 70+35==105 and 50+45==95 and 105+95==200
+(b) [2] One ticket is chosen at random. Find $P(\text{student}')$.
+~plan The mark means "not a student ticket".
+>> $\dfrac{95}{200}$ || The column "other". || M1
+~rule Complement rule | $1 - \dfrac{105}{200}$
+>> $0.475$ || Divide. Keep all three digits, because the value is exact. || A1
+~check The student tickets have probability $0.525$, and with $0.475$ this makes $1$.
+= $0.475$
+?? R(95,200)==R(475,1000)
+(c) [2] Find the probability that a ticket is for a student or for the afternoon.
+~plan Add the two groups and take away the overlap.
+>> $105 + 80 - 35 = 150$ || The overlap is $35$. || M1
+~rule Size of a union | $105$ student, $80$ afternoon, $35$ both
+>> $\dfrac{150}{200} = 0.75$ || Divide by all tickets. || A1
+~check The only cell left out is evening and other: $\dfrac{50}{200} = 0.25$.
+= $0.75$
+?? R(150,200)==R(3,4)
+@@take 4 | aps-unit5 a: f2
+@@frq 5 | On-level | Numbered cards
+A card is chosen at random from cards with the numbers $1$ to $30$. $A$ is the event "a multiple of $6$", and $B$ is the event "a multiple of $10$".
+(a) [2] Find $P(A)$ and $P(B)$.
+~plan List the numbers in each event.
+>> $A = \{6, 12, 18, 24, 30\}$, so $P(A) = \dfrac{5}{30}$ || Five numbers. || A1
+~rule Equally likely outcomes | $30$ cards
+>> $B = \{10, 20, 30\}$, so $P(B) = \dfrac{3}{30}$ || Three numbers. || A1
+~check $30 \div 6 = 5$ and $30 \div 10 = 3$ give the same counts.
+= $P(A) = \dfrac16$, $P(B) = \dfrac{1}{10}$
+?? 30//6==5 and 30//10==3
+(b) [2] Are $A$ and $B$ mutually exclusive? Explain.
+~plan Look for a number that is in both lists.
+>> $30$ is a multiple of $6$ and of $10$ || It is in both events. || R1
+~rule Mutually exclusive events | they cannot happen together
+>> No, they are not mutually exclusive || Both can happen at once. || A1
+~check Dividing $30$ by $6$ and by $10$ leaves no remainder.
+= No, because $30$ is in both events
+?? 30%6==0 and 30%10==0
+(c) [2] Find $P(A \cup B)$.
+~plan Use the addition rule with the overlap from (b).
+>> $\dfrac{5}{30} + \dfrac{3}{30} - \dfrac{1}{30}$ || The overlap is one card. || M1
+~rule General addition rule | $P(A \cap B) = \dfrac{1}{30}$
+>> $\dfrac{7}{30}$ || Add and subtract. || A1
+~check The numbers are $6, 10, 12, 18, 20, 24, 30$: seven numbers.
+= $\dfrac{7}{30}$
+?? len([k for k in range(1,31) if k%6==0 or k%10==0])==7
+@@take 6 | aps-unit5 a: f5
+@@take 7 | aps-unit5 a: f6
+@@take 8 | aps-unit5 a: f4
+@@frq 9 | On-level | Two groups of members
+For a member of a club, the probability of playing tennis is $x$, the probability of swimming is $2x$ and the probability of doing both is $0.12$. The probability of doing neither is $0.22$.
+(a) [2] Write down the probability of doing at least one of the two.
+~plan "At least one" is the opposite of "neither".
+>> $1 - 0.22$ || Take away "neither". || M1
+~rule Complement rule | $P(\text{neither}) = 0.22$
+>> $0.78$ || Subtract. || A1
+~check Every member is in one of the two groups: $0.78 + 0.22 = 1$.
+= $0.78$
+?? 1-R(22,100)==R(78,100)
+(b) [3] Find $x$.
+~plan Put all the values in the addition rule. Only $x$ is unknown.
+>> $x + 2x - 0.12 = 0.78$ || Tennis or swimming. || M1
+~rule General addition rule | $P(A) = x$, $P(B) = 2x$, overlap $0.12$
+>> $3x = 0.9$ || Add $0.12$ to both sides. || M1
+>> $x = 0.3$ || Divide by $3$. || A1
+>> [[venn Tennis Swimming | 0.18 | 0.12 | 0.48 | 0.22]] || Tennis is $0.3$ in total and swimming $0.6$.
+~check The regions are $0.18$ tennis only, $0.12$ both, $0.48$ swimming only and $0.22$ neither, with sum $1$.
+= $x = 0.3$
+?? near(0.18+0.12+0.48+0.22,1)
+(c) [1] The club has $250$ members. How many are expected to do both?
+~plan Multiply the number of members by the probability of both.
+>> $250 \times 0.12 = 30$ || Use the overlap. || A1
+~rule Expected number | $n = 250$, $p = 0.12$
+~check $10\%$ of $250$ is $25$ and $2\%$ is $5$, and $25 + 5 = 30$.
+= $30$ members
+?? 250*R(12,100)==30
+@@take 1,2 | m10r-unit8 a: f14
+@@take 3,6,7,8 | aps-unit5 a: f9
+@@frq 4,5,9 | Multistage | A game with two dice
+Two fair dice are rolled. $S$ is the sum of the two numbers.
+(a) [2] Show that $P(S = 7) = \dfrac16$.
+~plan Count the pairs with sum $7$ among the $36$ equally likely pairs.
+>> $(1, 6), (2, 5), (3, 4), (4, 3), (5, 2), (6, 1)$ || Six pairs. || M1
+~rule Equally likely outcomes | $6 \times 6 = 36$ pairs
+>> $\dfrac{6}{36} = \dfrac16$ || Divide by all pairs. || A1
+~check For every number on the first die there is exactly one number on the second that makes $7$.
+= $P(S = 7) = \dfrac{6}{36} = \dfrac16$
+?? len([1 for a in range(1,7) for b in range(1,7) if a+b==7])==6
+(b) [3] Find the probability that $S = 7$ or the two numbers are equal.
+~plan First ask if the two events can happen together.
+>> Two equal numbers have an even sum, so the sum is not $7$ || The events are mutually exclusive. || R1
+~rule Mutually exclusive events | no pair is in both
+>> $P(\text{equal}) = \dfrac{6}{36}$ || $(1,1)$ to $(6,6)$. || A1
+>> $\dfrac{6}{36} + \dfrac{6}{36} = \dfrac13$ || Add, with no overlap. || A1
+~rule Addition of exclusive events | $\dfrac16 + \dfrac16$
+~check $12$ of the $36$ pairs are in one of the two events, and $\dfrac{12}{36} = \dfrac13$.
+= $\dfrac13$
+?? len([1 for a in range(1,7) for b in range(1,7) if a+b==7 or a==b])==12
+(c) [2] A player rolls the dice $90$ times. How many times does the event in (b) happen, on average?
+~plan Multiply the number of rolls by the probability.
+>> $90 \times \dfrac13$ || Use the answer to (b). || M1
+~rule Expected number | $n = 90$, $p = \dfrac13$
+>> $30$ times || Multiply. || A1
+~check $30$ is one third of $90$.
+= $30$ times
+?? 90*R(1,3)==30
+(d) [3] Another game uses a die that is not fair. The probabilities of $1$ to $6$ are $y, y, y, y, 2y, 3y$. Find $y$ and the probability of a number greater than $4$.
+~plan The six probabilities add to $1$. This gives $y$.
+>> $9y = 1$ || $4y + 2y + 3y$. || M1
+~rule Probabilities add to one | six numbers
+>> $y = \dfrac19$ || Divide by $9$. || A1
+>> $2y + 3y = \dfrac59$ || The numbers $5$ and $6$. || A1
+~check The numbers $1$ to $4$ have probability $\dfrac49$, and $\dfrac49 + \dfrac59 = 1$.
+= $y = \dfrac19$ and $\dfrac59$
+?? 4*R(1,9)+R(2,9)+R(3,9)==1
