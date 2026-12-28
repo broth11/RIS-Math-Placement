@@ -1,0 +1,186 @@
+@@page 1 | Mean, median, mode, range and missing values | 5.01, 5.02 | u1.4 | Center and spread | C
+Find the measures of center, and use a known mean or median to find missing values.
+@@take m9r-unit8 2: m1 m2 m3 m4 f1 f2 f3
+
+@@page 2 | Standard deviation | 5.03, 5.14 | 1 | Center and spread | C
+Find a standard deviation with a table and with a calculator, and say what it tells you.
+@@take m9r-unit8 4: m1 m2 m3 m4 f1 f2 f3
+
+@@page 3 | Quartiles, interquartile range and outliers | 5.04, N5.17 | 1 | Center and spread | C
+Find the quartiles and the interquartile range, and test for outliers.
+@@take m9r-unit8 5: m1 m2 m3
+@@mcq Conclusion
+A data set has $Q_1 = 14$, $Q_3 = 20$ and largest value $28$. The largest value is changed to $50$. What happens to the interquartile range?
+* It does not change :: The quartiles do not use the largest value.
+- It increases by $22$ :: That is the change in the range. ::: Mixed up the range and the interquartile range.
+- It becomes $36$ :: This subtracts $Q_1$ from the largest value. ::: Used the maximum in place of $Q_3$.
+- It becomes $30$ :: This subtracts $Q_3$ from the largest value. ::: Found the length of the whisker.
+~plan Ask which values the interquartile range is made from. Then see if any of them changed.
+>> $20 - 14 = 6$ || Before and after the change.
+~rule Interquartile range | $Q_1 = 14$, $Q_3 = 20$
+>> Only the largest value moved || It was above $Q_3$ and it is still above $Q_3$.
+~check The range does change, because it uses the largest value. This is why the interquartile range is better when there are outliers.
+?? 20-14==6
+@@take m9r-unit8 5: f1 f2 f3
+
+@@page 4 | Adding to or multiplying every value | 5.06 | 1,2 | Center and spread | C
+Say how the center and the spread change when every value is changed in the same way.
+@@take m9r-unit8 7: m1 m2 m3 m4 f1 f2 f3
+
+@@page 5 | Frequency tables and column graphs | 5.07, 5.09, 5.14 | 1,2 | Tables and graphs | C
+Read a frequency table or a column graph, and find its mean, median, mode and standard deviation.
+@@take m9r-unit8 9: m1 m2 m3
+@@take m9r-unit8 1: m4
+@@take m9r-unit8 1: f2=Basic
+@@take m9r-unit8 9: f2 f3
+
+@@page 6 | Histograms and shape | 5.10 | 5 | Tables and graphs | C
+Draw and read a histogram, and describe the shape of a distribution.
+@@take m9r-unit8 8: m1 m2 m3 m4 f1 f2 f3
+
+@@page 7 | Grouped data | 5.05, 5.14 | 5,6 | Tables and graphs | C
+Estimate the mean and the standard deviation of grouped data, and find the class that contains the median.
+@@take m9r-unit8 10: m1 m2 m3 m4 f1 f2 f3
+
+@@page 8 | Box plots | 5.11, N5.17 | 3 | Box plots | C
+Draw a box plot from a five-number summary, show outliers, and read what each part means.
+@@take m9r-unit8 6: m1 m3 m4
+@@mcq First step
+A data set has $Q_1 = 20$ and $Q_3 = 32$. Its three largest values are $45$, $49$ and $52$. Outliers are drawn as separate points. Where does the right whisker end?
+* At $49$ :: $50$ is the limit, and $49$ is the largest value that is not past it.
+- At $52$ :: $52 > 50$, so it is an outlier and gets its own point. ::: Took the whisker to the largest value.
+- At $50$ :: $50$ is only the limit. The whisker ends at a value in the data. ::: Drew the whisker to the limit.
+- At $45$ :: $49$ is also inside the limit. ::: Left out a value that is not an outlier.
+~plan Find the limit for outliers first. The whisker goes to the last value inside it.
+>> $32 - 20 = 12$ || The interquartile range.
+~rule Interquartile range | $Q_1 = 20$, $Q_3 = 32$
+>> $32 + 1.5 \times 12 = 50$ || The upper limit.
+~rule 1.5 times IQR rule | $\text{IQR} = 12$
+>> $49 \le 50$ but $52 > 50$ || So the whisker ends at $49$ and $52$ is a point.
+~check Only one of the three values is past the limit, so the plot has one point on the right.
+?? 32+1.5*(32-20)==50
+@@take m9r-unit8 6: f1
+@@frq On-level | Waiting for a boat
+The times that $12$ people waited for a boat, in minutes and in order, are
+
+$2, \; 5, \; 6, \; 6, \; 7, \; 8, \; 9, \; 9, \; 10, \; 11, \; 12, \; 21$
+(a) [3] Find the median, $Q_1$ and $Q_3$.
+~plan There are $12$ values, so each half has $6$. The median and both quartiles are between two values.
+>> median $= \dfrac{8 + 9}{2} = 8.5$ || The $6$th and $7$th values. || A1
+~rule Median | $n = 12$
+>> $Q_1 = \dfrac{6 + 6}{2} = 6$ || The middle of the lower six values. || A1
+>> $Q_3 = \dfrac{10 + 11}{2} = 10.5$ || The middle of the upper six values. || A1
+~check There are three values below $Q_1$'s position, three between it and the median, and so on: $4 \times 3 = 12$.
+= Median $8.5$, $Q_1 = 6$, $Q_3 = 10.5$ minutes
+?? 4*3==12
+(b) [2] Show that $21$ is an outlier.
+~plan Find the upper limit from the quartiles and compare it with $21$.
+>> $10.5 + 1.5 \times (10.5 - 6) = 17.25$ || The interquartile range is $4.5$. || M1
+~rule 1.5 times IQR rule | $Q_3 = 10.5$, $\text{IQR} = 4.5$
+>> $21 > 17.25$, so $21$ is an outlier || Compare. || A1
+~check The next value, $12$, is well inside the limit, so $21$ is the only one on this side.
+= $21 > 17.25$
+?? 10.5+1.5*4.5==17.25
+(c) [3] Draw the box plot. Show the outlier as a point.
+~plan The box uses the quartiles. The whiskers end at values that are not outliers.
+>> The box goes from $6$ to $10.5$ with a line at $8.5$ || The two quartiles and the median. || A1
+>> The whiskers end at $2$ and $12$ || $12$ is the largest value that is not an outlier. || A1
+~rule Boxplot | whiskers stop at the last values that are not outliers
+>> [[boxplot 0 24 2 | 2 6 8.5 10.5 12 | Wait | out 21 | xl Time (min)]] || The point at $21$ stands alone. || A1
+~check The lower limit is $6 - 6.75 = -0.75$, so $2$ is not an outlier and the left whisker is right.
+= A box from $6$ to $10.5$, line at $8.5$, whiskers to $2$ and $12$, point at $21$
+?? 6-1.5*4.5==-0.75
+@@frq Advanced | What must be true
+The box plot shows the ages of the $40$ members of a choir. All the ages are different.
+
+[[boxplot 0 70 10 | 10 24 30 42 60 | Choir | xl Age (years)]]
+
+Say if each statement must be true, must be false, or if you cannot tell. Give a reason.
+(a) [2] "$10$ members are older than $42$."
+~plan $42$ is the upper quartile. Think about the part of the data above it.
+>> About $25\%$ of the values are above $Q_3$, and $25\%$ of $40$ is $10$ || Each part holds a quarter. || M1
+~rule Boxplot | $Q_3 = 42$, $40$ members
+>> It must be true || $42$ is halfway between the $30$th and the $31$st age. || A1
+~check The $40$ ages split into $10$, $10$, $10$ and $10$, because no two ages are equal.
+= Must be true
+?? 40/4==10
+(b) [2] "More members are between $42$ and $60$ than between $24$ and $30$."
+~plan Compare how much of the data is in each part, not how long the part looks.
+>> Both parts hold a quarter of the members || $10$ in each. || M1
+~rule Boxplot | $24$ to $30$ and $42$ to $60$
+>> It must be false || The longer part is only more spread out. || A1
+~check The lengths are $18$ and $6$ years, but the numbers of members are equal.
+= Must be false
+?? 60-42==18 and 30-24==6
+(c) [2] "The mean age is $30$."
+~plan Which measures can you read from a box plot? The mean is not one of them.
+>> $30$ is the median || The line inside the box. || M1
+~rule Five-number summary | minimum, $Q_1$, median, $Q_3$, maximum
+>> You cannot tell || The mean needs all the ages. || A1
+~check The right side is more spread out, so the mean is probably more than $30$, but the plot does not prove it.
+= Cannot tell
+?? 60-30>30-10
+
+@@page 9 | Comparing two distributions | 5.12 | 8 | Box plots | C
+Compare the centers and the spreads of two groups, and say what they mean in the situation.
+@@take m9r-unit8 6: m2
+@@mcq Key idea
+You compare two groups with their box plots. What does a complete comparison need?
+* A comparison of the centers and a comparison of the spreads, in the situation :: Say which group is larger in general and which one varies more.
+- The five-number summary of each group :: A list of numbers does not compare them. ::: Described without comparing.
+- The larger maximum only :: One value says little about a whole group. ::: Compared one extreme value.
+- The number of values in each group :: A box plot does not show how many values there are. ::: Looked for the sample size.
+~plan Think of what you want to tell a reader about two groups: which one is higher, and which one is more spread out.
+>> Center: compare the medians || "In general, ... is higher."
+>> Spread: compare the interquartile ranges || "... varies more."
+~rule Comparing distributions | median for center, IQR for spread
+~check If one part is missing, two very different groups can look the same, for example with equal medians and very different spreads.
+@@mcq Common mistake
+The box of group A is twice as long as the box of group B. A student says "group A has twice as many values". What is true?
+* The middle half of A is spread over a range that is twice as wide :: The length of the box is the interquartile range.
+- Group A has twice as many values :: Each box holds half of its own group, whatever its size. ::: Took length for the number of values.
+- The values in A are twice as large :: The length does not say where the box is. ::: Mixed up spread and center.
+- The median of A is twice the median of B :: The median is the line inside the box, not its length. ::: Mixed up spread and center.
+~plan Ask what the length of a box measures.
+>> Length of the box $= Q_3 - Q_1$ || It measures spread, not a number of people.
+~rule Interquartile range | the length of the box
+>> Each box holds $50\%$ of its own group || For a large or a small group.
+~check A group of $10$ and a group of $1000$ can have exactly the same box plot.
+@@mcq First step
+Two box plots have the same median. Plan A for a trip has a much shorter box and shorter whiskers than plan B. You must not be late. Why do you choose plan A?
+* Its times vary less, so you can predict them better :: A small spread means that most trips take about the same time.
+- It is faster on average :: The medians are equal. ::: Read the spread as the center.
+- It has fewer trips :: The box plot does not show the number of trips. ::: Took length for the number of values.
+- Its shortest time is lower :: Its whiskers are shorter, so its shortest time is not the lowest one. ::: Compared the wrong ends.
+~plan The centers are equal, so look at the spread. Decide if a large or a small spread helps you.
+>> The medians are equal || In general both plans take the same time.
+>> Plan A has the smaller interquartile range and range || Its times are closer together.
+~rule Comparing distributions | equal centers, different spreads
+~check With plan B, the longest times are far above the median, and those are the days when you would be late.
+@@frq Basic | Two brands of shoes
+The table shows how many months pairs of shoes from two brands last.
+| ¦ Min ¦ $Q_1$ ¦ Median ¦ $Q_3$ ¦ Max
+| Brand A ¦ $6$ ¦ $9$ ¦ $11$ ¦ $13$ ¦ $17$
+| Brand B ¦ $3$ ¦ $8$ ¦ $14$ ¦ $18$ ¦ $26$
+(a) [2] Which brand lasts longer in general? Give the values that you use.
+~plan "In general" is about the center, so compare the medians.
+>> Brand A: $11$, Brand B: $14$ || Read both medians. || M1
+~rule Comparing distributions | medians $11$ and $14$
+>> Brand B lasts longer in general || $14 > 11$. || A1
+~check The upper quartile of B, $18$, is even above the longest time for A, $17$.
+= Brand B: median $14$ months against $11$
+?? 14>11 and 18>17
+(b) [2] Which brand is more consistent? Give the values that you use.
+~plan "Consistent" is about the spread, so compare the interquartile ranges.
+>> Brand A: $13 - 9 = 4$, Brand B: $18 - 8 = 10$ || Subtract the quartiles. || M1
+~rule Interquartile range | $Q_3 - Q_1$ for each brand
+>> Brand A is more consistent || Its times are closer together. || A1
+>> [[boxplot 0 28 4 | 6 9 11 13 17 | Brand A | 3 8 14 18 26 | Brand B | xl Time (months)]] || Brand A has the shorter box.
+~check The ranges agree: $11$ months for A and $23$ months for B.
+= Brand A: IQR $4$ months against $10$
+?? 13-9==4 and 18-8==10 and 17-6==11 and 26-3==23
+@@take m9r-unit8 6: f2 f3
+
+@@page 10 | Cumulative frequency | 5.08, 5.13 | 3,7 | Tables and graphs | C
+Draw a cumulative frequency graph, and read the median, the quartiles and percentages from it.
+@@take m9r-unit8 11: m1 m2 m3 m4 f1 f2 f3

@@ -1,0 +1,137 @@
+@@take 1 | m9r-unit8 a: m2
+@@take 2 | m9r-unit8 a: m4
+@@take 3 | m9r-unit8 a: m5
+@@take 4 | m9r-unit8 a: m7
+@@take 5 | m9r-unit8 a: m9
+@@take 6 | m9r-unit8 a: m8
+@@take 7 | m9r-unit8 a: m10
+@@mcq 8 | Common mistake
+The box plot shows the mass of $120$ parcels. How many parcels have a mass of more than $4$ kg?
+
+[[boxplot 0 16 2 | 1 4 6 11 15 | Parcels | xl Mass (kg)]]
+* About $90$ :: $4$ is the lower quartile, so three quarters are above it.
+- About $30$ :: This is the number below $4$ kg. ::: Counted the wrong side.
+- About $60$ :: This is the number inside the box. ::: Counted the box only.
+- About $94$ :: The parts do not hold values in proportion to their length. ::: Used lengths on the scale.
+~plan Find which of the five values is $4$. It tells how much of the data is above it.
+>> $4 = Q_1$, so $75\%$ of the values are above it || Three of the four parts.
+~rule Boxplot | $Q_1 = 4$
+>> $0.75 \times 120 = 90$ || Take $75\%$ of the parcels.
+~check The first part holds $30$ parcels, and $30 + 90 = 120$.
+?? 0.75*120==90
+@@take 9 | m9r-unit8 a: m6
+@@take 10 | m9r-unit8 a: m11
+@@take 1 | m9r-unit8 a: f2
+@@take 2 | m9r-unit8 a: f4
+@@take 3 | m9r-unit8 a: f5
+@@take 4 | m9r-unit8 a: f7
+@@take 5 | m9r-unit8 a: f9
+@@take 6 | m9r-unit8 a: f8
+@@take 7 | m9r-unit8 a: f10
+@@frq 8 | On-level | A swimming class
+The ages of the $10$ people in a swimming class, in order, are
+
+$13, \; 15, \; 16, \; 18, \; 19, \; 21, \; 22, \; 24, \; 25, \; 41$
+(a) [3] Find the five-number summary: the minimum, the lower quartile $Q_1$, the median, the upper quartile $Q_3$ and the maximum.
+~plan Each half has five values, so each quartile is the middle one of five.
+>> minimum $13$, maximum $41$ || The first and the last value. || A1
+~rule Five-number summary | $10$ values in order
+>> $Q_1 = 16$, $Q_3 = 24$ || The $3$rd value in each half. || A1
+>> median $= \dfrac{19 + 21}{2} = 20$ || Between the $5$th and the $6$th value. || A1
+~check Five values are below $20$ and five are above it.
+= $13, \; 16, \; 20, \; 24, \; 41$
+?? (19+21)/2==20
+(b) [2] Test the largest age with the $1.5 \times \text{IQR}$ rule.
+~plan Go $1.5$ times the length of the box to the right of the box.
+>> $24 + 1.5 \times (24 - 16) = 36$ || The interquartile range is $8$. || M1
+~rule 1.5 times IQR rule | $Q_3 = 24$, $\text{IQR} = 8$
+>> $41 > 36$, so $41$ is an outlier || Compare. || A1
+~check The box is $8$ years long, and $41$ is $17$ years past it, more than two boxes.
+= $41$ is an outlier
+?? 24+1.5*8==36
+(c) [2] Draw the box plot. Show the outlier as a point.
+~plan The right whisker stops at the largest age that is not an outlier.
+>> The whiskers end at $13$ and $25$ || $25 < 36$. || A1
+~rule Five-number summary | box from $16$ to $24$, line at $20$
+>> [[boxplot 10 45 5 | 13 16 20 24 25 | Class | out 41 | xl Age (years)]] || The point at $41$ is separate. || A1
+~check The lower limit is $16 - 12 = 4$, so $13$ is not an outlier.
+= A box from $16$ to $24$, line at $20$, whiskers to $13$ and $25$, point at $41$
+?? 16-12==4
+@@take 9 | m9r-unit8 a: f6
+@@take 10 | m9r-unit8 a: f11
+@@frq 1,2,4 | Multistage | Four numbers
+Four numbers are $3$, $5$, $a$ and $b$, where $a < b$. Their mean is $6$ and their standard deviation $\sigma$ is $\sqrt5$.
+(a) [1] Show that $a + b = 16$.
+~plan Use the mean to get the total.
+>> $4 \times 6 = 24$, and $24 - 3 - 5 = 16$ || Take the two known numbers from the total. || A1
+~rule Mean | four numbers with mean $6$
+~check $\dfrac{3 + 5 + 16}{4} = \dfrac{24}{4} = 6$.
+= $a + b = 16$
+?? (3+5+16)/4==6
+(b) [4] Show that $a^2 - 16a + 63 = 0$.
+~plan Square the standard deviation. It is the mean of the squared distances from $6$. Write $b$ as $16 - a$.
+>> The four squared distances add to $4 \times 5 = 20$ || Square both sides: $\sigma^2 = 5$. || M1
+~rule Standard deviation | $\bar{x} = 6$, $n = 4$, $\sigma^2 = 5$
+>> $9 + 1 + (a - 6)^2 + (10 - a)^2 = 20$ || The distances are $3 - 6$, $5 - 6$, $a - 6$ and $b - 6 = 10 - a$. || M1
+>> $2a^2 - 32a + 136 = 10$ || Expand and collect like terms. || A1
+>> $a^2 - 16a + 63 = 0$ || Subtract $10$ and divide by $2$. || A1
+~check Test $a = 7$ in both forms: $9 + 1 + 1 + 9 = 20$, and $49 - 112 + 63 = 0$.
+= $a^2 - 16a + 63 = 0$
+?? expand((x-6)**2+(10-x)**2-10-2*(x**2-16*x+63))==0
+(c) [2] Find $a$ and $b$.
+~plan Factor the quadratic equation. The two solutions add to $16$.
+>> $(a - 7)(a - 9) = 0$ || Two numbers with product $63$ and sum $16$. || M1
+~rule Zero product property | $a = 7$ or $a = 9$
+>> $a = 7$, $b = 9$ || $a$ is the smaller one. || A1
+~check The squared distances from $6$ are $9, 1, 1, 9$ with mean $\dfrac{20}{4} = 5$.
+= $a = 7$, $b = 9$
+?? 7*9==63 and 7+9==16
+(d) [2] Every number is multiplied by $3$, and then $4$ is subtracted. Find the new mean and the new standard deviation.
+~plan The mean follows both changes. The standard deviation follows only the multiplication.
+>> new mean: $3 \times 6 - 4 = 14$ || Do both steps. || A1
+~rule Linear change of data | $\times 3$, then $-4$
+>> new standard deviation: $3\sqrt5 \approx 6.71$ || Subtracting $4$ does not change distances. || A1
+~check The new numbers are $5, 11, 17, 23$, with sum $56$ and mean $\dfrac{56}{4} = 14$.
+= Mean $14$, standard deviation $3\sqrt5 \approx 6.71$
+?? (5+11+17+23)/4==14 and near(3*sqrt(5),6.71)
+@@frq 3,8,9 | Multistage | Dogs at two clinics
+The masses of $15$ dogs at clinic A, in kilograms and in order, are
+
+$6, \; 8, \; 9, \; 11, \; 12, \; 14, \; 15, \; 16, \; 18, \; 19, \; 21, \; 22, \; 24, \; 27, \; 45$
+(a) [2] Find the median and the interquartile range.
+~plan With $15$ values, the $8$th is the median. Each half has $7$ values.
+>> median $16$, $Q_1 = 11$, $Q_3 = 22$ || The $8$th, the $4$th and the $12$th value. || M1
+~rule Quartiles | $7$ values in each half
+>> $22 - 11 = 11$ || Subtract the quartiles. || A1
+~rule Interquartile range | $Q_1 = 11$, $Q_3 = 22$
+~check $3 + 1 + 3 + 1 + 3 + 1 + 3 = 15$ values.
+= Median $16$ kg, IQR $11$ kg
+?? 3+1+3+1+3+1+3==15
+(b) [3] Draw a box plot and show any outliers.
+~plan Test both ends before you draw the whiskers.
+>> limits: $11 - 16.5 = -5.5$ and $22 + 16.5 = 38.5$ || $1.5 \times 11 = 16.5$. || M1
+~rule 1.5 times IQR rule | $\text{IQR} = 11$
+>> $45$ is an outlier, so the right whisker ends at $27$ || $45 > 38.5$. || A1
+>> [[boxplot 0 50 5 | 6 11 16 22 27 | Clinic A | out 45 | xl Mass (kg)]] || Draw the box, the line, the whiskers and the point. || A1
+~check No mass is below $-5.5$ kg, so there is no outlier on the left.
+= A box from $11$ to $22$, line at $16$, whiskers to $6$ and $27$, point at $45$
+?? 22+1.5*11==38.5
+(c) [3] For clinic B the five-number summary is $4, \; 7, \; 9, \; 18, \; 31$. Compare the masses at the two clinics.
+~plan Compare the centers, then the spreads, and use the words of the situation.
+>> [[boxplot 0 50 5 | 6 11 16 22 27 | Clinic A | out 45 | 4 7 9 18 31 | Clinic B | xl Mass (kg)]] || Draw both on one scale.
+>> The median is $16$ kg at A and $9$ kg at B, so dogs at A are heavier in general || Compare the medians. || A1
+~rule Comparing distributions | medians $16$ and $9$
+>> The interquartile ranges are both $11$ kg || $18 - 7 = 11$. || M1
+>> So the middle half of the masses is spread equally at both clinics || Say what it means. || A1
+~check Each of the quartiles of A is also larger than the one of B: $11 > 7$ and $22 > 18$.
+= Dogs at A are heavier in general, and the middle halves have the same spread
+?? 18-7==11
+(d) [2] The mass of $45$ kg was a mistake and is removed. Find the new median.
+~plan Now $14$ values are left, so the median is between two values.
+>> The $7$th and $8$th values are $15$ and $16$ || Half of $14$ is $7$. || M1
+~rule Median | $n = 14$
+>> $\dfrac{15 + 16}{2} = 15.5$ kg || Take the middle. || A1
+~check The median moves only a little, because it does not depend on how large the outlier was.
+= $15.5$ kg
+?? (15+16)/2==15.5
+@@take 6,7,10 | m9r-unit8 a: f14
