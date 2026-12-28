@@ -658,3 +658,8 @@ Paths of a tree diagram | multiply along a path, add the paths that count | Alon
 Order matters or not | arrangements, codes, ranks: permutations; groups, teams, hands: combinations | Ask if a swap of two members gives a new result.
 Permutations formula | ${}_{n}P_{r} = \dfrac{n!}{(n - r)!} = n(n - 1)\cdots$ ($r$ factors) | There is one choice fewer for each new place.
 Combinations formula | ${}_{n}C_{r} = \dfrac{{}_{n}P_{r}}{r!} = \dfrac{n!}{r!\,(n - r)!}$ | Each group of $r$ was counted once for every one of its $r!$ orders.
+
+# Math 10 Regular Unit 6: angles that share a sine or cosine
+Supplementary sine and cosine | $\sin(180^\circ - \theta) = \sin\theta$ and $\cos(180^\circ - \theta) = -\cos\theta$ | On the unit circle the points at $\theta$ and $180^\circ - \theta$ are mirror images in the $y$-axis. They have the same height, and their distances across have opposite signs.
+Complementary sine and cosine | $\sin(90^\circ - \theta) = \cos\theta$ and $\cos(90^\circ - \theta) = \sin\theta$ | The side opposite one acute angle of a right triangle is the side adjacent to the other. So the sine of one angle and the cosine of the other are the same fraction.
+Negative angles | $\sin(-\theta) = -\sin\theta$ and $\cos(-\theta) = \cos\theta$ | A negative angle turns clockwise, so it ends at the mirror image in the $x$-axis. The height changes sign and the distance across stays the same.

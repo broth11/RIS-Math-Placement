@@ -1,0 +1,319 @@
+@@mcq 1 | Key idea
+Which expression gives the area of the triangle?
+
+[[geo auto | poly 0,0 14,0 -4.23,7.95 | side 14,0 0,0 14 m | side 0,0 -4.23,7.95 9 m | ang 0,0 14,0 -4.23,7.95 118°]]
+
+* $\dfrac12 (9)(14)\sin 118^\circ$ :: The angle is between the two sides, so the formula applies directly.
+- $\dfrac12 (9)(14)\cos 118^\circ$ :: The cosine is negative here, so this would give a negative area. ::: Used the cosine in the area formula.
+- $\dfrac12 (9)(14)$ :: That is the area only when the sides are perpendicular. ::: Treated the triangle as a right triangle.
+- $(9)(14)\sin 118^\circ$ :: That is the area of a parallelogram. ::: Left out the $\dfrac12$.
+~plan Two sides are labeled, and the labeled angle is where they meet.
+>> $\text{Area} = \dfrac12 (9)(14)\sin 118^\circ$ || Substitute into the area formula.
+~rule Area from two sides and an angle | $a = 9$, $b = 14$, $C = 118^\circ$
+~check The value is $55.6$ m$^2$, less than the $63$ m$^2$ that perpendicular sides would give.
+?? near(63*sin(rad(118)),55.6)
+@@take 2 | apc-unit4 a: m1
+@@mcq 3 | First step
+In triangle $PQR$, $P = 36^\circ$, $Q = 104^\circ$ and $PQ = 15$ cm. Which equation gives $QR$ in one step?
+
+[[geo auto | poly 0,0 15,0 18.32,13.31 | side 15,0 0,0 15 cm | ang 0,0 15,0 18.32,13.31 36° | ang 15,0 18.32,13.31 0,0 104° | tag 0,0 w P | tag 15,0 se Q | tag 18.32,13.31 ne R]]
+
+* $\dfrac{QR}{\sin 36^\circ} = \dfrac{15}{\sin 40^\circ}$ :: $QR$ faces $P$, and the $15$ cm side faces $R = 40^\circ$.
+- $\dfrac{QR}{\sin 36^\circ} = \dfrac{15}{\sin 104^\circ}$ :: The $15$ cm side does not face $Q$. ::: Matched the side with an angle at its end.
+- $\dfrac{QR}{\sin 40^\circ} = \dfrac{15}{\sin 36^\circ}$ :: $QR$ faces $P$, not $R$. ::: Swapped the two angles.
+- $\dfrac{QR}{36} = \dfrac{15}{40}$ :: Sides are in proportion to the sines of the angles, not the angles. ::: Left out the sines.
+~plan Write down the angle that faces each side. One of the angles is not given.
+>> $R = 180^\circ - 36^\circ - 104^\circ = 40^\circ$ || Find the third angle, which faces $PQ$.
+~rule Angle sum of a triangle | $A = 36^\circ$, $B = 104^\circ$
+>> $\dfrac{QR}{\sin 36^\circ} = \dfrac{15}{\sin 40^\circ}$ || Match each side with the angle it faces.
+~rule Law of sines | $a = QR$, $A = 36^\circ$, $b = 15$, $B = 40^\circ$
+~check $36^\circ$ is a little smaller than $40^\circ$, and the equation gives $QR = 13.7$, a little less than $15$.
+?? near(15*sin(rad(36))/sin(rad(40)),13.7)
+@@mcq 4 | Conclusion
+In triangle $ABC$, $A = 60^\circ$, $AC = 10$ and $BC = 7$. How many triangles fit?
+* None :: The height from $C$ is $8.66$, so a side of $7$ is too short to reach the base.
+- One :: Compare $7$ with the height from $C$. ::: Did not test whether the side reaches the base.
+- Two :: The side must be longer than the height to meet the base twice. ::: Assumed that two sides and an angle not between them always give two triangles.
+- Infinitely many :: The angle and two sides leave at most two choices. ::: Thought that the third side was free.
+~plan Find the shortest distance from $C$ to the base line and compare it with $BC$.
+>> [[geo auto | seg 0,0 9,0 | seg 0,0 5,8.66 | dash 5,8.66 5,0 | rt 5,0 9,0 5,8.66 | seg 5,8.66 7.4,2.08 | side 0,0 5,8.66 10 | side 5,8.66 7.4,2.08 7 | ang 0,0 9,0 5,8.66 60° | tag 0,0 sw A | tag 5,8.66 n C]] || The side of length $7$ hangs above the base.
+>> $10\sin 60^\circ = 8.66$ || Work out the height from $C$.
+~rule Sine ratio | $\theta = 60^\circ$, hypotenuse $10$
+>> $7 < 8.66$, so there is no triangle || Compare the side with the height.
+~check The law of sines agrees: $\sin B = \dfrac{10\sin 60^\circ}{7} = 1.24$, which is impossible.
+?? near(10*sin(rad(60))/7,1.24)
+@@mcq 5 | First step
+You know $AB = 6$, $AC = 9$ and $A = 48^\circ$, and you want angle $B$. Which plan works?
+* Find $BC$ with the law of cosines, then $B$ with the law of cosines or the law of sines :: The angle is between the known sides, so the third side comes first.
+- Find $B$ with the law of sines straight away :: The side opposite $A$ is not known. ::: Used the law of sines without a complete pair.
+- Find $B$ as $\dfrac{180^\circ - 48^\circ}{2}$ :: That needs $AB = AC$. ::: Treated the triangle as isosceles.
+- Find $B$ with $\tan B = \dfrac96$ :: The triangle has no right angle. ::: Used a right triangle ratio.
+~plan Check for a complete pair. $A$ is known, but the side facing it is not.
+>> $BC^2 = 6^2 + 9^2 - 2(6)(9)\cos 48^\circ$ || Find the missing side first.
+~rule Law of cosines | $a = 6$, $b = 9$, $C = 48^\circ$, $c = BC$
+>> Then $\dfrac{\sin B}{9} = \dfrac{\sin 48^\circ}{BC}$ || Now $A$ and $BC$ are a complete pair, and $B$ faces $AC$.
+~rule Law of sines | $a = 9$, $A = B$, $b = BC$, $B = 48^\circ$
+~check $AC$ is the longest side, so $B$ is the largest angle. Test if it is obtuse before you accept an answer.
+@@mcq 6 | Common mistake
+Given that $\sin 72^\circ = k$, which is equal to $\cos 162^\circ$?
+* $-k$ :: $\cos 162^\circ = -\cos 18^\circ = -\sin 72^\circ$.
+- $k$ :: $162^\circ$ is obtuse, so its cosine is negative. ::: Forgot to change the sign.
+- $1 - k$ :: The two values are opposites, not parts of $1$. ::: Mixed this up with an identity that contains $1$.
+- $-\dfrac1k$ :: No division is needed. ::: Used the rule for perpendicular slopes.
+~plan Change the obtuse angle to an acute one first. Then compare it with $72^\circ$.
+>> $\cos 162^\circ = -\cos 18^\circ$ || Subtract from $180^\circ$ and change the sign.
+~rule Supplementary sine and cosine | $\theta = 18^\circ$
+>> $-\cos 18^\circ = -\sin 72^\circ = -k$ || $18^\circ$ and $72^\circ$ add to $90^\circ$.
+~rule Complementary sine and cosine | $\theta = 72^\circ$
+~check On the calculator, $\cos 162^\circ = -0.951$ and $\sin 72^\circ = 0.951$.
+?? near(cos(rad(162)),float(N(-sin(rad(72)))))
+@@frq 1 | On-level | A garden bed
+A triangular garden bed has sides of $4.5$ m and $6$ m that meet at an angle of $72^\circ$.
+
+[[geo auto | poly 0,0 6,0 1.39,4.28 | side 6,0 0,0 6 m | side 0,0 1.39,4.28 4.5 m | ang 0,0 6,0 1.39,4.28 72°]]
+
+(a) [2] Find the area of the bed.
+~plan The angle is where the two known sides meet, so the area formula with sine fits.
+>> $\text{Area} = \dfrac12 (4.5)(6)\sin 72^\circ$ || Substitute the sides and the angle. || M1
+~rule Area from two sides and an angle | $a = 4.5$, $b = 6$, $C = 72^\circ$
+>> $\text{Area} = 12.8 \; (12.839\ldots)$ m$^2$ || Work out the product. || A1
+~check The largest possible area with these sides is $13.5$ m$^2$, and $72^\circ$ is not far from $90^\circ$.
+= $12.8$ m$^2$
+?? near(13.5*sin(rad(72)),12.8)
+(b) [3] The gardener keeps the two sides but changes the angle so that the area is $10$ m$^2$. Find the two possible angles.
+~plan Now the area is known and the angle is not. Solve for the sine, and remember that it has two angles.
+>> $10 = \dfrac12 (4.5)(6)\sin\theta$, so $\sin\theta = 0.7407\ldots$ || Let $\theta$ be the new angle, and divide by $13.5$. || M1
+~rule Area from two sides and an angle | $a = 4.5$, $b = 6$, $C = \theta$
+>> $\theta = 47.8^\circ \; (47.794\ldots)$ || Use the inverse sine. || A1
+~rule Inverse trigonometric ratio | $k = 0.7407\ldots$
+>> $\theta = 180^\circ - 47.794\ldots^\circ = 132.2^\circ$ || Subtract from $180^\circ$ for the obtuse angle. || A1
+~rule Supplementary sine and cosine | the acute angle is $47.8^\circ$
+~check Both angles have the sine $0.741$, and $13.5 \times 0.741 = 10.0$.
+= $47.8^\circ$ and $132.2^\circ$
+?? near(deg(asin(10/13.5)),47.8)
+@@frq 2 | On-level | A shortcut
+Mina walks $450$ m from her home $H$ to a shop $S$, turns, and walks $700$ m to the station $T$. The angle at $S$ is $115^\circ$.
+
+[[geo auto | poly 0,0 700,0 -190.18,407.84 | side 700,0 0,0 700 m | side 0,0 -190.18,407.84 450 m | ang 0,0 700,0 -190.18,407.84 115° | tag 0,0 sw S | tag 700,0 e T | tag -190.18,407.84 nw H]]
+
+(a) [3] Find the straight distance $HT$.
+~plan $HT$ faces the known angle, and the other two sides are known.
+>> $HT^2 = 450^2 + 700^2 - 2(450)(700)\cos 115^\circ$ || Substitute into the law of cosines. || M1
+~rule Law of cosines | $a = 450$, $b = 700$, $C = 115^\circ$, $c = HT$
+>> $HT^2 = 958\,749.5\ldots$ || Work out the right side in one entry. The cosine is negative. || A1
+>> $HT = 979 \; (979.15\ldots)$ m || Take the square root. || A1
+~check With a right angle at $S$ the distance would be $832$ m. The wider angle gives more.
+= $979$ m
+?? near(sqrt(450**2+700**2-630000*cos(rad(115))),979)
+(b) [1] How much shorter is the straight path?
+~plan Compare the straight path with the two legs added together.
+>> $450 + 700 - 979.15\ldots = 171$ m || Subtract, using the unrounded distance. || A1
+~skip rule: a single subtraction
+~check The direct path has to be the shorter one, so the difference is positive.
+= $171$ m
+?? near(1150-979.16,171)
+(c) [3] Find angle $H$.
+~plan You now know all three sides, and $H$ faces $ST$.
+>> $\dfrac{\sin H}{700} = \dfrac{\sin 115^\circ}{979.15\ldots}$ || Use $HT$ and the $115^\circ$ angle as the known pair. || M1
+~rule Law of sines | $a = 700$, $A = H$, $b = 979.15\ldots$, $B = 115^\circ$
+>> $\sin H = 0.6479\ldots$ || Multiply both sides by $700$. || M1
+>> $H = 40.4^\circ \; (40.384\ldots)$ || Use the inverse sine. $H$ is acute, because $S$ is already obtuse. || A1
+~rule Inverse trigonometric ratio | $k = 0.6479\ldots$
+~check Then $T = 24.6^\circ$, the smallest angle, and it faces the shortest side.
+= $40.4^\circ$
+?? near(deg(asin(700*sin(rad(115))/979.16)),40.4)
+@@frq 3 | On-level | A cable to a mast
+A mast $MN$ leans on a slope. A cable runs from the top $M$ to a point $K$ on the ground. In triangle $KMN$, angle $K = 34^\circ$, angle $N = 101^\circ$ and $MN = 8.5$ m.
+
+[[geo auto | poly 0,0 10.75,0 12.37,8.34 | side 12.37,8.34 10.75,0 8.5 m | ang 0,0 10.75,0 12.37,8.34 34° | ang 10.75,0 12.37,8.34 0,0 101° | tag 0,0 w K | tag 10.75,0 se N | tag 12.37,8.34 ne M]]
+
+(a) [2] Find the length of the cable, $KM$.
+~plan $MN$ faces $K$, which gives a complete pair, and the cable faces $N$.
+>> $\dfrac{KM}{\sin 101^\circ} = \dfrac{8.5}{\sin 34^\circ}$ || Match each side with the angle that it faces. || M1
+~rule Law of sines | $a = KM$, $A = 101^\circ$, $b = 8.5$, $B = 34^\circ$
+>> $KM = 14.9 \; (14.921\ldots)$ m || Multiply both sides by $\sin 101^\circ$. || A1
+~check The cable faces the largest angle, so it should be the longest side.
+= $14.9$ m
+?? near(8.5*sin(rad(101))/sin(rad(34)),14.9)
+(b) [3] Find the distance $KN$.
+~plan $KN$ faces angle $M$, so find that angle first.
+>> $M = 180^\circ - 34^\circ - 101^\circ = 45^\circ$ || Subtract the known angles from $180^\circ$. || A1
+~rule Angle sum of a triangle | $A = 34^\circ$, $B = 101^\circ$
+>> $\dfrac{KN}{\sin 45^\circ} = \dfrac{8.5}{\sin 34^\circ}$ || Use the same known pair. || M1
+~rule Law of sines | $a = KN$, $A = 45^\circ$, $b = 8.5$, $B = 34^\circ$
+>> $KN = 10.7 \; (10.748\ldots)$ m || Multiply both sides by $\sin 45^\circ$. || A1
+~check The sides $8.5$, $10.7$, $14.9$ go up in the same order as $34^\circ$, $45^\circ$, $101^\circ$.
+= $10.7$ m
+?? near(8.5*sin(rad(45))/sin(rad(34)),10.7)
+@@frq 4 | On-level | A swinging gate
+In triangle $ABC$, $A = 32^\circ$, $BC = 8$ m and $AC = 13$ m.
+
+[[geo auto | poly 0,0 15.09,0 11.02,6.89 | side 11.02,6.89 15.09,0 8 m | side 0,0 11.02,6.89 13 m | ang 0,0 15.09,0 11.02,6.89 32° | tag 0,0 w A | tag 15.09,0 e B | tag 11.02,6.89 ne C | dash 11.02,6.89 6.96,0 | tag 6.96,0 s B′]]
+
+(a) [3] Find the two possible sizes of angle $ABC$.
+~plan The $8$ m side faces the known angle, and the two positions in the diagram show that there are two answers.
+>> $\sin B = \dfrac{13\sin 32^\circ}{8} = 0.861\ldots$ || Use the complete pair $BC$ and $A$. || M1
+~rule Law of sines | $a = 8$, $A = 32^\circ$, $b = 13$
+>> $B = 59.4^\circ \; (59.442\ldots)$ || Find the acute angle. || A1
+~rule Inverse trigonometric ratio | $k = 0.861\ldots$
+>> $B = 180^\circ - 59.442\ldots^\circ = 120.6^\circ$ || Find the obtuse angle. It fits, because $32^\circ + 120.6^\circ < 180^\circ$. || A1
+~rule Ambiguous case | $A = 32^\circ$
+~check $CB$ and $CB'$ are equal, so triangle $CB'B$ is isosceles. The angle at $B'$ inside it is also $59.4^\circ$.
+= $59.4^\circ$ or $120.6^\circ$
+?? near(deg(asin(13*sin(rad(32))/8)),59.4)
+(b) [3] Find the longer possible length of $AB$.
+~plan The longer base goes with the acute angle at $B$.
+>> $C = 180^\circ - 32^\circ - 59.442\ldots^\circ = 88.55\ldots^\circ$ || Find the angle that faces $AB$. || M1
+~rule Angle sum of a triangle | $A = 32^\circ$, $B = 59.442\ldots^\circ$
+>> $AB = \dfrac{8\sin 88.55\ldots^\circ}{\sin 32^\circ}$ || Use the known pair again. || M1
+~rule Law of sines | $c = AB$, $a = 8$, $A = 32^\circ$
+>> $AB = 15.1 \; (15.091\ldots)$ m || Work out the quotient. || A1
+~check $C$ is almost $90^\circ$, and $\sqrt{13^2 + 8^2} = 15.3$ is close to the answer.
+= $15.1$ m
+?? near(8*sin(rad(88.5576))/sin(rad(32)),15.1)
+@@frq 5 | On-level | Two ships
+Two ships leave a port $P$ at the same time. Ship $A$ travels $13$ km and ship $B$ travels $20$ km. The angle between their paths is $38^\circ$.
+
+[[geo auto | poly 0,0 20,0 10.24,8 | side 20,0 0,0 20 km | side 0,0 10.24,8 13 km | ang 0,0 20,0 10.24,8 38° | tag 0,0 w P | tag 20,0 e B | tag 10.24,8 n A]]
+
+(a) [3] Find the distance between the ships.
+~plan Two sides and the angle between them point to one rule.
+>> $AB^2 = 13^2 + 20^2 - 2(13)(20)\cos 38^\circ$ || Substitute into the law of cosines. || M1
+~rule Law of cosines | $a = 13$, $b = 20$, $C = 38^\circ$, $c = AB$
+>> $AB^2 = 159.2\ldots$ || Work out the right side. || A1
+>> $AB = 12.6 \; (12.618\ldots)$ km || Take the square root. || A1
+~check The distance must be more than $20 - 13 = 7$ km and less than $33$ km.
+= $12.6$ km
+?? near(sqrt(569-520*cos(rad(38))),12.6)
+(b) [3] Find angle $PAB$.
+~plan $PAB$ faces the $20$ km side, the longest one, so it could be obtuse. The law of cosines shows this without a second step.
+>> $\cos A = \dfrac{13^2 + 159.2\ldots - 20^2}{2(13)(12.618\ldots)}$ || Solve the law of cosines for the angle that faces $PB$. || M1
+~rule Law of cosines | $a = 13$, $b = AB$, $c = 20$, $C = A$
+>> $\cos A = -0.2187\ldots$ || The negative sign means that the angle is obtuse. || A1
+>> $A = 102.6^\circ \; (102.63\ldots)$ || Use the inverse cosine. || A1
+~rule Inverse trigonometric ratio | $k = -0.2187\ldots$
+!> With the law of sines the calculator shows $77.4^\circ$, and you would have to subtract it from $180^\circ$.
+~check $B$ is then $39.4^\circ$, and all three angles add to $180^\circ$.
+= $102.6^\circ$
+?? near(deg(acos((169+159.236-400)/(26*12.6189))),103)
+@@frq 6 | On-level | Reading a table of values
+The table gives some sines and cosines as letters.
+
+$\begin{array}{c|ccc} \theta & 15^\circ & 40^\circ & 50^\circ \\ \hline \sin\theta & a & b & c \\ \cos\theta & d & c & b \end{array}$
+
+(a) [1] Explain why the letter $c$ appears twice.
+~plan Look at the two angles that go with $c$.
+>> $\sin 50^\circ = \cos 40^\circ$, because $50^\circ + 40^\circ = 90^\circ$ || The two angles are complementary. || R1
+~rule Complementary sine and cosine | $\theta = 40^\circ$
+~check In a right triangle with a $40^\circ$ angle, the other acute angle is $50^\circ$, and the same two sides make both ratios.
+= $50^\circ$ and $40^\circ$ add to $90^\circ$, so $\sin 50^\circ = \cos 40^\circ$
+?? near(sin(rad(50)),float(N(cos(rad(40)))))
+(b) [3] Write $\sin 165^\circ$, $\cos 140^\circ$ and $\sin(-15^\circ)$ in terms of the letters.
+~plan Connect each angle with $15^\circ$ or $40^\circ$, then decide on the sign.
+>> $\sin 165^\circ = \sin 15^\circ = a$ || Subtract from $180^\circ$. The sine keeps its sign. || A1
+~rule Supplementary sine and cosine | $\theta = 15^\circ$
+>> $\cos 140^\circ = -\cos 40^\circ = -c$ || Subtract from $180^\circ$. The cosine changes sign. || A1
+~rule Supplementary sine and cosine | $\theta = 40^\circ$
+>> $\sin(-15^\circ) = -\sin 15^\circ = -a$ || A clockwise turn puts the point below the $x$-axis. || A1
+~rule Negative angles | $\theta = 15^\circ$
+~check All of $a$, $b$, $c$, $d$ are positive, so the signs of the answers match the signs of the three values: $+$, $-$, $-$.
+= $a$, $-c$, $-a$
+?? near(sin(rad(165)),float(N(sin(rad(15))))) and near(cos(rad(140)),float(N(-cos(rad(40)))))
+@@frq 1,2,3 | Multistage | A triangular park
+A park has the shape of a triangle with sides $AB = 70$ m, $BC = 50$ m and $AC = 90$ m.
+
+[[geo auto | poly 0,0 90,0 58.33,38.69 | side 90,0 0,0 90 m | side 0,0 58.33,38.69 70 m | side 58.33,38.69 90,0 50 m | tag 0,0 sw A | tag 90,0 se C | tag 58.33,38.69 n B]]
+
+(a) [3] Find angle $B$.
+~plan Three sides are known and no angle. $B$ faces the longest side.
+>> $\cos B = \dfrac{70^2 + 50^2 - 90^2}{2(70)(50)}$ || Solve the law of cosines for the angle. || M1
+~rule Law of cosines | $a = 70$, $b = 50$, $c = 90$, $C = B$
+>> $\cos B = -0.1$ || Work out the fraction. || A1
+>> $B = 95.7^\circ \; (95.739\ldots)$ || Use the inverse cosine. || A1
+~rule Inverse trigonometric ratio | $k = -0.1$
+~check $70^2 + 50^2 = 7400$ is less than $90^2 = 8100$, so the angle is a little over $90^\circ$.
+= $95.7^\circ$
+?? near(deg(acos(-0.1)),95.7)
+(b) [2] Find the area of the park, to the nearest $10$ m$^2$.
+~plan $B$ is between the $70$ m and $50$ m sides.
+>> $\dfrac12 (70)(50)\sin 95.739\ldots^\circ$ || Substitute the two sides that meet at $B$. || M1
+~rule Area from two sides and an angle | $a = 70$, $b = 50$, $C = B$
+>> $1741.2\ldots$, so $1740$ m$^2$ || Work out the product and round. || A1
+~check A right angle at $B$ would give $1750$ m$^2$, only a little more.
+= $1740$ m$^2$
+?? near(1750*sin(acos(-0.1)),1740)
+(c) [3] A path goes from $B$ to a gate $G$ on $AC$. Angle $ABG = 40^\circ$. Find the length $BG$.
+~plan In triangle $ABG$ you know $AB$ and one angle. Find angle $A$ from the whole park, then the angle at $G$.
+>> $\cos A = \dfrac{70^2 + 90^2 - 50^2}{2(70)(90)}$, so $A = 33.55\ldots^\circ$ || Use the three sides of the park again. || M1
+~rule Law of cosines | $a = 70$, $b = 90$, $c = 50$, $C = A$
+>> $\angle AGB = 180^\circ - 40^\circ - 33.55\ldots^\circ = 106.4\ldots^\circ$ || Use the angles of triangle $ABG$. || M1
+~rule Angle sum of a triangle | the angles at $B$ and $A$ are $40^\circ$ and $33.55\ldots^\circ$
+>> [[geo auto | poly 0,0 90,0 58.33,38.69 | seg 58.33,38.69 46.9,0 | side 0,0 58.33,38.69 70 m | tag 0,0 sw A | tag 90,0 se C | tag 58.33,38.69 n B | tag 46.9,0 s G | ang 0,0 90,0 58.33,38.69 33.6°]] || $G$ is on $AC$, and $BG$ faces the angle at $A$.
+>> $BG = \dfrac{70\sin 33.55\ldots^\circ}{\sin 106.4\ldots^\circ} = 40.3$ m || $BG$ faces $A$, and the $70$ m side faces $G$. || A1
+~rule Law of sines | $a = BG$, $A = 33.55\ldots^\circ$, $b = 70$, $B = 106.4\ldots^\circ$
+~check The height of the park above $AC$ is $38.7$ m, so no path to $AC$ can be shorter than that.
+= $40.3$ m
+?? near(70*sin(rad(33.557))/sin(rad(106.443)),40.3)
+@@frq 3,5 | Multistage | Across a valley
+From a point $A$, the top $T$ of a hill has an angle of elevation of $24^\circ$. After walking $150$ m straight up a path that slopes at $10^\circ$ to $B$, the angle of elevation of $T$ is $38^\circ$.
+
+[[geo auto | poly 0,0 147.72,26.05 265.92,118.4 | dash 0,0 265.92,0 265.92,118.4 | dash 147.72,26.05 265.92,26.05 | side 0,0 147.72,26.05 150 m | tag 0,0 sw A | tag 147.72,26.05 s B | tag 265.92,118.4 n T]]
+
+(a) [2] Show that angle $TAB = 14^\circ$ and angle $ATB = 14^\circ$.
+~plan All the angles are measured from the horizontal, so subtract the directions of the lines.
+>> $\angle TAB = 24^\circ - 10^\circ = 14^\circ$ || At $A$, subtract the slope of the path from the line to $T$. || A1
+~rule Adjacent angles | $10^\circ$ and $14^\circ$ make $24^\circ$
+>> $\angle ATB = 38^\circ - 24^\circ = 14^\circ$ || The lines $AT$ and $BT$ make angles of $24^\circ$ and $38^\circ$ with the horizontal at $T$. || A1
+~rule Alternate angles | the horizontal at $T$ is parallel to the horizontals at $A$ and $B$
+~check Then angle $ABT = 152^\circ$. At $B$, the turn from the path to $BT$ is $38^\circ - 10^\circ = 28^\circ$, and $180^\circ - 28^\circ = 152^\circ$.
+= Both angles are $14^\circ$
+?? 24-10==14 and 38-24==14
+(b) [1] Write down the length of $BT$. Give a reason.
+~plan Two angles of triangle $ABT$ are equal.
+>> $BT = AB = 150$ m, because the triangle is isosceles || Sides that face equal angles are equal. || A1
+~rule Law of sines | $A = B = 14^\circ$, so $a = b$
+~check The law of sines gives $\dfrac{150\sin 14^\circ}{\sin 14^\circ} = 150$.
+= $150$ m
+?? 150==150
+(c) [3] Find the height of $T$ above $A$.
+~plan Climb in two parts: from $A$ to $B$, then from $B$ to $T$.
+>> $150\sin 10^\circ = 26.0\ldots$ m || Find the height of $B$ above $A$. || M1
+~rule Sine ratio | $\theta = 10^\circ$, hypotenuse $150$
+>> $150\sin 38^\circ = 92.3\ldots$ m || Find the height of $T$ above $B$. || M1
+~rule Sine ratio | $\theta = 38^\circ$, hypotenuse $150$
+>> $118 \; (118.39\ldots)$ m || Add the two heights. || A1
+~check The distance $AT$ is $2(150)\cos 14^\circ = 291$ m, and $291\sin 24^\circ = 118$.
+= $118$ m
+?? near(150*(sin(rad(10))+sin(rad(38))),118)
+@@frq 1,2,6 | Multistage | A letter for the angle
+In triangle $ABC$, $AB = 6$ cm, $BC = 5$ cm and angle $B = \theta$, where $\cos\theta = -\dfrac{3}{5}$.
+
+[[geo auto | poly 0,0 6,0 -3,4 | side 6,0 0,0 6 cm | side 0,0 -3,4 5 cm | ang 0,0 6,0 -3,4 θ | tag 0,0 sw B | tag 6,0 e A | tag -3,4 nw C]]
+
+(a) [2] Find the exact length of $AC$.
+~plan Two sides and the cosine of the angle between them are known. You do not need the angle itself.
+>> $AC^2 = 6^2 + 5^2 - 2(6)(5)\left(-\dfrac35\right) = 97$ || Substitute into the law of cosines. || M1
+~rule Law of cosines | $a = 6$, $b = 5$, $\cos C = -\dfrac35$, $c = AC$
+>> $AC = \sqrt{97}$ cm || Take the square root. $97$ is prime. || A1
+~check $\sqrt{97} \approx 9.85$ is less than $6 + 5 = 11$, so the triangle exists.
+= $\sqrt{97}$ cm
+?? 36+25+36==97
+(b) [2] Show that $\sin\theta = \dfrac45$.
+~plan Find the acute angle with cosine $\dfrac35$, then use supplementary angles.
+>> $\sin = \dfrac{\sqrt{5^2 - 3^2}}{5} = \dfrac45$ for the acute angle || Use a right triangle with hypotenuse $5$ and adjacent side $3$. || M1
+~rule Pythagorean theorem | hypotenuse $5$, one leg $3$
+>> $\sin\theta = \dfrac45$ || $\theta$ is the supplement of the acute angle, so the sine is the same. || A1
+~rule Supplementary sine and cosine | $\theta$ is obtuse, because $\cos\theta < 0$
+~check The squares of $\dfrac45$ and $\dfrac35$ add to $1$, as they must.
+= $\sin\theta = \dfrac45$
+?? sqrt(1-R(9,25))==R(4,5)
+(c) [3] $D$ is a point on the same side of $AB$ as $C$, with $BD = 5$ cm and angle $ABD = 180^\circ - \theta$. Show that triangles $ABC$ and $ABD$ have equal areas, and find that area.
+~plan Both triangles have sides of $6$ cm and $5$ cm that meet at $B$. Only the angle differs.
+>> Area of $ABD = \dfrac12 (6)(5)\sin(180^\circ - \theta)$ || Write the area with the new angle. || M1
+~rule Area from two sides and an angle | $a = 6$, $b = 5$, $C = 180^\circ - \theta$
+>> $\sin(180^\circ - \theta) = \sin\theta$, so the areas are equal || Supplementary angles have equal sines. || R1
+~rule Supplementary sine and cosine | $\theta$ is angle $ABC$
+>> $15 \times \dfrac45 = 12$ cm$^2$ || Substitute $\sin\theta$. || A1
+~check Both triangles have base $6$ and height $5 \times \dfrac45 = 4$.
+= Equal areas of $12$ cm$^2$
+?? 15*R(4,5)==12
