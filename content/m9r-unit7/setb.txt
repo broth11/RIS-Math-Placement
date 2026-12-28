@@ -1,0 +1,295 @@
+@@mcq 1 | Key idea
+A calculator graph of $y = 5.2 - 0.8x$ is shown. Which reading solves $5.2 - 0.8x = 0$?
+
+[[plot -1 9 -2 7 | line -0.8,5.2 | pt 0,5.2 ne A | pt 2,3.6 ne B | pt 6.5,0 ne C | pt 8,-1.2 ne D | step 1 1]]
+* The $x$-value at C :: At C the output is $0$.
+- The $y$-value at A :: A shows the output when $x = 0$. ::: Mixed up the two intercepts.
+- The $x$-value at B :: At B the output is $3.6$. ::: Chose any point on the line.
+- The $y$-value at D :: The output at D is negative. ::: Chose a point below the axis.
+~plan The left side of the equation is the height of the graph. The height must be $0$.
+>> The graph has height $0$ at C || C is on the $x$-axis.
+~rule Zeros of a function | $5.2 - 0.8x = 0$
+~check $x = \dfrac{5.2}{0.8} = 6.5$, which matches the position of C.
+?? R(52,8)==R(13,2)
+@@mcq 2 | Common mistake
+A student uses MIN on $y = x^2 - 5x + 2$ and gets $(2.5, -4.25)$. The student says, "The least value is $2.5$." What is the least value of $y$?
+* $-4.25$ :: The least value is an output, so read the second coordinate.
+- $2.5$ :: This tells where the least value happens. ::: Read the wrong coordinate.
+- $2$ :: This is the $y$-intercept. ::: Used the constant term.
+- $-1.75$ :: Do not add the coordinates. ::: Added the coordinates.
+~plan The question asks for a value of $y$.
+>> $y = -4.25$ at $x = 2.5$ || Read both coordinates and choose $y$.
+~rule Vertex of a parabola | opens upward: lowest point
+~check Substitute $x = 2.5$: $6.25 - 12.5 + 2 = -4.25$.
+?? R(25,4)-R(25,2)+2==R(-17,4)
+@@mcq 3 | Conclusion
+A calculator shows that $y = x^2 - 3x + 6$ and $y = x + 2$ touch at only one point, $(2, 4)$. How many solutions does the system have?
+* One, $(2, 4)$ :: Each common point is one solution, and there is only one.
+- Two, $x = 2$ and $y = 4$ :: Together these are one solution, a point. ::: Counted the coordinates as two solutions.
+- None, because the graphs only touch :: The touching point is on both graphs. ::: Thought that graphs must cross.
+- Infinitely many :: The graphs share only one point. ::: Mixed up touching and being the same graph.
+~plan A solution of a system is a point that is on both graphs.
+>> $(2, 4)$ is the only common point || So there is one solution.
+~rule Solution of a system | on the line and the parabola
+~check At $x = 2$ the parabola has height $4 - 6 + 6 = 4$ and the line has height $2 + 2 = 4$.
+?? 4-6+6==4
+@@take 4 | aps-unit4 b: m4
+@@take 5 | unit4 b: m9
+@@mcq 6 | Key idea
+On a graph with a regression line, a data point is $3$ units directly below the line. What is its residual?
+* $-3$ :: The actual value is $3$ less than the predicted value.
+- $3$ :: A point below the line has a negative residual. ::: Lost the sign.
+- $\dfrac13$ :: The residual is a difference, not a ratio. ::: Divided in place of subtracting.
+- It cannot be found without the equation :: The vertical distance from the line is enough. ::: Thought that both values are needed.
+~plan The residual is the signed vertical distance from the line to the point.
+>> actual $=$ predicted $- 3$ || The point is below the line.
+~rule Residual | actual minus predicted $= -3$
+~check If the prediction is $10$, the point is at $7$, and $7 - 10 = -3$.
+?? 7-10==-3
+@@take 7 | unit4 b: m6
+@@mcq 8 | First step
+A printer charges $3$ baht a page for up to $20$ pages. For more than $20$ pages, every page costs $2$ baht. Which condition goes with the rule $C = 2n$?
+* $n > 20$ :: The lower price is only for more than $20$ pages.
+- $n \geq 20$ :: Exactly $20$ pages is still "up to $20$". ::: Put the end in the wrong piece.
+- $n \leq 20$ :: Those pages cost $3$ baht each. ::: Swapped the two rules.
+- $n > 0$ :: Then small orders would have two prices. ::: Did not split the domain.
+~plan Read the words "up to" and "more than".
+>> "More than $20$" means $n > 20$ || $20$ is not included.
+~rule Circles on a number line | $>$ does not include $20$
+~check For $n = 20$ the price is $3(20) = 60$ baht, from the first rule only.
+?? 3*20==60
+@@frq 1 | On-level | Climbing a hill
+A walker's height above sea level is $h = 9.4t + 128$ meters after $t$ minutes.
+(a) [1] Write down the $h$-intercept and say what it means.
+~plan The $h$-intercept is the height when $t = 0$.
+>> $128$: the walker starts $128$ m above sea level || Give the number and its meaning. || A1
+~rule Intercepts | $t = 0$
+~check $9.4(0) + 128 = 128$.
+= $128$; the starting height in meters
+?? True
+(b) [2] Use a graph to find when the walker is $400$ m above sea level. Round to one decimal place.
+~plan The output is $400$. Graph the line $h = 400$ as well.
+>> [[plot 0 40 0 500 | fn 9.4x+128 ; 0 38 | ha 400 | pt 28.94,400 nw (28.9, 400) | xl t | yl h | step 10 100]]
+>> $9.4t + 128 = 400$ || Write the equation, then use INTSECT. || M1
+~rule Solution of a system | $h = 9.4t + 128$ and $h = 400$
+>> $t = 28.9$ minutes || Read the $t$-value. || A1
+~check The walker climbs $272$ m at $9.4$ m a minute, and $272 \div 9.4 = 28.9$.
+= $28.9$ minutes
+?? near(R(2720,94),28.936)
+(c) [1] How high is the walker after half an hour?
+~plan Half an hour is $30$ minutes.
+>> $h = 9.4(30) + 128 = 410$ m || Change hours to minutes first. || A1
+~rule Function notation | $t = 30$
+~check $30$ minutes is just after the time in (b), and $410$ is just above $400$.
+= $410$ m
+?? R(94,10)*30+128==410
+@@frq 2 | On-level | Zeros and sign
+Let $g(x) = 1.3x^2 - 4.2x - 6$. Use a graphing calculator. Round to the nearest hundredth.
+(a) [2] Find the coordinates of the lowest point of the graph.
+~plan The coefficient of $x^2$ is positive, so use MIN.
+>> [[plot -3 6 -11 8 | fn 1.3x^2-4.2x-6 | pt 1.62,-9.39 s (1.62, −9.39) | pt -1.07,0 sw −1.07 | pt 4.30,0 se 4.30 | step 1 2]]
+>> $x = 1.62$ || Read the first coordinate. || A1
+~rule Vertex of a parabola | opens upward: lowest point
+>> $y = -9.39$ || Read the second coordinate. || A1
+~check $x = \dfrac{4.2}{2(1.3)} = 1.615$, from the formula for the axis of symmetry.
+= $(1.62, -9.39)$
+?? near(R(42,26),1.6154) and near(-6-R(42,10)**2/(4*R(13,10)),-9.3923)
+(b) [2] Find the $x$-intercepts.
+~plan Use ROOT for each point on the $x$-axis.
+>> $x = -1.07$ || First intercept. || A1
+~rule Zeros of a function | $g(x) = 0$
+>> $x = 4.30$ || Second intercept. || A1
+~check Their average is $\dfrac{-1.07 + 4.30}{2} = 1.615$, the $x$-value of the lowest point.
+= $x = -1.07$ and $x = 4.30$
+?? near((R(42,10)-sqrt(R(1764,100)+R(312,10)))/R(26,10),-1.0725) and near((R(42,10)+sqrt(R(1764,100)+R(312,10)))/R(26,10),4.3032)
+(c) [2] For which values of $x$ is $g(x) > 0$?
+~plan Look for the parts of the graph above the $x$-axis. There are two.
+>> The graph is above the axis outside the zeros || It opens upward. || M1
+~rule Sign from a graph | $g(x) > 0$
+>> $x < -1.07$ or $x > 4.30$ || Write two inequalities. || A1
+~check $g(0) = -6$ is negative, and $0$ is not in the answer.
+= $x < -1.07$ or $x > 4.30$
+?? -6<0
+@@frq 3 | On-level | Meeting points
+(a) [3] Solve the system $4x + 5y = 30$ and $y = 1.2x - 3$. Round to two decimal places.
+~plan Write the first equation with $y$ alone, then graph both lines.
+>> $y = \dfrac{30 - 4x}{5}$ || Subtract $4x$ and divide by $5$. || M1
+~rule Balancing an equation | the same change on both sides
+>> [[plot -1 8 -4 8 | line -0.8,6 | dash 1.2,-3 | pt 4.5,2.4 e (4.50, 2.40) | step 1 1]] || Find the intersection. || M1
+~rule Solution of a system | on both lines
+>> $(4.50, 2.40)$ || Give both coordinates. || A1
+~check Put the point in the first equation: $4(4.5) + 5(2.4) = 18 + 12 = 30$.
+= $(4.50, 2.40)$
+?? 4*R(9,2)+5*R(12,5)==30 and R(12,10)*R(9,2)-3==R(12,5)
+(b) [3] Find the points where $y = 1.2x - 3$ meets $y = x^2 - 4x + 1$. Round to the nearest tenth.
+~plan The line is already in the calculator. Graph the parabola with it.
+>> [[plot -1 7 -5 8 | line 1.2,-3 | fd x^2-4x+1 | pt 0.94,-1.87 w 0.9 | pt 4.26,2.11 e 4.3 | step 1 1]] || They meet twice. || M1
+~rule Solution of a system | on the line and the parabola
+>> $(0.9, -1.9)$ || First point. || A1
+>> $(4.3, 2.1)$ || Second point. || A1
+~check The $x$-values solve $x^2 - 5.2x + 4 = 0$, and $0.9 + 4.3 = 5.2$, the sum of the solutions.
+= $(0.9, -1.9)$ and $(4.3, 2.1)$
+?? near(R(26,10)-sqrt(R(676,100)-4),0.93868,0.0001) and near(R(26,10)+sqrt(R(676,100)-4),4.26132,0.0001)
+@@take 4 | aps-unit4 b: f5
+@@take 5 | unit4 b: f13
+@@frq 6 | On-level | Residuals of a taxi model
+A line predicts the price of a taxi ride: $\hat{y} = 7x + 40$, where $x$ is the distance in kilometers and $y$ is in baht.
+| $x$ ¦ $2$ ¦ $4$ ¦ $6$ ¦ $8$ ¦ $10$
+| $y$ ¦ $57$ ¦ $65$ ¦ $80$ ¦ $99$ ¦ $109$
+(a) [3] Find the residuals for the five rides.
+~plan Find each predicted price, then calculate actual minus predicted.
+>> predictions: $54, 68, 82, 96, 110$ || Substitute each distance. || M1
+~rule Least-squares line | slope $7$, intercept $40$
+>> $57 - 54 = 3$ and $65 - 68 = -3$ || Keep the sign. || A1
+~rule Residual | actual minus predicted
+>> $80 - 82 = -2$, $99 - 96 = 3$ and $109 - 110 = -1$ || Do the other three. || A1
+~check The sum is $3 - 3 - 2 + 3 - 1 = 0$, as it should be for a regression line.
+= $3$, $-3$, $-2$, $3$, $-1$
+?? 57-54==3 and 65-68==-3 and 80-82==-2 and 99-96==3 and 109-110==-1
+(b) [2] Draw the residual plot and say if the line is a suitable model.
+~plan Plot each distance with its residual and look for a pattern.
+>> [[scatter 0 12 2 -4 4 1 | zero | dots 2,3 4,-3 6,-2 8,3 10,-1 | xl Distance (km) | yl Residual (baht)]] || Five points around the zero line. || A1
+~rule Residual plot | no clear pattern means the line is suitable
+>> The signs change with no clear pattern, so the line is suitable || Give the reason with the answer. || R1
+~check Every residual is $3$ baht or less in size, small next to prices of $57$ to $109$ baht.
+= Points at $3, -3, -2, 3, -1$; the line is suitable, because there is no clear pattern
+?? max(3,3,2,3,1)==3
+@@frq 7 | On-level | Reading a graph in pieces
+The graph of $f$ is shown.
+
+[[plot -6 7 -4 6 | seg -5,-3 -2,3 co | seg -2,1 2,1 cc | seg 2,1 6,5 cc | grid | step 1 1]]
+(a) [3] Find $f(-5)$, $f(-2)$ and $f(4)$.
+~plan Go to each $x$-value and read the height of the filled point or line.
+>> $f(-5) = -3$ || The left end is closed. || A1
+~rule Function notation | input on the $x$-axis, output on the $y$-axis
+>> $f(-2) = 1$ || At $x = -2$ the circle at height $3$ is open. || A1
+>> $f(4) = 3$ || Read the last piece. || A1
+~check The last piece goes up $1$ for each $1$ across, so from $(2, 1)$ it reaches $(4, 3)$.
+= $f(-5) = -3$, $f(-2) = 1$, $f(4) = 3$
+?? 1+(4-2)==3
+(b) [2] Find all the values of $x$ for which $f(x) = 5$, and all for which $f(x) = -1$.
+~plan Follow the horizontal lines $y = 5$ and $y = -1$ to the graph.
+>> $f(x) = 5$ at $x = 6$ || The right end is closed. || A1
+~rule Solution of a system | graph of $f$ and a horizontal line
+>> $f(x) = -1$ at $x = -4$ || Only the first piece goes below the axis. || A1
+~check The first piece has slope $\dfrac{3 - (-3)}{3} = 2$, so one step after $(-5, -3)$ is $(-4, -1)$.
+= $x = 6$; $x = -4$
+?? -3+2==-1
+(c) [2] Write down all the values of $x$ for which $f(x) = 1$.
+~plan Two different pieces of the graph reach the height $1$.
+>> $-2 \leq x \leq 2$ || The whole flat piece has the output $1$. || A1
+~rule Solution of a system | graph of $f$ and the line $y = 1$
+>> $x = -3$ || The first piece also passes through height $1$. || A1
+~check On the first piece, $(-3, 1)$ is two steps after $(-5, -3)$: $-3 + 2(2) = 1$.
+= $x = -3$ and $-2 \leq x \leq 2$
+?? -3+2*2==1
+@@take 8 | unit4 b: f8
+@@frq 1,2,3 | Multistage | A water rocket
+A water rocket has height $h = -4.9t^2 + 21t + 1.2$ meters after $t$ seconds. At the same moment a drone starts to rise. Its height is $d = 2.5t + 6$ meters.
+(a) [2] Find the greatest height of the rocket and the time when it happens.
+~plan The path opens downward, so use MAX. Then name each coordinate.
+>> $t = 2.14$ s || First coordinate. || A1
+~rule Vertex of a parabola | opens downward: highest point
+>> $h = 23.7$ m || Second coordinate. || A1
+~check $\dfrac{21}{2(4.9)} = 2.142\ldots$, from the formula for the axis of symmetry.
+= $23.7$ m, after $2.14$ s
+?? near(R(210,98),2.1429) and near(R(12,10)+R(441)/R(196,10),23.7)
+(b) [2] When does the rocket hit the ground?
+~plan The height is $0$. Use the positive root.
+>> $-4.9t^2 + 21t + 1.2 = 0$ || Write the equation, then use ROOT. || M1
+~rule Zeros of a function | $h = 0$ with $t > 0$
+>> $t = 4.34$ s || The negative root is before the start. || A1
+~check This is a little more than double the time of the maximum, because the rocket starts above the ground.
+= $4.34$ s
+?? near((21+sqrt(441+4*R(49,10)*R(12,10)))/R(98,10),4.3421)
+(c) [3] At which two times are the rocket and the drone at the same height?
+~plan Graph both rules in one window and use INTSECT twice.
+>> [[plot 0 5 0 26 | fn -4.9x^2+21x+1.2 ; 0 4.342 | fn 2.5x+6 ; 0 5 | pt 0.28,6.70 se 0.280 | pt 3.50,14.74 ne 3.50 | xl t | yl Height (m) | step 1 5]] || The curve is the rocket. || M1
+~rule Solution of a system | $-4.9t^2 + 21t + 1.2 = 2.5t + 6$
+>> $t = 0.280$ s || First meeting point. || A1
+>> $t = 3.50$ s || Second meeting point. || A1
+~check At $t = 3.5$ the drone is at $14.75$ m and the rocket at $-4.9(12.25) + 73.5 + 1.2 = 14.68$ m.
+= $t = 0.280$ s and $t = 3.50$ s
+?? near((R(185,10)-sqrt(R(185,10)**2-4*R(49,10)*R(48,10)))/R(98,10),0.28009,0.001) and near((R(185,10)+sqrt(R(185,10)**2-4*R(49,10)*R(48,10)))/R(98,10),3.4952,0.0001)
+(d) [1] For how long is the rocket higher than the drone?
+~plan Subtract the two times in (c), without rounding first.
+>> $3.4952\ldots - 0.2802\ldots = 3.21$ s || Use the stored values. || A1
+~rule Keep unrounded values | subtract before you round
+~check The rocket is in the air for $4.34$ s, so $3.21$ s is possible.
+= $3.21$ s
+?? near(sqrt(R(185,10)**2-4*R(49,10)*R(48,10))/R(49,10),3.21498,0.0001)
+@@frq 4,5,6 | Multistage | Typing practice
+A student practices typing. The table shows the number of weeks of practice $x$ and the speed $y$ in words per minute.
+| $x$ ¦ $5$ ¦ $8$ ¦ $10$ ¦ $12$ ¦ $15$ ¦ $18$
+| $y$ ¦ $34$ ¦ $41$ ¦ $44$ ¦ $50$ ¦ $57$ ¦ $66$
+(a) [3] Find the regression line of $y$ on $x$ and the value of $r$, to $3$ significant figures. Describe the relationship.
+~plan Use the lists and the linear regression command, then read all three values.
+>> $y = 2.44x + 21.0$ || The calculator gives $2.4401\ldots$ and $21.011\ldots$. || A1
+~rule Line from the calculator | $a$ is the slope, $b$ the intercept
+>> $r = 0.997$ || Read it from the same screen. || A1
+>> Very strong, positive and linear || $r$ is close to $1$. || A1
+~rule Correlation coefficient | $r = 0.997$
+~check Test the line at $x = 10$: $2.44(10) + 21.0 = 45.4$, close to $44$.
+= $y = 2.44x + 21.0$, $r = 0.997$: very strong, positive and linear
+?? near(2.44*10+21,45.4)
+(b) [1] What does the slope mean?
+~plan Say what happens to the speed for one more week.
+>> Each extra week adds about $2.44$ words per minute || Use the units of both quantities. || A1
+~rule Slope of a regression line | $2.44$ words per minute for each week
+~check From week $5$ to week $18$ the speed went up $32$ in $13$ weeks, about $2.46$ each week.
+= The speed goes up by about $2.44$ words per minute each week
+?? near(R(32,13),2.4615)
+(c) [2] Predict the speed after $9$ weeks and after $60$ weeks. Which one is reliable? Explain.
+~plan Use the line from (a), then compare with the weeks in the table.
+>> $43.0$ and $167$ words per minute || $2.44(9) + 21.0$ and $2.44(60) + 21.0$. || A1
+>> Only $9$ weeks is reliable, because it is between $5$ and $18$ || Improvement slows down, so $167$ is not realistic. || R1
+~rule Interpolation and extrapolation | data range $5$ to $18$ weeks
+~check $43.0$ is between the speeds for $8$ and $10$ weeks, $41$ and $44$.
+= $43.0$ and $167$; only the first, because it is an interpolation
+?? near(R(244,100)*9+21,42.96) and near(R(244,100)*60+21,167.4)
+(d) [2] Find the residual for $12$ weeks. Is the point above or below the line? Use your line from (a).
+~plan Actual minus predicted. The sign tells you above or below.
+>> $50 - (2.44(12) + 21.0) = 50 - 50.28 = -0.28$ || Predict, then subtract. || A1
+~rule Residual | actual $50$, predicted $50.28$
+>> The point is just below the line || The residual is negative. || A1
+>> [[scatter 0 20 5 0 80 20 | dots 5,34 8,41 10,44 15,57 18,66 | open 12,50 | line 2.44,21.0 | xl Weeks | yl Words per minute]] || The open point is very close to the line.
+~check A residual of $-0.28$ is much smaller than the speeds, so the point looks as if it is on the line.
+= $-0.28$; just below the line
+?? near(50-(R(244,100)*12+21),-0.28)
+@@frq 1,7,8 | Multistage | A walk in three parts
+A girl walks away from home, rests, and then walks further. Her distance from home, $d$ kilometers after $t$ hours, is
+$$d(t) = \begin{cases} 5t & 0 \leq t \leq 1.2 \\ 6 & 1.2 < t \leq 2 \\ 4t - 2 & 2 < t \leq 3.5 \end{cases}$$
+(a) [2] Find $d(0.8)$ and $d(3)$.
+~plan Find the part of the domain that holds each time.
+>> $d(0.8) = 5(0.8) = 4$ || $0.8 \leq 1.2$. || A1
+~rule Piecewise function | $0.8$ is in the first part, $3$ in the third
+>> $d(3) = 4(3) - 2 = 10$ || $2 < 3 \leq 3.5$. || A1
+~check She is at $6$ km after $2$ hours and walks $4$ km in the next hour, which gives $10$.
+= $4$ km and $10$ km
+?? 5*R(8,10)==4 and 4*3-2==10
+(b) [3] Draw the graph of $d$.
+~plan Find the point where each piece starts and ends.
+>> $(0, 0)$ to $(1.2, 6)$ || $5(1.2) = 6$. || A1
+~rule Point on a line | test the ends of each part in its rule
+>> flat from $(1.2, 6)$ to $(2, 6)$ || She rests. || A1
+>> [[plot 0 4 0 14 | seg 0,0 1.2,6 cc | seg 1.2,6 2,6 cc | seg 2,6 3.5,12 cc | pt 1.2,6 nw (1.2, 6) | pt 2,6 se (2, 6) | pt 3.5,12 nw (3.5, 12) | xl t (h) | yl d (km) | step 1 2]] || The last piece goes to $(3.5, 12)$. || A1
+~check $4(2) - 2 = 6$, so the third piece starts where the second ends and there is no jump.
+= Segments that join $(0, 0)$, $(1.2, 6)$, $(2, 6)$ and $(3.5, 12)$
+?? 5*R(12,10)==6 and 4*2-2==6 and 4*R(7,2)-2==12
+(c) [3] Find both times when she is $3$ km from home or $9$ km from home.
+~plan $3$ is below the rest height and $9$ is above it, so use the first and third rules.
+>> $5t = 3$, so $t = 0.6$ || First part. || A1
+~rule Piecewise function | keep a time only if it fits its part
+>> $4t - 2 = 9$ || Third part. || M1
+>> $t = 2.75$ || $2 < 2.75 \leq 3.5$, so keep it. || A1
+~check $0.6$ h is half of the first walk, and $3$ km is half of $6$ km.
+= $0.6$ h for $3$ km and $2.75$ h for $9$ km
+?? 5*R(6,10)==3 and 4*R(11,4)-2==9
+(d) [2] In which part does she walk faster, the first or the last? How can you see it on the graph?
+~plan The speed is the slope of the piece.
+>> $5$ km/h in the first part and $4$ km/h in the last || Read the slopes from the rules. || A1
+~rule Slope | change in distance for each hour
+>> The first part is faster, because it is steeper || Compare the pieces of the graph. || R1
+~check In the first part she needs $0.2$ h for $1$ km, and in the last part $0.25$ h.
+= The first part: its graph is steeper ($5$ km/h against $4$ km/h)
+?? R(1,5)<R(1,4)

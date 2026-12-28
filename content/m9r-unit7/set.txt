@@ -1,0 +1,281 @@
+@@mcq 1 | Key idea
+The graph of $y = 0.6x - 2.7$ and the line $y = 1.5$ meet at $x = 7$. Which equation has the solution $x = 7$?
+* $0.6x - 2.7 = 1.5$ :: At the meeting point the two outputs are equal.
+- $0.6x - 2.7 = 7$ :: $7$ is the input here. ::: Used the solution as the output.
+- $0.6x - 2.7 = 0$ :: That gives the $x$-intercept, $4.5$. ::: Mixed up a root and an intersection.
+- $0.6(1.5) - 2.7 = x$ :: $1.5$ is an output, not an input. ::: Swapped input and output.
+~plan At a point of intersection the two $y$-values are the same.
+>> $0.6x - 2.7 = 1.5$ || Set the two rules equal.
+~rule Solution of a system | meeting point of the two graphs
+~check Replace $x$ by $7$ on the left side: $4.2 - 2.7 = 1.5$.
+?? R(6,10)*7-R(27,10)==R(3,2)
+@@mcq 2 | Common mistake
+The height of a kicked ball after $t$ seconds is $h$ meters. The calculator shows MAX at $(1.8, 17.4)$. What is the greatest height of the ball?
+* $17.4$ m :: The height is the second coordinate.
+- $1.8$ m :: That is the time in seconds. ::: Read the wrong coordinate.
+- $19.2$ m :: The coordinates measure different things, so do not add them. ::: Added the coordinates.
+- $3.6$ m :: Doubling the time gives when the ball returns to its first height. ::: Doubled the time.
+~plan Match each coordinate with its letter: $t$ first, then $h$.
+>> $(1.8, 17.4)$ means $t = 1.8$ and $h = 17.4$ || Name each coordinate.
+~rule Vertex of a parabola | opens downward, so the vertex is the highest point
+~check $1.8$ m would be a very low kick, and a height needs the unit of $h$.
+?? True
+@@mcq 3 | Conclusion
+Two lines are graphed on a calculator, and no intersection is found in any window. What is the best explanation?
+* The lines have the same slope and different intercepts. :: Parallel lines never meet.
+- The lines have different slopes. :: Lines with different slopes always meet once. ::: Mixed up parallel and crossing lines.
+- The lines are the same. :: The same line meets itself at every point. ::: Mixed up no solutions and infinitely many.
+- One line has a negative slope. :: That does not stop the lines from meeting. ::: Thought the sign decides.
+~plan Think about when two lines never meet.
+>> No point of intersection means that the lines are parallel || Their gap stays the same.
+~rule Parallel lines | equal slopes, different intercepts
+~check For $y = 2x + 1$ and $y = 2x + 5$, the second is always $4$ higher.
+?? 5-1==4
+@@take 4 | unit4 a: m9
+@@take 5 | aps-unit4 b: m5
+@@take 6 | aps-unit4 a: m5
+@@take 7 | unit4 a: m6
+@@mcq 8 | First step
+A taxi costs $50$ baht for the first $2$ km, then $8$ baht for each extra kilometer. What is the rule for the cost when $x > 2$?
+* $50 + 8(x - 2)$ :: Only the kilometers after the first $2$ cost extra.
+- $50 + 8x$ :: The first $2$ km are already paid for. ::: Charged for every kilometer.
+- $8(x - 2)$ :: The first $50$ baht is missing. ::: Left out the fixed cost.
+- $58x$ :: The $50$ baht is paid once, not for each kilometer. ::: Added the two prices.
+~plan Count how many kilometers cost extra.
+>> extra kilometers $= x - 2$ || Take away the first $2$ km.
+>> cost $= 50 + 8(x - 2)$ || Add the fixed cost.
+~rule Piecewise function | the rule for the part $x > 2$
+~check A $3$ km ride has one extra kilometer: $50 + 8(1) = 58$ baht.
+?? 50+8*(3-2)==58
+@@frq 1 | On-level | Money left on a card
+A travel card has $620$ baht on it. Each trip costs $34$ baht, so the amount left after $n$ trips is $A = 620 - 34n$.
+(a) [1] How much is left after $11$ trips?
+~plan $11$ is the number of trips.
+>> $A = 620 - 34(11) = 246$ baht || Substitute, or read the graph at $n = 11$. || A1
+~rule Function notation | $n = 11$
+~check $11$ trips cost $374$ baht, and $374 + 246 = 620$.
+= $246$ baht
+?? 620-34*11==246
+(b) [2] Use a graph to find the $n$-intercept, to two decimal places.
+~plan The amount is $0$ on the horizontal axis.
+>> [[plot 0 22 0 700 | fn 620-34x ; 0 18.235 | pt 18.24,0 ne 18.24 | xl n | yl A | step 4 100]]
+>> $620 - 34n = 0$ || Write the equation, then use ROOT. || M1
+~rule Zeros of a function | $A = 0$
+>> $n = 18.24$ || Round to two decimal places. || A1
+~check $34 \times 18.24 = 620.2$, close to $620$.
+= $n = 18.24$
+?? near(R(620,34),18.235)
+(c) [1] How many trips can be paid for in full?
+~plan The number of trips is a whole number, and the money cannot go below $0$.
+>> $18$ trips || Round down, because the $19$th trip costs more than what is left. || A1
+~rule Rounding to suit the context | $18.24$ goes down to $18$
+~check $34 \times 18 = 612$ is not more than $620$, but $34 \times 19 = 646$ is.
+= $18$ trips
+?? 34*18<=620<34*19
+@@frq 2 | On-level | Reading a parabola
+Let $f(x) = -0.7x^2 + 2.8x + 3.1$. Use a graphing calculator. Round to the nearest hundredth where needed.
+(a) [2] Find the coordinates of the vertex.
+~plan The number in front of $x^2$ is negative, so the vertex is a maximum.
+>> [[plot -3 7 -5 8 | fn -0.7x^2+2.8x+3.1 | pt 2,5.9 n (2, 5.9) | pt -0.90,0 nw −0.90 | pt 4.90,0 ne 4.90 | step 1 1]]
+>> $x = 2$ || Use MAX. || A1
+~rule Vertex of a parabola | opens downward: highest point
+>> $y = 5.9$ || Read the second coordinate. || A1
+~check $f(1) = f(3) = 5.2$, so the graph is symmetric about $x = 2$.
+= $(2, 5.9)$
+?? -R(7,10)*4+R(28,10)*2+R(31,10)==R(59,10) and -R(7,10)+R(28,10)==-R(7,10)*9+R(28,10)*3
+(b) [2] Find the zeros of $f$.
+~plan Look for the two points on the $x$-axis with ROOT.
+>> $x = -0.90$ || The first root is on the left. || A1
+~rule Zeros of a function | $f(x) = 0$
+>> $x = 4.90$ || Move to the second root. || A1
+~check The zeros are the same distance from $x = 2$: $2 - (-0.90) = 2.90$ and $4.90 - 2 = 2.90$.
+= $x = -0.90$ and $x = 4.90$
+?? near(2+sqrt(R(59,7)),4.9032) and near(2-sqrt(R(59,7)),-0.9032)
+(c) [2] For which values of $x$ is $f(x) > 0$?
+~plan Find the part of the graph above the $x$-axis.
+>> The graph is above the axis between the zeros || It opens downward. || M1
+~rule Sign from a graph | $f(x) > 0$
+>> $-0.90 < x < 4.90$ || Do not include the zeros. || A1
+~check $f(0) = 3.1$ is positive, and $0$ is in this interval.
+= $-0.90 < x < 4.90$
+?? R(31,10)>0
+@@frq 3 | On-level | Two streaming plans
+Plan P costs $y = 4.5x + 12$ dollars and plan Q costs $y = 7.2x + 3$ dollars, where $x$ is the number of films watched.
+(a) [2] Find the point where the graphs meet. Round to one decimal place.
+~plan Graph both lines and use INTSECT.
+>> [[plot 0 7 0 50 | line 4.5,12 | dash 7.2,3 | pt 3.33,27 nw (3.3, 27) | xl x | yl y | step 1 10]] || Plan Q is the dashed line. || M1
+~rule Solution of a system | $4.5x + 12 = 7.2x + 3$
+>> $(3.3, 27.0)$ || Give the number of films and the cost. || A1
+~check Work out both costs: $4.5(3.33) + 12 = 26.99$ and $7.2(3.33) + 3 = 26.98$, almost the same cost.
+= $(3.3, 27.0)$
+?? near(R(90,27),3.3333) and R(45,10)*R(90,27)+12==27
+(b) [2] A family watches $6$ films. Which plan is cheaper, and by how much?
+~plan To the right of the meeting point, the lower line is the cheaper plan.
+>> P: $4.5(6) + 12 = 39$, Q: $7.2(6) + 3 = 46.2$ || Find both costs. || M1
+~rule Function notation | $x = 6$ in each rule
+>> Plan P, by $7.20$ dollars || Subtract. || A1
+~check After the meeting point Q gains $2.7$ dollars for each film, and $2.7 \times 2.67 = 7.2$.
+= Plan P, by $7.20$ dollars
+?? near(R(72,10)*6+3-(R(45,10)*6+12),7.2)
+@@take 4 | aps-unit4 a: f5
+@@take 5 | unit4 a: f13
+@@frq 6 | On-level | A plant and its residuals
+The line $\hat{y} = 1.5x + 6$ models the height of a plant, in centimeters, $x$ days after the first measurement. The plot shows the residuals.
+
+[[scatter 0 12 2 -3 3 1 | zero | dots 1,-1 2,0.5 4,1 5,-1.5 7,0.5 8,2 10,-1.5 | xl x (days) | yl Residual (cm)]]
+(a) [2] Find the actual height on day $8$.
+~plan Predict the height with the line, then use the residual from the plot.
+>> $\hat{y} = 1.5(8) + 6 = 18$ || Find the prediction. || M1
+~rule Least-squares line | $x = 8$
+>> $18 + 2 = 20$ cm || The residual on day $8$ is $2$, so the plant is taller than predicted. || A1
+~rule Residual | $2 = \text{actual} - 18$
+~check $20 - 18 = 2$, the residual in the plot.
+= $20$ cm
+?? 1.5*8+6+2==20
+(b) [1] On which days is the plant shorter than the line predicts?
+~plan Shorter than predicted means a negative residual.
+>> Days $1$, $5$ and $10$ || These points are below the zero line. || A1
+~rule Residual | actual less than predicted
+~check The other four points are above the zero line.
+= Days $1$, $5$ and $10$
+?? True
+(c) [2] Is a line a suitable model? Give a reason.
+~plan Look for a pattern in the points of the residual plot.
+>> The points are scattered above and below zero with no pattern || Describe the plot. || R1
+~rule Residual plot | no pattern means the model is suitable
+>> Yes, a line is suitable || Give the conclusion. || A1
+~check All the residuals are at most $2$ cm in size, which is small next to heights from $7$ to $21$ cm.
+= Yes: there is no pattern in the residuals
+?? 1.5+6==7.5 and 1.5*10+6==21
+@@frq 7 | On-level | Rule and graph
+Let $f(x) = \begin{cases} 2x + 5 & x < -1 \\ 3 - x & -1 \leq x < 4 \\ 2 & x \geq 4 \end{cases}$
+(a) [3] Find $f(-3)$, $f(-1)$ and $f(4)$.
+~plan Decide which condition each input satisfies before you substitute.
+>> $f(-3) = 2(-3) + 5 = -1$ || $-3 < -1$. || A1
+~rule Piecewise function | choose the rule by the input
+>> $f(-1) = 3 - (-1) = 4$ || $-1 \leq -1 < 4$. || A1
+>> $f(4) = 2$ || $4 \geq 4$. || A1
+~check Each input satisfies only one condition, so each has only one output.
+= $f(-3) = -1$, $f(-1) = 4$, $f(4) = 2$
+?? 2*(-3)+5==-1 and 3+1==4
+(b) [3] Solve $f(x) = 1$.
+~plan Solve with each rule, then keep a solution only if it fits the condition of its rule.
+>> $2x + 5 = 1$ gives $x = -2$ || $-2 < -1$, so keep it. || A1
+~rule Piecewise function | test each solution against its condition
+>> $3 - x = 1$ gives $x = 2$ || $-1 \leq 2 < 4$, so keep it. || A1
+>> The third rule gives $2$, never $1$ || No more solutions. || R1
+>> [[plot -5 7 -4 6 | seg -4.5,-4 -1,3 no | seg -1,4 4,-1 co | seg 4,2 6.5,2 cn | fd 1 | pt -2,1 nw (−2, 1) | pt 2,1 ne (2, 1) | step 1 1]] || The dashed line $y = 1$ meets the graph twice.
+~check Substitute back: $2(-2) + 5 = 1$ and $3 - 2 = 1$.
+= $x = -2$ and $x = 2$
+?? 2*(-2)+5==1 and 3-2==1
+@@take 8 | unit4 a: f8
+@@frq 1,2,3 | Multistage | A bridge over a road
+An arch over a road has the shape $y = -0.12x^2 + 1.5x$, where $x$ and $y$ are in meters and the road is the $x$-axis. A straight cable follows the line $y = 0.3x + 1$.
+(a) [2] How wide is the arch at road level?
+~plan The arch touches the road where $y = 0$. The width is the distance between those points.
+>> $-0.12x^2 + 1.5x = 0$ at $x = 0$ and $x = 12.5$ || Use ROOT twice. || M1
+~rule Zeros of a function | $y = 0$
+>> $12.5$ m || Subtract the two $x$-values. || A1
+~check At $x = 12.5$ the two terms are $-18.75$ and $18.75$, which add to $0$.
+= $12.5$ m
+?? -R(12,100)*R(25,2)**2+R(3,2)*R(25,2)==0
+(b) [2] A truck is $4.5$ m tall. Is there any point where it fits under the arch? Explain.
+~plan Compare the truck with the highest point of the arch.
+>> maximum $(6.25, 4.69)$ || Use MAX. || M1
+~rule Vertex of a parabola | opens downward: highest point
+>> Only just: the arch is $4.69$ m high in the middle, but it is lower on both sides || The truck also has a width, so it would hit the sides. || R1
+~check The middle of a $12.5$ m arch is at $x = 6.25$, which agrees with the maximum.
+= The arch is $4.69$ m high only in the middle, so a truck $4.5$ m tall does not really fit
+?? R(-12,100)*R(25,4)**2+R(3,2)*R(25,4)==R(75,16)
+(c) [3] Find the two points where the cable meets the arch, to two decimal places.
+~plan Graph the line with the arch and find both intersections.
+>> [[plot 0 13 0 6 | fn -0.12x^2+1.5x ; 0 12.5 | fn 0.3x+1 ; 0 13 | pt 0.92,1.28 se (0.92, 1.28) | pt 9.08,3.72 e (9.08, 3.72) | step 1 1]] || Use INTSECT for both points. || M1
+~rule Solution of a system | on the line and the parabola
+>> $(0.92, 1.28)$ || First point. || A1
+>> $(9.08, 3.72)$ || The second point is on the falling side of the arch. || A1
+~check Test the line at the second point: $0.3(9.08) + 1 = 3.72$.
+= $(0.92, 1.28)$ and $(9.08, 3.72)$
+?? near(5-sqrt(R(50,3)),0.91752) and near(5+sqrt(R(50,3)),9.08248) and near(1+R(3,10)*(5+sqrt(R(50,3))),3.72474)
+(d) [2] For which values of $x$ is the arch above the cable?
+~plan Use the two $x$-values from (c) and look at which graph is higher.
+>> The arch is higher between the two points || Read the graph. || M1
+~rule Vertical distance | arch minus cable is positive
+>> $0.92 < x < 9.08$ || Write the interval. || A1
+~check At $x = 5$ the arch is $4.5$ m high and the cable is $2.5$ m high.
+= $0.92 < x < 9.08$
+?? R(-12,100)*25+R(15,2)==R(9,2)
+@@frq 4,5,6 | Multistage | A coffee bar
+A coffee bar records the number of hours of rain $x$ and the number of hot drinks sold $y$ on $6$ days.
+| $x$ ¦ $0$ ¦ $1$ ¦ $3$ ¦ $4$ ¦ $6$ ¦ $7$
+| $y$ ¦ $46$ ¦ $50$ ¦ $67$ ¦ $71$ ¦ $88$ ¦ $92$
+(a) [3] Find the regression line of $y$ on $x$ and the value of $r$, to $3$ significant figures.
+~plan Enter both lists and use linear regression. One screen gives all three numbers.
+>> [[scatter 0 8 1 0 100 20 | dots 0,46 1,50 3,67 4,71 6,88 7,92 | line 6.88,44.92 | xl Rain (h) | yl Drinks]] || Draw the points first to see that a line makes sense. || M1
+~rule Line from the calculator | $a$ is the slope, $b$ the intercept
+>> $y = 6.88x + 44.9$ || Round at the end. || A1
+>> $r = 0.996$ || Read $r$ on the same screen. || A1
+~check The line must pass near the points: at $x = 3$ it gives $65.6$, and the table has $67$.
+= $y = 6.88x + 44.9$ and $r = 0.996$
+?? near(6.88*3+44.92,65.56,0.001)
+(b) [2] Interpret the slope and the intercept.
+~plan Put the names and units of the two quantities in your sentences.
+>> Each extra hour of rain goes with about $7$ more hot drinks || This is the slope. || A1
+~rule Slope of a regression line | $6.88$ drinks for each hour
+>> On a dry day about $45$ hot drinks are sold || This is the intercept. || A1
+~rule Intercept of a regression line | $x = 0$ hours of rain
+~check The dry day in the table had $46$ hot drinks, close to $45$.
+= About $7$ more drinks for each hour of rain, and about $45$ on a dry day
+?? abs(46-44.9)<2
+(c) [2] Find the residual for the day with $6$ hours of rain. Use the equation from (a).
+~plan Predict first, then subtract the prediction from the actual value.
+>> $6.88(6) + 44.9 = 86.18$ || Predicted value. || M1
+~rule Residual | actual $88$, predicted $86.18$
+>> $88 - 86.18 = 1.82$ || The bar sold about $2$ more than predicted. || A1
+~check The point $(6, 88)$ is a little above the line on the graph, so the residual is positive.
+= $1.82$
+?? near(88-(R(688,100)*6+R(449,10)),1.82)
+(d) [2] The manager predicts sales for a day with $20$ hours of rain. Give the prediction and explain why it is not reliable.
+~plan Substitute, then compare $20$ with the hours in the table.
+>> $6.88(20) + 44.9 = 182.5$, about $183$ drinks || Substitute $x = 20$. || A1
+>> $20$ is far outside the data, which stop at $7$ hours || Few people may go out in so much rain. || R1
+~rule Interpolation and extrapolation | data range $0$ to $7$ hours
+~check $183$ is about twice as many as on any day in the table.
+= About $183$, but this is an extrapolation
+?? near(R(688,100)*20+R(449,10),182.5)
+@@frq 1,7,8 | Multistage | A delivery fee
+An online shop charges for delivery by the mass of the parcel, $m$ kilograms:
+$$F(m) = \begin{cases} 35 & 0 < m \leq 2 \\ 35 + 12(m - 2) & 2 < m \leq 10 \end{cases}$$
+The fee is in baht.
+(a) [2] Find $F(1.5)$ and $F(6)$.
+~plan Compare each mass with $2$ kg to choose the rule.
+>> $F(1.5) = 35$ || The first rule does not depend on the mass. || A1
+~rule Piecewise function | $1.5 \leq 2$ and $6 > 2$
+>> $F(6) = 35 + 12(6 - 2) = 83$ || $6$ kg is more than $2$ kg. || A1
+~check The last $4$ kg cost $48$ baht, and $35 + 48 = 83$.
+= $35$ baht and $83$ baht
+?? 35+12*4==83
+(b) [3] Draw the graph of $F$. Does it have a jump at $m = 2$?
+~plan Find the height at the end of each piece.
+>> At $m = 2$ both rules give $35$ || $35 + 12(0) = 35$. || M1
+~rule Circles on a number line | $\leq$ gives a closed end
+>> At $m = 10$ the fee is $35 + 12(8) = 131$ || Find the last point. || A1
+>> [[plot 0 11 0 140 | seg 0,35 2,35 oc | seg 2,35 10,131 cc | pt 10,131 nw (10, 131) | pt 2,35 se (2, 35) | xl m (kg) | yl F (baht) | step 1 20]] || No jump: the pieces join at $(2, 35)$. || A1
+~check The slope of the second piece is $\dfrac{131 - 35}{10 - 2} = 12$, the price for each extra kilogram.
+= Flat to $(2, 35)$, then a line up to $(10, 131)$, with no jump
+?? R(131-35,8)==12
+(c) [2] A parcel costs $100$ baht to deliver. Find its mass, to two decimal places.
+~plan $100$ is more than $35$, so use the second rule.
+>> $35 + 12(m - 2) = 100$ || Or graph $y = 100$ and use INTSECT. || M1
+~rule Solution of a system | graph of $F$ and the line $y = 100$
+>> $m = 7.42$ kg || $m - 2 = 5.4166\ldots$ || A1
+~check $7.42$ is between $2$ and $10$, so the second rule applies.
+= $7.42$ kg
+?? near(2+R(65,12),7.4167)
+(d) [2] Another shop charges $15$ baht for each kilogram. For which mass is $F(m)$ the same as this price, when $m > 2$?
+~plan Set the second rule equal to $15m$.
+>> $35 + 12(m - 2) = 15m$ || Both are prices for the same mass. || M1
+~rule Solution of a system | $y = F(m)$ and $y = 15m$
+>> $11 = 3m$, so $m = 3.67$ kg || Expand and collect like terms. || A1
+~check $15(3.67) = 55.05$ and $35 + 12(1.67) = 55.04$.
+= $3.67$ kg
+?? near(R(11,3),3.6667)

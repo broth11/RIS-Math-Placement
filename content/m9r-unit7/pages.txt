@@ -1,0 +1,464 @@
+@@page 1 | Lines on the calculator | 6.01 | | Graphs on the calculator | C
+Graph a line on the calculator to find values, solutions and intercepts.
+@@mcq First step
+You want to solve $2.4x - 7.1 = 3$ from a graph. What do you graph?
+* $y = 2.4x - 7.1$ and $y = 3$ :: The solution is the $x$-value where the two graphs meet.
+- $y = 2.4x - 7.1$ and $x = 3$ :: The output must be $3$, not the input. ::: Drew a vertical line for an output value.
+- $y = 2.4x - 4.1$ :: Subtract $3$ from both sides to use one graph; do not add it. ::: Added $3$ to move it across.
+- $y = 2.4x$ and $y = 7.1$ :: This leaves out the $3$. ::: Used only one of the two constants.
+~plan Each side of the equation can be its own graph.
+>> $y = 2.4x - 7.1$ and $y = 3$ || Graph the left side and the right side.
+~rule Solution of a system | the point where both equations are true
+>> [[plot -1 7 -8 6 | line 2.4,-7.1 | ha 3 | pt 4.21,3 nw (4.21, 3) | step 1 2]] || The solution is $x = 4.21$.
+~check By algebra, $x = \dfrac{3 + 7.1}{2.4} = 4.21$.
+?? near(R(101,10)/R(24,10),4.2083)
+@@mcq Definition
+On the calculator, which $x$-value does the ROOT (or ZERO) command give?
+* The $x$-value where the graph crosses the $x$-axis :: A root is an input with output $0$.
+- The $x$-value where the graph crosses the $y$-axis :: That $x$-value is always $0$. ::: Mixed up the two intercepts.
+- The $x$-value of the highest point :: Use MAX for the highest point. ::: Mixed up ROOT and MAX.
+- The $x$-value where two graphs cross :: Use INTSECT for two graphs. ::: Mixed up ROOT and INTSECT.
+~plan Say what is special about the output at a root.
+>> A root of $f$ is a solution of $f(x) = 0$ || This is the meaning of the word.
+~rule Zeros of a function | $f(x) = 0$ on the $x$-axis
+~check Try an example. For $y = x - 4$ the command gives $x = 4$, and $4 - 4 = 0$.
+?? 4-4==0
+@@mcq Common mistake
+A student graphs $f(x) = 0.8x - 6$ and is asked for the $x$-intercept. The student writes $-6$. What went wrong?
+* $-6$ is the $y$-intercept. The $x$-intercept is $7.5$. :: At the $x$-intercept the output is $0$.
+- The sign is wrong. It should be $6$. :: Changing the sign does not give a point on the $x$-axis. ::: Changed the sign of the $y$-intercept.
+- It should be $0.8$. :: That is the slope. ::: Mixed up slope and intercept.
+- Nothing went wrong. :: $f(-6) = -10.8$, which is not $0$. ::: Did not test the value.
+~plan Test the student's value: the output at an $x$-intercept must be $0$.
+>> $0.8x - 6 = 0$ || Put $y = 0$.
+~rule Intercepts | $y = 0$ on the $x$-axis
+>> $x = \dfrac{6}{0.8} = 7.5$ || Solve for $x$.
+~check Put $7.5$ back in the rule: $f(7.5) = 0.8(7.5) - 6 = 0$.
+?? R(8,10)*R(15,2)-6==0
+@@mcq Conclusion
+The height of a candle is $h = 24 - 1.6t$ cm after $t$ hours. A graph shows an $x$-intercept of $15$. What does this mean?
+* The candle has burned out after $15$ hours. :: The height is $0$ when $t = 15$.
+- The candle is $15$ cm tall at the start. :: The height at the start is $24$ cm. ::: Read the wrong intercept.
+- The candle loses $15$ cm each hour. :: It loses $1.6$ cm each hour. ::: Mixed up intercept and slope.
+- The candle is $15$ cm tall after one hour. :: After one hour it is $22.4$ cm tall. ::: Read the intercept as an output.
+~plan The $x$-intercept has a time and a height. Say both.
+>> At $(15, 0)$ the time is $15$ hours and the height is $0$ cm || Say what each coordinate of the point means.
+~rule Intercepts | $h = 0$ on the horizontal axis
+~check In $15$ hours the candle loses $1.6 \times 15 = 24$ cm, its whole height.
+?? 24-R(16,10)*15==0
+@@frq Basic | One line, three readings
+Let $f(x) = 0.35x - 2.6$. Use a graphing calculator. Round to the nearest hundredth where needed.
+(a) [1] Find $f(12.5)$.
+~plan $12.5$ is an input, so find the height of the graph there (Y-CAL).
+>> $f(12.5) = 0.35(12.5) - 2.6 = 1.775 \approx 1.78$ || Substitute, or read the graph at $x = 12.5$. || A1
+~rule Function notation | $a = 12.5$
+~check The slope is positive and small, so a small positive value far to the right makes sense.
+= $1.78$
+?? near(R(35,100)*R(25,2)-R(26,10),1.775)
+(b) [2] Find the $x$-intercept.
+~plan The output is $0$ on the $x$-axis. Use ROOT.
+>> $0.35x - 2.6 = 0$ || Write down the equation that the calculator solves. || M1
+~rule Zeros of a function | $f(x) = 0$
+>> [[plot -2 14 -4 3 | line 0.35,-2.6 | pt 7.43,0 se 7.43 | step 2 1]]
+>> $x = 7.43$ || Round to the nearest hundredth. || A1
+~check Substitute the root: $0.35(7.43) = 2.6005$, which is $2.6$ to one decimal place.
+= $x = 7.43$
+?? near(R(260,35),7.4286)
+(c) [2] Solve $f(x) = 4$.
+~plan Now the output is given. Add the line $y = 4$ to the graph.
+>> $0.35x - 2.6 = 4$ || Set the output equal to $4$. || M1
+~rule Solution of a system | meeting point of $y = 0.35x - 2.6$ and $y = 4$
+>> $x = 18.86$ || Use INTSECT. You may need a wider window. || A1
+~check Substitute again: $0.35(18.86) - 2.6 = 4.001$, very close to the output we want.
+= $x = 18.86$
+?? near(R(660,35),18.857)
+@@frq On-level | Emptying a tank
+A tank is being emptied. The volume of water after $t$ minutes is $V(t) = 850 - 23.5t$ liters.
+(a) [1] Find $V(12)$ and say what it means.
+~plan $12$ is a time. The output is a volume.
+>> $V(12) = 850 - 23.5(12) = 568$: after $12$ minutes $568$ liters are left || Give the value and its meaning. || A1
+~rule Function notation | $a = 12$
+~check In $12$ minutes $282$ liters leave, and $850 - 282 = 568$.
+= $568$; after $12$ minutes there are $568$ liters left
+?? 850-R(47,2)*12==568
+(b) [2] When are there $200$ liters left? Round to one decimal place.
+~plan The output is $200$. Find where the graph meets the line $V = 200$.
+>> [[plot 0 40 0 900 | fn 850-23.5x ; 0 36.17 | ha 200 | pt 27.66,200 ne 27.7 | xl t | yl V | step 10 200]]
+>> $850 - 23.5t = 200$ || Write the equation. || M1
+~rule Solution of a system | meeting point of $V = 850 - 23.5t$ and $V = 200$
+>> $t = 27.7$ minutes || Read the $t$-value of the intersection. || A1
+~check $650$ liters must leave at $23.5$ liters a minute, and $650 \div 23.5 = 27.7$.
+= $27.7$ minutes
+?? near(R(6500,235),27.6596)
+(c) [2] Find the horizontal intercept and say what it means.
+~plan The volume is $0$ on the horizontal axis.
+>> $850 - 23.5t = 0$ gives $t = 36.2$ || Use ROOT. || A1
+~rule Zeros of a function | $V(t) = 0$
+>> The tank is empty after about $36.2$ minutes || Name the quantity and its unit. || A1
+~check It takes $27.7$ minutes to reach $200$ liters and $200 \div 23.5 = 8.5$ more to empty.
+= $36.2$: the tank is empty after about $36.2$ minutes
+?? near(R(8500,235),36.17)
+@@frq Advanced | A line from two points
+A line passes through $(3.2, 7.1)$ and $(8.7, -4.5)$. Let $f$ be the function with this graph.
+(a) [3] Find a rule for $f(x)$. Give the slope and the intercept to $3$ significant figures.
+~plan Two points fix the slope. The slope and one point fix the intercept.
+>> $m = \dfrac{-4.5 - 7.1}{8.7 - 3.2} = \dfrac{-11.6}{5.5} = -2.1090\ldots$ || Find the slope and store it. || M1
+~rule Slope | $(3.2, 7.1)$ and $(8.7, -4.5)$
+>> $b = 7.1 - (-2.1090\ldots)(3.2) = 13.849\ldots$ || Use the first point. || M1
+~rule Slope-intercept form | $7.1 = m(3.2) + b$
+>> $f(x) = -2.11x + 13.8$ || Round both numbers at the end. || A1
+~check The line falls, as it should: the second point is lower and further right.
+= $f(x) = -2.11x + 13.8$
+?? near(R(-116,55),-2.109,0.001) and near(R(71,10)+R(116,55)*R(32,10),13.849,0.001)
+(b) [2] Solve $f(x) = 5$. Use unrounded values, and give the answer to $3$ significant figures.
+~plan Graph the line with the stored values and add $y = 5$.
+>> $-2.1090\ldots x + 13.849\ldots = 5$ || Write the equation with unrounded numbers. || M1
+~rule Keep unrounded values | store $m$ and $b$
+>> $x = 4.20$ || Read the intersection. || A1
+~check $5$ is between $7.1$ and $-4.5$, and $4.20$ is between $3.2$ and $8.7$.
+= $x = 4.20$
+?? near(R(32,10)+R(21,10)*R(55,116),4.1957)
+(c) [2] For which values of $x$ is $f(x) < 0$?
+~plan Find where the graph crosses the $x$-axis, then choose the side below the axis.
+>> [[plot -1 10 -6 16 | line -2.10909,13.84909 | dots 3.2,7.1 8.7,-4.5 | pt 6.57,0 ne 6.57 | step 1 2]]
+>> The $x$-intercept is $6.57$ || Use ROOT. || M1
+>> $x > 6.57$ || The line falls, so it is below the axis to the right. || A1
+~rule Sign from a graph | $f(x) < 0$
+~check $f(8.7) = -4.5$ is negative, and $8.7 > 6.57$.
+= $x > 6.57$
+?? near(R(32,10)+R(71,10)*R(55,116),6.5664)
+@@page 2 | Parabolas on the calculator | 6.02 | 1 | Graphs on the calculator | C
+Use a graph to find the intercepts, the greatest or least value, and where a quadratic function is positive or negative.
+@@take unit3 10: m1 m2 m3
+@@mcq Conclusion
+The graph of $y = f(x)$ is shown. For which values of $x$ is $f(x) < 0$?
+
+[[plot -4 7 -8 6 | fn 0.9(x+1.4)(x-4.2) | pt -1.4,0 nw −1.4 | pt 4.2,0 ne 4.2 | step 1 2]]
+* $-1.4 < x < 4.2$ :: Between the zeros the graph is below the $x$-axis.
+- $x < -1.4$ or $x > 4.2$ :: There the graph is above the axis. ::: Chose where $f(x) > 0$.
+- $x < 0$ :: Look at the height of the graph, not at the sign of $x$. ::: Mixed up $x < 0$ and $f(x) < 0$.
+- $x < 1.4$ :: That is about where the graph turns. ::: Found where the graph falls.
+~plan $f(x)$ is the height of the graph. Look for the part below the $x$-axis.
+>> The graph is below the axis between its two zeros || Read the graph from left to right.
+~rule Sign from a graph | $f(x) < 0$
+>> $-1.4 < x < 4.2$ || The zeros are not included, because $f(x) = 0$ there.
+~check At $x = 0$ the graph is about $5$ below the axis, and $0$ is in this interval.
+?? R(9,10)*R(14,10)*R(-42,10)<0
+@@take unit3 10: f1 f2 f3
+@@page 3 | Where graphs meet | 6.03 | 1, 2 | Graphs on the calculator | C
+Solve systems with two lines, or a line and a parabola, by finding points of intersection.
+@@take unit3 11: m2
+@@mcq First step
+You want to solve $3x + 2y = 14$ and $y = 1.5x - 4$ with a graph. What do you do first?
+* Write the first equation as $y = \dfrac{14 - 3x}{2}$ :: The calculator graphs equations that start with $y =$.
+- Write the first equation as $y = 14 - 3x$ :: Divide everything by $2$ as well. ::: Forgot the coefficient of $y$.
+- Write the second equation as $x = 1.5y - 4$ :: Swapping $x$ and $y$ changes the line. ::: Swapped the letters.
+- Graph $y = 3x + 2$ and $y = 14$ :: These are not the given lines. ::: Read $3x + 2y$ as $3x + 2$.
+~plan Get $y$ alone in the equation that is in standard form.
+>> $2y = 14 - 3x$ || Subtract $3x$ from both sides.
+~rule Balancing an equation | the same change on both sides
+>> $y = \dfrac{14 - 3x}{2}$ || Divide both sides by $2$. Use brackets on the calculator.
+~check The point $(4, 1)$ is on both forms: $3(4) + 2(1) = 14$ and $\dfrac{14 - 12}{2} = 1$.
+?? 3*4+2*1==14 and R(14-12,2)==1
+@@mcq Common mistake
+Plan A costs $y = 9x + 30$ dollars and plan B costs $y = 14x + 5$ dollars for $x$ months. The graphs meet at $(5, 75)$. A student says, "The plans cost the same: $5$ dollars." What is wrong?
+* $5$ is the number of months. The cost is $75$ dollars. :: The $x$-value is the time and the $y$-value is the cost.
+- Nothing is wrong. :: $5$ is an $x$-value, and $x$ is a time. ::: Read the wrong coordinate.
+- The student should add $5$ and $75$. :: The two coordinates measure different things. ::: Combined the coordinates.
+- The plans never cost the same. :: At $5$ months both cost $75$ dollars. ::: Did not test the point.
+~plan Go back to what $x$ and $y$ stand for.
+>> $x = 5$ months and $y = 75$ dollars || Name each coordinate with its unit.
+~rule Solution of a system | $(5, 75)$ is on both graphs
+~check $9(5) + 30 = 75$ and $14(5) + 5 = 75$.
+?? 9*5+30==75 and 14*5+5==75
+@@mcq Conclusion
+A line and a parabola meet at $(-0.6, 2.3)$ and $(3.1, 5.8)$ only. The parabola opens upward. Where is the line above the parabola?
+
+[[plot -3 6 -1 11 | fn 1.1x^2-1.804x+0.8216 | line 0.9459,2.8676 | dots -0.6,2.3 3.1,5.8 | step 1 2]]
+* $-0.6 < x < 3.1$ :: Between the meeting points the parabola is below the line.
+- $x < -0.6$ or $x > 3.1$ :: Outside, the parabola rises above the line. ::: Chose the other region.
+- $2.3 < x < 5.8$ :: These are $y$-values. ::: Used the wrong coordinates.
+- Everywhere :: The parabola is above the line far to the left and right. ::: Looked only at the middle.
+~plan Compare the heights of the two graphs in each part between and outside the meeting points.
+>> The line is higher only between the two meeting points || Read the graph.
+~rule Vertical distance | upper height minus lower height is positive
+>> $-0.6 < x < 3.1$ || Use the $x$-values of the two points.
+~check At $x = 1$ the line is near $3.8$ and the parabola is near $0.1$.
+?? near(R(35,37),0.9459,0.001) and 3.8>0.1176
+@@frq Basic | Two lines
+(a) [3] Solve the system $y = 1.7x - 3.2$ and $y = 4.5 - 0.6x$. Round to the nearest tenth.
+~plan Graph both lines and use INTSECT. The solution has two coordinates.
+>> [[plot -1 7 -4 6 | line 1.7,-3.2 | dash -0.6,4.5 | pt 3.35,2.49 e (3.3, 2.5) | step 1 1]] || The lines cross once. || M1
+~rule Solution of a system | on both lines
+>> $x = 3.3478\ldots \approx 3.3$ || Read the first coordinate. || A1
+>> $y = 2.4913\ldots \approx 2.5$ || Read the second coordinate. || A1
+~check By algebra $2.3x = 7.7$, so $x = 3.35$ to two decimal places.
+= $(3.3, 2.5)$
+?? near(R(77,23),3.3478) and near(R(17,10)*R(77,23)-R(32,10),2.4913)
+@@frq On-level | Two lines in standard form
+Two lines have equations $5x + 3y = 26$ and $2x - 7y = 9$.
+(a) [2] Write each equation in the form $y = \ldots$ so that it can be graphed.
+~plan Move the $x$-term first, then divide by the coefficient of $y$.
+>> $3y = 26 - 5x$, so $y = \dfrac{26 - 5x}{3}$ || Divide both terms by $3$. || A1
+~rule Balancing an equation | the same change on both sides
+>> $-7y = 9 - 2x$, so $y = \dfrac{2x - 9}{7}$ || Divide by $-7$, which changes both signs. || A1
+~check Test a point on each: $(4, 2)$ on the first gives $5(4) + 3(2) = 26$, and $(1, -1)$ on the second gives $2(1) - 7(-1) = 9$.
+= $y = \dfrac{26 - 5x}{3}$ and $y = \dfrac{2x - 9}{7}$
+?? 5*4+3*2==26 and 2+7==9
+(b) [2] Find the point where the lines meet. Round to the nearest hundredth.
+~plan Graph both lines and find the intersection.
+>> [[plot -1 9 -3 9 | line -1.66667,8.66667 | dash 0.285714,-1.285714 | pt 5.10,0.17 s (5.10, 0.17) | step 1 1]] || One line falls and the other rises. || M1
+~rule Solution of a system | on both lines
+>> $(5.10, 0.17)$ || Round each coordinate. || A1
+~check Substitute in the first equation: $5(5.10) + 3(0.17) = 26.01$.
+= $(5.10, 0.17)$
+?? near(R(209,41),5.0976) and near(R(7,41),0.17073)
+@@frq Advanced | Water on a slope
+A sprinkler stands at the bottom of a slope. The path of the water is $y = -0.4x^2 + 3x + 1$ and the slope is $y = 0.5x$, where $x$ and $y$ are in meters and $x \geq 0$.
+(a) [3] Find the point where the water lands. Round to two decimal places.
+~plan The water lands where the path meets the slope. Only the point with $x > 0$ makes sense.
+>> [[plot 0 9 0 8 | fn -0.4x^2+3x+1 ; 0 6.627 | fn 0.5x ; 0 9 | pt 6.63,3.31 e (6.63, 3.31) | pt 0,1 e 1 | xl x (m) | yl y (m) | step 1 1]] || Graph both and use INTSECT. || M1
+~rule Solution of a system | $-0.4x^2 + 3x + 1 = 0.5x$
+>> $(6.63, 3.31)$ || Read both coordinates of the point on the right. || A1A1
+~check The height of the slope there is $0.5(6.63) = 3.31$.
+= $(6.63, 3.31)$
+?? near((R(5,2)+sqrt(R(25,4)+R(8,5)))/R(4,5),6.6272) and near((R(5,2)+sqrt(R(25,4)+R(8,5)))/R(8,5),3.3136)
+(b) [2] Find the greatest value of $y$ on the path and the $x$-value where it happens.
+~plan The path is a parabola that opens downward. Use MAX.
+>> vertex $(3.75, 6.625)$ || Use MAX, or $x = -\dfrac{3}{2(-0.4)}$. || M1
+~rule Vertex of a parabola | opens downward, so the vertex is the highest point
+>> greatest height $6.63$ m, at $x = 3.75$ m || Give both, with units. || A1
+~check The path starts at $x = 0$ with height $1$ and has height $1$ again at $x = 7.5$. Halfway is $3.75$.
+= $6.63$ m at $x = 3.75$ m
+?? R(-2,5)*R(15,4)**2+3*R(15,4)+1==R(53,8)
+(c) [3] Let $d(x)$ be the vertical height of the water above the slope. Find its greatest value.
+~plan The slope rises too, so this is not the same point as in (b). Graph the difference of the two heights.
+>> $d(x) = (-0.4x^2 + 3x + 1) - 0.5x = -0.4x^2 + 2.5x + 1$ || Subtract the lower height from the upper one. || M1
+~rule Vertical distance | upper $-0.4x^2 + 3x + 1$, lower $0.5x$
+>> [[plot 0 7.5 0 6 | fn -0.4x^2+2.5x+1 ; 0 6.627 | pt 3.125,4.906 n (3.13, 4.91) | xl x | yl d | step 1 1]] || The greatest gap is the vertex of this parabola. || M1
+>> $4.91$ m || Read the $y$-value of the maximum. || A1
+~check At $x = 3.125$ the water is at $6.469$ m and the slope at $1.563$ m, a gap of $4.91$ m.
+= $4.91$ m
+?? near(1+R(25,4)/R(8,5),4.90625)
+@@page 4 | Correlation and the regression line | 6.04 | | Linear regression | C
+Describe a scatter plot, find the correlation coefficient and the line of best fit with a calculator.
+@@take aps-unit4 4: m1 m5
+@@take aps-unit4 5: m3 m5
+@@take unit4 13: f1 f2
+@@take aps-unit4 4: f4
+@@page 5 | Reading and using a regression line | 6.05 | 4 | Linear regression | C
+Say what the slope and intercept mean, make predictions, and decide when to trust them.
+@@take aps-unit4 5: m1 m4
+@@take unit4 13: m3
+@@mcq Key idea
+A regression line was made from data with $x$ from $4$ to $15$. Which prediction is an interpolation?
+* The value of $y$ when $x = 11$ :: $11$ is between $4$ and $15$.
+- The value of $y$ when $x = 0$ :: $0$ is below the smallest data value. ::: Thought the intercept is always inside the data.
+- The value of $y$ when $x = 20$ :: $20$ is above the largest data value. ::: Chose an extrapolation.
+- The value of $y$ when $x = 2$ :: $2$ is below $4$. ::: Looked only at the largest value.
+~plan Compare each $x$ with the smallest and largest $x$ in the data.
+>> $4 \leq 11 \leq 15$ || Only $11$ is in the range of the data.
+~rule Interpolation and extrapolation | the data range is $4$ to $15$
+~check The other three values, $0$, $2$ and $20$, all lie outside.
+?? 4<=11<=15 and not 4<=2<=15
+@@frq Basic | Steps and energy
+A watch shows the number of steps on $30$ days, from $2000$ to $12\,000$ steps. The regression line for the energy used is $E = 0.042s + 18$, where $s$ is the number of steps and $E$ is in kilocalories.
+(a) [1] Predict the energy used for $8000$ steps.
+~plan $8000$ is a value of $s$.
+>> $E = 0.042(8000) + 18 = 354$ kcal || Substitute in the line. || A1
+~rule Least-squares line | $x = 8000$, slope $0.042$, intercept $18$
+~check $1000$ steps use about $42$ kcal, and $8 \times 42 = 336$, close to $354$.
+= $354$ kcal
+?? R(42,1000)*8000+18==354
+(b) [2] What does the slope mean? Use $1000$ steps in your answer.
+~plan The slope is the change in $E$ for one more step. Multiply it by $1000$.
+>> $0.042 \times 1000 = 42$ || One step is too small to notice, so use $1000$. || M1
+~rule Slope of a regression line | $0.042$ kcal for each extra step
+>> Each extra $1000$ steps adds about $42$ kcal to the prediction || Say what changes, by how much, and the units. || A1
+~check From $8000$ to $9000$ steps the prediction goes from $354$ to $396$, which is $42$ more.
+= Each extra $1000$ steps adds about $42$ kcal
+?? R(42,1000)*9000+18-354==42
+(c) [1] Should the line be used for a day with $25\,000$ steps? Give a reason.
+~plan Compare the value with the range of the data.
+>> No: $25\,000$ is far above $12\,000$, the most steps in the data || Name the range in your reason. || R1
+~rule Interpolation and extrapolation | $25\,000$ is outside $2000$ to $12\,000$
+~check It is more than double the largest value that was measured.
+= No, it is an extrapolation far outside the data
+?? 25000>2*12000
+@@take unit4 13: f3=On-level
+@@frq Advanced | Deliveries by bicycle
+A shop delivers food by bicycle. The table shows the distance $x$ in kilometers and the time $y$ in minutes for $6$ deliveries.
+| $x$ ¦ $1$ ¦ $2$ ¦ $4$ ¦ $5$ ¦ $7$ ¦ $9$
+| $y$ ¦ $9$ ¦ $12$ ¦ $19$ ¦ $21$ ¦ $29$ ¦ $34$
+(a) [2] Find the regression line of $y$ on $x$, with both numbers to $3$ significant figures.
+~plan Enter the distances in List 1 and the times in List 2, then use linear regression.
+>> [[scatter 0 10 1 0 40 10 | dots 1,9 2,12 4,19 5,21 7,29 9,34 | line 3.184,5.809 | xl Distance (km) | yl Time (min)]] || The points are close to a line, so a linear model is suitable. || M1
+~rule Line from the calculator | $a = 3.1838\ldots$ is the slope, $b = 5.8088\ldots$ the intercept
+>> $y = 3.18x + 5.81$ || Round only when you write the answer. || A1
+~check At $x = 5$ the line gives $21.7$, close to the $21$ in the table.
+= $y = 3.18x + 5.81$
+?? near(3.18382,3.18) and near(3.18382*5+5.80882,21.728)
+(b) [3] Explain what the slope and the intercept mean here.
+~plan The slope goes with the distance. The intercept is the time for $0$ km.
+>> Slope: each extra kilometer adds about $3.18$ minutes || Use the units minutes per kilometer. || A1
+~rule Slope of a regression line | $3.18$ minutes for each kilometer
+>> Intercept: a delivery of $0$ km would take about $5.81$ minutes || Put $x = 0$. || A1
+~rule Intercept of a regression line | $5.81$ minutes at $x = 0$
+>> This can be the time to collect the food and find the customer || Say if the number makes sense here. || R1
+~check A $1$ km delivery took $9$ minutes, and $5.81 + 3.18 = 8.99$.
+= Slope: about $3.18$ min for each extra km. Intercept: about $5.81$ min that does not depend on the distance
+?? near(5.81+3.18,8.99)
+(c) [3] Predict the time for $6$ km and for $30$ km. Which prediction do you trust more, and why?
+~plan Use the unrounded line for both, then compare each distance with the data.
+>> $6$ km: $24.9$ minutes || $3.1838\ldots(6) + 5.8088\ldots$ || A1
+~rule Keep unrounded values | use the regression equation stored in the calculator
+>> $30$ km: $101$ minutes || $3.1838\ldots(30) + 5.8088\ldots$ || A1
+>> Trust $6$ km more: it is inside the data, from $1$ to $9$ km, and $30$ km is far outside || A long ride may be slower, because the rider gets tired. || R1
+~rule Interpolation and extrapolation | the data range is $1$ to $9$ km
+~check $24.9$ is between the times for $5$ km and $7$ km, $21$ and $29$ minutes.
+= $24.9$ min and $101$ min; $6$ km is more reliable because it is an interpolation
+?? near(3.18382*6+5.80882,24.9117) and near(3.18382*30+5.80882,101.323)
+@@page 6 | Residuals | 6.06 | 5 | Linear regression | C
+Find residuals, read a residual plot and decide if a line is a good model.
+@@take aps-unit4 5: m2
+@@take aps-unit4 6: m1 m2
+@@take aps-unit4 5: f1
+@@take aps-unit4 6: f1=On-level
+@@frq Advanced | Make a residual plot
+A ball rolls down a ramp. The table shows the distance $y$ in centimeters after $x$ seconds. The line of best fit is $\hat{y} = 14x - 14$.
+| $x$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$
+| $y$ ¦ $4$ ¦ $12$ ¦ $24$ ¦ $42$ ¦ $58$
+(a) [3] Copy and complete the table of predicted values and residuals.
+| $x$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$
+| predicted ¦ $0$ ¦ $14$ ¦ ? ¦ ? ¦ ?
+| residual ¦ $4$ ¦ $-2$ ¦ ? ¦ ? ¦ ?
+~plan Use the line for each prediction. Then take actual minus predicted, in that order.
+>> $\hat{y} = 14(3) - 14 = 28$, then $42$ and $56$ || The prediction goes up by $14$ each second. || A1
+~rule Least-squares line | slope $14$, intercept $-14$
+>> $24 - 28 = -4$ || The third point is below the line. || M1
+~rule Residual | actual $24$, predicted $28$
+>> $42 - 42 = 0$ and $58 - 56 = 2$ || Do the same for the last two. || A1
+~check The residuals of a line of best fit add to $0$: $4 - 2 - 4 + 0 + 2 = 0$.
+= Predicted $28$, $42$, $56$; residuals $-4$, $0$, $2$
+?? 4-2-4+0+2==0 and 14*3-14==28 and 58-(14*5-14)==2
+(b) [2] Draw the residual plot.
+~plan Keep $x$ on the horizontal axis. The height of each point is its residual.
+>> $(1, 4), (2, -2), (3, -4), (4, 0), (5, 2)$ || Pair each time with its residual. || A1
+~rule Residual | height of each point in the plot
+>> [[scatter 0 6 1 -6 6 2 | zero | dots 1,4 2,-2 3,-4 4,0 5,2 | xl x (s) | yl Residual (cm)]] || Points above the zero line are above the regression line. || A1
+~check There are $5$ points, one for each pair in the table.
+= Points $(1, 4)$, $(2, -2)$, $(3, -4)$, $(4, 0)$ and $(5, 2)$
+?? 12-14==-2
+(c) [2] Is a line a good model? Use the residual plot.
+~plan Look for a pattern in the signs from left to right.
+>> The residuals are positive, then negative, then positive: a U shape || Describe what you see. || R1
+~rule Residual plot | a pattern means the model is not suitable
+>> No, a curve would fit better || Give the conclusion. || A1
+~check The distance grows by $8$, $12$, $18$ and $16$ cm, not by a steady amount, which agrees with a curve.
+= No: the residual plot has a U shape
+?? 12-4==8 and 24-12==12 and 42-24==18 and 58-42==16
+@@page 7 | Values of a piecewise function | 6.07 | | Piecewise functions | C
+Evaluate a piecewise function from its rule or its graph, and find the inputs that give an output.
+@@take unit4 9: m1 m3
+@@mcq Key idea
+The graph of $f$ is shown. What is $f(1)$?
+
+[[plot -4 5 -3 5 | seg -3,-1 1,3 co | seg 1,-2 4,1 cc | step 1 1]]
+* $-2$ :: The closed circle at $x = 1$ is at height $-2$.
+- $3$ :: The circle at $(1, 3)$ is open, so that point is not on the graph. ::: Read the open circle.
+- Both $3$ and $-2$ :: A function has only one output for each input. ::: Used both ends.
+- $0$ :: The graph is not at height $0$ when $x = 1$. ::: Read where the graph crosses an axis.
+~plan Go to $x = 1$ and look for the filled point.
+>> The filled point above or below $x = 1$ is $(1, -2)$ || An open circle marks a point that is left out.
+~rule Function notation | $a = 1$
+~check The open point $(1, 3)$ belongs to the left piece, which stops just before $x = 1$.
+?? True
+@@mcq Conclusion
+The graph of $g$ is shown. How many solutions does $g(x) = 2$ have?
+
+[[plot -5 6 -2 6 | seg -4,4 0,0 cc | seg 0,1 3,4 oc | seg 3,2 5,2 oc | ha 2 | step 1 1]]
+* More than two :: Every $x$ from just after $3$ to $5$ gives $2$, as well as two single points.
+- $1$ :: The line $y = 2$ meets more than one piece. ::: Used only one piece.
+- $2$ :: The flat piece also has the output $2$. ::: Left out the flat piece.
+- $0$ :: The line $y = 2$ meets the graph. ::: Looked at $x = 2$.
+~plan The output is $2$. Follow the horizontal line $y = 2$ across the whole graph.
+>> It meets the left piece at $x = -2$ and the middle piece at $x = 1$ || One point on each sloping piece.
+~rule Solution of a system | graph of $g$ and the line $y = 2$
+>> It also lies along the flat piece, for $3 < x \leq 5$ || Every input there gives $2$.
+~check $x = 4$ is one of these inputs, and the graph is at height $2$ there.
+?? -(-2)==2 and 1+1==2
+@@take unit4 9: f1 f2
+@@frq Advanced | The price of electricity
+A town charges for electricity in steps. Let $C(x)$ be the monthly cost, in baht, for $x$ units:
+$$C(x) = \begin{cases} 4x & 0 \leq x \leq 50 \\ 200 + 6(x - 50) & x > 50 \end{cases}$$
+(a) [2] Find the cost of $30$ units and of $80$ units.
+~plan Choose the rule for each input before you calculate.
+>> $C(30) = 4(30) = 120$ baht || $30$ is not more than $50$. || A1
+~rule Piecewise function | $30 \leq 50$, so use $4x$
+>> $C(80) = 200 + 6(80 - 50) = 380$ baht || $80$ is more than $50$. || A1
+~check The first $50$ units cost $200$ baht and the other $30$ cost $180$ baht, which is $380$ in total.
+= $120$ baht and $380$ baht
+?? 4*30==120 and 200+6*30==380
+(b) [3] A family pays $500$ baht. How many units did they use?
+~plan Find which rule can give $500$, then solve.
+>> $4x$ gives at most $4(50) = 200$ || So $500$ comes from the other rule. || R1
+~rule Domain and range | $4x$ with $0 \leq x \leq 50$ has outputs from $0$ to $200$
+>> $200 + 6(x - 50) = 500$ || Set the cost equal to $500$. || M1
+>> $x - 50 = 50$, so $x = 100$ units || Subtract $200$, then divide by $6$. || A1
+~check $100$ is more than $50$, so the second rule was the right one, and $200 + 6(50) = 500$.
+= $100$ units
+?? 200+6*(100-50)==500
+(c) [3] Another company charges $4.8$ baht for every unit. For how many units, more than $0$, do the two cost the same?
+~plan Compare $4.8x$ with each rule. Below $50$ units the town charges only $4$ baht a unit.
+>> [[plot 0 120 0 600 | seg 0,0 50,200 cc | seg 50,200 110,560 cn | fd 4.8x ; 0 115 | pt 83.3,400 nw (83.3, 400) | xl x | yl Cost | step 20 100]] || The dashed line is the other company. || M1
+>> $4.8x = 200 + 6(x - 50)$ || They can be equal only on the second rule. || M1
+~rule Solution of a system | $C(x) = 4.8x$ with $x > 50$
+>> $100 = 1.2x$, so $x = 83.3$ units || Expand, then collect like terms. || A1
+~check The town charges $200 + 6(33.3) = 400$ baht and the other company $4.8(83.3) = 400$ baht.
+= About $83.3$ units
+?? near(R(1000,12),83.333)
+@@page 8 | Graph and write piecewise functions | 6.08 | 7 | Piecewise functions | C
+Draw a piecewise function with open and closed ends, and write the rule from a graph or a situation.
+@@take unit4 8: m1 m2 m3
+@@mcq First step
+You want to write a rule for this graph. What do you do first?
+
+[[plot -5 6 -3 5 | seg -4,-2 -1,4 co | seg -1,1 5,1 cc | step 1 1]]
+* Split the domain at $x = -1$, where the graph changes :: Each piece needs its own rule and its own part of the domain.
+- Find one line through all the points :: One line cannot fit two pieces. ::: Treated it as one function rule.
+- Find the $y$-intercept of the whole graph :: This gives one point, not the pieces. ::: Started as for one line.
+- Split the graph at $x = 0$ :: The graph does not change there. ::: Used the $y$-axis as the split.
+~plan Look for the $x$-value where one piece ends and the next begins.
+>> The left piece stops at $x = -1$ and the right piece starts there || Look at the circles.
+~rule Piecewise function | one rule for each part of the domain
+~check After the split, the left part has slope $2$ and the right part is flat, so two rules are enough.
+?? R(4+2,-1+4)==2
+@@take unit4 8: f1 f3=On-level
+@@frq Advanced | Parking
+A car park charges $40$ baht for up to $1$ hour, $70$ baht for more than $1$ hour and up to $3$ hours, and $120$ baht for more than $3$ hours and up to $8$ hours.
+(a) [3] Write the cost $C$ baht as a piecewise function of the time $t$ hours.
+~plan There are three prices, so there are three pieces. Decide where each end belongs.
+>> $40$ for $0 < t \leq 1$ || "Up to $1$ hour" includes $1$. || A1
+~rule Piecewise function | one constant for each time interval
+>> $70$ for $1 < t \leq 3$ || "More than $1$" does not include $1$. || A1
+>> $120$ for $3 < t \leq 8$ || Each time belongs to only one piece. || A1
+~check Test an end: $t = 3$ is only in the second piece, so $3$ hours costs $70$ baht.
+= $C(t) = \begin{cases} 40 & 0 < t \leq 1 \\ 70 & 1 < t \leq 3 \\ 120 & 3 < t \leq 8 \end{cases}$
+?? True
+(b) [3] Draw the graph of $C$.
+~plan Each piece is horizontal, with an open left end and a closed right end.
+>> Heights: $40$, then $70$, then $120$ || The cost stays the same inside each part. || A1
+>> Left ends open, right ends closed || Look at each inequality sign. || A1
+~rule Circles on a number line | $<$ gives an open end, $\leq$ a closed end
+>> [[plot 0 9 0 140 | seg 0,40 1,40 oc | seg 1,70 3,70 oc | seg 3,120 8,120 oc | xl t (hours) | yl C (baht) | step 1 20]] || Three separate steps. || A1
+~check A vertical line at $t = 1$ or $t = 3$ meets only one filled point, so this is a function.
+= Three steps at $40$, $70$ and $120$, open on the left and closed on the right
+?? True
+(c) [2] Sam needs $3$ hours in town. Is one visit of $3$ hours cheaper than two visits of $1.5$ hours? By how much?
+~plan Find the cost of each choice from the graph.
+>> two visits: $70 + 70 = 140$ baht; one visit: $70$ baht || $1.5$ and $3$ are both on the second step. || M1
+~rule Function notation | $C(1.5) = 70$ and $C(3) = 70$
+>> One visit is $70$ baht cheaper || Subtract. || A1
+~check One visit costs half as much as two visits at the same price.
+= Yes, $70$ baht cheaper
+?? 70+70-70==70

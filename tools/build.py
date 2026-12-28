@@ -20,6 +20,7 @@ UNITS = {
     "r4": ("m9r-unit4", 4, "Polynomials and Factoring"),
     "r5": ("m9r-unit5", 5, "Quadratic Equations"),
     "r6": ("m9r-unit6", 6, "Quadratic Functions"),
+    "r7": ("m9r-unit7", 7, "Calculator Graphs, Regression and Piecewise Functions"),
     # Math 8 Regular (e) and Math 8 Accelerated (f): practice for students entering Math 9.
     "e1": ("m8r-unit1", 1, "Equations"),
     "e2": ("m8r-unit2", 2, "Transformations"),
