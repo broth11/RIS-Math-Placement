@@ -3,6 +3,7 @@
 
     python3 tools/shoot_solutions.py t2 out/          unit t2 (the ids are in tools/build.py)
     python3 tools/shoot_solutions.py t2 out/ all      also the solutions without the teaching parts
+    PART=1/4 python3 tools/shoot_solutions.py t2 out/  the first of four equal shares, so that four can run at once
 
 It checks a wide light screen and a phone: no failed maths, nothing wider than its box, the pinned answer in place, the closing
 answer uncovered. "Why this works" and the wrong options are opened first. Needs playwright; CHROMIUM can name a browser.
@@ -42,6 +43,8 @@ def main(unit, out, everything=False):
     places = [(f"{unit}-p{p['n']}" + ("-practice" if p["blocks"] else ""), p["qs"]) for p in data["pages"]]
     places += [(f"{unit}-{k}-practice", data[k]) for k in ("set", "setb") if data.get(k)]
     todo = [(at, i, q["id"]) for at, qs in places for i, q in enumerate(qs) if everything or new(q)]
+    part, of = map(int, os.environ.get("PART", "1/1").split("/"))
+    todo = todo[(part - 1) * len(todo) // of:part * len(todo) // of]
     site, bad = (ROOT / "docs/index.html").as_uri(), 0
     with sync_playwright() as pw:
         b = pw.chromium.launch(executable_path=os.environ.get("CHROMIUM"))
@@ -51,7 +54,7 @@ def main(unit, out, everything=False):
             page.on("pageerror", lambda e: print("page error:", e))
             for at, i, qid in todo:
                 if at != last: page.goto(f"{site}#{COURSE[unit[0]]}/{at}"); last = at
-                page.click(f'.stop[data-i="{i}"]'); page.click("#sol"); page.wait_for_timeout(300)
+                page.click(f'.stop[data-i="{i}"]'); page.click("#sol"); page.wait_for_timeout(200)
                 for x in page.evaluate(LOOK): bad += 1; print(f"{qid} at {w}: {x}")
                 if w > 600:      # unroll the pane so that one picture holds the whole solution
                     tall = page.evaluate("document.querySelector('.ws').scrollHeight") + 190

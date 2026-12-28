@@ -1,0 +1,370 @@
+@@page 1 | Exponential growth and decay models | 5.01 | | Exponential functions | C
+Write, read and use a model for something that grows or shrinks by the same percent in each period.
+@@take m10a-unit4 10: m1 m3 m4
+@@mcq Common mistake
+A machine costs $90\,000$ baht and loses $15\%$ of its value each year. Which function gives its value after $t$ years?
+* $V(t) = 90\,000(0.85)^t$ :: Each year $85\%$ of the value is left.
+- $V(t) = 90\,000(0.15)^t$ :: That keeps only $15\%$ each year. ::: Used the percent lost as the multiplier.
+- $V(t) = 90\,000(1.15)^t$ :: That value rises. ::: Added the percent instead of subtracting it.
+- $V(t) = 90\,000 - 0.15t$ :: The loss is a percent of the value, not a fixed amount. ::: Used a straight line for a percent change.
+~plan "Loses $15\%$ each year" is a repeated percent decrease, so find what fraction is left after one year.
+>> $1 - 0.15 = 0.85$ || Subtract the rate from $1$ to get the yearly multiplier.
+>> $V(t) = 90\,000(0.85)^t$ || Start at $90\,000$ and multiply by it $t$ times.
+~rule Exponential decay | $a = 90\,000$, $r = 0.15$
+~check After one year the loss is $0.15 \times 90\,000 = 13\,500$, and $90\,000(0.85) = 76\,500$ is $13\,500$ less.
+?? 90000*R(85,100)==90000-13500
+@@take m10a-unit4 10: f1
+@@frq On-level | A decaying sample
+A sample of a radioactive element has a mass of $160$ grams now. Its mass falls by $4\%$ each year.
+
+[[plot 0 60 0 180 | fn 160*0.96^x | xl $t$ (years) | yl Mass (g) | step 10 40]]
+
+(a) [2] Write a function $M(t)$ for the mass after $t$ years.
+~plan The mass falls by the same percent each year, so it is a starting value times a power of one multiplier.
+>> $1 - 0.04 = 0.96$ || Find the fraction that is left after each year. || M1
+>> $M(t) = 160(0.96)^t$ || Multiply the starting mass by this fraction $t$ times. || A1
+~rule Exponential decay | $a = 160$, $r = 0.04$
+~check $M(0) = 160$ and $M(1) = 153.6$, which is $6.4$ g less, and $6.4$ is $4\%$ of $160$.
+= $M(t) = 160(0.96)^t$
+?? near(160*0.96,153.6)
+(b) [2] Find the mass after $25$ years, to 1 decimal place.
+~plan The time is known, so it goes in place of $t$.
+>> $M(25) = 160(0.96)^{25}$ || Substitute $t = 25$ into the model. || M1
+>> $M(25) = 57.7 \; (57.663\ldots)$ grams || Work out the power first, then multiply by $160$. || A1
+~rule Function notation | $a = 25$
+~check On the graph the curve is a little under $60$ at $t = 25$.
+= $57.7$ grams
+?? near(160*0.96**25,57.663,0.001)
+(c) [3] Find when $70$ grams will be left, to 1 decimal place.
+~plan Now the mass is known and the time is the unknown in the exponent.
+# Method 1: Logarithms
+>> $160(0.96)^t = 70$, so $0.96^t = 0.4375$ || Set the model equal to $70$ and divide both sides by $160$. || M1
+>> $t = \dfrac{\ln 0.4375}{\ln 0.96}$ || Take the natural logarithm of both sides and bring $t$ down. || M1
+~rule Power law of logarithms | $a = 0.96$, $n = t$
+>> $t = 20.3 \; (20.250\ldots)$ years || Work out the quotient. || A1
+# Method 2: Calculator graph
+>> $y = 160(0.96)^x$ and $y = 70$ || Draw both graphs on the calculator. || M1
+>> $x = 20.250\ldots$ || Use G-Solv, INTSECT to find where they meet. || M1
+~rule Intersections | the $x$-value is the time
+>> $t = 20.3$ years || Round to 1 decimal place. || A1
+~check $160(0.96)^{20.25} \approx 70.0$.
+= $t = 20.3$ years
+?? near(log(0.4375)/log(0.96),20.2508,0.0005)
+@@take apc-unit2 5: f2=Advanced
+@@page 2 | The number e | 5.02 | 1 | Exponential functions | C
+Use $e$ as the base of an exponential function, and simplify expressions that contain it.
+@@take m10a-unit4 5: m1 m4
+@@mcq First step
+Simplify $e^{2.6} \times e^{-1.1}$.
+* $e^{1.5}$ :: The base stays and the exponents add.
+- $e^{-2.86}$ :: The exponents were multiplied. ::: Multiplied the exponents, which is the rule for a power of a power.
+- $e^{3.7}$ :: One exponent is negative. ::: Ignored the negative sign.
+- $2e^{1.5}$ :: There is one power of $e$ in the answer. ::: Added the two bases as well.
+~plan Both powers have the base $e$, so treat $e$ like any other number as a base.
+>> $e^{2.6 + (-1.1)}$ || Keep the base and add the exponents.
+~rule Product rule | $a = e$, $m = 2.6$, $n = -1.1$
+>> $e^{1.5}$ || Add the two numbers.
+~check On a calculator, $13.46\ldots \times 0.3328\ldots = 4.48$ and $e^{1.5} = 4.48$.
+?? near(exp(2.6)*exp(-1.1),exp(1.5))
+@@take apc-unit2 5: m4
+@@frq Basic | Expressions with e
+(a) [2] Simplify $\dfrac{e^{7} \times e^{-2}}{e^{3}}$.
+~plan Every factor is a power of $e$, so only the exponents change.
+>> $\dfrac{e^{5}}{e^{3}}$ || Add the exponents on the top. || M1
+~rule Product rule | $a = e$, $m = 7$, $n = -2$
+>> $e^{2}$ || Subtract the exponent on the bottom. || A1
+~rule Quotient rule | $a = e$, $m = 5$, $n = 3$
+~check Adding all three signed exponents gives the same: $7 - 2 - 3 = 2$.
+= $e^2$
+?? simplify(exp(7)*exp(-2)/exp(3)-exp(2))==0
+(b) [2] Find the value of $40e^{-0.3}$, correct to 3 significant figures.
+~plan This is a number, because $e$ is about $2.718$. The negative exponent means the answer is less than $40$.
+>> $40 \times 0.74081\ldots$ || Work out $e^{-0.3}$ with the calculator key for $e^x$. || M1
+~rule The number e | $e = 2.718\ldots$
+>> $29.6 \; (29.632\ldots)$ || Multiply by $40$. || A1
+~check $e^{-0.3}$ is close to $1 - 0.3 = 0.7$, and $0.7 \times 40 = 28$ is near the answer.
+= $29.6$
+?? near(40*exp(-0.3),29.632,0.001)
+@@take m10a-unit4 10: f2
+@@take m10a-unit4 b: f10=Advanced
+@@page 3 | Logarithms: meaning and exact values | 5.03 | | Logarithms | NC
+Change between exponential and logarithmic form, and find exact logarithms without a calculator.
+@@take apc-unit2 9: m1 m2 m3
+@@mcq Definition
+What is the value of $7^{\log_7 4}$?
+* $4$ :: $\log_7 4$ is the power of $7$ that gives $4$, so raising $7$ to it gives $4$.
+- $28$ :: Nothing is multiplied here. ::: Multiplied the base by the number.
+- $7^4$ :: The exponent is $\log_7 4$, not $4$. ::: Left out the logarithm.
+- $1$ :: The base and the logarithm undo each other, but they do not cancel to $1$. ::: Treated the two sevens as a fraction that cancels.
+~plan Read the exponent in words: it is "the power of $7$ that gives $4$".
+>> $7^{\log_7 4} = 4$ || Raise $7$ to exactly that power.
+~rule Logarithm undoes exponential | $b = 7$, $x = 4$
+~check The same pattern with easy numbers: $2^{\log_2 8} = 2^3 = 8$.
+?? simplify(7**log(4,7)-4)==0 or near(7**N(log(4,7)),4)
+@@take apc-unit2 9: f1 f2 f4
+@@page 4 | Graphs and transformations | 5.04 | 3 | Graphs | NC
+Sketch exponential and logarithmic graphs, name their asymptotes, and describe how they were moved.
+@@take m10a-unit4 4: m2 m3
+@@take m10a-unit4 7: m1 m3
+@@take m10a-unit4 4: f1
+@@frq On-level | From one graph to another
+The graph of $y = 2^x$ is changed into the graph of $g(x) = 5 - 2^{-x}$.
+(a) [3] Describe the three transformations.
+~plan Compare the two rules. Two minus signs have appeared, and $5$ has been added.
+>> $2^x \to 2^{-x}$: reflect in the $y$-axis || The sign inside the exponent changes $x$, so the reflection is left to right. || A1
+~why Replacing $x$ by $-x$ gives the point at $x = 3$ the height that $x = -3$ had, so the graph is a mirror image in the $y$-axis.
+>> $2^{-x} \to -2^{-x}$: reflect in the $x$-axis || The minus sign in front changes every height. || A1
+~rule Reflection in the x-axis | $f(x) = 2^{-x}$
+>> $-2^{-x} \to 5 - 2^{-x}$: move up $5$ units || Adding $5$ raises every point. || A1
+~rule Shifting a graph | $k = 5$
+~check Follow one point: $(1, 2) \to (-1, 2) \to (-1, -2) \to (-1, 3)$, and $g(-1) = 5 - 2^1 = 3$.
+= Reflect in the $y$-axis, reflect in the $x$-axis, then move up $5$
+?? 5-2**1==3
+(b) [2] Write down the equation of the asymptote and the $y$-intercept of $g$.
+~plan The asymptote moves with the graph, and the $y$-intercept is where $x = 0$.
+>> Asymptote $y = 5$ || $2^{-x}$ gets close to $0$ as $x$ grows, so $g(x)$ gets close to $5$. || A1
+~rule Exponential asymptote | $k = 5$
+>> $g(0) = 5 - 2^0 = 4$ || Substitute $x = 0$. || A1
+~rule Zero exponent | $a = 2$
+~check The value $4$ is below $5$, as it should be when the curve lies under its asymptote.
+= $y = 5$ and $(0, 4)$
+?? 5-2**0==4
+(c) [2] Sketch the graph of $g$.
+~plan Use the asymptote, the intercept and one or two more points.
+>> $g(-1) = 3$ and $g(2) = 4.75$ || Find a point on each side of the $y$-axis. || M1
+~rule Function notation | $a = -1$, then $a = 2$
+>> [[plot -4 5 -4 7 | fn 5-2^(-x) | ha 5 | pt 0,4 se (0, 4) | pt -1,3 se (-1, 3)]] || Draw a rising curve that levels off under $y = 5$. || A1
+~check The range is $y < 5$, and no part of the sketch crosses that line.
+= A rising curve through $(0, 4)$ that levels off below $y = 5$
+?? 5-R(1,4)==R(19,4)
+@@frq Advanced | Three constants
+The graph shows $f(x) = a + e^{bx + c}$, where $a$, $b$ and $c$ are constants. Its horizontal asymptote is $y = 2$ and it crosses the $y$-axis at $(0, 3)$.
+
+[[plot -2 5 -1 9 | fn 2+e^(-x) | ha 2 | pt 0,3 ne (0, 3)]]
+
+(a) [2] Find $a$. Give a reason.
+~plan One part of the rule gets close to $0$ far along the graph. What is left is the asymptote.
+>> $e^{bx + c} \to 0$ at the flat end of the graph || A power of $e$ is always positive and shrinks towards $0$. || R1
+~rule Exponential asymptote | $k = a$
+>> $a = 2$ || Match what is left with the asymptote $y = 2$. || A1
+~check With $a = 2$ every value of $f$ is more than $2$, and the curve does stay above that line.
+= $a = 2$
+?? 2==2
+(b) [3] Find $c$.
+~plan A known point gives an equation. At $x = 0$ the letter $b$ disappears.
+>> $2 + e^{b(0) + c} = 3$ || Substitute $x = 0$ and $f(0) = 3$. || M1
+>> $e^c = 1$ || Subtract $2$ from both sides. || A1
+>> $c = \ln 1 = 0$ || Write the statement as a logarithm. || A1
+~rule Meaning of a logarithm | $b = e$, $c = 1$
+~check $e^0 = 1$, and $2 + 1 = 3$ is the height of the intercept.
+= $c = 0$
+?? log(1)==0
+(c) [2] State whether $b$ is positive or negative. Explain how the graph shows it.
+~plan Think about what $e^{bx}$ does as $x$ grows, and compare it with the curve.
+>> The curve falls towards $y = 2$ as $x$ increases || Read the graph from left to right. || R1
+>> So $e^{bx}$ is shrinking, and $b < 0$ || A power of $e$ shrinks only when its exponent goes down. || A1
+~rule Continuous growth base | $k = b$
+~check With $b = -1$, $f(1) = 2 + e^{-1} \approx 2.37$, which is lower than $f(0) = 3$.
+= $b$ is negative
+?? near(2+exp(-1),2.37,0.01)
+@@page 5 | Inverse functions | 5.08 | 3,4 | Graphs | NC
+Find the inverse of an exponential or logarithmic function, and use the link between the two graphs.
+@@take m10a-unit4 3: m1
+@@take apc-unit2 10: m2 m4 m5
+@@take apc-unit2 10: f1 f2
+@@frq Advanced | A graph and its inverse
+Let $f(x) = 7 - 2^{x + 1}$. The graph of $y = f(x)$ is shown.
+
+[[plot -6 9 -6 9 | fn 7-2^(x+1) | ha 7 | step 2 2]]
+
+(a) [2] Find $f(-1)$ and $f(1)$.
+~plan Work out the power first, then subtract it from $7$.
+>> $f(-1) = 7 - 2^0 = 6$ || Substitute $x = -1$. || A1
+~rule Zero exponent | $a = 2$
+>> $f(1) = 7 - 2^2 = 3$ || Substitute $x = 1$. || A1
+~check Both points are on the curve in the diagram, below its asymptote $y = 7$.
+= $f(-1) = 6$, $f(1) = 3$
+?? 7-2**0==6 and 7-2**2==3
+(b) [3] Find $f^{-1}(x)$.
+~plan Swap the input and the output, then undo each step in the opposite order.
+>> $x = 7 - 2^{y + 1}$ || Swap $x$ and $y$. || M1
+~rule Finding an inverse | $f(x) = 7 - 2^{x + 1}$
+>> $2^{y + 1} = 7 - x$ || Add $2^{y + 1}$ to both sides and subtract $x$. || M1
+>> $y = \log_2(7 - x) - 1$ || Write as a logarithm, then subtract $1$. || A1
+~rule Meaning of a logarithm | $b = 2$, $a = y + 1$, $c = 7 - x$
+~check From part (a), $3$ should go back to $1$: $\log_2 4 - 1 = 1$.
+= $f^{-1}(x) = \log_2(7 - x) - 1$
+?? log(4,2)-1==1
+(c) [2] Write down the domain and range of $f^{-1}$.
+~plan Read the domain and range of $f$ from its graph, then swap them.
+>> $f$: domain all real numbers, range $y < 7$ || The curve stays below its asymptote. || M1
+~rule Exponential asymptote | $k = 7$
+>> $f^{-1}$: domain $x < 7$, range all real numbers || Swap the two. || A1
+~rule Inverse domain and range | the range $y < 7$ becomes $x < 7$
+~check $\log_2(7 - x)$ needs $7 - x > 0$, which also gives $x < 7$.
+= Domain $x < 7$, range all real numbers
+?? solve(7-x)==[7]
+(d) [2] Sketch the graph of $y = f^{-1}(x)$.
+~plan The new graph is a mirror image, so swap the coordinates of points on $f$.
+>> $(-1, 6) \to (6, -1)$ and $(1, 3) \to (3, 1)$ || Swap the coordinates of the two points from part (a). || M1
+~rule Inverse points | $(a, b)$ is $(-1, 6)$, then $(1, 3)$
+>> [[plot -6 9 -6 9 | fn ln(7-x)/ln(2)-1 ; -6 6.98 | fd 7-2^(x+1) | dash 1,0 | vd 7 | pt 6,-1 sw (6, -1) | pt 3,1 ne (3, 1) | step 2 2]] || Draw a falling curve with the vertical asymptote $x = 7$. || A1
+~rule Inverse graph | the dashed line is $y = x$
+~check The horizontal asymptote $y = 7$ of $f$ has become the vertical line $x = 7$.
+= A falling curve through $(3, 1)$ and $(6, -1)$ with asymptote $x = 7$
+?? near(log(1,2)-1,-1)
+@@page 6 | Laws of logarithms | 5.05 | 3 | Logarithms | NC
+Use the product, quotient and power laws to split logarithms up or write them as one.
+@@take m10a-unit4 8: m1 m2
+@@take apc-unit2 12: m5
+@@mcq Conclusion
+Which statement has the same meaning as $\log P = \log 4 + \log 9$, with no logarithms?
+* $P = 36$ :: The sum of two logarithms is the logarithm of a product.
+- $P = 13$ :: The numbers inside multiply. ::: Added the numbers inside the logarithms.
+- $P = 10^{13}$ :: The right side is $\log 36$, not $13$. ::: Added the numbers, then raised $10$ to the result.
+- $P = \log 36$ :: Both sides still have a logarithm that can be removed. ::: Removed the logarithm from one side only.
+~plan Make each side a single logarithm. Then the inputs must match.
+>> $\log P = \log(4 \times 9) = \log 36$ || Combine the right side into one logarithm.
+~rule Product law of logarithms | $x = 4$, $y = 9$
+>> $P = 36$ || Compare the inputs.
+~rule Equal logarithms | $M = P$, $N = 36$
+~check With decimals, $0.602 + 0.954 = 1.556$, and $10^{1.556} \approx 36$.
+?? near(10**(log(4,10)+log(9,10)),36)
+@@take apc-unit2 12: f1
+@@frq On-level | Three building blocks
+Let $p = \log_b 2$, $q = \log_b 3$ and $r = \log_b 7$, where $b > 1$.
+(a) [2] Write $\log_b 84$ in terms of $p$, $q$ and $r$.
+~plan The only numbers you may use are $2$, $3$ and $7$, so factor $84$ into these.
+>> $84 = 2^2 \times 3 \times 7$ || Write $84$ as a product of primes. || M1
+>> $\log_b 84 = 2p + q + r$ || Split the product and bring the power down. || A1
+~rule Product law of logarithms | the factors are $2^2$, $3$ and $7$
+~rule Power law of logarithms | $a = 2$, $n = 2$
+~check Try $b = 10$: $2(0.301) + 0.477 + 0.845 = 1.924$ and $\log 84 = 1.924$.
+= $2p + q + r$
+?? near(2*log(2,10)+log(3,10)+log(7,10),float(N(log(84,10))))
+(b) [3] Write $\log_b \dfrac{9\sqrt2}{7}$ in terms of $p$, $q$ and $r$.
+~plan Write every part as a power first. A root is a power of one half.
+>> $\log_b \dfrac{3^2 \times 2^{1/2}}{7}$ || Replace $9$ by $3^2$ and $\sqrt2$ by $2^{1/2}$. || M1
+~rule Rational exponent | $a = 2$, $m = 1$, $n = 2$
+>> $\log_b 3^2 + \log_b 2^{1/2} - \log_b 7$ || Add for the factors on the top and subtract for the bottom. || M1
+~rule Quotient law of logarithms | $x = 9\sqrt2$, $y = 7$
+>> $2q + \dfrac12 p - r$ || Bring each power down. || A1
+~rule Power law of logarithms | $n = 2$, then $n = \dfrac12$
+~check In base $10$ both sides are about $0.260$.
+= $2q + \dfrac12 p - r$
+?? near(2*log(3,10)+log(2,10)/2-log(7,10),float(N(log(9*sqrt(2)/7,10))))
+(c) [3] Write $\dfrac13 \log_2 27 + \log_2 x - 2$ as a single logarithm.
+~plan Everything must be a base $2$ logarithm, and that includes the number $2$ at the end.
+>> $\log_2 27^{1/3} = \log_2 3$ || Move the fraction back up as a power. || M1
+~rule Power law of logarithms | $a = 27$, $n = \dfrac13$
+>> $2 = \log_2 4$ || Write the number as a logarithm with base $2$. || M1
+~rule Meaning of a logarithm | $b = 2$, $a = 2$, $c = 4$
+>> $\log_2 3 + \log_2 x - \log_2 4 = \log_2 \dfrac{3x}{4}$ || Combine: multiply for a sum, divide for a difference. || A1
+~rule Quotient law of logarithms | the top is $3x$ and the bottom is $4$
+~check At $x = 4$ the first form is $\log_2 3 + 2 - 2$, and the answer is also $\log_2 3$.
+= $\log_2 \dfrac{3x}{4}$
+?? near(N(log(27,2)/3+log(4,2)-2),float(N(log(3,2))))
+@@take apc-unit2 12: f4
+@@page 7 | Exponential equations | 5.06 | 3,6 | Equations | NC
+Solve equations with the unknown in the exponent, by matching bases or by using logarithms.
+@@take m10a-unit4 8: m3
+@@take apc-unit2 13: m1 m3 m5
+@@frq Basic | Match the bases
+Solve each equation.
+(a) [2] $2^{x - 3} = 16$
+~plan $16$ is a power of $2$, so both sides can have the same base.
+>> $2^{x - 3} = 2^4$, so $x - 3 = 4$ || Write $16$ as a power of $2$ and compare exponents. || M1
+~rule Matching exponents | $b = 2$, $m = x - 3$, $n = 4$
+>> $x = 7$ || Add $3$ to both sides. || A1
+~check Seven take away $3$ leaves $4$, and $2^4 = 16$.
+= $x = 7$
+?? 2**(7-3)==16
+(b) [2] $10^{2x} = 0.001$
+~plan A decimal such as $0.001$ is a negative power of $10$.
+>> $10^{2x} = 10^{-3}$, so $2x = -3$ || Write $0.001$ as $10^{-3}$ and compare exponents. || M1
+~rule Negative exponent | $a = 10$, $n = 3$
+>> $x = -\dfrac32$ || Divide both sides by $2$. || A1
+~check Twice $-\dfrac32$ is $-3$, and $10^{-3}$ is one thousandth.
+= $x = -\dfrac32$
+?? near(10**(2*-1.5),0.001,1e-9)
+@@frq On-level | Bases that do not match at first
+Solve each equation. Give exact answers.
+(a) [3] $8^{x - 2} = 4\sqrt2$
+~plan The numbers $8$, $4$ and $\sqrt2$ are all powers of $2$.
+>> $\left(2^3\right)^{x - 2} = 2^2 \times 2^{1/2}$ || Write every number as a power of $2$. || M1
+~rule Rational exponent | $\sqrt2 = 2^{1/2}$
+>> $2^{3x - 6} = 2^{5/2}$ || Multiply the exponents on the left and add them on the right. || M1
+~rule Power of a power | $a = 2$, $m = 3$, $n = x - 2$
+~rule Product rule | $a = 2$, $m = 2$, $n = \dfrac12$
+>> $3x - 6 = \dfrac52$, so $x = \dfrac{17}{6}$ || Compare exponents, add $6$, then divide by $3$. || A1
+~rule Matching exponents | $b = 2$, $m = 3x - 6$, $n = \dfrac52$
+~check As decimals, the left side is $8^{5/6} \approx 5.657$, the same as $4\sqrt2$.
+= $x = \dfrac{17}{6}$
+?? near(8**(R(17,6)-2),float(N(4*sqrt(2))))
+(b) [3] $5e^{2x} + 1 = 31$
+~plan Get the power of $e$ alone. The number it equals is not a power of $e$ that you know, so use $\ln$.
+>> $e^{2x} = 6$ || Subtract $1$, then divide both sides by $5$. || M1
+>> $2x = \ln 6$ || Write the statement as a logarithm. || M1
+~rule Meaning of a logarithm | $b = e$, $a = 2x$, $c = 6$
+>> $x = \dfrac{\ln 6}{2}$ || Halve both sides. || A1
+~check Doubling $x$ gives $\ln 6$, so the power is $6$, and $5(6) + 1 = 31$.
+= $x = \dfrac{\ln 6}{2}$
+?? simplify(5*exp(2*log(6)/2)+1)==31
+@@take m10a-unit4 8: f3
+@@page 8 | Logarithmic equations and change of base | 5.06 | 3,6,7 | Equations | C
+Solve equations that contain logarithms, reject answers that do not fit, and change the base when bases differ.
+@@take m10a-unit4 9: m1 m2 m4
+@@take m10a-unit4 8: m4
+@@take m10a-unit4 9: f1 f2
+@@frq Advanced | Logarithms inside and across
+Solve each equation. Give exact answers.
+(a) [3] $\ln(\ln(x - 4)) = 0$
+~plan Work from the outside in. Each $\ln$ is undone by a power of $e$.
+>> $\ln(x - 4) = e^0 = 1$ || Undo the outer logarithm. || M1
+~rule Meaning of a logarithm | $b = e$, $a = 0$
+>> $x - 4 = e^1$ || Undo the inner logarithm. || M1
+~rule Meaning of a logarithm | $b = e$, $a = 1$
+>> $x = e + 4$ || Add $4$ to both sides. || A1
+~check $\ln(e) = 1$, and then $\ln 1 = 0$.
+= $x = e + 4$
+?? simplify(log(log(E+4-4)))==0
+(b) [4] $\log_2 5x = \log_4 x$
+~plan The bases are different. Since $4 = 2^2$, write the right side in base $2$ first.
+>> $\log_4 x = \dfrac{\log_2 x}{\log_2 4} = \dfrac{\log_2 x}{2}$ || Change the right side to base $2$. || M1
+~rule Change of base | $b = 4$, $a = 2$
+>> $2\log_2 5x = \log_2 x$, so $\log_2 25x^2 = \log_2 x$ || Multiply both sides by $2$ and move the $2$ up as a power. || M1
+~rule Power law of logarithms | $a = 5x$, $n = 2$
+>> $25x^2 = x$, so $x(25x - 1) = 0$ || Compare the inputs, then factor. || A1
+~rule Equal logarithms | $M = 25x^2$, $N = x$
+>> $x = \dfrac{1}{25}$ || Reject $x = 0$, because $\log_2 0$ is not defined. || A1
+~rule Positive argument | $X = x$
+~check Both sides come to about $-2.32$ at $x = \dfrac{1}{25}$.
+= $x = \dfrac{1}{25}$
+?? near(log(R(1,5),2),float(N(log(R(1,25),4))))
+@@page 9 | Compound interest | 5.09 | 1,8 | Models | C
+Find the value of an investment, the time to reach a target, and the rate that is needed.
+@@take m10a-unit4 6: m1 m2 m3 m4 f1 f2 f3
+@@page 10 | Fitting exponential and logarithmic models | 5.07 | 1 | Models | C
+Choose between an exponential and a logarithmic model, find it with the calculator, and use it to predict.
+@@take apc-unit2 5: m3 m5
+@@take apc-unit2 14: m1 m3
+@@frq Basic | Reading a regression
+The number of visitors to a new website was recorded each week. An exponential regression gives $y = 310(1.12)^x$, where $x$ is the number of weeks after launch.
+(a) [2] State what the numbers $310$ and $1.12$ tell you.
+~plan Match the model with the general form: a starting value times a multiplier.
+>> $310$ is the number of visitors predicted at launch || Put $x = 0$ in the model. || A1
+~rule Exponential function | $a = 310$, $b = 1.12$
+>> $1.12$ means that visitors grow by $12\%$ each week || Compare the multiplier with $1$. || A1
+~check After one week the model gives $310 \times 1.12 = 347.2$, and $310 + 12\%$ of $310$ is also $347.2$.
+= $310$ visitors at launch, growing by $12\%$ each week
+?? near(310*1.12,347.2)
+(b) [2] Predict the number of visitors in week $9$, to the nearest whole number.
+~plan Use the model as a rule: the week goes in and the number of visitors comes out.
+>> $y = 310(1.12)^9$ || Substitute $x = 9$. || M1
+~rule Exponential function | $a = 310$, $b = 1.12$
+>> $y = 860 \; (859.65\ldots)$ || Work out the power, multiply, then round. || A1
+~check Growth of $12\%$ doubles a number in about $6$ weeks, so after $9$ weeks it should be between $620$ and $1240$.
+= $860$ visitors
+?? near(310*1.12**9,859.65,0.01)
+@@take apc-unit2 5: f3
+@@take apc-unit2 14: f2=Advanced

@@ -1,0 +1,223 @@
+@@take 1 | m10a-unit4 b: m10
+@@take 2 | m10a-unit4 b: m5
+@@take 3 | m10a-unit4 b: m9
+@@take 4 | m10a-unit4 b: m7
+@@take 5 | m10a-unit4 b: m3
+@@mcq 6 | First step
+Let $\log_a 5 = m$ and $\log_a 3 = n$. Which is equal to $\log_a 45$?
+* $m + 2n$ :: $45 = 5 \times 3^2$, so add $m$ and two lots of $n$.
+- $2mn$ :: A product inside becomes a sum outside. ::: Multiplied the logarithms.
+- $m + n^2$ :: The power comes down as a factor in front. ::: Squared the logarithm instead of doubling it.
+- $9m$ :: $\log_a(9 \times 5)$ is not $9$ times $\log_a 5$. ::: Took a factor out of the logarithm.
+~plan The letters stand for the logarithms of $5$ and $3$, so write $45$ with only these two numbers.
+>> $\log_a 45 = \log_a (5 \times 3^2)$ || Factor $45$ into primes.
+>> $\log_a 5 + 2\log_a 3 = m + 2n$ || Split the product and bring the power down.
+~rule Product law of logarithms | $x = 5$, $y = 3^2$
+~rule Power law of logarithms | $n = 2$
+~check In base $10$: $0.699 + 2(0.477) = 1.653$, and $\log 45 = 1.653$.
+?? near(log(5,10)+2*log(3,10),float(N(log(45,10))))
+@@mcq 7 | Key idea
+What is the exact solution of $6 \cdot 5^x = 42$?
+* $x = \log_5 7$ :: Divide by $6$, then write $5^x = 7$ as a logarithm.
+- $x = \log_{30} 42$ :: $6 \cdot 5^x$ is not $30^x$. ::: Multiplied the $6$ and the $5$ before using the exponent.
+- $x = \dfrac75$ :: $5^x$ is a power, not $5$ times $x$. ::: Divided by the base.
+- $x = \log_7 5$ :: The base of the power is the base of the logarithm. ::: Swapped the base and the result.
+~plan Get the power alone before you use a logarithm.
+>> $5^x = 7$ || Divide both sides by $6$.
+>> $x = \log_5 7$ || Write the statement as a logarithm.
+~rule Meaning of a logarithm | $b = 5$, $a = x$, $c = 7$
+~check The calculator gives about $1.21$ for this logarithm, and $6 \times 5^{1.21} \approx 42$.
+?? near(6*5**N(log(7,5)),42)
+@@take 8 | m10a-unit4 b: m8
+@@take 9 | m10a-unit4 b: m6
+@@mcq 10 | Common mistake
+An exponential regression gives $y = 52(0.91)^x$. What does the model say about $y$ when $x$ goes up by $1$?
+* It falls by $9\%$ :: The multiplier $0.91$ leaves $91\%$, so $9\%$ is lost.
+- It falls by $91\%$ :: $91\%$ is what is left. ::: Read the multiplier as the percent lost.
+- It falls by $0.91$ :: The model multiplies. It does not subtract. ::: Read the multiplier as a slope.
+- It rises by $91\%$ :: A multiplier less than $1$ makes the value smaller. ::: Read decay as growth.
+~plan One step in $x$ multiplies $y$ by $0.91$. Compare that with multiplying by $1$, which changes nothing.
+>> $1 - 0.91 = 0.09$ || Find how far the multiplier is below $1$.
+~rule Exponential decay | $r = 0.09$
+>> A fall of $9\%$ || Write the decimal as a percent.
+~check From $x = 0$ to $x = 1$ the value goes from $52$ to $47.32$, and $4.68$ is $9\%$ of $52$.
+?? near(52*0.91,47.32)
+@@frq 1 | On-level | Deer in a park
+There are $350$ deer in a park. The number grows by $6\%$ each year.
+(a) [2] Write a function $D(t)$ for the number of deer after $t$ years.
+~plan "Grows by $6\%$ each year" is a repeated percent increase.
+>> $1 + 0.06 = 1.06$ || Find the yearly multiplier. || M1
+>> $D(t) = 350(1.06)^t$ || Start at $350$ and multiply $t$ times. || A1
+~rule Exponential growth | $a = 350$, $r = 0.06$
+~check After one year there are $371$ deer, which is $21$ more, and $6\%$ of $350$ is $21$.
+= $D(t) = 350(1.06)^t$
+?? near(350*1.06,371)
+(b) [2] Find the number of deer after $8$ years, to the nearest whole number.
+~plan The time is given, so substitute it.
+>> $D(8) = 350(1.06)^8$ || Put $t = 8$ into the function. || M1
+~rule Function notation | $a = 8$
+>> $D(8) = 558 \; (557.84\ldots)$ || Work out the power first, then multiply and round. || A1
+~check Simple growth of $21$ a year would give $518$. Growth on growth should give a little more.
+= $558$ deer
+?? near(350*1.06**8,557.846,0.01)
+(c) [3] The park has room for $900$ deer. Find when this number is reached, to 1 decimal place.
+~plan The number is known and the exponent is not, so use a logarithm or the calculator.
+# Method 1: Logarithms
+>> $1.06^t = \dfrac{900}{350}$ || Set $D(t) = 900$ and divide both sides by $350$. || M1
+>> $t = \dfrac{\ln(900/350)}{\ln 1.06}$ || Take logarithms and bring $t$ down. || M1
+~rule Power law of logarithms | $a = 1.06$, $n = t$
+>> $t = 16.2 \; (16.208\ldots)$ years || Work out the quotient. || A1
+# Method 2: Calculator graph
+>> $y = 350(1.06)^x$ and $y = 900$ || Draw both graphs. || M1
+>> [[plot 0 24 0 1200 | fn 350*1.06^x | dash 0,900 | pt 16.21,900 nw (16.2, 900) | xl $t$ | yl Deer | step 4 200]] || The time is the $x$-value of the point where they meet.
+>> $x = 16.208\ldots$ || Use G-Solv, INTSECT. || M1
+~rule Intersections | the $x$-value is the time
+>> $t = 16.2$ years || Round to 1 decimal place. || A1
+~check $D(16) \approx 889$ and $D(17) \approx 942$, so the time is just after $16$ years.
+= $t = 16.2$ years
+?? near(log(R(900,350))/log(1.06),16.2086,0.001)
+@@take 2 | m10a-unit4 b: f5
+@@frq 3 | On-level | Unknown parts of a logarithm
+Find the value of $x$. Do not use a calculator.
+(a) [2] $\log_x 64 = 3$
+~plan Here the unknown is the base. The power form shows it better.
+>> $x^3 = 64$ || Write the statement as a power. || M1
+~rule Meaning of a logarithm | $b = x$, $a = 3$, $c = 64$
+>> $x = 4$ || Take the cube root. || A1
+~check $4 \times 4 \times 4 = 64$, and $4$ is allowed as a base.
+= $x = 4$
+?? 4**3==64
+(b) [2] $\log x = -2$
+~plan No base is written, so the base is $10$.
+>> $x = 10^{-2}$ || Write the statement as a power of $10$. || M1
+~rule Meaning of a logarithm | $b = 10$, $a = -2$, $c = x$
+>> $x = 0.01$ || Two negative steps in the power of $10$ give hundredths. || A1
+~rule Negative exponent | $a = 10$, $n = 2$
+~check $0.01 = \dfrac{1}{100}$, a positive number, so its logarithm exists.
+= $x = 0.01$
+?? log(R(1,100),10)==-2
+(c) [2] $\log_6 6^{2x} = 10$
+~plan The base of the logarithm and the base of the power are the same, so they undo each other.
+>> $2x = 10$ || Replace $\log_6 6^{2x}$ by its exponent. || M1
+~rule Logarithm undoes exponential | $b = 6$, and the exponent is $2x$
+>> $x = 5$ || Divide both sides by $2$. || A1
+~check With this value the left side is $\log_6 6^{10}$, which is $10$.
+= $x = 5$
+?? 2*5==10
+@@take 4 | m10a-unit4 b: f7
+@@frq 5 | On-level | Undo an exponential
+Let $f(x) = 4 + e^{x - 1}$.
+(a) [3] Find $f^{-1}(x)$.
+~plan Swap $x$ and $y$. Then undo the $+4$, the power of $e$ and the $-1$, in that order.
+>> $x = 4 + e^{y - 1}$ || Swap the letters. || M1
+~rule Finding an inverse | $f(x) = 4 + e^{x - 1}$
+>> $y - 1 = \ln(x - 4)$ || Subtract $4$, then write the power as a logarithm. || M1
+~rule Meaning of a logarithm | $b = e$, $a = y - 1$, $c = x - 4$
+>> $f^{-1}(x) = \ln(x - 4) + 1$ || Add $1$ to both sides. || A1
+~check Send $1$ through $f$ to get $5$, then send $5$ through the answer: $\ln 1 + 1 = 1$.
+= $f^{-1}(x) = \ln(x - 4) + 1$
+?? log(5-4)+1==1
+(b) [2] Write down the domain of $f^{-1}$ and the equation of its asymptote.
+~plan The asymptote of $f$ is the horizontal line $y = 4$. The inverse turns it into a vertical one.
+>> Domain $x > 4$ || The outputs of $f$ are all more than $4$, and they are the inputs of $f^{-1}$. || A1
+~rule Inverse domain and range | the range of $f$ is $y > 4$
+>> Asymptote $x = 4$ || Reflect $y = 4$ in the line $y = x$. || A1
+~rule Inverse graph | the line $y = 4$ becomes $x = 4$
+~check The logarithm $\ln(x - 4)$ also needs an input greater than $4$.
+= Domain $x > 4$, asymptote $x = 4$
+?? 4==4
+(c) [1] Find $f(f^{-1}(9))$.
+~plan One function undoes the other.
+>> $f(f^{-1}(9)) = 9$ || Applying $f^{-1}$ and then $f$ brings you back to the start. || A1
+~rule Inverse functions | the starting number is $9$
+~check The long way: $f^{-1}(9) = \ln 5 + 1$, and $4 + e^{\ln 5} = 4 + 5$.
+= $9$
+?? simplify(4+exp(log(5)))==9
+@@take 6 | m10a-unit4 b: f8
+@@frq 7 | On-level | Exact and rounded
+(a) [3] Solve $4^{2x + 1} = 32$.
+~plan $4$ and $32$ are both powers of the same small number.
+>> $2^{2(2x + 1)} = 2^5$ || Write each side as a power of $2$. || M1
+~rule Power of a power | $a = 2$, $m = 2$, $n = 2x + 1$
+>> $4x + 2 = 5$ || Compare the exponents. || M1
+~rule Matching exponents | $b = 2$
+>> $x = \dfrac34$ || Subtract $2$, then divide by $4$. || A1
+~check With $x = \dfrac34$ the exponent on the left is $\dfrac52$, and $4^{5/2} = 2^5 = 32$.
+= $x = \dfrac34$
+?? 4**R(5,2)==32
+(b) [3] Solve $e^{2x} - 7e^x + 10 = 0$. Give exact answers.
+~plan $e^{2x}$ is the square of $e^x$. Treat $e^x$ as the unknown.
+>> $(e^x - 2)(e^x - 5) = 0$ || Factor the quadratic in $e^x$. || M1
+~rule Factoring a trinomial | $p = -2$, $q = -5$
+>> $e^x = 2$ or $e^x = 5$ || Set each factor equal to $0$. || A1
+~rule Zero product property | the factors are $e^x - 2$ and $e^x - 5$
+>> $x = \ln 2$ or $x = \ln 5$ || Write each statement as a logarithm. || A1
+~rule Meaning of a logarithm | $b = e$, with $c = 2$ and then $c = 5$
+~check The two values of $e^x$ have sum $7$ and product $10$, as the quadratic needs.
+= $x = \ln 2$ or $x = \ln 5$
+?? 4-14+10==0 and 25-35+10==0
+@@take 8 | m10a-unit4 b: f9
+@@take 9 | m10a-unit4 b: f6
+@@frq 10 | On-level | Learning to type
+A student records typing speed $y$, in words per minute, after $x$ hours of practice.
+
+$\begin{array}{c|cccccc} x & 1 & 2 & 4 & 8 & 12 & 20 \\ \hline y & 18 & 24 & 31 & 36 & 40 & 44 \end{array}$
+
+[[scatter 0 24 4 0 50 10 | dots 1,18 2,24 4,31 8,36 12,40 20,44 | xl Hours of practice | yl Words per minute]]
+
+(a) [1] State whether an exponential growth model or a logarithmic model fits better. Give a reason.
+~plan Look at how the points bend: does the rise get faster or slower?
+>> Logarithmic, because the speed rises quickly at first and then more slowly || Compare the steepness at the left and the right of the graph. || R1
+~rule Logarithmic model | slowing growth, so $b > 0$
+~check From $1$ to $4$ hours the speed gains $13$. From $12$ to $20$ hours it gains only $4$.
+= Logarithmic: the rise slows down
+?? 31-18==13 and 44-40==4
+(b) [2] Find the model $y = a + b\ln x$, giving $a$ and $b$ to 3 significant figures.
+~plan Use the logarithmic regression of the calculator.
+>> List 1: $x$, List 2: $y$. CALC, REG, LOG || Enter the data and choose the logarithmic model. || M1
+>> $y = 18.2 + 8.70\ln x$ || Round the two constants. || A1
+~rule Logarithmic model | $a = 18.2$, $b = 8.70$
+~check At $x = 1$ the logarithm is $0$, so the model gives $18.2$, close to the recorded $18$.
+= $y = 18.2 + 8.70\ln x$
+?? True
+(c) [2] Predict the speed after $15$ hours, to 1 decimal place, and say why this prediction is reasonable.
+~plan Substitute the time, then check whether it lies inside the data.
+>> $18.2 + 8.70\ln 15 = 41.8$ words per minute || Put $x = 15$ into the model. || A1
+>> $15$ is between $12$ and $20$ hours, inside the data || Compare the time with the table. || R1
+~rule Interpolation and extrapolation | the data run from $x = 1$ to $x = 20$
+~check The answer is between the recorded speeds $40$ and $44$.
+= $41.8$ words per minute; $15$ hours is inside the data
+?? near(18.2+8.70*log(15),41.760,0.001)
+@@take 3,4,5 | m10a-unit4 b: f11
+@@take 1,2,9 | m10a-unit4 b: f13
+@@frq 6,7,8 | Multistage | One unknown, three equations
+(a) [2] Solve $\log_7(3x - 5) = 1$.
+~plan Only one logarithm is there, so turn the statement into a power.
+>> $3x - 5 = 7^1$ || Write as a power of $7$. || M1
+~rule Meaning of a logarithm | $b = 7$, $a = 1$, $c = 3x - 5$
+>> $x = 4$ || Add $5$, then divide by $3$. || A1
+~check The input is then $3(4) - 5 = 7$, and $\log_7 7 = 1$.
+= $x = 4$
+?? 3*4-5==7
+(b) [4] Solve $\log_3(x + 1) + \log_3(x - 1) = 3$. Give an exact answer.
+~plan Combine the two logarithms into one, then write a power. Test the answers, because each input must be positive.
+>> $\log_3\big((x + 1)(x - 1)\big) = 3$ || Write the sum as one logarithm. || M1
+~rule Product law of logarithms | the factors are $x + 1$ and $x - 1$
+>> $x^2 - 1 = 27$ || Expand the left side and write the right side as $3^3$. || M1
+~rule Difference of squares | $a = x$, $b = 1$
+>> $x = \pm\sqrt{28} = \pm 2\sqrt7$ || Add $1$ and take square roots. || A1
+>> $x = 2\sqrt7$ || Reject the negative value, because it makes $x - 1$ negative. || A1
+~rule Positive argument | $X = x - 1$
+~check $2\sqrt7 \approx 5.29$, and $6.29 \times 4.29 \approx 27$.
+= $x = 2\sqrt7$
+?? near((2*sqrt(7)+1)*(2*sqrt(7)-1),27)
+(c) [3] Solve $2^{x} = 3 \cdot 5^{x - 1}$, to 3 significant figures.
+~plan The bases do not match, so take logarithms of both sides and collect the terms with $x$.
+>> $x\ln 2 = \ln 3 + (x - 1)\ln 5$ || Take $\ln$ of both sides and bring the exponents down. || M1
+~rule Product law of logarithms | the factors are $3$ and $5^{x - 1}$
+~rule Power law of logarithms | the exponents are $x$ and $x - 1$
+>> $x(\ln 5 - \ln 2) = \ln 5 - \ln 3$ || Collect the terms with $x$ on one side. || M1
+>> $x = \dfrac{\ln 5 - \ln 3}{\ln 5 - \ln 2} = 0.557 \; (0.5574\ldots)$ || Divide by the number in front of $x$. || A1
+~check $2^{0.557} = 1.47$ and $3 \times 5^{-0.443} = 1.47$.
+= $x = 0.557$
+?? near((log(5)-log(3))/(log(5)-log(2)),0.55749,0.0001)

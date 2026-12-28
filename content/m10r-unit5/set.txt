@@ -1,0 +1,199 @@
+@@take 1 | m10a-unit4 a: m10
+@@take 2 | m10a-unit4 a: m5
+@@mcq 3 | Key idea
+Which is the logarithmic form of $5^{-2} = \dfrac{1}{25}$?
+* $\log_5 \dfrac{1}{25} = -2$ :: The base stays the base, and the logarithm is the exponent.
+- $\log_5 (-2) = \dfrac{1}{25}$ :: The exponent is the value of the logarithm, not its input. ::: Swapped the exponent and the result.
+- $\log_{-2} 5 = \dfrac{1}{25}$ :: A base cannot be negative. ::: Used the exponent as the base.
+- $\log_{25} 5 = -2$ :: The base of the power is $5$. ::: Used $25$ as the base.
+~plan Find the three parts of the power: the base, the exponent and the result.
+>> $\log_5 \dfrac{1}{25} = -2$ || Keep the base $5$, put the result inside, and set it equal to the exponent.
+~rule Meaning of a logarithm | $b = 5$, $a = -2$, $c = \dfrac{1}{25}$
+~check $25 = 5^2$, so its reciprocal needs the exponent $-2$.
+?? log(R(1,25),5)==-2
+@@take 4 | m10a-unit4 a: m4
+@@take 5 | m10a-unit4 a: m3
+@@mcq 6 | Common mistake
+Which expression is equal to $2\log_4 x - \log_4 5$?
+* $\log_4 \dfrac{x^2}{5}$ :: The $2$ goes up as a power, and the difference becomes a quotient.
+- $\log_4 \dfrac{2x}{5}$ :: A number in front of a logarithm is a power inside it. ::: Multiplied the input by $2$ instead of squaring it.
+- $\log_4 (x^2 - 5)$ :: A difference of logarithms is the logarithm of a quotient. ::: Subtracted the inputs.
+- $\dfrac{2\log_4 x}{\log_4 5}$ :: The logarithms are subtracted, not divided. ::: Divided the logarithms.
+~plan Deal with the number in front first. After that, two plain logarithms are left to combine.
+>> $\log_4 x^2 - \log_4 5$ || Move the $2$ up as a power.
+~rule Power law of logarithms | $a = x$, $n = 2$
+>> $\log_4 \dfrac{x^2}{5}$ || Write the difference as one logarithm.
+~rule Quotient law of logarithms | the top is $x^2$ and the bottom is $5$
+~check Put $x = 4$: $2(1) - \log_4 5$ and $\log_4 16 - \log_4 5$ are the same.
+?? near(2*log(4,4)-log(5,4),float(N(log(R(16,5),4))))
+@@mcq 7 | First step
+Which equation do you get by writing both sides of $9^{x} = 27^{x - 1}$ as powers of $3$?
+* $3^{2x} = 3^{3x - 3}$ :: Each exponent is multiplied by the whole new exponent.
+- $3^{2x} = 3^{3x - 1}$ :: The $3$ multiplies every term of the exponent. ::: Did not multiply the $-1$ by $3$.
+- $3^{x + 2} = 3^{x + 2}$ :: A power of a power multiplies the exponents. ::: Added the exponents.
+- $3^{x} = 3^{x - 1}$ :: $9$ and $27$ are not equal to $3$. ::: Changed the bases without changing the exponents.
+~plan $9 = 3^2$ and $27 = 3^3$, so each side becomes a power of a power.
+>> $\left(3^2\right)^x = \left(3^3\right)^{x - 1}$ || Replace $9$ and $27$.
+>> $3^{2x} = 3^{3x - 3}$ || Multiply the exponents, with a bracket around $x - 1$.
+~rule Power of a power | $a = 3$, with $m = 2$ on the left and $m = 3$ on the right
+~check The solution is then $x = 3$, and $9^3 = 27^2 = 729$.
+?? 9**3==27**2
+@@take 8 | m10a-unit4 a: m9
+@@take 9 | m10a-unit4 a: m6
+@@mcq 10 | Conclusion
+Which situation is modeled best by a function of the form $y = ab^x$ with $b > 1$?
+* A video whose views go up by about $30\%$ every day :: The same percent each day means the same multiplier each day.
+- A tank that fills at $12$ liters per minute :: The same amount is added each minute. ::: Chose a constant rate, which is linear.
+- A ball that is thrown up and falls back down :: The height goes up and then down. ::: Chose a parabola.
+- A laptop that loses $20\%$ of its value each year :: The value falls, so the multiplier is less than $1$. ::: Chose decay, where $b < 1$.
+~plan The letter $b$ is a multiplier. Look for a quantity that is multiplied by the same number, more than $1$, in each step.
+>> Up by $30\%$ each day means $b = 1.30$ || Turn the percent change into a multiplier and compare it with $1$.
+~rule Exponential growth | $r = 0.30$
+~check The laptop has $b = 0.80$, and the tank and the ball do not have a fixed multiplier.
+?? R(130,100)>1
+@@take 1 | m10a-unit4 a: f10
+@@take 2 | m10a-unit4 a: f5
+@@frq 3 | On-level | Exact logarithms
+Find each exact value without a calculator.
+(a) [2] $\log_2 \sqrt[3]{2}$
+~plan Write the root as a power of $2$. The exponent is the answer.
+>> $\sqrt[3]{2} = 2^{1/3}$ || Change the cube root to a fraction exponent. || M1
+~rule Rational exponent | $a = 2$, $m = 1$, $n = 3$
+>> $\log_2 2^{1/3} = \dfrac13$ || Read the exponent. || A1
+~rule Logarithm undoes exponential | $b = 2$, $x = \dfrac13$
+~check A number between $1$ and $2$ must have a base $2$ logarithm between $0$ and $1$.
+= $\dfrac13$
+?? simplify(log(2**R(1,3),2))==R(1,3)
+(b) [2] $\ln \dfrac{1}{e^5}$
+~plan $\ln$ has the base $e$, so write the fraction as one power of $e$.
+>> $\dfrac{1}{e^5} = e^{-5}$ || Move the power to the top. || M1
+~rule Negative exponent | $a = e$, $n = 5$
+>> $\ln e^{-5} = -5$ || Read the exponent. || A1
+~rule Logarithm undoes exponential | $b = e$, $x = -5$
+~check The fraction is less than $1$, so a negative logarithm is expected.
+= $-5$
+?? log(exp(-5))==-5
+(c) [2] $\dfrac{\log_3 81}{\log_3 9}$
+~plan The two logarithms have easy values, so find each one before you divide.
+>> $\log_3 81 = 4$ and $\log_3 9 = 2$ || Write $81$ and $9$ as powers of $3$. || M1
+~rule Meaning of a logarithm | $b = 3$, with $c = 81$ and then $c = 9$
+>> $\dfrac42 = 2$ || Divide the two values. || A1
+~check By change of base the fraction is $\log_9 81$, and $9^2 = 81$.
+= $2$
+?? log(81,3)/log(9,3)==2
+@@take 4 | m10a-unit4 a: f4
+@@take 5 | m10a-unit4 a: f7
+@@frq 6 | On-level | Laws in both directions
+(a) [3] Write $\log_5 \dfrac{25x^3}{y}$ as a sum or difference of logarithms with no powers inside. Give any number you can work out.
+~plan Three things are multiplied or divided: $25$, $x^3$ and $y$. Each gets its own logarithm.
+>> $\log_5 25 + \log_5 x^3 - \log_5 y$ || Add for each factor on the top and subtract for the bottom. || M1
+~rule Quotient law of logarithms | the top is $25x^3$ and the bottom is $y$
+~rule Product law of logarithms | the factors are $25$ and $x^3$
+>> $\log_5 25 = 2$ || Work out the logarithm of the number. || A1
+~rule Meaning of a logarithm | $b = 5$, $a = 2$, $c = 25$
+>> $2 + 3\log_5 x - \log_5 y$ || Bring the power of $x$ down. || A1
+~rule Power law of logarithms | $a = x$, $n = 3$
+~check With $x = 5$ and $y = 125$, the fraction is $25$ and the answer gives $2 + 3 - 3 = 2$.
+= $2 + 3\log_5 x - \log_5 y$
+?? log(R(25*125,125),5)==2+3-3
+(b) [3] Write $\log A = 2\log 3 + \log 5 - 1$ without logarithms.
+~plan To compare inputs, the right side must be one logarithm. That means the $1$ needs to become a logarithm too.
+>> $\log A = \log 9 + \log 5 - \log 10$ || Move the $2$ up as a power, and write $1$ as $\log 10$. || M1
+~rule Power law of logarithms | $a = 3$, $n = 2$
+>> $\log A = \log \dfrac{9 \times 5}{10}$ || Combine the three logarithms. || M1
+~rule Product law of logarithms | $x = 9$, $y = 5$
+~rule Quotient law of logarithms | the bottom is $10$
+>> $A = 4.5$ || Compare the inputs. || A1
+~rule Equal logarithms | $M = A$, $N = 4.5$
+~check With decimals the right side is $0.653$, which is also $\log 4.5$.
+= $A = 4.5$
+?? near(2*log(3,10)+log(5,10)-1,float(N(log(4.5,10))))
+@@frq 7 | On-level | Exponential equations
+Solve each equation. Give exact answers.
+(a) [3] $25^{x + 1} = 125^{x}$
+~plan $25$ and $125$ are both powers of $5$.
+>> $5^{2(x + 1)} = 5^{3x}$ || Write each side as a power of $5$. || M1
+~rule Power of a power | $a = 5$, with $m = 2$ and then $m = 3$
+>> $2x + 2 = 3x$ || Compare the exponents and expand the bracket. || M1
+~rule Matching exponents | $b = 5$
+>> $x = 2$ || Subtract $2x$ from both sides. || A1
+~check Each side then equals $15\,625$.
+= $x = 2$
+?? 25**3==125**2
+(b) [4] $9^x - 12 \cdot 3^x + 27 = 0$
+~plan $9^x$ is the square of $3^x$, so this is a quadratic with $3^x$ as the unknown.
+>> Let $u$ be $3^x$. Then $u^2 - 12u + 27 = 0$ || Replace $3^x$ by one letter. || M1
+~rule Power of a power | $9^x = \left(3^x\right)^2$
+>> $(u - 3)(u - 9) = 0$ || Find two numbers with sum $-12$ and product $27$. || M1
+~rule Factoring a trinomial | $p = -3$, $q = -9$
+>> $3^x = 3$ or $3^x = 9$ || Set each factor equal to $0$ and put $3^x$ back. || A1
+~rule Zero product property | the factors are $u - 3$ and $u - 9$
+>> $x = 1$ or $x = 2$ || Compare exponents in each equation. || A1
+~rule Matching exponents | $3 = 3^1$ and $9 = 3^2$
+~check At $x = 1$ the three terms are $9$, $-36$ and $27$. At $x = 2$ they are $81$, $-108$ and $27$. Each list adds to $0$.
+= $x = 1$ or $x = 2$
+?? 9-36+27==0 and 81-108+27==0
+@@take 8 | m10a-unit4 a: f9
+@@take 9 | m10a-unit4 a: f6
+@@frq 10 | On-level | App downloads
+The table shows the number of downloads $y$ of an app in each of the first six weeks.
+
+$\begin{array}{c|cccccc} \text{Week, } x & 1 & 2 & 3 & 4 & 5 & 6 \\ \hline y & 45 & 61 & 80 & 107 & 141 & 190 \end{array}$
+
+(a) [2] Find an exponential model $y = ab^x$ for the data. Give $a$ and $b$ to 3 significant figures.
+~plan The downloads grow faster and faster, so use exponential regression on the calculator.
+>> List 1: weeks, List 2: downloads. CALC, REG, EXP, $ab^x$ || Enter the data and choose the exponential model. || M1
+>> $y = 34.0(1.33)^x$ || Round the two constants. || A1
+~rule Exponential function | $a = 34.0$, $b = 1.33$
+~check The ratios $61 \div 45$ and $190 \div 141$ are both about $1.35$, close to $b$.
+= $y = 34.0(1.33)^x$
+?? True
+(b) [2] State what $b$ tells you about the downloads.
+~plan $b$ is the multiplier from one week to the next.
+>> $1.33 - 1 = 0.33$ || Compare the multiplier with $1$. || M1
+~rule Exponential growth | $r = 0.33$
+>> Downloads grow by about $33\%$ each week || Write the change as a percent. || A1
+~check From week 3 to week 4 the growth is $27$ out of $80$, which is $34\%$.
+= Downloads grow by about $33\%$ each week
+?? near(R(27,80),0.3375)
+(c) [2] Predict the downloads in week $8$, to the nearest ten. State one reason why the prediction may be wrong.
+~plan Put the week into the model, then compare week $8$ with the weeks in the table.
+>> $34.0(1.33)^8 \approx 330$ || Substitute $x = 8$ into the model. || A1
+>> Week $8$ is outside the data, and growth may slow down || Compare $8$ with the largest week in the table. || R1
+~rule Interpolation and extrapolation | the data stop at $x = 6$
+~check Two more weeks of growth from $190$ gives $190 \times 1.33^2 \approx 336$.
+= About $330$ downloads, but week $8$ is outside the data
+?? near(34.0*1.33**8,334,3)
+@@take 2,4,5 | m10a-unit4 a: f11
+@@take 1,2,9 | m10a-unit4 a: f13
+@@frq 3,6,8 | Multistage | From a number to an equation
+(a) [2] Show that $\log_8 4 = \dfrac23$.
+~plan Call the logarithm $k$ and turn it into a power. Both $8$ and $4$ are powers of $2$.
+>> Let $k = \log_8 4$. Then $8^k = 4$, so $2^{3k} = 2^2$ || Write the statement as a power, then use base $2$. || M1
+~rule Meaning of a logarithm | $b = 8$, $a = k$, $c = 4$
+>> $3k = 2$, so $k = \dfrac23$ || Compare the exponents. || A1
+~rule Matching exponents | $m = 3k$, $n = 2$
+~check The cube root of $8$ is $2$, and $2^2 = 4$.
+= $\log_8 4 = \dfrac23$
+?? simplify(log(4,8)-R(2,3))==0
+(b) [3] Write $\log_2(x + 3) - \log_2 x + 1$ as a single logarithm.
+~plan The number $1$ has to become a base $2$ logarithm before anything is combined.
+>> $1 = \log_2 2$ || Write $1$ as a logarithm with base $2$. || M1
+~rule Meaning of a logarithm | $b = 2$, $a = 1$, $c = 2$
+>> $\log_2(x + 3) + \log_2 2 - \log_2 x$ || Put the two sums first. || M1
+>> $\log_2 \dfrac{2(x + 3)}{x}$ || Multiply for the sum and divide for the difference. || A1
+~rule Product law of logarithms | the factors are $2$ and $x + 3$
+~rule Quotient law of logarithms | the bottom is $x$
+~check At $x = 1$ the first form is $2 - 0 + 1 = 3$, and $\log_2 8 = 3$.
+= $\log_2 \dfrac{2(x + 3)}{x}$
+?? log(4,2)-0+1==log(8,2)
+(c) [3] Hence solve $\log_2(x + 3) - \log_2 x + 1 = 3$.
+~plan "Hence" means use the single logarithm from part (b).
+>> $\dfrac{2(x + 3)}{x} = 2^3$ || Write the equation as a power. || M1
+~rule Meaning of a logarithm | $b = 2$, $a = 3$
+>> $2x + 6 = 8x$ || Multiply both sides by $x$ and expand the bracket. || M1
+>> $x = 1$ || Subtract $2x$, then divide by $6$. || A1
+!> $x = 1$ is allowed, because both $x$ and $x + 3$ are positive.
+~check $\log_2 4 - \log_2 1 + 1 = 2 - 0 + 1$, which is $3$.
+= $x = 1$
+?? solve(2*x+6-8*x,x)==[1]

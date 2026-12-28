@@ -68,6 +68,10 @@ UNITS = {
     "t2": ("m10r-unit2", 2, "Rational Exponents and Radical Functions"),
     "t3": ("m10r-unit3", 3, "Rational Functions"),
     "t4": ("m10r-unit4", 4, "Right Angle Trigonometry"),
+    "t5": ("m10r-unit5", 5, "Exponential and Logarithmic Functions"),
+    "t6": ("m10r-unit6", 6, "Non-Right Triangle Trigonometry"),
+    "t7": ("m10r-unit7", 7, "Circular Functions"),
+    "t8": ("m10r-unit8", 8, "Sets, Venn Diagrams and Probability"),
     "a1": ("m10a-unit1", 1, "Quadratics and Complex Numbers"),
     "a2": ("m10a-unit2", 2, "Polynomials"),
     "a3": ("m10a-unit3", 3, "Counting Techniques and Probability Distributions"),
@@ -198,6 +202,8 @@ def parse(path):
     In set.txt the line is '@@shared pages | key', and the pages go in front of each question."""
     out = []
     for head, body in split(path):
+        if head.startswith("take "):
+            out += taken(head[5:], path); continue
         if not head.startswith("shared "):
             out.append((head, body)); continue
         pages_, _, key = head[7:].rpartition("|")
@@ -206,6 +212,31 @@ def parse(path):
         for h, b in bank()[key]:
             kind, _, rest = h.partition(" ")
             out.append((f"{kind} {pages_.strip()} | {rest}" if pages_ else h, b))
+    return out
+
+def taken(line, path):
+    """'@@take m10a-unit4 3: m1 f2 f3=Advanced' brings questions of another unit's page 3 to this page: its first MCQ, second FRQ
+    and third FRQ, the last under another level. In a test, '@@take 2,3 | m10a-unit4 a: m3 f1' takes them from a (Test A) or b (Test B).
+    The question stays in one place, so editing it there changes it here too."""
+    uses, _, line = line.rpartition("|")
+    m = re.fullmatch(r"\s*([\w-]+) (\w+): (.+)", line)
+    if not m: err(path.parent.name, f"cannot read @@take {line}"); return []
+    folder, place, picks = m.groups()
+    file = ROOT / f"content/{folder}" / {"a": "set.txt", "b": "setb.txt"}.get(place, "pages.txt")
+    found, on = {}, place in "ab"
+    for head, body in parse(file):
+        kind, _, rest = head.partition(" ")
+        if kind == "page": on = rest.split("|")[0].strip() == place
+        elif on and kind in ("mcq", "frq"):
+            if place in "ab": rest = rest.partition("|")[2].strip()
+            found[f"{kind[0]}{sum(k[0] == kind[0] for k in found) + 1}"] = (kind, rest, body)
+    out = []
+    for pick in picks.split():
+        name, _, level = pick.partition("=")
+        if name not in found: err(path.parent.name, f"@@take {line}: no question {name}"); continue
+        kind, rest, body = found[name]
+        if level: rest = f"{level} | {rest.partition('|')[2].strip()}"
+        out.append((f"{kind} {uses.strip()} | {rest}" if uses else f"{kind} {rest}", body))
     return out
 
 def split(path):
