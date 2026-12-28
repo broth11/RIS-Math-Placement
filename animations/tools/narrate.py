@@ -20,6 +20,22 @@ def session():
     o = ort.SessionOptions(); o.intra_op_num_threads = int(os.environ.get('THREADS', 4)); return ort.InferenceSession(p, o, providers=['CPUExecutionProvider'])
 
 
+def level(y, w=int(.03 * SR)): return np.sqrt(np.convolve(y.astype(float) ** 2, np.ones(w) / w, 'same'))
+
+
+def pieces(au, st):
+    """Cuts one take into its lines. A cut goes to the quietest moment between two lines, never to the phoneme time, which is up to .4 s off: that leaves a bit of the next line before the pause, heard as a glitch.
+    Each piece is trimmed to its sound and has a soft fade on both sides."""
+    lv = level(au); on = np.nonzero(lv > .012)[0]; cut = [max(0, on[0] - int(.05 * SR))]
+    for m in st[1:]:
+        a, b = max(cut[-1] + SR // 4, m - int(.5 * SR)), min(len(au) - 1, m + int(.25 * SR)); q = a + np.nonzero(lv[a:b] <= lv[a:b].min() * 1.3 + 1e-4)[0]; cut.append(int(q[np.argmin(abs(q - m))]))
+    cut.append(min(len(au), on[-1] + int(.12 * SR))); out = []
+    for lo, hi in zip(cut, cut[1:]):
+        q = np.nonzero(level(au[lo:hi]) > .008)[0]; x = au[lo + max(0, int(q[0]) - int(.06 * SR)):min(hi, lo + int(q[-1]) + int(.09 * SR))].astype(float)
+        f = int(.02 * SR); x[:f] *= np.sin(np.linspace(0, np.pi / 2, f)) ** 2; f = int(.05 * SR); x[-f:] *= np.cos(np.linspace(0, np.pi / 2, f)) ** 2; out.append(x)
+    return out
+
+
 def main(script, out, names):
     from kokoro_onnx.config import DEFAULT_VOCAB as vocab
     S, V, run = json.load(open(script)), np.load(MODEL + '/voices.bin'), session()
@@ -27,7 +43,7 @@ def main(script, out, names):
     for name in names or VOICES:
         mix, gb, careful, base = VOICES[name]; style = sum(V[k] * w for k, w in mix.items()); g2p = en.G2P(trf=False, british=bool(gb), fallback=None)
         def ph(text):
-            p = g2p(re.sub(r'\*([^*]+)\*', r'[\1](+1)', text))[0];   # *word* is stressed
+            p = g2p(re.sub(r'\bA(?= (?:given|and B|or B)\b)', '[A](/ˈA/)', re.sub(r'\*([^*]+)\*', r'[\1](+1)', text)))[0];   # *word* is stressed
             assert '❓' not in p, (text, p)
             return p.replace('T', 't') if careful else p  # no soft American d sound in "negative", "quantity"
         beats = [[(a, b, t, ph(t)) for a, b, t in x['say']] for x in S['beats']]
@@ -48,18 +64,18 @@ def main(script, out, names):
                 nonlocal now; pcm.append(x); now += len(x)
             add(np.zeros(int(.5 * SR), np.float32))
             for n, b in enumerate(beats):
-                au, st, end, size = speak(b, base * tempo)
+                au, st, end, size = speak(b, base * tempo); X = pieces(au, st)
                 for i, (a, z, text, _) in enumerate(b):
-                    lo = st[i] - int(.03 * SR) if i else max(0, st[0] - int(.05 * SR)); hi = st[i + 1] - int(.03 * SR) if i + 1 < len(b) else min(len(au), end + int(.12 * SR))
-                    x = au[lo:hi].copy(); f = min(240, len(x) // 4); x[:f] *= np.linspace(0, 1, f) if not i else 1
-                    if i + 1 == len(b): x[-f:] *= np.linspace(1, 0, f)
+                    x = X[i]
                     cues.append([round(now / SR, 3), a, z, n, text]); s0 = now; add(x)
                     stop = text[-1] in '.?'; rest = (.55 if i + 1 == len(b) else .22 if stop else 0) / tempo   # time to look before the next idea
                     need = (z - a) / tempo + .1 - ((now - s0) / SR + rest)
                     add(np.zeros(int((rest + (max(0, need) if stop else 0)) * SR), np.float32))
             add(np.zeros(int(.6 * SR), np.float32))
             y = np.concatenate(pcm); stem = f'{out}/{name}-{int(tempo * 100)}'; sf.write(stem + '.wav', y, SR)
-            subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', stem + '.wav', '-af', 'loudnorm=I=-18:TP=-2:LRA=11', '-ar', '24000', '-ac', '1', '-b:a', '64k', stem + '.mp3'], check=True)
+            # one gain for the whole recording: loudnorm changes the level after every pause
+            loud = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', subprocess.run(['ffmpeg', '-i', stem + '.wav', '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr)[-1])
+            subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', stem + '.wav', '-af', f'volume={-18 - loud:.2f}dB,alimiter=limit=0.8:level=false', '-ar', '24000', '-ac', '1', '-b:a', '64k', stem + '.mp3'], check=True)
             json.dump({'length': round(len(y) / SR, 3), 'speed': round(base * tempo, 3), 'cues': [c[:4] for c in cues]}, open(stem + '.json', 'w'))
             print(stem.split('/')[-1], f'{len(y) / SR:.1f}s speed {base:.2f} words {words}', flush=True)
 
