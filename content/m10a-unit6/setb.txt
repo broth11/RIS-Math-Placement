@@ -57,7 +57,7 @@ A sector has radius $10$ and angle $\dfrac{\pi}{5}$. What is its area?
 ~rule Sector area | $r = 10$
 ~check It is one tenth of the circle area $100\pi$.
 ?? R(1,2)*100*pi/5==10*pi
-@@mcq 6 | Definition
+@@mcq 13 | Definition
 What is the range of $y = \sec x$?
 * $y \leq -1$ or $y \geq 1$ :: Reciprocal of cosine is never between $-1$ and $1$.
 - $-1 \leq y \leq 1$ :: That is cosine. ::: Took the range of cosine.
@@ -517,3 +517,34 @@ Let $h(x) = \sin 2x - \cos x$.
 ~check The value is about $0.293$.
 = $1 - \dfrac{\sqrt2}{2}$
 ?? simplify(sin(pi/2)-cos(pi/4)-(1-sqrt(2)/2))==0
+@@mcq 6 | Key idea
+How many vertical asymptotes does the graph of $y = \tan x$ have for $0 \leq x \leq 2\pi$?
+* $2$ :: Cosine is zero twice in one full turn.
+- $3$ :: At $0$, $\pi$ and $2\pi$ the graph crosses the $x$-axis. ::: Used the zeros of sine instead of the zeros of cosine.
+- $1$ :: Another one follows $\pi$ later. ::: Found the first asymptote and forgot that the pattern repeats.
+- $0$ :: A quotient has no value where its denominator is zero. ::: Treated tangent as a wave like sine.
+~plan Tangent is a quotient, so count the zeros of its denominator.
+>> $\tan x = \dfrac{\sin x}{\cos x}$, and $\cos x = 0$ at $x = \dfrac{\pi}{2}$ and $x = \dfrac{3\pi}{2}$ || Find the zeros of the denominator.
+~rule Quotient identity | $\tan x$
+>> [[plot -0.3 6.6 -4 4 | fn tan(x) ; 0 1.32 | fn tan(x) ; 1.822 4.46 | fn tan(x) ; 4.964 6.2832 | va 1.5708 | va 4.7124 | pix 2 | step 1 1]]
+~check The interval is two periods of tangent long, with one asymptote in each period.
+?? cos(pi/2)==0 and cos(3*pi/2)==0
+@@frq 13 | On-level | A stretched secant
+Let $y = 2\sec x$ for $-\dfrac{\pi}{2} < x < \dfrac{3\pi}{2}$.
+(a) [2] Find the coordinates of the two turning points.
+~plan Secant turns where cosine reaches its greatest and least values.
+>> $\cos 0 = 1$, so $y = \dfrac{2}{1} = 2$ || Use the greatest value of cosine. || A1
+~rule Reciprocal trigonometric functions | $y = 2/\cos x$, with $\cos x = 1$
+>> $\cos\pi = -1$, so $y = \dfrac{2}{-1} = -2$ || Use the least value of cosine. || A1
+~rule Reciprocal trigonometric functions | $y = 2/\cos x$, with $\cos x = -1$
+~check Near $x = 0$ the cosine is a little less than $1$, so $y$ is a little more than $2$. The point is a minimum of its branch.
+= $(0, 2)$ and $(\pi, -2)$
+?? 2/cos(0)==2 and 2/cos(pi)==-2
+(b) [3] Sketch the graph, showing the asymptotes.
+~plan Place the asymptotes at the zeros of cosine, then fit one branch between each pair.
+>> $x = -\dfrac{\pi}{2}$, $x = \dfrac{\pi}{2}$, $x = \dfrac{3\pi}{2}$ || Find where cosine is zero. || M1
+~rule Unit circle | the points $(0, 1)$ and $(0, -1)$
+>> [[plot -1.9 5 -8 8 | fn 2/cos(x) ; -1.31 1.31 | fn 2/cos(x) ; 1.832 4.451 | va -1.5708 | va 1.5708 | va 4.7124 | dots 0,2 3.1416,-2 | pix 2 | step 1 2]] || Draw the branch above, then the branch below. || A1A1
+~check No point has a height between $-2$ and $2$.
+= A branch above with lowest point $(0, 2)$ and a branch below with highest point $(\pi, -2)$
+?? 2/cos(pi/3)==4

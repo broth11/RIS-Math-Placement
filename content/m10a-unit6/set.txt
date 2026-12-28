@@ -61,7 +61,7 @@ An arc of length $15$ cm lies on a circle of radius $5$ cm. What is its angle in
 ~rule Arc length | $l = 15$, $r = 5$
 ~check The arc $5 \times 3$ returns $15$.
 ?? 15/5==3
-@@mcq 6 | Common mistake
+@@mcq 13 | Common mistake
 Where are the vertical asymptotes of $y = \cot x$?
 * $x = 0, \pi, 2\pi, \ldots$ :: Cotangent has sine in the denominator.
 - $x = \dfrac{\pi}{2}, \dfrac{3\pi}{2}$ :: Those are for tangent. ::: Used the tangent asymptotes.
@@ -258,7 +258,7 @@ A wiper arm turns through $120^\circ$ about a pivot. The blade covers distances 
 ~check The arcs contribute about $147$ cm.
 = $207$ cm
 ?? near(70*2*pi/3+60,207)
-@@frq 6 | On-level | The cosecant graph
+@@frq 13 | On-level | The cosecant graph
 Consider $y = \csc x$ for $0 < x < 2\pi$.
 (a) [2] Write down the equations of the vertical asymptotes, including those at the ends.
 ~plan Find the zeros of sine.
@@ -533,3 +533,33 @@ Let $f(x) = \cos 2x + 3\sin x - 2$.
 ~check The value $\tfrac34$ is a possible sine.
 = $\dfrac18$
 ?? -2*R(9,16)+3*R(3,4)-1==R(1,8)
+@@mcq 6 | Key idea
+How many times does the graph of $y = \cos x$ meet the $x$-axis for $0 \leq x \leq 2\pi$?
+* $2$ :: Once on the way down and once on the way up.
+- $3$ :: That is the number for $y = \sin x$, which starts and ends on the axis. ::: Counted the zeros of sine.
+- $1$ :: The wave comes back up after its lowest point. ::: Stopped at the lowest point of the wave.
+- $4$ :: One full wave crosses its midline only twice. ::: Counted the zeros in two full waves.
+~plan One period is a single wave, so follow it from its peak at $x = 0$.
+>> $\cos x = 0$ at $x = \dfrac{\pi}{2}$ and $x = \dfrac{3\pi}{2}$ || Find where the point on the circle is on the vertical axis.
+~rule Unit circle | the points $(0, 1)$ and $(0, -1)$
+>> [[plot -0.5 6.8 -1.5 1.5 | fn cos(x) ; 0 6.2832 | dots 1.5708,0 4.7124,0 | pix 2 | step 1 1]]
+~check The wave goes from $1$ down to $-1$ and back to $1$, so it passes $0$ twice.
+?? cos(pi/2)==0 and cos(3*pi/2)==0
+@@frq 6 | On-level | An upside-down wave
+Let $y = -3\sin x$ for $0 \leq x \leq 2\pi$.
+(a) [2] Find the greatest value of $y$, and the value of $x$ where it occurs.
+~plan The negative sign turns the sine wave over, so its lowest point becomes the highest.
+>> $\sin x = -1$ at $x = \dfrac{3\pi}{2}$ || Find where sine is lowest. || M1
+~rule Unit circle | the point $(0, -1)$
+>> $y = -3(-1) = 3$ || Put this value into the function. || A1
+~check The other extreme, $\sin x = 1$, gives $-3$, which is the lowest value.
+= $3$ at $x = \dfrac{3\pi}{2}$
+?? -3*sin(3*pi/2)==3
+(b) [3] Sketch the graph.
+~plan Find the five key points, a quarter of a period apart.
+>> $(0, 0)$, $\left(\dfrac{\pi}{2}, -3\right)$, $(\pi, 0)$, $\left(\dfrac{3\pi}{2}, 3\right)$, $(2\pi, 0)$ || Multiply each key height of sine by $-3$. || M1
+~rule Period of sine and cosine | $b = 1$, period $2\pi$
+>> [[plot -0.5 6.8 -4 4 | fn -3sin(x) ; 0 6.2832 | dots 0,0 1.5708,-3 3.1416,0 4.7124,3 6.2832,0 | pix 2 | step 1 1]] || Join them with a smooth wave that goes down first. || A1A1
+~check The zeros are the same as for $\sin x$, because $-3 \times 0 = 0$.
+= One wave that starts at $(0, 0)$ and goes down first, between $-3$ and $3$
+?? -3*sin(pi/2)==-3 and -3*sin(pi)==0

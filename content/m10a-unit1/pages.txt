@@ -1963,7 +1963,7 @@ Decide whether each statement is true. Give a reason or a counterexample.
 = $0.\overline{36} = \tfrac{4}{11}$
 ?? R(36,99)==R(4,11)
 
-@@page 13 | Adding, subtracting and multiplying complex numbers | 1.13 | 12 | Complex numbers | NC
+@@page 13 | Adding, subtracting and multiplying complex numbers | 1.13 | 12 | Complex numbers | NC | mai
 Combine complex numbers and write the result in the form $a + bi$.
 @@mcq Definition
 In $z = 7 - 4i$, what is the imaginary part of $z$?
@@ -2112,7 +2112,7 @@ $a$ and $b$ are real numbers.
 = $2 + 3i$ and $-2 - 3i$
 ?? expand((2+3*I)**2)==-5+12*I
 
-@@page 14 | Conjugate, modulus and division | 1.13, 1.14 | 13 | Complex numbers | NC
+@@page 14 | Conjugate, modulus and division | 1.13, 1.14 | 13 | Complex numbers | NC | mai
 Find the conjugate and the modulus of a complex number, and use the conjugate to divide.
 @@mcq Definition
 What is the complex conjugate of $-3 + 8i$?
@@ -2250,7 +2250,7 @@ Write each in the form $a + bi$.
 = $z = 3 - 4i$, $|z| = 5$
 ?? expand(3-4*I+2*(3+4*I))==9+4*I and Abs(3-4*I)==5
 
-@@page 15 | Quadratics with imaginary roots | 1.15 | 4, 6, 13 | Complex numbers | NC
+@@page 15 | Quadratics with imaginary roots | 1.15 | 4, 6, 13 | Complex numbers | NC | mai
 Solve quadratic equations that have no real solutions.
 @@mcq Key idea
 How do you know that $x^2 + 2x + 10 = 0$ has imaginary roots?
@@ -2394,7 +2394,7 @@ Solve $x^4 + 5x^2 - 36 = 0$. What is a good first step?
 = $x = 1 \pm \sqrt2$ or $x = 1 \pm i\sqrt5$
 ?? same_set(solve((x-1)**4+3*(x-1)**2-10,x),[1+sqrt(2),1-sqrt(2),1+I*sqrt(5),1-I*sqrt(5)])
 
-@@page 16 | A parabola from its imaginary roots | 1.16 | 3, 14, 15 | Complex numbers | NC
+@@page 16 | A parabola from its imaginary roots | 1.16 | 3, 14, 15 | Complex numbers | NC | mai
 Find the equation of a parabola from one imaginary root and one point on its graph.
 @@mcq First step
 A parabola with real coefficients has the root $2 + 5i$. Which product should you start with?

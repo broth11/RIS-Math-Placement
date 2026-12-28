@@ -2640,13 +2640,13 @@ window.UNITS.a6={
   },
   {
    "n": 6,
-   "title": "Graphs of the six trigonometric functions",
+   "title": "Graphs of sine, cosine and tangent",
    "skills": "6.06",
    "topic": "Trigonometry",
    "uses": [
     3
    ],
-   "goal": "Sketch sine, cosine, tangent and their reciprocal functions, with periods, ranges and asymptotes.",
+   "goal": "Sketch sine, cosine and tangent, with their periods, ranges and asymptotes.",
    "blocks": [],
    "graphs": {},
    "qs": [
@@ -2710,54 +2710,66 @@ window.UNITS.a6={
      "id": "a6-p6-m2",
      "type": "mcq",
      "kind": "Definition",
-     "stem": "Where does $y = \\sec x$ have vertical asymptotes?",
+     "stem": "Which of these functions has a range of all real numbers?",
      "opts": [
       {
-       "t": "Where $\\cos x = 0$",
-       "fb": "$\\sec x = 1 \\div \\cos x$.",
+       "t": "$y = \\tan x$",
+       "fb": "Each branch rises from far below the $x$-axis to far above it.",
        "ok": true
       },
       {
-       "t": "Where $\\sin x = 0$",
-       "fb": "That is where cosecant has asymptotes.",
+       "t": "$y = \\sin x$",
+       "fb": "Look at the highest and lowest points of the wave.",
        "ok": false,
-       "y": "Mixed up secant and cosecant."
+       "y": "Mixed up the domain, which is all real numbers, with the range."
       },
       {
-       "t": "Nowhere",
-       "fb": "A zero denominator makes an asymptote.",
+       "t": "$y = 5\\sin x$",
+       "fb": "A taller wave still stops at a highest point.",
        "ok": false,
-       "y": "Forgot the denominator."
+       "y": "Thought that stretching a wave removes its limits."
       },
       {
-       "t": "Where $\\cos x = 1$",
-       "fb": "There $\\sec x = 1$.",
+       "t": "$y = \\cos x$",
+       "fb": "This wave has a highest point and a lowest point.",
        "ok": false,
-       "y": "Used where the value is one."
+       "y": "Thought that a graph that never ends sideways also has no highest point."
       }
      ],
      "sol": [
       {
-       "p": "Write secant as a fraction."
+       "p": "The range is the set of heights, so look for a graph with no highest or lowest point."
       },
       {
-       "w": "$\\sec x = \\dfrac{1}{\\cos x}$",
-       "r": "The bottom is zero at odd multiples of $\\tfrac{\\pi}{2}$.",
+       "w": "$-1 \\leq \\sin x \\leq 1$ and $-1 \\leq \\cos x \\leq 1$",
+       "r": "Rule out the waves. Multiplying by $5$ only moves the limits to $-5$ and $5$.",
        "rules": [
         [
-         "Reciprocal trigonometric functions",
-         "$\\csc\\theta = \\dfrac{1}{\\sin\\theta}$, $\\sec\\theta = \\dfrac{1}{\\cos\\theta}$, $\\cot\\theta = \\dfrac{1}{\\tan\\theta}$",
-         "$\\sec x$"
+         "Unit circle",
+         "the point at angle $\\theta$ is $(\\cos\\theta, \\sin\\theta)$, and $\\tan\\theta = \\dfrac{\\sin\\theta}{\\cos\\theta}$",
+         "the coordinates of a point on the circle stay between $-1$ and $1$"
         ]
        ],
-       "y": "They are names for the other three ratios of the sides, each one turned upside down."
+       "y": "On a circle of radius $1$ the ratios of the triangle are its sides."
       },
       {
-       "f": "[[plot -0.5 6.8 -5 5 | fd cos(x) ; 0 6.2832 | fn 1/cos(x) ; 0 1.37 | fn 1/cos(x) ; 1.772 4.511 | fn 1/cos(x) ; 4.913 6.2832 | vd 1.5708 | vd 4.7124 | pix 2 | step 1 1]]",
-       "c": "The dashed wave is $\\cos x$. Where it is zero, $\\sec x$ has an asymptote."
+       "w": "$\\tan x = \\dfrac{\\sin x}{\\cos x}$",
+       "r": "As $\\cos x$ gets close to $0$, the quotient grows without limit.",
+       "rules": [
+        [
+         "Quotient identity",
+         "$\\tan\\theta = \\dfrac{\\sin\\theta}{\\cos\\theta}$, $\\cot\\theta = \\dfrac{\\cos\\theta}{\\sin\\theta}$",
+         "$\\tan x$"
+        ]
+       ],
+       "y": "Divide opposite over hypotenuse by adjacent over hypotenuse and the hypotenuse cancels."
       },
       {
-       "k": "At $x = \\tfrac{\\pi}{2}$ cosine is zero."
+       "f": "[[plot -1.8 5 -6 6 | fn tan(x) ; -1.4 1.4 | fn tan(x) ; 1.742 4.54 | fd 5sin(x) ; -1.8 5 | vd -1.5708 | vd 1.5708 | vd 4.7124 | pix 2 | step 1 2]]",
+       "c": "The dashed wave is $5\\sin x$, which stops at $5$ and $-5$. The branches of $\\tan x$ go past every height."
+      },
+      {
+       "k": "Tangent can reach $100$: that needs an angle whose slope is $100$, which is just below $\\tfrac{\\pi}{2}$."
       }
      ],
      "marks": 1
@@ -2766,58 +2778,58 @@ window.UNITS.a6={
      "id": "a6-p6-m3",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "What is the range of $y = \\csc x$?",
+     "stem": "How can you move the graph of $y = \\sin x$ so that it lands on the graph of $y = \\cos x$?",
      "opts": [
       {
-       "t": "$-1 \\leq y \\leq 1$",
-       "fb": "That is the range of sine.",
+       "t": "Move it right by $\\dfrac{\\pi}{2}$",
+       "fb": "Follow the peak at $\\tfrac{\\pi}{2}$. It would land on $\\pi$.",
        "ok": false,
-       "y": "Copied the range of sine."
+       "y": "Moved the wave the wrong way, which gives $y = -\\cos x$."
       },
       {
-       "t": "$y \\geq 0$",
-       "fb": "It takes negative values too.",
+       "t": "Move it up by $1$",
+       "fb": "The wave would then run from $0$ to $2$.",
        "ok": false,
-       "y": "Kept only positive values."
+       "y": "Matched the starting heights at $x = 0$ and ignored the rest of the wave."
       },
       {
-       "t": "All real numbers",
-       "fb": "No value lies between $-1$ and $1$.",
+       "t": "Move it left by $\\pi$",
+       "fb": "Follow the zero at $0$. It would land on another zero, but $\\cos(-\\pi) = -1$.",
        "ok": false,
-       "y": "Assumed it takes every value."
+       "y": "Used half a period instead of a quarter of a period."
       },
       {
-       "t": "$y \\leq -1$ or $y \\geq 1$",
-       "fb": "The reciprocal of a number between $-1$ and $1$ is outside that band.",
+       "t": "Move it left by $\\dfrac{\\pi}{2}$",
+       "fb": "The peak of sine at $\\tfrac{\\pi}{2}$ moves to $0$, where cosine has its peak.",
        "ok": true
       }
      ],
      "sol": [
       {
-       "p": "Take the reciprocal of the values of sine."
+       "p": "Both waves have the same shape, so compare where their peaks are."
       },
       {
-       "w": "$-1 \\leq \\sin x \\leq 1$, $\\sin x \\neq 0$",
-       "r": "The range of sine.",
+       "w": "Sine peaks at $x = \\dfrac{\\pi}{2}$, cosine peaks at $x = 0$",
+       "r": "Find one peak of each wave.",
        "rules": [
         [
-         "Reciprocal trigonometric functions",
-         "$\\csc\\theta = \\dfrac{1}{\\sin\\theta}$, $\\sec\\theta = \\dfrac{1}{\\cos\\theta}$, $\\cot\\theta = \\dfrac{1}{\\tan\\theta}$",
-         "$\\csc x = 1/\\sin x$"
+         "Unit circle",
+         "the point at angle $\\theta$ is $(\\cos\\theta, \\sin\\theta)$, and $\\tan\\theta = \\dfrac{\\sin\\theta}{\\cos\\theta}$",
+         "highest at $(0, 1)$ for sine, furthest right at $(1, 0)$ for cosine"
         ]
        ],
-       "y": "They are names for the other three ratios of the sides, each one turned upside down."
+       "y": "On a circle of radius $1$ the ratios of the triangle are its sides."
       },
       {
-       "w": "$|\\csc x| \\geq 1$",
-       "r": "Reciprocals of small numbers are large."
+       "w": "$\\cos x = \\sin\\left(x + \\dfrac{\\pi}{2}\\right)$",
+       "r": "The peak has to move left by a quarter of a period."
       },
       {
-       "f": "[[plot -0.5 6.8 -5 5 | fd sin(x) ; 0 6.2832 | fn 1/sin(x) ; 0.2 2.94 | fn 1/sin(x) ; 3.343 6.082 | vd 3.1416 | vd 6.2832 | pix 2 | step 1 1]]",
-       "c": "The dashed wave is $\\sin x$. The branches of $\\csc x$ never enter the band between $-1$ and $1$."
+       "f": "[[plot -1.8 6.8 -1.5 1.5 | fd sin(x) ; -1.8 6.8 | fn cos(x) ; -1.8 6.8 | dots 1.5708,1 0,1 | pix 2 | step 1 1]]",
+       "c": "The dashed wave is $\\sin x$. Its peak at $\\tfrac{\\pi}{2}$ moves to the peak of $\\cos x$ at $0$."
       },
       {
-       "k": "When $\\sin x = 0.5$ the value is $2$, outside the band."
+       "k": "Test another point: at $x = \\tfrac{\\pi}{2}$ the moved sine is $\\sin\\pi = 0$, and $\\cos\\tfrac{\\pi}{2} = 0$ too."
       }
      ],
      "marks": 1
@@ -2956,6 +2968,583 @@ window.UNITS.a6={
      "id": "a6-p6-f2",
      "type": "frq",
      "level": "On-level",
+     "title": "The tangent graph",
+     "stem": "Consider $y = \\tan x$ for $-\\dfrac{\\pi}{2} < x < \\dfrac{3\\pi}{2}$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Write down the equations of the vertical asymptotes, including those at the ends.",
+       "sol": [
+        {
+         "p": "Tangent is sine divided by cosine, so look for the zeros of cosine."
+        },
+        {
+         "w": "$x = \\dfrac{\\pi}{2}$",
+         "r": "Cosine is zero here, inside the interval.",
+         "m": "A1",
+         "rules": [
+          [
+           "Quotient identity",
+           "$\\tan\\theta = \\dfrac{\\sin\\theta}{\\cos\\theta}$, $\\cot\\theta = \\dfrac{\\cos\\theta}{\\sin\\theta}$",
+           "$\\tan x = \\sin x / \\cos x$"
+          ]
+         ],
+         "y": "Divide opposite over hypotenuse by adjacent over hypotenuse and the hypotenuse cancels."
+        },
+        {
+         "w": "$x = -\\dfrac{\\pi}{2}$ and $x = \\dfrac{3\\pi}{2}$",
+         "r": "Cosine is zero at both ends too.",
+         "m": "A1"
+        },
+        {
+         "k": "The asymptotes are $\\pi$ apart, which matches the period of tangent."
+        }
+       ],
+       "ans": "$x = -\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}, \\dfrac{3\\pi}{2}$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Sketch the graph.",
+       "sol": [
+        {
+         "p": "Draw one branch from its zero and two easy points, then repeat it."
+        },
+        {
+         "w": "Points $\\left(-\\dfrac{\\pi}{4}, -1\\right)$, $(0, 0)$, $\\left(\\dfrac{\\pi}{4}, 1\\right)$",
+         "r": "Find three points on the first branch.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quotient identity",
+           "$\\tan\\theta = \\dfrac{\\sin\\theta}{\\cos\\theta}$, $\\cot\\theta = \\dfrac{\\cos\\theta}{\\sin\\theta}$",
+           "at $\\pm\\tfrac{\\pi}{4}$ sine and cosine have the same size"
+          ]
+         ],
+         "y": "Divide opposite over hypotenuse by adjacent over hypotenuse and the hypotenuse cancels."
+        },
+        {
+         "w": "Points $\\left(\\dfrac{3\\pi}{4}, -1\\right)$, $(\\pi, 0)$, $\\left(\\dfrac{5\\pi}{4}, 1\\right)$",
+         "r": "Move each point right by one period.",
+         "m": "A1",
+         "rules": [
+          [
+           "Period of tangent",
+           "$\\tan(bx)$ and $\\cot(bx)$ have period $\\dfrac{\\pi}{|b|}$",
+           "$b = 1$, period $\\pi$"
+          ]
+         ],
+         "y": "Half a turn flips the signs of both sine and cosine, so their quotient is unchanged."
+        },
+        {
+         "w": "[[plot -1.8 5 -4 4 | fn tan(x) ; -1.32 1.32 | fn tan(x) ; 1.822 4.46 | va -1.5708 | va 1.5708 | va 4.7124 | dots -0.7854,-1 0,0 0.7854,1 2.3562,-1 3.1416,0 3.927,1 | pix 2 | step 1 1]]",
+         "r": "Draw each branch rising from one asymptote to the next.",
+         "m": "A1"
+        },
+        {
+         "k": "Both branches rise from left to right and cross the $x$-axis halfway between their asymptotes."
+        }
+       ],
+       "ans": "Two rising branches, through $(0, 0)$ and $(\\pi, 0)$"
+      },
+      {
+       "label": "c",
+       "marks": 1,
+       "text": "How many solutions does $\\tan x = 4$ have in this interval?",
+       "sol": [
+        {
+         "p": "Count the times the graph meets a horizontal line."
+        },
+        {
+         "w": "$2$",
+         "r": "The line $y = 4$ meets each branch once.",
+         "m": "A1",
+         "rules": [
+          [
+           "Period of tangent",
+           "$\\tan(bx)$ and $\\cot(bx)$ have period $\\dfrac{\\pi}{|b|}$",
+           "the interval is two periods long"
+          ]
+         ],
+         "y": "Half a turn flips the signs of both sine and cosine, so their quotient is unchanged."
+        },
+        {
+         "k": "One solution is $\\tan^{-1} 4$, and adding $\\pi$ gives the other. Adding $\\pi$ again leaves the interval."
+        }
+       ],
+       "ans": "$2$"
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "id": "a6-p6-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Which wave is higher?",
+     "stem": "Let $f(x) = \\sin x$ and $g(x) = \\cos x$ for $0 \\leq x \\leq 2\\pi$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Find the $x$-coordinates of the points where the graphs of $f$ and $g$ meet.",
+       "sol": [
+        {
+         "p": "Dividing by cosine turns two functions into one, the tangent."
+        },
+        {
+         "w": "$\\sin x = \\cos x$, so $\\dfrac{\\sin x}{\\cos x} = 1$",
+         "r": "Divide both sides by $\\cos x$. It is not zero here, because sine and cosine are never zero together.",
+         "m": "M1"
+        },
+        {
+         "w": "$\\tan x = 1$",
+         "r": "Write the quotient as a tangent.",
+         "m": "",
+         "rules": [
+          [
+           "Quotient identity",
+           "$\\tan\\theta = \\dfrac{\\sin\\theta}{\\cos\\theta}$, $\\cot\\theta = \\dfrac{\\cos\\theta}{\\sin\\theta}$",
+           "$\\tan x = \\sin x / \\cos x$"
+          ]
+         ],
+         "y": "Divide opposite over hypotenuse by adjacent over hypotenuse and the hypotenuse cancels."
+        },
+        {
+         "w": "$x = \\dfrac{\\pi}{4}$",
+         "r": "The angle in the first quadrant with tangent $1$.",
+         "m": "A1"
+        },
+        {
+         "w": "$x = \\dfrac{\\pi}{4} + \\pi = \\dfrac{5\\pi}{4}$",
+         "r": "Add one period of tangent.",
+         "m": "A1",
+         "rules": [
+          [
+           "Period of tangent",
+           "$\\tan(bx)$ and $\\cot(bx)$ have period $\\dfrac{\\pi}{|b|}$",
+           "$b = 1$, period $\\pi$"
+          ]
+         ],
+         "y": "Half a turn flips the signs of both sine and cosine, so their quotient is unchanged."
+        },
+        {
+         "k": "At $\\tfrac{5\\pi}{4}$ sine and cosine are both $-\\tfrac{\\sqrt2}{2}$."
+        }
+       ],
+       "ans": "$x = \\dfrac{\\pi}{4}, \\dfrac{5\\pi}{4}$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Sketch both graphs on the same axes, and mark the points where they meet.",
+       "sol": [
+        {
+         "p": "Each wave needs its five key points, a quarter of a period apart."
+        },
+        {
+         "w": "Sine: $(0, 0)$, $\\left(\\dfrac{\\pi}{2}, 1\\right)$, $(\\pi, 0)$, $\\left(\\dfrac{3\\pi}{2}, -1\\right)$, $(2\\pi, 0)$",
+         "r": "Plot sine and join its points smoothly.",
+         "m": "A1",
+         "rules": [
+          [
+           "Period of sine and cosine",
+           "period $= \\dfrac{2\\pi}{|b|}$, or $\\dfrac{360^\\circ}{|b|}$",
+           "$b = 1$, period $2\\pi$"
+          ]
+         ],
+         "y": "One cycle is complete when the angle $bx$ has grown by one full turn."
+        },
+        {
+         "w": "Cosine: $(0, 1)$, $\\left(\\dfrac{\\pi}{2}, 0\\right)$, $(\\pi, -1)$, $\\left(\\dfrac{3\\pi}{2}, 0\\right)$, $(2\\pi, 1)$",
+         "r": "Do the same for cosine.",
+         "m": "A1",
+         "rules": [
+          [
+           "Period of sine and cosine",
+           "period $= \\dfrac{2\\pi}{|b|}$, or $\\dfrac{360^\\circ}{|b|}$",
+           "$b = 1$, period $2\\pi$"
+          ]
+         ],
+         "y": "One cycle is complete when the angle $bx$ has grown by one full turn."
+        },
+        {
+         "w": "[[plot -0.5 6.8 -1.5 1.5 | fn sin(x) ; 0 6.2832 | fd cos(x) ; 0 6.2832 | dots 0.7854,0.7071 3.927,-0.7071 | pix 2 | step 1 1]]",
+         "r": "Mark both meeting points. Sine is solid and cosine is dashed.",
+         "m": "A1"
+        },
+        {
+         "k": "The two waves meet once above the $x$-axis and once below it."
+        }
+       ],
+       "ans": "Two waves that meet at $x = \\tfrac{\\pi}{4}$ and $x = \\tfrac{5\\pi}{4}$"
+      },
+      {
+       "label": "c",
+       "marks": 2,
+       "text": "Write down the values of $x$ for which $f(x) > g(x)$.",
+       "sol": [
+        {
+         "p": "The solution is where the sine graph is above the cosine graph."
+        },
+        {
+         "w": "At $x = \\dfrac{\\pi}{2}$, $\\sin x = 1$ and $\\cos x = 0$",
+         "r": "Test a point between the two meeting points.",
+         "m": "M1",
+         "rules": [
+          [
+           "Unit circle",
+           "the point at angle $\\theta$ is $(\\cos\\theta, \\sin\\theta)$, and $\\tan\\theta = \\dfrac{\\sin\\theta}{\\cos\\theta}$",
+           "the point $(0, 1)$"
+          ]
+         ],
+         "y": "On a circle of radius $1$ the ratios of the triangle are its sides."
+        },
+        {
+         "w": "$\\dfrac{\\pi}{4} < x < \\dfrac{5\\pi}{4}$",
+         "r": "Sine stays above until the graphs meet again.",
+         "m": "A1"
+        },
+        {
+         "k": "Outside the interval, at $x = 0$, sine is $0$ and cosine is $1$, so sine is lower there."
+        }
+       ],
+       "ans": "$\\dfrac{\\pi}{4} < x < \\dfrac{5\\pi}{4}$"
+      }
+     ],
+     "marks": 8
+    }
+   ],
+   "calc": false,
+   "mai": true
+  },
+  {
+   "n": 13,
+   "title": "Graphs of secant, cosecant and cotangent",
+   "skills": "6.06",
+   "topic": "Trigonometry",
+   "uses": [
+    6
+   ],
+   "goal": "Sketch the three reciprocal functions from the graphs of sine, cosine and tangent.",
+   "blocks": [],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "a6-p13-m1",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "What is the period of $y = \\csc x$?",
+     "opts": [
+      {
+       "t": "It has no period",
+       "fb": "Asymptotes repeat too.",
+       "ok": false,
+       "y": "Thought that a graph with breaks cannot repeat."
+      },
+      {
+       "t": "$2\\pi$",
+       "fb": "It repeats exactly when sine repeats.",
+       "ok": true
+      },
+      {
+       "t": "$\\pi$",
+       "fb": "After $\\pi$ the sign of sine has changed, so cosecant has not repeated.",
+       "ok": false,
+       "y": "Used the period of tangent and cotangent."
+      },
+      {
+       "t": "$\\dfrac{1}{2\\pi}$",
+       "fb": "The heights are turned into reciprocals, not the distances along the $x$-axis.",
+       "ok": false,
+       "y": "Took the reciprocal of the period."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Cosecant is built only from sine, so ask when the values of sine repeat."
+      },
+      {
+       "w": "$\\csc(x + 2\\pi) = \\dfrac{1}{\\sin(x + 2\\pi)} = \\dfrac{1}{\\sin x} = \\csc x$",
+       "r": "Add one period of sine.",
+       "rules": [
+        [
+         "Reciprocal trigonometric functions",
+         "$\\csc\\theta = \\dfrac{1}{\\sin\\theta}$, $\\sec\\theta = \\dfrac{1}{\\cos\\theta}$, $\\cot\\theta = \\dfrac{1}{\\tan\\theta}$",
+         "$\\csc x = 1/\\sin x$"
+        ]
+       ],
+       "y": "They are names for the other three ratios of the sides, each one turned upside down."
+      },
+      {
+       "f": "[[plot -0.3 12.9 -5 5 | fd sin(x) ; 0 12.5664 | fn 1/sin(x) ; 0.2 2.94 | fn 1/sin(x) ; 3.342 6.083 | fn 1/sin(x) ; 6.483 9.224 | fn 1/sin(x) ; 9.625 12.366 | vd 3.1416 | vd 6.2832 | vd 9.4248 | vd 12.5664 | pix 2 | step 1 1]]",
+       "c": "One upper branch and one lower branch make a full cycle, as one hill and one valley do for the dashed sine wave."
+      },
+      {
+       "k": "A shift of $\\pi$ is not enough: $\\csc\\tfrac{\\pi}{2} = 1$ but $\\csc\\tfrac{3\\pi}{2} = -1$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "a6-p13-m2",
+     "type": "mcq",
+     "kind": "Definition",
+     "stem": "Where does $y = \\sec x$ have vertical asymptotes?",
+     "opts": [
+      {
+       "t": "Nowhere",
+       "fb": "A zero denominator makes an asymptote.",
+       "ok": false,
+       "y": "Forgot the denominator."
+      },
+      {
+       "t": "Where $\\sin x = 0$",
+       "fb": "That is where cosecant has asymptotes.",
+       "ok": false,
+       "y": "Mixed up secant and cosecant."
+      },
+      {
+       "t": "Where $\\cos x = 1$",
+       "fb": "There $\\sec x = 1$.",
+       "ok": false,
+       "y": "Used where the value is one."
+      },
+      {
+       "t": "Where $\\cos x = 0$",
+       "fb": "$\\sec x = 1 \\div \\cos x$.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "Write secant as a fraction."
+      },
+      {
+       "w": "$\\sec x = \\dfrac{1}{\\cos x}$",
+       "r": "The bottom is zero at odd multiples of $\\tfrac{\\pi}{2}$.",
+       "rules": [
+        [
+         "Reciprocal trigonometric functions",
+         "$\\csc\\theta = \\dfrac{1}{\\sin\\theta}$, $\\sec\\theta = \\dfrac{1}{\\cos\\theta}$, $\\cot\\theta = \\dfrac{1}{\\tan\\theta}$",
+         "$\\sec x$"
+        ]
+       ],
+       "y": "They are names for the other three ratios of the sides, each one turned upside down."
+      },
+      {
+       "f": "[[plot -0.5 6.8 -5 5 | fd cos(x) ; 0 6.2832 | fn 1/cos(x) ; 0 1.37 | fn 1/cos(x) ; 1.772 4.511 | fn 1/cos(x) ; 4.913 6.2832 | vd 1.5708 | vd 4.7124 | pix 2 | step 1 1]]",
+       "c": "The dashed wave is $\\cos x$. Where it is zero, $\\sec x$ has an asymptote."
+      },
+      {
+       "k": "At $x = \\tfrac{\\pi}{2}$ cosine is zero."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "a6-p13-m3",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "What is the range of $y = \\csc x$?",
+     "opts": [
+      {
+       "t": "$y \\leq -1$ or $y \\geq 1$",
+       "fb": "The reciprocal of a number between $-1$ and $1$ is outside that band.",
+       "ok": true
+      },
+      {
+       "t": "$-1 \\leq y \\leq 1$",
+       "fb": "That is the range of sine.",
+       "ok": false,
+       "y": "Copied the range of sine."
+      },
+      {
+       "t": "$y \\geq 0$",
+       "fb": "It takes negative values too.",
+       "ok": false,
+       "y": "Kept only positive values."
+      },
+      {
+       "t": "All real numbers",
+       "fb": "No value lies between $-1$ and $1$.",
+       "ok": false,
+       "y": "Assumed it takes every value."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Take the reciprocal of the values of sine."
+      },
+      {
+       "w": "$-1 \\leq \\sin x \\leq 1$, $\\sin x \\neq 0$",
+       "r": "The range of sine.",
+       "rules": [
+        [
+         "Reciprocal trigonometric functions",
+         "$\\csc\\theta = \\dfrac{1}{\\sin\\theta}$, $\\sec\\theta = \\dfrac{1}{\\cos\\theta}$, $\\cot\\theta = \\dfrac{1}{\\tan\\theta}$",
+         "$\\csc x = 1/\\sin x$"
+        ]
+       ],
+       "y": "They are names for the other three ratios of the sides, each one turned upside down."
+      },
+      {
+       "w": "$|\\csc x| \\geq 1$",
+       "r": "Reciprocals of small numbers are large."
+      },
+      {
+       "f": "[[plot -0.5 6.8 -5 5 | fd sin(x) ; 0 6.2832 | fn 1/sin(x) ; 0.2 2.94 | fn 1/sin(x) ; 3.343 6.082 | vd 3.1416 | vd 6.2832 | pix 2 | step 1 1]]",
+       "c": "The dashed wave is $\\sin x$. The branches of $\\csc x$ never enter the band between $-1$ and $1$."
+      },
+      {
+       "k": "When $\\sin x = 0.5$ the value is $2$, outside the band."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "a6-p13-m4",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "The point $(a, 0.25)$ is on the graph of $y = \\cos x$. Which point is on the graph of $y = \\sec x$?",
+     "opts": [
+      {
+       "t": "$\\left(\\dfrac{1}{a}, 0.25\\right)$",
+       "fb": "Secant changes the output, not the input.",
+       "ok": false,
+       "y": "Took the reciprocal of the input."
+      },
+      {
+       "t": "$(4, a)$",
+       "fb": "The input is still $a$.",
+       "ok": false,
+       "y": "Swapped the coordinates, as for an inverse function."
+      },
+      {
+       "t": "$(a, 4)$",
+       "fb": "Keep the input and take the reciprocal of the output.",
+       "ok": true
+      },
+      {
+       "t": "$(a, -0.25)$",
+       "fb": "A reciprocal is $1$ divided by the number.",
+       "ok": false,
+       "y": "Changed the sign instead of taking the reciprocal."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Both graphs use the same input, so only the height changes."
+      },
+      {
+       "w": "$\\sec a = \\dfrac{1}{\\cos a} = \\dfrac{1}{0.25} = 4$",
+       "r": "Take the reciprocal of the height.",
+       "rules": [
+        [
+         "Reciprocal trigonometric functions",
+         "$\\csc\\theta = \\dfrac{1}{\\sin\\theta}$, $\\sec\\theta = \\dfrac{1}{\\cos\\theta}$, $\\cot\\theta = \\dfrac{1}{\\tan\\theta}$",
+         "$\\cos a = 0.25$"
+        ]
+       ],
+       "y": "They are names for the other three ratios of the sides, each one turned upside down."
+      },
+      {
+       "f": "[[plot -0.4 2.2 -1 6 | fd cos(x) ; -0.4 2.2 | fn 1/cos(x) ; -0.4 1.4 | dots 1.3181,0.25 | vd 1.5708 | tag 1.25,-0.1 s (a, 0.25) | pt 1.3181,4 w (a, 4) | noxt | step 1 1]]",
+       "c": "The dashed curve is $\\cos x$. The point on $\\sec x$ is straight above it."
+      },
+      {
+       "k": "The heights multiply to $1$: $0.25 \\times 4 = 1$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "a6-p13-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "The cotangent graph",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Write down the values of $\\cot x$ at $\\dfrac{\\pi}{4}$, $\\dfrac{\\pi}{2}$ and $\\dfrac{3\\pi}{4}$.",
+       "sol": [
+        {
+         "p": "Write cotangent as cosine over sine, so that $\\tfrac{\\pi}{2}$ causes no trouble."
+        },
+        {
+         "w": "$\\cot\\dfrac{\\pi}{2} = \\dfrac{0}{1} = 0$",
+         "r": "Divide cosine by sine at $\\tfrac{\\pi}{2}$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quotient identity",
+           "$\\tan\\theta = \\dfrac{\\sin\\theta}{\\cos\\theta}$, $\\cot\\theta = \\dfrac{\\cos\\theta}{\\sin\\theta}$",
+           "$\\cos\\tfrac{\\pi}{2} = 0$, $\\sin\\tfrac{\\pi}{2} = 1$"
+          ]
+         ],
+         "y": "Divide opposite over hypotenuse by adjacent over hypotenuse and the hypotenuse cancels."
+        },
+        {
+         "w": "$\\cot\\dfrac{\\pi}{4} = 1$ and $\\cot\\dfrac{3\\pi}{4} = -1$",
+         "r": "At these angles cosine and sine have the same size. Their signs differ at $\\tfrac{3\\pi}{4}$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Signs by quadrant",
+           "all positive in I, only sine in II, only tangent in III, only cosine in IV",
+           "II: cosine negative, sine positive"
+          ]
+         ],
+         "y": "Cosine has the sign of $x$, sine has the sign of $y$, and tangent has the sign of $\\dfrac yx$."
+        },
+        {
+         "k": "Tangent is $1$ and $-1$ at the outer two angles, and those numbers are their own reciprocals."
+        }
+       ],
+       "ans": "$1, 0, -1$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Sketch $y = \\cot x$ for $0 < x < \\pi$.",
+       "sol": [
+        {
+         "p": "Sine is zero at both ends, so the graph runs between two asymptotes."
+        },
+        {
+         "w": "Plot $\\left(\\dfrac{\\pi}{4}, 1\\right)$, $\\left(\\dfrac{\\pi}{2}, 0\\right)$, $\\left(\\dfrac{3\\pi}{4}, -1\\right)$",
+         "r": "Use the three values.",
+         "m": "M1"
+        },
+        {
+         "w": "[[plot -0.4 3.6 -4 4 | fn 1/tan(x) ; 0.25 2.892 | va 0 | va 3.1416 | dots 0.7854,1 1.5708,0 2.3562,-1 | pix 2 | step 1 1]]",
+         "r": "Join them with a falling curve that approaches $x = 0$ and $x = \\pi$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Quotient identity",
+           "$\\tan\\theta = \\dfrac{\\sin\\theta}{\\cos\\theta}$, $\\cot\\theta = \\dfrac{\\cos\\theta}{\\sin\\theta}$",
+           "$\\cot x = \\cos x / \\sin x$, with $\\sin 0 = \\sin\\pi = 0$"
+          ]
+         ],
+         "y": "Divide opposite over hypotenuse by adjacent over hypotenuse and the hypotenuse cancels."
+        },
+        {
+         "k": "Close to $0$, tangent is small and positive, so its reciprocal is large and positive."
+        }
+       ],
+       "ans": "One falling branch through $\\left(\\tfrac{\\pi}{2}, 0\\right)$, with asymptotes $x = 0$ and $x = \\pi$"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "a6-p13-f2",
+     "type": "frq",
+     "level": "On-level",
      "title": "The secant graph",
      "stem": "Consider $y = \\sec x$ for $0 \\leq x \\leq 2\\pi$.",
      "parts": [
@@ -3054,7 +3643,7 @@ window.UNITS.a6={
      "marks": 6
     },
     {
-     "id": "a6-p6-f3",
+     "id": "a6-p13-f3",
      "type": "frq",
      "level": "Advanced",
      "title": "Tangent meets cotangent",
@@ -3154,7 +3743,7 @@ window.UNITS.a6={
     }
    ],
    "calc": false,
-   "mai": true
+   "mai": false
   },
   {
    "n": 7,
@@ -6620,7 +7209,7 @@ window.UNITS.a6={
    ],
    "marks": 1,
    "pages": [
-    6
+    13
    ],
    "calc": false
   },
@@ -6989,6 +7578,66 @@ window.UNITS.a6={
    "marks": 1,
    "pages": [
     12
+   ],
+   "calc": false
+  },
+  {
+   "id": "a6-a-s-m13",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "How many times does the graph of $y = \\cos x$ meet the $x$-axis for $0 \\leq x \\leq 2\\pi$?",
+   "opts": [
+    {
+     "t": "$4$",
+     "fb": "One full wave crosses its midline only twice.",
+     "ok": false,
+     "y": "Counted the zeros in two full waves."
+    },
+    {
+     "t": "$2$",
+     "fb": "Once on the way down and once on the way up.",
+     "ok": true
+    },
+    {
+     "t": "$1$",
+     "fb": "The wave comes back up after its lowest point.",
+     "ok": false,
+     "y": "Stopped at the lowest point of the wave."
+    },
+    {
+     "t": "$3$",
+     "fb": "That is the number for $y = \\sin x$, which starts and ends on the axis.",
+     "ok": false,
+     "y": "Counted the zeros of sine."
+    }
+   ],
+   "sol": [
+    {
+     "p": "One period is a single wave, so follow it from its peak at $x = 0$."
+    },
+    {
+     "w": "$\\cos x = 0$ at $x = \\dfrac{\\pi}{2}$ and $x = \\dfrac{3\\pi}{2}$",
+     "r": "Find where the point on the circle is on the vertical axis.",
+     "rules": [
+      [
+       "Unit circle",
+       "the point at angle $\\theta$ is $(\\cos\\theta, \\sin\\theta)$, and $\\tan\\theta = \\dfrac{\\sin\\theta}{\\cos\\theta}$",
+       "the points $(0, 1)$ and $(0, -1)$"
+      ]
+     ],
+     "y": "On a circle of radius $1$ the ratios of the triangle are its sides."
+    },
+    {
+     "f": "[[plot -0.5 6.8 -1.5 1.5 | fn cos(x) ; 0 6.2832 | dots 1.5708,0 4.7124,0 | pix 2 | step 1 1]]",
+     "c": ""
+    },
+    {
+     "k": "The wave goes from $1$ down to $-1$ and back to $1$, so it passes $0$ twice."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    6
    ],
    "calc": false
   },
@@ -7547,7 +8196,7 @@ window.UNITS.a6={
    ],
    "marks": 5,
    "pages": [
-    6
+    13
    ],
    "calc": false
   },
@@ -8116,6 +8765,84 @@ window.UNITS.a6={
    "marks": 6,
    "pages": [
     12
+   ],
+   "calc": false
+  },
+  {
+   "id": "a6-a-s-f17",
+   "type": "frq",
+   "level": "On-level",
+   "title": "An upside-down wave",
+   "stem": "Let $y = -3\\sin x$ for $0 \\leq x \\leq 2\\pi$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the greatest value of $y$, and the value of $x$ where it occurs.",
+     "sol": [
+      {
+       "p": "The negative sign turns the sine wave over, so its lowest point becomes the highest."
+      },
+      {
+       "w": "$\\sin x = -1$ at $x = \\dfrac{3\\pi}{2}$",
+       "r": "Find where sine is lowest.",
+       "m": "M1",
+       "rules": [
+        [
+         "Unit circle",
+         "the point at angle $\\theta$ is $(\\cos\\theta, \\sin\\theta)$, and $\\tan\\theta = \\dfrac{\\sin\\theta}{\\cos\\theta}$",
+         "the point $(0, -1)$"
+        ]
+       ],
+       "y": "On a circle of radius $1$ the ratios of the triangle are its sides."
+      },
+      {
+       "w": "$y = -3(-1) = 3$",
+       "r": "Put this value into the function.",
+       "m": "A1"
+      },
+      {
+       "k": "The other extreme, $\\sin x = 1$, gives $-3$, which is the lowest value."
+      }
+     ],
+     "ans": "$3$ at $x = \\dfrac{3\\pi}{2}$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Sketch the graph.",
+     "sol": [
+      {
+       "p": "Find the five key points, a quarter of a period apart."
+      },
+      {
+       "w": "$(0, 0)$, $\\left(\\dfrac{\\pi}{2}, -3\\right)$, $(\\pi, 0)$, $\\left(\\dfrac{3\\pi}{2}, 3\\right)$, $(2\\pi, 0)$",
+       "r": "Multiply each key height of sine by $-3$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Period of sine and cosine",
+         "period $= \\dfrac{2\\pi}{|b|}$, or $\\dfrac{360^\\circ}{|b|}$",
+         "$b = 1$, period $2\\pi$"
+        ]
+       ],
+       "y": "One cycle is complete when the angle $bx$ has grown by one full turn."
+      },
+      {
+       "w": "[[plot -0.5 6.8 -4 4 | fn -3sin(x) ; 0 6.2832 | dots 0,0 1.5708,-3 3.1416,0 4.7124,3 6.2832,0 | pix 2 | step 1 1]]",
+       "r": "Join them with a smooth wave that goes down first.",
+       "m": "A1A1"
+      },
+      {
+       "k": "The zeros are the same as for $\\sin x$, because $-3 \\times 0 = 0$."
+      }
+     ],
+     "ans": "One wave that starts at $(0, 0)$ and goes down first, between $-3$ and $3$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    6
    ],
    "calc": false
   },
@@ -9033,7 +9760,7 @@ window.UNITS.a6={
    ],
    "marks": 1,
    "pages": [
-    6
+    13
    ],
    "calc": false
   },
@@ -9394,6 +10121,66 @@ window.UNITS.a6={
    "marks": 1,
    "pages": [
     12
+   ],
+   "calc": false
+  },
+  {
+   "id": "a6-b-s-m13",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "How many vertical asymptotes does the graph of $y = \\tan x$ have for $0 \\leq x \\leq 2\\pi$?",
+   "opts": [
+    {
+     "t": "$3$",
+     "fb": "At $0$, $\\pi$ and $2\\pi$ the graph crosses the $x$-axis.",
+     "ok": false,
+     "y": "Used the zeros of sine instead of the zeros of cosine."
+    },
+    {
+     "t": "$0$",
+     "fb": "A quotient has no value where its denominator is zero.",
+     "ok": false,
+     "y": "Treated tangent as a wave like sine."
+    },
+    {
+     "t": "$2$",
+     "fb": "Cosine is zero twice in one full turn.",
+     "ok": true
+    },
+    {
+     "t": "$1$",
+     "fb": "Another one follows $\\pi$ later.",
+     "ok": false,
+     "y": "Found the first asymptote and forgot that the pattern repeats."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Tangent is a quotient, so count the zeros of its denominator."
+    },
+    {
+     "w": "$\\tan x = \\dfrac{\\sin x}{\\cos x}$, and $\\cos x = 0$ at $x = \\dfrac{\\pi}{2}$ and $x = \\dfrac{3\\pi}{2}$",
+     "r": "Find the zeros of the denominator.",
+     "rules": [
+      [
+       "Quotient identity",
+       "$\\tan\\theta = \\dfrac{\\sin\\theta}{\\cos\\theta}$, $\\cot\\theta = \\dfrac{\\cos\\theta}{\\sin\\theta}$",
+       "$\\tan x$"
+      ]
+     ],
+     "y": "Divide opposite over hypotenuse by adjacent over hypotenuse and the hypotenuse cancels."
+    },
+    {
+     "f": "[[plot -0.3 6.6 -4 4 | fn tan(x) ; 0 1.32 | fn tan(x) ; 1.822 4.46 | fn tan(x) ; 4.964 6.2832 | va 1.5708 | va 4.7124 | pix 2 | step 1 1]]",
+     "c": ""
+    },
+    {
+     "k": "The interval is two periods of tangent long, with one asymptote in each period."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    6
    ],
    "calc": false
   },
@@ -10476,6 +11263,92 @@ window.UNITS.a6={
    "marks": 5,
    "pages": [
     12
+   ],
+   "calc": false
+  },
+  {
+   "id": "a6-b-s-f17",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A stretched secant",
+   "stem": "Let $y = 2\\sec x$ for $-\\dfrac{\\pi}{2} < x < \\dfrac{3\\pi}{2}$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the coordinates of the two turning points.",
+     "sol": [
+      {
+       "p": "Secant turns where cosine reaches its greatest and least values."
+      },
+      {
+       "w": "$\\cos 0 = 1$, so $y = \\dfrac{2}{1} = 2$",
+       "r": "Use the greatest value of cosine.",
+       "m": "A1",
+       "rules": [
+        [
+         "Reciprocal trigonometric functions",
+         "$\\csc\\theta = \\dfrac{1}{\\sin\\theta}$, $\\sec\\theta = \\dfrac{1}{\\cos\\theta}$, $\\cot\\theta = \\dfrac{1}{\\tan\\theta}$",
+         "$y = 2/\\cos x$, with $\\cos x = 1$"
+        ]
+       ],
+       "y": "They are names for the other three ratios of the sides, each one turned upside down."
+      },
+      {
+       "w": "$\\cos\\pi = -1$, so $y = \\dfrac{2}{-1} = -2$",
+       "r": "Use the least value of cosine.",
+       "m": "A1",
+       "rules": [
+        [
+         "Reciprocal trigonometric functions",
+         "$\\csc\\theta = \\dfrac{1}{\\sin\\theta}$, $\\sec\\theta = \\dfrac{1}{\\cos\\theta}$, $\\cot\\theta = \\dfrac{1}{\\tan\\theta}$",
+         "$y = 2/\\cos x$, with $\\cos x = -1$"
+        ]
+       ],
+       "y": "They are names for the other three ratios of the sides, each one turned upside down."
+      },
+      {
+       "k": "Near $x = 0$ the cosine is a little less than $1$, so $y$ is a little more than $2$. The point is a minimum of its branch."
+      }
+     ],
+     "ans": "$(0, 2)$ and $(\\pi, -2)$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Sketch the graph, showing the asymptotes.",
+     "sol": [
+      {
+       "p": "Place the asymptotes at the zeros of cosine, then fit one branch between each pair."
+      },
+      {
+       "w": "$x = -\\dfrac{\\pi}{2}$, $x = \\dfrac{\\pi}{2}$, $x = \\dfrac{3\\pi}{2}$",
+       "r": "Find where cosine is zero.",
+       "m": "M1",
+       "rules": [
+        [
+         "Unit circle",
+         "the point at angle $\\theta$ is $(\\cos\\theta, \\sin\\theta)$, and $\\tan\\theta = \\dfrac{\\sin\\theta}{\\cos\\theta}$",
+         "the points $(0, 1)$ and $(0, -1)$"
+        ]
+       ],
+       "y": "On a circle of radius $1$ the ratios of the triangle are its sides."
+      },
+      {
+       "w": "[[plot -1.9 5 -8 8 | fn 2/cos(x) ; -1.31 1.31 | fn 2/cos(x) ; 1.832 4.451 | va -1.5708 | va 1.5708 | va 4.7124 | dots 0,2 3.1416,-2 | pix 2 | step 1 2]]",
+       "r": "Draw the branch above, then the branch below.",
+       "m": "A1A1"
+      },
+      {
+       "k": "No point has a height between $-2$ and $2$."
+      }
+     ],
+     "ans": "A branch above with lowest point $(0, 2)$ and a branch below with highest point $(\\pi, -2)$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    13
    ],
    "calc": false
   },
