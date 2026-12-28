@@ -7792,7 +7792,7 @@ window.UNITS.u7={
    "id": "u7-a-s-m9",
    "type": "mcq",
    "kind": "Key idea",
-   "stem": "The hypotenuse of a right triangle is $12$ cm. The altitude from the right angle cuts it into two parts, and the shorter part is $3$ cm. How long is the shorter leg?\n\n[[geo auto | poly 0,0 12,0 3,5.196 | seg 3,0 3,5.196 | rt 3,5.196 0,0 12,0 | rt 3,0 3,5.196 12,0 | side 3,0 0,0 3 cm | dim 12,-1.6 0,-1.6 12 cm | side 0,0 3,5.196 ?]]",
+   "stem": "The hypotenuse of a right triangle is $12$ cm. The altitude from the right angle cuts it into two parts, and the shorter part is $3$ cm. How long is the shorter leg?\n\n[[geo auto | poly 0,0 12,0 3,5.196 | seg 3,0 3,5.196 | rt 3,5.196 0,0 12,0 | rt 3,0 3,5.196 12,0 | side 3,0 0,0 3 cm | dim 0,-2.6 12,-2.6 12 cm | side 0,0 3,5.196 ?]]",
    "opts": [
     {
      "t": "$3\\sqrt3$ cm",
@@ -11586,7 +11586,7 @@ window.UNITS.u7={
        "p": "The legs are a base and a height. The hypotenuse and the altitude are another base and height."
       },
       {
-       "f": "[[geo auto | poly 0,0 26,0 3.846,9.231 | seg 3.846,0 3.846,9.231 | rt 3.846,9.231 0,0 26,0 | rt 3.846,0 3.846,9.231 26,0 | side 0,0 3.846,9.231 10 | side 3.846,9.231 26,0 24 | side 3.846,0 0,0 p | tag 3.846,4 e h | dim 26,-3.4 0,-3.4 26]]",
+       "f": "[[geo auto | poly 0,0 26,0 3.846,9.231 | seg 3.846,0 3.846,9.231 | rt 3.846,9.231 0,0 26,0 | rt 3.846,0 3.846,9.231 26,0 | side 0,0 3.846,9.231 10 | side 3.846,9.231 26,0 24 | side 3.846,0 0,0 p | tag 3.846,4 e h | dim 0,-5 26,-5 26]]",
        "c": "Mark the altitude $h$ and the part $p$ next to the shorter leg."
       },
       {

@@ -60,7 +60,7 @@ A right triangle has legs of $10$ cm and $24$ cm. The altitude from the right an
 ?? 100+576==26**2
 (b) [2] Find the altitude. Use the area of the triangle in two ways.
 ~plan The legs are a base and a height. The hypotenuse and the altitude are another base and height.
->> [[geo auto | poly 0,0 26,0 3.846,9.231 | seg 3.846,0 3.846,9.231 | rt 3.846,9.231 0,0 26,0 | rt 3.846,0 3.846,9.231 26,0 | side 0,0 3.846,9.231 10 | side 3.846,9.231 26,0 24 | side 3.846,0 0,0 p | tag 3.846,4 e h | dim 26,-3.4 0,-3.4 26]] || Mark the altitude $h$ and the part $p$ next to the shorter leg.
+>> [[geo auto | poly 0,0 26,0 3.846,9.231 | seg 3.846,0 3.846,9.231 | rt 3.846,9.231 0,0 26,0 | rt 3.846,0 3.846,9.231 26,0 | side 0,0 3.846,9.231 10 | side 3.846,9.231 26,0 24 | side 3.846,0 0,0 p | tag 3.846,4 e h | dim 0,-5 26,-5 26]] || Mark the altitude $h$ and the part $p$ next to the shorter leg.
 >> $\dfrac12 (10)(24) = \dfrac12 (26)h$ || Let $h$ be the altitude. || M1
 ~rule Area of a triangle | base $10$, height $24$, or base $26$, height $h$
 >> $h = \dfrac{240}{26} = 9.23$ cm || Multiply by $2$ and divide by $26$. || A1

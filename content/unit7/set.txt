@@ -9,7 +9,7 @@
 @@mcq 9 | Key idea
 The hypotenuse of a right triangle is $12$ cm. The altitude from the right angle cuts it into two parts, and the shorter part is $3$ cm. How long is the shorter leg?
 
-[[geo auto | poly 0,0 12,0 3,5.196 | seg 3,0 3,5.196 | rt 3,5.196 0,0 12,0 | rt 3,0 3,5.196 12,0 | side 3,0 0,0 3 cm | dim 12,-1.6 0,-1.6 12 cm | side 0,0 3,5.196 ?]]
+[[geo auto | poly 0,0 12,0 3,5.196 | seg 3,0 3,5.196 | rt 3,5.196 0,0 12,0 | rt 3,0 3,5.196 12,0 | side 3,0 0,0 3 cm | dim 0,-2.6 12,-2.6 12 cm | side 0,0 3,5.196 ?]]
 * $6$ cm :: $\text{leg}^2 = 12 \times 3 = 36$.
 - $3\sqrt3$ cm :: This is the altitude, $\sqrt{3 \times 9}$. ::: Found the altitude.
 - $6\sqrt3$ cm :: This is the longer leg, $\sqrt{12 \times 9}$. ::: Used the wrong part.
