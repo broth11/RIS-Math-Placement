@@ -2317,7 +2317,7 @@ window.UNITS.t7={
       {
        "label": "a",
        "marks": 2,
-       "text": "Copy and complete the values of $y = 3\\sin x$.\n| $x$ ¦ $0^\\circ$ ¦ $90^\\circ$ ¦ $180^\\circ$ ¦ $270^\\circ$ ¦ $360^\\circ$\n| $y$ ¦  ¦  ¦  ¦  ¦",
+       "text": "Copy and complete the values of $y = 3\\sin x$.\n\n| $x$ ¦ $0^\\circ$ ¦ $90^\\circ$ ¦ $180^\\circ$ ¦ $270^\\circ$ ¦ $360^\\circ$\n| $y$ ¦  ¦  ¦  ¦  ¦",
        "sol": [
         {
          "p": "These are the five key angles. Find each sine, then multiply by $3$."
@@ -3580,7 +3580,7 @@ window.UNITS.t7={
      "type": "frq",
      "level": "Advanced",
      "title": "A bicycle pedal",
-     "stem": "A cyclist pedals steadily. The table shows the height, $h$ cm, of one pedal above the ground at time $t$ seconds.\n| $t$ ¦ $0$ ¦ $0.25$ ¦ $0.5$ ¦ $0.75$ ¦ $1$\n| $h$ ¦ $47$ ¦ $30$ ¦ $13$ ¦ $30$ ¦ $47$",
+     "stem": "A cyclist pedals steadily. The table shows the height, $h$ cm, of one pedal above the ground at time $t$ seconds.\n\n| $t$ ¦ $0$ ¦ $0.25$ ¦ $0.5$ ¦ $0.75$ ¦ $1$\n| $h$ ¦ $47$ ¦ $30$ ¦ $13$ ¦ $30$ ¦ $47$",
      "parts": [
       {
        "label": "a",
@@ -7741,7 +7741,7 @@ window.UNITS.t7={
    "type": "frq",
    "level": "On-level",
    "title": "A model from a table",
-   "stem": "The height of a toy boat above the bottom of a wave pool is measured every $2$ seconds.\n| $t$ (s) ¦ $0$ ¦ $2$ ¦ $4$ ¦ $6$ ¦ $8$\n| $h$ (cm) ¦ $90$ ¦ $104$ ¦ $90$ ¦ $76$ ¦ $90$",
+   "stem": "The height of a toy boat above the bottom of a wave pool is measured every $2$ seconds.\n\n| $t$ (s) ¦ $0$ ¦ $2$ ¦ $4$ ¦ $6$ ¦ $8$\n| $h$ (cm) ¦ $90$ ¦ $104$ ¦ $90$ ¦ $76$ ¦ $90$",
    "parts": [
     {
      "label": "a",

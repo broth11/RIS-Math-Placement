@@ -247,6 +247,10 @@ def taken(line, path):
         out.append((f"{kind} {uses.strip()} | {rest}" if uses else f"{kind} {rest}", body))
     return out
 
+def apart(line):
+    """What has to be a paragraph of its own: a table (all its rows together) or a figure."""
+    return "table" if line.startswith("|") else "figure" if re.fullmatch(r"\[\[(?!nl ).+\]\]", line.strip()) else ""
+
 def split(path):
     """Split a file into (header, body lines) blocks."""
     blocks = []
@@ -256,7 +260,10 @@ def split(path):
         elif raw.startswith("??"):      # an answer check for tools/check_m10a.py
             continue
         elif blocks:
-            blocks[-1][1].append(raw.rstrip())
+            body = blocks[-1][1]
+            # The page draws a table or a figure only when it is a paragraph of its own, so the file does not need the empty lines.
+            if raw.strip() and body and body[-1] and apart(raw) != apart(body[-1]): body.append("")
+            body.append(raw.rstrip())
     return blocks
 
 def text(lines):

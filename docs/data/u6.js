@@ -2460,7 +2460,7 @@ window.UNITS.u6={
      "id": "u6-p5-m2",
      "type": "mcq",
      "kind": "Key idea",
-     "stem": "The table shows $100$ students.\n| ¦ Walks ¦ Does not walk ¦ Total\n| Grade 9 ¦ $18$ ¦ $32$ ¦ $50$\n| Grade 10 ¦ $22$ ¦ $28$ ¦ $50$\n| Total ¦ $40$ ¦ $60$ ¦ $100$\nOne student is chosen at random. What is $P(\\text{Grade 9} \\cap \\text{walks})$?",
+     "stem": "The table shows $100$ students.\n\n| ¦ Walks ¦ Does not walk ¦ Total\n| Grade 9 ¦ $18$ ¦ $32$ ¦ $50$\n| Grade 10 ¦ $22$ ¦ $28$ ¦ $50$\n| Total ¦ $40$ ¦ $60$ ¦ $100$\n\nOne student is chosen at random. What is $P(\\text{Grade 9} \\cap \\text{walks})$?",
      "opts": [
       {
        "t": "$0.18$",
@@ -2617,7 +2617,7 @@ window.UNITS.u6={
      "type": "frq",
      "level": "Basic",
      "title": "Breakfast",
-     "stem": "A school asks $80$ students if they had breakfast and if they came by bus.\n| ¦ Breakfast ¦ No breakfast ¦ Total\n| Bus ¦ $30$ ¦ ? ¦ $44$\n| No bus ¦ ? ¦ $10$ ¦ ?\n| Total ¦ ? ¦ ? ¦ $80$",
+     "stem": "A school asks $80$ students if they had breakfast and if they came by bus.\n\n| ¦ Breakfast ¦ No breakfast ¦ Total\n| Bus ¦ $30$ ¦ ? ¦ $44$\n| No bus ¦ ? ¦ $10$ ¦ ?\n| Total ¦ ? ¦ ? ¦ $80$",
      "parts": [
       {
        "label": "a",
@@ -2812,7 +2812,7 @@ window.UNITS.u6={
      "type": "frq",
      "level": "Advanced",
      "title": "An unknown in a table",
-     "stem": "A cinema records $120$ tickets. Some cells are written with $x$.\n| ¦ Child ¦ Adult ¦ Total\n| Afternoon ¦ $2x$ ¦ $x + 6$ ¦ ?\n| Evening ¦ $15$ ¦ $3x - 9$ ¦ ?\n| Total ¦ ? ¦ ? ¦ $120$",
+     "stem": "A cinema records $120$ tickets. Some cells are written with $x$.\n\n| ¦ Child ¦ Adult ¦ Total\n| Afternoon ¦ $2x$ ¦ $x + 6$ ¦ ?\n| Evening ¦ $15$ ¦ $3x - 9$ ¦ ?\n| Total ¦ ? ¦ ? ¦ $120$",
      "parts": [
       {
        "label": "a",
@@ -5249,7 +5249,7 @@ window.UNITS.u6={
      "id": "u6-p10-m4",
      "type": "mcq",
      "kind": "Conclusion",
-     "stem": "Two cards are taken from a pile without putting the first one back. The tree shows the colors.\n\n[[tree Red 3/10 > Red 2/9, Blue 7/9 | Blue 7/10 > Red 3/9, Blue 6/9]]\nWhat is the probability that the cards have the same color?",
+     "stem": "Two cards are taken from a pile without putting the first one back. The tree shows the colors.\n\n[[tree Red 3/10 > Red 2/9, Blue 7/9 | Blue 7/10 > Red 3/9, Blue 6/9]]\n\nWhat is the probability that the cards have the same color?",
      "opts": [
       {
        "t": "$\\dfrac{1}{15}$",
@@ -6396,7 +6396,7 @@ window.UNITS.u6={
      "type": "frq",
      "level": "Basic",
      "title": "A colored wheel",
-     "stem": "A wheel can stop on red, blue, green or yellow. The probabilities are shown.\n| Color ¦ Red ¦ Blue ¦ Green ¦ Yellow\n| Probability ¦ $k$ ¦ $0.25$ ¦ $2k$ ¦ $0.15$",
+     "stem": "A wheel can stop on red, blue, green or yellow. The probabilities are shown.\n\n| Color ¦ Red ¦ Blue ¦ Green ¦ Yellow\n| Probability ¦ $k$ ¦ $0.25$ ¦ $2k$ ¦ $0.15$",
      "parts": [
       {
        "label": "a",
@@ -6981,7 +6981,7 @@ window.UNITS.u6={
    "id": "u6-a-s-m5",
    "type": "mcq",
    "kind": "Common mistake",
-   "stem": "The table shows $75$ books.\n| ¦ English ¦ Thai ¦ Total\n| Novel ¦ $18$ ¦ $27$ ¦ $45$\n| Other ¦ $12$ ¦ $18$ ¦ $30$\n| Total ¦ $30$ ¦ $45$ ¦ $75$\nOne book is chosen at random. What is $P(\\text{novel} \\cup \\text{English})$?",
+   "stem": "The table shows $75$ books.\n\n| ¦ English ¦ Thai ¦ Total\n| Novel ¦ $18$ ¦ $27$ ¦ $45$\n| Other ¦ $12$ ¦ $18$ ¦ $30$\n| Total ¦ $30$ ¦ $45$ ¦ $75$\n\nOne book is chosen at random. What is $P(\\text{novel} \\cup \\text{English})$?",
    "opts": [
     {
      "t": "$\\dfrac{75}{75}$",
@@ -9501,7 +9501,7 @@ window.UNITS.u6={
    "id": "u6-b-s-m5",
    "type": "mcq",
    "kind": "Conclusion",
-   "stem": "The table shows how $64$ workers eat lunch.\n| ¦ Brings food ¦ Buys food ¦ Total\n| Office ¦ $14$ ¦ $26$ ¦ $40$\n| Shop ¦ $15$ ¦ $9$ ¦ $24$\n| Total ¦ $29$ ¦ $35$ ¦ $64$\nWhat does the fraction $\\dfrac{9}{64}$ show?",
+   "stem": "The table shows how $64$ workers eat lunch.\n\n| ¦ Brings food ¦ Buys food ¦ Total\n| Office ¦ $14$ ¦ $26$ ¦ $40$\n| Shop ¦ $15$ ¦ $9$ ¦ $24$\n| Total ¦ $29$ ¦ $35$ ¦ $64$\n\nWhat does the fraction $\\dfrac{9}{64}$ show?",
    "opts": [
     {
      "t": "The probability that a worker who buys food is from the shop",
@@ -10412,7 +10412,7 @@ window.UNITS.u6={
    "type": "frq",
    "level": "On-level",
    "title": "Rain and the bus",
-   "stem": "For $60$ days, Tan writes down if it rains and if the bus is late.\n| ¦ Late ¦ On time ¦ Total\n| Rain ¦ $15$ ¦ $9$ ¦ ?\n| No rain ¦ ? ¦ $30$ ¦ ?\n| Total ¦ ? ¦ ? ¦ $60$",
+   "stem": "For $60$ days, Tan writes down if it rains and if the bus is late.\n\n| ¦ Late ¦ On time ¦ Total\n| Rain ¦ $15$ ¦ $9$ ¦ ?\n| No rain ¦ ? ¦ $30$ ¦ ?\n| Total ¦ ? ¦ ? ¦ $60$",
    "parts": [
     {
      "label": "a",

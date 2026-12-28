@@ -7,7 +7,7 @@ window.UNITS.r7={
   {
    "n": 1,
    "title": "Lines on the calculator",
-   "skills": "6.01",
+   "skills": "6.03, 6.04",
    "topic": "Graphs on the calculator",
    "uses": [],
    "goal": "Graph a line on the calculator to find values, solutions and intercepts.",
@@ -570,7 +570,7 @@ window.UNITS.r7={
   {
    "n": 2,
    "title": "Parabolas on the calculator",
-   "skills": "6.02",
+   "skills": "6.05, 6.06",
    "topic": "Graphs on the calculator",
    "uses": [
     1
@@ -1076,7 +1076,7 @@ window.UNITS.r7={
   {
    "n": 3,
    "title": "Where graphs meet",
-   "skills": "6.03",
+   "skills": "6.07",
    "topic": "Graphs on the calculator",
    "uses": [
     1,
@@ -1545,7 +1545,7 @@ window.UNITS.r7={
   {
    "n": 4,
    "title": "Correlation and the regression line",
-   "skills": "6.04",
+   "skills": "6.08",
    "topic": "Linear regression",
    "uses": [],
    "goal": "Describe a scatter plot, find the correlation coefficient and the line of best fit with a calculator.",
@@ -2057,7 +2057,7 @@ window.UNITS.r7={
   {
    "n": 5,
    "title": "Reading and using a regression line",
-   "skills": "6.05",
+   "skills": "6.10, 6.11",
    "topic": "Linear regression",
    "uses": [
     4
@@ -2516,7 +2516,7 @@ window.UNITS.r7={
      "type": "frq",
      "level": "Advanced",
      "title": "Deliveries by bicycle",
-     "stem": "A shop delivers food by bicycle. The table shows the distance $x$ in kilometers and the time $y$ in minutes for $6$ deliveries.\n| $x$ ¦ $1$ ¦ $2$ ¦ $4$ ¦ $5$ ¦ $7$ ¦ $9$\n| $y$ ¦ $9$ ¦ $12$ ¦ $19$ ¦ $21$ ¦ $29$ ¦ $34$",
+     "stem": "A shop delivers food by bicycle. The table shows the distance $x$ in kilometers and the time $y$ in minutes for $6$ deliveries.\n\n| $x$ ¦ $1$ ¦ $2$ ¦ $4$ ¦ $5$ ¦ $7$ ¦ $9$\n| $y$ ¦ $9$ ¦ $12$ ¦ $19$ ¦ $21$ ¦ $29$ ¦ $34$",
      "parts": [
       {
        "label": "a",
@@ -2650,7 +2650,7 @@ window.UNITS.r7={
   {
    "n": 6,
    "title": "Residuals",
-   "skills": "6.06",
+   "skills": "6.09",
    "topic": "Linear regression",
    "uses": [
     5
@@ -3006,12 +3006,12 @@ window.UNITS.r7={
      "type": "frq",
      "level": "Advanced",
      "title": "Make a residual plot",
-     "stem": "A ball rolls down a ramp. The table shows the distance $y$ in centimeters after $x$ seconds. The line of best fit is $\\hat{y} = 14x - 14$.\n| $x$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$\n| $y$ ¦ $4$ ¦ $12$ ¦ $24$ ¦ $42$ ¦ $58$",
+     "stem": "A ball rolls down a ramp. The table shows the distance $y$ in centimeters after $x$ seconds. The line of best fit is $\\hat{y} = 14x - 14$.\n\n| $x$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$\n| $y$ ¦ $4$ ¦ $12$ ¦ $24$ ¦ $42$ ¦ $58$",
      "parts": [
       {
        "label": "a",
        "marks": 3,
-       "text": "Copy and complete the table of predicted values and residuals.\n| $x$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$\n| predicted ¦ $0$ ¦ $14$ ¦ ? ¦ ? ¦ ?\n| residual ¦ $4$ ¦ $-2$ ¦ ? ¦ ? ¦ ?",
+       "text": "Copy and complete the table of predicted values and residuals.\n\n| $x$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$\n| predicted ¦ $0$ ¦ $14$ ¦ ? ¦ ? ¦ ?\n| residual ¦ $4$ ¦ $-2$ ¦ ? ¦ ? ¦ ?",
        "sol": [
         {
          "p": "Use the line for each prediction. Then take actual minus predicted, in that order."
@@ -3127,7 +3127,7 @@ window.UNITS.r7={
   {
    "n": 7,
    "title": "Values of a piecewise function",
-   "skills": "6.07",
+   "skills": "6.01",
    "topic": "Piecewise functions",
    "uses": [],
    "goal": "Evaluate a piecewise function from its rule or its graph, and find the inputs that give an output.",
@@ -3621,7 +3621,7 @@ window.UNITS.r7={
   {
    "n": 8,
    "title": "Graph and write piecewise functions",
-   "skills": "6.08",
+   "skills": "6.01, 6.02",
    "topic": "Piecewise functions",
    "uses": [
     7
@@ -5611,7 +5611,7 @@ window.UNITS.r7={
    "type": "frq",
    "level": "Multistage",
    "title": "A coffee bar",
-   "stem": "A coffee bar records the number of hours of rain $x$ and the number of hot drinks sold $y$ on $6$ days.\n| $x$ ¦ $0$ ¦ $1$ ¦ $3$ ¦ $4$ ¦ $6$ ¦ $7$\n| $y$ ¦ $46$ ¦ $50$ ¦ $67$ ¦ $71$ ¦ $88$ ¦ $92$",
+   "stem": "A coffee bar records the number of hours of rain $x$ and the number of hot drinks sold $y$ on $6$ days.\n\n| $x$ ¦ $0$ ¦ $1$ ¦ $3$ ¦ $4$ ¦ $6$ ¦ $7$\n| $y$ ¦ $46$ ¦ $50$ ¦ $67$ ¦ $71$ ¦ $88$ ¦ $92$",
    "parts": [
     {
      "label": "a",
@@ -6951,7 +6951,7 @@ window.UNITS.r7={
    "type": "frq",
    "level": "On-level",
    "title": "Residuals of a taxi model",
-   "stem": "A line predicts the price of a taxi ride: $\\hat{y} = 7x + 40$, where $x$ is the distance in kilometers and $y$ is in baht.\n| $x$ ¦ $2$ ¦ $4$ ¦ $6$ ¦ $8$ ¦ $10$\n| $y$ ¦ $57$ ¦ $65$ ¦ $80$ ¦ $99$ ¦ $109$",
+   "stem": "A line predicts the price of a taxi ride: $\\hat{y} = 7x + 40$, where $x$ is the distance in kilometers and $y$ is in baht.\n\n| $x$ ¦ $2$ ¦ $4$ ¦ $6$ ¦ $8$ ¦ $10$\n| $y$ ¦ $57$ ¦ $65$ ¦ $80$ ¦ $99$ ¦ $109$",
    "parts": [
     {
      "label": "a",
@@ -7412,7 +7412,7 @@ window.UNITS.r7={
    "type": "frq",
    "level": "Multistage",
    "title": "Typing practice",
-   "stem": "A student practices typing. The table shows the number of weeks of practice $x$ and the speed $y$ in words per minute.\n| $x$ ¦ $5$ ¦ $8$ ¦ $10$ ¦ $12$ ¦ $15$ ¦ $18$\n| $y$ ¦ $34$ ¦ $41$ ¦ $44$ ¦ $50$ ¦ $57$ ¦ $66$",
+   "stem": "A student practices typing. The table shows the number of weeks of practice $x$ and the speed $y$ in words per minute.\n\n| $x$ ¦ $5$ ¦ $8$ ¦ $10$ ¦ $12$ ¦ $15$ ¦ $18$\n| $y$ ¦ $34$ ¦ $41$ ¦ $44$ ¦ $50$ ¦ $57$ ¦ $66$",
    "parts": [
     {
      "label": "a",

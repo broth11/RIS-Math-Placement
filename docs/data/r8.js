@@ -1855,7 +1855,7 @@ window.UNITS.r8={
       {
        "label": "b",
        "marks": 3,
-       "text": "Copy and complete the table, then find the standard deviation to $3$ significant figures.\n| $x$ ¦ $4$ ¦ $6$ ¦ $8$ ¦ $10$ ¦ $12$\n| $x - \\bar{x}$ ¦ $-4$ ¦ ? ¦ ? ¦ ? ¦ ?\n| $(x - \\bar{x})^2$ ¦ $16$ ¦ ? ¦ ? ¦ ? ¦ ?",
+       "text": "Copy and complete the table, then find the standard deviation to $3$ significant figures.\n\n| $x$ ¦ $4$ ¦ $6$ ¦ $8$ ¦ $10$ ¦ $12$\n| $x - \\bar{x}$ ¦ $-4$ ¦ ? ¦ ? ¦ ? ¦ ?\n| $(x - \\bar{x})^2$ ¦ $16$ ¦ ? ¦ ? ¦ ? ¦ ?",
        "sol": [
         {
          "p": "Work across the table row by row. Then find the mean of the last row and take the square root."
@@ -1897,7 +1897,7 @@ window.UNITS.r8={
      "type": "frq",
      "level": "On-level",
      "title": "Two machines",
-     "stem": "Two machines cut pieces of rope. Five pieces from each machine have these lengths, in centimeters.\n| Machine A ¦ $52$ ¦ $55$ ¦ $55$ ¦ $58$ ¦ $60$\n| Machine B ¦ $31$ ¦ $46$ ¦ $55$ ¦ $62$ ¦ $86$",
+     "stem": "Two machines cut pieces of rope. Five pieces from each machine have these lengths, in centimeters.\n\n| Machine A ¦ $52$ ¦ $55$ ¦ $55$ ¦ $58$ ¦ $60$\n| Machine B ¦ $31$ ¦ $46$ ¦ $55$ ¦ $62$ ¦ $86$",
      "parts": [
       {
        "label": "a",
@@ -3041,7 +3041,7 @@ window.UNITS.r8={
      "type": "frq",
      "level": "Advanced",
      "title": "Two routes to school",
-     "stem": "Mali records the time for the trip to school, in minutes, on $8$ days for each of two routes.\n| Route 1 ¦ $14$ ¦ $15$ ¦ $17$ ¦ $18$ ¦ $18$ ¦ $19$ ¦ $20$ ¦ $23$\n| Route 2 ¦ $9$ ¦ $11$ ¦ $13$ ¦ $15$ ¦ $17$ ¦ $21$ ¦ $25$ ¦ $31$",
+     "stem": "Mali records the time for the trip to school, in minutes, on $8$ days for each of two routes.\n\n| Route 1 ¦ $14$ ¦ $15$ ¦ $17$ ¦ $18$ ¦ $18$ ¦ $19$ ¦ $20$ ¦ $23$\n| Route 2 ¦ $9$ ¦ $11$ ¦ $13$ ¦ $15$ ¦ $17$ ¦ $21$ ¦ $25$ ¦ $31$",
      "parts": [
       {
        "label": "a",
@@ -4224,7 +4224,7 @@ window.UNITS.r8={
      "id": "r8-p9-m1",
      "type": "mcq",
      "kind": "First step",
-     "stem": "The table shows the number of goals in $20$ matches. How do you start to find the mean?\n| Goals ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$\n| Matches ¦ $5$ ¦ $8$ ¦ $4$ ¦ $3$",
+     "stem": "The table shows the number of goals in $20$ matches. How do you start to find the mean?\n\n| Goals ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$\n| Matches ¦ $5$ ¦ $8$ ¦ $4$ ¦ $3$",
      "opts": [
       {
        "t": "Add the frequencies and divide by $4$",
@@ -4280,7 +4280,7 @@ window.UNITS.r8={
      "id": "r8-p9-m2",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "The table shows the number of people in $30$ cars. A student says that the median is $3$, \"because $3$ is the middle number of the row\". What is the median?\n| People ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$\n| Cars ¦ $17$ ¦ $6$ ¦ $4$ ¦ $2$ ¦ $1$",
+     "stem": "The table shows the number of people in $30$ cars. A student says that the median is $3$, \"because $3$ is the middle number of the row\". What is the median?\n\n| People ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$\n| Cars ¦ $17$ ¦ $6$ ¦ $4$ ¦ $2$ ¦ $1$",
      "opts": [
       {
        "t": "$3$",
@@ -4336,7 +4336,7 @@ window.UNITS.r8={
      "id": "r8-p9-m3",
      "type": "mcq",
      "kind": "Key idea",
-     "stem": "How do you enter this table in the statistics menu of a calculator?\n| Price (baht) ¦ $20$ ¦ $25$ ¦ $30$\n| Number sold ¦ $42$ ¦ $35$ ¦ $18$",
+     "stem": "How do you enter this table in the statistics menu of a calculator?\n\n| Price (baht) ¦ $20$ ¦ $25$ ¦ $30$\n| Number sold ¦ $42$ ¦ $35$ ¦ $18$",
      "opts": [
       {
        "t": "Numbers sold in List 1 and prices in List 2 as the frequency",
@@ -4441,7 +4441,7 @@ window.UNITS.r8={
      "type": "frq",
      "level": "Basic",
      "title": "Letters in a mailbox",
-     "stem": "The table shows the number of letters that arrive on $25$ days.\n| Letters ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$\n| Days ¦ $3$ ¦ $7$ ¦ $9$ ¦ $4$ ¦ $2$",
+     "stem": "The table shows the number of letters that arrive on $25$ days.\n\n| Letters ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$\n| Days ¦ $3$ ¦ $7$ ¦ $9$ ¦ $4$ ¦ $2$",
      "parts": [
       {
        "label": "a",
@@ -4542,7 +4542,7 @@ window.UNITS.r8={
      "type": "frq",
      "level": "On-level",
      "title": "Bus passengers with bags",
-     "stem": "A driver counts the bags that each of $40$ passengers carries.\n| Bags ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$\n| Passengers ¦ $4$ ¦ $9$ ¦ $12$ ¦ $8$ ¦ $5$ ¦ $2$",
+     "stem": "A driver counts the bags that each of $40$ passengers carries.\n\n| Bags ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$\n| Passengers ¦ $4$ ¦ $9$ ¦ $12$ ¦ $8$ ¦ $5$ ¦ $2$",
      "parts": [
       {
        "label": "a",
@@ -4621,7 +4621,7 @@ window.UNITS.r8={
      "type": "frq",
      "level": "Advanced",
      "title": "An unknown frequency",
-     "stem": "The table shows the number of phone calls that $n$ people made in a day.\n| Calls ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$\n| People ¦ $6$ ¦ $k$ ¦ $8$ ¦ $5$ ¦ $3$",
+     "stem": "The table shows the number of phone calls that $n$ people made in a day.\n\n| Calls ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$\n| People ¦ $6$ ¦ $k$ ¦ $8$ ¦ $5$ ¦ $3$",
      "parts": [
       {
        "label": "a",
@@ -4852,7 +4852,7 @@ window.UNITS.r8={
      "id": "r8-p10-m3",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "| Mass (kg) ¦ $0 \\leq m < 4$ ¦ $4 \\leq m < 8$ ¦ $8 \\leq m < 12$\n| Parcels ¦ $5$ ¦ $9$ ¦ $6$\nA student writes: mean $= \\dfrac{2(5) + 6(9) + 10(6)}{3} = 41.3$ kg. What is the mistake?",
+     "stem": "| Mass (kg) ¦ $0 \\leq m < 4$ ¦ $4 \\leq m < 8$ ¦ $8 \\leq m < 12$\n| Parcels ¦ $5$ ¦ $9$ ¦ $6$\n\nA student writes: mean $= \\dfrac{2(5) + 6(9) + 10(6)}{3} = 41.3$ kg. What is the mistake?",
      "opts": [
       {
        "t": "The total should be divided by $20$ parcels, not by $3$ intervals.",
@@ -4965,7 +4965,7 @@ window.UNITS.r8={
      "type": "frq",
      "level": "Basic",
      "title": "Waiting for a table",
-     "stem": "The table shows the time that $50$ guests waited for a table at a restaurant.\n| Time (min) ¦ $0 \\leq t < 10$ ¦ $10 \\leq t < 20$ ¦ $20 \\leq t < 30$ ¦ $30 \\leq t < 40$ ¦ $40 \\leq t < 50$\n| Guests ¦ $6$ ¦ $14$ ¦ $18$ ¦ $8$ ¦ $4$",
+     "stem": "The table shows the time that $50$ guests waited for a table at a restaurant.\n\n| Time (min) ¦ $0 \\leq t < 10$ ¦ $10 \\leq t < 20$ ¦ $20 \\leq t < 30$ ¦ $30 \\leq t < 40$ ¦ $40 \\leq t < 50$\n| Guests ¦ $6$ ¦ $14$ ¦ $18$ ¦ $8$ ¦ $4$",
      "parts": [
       {
        "label": "a",
@@ -5161,7 +5161,7 @@ window.UNITS.r8={
      "type": "frq",
      "level": "Advanced",
      "title": "A target for the mean",
-     "stem": "The table shows the distances that $30$ people swam in a week. One frequency is not known.\n| Distance (km) ¦ $0 \\leq d < 2$ ¦ $2 \\leq d < 4$ ¦ $4 \\leq d < 6$ ¦ $6 \\leq d < 8$\n| People ¦ $5$ ¦ $a$ ¦ $b$ ¦ $4$",
+     "stem": "The table shows the distances that $30$ people swam in a week. One frequency is not known.\n\n| Distance (km) ¦ $0 \\leq d < 2$ ¦ $2 \\leq d < 4$ ¦ $4 \\leq d < 6$ ¦ $6 \\leq d < 8$\n| People ¦ $5$ ¦ $a$ ¦ $b$ ¦ $4$",
      "parts": [
       {
        "label": "a",
@@ -5404,7 +5404,7 @@ window.UNITS.r8={
      "id": "r8-p11-m3",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "The table shows how long $24$ batteries lasted. A student plots the first point at $(15, 5)$. Where should it be?\n| Life (h) ¦ $10 \\leq x < 20$ ¦ $20 \\leq x < 30$ ¦ $30 \\leq x < 40$\n| Batteries ¦ $5$ ¦ $11$ ¦ $8$",
+     "stem": "The table shows how long $24$ batteries lasted. A student plots the first point at $(15, 5)$. Where should it be?\n\n| Life (h) ¦ $10 \\leq x < 20$ ¦ $20 \\leq x < 30$ ¦ $30 \\leq x < 40$\n| Batteries ¦ $5$ ¦ $11$ ¦ $8$",
      "opts": [
       {
        "t": "$(20, 5)$",
@@ -5513,7 +5513,7 @@ window.UNITS.r8={
      "type": "frq",
      "level": "Basic",
      "title": "Time on homework",
-     "stem": "The table shows the time that $40$ students spent on homework.\n| Time (min) ¦ $0 \\leq t < 20$ ¦ $20 \\leq t < 40$ ¦ $40 \\leq t < 60$ ¦ $60 \\leq t < 80$ ¦ $80 \\leq t < 100$\n| Students ¦ $4$ ¦ $10$ ¦ $14$ ¦ $8$ ¦ $4$",
+     "stem": "The table shows the time that $40$ students spent on homework.\n\n| Time (min) ¦ $0 \\leq t < 20$ ¦ $20 \\leq t < 40$ ¦ $40 \\leq t < 60$ ¦ $60 \\leq t < 80$ ¦ $80 \\leq t < 100$\n| Students ¦ $4$ ¦ $10$ ¦ $14$ ¦ $8$ ¦ $4$",
      "parts": [
       {
        "label": "a",
@@ -5732,7 +5732,7 @@ window.UNITS.r8={
      "type": "frq",
      "level": "Advanced",
      "title": "From the graph back to the table",
-     "stem": "The cumulative frequencies for the ages of $80$ people at a concert are shown.\n| Age less than ¦ $20$ ¦ $30$ ¦ $40$ ¦ $50$ ¦ $60$\n| Cumulative frequency ¦ $12$ ¦ $40$ ¦ $62$ ¦ $74$ ¦ $80$\nNobody is younger than $10$.",
+     "stem": "The cumulative frequencies for the ages of $80$ people at a concert are shown.\n\n| Age less than ¦ $20$ ¦ $30$ ¦ $40$ ¦ $50$ ¦ $60$\n| Cumulative frequency ¦ $12$ ¦ $40$ ¦ $62$ ¦ $74$ ¦ $80$\n\nNobody is younger than $10$.",
      "parts": [
       {
        "label": "a",
@@ -6177,7 +6177,7 @@ window.UNITS.r8={
    "id": "r8-a-s-m6",
    "type": "mcq",
    "kind": "Conclusion",
-   "stem": "The box plots show the marks of two classes.\n\n[[boxplot 0 50 10 | 8 20 26 38 48 | Class P | 14 24 30 34 42 | Class Q | xl Marks]]\nWhich class is more consistent?",
+   "stem": "The box plots show the marks of two classes.\n\n[[boxplot 0 50 10 | 8 20 26 38 48 | Class P | 14 24 30 34 42 | Class Q | xl Marks]]\n\nWhich class is more consistent?",
    "opts": [
     {
      "t": "Class P, because its box is wider",
@@ -6345,7 +6345,7 @@ window.UNITS.r8={
    "id": "r8-a-s-m9",
    "type": "mcq",
    "kind": "Common mistake",
-   "stem": "| Rooms ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$\n| Homes ¦ $6$ ¦ $10$ ¦ $3$ ¦ $1$\nA student says that the mean number of rooms is $\\dfrac{2 + 3 + 4 + 5}{4} = 3.5$. What is the mean?",
+   "stem": "| Rooms ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$\n| Homes ¦ $6$ ¦ $10$ ¦ $3$ ¦ $1$\n\nA student says that the mean number of rooms is $\\dfrac{2 + 3 + 4 + 5}{4} = 3.5$. What is the mean?",
    "opts": [
     {
      "t": "$3.5$",
@@ -6840,7 +6840,7 @@ window.UNITS.r8={
    "type": "frq",
    "level": "On-level",
    "title": "Two runners",
-   "stem": "Two runners train for a race. Their times for the same distance on six days, in minutes, are shown.\n| Dao ¦ $20$ ¦ $22$ ¦ $25$ ¦ $25$ ¦ $28$ ¦ $30$\n| Ken ¦ $24$ ¦ $25$ ¦ $25$ ¦ $25$ ¦ $25$ ¦ $26$",
+   "stem": "Two runners train for a race. Their times for the same distance on six days, in minutes, are shown.\n\n| Dao ¦ $20$ ¦ $22$ ¦ $25$ ¦ $25$ ¦ $28$ ¦ $30$\n| Ken ¦ $24$ ¦ $25$ ¦ $25$ ¦ $25$ ¦ $25$ ¦ $26$",
    "parts": [
     {
      "label": "a",
@@ -7379,7 +7379,7 @@ window.UNITS.r8={
    "type": "frq",
    "level": "On-level",
    "title": "Eggs in a nest",
-   "stem": "The table shows the number of eggs in $24$ nests.\n| Eggs ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$\n| Nests ¦ $2$ ¦ $6$ ¦ $9$ ¦ $5$ ¦ $2$",
+   "stem": "The table shows the number of eggs in $24$ nests.\n\n| Eggs ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$\n| Nests ¦ $2$ ¦ $6$ ¦ $9$ ¦ $5$ ¦ $2$",
    "parts": [
     {
      "label": "a",
@@ -7492,7 +7492,7 @@ window.UNITS.r8={
    "type": "frq",
    "level": "On-level",
    "title": "Speeds on a road",
-   "stem": "The speeds of $50$ cars are measured.\n| Speed (km/h) ¦ $40 \\leq v < 50$ ¦ $50 \\leq v < 60$ ¦ $60 \\leq v < 70$ ¦ $70 \\leq v < 80$ ¦ $80 \\leq v < 90$\n| Cars ¦ $4$ ¦ $10$ ¦ $16$ ¦ $14$ ¦ $6$",
+   "stem": "The speeds of $50$ cars are measured.\n\n| Speed (km/h) ¦ $40 \\leq v < 50$ ¦ $50 \\leq v < 60$ ¦ $60 \\leq v < 70$ ¦ $70 \\leq v < 80$ ¦ $80 \\leq v < 90$\n| Cars ¦ $4$ ¦ $10$ ¦ $16$ ¦ $14$ ¦ $6$",
    "parts": [
     {
      "label": "a",
@@ -8025,7 +8025,7 @@ window.UNITS.r8={
    "type": "frq",
    "level": "Multistage",
    "title": "Journeys to work",
-   "stem": "The table shows the journey times of $80$ workers.\n| Time (min) ¦ $0 \\leq t < 15$ ¦ $15 \\leq t < 30$ ¦ $30 \\leq t < 45$ ¦ $45 \\leq t < 60$ ¦ $60 \\leq t < 75$\n| Workers ¦ $16$ ¦ $28$ ¦ $20$ ¦ $12$ ¦ $4$",
+   "stem": "The table shows the journey times of $80$ workers.\n\n| Time (min) ¦ $0 \\leq t < 15$ ¦ $15 \\leq t < 30$ ¦ $30 \\leq t < 45$ ¦ $45 \\leq t < 60$ ¦ $60 \\leq t < 75$\n| Workers ¦ $16$ ¦ $28$ ¦ $20$ ¦ $12$ ¦ $4$",
    "parts": [
     {
      "label": "a",
@@ -9731,7 +9731,7 @@ window.UNITS.r8={
    "type": "frq",
    "level": "On-level",
    "title": "Late trains",
-   "stem": "A station writes down how many trains are late each day for $30$ days.\n| Late trains ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$\n| Days ¦ $7$ ¦ $10$ ¦ $8$ ¦ $4$ ¦ $1$",
+   "stem": "A station writes down how many trains are late each day for $30$ days.\n\n| Late trains ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$\n| Days ¦ $7$ ¦ $10$ ¦ $8$ ¦ $4$ ¦ $1$",
    "parts": [
     {
      "label": "a",
@@ -9962,7 +9962,7 @@ window.UNITS.r8={
    "type": "frq",
    "level": "On-level",
    "title": "Points in a game",
-   "stem": "The table shows the points of $100$ players.\n| Points ¦ $0 \\leq p < 20$ ¦ $20 \\leq p < 40$ ¦ $40 \\leq p < 60$ ¦ $60 \\leq p < 80$ ¦ $80 \\leq p < 100$\n| Players ¦ $10$ ¦ $25$ ¦ $35$ ¦ $20$ ¦ $10$",
+   "stem": "The table shows the points of $100$ players.\n\n| Points ¦ $0 \\leq p < 20$ ¦ $20 \\leq p < 40$ ¦ $40 \\leq p < 60$ ¦ $60 \\leq p < 80$ ¦ $80 \\leq p < 100$\n| Players ¦ $10$ ¦ $25$ ¦ $35$ ¦ $20$ ¦ $10$",
    "parts": [
     {
      "label": "a",
@@ -10389,7 +10389,7 @@ window.UNITS.r8={
    "type": "frq",
    "level": "Multistage",
    "title": "Water used by homes",
-   "stem": "A town records the water used in one week by $100$ homes.\n| Water (m³) ¦ $0 \\leq w < 2$ ¦ $2 \\leq w < 4$ ¦ $4 \\leq w < 6$ ¦ $6 \\leq w < 8$ ¦ $8 \\leq w < 10$\n| Homes ¦ $12$ ¦ $30$ ¦ $k$ ¦ $16$ ¦ $6$",
+   "stem": "A town records the water used in one week by $100$ homes.\n\n| Water (m³) ¦ $0 \\leq w < 2$ ¦ $2 \\leq w < 4$ ¦ $4 \\leq w < 6$ ¦ $6 \\leq w < 8$ ¦ $8 \\leq w < 10$\n| Homes ¦ $12$ ¦ $30$ ¦ $k$ ¦ $16$ ¦ $6$",
    "parts": [
     {
      "label": "a",
