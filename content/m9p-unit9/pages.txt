@@ -1,0 +1,271 @@
+@@page 1 | The counting principle | 9.01 | | Counting | C
+Multiply the number of choices at each step to count all the results.
+@@take m7-unit10 1: m1 m2
+@@take aps-unit5 7: m2
+@@take m7-unit10 1: f1 f2
+@@frq Advanced | Choosing a uniform
+A school uniform shop sells $4$ shirts, $3$ skirts, $2$ pairs of trousers and $2$ jackets.
+(a) [2] An outfit is one shirt, one jacket, and either a skirt or a pair of trousers. How many outfits are possible?
+~plan A student wears a skirt or trousers, not both. Count the choices for that part first.
+>> $3 + 2 = 5$ || A skirt or a pair of trousers. || M1
+~rule Addition principle | $3$ ways or $2$ ways
+>> $4 \times 5 \times 2 = 40$ || Shirts, then the lower part, then jackets. || A1
+~rule Multiplication principle | $4$, $5$ and $2$ ways
+~check With a skirt there are $4 \times 3 \times 2 = 24$ outfits, and with trousers $4 \times 2 \times 2 = 16$. Together that is $40$.
+= $40$ outfits
+?? 4*3*2+4*2*2==40
+(b) [2] A student may also choose to wear no jacket. How many outfits are possible now?
+~plan "No jacket" is one more choice at the jacket step.
+>> $2 + 1 = 3$ || Two jackets, or none. || M1
+>> $4 \times 5 \times 3 = 60$ || Multiply again with $3$ choices in the last step. || A1
+~rule Multiplication principle | $4$, $5$ and $3$ ways
+~check There are $4 \times 5 = 20$ outfits with no jacket, and $40 + 20 = 60$.
+= $60$ outfits
+?? 4*5*3==60 and 40+20==60
+(c) [2] The shop adds more shirts. Now there are $90$ outfits, still with the choice of no jacket. How many shirts are there?
+~plan Only the number of shirts has changed. The other steps still give $5 \times 3$ choices.
+>> $\text{shirts} \times 15 = 90$ || Multiply the other two steps: $5 \times 3 = 15$. || M1
+~rule Multiplication principle | $15$ outfits for each shirt
+>> $\dfrac{90}{15} = 6$ shirts || Divide by $15$. || A1
+~check $6$ shirts, $5$ lower parts and $3$ jacket choices give $6 \times 5 \times 3 = 90$ outfits.
+= $6$ shirts
+?? 6*5*3==90
+
+@@page 2 | Permutations | 9.02 | 1 | Counting | C
+Count arrangements, where a change of order gives a new result.
+@@take aps-unit5 7: m1 m3
+@@mcq Exam style
+What is the value of ${}_{7}P_{3}$?
+* $210$ :: $7 \times 6 \times 5$, three factors.
+- $35$ :: Dividing by $3!$ counts groups, not arrangements. ::: Found ${}_{7}C_{3}$.
+- $343$ :: The choices go down by one each time. ::: Used $7 \times 7 \times 7$.
+- $840$ :: Only three factors are needed. ::: Used $7 \times 6 \times 5 \times 4$.
+~plan ${}_{7}P_{3}$ counts the ways to put $3$ of $7$ things in order. There is one choice fewer each time.
+>> $7 \times 6 \times 5 = 210$ || Start at $7$ and write $3$ factors.
+~rule Permutations formula | $n = 7$, $r = 3$
+~check With factorials, $\dfrac{7!}{4!} = \dfrac{5040}{24} = 210$.
+?? perm(7,3)==210 and R(5040,24)==210
+@@take aps-unit5 7: f1 f2
+@@frq Advanced | A stage order
+Five singers, Ann, Bo, Chai, Dew and Earn, sing one after another.
+(a) [2] How many orders are possible?
+~plan All five are arranged, so the choices go down from $5$ to $1$.
+>> $5 \times 4 \times 3 \times 2 \times 1$ || One singer fewer for each next place. || M1
+~rule Factorial | $n = 5$
+>> $= 120$ || Multiply. || A1
+~check Each of the $5$ singers can be first, with $24$ orders for the rest: $5 \times 24 = 120$.
+= $120$ orders
+?? factorial(5)==120
+(b) [2] In how many orders does Ann sing first?
+~plan One place is fixed. Arrange only the other four singers.
+>> $1 \times 4 \times 3 \times 2 \times 1$ || Ann takes the first place. || M1
+~rule Multiplication principle | one choice for the first place
+>> $= 24$ || Multiply. || A1
+~check Each singer is first equally often, and $\dfrac{120}{5} = 24$.
+= $24$ orders
+?? factorial(4)==24
+(c) [3] In how many orders do Bo and Chai sing first and last, in either order?
+~plan Fill the two special places first, and then the three places in the middle.
+>> $2$ ways to place Bo and Chai || Bo first and Chai last, or the other way round. || M1
+>> $3 \times 2 \times 1 = 6$ ways for the middle || Arrange Ann, Dew and Earn. || M1
+~rule Factorial | $n = 3$
+>> $2 \times 6 = 12$ || Every choice for the ends goes with every choice for the middle. || A1
+~rule Multiplication principle | $2$ ways, then $6$ ways
+~check The ends can be filled in $5 \times 4 = 20$ ways, all equally common, and $2$ of them are right: $\dfrac{2}{20} \times 120 = 12$.
+= $12$ orders
+?? 2*6==12 and R(2,20)*120==12
+
+@@page 3 | Combinations | 9.03 | 2 | Counting | C
+Count groups, where the order does not matter.
+@@take aps-unit5 8: m2 m3
+@@mcq Exam style
+What is the value of ${}_{8}C_{3}$?
+* $56$ :: $\dfrac{8 \times 7 \times 6}{3 \times 2 \times 1}$.
+- $336$ :: This counts every order of the same group. ::: Found ${}_{8}P_{3}$ and did not divide by $3!$.
+- $24$ :: The choices are $8$, $7$ and $6$, not $8$ and $3$. ::: Multiplied $8 \times 3$.
+- $112$ :: Divide by $3 \times 2 \times 1 = 6$, not by $3$. ::: Divided by $3$ in place of $3!$.
+~plan A combination counts groups. Count the arrangements first, then divide by the number of orders of one group.
+>> ${}_{8}P_{3} = 8 \times 7 \times 6 = 336$ || Three places in order.
+~rule Permutations formula | $n = 8$, $r = 3$
+>> $\dfrac{336}{3 \times 2 \times 1} = 56$ || Each group of $3$ has $6$ orders.
+~rule Combinations formula | $n = 8$, $r = 3$
+~check Choosing $3$ to take is the same as choosing $5$ to leave, and ${}_{8}C_{5} = 56$ too.
+?? binomial(8,3)==56 and binomial(8,5)==56 and perm(8,3)==336
+@@take aps-unit5 8: f1 f3
+@@frq Advanced | Choosing from two shelves
+A library shelf has $6$ novels and $5$ comics. Pim borrows $4$ books.
+(a) [2] How many groups of $4$ books are possible?
+~plan The order in which the books are taken does not matter. There are $11$ books in total.
+>> ${}_{11}C_{4} = \dfrac{11 \times 10 \times 9 \times 8}{4 \times 3 \times 2 \times 1}$ || Choose $4$ from $11$. || M1
+~rule Combinations formula | $n = 11$, $r = 4$
+>> $= 330$ || Work it out. || A1
+~check The arrangements are $7920$, with $24$ orders for each group, and $\dfrac{7920}{24} = 330$.
+= $330$ groups
+?? binomial(11,4)==330 and perm(11,4)==7920
+(b) [3] How many of these groups have $2$ novels and $2$ comics?
+~plan Choose the novels, then choose the comics. Both choices are made, so multiply.
+>> ${}_{6}C_{2} = 15$ || Two of the six novels. || M1
+~rule Combinations formula | $n = 6$, $r = 2$
+>> ${}_{5}C_{2} = 10$ || Two of the five comics. || M1
+~rule Combinations formula | $n = 5$, $r = 2$
+>> $15 \times 10 = 150$ || Every pair of novels goes with every pair of comics. || A1
+~rule Multiplication principle | $15$ ways, then $10$ ways
+~check With $4$, $3$, $1$ or $0$ novels there are $15 + 100 + 60 + 5 = 180$ groups, and $150 + 180 = 330$, the count from (a).
+= $150$ groups
+?? binomial(6,4)+binomial(6,3)*5+150+6*binomial(5,3)+binomial(5,4)==330
+
+@@page 4 | Sample spaces and probability | 9.04, 9.05, 9.06 | | Probability | C
+List the equally likely outcomes, and write a probability as a fraction, a decimal or a percent.
+@@take m9r-unit9 4: m1 m3
+@@mcq Exam style
+A box has $40$ raffle tickets, and $14$ of them win a prize. One ticket is taken at random. What is the probability that it wins, as a percent?
+* $35\%$ :: $\dfrac{14}{40} = 0.35$.
+- $14\%$ :: This would be right for $100$ tickets. ::: Read the count as a percent.
+- $65\%$ :: This is the probability of no prize. ::: Found the opposite event.
+- $54\%$ :: Compare the winning tickets with all the tickets, not with the losing ones. ::: Used $\dfrac{14}{26}$.
+~plan Divide the winning tickets by all the tickets, then change the decimal to a percent.
+>> $\dfrac{14}{40} = 0.35$ || $14$ of the $40$ outcomes win.
+~rule Equally likely outcomes | $14$ of $40$
+>> $0.35 = 35\%$ || Multiply by $100$.
+~rule Percent as a decimal | $p = 35$
+~check $10\%$ of $40$ is $4$ tickets, so $35\%$ is $4 + 4 + 4 + 2 = 14$ tickets.
+?? R(14,40)==R(35,100)
+@@take m9r-unit9 4: f1 f2
+@@take m7-unit10 2: f3
+
+@@page 5 | The addition rule | 9.08, 9.09 | 4 | Probability | C
+Find the probability of "A or B", and take away the overlap when both can happen.
+@@take m9r-unit9 5: m1 m3
+@@take m10r-unit8 8: m4
+@@take m9r-unit9 5: f1 f2
+@@frq Advanced | Work back to the overlap
+At a sports day, $60\%$ of the students run, $45\%$ swim, and $15\%$ do neither. One student is chosen at random.
+(a) [1] Find the probability that the student does at least one of the two sports.
+~plan "At least one" is the opposite of "neither".
+>> $1 - 0.15 = 0.85$ || Write $15\%$ as $0.15$ and subtract. || A1
+~rule Complement rule | $P(\text{neither}) = 0.15$
+~check $85\%$ and $15\%$ make $100\%$.
+= $0.85$
+?? R(100-15,100)==R(85,100)
+(b) [2] Find the probability that the student does both.
+~plan You know $P(\text{run})$, $P(\text{swim})$ and $P(\text{run or swim})$. Put them into the rule and solve for the overlap.
+>> $0.85 = 0.6 + 0.45 - P(\text{both})$ || Substitute the three known values. || M1
+~rule General addition rule | $P(A) = 0.6$, $P(B) = 0.45$, $P(A \text{ or } B) = 0.85$
+>> $P(\text{both}) = 1.05 - 0.85 = 0.2$ || Subtract to find the overlap. || A1
+~check Of $100$ students, $40$ only run, $25$ only swim, $20$ do both and $15$ do neither. The sum is $100$.
+= $0.2$
+?? R(105,100)-R(85,100)==R(2,10) and 40+25+20+15==100
+(c) [2] Find the probability that the student does exactly one of the two sports.
+~plan Take the students who do both out of the group that does at least one.
+>> $0.85 - 0.2$ || At least one, but not both. || M1
+>> $= 0.65$ || Subtract. || A1
+~check Only running is $0.4$ and only swimming is $0.25$, and $0.4 + 0.25 = 0.65$.
+~rule Addition of exclusive events | $0.4$ and $0.25$
+= $0.65$
+?? R(85,100)-R(20,100)==R(65,100)
+
+@@page 6 | Independent events | 9.08, 9.10 | 4 | More than one event | C
+Multiply the probabilities when one event does not change the chance of the other.
+@@mcq Key idea
+Which two events are independent?
+* A coin shows heads, and a die shows $6$. :: The coin does not change the die.
+- It rains today, and the football field is wet today. :: Rain makes a wet field more likely. ::: Did not see that one event changes the other.
+- The first card from a pile is red and stays out, and the second card is red. :: After a red card, fewer red cards are left. ::: Forgot that the pile changes.
+- A student studies for a test, and the student passes it. :: Studying changes the chance of passing. ::: Did not see that one event changes the other.
+~plan Ask this for each pair: does the first event change the chance of the second one?
+>> $P(6) = \dfrac16$ after heads, and $\dfrac16$ after tails || The chance stays the same, so the events are independent.
+~rule Multiplication of independent events | $\dfrac12 \times \dfrac16 = \dfrac{1}{12}$
+~check There are $2 \times 6 = 12$ equally likely outcomes, and only one of them is "heads and $6$".
+?? R(1,2)*R(1,6)==R(1,12)
+@@take m9r-unit9 6: m2 m3 f1 f2
+@@frq Advanced | Two school buses
+On a school day, Bus 1 is on time with probability $0.9$ and Bus 2 is on time with probability $0.8$. The buses are independent.
+(a) [2] Find the probability that both buses are on time.
+~plan "Both" means that one event happens and the other one happens too. The buses are independent, so multiply.
+>> $0.9 \times 0.8$ || Bus 1 and Bus 2. || M1
+~rule Multiplication of independent events | $0.9$ and $0.8$
+>> $= 0.72$ || Multiply. || A1
+~check The answer must be smaller than $0.8$, because two things have to go right.
+= $0.72$
+?? R(9,10)*R(8,10)==R(72,100)
+(b) [3] Find the probability that exactly one bus is on time.
+~plan There are two ways: only Bus 1 is on time, or only Bus 2 is on time. Find each one and add.
+>> $0.9 \times 0.2 = 0.18$ || Bus 1 on time, Bus 2 late. || M1
+~rule Multiplication of independent events | $P(\text{Bus 2 late}) = 1 - 0.8$
+>> $0.1 \times 0.8 = 0.08$ || Bus 1 late, Bus 2 on time. || M1
+~rule Multiplication of independent events | $P(\text{Bus 1 late}) = 1 - 0.9$
+>> $0.18 + 0.08 = 0.26$ || The two cases cannot happen together. || A1
+~rule Addition of exclusive events | $0.18$ and $0.08$
+~check Both late has probability $0.1 \times 0.2 = 0.02$, and $0.72 + 0.26 + 0.02 = 1$.
+= $0.26$
+?? R(18,100)+R(8,100)==R(26,100) and R(72+26+2,100)==1
+(c) [1] In one month both buses are on time on $20$ of $25$ days. Is this more or less than the model says?
+~plan Compare the share of the days with the probability from part (a).
+>> $\dfrac{20}{25} = 0.8$, more than $0.72$ || Write the count as a decimal. || A1
+~rule Experimental probability | $20$ of $25$ days
+~check The model expects $25 \times 0.72 = 18$ days, and $20$ is $2$ more.
+= More: $0.8$ is greater than $0.72$
+?? R(20,25)==R(8,10) and 25*R(72,100)==18
+
+@@page 7 | Tree diagrams | 9.07 | 6 | More than one event | C
+Multiply along a path, then add the paths that fit the question.
+@@take m9r-unit9 7: m1 m2 m4 f1 f2
+@@frq Advanced | Two shots
+A basketball player takes two shots. The first shot goes in with probability $0.6$. After a hit, the second shot goes in with probability $0.7$. After a miss, it goes in with probability $0.5$.
+(a) [2] Draw a tree diagram.
+~plan The first shot gives the first two branches. The second probability depends on the first shot, so the two pairs are different.
+>> miss first: $1 - 0.6 = 0.4$ || The two first branches add to $1$. || M1
+~rule Complement rule | $P(\text{hit}) = 0.6$
+>> [[tree Hit 0.6 > Hit 0.7, Miss 0.3 | Miss 0.4 > Hit 0.5, Miss 0.5]] || Fill in each second pair so that it adds to $1$. || A1
+~check $0.7 + 0.3 = 1$ and $0.5 + 0.5 = 1$, as needed.
+= A tree with $0.6, 0.4$, then $0.7, 0.3$ and $0.5, 0.5$
+?? R(6,10)+R(4,10)==1
+(b) [3] Find the probability that exactly one shot goes in.
+~plan Two paths fit: hit then miss, and miss then hit.
+>> $0.6 \times 0.3 = 0.18$ || Hit, then miss. || M1
+>> $0.4 \times 0.5 = 0.2$ || Miss, then hit. || M1
+>> $0.18 + 0.2 = 0.38$ || Add the two paths. || A1
+~rule Paths of a tree diagram | $0.18$ and $0.2$
+~check Two hits have probability $0.42$ and two misses $0.2$. All four paths give $0.42 + 0.38 + 0.2 = 1$.
+= $0.38$
+?? R(18,100)+R(20,100)==R(38,100) and R(42+38+20,100)==1
+(c) [2] Find the probability that at least one shot goes in.
+~plan The only path that does not fit is "miss, then miss". Use the opposite event.
+>> $0.4 \times 0.5 = 0.2$ || The path with two misses. || M1
+~rule Paths of a tree diagram | miss, then miss
+>> $1 - 0.2 = 0.8$ || Subtract from $1$. || A1
+~rule Complement rule | $P(\text{two misses}) = 0.2$
+~check Two hits and exactly one hit give $0.42 + 0.38 = 0.8$.
+= $0.8$
+?? R(42+38,100)==R(8,10)
+
+@@page 8 | Conditional probability | 9.11 | 4 7 | More than one event | C
+Find a probability when you already know that something happened.
+@@take m9r-unit9 8: m1 m3 m4 f1 f2
+@@frq Advanced | Lunch and a drink
+At a school lunch, $50$ students are asked if they buy rice and if they buy a drink. $30$ buy rice, $24$ buy a drink and $18$ buy both.
+(a) [3] Draw a Venn diagram.
+~plan Start with the overlap. Those students are inside both groups, so take them away from each group.
+~skip rule: only subtraction is needed
+>> rice only: $30 - 18 = 12$ || Take away the students who buy both. || M1
+>> drink only: $24 - 18 = 6$ || Do the same for the drinks. || M1
+>> [[venn Rice Drink | 12 | 18 | 6 | 14]] || Outside: $50 - 12 - 18 - 6 = 14$. || A1
+~check The four regions add to $50$: $12 + 18 + 6 + 14$.
+= Regions $12$, $18$, $6$ and $14$
+?? 12+18+6+14==50
+(b) [2] A student buys rice. Find the probability that this student also buys a drink.
+~plan We know that the student buys rice, so look only at the $30$ rice buyers.
+>> $\dfrac{18}{30}$ || $18$ of the $30$ rice buyers also buy a drink. || M1
+~rule Conditional probability | $n(\text{both}) = 18$, $n(\text{rice}) = 30$
+>> $= 0.6$ || Divide $18$ by $30$. || A1
+~check With probabilities: $\dfrac{18}{50} \div \dfrac{30}{50} = 0.36 \div 0.6 = 0.6$.
+= $0.6$
+?? R(18,30)==R(6,10)
+(c) [2] Find $P(\text{rice} \mid \text{drink})$, and explain why it is not the same as the answer to (b).
+~plan Now the known fact is the drink. The group we look at changes.
+>> $\dfrac{18}{24} = 0.75$ || $18$ of the $24$ drink buyers have rice. || A1
+~rule Conditional probability | $n(\text{both}) = 18$, $n(\text{drink}) = 24$
+>> The group is different: $24$ drink buyers, not $30$ rice buyers || The top number is the same, but the bottom number changes. || R1
+~check $24$ is smaller than $30$, so the same $18$ students are a larger share.
+= $0.75$; it is a share of a different group
+?? R(18,24)==R(75,100)

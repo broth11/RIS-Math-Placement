@@ -1,0 +1,220 @@
+@@page 1 | Writing and graphing inequalities | 2.01, 2.02, 2.03 | | Linear inequalities | C
+Change between words, symbols and a number line.
+@@take m8a-unit3 1: m1 m2 m3 f1 f2 f3
+
+@@page 2 | One-step inequalities | 2.04, 2.06 | 1, b1.1 | Linear inequalities | C
+Solve as you would an equation, and reverse the sign when you multiply or divide by a negative number.
+@@take m8a-unit3 2: m3
+@@take m8a-unit3 3: m1 m3
+@@take m8a-unit3 2: f1
+@@frq On-level | Watch the sign
+Solve each inequality and graph the solution.
+(a) [3] $-7x \le 28$
+~plan $x$ is multiplied by a negative number, so the sign will turn when you undo it.
+>> $x \ge \dfrac{28}{-7}$ || Divide both sides by $-7$ and reverse the sign. || M1
+~rule Multiplying by a negative number | $c = -7$
+>> $x \ge -4$ || Work out the quotient. || A1
+>> [[nl -8 4 1 | [-4,oo)]] || Draw a closed circle at $-4$ and shade to the right. || A1
+~rule Circles on a number line | $\ge$ includes $-4$
+~check $x = 0$ is in the shaded part, and $-7(0) = 0 \le 28$ is true.
+= $x \ge -4$
+?? -7*0<=28 and -7*-4==28
+(b) [3] $\dfrac{x}{-3} < 2$
+~plan $x$ is divided by $-3$, so multiply by $-3$ to undo it.
+>> $x > 2 \times (-3)$ || Multiply both sides by $-3$ and reverse the sign. || M1
+~rule Multiplying by a negative number | $c = -3$
+>> $x > -6$ || Work out the product. || A1
+>> [[nl -10 4 2 | (-6,oo)]] || Draw an open circle at $-6$ and shade to the right. || A1
+~rule Circles on a number line | $>$ leaves out $-6$
+~check Try $x = -9$, outside the shaded part: $\dfrac{-9}{-3} = 3$, which is not less than $2$. It should fail, and it does.
+= $x > -6$
+?? R(-9,-3)==3
+@@take m8a-unit3 b: f3=Advanced
+
+@@page 3 | Multi-step inequalities | 2.07 | 2, b1.2 | Linear inequalities | C
+Expand, collect and solve, then graph the solution.
+@@take m8a-unit3 4: m1 m2 m3 f1
+@@take m9r-unit1 a: f8
+@@frq Advanced | Integers that work
+(a) [4] Solve $4(x - 3) - 9x > 13$ and graph the solution.
+~plan Simplify the left side first. The number of $x$ will be negative, so expect to reverse the sign.
+>> $4x - 12 - 9x > 13$ || Expand the bracket. || M1
+~rule Distributive property | $4(x - 3) = 4x - 12$
+>> $-5x > 25$ || Collect the $x$-terms and add $12$ to both sides. || M1
+~rule Like terms | $4x - 9x = -5x$
+>> $x < -5$ || Divide both sides by $-5$ and reverse the sign. || A1
+~rule Multiplying by a negative number | $c = -5$
+>> [[nl -12 2 2 | (-oo,-5)]] || Draw an open circle at $-5$ and shade to the left. || A1
+~rule Circles on a number line | $<$ leaves out $-5$
+~check Try $x = -6$: $4(-9) + 54 = 18$, and $18 > 13$ is true.
+= $x < -5$
+?? 4*(-6-3)+54==18
+(b) [1] Write the greatest integer that is a solution.
+~plan The solution stops just below $-5$, so look at the integers to the left of it.
+>> $-6$ || Choose the first integer that is less than $-5$. || A1
+~rule Circles on a number line | $-5$ is not included
+~check $-6 < -5$ is true. The next integer up, $-5$, is the end that is left out.
+= $-6$
+(c) [2] Find the values of $x$ for which $3x + 7 \le 1$ and explain whether every solution of part (a) is one of them.
+~plan Solve this inequality too, then compare the two sets on a number line.
+>> $3x \le -6$, so $x \le -2$ || Subtract $7$ from both sides, then divide by $3$. || M1
+~rule Multiplying by a positive number | dividing by $3$ keeps the sign
+>> Yes: a number less than $-5$ is also less than $-2$ || Compare the two sets. || R1
+~check $-6$ is a solution of (a), and $3(-6) + 7 = -11 \le 1$.
+= $x \le -2$; yes, every number below $-5$ is also below $-2$
+?? 3*-2+7==1
+
+@@page 4 | Real-life problems with inequalities | 2.05, 2.08 | 3, b1.4 | Linear inequalities | C
+Write an inequality for a limit, solve it, and round to an answer that makes sense.
+@@take unit1 7: m4
+@@mcq Conclusion
+A van can carry at most $900$ kg. The inequality $75n \le 900 - 60$ gives $n \le 11.2$, where $n$ is the number of boxes. How many boxes can it carry?
+* At most $11$ :: A twelfth box would break the limit, so round down.
+- Exactly $11.2$ :: You cannot load part of a box. ::: Forgot that $n$ counts whole boxes.
+- At least $12$ :: $12$ boxes are too heavy: $75 \times 12 = 900$ before the other $60$ kg. ::: Rounded up although the limit is a maximum.
+- At most $12$ :: Rounding up goes over the limit. ::: Used the usual rounding rule or rounded up.
+~plan $n$ counts boxes, so it is a whole number. The word "most" says which way to round.
+>> $n \le 11.2$ || Read the solution. Every allowed number is $11.2$ or less.
+~rule Rounding to suit the context | items that fit inside a limit
+>> $n = 11$ is the greatest whole number allowed || Round down.
+~check $75 \times 11 + 60 = 885 \le 900$, but $75 \times 12 + 60 = 960 > 900$.
+?? 75*11+60==885 and 75*12+60==960
+@@mcq Key idea
+Pim has $800$ baht and spends $45$ baht each day on lunch. She wants to have at least $200$ baht left. Which inequality fits, where $d$ is the number of days?
+* $800 - 45d \ge 200$ :: The money left must be $200$ baht or more.
+- $800 - 45d \le 200$ :: This says that she has $200$ baht or less. ::: Read "at least" as less than or equal to.
+- $45d \ge 200$ :: This is about the money spent, not the money left. ::: Left out the starting amount.
+- $800 + 45d \ge 200$ :: Spending makes the amount smaller. ::: Added the spending.
+~plan Write an expression for the money left, then turn "at least" into a symbol.
+>> money left $= 800 - 45d$ || Take the cost of $d$ lunches from the starting amount.
+>> $800 - 45d \ge 200$ || "At least $200$" means $200$ or more.
+~rule Words for inequalities | at least: $\ge$
+~check After $1$ day she has $755$ baht, and the inequality is true. After $15$ days she has $125$ baht, and it is false.
+?? 800-45*15==125
+@@frq Basic | Data left on a phone
+A phone plan has $20$ GB of data for a month. Tan has used $6$ GB. He uses $2$ GB for each film that he streams.
+(a) [2] Let $f$ be the number of films. Write an inequality that keeps Tan within the plan.
+~plan The data used so far and the data for the films together may not pass $20$ GB.
+>> $6 + 2f$ || Write the total data used. || M1
+>> $6 + 2f \le 20$ || The total can equal the limit but not pass it. || A1
+~rule Words for inequalities | at most: $\le$
+~check For $1$ film the total is $8$ GB, which is within the plan.
+= $6 + 2f \le 20$
+(b) [2] Solve the inequality and explain the answer.
+~plan It is a two-step inequality with a positive number of $f$, so the sign will not change.
+>> $2f \le 14$ || Subtract $6$ from both sides. || M1
+~rule Adding to both sides | $c = -6$
+>> $f \le 7$: he can stream up to $7$ films || Divide both sides by $2$, and say what $f$ counts. || A1
+~rule Multiplying by a positive number | dividing by $2$
+~check $7$ films use $14$ GB, and $6 + 14 = 20$, which is exactly the limit.
+= $f \le 7$; at most $7$ films
+?? 6+2*7==20
+@@frq On-level | Chairs for a concert
+A school needs at least $430$ chairs for a concert. It has $175$ chairs. A company rents chairs in stacks of $12$.
+(a) [2] Let $s$ be the number of stacks. Write an inequality for the number of chairs.
+~plan Add the chairs from the stacks to the chairs that the school has.
+>> $175 + 12s$ || Write the total number of chairs. || M1
+>> $175 + 12s \ge 430$ || "At least" means that number or more. || A1
+~rule Words for inequalities | at least: $\ge$
+~check With no stacks the total is $175$, which is not enough, so $s = 0$ should fail. It does.
+= $175 + 12s \ge 430$
+(b) [2] Solve the inequality.
+~plan Undo the addition first, then the multiplication.
+>> $12s \ge 255$ || Subtract $175$ from both sides. || M1
+~rule Adding to both sides | $c = -175$
+>> $s \ge 21.25$ || Divide both sides by $12$. || A1
+~rule Multiplying by a positive number | dividing by $12$
+~check $12 \times 21.25 = 255$, so the boundary is right.
+= $s \ge 21.25$
+?? 12*21.25==255
+(c) [1] What is the smallest number of stacks the school can rent?
+~plan Stacks are whole, and the chairs must be enough.
+>> $22$ stacks || Round up to the next whole number. || A1
+~rule Rounding to suit the context | the chairs must cover the need
+~check $21$ stacks give $427$ chairs, which is too few. $22$ stacks give $439$.
+= $22$ stacks
+?? 175+12*21==427 and 175+12*22==439
+@@frq Advanced | Two printers
+A black and white printer costs $4200$ baht and $0.80$ baht for each page. A second printer costs $3000$ baht and $1.40$ baht for each page.
+(a) [3] Write and solve an inequality for the number of pages, $p$, that make the first printer cheaper in total.
+~plan "Cheaper" compares two totals, so write each total and put $<$ between them.
+>> $4200 + 0.8p < 3000 + 1.4p$ || Write both totals with the first one smaller. || M1
+~rule Words for inequalities | less than: $<$
+>> $1200 < 0.6p$ || Subtract $0.8p$ and $3000$ from both sides. || M1
+~rule Adding to both sides
+>> $p > 2000$ || Divide both sides by $0.6$. || A1
+~rule Multiplying by a positive number | dividing by $0.6$
+~check At $2000$ pages both cost $5800$ baht. At $3000$ pages they cost $6600$ and $7200$ baht.
+= More than $2000$ pages
+?? 4200+0.8*3000==6600 and 3000+1.4*3000==7200
+(b) [2] A family prints about $45$ pages a month. After how many full months is the first printer cheaper?
+~plan Turn the months into pages, then use the answer to part (a).
+>> $45m > 2000$, so $m > 44.4\ldots$ || Let $m$ be the number of months, and divide both sides by $45$. || M1
+~rule Multiplying by a positive number | dividing by $45$
+>> After $45$ months || Round up to a full month. || A1
+~rule Rounding to suit the context | the pages must pass $2000$
+~check $44$ months give $1980$ pages, and $45$ months give $2025$ pages.
+= After $45$ months
+?? 45*44==1980 and 45*45==2025
+
+@@page 5 | Compound inequalities | N2.01 | 3 | Compound and absolute value inequalities | C
+Solve and graph two inequalities joined by AND or OR.
+@@take m9r-unit1 9: m1 m2 m3 f1
+@@frq On-level | Between, or outside
+Solve each compound inequality and graph the solution.
+(a) [3] $-9 < 3x + 6 \le 12$
+~plan $x$ is in the middle part, so do each step to all three parts at once.
+>> $-15 < 3x \le 6$ || Subtract $6$ from all three parts. || M1
+~rule Adding to both sides | $c = -6$
+>> $-5 < x \le 2$ || Divide all three parts by $3$. || A1
+~rule Multiplying by a positive number | dividing by $3$
+>> [[nl -8 6 1 | (-5,2]]] || Draw an open circle at $-5$ and a closed circle at $2$, and shade between them. || A1
+~rule Circles on a number line
+~check $x = 0$ is in the shaded part, and $-9 < 6 \le 12$ is true.
+= $-5 < x \le 2$
+?? 3*-5+6==-9 and 3*2+6==12
+(b) [4] $4x + 1 \le -11$ or $8 - x < 3$
+~plan OR means that one true statement is enough. Solve the two parts separately and keep both.
+>> $4x \le -12$, so $x \le -3$ || Subtract $1$, then divide by $4$. || A1
+~rule Multiplying by a positive number | dividing by $4$
+>> $-x < -5$ || In the second part, subtract $8$ from both sides. || M1
+~rule Adding to both sides | $c = -8$
+>> $x > 5$ || Divide by $-1$ and reverse the sign. || A1
+~rule Multiplying by a negative number | $c = -1$
+>> [[nl -8 10 2 | (-oo,-3] U (5,oo)]] || Draw both parts on one number line. || A1
+~rule Compound inequality | OR keeps both parts
+~check $x = 6$ gives $8 - 6 = 2 < 3$, which is true. $x = 0$ fails both parts and is not shaded.
+= $x \le -3$ or $x > 5$
+?? 4*-3+1==-11 and 8-5==3
+@@take m9r-unit1 9: f3
+
+@@page 6 | Absolute value inequalities | N2.02 | 5 | Compound and absolute value inequalities | C
+Get the absolute value alone, then write it as AND or OR.
+@@take m9r-unit1 11: m1 m2 m3 f1 f2
+@@frq Advanced | A minus sign on both sides
+(a) [5] Solve $10 - 2|5 - x| \ge 4$ and graph the solution.
+~plan The absolute value is multiplied by $-2$. Getting it alone will reverse the sign, so do that before you choose AND or OR.
+>> $-2|5 - x| \ge -6$ || Subtract $10$ from both sides. || M1
+~rule Adding to both sides | $c = -10$
+>> $|5 - x| \le 3$ || Divide both sides by $-2$ and reverse the sign. || M1
+~rule Multiplying by a negative number | $c = -2$
+>> $-3 \le 5 - x \le 3$ || "At most $3$ from zero" means between $-3$ and $3$. || M1
+~rule Absolute value inside a bound | the bound is $3$
+>> $-8 \le -x \le -2$, so $2 \le x \le 8$ || Subtract $5$ from all parts. Then divide by $-1$ and reverse both signs. || A1
+~rule Multiplying by a negative number | $c = -1$
+>> [[nl 0 10 1 | [2,8]]] || Draw closed circles at $2$ and $8$, and shade between them. || A1
+~rule Circles on a number line
+~check The middle is $5$, where $10 - 0 = 10 \ge 4$. At $x = 9$ the left side is $10 - 8 = 2$, which is too small.
+!> Decide between AND and OR only when the absolute value is alone. The first line has $\ge$, but the answer is an AND.
+= $2 \le x \le 8$
+?? 10-2*abs(5-9)==2 and 10-2*abs(5-2)==4
+(b) [3] A machine fills bottles with $500$ mL of juice. A bottle is rejected if its volume differs from $500$ mL by more than $6$ mL. Write an absolute value inequality for the rejected volumes, $V$, and solve it.
+~plan "Differs from $500$" is a distance on the number line, and an absolute value measures distance.
+>> $|V - 500| > 6$ || Write the distance from $500$, and make it more than $6$. || M1
+~rule Distance on a number line | from $V$ to $500$
+>> $V - 500 < -6$ or $V - 500 > 6$ || More than $6$ away means on either side. || M1
+~rule Absolute value outside a bound | the bound is $6$
+>> $V < 494$ or $V > 506$ || Add $500$ to both sides of each part. || A1
+~rule Adding to both sides | $c = 500$
+~check $490$ mL differs from $500$ mL by $10$ mL and is rejected. $503$ mL differs by $3$ mL and is kept.
+= $|V - 500| > 6$; $\; V < 494$ or $V > 506$

@@ -1,0 +1,55 @@
+@@take 1 | m9r-unit4 b: m1
+@@take 2 | m9r-unit4 b: m2
+@@take 3 | m9r-unit4 b: m3
+@@take 4 | m9r-unit4 b: m4
+@@take 5 | m9r-unit4 b: m5
+@@take 6 | unit2 4: m2
+@@take 7 | m9r-unit4 b: m6
+@@take 8 | m9r-unit4 b: m7
+@@mcq 9 | Conclusion
+Which expression is factored completely?
+* $5(x + 2)(x - 2)$ :: No factor can be split any more.
+- $(5x + 10)(x - 2)$ :: $5x + 10$ still has the common factor $5$. ::: Did not check each bracket for a common factor.
+- $5(x^2 - 4)$ :: $x^2 - 4$ is a difference of squares. ::: Stopped after the common factor.
+- $5x^2 - 20$ :: This is not a product yet. ::: Did not start to factor.
+~plan All four are the same expression. Look at every factor, and ask if it can be split again.
+>> $5x^2 - 20 = 5(x^2 - 4)$ || Take out the common factor.
+~rule Greatest common factor | GCF $5$
+>> $5(x + 2)(x - 2)$ || Split the difference of squares.
+~rule Difference of squares | $a = x$, $b = 2$
+~check At $x = 3$ the expression $5x^2 - 20$ is $25$, and $5(5)(1) = 25$.
+?? 5*9-20==5*5*1
+@@take 10 | m9r-unit5 b: m5
+@@take 1 | m9r-unit4 b: f1
+@@take 2 | m9r-unit4 b: f2
+@@take 3 | m9r-unit4 b: f3
+@@take 4 | m9r-unit4 b: f4
+@@take 5 | m9r-unit4 b: f5
+@@take 6 | m9r-unit4 b: f6
+@@take 7 | m9r-unit4 b: f8
+@@take 8 | m9r-unit4 b: f7
+@@frq 9 | On-level | Keep going
+Factor completely.
+(a) [3] $3x^3 + 30x^2 + 75x$
+~plan Take out the common factor, then check if the trinomial is a perfect square.
+>> $3x(x^2 + 10x + 25)$ || Take out $3x$. || M1
+~rule Greatest common factor | GCF $3x$
+>> $x^2 + 10x + 25 = x^2 + 2(5)x + 5^2$ || The middle term is twice $x$ times $5$. || M1
+~rule Square of a binomial | $a = x$, $b = 5$
+>> $3x(x + 5)^2$ || Write the square. || A1
+~check At $x = 1$ the original is $3 + 30 + 75 = 108$, and $3(6)^2 = 108$.
+= $3x(x + 5)^2$
+?? 3+30+75==3*36
+(b) [3] $-2x^2 - 6x + 56$
+~plan Take out $-2$, so that the trinomial starts with $x^2$.
+>> $-2(x^2 + 3x - 28)$ || Take out $-2$. Every sign in the bracket changes. || M1
+~rule Greatest common factor | GCF $-2$
+>> $7 \times (-4) = -28$ and $7 + (-4) = 3$ || Find the two numbers. || M1
+~rule Factoring a trinomial | product $-28$, sum $3$
+>> $-2(x + 7)(x - 4)$ || Write all the factors. || A1
+~check $x = 4$ makes the last bracket $0$, and the original is $-32 - 24 + 56 = 0$ too.
+= $-2(x + 7)(x - 4)$
+?? -2*16-24+56==0 and -2*49+42+56==0
+@@take 10 | m9r-unit5 b: f5
+@@take 2,3,5 | m9r-unit4 b: f11
+@@take 5,6,10 | m8a-unit7 b: f11

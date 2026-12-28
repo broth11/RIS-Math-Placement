@@ -166,9 +166,9 @@ details>div{padding:2px 0 4px}
 .go p{flex:1 1 300px;margin:0}
 .nav2{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:20px}
 .tb{position:relative;overflow-x:auto;margin:14px 0}.tb table{margin:0!important}
-.lesson table,.txt table{border-collapse:collapse;margin:14px 0;width:100%;font-size:17px}
-.lesson th,.lesson td,.txt th,.txt td{border:1px solid var(--line);padding:9px 12px;text-align:left;background:var(--surface)}
-.lesson th,.txt th{font:600 15px var(--ui);background:var(--accent-soft)}
+.lesson table,.txt table,.figrow table{border-collapse:collapse;margin:14px 0;width:100%;font-size:17px}
+.lesson th,.lesson td,.txt th,.txt td,.figrow th,.figrow td{border:1px solid var(--line);padding:9px 12px;text-align:left;background:var(--surface)}
+.lesson th,.txt th,.figrow th{font:600 15px var(--ui);background:var(--accent-soft)}
 
 /* Practice: bar, then question | parts, and a solution column that slides out */
 .prac{height:100dvh;container-type:inline-size;display:flex;flex-direction:column;overflow:hidden}

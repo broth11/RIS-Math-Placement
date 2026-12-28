@@ -28,6 +28,17 @@ UNITS = {
     "r8": ("m9r-unit8", 8, "Univariate Statistics"),
     "r9": ("m9r-unit9", 9, "Probability"),
     "r10": ("m9r-unit10", 10, "Right Angle Trigonometry"),
+    # Math 9 Applied (b): stay-on-level practice for students entering Math 10 Applied. Units follow the K-10 skills list.
+    "b1": ("m9p-unit1", 1, "Linear Equations"),
+    "b2": ("m9p-unit2", 2, "Linear Inequalities"),
+    "b3": ("m9p-unit3", 3, "Graphing Linear Functions"),
+    "b4": ("m9p-unit4", 4, "Linear Models, Sequences and Piecewise Functions"),
+    "b5": ("m9p-unit5", 5, "Geometry and Parallel Lines"),
+    "b6": ("m9p-unit6", 6, "Systems of Equations and Inequalities"),
+    "b7": ("m9p-unit7", 7, "Polynomials and Factoring"),
+    "b8": ("m9p-unit8", 8, "Quadratic Equations"),
+    "b9": ("m9p-unit9", 9, "Probability"),
+    "b10": ("m9p-unit10", 10, "Statistics"),
     # Math 8 Regular (e) and Math 8 Accelerated (f): practice for students entering Math 9.
     "e1": ("m8r-unit1", 1, "Equations"),
     "e2": ("m8r-unit2", 2, "Transformations"),
@@ -313,6 +324,11 @@ def frq(head, body, qid):
             add(l, q["parts"][-1]["sol"], qid, True)
         elif l.startswith("= "):
             q["parts"][-1]["ans"] = l[2:].strip()
+        elif l.startswith("|") and q["parts"] and q["parts"][-1]["sol"]:      # a table in a solution, shown above the check
+            sol = q["parts"][-1]["sol"]
+            at = len(sol) - ("k" in sol[-1])
+            if at and sol[at - 1].get("f", "").startswith("|"): sol[at - 1]["f"] += "\n" + l
+            else: sol.insert(at, {"f": l, "c": ""})
         elif q["parts"]:
             q["parts"][-1]["text"] += "\n" + l
         else:

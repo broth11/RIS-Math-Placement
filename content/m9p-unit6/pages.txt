@@ -1,0 +1,129 @@
+@@page 1 | Checking and graphing a system | 6.01, 6.02 | b3.5, b3.6 | Systems of equations | C
+Test a point in both equations, and find the solution where two lines meet.
+@@take m9r-unit3 1: m1 m2
+@@mcq Common mistake
+A student says that $(4, 1)$ is a solution of $x - 2y = 2$ and $3x + y = 11$, because $4 - 2(1) = 2$. What is the best reply?
+* Check the second equation too: $3(4) + 1 = 13$, so it is not a solution :: The point must make both equations true.
+- Yes, one true equation is enough :: The point is then on one line only. ::: Checked only one of the equations.
+- No, because $4 - 2(1)$ is not $2$ :: It is $2$, so the first equation is true. ::: Doubted the part that was right.
+- You can only find out with a graph :: Substituting is quicker and exact. ::: Thought that a system always needs a graph.
+~plan A solution must be on both lines, so there are two equations to test.
+>> $4 - 2(1) = 2$: true || Put the point into the first equation.
+>> $3(4) + 1 = 13 \ne 11$: false || Put it into the second equation.
+~rule Solution of a system | $(4, 1)$ fits only one equation
+~check The real solution is $\left(\dfrac{24}{7}, \dfrac57\right)$, which is near $(4, 1)$ but not the same.
+?? 4-2*1==2 and 3*4+1==13 and R(24,7)-2*R(5,7)==2 and 3*R(24,7)+R(5,7)==11
+@@take m9r-unit3 1: f1
+@@take unit3 4: f1=On-level
+@@take m8a-unit4 1: f3
+
+@@page 2 | Substitution | 6.04 | 1, b1.2 | Systems of equations | C
+Replace one variable with an expression, so that one variable is left.
+@@take m9r-unit3 2: m1 m2 m3 f1 f2 f3
+
+@@page 3 | Elimination | 6.05 | 2 | Systems of equations | C
+Add or subtract the equations to remove a variable.
+@@take m9r-unit3 3: m1 m2 m3 f1 f2 f3
+
+@@page 4 | How many solutions? | 6.06 | 1, 3 | Systems of equations | C
+Decide if a system has one solution, no solution or infinitely many.
+@@take m9r-unit3 1: m3
+@@take m9r-unit3 4: m2 m3 f1
+@@frq On-level | Solve and decide
+Solve each system, if you can. Then say how many solutions it has.
+(a) [3] $2x - 6y = 8$ and $-x + 3y = 5$
+~plan Multiply the second equation by $2$ so that the $x$-terms cancel when you add.
+>> $-2x + 6y = 10$ || Multiply every term of the second equation by $2$. || M1
+~rule Scaling an equation | multiplier $2$
+>> $0 = 18$ || Add this to the first equation. Both variables cancel. || M1
+~rule Adding equations | $8 + 10 = 18$
+>> $0 = 18$ is never true, so there is no solution || Say what the false statement means. || A1
+~rule Number of solutions of a system | false statement: no solution
+~check The lines are $y = \dfrac13 x - \dfrac43$ and $y = \dfrac13 x + \dfrac53$. They have equal slopes and different intercepts, so they are parallel.
+= No solution
+?? R(-8,6)==R(-4,3)
+(b) [3] $y = 4x - 3$ and $8x - 2y = 6$
+~plan $y$ is already alone, so substitute it into the second equation.
+>> $8x - 2(4x - 3) = 6$ || Replace $y$ with $4x - 3$. || M1
+~rule Substitution | $y = 4x - 3$
+>> $8x - 8x + 6 = 6$, so $6 = 6$ || Expand. The $x$-terms cancel. || M1
+~rule Distributive property | $-2$ times $4x$ and $-2$ times $-3$
+>> $6 = 6$ is always true, so there are infinitely many solutions || Say what the true statement means. || A1
+~rule Number of solutions of a system | true statement: infinitely many
+~check Solve the second equation for $y$: it gives $y = 4x - 3$, which is the same line as the first.
+= Infinitely many solutions: every point on $y = 4x - 3$
+?? R(8,2)==4 and R(-6,2)==-3
+(c) [3] $x + y = 7$ and $3x - y = 1$
+~plan The $y$-terms are opposites, so add the equations.
+>> $4x = 8$, so $x = 2$ || Add the equations, then divide by $4$. || M1
+~rule Adding equations | $y$ and $-y$ cancel
+>> $2 + y = 7$, so $y = 5$ || Put $x = 2$ into the first equation. || A1
+~rule Substitution | $x = 2$
+>> One solution, $(2, 5)$ || The working gives one value for each variable. || A1
+~check The second equation is true as well: $3(2) - 5 = 1$.
+= One solution, $(2, 5)$
+?? 2+5==7 and 3*2-5==1
+@@take m9r-unit3 4: f3
+
+@@page 5 | Real-life problems with systems | 6.03 | 2, 3 | Systems of equations | C
+Name the unknowns, write two equations, and answer in words.
+@@take m9r-unit3 5: m1 m2 m3 f1 f2 f3
+
+@@page 6 | Solving an equation by graphing | 6.07 | 1 | Systems of equations | C
+Graph each side of an equation as a line, and read the $x$-value where they meet.
+@@take m9r-unit7 1: m1
+@@take m8a-unit4 1: m4
+@@take m9r-unit7 3: m3 f1
+@@frq On-level | Two sides, two lines
+(a) [4] Solve $2x - 3 = -x + 6$ by graphing.
+~plan Call each side $y$. The two lines meet where the two sides are equal.
+>> $y = 2x - 3$ and $y = -x + 6$ || Write each side as a line. || M1
+~rule Slope-intercept form | slopes $2$ and $-1$, intercepts $-3$ and $6$
+>> [[plot -4 8 -4 7 | grid | step 1 1 | line 2,-3 | line -1,6 | pt 3,3 e (3, 3)]] || Draw both lines on the same axes. || M1
+>> They meet at $(3, 3)$ || Read the meeting point. || A1
+~rule Intersections | the two sides are equal there
+>> $x = 3$ || The equation has only the variable $x$, so give the $x$-value. || A1
+~check Put $x = 3$ into both sides: $2(3) - 3 = 3$ and $-3 + 6 = 3$.
+= $x = 3$
+?? 2*3-3==-3+6
+(b) [2] A student answers $(3, 3)$. Explain why this is not the solution of the equation.
+~plan Look at which variables are in the question.
+>> The equation has only $x$, so its solution is a value of $x$ || $y$ was added in order to draw the lines. || R1
+~rule Solution of an equation | $x = 3$
+>> The $y$-value, $3$, is the value of each side when $x = 3$ || Say what the other coordinate means. || R1
+~check $(3, 3)$ is the solution of the system $y = 2x - 3$ and $y = -x + 6$, which is a different question.
+= The solution is only $x = 3$
+@@frq Advanced | Two water bills
+Company $A$ charges $90$ baht each month and $12$ baht for each unit of water. Company $B$ charges $150$ baht each month and $9$ baht for each unit.
+(a) [2] Write an equation that says the two bills are equal for $x$ units.
+~plan Write each bill as "start plus rate times units", and set them equal.
+>> $A$: $90 + 12x$ and $B$: $150 + 9x$ || Write each bill. || M1
+>> $90 + 12x = 150 + 9x$ || Set them equal. || A1
+~rule Slope-intercept form | rates $12$ and $9$, starts $90$ and $150$
+~check With no water, the bills are $90$ and $150$ baht, the two monthly charges.
+= $90 + 12x = 150 + 9x$
+(b) [3] Solve $90 + 12x = 150 + 9x$ by graphing.
+~plan Draw both sides as lines. Choose a window with $x$ from $0$ to about $30$.
+>> [[plot 0 32 0 420 | grid | step 4 60 | fn 90+12*x ; 0 27 | fn 150+9*x ; 0 30 | pt 20,330 se (20, 330) | name 24.5,408 A | name 29.5,388 B | xl units | yl bill (baht)]] || Graph $y = 90 + 12x$ and $y = 150 + 9x$. || M1
+>> They meet at $(20, 330)$ || Read the meeting point. || M1
+~rule Intersections | $90 + 12x$ and $150 + 9x$ have the same value
+>> $x = 20$ || Give the $x$-value. || A1
+~check By algebra: $3x = 60$, so $x = 20$.
+= $x = 20$
+?? 90+12*20==150+9*20==330
+(c) [2] A family uses $26$ units each month. Which company is cheaper for them? How does the graph show it?
+~plan Find 26 units on the horizontal axis and compare the heights of the two lines.
+>> Company $B$ || At $26$ units the bills are $402$ and $384$ baht. || A1
+~rule Substitution | $x = 26$
+>> To the right of $x = 20$, the line for $B$ is below the line for $A$ || Read the graph on the correct side. || R1
+~check $B$ charges less for each unit, so it must be cheaper for large amounts of water.
+= Company $B$; its line is lower at $x = 26$
+?? 90+12*26==402 and 150+9*26==384
+
+@@page 7 | Linear inequalities in two variables | 6.08 | b2.1, b3.5 | Linear inequalities in two variables | C
+Test points, draw the boundary line, and shade the correct side.
+@@take m9r-unit3 6: m1 m2 m3 f1 f2 f3
+
+@@page 8 | Systems of linear inequalities | 6.09, 6.10, 6.11, 6.12 | 7 | Linear inequalities in two variables | C
+Find where two shaded regions overlap, and use the overlap in real problems.
+@@take m9r-unit3 7: m1 m2 m3 f1 f2 f3

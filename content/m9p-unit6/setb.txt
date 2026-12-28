@@ -1,0 +1,39 @@
+@@take 1 | m9r-unit3 b: m1
+@@take 2 | m9r-unit3 b: m2
+@@take 3 | m9r-unit3 b: m3
+@@take 4 | m9r-unit3 b: m4
+@@take 5 | m9r-unit3 b: m5
+@@mcq 6 | First step
+You want to solve $3x + 2 = 14$ with a graph. Which two lines do you draw?
+* $y = 3x + 2$ and $y = 14$ :: Each side of the equation is one line.
+- $y = 3x$ and $y = 2$ :: These are two parts of the same side. ::: Split the left side.
+- $y = 3x + 2$ and $x = 14$ :: The right side is a value of $y$, so its line is horizontal. ::: Drew a vertical line.
+- $y = 3x + 2$ and $y = 0$ :: This solves $3x + 2 = 0$. ::: Used the $x$-axis in place of the right side.
+~plan Call each side of the equation $y$. That gives two lines.
+>> Left: $y = 3x + 2$. Right: $y = 14$ || Write each side as a line.
+~rule Intersections | the two sides are equal where the lines meet
+~check The lines meet at $x = 4$, since $3(4) + 2 = 14$.
+?? 3*4+2==14
+@@take 7 | m9r-unit3 b: m6
+@@take 8 | m9r-unit3 b: m7
+@@take 1 | m9r-unit3 b: f1
+@@take 2 | m9r-unit3 b: f2
+@@take 3 | m9r-unit3 b: f3
+@@take 4 | m8a-unit4 a: f4
+@@take 5 | m9r-unit3 b: f5
+@@frq 6 | On-level | Draw and solve
+(a) [4] Solve $-\dfrac{1}{2}x + 4 = x - 2$ by graphing.
+~plan Draw one line for each side, and read the $x$-value where they meet.
+>> $y = -\dfrac12 x + 4$ and $y = x - 2$ || Write each side as a line. || M1
+~rule Slope-intercept form | slopes $-\tfrac12$ and $1$, intercepts $4$ and $-2$
+>> [[plot -4 8 -4 5 | grid | step 1 1 | line -0.5,4 | line 1,-2 | pt 4,2 e (4, 2)]] || Draw both lines. || M1
+>> They meet at $(4, 2)$ || Read the meeting point. || A1
+~rule Intersections | the two sides are equal there
+>> $x = 4$ || Give the $x$-value. || A1
+~check Both sides have the value $2$ at $x = 4$: $-2 + 4 = 2$ and $4 - 2 = 2$.
+= $x = 4$
+?? R(-1,2)*4+4==4-2==2
+@@take 7 | m9r-unit3 b: f6
+@@take 8 | m9r-unit3 b: f7
+@@take 1,4,5 | m9r-unit3 b: f8
+@@take 3,7,8 | m9r-unit3 b: f9

@@ -1,0 +1,87 @@
+@@mcq 1 | Exam style
+A phone case comes in $6$ colors and $3$ sizes, with or without a ring. How many different cases are there?
+* $36$ :: $6 \times 3 \times 2$.
+- $18$ :: The ring gives two choices for each case. ::: Left out the last step.
+- $11$ :: Every color goes with every size, so multiply. ::: Added $6 + 3 + 2$.
+- $20$ :: The ring choice goes with each of the $18$ cases. ::: Added $2$ to $6 \times 3$.
+~plan There are three choices to make: the color, the size, and ring or no ring. Multiply the number of ways.
+>> $6 \times 3 \times 2 = 36$ || "With or without" is $2$ ways.
+~rule Multiplication principle | $6$, $3$ and $2$ ways
+~check Each color has $3 \times 2 = 6$ cases, and $6$ colors give $36$.
+?? 6*3*2==36
+@@take 2 | aps-unit5 a: m7
+@@take 3 | aps-unit5 a: m8
+@@take 4 | m9r-unit9 a: m4
+@@take 5 | m9r-unit9 a: m5
+@@take 6 | m9r-unit9 a: m6
+@@take 7 | m9r-unit9 a: m7
+@@take 8 | m9r-unit9 a: m8
+@@frq 1 | On-level | A breakfast tray
+A hotel breakfast tray has one main dish, one fruit and one drink. There are $5$ main dishes, $4$ fruits and $3$ drinks.
+(a) [2] How many different trays are possible?
+~plan One choice is made at each of three steps, so multiply.
+>> $5 \times 4 \times 3$ || Main dish, fruit, drink. || M1
+~rule Multiplication principle | $5$, $4$ and $3$ ways
+>> $= 60$ || Multiply. || A1
+~check For each drink there are $5 \times 4 = 20$ trays, and $3 \times 20 = 60$.
+= $60$ trays
+?? 5*4*3==60
+(b) [2] How many of these trays have mango as the fruit?
+~plan The fruit is now fixed, so there is only one way for that step.
+>> $5 \times 1 \times 3$ || One way to choose the fruit. || M1
+~rule Multiplication principle | $5$, $1$ and $3$ ways
+>> $= 15$ || Multiply. || A1
+~check Each of the $4$ fruits is on the same number of trays, and $\dfrac{60}{4} = 15$.
+= $15$ trays
+?? 5*3==15 and R(60,4)==15
+(c) [2] A tray is chosen at random. Find the probability that it does not have mango. Give your answer as a percent.
+~plan Find the probability of mango first. "Not mango" is the opposite event.
+>> $1 - \dfrac{15}{60} = 1 - 0.25$ || Use the counts from (a) and (b). || M1
+~rule Complement rule | $P(\text{mango}) = \dfrac{15}{60}$
+>> $= 0.75 = 75\%$ || Subtract, then write a percent. || A1
+~check Three of the four fruits are not mango, and $\dfrac34 = 75\%$.
+= $75\%$
+?? 1-R(15,60)==R(3,4)
+@@take 2 | aps-unit5 b: f7
+@@take 3 | aps-unit5 a: f8
+@@take 4 | m9r-unit9 a: f4
+@@take 5 | m9r-unit9 a: f5
+@@take 6 | m9r-unit9 a: f6
+@@take 7 | m9r-unit9 a: f7
+@@take 8 | m9r-unit9 a: f8
+@@frq 1,2,3 | Multistage | A swimming club
+A swimming club has $10$ members, $6$ girls and $4$ boys.
+(a) [2] The club chooses a captain and a helper. One person cannot have both jobs. In how many ways can this be done?
+~plan The two jobs are different, so the order matters.
+>> ${}_{10}P_{2} = 10 \times 9$ || $10$ choices for the captain, then $9$ for the helper. || M1
+~rule Permutations formula | $n = 10$, $r = 2$
+>> $= 90$ || Multiply. || A1
+~check Each pair of people can share the jobs in $2$ ways. There are $45$ pairs, and $45 \times 2 = 90$.
+= $90$ ways
+?? perm(10,2)==90 and binomial(10,2)*2==90
+(b) [2] The club chooses $3$ members to clean the pool. In how many ways can this be done?
+~plan All three do the same work, so the order does not matter.
+>> ${}_{10}C_{3} = \dfrac{10 \times 9 \times 8}{3 \times 2 \times 1}$ || Divide the arrangements by $3!$. || M1
+~rule Combinations formula | $n = 10$, $r = 3$
+>> $= 120$ || Work it out. || A1
+~check Choosing $3$ to clean is choosing $7$ to rest, and ${}_{10}C_{7} = 120$.
+= $120$ ways
+?? binomial(10,3)==120
+(c) [2] The $3$ members are chosen at random. Find the probability that all three are girls.
+~plan Count the groups with girls only, then divide by all the groups.
+>> ${}_{6}C_{3} = 20$ || Choose $3$ of the $6$ girls. || M1
+~rule Combinations formula | $n = 6$, $r = 3$
+>> $\dfrac{20}{120} = \dfrac16$ || Divide by the answer to (b). || A1
+~rule Equally likely outcomes | $20$ of $120$ groups
+~check One after another: $\dfrac{6}{10} \times \dfrac{5}{9} \times \dfrac{4}{8} = \dfrac{120}{720} = \dfrac16$.
+= $\dfrac16$, about $0.167$
+?? R(20,120)==R(1,6) and R(6,10)*R(5,9)*R(4,8)==R(1,6)
+(d) [2] The club orders shirts. A shirt has one of $5$ colors and one of $4$ sizes. Can all $10$ members have different shirts? Explain.
+~plan Count the different shirts, then compare with the number of members.
+>> $5 \times 4 = 20$ different shirts || Every color goes with every size. || M1
+~rule Multiplication principle | $5$ ways, then $4$ ways
+>> Yes, because $20$ is greater than $10$ || There are more kinds of shirt than members. || A1
+~check Three colors alone give $3 \times 4 = 12$ shirts, which is enough for $10$ members.
+= Yes: there are $20$ different shirts
+?? 5*4==20 and 3*4>10
+@@take 6,8 | aps-unit5 a: f9

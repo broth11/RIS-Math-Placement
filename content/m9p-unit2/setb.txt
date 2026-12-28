@@ -1,0 +1,95 @@
+@@take 1 | m8a-unit3 b: m1
+@@take 2 | m9r-unit1 b: m5
+@@take 3 | m8a-unit3 b: m4
+@@mcq 4 | Conclusion
+A school rents buses for $212$ students. Each bus has $40$ seats, so $40b \ge 212$ and $b \ge 5.3$. How many buses are needed?
+* $6$ :: Five buses have only $200$ seats, so one more is needed.
+- $5$ :: Five buses hold $200$ students, which leaves $12$ behind. ::: Rounded $5.3$ to the nearest whole number.
+- $5.3$ :: Part of a bus cannot be rented. ::: Left the answer to the inequality as it was.
+- $7$ :: Seven buses work, but fewer are enough. ::: Did not look for the smallest number.
+~plan $b$ counts buses, so it is whole. Every student needs a seat, which tells you how to round.
+>> $b \ge 5.3$ || Read the solution. The number of buses must be $5.3$ or more.
+~rule Rounding to suit the context | seats must cover all the students
+>> $b = 6$ || Round up to the next whole number.
+~check $6 \times 40 = 240 \ge 212$, but $5 \times 40 = 200$ is too few.
+?? 6*40==240 and 5*40==200
+@@take 5 | m9r-unit1 b: m6
+@@take 6 | m9r-unit1 b: m8
+@@take 1 | m8a-unit3 b: f1
+@@frq 2 | On-level | Two graphs, two inequalities
+(a) [2] Solve $x - 5 > -8$ and graph the solution.
+~plan $5$ is subtracted from $x$, so add $5$. Adding never turns the sign.
+>> $x > -3$ || Add $5$ to both sides. || A1
+~rule Adding to both sides | $c = 5$
+>> [[nl -7 5 1 | (-3,oo)]] || Draw an open circle at $-3$ and shade to the right. || A1
+~rule Circles on a number line | $>$ leaves out $-3$
+~check $x = 0$ is shaded, and $0 - 5 = -5 > -8$ is true.
+= $x > -3$
+(b) [3] The solution of $kx \le 24$ is shown on the number line. Find $k$.
+
+[[nl -14 2 2 | [-8,oo)]]
+~plan Read the solution first. The sign points the other way from the one in the question, which tells you the sign of $k$.
+>> The graph shows $x \ge -8$ || Read the closed circle and the shading. || A1
+~rule Circles on a number line | closed at $-8$
+>> $\dfrac{24}{k} = -8$ || The boundary comes from dividing $24$ by $k$. || M1
+~rule Multiplying by a negative number | the sign turned, so $k < 0$
+>> $k = -3$ || Solve for $k$. || A1
+~check $-3x \le 24$ gives $x \ge -8$, as in the graph.
+= $k = -3$
+?? 24/-3==-8
+@@frq 3 | On-level | Perimeter limits
+The rectangle has a perimeter of more than $50$ cm.
+
+[[geo auto 260 120 | poly 0,0 11,0 11,4 0,4 | side 11,0 0,0 2x + 3 | side 11,4 11,0 x − 2]]
+(a) [2] Show that $6x + 2 > 50$.
+~plan Two lengths and two widths make the perimeter. Add them and simplify.
+>> $2(2x + 3) + 2(x - 2) > 50$ || Double the length and the width, and add. || M1
+~rule Perimeter of a rectangle | $l = 2x + 3$, $w = x - 2$
+>> $4x + 6 + 2x - 4 > 50$, so $6x + 2 > 50$ || Expand and collect like terms. || A1
+~rule Distributive property
+~check For $x = 10$ the sides are $23$ and $8$, with perimeter $62$, and $6(10) + 2 = 62$.
+= $6x + 2 > 50$ (shown)
+?? expand(2*(2*x+3)+2*(x-2))==6*x+2
+(b) [2] Solve the inequality.
+~plan Undo the $+2$, then the multiplication by $6$.
+>> $6x > 48$ || Subtract $2$ from both sides. || M1
+~rule Adding to both sides | $c = -2$
+>> $x > 8$ || Divide both sides by $6$. || A1
+~rule Multiplying by a positive number | dividing by $6$
+~check At $x = 8$ the sides are $19$ and $6$, with perimeter exactly $50$.
+= $x > 8$
+?? 2*(19+6)==50
+@@take 4 | m8a-unit3 b: f4
+@@take 5 | m9r-unit1 b: f9
+@@take 6 | m9r-unit1 b: f11
+@@take 1,3,4 | m8a-unit3 b: f6
+@@frq 1,5,6 | Multistage | Growing mushrooms
+Mushrooms grow well when the temperature, $t$ °C, satisfies $|t - 18| \le 4$.
+(a) [3] Solve the inequality and graph the solution.
+~plan The absolute value is alone and is at most $4$, so $t$ is between two numbers.
+>> $-4 \le t - 18 \le 4$ || Write the absolute value as an AND. || M1
+~rule Absolute value inside a bound | the bound is $4$
+>> $14 \le t \le 22$ || Add $18$ to all three parts. || A1
+~rule Adding to both sides | $c = 18$
+>> [[nl 10 26 2 | [14,22]]] || Draw closed circles at $14$ and $22$, and shade between them. || A1
+~rule Circles on a number line
+~check The middle of $14$ and $22$ is $18$, and each end is $4$ away from it.
+= $14 \le t \le 22$
+(b) [2] A heater comes on when the temperature is below $14$ °C, and a fan comes on when it is above $22$ °C. Write one compound inequality for the temperatures at which a machine is running.
+~plan Either machine counts, so this is an OR.
+>> $t < 14$ or $t > 22$ || Join the two conditions with OR. || M1A1
+~rule Compound inequality | OR: at least one is true
+>> The ends $14$ and $22$ are left out || "Below" and "above" do not include the number itself.
+~check At $18$ °C neither part is true, and neither machine runs.
+= $t < 14$ or $t > 22$
+(c) [3] The room is at $30$ °C and the fan cools it by $2.5$ °C each hour. After how many hours, $h$, is the temperature in the range for the first time?
+~plan Write the temperature after $h$ hours, and make it no more than the top of the range.
+>> $30 - 2.5h \le 22$ || Write an inequality for the temperature. || M1
+~rule Words for inequalities | at most: $\le$
+>> $-2.5h \le -8$ || Subtract $30$ from both sides. || M1
+~rule Adding to both sides | $c = -30$
+>> $h \ge 3.2$ || Divide both sides by $-2.5$ and reverse the sign. || A1
+~rule Multiplying by a negative number | $c = -2.5$
+~check After $3.2$ hours the room has cooled by $2.5 \times 3.2 = 8$ °C, to $22$ °C.
+= After $3.2$ hours
+?? 30-2.5*3.2==22

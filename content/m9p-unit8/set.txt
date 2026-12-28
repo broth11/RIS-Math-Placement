@@ -1,0 +1,52 @@
+@@take 1 | m9r-unit5 a: m1
+@@take 2 | m9r-unit5 a: m2
+@@take 3 | m9r-unit5 a: m3
+@@take 4 | m9r-unit5 a: m4
+@@take 5 | m9r-unit5 a: m6
+@@mcq 6 | First step
+You want to use the quadratic formula for $x(x + 3) = 5$. What do you do first?
+* Write it as $x^2 + 3x - 5 = 0$ :: Then $a = 1$, $b = 3$ and $c = -5$.
+- Use $a = 1$, $b = 3$ and $c = 5$ :: The $5$ must move to the other side, and its sign changes. ::: Read $c$ before one side was $0$.
+- Set $x = 5$ and $x + 3 = 5$ :: This works only when the product is $0$. ::: Used the zero product property in the wrong place.
+- Take the square root of both sides :: The left side is not a square. ::: Chose a method that does not fit.
+~plan The formula works for $ax^2 + bx + c = 0$, so make one side $0$ before you read the numbers.
+>> $x^2 + 3x = 5$ || Expand the bracket.
+~rule Distributive property | $x$ times $x$ and $x$ times $3$
+>> $x^2 + 3x - 5 = 0$ || Subtract $5$ from both sides.
+~rule Standard form | $a = 1$, $b = 3$, $c = -5$
+~check The formula then gives $x \approx 1.19$, and $1.19(1.19 + 3) \approx 4.99$, close to $5$.
+?? abs(1.19*4.19-4.99)<0.01
+@@take 7 | m9r-unit5 a: m7
+@@take 8 | m9r-unit6 b: m5
+@@take 9 | m9r-unit6 a: m3
+@@take 10 | unit2 a: m4
+@@take 1 | m9r-unit5 a: f1
+@@take 2 | unit2 a: f21
+@@take 3 | m9r-unit5 a: f3
+@@take 4 | m9r-unit5 a: f4
+@@take 5 | m9r-unit5 a: f6
+@@take 6 | m9r-unit5 a: f7
+@@frq 7 | On-level | One, two or none
+(a) [3] Find the number of real solutions of $3x^2 + 2 = 4x$.
+~plan Get $0$ on one side, then find the discriminant.
+>> $3x^2 - 4x + 2 = 0$ || Subtract $4x$ from both sides. || M1
+~rule Standard form | $a = 3$, $b = -4$, $c = 2$
+>> $(-4)^2 - 4(3)(2) = -8$ || Substitute into $b^2 - 4ac$. || M1
+~rule Discriminant test | $a = 3$, $b = -4$, $c = 2$
+>> No real solution || The discriminant is negative. || A1
+~check The graph of $y = 3x^2 - 4x + 2$ has its lowest point at $x = \dfrac23$, with height $\dfrac23$, so it stays above the axis.
+= No real solution
+?? 16-24==-8 and 3*R(4,9)-R(8,3)+2==R(2,3)
+(b) [2] The equation $x^2 + 10x + c = 0$ has exactly one real solution. Find $c$.
+~plan "Exactly one" means that the discriminant is $0$.
+>> $10^2 - 4(1)c = 0$ || Set the discriminant equal to $0$. || M1
+~rule Discriminant test | $a = 1$, $b = 10$
+>> $c = 25$ || Solve $100 = 4c$. || A1
+~check $x^2 + 10x + 25 = (x + 5)^2$, which is $0$ only at $x = -5$.
+= $c = 25$
+?? 100-4*25==0
+@@take 8 | m9r-unit6 a: f5
+@@take 9 | m9r-unit6 a: f4
+@@take 10 | m9r-unit5 a: f8
+@@take 5,7,10 | m9r-unit5 a: f9
+@@take 3,8,10 | unit2 a: f18

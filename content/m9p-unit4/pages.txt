@@ -1,0 +1,434 @@
+@@page 1 | Three forms of a line | 4.01 | b3.5, b3.6, b3.7 | Writing linear equations | C
+Recognize each form, read what it shows, and change one form into another.
+@@mcq Definition
+Which equation is in standard form?
+* $3x + 2y = 12$ :: Both variables are on one side, and $A$, $B$ and $C$ are whole numbers.
+- $y = -\dfrac32 x + 6$ :: This is slope-intercept form. ::: Mixed up the names of the forms.
+- $y - 3 = -\dfrac32(x - 2)$ :: This is point-slope form. ::: Mixed up the names of the forms.
+- $y = 12$ :: This is a horizontal line, and it has no $x$-term to show the pattern. ::: Chose the shortest equation.
+~plan Look at where $x$ and $y$ are. Each form has its own pattern.
+>> $Ax + By = C$ || Recall the pattern of standard form.
+~rule Standard form of a line | $A = 3$, $B = 2$, $C = 12$
+~check The point $(2, 3)$ is on all of the first three lines: $3(2) + 2(3) = 12$. They are one line in three forms.
+?? 3*2+2*3==12 and R(-3,2)*2+6==3
+@@mcq Key idea
+What can you read directly from $y - 7 = 4(x + 2)$?
+* The slope is $4$ and the point $(-2, 7)$ is on the line :: $x + 2$ means $x - (-2)$.
+- The slope is $4$ and the point $(2, 7)$ is on the line :: $x + 2 = x - (-2)$, so $x_1$ is $-2$. ::: Took the sign in the bracket as it is.
+- The slope is $4$ and the $y$-intercept is $7$ :: $7$ is the $y$-coordinate of a point, not the intercept. ::: Read it as $y = mx + b$.
+- The slope is $4$ and the point $(2, -7)$ is on the line :: Both signs are the wrong way around. ::: Took both signs as they are.
+~plan The equation has the point-slope pattern. Compare it with the general form, and watch the signs.
+>> $y - 7 = 4(x - (-2))$ || Write both brackets as subtractions.
+~rule Point-slope form | $m = 4$, $(x_1, y_1) = (-2, 7)$
+~check Put $(-2, 7)$ into the equation: $7 - 7 = 0$ and $4(-2 + 2) = 0$.
+?? 7-7==4*(-2+2)
+@@mcq Common mistake
+A student changes $2x - 5y = 20$ to slope-intercept form and gets $y = -\dfrac25 x - 4$. What went wrong?
+* $-2x$ divided by $-5$ is $+\dfrac25 x$ :: Two negative signs give a positive result.
+- $20$ divided by $-5$ is $4$ :: A positive number divided by a negative number is negative, so $-4$ is right. ::: Doubted the part that was right.
+- The slope should be $\dfrac52$ :: The number with $x$ is divided by the number with $y$. ::: Turned the fraction upside down.
+- Nothing went wrong :: Check a point: $(10, 0)$ is on $2x - 5y = 20$, but the answer gives $y = -8$ there. ::: Did not test the answer.
+~plan Do the change yourself, one step at a time, and compare.
+>> $-5y = -2x + 20$ || Subtract $2x$ from both sides.
+~rule Balancing an equation
+>> $y = \dfrac{-2}{-5}x + \dfrac{20}{-5} = \dfrac{2}{5}x - 4$ || Divide every term by $-5$.
+~rule Slope-intercept form | $m = \tfrac25$, $b = -4$
+~check $(10, 0)$ fits the original, since $2(10) = 20$. It fits the new form too: $\dfrac25(10) - 4 = 0$.
+?? R(2,5)*10-4==0
+@@frq Basic | One line, three forms
+(a) [2] Write $y - 5 = 2(x - 3)$ in slope-intercept form.
+~plan Remove the bracket, then get $y$ alone.
+>> $y - 5 = 2x - 6$ || Multiply both terms in the bracket by $2$. || M1
+~rule Distributive property | $2$ times $x$ and $2$ times $-3$
+>> $y = 2x - 1$ || Add $5$ to both sides. || A1
+~rule Slope-intercept form | $m = 2$, $b = -1$
+~check The point $(3, 5)$ from the first form fits the new one: $2(3) - 1 = 5$.
+= $y = 2x - 1$
+?? 2*3-1==5
+(b) [2] Write $y = -4x + 9$ in standard form.
+~plan Standard form has both variables on the same side.
+>> $4x + y = -4x + 9 + 4x$ || Add $4x$ to both sides. || M1
+~rule Balancing an equation
+>> $4x + y = 9$ || The $x$-terms on the right cancel. || A1
+~rule Standard form of a line | $A = 4$, $B = 1$, $C = 9$
+~check At $x = 2$ the first form gives $y = 1$, and $4(2) + 1 = 9$.
+= $4x + y = 9$
+?? 4*2+(-4*2+9)==9
+@@frq On-level | Which form helps?
+(a) [3] Write $y + 1 = \dfrac{1}{3}(x - 6)$ in slope-intercept form, and then in standard form with whole numbers.
+~plan Remove the bracket first. For whole numbers, multiply by the denominator at the end.
+>> $y + 1 = \dfrac13 x - 2$ || Multiply both terms in the bracket by $\dfrac13$. || M1
+~rule Distributive property | $\tfrac13 \cdot x$ and $\tfrac13 \cdot 6$
+>> $y = \dfrac13 x - 3$ || Subtract $1$ from both sides. || A1
+~rule Slope-intercept form | $m = \tfrac13$, $b = -3$
+>> $3y = x - 9$, so $x - 3y = 9$ || Multiply by $3$, then put the variables on one side. || A1
+~rule Standard form of a line | $A = 1$, $B = -3$, $C = 9$
+~check The point $(6, -1)$ fits the last form: $6 - 3(-1) = 9$.
+= $y = \dfrac13 x - 3$ and $x - 3y = 9$
+?? 6-3*-1==9 and R(1,3)*6-3==-1
+(b) [2] Which of the two forms shows the $y$-intercept without working? Write it down.
+~plan Look for the form with a number that stands alone for the $y$-intercept.
+>> Slope-intercept form || In $y = mx + b$, the number $b$ is the $y$-intercept. || R1
+~rule Slope-intercept form | $b = -3$
+>> The $y$-intercept is $-3$ || Read $b$. || A1
+~check Put $x = 0$ into $x - 3y = 9$: then $-3y = 9$ and $y = -3$.
+= Slope-intercept form; $-3$
+@@take m8a-unit2 6: f3
+
+@@page 2 | Writing an equation from facts | 4.03, 4.05 | 1, b3.8 | Writing linear equations | C
+Choose the quickest form for the facts that you are given.
+@@mcq First step
+You know that a line passes through $(4, -3)$ and is parallel to $y = 5x + 1$. What do you use first?
+* The slope is $5$, because parallel lines have equal slopes :: Then use the point.
+- The $y$-intercept is $1$ :: Parallel lines cross the $y$-axis at different places. ::: Copied the whole equation.
+- The slope is $-\dfrac15$ :: That is the slope of a perpendicular line. ::: Mixed up parallel and perpendicular.
+- The slope is $-\dfrac34$ :: Dividing the coordinates of one point does not give the slope. ::: Used one point as rise over run.
+~plan To write a line, you need a slope and a point. The point is given, so look for the slope.
+>> $m = 5$ || Read the slope of the given line and keep it.
+~rule Parallel lines | both slopes are $5$
+~check With the point, $y + 3 = 5(x - 4)$, which is $y = 5x - 23$. It has the same slope as $y = 5x + 1$ but another intercept.
+?? 5*4-23==-3
+@@mcq Key idea
+Which line passes through $(6, 2)$ and is perpendicular to $y = 3x - 4$?
+* $y = -\dfrac13 x + 4$ :: The slopes multiply to $-1$, and $(6, 2)$ fits.
+- $y = -3x + 20$ :: The point fits, but the slope needs to be turned upside down too. ::: Changed only the sign.
+- $y = \dfrac13 x$ :: The point fits, but the slope also needs the other sign. ::: Forgot to change the sign.
+- $y = 3x - 16$ :: This line is parallel to the first one. ::: Used the same slope.
+~plan Find the perpendicular slope. Then use the point to find the intercept.
+>> $m = -\dfrac{1}{3}$ || Turn $3$ upside down and change its sign.
+~rule Perpendicular lines | $3 \times \left(-\tfrac13\right) = -1$
+>> $2 = -\dfrac13(6) + b$, so $b = 4$ || Put the point into $y = mx + b$.
+~rule Slope-intercept form | $m = -\tfrac13$, $x = 6$, $y = 2$
+~check $-\dfrac13(6) + 4 = 2$, so $(6, 2)$ is on the line.
+?? R(-1,3)*6+4==2 and 3*R(-1,3)==-1
+@@mcq Conclusion
+A line passes through $(-2, 5)$ and $(7, 5)$. What is its equation?
+* $y = 5$ :: Both points have the same height, so the line is horizontal.
+- $x = 5$ :: This is a vertical line. ::: Mixed up the two kinds of line.
+- $y = 5x$ :: At $x = 7$ this gives $35$, not $5$. ::: Used the shared number as a slope.
+- $y = 9x + 5$ :: The run is $9$, but the rise is $0$. ::: Used the run as the slope.
+~plan Look at the two points before you calculate. Their $y$-coordinates are equal.
+>> $\text{slope} = \dfrac{5 - 5}{7 - (-2)} = 0$ || Find the slope.
+~rule Slope | rise $0$, run $9$
+>> $y = 5$ || A line with slope $0$ stays at one height.
+~rule Vertical and horizontal lines | every $y$ is $5$
+~check Both points have $y = 5$, so both are on the line.
+?? R(0,9)==0
+@@frq Basic | Slope and a point
+(a) [2] Write the equation of the line with slope $-3$ through $(2, 1)$, in slope-intercept form.
+~plan The slope and a point are given, so point-slope form is quick.
+>> $y - 1 = -3(x - 2)$ || Put the facts into the form. || M1
+~rule Point-slope form | $m = -3$, $(x_1, y_1) = (2, 1)$
+>> $y = -3x + 7$ || Expand, then add $1$ to both sides. || A1
+~rule Slope-intercept form | $m = -3$, $b = 7$
+~check At $x = 2$: $-6 + 7 = 1$.
+= $y = -3x + 7$
+?? -3*2+7==1
+(b) [3] Write the equation of the line through $(1, 4)$ and $(5, 12)$, in slope-intercept form.
+~plan Find the slope from the two points. Then use one of the points.
+>> $m = \dfrac{12 - 4}{5 - 1} = 2$ || Divide the change in $y$ by the change in $x$. || M1
+~rule Slope | $(1, 4)$ and $(5, 12)$
+>> $y - 4 = 2(x - 1)$ || Use the slope and the first point. || M1
+~rule Point-slope form | $m = 2$, $(x_1, y_1) = (1, 4)$
+>> $y = 2x + 2$ || Expand and add $4$. || A1
+~check The other point fits too: $2(5) + 2 = 12$.
+= $y = 2x + 2$
+?? 2*5+2==12 and 2*1+2==4
+@@frq On-level | Parallel, then perpendicular
+A line $L$ has the equation $2x + y = 8$.
+(a) [3] Write the equation of the line parallel to $L$ through $(3, -5)$.
+~plan Get the slope of $L$ from slope-intercept form. Parallel lines share it.
+>> $y = -2x + 8$, so the slope is $-2$ || Subtract $2x$ from both sides of $L$. || M1
+~rule Slope-intercept form | $m = -2$
+>> $y + 5 = -2(x - 3)$ || Use the same slope with the new point. || M1
+~rule Parallel lines | both slopes are $-2$
+>> $y = -2x + 1$ || Expand and subtract $5$. || A1
+~check $-2(3) + 1 = -5$, so the point is on the line, and its intercept is not $8$.
+= $y = -2x + 1$
+?? -2*3+1==-5
+(b) [3] Write the equation of the line perpendicular to $L$ through $(4, 3)$.
+~plan Turn the slope of $L$ upside down and change its sign.
+>> $m = \dfrac{1}{2}$ || The two slopes must multiply to $-1$. || M1
+~rule Perpendicular lines | $-2 \times \tfrac12 = -1$
+>> $y - 3 = \dfrac12(x - 4)$ || Use the slope and the point. || M1
+~rule Point-slope form | $m = \tfrac12$, $(x_1, y_1) = (4, 3)$
+>> $y = \dfrac12 x + 1$ || Expand and add $3$. || A1
+>> [[plot -4 8 -3 6 | grid | step 1 1 | line -2,8 | line 0.5,1 | pt 4,3 nw (4, 3) | name 0.5,5.5 L]] || Draw both lines to see the result.
+~check $\dfrac12(4) + 1 = 3$, so $(4, 3)$ is on the line. The picture shows a right angle where the lines meet.
+= $y = \dfrac12 x + 1$
+?? R(1,2)*4+1==3 and -2*R(1,2)==-1
+@@take m8a-unit2 a: f9=Advanced
+
+@@page 3 | Linear models in real life | 4.02, 4.04 | 2 | Writing linear equations | C
+Turn a situation into a linear equation, and say what its numbers mean.
+@@mcq Key idea
+A gym costs $800$ baht to join and $450$ baht each month. Which equation gives the total cost $C$ after $m$ months?
+* $C = 450m + 800$ :: The monthly price is the slope and the joining fee is the start.
+- $C = 800m + 450$ :: This pays the joining fee every month. ::: Swapped the rate and the start.
+- $C = 1250m$ :: This also pays the joining fee every month. ::: Added the two prices before multiplying.
+- $C = 450m - 800$ :: The fee is paid, so it is added. ::: Took the fee as money back.
+~plan Look for the number that repeats each month and the number that is paid once.
+>> Rate: $450$ baht each month. Start: $800$ baht || Sort the two numbers.
+>> $C = 450m + 800$ || The rate is multiplied by $m$, and the start is added.
+~rule Slope-intercept form | $m = 450$, $b = 800$
+~check After $2$ months: $800 + 450 + 450 = 1700$, and $450(2) + 800 = 1700$.
+?? 450*2+800==1700
+@@mcq First step
+A plant is $14$ cm tall after $3$ weeks and $26$ cm tall after $7$ weeks. It grows at a constant rate. What do you find first to write an equation?
+* The growth each week, $\dfrac{26 - 14}{7 - 3}$ :: This rate is the slope.
+- The average height, $\dfrac{14 + 26}{2}$ :: An average height is not a rate. ::: Averaged the two values.
+- $\dfrac{26}{7}$ :: The plant did not have to start at $0$ cm. ::: Assumed that the height is proportional to the time.
+- $\dfrac{7 - 3}{26 - 14}$ :: This is weeks for each centimeter. ::: Turned the slope upside down.
+~plan The facts are two points, $(3, 14)$ and $(7, 26)$, and the rate is constant. That describes a line.
+>> $\dfrac{26 - 14}{7 - 3} = 3$ cm each week || Divide the change in height by the change in time.
+~rule Slope | $(3, 14)$ and $(7, 26)$
+~check From week $3$, four weeks of $3$ cm give $14 + 12 = 26$ cm.
+?? R(26-14,7-3)==3
+@@mcq Conclusion
+The value of a computer, in baht, after $t$ years is $V = 24\,000 - 4000t$. Which statement is **false**?
+* The computer is worth $4000$ baht after one year :: It loses $4000$ baht and is worth $20\,000$ baht.
+- The computer cost $24\,000$ baht when it was new :: At $t = 0$ the value is $24\,000$. ::: Did not read the starting value.
+- The value falls by the same amount each year :: The slope is constant. ::: Did not connect a line with a constant change.
+- The value is $0$ after $6$ years :: $24\,000 \div 4000 = 6$. ::: Did not check the point where $V = 0$.
+~plan Read the two numbers of the model: the start and the change for each year. Then test each statement.
+>> $V = 24\,000 - 4000(1) = 20\,000$ || Put $t = 1$ into the model.
+~rule Substitution | $t = 1$
+~check $24\,000 - 4000(6) = 0$ and $V$ is $24\,000$ at the start, so the other statements are true.
+?? 24000-4000==20000 and 24000-4000*6==0
+@@frq Basic | Printing shirts
+A shop charges a fee of $600$ baht for a design, and then $120$ baht for each shirt.
+(a) [2] Write an equation for the total cost $C$ of $n$ shirts.
+~plan The fee is paid once. The other price is paid for every shirt.
+>> The rate is $120$ and the start is $600$ || Sort the two numbers. || M1
+>> $C = 120n + 600$ || Multiply the rate by $n$ and add the fee. || A1
+~rule Slope-intercept form | $m = 120$, $b = 600$
+~check One shirt costs $120 + 600 = 720$ baht.
+= $C = 120n + 600$
+?? 120*1+600==720
+(b) [2] A class pays $3000$ baht. How many shirts did it buy?
+~plan The total is known, so put it in for $C$ and solve.
+>> $120n + 600 = 3000$ || Substitute the total. || M1
+~rule Substitution | $C = 3000$
+>> $n = \dfrac{2400}{120} = 20$ || Subtract $600$, then divide by $120$. || A1
+~check $20 \times 120 = 2400$, and with the fee it is $3000$ baht.
+= $20$ shirts
+?? 120*20+600==3000
+@@frq On-level | A slow puncture
+The pressure in a bicycle tire falls at a constant rate. It is $58$ psi after $2$ hours and $46$ psi after $8$ hours.
+(a) [3] Write an equation for the pressure $P$ after $t$ hours.
+~plan The two facts are points on a line. Find the slope, then work back to the start.
+>> $\dfrac{46 - 58}{8 - 2} = -2$ || Divide the change in pressure by the change in time. || M1
+~rule Slope | $(2, 58)$ and $(8, 46)$
+>> $58 = -2(2) + b$, so $b = 62$ || Put one point into $P = -2t + b$. || M1
+~rule Slope-intercept form | $m = -2$, $t = 2$, $P = 58$
+>> $P = -2t + 62$ || Write the model. || A1
+~check The other point fits: $-2(8) + 62 = 46$.
+= $P = -2t + 62$
+?? -2*8+62==46 and -2*2+62==58
+(b) [2] What do the slope and the $P$-intercept mean here?
+~plan Read each number with its units.
+>> The slope, $-2$: the pressure falls by $2$ psi each hour || The units are psi for each hour. || A1
+>> The intercept, $62$: the pressure was $62$ psi at the start || This is the value at $t = 0$. || A1
+~rule Slope-intercept form | $m = -2$, $b = 62$
+~check From $62$ psi, two hours of losing $2$ psi give $58$ psi, as in the question.
+= It loses $2$ psi each hour; it started at $62$ psi
+(c) [2] The tire is not safe below $40$ psi. After how many hours does it reach $40$ psi?
+~plan Put $P = 40$ into the model and solve for $t$.
+>> $-2t + 62 = 40$ || Substitute the pressure. || M1
+~rule Substitution | $P = 40$
+>> $t = 11$ || Subtract $62$, then divide by $-2$. || A1
+~check From $46$ psi at $8$ hours, it needs to lose $6$ psi more. That takes $3$ hours, and $8 + 3 = 11$.
+= $11$ hours
+?? -2*11+62==40
+@@take m8a-unit2 5: f3
+
+@@page 4 | Scatter plots and correlation | 4.07, 4.08 | | Lines and data | C
+Describe the direction and the strength of a pattern, and read $r$.
+@@take aps-unit4 3: m2
+@@take m9r-unit7 4: m1 m2
+@@take aps-unit4 4: f1
+@@take aps-unit4 3: f1=On-level f4
+
+@@page 5 | Line of best fit and predictions | 4.06, 4.09 | 4 | Lines and data | C
+Find the line with technology, say what it means, and predict with it.
+@@take m9r-unit7 4: m4
+@@take m9r-unit7 5: m1 m2
+@@take m9r-unit7 4: f1 f2
+@@take m9r-unit7 5: f3
+
+@@page 6 | Residuals | 4.10 | 5 | Lines and data | C
+Compare a real value with the value that the line predicts.
+@@take m9r-unit7 6: m1
+@@mcq Key idea
+The graph shows a line of best fit and four data points. Which point has a positive residual?
+
+[[plot 0 10 0 10 | grid | step 1 1 | line 0.5,3 | pt 2,2.5 s A | pt 4,7 n B | pt 6,6 se C | pt 8,5 s D]]
+* $B$ :: It is above the line, so the real value is larger than the prediction.
+- $A$ :: It is below the line. ::: Mixed up above and below.
+- $C$ :: It is on the line, so its residual is $0$. ::: Took a positive $y$-value for a positive residual.
+- $D$ :: It is below the line, although it is far to the right. ::: Looked at $x$ in place of the height.
+~plan A residual compares the point with the line at the same $x$. Look for the point above the line.
+>> At $x = 4$ the line has height $0.5(4) + 3 = 5$ || Find the prediction under $B$.
+~rule Substitution | $x = 4$
+>> $7 - 5 = 2$ || Subtract the prediction from the real value.
+~rule Residual | real value $7$, predicted value $5$
+~check For $A$ it is $2.5 - 4 = -1.5$, for $C$ it is $0$ and for $D$ it is $5 - 7 = -2$.
+?? 7-(R(1,2)*4+3)==2 and R(1,2)*8+3==7 and R(1,2)*6+3==6
+@@mcq First step
+A line of best fit is $y = 2.4x + 15$. You want the residual of the point $(10, 36)$. What do you do first?
+* Find $2.4(10) + 15$ :: This is the predicted value.
+- Find $36 - 10$ :: The residual compares two $y$-values, not $y$ with $x$. ::: Subtracted the coordinates.
+- Solve $2.4x + 15 = 36$ :: This finds an $x$-value. ::: Put the $y$-value into the line.
+- Find $36 - 15$ :: The intercept is the prediction only at $x = 0$. ::: Used the intercept as the prediction.
+~plan A residual needs the real value and the predicted value. The real one is given.
+>> $2.4(10) + 15 = 39$ || Put $x = 10$ into the line.
+~rule Substitution | $x = 10$
+>> $36 - 39 = -3$ || Subtract the prediction from the real value.
+~rule Residual | real value $36$, predicted value $39$
+~check The residual is negative, so the point is below the line, and $36$ is less than $39$.
+?? 36-(24*10//10+15)==-3
+@@take m9r-unit7 6: f1
+@@frq On-level | Study cards
+The line of best fit $y = 6x + 40$ predicts a quiz score from the number of hours of study, $x$. The table shows three students.
+
+| Student ¦ Ann ¦ Boss ¦ Chai |
+| Hours ¦ $3$ ¦ $5$ ¦ $8$ |
+| Score ¦ $62$ ¦ $64$ ¦ $88$ |
+(a) [4] Find the residual for each student.
+~plan For each student, find the score that the line predicts. Then subtract it from the real score.
+>> Predictions: $6(3) + 40 = 58$, $\; 6(5) + 40 = 70$, $\; 6(8) + 40 = 88$ || Put each number of hours into the line. || M1
+~rule Substitution | $x = 3$, $5$ and $8$
+>> Ann: $62 - 58 = 4$ || Real minus predicted. || A1
+~rule Residual | real value $62$, predicted value $58$
+>> Boss: $64 - 70 = -6$ || Real minus predicted. || A1
+>> Chai: $88 - 88 = 0$ || Real minus predicted. || A1
+~check Add each residual to its prediction: $58 + 4$, $70 - 6$ and $88 + 0$ give the scores in the table.
+= Ann $4$, Boss $-6$, Chai $0$
+?? 62-(6*3+40)==4 and 64-(6*5+40)==-6 and 88-(6*8+40)==0
+(b) [2] Who did better than the line predicted? How would that point look on the graph?
+~plan The sign of a residual tells you which side of the line the point is on.
+>> Ann, because $4$ is positive || Look for a positive residual. || A1
+~rule Residual | real value larger than the predicted value
+>> The point is $4$ units above the line || The residual is a vertical distance. || R1
+~check Boss has a negative residual, so that point is below the line, and Chai's point is on it.
+= Ann; the point is $4$ units above the line
+@@frq Advanced | A missing measurement
+A line of best fit for the length of a snake is $y = 1.5x + 22$, where $x$ is its age in months and $y$ is its length in centimeters.
+(a) [2] A snake of age $12$ months has a residual of $-2.5$ cm. Find its real length.
+~plan Work backwards. The real length is the prediction with the residual added.
+>> $1.5(12) + 22 = 40$ || Find the predicted length. || M1
+~rule Substitution | $x = 12$
+>> $40 + (-2.5) = 37.5$ cm || Add the residual to the prediction. || A1
+~rule Residual | real value $=$ predicted value $+$ residual
+~check $37.5 - 40 = -2.5$, which is the residual that was given.
+= $37.5$ cm
+?? R(3,2)*12+22==40
+(b) [3] A snake that is $49$ cm long has a residual of $3$ cm. Find its age.
+~plan Find the predicted length first. Then use the line to get the age.
+>> The predicted length is $49 - 3 = 46$ || Subtract the residual from the real length. || M1
+~rule Residual | real value $49$, residual $3$
+>> $1.5x + 22 = 46$ || Set the line equal to the prediction. || M1
+>> $x = \dfrac{24}{1.5} = 16$ months || Subtract $22$, then divide by $1.5$. || A1
+~rule Balancing an equation
+~check $1.5(16) + 22 = 46$, and $49$ is $3$ more than that.
+= $16$ months
+?? R(3,2)*16+22==46
+
+@@page 7 | Correlation and causation | 4.11 | 4 | Lines and data | C
+Decide if one thing causes another, or if they only go together.
+@@take m9r-unit7 5: m3
+@@take aps-unit4 4: m4
+@@mcq Key idea
+Which pair of quantities has a correlation, and also a clear cause?
+* The number of hours a lamp is on and the electricity it uses :: Leaving the lamp on is what uses the electricity.
+- The shoe size of children and how well they read :: Older children have larger feet and read better. Age explains both. ::: Took a link for a cause.
+- The number of umbrellas sold and the number of car accidents :: Rain explains both. ::: Took a link for a cause.
+- The number of fans running and the number of cold drinks sold :: Hot weather explains both. ::: Took a link for a cause.
+~plan For each pair, ask what would happen if you changed only the first quantity.
+>> More hours of the lamp use more electricity || Change only the hours, and the electricity must change.
+~rule Association and cause | the lamp uses electricity directly
+~check Buying children larger shoes would not help them to read, so the second pair is not a cause.
+@@frq Basic | Cause or not?
+For each pair, there is a positive correlation. Say if the first causes the second. Give a reason.
+(a) [2] The amount of water given to rice plants (up to a limit) and how much they grow.
+~plan Ask if changing only the water would change the growth.
+>> Yes, it is a cause || Plants need water in order to grow. || A1
+~rule Association and cause | water acts directly on the plant
+>> With more water and everything else the same, the plants grow more || Say why the change comes from the water. || R1
+~check You could test this: grow two groups of plants that differ only in their water.
+= Yes: water makes the plants grow
+(b) [2] The number of fire trucks at a fire and the damage from the fire.
+~plan Ask what else could make both numbers large.
+>> No, it is not a cause || The trucks do not make the damage. || A1
+~rule Association and cause | another quantity can explain both
+>> A larger fire needs more trucks, and it also does more damage || Name the quantity behind both. || R1
+~check Sending fewer trucks to the same fire would not make the damage smaller.
+= No: the size of the fire explains both
+@@take aps-unit4 4: f3
+@@take aps-unit4 b: f4
+
+@@page 8 | Values of a piecewise function | 4.12 | b1.7 | Piecewise functions | C
+Choose the right rule for each input, from an equation or a graph.
+@@take m9r-unit7 7: m1 m2 m3 f1
+@@frq On-level | Which rule applies?
+$$f(x) = \begin{cases} -2x + 1 & x \le 0 \\ x + 4 & 0 < x < 5 \\ 10 & x \ge 5 \end{cases}$$
+(a) [4] Find $f(-3)$, $f(0)$, $f(2)$ and $f(5)$.
+~plan For each input, look at the conditions first. Then use only the rule that goes with it.
+>> $f(-3) = -2(-3) + 1 = 7$ || $-3 \le 0$, so use the first line. || A1
+~rule Piecewise function | $-3 \le 0$
+>> $f(0) = -2(0) + 1 = 1$ || $0 \le 0$ is true, so $0$ also uses the first line. || A1
+>> $f(2) = 2 + 4 = 6$ || $2$ is between $0$ and $5$, so use the second line. || A1
+~rule Piecewise function | $0 < 2 < 5$
+>> $f(5) = 10$ || $5 \ge 5$, so use the third line, which is always $10$. || A1
+~check Each input fits only one condition, so there is only one value for each.
+= $7$, $1$, $6$ and $10$
+?? -2*-3+1==7 and 2+4==6
+(b) [2] Find the value of $x$ in the second piece for which $f(x) = 7$.
+~plan Use only the second rule, then check that the answer is in its domain.
+>> $x + 4 = 7$, so $x = 3$ || Set the second rule equal to $7$ and solve. || M1
+~rule Function notation | the output is $7$
+>> $0 < 3 < 5$, so $x = 3$ is allowed || Compare it with the condition. || A1
+~rule Piecewise function | $0 < 3 < 5$
+~check Put $3$ back into the function: $f(3) = 3 + 4$, which is $7$, and the first and third lines do not apply to $3$.
+= $x = 3$
+?? 3+4==7
+@@take m9r-unit7 7: f3
+
+@@page 9 | Graphs and domains of piecewise functions | 4.12 | 8, b3.5 | Piecewise functions | C
+Draw each piece only on its own part of the $x$-axis.
+@@take m9r-unit7 8: m1 m2 m4 f1
+@@frq On-level | Write each domain
+The graph of a function with three pieces is shown.
+
+[[plot -7 8 -5 6 | grid | step 1 1 | seg -6,2 -2,2 cc | seg -2,-4 3,1 oc | seg 3,5 7,3 oc | pt -6,2 n (−6, 2) | pt -2,2 n (−2, 2) | tag -2,-4 w (−2, −4) | pt 3,1 e (3, 1) | tag 3,5 n (3, 5) | pt 7,3 ne (7, 3)]]
+(a) [3] Write the domain of each piece as an inequality.
+~plan Read each piece from left to right along the $x$-axis. A closed circle is included and an open one is not.
+>> Left piece: $-6 \le x \le -2$ || Both circles are closed. || A1
+~rule Domain and range | $x$ from $-6$ to $-2$
+>> Middle piece: $-2 < x \le 3$ || Open at $-2$ and closed at $3$. || A1
+>> Right piece: $3 < x \le 7$ || Open at $3$ and closed at $7$. || A1
+~check $-2$ and $3$ are each used by only one piece, so this is a function.
+= $-6 \le x \le -2$, $\; -2 < x \le 3$, $\; 3 < x \le 7$
+(b) [2] Find $f(-2)$ and $f(3)$.
+~plan At each of these inputs, look for the closed circle.
+>> $f(-2) = 2$ || The closed circle at $x = -2$ is at height $2$. || A1
+~rule Piecewise function | $-2$ belongs to the left piece
+>> $f(3) = 1$ || The closed circle at $x = 3$ is at height $1$. || A1
+~rule Piecewise function | $3$ belongs to the middle piece
+~check The open circles, at heights $-4$ and $5$, are not values of the function.
+= $f(-2) = 2$ and $f(3) = 1$
+(c) [3] Write the rule for the middle piece.
+~plan The middle piece is part of a line, so find its slope from its two ends.
+>> $\dfrac{1 - (-4)}{3 - (-2)} = 1$ || Find the slope. || M1
+~rule Slope | $(-2, -4)$ and $(3, 1)$
+>> $y - 1 = 1(x - 3)$ || Use the point $(3, 1)$. || M1
+~rule Point-slope form | $m = 1$, $(x_1, y_1) = (3, 1)$
+>> $f(x) = x - 2$ for $-2 < x \le 3$ || Add $1$ and write the domain. || A1
+~check At $x = 0$ the rule gives $-2$, and the graph crosses the $y$-axis at $-2$.
+= $f(x) = x - 2$
+?? -2-2==-4 and 3-2==1
+@@take m9r-unit7 8: f3
+
+@@page 10 | Arithmetic sequences | Arithmetic sequences | 3 | Sequences | C
+Find the common difference, write the $n$th term, and use it to find a far term.
+@@take m8a-unit5 6: m1 m2 m3 f1 f2 f3

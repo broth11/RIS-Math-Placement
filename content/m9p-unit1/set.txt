@@ -1,0 +1,93 @@
+@@take 1 | m9r-unit1 a: m1
+@@mcq 2 | First step
+What is $5 - 2(x - 4) = 9$ after the bracket is expanded?
+* $5 - 2x + 8 = 9$ :: $-2 \times (-4) = +8$.
+- $5 - 2x - 8 = 9$ :: Check the sign of $-2 \times (-4)$. ::: Kept a minus sign on the last term.
+- $3(x - 4) = 9$ :: Multiply before you subtract. The $2$ belongs to the bracket. ::: Worked out $5 - 2$ first.
+- $5 - 2x - 4 = 9$ :: The $-2$ multiplies both terms. ::: Multiplied only the first term.
+~plan Multiplying comes before subtracting, so $-2$ goes to both terms in the bracket and $5$ waits.
+>> $-2(x - 4) = -2x + 8$ || Multiply each term by $-2$.
+~rule Distributive property | $a = -2$, $b = x$, $c = 4$
+>> $5 - 2x + 8 = 9$ || Put the $5$ back in front.
+~check Both forms have the solution $x = 2$: $5 - 2(-2) = 9$ and $5 - 4 + 8 = 9$.
+?? 5-2*(2-4)==9 and 5-4+8==9
+@@take 3 | m9r-unit1 a: m2
+@@mcq 4 | First step
+A taxi charges $35$ baht to start and $6$ baht for each kilometer. A ride costs $113$ baht. Which equation finds the distance, $d$ km?
+* $35 + 6d = 113$ :: The start charge is paid once, and $6$ baht is paid $d$ times.
+- $35d + 6 = 113$ :: The $35$ baht is paid only once. ::: Multiplied the fixed charge by the distance.
+- $41d = 113$ :: The two charges cannot be joined before multiplying. ::: Added a fixed amount and a rate.
+- $6(d + 35) = 113$ :: This charges $6$ baht for each of the $35$ baht. ::: Put the fixed charge inside the bracket.
+~plan Decide which amount depends on the distance. That one is multiplied by $d$.
+~skip rule: writing an equation from words
+>> cost $= 35 + 6 \times d$ || Add the start charge to the charge for $d$ kilometers.
+>> $35 + 6d = 113$ || Set the cost equal to $113$.
+~check It gives $6d = 78$ and $d = 13$, a sensible distance for a taxi.
+?? 35+6*13==113
+@@take 5 | m8a-unit1 a: m6
+@@take 6 | unit1 a: m11
+@@mcq 7 | Key idea
+A plant is $h(t) = 4 + 3t$ cm tall after $t$ weeks. What does $h(5) = 19$ mean?
+* After $5$ weeks the plant is $19$ cm tall :: The input is weeks and the output is centimeters.
+- After $19$ weeks the plant is $5$ cm tall :: The number in the bracket is the input. ::: Swapped the input and the output.
+- The plant grows $19$ cm in $5$ weeks :: It was already $4$ cm tall at the start. ::: Took the height for the growth.
+- $h$ times $5$ is $19$ :: The brackets show an input, not multiplication. ::: Read function notation as a product.
+~plan Match each number to its unit: the number in the bracket is $t$ and the result is $h$.
+>> $t = 5$ weeks, $h = 19$ cm || Name the input and the output.
+~rule Function notation | $a = 5$
+~check $4 + 3(5) = 19$, so the statement is true for this rule.
+?? 4+3*5==19
+@@take 1 | m9r-unit1 a: f1
+@@take 2 | unit1 a: f4
+@@take 3 | unit1 4: f2
+@@frq 4 | On-level | Two shelves
+A plank is $210$ cm long. It is cut into two shelves. One shelf is $36$ cm longer than the other.
+
+[[geo auto 320 70 | poly 0,0 8.7,0 8.7,1.2 0,1.2 | poly 8.7,0 21,0 21,1.2 8.7,1.2 | side 8.7,0 0,0 s | side 21,0 8.7,0 s + 36]]
+(a) [2] Let the shorter shelf be $s$ cm. Write an equation for the length of the plank.
+~plan The two pieces together make the whole plank, so add their lengths.
+~skip rule: writing an equation from words
+>> longer shelf $= s + 36$ || Write the longer shelf in terms of $s$. || M1
+>> $s + (s + 36) = 210$ || Add the two lengths, and set the sum equal to $210$. || A1
+~check If the shelves were equal each would be $105$ cm, so $s$ must be less than $105$.
+= $s + (s + 36) = 210$
+(b) [3] Find the length of each shelf.
+~plan Collect the $s$-terms first. Then it is a two-step equation.
+>> $2s + 36 = 210$ || Add the like terms. || M1
+~rule Like terms | $s + s$
+>> $2s = 174$, so $s = 87$ || Subtract $36$ from both sides, then divide by $2$. || A1
+~rule Balancing an equation | subtract $36$
+>> $87 + 36 = 123$ || Find the longer shelf too. || A1
+~check $87 + 123 = 210$, and the difference is $36$.
+= $87$ cm and $123$ cm
+?? 87+123==210 and 123-87==36
+@@take 5 | m9r-unit1 a: f5
+@@take 6 | unit1 b: f19
+@@take 7 | m9r-unit2 a: f2
+@@take 4,2,6 | m9r-unit1 a: f12
+@@frq 3,4,7 | Multistage | Two water tanks
+Tank A holds $P(t) = 40 + 12t$ liters after $t$ minutes. Tank B holds $Q(t) = 100 + 8t$ liters after $t$ minutes.
+(a) [2] Find $P(10)$ and $Q(10)$. Which tank holds more water after $10$ minutes?
+~plan The input is the time, so replace $t$ with $10$ in both rules.
+>> $P(10) = 40 + 120 = 160$ and $Q(10) = 100 + 80 = 180$ || Substitute $t = 10$ in each function. || M1
+~rule Function notation | $a = 10$
+>> Tank B || Compare the two amounts. || A1
+~check B starts $60$ liters ahead and loses $4$ liters of its lead each minute. After $10$ minutes it leads by $20$.
+= Tank B ($180$ L against $160$ L)
+?? 40+120==160 and 100+80==180
+(b) [3] When do the tanks hold the same amount?
+~plan "The same amount" means equal outputs, so set the two rules equal.
+>> $40 + 12t = 100 + 8t$ || Write $P(t) = Q(t)$. || M1
+>> $4t = 60$ || Subtract $8t$ and $40$ from both sides. || M1
+~rule Balancing an equation
+>> $t = 15$ || Divide both sides by $4$. || A1
+~check At that time both tanks hold $220$ liters: $40 + 180$ and $100 + 120$.
+= After $15$ minutes
+?? 40+12*15==100+8*15
+(c) [2] Tank C holds $R(t) = 55 + 12t$ liters. Is there a time when tanks A and C hold the same amount? Explain.
+~plan Both tanks gain $12$ liters a minute. Think about what that does to the gap between them.
+>> $40 + 12t = 55 + 12t$ gives $40 = 55$ || Set the rules equal, and subtract $12t$ from both sides. || M1
+~rule Variable cancels out | a false statement
+>> $40 = 55$ is false, so there is no such time || State what a false statement means. || R1
+~check Tank C is always $15$ liters ahead.
+= No, tank C always holds $15$ liters more

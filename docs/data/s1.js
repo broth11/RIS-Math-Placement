@@ -3748,7 +3748,7 @@ window.UNITS.s1={
       {
        "label": "a",
        "marks": 4,
-       "text": "Fill in the four cells.\n\n| ¦ Random assignment ¦ No random assignment\n| Random sample ¦ cause, population ¦ association, population\n| No random sample ¦ cause, similar people ¦ association, similar people",
+       "text": "Fill in the four cells.",
        "sol": [
         {
          "p": "The row decides about the population, and the column decides about the cause."
@@ -3788,6 +3788,10 @@ window.UNITS.s1={
          "w": "Neither: association, for people like those in the study",
          "r": "No kind of chance.",
          "m": "A1"
+        },
+        {
+         "f": "| ¦ Random assignment ¦ No random assignment\n| Random sample ¦ cause, population ¦ association, population\n| No random sample ¦ cause, similar people ¦ association, similar people",
+         "c": ""
         },
         {
          "k": "Moving down in the table changes only the group, and moving right changes only the kind of claim."

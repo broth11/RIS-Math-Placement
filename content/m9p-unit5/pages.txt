@@ -1,0 +1,661 @@
+@@page 1 | Points, lines, planes and rays | 5.01, 5.08, 5.09 | | Points and segments | C
+Name the parts of a figure, and say which points share a line or a plane.
+@@mcq Key idea
+Which three points are collinear?
+
+[[geo auto 320 210 | poly 0,0 7,0 9,3.6 2,3.6 | arr 4.5,1.8 1.7,0.8 | arr 4.5,1.8 7.3,2.8 | dot 2.7,1.157 | dot 4.5,1.8 | dot 6.3,2.443 | dot 5.6,0.7 | tag 2.7,1.157 n A | tag 4.5,1.8 n B | tag 6.3,2.443 n C | tag 5.6,0.7 e D]]
+* $A$, $B$ and $C$ :: One line passes through all three.
+- $A$, $B$ and $D$ :: $D$ is not on the line through $A$ and $B$. ::: Took points in the same plane for points on the same line.
+- $B$, $C$ and $D$ :: $D$ is not on the line through $B$ and $C$. ::: Took points in the same plane for points on the same line.
+- All four points :: All four are in the same plane, but not on one line. ::: Mixed up collinear and coplanar.
+~plan "Collinear" means on one line. Look for a line in the figure and see which points it passes through.
+>> The line passes through $A$, $B$ and $C$ || Follow the line from end to end.
+~rule Collinear and coplanar | $A$, $B$ and $C$ are on one line
+~check $D$ is below the line, so any three points that include $D$ need a bend.
+@@mcq Common mistake
+A line contains the points $P$, $Q$ and $R$, in that order. The point $S$ is not on the line. Which name for the plane is **not** correct?
+* Plane $PQR$ :: These points are on one line, and many planes contain that line.
+- Plane $PQS$ :: $S$ is not on line $PQ$, so these points fix one plane. ::: Thought that a plane needs three points in a row.
+- Plane $QRS$ :: These points are not on one line. ::: Thought that the letters must start with $P$.
+- Plane $SRP$ :: The order of the letters does not matter. ::: Thought that the order matters.
+~plan Three points name a plane only when they are not on one line. Check each set of letters.
+>> $P$, $Q$ and $R$ are on one line || Look for the set that does not include $S$.
+~rule Naming a plane | $P$, $Q$ and $R$ are collinear
+~check Think of the pages of an open book. The spine is one line, and every page is a different plane through it.
+@@mcq Definition
+$E$ is between $D$ and $F$ on a line. Which two rays are opposite rays?
+
+[[geo auto 300 90 | arr 4,0 0,0 | arr 4,0 9,0 | dot 1.5,0 | dot 4,0 | dot 7,0 | tag 1.5,0 n D | tag 4,0 n E | tag 7,0 n F]]
+* $\overrightarrow{ED}$ and $\overrightarrow{EF}$ :: Both start at $E$ and they go in opposite directions.
+- $\overrightarrow{DE}$ and $\overrightarrow{FE}$ :: They point toward each other, and they start at different points. ::: Looked at the directions only.
+- $\overrightarrow{DE}$ and $\overrightarrow{DF}$ :: They start at $D$ and go the same way, so they are the same ray. ::: Looked at the starting point only.
+- $\overrightarrow{ED}$ and $\overrightarrow{FD}$ :: They start at different points. ::: Did not read the first letter as the start.
+~plan The first letter of a ray is its starting point. Opposite rays need the same first letter.
+>> $\overrightarrow{ED}$ starts at $E$ and goes left. $\overrightarrow{EF}$ starts at $E$ and goes right || Read each name as "start, then direction".
+~rule Opposite rays | both start at $E$
+~check Together the two rays cover the whole line, with no part left out.
+@@frq Basic | Name what you see
+The figure shows a plane $\mathcal{M}$, a line in the plane, and a line that passes through the plane at $J$.
+
+[[geo auto 320 260 | poly 0,0 8,0 10,4 2,4 | arr 5,2 2.2,1.2 | arr 5,2 8.2,2.914 | arr 5,2 5,6.2 | dash 5,2 5,0 | arr 5,0 5,-1.6 | dot 3.2,1.486 | dot 5,2 | dot 7,2.571 | dot 5,4.8 | tag 3.2,1.486 n G | tag 5,2 se J | tag 7,2.571 n H | tag 5,4.8 e K | name 1.2,0.5 M]]
+(a) [2] Name three collinear points and one point that is not in plane $\mathcal{M}$.
+~plan Follow each line for the first answer. For the second, look for a point above or below the flat surface.
+>> $G$, $J$ and $H$ || They are on the line in the plane. || A1
+~rule Collinear and coplanar | $G$, $J$ and $H$ are on one line
+>> $K$ || It is above the plane. || A1
+~check $J$ is on both lines and is in the plane, so it cannot be the second answer.
+= $G$, $J$, $H$; $\; K$
+(b) [2] Name a pair of opposite rays, and write another name for line $GJ$.
+~plan Opposite rays start at a point in the middle of a line. A line can be named by any two of its points.
+>> $\overrightarrow{JG}$ and $\overrightarrow{JH}$ || Both start at $J$. || A1
+~rule Opposite rays | both start at $J$
+>> $\overleftrightarrow{GH}$ || Choose another two points on the same line. || A1
+~check $\overleftrightarrow{JH}$ is also right, since $J$ and $H$ are on the same line.
+= $\overrightarrow{JG}$ and $\overrightarrow{JH}$; $\; \overleftrightarrow{GH}$
+@@frq On-level | Where do they meet?
+A box has the corners $A$, $B$, $C$, $D$ at the front and $E$, $F$, $G$, $H$ at the back.
+
+[[geo auto 300 210 | poly 0,0 5,0 5,3 0,3 | seg 5,0 7,1.6 | seg 7,1.6 7,4.6 | seg 7,4.6 5,3 | seg 7,4.6 2,4.6 | seg 2,4.6 0,3 | dash 0,0 2,1.6 | dash 2,1.6 7,1.6 | dash 2,1.6 2,4.6 | tag 0,0 sw A | tag 5,0 s B | tag 5,3 se C | tag 0,3 w D | tag 2,1.6 nw E | tag 7,1.6 e F | tag 7,4.6 ne G | tag 2,4.6 nw H]]
+(a) [2] What is the intersection of $\overleftrightarrow{AB}$ and $\overleftrightarrow{BC}$? What is the intersection of the front face and the top face?
+~plan "Intersection" means the part that two figures share. Look at the figure for what is in both.
+>> Point $B$ || Two lines that cross share one point. || A1
+>> Line $CD$ || Two planes that cross share a line. || A1
+~rule Collinear and coplanar | $C$ and $D$ are in both faces
+~check The front face has corners $A$, $B$, $C$ and $D$. The top face has $D$, $C$, $G$ and $H$. They share $C$ and $D$.
+= Point $B$; $\;$ line $CD$
+(b) [2] Are $A$, $B$ and $G$ coplanar? Are $A$, $B$, $C$ and $E$ coplanar?
+~plan Any three points share a plane. For four points, take the plane of three of them and check the fourth.
+>> Yes || Three points are always in one plane. || A1
+~rule Collinear and coplanar | three points
+>> No: $A$, $B$ and $C$ are on the front face, and $E$ is at the back || Check the fourth point against the plane of the other three. || A1
+~check The plane through $A$, $B$ and $G$ cuts the box in a slope and also passes through $H$.
+= Yes; no
+@@frq Advanced | Drawing lines through points
+(a) [2] Three points are not collinear. How many different lines can you draw through two of the points at a time? Draw a figure.
+~plan Each line needs two points. Join each pair once.
+>> [[geo auto 200 150 | dot 0,0 | dot 5,0 | dot 2,3.2 | tag 0,0 sw A | tag 5,0 se B | tag 2,3.2 n C | seg 0,0 5,0 | seg 5,0 2,3.2 | seg 2,3.2 0,0]] || Mark three points, call them $A$, $B$ and $C$, and join each pair. || M1
+>> $AB$, $BC$ and $AC$: $3$ lines || List the pairs. || A1
+~rule Collinear and coplanar | the points are not on one line
+~check If the three points were collinear, all three pairs would give the same line.
+= $3$ lines
+(b) [3] Four points are in a plane, and no three of them are collinear. How many lines can you draw now? Explain.
+~plan Add one more point to part (a), and count only the new lines.
+>> The first three points give $3$ lines || Use part (a). || M1
+>> The fourth point joins to each of the first three, which gives $3$ new lines || Count the pairs that include the new point. || M1
+>> $3 + 3 = 6$ lines || Add. || A1
+~rule Collinear and coplanar | no three points are on one line
+~check Count another way: each of the $4$ points is on $3$ lines. That is $12$ ends, and each line has $2$ points, so there are $12 \div 2 = 6$ lines.
+= $6$ lines
+?? 4*3//2==6
+
+@@page 2 | Segments and segment addition | Segment addition and bisectors | 1, b1.2 | Points and segments | C
+Find missing lengths when a segment is cut into parts.
+@@mcq Key idea
+$B$ is between $A$ and $C$. $AB = 7$ and $AC = 19$. What is $BC$?
+
+[[geo auto 300 90 | seg 0,0 9,0 | dot 0,0 | dot 3.3,0 | dot 9,0 | tag 0,0 n A | tag 3.3,0 n B | tag 9,0 n C | side 0,0 3.3,0 7]]
+* $12$ :: The two parts add to $19$.
+- $26$ :: $19$ is the whole segment, not the other part. ::: Added the two numbers.
+- $9.5$ :: $B$ is not said to be the midpoint. ::: Took half of the whole.
+- $19$ :: That is the length of the whole segment. ::: Read the wrong segment.
+~plan $AC$ is the whole and $AB$ is one part. Find the other part.
+>> $7 + BC = 19$ || Write that the parts make the whole.
+~rule Segment addition | $AB = 7$, $AC = 19$
+>> $BC = 12$ || Subtract $7$ from both sides.
+~check $BC$ looks longer than $AB$ in the figure, and $7 + 12 = 19$.
+?? 7+12==19
+@@mcq First step
+$M$ is the midpoint of $PQ$. $PM = 3x + 2$ and $MQ = 5x - 8$. Which equation do you write?
+* $3x + 2 = 5x - 8$ :: A midpoint makes two equal parts.
+- $(3x + 2) + (5x - 8) = 180$ :: That is a rule for angles on a line. ::: Used an angle rule for lengths.
+- $3x + 2 = 2(5x - 8)$ :: The whole is twice a part, but both of these are parts. ::: Took one part for the whole.
+- $(3x + 2) + (5x - 8) = 0$ :: The sum is the length of $PQ$, which is not $0$. ::: Set a length equal to $0$.
+~plan The word "midpoint" gives you the equation: the two parts have the same length.
+>> $3x + 2 = 5x - 8$ || Write $PM = MQ$.
+~rule Midpoint of a segment | $PM = 3x + 2$, $MQ = 5x - 8$
+~check Solving gives $x = 5$. Then $PM = 17$ and $MQ = 17$, which are equal.
+?? 3*5+2==5*5-8==17
+@@mcq Definition
+A line $k$ crosses segment $ST$ at its midpoint, $M$. $ST = 26$. Which statement must be true?
+* $SM = 13$ :: Line $k$ bisects the segment, so each part is half of $26$.
+- $k$ is perpendicular to $ST$ :: A bisector can cross at any angle. ::: Thought that every bisector is perpendicular.
+- $SM = 26$ :: $26$ is the whole segment. ::: Took the whole for a part.
+- $k$ has length $26$ :: A line has no end, so it has no length. ::: Mixed up the line and the segment.
+~plan Use only what is given. A midpoint tells you about the two parts of the segment.
+>> $SM = \dfrac{26}{2} = 13$ || Take half of the whole.
+~rule Midpoint of a segment | $ST = 26$
+~check $13 + 13 = 26$. Nothing in the question is about the angle, so the second statement does not have to be true.
+?? 13+13==26
+@@frq Basic | Parts and whole
+(a) [2] $R$ is between $Q$ and $S$. $QR = 14$ cm and $RS = 9.5$ cm. Find $QS$.
+~plan $R$ is between the other points, so the two lengths are parts of $QS$.
+>> $QS = 14 + 9.5$ || Add the parts. || M1
+~rule Segment addition | $QR = 14$, $RS = 9.5$
+>> $QS = 23.5$ cm || Work out the sum. || A1
+~check The whole is longer than each part.
+= $23.5$ cm
+(b) [2] $M$ is the midpoint of $KL$, and $KM = 8.5$ cm. Find $KL$.
+~plan The midpoint gives two equal parts, and you know one of them.
+>> $ML = 8.5$ || The other part is equal. || M1
+~rule Midpoint of a segment | $KM = 8.5$
+>> $KL = 17$ cm || Add the two parts. || A1
+~check Half of $17$ is $8.5$.
+= $17$ cm
+?? R(17,2)*2==17
+@@frq On-level | Lengths with $x$
+$N$ is between $L$ and $P$.
+
+[[geo auto 320 90 | seg 0,0 10,0 | dot 0,0 | dot 5.4,0 | dot 10,0 | tag 0,0 n L | tag 5.4,0 n N | tag 10,0 n P | side 0,0 5.4,0 4x − 1 | side 5.4,0 10,0 2x + 7]]
+(a) [3] $LP = 48$. Find $x$.
+~plan The two expressions are the parts of $LP$. Add them and set the sum equal to the whole.
+>> $(4x - 1) + (2x + 7) = 48$ || Write that the parts make the whole. || M1
+~rule Segment addition | $LN = 4x - 1$, $NP = 2x + 7$, $LP = 48$
+>> $6x + 6 = 48$ || Combine like terms. || M1
+~rule Like terms | $4x$ and $2x$, $-1$ and $7$
+>> $x = 7$ || Subtract $6$, then divide by $6$. || A1
+~check With $x = 7$ the parts are $27$ and $21$, and $27 + 21 = 48$.
+= $x = 7$
+?? (4*7-1)+(2*7+7)==48
+(b) [2] Is $N$ the midpoint of $LP$? Explain.
+~plan A midpoint makes equal parts, so find both parts.
+>> $LN = 4(7) - 1 = 27$ and $NP = 2(7) + 7 = 21$ || Put $x = 7$ into both expressions. || M1
+~rule Substitution | $x = 7$
+>> No, because $27 \ne 21$ || Compare the parts. || R1
+~rule Midpoint of a segment | $LN = 27$, $NP = 21$
+~check Half of $48$ is $24$, and neither part is $24$.
+= No, the parts are $27$ and $21$
+?? 4*7-1==27 and 2*7+7==21
+@@frq Advanced | Four stations
+The train stations $A$, $B$, $C$ and $D$ are on a straight line, in that order. $AD = 60$ km, $C$ is the midpoint of $AD$, and $BC$ is twice as long as $AB$.
+(a) [3] Draw a figure, and find $AB$.
+~plan Start with the fact that uses the whole line: the midpoint. Then look at the part from $A$ to $C$.
+>> [[geo auto 320 90 | seg 0,0 12,0 | dot 0,0 | dot 2,0 | dot 6,0 | dot 12,0 | tag 0,0 n A | tag 2,0 n B | tag 6,0 n C | tag 12,0 n D | side 6,0 12,0 30]] || Mark the stations. $AC$ and $CD$ are each half of $60$ km. || M1
+~rule Midpoint of a segment | $AD = 60$, so $AC = 30$
+>> $AB + 2 \times AB = 30$ || $BC$ is twice $AB$, and the two parts make $AC$. || M1
+~rule Segment addition | $AB + BC = 30$
+>> $AB = 10$ km || Divide $30$ by $3$. || A1
+~check $BC = 20$, and $10 + 20 + 30 = 60$ km.
+= $10$ km
+?? 10+20+30==60
+(b) [2] A new station, $E$, is the midpoint of $BD$. How far is $E$ from $C$?
+~plan Find the length of $BD$ and take half. Then compare with the distance from $B$ to $C$.
+>> $BD = 60 - 10 = 50$, so $BE = 25$ || Take away $AB$, then halve. || M1
+~rule Midpoint of a segment | $BD = 50$
+>> $CE = 25 - 20 = 5$ km || $C$ is $20$ km from $B$, so $E$ is past $C$. || A1
+~rule Segment addition | $BC = 20$, $BE = 25$
+~check Measure from $A$: $C$ is at $30$ km and $E$ is at $10 + 25 = 35$ km.
+= $5$ km
+?? (10+60)/2-30==5
+
+@@page 3 | Midpoint and endpoint | 5.03 | 2 | Points and segments | C
+Find the middle of a segment, or work back to a missing end.
+@@take m9r-unit2 9: m1 m3
+@@mcq Conclusion
+$A$ is $(1, 7)$ and the midpoint of $AB$ is $M(4, 5)$. Where is $B$?
+
+[[plot -1 10 -1 9 | grid | step 1 1 | seg 1,7 4,5 cc | pt 1,7 n A(1, 7) | pt 4,5 ne M(4, 5)]]
+* $(7, 3)$ :: Go from $A$ to $M$, then make the same move again.
+- $(2.5, 6)$ :: This is the midpoint of $AM$. ::: Found a midpoint in place of the end.
+- $(5, 12)$ :: Adding the coordinates does not give the end. ::: Added the coordinates of $A$ and $M$.
+- $(3, -2)$ :: This is the move from $A$ to $M$, not a point after $M$. ::: Stopped at the change.
+~plan $M$ is halfway, so the step from $A$ to $M$ is the same as the step from $M$ to $B$.
+>> From $A$ to $M$: right $3$ and down $2$ || Compare the coordinates.
+>> $(4 + 3, 5 - 2) = (7, 3)$ || Repeat the step from $M$.
+~rule Midpoint of a segment | $AM = MB$, in the same direction
+~check The midpoint of $(1, 7)$ and $(7, 3)$ is $\left(\dfrac{8}{2}, \dfrac{10}{2}\right) = (4, 5)$.
+?? R(1+7,2)==4 and R(7+3,2)==5
+@@frq Basic | Two midpoints
+(a) [2] Find the midpoint of the segment from $(3, 10)$ to $(9, -4)$.
+~plan Take the mean of the $x$-coordinates and the mean of the $y$-coordinates.
+>> $\left(\dfrac{3 + 9}{2}, \dfrac{10 + (-4)}{2}\right)$ || Substitute the coordinates. || M1
+~rule Midpoint formula | $(3, 10)$ and $(9, -4)$
+>> $(6, 3)$ || Work out each mean. || A1
+~check From $(3, 10)$ to $(6, 3)$ is right $3$, down $7$. The same step again gives $(9, -4)$.
+= $(6, 3)$
+?? R(12,2)==6 and R(6,2)==3
+(b) [2] Find the midpoint of the segment from $(-5, -2)$ to $(-1, 7)$.
+~plan Use the same formula. Take care with the negative signs, and expect a fraction.
+>> $\left(\dfrac{-5 + (-1)}{2}, \dfrac{-2 + 7}{2}\right)$ || Substitute the coordinates. || M1
+~rule Midpoint formula | $(-5, -2)$ and $(-1, 7)$
+>> $(-3, 2.5)$ || Work out each mean. || A1
+~check $-3$ is between $-5$ and $-1$, and $2.5$ is between $-2$ and $7$.
+= $(-3, 2.5)$
+?? R(-6,2)==-3 and R(5,2)*2==5
+@@frq On-level | The other end
+(a) [3] $M(-1, 4)$ is the midpoint of $CD$, and $C$ is $(5, 1)$. Find $D$.
+~plan The midpoint is known, so put it into the formula and solve for each coordinate of $D$.
+>> $\dfrac{5 + x}{2} = -1$ and $\dfrac{1 + y}{2} = 4$ || Write one equation for each coordinate of $D(x, y)$. || M1
+~rule Midpoint formula | $C(5, 1)$, $D(x, y)$, $M(-1, 4)$
+>> $5 + x = -2$, so $x = -7$ || Multiply by $2$, then subtract $5$. || A1
+~rule Balancing an equation
+>> $1 + y = 8$, so $y = 7$ || Multiply by $2$, then subtract $1$. || A1
+~check The step from $C$ to $M$ is left $6$, up $3$. From $M$ it leads to $(-7, 7)$.
+= $D(-7, 7)$
+?? R(5-7,2)==-1 and R(1+7,2)==4
+(b) [2] $AB$ has the ends $A(2, 9)$ and $B(8, 3)$. Is $P(5, 5)$ its midpoint? Explain.
+~plan Work out the midpoint and compare it with $P$.
+>> $\left(\dfrac{2 + 8}{2}, \dfrac{9 + 3}{2}\right) = (5, 6)$ || Take the mean of each pair of coordinates. || M1
+~rule Midpoint formula | $(2, 9)$ and $(8, 3)$
+>> No, because $P$ is $(5, 5)$ || Both coordinates must match. || R1
+~check $P$ is $4$ below $A$ but only $2$ above $B$, so it cannot be halfway.
+= No, the midpoint is $(5, 6)$
+?? R(10,2)==5 and R(12,2)==6
+@@frq Advanced | Cutting a wall into quarters
+On a plan, a wall goes from $A(-6, 1)$ to $B(10, 13)$. The plan is in meters. A builder wants to put posts at three points that cut the wall into four equal parts.
+
+[[plot -8 14 -2 15 | grid | step 2 2 | seg -6,1 10,13 cc | pt -6,1 w A | pt 10,13 e B]]
+(a) [2] Find the middle post, $M$.
+~plan The middle post is halfway along the wall.
+>> $\left(\dfrac{-6 + 10}{2}, \dfrac{1 + 13}{2}\right)$ || Substitute the two ends. || M1
+~rule Midpoint formula | $A(-6, 1)$ and $B(10, 13)$
+>> $M(2, 7)$ || Work out each mean. || A1
+~check From $A$ to $M$ is right $8$, up $6$, and from $M$ to $B$ is the same.
+= $M(2, 7)$
+?? R(4,2)==2 and R(14,2)==7
+(b) [3] Find the other two posts.
+~plan Each half of the wall is cut into two equal parts, so take the midpoint of each half.
+>> Between $A$ and $M$: $\left(\dfrac{-6 + 2}{2}, \dfrac{1 + 7}{2}\right) = (-2, 4)$ || Use the first half. || M1A1
+~rule Midpoint formula | $A(-6, 1)$ and $M(2, 7)$
+>> Between $M$ and $B$: $\left(\dfrac{2 + 10}{2}, \dfrac{7 + 13}{2}\right) = (6, 10)$ || Use the second half. || A1
+~rule Midpoint formula | $M(2, 7)$ and $B(10, 13)$
+~check The points $(-6, 1)$, $(-2, 4)$, $(2, 7)$, $(6, 10)$ and $(10, 13)$ go up in equal steps: right $4$, up $3$.
+= $(-2, 4)$ and $(6, 10)$
+?? R(-4,2)==-2 and R(8,2)==4 and R(12,2)==6 and R(20,2)==10
+
+@@page 4 | Distance between two points | 5.02 | 3 | Points and segments | C
+Use the distance formula, and leave an exact answer or round it.
+@@take m9r-unit2 9: m2
+@@mcq First step
+You want the distance from $(-3, 4)$ to $(2, -8)$. Which expression is right?
+* $\sqrt{(2 - (-3))^2 + (-8 - 4)^2}$ :: Subtract $x$ from $x$ and $y$ from $y$.
+- $\sqrt{(2 - 3)^2 + (-8 + 4)^2}$ :: $-(-3)$ is $+3$, and $4$ is subtracted from $-8$. ::: Lost the signs of the coordinates.
+- $\sqrt{(-3 - 4)^2 + (2 - (-8))^2}$ :: Subtract the two $x$-values from each other, not $x$ and $y$ of one point. ::: Subtracted inside each point.
+- $\sqrt{(2 + (-3))^2 + (-8 + 4)^2}$ :: The midpoint formula adds, but the distance formula subtracts. ::: Mixed up the two formulas.
+~plan Write the formula first. Then put each coordinate in its place, with brackets around negative numbers.
+>> $\sqrt{(2 - (-3))^2 + (-8 - 4)^2}$ || Substitute the coordinates.
+~rule Distance formula | $(x_1, y_1) = (-3, 4)$, $(x_2, y_2) = (2, -8)$
+~check It gives $\sqrt{5^2 + 12^2} = \sqrt{169} = 13$. The run is $5$ and the fall is $12$, and $13$ is longer than both.
+?? 5**2+12**2==13**2
+@@mcq Conclusion
+Which point is farthest from $(0, 0)$?
+* $(-7, 1)$ :: Its distance is $\sqrt{50}$, about $7.07$.
+- $(5, 4)$ :: Its distance is $\sqrt{41}$, about $6.40$. ::: Added $5$ and $4$ to compare.
+- $(0, 7)$ :: Its distance is exactly $7$. ::: Overlooked the $1$ in $(-7, 1)$.
+- $(-3, -6)$ :: Its distance is $\sqrt{45}$, about $6.71$. ::: Added $3$ and $6$ to compare.
+~plan From the origin the distance is $\sqrt{x^2 + y^2}$, so compare $x^2 + y^2$ for each point.
+>> $49 + 1 = 50$, $\; 25 + 16 = 41$, $\; 0 + 49 = 49$, $\; 9 + 36 = 45$ || Square and add the coordinates.
+~rule Distance formula | $(x_1, y_1) = (0, 0)$
+>> $50$ is the largest || The largest square root comes from the largest number.
+~rule Roots keep order
+~check $\sqrt{50}$ is just more than $\sqrt{49} = 7$, so it is just farther than $(0, 7)$.
+?? 49+1==50 and 25+16==41 and 9+36==45
+@@take m9r-unit2 9: f1 f2 f3
+
+@@page 5 | Perimeter on the coordinate plane | Perimeter in the coordinate plane | 4 | Points and segments | C
+Plot a shape, find the length of each side, and add.
+@@mcq First step
+A triangle has the corners $(1, 2)$, $(7, 2)$ and $(7, 10)$. Which side needs the distance formula?
+
+[[plot -1 10 0 12 | grid | step 1 2 | poly 1,2 7,2 7,10 | tag 1,2 s (1, 2) | tag 7,2 e (7, 2) | tag 7,10 e (7, 10)]]
+* The side from $(1, 2)$ to $(7, 10)$ :: It is slanted, so you cannot count along the grid.
+- The side from $(1, 2)$ to $(7, 2)$ :: It is horizontal, so subtract the $x$-values: $6$. ::: Did not see that the $y$-values are equal.
+- The side from $(7, 2)$ to $(7, 10)$ :: It is vertical, so subtract the $y$-values: $8$. ::: Did not see that the $x$-values are equal.
+- All three sides :: The formula works for all of them, but two sides can be counted. ::: Did more work than needed.
+~plan Look at the coordinates. If two points share an $x$ or a $y$, the side is vertical or horizontal.
+>> $\sqrt{(7 - 1)^2 + (10 - 2)^2} = \sqrt{100} = 10$ || Use the formula for the slanted side.
+~rule Distance formula | $(1, 2)$ and $(7, 10)$
+~check The other sides are $6$ and $8$. The triangle has a right angle, and $6^2 + 8^2 = 10^2$.
+?? 6**2+8**2==10**2
+@@mcq Key idea
+A rectangle has the corners $(-3, 1)$, $(5, 1)$, $(5, 7)$ and $(-3, 7)$. What is its perimeter?
+* $28$ :: The sides are $8$ and $6$.
+- $48$ :: This is the area, $8 \times 6$. ::: Mixed up area and perimeter.
+- $14$ :: This is only one length and one width. ::: Added two of the four sides.
+- $16$ :: From $-3$ to $5$ is $8$, not $2$. ::: Subtracted without the negative sign.
+~plan The sides are horizontal and vertical, so subtract the coordinates to find the length and the width.
+>> $5 - (-3) = 8$ and $7 - 1 = 6$ || Find the two side lengths.
+>> $2(8 + 6) = 28$ || Go once around the rectangle.
+~rule Perimeter of a rectangle | $l = 8$, $w = 6$
+~check Add all four sides: $8 + 6 + 8 + 6 = 28$.
+?? 2*(8+6)==28
+@@mcq Common mistake
+A triangle has sides of $5$, $\sqrt{20}$ and $\sqrt{45}$. A student writes the perimeter as $5 + \sqrt{65}$. What is wrong?
+* $\sqrt{20} + \sqrt{45}$ is not $\sqrt{65}$ :: Find each root first, then add.
+- The perimeter must be a whole number :: Lengths can be roots. ::: Expected a "nice" answer.
+- The three numbers should be multiplied :: A perimeter is a sum. ::: Mixed up area and perimeter.
+- $5$ should be written as $\sqrt5$ :: $5$ is $\sqrt{25}$. ::: Changed a number that was right.
+~plan Test the step that looks suspicious with a calculator.
+>> $\sqrt{20} + \sqrt{45} \approx 4.47 + 6.71 = 11.18$ || Find each root and add.
+~rule Perimeter on a grid | $5$, $\sqrt{20}$ and $\sqrt{45}$
+>> $\sqrt{65} \approx 8.06$ || Compare with the value that the student used.
+~check The right perimeter is about $16.18$. The student's answer, about $13.06$, is too small.
+?? abs(sqrt(20)+sqrt(45)-11.18)<0.01 and abs(sqrt(65)-8.06)<0.01
+@@frq Basic | A triangle on a grid
+A triangle has the corners $A(-4, -1)$, $B(4, -1)$ and $C(0, 2)$.
+(a) [2] Draw the triangle and find $AB$.
+~plan Plot the three points. $A$ and $B$ have the same $y$-coordinate, so count along the grid.
+~skip rule: The length of a side on the grid is counted.
+>> [[plot -6 6 -3 5 | grid | step 1 1 | poly -4,-1 4,-1 0,2 | tag -4,-1 sw A | tag 4,-1 se B | tag 0,2 ne C]] || Plot and join the corners. || M1
+>> $AB = 4 - (-4) = 8$ || Subtract the $x$-values of a horizontal side. || A1
+~check Count the squares from $-4$ to $4$ on the grid: there are $8$.
+= $8$ units
+(b) [3] Find the perimeter.
+~plan The other two sides are slanted, so use the distance formula for each one.
+>> $AC = \sqrt{(0 - (-4))^2 + (2 - (-1))^2} = \sqrt{25} = 5$ || Use $A$ and $C$. || M1
+~rule Distance formula | $A(-4, -1)$ and $C(0, 2)$
+>> $BC = \sqrt{(0 - 4)^2 + (2 - (-1))^2} = 5$ || Use $B$ and $C$. || A1
+~rule Distance formula | $B(4, -1)$ and $C(0, 2)$
+>> $8 + 5 + 5 = 18$ units || Add the three sides. || A1
+~rule Perimeter on a grid | $8$, $5$ and $5$
+~check The drawing is the same on both sides of the $y$-axis, so $AC = BC$ makes sense.
+= $18$ units
+?? 8+5+5==18 and 4**2+3**2==25
+@@frq On-level | A four-sided field
+A field has the corners $P(0, 0)$, $Q(6, 0)$, $R(9, 4)$ and $S(0, 4)$. The units are kilometers.
+
+[[plot -2 11 -2 6 | grid | step 1 1 | poly 0,0 6,0 9,4 0,4 | tag 0,0 sw P | tag 6,0 se Q | tag 9,4 ne R | tag 0,4 nw S]]
+(a) [4] Find the perimeter of the field.
+~plan Three sides follow the grid. Only $QR$ is slanted.
+>> $PQ = 6$, $\; RS = 9$, $\; SP = 4$ || Subtract coordinates for the sides on the grid. || M1
+>> $QR = \sqrt{(9 - 6)^2 + (4 - 0)^2}$ || Use the formula for the slanted side. || M1
+~rule Distance formula | $Q(6, 0)$ and $R(9, 4)$
+>> $QR = \sqrt{25} = 5$ || Work out the root. || A1
+>> $6 + 5 + 9 + 4 = 24$ km || Add all four sides. || A1
+~rule Perimeter on a grid | $6$, $5$, $9$ and $4$
+~check A rectangle $9$ by $4$ around the field has a perimeter of $26$ km, a little more than $24$ km.
+= $24$ km
+?? 6+5+9+4==24 and 3**2+4**2==25
+(b) [2] A fence costs $18\,000$ baht for each kilometer. Find the cost of a fence around the field.
+~plan The fence goes once around the field, so its length is the perimeter.
+~skip rule: This is one multiplication.
+>> $24 \times 18\,000$ || Multiply the length by the price of one kilometer. || M1
+>> $432\,000$ baht || Work out the product. || A1
+~check $25 \times 18\,000 = 450\,000$, and one kilometer less gives $432\,000$.
+= $432\,000$ baht
+?? 24*18000==432000
+@@frq Advanced | Same perimeter?
+Triangle $T$ has the corners $(0, 0)$, $(4, 2)$ and $(1, 8)$.
+
+[[plot -3 8 -1 10 | grid | step 1 1 | poly 0,0 4,2 1,8 | tag 0,0 sw (0, 0) | tag 4,2 e (4, 2) | tag 1,8 n (1, 8)]]
+(a) [4] Find the perimeter of $T$ to the nearest tenth.
+~plan All three sides are slanted. Keep each length as a root until the end.
+>> $\sqrt{4^2 + 2^2} = \sqrt{20}$ || From $(0, 0)$ to $(4, 2)$. || M1
+~rule Distance formula | differences $4$ and $2$
+>> $\sqrt{(-3)^2 + 6^2} = \sqrt{45}$ || From $(4, 2)$ to $(1, 8)$. || A1
+>> $\sqrt{1^2 + 8^2} = \sqrt{65}$ || From $(0, 0)$ to $(1, 8)$. || A1
+>> $\sqrt{20} + \sqrt{45} + \sqrt{65} \approx 19.2$ units || Add with a calculator, then round. || A1
+~rule Perimeter on a grid | $\sqrt{20}$, $\sqrt{45}$ and $\sqrt{65}$
+~check The roots are close to $4.5$, $6.7$ and $8.1$, and these add to $19.3$.
+= About $19.2$ units
+?? round(float(sqrt(20)+sqrt(45)+sqrt(65)),1)==19.2
+(b) [2] An equilateral triangle has the same perimeter as $T$. Find the length of one side, to the nearest tenth.
+~plan Three equal sides make the perimeter, so divide by $3$.
+>> $\dfrac{19.24}{3}$ || Use the perimeter before rounding. || M1
+~rule Triangle names | equilateral: all three sides are equal
+>> $6.4$ units || Divide and round. || A1
+~check Three sides of $6.4$ make $19.2$, the rounded perimeter from part (a).
+= $6.4$ units
+?? round(float((sqrt(20)+sqrt(45)+sqrt(65))/3),1)==6.4
+
+@@page 6 | Kinds of angles, complements and supplements | 5.04, 5.05 | b1.2 | Angles | C
+Classify an angle by its size, and use pairs that add to $90^\circ$ or $180^\circ$.
+@@mcq Definition
+Which list has an acute angle, an obtuse angle and a straight angle, in that order?
+* $72^\circ$, $105^\circ$, $180^\circ$ :: Less than $90^\circ$, more than $90^\circ$, and half a turn.
+- $105^\circ$, $72^\circ$, $180^\circ$ :: The first two are in the wrong order. ::: Mixed up acute and obtuse.
+- $72^\circ$, $105^\circ$, $90^\circ$ :: $90^\circ$ is a right angle. ::: Mixed up right and straight.
+- $90^\circ$, $135^\circ$, $180^\circ$ :: An acute angle is less than $90^\circ$. ::: Took a right angle for an acute angle.
+~plan Compare each size with $90^\circ$ and $180^\circ$.
+>> $72^\circ < 90^\circ$, $\; 90^\circ < 105^\circ < 180^\circ$, $\; 180^\circ$ || Put each angle in its class.
+~rule Classes of angles | $72^\circ$, $105^\circ$ and $180^\circ$
+~check Picture a square corner. $72^\circ$ is narrower than it and $105^\circ$ is wider.
+@@take m7-unit7 2: m2
+@@mcq First step
+Two supplementary angles measure $(3x + 5)^\circ$ and $(x + 15)^\circ$. Which equation do you write?
+* $(3x + 5) + (x + 15) = 180$ :: Supplementary angles add to $180^\circ$.
+- $(3x + 5) + (x + 15) = 90$ :: That is for complementary angles. ::: Mixed up the two words.
+- $3x + 5 = x + 15$ :: Nothing says that the angles are equal. ::: Used a rule for equal angles.
+- $(3x + 5) + (x + 15) = 360$ :: $360^\circ$ is a full turn. ::: Used the wrong total.
+~plan The word "supplementary" gives the total. Set the sum equal to it.
+>> $(3x + 5) + (x + 15) = 180$ || Write that the two sizes add to $180$.
+~rule Supplementary angles | $(3x + 5)^\circ$ and $(x + 15)^\circ$
+~check It gives $4x + 20 = 180$ and $x = 40$. The angles are $125^\circ$ and $55^\circ$, which add to $180^\circ$.
+?? (3*40+5)+(40+15)==180
+@@take m7-unit7 2: f1
+@@frq On-level | Solve for the angles
+(a) [3] Two complementary angles measure $(4x - 3)^\circ$ and $(2x + 9)^\circ$. Find both angles.
+~plan "Complementary" gives a total of $90^\circ$. Write an equation, solve it, then go back to the angles.
+>> $(4x - 3) + (2x + 9) = 90$ || Add the two sizes. || M1
+~rule Complementary angles | $(4x - 3)^\circ$ and $(2x + 9)^\circ$
+>> $6x + 6 = 90$, so $x = 14$ || Combine like terms and solve. || A1
+~rule Like terms | $4x$ and $2x$
+>> $4(14) - 3 = 53^\circ$ and $2(14) + 9 = 37^\circ$ || Put $x = 14$ into both expressions. || A1
+~check The two angles, $53^\circ$ and $37^\circ$, fill a right angle exactly.
+= $53^\circ$ and $37^\circ$
+?? 4*14-3==53 and 2*14+9==37 and 53+37==90
+(b) [3] Angle $P$ is $24^\circ$ larger than its supplement. Find angle $P$.
+~plan Call the supplement $x$. Then write angle $P$ with $x$ and use the total.
+>> $x + (x + 24) = 180$ || The two angles add to $180^\circ$. || M1
+~rule Supplementary angles | $x^\circ$ and $(x + 24)^\circ$
+>> $2x = 156$, so $x = 78$ || Subtract $24$, then divide by $2$. || A1
+>> $P = 78 + 24 = 102^\circ$ || Go back to the angle that was asked for. || A1
+~check $102 - 78 = 24$ and $102 + 78 = 180$.
+= $102^\circ$
+?? 102+78==180 and 102-78==24
+@@take m7-unit7 2: f3
+
+@@page 7 | Adjacent angles, vertical angles and linear pairs | 5.06 | 6 | Angles | C
+Recognize pairs of angles at a crossing, and use them to find $x$.
+@@take m7-unit7 1: m2 m3
+@@mcq Key idea
+Two lines cross. Which statement is **false**?
+
+[[geo auto 260 170 | arr 0,0 3,0.5 | arr 0,0 -1.4,2.7 | arr 0,0 -3,-0.5 | arr 0,0 1.4,-2.7 | dot 0,0 | name 0.75,0.95 1 | name -1.25,0.7 2 | name -0.75,-0.95 3 | name 1.25,-0.7 4]]
+* $\angle 1$ and $\angle 2$ are vertical angles :: They are next to each other, so they are a linear pair.
+- $\angle 2$ and $\angle 4$ are equal :: They are opposite each other, so this is true. ::: Did not see that these two are vertical angles.
+- $\angle 3$ and $\angle 4$ add to $180^\circ$ :: They are a linear pair, so this is true. ::: Did not see the straight line.
+- $\angle 1$ and $\angle 4$ are adjacent :: They share a side and a vertex, so this is true. ::: Mixed up adjacent and opposite.
+~plan Look at where each pair is: opposite each other, or side by side.
+>> $\angle 1$ and $\angle 2$ are side by side, and their outer sides make a line || Compare this pair with the words "vertical angles".
+~rule Linear pair | $\angle 1$ and $\angle 2$
+~check The vertical angles are $1$ and $3$, and $2$ and $4$.
+@@take m7-unit7 1: f1 f2 f3
+
+@@page 8 | Parallel, perpendicular and skew lines | 5.07 | 1, 7 | Angles | C
+Name how two lines are related, and name pairs of angles made by a transversal.
+@@mcq Key idea
+Which edge of the box is skew to $\overline{AB}$?
+
+[[geo auto 300 210 | poly 0,0 5,0 5,3 0,3 | seg 5,0 7,1.6 | seg 7,1.6 7,4.6 | seg 7,4.6 5,3 | seg 7,4.6 2,4.6 | seg 2,4.6 0,3 | dash 0,0 2,1.6 | dash 2,1.6 7,1.6 | dash 2,1.6 2,4.6 | tag 0,0 sw A | tag 5,0 s B | tag 5,3 se C | tag 0,3 w D | tag 2,1.6 nw E | tag 7,1.6 e F | tag 7,4.6 ne G | tag 2,4.6 nw H]]
+* $\overline{FG}$ :: It never meets line $AB$, and no flat surface holds both.
+- $\overline{HG}$ :: It is parallel to $\overline{AB}$. ::: Took "never meets" as enough for skew.
+- $\overline{BC}$ :: It meets $\overline{AB}$ at $B$. ::: Took perpendicular lines for skew lines.
+- $\overline{AE}$ :: It meets $\overline{AB}$ at $A$. ::: Looked for a different direction only.
+~plan Skew lines do not meet and are not parallel. Cross out the edges that meet $AB$ or go the same way.
+>> $\overline{BC}$ and $\overline{AE}$ meet $\overline{AB}$ || Cross out the edges that share a corner with it.
+>> $\overline{HG}$ goes the same way as $\overline{AB}$ || Cross out the parallel edge.
+~rule Parallel, perpendicular and skew | $\overline{FG}$ is the edge that is left
+~check $\overline{AB}$ goes left to right on the bottom, and $\overline{FG}$ goes up at the back. They can never touch.
+@@mcq Definition
+Angles $3$ and $6$ are
+
+[[plot -6 6 -4.5 4.5 | bare | seg -5,1.5 5,1.5 | seg -5,-1.5 5,-1.5 | seg -2.8,-3.9 2.8,3.9 | name 0.3,1.9 1 | name 1.9,1.9 2 | name 0.3,0.8 3 | name 1.8,0.8 4 | name -1.8,-1.1 5 | name -0.2,-1.1 6 | name -1.9,-2.2 7 | name -0.4,-2.2 8 | name 5.4,1.4 r | name 5.4,-1.6 s]]
+* alternate interior angles :: They are between the lines, on opposite sides of the transversal.
+- corresponding angles :: Those have the same position, such as $3$ and $7$. ::: Mixed up the names of the pairs.
+- alternate exterior angles :: Those are outside the two lines, such as $2$ and $7$. ::: Mixed up inside and outside.
+- same-side interior angles :: Those are on one side of the transversal, such as $3$ and $5$. ::: Did not check the sides.
+~plan Answer two questions: are they between the lines, and are they on the same side of the transversal?
+>> Both are between $r$ and $s$, so they are interior || Check the position between the lines.
+>> $3$ is on the left of the transversal and $6$ is on the right, so they are alternate || Check the sides.
+~rule Names of angle pairs | $\angle 3$ and $\angle 6$
+~check The other pair with this name is $4$ and $5$.
+@@mcq Common mistake
+A student says, "Two lines that never meet are always parallel." When is this wrong?
+* When the lines are not in the same plane :: Then they are skew.
+- When the lines are perpendicular :: Perpendicular lines meet. ::: Chose lines that do meet.
+- When the lines are very long :: Every line goes on forever. ::: Thought of segments.
+- It is never wrong :: It is true only inside one plane. ::: Thought of lines on paper only.
+~plan On a sheet of paper the student is right. Think about lines in space.
+>> A line on the floor and a line on the ceiling can point in different directions || Find two lines that never meet and are not parallel.
+~rule Parallel, perpendicular and skew | not in one plane, so skew
+~check A road and a bridge that crosses above it never meet, but nobody would call them parallel.
+@@frq Basic | Edges of a box
+The figure shows a box.
+
+[[geo auto 300 210 | poly 0,0 4,0 4,3.4 0,3.4 | seg 4,0 6.6,1.5 | seg 6.6,1.5 6.6,4.9 | seg 6.6,4.9 4,3.4 | seg 6.6,4.9 2.6,4.9 | seg 2.6,4.9 0,3.4 | dash 0,0 2.6,1.5 | dash 2.6,1.5 6.6,1.5 | dash 2.6,1.5 2.6,4.9 | tag 0,0 sw P | tag 4,0 s Q | tag 4,3.4 se R | tag 0,3.4 w S | tag 2.6,1.5 nw T | tag 6.6,1.5 e U | tag 6.6,4.9 ne V | tag 2.6,4.9 nw W]]
+(a) [3] Name an edge that is parallel to $\overline{PS}$, one that is perpendicular to it, and one that is skew to it.
+~plan $\overline{PS}$ goes straight up. Look for an edge that goes the same way, one that meets it, and one that does neither.
+>> Parallel: $\overline{QR}$ || $\overline{TW}$ and $\overline{UV}$ are also right. || A1
+>> Perpendicular: $\overline{PQ}$ || It meets $\overline{PS}$ at $P$. $\overline{PT}$, $\overline{SR}$ and $\overline{SW}$ are also right. || A1
+>> Skew: $\overline{TU}$ || $\overline{QU}$, $\overline{WV}$ and $\overline{RV}$ are also right. || A1
+~rule Parallel, perpendicular and skew | compare each edge with $\overline{PS}$
+~check Count all the edges: $3$ parallel, $4$ perpendicular and $4$ skew, with $\overline{PS}$ itself, make $12$.
+= For example $\overline{QR}$, $\overline{PQ}$ and $\overline{TU}$
+?? 3+4+4+1==12
+(b) [1] Name a face that is parallel to face $PQRS$.
+~plan Look for the flat surface that never meets the front.
+>> Face $TUVW$ || It is the back of the box. || A1
+~rule Parallel, perpendicular and skew | the front and the back never meet
+~check Every other face shares an edge with the front.
+= Face $TUVW$
+@@frq On-level | Name the pairs
+A transversal crosses the lines $m$ and $n$, which are **not** parallel.
+
+[[plot -6 6 -4.5 4.5 | bare | seg -5,1.1 5,2.1 | seg -5,-1.2 5,-2 | seg 2.4,-4 -2.4,4 | name -1.7,2 1 | name -0.1,2.2 2 | name -1.9,0.9 3 | name -0.1,1 4 | name 0.2,-1.1 5 | name 1.9,-1.2 6 | name 0.4,-2.3 7 | name 2.1,-2.3 8 | name 5.4,2.1 m | name 5.4,-2 n]]
+(a) [4] Name one pair of each kind: corresponding, alternate interior, alternate exterior and same-side interior angles.
+~plan Angles $3$, $4$, $5$ and $6$ are between the lines. Use the side of the transversal to finish each name.
+>> Corresponding: $1$ and $5$ || Both are above their line, on the left of the transversal. || A1
+>> Alternate interior: $3$ and $6$ || Between the lines, on opposite sides. || A1
+>> Alternate exterior: $1$ and $8$ || Outside the lines, on opposite sides. || A1
+>> Same-side interior: $3$ and $5$ || Between the lines, on the left. These are also called consecutive interior angles. || A1
+~rule Names of angle pairs | $1$ to $8$ in the figure
+~check Other right answers: $2$ and $6$, $3$ and $7$, $4$ and $8$; $4$ and $5$; $2$ and $7$; $4$ and $6$.
+= $1$ and $5$; $\; 3$ and $6$; $\; 1$ and $8$; $\; 3$ and $5$
+(b) [1] Are your corresponding angles equal? Explain.
+~plan The names only describe positions. Look at what is needed for equal sizes.
+>> No, because $m$ and $n$ are not parallel || Equal corresponding angles need parallel lines. || R1
+~rule Corresponding angles | needs parallel lines
+~check The two lines lean in different directions, so the transversal meets them at different angles.
+= No, the lines are not parallel
+@@frq Advanced | A tent
+A tent has two triangular ends and three sides that are rectangles. The bottom is on the ground.
+
+[[geo auto 320 190 | poly 0,0 4,0 2,3.4 | seg 4,0 9,1.6 | seg 9,1.6 7,5 | seg 7,5 2,3.4 | dash 0,0 5,1.6 | dash 5,1.6 9,1.6 | dash 5,1.6 7,5 | tag 0,0 sw A | tag 4,0 s B | tag 2,3.4 nw C | tag 5,1.6 n D | tag 9,1.6 e E | tag 7,5 n F]]
+(a) [2] Name all the edges that are parallel to $\overline{CF}$.
+~plan $\overline{CF}$ is the top edge. The rectangles have opposite sides that are parallel.
+>> $\overline{AD}$ || It is opposite $\overline{CF}$ in the rectangle $ADFC$. || A1
+>> $\overline{BE}$ || It is opposite $\overline{CF}$ in the rectangle $BEFC$. || A1
+~rule Parallel, perpendicular and skew | same plane, never meet
+~check In the bottom rectangle $\overline{AD}$ and $\overline{BE}$ are opposite each other, so all three go the same way.
+= $\overline{AD}$ and $\overline{BE}$
+(b) [3] Name all the edges that are skew to $\overline{CF}$, and explain how you know.
+~plan Remove the edges that meet $\overline{CF}$ and the edges that are parallel to it.
+>> $\overline{AC}$, $\overline{BC}$, $\overline{DF}$ and $\overline{EF}$ meet it || These share $C$ or $F$. || M1
+>> $\overline{AB}$ and $\overline{DE}$ are left || The parallel edges are from part (a). || A1
+>> They never meet $\overline{CF}$ and are not parallel to it || State both conditions for skew lines. || R1
+~rule Parallel, perpendicular and skew | not in one plane, never meet
+~check The tent has $9$ edges: $\overline{CF}$, $2$ parallel, $4$ that meet it and $2$ skew.
+= $\overline{AB}$ and $\overline{DE}$
+?? 1+2+4+2==9
+
+@@page 9 | Angles with parallel lines | Parallel lines and transversals | 7, 8 | Angles | C
+Use the angle facts for parallel lines to find sizes and to solve for $x$.
+@@take unit8 7: m1 m2 m3 f1 f2 f3
+
+@@page 10 | Showing that lines are parallel | Showing that lines are parallel | 9 | Angles | C
+Use angles to decide if two lines are parallel, and find the value of $x$ that makes them parallel.
+@@take unit8 7: m4
+@@mcq Conclusion
+Two lines are cut by a transversal. Which fact shows that the lines are parallel?
+* Two corresponding angles are both $71^\circ$ :: Equal corresponding angles mean parallel lines.
+- Two vertical angles are both $71^\circ$ :: Vertical angles are always equal. ::: Used a fact that is true for any two lines.
+- Two angles of a linear pair are $71^\circ$ and $109^\circ$ :: A linear pair always adds to $180^\circ$. ::: Used a fact that is true for any two lines.
+- Two same-side interior angles are both $71^\circ$ :: They would need to add to $180^\circ$, and $71 + 71 = 142$. ::: Thought that every pair must be equal.
+~plan You need angles at both crossings. A fact about one crossing tells you nothing about the other line.
+>> Corresponding angles are at different crossings || Remove the options that use only one crossing.
+>> $71^\circ = 71^\circ$, so the lines are parallel || Compare the sizes.
+~rule Showing that lines are parallel | equal corresponding angles
+~check $71 + 71$ is not $180$, so the last option would show that the lines are not parallel.
+?? 71+71!=180
+@@mcq Key idea
+Point $P$ is above line $k$. Which segment shows the distance from $P$ to the line?
+
+[[geo auto 320 170 | arr 5,0 0,0 | arr 5,0 10,0 | seg 4,4 1.5,0 | seg 4,4 4,0 | seg 4,4 6,0 | seg 4,4 8.6,0 | rt 4,0 8.6,0 4,4 | dot 4,4 | dot 1.5,0 | dot 4,0 | dot 6,0 | dot 8.6,0 | tag 4,4 n P | tag 1.5,0 s A | tag 4,0 s B | tag 6,0 s C | tag 8.6,0 s D | name 10.4,0 k]]
+* $\overline{PB}$ :: It is perpendicular to the line, so it is the shortest.
+- $\overline{PA}$ :: It is slanted, so it is longer than $\overline{PB}$. ::: Chose any segment to the line.
+- $\overline{PC}$ :: It is slanted, so it is longer than $\overline{PB}$. ::: Chose the point nearest the middle of the line.
+- $\overline{PD}$ :: This is the longest of the four. ::: Chose the longest segment.
+~plan "Distance" means the shortest way. Look for the segment that meets the line at a right angle.
+>> $\overline{PB}$ has the right angle mark || Find the perpendicular segment.
+~rule Distance from a point to a line | $\overline{PB}$ is perpendicular to $k$
+~check Every other segment is the longest side of a right triangle with $\overline{PB}$ as one side, so it is longer.
+@@frq Basic | Parallel or not?
+Decide if the lines $r$ and $s$ are parallel. Give a reason.
+
+[[plot -6 6 -4.5 4.5 | bare | seg -5,1.5 5,1.5 | seg -5,-1.5 5,-1.5 | seg -2.8,-3.9 2.8,3.9 | name 0.3,1.9 1 | name 1.9,1.9 2 | name 0.3,0.8 3 | name 1.8,0.8 4 | name -1.8,-1.1 5 | name -0.2,-1.1 6 | name -1.9,-2.2 7 | name -0.4,-2.2 8 | name 5.4,1.4 r | name 5.4,-1.6 s]]
+(a) [2] $\angle 4 = 127^\circ$ and $\angle 5 = 127^\circ$
+~plan Name the pair first. Then recall what is true for that pair when lines are parallel.
+>> $4$ and $5$ are alternate interior angles || Between the lines, on opposite sides. || M1
+~rule Names of angle pairs | $\angle 4$ and $\angle 5$
+>> They are equal, so $r$ and $s$ are parallel || Use the rule for alternate angles. || R1
+~rule Showing that lines are parallel | $127^\circ = 127^\circ$
+~check Then $\angle 3 = 180^\circ - 127^\circ = 53^\circ$, and $\angle 3 + \angle 5 = 180^\circ$, which also fits parallel lines.
+= Parallel: the alternate interior angles are equal
+(b) [2] $\angle 4 = 126^\circ$ and $\angle 6 = 58^\circ$
+~plan These are on the same side, between the lines. Check their sum.
+>> $126 + 58 = 184$ || Same-side interior angles should add to $180^\circ$. || M1
+~rule Names of angle pairs | $\angle 4$ and $\angle 6$
+>> They do not add to $180^\circ$, so the lines are not parallel || Compare with $180$. || R1
+~rule Showing that lines are parallel | the sum is $184^\circ$
+~check For parallel lines $\angle 6$ would need to be $180^\circ - 126^\circ = 54^\circ$.
+= Not parallel: the sum is $184^\circ$
+?? 126+58==184
+@@frq On-level | Make them parallel
+Find the value of $x$ that makes the two lines parallel.
+(a) [3]
+
+[[geo auto 280 180 | seg 0,0 10,0 | seg 0,4 10,4 | seg 2.2,-2.2 6.7,6.2 | ang 5.521,4 10,4 6.7,6.2 (3x + 7)° | ang 3.379,0 10,0 5.521,4 (5x − 29)°]]
+~plan The two angles have the same position at each crossing, so they are corresponding angles.
+>> $3x + 7 = 5x - 29$ || The lines are parallel when these angles are equal. || M1
+~rule Showing that lines are parallel | corresponding angles $(3x + 7)^\circ$ and $(5x - 29)^\circ$
+>> $36 = 2x$ || Subtract $3x$ and add $29$. || M1
+~rule Balancing an equation
+>> $x = 18$ || Divide by $2$. || A1
+~check Both angles are $61^\circ$: $3(18) + 7 = 61$ and $5(18) - 29 = 61$.
+= $x = 18$
+?? 3*18+7==5*18-29==61
+(b) [3]
+
+[[geo auto 320 250 | seg 0,0 10,0 | seg 0,6 10,6 | seg 7.1,-2.2 3.9,7.8 | ang 4.476,6 6.396,0 10,6 (2x + 14)° | ang 6.396,0 10,0 4.476,6 (3x + 26)°]]
+~plan The two angles are between the lines, on the same side. They need to add to $180^\circ$.
+>> $(2x + 14) + (3x + 26) = 180$ || Add the same-side interior angles. || M1
+~rule Showing that lines are parallel | same-side interior angles $(2x + 14)^\circ$ and $(3x + 26)^\circ$
+>> $5x + 40 = 180$ || Combine like terms. || M1
+~rule Like terms | $2x$ and $3x$, $14$ and $26$
+>> $x = 28$ || Subtract $40$, then divide by $5$. || A1
+~check The angles are $70^\circ$ and $110^\circ$, and $70 + 110 = 180$.
+= $x = 28$
+?? (2*28+14)+(3*28+26)==180
+@@frq Advanced | Three shelves
+A carpenter attaches three shelves to a straight board. The angles between the board and the shelves are shown.
+
+[[geo auto 260 240 | seg 0,0 8,0 | seg 0,3 8,3 | seg 0,6 8,6 | seg 1.6,-1.6 5.8,7.6 | ang 5.07,6 8,6 5.8,7.6 65° | ang 3.7,3 8,3 5.07,6 (4y + 9)° | ang 2.33,0 3.7,3 0,0 (7y + 17)° | name 8.5,6 A | name 8.5,3 B | name 8.5,0 C]]
+(a) [2] Find $y$ so that shelves $A$ and $B$ are parallel.
+~plan The angles at $A$ and at $B$ are in the same position, so they are corresponding angles.
+>> $4y + 9 = 65$ || Set the corresponding angles equal. || M1
+~rule Showing that lines are parallel | corresponding angles $(4y + 9)^\circ$ and $65^\circ$
+>> $y = 14$ || Subtract $9$, then divide by $4$. || A1
+~check With $y = 14$ the angle at $B$ is $65^\circ$, the same as at $A$.
+= $y = 14$
+?? 4*14+9==65
+(b) [3] The carpenter uses $y = 14$. Is shelf $C$ parallel to shelf $B$? Explain.
+~plan Find the angle at $C$. It is on the other side of the board, so compare it with the angle that belongs next to it.
+>> $7(14) + 17 = 115$ || Put $y = 14$ into the expression at $C$. || M1
+~rule Substitution | $y = 14$
+>> $180^\circ - 115^\circ = 65^\circ$ || Find the angle on the right side of the board at $C$. || M1
+~rule Linear pair | the two angles above shelf $C$
+>> Yes: the corresponding angles at $B$ and $C$ are both $65^\circ$ || Compare the angles in the same position. || R1
+~rule Showing that lines are parallel | $65^\circ = 65^\circ$
+~check All three shelves make $65^\circ$ with the board on the same side, so $A$ and $C$ are parallel as well.
+= Yes, both angles are $65^\circ$
+?? 7*14+17==115 and 180-115==65

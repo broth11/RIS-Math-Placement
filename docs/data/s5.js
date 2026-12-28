@@ -1149,7 +1149,7 @@ window.UNITS.s5={
       {
        "label": "a",
        "marks": 2,
-       "text": "Show all the sums in a table.\n\n\n| $+$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$\n| $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$\n| $2$ ¦ $3$ ¦ $4$ ¦ $5$ ¦ $6$\n| $3$ ¦ $4$ ¦ $5$ ¦ $6$ ¦ $7$",
+       "text": "Show all the sums in a table.",
        "sol": [
         {
          "p": "Use one row for each number of Spinner 1 and one column for each number of Spinner 2."
@@ -1158,6 +1158,10 @@ window.UNITS.s5={
          "w": "$3 \\times 4 = 12$ outcomes, all equally likely",
          "r": "Count the cells first.",
          "m": "M1"
+        },
+        {
+         "f": "| $+$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$\n| $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$\n| $2$ ¦ $3$ ¦ $4$ ¦ $5$ ¦ $6$\n| $3$ ¦ $4$ ¦ $5$ ¦ $6$ ¦ $7$",
+         "c": ""
         },
         {
          "w": "The sums go from $2$ to $7$",
@@ -6180,7 +6184,7 @@ window.UNITS.s5={
     {
      "label": "a",
      "marks": 2,
-     "text": "List all the outcomes in a table with the product of the two numbers.\n\n\n| $\\times$ ¦ $1$ ¦ $4$ ¦ $6$ ¦ $8$\n| $2$ ¦ $2$ ¦ $8$ ¦ $12$ ¦ $16$\n| $3$ ¦ $3$ ¦ $12$ ¦ $18$ ¦ $24$\n| $5$ ¦ $5$ ¦ $20$ ¦ $30$ ¦ $40$",
+     "text": "List all the outcomes in a table with the product of the two numbers.",
      "sol": [
       {
        "p": "Use one row for each ball of Bag 1 and one column for each ball of Bag 2."
@@ -6197,6 +6201,10 @@ window.UNITS.s5={
         ]
        ],
        "y": "Each of the $a$ first choices can be followed by all $b$ second choices."
+      },
+      {
+       "f": "| $\\times$ ¦ $1$ ¦ $4$ ¦ $6$ ¦ $8$\n| $2$ ¦ $2$ ¦ $8$ ¦ $12$ ¦ $16$\n| $3$ ¦ $3$ ¦ $12$ ¦ $18$ ¦ $24$\n| $5$ ¦ $5$ ¦ $20$ ¦ $30$ ¦ $40$",
+       "c": ""
       },
       {
        "w": "The $12$ products are in the table",

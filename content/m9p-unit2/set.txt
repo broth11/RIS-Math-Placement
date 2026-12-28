@@ -1,0 +1,71 @@
+@@take 1 | m8a-unit3 a: m1
+@@take 2 | m8a-unit3 a: m3
+@@take 3 | m8a-unit3 a: m4
+@@mcq 4 | Key idea
+A lift holds at most $8$ people. There are $3$ people in it. Which inequality gives the number of people, $n$, who can still get in?
+* $n + 3 \le 8$ :: The total may equal $8$ but not pass it.
+- $n + 3 < 8$ :: $8$ people are allowed. ::: Left out the limit itself.
+- $n + 3 \ge 8$ :: This says that there must be $8$ or more. ::: Read "at most" as "at least".
+- $3n \le 8$ :: The new people are added to the $3$, not multiplied. ::: Multiplied in place of adding.
+~plan Write the total number of people, then use the words "at most".
+>> total $= n + 3$ || Add the new people to the $3$ already there.
+>> $n + 3 \le 8$ || "At most $8$" means $8$ or fewer.
+~rule Words for inequalities | at most: $\le$
+~check It gives $n \le 5$, and $5 + 3 = 8$ people is allowed.
+@@take 5 | m9r-unit1 a: m6
+@@take 6 | m9r-unit1 a: m8
+@@take 1 | m8a-unit3 a: f1
+@@take 2 | m8a-unit3 a: f3
+@@take 3 | m8a-unit3 a: f4
+@@frq 4 | On-level | Hiring a boat
+A group hires a boat for $1500$ baht and pays $250$ baht for each hour. They can spend no more than $3200$ baht.
+(a) [2] Write an inequality for the number of hours, $h$.
+~plan The hire is paid once, and the hourly price depends on $h$.
+>> $1500 + 250h$ || Write the total cost. || M1
+>> $1500 + 250h \le 3200$ || "No more than" allows $3200$ itself. || A1
+~rule Words for inequalities | at most: $\le$
+~check $1$ hour costs $1750$ baht, which is allowed.
+= $1500 + 250h \le 3200$
+(b) [3] The boat is hired for whole hours only. What is the longest time they can have?
+~plan Solve the inequality, then choose a whole number that keeps to the limit.
+>> $250h \le 1700$ || Subtract $1500$ from both sides. || M1
+~rule Adding to both sides | $c = -1500$
+>> $h \le 6.8$ || Divide both sides by $250$. || A1
+~rule Multiplying by a positive number | dividing by $250$
+>> $6$ hours || Round down, because $7$ hours would cost too much. || A1
+~rule Rounding to suit the context | the cost must fit inside the limit
+~check $6$ hours cost $3000$ baht and $7$ hours cost $3250$ baht.
+= $6$ hours
+?? 1500+250*6==3000 and 1500+250*7==3250
+@@take 5 | m9r-unit1 a: f9
+@@take 6 | m9r-unit1 a: f11
+@@take 1,3,4 | m8a-unit3 a: f6
+@@frq 1,5,6 | Multistage | Eggs for sale
+A farm sells an egg as "medium" if its mass, $m$ grams, is at least $53$ and less than $63$.
+(a) [2] Write the masses of medium eggs as a compound inequality, and graph them.
+~plan "At least" includes its number and "less than" does not. The mass is between the two.
+>> $53 \le m < 63$ || Join the two conditions around $m$. || A1
+~rule Words for inequalities | at least: $\le$ on the left of $m$; less than: $<$
+>> [[nl 48 68 5 | [53,63)]] || Draw a closed circle at $53$ and an open circle at $63$, and shade between them. || A1
+~rule Circles on a number line
+~check A $53$ g egg is medium and a $63$ g egg is not, as the two circles show.
+= $53 \le m < 63$
+(b) [3] A box has a mass of $40$ g. It holds $10$ medium eggs of equal mass. Find the possible total masses, $T$ grams.
+~plan The total is built from $m$: multiply by $10$, then add $40$. Do the same to all parts of the inequality.
+>> $530 \le 10m < 630$ || Multiply all three parts by $10$. || M1
+~rule Multiplying by a positive number | $c = 10$
+>> $570 \le 10m + 40 < 670$ || Add $40$ to all three parts. || M1
+~rule Adding to both sides | $c = 40$
+>> $570 \le T < 670$ || Replace $10m + 40$ with $T$. || A1
+~check Ten $60$ g eggs in a box have a mass of $640$ g, which is inside this range.
+= $570 \le T < 670$
+?? 10*53+40==570 and 10*63+40==670
+(c) [3] A scale is correct to within $2$ g. It shows $64$ g. Write an absolute value inequality for the true mass, $m$, and say whether the egg can be medium.
+~plan "Within $2$ g" is a distance of at most $2$ from the reading.
+>> $|m - 64| \le 2$ || Write the distance between the true mass and the reading. || M1
+~rule Distance on a number line | from $m$ to $64$
+>> $62 \le m \le 66$ || Write it as an AND, and add $64$ to all parts. || A1
+~rule Absolute value inside a bound | the bound is $2$
+>> Yes: a mass from $62$ g to just under $63$ g is medium || Compare with part (a). || R1
+~check $62.5$ g is $1.5$ g from $64$ g, and it is less than $63$ g.
+= $|m - 64| \le 2$; yes, it can be medium

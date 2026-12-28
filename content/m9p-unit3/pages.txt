@@ -1,0 +1,265 @@
+@@page 1 | Is it a function? | 3.01 | | Functions | C
+Decide from points or a graph whether each input has exactly one output.
+@@take m9r-unit2 1: m1 m2 m3 f1 f2
+@@take m9r-unit2 b: f1=Advanced
+
+@@page 2 | Linear or nonlinear? | 3.02 | 1 | Functions | C
+Look for a constant rate of change in a table, an equation or a graph.
+@@mcq Key idea
+Which table shows a linear function?
+* $x$: $0, 2, 4, 6$ and $y$: $1, 7, 13, 19$ :: $y$ goes up by $6$ each time $x$ goes up by $2$.
+- $x$: $0, 2, 4, 6$ and $y$: $1, 3, 9, 27$ :: Here $y$ is multiplied by $3$ each time. ::: Took a constant multiplier for a constant change.
+- $x$: $0, 2, 4, 6$ and $y$: $0, 4, 16, 36$ :: The changes in $y$ are $4$, $12$ and $20$. ::: Saw that $y$ always increases, and thought that was enough.
+- $x$: $0, 1, 3, 6$ and $y$: $2, 4, 6, 8$ :: The changes in $x$ are not equal, so compare the rates. ::: Looked at the changes in $y$ only.
+~plan In a linear function, equal steps in $x$ give equal changes in $y$. Look at both rows of each table.
+>> $7 - 1 = 6$, $\; 13 - 7 = 6$, $\; 19 - 13 = 6$ || Find the changes in $y$ in the first table, where the steps in $x$ are all $2$.
+~rule Linear function | each step of $2$ in $x$ adds $6$ to $y$
+~check The slope is $\dfrac{6}{2} = 3$, and $y = 3x + 1$ gives $19$ at $x = 6$.
+?? 3*6+1==19
+@@mcq Definition
+Which equation is **not** linear?
+* $y = \dfrac{4}{x}$ :: $x$ is in the denominator, so the graph is a curve.
+- $y = \dfrac{x}{4}$ :: This is $y = \tfrac14 x$, which is a line. ::: Thought that a fraction always makes a curve.
+- $3x + y = 7$ :: This is $y = -3x + 7$, which is a line. ::: Expected every line to start with $y =$.
+- $y = 6$ :: This is a horizontal line. ::: Thought that a line must have an $x$ in its equation.
+~plan A linear equation can be written as $y = mx + b$. Try to write each one that way.
+>> $y = \tfrac14 x$, $\; y = -3x + 7$ and $y = 0x + 6$ || Rewrite the three equations that fit the form.
+~rule Slope-intercept form | $m$ is $\tfrac14$, $-3$ and $0$
+>> $y = \dfrac{4}{x}$ cannot be written this way || Dividing by $x$ is not multiplying $x$ by a number.
+~check At $x = 1, 2, 4$ it gives $y = 4, 2, 1$. The rates of change are $-2$ and $-\tfrac12$, which are not equal.
+?? (2-4)/1==-2 and R(1-2,2)==R(-1,2)
+@@mcq Common mistake
+| $x$ ¦ $1$ ¦ $2$ ¦ $5$ ¦ $7$ |
+| $y$ ¦ $3$ ¦ $8$ ¦ $23$ ¦ $33$ |
+
+A student says that this function is not linear, because $y$ goes up by $5$, $15$ and $10$. What is the best reply?
+* It is linear: the rate of change is $5$ between every two points :: Compare the change in $y$ with the change in $x$.
+- The student is right :: The steps in $x$ are not equal, so the changes in $y$ need not be equal. ::: Expected equal changes in $y$ for unequal steps in $x$.
+- It is linear, because $y$ always goes up :: A curve can go up too. ::: Thought that increasing means linear.
+- You cannot tell from a table :: Four points are enough to compare the rates. ::: Thought that a graph is always needed.
+~plan The $x$-values are not equally spaced, so divide each change in $y$ by its change in $x$.
+>> $\dfrac{5}{1} = 5$, $\; \dfrac{15}{3} = 5$, $\; \dfrac{10}{2} = 5$ || Divide the changes for each pair of neighbors.
+~rule Slope | $y_2 - y_1$ over $x_2 - x_1$
+~check $y = 5x - 2$ fits every column: $5(7) - 2 = 33$.
+?? 5*7-2==33 and 5*5-2==23
+@@frq Basic | Two tables
+Say if each table shows a linear function. Give a reason.
+(a) [2]
+
+| $x$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ |
+| $y$ ¦ $10$ ¦ $7$ ¦ $4$ ¦ $1$ |
+~plan The steps in $x$ are equal, so you only need to compare the changes in $y$.
+>> The changes in $y$ are $-3$, $-3$ and $-3$ || Subtract each value from the next. || M1
+>> The changes are equal, so it is linear || State the reason. || R1
+~rule Linear function | equal steps of $1$ in $x$
+~check The rule $y = 13 - 3x$ gives $10$, $7$, $4$ and $1$.
+= Linear: $y$ goes down by $3$ each time
+?? 13-3*4==1
+(b) [2]
+
+| $x$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ |
+| $y$ ¦ $2$ ¦ $5$ ¦ $10$ ¦ $17$ |
+~plan Do the same here. $y$ increases, but does it increase by the same amount?
+>> The changes in $y$ are $3$, $5$ and $7$ || Subtract each value from the next. || M1
+>> The changes are not equal, so it is nonlinear || State the reason. || R1
+~rule Linear function | equal steps of $1$ in $x$
+~check The values are each $1$ more than a square number, $x^2 + 1$, and that graph is a parabola.
+= Nonlinear: the changes are not equal
+?? [i**2+1 for i in (1,2,3,4)]==[2,5,10,17]
+@@frq On-level | Graphs and equations
+(a) [2] One graph shows a linear function and one does not. Which is linear? Explain.
+
+[[plot -5 5 -4 5 | grid | line -0.5,1 | name 3,1.2 P]]
+
+[[plot -5 5 -4 5 | grid | 0.5,0,-3 | name 3.2,-1 Q]]
+~plan A linear function has a straight graph, because its steepness never changes.
+>> Graph P is a straight line, so it is linear || Look for a graph with one steepness. || A1
+~rule Linear function | the slope of P is the same everywhere
+>> Graph Q is a curve: it falls and then rises, so its slope changes || Say why Q is not linear. || R1
+~check For Q, $y$ goes from $-3$ to $-1$ as $x$ goes from $0$ to $2$, and from $-1$ to $5$ as $x$ goes from $2$ to $4$.
+= Graph P, because it is a straight line
+?? R(1,2)*4-3==-1 and R(1,2)*16-3==5
+(b) [3] Say if each equation is linear: $\; y = 2(x - 5)$, $\; y = x^2 - 5$, $\; 2x - 3y = 6$.
+~plan Rewrite each one, and see if it can take the form $y = mx + b$.
+>> $y = 2(x - 5) = 2x - 10$: linear || Expand the bracket. || A1
+~rule Slope-intercept form | $m = 2$, $b = -10$
+>> $y = x^2 - 5$: nonlinear || The exponent on $x$ is $2$, not $1$. || A1
+>> $2x - 3y = 6$: linear || This is the standard form of a line. || A1
+~rule Standard form of a line | $A = 2$, $B = -3$, $C = 6$
+~check Solving the last one for $y$ gives $y = \tfrac23 x - 2$, which has the form $mx + b$.
+= Linear, nonlinear, linear
+@@frq Advanced | Pattern of squares
+Ben builds shapes from small square tiles. The table shows the number of tiles, $T$, and the number of tiles along the outside edge, $E$, for shape $n$.
+
+| $n$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$ |
+| $T$ ¦ $4$ ¦ $9$ ¦ $16$ ¦ $25$ |
+| $E$ ¦ $4$ ¦ $8$ ¦ $12$ ¦ $16$ |
+(a) [3] Which of $T$ and $E$ is a linear function of $n$? Explain.
+~plan The steps in $n$ are all $1$, so compare the changes along each row.
+>> $T$ changes by $5$, $7$ and $9$ || Find the changes in $T$. || M1
+>> $E$ changes by $4$, $4$ and $4$ || Find the changes in $E$. || M1
+>> $E$ is linear, because its changes are equal || Compare the two rows. || R1
+~rule Linear function | $E$ goes up by $4$ for each step
+~check $T = n^2$, and the square of $n$ does not grow at a constant rate.
+= $E$ is linear
+(b) [2] Write a rule for the linear one.
+~plan The constant change is the slope. Use one column to find the number that is added.
+>> $E = 4n + b$, and $4 = 4(2) + b$ || Use the slope $4$ and the column $n = 2$. || M1
+~rule Slope-intercept form | $m = 4$
+>> $b = -4$, so $E = 4n - 4$ || Solve for $b$. || A1
+~check $n = 5$ gives $20 - 4 = 16$, as in the table.
+= $E = 4n - 4$
+?? 4*5-4==16 and 4*3-4==8
+(c) [1] How many tiles are along the outside edge of shape $12$?
+~plan Use the rule from part (b) with $n = 12$.
+>> $E = 4(12) - 4 = 44$ || Substitute $n = 12$. || A1
+~rule Substitution | $n = 12$
+~check From $n = 5$ to $n = 12$ is $7$ steps of $4$, and $16 + 28 = 44$.
+= $44$ tiles
+?? 4*12-4==44
+
+@@page 3 | Domain and range | 3.10 | 1 | Functions | C
+Read the inputs along the $x$-axis and the outputs along the $y$-axis.
+@@take m8a-unit5 1: m1 m2 m3 f1
+@@frq On-level | Read both axes
+Each graph shows a whole function. Write its domain and range as inequalities.
+(a) [2]
+
+[[plot -7 7 -5 6 | grid | step 1 1 | seg -5,-3 1,4 cc | seg 1,4 6,0 cc | pt -5,-3 s (−5, −3) | pt 1,4 n (1, 4) | pt 6,0 ne (6, 0)]]
+~plan For the domain, look from the far left of the graph to the far right. For the range, look from the lowest point to the highest.
+>> Domain: $-5 \le x \le 6$ || Read the $x$-values of the left and right ends. Both circles are closed. || A1
+~rule Domain and range | $x$ from $-5$ to $6$
+>> Range: $-3 \le y \le 4$ || Read the lowest and highest $y$-values. || A1
+~rule Domain and range | $y$ from $-3$ to $4$
+~check The highest point, $(1, 4)$, is in the middle, not at an end. The range needs the whole graph, not only its ends.
+= Domain $-5 \le x \le 6$, range $-3 \le y \le 4$
+(b) [2]
+
+[[plot -7 7 -5 6 | grid | step 1 1 | fn 0.5*(x+1)^2-3 ; -4 3 | open -4,1.5 | pt 3,5 e (3, 5) | tag -4,1.5 w (−4, 1.5) | pt -1,-3 s (−1, −3)]]
+~plan One end is an open circle, so that value of $x$ is left out. Check if the lowest or highest point is also left out.
+>> Domain: $-4 < x \le 3$ || Use $<$ for the open circle and $\le$ for the closed one. || A1
+~rule Domain and range | $x$ from $-4$ to $3$
+>> Range: $-3 \le y \le 5$ || The lowest point is $(-1, -3)$ and the highest is $(3, 5)$. || A1
+~rule Domain and range | $y$ from $-3$ to $5$
+~check The open circle is at height $1.5$, but the graph reaches that height again on the right side, so $1.5$ stays in the range.
+= Domain $-4 < x \le 3$, range $-3 \le y \le 5$
+?? R(1,2)*16-3==5 and R(1,2)*9-3==R(3,2)
+@@frq Advanced | A bath that drains
+A bath holds $150$ liters of water. It drains at $12$ liters each minute until it is empty. The volume after $t$ minutes is $V(t) = 150 - 12t$.
+(a) [2] After how many minutes is the bath empty?
+~plan Empty means that the volume is $0$.
+>> $150 - 12t = 0$ || Set the rule equal to $0$. || M1
+~rule Function notation | the output is $0$
+>> $t = \dfrac{150}{12} = 12.5$ || Add $12t$ to both sides, then divide by $12$. || A1
+~check $12 \times 12.5 = 150$ liters have drained.
+= $12.5$ minutes
+?? 12*12.5==150
+(b) [2] Write the domain and the range of $V$ in this situation.
+~plan The rule is used only while there is water in the bath. Start and stop at those times.
+>> Domain: $0 \le t \le 12.5$ || Use the time from the start until the bath is empty. || A1
+>> Range: $0 \le V \le 150$ || Use the volume from empty to full. || A1
+~rule Domain and range | $t$ is the input and $V$ is the output
+~check The ends match: $V(0) = 150$ and $V(12.5) = 0$.
+= Domain $0 \le t \le 12.5$, range $0 \le V \le 150$
+(c) [1] Explain why $V(20)$ has no meaning here.
+~plan Check if the input is in the domain.
+>> $20 > 12.5$, so the bath is already empty at $20$ minutes || Compare $20$ with the domain. || R1
+~rule Domain and range | $20$ is outside the domain
+~check The rule would give $150 - 240 = -90$ liters, which is impossible.
+= $20$ is outside the domain
+?? 150-12*20==-90
+
+@@page 4 | Slope | 3.04 | | Slope | C
+Find the slope from two points, a table or a graph.
+@@take m9r-unit2 4: m1 m2 m3 f1
+@@frq On-level | Four lines
+(a) [4] Find the slope of each line.
+
+[[plot -8 8 -6 6 | grid | line 1.5,-2 | line -0.25,3 | name 4.4,5.5 A | name -7,5.4 B]]
+~plan Find two points on each line where the grid lines cross. Then compare the rise with the run.
+>> $A$: through $(0, -2)$ and $(2, 1)$ || Choose two clear points on line $A$. || M1
+>> $\text{slope of } A = \dfrac{1 - (-2)}{2 - 0} = \dfrac{3}{2}$ || Divide the change in $y$ by the change in $x$. || A1
+~rule Slope | $(0, -2)$ and $(2, 1)$
+>> $B$: through $(0, 3)$ and $(4, 2)$ || Choose two clear points on line $B$. || M1
+>> $\text{slope of } B = \dfrac{2 - 3}{4 - 0} = -\dfrac{1}{4}$ || Divide the change in $y$ by the change in $x$. || A1
+~rule Slope | $(0, 3)$ and $(4, 2)$
+~check $A$ goes up to the right, so its slope is positive. $B$ goes down, so its slope is negative.
+= $A$: $\dfrac{3}{2}$; $\; B$: $-\dfrac{1}{4}$
+?? R(3,2)*2-2==1 and R(-1,4)*4+3==2
+(b) [2] Find the slope of the line through $(-5, 8)$ and $(-5, 1)$, if it has one.
+~plan The two $x$-values are the same, so look at what happens to the denominator.
+>> $\dfrac{1 - 8}{-5 - (-5)} = \dfrac{-7}{0}$ || Substitute into the slope formula. || M1
+~rule Slope | $(-5, 8)$ and $(-5, 1)$
+>> The slope is undefined || You cannot divide by $0$. The line is vertical. || A1
+~rule Vertical and horizontal lines | $x = -5$
+~check A line that goes straight up has no run, so "rise over run" has no value.
+= Undefined
+@@take m8a-unit2 a: f2=Advanced
+
+@@page 5 | Slope-intercept form | 3.05, 3.06 | 4 | Graphs of lines | C
+Graph $y = mx + b$, and write the equation of a line that is drawn.
+@@take m9r-unit2 5: m1 m3
+@@take m8a-unit2 3: m4
+@@take m9r-unit2 5: f1
+@@frq On-level | Two graphs
+(a) [3] Graph $y = -\dfrac{3}{4}x + 2$.
+~plan The equation gives a point on the $y$-axis and a slope. That is enough for a line.
+>> Plot $(0, 2)$ || Use the $y$-intercept, $b = 2$. || M1
+~rule Slope-intercept form | $m = -\tfrac34$, $b = 2$
+>> Go right $4$ and down $3$ to $(4, -1)$ || Use the slope to find a second point. || M1
+~rule Slope | rise $-3$, run $4$
+>> [[plot -8 8 -6 6 | grid | line -0.75,2 | pt 0,2 ne (0, 2) | pt 4,-1 ne (4, −1)]] || Draw the line through both points. || A1
+~check Substitute $x = 4$: $-\dfrac34(4) + 2 = -1$, so $(4, -1)$ is on the line.
+= A line through $(0, 2)$ and $(4, -1)$
+?? R(-3,4)*4+2==-1
+(b) [3] Write the equation of this line.
+
+[[plot -8 8 -6 6 | grid | line 1.3333333333,-4]]
+~plan Read the $y$-intercept first. Then find another point where the grid lines cross to get the slope.
+>> Crosses the $y$-axis at $-4$ || Read where the line crosses the $y$-axis. || A1
+>> From $(0, -4)$ to $(3, 0)$: $\; \text{slope} = \dfrac{0 - (-4)}{3 - 0} = \dfrac{4}{3}$ || Find the slope from two clear points. || M1
+~rule Slope | $(0, -4)$ and $(3, 0)$
+>> $y = \dfrac{4}{3}x - 4$ || Put $m$ and $b$ into the form. || A1
+~rule Slope-intercept form | $m = \tfrac43$, $b = -4$
+~check At $x = 6$ it gives $8 - 4 = 4$, and $(6, 4)$ is on the graph.
+= $y = \dfrac{4}{3}x - 4$
+?? R(4,3)*6-4==4 and R(4,3)*3-4==0
+@@frq Advanced | Two candles
+The graph shows the heights of two candles, in centimeters, $t$ hours after they are lit.
+
+[[plot 0 12 0 22 | grid | step 2 2 | fn 20-2.5*x ; 0 8 | fn 14-1*x ; 0 12 | name 2.2,16.4 P | name 8.6,6.6 Q | xl t (hours) | yl height (cm)]]
+(a) [4] Write an equation for the height, $h$, of each candle.
+~plan Each graph is a line, so find its height at $t = 0$ and how much it changes in one hour.
+>> $P$: from $(0, 20)$ to $(8, 0)$, $\; \text{slope} = \dfrac{0 - 20}{8 - 0} = -2.5$ || Find the slope of $P$ from two points. || M1
+~rule Slope | $(0, 20)$ and $(8, 0)$
+>> $h = -2.5t + 20$ || Use the slope and the starting height. || A1
+~rule Slope-intercept form | $m = -2.5$, $b = 20$
+>> $Q$: from $(0, 14)$ to $(12, 2)$, $\; \text{slope} = \dfrac{2 - 14}{12 - 0} = -1$ || Find the slope of $Q$. || M1
+~rule Slope | $(0, 14)$ and $(12, 2)$
+>> $h = -t + 14$ || Use the slope and the starting height. || A1
+~rule Slope-intercept form | $m = -1$, $b = 14$
+~check At $t = 4$ both equations give $10$, and the lines cross at $(4, 10)$ on the graph.
+= $P$: $h = -2.5t + 20$; $\; Q$: $h = -t + 14$
+?? 20-2.5*4==14-4
+(b) [2] What does the slope of each line tell you?
+~plan A slope is the change in height for each hour. The minus sign shows the direction.
+>> $P$ gets $2.5$ cm shorter each hour || Read the slope of $P$ with its units. || A1
+>> $Q$ gets $1$ cm shorter each hour || Read the slope of $Q$ with its units. || A1
+~rule Slope | cm of height for each hour
+~check $P$ is steeper, and it is the candle that is gone first.
+= $P$ loses $2.5$ cm each hour and $Q$ loses $1$ cm each hour
+
+@@page 6 | Standard form and intercepts | 3.03 | 5 | Graphs of lines | C
+Find both intercepts of $Ax + By = C$ and use them to draw the line.
+@@take m9r-unit2 6: m1 m2 m3 f1 f2
+@@take m9r-unit2 a: f6=Advanced
+
+@@page 7 | The equation of a line from points | 3.07 | 4, 5 | Equations of lines | C
+Use a point and the slope, or two points, to write $y = mx + b$.
+@@take m9r-unit2 7: m1 m2 m3 f1 f2
+@@take m9r-unit2 b: f7=Advanced
+
+@@page 8 | Parallel and perpendicular lines | 3.08, 3.09 | 7 | Equations of lines | C
+Compare slopes, and write the equation of a parallel or perpendicular line.
+@@take m9r-unit2 8: m1 m2 m3 f1 f2
+@@take m9r-unit2 b: f8=Advanced

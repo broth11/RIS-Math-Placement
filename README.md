@@ -1,9 +1,11 @@
 # RIS Math Placement Practice
 
-Practice for students preparing for an RIS math placement test. Students pick the class they want to enter, then a unit, then a skill.
+Practice for students preparing for an RIS math placement test. Students pick the class they want to enter, then a unit, then a skill. The two Applied classes have no placement test: their sets are summer practice.
 
 | Class to enter | Units so far | What each skill has |
 |---|---|---|
+| Math 9 Applied | Math 8 Regular (Units 1 to 10), as summer practice that keeps students on level | Practice only |
+| Math 10 Applied | Math 9 Applied (Units 1 to 10), as summer practice that keeps students on level | Practice only |
 | Math 9 Regular | Math 8 Regular (Units 1 to 10) | Practice only |
 | Math 9 Accelerated | Math 8 Accelerated (Units 1 to 11; its data unit is left out) | Practice only |
 | Math 10 Regular | Math 9 Regular, Semester 1 (Units 1 to 6) | Practice only |

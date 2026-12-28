@@ -1,0 +1,192 @@
+@@mcq 1 | Exam style
+A quiz has $4$ questions, and each question has $3$ options. In how many ways can a student answer all the questions?
+* $81$ :: $3 \times 3 \times 3 \times 3$.
+- $12$ :: The choices at each step are multiplied, not added. ::: Used $4 \times 3$.
+- $64$ :: There are $4$ steps with $3$ ways each. ::: Used $4^3$ in place of $3^4$.
+- $24$ :: The same option can be used again in the next question. ::: Used $4 \times 3 \times 2 \times 1$.
+~plan Each question is one step, and each step has $3$ ways. There are $4$ steps.
+>> $3 \times 3 \times 3 \times 3 = 81$ || Multiply the ways for the four questions.
+~rule Multiplication principle | $3$ ways at each step
+~check Two questions can be answered in $9$ ways, so four questions can be answered in $9 \times 9 = 81$ ways.
+?? 3**4==81
+@@take 2 | aps-unit5 b: m7
+@@mcq 3 | Key idea
+Which question needs a combination?
+* How many ways are there to choose $3$ of $9$ ice cream flavors for a bowl? :: The bowl is the same in any order.
+- How many ways are there to give first, second and third prize to $9$ runners? :: First and second place are different results. ::: Did not see that the order matters.
+- How many ways are there to put $9$ photos in a row? :: A row has an order. ::: Did not see that the order matters.
+- How many codes of $3$ digits are there, if digits may repeat? :: The order matters, and a digit can be used again. ::: Took a code for a group.
+~plan Swap two of the chosen things. If the result is the same, the order does not matter.
+>> ${}_{9}C_{3} = 84$ bowls || Mango, lime and coconut is the same bowl as lime, coconut and mango.
+~rule Combinations formula | $n = 9$, $r = 3$
+~check For the three prizes there are ${}_{9}P_{3} = 504$ ways, which is $6$ times as many.
+?? binomial(9,3)==84 and perm(9,3)==504 and 504==6*84
+@@take 4 | m9r-unit9 b: m4
+@@take 5 | m9r-unit9 b: m5
+@@take 6 | m9r-unit9 b: m6
+@@take 7 | m9r-unit9 b: m7
+@@take 8 | m9r-unit9 b: m8
+@@frq 1 | On-level | Making a bracelet
+A shop makes bracelets. You choose one of $6$ strings, one of $5$ stones and one of $2$ clips.
+(a) [2] How many different bracelets are possible?
+~plan There are three steps, with one choice at each step.
+>> $6 \times 5 \times 2$ || String, stone, clip. || M1
+~rule Multiplication principle | $6$, $5$ and $2$ ways
+>> $= 60$ || Multiply. || A1
+~check With one clip there are $6 \times 5 = 30$ bracelets, and the other clip gives $30$ more.
+= $60$ bracelets
+?? 6*5*2==60
+(b) [2] How many of these bracelets have a blue string or a red string?
+~plan Only $2$ of the $6$ strings fit. The other steps do not change.
+>> $2 \times 5 \times 2$ || Two ways for the string. || M1
+~rule Multiplication principle | $2$, $5$ and $2$ ways
+>> $= 20$ || Multiply. || A1
+~check Two of six strings is one third, and $\dfrac{60}{3} = 20$.
+= $20$ bracelets
+?? 2*5*2==20 and R(60,3)==20
+(c) [2] A bracelet is chosen at random. Find the probability that it has the green stone. Give your answer as a percent.
+~plan Fix the stone and count. Then divide by all the bracelets.
+>> $6 \times 1 \times 2 = 12$ || One way for the stone. || M1
+~rule Multiplication principle | $6$, $1$ and $2$ ways
+>> $\dfrac{12}{60} = 0.2 = 20\%$ || Divide by the answer to (a). || A1
+~rule Equally likely outcomes | $12$ of $60$
+~check The green stone is one of $5$ stones, and $\dfrac15 = 20\%$.
+= $20\%$
+?? R(12,60)==R(1,5)
+@@take 2 | aps-unit5 a: f7
+@@take 3 | aps-unit5 b: f8
+@@frq 4 | On-level | A coin and a spinner
+A fair coin is tossed, and a spinner with the equal parts $1$, $2$, $3$, $4$, $5$ is spun. For heads (H), the score is double the number. For tails (T), the score is the number.
+(a) [2] Show all the scores in a table.
+~plan Use one row for each side of the coin and one column for each number.
+~skip rule: the scores come from the rule of the game
+>> heads: $2, 4, 6, 8, 10$ || Double each number. || A1
+>> tails: $1, 2, 3, 4, 5$ || Keep each number. || A1
+~check The table has $2 \times 5 = 10$ cells, one for each outcome.
+| ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$
+| H ¦ $2$ ¦ $4$ ¦ $6$ ¦ $8$ ¦ $10$
+| T ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$
+= Heads: $2, 4, 6, 8, 10$. Tails: $1, 2, 3, 4, 5$
+?? 2*5==10
+(b) [2] Find the probability that the score is $4$ or more. Give your answer as a fraction and as a percent.
+~plan All $10$ cells are equally likely. Count the cells with $4$ or more.
+>> $\dfrac{6}{10}$ || The cells are $4, 6, 8, 10$ for heads and $4, 5$ for tails. || M1
+~rule Equally likely outcomes | $6$ of $10$ outcomes
+>> $= \dfrac35 = 60\%$ || Simplify, then write a percent. || A1
+~check The other scores are $2$ for heads and $1, 2, 3$ for tails. That is $4$ of $10$, or $40\%$.
+= $\dfrac35 = 60\%$
+?? R(6,10)==R(3,5) and 1-R(4,10)==R(3,5)
+(c) [2] The game is played $80$ times. How many times do you expect a score of $4$ or more?
+~plan Multiply the number of games by the probability.
+>> $80 \times 0.6$ || Use the answer to (b). || M1
+~rule Expected number | $n = 80$, $p = 0.6$
+>> $= 48$ || Multiply. || A1
+~check Six of every $10$ games is $8 \times 6 = 48$ of $80$ games.
+= $48$ times
+?? 80*R(6,10)==48
+@@take 5 | m9r-unit9 b: f5
+@@frq 6 | Advanced | Two phone chargers
+Som has two chargers that work independently. The old one works with probability $0.7$, and the new one works with probability $0.95$.
+(a) [2] Find the probability that both chargers work.
+~plan The chargers do not affect each other, so multiply.
+>> $0.7 \times 0.95$ || Old charger and new charger. || M1
+~rule Multiplication of independent events | $0.7$ and $0.95$
+>> $= 0.665$ || Multiply. || A1
+~check It is a little less than $0.7$, because the new charger almost always works.
+= $0.665$
+?? R(7,10)*R(95,100)==R(665,1000)
+(b) [3] Find the probability that at least one charger works.
+~plan "At least one" is the opposite of "none". Find the probability that both fail.
+>> $1 - 0.7 = 0.3$ and $1 - 0.95 = 0.05$ || Each charger works or fails. || M1
+~rule Complement rule | $0.7$ and $0.95$
+>> $0.3 \times 0.05 = 0.015$ || Both fail. || M1
+~rule Multiplication of independent events | $0.3$ and $0.05$
+>> $1 - 0.015 = 0.985$ || Take the opposite event. || A1
+~check Exactly one works with probability $0.7 \times 0.05 + 0.3 \times 0.95 = 0.32$, and $0.665 + 0.32 = 0.985$.
+= $0.985$
+?? 1-R(3,10)*R(5,100)==R(985,1000) and R(7,10)*R(5,100)+R(3,10)*R(95,100)==R(32,100)
+(c) [2] Som plugs both chargers into one power strip. Now both work on $120$ of $200$ days, and each charger works as often as before. Are they still independent? Explain.
+~plan Compare the share of days when both work with the product from (a).
+>> $\dfrac{120}{200} = 0.6$ || Write the count as a decimal. || M1
+~rule Experimental probability | $120$ of $200$ days
+>> No, because $0.6$ is well below $0.665$ || For independent events the two values are about equal. || A1
+~rule Multiplication of independent events | expected value $0.665$
+~check Independent chargers would both work on about $200 \times 0.665 = 133$ days, not $120$.
+= No: $0.6$ is not close to $0.665$
+?? R(120,200)==R(6,10) and 200*R(665,1000)==133
+@@take 7 | m9r-unit9 b: f7
+@@take 8 | m9r-unit9 b: f8
+@@frq 1,2,3 | Multistage | A cooking club
+A cooking club has $9$ members, $4$ from Grade 9 and $5$ from Grade 10.
+(a) [2] The club chooses a leader and a writer. One person cannot have both jobs. In how many ways can this be done?
+~plan Leader and writer are two different jobs, so the order matters.
+>> ${}_{9}P_{2} = 9 \times 8$ || $9$ choices for the leader, then $8$ for the writer. || M1
+~rule Permutations formula | $n = 9$, $r = 2$
+>> $= 72$ || Multiply. || A1
+~check There are $36$ pairs of members, and each pair can take the jobs in $2$ ways.
+= $72$ ways
+?? perm(9,2)==72 and binomial(9,2)==36
+(b) [2] The club chooses $4$ members to wash the dishes. In how many ways can this be done?
+~plan All four do the same job, so this is a group.
+>> ${}_{9}C_{4} = \dfrac{9 \times 8 \times 7 \times 6}{4 \times 3 \times 2 \times 1}$ || Divide the arrangements by $4!$. || M1
+~rule Combinations formula | $n = 9$, $r = 4$
+>> $= 126$ || Work it out. || A1
+~check Choosing $4$ to wash is choosing $5$ to rest, and ${}_{9}C_{5} = 126$.
+= $126$ ways
+?? binomial(9,4)==126 and binomial(9,5)==126
+(c) [2] The $4$ members are chosen at random. Find the probability that all four are from Grade 10. Give your answer to $3$ decimal places.
+~plan Count the groups with only Grade 10 members, then divide by all the groups.
+>> ${}_{5}C_{4} = 5$ || Leave out one of the $5$. || M1
+~rule Combinations formula | $n = 5$, $r = 4$
+>> $\dfrac{5}{126} = 0.040$ || Divide by the answer to (b), then round. || A1
+~rule Equally likely outcomes | $5$ of $126$ groups
+~check One after another: $\dfrac59 \times \dfrac48 \times \dfrac37 \times \dfrac26 = \dfrac{120}{3024} \approx 0.040$.
+= $0.040$
+?? near(5/126,0.0397,1e-2) and R(5*4*3*2,9*8*7*6)==R(5,126)
+(d) [2] A soup has one of $4$ vegetables, one of $3$ noodles and one of $2$ sauces. The club makes $2$ different soups each week. For how many weeks can it go on with no soup made twice?
+~plan Count all the soups, then share them among the weeks.
+>> $4 \times 3 \times 2 = 24$ soups || One choice at each of three steps. || M1
+~rule Multiplication principle | $4$, $3$ and $2$ ways
+>> $\dfrac{24}{2} = 12$ weeks || Two soups each week. || A1
+~check In $12$ weeks the club makes $12 \times 2 = 24$ soups.
+= $12$ weeks
+?? 4*3*2==24 and 12*2==24
+@@frq 5,8 | Multistage | Library visitors
+A library asks $80$ visitors if they borrow a book.
+
+| ¦ Borrows ¦ Does not borrow ¦ Total
+| Adult ¦ $20$ ¦ $12$ ¦ $32$
+| Student ¦ $24$ ¦ $24$ ¦ $48$
+| Total ¦ $44$ ¦ $36$ ¦ $80$
+
+(a) [1] One visitor is chosen at random. Find the probability that this visitor borrows a book.
+~plan Use the total of the "Borrows" column and all the visitors.
+>> $\dfrac{44}{80} = 0.55$ || $44$ of the $80$ visitors borrow a book. || A1
+~rule Equally likely outcomes | $44$ of $80$
+~check $\dfrac{36}{80} = 0.45$ do not borrow, and $0.55 + 0.45 = 1$.
+= $0.55$
+?? R(44,80)==R(55,100)
+(b) [2] Find the probability that a visitor chosen at random is an adult or borrows a book.
+~plan The $20$ adults who borrow are in both groups, so count them once.
+>> $\dfrac{32}{80} + \dfrac{44}{80} - \dfrac{20}{80}$ || Add both groups and take away the overlap. || M1
+~rule General addition rule | $\dfrac{32}{80}$, $\dfrac{44}{80}$ and overlap $\dfrac{20}{80}$
+>> $= \dfrac{56}{80} = 0.7$ || Work it out. || A1
+~check Everyone fits except the $24$ students who do not borrow, and $80 - 24 = 56$.
+= $0.7$
+?? R(32+44-20,80)==R(7,10)
+(c) [2] Find the probability that an adult borrows a book, and compare it with (a).
+~plan We know that the visitor is an adult. Use only the first row.
+>> $\dfrac{20}{32} = 0.625$ || Divide within the row for adults. || M1
+~rule Conditional probability | $n(\text{both}) = 20$, $n(\text{adult}) = 32$
+>> It is greater than $0.55$ || Compare the two decimals. || A1
+~check For students the value is $\dfrac{24}{48} = 0.5$. The value for all visitors, $0.55$, lies between $0.5$ and $0.625$.
+= $0.625$, more than $0.55$
+?? R(20,32)==R(625,1000)
+(d) [2] Are "adult" and "borrows" independent for these visitors? Explain.
+~plan For independent events, knowing "adult" would not change the probability of "borrows".
+>> $0.625 \ne 0.55$ || Compare the answers to (c) and (a). || M1
+~rule Test for independence | $P(\text{borrows} \mid \text{adult}) = 0.625$, $P(\text{borrows}) = 0.55$
+>> They are not independent. Adults borrow more often || Say what the difference means. || A1
+~check If they were independent, $0.55 \times 32 = 17.6$ adults would borrow a book, not $20$.
+= Not independent
+?? R(55,100)*32==R(176,10)

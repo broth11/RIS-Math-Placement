@@ -1,0 +1,255 @@
+@@mcq 1 | Key idea
+Points $K$, $L$, $M$ and $N$ are in a plane, and $K$, $L$ and $N$ are on one line. Which set of points names the plane?
+
+[[geo auto 300 190 | poly 0,0 7.4,0 9,3.4 1.6,3.4 | arr 4.6,2 1.4,1.2 | arr 4.6,2 7.8,2.8 | dot 2.6,1.5 | dot 4.6,2 | dot 6.6,2.5 | dot 5.4,0.8 | tag 2.6,1.5 n K | tag 4.6,2 n L | tag 6.6,2.5 n N | tag 5.4,0.8 e M]]
+* $K$, $M$, $N$ :: These three points are not on one line.
+- $K$, $L$, $N$ :: These are on one line, and many planes contain a line. ::: Thought that any three points name a plane.
+- $K$, $N$ :: Two points name a line. ::: Used the name of a line.
+- $M$ :: One point is in many planes. ::: Thought that one point is enough.
+~plan You need three points that are not collinear. Find the points on the line first.
+>> $K$, $L$ and $N$ are collinear, so $M$ must be used || Read the line in the figure.
+~rule Naming a plane | $K$, $M$ and $N$ are not on one line
+~check $K$, $L$, $M$ or $L$, $M$, $N$ would also be right, because both include $M$.
+@@mcq 2 | Common mistake
+$T$ is between $R$ and $S$. $RS = 40$ and $RT = 3 \times TS$. A student says $RT = 20$. What is the right value?
+* $30$ :: The parts are $30$ and $10$.
+- $20$ :: This would make $T$ the midpoint, with equal parts. ::: Halved the segment.
+- $10$ :: This is $TS$. ::: Found the shorter part.
+- $120$ :: A part cannot be longer than the whole. ::: Multiplied the whole by $3$.
+~plan Call the shorter part $x$. Then the longer part is $3x$, and together they make $40$.
+>> $x + 3x = 40$, so $x = 10$ || Add the parts and solve.
+~rule Segment addition | $TS = x$, $RT = 3x$, $RS = 40$
+>> $RT = 3(10) = 30$ || Find the longer part.
+~check $30$ is three times $10$, and $30 + 10 = 40$.
+?? 30+10==40 and 30==3*10
+@@take 3 | m9r-unit2 a: m7
+@@mcq 4 | Key idea
+What is the distance between $(6, -1)$ and $(-2, 5)$?
+* $10$ :: $\sqrt{8^2 + 6^2} = \sqrt{100}$.
+- $14$ :: Add the squares first, then take the root. ::: Added $8$ and $6$.
+- $\sqrt{32}$ :: $6 - (-2)$ is $8$, and $-1 - 5$ is $-6$. ::: Lost the negative signs.
+- $100$ :: This is the square of the distance. ::: Forgot the square root.
+~plan Find how far apart the points are across and up. Then use the distance formula.
+>> $\sqrt{(-2 - 6)^2 + (5 - (-1))^2}$ || Substitute the coordinates.
+~rule Distance formula | $(6, -1)$ and $(-2, 5)$
+>> $\sqrt{64 + 36} = 10$ || Square, add, and take the root.
+~check The distance is longer than $8$ and shorter than $8 + 6$, as the longest side of a right triangle must be.
+?? 8**2+6**2==10**2
+@@mcq 5 | First step
+You want the perimeter of the triangle with corners $(0, 0)$, $(5, 0)$ and $(2, 4)$. How many sides need the distance formula?
+* $2$ :: Only the side from $(0, 0)$ to $(5, 0)$ follows the grid.
+- $1$ :: Two sides end at $(2, 4)$, and both are slanted. ::: Thought that there is always one slanted side.
+- $3$ :: The bottom side is horizontal, so its length is $5$. ::: Did not see the horizontal side.
+- $0$ :: You cannot count along the grid for a slanted side. ::: Counted squares along a slanted side.
+~plan Compare the coordinates of each pair of corners. Equal $x$ or equal $y$ means that you can count.
+>> $(0, 0)$ and $(5, 0)$ have the same $y$ || This side is horizontal.
+>> The other two pairs share no coordinate || These sides are slanted.
+~rule Distance formula | $(2, 4)$ with each of the other corners
+~check The slanted sides are $\sqrt{20}$ and $\sqrt{25} = 5$, so the perimeter is about $14.5$.
+?? 3**2+4**2==25 and 2**2+4**2==20
+@@take 6 | m7-unit7 a: m2
+@@take 7 | m7-unit7 a: m1
+@@mcq 8 | Conclusion
+Line $a$ is on the floor of a room and line $b$ is on the ceiling. They never meet, and they point in different directions. What are they?
+* Skew lines :: They never meet and no plane holds both.
+- Parallel lines :: Parallel lines point in the same direction. ::: Used "never meet" as enough.
+- Perpendicular lines :: Perpendicular lines meet at a right angle. ::: Thought of the walls and the floor.
+- Opposite rays :: These are two halves of one line. ::: Mixed up the names.
+~plan Check two things: do they meet, and do they go the same way?
+>> They do not meet || So they are parallel or skew.
+>> They do not go the same way || So they are not parallel.
+~rule Parallel, perpendicular and skew | not in one plane, never meet
+~check If you turned line $b$ until it pointed the same way as line $a$, the two lines would be parallel.
+@@take 9 | unit8 a: m7
+@@mcq 10 | First step
+Lines $g$ and $h$ are cut by a transversal. Two alternate exterior angles are $(6x)^\circ$ and $(4x + 22)^\circ$. How do you find the $x$ that makes $g$ and $h$ parallel?
+* Solve $6x = 4x + 22$ :: Alternate angles are equal when the lines are parallel.
+- Solve $6x + (4x + 22) = 180$ :: That is for same-side interior angles. ::: Used the wrong rule for this pair.
+- Solve $6x + (4x + 22) = 90$ :: No pair here needs to add to $90^\circ$. ::: Used complementary angles.
+- Solve $6x = 90$ :: Nothing says that the angle is a right angle. ::: Assumed a right angle.
+~plan The name of the pair tells you if the angles must be equal or must add to $180^\circ$.
+>> $6x = 4x + 22$ || Set the alternate angles equal.
+~rule Showing that lines are parallel | alternate angles $(6x)^\circ$ and $(4x + 22)^\circ$
+~check It gives $x = 11$, and both angles are $66^\circ$.
+?? 6*11==4*11+22==66
+@@frq 1 | On-level | A sign on a wall
+Points $W$, $X$ and $Y$ are on a line, with $X$ between the others. The point $Z$ is not on the line.
+(a) [2] Draw a figure, and draw $\overrightarrow{XZ}$ on it.
+~plan Draw the line first and mark the points in order. A ray starts at its first letter.
+>> [[geo auto 280 170 | arr 5,0 0,0 | arr 5,0 10,0 | arr 5,0 8.2,3.9 | dot 2,0 | dot 5,0 | dot 8,0 | dot 7,2.44 | tag 2,0 s W | tag 5,0 s X | tag 8,0 s Y | tag 7,2.44 nw Z]] || Mark $W$, $X$ and $Y$ on a line and $Z$ off it. || M1
+>> The ray starts at $X$ and goes through $Z$ || It has an arrow only on the side of $Z$. || A1
+~skip rule: The ray is drawn from its name.
+~check $\overrightarrow{ZX}$ would start at $Z$ and go down, so the order of the letters matters.
+= A line with $W$, $X$, $Y$, and a ray from $X$ through $Z$
+(b) [3] Name a pair of opposite rays, and three points that are not collinear. Are all four points coplanar?
+~plan Opposite rays need a point in the middle of a line. For the last question, think of the line and the point $Z$ together.
+>> $\overrightarrow{XW}$ and $\overrightarrow{XY}$ || Both start at $X$. || A1
+~rule Opposite rays | both start at $X$
+>> $W$, $X$ and $Z$ || $Z$ is not on the line. || A1
+>> Yes || One plane contains the line and the point $Z$. || A1
+~rule Collinear and coplanar | the line through $W$, $X$ and $Y$, and the point $Z$
+~check The whole figure can be drawn on one flat sheet of paper, so the points are coplanar.
+= $\overrightarrow{XW}$ and $\overrightarrow{XY}$; $\; W$, $X$, $Z$; $\;$ yes
+@@frq 2 | On-level | A bisected segment
+A line crosses $\overline{EF}$ at $G$ and bisects it. $EG = 5x - 6$ and $GF = 2x + 9$.
+
+[[geo auto 320 130 | seg 0,0 10,0 | seg 3.7,-1.8 6.3,1.8 | dot 0,0 | dot 5,0 | dot 10,0 | tag 0,0 n E | tag 5,0 nw G | tag 10,0 n F | side 0,0 5,0 5x − 6 | side 5,0 10,0 2x + 9]]
+(a) [3] Find $x$.
+~plan "Bisects" means that $G$ is the midpoint, so the two parts are equal.
+>> $5x - 6 = 2x + 9$ || Set the two parts equal. || M1
+~rule Midpoint of a segment | $EG = 5x - 6$, $GF = 2x + 9$
+>> $3x = 15$ || Subtract $2x$ and add $6$. || M1
+~rule Balancing an equation
+>> $x = 5$ || Divide by $3$. || A1
+~check With $x = 5$ both parts are $19$.
+= $x = 5$
+?? 5*5-6==2*5+9==19
+(b) [2] Find $EF$.
+~plan Find one part, then double it.
+>> $EG = 5(5) - 6 = 19$ || Put $x = 5$ into the expression. || M1
+~rule Substitution | $x = 5$
+>> $EF = 19 + 19 = 38$ || Add the two parts. || A1
+~rule Segment addition | $EG = 19$, $GF = 19$
+~check Half of $38$ is $19$, which is each part.
+= $38$
+?? 19*2==38
+@@frq 3 | On-level | Missing ends
+(a) [2] Find the midpoint of the segment from $(-8, 5)$ to $(4, 11)$.
+~plan Take the mean of the $x$-coordinates and the mean of the $y$-coordinates.
+>> $\left(\dfrac{-8 + 4}{2}, \dfrac{5 + 11}{2}\right)$ || Substitute the coordinates. || M1
+~rule Midpoint formula | $(-8, 5)$ and $(4, 11)$
+>> $(-2, 8)$ || Work out each mean. || A1
+~check $-2$ is $6$ from both $-8$ and $4$, and $8$ is $3$ from both $5$ and $11$.
+= $(-2, 8)$
+?? R(-4,2)==-2 and R(16,2)==8
+(b) [3] The midpoint of $\overline{GH}$ is $(0, -3)$, and $G$ is $(-4, 2)$. Find $H$.
+~plan Make the step from $G$ to the midpoint, then make the same step again. You can also use the formula with $H(x, y)$.
+>> $\dfrac{-4 + x}{2} = 0$ and $\dfrac{2 + y}{2} = -3$ || Write one equation for each coordinate of $H(x, y)$. || M1
+~rule Midpoint formula | $G(-4, 2)$, $H(x, y)$, midpoint $(0, -3)$
+>> $x = 4$ || Multiply by $2$, then add $4$. || A1
+>> $2 + y = -6$, so $y = -8$ || Multiply by $2$, then subtract $2$. || A1
+~check From $G$ to the midpoint is right $4$, down $5$. The same step again gives $(4, -8)$.
+= $H(4, -8)$
+?? R(2-8,2)==-3 and -4+4==0
+@@take 4 | m9r-unit2 a: f9
+@@frq 5 | On-level | A kite-shaped garden
+A garden has the corners $A(0, 5)$, $B(4, 2)$, $C(0, -6)$ and $D(-4, 2)$. The units are meters.
+(a) [2] Draw the garden on a coordinate plane.
+~plan Plot the four points and join them in the order of the letters.
+>> Plot $A$, $B$, $C$ and $D$ || Go across first, then up or down. || M1
+>> [[plot -10 10 -8 7 | grid | step 1 1 | poly 0,5 4,2 0,-6 -4,2 | tag 0,5 ne A | tag 4,2 e B | tag 0,-6 se C | tag -4,2 w D]] || Join $A$ to $B$, $B$ to $C$, $C$ to $D$, and $D$ to $A$. || A1
+~skip rule: The points are plotted from their coordinates.
+~check The left half is the mirror image of the right half, so the shape is a kite.
+= The kite with corners $A$, $B$, $C$ and $D$
+(b) [4] Find the perimeter to the nearest tenth of a meter.
+~plan The kite is the same on both sides, so find two sides and double.
+>> $AB = \sqrt{(4 - 0)^2 + (2 - 5)^2} = 5$ || Use $A$ and $B$. || M1
+~rule Distance formula | $A(0, 5)$ and $B(4, 2)$
+>> $BC = \sqrt{(0 - 4)^2 + (-6 - 2)^2} = \sqrt{80}$ || Use $B$ and $C$. || A1
+~rule Distance formula | $B(4, 2)$ and $C(0, -6)$
+>> $2(5 + \sqrt{80})$ || $AD = AB$ and $CD = BC$. || M1
+~rule Perimeter on a grid | $5$, $\sqrt{80}$, $\sqrt{80}$ and $5$
+>> $27.9$ m || Use a calculator, then round. || A1
+~check $\sqrt{80}$ is a little less than $\sqrt{81} = 9$, so the perimeter is a little less than $28$.
+= $27.9$ m
+?? round(float(2*(5+sqrt(80))),1)==27.9
+@@take 6 | m7-unit7 a: f2
+@@take 7 | m7-unit7 a: f1
+@@frq 8 | On-level | Positions of angles
+The lines $c$ and $d$ are crossed by a transversal.
+
+[[plot -6 6 -4.5 4.5 | bare | seg -5,1.5 5,1.5 | seg -5,-1.5 5,-1.5 | seg 2.4,-4 -2.4,4 | name -1.7,2 1 | name -0.1,2 2 | name -1.6,0.9 3 | name 0.1,0.9 4 | name 0.1,-1 5 | name 1.6,-1 6 | name 0.4,-2.1 7 | name 1.9,-2.1 8 | name 5.4,1.5 c | name 5.4,-1.5 d]]
+(a) [3] Give the name of each pair: $\angle 2$ and $\angle 6$; $\; \angle 4$ and $\angle 5$; $\; \angle 4$ and $\angle 6$.
+~plan For each pair, check if the angles are between the lines, and on which side of the transversal they are.
+>> $2$ and $6$: corresponding || Both are above their line, on the right. || A1
+>> $4$ and $5$: alternate interior || Between the lines, on opposite sides. || A1
+>> $4$ and $6$: same-side interior || Between the lines, both on the right. || A1
+~rule Names of angle pairs | the positions of $2$, $4$, $5$ and $6$
+~check $4$, $5$ and $6$ are all between the lines, so only the pairs without $2$ can be interior.
+= Corresponding; alternate interior; same-side interior
+(b) [1] Name the angle that makes a pair of alternate exterior angles with $\angle 1$.
+~plan Look outside the two lines, on the other side of the transversal.
+>> $\angle 8$ || It is below $d$, on the right. || A1
+~rule Names of angle pairs | $\angle 1$ is above $c$, on the left
+~check $\angle 7$ is outside as well, but it is on the same side as $\angle 1$.
+= $\angle 8$
+@@take 9 | unit8 a: f7
+@@frq 10 | On-level | Painting lines
+A worker paints two lines across a road and measures the angles they make with the edge of the road.
+
+[[geo auto 300 170 | seg 0,0 10,0 | seg 1.5,-1.4 4.3,4.4 | seg 5.5,-1.4 8.3,4.4 | ang 2.176,0 10,0 4.3,4.4 (5x − 6)° | ang 6.176,0 10,0 8.3,4.4 (3x + 22)°]]
+(a) [3] Find the value of $x$ that makes the painted lines parallel.
+~plan The edge of the road is the transversal. The two angles have the same position, so they are corresponding.
+>> $5x - 6 = 3x + 22$ || Set the corresponding angles equal. || M1
+~rule Showing that lines are parallel | corresponding angles $(5x - 6)^\circ$ and $(3x + 22)^\circ$
+>> $2x = 28$ || Subtract $3x$ and add $6$. || M1
+~rule Balancing an equation
+>> $x = 14$ || Divide by $2$. || A1
+~check Both angles are $64^\circ$: $5(14) - 6 = 64$ and $3(14) + 22 = 64$.
+= $x = 14$
+?? 5*14-6==3*14+22==64
+(b) [2] The worker wants to walk from a point on one line to the other line by the shortest way. Which way should the worker walk?
+~plan The shortest way from a point to a line has a special direction.
+>> At a right angle to the lines || Walk along the perpendicular segment. || A1
+~rule Distance from a point to a line | the segment is perpendicular to the other line
+>> Any other way is slanted, so it is longer || Compare it with the longest side of a right triangle. || R1
+~check The lines are parallel, so a path that is perpendicular to one line is perpendicular to the other too.
+= Perpendicular to the lines
+@@frq 3,4,5 | Multistage | A triangular sail
+A small sail has the corners $A(-3, -2)$, $B(5, -2)$ and $C(1, 1)$ on a plan. The units are meters.
+
+[[plot -5 7 -4 5 | grid | step 1 1 | poly -3,-2 5,-2 1,1 | tag -3,-2 w A | tag 5,-2 e B | tag 1,1 ne C]]
+(a) [2] Find the midpoint, $M$, of $\overline{AB}$.
+~plan Take the mean of the coordinates of $A$ and $B$.
+>> $\left(\dfrac{-3 + 5}{2}, \dfrac{-2 + (-2)}{2}\right)$ || Substitute the coordinates. || M1
+~rule Midpoint formula | $A(-3, -2)$ and $B(5, -2)$
+>> $M(1, -2)$ || Work out each mean. || A1
+~check $M$ is $4$ from $A$ and $4$ from $B$ along the grid.
+= $M(1, -2)$
+?? R(2,2)==1 and R(-4,2)==-2
+(b) [3] Find the lengths $AC$ and $BC$.
+~plan Both sides are slanted, so use the distance formula twice.
+>> $AC = \sqrt{(1 - (-3))^2 + (1 - (-2))^2}$ || Use $A$ and $C$. || M1
+~rule Distance formula | $A(-3, -2)$ and $C(1, 1)$
+>> $AC = \sqrt{16 + 9} = 5$ m || Square, add, and take the root. || A1
+>> $BC = \sqrt{(1 - 5)^2 + (1 - (-2))^2} = 5$ m || Use $B$ and $C$. || A1
+~rule Distance formula | $B(5, -2)$ and $C(1, 1)$
+~check $C$ is directly above $M$, the middle of $\overline{AB}$, so the two sides must be equal.
+= $AC = 5$ m and $BC = 5$ m
+?? 4**2+3**2==25
+(c) [2] A rope goes around the edge of the sail. Find its length.
+~plan The rope goes once around, so find the perimeter.
+>> $AB = 5 - (-3) = 8$ || Subtract the $x$-values of the horizontal side. || M1
+>> $8 + 5 + 5 = 18$ m || Add the three sides. || A1
+~rule Perimeter on a grid | $8$, $5$ and $5$
+~check The two slanted sides together, $10$ m, are longer than the bottom, $8$ m, as they must be in a triangle.
+= $18$ m
+?? 8+5+5==18
+@@frq 7,9,10 | Multistage | Two streets and a bridge
+A bridge crosses two streets, $p$ and $q$. The angles are measured on the map.
+
+[[geo auto 300 190 | seg 0,0 10,0 | seg 0,4 10,4 | seg 2.3,-2.2 7.4,6.2 | ang 6.064,4 10,4 7.4,6.2 (4x + 7)° | ang 3.636,0 0,0 6.064,4 (9x + 4)° | name 10.4,4 p | name 10.4,0 q]]
+(a) [2] The bridge makes an angle of $(9x + 4)^\circ$ with street $q$, on the left. Write an expression for the angle between them on the right side of the bridge, above $q$.
+~plan The two angles above $q$ make a straight line, so they add to $180^\circ$.
+>> $180 - (9x + 4)$ || Subtract the known angle from $180^\circ$. || M1
+~rule Linear pair | one angle is $(9x + 4)^\circ$
+>> $(176 - 9x)^\circ$ || Remove the bracket and simplify. || A1
+~check Add the two angles: $(9x + 4) + (176 - 9x) = 180$ for every $x$.
+= $(176 - 9x)^\circ$
+(b) [3] The streets are parallel. Find $x$.
+~plan The angle from (a) has the same position at $q$ as the marked angle at $p$.
+>> $4x + 7 = 176 - 9x$ || Corresponding angles are equal, because the streets are parallel. || M1
+~rule Corresponding angles | $(4x + 7)^\circ$ and $(176 - 9x)^\circ$
+>> $13x = 169$ || Add $9x$ and subtract $7$. || M1
+~rule Balancing an equation
+>> $x = 13$ || Divide by $13$. || A1
+~check $4(13) + 7 = 59$ and $176 - 9(13) = 59$.
+= $x = 13$
+?? 4*13+7==176-9*13==59
+(c) [2] A third street makes an angle of $58^\circ$ with the bridge, in the same position as the $59^\circ$ angle. Is it parallel to the others? Explain.
+~plan Compare the corresponding angles. "Close" is not the same as "equal".
+>> No || The angles are $58^\circ$ and $59^\circ$. || A1
+~rule Showing that lines are parallel | needs equal corresponding angles
+>> Corresponding angles must be equal for parallel lines, and these are not || Give the reason. || R1
+~check With a difference of $1^\circ$, the streets would meet far away.
+= No, the corresponding angles are not equal

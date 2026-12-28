@@ -380,7 +380,7 @@ window.UNITS.s4={
       {
        "label": "a",
        "marks": 3,
-       "text": "Complete the two-way table.\n\n| ¦ Plays every day ¦ Does not ¦ Total\n| Glasses ¦ ¦ ¦\n| No glasses ¦ ¦ ¦\n| Total ¦ ¦ ¦ $240$\n\n\n| ¦ Plays every day ¦ Does not ¦ Total\n| Glasses ¦ $60$ ¦ $36$ ¦ $96$\n| No glasses ¦ $54$ ¦ $90$ ¦ $144$\n| Total ¦ $114$ ¦ $126$ ¦ $240$",
+       "text": "Complete the two-way table.\n\n| ¦ Plays every day ¦ Does not ¦ Total\n| Glasses ¦ ¦ ¦\n| No glasses ¦ ¦ ¦\n| Total ¦ ¦ ¦ $240$",
        "sol": [
         {
          "p": "Write in the numbers from the text first. Every other cell then comes from a subtraction or an addition."
@@ -407,6 +407,10 @@ window.UNITS.s4={
          "w": "Columns: $60 + 54 = 114$ and $36 + 90 = 126$",
          "r": "Add down each column.",
          "m": "A1"
+        },
+        {
+         "f": "| ¦ Plays every day ¦ Does not ¦ Total\n| Glasses ¦ $60$ ¦ $36$ ¦ $96$\n| No glasses ¦ $54$ ¦ $90$ ¦ $144$\n| Total ¦ $114$ ¦ $126$ ¦ $240$",
+         "c": ""
         },
         {
          "k": "The column totals agree with the grand total: $114 + 126 = 240$."
@@ -565,7 +569,7 @@ window.UNITS.s4={
       {
        "label": "a",
        "marks": 4,
-       "text": "Find the number of tickets that are not student tickets and not for an evening show.\n\n| ¦ Evening ¦ Not evening ¦ Total\n| Student ¦ $150$ ¦ $50$ ¦ $200$\n| Not student ¦ $150$ ¦ $150$ ¦ $300$\n| Total ¦ $300$ ¦ $200$ ¦ $500$",
+       "text": "Find the number of tickets that are not student tickets and not for an evening show.",
        "sol": [
         {
          "p": "Turn each percent into a count, always asking which group it is a percent of. The table fills up one step at a time."
@@ -605,6 +609,10 @@ window.UNITS.s4={
          "w": "Not student: $500 - 200 = 300$, of which $300 - 150 = 150$ are for the evening, so $150$ are not",
          "r": "Subtract to reach the last cell.",
          "m": "A1"
+        },
+        {
+         "f": "| ¦ Evening ¦ Not evening ¦ Total\n| Student ¦ $150$ ¦ $50$ ¦ $200$\n| Not student ¦ $150$ ¦ $150$ ¦ $300$\n| Total ¦ $300$ ¦ $200$ ¦ $500$",
+         "c": ""
         },
         {
          "k": "The \"not evening\" column gives $50 + 150 = 200$, and $500 - 300$ is also $200$."
@@ -6970,7 +6978,7 @@ window.UNITS.s4={
     {
      "label": "a",
      "marks": 3,
-     "text": "Make a two-way table with totals.\n\n| ¦ Allergy ¦ No allergy ¦ Total\n| City ¦ $48$ ¦ $102$ ¦ $150$\n| Country ¦ $17$ ¦ $83$ ¦ $100$\n| Total ¦ $65$ ¦ $185$ ¦ $250$",
+     "text": "Make a two-way table with totals.",
      "sol": [
       {
        "p": "Use the area for the rows. The missing cells come from subtracting inside each row."
@@ -6992,6 +7000,10 @@ window.UNITS.s4={
        "w": "$48 + 17 = 65$ and $102 + 83 = 185$",
        "r": "Add the columns.",
        "m": "M1"
+      },
+      {
+       "f": "| ¦ Allergy ¦ No allergy ¦ Total\n| City ¦ $48$ ¦ $102$ ¦ $150$\n| Country ¦ $17$ ¦ $83$ ¦ $100$\n| Total ¦ $65$ ¦ $185$ ¦ $250$",
+       "c": ""
       },
       {
        "w": "The grand total is $250$",

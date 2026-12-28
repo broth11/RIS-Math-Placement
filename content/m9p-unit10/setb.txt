@@ -1,0 +1,146 @@
+@@mcq 1 | Exam style
+A teacher writes down four things about each student. Which one is quantitative?
+* The distance from home to school :: A distance is a measurement.
+- The student ID :: An ID uses digits, but it is only a label. ::: Took a label made of digits for a number.
+- The month of birth :: "March" is a category. ::: Did not look for a count or a measurement.
+- The way to school :: "By bus" is a category. ::: Did not look for a count or a measurement.
+~plan Think of one answer for each list item. Quantitative data count or measure something.
+>> Distance: "$3.2$ km" || You can compare two distances by subtracting them.
+~rule Types of data
+~check "The mean distance is $4$ km" makes sense. "The mean ID" does not.
+@@take 2 | m9r-unit8 b: m3
+@@take 3 | m9r-unit8 b: m4
+@@take 4 | m9r-unit8 b: m7
+@@take 5 | m9r-unit8 b: m5
+@@mcq 6 | Conclusion
+The box plots show how many minutes two trains are late.
+[[boxplot 0 24 2 | 1 3 5 8 22 | Train X | 2 6 9 12 16 | Train Y | xl Minutes late]]
+Which statement is true?
+* Train X is usually less late, but it sometimes has a very long delay. :: Its median is $5$ minutes, and its right whisker reaches $22$.
+- Train Y is usually less late, because its longest delay is shorter. :: The longest delay is one value. The median of Train Y is greater. ::: Compared the largest values in place of the centers.
+- Train X has more delays than Train Y, because its plot is longer. :: A box plot does not show how many values there are. ::: Read the length of the plot as a number of trains.
+- Half of the delays of Train Y are longer than $12$ minutes. :: $12$ is the right end of the box, so only about $25\%$ are longer. ::: Mixed up $Q_3$ and the median.
+~plan "Usually" is about the center, so compare the medians. Then compare the whiskers.
+>> medians: $5$ and $9$ minutes || Train X has the smaller median.
+~rule Boxplot | the line in each box
+>> longest delays: $22$ and $16$ minutes || Train X has the longer right whisker.
+~rule Five-number summary | largest values
+~check The whole box of Train X, from $3$ to $8$, is to the left of the median of Train Y, $9$.
+?? 5<9 and 22>16 and 8<9
+@@take 7 | m9r-unit8 b: m8
+@@take 8 | m9r-unit9 b: m3
+@@take 9 | aps-unit4 b: m1
+@@frq 1 | On-level | A pet clinic
+A pet clinic writes three things on each card: the mass of the animal, the kind of animal, and a card number such as $2070$.
+(a) [3] Say if each of the three is quantitative or qualitative.
+~plan For each one, ask if the answer counts or measures something, or if it is only a name.
+>> Mass: quantitative || A mass in kilograms is a measurement. || A1
+~rule Types of data | a measurement
+>> Kind of animal: qualitative || "Rabbit" is a category. || A1
+~rule Types of data | a category
+>> Card number: qualitative || The digits are a label. || A1
+~rule Types of data | a label
+~check Card $2070$ is not "ten times" card $207$, so its digits do not measure anything.
+= Mass: quantitative. Kind: qualitative. Card number: qualitative
+(b) [2] $26$ of the $40$ animals this week are dogs. What percent is this? Can the clinic find a median kind of animal? Explain.
+~plan Divide the part by the whole. Then ask what the median needs.
+>> $\dfrac{26}{40} = 0.65 = 65\%$ || $26$ of all $40$ animals. || A1
+~rule Relative frequency | part $26$, group total $40$
+>> No, because kinds of animals have no order from small to large || The median is the middle of ordered values. || A1
+~rule Median | needs ordered values
+~check $10\%$ of $40$ is $4$ animals and $5\%$ is $2$ animals, so $65\%$ is $6 \times 4 + 2 = 26$ animals.
+= $65\%$; no, the kinds have no order
+?? R(26,40)==R(65,100)
+@@take 2 | m9r-unit8 b: f3
+@@take 3 | m9r-unit8 b: f4
+@@take 4 | m9r-unit8 b: f7
+@@frq 5 | On-level | Plant heights
+A class measures twelve plants, in centimeters.
+$$18, \; 25, \; 31, \; 22, \; 27, \; 15, \; 36, \; 24, \; 29, \; 20, \; 33, \; 26$$
+(a) [4] Find the five-number summary.
+~plan Put the values in order. With $12$ values, each half has $6$ values, so every middle is halfway between two values.
+>> $15, 18, 20, 22, 24, 25, 26, 27, 29, 31, 33, 36$ || Write the values from smallest to largest. || M1
+>> median $= \dfrac{25 + 26}{2} = 25.5$ || Halfway between the $6$th and the $7$th value. || A1
+~rule Median | $6$th and $7$th values
+>> $Q_1 = \dfrac{20 + 22}{2} = 21$ and $Q_3 = \dfrac{29 + 31}{2} = 30$ || The middle of the lower six and of the upper six values. || A1
+~rule Quartiles | lower half $15$ to $25$, upper half $26$ to $36$
+>> $15, \; 21, \; 25.5, \; 30, \; 36$ || Add the smallest and the largest value. || A1
+~rule Five-number summary
+~check Three values lie in each quarter: for example $15$, $18$ and $20$ are below $21$.
+= $15, \; 21, \; 25.5, \; 30, \; 36$
+?? sorted([18,25,31,22,27,15,36,24,29,20,33,26])==[15,18,20,22,24,25,26,27,29,31,33,36] and R(20+22,2)==21 and R(29+31,2)==30
+(b) [2] Draw a box plot. There are no outliers.
+~plan Use a scale that fits all five numbers.
+>> box from $21$ to $30$ with a line at $25.5$ || The box goes from $Q_1$ to $Q_3$. || M1
+~rule Boxplot | $Q_1 = 21$, median $25.5$, $Q_3 = 30$
+>> [[boxplot 10 40 5 | 15 21 25.5 30 36 | xl Height (cm)]] || Draw the whiskers to $15$ and $36$. || A1
+~check The two whiskers are both $6$ cm long: $21 - 15 = 6$ and $36 - 30 = 6$.
+= Box $21$ to $30$ with a line at $25.5$, whiskers to $15$ and $36$
+?? 21-15==6 and 36-30==6
+@@frq 6 | On-level | Two bakeries
+The box plots show how many cakes two bakeries sold each day last month.
+[[boxplot 0 60 5 | 10 20 35 45 55 | Bakery A | 20 25 30 35 45 | Bakery B | xl Cakes sold]]
+(a) [2] Find the interquartile range for each bakery.
+~plan The interquartile range is the width of the box.
+>> Bakery A: $45 - 20 = 25$ cakes || Right end of the box minus left end. || A1
+~rule Interquartile range | $Q_1 = 20$, $Q_3 = 45$
+>> Bakery B: $35 - 25 = 10$ cakes || Do the same for the second box. || A1
+~rule Interquartile range | $Q_1 = 25$, $Q_3 = 35$
+~check The box of Bakery A looks more than twice as wide as the box of Bakery B, and $25$ is more than $2 \times 10$.
+= $25$ cakes and $10$ cakes
+?? 45-20==25 and 35-25==10
+(b) [1] On about what percent of the days did Bakery B sell fewer than $25$ cakes?
+~plan Find $25$ on the plot of Bakery B. It is the left end of the box.
+>> about $25\%$ || The left whisker holds a quarter of the values. || A1
+~rule Five-number summary | below $Q_1 = 25$
+~check The other three parts, from $25$ to $45$, hold about $75\%$ of the days.
+= About $25\%$
+?? 100-75==25
+(c) [2] Compare the two bakeries. Use one measure of center and one measure of spread.
+~plan Compare the medians, then the interquartile ranges. Say what they mean for the cakes.
+>> Bakery A usually sells more: its median is $35$, and Bakery B has $30$ || Compare the centers. || A1
+~rule Boxplot | medians $35$ and $30$
+>> The sales of Bakery B change less from day to day: $10$ is less than $25$ || Compare the interquartile ranges from (a). || A1
+~rule Interquartile range | $25$ and $10$
+~check The ranges tell the same story: $55 - 10 = 45$ cakes for Bakery A and $45 - 20 = 25$ for Bakery B.
+= A has the greater median ($35$ and $30$), and B varies less (interquartile range $10$ and $25$)
+?? 55-10==45 and 45-20==25
+@@take 7 | m9r-unit8 b: f8
+@@take 8 | m9r-unit9 b: f3
+@@take 9 | aps-unit4 b: f1
+@@take 2,3 | m9r-unit8 b: f12
+@@frq 8,9 | Multistage | Ways to pay
+A food market asks $250$ customers if they are visitors or live in the town, and if they pay by phone or in cash. Of the $100$ visitors, $35$ pay by phone. In total, $155$ customers pay by phone.
+(a) [3] Make a two-way table with totals.
+~plan Write the given numbers first, then use the totals to fill the other cells.
+>> Visitors, cash: $100 - 35 = 65$ || Use the row total for visitors. || M1
+~rule Two-way table totals | row total $100$, cell $35$
+>> People from the town: $250 - 100 = 150$ in total, and $155 - 35 = 120$ by phone || Use the grand total and the phone column. || A1
+~rule Two-way table totals | grand total $250$, column total $155$
+>> People from the town, cash: $150 - 120 = 30$; cash in total: $65 + 30 = 95$ || Fill the last cells. || A1
+~rule Two-way table totals
+~check The column totals add to $155 + 95 = 250$.
+| ¦ Phone ¦ Cash ¦ Total
+| Visitor ¦ $35$ ¦ $65$ ¦ $100$
+| From the town ¦ $120$ ¦ $30$ ¦ $150$
+| Total ¦ $155$ ¦ $95$ ¦ $250$
+= Visitor: $35, 65, 100$. From the town: $120, 30, 150$. Total: $155, 95, 250$
+?? 35+65==100 and 120+30==150 and 155+95==250
+(b) [2] What percent of all the customers live in the town **and** pay in cash?
+~plan "Of all the customers" means that you divide by the grand total.
+>> $\dfrac{30}{250} \times 100$ || One cell out of everyone. || M1
+~rule Joint relative frequency | cell $30$, grand total $250$
+>> $= 12\%$ || Work it out. || A1
+~check $10\%$ of $250$ is $25$ customers and $2\%$ is $5$, so $12\%$ is $30$ customers.
+= $12\%$
+?? R(30,250)==R(12,100)
+(c) [3] Compare the percent who pay by phone among visitors and among people from the town.
+~plan Find each percent within its own row. The two groups have different sizes.
+>> visitors: $\dfrac{35}{100} = 35\%$ || Divide by the total of the visitor row. || A1
+~rule Conditional relative frequency | cell $35$, group total $100$
+>> from the town: $\dfrac{120}{150} = 80\%$ || Divide by the total of the other row. || A1
+~rule Conditional relative frequency | cell $120$, group total $150$
+>> People from the town pay by phone much more often || $80\%$ is more than twice $35\%$. || A1
+~check For all customers the percent is $\dfrac{155}{250} = 62\%$, which lies between $35\%$ and $80\%$.
+= $80\%$ of people from the town, much more than $35\%$ of visitors
+?? R(120,150)==R(80,100) and R(155,250)==R(62,100)

@@ -700,3 +700,17 @@ Mean from a frequency table | $\bar{x} = \dfrac{\sum fx}{\sum f}$ | A value $x$ 
 Mid-interval value | $\dfrac{\text{lower end} + \text{upper end}}{2}$ | The values in a group are not known, and the middle is the fairest number to stand for all of them.
 Cumulative frequency | the running total of the frequencies, plotted at the upper end of each interval | At the upper end you are sure that every value in the interval has been counted.
 Quartiles from a cumulative frequency graph | read across at $\dfrac{n}{4}$, $\dfrac{n}{2}$ and $\dfrac{3n}{4}$, then down | The vertical axis counts the values in order, so these heights mark a quarter, a half and three quarters of them.
+
+# Math 9 Applied Unit 5: points, lines and angles
+Collinear and coplanar | collinear points are on one line; coplanar points are in one plane | Two points always share a line and three points always share a plane, so the question starts with one point more.
+Naming a plane | three points of the plane that are not on one line | Many planes pass through one line, so points on a line do not fix a single plane.
+Opposite rays | two rays with the same starting point that together make a line | They leave the point in exactly opposite directions.
+Segment addition | if $B$ is between $A$ and $C$, then $AB + BC = AC$ | The two parts fill the whole segment, with no gap and no overlap.
+Midpoint of a segment | $M$ is the midpoint of $AB$ when $AM = MB$ | It cuts the segment into two equal parts, and anything that passes through it there is a segment bisector.
+Perimeter on a grid | add the lengths of all the sides, with the distance formula for slanted sides | Going once around the shape passes each side once.
+Classes of angles | acute: less than $90^\circ$; right: $90^\circ$; obtuse: from $90^\circ$ to $180^\circ$; straight: $180^\circ$ | A right angle is a quarter of a turn and a straight angle is half a turn, so they are the borders between the classes.
+Linear pair | two adjacent angles whose outer sides make a line add to $180^\circ$ | Together they fill one side of a straight line.
+Angle bisector | a ray that cuts an angle into two equal angles | Both parts are half of the whole angle.
+Parallel, perpendicular and skew | parallel: same plane, never meet; perpendicular: meet at $90^\circ$; skew: not in one plane, never meet | Lines that never meet are parallel only if some flat surface holds both of them.
+Names of angle pairs | corresponding: same position; alternate: opposite sides of the transversal; same-side interior: same side, between the lines | The names give the place of the two angles only. They say nothing about sizes until the lines are parallel.
+Showing that lines are parallel | equal corresponding or alternate angles, or same-side interior angles that add to $180^\circ$ | Lines that are not parallel meet on one side, and then these angles cannot match.

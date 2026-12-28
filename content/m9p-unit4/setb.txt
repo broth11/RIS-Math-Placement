@@ -1,0 +1,121 @@
+@@mcq 1 | Key idea
+Which equation is the point-slope form of the line with slope $-2$ through $(5, -1)$?
+* $y + 1 = -2(x - 5)$ :: $y - (-1)$ is $y + 1$.
+- $y - 1 = -2(x + 5)$ :: This line passes through $(-5, 1)$. ::: Used the signs of the coordinates as they are.
+- $y + 1 = -2(x + 5)$ :: This line passes through $(-5, -1)$. ::: Changed the sign of $x$ in the wrong way.
+- $y - 5 = -2(x + 1)$ :: This line passes through $(-1, 5)$. ::: Swapped the two coordinates.
+~plan Put the point into the general form. Both coordinates are subtracted.
+>> $y - (-1) = -2(x - 5)$ || Substitute the slope and the point.
+~rule Point-slope form | $m = -2$, $(x_1, y_1) = (5, -1)$
+>> $y + 1 = -2(x - 5)$ || Subtracting $-1$ is the same as adding $1$.
+~check At $(5, -1)$ both sides are $0$.
+?? -1+1==-2*(5-5)
+@@mcq 2 | Common mistake
+Which line is parallel to $x + 2y = 6$?
+* $y = -\dfrac12 x + 9$ :: Both lines have slope $-\dfrac12$.
+- $y = x + 3$ :: The number in front of $x$ in standard form is not the slope. ::: Read the slope from standard form.
+- $y = 2x + 9$ :: This line is perpendicular to the first one. ::: Mixed up parallel and perpendicular.
+- $y = \dfrac12 x - 3$ :: The slope of the first line is negative. ::: Lost the negative sign.
+~plan You can compare slopes only when both lines are in slope-intercept form.
+>> $2y = -x + 6$, so $y = -\dfrac12 x + 3$ || Get $y$ alone in the first line.
+~rule Slope-intercept form | $m = -\tfrac12$, $b = 3$
+>> The slope must be $-\dfrac12$ || Look for the same slope with another intercept.
+~rule Parallel lines | both slopes are $-\tfrac12$
+~check On $x + 2y = 6$, going from $(0, 3)$ to $(6, 0)$ is a fall of $3$ for a run of $6$.
+?? R(0-3,6-0)==R(-1,2)
+@@take 3 | m8a-unit5 b: m4
+@@take 4 | aps-unit4 3: m4
+@@take 5 | m9r-unit7 b: m5
+@@take 6 | m9r-unit7 b: m6
+@@mcq 7 | Conclusion
+In $25$ cities, the number of cafes and the number of schools have $r = 0.94$. Which conclusion is best?
+* Cities with more cafes tend to have more schools, probably because they have more people :: The size of the city explains both numbers.
+- Building cafes makes a city build schools :: A strong correlation is not a proof of a cause. ::: Took a link for a cause.
+- Schools and cafes have no connection :: $0.94$ is close to $1$, so the link is strong. ::: Thought that "no cause" means "no link".
+- $94\%$ of the cities have a school near a cafe :: $r$ is not a percent of the cities. ::: Read $r$ as a percent.
+~plan First describe the link. Then ask what could make both numbers large.
+>> Strong and positive: more cafes go with more schools || $0.94$ is positive and close to $1$.
+~rule Correlation coefficient | $r = 0.94$
+>> A city with more people needs more of both || Name another quantity that explains the link.
+~rule Association and cause | population can explain both
+~check If one city opened $50$ cafes tomorrow, it would not gain a school because of them.
+@@take 8 | m9r-unit7 b: m7
+@@take 9 | m9r-unit7 b: m8
+@@take 10 | m8a-unit5 b: m6
+@@frq 1 | On-level | Changing forms
+(a) [3] A line has the equation $y - 4 = -\dfrac{3}{2}(x + 2)$. Write it in standard form with whole numbers.
+~plan Remove the bracket, clear the fraction, then put both variables on one side.
+>> $y - 4 = -\dfrac32 x - 3$ || Multiply both terms in the bracket by $-\dfrac32$. || M1
+~rule Distributive property | $-\tfrac32 \cdot x$ and $-\tfrac32 \cdot 2$
+>> $2y - 8 = -3x - 6$ || Multiply every term by $2$. || M1
+~rule Balancing an equation
+>> $3x + 2y = 2$ || Add $3x$ and add $8$. || A1
+~rule Standard form of a line | $A = 3$, $B = 2$, $C = 2$
+~check The point $(-2, 4)$ from the first form fits: $3(-2) + 2(4) = 2$.
+= $3x + 2y = 2$
+?? 3*-2+2*4==2
+(b) [2] Write down the slope and find the $y$-intercept.
+~plan The slope is easy to read in the first form. For the intercept, put $x = 0$ into standard form.
+>> The slope is $-\dfrac32$ || Read the number in front of the bracket. || A1
+~rule Point-slope form | $m = -\tfrac32$
+>> $2y = 2$, so the $y$-intercept is $1$ || Put $x = 0$ into $3x + 2y = 2$. || A1
+~rule Intercepts | on the $y$-axis $x = 0$
+~check From $(-2, 4)$, a run of $2$ changes $y$ by $-3$, which gives $(0, 1)$.
+= Slope $-\dfrac32$, $y$-intercept $1$
+?? 4+R(-3,2)*2==1
+@@take 2 | m8a-unit2 b: f7
+@@take 3 | m8a-unit5 b: f4
+@@take 4 | aps-unit4 b: f3
+@@take 5 | m9r-unit7 b: f4
+@@frq 6 | On-level | Second-hand books
+The line $y = -8x + 180$ predicts the price of a second-hand book, in baht, from its age, $x$ years.
+(a) [2] A book that is $5$ years old costs $152$ baht. Find its residual.
+~plan Find the price on the line for the same age. Then subtract it from the real price.
+>> $-8(5) + 180 = 140$ || Find the predicted price. || M1
+~rule Substitution | $x = 5$
+>> $152 - 140 = 12$ || Real price minus predicted price. || A1
+~rule Residual | real value $152$, predicted value $140$
+~check $140 + 12 = 152$ baht, which is the real price.
+= $12$ baht
+?? 152-(-8*5+180)==12
+(b) [1] Is the point for this book above or below the line?
+~plan Look at the sign of the residual.
+>> Above, because the residual is positive || The real price is higher than the prediction. || R1
+~rule Residual | positive for a point above the line
+~check $152$ is greater than $140$.
+= Above the line
+(c) [2] Another book is $10$ years old, and its residual is $-15$. What does it cost?
+~plan Start from the prediction and add the residual.
+>> $-8(10) + 180 = 100$ || Put $x = 10$ into the line. || M1
+~rule Substitution | $x = 10$
+>> $100 + (-15) = 85$ baht || The real price is below the line. || A1
+~rule Residual | predicted value $100$, residual $-15$
+~check A negative residual means a point below the line, and $85$ is less than $100$.
+= $85$ baht
+?? -8*10+180-15==85
+@@frq 7 | On-level | Music lessons
+In a group of $60$ children, those who take more music lessons tend to have higher math scores.
+(a) [1] Is the correlation positive or negative?
+~plan Ask if the two quantities move the same way or opposite ways.
+>> Positive || When one goes up, the other tends to go up. || A1
+~rule Correlation coefficient | $r > 0$
+~check On a scatter plot the points would rise from left to right.
+= Positive
+(b) [2] Give a reason why the music lessons may not be the cause of the higher scores.
+~plan Look for something that could lead to more lessons and also to higher scores.
+>> Another quantity can explain both || A correlation does not show which thing acts on which. || M1
+~rule Association and cause | the study shows a link only
+>> For example, some families have more money for both music lessons and math help || Name one and say how it affects both. || R1
+~check Compare children from similar families. If the difference gets much smaller, then the family was the reason.
+= For example, family income can affect both
+(c) [1] What could the researchers do to test if lessons are a cause?
+~plan Change only one thing, and keep the groups as similar as possible.
+>> Choose at random which children get lessons, then compare the scores || Random groups should be alike in everything else. || R1
+~rule Association and cause | an experiment can show a cause
+~check With random groups, rich and poor families should be about equally common in each.
+= Give lessons to a random half of the children and compare
+@@take 8 | m9r-unit7 b: f7
+@@take 9 | m9r-unit7 b: f8
+@@take 10 | m8a-unit5 b: f6
+@@take 4,5,6 | m9r-unit7 b: f10
+@@take 3,10 | m8a-unit5 b: f8

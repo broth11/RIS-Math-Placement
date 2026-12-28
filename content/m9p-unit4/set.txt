@@ -1,0 +1,120 @@
+@@mcq 1 | Conclusion
+Which equation is the same line as $4x + 2y = 10$?
+* $y = -2x + 5$ :: Subtract $4x$, then divide every term by $2$.
+- $y = 2x + 5$ :: $4x$ changes sign when it moves to the other side. ::: Lost the negative sign.
+- $y = -4x + 5$ :: The $x$-term is divided by $2$ as well. ::: Divided only one term.
+- $y = -2x + 10$ :: The $10$ is divided by $2$ as well. ::: Divided only one term.
+~plan Change the standard form into slope-intercept form, since every option has that form.
+>> $2y = -4x + 10$ || Subtract $4x$ from both sides.
+~rule Balancing an equation
+>> $y = -2x + 5$ || Divide every term by $2$.
+~rule Slope-intercept form | $m = -2$, $b = 5$
+~check $(1, 3)$ is on both: $4 + 6 = 10$, and $-2 + 5 = 3$.
+?? 4*1+2*3==10 and -2*1+5==3
+@@mcq 2 | First step
+You know two points on a line, $(-3, 8)$ and $(5, 4)$. What is the slope?
+* $-\dfrac12$ :: The rise is $-4$ and the run is $8$.
+- $\dfrac12$ :: The line goes down to the right. ::: Subtracted in a different order on the top and the bottom.
+- $-2$ :: Slope is the change in $y$ divided by the change in $x$. ::: Turned the slope upside down.
+- $-\dfrac{4}{2}$ :: $5 - (-3)$ is $8$, not $2$. ::: Lost the negative sign in $-3$.
+~plan Use the slope formula, and take care with $-(-3)$.
+>> $\dfrac{4 - 8}{5 - (-3)} = \dfrac{-4}{8}$ || Substitute both points in the same order.
+~rule Slope | $(-3, 8)$ and $(5, 4)$
+>> $-\dfrac12$ || Divide the top and bottom by $4$.
+~check From $(-3, 8)$, a run of $8$ changes $y$ by $8 \times \left(-\dfrac12\right) = -4$, and $8 - 4 = 4$.
+?? R(4-8,5+3)==R(-1,2)
+@@mcq 3 | Key idea
+A swimming pool has $30$ m³ of water. A pump adds $2.5$ m³ each hour. In the equation $V = 2.5h + 30$, what does $30$ mean?
+* The amount of water when the pump starts :: It is the value at $h = 0$.
+- The amount of water added each hour :: That is $2.5$. ::: Swapped the slope and the intercept.
+- The number of hours to fill the pool :: Hours are the variable $h$. ::: Mixed up the input and a constant.
+- The amount of water in a full pool :: The equation does not say when the pool is full. ::: Assumed something that is not given.
+~plan In $y = mx + b$, the number without a variable is the value at the start.
+>> $V = 2.5(0) + 30 = 30$ || Put $h = 0$ into the equation.
+~rule Slope-intercept form | $m = 2.5$, $b = 30$
+~check After one hour, $V = 32.5$. The change, $2.5$, belongs to the slope.
+?? R(5,2)*0+30==30
+@@take 4 | aps-unit4 a: m3
+@@take 5 | m9r-unit7 a: m5
+@@take 6 | m9r-unit7 a: m6
+@@take 7 | aps-unit4 a: m4
+@@take 8 | m9r-unit7 a: m7
+@@take 9 | m9r-unit7 a: m8
+@@take 10 | m8a-unit5 a: m6
+@@take 1 | m8a-unit2 a: f5
+@@frq 2 | On-level | Lines through a point
+Every line in this question passes through $(6, -2)$.
+(a) [2] One line has slope $\dfrac{2}{3}$. Write its equation in slope-intercept form.
+~plan A slope and a point are given, so start with point-slope form.
+>> $y + 2 = \dfrac23(x - 6)$ || Put the facts into the form. || M1
+~rule Point-slope form | $m = \tfrac23$, $(x_1, y_1) = (6, -2)$
+>> $y = \dfrac23 x - 6$ || Expand, then subtract $2$. || A1
+~check $\dfrac23(6) - 6 = -2$.
+= $y = \dfrac23 x - 6$
+?? R(2,3)*6-6==-2
+(b) [3] Another line is perpendicular to $y = 2x + 9$. Write its equation in slope-intercept form.
+~plan Turn the slope $2$ upside down and change its sign, then use the point.
+>> $m = -\dfrac12$ || The slopes must multiply to $-1$. || M1
+~rule Perpendicular lines | $2 \times \left(-\tfrac12\right) = -1$
+>> $y + 2 = -\dfrac12(x - 6)$ || Use the point. || M1
+~rule Point-slope form | $m = -\tfrac12$, $(x_1, y_1) = (6, -2)$
+>> $y = -\dfrac12 x + 1$ || Expand, then subtract $2$. || A1
+~check $-\dfrac12(6) + 1 = -2$, and $2 \times \left(-\dfrac12\right) = -1$.
+= $y = -\dfrac12 x + 1$
+?? R(-1,2)*6+1==-2
+(c) [1] A third line is vertical. Write its equation.
+~plan On a vertical line, one coordinate never changes.
+>> $x = 6$ || Every point has the same $x$-coordinate as $(6, -2)$. || A1
+~rule Vertical and horizontal lines | every $x$ is $6$
+~check $(6, -2)$ and $(6, 5)$ are both on it, one above the other.
+= $x = 6$
+@@take 3 | m8a-unit5 a: f4
+@@take 4 | aps-unit4 a: f3
+@@take 5 | m9r-unit7 a: f5
+@@frq 6 | On-level | Boat trips
+The line $y = 4x + 25$ predicts the number of passengers on a boat trip from the temperature, $x$ degrees above $20^\circ$C.
+(a) [2] When $x = 9$, there are $57$ passengers. Find the residual.
+~plan Compare the real number with the number that the line predicts.
+>> $4(9) + 25 = 61$ || Find the prediction. || M1
+~rule Substitution | $x = 9$
+>> $57 - 61 = -4$ || Subtract the prediction from the real value. || A1
+~rule Residual | real value $57$, predicted value $61$
+~check $61 - 4 = 57$, the number of passengers that was counted.
+= $-4$
+?? 57-(4*9+25)==-4
+(b) [1] What does your answer tell the boat company?
+~plan The sign shows if the real number is above or below the prediction.
+>> There were $4$ passengers fewer than the line predicts || The residual is negative. || R1
+~rule Residual | real value smaller than the predicted value
+~check $57$ is less than $61$, by $4$.
+= $4$ fewer passengers than predicted
+(c) [2] On another day the residual is $6$ and $x = 5$. How many passengers were there?
+~plan Find the prediction, then add the residual.
+>> $4(5) + 25 = 45$ || Put $x = 5$ into the line. || M1
+~rule Substitution | $x = 5$
+>> $45 + 6 = 51$ || The real value is above the prediction. || A1
+~rule Residual | predicted value $45$, residual $6$
+~check $51$ is more than the $45$ on the line, as a positive residual should give.
+= $51$ passengers
+?? 4*5+25+6==51
+@@frq 7 | On-level | Phones and sleep
+A school asks $80$ students how long they use a phone in the evening and how long they sleep. The correlation is $r = -0.72$.
+(a) [2] Describe the correlation in context.
+~plan Say the direction, the strength, and what they mean for the students.
+>> It is negative and fairly strong || The sign is negative, and $0.72$ is closer to $1$ than to $0$. || A1
+~rule Correlation coefficient | $r = -0.72$
+>> Students who use a phone longer tend to sleep less || Put the direction into words. || A1
+~check A positive value would mean that phone use and sleep go up together, and that is not what is described.
+= Negative and fairly strong: more phone use goes with less sleep
+(b) [2] A teacher says, "This proves that phones cause students to lose sleep." Do you agree? Explain.
+~plan Ask if something else could explain both quantities.
+>> No, a correlation alone does not prove a cause || The study only recorded what the students did. || A1
+~rule Association and cause | $r = -0.72$ shows a link only
+>> For example, students with a lot of homework may use a phone late and sleep less || Give another quantity that could explain both. || R1
+~check The cause might even go the other way: students who cannot sleep may pick up a phone.
+= No; another quantity, such as homework, could explain both
+@@take 8 | m9r-unit7 a: f7
+@@take 9 | m9r-unit7 a: f8
+@@take 10 | m8a-unit5 a: f6
+@@take 4,5,7 | aps-unit4 a: f9
+@@take 3,10 | m8a-unit5 a: f8

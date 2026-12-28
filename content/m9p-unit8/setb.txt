@@ -1,0 +1,51 @@
+@@take 1 | m9r-unit5 b: m1
+@@take 2 | m9r-unit5 b: m2
+@@take 3 | m9r-unit5 b: m3
+@@take 4 | m9r-unit5 b: m4
+@@take 5 | m9r-unit5 b: m6
+@@take 6 | unit2 10: m2
+@@take 7 | m9r-unit5 b: m7
+@@mcq 8 | Key idea
+What is the greatest value of $y = -4(x + 3)^2 + 11$?
+* $11$ :: The square is never negative, so the first term is at most $0$.
+- $-3$ :: This is the $x$-value where the greatest value happens. ::: Gave $x$ in place of $y$.
+- $-4$ :: This number tells you that the graph opens downward. ::: Read $a$ in place of $k$.
+- There is no greatest value :: The graph opens downward, so it has a highest point. ::: Thought of a graph that opens upward.
+~plan The equation is in vertex form. $a$ is negative, so the vertex is the highest point.
+>> The vertex is $(-3, 11)$ || Read $h$ and $k$.
+~rule Vertex form | $a = -4$, $h = -3$, $k = 11$
+>> The greatest value of $y$ is $11$ || The height of the vertex is $k$.
+~check At $x = -2$, $y = -4 + 11 = 7$, which is less than $11$.
+?? -4*1+11==7
+@@take 9 | m9r-unit6 b: m4
+@@take 10 | unit2 b: m4
+@@take 1 | m9r-unit5 b: f1
+@@take 2 | m9r-unit5 b: f2
+@@take 3 | m9r-unit5 b: f3
+@@take 4 | m9r-unit5 b: f4
+@@take 5 | m9r-unit5 b: f6
+@@take 6 | m9r-unit5 b: f7
+@@frq 7 | On-level | Without solving
+(a) [3] Without solving them, say which equation has two real solutions: $\; x^2 + 4x + 6 = 0$ or $2x^2 + 5x - 1 = 0$.
+~plan Find the discriminant of each equation and look at its sign.
+>> $4^2 - 4(1)(6) = -8$ || Use $a = 1$, $b = 4$ and $c = 6$. || M1
+~rule Discriminant test | $a = 1$, $b = 4$, $c = 6$
+>> $5^2 - 4(2)(-1) = 33$ || Use $a = 2$, $b = 5$ and $c = -1$. || M1
+~rule Discriminant test | $a = 2$, $b = 5$, $c = -1$
+>> $2x^2 + 5x - 1 = 0$ || Only its discriminant is positive. || A1
+~check In $x^2 + 4x + 6 = (x + 2)^2 + 2$, the value is never less than $2$, so it cannot be $0$.
+= $2x^2 + 5x - 1 = 0$
+?? 16-24==-8 and 25+8==33
+(b) [2] The graph of $y = x^2 - 12x + c$ touches the $x$-axis at exactly one point. Find $c$.
+~plan The number of points on the $x$-axis is the number of real solutions of $x^2 - 12x + c = 0$.
+>> $(-12)^2 - 4(1)c = 0$ || One solution means that the discriminant is $0$. || M1
+~rule Discriminant test | $a = 1$, $b = -12$
+>> $c = 36$ || Solve $144 = 4c$. || A1
+~check $x^2 - 12x + 36 = (x - 6)^2$, so the graph touches the axis at $x = 6$ only.
+= $c = 36$
+?? 144-4*36==0
+@@take 8 | m9r-unit6 b: f5
+@@take 9 | m9r-unit6 b: f4
+@@take 10 | m9r-unit5 b: f8
+@@take 5,7,10 | m9r-unit5 b: f9
+@@take 3,8,10 | m9r-unit5 b: f10

@@ -1,0 +1,309 @@
+@@page 1 | Types of data | 10.13 | | Describing data | C
+Decide if data are quantitative (counts or measurements) or qualitative (categories or labels).
+@@mcq Definition
+Which question gives quantitative data?
+* How many minutes did you sleep last night? :: The answer is a measurement.
+- Which sport do you like best? :: The answer is a name. ::: Took a category for a number.
+- What color is your school bag? :: The answer is a color. ::: Took a category for a number.
+- Do you have a brother? :: The answer is "yes" or "no". ::: Thought that counting the "yes" answers makes each answer a number.
+~plan Think of the answer from one person. A count or a measurement is quantitative. A name or a label is qualitative.
+>> "$450$ minutes" is a measurement || You can find the mean of such answers.
+~rule Types of data
+~check The answers to the other three questions are words, and words have no mean.
+?? 450>0
+@@take m9r-unit8 1: m3
+@@mcq Conclusion
+A student asks $30$ classmates for their favorite fruit. Which of these can the student find?
+* The mode :: It is the fruit named most often.
+- The mean :: You cannot add names of fruit. ::: Tried to use a measure that needs numbers.
+- The median :: Fruit has no order from small to large. ::: Forgot that the median needs ordered values.
+- The range :: You cannot subtract two fruits. ::: Tried to use a measure that needs numbers.
+~plan Decide the type of the data first. The answers are names, so the data are qualitative.
+>> Count each fruit and pick the most common one || This needs no adding and no order.
+~rule Mode
+~check If $12$ classmates say mango and no other fruit has more, the mode is mango. No other measure on the list makes sense here.
+?? 12>30/12
+@@frq Basic | Sort the data
+Say whether the data are quantitative or qualitative. Give a reason.
+(a) [2] The number of books in each student's bag.
+~plan Think of one answer, such as "$4$". Is it a count, or a label?
+>> A number of books is a count || You can add these numbers and find a mean. || R1
+~rule Types of data | a count of books
+>> Quantitative || Counts are quantitative. || A1
+~check "The mean number of books is $3.5$" makes sense.
+= Quantitative
+(b) [2] The language that each student speaks at home.
+~plan Think of one answer, such as "Thai".
+>> A language is a name, not a number || It puts the student in a group. || R1
+~rule Types of data | names of languages
+>> Qualitative || Categories are qualitative. || A1
+~check There is no "mean language", so the data are not quantitative.
+= Qualitative
+(c) [2] The room number of each class.
+~plan The answers are digits. Ask if they count or measure something.
+>> Room $214$ is only the name of a room || Adding two room numbers has no meaning. || R1
+~rule Types of data | numbers used as labels
+>> Qualitative || A label is qualitative, also when it is written with digits. || A1
+~check Room $214$ is not "twice as much" as Room $107$.
+= Qualitative
+@@frq On-level | A shop survey
+A shoe shop writes down four things about each sale: the price, the color, the shoe size and the brand.
+(a) [2] Which of the four are qualitative?
+~plan Look for the answers that are words or labels.
+>> Color || One answer could be "black", a category. || A1
+~rule Types of data | a category
+>> Brand || The answer is the name of a company. || A1
+~rule Types of data | a category
+~check Price and shoe size can be put in order from small to large and subtracted, so they are not on this list.
+= The color and the brand
+(b) [2] The shop wants one typical value for the color and one for the price. Name a measure for each.
+~plan Colors cannot be added or put in order. Prices can.
+>> Color: the mode || Name the color that is sold most often. || A1
+~rule Mode | the most common color
+>> Price: the median or the mean || Prices are numbers, so both can be found. || A1
+~rule Types of data | prices are measurements
+~check "Most sales are black shoes, and the median price is $1800$ baht" is a sensible sentence.
+= Color: the mode. Price: the median (or the mean)
+(c) [1] The shop wants a graph of the prices, with intervals of $500$ baht. Which graph is this, a bar graph or a histogram?
+~plan Intervals of numbers sit side by side on a number line.
+>> A histogram || The prices are quantitative and are grouped in intervals. || A1
+~rule Histogram | intervals of $500$ baht
+~check A bar graph would fit the colors: one separate bar for each color.
+= A histogram
+@@frq Advanced | Plan a survey
+Nok wants to find out how students at her school use their phones.
+(a) [2] Write one question that gives quantitative data and one that gives qualitative data.
+~plan For the first one, ask for a count or a time. For the second one, ask for a choice.
+>> "How many hours did you use your phone yesterday?" || The answer is a number of hours. || A1
+~rule Types of data | a measurement
+>> "Which app do you use most?" || The answer is the name of an app. || A1
+~rule Types of data | a category
+~check Hours can be added, and names of apps cannot. The two questions give different types of data.
+= For example: "How many hours did you use your phone yesterday?" and "Which app do you use most?"
+(b) [2] Nok codes the answers as $1$ = games, $2$ = videos, $3$ = messages. She writes, "The mean is $1.9$, so the typical student is close to videos." What is wrong?
+~plan Ask what the numbers $1$, $2$ and $3$ stand for.
+>> The numbers are labels for categories || The data are still qualitative. || R1
+~rule Types of data | codes are labels
+>> A mean of labels has no meaning. She should give the mode || With other codes the mean would change, but the students would not. || A1
+~rule Mode | the most common choice
+~check With games and messages swapped, the mean becomes $4 - 1.9 = 2.1$, although nobody changed an answer.
+= The numbers are labels, so the mean has no meaning; use the mode
+?? 4-R(19,10)==R(21,10)
+(c) [2] $18$ of the $45$ students in the survey say "games". What percent is this?
+~plan Qualitative data are often described with percents. Divide the part by the whole group.
+>> $\dfrac{18}{45} \times 100$ || $18$ of all $45$ students. || M1
+~rule Relative frequency | part $18$, group total $45$
+>> $= 40\%$ || Work it out. || A1
+~check $10\%$ of $45$ is $4.5$, and $4 \times 4.5 = 18$.
+= $40\%$
+?? R(18,45)==R(40,100)
+
+@@page 2 | Measures of center | 10.01, 10.08 | 1 | Describing data | C
+Find the mean, the median and the mode, and choose the one that describes the data best.
+@@take m9r-unit8 2: m1
+@@take m9r-unit8 3: m1 m4 f1 f2 f3
+
+@@page 3 | Range and standard deviation | 10.02 | 2 | Describing data | C
+Describe how spread out the data are, with the range and with the standard deviation from a calculator.
+@@take m9r-unit8 4: m1 m2 m3 f1 f2 f3
+
+@@page 4 | Changing every value | 10.03 | 2 3 | Describing data | C
+Say what happens to the center and the spread when every value goes up by the same amount or is multiplied by the same number.
+@@take m9r-unit8 7: m1 m2 m3 f1
+@@frq On-level | Two changes to the prices
+The prices in a snack shop have mean $40$ baht, median $35$ baht, range $60$ baht and standard deviation $15$ baht.
+(a) [2] On Monday every price is doubled. Find the new mean and the new range.
+~plan Every value is multiplied by $2$, so the center and all the gaps are multiplied by $2$ too.
+>> mean $= 2 \times 40 = 80$ baht || The center is multiplied. || A1
+~rule Multiplying by a constant | constant $2$, mean $40$
+>> range $= 2 \times 60 = 120$ baht || The gap between the lowest and the highest price is multiplied. || A1
+~rule Multiplying by a constant | constant $2$, range $60$
+~check Take the prices $10$ and $70$, with gap $60$. Doubled they are $20$ and $140$, with gap $120$.
+= Mean $80$ baht, range $120$ baht
+?? 2*40==80 and 140-20==120
+(b) [2] Another shop has the same four values at the start. It adds $5$ baht to every price. Find its new median and its new standard deviation.
+~plan Adding moves every value by the same amount. The gaps stay the same.
+>> median $= 35 + 5 = 40$ baht || The center moves up by $5$. || A1
+~rule Adding a constant | constant $5$, median $35$
+>> standard deviation $= 15$ baht || The distances from the mean do not change. || A1
+~rule Adding a constant | the spread stays the same
+~check The prices $20, 35, 50$ become $25, 40, 55$. The gaps are still $15$.
+= Median $40$ baht, standard deviation $15$ baht
+?? 40-25==15 and 55-40==15
+(c) [1] In which shop did the prices become more spread out?
+~plan Compare the measures of spread before and after the change.
+>> The first shop, where the prices were doubled || Its range went from $60$ to $120$ baht. In the second shop it stayed at $60$. || A1
+~rule Multiplying by a constant | the spread grows with the constant
+~check The standard deviation in the first shop is now $30$ baht, twice as large as in the second shop.
+= The first shop
+?? 2*15==30
+@@take m9r-unit8 7: f2=Advanced
+
+@@page 5 | Making box plots | 10.04 | 2 | Displays of data | C
+Find the five-number summary, then draw the box plot.
+@@take m9r-unit8 5: m3 m1
+@@mcq Key idea
+Which five numbers do you need to draw a box plot?
+* The smallest value, $Q_1$, the median, $Q_3$ and the largest value :: They give the ends of the whiskers, the ends of the box and the line inside it.
+- The mean, the median, the mode, the range and the number of values :: The mean, the mode and the number of values are not shown on a box plot. ::: Mixed up the five-number summary with a list of all measures.
+- The five smallest values :: The plot must show all of the data, up to the largest value. ::: Took "five numbers" as the first five.
+- $Q_1$, the mean, $Q_3$, the range and the standard deviation :: The line in the box is the median, not the mean. ::: Mixed up the mean and the median.
+~plan Think of the parts of the picture: two whisker ends, two box ends and one line.
+>> Smallest $2$, $Q_1 = 6$, median $9$, $Q_3 = 13$, largest $18$ || An example of the five numbers.
+~rule Five-number summary
+>> [[boxplot 0 20 2 | 2 6 9 13 18 | xl Value]] || Each number gives one vertical mark.
+~check The picture has exactly five vertical marks, one for each number.
+?? 2<6<9<13<18
+@@take m9r-unit8 6: f1
+@@frq On-level | Basketball points
+A player scores these points in $11$ games.
+$$12, \; 7, \; 15, \; 9, \; 21, \; 12, \; 4, \; 17, \; 10, \; 14, \; 8$$
+(a) [3] Find the five-number summary.
+~plan Put the values in order first. With $11$ values, the median is the $6$th value.
+>> $4, 7, 8, 9, 10, 12, 12, 14, 15, 17, 21$ || Write the values from smallest to largest. || M1
+>> median $= 12$ || There are five values on each side of the $6$th value. || A1
+~rule Median | $6$th of $11$ values
+>> $4, \; 8, \; 12, \; 15, \; 21$ || $Q_1$ is the middle of the lower five values, and $Q_3$ is the middle of the upper five. || A1
+~rule Quartiles | lower half $4, 7, 8, 9, 10$; upper half $12, 14, 15, 17, 21$
+~check Two values are below $Q_1$, two are between $Q_1$ and the median, two are between the median and $Q_3$, and two are above $Q_3$.
+= $4, \; 8, \; 12, \; 15, \; 21$
+?? sorted([12,7,15,9,21,12,4,17,10,14,8])==[4,7,8,9,10,12,12,14,15,17,21]
+(b) [2] Draw a box plot. There are no outliers.
+~plan Choose a scale that fits all the values. Then draw the box, the line and the whiskers.
+>> box from $8$ to $15$ with a line at $12$ || The box goes from $Q_1$ to $Q_3$. || M1
+~rule Boxplot | $Q_1 = 8$, median $12$, $Q_3 = 15$
+>> [[boxplot 0 24 2 | 4 8 12 15 21 | xl Points]] || Draw the whiskers to $4$ and $21$. || A1
+~check The box covers $15 - 8 = 7$ points, and the whole plot covers $21 - 4 = 17$ points.
+= Box $8$ to $15$ with a line at $12$, whiskers to $4$ and $21$
+?? 15-8==7 and 21-4==17
+@@frq Advanced | Find the hidden values
+Seven whole numbers in order are $5, \; a, \; 11, \; b, \; 17, \; 20, \; c$. The box plot shows them.
+[[boxplot 0 28 4 | 5 8 14 20 26 | xl Value]]
+(a) [3] Find $a$, $b$ and $c$.
+~plan Match each unknown with one of the five numbers of the plot. With $7$ values, the $2$nd, $4$th and $6$th values are $Q_1$, the median and $Q_3$.
+>> $a = 8$ || The $2$nd value is $Q_1$, the left end of the box. || A1
+~rule Quartiles | lower half $5, a, 11$
+>> $b = 14$ || The $4$th value is the median, the line in the box. || A1
+~rule Median | $4$th of $7$ values
+>> $c = 26$ || The last value is the end of the right whisker. || A1
+~rule Five-number summary | largest value $26$
+~check The list $5, 8, 11, 14, 17, 20, 26$ is in order, and its $6$th value is $20$, the right end of the box.
+= $a = 8$, $b = 14$, $c = 26$
+?? 5<8<11<14<17<20<26
+(b) [2] Find the range and the interquartile range.
+~plan The range is the width of the whole plot. The interquartile range is the width of the box.
+>> range $= 26 - 5 = 21$ || Largest minus smallest. || A1
+~rule Range | $26$ and $5$
+>> interquartile range $= 20 - 8 = 12$ || Right end of the box minus left end. || A1
+~rule Interquartile range | $Q_1 = 8$, $Q_3 = 20$
+~check The box is a part of the plot, so $12$ must be less than $21$, and it is.
+= Range $21$, interquartile range $12$
+?? 26-5==21 and 20-8==12
+(c) [2] The $17$ is changed to $15$. How does the box plot change? Explain.
+~plan Ask which of the five numbers uses this value.
+>> The $5$th value is still between the median $14$ and $Q_3 = 20$ || The order of the list stays the same. || R1
+~rule Five-number summary | it uses the $1$st, $2$nd, $4$th, $6$th and $7$th values
+>> The box plot does not change || None of the five numbers changes. || A1
+~check The new list $5, 8, 11, 14, 15, 20, 26$ gives $5, 8, 14, 20, 26$ again.
+= It does not change
+?? 14<15<20
+
+@@page 6 | Reading and comparing box plots | 10.05, 10.06 | 5 | Displays of data | C
+Read the five numbers and the quarters from a box plot, and compare two groups with their centers and spreads.
+@@take m9r-unit8 6: m1 m2 m4
+@@frq Basic | Time on homework
+The box plot shows the time that $60$ students spent on homework one evening.
+[[boxplot 0 110 10 | 10 30 45 65 100 | xl Time (min)]]
+(a) [2] Write down the median, and find the interquartile range.
+~plan The line in the box is the median. The interquartile range is the width of the box.
+>> median $= 45$ minutes || Read the line inside the box. || A1
+~rule Boxplot | the line in the box
+>> interquartile range $= 65 - 30 = 35$ minutes || Subtract the two ends of the box. || A1
+~rule Interquartile range | $Q_1 = 30$, $Q_3 = 65$
+~check The median lies between the two ends of the box, $30$ and $65$, as it must.
+= Median $45$ minutes, interquartile range $35$ minutes
+?? 65-30==35
+(b) [2] What percent of the students spent less than $30$ minutes? About how many students is this?
+~plan Each whisker and each part of the box holds about a quarter of the values. $30$ is the left end of the box.
+>> about $25\%$ || The left whisker, from $10$ to $30$, holds a quarter of the values. || A1
+~rule Five-number summary | below $Q_1 = 30$
+>> $0.25 \times 60 = 15$ students || Take $25\%$ of $60$. || A1
+~check The four parts have about $15$ students each, and $4 \times 15 = 60$.
+= About $25\%$, or about $15$ students
+?? 60*R(1,4)==15
+(c) [1] What percent of the students spent more than $45$ minutes?
+~plan $45$ is the median, so half of the values are on each side.
+>> about $50\%$ || The right part of the box and the right whisker, $25\%$ each. || A1
+~rule Median | $45$ minutes
+~check The other half of the students, $50\%$, spent less than $45$ minutes. The two halves make $100\%$.
+= About $50\%$
+?? 25+25==50
+@@take m9r-unit8 6: f2
+@@take unit5 8: f3
+
+@@page 7 | Histograms, dot plots and shape | 10.07, 10.09, and reading histograms and dot plots | 2 | Displays of data | C
+Read a histogram or a dot plot, name its shape, and compare two distributions.
+@@take m9r-unit8 8: m1 m4
+@@take aps-unit2 2: m2
+@@take m9r-unit8 8: f1
+@@take aps-unit2 2: f2
+@@take m9r-unit8 8: f3
+
+@@page 8 | Two-way tables | 10.10, 10.11 | 1 | Two variables | C
+Complete a two-way table, and find the marginal frequencies: the totals at the end of each row and column.
+@@take m9r-unit9 3: m1 m3
+@@mcq Definition
+The table shows how $70$ people drink their coffee.
+| ¦ Sugar ¦ No sugar ¦ Total
+| Milk ¦ $26$ ¦ $16$ ¦ $42$
+| No milk ¦ $9$ ¦ $19$ ¦ $28$
+| Total ¦ $35$ ¦ $35$ ¦ $70$
+Which number is a marginal frequency?
+* $42$ :: It is the total of the first row.
+- $26$ :: This is a joint frequency: people with milk **and** sugar. ::: Mixed up a cell with a total.
+- $19$ :: This is a joint frequency: no milk **and** no sugar. ::: Mixed up a cell with a total.
+- $9$ :: This is one cell inside the table. ::: Mixed up a cell with a total.
+~plan "Marginal" comes from "margin", the edge of the table. Look for the totals.
+>> $26 + 16 = 42$ || Everyone who takes milk, with or without sugar.
+~rule Two-way table totals | $26$ and $16$
+~check The two row totals add to the grand total: $42 + 28 = 70$.
+?? 26+16==42 and 42+28==70
+@@take m9r-unit9 3: f1
+@@frq On-level | A trip vote
+A school asks $150$ students which trip they want, the beach or the mountains. There are $84$ students in Grade 9 and the rest are in Grade 10. $50$ of the Grade 9 students want the beach. In total, $88$ students want the beach.
+(a) [4] Make a two-way table with totals.
+~plan Put the four given numbers in the table first. Then fill each row and column with a subtraction.
+>> Grade 9, mountains: $84 - 50 = 34$ || Use the total of Grade 9. || M1
+~rule Two-way table totals | row total $84$, cell $50$
+>> Grade 10: $150 - 84 = 66$ in total || Use the grand total. || M1
+~rule Two-way table totals | grand total $150$, row total $84$
+>> Grade 10, beach: $88 - 50 = 38$ || Use the total of the beach column. || A1
+~rule Two-way table totals | column total $88$, cell $50$
+>> Grade 10, mountains: $66 - 38 = 28$; mountains in total: $150 - 88 = 62$ || Fill the last two cells. || A1
+~rule Two-way table totals | row total $66$, column total $88$
+~check The mountains column gives the same total: $34 + 28 = 62$.
+| ¦ Beach ¦ Mountains ¦ Total
+| Grade 9 ¦ $50$ ¦ $34$ ¦ $84$
+| Grade 10 ¦ $38$ ¦ $28$ ¦ $66$
+| Total ¦ $88$ ¦ $62$ ¦ $150$
+= Grade 9: $50, 34, 84$. Grade 10: $38, 28, 66$. Total: $88, 62, 150$
+?? 50+34==84 and 38+28==66 and 50+38==88 and 34+28==62
+(b) [1] Write down the marginal frequency for the mountains.
+~plan Marginal frequencies are the totals at the edge of the table.
+>> $62$ || Read the total of the mountains column. || A1
+~rule Two-way table totals | $34 + 28$
+~check $62$ and $88$ are the two column totals, and they add to $150$.
+= $62$
+?? 62+88==150
+(c) [1] How many students are in Grade 10 **and** want the beach?
+~plan "And" means one cell inside the table.
+>> $38$ || Read the cell in the Grade 10 row and the beach column. || A1
+~rule Two-way table totals | $88 - 50$
+~check With the Grade 9 students, $50 + 38$ gives the beach total $88$.
+= $38$ students
+?? 50+38==88
+@@take m9r-unit9 3: f3
+
+@@page 9 | Relative and conditional frequencies | 10.12 | 8 | Two variables | C
+Change the counts in a two-way table to percents of the whole group, or of one row or column.
+@@take aps-unit4 1: m1 m2 m5 f1 f2 f3=Advanced

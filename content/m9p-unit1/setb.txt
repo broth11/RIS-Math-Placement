@@ -1,0 +1,105 @@
+@@take 1 | m9r-unit1 b: m1
+@@mcq 2 | Common mistake
+A student solves $6x + 5 = 2x - 7$ in three lines. Which line has the first mistake?
+
+Line 1: $4x + 5 = -7$
+
+Line 2: $4x = -2$
+
+Line 3: $x = -\dfrac12$
+* Line 2 :: $-7 - 5 = -12$, not $-2$.
+- Line 1 :: Subtracting $2x$ from both sides gives this line. ::: Expected $8x$ and added the terms.
+- Line 3 :: It follows from line 2, so the mistake is earlier. ::: Chose the line with the wrong answer, not the first wrong line.
+- There is no mistake :: Test it: $6(-\tfrac12) + 5 = 2$, but $2(-\tfrac12) - 7 = -8$. ::: Trusted the working without testing the answer.
+~plan Redo each line from the one above it, and stop at the first that does not agree.
+>> $6x - 2x + 5 = -7$, so $4x + 5 = -7$ || Subtract $2x$ from both sides. Line 1 is correct.
+~rule Balancing an equation | subtract $2x$
+>> $4x = -7 - 5 = -12$ || Subtract $5$ from both sides. Line 2 should be $4x = -12$.
+~rule Balancing an equation | subtract $5$
+~check The correct solution is $x = -3$, and both sides are then $-13$.
+?? 6*-3+5==2*-3-7==-13
+@@take 3 | m9r-unit1 b: m2
+@@mcq 4 | Key idea
+A rope is cut into $4$ equal pieces, and $15$ cm is left over. The rope was $375$ cm long. Which equation gives the length of a piece, $p$ cm?
+* $4p + 15 = 375$ :: Four pieces and the part left over make the whole rope.
+- $4p - 15 = 375$ :: The part left over belongs to the rope, so it is added. ::: Read "left over" as a subtraction.
+- $\dfrac{p}{4} + 15 = 375$ :: $p$ is one piece, not the whole rope. ::: Divided the unknown piece again.
+- $4(p + 15) = 375$ :: This leaves $15$ cm over for each piece. ::: Put the leftover length inside the bracket.
+~plan Rebuild the rope from its parts: four equal pieces and one short end.
+~skip rule: writing an equation from words
+>> pieces $= 4p$ || Write the length of four pieces.
+>> $4p + 15 = 375$ || Add the end that is left, and set the total equal to $375$.
+~check It gives $4p = 360$ and $p = 90$. Then $4(90) + 15 = 375$.
+?? 4*90+15==375
+@@mcq 5 | Key idea
+A tap fills $18$ liters in $1$ minute. Which calculation changes this rate to liters per hour?
+* $\dfrac{18 \text{ L}}{1 \text{ min}} \times \dfrac{60 \text{ min}}{1 \text{ h}}$ :: Minutes cancel, and liters per hour are left.
+- $\dfrac{18 \text{ L}}{1 \text{ min}} \times \dfrac{1 \text{ h}}{60 \text{ min}}$ :: Look at the units: minutes do not cancel. ::: Turned the conversion factor upside down.
+- $\dfrac{18 \text{ L}}{1 \text{ min}} \times \dfrac{60 \text{ s}}{1 \text{ min}}$ :: This factor changes seconds, not hours. ::: Used a factor with the wrong units.
+- $18 \text{ L} + 60 \text{ min}$ :: Liters and minutes cannot be added. ::: Added the numbers.
+~plan Minutes must cancel, so they have to be on the top of the second fraction.
+>> $\dfrac{18 \text{ L}}{1 \text{ min}} \times \dfrac{60 \text{ min}}{1 \text{ h}} = 1080 \text{ L/h}$ || Multiply by a factor equal to $1$ with minutes on top.
+~rule Conversion factor | $60$ min and $1$ h
+~check An hour is much longer than a minute, so the number of liters should be much greater. It is.
+?? 18*60==1080
+@@take 6 | m9r-unit1 b: m4
+@@take 7 | m8a-unit5 b: m3
+@@take 1 | m9r-unit1 b: f1
+@@take 2 | unit1 b: f4
+@@frq 3 | On-level | Complete the equation
+A number is missing from the right side: $\; 5(x - 2) + 3 = 5x + \square$.
+(a) [2] Which number in the box makes every value of $x$ a solution?
+~plan For every $x$ to work, the two sides must be the same expression. Simplify the left side to see it.
+>> $5x - 10 + 3 = 5x - 7$ || Expand the bracket and collect the numbers. || M1
+~rule Distributive property | $5(x - 2) = 5x - 10$
+>> The number is $-7$ || Compare with the right side. || A1
+~rule Variable cancels out | $-7 = -7$ is true
+~check Try $x = 0$: the left side is $-10 + 3 = -7$, and so is the right side.
+= $-7$
+?? expand(5*(x-2)+3)==5*x-7
+(b) [2] Kai writes $4$ in the box. How many solutions does Kai's equation have? Show why.
+~plan Use the simplified left side from part (a) and look at what is left when $5x$ goes.
+>> $5x - 7 = 5x + 4$ gives $-7 = 4$ || Subtract $5x$ from both sides. || M1
+~rule Variable cancels out | a false statement
+>> No solutions || State what a false statement means. || A1
+~check The left side is always $11$ less than the right side.
+= None
+(c) [2] Mia changes the right side to $3x + 5$. Solve Mia's equation.
+~plan Now the two sides have different numbers of $x$, so there is one solution.
+>> $5x - 7 = 3x + 5$, so $2x = 12$ || Subtract $3x$ from both sides and add $7$ to both sides. || M1
+~rule Balancing an equation
+>> $x = 6$ || Divide both sides by $2$. || A1
+~check At $x = 6$ the bracket is $4$, so the left side is $23$, the same as $18 + 5$.
+= $x = 6$
+?? 5*4+3==3*6+5
+@@take 4 | m9r-unit1 b: f6
+@@take 5 | m9r-unit1 b: f5
+@@take 6 | m9r-unit1 b: f4
+@@take 7 | m9r-unit2 b: f2
+@@take 4,2,6 | m9r-unit1 b: f12
+@@frq 3,4,7 | Multistage | Printing a yearbook
+Printer A charges $A(n) = 5000 + 180n$ baht for $n$ yearbooks. Printer B charges $B(n) = 2000 + 220n$ baht.
+(a) [2] Solve $B(n) = 19\,600$ and say what the answer means.
+~plan $19\,600$ is an output, so set the rule for $B$ equal to it.
+>> $2000 + 220n = 19\,600$, so $220n = 17\,600$ || Replace $B(n)$ with its rule, and subtract $2000$. || M1
+~rule Function notation | the output is $19\,600$
+>> $n = 80$ || Divide both sides by $220$, and say what $n$ counts. || A1
+~check $220 \times 80 = 17\,600$, and $17\,600 + 2000 = 19\,600$.
+= $n = 80$; printer B makes $80$ yearbooks for $19\,600$ baht
+?? 2000+220*80==19600
+(b) [3] For how many yearbooks do the printers charge the same?
+~plan Equal charges mean equal outputs, so write $A(n) = B(n)$.
+>> $5000 + 180n = 2000 + 220n$ || Set the two rules equal. || M1
+>> $3000 = 40n$ || Subtract $180n$ and $2000$ from both sides. || M1
+~rule Balancing an equation
+>> $n = 75$ || Divide both sides by $40$. || A1
+~check $A(75) = 5000 + 13\,500 = 18\,500$ and $B(75) = 2000 + 16\,500 = 18\,500$.
+= $75$ yearbooks
+?? 5000+180*75==2000+220*75
+(c) [2] Printer C charges $C(n) = 5600 + 180n$ baht. Explain why printers A and C never charge the same.
+~plan Compare what each printer charges for one more book.
+>> $5000 + 180n = 5600 + 180n$ gives $5000 = 5600$ || Set the rules equal, and subtract $180n$. || M1
+~rule Variable cancels out | a false statement
+>> This is false for every $n$, so the charges are never equal || State the conclusion. || R1
+~check Both charge $180$ baht for each book, so the gap stays at $600$ baht.
+= Printer C always charges $600$ baht more

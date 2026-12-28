@@ -1,0 +1,118 @@
+@@mcq 1 | Exam style
+A coach writes down four things about each player. Which one is qualitative?
+* The position in the team :: "Goalkeeper" is a category.
+- The height in centimeters :: A height is a measurement. ::: Did not look for the category.
+- The number of goals this season :: A number of goals is a count. ::: Did not look for the category.
+- The time for a $100$ m run :: A time is a measurement. ::: Did not look for the category.
+~plan Think of one answer for each list item. Qualitative data are names or labels.
+>> Position: "goalkeeper", "defender" and so on || These are categories, not amounts.
+~rule Types of data
+~check You can find a mean height, a mean number of goals and a mean time, but not a mean position.
+@@take 2 | m9r-unit8 a: m3
+@@take 3 | m9r-unit8 a: m4
+@@take 4 | m9r-unit8 a: m7
+@@mcq 5 | Exam style
+Which box plot shows the data $3, \; 5, \; 6, \; 8, \; 9, \; 12, \; 16$?
+[[boxplot 0 18 2 | 3 5 8 12 16 | P | 3 6 8 9 16 | Q | 3 5 8.5 12 16 | R | 5 6 8 9 12 | S]]
+* P :: The five-number summary is $3, 5, 8, 12, 16$.
+- Q :: The quartiles are the middle values of the lower three and the upper three numbers. ::: Took the values next to the median as the quartiles.
+- R :: With $7$ values the median is one of the values, the $4$th. ::: Found a number halfway between two values.
+- S :: The whiskers must reach the smallest and the largest value. ::: Left out the smallest and the largest value.
+~plan The seven values are in order. Find the median first, then the middle of each half.
+>> median $= 8$ || The $4$th of the $7$ values.
+~rule Median | $7$ values
+>> $Q_1 = 5$ and $Q_3 = 12$ || The middle of $3, 5, 6$ and the middle of $9, 12, 16$.
+~rule Quartiles | leave out the median
+~check The whiskers end at $3$ and $16$. Only P and Q have these ends and a line at $8$, and only P has the box from $5$ to $12$.
+?? sorted([3,5,6,8,9,12,16])[3]==8
+@@take 6 | m9r-unit8 a: m6
+@@take 7 | m9r-unit8 a: m8
+@@take 8 | m9r-unit9 a: m3
+@@take 9 | aps-unit4 a: m1
+@@frq 1 | On-level | A movie list
+Tao makes a list of movies. For each movie he writes the length in minutes, the kind of movie, and a movie ID such as $5081$.
+(a) [3] Say if each of the three is quantitative or qualitative.
+~plan For each one, ask if the answer counts or measures something, or if it is only a name.
+>> Length: quantitative || A length in minutes is a measurement. || A1
+~rule Types of data | a measurement
+>> Kind of movie: qualitative || "Comedy" is a category. || A1
+~rule Types of data | a category
+>> Movie ID: qualitative || The digits are a label. || A1
+~rule Types of data | a label
+~check Only the length has a sensible mean, for example "the movies are $108$ minutes long on average".
+= Length: quantitative. Kind: qualitative. Movie ID: qualitative
+(b) [2] $9$ of the $24$ movies are comedies. What percent is this? Which measure tells you the most common kind of movie?
+~plan Divide the part by the whole. For categories, the most common one has a name.
+>> $\dfrac{9}{24} = 0.375 = 37.5\%$ || $9$ of all $24$ movies. || A1
+~rule Relative frequency | part $9$, group total $24$
+>> The mode || It is the kind that appears most often. || A1
+~rule Mode
+~check A quarter of $24$ is $6$ and a half is $12$. $9$ is halfway between, and so is $37.5\%$.
+= $37.5\%$; the mode
+?? R(9,24)==R(375,1000)
+@@take 2 | m9r-unit8 a: f3
+@@take 3 | m9r-unit8 a: f4
+@@take 4 | m9r-unit8 a: f7
+@@frq 5 | On-level | Text messages
+Ten students count the messages that they sent in one day.
+$$14, \; 22, \; 9, \; 30, \; 17, \; 25, \; 12, \; 20, \; 34, \; 16$$
+(a) [4] Find the five-number summary.
+~plan Put the values in order. With $10$ values, the median is halfway between the $5$th and the $6$th value.
+>> $9, 12, 14, 16, 17, 20, 22, 25, 30, 34$ || Write the values from smallest to largest. || M1
+>> median $= \dfrac{17 + 20}{2} = 18.5$ || Two values in the middle. || A1
+~rule Median | $5$th and $6$th values
+>> $Q_1 = 14$ and $Q_3 = 25$ || The middle of the lower five and of the upper five values. || A1
+~rule Quartiles | lower half $9$ to $17$, upper half $20$ to $34$
+>> $9, \; 14, \; 18.5, \; 25, \; 34$ || Add the smallest and the largest value. || A1
+~rule Five-number summary
+~check Two values lie below $14$, and two lie above $25$.
+= $9, \; 14, \; 18.5, \; 25, \; 34$
+?? sorted([14,22,9,30,17,25,12,20,34,16])==[9,12,14,16,17,20,22,25,30,34] and R(17+20,2)==R(37,2)
+(b) [2] Draw a box plot. There are no outliers.
+~plan Use a scale that fits all five numbers.
+>> box from $14$ to $25$ with a line at $18.5$ || The box goes from $Q_1$ to $Q_3$. || M1
+~rule Boxplot | $Q_1 = 14$, median $18.5$, $Q_3 = 25$
+>> [[boxplot 0 40 5 | 9 14 18.5 25 34 | xl Messages]] || Draw the whiskers to $9$ and $34$. || A1
+~check The plot is $34 - 9 = 25$ messages wide, and the box is $25 - 14 = 11$ wide.
+= Box $14$ to $25$ with a line at $18.5$, whiskers to $9$ and $34$
+?? 34-9==25 and 25-14==11
+@@take 6 | m9r-unit8 a: f6
+@@take 7 | m9r-unit8 a: f8
+@@take 8 | m9r-unit9 a: f3
+@@take 9 | aps-unit4 a: f1
+@@take 2,3 | m9r-unit8 a: f12
+@@frq 8,9 | Multistage | After school
+A school asks $200$ students if they stay for a club after school and how they go home. Of the $120$ students who stay for a club, $90$ go home by car. Of the students who do not stay, $24$ go home by car. The other students take a bus.
+(a) [3] Make a two-way table with totals.
+~plan Write the given numbers first, then use the totals to fill the other cells.
+>> Club, bus: $120 - 90 = 30$ || Use the row total for the club. || M1
+~rule Two-way table totals | row total $120$, cell $90$
+>> No club: $200 - 120 = 80$ in total, and $80 - 24 = 56$ by bus || Use the grand total, then the row. || A1
+~rule Two-way table totals | grand total $200$, cell $24$
+>> Totals: car $90 + 24 = 114$, bus $30 + 56 = 86$ || Add each column. || A1
+~rule Two-way table totals
+~check The column totals add to $114 + 86 = 200$.
+| ¦ Car ¦ Bus ¦ Total
+| Club ¦ $90$ ¦ $30$ ¦ $120$
+| No club ¦ $24$ ¦ $56$ ¦ $80$
+| Total ¦ $114$ ¦ $86$ ¦ $200$
+= Club: $90, 30, 120$. No club: $24, 56, 80$. Total: $114, 86, 200$
+?? 90+30==120 and 24+56==80 and 114+86==200
+(b) [2] What percent of all the students stay for a club **and** take a bus?
+~plan "Of all the students" means that you divide by the grand total.
+>> $\dfrac{30}{200} \times 100$ || One cell out of everyone. || M1
+~rule Joint relative frequency | cell $30$, grand total $200$
+>> $= 15\%$ || Work it out. || A1
+~check $1\%$ of $200$ is $2$ students, so $15\%$ is $30$ students.
+= $15\%$
+?? R(30,200)==R(15,100)
+(c) [3] Compare the percent who go by car among students who stay for a club and among students who do not.
+~plan Find each percent within its own row. The two groups have different sizes.
+>> club: $\dfrac{90}{120} = 75\%$ || Divide by the total of the club row. || A1
+~rule Conditional relative frequency | cell $90$, group total $120$
+>> no club: $\dfrac{24}{80} = 30\%$ || Divide by the total of the other row. || A1
+~rule Conditional relative frequency | cell $24$, group total $80$
+>> Students who stay for a club go by car much more often || $75\%$ is more than twice $30\%$. || A1
+~check For all students the percent is $\dfrac{114}{200} = 57\%$, which lies between $30\%$ and $75\%$.
+= $75\%$ with a club, much more than $30\%$ without
+?? R(90,120)==R(75,100) and R(24,80)==R(30,100) and R(114,200)==R(57,100)

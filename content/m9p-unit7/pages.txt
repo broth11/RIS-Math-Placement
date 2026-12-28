@@ -1,0 +1,110 @@
+@@page 1 | Naming polynomials | 7.01 | | Polynomials | NC
+Write a polynomial in standard form, and name it by its degree and its terms.
+@@take m9r-unit4 1: m1 m2 m3 f1 f2
+@@take m8a-unit7 1: f3
+
+@@page 2 | Adding and subtracting polynomials | 7.02, 7.03 | 1 | Polynomials | NC
+Combine like terms, and change every sign when you subtract.
+@@take m9r-unit4 2: m1 m2 m3 f1 f2 f3
+
+@@page 3 | Multiplying polynomials | 7.04, 7.05 | 2 | Polynomials | NC
+Multiply every term in one bracket by every term in the other.
+@@take m9r-unit4 3: m1 m2 m3 f1 f2
+@@take m8a-unit7 3: f3
+
+@@page 4 | Special products | 7.06, 7.07, 7.08 | 3 | Polynomials | NC
+Expand a square, or a sum times a difference, with a pattern.
+@@take m9r-unit4 4: m1 m2 m3 f1 f2 f3
+
+@@page 5 | Greatest common factor | 7.09 | 3 | Factoring | NC
+Take out the largest factor that all the terms share.
+@@take m9r-unit4 5: m1 m2 m3 f1 f2 f3
+
+@@page 6 | Factoring $x^2 + bx + c$ | 7.10 | 3, 5 | Factoring | NC
+Find two numbers with the right product and the right sum.
+@@take m9r-unit4 6: m1 m2 m3 f1 f2 f3
+
+@@page 7 | Factoring $ax^2 + bx + c$ | 7.11 | 6 | Factoring | NC
+Factor a trinomial that starts with a number greater than $1$.
+@@take m9r-unit4 8: m1 m2 m3 f1 f2 f3
+
+@@page 8 | Factoring special patterns | 7.12, 7.13 | 4, 6 | Factoring | NC
+Recognize a difference of squares and a perfect square trinomial.
+@@take m9r-unit4 7: m1 m2 m3 f1 f2
+@@frq Advanced | Patterns inside patterns
+(a) [2] Find both values of $k$ that make $4x^2 + kx + 81$ a perfect square trinomial.
+~plan The ends fix the two terms of the square, and either middle sign works.
+>> [[area 2x 9 | 2x 9 | 4x² 18x ; 18x 81]] || The middle boxes add to $36x$. With $-9$ on both sides they add to $-36x$.
+>> $(2x \pm 9)^2$ has the middle term $\pm 2(2x)(9)$ || Note that the first term is $(2x)^2$ and the last is $9^2$. || M1
+~rule Square of a binomial | $a = 2x$ and $b = 9$
+>> $k = 36$ or $k = -36$ || Keep both signs. || A1
+~check $(2x + 9)^2$ and $(2x - 9)^2$ differ only in the sign of $36x$.
+= $k = \pm 36$
+?? expand((2*x+9)**2)==4*x**2+36*x+81 and expand((2*x-9)**2)==4*x**2-36*x+81
+(b) [3] Factor $x^4 - 256$ completely.
+~plan A fourth power is a square of a square. Factor again while you can.
+>> $(x^2)^2 - 16^2 = (x^2 + 16)(x^2 - 16)$ || Factor as a difference of squares. || M1A1
+~rule Difference of squares | $a = x^2$ and $b = 16$
+>> $(x^2 + 16)(x + 4)(x - 4)$ || Factor $x^2 - 16$ again. The sum $x^2 + 16$ does not factor. || A1
+~rule Difference of squares | $a = x$ and $b = 4$
+~check Both sides give $-240$ for $x = 2$.
+= $(x^2 + 16)(x + 4)(x - 4)$
+?? expand((x**2+16)*(x+4)*(x-4))==x**4-256
+(c) [3] Factor $(x + 2)^2 - 49$. Give each bracket in its simplest form.
+~plan See the whole bracket as one squared term, or expand and factor the trinomial.
+# Method 1: Difference of squares
+>> $(x + 2)^2 - 7^2$ || Write $49$ as a square. || M1
+>> $(x + 2 + 7)(x + 2 - 7)$ || Factor with $x + 2$ as the first term. || M1
+~rule Difference of squares | $a = x + 2$ and $b = 7$
+>> $(x + 9)(x - 5)$ || Simplify each bracket. || A1
+# Method 2: Expand first
+>> $x^2 + 4x + 4 - 49 = x^2 + 4x - 45$ || Expand the square and combine. || M1
+~rule Square of a binomial | $a = x$ and $b = 2$
+>> $9 \times (-5) = -45$ and $9 + (-5) = 4$ || Find the two numbers. || M1
+>> $(x + 9)(x - 5)$ || Write the factors. || A1
+~rule Factoring a trinomial | $p = 9$ and $q = -5$
+~check The factor $x - 5$ shows that $5$ should give zero, and $7^2 - 49$ does.
+= $(x + 9)(x - 5)$
+?? expand((x+9)*(x-5)-(x+2)**2+49)==0
+
+@@page 9 | Factoring completely | 7.14 | 5, 6, 7, 8 | Factoring | NC
+Take out the common factor first, then keep going until nothing more can be factored.
+@@take m9r-unit4 10: m1 m2
+@@take unit2 7: m3
+@@take m9r-unit4 10: f1 f2
+@@frq Advanced | More than one step
+Factor completely.
+(a) [3] $-x^3 + 7x^2 - 12x$
+~plan The first term is negative, so take out $-x$. Then look at the trinomial that is left.
+>> $-x(x^2 - 7x + 12)$ || Take out $-x$. Every sign in the bracket changes. || M1
+~rule Greatest common factor | GCF $-x$
+>> $-3 \times (-4) = 12$ and $-3 + (-4) = -7$ || Find two numbers for the trinomial. || M1
+~rule Factoring a trinomial | product $12$, sum $-7$
+>> $-x(x - 3)(x - 4)$ || Write all the factors. || A1
+~check Put in $x = 1$: the original gives $-1 + 7 - 12 = -6$, and the factors give $-1(-2)(-3) = -6$.
+= $-x(x - 3)(x - 4)$
+?? -1+7-12==-1*(-2)*(-3)
+(b) [3] $2x^4 - 162$
+~plan Take out the common factor first. Then look for a difference of squares, more than once.
+>> $2(x^4 - 81)$ || Take out $2$. || M1
+~rule Greatest common factor | GCF $2$
+>> $2(x^2 + 9)(x^2 - 9)$ || $x^4$ is $(x^2)^2$ and $81$ is $9^2$. || M1
+~rule Difference of squares | $a = x^2$, $b = 9$
+>> $2(x^2 + 9)(x + 3)(x - 3)$ || Factor $x^2 - 9$ again. The sum $x^2 + 9$ stays as it is. || A1
+~rule Difference of squares | $a = x$, $b = 3$
+~check At $x = 1$ the original is $2 - 162 = -160$, and the factors give $2(10)(4)(-2) = -160$.
+= $2(x^2 + 9)(x + 3)(x - 3)$
+?? 2-162==2*10*4*-2
+(c) [3] $12x^3y - 27xy$
+~plan The two terms share a number and both letters. What is left may have a pattern.
+>> $3xy(4x^2 - 9)$ || Take out $3xy$. || M1
+~rule Greatest common factor | GCF $3xy$
+>> $4x^2 - 9 = (2x)^2 - 3^2$ || See the two squares. || M1
+~rule Difference of squares | $a = 2x$, $b = 3$
+>> $3xy(2x + 3)(2x - 3)$ || Write all the factors. || A1
+~check Expand the last two brackets: $4x^2 - 9$. Then $3xy \times 4x^2 = 12x^3y$ and $3xy \times (-9) = -27xy$.
+= $3xy(2x + 3)(2x - 3)$
+
+@@page 10 | Solving by factoring | Solving equations by factoring | 6, 7 | Factoring | NC
+Get $0$ on one side, factor, and set each factor equal to $0$.
+@@take m9r-unit5 5: m1 m2 m3 f1 f2 f3

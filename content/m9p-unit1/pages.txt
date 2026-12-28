@@ -1,0 +1,182 @@
+@@page 1 | One- and two-step equations | 1.01, 1.02 | | Solving equations | C
+Undo each operation in the opposite order, doing the same to both sides.
+@@take m9r-unit1 1: m2 m3
+@@mcq Key idea
+Which equation has the solution $x = -4$?
+* $9 - 2x = 17$ :: Substitute: $9 - 2(-4) = 9 + 8 = 17$.
+- $2x - 9 = 17$ :: Here $2x = 26$, so $x$ is positive. ::: Swapped the order of the subtraction.
+- $9 + 2x = 17$ :: Test it: $9 + 2(-4) = 1$. ::: Lost the minus sign in front of $2x$.
+- $-2x = -8$ :: A negative divided by a negative is positive. ::: Used the wrong sign for the quotient.
+~plan You do not have to solve four equations. A solution makes both sides equal, so test $x = -4$ in each one.
+>> $9 - 2(-4) = 9 + 8 = 17$ || Put $-4$ in place of $x$ in the first equation.
+~rule Solution of an equation | $x = -4$ gives $17 = 17$
+~check Solve it: $-2x = 17 - 9 = 8$, so $x = -4$.
+?? 9-2*(-4)==17
+@@frq Basic | One step, then two
+Solve each equation.
+(a) [1] $n - 7 = -3$
+~plan $7$ is subtracted from $n$, so add $7$ to undo it.
+>> $n = -3 + 7 = 4$ || Add $7$ to both sides. || A1
+~rule Balancing an equation | $c = 7$
+~check Start at $4$ and count back $7$: you land on $-3$.
+= $n = 4$
+?? 4-7==-3
+(b) [1] $-5p = 45$
+~plan $p$ is multiplied by $-5$, so divide by $-5$ to undo it.
+>> $p = \dfrac{45}{-5} = -9$ || Divide both sides by $-5$. || A1
+~rule Balancing an equation | divide by $-5$
+~check A negative times a negative is positive: $-5 \times (-9) = 45$.
+= $p = -9$
+?? -5*-9==45
+(c) [2] $8k + 11 = -29$
+~plan The $11$ was added last, so undo it first. Then undo the multiplication by $8$.
+>> $8k = -29 - 11 = -40$ || Subtract $11$ from both sides. || M1
+~rule Balancing an equation | subtract $11$
+>> $k = \dfrac{-40}{8} = -5$ || Divide both sides by $8$. || A1
+~check Work forward from $k = -5$: times $8$ is $-40$, and adding $11$ gives $-29$.
+= $k = -5$
+?? 8*-5+11==-29
+@@take m9r-unit1 1: f2
+@@frq Advanced | A delivery bill
+A shop charges $45$ baht for delivery and $32$ baht for each bottle of milk. A bill is $301$ baht.
+%% unknown
+(a) [2] Let $b$ be the number of bottles. Write an equation for the bill.
+~plan One amount is paid once and the other is paid for every bottle, so only the $32$ is multiplied by $b$.
+~skip rule: writing an equation from words
+>> $32b$ || Write the cost of $b$ bottles. || M1
+>> $32b + 45 = 301$ || Add the delivery charge, and set the total equal to $301$. || A1
+~check With $1$ bottle the left side is $32 + 45 = 77$ baht, which is the bill you would expect.
+= $32b + 45 = 301$
+(b) [2] How many bottles were bought?
+~plan Take away the delivery charge first. What is left was spent on bottles.
+>> $32b = 301 - 45 = 256$ || Subtract $45$ from both sides. || M1
+~rule Balancing an equation | subtract $45$
+>> $b = \dfrac{256}{32} = 8$ || Divide both sides by $32$. || A1
+~check $8$ bottles cost $256$ baht, and $256 + 45 = 301$.
+= $8$ bottles
+?? 32*8+45==301
+(c) [1] The shop stops charging for delivery and raises the price of a bottle to $36$ baht. Is the same order now cheaper?
+~plan Work out the new bill for the same $8$ bottles and compare.
+~skip rule: arithmetic only
+>> $8 \times 36 = 288 < 301$, so yes || Multiply the new price by $8$ and compare the bills. || A1
+~check Each bottle costs $4$ baht more, which is $32$ baht in all. That is less than the $45$ baht saved.
+= Yes, by $13$ baht
+?? 301-8*36==13
+
+@@page 2 | Multi-step equations | 1.04, 1.07 | 1 | Solving equations | C
+Expand brackets, collect like terms, and bring the variable to one side.
+@@take m9r-unit1 2: m1
+@@take unit1 4: m4
+@@mcq First step
+Which first step puts the variable on one side of $3x - 8 = 7x + 12$?
+* Subtract $3x$ from both sides :: This leaves $-8 = 4x + 12$.
+- Add $8$ to both sides :: This is allowed, but $x$ is still on both sides. ::: Moved a number, not the variable.
+- Divide both sides by $3$ :: This makes fractions and leaves $x$ on both sides. ::: Divided before collecting the terms.
+- Add $3x$ to both sides :: This gives $6x$ on the left, so $x$ is still on both sides. ::: Added a term that should be taken away.
+~plan There is an $x$-term on each side. Remove the smaller one to avoid a negative number of $x$.
+>> $3x - 8 - 3x = 7x + 12 - 3x$ || Subtract $3x$ from both sides.
+~rule Balancing an equation | subtract $3x$
+>> $-8 = 4x + 12$ || Collect like terms. Now $x$ is on one side only.
+~check Finish it: $4x = -20$ and $x = -5$. Both sides of the first equation are then $-23$.
+?? 3*-5-8==7*-5+12==-23
+@@take m9r-unit1 2: f1
+@@frq On-level | Brackets on both sides
+Solve each equation.
+(a) [3] $4(x + 3) = 2(x - 5)$
+~plan The brackets hide the $x$-terms, so expand both sides before collecting anything.
+>> $4x + 12 = 2x - 10$ || Multiply out both brackets. || M1
+~rule Distributive property | $4(x + 3)$ and $2(x - 5)$
+>> $2x = -22$ || Subtract $2x$ and $12$ from both sides. || M1
+~rule Balancing an equation
+>> $x = -11$ || Divide both sides by $2$. || A1
+~check Left: $4(-8) = -32$. Right: $2(-16) = -32$.
+= $x = -11$
+?? 4*(-11+3)==2*(-11-5)
+(b) [3] $7 - 3(2x - 1) = 4 - 4x$
+~plan Only the $-3$ multiplies the bracket. The $7$ is a separate term and waits outside.
+>> $7 - 6x + 3 = 4 - 4x$ || Multiply both terms in the bracket by $-3$. || M1
+~rule Distributive property | $-3(2x - 1) = -6x + 3$
+>> $10 - 6x = 4 - 4x$, so $6 = 2x$ || Collect the numbers, then add $6x$ and subtract $4$ on both sides. || M1
+~rule Like terms
+>> $x = 3$ || Divide both sides by $2$. || A1
+~check Put $x = 3$ in the first line: $7 - 15$ and $4 - 12$ are both $-8$.
+!> A minus sign in front of the bracket changes both signs: $-3 \times (-1) = +3$.
+= $x = 3$
+?? 7-3*5==4-12
+@@take m9r-unit1 b: f2=Advanced
+
+@@page 3 | One solution, no solution or all numbers | 1.08 | 2 | Solving equations | C
+Decide what it means when the variable disappears.
+@@take m9r-unit1 2: m2 m3
+@@take unit1 4: m3
+@@frq Basic | What does the last line say?
+A student solves three equations correctly. For each last line, say how many solutions the equation has.
+(a) [1] $5 = -2$
+~plan The variable is gone, so ask if the statement that is left is true or false.
+>> $5 = -2$ is false, so there is no solution || Decide if the statement can ever be true. || A1
+~rule Variable cancels out | a false statement
+~check A false statement stays false for every $x$, so nothing you substitute can work.
+= No solution
+(b) [1] $-3 = -3$
+~plan Again there is no variable. Is the statement true?
+>> $-3 = -3$ is true, so every number is a solution || Decide if the statement is true. || A1
+~rule Variable cancels out | a true statement
+~check The two sides were the same expression, so any $x$ makes them equal.
+= Infinitely many solutions (every real number)
+(c) [1] $x = 0$
+~plan This line still has the variable in it, so it gives a value.
+>> One solution, which is the number $0$ || Read the value of $x$. || A1
+~rule Solution of an equation | $x = 0$
+~check $0$ is a number like any other. "No solution" would need a false statement.
+= One solution, $x = 0$
+@@take m9r-unit1 2: f2 f3
+
+@@page 4 | Real-life problems with equations | 1.03, 1.05 | 2 | Using equations | C
+Name the unknown, write an equation, solve it, and answer the question that was asked.
+@@take m9r-unit1 6: m1 m2 m3 f1 f2
+@@take m9r-unit1 a: f6=Advanced
+
+@@page 5 | Units and unit analysis | 1.06 | 1 | Using equations | C
+Multiply by fractions that equal $1$, so that the units you do not want cancel.
+@@take m9r-unit1 5: m1 m2
+@@mcq Common mistake
+A student changes $4$ hours to seconds and writes $4 \times 60 = 240$ seconds. What was left out?
+* A second factor of $60$ :: $4 \times 60$ gives minutes. Each minute has $60$ seconds.
+- Dividing by $60$ :: Seconds are smaller than hours, so there must be more of them. ::: Divided when changing to a smaller unit.
+- A factor of $24$ :: That changes days to hours. ::: Used a fact about days.
+- Nothing :: One hour already has more than $240$ seconds. ::: Did not compare the answer with a known time.
+~plan Follow the units. Hours change to minutes first, and minutes change to seconds next.
+>> $4 \text{ h} \times \dfrac{60 \text{ min}}{1 \text{ h}} = 240 \text{ min}$ || Multiply by a factor that cancels hours.
+~rule Conversion factor | $60$ min and $1$ h
+>> $240 \text{ min} \times \dfrac{60 \text{ s}}{1 \text{ min}} = 14\,400 \text{ s}$ || Multiply by a factor that cancels minutes.
+~rule Conversion factor | $60$ s and $1$ min
+~check One hour is $3600$ s, and $4 \times 3600 = 14\,400$.
+?? 4*3600==14400
+@@take m8a-unit1 6: f1
+@@take m9r-unit1 5: f2
+@@take m8a-unit1 6: f2=Advanced
+
+@@page 6 | Rewriting formulas | 1.09, 1.10 | 2 | Using equations | C
+Solve for a letter by the same steps that you use with numbers.
+@@take m9r-unit1 4: m1 m2 m3 f1 f2
+@@take m9r-unit1 a: f4=Advanced
+
+@@page 7 | Function notation | N1.01 | 1 | Functions | C
+Find the output for an input, and find the input for an output.
+@@take m9r-unit2 2: m1 m2
+@@mcq Common mistake
+Let $f(x) = 3x - 4$. A student is asked to solve $f(x) = 11$ and writes $3(11) - 4 = 29$. What went wrong?
+* $11$ is the output, not the input :: Set the whole rule equal to $11$ and solve for $x$.
+- The student should subtract $4$ first :: The order was correct for finding $f(11)$. ::: Looked for an error in the arithmetic.
+- $3(11)$ should be $311$ :: $3(11)$ means $3 \times 11$. ::: Read $3x$ as putting digits side by side.
+- Nothing went wrong :: $29$ is $f(11)$. The question gave the output. ::: Mixed up finding an output and finding an input.
+~plan Look at where the number stands. In $f(x) = 11$ the number is on the output side.
+>> $3x - 4 = 11$ || Replace $f(x)$ with its rule.
+~rule Function notation | the output is $11$
+>> $3x = 15$, so $x = 5$ || Add $4$ to both sides, then divide by $3$.
+~rule Balancing an equation | add $4$
+~check The input $5$ gives $15 - 4$, which is the output $11$.
+?? 3*5-4==11
+@@take m9r-unit2 2: f1
+@@take m8a-unit5 3: f2
+@@take m9r-unit2 2: f2=Advanced

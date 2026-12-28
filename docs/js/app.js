@@ -20,8 +20,13 @@ const COURSES = {
   // Units 11 to 16 cover the same skills as these Math 8 units, so they are used here under their own numbers.
   'math-8-accelerated': {name: 'Math 8 Accelerated', based: 'Math 7 Accelerated', units: [...built(G7), 'e2', 'e3', 'e4', 'e7', 'e8', 'e10'],
     renumber: {e2: 11, e3: 12, e4: 13, e7: 14, e8: 15, e10: 16}, only: (p, unit) => !REGULAR_ONLY[unit]?.includes(p.n), first: built(G7).length + 1, later: coming(G7)},
+  // The Applied courses are stay-on-level summer practice, not preparation for a placement test.
+  'math-9-applied': {name: 'Math 9 Applied', based: 'Math 8 Regular', units: ['e1', 'e2', 'e3', 'e4', 'e5', 'e6', 'e7', 'e8', 'e9', 'e10'], first: 11, later: [],
+    note: 'This is summer practice for students who go from Math 8 Regular to Math 9 Applied. It keeps the skills from Math 8 Regular fresh. There is no placement test for Math 9 Applied.'},
   'math-9-regular': {name: 'Math 9 Regular', based: 'Math 8 Regular', units: ['e1', 'e2', 'e3', 'e4', 'e5', 'e6', 'e7', 'e8', 'e9', 'e10'], first: 11, later: []},
   'math-9-accelerated': {name: 'Math 9 Accelerated', based: 'Math 8 Accelerated', units: ['f1', 'f2', 'f3', 'f4', 'f5', 'f6', 'f7', 'f8', 'f9', 'f10', 'f11'], first: 12, later: []},
+  'math-10-applied': {name: 'Math 10 Applied', based: 'Math 9 Applied', units: ['b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'b7', 'b8', 'b9', 'b10'], first: 11, later: [],
+    note: 'This is summer practice for students who go from Math 9 Applied to Math 10 Applied. It keeps the skills from Math 9 Applied fresh. There is no placement test for Math 10 Applied.'},
   'math-10-regular': {name: 'Math 10 Regular', based: 'Math 9 Regular', units: ['r1', 'r2', 'r3', 'r4', 'r5', 'r6', 'r7', 'r8', 'r9', 'r10'], first: 11,
     later: []},
   'math-10-accelerated': {name: 'Math 10 Accelerated', based: 'Math 9 Accelerated', units: ['u1', 'u2', 'u3', 'u4', 'u5', 'u6', 'u7', 'u8'], first: 9,
@@ -47,7 +52,7 @@ const AP = without(2, 3, 12).concat(19);
 const UNIT0 = {'math-10-accelerated': without(), 'ib-mai-sl': without(8), 'ib-mai-hl': without(), 'ib-maa-sl': without(), 'ib-maa-hl': without(),
   'ap-precalculus': AP, 'ap-calculus': AP, 'ap-statistics': [1, 2, 4, 5, 6, 7, 13, 14, 20]};
 Object.keys(UNIT0).forEach(c => COURSES[c].units.unshift('z0'));
-const CLASSES = ['math-7', 'math-8-regular', 'math-8-accelerated', 'math-9-regular', 'math-9-accelerated', 'math-10-regular', 'math-10-accelerated', 'ap-precalculus',
+const CLASSES = ['math-7', 'math-8-regular', 'math-8-accelerated', 'math-9-applied', 'math-9-regular', 'math-9-accelerated', 'math-10-applied', 'math-10-regular', 'math-10-accelerated', 'ap-precalculus',
   'ap-calculus', 'ap-statistics', 'ib-mai-sl', 'ib-mai-hl', 'ib-maa-sl', 'ib-maa-hl'];
 
 const pagesIn = u => Object.fromEntries(u.pages.map(p => [p.n, p]));
@@ -339,7 +344,7 @@ const HINTS = {
 const hintText = ([name, icon]) => `<span><svg viewBox="0 0 24 24" aria-hidden="true">${icon}</svg>${name}</span>`;
 const hintLabel = h => h ? `<p class="hint">${hintText(HINTS[h])}</p>` : '';
 // High school units where students solve equations or inequalities: one reminder in the top bar covers every question.
-const SOLVING = 'e1 e4 e5 f1 f2 f3 f4 f6 f7 f9 f10 f11 r1 r2 r3 r5 r6 u1 u2 u3 u4 a1 a2 a4 a5 a6 t1 t2 t3 p1 p2 p3'.split(' ');
+const SOLVING = 'b1 b2 b6 b7 b8 e1 e4 e5 f1 f2 f3 f4 f6 f7 f9 f10 f11 r1 r2 r3 r5 r6 u1 u2 u3 u4 a1 a2 a4 a5 a6 t1 t2 t3 p1 p2 p3'.split(' ');
 const TEST = ['Test your answers', '<path d="M20 12a8 8 0 1 1-4-6.9M8.5 11.5l3.5 3.5 9-10"/>'];
 function show(i) {
   S.i = i; S.fig = -1; S.keep = null;

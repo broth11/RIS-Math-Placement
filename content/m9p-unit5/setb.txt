@@ -1,0 +1,261 @@
+@@mcq 1 | Definition
+Which statement about $\overrightarrow{AB}$ is true?
+* It starts at $A$, passes through $B$, and goes on forever :: The first letter is the starting point.
+- It starts at $B$ and passes through $A$ :: That is $\overrightarrow{BA}$. ::: Read the letters in the wrong order.
+- It goes on forever in both directions :: That is the line $\overleftrightarrow{AB}$. ::: Mixed up a ray and a line.
+- It stops at $B$ :: That is the segment $\overline{AB}$. ::: Mixed up a ray and a segment.
+~plan Look at the symbol above the letters. One arrow means that it goes on in one direction only.
+>> [[geo auto 260 80 | arr 0,0 9,0 | dot 0,0 | dot 5,0 | tag 0,0 n A | tag 5,0 n B]] || Draw the ray from its first letter through the second.
+~skip rule: This is the meaning of the symbol.
+~check A light at $A$ that shines toward $B$ goes past $B$, and nothing goes out behind $A$.
+@@mcq 2 | Key idea
+$B$ is between $A$ and $C$. $AB = x + 4$, $BC = 3x$ and $AC = 32$. What is $x$?
+* $7$ :: $(x + 4) + 3x = 32$ gives $4x = 28$.
+- $2$ :: The parts are not said to be equal. ::: Set $AB$ equal to $BC$.
+- $9$ :: The $4$ is subtracted from $32$, not added. ::: Added $4$ to both sides.
+- $14$ :: Here $4x = 28$, not $2x = 28$. ::: Combined $x$ and $3x$ as $2x$.
+~plan Add the two parts and set the sum equal to the whole.
+>> $(x + 4) + 3x = 32$ || Write that the parts make $AC$.
+~rule Segment addition | $AB = x + 4$, $BC = 3x$, $AC = 32$
+>> $4x = 28$, so $x = 7$ || Combine like terms, subtract $4$ and divide by $4$.
+~rule Like terms | $x$ and $3x$
+~check $AB = 11$ and $BC = 21$, and together they make $32$.
+?? (7+4)+3*7==32
+@@mcq 3 | First step
+$M(6, 1)$ is the midpoint of $\overline{RS}$, and $R$ is $(2, 4)$. How do you find $S$?
+* Go right $4$ and down $3$ from $M$ :: This repeats the step from $R$ to $M$.
+- Go right $4$ and down $3$ from $R$ :: That takes you to $M$. ::: Started from the wrong point.
+- Find the midpoint of $R$ and $M$ :: That point is between $R$ and $M$, not at the end. ::: Used the formula with the wrong points.
+- Go left $4$ and up $3$ from $M$ :: That takes you back to $R$. ::: Went in the wrong direction.
+~plan $M$ is in the middle, so the step from $R$ to $M$ is the same as the step from $M$ to $S$.
+>> From $(2, 4)$ to $(6, 1)$: right $4$, down $3$ || Compare the coordinates.
+~rule Midpoint of a segment | the same step twice
+~check It gives $S(10, -2)$. The midpoint of $(2, 4)$ and $(10, -2)$ is $(6, 1)$.
+?? R(2+10,2)==6 and R(4-2,2)==1
+@@take 4 | m9r-unit2 b: m7
+@@mcq 5 | Key idea
+A square has one side from $(0, 0)$ to $(3, 4)$. What is its perimeter?
+
+[[plot -7 7 -2 8.5 | grid | step 1 1 | poly 0,0 3,4 -1,7 -4,3 | tag 0,0 se (0, 0) | tag 3,4 e (3, 4)]]
+* $20$ :: The side is $5$, and a square has four equal sides.
+- $28$ :: The side is not $3 + 4$. ::: Added $3$ and $4$ in place of the distance.
+- $25$ :: This is the area, $5 \times 5$. ::: Mixed up area and perimeter.
+- $5$ :: This is one side only. ::: Stopped after the first step.
+~plan All sides of a square are equal, so one distance is enough.
+>> $\sqrt{3^2 + 4^2} = 5$ || Find the length of the side.
+~rule Distance formula | $(0, 0)$ and $(3, 4)$
+>> $4 \times 5 = 20$ || Add four equal sides.
+~rule Perimeter on a grid | four sides of $5$
+~check The side from $(3, 4)$ to $(-1, 7)$ goes left $4$ and up $3$, so its length is $5$ too.
+?? 3**2+4**2==5**2 and 4*5==20
+@@take 6 | m7-unit7 b: m2
+@@take 7 | m7-unit7 b: m1
+@@mcq 8 | Key idea
+In the figure, which angle makes a pair of corresponding angles with $\angle 4$?
+
+[[plot -6 6 -4.5 4.5 | bare | seg -5,1.8 5,1.1 | seg -5,-1.9 5,-1.1 | seg -2.8,-3.9 2.8,3.9 | name 0.3,1.9 1 | name 1.9,1.8 2 | name 0,0.9 3 | name 1.7,0.7 4 | name -1.8,-1.1 5 | name -0.1,-1 6 | name -2.1,-2.3 7 | name -0.4,-2.2 8]]
+* $\angle 8$ :: Both are below their line, on the right of the transversal.
+- $\angle 6$ :: This is a same-side interior pair. ::: Checked the side but not above or below.
+- $\angle 5$ :: This is an alternate interior pair. ::: Mixed up two names.
+- $\angle 1$ :: These are vertical angles at the same crossing. ::: Looked at one crossing only.
+~plan Corresponding angles have the same position at the two crossings. Describe the position of $\angle 4$ first.
+>> $\angle 4$ is below its line, on the right || Say where it is.
+>> $\angle 8$ is below its line, on the right || Find the same position at the other crossing.
+~rule Names of angle pairs | $\angle 4$ and $\angle 8$
+~check Slide the top crossing down along the transversal. $\angle 4$ lands on $\angle 8$.
+@@take 9 | unit8 b: m7
+@@mcq 10 | Common mistake
+Two same-side interior angles are $(2x)^\circ$ and $(3x + 30)^\circ$. A student sets them equal and finds a negative $x$. What should the student do?
+* Solve $2x + (3x + 30) = 180$ :: Same-side interior angles add to $180^\circ$ when the lines are parallel.
+- Change the sign of the answer :: The equation is wrong, not only the sign. ::: Tried to repair the answer.
+- Solve $2x + (3x + 30) = 90$ :: The total for parallel lines is $180^\circ$. ::: Used the wrong total.
+- Say that the lines can never be parallel :: With $x = 30$ they are. ::: Trusted the wrong equation.
+~plan A negative angle is a sign to check the equation. Which rule goes with this pair?
+>> $2x + (3x + 30) = 180$ || Same-side interior angles need the sum.
+~rule Showing that lines are parallel | same-side interior angles $(2x)^\circ$ and $(3x + 30)^\circ$
+>> $5x = 150$, so $x = 30$ || Combine, subtract $30$ and divide by $5$.
+~check The angles are $60^\circ$ and $120^\circ$, and $60 + 120 = 180$.
+?? 2*30+(3*30+30)==180
+@@frq 1 | On-level | A pyramid
+A pyramid has a square base $ABCD$ and a top $T$.
+
+[[geo auto 260 210 | poly 0,0 5,0 4,5 | seg 5,0 7,1.8 | seg 7,1.8 4,5 | dash 0,0 2,1.8 | dash 2,1.8 7,1.8 | dash 2,1.8 4,5 | tag 0,0 sw A | tag 5,0 s B | tag 7,1.8 e C | tag 2,1.8 se D | tag 4,5 n T]]
+(a) [2] Name the plane of the front face in two ways.
+~plan A plane is named by three points that are not on one line. The front face has three corners.
+>> Plane $ABT$ || Use the three corners of the front face. || A1
+~rule Naming a plane | $A$, $B$ and $T$ are not on one line
+>> Plane $TAB$ || Write the letters in another order. || A1
+~check $C$ and $D$ are at the back, so a name with one of them would be another plane.
+= For example plane $ABT$ and plane $TAB$
+(b) [2] Are $A$, $B$, $C$ and $D$ coplanar? Are $B$, $C$, $D$ and $T$ coplanar? Explain.
+~plan For each set, find a flat surface that holds three of the points. Then check the fourth.
+>> Yes: all four are in the base || The base is flat. || A1
+>> No: $B$, $C$ and $D$ are in the base, but $T$ is above it || Check the fourth point. || R1
+~rule Collinear and coplanar | $T$ is not in the plane of the base
+~check $T$ is the only corner that is not in the base, so any four coplanar corners must be $A$, $B$, $C$ and $D$.
+= Yes; no
+@@frq 2 | On-level | Shops on a street
+Three shops are on a straight street. The bakery, $B$, is between the cafe, $C$, and the drugstore, $D$. $CB = 6x - 5$ and $BD = 4x + 9$, in meters. The cafe is $124$ m from the drugstore.
+(a) [3] Find $x$.
+~plan Draw the street. The bakery cuts the whole distance into two parts.
+>> [[geo auto 320 90 | seg 0,0 10,0 | dot 0,0 | dot 5.4,0 | dot 10,0 | tag 0,0 n C | tag 5.4,0 n B | tag 10,0 n D | side 0,0 5.4,0 6x − 5 | side 5.4,0 10,0 4x + 9]] || Mark the shops and the two parts.
+>> $(6x - 5) + (4x + 9) = 124$ || Write that the parts make $CD$. || M1
+~rule Segment addition | $CB = 6x - 5$, $BD = 4x + 9$, $CD = 124$
+>> $10x + 4 = 124$ || Combine like terms. || M1
+~rule Like terms | $6x$ and $4x$, $-5$ and $9$
+>> $x = 12$ || Subtract $4$, then divide by $10$. || A1
+~check The parts are $67$ m and $57$ m, and together they make $124$ m.
+= $x = 12$
+?? (6*12-5)+(4*12+9)==124
+(b) [2] A bus stop is at the midpoint of $\overline{CD}$. How far is it from the bakery?
+~plan Find the distance from the cafe to the bus stop and to the bakery. Then compare.
+>> The bus stop is $\dfrac{124}{2} = 62$ m from the cafe || Take half of the whole. || M1
+~rule Midpoint of a segment | $CD = 124$
+>> $67 - 62 = 5$ m || The bakery is $6(12) - 5 = 67$ m from the cafe. || A1
+~check From the other end: the bus stop is $62$ m from $D$ and the bakery is $57$ m from $D$, which also differ by $5$ m.
+= $5$ m
+?? 6*12-5-62==5
+@@frq 3 | On-level | Middle of a road
+(a) [2] Find the midpoint of the segment from $(7, -3)$ to $(-2, 9)$.
+~plan Use the mean of each pair of coordinates. A fraction is possible.
+>> $\left(\dfrac{7 + (-2)}{2}, \dfrac{-3 + 9}{2}\right)$ || Substitute the coordinates. || M1
+~rule Midpoint formula | $(7, -3)$ and $(-2, 9)$
+>> $(2.5, 3)$ || Work out each mean. || A1
+~check $2.5$ is $4.5$ from both $7$ and $-2$, and $3$ is $6$ from both $-3$ and $9$.
+= $(2.5, 3)$
+?? R(5,2)*2==5 and R(6,2)==3
+(b) [3] The middle of a straight road is at $(-3, 2)$ on a map. One end is at $(-9, -1)$. Find the other end.
+~plan Let the other end be $(x, y)$ and put everything into the midpoint formula.
+>> $\dfrac{-9 + x}{2} = -3$ and $\dfrac{-1 + y}{2} = 2$ || Write one equation for each coordinate. || M1
+~rule Midpoint formula | $(-9, -1)$, $(x, y)$, midpoint $(-3, 2)$
+>> $x = 3$ || Multiply by $2$, then add $9$. || A1
+>> $y = 5$ || Multiply by $2$, then add $1$. || A1
+~check The step from the first end to the middle is right $6$, up $3$. From $(-3, 2)$ it leads to $(3, 5)$.
+= $(3, 5)$
+?? R(-9+3,2)==-3 and R(-1+5,2)==2
+@@take 4 | m9r-unit2 b: f9
+@@frq 5 | On-level | Three trees
+Three trees are at $P(-5, 0)$, $Q(1, 8)$ and $R(1, -3)$ on a plan in meters.
+
+[[plot -9 7 -5 10 | grid | step 2 2 | poly -5,0 1,8 1,-3 | tag -5,0 nw P | tag 1,8 ne Q | tag 1,-3 se R]]
+(a) [3] Find the lengths $QR$ and $PQ$.
+~plan $\overline{QR}$ is vertical, so count. $\overline{PQ}$ is slanted, so use the formula.
+>> $QR = 8 - (-3) = 11$ m || Subtract the $y$-values. || A1
+>> $PQ = \sqrt{(1 - (-5))^2 + (8 - 0)^2}$ || Substitute $P$ and $Q$. || M1
+~rule Distance formula | $P(-5, 0)$ and $Q(1, 8)$
+>> $PQ = \sqrt{36 + 64} = 10$ m || Square, add, and take the root. || A1
+~check $P$ is $6$ m to the left of $\overline{QR}$, and $6$, $8$ and $10$ make a right triangle.
+= $QR = 11$ m and $PQ = 10$ m
+?? 6**2+8**2==10**2
+(b) [3] A rope goes around all three trees. Find its length to the nearest tenth of a meter.
+~plan One side is still missing. Find it, then add the three sides.
+>> $PR = \sqrt{(1 - (-5))^2 + (-3 - 0)^2} = \sqrt{45}$ || Use $P$ and $R$. || M1
+~rule Distance formula | $P(-5, 0)$ and $R(1, -3)$
+>> $11 + 10 + \sqrt{45}$ || Add the three sides. || M1
+~rule Perimeter on a grid | $11$, $10$ and $\sqrt{45}$
+>> $27.7$ m || Use a calculator, then round. || A1
+~check $\sqrt{45}$ is between $6$ and $7$, so the total is between $27$ and $28$.
+= $27.7$ m
+?? round(float(21+sqrt(45)),1)==27.7
+@@take 6 | m7-unit7 b: f2
+@@take 7 | m7-unit7 b: f1
+@@frq 8 | On-level | Lines in a classroom
+A classroom has the shape of a box. $\overline{AB}$ is along the bottom of the front wall.
+
+[[geo auto 320 190 | poly 0,0 6,0 6,2.8 0,2.8 | seg 6,0 8.2,1.5 | seg 8.2,1.5 8.2,4.3 | seg 8.2,4.3 6,2.8 | seg 8.2,4.3 2.2,4.3 | seg 2.2,4.3 0,2.8 | dash 0,0 2.2,1.5 | dash 2.2,1.5 8.2,1.5 | dash 2.2,1.5 2.2,4.3 | tag 0,0 sw A | tag 6,0 s B | tag 6,2.8 se C | tag 0,2.8 w D | tag 2.2,1.5 nw E | tag 8.2,1.5 e F | tag 8.2,4.3 ne G | tag 2.2,4.3 nw H]]
+(a) [3] Say if each pair of lines is parallel, perpendicular or skew: $AB$ and $HG$; $\; AB$ and $BF$; $\; AB$ and $EH$.
+~plan For each pair, ask if the lines meet. If they do not, ask if they go the same way.
+>> $AB$ and $HG$: parallel || They go the same way and never meet. || A1
+>> $AB$ and $BF$: perpendicular || They meet at $B$ in a square corner of the floor. || A1
+>> $AB$ and $EH$: skew || One goes along the floor and the other goes up at the back. They never meet. || A1
+~rule Parallel, perpendicular and skew | compare each line with $AB$
+~check $A$, $B$, $G$ and $H$ are in one plane, but $A$, $B$, $E$ and $H$ are not.
+= Parallel; perpendicular; skew
+(b) [2] A student says that the floor and the ceiling are "skew planes". Correct the student.
+~plan Think about what "skew" needs, and about two planes that never meet.
+>> The floor and the ceiling are parallel planes || Two planes that never meet are parallel. || A1
+>> The word "skew" is used for lines || Skew lines are not in one plane. || R1
+~rule Parallel, perpendicular and skew | skew lines
+~check The height of the room is the same everywhere, so the floor and the ceiling never get closer.
+= They are parallel planes; only lines can be skew
+@@take 9 | unit8 b: f7
+@@frq 10 | On-level | Checking a frame
+A wooden frame has two rails and a diagonal bar.
+
+[[geo auto 300 180 | seg 0,0 10,0 | seg 0,4 10,4 | seg 2.3,-1.9 7.9,6 | ang 6.482,4 0,4 3.647,0 (7x − 1)° | ang 3.647,0 10,0 6.482,4 (5x + 15)°]]
+(a) [3] Find the value of $x$ that makes the rails parallel.
+~plan Both angles are between the rails, on opposite sides of the bar. They are alternate interior angles.
+>> $7x - 1 = 5x + 15$ || Set the alternate angles equal. || M1
+~rule Showing that lines are parallel | alternate angles $(7x - 1)^\circ$ and $(5x + 15)^\circ$
+>> $2x = 16$ || Subtract $5x$ and add $1$. || M1
+~rule Balancing an equation
+>> $x = 8$ || Divide by $2$. || A1
+~check Both angles are $55^\circ$: $7(8) - 1 = 55$ and $5(8) + 15 = 55$.
+= $x = 8$
+?? 7*8-1==5*8+15==55
+(b) [2] In another frame, the same-side interior angles are $88^\circ$ and $93^\circ$. Are its rails parallel? Explain.
+~plan For this pair the test is the sum.
+>> $88 + 93 = 181$ || Add the two angles. || M1
+~rule Showing that lines are parallel | the sum must be $180^\circ$
+>> No, because the sum is not $180^\circ$ || Compare with $180$. || R1
+~check One of the angles would need to be $1^\circ$ smaller.
+= No, the sum is $181^\circ$
+?? 88+93==181
+@@frq 3,4,5 | Multistage | A walking route
+On a town map, the school is at $S(-6, 2)$, the park is at $P(6, 7)$ and the library is at $L(6, 2)$. One unit is $1$ km.
+
+[[plot -9 9 -2 10 | grid | step 1 1 | poly -6,2 6,7 6,2 | tag -6,2 w S | tag 6,7 n P | tag 6,2 e L]]
+(a) [3] Find the distance from the school to the park.
+~plan $\overline{SP}$ is slanted, so use the distance formula.
+>> $SP = \sqrt{(6 - (-6))^2 + (7 - 2)^2}$ || Substitute $S$ and $P$. || M1
+~rule Distance formula | $S(-6, 2)$ and $P(6, 7)$
+>> $SP = \sqrt{144 + 25} = \sqrt{169}$ || Square and add. || M1
+>> $SP = 13$ km || Take the square root. || A1
+~check The route is longer than the $12$ km across and shorter than $12 + 5 = 17$ km.
+= $13$ km
+?? 12**2+5**2==13**2
+(b) [2] A shelter is halfway between the school and the park. Find its coordinates.
+~plan "Halfway" means the midpoint.
+>> $\left(\dfrac{-6 + 6}{2}, \dfrac{2 + 7}{2}\right)$ || Substitute the coordinates. || M1
+~rule Midpoint formula | $S(-6, 2)$ and $P(6, 7)$
+>> $(0, 4.5)$ || Work out each mean. || A1
+~check The $y$-axis cuts the map in the middle between $S$ and $P$, so $x = 0$ makes sense.
+= $(0, 4.5)$
+?? R(9,2)*2==9
+(c) [2] Nan walks from the school to the park, then to the library, then back to the school. How far does Nan walk?
+~plan The walk goes around the triangle, so add all three sides.
+>> $PL = 7 - 2 = 5$ and $LS = 6 - (-6) = 12$ || Subtract coordinates for the sides on the grid. || M1
+>> $13 + 5 + 12 = 30$ km || Add the three sides. || A1
+~rule Perimeter on a grid | $13$, $5$ and $12$
+~check The sides on the grid make $17$ km, and the slanted side adds $13$ km more.
+= $30$ km
+?? 13+5+12==30
+@@frq 7,9,10 | Multistage | A ladder
+Two steps of a ladder and one side rail are shown.
+
+[[geo auto 280 200 | seg 0,0 9,0 | seg 0,4 9,4 | seg 3.7,-2 5.6,6.2 | ang 5.09,4 0,4 4.163,0 (6x + 5)° | ang 4.163,0 0,0 5.09,4 (7x + 6)° | name 9.5,4 u | name 9.5,0 v]]
+(a) [1] Name this pair of angles.
+~plan Check if the angles are between the steps, and on which side of the rail they are.
+>> Same-side interior angles || Both are between $u$ and $v$, on the left of the rail. || A1
+~rule Names of angle pairs | $(6x + 5)^\circ$ and $(7x + 6)^\circ$
+~check Alternate angles would be on different sides of the rail, and these two are not.
+= Same-side interior angles
+(b) [3] The steps are parallel. Find $x$ and the two angles.
+~plan Parallel lines make same-side interior angles add to $180^\circ$.
+>> $(6x + 5) + (7x + 6) = 180$ || Add the two angles. || M1
+~rule Same-side interior angles | $(6x + 5)^\circ$ and $(7x + 6)^\circ$
+>> $13x = 169$, so $x = 13$ || Combine like terms, subtract $11$ and divide by $13$. || A1
+~rule Like terms | $6x$ and $7x$, $5$ and $6$
+>> $83^\circ$ and $97^\circ$ || Put $x = 13$ into both expressions. || A1
+~check One angle is a little less than $90^\circ$ and the other is the same amount more, so together they make a straight angle.
+= $x = 13$; $\; 83^\circ$ and $97^\circ$
+?? 6*13+5==83 and 7*13+6==97 and 83+97==180
+(c) [2] Find the other three angles at the crossing of the rail and step $u$.
+~plan At one crossing, use a linear pair and vertical angles.
+>> $180^\circ - 83^\circ = 97^\circ$ || The angle beside $83^\circ$ on the same line. || M1
+~rule Linear pair | one angle is $83^\circ$
+>> $97^\circ$, $83^\circ$ and $97^\circ$ || The other two are opposite these angles. || A1
+~rule Vertical angles | $83^\circ$ and $97^\circ$
+~check All four angles make a full turn: $83 + 97 + 83 + 97 = 360$.
+= $97^\circ$, $83^\circ$ and $97^\circ$
+?? 83+97+83+97==360
