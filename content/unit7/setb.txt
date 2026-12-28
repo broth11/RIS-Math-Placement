@@ -1,0 +1,141 @@
+@@take 1 | m9r-unit10 b: m1
+@@take 2 | m9r-unit10 b: m2
+@@take 3 | m9r-unit10 b: m3
+@@take 4 | m9r-unit10 b: m4
+@@take 5 | m9r-unit10 b: m5
+@@take 6 | m9r-unit10 b: m6
+@@take 7 | m9r-unit10 b: m7
+@@take 8 | m9r-unit10 b: m8
+@@mcq 9 | Conclusion
+In a right triangle, a leg of $6$ cm is next to a part of $4$ cm of the hypotenuse, which is cut by the altitude. How long is the hypotenuse?
+
+[[geo auto | poly 0,0 9,0 4,4.472 | seg 4,0 4,4.472 | rt 4,4.472 0,0 9,0 | rt 4,0 4,4.472 9,0 | side 4,0 0,0 4 cm | side 0,0 4,4.472 6 cm]]
+* $9$ cm :: $6^2 = 4 \times 9$.
+- $5$ cm :: This is the other part of the hypotenuse. ::: Stopped at the second part.
+- $10$ cm :: The leg and the part do not lie on one line. ::: Added the lengths.
+- $13$ cm :: This takes $\dfrac{6^2}{4} = 9$ as the second part and adds $4$. ::: Mixed up the hypotenuse and its part.
+~plan The leg squared is the hypotenuse times the part next to the leg.
+>> $36 = 4 \times \text{hypotenuse}$ || Square the leg.
+~rule Leg and its part of the hypotenuse | leg $6$, part $4$
+>> hypotenuse $= 36 \div 4 = 9$ cm || Divide by $4$.
+~check The altitude is $\sqrt{6^2 - 4^2} = \sqrt{20}$, and the parts $4$ and $5$ also have the product $20$.
+?? 36-16==4*5
+@@take 10 | m10r-unit6 b: m3
+@@take 11 | m10r-unit6 b: m2
+@@take 12 | m10r-unit6 b: m1
+@@mcq 13 | Common mistake
+A regular pentagon is drawn inside a circle of radius $10$ cm. A student says that its area is $\dfrac12 \times 5 \times 10 \times 10 = 250$ cm$^2$. What is missing?
+
+[[geo auto 220 220 | circ 0,0 10 | poly 0,10 -9.51,3.09 -5.88,-8.09 5.88,-8.09 9.51,3.09 | dash 0,0 5.88,-8.09 | dash 0,0 -5.88,-8.09 | ang 0,0 -5.88,-8.09 5.88,-8.09 72° | dot 0,0]]
+* The factor $\sin 72^\circ$, so the area is $238$ cm$^2$ :: The two sides of $10$ cm do not meet at a right angle.
+- The factor $\sin 108^\circ \times 2$, so the area is $476$ cm$^2$ :: This is more than the area of the circle. ::: Doubled the area.
+- The factor $\cos 72^\circ$, so the area is $77.3$ cm$^2$ :: The height of a triangle comes from the sine here. ::: Chose the wrong ratio.
+- Nothing is missing :: This would be right only for angles of $90^\circ$ at the center. ::: Used the legs of a right triangle.
+~plan Each of the five triangles has two sides of $10$ cm. Look at the angle between them.
+>> $360^\circ \div 5 = 72^\circ$ || The angle at the center.
+~rule Central angle of a regular polygon | $n = 5$
+>> $5 \times \dfrac12 (10)(10)\sin 72^\circ = 238$ cm$^2$ || Five triangles.
+~rule Area of a regular polygon | $n = 5$, $r = 10$
+~check The circle has area $314$ cm$^2$, so the pentagon fills about three quarters of it.
+?? near(250*sin(rad(72)),237.8) and near(238/314,0.758)
+@@take 14 | m10r-unit6 b: m5
+@@take 1 | m9r-unit10 b: f1
+@@take 2 | m9r-unit10 b: f2
+@@take 3 | m9r-unit10 b: f3
+@@take 4 | m9r-unit10 b: f4
+@@take 5 | m9r-unit10 b: f5
+@@take 6 | m9r-unit10 b: f6
+@@take 7 | m9r-unit10 b: f7
+@@take 8 | m9r-unit10 b: f8
+@@frq 9 | On-level | From the legs to the altitude
+A right triangle has legs of $10$ cm and $24$ cm. The altitude from the right angle meets the hypotenuse at $D$.
+
+[[geo auto | poly 0,0 26,0 3.846,9.231 | seg 3.846,0 3.846,9.231 | rt 3.846,9.231 0,0 26,0 | rt 3.846,0 3.846,9.231 26,0 | side 0,0 3.846,9.231 10 cm | side 3.846,9.231 26,0 24 cm | tag 3.846,0 s D]]
+(a) [1] Find the hypotenuse.
+~plan Both legs are known.
+>> $\sqrt{10^2 + 24^2} = 26$ cm || The square root of $676$. || A1
+~rule Pythagorean theorem | legs $10$ and $24$
+~check $5$, $12$, $13$ is a well-known right triangle, and this one is twice as large.
+= $26$ cm
+?? 100+576==26**2
+(b) [2] Find the altitude. Use the area of the triangle in two ways.
+~plan The legs are a base and a height. The hypotenuse and the altitude are another base and height.
+>> [[geo auto | poly 0,0 26,0 3.846,9.231 | seg 3.846,0 3.846,9.231 | rt 3.846,9.231 0,0 26,0 | rt 3.846,0 3.846,9.231 26,0 | side 0,0 3.846,9.231 10 | side 3.846,9.231 26,0 24 | side 3.846,0 0,0 p | tag 3.846,4 e h | dim 26,-3.4 0,-3.4 26]] || Mark the altitude $h$ and the part $p$ next to the shorter leg.
+>> $\dfrac12 (10)(24) = \dfrac12 (26)h$ || Let $h$ be the altitude. || M1
+~rule Area of a triangle | base $10$, height $24$, or base $26$, height $h$
+>> $h = \dfrac{240}{26} = 9.23$ cm || Multiply by $2$ and divide by $26$. || A1
+~check The altitude is shorter than both legs: $9.23 < 10$.
+= $9.23$ cm
+?? near(R(240,26),9.23)
+(c) [2] Find the two parts of the hypotenuse, to $3$ significant figures.
+~plan Use the shorter leg to find the part next to it. The rest is the other part.
+>> $10^2 = 26p$, so $p = \dfrac{100}{26} = 3.85$ cm || Let $p$ be the part next to the leg of $10$ cm. || M1
+~rule Leg and its part of the hypotenuse | leg $10$, hypotenuse $26$
+>> $26 - 3.846\ldots = 22.2$ cm || Subtract from the hypotenuse. || A1
+~check Their product should be the altitude squared: $3.846 \times 22.15 = 85.2 = 9.23^2$.
+= $3.85$ cm and $22.2$ cm
+?? near(R(100,26)*R(576,26),85.2) and near(9.23**2,85.2)
+@@take 10 | m10r-unit6 b: f3
+@@take 11 | m10r-unit6 b: f2
+@@frq 12 | On-level | Two angles, one area
+In triangle $ABC$, $AB = 14$ cm, $AC = 9$ cm and $\angle A = 35^\circ$.
+
+[[geo auto | poly 0,0 14,0 7.372,5.162 | side 14,0 0,0 14 cm | side 0,0 7.372,5.162 9 cm | ang 0,0 14,0 7.372,5.162 35° | tag 0,0 w A | tag 14,0 e B | tag 7.372,5.162 n C]]
+(a) [2] Find the area of the triangle.
+~plan Two sides and the angle between them are given.
+>> $\dfrac12 (14)(9)\sin 35^\circ$ || Put in the values. || M1
+~rule Area from two sides and an angle | $a = 14$, $b = 9$, angle $35^\circ$
+>> $36.1$ cm$^2$ || Use degree mode. || A1
+~check With a right angle at $A$ the area would be $63$, and $36.1$ is less.
+= $36.1$ cm$^2$
+?? near(63*sin(rad(35)),36.1)
+(b) [2] Another triangle also has sides of $14$ cm and $9$ cm and the same area. Its angle is obtuse. Find this angle and give a reason.
+~plan The area depends on the sine. Look for an obtuse angle with the same sine.
+>> $\sin\theta = \sin 35^\circ$ || The two sides are the same, so the sines must be equal. || R1
+~rule Supplementary sine and cosine | $\theta = 180^\circ - 35^\circ$
+>> $\theta = 145^\circ$ || Subtract from $180^\circ$. || A1
+~check $\dfrac12 (14)(9)\sin 145^\circ = 36.1$ too.
+= $145^\circ$
+?? near(63*sin(rad(145)),36.1)
+(c) [2] A third triangle has sides of $x$ cm and $2x$ cm with an angle of $30^\circ$ between them. Its area is $50$ cm$^2$. Find $x$.
+~plan Write the area with $x$ and solve.
+>> $\dfrac12 (x)(2x)\sin 30^\circ = 50$ || $\sin 30^\circ = \dfrac12$. || M1
+~rule Area from two sides and an angle | $a = x$, $b = 2x$, angle $30^\circ$
+>> $\dfrac{x^2}{2} = 50$, so $x = 10$ || Multiply by $2$ and take the positive root. || A1
+~check $\dfrac12 (10)(20)\left(\dfrac12\right) = 50$.
+= $x = 10$
+?? R(1,2)*10*20*R(1,2)==50
+@@take 13 | m10r-unit6 b: f1
+@@frq 14 | On-level | How close is the road?
+A straight road joins the towns $Q$ and $R$. A farm is at $P$, with $PQ = 8$ km, $PR = 5$ km and $\angle QPR = 62^\circ$.
+
+[[geo auto | poly 0,0 8,0 2.347,4.415 | side 8,0 0,0 8 km | side 0,0 2.347,4.415 5 km | ang 0,0 8,0 2.347,4.415 62° | tag 0,0 w P | tag 8,0 e Q | tag 2.347,4.415 n R]]
+(a) [2] Find the length of the road.
+~plan You know two sides and the angle between them. The road faces this angle.
+>> $QR^2 = 8^2 + 5^2 - 2(8)(5)\cos 62^\circ$ || Put in the values. || M1
+~rule Law of cosines | $a = 8$, $b = 5$, $C = 62^\circ$
+>> $QR = \sqrt{51.44\ldots} = 7.17$ km || Take the square root. || A1
+~check For a right angle at $P$ the road would be $9.43$ km. The angle is smaller, so the road is shorter.
+= $7.17$ km
+?? near(sqrt(89-80*cos(rad(62))),7.172)
+(b) [2] Find $\angle PQR$.
+~plan Now one side and the angle that faces it are known.
+>> $\dfrac{\sin Q}{5} = \dfrac{\sin 62^\circ}{7.172\ldots}$ || $PR = 5$ faces the angle at $Q$. || M1
+~rule Law of sines | $7.172\ldots$ faces $62^\circ$
+>> $Q = 38.0^\circ$ || Multiply by $5$ and use the inverse of sine. || A1
+~check The other angle is $80.0^\circ$ and faces the longest side, $8$ km.
+= $38.0^\circ$
+?? near(deg(asin(5*sin(rad(62))/7.1722)),37.99)
+(c) [3] Find the shortest distance from the farm to the road.
+~plan The shortest distance meets the road at a right angle. It is the height of the triangle on the base $QR$.
+>> [[geo auto | poly 0,0 8,0 2.347,4.415 | dash 0,0 3.031,3.881 | rt 3.031,3.881 0,0 8,0 | tag 1.75,1.7 se d | tag 0,0 w P | tag 8,0 e Q | tag 2.347,4.415 n R | ang 8,0 2.347,4.415 0,0 38° | side 8,0 0,0 8 km]] || The dashed line and part of the road make a right triangle with $PQ$.
+>> $\sin 37.99\ldots^\circ = \dfrac{d}{8}$ || Let $d$ be the shortest distance. || M1
+~rule Sine ratio | opposite $d$, hypotenuse $8$
+>> $d = 8\sin 37.99\ldots^\circ$ || Multiply by $8$. || M1
+>> $d = 4.92$ km || Use the unrounded angle. || A1
+~check The area is $\dfrac12 (8)(5)\sin 62^\circ = 17.66$, and $\dfrac{2 \times 17.66}{7.172} = 4.92$.
+= $4.92$ km
+?? near(8*5*sin(rad(62))/7.1722,4.924)
+@@take 10,11,12 | m10r-unit6 b: f7
+@@take 11,12,14 | m10r-unit6 b: f8
+@@take 4,6,7 | m9r-unit10 b: f11

@@ -211,6 +211,9 @@ Isosceles triangle altitude | the altitude to the base bisects the base and the 
 Rhombus diagonals | the diagonals of a rhombus bisect each other at right angles | All four sides are equal, so each diagonal is a line of symmetry of the rhombus.
 Central angle of a regular polygon | central angle $= \dfrac{360^\circ}{n}$ | The $n$ equal triangles meet at the center, and together their angles there make one full turn.
 Area of a triangle | $A = \dfrac12 bh$ | A triangle is half of a rectangle with the same base and height.
+Altitude to the hypotenuse | $h^2 = pq$, where $h$ is the altitude and $p$, $q$ are the two parts of the hypotenuse | The altitude makes two similar triangles, so $\dfrac{p}{h} = \dfrac{h}{q}$.
+Leg and its part of the hypotenuse | $(\text{leg})^2 = (\text{hypotenuse}) \times (\text{part next to the leg})$ | The small triangle with this leg is similar to the whole triangle, so the ratio of the leg to the hypotenuse is the same as the ratio of the part to the leg.
+Area of a regular polygon | $n$ equal triangles: $A = n \times \dfrac12 r^2 \sin\dfrac{360^\circ}{n}$, or $A = \dfrac12 \times \text{perimeter} \times \text{apothem}$ | Lines from the center to the corners cut the polygon into equal isosceles triangles. The apothem is the height of each one.
 Angle-angle similarity | two pairs of equal angles make two triangles similar | The third angles must then be equal too, so one triangle is an enlargement of the other.
 Back bearing | back bearing $=$ bearing $\pm 180^\circ$ | Turning round is half a turn, and north points the same way at both ends.
 

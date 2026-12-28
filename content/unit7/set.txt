@@ -1,0 +1,148 @@
+@@take 1 | m9r-unit10 a: m1
+@@take 2 | m9r-unit10 a: m2
+@@take 3 | m9r-unit10 a: m3
+@@take 4 | m9r-unit10 a: m4
+@@take 5 | m9r-unit10 a: m5
+@@take 6 | m9r-unit10 a: m6
+@@take 7 | m9r-unit10 a: m7
+@@take 8 | m9r-unit10 a: m8
+@@mcq 9 | Key idea
+The hypotenuse of a right triangle is $12$ cm. The altitude from the right angle cuts it into two parts, and the shorter part is $3$ cm. How long is the shorter leg?
+
+[[geo auto | poly 0,0 12,0 3,5.196 | seg 3,0 3,5.196 | rt 3,5.196 0,0 12,0 | rt 3,0 3,5.196 12,0 | side 3,0 0,0 3 cm | dim 12,-1.6 0,-1.6 12 cm | side 0,0 3,5.196 ?]]
+* $6$ cm :: $\text{leg}^2 = 12 \times 3 = 36$.
+- $3\sqrt3$ cm :: This is the altitude, $\sqrt{3 \times 9}$. ::: Found the altitude.
+- $6\sqrt3$ cm :: This is the longer leg, $\sqrt{12 \times 9}$. ::: Used the wrong part.
+- $4$ cm :: The hypotenuse is not divided by the part. ::: Divided in place of multiplying.
+~plan The leg belongs to a small triangle and to the whole triangle. These are similar.
+>> $\text{leg}^2 = 12 \times 3 = 36$ || The whole hypotenuse times the part next to the leg.
+~rule Leg and its part of the hypotenuse | hypotenuse $12$, part $3$
+>> leg $= 6$ cm || Take the square root.
+~check The leg is half of the hypotenuse, so this is a $30$-$60$-$90$ triangle, and half of $6$ is the part $3$.
+?? 12*3==36
+@@take 10 | m10r-unit6 a: m3
+@@take 11 | m10r-unit6 a: m2
+@@take 12 | m10r-unit6 a: m1
+@@mcq 13 | First step
+A regular polygon has $9$ sides. Lines are drawn from its center to all of its corners. What are the angles of each triangle?
+* $40^\circ$, $70^\circ$, $70^\circ$ :: $360^\circ \div 9 = 40^\circ$ at the center.
+- $60^\circ$, $60^\circ$, $60^\circ$ :: This is true only for a hexagon. ::: Assumed equilateral triangles.
+- $20^\circ$, $80^\circ$, $80^\circ$ :: $20^\circ$ is half of the angle at the center. ::: Used the right triangle.
+- $140^\circ$, $20^\circ$, $20^\circ$ :: $140^\circ$ is an angle of the polygon. ::: Put the interior angle at the center.
+~plan The nine angles at the center are equal and make a full turn.
+>> $360^\circ \div 9 = 40^\circ$ || The angle at the center.
+~rule Central angle of a regular polygon | $n = 9$
+>> $(180^\circ - 40^\circ) \div 2 = 70^\circ$ || The other two angles are equal.
+~rule Angle sum of a triangle | $40^\circ$ and two equal angles
+~check Two of the $70^\circ$ angles meet at each corner of the polygon, and $140^\circ$ is its interior angle.
+?? 360/9==40 and (180-40)/2==70
+@@take 14 | m10r-unit6 a: m5
+@@take 1 | m9r-unit10 a: f1
+@@take 2 | m9r-unit10 a: f2
+@@take 3 | m9r-unit10 a: f3
+@@take 4 | m9r-unit10 a: f4
+@@take 5 | m9r-unit10 a: f5
+@@take 6 | m9r-unit10 a: f6
+@@take 7 | m9r-unit10 a: f7
+@@take 8 | m9r-unit10 a: f8
+@@frq 9 | On-level | A support under a roof
+A roof has a right angle at the top, $T$. A vertical support $TM$ meets the base $LR$ at $M$, with $LM = 5$ m and $MR = 15$ m.
+
+[[geo auto | poly 0,0 20,0 5,8.66 | seg 5,0 5,8.66 | rt 5,8.66 0,0 20,0 | rt 5,0 5,8.66 20,0 | side 5,0 0,0 5 m | side 20,0 5,0 15 m | tag 0,0 w L | tag 20,0 e R | tag 5,8.66 n T | tag 5,-1.4 s M]]
+(a) [2] Find the exact length of the support.
+~plan The support is the altitude to the hypotenuse.
+>> $TM^2 = 5 \times 15 = 75$ || Multiply the two parts. || M1
+~rule Altitude to the hypotenuse | $p = 5$, $q = 15$
+>> $TM = 5\sqrt3$ m || $75 = 25 \times 3$. || A1
+~check The two small triangles have the same ratio of legs: $5 \div 8.66$ and $8.66 \div 15$ are both $0.577$.
+= $5\sqrt3$ m
+?? near(5/8.66,8.66/15,0.001)
+(b) [2] Find the length of the shorter side of the roof, $LT$.
+~plan $LT$ is the leg next to the part of $5$ m.
+>> $LT^2 = 20 \times 5 = 100$ || The hypotenuse is $5 + 15 = 20$ m. || M1
+~rule Leg and its part of the hypotenuse | hypotenuse $20$, part $5$
+>> $LT = 10$ m || Take the square root. || A1
+~check The Pythagorean theorem in triangle $LMT$ agrees: $5^2 + (5\sqrt3)^2 = 25 + 75 = 100$.
+= $10$ m
+?? 25+75==100
+(c) [2] Write down the angle at $L$, and explain how you know it without a calculator.
+~plan Compare the sides of triangle $LMT$ with the special triangles.
+>> The sides are $5$, $5\sqrt3$ and $10$ || They are $k$, $k\sqrt3$ and $2k$ with $k = 5$. || R1
+~rule 30-60-90 triangle | $k = 5$
+>> $60^\circ$ || The angle at $L$ faces $5\sqrt3$. || A1
+~check $\cos L = \dfrac{5}{10} = \dfrac12$, and $\cos 60^\circ = \dfrac12$.
+= $60^\circ$
+?? near(cos(rad(60)),0.5)
+@@take 10 | m10r-unit6 a: f3
+@@take 11 | m10r-unit6 a: f2
+@@take 12 | m10r-unit6 a: f1
+@@frq 13 | On-level | A swimming pool with twelve sides
+A pool has the shape of a regular polygon with $12$ sides of $3$ m.
+
+[[geo auto 230 230 | poly 5.6,1.5 4.1,4.1 1.5,5.6 -1.5,5.6 -4.1,4.1 -5.6,1.5 -5.6,-1.5 -4.1,-4.1 -1.5,-5.6 1.5,-5.6 4.1,-4.1 5.6,-1.5 | side 1.5,-5.6 -1.5,-5.6 3 m]]
+(a) [3] Find the apothem, the distance from the center to the middle of a side.
+~plan Cut one of the twelve triangles into two right triangles.
+>> $360^\circ \div 12 = 30^\circ$, and half of it is $15^\circ$ || The angle at the center of the right triangle. || A1
+~rule Central angle of a regular polygon | $n = 12$
+>> [[geo auto 200 250 | poly -1.5,-5.6 1.5,-5.6 0,0 | dash 0,0 0,-5.6 | rt 0,-5.6 1.5,-5.6 0,0 | side 1.5,-5.6 0,-5.6 1.5 m | tag 0,-3.8 w a]] || Let $a$ be the apothem. Half of a side is $1.5$ m.
+>> $\tan 15^\circ = \dfrac{1.5}{a}$ || Half of the side is opposite the angle. || M1
+~rule Tangent ratio | opposite $1.5$, adjacent $a$
+>> $a = \dfrac{1.5}{\tan 15^\circ} = 5.60$ m || Swap $a$ and $\tan 15^\circ$. || A1
+~check The pool is then $11.2$ m wide. A circle of this width has length $35.2$ m, close to the perimeter of $36$ m.
+= $5.60$ m
+?? near(1.5/tan(rad(15)),5.598)
+(b) [2] Find the area of the pool.
+~plan Use the perimeter and the apothem.
+>> $\dfrac12 \times 36 \times 5.598\ldots$ || The perimeter is $12 \times 3 = 36$ m. || M1
+~rule Area of a regular polygon | perimeter $36$, apothem $5.598\ldots$
+>> $101$ m$^2$ || Use the unrounded apothem. || A1
+~check A circle with radius $5.6$ m has area $98.5$ m$^2$. It fits just inside the pool.
+= $101$ m$^2$
+?? near(18*1.5/tan(rad(15)),100.8)
+(c) [1] A cover costs $850$ baht per square meter. Find the cost to $3$ significant figures.
+~plan Multiply the unrounded area by the price of one square meter.
+>> $100.76\ldots \times 850 = 85\,700$ baht || Round only at the end. || A1
+~skip rule: a rate times an area
+~check $100 \times 850 = 85\,000$, a little less.
+= $85\,700$ baht
+?? near(850*18*1.5/tan(rad(15)),85651,0.001)
+@@take 14 | m10r-unit6 a: f5
+@@take 10,11,12 | m10r-unit6 a: f7
+@@take 4,6,7 | m9r-unit10 a: f11
+@@frq 2,11,12,13 | Multistage | A triangle inside a hexagon
+$ABCDEF$ is a regular hexagon with sides of $8$ cm.
+
+[[geo auto 240 220 | poly -4,-6.93 4,-6.93 8,0 4,6.93 -4,6.93 -8,0 | poly -4,-6.93 8,0 -4,6.93 | tag -4,-6.93 sw A | tag 4,-6.93 se B | tag 8,0 e C | tag 4,6.93 ne D | tag -4,6.93 nw E | tag -8,0 w F | side 4,-6.93 -4,-6.93 8 cm]]
+(a) [1] Show that $\angle ABC = 120^\circ$.
+~plan Two angles of the equilateral triangles around the center meet at each corner.
+>> $60^\circ + 60^\circ = 120^\circ$ || The six triangles around the center are equilateral. || A1
+~rule Central angle of a regular polygon | $360^\circ \div 6 = 60^\circ$
+~check The angles of a hexagon add to $4 \times 180^\circ = 720^\circ$, and $720^\circ \div 6 = 120^\circ$.
+= $120^\circ$
+?? 720/6==120
+(b) [3] Find $AC$ in exact form.
+~plan In triangle $ABC$ you know two sides and the angle between them.
+>> $AC^2 = 8^2 + 8^2 - 2(8)(8)\cos 120^\circ$ || $AB = BC = 8$. || M1
+~rule Law of cosines | $a = b = 8$, $C = 120^\circ$
+>> $AC^2 = 128 + 64 = 192$ || $\cos 120^\circ = -\dfrac12$. || A1
+>> $AC = 8\sqrt3$ cm || $192 = 64 \times 3$. || A1
+~check The altitude from $B$ makes two $30$-$60$-$90$ triangles with hypotenuse $8$ and longer leg $4\sqrt3$, and $AC$ is two of them.
+= $8\sqrt3$ cm
+?? 64*3==192
+(c) [3] Triangle $ACE$ is equilateral. Find its area in exact form.
+~plan All its sides are equal to $AC$ and all its angles are $60^\circ$.
+>> $\dfrac12 (8\sqrt3)(8\sqrt3)\sin 60^\circ$ || Two sides and the angle between them. || M1
+~rule Area from two sides and an angle | $8\sqrt3$, $8\sqrt3$ and $60^\circ$
+>> $= \dfrac12 \times 192 \times \dfrac{\sqrt3}{2}$ || Use the exact sine. || M1
+>> $= 48\sqrt3$ cm$^2$ || Multiply. || A1
+~check Its height is $12$ cm, from $x = -4$ to $x = 8$ in the diagram, and $\dfrac12 \times 8\sqrt3 \times 12 = 48\sqrt3$.
+= $48\sqrt3$ cm$^2$
+?? near(0.5*192*sin(rad(60)),83.14) and near(48*sqrt(3),83.14)
+(d) [2] What fraction of the hexagon does triangle $ACE$ cover?
+~plan Find the area of the hexagon from its six triangles.
+>> $6 \times \dfrac12 (8)(8)\sin 60^\circ = 96\sqrt3$ || The whole hexagon. || M1
+~rule Area of a regular polygon | $n = 6$, $r = 8$
+>> $\dfrac{48\sqrt3}{96\sqrt3} = \dfrac12$ || Divide the areas. || A1
+~check Each of the three triangles outside $ACE$ has area $\dfrac12 (8)(8)\sin 120^\circ = 16\sqrt3$, and three of them make $48\sqrt3$, the other half.
+= $\dfrac12$
+?? 3*16==48 and R(48,96)==R(1,2)

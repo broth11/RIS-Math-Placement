@@ -1,0 +1,346 @@
+@@page 1 | The Pythagorean theorem and its converse | 7.01 | | Right triangles | C
+Find a side of a right triangle, and decide if a triangle is acute, right or obtuse.
+@@take m9r-unit10 1: m3
+@@take m10r-unit4 10: m1 m2 m4
+@@take m9r-unit10 1: f1
+@@take m10r-unit4 10: f2 f3
+
+@@page 2 | Special right triangles and exact values | 7.02 | 1 | Right triangles | NC
+Use the sides of $45^\circ$-$45^\circ$-$90^\circ$ and $30^\circ$-$60^\circ$-$90^\circ$ triangles to write exact lengths and ratios.
+@@take m9r-unit10 2: m1 m2 m3 m4 f1 f2 f3
+
+@@page 3 | Sine, cosine and tangent, and one ratio from another | 7.03, N7.17 | 1 | Ratios | NC
+Write the three ratios of an acute angle, and use one of them to find the others.
+@@take m9r-unit10 3: m1 m2 m3 m4 f1 f2 f3
+
+@@page 4 | Slope and the angle of a line | 7.04 | 3,u3.1 | Ratios | C
+Go between the slope of a line and its angle with the $x$-axis, and find the angle between two lines.
+@@take m9r-unit10 4: m1 m2 m3 m4 f1 f2
+@@frq Advanced | The angle between two lines
+The lines $y = 3x$ and $y = \dfrac12 x + 5$ meet at $P$.
+
+[[plot -1 8 -1 10 | grid | line 3,0 | line 0.5,5 | pt 2,6 se P]]
+(a) [2] Find the angle that each line makes with the $x$-axis.
+~plan Read each slope from its equation. It is the tangent of the angle.
+>> $\tan^{-1}(3) = 71.6^\circ$ || The slope of the first line is $3$. || A1
+~rule Slope and angle of a line | $m = 3$
+>> $\tan^{-1}\left(\dfrac12\right) = 26.6^\circ$ || The slope of the second line is $\dfrac12$. || A1
+~check The steeper line has the larger angle.
+= $71.6^\circ$ and $26.6^\circ$
+?? near(deg(atan(3)),71.57) and near(deg(atan(0.5)),26.57)
+(b) [2] Find the acute angle between the two lines.
+~plan Draw a horizontal line through $P$. Both angles from (a) start there.
+>> [[geo auto 260 230 | seg -1,0 7,0 | seg 0,0 2,6 | seg 0,0 6,3 | ang 0,0 6,3 2,6 ? | tag 0,0 sw P]] || The angle between the lines is the difference of the two angles.
+>> $71.57^\circ - 26.57^\circ$ || Use unrounded values. || M1
+>> $45.0^\circ$ || Subtract. || A1
+~skip rule: the difference of two angles from the same line
+~check With the calculator, $\tan^{-1}(3) - \tan^{-1}(0.5)$ shows $45$.
+= $45.0^\circ$
+?? near(deg(atan(3)-atan(0.5)),45)
+(c) [3] A third line goes through $P(2, 6)$ and cuts the angle in (b) in half. Find its equation.
+~plan This line is halfway between the other two, so its angle with the $x$-axis is the mean of their angles.
+>> $\dfrac{71.57^\circ + 26.57^\circ}{2} = 49.07^\circ$ || Take the middle of the two angles. || M1
+>> $\tan 49.07^\circ = 1.153$ || Turn the angle into a slope. || M1
+~rule Slope and angle of a line | $\theta = 49.07^\circ$
+>> $y - 6 = 1.15(x - 2)$ || Use the slope and $P$. || A1
+~rule Point-slope form | $(2, 6)$, slope $1.15$
+~check The slope $1.15$ is between $\dfrac12$ and $3$, but it is not their mean, $1.75$, because slopes do not grow evenly with the angle.
+= $y - 6 = 1.15(x - 2)$
+?? near(tan((atan(3)+atan(0.5))/2),1.153)
+
+@@page 5 | Missing sides of right triangles | 7.05 | 3 | Sides and angles | C
+Choose sine, cosine or tangent from the sides you know and want, then find a side.
+@@take m9r-unit10 5: m1 m2 m3 m4 f1 f2 f3
+
+@@page 6 | Missing angles of right triangles | 7.06 | 5 | Sides and angles | C
+Use an inverse ratio to find an angle, and find all the sides and angles of a right triangle.
+@@take m9r-unit10 6: m1 m2 m3 m4 f1 f2 f3
+
+@@page 7 | Elevation and depression | 7.11, 7.12 | 5,6 | Applications | C
+Draw the triangle in a real situation, mark the angle from the horizontal and solve.
+@@take m9r-unit10 7: m1 m2 m3 m4 f1 f2 f3
+
+@@page 8 | Two or more right triangles | 7.07 | 7 | Applications | C
+Split a figure into right triangles, find a side that they share, and use it in the next triangle.
+@@take m9r-unit10 8: m1 m2 m3 m4 f1 f2 f3
+
+@@page 9 | The altitude to the hypotenuse | N7.16 | 2,8 | Right triangles | C
+Use the similar triangles that appear when the altitude is drawn from the right angle.
+@@take m10r-unit4 6: m3
+@@mcq First step
+The altitude from the right angle cuts the hypotenuse into parts of $4$ and $9$. Which proportion gives the altitude $h$?
+
+[[geo auto | poly 0,0 13,0 4,6 | seg 4,0 4,6 | rt 4,6 0,0 13,0 | rt 4,0 4,6 13,0 | side 4,0 0,0 4 | side 13,0 4,0 9 | tag 4,2.6 e h]]
+* $\dfrac{4}{h} = \dfrac{h}{9}$ :: The altitude is a side of both small triangles.
+- $\dfrac{4}{h} = \dfrac{9}{h}$ :: This would mean $4 = 9$. ::: Matched the sides in the wrong order.
+- $\dfrac{4}{9} = \dfrac{h}{13}$ :: $h$ is not a part of the hypotenuse. ::: Used the whole hypotenuse for a small triangle.
+- $h = 4 + 9$ :: This is the hypotenuse. ::: Added the parts.
+~plan Both small triangles are similar. In the left one, $h$ is the longer leg. In the right one, it is the shorter leg.
+>> $\dfrac{\text{shorter leg}}{\text{longer leg}}$: $\dfrac4h$ on the left, $\dfrac h9$ on the right || Write the same ratio for both triangles.
+>> $h^2 = 36$, so $h = 6$ || Cross multiply.
+~rule Altitude to the hypotenuse | $p = 4$, $q = 9$
+~check The two ratios are $\dfrac46$ and $\dfrac69$, and both are $\dfrac23$.
+?? R(4,6)==R(6,9)
+@@mcq Common mistake
+The altitude to the hypotenuse cuts it into parts of $4$ and $12$. A student says that the altitude is $8$, halfway between $4$ and $12$. What is the altitude?
+* $4\sqrt3$ :: $h^2 = 4 \times 12 = 48$.
+- $8$ :: $8$ is the mean of the parts, and it is only correct when they are equal. ::: Added and halved in place of multiplying.
+- $48$ :: This is $h^2$. ::: Did not take the square root.
+- $16$ :: This is the hypotenuse. ::: Added the parts.
+~plan The altitude comes from a product, not from a sum.
+>> $h^2 = 4 \times 12 = 48$ || Multiply the two parts.
+~rule Altitude to the hypotenuse | $p = 4$, $q = 12$
+>> $h = \sqrt{48} = 4\sqrt3$ || Take the root and simplify.
+~check $4\sqrt3 \approx 6.93$, between the parts $4$ and $12$, and less than half of the hypotenuse.
+?? near(4*sqrt(3),6.93)
+@@mcq Conclusion
+The altitude from the right angle cuts the hypotenuse into two **equal** parts. What are the acute angles of the triangle?
+* $45^\circ$ and $45^\circ$ :: The two small triangles are congruent, so the legs are equal.
+- $30^\circ$ and $60^\circ$ :: Then one part would be three times the other. ::: Used the other special triangle.
+- You cannot tell without a length :: The shape does not depend on the size. ::: Looked for a length.
+- $60^\circ$ and $60^\circ$ :: With the right angle this is more than $180^\circ$. ::: Forgot the right angle.
+~plan Use $h^2 = pq$ with $p = q$.
+>> $h^2 = p \times p$, so $h = p$ || The altitude is as long as each part.
+~rule Altitude to the hypotenuse | $q = p$
+>> Each small right triangle has two equal legs, so its acute angles are $45^\circ$ || One of them is an acute angle of the large triangle.
+~rule 45-45-90 triangle | legs $h$ and $p$
+~check A square cut along its diagonal looks like this, and the other diagonal is the altitude.
+@@frq Basic | Two parts of the hypotenuse
+In triangle $ABC$ the right angle is at $C$. The altitude $CD$ cuts $AB$ into $AD = 2$ cm and $DB = 8$ cm.
+
+[[geo auto | poly 0,0 10,0 2,4 | seg 2,0 2,4 | rt 2,4 0,0 10,0 | rt 2,0 2,4 10,0 | side 2,0 0,0 2 cm | side 10,0 2,0 8 cm | tag 0,0 w A | tag 10,0 e B | tag 2,4 n C | tag 2,-0.7 s D]]
+(a) [2] Find $CD$.
+~plan $CD$ is the altitude, and both parts of the hypotenuse are given.
+>> $CD^2 = 2 \times 8$ || Multiply the parts. || M1
+~rule Altitude to the hypotenuse | $p = 2$, $q = 8$
+>> $CD = 4$ cm || Take the square root of $16$. || A1
+~check $\dfrac24 = \dfrac48$, so the two small triangles are similar.
+= $4$ cm
+?? R(2,4)==R(4,8)
+(b) [2] Find the area of triangle $ABC$.
+~plan Use $AB$ as the base. Its height is $CD$.
+>> $AB = 2 + 8 = 10$ cm || Add the parts. || M1
+>> $\dfrac12 \times 10 \times 4 = 20$ cm$^2$ || Half of base times height. || A1
+~rule Area of a triangle | $b = 10$, $h = 4$
+~check The legs are $\sqrt{20}$ and $\sqrt{80}$, and $\dfrac12 \times \sqrt{1600} = 20$.
+= $20$ cm$^2$
+?? 20*80==1600
+@@take m10r-unit4 6: f2
+@@frq Advanced | An unknown part
+A right triangle has an altitude of $12$ cm to its hypotenuse. One part of the hypotenuse is $7$ cm longer than the other.
+
+[[geo auto | poly 0,0 25,0 9,12 | seg 9,0 9,12 | rt 9,12 0,0 25,0 | rt 9,0 9,12 25,0 | side 9,0 0,0 x | side 25,0 9,0 x + 7 | tag 9,5 e 12 cm]]
+(a) [3] Find the two parts.
+~plan Write the product of the parts with $x$. This gives a quadratic equation.
+>> $x(x + 7) = 12^2$ || The altitude squared is the product. || M1
+~rule Altitude to the hypotenuse | $p = x$, $q = x + 7$, $h = 12$
+>> $x^2 + 7x - 144 = 0$, so $(x - 9)(x + 16) = 0$ || Move all terms to one side and factor. || M1
+~rule Zero product property | $x = 9$ or $x = -16$
+>> $9$ cm and $16$ cm || A length is positive. || A1
+~check $9 \times 16 = 144 = 12^2$, and $16 - 9 = 7$.
+= $9$ cm and $16$ cm
+?? 9*16==144
+(b) [3] Find the two legs of the triangle.
+~plan Each leg is the hypotenuse of one of the small triangles.
+>> $\sqrt{9^2 + 12^2} = \sqrt{225} = 15$ cm || The small triangle with the part $9$. || M1
+~rule Pythagorean theorem | legs $9$ and $12$
+>> $\sqrt{16^2 + 12^2} = \sqrt{400}$ || The small triangle with the part $16$. || M1
+>> $20$ cm || Take the square root. || A1
+~check The other rule gives the same: $25 \times 9 = 225$ and $25 \times 16 = 400$.
+= $15$ cm and $20$ cm
+?? 81+144==225 and 256+144==400
+
+@@page 10 | The law of sines | 7.08 | 6 | Triangles without a right angle | C
+Use a side and its opposite angle to find other sides and angles.
+@@take m10r-unit6 3: m1 m2 m3
+@@mcq Conclusion
+In triangle $PQR$, $P = 25^\circ$ and $Q = 95^\circ$. Which side is the longest?
+* $PR$ :: It faces the largest angle, $95^\circ$ at $Q$.
+- $QR$ :: It faces the smallest angle, $25^\circ$. ::: Matched the largest side with the smallest angle.
+- $PQ$ :: It faces $R = 60^\circ$. ::: Took the side between the two given angles.
+- You cannot tell without a side :: The angles decide the order of the sides. ::: Looked for a length.
+~plan In every triangle the longest side faces the largest angle. Find the third angle first.
+>> $R = 180^\circ - 25^\circ - 95^\circ = 60^\circ$ || All three angles are now known.
+~rule Angle sum of a triangle | $25^\circ$ and $95^\circ$
+>> The largest angle is $Q$, and it faces $PR$ || $PR$ is the side without the letter $Q$.
+~check The sines are $0.423$, $0.996$ and $0.866$, and the sides are in proportion to them.
+?? near(sin(rad(25)),0.423) and near(sin(rad(95)),0.996) and near(sin(rad(60)),0.866)
+@@take m10r-unit6 3: f1 f2 f3
+
+@@page 11 | The law of cosines | 7.09 | 6 | Triangles without a right angle | C
+Find a side from two sides and the angle between them, or an angle from three sides.
+@@take m10r-unit6 2: m1 m2 m3
+@@mcq Conclusion
+For the angle $\theta$ that faces the side $12$ in a triangle with sides $6$, $7$ and $12$, a student finds $\cos\theta = -0.702$. What does the negative sign mean?
+* $\theta$ is obtuse :: The cosine of an angle between $90^\circ$ and $180^\circ$ is negative.
+- There is a mistake, because a cosine in a triangle is positive :: Only acute angles have a positive cosine. ::: Used what is true in right triangles only.
+- $\theta$ is negative :: Angles of a triangle are between $0^\circ$ and $180^\circ$. ::: Gave the sign to the angle.
+- The triangle does not exist :: $6 + 7 > 12$, so it exists. ::: Took the sign as "impossible".
+~plan Check the calculation, then find which angles have a negative cosine.
+>> $\cos\theta = \dfrac{6^2 + 7^2 - 12^2}{2(6)(7)} = \dfrac{-59}{84} = -0.702$ || The value is correct.
+~rule Law of cosines | $a = 6$, $b = 7$, $c = 12$
+>> $\theta = 134.6^\circ$ || Use the inverse of cosine. The angle is obtuse.
+~check $6^2 + 7^2 = 85$ is less than $12^2 = 144$, which also says that the angle is obtuse.
+?? 36+49-144==-59 and near(deg(acos(R(-59,84))),134.6)
+@@take m10r-unit6 2: f1 f2 f3
+
+@@page 12 | The area of any triangle | 7.10 | 2,6 | Triangles without a right angle | C
+Find an area from two sides and the angle between them, and go back from an area to a side or an angle.
+@@take m10r-unit6 1: m1 m2 m3
+@@mcq Key idea
+Two sides of a triangle are $8$ and $10$. The angle between them can change. For which angle is the area the largest?
+* $90^\circ$ :: $\sin\theta$ has its largest value, $1$, at $90^\circ$.
+- $60^\circ$ :: $\sin 60^\circ = 0.866$ is less than $1$. ::: Thought of an equilateral triangle.
+- $180^\circ$ :: Then the triangle is flat and its area is $0$. ::: Thought that a larger angle always gives more area.
+- $45^\circ$ :: $\sin 45^\circ = 0.707$ is less than $1$. ::: Took the middle of $0^\circ$ and $90^\circ$.
+~plan Write the area with $\sin\theta$. The two sides are fixed, so only the sine changes.
+>> Area $= \dfrac12 (8)(10)\sin\theta = 40\sin\theta$ || Put in the two sides.
+~rule Area from two sides and an angle | $a = 8$, $b = 10$
+>> The largest value of $\sin\theta$ is $1$, at $\theta = 90^\circ$ || The area is then $40$.
+~check With $8$ as the base, the height is at most $10$, when the other side stands straight up.
+?? 0.5*8*10==40
+@@take m10r-unit6 1: f1 f2 f3
+
+@@page 13 | Regular polygons and composite areas | 7.13, 7.15 | 8,12 | Area | C
+Cut a regular polygon into equal triangles, and add or subtract areas.
+@@take m10r-unit4 4: m3
+@@mcq First step
+A regular octagon has sides of $6$ cm. Its apothem $a$ goes from the center to the middle of a side. Which expression is equal to $a$?
+
+[[geo auto 230 230 | poly -3,-7.24 3,-7.24 7.24,-3 7.24,3 3,7.24 -3,7.24 -7.24,3 -7.24,-3 | dash 0,0 -3,-7.24 | dash 0,0 3,-7.24 | seg 0,0 0,-7.24 | rt 0,-7.24 3,-7.24 0,0 | side 3,-7.24 -3,-7.24 6 cm | tag 0,-4.6 w a]]
+* $\dfrac{3}{\tan 22.5^\circ}$ :: Half of the side is $3$, and half of the central angle is $22.5^\circ$.
+- $\dfrac{6}{\tan 45^\circ}$ :: The right triangle has half of the side and half of the angle. ::: Did not halve.
+- $3\tan 22.5^\circ$ :: $a$ is next to the angle, so it is at the bottom of the ratio. ::: Solved for $a$ the wrong way.
+- $\dfrac{3}{\sin 22.5^\circ}$ :: This is the distance from the center to a corner. ::: Found the hypotenuse.
+~plan The apothem cuts one of the eight triangles into two right triangles. Find the angle and the short leg.
+>> $360^\circ \div 8 = 45^\circ$ and $45^\circ \div 2 = 22.5^\circ$ || The angle at the center of the right triangle.
+~rule Central angle of a regular polygon | $n = 8$
+>> $\tan 22.5^\circ = \dfrac3a$, so $a = \dfrac{3}{\tan 22.5^\circ} = 7.24$ cm || Half of the side is opposite the angle.
+~rule Tangent ratio | opposite $3$, adjacent $a$
+~check The whole octagon is $14.5$ cm wide, a little more than two sides, which fits the diagram.
+?? near(3/tan(rad(22.5)),7.24)
+@@mcq Common mistake
+To find the area of a regular hexagon with sides of $4$ cm, a student writes $\dfrac12 (4)(4)\sin 60^\circ = 6.93$ cm$^2$. What is the area?
+* $41.6$ cm$^2$ :: The hexagon has six of these triangles.
+- $6.93$ cm$^2$ :: This is one of the six triangles. ::: Forgot the other triangles.
+- $27.7$ cm$^2$ :: This is four triangles. ::: Multiplied by the length of a side.
+- $83.1$ cm$^2$ :: This is twelve triangles. ::: Left out the $\dfrac12$.
+~plan Ask how many equal triangles there are around the center.
+>> $6 \times \dfrac12 (4)(4)\sin 60^\circ = 24\sqrt3$ || In a hexagon each triangle is equilateral.
+~rule Area of a regular polygon | $n = 6$, $r = 4$
+>> $41.6$ cm$^2$ || Multiply.
+~check The hexagon fits in a rectangle of $8$ by $6.93$ with area $55.4$, and it fills three quarters of it.
+?? near(24*sqrt(3),41.57) and near(0.75*8*6.928,41.57)
+@@mcq Conclusion
+Regular polygons with more and more sides are drawn inside a circle of radius $10$ cm. Which number does their area get close to?
+* $100\pi$ cm$^2$ :: The polygons fill more and more of the circle.
+- $20\pi$ cm$^2$ :: This is the length of the circle in centimeters. ::: Used the circumference.
+- $400$ cm$^2$ :: This is the area of a square around the circle. ::: Took the outside square.
+- It grows without limit :: Every polygon stays inside the circle. ::: Thought that more sides always means much more area.
+~plan Think of what is left between the polygon and the circle when there are many sides.
+>> The gaps get smaller and smaller || The polygon looks more and more like the circle.
+>> $\pi(10)^2 = 100\pi$ || The area of the circle.
+~rule Area of a circle | $r = 10$
+~check $100\pi = 314$. With $6$ sides the area is $260$, with $12$ sides $300$ and with $60$ sides $314$.
+?? near(6*50*sin(rad(60)),260) and near(12*50*sin(rad(30)),300) and near(60*50*sin(rad(6)),314)
+@@frq Basic | A hexagonal table
+A table top is a regular hexagon with sides of $10$ dm.
+
+[[geo auto 230 210 | poly -5,-8.66 5,-8.66 10,0 5,8.66 -5,8.66 -10,0 | dash 0,0 -5,-8.66 | dash 0,0 5,-8.66 | dash 0,0 10,0 | dash 0,0 5,8.66 | dash 0,0 -5,8.66 | dash 0,0 -10,0 | side 5,-8.66 -5,-8.66 10 dm]]
+(a) [2] Explain why each of the six triangles is equilateral.
+~plan Find the angle at the center first. Then use that two sides of each triangle are equal.
+>> $360^\circ \div 6 = 60^\circ$ || The angle at the center. || M1
+~rule Central angle of a regular polygon | $n = 6$
+>> The other two angles are equal and add to $120^\circ$, so all angles are $60^\circ$ || The lines from the center to the corners are equal. || R1
+~rule Angle sum of a triangle | $60^\circ$ and two equal angles
+~check A triangle with three angles of $60^\circ$ has three equal sides, so the lines from the center are also $10$ dm.
+= All three angles are $60^\circ$
+?? 360/6==60 and (180-60)/2==60
+(b) [2] Find the area of the table top. Give an exact answer.
+~plan Find the area of one triangle and multiply by $6$.
+>> $6 \times \dfrac12 (10)(10)\sin 60^\circ$ || Six equal triangles. || M1
+~rule Area of a regular polygon | $n = 6$, $r = 10$
+>> $150\sqrt3$ dm$^2$ || $\sin 60^\circ = \dfrac{\sqrt3}{2}$. || A1
+~check The height of one triangle is $5\sqrt3$, and $6 \times \dfrac12 \times 10 \times 5\sqrt3 = 150\sqrt3$, about $260$.
+= $150\sqrt3$ dm$^2$
+?? near(6*50*sin(rad(60)),259.8)
+@@take m10r-unit4 4: f2
+@@frq Advanced | A frame with a hole
+A flat metal plate is a regular decagon ($10$ sides). Its center is $60$ cm from each corner. A circle of radius $15$ cm is cut out of the middle.
+
+[[geo auto 240 240 | poly 0,60 -35.27,48.54 -57.06,18.54 -57.06,-18.54 -35.27,-48.54 0,-60 35.27,-48.54 57.06,-18.54 57.06,18.54 35.27,48.54 | circ 0,0 15 | dash 0,0 57.06,18.54 | dot 0,0 | name 33,18 60 cm]]
+(a) [3] Find the area of the plate after the circle is cut out.
+~plan The area is the decagon minus the circle. Cut the decagon into ten triangles.
+>> $360^\circ \div 10 = 36^\circ$ || The central angle of each triangle. || M1
+~rule Central angle of a regular polygon | $n = 10$
+>> $10 \times \dfrac12 (60)(60)\sin 36^\circ = 10\,580$ cm$^2$ || The area of the decagon. || M1
+~rule Area of a regular polygon | $n = 10$, $r = 60$
+>> $10\,580 - \pi(15)^2 = 9873$ cm$^2$ || Subtract the circle, $706.9$ cm$^2$. || A1
+~rule Area of a circle | $r = 15$
+~check A circle of radius $60$ has area $11\,310$ cm$^2$, and the decagon inside it is a little smaller.
+= $9870$ cm$^2$ to $3$ significant figures
+?? near(18000*sin(rad(36))-225*pi,9873)
+(b) [3] Find the perimeter of the decagon.
+~plan Half of a side is a leg of a right triangle with hypotenuse $60$ and half of the central angle.
+>> half of a side: $60\sin 18^\circ = 18.54$ cm || Half of $36^\circ$ is $18^\circ$. || M1
+~rule Sine ratio | hypotenuse $60$, $\theta = 18^\circ$
+>> side: $2 \times 18.54 = 37.08$ cm || Double it. || A1
+>> $10 \times 37.08 = 371$ cm || Ten equal sides. || A1
+~check The circle around the plate has length $2\pi(60) = 377$ cm, a little more.
+= $371$ cm
+?? near(1200*sin(rad(18)),370.8)
+(c) [1] The metal has a mass of $1.2$ g per cm$^2$. Find the mass of the plate in kilograms.
+~plan Multiply the area by the mass of one square centimeter, then change to kilograms.
+>> $9873 \times 1.2 \div 1000 = 11.8$ kg || $1000$ g is $1$ kg. || A1
+~skip rule: a rate times an area
+~check $10\,000 \times 1.2 = 12\,000$ g is $12$ kg, close to the answer.
+= $11.8$ kg
+?? near(9873*1.2/1000,11.85)
+
+@@page 14 | Choosing and combining the rules | 7.14 | 10,11,12 | Triangles without a right angle | C
+Decide which rule fits what you know, and use more than one rule in a figure.
+@@take m10r-unit6 5: m1 m2 m3
+@@mcq Conclusion
+For which triangle can you use the law of sines in the **first** step?
+* $A = 40^\circ$, $B = 75^\circ$, $a = 9$ :: You know the angle $A$ and the side that faces it.
+- $a = 8$, $b = 11$, $C = 47^\circ$ :: No side is known together with its opposite angle. ::: Took the angle between the sides as opposite.
+- $a = 5$, $b = 6$, $c = 9$ :: No angle is known. ::: Used the law of sines without an angle.
+- $A = 40^\circ$, $B = 75^\circ$, $C = 65^\circ$ :: Without a side you only know the shape, not the size. ::: Did not look for a side.
+~plan The law of sines needs one complete pair: a side and the angle that faces it.
+>> $a = 9$ faces $A = 40^\circ$ || This is a complete pair.
+>> $\dfrac{b}{\sin 75^\circ} = \dfrac{9}{\sin 40^\circ}$ || Only $b$ is unknown.
+~rule Law of sines | $a = 9$, $A = 40^\circ$, $B = 75^\circ$
+~check It gives $b = 13.5$. This is longer than $9$, as it faces the larger angle.
+?? near(9*sin(rad(75))/sin(rad(40)),13.5)
+@@take m10r-unit6 5: f1
+@@frq On-level | Two triangles in a sign
+A sign has the shape of the four-sided figure $ABCD$. $AB = 9$ dm, $BC = 7$ dm, $\angle ABC = 110^\circ$, $\angle CAD = 48^\circ$ and $\angle ADC = 65^\circ$.
+
+[[geo auto | poly 0,0 7.795,-4.499 13.157,0 8.942,9.931 | dash 0,0 13.157,0 | side 7.795,-4.499 0,0 9 dm | side 13.157,0 7.795,-4.499 7 dm | ang 7.795,-4.499 13.157,0 0,0 110° | ang 0,0 13.157,0 8.942,9.931 48° | ang 8.942,9.931 0,0 13.157,0 65° | tag 0,0 w A | tag 7.795,-4.499 s B | tag 13.157,0 e C | tag 8.942,9.931 n D]]
+(a) [2] Find $AC$.
+~plan In triangle $ABC$ you know two sides and the angle between them.
+>> $AC^2 = 9^2 + 7^2 - 2(9)(7)\cos 110^\circ$ || $AC$ faces the angle at $B$. || M1
+~rule Law of cosines | $a = 9$, $b = 7$, $C = 110^\circ$
+>> $AC = \sqrt{173.09\ldots} = 13.2$ dm || Take the square root. || A1
+~check The angle is obtuse, so $AC$ is longer than $\sqrt{9^2 + 7^2} = 11.4$.
+= $13.2$ dm
+?? near(sqrt(81+49-126*cos(rad(110))),13.16)
+(b) [2] Find $CD$.
+~plan $AC$ is also a side of triangle $ACD$, and it faces the known angle at $D$.
+>> $\dfrac{CD}{\sin 48^\circ} = \dfrac{13.156\ldots}{\sin 65^\circ}$ || $CD$ faces the angle at $A$. || M1
+~rule Law of sines | $AC = 13.156\ldots$, $D = 65^\circ$
+>> $CD = 10.8$ dm || Multiply by $\sin 48^\circ$. || A1
+~check $48^\circ < 65^\circ$, so $CD$ must be shorter than $AC$, and $10.8 < 13.2$.
+= $10.8$ dm
+?? near(13.1565*sin(rad(48))/sin(rad(65)),10.79)
+(c) [3] Find the area of the sign.
+~plan Add the areas of the two triangles. For the second one you need the angle between $AC$ and $CD$.
+>> $\angle ACD = 180^\circ - 48^\circ - 65^\circ = 67^\circ$ || The third angle. || A1
+~rule Angle sum of a triangle | $48^\circ$ and $65^\circ$
+>> $\dfrac12 (9)(7)\sin 110^\circ + \dfrac12 (13.156\ldots)(10.787\ldots)\sin 67^\circ$ || Two sides and the angle between them, twice. || M1
+~rule Area from two sides and an angle | $110^\circ$ and $67^\circ$
+>> $29.6 + 65.3 = 94.9$ dm$^2$ || Add the two areas. || A1
+~check The figure fits in a rectangle of $13.2$ by $14.4$ with area $190$, and it fills half of it.
+= $94.9$ dm$^2$
+?? near(31.5*sin(rad(110))+0.5*13.1565*10.788*sin(rad(67)),94.9)
+@@take m10r-unit6 5: f3

@@ -16,6 +16,7 @@ UNITS = {
     "u4": ("unit4", 4, "Functions and Transformations"),
     "u5": ("unit5", 5, "Univariate Statistics"),
     "u6": ("unit6", 6, "Probability"),
+    "u7": ("unit7", 7, "Triangle Trigonometry"),
     "r1": ("m9r-unit1", 1, "Linear Equations and Inequalities"),
     "r2": ("m9r-unit2", 2, "Linear Functions"),
     "r3": ("m9r-unit3", 3, "Systems of Equations and Inequalities"),
