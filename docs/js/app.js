@@ -91,12 +91,13 @@ function view(c, id) {
   })();
 }
 // The course and unit being shown, its pages by number, and its test length (one minute a mark).
+const picked = {};   // the unit last opened in each course, so its page comes back to it
 let C = null, U, PAGE, TEST_MIN, mcqs;
 // A unit has one set, or two parallel tests: Test A (set) and Test B (setb). U.set is the one being shown.
 const tests = u => u.setb ? [['set', 'Test A', u.set], ['setb', 'Test B', u.setb]] : u.set.length ? [['set', `Unit ${unitNo(u)} set`, u.set]] : [];
 const setName = () => !U.setb ? `Unit ${unitNo(U)} set` : `Unit ${unitNo(U)} Test ${U.sp === 'setb' ? 'B' : 'A'}`;
 function use(c, id, sp) {
-  C = c; U = view(c, id); PAGE = pagesIn(U);
+  C = c; picked[c] = id; U = view(c, id); PAGE = pagesIn(U);
   if (U.setb) U = {...U, sp: sp || 'set', set: sp === 'setb' ? U.setb : U.set, key: `${U.key}~${sp === 'setb' ? 'b' : 'a'}`};
   TEST_MIN = U.set.reduce((t, q) => t + q.marks, 0);
   mcqs = U.set.filter(q => q.type === 'mcq').length;
@@ -202,25 +203,45 @@ const count = p => doneIn(p.qs);
 function home(past) {
   const tab = (href, name, on) => `<a class="btn" href="${href}"${on ? ' aria-current="page"' : ''}>${name}</a>`;
   const card = (c, sub) => `<a class="cls" href="#${c}"><b>${esc(COURSES[c].name)}</b><span>${sub}</span></a>`;
-  app.innerHTML = `${top()}<main class="wrap"><nav class="ways" aria-label="Ways to find a course">${tab('#home', 'Class to enter', !past)}${tab('#taught', 'Course taught', past)}</nav>
-  <h1>${past ? 'Which course taught the skills?' : 'Which class do you want to enter?'}</h1>
-  <p class="lede">${past ? 'Pick a course to see the units and skills on this site that it teaches, then practice them with full solutions.' : 'Pick a class to see the skills it builds on, then practice them with full solutions.'}</p>
-  <div class="classes">${past ? TAUGHT.map(c => card(c, `Leads to ${leadsTo(c)}`)).join('') : CLASSES.map(c => card(c, `Based on ${esc(COURSES[c].based)}`)).join('')}</div></main>`;
+  app.innerHTML = `<div class="shell pick1">${top()}<main class="pane"><div class="wrap one"><div class="chead"><div><h1>${past ? 'Which course taught the skills?' : 'Which class do you want to enter?'}</h1>
+  <p>${past ? 'Pick a course to see the units and skills on this site that it teaches.' : 'Pick a class to see the skills it builds on, then practice them with full solutions.'}</p></div>
+  <nav class="ways" aria-label="Ways to find a course">${tab('#home', 'Class to enter', !past)}${tab('#taught', 'Course taught', past)}</nav></div>
+  <div class="classes room">${past ? TAUGHT.map(c => card(c, `Leads to ${leadsTo(c)}`)).join('') : CLASSES.map(c => card(c, `Based on ${esc(COURSES[c].based)}`)).join('')}</div></div></main></div>`;
+  fitScreen();
 }
+// The course lists and course pages fit one screen on a laptop or tablet. Each .room is drawn at full size, then
+// tightened (--d from 1 to 0, see site.css) only as far as it needs. Phones, and very short windows, scroll.
+const phone = matchMedia('(max-width:700px)');
+function fitScreen() {
+  const pane = $('.pane'), wrap = $('.wrap.one'); if (!wrap) return;
+  const rooms = [...wrap.querySelectorAll('.room')];
+  rooms.forEach(e => e.style.setProperty('--d', 1));
+  if (phone.matches) return;
+  const end = pane.getBoundingClientRect().bottom - parseFloat(getComputedStyle(wrap).paddingBottom);
+  rooms.forEach(e => { for (let d = 9; d >= 0 && e.getBoundingClientRect().bottom + pane.scrollTop > end; d--) e.style.setProperty('--d', d / 10); });
+}
+addEventListener('resize', fitScreen);
+document.fonts?.ready.then(fitScreen);
+document.fonts?.addEventListener('loadingdone', fitScreen);
 
 /* ---------- course pages: course, unit and skill dropdowns in the top bar, with the page below ---------- */
 // The place in the address: "u1-p3", "u1-set" or "e8-setb", whichever screen of it is showing.
 const here = () => location.hash.split('/')[1]?.replace(/(-practice|-test|-mark|-results)$/, '') || '';
 const doneIn = qs => qs.filter(q => isDone(q.id)).length;
+// Questions of a test tried so far, right or wrong, in practice mode or in the latest timed test. A written question on
+// paper leaves no answer to save, so in a timed test it counts once it has been opened.
+function triedIn(u, sp, qs) {
+  const t = D.tests[u.setb ? `${u.key}~${sp === 'setb' ? 'b' : 'a'}` : u.key];
+  return qs.filter(q => D.q[q.id] || t?.a[q.id] != null || t?.m[q.id] || (q.type !== 'mcq' && t?.seen?.[q.id])).length;
+}
 // The skills of one unit as links, with progress. The dropdown and the course overview both use it.
 function skillLinks(c, id) {
   const u = view(c, id); let last;
-  const link = (key, no, name, qs) => {
-    const n = doneIn(qs), all = n === qs.length;
-    return `<li><a class="sk" href="#${c}/${id}-${key}"${c === C && here() === `${id}-${key}` ? ' aria-current="page"' : ''}><span class="n">${no}</span><span>${name}</span><span class="d${all ? ' all' : ''}"${n ? ` aria-label="${n} of ${qs.length} questions done"` : ''}>${all ? '✓' : n ? `${n}/${qs.length}` : ''}</span></a></li>`;
-  };
-  return `<ul>${u.pages.map(p => (p.topic !== last ? `<li class="tp">${last = p.topic}</li>` : '') + link('p' + p.n, p.no, inline(p.title), p.qs)).join('')}
-    ${u.set.length ? `<li class="tp">All skills</li>${tests(u).map(([sp, name, qs]) => link(sp, '★', name, qs)).join('')}` : ''}</ul>`;
+  const link = (key, no, name, end) => `<li><a class="sk" href="#${c}/${id}-${key}"${c === C && here() === `${id}-${key}` ? ' aria-current="page"' : ''}><span class="n">${no}</span><span>${name}</span>${end}</a></li>`;
+  const skill = p => { const n = doneIn(p.qs), all = n === p.qs.length; return link('p' + p.n, p.no, inline(p.title), `<span class="d${all ? ' all' : ''}"${n ? ` aria-label="${n} of ${p.qs.length} questions done"` : ''}>${all ? '✓' : n ? `${n}/${p.qs.length}` : ''}</span>`); };
+  const test = ([sp, name, qs]) => { const n = triedIn(u, sp, qs); return link(sp, '★', name, `<span class="d${n === qs.length ? ' all' : ''}">${n}/${qs.length} tried</span>`); };
+  return `<ul>${u.pages.map(p => (p.topic !== last ? `<li class="tp">${last = p.topic}</li>` : '') + skill(p)).join('')}
+    ${u.set.length ? `<li class="tp">All skills</li>${tests(u).map(test).join('')}` : ''}</ul>`;
 }
 const laterUnits = c => COURSES[c].later.map((t, i) => `<p class="soon">${COURSES[c].only ? '' : `<b>Unit ${COURSES[c].first + i}</b>`}${t}<small>Coming later</small></p>`).join('');
 function shell(cls) {
@@ -278,17 +299,41 @@ addEventListener('click', e => {
   // A link to the page already showing does not change the address, so close the list here.
   if (F && (e.target.closest('.fly a') || (e.target.isConnected && !e.target.closest('.fly,.crumbs')))) closeFly();
 });
+// Every unit of the course in a list, with the skills of the chosen one beside it. On a phone the skills open under the unit.
 function course() {
   const c = COURSES[C], us = c.units.map(id => view(C, id)), all = us.flatMap(u => u.pages.map(p => [u, p]));
   const next = all.find(([, p]) => count(p) < p.qs.length), begun = all.some(([, p]) => count(p));
-  const pane = shell('overview'), lessons = all.some(([, p]) => p.blocks.length), later = laterUnits(C);
-  pane.innerHTML = `<div class="wrap"><h1>${c.taught ? `Taught in ${esc(c.name)}` : `Entering ${c.name}`}</h1>
-  <p class="lede">${c.taught ? `These are the units on this site that ${esc(c.name)} teaches.` : c.based ? `This practice is based on ${c.based}.` : 'These are skills to have ready before the course starts.'} Choose a unit, then a skill. Each skill builds on earlier ones, so work in order if the topic is new to you.${lessons ? '' : ' These units have practice questions with full solutions. Lessons will come later.'}</p>
-  ${c.note ? `<p class="uses">${c.note}</p>` : ''}
-  ${next ? `<p><a class="btn primary" href="${to(next[0], 'p' + next[1].n)}">${begun ? 'Continue' : 'Start'}: ${inline(next[1].title)}</a></p>` : ''}
-  <h2>Units and skills</h2><div class="map">${us.map(u => { const qs = [...u.pages.flatMap(p => p.qs), ...tests(u).flatMap(t => t[2])]; return `<section class="mu"><h3><b>Unit ${unitNo(u)}</b>${u.title}<small>${doneIn(qs)} of ${qs.length} questions done</small></h3>${skillLinks(C, u.id)}</section>`; }).join('')}${later ? `<section class="mu">${later}</section>` : ''}</div></div>`;
+  const pane = shell('overview'), later = laterUnits(C), qsOf = u => [...u.pages.flatMap(p => p.qs), ...tests(u).flatMap(t => t[2])];
+  let sel = us.find(u => u.id === picked[C]) || (next || all[0])[0];
+  const row = u => { const qs = qsOf(u), n = doneIn(qs); return `<button class="ut" data-s="${u.id}"><b><span class="sr">Unit </span>${unitNo(u)}</b><span>${u.title}</span><small>${n === qs.length ? '✓' : n ? `${Math.max(1, Math.floor(100 * n / qs.length))}%` : ''}</small></button>`; };
+  pane.innerHTML = `<div class="wrap one"><div class="chead"><div><h1>${c.taught ? `Taught in ${esc(c.name)}` : `Entering ${c.name}`}${c.note ? infoButton('About this practice') : ''}</h1>
+  <p>${c.based ? `Based on ${esc(c.based)}. ` : ''}${us.length} units, ${all.length} skills. Work in order if a topic is new to you.</p></div>
+  ${next ? `<a class="btn primary" href="${to(next[0], 'p' + next[1].n)}"><span>${begun ? 'Continue' : 'Start'}: ${inline(next[1].title)}</span></a>` : ''}</div>
+  ${c.note ? `<p class="uses" id="links" hidden>${c.note}</p>` : ''}
+  <div class="two"><nav class="uts room" aria-label="Units">${us.map(row).join('')}${later}</nav></div></div>`;
+  const draw = () => {
+    $('.unitp')?.remove();
+    pane.querySelectorAll('.ut').forEach(b => b.setAttribute('aria-expanded', b.dataset.s === sel?.id));
+    if (sel) {
+      const qs = qsOf(sel), box = `<section class="unitp room"><h2><span><b>Unit ${unitNo(sel)}</b> ${sel.title}</span><small>${doneIn(qs)} of ${qs.length} questions done</small></h2>${skillLinks(C, sel.id)}</section>`;
+      if (phone.matches) $(`.ut[data-s="${sel.id}"]`).insertAdjacentHTML('afterend', box); else $('.two').insertAdjacentHTML('beforeend', box);
+      typeset($('.unitp'));
+    }
+    fitScreen();
+  };
   typeset(pane);
+  draw();
+  pane.addEventListener('click', e => {
+    const b = e.target.closest('.ut'); if (!b) return;
+    sel = phone.matches && sel?.id === b.dataset.s ? null : us.find(u => u.id === b.dataset.s);
+    if (sel) picked[C] = sel.id;
+    draw();
+    if (phone.matches && sel) b.scrollIntoView({block: 'nearest'});
+  });
+  redraw = () => { if (pane.isConnected) { sel ||= us[0]; draw(); } };
 }
+let redraw = () => {};
+phone.addEventListener('change', () => redraw());
 
 /* ---------- lesson ---------- */
 // A page number in this unit, or "u1.4" for a page in an earlier one. Pages this course leaves out give ''.
@@ -543,7 +588,7 @@ app.addEventListener('click', e => {
   if (b.closest('.crumbs,.fly')) return pickFly(b);
   if (b.id === 'begin') { D.tests[U.key] = {start: Date.now(), a: {}, m: {}, i: 0}; save(); location.hash = to(U, U.sp + '-test'); return; }
   if (b.id === 'key') return setKey($('#keytext').hidden);
-  if (b.id === 'info') { const l = $('#links'); l.hidden = !l.hidden; b.setAttribute('aria-expanded', !l.hidden); return; }
+  if (b.id === 'info') { const l = $('#links'); l.hidden = !l.hidden; b.setAttribute('aria-expanded', !l.hidden); fitScreen(); return; }
   if (!S) return;
   const q = S.qs[S.i];
   if (b.dataset.i) show(+b.dataset.i);
