@@ -1,0 +1,8 @@
+@@plan 1 | Confidence interval for a mean | Means and correlation
+@@plan 2 | Test for one mean | Means and correlation
+@@plan 3 | Compare two means | Means and correlation
+@@plan 4 | Test for correlation | Means and correlation
+@@plan 5 | Test for independence | Chi-squared
+@@plan 6 | Goodness of fit | Chi-squared
+@@plan 7 | Critical region for a binomial test | Errors
+@@plan 8 | Type I and type II errors | Errors

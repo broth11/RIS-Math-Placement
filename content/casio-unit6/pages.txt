@@ -1,0 +1,6 @@
+@@plan 1 | Make a table of values | Table
+@@plan 2 | When a sequence passes a value | Table
+@@plan 3 | Estimate a limit from a table | Table
+@@plan 4 | Terms and sums of a recursive sequence | Recursion
+@@plan 5 | Euler's method | Recursion
+@@plan 6 | Euler's method for coupled equations | Recursion

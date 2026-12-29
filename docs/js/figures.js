@@ -768,7 +768,9 @@ function scatter(src) {
   const L = (yl ? far + 18 : far);
   return stat(W + L + 14, H + (xl ? 48 : 26) + 10, `${rows.includes('zero') ? 'Residual plot' : 'Scatterplot'}${yl ? ` of ${yl}` : ''}${xl ? ` against ${xl}` : ''}, with points ${say.map(s => `(${s})`).join(', ')}.`, g, -L, -10);
 }
-const KINDS = {plot, geo, solid, venn, nest, tree, normal, bars, boxplot, map: mapping, area: areaModel, dotplot, segbar, gbars, pie, flow, binom, density, scatter};
+const KINDS = {plot, geo, solid, venn, nest, tree, normal, bars, boxplot, map: mapping, area: areaModel, dotplot, segbar, gbars, pie, flow, binom, density, scatter,
+  // The calculator: one screen, or a step-by-step guide with the keys. See gdc.js.
+  lcd: n => `<cg-lcd n="${n.trim()}"></cg-lcd>`, gdc: n => `<cg-player n="${n.trim()}"></cg-player>`};
 window.FIGURES = Object.keys(KINDS).join('|');
 window.figure = (kind, src) => KINDS[kind](src);
 

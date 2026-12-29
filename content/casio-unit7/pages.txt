@@ -1,0 +1,6 @@
+@@plan 1 | What each line of the screen means | Compound Interest
+@@plan 2 | Compound interest | Compound Interest
+@@plan 3 | Depreciation | Compound Interest
+@@plan 4 | Regular savings and annuities | Compound Interest
+@@plan 5 | Loan repayments | Compound Interest
+@@plan 6 | Find the time or the interest rate | Compound Interest

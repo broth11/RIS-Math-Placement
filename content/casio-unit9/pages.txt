@@ -1,0 +1,7 @@
+@@plan 1 | Draw a scatter plot | Scatter plots and lines
+@@plan 2 | Regression line and correlation | Scatter plots and lines
+@@plan 3 | Predict from a model | Scatter plots and lines
+@@plan 4 | Residual plots | Scatter plots and lines
+@@plan 5 | Spearman's rank correlation | Scatter plots and lines
+@@plan 6 | Exponential, power and sine models | Other models
+@@plan 7 | Logistic models | Other models

@@ -1,0 +1,6 @@
+@@plan 1 | Enter and draw a function | Draw
+@@plan 2 | Set the viewing window and zoom | Draw
+@@plan 3 | Draw on a restricted domain | Draw
+@@plan 4 | Piecewise functions | Draw
+@@plan 5 | Parametric curves | Draw
+@@plan 6 | Evaluate a stored function | Read values

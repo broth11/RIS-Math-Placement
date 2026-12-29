@@ -22,6 +22,8 @@ The course lists and course pages fit one screen on laptops and tablets: `fitScr
 
 The first screen has a second view, **Course taught** (`#taught`), that lists the same units by the course that teaches them, such as everything on the site from Math 10 Regular. It is set in the `taught-...` courses below `COURSES`. Unit 0 and the extra AP Calculus placement-test topics belong to no single course, so they are only in the first view.
 
+**Using the Casio fx-CG50** (`#casio`) is a calculator course with one unit for each menu or use. `content/casio-unit1/` to `casio-unit14/` hold it. `@@plan n | title | topic` lists a skill that has no page yet. `[[gdc id]]` puts a key-by-key guide in a lesson, `[[lcd name]]` shows one screen, and `{{F5}}` draws a key in text. Screens are worked out by `tools/build_gdc.py`, and `docs/js/gdc.js` draws them.
+
 **Draft:** the questions are new and have not all been checked by a teacher. None of them come from an RIS test. Never add real test questions here, because this repository is public.
 
 - **The site** is the `docs/` folder. GitHub Pages serves it: Settings, Pages, Deploy from a branch, `main`, `/docs`.

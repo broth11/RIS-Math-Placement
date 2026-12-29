@@ -77,6 +77,8 @@ Object.assign(COURSES, {
   'taught-statistics-data-science': taught('Statistics & Data Science', letters('s', 6)),
   'taught-ap-precalculus': taught('AP Precalculus', letters('p', 3)),
 });
+// The calculator course. It is not a class to enter, so it has its own button on the first screen.
+COURSES.casio = {name: 'Using the Casio fx-CG50', units: letters('c', 14), tool: true, later: []};
 const TAUGHT = Object.keys(COURSES).filter(c => COURSES[c].taught);
 const leadsTo = c => CLASSES.filter(k => COURSES[k].based === COURSES[c].name).map(k => COURSES[k].name).join(', ');
 // Which of the two lists a course belongs to, and the address of its page.
@@ -120,7 +122,7 @@ const isDone = id => D.q[id]?.s === 'right';
 
 const FIG = new RegExp(`^\\[\\[(${FIGURES}) (.+)\\]\\]$`);
 /* ---------- text: paragraphs, tables, **bold**, [[figures]], $maths$ ---------- */
-const inline = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
+const inline = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\{\{([A-Z][A-Z0-9]+)\}\}/g, '<cg-key k="$1"></cg-key>')
   .replace(/\[\[nl (.+?)\]\](?!\])/g, (m, a) => numberLine(a));
 function html(t, P) {
   return t.split(/\n\s*\n/).filter(b => b.trim()).map(b => {
@@ -208,7 +210,7 @@ function home(past) {
   const card = (c, sub) => `<a class="cls" href="#${c}"><b>${esc(COURSES[c].name)}</b><span>${sub}</span></a>`;
   app.innerHTML = `<div class="shell pick1">${top()}<main class="pane"><div class="wrap one"><div class="chead"><div><h1>${past ? 'Which course taught the skills?' : 'Which class do you want to enter?'}</h1>
   <p>${past ? 'Pick a course to see the units and skills on this site that it teaches.' : 'Pick a class to see the skills it builds on, then practice them with full solutions.'}</p></div>
-  <nav class="ways" aria-label="Ways to find a course">${tab('#home', 'Class to enter', !past)}${tab('#taught', 'Course taught', past)}</nav></div>
+  <nav class="ways" aria-label="Ways to find a course">${tab('#home', 'Class to enter', !past)}${tab('#taught', 'Course taught', past)}${tab('#casio', 'Casio fx-CG50')}</nav></div>
   <div class="classes room">${past ? TAUGHT.map(c => card(c, `Leads to ${leadsTo(c)}`)).join('') : CLASSES.map(c => card(c, `Based on ${esc(COURSES[c].based)}`)).join('')}</div></div></main></div>`;
   fitScreen();
 }
@@ -241,7 +243,9 @@ function triedIn(u, sp, qs) {
 function skillLinks(c, id) {
   const u = view(c, id); let last;
   const link = (key, no, name, end) => `<li><a class="sk" href="#${c}/${id}-${key}"${c === C && here() === `${id}-${key}` ? ' aria-current="page"' : ''}><span class="n">${no}</span><span>${name}</span>${end}</a></li>`;
-  const skill = p => { const n = doneIn(p.qs), all = n === p.qs.length; return link('p' + p.n, p.no, inline(p.title), `<span class="d${all ? ' all' : ''}"${n ? ` aria-label="${n} of ${p.qs.length} questions done"` : ''}>${all ? '✓' : n ? `${n}/${p.qs.length}` : ''}</span>`); };
+  const skill = p => {
+    if (p.plan) return `<li><span class="sk plan"><span class="n">${p.no}</span><span>${inline(p.title)}</span></span></li>`;
+    const n = doneIn(p.qs), all = n === p.qs.length; return link('p' + p.n, p.no, inline(p.title), `<span class="d${all ? ' all' : ''}"${n ? ` aria-label="${n} of ${p.qs.length} questions done"` : ''}>${all ? '✓' : n ? `${n}/${p.qs.length}` : ''}</span>`); };
   const test = ([sp, name, qs]) => { const n = triedIn(u, sp, qs); return link(sp, '★', name, `<span class="d${n === qs.length ? ' all' : ''}">${n}/${qs.length} tried</span>`); };
   return `<ul>${u.pages.map(p => (p.topic !== last ? `<li class="tp">${last = p.topic}</li>` : '') + skill(p)).join('')}
     ${u.set.length ? `<li class="tp">All skills</li>${tests(u).map(test).join('')}` : ''}</ul>`;
@@ -276,7 +280,7 @@ function closeFly() {
 function drawFly() {
   const f = $('.fly'), {l, c, u} = F, at = here().split('-')[0], old = [...f.children].map(e => e.scrollTop);
   const back = (k, name) => `<button class="up" data-up="${k}">← ${name}</button>`;
-  f.innerHTML = (l === 0 ? `<div class="col">${listOf(C).map(k => COURSES[k] ? `<button class="pick${k === C ? ' now' : ''}" data-fc="${k}" aria-expanded="${k === c}">${COURSES[k].name}</button>` : `<p class="soon">${k}<small>Coming later</small></p>`).join('')}</div>` : '')
+  f.innerHTML = (l === 0 ? `<div class="col">${[...listOf(C), 'casio'].map(k => COURSES[k] ? `<button class="pick${k === C ? ' now' : ''}" data-fc="${k}" aria-expanded="${k === c}">${COURSES[k].name}</button>` : `<p class="soon">${k}<small>Coming later</small></p>`).join('')}</div>` : '')
     + (c && l < 2 ? `<div class="col units">${l === 0 ? back('c', 'All courses') : ''}<a class="btn" href="#${c}">${COURSES[c].name} overview</a>${COURSES[c].units.map(id => `<button class="pick${c === C && id === at ? ' now' : ''}" data-fu="${id}" aria-expanded="${id === u}"><span><b>Unit ${unitNo(view(c, id))}</b>${view(c, id).title}</span></button>`).join('')}${laterUnits(c)}</div>` : '')
     + (u ? `<div class="col skills">${l < 2 ? back('u', `${COURSES[c].name} units`) : ''}${skillLinks(c, u)}</div>` : '');
   typeset(f);
@@ -308,8 +312,8 @@ function course() {
   const next = all.find(([, p]) => count(p) < p.qs.length), begun = all.some(([, p]) => count(p));
   const pane = shell('overview'), later = laterUnits(C), qsOf = u => [...u.pages.flatMap(p => p.qs), ...tests(u).flatMap(t => t[2])];
   let sel = us.find(u => u.id === picked[C]) || (next || all[0])[0];
-  const row = u => { const qs = qsOf(u), n = doneIn(qs); return `<button class="ut" data-s="${u.id}"><b><span class="sr">Unit </span>${unitNo(u)}</b><span>${u.title}</span><small>${n === qs.length ? '✓' : n ? `${Math.max(1, Math.floor(100 * n / qs.length))}%` : ''}</small></button>`; };
-  pane.innerHTML = `<div class="wrap one"><div class="chead"><div><h1>${c.taught ? `Taught in ${esc(c.name)}` : `Entering ${c.name}`}${c.note ? infoButton('About this practice') : ''}</h1>
+  const row = u => { const qs = qsOf(u), n = doneIn(qs); return `<button class="ut" data-s="${u.id}"><b><span class="sr">Unit </span>${unitNo(u)}</b><span>${u.title}</span><small>${qs.length && n === qs.length ? '✓' : n ? `${Math.max(1, Math.floor(100 * n / qs.length))}%` : ''}</small></button>`; };
+  pane.innerHTML = `<div class="wrap one"><div class="chead"><div><h1>${c.taught ? `Taught in ${esc(c.name)}` : c.tool ? c.name : `Entering ${c.name}`}${c.note ? infoButton('About this practice') : ''}</h1>
   <p>${c.based ? `Based on ${esc(c.based)}. ` : ''}${us.length} units, ${all.length} skills. Work in order if a topic is new to you.</p></div>
   ${next ? `<a class="btn primary" href="${to(next[0], 'p' + next[1].n)}"><span>${begun ? 'Continue' : 'Start'}: ${inline(next[1].title)}</span></a>` : ''}</div>
   ${c.note ? `<p class="uses" id="links" hidden>${c.note}</p>` : ''}
@@ -318,7 +322,7 @@ function course() {
     $('.unitp')?.remove();
     pane.querySelectorAll('.ut').forEach(b => b.setAttribute('aria-expanded', b.dataset.s === sel?.id));
     if (sel) {
-      const qs = qsOf(sel), box = `<section class="unitp room"><h2><span><b>Unit ${unitNo(sel)}</b> ${sel.title}</span><small>${doneIn(qs)} of ${qs.length} questions done</small></h2>${skillLinks(C, sel.id)}</section>`;
+      const qs = qsOf(sel), box = `<section class="unitp room"><h2><span><b>Unit ${unitNo(sel)}</b> ${sel.title}</span><small>${qs.length ? `${doneIn(qs)} of ${qs.length} questions done` : 'Planned'}</small></h2>${skillLinks(C, sel.id)}</section>`;
       if (phone.matches) $(`.ut[data-s="${sel.id}"]`).insertAdjacentHTML('afterend', box); else $('.two').insertAdjacentHTML('beforeend', box);
       typeset($('.unitp'));
     }
@@ -349,7 +353,7 @@ const useLinks = L => L.map(useLink).filter(Boolean).join('; ');
 const infoButton = label => `<span class="info"><button aria-label="${label}" aria-expanded="false" id="info">i</button></span>`;
 const infoLinks = L => `<p class="links" id="links" hidden>Uses ${useLinks(L)}</p>`;
 function lesson(n) {
-  const p = PAGE[n], nx = U.pages[p.no], pv = U.pages[p.no - 2], m = p.qs.filter(q => q.type === 'mcq').length, pane = shell(''), uses = useLinks(p.uses);
+  const p = PAGE[n], ready = q => q?.plan ? null : q, nx = ready(U.pages[p.no]), pv = ready(U.pages[p.no - 2]), m = p.qs.filter(q => q.type === 'mcq').length, pane = shell(''), uses = useLinks(p.uses);
   let ex = 0;
   pane.innerHTML = `<div class="wrap lesson">
   <h1>${p.no}. ${inline(p.title)}${uses ? infoButton('Skills this page uses') : ''}</h1>${uses ? infoLinks(p.uses) : ''}<p class="lede">${inline(p.goal)}</p>
@@ -568,9 +572,9 @@ function route() {
     use(c, m[1], m[5]);
     const p = PAGE[+m[3]], name = `Unit ${unitNo(U)}`;
     title = p ? p.title.replace(/\$/g, '') : setName();
-    if ((m[3] && !p) || (m[5] && !U.set.length) || (m[5] === 'setb' && !U.setb)) return location.replace('#' + c);
+    if ((m[3] && (!p || p.plan)) || (m[5] && !U.set.length) || (m[5] === 'setb' && !U.setb)) return location.replace('#' + c);
     if (p) {
-      const nx = U.pages[p.no], end = nx ? ['Next skill →', to(U, 'p' + nx.n)] : U.set.length ? [`${U.setb ? 'Test A' : `${name} set`} →`, to(U, 'set')] : ['All units →', '#' + c];
+      const nx = U.pages[p.no]?.plan ? null : U.pages[p.no], end = nx ? ['Next skill →', to(U, 'p' + nx.n)] : U.set.length ? [`${U.setb ? 'Test A' : `${name} set`} →`, to(U, 'set')] : ['All units →', '#' + c];
       // A skill without a lesson goes straight to its questions.
       if (p.blocks.length && !m[4]) lesson(p.n);
       else practice(p.qs.map(q => ({...q, calc: p.blocks.length ? undefined : p.calc})), `${p.no}. ${p.title}`, p.blocks.length ? ['Lesson', to(U, 'p' + p.n)] : null, 'practice', end);

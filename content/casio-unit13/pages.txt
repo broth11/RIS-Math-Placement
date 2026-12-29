@@ -1,0 +1,7 @@
+@@plan 1 | Enter and multiply matrices | Matrices
+@@plan 2 | Determinant and inverse | Matrices
+@@plan 3 | Solve a system with an inverse | Matrices
+@@plan 4 | Powers of a matrix | Matrices
+@@plan 5 | Eigenvalues | Matrices
+@@plan 6 | Complex arithmetic | Complex numbers
+@@plan 7 | Polar and Cartesian form | Complex numbers

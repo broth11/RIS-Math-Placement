@@ -109,6 +109,21 @@ UNITS = {
     "s5": ("aps-unit5", 5, "Understanding Probability"),
     "s6": ("aps-unit6", 6, "Analyzing Random Variables"),
     "s3": ("aps-unit3", 3, "Analyzing Data for One Variable"),
+    # Using the Casio fx-CG50 (c): one unit for each menu or use of the calculator. "@@plan" pages are listed but not written yet.
+    "c1": ("casio-unit1", 1, "Getting Started"),
+    "c2": ("casio-unit2", 2, "Run-Matrix: Calculations"),
+    "c3": ("casio-unit3", 3, "Equation: Solving Equations"),
+    "c4": ("casio-unit4", 4, "Graph: Drawing Functions"),
+    "c5": ("casio-unit5", 5, "Graph: Solving with G-Solv"),
+    "c6": ("casio-unit6", 6, "Table and Recursion"),
+    "c7": ("casio-unit7", 7, "Financial: Compound Interest and Loans"),
+    "c8": ("casio-unit8", 8, "Statistics: One Variable"),
+    "c9": ("casio-unit9", 9, "Statistics: Two Variables"),
+    "c10": ("casio-unit10", 10, "Statistics: Distributions"),
+    "c11": ("casio-unit11", 11, "Statistics: Tests and Intervals"),
+    "c12": ("casio-unit12", 12, "Calculus"),
+    "c13": ("casio-unit13", 13, "Matrices and Complex Numbers"),
+    "c14": ("casio-unit14", 14, "Choosing the Right Menu"),
 }
 
 def err(where, msg):
@@ -378,6 +393,9 @@ def pages(unit):
                    "blocks": [], "graphs": {}, "qs": [],
                    "calc": more[:1] == ["C"], "mai": "mai" in more}
             out.append(cur)
+        elif kind == "plan":            # "@@plan n | title | topic": a skill of the outline that has no page yet
+            n, title, topic = [b.strip() for b in rest.split("|")]
+            out.append({"n": int(n), "title": title, "topic": topic, "plan": True, "skills": "", "uses": [], "goal": "", "blocks": [], "graphs": {}, "qs": [], "calc": True, "mai": False})
         elif kind == "graph":
             gid, g = graph(rest, body); cur["graphs"][gid] = g
         elif kind == "text":
@@ -402,6 +420,7 @@ def pages(unit):
     order = [p["n"] for p in out]       # a page added later has a higher number but can sit anywhere in the file
     if len(set(order)) != len(order): err(folder_name(unit), "two pages have the same number")
     for i, p in enumerate(out):
+        if p.get("plan"): continue
         if any(isinstance(u, int) and u not in order[:i] for u in p["uses"]): err(f"page {p['n']}", "uses a later page")
         lv = [q["level"] for q in p["qs"] if q["type"] == "frq"]
         # AP Precalculus and AP Statistics pages have two On-level FRQs and five MCQs; every other course has one and at most four.

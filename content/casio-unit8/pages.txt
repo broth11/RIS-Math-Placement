@@ -1,0 +1,6 @@
+@@plan 1 | Enter, edit and clear lists | Lists
+@@plan 2 | Mean, standard deviation and quartiles | CALC
+@@plan 3 | Frequency tables and grouped data | CALC
+@@plan 4 | Expected value of a discrete random variable | CALC
+@@plan 5 | Box plots | GRAPH
+@@plan 6 | Histograms | GRAPH

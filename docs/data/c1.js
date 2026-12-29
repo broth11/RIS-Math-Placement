@@ -1,0 +1,107 @@
+window.UNITS=window.UNITS||{};
+window.UNITS.c1={
+ "id": "c1",
+ "no": 1,
+ "title": "Getting Started",
+ "pages": [
+  {
+   "n": 1,
+   "title": "Main Menu, function keys and EXIT",
+   "topic": "Menus and settings",
+   "plan": true,
+   "skills": "",
+   "uses": [],
+   "goal": "",
+   "blocks": [],
+   "graphs": {},
+   "qs": [],
+   "calc": true,
+   "mai": false
+  },
+  {
+   "n": 2,
+   "title": "Check the setup",
+   "topic": "Menus and settings",
+   "plan": true,
+   "skills": "",
+   "uses": [],
+   "goal": "",
+   "blocks": [],
+   "graphs": {},
+   "qs": [],
+   "calc": true,
+   "mai": false
+  },
+  {
+   "n": 3,
+   "title": "Degree and radian mode",
+   "topic": "Menus and settings",
+   "plan": true,
+   "skills": "",
+   "uses": [],
+   "goal": "",
+   "blocks": [],
+   "graphs": {},
+   "qs": [],
+   "calc": true,
+   "mai": false
+  },
+  {
+   "n": 4,
+   "title": "Exact and decimal answers",
+   "topic": "Entries and answers",
+   "plan": true,
+   "skills": "",
+   "uses": [],
+   "goal": "",
+   "blocks": [],
+   "graphs": {},
+   "qs": [],
+   "calc": true,
+   "mai": false
+  },
+  {
+   "n": 5,
+   "title": "Store and reuse a value",
+   "topic": "Entries and answers",
+   "plan": true,
+   "skills": "",
+   "uses": [],
+   "goal": "",
+   "blocks": [],
+   "graphs": {},
+   "qs": [],
+   "calc": true,
+   "mai": false
+  },
+  {
+   "n": 6,
+   "title": "Edit an entry and fix an error message",
+   "topic": "Entries and answers",
+   "plan": true,
+   "skills": "",
+   "uses": [],
+   "goal": "",
+   "blocks": [],
+   "graphs": {},
+   "qs": [],
+   "calc": true,
+   "mai": false
+  },
+  {
+   "n": 7,
+   "title": "Reset the calculator and use Exam Mode",
+   "topic": "Before an exam",
+   "plan": true,
+   "skills": "",
+   "uses": [],
+   "goal": "",
+   "blocks": [],
+   "graphs": {},
+   "qs": [],
+   "calc": true,
+   "mai": false
+  }
+ ],
+ "set": []
+};

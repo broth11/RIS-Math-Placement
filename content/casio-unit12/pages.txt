@@ -1,0 +1,10 @@
+@@plan 1 | Gradient at a point | Derivatives
+@@plan 2 | Solve f ′(x) = 0 from its graph | Derivatives
+@@plan 3 | Tangents and normals | Derivatives
+@@plan 4 | Second derivative at a point | Derivatives
+@@plan 5 | Definite integrals | Integrals
+@@plan 6 | Find an unknown limit | Integrals
+@@plan 7 | Area between curves | Integrals
+@@plan 8 | Volume of revolution | Integrals
+@@plan 9 | Trapezoidal rule | Integrals
+@@plan 10 | Velocity, acceleration and distance | Motion

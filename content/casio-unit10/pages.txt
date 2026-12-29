@@ -1,0 +1,6 @@
+@@plan 1 | Normal probabilities | Normal
+@@plan 2 | Inverse normal | Normal
+@@plan 3 | Find an unknown mean or standard deviation | Normal
+@@plan 4 | Sample means and combined variables | Normal
+@@plan 5 | Binomial probabilities | Discrete
+@@plan 6 | Poisson probabilities | Discrete

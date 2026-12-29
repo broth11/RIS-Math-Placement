@@ -1,0 +1,10 @@
+@@plan 1 | Fractions, powers and roots | Powers and logs
+@@plan 2 | Scientific notation | Powers and logs
+@@plan 3 | Logarithms in any base | Powers and logs
+@@plan 4 | Percentage error and absolute value | Powers and logs
+@@plan 5 | Trig ratios and inverse trig | Trigonometry
+@@plan 6 | Convert degrees, radians and minutes | Trigonometry
+@@plan 7 | Enter a long formula in one go | Trigonometry
+@@plan 8 | Sum of a series with Σ | Sums and counting
+@@plan 9 | Combinations and permutations | Sums and counting
+@@plan 10 | Random numbers | Sums and counting

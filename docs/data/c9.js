@@ -1,0 +1,107 @@
+window.UNITS=window.UNITS||{};
+window.UNITS.c9={
+ "id": "c9",
+ "no": 9,
+ "title": "Statistics: Two Variables",
+ "pages": [
+  {
+   "n": 1,
+   "title": "Draw a scatter plot",
+   "topic": "Scatter plots and lines",
+   "plan": true,
+   "skills": "",
+   "uses": [],
+   "goal": "",
+   "blocks": [],
+   "graphs": {},
+   "qs": [],
+   "calc": true,
+   "mai": false
+  },
+  {
+   "n": 2,
+   "title": "Regression line and correlation",
+   "topic": "Scatter plots and lines",
+   "plan": true,
+   "skills": "",
+   "uses": [],
+   "goal": "",
+   "blocks": [],
+   "graphs": {},
+   "qs": [],
+   "calc": true,
+   "mai": false
+  },
+  {
+   "n": 3,
+   "title": "Predict from a model",
+   "topic": "Scatter plots and lines",
+   "plan": true,
+   "skills": "",
+   "uses": [],
+   "goal": "",
+   "blocks": [],
+   "graphs": {},
+   "qs": [],
+   "calc": true,
+   "mai": false
+  },
+  {
+   "n": 4,
+   "title": "Residual plots",
+   "topic": "Scatter plots and lines",
+   "plan": true,
+   "skills": "",
+   "uses": [],
+   "goal": "",
+   "blocks": [],
+   "graphs": {},
+   "qs": [],
+   "calc": true,
+   "mai": false
+  },
+  {
+   "n": 5,
+   "title": "Spearman's rank correlation",
+   "topic": "Scatter plots and lines",
+   "plan": true,
+   "skills": "",
+   "uses": [],
+   "goal": "",
+   "blocks": [],
+   "graphs": {},
+   "qs": [],
+   "calc": true,
+   "mai": false
+  },
+  {
+   "n": 6,
+   "title": "Exponential, power and sine models",
+   "topic": "Other models",
+   "plan": true,
+   "skills": "",
+   "uses": [],
+   "goal": "",
+   "blocks": [],
+   "graphs": {},
+   "qs": [],
+   "calc": true,
+   "mai": false
+  },
+  {
+   "n": 7,
+   "title": "Logistic models",
+   "topic": "Other models",
+   "plan": true,
+   "skills": "",
+   "uses": [],
+   "goal": "",
+   "blocks": [],
+   "graphs": {},
+   "qs": [],
+   "calc": true,
+   "mai": false
+  }
+ ],
+ "set": []
+};

@@ -1,0 +1,3 @@
+@@plan 1 | Pick a menu from the question | Exam decisions
+@@plan 2 | Check an answer a second way | Exam decisions
+@@plan 3 | What to write on paper | Exam decisions

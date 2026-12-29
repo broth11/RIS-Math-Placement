@@ -1,0 +1,5 @@
+@@plan 1 | Solve a quadratic or higher polynomial | Polynomial
+@@plan 2 | Solve a system of linear equations | Simultaneous
+@@plan 3 | Systems with no solution or infinitely many | Simultaneous
+@@plan 4 | Find a sequence from two terms | Simultaneous
+@@plan 5 | Solve any equation with Solver | Solver

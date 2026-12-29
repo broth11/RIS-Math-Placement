@@ -1,0 +1,107 @@
+window.UNITS=window.UNITS||{};
+window.UNITS.c13={
+ "id": "c13",
+ "no": 13,
+ "title": "Matrices and Complex Numbers",
+ "pages": [
+  {
+   "n": 1,
+   "title": "Enter and multiply matrices",
+   "topic": "Matrices",
+   "plan": true,
+   "skills": "",
+   "uses": [],
+   "goal": "",
+   "blocks": [],
+   "graphs": {},
+   "qs": [],
+   "calc": true,
+   "mai": false
+  },
+  {
+   "n": 2,
+   "title": "Determinant and inverse",
+   "topic": "Matrices",
+   "plan": true,
+   "skills": "",
+   "uses": [],
+   "goal": "",
+   "blocks": [],
+   "graphs": {},
+   "qs": [],
+   "calc": true,
+   "mai": false
+  },
+  {
+   "n": 3,
+   "title": "Solve a system with an inverse",
+   "topic": "Matrices",
+   "plan": true,
+   "skills": "",
+   "uses": [],
+   "goal": "",
+   "blocks": [],
+   "graphs": {},
+   "qs": [],
+   "calc": true,
+   "mai": false
+  },
+  {
+   "n": 4,
+   "title": "Powers of a matrix",
+   "topic": "Matrices",
+   "plan": true,
+   "skills": "",
+   "uses": [],
+   "goal": "",
+   "blocks": [],
+   "graphs": {},
+   "qs": [],
+   "calc": true,
+   "mai": false
+  },
+  {
+   "n": 5,
+   "title": "Eigenvalues",
+   "topic": "Matrices",
+   "plan": true,
+   "skills": "",
+   "uses": [],
+   "goal": "",
+   "blocks": [],
+   "graphs": {},
+   "qs": [],
+   "calc": true,
+   "mai": false
+  },
+  {
+   "n": 6,
+   "title": "Complex arithmetic",
+   "topic": "Complex numbers",
+   "plan": true,
+   "skills": "",
+   "uses": [],
+   "goal": "",
+   "blocks": [],
+   "graphs": {},
+   "qs": [],
+   "calc": true,
+   "mai": false
+  },
+  {
+   "n": 7,
+   "title": "Polar and Cartesian form",
+   "topic": "Complex numbers",
+   "plan": true,
+   "skills": "",
+   "uses": [],
+   "goal": "",
+   "blocks": [],
+   "graphs": {},
+   "qs": [],
+   "calc": true,
+   "mai": false
+  }
+ ],
+ "set": []
+};

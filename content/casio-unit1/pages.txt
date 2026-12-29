@@ -1,0 +1,7 @@
+@@plan 1 | Main Menu, function keys and EXIT | Menus and settings
+@@plan 2 | Check the setup | Menus and settings
+@@plan 3 | Degree and radian mode | Menus and settings
+@@plan 4 | Exact and decimal answers | Entries and answers
+@@plan 5 | Store and reuse a value | Entries and answers
+@@plan 6 | Edit an entry and fix an error message | Entries and answers
+@@plan 7 | Reset the calculator and use Exam Mode | Before an exam

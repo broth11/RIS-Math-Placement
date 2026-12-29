@@ -343,3 +343,9 @@ details>div{padding:2px 0 4px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{.shell{display:block;height:auto}.bar,.go,.nav2,.pnav,.acts{display:none}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* The calculator course: a guide is wider than the text around it, and skills not written yet are not links. */
+.lesson .fgw:has(cg-player){width:min(1040px,calc(100vw - 32px));margin:20px 0 26px 50%;transform:translateX(-50%)}
+.sk.plan{color:var(--muted);cursor:default}
+.sk.plan:hover{background:none}
+.ways{overflow-x:auto}
