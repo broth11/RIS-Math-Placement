@@ -139,8 +139,302 @@ After $t$ hours, the concentration of a medicine in the blood is $C(t) = 8te^{-0
 ~check $4$ hours $41$ minutes is $4 + \frac{41}{60} \approx 4.68$ hours, close to $4.69$.
 = $4$ hours $41$ minutes
 ?? round((4.9893249780-0.2991521139)*60)==4*60+41
-@@plan 2 | Maximum and minimum points | Points on a graph
-@@plan 3 | Find x for a given y | Points on a graph
+@@page 2 | Maximum and minimum points | G-Solv MAX, MIN |  | Points on a graph | C
+Find the highest or lowest point of a curve, and decide which coordinate answers the question.
+@@text When to use it
+A maximum point is higher than the points beside it. A minimum point is lower than the points beside it. Use G-Solv when a question asks for:
+
+- "the coordinates of the maximum point" or "the vertex"
+- "the greatest profit", "the least cost" or "the largest area"
+- "the range of $f$", which starts or ends at a highest or lowest point
+
+[[plot -2 4 -4 10 | fn -x^3+3x^2+2x-1 | dots -0.291,-1.303 2.291,7.303 | tag -0.291,-1.303 s minimum | tag 2.291,7.303 n maximum | step 1 2]]
+
+This is $y = -x^3 + 3x^2 + 2x - 1$. It has one minimum point and one maximum point.
+
+Each point has two coordinates, and they answer different questions. The $y$-coordinate is the greatest or least value. The $x$-coordinate is where, or when, it happens.
+@@text Do it on your calculator
+Find the maximum and minimum points of $y = -x^3 + 3x^2 + 2x - 1$. The first window is too small for this graph, so the guide sets the window before drawing.
+
+[[gdc graph-max-min]]
+@@text What to write on paper
+- **the function**, or a quick sketch with the point marked
+- **the name of the point**: "maximum point at"
+- **both coordinates, rounded**: $(2.29, 7.30)$ and $(-0.291, -1.30)$ (3 s.f.)
+
+If the question asks for a greatest value, finish with a sentence: "The greatest height is $7.30$ m, after $2.29$ s."
+@@trap Watch out: the ends of an interval
+MAX finds a point where the graph turns. On an interval such as $0 \le x \le 5$, the greatest value may be at an end, where the graph does not turn. Work out the function at both ends and compare.
+@@mcq Key idea
+A shop sells a drink for $x$ dollars. Its daily profit is $P(x) = -2x^2 + 17x - 20$ dollars. The screen shows the graph after MAX.
+
+[[lcd m1]]
+
+What is the greatest daily profit?
+* $16.125$ dollars, or about $16.13$ dollars :: The profit is the output, so it is the $y$-coordinate of the highest point.
+- $4.25$ dollars :: This is the price that gives the greatest profit. ::: Read the $x$-coordinate, which says where the maximum is, not how big it is.
+- $20.375$ dollars :: Adding a price to a profit does not mean anything here. ::: Added the two coordinates of the point.
+- $68.53$ dollars :: The profit is already given by $P$, so there is nothing to multiply. ::: Multiplied price by profit, as if $y$ were a number of drinks.
+~plan The point has two numbers. Decide which axis shows the profit.
+>> Maximum point $(4.25, 16.125)$ || Read both coordinates from the bottom of the screen.
+~rule Vertex of a parabola | the $x^2$ term is negative, so it opens downward
+>> $P = 16.125 \approx 16.13$ dollars || The output of $P$ is the profit, so give the $y$-coordinate.
+~check The profit is lower on each side: $P(4) = 16$ and $P(4.5) = 16$.
+@@mcq First step
+A student draws $y = x^2 - 12x + 40$ in the starting window, $-6.3 \le x \le 6.3$ and $-3.1 \le y \le 3.1$, and sees no graph. The student wants the minimum point. What should be done first?
+* Change the window so that it contains the point $(6, 4)$ :: The lowest point is at $x = 6$ with height $4$, just above the top of this screen.
+- Choose MIN at once :: The calculator looks for the point in the window, and there is no graph in it. ::: Went to G-Solv before the point was on the screen.
+- Choose MAX, not MIN :: The $x^2$ term is positive, so the graph opens upward. ::: Changed the command, although the window was the problem.
+- Write that there is no minimum :: Every parabola that opens upward has a lowest point. ::: Took "not on the screen" to mean "does not exist".
+~plan The point must be on the screen first. Work out roughly where the parabola turns.
+>> $x = -\dfrac{b}{2a} = -\dfrac{-12}{2(1)} = 6$ || Find the axis of symmetry.
+~rule Axis of symmetry | $a = 1$, $b = -12$
+>> $y = 6^2 - 12(6) + 40 = 4$ || Find the height there.
+~rule Evaluating an expression | $x = 6$
+>> For example, $-2 \le x \le 14$ and $-4 \le y \le 20$ || Choose a window with this point well inside it.
+~rule Viewing window | it must contain $(6, 4)$
+~check The top of the starting window is $y = 3.1$, and the lowest point is at $y = 4$, so an empty screen is what to expect.
+@@mcq Common mistake
+A student wants the greatest value of $f(x) = x^3 - 6x^2 + 9x + 1$ for $0 \le x \le 5$. MAX gives this screen, and the student answers $5$.
+
+[[lcd m3]]
+
+What is the correct greatest value?
+* $21$ :: The graph is higher at the end $x = 5$ than at the turning point.
+- $5$, because MAX gives the greatest value :: Look at the right side of the screen. The graph goes above this point. ::: Took a local maximum for the greatest value on the interval.
+- $1$ :: This is the $x$-coordinate of the turning point, and also the value at $x = 0$. ::: Read the wrong coordinate.
+- There is no greatest value, because the graph keeps rising :: The interval stops at $x = 5$, so the graph stops there too. ::: Forgot that the interval has an end.
+~plan The question gives an interval. Compare the turning point with both ends.
+>> Turning point: $f(1) = 5$ || Read this value from the screen.
+~rule Local and global extrema | $(1, 5)$ is higher than the points beside it, but that is all
+>> $f(0) = 1$ and $f(5) = 125 - 150 + 45 + 1 = 21$ || Work out the function at both ends.
+~rule Evaluating an expression | $x = 0$ and $x = 5$
+>> The greatest value is $21$, at $x = 5$. || Choose the largest of $5$, $1$ and $21$.
+~check On the screen the curve leaves the window near the top right corner, well above the marked point.
+@@mcq Conclusion
+For $f(x) = x^2 - 2.6x + 4$, MIN gives $\text{X} = 1.3$ and $\text{Y} = 2.31$. What is the range of $f$?
+* $f(x) \ge 2.31$ :: The outputs start at the lowest value, $2.31$, and go up from there.
+- $x \ge 1.3$ :: The range is about outputs, and $x$ is the input. ::: Gave a set of inputs, starting at the lowest point.
+- $f(x) \ge 1.3$ :: This uses the $x$-coordinate of the lowest point. ::: Used the place of the minimum in place of its value.
+- $f(x) \le 2.31$ :: The parabola opens upward, so the other outputs are larger. ::: Turned the inequality the wrong way, as for a maximum.
+~plan The range is the set of all heights of the graph. Start from the lowest one.
+>> Minimum point $(1.3, 2.31)$ || Write down the lowest point.
+~rule Vertex of a parabola | the $x^2$ term is positive, so it opens upward
+>> $f(x) \ge 2.31$ || All other points are higher, so give every output from $2.31$ up.
+~rule Domain and range | the lowest output is $2.31$
+~check One output is $f(0) = 4$, and $4 \ge 2.31$.
+@@frq Basic | One minimum point
+Let $f(x) = e^x - 4x$.
+(a) [2] Find the coordinates of the minimum point of the graph of $f$, to 3 significant figures.
+~plan The graph falls while $4x$ grows faster than $e^x$, then rises. So there is one lowest point to find.
+>> Draw $y = e^x - 4x$ || Enter it as $\text{Y1}$, press {{F6}}, then choose G-SOLV, MIN. || M1
+~rule Local and global extrema | look for the lowest point on the screen
+>> [[lcd mb]] || The starting window already shows it.
+>> $(1.39, -1.55)$ from $x = 1.3862\ldots$, $y = -1.5451\ldots$ || Read both coordinates and round them. || A1
+~check Points on each side are higher: $f(1) = e - 4 \approx -1.28$ and $f(2) = e^2 - 8 \approx -0.61$.
+= $(1.39, -1.55)$
+?? abs(2.718281828459045**1.3862943611-4*1.3862943611+1.5451774445)<1e-6
+@@frq On-level | The largest box
+A sheet of card is $30$ cm long and $20$ cm wide. A square of side $x$ cm is cut from each corner, and the sides are folded up to make an open box.
+
+[[geo auto 300 220 | plain 0,0 30,0 30,20 0,20 | part 0,0 5,0 5,5 0,5 | part 25,0 30,0 30,5 25,5 | part 25,15 30,15 30,20 25,20 | part 0,15 5,15 5,20 0,20 | dash 5,5 25,5 | dash 25,5 25,15 | dash 25,15 5,15 | dash 5,15 5,5 | side 30,20 0,20 30 cm | side 0,20 0,0 20 cm | side 5,5 5,0 x | side 25,5 30,5 x]]
+(a) [2] Show that the volume of the box is $V = 4x^3 - 100x^2 + 600x$ cubic centimeters.
+~plan The height of the box is the side of the square. The base loses two squares along each side.
+>> Length $30 - 2x$, width $20 - 2x$, height $x$ || Take $2x$ from each side of the card, because a square is cut at both ends.
+>> $V = x(30 - 2x)(20 - 2x)$ || Multiply length, width and height. || M1
+~rule Prism volume | $B = (30 - 2x)(20 - 2x)$ and $h = x$
+>> $= x(600 - 60x - 40x + 4x^2)$ || Multiply the two brackets. || A1
+~rule Distributive property | each term in $30 - 2x$ multiplies each term in $20 - 2x$
+>> $= 4x^3 - 100x^2 + 600x$ || Multiply by $x$ and write the powers in order. || AG
+~rule Distributive property | $x$ multiplies all four terms
+~check At $x = 1$ the box is $28$ by $18$ by $1$, so $V = 504$, and $4 - 100 + 600 = 504$.
+= $V = 4x^3 - 100x^2 + 600x$
+?? all(abs(x*(30-2*x)*(20-2*x)-(4*x**3-100*x**2+600*x))<1e-9 for x in [1,2.5,7])
+(b) [1] Explain why $0 < x < 10$.
+~plan Every side of the box has to be longer than $0$. Look for the side that runs out first.
+>> The width $20 - 2x$ must be positive, so $x < 10$. The height $x$ must be positive, so $x > 0$. || Make each length positive. || R1
+~skip rule: this only says that a length is more than zero
+~check At $x = 10$ the two cuts of $10$ cm use up the whole width of $20$ cm.
+= The height needs $x > 0$ and the width needs $20 - 2x > 0$, so $x < 10$.
+?? 20-2*10==0
+(c) [3] Find the largest possible volume, and the value of $x$ that gives it.
+~plan Draw $V$ only for the values of $x$ that are possible. The greatest volume is the height of the highest point.
+>> Draw $y = 4x^3 - 100x^2 + 600x$ with $0 \le x \le 10$ and $-250 \le y \le 1200$ || Use the values of $x$ that are possible for the window. || M1
+~rule Viewing window | inputs from $0$ to $10$, outputs up to about $1100$
+>> [[lcd mo]] || Press {{F5}} {{F2}} (MAX).
+>> $x = 3.92 \; (3.9237\ldots)$ cm || The $x$-coordinate is the side of the square. || A1
+>> $V = 1060 \; (1056.3\ldots)$ cm³ || The $y$-coordinate is the volume. || A1
+~check With $x = 4$ the box is $22$ by $12$ by $4$, so $V = 1056$, just below the maximum.
+= $V = 1060$ cm³ (3 s.f.), when $x = 3.92$ cm
+?? abs(4*3.9237478149**3-100*3.9237478149**2+600*3.9237478149-1056.3058955)<1e-4
+@@frq Advanced | How many solutions?
+Let $f(x) = x^4 - 5x^2 + 2x + 3$.
+(a) [3] Find the coordinates of the three turning points of the graph of $f$.
+~plan A curve with $x^4$ can fall, rise, fall and rise again. So expect two minimum points with a maximum point between them.
+>> Draw $y = x^4 - 5x^2 + 2x + 3$ with $-4 \le x \le 4$ and $-9 \le y \le 8$ || Choose a window that shows the whole W shape.
+~rule Zeros and turns | $n = 4$, so at most $3$ turning points
+>> [[lcd ma-1]] || MIN gives the lowest point on the left first.
+>> $(-1.67, -6.51)$ || Read the first minimum point. || A1
+>> [[lcd ma-2]] || Press the right arrow for the other minimum point.
+>> $(1.47, -0.195)$ || Read the second minimum point. || A1
+>> [[lcd ma-3]] || Draw again and choose MAX.
+>> $(0.203, 3.20)$ || Read the maximum point. || A1
+~check The maximum is between the two minimum points, because $-1.67 < 0.203 < 1.47$.
+= $(-1.67, -6.51)$, $(0.203, 3.20)$ and $(1.47, -0.195)$
+?? all(abs(x**4-5*x*x+2*x+3-y)<0.005 and abs(4*x**3-10*x+2)<1e-6 for x,y in [(-1.6729816478549,-6.5066),(0.2033642137969,3.2017),(1.4696174340580,-0.19501)])
+(b) [3] The equation $f(x) = k$ has exactly four solutions. Find the possible values of $k$.
+~plan Picture a horizontal line at height $k$ moving up the graph. Count how often it meets the W shape.
+>> [[plot -3 3 -8 6 | fn x^4-5x^2+2x+3 | fd 1.5 | tag 2.6,1.5 s y = k | dots -1.673,-6.507 0.203,3.202 1.470,-0.195 | step 1 2]] || Each solution is a point where the line $y = k$ meets the graph.
+>> The line must be above the higher minimum point, so $k > -0.195$. || Below that height the line misses the right side of the W. || M1
+~rule Intersections | $f(x)$ and $g(x) = k$
+>> The line must be below the maximum point, so $k < 3.20$. || Above that height the line meets only the two outer arms. || M1
+~rule Intersections | $f(x)$ and $g(x) = k$
+>> $-0.195 < k < 3.20$ || Put the two conditions together. || A1
+!> At $k = -0.195$ or $k = 3.20$ (the unrounded values) the line touches a turning point, so there are only three solutions.
+~check Try $k = 3$: then $x(x^3 - 5x + 2) = 0$, which gives $x = 0$, $x = 2$ and $x = -1 \pm \sqrt{2}$. That is four solutions.
+= $-0.195 < k < 3.20$
+?? all(abs(x**4-5*x*x+2*x)<1e-9 for x in [0,2,-1+2**.5,-1-2**.5])
+@@page 3 | Find x for a given y | G-Solv X-CAL |  | Points on a graph | C
+Find the input that gives a known output, and read every answer that fits the question.
+@@text When to use it
+Use X-CAL when you know the output of a function and need the input. Questions like these ask for it:
+
+- "When does the temperature reach $50$ degrees?"
+- "Find $x$ when $f(x) = 40$"
+- "How many years until the population is $1500$?"
+
+[[plot 0 12 0 130 | fn 120*0.85^x | guide 0,40 6.76,40 | guide 6.76,40 6.76,0 | dots 6.76,40 | step 2 20 | xl t | yl A]]
+
+This is $A = 120 \times 0.85^t$, the amount of a medicine in milligrams after $t$ hours. Start at $40$ on the vertical axis, go across to the curve, and go down to read the time. X-CAL does the same thing, with more digits.
+
+Its partner Y-CAL goes the other way: you type $x$, and it gives $y$.
+@@text Do it on your calculator
+A patient takes $120$ mg of a medicine. After $t$ hours, $A = 120 \times 0.85^t$ mg are left. Find when $40$ mg are left. On the calculator, $x$ stands for $t$.
+
+[[gdc graph-x-for-given-y]]
+@@text What to write on paper
+- **the equation you solved**: $120 \times 0.85^t = 40$
+- **the answer with its unit**: $t = 6.76$ hours (3 s.f.)
+
+The words "X-CAL" are not working. The equation is.
+@@trap Watch out: one output, several inputs
+A graph can reach the same height more than once. X-CAL shows the crossing on the left first. Press the right arrow for the others, and then decide which ones answer the question.
+@@mcq Key idea
+A cup of tea cools. Its temperature after $t$ minutes is $T = 22 + 68 \times 0.93^t$ degrees Celsius. The screen shows the graph after X-CAL.
+
+[[lcd x1]]
+
+What does the screen tell you?
+* The tea is at $50$ °C after about $12.2$ minutes :: The output, $50$, is the temperature. The input, $12.2$, is the time.
+- The tea is at $12.2$ °C after $50$ minutes :: Check which axis shows the time. ::: Swapped the input and the output.
+- The tea cools by $50$ °C in $12.2$ minutes :: It starts at $22 + 68 = 90$ °C, so it has cooled by $40$ °C. ::: Read the temperature as a change in temperature.
+- The tea reaches room temperature after $12.2$ minutes :: The room is at $22$ °C, the value that $T$ gets close to. ::: Took the value on the screen for the final temperature.
+~plan Match each letter on the screen with a quantity in the story.
+>> $\text{X} = t$ and $\text{Y} = T$ || Say what each axis shows.
+>> $22 + 68 \times 0.93^{12.2267\ldots} = 50$ || Write what the marked point means as an equation.
+~rule Evaluating an expression | $t = 12.2267\ldots$
+~check The tea starts at $90$ °C and cools toward $22$ °C, so $50$ °C after some minutes makes sense.
+@@mcq First step
+The height of a plant is $h(t) = 5 + 3\sqrt{t}$ centimeters after $t$ days. Its graph is on the screen. Which command finds the height after $20$ days?
+* Y-CAL, then type $20$ :: You know the input, $20$ days, and want the output.
+- X-CAL, then type $20$ :: This finds the day when the height is $20$ cm. ::: Used $20$ as a height, although it is a number of days.
+- ROOT :: This finds an input that makes the height $0$. ::: Chose the command for zeros, which needs no typed value.
+- MAX :: The height keeps growing, so there is no highest point to find. ::: Read "find the height" as "find the greatest height".
+~plan Sort the known number first: is $20$ an input or an output?
+>> $t = 20$ is an input, so $y$ is unknown. || Decide what is known and what is wanted.
+~rule Domain and range | days are inputs, heights are outputs
+>> Y-CAL with $20$ gives $h = 18.4 \; (18.416\ldots)$ cm || Choose the command named after the letter you want.
+~check By hand, $5 + 3\sqrt{20} \approx 5 + 3(4.472) = 18.4$.
+@@mcq Common mistake
+A ball has height $h = 1.8 + 12t - 4.9t^2$ meters after $t$ seconds. A student wants the time when the ball is at $6$ meters on its way down. X-CAL gives this screen.
+
+[[lcd x3-1]]
+
+What should the student do?
+* Press the right arrow for the second time :: The first crossing is on the way up. The ball passes $6$ m again on the way down.
+- Write $t = 0.423$ seconds :: The graph is rising at the marked point. ::: Stopped at the first answer without looking at the graph.
+- Double the time, to get $0.846$ seconds :: At $0.846$ s the ball is still rising. ::: Thought that the way down takes the same time as the way up from this point.
+- Choose MAX :: That finds the highest point, not a height of $6$ m. ::: Mixed up "on the way down" with "at the top".
+~plan "On the way down" is a part of the graph. Look at which side of the highest point the marked point is on.
+>> The marked point is on the rising part of the graph. || Compare its place with the highest point.
+~rule Increasing and decreasing | the graph rises before the highest point and falls after it
+>> [[lcd x3-2]] || Press the right arrow for the next point with height $6$.
+>> $t = 2.03 \; (2.0258\ldots)$ seconds || Read the time on the falling part.
+~check The highest point is at $t = \dfrac{12}{9.8} \approx 1.22$ s, halfway between $0.423$ s and $2.03$ s.
+@@mcq Conclusion
+A student draws $y = 4 - x^2$ and uses X-CAL with the value $5$. The calculator finds no answer. What does this mean?
+* No value of $x$ gives $5$, because the greatest value of $4 - x^2$ is $4$ :: The whole graph is below $y = 5$, in any window.
+- The window is too small, so a larger window will show the answer :: This is worth checking, but the highest point of this graph is $(0, 4)$. ::: Blamed the window without looking at the shape of the graph.
+- The answer is $x = 0$ :: At $x = 0$ the output is $4$, not $5$. ::: Gave the input of the highest point as the nearest thing to an answer.
+- The calculator cannot solve quadratic equations :: It can. For example, the value $3$ gives $x = -1$ and $x = 1$. ::: Took a true answer, "none", for a failure.
+~plan Either the answer is outside the window, or there is none. The shape of the graph tells you which.
+>> $x^2 \ge 0$, so $4 - x^2 \le 4$ || Find the greatest output.
+~rule Vertex of a parabola | it opens downward, with vertex $(0, 4)$
+>> $5 > 4$, so $4 - x^2 = 5$ has no solution. || Compare the value with the greatest output.
+~rule Domain and range | the range is $y \le 4$
+~check By algebra, $4 - x^2 = 5$ gives $x^2 = -1$, which no real number satisfies.
+@@frq Basic | A known output
+Let $f(x) = 0.3x^3 + x$.
+(a) [2] Solve $f(x) = 2$. Give your answer to 3 significant figures.
+~plan The output is known, $2$, and the input is wanted. That is what X-CAL does.
+>> $0.3x^3 + x = 2$ || Write the equation. Then draw $y = 0.3x^3 + x$, choose X-CAL and type $2$. || M1
+~rule Intersections | $f(x) = 0.3x^3 + x$ and $g(x) = 2$
+>> [[lcd xb]] || The starting window shows the point.
+>> $x = 1.32 \; (1.3161\ldots)$ || Read the $x$-coordinate and round it. || A1
+~check $0.3(1.3161)^3 + 1.3161 \approx 0.6839 + 1.3161 = 2.000$.
+= $x = 1.32$
+?? abs(.3*1.3161028810**3+1.3161028810-2)<1e-6
+@@frq On-level | A growing village
+The population of a village is modeled by $P = 850 \times 1.042^t$, where $t$ is the number of years after the start of 2020.
+(a) [2] Find $t$ when the population is $1500$.
+~plan The output is $1500$ people. Choose a window tall enough to contain that height before drawing.
+>> $850 \times 1.042^t = 1500$ || Write the equation. Draw $y = 850 \times 1.042^x$, choose X-CAL and type $1500$. || M1
+~rule Exponential growth | $a = 850$, $1 + r = 1.042$
+>> [[lcd xo]] || Window: $0 \le x \le 25$, $-400 \le y \le 2400$.
+>> $t = 13.8 \; (13.805\ldots)$ || Read the $x$-coordinate and round it. || A1
+~check Substitute back: $1.042^{13.805} \approx 1.765$, and $850 \times 1.765 \approx 1500$.
+= $t = 13.8$
+?? abs(850*1.042**13.8054742-1500)<1e-3
+(b) [1] In which year does the population reach $1500$?
+~plan $t = 0$ is the start of 2020, so count whole years from there.
+>> $2020 + 13.8 = 2033.8$, so during 2033 || Add the years, and keep the year that is in progress. || A1
+~skip rule: this step only counts years from the start of 2020
+!> Do not round $13.8$ up to $14$ here. The start of 2034 is $t = 14$, which is later.
+~check $850 \times 1.042^{13} \approx 1451$ at the start of 2033, and $850 \times 1.042^{14} \approx 1512$ at the start of 2034.
+= $2033$
+?? 850*1.042**13<1500<850*1.042**14
+(c) [2] Find how long the population takes to double from its value at the start of 2020.
+~plan Double the starting value gives a new output, so the same method works again.
+>> $850 \times 1.042^t = 1700$ || Double the starting value: $2 \times 850 = 1700$. || M1
+~rule Exponential growth | the output is $1700$
+>> $t = 16.8 \; (16.847\ldots)$ years || Use X-CAL with $1700$. || A1
+~check $1.042^{16.847} \approx 2.00$, so the population has doubled.
+= $16.8$ years
+?? abs(1.042**16.8475-2)<1e-3
+@@frq Advanced | A ship in a harbor
+The depth of water in a harbor is $d = 4 + 2.5\cos(0.5t)$ meters, where $t$ is the time in hours after midnight and the angle is in radians. A ship needs at least $5.2$ meters of water.
+(a) [3] Find the four times in the first $24$ hours when the depth is exactly $5.2$ meters.
+~plan The depth goes up and down, so it passes $5.2$ m several times. Expect a new pair of times in every cycle.
+>> $4 + 2.5\cos(0.5t) = 5.2$ || Write the equation. Check that the status bar shows Rad. Draw $y = 4 + 2.5\cos(0.5x)$. || M1
+~rule Period of sine and cosine | $b = 0.5$, so one cycle takes $4\pi \approx 12.6$ hours
+>> [[lcd xa-1]] || Window: $0 \le x \le 24$, $-2 \le y \le 8$. X-CAL with $5.2$ gives the first time.
+>> $t = 2.14 \; (2.1402\ldots)$ and $t = 10.4 \; (10.426\ldots)$ || Press the right arrow for the second time. || A1
+>> [[lcd xa-4]] || Press the right arrow twice more. This is the last time before $24$ hours.
+>> $t = 14.7 \; (14.706\ldots)$ and $t = 23.0 \; (22.992\ldots)$ || Read the third and fourth times. || A1
+~check The first and third times are one cycle apart: $14.706 - 2.140 = 12.566 = 4\pi$.
+= $t = 2.14$, $t = 10.4$, $t = 14.7$ and $t = 23.0$ hours
+?? all(abs(4+2.5*__import__('math').cos(.5*t)-5.2)<1e-5 for t in [2.1402832,10.4260874,14.7066538,22.9924580])
+(b) [3] For how many hours of the first $24$ hours is the water deep enough for the ship?
+~plan The water is deep enough where the graph is on or above $5.2$. Mark those parts on the graph, including the ones at each end of the day.
+>> [[plot 0 24 0 8 | fn 4+2.5*cos(0.5x) | fd 5.2 | dots 2.14,5.2 10.43,5.2 14.71,5.2 22.99,5.2 | step 4 2 | xl t | yl d]] || The dashed line is $d = 5.2$. The graph is above it in three parts.
+>> $0 \le t \le 2.140$, $10.426 \le t \le 14.706$ and $22.992 \le t \le 24$ || Write down the parts where the graph is on or above the line. || M1
+~rule Intersections | $f(t) = 4 + 2.5\cos(0.5t)$ and $g(t) = 5.2$
+>> $2.1402\ldots + (14.706\ldots - 10.426\ldots) + (24 - 22.992\ldots)$ || Add the lengths of the three parts. || M1
+~rule Keep unrounded values | use the values from the calculator, not the rounded times
+>> $= 7.43 \; (7.4283\ldots)$ hours || Round at the end. || A1
+~check The other parts add to $8.2858 + 8.2858 = 16.57$ hours, and $24 - 16.57 = 7.43$.
+= $7.43$ hours
+?? abs(2.1402832+(14.7066538-10.4260874)+(24-22.9924580)-7.43)<.005
 @@page 4 | Where two graphs meet | G-Solv INTSECT |  | Two graphs | C
 Solve an equation by drawing each side as a graph and finding where they cross.
 @@text When to use it

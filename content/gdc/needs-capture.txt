@@ -8,6 +8,22 @@ zo-1
 zo-2
 zc-1
 zc-2
+m1
+m3
+mb
+mo
+ma-1
+ma-3
+ma-2
+x1
+x3-1
+x3-2
+xb
+xo
+xa-1
+xa-2
+xa-3
+xa-4
 graph-zeros, way 1, step 2
 graph-zeros, way 1, step 3
 graph-zeros, way 1, step 4
@@ -17,3 +33,15 @@ graph-zeros, way 1, step 7
 graph-zeros, way 2, step 3
 graph-zeros, way 2, step 4
 graph-zeros, way 2, step 5
+graph-max-min, way 1, step 2
+graph-max-min, way 1, step 3
+graph-max-min, way 1, step 6
+graph-max-min, way 1, step 8
+graph-max-min, way 1, step 9
+graph-x-for-given-y, way 1, step 2
+graph-x-for-given-y, way 1, step 3
+graph-x-for-given-y, way 1, step 4
+graph-x-for-given-y, way 1, step 5
+graph-x-for-given-y, way 1, step 6
+graph-x-for-given-y, way 1, step 7
+graph-x-for-given-y, way 1, step 8

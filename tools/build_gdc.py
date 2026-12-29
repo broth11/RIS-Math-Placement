@@ -10,7 +10,7 @@ SCREENS below            single screens for questions and solutions. [[lcd name]
 Every number on a screen is worked out here, never typed, and shown the way the calculator shows it (cg).
 To use a real screen from the emulator in place of a drawn one, give the screen or step "img": "path under docs/"."""
 import json
-from math import exp, floor, log, log10
+from math import acos, cos, exp, floor, log, log10, pi
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -96,6 +96,35 @@ f = lambda t: 30 + 8 * t - 4.9 * t * t
 V["zo"] = [root(f, -3, 0), root(f, 0, 5)]; S["zo-1"], S["zo-2"] = (graph([f], [-3, 5, -15, 40], t, head="ROOT") for t in V["zo"])
 f = lambda t: 8 * t * exp(-0.6 * t) - 2
 V["zc"] = [root(f, 0, 1), root(f, 2, 9)]; S["zc-1"], S["zc-2"] = (graph([f], [0, 10, -4, 5], t, head="ROOT") for t in V["zc"])
+
+# Page 2, maximum and minimum points
+f = lambda x: -2 * x * x + 17 * x - 20
+S["m1"] = graph([f], [0, 9, -6, 20], 4.25, head="MAX")
+f = lambda x: x ** 3 - 6 * x * x + 9 * x + 1
+S["m3"] = graph([f], [0, 5, -5, 24], 1, head="MAX")
+f = lambda x: exp(x) - 4 * x
+S["mb"] = graph([f], INIT, log(4), head="MIN")
+f = lambda x: 4 * x ** 3 - 100 * x * x + 600 * x
+V["mo"] = root(lambda x: 12 * x * x - 200 * x + 600, 1, 6); S["mo"] = graph([f], [0, 10, -250, 1200], V["mo"], head="MAX")
+f = lambda x: x ** 4 - 5 * x * x + 2 * x + 3
+V["ma"] = [root(lambda x: 4 * x ** 3 - 10 * x + 2, *t) for t in ((-3, -1), (0, 1), (1, 2))]
+S["ma-1"], S["ma-3"], S["ma-2"] = (graph([f], [-4, 4, -9, 8], t, head=h) for t, h in zip(V["ma"], ("MIN", "MAX", "MIN")))
+
+# Page 3, x for a given y
+def xcal(f, win, x, y):
+    assert abs(f(x) - y) < 1e-6
+    return graph([f], win, x, head="X-CAL")
+f = lambda t: 22 + 68 * 0.93 ** t
+V["x1"] = log(28 / 68) / log(0.93); S["x1"] = xcal(f, [0, 40, -15, 100], V["x1"], 50)
+f = lambda t: 1.8 + 12 * t - 4.9 * t * t
+V["x3"] = [root(lambda t: f(t) - 6, *t) for t in ((0, 1), (1.3, 3))]; S["x3-1"], S["x3-2"] = (xcal(f, [0, 3, -2, 11], t, 6) for t in V["x3"])
+f = lambda x: 0.3 * x ** 3 + x
+V["xb"] = root(lambda x: f(x) - 2, 0, 3); S["xb"] = xcal(f, INIT, V["xb"], 2)
+f = lambda t: 850 * 1.042 ** t
+V["xo"] = log(1500 / 850) / log(1.042); S["xo"] = xcal(f, [0, 25, -400, 2400], V["xo"], 1500)
+f = lambda t: 4 + 2.5 * cos(0.5 * t)
+a = 2 * acos(0.48); V["xa"] = [a, 4 * pi - a, 4 * pi + a, 8 * pi - a]
+for i, t in enumerate(V["xa"], 1): S[f"xa-{i}"] = xcal(f, [0, 24, -2, 8], t, 5.2)
 
 # Where docs/img/gdc/ has a capture of a screen from the emulator (fx-CG Manager PLUS), the page shows the capture and
 # the computed screen gives the text for screen readers. With no capture on disk, the drawn screen is shown.

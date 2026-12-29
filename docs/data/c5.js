@@ -542,28 +542,1110 @@ window.UNITS.c5={
   {
    "n": 2,
    "title": "Maximum and minimum points",
+   "skills": "G-Solv MAX, MIN",
    "topic": "Points on a graph",
-   "plan": true,
-   "skills": "",
    "uses": [],
-   "goal": "",
-   "blocks": [],
+   "goal": "Find the highest or lowest point of a curve, and decide which coordinate answers the question.",
+   "blocks": [
+    {
+     "k": "text",
+     "h": "When to use it",
+     "t": "A maximum point is higher than the points beside it. A minimum point is lower than the points beside it. Use G-Solv when a question asks for:\n\n- \"the coordinates of the maximum point\" or \"the vertex\"\n- \"the greatest profit\", \"the least cost\" or \"the largest area\"\n- \"the range of $f$\", which starts or ends at a highest or lowest point\n\n[[plot -2 4 -4 10 | fn -x^3+3x^2+2x-1 | dots -0.291,-1.303 2.291,7.303 | tag -0.291,-1.303 s minimum | tag 2.291,7.303 n maximum | step 1 2]]\n\nThis is $y = -x^3 + 3x^2 + 2x - 1$. It has one minimum point and one maximum point.\n\nEach point has two coordinates, and they answer different questions. The $y$-coordinate is the greatest or least value. The $x$-coordinate is where, or when, it happens."
+    },
+    {
+     "k": "text",
+     "h": "Do it on your calculator",
+     "t": "Find the maximum and minimum points of $y = -x^3 + 3x^2 + 2x - 1$. The first window is too small for this graph, so the guide sets the window before drawing.\n\n[[gdc graph-max-min]]"
+    },
+    {
+     "k": "text",
+     "h": "What to write on paper",
+     "t": "- **the function**, or a quick sketch with the point marked\n- **the name of the point**: \"maximum point at\"\n- **both coordinates, rounded**: $(2.29, 7.30)$ and $(-0.291, -1.30)$ (3 s.f.)\n\nIf the question asks for a greatest value, finish with a sentence: \"The greatest height is $7.30$ m, after $2.29$ s.\""
+    },
+    {
+     "k": "trap",
+     "h": "Watch out: the ends of an interval",
+     "t": "MAX finds a point where the graph turns. On an interval such as $0 \\le x \\le 5$, the greatest value may be at an end, where the graph does not turn. Work out the function at both ends and compare."
+    }
+   ],
    "graphs": {},
-   "qs": [],
+   "qs": [
+    {
+     "id": "c5-p2-m1",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "A shop sells a drink for $x$ dollars. Its daily profit is $P(x) = -2x^2 + 17x - 20$ dollars. The screen shows the graph after MAX.\n\n[[lcd m1]]\n\nWhat is the greatest daily profit?",
+     "opts": [
+      {
+       "t": "$4.25$ dollars",
+       "fb": "This is the price that gives the greatest profit.",
+       "ok": false,
+       "y": "Read the $x$-coordinate, which says where the maximum is, not how big it is."
+      },
+      {
+       "t": "$20.375$ dollars",
+       "fb": "Adding a price to a profit does not mean anything here.",
+       "ok": false,
+       "y": "Added the two coordinates of the point."
+      },
+      {
+       "t": "$16.125$ dollars, or about $16.13$ dollars",
+       "fb": "The profit is the output, so it is the $y$-coordinate of the highest point.",
+       "ok": true
+      },
+      {
+       "t": "$68.53$ dollars",
+       "fb": "The profit is already given by $P$, so there is nothing to multiply.",
+       "ok": false,
+       "y": "Multiplied price by profit, as if $y$ were a number of drinks."
+      }
+     ],
+     "sol": [
+      {
+       "p": "The point has two numbers. Decide which axis shows the profit."
+      },
+      {
+       "w": "Maximum point $(4.25, 16.125)$",
+       "r": "Read both coordinates from the bottom of the screen.",
+       "rules": [
+        [
+         "Vertex of a parabola",
+         "opens upward: the vertex is the lowest point; opens downward: the highest",
+         "the $x^2$ term is negative, so it opens downward"
+        ]
+       ],
+       "y": "A parabola turns only once, and it turns at its vertex."
+      },
+      {
+       "w": "$P = 16.125 \\approx 16.13$ dollars",
+       "r": "The output of $P$ is the profit, so give the $y$-coordinate."
+      },
+      {
+       "k": "The profit is lower on each side: $P(4) = 16$ and $P(4.5) = 16$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "c5-p2-m2",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "A student draws $y = x^2 - 12x + 40$ in the starting window, $-6.3 \\le x \\le 6.3$ and $-3.1 \\le y \\le 3.1$, and sees no graph. The student wants the minimum point. What should be done first?",
+     "opts": [
+      {
+       "t": "Choose MAX, not MIN",
+       "fb": "The $x^2$ term is positive, so the graph opens upward.",
+       "ok": false,
+       "y": "Changed the command, although the window was the problem."
+      },
+      {
+       "t": "Change the window so that it contains the point $(6, 4)$",
+       "fb": "The lowest point is at $x = 6$ with height $4$, just above the top of this screen.",
+       "ok": true
+      },
+      {
+       "t": "Write that there is no minimum",
+       "fb": "Every parabola that opens upward has a lowest point.",
+       "ok": false,
+       "y": "Took \"not on the screen\" to mean \"does not exist\"."
+      },
+      {
+       "t": "Choose MIN at once",
+       "fb": "The calculator looks for the point in the window, and there is no graph in it.",
+       "ok": false,
+       "y": "Went to G-Solv before the point was on the screen."
+      }
+     ],
+     "sol": [
+      {
+       "p": "The point must be on the screen first. Work out roughly where the parabola turns."
+      },
+      {
+       "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{-12}{2(1)} = 6$",
+       "r": "Find the axis of symmetry.",
+       "rules": [
+        [
+         "Axis of symmetry",
+         "$x = -\\dfrac{b}{2a}$",
+         "$a = 1$, $b = -12$"
+        ]
+       ],
+       "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
+      },
+      {
+       "w": "$y = 6^2 - 12(6) + 40 = 4$",
+       "r": "Find the height there.",
+       "rules": [
+        [
+         "Evaluating an expression",
+         "replace each variable with its value, then follow the order of operations",
+         "$x = 6$"
+        ]
+       ],
+       "y": "The expression is a set of instructions, and the values say what to apply them to."
+      },
+      {
+       "w": "For example, $-2 \\le x \\le 14$ and $-4 \\le y \\le 20$",
+       "r": "Choose a window with this point well inside it.",
+       "rules": [
+        [
+         "Viewing window",
+         "choose $x$ values that cover the inputs and $y$ values that cover the outputs you need",
+         "it must contain $(6, 4)$"
+        ]
+       ],
+       "y": "The screen shows only the part of the graph inside the window, so features outside it are invisible."
+      },
+      {
+       "k": "The top of the starting window is $y = 3.1$, and the lowest point is at $y = 4$, so an empty screen is what to expect."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "c5-p2-m3",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "A student wants the greatest value of $f(x) = x^3 - 6x^2 + 9x + 1$ for $0 \\le x \\le 5$. MAX gives this screen, and the student answers $5$.\n\n[[lcd m3]]\n\nWhat is the correct greatest value?",
+     "opts": [
+      {
+       "t": "$1$",
+       "fb": "This is the $x$-coordinate of the turning point, and also the value at $x = 0$.",
+       "ok": false,
+       "y": "Read the wrong coordinate."
+      },
+      {
+       "t": "There is no greatest value, because the graph keeps rising",
+       "fb": "The interval stops at $x = 5$, so the graph stops there too.",
+       "ok": false,
+       "y": "Forgot that the interval has an end."
+      },
+      {
+       "t": "$5$, because MAX gives the greatest value",
+       "fb": "Look at the right side of the screen. The graph goes above this point.",
+       "ok": false,
+       "y": "Took a local maximum for the greatest value on the interval."
+      },
+      {
+       "t": "$21$",
+       "fb": "The graph is higher at the end $x = 5$ than at the turning point.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "The question gives an interval. Compare the turning point with both ends."
+      },
+      {
+       "w": "Turning point: $f(1) = 5$",
+       "r": "Read this value from the screen.",
+       "rules": [
+        [
+         "Local and global extrema",
+         "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+         "$(1, 5)$ is higher than the points beside it, but that is all"
+        ]
+       ],
+       "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
+      },
+      {
+       "w": "$f(0) = 1$ and $f(5) = 125 - 150 + 45 + 1 = 21$",
+       "r": "Work out the function at both ends.",
+       "rules": [
+        [
+         "Evaluating an expression",
+         "replace each variable with its value, then follow the order of operations",
+         "$x = 0$ and $x = 5$"
+        ]
+       ],
+       "y": "The expression is a set of instructions, and the values say what to apply them to."
+      },
+      {
+       "w": "The greatest value is $21$, at $x = 5$.",
+       "r": "Choose the largest of $5$, $1$ and $21$."
+      },
+      {
+       "k": "On the screen the curve leaves the window near the top right corner, well above the marked point."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "c5-p2-m4",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "For $f(x) = x^2 - 2.6x + 4$, MIN gives $\\text{X} = 1.3$ and $\\text{Y} = 2.31$. What is the range of $f$?",
+     "opts": [
+      {
+       "t": "$f(x) \\ge 1.3$",
+       "fb": "This uses the $x$-coordinate of the lowest point.",
+       "ok": false,
+       "y": "Used the place of the minimum in place of its value."
+      },
+      {
+       "t": "$f(x) \\le 2.31$",
+       "fb": "The parabola opens upward, so the other outputs are larger.",
+       "ok": false,
+       "y": "Turned the inequality the wrong way, as for a maximum."
+      },
+      {
+       "t": "$x \\ge 1.3$",
+       "fb": "The range is about outputs, and $x$ is the input.",
+       "ok": false,
+       "y": "Gave a set of inputs, starting at the lowest point."
+      },
+      {
+       "t": "$f(x) \\ge 2.31$",
+       "fb": "The outputs start at the lowest value, $2.31$, and go up from there.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "The range is the set of all heights of the graph. Start from the lowest one."
+      },
+      {
+       "w": "Minimum point $(1.3, 2.31)$",
+       "r": "Write down the lowest point.",
+       "rules": [
+        [
+         "Vertex of a parabola",
+         "opens upward: the vertex is the lowest point; opens downward: the highest",
+         "the $x^2$ term is positive, so it opens upward"
+        ]
+       ],
+       "y": "A parabola turns only once, and it turns at its vertex."
+      },
+      {
+       "w": "$f(x) \\ge 2.31$",
+       "r": "All other points are higher, so give every output from $2.31$ up.",
+       "rules": [
+        [
+         "Domain and range",
+         "domain: all the inputs ($x$-values); range: all the outputs ($y$-values)",
+         "the lowest output is $2.31$"
+        ]
+       ],
+       "y": "The domain is read along the horizontal axis and the range along the vertical one."
+      },
+      {
+       "k": "One output is $f(0) = 4$, and $4 \\ge 2.31$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "c5-p2-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "One minimum point",
+     "stem": "Let $f(x) = e^x - 4x$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Find the coordinates of the minimum point of the graph of $f$, to 3 significant figures.",
+       "sol": [
+        {
+         "p": "The graph falls while $4x$ grows faster than $e^x$, then rises. So there is one lowest point to find."
+        },
+        {
+         "w": "Draw $y = e^x - 4x$",
+         "r": "Enter it as $\\text{Y1}$, press {{F6}}, then choose G-SOLV, MIN.",
+         "m": "M1",
+         "rules": [
+          [
+           "Local and global extrema",
+           "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+           "look for the lowest point on the screen"
+          ]
+         ],
+         "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
+        },
+        {
+         "f": "[[lcd mb]]",
+         "c": "The starting window already shows it."
+        },
+        {
+         "w": "$(1.39, -1.55)$ from $x = 1.3862\\ldots$, $y = -1.5451\\ldots$",
+         "r": "Read both coordinates and round them.",
+         "m": "A1"
+        },
+        {
+         "k": "Points on each side are higher: $f(1) = e - 4 \\approx -1.28$ and $f(2) = e^2 - 8 \\approx -0.61$."
+        }
+       ],
+       "ans": "$(1.39, -1.55)$"
+      }
+     ],
+     "marks": 2
+    },
+    {
+     "id": "c5-p2-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "The largest box",
+     "stem": "A sheet of card is $30$ cm long and $20$ cm wide. A square of side $x$ cm is cut from each corner, and the sides are folded up to make an open box.\n\n[[geo auto 300 220 | plain 0,0 30,0 30,20 0,20 | part 0,0 5,0 5,5 0,5 | part 25,0 30,0 30,5 25,5 | part 25,15 30,15 30,20 25,20 | part 0,15 5,15 5,20 0,20 | dash 5,5 25,5 | dash 25,5 25,15 | dash 25,15 5,15 | dash 5,15 5,5 | side 30,20 0,20 30 cm | side 0,20 0,0 20 cm | side 5,5 5,0 x | side 25,5 30,5 x]]",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Show that the volume of the box is $V = 4x^3 - 100x^2 + 600x$ cubic centimeters.",
+       "sol": [
+        {
+         "p": "The height of the box is the side of the square. The base loses two squares along each side."
+        },
+        {
+         "w": "Length $30 - 2x$, width $20 - 2x$, height $x$",
+         "r": "Take $2x$ from each side of the card, because a square is cut at both ends.",
+         "m": ""
+        },
+        {
+         "w": "$V = x(30 - 2x)(20 - 2x)$",
+         "r": "Multiply length, width and height.",
+         "m": "M1",
+         "rules": [
+          [
+           "Prism volume",
+           "$V = Bh$, where $B$ is the area of the base",
+           "$B = (30 - 2x)(20 - 2x)$ and $h = x$"
+          ]
+         ],
+         "y": "A prism is the same slice repeated up through its height."
+        },
+        {
+         "w": "$= x(600 - 60x - 40x + 4x^2)$",
+         "r": "Multiply the two brackets.",
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "each term in $30 - 2x$ multiplies each term in $20 - 2x$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+        },
+        {
+         "w": "$= 4x^3 - 100x^2 + 600x$",
+         "r": "Multiply by $x$ and write the powers in order.",
+         "m": "AG",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$x$ multiplies all four terms"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+        },
+        {
+         "k": "At $x = 1$ the box is $28$ by $18$ by $1$, so $V = 504$, and $4 - 100 + 600 = 504$."
+        }
+       ],
+       "ans": "$V = 4x^3 - 100x^2 + 600x$"
+      },
+      {
+       "label": "b",
+       "marks": 1,
+       "text": "Explain why $0 < x < 10$.",
+       "sol": [
+        {
+         "p": "Every side of the box has to be longer than $0$. Look for the side that runs out first."
+        },
+        {
+         "w": "The width $20 - 2x$ must be positive, so $x < 10$. The height $x$ must be positive, so $x > 0$.",
+         "r": "Make each length positive.",
+         "m": "R1"
+        },
+        {
+         "k": "At $x = 10$ the two cuts of $10$ cm use up the whole width of $20$ cm."
+        }
+       ],
+       "ans": "The height needs $x > 0$ and the width needs $20 - 2x > 0$, so $x < 10$."
+      },
+      {
+       "label": "c",
+       "marks": 3,
+       "text": "Find the largest possible volume, and the value of $x$ that gives it.",
+       "sol": [
+        {
+         "p": "Draw $V$ only for the values of $x$ that are possible. The greatest volume is the height of the highest point."
+        },
+        {
+         "w": "Draw $y = 4x^3 - 100x^2 + 600x$ with $0 \\le x \\le 10$ and $-250 \\le y \\le 1200$",
+         "r": "Use the values of $x$ that are possible for the window.",
+         "m": "M1",
+         "rules": [
+          [
+           "Viewing window",
+           "choose $x$ values that cover the inputs and $y$ values that cover the outputs you need",
+           "inputs from $0$ to $10$, outputs up to about $1100$"
+          ]
+         ],
+         "y": "The screen shows only the part of the graph inside the window, so features outside it are invisible."
+        },
+        {
+         "f": "[[lcd mo]]",
+         "c": "Press {{F5}} {{F2}} (MAX)."
+        },
+        {
+         "w": "$x = 3.92$ $(3.9237\\ldots)$ cm",
+         "r": "The $x$-coordinate is the side of the square.",
+         "m": "A1"
+        },
+        {
+         "w": "$V = 1060$ $(1056.3\\ldots)$ cm³",
+         "r": "The $y$-coordinate is the volume.",
+         "m": "A1"
+        },
+        {
+         "k": "With $x = 4$ the box is $22$ by $12$ by $4$, so $V = 1056$, just below the maximum."
+        }
+       ],
+       "ans": "$V = 1060$ cm³ (3 s.f.), when $x = 3.92$ cm"
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "id": "c5-p2-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "How many solutions?",
+     "stem": "Let $f(x) = x^4 - 5x^2 + 2x + 3$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Find the coordinates of the three turning points of the graph of $f$.",
+       "sol": [
+        {
+         "p": "A curve with $x^4$ can fall, rise, fall and rise again. So expect two minimum points with a maximum point between them."
+        },
+        {
+         "w": "Draw $y = x^4 - 5x^2 + 2x + 3$ with $-4 \\le x \\le 4$ and $-9 \\le y \\le 8$",
+         "r": "Choose a window that shows the whole W shape.",
+         "m": "",
+         "rules": [
+          [
+           "Zeros and turns",
+           "degree $n$ allows at most $n$ zeros and $n - 1$ turning points",
+           "$n = 4$, so at most $3$ turning points"
+          ]
+         ],
+         "y": "Each zero uses up one factor of $x$, and a polynomial of degree $n$ has room for only $n$ of them."
+        },
+        {
+         "f": "[[lcd ma-1]]",
+         "c": "MIN gives the lowest point on the left first."
+        },
+        {
+         "w": "$(-1.67, -6.51)$",
+         "r": "Read the first minimum point.",
+         "m": "A1"
+        },
+        {
+         "f": "[[lcd ma-2]]",
+         "c": "Press the right arrow for the other minimum point."
+        },
+        {
+         "w": "$(1.47, -0.195)$",
+         "r": "Read the second minimum point.",
+         "m": "A1"
+        },
+        {
+         "f": "[[lcd ma-3]]",
+         "c": "Draw again and choose MAX."
+        },
+        {
+         "w": "$(0.203, 3.20)$",
+         "r": "Read the maximum point.",
+         "m": "A1"
+        },
+        {
+         "k": "The maximum is between the two minimum points, because $-1.67 < 0.203 < 1.47$."
+        }
+       ],
+       "ans": "$(-1.67, -6.51)$, $(0.203, 3.20)$ and $(1.47, -0.195)$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "The equation $f(x) = k$ has exactly four solutions. Find the possible values of $k$.",
+       "sol": [
+        {
+         "p": "Picture a horizontal line at height $k$ moving up the graph. Count how often it meets the W shape."
+        },
+        {
+         "f": "[[plot -3 3 -8 6 | fn x^4-5x^2+2x+3 | fd 1.5 | tag 2.6,1.5 s y = k | dots -1.673,-6.507 0.203,3.202 1.470,-0.195 | step 1 2]]",
+         "c": "Each solution is a point where the line $y = k$ meets the graph."
+        },
+        {
+         "w": "The line must be above the higher minimum point, so $k > -0.195$.",
+         "r": "Below that height the line misses the right side of the W.",
+         "m": "M1",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           "$f(x)$ and $g(x) = k$"
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
+        },
+        {
+         "w": "The line must be below the maximum point, so $k < 3.20$.",
+         "r": "Above that height the line meets only the two outer arms.",
+         "m": "M1",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           "$f(x)$ and $g(x) = k$"
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
+        },
+        {
+         "w": "$-0.195 < k < 3.20$",
+         "r": "Put the two conditions together.",
+         "m": "A1"
+        },
+        {
+         "n": "At $k = -0.195$ or $k = 3.20$ (the unrounded values) the line touches a turning point, so there are only three solutions."
+        },
+        {
+         "k": "Try $k = 3$: then $x(x^3 - 5x + 2) = 0$, which gives $x = 0$, $x = 2$ and $x = -1 \\pm \\sqrt{2}$. That is four solutions."
+        }
+       ],
+       "ans": "$-0.195 < k < 3.20$"
+      }
+     ],
+     "marks": 6
+    }
+   ],
    "calc": true,
    "mai": false
   },
   {
    "n": 3,
    "title": "Find x for a given y",
+   "skills": "G-Solv X-CAL",
    "topic": "Points on a graph",
-   "plan": true,
-   "skills": "",
    "uses": [],
-   "goal": "",
-   "blocks": [],
+   "goal": "Find the input that gives a known output, and read every answer that fits the question.",
+   "blocks": [
+    {
+     "k": "text",
+     "h": "When to use it",
+     "t": "Use X-CAL when you know the output of a function and need the input. Questions like these ask for it:\n\n- \"When does the temperature reach $50$ degrees?\"\n- \"Find $x$ when $f(x) = 40$\"\n- \"How many years until the population is $1500$?\"\n\n[[plot 0 12 0 130 | fn 120*0.85^x | guide 0,40 6.76,40 | guide 6.76,40 6.76,0 | dots 6.76,40 | step 2 20 | xl t | yl A]]\n\nThis is $A = 120 \\times 0.85^t$, the amount of a medicine in milligrams after $t$ hours. Start at $40$ on the vertical axis, go across to the curve, and go down to read the time. X-CAL does the same thing, with more digits.\n\nIts partner Y-CAL goes the other way: you type $x$, and it gives $y$."
+    },
+    {
+     "k": "text",
+     "h": "Do it on your calculator",
+     "t": "A patient takes $120$ mg of a medicine. After $t$ hours, $A = 120 \\times 0.85^t$ mg are left. Find when $40$ mg are left. On the calculator, $x$ stands for $t$.\n\n[[gdc graph-x-for-given-y]]"
+    },
+    {
+     "k": "text",
+     "h": "What to write on paper",
+     "t": "- **the equation you solved**: $120 \\times 0.85^t = 40$\n- **the answer with its unit**: $t = 6.76$ hours (3 s.f.)\n\nThe words \"X-CAL\" are not working. The equation is."
+    },
+    {
+     "k": "trap",
+     "h": "Watch out: one output, several inputs",
+     "t": "A graph can reach the same height more than once. X-CAL shows the crossing on the left first. Press the right arrow for the others, and then decide which ones answer the question."
+    }
+   ],
    "graphs": {},
-   "qs": [],
+   "qs": [
+    {
+     "id": "c5-p3-m1",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "A cup of tea cools. Its temperature after $t$ minutes is $T = 22 + 68 \\times 0.93^t$ degrees Celsius. The screen shows the graph after X-CAL.\n\n[[lcd x1]]\n\nWhat does the screen tell you?",
+     "opts": [
+      {
+       "t": "The tea cools by $50$ °C in $12.2$ minutes",
+       "fb": "It starts at $22 + 68 = 90$ °C, so it has cooled by $40$ °C.",
+       "ok": false,
+       "y": "Read the temperature as a change in temperature."
+      },
+      {
+       "t": "The tea is at $50$ °C after about $12.2$ minutes",
+       "fb": "The output, $50$, is the temperature. The input, $12.2$, is the time.",
+       "ok": true
+      },
+      {
+       "t": "The tea is at $12.2$ °C after $50$ minutes",
+       "fb": "Check which axis shows the time.",
+       "ok": false,
+       "y": "Swapped the input and the output."
+      },
+      {
+       "t": "The tea reaches room temperature after $12.2$ minutes",
+       "fb": "The room is at $22$ °C, the value that $T$ gets close to.",
+       "ok": false,
+       "y": "Took the value on the screen for the final temperature."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Match each letter on the screen with a quantity in the story."
+      },
+      {
+       "w": "$\\text{X} = t$ and $\\text{Y} = T$",
+       "r": "Say what each axis shows."
+      },
+      {
+       "w": "$22 + 68 \\times 0.93^{12.2267\\ldots} = 50$",
+       "r": "Write what the marked point means as an equation.",
+       "rules": [
+        [
+         "Evaluating an expression",
+         "replace each variable with its value, then follow the order of operations",
+         "$t = 12.2267\\ldots$"
+        ]
+       ],
+       "y": "The expression is a set of instructions, and the values say what to apply them to."
+      },
+      {
+       "k": "The tea starts at $90$ °C and cools toward $22$ °C, so $50$ °C after some minutes makes sense."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "c5-p3-m2",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "The height of a plant is $h(t) = 5 + 3\\sqrt{t}$ centimeters after $t$ days. Its graph is on the screen. Which command finds the height after $20$ days?",
+     "opts": [
+      {
+       "t": "ROOT",
+       "fb": "This finds an input that makes the height $0$.",
+       "ok": false,
+       "y": "Chose the command for zeros, which needs no typed value."
+      },
+      {
+       "t": "X-CAL, then type $20$",
+       "fb": "This finds the day when the height is $20$ cm.",
+       "ok": false,
+       "y": "Used $20$ as a height, although it is a number of days."
+      },
+      {
+       "t": "MAX",
+       "fb": "The height keeps growing, so there is no highest point to find.",
+       "ok": false,
+       "y": "Read \"find the height\" as \"find the greatest height\"."
+      },
+      {
+       "t": "Y-CAL, then type $20$",
+       "fb": "You know the input, $20$ days, and want the output.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "Sort the known number first: is $20$ an input or an output?"
+      },
+      {
+       "w": "$t = 20$ is an input, so $y$ is unknown.",
+       "r": "Decide what is known and what is wanted.",
+       "rules": [
+        [
+         "Domain and range",
+         "domain: all the inputs ($x$-values); range: all the outputs ($y$-values)",
+         "days are inputs, heights are outputs"
+        ]
+       ],
+       "y": "The domain is read along the horizontal axis and the range along the vertical one."
+      },
+      {
+       "w": "Y-CAL with $20$ gives $h = 18.4$ $(18.416\\ldots)$ cm",
+       "r": "Choose the command named after the letter you want."
+      },
+      {
+       "k": "By hand, $5 + 3\\sqrt{20} \\approx 5 + 3(4.472) = 18.4$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "c5-p3-m3",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "A ball has height $h = 1.8 + 12t - 4.9t^2$ meters after $t$ seconds. A student wants the time when the ball is at $6$ meters on its way down. X-CAL gives this screen.\n\n[[lcd x3-1]]\n\nWhat should the student do?",
+     "opts": [
+      {
+       "t": "Double the time, to get $0.846$ seconds",
+       "fb": "At $0.846$ s the ball is still rising.",
+       "ok": false,
+       "y": "Thought that the way down takes the same time as the way up from this point."
+      },
+      {
+       "t": "Choose MAX",
+       "fb": "That finds the highest point, not a height of $6$ m.",
+       "ok": false,
+       "y": "Mixed up \"on the way down\" with \"at the top\"."
+      },
+      {
+       "t": "Write $t = 0.423$ seconds",
+       "fb": "The graph is rising at the marked point.",
+       "ok": false,
+       "y": "Stopped at the first answer without looking at the graph."
+      },
+      {
+       "t": "Press the right arrow for the second time",
+       "fb": "The first crossing is on the way up. The ball passes $6$ m again on the way down.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "\"On the way down\" is a part of the graph. Look at which side of the highest point the marked point is on."
+      },
+      {
+       "w": "The marked point is on the rising part of the graph.",
+       "r": "Compare its place with the highest point.",
+       "rules": [
+        [
+         "Increasing and decreasing",
+         "rises left to right: increasing. Falls: decreasing. Give intervals of $x$",
+         "the graph rises before the highest point and falls after it"
+        ]
+       ],
+       "y": "The interval says for which inputs it happens, and the graph changes direction only at a turning point."
+      },
+      {
+       "f": "[[lcd x3-2]]",
+       "c": "Press the right arrow for the next point with height $6$."
+      },
+      {
+       "w": "$t = 2.03$ $(2.0258\\ldots)$ seconds",
+       "r": "Read the time on the falling part."
+      },
+      {
+       "k": "The highest point is at $t = \\dfrac{12}{9.8} \\approx 1.22$ s, halfway between $0.423$ s and $2.03$ s."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "c5-p3-m4",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "A student draws $y = 4 - x^2$ and uses X-CAL with the value $5$. The calculator finds no answer. What does this mean?",
+     "opts": [
+      {
+       "t": "The answer is $x = 0$",
+       "fb": "At $x = 0$ the output is $4$, not $5$.",
+       "ok": false,
+       "y": "Gave the input of the highest point as the nearest thing to an answer."
+      },
+      {
+       "t": "The window is too small, so a larger window will show the answer",
+       "fb": "This is worth checking, but the highest point of this graph is $(0, 4)$.",
+       "ok": false,
+       "y": "Blamed the window without looking at the shape of the graph."
+      },
+      {
+       "t": "The calculator cannot solve quadratic equations",
+       "fb": "It can. For example, the value $3$ gives $x = -1$ and $x = 1$.",
+       "ok": false,
+       "y": "Took a true answer, \"none\", for a failure."
+      },
+      {
+       "t": "No value of $x$ gives $5$, because the greatest value of $4 - x^2$ is $4$",
+       "fb": "The whole graph is below $y = 5$, in any window.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "Either the answer is outside the window, or there is none. The shape of the graph tells you which."
+      },
+      {
+       "w": "$x^2 \\ge 0$, so $4 - x^2 \\le 4$",
+       "r": "Find the greatest output.",
+       "rules": [
+        [
+         "Vertex of a parabola",
+         "opens upward: the vertex is the lowest point; opens downward: the highest",
+         "it opens downward, with vertex $(0, 4)$"
+        ]
+       ],
+       "y": "A parabola turns only once, and it turns at its vertex."
+      },
+      {
+       "w": "$5 > 4$, so $4 - x^2 = 5$ has no solution.",
+       "r": "Compare the value with the greatest output.",
+       "rules": [
+        [
+         "Domain and range",
+         "domain: all the inputs ($x$-values); range: all the outputs ($y$-values)",
+         "the range is $y \\le 4$"
+        ]
+       ],
+       "y": "The domain is read along the horizontal axis and the range along the vertical one."
+      },
+      {
+       "k": "By algebra, $4 - x^2 = 5$ gives $x^2 = -1$, which no real number satisfies."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "c5-p3-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "A known output",
+     "stem": "Let $f(x) = 0.3x^3 + x$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Solve $f(x) = 2$. Give your answer to 3 significant figures.",
+       "sol": [
+        {
+         "p": "The output is known, $2$, and the input is wanted. That is what X-CAL does."
+        },
+        {
+         "w": "$0.3x^3 + x = 2$",
+         "r": "Write the equation. Then draw $y = 0.3x^3 + x$, choose X-CAL and type $2$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           "$f(x) = 0.3x^3 + x$ and $g(x) = 2$"
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
+        },
+        {
+         "f": "[[lcd xb]]",
+         "c": "The starting window shows the point."
+        },
+        {
+         "w": "$x = 1.32$ $(1.3161\\ldots)$",
+         "r": "Read the $x$-coordinate and round it.",
+         "m": "A1"
+        },
+        {
+         "k": "$0.3(1.3161)^3 + 1.3161 \\approx 0.6839 + 1.3161 = 2.000$."
+        }
+       ],
+       "ans": "$x = 1.32$"
+      }
+     ],
+     "marks": 2
+    },
+    {
+     "id": "c5-p3-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "A growing village",
+     "stem": "The population of a village is modeled by $P = 850 \\times 1.042^t$, where $t$ is the number of years after the start of 2020.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Find $t$ when the population is $1500$.",
+       "sol": [
+        {
+         "p": "The output is $1500$ people. Choose a window tall enough to contain that height before drawing."
+        },
+        {
+         "w": "$850 \\times 1.042^t = 1500$",
+         "r": "Write the equation. Draw $y = 850 \\times 1.042^x$, choose X-CAL and type $1500$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Exponential growth",
+           "$y = a(1 + r)^t$, where $r$ is the rate as a decimal",
+           "$a = 850$, $1 + r = 1.042$"
+          ]
+         ],
+         "y": "Keeping $100\\%$ and adding the rate multiplies the amount by $1 + r$ in every period."
+        },
+        {
+         "f": "[[lcd xo]]",
+         "c": "Window: $0 \\le x \\le 25$, $-400 \\le y \\le 2400$."
+        },
+        {
+         "w": "$t = 13.8$ $(13.805\\ldots)$",
+         "r": "Read the $x$-coordinate and round it.",
+         "m": "A1"
+        },
+        {
+         "k": "Substitute back: $1.042^{13.805} \\approx 1.765$, and $850 \\times 1.765 \\approx 1500$."
+        }
+       ],
+       "ans": "$t = 13.8$"
+      },
+      {
+       "label": "b",
+       "marks": 1,
+       "text": "In which year does the population reach $1500$?",
+       "sol": [
+        {
+         "p": "$t = 0$ is the start of 2020, so count whole years from there."
+        },
+        {
+         "w": "$2020 + 13.8 = 2033.8$, so during 2033",
+         "r": "Add the years, and keep the year that is in progress.",
+         "m": "A1"
+        },
+        {
+         "n": "Do not round $13.8$ up to $14$ here. The start of 2034 is $t = 14$, which is later."
+        },
+        {
+         "k": "$850 \\times 1.042^{13} \\approx 1451$ at the start of 2033, and $850 \\times 1.042^{14} \\approx 1512$ at the start of 2034."
+        }
+       ],
+       "ans": "$2033$"
+      },
+      {
+       "label": "c",
+       "marks": 2,
+       "text": "Find how long the population takes to double from its value at the start of 2020.",
+       "sol": [
+        {
+         "p": "Double the starting value gives a new output, so the same method works again."
+        },
+        {
+         "w": "$850 \\times 1.042^t = 1700$",
+         "r": "Double the starting value: $2 \\times 850 = 1700$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Exponential growth",
+           "$y = a(1 + r)^t$, where $r$ is the rate as a decimal",
+           "the output is $1700$"
+          ]
+         ],
+         "y": "Keeping $100\\%$ and adding the rate multiplies the amount by $1 + r$ in every period."
+        },
+        {
+         "w": "$t = 16.8$ $(16.847\\ldots)$ years",
+         "r": "Use X-CAL with $1700$.",
+         "m": "A1"
+        },
+        {
+         "k": "$1.042^{16.847} \\approx 2.00$, so the population has doubled."
+        }
+       ],
+       "ans": "$16.8$ years"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "id": "c5-p3-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "A ship in a harbor",
+     "stem": "The depth of water in a harbor is $d = 4 + 2.5\\cos(0.5t)$ meters, where $t$ is the time in hours after midnight and the angle is in radians. A ship needs at least $5.2$ meters of water.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Find the four times in the first $24$ hours when the depth is exactly $5.2$ meters.",
+       "sol": [
+        {
+         "p": "The depth goes up and down, so it passes $5.2$ m several times. Expect a new pair of times in every cycle."
+        },
+        {
+         "w": "$4 + 2.5\\cos(0.5t) = 5.2$",
+         "r": "Write the equation. Check that the status bar shows Rad. Draw $y = 4 + 2.5\\cos(0.5x)$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Period of sine and cosine",
+           "period $= \\dfrac{2\\pi}{|b|}$, or $\\dfrac{360^\\circ}{|b|}$",
+           "$b = 0.5$, so one cycle takes $4\\pi \\approx 12.6$ hours"
+          ]
+         ],
+         "y": "One cycle is complete when the angle $bx$ has grown by one full turn."
+        },
+        {
+         "f": "[[lcd xa-1]]",
+         "c": "Window: $0 \\le x \\le 24$, $-2 \\le y \\le 8$. X-CAL with $5.2$ gives the first time."
+        },
+        {
+         "w": "$t = 2.14$ $(2.1402\\ldots)$ and $t = 10.4$ $(10.426\\ldots)$",
+         "r": "Press the right arrow for the second time.",
+         "m": "A1"
+        },
+        {
+         "f": "[[lcd xa-4]]",
+         "c": "Press the right arrow twice more. This is the last time before $24$ hours."
+        },
+        {
+         "w": "$t = 14.7$ $(14.706\\ldots)$ and $t = 23.0$ $(22.992\\ldots)$",
+         "r": "Read the third and fourth times.",
+         "m": "A1"
+        },
+        {
+         "k": "The first and third times are one cycle apart: $14.706 - 2.140 = 12.566 = 4\\pi$."
+        }
+       ],
+       "ans": "$t = 2.14$, $t = 10.4$, $t = 14.7$ and $t = 23.0$ hours"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "For how many hours of the first $24$ hours is the water deep enough for the ship?",
+       "sol": [
+        {
+         "p": "The water is deep enough where the graph is on or above $5.2$. Mark those parts on the graph, including the ones at each end of the day."
+        },
+        {
+         "f": "[[plot 0 24 0 8 | fn 4+2.5*cos(0.5x) | fd 5.2 | dots 2.14,5.2 10.43,5.2 14.71,5.2 22.99,5.2 | step 4 2 | xl t | yl d]]",
+         "c": "The dashed line is $d = 5.2$. The graph is above it in three parts."
+        },
+        {
+         "w": "$0 \\le t \\le 2.140$, $10.426 \\le t \\le 14.706$ and $22.992 \\le t \\le 24$",
+         "r": "Write down the parts where the graph is on or above the line.",
+         "m": "M1",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           "$f(t) = 4 + 2.5\\cos(0.5t)$ and $g(t) = 5.2$"
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
+        },
+        {
+         "w": "$2.1402\\ldots + (14.706\\ldots - 10.426\\ldots) + (24 - 22.992\\ldots)$",
+         "r": "Add the lengths of the three parts.",
+         "m": "M1",
+         "rules": [
+          [
+           "Keep unrounded values",
+           "store a value and use every digit until the final answer",
+           "use the values from the calculator, not the rounded times"
+          ]
+         ],
+         "y": "A small rounding error grows when the number is multiplied or raised to a power."
+        },
+        {
+         "w": "$= 7.43$ $(7.4283\\ldots)$ hours",
+         "r": "Round at the end.",
+         "m": "A1"
+        },
+        {
+         "k": "The other parts add to $8.2858 + 8.2858 = 16.57$ hours, and $24 - 16.57 = 7.43$."
+        }
+       ],
+       "ans": "$7.43$ hours"
+      }
+     ],
+     "marks": 6
+    }
+   ],
    "calc": true,
    "mai": false
   },

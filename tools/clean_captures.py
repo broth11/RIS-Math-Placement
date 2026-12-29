@@ -16,7 +16,7 @@ for f in sorted(glob.glob(sys.argv[1]+'/raw-*.png')):
     if n in('menu','solver-2-equation'):
         o=im.resize((1188,672),Image.LANCZOS).quantize(256,dither=0)
     else:
-        P=B if n.startswith('solver') or n.endswith('-w') else Y if '-y' in n or n.endswith('empty') else G
+        P=B[:3] if 'vwin' in n else B if n.startswith('solver') or n.endswith(('-w','vwin')) else Y if '-y' in n or n.endswith('empty') else G
         o=im.copy();px=o.load();c={}
         for y in range(224):
             for x in range(396):
