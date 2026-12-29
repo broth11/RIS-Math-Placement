@@ -1,0 +1,19 @@
+Drawn screens that still need a real capture from the emulator. Written by tools/build_gdc.py.
+z1
+z3
+z3-wide
+zb-1
+zb-2
+zo-1
+zo-2
+zc-1
+zc-2
+graph-zeros, way 1, step 2
+graph-zeros, way 1, step 3
+graph-zeros, way 1, step 4
+graph-zeros, way 1, step 5
+graph-zeros, way 1, step 6
+graph-zeros, way 1, step 7
+graph-zeros, way 2, step 3
+graph-zeros, way 2, step 4
+graph-zeros, way 2, step 5

@@ -10,7 +10,7 @@ SCREENS below            single screens for questions and solutions. [[lcd name]
 Every number on a screen is worked out here, never typed, and shown the way the calculator shows it (cg).
 To use a real screen from the emulator in place of a drawn one, give the screen or step "img": "path under docs/"."""
 import json
-from math import exp, floor, log10
+from math import exp, floor, log, log10
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -41,9 +41,12 @@ def curve(f, win, n=240):
         pts.append([round(x, 4), None if y < y0 - 2 * (y1 - y0) or y > y1 + 2 * (y1 - y0) else round(y, 4)])
     return pts
 
-def graph(fs, win, at=None, fk=GRAPH_KEYS):
+def graph(fs, win, at=None, fk=GRAPH_KEYS, head="INTSECT"):
     s = {"type": "graph", "curves": [curve(f, win) for f in fs], "win": win, "sb": SB, "fk": fk}
-    if at is not None:
+    if at is not None and head != "INTSECT":        # ROOT, MAX or MIN on one graph
+        y = 0 if head == "ROOT" else fs[0](at)
+        s |= {"mark": [at, y], "head": head, "foot": [f"X={cg(at)}", f"Y={cg(y)}"], "fk": []}
+    elif at is not None:
         y = fs[0](at)
         assert abs(y - fs[1](at)) < 1e-6
         s |= {"mark": [at, y], "head": "INTSECT", "foot": [f"X={cg(at)}", f"Y={cg(y)}"], "fk": []}
@@ -81,14 +84,39 @@ f, g, w = lambda x: 2 ** x, lambda x: x ** 3, [-2, 12, -300, 1400]
 V["power"] = [root(lambda x: f(x) - g(x), 1, 2), root(lambda x: f(x) - g(x), 8, 12)]
 S["power-0"] = graph([f, g], [-3, 5, -3, 12], V["power"][0]); S["power-w"] = window(w, 1, 200, 6); S["power-2"] = graph([f, g], w, V["power"][1])
 
-# Every screen above was also captured on the emulator (fx-CG Manager PLUS). The capture is what the page shows,
-# and the computed screen gives the text for screen readers. With no capture on disk, the drawn screen is shown.
+
+# Page 1, zeros
+f, w = lambda x: log(x + 3) - 1 if x > -3 else -99, INIT
+V["z1"] = root(f, -2, 2); S["z1"] = graph([f], w, V["z1"], head="ROOT")
+f = lambda x: 0.2 * x ** 3 - 1.6 * x * x - 0.2 * x + 1.6
+S["z3"] = graph([f], INIT); S["z3-wide"] = graph([f], [-4, 10, -18, 12], 8, head="ROOT")
+f = lambda x: 2 ** x - x - 4
+V["zb"] = [root(f, -5, -3), root(f, 2, 3)]; S["zb-1"], S["zb-2"] = (graph([f], INIT, t, head="ROOT") for t in V["zb"])
+f = lambda t: 30 + 8 * t - 4.9 * t * t
+V["zo"] = [root(f, -3, 0), root(f, 0, 5)]; S["zo-1"], S["zo-2"] = (graph([f], [-3, 5, -15, 40], t, head="ROOT") for t in V["zo"])
+f = lambda t: 8 * t * exp(-0.6 * t) - 2
+V["zc"] = [root(f, 0, 1), root(f, 2, 9)]; S["zc-1"], S["zc-2"] = (graph([f], [0, 10, -4, 5], t, head="ROOT") for t in V["zc"])
+
+# Where docs/img/gdc/ has a capture of a screen from the emulator (fx-CG Manager PLUS), the page shows the capture and
+# the computed screen gives the text for screen readers. With no capture on disk, the drawn screen is shown.
 for name, s in S.items():
     if (ROOT / f"docs/img/gdc/{name}.png").exists(): s["img"] = f"img/gdc/{name}.png"
 
 if __name__ == "__main__":
     D = ROOT / "content/gdc"
     cards = {c["id"]: c for c in json.loads((D / "cards.json").read_text(encoding="utf-8"))}
+    # A step names its capture in "cap". The page shows the capture if it is on disk, and then needs no curve points.
+    for c in cards.values():
+        for s in {id(s): s for w in c.get("methods") or [c] for s in w["steps"]}.values():
+            n = s.pop("cap", None)
+            if n and (ROOT / f"docs/img/gdc/{n}.png").exists(): s["img"] = f"img/gdc/{n}.png"
+        if c.get("methods"): c["steps"] = []
+    need = [n for n in S if "img" not in S[n]]
+    for c in cards.values():
+        for i, w in enumerate(c["methods"], 1): need += [f"{c['id']}, way {i}, step {j}" for j, s in enumerate(w["steps"], 1) if "img" not in s]
+    (D / "needs-capture.txt").write_text("Drawn screens that still need a real capture from the emulator. Written by tools/build_gdc.py.\n" + "\n".join(need) + "\n", encoding="utf-8")
+    for s in [s for c in cards.values() for w in c["methods"] for s in w["steps"]]:
+        if s.get("img") and "curves" in s["s"]: s["s"]["curves"] = []
     base = json.loads((D / "base.json").read_text(encoding="utf-8"))
     (ROOT / "docs/data/gdc.js").write_text("window.GDC=" + json.dumps({"cards": cards, "screens": S, **base}, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
     print(f"gdc.js: {len(cards)} guides, {len(S)} screens"); print(json.dumps(V))

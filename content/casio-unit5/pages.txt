@@ -1,4 +1,144 @@
-@@plan 1 | Zeros of a function | Points on a graph
+@@page 1 | Zeros of a function | G-Solv ROOT |  | Points on a graph | C
+Find where a graph crosses the $x$-axis, and use it to solve equations of the form $f(x) = 0$.
+@@text When to use it
+A zero of $f$ is an input that makes $f(x) = 0$. On a graph it is where the curve meets the $x$-axis. Three kinds of question ask for one:
+
+- "Find the zeros of $f$" or "find the $x$-intercepts"
+- "Solve $f(x) = 0$", or any equation that you can rewrite with $0$ on one side
+- "When does the ball hit the ground?" or "When does the company break even?", where a height or a profit is $0$
+
+[[plot -4 4 -4 3 | fn 0.5x^3-2x-1 | dots -1.675,0 -0.539,0 2.214,0 | step 1 1]]
+
+This is $f(x) = 0.5x^3 - 2x - 1$. It meets the $x$-axis three times, so it has three zeros.
+
+The calculator calls a zero a **root**, so the command is ROOT.
+@@text Do it on your calculator
+Find the zeros of $f(x) = 0.5x^3 - 2x - 1$. Way 1 works for every function. Way 2 is quick, but it works only for polynomials.
+
+[[gdc graph-zeros]]
+@@text What to write on paper
+- **what you solved**: $0.5x^3 - 2x - 1 = 0$
+- **every zero, rounded once at the end**: $x = -1.68$, $x = -0.539$ or $x = 2.21$ (3 s.f.)
+
+In a question about time, length or money, some zeros may not make sense. Write them down, then reject them with a reason: "$t = -1.79$ is before the start, so $t = 3.42$".
+@@trap Watch out: ROOT needs zero on one side
+ROOT finds where one graph crosses the $x$-axis. To solve $x^3 = 4x + 2$ with it, first move everything to one side and enter $x^3 - 4x - 2$. If you enter only $x^3$, ROOT answers a different question.
+@@mcq Key idea
+The screen shows $f(x) = \ln(x + 3) - 1$ after ROOT.
+
+[[lcd z1]]
+
+What is the zero of $f$, to 3 significant figures?
+* $x = -0.282$ :: The graph crosses the $x$-axis there, so this input makes $f(x) = 0$.
+- $y = 0$ :: Every zero has $y = 0$. The question asks which input gives that output. ::: Gave the output at the crossing, not the input.
+- $x = -0.28$ :: Count the digits from the $2$. This answer has only two of them. ::: Rounded to 2 significant figures, or to 2 decimal places.
+- $x = 0.282$ :: Look at the sign on the screen, and at which side of the $y$-axis the cross is on. ::: Lost the negative sign when copying the value.
+~plan A zero is an input. Find the coordinate on the screen that is the input, and check its sign against the picture.
+>> $\ln(x + 3) - 1 = 0$ || Say what the crossing means: the output is $0$.
+~rule Zeros of a function | $f(x) = \ln(x + 3) - 1$
+>> $x = -0.282 \; (-0.28171\ldots)$ || Read the $\text{X}$ value and round it to 3 significant figures.
+~rule Significant figures | count from the $2$: $0.2817\ldots$ rounds to $0.282$
+~check By algebra, $\ln(x + 3) = 1$ gives $x = e - 3 = -0.28171\ldots$
+@@mcq First step
+A student wants to solve $x^3 = 4x + 2$ with ROOT. What should go in $\text{Y1}$?
+* $x^3 - 4x - 2$ :: Its zeros are exactly the values of $x$ for which the two sides are equal.
+- $x^3$ :: Its only zero is $x = 0$, which does not make the two sides equal. ::: Entered one side only, so the other side was ignored.
+- $x^3 - 4x + 2$ :: Check the sign of the $2$ after it moves to the other side. ::: Subtracted $4x$ but forgot to subtract the $2$ as well.
+- $x^3 + 4x + 2$ :: Both terms on the right have to be subtracted. ::: Copied the terms across without changing their signs.
+~plan ROOT looks for an output of $0$. So rewrite the equation until one side is $0$.
+>> $x^3 - 4x - 2 = 0$ || Subtract $4x$ and $2$ from both sides.
+~rule Zeros of a function | $f(x) = x^3 - 4x - 2$
+>> Enter $x^3 - 4x - 2$ as $\text{Y1}$ || Draw the side that is not $0$.
+~check Test a number in both forms: at $x = 1$, $x^3 - (4x + 2) = 1 - 6 = -5$, and $1^3 - 4(1) - 2 = -5$.
+@@mcq Common mistake
+A student draws $f(x) = 0.2x^3 - 1.6x^2 - 0.2x + 1.6$ and writes "the zeros are $-1$ and $1$".
+
+[[lcd z3]]
+
+What is wrong with this answer?
+* There may be more zeros outside the window :: The curve is still going down where it leaves the screen. A cubic with a positive $x^3$ term has to come up again on the right.
+- Nothing, because the screen shows two crossings :: The screen shows only $x$-values from $-6.3$ to $6.3$ and $y$-values from $-3.1$ to $3.1$. ::: Took the window for the whole graph.
+- $1$ is not a zero :: Put it in: $0.2 - 1.6 - 0.2 + 1.6 = 0$. ::: Doubted a value that can be tested in one line.
+- The zeros should be read from the $y$-axis :: The $y$-axis shows the output at $x = 0$. ::: Mixed up the $y$-intercept with the zeros.
+~plan Ask what the graph does after it leaves the screen, using what you know about its shape.
+>> The $x^3$ term is positive, so the graph ends by rising. || Compare the shape on the screen with the shape of a cubic.
+~rule Zeros and turns | $n = 3$, so there can be up to $3$ zeros
+>> [[lcd z3-wide]] || With $-4 \le x \le 10$ and $-18 \le y \le 12$, the third crossing is on the screen.
+>> $x = -1$, $x = 1$ or $x = 8$ || Press {{F5}} {{F1}} (ROOT), then the right arrow for each next zero.
+~rule Viewing window | inputs up to $10$ and outputs down to $-18$
+~check It factors: $0.2(x - 8)(x - 1)(x + 1)$ gives $0.2x^3 - 1.6x^2 - 0.2x + 1.6$.
+@@mcq Conclusion
+A ball is thrown up from $2$ meters. Its height is $h(t) = 2 + 15t - 4.9t^2$ meters after $t$ seconds. ROOT gives $-0.12798$ and $3.18920$. Which conclusion is correct?
+* It lands after $3.19$ seconds :: The height is $0$ when the ball lands, and the time must be after the throw.
+- It lands after $0.128$ seconds :: A negative time cannot be turned into a positive one. It is a different input. ::: Dropped the negative sign to make the first answer look possible.
+- It lands after $3.19$ seconds or $-0.128$ seconds :: The ball lands once, and time starts at $t = 0$. ::: Solved the equation but did not go back to the situation.
+- It is in the air for $3.32$ seconds :: This is the distance between the two zeros. The ball leaves the hand at $t = 0$. ::: Subtracted the zeros, as if the throw began at $t = -0.128$.
+~plan Both values solve the equation. Decide which one fits a ball that is thrown at $t = 0$.
+>> $h(t) = 0$ || Say what landing means for the height.
+~rule Zeros of a function | $f(t) = 2 + 15t - 4.9t^2$
+>> $t = 3.19 \; (3.18920\ldots)$ seconds || Reject $t = -0.128$, because it is before the throw.
+~check After $3$ seconds the height is $2 + 45 - 44.1 = 2.9$ m, so landing a little later makes sense.
+@@frq Basic | Two zeros
+Let $f(x) = 2^x - x - 4$.
+(a) [3] Find the two zeros of $f$ to 3 significant figures.
+~plan The unknown is both in an exponent and outside it, so algebra will not give $x$. Draw the graph and look for its crossings with the $x$-axis.
+>> $2^x - x - 4 = 0$ || Write the equation that a zero has to satisfy. || M1
+~rule Zeros of a function | $f(x) = 2^x - x - 4$
+>> [[lcd zb-1]] || Draw $y = 2^x - x - 4$ and press {{F5}} {{F1}} (ROOT).
+>> $x = -3.93 \; (-3.9346\ldots)$ || Read the first zero and round it. || A1
+>> [[lcd zb-2]] || Press the right arrow for the next zero.
+>> $x = 2.76 \; (2.7562\ldots)$ || Read the second zero and round it. || A1
+~check $2^{2.7562} \approx 6.756$ and $2.7562 + 4 \approx 6.756$, so the difference is $0$.
+= $x = -3.93$ and $x = 2.76$
+?? all(abs(2**x-x-4)<1e-5 for x in [-3.9346016356,2.7562153040])
+@@frq On-level | A stone from a cliff
+A stone is thrown up from the top of a cliff that is $30$ meters above the sea. Its height above the sea after $t$ seconds is $h(t) = 30 + 8t - 4.9t^2$ meters.
+(a) [3] Find when the stone hits the sea.
+~plan At the sea the height is $0$, so the time is a zero of $h$. Only a time after the throw can be the answer.
+>> $30 + 8t - 4.9t^2 = 0$ || Set the height equal to $0$. || M1
+~rule Zeros of a function | $f(t) = 30 + 8t - 4.9t^2$
+>> [[lcd zo-1]] || Enter it with $x$ for $t$. Window: $-3 \le x \le 5$, $-15 \le y \le 40$. ROOT gives the zero on the left first.
+>> [[lcd zo-2]] || Press the right arrow for the second zero.
+>> $t = -1.79$ or $t = 3.42 \; (3.4218\ldots)$ || Read both zeros. || A1
+>> $t = 3.42$ seconds || Reject $t = -1.79$, because it is before the throw. || R1
+~check By the quadratic formula, $t = \dfrac{8 + \sqrt{64 + 588}}{9.8} \approx 3.42$.
+= $t = 3.42$ seconds
+?? abs(30+8*3.4218663949-4.9*3.4218663949**2)<1e-5
+(b) [2] A boat has a deck $6$ meters above the sea. Write down the function whose zero gives the time when the stone is $6$ meters above the sea, and find that time.
+~plan The height should now be $6$, not $0$. Move the $6$ to the other side so that ROOT can still be used.
+>> $30 + 8t - 4.9t^2 - 6 = 24 + 8t - 4.9t^2$ || Subtract $6$, so that the new function is $0$ when the height is $6$. || M1
+~rule Zeros of a function | $f(t) = 24 + 8t - 4.9t^2$
+>> $t = 3.17 \; (3.1748\ldots)$ seconds || Use ROOT again and keep the zero after the throw. || A1
+~check This is a little before $3.42$ seconds, which is right, because the stone passes the deck before it reaches the sea.
+= $f(t) = 24 + 8t - 4.9t^2$, and $t = 3.17$ seconds
+?? abs(24+8*((8+(64+4*4.9*24)**.5)/9.8)-4.9*((8+(64+4*4.9*24)**.5)/9.8)**2)<1e-6 and abs((8+(64+4*4.9*24)**.5)/9.8-3.17)<.005
+@@frq Advanced | How long a medicine works
+After $t$ hours, the concentration of a medicine in the blood is $C(t) = 8te^{-0.6t}$ milligrams per liter. The medicine works while the concentration is at least $2$ milligrams per liter.
+(a) [1] Write down a function whose zeros are the times when the concentration is exactly $2$ milligrams per liter.
+~plan ROOT finds an output of $0$. Look for a function that is $0$ exactly when $C(t)$ is $2$.
+>> $f(t) = 8te^{-0.6t} - 2$ || Subtract $2$ from the concentration. || A1
+~rule Zeros of a function | $f(t) = 0$ when $C(t) = 2$
+~check If the concentration is above $2$, then $f(t)$ is positive, and if it is below $2$, then $f(t)$ is negative.
+= $f(t) = 8te^{-0.6t} - 2$
+(b) [3] Find the two times when the concentration is $2$ milligrams per liter.
+~plan The concentration rises and then falls, so expect one crossing on the way up and one on the way down.
+>> $8te^{-0.6t} - 2 = 0$ || Enter $y = 8xe^{-0.6x} - 2$. Window: $0 \le x \le 10$, $-4 \le y \le 5$. || M1
+~rule Zeros of a function | $f(t) = 8te^{-0.6t} - 2$
+>> [[lcd zc-1]] || The first zero, on the way up.
+>> $t = 0.299 \; (0.29915\ldots)$ hours || Read the first value. || A1
+>> [[lcd zc-2]] || Press the right arrow for the second zero, on the way down.
+>> $t = 4.99 \; (4.9893\ldots)$ hours || Read the second value. || A1
+~check $C(4.9893) = 8(4.9893)e^{-2.9936} \approx 39.91 \times 0.0501 \approx 2.00$.
+= $t = 0.299$ hours and $t = 4.99$ hours
+?? all(abs(8*t*2.718281828459045**(-.6*t)-2)<1e-6 for t in [0.2991521139,4.9893249780])
+(c) [2] Find for how long the medicine works. Give your answer in hours and minutes, to the nearest minute.
+~plan It works while the graph of $C(t) - 2$ is on or above the axis, which is the time between the two zeros.
+>> $4.9893\ldots - 0.29915\ldots = 4.6901\ldots$ hours || Subtract the unrounded times. || M1
+~rule Keep unrounded values | use $4.9893\ldots$ and $0.29915\ldots$
+>> $0.6901\ldots \times 60 = 41.4\ldots$, so $4$ hours $41$ minutes || Change the decimal part into minutes. || A1
+~check $4$ hours $41$ minutes is $4 + \frac{41}{60} \approx 4.68$ hours, close to $4.69$.
+= $4$ hours $41$ minutes
+?? round((4.9893249780-0.2991521139)*60)==4*60+41
 @@plan 2 | Maximum and minimum points | Points on a graph
 @@plan 3 | Find x for a given y | Points on a graph
 @@page 4 | Where two graphs meet | G-Solv INTSECT |  | Two graphs | C
