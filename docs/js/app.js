@@ -55,6 +55,30 @@ Object.keys(UNIT0).forEach(c => COURSES[c].units.unshift('z0'));
 const CLASSES = ['math-7', 'math-8-regular', 'math-8-accelerated', 'math-9-applied', 'math-9-regular', 'math-9-accelerated', 'math-10-applied', 'math-10-regular', 'math-10-accelerated', 'ap-precalculus',
   'ap-calculus', 'ap-statistics', 'ib-mai-sl', 'ib-mai-hl', 'ib-maa-sl', 'ib-maa-hl'];
 
+// The same units by the course that teaches them. Each has its own address (taught-...), and shows every skill the site has from that course.
+// Unit 0 and p4 (more placement-test topics) are not taught in one of these courses, so they are not listed.
+const letters = (l, n) => Array.from({length: n}, (_, i) => l + (i + 1)).filter(id => window.UNITS[id]);
+const taught = (name, units, more) => ({name, units, taught: true, later: [], ...more});
+Object.assign(COURSES, {
+  'taught-math-6': taught('Math 6', letters('d', 10)),
+  'taught-math-7-regular': taught('Math 7 Regular', letters('g', 10)),
+  // Same units, numbers and skills as entering Math 8 Accelerated. "like" shares its saved tests too.
+  'taught-math-7-accelerated': taught('Math 7 Accelerated', COURSES['math-8-accelerated'].units, {like: 'math-8-accelerated', only: COURSES['math-8-accelerated'].only, renumber: COURSES['math-8-accelerated'].renumber}),
+  'taught-math-8-regular': taught('Math 8 Regular', letters('e', 10)),
+  'taught-math-8-accelerated': taught('Math 8 Accelerated', letters('f', 11)),
+  'taught-math-9-applied': taught('Math 9 Applied', letters('b', 10)),
+  'taught-math-9-regular': taught('Math 9 Regular', letters('r', 10)),
+  'taught-math-9-accelerated': taught('Math 9 Accelerated', letters('u', 8)),
+  'taught-math-10-regular': taught('Math 10 Regular', letters('t', 8)),
+  'taught-math-10-accelerated': taught('Math 10 Accelerated', letters('a', 6)),
+  'taught-statistics-data-science': taught('Statistics & Data Science', letters('s', 6)),
+  'taught-ap-precalculus': taught('AP Precalculus', letters('p', 3)),
+});
+const TAUGHT = Object.keys(COURSES).filter(c => COURSES[c].taught);
+const leadsTo = c => CLASSES.filter(k => COURSES[k].based === COURSES[c].name).map(k => COURSES[k].name).join(', ');
+// Which of the two lists a course belongs to, and the address of its page.
+const listOf = c => COURSES[c].taught ? TAUGHT : CLASSES, homeOf = c => COURSES[c].taught ? '#taught' : '#home';
+
 const pagesIn = u => Object.fromEntries(u.pages.map(p => [p.n, p]));
 // A unit as one course sees it. Pages are renumbered (no) when some are left out; p.n stays fixed for links.
 const views = {};
@@ -63,7 +87,7 @@ function view(c, id) {
     const only = id === 'z0' ? p => UNIT0[c].includes(p.n) : COURSES[c].only || (() => true), u = window.UNITS[id], no = COURSES[c].borrowed?.[id];
     const pages = u.pages.filter(p => only(p, id)).map((p, i) => ({...p, no: i + 1})), has = new Set(pages.map(p => p.n));
     const keep = L => L.filter(q => q.pages.every(n => has.has(n)));
-    return {...u, pages, no: no || COURSES[c].renumber?.[id] || u.no, set: no ? [] : keep(u.set), setb: no ? undefined : u.setb && keep(u.setb), sp: 'set', key: COURSES[c].only ? `${id}@${c}` : id};
+    return {...u, pages, no: no || COURSES[c].renumber?.[id] || u.no, set: no ? [] : keep(u.set), setb: no ? undefined : u.setb && keep(u.setb), sp: 'set', key: COURSES[c].only ? `${id}@${COURSES[c].like || c}` : id};
   })();
 }
 // The course and unit being shown, its pages by number, and its test length (one minute a mark).
@@ -174,10 +198,14 @@ const top = extra => `<header class="bar">${extra || ''}<a class="brand" href="#
 const count = p => doneIn(p.qs);
 
 /* ---------- choosing a class ---------- */
-function home() {
-  app.innerHTML = `${top()}<main class="wrap"><h1>Which class do you want to enter?</h1>
-  <p class="lede">Pick a class to see the skills it builds on, then practice them with full solutions.</p>
-  <div class="classes">${CLASSES.map(c => COURSES[c] ? `<a class="cls" href="#${c}"><b>${COURSES[c].name}</b><span>${COURSES[c].based ? `Based on ${COURSES[c].based}` : 'Unit 0 skills'}</span></a>` : `<div class="cls"><b>${c}</b><span>Coming later</span></div>`).join('')}</div></main>`;
+// Two ways in: by the class to enter (#home), or by the course that teaches the skills (#taught).
+function home(past) {
+  const tab = (href, name, on) => `<a class="btn" href="${href}"${on ? ' aria-current="page"' : ''}>${name}</a>`;
+  const card = (c, sub) => `<a class="cls" href="#${c}"><b>${esc(COURSES[c].name)}</b><span>${sub}</span></a>`;
+  app.innerHTML = `${top()}<main class="wrap"><nav class="ways" aria-label="Ways to find a course">${tab('#home', 'Class to enter', !past)}${tab('#taught', 'Course taught', past)}</nav>
+  <h1>${past ? 'Which course taught the skills?' : 'Which class do you want to enter?'}</h1>
+  <p class="lede">${past ? 'Pick a course to see the units and skills on this site that it teaches, then practice them with full solutions.' : 'Pick a class to see the skills it builds on, then practice them with full solutions.'}</p>
+  <div class="classes">${past ? TAUGHT.map(c => card(c, `Leads to ${leadsTo(c)}`)).join('') : CLASSES.map(c => card(c, `Based on ${esc(COURSES[c].based)}`)).join('')}</div></main>`;
 }
 
 /* ---------- course pages: course, unit and skill dropdowns in the top bar, with the page below ---------- */
@@ -199,7 +227,7 @@ function shell(cls) {
   F = null;
   const at = here(), p = at && PAGE[+at.split('-p')[1]];
   const drop = (l, name) => `<button data-l="${l}" aria-expanded="false"><span>${name}</span></button>`;
-  app.innerHTML = `<div class="shell">${top(`<a class="btn" href="#home">Courses</a><nav class="crumbs" aria-label="Course, unit and skill">${drop(0, COURSES[C].name)}${at ? drop(1, `Unit ${unitNo(U)}`) + drop(2, p ? `${p.no}. ${inline(p.title)}` : tests(U).find(([sp]) => sp === U.sp)[1]) : drop(1, 'Choose a unit')}</nav>`)}<main class="pane ${cls}"></main></div>`;
+  app.innerHTML = `<div class="shell">${top(`<a class="btn" href="${homeOf(C)}">Courses</a><nav class="crumbs" aria-label="Course, unit and skill">${drop(0, COURSES[C].name)}${at ? drop(1, `Unit ${unitNo(U)}`) + drop(2, p ? `${p.no}. ${inline(p.title)}` : tests(U).find(([sp]) => sp === U.sp)[1]) : drop(1, 'Choose a unit')}</nav>`)}<main class="pane ${cls}"></main></div>`;
   typeset($('.crumbs'));
   return $('.pane');
 }
@@ -224,7 +252,7 @@ function closeFly() {
 function drawFly() {
   const f = $('.fly'), {l, c, u} = F, at = here().split('-')[0], old = [...f.children].map(e => e.scrollTop);
   const back = (k, name) => `<button class="up" data-up="${k}">← ${name}</button>`;
-  f.innerHTML = (l === 0 ? `<div class="col">${CLASSES.map(k => COURSES[k] ? `<button class="pick${k === C ? ' now' : ''}" data-fc="${k}" aria-expanded="${k === c}">${COURSES[k].name}</button>` : `<p class="soon">${k}<small>Coming later</small></p>`).join('')}</div>` : '')
+  f.innerHTML = (l === 0 ? `<div class="col">${listOf(C).map(k => COURSES[k] ? `<button class="pick${k === C ? ' now' : ''}" data-fc="${k}" aria-expanded="${k === c}">${COURSES[k].name}</button>` : `<p class="soon">${k}<small>Coming later</small></p>`).join('')}</div>` : '')
     + (c && l < 2 ? `<div class="col units">${l === 0 ? back('c', 'All courses') : ''}<a class="btn" href="#${c}">${COURSES[c].name} overview</a>${COURSES[c].units.map(id => `<button class="pick${c === C && id === at ? ' now' : ''}" data-fu="${id}" aria-expanded="${id === u}"><span><b>Unit ${unitNo(view(c, id))}</b>${view(c, id).title}</span></button>`).join('')}${laterUnits(c)}</div>` : '')
     + (u ? `<div class="col skills">${l < 2 ? back('u', `${COURSES[c].name} units`) : ''}${skillLinks(c, u)}</div>` : '');
   typeset(f);
@@ -254,8 +282,8 @@ function course() {
   const c = COURSES[C], us = c.units.map(id => view(C, id)), all = us.flatMap(u => u.pages.map(p => [u, p]));
   const next = all.find(([, p]) => count(p) < p.qs.length), begun = all.some(([, p]) => count(p));
   const pane = shell('overview'), lessons = all.some(([, p]) => p.blocks.length), later = laterUnits(C);
-  pane.innerHTML = `<div class="wrap"><h1>Entering ${c.name}</h1>
-  <p class="lede">${c.based ? `This practice is based on ${c.based}.` : 'These are skills to have ready before the course starts.'} Choose a unit, then a skill. Each skill builds on earlier ones, so work in order if the topic is new to you.${lessons ? '' : ' These units have practice questions with full solutions. Lessons will come later.'}</p>
+  pane.innerHTML = `<div class="wrap"><h1>${c.taught ? `Taught in ${esc(c.name)}` : `Entering ${c.name}`}</h1>
+  <p class="lede">${c.taught ? `These are the units on this site that ${esc(c.name)} teaches.` : c.based ? `This practice is based on ${c.based}.` : 'These are skills to have ready before the course starts.'} Choose a unit, then a skill. Each skill builds on earlier ones, so work in order if the topic is new to you.${lessons ? '' : ' These units have practice questions with full solutions. Lessons will come later.'}</p>
   ${c.note ? `<p class="uses">${c.note}</p>` : ''}
   ${next ? `<p><a class="btn primary" href="${to(next[0], 'p' + next[1].n)}">${begun ? 'Continue' : 'Start'}: ${inline(next[1].title)}</a></p>` : ''}
   <h2>Units and skills</h2><div class="map">${us.map(u => { const qs = [...u.pages.flatMap(p => p.qs), ...tests(u).flatMap(t => t[2])]; return `<section class="mu"><h3><b>Unit ${unitNo(u)}</b>${u.title}<small>${doneIn(qs)} of ${qs.length} questions done</small></h3>${skillLinks(C, u.id)}</section>`; }).join('')}${later ? `<section class="mu">${later}</section>` : ''}</div></div>`;
@@ -486,7 +514,7 @@ function route() {
   // Links from before courses were in the address, such as #u1-p3.
   if (/^u\d+-/.test(h)) return location.replace('#math-10-accelerated/' + h);
   const [c, rest = ''] = h.split('/'), m = rest.match(/^([a-z]\d+)-(p(\d+)(-practice)?|(setb?)(-practice|-test|-mark|-results)?)$/);
-  if (!COURSES[c]) { C = null; home(); }
+  if (!COURSES[c]) { C = null; home(c === 'taught'); if (c === 'taught') title = 'Course taught'; }
   else if (!m || !COURSES[c].units.includes(m[1])) { C = c; title = COURSES[c].name; course(); }
   else {
     use(c, m[1], m[5]);

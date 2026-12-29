@@ -33,6 +33,10 @@ h1,h2,h3{letter-spacing:-.02em;line-height:1.15;text-wrap:balance;margin:0}
 .lede{font-size:17px;color:var(--muted);max-width:64ch;margin:10px 0 26px}
 
 /* Class picker */
+.ways{display:inline-flex;gap:4px;max-width:100%;margin-bottom:24px;padding:4px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.ways .btn{border-color:transparent;background:none;color:var(--muted)}
+.ways .btn:hover{color:var(--ink)}
+.ways .btn[aria-current]{background:var(--accent);color:var(--on-accent)}
 .classes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;margin:0 0 26px}
 .cls{display:grid;align-content:center;gap:2px;min-height:84px;padding:14px 18px;border:1px solid var(--line);border-radius:14px;background:var(--surface);text-decoration:none;color:var(--ink)}
 .cls b{font-size:18px;letter-spacing:-.015em}
