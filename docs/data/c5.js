@@ -885,7 +885,7 @@ window.UNITS.c5={
      "type": "frq",
      "level": "On-level",
      "title": "The largest box",
-     "stem": "A sheet of card is $30$ cm long and $20$ cm wide. A square of side $x$ cm is cut from each corner, and the sides are folded up to make an open box.\n\n[[geo auto 300 220 | plain 0,0 30,0 30,20 0,20 | part 0,0 5,0 5,5 0,5 | part 25,0 30,0 30,5 25,5 | part 25,15 30,15 30,20 25,20 | part 0,15 5,15 5,20 0,20 | dash 5,5 25,5 | dash 25,5 25,15 | dash 25,15 5,15 | dash 5,15 5,5 | side 30,20 0,20 30 cm | side 0,20 0,0 20 cm | side 5,5 5,0 x | side 25,5 30,5 x]]",
+     "stem": "A sheet of card is $30$ cm long and $20$ cm wide. A square of side $x$ cm is cut from each corner, and the sides are folded up to make an open box.\n\n[[geo auto 300 220 | plain 0,0 30,0 30,20 0,20 | part 0,0 5,0 5,5 0,5 | part 25,0 30,0 30,5 25,5 | part 25,15 30,15 30,20 25,20 | part 0,15 5,15 5,20 0,20 | dash 5,5 25,5 | dash 25,5 25,15 | dash 25,15 5,15 | dash 5,15 5,5 | side 0,20 30,20 30 cm | side 0,0 0,20 20 cm | side 5,5 5,0 x | side 25,5 30,5 x]]",
      "parts": [
       {
        "label": "a",
@@ -2260,28 +2260,1120 @@ window.UNITS.c5={
   {
    "n": 5,
    "title": "Trig equations in an interval",
+   "skills": "G-Solv INTSECT",
    "topic": "Two graphs",
-   "plan": true,
-   "skills": "",
    "uses": [],
-   "goal": "",
-   "blocks": [],
+   "goal": "Solve a trig equation by drawing both sides, and find every solution in the interval you are given.",
+   "blocks": [
+    {
+     "k": "text",
+     "h": "When to use it",
+     "t": "Use this method when an equation has $\\sin$, $\\cos$ or $\\tan$ in it, the question gives an interval, and it does not ask for an exact answer. Look for:\n\n- \"Solve $3\\sin 2x = 1.5$ for $0 \\le x \\le 2\\pi$\"\n- \"Find all the solutions in the interval\"\n- \"At what times in the first $12$ hours...?\"\n\n[[plot 0 6.2832 -4 4 | fn 3*sin(2x) | fd 1.5 | dots 0.2618,1.5 1.309,1.5 3.4034,1.5 4.4506,1.5 | tag 5.5,1.5 n y = 1.5 | pix 2 | step 1 2]]\n\nThese are $y = 3\\sin 2x$ and $y = 1.5$ for $0 \\le x \\le 2\\pi$. The wave repeats, so the line meets it four times. Each meeting point is one solution."
+    },
+    {
+     "k": "text",
+     "h": "Do it on your calculator",
+     "t": "Solve $3\\sin 2x = 1.5$ for $0 \\le x \\le 2\\pi$. Set two things before you draw: the angle unit and the window. The window is the interval in the question, so every solution is on the screen and there are no extra ones.\n\n[[gdc trig-equation-graph]]"
+    },
+    {
+     "k": "text",
+     "h": "What to write on paper",
+     "t": "- **the equation**, or a sketch of both graphs over the interval\n- **every solution, rounded**: $x = 0.262, \\; 1.31, \\; 3.40, \\; 4.45$ (3 s.f.)\n\nBefore you move on, count the crossings on your sketch and count your answers. The two numbers must match."
+    },
+    {
+     "k": "trap",
+     "h": "Watch out: degrees or radians",
+     "t": "An interval with $\\pi$ in it means radians. An interval such as $0° \\le x \\le 360°$ means degrees. The calculator does not change the unit for you, so look at the status bar at the top of the screen."
+    }
+   ],
    "graphs": {},
-   "qs": [],
+   "qs": [
+    {
+     "id": "c5-p5-m1",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "The screen shows $y = 2\\cos 3x$ and $y = 1$ in the window $0 \\le x \\le \\pi$.\n\n[[lcd t1]]\n\nHow many solutions does $2\\cos 3x = 1$ have for $0 \\le x \\le \\pi$?",
+     "opts": [
+      {
+       "t": "$2$",
+       "fb": "Two is right for one full cycle. This window holds one and a half cycles.",
+       "ok": false,
+       "y": "Counted the solutions in one cycle and stopped."
+      },
+      {
+       "t": "$3$",
+       "fb": "The wave meets the line three times in this window, and each meeting point is a solution.",
+       "ok": true
+      },
+      {
+       "t": "$1$",
+       "fb": "INTSECT shows one point at a time. The graph shows all of them.",
+       "ok": false,
+       "y": "Expected one equation to have one solution."
+      },
+      {
+       "t": "$4$",
+       "fb": "Count where the wave meets the upper line $y = 1$, not the $x$-axis.",
+       "ok": false,
+       "y": "Counted a crossing that is not on the line $y = 1$."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Each solution is a place where the two graphs meet. Count them from left to right."
+      },
+      {
+       "w": "The graphs meet once on the first fall, then once on the rise and once on the next fall.",
+       "r": "Follow the wave across the screen.",
+       "rules": [
+        [
+         "Intersections",
+         "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+         "$f(x) = 2\\cos 3x$ and $g(x) = 1$"
+        ]
+       ],
+       "y": "At a meeting point both graphs have the same height for the same input."
+      },
+      {
+       "w": "There are $3$ solutions.",
+       "r": "Count the meeting points."
+      },
+      {
+       "k": "One cycle takes $\\dfrac{2\\pi}{3}$, so the window holds $1.5$ cycles. By hand, the solutions are $\\dfrac{\\pi}{9}$, $\\dfrac{5\\pi}{9}$ and $\\dfrac{7\\pi}{9}$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "c5-p5-m2",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "A question asks for all the solutions of $5\\sin x = 2$ for $0 \\le x \\le 4\\pi$. Which window should be set first?",
+     "opts": [
+      {
+       "t": "$x$ from $-6.3$ to $6.3$, and $y$ from $-3.1$ to $3.1$",
+       "fb": "This has negative $x$-values that are not wanted, and it stops at about $2\\pi$.",
+       "ok": false,
+       "y": "Kept the starting window without comparing it with the interval."
+      },
+      {
+       "t": "$x$ from $0$ to $4\\pi$, and $y$ from $-1$ to $1$",
+       "fb": "The line $y = 2$ is above the top of this window.",
+       "ok": false,
+       "y": "Used the range of $\\sin x$ and forgot the $5$."
+      },
+      {
+       "t": "$x$ from $0$ to $4\\pi$, and $y$ from $-6$ to $6$",
+       "fb": "The $x$-values match the interval, and the $y$-values hold a wave that goes from $-5$ to $5$.",
+       "ok": true
+      },
+      {
+       "t": "$x$ from $0$ to $2\\pi$, and $y$ from $-6$ to $6$",
+       "fb": "This shows only the first of the two cycles.",
+       "ok": false,
+       "y": "Used the window for one cycle, not the interval in the question."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Take the $x$-values from the interval and the $y$-values from the height of the wave."
+      },
+      {
+       "w": "$0 \\le x \\le 4\\pi$",
+       "r": "Copy the interval into Xmin and max. You can type $4\\pi$ as it is.",
+       "rules": [
+        [
+         "Viewing window",
+         "choose $x$ values that cover the inputs and $y$ values that cover the outputs you need",
+         "the inputs are given in the question"
+        ]
+       ],
+       "y": "The screen shows only the part of the graph inside the window, so features outside it are invisible."
+      },
+      {
+       "w": "$5\\sin x$ goes from $-5$ to $5$, so $-6 \\le y \\le 6$",
+       "r": "Leave a little space above and below the wave.",
+       "rules": [
+        [
+         "Amplitude and midline",
+         "amplitude $= \\dfrac{\\max - \\min}{2}$ and midline $y = \\dfrac{\\max + \\min}{2}$",
+         "the amplitude is $5$ and the midline is $y = 0$"
+        ]
+       ],
+       "y": "The wave swings equally far above and below its middle."
+      },
+      {
+       "k": "The line $y = 2$ is between $-6$ and $6$, so both graphs will be on the screen."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "c5-p5-m3",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "A student wants to solve $\\sin x = 0.5$ for $0° \\le x \\le 360°$. The window is right, but the graph of $y = \\sin x$ looks like this.\n\n[[lcd t3-rad]]\n\nWhat went wrong?",
+     "opts": [
+      {
+       "t": "The function was typed wrongly",
+       "fb": "The function is right. Look at the status bar.",
+       "ok": false,
+       "y": "Looked for the mistake in the function, not in the settings."
+      },
+      {
+       "t": "Nothing, because $\\sin x$ has many waves between $0$ and $360$",
+       "fb": "In degrees, one full wave takes $360°$, so there should be just one.",
+       "ok": false,
+       "y": "Accepted the screen without comparing it with the known graph."
+      },
+      {
+       "t": "The window should be $0 \\le x \\le 2\\pi$",
+       "fb": "That window goes with radians, and this question uses degrees.",
+       "ok": false,
+       "y": "Changed the window to match the calculator, although the question sets the unit."
+      },
+      {
+       "t": "The calculator is in radians, but the interval is in degrees",
+       "fb": "The status bar shows Rad, so the calculator draws more than $57$ cycles across this window.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "You know what $\\sin x$ looks like from $0°$ to $360°$: one wave. Ask what would squeeze more waves in."
+      },
+      {
+       "w": "In radians, one cycle is $2\\pi$, and $\\dfrac{360}{2\\pi} \\approx 57.3$",
+       "r": "Work out how many cycles are drawn when $360$ means $360$ radians.",
+       "rules": [
+        [
+         "Period of sine and cosine",
+         "period $= \\dfrac{2\\pi}{|b|}$, or $\\dfrac{360^\\circ}{|b|}$",
+         "$b = 1$, so the period is $2\\pi$ radians or $360°$"
+        ]
+       ],
+       "y": "One cycle is complete when the angle $bx$ has grown by one full turn."
+      },
+      {
+       "f": "[[lcd t3-deg]]",
+       "c": "Set Angle to Deg in SET UP and draw again. Now there is one wave."
+      },
+      {
+       "k": "In degrees, $\\sin 90° = 1$, so the top of the wave is a quarter of the way across. The new screen shows that."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "c5-p5-m4",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "A student solves $3\\sin 2x = 1.5$ for $0 \\le x \\le \\pi$. INTSECT gives $\\text{X} = 0.2617993878$, and the student writes \"$x = 0.262$\". What is missing?",
+     "opts": [
+      {
+       "t": "Nothing, because the calculator found the solution",
+       "fb": "It found the first one. The right arrow shows the next.",
+       "ok": false,
+       "y": "Took the first crossing for the only one."
+      },
+      {
+       "t": "The other solution, $x = 1.31$",
+       "fb": "The wave passes $1.5$ on the way up and again on the way down.",
+       "ok": true
+      },
+      {
+       "t": "The solution $x = -0.262$",
+       "fb": "This is outside the interval, and $\\sin(-0.524)$ is negative.",
+       "ok": false,
+       "y": "Changed the sign, which works for cosine and not for sine."
+      },
+      {
+       "t": "The solutions $x = 3.40$ and $x = 4.45$",
+       "fb": "These are greater than $\\pi \\approx 3.14$, so they are outside the interval.",
+       "ok": false,
+       "y": "Gave the solutions for $0 \\le x \\le 2\\pi$."
+      }
+     ],
+     "sol": [
+      {
+       "p": "The interval is one full cycle of $\\sin 2x$. A line below the top of the wave usually meets one cycle twice."
+      },
+      {
+       "w": "$2x = 2(0.26179\\ldots) = \\dfrac{\\pi}{6}$",
+       "r": "Find the angle inside the sine."
+      },
+      {
+       "w": "$2x = \\pi - \\dfrac{\\pi}{6} = \\dfrac{5\\pi}{6}$",
+       "r": "Find the other angle in the cycle with the same sine.",
+       "rules": [
+        [
+         "General solutions",
+         "$\\sin\\theta = k$: $\\theta = \\alpha + 2\\pi n$ or $\\pi - \\alpha + 2\\pi n$; $\\cos\\theta = k$: $\\pm\\alpha + 2\\pi n$; $\\tan\\theta = k$: $\\alpha + \\pi n$",
+         "$\\alpha = \\dfrac{\\pi}{6}$, so the partner is $\\pi - \\dfrac{\\pi}{6}$"
+        ]
+       ],
+       "y": "Each value recurs after a full turn, and sine and cosine reach it twice per turn."
+      },
+      {
+       "w": "$x = \\dfrac{5\\pi}{12} \\approx 1.31$",
+       "r": "Divide by $2$. This is less than $\\pi$, so it counts."
+      },
+      {
+       "k": "The top of the wave is at $x = \\dfrac{\\pi}{4} \\approx 0.785$, and it is halfway between $0.262$ and $1.31$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "c5-p5-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Two solutions",
+     "stem": "Consider the equation $4\\cos x = 1$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Solve the equation for $0 \\le x \\le 2\\pi$. Give your answers to 3 significant figures.",
+       "sol": [
+        {
+         "p": "The interval uses $\\pi$, so work in radians. The window is one full cycle, so expect two solutions."
+        },
+        {
+         "w": "Draw $y = 4\\cos x$ and $y = 1$ for $0 \\le x \\le 2\\pi$",
+         "r": "Set Angle to Rad and use the interval as the window.",
+         "m": "M1",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           "$f(x) = 4\\cos x$ and $g(x) = 1$"
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
+        },
+        {
+         "f": "[[lcd tb-1]]",
+         "c": "Window: $0 \\le x \\le 2\\pi$, $-5 \\le y \\le 5$. INTSECT gives the first solution."
+        },
+        {
+         "w": "$x = 1.32$ $(1.3181\\ldots)$",
+         "r": "Round the first $x$-value.",
+         "m": "A1"
+        },
+        {
+         "f": "[[lcd tb-2]]",
+         "c": "Press the right arrow."
+        },
+        {
+         "w": "$x = 4.97$ $(4.9650\\ldots)$",
+         "r": "Round the second $x$-value.",
+         "m": "A1"
+        },
+        {
+         "k": "The cosine graph is symmetric about $x = \\pi$, so the two solutions must add to $2\\pi$: $1.3181 + 4.9651 = 6.2832$."
+        }
+       ],
+       "ans": "$x = 1.32$ and $x = 4.97$"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "id": "c5-p5-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "On the big wheel",
+     "stem": "A passenger rides a big wheel. After $t$ minutes, the height of the passenger is $h = 12 - 10\\cos(30t°)$ meters.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Find how long one full turn takes.",
+       "sol": [
+        {
+         "p": "One full turn is one cycle of the cosine. The number in front of $t$ controls its length."
+        },
+        {
+         "w": "$\\dfrac{360°}{30°}$",
+         "r": "Divide a full turn by the angle turned each minute.",
+         "m": "M1",
+         "rules": [
+          [
+           "Period of sine and cosine",
+           "period $= \\dfrac{2\\pi}{|b|}$, or $\\dfrac{360^\\circ}{|b|}$",
+           "$b = 30$, in degrees"
+          ]
+         ],
+         "y": "One cycle is complete when the angle $bx$ has grown by one full turn."
+        },
+        {
+         "w": "$= 12$ minutes",
+         "r": "Work it out.",
+         "m": "A1"
+        },
+        {
+         "k": "$h(0) = 12 - 10 = 2$ and $h(12) = 12 - 10\\cos 360° = 2$, so the passenger is back at the bottom."
+        }
+       ],
+       "ans": "$12$ minutes"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Find the two times in the first turn when the passenger is $18$ meters high.",
+       "sol": [
+        {
+         "p": "Draw the height and the line $y = 18$ over one turn. The angle is in degrees, so set the calculator to Deg first."
+        },
+        {
+         "w": "$12 - 10\\cos(30t°) = 18$",
+         "r": "Write the equation. Draw $y = 12 - 10\\cos(30x)$ and $y = 18$ for $0 \\le x \\le 12$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           "$f(t) = 12 - 10\\cos(30t°)$ and $g(t) = 18$"
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
+        },
+        {
+         "f": "[[lcd to-1]]",
+         "c": "Window: $0 \\le x \\le 12$, $-4 \\le y \\le 25$. The status bar shows Deg."
+        },
+        {
+         "w": "$t = 4.23$ $(4.2289\\ldots)$ minutes",
+         "r": "Read the first time, on the way up.",
+         "m": "A1"
+        },
+        {
+         "f": "[[lcd to-2]]",
+         "c": "Press the right arrow for the second time."
+        },
+        {
+         "w": "$t = 7.77$ $(7.7710\\ldots)$ minutes",
+         "r": "Read the second time, on the way down.",
+         "m": "A1"
+        },
+        {
+         "k": "The top is at $t = 6$, halfway between the two times: $\\dfrac{4.229 + 7.771}{2} = 6$."
+        }
+       ],
+       "ans": "$t = 4.23$ and $t = 7.77$ minutes"
+      },
+      {
+       "label": "c",
+       "marks": 1,
+       "text": "For how long in each turn is the passenger more than $18$ meters high?",
+       "sol": [
+        {
+         "p": "The passenger is above $18$ m between the two times."
+        },
+        {
+         "w": "$7.7710\\ldots - 4.2289\\ldots = 3.54$ $(3.5420\\ldots)$ minutes",
+         "r": "Subtract the unrounded times.",
+         "m": "A1",
+         "rules": [
+          [
+           "Keep unrounded values",
+           "store a value and use every digit until the final answer",
+           "$4.2289\\ldots$ and $7.7710\\ldots$, not $4.23$ and $7.77$"
+          ]
+         ],
+         "y": "A small rounding error grows when the number is multiplied or raised to a power."
+        },
+        {
+         "k": "The top $4$ m of a $20$ m high circle should take less than half of the $12$ minutes, and $3.54 < 6$."
+        }
+       ],
+       "ans": "$3.54$ minutes"
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "id": "c5-p5-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "A wave and a line",
+     "stem": "Consider the equation $\\sin 2x = 0.3x$, where $x$ is in radians.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 4,
+       "text": "Solve the equation for $-\\pi \\le x \\le \\pi$.",
+       "sol": [
+        {
+         "p": "This equation has $x$ inside and outside the sine, so algebra does not help. Draw both sides and collect every meeting point."
+        },
+        {
+         "w": "Draw $y = \\sin 2x$ and $y = 0.3x$ for $-\\pi \\le x \\le \\pi$",
+         "r": "Set Angle to Rad. Use $-1.5 \\le y \\le 1.5$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           "$f(x) = \\sin 2x$ and $g(x) = 0.3x$"
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
+        },
+        {
+         "f": "[[lcd ta-1]]",
+         "c": "INTSECT gives the point on the left first."
+        },
+        {
+         "w": "$x = -1.36$ $(-1.3605\\ldots)$",
+         "r": "Round the first solution.",
+         "m": "A1"
+        },
+        {
+         "w": "$x = 0$",
+         "r": "Press the right arrow. The graphs also meet at the origin.",
+         "m": "A1"
+        },
+        {
+         "f": "[[lcd ta-3]]",
+         "c": "Press the right arrow again."
+        },
+        {
+         "w": "$x = 1.36$ $(1.3605\\ldots)$",
+         "r": "Round the last solution.",
+         "m": "A1"
+        },
+        {
+         "k": "Both graphs have half-turn symmetry about the origin, so the solutions must come in pairs $\\pm x$, together with $0$."
+        }
+       ],
+       "ans": "$x = -1.36$, $x = 0$ and $x = 1.36$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Explain why the equation has no other solutions for any real value of $x$.",
+       "sol": [
+        {
+         "p": "A sine never goes above $1$ or below $-1$, but the line keeps rising. Find where the line leaves that band."
+        },
+        {
+         "w": "$-1 \\le \\sin 2x \\le 1$, so a solution needs $-1 \\le 0.3x \\le 1$",
+         "r": "Compare the possible values of the two sides.",
+         "m": "M1",
+         "rules": [
+          [
+           "Domain and range",
+           "domain: all the inputs ($x$-values); range: all the outputs ($y$-values)",
+           "the outputs of $\\sin 2x$ go from $-1$ to $1$"
+          ]
+         ],
+         "y": "The domain is read along the horizontal axis and the range along the vertical one."
+        },
+        {
+         "w": "$-3.33 \\le x \\le 3.33$",
+         "r": "Divide by $0.3$.",
+         "m": "A1"
+        },
+        {
+         "w": "For $\\pi < x \\le 3.33$, $\\sin 2x$ is less than $0.4$ but $0.3x$ is more than $0.94$, so they are not equal. By symmetry, the same is true on the left.",
+         "r": "Check the narrow strips outside the interval from part (a).",
+         "m": "R1"
+        },
+        {
+         "k": "At $x = 3.33$, $\\sin 6.66 \\approx 0.37$ and $0.3 \\times 3.33 \\approx 1.00$, so the line is already far above the wave."
+        }
+       ],
+       "ans": "Outside $-3.33 \\le x \\le 3.33$ the line is beyond the range of the sine, and the strips between $\\pi$ and $3.33$ (and on the left) contain no meeting points."
+      }
+     ],
+     "marks": 7
+    }
+   ],
    "calc": true,
    "mai": false
   },
   {
    "n": 6,
    "title": "Inequalities from a graph",
+   "skills": "G-Solv INTSECT",
    "topic": "Two graphs",
-   "plan": true,
-   "skills": "",
    "uses": [],
-   "goal": "",
-   "blocks": [],
+   "goal": "Solve an inequality by drawing both sides, finding where they meet, and reading which graph is higher.",
+   "blocks": [
+    {
+     "k": "text",
+     "h": "When to use it",
+     "t": "Use this method for an inequality that is hard to solve by algebra, such as:\n\n- \"Solve $x^3 - 4x > 1$\"\n- \"Find the values of $x$ for which $f(x) \\ge g(x)$\"\n- \"When is plan A worth more than plan B?\"\n\n[[plot -3 3 -5 6 | fn x^3-4x | fd 1 | dots -1.861,1 -0.254,1 2.115,1 | tag 2.6,1 s y = 1 | guide -1.861,1 -1.861,0 | guide -0.254,1 -0.254,0 | guide 2.115,1 2.115,0 | step 1 2]]\n\nThese are $y = x^3 - 4x$ and $y = 1$. \"Greater than\" means \"higher on the graph\". The curve is above the line in two places: between the first two meeting points, and to the right of the third.\n\nThe calculator finds the meeting points, which are the ends of the intervals. You decide which intervals to keep."
+    },
+    {
+     "k": "text",
+     "h": "Do it on your calculator",
+     "t": "Solve $x^3 - 4x > 1$.\n\n[[gdc inequality-graph]]"
+    },
+    {
+     "k": "text",
+     "h": "What to write on paper",
+     "t": "- **a sketch** of both graphs, with the meeting points marked\n- **the solution as intervals of $x$**: $-1.86 < x < -0.254$ or $x > 2.11$ (3 s.f.)\n\nUse $<$ and $>$ when the question has $<$ or $>$. Use $\\le$ and $\\ge$ when the question includes \"equal to\"."
+    },
+    {
+     "k": "trap",
+     "h": "Watch out: the answer is about x",
+     "t": "The solution is a set of $x$-values, so read it along the horizontal axis. The height of a meeting point is not part of the answer."
+    }
+   ],
    "graphs": {},
-   "qs": [],
+   "qs": [
+    {
+     "id": "c5-p6-m1",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "The screen shows $y = x^2 - 3$ (the parabola) and $y = 2x$ (the line). They meet at $x = -1$ and $x = 3$.\n\n[[lcd i1]]\n\nWhat is the solution of $x^2 - 3 < 2x$?",
+     "opts": [
+      {
+       "t": "$-2 < x < 6$",
+       "fb": "These are the heights of the meeting points.",
+       "ok": false,
+       "y": "Gave $y$-values in place of $x$-values."
+      },
+      {
+       "t": "$x < -1$ or $x > 3$",
+       "fb": "There the parabola is above the line.",
+       "ok": false,
+       "y": "Solved $x^2 - 3 > 2x$."
+      },
+      {
+       "t": "$-1 < x < 3$",
+       "fb": "The parabola is below the line between the two meeting points.",
+       "ok": true
+      },
+      {
+       "t": "$x < 3$",
+       "fb": "At $x = -2$, the left side is $1$ and the right side is $-4$, so it is false there.",
+       "ok": false,
+       "y": "Used only one of the two meeting points."
+      }
+     ],
+     "sol": [
+      {
+       "p": "\"Less than\" means \"lower on the graph\". Find where the parabola is lower than the line."
+      },
+      {
+       "w": "Meeting points: $x = -1$ and $x = 3$",
+       "r": "These are the only places where the order of the graphs can change.",
+       "rules": [
+        [
+         "Intersections",
+         "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+         "$f(x) = x^2 - 3$ and $g(x) = 2x$"
+        ]
+       ],
+       "y": "At a meeting point both graphs have the same height for the same input."
+      },
+      {
+       "w": "$-1 < x < 3$",
+       "r": "The parabola is lower than the line between them."
+      },
+      {
+       "k": "Try $x = 0$: $0 - 3 < 0$ is true, and $0$ is in the interval."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "c5-p6-m2",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "You want to solve $3^x \\ge 10 - x$ with a graph. What should you do first?",
+     "opts": [
+      {
+       "t": "Try whole numbers until one works",
+       "fb": "$x = 2$ works, but so do some values below $2$.",
+       "ok": false,
+       "y": "Found one solution, not the full interval."
+      },
+      {
+       "t": "Draw $y = 3^x$ and $y = 10 - x$, and find where they meet",
+       "fb": "The meeting point is the end of the solution interval.",
+       "ok": true
+      },
+      {
+       "t": "Draw only $y = 3^x$ and find its zero",
+       "fb": "An exponential graph like this never reaches $0$.",
+       "ok": false,
+       "y": "Forgot the right side of the inequality."
+      },
+      {
+       "t": "Take logarithms of both sides",
+       "fb": "This gives $\\log(10 - x)$ on the right, which is no easier.",
+       "ok": false,
+       "y": "Used a method that needs $x$ in only one place."
+      }
+     ],
+     "sol": [
+      {
+       "p": "$x$ is in a power and also outside it, so algebra will not separate it. Compare the two sides as graphs."
+      },
+      {
+       "w": "$\\text{Y1} = 3^x$ and $\\text{Y2} = 10 - x$",
+       "r": "Enter one side in each line.",
+       "rules": [
+        [
+         "Solution of an inequality",
+         "a value that makes the statement true",
+         "every $x$ for which $3^x$ is at least $10 - x$"
+        ]
+       ],
+       "y": "Substituting the value shows at once whether the statement holds."
+      },
+      {
+       "w": "INTSECT gives $x = 1.90$ $(1.9036\\ldots)$",
+       "r": "Find the end of the interval. Then decide which side to keep.",
+       "rules": [
+        [
+         "Intersections",
+         "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+         "$f(x) = 3^x$ and $g(x) = 10 - x$"
+        ]
+       ],
+       "y": "At a meeting point both graphs have the same height for the same input."
+      },
+      {
+       "k": "At $x = 2$, $3^2 = 9$ and $10 - 2 = 8$, so $x = 2$ is a solution. It is just to the right of $1.90$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "c5-p6-m3",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "A student solves $\\ln x < 2 - x$. INTSECT gives this screen, and the student writes $x < 1.56$.\n\n[[lcd i3]]\n\nWhat is wrong?",
+     "opts": [
+      {
+       "t": "The answer should be $x > 1.56$",
+       "fb": "To the right of the point, the curve is above the line.",
+       "ok": false,
+       "y": "Read the graphs the wrong way round."
+      },
+      {
+       "t": "Nothing is wrong",
+       "fb": "Try $x = -1$: the calculator gives an error for a real logarithm.",
+       "ok": false,
+       "y": "Forgot that a function may not accept every input."
+      },
+      {
+       "t": "$\\ln x$ exists only for $x > 0$, so the answer is $0 < x < 1.56$",
+       "fb": "There is no curve on the left of the $y$-axis, so there is nothing to compare there.",
+       "ok": true
+      },
+      {
+       "t": "The answer should be $x < 0.443$",
+       "fb": "This is the height of the meeting point.",
+       "ok": false,
+       "y": "Used the $y$-coordinate for the end of the interval."
+      }
+     ],
+     "sol": [
+      {
+       "p": "The curve is lower than the line on the left of the point. Ask how far to the left the curve goes."
+      },
+      {
+       "w": "$\\ln x$ needs $x > 0$",
+       "r": "Find the inputs that the logarithm accepts.",
+       "rules": [
+        [
+         "Domain and range",
+         "domain: all the inputs ($x$-values); range: all the outputs ($y$-values)",
+         "the domain of $\\ln x$ is $x > 0$"
+        ]
+       ],
+       "y": "The domain is read along the horizontal axis and the range along the vertical one."
+      },
+      {
+       "w": "$0 < x < 1.56$",
+       "r": "Keep only the part where both graphs exist and the curve is lower.",
+       "rules": [
+        [
+         "Intersections",
+         "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+         "$f(x) = \\ln x$ and $g(x) = 2 - x$"
+        ]
+       ],
+       "y": "At a meeting point both graphs have the same height for the same input."
+      },
+      {
+       "k": "Try $x = 1$: $\\ln 1 = 0$ and $2 - 1 = 1$, so the inequality is true there."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "c5-p6-m4",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "The graphs of $f$ and $g$ meet only at $x = 2$ and $x = 5$. Between these values the graph of $f$ is above the graph of $g$, and everywhere else it is below. What is the solution of $f(x) \\ge g(x)$?",
+     "opts": [
+      {
+       "t": "$x = 2$ and $x = 5$",
+       "fb": "These solve $f(x) = g(x)$ only.",
+       "ok": false,
+       "y": "Stopped at the equation and did not look at the intervals."
+      },
+      {
+       "t": "$x \\le 2$ or $x \\ge 5$",
+       "fb": "In these places $f$ is below $g$, or equal to it at the ends.",
+       "ok": false,
+       "y": "Solved $f(x) \\le g(x)$."
+      },
+      {
+       "t": "$2 < x < 5$",
+       "fb": "At $x = 2$ and $x = 5$ the two values are equal, which $\\ge$ allows.",
+       "ok": false,
+       "y": "Left out the ends, as for $>$."
+      },
+      {
+       "t": "$2 \\le x \\le 5$",
+       "fb": "$f$ is higher between the meeting points, and equal to $g$ at both of them.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "Two decisions are left: which interval, and whether its ends count."
+      },
+      {
+       "w": "$f$ is above $g$ for $2 < x < 5$",
+       "r": "Choose the interval from the graphs.",
+       "rules": [
+        [
+         "Solution of an inequality",
+         "a value that makes the statement true",
+         "$f(x) > g(x)$ is true there"
+        ]
+       ],
+       "y": "Substituting the value shows at once whether the statement holds."
+      },
+      {
+       "w": "$2 \\le x \\le 5$",
+       "r": "Include both ends, because $f(x) = g(x)$ there.",
+       "rules": [
+        [
+         "Inequality words",
+         "more than $>$, less than $<$, at least $\\ge$, at most or no more than $\\le$",
+         "$\\ge$ means more than or equal to"
+        ]
+       ],
+       "y": "The words say which side of the limit is allowed and whether the limit counts."
+      },
+      {
+       "k": "At $x = 2$ the statement says $f(2) \\ge g(2)$. The two are equal, so it is true."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "c5-p6-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "One boundary",
+     "stem": "Consider the inequality $2^x > 5 - x$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Solve the inequality. Give your answer to 3 significant figures.",
+       "sol": [
+        {
+         "p": "One side grows and the other falls, so the graphs meet once. The solution is everything on one side of that point."
+        },
+        {
+         "w": "Draw $y = 2^x$ and $y = 5 - x$",
+         "r": "Use a window such as $-3 \\le x \\le 6$, $-3 \\le y \\le 8$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           "$f(x) = 2^x$ and $g(x) = 5 - x$"
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
+        },
+        {
+         "f": "[[lcd ib]]",
+         "c": "Press {{F5}} {{F5}} (INTSECT)."
+        },
+        {
+         "w": "The graphs meet at $x = 1.72$ $(1.7156\\ldots)$",
+         "r": "Round the $x$-value.",
+         "m": "A1"
+        },
+        {
+         "w": "$x > 1.72$",
+         "r": "The curve $y = 2^x$ is above the line to the right of this point.",
+         "m": "A1",
+         "rules": [
+          [
+           "Solution of an inequality",
+           "a value that makes the statement true",
+           "keep the $x$-values where $2^x$ is higher"
+          ]
+         ],
+         "y": "Substituting the value shows at once whether the statement holds."
+        },
+        {
+         "k": "Try $x = 2$: $2^2 = 4$ and $5 - 2 = 3$, so it is a solution. Try $x = 1$: $2$ is not greater than $4$."
+        }
+       ],
+       "ans": "$x > 1.72$"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "id": "c5-p6-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Two savings plans",
+     "stem": "Two savings plans start at the same time. After $t$ years, plan A is worth $A = 2000 \\times 1.05^t$ dollars and plan B is worth $B = 2600 + 60t$ dollars.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 1,
+       "text": "Which plan is worth more at the start? Give a reason.",
+       "sol": [
+        {
+         "p": "The start is $t = 0$, so put $0$ in both formulas."
+        },
+        {
+         "w": "$A = 2000 \\times 1.05^0 = 2000$ and $B = 2600 + 60(0) = 2600$, so plan B",
+         "r": "Compare the two values.",
+         "m": "R1",
+         "rules": [
+          [
+           "Evaluating an expression",
+           "replace each variable with its value, then follow the order of operations",
+           "$t = 0$, and $1.05^0 = 1$"
+          ]
+         ],
+         "y": "The expression is a set of instructions, and the values say what to apply them to."
+        },
+        {
+         "k": "The starting value is the number outside the power in $A$, and the number without $t$ in $B$."
+        }
+       ],
+       "ans": "Plan B, because $2600 > 2000$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Find the values of $t$ for which plan A is worth more than plan B.",
+       "sol": [
+        {
+         "p": "\"Worth more\" means \"higher on the graph\". Find where the curve for A passes the line for B."
+        },
+        {
+         "w": "$2000 \\times 1.05^t > 2600 + 60t$",
+         "r": "Write the inequality. Draw both sides for $0 \\le x \\le 15$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Words for inequalities",
+           "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
+           "\"more than\" is $>$"
+          ]
+         ],
+         "y": "Ask whether the boundary value itself is allowed, then which side of it is allowed."
+        },
+        {
+         "f": "[[lcd io]]",
+         "c": "Window: $0 \\le x \\le 15$, $-900 \\le y \\le 4500$."
+        },
+        {
+         "w": "The graphs meet at $t = 9.40$ $(9.4020\\ldots)$",
+         "r": "Round the $x$-value to 3 significant figures.",
+         "m": "A1",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           "$f(t) = 2000 \\times 1.05^t$ and $g(t) = 2600 + 60t$"
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
+        },
+        {
+         "w": "$t > 9.40$",
+         "r": "The curve is above the line to the right of this point.",
+         "m": "A1"
+        },
+        {
+         "n": "The graph of $A$ gets steeper and $B$ is a straight line, so they do not meet again for $t > 0$."
+        },
+        {
+         "k": "At $t = 9$, $A \\approx 3103$ and $B = 3140$. At $t = 10$, $A \\approx 3258$ and $B = 3200$. The order changes between them."
+        }
+       ],
+       "ans": "$t > 9.40$"
+      },
+      {
+       "label": "c",
+       "marks": 1,
+       "text": "After how many whole years is plan A first worth more than plan B?",
+       "sol": [
+        {
+         "p": "Take the first whole number inside the solution from part (b)."
+        },
+        {
+         "w": "$10$ years",
+         "r": "$9$ is less than $9.40$, so plan B is still ahead then.",
+         "m": "A1"
+        },
+        {
+         "k": "$3258 > 3200$ at $t = 10$, but $3103 < 3140$ at $t = 9$."
+        }
+       ],
+       "ans": "$10$ years"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "id": "c5-p6-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "A graph with a gap",
+     "stem": "Consider the inequality $\\dfrac{2}{x - 1} \\ge x$, where $x \\ne 1$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Show that the graphs of $y = \\dfrac{2}{x - 1}$ and $y = x$ meet only at $x = -1$ and $x = 2$.",
+       "sol": [
+        {
+         "p": "At a meeting point the two sides are equal. Solve that equation by algebra."
+        },
+        {
+         "w": "$\\dfrac{2}{x - 1} = x$",
+         "r": "Make the two sides equal.",
+         "m": "",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           "$f(x) = \\dfrac{2}{x - 1}$ and $g(x) = x$"
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
+        },
+        {
+         "w": "$2 = x(x - 1)$",
+         "r": "Multiply both sides by $x - 1$, which is not $0$.",
+         "m": "M1"
+        },
+        {
+         "w": "$x^2 - x - 2 = 0$",
+         "r": "Expand and collect the terms on one side.",
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$x(x - 1) = x^2 - x$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+        },
+        {
+         "w": "$(x + 1)(x - 2) = 0$, so $x = -1$ or $x = 2$",
+         "r": "Factor, then make each factor $0$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "the factors are $x + 1$ and $x - 2$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+        },
+        {
+         "k": "At $x = -1$, $\\dfrac{2}{-2} = -1$. At $x = 2$, $\\dfrac{2}{1} = 2$. Both agree with $y = x$."
+        }
+       ],
+       "ans": "The equation becomes $(x + 1)(x - 2) = 0$, so $x = -1$ or $x = 2$ only."
+      },
+      {
+       "label": "b",
+       "marks": 4,
+       "text": "Solve the inequality.",
+       "sol": [
+        {
+         "p": "The order of the graphs can change at a meeting point, and also at the gap $x = 1$. Use all three values to cut the $x$-axis into pieces."
+        },
+        {
+         "f": "[[plot -4 5 -5 6 | fn 2/(x-1) ; -4 0.62 | fn 2/(x-1) ; 1.3 5 | line 1,0 | vd 1 | dots -1,-1 2,2 | step 1 2]]",
+         "c": "The dashed line marks the gap at $x = 1$."
+        },
+        {
+         "w": "The ends to use are $x = -1$, $x = 1$ and $x = 2$.",
+         "r": "Include the gap with the two meeting points.",
+         "m": "M1",
+         "rules": [
+          [
+           "Sign of a rational function",
+           "a rational function can change sign only at a zero or where it is undefined",
+           "$\\dfrac{2}{x-1} - x$ can change sign at $-1$, $1$ and $2$"
+          ]
+         ],
+         "y": "Between those inputs no factor on the top or the bottom changes sign."
+        },
+        {
+         "w": "The curve is above the line for $x < -1$ and for $1 < x < 2$.",
+         "r": "Compare the graphs on each piece.",
+         "m": "A1",
+         "rules": [
+          [
+           "Solution of an inequality",
+           "a value that makes the statement true",
+           "keep the pieces where the curve is higher"
+          ]
+         ],
+         "y": "Substituting the value shows at once whether the statement holds."
+        },
+        {
+         "w": "$-1$ and $2$ are included",
+         "r": "The two sides are equal there.",
+         "m": "A1",
+         "rules": [
+          [
+           "Inequality words",
+           "more than $>$, less than $<$, at least $\\ge$, at most or no more than $\\le$",
+           "$\\ge$ includes the values where the sides are equal"
+          ]
+         ],
+         "y": "The words say which side of the limit is allowed and whether the limit counts."
+        },
+        {
+         "w": "$x \\le -1$ or $1 < x \\le 2$",
+         "r": "Leave out $1$, where the left side does not exist.",
+         "m": "A1"
+        },
+        {
+         "n": "Do not multiply an inequality by $x - 1$. It is negative when $x < 1$, and then the sign must turn around."
+        },
+        {
+         "k": "Test one value from each piece: $x = -2$ gives $-0.667 \\ge -2$, true. $x = 0$ gives $-2 \\ge 0$, false. $x = 1.5$ gives $4 \\ge 1.5$, true. $x = 3$ gives $1 \\ge 3$, false."
+        }
+       ],
+       "ans": "$x \\le -1$ or $1 < x \\le 2$"
+      }
+     ],
+     "marks": 7
+    }
+   ],
    "calc": true,
    "mai": false
   }

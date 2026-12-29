@@ -24,6 +24,22 @@ xa-1
 xa-2
 xa-3
 xa-4
+t1
+t3-rad
+t3-deg
+tb-1
+tb-2
+ta-1
+ta-2
+ta-3
+to-1
+to-2
+i1
+i3
+ib
+io
+ia-1
+ia-2
 graph-zeros, way 1, step 2
 graph-zeros, way 1, step 3
 graph-zeros, way 1, step 4
@@ -45,3 +61,23 @@ graph-x-for-given-y, way 1, step 5
 graph-x-for-given-y, way 1, step 6
 graph-x-for-given-y, way 1, step 7
 graph-x-for-given-y, way 1, step 8
+trig-equation-graph, way 1, step 2
+trig-equation-graph, way 1, step 4
+trig-equation-graph, way 1, step 5
+trig-equation-graph, way 1, step 6
+trig-equation-graph, way 1, step 7
+trig-equation-graph, way 1, step 8
+trig-equation-graph, way 1, step 9
+trig-equation-graph, way 1, step 10
+trig-equation-graph, way 1, step 11
+trig-equation-graph, way 1, step 12
+trig-equation-graph, way 1, step 13
+inequality-graph, way 1, step 2
+inequality-graph, way 1, step 3
+inequality-graph, way 1, step 4
+inequality-graph, way 1, step 5
+inequality-graph, way 1, step 6
+inequality-graph, way 1, step 7
+inequality-graph, way 1, step 8
+inequality-graph, way 1, step 9
+inequality-graph, way 1, step 10

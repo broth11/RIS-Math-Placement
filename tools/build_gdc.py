@@ -10,7 +10,7 @@ SCREENS below            single screens for questions and solutions. [[lcd name]
 Every number on a screen is worked out here, never typed, and shown the way the calculator shows it (cg).
 To use a real screen from the emulator in place of a drawn one, give the screen or step "img": "path under docs/"."""
 import json
-from math import acos, cos, exp, floor, log, log10, pi
+from math import acos, cos, exp, floor, log, log10, pi, radians, sin
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -125,6 +125,28 @@ V["xo"] = log(1500 / 850) / log(1.042); S["xo"] = xcal(f, [0, 25, -400, 2400], V
 f = lambda t: 4 + 2.5 * cos(0.5 * t)
 a = 2 * acos(0.48); V["xa"] = [a, 4 * pi - a, 4 * pi + a, 8 * pi - a]
 for i, t in enumerate(V["xa"], 1): S[f"xa-{i}"] = xcal(f, [0, 24, -2, 8], t, 5.2)
+
+# Page 5, trig equations in an interval
+one = lambda x: 1
+S["t1"] = graph([lambda x: 2 * cos(3 * x), one], [0, pi, -3, 3])
+DEG = SB.replace("Rad", "Deg")
+S["t3-rad"] = graph([sin], [0, 360, -2, 2]); S["t3-deg"] = graph([lambda x: sin(radians(x))], [0, 360, -2, 2]) | {"sb": DEG}
+S["tb-1"], S["tb-2"] = (graph([lambda x: 4 * cos(x), one], [0, 2 * pi, -5, 5], t) for t in (acos(0.25), 2 * pi - acos(0.25)))
+f, g = lambda x: sin(2 * x), lambda x: 0.3 * x
+V["ta"] = root(lambda x: f(x) - g(x), 1, 2); S["ta-1"], S["ta-2"], S["ta-3"] = (graph([f, g], [-pi, pi, -1.5, 1.5], t) for t in (-V["ta"], 0, V["ta"]))
+f, g = lambda t: 12 - 10 * cos(radians(30 * t)), lambda t: 18
+V["to"] = [root(lambda t: f(t) - 18, *t) for t in ((0, 6), (6, 12))]; S["to-1"], S["to-2"] = (graph([f, g], [0, 12, -4, 25], t) | {"sb": DEG} for t in V["to"])
+
+# Page 6, inequalities from a graph
+S["i1"] = graph([lambda x: x * x - 3, lambda x: 2 * x], [-4, 5, -6, 10])
+f, g = lambda x: log(x) if x > 0 else -99, lambda x: 2 - x
+V["i3"] = root(lambda x: f(x) - g(x), 1, 2); S["i3"] = graph([f, g], [-1, 6, -4, 4], V["i3"])
+f, g = lambda x: 2 ** x, lambda x: 5 - x
+V["ib"] = root(lambda x: f(x) - g(x), 1, 2); S["ib"] = graph([f, g], [-3, 6, -3, 8], V["ib"])
+f, g = lambda t: 2000 * 1.05 ** t, lambda t: 2600 + 60 * t
+V["io"] = root(lambda t: f(t) - g(t), 5, 15); S["io"] = graph([f, g], [0, 15, -900, 4500], V["io"])
+f, g = lambda x: 2 / (x - 1) if abs(x - 1) > 1e-9 else 1e9, lambda x: x
+S["ia-1"], S["ia-2"] = (graph([f, g], [-4, 5, -5, 6], t) for t in (-1, 2))
 
 # Where docs/img/gdc/ has a capture of a screen from the emulator (fx-CG Manager PLUS), the page shows the capture and
 # the computed screen gives the text for screen readers. With no capture on disk, the drawn screen is shown.

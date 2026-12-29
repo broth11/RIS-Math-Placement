@@ -237,7 +237,7 @@ Let $f(x) = e^x - 4x$.
 @@frq On-level | The largest box
 A sheet of card is $30$ cm long and $20$ cm wide. A square of side $x$ cm is cut from each corner, and the sides are folded up to make an open box.
 
-[[geo auto 300 220 | plain 0,0 30,0 30,20 0,20 | part 0,0 5,0 5,5 0,5 | part 25,0 30,0 30,5 25,5 | part 25,15 30,15 30,20 25,20 | part 0,15 5,15 5,20 0,20 | dash 5,5 25,5 | dash 25,5 25,15 | dash 25,15 5,15 | dash 5,15 5,5 | side 30,20 0,20 30 cm | side 0,20 0,0 20 cm | side 5,5 5,0 x | side 25,5 30,5 x]]
+[[geo auto 300 220 | plain 0,0 30,0 30,20 0,20 | part 0,0 5,0 5,5 0,5 | part 25,0 30,0 30,5 25,5 | part 25,15 30,15 30,20 25,20 | part 0,15 5,15 5,20 0,20 | dash 5,5 25,5 | dash 25,5 25,15 | dash 25,15 5,15 | dash 5,15 5,5 | side 0,20 30,20 30 cm | side 0,0 0,20 20 cm | side 5,5 5,0 x | side 25,5 30,5 x]]
 (a) [2] Show that the volume of the box is $V = 4x^3 - 100x^2 + 600x$ cubic centimeters.
 ~plan The height of the box is the side of the square. The base loses two squares along each side.
 >> Length $30 - 2x$, width $20 - 2x$, height $x$ || Take $2x$ from each side of the card, because a square is cut at both ends.
@@ -600,5 +600,297 @@ A student solves $2^x = x^3$ and sees one crossing. The equation has two positiv
 ~check $9.94$ is between $9$ and $10$, as part (b) promised.
 = $x = 9.94$, for example with $-2 \le x \le 12$ and $-300 \le y \le 1400$
 ?? abs(2**9.9395351414-9.9395351414**3)<1e-3
-@@plan 5 | Trig equations in an interval | Two graphs
-@@plan 6 | Inequalities from a graph | Two graphs
+@@page 5 | Trig equations in an interval | G-Solv INTSECT |  | Two graphs | C
+Solve a trig equation by drawing both sides, and find every solution in the interval you are given.
+@@text When to use it
+Use this method when an equation has $\sin$, $\cos$ or $\tan$ in it, the question gives an interval, and it does not ask for an exact answer. Look for:
+
+- "Solve $3\sin 2x = 1.5$ for $0 \le x \le 2\pi$"
+- "Find all the solutions in the interval"
+- "At what times in the first $12$ hours...?"
+
+[[plot 0 6.2832 -4 4 | fn 3*sin(2x) | fd 1.5 | dots 0.2618,1.5 1.309,1.5 3.4034,1.5 4.4506,1.5 | tag 5.5,1.5 n y = 1.5 | pix 2 | step 1 2]]
+
+These are $y = 3\sin 2x$ and $y = 1.5$ for $0 \le x \le 2\pi$. The wave repeats, so the line meets it four times. Each meeting point is one solution.
+@@text Do it on your calculator
+Solve $3\sin 2x = 1.5$ for $0 \le x \le 2\pi$. Set two things before you draw: the angle unit and the window. The window is the interval in the question, so every solution is on the screen and there are no extra ones.
+
+[[gdc trig-equation-graph]]
+@@text What to write on paper
+- **the equation**, or a sketch of both graphs over the interval
+- **every solution, rounded**: $x = 0.262, \; 1.31, \; 3.40, \; 4.45$ (3 s.f.)
+
+Before you move on, count the crossings on your sketch and count your answers. The two numbers must match.
+@@trap Watch out: degrees or radians
+An interval with $\pi$ in it means radians. An interval such as $0° \le x \le 360°$ means degrees. The calculator does not change the unit for you, so look at the status bar at the top of the screen.
+@@mcq Key idea
+The screen shows $y = 2\cos 3x$ and $y = 1$ in the window $0 \le x \le \pi$.
+
+[[lcd t1]]
+
+How many solutions does $2\cos 3x = 1$ have for $0 \le x \le \pi$?
+* $3$ :: The wave meets the line three times in this window, and each meeting point is a solution.
+- $1$ :: INTSECT shows one point at a time. The graph shows all of them. ::: Expected one equation to have one solution.
+- $2$ :: Two is right for one full cycle. This window holds one and a half cycles. ::: Counted the solutions in one cycle and stopped.
+- $4$ :: Count where the wave meets the upper line $y = 1$, not the $x$-axis. ::: Counted a crossing that is not on the line $y = 1$.
+~plan Each solution is a place where the two graphs meet. Count them from left to right.
+>> The graphs meet once on the first fall, then once on the rise and once on the next fall. || Follow the wave across the screen.
+~rule Intersections | $f(x) = 2\cos 3x$ and $g(x) = 1$
+>> There are $3$ solutions. || Count the meeting points.
+~check One cycle takes $\dfrac{2\pi}{3}$, so the window holds $1.5$ cycles. By hand, the solutions are $\dfrac{\pi}{9}$, $\dfrac{5\pi}{9}$ and $\dfrac{7\pi}{9}$.
+@@mcq First step
+A question asks for all the solutions of $5\sin x = 2$ for $0 \le x \le 4\pi$. Which window should be set first?
+* $x$ from $0$ to $4\pi$, and $y$ from $-6$ to $6$ :: The $x$-values match the interval, and the $y$-values hold a wave that goes from $-5$ to $5$.
+- $x$ from $0$ to $2\pi$, and $y$ from $-6$ to $6$ :: This shows only the first of the two cycles. ::: Used the window for one cycle, not the interval in the question.
+- $x$ from $0$ to $4\pi$, and $y$ from $-1$ to $1$ :: The line $y = 2$ is above the top of this window. ::: Used the range of $\sin x$ and forgot the $5$.
+- $x$ from $-6.3$ to $6.3$, and $y$ from $-3.1$ to $3.1$ :: This has negative $x$-values that are not wanted, and it stops at about $2\pi$. ::: Kept the starting window without comparing it with the interval.
+~plan Take the $x$-values from the interval and the $y$-values from the height of the wave.
+>> $0 \le x \le 4\pi$ || Copy the interval into Xmin and max. You can type $4\pi$ as it is.
+~rule Viewing window | the inputs are given in the question
+>> $5\sin x$ goes from $-5$ to $5$, so $-6 \le y \le 6$ || Leave a little space above and below the wave.
+~rule Amplitude and midline | the amplitude is $5$ and the midline is $y = 0$
+~check The line $y = 2$ is between $-6$ and $6$, so both graphs will be on the screen.
+@@mcq Common mistake
+A student wants to solve $\sin x = 0.5$ for $0° \le x \le 360°$. The window is right, but the graph of $y = \sin x$ looks like this.
+
+[[lcd t3-rad]]
+
+What went wrong?
+* The calculator is in radians, but the interval is in degrees :: The status bar shows Rad, so the calculator draws more than $57$ cycles across this window.
+- The function was typed wrongly :: The function is right. Look at the status bar. ::: Looked for the mistake in the function, not in the settings.
+- The window should be $0 \le x \le 2\pi$ :: That window goes with radians, and this question uses degrees. ::: Changed the window to match the calculator, although the question sets the unit.
+- Nothing, because $\sin x$ has many waves between $0$ and $360$ :: In degrees, one full wave takes $360°$, so there should be just one. ::: Accepted the screen without comparing it with the known graph.
+~plan You know what $\sin x$ looks like from $0°$ to $360°$: one wave. Ask what would squeeze more waves in.
+>> In radians, one cycle is $2\pi$, and $\dfrac{360}{2\pi} \approx 57.3$ || Work out how many cycles are drawn when $360$ means $360$ radians.
+~rule Period of sine and cosine | $b = 1$, so the period is $2\pi$ radians or $360°$
+>> [[lcd t3-deg]] || Set Angle to Deg in SET UP and draw again. Now there is one wave.
+~check In degrees, $\sin 90° = 1$, so the top of the wave is a quarter of the way across. The new screen shows that.
+@@mcq Conclusion
+A student solves $3\sin 2x = 1.5$ for $0 \le x \le \pi$. INTSECT gives $\text{X} = 0.2617993878$, and the student writes "$x = 0.262$". What is missing?
+* The other solution, $x = 1.31$ :: The wave passes $1.5$ on the way up and again on the way down.
+- Nothing, because the calculator found the solution :: It found the first one. The right arrow shows the next. ::: Took the first crossing for the only one.
+- The solutions $x = 3.40$ and $x = 4.45$ :: These are greater than $\pi \approx 3.14$, so they are outside the interval. ::: Gave the solutions for $0 \le x \le 2\pi$.
+- The solution $x = -0.262$ :: This is outside the interval, and $\sin(-0.524)$ is negative. ::: Changed the sign, which works for cosine and not for sine.
+~plan The interval is one full cycle of $\sin 2x$. A line below the top of the wave usually meets one cycle twice.
+>> $2x = 2(0.26179\ldots) = \dfrac{\pi}{6}$ || Find the angle inside the sine.
+>> $2x = \pi - \dfrac{\pi}{6} = \dfrac{5\pi}{6}$ || Find the other angle in the cycle with the same sine.
+~rule General solutions | $\alpha = \dfrac{\pi}{6}$, so the partner is $\pi - \dfrac{\pi}{6}$
+>> $x = \dfrac{5\pi}{12} \approx 1.31$ || Divide by $2$. This is less than $\pi$, so it counts.
+~check The top of the wave is at $x = \dfrac{\pi}{4} \approx 0.785$, and it is halfway between $0.262$ and $1.31$.
+@@frq Basic | Two solutions
+Consider the equation $4\cos x = 1$.
+(a) [3] Solve the equation for $0 \le x \le 2\pi$. Give your answers to 3 significant figures.
+~plan The interval uses $\pi$, so work in radians. The window is one full cycle, so expect two solutions.
+>> Draw $y = 4\cos x$ and $y = 1$ for $0 \le x \le 2\pi$ || Set Angle to Rad and use the interval as the window. || M1
+~rule Intersections | $f(x) = 4\cos x$ and $g(x) = 1$
+>> [[lcd tb-1]] || Window: $0 \le x \le 2\pi$, $-5 \le y \le 5$. INTSECT gives the first solution.
+>> $x = 1.32 \; (1.3181\ldots)$ || Round the first $x$-value. || A1
+>> [[lcd tb-2]] || Press the right arrow.
+>> $x = 4.97 \; (4.9650\ldots)$ || Round the second $x$-value. || A1
+~check The cosine graph is symmetric about $x = \pi$, so the two solutions must add to $2\pi$: $1.3181 + 4.9651 = 6.2832$.
+= $x = 1.32$ and $x = 4.97$
+?? all(abs(4*__import__('math').cos(x)-1)<1e-6 for x in [1.3181160717,4.9650692355])
+@@frq On-level | On the big wheel
+A passenger rides a big wheel. After $t$ minutes, the height of the passenger is $h = 12 - 10\cos(30t°)$ meters.
+(a) [2] Find how long one full turn takes.
+~plan One full turn is one cycle of the cosine. The number in front of $t$ controls its length.
+>> $\dfrac{360°}{30°}$ || Divide a full turn by the angle turned each minute. || M1
+~rule Period of sine and cosine | $b = 30$, in degrees
+>> $= 12$ minutes || Work it out. || A1
+~check $h(0) = 12 - 10 = 2$ and $h(12) = 12 - 10\cos 360° = 2$, so the passenger is back at the bottom.
+= $12$ minutes
+?? 360/30==12
+(b) [3] Find the two times in the first turn when the passenger is $18$ meters high.
+~plan Draw the height and the line $y = 18$ over one turn. The angle is in degrees, so set the calculator to Deg first.
+>> $12 - 10\cos(30t°) = 18$ || Write the equation. Draw $y = 12 - 10\cos(30x)$ and $y = 18$ for $0 \le x \le 12$. || M1
+~rule Intersections | $f(t) = 12 - 10\cos(30t°)$ and $g(t) = 18$
+>> [[lcd to-1]] || Window: $0 \le x \le 12$, $-4 \le y \le 25$. The status bar shows Deg.
+>> $t = 4.23 \; (4.2289\ldots)$ minutes || Read the first time, on the way up. || A1
+>> [[lcd to-2]] || Press the right arrow for the second time.
+>> $t = 7.77 \; (7.7710\ldots)$ minutes || Read the second time, on the way down. || A1
+~check The top is at $t = 6$, halfway between the two times: $\dfrac{4.229 + 7.771}{2} = 6$.
+= $t = 4.23$ and $t = 7.77$ minutes
+?? all(abs(12-10*__import__('math').cos(__import__('math').radians(30*t))-18)<1e-5 for t in [4.2289965882,7.7710034118])
+(c) [1] For how long in each turn is the passenger more than $18$ meters high?
+~plan The passenger is above $18$ m between the two times.
+>> $7.7710\ldots - 4.2289\ldots = 3.54 \; (3.5420\ldots)$ minutes || Subtract the unrounded times. || A1
+~rule Keep unrounded values | $4.2289\ldots$ and $7.7710\ldots$, not $4.23$ and $7.77$
+~check The top $4$ m of a $20$ m high circle should take less than half of the $12$ minutes, and $3.54 < 6$.
+= $3.54$ minutes
+?? abs(7.7710034118-4.2289965882-3.542)<.001
+@@frq Advanced | A wave and a line
+Consider the equation $\sin 2x = 0.3x$, where $x$ is in radians.
+(a) [4] Solve the equation for $-\pi \le x \le \pi$.
+~plan This equation has $x$ inside and outside the sine, so algebra does not help. Draw both sides and collect every meeting point.
+>> Draw $y = \sin 2x$ and $y = 0.3x$ for $-\pi \le x \le \pi$ || Set Angle to Rad. Use $-1.5 \le y \le 1.5$. || M1
+~rule Intersections | $f(x) = \sin 2x$ and $g(x) = 0.3x$
+>> [[lcd ta-1]] || INTSECT gives the point on the left first.
+>> $x = -1.36 \; (-1.3605\ldots)$ || Round the first solution. || A1
+>> $x = 0$ || Press the right arrow. The graphs also meet at the origin. || A1
+>> [[lcd ta-3]] || Press the right arrow again.
+>> $x = 1.36 \; (1.3605\ldots)$ || Round the last solution. || A1
+~check Both graphs have half-turn symmetry about the origin, so the solutions must come in pairs $\pm x$, together with $0$.
+= $x = -1.36$, $x = 0$ and $x = 1.36$
+?? abs(__import__('math').sin(2*1.3605712815)-.3*1.3605712815)<1e-6
+(b) [3] Explain why the equation has no other solutions for any real value of $x$.
+~plan A sine never goes above $1$ or below $-1$, but the line keeps rising. Find where the line leaves that band.
+>> $-1 \le \sin 2x \le 1$, so a solution needs $-1 \le 0.3x \le 1$ || Compare the possible values of the two sides. || M1
+~rule Domain and range | the outputs of $\sin 2x$ go from $-1$ to $1$
+>> $-3.33 \le x \le 3.33$ || Divide by $0.3$. || A1
+~skip rule: this step only divides each part by a positive number
+>> For $\pi < x \le 3.33$, $\sin 2x$ is less than $0.4$ but $0.3x$ is more than $0.94$, so they are not equal. By symmetry, the same is true on the left. || Check the narrow strips outside the interval from part (a). || R1
+~skip rule: this compares two sizes in a short interval
+~check At $x = 3.33$, $\sin 6.66 \approx 0.37$ and $0.3 \times 3.33 \approx 1.00$, so the line is already far above the wave.
+= Outside $-3.33 \le x \le 3.33$ the line is beyond the range of the sine, and the strips between $\pi$ and $3.33$ (and on the left) contain no meeting points.
+?? all(__import__('math').sin(2*x/1000)<.4<.94<.3*x/1000 for x in range(3142,3334))
+@@page 6 | Inequalities from a graph | G-Solv INTSECT |  | Two graphs | C
+Solve an inequality by drawing both sides, finding where they meet, and reading which graph is higher.
+@@text When to use it
+Use this method for an inequality that is hard to solve by algebra, such as:
+
+- "Solve $x^3 - 4x > 1$"
+- "Find the values of $x$ for which $f(x) \ge g(x)$"
+- "When is plan A worth more than plan B?"
+
+[[plot -3 3 -5 6 | fn x^3-4x | fd 1 | dots -1.861,1 -0.254,1 2.115,1 | tag 2.6,1 s y = 1 | guide -1.861,1 -1.861,0 | guide -0.254,1 -0.254,0 | guide 2.115,1 2.115,0 | step 1 2]]
+
+These are $y = x^3 - 4x$ and $y = 1$. "Greater than" means "higher on the graph". The curve is above the line in two places: between the first two meeting points, and to the right of the third.
+
+The calculator finds the meeting points, which are the ends of the intervals. You decide which intervals to keep.
+@@text Do it on your calculator
+Solve $x^3 - 4x > 1$.
+
+[[gdc inequality-graph]]
+@@text What to write on paper
+- **a sketch** of both graphs, with the meeting points marked
+- **the solution as intervals of $x$**: $-1.86 < x < -0.254$ or $x > 2.11$ (3 s.f.)
+
+Use $<$ and $>$ when the question has $<$ or $>$. Use $\le$ and $\ge$ when the question includes "equal to".
+@@trap Watch out: the answer is about x
+The solution is a set of $x$-values, so read it along the horizontal axis. The height of a meeting point is not part of the answer.
+@@mcq Key idea
+The screen shows $y = x^2 - 3$ (the parabola) and $y = 2x$ (the line). They meet at $x = -1$ and $x = 3$.
+
+[[lcd i1]]
+
+What is the solution of $x^2 - 3 < 2x$?
+* $-1 < x < 3$ :: The parabola is below the line between the two meeting points.
+- $x < -1$ or $x > 3$ :: There the parabola is above the line. ::: Solved $x^2 - 3 > 2x$.
+- $x < 3$ :: At $x = -2$, the left side is $1$ and the right side is $-4$, so it is false there. ::: Used only one of the two meeting points.
+- $-2 < x < 6$ :: These are the heights of the meeting points. ::: Gave $y$-values in place of $x$-values.
+~plan "Less than" means "lower on the graph". Find where the parabola is lower than the line.
+>> Meeting points: $x = -1$ and $x = 3$ || These are the only places where the order of the graphs can change.
+~rule Intersections | $f(x) = x^2 - 3$ and $g(x) = 2x$
+>> $-1 < x < 3$ || The parabola is lower than the line between them.
+~check Try $x = 0$: $0 - 3 < 0$ is true, and $0$ is in the interval.
+@@mcq First step
+You want to solve $3^x \ge 10 - x$ with a graph. What should you do first?
+* Draw $y = 3^x$ and $y = 10 - x$, and find where they meet :: The meeting point is the end of the solution interval.
+- Take logarithms of both sides :: This gives $\log(10 - x)$ on the right, which is no easier. ::: Used a method that needs $x$ in only one place.
+- Draw only $y = 3^x$ and find its zero :: An exponential graph like this never reaches $0$. ::: Forgot the right side of the inequality.
+- Try whole numbers until one works :: $x = 2$ works, but so do some values below $2$. ::: Found one solution, not the full interval.
+~plan $x$ is in a power and also outside it, so algebra will not separate it. Compare the two sides as graphs.
+>> $\text{Y1} = 3^x$ and $\text{Y2} = 10 - x$ || Enter one side in each line.
+~rule Solution of an inequality | every $x$ for which $3^x$ is at least $10 - x$
+>> INTSECT gives $x = 1.90 \; (1.9036\ldots)$ || Find the end of the interval. Then decide which side to keep.
+~rule Intersections | $f(x) = 3^x$ and $g(x) = 10 - x$
+~check At $x = 2$, $3^2 = 9$ and $10 - 2 = 8$, so $x = 2$ is a solution. It is just to the right of $1.90$.
+@@mcq Common mistake
+A student solves $\ln x < 2 - x$. INTSECT gives this screen, and the student writes $x < 1.56$.
+
+[[lcd i3]]
+
+What is wrong?
+* $\ln x$ exists only for $x > 0$, so the answer is $0 < x < 1.56$ :: There is no curve on the left of the $y$-axis, so there is nothing to compare there.
+- The answer should be $x > 1.56$ :: To the right of the point, the curve is above the line. ::: Read the graphs the wrong way round.
+- The answer should be $x < 0.443$ :: This is the height of the meeting point. ::: Used the $y$-coordinate for the end of the interval.
+- Nothing is wrong :: Try $x = -1$: the calculator gives an error for a real logarithm. ::: Forgot that a function may not accept every input.
+~plan The curve is lower than the line on the left of the point. Ask how far to the left the curve goes.
+>> $\ln x$ needs $x > 0$ || Find the inputs that the logarithm accepts.
+~rule Domain and range | the domain of $\ln x$ is $x > 0$
+>> $0 < x < 1.56$ || Keep only the part where both graphs exist and the curve is lower.
+~rule Intersections | $f(x) = \ln x$ and $g(x) = 2 - x$
+~check Try $x = 1$: $\ln 1 = 0$ and $2 - 1 = 1$, so the inequality is true there.
+@@mcq Conclusion
+The graphs of $f$ and $g$ meet only at $x = 2$ and $x = 5$. Between these values the graph of $f$ is above the graph of $g$, and everywhere else it is below. What is the solution of $f(x) \ge g(x)$?
+* $2 \le x \le 5$ :: $f$ is higher between the meeting points, and equal to $g$ at both of them.
+- $2 < x < 5$ :: At $x = 2$ and $x = 5$ the two values are equal, which $\ge$ allows. ::: Left out the ends, as for $>$.
+- $x \le 2$ or $x \ge 5$ :: In these places $f$ is below $g$, or equal to it at the ends. ::: Solved $f(x) \le g(x)$.
+- $x = 2$ and $x = 5$ :: These solve $f(x) = g(x)$ only. ::: Stopped at the equation and did not look at the intervals.
+~plan Two decisions are left: which interval, and whether its ends count.
+>> $f$ is above $g$ for $2 < x < 5$ || Choose the interval from the graphs.
+~rule Solution of an inequality | $f(x) > g(x)$ is true there
+>> $2 \le x \le 5$ || Include both ends, because $f(x) = g(x)$ there.
+~rule Inequality words | $\ge$ means more than or equal to
+~check At $x = 2$ the statement says $f(2) \ge g(2)$. The two are equal, so it is true.
+@@frq Basic | One boundary
+Consider the inequality $2^x > 5 - x$.
+(a) [3] Solve the inequality. Give your answer to 3 significant figures.
+~plan One side grows and the other falls, so the graphs meet once. The solution is everything on one side of that point.
+>> Draw $y = 2^x$ and $y = 5 - x$ || Use a window such as $-3 \le x \le 6$, $-3 \le y \le 8$. || M1
+~rule Intersections | $f(x) = 2^x$ and $g(x) = 5 - x$
+>> [[lcd ib]] || Press {{F5}} {{F5}} (INTSECT).
+>> The graphs meet at $x = 1.72 \; (1.7156\ldots)$ || Round the $x$-value. || A1
+>> $x > 1.72$ || The curve $y = 2^x$ is above the line to the right of this point. || A1
+~rule Solution of an inequality | keep the $x$-values where $2^x$ is higher
+~check Try $x = 2$: $2^2 = 4$ and $5 - 2 = 3$, so it is a solution. Try $x = 1$: $2$ is not greater than $4$.
+= $x > 1.72$
+?? abs(2**1.7156207333-5+1.7156207333)<1e-6
+@@frq On-level | Two savings plans
+Two savings plans start at the same time. After $t$ years, plan A is worth $A = 2000 \times 1.05^t$ dollars and plan B is worth $B = 2600 + 60t$ dollars.
+(a) [1] Which plan is worth more at the start? Give a reason.
+~plan The start is $t = 0$, so put $0$ in both formulas.
+>> $A = 2000 \times 1.05^0 = 2000$ and $B = 2600 + 60(0) = 2600$, so plan B || Compare the two values. || R1
+~rule Evaluating an expression | $t = 0$, and $1.05^0 = 1$
+~check The starting value is the number outside the power in $A$, and the number without $t$ in $B$.
+= Plan B, because $2600 > 2000$
+?? 2600>2000
+(b) [3] Find the values of $t$ for which plan A is worth more than plan B.
+~plan "Worth more" means "higher on the graph". Find where the curve for A passes the line for B.
+>> $2000 \times 1.05^t > 2600 + 60t$ || Write the inequality. Draw both sides for $0 \le x \le 15$. || M1
+~rule Words for inequalities | "more than" is $>$
+>> [[lcd io]] || Window: $0 \le x \le 15$, $-900 \le y \le 4500$.
+>> The graphs meet at $t = 9.40 \; (9.4020\ldots)$ || Round the $x$-value to 3 significant figures. || A1
+~rule Intersections | $f(t) = 2000 \times 1.05^t$ and $g(t) = 2600 + 60t$
+>> $t > 9.40$ || The curve is above the line to the right of this point. || A1
+!> The graph of $A$ gets steeper and $B$ is a straight line, so they do not meet again for $t > 0$.
+~check At $t = 9$, $A \approx 3103$ and $B = 3140$. At $t = 10$, $A \approx 3258$ and $B = 3200$. The order changes between them.
+= $t > 9.40$
+?? abs(2000*1.05**9.4020895742-2600-60*9.4020895742)<1e-3
+(c) [1] After how many whole years is plan A first worth more than plan B?
+~plan Take the first whole number inside the solution from part (b).
+>> $10$ years || $9$ is less than $9.40$, so plan B is still ahead then. || A1
+~skip rule: this step only picks a whole number from an interval
+~check $3258 > 3200$ at $t = 10$, but $3103 < 3140$ at $t = 9$.
+= $10$ years
+?? 2000*1.05**9<2600+540 and 2000*1.05**10>2600+600
+@@frq Advanced | A graph with a gap
+Consider the inequality $\dfrac{2}{x - 1} \ge x$, where $x \ne 1$.
+(a) [3] Show that the graphs of $y = \dfrac{2}{x - 1}$ and $y = x$ meet only at $x = -1$ and $x = 2$.
+~plan At a meeting point the two sides are equal. Solve that equation by algebra.
+>> $\dfrac{2}{x - 1} = x$ || Make the two sides equal.
+~rule Intersections | $f(x) = \dfrac{2}{x - 1}$ and $g(x) = x$
+>> $2 = x(x - 1)$ || Multiply both sides by $x - 1$, which is not $0$. || M1
+~skip rule: this multiplies both sides by the same number
+>> $x^2 - x - 2 = 0$ || Expand and collect the terms on one side. || A1
+~rule Distributive property | $x(x - 1) = x^2 - x$
+>> $(x + 1)(x - 2) = 0$, so $x = -1$ or $x = 2$ || Factor, then make each factor $0$. || A1
+~rule Zero product property | the factors are $x + 1$ and $x - 2$
+~check At $x = -1$, $\dfrac{2}{-2} = -1$. At $x = 2$, $\dfrac{2}{1} = 2$. Both agree with $y = x$.
+= The equation becomes $(x + 1)(x - 2) = 0$, so $x = -1$ or $x = 2$ only.
+?? 2/(-1-1)==-1 and 2/(2-1)==2
+(b) [4] Solve the inequality.
+~plan The order of the graphs can change at a meeting point, and also at the gap $x = 1$. Use all three values to cut the $x$-axis into pieces.
+>> [[plot -4 5 -5 6 | fn 2/(x-1) ; -4 0.62 | fn 2/(x-1) ; 1.3 5 | line 1,0 | vd 1 | dots -1,-1 2,2 | step 1 2]] || The dashed line marks the gap at $x = 1$.
+>> The ends to use are $x = -1$, $x = 1$ and $x = 2$. || Include the gap with the two meeting points. || M1
+~rule Sign of a rational function | $\dfrac{2}{x-1} - x$ can change sign at $-1$, $1$ and $2$
+>> The curve is above the line for $x < -1$ and for $1 < x < 2$. || Compare the graphs on each piece. || A1
+~rule Solution of an inequality | keep the pieces where the curve is higher
+>> $-1$ and $2$ are included || The two sides are equal there. || A1
+~rule Inequality words | $\ge$ includes the values where the sides are equal
+>> $x \le -1$ or $1 < x \le 2$ || Leave out $1$, where the left side does not exist. || A1
+~skip rule: the gap was found from the denominator in the stem
+!> Do not multiply an inequality by $x - 1$. It is negative when $x < 1$, and then the sign must turn around.
+~check Test one value from each piece: $x = -2$ gives $-0.667 \ge -2$, true. $x = 0$ gives $-2 \ge 0$, false. $x = 1.5$ gives $4 \ge 1.5$, true. $x = 3$ gives $1 \ge 3$, false.
+= $x \le -1$ or $1 < x \le 2$
+?? [2/(x-1)>=x for x in [-2,-1,0,1.5,2,3]]==[True,True,False,True,True,False]
