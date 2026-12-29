@@ -90,7 +90,7 @@ Use your calculator to solve $2^x = 9 - 3x$.
 ~plan Each side of the equation becomes one graph.
 >> $y = 2^x$ and $y = 9 - 3x$ || Enter the left side as $\text{Y1}$ and the right side as $\text{Y2}$. || A1
 ~rule Intersections | $f(x) = 2^x$ and $g(x) = 9 - 3x$
->> [[lcd basic-y]] || Press the right arrow to leave the exponent before {{EXE}}.
+>> [[lcd basic-y]] || Press {{EXE}} after each one. It stores the line and moves to the next.
 ~check At $x = 0$ the sides are $1$ and $9$. At $x = 3$ they are $8$ and $0$. The order has switched, so the graphs cross in between.
 = $y = 2^x$ and $y = 9 - 3x$
 (b) [2] Solve the equation. Give your answer to 3 significant figures.

@@ -339,7 +339,7 @@ window.UNITS.c5={
         },
         {
          "f": "[[lcd basic-y]]",
-         "c": "Press the right arrow to leave the exponent before {{EXE}}."
+         "c": "Press {{EXE}} after each one. It stores the line and moves to the next."
         },
         {
          "k": "At $x = 0$ the sides are $1$ and $9$. At $x = 3$ they are $8$ and $0$. The order has switched, so the graphs cross in between."

@@ -81,6 +81,11 @@ f, g, w = lambda x: 2 ** x, lambda x: x ** 3, [-2, 12, -300, 1400]
 V["power"] = [root(lambda x: f(x) - g(x), 1, 2), root(lambda x: f(x) - g(x), 8, 12)]
 S["power-0"] = graph([f, g], [-3, 5, -3, 12], V["power"][0]); S["power-w"] = window(w, 1, 200, 6); S["power-2"] = graph([f, g], w, V["power"][1])
 
+# Every screen above was also captured on the emulator (fx-CG Manager PLUS). The capture is what the page shows,
+# and the computed screen gives the text for screen readers. With no capture on disk, the drawn screen is shown.
+for name, s in S.items():
+    if (ROOT / f"docs/img/gdc/{name}.png").exists(): s["img"] = f"img/gdc/{name}.png"
+
 if __name__ == "__main__":
     D = ROOT / "content/gdc"
     cards = {c["id"]: c for c in json.loads((D / "cards.json").read_text(encoding="utf-8"))}

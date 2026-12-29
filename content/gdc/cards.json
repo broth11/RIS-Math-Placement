@@ -57,7 +57,7 @@
       ]
      ],
      "sel": 0,
-     "sb": "Math Deg Norm1 d/c Real",
+     "sb": "Math Rad Norm1 d/c Real",
      "fk": [
       "SELECT",
       "DELETE",
@@ -66,7 +66,8 @@
       "MODIFY",
       "DRAW"
      ]
-    }
+    },
+    "img": "img/gdc/intersect-1-empty.png"
    },
    {
     "t": "Type the left side: {4} [SUB] [XTT] [SQR] [EXE].",
@@ -91,7 +92,7 @@
       ]
      ],
      "sel": 1,
-     "sb": "Math Deg Norm1 d/c Real",
+     "sb": "Math Rad Norm1 d/c Real",
      "fk": [
       "SELECT",
       "DELETE",
@@ -100,7 +101,8 @@
       "MODIFY",
       "DRAW"
      ]
-    }
+    },
+    "img": "img/gdc/intersect-2-y1.png"
    },
    {
     "t": "Type the right side: [SHIFT] [LN] (e<sup>x</sup>) {0.5} [XTT] [EXE].",
@@ -125,7 +127,7 @@
       ]
      ],
      "sel": 2,
-     "sb": "Math Deg Norm1 d/c Real",
+     "sb": "Math Rad Norm1 d/c Real",
      "fk": [
       "SELECT",
       "DELETE",
@@ -134,7 +136,8 @@
       "MODIFY",
       "DRAW"
      ]
-    }
+    },
+    "img": "img/gdc/intersect-3-y2.png"
    },
    {
     "t": "Press [F6] (DRAW).",
@@ -2086,7 +2089,7 @@
      "shade": null,
      "dots": null,
      "box": null,
-     "sb": "Math Deg Norm1 d/c Real",
+     "sb": "Math Rad Norm1 d/c Real",
      "fk": [
       "TRACE",
       "ZOOM",
@@ -2095,7 +2098,8 @@
       "G-SOLV",
       "G↔T"
      ]
-    }
+    },
+    "img": "img/gdc/intersect-4-draw.png"
    },
    {
     "t": "Press [F5] (G-SOLV).",
@@ -4047,7 +4051,7 @@
      "shade": null,
      "dots": null,
      "box": null,
-     "sb": "Math Deg Norm1 d/c Real",
+     "sb": "Math Rad Norm1 d/c Real",
      "fk": [
       "ROOT",
       "MAX",
@@ -4056,7 +4060,8 @@
       "INTSECT",
       "▷"
      ]
-    }
+    },
+    "img": "img/gdc/intersect-5-gsolv.png"
    },
    {
     "t": "Press [F5] (INTSECT). The first intersection appears.",
@@ -6014,9 +6019,10 @@
      "shade": null,
      "dots": null,
      "box": null,
-     "sb": "Math Deg Norm1 d/c Real",
+     "sb": "Math Rad Norm1 d/c Real",
      "fk": []
-    }
+    },
+    "img": "img/gdc/intersect-6-first.png"
    },
    {
     "t": "Press [RIGHT] to jump to the next intersection.",
@@ -7974,9 +7980,10 @@
      "shade": null,
      "dots": null,
      "box": null,
-     "sb": "Math Deg Norm1 d/c Real",
+     "sb": "Math Rad Norm1 d/c Real",
      "fk": []
-    }
+    },
+    "img": "img/gdc/intersect-7-second.png"
    }
   ],
   "answer": "<i>x</i> = −1.90 or <i>x</i> = 1.41 (3 s.f.)",
@@ -8012,7 +8019,7 @@
         ]
        ],
        "sel": 0,
-       "sb": "Math Deg Norm1 d/c Real",
+       "sb": "Math Rad Norm1 d/c Real",
        "fk": [
         "SELECT",
         "DELETE",
@@ -8021,7 +8028,8 @@
         "MODIFY",
         "DRAW"
        ]
-      }
+      },
+      "img": "img/gdc/intersect-1-empty.png"
      },
      {
       "t": "Type the left side: {4} [SUB] [XTT] [SQR] [EXE].",
@@ -8046,7 +8054,7 @@
         ]
        ],
        "sel": 1,
-       "sb": "Math Deg Norm1 d/c Real",
+       "sb": "Math Rad Norm1 d/c Real",
        "fk": [
         "SELECT",
         "DELETE",
@@ -8055,7 +8063,8 @@
         "MODIFY",
         "DRAW"
        ]
-      }
+      },
+      "img": "img/gdc/intersect-2-y1.png"
      },
      {
       "t": "Type the right side: [SHIFT] [LN] (e<sup>x</sup>) {0.5} [XTT] [EXE].",
@@ -8080,7 +8089,7 @@
         ]
        ],
        "sel": 2,
-       "sb": "Math Deg Norm1 d/c Real",
+       "sb": "Math Rad Norm1 d/c Real",
        "fk": [
         "SELECT",
         "DELETE",
@@ -8089,7 +8098,8 @@
         "MODIFY",
         "DRAW"
        ]
-      }
+      },
+      "img": "img/gdc/intersect-3-y2.png"
      },
      {
       "t": "Press [F6] (DRAW).",
@@ -10041,7 +10051,7 @@
        "shade": null,
        "dots": null,
        "box": null,
-       "sb": "Math Deg Norm1 d/c Real",
+       "sb": "Math Rad Norm1 d/c Real",
        "fk": [
         "TRACE",
         "ZOOM",
@@ -10050,7 +10060,8 @@
         "G-SOLV",
         "G↔T"
        ]
-      }
+      },
+      "img": "img/gdc/intersect-4-draw.png"
      },
      {
       "t": "Press [F5] (G-SOLV).",
@@ -12002,7 +12013,7 @@
        "shade": null,
        "dots": null,
        "box": null,
-       "sb": "Math Deg Norm1 d/c Real",
+       "sb": "Math Rad Norm1 d/c Real",
        "fk": [
         "ROOT",
         "MAX",
@@ -12011,7 +12022,8 @@
         "INTSECT",
         "▷"
        ]
-      }
+      },
+      "img": "img/gdc/intersect-5-gsolv.png"
      },
      {
       "t": "Press [F5] (INTSECT). The first intersection appears.",
@@ -13969,9 +13981,10 @@
        "shade": null,
        "dots": null,
        "box": null,
-       "sb": "Math Deg Norm1 d/c Real",
+       "sb": "Math Rad Norm1 d/c Real",
        "fk": []
-      }
+      },
+      "img": "img/gdc/intersect-6-first.png"
      },
      {
       "t": "Press [RIGHT] to jump to the next intersection.",
@@ -15929,9 +15942,10 @@
        "shade": null,
        "dots": null,
        "box": null,
-       "sb": "Math Deg Norm1 d/c Real",
+       "sb": "Math Rad Norm1 d/c Real",
        "fk": []
-      }
+      },
+      "img": "img/gdc/intersect-7-second.png"
      }
     ]
    },
@@ -15943,7 +15957,8 @@
       "s": {
        "type": "menu",
        "sel": "EQUA"
-      }
+      },
+      "img": "img/gdc/menu.png"
      },
      {
       "t": "Press [XTT] (the key with the red A) to open Equation.",
@@ -15963,8 +15978,9 @@
         "",
         ""
        ],
-       "sb": "Deg Norm1 d/c Real"
-      }
+       "sb": "Rad Norm1 d/c Real"
+      },
+      "img": "img/gdc/solver-2-equation.png"
      },
      {
       "t": "Press [F3] (SOLVER).",
@@ -15982,11 +15998,12 @@
         "",
         "SOLVE"
        ],
-       "sb": "Deg Norm1 d/c Real"
-      }
+       "sb": "Rad Norm1 d/c Real"
+      },
+      "img": "img/gdc/solver-3-empty.png"
      },
      {
-      "t": "Type {4} [SUB] [XTT] [SQR] [SHIFT] [DOT] (=) [SHIFT] [LN] {0.5} [XTT] and press [EXE].",
+      "t": "Type {4} [SUB] [XTT] [SQR] [SHIFT] [DOT] (=) [SHIFT] [LN] {0.5} [XTT] and press [EXE]. The number beside <i>x</i> is left over from earlier work, so yours may not be 0.",
       "s": {
        "type": "form",
        "title": "Equation",
@@ -16017,9 +16034,10 @@
         "",
         "SOLVE"
        ],
-       "sb": "Deg Norm1 d/c Real",
+       "sb": "Rad Norm1 d/c Real",
        "note": null
-      }
+      },
+      "img": "img/gdc/solver-4-typed.png"
      },
      {
       "t": "Type a guess near the left solution, {-2}, and press [EXE].",
@@ -16053,9 +16071,10 @@
         "",
         "SOLVE"
        ],
-       "sb": "Deg Norm1 d/c Real",
+       "sb": "Rad Norm1 d/c Real",
        "note": null
-      }
+      },
+      "img": "img/gdc/solver-5-guess.png"
      },
      {
       "t": "Press [F6] (SOLVE).",
@@ -16084,9 +16103,10 @@
         "",
         ""
        ],
-       "sb": "Deg Norm1 d/c Real",
+       "sb": "Rad Norm1 d/c Real",
        "start": 0
-      }
+      },
+      "img": "img/gdc/solver-6-first.png"
      },
      {
       "t": "Press [F1] (REPEAT) to go back to the equation.",
@@ -16120,9 +16140,10 @@
         "",
         "SOLVE"
        ],
-       "sb": "Deg Norm1 d/c Real",
+       "sb": "Rad Norm1 d/c Real",
        "note": null
-      }
+      },
+      "img": "img/gdc/solver-7-repeat.png"
      },
      {
       "t": "Type {1} as the new guess and press [EXE].",
@@ -16156,9 +16177,10 @@
         "",
         "SOLVE"
        ],
-       "sb": "Deg Norm1 d/c Real",
+       "sb": "Rad Norm1 d/c Real",
        "note": null
-      }
+      },
+      "img": "img/gdc/solver-8-guess.png"
      },
      {
       "t": "Press [F6] (SOLVE) for the second solution.",
@@ -16187,16 +16209,14 @@
         "",
         ""
        ],
-       "sb": "Deg Norm1 d/c Real",
+       "sb": "Rad Norm1 d/c Real",
        "start": 0
-      }
+      },
+      "img": "img/gdc/solver-9-second.png"
      }
     ]
    }
   ],
-  "unverified": [
-   "Way 2, step 1 to 9: the Solver screen layout and REPEAT on [F1].",
-   "Main menu letters: pressing the lettered key (X,θ,T for A Equation, ln for C Financial) opens that app without ALPHA."
-  ]
+  "unverified": []
  }
 ]
