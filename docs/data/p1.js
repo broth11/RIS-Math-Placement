@@ -1395,6 +1395,117 @@ window.UNITS.p1={
       }
      ],
      "marks": 6
+    },
+    {
+     "id": "p1-p2-f5",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Put the rates in order",
+     "stem": "The graph of $f$ is shown for $0 \\le x \\le 5$.\n\n[[plot -1 6 -6 5 | grid | fn 4x-x^2 ; 0 5 | dots 0,0 1,3 2,4 3,3 4,0 5,-5]]",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Find the value of $c$, with $0 < c \\le 5$, for which the average rate of change of $f$ on $[0, c]$ is $0$.",
+       "sol": [
+        {
+         "p": "An average rate of $0$ means no overall change. Look for a second point at the same height as the start."
+        },
+        {
+         "w": "$f(c) = f(0) = 0$",
+         "r": "Set the top of the fraction equal to zero.",
+         "m": "M1",
+         "rules": [
+          [
+           "Average rate of change",
+           "from $x = p$ to $x = q$: $\\dfrac{f(q) - f(p)}{q - p}$",
+           "$p = 0$, $q = c$"
+          ]
+         ],
+         "y": "It is the slope of the straight line that joins the two points of the graph."
+        },
+        {
+         "w": "$c = 4$",
+         "r": "Read where the curve comes back to height $0$.",
+         "m": "A1"
+        },
+        {
+         "f": "[[plot -1 6 -6 5 | grid | fn 4x-x^2 ; 0 5 | seg 0,0 4,0 -- | pt 0,0 nw | pt 4,0 ne c]]",
+         "c": "The line that joins the two points is horizontal."
+        },
+        {
+         "k": "The curve rises $4$ and then falls $4$ between these inputs, so the total change is $0$."
+        }
+       ],
+       "ans": "$c = 4$"
+      },
+      {
+       "label": "b",
+       "marks": 4,
+       "text": "Order these from least to greatest: the average rate on $[1, 2]$, the average rate on $[3, 5]$, the rate of change at $x = 2$, and the rate of change at $x = 3$.",
+       "sol": [
+        {
+         "p": "Each rate is a slope: of a line through two points, or of the curve at one point. Signs will separate most of them."
+        },
+        {
+         "w": "On $[1, 2]$: $\\dfrac{4 - 3}{2 - 1} = 1$",
+         "r": "Read $f(1) = 3$ and $f(2) = 4$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Average rate of change",
+           "from $x = p$ to $x = q$: $\\dfrac{f(q) - f(p)}{q - p}$",
+           "$p = 1$, $q = 2$"
+          ]
+         ],
+         "y": "It is the slope of the straight line that joins the two points of the graph."
+        },
+        {
+         "w": "On $[3, 5]$: $\\dfrac{-5 - 3}{5 - 3} = -4$",
+         "r": "Read $f(3) = 3$ and $f(5) = -5$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Average rate of change",
+           "from $x = p$ to $x = q$: $\\dfrac{f(q) - f(p)}{q - p}$",
+           "$p = 3$, $q = 5$"
+          ]
+         ],
+         "y": "It is the slope of the straight line that joins the two points of the graph."
+        },
+        {
+         "w": "At $x = 2$ the rate is $0$, and at $x = 3$ it is about $\\dfrac{f(4) - f(2)}{4 - 2} = \\dfrac{0 - 4}{2} = -2$",
+         "r": "The curve is level at its highest point. For $x = 3$, use a small interval with $3$ in the middle.",
+         "m": "M1",
+         "rules": [
+          [
+           "Rate of change at a point",
+           "average rates of change over smaller and smaller intervals around the point",
+           ""
+          ]
+         ],
+         "y": "A very short piece of a smooth curve is almost a straight line, so the slope across it is close to the slope at the point."
+        },
+        {
+         "f": "[[plot -1 6 -6 5 | grid | fn 4x-x^2 ; 0 5 | segd 1,3 2,4 | segd 3,3 5,-5 | segd 1.2,4 2.8,4 | segd 2.3,4.4 4.2,0.6 | dots 1,3 2,4 3,3 5,-5]]",
+         "c": "The dashed line on the right is the steepest downhill."
+        },
+        {
+         "w": "Average rate on $[3, 5]$, rate at $x = 3$, rate at $x = 2$, average rate on $[1, 2]$",
+         "r": "Order $-4 < -2 < 0 < 1$.",
+         "m": "A1"
+        },
+        {
+         "k": "The graph bends downward everywhere, so the rates must fall from left to right, and they do."
+        },
+        {
+         "n": "$-4$ is less than $-2$. A steep fall is the least rate, even though it is the steepest line."
+        }
+       ],
+       "ans": "$[3, 5]$, then $x = 3$, then $x = 2$, then $[1, 2]$"
+      }
+     ],
+     "marks": 6
     }
    ],
    "calc": true,
@@ -1996,6 +2107,111 @@ window.UNITS.p1={
         }
        ],
        "ans": "Concave up, since the rates $5, 9, 13$ increase"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "id": "p1-p3-f5",
+     "type": "frq",
+     "level": "On-level",
+     "title": "One rate everywhere",
+     "stem": "$f$ is a linear function with $f(7) - f(3) = -10$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 1,
+       "text": "Find the rate of change of $f$.",
+       "sol": [
+        {
+         "p": "The difference of two outputs is given. Compare it with the difference of their inputs."
+        },
+        {
+         "w": "$\\dfrac{f(7) - f(3)}{7 - 3} = \\dfrac{-10}{4} = -2.5$",
+         "r": "Divide the change in output by the change in input.",
+         "m": "A1",
+         "rules": [
+          [
+           "Average rate of change",
+           "from $x = p$ to $x = q$: $\\dfrac{f(q) - f(p)}{q - p}$",
+           "$p = 3$, $q = 7$"
+          ]
+         ],
+         "y": "It is the slope of the straight line that joins the two points of the graph."
+        },
+        {
+         "k": "Four steps of $-2.5$ make a change of $-10$."
+        }
+       ],
+       "ans": "$-2.5$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Find $f(26) - f(20)$.",
+       "sol": [
+        {
+         "p": "Neither output is known, and neither is needed. A linear function has the same rate on every interval."
+        },
+        {
+         "w": "$26 - 20 = 6$",
+         "r": "Find the length of the new interval.",
+         "m": "M1",
+         "rules": [
+          [
+           "Linear and exponential change",
+           "over equal input steps a linear function adds a fixed amount and an exponential function multiplies by a fixed factor",
+           "the change for each step of $1$ is $-2.5$"
+          ]
+         ],
+         "y": "A constant slope adds the same rise each time, while $ab^x$ picks up one more factor of $b$ each time."
+        },
+        {
+         "w": "$6 \\times (-2.5) = -15$",
+         "r": "Multiply the length by the constant rate.",
+         "m": "A1"
+        },
+        {
+         "k": "The new interval is $1.5$ times as long as the first one, and $1.5 \\times (-10) = -15$."
+        }
+       ],
+       "ans": "$-15$"
+      },
+      {
+       "label": "c",
+       "marks": 2,
+       "text": "Given that $f(3) = 8$, find $f(0)$.",
+       "sol": [
+        {
+         "p": "Walk back from $x = 3$ to $x = 0$. Going left undoes the fall."
+        },
+        {
+         "w": "$f(3) - f(0) = 3 \\times (-2.5) = -7.5$",
+         "r": "Write the change from $0$ to $3$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Average rate of change",
+           "from $x = p$ to $x = q$: $\\dfrac{f(q) - f(p)}{q - p}$",
+           "$p = 0$, $q = 3$, and the rate is $-2.5$"
+          ]
+         ],
+         "y": "It is the slope of the straight line that joins the two points of the graph."
+        },
+        {
+         "w": "$f(0) = 8 + 7.5 = 15.5$",
+         "r": "Solve for the starting value.",
+         "m": "A1"
+        },
+        {
+         "f": "[[plot -1 9 -5 18 | fn 15.5-2.5x | pt 0,15.5 ne (0, 15.5) | pt 3,8 ne (3, 8) | pt 7,-2 ne (7, −2) | step 1 5]]",
+         "c": "From $x = 3$ to $x = 7$ the line falls by $10$."
+        },
+        {
+         "k": "The rule $f(x) = 15.5 - 2.5x$ gives $f(7) = -2$, which is $10$ less than $f(3) = 8$."
+        }
+       ],
+       "ans": "$15.5$"
       }
      ],
      "marks": 5
@@ -2664,6 +2880,126 @@ window.UNITS.p1={
       }
      ],
      "marks": 4
+    },
+    {
+     "id": "p1-p4-f5",
+     "type": "frq",
+     "level": "On-level",
+     "title": "What must be true?",
+     "stem": "The table describes a polynomial $p$, whose domain is all real numbers.\n\n$\\begin{array}{c|c} x & p(x) \\\\ \\hline x < -3 & \\text{decreasing} \\\\ -3 & -1 \\\\ -3 < x < 1 & \\text{increasing} \\\\ 1 & 4 \\\\ 1 < x < 5 & \\text{increasing} \\\\ 5 & 9 \\\\ x > 5 & \\text{decreasing} \\end{array}$",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "State the coordinates of each local extremum of $p$. Explain why there is none at $x = 1$.",
+       "sol": [
+        {
+         "p": "A local extremum needs a switch between rising and falling. Read the words just before and just after each listed input."
+        },
+        {
+         "w": "Local minimum $(-3, -1)$",
+         "r": "$p$ falls before $-3$ and rises after it.",
+         "m": "A1",
+         "rules": [
+          [
+           "Local and global extrema",
+           "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+           ""
+          ]
+         ],
+         "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
+        },
+        {
+         "w": "Local maximum $(5, 9)$",
+         "r": "$p$ rises before $5$ and falls after it.",
+         "m": "A1"
+        },
+        {
+         "w": "$p$ is increasing on both sides of $x = 1$, so it does not turn there",
+         "r": "Compare the two neighbors of $x = 1$.",
+         "m": "R1"
+        },
+        {
+         "k": "Nearby outputs settle it: just left of $1$ they are below $4$, and just right they are above $4$."
+        }
+       ],
+       "ans": "Minimum $(-3, -1)$, maximum $(5, 9)$; $p$ keeps rising through $x = 1$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Is the degree of $p$ odd or even, and what is the sign of its leading coefficient?",
+       "sol": [
+        {
+         "p": "The first and last rows describe the two ends. Think about where a polynomial goes when it is decreasing forever."
+        },
+        {
+         "w": "As $x \\to -\\infty$, $p(x) \\to \\infty$, and as $x \\to \\infty$, $p(x) \\to -\\infty$",
+         "r": "Read the first and last rows. A nonconstant polynomial cannot level off.",
+         "m": "M1",
+         "rules": [
+          [
+           "End behavior",
+           "even degree: both ends go the same way. Odd degree: opposite ways",
+           ""
+          ]
+         ],
+         "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
+        },
+        {
+         "w": "Odd degree, negative leading coefficient",
+         "r": "Match opposite ends with an odd degree. The right end falls, so the sign is negative.",
+         "m": "A1"
+        },
+        {
+         "k": "$y = -x^3$ has the same two ends, and it has degree $3$ and leading coefficient $-1$."
+        }
+       ],
+       "ans": "Odd degree, negative leading coefficient"
+      },
+      {
+       "label": "c",
+       "marks": 3,
+       "text": "How many real zeros does $p$ have? Justify your answer.",
+       "sol": [
+        {
+         "p": "Follow the height from left to right and count each time it must pass $0$."
+        },
+        {
+         "w": "Before $x = -3$ the values fall from large positive numbers to $-1$, so there is one zero",
+         "r": "Use the change of sign on a stretch where $p$ only falls.",
+         "m": "R1",
+         "rules": [
+          [
+           "Intermediate value theorem",
+           "if $f$ is continuous on $[a, b]$ and $k$ lies between $f(a)$ and $f(b)$, then $f(c) = k$ for at least one $c$ between $a$ and $b$",
+           "$k = 0$"
+          ]
+         ],
+         "y": "A graph with no breaks cannot get from one height to another without passing through every height in between."
+        },
+        {
+         "w": "From $-3$ to $1$ the values rise from $-1$ to $4$: one zero. From $1$ to $5$ they stay above $4$: none",
+         "r": "Do the same on the two rising stretches.",
+         "m": "R1"
+        },
+        {
+         "w": "After $x = 5$ the values fall from $9$ to large negative numbers: one zero. The total is $3$",
+         "r": "Add the zeros from all the stretches.",
+         "m": "A1"
+        },
+        {
+         "f": "[[plot -8 11 -12 14 | fn 4+5*(48*(x-1)-(x-1)^3)/128 | pt -3,-1 s (−3, −1) | pt 1,4 se (1, 4) | pt 5,9 n (5, 9) | step 2 4]]",
+         "c": "One polynomial that fits the table. It crosses the axis three times."
+        },
+        {
+         "k": "On a stretch where $p$ only rises or only falls, no height can happen twice, so nothing was missed."
+        }
+       ],
+       "ans": "$3$ real zeros"
+      }
+     ],
+     "marks": 8
     },
     {
      "id": "p1-p4-f4",
@@ -3489,6 +3825,126 @@ window.UNITS.p1={
         }
        ],
        "ans": "$x = 2$"
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "id": "p1-p5-f5",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Two real, two not",
+     "stem": "$f(x) = x^4 - 3x^3 + 7x^2 + 21x - 26$ has zeros at $x = 1$ and $x = -2$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 4,
+       "text": "Find the other two zeros of $f$.",
+       "sol": [
+        {
+         "p": "Two zeros give two factors. Divide them out together, and the quadratic that is left holds the other two zeros."
+        },
+        {
+         "w": "$(x - 1)(x + 2) = x^2 + x - 2$",
+         "r": "Turn the two zeros into factors and multiply them.",
+         "m": "M1",
+         "rules": [
+          [
+           "Factor theorem",
+           "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+           "$r = 1$ and $r = -2$"
+          ]
+         ],
+         "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
+        },
+        {
+         "w": "$f(x) = (x^2 + x - 2)(x^2 - 4x + 13)$",
+         "r": "Divide $f(x)$ by $x^2 + x - 2$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Polynomial long division",
+           "divide the leading terms, multiply back, subtract, and repeat",
+           ""
+          ]
+         ],
+         "y": "Each round removes the highest power that is left, until what remains is too small to divide."
+        },
+        {
+         "w": "$x = \\dfrac{4 \\pm \\sqrt{(-4)^2 - 4(1)(13)}}{2(1)} = \\dfrac{4 \\pm \\sqrt{-36}}{2}$",
+         "r": "Solve $x^2 - 4x + 13 = 0$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quadratic formula",
+           "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+           "$a = 1$, $b = -4$, $c = 13$"
+          ]
+         ],
+         "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
+        },
+        {
+         "w": "$x = 2 + 3i$ and $x = 2 - 3i$",
+         "r": "Write $\\sqrt{-36} = 6i$ and divide by $2$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Imaginary unit",
+           "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+           "$k = 36$"
+          ]
+         ],
+         "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
+        },
+        {
+         "k": "The two new zeros have sum $4$ and product $2^2 + 3^2 = 13$, as $x^2 - 4x + 13$ needs."
+        }
+       ],
+       "ans": "$2 + 3i$ and $2 - 3i$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "How many times does the graph of $f$ meet the $x$-axis? Explain why a quartic with real coefficients cannot have exactly one non-real zero.",
+       "sol": [
+        {
+         "p": "The graph shows real inputs only. For the second part, remember what comes along with every non-real zero."
+        },
+        {
+         "w": "Twice, at $x = 1$ and $x = -2$",
+         "r": "Count only the real zeros.",
+         "m": "A1",
+         "rules": [
+          [
+           "Zeros of a function",
+           "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+           ""
+          ]
+         ],
+         "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
+        },
+        {
+         "w": "Non-real zeros come in pairs, as $2 + 3i$ and $2 - 3i$ do, so their number is even",
+         "r": "Use the fact that the coefficients are real.",
+         "m": "R1",
+         "rules": [
+          [
+           "Conjugate roots",
+           "when the coefficients are real, a root $p + qi$ brings the root $p - qi$",
+           "$2 + 3i$ brings $2 - 3i$"
+          ]
+         ],
+         "y": "The quadratic formula adds and subtracts the same imaginary number."
+        },
+        {
+         "f": "[[plot -4 5 -50 60 | fn x^4-3x^3+7x^2+21x-26 | pt -2,0 sw −2 | pt 1,0 se 1 | tag 3,40 e y = f(x) | step 1 10]]",
+         "c": "The non-real zeros cannot be seen on the graph."
+        },
+        {
+         "k": "The count works: $2$ real zeros and $2$ non-real zeros make $4$, the degree."
+        }
+       ],
+       "ans": "Twice; non-real zeros come in conjugate pairs"
       }
      ],
      "marks": 6
@@ -4804,6 +5260,117 @@ window.UNITS.p1={
       }
      ],
      "marks": 6
+    },
+    {
+     "id": "p1-p7-f5",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Degree and symmetry from a table",
+     "stem": "The table gives values of a polynomial $f$ of the least possible degree.\n\n$\\begin{array}{c|ccccccc} x & -3 & -2 & -1 & 0 & 1 & 2 & 3 \\\\ \\hline f(x) & -39 & -6 & 3 & 0 & -3 & 6 & 39 \\end{array}$",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Find the degree of $f$.",
+       "sol": [
+        {
+         "p": "The inputs go up in equal steps, so subtract neighbors again and again until a row is constant."
+        },
+        {
+         "w": "First: $33, 9, -3, -3, 9, 33$. Second: $-24, -12, 0, 12, 24$",
+         "r": "Subtract neighboring values, twice.",
+         "m": "M1"
+        },
+        {
+         "w": "Third: $12, 12, 12, 12$, so the degree is $3$",
+         "r": "Subtract once more and count the rows.",
+         "m": "A1",
+         "rules": [
+          [
+           "Constant differences",
+           "for equal steps in $x$, the degree is the number of the first difference row that is constant",
+           "the third row is constant"
+          ]
+         ],
+         "y": "Each round of subtracting lowers the degree by one, as $x^2$ gives odd numbers and then a constant $2$."
+        },
+        {
+         "k": "The outer values go from very low to very high, so the ends point opposite ways, as an odd degree needs."
+        }
+       ],
+       "ans": "Degree $3$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Is $f$ even, odd or neither? Use the table to support your answer.",
+       "sol": [
+        {
+         "p": "Compare the outputs at opposite inputs, such as $-2$ and $2$."
+        },
+        {
+         "w": "$f(-1) = 3$ and $f(1) = -3$; $f(-2) = -6$ and $f(2) = 6$; $f(-3) = -39$ and $f(3) = 39$",
+         "r": "Pair up the opposite inputs.",
+         "m": "M1"
+        },
+        {
+         "w": "Every pair has opposite outputs and $f(0) = 0$, so $f$ is odd",
+         "r": "Compare the pairs with the definition. For a cubic, these pairs are enough to decide.",
+         "m": "R1",
+         "rules": [
+          [
+           "Odd function",
+           "$f(-x) = -f(x)$ for every $x$: the graph has half-turn symmetry about the origin",
+           ""
+          ]
+         ],
+         "y": "Opposite inputs give opposite outputs, so every point $(x, y)$ has the partner $(-x, -y)$."
+        },
+        {
+         "k": "An even cubic is impossible, because an even polynomial has only even powers."
+        }
+       ],
+       "ans": "Odd"
+      },
+      {
+       "label": "c",
+       "marks": 3,
+       "text": "Find an expression for $f(x)$.",
+       "sol": [
+        {
+         "p": "Degree and symmetry together leave only two terms, so two points from the table are enough."
+        },
+        {
+         "w": "$f(x) = ax^3 + bx$",
+         "r": "Keep only odd powers. Let $a$ and $b$ be the two unknown coefficients.",
+         "m": "M1",
+         "rules": [
+          [
+           "Odd function",
+           "$f(-x) = -f(x)$ for every $x$: the graph has half-turn symmetry about the origin",
+           "no $x^2$ term and no constant"
+          ]
+         ],
+         "y": "Opposite inputs give opposite outputs, so every point $(x, y)$ has the partner $(-x, -y)$."
+        },
+        {
+         "w": "$a + b = -3$ and $8a + 2b = 6$",
+         "r": "Use $f(1) = -3$ and $f(2) = 6$.",
+         "m": "M1"
+        },
+        {
+         "w": "$a = 2$ and $b = -5$, so $f(x) = 2x^3 - 5x$",
+         "r": "Take twice the first equation from the second to get $6a = 12$.",
+         "m": "A1"
+        },
+        {
+         "k": "The third point was not used, and it fits: $f(3) = 54 - 15 = 39$."
+        }
+       ],
+       "ans": "$f(x) = 2x^3 - 5x$"
+      }
+     ],
+     "marks": 7
     },
     {
      "id": "p1-p7-f4",
@@ -9696,6 +10263,109 @@ window.UNITS.p1={
       }
      ],
      "marks": 5
+    },
+    {
+     "id": "p1-p14-f5",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "A variable in both parts",
+     "stem": "Consider the expansion of $\\left(2x^2 - \\dfrac1x\\right)^7$, where $x \\ne 0$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 4,
+       "text": "Find the term that contains $x^5$.",
+       "sol": [
+        {
+         "p": "Both parts of the bracket hold a power of $x$, so $r$ cannot be read straight off. Write the general term and collect its powers of $x$ first."
+        },
+        {
+         "w": "$\\dbinom7r(2x^2)^{7 - r}\\left(-\\dfrac1x\\right)^r$",
+         "r": "Write the general term. Let $r$ count how many brackets give $-\\dfrac1x$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Binomial theorem",
+           "$(a + b)^n$ has the terms $\\dbinom{n}{r}a^{n - r}b^r$ for $r = 0$ to $n$",
+           "$a = 2x^2$, $b = -\\dfrac1x$, $n = 7$"
+          ]
+         ],
+         "y": "Each term comes from choosing $b$ from $r$ of the $n$ brackets, and there are $\\dbinom{n}{r}$ ways to choose them."
+        },
+        {
+         "w": "$x^{2(7 - r)} \\cdot x^{-r} = x^{14 - 3r}$",
+         "r": "Collect the powers of $x$ only.",
+         "m": "A1",
+         "rules": [
+          [
+           "Product rule",
+           "$a^m \\cdot a^n = a^{m+n}$",
+           "the exponents are $14 - 2r$ and $-r$"
+          ]
+         ],
+         "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
+        },
+        {
+         "w": "$14 - 3r = 5$, so $r = 3$",
+         "r": "Match the exponent with the one asked for.",
+         "m": "M1"
+        },
+        {
+         "w": "$\\dbinom73(2x^2)^4\\left(-\\dfrac1x\\right)^3 = 35 \\cdot 16x^8 \\cdot \\left(-\\dfrac{1}{x^3}\\right) = -560x^5$",
+         "r": "Put $r = 3$ into the general term.",
+         "m": "A1",
+         "rules": [
+          [
+           "Combinations",
+           "$\\dbinom{n}{r} = \\dfrac{n!}{r!\\,(n - r)!}$",
+           "$n = 7$, $r = 3$"
+          ]
+         ],
+         "y": "$\\dfrac{n!}{(n - r)!}$ counts ordered choices. Each group of $r$ was counted $r!$ times, so divide by $r!$."
+        },
+        {
+         "k": "The sign fits: three factors of $-\\dfrac1x$ make a negative term."
+        },
+        {
+         "n": "The $2$ is raised to the power $4$ along with $x^2$. Writing $2x^8$ loses a factor of $8$."
+        }
+       ],
+       "ans": "$-560x^5$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Does the expansion have a constant term? Explain.",
+       "sol": [
+        {
+         "p": "A constant term has $x^0$. See whether any whole number $r$ makes the exponent $0$."
+        },
+        {
+         "w": "$14 - 3r = 0$ gives $r = \\dfrac{14}{3}$",
+         "r": "Set the exponent equal to zero.",
+         "m": "M1",
+         "rules": [
+          [
+           "Zero exponent",
+           "$a^0 = 1$ when $a \\ne 0$",
+           ""
+          ]
+         ],
+         "y": "$\\dfrac{a^3}{a^3}$ is $1$, and the quotient rule writes it as $a^{3-3} = a^0$."
+        },
+        {
+         "w": "No, because $r$ must be a whole number from $0$ to $7$",
+         "r": "Compare with the values that $r$ can take.",
+         "m": "R1"
+        },
+        {
+         "k": "The exponents that do appear are $14, 11, 8, 5, 2, -1, -4, -7$, and $0$ is not one of them."
+        }
+       ],
+       "ans": "No: $r = \\dfrac{14}{3}$ is not a whole number"
+      }
+     ],
+     "marks": 6
     }
    ],
    "calc": false,
@@ -10254,6 +10924,103 @@ window.UNITS.p1={
      "marks": 5
     },
     {
+     "id": "p1-p15-f5",
+     "type": "frq",
+     "level": "On-level",
+     "title": "From one graph to another",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 4,
+       "text": "The graph of $f$ is shown. Sketch the graph of $g(x) = \\dfrac12f(x - 1) + 1$.\n\n[[plot -6 7 -4 6 | grid | seg -4,-2 -2,4 cc | seg -2,4 1,-2 cc | seg 1,-2 4,2 cc]]",
+       "sol": [
+        {
+         "p": "The $-1$ is inside $f$, so it moves points sideways. The $\\dfrac12$ and the $+1$ are outside, so they act on heights, in that order."
+        },
+        {
+         "w": "Each $(x, y)$ moves to $\\left(x + 1, \\dfrac12y + 1\\right)$",
+         "r": "Turn the rule into a move for one point.",
+         "m": "M1",
+         "rules": [
+          [
+           "Transformations",
+           "$y = a\\,f(b(x - h)) + k$",
+           "$a = \\dfrac12$, $b = 1$, $h = 1$, $k = 1$"
+          ]
+         ],
+         "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
+        },
+        {
+         "w": "$(-4, -2) \\to (-3, 0)$ and $(-2, 4) \\to (-1, 3)$",
+         "r": "Move the first two corners.",
+         "m": "A1"
+        },
+        {
+         "w": "$(1, -2) \\to (2, 0)$ and $(4, 2) \\to (5, 2)$",
+         "r": "Move the other two corners.",
+         "m": "A1"
+        },
+        {
+         "w": "[[plot -6 7 -4 6 | grid | segd -4,-2 -2,4 | segd -2,4 1,-2 | segd 1,-2 4,2 | seg -3,0 -1,3 cc | seg -1,3 2,0 cc | seg 2,0 5,2 cc]]",
+         "r": "Join the new points in the same order. The solid graph is $g$.",
+         "m": "A1"
+        },
+        {
+         "k": "The range of $f$ is $[-2, 4]$. Half of that is $[-1, 2]$, and up $1$ is $[0, 3]$, the heights of the new graph."
+        }
+       ],
+       "ans": "Segments joining $(-3, 0)$, $(-1, 3)$, $(2, 0)$ and $(5, 2)$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "The solid graph is $y = p(x)$ and the dashed graph is $y = q(x)$. Write $q(x)$ in terms of $p$.\n\n[[plot -5 7 -4 5 | grid | seg 0,0 2,3 cc | seg 2,3 6,1 cc | segd -3,2 -1,-1 | segd -1,-1 3,1]]",
+       "sol": [
+        {
+         "p": "Match corners. The peak of the solid graph has become the lowest point of the dashed one, so the graph has been turned over as well as moved."
+        },
+        {
+         "w": "$(0, 0) \\to (-3, 2)$, $(2, 3) \\to (-1, -1)$ and $(6, 1) \\to (3, 1)$",
+         "r": "Pair the corners in order.",
+         "m": "M1"
+        },
+        {
+         "w": "Every $x$ is $3$ less, so the inside is $p(x + 3)$",
+         "r": "Compare the $x$-values.",
+         "m": "A1",
+         "rules": [
+          [
+           "Transformations",
+           "$y = a\\,f(b(x - h)) + k$",
+           "$h = -3$"
+          ]
+         ],
+         "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
+        },
+        {
+         "w": "The heights $0, 3, 1$ become $2, -1, 1$, so $q(x) = -p(x + 3) + 2$",
+         "r": "Compare the heights: each new one is $2$ minus the old one.",
+         "m": "A1",
+         "rules": [
+          [
+           "Transformations",
+           "$y = a\\,f(b(x - h)) + k$",
+           "$a = -1$, $k = 2$"
+          ]
+         ],
+         "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
+        },
+        {
+         "k": "At $x = 3$ the rule gives $-p(6) + 2 = -1 + 2 = 1$, the right-hand end of the dashed graph."
+        }
+       ],
+       "ans": "$q(x) = -p(x + 3) + 2$"
+      }
+     ],
+     "marks": 7
+    },
+    {
      "id": "p1-p15-f4",
      "type": "frq",
      "level": "Advanced",
@@ -10343,6 +11110,90 @@ window.UNITS.p1={
       }
      ],
      "marks": 5
+    },
+    {
+     "id": "p1-p15-f6",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Constants from matching values",
+     "stem": "$g(x) = a f(2x) + c$, where $a$ and $c$ are constants. The table gives some values.\n\n$\\begin{array}{c|ccc} x & 2 & 6 & 8 \\\\ \\hline f(x) & 5 & -1 & 4 \\end{array}$ $\\qquad$ $\\begin{array}{c|cc} x & 1 & 3 \\\\ \\hline g(x) & 13 & -5 \\end{array}$",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 4,
+       "text": "Find the values of $a$ and $c$.",
+       "sol": [
+        {
+         "p": "Put each known input into the rule for $g$. The $2x$ says which entry of the $f$ table to use."
+        },
+        {
+         "w": "$g(1) = a f(2) + c$, so $5a + c = 13$",
+         "r": "Substitute $x = 1$ and read $f(2) = 5$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Function notation",
+           "$f(a)$ is the output when the input is $a$",
+           "the input of $f$ is $2 \\times 1$"
+          ]
+         ],
+         "y": "The brackets name what goes into the rule."
+        },
+        {
+         "w": "$g(3) = a f(6) + c$, so $-a + c = -5$",
+         "r": "Substitute $x = 3$ and read $f(6) = -1$.",
+         "m": "M1"
+        },
+        {
+         "w": "$6a = 18$, so $a = 3$",
+         "r": "Subtract the second equation from the first.",
+         "m": "A1"
+        },
+        {
+         "w": "$c = -5 + 3 = -2$",
+         "r": "Put $a = 3$ into the second equation.",
+         "m": "A1"
+        },
+        {
+         "k": "Both values come back: $3(5) - 2 = 13$ and $3(-1) - 2 = -5$."
+        }
+       ],
+       "ans": "$a = 3$, $c = -2$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Find $g(4)$, and describe the transformations that take the graph of $f$ to the graph of $g$.",
+       "sol": [
+        {
+         "p": "Now every constant is known. Read each one as a move, inside for $x$ and outside for $y$."
+        },
+        {
+         "w": "$g(4) = 3f(8) - 2 = 3(4) - 2 = 10$",
+         "r": "Use $2 \\times 4 = 8$ as the input of $f$.",
+         "m": "A1"
+        },
+        {
+         "w": "Horizontal dilation by $\\dfrac12$, vertical dilation by $3$, then down $2$",
+         "r": "Name the effect of $2$, of $3$ and of $-2$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Transformations",
+           "$y = a\\,f(b(x - h)) + k$",
+           "$a = 3$, $b = 2$, $h = 0$, $k = -2$"
+          ]
+         ],
+         "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
+        },
+        {
+         "k": "The point $(8, 4)$ goes to $(4, 12)$ after both dilations, and down $2$ makes it $(4, 10)$."
+        }
+       ],
+       "ans": "$g(4) = 10$; horizontal dilation by $\\dfrac12$, vertical dilation by $3$, down $2$"
+      }
+     ],
+     "marks": 6
     }
    ],
    "calc": false,
@@ -11572,6 +12423,125 @@ window.UNITS.p1={
       }
      ],
      "marks": 5
+    },
+    {
+     "id": "p1-p17-f5",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Three pieces, one graph",
+     "stem": "$f(x) = \\begin{cases} x + 4 & x < -2 \\\\ x^2 - 1 & -2 \\le x < 2 \\\\ 4 - x & x \\ge 2 \\end{cases}$",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Find $f(-2)$ and $f(2)$.",
+       "sol": [
+        {
+         "p": "Each input belongs to exactly one line. Check which inequality has the equals sign."
+        },
+        {
+         "w": "$f(-2) = (-2)^2 - 1 = 3$",
+         "r": "Use the middle rule, because $-2 \\le -2$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Piecewise function",
+           "use the rule whose part of the domain contains the input",
+           "$-2$ is in the second part"
+          ]
+         ],
+         "y": "Each rule only describes the function on its own part, so the input decides which rule applies."
+        },
+        {
+         "w": "$f(2) = 4 - 2 = 2$",
+         "r": "Use the last rule, because $2 \\ge 2$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Piecewise function",
+           "use the rule whose part of the domain contains the input",
+           "$2$ is in the third part"
+          ]
+         ],
+         "y": "Each rule only describes the function on its own part, so the input decides which rule applies."
+        },
+        {
+         "k": "The middle rule stops just before $x = 2$, so its value there, $3$, is not used."
+        }
+       ],
+       "ans": "$f(-2) = 3$ and $f(2) = 2$"
+      },
+      {
+       "label": "b",
+       "marks": 5,
+       "text": "Sketch the graph of $f$ for $-6 \\le x \\le 6$. Show open and closed circles.\n\n[[plot -7 7 -4 6 | grid]]",
+       "sol": [
+        {
+         "p": "Draw each rule only on its own part of the axis. At each boundary, find where both neighbors end and decide which end is filled."
+        },
+        {
+         "w": "Left piece: a line from $(-6, -2)$ up to an open circle at $(-2, 2)$",
+         "r": "Put the end values into $x + 4$.",
+         "m": "A1"
+        },
+        {
+         "w": "Middle piece: a parabola from a closed circle at $(-2, 3)$, through $(0, -1)$, to an open circle at $(2, 3)$",
+         "r": "Put $-2$, $0$ and $2$ into $x^2 - 1$.",
+         "m": "A1A1"
+        },
+        {
+         "w": "Right piece: a line from a closed circle at $(2, 2)$ down to $(6, -2)$",
+         "r": "Put the end values into $4 - x$.",
+         "m": "A1"
+        },
+        {
+         "w": "[[plot -7 7 -4 6 | grid | fn x+4 ; -6 -2 | fn x^2-1 ; -2 2 | fn 4-x ; 2 6 | open -2,2 2,3 | dots -2,3 2,2]]",
+         "r": "Draw all three pieces on the same axes.",
+         "m": "A1",
+         "rules": [
+          [
+           "Piecewise function",
+           "use the rule whose part of the domain contains the input",
+           ""
+          ]
+         ],
+         "y": "Each rule only describes the function on its own part, so the input decides which rule applies."
+        },
+        {
+         "k": "A vertical line at $x = -2$ or at $x = 2$ meets only one filled point, so the graph is a function."
+        }
+       ],
+       "ans": "A line, a parabola and a line, with jumps at $x = -2$ and $x = 2$"
+      },
+      {
+       "label": "c",
+       "marks": 1,
+       "text": "State the greatest value of $f$.",
+       "sol": [
+        {
+         "p": "Compare the highest point of each piece, and check that it is really reached."
+        },
+        {
+         "w": "$3$, at $x = -2$",
+         "r": "Choose the closed circle at $(-2, 3)$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Local and global extrema",
+           "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+           ""
+          ]
+         ],
+         "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
+        },
+        {
+         "k": "The left piece stays below $2$, and the right piece starts at $2$ and falls."
+        }
+       ],
+       "ans": "$3$"
+      }
+     ],
+     "marks": 8
     },
     {
      "id": "p1-p17-f4",

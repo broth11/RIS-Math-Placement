@@ -405,14 +405,17 @@ def pages(unit):
         if any(isinstance(u, int) and u not in order[:i] for u in p["uses"]): err(f"page {p['n']}", "uses a later page")
         lv = [q["level"] for q in p["qs"] if q["type"] == "frq"]
         # AP Precalculus and AP Statistics pages have two On-level FRQs and five MCQs; every other course has one and at most four.
+        # Extra FRQs may follow this standard set at the end of a page, so that the numbers used by @@take and by saved answers do not move.
         apc = unit[0] in "ps"
         want = ["Basic", "On-level", "On-level", "Advanced"] if apc else ["On-level", "Advanced"] if unit == "z0" else ["Basic", "On-level", "Advanced"]
-        if lv != want: err(f"page {p['n']}", f"FRQ levels are {lv}")
+        if lv[:len(want)] != want or set(lv) - set(want): err(f"page {p['n']}", f"FRQ levels are {lv}")
         mc = sum(q["type"] == "mcq" for q in p["qs"])
         if mc != 5 if apc else mc > 4: err(f"page {p['n']}", f"{mc} MCQs")
         for b in p["blocks"]:
             for g in re.findall(r"\[\[desmos ([\w-]+)\]\]", b["t"]):
                 if g not in p["graphs"]: err(f"page {p['n']}", f"no graph {g}")
+        # Shown by level: multiple choice, then Basic, On-level and Advanced, with the extra questions in their places.
+        if len(lv) > len(want): p["qs"].sort(key=lambda q: ("mcq", "Basic", "On-level", "Advanced").index(q["level"] if q["type"] == "frq" else "mcq"))
     return out
 
 def unit_set(unit, name="set"):

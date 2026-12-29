@@ -5430,6 +5430,104 @@ window.UNITS.t1={
      "marks": 6
     },
     {
+     "id": "t1-p13-f4",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Squares inside",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Factor completely $5x^3 - 30x^2 + 45x$.",
+       "sol": [
+        {
+         "p": "Every term shares a factor. Once it is out, look at the first and last terms of what is left: both are squares."
+        },
+        {
+         "w": "$5x(x^2 - 6x + 9)$",
+         "r": "Take out $5x$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Greatest common factor",
+           "the greatest number, with the lowest power of each variable, that divides every term",
+           "$5x$ divides all three terms"
+          ]
+         ],
+         "y": "A higher power would not fit into the term that has the lowest one."
+        },
+        {
+         "w": "$5x(x - 3)^2$",
+         "r": "Write the trinomial as a square, since $9 = 3^2$ and $6x = 2 \\cdot 3 \\cdot x$.",
+         "m": "M1A1",
+         "rules": [
+          [
+           "Square of a binomial",
+           "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+           "$a = x$, $b = 3$"
+          ]
+         ],
+         "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
+        },
+        {
+         "k": "At $x = 1$ the question gives $5 - 30 + 45 = 20$, and $5(1)(-2)^2 = 20$."
+        }
+       ],
+       "ans": "$5x(x - 3)^2$"
+      },
+      {
+       "label": "b",
+       "marks": 4,
+       "text": "Factor completely $4a^2 - b^2 + 6a - 3b$.",
+       "sol": [
+        {
+         "p": "Four terms suggest grouping. The first pair has no common factor, but it is a difference of squares."
+        },
+        {
+         "w": "$(4a^2 - b^2) + (6a - 3b)$",
+         "r": "Group the terms in pairs.",
+         "m": "M1"
+        },
+        {
+         "w": "$(2a - b)(2a + b) + 3(2a - b)$",
+         "r": "Factor each pair in its own way.",
+         "m": "M1A1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$4a^2$ is $(2a)^2$, so the pair is $(2a)^2 - b^2$"
+          ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+        },
+        {
+         "w": "$(2a - b)(2a + b + 3)$",
+         "r": "Take out the bracket that both parts share.",
+         "m": "A1",
+         "rules": [
+          [
+           "Factoring by grouping",
+           "$ax + ay + bx + by = (a + b)(x + y)$",
+           "the shared bracket is $2a - b$"
+          ]
+         ],
+         "y": "Each pair gives the same bracket, and that bracket can then be taken out like any common factor."
+        },
+        {
+         "k": "Try $a = 2$, $b = 1$: $16 - 1 + 12 - 3 = 24$, and $(3)(8) = 24$."
+        },
+        {
+         "n": "The $3$ stays inside the second bracket. $(2a - b)(2a + b) + 3$ is not a product."
+        }
+       ],
+       "ans": "$(2a - b)(2a + b + 3)$"
+      }
+     ],
+     "marks": 7
+    },
+    {
      "id": "t1-p13-f3",
      "type": "frq",
      "level": "Advanced",
@@ -6311,6 +6409,98 @@ window.UNITS.t1={
       }
      ],
      "marks": 3
+    },
+    {
+     "id": "t1-p15-f4",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "A triple root",
+     "stem": "$f(x) = \\dfrac14(x - 1)^3(x + 3)$",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "State the roots of $f(x) = 0$, and describe how the graph meets the $x$-axis at each one.",
+       "sol": [
+        {
+         "p": "The exponents tell the story. A cubed bracket is an odd power, so ask whether the sign changes there."
+        },
+        {
+         "w": "$x = -3$ (once) and $x = 1$ (three times)",
+         "r": "Set each bracket equal to zero and read its exponent.",
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           ""
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+        },
+        {
+         "w": "At $x = -3$ the graph crosses in a nearly straight line",
+         "r": "Read the exponent $1$ on $x + 3$.",
+         "m": "A1"
+        },
+        {
+         "w": "At $x = 1$ the graph flattens out and crosses",
+         "r": "Read the exponent $3$, which is odd. Close to $1$ the cube is tiny, so the curve lies almost flat.",
+         "m": "A1",
+         "rules": [
+          [
+           "Repeated factor",
+           "an even power of $x - r$ touches the axis at $r$, an odd power crosses",
+           "exponents $1$ and $3$, both odd"
+          ]
+         ],
+         "y": "An even power is never negative, so the sign of the product is the same on both sides of $r$."
+        },
+        {
+         "k": "The sign changes at both roots: $f(0) < 0$ but $f(-4) > 0$ and $f(2) > 0$."
+        }
+       ],
+       "ans": "Crosses at $-3$; flattens and crosses at $1$ (triple root)"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Sketch $y = f(x)$, labeling the roots and the $y$-intercept.\n\n[[plot -5 4 -8 10 | grid]]",
+       "sol": [
+        {
+         "p": "Find where the curve crosses the $y$-axis and which way its two ends go. Then join the roots with the right shape at each."
+        },
+        {
+         "w": "$f(0) = \\dfrac14(-1)^3(3) = -\\dfrac34$",
+         "r": "Substitute $x = 0$.",
+         "m": "M1"
+        },
+        {
+         "w": "Both ends go up",
+         "r": "Multiply the leading terms: $\\dfrac14 \\cdot x^3 \\cdot x = \\dfrac14x^4$.",
+         "m": "A1",
+         "rules": [
+          [
+           "End behavior",
+           "even degree: both ends go the same way. Odd degree: opposite ways",
+           "degree $4$, coefficient $\\dfrac14$"
+          ]
+         ],
+         "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
+        },
+        {
+         "w": "[[plot -5 4 -8 10 | fn (x-1)^3(x+3)/4 | grid | pt -3,0 sw −3 | pt 1,0 n 1 | pt 0,-0.75 se (0, −¾)]]",
+         "r": "Go down through $-3$, turn, then flatten out at $1$ before going up.",
+         "m": "A1"
+        },
+        {
+         "k": "Between the roots the curve must be below the axis, and $f(-2) = \\dfrac14(-27)(1) = -6.75$ is."
+        }
+       ],
+       "ans": "Crosses at $-3$, flat crossing at $1$, $y$-intercept $-\\dfrac34$, both ends up"
+      }
+     ],
+     "marks": 6
     }
    ],
    "calc": false,
@@ -6598,6 +6788,100 @@ window.UNITS.t1={
         }
        ],
        "ans": "Both sides equal $12$"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "id": "t1-p16-f4",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Highest and lowest points nearby",
+     "stem": "$f(x) = x^3 - 2x^2 - 5x + 4$",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Use a calculator to find the coordinates of the relative maximum and the relative minimum, to $3$ significant figures.",
+       "sol": [
+        {
+         "p": "A cubic with a positive leading coefficient rises, falls and rises again. The first turn is the maximum and the second is the minimum."
+        },
+        {
+         "w": "Graph $y = x^3 - 2x^2 - 5x + 4$",
+         "r": "Enter the function and choose a window that shows both turns.",
+         "m": "M1",
+         "rules": [
+          [
+           "Zeros and turns",
+           "degree $n$ allows at most $n$ zeros and $n - 1$ turning points",
+           "degree $3$, so at most $2$ turning points"
+          ]
+         ],
+         "y": "Each zero uses up one factor of $x$, and a polynomial of degree $n$ has room for only $n$ of them."
+        },
+        {
+         "w": "Relative maximum $(-0.786, 6.21)$",
+         "r": "Press G-Solv, then MAX, and read $(-0.7862\\ldots, 6.2088\\ldots)$.",
+         "m": "A1"
+        },
+        {
+         "w": "Relative minimum $(2.12, -6.06)$",
+         "r": "Press G-Solv, then MIN, and read $(2.1196\\ldots, -6.0606\\ldots)$.",
+         "m": "A1"
+        },
+        {
+         "f": "[[plot -3 5 -9 10 | fn x^3-2x^2-5x+4 | pt -0.786,6.209 n (−0.786, 6.21) | pt 2.12,-6.061 s (2.12, −6.06) | step 1 2]]",
+         "c": ""
+        },
+        {
+         "k": "Nearby integer inputs agree: $f(-1) = 6$ is just under the maximum and $f(2) = -6$ is just above the minimum."
+        },
+        {
+         "n": "Coordinates means both numbers. The $x$-value on its own does not earn the mark."
+        }
+       ],
+       "ans": "Maximum $(-0.786, 6.21)$, minimum $(2.12, -6.06)$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "State the interval where $f$ is decreasing, and explain why neither point is the highest or lowest point of the whole graph.",
+       "sol": [
+        {
+         "p": "The graph falls between its two turns. For the second part, follow both ends of the curve."
+        },
+        {
+         "w": "Decreasing for $-0.786 < x < 2.12$",
+         "r": "Give the $x$-values between the maximum and the minimum.",
+         "m": "A1",
+         "rules": [
+          [
+           "Increasing and decreasing",
+           "rises left to right: increasing. Falls: decreasing. Give intervals of $x$",
+           ""
+          ]
+         ],
+         "y": "The interval says for which inputs it happens, and the graph changes direction only at a turning point."
+        },
+        {
+         "w": "The left end goes down forever and the right end goes up forever",
+         "r": "Compare the two points with the ends of the graph.",
+         "m": "R1",
+         "rules": [
+          [
+           "End behavior",
+           "even degree: both ends go the same way. Odd degree: opposite ways",
+           "degree $3$, coefficient $1$"
+          ]
+         ],
+         "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
+        },
+        {
+         "k": "$f(5) = 54$ is far above $6.21$, and $f(-4) = -72$ is far below $-6.06$."
+        }
+       ],
+       "ans": "$-0.786 < x < 2.12$; the ends of the graph go beyond both points"
       }
      ],
      "marks": 5

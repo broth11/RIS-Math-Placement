@@ -2119,6 +2119,109 @@ window.UNITS.t2={
       }
      ],
      "marks": 4
+    },
+    {
+     "id": "t2-p5-f4",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Variables that stay inside",
+     "stem": "All variables are positive.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Simplify $\\sqrt[3]{54a^4b^8}$.",
+       "sol": [
+        {
+         "p": "A cube root lets out groups of three equal factors. Split each part into a perfect cube and what is left over."
+        },
+        {
+         "w": "$\\sqrt[3]{27a^3b^6 \\cdot 2ab^2}$",
+         "r": "Use $54 = 27 \\cdot 2$, $a^4 = a^3 \\cdot a$ and $b^8 = b^6 \\cdot b^2$.",
+         "m": "M1"
+        },
+        {
+         "w": "$\\sqrt[3]{27a^3b^6} \\cdot \\sqrt[3]{2ab^2}$",
+         "r": "Separate the perfect cube.",
+         "m": "M1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$n = 3$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+        },
+        {
+         "w": "$3ab^2\\sqrt[3]{2ab^2}$",
+         "r": "Take the cube root of the first part: $27a^3b^6 = (3ab^2)^3$.",
+         "m": "A1"
+        },
+        {
+         "k": "Cube the answer: $27a^3b^6 \\cdot 2ab^2 = 54a^4b^8$."
+        },
+        {
+         "n": "The exponents left inside must be less than $3$. If one is $3$ or more, another cube can come out."
+        }
+       ],
+       "ans": "$3ab^2\\sqrt[3]{2ab^2}$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Simplify $\\dfrac{10k}{\\sqrt[4]{2k}}$ with no root in the denominator.",
+       "sol": [
+        {
+         "p": "The bottom needs a perfect fourth power under its root. Count which factors are missing from $2k$."
+        },
+        {
+         "w": "$\\dfrac{10k}{\\sqrt[4]{2k}} \\cdot \\dfrac{\\sqrt[4]{8k^3}}{\\sqrt[4]{8k^3}}$",
+         "r": "Multiply top and bottom by $\\sqrt[4]{8k^3}$, because $2k \\cdot 8k^3 = 16k^4$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Equivalent fractions",
+           "$\\dfrac{a}{b} = \\dfrac{ak}{bk}$, for $k \\ne 0$",
+           "the multiplier is $\\sqrt[4]{8k^3}$"
+          ]
+         ],
+         "y": "Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole."
+        },
+        {
+         "w": "$\\dfrac{10k\\sqrt[4]{8k^3}}{\\sqrt[4]{16k^4}} = \\dfrac{10k\\sqrt[4]{8k^3}}{2k}$",
+         "r": "Multiply the roots below, then take the fourth root.",
+         "m": "A1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$n = 4$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+        },
+        {
+         "w": "$5\\sqrt[4]{8k^3}$",
+         "r": "Cancel $2k$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Cancelling a common factor",
+           "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+           "$c = 2k$"
+          ]
+         ],
+         "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
+        },
+        {
+         "k": "At $k = 8$ the question is $\\dfrac{80}{\\sqrt[4]{16}} = 40$, and $5\\sqrt[4]{4096} = 5 \\cdot 8 = 40$."
+        }
+       ],
+       "ans": "$5\\sqrt[4]{8k^3}$"
+      }
+     ],
+     "marks": 6
     }
    ],
    "calc": false,
@@ -2988,7 +3091,7 @@ window.UNITS.t2={
      "marks": 5
     }
    ],
-   "calc": true,
+   "calc": false,
    "mai": false
   },
   {
@@ -4148,7 +4251,7 @@ window.UNITS.t2={
      "marks": 5
     }
    ],
-   "calc": true,
+   "calc": false,
    "mai": false
   },
   {
@@ -4445,20 +4548,33 @@ window.UNITS.t2={
       {
        "label": "b",
        "marks": 3,
-       "text": "Use a calculator graph to solve $\\sqrt{2x + 1} \\ge x - 1$.",
+       "text": "The graphs of $y = \\sqrt{2x + 1}$ and $y = x - 1$ are shown. Solve $\\sqrt{2x + 1} \\ge x - 1$.\n\n[[plot -2 7 -3 5 | grid | root 1.4142,-0.5,0 | dash 1,-1]]",
        "sol": [
         {
-         "p": "A calculator is allowed. Graph each side and find where the root curve is on or above the line."
+         "p": "The solutions are the $x$-values where the curve is on or above the line. The graph shows one meeting point, and algebra confirms where it is."
         },
         {
-         "w": "Graph $y = \\sqrt{2x + 1}$ and $y = x - 1$; they meet at $x = 4$",
-         "r": "In Graph mode, enter both sides, then use G-Solv and INTSECT.",
-         "m": "M1"
+         "w": "$2x + 1 = (x - 1)^2$, so $x^2 - 4x = 0$",
+         "r": "Square both sides of $\\sqrt{2x + 1} = x - 1$ and collect the terms.",
+         "m": "M1",
+         "rules": [
+          [
+           "Squaring both sides",
+           "$A = B$ leads to $A^2 = B^2$, but not the other way round",
+           "$A = \\sqrt{2x + 1}$, $B = x - 1$"
+          ]
+         ],
+         "y": "Opposite numbers have the same square, so squaring can let in answers that the first equation rejects. Check them."
+        },
+        {
+         "w": "$x = 4$",
+         "r": "Factor $x(x - 4) = 0$. Reject $x = 0$, because it gives $1 = -1$.",
+         "m": "A1"
         },
         {
          "w": "The curve is on or above the line for $-\\dfrac12 \\le x \\le 4$",
-         "r": "Include the start of the curve, where $2x + 1 = 0$.",
-         "m": "A1A1",
+         "r": "Begin where the curve begins, at $2x + 1 = 0$.",
+         "m": "A1",
          "rules": [
           [
            "Even root domain",
@@ -4531,7 +4647,7 @@ window.UNITS.t2={
      "marks": 4
     }
    ],
-   "calc": true,
+   "calc": false,
    "mai": false
   },
   {
@@ -5508,7 +5624,7 @@ window.UNITS.t2={
      "type": "frq",
      "level": "Basic",
      "title": "Points",
-     "stem": "The graph of $f$ passes through $(-4, 9)$, $(0, 2)$, $(2, 0)$ and $(5, -2)$.",
+     "stem": "The points $(-3, -7)$, $(-1, -4)$, $(4, 1)$ and $(6, 5)$ are on the graph of $f$, which is one-to-one.",
      "parts": [
       {
        "label": "a",
@@ -5532,31 +5648,31 @@ window.UNITS.t2={
          "y": "The inverse runs the function backwards, so what went in now comes out."
         },
         {
-         "w": "$(9, -4)$, $(2, 0)$, $(0, 2)$, $(-2, 5)$",
+         "w": "$(-7, -3)$, $(-4, -1)$, $(1, 4)$, $(5, 6)$",
          "r": "Write the new points.",
          "m": "A1"
         },
         {
-         "f": "[[plot -5 10 -5 10 | grid | dash 1,0 | dots -4,9 0,2 2,0 5,-2 | open 9,-4 2,0 0,2 -2,5]]",
-         "c": "Filled points are on f and open points are on its inverse. The points (0, 2) and (2, 0) are on both."
+         "f": "[[plot -8 8 -8 8 | grid | dash 1,0 | dots -3,-7 -1,-4 4,1 6,5 | open -7,-3 -4,-1 1,4 5,6]]",
+         "c": "Filled points are on f and open points are on its inverse. Each pair is a reflection in the dashed line."
         },
         {
          "k": "Swapping a second time gives back the four original points."
         }
        ],
-       "ans": "$(9,-4)$, $(2,0)$, $(0,2)$, $(-2,5)$"
+       "ans": "$(-7,-3)$, $(-4,-1)$, $(1,4)$, $(5,6)$"
       },
       {
        "label": "b",
        "marks": 2,
-       "text": "Find $f^{-1}(0)$ and $f(f^{-1}(9))$.",
+       "text": "Find $f^{-1}(1)$ and $f^{-1}(f(6))$.",
        "sol": [
         {
-         "p": "$f^{-1}(0)$ asks which input gives $0$. $f(f^{-1}(9))$ undoes a step and then does it again."
+         "p": "$f^{-1}(1)$ asks which input gives $1$. $f^{-1}(f(6))$ does a step and then undoes it."
         },
         {
-         "w": "$f^{-1}(0) = 2$",
-         "r": "Find the point of $f$ with output $0$, which is $(2, 0)$.",
+         "w": "$f^{-1}(1) = 4$",
+         "r": "Find the point of $f$ with output $1$, which is $(4, 1)$.",
          "m": "A1",
          "rules": [
           [
@@ -5568,8 +5684,8 @@ window.UNITS.t2={
          "y": "The inverse runs the function backwards, so what went in now comes out."
         },
         {
-         "w": "$f(f^{-1}(9)) = 9$",
-         "r": "Find the input for $9$, then send it back through $f$.",
+         "w": "$f^{-1}(f(6)) = 6$",
+         "r": "Send $6$ through $f$, then bring the result back.",
          "m": "A1",
          "rules": [
           [
@@ -5581,10 +5697,10 @@ window.UNITS.t2={
          "y": "Each function undoes the other, so doing both brings back the starting number."
         },
         {
-         "k": "The long way agrees: $f^{-1}(9) = -4$, and $f(-4) = 9$."
+         "k": "The long way agrees: $f(6) = 5$, and $f^{-1}(5) = 6$."
         }
        ],
-       "ans": "$2$ and $9$"
+       "ans": "$4$ and $6$"
       }
      ],
      "marks": 4
@@ -5635,6 +5751,93 @@ window.UNITS.t2={
       }
      ],
      "marks": 3
+    },
+    {
+     "id": "t2-p14-f4",
+     "type": "frq",
+     "level": "On-level",
+     "title": "No equation given",
+     "stem": "The graph of $y = f(x)$ is made of three line segments, for $-5 \\le x \\le 4$.\n\n[[plot -6 6 -6 6 | grid | seg -5,4 -2,1 cc | seg -2,1 1,0 cc | seg 1,0 4,-3 cc]]",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Sketch the graph of $f^{-1}$.",
+       "sol": [
+        {
+         "p": "There is no equation to work with, but the corners are easy to read. Move those points, then join them in the same order."
+        },
+        {
+         "w": "$(-5, 4)$, $(-2, 1)$, $(1, 0)$, $(4, -3)$",
+         "r": "Read the ends and the corners of $f$.",
+         "m": "M1"
+        },
+        {
+         "w": "$(4, -5)$, $(1, -2)$, $(0, 1)$, $(-3, 4)$",
+         "r": "Swap the coordinates of each point.",
+         "m": "M1",
+         "rules": [
+          [
+           "Inverse points",
+           "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+           ""
+          ]
+         ],
+         "y": "The inverse runs the function backwards, so what went in now comes out."
+        },
+        {
+         "w": "[[plot -6 6 -6 6 | grid | segd -5,4 -2,1 | segd -2,1 1,0 | segd 1,0 4,-3 | seg 4,-5 1,-2 cc | seg 1,-2 0,1 cc | seg 0,1 -3,4 cc | dash 1,0]]",
+         "r": "Join the new points with segments. The solid graph is $f^{-1}$, the bent dashed one is $f$, and the straight dashed line is $y = x$.",
+         "m": "A1"
+        },
+        {
+         "k": "Fold along $y = x$: the segment from $(1, 0)$ to $(4, -3)$ lands on the one from $(0, 1)$ to $(-3, 4)$."
+        }
+       ],
+       "ans": "Segments joining $(4, -5)$, $(1, -2)$, $(0, 1)$ and $(-3, 4)$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Use the graph of $f$ to write the domain and the range of $f^{-1}$ in interval notation.",
+       "sol": [
+        {
+         "p": "The inverse takes in what $f$ gave out, so its inputs can be read from the heights of the graph of $f$."
+        },
+        {
+         "w": "Domain of $f^{-1}$: $[-3, 4]$",
+         "r": "Read the lowest and highest $y$-values of $f$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Inverse domain and range",
+           "the domain of $f^{-1}$ is the range of $f$, and the range of $f^{-1}$ is the domain of $f$",
+           ""
+          ]
+         ],
+         "y": "The inverse runs backwards, so the old outputs are the new inputs."
+        },
+        {
+         "w": "Range of $f^{-1}$: $[-5, 4]$",
+         "r": "Read the least and greatest $x$-values of $f$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Interval notation",
+           "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+           ""
+          ]
+         ],
+         "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
+        },
+        {
+         "k": "The four new points have $x$-values from $-3$ to $4$ and $y$-values from $-5$ to $4$."
+        }
+       ],
+       "ans": "Domain $[-3, 4]$, range $[-5, 4]$"
+      }
+     ],
+     "marks": 5
     },
     {
      "id": "t2-p14-f3",
@@ -5879,104 +6082,120 @@ window.UNITS.t2={
      "id": "t2-p15-f1",
      "type": "frq",
      "level": "Basic",
-     "title": "Evaluate",
-     "stem": "$g(x) = \\sqrt{x^2 + 4}$",
+     "title": "Put one inside the other",
+     "stem": "$f(x) = 2x + 5$ and $g(x) = x^2 - 3$",
      "parts": [
       {
        "label": "a",
        "marks": 2,
-       "text": "Find $g(-2)$ and $g(1)$.",
+       "text": "Find $f(g(2))$.",
        "sol": [
         {
-         "p": "Substitute each number for $x$, remembering that a negative number squared is positive."
+         "p": "Start with the inside function. Its output is the next input."
         },
         {
-         "w": "$g(-2) = \\sqrt{8} = 2\\sqrt2$",
-         "r": "Square $-2$, add $4$, then simplify the root.",
+         "w": "$g(2) = 2^2 - 3 = 1$",
+         "r": "Put $2$ into $g$.",
+         "m": "M1"
+        },
+        {
+         "w": "$f(1) = 2(1) + 5 = 7$",
+         "r": "Put that result into $f$.",
          "m": "A1",
          "rules": [
           [
-           "Product of roots",
-           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
-           "$\\sqrt{8} = \\sqrt4 \\cdot \\sqrt2$"
+           "Composite function",
+           "$(f \\circ g)(x) = f(g(x))$",
+           "$g$ is inside, with $g(2) = 1$"
           ]
          ],
-         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+         "y": "The inside function runs first, and its output becomes the input of the outside one."
         },
         {
-         "w": "$g(1) = \\sqrt{5}$",
-         "r": "Square $1$, add $4$, and take the root.",
-         "m": "A1"
-        },
-        {
-         "k": "Squaring each answer gives back the radicand: $8 = (-2)^2 + 4$ and $5 = 1^2 + 4$."
+         "k": "The other order gives $g(f(2)) = g(9) = 78$, so the order was important."
         }
        ],
-       "ans": "$2\\sqrt2$ and $\\sqrt{5}$"
+       "ans": "$7$"
       },
       {
        "label": "b",
        "marks": 2,
-       "text": "Find $g(2x)$.",
+       "text": "Find $g(f(x))$ and expand it.",
        "sol": [
         {
-         "p": "The input is now $2x$. Write all of it, in brackets, wherever $x$ appears."
+         "p": "This time $f$ is inside. Write all of $2x + 5$, in brackets, where $x$ stood in $g$."
         },
         {
-         "w": "$\\sqrt{(2x)^2 + 4}$",
-         "r": "Replace $x$ with $2x$.",
-         "m": "M1"
-        },
-        {
-         "w": "$2\\sqrt{x^2 + 1}$",
-         "r": "Factor $4$ out of $4x^2 + 4$, then take its root.",
-         "m": "A1",
+         "w": "$(2x + 5)^2 - 3$",
+         "r": "Replace $x$ with $2x + 5$ in $g$.",
+         "m": "M1",
          "rules": [
           [
-           "Product of roots",
-           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
-           "$a = 4$, $b = x^2 + 1$"
+           "Composite function",
+           "$(f \\circ g)(x) = f(g(x))$",
+           "$f$ is inside and $g$ is outside"
           ]
          ],
-         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+         "y": "The inside function runs first, and its output becomes the input of the outside one."
         },
         {
-         "k": "Test $x = 1$: $g(2) = \\sqrt8$, and $2\\sqrt2 = \\sqrt8$."
-        }
-       ],
-       "ans": "$2\\sqrt{x^2+1}$"
-      },
-      {
-       "label": "c",
-       "marks": 2,
-       "text": "Find $g(x - 3)$.",
-       "sol": [
-        {
-         "p": "Put $x - 3$ in brackets in place of $x$, then expand the square."
-        },
-        {
-         "w": "$\\sqrt{(x - 3)^2 + 4}$",
-         "r": "Replace $x$ with $x - 3$.",
-         "m": "M1"
-        },
-        {
-         "w": "$\\sqrt{x^2 - 6x + 13}$",
-         "r": "Expand the square and add the $4$.",
+         "w": "$4x^2 + 20x + 22$",
+         "r": "Expand the square, then subtract $3$ from $25$.",
          "m": "A1",
          "rules": [
           [
            "Square of a binomial",
            "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
-           "$a = x$, $b = -3$"
+           "$a = 2x$, $b = 5$"
           ]
          ],
          "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
         },
         {
-         "k": "Test $x = 3$: the question gives $g(0) = 2$, and $\\sqrt{9 - 18 + 13} = 2$."
+         "k": "At $x = 2$ it gives $16 + 40 + 22 = 78$, which is $g(9) = 81 - 3$."
         }
        ],
-       "ans": "$\\sqrt{x^2-6x+13}$"
+       "ans": "$4x^2 + 20x + 22$"
+      },
+      {
+       "label": "c",
+       "marks": 2,
+       "text": "Find $f(f(x))$.",
+       "sol": [
+        {
+         "p": "A function can also be put inside itself. Double and add $5$, then do the same again."
+        },
+        {
+         "w": "$2(2x + 5) + 5$",
+         "r": "Replace $x$ with $2x + 5$ in $f$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Composite function",
+           "$(f \\circ g)(x) = f(g(x))$",
+           "$f$ is both inside and outside"
+          ]
+         ],
+         "y": "The inside function runs first, and its output becomes the input of the outside one."
+        },
+        {
+         "w": "$4x + 15$",
+         "r": "Expand and add.",
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$2(2x + 5) = 4x + 10$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+        },
+        {
+         "k": "Step by step from $1$: $f(1) = 7$ and $f(7) = 19$, and $4(1) + 15 = 19$."
+        }
+       ],
+       "ans": "$4x + 15$"
       }
      ],
      "marks": 6
@@ -6060,6 +6279,196 @@ window.UNITS.t2={
      "marks": 4
     },
     {
+     "id": "t2-p15-f4",
+     "type": "frq",
+     "level": "On-level",
+     "title": "From two graphs",
+     "stem": "The solid graph is $y = f(x)$ and the dashed graph is $y = g(x)$.\n\n[[plot -5 6 -5 5 | grid | seg -4,4 0,-4 cc | seg 0,-4 5,1 cc | fd sqrt(x+4) ; -4 5]]",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Find $f(g(5))$.",
+       "sol": [
+        {
+         "p": "Each graph is a machine: go up or down from the input to the curve, then across to the output. Begin with the inside function, $g$."
+        },
+        {
+         "w": "$g(5) = 3$",
+         "r": "Find $x = 5$ on the dashed graph and read its height.",
+         "m": "M1",
+         "rules": [
+          [
+           "Function notation",
+           "$f(a)$ is the output when the input is $a$",
+           "the input of $g$ is $5$"
+          ]
+         ],
+         "y": "The brackets name what goes into the rule."
+        },
+        {
+         "w": "$f(3) = -1$",
+         "r": "Use $3$ as the input on the solid graph.",
+         "m": "A1",
+         "rules": [
+          [
+           "Composite function",
+           "$(f \\circ g)(x) = f(g(x))$",
+           "$g$ is inside and $f$ is outside"
+          ]
+         ],
+         "y": "The inside function runs first, and its output becomes the input of the outside one."
+        },
+        {
+         "f": "[[plot -5 6 -5 5 | grid | seg -4,4 0,-4 cc | seg 0,-4 5,1 cc | fd sqrt(x+4) ; -4 5 | pt 5,3 n (5, 3) | pt 3,-1 se (3, −1)]]",
+         "c": "The height $3$ of the first point becomes the $x$-value of the second."
+        },
+        {
+         "k": "The right-hand part of $f$ rises $1$ for each step across from $(0, -4)$, so after $3$ steps it is at $-1$."
+        }
+       ],
+       "ans": "$-1$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Find $(g \\circ f)(1)$.",
+       "sol": [
+        {
+         "p": "The circle notation applies the function on the right first, so this time the solid graph comes first."
+        },
+        {
+         "w": "$f(1) = -3$",
+         "r": "Read the solid graph at $x = 1$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Composite function",
+           "$(f \\circ g)(x) = f(g(x))$",
+           "$f$ is inside and $g$ is outside"
+          ]
+         ],
+         "y": "The inside function runs first, and its output becomes the input of the outside one."
+        },
+        {
+         "w": "$g(-3) = 1$",
+         "r": "Read the dashed graph at $x = -3$.",
+         "m": "A1"
+        },
+        {
+         "f": "[[plot -5 6 -5 5 | grid | seg -4,4 0,-4 cc | seg 0,-4 5,1 cc | fd sqrt(x+4) ; -4 5 | pt 1,-3 se (1, −3) | pt -3,1 nw (−3, 1)]]",
+         "c": ""
+        },
+        {
+         "k": "The other order gives something else: $g(1)$ is a little more than $2$, so $f(g(1))$ is near $-2$, not $1$."
+        }
+       ],
+       "ans": "$1$"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "t2-p15-f5",
+     "type": "frq",
+     "level": "On-level",
+     "title": "A fraction outside",
+     "stem": "$f(x) = \\dfrac{2x + 1}{x - 3}$ and $g(x) = 4 - x$",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Find $f(g(0))$.",
+       "sol": [
+        {
+         "p": "Work from the inside. $g$ turns $0$ into a number, and that number goes into the fraction."
+        },
+        {
+         "w": "$g(0) = 4 - 0 = 4$",
+         "r": "Put $0$ into $g$.",
+         "m": "M1"
+        },
+        {
+         "w": "$f(4) = \\dfrac{2(4) + 1}{4 - 3} = 9$",
+         "r": "Put that result into both places where $x$ appears in $f$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Composite function",
+           "$(f \\circ g)(x) = f(g(x))$",
+           "$g$ is inside, with $g(0) = 4$"
+          ]
+         ],
+         "y": "The inside function runs first, and its output becomes the input of the outside one."
+        },
+        {
+         "k": "The other order gives $g(f(0)) = 4 + \\tfrac13$, so the order matters here."
+        }
+       ],
+       "ans": "$9$"
+      },
+      {
+       "label": "b",
+       "marks": 4,
+       "text": "Find and simplify $(f \\circ g)(x)$, and state the value of $x$ that is not allowed.",
+       "sol": [
+        {
+         "p": "Replace each $x$ in the fraction with the whole of $4 - x$. Brackets keep the signs right."
+        },
+        {
+         "w": "$\\dfrac{2(4 - x) + 1}{(4 - x) - 3}$",
+         "r": "Put $4 - x$ in place of $x$, in brackets, on the top and on the bottom.",
+         "m": "M1",
+         "rules": [
+          [
+           "Composite function",
+           "$(f \\circ g)(x) = f(g(x))$",
+           "$f(4 - x)$"
+          ]
+         ],
+         "y": "The inside function runs first, and its output becomes the input of the outside one."
+        },
+        {
+         "w": "$\\dfrac{8 - 2x + 1}{1 - x}$",
+         "r": "Expand the top and collect the numbers below.",
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$2(4 - x) = 8 - 2x$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+        },
+        {
+         "w": "$\\dfrac{9 - 2x}{1 - x}$",
+         "r": "Collect the numbers on the top.",
+         "m": "A1"
+        },
+        {
+         "w": "$x \\ne 1$",
+         "r": "Find where the new denominator is zero.",
+         "m": "A1",
+         "rules": [
+          [
+           "Excluded values",
+           "a denominator can never be $0$",
+           ""
+          ]
+         ],
+         "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+        },
+        {
+         "k": "At $x = 0$ it gives $\\dfrac91 = 9$, the value from part (a)."
+        }
+       ],
+       "ans": "$\\dfrac{9 - 2x}{1 - x}$, $x \\ne 1$"
+      }
+     ],
+     "marks": 6
+    },
+    {
      "id": "t2-p15-f3",
      "type": "frq",
      "level": "Advanced",
@@ -6114,6 +6523,74 @@ window.UNITS.t2={
       }
      ],
      "marks": 4
+    },
+    {
+     "id": "t2-p15-f6",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Inverses with a cube",
+     "stem": "$f(x) = 2x^3 + 7$ and $g(x) = \\sqrt[3]{\\dfrac{x - 7}{2}}$",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 5,
+       "text": "Use composition to show that $f$ and $g$ are inverses.",
+       "sol": [
+        {
+         "p": "A cube and a cube root undo each other once they meet. Put one function inside the other, in both orders, and look for $x$."
+        },
+        {
+         "w": "$f(g(x)) = 2\\left(\\sqrt[3]{\\dfrac{x - 7}{2}}\\right)^3 + 7$",
+         "r": "Put all of $g(x)$ in place of $x$ in $f$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Inverse functions",
+           "$f(g(x)) = x$ and $g(f(x)) = x$",
+           ""
+          ]
+         ],
+         "y": "Each function undoes the other, so doing both brings back the starting number."
+        },
+        {
+         "w": "$= 2 \\cdot \\dfrac{x - 7}{2} + 7 = x$",
+         "r": "Cube the cube root, cancel the $2$, then add $7$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Meaning of an nth root",
+           "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+           "cubing undoes the cube root"
+          ]
+         ],
+         "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+        },
+        {
+         "w": "$g(f(x)) = \\sqrt[3]{\\dfrac{(2x^3 + 7) - 7}{2}}$",
+         "r": "Put all of $f(x)$ in place of $x$ in $g$.",
+         "m": "M1"
+        },
+        {
+         "w": "$= \\sqrt[3]{x^3} = x$",
+         "r": "Subtract the $7$s and cancel the $2$.",
+         "m": "A1"
+        },
+        {
+         "w": "Both composites give $x$, so $f$ and $g$ are inverses",
+         "r": "State the conclusion.",
+         "m": "R1"
+        },
+        {
+         "k": "With a number: $f(1) = 9$, and $g(9) = \\sqrt[3]{1} = 1$ brings it back."
+        },
+        {
+         "n": "An even power would not work like this for every $x$, because $\\sqrt{x^2} = |x|$."
+        }
+       ],
+       "ans": "$f(g(x)) = g(f(x)) = x$"
+      }
+     ],
+     "marks": 5
     }
    ],
    "calc": false,
@@ -6367,7 +6844,7 @@ window.UNITS.t2={
    "pages": [
     7
    ],
-   "calc": true
+   "calc": false
   },
   {
    "id": "t2-a-s-m5",
@@ -6832,7 +7309,7 @@ window.UNITS.t2={
     7,
     8
    ],
-   "calc": true
+   "calc": false
   },
   {
    "id": "t2-a-s-f4",
@@ -6887,7 +7364,7 @@ window.UNITS.t2={
    "pages": [
     10
    ],
-   "calc": true
+   "calc": false
   },
   {
    "id": "t2-a-s-f5",
@@ -7026,7 +7503,7 @@ window.UNITS.t2={
     10,
     11
    ],
-   "calc": true
+   "calc": false
   },
   {
    "id": "t2-a-s-f7",
@@ -7542,7 +8019,7 @@ window.UNITS.t2={
    "pages": [
     7
    ],
-   "calc": true
+   "calc": false
   },
   {
    "id": "t2-b-s-m5",
@@ -8057,7 +8534,7 @@ window.UNITS.t2={
     7,
     8
    ],
-   "calc": true
+   "calc": false
   },
   {
    "id": "t2-b-s-f4",
@@ -8130,7 +8607,7 @@ window.UNITS.t2={
    "pages": [
     10
    ],
-   "calc": true
+   "calc": false
   },
   {
    "id": "t2-b-s-f5",
@@ -8281,7 +8758,7 @@ window.UNITS.t2={
     10,
     11
    ],
-   "calc": true
+   "calc": false
   },
   {
    "id": "t2-b-s-f7",

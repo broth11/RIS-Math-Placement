@@ -649,6 +649,64 @@ A circle has radius $9$ cm. A chord subtends an angle of $104^\circ$ at the cent
 ~check With the half chord $7.09$: $7.09^2 + 5.54^2$ is about $81 = 9^2$.
 = $5.54$ cm
 ?? near(9*cos(rad(52)),5.54)
+@@frq On-level | A kite and a trapezoid
+(a) [4] $ABCD$ is a kite with $AB = AD = 10$ cm and $CB = CD = 17$ cm. The diagonal $BD$ is $16$ cm long. Find angle $BAD$ and the length of $AC$.
+
+[[geo auto 320 220 | poly 0,0 6,-8 21,0 6,8 | dash 0,0 21,0 | dash 6,-8 6,8 | side 0,0 6,8 10 cm | side 6,8 21,0 17 cm | tag 0,0 w A | tag 6,8 n B | tag 21,0 e C | tag 6,-8 s D]]
+~plan The diagonals of a kite cut it into right triangles. Half of $BD$ is a leg of each one.
+>> [[geo auto 320 220 | poly 0,0 6,-8 21,0 6,8 | dash 0,0 21,0 | seg 6,0 6,8 | dash 6,0 6,-8 | rt 6,0 0,0 6,8 | ang 0,0 6,0 6,8 θ | side 0,0 6,8 10 cm | side 6,8 21,0 17 cm | side 6,-8 6,0 8 cm | tag 0,0 w A | tag 6,8 n B | tag 21,0 e C | tag 6,-8 s D]] || Let $\theta$ be half of angle $BAD$. The long diagonal cuts $BD$ into two $8$ cm parts.
+>> $\sin\theta = \dfrac{8}{10}$, so $\theta = 53.13\ldots^\circ$ || Use the left triangle. The $8$ cm side faces $\theta$ and $10$ cm is the hypotenuse. || M1
+~rule Kite diagonals | $BD = 16$, so each half is $8$
+~rule Sine ratio | opposite $8$, hypotenuse $10$
+>> Angle $BAD = 2\theta = 106^\circ$ || Double it, because the diagonal $AC$ halves the angle at $A$. || A1
+>> $\sqrt{10^2 - 8^2} = 6$ and $\sqrt{17^2 - 8^2} = 15$ || Find the two parts of $AC$, one in each triangle. || M1
+~rule Pythagorean theorem | $8$ is a leg of both, and the hypotenuses are $10$ and $17$
+>> $AC = 6 + 15 = 21$ cm || Add the two parts. || A1
+~check In the left triangle $\cos\theta = \dfrac{6}{10}$, and $\cos^{-1}(0.6)$ is $53.13^\circ$ as well.
+= $106^\circ$ and $21$ cm
+?? near(2*asin(0.8)*180/pi,106.26) and sqrt(36)+sqrt(225)==21
+(b) [4] In a trapezoid, the left side is $6$ m long and makes $70^\circ$ with the base. The right side is $8$ m long. Find the angle $\theta$ between the right side and the base.
+
+[[geo auto 320 180 | poly 0,0 12.728,0 7.052,5.638 2.052,5.638 | para 0,0 12.728,0 | para 2.052,5.638 7.052,5.638 | side 0,0 2.052,5.638 6 m | side 7.052,5.638 12.728,0 8 m | ang 0,0 12.728,0 2.052,5.638 70° | ang 12.728,0 7.052,5.638 0,0 θ]]
+~plan The two slanted sides share one thing: they climb the same height, because the top and the base are parallel. Find that height first.
+>> [[geo auto 320 180 | poly 0,0 12.728,0 7.052,5.638 2.052,5.638 | dash 2.052,5.638 2.052,0 | dash 7.052,5.638 7.052,0 | rt 2.052,0 0,0 2.052,5.638 | rt 7.052,0 12.728,0 7.052,5.638 | side 2.052,5.638 2.052,0 h | side 7.052,5.638 7.052,0 h | side 0,0 2.052,5.638 6 m | side 7.052,5.638 12.728,0 8 m | ang 0,0 12.728,0 2.052,5.638 70° | ang 12.728,0 7.052,5.638 0,0 θ]] || Let $h$ be the height. It is a leg of both right triangles.
+>> $h = 6\sin 70^\circ$ || Use the left triangle, where $h$ faces $70^\circ$. || M1
+~rule Sine ratio | opposite $h$, hypotenuse $6$
+>> $h = 5.638\ldots$ m || Keep the unrounded value in the calculator. || A1
+>> $\sin\theta = \dfrac{5.638\ldots}{8}$ || Use the right triangle with the same height. || M1
+~rule Sine ratio | opposite $h$, hypotenuse $8$
+>> $\theta = 44.8^\circ$ || Undo the sine. || A1
+~rule Inverse trigonometric ratio
+~check The right side is longer but climbs no higher, so it must lean more, and $44.8^\circ$ is less than $70^\circ$.
+= $44.8^\circ$
+?? near(asin(6*sin(70*pi/180)/8)*180/pi,44.8,0.05)
+@@frq Advanced | A triangle on a diameter
+$AB$ is a diameter of a circle with radius $10$ cm. $C$ is a point on the circle, and angle $BAC$ is $32^\circ$.
+
+[[geo auto 230 230 | circ 0,0 10 | poly -10,0 10,0 4.384,8.988 | dot 0,0 | ang -10,0 10,0 4.384,8.988 32° | tag -10,0 w A | tag 10,0 e B | tag 4.384,8.988 ne C | tag -5,0 s 10 cm]]
+
+(a) [4] Find the lengths of $AC$ and $BC$.
+~plan One side of the triangle is a diameter. That is the clue that the angle at $C$ is a right angle, so the trigonometric ratios apply.
+>> Angle $ACB = 90^\circ$ and $AB = 20$ cm || Use the diameter, which is twice the radius. || M1
+~rule Angle in a semicircle | $AB$ is the diameter and $C$ is on the circle
+>> [[geo auto 230 230 | circ 0,0 10 | poly -10,0 10,0 4.384,8.988 | rt 4.384,8.988 -10,0 10,0 | ang -10,0 10,0 4.384,8.988 32° | tag -10,0 w A | tag 10,0 e B | tag 4.384,8.988 ne C | side 10,0 -10,0 20 cm]] || The right angle at $C$ makes $AB$ the hypotenuse.
+>> $AC = 20\cos 32^\circ$ and $BC = 20\sin 32^\circ$ || Choose the ratio for each leg. $AC$ touches the $32^\circ$ angle and $BC$ faces it. || M1
+~rule Cosine ratio | adjacent $AC$, hypotenuse $20$
+~rule Sine ratio | opposite $BC$, hypotenuse $20$
+>> $AC = 17.0$ cm and $BC = 10.6$ cm || Work out both values in degree mode. || A1A1
+~check Squares of the unrounded legs add to $287.7 + 112.3 = 400 = 20^2$.
+= $AC = 17.0$ cm, $BC = 10.6$ cm
+?? near(20*cos(32*pi/180),16.96) and near(20*sin(32*pi/180),10.60)
+(b) [3] Find the area of the circle that lies outside the triangle.
+~plan The region is what is left when the triangle is cut out of the circle. The legs meet at a right angle, so one can be the base and the other the height.
+>> Triangle: $\dfrac12(16.96\ldots)(10.59\ldots) = 89.87\ldots$ cm$^2$ || Use the two legs from part (a), unrounded. || M1
+~rule Area of a triangle | $b = AC$, $h = BC$
+>> Circle: $\pi(10)^2 = 314.15\ldots$ cm$^2$ || Find the area of the whole circle. || M1
+~rule Area of a circle | $r = 10$
+>> $314.15\ldots - 89.87\ldots = 224$ cm$^2$ || Subtract the triangle. || A1
+~check The half of the circle below $AB$ is $157$ cm$^2$. The part above it, $157.1 - 89.9 = 67.2$, brings the total to about $224$.
+= $224$ cm$^2$
+?? near(100*pi-200*sin(32*pi/180)*cos(32*pi/180),224.28)
 
 @@page 5 | Elevation and depression | 4.05 | 3 | Applications | C
 Draw the horizontal line first, then measure the angle from it.
@@ -945,6 +1003,60 @@ A walker goes $4$ km on bearing $040^\circ$, then $3$ km on bearing $130^\circ$.
 ~check $077^\circ$ lies between the two leg bearings, $040^\circ$ and $130^\circ$, and nearer the longer leg.
 = $5$ km on bearing $077^\circ$
 ?? near(40+deg(atan(R(3,4))),76.9) and sqrt(25)==5
+@@frq Basic | Angles not measured from north
+Two boats, $P$ and $Q$, leave a harbor $H$. The line $HP$ makes $28^\circ$ with the line due west, on its north side. The line $HQ$ makes $35^\circ$ with the line due south, on its east side.
+
+[[geo auto 260 260 | north 0,0 9 | dash -10,0 9,0 | dash 0,0 0,-10 | arr 0,0 -8.829,4.695 | arr 0,0 5.736,-8.192 | ang 0,0 -8.829,4.695 -10,0 28° | ang 0,0 0,-10 5.736,-8.192 35° | tag -8.829,4.695 nw P | tag 5.736,-8.192 se Q | tag 0,0 ne H]]
+
+(a) [2] Find the bearing of $P$ from $H$.
+~plan The $28^\circ$ is measured from west, not from north. Turn clockwise from north as far as west, then see how much more is needed.
+>> $270^\circ + 28^\circ$ || Turn to due west, then go on past it toward north. || M1
+~rule True bearing | clockwise from north, with west at $270^\circ$
+>> $298^\circ$ || Add. || A1
+>> [[geo auto 260 260 | north 0,0 9 | dash -10,0 9,0 | dash 0,0 0,-10 | arr 0,0 -8.829,4.695 | bear 0,0 298 298° | tag -8.829,4.695 nw P | tag 9,0 e E | tag 0,-10 s S | tag -9.2,0 n W]]
+~check Northwest is $315^\circ$, and $P$ is a little nearer to west than that.
+= $298^\circ$
+?? 270+28==298
+(b) [2] Find the bearing of $Q$ from $H$.
+~plan Here the angle is measured from south. $Q$ is on the east side, so the clockwise turn stops before it reaches south.
+>> $180^\circ - 35^\circ$ || Turn as far as south, then take back the $35^\circ$. || M1
+~rule True bearing | clockwise from north, with south at $180^\circ$
+>> $145^\circ$ || Subtract. || A1
+>> [[geo auto 260 260 | north 0,0 9 | dash -10,0 9,0 | dash 0,0 0,-10 | arr 0,0 5.736,-8.192 | bear 0,0 145 145° | tag 5.736,-8.192 se Q | tag 9,0 e E | tag 0,-10 s S | tag -9.2,0 n W]]
+~check The direction is between east and south, so its bearing has to be between $090^\circ$ and $180^\circ$.
+= $145^\circ$
+?? 180-35==145
+@@frq Advanced | Three camps
+The bearing of camp $B$ from camp $A$ is $065^\circ$. Camp $C$ is southeast of $B$, angle $ABC$ is $100^\circ$, and $AB = BC$.
+
+[[geo auto 320 220 | poly 0,0 7.4,-1.983 4.532,2.113 | north 0,0 2.6 | north 4.532,2.113 2 | north 7.4,-1.983 2.6 | bear 0,0 65 065° | ang 4.532,2.113 0,0 7.4,-1.983 100° | tick 0,0 4.532,2.113 1 | tick 4.532,2.113 7.4,-1.983 1 | tag 0,0 sw A | tag 4.532,2.113 ne B | tag 7.4,-1.983 se C]]
+
+(a) [3] Find the bearing of $A$ from $B$, and then the bearing of $C$ from $B$.
+~plan Stand at $B$. Looking back to $A$ is the reverse of a bearing you know, and from there $C$ is $100^\circ$ away.
+>> $065^\circ + 180^\circ = 245^\circ$ || Turn around to find the bearing of $A$ from $B$. || A1
+~rule Back bearing | the bearing is $065^\circ$
+>> $245^\circ - 100^\circ$ || Turn back through angle $ABC$. The clockwise turn from north reaches $C$ before it reaches $A$. || M1
+>> $145^\circ$ || Subtract. || A1
+>> [[geo auto 260 240 | north 4.532,2.113 2.4 | seg 4.532,2.113 0,0 | seg 4.532,2.113 7.4,-1.983 | bear 4.532,2.113 145 145° | ang 4.532,2.113 0,0 7.4,-1.983 100° | tag 0,0 sw A | tag 4.532,2.113 nw B | tag 7.4,-1.983 se C]] || The two angles at $B$ add to the bearing of $A$.
+~check $C$ is southeast of $B$, so its bearing should be near $135^\circ$, and $145^\circ$ is.
+= $245^\circ$ and $145^\circ$
+?? 65+180==245 and 245-100==145
+(b) [1] Find the bearing of $B$ from $C$.
+~plan This is the reverse of the bearing of $C$ from $B$.
+>> $145^\circ + 180^\circ = 325^\circ$ || Add half a turn. || A1
+~rule Back bearing | the bearing is $145^\circ$
+~check Seen from $C$, camp $B$ is to the northwest, between $270^\circ$ and $360^\circ$.
+= $325^\circ$
+?? 145+180==325
+(c) [3] Find the bearing of $C$ from $A$.
+~plan Two sides of the triangle are equal, so two of its angles are equal too. The angle at $A$ is what must be added to $065^\circ$.
+>> $\text{angle } BAC = \dfrac{180^\circ - 100^\circ}{2} = 40^\circ$ || Share what is left of $180^\circ$ between the two equal angles. || M1A1
+~rule Angle sum of a triangle | one angle is $100^\circ$ and the other two are equal
+>> [[geo auto 320 220 | poly 0,0 7.4,-1.983 4.532,2.113 | north 0,0 2.6 | bear 0,0 65 065° | ang 0,0 7.4,-1.983 4.532,2.113 40° | tick 0,0 4.532,2.113 1 | tick 4.532,2.113 7.4,-1.983 1 | tag 0,0 sw A | tag 4.532,2.113 ne B | tag 7.4,-1.983 se C]]
+>> $065^\circ + 40^\circ = 105^\circ$ || Turn clockwise from $AB$ to $AC$. || A1
+~check The back bearing agrees: $325^\circ - 40^\circ = 285^\circ$ for $A$ from $C$, and $285 - 180 = 105$.
+= $105^\circ$
+?? 65+(180-100)/2==105 and 325-40-180==105
 
 @@page 8 | Angles in three dimensions | 4.08 | 6 | 3D | C
 Find the right triangle that joins a line to its shadow on a plane.
@@ -1068,3 +1180,35 @@ A vertical mast stands at corner $D$ of a level rectangular field $ABCD$ with $A
 ~check $B$ is farther from the mast than $A$, $50$ m against $30$ m, so the angle from $B$ is smaller than $25^\circ$.
 = $15.6^\circ$
 ?? near(deg(atan(30*tan(rad(25))/50)),15.6)
+@@frq Advanced | A triangle inside a box
+The box $ABCDEFGH$ has $AB = 12$ cm, $BC = 9$ cm and $CG = 8$ cm. Triangle $ABG$ is drawn inside it.
+
+[[geo auto 330 240 | part 0,0 12,0 16.5,11.6 | seg 0,0 12,0 | seg 12,0 16.5,3.6 | seg 0,0 0,8 | seg 12,0 12,8 | seg 16.5,3.6 16.5,11.6 | seg 0,8 12,8 | seg 12,8 16.5,11.6 | seg 16.5,11.6 4.5,11.6 | seg 4.5,11.6 0,8 | dash 0,0 4.5,3.6 | dash 4.5,3.6 16.5,3.6 | dash 4.5,3.6 4.5,11.6 | side 12,0 0,0 12 cm | side 16.5,3.6 12,0 9 cm | side 16.5,11.6 16.5,3.6 8 cm | tag 0,0 sw A | tag 12,0 s B | tag 16.5,3.6 e C | tag 4.5,3.6 nw D | tag 0,8 w E | tag 12,8 nw F | tag 16.5,11.6 ne G | tag 4.5,11.6 nw H]]
+
+(a) [2] State the size of angle $ABG$, and explain how you know.
+~plan The drawing tilts the angle, so do not trust how it looks. Ask which face of the box contains $BG$, and how $AB$ meets that face.
+>> $BG$ lies in the face $BCGF$, and $AB$ is perpendicular to that face || Look at the edge $AB$, which meets both $BC$ and $BF$ at right angles. || R1
+~rule Line perpendicular to a plane | the line is $AB$ and the plane is the face $BCGF$
+>> Angle $ABG = 90^\circ$ || Use the fact that $AB$ is at right angles to every line in that face through $B$. || A1
+~check A pencil standing upright on a table makes a right angle with every line drawn through its foot. Here the face is the table.
+= $90^\circ$
+?? 12*0+0*9+0*8==0
+(b) [3] Find the lengths of $BG$ and $AG$.
+~plan Two right triangles, one after the other: $BG$ crosses a flat face, and then it becomes a leg of triangle $ABG$.
+>> $BG = \sqrt{9^2 + 8^2} = \sqrt{145} = 12.0$ cm || Use the right triangle $BCG$ in the face. || M1
+~rule Pythagorean theorem | the legs are $BC = 9$ and $CG = 8$
+>> [[geo auto 300 200 | poly 0,0 12,0 12,12.042 | rt 12,0 0,0 12,12.042 | side 12,0 0,0 12 cm | side 12,12.042 12,0 √145 cm | tag 0,0 sw A | tag 12,0 se B | tag 12,12.042 ne G]] || Triangle $ABG$ drawn flat, with its right angle at $B$.
+>> $AG = \sqrt{12^2 + 145}$ || Use $BG^2 = 145$, not the rounded length. || M1
+~rule Pythagorean theorem | the legs are $AB = 12$ and $BG = \sqrt{145}$
+>> $AG = 17$ cm || Take the square root of $289$. || A1
+~check The three edges give the same thing at once: $\sqrt{12^2 + 9^2 + 8^2} = \sqrt{289} = 17$.
+= $BG = 12.0$ cm, $AG = 17$ cm
+?? near(sqrt(145),12.04) and sqrt(144+145)==17
+(c) [2] Find the area of triangle $ABG$.
+~plan The right angle at $B$ makes $AB$ a base and $BG$ its height.
+>> $\dfrac12 \times 12 \times \sqrt{145}$ || Substitute the two legs. || M1
+~rule Area of a triangle | $b = 12$, $h = \sqrt{145}$
+>> $72.2$ cm$^2$ || Work out the value. || A1
+~check The legs are both close to $12$, and half of $12 \times 12$ is $72$.
+= $72.2$ cm$^2$
+?? near(6*sqrt(145),72.25)

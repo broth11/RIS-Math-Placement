@@ -421,17 +421,18 @@ Which can be simplified?
 = $2x + 3$, $x \ne 0$
 ?? simplify((6*x**2+9*x)/(3*x)-2*x-3)==0
 @@frq On-level | Trinomials
-(a) [4] Simplify $\dfrac{x^2 + 4x}{x^2 - 3x - 28}$, with restrictions.
-~plan Factor both parts and look for the shared bracket. Note the restrictions before cancelling.
->> $\dfrac{x(x + 4)}{(x - 7)(x + 4)}$ || Factor the top and the bottom. || M1A1
-~rule Factoring a trinomial | $p = -7$, $q = 4$
->> $\dfrac{x}{x - 7}$ || Cancel $x + 4$. || A1
-~rule Cancelling a common factor | $c = x + 4$
->> $x \ne 7, -4$ || Use the values that make the original denominator zero. || A1
+(a) [4] Simplify $\dfrac{2x^2 + 7x + 3}{x^2 - 2x - 15}$, with restrictions.
+~plan Two trinomials may hide the same bracket. Factor both, and note the restrictions before cancelling.
+>> $\dfrac{(2x + 1)(x + 3)}{(x - 5)(x + 3)}$ || Factor the top by splitting $7x$ into $6x + x$, then factor the bottom. || M1A1
+~rule Factoring a trinomial | below: $p = -5$, $q = 3$
+~rule Factoring by grouping | above: $2x(x + 3) + 1(x + 3)$
+>> $\dfrac{2x + 1}{x - 5}$ || Cancel $x + 3$. || A1
+~rule Cancelling a common factor | $c = x + 3$
+>> $x \ne 5, -3$ || Use the values that make the original denominator zero. || A1
 ~rule Excluded values
-~check At $x = 1$: the original is $\dfrac{5}{-30}$ and the answer is $\dfrac{1}{-6}$, which are equal.
-= $\dfrac{x}{x-7}$, $x \ne 7, -4$
-?? simplify((x**2+4*x)/(x**2-3*x-28)-x/(x-7))==0
+~check At $x = 1$: the original is $\dfrac{12}{-16}$ and the answer is $\dfrac{3}{-4}$, which are equal.
+= $\dfrac{2x + 1}{x - 5}$, $x \ne 5, -3$
+?? simplify((2*x**2+7*x+3)/(x**2-2*x-15)-(2*x+1)/(x-5))==0
 @@frq Advanced | Opposite factors
 (a) [4] Simplify $\dfrac{9 - x^2}{x^2 + x - 12}$.
 ~plan $9 - x^2$ and $x - 3$ run in opposite directions, so expect to take out a minus sign.
@@ -591,6 +592,29 @@ When subtracting a fraction with numerator $x + 4$, what must you do?
 ~check At $x = 0$: $0 + \dfrac35 = \dfrac35$, and $\dfrac{3}{5}$ matches.
 = $\dfrac{3}{x+5}$, $x \ne \pm5$
 ?? simplify(6*x/(x**2-25)-3/(x-5)-3/(x+5))==0
+@@frq On-level | One-term denominators
+(a) [3] Simplify $\dfrac{5}{6x} - \dfrac{3}{8x^3}$.
+~plan The denominators have different numbers and different powers. Build the LCD in two pieces: the number first, then the variable.
+>> LCD $= 24x^3$ || Take the least common multiple of $6$ and $8$, with the higher power of $x$. || M1
+~rule Least common denominator
+>> $\dfrac{5 \cdot 4x^2}{24x^3} - \dfrac{3 \cdot 3}{24x^3}$ || Multiply the first fraction by $\dfrac{4x^2}{4x^2}$ and the second by $\dfrac33$. || M1
+~rule Equivalent fractions
+>> $\dfrac{20x^2 - 9}{24x^3}$ || Subtract the numerators over the shared denominator. || A1
+~rule Adding fractions | $c = 24x^3$
+~check At $x = 1$: $\dfrac56 - \dfrac38 = \dfrac{20 - 9}{24}$, as the answer gives.
+= $\dfrac{20x^2 - 9}{24x^3}$
+?? simplify(5/(6*x)-3/(8*x**3)-(20*x**2-9)/(24*x**3))==0
+(b) [3] Simplify $\dfrac{2}{5ab^2} + \dfrac{1}{3a^2b}$.
+~plan Neither variable part contains the other, so the LCD needs the higher power of each letter.
+>> LCD $= 15a^2b^2$ || Use $5 \cdot 3$, then $a^2$ and $b^2$. || M1
+~rule Least common denominator
+>> $\dfrac{2 \cdot 3a}{15a^2b^2} + \dfrac{5b}{15a^2b^2}$ || Multiply the first fraction by $\dfrac{3a}{3a}$ and the second by $\dfrac{5b}{5b}$. || M1
+~rule Equivalent fractions
+>> $\dfrac{6a + 5b}{15a^2b^2}$ || Add the numerators. || A1
+~rule Adding fractions | $c = 15a^2b^2$
+~check With $a = b = 1$: $\dfrac25 + \dfrac13 = \dfrac{11}{15}$, which matches $\dfrac{6 + 5}{15}$.
+= $\dfrac{6a + 5b}{15a^2b^2}$
+?? simplify(2/(5*x*y**2)+1/(3*x**2*y)-(6*x+5*y)/(15*x**2*y**2))==0
 
 @@page 9 | Complex fractions | 3.09 | 8 | Algebra | NC
 Clear small fractions by multiplying by the LCD.
@@ -663,6 +687,21 @@ Simplify $\dfrac{\frac{a}{b}}{\frac{c}{d}}$.
 ~check At $x = 1$: $\dfrac{2/3}{8/9} = \dfrac34$, and $\dfrac{3}{4}$ matches.
 = $\dfrac{3x}{x+3}$, $x \ne 0, \pm3$
 ?? simplify((1/x-R(1,3))/(1/x**2-R(1,9))-3*x/(x+3))==0
+@@frq Advanced | Binomials inside
+(a) [5] Simplify $\dfrac{\dfrac{1}{x - 2} + \dfrac{1}{x + 2}}{\dfrac{x}{x - 2}}$, and state the restrictions.
+~plan The small denominators are $x - 2$ and $x + 2$. One multiplication by both of them clears every small fraction at once.
+>> Multiply the top and the bottom by $(x - 2)(x + 2)$ || Use the LCD of all the small fractions. || M1
+~rule Least common denominator | $(x - 2)(x + 2)$
+>> Top: $(x + 2) + (x - 2) = 2x$ || Multiply each small fraction on top and cancel. || A1
+~rule Cancelling a common factor
+>> Bottom: $x(x + 2)$ || Do the same below. Only $x - 2$ cancels. || A1
+>> $\dfrac{2x}{x(x + 2)} = \dfrac{2}{x + 2}$ || Put the two results together and cancel $x$. || A1
+~rule Cancelling a common factor | $c = x$
+>> $x \ne 0, 2, -2$ || Check the small denominators, and the big one, which is zero at $x = 0$. || A1
+~rule Excluded values
+~check At $x = 4$ the top is $\dfrac12 + \dfrac16 = \dfrac23$ and the bottom is $2$, which makes $\dfrac13$. The answer gives $\dfrac26$.
+= $\dfrac{2}{x + 2}$, $x \ne 0, \pm2$
+?? simplify((1/(x-2)+1/(x+2))/(x/(x-2))-2/(x+2))==0
 
 @@page 10 | Solving rational equations | 3.10 | 8 | Equations | C
 Cross multiply or multiply by the LCD, then reject extraneous answers.

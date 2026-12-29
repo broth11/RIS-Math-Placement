@@ -215,9 +215,9 @@ function plot(src) {
     else if (word === 'va' || word === 'ha') { g += word === 'va' ? `<path class="fg-s" d="M${X(+rest)} 0V${H}"/>` : `<path class="fg-s" d="M0 ${Y(+rest)}H${W}"/>`; say.push(`the dashed guide line ${word === 'va' ? 'x' : 'y'} = ${rest}`); }
     else if (word === 'abs') { const [a, h, k] = rest.split(',').map(Number), f = t => a * Math.abs(t - h) + k; curve(t => t, f, x0, h); curve(t => t, f, h, x1); say.push('a V-shaped graph'); }
     else if (word === 'par') { const [a, b, t] = rest.split(';').map(v => v.trim()), [lo, hi] = t.split(' ').map(Number); curve(poly(a), poly(b), lo, hi); say.push('a curve'); }
-    else if (word === 'seg' || word === 'guide') {
+    else if (word === 'seg' || word === 'segd' || word === 'guide') {      // "segd" is a dashed piece of a graph, "guide" a thin dashed helper line
       const [a, b, ends = '--'] = rest.split(' '), P = pts(`${a} ${b}`);
-      g += `<path class="${word === 'seg' ? 'fg-c' : 'fg-s'}" d="M${P.map(([u, v]) => `${X(u)} ${Y(v)}`).join('L')}"/>`;
+      g += `<path class="${word === 'guide' ? 'fg-s' : word === 'seg' ? 'fg-c' : 'fg-c dash'}" d="M${P.map(([u, v]) => `${X(u)} ${Y(v)}`).join('L')}"/>`;
       P.forEach(([u, v], i) => { if (ends[i] !== '-') top += `<circle class="${ends[i] === 'o' ? 'nl-o' : 'nl-c'}" cx="${X(u)}" cy="${Y(v)}" r="5"/>`; });
       say.push(`a ${word === 'seg' ? '' : 'dashed '}segment from ${P[0].join(', ')} to ${P[1].join(', ')}`);
     }

@@ -1206,6 +1206,27 @@ Which factor cannot be factored further using rational numbers?
 ~check At $a = 3$ the original is $243 - 135 - 243 + 135 = 0$.
 = $(3a - 5)(a - 3)(a^2 + 3a + 9)$
 ?? expand((3*x-5)*(x-3)*(x**2+3*x+9))==3*x**4-5*x**3-81*x+135
+@@frq On-level | Squares inside
+(a) [3] Factor completely $5x^3 - 30x^2 + 45x$.
+~plan Every term shares a factor. Once it is out, look at the first and last terms of what is left: both are squares.
+>> $5x(x^2 - 6x + 9)$ || Take out $5x$. || M1
+~rule Greatest common factor | $5x$ divides all three terms
+>> $5x(x - 3)^2$ || Write the trinomial as a square, since $9 = 3^2$ and $6x = 2 \cdot 3 \cdot x$. || M1A1
+~rule Square of a binomial | $a = x$, $b = 3$
+~check At $x = 1$ the question gives $5 - 30 + 45 = 20$, and $5(1)(-2)^2 = 20$.
+= $5x(x - 3)^2$
+?? expand(5*x*(x-3)**2)==5*x**3-30*x**2+45*x
+(b) [4] Factor completely $4a^2 - b^2 + 6a - 3b$.
+~plan Four terms suggest grouping. The first pair has no common factor, but it is a difference of squares.
+>> $(4a^2 - b^2) + (6a - 3b)$ || Group the terms in pairs. || M1
+>> $(2a - b)(2a + b) + 3(2a - b)$ || Factor each pair in its own way. || M1A1
+~rule Difference of squares | $4a^2$ is $(2a)^2$, so the pair is $(2a)^2 - b^2$
+>> $(2a - b)(2a + b + 3)$ || Take out the bracket that both parts share. || A1
+~rule Factoring by grouping | the shared bracket is $2a - b$
+~check Try $a = 2$, $b = 1$: $16 - 1 + 12 - 3 = 24$, and $(3)(8) = 24$.
+!> The $3$ stays inside the second bracket. $(2a - b)(2a + b) + 3$ is not a product.
+= $(2a - b)(2a + b + 3)$
+?? expand((2*Symbol('a')-Symbol('b'))*(2*Symbol('a')+Symbol('b')+3)-(4*Symbol('a')**2-Symbol('b')**2+6*Symbol('a')-3*Symbol('b')))==0
 
 @@page 14 | Solving by factoring | 1.14 | 13 | Solving | NC
 Make one side zero, factor, and use the zero-product property.
@@ -1382,6 +1403,29 @@ The graph of a cubic touches the $x$-axis at $x = 2$, crosses it at $x = -1$, an
 ~check At $x = 1$ the equation gives $4$, above the axis, as the graph does.
 = $y = 2(x + 1)(x - 2)^2$
 ?? 2*(0+1)*(0-2)**2==8
+@@frq Advanced | A triple root
+$f(x) = \dfrac14(x - 1)^3(x + 3)$
+(a) [3] State the roots of $f(x) = 0$, and describe how the graph meets the $x$-axis at each one.
+~plan The exponents tell the story. A cubed bracket is an odd power, so ask whether the sign changes there.
+>> $x = -3$ (once) and $x = 1$ (three times) || Set each bracket equal to zero and read its exponent. || A1
+~rule Zero product property
+>> At $x = -3$ the graph crosses in a nearly straight line || Read the exponent $1$ on $x + 3$. || A1
+>> At $x = 1$ the graph flattens out and crosses || Read the exponent $3$, which is odd. Close to $1$ the cube is tiny, so the curve lies almost flat. || A1
+~rule Repeated factor | exponents $1$ and $3$, both odd
+~check The sign changes at both roots: $f(0) < 0$ but $f(-4) > 0$ and $f(2) > 0$.
+= Crosses at $-3$; flattens and crosses at $1$ (triple root)
+?? roots(Poly((x-1)**3*(x+3),x))=={1:3,-3:1}
+(b) [3] Sketch $y = f(x)$, labeling the roots and the $y$-intercept.
+
+[[plot -5 4 -8 10 | grid]]
+~plan Find where the curve crosses the $y$-axis and which way its two ends go. Then join the roots with the right shape at each.
+>> $f(0) = \dfrac14(-1)^3(3) = -\dfrac34$ || Substitute $x = 0$. || M1
+>> Both ends go up || Multiply the leading terms: $\dfrac14 \cdot x^3 \cdot x = \dfrac14x^4$. || A1
+~rule End behavior | degree $4$, coefficient $\dfrac14$
+>> [[plot -5 4 -8 10 | fn (x-1)^3(x+3)/4 | grid | pt -3,0 sw −3 | pt 1,0 n 1 | pt 0,-0.75 se (0, −¾)]] || Go down through $-3$, turn, then flatten out at $1$ before going up. || A1
+~check Between the roots the curve must be below the axis, and $f(-2) = \dfrac14(-27)(1) = -6.75$ is.
+= Crosses at $-3$, flat crossing at $1$, $y$-intercept $-\dfrac34$, both ends up
+?? R(1,4)*(-1)**3*3==-R(3,4) and R(1,4)*(-3)**3*1==-R(27,4)
 
 @@page 16 | Solving with a calculator | 1.16 | 14 | Solving | C
 Find zeros and intersections of polynomial graphs on a GDC.
@@ -1469,6 +1513,28 @@ A box has volume $V(x) = x(30 - 2x)(20 - 2x)$ cm$^3$, where $0 < x < 10$.
 ~check Nearby cuts give less: $V(3) = 1008$ and $V(5) = 1000$.
 = $1060$ cm$^3$
 ?? near((x*(30-2*x)*(20-2*x)).subs(x,(25-5*sqrt(7))/3), 1060)
+@@frq On-level | Highest and lowest points nearby
+$f(x) = x^3 - 2x^2 - 5x + 4$
+(a) [3] Use a calculator to find the coordinates of the relative maximum and the relative minimum, to $3$ significant figures.
+~plan A cubic with a positive leading coefficient rises, falls and rises again. The first turn is the maximum and the second is the minimum.
+>> Graph $y = x^3 - 2x^2 - 5x + 4$ || Enter the function and choose a window that shows both turns. || M1
+~rule Zeros and turns | degree $3$, so at most $2$ turning points
+>> Relative maximum $(-0.786, 6.21)$ || Press G-Solv, then MAX, and read $(-0.7862\ldots, 6.2088\ldots)$. || A1
+>> Relative minimum $(2.12, -6.06)$ || Press G-Solv, then MIN, and read $(2.1196\ldots, -6.0606\ldots)$. || A1
+>> [[plot -3 5 -9 10 | fn x^3-2x^2-5x+4 | pt -0.786,6.209 n (−0.786, 6.21) | pt 2.12,-6.061 s (2.12, −6.06) | step 1 2]]
+~check Nearby integer inputs agree: $f(-1) = 6$ is just under the maximum and $f(2) = -6$ is just above the minimum.
+!> Coordinates means both numbers. The $x$-value on its own does not earn the mark.
+= Maximum $(-0.786, 6.21)$, minimum $(2.12, -6.06)$
+?? near((2-sqrt(19))/3,-0.786) and near((2+sqrt(19))/3,2.12) and near(((2-sqrt(19))/3)**3-2*((2-sqrt(19))/3)**2-5*(2-sqrt(19))/3+4,6.21) and near(((2+sqrt(19))/3)**3-2*((2+sqrt(19))/3)**2-5*(2+sqrt(19))/3+4,-6.06)
+(b) [2] State the interval where $f$ is decreasing, and explain why neither point is the highest or lowest point of the whole graph.
+~plan The graph falls between its two turns. For the second part, follow both ends of the curve.
+>> Decreasing for $-0.786 < x < 2.12$ || Give the $x$-values between the maximum and the minimum. || A1
+~rule Increasing and decreasing
+>> The left end goes down forever and the right end goes up forever || Compare the two points with the ends of the graph. || R1
+~rule End behavior | degree $3$, coefficient $1$
+~check $f(5) = 54$ is far above $6.21$, and $f(-4) = -72$ is far below $-6.06$.
+= $-0.786 < x < 2.12$; the ends of the graph go beyond both points
+?? 125-50-25+4==54 and -64-32+20+4==-72
 
 @@page 17 | Polynomials from given roots | 1.17 | 7,14 | Modeling | NC
 Build a polynomial from its roots, and use a point to find the leading coefficient.

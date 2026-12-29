@@ -470,6 +470,29 @@ What is the conjugate of $2 + \sqrt{7}$?
 ~check Both $10 \div (3 + 3.317)$ and $5(3.317) - 15$ are about $1.58$.
 = $5\sqrt{11} - 15$
 ?? abs(N(10/(3+sqrt(11))-(5*sqrt(11)-15)))<1e-12
+@@frq Advanced | Variables that stay inside
+All variables are positive.
+(a) [3] Simplify $\sqrt[3]{54a^4b^8}$.
+~plan A cube root lets out groups of three equal factors. Split each part into a perfect cube and what is left over.
+>> $\sqrt[3]{27a^3b^6 \cdot 2ab^2}$ || Use $54 = 27 \cdot 2$, $a^4 = a^3 \cdot a$ and $b^8 = b^6 \cdot b^2$. || M1
+>> $\sqrt[3]{27a^3b^6} \cdot \sqrt[3]{2ab^2}$ || Separate the perfect cube. || M1
+~rule Product of roots | $n = 3$
+>> $3ab^2\sqrt[3]{2ab^2}$ || Take the cube root of the first part: $27a^3b^6 = (3ab^2)^3$. || A1
+~check Cube the answer: $27a^3b^6 \cdot 2ab^2 = 54a^4b^8$.
+!> The exponents left inside must be less than $3$. If one is $3$ or more, another cube can come out.
+= $3ab^2\sqrt[3]{2ab^2}$
+?? (3*2*5**2)**3*(2*2*5**2)==54*2**4*5**8
+(b) [3] Simplify $\dfrac{10k}{\sqrt[4]{2k}}$ with no root in the denominator.
+~plan The bottom needs a perfect fourth power under its root. Count which factors are missing from $2k$.
+>> $\dfrac{10k}{\sqrt[4]{2k}} \cdot \dfrac{\sqrt[4]{8k^3}}{\sqrt[4]{8k^3}}$ || Multiply top and bottom by $\sqrt[4]{8k^3}$, because $2k \cdot 8k^3 = 16k^4$. || M1
+~rule Equivalent fractions | the multiplier is $\sqrt[4]{8k^3}$
+>> $\dfrac{10k\sqrt[4]{8k^3}}{\sqrt[4]{16k^4}} = \dfrac{10k\sqrt[4]{8k^3}}{2k}$ || Multiply the roots below, then take the fourth root. || A1
+~rule Product of roots | $n = 4$
+>> $5\sqrt[4]{8k^3}$ || Cancel $2k$. || A1
+~rule Cancelling a common factor | $c = 2k$
+~check At $k = 8$ the question is $\dfrac{80}{\sqrt[4]{16}} = 40$, and $5\sqrt[4]{4096} = 5 \cdot 8 = 40$.
+= $5\sqrt[4]{8k^3}$
+?? 80/2==40 and 8**4==8*8**3 and 5*8==40
 
 @@page 6 | Adding and multiplying radicals | 2.06 | 5 | Radicals | NC
 Combine like radicals after simplifying them, and multiply radical expressions.
@@ -563,7 +586,7 @@ What is $\sqrt{27} \cdot \sqrt{12}$?
 = Area $6 + \sqrt3$; perimeter $2 + 6\sqrt3$
 ?? expand(sqrt(3)*(sqrt(12)+1))==6+sqrt(3) and expand(2*(sqrt(12)+1+sqrt(3)))==2+6*sqrt(3)
 
-@@page 7 | Graphing square root and cube root functions | 2.07 | 1,5 | Graphs | C
+@@page 7 | Graphing square root and cube root functions | 2.07 | 1,5 | Graphs | NC
 Plot the key points and state the domain and range.
 @@mcq Key idea
 What is the domain of $f(x) = \sqrt{x - 4}$?
@@ -856,7 +879,7 @@ The graph of $p$ starts at $(4, 3)$, goes left and down, and passes through $(0,
 = $p(x) = -2\sqrt{4-x}+3$
 ?? -2*sqrt(4)+3==-1
 
-@@page 10 | Solving radical equations | 2.10 | 3,5 | Equations | C
+@@page 10 | Solving radical equations | 2.10 | 3,5 | Equations | NC
 Isolate the root, raise to a power, and check every answer.
 @@mcq First step
 What is the first step to solve $\sqrt{2x - 1} + 3 = 8$?
@@ -938,7 +961,7 @@ How many solutions has $\sqrt{x + 2} = -4$?
 = $x = -1$ or $x = 3$
 ?? sorted(solve(sqrt(2*x+3)-sqrt(x+1)-1,x))==[-1,3]
 
-@@page 11 | Radical inequalities | 2.11 | 10 | Equations | C
+@@page 11 | Radical inequalities | 2.11 | 10 | Equations | NC
 Solve the inequality and keep inside the domain.
 @@mcq First step
 Before solving $\sqrt{x - 3} < 5$, what must you record?
@@ -999,10 +1022,14 @@ What is the solution of $\sqrt{x} > -1$?
 ~check At the two ends the left side is $2(0) = 0$ and $2(5) = 10$, and both are allowed.
 = $-6 \le x \le 19$
 ?? 2*sqrt(19+6)==10
-(b) [3] Use a calculator graph to solve $\sqrt{2x + 1} \ge x - 1$.
-~plan A calculator is allowed. Graph each side and find where the root curve is on or above the line.
->> Graph $y = \sqrt{2x + 1}$ and $y = x - 1$; they meet at $x = 4$ || In Graph mode, enter both sides, then use G-Solv and INTSECT. || M1
->> The curve is on or above the line for $-\dfrac12 \le x \le 4$ || Include the start of the curve, where $2x + 1 = 0$. || A1A1
+(b) [3] The graphs of $y = \sqrt{2x + 1}$ and $y = x - 1$ are shown. Solve $\sqrt{2x + 1} \ge x - 1$.
+
+[[plot -2 7 -3 5 | grid | root 1.4142,-0.5,0 | dash 1,-1]]
+~plan The solutions are the $x$-values where the curve is on or above the line. The graph shows one meeting point, and algebra confirms where it is.
+>> $2x + 1 = (x - 1)^2$, so $x^2 - 4x = 0$ || Square both sides of $\sqrt{2x + 1} = x - 1$ and collect the terms. || M1
+~rule Squaring both sides | $A = \sqrt{2x + 1}$, $B = x - 1$
+>> $x = 4$ || Factor $x(x - 4) = 0$. Reject $x = 0$, because it gives $1 = -1$. || A1
+>> The curve is on or above the line for $-\dfrac12 \le x \le 4$ || Begin where the curve begins, at $2x + 1 = 0$. || A1
 ~rule Even root domain | the radicand is $2x + 1$
 >> [[plot -2 7 -3 5 | grid | root 1.4142,-0.5,0 | dash 1,-1 | pt -0.5,0 nw (−½, 0) | pt 4,3 n (4, 3)]] || The curve is on or above the line from x = −½ to x = 4.
 ~check $x = 0$ gives $1 \ge -1$, which is true, but $x = 5$ gives $\sqrt{11} \ge 4$, which is false.
@@ -1235,25 +1262,25 @@ Where do the graphs of $f$ and $f^{-1}$ often meet?
 ~rule Inverse points
 ~check $2x - 4$ and its inverse $\tfrac12 x + 2$ both pass through $(4, 4)$.
 @@frq Basic | Points
-The graph of $f$ passes through $(-4, 9)$, $(0, 2)$, $(2, 0)$ and $(5, -2)$.
+The points $(-3, -7)$, $(-1, -4)$, $(4, 1)$ and $(6, 5)$ are on the graph of $f$, which is one-to-one.
 (a) [2] Write four points on $f^{-1}$.
 ~plan The question gives points, not a rule. Each point of the inverse is a swapped point of $f$.
 >> Swap each pair || Reverse the two coordinates of every point. || M1
 ~rule Inverse points
->> $(9, -4)$, $(2, 0)$, $(0, 2)$, $(-2, 5)$ || Write the new points. || A1
->> [[plot -5 10 -5 10 | grid | dash 1,0 | dots -4,9 0,2 2,0 5,-2 | open 9,-4 2,0 0,2 -2,5]] || Filled points are on f and open points are on its inverse. The points (0, 2) and (2, 0) are on both.
+>> $(-7, -3)$, $(-4, -1)$, $(1, 4)$, $(5, 6)$ || Write the new points. || A1
+>> [[plot -8 8 -8 8 | grid | dash 1,0 | dots -3,-7 -1,-4 4,1 6,5 | open -7,-3 -4,-1 1,4 5,6]] || Filled points are on f and open points are on its inverse. Each pair is a reflection in the dashed line.
 ~check Swapping a second time gives back the four original points.
-= $(9,-4)$, $(2,0)$, $(0,2)$, $(-2,5)$
-?? [(b,a) for a,b in [(-4,9),(0,2),(2,0),(5,-2)]]==[(9,-4),(2,0),(0,2),(-2,5)]
-(b) [2] Find $f^{-1}(0)$ and $f(f^{-1}(9))$.
-~plan $f^{-1}(0)$ asks which input gives $0$. $f(f^{-1}(9))$ undoes a step and then does it again.
->> $f^{-1}(0) = 2$ || Find the point of $f$ with output $0$, which is $(2, 0)$. || A1
+= $(-7,-3)$, $(-4,-1)$, $(1,4)$, $(5,6)$
+?? [(b,a) for a,b in [(-3,-7),(-1,-4),(4,1),(6,5)]]==[(-7,-3),(-4,-1),(1,4),(5,6)]
+(b) [2] Find $f^{-1}(1)$ and $f^{-1}(f(6))$.
+~plan $f^{-1}(1)$ asks which input gives $1$. $f^{-1}(f(6))$ does a step and then undoes it.
+>> $f^{-1}(1) = 4$ || Find the point of $f$ with output $1$, which is $(4, 1)$. || A1
 ~rule Inverse points
->> $f(f^{-1}(9)) = 9$ || Find the input for $9$, then send it back through $f$. || A1
+>> $f^{-1}(f(6)) = 6$ || Send $6$ through $f$, then bring the result back. || A1
 ~rule Inverse functions
-~check The long way agrees: $f^{-1}(9) = -4$, and $f(-4) = 9$.
-= $2$ and $9$
-?? 2==2
+~check The long way agrees: $f(6) = 5$, and $f^{-1}(5) = 6$.
+= $4$ and $6$
+?? {1:4,5:6}[1]==4 and {1:4,5:6}[5]==6
 @@frq On-level | Sketch a line
 (a) [3] Sketch $f(x) = 2x - 4$ and its inverse on the same axes.
 
@@ -1280,6 +1307,29 @@ $f(x) = \sqrt{x - 1}$
 ~check A further pair agrees: $f(10) = 3$, and $f^{-1}(3) = 10$.
 = $f^{-1}(x) = x^2 + 1$ on $x \ge 0$
 ?? sqrt((3)**2+1-1)==3
+@@frq On-level | No equation given
+The graph of $y = f(x)$ is made of three line segments, for $-5 \le x \le 4$.
+
+[[plot -6 6 -6 6 | grid | seg -5,4 -2,1 cc | seg -2,1 1,0 cc | seg 1,0 4,-3 cc]]
+
+(a) [3] Sketch the graph of $f^{-1}$.
+~plan There is no equation to work with, but the corners are easy to read. Move those points, then join them in the same order.
+>> $(-5, 4)$, $(-2, 1)$, $(1, 0)$, $(4, -3)$ || Read the ends and the corners of $f$. || M1
+>> $(4, -5)$, $(1, -2)$, $(0, 1)$, $(-3, 4)$ || Swap the coordinates of each point. || M1
+~rule Inverse points
+>> [[plot -6 6 -6 6 | grid | segd -5,4 -2,1 | segd -2,1 1,0 | segd 1,0 4,-3 | seg 4,-5 1,-2 cc | seg 1,-2 0,1 cc | seg 0,1 -3,4 cc | dash 1,0]] || Join the new points with segments. The solid graph is $f^{-1}$, the bent dashed one is $f$, and the straight dashed line is $y = x$. || A1
+~check Fold along $y = x$: the segment from $(1, 0)$ to $(4, -3)$ lands on the one from $(0, 1)$ to $(-3, 4)$.
+= Segments joining $(4, -5)$, $(1, -2)$, $(0, 1)$ and $(-3, 4)$
+?? [(b,a) for a,b in [(-5,4),(-2,1),(1,0),(4,-3)]]==[(4,-5),(1,-2),(0,1),(-3,4)]
+(b) [2] Use the graph of $f$ to write the domain and the range of $f^{-1}$ in interval notation.
+~plan The inverse takes in what $f$ gave out, so its inputs can be read from the heights of the graph of $f$.
+>> Domain of $f^{-1}$: $[-3, 4]$ || Read the lowest and highest $y$-values of $f$. || A1
+~rule Inverse domain and range
+>> Range of $f^{-1}$: $[-5, 4]$ || Read the least and greatest $x$-values of $f$. || A1
+~rule Interval notation
+~check The four new points have $x$-values from $-3$ to $4$ and $y$-values from $-5$ to $4$.
+= Domain $[-3, 4]$, range $[-5, 4]$
+?? min(4,1,0,-3)==-3 and max(4,1,0,-3)==4
 
 @@page 15 | Composite functions | 2.15 | 13 | Inverses | NC
 Apply one function after another and use it to test inverses.
@@ -1318,32 +1368,34 @@ How do you verify that $f$ and $g$ are inverses?
 ~rule Inverse functions
 >> [[plot -6 6 -5 5 | grid | line 3,-1 | line 0.333,0.333 | dash 1,0]] || An example of a function and its inverse, reflections in y = x.
 ~check Try $3x - 1$ with $\dfrac{x + 1}{3}$: both $f(g(2))$ and $g(f(2))$ return $2$.
-@@frq Basic | Evaluate
-$g(x) = \sqrt{x^2 + 4}$
-(a) [2] Find $g(-2)$ and $g(1)$.
-~plan Substitute each number for $x$, remembering that a negative number squared is positive.
->> $g(-2) = \sqrt{8} = 2\sqrt2$ || Square $-2$, add $4$, then simplify the root. || A1
-~rule Product of roots | $\sqrt{8} = \sqrt4 \cdot \sqrt2$
->> $g(1) = \sqrt{5}$ || Square $1$, add $4$, and take the root. || A1
-~check Squaring each answer gives back the radicand: $8 = (-2)^2 + 4$ and $5 = 1^2 + 4$.
-= $2\sqrt2$ and $\sqrt{5}$
-?? sqrt((-2)**2+4)==2*sqrt(2) and sqrt(5)**2==5
-(b) [2] Find $g(2x)$.
-~plan The input is now $2x$. Write all of it, in brackets, wherever $x$ appears.
->> $\sqrt{(2x)^2 + 4}$ || Replace $x$ with $2x$. || M1
->> $2\sqrt{x^2 + 1}$ || Factor $4$ out of $4x^2 + 4$, then take its root. || A1
-~rule Product of roots | $a = 4$, $b = x^2 + 1$
-~check Test $x = 1$: $g(2) = \sqrt8$, and $2\sqrt2 = \sqrt8$.
-= $2\sqrt{x^2+1}$
-?? simplify(sqrt((2*x)**2+4)-2*sqrt(x**2+1))==0
-(c) [2] Find $g(x - 3)$.
-~plan Put $x - 3$ in brackets in place of $x$, then expand the square.
->> $\sqrt{(x - 3)^2 + 4}$ || Replace $x$ with $x - 3$. || M1
->> $\sqrt{x^2 - 6x + 13}$ || Expand the square and add the $4$. || A1
-~rule Square of a binomial | $a = x$, $b = -3$
-~check Test $x = 3$: the question gives $g(0) = 2$, and $\sqrt{9 - 18 + 13} = 2$.
-= $\sqrt{x^2-6x+13}$
-?? expand((x-3)**2+4)==x**2-6*x+13
+@@frq Basic | Put one inside the other
+$f(x) = 2x + 5$ and $g(x) = x^2 - 3$
+(a) [2] Find $f(g(2))$.
+~plan Start with the inside function. Its output is the next input.
+>> $g(2) = 2^2 - 3 = 1$ || Put $2$ into $g$. || M1
+>> $f(1) = 2(1) + 5 = 7$ || Put that result into $f$. || A1
+~rule Composite function | $g$ is inside, with $g(2) = 1$
+~check The other order gives $g(f(2)) = g(9) = 78$, so the order was important.
+= $7$
+?? 2*(2**2-3)+5==7
+(b) [2] Find $g(f(x))$ and expand it.
+~plan This time $f$ is inside. Write all of $2x + 5$, in brackets, where $x$ stood in $g$.
+>> $(2x + 5)^2 - 3$ || Replace $x$ with $2x + 5$ in $g$. || M1
+~rule Composite function | $f$ is inside and $g$ is outside
+>> $4x^2 + 20x + 22$ || Expand the square, then subtract $3$ from $25$. || A1
+~rule Square of a binomial | $a = 2x$, $b = 5$
+~check At $x = 2$ it gives $16 + 40 + 22 = 78$, which is $g(9) = 81 - 3$.
+= $4x^2 + 20x + 22$
+?? expand((2*x+5)**2-3)==4*x**2+20*x+22
+(c) [2] Find $f(f(x))$.
+~plan A function can also be put inside itself. Double and add $5$, then do the same again.
+>> $2(2x + 5) + 5$ || Replace $x$ with $2x + 5$ in $f$. || M1
+~rule Composite function | $f$ is both inside and outside
+>> $4x + 15$ || Expand and add. || A1
+~rule Distributive property | $2(2x + 5) = 4x + 10$
+~check Step by step from $1$: $f(1) = 7$ and $f(7) = 19$, and $4(1) + 15 = 19$.
+= $4x + 15$
+?? expand(2*(2*x+5)+5)==4*x+15
 @@frq On-level | From a table
 | $x$ ¦ $-3$ ¦ $1$ ¦ $3$ ¦ $6$ |
 | $f(x)$ ¦ $6$ ¦ $3$ ¦ $-3$ ¦ $1$ |
@@ -1378,3 +1430,64 @@ $f(x) = 3x - 5$ and $g(x) = \dfrac{x + 5}{3}$
 ~check Test a number: $f(2) = 1$, and $g(1) = 2$.
 = $f(g(x)) = g(f(x)) = x$
 ?? simplify(3*((x+5)/3)-5-x)==0 and simplify(((3*x-5)+5)/3-x)==0
+@@frq On-level | From two graphs
+The solid graph is $y = f(x)$ and the dashed graph is $y = g(x)$.
+
+[[plot -5 6 -5 5 | grid | seg -4,4 0,-4 cc | seg 0,-4 5,1 cc | fd sqrt(x+4) ; -4 5]]
+
+(a) [2] Find $f(g(5))$.
+~plan Each graph is a machine: go up or down from the input to the curve, then across to the output. Begin with the inside function, $g$.
+>> $g(5) = 3$ || Find $x = 5$ on the dashed graph and read its height. || M1
+~rule Function notation | the input of $g$ is $5$
+>> $f(3) = -1$ || Use $3$ as the input on the solid graph. || A1
+~rule Composite function | $g$ is inside and $f$ is outside
+>> [[plot -5 6 -5 5 | grid | seg -4,4 0,-4 cc | seg 0,-4 5,1 cc | fd sqrt(x+4) ; -4 5 | pt 5,3 n (5, 3) | pt 3,-1 se (3, −1)]] || The height $3$ of the first point becomes the $x$-value of the second.
+~check The right-hand part of $f$ rises $1$ for each step across from $(0, -4)$, so after $3$ steps it is at $-1$.
+= $-1$
+?? sqrt(5+4)==3 and 3-4==-1
+(b) [2] Find $(g \circ f)(1)$.
+~plan The circle notation applies the function on the right first, so this time the solid graph comes first.
+>> $f(1) = -3$ || Read the solid graph at $x = 1$. || M1
+~rule Composite function | $f$ is inside and $g$ is outside
+>> $g(-3) = 1$ || Read the dashed graph at $x = -3$. || A1
+>> [[plot -5 6 -5 5 | grid | seg -4,4 0,-4 cc | seg 0,-4 5,1 cc | fd sqrt(x+4) ; -4 5 | pt 1,-3 se (1, −3) | pt -3,1 nw (−3, 1)]]
+~check The other order gives something else: $g(1)$ is a little more than $2$, so $f(g(1))$ is near $-2$, not $1$.
+= $1$
+?? 1-4==-3 and sqrt(-3+4)==1
+@@frq On-level | A fraction outside
+$f(x) = \dfrac{2x + 1}{x - 3}$ and $g(x) = 4 - x$
+(a) [2] Find $f(g(0))$.
+~plan Work from the inside. $g$ turns $0$ into a number, and that number goes into the fraction.
+>> $g(0) = 4 - 0 = 4$ || Put $0$ into $g$. || M1
+>> $f(4) = \dfrac{2(4) + 1}{4 - 3} = 9$ || Put that result into both places where $x$ appears in $f$. || A1
+~rule Composite function | $g$ is inside, with $g(0) = 4$
+~check The other order gives $g(f(0)) = 4 + \tfrac13$, so the order matters here.
+= $9$
+?? (2*4+1)/(4-3)==9
+(b) [4] Find and simplify $(f \circ g)(x)$, and state the value of $x$ that is not allowed.
+~plan Replace each $x$ in the fraction with the whole of $4 - x$. Brackets keep the signs right.
+>> $\dfrac{2(4 - x) + 1}{(4 - x) - 3}$ || Put $4 - x$ in place of $x$, in brackets, on the top and on the bottom. || M1
+~rule Composite function | $f(4 - x)$
+>> $\dfrac{8 - 2x + 1}{1 - x}$ || Expand the top and collect the numbers below. || M1
+~rule Distributive property | $2(4 - x) = 8 - 2x$
+>> $\dfrac{9 - 2x}{1 - x}$ || Collect the numbers on the top. || A1
+>> $x \ne 1$ || Find where the new denominator is zero. || A1
+~rule Excluded values
+~check At $x = 0$ it gives $\dfrac91 = 9$, the value from part (a).
+= $\dfrac{9 - 2x}{1 - x}$, $x \ne 1$
+?? simplify((2*(4-x)+1)/((4-x)-3)-(9-2*x)/(1-x))==0
+@@frq Advanced | Inverses with a cube
+$f(x) = 2x^3 + 7$ and $g(x) = \sqrt[3]{\dfrac{x - 7}{2}}$
+(a) [5] Use composition to show that $f$ and $g$ are inverses.
+~plan A cube and a cube root undo each other once they meet. Put one function inside the other, in both orders, and look for $x$.
+>> $f(g(x)) = 2\left(\sqrt[3]{\dfrac{x - 7}{2}}\right)^3 + 7$ || Put all of $g(x)$ in place of $x$ in $f$. || M1
+~rule Inverse functions
+>> $= 2 \cdot \dfrac{x - 7}{2} + 7 = x$ || Cube the cube root, cancel the $2$, then add $7$. || A1
+~rule Meaning of an nth root | cubing undoes the cube root
+>> $g(f(x)) = \sqrt[3]{\dfrac{(2x^3 + 7) - 7}{2}}$ || Put all of $f(x)$ in place of $x$ in $g$. || M1
+>> $= \sqrt[3]{x^3} = x$ || Subtract the $7$s and cancel the $2$. || A1
+>> Both composites give $x$, so $f$ and $g$ are inverses || State the conclusion. || R1
+~check With a number: $f(1) = 9$, and $g(9) = \sqrt[3]{1} = 1$ brings it back.
+!> An even power would not work like this for every $x$, because $\sqrt{x^2} = |x|$.
+= $f(g(x)) = g(f(x)) = x$
+?? expand(2*(x-7)/2+7)==x and simplify(((2*x**3+7)-7)/2)==x**3

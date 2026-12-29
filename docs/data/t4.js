@@ -2672,6 +2672,137 @@ window.UNITS.t4={
      "marks": 5
     },
     {
+     "id": "t4-p4-f4",
+     "type": "frq",
+     "level": "On-level",
+     "title": "A kite and a trapezoid",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 4,
+       "text": "$ABCD$ is a kite with $AB = AD = 10$ cm and $CB = CD = 17$ cm. The diagonal $BD$ is $16$ cm long. Find angle $BAD$ and the length of $AC$.\n\n[[geo auto 320 220 | poly 0,0 6,-8 21,0 6,8 | dash 0,0 21,0 | dash 6,-8 6,8 | side 0,0 6,8 10 cm | side 6,8 21,0 17 cm | tag 0,0 w A | tag 6,8 n B | tag 21,0 e C | tag 6,-8 s D]]",
+       "sol": [
+        {
+         "p": "The diagonals of a kite cut it into right triangles. Half of $BD$ is a leg of each one."
+        },
+        {
+         "f": "[[geo auto 320 220 | poly 0,0 6,-8 21,0 6,8 | dash 0,0 21,0 | seg 6,0 6,8 | dash 6,0 6,-8 | rt 6,0 0,0 6,8 | ang 0,0 6,0 6,8 θ | side 0,0 6,8 10 cm | side 6,8 21,0 17 cm | side 6,-8 6,0 8 cm | tag 0,0 w A | tag 6,8 n B | tag 21,0 e C | tag 6,-8 s D]]",
+         "c": "Let $\\theta$ be half of angle $BAD$. The long diagonal cuts $BD$ into two $8$ cm parts."
+        },
+        {
+         "w": "$\\sin\\theta = \\dfrac{8}{10}$, so $\\theta = 53.13\\ldots^\\circ$",
+         "r": "Use the left triangle. The $8$ cm side faces $\\theta$ and $10$ cm is the hypotenuse.",
+         "m": "M1",
+         "rules": [
+          [
+           "Kite diagonals",
+           "the diagonals of a kite meet at right angles, and the one through the equal sides' corners bisects the other and its own two angles",
+           "$BD = 16$, so each half is $8$"
+          ],
+          [
+           "Sine ratio",
+           "$\\sin\\theta = \\dfrac{\\text{opposite}}{\\text{hypotenuse}}$",
+           "opposite $8$, hypotenuse $10$"
+          ]
+         ],
+         "y": "A kite folds onto itself along that diagonal, so the two halves match.\nRight triangles with the same acute angle are similar, so this ratio of sides is the same in all of them, whatever their size."
+        },
+        {
+         "w": "Angle $BAD = 2\\theta = 106^\\circ$",
+         "r": "Double it, because the diagonal $AC$ halves the angle at $A$.",
+         "m": "A1"
+        },
+        {
+         "w": "$\\sqrt{10^2 - 8^2} = 6$ and $\\sqrt{17^2 - 8^2} = 15$",
+         "r": "Find the two parts of $AC$, one in each triangle.",
+         "m": "M1",
+         "rules": [
+          [
+           "Pythagorean theorem",
+           "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+           "$8$ is a leg of both, and the hypotenuses are $10$ and $17$"
+          ]
+         ],
+         "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
+        },
+        {
+         "w": "$AC = 6 + 15 = 21$ cm",
+         "r": "Add the two parts.",
+         "m": "A1"
+        },
+        {
+         "k": "In the left triangle $\\cos\\theta = \\dfrac{6}{10}$, and $\\cos^{-1}(0.6)$ is $53.13^\\circ$ as well."
+        }
+       ],
+       "ans": "$106^\\circ$ and $21$ cm"
+      },
+      {
+       "label": "b",
+       "marks": 4,
+       "text": "In a trapezoid, the left side is $6$ m long and makes $70^\\circ$ with the base. The right side is $8$ m long. Find the angle $\\theta$ between the right side and the base.\n\n[[geo auto 320 180 | poly 0,0 12.728,0 7.052,5.638 2.052,5.638 | para 0,0 12.728,0 | para 2.052,5.638 7.052,5.638 | side 0,0 2.052,5.638 6 m | side 7.052,5.638 12.728,0 8 m | ang 0,0 12.728,0 2.052,5.638 70° | ang 12.728,0 7.052,5.638 0,0 θ]]",
+       "sol": [
+        {
+         "p": "The two slanted sides share one thing: they climb the same height, because the top and the base are parallel. Find that height first."
+        },
+        {
+         "f": "[[geo auto 320 180 | poly 0,0 12.728,0 7.052,5.638 2.052,5.638 | dash 2.052,5.638 2.052,0 | dash 7.052,5.638 7.052,0 | rt 2.052,0 0,0 2.052,5.638 | rt 7.052,0 12.728,0 7.052,5.638 | side 2.052,5.638 2.052,0 h | side 7.052,5.638 7.052,0 h | side 0,0 2.052,5.638 6 m | side 7.052,5.638 12.728,0 8 m | ang 0,0 12.728,0 2.052,5.638 70° | ang 12.728,0 7.052,5.638 0,0 θ]]",
+         "c": "Let $h$ be the height. It is a leg of both right triangles."
+        },
+        {
+         "w": "$h = 6\\sin 70^\\circ$",
+         "r": "Use the left triangle, where $h$ faces $70^\\circ$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Sine ratio",
+           "$\\sin\\theta = \\dfrac{\\text{opposite}}{\\text{hypotenuse}}$",
+           "opposite $h$, hypotenuse $6$"
+          ]
+         ],
+         "y": "Right triangles with the same acute angle are similar, so this ratio of sides is the same in all of them, whatever their size."
+        },
+        {
+         "w": "$h = 5.638\\ldots$ m",
+         "r": "Keep the unrounded value in the calculator.",
+         "m": "A1"
+        },
+        {
+         "w": "$\\sin\\theta = \\dfrac{5.638\\ldots}{8}$",
+         "r": "Use the right triangle with the same height.",
+         "m": "M1",
+         "rules": [
+          [
+           "Sine ratio",
+           "$\\sin\\theta = \\dfrac{\\text{opposite}}{\\text{hypotenuse}}$",
+           "opposite $h$, hypotenuse $8$"
+          ]
+         ],
+         "y": "Right triangles with the same acute angle are similar, so this ratio of sides is the same in all of them, whatever their size."
+        },
+        {
+         "w": "$\\theta = 44.8^\\circ$",
+         "r": "Undo the sine.",
+         "m": "A1",
+         "rules": [
+          [
+           "Inverse trigonometric ratio",
+           "if $\\sin\\theta = k$, then $\\theta = \\sin^{-1}k$, and the same for $\\cos$ and $\\tan$",
+           ""
+          ]
+         ],
+         "y": "The inverse runs the ratio backwards: it takes the ratio of the sides and gives the acute angle that has it."
+        },
+        {
+         "k": "The right side is longer but climbs no higher, so it must lean more, and $44.8^\\circ$ is less than $70^\\circ$."
+        }
+       ],
+       "ans": "$44.8^\\circ$"
+      }
+     ],
+     "marks": 8
+    },
+    {
      "id": "t4-p4-f3",
      "type": "frq",
      "level": "Advanced",
@@ -2762,6 +2893,115 @@ window.UNITS.t4={
       }
      ],
      "marks": 5
+    },
+    {
+     "id": "t4-p4-f5",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "A triangle on a diameter",
+     "stem": "$AB$ is a diameter of a circle with radius $10$ cm. $C$ is a point on the circle, and angle $BAC$ is $32^\\circ$.\n\n[[geo auto 230 230 | circ 0,0 10 | poly -10,0 10,0 4.384,8.988 | dot 0,0 | ang -10,0 10,0 4.384,8.988 32° | tag -10,0 w A | tag 10,0 e B | tag 4.384,8.988 ne C | tag -5,0 s 10 cm]]",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 4,
+       "text": "Find the lengths of $AC$ and $BC$.",
+       "sol": [
+        {
+         "p": "One side of the triangle is a diameter. That is the clue that the angle at $C$ is a right angle, so the trigonometric ratios apply."
+        },
+        {
+         "w": "Angle $ACB = 90^\\circ$ and $AB = 20$ cm",
+         "r": "Use the diameter, which is twice the radius.",
+         "m": "M1",
+         "rules": [
+          [
+           "Angle in a semicircle",
+           "if $AB$ is a diameter and $C$ is on the circle, then angle $ACB = 90^\\circ$",
+           "$AB$ is the diameter and $C$ is on the circle"
+          ]
+         ],
+         "y": "The radius to $C$ makes two isosceles triangles. The angle at $C$ equals the sum of the angles at $A$ and $B$, so it is half of $180^\\circ$."
+        },
+        {
+         "f": "[[geo auto 230 230 | circ 0,0 10 | poly -10,0 10,0 4.384,8.988 | rt 4.384,8.988 -10,0 10,0 | ang -10,0 10,0 4.384,8.988 32° | tag -10,0 w A | tag 10,0 e B | tag 4.384,8.988 ne C | side 10,0 -10,0 20 cm]]",
+         "c": "The right angle at $C$ makes $AB$ the hypotenuse."
+        },
+        {
+         "w": "$AC = 20\\cos 32^\\circ$ and $BC = 20\\sin 32^\\circ$",
+         "r": "Choose the ratio for each leg. $AC$ touches the $32^\\circ$ angle and $BC$ faces it.",
+         "m": "M1",
+         "rules": [
+          [
+           "Cosine ratio",
+           "$\\cos\\theta = \\dfrac{\\text{adjacent}}{\\text{hypotenuse}}$",
+           "adjacent $AC$, hypotenuse $20$"
+          ],
+          [
+           "Sine ratio",
+           "$\\sin\\theta = \\dfrac{\\text{opposite}}{\\text{hypotenuse}}$",
+           "opposite $BC$, hypotenuse $20$"
+          ]
+         ],
+         "y": "Enlarging a right triangle stretches the adjacent side and the hypotenuse by the same factor, so their quotient does not change.\nRight triangles with the same acute angle are similar, so this ratio of sides is the same in all of them, whatever their size."
+        },
+        {
+         "w": "$AC = 17.0$ cm and $BC = 10.6$ cm",
+         "r": "Work out both values in degree mode.",
+         "m": "A1A1"
+        },
+        {
+         "k": "Squares of the unrounded legs add to $287.7 + 112.3 = 400 = 20^2$."
+        }
+       ],
+       "ans": "$AC = 17.0$ cm, $BC = 10.6$ cm"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Find the area of the circle that lies outside the triangle.",
+       "sol": [
+        {
+         "p": "The region is what is left when the triangle is cut out of the circle. The legs meet at a right angle, so one can be the base and the other the height."
+        },
+        {
+         "w": "Triangle: $\\dfrac12(16.96\\ldots)(10.59\\ldots) = 89.87\\ldots$ cm$^2$",
+         "r": "Use the two legs from part (a), unrounded.",
+         "m": "M1",
+         "rules": [
+          [
+           "Area of a triangle",
+           "$A = \\dfrac12 bh$",
+           "$b = AC$, $h = BC$"
+          ]
+         ],
+         "y": "A triangle is half of a rectangle with the same base and height."
+        },
+        {
+         "w": "Circle: $\\pi(10)^2 = 314.15\\ldots$ cm$^2$",
+         "r": "Find the area of the whole circle.",
+         "m": "M1",
+         "rules": [
+          [
+           "Area of a circle",
+           "$A = \\pi r^2$, where $r$ is the radius",
+           "$r = 10$"
+          ]
+         ],
+         "y": "Cutting a circle into thin slices and fitting them together makes almost a rectangle $r$ high and $\\pi r$ long."
+        },
+        {
+         "w": "$314.15\\ldots - 89.87\\ldots = 224$ cm$^2$",
+         "r": "Subtract the triangle.",
+         "m": "A1"
+        },
+        {
+         "k": "The half of the circle below $AB$ is $157$ cm$^2$. The part above it, $157.1 - 89.9 = 67.2$, brings the total to about $224$."
+        }
+       ],
+       "ans": "$224$ cm$^2$"
+      }
+     ],
+     "marks": 7
     }
    ],
    "calc": true,
@@ -3762,6 +4002,88 @@ window.UNITS.t4={
      "marks": 4
     },
     {
+     "id": "t4-p7-f4",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Angles not measured from north",
+     "stem": "Two boats, $P$ and $Q$, leave a harbor $H$. The line $HP$ makes $28^\\circ$ with the line due west, on its north side. The line $HQ$ makes $35^\\circ$ with the line due south, on its east side.\n\n[[geo auto 260 260 | north 0,0 9 | dash -10,0 9,0 | dash 0,0 0,-10 | arr 0,0 -8.829,4.695 | arr 0,0 5.736,-8.192 | ang 0,0 -8.829,4.695 -10,0 28° | ang 0,0 0,-10 5.736,-8.192 35° | tag -8.829,4.695 nw P | tag 5.736,-8.192 se Q | tag 0,0 ne H]]",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Find the bearing of $P$ from $H$.",
+       "sol": [
+        {
+         "p": "The $28^\\circ$ is measured from west, not from north. Turn clockwise from north as far as west, then see how much more is needed."
+        },
+        {
+         "w": "$270^\\circ + 28^\\circ$",
+         "r": "Turn to due west, then go on past it toward north.",
+         "m": "M1",
+         "rules": [
+          [
+           "True bearing",
+           "the angle turned clockwise from north, written with three figures; east is $090^\\circ$, south $180^\\circ$, west $270^\\circ$",
+           "clockwise from north, with west at $270^\\circ$"
+          ]
+         ],
+         "y": "Everyone starts from the same line and turns the same way, so one number names one direction."
+        },
+        {
+         "w": "$298^\\circ$",
+         "r": "Add.",
+         "m": "A1"
+        },
+        {
+         "f": "[[geo auto 260 260 | north 0,0 9 | dash -10,0 9,0 | dash 0,0 0,-10 | arr 0,0 -8.829,4.695 | bear 0,0 298 298° | tag -8.829,4.695 nw P | tag 9,0 e E | tag 0,-10 s S | tag -9.2,0 n W]]",
+         "c": ""
+        },
+        {
+         "k": "Northwest is $315^\\circ$, and $P$ is a little nearer to west than that."
+        }
+       ],
+       "ans": "$298^\\circ$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Find the bearing of $Q$ from $H$.",
+       "sol": [
+        {
+         "p": "Here the angle is measured from south. $Q$ is on the east side, so the clockwise turn stops before it reaches south."
+        },
+        {
+         "w": "$180^\\circ - 35^\\circ$",
+         "r": "Turn as far as south, then take back the $35^\\circ$.",
+         "m": "M1",
+         "rules": [
+          [
+           "True bearing",
+           "the angle turned clockwise from north, written with three figures; east is $090^\\circ$, south $180^\\circ$, west $270^\\circ$",
+           "clockwise from north, with south at $180^\\circ$"
+          ]
+         ],
+         "y": "Everyone starts from the same line and turns the same way, so one number names one direction."
+        },
+        {
+         "w": "$145^\\circ$",
+         "r": "Subtract.",
+         "m": "A1"
+        },
+        {
+         "f": "[[geo auto 260 260 | north 0,0 9 | dash -10,0 9,0 | dash 0,0 0,-10 | arr 0,0 5.736,-8.192 | bear 0,0 145 145° | tag 5.736,-8.192 se Q | tag 9,0 e E | tag 0,-10 s S | tag -9.2,0 n W]]",
+         "c": ""
+        },
+        {
+         "k": "The direction is between east and south, so its bearing has to be between $090^\\circ$ and $180^\\circ$."
+        }
+       ],
+       "ans": "$145^\\circ$"
+      }
+     ],
+     "marks": 4
+    },
+    {
      "id": "t4-p7-f2",
      "type": "frq",
      "level": "On-level",
@@ -3938,6 +4260,120 @@ window.UNITS.t4={
       }
      ],
      "marks": 6
+    },
+    {
+     "id": "t4-p7-f5",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Three camps",
+     "stem": "The bearing of camp $B$ from camp $A$ is $065^\\circ$. Camp $C$ is southeast of $B$, angle $ABC$ is $100^\\circ$, and $AB = BC$.\n\n[[geo auto 320 220 | poly 0,0 7.4,-1.983 4.532,2.113 | north 0,0 2.6 | north 4.532,2.113 2 | north 7.4,-1.983 2.6 | bear 0,0 65 065° | ang 4.532,2.113 0,0 7.4,-1.983 100° | tick 0,0 4.532,2.113 1 | tick 4.532,2.113 7.4,-1.983 1 | tag 0,0 sw A | tag 4.532,2.113 ne B | tag 7.4,-1.983 se C]]",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Find the bearing of $A$ from $B$, and then the bearing of $C$ from $B$.",
+       "sol": [
+        {
+         "p": "Stand at $B$. Looking back to $A$ is the reverse of a bearing you know, and from there $C$ is $100^\\circ$ away."
+        },
+        {
+         "w": "$065^\\circ + 180^\\circ = 245^\\circ$",
+         "r": "Turn around to find the bearing of $A$ from $B$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Back bearing",
+           "back bearing $=$ bearing $\\pm 180^\\circ$",
+           "the bearing is $065^\\circ$"
+          ]
+         ],
+         "y": "Turning round is half a turn, and north points the same way at both ends."
+        },
+        {
+         "w": "$245^\\circ - 100^\\circ$",
+         "r": "Turn back through angle $ABC$. The clockwise turn from north reaches $C$ before it reaches $A$.",
+         "m": "M1"
+        },
+        {
+         "w": "$145^\\circ$",
+         "r": "Subtract.",
+         "m": "A1"
+        },
+        {
+         "f": "[[geo auto 260 240 | north 4.532,2.113 2.4 | seg 4.532,2.113 0,0 | seg 4.532,2.113 7.4,-1.983 | bear 4.532,2.113 145 145° | ang 4.532,2.113 0,0 7.4,-1.983 100° | tag 0,0 sw A | tag 4.532,2.113 nw B | tag 7.4,-1.983 se C]]",
+         "c": "The two angles at $B$ add to the bearing of $A$."
+        },
+        {
+         "k": "$C$ is southeast of $B$, so its bearing should be near $135^\\circ$, and $145^\\circ$ is."
+        }
+       ],
+       "ans": "$245^\\circ$ and $145^\\circ$"
+      },
+      {
+       "label": "b",
+       "marks": 1,
+       "text": "Find the bearing of $B$ from $C$.",
+       "sol": [
+        {
+         "p": "This is the reverse of the bearing of $C$ from $B$."
+        },
+        {
+         "w": "$145^\\circ + 180^\\circ = 325^\\circ$",
+         "r": "Add half a turn.",
+         "m": "A1",
+         "rules": [
+          [
+           "Back bearing",
+           "back bearing $=$ bearing $\\pm 180^\\circ$",
+           "the bearing is $145^\\circ$"
+          ]
+         ],
+         "y": "Turning round is half a turn, and north points the same way at both ends."
+        },
+        {
+         "k": "Seen from $C$, camp $B$ is to the northwest, between $270^\\circ$ and $360^\\circ$."
+        }
+       ],
+       "ans": "$325^\\circ$"
+      },
+      {
+       "label": "c",
+       "marks": 3,
+       "text": "Find the bearing of $C$ from $A$.",
+       "sol": [
+        {
+         "p": "Two sides of the triangle are equal, so two of its angles are equal too. The angle at $A$ is what must be added to $065^\\circ$."
+        },
+        {
+         "w": "$\\text{angle } BAC = \\dfrac{180^\\circ - 100^\\circ}{2} = 40^\\circ$",
+         "r": "Share what is left of $180^\\circ$ between the two equal angles.",
+         "m": "M1A1",
+         "rules": [
+          [
+           "Angle sum of a triangle",
+           "$A + B + C = 180^\\circ$",
+           "one angle is $100^\\circ$ and the other two are equal"
+          ]
+         ],
+         "y": "A line through one corner, parallel to the opposite side, shows the three angles fitting together into a straight line."
+        },
+        {
+         "f": "[[geo auto 320 220 | poly 0,0 7.4,-1.983 4.532,2.113 | north 0,0 2.6 | bear 0,0 65 065° | ang 0,0 7.4,-1.983 4.532,2.113 40° | tick 0,0 4.532,2.113 1 | tick 4.532,2.113 7.4,-1.983 1 | tag 0,0 sw A | tag 4.532,2.113 ne B | tag 7.4,-1.983 se C]]",
+         "c": ""
+        },
+        {
+         "w": "$065^\\circ + 40^\\circ = 105^\\circ$",
+         "r": "Turn clockwise from $AB$ to $AC$.",
+         "m": "A1"
+        },
+        {
+         "k": "The back bearing agrees: $325^\\circ - 40^\\circ = 285^\\circ$ for $A$ from $C$, and $285 - 180 = 105$."
+        }
+       ],
+       "ans": "$105^\\circ$"
+      }
+     ],
+     "marks": 7
     }
    ],
    "calc": true,
@@ -4446,6 +4882,129 @@ window.UNITS.t4={
       }
      ],
      "marks": 6
+    },
+    {
+     "id": "t4-p8-f4",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "A triangle inside a box",
+     "stem": "The box $ABCDEFGH$ has $AB = 12$ cm, $BC = 9$ cm and $CG = 8$ cm. Triangle $ABG$ is drawn inside it.\n\n[[geo auto 330 240 | part 0,0 12,0 16.5,11.6 | seg 0,0 12,0 | seg 12,0 16.5,3.6 | seg 0,0 0,8 | seg 12,0 12,8 | seg 16.5,3.6 16.5,11.6 | seg 0,8 12,8 | seg 12,8 16.5,11.6 | seg 16.5,11.6 4.5,11.6 | seg 4.5,11.6 0,8 | dash 0,0 4.5,3.6 | dash 4.5,3.6 16.5,3.6 | dash 4.5,3.6 4.5,11.6 | side 12,0 0,0 12 cm | side 16.5,3.6 12,0 9 cm | side 16.5,11.6 16.5,3.6 8 cm | tag 0,0 sw A | tag 12,0 s B | tag 16.5,3.6 e C | tag 4.5,3.6 nw D | tag 0,8 w E | tag 12,8 nw F | tag 16.5,11.6 ne G | tag 4.5,11.6 nw H]]",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "State the size of angle $ABG$, and explain how you know.",
+       "sol": [
+        {
+         "p": "The drawing tilts the angle, so do not trust how it looks. Ask which face of the box contains $BG$, and how $AB$ meets that face."
+        },
+        {
+         "w": "$BG$ lies in the face $BCGF$, and $AB$ is perpendicular to that face",
+         "r": "Look at the edge $AB$, which meets both $BC$ and $BF$ at right angles.",
+         "m": "R1",
+         "rules": [
+          [
+           "Line perpendicular to a plane",
+           "a line perpendicular to a plane makes a right angle with every line of the plane that it meets",
+           "the line is $AB$ and the plane is the face $BCGF$"
+          ]
+         ],
+         "y": "It leans toward no direction in the plane, so no line there can be closer to it than another."
+        },
+        {
+         "w": "Angle $ABG = 90^\\circ$",
+         "r": "Use the fact that $AB$ is at right angles to every line in that face through $B$.",
+         "m": "A1"
+        },
+        {
+         "k": "A pencil standing upright on a table makes a right angle with every line drawn through its foot. Here the face is the table."
+        }
+       ],
+       "ans": "$90^\\circ$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Find the lengths of $BG$ and $AG$.",
+       "sol": [
+        {
+         "p": "Two right triangles, one after the other: $BG$ crosses a flat face, and then it becomes a leg of triangle $ABG$."
+        },
+        {
+         "w": "$BG = \\sqrt{9^2 + 8^2} = \\sqrt{145} = 12.0$ cm",
+         "r": "Use the right triangle $BCG$ in the face.",
+         "m": "M1",
+         "rules": [
+          [
+           "Pythagorean theorem",
+           "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+           "the legs are $BC = 9$ and $CG = 8$"
+          ]
+         ],
+         "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
+        },
+        {
+         "f": "[[geo auto 300 200 | poly 0,0 12,0 12,12.042 | rt 12,0 0,0 12,12.042 | side 12,0 0,0 12 cm | side 12,12.042 12,0 √145 cm | tag 0,0 sw A | tag 12,0 se B | tag 12,12.042 ne G]]",
+         "c": "Triangle $ABG$ drawn flat, with its right angle at $B$."
+        },
+        {
+         "w": "$AG = \\sqrt{12^2 + 145}$",
+         "r": "Use $BG^2 = 145$, not the rounded length.",
+         "m": "M1",
+         "rules": [
+          [
+           "Pythagorean theorem",
+           "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+           "the legs are $AB = 12$ and $BG = \\sqrt{145}$"
+          ]
+         ],
+         "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
+        },
+        {
+         "w": "$AG = 17$ cm",
+         "r": "Take the square root of $289$.",
+         "m": "A1"
+        },
+        {
+         "k": "The three edges give the same thing at once: $\\sqrt{12^2 + 9^2 + 8^2} = \\sqrt{289} = 17$."
+        }
+       ],
+       "ans": "$BG = 12.0$ cm, $AG = 17$ cm"
+      },
+      {
+       "label": "c",
+       "marks": 2,
+       "text": "Find the area of triangle $ABG$.",
+       "sol": [
+        {
+         "p": "The right angle at $B$ makes $AB$ a base and $BG$ its height."
+        },
+        {
+         "w": "$\\dfrac12 \\times 12 \\times \\sqrt{145}$",
+         "r": "Substitute the two legs.",
+         "m": "M1",
+         "rules": [
+          [
+           "Area of a triangle",
+           "$A = \\dfrac12 bh$",
+           "$b = 12$, $h = \\sqrt{145}$"
+          ]
+         ],
+         "y": "A triangle is half of a rectangle with the same base and height."
+        },
+        {
+         "w": "$72.2$ cm$^2$",
+         "r": "Work out the value.",
+         "m": "A1"
+        },
+        {
+         "k": "The legs are both close to $12$, and half of $12 \\times 12$ is $72$."
+        }
+       ],
+       "ans": "$72.2$ cm$^2$"
+      }
+     ],
+     "marks": 7
     }
    ],
    "calc": true,

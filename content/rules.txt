@@ -34,6 +34,7 @@ Midpoint in three dimensions | $M = \left(\dfrac{x_1 + x_2}{2}, \dfrac{y_1 + y_2
 Cone surface area | $S = \pi r^2 + \pi r l$, where $l$ is the slant height | The curved part opens into a sector with radius $l$ and arc $2\pi r$, and its area is $\pi r l$.
 Sphere surface area | $S = 4\pi r^2$ | It is the same as the area of four circles with the radius of the sphere.
 Angle between a line and a plane | the angle between the line and its projection (its shadow straight below) on the plane | Of all the angles between the line and lines of the plane, this one is the smallest.
+Line perpendicular to a plane | a line perpendicular to a plane makes a right angle with every line of the plane that it meets | It leans toward no direction in the plane, so no line there can be closer to it than another.
 Parallelogram test | if both pairs of opposite sides are parallel, the shape is a parallelogram | This is what the word parallelogram means: a four-sided shape whose opposite sides run the same way.
 Rectangle test | a parallelogram with one right angle is a rectangle | Opposite angles of a parallelogram are equal and neighbors add to $180^\circ$, so all four become $90^\circ$.
 Points on one line | equal slopes through a shared point put all the points on one line | Leaving the shared point with the same steepness, both pieces follow the same path.
@@ -222,6 +223,8 @@ Angle sum of a triangle | $A + B + C = 180^\circ$ | A line through one corner, p
 Alternate angles | a line crossing two parallel lines makes equal alternate angles | A straight line meets two parallels at the same slant, so the angles on opposite sides of it match.
 Isosceles triangle altitude | the altitude to the base bisects the base and the top angle | The altitude makes two right triangles with equal hypotenuses and a shared leg, so the two halves are congruent.
 Rhombus diagonals | the diagonals of a rhombus bisect each other at right angles | All four sides are equal, so each diagonal is a line of symmetry of the rhombus.
+Kite diagonals | the diagonals of a kite meet at right angles, and the one through the equal sides' corners bisects the other and its own two angles | A kite folds onto itself along that diagonal, so the two halves match.
+Angle in a semicircle | if $AB$ is a diameter and $C$ is on the circle, then angle $ACB = 90^\circ$ | The radius to $C$ makes two isosceles triangles. The angle at $C$ equals the sum of the angles at $A$ and $B$, so it is half of $180^\circ$.
 Central angle of a regular polygon | central angle $= \dfrac{360^\circ}{n}$ | The $n$ equal triangles meet at the center, and together their angles there make one full turn.
 Area of a triangle | $A = \dfrac12 bh$ | A triangle is half of a rectangle with the same base and height.
 Altitude to the hypotenuse | $h^2 = pq$, where $h$ is the altitude and $p$, $q$ are the two parts of the hypotenuse | The altitude makes two similar triangles, so $\dfrac{p}{h} = \dfrac{h}{q}$.
@@ -229,6 +232,7 @@ Leg and its part of the hypotenuse | $(\text{leg})^2 = (\text{hypotenuse}) \time
 Area of a regular polygon | $n$ equal triangles: $A = n \times \dfrac12 r^2 \sin\dfrac{360^\circ}{n}$, or $A = \dfrac12 \times \text{perimeter} \times \text{apothem}$ | Lines from the center to the corners cut the polygon into equal isosceles triangles. The apothem is the height of each one.
 Angle-angle similarity | two pairs of equal angles make two triangles similar | The third angles must then be equal too, so one triangle is an enlargement of the other.
 Back bearing | back bearing $=$ bearing $\pm 180^\circ$ | Turning round is half a turn, and north points the same way at both ends.
+True bearing | the angle turned clockwise from north, written with three figures; east is $090^\circ$, south $180^\circ$, west $270^\circ$ | Everyone starts from the same line and turns the same way, so one number names one direction.
 
 # Variation and rational functions
 Direct variation | $y = kx$, so $\dfrac{y}{x} = k$ | Doubling $x$ doubles $y$, so the quotient stays at the same number, $k$.
@@ -374,6 +378,7 @@ Extraneous solution | test each answer in the equation as first written, and rej
 Adding functions | $(f \pm g)(x) = f(x) \pm g(x)$ | Both functions take the same input, and then their two outputs are added or subtracted.
 Cube root graph | $y = a\sqrt[3]{x - h} + k$ has its center at $(h, k)$ | The root is $0$ when $x = h$. Every number has a cube root, so the curve runs on in both directions from that point.
 Exponential asymptote | $y = ab^x + k$ has the horizontal asymptote $y = k$ | The power $b^x$ gets as close to $0$ as you like but never reaches it, so $y$ gets close to $k$.
+Exponential with a constant | for $f(x) = ab^x + k$, the differences $f(x + 1) - f(x)$ have the constant ratio $b$ | Subtracting removes $k$ and leaves $ab^x(b - 1)$, which is an exponential function with the same base.
 Half-life | $y = a\left(\dfrac12\right)^{t/h}$, where $h$ is the half-life | The amount is halved once every $h$ units of time, and $t/h$ counts how many halvings have happened.
 Piecewise function | use the rule whose part of the domain contains the input | Each rule only describes the function on its own part, so the input decides which rule applies.
 Inverse domain and range | the domain of $f^{-1}$ is the range of $f$, and the range of $f^{-1}$ is the domain of $f$ | The inverse runs backwards, so the old outputs are the new inputs.

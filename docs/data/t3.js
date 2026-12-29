@@ -1897,39 +1897,44 @@ window.UNITS.t3={
       {
        "label": "a",
        "marks": 4,
-       "text": "Simplify $\\dfrac{x^2 + 4x}{x^2 - 3x - 28}$, with restrictions.",
+       "text": "Simplify $\\dfrac{2x^2 + 7x + 3}{x^2 - 2x - 15}$, with restrictions.",
        "sol": [
         {
-         "p": "Factor both parts and look for the shared bracket. Note the restrictions before cancelling."
+         "p": "Two trinomials may hide the same bracket. Factor both, and note the restrictions before cancelling."
         },
         {
-         "w": "$\\dfrac{x(x + 4)}{(x - 7)(x + 4)}$",
-         "r": "Factor the top and the bottom.",
+         "w": "$\\dfrac{(2x + 1)(x + 3)}{(x - 5)(x + 3)}$",
+         "r": "Factor the top by splitting $7x$ into $6x + x$, then factor the bottom.",
          "m": "M1A1",
          "rules": [
           [
            "Factoring a trinomial",
            "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
-           "$p = -7$, $q = 4$"
+           "below: $p = -5$, $q = 3$"
+          ],
+          [
+           "Factoring by grouping",
+           "$ax + ay + bx + by = (a + b)(x + y)$",
+           "above: $2x(x + 3) + 1(x + 3)$"
           ]
          ],
-         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end.\nEach pair gives the same bracket, and that bracket can then be taken out like any common factor."
         },
         {
-         "w": "$\\dfrac{x}{x - 7}$",
-         "r": "Cancel $x + 4$.",
+         "w": "$\\dfrac{2x + 1}{x - 5}$",
+         "r": "Cancel $x + 3$.",
          "m": "A1",
          "rules": [
           [
            "Cancelling a common factor",
            "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
-           "$c = x + 4$"
+           "$c = x + 3$"
           ]
          ],
          "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
         },
         {
-         "w": "$x \\ne 7, -4$",
+         "w": "$x \\ne 5, -3$",
          "r": "Use the values that make the original denominator zero.",
          "m": "A1",
          "rules": [
@@ -1942,10 +1947,10 @@ window.UNITS.t3={
          "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
         },
         {
-         "k": "At $x = 1$: the original is $\\dfrac{5}{-30}$ and the answer is $\\dfrac{1}{-6}$, which are equal."
+         "k": "At $x = 1$: the original is $\\dfrac{12}{-16}$ and the answer is $\\dfrac{3}{-4}$, which are equal."
         }
        ],
-       "ans": "$\\dfrac{x}{x-7}$, $x \\ne 7, -4$"
+       "ans": "$\\dfrac{2x + 1}{x - 5}$, $x \\ne 5, -3$"
       }
      ],
      "marks": 4
@@ -2678,6 +2683,122 @@ window.UNITS.t3={
      "marks": 4
     },
     {
+     "id": "t3-p8-f4",
+     "type": "frq",
+     "level": "On-level",
+     "title": "One-term denominators",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Simplify $\\dfrac{5}{6x} - \\dfrac{3}{8x^3}$.",
+       "sol": [
+        {
+         "p": "The denominators have different numbers and different powers. Build the LCD in two pieces: the number first, then the variable."
+        },
+        {
+         "w": "LCD $= 24x^3$",
+         "r": "Take the least common multiple of $6$ and $8$, with the higher power of $x$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Least common denominator",
+           "multiply every term by the smallest number that all the denominators divide into",
+           ""
+          ]
+         ],
+         "y": "Each denominator divides into that number, so every fraction turns into a whole amount."
+        },
+        {
+         "w": "$\\dfrac{5 \\cdot 4x^2}{24x^3} - \\dfrac{3 \\cdot 3}{24x^3}$",
+         "r": "Multiply the first fraction by $\\dfrac{4x^2}{4x^2}$ and the second by $\\dfrac33$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Equivalent fractions",
+           "$\\dfrac{a}{b} = \\dfrac{ak}{bk}$, for $k \\ne 0$",
+           ""
+          ]
+         ],
+         "y": "Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole."
+        },
+        {
+         "w": "$\\dfrac{20x^2 - 9}{24x^3}$",
+         "r": "Subtract the numerators over the shared denominator.",
+         "m": "A1",
+         "rules": [
+          [
+           "Adding fractions",
+           "$\\dfrac{a}{c} \\pm \\dfrac{b}{c} = \\dfrac{a \\pm b}{c}$",
+           "$c = 24x^3$"
+          ]
+         ],
+         "y": "The denominator names the size of the parts, so only the number of parts is added or taken away."
+        },
+        {
+         "k": "At $x = 1$: $\\dfrac56 - \\dfrac38 = \\dfrac{20 - 9}{24}$, as the answer gives."
+        }
+       ],
+       "ans": "$\\dfrac{20x^2 - 9}{24x^3}$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Simplify $\\dfrac{2}{5ab^2} + \\dfrac{1}{3a^2b}$.",
+       "sol": [
+        {
+         "p": "Neither variable part contains the other, so the LCD needs the higher power of each letter."
+        },
+        {
+         "w": "LCD $= 15a^2b^2$",
+         "r": "Use $5 \\cdot 3$, then $a^2$ and $b^2$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Least common denominator",
+           "multiply every term by the smallest number that all the denominators divide into",
+           ""
+          ]
+         ],
+         "y": "Each denominator divides into that number, so every fraction turns into a whole amount."
+        },
+        {
+         "w": "$\\dfrac{2 \\cdot 3a}{15a^2b^2} + \\dfrac{5b}{15a^2b^2}$",
+         "r": "Multiply the first fraction by $\\dfrac{3a}{3a}$ and the second by $\\dfrac{5b}{5b}$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Equivalent fractions",
+           "$\\dfrac{a}{b} = \\dfrac{ak}{bk}$, for $k \\ne 0$",
+           ""
+          ]
+         ],
+         "y": "Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole."
+        },
+        {
+         "w": "$\\dfrac{6a + 5b}{15a^2b^2}$",
+         "r": "Add the numerators.",
+         "m": "A1",
+         "rules": [
+          [
+           "Adding fractions",
+           "$\\dfrac{a}{c} \\pm \\dfrac{b}{c} = \\dfrac{a \\pm b}{c}$",
+           "$c = 15a^2b^2$"
+          ]
+         ],
+         "y": "The denominator names the size of the parts, so only the number of parts is added or taken away."
+        },
+        {
+         "k": "With $a = b = 1$: $\\dfrac25 + \\dfrac13 = \\dfrac{11}{15}$, which matches $\\dfrac{6 + 5}{15}$."
+        }
+       ],
+       "ans": "$\\dfrac{6a + 5b}{15a^2b^2}$"
+      }
+     ],
+     "marks": 6
+    },
+    {
      "id": "t3-p8-f3",
      "type": "frq",
      "level": "Advanced",
@@ -3119,6 +3240,87 @@ window.UNITS.t3={
         }
        ],
        "ans": "$\\dfrac{3x}{x+3}$, $x \\ne 0, \\pm3$"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "id": "t3-p9-f4",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Binomials inside",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 5,
+       "text": "Simplify $\\dfrac{\\dfrac{1}{x - 2} + \\dfrac{1}{x + 2}}{\\dfrac{x}{x - 2}}$, and state the restrictions.",
+       "sol": [
+        {
+         "p": "The small denominators are $x - 2$ and $x + 2$. One multiplication by both of them clears every small fraction at once."
+        },
+        {
+         "w": "Multiply the top and the bottom by $(x - 2)(x + 2)$",
+         "r": "Use the LCD of all the small fractions.",
+         "m": "M1",
+         "rules": [
+          [
+           "Least common denominator",
+           "multiply every term by the smallest number that all the denominators divide into",
+           "$(x - 2)(x + 2)$"
+          ]
+         ],
+         "y": "Each denominator divides into that number, so every fraction turns into a whole amount."
+        },
+        {
+         "w": "Top: $(x + 2) + (x - 2) = 2x$",
+         "r": "Multiply each small fraction on top and cancel.",
+         "m": "A1",
+         "rules": [
+          [
+           "Cancelling a common factor",
+           "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+           ""
+          ]
+         ],
+         "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
+        },
+        {
+         "w": "Bottom: $x(x + 2)$",
+         "r": "Do the same below. Only $x - 2$ cancels.",
+         "m": "A1"
+        },
+        {
+         "w": "$\\dfrac{2x}{x(x + 2)} = \\dfrac{2}{x + 2}$",
+         "r": "Put the two results together and cancel $x$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Cancelling a common factor",
+           "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+           "$c = x$"
+          ]
+         ],
+         "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
+        },
+        {
+         "w": "$x \\ne 0, 2, -2$",
+         "r": "Check the small denominators, and the big one, which is zero at $x = 0$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Excluded values",
+           "a denominator can never be $0$",
+           ""
+          ]
+         ],
+         "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+        },
+        {
+         "k": "At $x = 4$ the top is $\\dfrac12 + \\dfrac16 = \\dfrac23$ and the bottom is $2$, which makes $\\dfrac13$. The answer gives $\\dfrac26$."
+        }
+       ],
+       "ans": "$\\dfrac{2}{x + 2}$, $x \\ne 0, \\pm2$"
       }
      ],
      "marks": 5
@@ -4999,100 +5201,108 @@ window.UNITS.t3={
    "id": "t3-a-s-f1",
    "type": "frq",
    "level": "On-level",
-   "title": "A speed model",
-   "stem": "The speed of an object is modelled by $s(t) = \\dfrac{900}{t + 6}$ (cm/s), where $t \\ge 0$ is the time in seconds.",
+   "title": "A long print job",
+   "stem": "The time $T$ minutes that a print job takes varies inversely with the speed $r$ of the printer, in pages per minute. At $24$ pages per minute the job takes $35$ minutes.",
    "parts": [
     {
      "label": "a",
      "marks": 2,
-     "text": "Find $s(0)$ and $s(12)$.",
+     "text": "Write an equation for $T$ in terms of $r$.",
      "sol": [
       {
-       "p": "\"Find $s(0)$\" means put that time in place of $t$."
+       "p": "\"Varies inversely\" means that the product of the two quantities never changes. The given pair fixes that product."
       },
       {
-       "w": "$s(0) = \\dfrac{900}{6} = 150$",
-       "r": "Substitute $t = 0$.",
+       "w": "$k = 24 \\times 35 = 840$",
+       "r": "Multiply the given pair. Let $k$ be the constant product.",
+       "m": "M1",
+       "rules": [
+        [
+         "Inverse variation",
+         "$y = \\dfrac{k}{x}$, so $xy = k$",
+         "$x = r = 24$, $y = T = 35$"
+        ]
+       ],
+       "y": "Doubling $x$ halves $y$, so the product stays at the same number, $k$."
+      },
+      {
+       "w": "$T = \\dfrac{840}{r}$",
+       "r": "Write the equation with this constant.",
        "m": "A1"
       },
       {
-       "w": "$s(12) = \\dfrac{900}{18} = 50$",
-       "r": "Substitute $t = 12$.",
-       "m": "A1"
-      },
-      {
-       "k": "A later time gives a smaller speed, as the denominator has grown."
+       "k": "$k$ has a meaning: pages per minute times minutes gives $840$ pages, the size of the job."
       }
      ],
-     "ans": "$150$ and $50$"
+     "ans": "$T = \\dfrac{840}{r}$"
     },
     {
      "label": "b",
      "marks": 2,
-     "text": "When is the speed $60$ cm/s?",
+     "text": "The job must be finished in $20$ minutes or less. Find the slowest speed that is good enough.",
      "sol": [
       {
-       "p": "Now the speed is known and the time is wanted, so set the model equal to $60$."
+       "p": "Less time needs more speed, so the slowest speed belongs to the longest time allowed."
       },
       {
-       "w": "$60(t + 6) = 900$",
-       "r": "Multiply both sides by $t + 6$.",
-       "m": "M1",
+       "w": "$\\dfrac{840}{r} = 20$",
+       "r": "Set the time equal to its limit.",
+       "m": "M1"
+      },
+      {
+       "w": "$r = \\dfrac{840}{20} = 42$",
+       "r": "Multiply both sides by $r$, then divide by $20$.",
+       "m": "A1",
        "rules": [
         [
-         "Cross multiplication",
-         "if $\\dfrac ab = \\dfrac cd$, then $ad = bc$",
-         "$\\dfrac{60}{1} = \\dfrac{900}{t + 6}$"
+         "Inverse variation",
+         "$y = \\dfrac{k}{x}$, so $xy = k$",
+         "$T = 20$, $k = 840$"
         ]
        ],
-       "y": "Multiply both sides by $bd$ and each denominator cancels."
+       "y": "Doubling $x$ halves $y$, so the product stays at the same number, $k$."
       },
       {
-       "w": "$t = 9$",
-       "r": "Divide both sides by $60$, then subtract $6$.",
-       "m": "A1"
+       "f": "[[plot -4 70 -8 100 | fn 840/x ; 10 60 | guide 0,20 42,20 | guide 42,0 42,20 | pt 42,20 ne (42, 20) | pt 24,35 ne (24, 35) | step 10 20 | xl speed r (pages per min) | yl T (min)]]",
+       "c": "To the right of $42$ the curve is below $20$ minutes."
       },
       {
-       "f": "[[plot 0 30 0 180 | fn 900/(x+6) | pt 0,150 ne (0, 150) | pt 9,60 ne (9, 60) | pt 12,50 ne (12, 50) | xl time t (s) | yl speed (cm/s)]]",
-       "c": ""
-      },
-      {
-       "k": "Run it forwards: after $9$ seconds the model gives $\\dfrac{900}{15} = 60$."
+       "k": "A little faster, $r = 50$, takes $16.8$ minutes, and a little slower, $r = 40$, takes $21$."
       }
      ],
-     "ans": "$t = 9$ s"
+     "ans": "$42$ pages per minute"
     },
     {
      "label": "c",
      "marks": 2,
-     "text": "State the domain and range in this context.",
+     "text": "The printer can run at any speed from $10$ to $60$ pages per minute. State the range of possible times.",
      "sol": [
       {
-       "p": "In context the time cannot be negative. See what that does to the speed."
+       "p": "The curve only falls, so the two ends of the domain give the two ends of the range."
       },
       {
-       "w": "Domain $t \\ge 0$",
-       "r": "Time starts at zero.",
+       "w": "$T(10) = 84$ and $T(60) = 14$",
+       "r": "Substitute both end speeds.",
+       "m": "M1",
+       "rules": [
+        [
+         "Domain and range",
+         "domain: all the inputs ($x$-values); range: all the outputs ($y$-values)",
+         "the domain is $10 \\le r \\le 60$"
+        ]
+       ],
+       "y": "The domain is read along the horizontal axis and the range along the vertical one."
+      },
+      {
+       "w": "$14 \\le T \\le 84$",
+       "r": "Write the smaller time first.",
        "m": "A1"
       },
       {
-       "w": "Range $0 < s \\le 150$",
-       "r": "The speed starts at $150$ and falls towards $0$ without reaching it.",
-       "m": "A1",
-       "rules": [
-        [
-         "Reciprocal function",
-         "$y = \\dfrac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$",
-         "$a = 900$, $h = -6$, $k = 0$"
-        ]
-       ],
-       "y": "At $x = h$ the denominator is $0$. Far from $h$ the fraction gets close to $0$, which leaves $k$."
-      },
-      {
-       "k": "At $t = 894$ the speed is $1$ cm/s, small but not zero."
+       "k": "Six times the speed takes a sixth of the time, and $84 \\div 6 = 14$."
       }
      ],
-     "ans": "$t \\ge 0$; $0 < s \\le 150$"
+     "ans": "$14 \\le T \\le 84$ minutes"
     }
    ],
    "marks": 6,

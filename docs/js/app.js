@@ -6,6 +6,7 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', 
 /* ---------- courses: the class to enter, and the units its placement test expects ---------- */
 // "only" keeps the skills that one class needs from a unit that several classes share.
 // "borrowed" is a unit from another class's course, taken for one or two skills: it gets this number here and no unit set.
+// "whole" lists units that a course with "only" shows complete, so their saved tests keep the usual key.
 // Grade 7 units (g) are shared by Math 7 Regular and Accelerated; these pages are taught in Regular only.
 const REGULAR_ONLY = {g3: [6], g6: [6, 7]};
 const G7 = [['g1', 'Integers'], ['g2', 'Rational Numbers'], ['g3', 'Expressions and Equations'], ['g4', 'Inequalities'], ['g5', 'Ratios and Proportions'],
@@ -44,7 +45,9 @@ const COURSES = {
   'ib-maa-sl': {name: 'IB MAA SL', based: 'Math 10 Regular', units: ['t1', 't2', 't3', 't4', 't5', 't6', 't7', 't8'], first: 9,
     later: []},
   'ap-statistics': {name: 'AP Statistics', based: 'Statistics & Data Science', units: ['s1', 's2', 's3', 's4', 's5', 's6'], first: 7, later: []},
-  'ap-calculus': {name: 'AP Calculus AB or BC', based: 'AP Precalculus', units: ['p1', 'p2', 'p3', 'p4'], first: 5, later: []},
+  'ap-calculus': {name: 'AP Calculus AB or BC', based: 'AP Precalculus', units: ['p1', 'p2', 'p3', 'p4', 't1', 't2'], first: 7,
+    only: (p, unit) => unit === 't1' ? p.n === 11 : unit === 't2' ? p.n === 5 : true, borrowed: {t1: 5, t2: 6}, whole: ['p1', 'p2', 'p3', 'p4', 'z0'],
+    note: 'Units 5 and 6 have one skill each. They come from Math 10 Regular: factoring cubes and simplifying radicals are both used for limits.', later: []},
 };
 // Unit 0 is one set of pages; each course sees the ones it needs. Pages 3, 19 and 20 are the three versions of final-answer accuracy.
 const without = (...out) => [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18].filter(n => !out.includes(n));
@@ -87,7 +90,7 @@ function view(c, id) {
     const only = id === 'z0' ? p => UNIT0[c].includes(p.n) : COURSES[c].only || (() => true), u = window.UNITS[id], no = COURSES[c].borrowed?.[id];
     const pages = u.pages.filter(p => only(p, id)).map((p, i) => ({...p, no: i + 1})), has = new Set(pages.map(p => p.n));
     const keep = L => L.filter(q => q.pages.every(n => has.has(n)));
-    return {...u, pages, no: no || COURSES[c].renumber?.[id] || u.no, set: no ? [] : keep(u.set), setb: no ? undefined : u.setb && keep(u.setb), sp: 'set', key: COURSES[c].only ? `${id}@${COURSES[c].like || c}` : id};
+    return {...u, pages, no: no || COURSES[c].renumber?.[id] || u.no, set: no ? [] : keep(u.set), setb: no ? undefined : u.setb && keep(u.setb), sp: 'set', key: COURSES[c].only && !COURSES[c].whole?.includes(id) ? `${id}@${COURSES[c].like || c}` : id};
   })();
 }
 // The course and unit being shown, its pages by number, and its test length (one minute a mark).
@@ -354,7 +357,7 @@ function lesson(n) {
     b.k === 'text' ? `${b.h ? `<h2>${inline(b.h)}</h2>` : ''}${html(b.t, p)}` :
     b.k === 'trap' ? `<aside class="trap"><h3>${inline(b.h)}</h3>${html(b.t, p)}</aside>` :
     `<section class="ex"><h3>Example ${++ex}: ${inline(b.h)}</h3><div class="stem">${html(b.t, p)}</div>${steps(b.sol)}${b.ans ? `<p class="ans">${inline(b.ans)}</p>` : ''}</section>`).join('')}</div>
-  <div class="go"><p><b>Practice this skill</b><br><span class="muted">${m} quick multiple choice questions, then 3 written questions: Basic, On-level and Advanced.</span></p><a class="btn primary" href="${to(U, `p${n}-practice`)}">Start practice</a></div>
+  <div class="go"><p><b>Practice this skill</b><br><span class="muted">${m} quick multiple choice questions, then ${p.qs.length - m} written questions: Basic, On-level and Advanced.</span></p><a class="btn primary" href="${to(U, `p${n}-practice`)}">Start practice</a></div>
   <nav class="nav2" aria-label="Pages">${pv ? `<a class="btn" href="${to(U, 'p' + pv.n)}">← ${inline(pv.title)}</a>` : '<span></span>'}${nx ? `<a class="btn" href="${to(U, 'p' + nx.n)}">${inline(nx.title)} →</a>` : U.set.length ? `<a class="btn" href="${to(U, 'set')}">${U.setb ? 'Test A' : `Unit ${unitNo(U)} set`} →</a>` : '<span></span>'}</nav></div>`;
   typeset(pane);
   pane.querySelectorAll('.dg').forEach(e => {

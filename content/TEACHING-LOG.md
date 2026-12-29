@@ -134,3 +134,4 @@ Rule: no question may rely on another. Every question stem on the site was read,
 | 2026-12-28 | Unit 8 Geometry and 3D Trigonometry (Math 9 Accelerated) | 161 | 14 skills and Tests A and B; graphs drawn with equal scales so circles are round |
 | 2026-12-28 | Tables and figures printed as plain text (r7-r9, t7, u5, u6) | 0 | tools/build.py now keeps each table and figure in its own paragraph; 74 places fixed |
 | 2026-12-28 | Math 10 Accelerated Unit 6: graph of six functions split into two skills | 19 | Skill 6 is now sine, cosine and tangent; skill 13 (shown seventh) is secant, cosecant and cotangent; new questions fill both skills and Tests A and B |
+| 2026-12-29 | More question types in Math 10 Regular Units 1 to 4 and AP Precalculus Units 1 and 2 | 28 | 24 added and 4 replaced; 3 skills are now without a calculator; `segd` draws a dashed piece of a graph; AP Calculus also shows two Math 10 Regular skills |

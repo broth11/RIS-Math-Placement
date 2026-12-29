@@ -319,6 +319,39 @@ The function $f$ is exponential with $f(2) = 12$ and $f(5) = 96$.
 ~check The curve bends upward, so it lies under the joining segment.
 = The line $y = 28x - 44$ is larger at $x = 3$
 ?? 28*2-44==12 and 28*5-44==96 and 28*3-44==40 and 3*2**3==24
+@@frq On-level | Exponential with a constant added
+The table gives values of $f(x) = ab^x + k$, where $a$, $b$ and $k$ are constants.
+
+$\begin{array}{c|cccc} x & 0 & 1 & 2 & 3 \\ \hline f(x) & 9 & 13 & 25 & 61 \end{array}$
+
+(a) [2] Show that the outputs do not have a constant ratio.
+~plan Divide each output by the one before it. Two different answers are enough.
+>> $\dfrac{13}{9} \approx 1.44$ and $\dfrac{25}{13} \approx 1.92$ || Divide neighboring outputs. || M1
+>> The ratios differ, so $f$ is not of the form $ab^x$ || Compare the ratios and conclude. || R1
+~rule Linear and exponential change
+~check The last ratio, $\dfrac{61}{25} = 2.44$, is different again.
+= $\dfrac{13}{9} \ne \dfrac{25}{13}$
+?? R(13,9)!=R(25,13)
+(b) [4] Find $a$, $b$ and $k$.
+~plan The constant $k$ is in every output, so it disappears when neighbors are subtracted. Work with the differences.
+>> $13 - 9 = 4$, $25 - 13 = 12$ and $61 - 25 = 36$ || Subtract neighboring outputs. || M1
+>> $b = \dfrac{12}{4} = \dfrac{36}{12} = 3$ || Divide neighboring differences. || A1
+~rule Exponential with a constant | the differences are $4, 12, 36$
+>> $a(3 - 1) = 4$, so $a = 2$ || Use $f(1) - f(0) = ab - a$. || A1
+>> $k = 9 - 2 = 7$ || Use $f(0) = a + k = 9$. || A1
+>> [[plot -3 4 -5 66 | fn 2*3^x+7 ; -3 3.1 | ha 7 | dots 0,9 1,13 2,25 3,61 | step 1 10]] || The graph of $2(3)^x + 7$ goes through every point and levels off at $y = 7$ on the left.
+~check The last column fits: $2(3)^3 + 7 = 54 + 7 = 61$.
+= $a = 2$, $b = 3$, $k = 7$
+?? [2*3**v+7 for v in range(4)]==[9,13,25,61]
+(c) [2] Explain why $f(x) - 7$ has a constant ratio although $f(x)$ does not.
+~plan Write both functions side by side and see what one step in $x$ multiplies.
+>> $f(x) - 7 = 2(3)^x$, so each step multiplies it by $3$ || Subtract the constant. || M1
+~rule Exponential function | $a = 2$, $b = 3$
+>> In $f$ only the part $2(3)^x$ is multiplied by $3$. The $7$ stays the same, so the total is not multiplied by $3$ || Look at what happens to each part. || R1
+~check The outputs less $7$ are $2, 6, 18, 54$, and each is $3$ times the last.
+= One step triples $2(3)^x$ but leaves the $7$ unchanged
+?? [w-7 for w in [9,13,25,61]]==[2,6,18,54]
+
 @@page 3 | Exponential functions | 2.3 | | Exponential functions | NC
 Describe the growth or decay, the concavity and the end behavior of exponential functions.
 @@mcq Key idea
@@ -799,6 +832,64 @@ A cold drink is left in a room. Its temperature, in degrees Celsius, after $t$ m
 ~check The rise in the first ten minutes is larger than in the next ten.
 = Concave down: it warms ever more slowly
 ?? (27-22*0.94**10)-5>(27-22*0.94**20)-(27-22*0.94**10)
+@@frq On-level | Continuous growth rate
+The mass of algae in a pond is modeled by $M(t) = 3.2e^{rt}$ kilograms, where $t$ is in weeks and $r$ is the continuous growth rate. After $4$ weeks the mass is $5.1$ kg.
+(a) [3] Find the value of $r$, to three decimal places.
+~plan The starting value is already in the model. One more reading leaves $r$ as the only unknown.
+>> $3.2e^{4r} = 5.1$ || Substitute $t = 4$ and $M = 5.1$. || M1
+~rule Continuous growth base | $a = 3.2$, and $k$ is the rate $r$
+# Method 1: Graph
+>> Graph $y = 3.2e^{4x}$ and $y = 5.1$ || Enter both sides, with $x$ in place of $r$. || M1
+>> $r = 0.117$ || Use G-Solv INTSECT and read $x = 0.1165\ldots$ || A1
+~rule Intersections
+# Method 2: Logarithm
+>> $4r = \ln\left(\dfrac{5.1}{3.2}\right)$ || Divide by $3.2$, then take the natural logarithm of both sides. || M1
+~rule Logarithm undoes exponential | $b = e$
+>> $r = 0.117$ || Divide by $4$ and round $0.1165\ldots$ || A1
+# Then
+>> [[plot -1 9 -1 10 | fn 3.2*2.71828^(0.11652x) ; 0 8.5 | pt 0,3.2 nw (0, 3.2) | pt 4,5.1 nw (4, 5.1) | xl t (weeks) | yl M (kg)]] || The model passes through both readings.
+~check $3.2e^{4(0.117)} = 3.2e^{0.468}$, which is about $5.11$ kg.
+= $r = 0.117$
+?? near(log(R(51,32))/4,0.1165,0.0001)
+(b) [2] By what percent does the mass grow each week?
+~plan $r$ is not the weekly percent. Turn $e^r$ into a multiplier for one week.
+>> $e^{0.1165\ldots} = 1.1235\ldots$ || Find the factor for one step of $t$. || M1
+~rule Continuous growth base | one week multiplies the mass by $e^r$
+>> About $12.4\%$ || Subtract $1$ and write the rest as a percent. || A1
+~rule Exponential growth
+~check Four weeks at this factor give $1.1236^4 \approx 1.594$, and $\dfrac{5.1}{3.2} \approx 1.594$.
+= About $12.4\%$ each week
+?? near(R(51,32)**R(1,4),1.1236,0.0001)
+@@frq Advanced | Beyond the readings
+A film club had $340$ members $2$ months after it opened and $460$ members $5$ months after it opened.
+(a) [2] Find the average rate of change in the number of members from month $2$ to month $5$, with units.
+~plan Two readings give one rate: the change in members over the change in time.
+>> $\dfrac{460 - 340}{5 - 2}$ || Put the readings into the formula. || M1
+~rule Average rate of change | $p = 2$, $q = 5$
+>> $40$ members per month || Divide $120$ by $3$ and give the units. || A1
+~check Three months at $40$ a month add the $120$ members.
+= $40$ members per month
+?? (460-340)/3==40
+(b) [2] Use this rate to estimate the number of members after $8$ months.
+~plan Start at the later reading and let the same rate carry on.
+>> $460 + 40(8 - 5)$ || Add three more months at $40$ members a month. || M1
+~rule Point-slope form | $m = 40$, from the point $(5, 460)$
+>> $580$ members || Work out the value. || A1
+~check From the first reading it is $6$ months: $340 + 240 = 580$.
+= $580$ members
+?? 460+40*3==580
+(c) [3] The members are in fact modeled by an exponential function $N(t) = ab^t$ through both readings. Without finding $a$ and $b$, find $N(8)$ and say why the estimate in (b) is too low.
+~plan The inputs $2$, $5$ and $8$ are equally spaced, so an exponential function multiplies by the same factor each time.
+>> $\dfrac{460}{340} = 1.3529\ldots$ || Find the factor for $3$ months. || M1
+~rule Linear and exponential change | the factor for a step of $3$ is $\dfrac{460}{340}$
+>> $N(8) = 460 \times 1.3529\ldots \approx 622$ members || Multiply by the same factor again. || A1
+>> The model is concave up, so its rate after month $5$ is greater than $40$ members per month || Compare the later rate with the average rate on $[2, 5]$. || R1
+~rule Exponential concavity | $a > 0$
+>> [[plot -1 10 -50 750 | fn 340*1.3529^((x-2)/3) ; 0 9 | segd 2,340 8,580 | pt 2,340 nw (2, 340) | pt 5,460 nw (5, 460) | pt 8,580 se (8, 580) | pt 8,622.35 nw (8, 622) | step 1 100 | xl t (months) | yl members]] || The dashed line leaves the curve after month $5$.
+~check The model gains $162$ members in the last three months, which is more than the $120$ of the straight line.
+= About $622$; the model is concave up, so growth speeds up after month $5$
+?? near(R(460*460,340),622.35)
+
 @@page 6 | Validating competing models | 2.6 | | Modeling | C
 Use residuals and residual plots to decide which model fits, and whether a prediction is too high or too low.
 @@mcq Key idea

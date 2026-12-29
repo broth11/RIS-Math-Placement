@@ -1235,6 +1235,126 @@ window.UNITS.p2={
      "marks": 5
     },
     {
+     "id": "p2-p2-f5",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Exponential with a constant added",
+     "stem": "The table gives values of $f(x) = ab^x + k$, where $a$, $b$ and $k$ are constants.\n\n$\\begin{array}{c|cccc} x & 0 & 1 & 2 & 3 \\\\ \\hline f(x) & 9 & 13 & 25 & 61 \\end{array}$",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Show that the outputs do not have a constant ratio.",
+       "sol": [
+        {
+         "p": "Divide each output by the one before it. Two different answers are enough."
+        },
+        {
+         "w": "$\\dfrac{13}{9} \\approx 1.44$ and $\\dfrac{25}{13} \\approx 1.92$",
+         "r": "Divide neighboring outputs.",
+         "m": "M1"
+        },
+        {
+         "w": "The ratios differ, so $f$ is not of the form $ab^x$",
+         "r": "Compare the ratios and conclude.",
+         "m": "R1",
+         "rules": [
+          [
+           "Linear and exponential change",
+           "over equal input steps a linear function adds a fixed amount and an exponential function multiplies by a fixed factor",
+           ""
+          ]
+         ],
+         "y": "A constant slope adds the same rise each time, while $ab^x$ picks up one more factor of $b$ each time."
+        },
+        {
+         "k": "The last ratio, $\\dfrac{61}{25} = 2.44$, is different again."
+        }
+       ],
+       "ans": "$\\dfrac{13}{9} \\ne \\dfrac{25}{13}$"
+      },
+      {
+       "label": "b",
+       "marks": 4,
+       "text": "Find $a$, $b$ and $k$.",
+       "sol": [
+        {
+         "p": "The constant $k$ is in every output, so it disappears when neighbors are subtracted. Work with the differences."
+        },
+        {
+         "w": "$13 - 9 = 4$, $25 - 13 = 12$ and $61 - 25 = 36$",
+         "r": "Subtract neighboring outputs.",
+         "m": "M1"
+        },
+        {
+         "w": "$b = \\dfrac{12}{4} = \\dfrac{36}{12} = 3$",
+         "r": "Divide neighboring differences.",
+         "m": "A1",
+         "rules": [
+          [
+           "Exponential with a constant",
+           "for $f(x) = ab^x + k$, the differences $f(x + 1) - f(x)$ have the constant ratio $b$",
+           "the differences are $4, 12, 36$"
+          ]
+         ],
+         "y": "Subtracting removes $k$ and leaves $ab^x(b - 1)$, which is an exponential function with the same base."
+        },
+        {
+         "w": "$a(3 - 1) = 4$, so $a = 2$",
+         "r": "Use $f(1) - f(0) = ab - a$.",
+         "m": "A1"
+        },
+        {
+         "w": "$k = 9 - 2 = 7$",
+         "r": "Use $f(0) = a + k = 9$.",
+         "m": "A1"
+        },
+        {
+         "f": "[[plot -3 4 -5 66 | fn 2*3^x+7 ; -3 3.1 | ha 7 | dots 0,9 1,13 2,25 3,61 | step 1 10]]",
+         "c": "The graph of $2(3)^x + 7$ goes through every point and levels off at $y = 7$ on the left."
+        },
+        {
+         "k": "The last column fits: $2(3)^3 + 7 = 54 + 7 = 61$."
+        }
+       ],
+       "ans": "$a = 2$, $b = 3$, $k = 7$"
+      },
+      {
+       "label": "c",
+       "marks": 2,
+       "text": "Explain why $f(x) - 7$ has a constant ratio although $f(x)$ does not.",
+       "sol": [
+        {
+         "p": "Write both functions side by side and see what one step in $x$ multiplies."
+        },
+        {
+         "w": "$f(x) - 7 = 2(3)^x$, so each step multiplies it by $3$",
+         "r": "Subtract the constant.",
+         "m": "M1",
+         "rules": [
+          [
+           "Exponential function",
+           "$y = ab^x$, where $a$ is the value at $x = 0$ and $b$ is the multiplier",
+           "$a = 2$, $b = 3$"
+          ]
+         ],
+         "y": "Each step of $1$ in $x$ multiplies $y$ by $b$ once more, and $b^0 = 1$ leaves $a$ at the start."
+        },
+        {
+         "w": "In $f$ only the part $2(3)^x$ is multiplied by $3$. The $7$ stays the same, so the total is not multiplied by $3$",
+         "r": "Look at what happens to each part.",
+         "m": "R1"
+        },
+        {
+         "k": "The outputs less $7$ are $2, 6, 18, 54$, and each is $3$ times the last."
+        }
+       ],
+       "ans": "One step triples $2(3)^x$ but leaves the $7$ unchanged"
+      }
+     ],
+     "marks": 8
+    },
+    {
      "id": "p2-p2-f4",
      "type": "frq",
      "level": "Advanced",
@@ -3262,6 +3382,132 @@ window.UNITS.p2={
      "marks": 6
     },
     {
+     "id": "p2-p5-f5",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Continuous growth rate",
+     "stem": "The mass of algae in a pond is modeled by $M(t) = 3.2e^{rt}$ kilograms, where $t$ is in weeks and $r$ is the continuous growth rate. After $4$ weeks the mass is $5.1$ kg.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Find the value of $r$, to three decimal places.",
+       "sol": [
+        {
+         "p": "The starting value is already in the model. One more reading leaves $r$ as the only unknown."
+        },
+        {
+         "w": "$3.2e^{4r} = 5.1$",
+         "r": "Substitute $t = 4$ and $M = 5.1$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Continuous growth base",
+           "$y = ae^{kt}$, with $k > 0$ for growth and $k < 0$ for decay",
+           "$a = 3.2$, and $k$ is the rate $r$"
+          ]
+         ],
+         "y": "$e^{kt} = (e^k)^t$, so $e^k$ is the multiplier for one unit of time."
+        },
+        {
+         "h": "Method 1: Graph"
+        },
+        {
+         "w": "Graph $y = 3.2e^{4x}$ and $y = 5.1$",
+         "r": "Enter both sides, with $x$ in place of $r$.",
+         "m": "M1"
+        },
+        {
+         "w": "$r = 0.117$",
+         "r": "Use G-Solv INTSECT and read $x = 0.1165\\ldots$",
+         "m": "A1",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           ""
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
+        },
+        {
+         "h": "Method 2: Logarithm"
+        },
+        {
+         "w": "$4r = \\ln\\left(\\dfrac{5.1}{3.2}\\right)$",
+         "r": "Divide by $3.2$, then take the natural logarithm of both sides.",
+         "m": "M1",
+         "rules": [
+          [
+           "Logarithm undoes exponential",
+           "$\\log_b(b^x) = x$ and $b^{\\log_b x} = x$ for $x > 0$",
+           "$b = e$"
+          ]
+         ],
+         "y": "The two functions are inverses, so each cancels the other."
+        },
+        {
+         "w": "$r = 0.117$",
+         "r": "Divide by $4$ and round $0.1165\\ldots$",
+         "m": "A1"
+        },
+        {
+         "h": "Then"
+        },
+        {
+         "f": "[[plot -1 9 -1 10 | fn 3.2*2.71828^(0.11652x) ; 0 8.5 | pt 0,3.2 nw (0, 3.2) | pt 4,5.1 nw (4, 5.1) | xl t (weeks) | yl M (kg)]]",
+         "c": "The model passes through both readings."
+        },
+        {
+         "k": "$3.2e^{4(0.117)} = 3.2e^{0.468}$, which is about $5.11$ kg."
+        }
+       ],
+       "ans": "$r = 0.117$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "By what percent does the mass grow each week?",
+       "sol": [
+        {
+         "p": "$r$ is not the weekly percent. Turn $e^r$ into a multiplier for one week."
+        },
+        {
+         "w": "$e^{0.1165\\ldots} = 1.1235\\ldots$",
+         "r": "Find the factor for one step of $t$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Continuous growth base",
+           "$y = ae^{kt}$, with $k > 0$ for growth and $k < 0$ for decay",
+           "one week multiplies the mass by $e^r$"
+          ]
+         ],
+         "y": "$e^{kt} = (e^k)^t$, so $e^k$ is the multiplier for one unit of time."
+        },
+        {
+         "w": "About $12.4\\%$",
+         "r": "Subtract $1$ and write the rest as a percent.",
+         "m": "A1",
+         "rules": [
+          [
+           "Exponential growth",
+           "$y = a(1 + r)^t$, where $r$ is the rate as a decimal",
+           ""
+          ]
+         ],
+         "y": "Keeping $100\\%$ and adding the rate multiplies the amount by $1 + r$ in every period."
+        },
+        {
+         "k": "Four weeks at this factor give $1.1236^4 \\approx 1.594$, and $\\dfrac{5.1}{3.2} \\approx 1.594$."
+        }
+       ],
+       "ans": "About $12.4\\%$ each week"
+      }
+     ],
+     "marks": 5
+    },
+    {
      "id": "p2-p5-f4",
      "type": "frq",
      "level": "Advanced",
@@ -3372,6 +3618,129 @@ window.UNITS.p2={
         }
        ],
        "ans": "Concave down: it warms ever more slowly"
+      }
+     ],
+     "marks": 7
+    },
+    {
+     "id": "p2-p5-f6",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Beyond the readings",
+     "stem": "A film club had $340$ members $2$ months after it opened and $460$ members $5$ months after it opened.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Find the average rate of change in the number of members from month $2$ to month $5$, with units.",
+       "sol": [
+        {
+         "p": "Two readings give one rate: the change in members over the change in time."
+        },
+        {
+         "w": "$\\dfrac{460 - 340}{5 - 2}$",
+         "r": "Put the readings into the formula.",
+         "m": "M1",
+         "rules": [
+          [
+           "Average rate of change",
+           "from $x = p$ to $x = q$: $\\dfrac{f(q) - f(p)}{q - p}$",
+           "$p = 2$, $q = 5$"
+          ]
+         ],
+         "y": "It is the slope of the straight line that joins the two points of the graph."
+        },
+        {
+         "w": "$40$ members per month",
+         "r": "Divide $120$ by $3$ and give the units.",
+         "m": "A1"
+        },
+        {
+         "k": "Three months at $40$ a month add the $120$ members."
+        }
+       ],
+       "ans": "$40$ members per month"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Use this rate to estimate the number of members after $8$ months.",
+       "sol": [
+        {
+         "p": "Start at the later reading and let the same rate carry on."
+        },
+        {
+         "w": "$460 + 40(8 - 5)$",
+         "r": "Add three more months at $40$ members a month.",
+         "m": "M1",
+         "rules": [
+          [
+           "Point-slope form",
+           "$y - y_1 = m(x - x_1)$",
+           "$m = 40$, from the point $(5, 460)$"
+          ]
+         ],
+         "y": "The slope from $(x_1, y_1)$ to any point $(x, y)$ on the line is $\\dfrac{y - y_1}{x - x_1} = m$. Multiply across."
+        },
+        {
+         "w": "$580$ members",
+         "r": "Work out the value.",
+         "m": "A1"
+        },
+        {
+         "k": "From the first reading it is $6$ months: $340 + 240 = 580$."
+        }
+       ],
+       "ans": "$580$ members"
+      },
+      {
+       "label": "c",
+       "marks": 3,
+       "text": "The members are in fact modeled by an exponential function $N(t) = ab^t$ through both readings. Without finding $a$ and $b$, find $N(8)$ and say why the estimate in (b) is too low.",
+       "sol": [
+        {
+         "p": "The inputs $2$, $5$ and $8$ are equally spaced, so an exponential function multiplies by the same factor each time."
+        },
+        {
+         "w": "$\\dfrac{460}{340} = 1.3529\\ldots$",
+         "r": "Find the factor for $3$ months.",
+         "m": "M1",
+         "rules": [
+          [
+           "Linear and exponential change",
+           "over equal input steps a linear function adds a fixed amount and an exponential function multiplies by a fixed factor",
+           "the factor for a step of $3$ is $\\dfrac{460}{340}$"
+          ]
+         ],
+         "y": "A constant slope adds the same rise each time, while $ab^x$ picks up one more factor of $b$ each time."
+        },
+        {
+         "w": "$N(8) = 460 \\times 1.3529\\ldots \\approx 622$ members",
+         "r": "Multiply by the same factor again.",
+         "m": "A1"
+        },
+        {
+         "w": "The model is concave up, so its rate after month $5$ is greater than $40$ members per month",
+         "r": "Compare the later rate with the average rate on $[2, 5]$.",
+         "m": "R1",
+         "rules": [
+          [
+           "Exponential concavity",
+           "$ab^x$ with $b > 0$, $b \\ne 1$ is concave up if $a > 0$ and concave down if $a < 0$",
+           "$a > 0$"
+          ]
+         ],
+         "y": "Its rate of change is a multiple of $b^x$ that keeps rising when $a > 0$, and a negative $a$ turns the graph over."
+        },
+        {
+         "f": "[[plot -1 10 -50 750 | fn 340*1.3529^((x-2)/3) ; 0 9 | segd 2,340 8,580 | pt 2,340 nw (2, 340) | pt 5,460 nw (5, 460) | pt 8,580 se (8, 580) | pt 8,622.35 nw (8, 622) | step 1 100 | xl t (months) | yl members]]",
+         "c": "The dashed line leaves the curve after month $5$."
+        },
+        {
+         "k": "The model gains $162$ members in the last three months, which is more than the $120$ of the straight line."
+        }
+       ],
+       "ans": "About $622$; the model is concave up, so growth speeds up after month $5$"
       }
      ],
      "marks": 7

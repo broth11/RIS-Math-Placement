@@ -76,33 +76,33 @@ Which is the inverse of $y = \dfrac{4}{x - 1}$?
 ~rule Inverse points
 ~check The original sends $3$ to $2$, and $\dfrac42 + 1 = 3$ sends $2$ back.
 ?? simplify(4/(4/x+1-1)-x)==0
-@@frq 2 | On-level | A speed model
-The speed of an object is modelled by $s(t) = \dfrac{900}{t + 6}$ (cm/s), where $t \ge 0$ is the time in seconds.
-(a) [2] Find $s(0)$ and $s(12)$.
-~plan "Find $s(0)$" means put that time in place of $t$.
->> $s(0) = \dfrac{900}{6} = 150$ || Substitute $t = 0$. || A1
->> $s(12) = \dfrac{900}{18} = 50$ || Substitute $t = 12$. || A1
-~check A later time gives a smaller speed, as the denominator has grown.
-~skip rule: this is substitution into the model
-= $150$ and $50$
-?? 900/6==150 and 900/18==50
-(b) [2] When is the speed $60$ cm/s?
-~plan Now the speed is known and the time is wanted, so set the model equal to $60$.
->> $60(t + 6) = 900$ || Multiply both sides by $t + 6$. || M1
-~rule Cross multiplication | $\dfrac{60}{1} = \dfrac{900}{t + 6}$
->> $t = 9$ || Divide both sides by $60$, then subtract $6$. || A1
->> [[plot 0 30 0 180 | fn 900/(x+6) | pt 0,150 ne (0, 150) | pt 9,60 ne (9, 60) | pt 12,50 ne (12, 50) | xl time t (s) | yl speed (cm/s)]]
-~check Run it forwards: after $9$ seconds the model gives $\dfrac{900}{15} = 60$.
-= $t = 9$ s
-?? 900/15==60
-(c) [2] State the domain and range in this context.
-~plan In context the time cannot be negative. See what that does to the speed.
->> Domain $t \ge 0$ || Time starts at zero. || A1
->> Range $0 < s \le 150$ || The speed starts at $150$ and falls towards $0$ without reaching it. || A1
-~rule Reciprocal function | $a = 900$, $h = -6$, $k = 0$
-~check At $t = 894$ the speed is $1$ cm/s, small but not zero.
-= $t \ge 0$; $0 < s \le 150$
-?? limit(900/(x+6),x,oo)==0
+@@frq 2 | On-level | A long print job
+The time $T$ minutes that a print job takes varies inversely with the speed $r$ of the printer, in pages per minute. At $24$ pages per minute the job takes $35$ minutes.
+(a) [2] Write an equation for $T$ in terms of $r$.
+~plan "Varies inversely" means that the product of the two quantities never changes. The given pair fixes that product.
+>> $k = 24 \times 35 = 840$ || Multiply the given pair. Let $k$ be the constant product. || M1
+~rule Inverse variation | $x = r = 24$, $y = T = 35$
+>> $T = \dfrac{840}{r}$ || Write the equation with this constant. || A1
+~check $k$ has a meaning: pages per minute times minutes gives $840$ pages, the size of the job.
+= $T = \dfrac{840}{r}$
+?? 24*35==840
+(b) [2] The job must be finished in $20$ minutes or less. Find the slowest speed that is good enough.
+~plan Less time needs more speed, so the slowest speed belongs to the longest time allowed.
+>> $\dfrac{840}{r} = 20$ || Set the time equal to its limit. || M1
+>> $r = \dfrac{840}{20} = 42$ || Multiply both sides by $r$, then divide by $20$. || A1
+~rule Inverse variation | $T = 20$, $k = 840$
+>> [[plot -4 70 -8 100 | fn 840/x ; 10 60 | guide 0,20 42,20 | guide 42,0 42,20 | pt 42,20 ne (42, 20) | pt 24,35 ne (24, 35) | step 10 20 | xl speed r (pages per min) | yl T (min)]] || To the right of $42$ the curve is below $20$ minutes.
+~check A little faster, $r = 50$, takes $16.8$ minutes, and a little slower, $r = 40$, takes $21$.
+= $42$ pages per minute
+?? 840/42==20
+(c) [2] The printer can run at any speed from $10$ to $60$ pages per minute. State the range of possible times.
+~plan The curve only falls, so the two ends of the domain give the two ends of the range.
+>> $T(10) = 84$ and $T(60) = 14$ || Substitute both end speeds. || M1
+~rule Domain and range | the domain is $10 \le r \le 60$
+>> $14 \le T \le 84$ || Write the smaller time first. || A1
+~check Six times the speed takes a sixth of the time, and $84 \div 6 = 14$.
+= $14 \le T \le 84$ minutes
+?? 840/10==84 and 840/60==14
 @@frq 3 | On-level | Graph features
 $f(x) = \dfrac{6}{x - 2} + 1$
 (a) [2] State the domain and range.
