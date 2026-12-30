@@ -112,6 +112,8 @@ Quotient rule | $\dfrac{a^m}{a^n} = a^{m-n}$ | Dividing cancels matching factors
 Power of one | $a^1 = a$ | An exponent counts the factors of the base, so $a^1$ is just one factor of $a$.
 Product rule | $a^m \cdot a^n = a^{m+n}$ | $x^2 \cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$.
 Power of a power | $(a^m)^n = a^{mn}$ | $(x^2)^3$ is three copies of $x^2$, so there are $2 \times 3 = 6$ factors of $x$.
+Quadratic in disguise | $p\,a^{2x} + q\,a^x + r = 0$ becomes $pu^2 + qu + r = 0$ when $u = a^x$ | By the power of a power rule $a^{2x} = (a^x)^2$, so the first term is the square of the block $a^x$ in the second.
+Exponentials are positive | $b^x > 0$ for every real $x$, when $b > 0$ | Multiplying or dividing by a positive number never gives zero or a negative number.
 Power of a product | $(ab)^n = a^n b^n$ | $(ab)^3 = ab \cdot ab \cdot ab$. Regroup the factors to get $a^3 b^3$.
 Zero exponent | $a^0 = 1$ when $a \ne 0$ | $\dfrac{a^3}{a^3}$ is $1$, and the quotient rule writes it as $a^{3-3} = a^0$.
 Negative exponent | $a^{-n} = \dfrac{1}{a^n}$ | Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \dfrac1a$.

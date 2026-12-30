@@ -5744,6 +5744,153 @@ window.UNITS.u1={
       }
      ],
      "marks": 6
+    },
+    {
+     "id": "p7-f4",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "A discount that starts part-way",
+     "stem": "A printer charges $150$ baht for each T-shirt. If the cost before discount is **at least** $3000$ baht, the printer takes $600$ baht off the total. A club can pay **at most** $3300$ baht. Let $n$ be the number of T-shirts.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "For which values of $n$ does the discount apply?",
+       "sol": [
+        {
+         "p": "The rule for the discount is about the cost before it, so write that cost and compare it with the threshold."
+        },
+        {
+         "w": "$150n \\ge 3000$",
+         "r": "Write the condition for the discount.",
+         "m": "M1",
+         "rules": [
+          [
+           "Words for inequalities",
+           "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
+           "\"at least $3000$\" means $\\ge 3000$"
+          ]
+         ],
+         "y": "Ask whether the boundary value itself is allowed, then which side of it is allowed."
+        },
+        {
+         "w": "$n \\ge 20$",
+         "r": "Divide both sides by $150$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying by a positive number",
+           "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+           "dividing by $c = 150$ keeps $\\ge$"
+          ]
+         ],
+         "y": "A positive factor stretches the number line without turning it, so the order stays."
+        },
+        {
+         "k": "Twenty shirts cost exactly $3000$ baht, which reaches the threshold."
+        }
+       ],
+       "ans": "$n \\ge 20$"
+      },
+      {
+       "label": "b",
+       "marks": 4,
+       "text": "For which values of $n$ can the club pay? Treat orders with and without the discount separately.",
+       "sol": [
+        {
+         "p": "The price follows two different rules, one on each side of $20$ shirts. Solve each case only where its rule applies."
+        },
+        {
+         "w": "Without the discount, $n < 20$: $\\; 150n \\le 3300$, so $n \\le 22$",
+         "r": "Write the first case.",
+         "m": "M1",
+         "rules": [
+          [
+           "Multiplying by a positive number",
+           "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+           "dividing by $c = 150$ keeps $\\le$"
+          ]
+         ],
+         "y": "A positive factor stretches the number line without turning it, so the order stays."
+        },
+        {
+         "w": "Every order with $1 \\le n \\le 19$ fits",
+         "r": "Keep only the values that are also below $20$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Compound inequality",
+           "AND: both statements are true; OR: at least one is true",
+           "$n < 20$ AND $n \\le 22$"
+          ]
+         ],
+         "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
+        },
+        {
+         "w": "With the discount, $n \\ge 20$: $\\; 150n - 600 \\le 3300$, so $150n \\le 3900$",
+         "r": "Write the second case and add $600$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Adding to both sides",
+           "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+           "adding $600$ keeps $\\le$"
+          ]
+         ],
+         "y": "Both sides move the same distance along the number line, so their order stays."
+        },
+        {
+         "w": "$n \\le 26$, so $20 \\le n \\le 26$ fits. Together, $1 \\le n \\le 26$",
+         "r": "Divide by $150$, then join the two cases.",
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying by a positive number",
+           "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+           "dividing by $c = 150$ keeps $\\le$"
+          ]
+         ],
+         "y": "A positive factor stretches the number line without turning it, so the order stays."
+        },
+        {
+         "f": "[[plot 0 30 0 4500 | dots 5,750 10,1500 15,2250 19,2850 20,2400 23,2850 26,3300 27,3450 | dash 0,3300 | tag 20,2400 se 20 shirts | tag 26,3300 nw 26 shirts | xl number of shirts n | yl amount paid (baht) | step 5 500]]",
+         "c": "Some orders and what they cost. The amount drops when the discount starts, then climbs to the limit."
+        },
+        {
+         "k": "$19$ shirts cost $2850$ baht. $20$ shirts cost $3000 - 600 = 2400$ baht. Both are allowed."
+        }
+       ],
+       "ans": "$1 \\le n \\le 26$"
+      },
+      {
+       "label": "c",
+       "marks": 1,
+       "text": "What is the greatest number of T-shirts the club can order? Justify your answer.",
+       "sol": [
+        {
+         "p": "Test the last value that fits and the one after it."
+        },
+        {
+         "w": "$26$ shirts cost $3300$ baht, and $27$ shirts cost $3450$ baht, which is too much",
+         "r": "Compare both amounts with $3300$.",
+         "m": "R1",
+         "rules": [
+          [
+           "Words for inequalities",
+           "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
+           "\"at most $3300$\" allows exactly $3300$"
+          ]
+         ],
+         "y": "Ask whether the boundary value itself is allowed, then which side of it is allowed."
+        },
+        {
+         "k": "The amount paid keeps rising after $20$ shirts, so no larger order can fit."
+        }
+       ],
+       "ans": "$26$"
+      }
+     ],
+     "marks": 7
     }
    ],
    "calc": false,

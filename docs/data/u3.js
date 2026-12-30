@@ -4470,6 +4470,110 @@ window.UNITS.u3={
      "marks": 4
     },
     {
+     "id": "u3-p9-f4",
+     "type": "frq",
+     "level": "On-level",
+     "title": "From the greatest height back to the equation",
+     "stem": "The height of a jet of water in meters is $h(t) = -5t^2 + bt + 2$, where $t$ is the time in seconds and $b$ is a positive number. A drop of the water reaches a greatest height of $22$ m.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 4,
+       "text": "Find the value of $b$.",
+       "sol": [
+        {
+         "p": "The greatest height is at the vertex. Write the vertex in terms of $b$, then make its height equal to $22$."
+        },
+        {
+         "w": "$t = -\\dfrac{b}{2(-5)} = \\dfrac{b}{10}$",
+         "r": "Find the time of the greatest height.",
+         "m": "M1",
+         "rules": [
+          [
+           "Axis of symmetry",
+           "$x = -\\dfrac{b}{2a}$",
+           "$a = -5$, and $b$ stays as a letter"
+          ]
+         ],
+         "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
+        },
+        {
+         "w": "$-5\\left(\\dfrac{b}{10}\\right)^2 + b\\left(\\dfrac{b}{10}\\right) + 2 = 22$",
+         "r": "Substitute that time and set the height equal to $22$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Substitution",
+           "if two expressions are equal, one can replace the other",
+           "$\\tfrac{b}{10}$ replaces $t$"
+          ]
+         ],
+         "y": "Equal things have the same value, so swapping them changes nothing."
+        },
+        {
+         "w": "$-\\dfrac{b^2}{20} + \\dfrac{b^2}{10} = 20$, so $\\dfrac{b^2}{20} = 20$ and $b^2 = 400$",
+         "r": "Subtract $2$ and combine the terms in $b^2$.",
+         "m": "A1"
+        },
+        {
+         "w": "$b = 20$, since $b$ is positive",
+         "r": "Take the square root and reject $-20$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "$a = 400$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
+        },
+        {
+         "f": "[[plot -0.5 5 -2 26 | fn -5*x^2+20*x+2 ; 0 4.1 | pt 2,22 n (2, 22) | xl time t (s) | yl height h (m) | step 1 5]]",
+         "c": ""
+        },
+        {
+         "k": "With $b = 20$, $h(2) = -20 + 40 + 2 = 22$."
+        }
+       ],
+       "ans": "$b = 20$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "A bird sits $2$ m above the ground, in the path of the water on its way down. Find when the drop reaches the bird.",
+       "sol": [
+        {
+         "p": "The drop starts at the same height as the bird, so symmetry or a short equation gives the second time."
+        },
+        {
+         "w": "$-5t^2 + 20t + 2 = 2$, so $-5t(t - 4) = 0$",
+         "r": "Set the height equal to $2$ and factor.",
+         "m": "M1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$-5t = 0$ or $t - 4 = 0$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+        },
+        {
+         "w": "$t = 4$ s; $t = 0$ is the start",
+         "r": "Choose the later time.",
+         "m": "A1"
+        },
+        {
+         "k": "The top is at $2$ s, halfway between $0$ and $4$."
+        }
+       ],
+       "ans": "$4$ s"
+      }
+     ],
+     "marks": 6
+    },
+    {
      "id": "u3-p9-f3",
      "type": "frq",
      "level": "Advanced",
@@ -4581,6 +4685,542 @@ window.UNITS.u3={
     }
    ],
    "calc": false,
+   "mai": false
+  },
+  {
+   "n": 16,
+   "title": "Choosing a viewing window",
+   "skills": "3.17",
+   "topic": "Graphical applications of quadratics",
+   "uses": [
+    8
+   ],
+   "goal": "Set the calculator's viewing window so that the graph shows every feature you need.",
+   "blocks": [],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "u3-p16-m1",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "A flare's height in meters after $t$ seconds is $h(t) = -5t^2 + 30t + 2$. It lands after about $6.1$ seconds. Which window shows the whole flight?",
+     "opts": [
+      {
+       "t": "$-10 \\le x \\le 10$, $-10 \\le y \\le 10$",
+       "fb": "Work out the height at $t = 3$.",
+       "ok": false,
+       "y": "Kept the standard window, which cuts off everything above $10$ m."
+      },
+      {
+       "t": "$0 \\le x \\le 7$, $0 \\le y \\le 50$",
+       "fb": "It covers all the times, and the greatest height, $47$ m.",
+       "ok": true
+      },
+      {
+       "t": "$0 \\le x \\le 7$, $0 \\le y \\le 30$",
+       "fb": "Is the top of the flight on the screen?",
+       "ok": false,
+       "y": "Took the coefficient $30$ for the greatest height."
+      },
+      {
+       "t": "$0 \\le x \\le 3$, $0 \\le y \\le 50$",
+       "fb": "Where is the flare after $3$ seconds?",
+       "ok": false,
+       "y": "Stopped at the highest point and lost the way down."
+      }
+     ],
+     "sol": [
+      {
+       "p": "The $x$ values must cover the times, and the $y$ values must reach the highest point."
+      },
+      {
+       "w": "$x = -\\dfrac{30}{2(-5)} = 3$ and $h(3) = -45 + 90 + 2 = 47$",
+       "r": "Find the highest point.",
+       "rules": [
+        [
+         "Axis of symmetry",
+         "$x = -\\dfrac{b}{2a}$",
+         "$a = -5$, $b = 30$"
+        ]
+       ],
+       "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
+      },
+      {
+       "f": "[[plot 0 7 0 50 | fn -5*x^2+30*x+2 ; 0 6.06 | pt 3,47 s (3, 47) | xl time t (s) | yl height h (m) | step 1 10]]",
+       "c": "This window shows the start, the top and the landing."
+      },
+      {
+       "w": "Times from $0$ to a little over $6.1$, heights from $0$ to a little over $47$",
+       "r": "Leave a small margin on each side.",
+       "rules": [
+        [
+         "Viewing window",
+         "choose $x$ values that cover the inputs and $y$ values that cover the outputs you need",
+         "$x$ from $0$ to $7$, $y$ from $0$ to $50$"
+        ]
+       ],
+       "y": "The screen shows only the part of the graph inside the window, so features outside it are invisible."
+      },
+      {
+       "k": "At $t = 7$ the formula gives $-33$, so the landing is before the right edge."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "u3-p16-m2",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "A student graphs $y = x^2 - 50x + 600$ with $-10 \\le x \\le 10$ and $-10 \\le y \\le 10$. The screen is empty, so the student says there are no $x$-intercepts. What is true?",
+     "opts": [
+      {
+       "t": "There are none, because the screen is empty",
+       "fb": "Try to factor the expression.",
+       "ok": false,
+       "y": "Trusted the screen without checking what it covers."
+      },
+      {
+       "t": "There is one, at $x = 600$",
+       "fb": "That number is the height at $x = 0$.",
+       "ok": false,
+       "y": "Read the $y$-intercept as an $x$-intercept."
+      },
+      {
+       "t": "There are two, at $-20$ and $-30$",
+       "fb": "Substitute $x = -20$.",
+       "ok": false,
+       "y": "Changed the signs of the roots."
+      },
+      {
+       "t": "There are two, at $20$ and $30$, outside the window",
+       "fb": "The expression factors as $(x - 20)(x - 30)$.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "An empty screen says only that the graph is somewhere else. Use algebra to find where."
+      },
+      {
+       "w": "$x^2 - 50x + 600 = (x - 20)(x - 30)$",
+       "r": "Factor to find the intercepts.",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "$p = -20$, $q = -30$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+      },
+      {
+       "f": "[[plot 0 50 -40 200 | fn x^2-50*x+600 | pt 20,0 sw 20 | pt 30,0 se 30 | step 10 40]]",
+       "c": "With $0 \\le x \\le 50$ and $-40 \\le y \\le 200$ both intercepts appear."
+      },
+      {
+       "w": "The intercepts are $20$ and $30$",
+       "r": "Both are to the right of $x = 10$, the edge of the student's screen.",
+       "rules": [
+        [
+         "Viewing window",
+         "choose $x$ values that cover the inputs and $y$ values that cover the outputs you need",
+         "$x$ must reach past $30$"
+        ]
+       ],
+       "y": "The screen shows only the part of the graph inside the window, so features outside it are invisible."
+      },
+      {
+       "k": "At $x = 10$, the edge of the student's screen, the height is $200$, far above the top."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "u3-p16-m3",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "You want to graph the profit $P(x) = -2x^2 + 80x + 100$ for $0 \\le x \\le 40$. Which calculation best helps you choose the largest $y$ value of the window?",
+     "opts": [
+      {
+       "t": "$P(0)$, the starting value",
+       "fb": "The profit rises after that.",
+       "ok": false,
+       "y": "Used the $y$-intercept as the greatest value."
+      },
+      {
+       "t": "$P(40)$, the value at the right end",
+       "fb": "Compare it with a value in the middle.",
+       "ok": false,
+       "y": "Assumed the last value is the greatest."
+      },
+      {
+       "t": "$P(20)$, the value at the axis of symmetry",
+       "fb": "The parabola opens downward, so its highest point is there.",
+       "ok": true
+      },
+      {
+       "t": "The roots of $P(x) = 0$",
+       "fb": "Roots are $x$ values.",
+       "ok": false,
+       "y": "Looked for information about the other axis."
+      }
+     ],
+     "sol": [
+      {
+       "p": "The top edge of the window must be above the greatest output, so find where that happens."
+      },
+      {
+       "w": "$x = -\\dfrac{80}{2(-2)} = 20$",
+       "r": "Find the axis of symmetry.",
+       "rules": [
+        [
+         "Axis of symmetry",
+         "$x = -\\dfrac{b}{2a}$",
+         "$a = -2$, $b = 80$"
+        ]
+       ],
+       "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
+      },
+      {
+       "w": "$P(20) = -800 + 1600 + 100 = 900$",
+       "r": "Work out the greatest value.",
+       "rules": [
+        [
+         "Viewing window",
+         "choose $x$ values that cover the inputs and $y$ values that cover the outputs you need",
+         "$y$ from $0$ to $1000$"
+        ]
+       ],
+       "y": "The screen shows only the part of the graph inside the window, so features outside it are invisible."
+      },
+      {
+       "f": "[[plot 0 40 0 1000 | fn -2*x^2+80*x+100 | pt 20,900 s (20, 900) | step 10 200]]",
+       "c": "A top edge of $1000$ leaves room above the vertex."
+      },
+      {
+       "k": "The two ends match, $P(0) = P(40) = 100$, so the top is halfway between them."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "u3-p16-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Show the key points",
+     "stem": "Let $f(x) = x^2 - 12x + 11$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Write down a viewing window that shows the vertex and all the intercepts of the graph of $f$.",
+       "sol": [
+        {
+         "p": "List the points that must be on the screen. Their coordinates set the four edges."
+        },
+        {
+         "w": "$x$-intercepts $1$ and $11$, $y$-intercept $11$, vertex $(6, -25)$",
+         "r": "Factor as $(x - 1)(x - 11)$, then use the axis $x = 6$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$x - 1 = 0$ or $x - 11 = 0$"
+          ],
+          [
+           "Axis of symmetry",
+           "$x = -\\dfrac{b}{2a}$",
+           "$a = 1$, $b = -12$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero.\nThe two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
+        },
+        {
+         "w": "$-2 \\le x \\le 14$",
+         "r": "Cover $0$, $1$, $6$ and $11$ with a margin.",
+         "m": "A1",
+         "rules": [
+          [
+           "Viewing window",
+           "choose $x$ values that cover the inputs and $y$ values that cover the outputs you need",
+           "the inputs needed run from $0$ to $11$"
+          ]
+         ],
+         "y": "The screen shows only the part of the graph inside the window, so features outside it are invisible."
+        },
+        {
+         "w": "$-30 \\le y \\le 20$",
+         "r": "Cover $-25$, $0$ and $11$ with a margin.",
+         "m": "A1",
+         "rules": [
+          [
+           "Viewing window",
+           "choose $x$ values that cover the inputs and $y$ values that cover the outputs you need",
+           "the outputs needed run from $-25$ to $11$"
+          ]
+         ],
+         "y": "The screen shows only the part of the graph inside the window, so features outside it are invisible."
+        },
+        {
+         "f": "[[plot -2 14 -30 20 | fn x^2-12*x+11 | pt 1,0 ne 1 | pt 11,0 nw 11 | pt 0,11 e 11 | pt 6,-25 s (6, −25) | step 2 10]]",
+         "c": "All four points are on the screen."
+        },
+        {
+         "k": "Each of the points $(1, 0)$, $(11, 0)$, $(0, 11)$ and $(6, -25)$ fits inside those edges."
+        },
+        {
+         "n": "Other windows are correct if they contain all four points and do not make the graph too small to read."
+        }
+       ],
+       "ans": "For example $-2 \\le x \\le 14$, $-30 \\le y \\le 20$"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "id": "u3-p16-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "A model rocket",
+     "stem": "A model rocket leaves a platform. Its height in meters after $t$ seconds is $h(t) = -4.9t^2 + 24.5t + 1.8$, until it lands.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Write down a viewing window that shows the whole flight.",
+       "sol": [
+        {
+         "p": "Time starts at zero and height is never negative, so only the right edge and the top edge need work."
+        },
+        {
+         "w": "$t = -\\dfrac{24.5}{2(-4.9)} = 2.5$ and $h(2.5) = 32.4$ $(32.425)$",
+         "r": "Find the highest point.",
+         "m": "M1",
+         "rules": [
+          [
+           "Axis of symmetry",
+           "$x = -\\dfrac{b}{2a}$",
+           "$a = -4.9$, $b = 24.5$"
+          ]
+         ],
+         "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
+        },
+        {
+         "w": "$0 \\le x \\le 6$",
+         "r": "The flight rises for $2.5$ s, so it lasts a little more than $5$ s.",
+         "m": "A1",
+         "rules": [
+          [
+           "Symmetry of a parabola",
+           "points at the same height are equally far from the axis, so the axis is $x = \\dfrac{p + q}{2}$",
+           "rising and falling back take equal times"
+          ]
+         ],
+         "y": "A parabola folds onto itself along its axis, so each point has a partner straight across."
+        },
+        {
+         "w": "$0 \\le y \\le 40$",
+         "r": "Reach past the greatest height.",
+         "m": "A1",
+         "rules": [
+          [
+           "Viewing window",
+           "choose $x$ values that cover the inputs and $y$ values that cover the outputs you need",
+           "outputs run from $0$ to $32.4$"
+          ]
+         ],
+         "y": "The screen shows only the part of the graph inside the window, so features outside it are invisible."
+        },
+        {
+         "f": "[[plot 0 6 0 40 | fn -4.9*x^2+24.5*x+1.8 ; 0 5.07 | pt 2.5,32.4 n (2.5, 32.4) | xl time t (s) | yl height h (m) | step 1 10]]",
+         "c": ""
+        },
+        {
+         "k": "At $t = 6$ the formula gives about $-28$, so the landing comes before the right edge."
+        },
+        {
+         "n": "Other windows are correct if the start, the highest point and the landing are all visible."
+        }
+       ],
+       "ans": "For example $0 \\le x \\le 6$, $0 \\le y \\le 40$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Use the graph to find when the rocket lands. Give your answer to 3 significant figures.",
+       "sol": [
+        {
+         "p": "Landing means height zero, so read the root on the right of the screen."
+        },
+        {
+         "w": "G-Solv, ROOT on $y = -4.9x^2 + 24.5x + 1.8$",
+         "r": "Find where the graph meets the $x$-axis.",
+         "m": "M1",
+         "rules": [
+          [
+           "Zeros of a function",
+           "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+           "$h(t) = 0$"
+          ]
+         ],
+         "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
+        },
+        {
+         "w": "$t = 5.07$ $(5.0724\\ldots)$ s",
+         "r": "Read the positive root.",
+         "m": "A1"
+        },
+        {
+         "k": "It is a little more than twice $2.5$ s, as expected for a start above the ground."
+        }
+       ],
+       "ans": "$5.07$ s"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "id": "u3-p16-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "A window that misleads",
+     "stem": "The cost, in dollars, of making $x$ bags in a day is $C(x) = 0.02x^2 - 6x + 700$, for $0 \\le x \\le 300$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "A student uses the window $0 \\le x \\le 100$, $0 \\le y \\le 700$ and says, \"The more bags we make, the lower the cost.\" Explain what is wrong.",
+       "sol": [
+        {
+         "p": "Find where the parabola turns and compare that with the edge of the student's screen."
+        },
+        {
+         "f": "[[plot 0 100 0 700 | fn 0.02*x^2-6*x+700 | step 20 100 | xl bags x | yl cost C (dollars)]]",
+         "c": "On this screen the graph only falls."
+        },
+        {
+         "w": "$x = -\\dfrac{-6}{2(0.02)} = 150$",
+         "r": "Find the axis of symmetry.",
+         "m": "M1",
+         "rules": [
+          [
+           "Axis of symmetry",
+           "$x = -\\dfrac{b}{2a}$",
+           "$a = 0.02$, $b = -6$"
+          ]
+         ],
+         "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
+        },
+        {
+         "w": "The cost rises again after $150$ bags, which is outside the window",
+         "r": "Compare $150$ with the edge at $100$.",
+         "m": "R1",
+         "rules": [
+          [
+           "Viewing window",
+           "choose $x$ values that cover the inputs and $y$ values that cover the outputs you need",
+           "inputs go up to $300$, not $100$"
+          ]
+         ],
+         "y": "The screen shows only the part of the graph inside the window, so features outside it are invisible."
+        },
+        {
+         "k": "$C(100) = 300$, $C(150) = 250$ and $C(200) = 300$, so the cost falls and then rises."
+        }
+       ],
+       "ans": "The lowest cost is at $150$ bags, outside the window. After that the cost rises."
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Write down a window that shows the graph for the whole domain.",
+       "sol": [
+        {
+         "p": "The domain gives the $x$ values. The outputs run from the lowest point to the higher of the two ends."
+        },
+        {
+         "w": "$0 \\le x \\le 300$",
+         "r": "Use the domain.",
+         "m": "A1",
+         "rules": [
+          [
+           "Viewing window",
+           "choose $x$ values that cover the inputs and $y$ values that cover the outputs you need",
+           "$x$ from $0$ to $300$"
+          ]
+         ],
+         "y": "The screen shows only the part of the graph inside the window, so features outside it are invisible."
+        },
+        {
+         "w": "$C(150) = 250$ and $C(0) = C(300) = 700$, so $0 \\le y \\le 800$",
+         "r": "Cover the lowest and highest outputs.",
+         "m": "A1",
+         "rules": [
+          [
+           "Viewing window",
+           "choose $x$ values that cover the inputs and $y$ values that cover the outputs you need",
+           "outputs run from $250$ to $700$"
+          ]
+         ],
+         "y": "The screen shows only the part of the graph inside the window, so features outside it are invisible."
+        },
+        {
+         "f": "[[plot 0 300 0 800 | fn 0.02*x^2-6*x+700 | pt 150,250 s (150, 250) | step 50 200 | xl bags x | yl cost C (dollars)]]",
+         "c": ""
+        },
+        {
+         "k": "Both ends and the lowest point are inside the screen."
+        }
+       ],
+       "ans": "For example $0 \\le x \\le 300$, $0 \\le y \\le 800$"
+      },
+      {
+       "label": "c",
+       "marks": 3,
+       "text": "For which numbers of bags is the cost less than $400$ dollars?",
+       "sol": [
+        {
+         "p": "Add the line at height $400$ and find where the curve is below it. A number of bags is a whole number."
+        },
+        {
+         "w": "Graph $y = 0.02x^2 - 6x + 700$ and $y = 400$, then use G-Solv, ISCT",
+         "r": "Find both crossings.",
+         "m": "M1",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           "$f(x) = C(x)$, $g(x) = 400$"
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
+        },
+        {
+         "w": "$x = 63.4$ $(63.397\\ldots)$ and $x = 237$ $(236.602\\ldots)$",
+         "r": "Read both points.",
+         "m": "A1"
+        },
+        {
+         "f": "[[plot 0 300 0 800 | fn 0.02*x^2-6*x+700 | dash 0,400 | dots 63.4,400 236.6,400 | tag 63.4,400 ne 63.4 | tag 236.6,400 nw 236.6 | step 50 200 | xl bags x | yl cost C (dollars)]]",
+         "c": "The curve is below the dashed line between the crossings."
+        },
+        {
+         "w": "From $64$ to $236$ bags",
+         "r": "Take the whole numbers between the crossings.",
+         "m": "A1"
+        },
+        {
+         "k": "$C(63) = 401.38$ is too high, and $C(64) = 397.92$ is low enough."
+        }
+       ],
+       "ans": "From $64$ to $236$ bags"
+      }
+     ],
+     "marks": 7
+    }
+   ],
+   "calc": true,
    "mai": false
   },
   {
@@ -5955,6 +6595,165 @@ window.UNITS.u3={
       }
      ],
      "marks": 6
+    },
+    {
+     "id": "u3-p12-f4",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Two conditions at once",
+     "stem": "Let $f(x) = x^2 - 2x - 8$ and $g(x) = x + 10$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Solve $f(x) \\ge 0$.",
+       "sol": [
+        {
+         "p": "Factor to find the zeros, then keep the parts where the parabola is on or above the axis."
+        },
+        {
+         "w": "$(x - 4)(x + 2) \\ge 0$, zeros $-2$ and $4$",
+         "r": "Factor and find the zeros.",
+         "m": "M1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$x - 4 = 0$ or $x + 2 = 0$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+        },
+        {
+         "w": "$x \\le -2$ or $x \\ge 4$",
+         "r": "Keep the regions outside the zeros.",
+         "m": "A1",
+         "rules": [
+          [
+           "Sign of a quadratic",
+           "with two roots, $ax^2 + bx + c$ has the sign of $a$ outside them and the opposite sign between them",
+           "$a = 1 > 0$"
+          ]
+         ],
+         "y": "The parabola can move from one side of the $x$-axis to the other only at a root."
+        },
+        {
+         "k": "Test a point in each region: $f(-3) = 7$, $f(0) = -8$ and $f(5) = 7$."
+        }
+       ],
+       "ans": "$x \\le -2$ or $x \\ge 4$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Solve $f(x) \\le g(x)$.",
+       "sol": [
+        {
+         "p": "Compare the difference of the two functions with zero, and it becomes an ordinary quadratic inequality."
+        },
+        {
+         "w": "$x^2 - 2x - 8 \\le x + 10$, so $x^2 - 3x - 18 \\le 0$",
+         "r": "Subtract $x + 10$ from both sides.",
+         "m": "M1",
+         "rules": [
+          [
+           "Adding to both sides",
+           "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+           "subtracting $x + 10$ keeps $\\le$"
+          ]
+         ],
+         "y": "Both sides move the same distance along the number line, so their order stays."
+        },
+        {
+         "w": "$(x - 6)(x + 3) \\le 0$, zeros $-3$ and $6$",
+         "r": "Factor and find the zeros.",
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$x - 6 = 0$ or $x + 3 = 0$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+        },
+        {
+         "w": "$-3 \\le x \\le 6$",
+         "r": "Keep the region between the zeros.",
+         "m": "A1",
+         "rules": [
+          [
+           "Sign of a quadratic",
+           "with two roots, $ax^2 + bx + c$ has the sign of $a$ outside them and the opposite sign between them",
+           "$a = 1 > 0$"
+          ]
+         ],
+         "y": "The parabola can move from one side of the $x$-axis to the other only at a root."
+        },
+        {
+         "k": "At $x = 0$: $-8 \\le 10$ is true. At $x = 7$: $27 \\le 17$ is false."
+        }
+       ],
+       "ans": "$-3 \\le x \\le 6$"
+      },
+      {
+       "label": "c",
+       "marks": 2,
+       "text": "Hence find all values of $x$ for which $0 \\le f(x) \\le g(x)$.",
+       "sol": [
+        {
+         "p": "The statement joins two conditions with \"and\", so only values in both answers count."
+        },
+        {
+         "f": "[[nl -5 8 | (-oo,-2] U [4,oo)]]",
+         "c": "Answer to (a), where $f(x) \\ge 0$."
+        },
+        {
+         "f": "[[nl -5 8 | [-3,6]]]",
+         "c": "Answer to (b), where $f(x) \\le g(x)$."
+        },
+        {
+         "f": "[[nl -5 8 | [-3,-2] U [4,6]]]",
+         "c": "The overlap of the two."
+        },
+        {
+         "w": "Both conditions must be true, so take the overlap",
+         "r": "Combine the answers to (a) and (b).",
+         "m": "M1",
+         "rules": [
+          [
+           "Compound inequality",
+           "AND: both statements are true; OR: at least one is true",
+           "this is an AND statement"
+          ]
+         ],
+         "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
+        },
+        {
+         "w": "$-3 \\le x \\le -2$ or $4 \\le x \\le 6$",
+         "r": "Write the two pieces.",
+         "m": "A1",
+         "rules": [
+          [
+           "Union and intersection",
+           "$A \\cup B$ is in $A$ or $B$ or both; $A \\cap B$ is in both",
+           "the overlap is in two pieces"
+          ]
+         ],
+         "y": "On a number line the union covers everything shaded, and the intersection covers only the overlap."
+        },
+        {
+         "f": "[[plot -5 8 -11 22 | grid | fd x^2-2*x-8 | line 1,10 | fn x^2-2*x-8 ; -3 -2 | fn x^2-2*x-8 ; 4 6 | dots -3,7 -2,0 4,0 6,16 | step 1 5]]",
+         "c": "In the two solid pieces the parabola is on or above the $x$-axis and on or below the line."
+        },
+        {
+         "k": "$x = 5$ gives $0 \\le 7 \\le 15$, true. $x = 0$ gives $f(0) = -8$, which fails."
+        }
+       ],
+       "ans": "$-3 \\le x \\le -2$ or $4 \\le x \\le 6$"
+      }
+     ],
+     "marks": 7
     }
    ],
    "calc": false,
@@ -7524,6 +8323,83 @@ window.UNITS.u3={
    "calc": false
   },
   {
+   "id": "u3-a-s-m13",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "Which window shows the vertex and both $x$-intercepts of $y = -x^2 + 60x - 500$?",
+   "opts": [
+    {
+     "t": "$-10 \\le x \\le 10$, $-10 \\le y \\le 10$",
+     "fb": "The vertex is at $x = 30$.",
+     "ok": false,
+     "y": "Kept the standard window."
+    },
+    {
+     "t": "$0 \\le x \\le 60$, $-100 \\le y \\le 500$",
+     "fb": "The intercepts are $10$ and $50$, and the vertex is $(30, 400)$.",
+     "ok": true
+    },
+    {
+     "t": "$0 \\le x \\le 40$, $-100 \\le y \\le 500$",
+     "fb": "Where is the second intercept?",
+     "ok": false,
+     "y": "Stopped before the graph comes back down."
+    },
+    {
+     "t": "$0 \\le x \\le 60$, $-100 \\le y \\le 300$",
+     "fb": "Work out the height at $x = 30$.",
+     "ok": false,
+     "y": "Covered the inputs but cut off the top."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Find the three points that must be visible, then test each window against them."
+    },
+    {
+     "w": "$-(x - 10)(x - 50) = 0$ gives $x = 10$ and $x = 50$",
+     "r": "Factor to find the intercepts.",
+     "rules": [
+      [
+       "Zero product property",
+       "if $pq = 0$, then $p = 0$ or $q = 0$",
+       "$x - 10 = 0$ or $x - 50 = 0$"
+      ]
+     ],
+     "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+    },
+    {
+     "w": "The vertex is at $x = 30$, where $y = -900 + 1800 - 500 = 400$",
+     "r": "Go halfway between the intercepts.",
+     "rules": [
+      [
+       "Symmetry of a parabola",
+       "points at the same height are equally far from the axis, so the axis is $x = \\dfrac{p + q}{2}$",
+       "$p = 10$, $q = 50$"
+      ],
+      [
+       "Viewing window",
+       "choose $x$ values that cover the inputs and $y$ values that cover the outputs you need",
+       "$x$ from $0$ to $60$, $y$ from $-100$ to $500$"
+      ]
+     ],
+     "y": "A parabola folds onto itself along its axis, so each point has a partner straight across.\nThe screen shows only the part of the graph inside the window, so features outside it are invisible."
+    },
+    {
+     "f": "[[plot 0 60 -100 500 | fn -x^2+60*x-500 | pt 10,0 nw 10 | pt 50,0 ne 50 | pt 30,400 n (30, 400) | step 10 100]]",
+     "c": "Only this window contains all three points."
+    },
+    {
+     "k": "At $x = 60$ the height is $-500$, so the graph has already come down past the second intercept."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    16
+   ],
+   "calc": true
+  },
+  {
    "id": "u3-a-s-f1",
    "type": "frq",
    "level": "On-level",
@@ -8803,6 +9679,117 @@ window.UNITS.u3={
    "calc": false
   },
   {
+   "id": "u3-a-s-f20",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Set the window, then read it",
+   "stem": "Let $f(x) = 0.5x^2 - 20x + 150$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Write down a viewing window that shows the vertex and both $x$-intercepts.",
+     "sol": [
+      {
+       "p": "Work out the key points first. They tell you how far the screen must reach."
+      },
+      {
+       "w": "Intercepts $10$ and $30$, vertex $(20, -50)$",
+       "r": "Solve $x^2 - 40x + 300 = 0$, then use the axis $x = 20$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$(x - 10)(x - 30) = 0$"
+        ],
+        [
+         "Axis of symmetry",
+         "$x = -\\dfrac{b}{2a}$",
+         "$a = 0.5$, $b = -20$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero.\nThe two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
+      },
+      {
+       "w": "$0 \\le x \\le 40$",
+       "r": "Reach past $10$ and $30$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Viewing window",
+         "choose $x$ values that cover the inputs and $y$ values that cover the outputs you need",
+         "inputs from $10$ to $30$"
+        ]
+       ],
+       "y": "The screen shows only the part of the graph inside the window, so features outside it are invisible."
+      },
+      {
+       "w": "$-60 \\le y \\le 160$",
+       "r": "Reach below $-50$ and above $0$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Viewing window",
+         "choose $x$ values that cover the inputs and $y$ values that cover the outputs you need",
+         "outputs from $-50$ up"
+        ]
+       ],
+       "y": "The screen shows only the part of the graph inside the window, so features outside it are invisible."
+      },
+      {
+       "f": "[[plot 0 40 -60 160 | fn 0.5*x^2-20*x+150 | pt 10,0 sw 10 | pt 30,0 se 30 | pt 20,-50 n (20, −50) | step 10 20]]",
+       "c": ""
+      },
+      {
+       "k": "All three points lie inside the four edges."
+      },
+      {
+       "n": "Other windows are correct if they show all three points clearly."
+      }
+     ],
+     "ans": "For example $0 \\le x \\le 40$, $-60 \\le y \\le 160$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the values of $x$ for which $f(x) = 40$. Give your answers to 3 significant figures.",
+     "sol": [
+      {
+       "p": "Draw a line at height $40$ on the same screen and read the crossings."
+      },
+      {
+       "w": "Graph $y = 0.5x^2 - 20x + 150$ and $y = 40$, then use G-Solv, ISCT",
+       "r": "Find both crossings.",
+       "m": "M1",
+       "rules": [
+        [
+         "Intersections",
+         "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+         "$g(x) = 40$"
+        ]
+       ],
+       "y": "At a meeting point both graphs have the same height for the same input."
+      },
+      {
+       "w": "$x = 6.58$ $(6.5835\\ldots)$ or $x = 33.4$ $(33.416\\ldots)$",
+       "r": "Read both.",
+       "m": "A1"
+      },
+      {
+       "k": "The two values add to $40$, twice the axis value $20$."
+      }
+     ],
+     "ans": "$x = 6.58$ or $x = 33.4$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    16
+   ],
+   "calc": true
+  },
+  {
    "id": "u3-a-s-f15",
    "type": "frq",
    "level": "Multistage",
@@ -10038,6 +11025,78 @@ window.UNITS.u3={
     15
    ],
    "calc": false
+  },
+  {
+   "id": "u3-b-s-m13",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "A student graphs the profit $P(x) = -x^2 + 100x - 900$ with $0 \\le x \\le 40$ and says the profit never stops rising. Which change to the window shows the mistake?",
+   "opts": [
+    {
+     "t": "Make the largest $y$ value $5000$",
+     "fb": "That shows the same inputs.",
+     "ok": false,
+     "y": "Changed the heights when the inputs were too few."
+    },
+    {
+     "t": "Make the largest $x$ value $45$",
+     "fb": "Where is the axis of symmetry?",
+     "ok": false,
+     "y": "Widened the window, but not past the turning point."
+    },
+    {
+     "t": "Make the largest $x$ value $100$",
+     "fb": "The graph turns at $x = 50$ and comes down after it.",
+     "ok": true
+    },
+    {
+     "t": "Make the smallest $x$ value $-40$",
+     "fb": "The turning point is to the right.",
+     "ok": false,
+     "y": "Looked on the wrong side."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Find where the parabola turns and check which windows include that place."
+    },
+    {
+     "w": "$x = -\\dfrac{100}{2(-1)} = 50$",
+     "r": "Find the axis of symmetry.",
+     "rules": [
+      [
+       "Axis of symmetry",
+       "$x = -\\dfrac{b}{2a}$",
+       "$a = -1$, $b = 100$"
+      ]
+     ],
+     "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
+    },
+    {
+     "f": "[[plot 0 100 -1000 2000 | fn -x^2+100*x-900 | pt 50,1600 n (50, 1600) | vd 40 | step 20 500]]",
+     "c": "The student's screen stops at the dashed line, before the turn."
+    },
+    {
+     "w": "The window must go well past $x = 50$",
+     "r": "Choose the largest $x$ value.",
+     "rules": [
+      [
+       "Viewing window",
+       "choose $x$ values that cover the inputs and $y$ values that cover the outputs you need",
+       "inputs on both sides of $50$"
+      ]
+     ],
+     "y": "The screen shows only the part of the graph inside the window, so features outside it are invisible."
+    },
+    {
+     "k": "$P(40) = 1500$, $P(50) = 1600$ and $P(60) = 1500$, so the profit does fall."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    16
+   ],
+   "calc": true
   },
   {
    "id": "u3-b-s-f1",
@@ -11350,6 +12409,112 @@ window.UNITS.u3={
     15
    ],
    "calc": false
+  },
+  {
+   "id": "u3-b-s-f20",
+   "type": "frq",
+   "level": "On-level",
+   "title": "The path of a kick",
+   "stem": "A ball is kicked from a low wall. When it has traveled $x$ meters across the ground its height in meters is $y = -0.02x^2 + 1.2x + 1$, until it lands.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Write down a viewing window that shows the whole path.",
+     "sol": [
+      {
+       "p": "Distance and height both start from zero or above, so find the highest point and judge how far the ball goes."
+      },
+      {
+       "w": "$x = -\\dfrac{1.2}{2(-0.02)} = 30$ and $y = -18 + 36 + 1 = 19$",
+       "r": "Find the highest point.",
+       "m": "M1",
+       "rules": [
+        [
+         "Axis of symmetry",
+         "$x = -\\dfrac{b}{2a}$",
+         "$a = -0.02$, $b = 1.2$"
+        ]
+       ],
+       "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
+      },
+      {
+       "w": "$0 \\le x \\le 70$",
+       "r": "The way down is a little longer than the $30$ m on the way up.",
+       "m": "A1",
+       "rules": [
+        [
+         "Symmetry of a parabola",
+         "points at the same height are equally far from the axis, so the axis is $x = \\dfrac{p + q}{2}$",
+         "the ball is back at $1$ m when $x = 60$"
+        ]
+       ],
+       "y": "A parabola folds onto itself along its axis, so each point has a partner straight across."
+      },
+      {
+       "w": "$0 \\le y \\le 25$",
+       "r": "Reach past $19$ m.",
+       "m": "A1",
+       "rules": [
+        [
+         "Viewing window",
+         "choose $x$ values that cover the inputs and $y$ values that cover the outputs you need",
+         "outputs from $0$ to $19$"
+        ]
+       ],
+       "y": "The screen shows only the part of the graph inside the window, so features outside it are invisible."
+      },
+      {
+       "f": "[[plot 0 70 0 25 | fn -0.02*x^2+1.2*x+1 ; 0 60.82 | pt 30,19 n (30, 19) | xl distance x (m) | yl height y (m) | step 10 5]]",
+       "c": ""
+      },
+      {
+       "k": "At $x = 70$ the formula gives $-13$, so the ball lands before the right edge."
+      },
+      {
+       "n": "Other windows are correct if the start, the top and the landing are all visible."
+      }
+     ],
+     "ans": "For example $0 \\le x \\le 70$, $0 \\le y \\le 25$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "How far does the ball travel before it lands? Give your answer to 3 significant figures.",
+     "sol": [
+      {
+       "p": "The ball lands where the graph meets the $x$-axis on the right."
+      },
+      {
+       "w": "G-Solv, ROOT on $y = -0.02x^2 + 1.2x + 1$",
+       "r": "Find where the height is zero.",
+       "m": "M1",
+       "rules": [
+        [
+         "Zeros of a function",
+         "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+         "height $0$"
+        ]
+       ],
+       "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
+      },
+      {
+       "w": "$60.8$ $(60.822\\ldots)$ m",
+       "r": "Read the positive root.",
+       "m": "A1"
+      },
+      {
+       "k": "It is a little more than $60$ m, the distance at which the ball is back at $1$ m."
+      }
+     ],
+     "ans": "$60.8$ m"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    16
+   ],
+   "calc": true
   },
   {
    "id": "u3-b-s-f15",

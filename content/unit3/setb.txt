@@ -538,3 +538,41 @@ Let $p(x) = \dfrac{1}{2}(x - 2)^2 - 8$.
 ~check Halfway between $x = 0$ and $x = 4$ is the axis, so both have height $-6$.
 = An upward parabola with vertex $(2, -8)$ through $(-2, 0)$, $(0, -6)$ and $(6, 0)$
 ?? Rational(1,2)*(4-2)**2-8==-6
+
+@@mcq 16 | Common mistake
+A student graphs the profit $P(x) = -x^2 + 100x - 900$ with $0 \le x \le 40$ and says the profit never stops rising. Which change to the window shows the mistake?
+* Make the largest $x$ value $100$ :: The graph turns at $x = 50$ and comes down after it.
+- Make the largest $x$ value $45$ :: Where is the axis of symmetry? ::: Widened the window, but not past the turning point.
+- Make the largest $y$ value $5000$ :: That shows the same inputs. ::: Changed the heights when the inputs were too few.
+- Make the smallest $x$ value $-40$ :: The turning point is to the right. ::: Looked on the wrong side.
+~plan Find where the parabola turns and check which windows include that place.
+>> $x = -\dfrac{100}{2(-1)} = 50$ || Find the axis of symmetry.
+~rule Axis of symmetry | $a = -1$, $b = 100$
+>> [[plot 0 100 -1000 2000 | fn -x^2+100*x-900 | pt 50,1600 n (50, 1600) | vd 40 | step 20 500]] || The student's screen stops at the dashed line, before the turn.
+>> The window must go well past $x = 50$ || Choose the largest $x$ value.
+~rule Viewing window | inputs on both sides of $50$
+~check $P(40) = 1500$, $P(50) = 1600$ and $P(60) = 1500$, so the profit does fall.
+?? -1600+4000-900==1500 and -2500+5000-900==1600 and -3600+6000-900==1500
+@@frq 16 | On-level | The path of a kick
+A ball is kicked from a low wall. When it has traveled $x$ meters across the ground its height in meters is $y = -0.02x^2 + 1.2x + 1$, until it lands.
+(a) [3] Write down a viewing window that shows the whole path.
+~plan Distance and height both start from zero or above, so find the highest point and judge how far the ball goes.
+>> $x = -\dfrac{1.2}{2(-0.02)} = 30$ and $y = -18 + 36 + 1 = 19$ || Find the highest point. || M1
+~rule Axis of symmetry | $a = -0.02$, $b = 1.2$
+>> $0 \le x \le 70$ || The way down is a little longer than the $30$ m on the way up. || A1
+~rule Symmetry of a parabola | the ball is back at $1$ m when $x = 60$
+>> $0 \le y \le 25$ || Reach past $19$ m. || A1
+~rule Viewing window | outputs from $0$ to $19$
+>> [[plot 0 70 0 25 | fn -0.02*x^2+1.2*x+1 ; 0 60.82 | pt 30,19 n (30, 19) | xl distance x (m) | yl height y (m) | step 10 5]]
+~check At $x = 70$ the formula gives $-13$, so the ball lands before the right edge.
+!> Other windows are correct if the start, the top and the landing are all visible.
+= For example $0 \le x \le 70$, $0 \le y \le 25$
+?? near(-0.02*900+36+1,19) and near(-0.02*4900+84+1,-13)
+(b) [2] How far does the ball travel before it lands? Give your answer to 3 significant figures.
+~plan The ball lands where the graph meets the $x$-axis on the right.
+>> G-Solv, ROOT on $y = -0.02x^2 + 1.2x + 1$ || Find where the height is zero. || M1
+~rule Zeros of a function | height $0$
+>> $60.8 \; (60.822\ldots)$ m || Read the positive root. || A1
+~check It is a little more than $60$ m, the distance at which the ball is back at $1$ m.
+= $60.8$ m
+?? near(max(solve(-0.02*x**2+1.2*x+1,x)),60.8)

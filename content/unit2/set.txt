@@ -549,3 +549,57 @@ Write each with a rational denominator, in simplest form.
 ~check Multiplying back, $(\sqrt{7} - 1)(\sqrt{7} + 1) = 6$.
 = $\sqrt{7} - 1$
 ?? simplify(6/(sqrt(7)+1)-sqrt(7)+1)==0
+
+@@mcq 18 | Key idea
+What are the solutions of $4^x - 10 \cdot 2^x + 16 = 0$?
+* $x = 1$ and $x = 3$ :: $2^x = 2$ and $2^x = 8$.
+- $x = 2$ and $x = 8$ :: Those are values of $2^x$. ::: Stopped at the values of $u$.
+- $x = 3$ only :: Both values of $2^x$ are positive. ::: Lost one of the two solutions.
+- $x = 1$ and $x = 4$ :: Work out $2^4$. ::: Halved $8$ instead of writing it as a power of $2$.
+~plan $4^x$ is the square of $2^x$, so solve a quadratic for $2^x$ first.
+>> $u^2 - 10u + 16 = (u - 2)(u - 8) = 0$ || Let $u = 2^x$ and factor.
+~rule Quadratic in disguise | $a = 2$, $p = 1$, $q = -10$, $r = 16$
+>> $2^x = 2$ or $2^x = 8$, so $x = 1$ or $x = 3$ || Go back to $x$.
+~rule Matching exponents | the base is $2$
+~check The two values make the left side $4 - 20 + 16 = 0$ and $64 - 80 + 16 = 0$.
+?? 4-20+16==0 and 64-80+16==0
+@@frq 18 | On-level | One value fails
+(a) [4] Solve $9^x - 6 \cdot 3^x - 27 = 0$.
+~plan See $9^x$ as the square of $3^x$, solve for the block, then ask which values are possible.
+>> $u^2 - 6u - 27 = 0$ || Let $u = 3^x$. || M1
+~rule Quadratic in disguise | $a = 3$, $p = 1$, $q = -6$, $r = -27$
+>> $(u - 9)(u + 3) = 0$, so $u = 9$ or $u = -3$ || Factor and solve for $u$. || A1
+~rule Zero product property | $u - 9 = 0$ or $u + 3 = 0$
+>> Reject $u = -3$, because $3^x > 0$ || Test the sign of each value. || R1
+~rule Exponentials are positive | $b = 3$
+>> $3^x = 9 = 3^2$, so $x = 2$ || Go back to $x$. || A1
+~rule Matching exponents | the base is $3$
+~check The value fits the question, since $9^2 - 6 \cdot 3^2 - 27 = 81 - 54 - 27 = 0$.
+= $x = 2$
+?? 81-54-27==0
+@@mcq 19 | Conclusion
+Which is **not** a solution of $x^4 = 2401$?
+* $49i$ :: $(49i)^2$ is $-2401$, and squaring again is far too large.
+- $-7$ :: An even power removes the sign. ::: Thought a negative number cannot be a solution.
+- $7i$ :: Work out $(7i)^2$, then square it. ::: Thought the solutions must be real.
+- $-7i$ :: Square it twice. ::: Kept only one of the two complex solutions.
+~plan Find all four solutions, then see which option is missing from the list.
+>> $(x^2 - 49)(x^2 + 49) = 0$ || Move $2401$ across and factor.
+~rule Difference of squares | $a = x^2$, $b = 49$
+>> $x = \pm 7$ or $x = \pm 7i$ || Take both square roots each time.
+~rule Roots of a negative number | $k = 49$
+~check $7^4 = 49^2 = 2401$, and $i^4 = 1$, so $7i$ works too.
+?? same_set(solve(x**4-2401,x),[7,-7,7*I,-7*I])
+@@frq 19 | On-level | Four exact solutions
+(a) [4] Solve $2x^4 = 98$, giving all real and complex solutions in exact form.
+~plan Divide first. The number left is a perfect square, so the difference of squares pattern fits.
+>> $x^4 - 49 = 0$ || Divide by $2$ and subtract $49$. || M1
+>> $(x^2 - 7)(x^2 + 7) = 0$ || Factor the difference of squares. || M1
+~rule Difference of squares | $a = x^2$, $b = 7$
+>> $x = \pm\sqrt{7}$ || Solve $x^2 = 7$. || A1
+~rule Square roots of a number | $a = 7$
+>> $x = \pm i\sqrt{7}$ || Solve $x^2 = -7$. || A1
+~rule Roots of a negative number | $k = 7$
+~check $(\sqrt{7})^4 = 49$, and $2 \cdot 49 = 98$.
+= $x = \pm\sqrt{7}$ or $x = \pm i\sqrt{7}$
+?? same_set(solve(2*x**4-98,x),[sqrt(7),-sqrt(7),I*sqrt(7),-I*sqrt(7)])

@@ -1870,6 +1870,153 @@ One solution of a quadratic with real coefficients is $3 - 2i$. What is the othe
 ~check Completing the square says $(x - 1)^2 = -4$, and $(2i)^2$ is indeed $-4$.
 = The left side is $0$, so it is a solution
 
+@@page 19 | Solving x⁴ = k with real and complex solutions | N2.31 | 12, 6 | Complex numbers
+Find all four solutions of an equation such as $x^4 = 16$, not only the real ones.
+@@text More than one root
+A calculator gives the fourth root of $16$ as $2$. But $(-2)^4$, $(2i)^4$ and $(-2i)^4$ are all equal to $16$ as well. A fourth-degree equation $x^4 = k$ with $k > 0$ has **four** solutions: two real and two complex.
+
+To find them all, move everything to one side and factor. $x^4$ is the square of $x^2$, so this is a difference of squares.
+@@ex All four solutions
+Solve $x^4 = 16$.
+~plan Taking a root at once would lose solutions. Factoring keeps all of them.
+>> $x^4 - 16 = 0$ || Subtract $16$ from both sides.
+>> $(x^2 - 4)(x^2 + 4) = 0$ || Factor, since $x^4 = (x^2)^2$ and $16 = 4^2$.
+~rule Difference of squares | $a = x^2$, $b = 4$
+>> $x^2 = 4$ or $x^2 = -4$ || Set each factor equal to zero.
+~rule Zero product property | $x^2 - 4 = 0$ or $x^2 + 4 = 0$
+>> $x = \pm 2$ || Take both square roots of $4$. These are the real solutions.
+~rule Square roots of a number | $a = 4$
+>> $x = \pm 2i$ || Take both square roots of $-4$. These are the complex solutions.
+~rule Roots of a negative number | $k = 4$
+>> [[plot -4 4 -22 22 | fn x^4-16 | pt -2,0 ne −2 | pt 2,0 nw 2 | step 1 10]] || The graph of $y = x^4 - 16$ shows only the two real solutions.
+~check $(2i)^4 = 2^4 \cdot i^4 = 16 \cdot 1 = 16$, because $i^4 = (i^2)^2 = (-1)^2 = 1$.
+= $x = \pm 2$ or $x = \pm 2i$
+@@ex When $k$ is not a perfect fourth power
+Solve $2x^4 - 18 = 0$.
+~plan Clear the $2$ first. Then $9$ is a square, so the same factoring works.
+>> $x^4 - 9 = 0$ || Divide both sides by $2$.
+>> $(x^2 - 3)(x^2 + 3) = 0$ || Factor the difference of squares.
+~rule Difference of squares | $a = x^2$, $b = 3$
+>> $x^2 = 3$ or $x^2 = -3$ || Set each factor equal to zero.
+~rule Zero product property | $x^2 - 3 = 0$ or $x^2 + 3 = 0$
+>> $x = \pm\sqrt{3}$ or $x = \pm i\sqrt{3}$ || Take both square roots each time.
+~rule Square roots of a number | $a = 3$
+~rule Roots of a negative number | $k = 3$
+~check Any one of them can be tested: $(\sqrt{3})^4 = 9$, and $2 \cdot 9 - 18 = 0$.
+= $x = \pm\sqrt{3}$ or $x = \pm i\sqrt{3}$
+@@trap Watch out: read what is asked
+"Find the real solutions" needs two answers here. "Solve, giving all solutions" needs four.
+@@mcq Key idea
+How many solutions does $x^4 = 10\,000$ have?
+* $2$ real and $2$ complex :: They are $\pm 10$ and $\pm 10i$.
+- $1$ real only :: What is $(-10)^4$? ::: Gave only the positive fourth root.
+- $2$ real only :: Factor $x^4 - 10\,000$ and look at the second bracket. ::: Stopped at the real solutions.
+- $4$ real :: The graph of $y = x^4$ meets a horizontal line at most twice. ::: Took all four solutions to be real.
+~plan Factor as a difference of squares and see what each bracket gives.
+>> $(x^2 - 100)(x^2 + 100) = 0$ || Move $10\,000$ across and factor.
+~rule Difference of squares | $a = x^2$, $b = 100$
+>> $x^2 = 100$ gives two real solutions, and $x^2 = -100$ gives two complex ones || Read each bracket.
+~rule Roots of a negative number | $k = 100$
+~check $10^4$ and $(10i)^4$ are both $10\,000$.
+?? same_set(solve(x**4-10000,x),[10,-10,10*I,-10*I])
+@@mcq First step
+Which first step finds **every** solution of $x^4 - 1 = 0$?
+* Factor it as $(x^2 - 1)(x^2 + 1) = 0$ :: Each bracket then gives two solutions.
+- Take the fourth root of $1$ :: That gives one number. ::: Used the root button, which returns only the positive root.
+- Use the quadratic formula with $a = 1$, $b = -1$ :: The equation is not a quadratic in $x$. ::: Read $x^4$ as $x^2$ without a substitution.
+- Factor it as $(x - 1)^4 = 0$ :: Multiply out $(x - 1)^2$ to see the middle term. ::: Raised each term to a power separately.
+~plan Two terms, both of them squares, with a minus sign between them: there is a pattern for that.
+>> $x^4 - 1 = (x^2)^2 - 1^2$ || See two squares.
+>> $(x^2 - 1)(x^2 + 1) = 0$ || Factor the difference of squares.
+~rule Difference of squares | $a = x^2$, $b = 1$
+~check Expand the brackets to confirm: $x^4 + x^2 - x^2 - 1 = x^4 - 1$.
+?? expand((x**2-1)*(x**2+1))==x**4-1
+@@mcq Common mistake
+A student solves $x^2 + 9 = 0$ as part of a longer equation and writes "$x = \pm 3$". What should it be?
+* $x = \pm 3i$ :: Squaring $3i$ gives $-9$.
+- $x = \pm 9i$ :: Square $9i$ and compare. ::: Forgot to take the square root of $9$.
+- $x = 3i$ only :: Square $-3i$ too. ::: Lost the negative root.
+- No solutions of any kind :: The complex numbers include square roots of negatives. ::: Gave the answer for real numbers only.
+~plan Isolate the square and look at the sign on the other side.
+>> $x^2 = -9$ || Subtract $9$ from both sides.
+>> $x = \pm 3i$ || Take both square roots.
+~rule Roots of a negative number | $k = 9$
+~check $(3i)^2 + 9 = -9 + 9 = 0$, and $(-3i)^2 + 9 = 0$ too.
+?? same_set(solve(x**2+9,x),[3*I,-3*I])
+@@mcq Conclusion
+Which is a solution of $x^4 = 1296$?
+* $6i$ :: $6^4 = 1296$ and $i^4 = 1$.
+- $36i$ :: Work out $36^2$ first. ::: Took only one square root.
+- $324$ :: Dividing by $4$ does not undo a fourth power. ::: Divided by the exponent.
+- $6 + i$ :: Each solution is real or a multiple of $i$. ::: Added $i$ to the real solution instead of multiplying.
+~plan Find the real fourth root, then recall what $i^4$ is.
+>> $x^2 = 36$ or $x^2 = -36$ || Factor $x^4 - 1296 = (x^2 - 36)(x^2 + 36)$.
+~rule Difference of squares | $a = x^2$, $b = 36$
+>> $x = \pm 6$ or $x = \pm 6i$ || Take both square roots each time.
+~rule Roots of a negative number | $k = 36$
+~check $(6i)^2 = -36$, and $(-36)^2 = 1296$.
+?? expand((6*I)**4)==1296
+@@frq Basic | The simplest case
+(a) [3] Solve $x^4 = 1$, giving all real and complex solutions.
+~plan Bring the $1$ across so that there is a difference of squares to factor.
+>> $(x^2 - 1)(x^2 + 1) = 0$ || Subtract $1$ and factor. || M1
+~rule Difference of squares | $a = x^2$, $b = 1$
+>> $x^2 = 1$, so $x = \pm 1$ || Solve the first bracket. || A1
+~rule Square roots of a number | $a = 1$
+>> $x^2 = -1$, so $x = \pm i$ || Solve the second bracket. || A1
+~rule Roots of a negative number | $k = 1$
+~check $i^4 = (i^2)^2 = (-1)^2 = 1$, so $i$ works.
+= $x = \pm 1$ or $x = \pm i$
+?? same_set(solve(x**4-1,x),[1,-1,I,-I])
+@@frq On-level | Two real, two complex
+(a) [4] Solve $3x^4 = 75$, giving all solutions in exact form.
+~plan Divide by $3$ first. The number left is a square, though not a fourth power, so roots will stay in the answer.
+>> $x^4 = 25$, so $x^4 - 25 = 0$ || Divide by $3$, then subtract $25$. || M1
+>> $(x^2 - 5)(x^2 + 5) = 0$ || Factor the difference of squares. || M1
+~rule Difference of squares | $a = x^2$, $b = 5$
+>> $x = \pm\sqrt{5}$ || Solve $x^2 = 5$. || A1
+~rule Square roots of a number | $a = 5$
+>> $x = \pm i\sqrt{5}$ || Solve $x^2 = -5$. || A1
+~rule Roots of a negative number | $k = 5$
+~check Raise one of them to the fourth power: $(\sqrt{5})^4 = 25$, and $3 \cdot 25 = 75$.
+= $x = \pm\sqrt{5}$ or $x = \pm i\sqrt{5}$
+?? same_set(solve(3*x**4-75,x),[sqrt(5),-sqrt(5),I*sqrt(5),-I*sqrt(5)])
+(b) [2] The graph of $y = 3x^4 - 75$ is shown. Explain why it meets the $x$-axis only twice, although the equation in part (a) has four solutions.
+
+[[plot -4 4 -90 60 | fn 3*x^4-75 | step 1 30]]
+~plan Think about which numbers the $x$-axis holds.
+>> The two crossings are the real solutions, $\pm\sqrt{5}$ || Match the crossings with the solutions. || A1
+~rule Zeros of a function | $f(x) = 3x^4 - 75$
+>> The $x$-axis shows only real numbers, so $\pm i\sqrt{5}$ cannot appear on it || Say where the other two are. || R1
+~rule Number sets | the axis holds the real numbers
+~check On the graph the crossings are a little beyond $\pm 2$, and $\sqrt{5} \approx 2.24$.
+= Only the two real solutions lie on the $x$-axis
+@@frq Advanced | A middle term, and working backwards
+(a) [4] Solve $x^4 + 5x^2 - 36 = 0$, giving all real and complex solutions.
+~plan Only even powers appear, so treat $x^2$ as a block and factor as a trinomial.
+>> $u^2 + 5u - 36 = 0$ || Let $u = x^2$. || M1
+~rule Substitution | $u$ replaces $x^2$
+>> $(u + 9)(u - 4) = 0$, so $x^2 = -9$ or $x^2 = 4$ || Factor, then put $x^2$ back. || A1
+~rule Zero product property | $u + 9 = 0$ or $u - 4 = 0$
+>> $x = \pm 2$ || Solve $x^2 = 4$. || A1
+~rule Square roots of a number | $a = 4$
+>> $x = \pm 3i$ || Solve $x^2 = -9$. || A1
+~rule Roots of a negative number | $k = 9$
+~check $x = 2$: $16 + 20 - 36 = 0$. $x = 3i$: $81 - 45 - 36 = 0$.
+= $x = \pm 2$ or $x = \pm 3i$
+?? same_set(solve(x**4+5*x**2-36,x),[2,-2,3*I,-3*I])
+(b) [3] One solution of $x^4 = k$ is $x = i\sqrt{2}$. Find $k$ and the other three solutions.
+~plan A solution must fit the equation, so raise it to the fourth power. Then solve as usual.
+>> $k = (i\sqrt{2})^4 = i^4 \cdot (\sqrt{2})^4 = 4$ || Substitute the solution. || M1
+~rule Power of a product | $a = i$, $b = \sqrt{2}$, $n = 4$
+>> $(x^2 - 2)(x^2 + 2) = 0$ || Factor $x^4 - 4$. || M1
+~rule Difference of squares | $a = x^2$, $b = 2$
+>> The others are $-i\sqrt{2}$, $\sqrt{2}$ and $-\sqrt{2}$ || Solve each bracket. || A1
+~rule Roots of a negative number | $k = 2$
+~check $(\sqrt{2})^4 = 4$, the same $k$.
+= $k = 4$; the others are $-i\sqrt{2}$ and $\pm\sqrt{2}$
+?? same_set(solve(x**4-4,x),[sqrt(2),-sqrt(2),I*sqrt(2),-I*sqrt(2)])
+
 @@page 17 | Rationalizing denominators | N2.28 | 2, u1.2 | Radicals
 Rewrite a fraction so that no root is left in the denominator.
 @@text The idea
@@ -2619,3 +2766,205 @@ Solve each equation.
 >> [[plot 0 6 0 4000 | fn 100*2^x | ha 3200 | pt 5,3200 nw (5, 3200) | xl t (hours) | yl bacteria]]
 ~check Counting hour by hour: $200, 400, 800, 1600, 3200$ is five doublings.
 = After $5$ hours
+
+@@frq Advanced | A root in the exponent
+(a) [4] Solve $4^{\sqrt{x}} = 2^{x}$, giving every solution.
+~plan Both bases are powers of $2$, so the exponents can be matched. That leaves an equation with a root in it.
+>> $2^{2\sqrt{x}} = 2^x$, so $2\sqrt{x} = x$ || Write $4$ as $2^2$, multiply the exponents and match them. || M1
+~rule Power of a power | $a = 2$, $m = 2$, $n = \sqrt{x}$
+~rule Matching exponents | the base is $2$
+>> $4x = x^2$ || Square both sides. || M1
+~rule Squaring both sides | $A = 2\sqrt{x}$, $B = x$
+>> $x(x - 4) = 0$, so $x = 0$ or $x = 4$ || Move everything to one side and factor. Do not divide by $x$. || A1
+~rule Zero product property | $x = 0$ or $x - 4 = 0$
+>> $x = 0$: $1 = 1$. $\quad x = 4$: $4^2 = 2^4 = 16$. Keep both. || Test each value in the question, because both sides were squared. || A1
+~rule Solution of an equation | both sides must agree
+>> [[plot -1 6 -2 26 | fn 2^x ; -1 6 | fd 4^(sqrt(x)) ; 0 6 | pt 0,1 nw (0, 1) | pt 4,16 nw (4, 16) | step 1 5]] || The two graphs meet twice. The one with the root is dashed.
+~check In between, at $x = 1$, the sides are $4$ and $2$, so there is no other meeting point there.
+!> Dividing $4x = x^2$ by $x$ loses the solution $x = 0$.
+= $x = 0$ or $x = 4$
+?? 4**0==2**0 and 4**sqrt(4)==2**4
+(b) [4] Solve $3^{\sqrt{x + 6}} = 3^{x}$.
+~plan The bases already match. Matching the exponents gives a root equation, so false answers are possible.
+>> $\sqrt{x + 6} = x$ || Set the exponents equal. || M1
+~rule Matching exponents | the base is $3$
+>> $x + 6 = x^2$ || Square both sides. || M1
+~rule Squaring both sides | $A = \sqrt{x + 6}$, $B = x$
+>> $(x - 3)(x + 2) = 0$, so $x = 3$ or $x = -2$ || Write $x^2 - x - 6 = 0$ and factor. || A1
+~rule Zero product property | $x - 3 = 0$ or $x + 2 = 0$
+>> $x = 3$: $\sqrt{9} = 3$. $\quad x = -2$: $\sqrt{4} = 2$, not $-2$. Reject $-2$. || Test each value. || A1
+~rule Solution of an equation | both sides must agree
+~check For $x = 3$ the left side is $3^{\sqrt{9}} = 27$ and the right side is $3^3 = 27$.
+= $x = 3$
+?? 3**sqrt(9)==3**3 and sqrt(-2+6)!=-2
+
+@@page 18 | Exponential equations in quadratic form | N2.30 | 16, 7, 4 | Exponents
+Solve an exponential equation by seeing the quadratic hidden inside it.
+@@text The hidden square
+The base $4$ is the square of $2$, so $4^x$ is the square of $2^x$: $4^x = (2^2)^x = (2^x)^2$. So an equation that has both $4^x$ and $2^x$ is a **quadratic in disguise**: the block $2^x$ plays the part of the variable.
+
+| Larger power ¦ Smaller power ¦ Link
+| $4^x$ ¦ $2^x$ ¦ $4^x = (2^x)^2$
+| $9^x$ ¦ $3^x$ ¦ $9^x = (3^x)^2$
+| $25^x$ ¦ $5^x$ ¦ $25^x = (5^x)^2$
+@@text The method
+- Name the smaller power: let $u = 2^x$. Then $4^x = u^2$.
+- Solve the quadratic in $u$.
+- Go back to $x$. Solve $2^x = u$ for each value of $u$.
+- Reject any $u$ that is zero or negative, because a power of a positive number is always positive.
+@@ex Two solutions
+Solve $4^x - 6 \cdot 2^x + 8 = 0$.
+~plan The bases are $4$ and $2$, and $4$ is the square of $2$. That makes the first term the square of $2^x$.
+>> $(2^x)^2 - 6 \cdot 2^x + 8 = 0$ || Write $4^x$ as the square of $2^x$.
+~rule Power of a power | $(2^2)^x = 2^{2x} = (2^x)^2$
+>> $u^2 - 6u + 8 = 0$ || Let $u = 2^x$.
+~rule Quadratic in disguise | $a = 2$, $p = 1$, $q = -6$, $r = 8$
+>> $(u - 2)(u - 4) = 0$, so $u = 2$ or $u = 4$ || Factor and solve for $u$.
+~rule Zero product property | $u - 2 = 0$ or $u - 4 = 0$
+>> $2^x = 2^1$ gives $x = 1$, and $2^x = 2^2$ gives $x = 2$ || Put $2^x$ back in place of $u$.
+~rule Matching exponents | the base is $2$
+>> [[plot -2 3 -1 7 | fn 2^x | dash 0,2 | dash 0,4 | pt 1,2 nw u = 2 | pt 2,4 nw u = 4]] || On the curve $y = 2^x$, each height $u$ is reached once: at $x = 1$ and at $x = 2$.
+~check At $x = 1$: $4 - 12 + 8 = 0$. At $x = 2$: $16 - 24 + 8 = 0$.
+= $x = 1$ or $x = 2$
+@@ex One value to reject
+Solve $9^x - 8 \cdot 3^x - 9 = 0$.
+~plan $9^x$ is the square of $3^x$, so this is a quadratic in $3^x$. Expect to test the sign of each answer.
+>> $u^2 - 8u - 9 = 0$ || Let $u = 3^x$, so $9^x = u^2$.
+~rule Quadratic in disguise | $a = 3$, $p = 1$, $q = -8$, $r = -9$
+>> $(u - 9)(u + 1) = 0$, so $u = 9$ or $u = -1$ || Factor and solve for $u$.
+~rule Zero product property | $u - 9 = 0$ or $u + 1 = 0$
+>> $3^x = -1$ has no solution || A power of $3$ cannot be negative, so reject $u = -1$.
+~rule Exponentials are positive | $b = 3$
+>> $3^x = 9 = 3^2$, so $x = 2$ || Use the value that is left.
+~rule Matching exponents | the base is $3$
+~check Put $x = 2$ into the question: $81 - 72 - 9 = 0$.
+= $x = 2$
+@@trap Watch out: $u$ is not the answer
+The quadratic gives values of $u$, which is a power. The question asks for $x$, which is the exponent. One more step is always needed.
+@@mcq First step
+Which substitution turns $49^x - 8 \cdot 7^x + 7 = 0$ into a quadratic?
+* $u = 7^x$ :: Then $49^x = (7^x)^2 = u^2$.
+- $u = 49^x$ :: Then $7^x$ would be a square root of $u$. ::: Named the larger power, which leaves a root in the equation.
+- $u = 7x$ :: The $x$ is an exponent, not a factor. ::: Read $7^x$ as $7$ times $x$.
+- $u = x^2$ :: There is no $x^2$ in the equation. ::: Used the substitution for an equation in $x^4$ and $x^2$.
+~plan Look for the block whose square also appears in the equation.
+>> $49^x = (7^2)^x = (7^x)^2$ || Write the larger power with base $7$.
+~rule Power of a power | $m = 2$, $n = x$
+>> $u^2 - 8u + 7 = 0$ with $u = 7^x$ || Name the block that is squared.
+~rule Quadratic in disguise | $a = 7$, $p = 1$, $q = -8$, $r = 7$
+~check At $x = 1$ the question gives $49 - 56 + 7 = 0$, and so does the quadratic at $u = 7$.
+?? 49-8*7+7==0
+@@mcq Key idea
+Which is equal to $3^{2x}$ for every $x$?
+* $(3^x)^2$ :: Squaring a power doubles its exponent.
+- $2 \cdot 3^x$ :: Try $x = 1$: is $3^2$ the same as $2 \cdot 3$? ::: Moved the $2$ from the exponent to the front.
+- $3^{x^2}$ :: Try $x = 1$: $3^2$ and $3^1$ differ. ::: Squared the exponent instead of doubling it.
+- $9^{2x}$ :: Changing the base to $9$ already uses the $2$. ::: Squared the base and kept the $2$ in the exponent.
+~plan The exponent is a product, $2$ times $x$. Ask which operation multiplies an exponent by $2$.
+>> $3^{2x} = 3^{x \cdot 2} = (3^x)^2$ || Read the product as a power of a power.
+~rule Power of a power | $a = 3$, $m = x$, $n = 2$
+~check At $x = 2$ both $3^4$ and $(3^2)^2$ are $81$.
+?? simplify(3**(2*x)-(3**x)**2)==0
+@@mcq Common mistake
+A student solves $9^x - 12 \cdot 3^x + 27 = 0$, lets $u = 3^x$, finds $u = 3$ or $u = 9$, and writes "$x = 3$ or $x = 9$". What are the correct solutions?
+* $x = 1$ or $x = 2$ :: $3^x = 3$ and $3^x = 9$ still have to be solved.
+- $x = 3$ or $x = 9$ :: Test $x = 3$ in the question. ::: Stopped at $u$ and never went back to $x$.
+- $x = 1$ only :: Both values of $u$ are positive. ::: Rejected a value that is allowed.
+- $x = 9$ or $x = 27$ :: Which number is the exponent? ::: Worked out $3 \cdot u$ instead of solving $3^x = u$.
+~plan The student's values belong to $u$. Undo the substitution to reach $x$.
+>> $3^x = 3 = 3^1$, so $x = 1$ || Put back $3^x$ for the first value.
+~rule Matching exponents | the base is $3$
+>> $3^x = 9 = 3^2$, so $x = 2$ || Do the same for the second value.
+~rule Matching exponents | the base is $3$
+~check Test the corrected values in the question: $9 - 36 + 27 = 0$ and $81 - 108 + 27 = 0$.
+?? 9-36+27==0 and 81-108+27==0
+@@mcq Conclusion
+With $u = 2^x$, an equation becomes $(u + 4)(u - 8) = 0$. How many real solutions $x$ does it have?
+* One, $x = 3$ :: Only $u = 8$ is a possible value of $2^x$.
+- Two, $x = -2$ and $x = 3$ :: $2^{-2}$ is a positive fraction. ::: Turned $2^x = -4$ into $x = -2$.
+- Two, $x = -4$ and $x = 8$ :: Those are values of $u$. ::: Gave the values of $u$ as the answers.
+- None :: One of the two values of $u$ is positive. ::: Rejected both values because one of them fails.
+~plan Solve for $u$, then ask which values a power of $2$ can take.
+>> $u = -4$ or $u = 8$ || Set each factor equal to zero.
+~rule Zero product property | $u + 4 = 0$ or $u - 8 = 0$
+>> [[plot -4 5 -7 12 | fn 2^x | dash 0,-4 | dash 0,8 | pt 3,8 nw (3, 8)]] || The curve $y = 2^x$ reaches the line at height $8$ but never the line at height $-4$.
+>> $2^x = 8$ gives $x = 3$, and $2^x = -4$ is impossible || Go back to $x$.
+~rule Exponentials are positive | $b = 2$
+~check At $x = 3$ the product is $(8 + 4)(8 - 8) = 0$.
+?? (2**3+4)*(2**3-8)==0
+@@frq Basic | Rewrite, then solve
+Consider the equation $16^x - 20 \cdot 4^x + 64 = 0$.
+(a) [1] Let $u = 4^x$. Write the equation as a quadratic in $u$.
+~plan $16$ is the square of $4$, so $16^x$ is the square of $4^x$.
+>> $16^x = (4^x)^2 = u^2$, so $u^2 - 20u + 64 = 0$ || Replace both powers. || A1
+~rule Quadratic in disguise | $a = 4$, $p = 1$, $q = -20$, $r = 64$
+~check At $x = 0$ the question gives $1 - 20 + 64 = 45$, and at $u = 1$ so does the quadratic.
+= $u^2 - 20u + 64 = 0$
+(b) [3] Hence solve $16^x - 20 \cdot 4^x + 64 = 0$.
+~plan Factor the quadratic for $u$, then turn each value into a power of $4$.
+>> $(u - 4)(u - 16) = 0$, so $u = 4$ or $u = 16$ || Find two numbers with product $64$ and sum $-20$. || M1
+~rule Zero product property | $u - 4 = 0$ or $u - 16 = 0$
+>> $4^x = 4^1$, so $x = 1$ || Use $u = 4$. || A1
+~rule Matching exponents | the base is $4$
+>> $4^x = 16 = 4^2$, so $x = 2$ || Use $u = 16$. || A1
+~rule Matching exponents | the base is $4$
+~check $x = 1$ gives $16 - 80 + 64 = 0$, and $x = 2$ gives $256 - 320 + 64 = 0$.
+= $x = 1$ or $x = 2$
+?? 16-20*4+64==0 and 256-20*16+64==0
+@@frq On-level | Watch the sign and the order
+(a) [4] Solve $4^x - 7 \cdot 2^x - 8 = 0$.
+~plan The negative constant means the two values of $u$ have opposite signs, so one of them will fail.
+>> $u^2 - 7u - 8 = 0$ || Let $u$ stand for $2^x$, so $4^x = u^2$. || M1
+~rule Quadratic in disguise | $a = 2$, $p = 1$, $q = -7$, $r = -8$
+>> $(u - 8)(u + 1) = 0$, so $u = 8$ or $u = -1$ || Factor and solve for $u$. || A1
+~rule Zero product property | $u - 8 = 0$ or $u + 1 = 0$
+>> Reject $u = -1$, because $2^x > 0$ || Test the sign of each value. || R1
+~rule Exponentials are positive | $b = 2$
+>> $2^x = 8 = 2^3$, so $x = 3$ || Go back to $x$. || A1
+~rule Matching exponents | the base is $2$
+>> [[plot -4 5 -3 11 | fn 2^x | dash 0,8 | dash 0,-1 | pt 3,8 nw u = 8 | tag -2,-1 s u = −1 | step 1 2]] || The curve $y = 2^x$ reaches the height $u = 8$ but never $u = -1$.
+~check Put $x = 3$ into the left side: $4^3 - 7 \cdot 2^3 - 8 = 64 - 56 - 8 = 0$.
+= $x = 3$
+?? 4**3-7*2**3-8==0
+(b) [4] Solve $25^x + 5 = 6 \cdot 5^x$.
+~plan The terms are out of order. Collect them on one side first, and the quadratic in $5^x$ appears.
+>> $25^x - 6 \cdot 5^x + 5 = 0$ || Subtract $6 \cdot 5^x$ from both sides. || M1
+>> $u^2 - 6u + 5 = 0$ || Let $u = 5^x$. || A1
+~rule Quadratic in disguise | $a = 5$, $p = 1$, $q = -6$, $r = 5$
+>> $(u - 1)(u - 5) = 0$, so $u = 1$ or $u = 5$ || Factor and solve for $u$. || M1
+~rule Zero product property | $u - 1 = 0$ or $u - 5 = 0$
+>> $5^x = 5^0$ or $5^x = 5^1$, so $x = 0$ or $x = 1$ || Write $1$ as $5^0$ and match exponents. || A1
+~rule Zero exponent | $a = 5$
+~rule Matching exponents | the base is $5$
+~check At $x = 0$ both sides are $6$. At $x = 1$ both sides are $30$.
+= $x = 0$ or $x = 1$
+?? 25**0+5==6*5**0 and 25+5==6*5
+@@frq Advanced | A factor in front
+(a) [5] Solve $2^{2x + 1} - 9 \cdot 2^x + 4 = 0$.
+~plan The $+1$ in the exponent hides a factor of $2$. Pull it out, and the rest is a square.
+>> $2^{2x + 1} = 2 \cdot 2^{2x} = 2(2^x)^2$ || Split the exponent, then write the square. || M1
+~rule Product rule | $m = 1$, $n = 2x$
+~rule Power of a power | $a = 2$, $m = x$, $n = 2$
+>> $2u^2 - 9u + 4 = 0$ || Let $u = 2^x$. || A1
+~rule Quadratic in disguise | $a = 2$, $p = 2$, $q = -9$, $r = 4$
+>> $(2u - 1)(u - 4) = 0$, so $u = \dfrac12$ or $u = 4$ || Factor and solve for $u$. || M1
+~rule Zero product property | $2u - 1 = 0$ or $u - 4 = 0$
+>> $2^x = \dfrac12 = 2^{-1}$, so $x = -1$ || A fraction is still positive, so keep it. || A1
+~rule Negative exponent | $a = 2$, $n = 1$
+~rule Matching exponents | the base is $2$
+>> $2^x = 4 = 2^2$, so $x = 2$ || Use the second value. || A1
+~rule Matching exponents | the base is $2$
+~check Both values fit: $2^{-1} - 9 \cdot 2^{-1} + 4 = 0$, and $2^5 - 9 \cdot 2^2 + 4 = 0$.
+= $x = -1$ or $x = 2$
+?? R(1,2)-R(9,2)+4==0 and 2**5-36+4==0
+(b) [3] Show that $4^x + 5 \cdot 2^x + 6 = 0$ has no real solutions.
+~plan Solve for the block $2^x$ and see whether either value is possible.
+>> $u^2 + 5u + 6 = (u + 2)(u + 3) = 0$ || Let $u = 2^x$ and factor. || M1
+~rule Quadratic in disguise | $a = 2$, $p = 1$, $q = 5$, $r = 6$
+>> $u = -2$ or $u = -3$ || Set each factor equal to zero. || A1
+~rule Zero product property | $u + 2 = 0$ or $u + 3 = 0$
+>> $2^x > 0$, so neither value is possible || Compare with the values a power can take. || R1
+~rule Exponentials are positive | $b = 2$
+~check Another view: all three terms on the left are positive, so their sum is always more than $6$.
+= Both values of $2^x$ are negative, so there are no real solutions
+?? set(solve(u**2+5*u+6,u))=={-2,-3}

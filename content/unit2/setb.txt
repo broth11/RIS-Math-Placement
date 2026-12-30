@@ -558,3 +558,57 @@ For which fraction do you need a **conjugate** to rationalize the denominator?
 ~check As decimals, $\dfrac{1}{0.268} - 1.732$ is about $2$.
 = $2$, as required
 ?? simplify(1/(2-sqrt(3))-sqrt(3))==2
+
+@@mcq 18 | First step
+With $u = 5^x$, what does $25^x - 30 = 5^x$ become?
+* $u^2 - u - 30 = 0$ :: $25^x = u^2$, and $5^x$ moves to the left.
+- $5u - u - 30 = 0$ :: $25^x$ is a square, not five times. ::: Replaced $25^x$ by $5 \cdot 5^x$.
+- $u^2 + u - 30 = 0$ :: Check the sign of the term that moves. ::: Added $5^x$ instead of subtracting it.
+- $u^2 - 5u - 30 = 0$ :: How many copies of $5^x$ are there? ::: Put the base in front of $u$.
+~plan Replace each power by $u$ or $u^2$, then collect everything on one side.
+>> $25^x = (5^x)^2 = u^2$ || Write the larger power as a square.
+~rule Power of a power | $(5^2)^x = (5^x)^2$
+>> $u^2 - 30 = u$, so $u^2 - u - 30 = 0$ || Subtract $u$ from both sides.
+~rule Quadratic in disguise | $a = 5$, $p = 1$, $q = -1$, $r = -30$
+~check At $x = 0$ the two sides of the question differ by $1 - 30 - 1 = -30$, and so does the quadratic at $u = 1$.
+?? 1-1-30==1-30-1
+@@frq 18 | On-level | A fraction for the block
+(a) [4] Solve $2 \cdot 4^x - 17 \cdot 2^x + 8 = 0$.
+~plan This is a quadratic in $2^x$ whose first coefficient is $2$, so one value may be a fraction.
+>> $2u^2 - 17u + 8 = 0$ || Let $u = 2^x$. || M1
+~rule Quadratic in disguise | $a = 2$, $p = 2$, $q = -17$, $r = 8$
+>> $(2u - 1)(u - 8) = 0$, so $u = \dfrac12$ or $u = 8$ || Factor and solve for $u$. || A1
+~rule Zero product property | $2u - 1 = 0$ or $u - 8 = 0$
+>> $2^x = 2^{-1}$, so $x = -1$ || Write the fraction as a power of $2$. || A1
+~rule Negative exponent | $a = 2$, $n = 1$
+~rule Matching exponents | the base is $2$
+>> $2^x = 2^3$, so $x = 3$ || Use the second value. || A1
+~rule Matching exponents | the base is $2$
+~check In the question, $x = -1$ makes $\tfrac12 - \tfrac{17}{2} + 8 = 0$, and $x = 3$ makes $128 - 136 + 8 = 0$.
+= $x = -1$ or $x = 3$
+?? R(2,4)-R(17,2)+8==0 and 2*64-17*8+8==0
+@@mcq 19 | Key idea
+The solutions of $x^4 = k$ are $\pm 5\sqrt{2}$ and $\pm 5i\sqrt{2}$. What is $k$?
+* $2500$ :: $(5\sqrt{2})^2 = 50$, and $50^2 = 2500$.
+- $50$ :: That is the square of a solution. ::: Squared once and stopped.
+- $-2500$ :: Raise a real solution to the fourth power. ::: Took the complex solutions to mean that $k$ is negative.
+- $1250$ :: The root is raised to the fourth power too. ::: Used $(\sqrt{2})^4 = 2$ instead of $4$.
+~plan Any solution must fit the equation, so choose the easiest one and raise it to the fourth power.
+>> $(5\sqrt{2})^4 = 5^4 \cdot (\sqrt{2})^4 = 625 \cdot 4 = 2500$ || Substitute a real solution.
+~rule Power of a product | $a = 5$, $b = \sqrt{2}$, $n = 4$
+~check The complex pair agrees: $(5i\sqrt{2})^2 = -50$, and $(-50)^2 = 2500$.
+?? expand((5*I*sqrt(2))**4)==2500
+@@frq 19 | On-level | A quadratic in x²
+(a) [4] Solve $x^4 - x^2 - 12 = 0$, giving all real and complex solutions.
+~plan Only $x^4$, $x^2$ and a number appear, so factor with $x^2$ as the block.
+>> $(x^2 - 4)(x^2 + 3) = 0$ || Find two numbers with product $-12$ and sum $-1$. || M1
+~rule Factoring a trinomial | $p = -4$, $q = 3$, with $x^2$ as the variable
+>> $x^2 = 4$ or $x^2 = -3$ || Set each factor equal to zero. || A1
+~rule Zero product property | $x^2 - 4 = 0$ or $x^2 + 3 = 0$
+>> $x = \pm 2$ || Take both square roots of $4$. || A1
+~rule Square roots of a number | $a = 4$
+>> $x = \pm i\sqrt{3}$ || Take both square roots of $-3$. || A1
+~rule Roots of a negative number | $k = 3$
+~check Test one of each kind. For $x = 2$, $16 - 4 - 12 = 0$. For $x = i\sqrt{3}$, $9 + 3 - 12 = 0$.
+= $x = \pm 2$ or $x = \pm i\sqrt{3}$
+?? same_set(solve(x**4-x**2-12,x),[2,-2,I*sqrt(3),-I*sqrt(3)])

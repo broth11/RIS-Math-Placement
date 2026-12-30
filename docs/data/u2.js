@@ -8526,6 +8526,703 @@ window.UNITS.u2={
    "mai": false
   },
   {
+   "n": 19,
+   "title": "Solving x⁴ = k with real and complex solutions",
+   "skills": "N2.31",
+   "topic": "Complex numbers",
+   "uses": [
+    12,
+    6
+   ],
+   "goal": "Find all four solutions of an equation such as $x^4 = 16$, not only the real ones.",
+   "blocks": [
+    {
+     "k": "text",
+     "h": "More than one root",
+     "t": "A calculator gives the fourth root of $16$ as $2$. But $(-2)^4$, $(2i)^4$ and $(-2i)^4$ are all equal to $16$ as well. A fourth-degree equation $x^4 = k$ with $k > 0$ has **four** solutions: two real and two complex.\n\nTo find them all, move everything to one side and factor. $x^4$ is the square of $x^2$, so this is a difference of squares."
+    },
+    {
+     "k": "ex",
+     "h": "All four solutions",
+     "t": "Solve $x^4 = 16$.",
+     "sol": [
+      {
+       "p": "Taking a root at once would lose solutions. Factoring keeps all of them."
+      },
+      {
+       "w": "$x^4 - 16 = 0$",
+       "r": "Subtract $16$ from both sides."
+      },
+      {
+       "w": "$(x^2 - 4)(x^2 + 4) = 0$",
+       "r": "Factor, since $x^4 = (x^2)^2$ and $16 = 4^2$.",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = x^2$, $b = 4$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "w": "$x^2 = 4$ or $x^2 = -4$",
+       "r": "Set each factor equal to zero.",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$x^2 - 4 = 0$ or $x^2 + 4 = 0$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "w": "$x = \\pm 2$",
+       "r": "Take both square roots of $4$. These are the real solutions.",
+       "rules": [
+        [
+         "Square roots of a number",
+         "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+         "$a = 4$"
+        ]
+       ],
+       "y": "A negative number squared is positive, so both signs give back $a$."
+      },
+      {
+       "w": "$x = \\pm 2i$",
+       "r": "Take both square roots of $-4$. These are the complex solutions.",
+       "rules": [
+        [
+         "Roots of a negative number",
+         "$u^2 = -k$ with $k > 0$ gives $u = \\pm i\\sqrt{k}$",
+         "$k = 4$"
+        ]
+       ],
+       "y": "Squaring $i\\sqrt{k}$ and squaring $-i\\sqrt{k}$ both give $-k$."
+      },
+      {
+       "f": "[[plot -4 4 -22 22 | fn x^4-16 | pt -2,0 ne −2 | pt 2,0 nw 2 | step 1 10]]",
+       "c": "The graph of $y = x^4 - 16$ shows only the two real solutions."
+      },
+      {
+       "k": "$(2i)^4 = 2^4 \\cdot i^4 = 16 \\cdot 1 = 16$, because $i^4 = (i^2)^2 = (-1)^2 = 1$."
+      }
+     ],
+     "ans": "$x = \\pm 2$ or $x = \\pm 2i$"
+    },
+    {
+     "k": "ex",
+     "h": "When $k$ is not a perfect fourth power",
+     "t": "Solve $2x^4 - 18 = 0$.",
+     "sol": [
+      {
+       "p": "Clear the $2$ first. Then $9$ is a square, so the same factoring works."
+      },
+      {
+       "w": "$x^4 - 9 = 0$",
+       "r": "Divide both sides by $2$."
+      },
+      {
+       "w": "$(x^2 - 3)(x^2 + 3) = 0$",
+       "r": "Factor the difference of squares.",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = x^2$, $b = 3$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "w": "$x^2 = 3$ or $x^2 = -3$",
+       "r": "Set each factor equal to zero.",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$x^2 - 3 = 0$ or $x^2 + 3 = 0$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "w": "$x = \\pm\\sqrt{3}$ or $x = \\pm i\\sqrt{3}$",
+       "r": "Take both square roots each time.",
+       "rules": [
+        [
+         "Square roots of a number",
+         "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+         "$a = 3$"
+        ],
+        [
+         "Roots of a negative number",
+         "$u^2 = -k$ with $k > 0$ gives $u = \\pm i\\sqrt{k}$",
+         "$k = 3$"
+        ]
+       ],
+       "y": "A negative number squared is positive, so both signs give back $a$.\nSquaring $i\\sqrt{k}$ and squaring $-i\\sqrt{k}$ both give $-k$."
+      },
+      {
+       "k": "Any one of them can be tested: $(\\sqrt{3})^4 = 9$, and $2 \\cdot 9 - 18 = 0$."
+      }
+     ],
+     "ans": "$x = \\pm\\sqrt{3}$ or $x = \\pm i\\sqrt{3}$"
+    },
+    {
+     "k": "trap",
+     "h": "Watch out: read what is asked",
+     "t": "\"Find the real solutions\" needs two answers here. \"Solve, giving all solutions\" needs four."
+    }
+   ],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "u2-p19-m1",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "How many solutions does $x^4 = 10\\,000$ have?",
+     "opts": [
+      {
+       "t": "$1$ real only",
+       "fb": "What is $(-10)^4$?",
+       "ok": false,
+       "y": "Gave only the positive fourth root."
+      },
+      {
+       "t": "$4$ real",
+       "fb": "The graph of $y = x^4$ meets a horizontal line at most twice.",
+       "ok": false,
+       "y": "Took all four solutions to be real."
+      },
+      {
+       "t": "$2$ real only",
+       "fb": "Factor $x^4 - 10\\,000$ and look at the second bracket.",
+       "ok": false,
+       "y": "Stopped at the real solutions."
+      },
+      {
+       "t": "$2$ real and $2$ complex",
+       "fb": "They are $\\pm 10$ and $\\pm 10i$.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "Factor as a difference of squares and see what each bracket gives."
+      },
+      {
+       "w": "$(x^2 - 100)(x^2 + 100) = 0$",
+       "r": "Move $10\\,000$ across and factor.",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = x^2$, $b = 100$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "w": "$x^2 = 100$ gives two real solutions, and $x^2 = -100$ gives two complex ones",
+       "r": "Read each bracket.",
+       "rules": [
+        [
+         "Roots of a negative number",
+         "$u^2 = -k$ with $k > 0$ gives $u = \\pm i\\sqrt{k}$",
+         "$k = 100$"
+        ]
+       ],
+       "y": "Squaring $i\\sqrt{k}$ and squaring $-i\\sqrt{k}$ both give $-k$."
+      },
+      {
+       "k": "$10^4$ and $(10i)^4$ are both $10\\,000$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "u2-p19-m2",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "Which first step finds **every** solution of $x^4 - 1 = 0$?",
+     "opts": [
+      {
+       "t": "Factor it as $(x^2 - 1)(x^2 + 1) = 0$",
+       "fb": "Each bracket then gives two solutions.",
+       "ok": true
+      },
+      {
+       "t": "Take the fourth root of $1$",
+       "fb": "That gives one number.",
+       "ok": false,
+       "y": "Used the root button, which returns only the positive root."
+      },
+      {
+       "t": "Factor it as $(x - 1)^4 = 0$",
+       "fb": "Multiply out $(x - 1)^2$ to see the middle term.",
+       "ok": false,
+       "y": "Raised each term to a power separately."
+      },
+      {
+       "t": "Use the quadratic formula with $a = 1$, $b = -1$",
+       "fb": "The equation is not a quadratic in $x$.",
+       "ok": false,
+       "y": "Read $x^4$ as $x^2$ without a substitution."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Two terms, both of them squares, with a minus sign between them: there is a pattern for that."
+      },
+      {
+       "w": "$x^4 - 1 = (x^2)^2 - 1^2$",
+       "r": "See two squares."
+      },
+      {
+       "w": "$(x^2 - 1)(x^2 + 1) = 0$",
+       "r": "Factor the difference of squares.",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = x^2$, $b = 1$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "k": "Expand the brackets to confirm: $x^4 + x^2 - x^2 - 1 = x^4 - 1$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "u2-p19-m3",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "A student solves $x^2 + 9 = 0$ as part of a longer equation and writes \"$x = \\pm 3$\". What should it be?",
+     "opts": [
+      {
+       "t": "$x = 3i$ only",
+       "fb": "Square $-3i$ too.",
+       "ok": false,
+       "y": "Lost the negative root."
+      },
+      {
+       "t": "No solutions of any kind",
+       "fb": "The complex numbers include square roots of negatives.",
+       "ok": false,
+       "y": "Gave the answer for real numbers only."
+      },
+      {
+       "t": "$x = \\pm 9i$",
+       "fb": "Square $9i$ and compare.",
+       "ok": false,
+       "y": "Forgot to take the square root of $9$."
+      },
+      {
+       "t": "$x = \\pm 3i$",
+       "fb": "Squaring $3i$ gives $-9$.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "Isolate the square and look at the sign on the other side."
+      },
+      {
+       "w": "$x^2 = -9$",
+       "r": "Subtract $9$ from both sides."
+      },
+      {
+       "w": "$x = \\pm 3i$",
+       "r": "Take both square roots.",
+       "rules": [
+        [
+         "Roots of a negative number",
+         "$u^2 = -k$ with $k > 0$ gives $u = \\pm i\\sqrt{k}$",
+         "$k = 9$"
+        ]
+       ],
+       "y": "Squaring $i\\sqrt{k}$ and squaring $-i\\sqrt{k}$ both give $-k$."
+      },
+      {
+       "k": "$(3i)^2 + 9 = -9 + 9 = 0$, and $(-3i)^2 + 9 = 0$ too."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "u2-p19-m4",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "Which is a solution of $x^4 = 1296$?",
+     "opts": [
+      {
+       "t": "$6 + i$",
+       "fb": "Each solution is real or a multiple of $i$.",
+       "ok": false,
+       "y": "Added $i$ to the real solution instead of multiplying."
+      },
+      {
+       "t": "$324$",
+       "fb": "Dividing by $4$ does not undo a fourth power.",
+       "ok": false,
+       "y": "Divided by the exponent."
+      },
+      {
+       "t": "$6i$",
+       "fb": "$6^4 = 1296$ and $i^4 = 1$.",
+       "ok": true
+      },
+      {
+       "t": "$36i$",
+       "fb": "Work out $36^2$ first.",
+       "ok": false,
+       "y": "Took only one square root."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Find the real fourth root, then recall what $i^4$ is."
+      },
+      {
+       "w": "$x^2 = 36$ or $x^2 = -36$",
+       "r": "Factor $x^4 - 1296 = (x^2 - 36)(x^2 + 36)$.",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = x^2$, $b = 36$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "w": "$x = \\pm 6$ or $x = \\pm 6i$",
+       "r": "Take both square roots each time.",
+       "rules": [
+        [
+         "Roots of a negative number",
+         "$u^2 = -k$ with $k > 0$ gives $u = \\pm i\\sqrt{k}$",
+         "$k = 36$"
+        ]
+       ],
+       "y": "Squaring $i\\sqrt{k}$ and squaring $-i\\sqrt{k}$ both give $-k$."
+      },
+      {
+       "k": "$(6i)^2 = -36$, and $(-36)^2 = 1296$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "u2-p19-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "The simplest case",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Solve $x^4 = 1$, giving all real and complex solutions.",
+       "sol": [
+        {
+         "p": "Bring the $1$ across so that there is a difference of squares to factor."
+        },
+        {
+         "w": "$(x^2 - 1)(x^2 + 1) = 0$",
+         "r": "Subtract $1$ and factor.",
+         "m": "M1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$a = x^2$, $b = 1$"
+          ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+        },
+        {
+         "w": "$x^2 = 1$, so $x = \\pm 1$",
+         "r": "Solve the first bracket.",
+         "m": "A1",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "$a = 1$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
+        },
+        {
+         "w": "$x^2 = -1$, so $x = \\pm i$",
+         "r": "Solve the second bracket.",
+         "m": "A1",
+         "rules": [
+          [
+           "Roots of a negative number",
+           "$u^2 = -k$ with $k > 0$ gives $u = \\pm i\\sqrt{k}$",
+           "$k = 1$"
+          ]
+         ],
+         "y": "Squaring $i\\sqrt{k}$ and squaring $-i\\sqrt{k}$ both give $-k$."
+        },
+        {
+         "k": "$i^4 = (i^2)^2 = (-1)^2 = 1$, so $i$ works."
+        }
+       ],
+       "ans": "$x = \\pm 1$ or $x = \\pm i$"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "id": "u2-p19-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Two real, two complex",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 4,
+       "text": "Solve $3x^4 = 75$, giving all solutions in exact form.",
+       "sol": [
+        {
+         "p": "Divide by $3$ first. The number left is a square, though not a fourth power, so roots will stay in the answer."
+        },
+        {
+         "w": "$x^4 = 25$, so $x^4 - 25 = 0$",
+         "r": "Divide by $3$, then subtract $25$.",
+         "m": "M1"
+        },
+        {
+         "w": "$(x^2 - 5)(x^2 + 5) = 0$",
+         "r": "Factor the difference of squares.",
+         "m": "M1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$a = x^2$, $b = 5$"
+          ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+        },
+        {
+         "w": "$x = \\pm\\sqrt{5}$",
+         "r": "Solve $x^2 = 5$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "$a = 5$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
+        },
+        {
+         "w": "$x = \\pm i\\sqrt{5}$",
+         "r": "Solve $x^2 = -5$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Roots of a negative number",
+           "$u^2 = -k$ with $k > 0$ gives $u = \\pm i\\sqrt{k}$",
+           "$k = 5$"
+          ]
+         ],
+         "y": "Squaring $i\\sqrt{k}$ and squaring $-i\\sqrt{k}$ both give $-k$."
+        },
+        {
+         "k": "Raise one of them to the fourth power: $(\\sqrt{5})^4 = 25$, and $3 \\cdot 25 = 75$."
+        }
+       ],
+       "ans": "$x = \\pm\\sqrt{5}$ or $x = \\pm i\\sqrt{5}$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "The graph of $y = 3x^4 - 75$ is shown. Explain why it meets the $x$-axis only twice, although the equation in part (a) has four solutions.\n\n[[plot -4 4 -90 60 | fn 3*x^4-75 | step 1 30]]",
+       "sol": [
+        {
+         "p": "Think about which numbers the $x$-axis holds."
+        },
+        {
+         "w": "The two crossings are the real solutions, $\\pm\\sqrt{5}$",
+         "r": "Match the crossings with the solutions.",
+         "m": "A1",
+         "rules": [
+          [
+           "Zeros of a function",
+           "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+           "$f(x) = 3x^4 - 75$"
+          ]
+         ],
+         "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
+        },
+        {
+         "w": "The $x$-axis shows only real numbers, so $\\pm i\\sqrt{5}$ cannot appear on it",
+         "r": "Say where the other two are.",
+         "m": "R1",
+         "rules": [
+          [
+           "Number sets",
+           "natural $\\subset$ integer $\\subset$ rational $\\subset$ real $\\subset$ complex",
+           "the axis holds the real numbers"
+          ]
+         ],
+         "y": "Each set is built by adding new numbers to the one before it, so nothing is lost on the way."
+        },
+        {
+         "k": "On the graph the crossings are a little beyond $\\pm 2$, and $\\sqrt{5} \\approx 2.24$."
+        }
+       ],
+       "ans": "Only the two real solutions lie on the $x$-axis"
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "id": "u2-p19-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "A middle term, and working backwards",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 4,
+       "text": "Solve $x^4 + 5x^2 - 36 = 0$, giving all real and complex solutions.",
+       "sol": [
+        {
+         "p": "Only even powers appear, so treat $x^2$ as a block and factor as a trinomial."
+        },
+        {
+         "w": "$u^2 + 5u - 36 = 0$",
+         "r": "Let $u = x^2$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Substitution",
+           "if two expressions are equal, one can replace the other",
+           "$u$ replaces $x^2$"
+          ]
+         ],
+         "y": "Equal things have the same value, so swapping them changes nothing."
+        },
+        {
+         "w": "$(u + 9)(u - 4) = 0$, so $x^2 = -9$ or $x^2 = 4$",
+         "r": "Factor, then put $x^2$ back.",
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$u + 9 = 0$ or $u - 4 = 0$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+        },
+        {
+         "w": "$x = \\pm 2$",
+         "r": "Solve $x^2 = 4$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "$a = 4$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
+        },
+        {
+         "w": "$x = \\pm 3i$",
+         "r": "Solve $x^2 = -9$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Roots of a negative number",
+           "$u^2 = -k$ with $k > 0$ gives $u = \\pm i\\sqrt{k}$",
+           "$k = 9$"
+          ]
+         ],
+         "y": "Squaring $i\\sqrt{k}$ and squaring $-i\\sqrt{k}$ both give $-k$."
+        },
+        {
+         "k": "$x = 2$: $16 + 20 - 36 = 0$. $x = 3i$: $81 - 45 - 36 = 0$."
+        }
+       ],
+       "ans": "$x = \\pm 2$ or $x = \\pm 3i$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "One solution of $x^4 = k$ is $x = i\\sqrt{2}$. Find $k$ and the other three solutions.",
+       "sol": [
+        {
+         "p": "A solution must fit the equation, so raise it to the fourth power. Then solve as usual."
+        },
+        {
+         "w": "$k = (i\\sqrt{2})^4 = i^4 \\cdot (\\sqrt{2})^4 = 4$",
+         "r": "Substitute the solution.",
+         "m": "M1",
+         "rules": [
+          [
+           "Power of a product",
+           "$(ab)^n = a^n b^n$",
+           "$a = i$, $b = \\sqrt{2}$, $n = 4$"
+          ]
+         ],
+         "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$."
+        },
+        {
+         "w": "$(x^2 - 2)(x^2 + 2) = 0$",
+         "r": "Factor $x^4 - 4$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$a = x^2$, $b = 2$"
+          ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+        },
+        {
+         "w": "The others are $-i\\sqrt{2}$, $\\sqrt{2}$ and $-\\sqrt{2}$",
+         "r": "Solve each bracket.",
+         "m": "A1",
+         "rules": [
+          [
+           "Roots of a negative number",
+           "$u^2 = -k$ with $k > 0$ gives $u = \\pm i\\sqrt{k}$",
+           "$k = 2$"
+          ]
+         ],
+         "y": "Squaring $i\\sqrt{k}$ and squaring $-i\\sqrt{k}$ both give $-k$."
+        },
+        {
+         "k": "$(\\sqrt{2})^4 = 4$, the same $k$."
+        }
+       ],
+       "ans": "$k = 4$; the others are $-i\\sqrt{2}$ and $\\pm\\sqrt{2}$"
+      }
+     ],
+     "marks": 7
+    }
+   ],
+   "calc": false,
+   "mai": false
+  },
+  {
    "n": 17,
    "title": "Rationalizing denominators",
    "skills": "N2.28",
@@ -11940,6 +12637,955 @@ window.UNITS.u2={
       }
      ],
      "marks": 7
+    },
+    {
+     "id": "u2-p16-f4",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "A root in the exponent",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 4,
+       "text": "Solve $4^{\\sqrt{x}} = 2^{x}$, giving every solution.",
+       "sol": [
+        {
+         "p": "Both bases are powers of $2$, so the exponents can be matched. That leaves an equation with a root in it."
+        },
+        {
+         "w": "$2^{2\\sqrt{x}} = 2^x$, so $2\\sqrt{x} = x$",
+         "r": "Write $4$ as $2^2$, multiply the exponents and match them.",
+         "m": "M1",
+         "rules": [
+          [
+           "Power of a power",
+           "$(a^m)^n = a^{mn}$",
+           "$a = 2$, $m = 2$, $n = \\sqrt{x}$"
+          ],
+          [
+           "Matching exponents",
+           "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+           "the base is $2$"
+          ]
+         ],
+         "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$.\nPowers of such a base never repeat a value, so equal powers need equal exponents."
+        },
+        {
+         "w": "$4x = x^2$",
+         "r": "Square both sides.",
+         "m": "M1",
+         "rules": [
+          [
+           "Squaring both sides",
+           "$A = B$ leads to $A^2 = B^2$, but not the other way round",
+           "$A = 2\\sqrt{x}$, $B = x$"
+          ]
+         ],
+         "y": "Opposite numbers have the same square, so squaring can let in answers that the first equation rejects. Check them."
+        },
+        {
+         "w": "$x(x - 4) = 0$, so $x = 0$ or $x = 4$",
+         "r": "Move everything to one side and factor. Do not divide by $x$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$x = 0$ or $x - 4 = 0$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+        },
+        {
+         "w": "$x = 0$: $1 = 1$. $\\quad x = 4$: $4^2 = 2^4 = 16$. Keep both.",
+         "r": "Test each value in the question, because both sides were squared.",
+         "m": "A1",
+         "rules": [
+          [
+           "Solution of an equation",
+           "a value that makes both sides equal",
+           "both sides must agree"
+          ]
+         ],
+         "y": "Putting that value in turns the equation into a true statement, so substituting is the test."
+        },
+        {
+         "f": "[[plot -1 6 -2 26 | fn 2^x ; -1 6 | fd 4^(sqrt(x)) ; 0 6 | pt 0,1 nw (0, 1) | pt 4,16 nw (4, 16) | step 1 5]]",
+         "c": "The two graphs meet twice. The one with the root is dashed."
+        },
+        {
+         "k": "In between, at $x = 1$, the sides are $4$ and $2$, so there is no other meeting point there."
+        },
+        {
+         "n": "Dividing $4x = x^2$ by $x$ loses the solution $x = 0$."
+        }
+       ],
+       "ans": "$x = 0$ or $x = 4$"
+      },
+      {
+       "label": "b",
+       "marks": 4,
+       "text": "Solve $3^{\\sqrt{x + 6}} = 3^{x}$.",
+       "sol": [
+        {
+         "p": "The bases already match. Matching the exponents gives a root equation, so false answers are possible."
+        },
+        {
+         "w": "$\\sqrt{x + 6} = x$",
+         "r": "Set the exponents equal.",
+         "m": "M1",
+         "rules": [
+          [
+           "Matching exponents",
+           "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+           "the base is $3$"
+          ]
+         ],
+         "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
+        },
+        {
+         "w": "$x + 6 = x^2$",
+         "r": "Square both sides.",
+         "m": "M1",
+         "rules": [
+          [
+           "Squaring both sides",
+           "$A = B$ leads to $A^2 = B^2$, but not the other way round",
+           "$A = \\sqrt{x + 6}$, $B = x$"
+          ]
+         ],
+         "y": "Opposite numbers have the same square, so squaring can let in answers that the first equation rejects. Check them."
+        },
+        {
+         "w": "$(x - 3)(x + 2) = 0$, so $x = 3$ or $x = -2$",
+         "r": "Write $x^2 - x - 6 = 0$ and factor.",
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$x - 3 = 0$ or $x + 2 = 0$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+        },
+        {
+         "w": "$x = 3$: $\\sqrt{9} = 3$. $\\quad x = -2$: $\\sqrt{4} = 2$, not $-2$. Reject $-2$.",
+         "r": "Test each value.",
+         "m": "A1",
+         "rules": [
+          [
+           "Solution of an equation",
+           "a value that makes both sides equal",
+           "both sides must agree"
+          ]
+         ],
+         "y": "Putting that value in turns the equation into a true statement, so substituting is the test."
+        },
+        {
+         "k": "For $x = 3$ the left side is $3^{\\sqrt{9}} = 27$ and the right side is $3^3 = 27$."
+        }
+       ],
+       "ans": "$x = 3$"
+      }
+     ],
+     "marks": 8
+    }
+   ],
+   "calc": false,
+   "mai": false
+  },
+  {
+   "n": 18,
+   "title": "Exponential equations in quadratic form",
+   "skills": "N2.30",
+   "topic": "Exponents",
+   "uses": [
+    16,
+    7,
+    4
+   ],
+   "goal": "Solve an exponential equation by seeing the quadratic hidden inside it.",
+   "blocks": [
+    {
+     "k": "text",
+     "h": "The hidden square",
+     "t": "The base $4$ is the square of $2$, so $4^x$ is the square of $2^x$: $4^x = (2^2)^x = (2^x)^2$. So an equation that has both $4^x$ and $2^x$ is a **quadratic in disguise**: the block $2^x$ plays the part of the variable.\n\n| Larger power ¦ Smaller power ¦ Link\n| $4^x$ ¦ $2^x$ ¦ $4^x = (2^x)^2$\n| $9^x$ ¦ $3^x$ ¦ $9^x = (3^x)^2$\n| $25^x$ ¦ $5^x$ ¦ $25^x = (5^x)^2$"
+    },
+    {
+     "k": "text",
+     "h": "The method",
+     "t": "- Name the smaller power: let $u = 2^x$. Then $4^x = u^2$.\n- Solve the quadratic in $u$.\n- Go back to $x$. Solve $2^x = u$ for each value of $u$.\n- Reject any $u$ that is zero or negative, because a power of a positive number is always positive."
+    },
+    {
+     "k": "ex",
+     "h": "Two solutions",
+     "t": "Solve $4^x - 6 \\cdot 2^x + 8 = 0$.",
+     "sol": [
+      {
+       "p": "The bases are $4$ and $2$, and $4$ is the square of $2$. That makes the first term the square of $2^x$."
+      },
+      {
+       "w": "$(2^x)^2 - 6 \\cdot 2^x + 8 = 0$",
+       "r": "Write $4^x$ as the square of $2^x$.",
+       "rules": [
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         "$(2^2)^x = 2^{2x} = (2^x)^2$"
+        ]
+       ],
+       "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+      },
+      {
+       "w": "$u^2 - 6u + 8 = 0$",
+       "r": "Let $u = 2^x$.",
+       "rules": [
+        [
+         "Quadratic in disguise",
+         "$p\\,a^{2x} + q\\,a^x + r = 0$ becomes $pu^2 + qu + r = 0$ when $u = a^x$",
+         "$a = 2$, $p = 1$, $q = -6$, $r = 8$"
+        ]
+       ],
+       "y": "By the power of a power rule $a^{2x} = (a^x)^2$, so the first term is the square of the block $a^x$ in the second."
+      },
+      {
+       "w": "$(u - 2)(u - 4) = 0$, so $u = 2$ or $u = 4$",
+       "r": "Factor and solve for $u$.",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$u - 2 = 0$ or $u - 4 = 0$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "w": "$2^x = 2^1$ gives $x = 1$, and $2^x = 2^2$ gives $x = 2$",
+       "r": "Put $2^x$ back in place of $u$.",
+       "rules": [
+        [
+         "Matching exponents",
+         "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+         "the base is $2$"
+        ]
+       ],
+       "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
+      },
+      {
+       "f": "[[plot -2 3 -1 7 | fn 2^x | dash 0,2 | dash 0,4 | pt 1,2 nw u = 2 | pt 2,4 nw u = 4]]",
+       "c": "On the curve $y = 2^x$, each height $u$ is reached once: at $x = 1$ and at $x = 2$."
+      },
+      {
+       "k": "At $x = 1$: $4 - 12 + 8 = 0$. At $x = 2$: $16 - 24 + 8 = 0$."
+      }
+     ],
+     "ans": "$x = 1$ or $x = 2$"
+    },
+    {
+     "k": "ex",
+     "h": "One value to reject",
+     "t": "Solve $9^x - 8 \\cdot 3^x - 9 = 0$.",
+     "sol": [
+      {
+       "p": "$9^x$ is the square of $3^x$, so this is a quadratic in $3^x$. Expect to test the sign of each answer."
+      },
+      {
+       "w": "$u^2 - 8u - 9 = 0$",
+       "r": "Let $u = 3^x$, so $9^x = u^2$.",
+       "rules": [
+        [
+         "Quadratic in disguise",
+         "$p\\,a^{2x} + q\\,a^x + r = 0$ becomes $pu^2 + qu + r = 0$ when $u = a^x$",
+         "$a = 3$, $p = 1$, $q = -8$, $r = -9$"
+        ]
+       ],
+       "y": "By the power of a power rule $a^{2x} = (a^x)^2$, so the first term is the square of the block $a^x$ in the second."
+      },
+      {
+       "w": "$(u - 9)(u + 1) = 0$, so $u = 9$ or $u = -1$",
+       "r": "Factor and solve for $u$.",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$u - 9 = 0$ or $u + 1 = 0$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "w": "$3^x = -1$ has no solution",
+       "r": "A power of $3$ cannot be negative, so reject $u = -1$.",
+       "rules": [
+        [
+         "Exponentials are positive",
+         "$b^x > 0$ for every real $x$, when $b > 0$",
+         "$b = 3$"
+        ]
+       ],
+       "y": "Multiplying or dividing by a positive number never gives zero or a negative number."
+      },
+      {
+       "w": "$3^x = 9 = 3^2$, so $x = 2$",
+       "r": "Use the value that is left.",
+       "rules": [
+        [
+         "Matching exponents",
+         "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+         "the base is $3$"
+        ]
+       ],
+       "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
+      },
+      {
+       "k": "Put $x = 2$ into the question: $81 - 72 - 9 = 0$."
+      }
+     ],
+     "ans": "$x = 2$"
+    },
+    {
+     "k": "trap",
+     "h": "Watch out: $u$ is not the answer",
+     "t": "The quadratic gives values of $u$, which is a power. The question asks for $x$, which is the exponent. One more step is always needed."
+    }
+   ],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "u2-p18-m1",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "Which substitution turns $49^x - 8 \\cdot 7^x + 7 = 0$ into a quadratic?",
+     "opts": [
+      {
+       "t": "$u = 7^x$",
+       "fb": "Then $49^x = (7^x)^2 = u^2$.",
+       "ok": true
+      },
+      {
+       "t": "$u = 7x$",
+       "fb": "The $x$ is an exponent, not a factor.",
+       "ok": false,
+       "y": "Read $7^x$ as $7$ times $x$."
+      },
+      {
+       "t": "$u = x^2$",
+       "fb": "There is no $x^2$ in the equation.",
+       "ok": false,
+       "y": "Used the substitution for an equation in $x^4$ and $x^2$."
+      },
+      {
+       "t": "$u = 49^x$",
+       "fb": "Then $7^x$ would be a square root of $u$.",
+       "ok": false,
+       "y": "Named the larger power, which leaves a root in the equation."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Look for the block whose square also appears in the equation."
+      },
+      {
+       "w": "$49^x = (7^2)^x = (7^x)^2$",
+       "r": "Write the larger power with base $7$.",
+       "rules": [
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         "$m = 2$, $n = x$"
+        ]
+       ],
+       "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+      },
+      {
+       "w": "$u^2 - 8u + 7 = 0$ with $u = 7^x$",
+       "r": "Name the block that is squared.",
+       "rules": [
+        [
+         "Quadratic in disguise",
+         "$p\\,a^{2x} + q\\,a^x + r = 0$ becomes $pu^2 + qu + r = 0$ when $u = a^x$",
+         "$a = 7$, $p = 1$, $q = -8$, $r = 7$"
+        ]
+       ],
+       "y": "By the power of a power rule $a^{2x} = (a^x)^2$, so the first term is the square of the block $a^x$ in the second."
+      },
+      {
+       "k": "At $x = 1$ the question gives $49 - 56 + 7 = 0$, and so does the quadratic at $u = 7$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "u2-p18-m2",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Which is equal to $3^{2x}$ for every $x$?",
+     "opts": [
+      {
+       "t": "$2 \\cdot 3^x$",
+       "fb": "Try $x = 1$: is $3^2$ the same as $2 \\cdot 3$?",
+       "ok": false,
+       "y": "Moved the $2$ from the exponent to the front."
+      },
+      {
+       "t": "$9^{2x}$",
+       "fb": "Changing the base to $9$ already uses the $2$.",
+       "ok": false,
+       "y": "Squared the base and kept the $2$ in the exponent."
+      },
+      {
+       "t": "$3^{x^2}$",
+       "fb": "Try $x = 1$: $3^2$ and $3^1$ differ.",
+       "ok": false,
+       "y": "Squared the exponent instead of doubling it."
+      },
+      {
+       "t": "$(3^x)^2$",
+       "fb": "Squaring a power doubles its exponent.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "The exponent is a product, $2$ times $x$. Ask which operation multiplies an exponent by $2$."
+      },
+      {
+       "w": "$3^{2x} = 3^{x \\cdot 2} = (3^x)^2$",
+       "r": "Read the product as a power of a power.",
+       "rules": [
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         "$a = 3$, $m = x$, $n = 2$"
+        ]
+       ],
+       "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+      },
+      {
+       "k": "At $x = 2$ both $3^4$ and $(3^2)^2$ are $81$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "u2-p18-m3",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "A student solves $9^x - 12 \\cdot 3^x + 27 = 0$, lets $u = 3^x$, finds $u = 3$ or $u = 9$, and writes \"$x = 3$ or $x = 9$\". What are the correct solutions?",
+     "opts": [
+      {
+       "t": "$x = 3$ or $x = 9$",
+       "fb": "Test $x = 3$ in the question.",
+       "ok": false,
+       "y": "Stopped at $u$ and never went back to $x$."
+      },
+      {
+       "t": "$x = 1$ only",
+       "fb": "Both values of $u$ are positive.",
+       "ok": false,
+       "y": "Rejected a value that is allowed."
+      },
+      {
+       "t": "$x = 9$ or $x = 27$",
+       "fb": "Which number is the exponent?",
+       "ok": false,
+       "y": "Worked out $3 \\cdot u$ instead of solving $3^x = u$."
+      },
+      {
+       "t": "$x = 1$ or $x = 2$",
+       "fb": "$3^x = 3$ and $3^x = 9$ still have to be solved.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "The student's values belong to $u$. Undo the substitution to reach $x$."
+      },
+      {
+       "w": "$3^x = 3 = 3^1$, so $x = 1$",
+       "r": "Put back $3^x$ for the first value.",
+       "rules": [
+        [
+         "Matching exponents",
+         "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+         "the base is $3$"
+        ]
+       ],
+       "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
+      },
+      {
+       "w": "$3^x = 9 = 3^2$, so $x = 2$",
+       "r": "Do the same for the second value.",
+       "rules": [
+        [
+         "Matching exponents",
+         "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+         "the base is $3$"
+        ]
+       ],
+       "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
+      },
+      {
+       "k": "Test the corrected values in the question: $9 - 36 + 27 = 0$ and $81 - 108 + 27 = 0$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "u2-p18-m4",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "With $u = 2^x$, an equation becomes $(u + 4)(u - 8) = 0$. How many real solutions $x$ does it have?",
+     "opts": [
+      {
+       "t": "None",
+       "fb": "One of the two values of $u$ is positive.",
+       "ok": false,
+       "y": "Rejected both values because one of them fails."
+      },
+      {
+       "t": "Two, $x = -4$ and $x = 8$",
+       "fb": "Those are values of $u$.",
+       "ok": false,
+       "y": "Gave the values of $u$ as the answers."
+      },
+      {
+       "t": "Two, $x = -2$ and $x = 3$",
+       "fb": "$2^{-2}$ is a positive fraction.",
+       "ok": false,
+       "y": "Turned $2^x = -4$ into $x = -2$."
+      },
+      {
+       "t": "One, $x = 3$",
+       "fb": "Only $u = 8$ is a possible value of $2^x$.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "Solve for $u$, then ask which values a power of $2$ can take."
+      },
+      {
+       "w": "$u = -4$ or $u = 8$",
+       "r": "Set each factor equal to zero.",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$u + 4 = 0$ or $u - 8 = 0$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "f": "[[plot -4 5 -7 12 | fn 2^x | dash 0,-4 | dash 0,8 | pt 3,8 nw (3, 8)]]",
+       "c": "The curve $y = 2^x$ reaches the line at height $8$ but never the line at height $-4$."
+      },
+      {
+       "w": "$2^x = 8$ gives $x = 3$, and $2^x = -4$ is impossible",
+       "r": "Go back to $x$.",
+       "rules": [
+        [
+         "Exponentials are positive",
+         "$b^x > 0$ for every real $x$, when $b > 0$",
+         "$b = 2$"
+        ]
+       ],
+       "y": "Multiplying or dividing by a positive number never gives zero or a negative number."
+      },
+      {
+       "k": "At $x = 3$ the product is $(8 + 4)(8 - 8) = 0$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "u2-p18-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Rewrite, then solve",
+     "stem": "Consider the equation $16^x - 20 \\cdot 4^x + 64 = 0$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 1,
+       "text": "Let $u = 4^x$. Write the equation as a quadratic in $u$.",
+       "sol": [
+        {
+         "p": "$16$ is the square of $4$, so $16^x$ is the square of $4^x$."
+        },
+        {
+         "w": "$16^x = (4^x)^2 = u^2$, so $u^2 - 20u + 64 = 0$",
+         "r": "Replace both powers.",
+         "m": "A1",
+         "rules": [
+          [
+           "Quadratic in disguise",
+           "$p\\,a^{2x} + q\\,a^x + r = 0$ becomes $pu^2 + qu + r = 0$ when $u = a^x$",
+           "$a = 4$, $p = 1$, $q = -20$, $r = 64$"
+          ]
+         ],
+         "y": "By the power of a power rule $a^{2x} = (a^x)^2$, so the first term is the square of the block $a^x$ in the second."
+        },
+        {
+         "k": "At $x = 0$ the question gives $1 - 20 + 64 = 45$, and at $u = 1$ so does the quadratic."
+        }
+       ],
+       "ans": "$u^2 - 20u + 64 = 0$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Hence solve $16^x - 20 \\cdot 4^x + 64 = 0$.",
+       "sol": [
+        {
+         "p": "Factor the quadratic for $u$, then turn each value into a power of $4$."
+        },
+        {
+         "w": "$(u - 4)(u - 16) = 0$, so $u = 4$ or $u = 16$",
+         "r": "Find two numbers with product $64$ and sum $-20$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$u - 4 = 0$ or $u - 16 = 0$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+        },
+        {
+         "w": "$4^x = 4^1$, so $x = 1$",
+         "r": "Use $u = 4$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Matching exponents",
+           "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+           "the base is $4$"
+          ]
+         ],
+         "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
+        },
+        {
+         "w": "$4^x = 16 = 4^2$, so $x = 2$",
+         "r": "Use $u = 16$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Matching exponents",
+           "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+           "the base is $4$"
+          ]
+         ],
+         "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
+        },
+        {
+         "k": "$x = 1$ gives $16 - 80 + 64 = 0$, and $x = 2$ gives $256 - 320 + 64 = 0$."
+        }
+       ],
+       "ans": "$x = 1$ or $x = 2$"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "u2-p18-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Watch the sign and the order",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 4,
+       "text": "Solve $4^x - 7 \\cdot 2^x - 8 = 0$.",
+       "sol": [
+        {
+         "p": "The negative constant means the two values of $u$ have opposite signs, so one of them will fail."
+        },
+        {
+         "w": "$u^2 - 7u - 8 = 0$",
+         "r": "Let $u$ stand for $2^x$, so $4^x = u^2$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quadratic in disguise",
+           "$p\\,a^{2x} + q\\,a^x + r = 0$ becomes $pu^2 + qu + r = 0$ when $u = a^x$",
+           "$a = 2$, $p = 1$, $q = -7$, $r = -8$"
+          ]
+         ],
+         "y": "By the power of a power rule $a^{2x} = (a^x)^2$, so the first term is the square of the block $a^x$ in the second."
+        },
+        {
+         "w": "$(u - 8)(u + 1) = 0$, so $u = 8$ or $u = -1$",
+         "r": "Factor and solve for $u$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$u - 8 = 0$ or $u + 1 = 0$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+        },
+        {
+         "w": "Reject $u = -1$, because $2^x > 0$",
+         "r": "Test the sign of each value.",
+         "m": "R1",
+         "rules": [
+          [
+           "Exponentials are positive",
+           "$b^x > 0$ for every real $x$, when $b > 0$",
+           "$b = 2$"
+          ]
+         ],
+         "y": "Multiplying or dividing by a positive number never gives zero or a negative number."
+        },
+        {
+         "w": "$2^x = 8 = 2^3$, so $x = 3$",
+         "r": "Go back to $x$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Matching exponents",
+           "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+           "the base is $2$"
+          ]
+         ],
+         "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
+        },
+        {
+         "f": "[[plot -4 5 -3 11 | fn 2^x | dash 0,8 | dash 0,-1 | pt 3,8 nw u = 8 | tag -2,-1 s u = −1 | step 1 2]]",
+         "c": "The curve $y = 2^x$ reaches the height $u = 8$ but never $u = -1$."
+        },
+        {
+         "k": "Put $x = 3$ into the left side: $4^3 - 7 \\cdot 2^3 - 8 = 64 - 56 - 8 = 0$."
+        }
+       ],
+       "ans": "$x = 3$"
+      },
+      {
+       "label": "b",
+       "marks": 4,
+       "text": "Solve $25^x + 5 = 6 \\cdot 5^x$.",
+       "sol": [
+        {
+         "p": "The terms are out of order. Collect them on one side first, and the quadratic in $5^x$ appears."
+        },
+        {
+         "w": "$25^x - 6 \\cdot 5^x + 5 = 0$",
+         "r": "Subtract $6 \\cdot 5^x$ from both sides.",
+         "m": "M1"
+        },
+        {
+         "w": "$u^2 - 6u + 5 = 0$",
+         "r": "Let $u = 5^x$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Quadratic in disguise",
+           "$p\\,a^{2x} + q\\,a^x + r = 0$ becomes $pu^2 + qu + r = 0$ when $u = a^x$",
+           "$a = 5$, $p = 1$, $q = -6$, $r = 5$"
+          ]
+         ],
+         "y": "By the power of a power rule $a^{2x} = (a^x)^2$, so the first term is the square of the block $a^x$ in the second."
+        },
+        {
+         "w": "$(u - 1)(u - 5) = 0$, so $u = 1$ or $u = 5$",
+         "r": "Factor and solve for $u$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$u - 1 = 0$ or $u - 5 = 0$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+        },
+        {
+         "w": "$5^x = 5^0$ or $5^x = 5^1$, so $x = 0$ or $x = 1$",
+         "r": "Write $1$ as $5^0$ and match exponents.",
+         "m": "A1",
+         "rules": [
+          [
+           "Zero exponent",
+           "$a^0 = 1$ when $a \\ne 0$",
+           "$a = 5$"
+          ],
+          [
+           "Matching exponents",
+           "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+           "the base is $5$"
+          ]
+         ],
+         "y": "$\\dfrac{a^3}{a^3}$ is $1$, and the quotient rule writes it as $a^{3-3} = a^0$.\nPowers of such a base never repeat a value, so equal powers need equal exponents."
+        },
+        {
+         "k": "At $x = 0$ both sides are $6$. At $x = 1$ both sides are $30$."
+        }
+       ],
+       "ans": "$x = 0$ or $x = 1$"
+      }
+     ],
+     "marks": 8
+    },
+    {
+     "id": "u2-p18-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "A factor in front",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 5,
+       "text": "Solve $2^{2x + 1} - 9 \\cdot 2^x + 4 = 0$.",
+       "sol": [
+        {
+         "p": "The $+1$ in the exponent hides a factor of $2$. Pull it out, and the rest is a square."
+        },
+        {
+         "w": "$2^{2x + 1} = 2 \\cdot 2^{2x} = 2(2^x)^2$",
+         "r": "Split the exponent, then write the square.",
+         "m": "M1",
+         "rules": [
+          [
+           "Product rule",
+           "$a^m \\cdot a^n = a^{m+n}$",
+           "$m = 1$, $n = 2x$"
+          ],
+          [
+           "Power of a power",
+           "$(a^m)^n = a^{mn}$",
+           "$a = 2$, $m = x$, $n = 2$"
+          ]
+         ],
+         "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$.\n$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+        },
+        {
+         "w": "$2u^2 - 9u + 4 = 0$",
+         "r": "Let $u = 2^x$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Quadratic in disguise",
+           "$p\\,a^{2x} + q\\,a^x + r = 0$ becomes $pu^2 + qu + r = 0$ when $u = a^x$",
+           "$a = 2$, $p = 2$, $q = -9$, $r = 4$"
+          ]
+         ],
+         "y": "By the power of a power rule $a^{2x} = (a^x)^2$, so the first term is the square of the block $a^x$ in the second."
+        },
+        {
+         "w": "$(2u - 1)(u - 4) = 0$, so $u = \\dfrac12$ or $u = 4$",
+         "r": "Factor and solve for $u$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$2u - 1 = 0$ or $u - 4 = 0$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+        },
+        {
+         "w": "$2^x = \\dfrac12 = 2^{-1}$, so $x = -1$",
+         "r": "A fraction is still positive, so keep it.",
+         "m": "A1",
+         "rules": [
+          [
+           "Negative exponent",
+           "$a^{-n} = \\dfrac{1}{a^n}$",
+           "$a = 2$, $n = 1$"
+          ],
+          [
+           "Matching exponents",
+           "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+           "the base is $2$"
+          ]
+         ],
+         "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$.\nPowers of such a base never repeat a value, so equal powers need equal exponents."
+        },
+        {
+         "w": "$2^x = 4 = 2^2$, so $x = 2$",
+         "r": "Use the second value.",
+         "m": "A1",
+         "rules": [
+          [
+           "Matching exponents",
+           "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+           "the base is $2$"
+          ]
+         ],
+         "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
+        },
+        {
+         "k": "Both values fit: $2^{-1} - 9 \\cdot 2^{-1} + 4 = 0$, and $2^5 - 9 \\cdot 2^2 + 4 = 0$."
+        }
+       ],
+       "ans": "$x = -1$ or $x = 2$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Show that $4^x + 5 \\cdot 2^x + 6 = 0$ has no real solutions.",
+       "sol": [
+        {
+         "p": "Solve for the block $2^x$ and see whether either value is possible."
+        },
+        {
+         "w": "$u^2 + 5u + 6 = (u + 2)(u + 3) = 0$",
+         "r": "Let $u = 2^x$ and factor.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quadratic in disguise",
+           "$p\\,a^{2x} + q\\,a^x + r = 0$ becomes $pu^2 + qu + r = 0$ when $u = a^x$",
+           "$a = 2$, $p = 1$, $q = 5$, $r = 6$"
+          ]
+         ],
+         "y": "By the power of a power rule $a^{2x} = (a^x)^2$, so the first term is the square of the block $a^x$ in the second."
+        },
+        {
+         "w": "$u = -2$ or $u = -3$",
+         "r": "Set each factor equal to zero.",
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$u + 2 = 0$ or $u + 3 = 0$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+        },
+        {
+         "w": "$2^x > 0$, so neither value is possible",
+         "r": "Compare with the values a power can take.",
+         "m": "R1",
+         "rules": [
+          [
+           "Exponentials are positive",
+           "$b^x > 0$ for every real $x$, when $b > 0$",
+           "$b = 2$"
+          ]
+         ],
+         "y": "Multiplying or dividing by a positive number never gives zero or a negative number."
+        },
+        {
+         "k": "Another view: all three terms on the left are positive, so their sum is always more than $6$."
+        }
+       ],
+       "ans": "Both values of $2^x$ are negative, so there are no real solutions"
+      }
+     ],
+     "marks": 8
     }
    ],
    "calc": false,
@@ -12739,6 +14385,142 @@ window.UNITS.u2={
    "marks": 1,
    "pages": [
     17
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-a-s-m12",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "What are the solutions of $4^x - 10 \\cdot 2^x + 16 = 0$?",
+   "opts": [
+    {
+     "t": "$x = 2$ and $x = 8$",
+     "fb": "Those are values of $2^x$.",
+     "ok": false,
+     "y": "Stopped at the values of $u$."
+    },
+    {
+     "t": "$x = 1$ and $x = 3$",
+     "fb": "$2^x = 2$ and $2^x = 8$.",
+     "ok": true
+    },
+    {
+     "t": "$x = 3$ only",
+     "fb": "Both values of $2^x$ are positive.",
+     "ok": false,
+     "y": "Lost one of the two solutions."
+    },
+    {
+     "t": "$x = 1$ and $x = 4$",
+     "fb": "Work out $2^4$.",
+     "ok": false,
+     "y": "Halved $8$ instead of writing it as a power of $2$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "$4^x$ is the square of $2^x$, so solve a quadratic for $2^x$ first."
+    },
+    {
+     "w": "$u^2 - 10u + 16 = (u - 2)(u - 8) = 0$",
+     "r": "Let $u = 2^x$ and factor.",
+     "rules": [
+      [
+       "Quadratic in disguise",
+       "$p\\,a^{2x} + q\\,a^x + r = 0$ becomes $pu^2 + qu + r = 0$ when $u = a^x$",
+       "$a = 2$, $p = 1$, $q = -10$, $r = 16$"
+      ]
+     ],
+     "y": "By the power of a power rule $a^{2x} = (a^x)^2$, so the first term is the square of the block $a^x$ in the second."
+    },
+    {
+     "w": "$2^x = 2$ or $2^x = 8$, so $x = 1$ or $x = 3$",
+     "r": "Go back to $x$.",
+     "rules": [
+      [
+       "Matching exponents",
+       "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+       "the base is $2$"
+      ]
+     ],
+     "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
+    },
+    {
+     "k": "The two values make the left side $4 - 20 + 16 = 0$ and $64 - 80 + 16 = 0$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    18
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-a-s-m13",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "Which is **not** a solution of $x^4 = 2401$?",
+   "opts": [
+    {
+     "t": "$-7$",
+     "fb": "An even power removes the sign.",
+     "ok": false,
+     "y": "Thought a negative number cannot be a solution."
+    },
+    {
+     "t": "$7i$",
+     "fb": "Work out $(7i)^2$, then square it.",
+     "ok": false,
+     "y": "Thought the solutions must be real."
+    },
+    {
+     "t": "$49i$",
+     "fb": "$(49i)^2$ is $-2401$, and squaring again is far too large.",
+     "ok": true
+    },
+    {
+     "t": "$-7i$",
+     "fb": "Square it twice.",
+     "ok": false,
+     "y": "Kept only one of the two complex solutions."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Find all four solutions, then see which option is missing from the list."
+    },
+    {
+     "w": "$(x^2 - 49)(x^2 + 49) = 0$",
+     "r": "Move $2401$ across and factor.",
+     "rules": [
+      [
+       "Difference of squares",
+       "$(a + b)(a - b) = a^2 - b^2$",
+       "$a = x^2$, $b = 49$"
+      ]
+     ],
+     "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+    },
+    {
+     "w": "$x = \\pm 7$ or $x = \\pm 7i$",
+     "r": "Take both square roots each time.",
+     "rules": [
+      [
+       "Roots of a negative number",
+       "$u^2 = -k$ with $k > 0$ gives $u = \\pm i\\sqrt{k}$",
+       "$k = 49$"
+      ]
+     ],
+     "y": "Squaring $i\\sqrt{k}$ and squaring $-i\\sqrt{k}$ both give $-k$."
+    },
+    {
+     "k": "$7^4 = 49^2 = 2401$, and $i^4 = 1$, so $7i$ works too."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    19
    ],
    "calc": false
   },
@@ -14081,6 +15863,158 @@ window.UNITS.u2={
    "marks": 5,
    "pages": [
     17
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-a-s-f22",
+   "type": "frq",
+   "level": "On-level",
+   "title": "One value fails",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $9^x - 6 \\cdot 3^x - 27 = 0$.",
+     "sol": [
+      {
+       "p": "See $9^x$ as the square of $3^x$, solve for the block, then ask which values are possible."
+      },
+      {
+       "w": "$u^2 - 6u - 27 = 0$",
+       "r": "Let $u = 3^x$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Quadratic in disguise",
+         "$p\\,a^{2x} + q\\,a^x + r = 0$ becomes $pu^2 + qu + r = 0$ when $u = a^x$",
+         "$a = 3$, $p = 1$, $q = -6$, $r = -27$"
+        ]
+       ],
+       "y": "By the power of a power rule $a^{2x} = (a^x)^2$, so the first term is the square of the block $a^x$ in the second."
+      },
+      {
+       "w": "$(u - 9)(u + 3) = 0$, so $u = 9$ or $u = -3$",
+       "r": "Factor and solve for $u$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$u - 9 = 0$ or $u + 3 = 0$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "w": "Reject $u = -3$, because $3^x > 0$",
+       "r": "Test the sign of each value.",
+       "m": "R1",
+       "rules": [
+        [
+         "Exponentials are positive",
+         "$b^x > 0$ for every real $x$, when $b > 0$",
+         "$b = 3$"
+        ]
+       ],
+       "y": "Multiplying or dividing by a positive number never gives zero or a negative number."
+      },
+      {
+       "w": "$3^x = 9 = 3^2$, so $x = 2$",
+       "r": "Go back to $x$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Matching exponents",
+         "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+         "the base is $3$"
+        ]
+       ],
+       "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
+      },
+      {
+       "k": "The value fits the question, since $9^2 - 6 \\cdot 3^2 - 27 = 81 - 54 - 27 = 0$."
+      }
+     ],
+     "ans": "$x = 2$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    18
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-a-s-f23",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Four exact solutions",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $2x^4 = 98$, giving all real and complex solutions in exact form.",
+     "sol": [
+      {
+       "p": "Divide first. The number left is a perfect square, so the difference of squares pattern fits."
+      },
+      {
+       "w": "$x^4 - 49 = 0$",
+       "r": "Divide by $2$ and subtract $49$.",
+       "m": "M1"
+      },
+      {
+       "w": "$(x^2 - 7)(x^2 + 7) = 0$",
+       "r": "Factor the difference of squares.",
+       "m": "M1",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = x^2$, $b = 7$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "w": "$x = \\pm\\sqrt{7}$",
+       "r": "Solve $x^2 = 7$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Square roots of a number",
+         "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+         "$a = 7$"
+        ]
+       ],
+       "y": "A negative number squared is positive, so both signs give back $a$."
+      },
+      {
+       "w": "$x = \\pm i\\sqrt{7}$",
+       "r": "Solve $x^2 = -7$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Roots of a negative number",
+         "$u^2 = -k$ with $k > 0$ gives $u = \\pm i\\sqrt{k}$",
+         "$k = 7$"
+        ]
+       ],
+       "y": "Squaring $i\\sqrt{k}$ and squaring $-i\\sqrt{k}$ both give $-k$."
+      },
+      {
+       "k": "$(\\sqrt{7})^4 = 49$, and $2 \\cdot 49 = 98$."
+      }
+     ],
+     "ans": "$x = \\pm\\sqrt{7}$ or $x = \\pm i\\sqrt{7}$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    19
    ],
    "calc": false
   },
@@ -15600,6 +17534,130 @@ window.UNITS.u2={
    "calc": false
   },
   {
+   "id": "u2-b-s-m12",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "With $u = 5^x$, what does $25^x - 30 = 5^x$ become?",
+   "opts": [
+    {
+     "t": "$5u - u - 30 = 0$",
+     "fb": "$25^x$ is a square, not five times.",
+     "ok": false,
+     "y": "Replaced $25^x$ by $5 \\cdot 5^x$."
+    },
+    {
+     "t": "$u^2 - 5u - 30 = 0$",
+     "fb": "How many copies of $5^x$ are there?",
+     "ok": false,
+     "y": "Put the base in front of $u$."
+    },
+    {
+     "t": "$u^2 - u - 30 = 0$",
+     "fb": "$25^x = u^2$, and $5^x$ moves to the left.",
+     "ok": true
+    },
+    {
+     "t": "$u^2 + u - 30 = 0$",
+     "fb": "Check the sign of the term that moves.",
+     "ok": false,
+     "y": "Added $5^x$ instead of subtracting it."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Replace each power by $u$ or $u^2$, then collect everything on one side."
+    },
+    {
+     "w": "$25^x = (5^x)^2 = u^2$",
+     "r": "Write the larger power as a square.",
+     "rules": [
+      [
+       "Power of a power",
+       "$(a^m)^n = a^{mn}$",
+       "$(5^2)^x = (5^x)^2$"
+      ]
+     ],
+     "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+    },
+    {
+     "w": "$u^2 - 30 = u$, so $u^2 - u - 30 = 0$",
+     "r": "Subtract $u$ from both sides.",
+     "rules": [
+      [
+       "Quadratic in disguise",
+       "$p\\,a^{2x} + q\\,a^x + r = 0$ becomes $pu^2 + qu + r = 0$ when $u = a^x$",
+       "$a = 5$, $p = 1$, $q = -1$, $r = -30$"
+      ]
+     ],
+     "y": "By the power of a power rule $a^{2x} = (a^x)^2$, so the first term is the square of the block $a^x$ in the second."
+    },
+    {
+     "k": "At $x = 0$ the two sides of the question differ by $1 - 30 - 1 = -30$, and so does the quadratic at $u = 1$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    18
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-m13",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "The solutions of $x^4 = k$ are $\\pm 5\\sqrt{2}$ and $\\pm 5i\\sqrt{2}$. What is $k$?",
+   "opts": [
+    {
+     "t": "$2500$",
+     "fb": "$(5\\sqrt{2})^2 = 50$, and $50^2 = 2500$.",
+     "ok": true
+    },
+    {
+     "t": "$-2500$",
+     "fb": "Raise a real solution to the fourth power.",
+     "ok": false,
+     "y": "Took the complex solutions to mean that $k$ is negative."
+    },
+    {
+     "t": "$1250$",
+     "fb": "The root is raised to the fourth power too.",
+     "ok": false,
+     "y": "Used $(\\sqrt{2})^4 = 2$ instead of $4$."
+    },
+    {
+     "t": "$50$",
+     "fb": "That is the square of a solution.",
+     "ok": false,
+     "y": "Squared once and stopped."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Any solution must fit the equation, so choose the easiest one and raise it to the fourth power."
+    },
+    {
+     "w": "$(5\\sqrt{2})^4 = 5^4 \\cdot (\\sqrt{2})^4 = 625 \\cdot 4 = 2500$",
+     "r": "Substitute a real solution.",
+     "rules": [
+      [
+       "Power of a product",
+       "$(ab)^n = a^n b^n$",
+       "$a = 5$, $b = \\sqrt{2}$, $n = 4$"
+      ]
+     ],
+     "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$."
+    },
+    {
+     "k": "The complex pair agrees: $(5i\\sqrt{2})^2 = -50$, and $(-50)^2 = 2500$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    19
+   ],
+   "calc": false
+  },
+  {
    "id": "u2-b-s-f1",
    "type": "frq",
    "level": "On-level",
@@ -16813,6 +18871,171 @@ window.UNITS.u2={
    "marks": 5,
    "pages": [
     17
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-f22",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A fraction for the block",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $2 \\cdot 4^x - 17 \\cdot 2^x + 8 = 0$.",
+     "sol": [
+      {
+       "p": "This is a quadratic in $2^x$ whose first coefficient is $2$, so one value may be a fraction."
+      },
+      {
+       "w": "$2u^2 - 17u + 8 = 0$",
+       "r": "Let $u = 2^x$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Quadratic in disguise",
+         "$p\\,a^{2x} + q\\,a^x + r = 0$ becomes $pu^2 + qu + r = 0$ when $u = a^x$",
+         "$a = 2$, $p = 2$, $q = -17$, $r = 8$"
+        ]
+       ],
+       "y": "By the power of a power rule $a^{2x} = (a^x)^2$, so the first term is the square of the block $a^x$ in the second."
+      },
+      {
+       "w": "$(2u - 1)(u - 8) = 0$, so $u = \\dfrac12$ or $u = 8$",
+       "r": "Factor and solve for $u$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$2u - 1 = 0$ or $u - 8 = 0$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "w": "$2^x = 2^{-1}$, so $x = -1$",
+       "r": "Write the fraction as a power of $2$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Negative exponent",
+         "$a^{-n} = \\dfrac{1}{a^n}$",
+         "$a = 2$, $n = 1$"
+        ],
+        [
+         "Matching exponents",
+         "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+         "the base is $2$"
+        ]
+       ],
+       "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$.\nPowers of such a base never repeat a value, so equal powers need equal exponents."
+      },
+      {
+       "w": "$2^x = 2^3$, so $x = 3$",
+       "r": "Use the second value.",
+       "m": "A1",
+       "rules": [
+        [
+         "Matching exponents",
+         "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+         "the base is $2$"
+        ]
+       ],
+       "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
+      },
+      {
+       "k": "In the question, $x = -1$ makes $\\tfrac12 - \\tfrac{17}{2} + 8 = 0$, and $x = 3$ makes $128 - 136 + 8 = 0$."
+      }
+     ],
+     "ans": "$x = -1$ or $x = 3$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    18
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-f23",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A quadratic in x²",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $x^4 - x^2 - 12 = 0$, giving all real and complex solutions.",
+     "sol": [
+      {
+       "p": "Only $x^4$, $x^2$ and a number appear, so factor with $x^2$ as the block."
+      },
+      {
+       "w": "$(x^2 - 4)(x^2 + 3) = 0$",
+       "r": "Find two numbers with product $-12$ and sum $-1$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "$p = -4$, $q = 3$, with $x^2$ as the variable"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+      },
+      {
+       "w": "$x^2 = 4$ or $x^2 = -3$",
+       "r": "Set each factor equal to zero.",
+       "m": "A1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$x^2 - 4 = 0$ or $x^2 + 3 = 0$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "w": "$x = \\pm 2$",
+       "r": "Take both square roots of $4$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Square roots of a number",
+         "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+         "$a = 4$"
+        ]
+       ],
+       "y": "A negative number squared is positive, so both signs give back $a$."
+      },
+      {
+       "w": "$x = \\pm i\\sqrt{3}$",
+       "r": "Take both square roots of $-3$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Roots of a negative number",
+         "$u^2 = -k$ with $k > 0$ gives $u = \\pm i\\sqrt{k}$",
+         "$k = 3$"
+        ]
+       ],
+       "y": "Squaring $i\\sqrt{k}$ and squaring $-i\\sqrt{k}$ both give $-k$."
+      },
+      {
+       "k": "Test one of each kind. For $x = 2$, $16 - 4 - 12 = 0$. For $x = i\\sqrt{3}$, $9 + 3 - 12 = 0$."
+      }
+     ],
+     "ans": "$x = \\pm 2$ or $x = \\pm i\\sqrt{3}$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    19
    ],
    "calc": false
   },
