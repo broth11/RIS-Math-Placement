@@ -208,12 +208,28 @@ const tab = (href, name, on) => `<a class="btn" href="${href}"${on ? ' aria-curr
 const hero = (h, p, map) => `<div class="hero"><div class="in"><div><h1>${h}</h1><p>${p}</p></div><nav class="ways" aria-label="Views">${tab('#home', 'Course list', !map)}${tab('#map', 'Course map', map)}</nav></div></div>`;
 // The program of a class sets the color of its card.
 const kind = c => /^(taught-)?ib/.test(c) ? 'ib' : /^(taught-)?ap/.test(c) ? 'ap' : /statistics/.test(c) ? 'el' : /accelerated/.test(c) ? 'acc' : /applied/.test(c) ? 'app' : 'reg';
+// Options for the list. Each takes the courses to show.
+const gradeOf = c => +(COURSES[c].name.match(/^Math (\d+)/)?.[1] || 0) || (/^IB/.test(COURSES[c].name) ? 'IB' : 'AP');
+const levelOf = c => COURSES[c].name.replace(/^Math \d+ ?|^IB |^AP /, '') || 'All students';
+const groups = L => [6, 7, 8, 9, 10, 'AP', 'IB'].map(g => [g, L.filter(c => gradeOf(c) === g)]).filter(([, l]) => l.length);
+const gname = (g, past) => g === 'IB' ? 'IB Diploma' : g === 'AP' ? past ? 'AP and statistics' : 'AP' : `Grade ${g}`;
+const under = (c, past) => past ? `Leads to ${leadsTo(c)}` : `Based on ${esc(COURSES[c].based)}`;
+const go = '<svg class="go3" viewBox="0 0 8 14" aria-hidden="true"><path d="M1 1l6 6-6 6"/></svg>';
+let step = null;
+const LISTS = {
+  tiles: (L, past) => `<div class="tiles room">${L.map(c => `<a class="tile ${kind(c)}" href="#${c}"><b>${esc(COURSES[c].name)}</b><span>${under(c, past)}</span></a>`).join('')}</div>`,
+  grades: (L, past) => `<div class="gcards room">${groups(L).map(([g, l]) => `<section class="gc"><h2>${typeof g === 'number' ? `<small>Grade</small> <b>${g}</b>` : `<b>${g}</b> <small>${past ? 'and statistics' : 'Grades 11 and 12'}</small>`}</h2><ul>${l.map(c => `<li><a href="#${c}"><i class="${kind(c)}"></i><span>${esc(typeof g === 'number' ? levelOf(c) : COURSES[c].name)}<small>${under(c, past)}</small></span>${go}</a></li>`).join('')}</ul></section>`).join('')}</div>`,
+  table: (L, past) => { const a = c => c ? `<a class="lv ${kind(c)}" href="#${c}"><b>${esc(COURSES[c].name)}</b><span>${under(c, past)}</span></a>` : '<span class="none"></span>';
+    return `<div class="lvl room"><div class="lh"><span></span><h2>Applied</h2><h2>Regular</h2><h2>Accelerated or Extended</h2></div>${groups(L).map(([g, l]) => `<div class="lr${g === 'AP' ? ' upper' : ''}"><h2>${gname(g, past)}</h2>${typeof g === 'number' ? l.length === 1 ? `<div class="wide">${a(l[0])}</div>` : ['app', 'reg', 'acc'].map(k => a(l.find(c => kind(c) === k))).join('') : `<div class="wide">${l.map(a).join('')}</div>`}</div>`).join('')}</div>`; },
+  steps: (L, past) => { const G = groups(L), now = G.find(([g]) => String(g) === step) || G.find(([g]) => g === 9);
+    return `<div class="stepsv"><div class="gpick" role="group" aria-label="${past ? 'Grade' : 'Grade you are entering'}">${G.map(([g]) => `<button data-step="${g}" aria-pressed="${g === now[0]}"><b>${g}</b><small>${typeof g === 'number' ? 'Grade' : 'Grade 11, 12'}</small></button>`).join('')}</div>
+    <div class="bigs">${now[1].map(c => { const us = COURSES[c].units.map(id => view(c, id)), n = us.reduce((t, u) => t + u.pages.length, 0); return `<a class="big ${kind(c)}" href="#${c}"><b>${esc(COURSES[c].name)}</b><span>${under(c, past)}</span><small>${us.length} units, ${n} skills</small><em>${past ? 'See the skills' : 'Start practicing'} ${go}</em></a>`; }).join('')}</div></div>`; },
+};
 function home(past) {
-  const card = (c, sub) => `<a class="cls ${kind(c)}" href="#${c}"><b>${esc(COURSES[c].name)}</b><span>${sub}</span></a>`;
   app.innerHTML = `<div class="shell pick1">${top()}<main class="pane">${hero(past ? 'Which course taught the skills?' : 'Which class do you want to enter?',
     past ? 'Pick a course to see the units and skills on this site that it teaches.' : 'Pick a class to see the skills it builds on, then practice them with full solutions.')}
   <div class="wrap one"><nav class="by" aria-label="Sort the list"><span>List by</span>${tab('#home', 'Class to enter', !past)}${tab('#taught', 'Course taught', past)}</nav>
-  <div class="classes room">${past ? TAUGHT.map(c => card(c, `Leads to ${leadsTo(c)}`)).join('') : CLASSES.map(c => card(c, `Based on ${esc(COURSES[c].based)}`)).join('')}</div></div></main></div>`;
+  ${LISTS[D.list || 'tiles'](past ? TAUGHT : CLASSES, past)}</div></main></div>`;
   fitScreen();
 }
 function mapPage(k) {
@@ -598,6 +614,7 @@ addEventListener('hashchange', route);
 app.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   if (b.id === 'theme') return flip();
+  if (b.dataset.step) { step = b.dataset.step; home(location.hash === '#taught'); $(`[data-step="${step}"]`).focus(); return; }
   if (b.closest('.crumbs,.fly')) return pickFly(b);
   if (b.id === 'begin') { D.tests[U.key] = {start: Date.now(), a: {}, m: {}, i: 0}; save(); location.hash = to(U, U.sp + '-test'); return; }
   if (b.id === 'key') return setKey($('#keytext').hidden);
