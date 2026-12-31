@@ -12,7 +12,7 @@ Practice for students preparing for an RIS math placement test. Students pick th
 | Math 10 Extended | Math 9 Extended, Units 1 and 2 | A lesson, then practice |
 | AP Precalculus, IB MAI SL, IB MAA SL | Math 10 Regular, Semester 1 (Units 1 to 4) | Practice only |
 | IB MAA HL | Math 10 Extended (Units 1 to 6) | Practice only |
-| IB MAI HL | The skills in Math 10 Extended Units 1 to 4 and 6 that its placement test or the course itself uses, including all the probability distributions and complex numbers, and from Math 10 Regular: Inverse of a rational function, and the laws of sines and cosines with the area of a triangle (Unit 6) | Practice only |
+| IB MAI HL | From Math 10 Extended Units 1 to 4 and 6, the skills that its placement test or the course itself uses, including all the probability distributions and complex numbers (Units 1 to 5 here). Then all of Math 10 Regular (Units 6 to 13 here) | Practice only |
 | AP Calculus AB or BC | AP Precalculus Units 1 to 3 (polynomial and rational functions, 17 skills; exponential and logarithmic functions, 15 skills; trigonometric and polar functions, 15 skills) and 5 more placement-test skills (laws of sines and cosines, vectors, partial fractions, complex division, difference quotient). Units 5 and 6 are one Math 10 Regular skill each, used for limits: factoring sums and differences of cubes, and simplifying radicals | Practice only: 5 multiple choice and at least 4 written questions a skill |
 | AP Statistics | Statistics & Data Science, the course that follows Math Medic's Intro to Statistics Units 1 to 6 (39 skills; every question is original) | Practice only: 5 multiple choice and 4 written questions a skill |
 
