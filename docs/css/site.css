@@ -53,50 +53,69 @@ h1,h2,h3{letter-spacing:-.02em;line-height:1.15;text-wrap:balance;margin:0}
 
 /* Course map: a column for each grade, lines behind the boxes, and the chosen course at the side */
 .mapp{display:flex;flex-direction:column}
-.mapp .hero{flex:none}.mapp .hero .in{max-width:1392px}
-.mapbox{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(14px,2vw,26px);width:100%;max-width:1440px;margin:0 auto;padding:16px clamp(14px,2vw,24px) 16px}
-.map{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr)) minmax(206px,1.7fr);gap:clamp(22px,2.9vw,52px);min-height:520px;padding-right:38px}
+.mapp .hero{flex:none}.mapp .hero .in{max-width:1472px}
+/* The whole map fits the window. Its parts are sized from its own height and width (cqh, cqw), so nothing scrolls. */
+.mapbox{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:clamp(14px,1.6vw,24px);width:100%;max-width:1520px;margin:0 auto;padding:14px clamp(12px,2vw,24px)}
+/* Grade columns and the spaces between them take turns. The space before Grades 11 and 12 is the widest: that is where most of the choices are. */
+.map{position:relative;container-type:size;min-height:330px;padding-right:34px;display:grid;grid-template-columns:repeat(4,minmax(50px,1fr) minmax(10px,.45fr)) minmax(50px,1fr) minmax(44px,3.3fr) minmax(204px,2.3fr)}
+.mcol:nth-of-type(1){grid-column:1}.mcol:nth-of-type(2){grid-column:3}.mcol:nth-of-type(3){grid-column:5}.mcol:nth-of-type(4){grid-column:7}.mcol:nth-of-type(5){grid-column:9}.mcol:nth-of-type(6){grid-column:11}
+.mcol{min-height:0;grid-row:1}
 .wires{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
 .wires path{fill:none;stroke:var(--t);stroke-width:3;stroke-linecap:round;opacity:.38;transition:opacity .15s}
 .wires .ask{stroke-dasharray:1 8}.wires .flow{stroke:var(--gold);stroke-width:3;stroke-dasharray:1 17;opacity:1;animation:flow .9s linear infinite}.wires .tip{fill:var(--t);stroke:none}
 .wires .near{stroke-width:7;opacity:1}.wires .dim{opacity:.07}
 .mcol{position:relative;display:flex;flex-direction:column}
-.mcol h2{margin:0 0 8px;padding-bottom:6px;border-bottom:3px solid var(--gold);font:400 22px/1 "Bebas Neue",Impact,var(--ui);letter-spacing:.02em;white-space:nowrap}
-.mcol h3{margin:0;font-size:13px;letter-spacing:0;font-weight:600;color:var(--muted)}
-.stack{flex:1;display:flex;flex-direction:column;justify-content:space-evenly;gap:5px}
-.last h3:not(:first-child){margin-top:6px}
+.mcol h2{margin:0 0 6px;padding-bottom:4px;border-bottom:3px solid var(--gold);font:400 clamp(16px,2.3cqw,22px)/1 "Bebas Neue",Impact,var(--ui);letter-spacing:.02em;white-space:nowrap}
+.mcol h3{margin:0;font-size:13px;line-height:1.2;letter-spacing:0;font-weight:600;color:var(--muted)}
+.stack{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-evenly;gap:5px}
+.last .stack{gap:0;row-gap:7px;padding-bottom:6px}.last h3:not(:first-child){margin-top:2px}
+.last .nd,.last .nd:hover:not(:disabled){flex:1 1 0;min-height:20px;max-height:42px;padding-block:0}.last .nd i{height:min(28px,78%);font-size:clamp(14px,4cqh,20px)}.last .nd b{font-size:clamp(13.5px,3.4cqh,16px)}
 .nd,.nd:hover:not(:disabled){position:relative;display:flex;align-items:center;justify-content:flex-start;gap:7px;width:100%;min-height:38px;padding:4px 10px 4px 5px;border:0;border-radius:14px;background:var(--t);color:var(--surface);text-align:left;line-height:1.1}
 .nd i{flex:none;display:grid;place-items:center;min-width:30px;height:28px;border-radius:10px;background:var(--surface);color:var(--t);font:400 20px/1 "Bebas Neue",Impact,var(--ui);padding-top:1px}
 .nd b{font-weight:800;font-size:16px;letter-spacing:-.01em;white-space:nowrap}
-.mcol:not(.last) .nd{min-height:62px;padding:6px 8px 6px 7px;border-radius:20px}.mcol:not(.last) .nd i{min-width:40px;height:46px;border-radius:14px;font-size:33px}.mcol:not(.last) .nd b{font-size:18px}
-/* Narrow columns put the grade above the level */
-.mcol:not(.last){container-type:inline-size}
-@container (max-width:106px){.mcol:not(.last) .nd,.mcol:not(.last) .nd:hover{flex-direction:column;justify-content:center;gap:3px;padding:6px 4px 7px}.mcol:not(.last) .nd i{height:38px}.mcol:not(.last) .nd b{font-size:16.5px}}
+.mcol:not(.last) .nd,.mcol:not(.last) .nd:hover{flex-direction:column;justify-content:center;gap:2px;min-height:0;height:clamp(54px,15cqh,80px);padding:5px 3px;border-radius:18px}
+.mcol:nth-of-type(5) .nd,.mcol:nth-of-type(5) .nd:hover{height:clamp(60px,21cqh,116px)!important}
+.mcol:not(.last) .nd i{min-width:40px;height:clamp(26px,7.6cqh,38px);border-radius:12px;font-size:clamp(23px,6.6cqh,32px)}.mcol:not(.last) .nd b{font-size:clamp(14px,3.4cqh,17px)}
+/* Electives have no badge */
+.nd b:first-child{padding-left:9px}
 /* The grade you need: a gold sticker */
-.nd small{margin-left:auto;padding:3px 8px;border-radius:99px;background:var(--gold);color:#1e2a00;color:#22190a;font-size:13px;font-weight:700;line-height:1.15;white-space:nowrap;animation:pop .32s cubic-bezier(.3,1.9,.5,1) both}.nd small:empty{display:none}
-.mcol:not(.last) .nd small{position:absolute;z-index:2;left:50%;bottom:-15px;translate:-50% 0;margin:0}
+.nd small{margin-left:auto;padding:2px 8px;border-radius:99px;background:var(--gold);color:#1e2a00;color:#22190a;font-size:13px;font-weight:700;line-height:1.15;white-space:nowrap;animation:pop .32s cubic-bezier(.3,1.9,.5,1) both}.nd small:empty{display:none}
+.mcol:not(.last) .nd small{position:absolute;z-index:2;left:50%;bottom:-14px;translate:-50% 0;margin:0}
 .nd[aria-pressed=true],.nd[aria-pressed=true]:hover{outline:4px solid var(--gold);outline-offset:3px;animation:wig .45s}
 @keyframes pop{from{scale:0}}@keyframes wig{25%{rotate:-4deg}55%{rotate:3deg}80%{rotate:-1deg}}@keyframes flow{to{stroke-dashoffset:-18}}
 .map .nd{animation:pop .4s cubic-bezier(.3,1.5,.5,1) calc(var(--i)*22ms) backwards}.map .nd[aria-pressed=true]{animation:wig .45s}
 .nd.dim{opacity:.22;filter:saturate(.5)}
-.about{position:relative;overflow-y:auto;scrollbar-width:thin;padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--surface);font-size:15px;line-height:1.4}
+.about{position:relative;overflow-y:auto;scrollbar-width:thin;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--surface);font-size:15px;line-height:1.4}
 .about h2{font:400 30px/1 "Bebas Neue",Impact,var(--ui);letter-spacing:.01em;padding-right:34px}
-.about h3{margin:18px 0 4px;font-size:14px;letter-spacing:0;color:var(--muted)}
+.about h3{margin:calc(var(--row,44px)*.34) 0 2px;font-size:14px;letter-spacing:0;color:var(--muted)}
 .about p{margin:8px 0 0}.about .trk{display:flex;align-items:center;gap:8px;margin:0 0 6px;font-weight:600;font-size:14px}
-.about ul{list-style:none;margin:0;padding:0}.about li button{width:100%;min-height:44px;padding:6px 0;border:0;border-bottom:1px solid var(--line);border-radius:0;justify-content:space-between;text-align:left;font-weight:500;font-size:14.5px;line-height:1.25}
+.about ul{list-style:none;margin:0;padding:0}.about li button{width:100%;min-height:var(--row,44px);padding:1px 0;border:0;border-bottom:1px solid var(--line);border-radius:0;justify-content:space-between;text-align:left;font-weight:500;font-size:14.5px;line-height:1.25}
 .about li button:hover span{text-decoration:underline}.about li b{flex:0 1 auto;max-width:52%;text-align:right;font-size:14px}
-.go2{display:grid;gap:8px;margin-top:14px}.shut{position:absolute;top:10px;right:10px;width:40px;min-height:40px;padding:0;border:0;font-size:24px;font-weight:400}
+.go2{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px;margin-top:12px}.go2 .btn{padding-inline:6px;white-space:nowrap}.shut{position:absolute;top:10px;right:10px;width:40px;min-height:40px;padding:0;border:0;font-size:24px;font-weight:400}
 .trk i,.mkey i{flex:none;width:13px;height:13px;border-radius:4px;background:var(--t)}
 .mkey i:not(.line){width:auto;min-width:36px;height:26px;padding:0 8px;display:grid;place-items:center;border-radius:9px;color:var(--surface);font:800 13px/1 var(--ui);box-shadow:0 3px 0 color-mix(in srgb,var(--t) 72%,#000)}
 .about .mkey{display:grid;gap:12px;margin-top:16px}.mkey li{display:flex;align-items:center;gap:9px;line-height:1.25}.mkey li:nth-last-child(-n+2){grid-column:1/-1}
 .mkey .line{width:26px;height:0;border-radius:0;background:none;border-top:2.5px solid var(--ink)}.mkey .ask{border-top-style:dotted;border-top-width:4px}
+.ways2>.muted{font-size:13px;line-height:1.3;margin-top:6px}
 .about .src{margin-top:18px;padding-top:12px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
-@media(max-width:1230px){.mapp{display:block}.mapbox{grid-template-columns:minmax(0,1fr)}.map{height:600px}.about{max-width:none}}
+/* Shorter or narrower windows: a slim heading, and the panel becomes a strip under the map. The grades are on the stickers. */
+@media(max-width:1100px),(max-height:760px){.mapp .hero{padding-block:10px 24px}.mapp .hero p{display:none}.mapbox{padding-block:12px 10px}}
+@media(max-width:1100px),(max-height:760px){.mapbox{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;gap:10px}
+ .about{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;min-height:92px;padding:10px 14px}.about.on{flex-wrap:nowrap;padding-right:56px}
+ .about h2{font-size:26px;padding:0}.about:not(.on) h2,.about:not(.on)>p:not(.src),.about .ways2 :is(ul,h3){display:none}
+ .about .mkey{display:flex;flex-wrap:wrap;gap:8px 14px;margin:0;font-size:14px}.about .src{margin:0;padding:0;border:0;font-size:13px}
+ .who{flex:none;max-width:46%}.who p{font-size:13.5px;line-height:1.25;margin:3px 0 0}.go2{flex:none;margin:0}.go2 .btn{padding-inline:14px}.ways2{order:3;font-size:13px;line-height:1.3}.ways2 p{margin:0}}
+@media(max-width:900px){.about.on{flex-wrap:wrap}.who{flex:1 1 200px;max-width:none}.who .was{display:none}.ways2{flex:1 1 100%}.ways2:not(:has(>p)){display:none}}
+@media(min-width:621px){.shell:has(.mapp){height:100dvh;min-height:0}.shell .pane.mapp{overflow-y:auto}.mapp .hero .in{flex-direction:row;align-items:center}}
 @media(max-width:700px){
  .hero .in{flex-direction:column;align-items:stretch}.by{flex-wrap:wrap}
- .mcol:not(.last){container-type:normal}.map{display:block;height:auto;min-height:0;padding:0}.wires{display:none}
- .mcol{margin-bottom:20px}.mcol .stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}.mcol.last .stack{grid-template-columns:1fr 1fr}
- .stack h3{grid-column:1/-1}.mcol .stack{gap:18px 10px}.last .nd,.last .nd:hover{min-height:52px}.nd small,.mcol:not(.last) .nd small{position:absolute;z-index:2;left:50%;bottom:-13px;translate:-50% 0;margin:0}
+}
+@media(max-width:620px){
+ .about,.about.on{display:block;padding:16px}.about .ways2 :is(ul,h3){display:block}.about .ways2{display:block}.about .mkey{display:grid}.go2{margin-top:12px}
+ .mapp,.mapbox{display:block}.map{display:block;container-type:normal;min-height:0;padding:0}.wires{display:none}
+ .mcol{margin-bottom:22px}.mcol h2{font-size:22px}.mcol .stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:18px 10px}.mcol.last .stack{grid-template-columns:1fr 1fr}.stack h3{grid-column:1/-1}
+ .mcol .nd.nd.nd,.mcol .nd.nd.nd:hover{flex-direction:row;justify-content:flex-start;gap:8px;height:54px!important;max-height:none;padding:5px 8px}.mcol .nd.nd i{height:36px;font-size:24px}.mcol .nd.nd b{font-size:16px}
+ .mcol .nd.nd.nd small{position:absolute;z-index:2;left:50%;bottom:-13px;translate:-50% 0;margin:0}
  .about.on{position:sticky;bottom:8px;z-index:5;max-height:56dvh;box-shadow:0 -10px 40px rgb(0 0 0/.3)}
 }
 

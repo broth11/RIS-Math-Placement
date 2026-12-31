@@ -2,7 +2,7 @@
 // Sources: the RIS Math Prerequisites poster (Jan 2026), the HS Program of Studies 2027-2028 and the MS Program of Studies 2026-2027.
 (() => {
 'use strict';
-// id: [column, 'badge|short name' on the map, full name, track, more]
+// id: [column, 'badge|short name' on the map (the badge can be empty), full name, track, more]
 //   track   reg, acc, app (the three levels), ib, ap or el (electives): sets the colour
 //   was     the name before 2027-2028, when it has changed
 //   enter   the course page on this site that prepares for it; taught, the page with the skills it teaches
@@ -22,13 +22,13 @@ const N = {
   aihl: [5, 'IB|MAI HL', 'IB MAI HL', 'ib', {enter: 'ib-mai-hl', full: 'Applications and Interpretation, Higher Level', len: '2 years'}],
   aasl: [5, 'IB|MAA SL', 'IB MAA SL', 'ib', {enter: 'ib-maa-sl', full: 'Analysis and Approaches, Standard Level', len: '2 years'}],
   aisl: [5, 'IB|MAI SL', 'IB MAI SL', 'ib', {enter: 'ib-mai-sl', full: 'Applications and Interpretation, Standard Level', len: '2 years'}],
-  mvc:  [6, '∬|Multivar', 'Multivariable Calculus', 'el', {len: '1 year'}],
+  mvc:  [6, '|Multivar', 'Multivariable Calculus', 'el', {len: '1 year'}],
   bc:   [6, 'AP|Calc BC', 'AP Calculus BC', 'ap', {enter: 'ap-calculus', len: '1 year'}],
   ab:   [6, 'AP|Calc AB', 'AP Calculus AB', 'ap', {enter: 'ap-calculus', len: '1 year'}],
   pre:  [6, 'AP|Precalc', 'AP Precalculus', 'ap', {enter: 'ap-precalculus', taught: 'taught-ap-precalculus', len: '1 year'}],
   aps:  [6, 'AP|Stats', 'AP Statistics', 'ap', {enter: 'ap-statistics', len: '1 year'}],
-  sds:  [6, 'σ|Data Sci', 'Statistics & Data Science', 'el', {taught: 'taught-statistics-data-science', len: '1 year', open: 'Open to juniors and seniors who are not in AP Statistics or an IB math course.'}],
-  fin:  [6, '$|Fin Math', 'Financial Math', 'el', {len: '1 semester', open: 'Open to all juniors and seniors.'}],
+  sds:  [6, '|Data Sci', 'Statistics & Data Science', 'el', {taught: 'taught-statistics-data-science', len: '1 year', open: 'Open to juniors and seniors who are not in AP Statistics or an IB math course.'}],
+  fin:  [6, '|Fin Math', 'Financial Math', 'el', {len: '1 semester', open: 'Open to all juniors and seniors.'}],
 };
 // [from, to, what you need, kind]   kind: ask = Head of Department approval and a placement test (dashed line);
 // far = a true route that is drawn only when one of its courses is chosen, to keep the map readable.
@@ -53,12 +53,12 @@ const E = [
 const COLS = [['Grade 6', [0]], ['Grade 7', [1]], ['Grade 8', [2]], ['Grade 9', [3]], ['Grade 10', [4]], ['Grades 11 and 12', [5, 6]]];
 const GROUP = {5: 'IB Diploma courses', 6: 'AP courses and electives'};
 const TRACK = {acc: 'Accelerated or Extended', reg: 'Regular', app: 'Applied', ib: 'IB', ap: 'AP', el: 'Elective'};
-const KEY = {acc: 'Acc, Ext', reg: 'Reg', app: 'App', ib: 'IB', ap: 'AP', el: '★'};
+const KEY = {acc: 'Acc, Ext', reg: 'Reg', app: 'App', ib: 'IB', ap: 'AP', el: ''};
 
 window.courseMap = (box, start, onPick) => {
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c])), ids = Object.keys(N);
   let sel = N[start] ? start : null;
-  const node = k => { const [i, n] = N[k][1].split('|'); return `<button class="nd ${N[k][3]}" data-n="${k}" title="${esc(N[k][2])}" aria-pressed="false" style="--i:${ids.indexOf(k)}"><i>${i}</i><b>${n}</b><small></small></button>`; };
+  const node = k => { const [i, n] = N[k][1].split('|'); return `<button class="nd ${N[k][3]}" data-n="${k}" title="${esc(N[k][2])}" aria-pressed="false" style="--i:${ids.indexOf(k)}">${i ? `<i>${i}</i>` : ''}<b>${n}</b><small></small></button>`; };
   box.innerHTML = `<div class="map"><svg class="wires" aria-hidden="true"></svg>${COLS.map(([h, cs]) => `<section class="mcol${cs.length > 1 ? ' last' : ''}"><h2>${h}</h2><div class="stack">${cs.map(c => `${GROUP[c] ? `<h3>${GROUP[c]}</h3>` : ''}${ids.filter(k => N[k][0] === c).map(node).join('')}`).join('')}</div></section>`).join('')}</div><aside class="about" aria-live="polite"></aside>`;
   const map = box.querySelector('.map'), svg = box.querySelector('svg'), about = box.querySelector('.about'), el = k => map.querySelector(`[data-n="${k}"]`);
   // Every course that can come before (dir 1 to 0) or after (0 to 1) this one, following the lines that are drawn.
@@ -81,9 +81,11 @@ window.courseMap = (box, start, onPick) => {
       return `<path class="${N[a][3]}${kind === 'ask' ? ' ask' : ''}${near ? ' near' : ''}${sel && !lit ? ' dim' : ''}" d="${d}"/>${near ? `<path class="flow" d="${d}"/>` : ''}<path class="tip ${N[a][3]}${near ? ' near' : ''}${sel && !lit ? ' dim' : ''}" d="${N[a][0] >= 5 ? `M${R[b].r} ${y2}l9 -6v12z` : `M${R[b].l} ${y2}l-9 -6v12z`}"/>`;
     }).join('');
   }
-  const need = e => (e[2] || 'No grade is listed') + (e[3] === 'ask' ? ', with approval' : '');
+  const need = e => (e[2] || 'No grade is listed') + (e[3] === 'ask' ? ' & Approval' : '');
+  // Close up the rows of the panel until it fits without scrolling.
+  const tighten = () => { about.style.removeProperty('--row'); if (getComputedStyle(svg).display !== 'none') for (let h = 44; h >= 24; h -= 2) { about.style.setProperty('--row', h + 'px'); if (about.scrollHeight <= about.clientHeight + 1) break; } };
   const CHIP = {'Meet the entrance criteria': 'Criteria', 'Keep meeting the criteria': 'Criteria', 'Passing grade': 'Pass', 'Complete the course': 'Finish it', 'Complete Year 1': 'After Y1'};
-  const chip = e => (CHIP[e[2]] || e[2].replace(/([A-D])([+-]?) or above( in Year 1)?/, (_, g, s, y) => `${g}${s} or up${y ? ', Y1' : ''}`)) + (e[3] === 'ask' ? ' + approval' : '');
+  const chip = e => (CHIP[e[2]] || e[2].replace(/([A-D])([+-]?) or above( in Year 1)?/, (_, g, s, y) => `${g}${s} or up${y ? ', Y1' : ''}`)) + (e[3] === 'ask' ? ' & Approval' : '');
   function pick(k, quiet) {
     sel = k; const back = k ? walk(k, 1, 0) : null, on = k ? walk(k, 0, 1) : null, into = E.filter(e => e[1] === k), out = E.filter(e => e[0] === k);
     ids.forEach(x => {
@@ -96,14 +98,14 @@ window.courseMap = (box, start, onPick) => {
     if (!k) about.innerHTML = `<h2>Find your way</h2><p>Choose a course. The map shows how to get there, where it leads, and the grade you need.</p><ul class="mkey">${Object.entries(TRACK).map(([t, n]) => `<li><i class="${t}">${KEY[t]}</i>${n}</li>`).join('')}<li><i class="line"></i>Usual route</li><li><i class="line ask"></i>Needs approval and a placement test</li></ul>`;
     else {
       const [, , name, t, m] = N[k], asks = into.concat(out).some(e => e[3] === 'ask');
-      about.innerHTML = `<button class="shut" data-n="" aria-label="Clear the choice">×</button><p class="trk"><i class="${t}"></i>${TRACK[t]}${m.len ? `, ${m.len}` : ''}</p><h2>${esc(name)}</h2>${m.full ? `<p>${m.full}</p>` : ''}${m.was ? `<p class="muted">Called ${m.was} before 2027–2028.</p>` : ''}
-        <div class="go2">${m.enter ? `<a class="btn primary" href="#${m.enter}">Practice for this class</a>` : ''}${m.taught ? `<a class="btn" href="#${m.taught}">Skills it teaches</a>` : ''}</div>
-        ${m.open ? `<h3>To get in</h3><p>${m.open}</p>` : into.length ? `<h3>To get in, from</h3><ul>${into.map(e => row(e, 0)).join('')}</ul>` : ''}
+      about.innerHTML = `<button class="shut" data-n="" aria-label="Clear the choice">×</button><div class="who"><p class="trk"><i class="${t}"></i>${TRACK[t]}${m.len ? `, ${m.len}` : ''}</p><h2>${esc(name)}</h2>${m.full ? `<p>${m.full}</p>` : ''}${m.was ? `<p class="muted was">Was ${m.was}</p>` : ''}</div>
+        <div class="go2">${m.enter ? `<a class="btn primary" href="#${m.enter}">Practice</a>` : ''}${m.taught ? `<a class="btn" href="#${m.taught}">Skills taught</a>` : ''}</div>
+        <div class="ways2">${m.open ? `<h3>To get in</h3><p>${m.open}</p>` : into.length ? `<h3>To get in, from</h3><ul>${into.map(e => row(e, 0)).join('')}</ul>` : ''}
         ${out.length ? `<h3>Where it can lead</h3><ul>${out.map(e => row(e, 1)).join('')}</ul>` : ''}
-        ${asks ? '<p class="muted">Approval comes from the Head of Department, who will ask for a placement test.</p>' : ''}`;
+        ${asks ? '<p class="muted">Approval comes from the Head of Department, who will ask for a placement test.</p>' : ''}</div>`;
     }
-    about.insertAdjacentHTML('beforeend', '<p class="src">From the <a href="https://www.rism.ac.th/program-of-studies/">RIS Program of Studies</a> and the department’s prerequisites list. Confirm your choice with your counselor.</p>');
-    about.classList.toggle('on', !!k); about.scrollTop = 0; wires(); if (!quiet) onPick(k);
+    if (!k) about.insertAdjacentHTML('beforeend', '<p class="src">From the <a href="https://www.rism.ac.th/program-of-studies/">RIS Program of Studies</a> and the department’s prerequisites list. Confirm your choice with your counselor.</p>');
+    about.classList.toggle('on', !!k); about.scrollTop = 0; tighten(); wires(); if (!quiet) onPick(k);
   }
   box.addEventListener('click', e => {
     const b = e.target.closest('[data-n]'); if (!b) { if (e.target.closest('.map') && sel) pick(null); return; }
@@ -111,7 +113,7 @@ window.courseMap = (box, start, onPick) => {
     if (inside) (el(k || was)).focus({preventScroll: true});
   });
   box.addEventListener('keydown', e => { if (e.key === 'Escape' && sel) { const s = sel; pick(null); el(s).focus(); } });
-  const ro = new ResizeObserver(() => box.isConnected ? wires() : ro.disconnect()); ro.observe(map);
+  const ro = new ResizeObserver(() => box.isConnected ? (tighten(), wires()) : ro.disconnect()); ro.observe(map);
   pick(sel, true);
 };
 })();
