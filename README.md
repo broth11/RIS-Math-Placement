@@ -20,7 +20,11 @@ Which units each class sees is set in `COURSES` at the top of `docs/js/app.js`.
 
 The course lists and course pages fit one screen on laptops and tablets: `fitScreen` in `docs/js/app.js` tightens the spacing only as far as needed. Phones scroll.
 
-The first screen has a second view, **Course taught** (`#taught`), that lists the same units by the course that teaches them, such as everything on the site from Math 10 Regular. It is set in the `taught-...` courses below `COURSES`. Unit 0 and the extra AP Calculus placement-test topics belong to no single course, so they are only in the first view.
+The first screen has two views, **Course list** and **Course map**.
+
+The map (`#map`) shows every RIS math course from Grade 6 to Grade 12, with the grade each route needs. Its courses and routes are two lists at the top of `docs/js/map.js`, taken from the prerequisites poster (Jan 2026) and the Programs of Studies. Update them when the course guide changes.
+
+The list can also be sorted by **Course taught** (`#taught`), which lists the same units by the course that teaches them, such as everything on the site from Math 10 Regular. It is set in the `taught-...` courses below `COURSES`. Unit 0 and the extra AP Calculus placement-test topics belong to no single course, so they are only in the first view.
 
 **Draft:** the questions are new and have not all been checked by a teacher. None of them come from an RIS test. Never add real test questions here, because this repository is public.
 

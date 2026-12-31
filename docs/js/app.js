@@ -202,15 +202,23 @@ const top = extra => `<header class="bar">${extra || ''}<a class="brand" href="#
 const count = p => doneIn(p.qs);
 
 /* ---------- choosing a class ---------- */
-// Two ways in: by the class to enter (#home), or by the course that teaches the skills (#taught).
+// Two views: the list (#home by the class to enter, #taught by the course that teaches the skills) and the map (#map, see map.js).
+const tab = (href, name, on) => `<a class="btn" href="${href}"${on ? ' aria-current="page"' : ''}>${name}</a>`;
+const hero = (h, p, map) => `<div class="hero"><div class="in"><div><h1>${h}</h1><p>${p}</p></div><nav class="ways" aria-label="Views">${tab('#home', 'Course list', !map)}${tab('#map', 'Course map', map)}</nav></div></div>`;
+// The program of a class sets the color of its card.
+const kind = c => /^(taught-)?ib/.test(c) ? 'ib' : /^(taught-)?ap/.test(c) ? 'ap' : /statistics/.test(c) ? 'el' : /accelerated/.test(c) ? 'acc' : /applied/.test(c) ? 'app' : 'reg';
 function home(past) {
-  const tab = (href, name, on) => `<a class="btn" href="${href}"${on ? ' aria-current="page"' : ''}>${name}</a>`;
-  const card = (c, sub) => `<a class="cls" href="#${c}"><b>${esc(COURSES[c].name)}</b><span>${sub}</span></a>`;
-  app.innerHTML = `<div class="shell pick1">${top()}<main class="pane"><div class="wrap one"><div class="chead"><div><h1>${past ? 'Which course taught the skills?' : 'Which class do you want to enter?'}</h1>
-  <p>${past ? 'Pick a course to see the units and skills on this site that it teaches.' : 'Pick a class to see the skills it builds on, then practice them with full solutions.'}</p></div>
-  <nav class="ways" aria-label="Ways to find a course">${tab('#home', 'Class to enter', !past)}${tab('#taught', 'Course taught', past)}</nav></div>
+  const card = (c, sub) => `<a class="cls ${kind(c)}" href="#${c}"><b>${esc(COURSES[c].name)}</b><span>${sub}</span></a>`;
+  app.innerHTML = `<div class="shell pick1">${top()}<main class="pane">${hero(past ? 'Which course taught the skills?' : 'Which class do you want to enter?',
+    past ? 'Pick a course to see the units and skills on this site that it teaches.' : 'Pick a class to see the skills it builds on, then practice them with full solutions.')}
+  <div class="wrap one"><nav class="by" aria-label="Sort the list"><span>List by</span>${tab('#home', 'Class to enter', !past)}${tab('#taught', 'Course taught', past)}</nav>
   <div class="classes room">${past ? TAUGHT.map(c => card(c, `Leads to ${leadsTo(c)}`)).join('') : CLASSES.map(c => card(c, `Based on ${esc(COURSES[c].based)}`)).join('')}</div></div></main></div>`;
   fitScreen();
+}
+function mapPage(k) {
+  app.innerHTML = `<div class="shell pick1">${top()}<main class="pane mapp">${hero('Every math course at RIS', 'From Grade 6 to graduation. Choose a course to see how to get there and where it leads.', true)}<div class="mapbox"></div></main></div>`;
+  // The chosen course stays in the address, so a link can open the map on it. No new step for the Back button.
+  courseMap($('.mapbox'), k, n => history.replaceState(null, '', '#map' + (n ? '/' + n : '')));
 }
 // The course lists and course pages fit one screen on a laptop or tablet. Each .room is drawn at full size, then
 // tightened (--d from 1 to 0, see site.css) only as far as it needs. Phones, and very short windows, scroll.
@@ -562,7 +570,8 @@ function route() {
   // Links from before courses were in the address, such as #u1-p3.
   if (/^u\d+-/.test(h)) return location.replace('#math-10-accelerated/' + h);
   const [c, rest = ''] = h.split('/'), m = rest.match(/^([a-z]\d+)-(p(\d+)(-practice)?|(setb?)(-practice|-test|-mark|-results)?)$/);
-  if (!COURSES[c]) { C = null; home(c === 'taught'); if (c === 'taught') title = 'Course taught'; }
+  if (c === 'map') { C = null; mapPage(rest); title = 'Course map'; }
+  else if (!COURSES[c]) { C = null; home(c === 'taught'); if (c === 'taught') title = 'Course taught'; }
   else if (!m || !COURSES[c].units.includes(m[1])) { C = c; title = COURSES[c].name; course(); }
   else {
     use(c, m[1], m[5]);
