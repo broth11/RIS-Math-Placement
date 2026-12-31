@@ -65,10 +65,10 @@ h1,h2,h3{letter-spacing:-.02em;line-height:1.15;text-wrap:balance;margin:0}
 .mcol h3{margin:0;font-size:13px;letter-spacing:0;font-weight:600;color:var(--muted)}
 .stack{flex:1;display:flex;flex-direction:column;justify-content:space-evenly;gap:5px}
 .last h3:not(:first-child){margin-top:6px}
-.nd{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 8px;width:100%;min-height:36px;padding:4px 10px;border:1.5px solid var(--t);border-left-width:7px;border-radius:7px;text-align:left;font-size:14.5px;line-height:1.2;transition:opacity .15s}
+.nd{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 8px;width:100%;min-height:36px;padding:4px 10px;border:1.5px solid color-mix(in srgb,var(--t) 45%,var(--surface));border-radius:9px;background:color-mix(in srgb,var(--t) 13%,var(--surface));text-align:left;font-size:14.5px;line-height:1.2;transition:opacity .15s}
 .mcol:not(.last) .nd{min-height:56px;flex-direction:column;justify-content:center;align-items:flex-start}
 .mcol:not(.last) .nd{padding-inline:clamp(5px,.6vw,10px) 4px;font-size:clamp(13px,1vw,14.5px)}.nd b{font-weight:600}.nd small{font-size:13px;font-weight:600;color:var(--muted)}.nd small:empty{display:none}
-.nd:hover:not([aria-pressed=true]){border-color:var(--t);background:var(--accent-soft)}
+.nd:hover:not([aria-pressed=true]){border-color:var(--t);background:color-mix(in srgb,var(--t) 24%,var(--surface))}
 .nd[aria-pressed=true],.nd[aria-pressed=true]:hover:not(:disabled){border-color:var(--t);background:var(--t);color:var(--surface)}
 .nd.dim{opacity:.32}
 .about{position:relative;overflow-y:auto;scrollbar-width:thin;padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--surface);font-size:15px;line-height:1.4}
@@ -100,8 +100,8 @@ h1,h2,h3{letter-spacing:-.02em;line-height:1.15;text-wrap:balance;margin:0}
 .cls{display:grid;align-content:center;gap:2px;min-height:calc(50px + 40px*var(--d,1));padding:calc(4px + 10px*var(--d,1)) 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface);text-decoration:none;color:var(--ink)}
 .cls b{font-size:18px;letter-spacing:-.015em}
 .cls span{font-size:14px;color:var(--muted)}
-a.cls{border:1px solid var(--line);border-left:7px solid var(--t,var(--accent))}
-a.cls:hover{background:var(--accent-soft);border-color:var(--t)}
+a.cls{border:1px solid var(--line)}
+a.cls:hover{background:var(--accent-soft);border-color:var(--accent)}
 div.cls{background:transparent;border-style:dashed;color:var(--muted)}
 .wrap h2{font-size:22px;margin:30px 0 12px}
 

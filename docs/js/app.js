@@ -15,6 +15,7 @@ const G7 = [['g1', 'Integers'], ['g2', 'Rational Numbers'], ['g3', 'Expressions 
 const G6 = [['d1', 'Numerical Expressions and Factors'], ['d2', 'Fractions and Decimals'], ['d3', 'Algebraic Expressions and Properties'], ['d4', 'Areas of Polygons'], ['d5', 'Ratios and Rates'],
   ['d6', 'Integers and the Coordinate Plane'], ['d7', 'Equations and Inequalities'], ['d8', 'Surface Area and Volume'], ['d9', 'Statistical Measures'], ['d10', 'Data Displays']];
 const built = L => L.filter(([id]) => window.UNITS[id]).map(([id]) => id), coming = L => L.filter(([id]) => !window.UNITS[id]).map(([, title]) => title);
+// Grades 9 and 10 are called Extended from 2027-2028. Addresses and saved progress keep the old word, accelerated.
 const COURSES = {
   'math-7': {name: 'Math 7', based: 'Math 6', units: built(G6), first: built(G6).length + 1, later: coming(G6)},
   'math-8-regular': {name: 'Math 8 Regular', based: 'Math 7 Regular', units: built(G7), first: built(G7).length + 1, later: coming(G7)},
@@ -25,18 +26,18 @@ const COURSES = {
   'math-9-applied': {name: 'Math 9 Applied', based: 'Math 8 Regular', units: ['e1', 'e2', 'e3', 'e4', 'e5', 'e6', 'e7', 'e8', 'e9', 'e10'], first: 11, later: [],
     note: 'This is summer practice for students who go from Math 8 Regular to Math 9 Applied. It keeps the skills from Math 8 Regular fresh. There is no placement test for Math 9 Applied.'},
   'math-9-regular': {name: 'Math 9 Regular', based: 'Math 8 Regular', units: ['e1', 'e2', 'e3', 'e4', 'e5', 'e6', 'e7', 'e8', 'e9', 'e10'], first: 11, later: []},
-  'math-9-accelerated': {name: 'Math 9 Accelerated', based: 'Math 8 Accelerated', units: ['f1', 'f2', 'f3', 'f4', 'f5', 'f6', 'f7', 'f8', 'f9', 'f10', 'f11'], first: 12, later: []},
+  'math-9-accelerated': {name: 'Math 9 Extended', based: 'Math 8 Accelerated', units: ['f1', 'f2', 'f3', 'f4', 'f5', 'f6', 'f7', 'f8', 'f9', 'f10', 'f11'], first: 12, later: []},
   'math-10-applied': {name: 'Math 10 Applied', based: 'Math 9 Applied', units: ['b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'b7', 'b8', 'b9', 'b10'], first: 11, later: [],
     note: 'This is summer practice for students who go from Math 9 Applied to Math 10 Applied. It keeps the skills from Math 9 Applied fresh. There is no placement test for Math 10 Applied.'},
   'math-10-regular': {name: 'Math 10 Regular', based: 'Math 9 Regular', units: ['r1', 'r2', 'r3', 'r4', 'r5', 'r6', 'r7', 'r8', 'r9', 'r10'], first: 11,
     later: []},
-  'math-10-accelerated': {name: 'Math 10 Accelerated', based: 'Math 9 Accelerated', units: ['u1', 'u2', 'u3', 'u4', 'u5', 'u6', 'u7', 'u8'], first: 9,
+  'math-10-accelerated': {name: 'Math 10 Extended', based: 'Math 9 Extended', units: ['u1', 'u2', 'u3', 'u4', 'u5', 'u6', 'u7', 'u8'], first: 9,
     later: []},
-  'ib-mai-hl': {name: 'IB MAI HL', based: 'Math 10 Accelerated', units: ['a1', 'a2', 'a3', 'a4', 't3', 'a6', 't6'], first: 8,
+  'ib-mai-hl': {name: 'IB MAI HL', based: 'Math 10 Extended', units: ['a1', 'a2', 'a3', 'a4', 't3', 'a6', 't6'], first: 8,
     only: (p, unit) => unit === 't3' ? p.n === 11 : unit === 't6' ? p.n <= 5 : p.mai, borrowed: {t3: 5}, renumber: {t6: 7},
-    note: 'IB MAI HL does not expect every skill in Math 10 Accelerated, so this page lists only the ones that its placement test or the course itself uses. Unit 5 (one skill) and Unit 7 come from Math 10 Regular.',
+    note: 'IB MAI HL does not expect every skill in Math 10 Extended, so this page lists only the ones that its placement test or the course itself uses. Unit 5 (one skill) and Unit 7 come from Math 10 Regular.',
     later: []},
-  'ib-maa-hl': {name: 'IB MAA HL', based: 'Math 10 Accelerated', units: ['a1', 'a2', 'a3', 'a4', 'a5', 'a6'], first: 7,
+  'ib-maa-hl': {name: 'IB MAA HL', based: 'Math 10 Extended', units: ['a1', 'a2', 'a3', 'a4', 'a5', 'a6'], first: 7,
     later: []},
   'ap-precalculus': {name: 'AP Precalculus', based: 'Math 10 Regular', units: ['t1', 't2', 't3', 't4', 't5', 't6', 't7', 't8'], first: 9,
     later: []},
@@ -71,9 +72,9 @@ Object.assign(COURSES, {
   'taught-math-8-accelerated': taught('Math 8 Accelerated', letters('f', 11)),
   'taught-math-9-applied': taught('Math 9 Applied', letters('b', 10)),
   'taught-math-9-regular': taught('Math 9 Regular', letters('r', 10)),
-  'taught-math-9-accelerated': taught('Math 9 Accelerated', letters('u', 8)),
+  'taught-math-9-accelerated': taught('Math 9 Extended', letters('u', 8)),
   'taught-math-10-regular': taught('Math 10 Regular', letters('t', 8)),
-  'taught-math-10-accelerated': taught('Math 10 Accelerated', letters('a', 6)),
+  'taught-math-10-accelerated': taught('Math 10 Extended', letters('a', 6)),
   'taught-statistics-data-science': taught('Statistics & Data Science', letters('s', 6)),
   'taught-ap-precalculus': taught('AP Precalculus', letters('p', 3)),
 });

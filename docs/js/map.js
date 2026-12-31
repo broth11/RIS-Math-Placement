@@ -4,7 +4,7 @@
 'use strict';
 // id: [column, short name on the map, full name, track, more]
 //   track   reg, acc, app (the three levels), ib, ap or el (electives): sets the colour
-//   guide   the name in the 2027-2028 Program of Studies, when it differs from the one used here
+//   was     the name before 2027-2028, when it has changed
 //   enter   the course page on this site that prepares for it; taught, the page with the skills it teaches
 const N = {
   m6:   [0, 'Math 6', 'Math 6', 'reg', {taught: 'taught-math-6'}],
@@ -12,12 +12,12 @@ const N = {
   m7r:  [1, 'Regular', 'Math 7 Regular', 'reg', {enter: 'math-7', taught: 'taught-math-7-regular'}],
   m8a:  [2, 'Accelerated', 'Math 8 Accelerated', 'acc', {enter: 'math-8-accelerated', taught: 'taught-math-8-accelerated'}],
   m8r:  [2, 'Regular', 'Math 8 Regular', 'reg', {enter: 'math-8-regular', taught: 'taught-math-8-regular'}],
-  m9a:  [3, 'Accelerated', 'Math 9 Accelerated', 'acc', {guide: 'Extended Math 9', enter: 'math-9-accelerated', taught: 'taught-math-9-accelerated'}],
-  m9r:  [3, 'Regular', 'Math 9 Regular', 'reg', {guide: 'Math 9', enter: 'math-9-regular', taught: 'taught-math-9-regular'}],
-  m9p:  [3, 'Applied', 'Math 9 Applied', 'app', {guide: 'Applied Math 9', enter: 'math-9-applied', taught: 'taught-math-9-applied'}],
-  m10a: [4, 'Accelerated', 'Math 10 Accelerated', 'acc', {guide: 'Extended Math 10', enter: 'math-10-accelerated', taught: 'taught-math-10-accelerated'}],
-  m10r: [4, 'Regular', 'Math 10 Regular', 'reg', {guide: 'Math 10', enter: 'math-10-regular', taught: 'taught-math-10-regular'}],
-  m10p: [4, 'Applied', 'Math 10 Applied', 'app', {guide: 'Applied Math 10', enter: 'math-10-applied'}],
+  m9a:  [3, 'Extended', 'Math 9 Extended', 'acc', {was: 'Math 9 Accelerated', enter: 'math-9-accelerated', taught: 'taught-math-9-accelerated'}],
+  m9r:  [3, 'Regular', 'Math 9 Regular', 'reg', {enter: 'math-9-regular', taught: 'taught-math-9-regular'}],
+  m9p:  [3, 'Applied', 'Math 9 Applied', 'app', {enter: 'math-9-applied', taught: 'taught-math-9-applied'}],
+  m10a: [4, 'Extended', 'Math 10 Extended', 'acc', {was: 'Math 10 Accelerated', enter: 'math-10-accelerated', taught: 'taught-math-10-accelerated'}],
+  m10r: [4, 'Regular', 'Math 10 Regular', 'reg', {enter: 'math-10-regular', taught: 'taught-math-10-regular'}],
+  m10p: [4, 'Applied', 'Math 10 Applied', 'app', {enter: 'math-10-applied'}],
   aahl: [5, 'IB MAA HL', 'IB MAA HL', 'ib', {enter: 'ib-maa-hl', full: 'Analysis and Approaches, Higher Level', len: '2 years'}],
   aihl: [5, 'IB MAI HL', 'IB MAI HL', 'ib', {enter: 'ib-mai-hl', full: 'Applications and Interpretation, Higher Level', len: '2 years'}],
   aasl: [5, 'IB MAA SL', 'IB MAA SL', 'ib', {enter: 'ib-maa-sl', full: 'Analysis and Approaches, Standard Level', len: '2 years'}],
@@ -52,7 +52,7 @@ const E = [
 ];
 const COLS = [['Grade 6', [0]], ['Grade 7', [1]], ['Grade 8', [2]], ['Grade 9', [3]], ['Grade 10', [4]], ['Grades 11 and 12', [5, 6]]];
 const GROUP = {5: 'IB Diploma courses', 6: 'AP courses and electives'};
-const TRACK = {acc: 'Accelerated', reg: 'Regular', app: 'Applied', ib: 'IB', ap: 'AP', el: 'Elective'};
+const TRACK = {acc: 'Accelerated or Extended', reg: 'Regular', app: 'Applied', ib: 'IB', ap: 'AP', el: 'Elective'};
 
 window.courseMap = (box, start, onPick) => {
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c])), ids = Object.keys(N);
@@ -93,7 +93,7 @@ window.courseMap = (box, start, onPick) => {
     if (!k) about.innerHTML = `<h2>Find your way</h2><p>Choose a course. The map shows how to get there, where it leads, and the grade you need.</p><ul class="mkey">${Object.entries(TRACK).map(([t, n]) => `<li><i class="${t}"></i>${n}</li>`).join('')}<li><i class="line"></i>Usual route</li><li><i class="line ask"></i>Needs approval and a placement test</li></ul>`;
     else {
       const [, , name, t, m] = N[k], asks = into.concat(out).some(e => e[3] === 'ask');
-      about.innerHTML = `<button class="shut" data-n="" aria-label="Clear the choice">×</button><p class="trk"><i class="${t}"></i>${TRACK[t]}${m.len ? `, ${m.len}` : ''}</p><h2>${esc(name)}</h2>${m.full ? `<p>${m.full}</p>` : ''}${m.guide ? `<p class="muted">Called ${m.guide} in the 2027–2028 Program of Studies.</p>` : ''}
+      about.innerHTML = `<button class="shut" data-n="" aria-label="Clear the choice">×</button><p class="trk"><i class="${t}"></i>${TRACK[t]}${m.len ? `, ${m.len}` : ''}</p><h2>${esc(name)}</h2>${m.full ? `<p>${m.full}</p>` : ''}${m.was ? `<p class="muted">Called ${m.was} before 2027–2028.</p>` : ''}
         <div class="go2">${m.enter ? `<a class="btn primary" href="#${m.enter}">Practice for this class</a>` : ''}${m.taught ? `<a class="btn" href="#${m.taught}">Skills it teaches</a>` : ''}</div>
         ${m.open ? `<h3>To get in</h3><p>${m.open}</p>` : into.length ? `<h3>To get in, from</h3><ul>${into.map(e => row(e, 0)).join('')}</ul>` : ''}
         ${out.length ? `<h3>Where it can lead</h3><ul>${out.map(e => row(e, 1)).join('')}</ul>` : ''}
