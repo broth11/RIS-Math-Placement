@@ -252,6 +252,9 @@ document.fonts?.addEventListener('loadingdone', fitScreen);
 /* ---------- course pages: course, unit and skill dropdowns in the top bar, with the page below ---------- */
 // The place in the address: "u1-p3", "u1-set" or "e8-setb", whichever screen of it is showing.
 const here = () => location.hash.split('/')[1]?.replace(/(-practice|-test|-mark|-results)$/, '') || '';
+// Skills and tests whose questions have been opened. It says nothing about right or wrong. Work saved before this was kept counts too.
+const opened = (id, key, qs) => !!D.seen?.[`${id}-${key}`] || qs.some(q => D.q[q.id]);
+const markOpened = key => { (D.seen ??= {})[`${U.id}-${key}`] = 1; save(); };
 const doneIn = qs => qs.filter(q => isDone(q.id)).length;
 // Questions of a test tried so far, right or wrong, in practice mode or in the latest timed test. A written question on
 // paper leaves no answer to save, so in a timed test it counts once it has been opened.
@@ -262,10 +265,11 @@ function triedIn(u, sp, qs) {
 // The skills of one unit as links, with progress. The dropdown and the course overview both use it.
 function skillLinks(c, id) {
   const u = view(c, id); let last;
-  const link = (key, no, name, end) => `<li><a class="sk" href="#${c}/${id}-${key}"${c === C && here() === `${id}-${key}` ? ' aria-current="page"' : ''}><span class="n">${no}</span><span>${name}</span>${end}</a></li>`;
-  const skill = p => { const n = doneIn(p.qs), all = n === p.qs.length; return link('p' + p.n, p.no, inline(p.title), `<span class="d${all ? ' all' : ''}"${n ? ` aria-label="${n} of ${p.qs.length} questions done"` : ''}>${all ? '✓' : n ? `${n}/${p.qs.length}` : ''}</span>`); };
-  const test = ([sp, name, qs]) => { const n = triedIn(u, sp, qs); return link(sp, '★', name, `<span class="d${n === qs.length ? ' all' : ''}">${n}/${qs.length} tried</span>`); };
-  return `<ul>${u.pages.map(p => (p.topic !== last ? `<li class="tp">${last = p.topic}</li>` : '') + skill(p)).join('')}
+  const link = (key, no, name, qs, end) => { const o = opened(id, key, qs); return `<li><a class="sk" href="#${c}/${id}-${key}"${c === C && here() === `${id}-${key}` ? ' aria-current="page"' : ''}><span class="n">${no}</span><span>${name}</span><span class="d">${end}</span><span class="o${o ? ' on' : ''}" role="img" aria-label="${o ? 'Opened' : 'Not opened yet'}"></span></a></li>`; };
+  const skill = p => { const n = doneIn(p.qs); return link('p' + p.n, p.no, inline(p.title), p.qs, n ? `<span aria-label="${n} of ${p.qs.length} questions right">${n}/${p.qs.length}</span>` : ''); };
+  const test = ([sp, name, qs]) => link(sp, '★', name, qs, `${triedIn(u, sp, qs)}/${qs.length} tried`);
+  const key = '<span class="okey"><i class="o"></i>Not opened <i class="o on"></i>Opened</span>';
+  return `<ul>${u.pages.map((p, i) => (p.topic !== last ? `<li class="tp">${last = p.topic}${i ? '' : key}</li>` : '') + skill(p)).join('')}
     ${u.set.length ? `<li class="tp">All skills</li>${tests(u).map(test).join('')}` : ''}</ul>`;
 }
 const laterUnits = c => COURSES[c].later.map((t, i) => `<p class="soon">${COURSES[c].only ? '' : `<b>Unit ${COURSES[c].first + i}</b>`}${t}<small>Coming later</small></p>`).join('');
@@ -603,10 +607,10 @@ function route() {
       const nx = U.pages[p.no], end = nx ? ['Next skill →', to(U, 'p' + nx.n)] : U.set.length ? [`${U.setb ? 'Test A' : `${name} set`} →`, to(U, 'set')] : ['All units →', '#' + c];
       // A skill without a lesson goes straight to its questions.
       if (p.blocks.length && !m[4]) lesson(p.n);
-      else practice(p.qs.map(q => ({...q, calc: p.blocks.length ? undefined : p.calc})), `${p.no}. ${p.title}`, p.blocks.length ? ['Lesson', to(U, 'p' + p.n)] : null, 'practice', end);
+      else { markOpened('p' + p.n); practice(p.qs.map(q => ({...q, calc: p.blocks.length ? undefined : p.calc})), `${p.no}. ${p.title}`, p.blocks.length ? ['Lesson', to(U, 'p' + p.n)] : null, 'practice', end); }
     }
-    else if (m[6] === '-practice') practice(U.set, setName(), null, 'practice', [`Back to ${setName()}`, to(U, U.sp)]);
-    else if (m[6] === '-test' && T() && !T().end) practice(U.set, U.setb ? setName() : `${name} test`, to(U, U.sp), 'test');
+    else if (m[6] === '-practice') markOpened(U.sp), practice(U.set, setName(), null, 'practice', [`Back to ${setName()}`, to(U, U.sp)]);
+    else if (m[6] === '-test' && T() && !T().end) markOpened(U.sp), practice(U.set, U.setb ? setName() : `${name} test`, to(U, U.sp), 'test');
     else if (m[6] === '-mark' && T()?.end) practice(U.set, 'Mark your test', to(U, U.sp + '-results'), 'mark');
     else if (m[6] === '-results') results();
     else setStart();
