@@ -393,6 +393,13 @@ function lesson(n) {
 let S = null, tick = 0;
 const T = () => D.tests[U.key];
 // mode: practice (answer, retry, solutions) | test (no feedback) | mark (solutions open, student gives marks)
+// The lesson cards (a demo so far) cover one unit. Their "Practice this skill" button opens the site with ?from=lessons, and only
+// then do that unit's questions show the way back, in place of the button to the old lesson page. It returns to the same skill.
+const LESSONS = {u2: 'https://claude.ai/artifact/AviDf3BLHrBV2zfCQ9Kxxg'};
+function toLesson() {
+  const url = new URLSearchParams(location.search).get('from') === 'lessons' && LESSONS[U.id], p = here().split('-p')[1];
+  return url && p ? `<a class="btn tolesson" href="${url}#page-${p}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M21 12H10M15 7l-5 5 5 5"/></svg>Back to the lesson</a>` : '';
+}
 function practice(qs, name, back, mode, end) {
   S = {qs, i: 0, mode, end, tried: {}};
   if (mode === 'test') S.i = Math.min(T().i || 0, qs.length - 1);
@@ -402,7 +409,7 @@ function practice(qs, name, back, mode, end) {
   else {
     const pane = shell('prac');
     if (SOLVING.includes(U.id)) $('.crumbs').insertAdjacentHTML('afterend', `<p class="hint top">${hintText(TEST)}</p>`);
-    pane.innerHTML = `<div class="bar sub">${back ? `<a class="btn" href="${back[1]}">${back[0]}</a>` : ''}${nav}</div><div class="work"></div>`;
+    pane.innerHTML = `<div class="bar sub">${toLesson() || (back ? `<a class="btn" href="${back[1]}">${back[0]}</a>` : '')}${nav}</div><div class="work"></div>`;
   }
   clearInterval(tick);
   if (mode === 'test') { clock(); tick = setInterval(clock, 1000); }

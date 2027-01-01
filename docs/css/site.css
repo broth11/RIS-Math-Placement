@@ -443,3 +443,5 @@ details>div{padding:2px 0 4px}
 .big{border-radius:24px;box-shadow:0 8px 0 var(--edge)}
 .nd:hover,.gpick button:hover{transform:translateY(-3px) rotate(-1.5deg);box-shadow:0 8px 0 var(--edge)}.big:hover{transform:translateY(-4px) rotate(-.6deg);box-shadow:0 12px 0 var(--edge)}
 .nd:active,.gpick button:active,.big:active{transform:translateY(4px);box-shadow:0 1px 0 var(--edge)}
+/* Back from a skill's questions to its lesson cards. The icon is the reverse of the one on "Practice this skill" there. */
+.tolesson{flex:none;border-color:var(--accent);color:var(--accent);white-space:nowrap}.tolesson svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
