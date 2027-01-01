@@ -248,6 +248,27 @@ The graph shows the heights of two candles, in centimeters, $t$ hours after they
 ~rule Slope | cm of height for each hour
 ~check $P$ is steeper, and it is the candle that is gone first.
 = $P$ loses $2.5$ cm each hour and $Q$ loses $1$ cm each hour
+@@frq On-level | From a table to an equation
+Each table shows a linear function. Write its equation in the form $y = mx + b$.
+(a) [2] $\begin{array}{c|cccc} x & 0 & 1 & 2 & 3 \\ \hline y & 7 & 4 & 1 & -2 \end{array}$
+~plan The table has $x = 0$, so it gives $b$ at once. The slope is the change in $y$ when $x$ goes up by $1$.
+>> $m = \dfrac{4 - 7}{1 - 0} = -3$ || Find the slope from the first two columns. || M1
+~rule Slope | $(0, 7)$ and $(1, 4)$
+>> $y = -3x + 7$ || At $x = 0$, $y = 7$, so $b = 7$. || A1
+~rule Slope-intercept form | $m = -3$, $b = 7$
+~check Use a column that you did not need: at $x = 3$, $-3(3) + 7 = -2$, as in the table.
+= $y = -3x + 7$
+?? -3*3+7==-2 and -3*1+7==4
+(b) [3] $\begin{array}{c|cccc} x & 2 & 4 & 6 & 8 \\ \hline y & 6 & 11 & 16 & 21 \end{array}$
+~plan Here $x$ goes up by $2$ each time and $x = 0$ is missing. Find the slope first, then use one column to find $b$.
+>> $m = \dfrac{11 - 6}{4 - 2} = \dfrac{5}{2}$ || Divide the change in $y$ by the change in $x$. || M1
+~rule Slope | $(2, 6)$ and $(4, 11)$
+>> $6 = \dfrac{5}{2}(2) + b$, so $b = 1$ || Put the column $x = 2$, $y = 6$ into $y = mx + b$. || M1
+~rule Slope-intercept form | $m = \tfrac52$, $x = 2$, $y = 6$
+>> $y = \dfrac{5}{2}x + 1$ || Write the equation with both numbers. || A1
+~check At $x = 8$: $\dfrac52(8) + 1 = 21$, as in the table.
+= $y = \dfrac{5}{2}x + 1$
+?? R(5,2)*8+1==21 and R(5,2)*2+1==6
 
 @@page 6 | Standard form and intercepts | 3.03 | 5 | Graphs of lines | C
 Find both intercepts of $Ax + By = C$ and use them to draw the line.

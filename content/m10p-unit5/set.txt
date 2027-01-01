@@ -1,0 +1,50 @@
+@@take 1 | m9r-unit5 a: m3
+@@take 2 | m8a-unit8 a: m1
+@@take 3 | m9r-unit6 a: m1
+@@take 4 | m9r-unit6 a: m3
+@@take 5 | m9r-unit6 a: m4
+@@take 6 | m8a-unit8 a: m6
+@@take 7 | apc-unit1 a: m7
+@@mcq 8 | First step
+A cubic graph has the zeros $-1$, $0$ and $4$. You want one more point between each pair of zeros. Which $x$-values can you use?
+* $x = -0.5$ and $x = 2$ :: One is between $-1$ and $0$, and the other is between $0$ and $4$.
+- $x = -2$ and $x = 5$ :: These are outside the zeros. ::: Chose points at the ends of the graph, not in the gaps.
+- $x = 1$ and $x = 3$ :: Both are in the same gap. ::: Left out the gap from $-1$ to $0$.
+- $x = -1$ and $x = 4$ :: The height is $0$ at a zero. ::: Used the zeros themselves, which give no new point.
+~plan Put the zeros on a number line. There are two gaps, and each needs its own $x$-value.
+>> [[nl -3 6 | zeros: [-1,-1] U [0,0] U [4,4]]] || The gaps go from $-1$ to $0$ and from $0$ to $4$.
+>> $-1 < -0.5 < 0$ and $0 < 2 < 4$ || Check that each value is inside a gap.
+~rule Sign between zeros | one test value for each gap
+~check The height keeps one sign in each gap, so one point shows if the curve is above or below the axis.
+@@take 1 | m9r-unit5 a: f3
+@@take 2 | m8a-unit8 a: f1
+@@take 3 | m9r-unit6 a: f1
+@@take 4 | m9r-unit6 a: f3
+@@take 5 | m9r-unit6 a: f4
+@@take 6 | m8a-unit8 a: f6
+@@take 7 | apc-unit1 a: f7
+@@frq 8 | On-level | Falling cubic
+Let $f(x) = -x^3 - x^2 + 2x$.
+(a) [3] Find the zeros of $f$.
+~plan Take out $-x$, so that the trinomial left in the bracket starts with a positive $x^2$.
+>> $-x(x^2 + x - 2) = 0$ || Take out the common factor $-x$. || M1
+~rule Greatest common factor | $-x$ divides every term
+>> $-x(x + 2)(x - 1) = 0$ || Find two numbers with product $-2$ and sum $1$. || M1
+~rule Factoring a trinomial | $b = 1$, $c = -2$
+>> $x = -2, \; 0, \; 1$ || Set each factor equal to $0$. || A1
+~rule Zero product property | three factors, so three zeros
+~check $f(-2) = 8 - 4 - 4 = 0$ and $f(1) = -1 - 1 + 2 = 0$.
+= $x = -2, \; 0, \; 1$
+?? 8-4-4==0 and -1-1+2==0
+(b) [4] Find a point between each pair of zeros, then sketch the graph.
+~plan Use one $x$-value in each gap to see where the curve is above or below the axis.
+>> $f(-1) = 1 - 1 - 2 = -2$ || Choose $x = -1$, between $-2$ and $0$. || A1
+>> $f(0.5) = -0.125 - 0.25 + 1 = 0.625$ || Choose $x = 0.5$, between $0$ and $1$. || A1
+~rule Sign between zeros | below the axis, then above it
+>> Up on the left, down on the right || The coefficient of $x^3$ is negative. || M1
+~rule End behavior | degree $3$, coefficient $-1$
+>> [[plot -4 3 -6 6 | grid | fn -x^3-x^2+2x | pt -2,0 sw −2 | pt 0,0 nw 0 | pt 1,0 ne 1 | pt -1,-2 s (−1, −2)]] || Join the points with one smooth curve. || A1
+~check At $x = 2$ the height is $-8 - 4 + 4 = -8$, so the right end goes down.
+= A cubic through $(-2, 0)$, $(-1, -2)$, $(0, 0)$, $(0.5, 0.625)$ and $(1, 0)$
+?? 1-1-2==-2 and -0.125-0.25+1==0.625 and -8-4+4==-8
+@@take 3,4,5 | m9r-unit6 a: f9

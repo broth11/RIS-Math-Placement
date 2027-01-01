@@ -1,0 +1,43 @@
+@@page 1 | Naming polynomials | 3.1 |  | Polynomials | NC
+Write a polynomial in standard form, and name it by its degree and its terms.
+@@take m9p-unit7 1: m1 m2 m3 f1 f2 f3
+
+@@page 2 | Adding and subtracting polynomials | 3.2 | 1 | Polynomials | NC
+Combine like terms, and change every sign when you subtract.
+@@take m9p-unit7 2: m1 m2 m3 f1 f2 f3
+
+@@page 3 | Multiplying polynomials | 3.3 | 2 | Polynomials | NC
+Multiply every term in one bracket by every term in the other.
+@@take m9p-unit7 3: m1 m2 m3 f1 f2 f3
+
+@@page 4 | Special products | 3.4 | 3 | Polynomials | NC
+Expand a square, or a sum times a difference, with a pattern.
+@@take m9p-unit7 4: m1 m2 m3 f1 f2 f3 f4
+
+@@page 5 | Greatest common factor | 3.6 | 3 | Factoring | NC
+Take out the largest factor that all the terms share.
+@@take m9p-unit7 5: m1 m2 m3 f1 f2 f3
+
+@@page 6 | Factoring $x^2 + bx + c$ | 3.7 | 3, 5 | Factoring | NC
+Find two numbers with the right product and the right sum.
+@@take m9p-unit7 6: m1 m2 m3 f1 f2 f3
+
+@@page 7 | Factoring $ax^2 + bx + c$ | 3.8 | 6 | Factoring | NC
+Factor a trinomial that starts with a number greater than $1$.
+@@take m9p-unit7 7: m1 m2 m3 f1 f2 f3
+
+@@page 8 | Factoring special patterns | 3.9, 3.10 | 4, 6 | Factoring | NC
+Recognize a difference of squares and a perfect square trinomial.
+@@take m9p-unit7 8: m1 m2 m3 f1 f2 f3
+
+@@page 9 | Factoring by grouping | 3.11 | 5, 8 | Factoring | NC
+Factor four terms in pairs, then take out the common bracket.
+@@take m9r-unit4 9: m1 m2 m3 f1 f2 f3
+
+@@page 10 | Factoring completely | 3.11 | 5, 6, 7, 8, 9 | Factoring | NC
+Take out the common factor first, then keep going until nothing more can be factored.
+@@take m9p-unit7 9: m1 m2 m3 f1 f2 f3
+
+@@page 11 | Solving by factoring | 3.5 | 6, 7 | Factoring | NC
+Get $0$ on one side, factor, and set each factor equal to $0$.
+@@take m9p-unit7 10: m1 m2 m3 f1 f2 f3 f4

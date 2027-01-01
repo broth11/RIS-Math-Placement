@@ -18,27 +18,27 @@ window.UNITS.b8={
      "id": "b8-p1-m1",
      "type": "mcq",
      "kind": "First step",
-     "stem": "What is the best first step to simplify $\\sqrt{72}$?",
+     "stem": "What is the best first step to simplify $\\sqrt{200}$?",
      "opts": [
       {
-       "t": "Divide $72$ by $2$",
+       "t": "Divide $200$ by $2$",
        "fb": "A square root is not half of a number.",
        "ok": false,
        "y": "Treated taking a square root like halving the number."
       },
       {
-       "t": "Write it as $\\sqrt{70} + \\sqrt{2}$",
+       "t": "Write it as $\\sqrt{198} + \\sqrt{2}$",
        "fb": "A root cannot be split over addition.",
        "ok": false,
        "y": "Split the number into a sum, although only a product can be split."
       },
       {
-       "t": "Write it as $\\sqrt{36 \\times 2}$",
-       "fb": "$36$ is the greatest square that divides $72$.",
+       "t": "Write it as $\\sqrt{100 \\times 2}$",
+       "fb": "$100$ is the greatest square that divides $200$.",
        "ok": true
       },
       {
-       "t": "Write it as $\\sqrt{8 \\times 9}$ and stop at $3\\sqrt{8}$",
+       "t": "Write it as $\\sqrt{25 \\times 8}$ and stop at $5\\sqrt{8}$",
        "fb": "$8$ still contains the square factor $4$.",
        "ok": false,
        "y": "Took out a square factor, but not the greatest one, so a square is still left under the root."
@@ -46,30 +46,30 @@ window.UNITS.b8={
      ],
      "sol": [
       {
-       "p": "A first step should pull out a perfect square, so look for the greatest square that divides $72$."
+       "p": "A first step should pull out a perfect square, so look for the greatest square that divides $200$."
       },
       {
-       "w": "$\\sqrt{72} = \\sqrt{36 \\times 2}$",
-       "r": "Write $72$ with its greatest square factor."
+       "w": "$\\sqrt{200} = \\sqrt{100 \\times 2}$",
+       "r": "Write $200$ with its greatest square factor."
       },
       {
-       "w": "$= \\sqrt{36} \\times \\sqrt{2}$",
+       "w": "$= \\sqrt{100} \\times \\sqrt{2}$",
        "r": "Split the root of the product.",
        "rules": [
         [
          "Product of roots",
          "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
-         "$n = 2$, $a = 36$ and $b = 2$"
+         "$n = 2$, $a = 100$ and $b = 2$"
         ]
        ],
        "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
       },
       {
-       "w": "$= 6\\sqrt{2}$",
-       "r": "Put in $\\sqrt{36} = 6$."
+       "w": "$= 10\\sqrt{2}$",
+       "r": "Put in $\\sqrt{100} = 10$."
       },
       {
-       "k": "Squaring the result gives $36 \\times 2 = 72$, the number we started with."
+       "k": "Squaring the result gives $100 \\times 2 = 200$, the number we started with."
       }
      ],
      "marks": 1
@@ -410,6 +410,93 @@ window.UNITS.b8={
       }
      ],
      "marks": 7
+    },
+    {
+     "id": "b8-p1-f4",
+     "type": "frq",
+     "level": "On-level",
+     "title": "A number in front of the root",
+     "stem": "Simplify. The variable is positive.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "$5\\sqrt{28}$",
+       "sol": [
+        {
+         "p": "The $5$ waits outside. Simplify $\\sqrt{28}$ on its own, then multiply."
+        },
+        {
+         "w": "$5\\sqrt{4 \\times 7} = 5 \\times 2\\sqrt{7}$",
+         "r": "The greatest square that divides $28$ is $4$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$n = 2$, $a = 4$, $b = 7$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+        },
+        {
+         "w": "$= 10\\sqrt{7}$",
+         "r": "Multiply the numbers outside the root.",
+         "m": "A1"
+        },
+        {
+         "k": "Square both forms: $25 \\times 28 = 700$ and $100 \\times 7 = 700$."
+        }
+       ],
+       "ans": "$10\\sqrt{7}$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "$3\\sqrt{20x^5}$",
+       "sol": [
+        {
+         "p": "Split the number and the letter into a square part and a part that is left over. An odd power leaves one $x$ inside."
+        },
+        {
+         "w": "$3\\sqrt{4 \\times 5 \\times x^4 \\times x}$",
+         "r": "Write $20 = 4 \\times 5$ and $x^5 = x^4 \\times x$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Product rule",
+           "$a^m \\cdot a^n = a^{m+n}$",
+           "$x^4 \\cdot x = x^5$"
+          ]
+         ],
+         "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
+        },
+        {
+         "w": "$= 3 \\times 2 \\times x^2\\sqrt{5x}$",
+         "r": "Take the root of each square: $\\sqrt4 = 2$ and $\\sqrt{x^4} = x^2$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$a = 4x^4$, $b = 5x$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+        },
+        {
+         "w": "$= 6x^2\\sqrt{5x}$",
+         "r": "Multiply the numbers outside the root.",
+         "m": "A1"
+        },
+        {
+         "k": "Square both forms: $9 \\times 20x^5 = 180x^5$ and $36x^4 \\times 5x = 180x^5$."
+        }
+       ],
+       "ans": "$6x^2\\sqrt{5x}$"
+      }
+     ],
+     "marks": 5
     },
     {
      "id": "b8-p1-f3",
@@ -923,6 +1010,122 @@ window.UNITS.b8={
       }
      ],
      "marks": 7
+    },
+    {
+     "id": "b8-p2-f4",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Simplify both, then combine",
+     "stem": "Simplify.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "$\\sqrt{75} - \\sqrt{12}$",
+       "sol": [
+        {
+         "p": "The numbers under the roots are different, so the terms cannot be combined yet. Simplify each root and look again."
+        },
+        {
+         "w": "$\\sqrt{75} = \\sqrt{25 \\times 3} = 5\\sqrt{3}$",
+         "r": "Take the square factor $25$ out of $75$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$a = 25$, $b = 3$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+        },
+        {
+         "w": "$\\sqrt{12} = \\sqrt{4 \\times 3} = 2\\sqrt{3}$",
+         "r": "Take the square factor $4$ out of $12$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$a = 4$, $b = 3$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+        },
+        {
+         "w": "$5\\sqrt{3} - 2\\sqrt{3} = 3\\sqrt{3}$",
+         "r": "The roots now match, so subtract.",
+         "m": "A1",
+         "rules": [
+          [
+           "Like radicals",
+           "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
+           "$p = 5$, $q = -2$"
+          ]
+         ],
+         "y": "The root is the thing being counted: $2$ of them and $7$ more make $9$ of them."
+        },
+        {
+         "k": "With decimals, $8.660 - 3.464 = 5.196$, and $3\\sqrt3 \\approx 5.196$."
+        }
+       ],
+       "ans": "$3\\sqrt{3}$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "$2\\sqrt{45} - 3\\sqrt{80}$",
+       "sol": [
+        {
+         "p": "Both roots hide a $\\sqrt5$. Simplify each one, and keep the numbers in front."
+        },
+        {
+         "w": "$2\\sqrt{9 \\times 5} = 2 \\times 3\\sqrt{5} = 6\\sqrt{5}$",
+         "r": "Take $9$ out of $45$, then multiply by $2$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$a = 9$, $b = 5$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+        },
+        {
+         "w": "$3\\sqrt{16 \\times 5} = 3 \\times 4\\sqrt{5} = 12\\sqrt{5}$",
+         "r": "Take $16$ out of $80$, then multiply by $3$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$a = 16$, $b = 5$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+        },
+        {
+         "w": "$6\\sqrt{5} - 12\\sqrt{5} = -6\\sqrt{5}$",
+         "r": "Subtract the numbers in front of $\\sqrt5$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Like radicals",
+           "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
+           "$p = 6$, $q = -12$"
+          ]
+         ],
+         "y": "The root is the thing being counted: $2$ of them and $7$ more make $9$ of them."
+        },
+        {
+         "k": "With decimals, $13.416 - 26.833 = -13.416$, and $-6\\sqrt5 \\approx -13.416$."
+        }
+       ],
+       "ans": "$-6\\sqrt{5}$"
+      }
+     ],
+     "marks": 6
     },
     {
      "id": "b8-p2-f3",

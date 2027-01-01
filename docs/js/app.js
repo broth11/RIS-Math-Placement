@@ -75,6 +75,8 @@ Object.assign(COURSES, {
   'taught-math-9-applied': taught('Math 9 Applied', letters('b', 10)),
   'taught-math-9-regular': taught('Math 9 Regular', letters('r', 10)),
   'taught-math-9-accelerated': taught('Math 9 Extended', letters('u', 8)),
+  // Nothing on the site is based on this course, so "leads" names the courses that it leads to.
+  'taught-math-10-applied': taught('Math 10 Applied', letters('c', 9), {leads: 'Statistics & Data Science, Financial Math or IB MAI SL'}),
   'taught-math-10-regular': taught('Math 10 Regular', letters('t', 8), {also: ['ib-mai-hl']}),
   'taught-math-10-accelerated': taught('Math 10 Extended', letters('a', 6), {also: ['ib-mai-hl', 'ap-calculus', 'ap-statistics']}),
   'taught-statistics-data-science': taught('Statistics & Data Science', letters('s', 6)),
@@ -82,7 +84,7 @@ Object.assign(COURSES, {
 });
 const TAUGHT = Object.keys(COURSES).filter(c => COURSES[c].taught);
 // "also" adds classes that take students from this course but are practiced from another one.
-const leadsTo = c => CLASSES.filter(k => COURSES[k].based === COURSES[c].name || COURSES[c].also?.includes(k)).map(k => COURSES[k].name).join(', ');
+const leadsTo = c => COURSES[c].leads || CLASSES.filter(k => COURSES[k].based === COURSES[c].name || COURSES[c].also?.includes(k)).map(k => COURSES[k].name).join(', ');
 // Which of the two lists a course belongs to, and the address of its page.
 const listOf = c => COURSES[c].taught ? TAUGHT : CLASSES, homeOf = c => COURSES[c].taught ? '#taught' : '#home';
 
@@ -214,7 +216,7 @@ const kind = c => /^(taught-)?ib/.test(c) ? 'ib' : /^(taught-)?ap/.test(c) ? 'ap
 // The class list: pick a grade, then a class.
 const gradeOf = c => +(COURSES[c].name.match(/^Math (\d+)/)?.[1] || 0) || (/^IB/.test(COURSES[c].name) ? 'IB' : 'AP');
 const groups = L => [6, 7, 8, 9, 10, 'AP', 'IB'].map(g => [g, L.filter(c => gradeOf(c) === g)]).filter(([, l]) => l.length);
-const under = (c, past) => past ? `Leads to ${leadsTo(c)}` : `Based on ${esc(COURSES[c].based)}`;
+const under = (c, past) => past ? `Leads to ${esc(leadsTo(c))}` : `Based on ${esc(COURSES[c].based)}`;
 const go = '<svg class="go3" viewBox="0 0 8 14" aria-hidden="true"><path d="M1 1l6 6-6 6"/></svg>';
 let step = null;
 const pickGrade = (L, past) => { const G = groups(L), now = G.find(([g]) => String(g) === step) || G.find(([g]) => g === 9);
@@ -440,7 +442,7 @@ const HINTS = {
 const hintText = ([name, icon]) => `<span><svg viewBox="0 0 24 24" aria-hidden="true">${icon}</svg>${name}</span>`;
 const hintLabel = h => h ? `<p class="hint">${hintText(HINTS[h])}</p>` : '';
 // High school units where students solve equations or inequalities: one reminder in the top bar covers every question.
-const SOLVING = 'b1 b2 b6 b7 b8 e1 e4 e5 f1 f2 f3 f4 f6 f7 f9 f10 f11 r1 r2 r3 r5 r6 u1 u2 u3 u4 a1 a2 a4 a5 a6 t1 t2 t3 p1 p2 p3'.split(' ');
+const SOLVING = 'b1 b2 b6 b7 b8 c1 c2 c3 c4 c6 c7 e1 e4 e5 f1 f2 f3 f4 f6 f7 f9 f10 f11 r1 r2 r3 r5 r6 u1 u2 u3 u4 a1 a2 a4 a5 a6 t1 t2 t3 p1 p2 p3'.split(' ');
 const TEST = ['Test your answers', '<path d="M20 12a8 8 0 1 1-4-6.9M8.5 11.5l3.5 3.5 9-10"/>'];
 function show(i) {
   S.i = i; S.fig = -1; S.keep = null;

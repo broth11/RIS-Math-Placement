@@ -1,0 +1,166 @@
+@@page 1 | Types of data | 10.13 |  | Describing data | C
+Decide if data are quantitative (counts or measurements) or qualitative (categories or labels).
+@@take m9p-unit10 1: m1 m2 m3 f1 f2 f3
+
+@@page 2 | Measures of center | 10.1, 10.8 | 1 | Describing data | C
+Find the mean, the median and the mode, and choose the one that describes the data best.
+@@take m9p-unit10 2: m1 m2 m3 f1 f2 f3
+
+@@page 3 | Range and standard deviation | 10.2 | 2 | Describing data | C
+Describe how spread out the data are, with the range and with the standard deviation from a calculator.
+@@take m9p-unit10 3: m1 m2 m3 f1 f2 f3
+
+@@page 4 | Changing every value | 10.3 | 2, 3 | Describing data | C
+Say what happens to the center and the spread when every value goes up by the same amount or is multiplied by the same number.
+@@take m9p-unit10 4: m1 m2 m3 f1 f2 f3
+
+@@page 5 | Making box plots | 10.4 | 2 | Displays of data | C
+Find the five-number summary, then draw the box plot.
+@@take m9p-unit10 5: m1 m2 m3 f1 f2 f3
+
+@@page 6 | Reading and comparing box plots | 10.5, 10.6 | 5 | Displays of data | C
+Read the five numbers and the quarters from a box plot, and compare two groups with their centers and spreads.
+@@take m9p-unit10 6: m1 m2 m3 f1 f2 f3
+
+@@page 7 | Histograms, dot plots and shape | 10.7, 10.9 | 2 | Displays of data | C
+Read a histogram or a dot plot, name its shape, and compare two distributions.
+@@take m9p-unit10 7: m1 m2 m3 f1 f2 f3
+
+@@page 8 | Two-way tables | 10.10, 10.11 | 1 | Two variables | C
+Complete a two-way table, and find the marginal frequencies: the totals at the end of each row and column.
+@@take m9p-unit10 8: m1 m2 m3 f1 f2 f3
+
+@@page 9 | Relative and conditional frequencies | 10.12 | 8 | Two variables | C
+Change the counts in a two-way table to percents of the whole group, or of one row or column.
+@@take m9p-unit10 9: m1 m2 m3 f1 f2 f3
+
+@@page 10 | Scatter plots and correlation | N8 |  | Two variables | C
+Describe the direction and the strength of a pattern, and read $r$.
+@@take m9p-unit4 4: m1 m2 m3 f1 f2 f3
+
+@@page 11 | Line of best fit and predictions | N9 | 10 | Two variables | C
+Find the line with technology, say what it means, and predict with it.
+@@take m9p-unit4 5: m1 m2 m3 f1 f2 f3
+
+@@page 12 | Residuals | N9 | 11 | Two variables | C
+Compare a real value with the value that the line predicts.
+@@take m9p-unit4 6: m1 m2 m3 f1 f2 f3
+
+@@page 13 | Hypotheses and p-values | N10 | 2 | Testing a claim | C
+Write the null and alternative hypotheses, and use a p-value to decide.
+@@mcq Definition
+A label says that the mean mass of a bag of rice is $5$ kg. A shop thinks that the bags are lighter. Which is the null hypothesis?
+* The mean mass is $5$ kg :: The null hypothesis is the claim, with an equals sign.
+- The mean mass is less than $5$ kg :: This is what the shop suspects. ::: Chose the alternative hypothesis.
+- The mean mass is not $5$ kg :: This is also an alternative hypothesis, for a test in both directions. ::: Took "null" to mean that the claim is false.
+- The shop's own sample has a mean of $5$ kg :: A hypothesis is about all the bags, not about a sample. ::: Mixed up the population and the sample.
+~plan Find the claim with an equals sign in it. The test starts by taking that claim as true.
+>> $H_0$: mean $= 5$ kg || Write the claim on the label.
+~rule Null hypothesis | the claimed value is $5$ kg
+>> $H_a$: mean $< 5$ kg || "Lighter" means less than.
+~rule Alternative hypothesis | the shop thinks less than
+~check Only one of the two can be true, and together they cover the shop's question.
+@@mcq Conclusion
+A test of the null hypothesis, $H_0$, has a p-value of $0.02$. The significance level is $0.05$. What do you decide?
+* Reject $H_0$ :: $0.02 < 0.05$, so the data would be surprising if $H_0$ were true.
+- Do not reject $H_0$, because $0.02$ is small :: A small p-value is evidence against $H_0$. ::: Thought that a small p-value means little evidence.
+- $H_0$ is true with probability $0.02$ :: The p-value is about the data, and it is worked out as if $H_0$ were true. ::: Read the p-value as the chance that $H_0$ is true.
+- You cannot decide without the sample mean :: The p-value already uses the sample. ::: Did not see that the p-value sums up the data.
+~plan Compare the p-value with the significance level. Nothing else is needed.
+>> $0.02 < 0.05$ || The p-value is below the significance level.
+~rule Decision from a p-value | p-value $0.02$, $\alpha = 0.05$
+>> Reject $H_0$ || There is enough evidence for the alternative hypothesis.
+~check A result like this comes up about $2$ times in $100$ if $H_0$ is true, and that is rarer than $5$ in $100$.
+?? 0.02<0.05
+@@mcq Common mistake
+A test gives a p-value of $0.31$. A student writes, "This proves that the null hypothesis, $H_0$, is true." What is wrong?
+* A large p-value only means that there is not enough evidence against $H_0$ :: The claim may still be false.
+- The student should reject $H_0$ :: $0.31$ is greater than the usual levels, such as $0.05$. ::: Used the rule the wrong way round.
+- $0.31$ means that $H_0$ is true with probability $31\%$ :: The p-value is not the chance that a hypothesis is true. ::: Turned the meaning of the p-value around.
+- Nothing is wrong :: A test never proves $H_0$. ::: Took missing evidence as proof.
+~plan Ask what a p-value can show. It can give evidence against $H_0$, but never proof for it.
+>> $0.31 > 0.05$ || Results like this are common when $H_0$ is true.
+~rule p-value | a result this far from the claim is not surprising
+>> Do not reject $H_0$ || This is not the same as proving it.
+~rule Decision from a p-value | p-value $0.31$, $\alpha = 0.05$
+~check In court, "not guilty" does not prove that a person is innocent. It means that there was not enough evidence.
+?? 0.31>0.05
+@@frq Basic | Delivery time
+A shop's website says that its mean delivery time is $3$ days. Some customers think that it takes longer.
+(a) [2] Write the null and alternative hypotheses.
+~plan The website's claim has an exact value, so the test starts there. The customers' idea gives the other hypothesis.
+>> $H_0$: the mean delivery time is $3$ days || Use the claim, with "equals". || A1
+~rule Null hypothesis | the claimed value is $3$ days
+>> $H_a$: the mean delivery time is more than $3$ days || "Takes longer" means greater than. || A1
+~rule Alternative hypothesis | the customers think greater than
+~check Both statements are about all the deliveries, not only the ones in a sample.
+= $H_0$: mean $= 3$ days; $\; H_a$: mean $> 3$ days
+(b) [2] A test on a random sample gives a p-value of $0.01$. Use a significance level of $0.05$ to decide.
+~plan Compare the p-value with $0.05$, then say what this means for deliveries.
+>> $0.01 < 0.05$, so reject $H_0$ || The p-value is below the significance level. || M1
+~rule Decision from a p-value | p-value $0.01$, $\alpha = 0.05$
+>> There is evidence that the mean delivery time is more than $3$ days || Write the decision in context. || A1
+~check If the claim were true, a sample this slow would come up only about $1$ time in $100$.
+= Reject $H_0$: there is evidence that deliveries take longer than $3$ days on average
+?? 0.01<0.05
+@@frq On-level | A study app
+The mean score on a yearly test is $72$. This year a random sample of $40$ students used a new study app, and their mean score was $75$. A teacher tests whether the app raises the mean score. The p-value is $0.08$.
+(a) [2] Write the hypotheses.
+~plan "No change" is the null hypothesis. The word "raises" gives the direction of the alternative.
+>> $H_0$: the mean score with the app is $72$ || Start from no change. || A1
+~rule Null hypothesis | the value without the app is $72$
+>> $H_a$: the mean score with the app is greater than $72$ || "Raises" means greater than. || A1
+~rule Alternative hypothesis | greater than
+~check The sample mean $75$ is not in either hypothesis. It is the evidence, not the claim.
+= $H_0$: mean $= 72$; $\; H_a$: mean $> 72$
+(b) [2] What does the p-value of $0.08$ mean here?
+~plan A p-value is a probability that starts with "if $H_0$ is true". Put the numbers of this situation into that sentence.
+>> Suppose that the app makes no difference || Start from $H_0$. || M1
+>> Then a sample of $40$ has a mean of $75$ or more about $8\%$ of the time || Say how often chance alone gives a result like this one. || A1
+~rule p-value | a mean of $75$ or more, if the true mean is $72$
+~check It does not say that the app has an $8\%$ chance of working. It is about the sample.
+= If the app makes no difference, a mean of $75$ or more happens about $8\%$ of the time
+(c) [2] Use a significance level of $0.05$ to decide. Write your conclusion in context.
+~plan Compare $0.08$ with $0.05$. Be careful with the words when you do not reject.
+>> $0.08 > 0.05$, so do not reject $H_0$ || The p-value is above the significance level. || M1
+~rule Decision from a p-value | p-value $0.08$, $\alpha = 0.05$
+>> There is not enough evidence that the app raises the mean score || Do not write that the app has no effect. || A1
+~check With a level of $0.10$ the decision would change, so the level must be chosen before the test.
+= Do not reject $H_0$: there is not enough evidence that the app raises the mean score
+?? 0.08>0.05 and 0.08<0.10
+@@frq Advanced | Is the spinner fair?
+Pim says that a spinner lands on red with probability $0.25$. Nok thinks that it lands on red more often. In $40$ spins it lands on red $16$ times.
+
+Nok uses a computer to simulate $40$ spins of a fair spinner, $200$ times. In $6$ of the $200$ trials, red comes up $16$ times or more.
+(a) [2] Write the hypotheses.
+~plan Pim's claim has an exact value. Nok's idea gives the direction.
+>> $H_0$: the probability of red is $0.25$ || Use Pim's claim. || A1
+~rule Null hypothesis | the claimed value is $0.25$
+>> $H_a$: the probability of red is greater than $0.25$ || "More often" means greater than. || A1
+~rule Alternative hypothesis | greater than
+~check The sample gives $\dfrac{16}{40} = 0.4$, which is above $0.25$, so Nok has a reason to ask.
+= $H_0$: $P(\text{red}) = 0.25$; $\; H_a$: $P(\text{red}) > 0.25$
+?? 16/40==0.4
+(b) [2] Use the simulation to estimate the p-value.
+~plan The simulation shows what a fair spinner does. Count how often it gives a result at least as far from the claim as Nok's.
+>> $\dfrac{6}{200}$ || Divide the trials with $16$ or more reds by all the trials. || M1
+~rule Estimate from trials | $6$ of $200$ trials
+>> $= 0.03$ || Write it as a decimal. || A1
+~rule p-value | $16$ or more reds, if the spinner is fair
+~check A fair spinner gives about $40 \times 0.25 = 10$ reds, so $16$ or more should be rare.
+= About $0.03$
+?? 6/200==0.03 and 40*0.25==10
+(c) [2] What do you decide at a significance level of $0.05$? What do you decide at $0.01$?
+~plan Use the same p-value with each level. The evidence stays the same, but the standard is stricter.
+>> $0.03 < 0.05$: reject $H_0$ || There is enough evidence that red is too common. || A1
+>> $0.03 > 0.01$: do not reject $H_0$ || At this stricter level, the evidence is not enough. || A1
+~rule Decision from a p-value | p-value $0.03$ with $\alpha = 0.05$ and $\alpha = 0.01$
+~check A smaller level always makes it harder to reject, and that is what happens here.
+= Reject $H_0$ at $0.05$; do not reject it at $0.01$
+?? 0.03<0.05 and 0.03>0.01
+(d) [1] Pim says, "So there is a $3\%$ chance that my spinner is fair." Is Pim right?
+~plan Look at what the $3\%$ counted: trials of a spinner that is already fair.
+>> No: a fair spinner gives $16$ or more reds about $3\%$ of the time || The $3\%$ describes the results, not the spinner. || R1
+~rule p-value | it is worked out as if $H_0$ were true
+~check The computer used only a fair spinner, so it cannot say how likely a fair spinner is.
+= No, the $3\%$ is the chance of such a result from a fair spinner

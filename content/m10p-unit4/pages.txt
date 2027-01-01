@@ -1,0 +1,27 @@
+@@page 1 | Simplifying radicals | 4.1 |  | Radicals | NC
+Take square factors out of a root, with numbers and with variables.
+@@take m9p-unit8 1: m1 m2 m3 f1 f2 f3 f4
+
+@@page 2 | Operations with radicals | 4.2 | 1 | Radicals | NC
+Add, multiply and divide radicals, and write a fraction with no root in the denominator.
+@@take m9p-unit8 2: m1 m2 m3 f1 f2 f3 f4
+
+@@page 3 | Solving with square roots | 4.3 | 1 | Solving quadratic equations | C
+Isolate the square, take both square roots, and round when you are asked to.
+@@take m9p-unit8 4: m1 m2 m3 f1 f2 f3
+
+@@page 4 | Completing the square | 4.4 | 3 | Solving quadratic equations | NC
+Make a perfect square on one side, then take square roots.
+@@take m9p-unit8 5: m1 m2 m3 f1 f2 f3
+
+@@page 5 | Vertex form, maximum and minimum | 4.5, 5.4 | 4 | Solving quadratic equations | NC
+Complete the square to write $y = a(x - h)^2 + k$, and read the highest or lowest value.
+@@take m9p-unit8 8: m1 m2 m3 f1 f2 f3
+
+@@page 6 | The quadratic formula | 4.6 | 1 | Solving quadratic equations | C
+Write the equation as $ax^2 + bx + c = 0$, then substitute into the formula.
+@@take m9p-unit8 6: m1 m2 m3 f1 f2 f3
+
+@@page 7 | The discriminant | 4.7 | 6 | Solving quadratic equations | C
+Use $b^2 - 4ac$ to say how many real solutions an equation has.
+@@take m9p-unit8 7: m1 m2 m3 f1 f2 f3

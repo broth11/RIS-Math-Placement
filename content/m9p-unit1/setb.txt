@@ -44,6 +44,7 @@ A tap fills $18$ liters in $1$ minute. Which calculation changes this rate to li
 ?? 18*60==1080
 @@take 6 | m9r-unit1 b: m4
 @@take 7 | m8a-unit5 b: m3
+@@take 8 | m9r-unit1 b: m7
 @@take 1 | m9r-unit1 b: f1
 @@take 2 | unit1 b: f4
 @@frq 3 | On-level | Complete the equation
@@ -76,6 +77,7 @@ A number is missing from the right side: $\; 5(x - 2) + 3 = 5x + \square$.
 @@take 5 | m9r-unit1 b: f5
 @@take 6 | m9r-unit1 b: f4
 @@take 7 | m9r-unit2 b: f2
+@@take 8 | m9r-unit1 b: f10
 @@take 4,2,6 | m9r-unit1 b: f12
 @@frq 3,4,7 | Multistage | Printing a yearbook
 Printer A charges $A(n) = 5000 + 180n$ baht for $n$ yearbooks. Printer B charges $B(n) = 2000 + 220n$ baht.

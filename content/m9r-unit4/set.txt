@@ -38,17 +38,17 @@ What is the coefficient of $x$ in the product $(x - 4)(3x + 2)$?
 ~check Put $x = 1$: the product is $-15$, the sum of the coefficients $3$, $-10$ and $-8$.
 ?? Poly(expand((x-4)*(3*x+2)),x).all_coeffs()==[3,-10,-8]
 @@mcq 4 | Conclusion
-Which product equals $x^2 - 100$?
-* $(x + 10)(x - 10)$ :: The middle terms cancel.
-- $(x - 10)^2$ :: This has the middle term $-20x$. ::: Used the square of a difference, which keeps a middle term.
-- $(x - 50)(x + 2)$ :: This has the middle term $-48x$. ::: Chose factors whose middle terms do not cancel.
-- $(x + 10)^2$ :: This is $x^2 + 20x + 100$. ::: Used the square of a sum, which keeps a middle term.
-~plan $x^2 - 100$ has two squares and no middle term.
->> [[area x −10 | x 10 | x² −10x ; 10x −100]]
->> $x^2 - 10^2 = (x + 10)(x - 10)$ || Use the pattern with $x$ and $10$.
-~rule Difference of squares | $a = x$ and $b = 10$
->> $x^2 - 10x + 10x - 100 = x^2 - 100$ || Expand to check.
-~check At $x = 10$ both the expression and the product are $0$.
+Which product equals $x^2 - 121$?
+* $(x + 11)(x - 11)$ :: The middle terms cancel.
+- $(x - 11)^2$ :: This has the middle term $-22x$. ::: Used the square of a difference, which keeps a middle term.
+- $(x - 121)(x + 1)$ :: This has the middle term $-120x$. ::: Chose factors whose middle terms do not cancel.
+- $(x + 11)^2$ :: This is $x^2 + 22x + 121$. ::: Used the square of a sum, which keeps a middle term.
+~plan $x^2 - 121$ has two squares and no middle term.
+>> [[area x −11 | x 11 | x² −11x ; 11x −121]]
+>> $x^2 - 11^2 = (x + 11)(x - 11)$ || Use the pattern with $x$ and $11$.
+~rule Difference of squares | $a = x$ and $b = 11$
+>> $x^2 - 11x + 11x - 121 = x^2 - 121$ || Expand to check.
+~check At $x = 11$ both the expression and the product are $0$.
 @@mcq 5 | First step
 What is the GCF of $20a^2b$, $15ab^2$ and $35ab$?
 * $5ab$ :: $5$ divides all the numbers, and each term has at least one $a$ and one $b$.

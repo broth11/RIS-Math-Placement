@@ -2151,6 +2151,101 @@ window.UNITS.b3={
      "marks": 6
     },
     {
+     "id": "b3-p5-f4",
+     "type": "frq",
+     "level": "On-level",
+     "title": "From a table to an equation",
+     "stem": "Each table shows a linear function. Write its equation in the form $y = mx + b$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "$\\begin{array}{c|cccc} x & 0 & 1 & 2 & 3 \\\\ \\hline y & 7 & 4 & 1 & -2 \\end{array}$",
+       "sol": [
+        {
+         "p": "The table has $x = 0$, so it gives $b$ at once. The slope is the change in $y$ when $x$ goes up by $1$."
+        },
+        {
+         "w": "$m = \\dfrac{4 - 7}{1 - 0} = -3$",
+         "r": "Find the slope from the first two columns.",
+         "m": "M1",
+         "rules": [
+          [
+           "Slope",
+           "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+           "$(0, 7)$ and $(1, 4)$"
+          ]
+         ],
+         "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
+        },
+        {
+         "w": "$y = -3x + 7$",
+         "r": "At $x = 0$, $y = 7$, so $b = 7$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Slope-intercept form",
+           "$y = mx + b$",
+           "$m = -3$, $b = 7$"
+          ]
+         ],
+         "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+        },
+        {
+         "k": "Use a column that you did not need: at $x = 3$, $-3(3) + 7 = -2$, as in the table."
+        }
+       ],
+       "ans": "$y = -3x + 7$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "$\\begin{array}{c|cccc} x & 2 & 4 & 6 & 8 \\\\ \\hline y & 6 & 11 & 16 & 21 \\end{array}$",
+       "sol": [
+        {
+         "p": "Here $x$ goes up by $2$ each time and $x = 0$ is missing. Find the slope first, then use one column to find $b$."
+        },
+        {
+         "w": "$m = \\dfrac{11 - 6}{4 - 2} = \\dfrac{5}{2}$",
+         "r": "Divide the change in $y$ by the change in $x$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Slope",
+           "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+           "$(2, 6)$ and $(4, 11)$"
+          ]
+         ],
+         "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
+        },
+        {
+         "w": "$6 = \\dfrac{5}{2}(2) + b$, so $b = 1$",
+         "r": "Put the column $x = 2$, $y = 6$ into $y = mx + b$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Slope-intercept form",
+           "$y = mx + b$",
+           "$m = \\tfrac52$, $x = 2$, $y = 6$"
+          ]
+         ],
+         "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+        },
+        {
+         "w": "$y = \\dfrac{5}{2}x + 1$",
+         "r": "Write the equation with both numbers.",
+         "m": "A1"
+        },
+        {
+         "k": "At $x = 8$: $\\dfrac52(8) + 1 = 21$, as in the table."
+        }
+       ],
+       "ans": "$y = \\dfrac{5}{2}x + 1$"
+      }
+     ],
+     "marks": 5
+    },
+    {
      "id": "b3-p5-f3",
      "type": "frq",
      "level": "Advanced",

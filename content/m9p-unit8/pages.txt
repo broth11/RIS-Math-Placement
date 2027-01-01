@@ -1,10 +1,54 @@
 @@page 1 | Simplifying radicals | Simplifying radicals | | Radicals | NC
 Take square factors out of a root, with numbers and with variables.
 @@take m9r-unit5 1: m1 m2 m3 f1 f2 f3
+@@frq On-level | A number in front of the root
+Simplify. The variable is positive.
+(a) [2] $5\sqrt{28}$
+~plan The $5$ waits outside. Simplify $\sqrt{28}$ on its own, then multiply.
+>> $5\sqrt{4 \times 7} = 5 \times 2\sqrt{7}$ || The greatest square that divides $28$ is $4$. || M1
+~rule Product of roots | $n = 2$, $a = 4$, $b = 7$
+>> $= 10\sqrt{7}$ || Multiply the numbers outside the root. || A1
+~check Square both forms: $25 \times 28 = 700$ and $100 \times 7 = 700$.
+= $10\sqrt{7}$
+?? 5*sqrt(28)==10*sqrt(7)
+(b) [3] $3\sqrt{20x^5}$
+~plan Split the number and the letter into a square part and a part that is left over. An odd power leaves one $x$ inside.
+>> $3\sqrt{4 \times 5 \times x^4 \times x}$ || Write $20 = 4 \times 5$ and $x^5 = x^4 \times x$. || M1
+~rule Product rule | $x^4 \cdot x = x^5$
+>> $= 3 \times 2 \times x^2\sqrt{5x}$ || Take the root of each square: $\sqrt4 = 2$ and $\sqrt{x^4} = x^2$. || M1
+~rule Product of roots | $a = 4x^4$, $b = 5x$
+>> $= 6x^2\sqrt{5x}$ || Multiply the numbers outside the root. || A1
+~check Square both forms: $9 \times 20x^5 = 180x^5$ and $36x^4 \times 5x = 180x^5$.
+= $6x^2\sqrt{5x}$
+?? 9*20==180 and 36*5==180
 
 @@page 2 | Operations with radicals | Rationalizing denominators | 1 | Radicals | NC
 Add, multiply and divide radicals, and write a fraction with no root in the denominator.
 @@take m9r-unit5 2: m1 m2 m3 f1 f2 f3
+@@frq On-level | Simplify both, then combine
+Simplify.
+(a) [3] $\sqrt{75} - \sqrt{12}$
+~plan The numbers under the roots are different, so the terms cannot be combined yet. Simplify each root and look again.
+>> $\sqrt{75} = \sqrt{25 \times 3} = 5\sqrt{3}$ || Take the square factor $25$ out of $75$. || M1
+~rule Product of roots | $a = 25$, $b = 3$
+>> $\sqrt{12} = \sqrt{4 \times 3} = 2\sqrt{3}$ || Take the square factor $4$ out of $12$. || M1
+~rule Product of roots | $a = 4$, $b = 3$
+>> $5\sqrt{3} - 2\sqrt{3} = 3\sqrt{3}$ || The roots now match, so subtract. || A1
+~rule Like radicals | $p = 5$, $q = -2$
+~check With decimals, $8.660 - 3.464 = 5.196$, and $3\sqrt3 \approx 5.196$.
+= $3\sqrt{3}$
+?? simplify(sqrt(75)-sqrt(12)-3*sqrt(3))==0
+(b) [3] $2\sqrt{45} - 3\sqrt{80}$
+~plan Both roots hide a $\sqrt5$. Simplify each one, and keep the numbers in front.
+>> $2\sqrt{9 \times 5} = 2 \times 3\sqrt{5} = 6\sqrt{5}$ || Take $9$ out of $45$, then multiply by $2$. || M1
+~rule Product of roots | $a = 9$, $b = 5$
+>> $3\sqrt{16 \times 5} = 3 \times 4\sqrt{5} = 12\sqrt{5}$ || Take $16$ out of $80$, then multiply by $3$. || M1
+~rule Product of roots | $a = 16$, $b = 5$
+>> $6\sqrt{5} - 12\sqrt{5} = -6\sqrt{5}$ || Subtract the numbers in front of $\sqrt5$. || A1
+~rule Like radicals | $p = 6$, $q = -12$
+~check With decimals, $13.416 - 26.833 = -13.416$, and $-6\sqrt5 \approx -13.416$.
+= $-6\sqrt{5}$
+?? simplify(2*sqrt(45)-3*sqrt(80)+6*sqrt(5))==0
 
 @@page 3 | Solving by graphing | 8.01, 8.02, 8.08 | b3.3 | Quadratic graphs | C
 Find the zeros and the vertex from a graph, by eye or with a calculator.

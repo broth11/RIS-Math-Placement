@@ -330,6 +330,80 @@ window.UNITS.b2={
      "marks": 4
     },
     {
+     "id": "b2-p1-f4",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Is it a solution?",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Is $x = -3$ a solution of $7 - 4x < 19$? Show how you know.",
+       "sol": [
+        {
+         "p": "You do not have to solve the inequality. Put the number in place of $x$, then decide if the statement is true."
+        },
+        {
+         "w": "$7 - 4(-3) = 7 + 12 = 19$",
+         "r": "Work out the left side at $x = -3$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Solution of an inequality",
+           "a value that makes the statement true",
+           "$x = -3$ gives $19 < 19$"
+          ]
+         ],
+         "y": "Substituting the value shows at once whether the statement holds."
+        },
+        {
+         "w": "$19 < 19$ is false, so $-3$ is not a solution",
+         "r": "Equal is not less than, so the statement fails.",
+         "m": "R1"
+        },
+        {
+         "k": "Solve it: $-4x < 12$ gives $x > -3$. The end, $-3$, is left out."
+        }
+       ],
+       "ans": "No, because $19 < 19$ is false"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Is $x = 6$ a solution of $2(x + 5) \\ge 3x - 1$? Show how you know.",
+       "sol": [
+        {
+         "p": "The letter is on both sides, so put $6$ into both sides and compare the two numbers."
+        },
+        {
+         "w": "Left: $2(6 + 5) = 22$. $\\;$ Right: $3(6) - 1 = 17$",
+         "r": "Work out each side at $x = 6$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Solution of an inequality",
+           "a value that makes the statement true",
+           "$x = 6$ gives $22 \\ge 17$"
+          ]
+         ],
+         "y": "Substituting the value shows at once whether the statement holds."
+        },
+        {
+         "w": "$22 \\ge 17$ is true, so $6$ is a solution",
+         "r": "Compare the two sides.",
+         "m": "R1"
+        },
+        {
+         "k": "Solve it: $2x + 10 \\ge 3x - 1$ gives $x \\le 11$, and $6$ is in this set."
+        }
+       ],
+       "ans": "Yes, because $22 \\ge 17$ is true"
+      }
+     ],
+     "marks": 4
+    },
+    {
      "id": "b2-p1-f3",
      "type": "frq",
      "level": "Advanced",
@@ -1171,6 +1245,122 @@ window.UNITS.b2={
       }
      ],
      "marks": 4
+    },
+    {
+     "id": "b2-p3-f4",
+     "type": "frq",
+     "level": "On-level",
+     "title": "No solution or every number",
+     "stem": "Solve each inequality. If it has no solution, or if every number is a solution, say so.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "$3(x - 2) \\ge 3x + 1$",
+       "sol": [
+        {
+         "p": "Expand first. Both sides will have $3x$, so expect the letter to disappear. What is left decides the answer."
+        },
+        {
+         "w": "$3x - 6 \\ge 3x + 1$",
+         "r": "Expand the bracket.",
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$3(x - 2) = 3x - 6$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+        },
+        {
+         "w": "$-6 \\ge 1$",
+         "r": "Subtract $3x$ from both sides.",
+         "m": "M1",
+         "rules": [
+          [
+           "Adding to both sides",
+           "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+           "add $-3x$"
+          ]
+         ],
+         "y": "Both sides move the same distance along the number line, so their order stays."
+        },
+        {
+         "w": "No solution",
+         "r": "$-6 \\ge 1$ is false, whatever $x$ is.",
+         "m": "A1",
+         "rules": [
+          [
+           "Variable cancels out",
+           "a true statement left: every real number is a solution; a false one: no solution",
+           "$-6 \\ge 1$ is a false statement"
+          ]
+         ],
+         "y": "With the variable gone, no choice of it can change whether the statement is true."
+        },
+        {
+         "k": "Try $x = 0$: $-6 \\ge 1$ is false. Try $x = 10$: $24 \\ge 31$ is also false."
+        }
+       ],
+       "ans": "No solution"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "$5 - 2(x + 4) < 9 - 2x$",
+       "sol": [
+        {
+         "p": "Simplify the left side, then bring the $x$-terms together. They match, so a statement about numbers is left."
+        },
+        {
+         "w": "$5 - 2x - 8 < 9 - 2x$, so $-3 - 2x < 9 - 2x$",
+         "r": "Expand the bracket and collect the numbers.",
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$-2(x + 4) = -2x - 8$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+        },
+        {
+         "w": "$-3 < 9$",
+         "r": "Add $2x$ to both sides.",
+         "m": "M1",
+         "rules": [
+          [
+           "Adding to both sides",
+           "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+           "add $2x$"
+          ]
+         ],
+         "y": "Both sides move the same distance along the number line, so their order stays."
+        },
+        {
+         "w": "Every real number is a solution",
+         "r": "$-3 < 9$ is true, whatever $x$ is.",
+         "m": "A1",
+         "rules": [
+          [
+           "Variable cancels out",
+           "a true statement left: every real number is a solution; a false one: no solution",
+           "$-3 < 9$ is a true statement"
+          ]
+         ],
+         "y": "With the variable gone, no choice of it can change whether the statement is true."
+        },
+        {
+         "k": "Try $x = 0$: $-3 < 9$. Try $x = -10$: $17 < 29$. Both are true."
+        }
+       ],
+       "ans": "All real numbers"
+      }
+     ],
+     "marks": 6
     },
     {
      "id": "b2-p3-f3",

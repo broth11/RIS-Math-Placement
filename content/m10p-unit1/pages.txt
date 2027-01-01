@@ -1,0 +1,68 @@
+@@page 1 | One- and two-step equations | 1.1, 1.2 |  | Linear equations | C
+Undo each operation in the opposite order, doing the same to both sides.
+@@take m9p-unit1 1: m1 m2 m3 f1 f2 f3
+
+@@page 2 | Multi-step equations | 1.3, 1.4 | 1 | Linear equations | C
+Expand brackets, collect like terms, and bring the variable to one side.
+@@take m9p-unit1 2: m1 m2 m3 f1 f2 f3
+
+@@page 3 | One solution, no solution or all numbers | 1.5 | 2 | Linear equations | C
+Decide what it means when the variable disappears.
+@@take m9p-unit1 3: m1 m2 m3 f1 f2 f3
+
+@@page 4 | Rewriting formulas | 1.6 | 2 | Linear equations | C
+Solve for a letter by the same steps that you use with numbers.
+@@take m9p-unit1 6: m1 m2 m3 f1 f2 f3
+@@frq On-level | The letter in two terms
+Solve each formula for the letter given. Assume that you never divide by $0$.
+(a) [2] $ab + 5b = T$, for $b$
+~plan The letter $b$ is in two terms, so you cannot undo one step at a time. Take $b$ out as a common factor first.
+>> $b(a + 5) = T$ || Both terms have a factor of $b$, so take it out. || M1
+~rule Distributive property | read backwards, $ab + 5b = b(a + 5)$
+>> $b = \dfrac{T}{a + 5}$ || Divide both sides by the whole bracket. || A1
+~rule Scaling an equation | divide by $a + 5$
+~check Try $a = 1$ and $b = 2$: $T = 2 + 10 = 12$, and $\dfrac{12}{1 + 5} = 2$.
+= $b = \dfrac{T}{a + 5}$
+?? R(1*2+5*2,1+5)==2
+(b) [3] $mx - 4 = nx + k$, for $x$
+~plan The letter $x$ is on both sides. Bring both $x$-terms to one side, then factor.
+>> $mx - nx = k + 4$ || Subtract $nx$ from both sides and add $4$. || M1
+~rule Balancing an equation | subtract $nx$, add $4$
+>> $x(m - n) = k + 4$ || Take out the common factor $x$. || M1
+~rule Distributive property | read backwards, $mx - nx = x(m - n)$
+>> $x = \dfrac{k + 4}{m - n}$ || Divide both sides by the bracket. || A1
+~check Try $m = 5$, $n = 2$ and $x = 3$: $15 - 4 = 6 + k$ gives $k = 5$, and $\dfrac{5 + 4}{5 - 2} = 3$.
+= $x = \dfrac{k + 4}{m - n}$
+?? 5*3-4-2*3==5 and R(5+4,5-2)==3
+
+@@page 5 | Function notation | N1 | 1 | Functions | C
+Find the output for an input, and find the input for an output.
+@@take m9p-unit1 7: m1 m2 m3 f1 f2 f3
+
+@@page 6 | Is it a function? | 1.7 |  | Functions | C
+Decide from points or a graph whether each input has exactly one output.
+@@take m9p-unit3 1: m1 m2 m3 f1 f2 f3
+
+@@page 7 | Linear or nonlinear? | 1.8 | 6 | Functions | C
+Look for a constant rate of change in a table, an equation or a graph.
+@@take m9p-unit3 2: m1 m2 m3 f1 f2 f3
+
+@@page 8 | Slope | 1.10 |  | Lines | C
+Find the slope from two points, a table or a graph.
+@@take m9p-unit3 4: m1 m2 m3 f1 f2 f3
+
+@@page 9 | Slope-intercept form | 1.11, 1.12 | 8 | Lines | C
+Graph $y = mx + b$, and write the equation of a line that is drawn.
+@@take m9p-unit3 5: m1 m2 m3 f1 f2 f3 f4
+
+@@page 10 | Standard form and intercepts | 1.9 | 9 | Lines | C
+Find both intercepts of $Ax + By = C$ and use them to draw the line.
+@@take m9p-unit3 6: m1 m2 m3 f1 f2 f3
+
+@@page 11 | The equation of a line from points | 1.13 | 8, 9 | Lines | C
+Use a point and the slope, or two points, to write $y = mx + b$.
+@@take m9p-unit3 7: m1 m2 m3 f1 f2 f3
+
+@@page 12 | Parallel and perpendicular lines | 1.14, 1.15 | 11 | Lines | C
+Compare slopes, and write the equation of a parallel or perpendicular line.
+@@take m9p-unit3 8: m1 m2 m3 f1 f2 f3

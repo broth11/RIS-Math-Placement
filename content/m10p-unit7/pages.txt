@@ -1,0 +1,47 @@
+@@page 1 | The Pythagorean theorem | 7.1 |  | Right triangles | C
+Find a side of a right triangle from the other two, and test if a triangle has a right angle.
+@@take m9r-unit10 1: m1 m2 m3 m4 f1 f2 f3
+
+@@page 2 | Sine, cosine and tangent | 7.2 | 1 | Right triangles | NC
+Write the three ratios of an acute angle, and connect the sine of an angle with the cosine of the other acute angle.
+@@take m9r-unit10 3: m1 m2 m3 m4 f1 f2 f3
+
+@@page 3 | Missing sides | 7.3 | 2 | Right triangles | C
+Choose sine, cosine or tangent from the sides you know and want, then find a side.
+@@take m9r-unit10 5: m1 m2 m3 m4 f1 f2 f3
+
+@@page 4 | Missing angles | 7.4 | 3 | Right triangles | C
+Use an inverse ratio to find an angle, and find all the sides and angles of a right triangle.
+@@take m9r-unit10 6: m1 m2 m3 m4 f1 f2 f3
+
+@@page 5 | Elevation and depression | 7.5 | 3, 4 | Right triangles | C
+Draw the triangle in a real situation, mark the angle from the horizontal and solve.
+@@take m9r-unit10 7: m1 m2 m3 m4 f1 f2 f3
+
+@@page 6 | The unit circle and exact values | 7.6, N6 | 2 | Any angle | NC
+Use the unit circle, reference angles and signs to find exact values.
+@@take m10r-unit7 3: m1 m2 m3 m4 f1 f2 f3
+
+@@page 7 | The Pythagorean identity and reciprocal ratios | 7.2 | 6 | Any angle | NC
+Use the Pythagorean identity, tangent and the reciprocal ratios to find values and simplify.
+@@take m10r-unit7 9: m1 m2 m3 m4 f1 f2 f3
+
+@@page 8 | Degrees and radians | 7.7 |  | Any angle | C
+Change angles between degrees and radians, and work with turns.
+@@take m10r-unit7 1: m1 m2 m3 m4 f1 f2 f3
+
+@@page 9 | Arc length and sector area | 7.7 | 8 | Any angle | C
+Find arc lengths, sector areas and perimeters, and work back to the radius or the angle.
+@@take m10r-unit7 2: m1 m2 m3 m4 f1 f2 f3
+
+@@page 10 | Area of any triangle | 7.10 | 2 | Any triangle | C
+Find the area of a triangle from two sides and the angle between them, and work back from an area.
+@@take m10r-unit6 1: m1 m2 m3 f1 f2 f3
+
+@@page 11 | The law of cosines | 7.9 | 2 | Any triangle | C
+Find the third side from two sides and the angle between them, or an angle from three sides.
+@@take m10r-unit6 2: m1 m2 m3 f1 f2 f3
+
+@@page 12 | The law of sines | 7.8 | 2 | Any triangle | C
+Use a side and its opposite angle to find other sides and angles.
+@@take m10r-unit6 3: m1 m2 m3 f1 f2 f3

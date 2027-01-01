@@ -1,0 +1,57 @@
+@@page 1 | Checking and graphing a system | 2.1, 2.2 |  | Systems of equations | C
+Test a point in both equations, and find the solution where two lines meet.
+@@take m9p-unit6 1: m1 m2 m3 f1 f2 f3
+
+@@page 2 | Substitution | 2.4 | 1 | Systems of equations | C
+Replace one variable with an expression, so that one variable is left.
+@@take m9p-unit6 2: m1 m2 m3 f1 f2 f3
+
+@@page 3 | Elimination | 2.5 | 2 | Systems of equations | C
+Add or subtract the equations to remove a variable.
+@@take m9p-unit6 3: m1 m2 m3 f1 f2 f3
+
+@@page 4 | How many solutions? | 2.6 | 1, 3 | Systems of equations | C
+Decide if a system has one solution, no solution or infinitely many.
+@@take m9p-unit6 4: m1 m2 m3 f1 f2 f3
+
+@@page 5 | Real-life problems with systems | 2.3 | 2, 3 | Systems of equations | C
+Name the unknowns, write two equations, and answer in words.
+@@take m9p-unit6 5: m1 m2 m3 f1 f2 f3
+
+@@page 6 | Linear and quadratic systems | N2 | 2 | Systems of equations | C
+Substitute the line into the parabola and solve.
+@@take m8a-unit9 5: m1 m2 m3 f1 f2 f3
+@@frq On-level | Does the line meet the curve?
+Solve each system. If there is no solution, say so.
+(a) [4] $y = x^2 - 3$ and $y - 2x = 5$
+~plan Get $y$ alone in the line. Then both equations give $y$, so set them equal and solve a quadratic.
+>> $y = 2x + 5$ || Add $2x$ to both sides of the second equation. || M1
+~rule Balancing an equation | add $2x$
+>> $x^2 - 3 = 2x + 5$, so $x^2 - 2x - 8 = 0$ || Replace $y$ and move every term to one side. || M1
+~rule Substitution | $y = 2x + 5$ goes into $y = x^2 - 3$
+>> $(x - 4)(x + 2) = 0$, so $x = 4$ or $x = -2$ || Factor, then set each factor equal to $0$. || A1
+~rule Zero product property | $x - 4 = 0$ or $x + 2 = 0$
+>> $(4, 13)$ and $(-2, 1)$ || Put each $x$ into $y = 2x + 5$. || A1
+>> [[plot -5 6 -5 16 | fn x^2-3 | fn 2x+5 | pt 4,13 nw (4, 13) | pt -2,1 w (−2, 1) | step 1 2]] || The line cuts the parabola twice.
+~check Use the other equation: $4^2 - 3 = 13$ and $(-2)^2 - 3 = 1$.
+= $(4, 13)$ and $(-2, 1)$
+?? 4**2-3==13 and 2*4+5==13 and 4-3==1 and -4+5==1
+(b) [3] $y = x^2 + 4$ and $y = x + 1$
+~plan Set the two expressions for $y$ equal. The discriminant then tells you if they ever meet.
+>> $x^2 + 4 = x + 1$, so $x^2 - x + 3 = 0$ || Replace $y$ and move every term to one side. || M1
+~rule Substitution | $y = x + 1$ goes into $y = x^2 + 4$
+>> $(-1)^2 - 4(1)(3) = -11$ || Find the discriminant of $x^2 - x + 3 = 0$. || M1
+~rule Discriminant test | $a = 1$, $b = -1$, $c = 3$
+>> No solution || The discriminant is negative, so the graphs never meet. || A1
+>> [[plot -4 5 -3 12 | fn x^2+4 | fn x+1 | step 1 2]] || The parabola stays above the line.
+~check The lowest point of the parabola is $(0, 4)$, and the line is only at height $1$ there.
+= No solution
+?? (-1)**2-4*1*3==-11
+
+@@page 7 | Linear inequalities in two variables | N11 |  | Linear inequalities in two variables | C
+Test points, draw the boundary line, and shade the correct side.
+@@take m9p-unit6 7: m1 m2 m3 f1 f2 f3
+
+@@page 8 | Systems of linear inequalities | N12 | 7 | Linear inequalities in two variables | C
+Find where two shaded regions overlap, and use the overlap in real problems.
+@@take m9p-unit6 8: m1 m2 m3 f1 f2 f3

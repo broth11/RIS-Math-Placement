@@ -18,58 +18,58 @@ window.UNITS.r5={
      "id": "r5-p1-m1",
      "type": "mcq",
      "kind": "First step",
-     "stem": "What is the best first step to simplify $\\sqrt{72}$?",
+     "stem": "What is the best first step to simplify $\\sqrt{200}$?",
      "opts": [
       {
-       "t": "Write it as $\\sqrt{8 \\times 9}$ and stop at $3\\sqrt{8}$",
+       "t": "Write it as $\\sqrt{25 \\times 8}$ and stop at $5\\sqrt{8}$",
        "fb": "$8$ still contains the square factor $4$.",
        "ok": false,
        "y": "Took out a square factor, but not the greatest one, so a square is still left under the root."
       },
       {
-       "t": "Write it as $\\sqrt{70} + \\sqrt{2}$",
+       "t": "Write it as $\\sqrt{198} + \\sqrt{2}$",
        "fb": "A root cannot be split over addition.",
        "ok": false,
        "y": "Split the number into a sum, although only a product can be split."
       },
       {
-       "t": "Divide $72$ by $2$",
+       "t": "Divide $200$ by $2$",
        "fb": "A square root is not half of a number.",
        "ok": false,
        "y": "Treated taking a square root like halving the number."
       },
       {
-       "t": "Write it as $\\sqrt{36 \\times 2}$",
-       "fb": "$36$ is the greatest square that divides $72$.",
+       "t": "Write it as $\\sqrt{100 \\times 2}$",
+       "fb": "$100$ is the greatest square that divides $200$.",
        "ok": true
       }
      ],
      "sol": [
       {
-       "p": "A first step should pull out a perfect square, so look for the greatest square that divides $72$."
+       "p": "A first step should pull out a perfect square, so look for the greatest square that divides $200$."
       },
       {
-       "w": "$\\sqrt{72} = \\sqrt{36 \\times 2}$",
-       "r": "Write $72$ with its greatest square factor."
+       "w": "$\\sqrt{200} = \\sqrt{100 \\times 2}$",
+       "r": "Write $200$ with its greatest square factor."
       },
       {
-       "w": "$= \\sqrt{36} \\times \\sqrt{2}$",
+       "w": "$= \\sqrt{100} \\times \\sqrt{2}$",
        "r": "Split the root of the product.",
        "rules": [
         [
          "Product of roots",
          "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
-         "$n = 2$, $a = 36$ and $b = 2$"
+         "$n = 2$, $a = 100$ and $b = 2$"
         ]
        ],
        "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
       },
       {
-       "w": "$= 6\\sqrt{2}$",
-       "r": "Put in $\\sqrt{36} = 6$."
+       "w": "$= 10\\sqrt{2}$",
+       "r": "Put in $\\sqrt{100} = 10$."
       },
       {
-       "k": "Squaring the result gives $36 \\times 2 = 72$, the number we started with."
+       "k": "Squaring the result gives $100 \\times 2 = 200$, the number we started with."
       }
      ],
      "marks": 1

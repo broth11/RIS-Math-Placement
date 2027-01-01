@@ -1,18 +1,18 @@
 @@page 1 | Simplifying radicals | 4.01 | | Radicals | NC
 Take square factors out of a square root, and take the root of a fraction.
 @@mcq First step
-What is the best first step to simplify $\sqrt{72}$?
-* Write it as $\sqrt{36 \times 2}$ :: $36$ is the greatest square that divides $72$.
-- Write it as $\sqrt{8 \times 9}$ and stop at $3\sqrt{8}$ :: $8$ still contains the square factor $4$. ::: Took out a square factor, but not the greatest one, so a square is still left under the root.
-- Divide $72$ by $2$ :: A square root is not half of a number. ::: Treated taking a square root like halving the number.
-- Write it as $\sqrt{70} + \sqrt{2}$ :: A root cannot be split over addition. ::: Split the number into a sum, although only a product can be split.
-~plan A first step should pull out a perfect square, so look for the greatest square that divides $72$.
->> $\sqrt{72} = \sqrt{36 \times 2}$ || Write $72$ with its greatest square factor.
->> $= \sqrt{36} \times \sqrt{2}$ || Split the root of the product.
-~rule Product of roots | $n = 2$, $a = 36$ and $b = 2$
->> $= 6\sqrt{2}$ || Put in $\sqrt{36} = 6$.
-~check Squaring the result gives $36 \times 2 = 72$, the number we started with.
-?? sqrt(72)==6*sqrt(2)
+What is the best first step to simplify $\sqrt{200}$?
+* Write it as $\sqrt{100 \times 2}$ :: $100$ is the greatest square that divides $200$.
+- Write it as $\sqrt{25 \times 8}$ and stop at $5\sqrt{8}$ :: $8$ still contains the square factor $4$. ::: Took out a square factor, but not the greatest one, so a square is still left under the root.
+- Divide $200$ by $2$ :: A square root is not half of a number. ::: Treated taking a square root like halving the number.
+- Write it as $\sqrt{198} + \sqrt{2}$ :: A root cannot be split over addition. ::: Split the number into a sum, although only a product can be split.
+~plan A first step should pull out a perfect square, so look for the greatest square that divides $200$.
+>> $\sqrt{200} = \sqrt{100 \times 2}$ || Write $200$ with its greatest square factor.
+>> $= \sqrt{100} \times \sqrt{2}$ || Split the root of the product.
+~rule Product of roots | $n = 2$, $a = 100$ and $b = 2$
+>> $= 10\sqrt{2}$ || Put in $\sqrt{100} = 10$.
+~check Squaring the result gives $100 \times 2 = 200$, the number we started with.
+?? sqrt(200)==10*sqrt(2)
 @@mcq Common mistake
 A student writes $\sqrt{9 + 16} = 3 + 4 = 7$. What is wrong?
 * A root cannot be split over a sum :: $\sqrt{9 + 16} = \sqrt{25} = 5$.

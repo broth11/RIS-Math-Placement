@@ -670,6 +670,12 @@ Cause and effect | random assignment and a significant difference allow a claim 
 Simulation | repeat a chance model many times and see which results are common | It shows what can happen by chance alone.
 Statistically significant | a result that would happen by chance alone less than $5\%$ of the time | When chance is a poor explanation, there is convincing evidence of something else.
 
+# Math 10 Applied Unit 9: testing a claim
+Null hypothesis | $H_0$: the value that is claimed, with an equals sign | A test needs one exact value to start from, so that it can say which results are usual.
+Alternative hypothesis | $H_a$: the value is less than, greater than, or not equal to the claim | It states what you suspect, so its sign comes from the words of the question.
+p-value | the probability of a result at least this far from the claim, if $H_0$ is true | A small p-value means that the result would be surprising if the claim were true.
+Decision from a p-value | p-value $< \alpha$: reject $H_0$; otherwise do not reject $H_0$ | The significance level $\alpha$ is how unlikely a result must be before you stop believing the claim.
+
 # Probability (AP Statistics, Unit 5)
 Long-run proportion | a probability is the proportion of times an event happens over many, many trials | Single results cannot be predicted, but their proportion settles down as the trials go on.
 Law of large numbers | with more and more trials, the proportion gets closer to the probability | Early streaks are not paid back. They only count for less and less among many trials.

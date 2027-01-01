@@ -131,6 +131,10 @@ A student solves three equations correctly. For each last line, say how many sol
 = One solution, $x = 0$
 @@take m9r-unit1 2: f2 f3
 
+@@page 8 | Absolute value equations | Absolute value equations | 2, 3 | Solving equations | C
+Get the absolute value alone, then write two equations, or say why there is no solution.
+@@take m9r-unit1 10: m1 m2 m3 f1 f2 f3
+
 @@page 4 | Real-life problems with equations | 1.03, 1.05 | 2 | Using equations | C
 Name the unknown, write an equation, solve it, and answer the question that was asked.
 @@take m9r-unit1 6: m1 m2 m3 f1 f2

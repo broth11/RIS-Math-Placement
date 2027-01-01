@@ -1,0 +1,63 @@
+@@take 1 | m9p-unit10 a: m1
+@@take 2 | m9p-unit10 a: m2
+@@take 3 | m9p-unit10 a: m3
+@@take 4 | m9p-unit10 a: m4
+@@take 5 | m9p-unit10 a: m5
+@@take 6 | m9p-unit10 a: m6
+@@take 7 | m9p-unit10 a: m7
+@@take 8 | m9p-unit10 a: m8
+@@take 9 | m9p-unit10 a: m9
+@@take 10 | m9p-unit4 a: m4
+@@take 11 | m9p-unit4 a: m5
+@@take 12 | m9p-unit4 a: m6
+@@mcq 13 | Conclusion
+Health advice says that teenagers sleep $8$ hours a night on average. A nurse tests whether the mean is less than $8$ hours. The p-value is $0.003$. What is the best conclusion at a significance level of $0.05$?
+* There is evidence that the mean is less than $8$ hours :: $0.003 < 0.05$, so reject $H_0$.
+- There is no evidence that the mean is less than $8$ hours :: A very small p-value is strong evidence. ::: Read a small p-value as little evidence.
+- The mean is less than $8$ hours with probability $0.003$ :: The p-value is not the chance that a hypothesis is true. ::: Attached the p-value to $H_a$.
+- It is proved that every teenager sleeps less than $8$ hours :: The test is about the mean, and it gives evidence, not proof. ::: Went from the mean to every person.
+~plan Compare the p-value with $0.05$. Then choose the sentence that talks about evidence and about the mean.
+>> $0.003 < 0.05$, so reject $H_0$ || The p-value is below the significance level.
+~rule Decision from a p-value | p-value $0.003$, $\alpha = 0.05$
+>> Evidence that the mean is less than $8$ hours || Rejecting the null hypothesis supports the alternative hypothesis.
+~check If the true mean were $8$ hours, such a sample would come up about $3$ times in $1000$.
+?? 0.003<0.05
+@@take 1 | m9p-unit10 a: f1
+@@take 2 | m9p-unit10 a: f2
+@@take 3 | m9p-unit10 a: f3
+@@take 4 | m9p-unit10 a: f4
+@@take 5 | m9p-unit10 a: f5
+@@take 6 | m9p-unit10 a: f6
+@@take 7 | m9p-unit10 a: f7
+@@take 8 | m9p-unit10 a: f8
+@@take 9 | m9p-unit10 a: f9
+@@take 10 | m9p-unit4 a: f4
+@@take 11 | m9p-unit4 a: f5
+@@take 12 | m9p-unit4 a: f6
+@@frq 13 | On-level | Phone battery
+A company says that the battery of its phone lasts $12$ hours on average. A group of users thinks that the mean is lower. They test a random sample of phones, and the p-value is $0.02$.
+(a) [2] Write the null and alternative hypotheses.
+~plan The company's claim has an exact value, so the test starts there. The users' idea gives the direction of the other hypothesis.
+>> $H_0$: the mean battery life is $12$ hours || Use the claim, with "equals". || A1
+~rule Null hypothesis | the claimed value is $12$ hours
+>> $H_a$: the mean battery life is less than $12$ hours || "Lower" means less than. || A1
+~rule Alternative hypothesis | less than
+~check Both statements are about all the phones, not only the ones that were tested.
+= $H_0$: mean $= 12$ hours; $\; H_a$: mean $< 12$ hours
+(b) [2] Decide at a significance level of $0.05$. Write your conclusion in context.
+~plan Compare $0.02$ with $0.05$, then say what it means for the batteries.
+>> $0.02 < 0.05$, so reject $H_0$ || The p-value is below the significance level. || M1
+~rule Decision from a p-value | p-value $0.02$, $\alpha = 0.05$
+>> There is evidence that the mean battery life is less than $12$ hours || Write the decision in context. || A1
+~check If the claim were true, a sample like this would come up only about $2$ times in $100$.
+= Reject $H_0$: there is evidence that the batteries last less than $12$ hours on average
+?? 0.02<0.05
+(c) [1] Would the decision change at a significance level of $0.01$?
+~plan Keep the same p-value and compare it with the new level.
+>> Yes: $0.02 > 0.01$, so do not reject $H_0$ || The stricter level needs stronger evidence. || A1
+~rule Decision from a p-value | p-value $0.02$, $\alpha = 0.01$
+~check $0.02$ is between $0.01$ and $0.05$, so the two levels give different decisions.
+= Yes, $H_0$ would not be rejected
+?? 0.02>0.01
+@@take 2,3 | m9p-unit10 a: f10
+@@take 10,11 | m9p-unit4 a: f11

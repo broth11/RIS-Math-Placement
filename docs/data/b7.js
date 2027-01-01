@@ -1881,6 +1881,93 @@ window.UNITS.b7={
      "marks": 7
     },
     {
+     "id": "b7-p4-f4",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Squares with two letters",
+     "stem": "Expand.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "$(2x + 5y)^2$",
+       "sol": [
+        {
+         "p": "This is the square of a sum. Each letter part, $2x$ and $5y$, acts as one piece."
+        },
+        {
+         "w": "$(2x)^2 + 2(2x)(5y) + (5y)^2$",
+         "r": "Use the pattern. Keep brackets around each piece.",
+         "m": "M1",
+         "rules": [
+          [
+           "Square of a binomial",
+           "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+           "$a = 2x$, $b = 5y$"
+          ]
+         ],
+         "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
+        },
+        {
+         "w": "$= 4x^2 + 20xy + 25y^2$",
+         "r": "Square the numbers as well as the letters.",
+         "m": "A1"
+        },
+        {
+         "k": "Put $x = 1$ and $y = 1$: $7^2 = 49$, and $4 + 20 + 25 = 49$."
+        }
+       ],
+       "ans": "$4x^2 + 20xy + 25y^2$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "$(4m^2 - 3n)^2$",
+       "sol": [
+        {
+         "p": "One piece is $4m^2$, which is already a square. Squaring it again multiplies the powers."
+        },
+        {
+         "w": "$(4m^2)^2 - 2(4m^2)(3n) + (3n)^2$",
+         "r": "Use the pattern for a difference.",
+         "m": "M1",
+         "rules": [
+          [
+           "Square of a binomial",
+           "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+           "$a = 4m^2$, $b = 3n$"
+          ]
+         ],
+         "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
+        },
+        {
+         "w": "$(4m^2)^2 = 16m^4$",
+         "r": "Square $4$, and multiply the powers of $m$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Power of a power",
+           "$(a^m)^n = a^{mn}$",
+           "$(m^2)^2 = m^{2 \\times 2}$"
+          ]
+         ],
+         "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+        },
+        {
+         "w": "$= 16m^4 - 24m^2n + 9n^2$",
+         "r": "Work out the other two terms.",
+         "m": "A1"
+        },
+        {
+         "k": "Put $m = 1$ and $n = 1$: $(4 - 3)^2 = 1$, and $16 - 24 + 9 = 1$."
+        }
+       ],
+       "ans": "$16m^4 - 24m^2n + 9n^2$"
+      }
+     ],
+     "marks": 5
+    },
+    {
      "id": "b7-p4-f3",
      "type": "frq",
      "level": "Advanced",
@@ -5166,6 +5253,122 @@ window.UNITS.b7={
      "marks": 7
     },
     {
+     "id": "b7-p10-f4",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Terms on both sides",
+     "stem": "Solve each equation by factoring.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "$x^2 - 4x = 3x + 18$",
+       "sol": [
+        {
+         "p": "A product helps only when it equals $0$. Move every term to the left side first, then factor."
+        },
+        {
+         "w": "$x^2 - 7x - 18 = 0$",
+         "r": "Subtract $3x$ and $18$ from both sides.",
+         "m": "M1",
+         "rules": [
+          [
+           "Balancing an equation",
+           "if $a = b$, then $a + c = b + c$, and the same for subtracting",
+           "subtract $3x + 18$"
+          ]
+         ],
+         "y": "A balance stays level when the same weight is added to or taken from both sides."
+        },
+        {
+         "w": "$(x - 9)(x + 2) = 0$",
+         "r": "Find two numbers with product $-18$ and sum $-7$: $-9$ and $2$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$b = -7$, $c = -18$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+        },
+        {
+         "w": "$x = 9$ or $x = -2$",
+         "r": "Set each factor equal to $0$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$x - 9 = 0$ or $x + 2 = 0$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+        },
+        {
+         "k": "At $x = 9$ both sides are $45$. At $x = -2$ both sides are $12$."
+        }
+       ],
+       "ans": "$x = 9$ or $x = -2$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "$4x^2 + x = 5x$",
+       "sol": [
+        {
+         "p": "Both sides have an $x$, but do not divide by it, because $x$ could be $0$. Move the terms to one side and take out the common factor."
+        },
+        {
+         "w": "$4x^2 - 4x = 0$",
+         "r": "Subtract $5x$ from both sides.",
+         "m": "M1",
+         "rules": [
+          [
+           "Balancing an equation",
+           "if $a = b$, then $a + c = b + c$, and the same for subtracting",
+           "subtract $5x$"
+          ]
+         ],
+         "y": "A balance stays level when the same weight is added to or taken from both sides."
+        },
+        {
+         "w": "$4x(x - 1) = 0$",
+         "r": "Take out the common factor $4x$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Greatest common factor",
+           "the greatest number, with the lowest power of each variable, that divides every term",
+           "$4x$ divides both terms"
+          ]
+         ],
+         "y": "A higher power would not fit into the term that has the lowest one."
+        },
+        {
+         "w": "$x = 0$ or $x = 1$",
+         "r": "Set each factor equal to $0$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$4x = 0$ or $x - 1 = 0$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+        },
+        {
+         "k": "At $x = 0$ both sides are $0$. At $x = 1$ both sides are $5$."
+        }
+       ],
+       "ans": "$x = 0$ or $x = 1$"
+      }
+     ],
+     "marks": 6
+    },
+    {
      "id": "b7-p10-f3",
      "type": "frq",
      "level": "Advanced",
@@ -5500,58 +5703,58 @@ window.UNITS.b7={
    "id": "b7-a-s-m4",
    "type": "mcq",
    "kind": "Conclusion",
-   "stem": "Which product equals $x^2 - 100$?",
+   "stem": "Which product equals $x^2 - 121$?",
    "opts": [
     {
-     "t": "$(x + 10)(x - 10)$",
+     "t": "$(x + 11)(x - 11)$",
      "fb": "The middle terms cancel.",
      "ok": true
     },
     {
-     "t": "$(x + 10)^2$",
-     "fb": "This is $x^2 + 20x + 100$.",
+     "t": "$(x + 11)^2$",
+     "fb": "This is $x^2 + 22x + 121$.",
      "ok": false,
      "y": "Used the square of a sum, which keeps a middle term."
     },
     {
-     "t": "$(x - 50)(x + 2)$",
-     "fb": "This has the middle term $-48x$.",
+     "t": "$(x - 121)(x + 1)$",
+     "fb": "This has the middle term $-120x$.",
      "ok": false,
      "y": "Chose factors whose middle terms do not cancel."
     },
     {
-     "t": "$(x - 10)^2$",
-     "fb": "This has the middle term $-20x$.",
+     "t": "$(x - 11)^2$",
+     "fb": "This has the middle term $-22x$.",
      "ok": false,
      "y": "Used the square of a difference, which keeps a middle term."
     }
    ],
    "sol": [
     {
-     "p": "$x^2 - 100$ has two squares and no middle term."
+     "p": "$x^2 - 121$ has two squares and no middle term."
     },
     {
-     "f": "[[area x −10 | x 10 | x² −10x ; 10x −100]]",
+     "f": "[[area x −11 | x 11 | x² −11x ; 11x −121]]",
      "c": ""
     },
     {
-     "w": "$x^2 - 10^2 = (x + 10)(x - 10)$",
-     "r": "Use the pattern with $x$ and $10$.",
+     "w": "$x^2 - 11^2 = (x + 11)(x - 11)$",
+     "r": "Use the pattern with $x$ and $11$.",
      "rules": [
       [
        "Difference of squares",
        "$(a + b)(a - b) = a^2 - b^2$",
-       "$a = x$ and $b = 10$"
+       "$a = x$ and $b = 11$"
       ]
      ],
      "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
     },
     {
-     "w": "$x^2 - 10x + 10x - 100 = x^2 - 100$",
+     "w": "$x^2 - 11x + 11x - 121 = x^2 - 121$",
      "r": "Expand to check."
     },
     {
-     "k": "At $x = 10$ both the expression and the product are $0$."
+     "k": "At $x = 11$ both the expression and the product are $0$."
     }
    ],
    "marks": 1,

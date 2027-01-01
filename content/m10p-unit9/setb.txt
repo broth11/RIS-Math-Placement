@@ -1,0 +1,66 @@
+@@take 1 | m9p-unit10 b: m1
+@@take 2 | m9p-unit10 b: m2
+@@take 3 | m9p-unit10 b: m3
+@@take 4 | m9p-unit10 b: m4
+@@take 5 | m9p-unit10 b: m5
+@@take 6 | m9p-unit10 b: m6
+@@take 7 | m9p-unit10 b: m7
+@@take 8 | m9p-unit10 b: m8
+@@take 9 | m9p-unit10 b: m9
+@@take 10 | m9p-unit4 b: m4
+@@take 11 | m9p-unit4 b: m5
+@@take 12 | m9p-unit4 b: m6
+@@mcq 13 | Key idea
+Two groups test the same null hypothesis, $H_0$, with different samples. Group 1 gets a p-value of $0.20$ and Group 2 gets $0.04$. The significance level is $0.05$. Which statement is true?
+* Only Group 2 rejects $H_0$ :: Only $0.04$ is below $0.05$.
+- Only Group 1 rejects $H_0$ :: $0.20$ is above $0.05$. ::: Thought that a larger p-value is stronger evidence.
+- Both groups reject $H_0$ :: Compare each p-value with $0.05$. ::: Took any p-value below $0.5$ as small enough.
+- Group 1 has proved that $H_0$ is true :: Not rejecting is not the same as proving. ::: Took missing evidence as proof.
+~plan Make the same comparison twice, once for each group.
+>> $0.20 > 0.05$: do not reject || Group 1 does not have enough evidence.
+>> $0.04 < 0.05$: reject || Group 2 has enough evidence.
+~rule Decision from a p-value | p-values $0.20$ and $0.04$, $\alpha = 0.05$
+~check The smaller p-value is always the stronger evidence, so Group 2 must be the one that rejects.
+?? 0.2>0.05 and 0.04<0.05
+@@take 1 | m9p-unit10 b: f1
+@@take 2 | m9p-unit10 b: f2
+@@take 3 | m9p-unit10 b: f3
+@@take 4 | m9p-unit10 b: f4
+@@take 5 | m9p-unit10 b: f5
+@@take 6 | m9p-unit10 b: f6
+@@take 7 | m9p-unit10 b: f7
+@@take 8 | m9p-unit10 b: f8
+@@take 9 | m9p-unit10 b: f9
+@@take 10 | m9p-unit4 b: f4
+@@take 11 | m9p-unit4 b: f5
+@@take 12 | m9p-unit4 b: f6
+@@frq 13 | On-level | What was tested?
+A test about the visitors of a town library has these hypotheses.
+
+$H_0$: the proportion of students is $0.4$. $\quad H_a$: the proportion of students is not $0.4$.
+
+The p-value is $0.27$.
+(a) [2] Describe in words the claim that is tested, and what the alternative says.
+~plan Turn the decimal into a percent. Then look at the sign in $H_a$: it has no direction.
+>> The claim is that $40\%$ of the visitors are students || Read $H_0$. || A1
+~rule Null hypothesis | the claimed value is $0.4$
+>> The alternative is that the percent is different from $40\%$, higher or lower || Read $H_a$: "not equal" covers both directions. || A1
+~rule Alternative hypothesis | not equal to
+~check If someone suspected only "fewer students", $H_a$ would say "less than $0.4$".
+= The claim is that $40\%$ of visitors are students; the alternative is that the percent is not $40\%$
+(b) [2] Decide at a significance level of $0.05$. Write your conclusion in context.
+~plan Compare $0.27$ with $0.05$, and choose the words carefully.
+>> $0.27 > 0.05$, so do not reject $H_0$ || The p-value is above the significance level. || M1
+~rule Decision from a p-value | p-value $0.27$, $\alpha = 0.05$
+>> There is not enough evidence that the percent of students is different from $40\%$ || Write the decision in context. || A1
+~check A result like this comes up in about $27$ of $100$ samples if the claim is true, so it is not surprising.
+= Do not reject $H_0$: there is not enough evidence that the percent is different from $40\%$
+?? 0.27>0.05
+(c) [1] The librarian writes, "The test proves that exactly $40\%$ of our visitors are students." Correct this sentence.
+~plan A test can give evidence against a claim, but it cannot prove one.
+>> "The data agree with $40\%$, but they do not prove it" || Another value, such as $42\%$, could fit the data too. || R1
+~rule p-value | a large one only shows that the result is not surprising
+~check A larger sample could still find a difference.
+= The data agree with $40\%$, but they do not prove it
+@@take 8,9 | m9p-unit10 b: f11
+@@take 10,11,12 | m9p-unit4 b: f11

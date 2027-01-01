@@ -17,7 +17,7 @@ const N = {
   m9p:  [3, '9|App', 'Math 9 Applied', 'app', {enter: 'math-9-applied', taught: 'taught-math-9-applied'}],
   m10a: [4, '10|Ext', 'Math 10 Extended', 'acc', {was: 'Math 10 Accelerated', enter: 'math-10-accelerated', taught: 'taught-math-10-accelerated'}],
   m10r: [4, '10|Reg', 'Math 10 Regular', 'reg', {enter: 'math-10-regular', taught: 'taught-math-10-regular'}],
-  m10p: [4, '10|App', 'Math 10 Applied', 'app', {enter: 'math-10-applied'}],
+  m10p: [4, '10|App', 'Math 10 Applied', 'app', {enter: 'math-10-applied', taught: 'taught-math-10-applied'}],
   aahl: [5, 'IB|MAA HL', 'IB MAA HL', 'ib', {enter: 'ib-maa-hl', full: 'Analysis and Approaches, Higher Level', len: '2 years'}],
   aihl: [5, 'IB|MAI HL', 'IB MAI HL', 'ib', {enter: 'ib-mai-hl', full: 'Applications and Interpretation, Higher Level', len: '2 years'}],
   aasl: [5, 'IB|MAA SL', 'IB MAA SL', 'ib', {enter: 'ib-maa-sl', full: 'Analysis and Approaches, Standard Level', len: '2 years'}],

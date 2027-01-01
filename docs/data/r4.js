@@ -5546,58 +5546,58 @@ window.UNITS.r4={
    "id": "r4-a-s-m4",
    "type": "mcq",
    "kind": "Conclusion",
-   "stem": "Which product equals $x^2 - 100$?",
+   "stem": "Which product equals $x^2 - 121$?",
    "opts": [
     {
-     "t": "$(x - 50)(x + 2)$",
-     "fb": "This has the middle term $-48x$.",
+     "t": "$(x - 121)(x + 1)$",
+     "fb": "This has the middle term $-120x$.",
      "ok": false,
      "y": "Chose factors whose middle terms do not cancel."
     },
     {
-     "t": "$(x - 10)^2$",
-     "fb": "This has the middle term $-20x$.",
+     "t": "$(x - 11)^2$",
+     "fb": "This has the middle term $-22x$.",
      "ok": false,
      "y": "Used the square of a difference, which keeps a middle term."
     },
     {
-     "t": "$(x + 10)^2$",
-     "fb": "This is $x^2 + 20x + 100$.",
+     "t": "$(x + 11)^2$",
+     "fb": "This is $x^2 + 22x + 121$.",
      "ok": false,
      "y": "Used the square of a sum, which keeps a middle term."
     },
     {
-     "t": "$(x + 10)(x - 10)$",
+     "t": "$(x + 11)(x - 11)$",
      "fb": "The middle terms cancel.",
      "ok": true
     }
    ],
    "sol": [
     {
-     "p": "$x^2 - 100$ has two squares and no middle term."
+     "p": "$x^2 - 121$ has two squares and no middle term."
     },
     {
-     "f": "[[area x −10 | x 10 | x² −10x ; 10x −100]]",
+     "f": "[[area x −11 | x 11 | x² −11x ; 11x −121]]",
      "c": ""
     },
     {
-     "w": "$x^2 - 10^2 = (x + 10)(x - 10)$",
-     "r": "Use the pattern with $x$ and $10$.",
+     "w": "$x^2 - 11^2 = (x + 11)(x - 11)$",
+     "r": "Use the pattern with $x$ and $11$.",
      "rules": [
       [
        "Difference of squares",
        "$(a + b)(a - b) = a^2 - b^2$",
-       "$a = x$ and $b = 10$"
+       "$a = x$ and $b = 11$"
       ]
      ],
      "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
     },
     {
-     "w": "$x^2 - 10x + 10x - 100 = x^2 - 100$",
+     "w": "$x^2 - 11x + 11x - 121 = x^2 - 121$",
      "r": "Expand to check."
     },
     {
-     "k": "At $x = 10$ both the expression and the product are $0$."
+     "k": "At $x = 11$ both the expression and the product are $0$."
     }
    ],
    "marks": 1,

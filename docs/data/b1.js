@@ -1504,6 +1504,555 @@ window.UNITS.b1={
    "mai": false
   },
   {
+   "n": 8,
+   "title": "Absolute value equations",
+   "skills": "Absolute value equations",
+   "topic": "Solving equations",
+   "uses": [
+    2,
+    3
+   ],
+   "goal": "Get the absolute value alone, then write two equations, or say why there is no solution.",
+   "blocks": [],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "b1-p8-m1",
+     "type": "mcq",
+     "kind": "Definition",
+     "stem": "What does $|x - 2| = 5$ say about $x$ on a number line?",
+     "opts": [
+      {
+       "t": "$x$ is $5$ more than $2$ only",
+       "fb": "$x$ can also be $5$ less than $2$.",
+       "ok": false,
+       "y": "Went in one direction from $2$ only."
+      },
+      {
+       "t": "$x$ is $5$ units away from $-2$",
+       "fb": "That would be $|x + 2| = 5$.",
+       "ok": false,
+       "y": "Put the center on the wrong side of zero: $x + 2$ measures from $-2$."
+      },
+      {
+       "t": "$x$ is $5$ units away from $2$",
+       "fb": "Absolute value measures distance, so $x$ is $7$ or $-3$.",
+       "ok": true
+      },
+      {
+       "t": "$x$ is $2$ units away from $5$",
+       "fb": "The $2$ is the center and the $5$ is the distance.",
+       "ok": false,
+       "y": "Swapped the center with the distance."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Read the bars as a distance, and ask which point it is measured from and how far it reaches."
+      },
+      {
+       "f": "[[nl -5 9 1 | {-3} U {7}]]",
+       "c": "Both −3 and 7 are 5 units from 2."
+      },
+      {
+       "w": "$|x - 2|$ is the distance from $x$ to $2$",
+       "r": "Read the absolute value as a distance.",
+       "rules": [
+        [
+         "Distance on a number line",
+         "$|x - c|$ is the distance from $x$ to $c$",
+         "$c = 2$, and the distance is $5$"
+        ]
+       ],
+       "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
+      },
+      {
+       "w": "$2 + 5 = 7$ and $2 - 5 = -3$",
+       "r": "Move $5$ units each way from $2$."
+      },
+      {
+       "k": "Both fit the equation: $|7 - 2| = 5$ and $|-3 - 2| = |-5| = 5$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "b1-p8-m2",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "What should you do first to solve $3|x + 1| - 4 = 14$?",
+     "opts": [
+      {
+       "t": "Write $3x + 1 - 4 = 14$ or $3x + 1 - 4 = -14$",
+       "fb": "You cannot split until the absolute value is alone.",
+       "ok": false,
+       "y": "Split at once, while the $3$ and the $-4$ were still outside the bars."
+      },
+      {
+       "t": "Subtract $1$ from both sides",
+       "fb": "The $1$ is inside the bars, so it stays until you split.",
+       "ok": false,
+       "y": "Tried to remove the $1$ while it is still inside the bars."
+      },
+      {
+       "t": "Write $3|x| + 3 - 4 = 14$",
+       "fb": "Absolute value bars are not brackets that you can expand like this.",
+       "ok": false,
+       "y": "Expanded the bars as if they were brackets, which can change the value."
+      },
+      {
+       "t": "Add $4$ to both sides",
+       "fb": "Get the absolute value alone before you split.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "p": "The two cases can only be written once the bars stand alone, so clear what is outside them first."
+      },
+      {
+       "w": "$3|x + 1| = 18$",
+       "r": "Add $4$ to both sides."
+      },
+      {
+       "w": "$|x + 1| = 6$",
+       "r": "Divide both sides by $3$."
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −9 | seg 0.75,-0.15 0.75,0.15 | name 0.75,-0.65 −8 | seg 1.5,-0.15 1.5,0.15 | name 1.5,-0.65 −7 | seg 2.25,-0.15 2.25,0.15 | name 2.25,-0.65 −6 | seg 3,-0.15 3,0.15 | name 3,-0.65 −5 | seg 3.75,-0.15 3.75,0.15 | name 3.75,-0.65 −4 | seg 4.5,-0.15 4.5,0.15 | name 4.5,-0.65 −3 | seg 5.25,-0.15 5.25,0.15 | name 5.25,-0.65 −2 | seg 6,-0.15 6,0.15 | name 6,-0.65 −1 | seg 6.75,-0.15 6.75,0.15 | name 6.75,-0.65 0 | seg 7.5,-0.15 7.5,0.15 | name 7.5,-0.65 1 | seg 8.25,-0.15 8.25,0.15 | name 8.25,-0.65 2 | seg 9,-0.15 9,0.15 | name 9,-0.65 3 | seg 9.75,-0.15 9.75,0.15 | name 9.75,-0.65 4 | seg 10.5,-0.15 10.5,0.15 | name 10.5,-0.65 5 | seg 11.25,-0.15 11.25,0.15 | name 11.25,-0.65 6 | seg 12,-0.15 12,0.15 | name 12,-0.65 7 | arr 6,0.75 10.5,0.75 | name 8.25,1.25 6 | dot 6,0 | dot 10.5,0 | dot 1.5,0 | arr 6,0.75 1.5,0.75 | name 3.75,1.25 6]]",
+       "c": "$x$ is $6$ away from $-1$, on either side."
+      },
+      {
+       "w": "$x + 1 = 6$ or $x + 1 = -6$",
+       "r": "Split into two equations.",
+       "rules": [
+        [
+         "Absolute value equation",
+         "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+         "$A = x + 1$ and $k = 6$"
+        ]
+       ],
+       "y": "Two numbers are $k$ units from zero, one on each side."
+      },
+      {
+       "w": "$x = 5$ or $x = -7$",
+       "r": "Subtract $1$ in each."
+      },
+      {
+       "k": "At $x = 5$: $3(6) - 4 = 14$. At $x = -7$: $3|-6| - 4 = 14$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "b1-p8-m3",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "How many solutions does $|2x + 7| + 9 = 4$ have?",
+     "opts": [
+      {
+       "t": "Infinitely many",
+       "fb": "No value of $x$ works here at all.",
+       "ok": false,
+       "y": "Took an impossible equation to be true for every $x$."
+      },
+      {
+       "t": "Two",
+       "fb": "This happens only when the absolute value equals a positive number.",
+       "ok": false,
+       "y": "Split into two equations without looking at the sign of the right side."
+      },
+      {
+       "t": "None",
+       "fb": "It gives $|2x + 7| = -5$, and an absolute value is never negative.",
+       "ok": true
+      },
+      {
+       "t": "One",
+       "fb": "This happens only when the absolute value equals $0$.",
+       "ok": false,
+       "y": "Counted one answer, as if the absolute value came out equal to zero."
+      }
+     ],
+     "sol": [
+      {
+       "p": "Get the bars alone and look at the sign of what they must equal before doing anything else."
+      },
+      {
+       "f": "[[plot -12 5 -7 8 | fn abs(2x+7) | dash 0,-5]]",
+       "c": "The graph of y = |2x + 7| never reaches y = −5."
+      },
+      {
+       "w": "$|2x + 7| = 4 - 9 = -5$",
+       "r": "Subtract $9$ from both sides."
+      },
+      {
+       "w": "$|2x + 7| \\ge 0$",
+       "r": "Compare: a distance is never negative, so it cannot equal $-5$.",
+       "rules": [
+        [
+         "Absolute value is never negative",
+         "$|A| \\ge 0$",
+         "$A = 2x + 7$"
+        ]
+       ],
+       "y": "It is a distance from $0$, and a distance cannot be less than $0$."
+      },
+      {
+       "w": "No solution",
+       "r": "Stop here. Do not split the equation."
+      },
+      {
+       "k": "The left side is smallest at $x = -3.5$, where it is $0 + 9 = 9$. That is already more than $4$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "b1-p8-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Split into two",
+     "stem": "Solve each equation.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "$|x + 6| = 11$",
+       "sol": [
+        {
+         "p": "The bars are alone and equal a positive number, so the inside can be that number or its opposite."
+        },
+        {
+         "w": "$x + 6 = 11$ or $x + 6 = -11$",
+         "r": "Write one equation for each sign.",
+         "m": "M1",
+         "rules": [
+          [
+           "Absolute value equation",
+           "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+           "$A = x + 6$ and $k = 11$"
+          ]
+         ],
+         "y": "Two numbers are $k$ units from zero, one on each side."
+        },
+        {
+         "w": "$x = 5$ or $x = -17$",
+         "r": "Subtract $6$ in each equation.",
+         "m": "A1"
+        },
+        {
+         "f": "[[nl -20 8 2 | {-17} U {5}]]",
+         "c": "Both numbers are 11 units from −6."
+        },
+        {
+         "k": "Both give a distance of $11$: $|5 + 6| = 11$ and $|-17 + 6| = |-11| = 11$."
+        }
+       ],
+       "ans": "$x = 5$ or $x = -17$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "$|2x - 3| = 9$",
+       "sol": [
+        {
+         "p": "Again the bars are alone, so write the two cases for the whole expression $2x - 3$."
+        },
+        {
+         "w": "$2x - 3 = 9$ or $2x - 3 = -9$",
+         "r": "Write both equations.",
+         "m": "M1",
+         "rules": [
+          [
+           "Absolute value equation",
+           "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+           "$A = 2x - 3$ and $k = 9$"
+          ]
+         ],
+         "y": "Two numbers are $k$ units from zero, one on each side."
+        },
+        {
+         "w": "$2x = 12$, so $x = 6$",
+         "r": "Add $3$, then divide by $2$.",
+         "m": "A1"
+        },
+        {
+         "w": "$2x = -6$, so $x = -3$",
+         "r": "Do the same with the second equation.",
+         "m": "A1"
+        },
+        {
+         "f": "[[nl -5 8 1 | {-3} U {6}]]",
+         "c": ""
+        },
+        {
+         "k": "At $6$ the inside is $9$, and at $-3$ it is $-9$. Both have absolute value $9$."
+        }
+       ],
+       "ans": "$x = 6$ or $x = -3$"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "id": "b1-p8-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Isolate first",
+     "stem": "Solve each equation. If there is no solution, explain why.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 4,
+       "text": "$5|2x + 1| - 8 = 27$",
+       "sol": [
+        {
+         "p": "Two things surround the bars, a factor of $5$ and a $-8$. Strip them off before splitting."
+        },
+        {
+         "w": "$5|2x + 1| = 35$",
+         "r": "Add $8$ to both sides.",
+         "m": "M1"
+        },
+        {
+         "w": "$|2x + 1| = 7$",
+         "r": "Divide both sides by $5$.",
+         "m": "A1"
+        },
+        {
+         "w": "$2x + 1 = 7$ or $2x + 1 = -7$",
+         "r": "Split now that the absolute value is alone.",
+         "m": "M1",
+         "rules": [
+          [
+           "Absolute value equation",
+           "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+           "$A = 2x + 1$ and $k = 7$"
+          ]
+         ],
+         "y": "Two numbers are $k$ units from zero, one on each side."
+        },
+        {
+         "w": "$x = 3$ or $x = -4$",
+         "r": "Subtract $1$, then divide by $2$.",
+         "m": "A1"
+        },
+        {
+         "f": "[[nl -6 5 1 | {-4} U {3}]]",
+         "c": ""
+        },
+        {
+         "k": "At $3$: $5(7) - 8 = 27$. At $-4$: $5|-7| - 8 = 27$."
+        }
+       ],
+       "ans": "$x = 3$ or $x = -4$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "$12 + 3|x - 5| = 6$",
+       "sol": [
+        {
+         "p": "Isolate the bars and read the sign of the other side before splitting anything."
+        },
+        {
+         "w": "$3|x - 5| = -6$, so $|x - 5| = -2$",
+         "r": "Subtract $12$, then divide by $3$.",
+         "m": "M1"
+        },
+        {
+         "w": "No solution",
+         "r": "An absolute value is never negative.",
+         "m": "R1",
+         "rules": [
+          [
+           "Absolute value is never negative",
+           "$|A| \\ge 0$",
+           "$A = x - 5$"
+          ]
+         ],
+         "y": "It is a distance from $0$, and a distance cannot be less than $0$."
+        },
+        {
+         "k": "The smallest the left side can be is $12$, at $x = 5$, and that is already above $6$."
+        }
+       ],
+       "ans": "No solution"
+      },
+      {
+       "label": "c",
+       "marks": 3,
+       "text": "$10 - 2|x - 3| = 2$",
+       "sol": [
+        {
+         "p": "The number in front of the bars is negative here. Remove the $10$ first, then divide by it."
+        },
+        {
+         "w": "$-2|x - 3| = -8$, so $|x - 3| = 4$",
+         "r": "Subtract $10$, then divide by $-2$.",
+         "m": "M1"
+        },
+        {
+         "w": "$x - 3 = 4$ or $x - 3 = -4$",
+         "r": "Split into two equations.",
+         "m": "M1",
+         "rules": [
+          [
+           "Absolute value equation",
+           "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+           "$A = x - 3$ and $k = 4$"
+          ]
+         ],
+         "y": "Two numbers are $k$ units from zero, one on each side."
+        },
+        {
+         "w": "$x = 7$ or $x = -1$",
+         "r": "Add $3$ in each.",
+         "m": "A1"
+        },
+        {
+         "f": "[[nl -3 9 1 | {-1} U {7}]]",
+         "c": "Both numbers are 4 units from 3."
+        },
+        {
+         "k": "At $7$ and at $-1$ the bars give $4$, and $10 - 2(4) = 2$."
+        }
+       ],
+       "ans": "$x = 7$ or $x = -1$"
+      }
+     ],
+     "marks": 9
+    },
+    {
+     "id": "b1-p8-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Making bolts",
+     "stem": "A bolt should be $40$ mm long. The machine makes some that are $0.3$ mm too long or too short.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Write an absolute value equation for the lengths, $L$, that are exactly $0.3$ mm from the target.",
+       "sol": [
+        {
+         "p": "\"Exactly $0.3$ mm from the target\" is a sentence about distance, which is what the bars measure."
+        },
+        {
+         "w": "The distance from $L$ to $40$ is $|L - 40|$",
+         "r": "Write the gap between the length and the target.",
+         "m": "M1",
+         "rules": [
+          [
+           "Distance on a number line",
+           "$|x - c|$ is the distance from $x$ to $c$",
+           "$x = L$ and $c = 40$"
+          ]
+         ],
+         "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
+        },
+        {
+         "w": "$|L - 40| = 0.3$",
+         "r": "Set the distance equal to $0.3$.",
+         "m": "A1"
+        },
+        {
+         "k": "A bolt of $40.3$ mm is $0.3$ mm too long, and $|40.3 - 40| = 0.3$."
+        }
+       ],
+       "ans": "$|L - 40| = 0.3$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Solve your equation.",
+       "sol": [
+        {
+         "p": "The bars are alone, so the length is $0.3$ mm on one side of $40$ or on the other."
+        },
+        {
+         "w": "$L - 40 = 0.3$ or $L - 40 = -0.3$",
+         "r": "Split into two equations.",
+         "m": "M1",
+         "rules": [
+          [
+           "Absolute value equation",
+           "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+           "$A = L - 40$ and $k = 0.3$"
+          ]
+         ],
+         "y": "Two numbers are $k$ units from zero, one on each side."
+        },
+        {
+         "w": "$L = 40.3$ or $L = 39.7$",
+         "r": "Add $40$ in each.",
+         "m": "A1"
+        },
+        {
+         "f": "[[nl 39.5 40.5 0.1 | {39.7} U {40.3}]]",
+         "c": "Both lengths are 0.3 mm from 40 mm."
+        },
+        {
+         "k": "The two lengths average $40$ mm and are $0.6$ mm apart."
+        }
+       ],
+       "ans": "$L = 40.3$ mm or $L = 39.7$ mm"
+      },
+      {
+       "label": "c",
+       "marks": 4,
+       "text": "Solve $|2x - 5| = x + 2$. Check your answers.",
+       "sol": [
+        {
+         "p": "The other side contains $x$, so split as usual but test each result, since that side must not be negative."
+        },
+        {
+         "w": "$2x - 5 = x + 2$ or $2x - 5 = -(x + 2)$",
+         "r": "Make the whole right side negative in the second equation.",
+         "m": "M1",
+         "rules": [
+          [
+           "Absolute value equation",
+           "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+           "$A = 2x - 5$ and $k = x + 2$"
+          ]
+         ],
+         "y": "Two numbers are $k$ units from zero, one on each side."
+        },
+        {
+         "w": "$x = 7$",
+         "r": "Subtract $x$ and add $5$ in the first equation.",
+         "m": "A1"
+        },
+        {
+         "w": "$3x = 3$, so $x = 1$",
+         "r": "Add $x$ and add $5$ in the second equation.",
+         "m": "A1"
+        },
+        {
+         "w": "$|2(7) - 5| = 9 = 7 + 2$ and $|2(1) - 5| = 3 = 1 + 2$",
+         "r": "Check both, because $x + 2$ must not be negative. Both work.",
+         "m": "R1"
+        },
+        {
+         "f": "[[plot -4 10 -1 12 | grid | fn abs(2x-5) | dash 1,2 | pt 7,9 se (7, 9) | pt 1,3 w (1, 3)]]",
+         "c": "The two graphs cross at x = 1 and x = 7."
+        },
+        {
+         "k": "Squaring both sides gives $3x^2 - 24x + 21 = 0$, which factors as $3(x - 1)(x - 7) = 0$."
+        }
+       ],
+       "ans": "$x = 7$ or $x = 1$"
+      }
+     ],
+     "marks": 8
+    }
+   ],
+   "calc": true,
+   "mai": false
+  },
+  {
    "n": 4,
    "title": "Real-life problems with equations",
    "skills": "1.03, 1.05",
@@ -3726,6 +4275,70 @@ window.UNITS.b1={
    "calc": true
   },
   {
+   "id": "b1-a-s-m8",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which equation has exactly one solution?",
+   "opts": [
+    {
+     "t": "$|x - 8| = 0$",
+     "fb": "Only $x = 8$ is $0$ units away from $8$.",
+     "ok": true
+    },
+    {
+     "t": "$|x - 8| = -3$",
+     "fb": "This has no solution.",
+     "ok": false,
+     "y": "A distance cannot be negative, so nothing fits."
+    },
+    {
+     "t": "$|x - 8| = 3$",
+     "fb": "This has two solutions, $11$ and $5$.",
+     "ok": false,
+     "y": "A positive distance can be walked in two directions from $8$."
+    },
+    {
+     "t": "$|x| = 8$",
+     "fb": "This has two solutions, $8$ and $-8$.",
+     "ok": false,
+     "y": "Both $8$ and $-8$ are $8$ away from zero."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Think of each equation as a distance from a point, and ask when only one number can have it."
+    },
+    {
+     "f": "[[nl 4 12 1 | {8}]]",
+     "c": "Only 8 is 0 units from 8."
+    },
+    {
+     "w": "$x - 8 = 0$",
+     "r": "Remove the bars: $0$ is the only number whose absolute value is $0$.",
+     "rules": [
+      [
+       "Distance on a number line",
+       "$|x - c|$ is the distance from $x$ to $c$",
+       "$c = 8$ and the distance is $0$"
+      ]
+     ],
+     "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
+    },
+    {
+     "w": "$x = 8$",
+     "r": "Add $8$. One equation gives one solution."
+    },
+    {
+     "k": "Any other number, such as $9$, is a positive distance from $8$, so it cannot give $0$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    8
+   ],
+   "calc": true
+  },
+  {
    "id": "b1-a-s-f1",
    "type": "frq",
    "level": "On-level",
@@ -4316,6 +4929,66 @@ window.UNITS.b1={
   {
    "id": "b1-a-s-f8",
    "type": "frq",
+   "level": "On-level",
+   "title": "Two answers",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $4|3x + 2| - 10 = 34$.",
+     "sol": [
+      {
+       "p": "Peel off the $-10$ and then the $4$, so that the bars stand alone before splitting."
+      },
+      {
+       "w": "$4|3x + 2| = 44$, so $|3x + 2| = 11$",
+       "r": "Add $10$, then divide by $4$.",
+       "m": "M1"
+      },
+      {
+       "w": "$3x + 2 = 11$ or $3x + 2 = -11$",
+       "r": "Split into two equations.",
+       "m": "M1",
+       "rules": [
+        [
+         "Absolute value equation",
+         "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+         "$A = 3x + 2$ and $k = 11$"
+        ]
+       ],
+       "y": "Two numbers are $k$ units from zero, one on each side."
+      },
+      {
+       "w": "$x = 3$",
+       "r": "Subtract $2$, then divide by $3$.",
+       "m": "A1"
+      },
+      {
+       "w": "$x = -\\dfrac{13}{3}$",
+       "r": "Do the same with the second equation.",
+       "m": "A1"
+      },
+      {
+       "f": "[[nl -6 5 1 | {-4.333} U {3}]]",
+       "c": ""
+      },
+      {
+       "k": "At both values the inside is $\\pm 11$, and $4(11) - 10 = 34$."
+      }
+     ],
+     "ans": "$x = 3$ or $x = -\\dfrac{13}{3}$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    8
+   ],
+   "calc": true
+  },
+  {
+   "id": "b1-a-s-f9",
+   "type": "frq",
    "level": "Multistage",
    "title": "Fencing a garden",
    "stem": "A rectangular garden is $w$ meters wide. Its length is $4$ meters less than three times its width.\n\n[[geo auto 230 110 | poly 0,0 10,0 10,4.2 0,4.2 | side 10,4.2 10,0 w | name 5,2.1 garden]]",
@@ -4454,7 +5127,7 @@ window.UNITS.b1={
    "calc": true
   },
   {
-   "id": "b1-a-s-f9",
+   "id": "b1-a-s-f10",
    "type": "frq",
    "level": "Multistage",
    "title": "Two water tanks",
@@ -4977,6 +5650,66 @@ window.UNITS.b1={
    "marks": 1,
    "pages": [
     7
+   ],
+   "calc": true
+  },
+  {
+   "id": "b1-b-s-m8",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "The solutions of $|x - c| = 4$ are $x = -1$ and $x = 7$. What is $c$?",
+   "opts": [
+    {
+     "t": "$4$",
+     "fb": "That is the distance, not the center.",
+     "ok": false,
+     "y": "Took the distance on the right side. The center is halfway between the solutions."
+    },
+    {
+     "t": "$-3$",
+     "fb": "Look at the sign inside the bars.",
+     "ok": false,
+     "y": "Changed the sign as well, but $|x - c|$ already has the minus sign in it."
+    },
+    {
+     "t": "$8$",
+     "fb": "That is how far apart the solutions are.",
+     "ok": false,
+     "y": "Found $7 - (-1)$, which is twice the distance from the center."
+    },
+    {
+     "t": "$3$",
+     "fb": "$3$ is $4$ units from both $-1$ and $7$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "The two solutions are the same distance from $c$ on the number line, one on each side."
+    },
+    {
+     "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −3 | seg 1,-0.15 1,0.15 | name 1,-0.65 −2 | seg 2,-0.15 2,0.15 | name 2,-0.65 −1 | seg 3,-0.15 3,0.15 | name 3,-0.65 0 | seg 4,-0.15 4,0.15 | name 4,-0.65 1 | seg 5,-0.15 5,0.15 | name 5,-0.65 2 | seg 6,-0.15 6,0.15 | name 6,-0.65 3 | seg 7,-0.15 7,0.15 | name 7,-0.65 4 | seg 8,-0.15 8,0.15 | name 8,-0.65 5 | seg 9,-0.15 9,0.15 | name 9,-0.65 6 | seg 10,-0.15 10,0.15 | name 10,-0.65 7 | seg 11,-0.15 11,0.15 | name 11,-0.65 8 | seg 12,-0.15 12,0.15 | name 12,-0.65 9 | arr 6,0.75 10,0.75 | name 8,1.25 4 | dot 6,0 | name 6,-1.4 c | dot 10,0 | dot 2,0 | arr 6,0.75 2,0.75 | name 4,1.25 4]]",
+     "c": "$c$ is the same distance from both solutions."
+    },
+    {
+     "w": "$c = \\dfrac{-1 + 7}{2} = 3$",
+     "r": "Find the number halfway between the solutions.",
+     "rules": [
+      [
+       "Midpoint on a number line",
+       "$\\text{midpoint} = \\dfrac{p + q}{2}$",
+       "$p = -1$, $q = 7$"
+      ]
+     ],
+     "y": "The point halfway between two numbers is their average."
+    },
+    {
+     "k": "Both solutions are $4$ units from $3$: $-1$ on the left and $7$ on the right."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    8
    ],
    "calc": true
   },
@@ -5565,6 +6298,88 @@ window.UNITS.b1={
   {
    "id": "b1-b-s-f8",
    "type": "frq",
+   "level": "On-level",
+   "title": "From one solution to the other",
+   "stem": "One solution of $k|x - 4| - 3 = 12$ is $x = 1$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find $k$.",
+     "sol": [
+      {
+       "p": "A solution makes the equation true, so put it in. Then $k$ is the only unknown."
+      },
+      {
+       "w": "$k|1 - 4| - 3 = 12$, so $3k - 3 = 12$",
+       "r": "Substitute $x = 1$. The absolute value of $-3$ is $3$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Solution of an equation",
+         "a value that makes both sides equal",
+         "$x = 1$ is a solution"
+        ]
+       ],
+       "y": "Putting that value in turns the equation into a true statement, so substituting is the test."
+      },
+      {
+       "w": "$k = 5$",
+       "r": "Add $3$ to both sides, then divide by $3$.",
+       "m": "A1"
+      },
+      {
+       "k": "With $k = 5$ the left side at $x = 1$ is $15$ take away $3$, which is $12$."
+      }
+     ],
+     "ans": "$k = 5$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the other solution.",
+     "sol": [
+      {
+       "p": "Isolate the bars. They say how far $x$ is from $4$, and $1$ is only one of the two places at that distance."
+      },
+      {
+       "w": "$5|x - 4| = 15$, so $|x - 4| = 3$",
+       "r": "Add $3$ to both sides, then divide by $5$.",
+       "m": "M1"
+      },
+      {
+       "f": "[[geo auto 340 120 | arr 0,0 12.6,0 | arr 0,0 -.6,0 | seg 0,-0.15 0,0.15 | name 0,-0.65 −1 | seg 1.2,-0.15 1.2,0.15 | name 1.2,-0.65 0 | seg 2.4,-0.15 2.4,0.15 | name 2.4,-0.65 1 | seg 3.6,-0.15 3.6,0.15 | name 3.6,-0.65 2 | seg 4.8,-0.15 4.8,0.15 | name 4.8,-0.65 3 | seg 6,-0.15 6,0.15 | name 6,-0.65 4 | seg 7.2,-0.15 7.2,0.15 | name 7.2,-0.65 5 | seg 8.4,-0.15 8.4,0.15 | name 8.4,-0.65 6 | seg 9.6,-0.15 9.6,0.15 | name 9.6,-0.65 7 | seg 10.8,-0.15 10.8,0.15 | name 10.8,-0.65 8 | seg 12,-0.15 12,0.15 | name 12,-0.65 9 | arr 6,0.75 9.6,0.75 | name 7.8,1.25 3 | dot 6,0 | dot 9.6,0 | dot 2.4,0 | arr 6,0.75 2.4,0.75 | name 4.2,1.25 3]]",
+       "c": "$x$ is $3$ away from $4$. The solution $1$ is on the left, so the other is on the right."
+      },
+      {
+       "w": "$x - 4 = 3$, so $x = 7$",
+       "r": "Take the positive case. The negative case, $x - 4 = -3$, gives the known solution $1$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Absolute value equation",
+         "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+         "$A = x - 4$, $k = 3$"
+        ]
+       ],
+       "y": "Two numbers are $k$ units from zero, one on each side."
+      },
+      {
+       "k": "$1$ and $7$ are both $3$ units from $4$."
+      }
+     ],
+     "ans": "$x = 7$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    8
+   ],
+   "calc": true
+  },
+  {
+   "id": "b1-b-s-f9",
+   "type": "frq",
    "level": "Multistage",
    "title": "A wire frame",
    "stem": "The frame of a lantern is made from straight pieces of wire along the edges of a box. The base is a square with sides of $w$ cm. The height is $5$ cm more than twice the width.\n\n[[solid box 8 8 21 | w w | d w]]",
@@ -5716,7 +6531,7 @@ window.UNITS.b1={
    "calc": true
   },
   {
-   "id": "b1-b-s-f9",
+   "id": "b1-b-s-f10",
    "type": "frq",
    "level": "Multistage",
    "title": "Printing a yearbook",

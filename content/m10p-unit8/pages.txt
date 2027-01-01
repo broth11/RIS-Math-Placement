@@ -1,0 +1,35 @@
+@@page 1 | The counting principle | 8.1 |  | Counting | C
+Multiply the number of choices at each step to count all the results.
+@@take m9p-unit9 1: m1 m2 m3 f1 f2 f3
+
+@@page 2 | Permutations | 8.2 | 1 | Counting | C
+Count arrangements, where a change of order gives a new result.
+@@take m9p-unit9 2: m1 m2 m3 f1 f2 f3
+
+@@page 3 | Combinations | 8.3 | 2 | Counting | C
+Count groups, where the order does not matter.
+@@take m9p-unit9 3: m1 m2 m3 f1 f2 f3
+
+@@page 4 | Sample spaces and probability | 8.4, 8.5, 8.6 |  | Probability | C
+List the equally likely outcomes, and write a probability as a fraction, a decimal or a percent.
+@@take m9p-unit9 4: m1 m2 m3 f1 f2 f3
+
+@@page 5 | Experimental probability and expected number | N7 | 4 | Probability | C
+Estimate a probability from results, and use it to predict how many times something happens.
+@@take m10r-unit8 6: m1 m2 m3 m4 f1 f2 f3
+
+@@page 6 | The addition rule | 8.8, 8.9 | 4 | Probability | C
+Find the probability of "A or B", and take away the overlap when both can happen.
+@@take m9p-unit9 5: m1 m2 m3 f1 f2 f3
+
+@@page 7 | Independent events | 8.8, 8.10 | 4 | More than one event | C
+Multiply the probabilities when one event does not change the chance of the other.
+@@take m9p-unit9 6: m1 m2 m3 f1 f2 f3
+
+@@page 8 | Tree diagrams | 8.7 | 7 | More than one event | C
+Multiply along a path, then add the paths that fit the question.
+@@take m9p-unit9 7: m1 m2 m3 f1 f2 f3
+
+@@page 9 | Conditional probability | 8.11 | 4, 8 | More than one event | C
+Find a probability when you already know that something happened.
+@@take m9p-unit9 8: m1 m2 m3 f1 f2 f3

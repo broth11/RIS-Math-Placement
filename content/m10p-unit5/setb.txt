@@ -1,0 +1,72 @@
+@@take 1 | m9r-unit5 b: m3
+@@take 2 | m8a-unit8 b: m1
+@@take 3 | m9r-unit6 b: m1
+@@take 4 | m9r-unit6 b: m3
+@@take 5 | m9r-unit6 b: m4
+@@take 6 | m8a-unit8 b: m6
+@@take 7 | apc-unit1 b: m7
+@@mcq 8 | Conclusion
+Which function has this graph?
+
+[[plot -4 6 -6 8 | grid | fn -x*(x+1)*(x-3) | step 1 2]]
+* $y = -x(x + 1)(x - 3)$ :: Its zeros are $-1$, $0$ and $3$, and it falls on the right.
+- $y = x(x + 1)(x - 3)$ :: This one rises on the right. ::: Found the zeros, but did not check the direction of the ends.
+- $y = -x(x - 1)(x + 3)$ :: Its zeros are $1$, $0$ and $-3$. ::: Copied the signs of the zeros into the brackets.
+- $y = -(x + 1)(x - 3)$ :: This is a parabola with two zeros. ::: Left out the factor $x$ for the zero at $0$.
+~plan Each zero gives a factor. Then use the right end to decide the sign in front.
+>> Zeros $-1$, $0$, $3$ || Read where the curve meets the $x$-axis.
+~rule Factor theorem | factors $x + 1$, $x$ and $x - 3$
+>> Falls on the right, so the sign is negative || Look at the right end of the curve.
+~rule End behavior | degree $3$, negative coefficient
+~check At $x = 1$ the formula gives $-1(2)(-2) = 4$, and the graph passes through $(1, 4)$.
+?? -1*2*-2==4
+@@take 1 | m9r-unit5 b: f3
+@@frq 2 | On-level | Find the wrong value
+A student makes this table for $y = x^2 + 2x - 3$. One value is wrong.
+
+$\begin{array}{c|ccccc} x & -3 & -2 & -1 & 0 & 1 \\ \hline y & 0 & -3 & -2 & -3 & 0 \end{array}$
+(a) [2] Find the wrong value and correct it.
+~plan The heights should fall to the vertex and then rise again. Look at the middle value first.
+>> $(-1)^2 + 2(-1) - 3 = 1 - 2 - 3$ || Work out $y$ again at $x = -1$. || M1
+~rule Order of operations | square, then multiply, then add
+>> $= -4$, not $-2$ || The middle value must be the lowest. || A1
+~check At $x = -2$: $4 - 4 - 3 = -3$, which agrees with the table.
+= At $x = -1$, $y = -4$
+?? 1-2-3==-4 and 4-4-3==-3
+(b) [1] Write the vertex of the graph.
+~plan Use the symmetry of the corrected table: $0, -3, -4, -3, 0$.
+>> $(-1, -4)$ || The values match on both sides of $x = -1$. || A1
+~rule Symmetry of a parabola | $x = -2$ and $x = 0$ have the same height
+>> [[plot -5 3 -6 6 | grid | fn x^2+2x-3 | @ -3,0 0,-3 1,0 | pt -2,-3 w (−2, −3) | pt -1,-4 s (−1, −4)]] || The corrected points lie on a smooth curve.
+~check The formula gives the axis $x = -\dfrac{2}{2(1)} = -1$.
+= $(-1, -4)$
+?? R(-2,2)==-1
+@@take 3 | m9r-unit6 b: f1
+@@take 4 | m9r-unit6 b: f3
+@@take 5 | m9r-unit6 b: f4
+@@take 6 | m8a-unit8 b: f6
+@@take 7 | apc-unit1 b: f7
+@@frq 8 | On-level | From the zeros to the graph
+%% sketch
+A cubic function $f$ has the zeros $-2$, $1$ and $2$. The coefficient of $x^3$ is $1$.
+(a) [3] Write $f(x)$ in factored form, and find the $y$-intercept.
+~plan Each zero gives one factor. The number in front is $1$, so nothing else is needed.
+>> $x + 2$, $x - 1$ and $x - 2$ are factors || Turn each zero into a factor. || M1
+~rule Factor theorem | zeros $-2$, $1$ and $2$
+>> $f(x) = (x + 2)(x - 1)(x - 2)$ || Multiply them. The coefficient of $x^3$ is $1$. || A1
+>> $f(0) = (2)(-1)(-2) = 4$ || Put $x = 0$ into the factored form. || A1
+~check Expanded, $f(x) = x^3 - x^2 - 4x + 4$, which ends in $+4$.
+= $f(x) = (x + 2)(x - 1)(x - 2)$; $y$-intercept $4$
+?? expand((x+2)*(x-1)*(x-2))==x**3-x**2-4*x+4
+(b) [4] Find the height of the graph at $x = -1$ and at $x = 1.5$. Use them to sketch the graph.
+~plan The two values are in the two gaps between the zeros. They show where the curve is above and below the axis.
+>> $f(-1) = (1)(-2)(-3) = 6$ || Substitute $x = -1$. || A1
+>> $f(1.5) = (3.5)(0.5)(-0.5) = -0.875$ || Substitute $x = 1.5$. || A1
+~rule Sign between zeros | above the axis, then below it
+>> Down on the left, up on the right || The coefficient of $x^3$ is positive. || M1
+~rule End behavior | degree $3$, coefficient $1$
+>> [[plot -4 4 -6 8 | grid | fn (x+2)(x-1)(x-2) | pt -2,0 nw −2 | pt 1,0 ne 1 | pt 2,0 se 2 | pt -1,6 nw (−1, 6) | pt 0,4 ne (0, 4)]] || Join the points with one smooth curve. || A1
+~check The dip between $1$ and $2$ is small, which fits the height $-0.875$.
+= $6$ and $-0.875$; a cubic through $(-2, 0)$, $(0, 4)$, $(1, 0)$ and $(2, 0)$
+?? 1*-2*-3==6 and 3.5*0.5*-0.5==-0.875
+@@take 3,4,5 | m9r-unit6 b: f9

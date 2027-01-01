@@ -39,6 +39,16 @@ UNITS = {
     "b8": ("m9p-unit8", 8, "Quadratic Equations"),
     "b9": ("m9p-unit9", 9, "Probability"),
     "b10": ("m9p-unit10", 10, "Statistics"),
+    # Math 10 Applied (c): the skills that the course teaches, for the "Course taught" list. Units follow its skills record.
+    "c1": ("m10p-unit1", 1, "Linear Equations and Functions"),
+    "c2": ("m10p-unit2", 2, "Systems of Equations and Inequalities"),
+    "c3": ("m10p-unit3", 3, "Polynomials and Factoring"),
+    "c4": ("m10p-unit4", 4, "Radicals and Quadratic Equations"),
+    "c5": ("m10p-unit5", 5, "Graphs of Quadratic and Other Functions"),
+    "c6": ("m10p-unit6", 6, "Exponents, Exponential Functions and Complex Numbers"),
+    "c7": ("m10p-unit7", 7, "Trigonometry"),
+    "c8": ("m10p-unit8", 8, "Probability"),
+    "c9": ("m10p-unit9", 9, "Statistics"),
     # Math 8 Regular (e) and Math 8 Accelerated (f): practice for students entering Math 9.
     "e1": ("m8r-unit1", 1, "Equations"),
     "e2": ("m8r-unit2", 2, "Transformations"),
